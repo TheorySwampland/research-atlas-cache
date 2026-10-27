@@ -1,6 +1,6 @@
 # Rank fraction and normal-order obstruction
 
-Date: 2026-10-27. Status: proved consequences of the [exact two-cluster kernel](projected-power-two-cluster.md) and the pinned source [Vandermonde determinant identity](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md).
+Started: 2026-10-27. Updated: 2026-10-28. Status: proved consequences of the [exact two-cluster kernel](projected-power-two-cluster.md) and the pinned source [Vandermonde determinant identity](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md).
 
 These are statements for the actual projected-power weight family. They neither prove that its full determinant is nonzero nor constrain arbitrary primitive-coefficient perturbations outside that family. No finite exterior instance or numerical rank is used.
 
@@ -146,3 +146,83 @@ The pair-collision normal map from the source is a different specialization with
 ## Stronger first-normal classification
 
 The [next calculation](projected-power-first-normal.md) identifies the complete first normal map at every admissible two-cluster split. It proves all-split singularity directly, including a positive but incomplete generic rank when an even cluster is present and the zero map when both clusters are odd. The explicit ranks yield the [strict all-parameter bound improvement](projected-power-parity-transfer.md). The determinant-order argument in this note remains valid and provides independent information for higher-order work.
+
+## Fifth batch: an elimination-order obstruction growing with the parameter
+
+The same determinant identity gives more than first-normal singularity. This applies to any formal weight curve $a(t)$ with $a(0)=a^*$, including curves that move both clusters.
+
+Suppose first that $M(a(t))$ is invertible over $\mathbb C((t))$. Over the discrete valuation ring $\mathbb C[[t]]$, invertible row and column operations put it into Smith form. There are $d-K_p$ unit diagonal entries and $K_p$ entries with positive exponents
+
+$$
+t^{\tau_1},\ldots,t^{\tau_{K_p}},\qquad \tau_i\ge1.
+$$
+
+This is an algebraic description of the complete sequence of source corrections and Schur eliminations. It follows by successively choosing an entry of least valuation, clearing its row and column over the valuation ring, and continuing on the remaining block.
+
+Every within-cluster difference is divisible by $t$, so
+
+$$
+\sum_{i=1}^{K_p}\tau_i
+=\operatorname{ord}_t\det M(a(t))\ge\nu_p.
+$$
+
+Consequently
+
+$$
+\boxed{\max_i\tau_i\ge\left\lceil\frac{\nu_p}{K_p}\right\rceil.}
+\tag{12}
+$$
+
+For a generic linear splitting direction, the sum equals $\nu_p$ if $c_p\ne0$. Existence of such a nonzero determinant is not asserted.
+
+Equivalently, without assuming $c_p\ne0$, no formal deformation from this split can resolve all residual columns through order $h$ whenever $hK_p<\nu_p$: finite Smith exponents at most $h$ would force determinant order at most $hK_p$. If the determinant is identically zero, full elimination is already impossible.
+
+The previously proved strict bound $K_p<2d/3$ gives the explicit uniform condition
+
+$$
+h\le
+\left\lfloor
+\frac{3p(p-1)(5p-2)}
+{2(3p-1)(3p-2)}
+\right\rfloor
+\quad\Longrightarrow\quad
+\text{full elimination through order }h\text{ is impossible}.
+\tag{13}
+$$
+
+The cutoff grows linearly with $p$. More explicitly,
+
+$$
+\frac{3p(p-1)(5p-2)}
+{2(3p-1)(3p-2)}
+>\frac{5p-3}{6}
+\qquad(p\ge2).
+\tag{14}
+$$
+
+After taking a common positive denominator, the numerator of the difference is $9p^2-19p+6$. Substituting $p=u+2$ gives $9u^2+17u+4>0$, proving (14).
+
+In particular, for every $p\ge3$ even complete second-order elimination is impossible. Indeed,
+
+$$
+\frac{\nu_p}{d}>\frac43
+$$
+
+because the cross-multiplied difference is
+
+$$
+15p^3-57p^2+42p-8
+=15u^3+78u^2+105u+10>0,
+\qquad p=u+3.
+$$
+
+Together with $2K_p<4d/3$, this proves
+
+$$
+\boxed{\nu_p>2K_p\qquad(p\ge3).}
+\tag{15}
+$$
+
+For odd $p$, every first normal map at this split is zero, so (15) in particular forces every full actual second Schur map to be singular, even when both clusters move. For even $p$, the statement concerns the complete first- and second-order elimination, including the already nonzero first-normal part. These are restrictions inside the actual projected-power weight family; no claim is made for arbitrary primitive-multiplier perturbations.
+
+The [exact generic B-direction second-normal rank](weighted-lowering-generic.md) is consistent with this obstruction and improves the rank bound. A mixed-cluster second-normal calculation can improve it further, but (13) proves that bounded-order completion at this original collision split cannot be a uniform strategy. A full determinant argument from this split needs control of higher orders growing with $p$, or a different analytic witness.

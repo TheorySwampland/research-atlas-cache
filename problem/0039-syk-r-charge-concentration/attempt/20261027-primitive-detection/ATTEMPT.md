@@ -2,8 +2,8 @@
 
 - **目标：** 判定 [Physics Atlas #39 的完整 RC 命题](../../problem.md)，保留所有奇数 $q\ge3$、所有 $N\ge q$ 和完整复系数空间的量词。
 - **路线：** 接续只读源单元的四系数 primitive 检测与投影幂行列式；优先一般性证明。
-- **状态：** 已推进四批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
-- **一句话结论：** 已证明固定算子的统一低次数单射带、奇数族的完整二阶法向分块和严格秩增益，并在同一个实际 base 商后排除指数增长的低原子 border-rank 源类；高次数核与完整 pencil、行列式仍未解决。
+- **状态：** 已推进五批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
+- **一句话结论：** 已确定加权降算子各幂的泛型秩并再次严格改善奇数族二阶秩界；实际商的公共核被限制到临界偶分量占优的区域；固定算子新增二次增长的最高权次数族及完整字符串单射。完整 pencil 与行列式仍未解决。
 
 ## Provenance
 
@@ -29,6 +29,9 @@
 - [普通对称乘法的障碍](work/rectangle-symmetrization-obstruction.md)：证明实际协变族不经该乘法因子化；另给出单射的中心取值比较映射，保留它与实际算子的未闭合区别。
 - [符号恒等式检查](check/identity.py) 及 [结果](check/identity.json)：Euler、斜率、维数余量和法向消失阶公式的全参数代数核验。
 - [二阶系数检查](check/second_normal.py) 及 [结果](check/second_normal.json)：在两个独立不定元中核验实际二阶代表与旧像的系数和非零行列式，不代入任何有限参数值。
+- [加权降算子的泛型秩](work/weighted-lowering-generic.md)：经实际转置和一般配置标准形，应用已发表 Cox–Nagata 定理得到各幂的精确格路公式；满射范围扩至 $N\ge3j-k$，并确定奇数族完整二阶泛型秩。
+- [实际 pencil 的秩分层](work/pencil-rank-profile.md)：排除整个非临界公共核，允许非临界分量任意复杂度的柱状排除，以及整个 pencil 在三个大坐标子空间上的单射。
+- [中心化与子判别式向量](work/projected-power-centered-witnesses.md) 和 [完整字符串单射](work/projected-power-string-injection.md)：三族精确非核见证、最高权次数达到二次量级、反射的高总次数带，以及不重复计算同次数的显式秩界。
 
 下一步的精确目标、依赖关系及已排除的方法见 [continuation.md](work/continuation.md)。
 

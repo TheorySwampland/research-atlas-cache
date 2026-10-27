@@ -95,3 +95,7 @@ J_{p,(p-1)/2}=\mu_{2p-1}((p-3)/2).
 $$
 
 This is the uniform witness used in the actual second-normal calculation. Its usefulness depends on the nonzero cokernel block of that calculation, which is proved separately.
+
+## Fifth-batch follow-up
+
+The [generic-rank theorem](weighted-lowering-generic.md) now determines every generic rank of $f_w^k$ in the primitive range, by actual transpose duality and the published Cox–Nagata Hilbert-function theorem. Its surjectivity consequence improves the sufficient range to $N\ge3j-k$, and its reflection sum treats the remaining range exactly. The two-valued ranks above remain exact for that explicit witness; the new result is generic and is not asserted for every distinct weight.

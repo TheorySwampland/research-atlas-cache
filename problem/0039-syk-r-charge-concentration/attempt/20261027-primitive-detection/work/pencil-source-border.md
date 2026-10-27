@@ -551,3 +551,7 @@ $$
 $$
 
 For a proportional source, the common vector obeys the stronger two-layer threshold $H_s^{(2)}$ already proved above. These necessary source-complexity conditions retain the mixed pencil equation but do not prove that all independent source planes are excluded. The full independent-pair and high-border-rank problems remain open.
+
+## Fifth-batch follow-up
+
+The [rank-profile and large-subspace theorem](pencil-rank-profile.md) strengthens these exclusions using affine fibers of the actual source. Common kernels must satisfy $r_{\rm rest}<\rho/4$ and $r_{\rm rest}<r_{\rm crit}/3$; the entire noncritical source has no common kernel. A critical border-rank cylinder is excluded with arbitrary other components, and three large noncritical coordinate subspaces are detected by every member of the actual pencil. These new statements retain the same base image and complement the whole-source border-rank bounds above.

@@ -82,3 +82,31 @@ The degree-band argument was independently reviewed. The weighted-power and two-
 The binary-forms paper above was consulted again for its explicit distinction between a specific Foulkes--Howe restriction map and an abstract Hermite-reciprocity isomorphism (Theorem 1.4 and Section 4.5). No result from that paper is imported to assert injectivity of $\Psi_p$. Full fixed-operator injectivity, the determinant scalar, high-border-rank pencil sources, and the complete RC proposition remain open.
 
 Publication remains confined to this attempt. Any concurrent destination commits are preserved by publishing on the current target head with an expected-head check. No write is made to the source repository or another attempt.
+
+## Fifth batch: 2026-10-28
+
+The preceding fourth batch was published as [7c68c74c46b9d0734acddde4357e626797bf65ce](https://github.com/ACACIA0047/research-cache/commit/7c68c74c46b9d0734acddde4357e626797bf65ce). At the start of this batch, target main still had that head and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35.
+
+This batch adds four proof notes and extends the original normal-order note:
+
+- Exact generic weighted-lowering-power ranks, using a newly adopted published Hilbert-function theorem after explicit actual-map duality and normalization. This gives the full generic B-direction second-normal rank and a strict improvement over the fourth-batch witness for every odd $p\ge5$.
+- Global actual-quotient evaluation-rank restrictions, complete exclusion of noncritical common sources, critical cylinders with arbitrary noncritical components, and whole-pencil injection on three large coordinate subspaces.
+- Explicit centered-power, subdiscriminant-power and mixed-product highest-weight witnesses for the actual fixed operator. Their proofs use uniform symbolic alphabets and exact moment coefficients.
+- A general derivative-equivariance lemma propagating detected highest spaces to entire source SL2 strings, with reflected high-degree bands and an explicit dimension formula.
+- A Smith-exponent consequence of the inherited Vandermonde identity: any full-rank deformation from the original two-cluster point requires orders growing linearly with $p$, even if both clusters move.
+
+### Newly adopted primary theorem
+
+Bernd Sturmfels and Zhiqiang Xu, [Sagbi bases of Cox–Nagata rings](https://ems.press/journals/jems/articles/1920), J. Eur. Math. Soc. 12 (2010), 429–459, [DOI 10.4171/JEMS/204](https://doi.org/10.4171/JEMS/204), [published PDF](https://ems.press/content/serial-article-files/31717?nt=1): Theorem 7.10 and Corollary 7.12, pp.453–454. Theorem 7.1 supplies the generator degrees for the level-zero endpoint.
+
+The final journal text, including the generic hypothesis of the underlying Hilbert-function calculation, was inspected. This published theorem is adopted as an external input, not independently re-proved. The new [weighted-lowering note](work/weighted-lowering-generic.md) supplies the complete reduction from the actual restricted lowering operator to its quotient ring, the general-configuration normalization, tree-to-path specialization, reflection formula and actual second-normal application.
+
+For provenance clarity, the initial preprint had a conditional tree-count statement; the revised preprint and final journal version contain the theorem used here. A later [Booth–Singh–Vraciu text, arXiv:2410.22542v2](https://arxiv.org/pdf/2410.22542v2), Conjecture 5.4, labels an overlapping square-power lattice-path formula conjectural. The precise path conversion and the resulting citation-status distinction are recorded in the new proof note. No conjecture from that text is used as an input, and no claim about the full history of the distinct exterior-algebra conjecture is made.
+
+### Scope and validation
+
+The generic weighted-power statement is kept separate from an all-distinct statement. In contrast, the new rectangle submodule injections transfer to every distinct ambient-weight configuration through the already proved exact action and evaluation maps.
+
+The new pencil proof keeps exact projected coefficient kernels in its affine-fiber estimates and the same actual base in every incidence. The source-string proof uses only derivative covariance; it does not assume that the fixed operator is an SL2 module homomorphism. The higher-order obstruction is conditional on the inherited determinant identity and does not determine its scalar.
+
+All new arguments are general-parameter proofs. The existing scalar checks remain available, while new identities and inequalities are derived algebraically in the notes. No finite exterior-instance enumeration or numerical rank computation was performed. No unchanged input was subjected to an additional independent verification cycle. Publication remains confined to this attempt, preserving concurrent destination commits and the read-only source boundary.

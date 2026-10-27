@@ -472,3 +472,9 @@ This comparison concerns the previously stated explicit odd gain, not the minimu
 The calculation treats $B$-supported directions at the original odd-odd split. It proves the full second normal classification for these directions, including the image-elimination term, and gives a simultaneous symbolic witness for its rank.
 
 Generic weighted-lowering ranks outside the stable range remain open here. The new rank bound does not establish the full projected-power determinant or RC. Higher-order terms and possible improvements from directions that also split $A$ remain separate questions.
+
+## Fifth-batch follow-up
+
+The [generic weighted-power calculation](weighted-lowering-generic.md) determines all factor ranks in the block formula above. It gives the full generic B-direction rank, and for every odd $p\ge5$ it strictly improves the simultaneous two-valued witness by at least $(p-1)(\operatorname{Cat}_{(p+1)/2}^2-2^{p-1})>0$. Its positive generic residual and the persistent A-weight collision are recorded explicitly.
+
+The [Smith-order obstruction](projected-power-normal-order.md) further proves that even allowing both clusters to move cannot complete elimination at second order for any $p\ge3$. The required order of any full-rank deformation from the original split grows with the parameter. The second-normal calculation remains a genuine rank gain, not a prospective complete determinant argument at fixed order.
