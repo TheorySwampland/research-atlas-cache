@@ -10,13 +10,32 @@ Repair the singular-image type-III dependency where possible, use the signed ine
 
 ## Status
 
-The fifth batch on 2026-10-28 (Asia/Shanghai) continues the published b9088d9, with the earlier parallel coprime-incidence/conormal-filtration notes preserved. It closes the entire smooth-connected-reduction tangent sector, gives a degree-two Type III Chern estimate through the normalization differential, and constructs actual compact flops showing that a rational seed with \(K_E^2=0\) can have infinitely many negative markings. The original finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
+The sixth batch on 2026-10-28 (Asia/Shanghai) continues the verified published 849c61e. It closes the bounded/fibered polarization conclusion throughout the retained actual nodal codimension-two common-point kernel sector, without a smooth-support or local-planarity assumption. In degree-two Type III, it proves analytic unibranchness of the image, identifies exactly the support of vertical degeneration, and improves the Chern estimate to \(c_2E\ge-2-4\eta(C)\). The original finiteness proposition remains unresolved; kernel existence or another bounded selector for arbitrary CY3s is still missing. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
 
 ## Conclusion
 
-Smooth connected reductions now imply the bounded/fibered alternative in the actual common-point kernel sector; the degree-two Chern bound depends on image-branch multiplicity rather than an uncontrolled section term; and an actual Schoen example rules out unrestricted fixed-marking finiteness for rational seeds with canonical square zero.
+Under the full retained actual-kernel package, either \(Y\) is fibered or its supplied nef-big line bundle satisfies \(L^3\le98\), with arbitrary nonreduced and reducible support. Degree-two Type III images are analytically unibranch and satisfy \(c_2E\ge-2-4\eta(C)\); \(\eta=0\) forces a smooth image. These conditional advances do not supply a universal kernel or a universal prime-divisor Chern bound.
 
 ## Latest continuation
+
+The sixth batch adds four proof notes.
+
+| Note | New result | Essential scope |
+| --- | --- | --- |
+| [Full-base duality and polarization](tangent-full-base.md) | Every connected trace algebra has socle dimension at most four. The actual isolated base ideal has colength at most five and multiplicity at most sixty. On a smooth principalization, a complete section curve and Clifford's inequality improve the multiplicity to two; Castelnuovo forces a double map. The inherited index/branch package gives a fibration or \(b\le49,\ L^3\le98\), without support or planarity restrictions. | All retained actual nodal codimension-two common-point kernel hypotheses, including the Hessian splitting, \(h^0N\le3\), canonical-vertex extension and upstream index/branch inputs. This does not establish kernel existence on arbitrary CY3s. |
+| [Rational support trees](tangent-rational-tree.md) | Connected reductions are seminormal rational component--singular-point incidence trees with only nodes and spatial triple points. Canonical separation works for any Stein degree; one geometrically unibranch horizontal pencil suffices for integrality. Large degree-two tangent curves have exactly two nodes and even \(b\). | Independent structure within the actual kernel package. The general polarization conclusion is now supplied by the full-base theorem, without needing these intermediate sufficient criteria. |
+| [Planar full bases](tangent-planar-base.md) | A planar full base has a canonical \(cA\) blowup with exact \(K=G\) and \(G^3=2\). If every component is generically nonreduced, the divisor-order comparison gives the stronger \(b\le9,\ L^3\le18\), including reducible bases. | Local planarity is required only for this explicit blowup and stronger bound; it is not an assumption of the general \(98\) theorem. |
+| [Hilbert scheme and Type III degeneration](type-iii-hilbert-degeneration.md) | Distinct normalized ruling fibers have distinct image curves; \(C\) is analytically unibranch; \(\operatorname{Supp}P=\operatorname{Supp}Z\) is exactly the inverse image of \(\operatorname{Sing}C\). The strict derivative bound and residual zeros give \(c_2E\ge8(g-1)+3r-4\eta+6u\ge-2-4\eta\). | Actual smooth crepant degree-two Type III contraction. Here \(u\) counts unramified singular branches, which must have multiplicity at least three. Arbitrary branch multiplicities remain uncontrolled. |
+
+The main polarization advance replaces case-by-case control of the raw tangent blowup. For every connected factor \(B_i\), the canonical closed fiber \(Q_i=B_i/\mathfrak m_{A_i}\mathcal O_{B_i}\) has \(H^0=\mathbf C\), \(H^1=0\), and no embedded points. Same-dimensional duality identifies its twisted dualizing sections with the actual socle. The Hessian deformation budget then gives the uniform bound four. Lech's inequality supplies enough initial moving volume to apply vanishing and Clifford on a smooth principalization; only effectiveness of its relative canonical divisor is needed. Thus the remaining nonplanar and reducible-support cases do not require a new local classification to obtain the bounded/fibered alternative.
+
+The Type III argument uses the genuine Hilbert family of embedded ruling curves. A divisorial differential zero must carry a residual zero, and equality in the preceding branch-derivative estimate would remove that zero, so the estimate is strict. Separating normalization components near a compact fiber and using \(EF=-1\) rules out coincident ruling images; connectedness then rules out multiple analytic branches of the image. Consequently \(\eta=0\) forces \(C\) itself to be smooth, and all the preceding \(-8,-6,-4\) possibilities in that sector are excluded. The larger sector \(\eta\le1\) satisfies the formerly missing \(-6\) inequality, but unrestricted \(\eta\) is not bounded.
+
+The [conductor/flop synthesis](conductor-flop-obstruction.md) is updated with the stronger endpoint bound. The fifth-batch compact Schoen obstruction remains unchanged: unrestricted fixed markings need not be finite, while the displayed infinitely many markings have one automorphism orbit and isomorphic unmarked outputs.
+
+## Fifth-batch continuation
+
+The following historical batch sections, through “Initial result,” record the conclusions and remaining cases at their respective dates. Statements of an open boundary there are superseded by the sixth-batch results above where explicitly indicated.
 
 The fifth batch adds four proof notes.
 
@@ -121,7 +140,7 @@ Normalizing the tangent graph then shows that its finite Stein degree counts the
 
 The continuation sharpens the first mechanism by an Euler-characteristic identity. Under directed flops the local gain is Σ n_{j,d} binom(a_jd+1,3)≥0. Normalization and ruledness identify the total available gain plus endpoint defect with χ(Q₀)−p₀. The conductor calculation separately uses relative vanishing to push the surface conductor to an ideal inside the curve conductor; canonical-module duality then converts local Cohen–Macaulay type into a Chern bound.
 
-For the new tangent-sector closure, duality on the first infinitesimal neighborhood bounds both Hessian degrees by two. Finite-flat duality in the ordinary formal neighborhood forces a unique noncurvilinear quadratic thickening. The deformation budget permits at most one, and its four nodes form one Galois orbit. A remaining double Stein cover therefore has four cross-nodes and gives a numerically four-connected tangent curve.
+For the earlier ordinary-support closure, duality on the first infinitesimal neighborhood bounds both Hessian degrees by two. Finite-flat duality in the ordinary formal neighborhood forces a unique noncurvilinear quadratic thickening. The deformation budget permits at most one, and its four nodes form one Galois orbit. A remaining double Stein cover therefore has four cross-nodes and gives a numerically four-connected tangent curve.
 
 ## Remaining obstacle
 
@@ -129,9 +148,9 @@ The new results do not supply a rational nef selector on every CY₃, a uniform 
 
 The next concrete tasks are:
 
-1. Control the higher-type curve-conductor deficit of actual degree-one Type III centers, or prove a sufficient local-type restriction. In degree two, bound the image-branch multiplicity invariant \(\eta(C)\) or the actual divisorial nonimmersion \(a\). The section term now has an exact differential expression; it need not be bounded separately to use the new Chern estimate.
+1. Control the higher-type curve-conductor deficit of actual degree-one Type III centers, or prove a sufficient local-type restriction. In degree two, bound the multiplicities of the now necessarily unibranch singular images, measured by \(\eta(C)\), or the actual divisorial nonimmersion \(a\). The section term now has an exact differential expression; it need not be bounded separately to use the new Chern estimate.
 2. Bound the seed normalization budget χ(Q₀)−p₀ for nonnormal primes, and obtain bounds uniform as Du Val seed primes vary. Fixed-seed marking is finite in the two earlier sectors, but an unrestricted extension to rational square-zero seeds is false by the compact Schoen construction. Use the source's no-selector hypotheses or a justified symmetry quotient; mixed-sign paths and reducible flopping loci remain outside the present estimates.
-3. Treat singular or reducible connected reductions in the actual common-point scheme. The whole smooth-support branch, including its degenerate positive-normal jets, is now covered. Existence of the required actual kernel, or another bounded selector on arbitrary CY3s, remains a separate global gap.
+3. Establish an existence mechanism for the required actual nodal codimension-two common-point kernel, or another bounded selector on arbitrary CY3s. The bounded/fibered polarization conclusion inside the entire retained kernel sector is now covered, including nonplanar, nonreduced and reducible support. Hypotheses outside that package must still be justified; the new proof does not promote them to universal inputs.
 
 The previously withdrawn universal negative-prime shortcuts remain conditional. Every new theorem states precisely which hypotheses are retained.
 

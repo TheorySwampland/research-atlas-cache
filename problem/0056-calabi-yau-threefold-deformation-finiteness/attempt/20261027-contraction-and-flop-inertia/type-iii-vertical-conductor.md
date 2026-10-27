@@ -4,6 +4,9 @@ Date: 2026-10-28 (Asia/Shanghai). Status: new derived result with a complete arg
 
 Fifth-batch continuation: [the normalization differential](type-iii-normalization-differential.md) now expresses the remaining section term through actual divisorial and isolated failures of immersion. It gives \(c_2E\ge8(g-1)-4\eta(C)\), in particular \(-8\) when every analytic image branch is smooth, and strengthens the smooth-image criterion to \(C\) smooth if and only if \(Z=0\). The descent and multiplicity results below are retained.
 
+
+**Sixth-batch strengthening.** [Hilbert scheme control](type-iii-hilbert-degeneration.md) proves that distinct normalized ruling fibers have distinct image curves, the image is analytically unibranch, and the support of \(Z\) is exactly the preimage of its singular points. Every singular image branch has multiplicity at least two, or at least three when unramified. The refined Chern bound is \(c_2E\ge-2-4\eta(C)\); coefficients of the conductor remain uncontrolled.
+
 ## Result
 
 Keep the actual primitive crepant type-III setup of [the quadratic-conductor note](type-iii-quadratic-conductor.md). The ambient threefold \(X\) is smooth projective with \(K_X\simeq\mathcal O_X\), the exceptional prime is \(E\), and its reduced integral image curve is \(C\). Assume degree-two Stein type. The previous note proves that the normalization is a smooth projective-line bundle

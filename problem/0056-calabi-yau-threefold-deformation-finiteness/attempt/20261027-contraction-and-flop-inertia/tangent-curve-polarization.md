@@ -2,6 +2,9 @@
 
 Date: 2026-10-27 (Asia/Shanghai). Status: a new conditional theorem in the actual nodal common-point Fourier–Mukai sector, with a complete proposed proof. It extends the previously recorded bound from reduced exceptional schemes to numerically three-connected geometric generic tangent curves. The deduction is not independently reviewed and does not solve unrestricted CY3 deformation finiteness.
 
+
+**Sixth-batch continuation.** [Full-base duality](tangent-full-base.md) now proves the same bounded/fibered conclusion for the entire retained actual nodal codimension-two kernel sector, without the numerical three-connectedness hypothesis below. Its new inputs are the universal socle bound four, Lech's multiplicity estimate, and a smooth sectional Clifford argument. This note remains the source of the precise quotient-index and branch package used by that proof.
+
 ## Result
 
 Keep the actual setting of the pinned source [common-point source constraint][source]: smooth connected complex projective threefolds X and Y satisfy K_X=K_Y=0 and H^1(O)=H^2(O)=0; an equivalence D^b(Y)≃D^b(X) is given by the ideals of a flat family of connected reduced nodal curves on X, with smooth general member; and a point x∈X lies on every member. Assume that the **full** maximal-minor scheme B⊂Y of the gradient at x has codimension two. No reducedness assumption is made on B.

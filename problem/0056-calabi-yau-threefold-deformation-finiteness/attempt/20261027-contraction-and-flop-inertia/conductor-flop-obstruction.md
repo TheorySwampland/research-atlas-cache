@@ -186,43 +186,48 @@ The third-batch [Du Val refinement](flop-duval-budget.md) proves that every prim
 
 For this section replace the degree-one endpoint assumption by degree-two Stein type, while retaining the actual nonpositive simple-flop path, marked norm and full seed spectral package. In particular \(R_F>2\) and the positive uniform spectral constant are retained. Put
 \[
-\eta(C)=\sum_{p,i}(m_{p,i}-1),
+\eta(C)=\sum_{p,i}(m_{p,i}-1).
 \]
-where \(m_{p,i}\) are the multiplicities of the analytic branches of the image curve. The [differential theorem](type-iii-normalization-differential.md) proves
+The [Hilbert-degeneration refinement](type-iii-hilbert-degeneration.md) proves that the image is analytically unibranch. Let \(g\) be its normalization genus, \(r\) the double-cover ramification degree, and \(u\) the number of singular image branches over which that cover is unramified. Then
 \[
-c_k\ge8(g-1)-4\eta(C).
+\boxed{c_k\ge8(g-1)+3r-4\eta(C)+6u
+\ge-2-4\eta(C).}
 \tag{CF16}
 \]
-Consequently (CF6)–(CF7) now give
+Consequently (CF6)--(CF7) give
 \[
 \boxed{
-M^2\frac{c+8-8g+4\eta(C)}h
+M^2\frac{c+8-8g-3r+4\eta(C)-6u}{h}
 \ge\frac{2(R_F-2)\varepsilon}{C_*}.}
 \tag{CF17}
 \]
-If \(M\le M_0\), this rearranges to
+The weaker, simpler numerator \(c+2+4\eta(C)\) is therefore also valid. If \(M\le M_0\), the stronger form rearranges to
 \[
 \boxed{
 \eta(C)\ge
 \frac{(R_F-2)\varepsilon}{2C_*M_0^2}h
--\frac{c+8}{4}+2g.}
+-\frac{c+8}{4}+2g+\frac{3r}{4}+\frac{3u}{2}
+\ge
+\frac{(R_F-2)\varepsilon}{2C_*M_0^2}h
+-\frac{c+2}{4}.}
 \tag{CF18}
 \]
+For the last inequality, a connected double cover has \(r\ge2\) when \(g=0\), while \(2g\ge2\) when \(g\ge1\).
 
-Thus along an accumulating sequence with the source null-wall limit \(c/h\to0\), bounded marked norms force a linear image-branch multiplicity deficit:
+Thus along an accumulating sequence with \(c/h\to0\), bounded marked norms force linear image-branch multiplicity growth:
 \[
 \liminf\frac{\eta(C)}h
 \ge\frac{(R_F-2)\varepsilon}{2C_*M_0^2}>0.
 \tag{CF19}
 \]
-Conversely \(\eta(C)=o(h)\) forces \(M\to\infty\). This applies in particular when all analytic image branches are smooth, even if their number or contact orders make the normalization defect \(\delta_C\) unbounded.
+Conversely \(\eta(C)=o(h)\) forces \(M\to\infty\). The new image theorem says \(\eta(C)=0\) actually forces a smooth image; the earlier suggestion that this sector might retain arbitrarily large intersection defect is now excluded. Bounded positive \(\eta\) can still leave unbounded normalization defect, and also yields marked-norm escape under the displayed hypotheses.
 
-The proof is the same signed Chern-drop calculation as before, with the new actual degree-two endpoint bound. It does not replace the degree-one deficit \(\mathcal D(C)\) by \(\eta(C)\) in (CF10), and it does not transfer (CF13) to degree two. The latter Euler identity has the additional cover-genus term recorded in the quadratic-conductor note. Du Val seeds cannot reach a degree-two endpoint along these nonpositive paths.
+The proof is the same signed Chern-drop calculation, with the strengthened actual endpoint bound. It does not replace the degree-one deficit \(\mathcal D(C)\) by \(\eta(C)\) in (CF10), and does not transfer (CF13) to degree two: that Euler identity has an extra cover-genus term. Du Val seeds cannot reach a degree-two endpoint along these nonpositive paths.
 
 ## Boundary
 
 The proof does not control the higher-type conductor deficit across all terminal image curves or the seed quotient Euler characteristic across all nonnormal primes. It also does not bound transported curve norms in the Euler-neutral sector. These are the remaining quantities to estimate.
 
-The degree-two formula contains a section self-intersection, but the new differential calculation removes it from (CF16). Its unresolved quantity is now \(\eta(C)\), or the divisorial nonimmersion of the actual normalization map. The smooth-image theorem still gives the stronger bound \(c_2E\ge-2\), now with no vertical conductor. For mixed-sign paths the net endpoint Chern drop no longer bounds total negative variation, so the same conclusion cannot be inferred by dropping (CF1). A general reducible rank-one flop does not automatically inherit the simple-flop constant \(C_*\).
+The degree-two formula contains a section self-intersection, but the new differential calculation removes it from (CF16). Its unresolved quantity is now \(\eta(C)\), or the divisorial nonimmersion of the actual normalization map. The sixth-batch geometry identifies its vertical support exactly and gives \(c_2E\ge-2-4\eta(C)\). The case \(\eta=0\) is precisely the smooth-image sector, with \(c_2E\ge-2\) and no vertical conductor. For mixed-sign paths the net endpoint Chern drop no longer bounds total negative variation, so the same conclusion cannot be inferred by dropping (CF1). A general reducible rank-one flop does not automatically inherit the simple-flop constant \(C_*\).
 
 The Schoen note constructs unbounded marked negative curves on a compact CY3, but fails the present no-selector seed hypotheses and does not realize the accumulating endpoint scenario proved here. Its markings are all in one automorphism orbit. The conclusion narrows a remaining route to finiteness under the explicit hypotheses; it does not settle the original deformation-class proposition.

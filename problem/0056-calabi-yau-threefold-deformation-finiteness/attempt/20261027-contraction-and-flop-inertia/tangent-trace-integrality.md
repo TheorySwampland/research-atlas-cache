@@ -2,6 +2,9 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: third-batch mathematical continuation. The proof below is a proposed deduction from the actual nodal common-point ideal kernel and the previously established tangent-conductor package. It is not an independently reviewed proof of the universal CY3 deformation-finiteness statement.
 
+
+**Sixth-batch continuation.** [Rational support trees](tangent-rational-tree.md) extends the canonical separation argument to arbitrary Stein degree and gives integrality from one geometrically unibranch horizontal pencil. The [full-base theorem](tangent-full-base.md) now obtains the bounded/fibered conclusion in the entire retained actual kernel sector without requiring any trace factor to be curvilinear.
+
 ## Main result
 
 Retain the actual common-point Fourier–Mukai ideal-kernel setting and the full codimension-two degeneracy curve \(B\subset Y\). Write

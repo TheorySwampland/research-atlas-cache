@@ -2,6 +2,9 @@
 
 Date: 2026-10-27 (Asia/Shanghai). Status: a focused continuation of the [three-connected tangent-curve theorem](tangent-curve-polarization.md). The deductions below use the actual common-point kernel setting and preserve all of its hypotheses. No correction to the main theorem is needed. The new deductions await independent review.
 
+
+**Sixth-batch continuation.** [Rational support trees](tangent-rational-tree.md) shows that one geometrically unibranch horizontal pencil already forces Stein degree one under residue concentration; one generically curvilinear support component is enough. The [full-base theorem](tangent-full-base.md) now proves the bounded/fibered conclusion without even that local condition, under the full actual kernel package.
+
 ## Setting
 
 Retain the actual nodal ideal-kernel equivalence, full codimension-two degeneracy curve B⊂Y, and tangent graph

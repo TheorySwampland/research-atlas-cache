@@ -4,6 +4,9 @@ Date: 2026-10-28 (Asia/Shanghai). Status: fourth-batch proposed deductions in th
 
 Fifth-batch continuation: [ribbon-base exclusion](tangent-ribbon-base.md) closes the positive-normal remainder isolated below, including dependent and vanishing quadratic jets. Thus, if every connected reduction of the full \(B\) is smooth, the actual kernel satisfies the fibered alternative or \(b\le49,\ L^3\le98\). This note's isolation proof and small-parameter correction are retained.
 
+
+**Sixth-batch continuation.** The remaining arbitrary connected reductions are treated in [rational support trees](tangent-rational-tree.md), and [full-base duality](tangent-full-base.md) proves the bounded/fibered conclusion throughout the retained actual kernel sector. The isolation results below remain valid intermediate restrictions; smoothness of connected reductions is no longer needed for the final \(L^3\le98\) conclusion.
+
 ## Retained setting and results
 
 Retain the actual kernel, full codimension-two lci scheme \(B\subset Y\), tangent graph, and Hessian package of [socle duality](tangent-socle.md). Write

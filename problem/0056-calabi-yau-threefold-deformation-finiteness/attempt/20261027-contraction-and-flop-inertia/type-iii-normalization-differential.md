@@ -2,6 +2,9 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: fifth-batch deductions under the actual smooth crepant contraction hypotheses, pending independent mathematical review. The proof retains the full conductor and makes no assertion that every numerical configuration below is realizable. The original deformation-finiteness problem remains open.
 
+
+**Sixth-batch strengthening.** [Hilbert scheme control](type-iii-hilbert-degeneration.md) improves the branch estimate to \(a_q\le\max(e_qm_i-2,0)\), proves \(z\ge r+2u\), and gives \(c_2E\ge8(g-1)+3r-4\eta+6u\ge-2-4\eta\). It also proves that the image is analytically unibranch and \(\operatorname{Supp}P=\operatorname{Supp}Z\) is exactly the inverse image of \(\operatorname{Sing}C\). Thus \(\eta=0\) forces a smooth image, excluding the hypothetical numerical remainder (D31) below. This note retains the foundational differential construction and its earlier weaker estimates.
+
 ## Result
 
 Keep the notation of [quadratic conductor](type-iii-quadratic-conductor.md) and [vertical conductor descent](type-iii-vertical-conductor.md). Thus
@@ -365,7 +368,7 @@ The converse \(Z=0\Rightarrow C\) smooth was already proved by vertical conducto
 \tag{D29}
 \]
 
-This is stronger than the preceding implication and the quadratic-flatness criterion. The local higher-exponent conic equations remain valid abstract hypersurface germs; the conclusion is that they cannot comprise the smooth-image projective contraction under all the retained ambient hypotheses. It does not follow from the local calculation that such a germ is forbidden over a smooth point of an otherwise singular global image curve.
+This is stronger than the preceding implication and the quadratic-flatness criterion. The local higher-exponent conic equations remain valid abstract hypersurface germs; the conclusion is that they cannot comprise the smooth-image projective contraction under all the retained ambient hypotheses. That local calculation alone did not forbid such a germ over a smooth point of an otherwise singular global image curve. The sixth-batch [Hilbert argument](type-iii-hilbert-degeneration.md) now does: the vertical conductor is supported exactly over singular image points.
 
 ## 6. Consequences and exact limits
 
@@ -396,9 +399,9 @@ E^3=10-6\delta.
 \tag{D32}
 \]
 
-These are necessary conditions, not an example or an exclusion of that configuration. Even the proved \(-8\) bound should not be silently substituted for the previously withdrawn universal \(-6\) claim.
+These were necessary conditions left by the fifth-batch estimate, not an example. The sixth-batch [Hilbert and compact-fiber proof](type-iii-hilbert-degeneration.md) excludes (D31): smooth analytic branches force the entire image to be smooth, with Chern bound \(-2\). The unrestricted universal \(-6\) claim remains unproved because arbitrary \(\eta(C)\) is still uncontrolled.
 
-If normalization is immersive in codimension one and \(c_2E<0\), then (D3) forces \(t=0\), \(z=0\) or \(2\), and \(c_2E=-4\) or \(-2\). Riemann--Hurwitz gives \(g=0,r=2\). The corresponding cubes are \(8-6\delta\) or \(7-6\delta\), so a positive-cube conclusion still requires control of the image singularity. In the smooth-image subcase the only negative pair remains \((E^3,c_2E)=(7,-2)\).
+If normalization is immersive in codimension one, then \(a=0\). The fifth-batch identity alone allowed \(c_2E=-4\) or \(-2\) when the Chern intersection was negative. The sixth-batch support equality now forces \(C\) to be smooth; its residual-zero bound gives \(z\ge r\). Thus the negative case has \(g=t=0\), \(r=z=2\), and the unique numerical pair \((E^3,c_2E)=(7,-2)\). The former \(-4\) alternative and its unresolved image defect are excluded in this immersive sector. This does not assert realization of that pair or a positive-cube theorem when \(a>0\).
 
 The unrestricted problem now includes bounding \(\eta(C)\) or the actual divisorial differential defect \(a\) for selected singular-image contractions. Neither has been bounded uniformly here. No claim about all prime divisors, mixed-sign flop paths, or universal deformation finiteness follows.
 

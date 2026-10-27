@@ -2,6 +2,9 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: fifth-batch proposed proof, pending independent mathematical review. The argument uses the full base scheme of the actual global polarization and the previously established quotient-index lemma. It closes the positive-normal remainder with smooth connected reductions in the retained common-point kernel setting. It does not prove that every Calabi--Yau threefold admits such a kernel or solve universal deformation finiteness.
 
+
+**Sixth-batch continuation.** The [general full-base theorem](tangent-full-base.md) now removes all smooth-support and local-planarity restrictions from the \(L^3\le98\) bounded/fibered conclusion in the actual kernel sector. The present ribbon proof remains an independent stronger \(b\le9\) result in its stated local case. [Planar full bases](tangent-planar-base.md) extends that stronger conclusion to bases nonreduced along every component.
+
 ## Result and exact hypotheses
 
 Retain the actual common-point source's canonical ample model

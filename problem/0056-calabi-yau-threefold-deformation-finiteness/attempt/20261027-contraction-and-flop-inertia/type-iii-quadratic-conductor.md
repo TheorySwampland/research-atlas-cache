@@ -6,6 +6,9 @@ Fourth-batch continuation: [vertical conductor descent](type-iii-vertical-conduc
 
 Fifth-batch continuation: [the normalization differential](type-iii-normalization-differential.md) gives \(c_2E=4(t-1)-2a+z\) and \(c_2E\ge8(g-1)-4\eta(C)\), removing the free section term from an actual lower bound. It also proves that a smooth entire image forces \(Z=0\). Thus the higher vertical exponents treated formally below are excluded in that global sector; the old formulas remain valid, with \(b=0\).
 
+
+**Sixth-batch strengthening.** The [Hilbert-degeneration theorem](type-iii-hilbert-degeneration.md) proves analytic unibranchness of every actual degree-two image and rules out vertical degeneration over all smooth image points, even when the global image is singular. It extends the differential estimate to \(c_2E\ge-2-4\eta(C)\); \(\eta=0\) forces the smooth-image case treated here.
+
 ## Result
 
 Let \(f:X\to Y\) be an actual primitive projective crepant type-III contraction from a smooth projective threefold with \(K_X\simeq\mathcal O_X\). Let \(E\) be its exceptional prime and \(C=f(E)_{\mathrm{red}}\) its integral image curve. This note treats **degree-two Stein type**: the normalization of the generic conic \(E_\eta\) has a quadratic constant-field extension of \(\mathbb C(C)\).
