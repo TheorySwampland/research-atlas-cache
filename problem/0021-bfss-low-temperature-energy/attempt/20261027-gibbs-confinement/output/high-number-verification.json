@@ -1,0 +1,31 @@
+{
+  "block": {
+    "largest_low_energy_subspace_dimension": 14,
+    "maximum_guarded_ritz_error_over_bound": 0.0004779938626408231,
+    "maximum_guarded_ritz_identity_residual": 1.466994171360111e-13,
+    "maximum_pinsker_ratio": 0.07140276997525768,
+    "maximum_relative_entropy_identity_residual": 2.531308496145357e-14,
+    "maximum_sylvester_relative_residual": 1.1201740111201755e-12,
+    "maximum_weighted_norm_over_bound": 0.9301488165986107,
+    "minimum_accretive_gap": 12.96835722917866,
+    "minimum_thermal_upper_bound_margin": 3.7050402967864215e-08,
+    "model_cases": 24,
+    "scope": "Positive block-band toy matrices, not BFSS matrices or rank data.",
+    "smallest_guard_tail_norm": 2.07268143734529e-06,
+    "thermal_cases": 72
+  },
+  "constant": {
+    "arithmetic": "exact fractions and integer ceilings",
+    "column_cases": 42,
+    "parameter_cases": 84
+  },
+  "numpy_version": "2.3.5",
+  "scope": "Normalization, constant and finite-matrix calibration; not an independent proof review, BFSS simulation, or coefficient evidence.",
+  "status": "pass",
+  "total_cases": 414,
+  "weight": {
+    "cases": 192,
+    "maximum_block_defect_over_bound": 0.4999993964792935,
+    "scope": "Finite-difference square-root weight; stable cosh-minus-one evaluation."
+  }
+}
