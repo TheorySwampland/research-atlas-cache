@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-28",
+  "cache_batch": 8,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "source_main_rechecked": true,
+  "previous_cache_batch_commit": "4f1a883aafd48a59d2c54bd15dbaafd6d7aad0c0",
+  "target_base_commit": "41a5df193447fd8d4e73c72265beb73a39cf6fb4",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "previous_attempt_blob_checked_at_target_base": "d8d60ec0cc5b7179e0333f46d16e18b3aa236084",
+  "source_dependencies": [
+    {
+      "path": "input/openai/threshold-bound-state/sections/02-algebra.tex",
+      "blob_sha": "23c3fbec0333dfa2ad593fafeb3d5e6c03f1e879",
+      "scope": "Canonical undeformed charge, scalar kinetic symbol, physical square and closed domain; no baseline eigenstate existence theorem used."
+    },
+    {
+      "path": "work/su3-zero-accumulation.md",
+      "blob_sha": "38798ac8d4b4950b1c30a151c8c34929851207d2",
+      "scope": "Equation (3), complete-band SU(3) first spatial moment. Used only for conditional atom exclusion, not for either finite truncation enclosure. Its numerical constant and proof chain remain unverified here."
+    }
+  ],
+  "cache_dependencies": [
+    {
+      "path": "work/charge-occupation-localization.md",
+      "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",
+      "scope": "Full Yukawa bound c_N and polynomial charge bound."
+    },
+    {
+      "path": "work/compact-charge-certificate.md",
+      "blob_sha": "d0991de7823cb6dc1a13fa5b0a9c62f0c1a50e84",
+      "scope": "Closed residual form, compactness, and square-root min-max Lipschitz bound; new spatial proof is independent of the prior occupation enclosure."
+    }
+  ],
+  "external_background": {
+    "citation": "Matthew J. Colbrook, Computing Spectral Measures and Spectral Types, Communications in Mathematical Physics 384 (2021), 433-501",
+    "doi": "10.1007/s00220-021-04072-4",
+    "scope": "Primary-source background on finite-section spectral computation, checked through journal metadata; no unproved external theorem replaces the displayed derivations."
+  },
+  "verification": {
+    "kind": "Internal analytical verification only; not independent review or formal proof verification.",
+    "checks": [
+      "Exact scalar IMS cancellation and kinetic symbol factor 1/2",
+      "Lipschitz cutoff, zero trace, and distinction between D(Q) and D(H_N)",
+      "Annular moment yielding the relative R^-4 spatial error",
+      "Full first-order reference low/high coupling and positive low-form coefficient",
+      "Convergent local finite lower enclosure at tau=0",
+      "Complete physical gauge and Clifford reference spaces",
+      "Higher min-max codimension and omitted reference spectrum",
+      "Whole-eigenspace first-moment injection and 128 versus 256 multiplicity",
+      "Continuous charge-energy mesh error and one-sided logical scope"
+    ],
+    "new_numerical_example": false,
+    "new_numerical_script": false,
+    "physical_matrix_evaluated": false,
+    "moment_constant_evaluated": false,
+    "actual_exclusion_interval_certified": false,
+    "new_positive_eigenvalue_certified": false,
+    "original_problem_resolved": false
+  }
+}
