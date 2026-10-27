@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-28",
+  "cache_batch": 4,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "previous_cache_batch_commit": "197c684e7719b8f6e2e40cc86aef35461e24ddb1",
+  "target_base_commit": "b389d0bec685a06896595bb4606e23d461e94962",
+  "target_previous_attempt_blob": "5a12ac4ef05de255de31e4069e82a6b736640c32",
+  "source_files": [
+    {
+      "path": "work/su3-central-weak-admission.md",
+      "blob_sha": "6c5ee0523e81c297391e61ca5a2807e34e7f3a64",
+      "use": "Full original cube, shifted compact charge correction, exact Gram and source admission. Re-read equations (1)-(15)."
+    },
+    {
+      "path": "work/su3-admitted-radiation-response.md",
+      "blob_sha": "e03433c822e7b99eb0b761d8911915e80fec599a",
+      "use": "Unchanged full source-response identity and coercive error budget."
+    },
+    {
+      "path": "work/su3-complete-singleton-radiation.md",
+      "blob_sha": "77b3b3f15ac23972a1c02bb4e2da6d77bc23f761",
+      "use": "Isometric complete coefficient-space wave operator, exact intertwining, reducing absolutely continuous range; not full scattering completeness."
+    }
+  ],
+  "cache_dependencies": [
+    "work/longitudinal-radiation-repair.md",
+    "work/longitudinal-admission-optimization.md",
+    "work/radiation-response-floor.md"
+  ],
+  "external_lead": {
+    "url": "https://arxiv.org/abs/2610.31353v1",
+    "title": "Endpoint weighted Fourier estimate with vanishing spherical trace",
+    "submitted": "2026-10-22",
+    "checked": "2026-10-28",
+    "inspection": "Primary-source abstract only; full proof not inspected.",
+    "used_in_proof": false,
+    "scope_boundary": "Requires exact vanishing spherical restriction. Our envelopes have only a directional Fourier zero, so curvature is estimated directly and the external theorem is not invoked."
+  },
+  "verification": {
+    "executed_command": "UV_CACHE_DIR=/tmp/bfss-0069-uv-cache uv run --offline python script/check-zero-average.py",
+    "script": "script/check-zero-average.py",
+    "script_blob_sha": "05469f98348ce913f9ec9e5fee2b1f25b680730c",
+    "output": "output/zero-average-certificate.json",
+    "output_blob_sha": "3b93dc742888b71dcde9bdc211ed9e6676a23fb2",
+    "arithmetic_passed": true,
+    "previous_aspect_ratio_margins_recomputed": true,
+    "independent_analytic_review": false,
+    "inherited_physics_audit": false,
+    "bfss_numerical_eigenvalue_computation": false,
+    "physical_comparison_bound_proved": false
+  },
+  "evidence_policy": "The free Fourier bound and positive spectral decompositions are proved directly. Transfer to the full physical radiation component and source admission is conditional on the explicitly named inherited research estimates. No higher-rank point-spectrum conclusion is claimed."
+}
