@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: seventh-batch synthesis of the retained [full-base theorem](tangent-full-base.md) with established boundedness results. The boundedness inputs below are external theorems, not new claims of this attempt. The new application includes all smooth parameter threefolds \(Y\) satisfying the full retained actual nodal codimension-two common-point kernel package. It does not supply such a kernel for an arbitrary Calabi--Yau threefold.
 
+Eighth-batch continuation: [deformation invariance of the nef-big spectrum](deformation-nef-spectrum.md) proves that this entire bounded parameter sector has bounded saturation under the exact smooth deformation relation. The nonfibered supplied bound \(L^3\le98\), and its \((L^3,c_2L)\) pair, propagate unchanged. Separately, [the transposed-kernel theorem](tangent-source-birational.md) proves birational boundedness of the original sources whenever the supplied \(b\le49\). That source result does not yet give boundedness or deformation finiteness, and does not cover fibered parameters with unbounded supplied \(L^3\).
+
 ## The conditional conclusion
 
 Let \(\mathcal C\) denote the exact class in [the specified problem][problem]: smooth connected complex projective threefolds with

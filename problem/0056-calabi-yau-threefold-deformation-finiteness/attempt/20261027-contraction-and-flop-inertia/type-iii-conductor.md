@@ -6,6 +6,8 @@ Third-batch continuation: [quadratic conductor](type-iii-quadratic-conductor.md)
 
 Seventh-batch continuation: the [critical-Hilbert proof](type-iii-smooth-image.md) closes the degree-two singular-image sector: \(C\) is smooth, its vertical conductor vanishes, and \(c_2E\ge-2\). The degree-one conductor formula and its unresolved higher-type deficit below remain unchanged; no universal all-prime estimate is inferred.
 
+Eighth-batch continuation: [the degree-one conic-normalization theorem](type-iii-conic-normalization.md) strengthens the vertical square budget. Minimality forces all coefficients to be one; the conductor is pulled back from the normalized base, the normalized surface is Du Val, and it is a flat Gorenstein conic bundle. The residual integer is its discriminant degree. This classifies the normalization and leaves the higher-type gluing to the image curve as the remaining degree-one issue.
+
 ## Goal and source boundary
 
 The pinned source is `ACACIA0047/calabi-yau-threefold`, commit `8fd695b4692cba500887221f9a827c61d0c0cb93`, unit `research/calabi-yau-threefold-deformation-finiteness`.

@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Status: new conditional continuation of the pinned source's prime-free Hessian-gap theorem; full proof below, independent review pending. The original deformation-finiteness proposition remains unresolved.
 
+Eighth-batch deformation consequence: [the nef-big spectrum theorem](deformation-nef-spectrum.md) shows that a seed with \(c_2E>0\) for every prime has trivial **small Wilson group** and the full generic nef cone. Under compatible common-generic markings, every smooth deformation has nef cone contained in that of the seed. Consequently absence of a nonzero rational nef Chern-zero class persists throughout its specified smooth deformation class. This uses the deformation action; it does not trivialize the actual flop markings or strengthen the path estimates below without an additional selector argument.
+
 ## Result
 
 The preceding bounded-depth theorem counts every flop. Its proof can be strengthened to count only the independent directions of flops that have **negative intersection with the eventual exceptional prime**. All other flops may be arbitrarily numerous and may span the entire numerical curve space.

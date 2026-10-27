@@ -10,6 +10,8 @@ Fifth-batch refinement: the [normalization differential](type-iii-normalization-
 
 Seventh-batch refinement: the [smooth-image theorem](type-iii-smooth-image.md) closes the degree-two singular-image sector and gives \(c_2E\ge-2\). The degree-two section below now forces marked-norm escape along accumulating endpoints without a separate bound on image-branch multiplicities. The degree-one estimates retain their conductor terms.
 
+Eighth-batch refinement: [canonical conic normalization](type-iii-conic-normalization.md) identifies the degree-one endpoint terms with an intrinsic whole-fiber conductor and discriminant. The exact substitution is (CF20) below. The [deformation-spectrum theorem](deformation-nef-spectrum.md) also isolates a sufficient ordinary-model target: a uniform nef-big cube on any one smooth deformation representative of each output would suffice. Marked-norm escape has not yet produced that selector.
+
 ## Result
 
 The normalization formula supplies a Chern lower bound in a singular-image sector where the earlier universal bound is unavailable. Combining it with the signed-inertia theorem gives a quantitative alternative: divisorial endpoint walls approaching the seed null class require either unbounded marked flop-curve norm or growing singularity defect of the endpoint image curve.
@@ -130,7 +132,7 @@ c_k\ge4(g-1)-4\mathcal D(C)+2n,
 \tag{CF10}
 \]
 
-where \(c_p\) is the normalized curve-conductor colength and \(n\ge0\) is the unit-coefficient count in its ruled resolution. It is unrelated to the flop multiplicities.
+where \(c_p\) is the normalized curve-conductor colength and \(n\ge0\) is the unit-coefficient count in its ruled resolution. By [canonical conic normalization](type-iii-conic-normalization.md), it is exactly the degree of the normalized conic-bundle discriminant. It is unrelated to the flop multiplicities.
 
 Substitution into (CF6)–(CF7) sharpens (CF3) to
 
@@ -221,6 +223,27 @@ For an accumulating sequence of the specified endpoint walls, the seed null-wall
 There is no remaining image-multiplicity alternative in this degree-two sector: the actual image is smooth. The conclusion still requires the positive uniform spectral charge and every other seed/path hypothesis; it is not a bound on all marked flops.
 
 The proof is the signed Chern-drop calculation with the new exact endpoint formula. It does not replace the degree-one deficit \(\mathcal D(C)\) in (CF10), and does not transfer (CF13) to degree two: that Euler identity has an extra cover-genus term. Du Val seeds cannot reach a degree-two endpoint along these nonpositive paths.
+
+## Exact geometric degree-one budget and the selection target
+
+Return to the degree-one endpoint hypotheses, keeping every seed, nonpositive simple-path and positive spectral-charge assumption. The [canonical conic theorem](type-iii-conic-normalization.md) gives the intrinsic divisors \(Z\) and \(\Delta\) on the normalized image base and the exact identity
+
+\[
+c_k=4(g-1)-12\delta(C)+8\deg Z+2\deg\Delta.
+\]
+
+Substitution into (CF6)--(CF7) yields
+
+\[
+\boxed{
+M^2\frac{c+4-4g+12\delta(C)-8\deg Z-2\deg\Delta}{h}
+\ge\frac{2(R_F-2)\varepsilon}{C_*}.}
+\tag{CF20}
+\]
+
+Thus the endpoint loss has two specified compensating terms. The local inequality (O23) in that note would make each conductor contribution nonnegative, but it is not proved. In particular, a smooth normalized conic may map with degree two onto its ambient image without contributing to \(\Delta\); a discriminant count alone does not close the gap.
+
+The [deformation-spectrum theorem](deformation-nef-spectrum.md) supplies a separate sufficient target for ordinary outputs: within a fixed birational class, it is enough to obtain one uniform nef-big cube on some smooth deformation representative of each output. The same cube then exists on the output itself, and boundedness plus Szendrői's fixed-birational-class theorem gives finitely many ordinary isomorphism classes. This changes neither (CF20) nor the marked path hypotheses. None of the norm-escape estimates currently supplies that cube bound, and finiteness of all markings is a stronger statement already obstructed in the unrestricted Schoen sector.
 
 ## Boundary
 
