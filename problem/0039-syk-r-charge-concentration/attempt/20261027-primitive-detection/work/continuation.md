@@ -1,6 +1,6 @@
-# Continuation after the seventh batch
+# Continuation after the eighth batch
 
-Updated: 2026-10-28 (Asia/Shanghai). The full all-odd-$q$, all-$N$ RC proposition remains unresolved. No new complete RC parameter range is claimed. This handoff gives the actual remaining maps after the highest primitive reduction, fixed-multiplier completion, sharp ambient strong Lefschetz theorem, primitive Frobenius nondegeneracy, and smaller double-collision reduction.
+Updated: 2026-10-28 (Asia/Shanghai). The full all-odd-$q$, all-$N$ RC proposition remains unresolved. No new complete RC parameter range is claimed. This handoff gives the actual remaining maps after the exact raw kernel covariant, positive Schur-Q detection, complete ambient forced-kernel calculation, actual cluster-coefficient maximal ranks and critical annihilator graph.
 
 ## 1. Actual four-coefficient levelness
 
@@ -86,7 +86,9 @@ R_\eta:X\longrightarrow P_L^{2s+2}W,\qquad
 a\longmapsto\pi(\eta\wedge a).
 $$
 
-The same note proves $\dim\ker R_\eta=1$ generically. Its generic two-form pencil has a free rank-one polynomial kernel module whose primitive generator degree is $d\ge s$. Thus the raw pencil has no degree-one kernel for $s\ge2$. This follows from the actual weighted-lowering transpose, a UFD kernel argument, symplectic equivariance and the highest weight bound. It does not prove $d=s$.
+The same note proves $\dim\ker R_\eta=1$ generically. The [new kernel covariant theorem](pencil-kernel-covariant.md) now determines the primitive polynomial generator explicitly and gives the exact degree $d=2s$. Its specified singular nonsymmetric Jack polynomial satisfies the actual Boolean multiplication equation by a proved Dunkl product identity; matrix powers and Pfaffian invariants give a polynomial symplectic extension. The diagonal and global gcd-one statements are proved.
+
+Thus the generic raw pencil has kernel module $\mathbb C[x,y](-2s)$ and degree-$m$ kernel dimension $\max(m-2s+1,0)$. For every $m<2s$ the raw source map is injective. The next quotient question is an intersection of its actual image with the actual eliminated section image; the raw dimension calculation does not establish that intersection vanishes.
 
 The next task must control the effect of the actual quotient and the fixed higher-critical contributions. The raw statement alone is insufficient. An alternative is to retain the earlier quotient by $P_1$ only, which has a larger residual source but leaves the full critical coefficient pair independent. Both quotient constructions are exact; their available independent parameters differ.
 
@@ -122,9 +124,24 @@ $$
 
 The determinant target remains $c_p\ne0$ for every $p\ge2$.
 
-### Ambient maximal rank is settled; primitive transversality is not
+### The ambient forced kernel is exact
 
 The [sharp strong Lefschetz theorem](projected-power-strong-lefschetz.md) proves that, for $a\ge1$, $N\ge3a-1$ and generic actual $g=\pi_a(W^a)$, every $g^k:(T_N)_r\to(T_N)_{r+ka}$ has maximal rank. A single $a+(N-a)$ two-cluster witness works for all powers and degrees, using feasible positive rectangular Schur minors. The threshold is sharp: if $2a\le N\le3a-2$, the primitive string gives a nonzero $L^{N-2a+1}$ kernel in the injection range for every $g\in P_a$.
+
+The [new forced-kernel theorem](projected-power-forced-kernel.md) determines exactly what happens below the threshold and after multiplication by $L$. For every $N\ge2a$, put $M=N-2a+1$ and $\alpha=M-c$, where $0\le c<M$. Then
+
+$$
+\ker(L^cg|_{T_r})=L^\alpha T_{r-\alpha}
+\quad(2r+a+c\le N),
+$$
+
+$$
+\operatorname{im}(L^cg|_{T_r})=
+\ker(L^\alpha|_{T_{r+a+c}})
+\quad(2r+a+c\ge N)
+$$
+
+for generic actual weights. These are precisely the kernel and image restrictions forced by primitivity. Every $L^cg^k$ with $k\ge2$ has ambient maximal rank for all $N\ge2a$, so the previous threshold is solely a first-power obstruction.
 
 At $N=3p-1$, the ambient map $g:T_p\to T_{2p}$ is therefore generically surjective, with kernel dimension $\dim P_p$. The original target is still
 
@@ -148,6 +165,31 @@ $$
 $$
 
 follows because $W^{p-1}-g_{p-1}$ is divisible by $L$ and multiplication by $W$ preserves that ideal. It supplies no factorization of the original multiplication map through an invertible operator: the last primitive projection changes the multiplier, and its effect on products is still to be controlled.
+
+### The critical ambient annihilator is a known graph
+
+For $h=\pi_p(W^p)$ on $T_{3p-1}$, the new theorem gives
+
+$$
+\ker(Lh:T_{p-1}\to T_{2p})=\mathbb CL^{p-1},\qquad
+\operatorname{im}(Lh)=\{x:[z_{[3p-1]}]xL^{p-1}=0\}.
+$$
+
+The image is a fixed hyperplane. The [cluster coefficient note](projected-power-cluster-coefficient.md) deduces
+
+$$
+0\to\mathbb CL^p\to\operatorname{Ann}_p(h)
+\xrightarrow{\pi_p}h^\perp\to0.
+$$
+
+Thus the only $L$-divisible annihilator branch is the fixed line $\mathbb CL^p$, and the primitive projection of the full annihilator is exactly $h^\perp$. Its graph is specified by
+
+$$
+\Theta_h:h^\perp\to T_{p-1}/\mathbb CL^{p-1},
+\qquad Lh\,\Theta_h(k)=hk.
+$$
+
+The quotient inverse defining $\Theta_h$ is independently proved to exist. The original primitive kernel is exactly $\ker\Theta_h$, so proving this slope invertible is another exact version of the unresolved determinant target. This description does not itself prove invertibility.
 
 ### The exact double-collision square operator
 
@@ -224,6 +266,21 @@ Thus $\mathcal T_H$ is invertible exactly when $M_+$ is injective, $M_-$ is surj
 
 The splitting $GV\oplus f_BQ$ is independently proved and uses no critical diagonal rank. It does not identify the old even image with $f_BQ$. The remaining weights appear jointly in $G,H,P_G,R_G$ and cannot be varied independently. No truncated Schur-complement claim is used.
 
+The [new cluster coefficient theorem](projected-power-cluster-coefficient.md) proves all-power ambient maximal rank for the actual $H=S_{a,p}(W^p)$ at every nonempty zero-weight cluster for which $|B|\ge p$. At a pair collision, it also proves the corresponding assertion for the actual $f_B^2H$. The restrictions to $P_q$ and $E=\ker f_B^3$ remain separate: the special two-cluster witness has an explicitly computed odd kernel and, for $p\ge3$, odd cokernel dimension at least $p-2$.
+
+There is now an exact common-weight deformation that leaves the known inverse fixed. With
+$\mathscr R=\sum w_i-\sum w_i^2\partial_{w_i}$, the note derives
+
+$$
+H=\pi_{q+1}W^{q+1}
++\frac{2(q+1)}{q(q+2)}L\mathscr RG
++\frac{q}{(q+2)^2(q+3)}L^2\mathscr R^2J,\qquad
+J=\pi_{q-1}W^{q-1}.
+$$
+
+All B-weight translation $w\mapsto w+t$ fixes $G,J,P_G,R_G$ and makes $H$ quadratic, with leading coefficient
+$q(q+1)L^2J/[(q+2)(q+3)]$. The first three rows of $\mathcal T_H(t)$ have degree at most two, and the last row degree at most four. Their leading blocks can be singular, so controlling the coupled lower coefficients remains necessary. The note supplies the full linear and quadratic coefficients; no independent variation of $H,G,J$ is permitted.
+
 ### What remains useful from the higher-order route
 
 The [generic weighted-lowering theorem](weighted-lowering-generic.md) gives exact ranks for every $f_w^k:P_j(T_N)\to P_{j-k}(T_N)$, by the actual quotient duality and the published Cox–Nagata tree count. The kernel is a confined-walk count, with an explicit reflection sum; surjectivity holds for $N\ge3j-k$ and the adjacent defect is one. This is generic, not all-distinct.
@@ -292,9 +349,47 @@ $3+2[K(K+1)(K+2)/3+K-10]$. Source-string propagation and distinct-weight evaluat
 
 Different fixed $Q$ sectors at the same degree are not known jointly independent. Their dimensions must not be added. The new even sector contains the old subdiscriminant sector, so those counts also must not be added.
 
+### Positive compression gives a large independent mixed space
+
+The [odd compression theorem](projected-power-odd-compression.md) identifies the actual stable operator as
+
+$$
+\mathcal T_n=\sum_{r=0}^n
+\binom{2n}{r}^{-1}M_{e_r[2X]}h_r^\perp.
+$$
+
+On $\Gamma=\mathbb C[p_1,p_3,\ldots]$, project away the even power sums and use the positive norm $\langle p_\lambda,p_\mu\rangle_\Gamma=\delta_{\lambda\mu}2^{-\ell(\lambda)}z_\lambda$. The actual compressed quadratic form is
+
+$$
+\langle F,\rho\mathcal T_nF\rangle_\Gamma
+=\sum_{r=0}^n\binom{2n}{r}^{-1}\|h_r^\perp F\|_\Gamma^2
+\ge\|F\|_\Gamma^2.
+$$
+
+A Hall test with $G=\sigma_{1/2}F$ controls the kernel of finite-variable evaluation. Here $\sigma_2$ duplicates the alphabet and is not ordinary variable scaling. The resulting actual source space
+
+$$
+\mathcal A_n=
+\operatorname{span}\{\operatorname{ev}_{n+1}\sigma_2Q_\lambda:
+\lambda\text{ strict},\ \lambda_1+\lambda_2\le n\}
+$$
+
+is jointly injected. Its dimension is $2^{M+1}-1$ for $n=2M$ and $3\cdot2^M-1$ for $n=2M+1$. The theorem includes arbitrary mixtures within this whole displayed space, rather than one fixed centered multiplier.
+
+An explicit single-degree family has degree $r_0(2h_0+1)$ and dimension at least $\binom{h_0}{r_0}\ge2^{h_0}/(h_0+1)$, where $h_0=\lfloor n/4\rfloor$, $r_0=\lfloor h_0/2\rfloor$. These are general source vectors, not claimed highest vectors.
+
+For any detected $U\subseteq V_d$, $d\le D/2$, the new legitimate lift
+
+$$
+\mathcal L_{j,d}=f^{j-d}(e^{j-d}f^{j-d}|_{V_d})^{-1},
+\qquad d\le j\le D-d,
+$$
+
+preserves injectivity by derivative covariance. It gives a graded injective space of dimension $(D-2d+1)\dim U$, without claiming that space is an SL2 submodule. The exact degree enumerator and the safe degreewise maximum rule are in the note. Neither different lifts with overlapping degrees nor the old centered families are added without a joint-independence proof.
+
 ### The remaining fixed-operator target
 
-Every nonzero kernel contains a translation-invariant highest vector. The remaining problem is injection on highest spaces outside the proved fixed-multiplier spans, including possible relations mixing different multiplier sectors. The next proof could extend the collision-capacity triangle to such mixed families or identify a genuine highest kernel. Neither an entire highest-weight space nor the full rectangle source is certified by the current monomial theorem.
+Every nonzero kernel contains a translation-invariant highest vector. The remaining problem is injection on highest spaces outside the proved fixed-multiplier spans, including possible relations mixing different multiplier sectors. The new odd compression supplies a different large detected space, but centering introduces even modes and does not commute with that compression. It is not a proof of the missing highest-space statement. A next proof could control those even modes, identify a Hall test for a larger admissible space, or extend the earlier collision-capacity triangle. Neither the full highest-weight space nor the full rectangle source is certified.
 
 The [ordinary-symmetrization obstruction](rectangle-symmetrization-obstruction.md) remains: the complete actual covariant family does not factor through ordinary symmetric multiplication. A faithful centered restriction is known, but no invertible comparison with the actual moment contraction is established. An abstract Hermite isomorphism or unproved Jack diagonalization does not supply that map.
 
@@ -302,6 +397,6 @@ The [ordinary-symmetrization obstruction](rectangle-symmetrization-obstruction.m
 
 All new results are general-parameter proofs. No finite $(q,N)$ enumeration, numerical rank certificate or finite exterior-matrix search was used. The repeated alphabets, finite symbolic sums and invariant-sector decompositions are analytic proof constructions.
 
-The only adopted external rank theorem remains the published Sturmfels–Xu Cox–Nagata result recorded in [source.md](../source.md) and [the generic lowering note](weighted-lowering-generic.md). The new raw two-form corank and exact power-family kernel use it explicitly. The strong Lefschetz and primitive Frobenius proofs are direct and independent of that external rank theorem.
+The adopted external inputs are recorded in [source.md](../source.md). The published Sturmfels–Xu Cox–Nagata theorem still supplies the established generic weighted-lowering rank and raw corank one. The new exact raw covariant additionally uses two explicitly specialized singular-polynomial statements of Dunkl. Standard Schur-P/Q basis and dominance facts identify the explicit positive-compression source basis. The actual polynomial extension, Hall test, degree lifting, forced-kernel calculation and common-weight identities are proved here.
 
-The [existing scalar check](../check/identity.py) and [second-normal coefficient check](../check/second_normal.py), with their saved outputs, were not rerun in this batch because their inputs did not change. New actual-map steps were checked where they changed the conclusion. Further work should prioritize the displayed remaining maps over repeating settled input checks.
+The [existing scalar check](../check/identity.py) and [second-normal coefficient check](../check/second_normal.py), with their saved outputs, were not rerun because their inputs did not change. New actual-map steps and the newly adopted primary statements were checked where they changed the conclusion. Further work should prioritize the displayed remaining maps over repeating settled input checks.

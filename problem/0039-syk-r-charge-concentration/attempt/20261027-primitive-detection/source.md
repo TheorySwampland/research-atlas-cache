@@ -146,3 +146,31 @@ No new external theorem is adopted. The top primitive note's raw two-form corank
 Checks were confined to new or changed steps: the truncated critical transport and coefficient independence; the primitive covariant's UFD saturation and weight lower bound; integer-multiplicity interpolation and the exact pure-term coefficient; the Schur minor's feasible row interval and sharp threshold; primitive Frobenius noncancellation; the actual double-collision source lift and exact sequences; and the sector-to-lowering duality in the structured power family. Existing symbolic scripts and unchanged inherited statements were not subjected to a new independent verification cycle.
 
 The new full Boolean rank theorem is not promoted to primitive transversality. The raw two-form pencil is not promoted through the dependent quotient. Different fixed multiplier sectors are not added without an independence proof. The structured-power kernel is not treated as a counterexample in the full coefficient space. No finite parameter enumeration or numerical rank certificate was used. The source remains read-only, writes remain confined to this attempt, and full RC, the actual degree-one quotient map and the critical determinant scalar remain unresolved.
+
+## Eighth batch: 2026-10-28
+
+The preceding seventh batch was published as [9c17984b68300f30ff6a910ba649dd9581725181](https://github.com/ACACIA0047/research-cache/commit/9c17984b68300f30ff6a910ba649dd9581725181). At the start of this batch, target main was 771db50e44079d989246c114421a465ff6142ef7; the complete attempt subtree was unchanged from that publication. Source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY and current continuation were read before research.
+
+This batch adds four complete proof notes:
+
+- [Exact kernel covariant](work/pencil-kernel-covariant.md): constructs the actual raw two-form kernel from a specified singular nonsymmetric Jack polynomial, proves the Boolean multiplication equation, extends it polynomially to the full symplectic coefficient space, and proves gcd one. The generic raw pencil's unique right minimal index is exactly $2s$, with its entire graded kernel dimension determined.
+- [Forced kernel](work/projected-power-forced-kernel.md): for every $N\ge2a$, computes the exact generic first-power kernel or image forced by $L^{N-2a+1}g=0$, including multiplication by $L^c$. Every second and higher power $L^cg^k$ has ambient maximal rank, even below the first-power strong Lefschetz threshold.
+- [Actual cluster coefficient](work/projected-power-cluster-coefficient.md): proves all-power ambient maximal rank of the actual filtered coefficient $H$, derives the precise common-weight $H,G,J$ identities, and fixes the primitive inverse along common translation. It also proves the corresponding result for $f_B^2H$ and identifies the critical ambient annihilator as an exact graph over $h^\perp$.
+- [Odd compression](work/projected-power-odd-compression.md): derives a positive Hermitian compression of the actual rectangle operator, then uses Hall orthogonality to handle finite-variable evaluation beyond the stable degree range. It jointly detects an explicit Schur-Q source space of dimension exponential in $n$, including a specified single-degree exponential-size family. General detected vectors are lifted by a proved inverse-Lefschetz construction, not an unsupported highest-weight assertion.
+
+### Newly adopted primary input
+
+The kernel-covariant proof adopts the following two precise inputs:
+
+- C. F. Dunkl, [Singular polynomials for the symmetric groups, arXiv:math/0403277v1](https://arxiv.org/pdf/math/0403277), Proposition 4, Proposition 8 and the equal-entry symmetry in Section 4. With $N=3s+1$, $\mu=2s+1$, $m=2$, their regular singular polynomial indexed by $(2^s,0^{2s+1})$ has the required two-row orbit. The strict gcd inequality is checked explicitly in the new note.
+- C. F. Dunkl, [Singular polynomials and modules for the symmetric groups, arXiv:math/0501494v1](https://arxiv.org/pdf/math/0501494), Theorem 2. Its necessary divisibility condition at reduced parameter $-1/(s+1)$ excludes the adjacent two-row type. This is used only after deriving the actual multiplication/Dunkl identity.
+
+The positive-compression note uses the standard Schur-P/Q basis, normalization and dominance expansion explicitly stated in Z. Hamaker, E. Marberg and B. Pawlowski, [Schur P-positivity and involution Stanley symmetric functions, arXiv:1701.02824v4](https://arxiv.org/html/1701.02824v4), introduction, Section 2.4 and the proof of Corollary 4.42. S. Okada, [Pfaffian Formulas and Schur Q-Function Identities, arXiv:1706.01029v1](https://arxiv.org/html/1706.01029v1), Theorem 4.1, gives the standard one-row generating series and Pfaffian construction. No rank or positivity theorem for the present operator is imported from either paper.
+
+The primary texts and the stated theorem locations were inspected. The existing generic-corank-one theorem, with its earlier Cox–Nagata dependency, is retained as an input rather than independently re-proved. All actual-map identifications, polynomial extensions, positivity and finite-variable tests, rank formulas and same-weight identities are supplied in the new notes.
+
+### Scope and validation
+
+The new calculations retain the actual projectors, source constraints and shared coefficients. The raw kernel covariant does not prove the quotient-image intersection zero. Ambient maximal rank of $H$ is not transferred to its primitive or $\ker f_B^3$ restrictions. The annihilator graph description does not establish invertibility of its slope. The Schur-Q vectors are not called highest-weight vectors, and overlapping detected degree spaces are combined only by taking a certified maximum.
+
+No finite physical parameter instance, numerical rank certificate or parameter enumeration was used. The symbolic coefficient prefixes, partition formulas and pairing identities are general constructions. Existing scalar checks were not rerun without changed premises. Publication remains within this attempt and preserves concurrent destination commits. Full RC, the actual quotient degree-one map, the critical determinant scalar and the reduced double-collision inverse remain unresolved.

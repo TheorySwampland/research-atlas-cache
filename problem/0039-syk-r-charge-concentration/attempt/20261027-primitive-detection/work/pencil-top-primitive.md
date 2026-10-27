@@ -508,3 +508,7 @@ The second theorem treats the actual product supplied by the still independent p
 It does not prove the full pencil has no degree-one kernel. The remaining two source projections are independent vectors in a single irreducible representation $P_L^{2s}W$. The higher critical coefficients and the new quotient remain coupled, while only the primitive two-form coefficient pair is independently free after fixing the new quotient.
 
 Four-coefficient levelness and the full RC proposition remain unresolved. No new complete RC parameter range follows from the theorem alone.
+
+## Follow-up
+
+The [eighth-batch kernel covariant](pencil-kernel-covariant.md) determines the unspecified degree in Section 8 exactly: $d=2s$. It constructs a primitive global polynomial generator using a specified singular nonsymmetric Jack polynomial, proves its actual Boolean multiplication equation, and extends it polynomially to all primitive symplectic two-forms. The actual quotient and fixed higher-critical contributions remain outside that raw-pencil theorem.

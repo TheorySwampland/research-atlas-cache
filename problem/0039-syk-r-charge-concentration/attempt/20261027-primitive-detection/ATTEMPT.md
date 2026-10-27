@@ -2,8 +2,8 @@
 
 - **目标：** 判定 [Physics Atlas #39 的完整 RC 命题](../../problem.md)，保留所有奇数 $q\ge3$、所有 $N\ge q$ 和完整复系数空间的量词。
 - **路线：** 接续只读源单元的四系数 primitive 检测与投影幂行列式；优先一般性证明。
-- **状态：** 已推进七批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
-- **一句话结论：** 实际 pencil 的剩余一次核已缩减到唯一最高 primitive 源中的独立向量对；固定算子的纯二次中心量幂和固定中心乘子族已纳入联合单射。投影幂获得精确的强 Lefschetz 阈值、primitive Frobenius 非退化定理，以及更小的双碰撞等价方阵。完整商后一次核、方阵可逆性、行列式与 RC 仍未解决。
+- **状态：** 已推进八批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
+- **一句话结论：** raw 二形式 pencil 的最小核次数已精确确定为 $2s$；固定算子的正定压缩检测了一个按参数指数增长的 Schur-Q 空间。投影幂的被迫环境核、较高幂的最大秩、实际簇系数的全部幂及临界环境核的图像结构均已明确。实际商后一次核、双碰撞方阵可逆性、临界行列式与完整 RC 仍未解决。
 
 ## Provenance
 
@@ -44,6 +44,11 @@
 - [强 Lefschetz 阈值](work/projected-power-strong-lefschetz.md)：实际 degree-$a$ projected power 在 $N\ge3a-1$ 时全部幂均具有最大秩；$2a\le N\le3a-2$ 时任何 primitive 元都不可能具有此性质。临界 primitive 子空间与乘法核的交仍未确定。
 - [Primitive Frobenius 与双碰撞方阵](work/projected-power-primitive-frobenius.md)：证明一般 primitive Frobenius 形式非退化、精确直和分解，以及消去整个 odd source 后的更小方阵与原三项碰撞判据等价。
 - [辛二形式幂的精确核](work/symplectic-power-kernel.md)：单个二形式的 $s$ 次幂作为临界系数时，generic 核维数恰为 $\binom{6s+2}{2s-2}$；这是该受限构造族的障碍，不是完整临界系数空间的反例。
+
+- [精确核协变](work/pencil-kernel-covariant.md)：由明确的 singular nonsymmetric Jack polynomial 构造实际 Boolean 核，再以多项式方式延拓到完整辛二形式空间；raw pencil 的唯一 right minimal index 恰为 $2s$。
+- [投影幂的被迫核](work/projected-power-forced-kernel.md)：对所有 $N\ge2a$ 精确计算 $L^cg$ 的 generic 核或像；所有二次及更高幂的 $L^cg^k$ 均具有环境最大秩。
+- [实际簇系数与同权重平移](work/projected-power-cluster-coefficient.md)：证明实际 $H$ 及 $f_B^2H$ 的全幂最大秩，保留 $H,G,J$ 的同一权重关系；给出临界环境 annihilator 向 $h^\perp$ 的精确正合列及剩余图像斜率。
+- [奇次幂和的正定压缩](work/projected-power-odd-compression.md)：通过实际有限变量评价与 Hall 配对，证明受限 duplicated Schur-Q 族的联合单射；给出随参数指数增长的检测空间和合法的次数提升，明确不将这些向量称为最高权向量。
 
 下一步的精确目标、依赖关系及已排除的方法见 [continuation.md](work/continuation.md)。
 

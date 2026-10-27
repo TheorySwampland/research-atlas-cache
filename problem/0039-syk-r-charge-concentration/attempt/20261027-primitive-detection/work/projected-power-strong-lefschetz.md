@@ -234,3 +234,7 @@ $$
 $$
 
 The two-cluster witness proves ambient maximal rank but does not satisfy this additional primitive transversality. Nothing here determines the critical determinant scalar.
+
+## Follow-up
+
+The [eighth-batch forced-kernel theorem](projected-power-forced-kernel.md) removes the threshold for second and higher powers: all $L^cg^k$ with $k\ge2$ have generic maximal rank for every $N\ge2a$. For the first power, it determines the exact kernel forced by primitivity below the threshold, and more generally the kernel or image of each $L^cg$. These remain ambient statements; the critical primitive intersection is still open.

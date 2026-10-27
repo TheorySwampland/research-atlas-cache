@@ -1,8 +1,8 @@
 # Result
 
-Updated: 2026-10-28 (Asia/Shanghai). Seven batches: Cartan defect, actual symplectic-line maps, and projected powers.
+Updated: 2026-10-28 (Asia/Shanghai). Eight batches: Cartan defect, actual symplectic-line maps, and projected powers.
 
-**The exact all-$q$, all-$N$ RC proposition remains neither proved nor refuted. No new complete RC range is claimed.** The results below advance two intermediate routes by general arguments. The Cartan and bundle consequences retain the source's explicitly identified top-injection hypothesis. The latest batch confines the actual pencil's remaining degree-one test to one highest primitive source, completes fixed-multiplier sectors for the rectangle operator, proves a sharp ambient strong Lefschetz threshold and primitive Frobenius nondegeneracy, and reduces the double collision to a smaller square map.
+**The exact all-$q$, all-$N$ RC proposition remains neither proved nor refuted. No new complete RC range is claimed.** The results below advance two intermediate routes by general arguments. The Cartan and bundle consequences retain the source's explicitly identified top-injection hypothesis. The latest batch determines the raw two-form pencil's minimal kernel degree exactly, detects an exponential-size Schur-Q source space by a positive compression, computes the entire ambient defect forced by primitivity, and proves ambient maximal ranks for the actual cluster coefficient while retaining its common-weight constraints.
 
 ## Proof-status map
 
@@ -16,15 +16,16 @@ Updated: 2026-10-28 (Asia/Shanghai). Seven batches: Cartan defect, actual symple
 | Projected-power two-cluster kernel, for every $p\ge2$ | Exact kernel and generic rank lower bound | Full determinant scalar $c_p$ remains unknown |
 | First normal map at every admissible two-cluster split | Complete map and exact generic rank proved; always singular | Positive first-order rank gains leave residual kernel |
 | Comparison with every unperturbed two-cluster bound | Strictly stronger generic bound for every $p\ge2$ | Full determinant remains unresolved |
-| Rectangle-mode action | Exact fixed operator; low and reflected high bands; completed pure and non-pure monomial sectors for each fixed centered multiplier; full generated SL2 strings and explicit exponential-in-square-root multiplicity at even and odd degrees | Joint independence across arbitrary different fixed multipliers and undetected highest-weight spaces remain open |
+| Rectangle-mode action | Exact fixed operator, completed fixed-multiplier sectors, and a positive Hall-test detecting a duplicated Schur-Q space of dimension exponential in $n=p-1$, including an explicit single-degree exponential-size family | The new Schur-Q vectors are not claimed highest; full rectangle injection and mixed relations outside the proved spaces remain open |
 | Critical even channel | Two generic actual coefficients detect every source before quotienting; complete common detection now also holds after the actual shared-base quotient | Independent critical-pair degree-one test remains open |
 | Actual base quotient | Complete common constant-kernel vanishing; every pencil member injects the full noncritical source and every lower critical Lefschetz layer | Remaining degree-one projections must be independent in the single highest primitive source; their actual quotient map is unproved |
-| Raw primitive two-form pencil | Generic rank-one polynomial kernel module generated in a degree $d\ge s$; no degree-one kernel for $s\ge2$ | This result does not pass automatically through the actual quotient or a fixed higher-critical contribution |
+| Raw primitive two-form pencil | Explicit global primitive kernel covariant of degree exactly $2s$; generic kernel module $\mathbb C[x,y](-2s)$ | This result does not pass automatically through the actual quotient or a fixed higher-critical contribution |
 | Weighted-lowering powers | Exact generic rank for all $1\le k\le j\le N/2$, using published Cox–Nagata input; surjective for $N\ge3j-k$ | No all-distinct rank assertion is made |
 | Odd two-cluster second normal | Complete B-direction block calculation and exact generic rank; strictly stronger than the fourth-batch witness for odd $p\ge5$ | Positive residual remains; B-only curves retain an A-cluster collision |
-| Full Boolean projected-power multiplication | All powers have maximal rank for $N\ge3a-1$; this threshold is sharp among primitive degree-$a$ elements | At $N=3a-1$, primitive transversality inside the full-space kernel remains open |
+| Full Boolean projected-power multiplication | Exact first-power kernel or image forced by primitivity for every $N\ge2a$; all second and higher powers, including multiplication by $L^c$, have generic maximal rank | At $N=3a-1$, primitive transversality inside the full-space kernel remains open |
 | Primitive Frobenius form | Generic nondegeneracy of $[z_{[N]}]g^kxy$ on $P_r$ for $N-ka=2r\ge0$, $N\ge2a$ | An auxiliary form of degree $p-1$ does not prove the original degree-$p$ determinant |
-| All-order cluster and pair splitting | Exact block equations and quadratic splitting; a proved bottom-row direct sum reduces the three critical collision conditions to one smaller square operator | Generic invertibility of that square operator remains open |
+| All-order cluster and pair splitting | Actual $H$ and its second lowering have ambient all-power maximal rank; the precise same-weight translation fixes the independently proved primitive inverse | The critical restricted blocks and the reduced square operator still need a transversality theorem |
+| Critical ambient annihilator | Its $L$-divisible branch is exactly $\mathbb CL^p$ and its primitive projection is exactly $h^\perp$ | The resulting graph slope may still have a kernel; its invertibility is equivalent to the old determinant target |
 | Single symplectic two-form power as a critical coefficient | Generic kernel dimension exactly $\binom{6s+2}{2s-2}$; no specialization in this family is injective | This structured family is a proper part of the full coefficient space and does not refute RC |
 
 ## 1. Cartan defect is confined to two layers
@@ -944,6 +945,202 @@ $(1+2x+x^2)^{3s+1}=(1+x)^{6s+2}$.
 
 This is a theorem about two-form powers, a proper subfamily of the full critical coefficient space. It asserts neither a common kernel for two coefficients nor a degree-one pencil kernel, and it is not a counterexample to RC.
 
+## 24. The raw kernel covariant has exact degree $2s$
+
+The [kernel covariant theorem](../work/pencil-kernel-covariant.md) strengthens the degree bound in Section 19 to an equality. For $E=P_L^2W$, $X=P_L^{2s}W$ and $\dim W=6s+2$, it explicitly constructs
+
+$$
+\kappa_s:E\to X,\qquad \deg\kappa_s=2s,
+\qquad \pi(\eta\wedge\kappa_s(\eta))=0,
+$$
+
+with coordinate gcd one. The whole polynomial kernel of the universal raw tensor is generated by this covariant.
+
+The construction uses the specified singular nonsymmetric Jack polynomial indexed by $(2^s,0^{2s+1})$ at Dunkl parameter $-1/(s+1)$. Its subset orbit gives a Boolean primitive vector. An actual multiplication/Dunkl product identity, followed by the exclusion of the adjacent singular isotype, proves its kernel equation. Matrix powers of the relative symplectic endomorphism and Pfaffian characteristic coefficients then give a polynomial extension to all primitive two-forms. Both the diagonal and full-space gcd arguments are proved; no rational extension across a discriminant is presumed.
+
+For a generic actual pair,
+
+$$
+\boxed{
+\ker_{\mathbb C[x,y]}(xR_{\eta_0}+yR_{\eta_1})
+=\mathbb C[x,y]\kappa_s(x\eta_0+y\eta_1)
+\simeq\mathbb C[x,y](-2s).
+}
+$$
+
+Thus its degree-$m$ homogeneous kernel dimension is exactly
+$\max(m-2s+1,0)$. This is a complete raw source-kernel count in every polynomial degree. The independent inputs of Dunkl and their parameter hypotheses are identified in the proof and source manifest.
+
+The actual eliminated-image intersection is still unproved. The raw result cannot be passed through $\mathcal Q_{\mathrm{top}}$, and the fixed higher-critical contribution cannot be omitted.
+
+## 25. The ambient forced kernel is exact, even below the threshold
+
+Let $a\ge1$, $N\ge2a$, $M=N-2a+1$, and $g=\pi_a(W^a)$. The [forced-kernel theorem](../work/projected-power-forced-kernel.md) proves, for $0\le c<M$ and $\alpha=M-c$,
+
+$$
+\boxed{
+\ker(L^cg:(T_N)_r\to(T_N)_{r+a+c})
+=L^\alpha(T_N)_{r-\alpha}
+\quad\text{if }2r+a+c\le N.
+}
+$$
+
+In the opposite half, the exact generic image is
+
+$$
+\boxed{
+\operatorname{im}(L^cg)
+=\ker[L^\alpha:(T_N)_{r+a+c}\to(T_N)_{r+a+c+\alpha}].
+}
+$$
+
+The generic ranks are therefore respectively
+
+$$
+\binom Nr-\binom N{r-\alpha},
+\qquad
+\binom N{r+a+c}-\binom N{a-1-r}.
+$$
+
+Primitivity forces the displayed inclusions for every coefficient. At one actual two-cluster witness, the multiplier's coefficient prefix becomes
+$(-1)^u h_u(1^\alpha)$. A Schur minor of size $\min(\ell,\alpha)$ attains exactly the rank remaining after the universal kernel on every separate primitive type. This proves equality and simultaneous genericity.
+
+The same argument also proves the stronger higher-power assertion
+
+$$
+\boxed{
+L^cg^k:(T_N)_r\to(T_N)_{r+ka+c}
+\text{ has generic maximal rank for all }k\ge2,\ c\ge0,
+}
+$$
+
+for every $N\ge2a$. In its injection half, the source width is automatically at most $kM-c$, so the full Schur minor is nonzero. Consequently the earlier strong Lefschetz threshold is entirely a first-power obstruction. These ambient results do not determine the original critical primitive intersection.
+
+## 26. The actual cluster coefficient and the critical annihilator graph
+
+For a nonempty zero-weight cluster $A$ in the original $3p-1$ sites, the [cluster coefficient theorem](../work/projected-power-cluster-coefficient.md) proves that the actual
+
+$$
+H=S_{a,p}(W^p),\qquad a=|A|\ge1,
+$$
+
+has generic maximal rank in every ambient multiplication degree and every power on $T_B$, whenever $|B|\ge p$. This uses the actual filtered coefficient; it is not replaced by a primitive element of $T_B$.
+
+At a pair collision, set $q=p-1$, $|B|=3q$, $G=\pi_qW^q$, $J=\pi_{q-1}W^{q-1}$, and
+$\mathscr R=\sum w_i-\sum w_i^2\partial_{w_i}$. The exact same-weight identity is
+
+$$
+H=\pi_{q+1}W^{q+1}
++\frac{2(q+1)}{q(q+2)}L\mathscr RG
++\frac{q}{(q+2)^2(q+3)}L^2\mathscr R^2J,
+$$
+
+with the first primitive term interpreted as zero at $q=1$. Common translation of all B weights fixes $G,J,P_G,R_G$ and makes $H$ a specified quadratic polynomial in the translation parameter. Its leading term is
+
+$$
+\frac{q(q+1)}{(q+2)(q+3)}t^2L^2J.
+$$
+
+The corresponding leading term of $f_B^2H$ is a nonzero scalar times $t^2J$. This proves ambient all-power maximal rank and the permitted primitive Frobenius nondegeneracy for the actual $f_B^2H$, while keeping every coefficient tied to the same weights.
+
+Return to $N=3p-1$ and $h=\pi_p(W^p)$. Section 25 gives
+
+$$
+\ker(Lh:T_{p-1}\to T_{2p})=\mathbb CL^{p-1},
+$$
+
+$$
+\operatorname{im}(Lh)
+=\{x:[z_{[N]}]xL^{p-1}=0\}.
+$$
+
+The latter is a fixed hyperplane. All branches $hL^j:T_{p-j}\to T_{2p}$, $1\le j\le p-1$, have the exact kernel $\mathbb CL^{p-j}$. Combining the first statement with ambient surjectivity determines the actual primitive projection:
+
+$$
+\boxed{
+0\to\mathbb CL^p\to\operatorname{Ann}_p(h)
+\xrightarrow{\pi_p}h^\perp\to0.
+}
+$$
+
+The remaining primitive kernel is precisely the kernel of
+
+$$
+\Theta_h:h^\perp\to T_{p-1}/\mathbb CL^{p-1},
+\qquad Lh\,\Theta_h(k)=hk.
+$$
+
+This graph slope uses an independently proved nondegenerate quotient form. Its invertibility remains unproved and is equivalent to the original critical determinant target.
+
+The note also computes the odd collision block's exact kernel at the two-cluster witness. For $p\ge3$, that witness has odd cokernel dimension at least $p-2$, despite its ambient maximal ranks. Thus the new ambient theorems do not silently establish the restricted collision conditions.
+
+## 27. Positive compression detects an exponential Schur-Q space
+
+The [odd-algebra compression theorem](../work/projected-power-odd-compression.md) gives a new mechanism for the actual fixed rectangle operator. In stable symmetric-function notation its exact lift is
+
+$$
+\mathcal T_nF=\sum_{r=0}^n
+\frac{e_r[2X]h_r^\perp F}{\binom{2n}{r}},
+\qquad n=p-1.
+$$
+
+Let $\Gamma=\mathbb C[p_1,p_3,p_5,\ldots]$, let $\rho$ discard even-indexed power sums, and give it the positive Hermitian norm
+$\langle p_\lambda,p_\mu\rangle_\Gamma
+=\delta_{\lambda\mu}2^{-\ell(\lambda)}z_\lambda$. The actual normalization yields
+
+$$
+\boxed{
+\langle F,\rho\mathcal T_nF\rangle_\Gamma
+=\sum_{r=0}^n\binom{2n}{r}^{-1}
+\|h_r^\perp F\|_\Gamma^2
+\ge\|F\|_\Gamma^2,\qquad F\in\Gamma.
+}
+$$
+
+This is positivity of a compression. To use it beyond stable total degree, the proof tests with $G=\sigma_{1/2}F$ in the Hall inner product and requires $G$ to be orthogonal to the finite-variable evaluation kernel. Here $\sigma_2$ duplicates an alphabet, so $\sigma_2(p_j)=2p_j$.
+
+The criterion proves joint injectivity on the actual source space
+
+$$
+\boxed{
+\mathcal A_n=\operatorname{span}\{
+\operatorname{ev}_{n+1}\sigma_2Q_\lambda:
+\lambda\text{ strict},\ \lambda_1+\lambda_2\le n\}.
+}
+$$
+
+The empty partition is included, and $\lambda_2=0$ for a one-part partition. Schur dominance bounds the duplicated separate degree by $\lambda_1+\lambda_2$; odd-mode involution invariance bounds the Hall test's Schur length. Both finite-variable requirements are therefore proved, rather than inferred from stable injectivity.
+
+Its exact dimension is
+
+$$
+\boxed{
+\dim\mathcal A_n=
+\begin{cases}
+2^{M+1}-1,&n=2M,\\
+3\cdot2^M-1,&n=2M+1.
+\end{cases}
+}
+$$
+
+The proof gives an exact degree enumerator and an explicit common-degree family. Put $h_0=\lfloor n/4\rfloor$ and $r_0=\lfloor h_0/2\rfloor$. Choose $r_0$ of the disjoint pairs $\{i,2h_0+1-i\}$, $1\le i\le h_0$, as the parts of $\lambda$. Every resulting source has degree $r_0(2h_0+1)$, and their actual images are jointly independent. Their number satisfies
+
+$$
+\boxed{\binom{h_0}{r_0}\ge\frac{2^{h_0}}{h_0+1}.}
+$$
+
+This is exponential growth in $n$ at a specified single degree. **These are detected source vectors, not claimed highest-weight vectors.**
+
+For any detected $U\subseteq V_d$ with $d\le D/2$, $D=n(n+1)$, the proof supplies the valid degree lift
+
+$$
+\mathcal L_{j,d}
+=f^{j-d}(e^{j-d}f^{j-d}|_{V_d})^{-1},
+\qquad d\le j\le D-d.
+$$
+
+Derivative covariance proves injectivity on each $\mathcal L_{j,d}U$. Their graded sum has dimension $(D-2d+1)\dim U$, but is not asserted to be an SL2 submodule. Overlaps between lifts from different initial degrees or between older families are handled by a degreewise maximum, not by adding dimensions. Full rectangle injectivity and the remaining highest-weight spaces remain open.
+
 ## Validation and next step
 
 The [dependency-free exact check](../check/identity.py), with its [saved output](../check/identity.json), verifies polynomial identities and positivity rewritings in indeterminates. It verifies scalar algebra only. It builds no finite exterior instance and performs no numerical rank computation. The [new bivariate check](../check/second_normal.py), with [saved output](../check/second_normal.json), also verifies all four interior coefficient reductions and the nonzero second-normal determinant identity in independent $p,r$, without substituting parameter values. Proofs were cross-checked at the actual coefficient-space, projection, grading and rank-stratum steps; this is not a claim of formal verification.
@@ -954,4 +1151,6 @@ The sixth batch adds direct general-parameter proofs of complete constant detect
 
 The seventh batch adds the five proofs in Sections 19–23. Its checks address the new actual coefficient independence, primitive covariant, interpolation degree bound, Schur minor, Frobenius restriction, collision exact sequence and sector duality. No finite parameter enumeration or numerical rank computation was performed. No new external theorem is adopted; the raw two-form corank and exact power-family obstruction use the already recorded weighted-lowering theorem and its published input.
 
-The [source manifest](../source.md) pins all adopted inputs and records their inherited proof status. The [continuation note](../work/continuation.md) records the highest primitive quotient map, smaller collision square operator, critical primitive intersection and undetected fixed-operator spaces. The full determinant target is still $c_p\ne0$. These intermediate results are not promoted to the original all-$q$, all-$N$ RC proposition.
+The eighth batch adds Sections 24–27. It adopts precisely identified singular-polynomial facts of Dunkl and standard Schur-P/Q basis facts, with primary-text locations and parameter checks recorded in the new proof notes. The actual Dunkl/multiplication connection, polynomial symplectic extension, Hall-test positivity, finite-variable bounds, general forced-kernel calculation and common-weight identities are derived here. No finite parameter enumeration or numerical rank certificate was used; unchanged scalar scripts were not rerun.
+
+The [source manifest](../source.md) pins all adopted inputs and records their inherited proof status. The [continuation note](../work/continuation.md) records the actual highest primitive quotient map, smaller collision square operator, annihilator graph slope and undetected fixed-operator spaces. The full determinant target is still $c_p\ne0$. These intermediate results are not promoted to the original all-$q$, all-$N$ RC proposition.
