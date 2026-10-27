@@ -280,9 +280,9 @@ D^j\bigl(b_{(-m+j)}a\bigr).
 \tag{17}
 \]
 
-Its literal derivative witness retains `1/j!`, or the corresponding supplied integral divided-translation operation if available. Thus the integer sign in the quotient relation is not an integral-source comparison by itself.
+Written in ordinary derivatives, its witness retains `1/j!`. Batch 2 sharpens this boundary: in a mode-closed integral model, creation already supplies the integral state `D^[j]v=v_(-j-1)1`. However, that state need not lie in the ordinary derivative submodule; only `jD^[j]v=D(D^[j-1]v)` is automatic. Thus the integer sign in the quotient relation is still not an integral-source comparison by itself.
 
-In particular, ordinary integral `C_2` means the span of literal `(-2)` pairs. It must not be replaced by the full higher-negative-mode span: at residue characteristics two or three the factorial `(m-1)!` in (12) can be nonunit. At a fixed horizon `H`, the conversion factorials in the displayed primary-pair witnesses divide `(H-2)!`; the intermediate skew-symmetry derivative witnesses may additionally use `j!` through `j=H-1`. The original primary-projection and PBW-coordinate conductors remain separate, and repeated reductions retain their actual coefficient products. No bound uniform in `H` follows.
+In particular, ordinary integral `C_2` means the span of literal `(-2)` pairs. It must not be replaced by the full higher-negative-mode span. The factorial witnesses in the first-batch presentation are valid but unnecessarily costly: the [integral translation continuation](integral-translation-source.md) proves `(m-1)a_(-m)b=(D^[m-2]a)_(-2)b`, so `lcm(1,...,H-1)` suffices for the full-negative/ordinary-source comparison at weight `H`. It also gives height-independent bounds for translation towers on a fixed finite set of original labels and preserves the dyadic diagonal torsion. The original primary-projection and PBW-coordinate conductors remain separate, and repeated descendant reductions retain their actual coefficient products. This refinement does not give a uniform integral all-height primary decomposition.
 
 A useful finite source for the model-route criterion is therefore the augmented **actual** matrix consisting of:
 

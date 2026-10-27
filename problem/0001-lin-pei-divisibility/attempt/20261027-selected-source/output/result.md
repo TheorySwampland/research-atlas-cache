@@ -1,8 +1,8 @@
 # Selected-source continuation result
 
-Research date: 2026-10-27. This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. It integrates the nineteen notes left by the interrupted forty-sixth batch and adds three derivations and an exact certificate protocol. The [source review](../input/source-review.md) identifies the inherited statements and their scope.
+Research date: 2026-10-27. This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. Its first batch integrated the nineteen notes left by the interrupted forty-sixth batch and added three derivations and an exact certificate protocol. Its second batch applies that framework to the actual Kummer branch, integral translation sources, and the complete contracted vacuum return. The [source review](../input/source-review.md) identifies the inherited statements and their scope.
 
-**The universal Lin–Pei proposition remains unresolved.** The new result is a more precise arithmetic interface and two complementary source constructions. No proof for the complete specified VOA class and no counterexample satisfying all hypotheses have been obtained.
+**The universal Lin–Pei proposition remains unresolved.** The second batch removes a scalar branch-denominator obstruction, replaces a growing translation-height cost by explicit integral source witnesses, and reconstructs contracted charged pairs from finite neutral data. No proof for the complete specified VOA class and no counterexample satisfying all hypotheses have been obtained.
 
 ## Objective and unchanged arithmetic target
 
@@ -152,7 +152,7 @@ The arithmetic qualifications are essential to the interface. Ordinary integral 
 a_{(-m)}b=\frac{1}{(m-1)!}(D^{m-2}a)_{(-2)}b.
 \]
 
-The factorial, discarded derivative witnesses, primary projector, PBW Gram and Schur costs may all be nonunits. Their original labels and torsion remain in any matrix to which (2) is applied. The stress variable \(x\), which changes physical weight, is distinct from the external formal parameter \(t\). Separate finite matrices \(A_H\) do not establish one finite matrix controlling every physical weight.
+This first-batch formula is valid but does not give the best integral conversion when the supplied model is closed under all modes. The second batch below uses the creation axiom to replace this factorial by the linear integer \(m-1\), and gives stronger literal witnesses for specific actual OPE outputs. The original primary projector, PBW Gram and Schur costs remain separate. Their original labels and torsion remain in any matrix to which (2) is applied. The stress variable \(x\), which changes physical weight, is distinct from the external formal parameter \(t\). Separate finite matrices \(A_H\) do not establish one finite matrix controlling every physical weight.
 
 ## Optimal finite charged-return lattice
 
@@ -208,10 +208,235 @@ All nineteen interrupted notes are accounted for in [Source review](../input/sou
 
 The standalone [verifier](../script/check-certificate.py) passed 42 exact finite certificates and rejected four intentionally invalid certificates. Its [result](certificate-check.json) distinguishes all-order witnesses, finite jet witnesses, finite jet obstructions and local-root obstructions. The code uses only standard-library rational arithmetic. The derivations of (2), (6) and (9) are written proofs; the arithmetic examples are verification aids and are not substitutes for those proofs.
 
-## Remaining step
+## First-batch frontier
 
 The useful next task is concrete: assemble a finite whole-series presentation for the **complete** original charged or ternary source, using the actual primary-pair columns and literal relation witnesses, then compute its selected annihilator or exhibit one identity (2) at the required original scalar. A failed whole-carrier unit minor should no longer terminate that search.
 
 The fixed-window charged return table gives a second finite entry point: compute the actual two-step returned matrices before estimating their valuations, and use the explicit optimal carrier to remove losses caused only by the intermediate lattice. A further source identity or correlated cancellation is still required for the full first/secondary trace.
 
-The present results reduce unnecessary arithmetic demands and give finite positive and negative certificates once the relevant carrier is supplied. They do not supply the universal carrier, its prime-specific vanishing, or a complete passage from the retained source identity to (1). These are the remaining mathematical limitations of this batch.
+These first-batch results reduce unnecessary arithmetic demands and give finite positive and negative certificates once the relevant carrier is supplied. They do not supply the universal carrier, its prime-specific vanishing, or a complete passage from the retained source identity to (1).
+
+## Second batch: the actual Kummer branch
+
+The [branch certificate](../work/kummer-branch-certificate.md) starts with the known complete lower-deck tuple, rather than an unrelated polynomial example. Put \(d=-(n-s)\), \(0\le s<n\), and let \(m>\max(2n,3)\) be the actual auxiliary prime. Its scalar form is
+
+\[
+\mathscr X_s(x)=x^{-K}\bigl((1+x)f^2\bigr)^{-1}N(x,f),
+\quad f=(1+x)^{d/m},\quad
+N=\sum_{i=0}^3 C_i(x)y^i,
+\quad K\le10h.
+\tag{11}
+\]
+
+The four coefficient rows include the actual rational Taylor subtraction, not only the fractional powers. Work in
+
+\[
+E=R[x,(1+x)^{-1},y]/(y^m-(1+x)^d),
+\qquad \mathfrak p=(\pi,x,y-1).
+\]
+
+For \(K\ge1\), set
+
+\[
+f_K=\sum_{i<K}\binom{d/m}{i}x^i,\quad
+S_K=\sum_{i=0}^{m-1}y^{m-1-i}f_K^i,\quad
+r_K=\frac{(1+x)^d-f_K^m}{x^K}.
+\]
+
+If the prescribed complete numerator is regular in its actual free row carrier, then
+
+\[
+N_0=\frac{N(x,f_K)}{x^K},\qquad
+H=\frac{N(x,y)-N(x,f_K)}{y-f_K}
+\]
+
+are finite expressions. The exact identity is
+
+\[
+\boxed{
+S_KN=x^K V,\qquad
+V=S_KN_0+r_KH,\qquad
+\mathscr X_s=\frac{V}{D},\quad
+D=(1+x)y^2S_K,\quad D(0,1)=m.
+}
+\tag{12}
+\]
+
+Thus the apparent pole is removed without a two- or three-adic scalar division. The actual constant augmented source row \(x^K(1+x)y^2T\) compiles to exactly \(DT\), so its value remains \(T\). If regularity holds only modulo another relation, the free-vector compiler does not yet apply: the negative-coefficient witnesses must remain, and an additional comparison must justify a regular lift preserving the original source. Dividing those witnesses by \(x^K\) is not allowed. For example, the class of \(\pi\) modulo \((\pi)\) is zero, but \(\pi/x\) has no integral formal witness in the image of multiplication by \(\pi\).
+
+For a supplied complete relation matrix \(C\), the original fractional source \(\pi^{-b}V/D\) has an integral formal witness at exponent \(a\) exactly when
+
+\[
+\boxed{(\pi^bDC)U=g\pi^aV,\qquad U,g\in E,\qquad g(0,1)\in R^\times.}
+\tag{13}
+\]
+
+The proof identifies the \(x\)-adic completion of \(E_{\mathfrak p}\) with the chosen \(R[[x]]\) branch and applies the same finite-cokernel argument as (2). Restriction of scalars gives an explicit polynomial syzygy problem: replace each entry by its \(m\times m\) multiplication block, retain \(m\) unknown coordinates for \(g\), and check \(\sum_i g_i(0)\) is a unit. A kernel calculated only after reducing modulo \((\pi,x)\) is insufficient; it may contain syzygies that do not lift.
+
+The branch condition matters. Although \(S_K(0,1)=m\) is a unit,
+
+\[
+\operatorname{Norm}_{E/B}(S_K)
+=x^{K(m-1)}r_K^{m-1}.
+\tag{14}
+\]
+
+The vanishing norm comes from the other branches. Requiring a base-ring unit denominator for the whole restriction-of-scalars module would reject an actual integral witness on the prescribed branch. This is an explicit failure of that stronger test on the scalar algebra already present in the source.
+
+The inherited joint-fractional-source theorem already supplied torsion-compatible finite coefficient extraction for a constant relation module. The new result is the finite branch-preserving certificate for the actual regular source and a phase-dependent relation matrix. It does not assert finite span for the uncompiled shifted state family.
+
+## Second batch: literal integral translation sources
+
+The [integral translation note](../work/integral-translation-source.md) assumes a supplied mode-closed integral vertex-algebra model \(M\), with its actual vacuum. Creation supplies
+
+\[
+D^{[j]}a=\frac{D^j a}{j!}=a_{(-j-1)}\mathbf1\in M.
+\]
+
+For the ordinary source \(C_2(M)=\operatorname{span}_R\{a_{(-2)}b\}\), one therefore has
+
+\[
+\boxed{
+(m-1)a_{(-m)}b=(D^{[m-2]}a)_{(-2)}b,
+\qquad jD^{[j]}v=D(D^{[j-1]}v).
+}
+\tag{15}
+\]
+
+Moreover \(C_2(M)\) is stable under every \(D^{[j]}\), by the divided Leibniz identity. At a fixed output weight \(H\), \(\operatorname{lcm}(1,\ldots,H-1)\) clears the entire full-negative source into ordinary \(C_2(M)\). At residue prime \(p\), this conversion has cost at most \(v_\pi(p)\lfloor\log_p(H-1)\rfloor\), rather than the previous factorial estimate. This is a source-conversion bound; the ordinary quotient may still have torsion.
+
+A more substantial exact witness follows from a two-mode commutator. For arbitrary actual homogeneous \(a,b\) and \(j\ge2\),
+
+\[
+\boxed{
+\begin{aligned}
+\sum_{i\ge0}(-1)^i(i+1)D^{[j+i]}(a_{(i)}b)
+={}&a_{(-2)}D^{[j-2]}b
+-D\bigl(b_{(-(j-1))}a\bigr)\\
+&+(D^{[j-2]}b)_{(-2)}a
+\in C_2(M).
+\end{aligned}}
+\tag{16}
+\]
+
+The singular tail is finite and remains coupled. For current inputs \(a,b\in M_1\), every higher singular output is either vacuum or zero; its positive divided translations vanish. Hence (16) is a three-term integral witness for
+
+\[
+\boxed{D^{[j]}(a_{(0)}b)\in C_2(M)\quad(j\ge1).}
+\tag{17}
+\]
+
+This holds before any primary projection or conformal-block division. It keeps the actual nonconformal current bracket, even when the surrounding primary decomposition has nonunit denominators.
+
+When the original conformal vector is in \(M\), specialize (16) to \(a=\omega\) and an integral primary \(b\) of weight \(q\). The two surviving terms give \((k-2q)D^{[k]}b\in C_2(M)\) for \(k\ge3\). Together with (15),
+
+\[
+\boxed{\gcd(k,2q)D^{[k]}b\in C_2(M)\quad(k\ge1).}
+\tag{18}
+\]
+
+In particular the entire primary translation tower has a cost bounded by \(v_\pi(2q)\), independent of its height. Retaining all positive Virasoro outputs instead of projecting also gives the coarser universal seed-weight bound
+
+\[
+\boxed{2^q q!\,D^{[k]}M_q\subseteq C_2(M)\quad(k\ge1,q\ge1).}
+\tag{19}
+\]
+
+This follows by induction on the input weight \(q\); the positive Virasoro modes strictly lower that weight. At three, \(2^1 1!\) and \(2^2 2!\) are units, so all weight-one and weight-two translation towers already lie in ordinary \(C_2\); the same coupled-tail identity proves this for the tower on the actual zero-product \(M_2{}_{(0)}M_2\). Neither (18) nor (19) supplies an integral primary projector, a uniform bound for every seed weight, or a comparison from ordinary \(C_2\) to the full physical circle source.
+
+The note retains the two-torsion diagonal in skew-symmetric pair presentations and the exact derivative source rows. These are real source effects: in the integral vacuum Virasoro source at \(c=24n\), the weight-five full-Hasse quotient has a nonzero diagonal class of order two, while
+
+\[
+C^{\mathrm{neg}}_6/C^{\mathrm{ord}}_6\simeq R/4R\oplus R/2R.
+\]
+
+Here \(D^{[4]}\omega=L_{-6}\mathbf1\) has exact order four, attaining the dyadic bound. This calculation is for the displayed Virasoro source; nonconformal fields in a full holomorphic extension may supply additional relations.
+
+## Second batch: finite neutral reconstruction of the contracted return
+
+The [contracted return note](../work/contracted-neutral-return.md) applies to the fixed physical **vacuum deck** \(b=-n\), with \(\beta=n/m\), \(\alpha=1-\beta\), and actual sector-one grades \(\lambda_j=h-\beta+j\). The canonical lattices there are \(S_{mj}\). Contract one original top coevaluation first:
+
+\[
+T_k^{lj}=P_l\sum_i(c v^i)_{\alpha+k}
+(u_i)_{2h+j-l-2-\alpha-k}P_j.
+\tag{20}
+\]
+
+No intermediate charged-top projector or charge-two dual is inserted. Actual locality and the two actual sector bottoms prove that
+
+\[
+\boxed{
+\sum_k T_k^{lj}t^{-\alpha-k-1}
+=t^{-\alpha-L_j}(t-1)^{-2h}P_{lj}(t),
+\quad L_j=2h+j-\kappa-1,
+\quad\deg P_{lj}\le3h+j+l-\kappa-1.
+}
+\tag{21}
+\]
+
+Here \(\kappa=1\) if \(V_1\ne0\) and \(2\) otherwise. The general lower deck has a different charge-two endpoint; the note records that distinction. Formula (21) is not asserted with the vacuum endpoint on every deck.
+
+The collision expansion at \(t=1\) reconstructs this polynomial from finitely many actual neutral Casimir states
+
+\[
+C_d=\sum_i(c v^i)_{2h-d-1}u_i,
+\qquad
+R_d^{lj}=P_l(C_d)_{d+j-l-1}P_j.
+\]
+
+In particular, writing \(D_{lj}=3h+j+l-\kappa-1\),
+
+\[
+\boxed{
+P_{lj}(1+w)=
+\left[(1+w)^{\alpha+L_j}
+\sum_{d\ge0}R_d^{lj}w^d\right]_{\le D_{lj}}.
+}
+\tag{22}
+\]
+
+Expansion back at infinity expresses every \(T_k^{lj}\), even for arbitrarily high charge-two excursions, as an integral tame-binomial combination of these finitely many neutral mode maps. Regular OPE terms as well as singular ones are essential. The complete source compiler has original alternating order \(v^iu_i v^ju_j\), with coefficients independent of the top basis labels, so the two original contractions can be made adjacent before estimating. This controls the entire \(F_h-X_h\) vacuum return, including its singular correction.
+
+The known \(22h+1\) mode window and the fact that one endpoint of each paired block is the vacuum imply that neutral weights
+
+\[
+\boxed{d\le24h-\kappa}
+\tag{23}
+\]
+
+suffice. This replaces the formerly independent charge-two lattice premise, for this contracted source, by finite ordinary neutral pairing and top-trace data. If
+
+\[
+B(e_{d,a},f_{d,b})=\pi^{s_{d,a}}\delta_{ab},\quad c=\pi^\delta,
+\]
+
+the inherited actual neutral transpose gives
+
+\[
+C_d=(-1)^h c\sum_a\pi^{-s_{d,a}}
+\operatorname{Tr}_{H}\rho(e^{L_1}e_{d,a})\,f_{d,a}.
+\]
+
+Define the signed exponent
+
+\[
+\gamma_D=\max_{d\le D,a}
+\left(s_{d,a}-\delta-v_\pi\operatorname{Tr}_{H}\rho(e^{L_1}e_{d,a})\right).
+\]
+
+The exact original normalization is retained in the sufficient estimate
+
+\[
+\boxed{c^2\ell_0(F_h-X_h)\in\pi^{-2\gamma_{24h-\kappa}}R.}
+\tag{24}
+\]
+
+No universal \(\gamma\le0\) is established. The coefficient \(C_1\) does vanish exactly, because a current zero mode has zero trace on the original self-dual top; the vacuum coefficient and higher neutral rows remain. Further cancellations are preserved by a finite reachable/observable pairing for the full coefficient tensor. Its paired Smith basis gives a literal scalar \(\sum_i\pi^{e_i}Z_{ii}\), with an exact numerator-divisibility criterion. This may be sharper than (24) and does not change either original dual insertion.
+
+## Second-batch verification and current frontier
+
+The reproducible [source-identity checker](../script/check-source-identity.py) uses only exact standard-library arithmetic. Its [record](source-identity-check.json) contains six Kummer parameter cases, each checking polynomial pole removal, constant-row preservation, independent formal substitution, and a multiplication-matrix norm; 117 integral current witnesses checked in negative-loop \(\mathfrak{sl}_2\) PBW form; 459 collision/infinity coefficient comparisons over eighteen charged reconstruction cases; and the complete small Virasoro source matrices with Smith invariants \((1,2)\) and \((1,2,4)\). Deliberately wrong numerators, reversed signs and deletion of the regular OPE tail are detected. The scalar fixtures are not claimed to arise from particular holomorphic VOAs. These checks complement the proofs and are not finite Taylor substitutes for them.
+
+The next useful arithmetic input is now more specific: prove divisibility of the actual finite neutral trace/Gram numerator, or exhibit cancellation of its complete contracted source, at the original two-dual normalization. The new ordinary \(C_2\) witnesses can also be inserted as labelled columns into an actual complete relation presentation and tested by the branch certificate (13). A free-row regularity witness and all source-modulus columns must survive that insertion.
+
+The remaining global step still includes the physical square placements, positive partners, secondary record, exterior contribution and the genuine circle relation. The vacuum contracted scalar is only one functional of that larger source. Neither the new reconstruction nor the uniform seed-weight translation bound establishes the prime-specific target in (1) by itself.
