@@ -2,9 +2,9 @@
 
 Commands:
     sync    Create each registered problem directory, write its problem.md snapshot
-            from the local Atlas clone at the registered commit, and regenerate PROBLEM.md.
+            from the local Atlas clone at the registered commit, and regenerate PROBLEM.out.md.
     check   Verify that snapshots match the registered source, that every directory under
-            problem/ is registered, and that PROBLEM.md is up to date. Exit 1 on any finding.
+            problem/ is registered, and that PROBLEM.out.md is up to date. Exit 1 on any finding.
 """
 
 import argparse
@@ -16,7 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "PROBLEM.toml"
-VIEW = ROOT / "PROBLEM.md"
+VIEW = ROOT / "PROBLEM.out.md"
 PROBLEM_DIR = ROOT / "problem"
 DEFAULT_ATLAS = Path.home() / "Project/Research/reference/theoretical-physics-research-atlas"
 DIRECTORY_PATTERN = re.compile(r"^(\d{4})-[a-z0-9]+(-[a-z0-9]+)*$")
@@ -42,15 +42,15 @@ def render_view(source, problems):
     lines = [
         "# Problem",
         "",
-        f"Generated from `PROBLEM.toml` by `script/problem.py`; do not edit by hand. Source: [{repository.removeprefix('https://github.com/')}]({repository}).",
+        f"Source: [{repository.removeprefix('https://github.com/')}]({repository}).",
         "",
-        "| Directory | ID | Title |",
+        "| ID | Directory | Title |",
         "| --- | --- | --- |",
     ]
     for problem in sorted(problems, key=lambda p: p["id"]):
         link = f"{repository}/blob/{problem['commit']}/{problem['path']}"
         title = problem["title"].replace("|", "\\|")
-        lines.append(f"| [`{problem['directory']}`](problem/{problem['directory']}/problem.md) | {problem['id']} | [{title}]({link}) |")
+        lines.append(f"| {problem['id']} | [`{problem['directory']}`](problem/{problem['directory']}/problem.md) | [{title}]({link}) |")
     return "\n".join(lines) + "\n"
 
 
@@ -88,7 +88,7 @@ def check(atlas):
             if directory.is_dir() and directory.name not in seen_directory:
                 finding.append(f"{directory.name}: not registered in PROBLEM.toml")
     if not VIEW.is_file() or VIEW.read_text() != render_view(source, problems):
-        finding.append("PROBLEM.md: out of date; run sync")
+        finding.append("PROBLEM.out.md: out of date; run sync")
     for line in finding:
         print(line)
     print(f"Checked {len(problems)} problems: {len(finding)} finding(s).")

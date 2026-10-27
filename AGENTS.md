@@ -1,27 +1,21 @@
 # Repository Guide
 
-Scratch repository for trying problems from the [Physics Atlas](https://github.com/yuriever/theoretical-physics-research-atlas).
+Scratch repository for trying problems.
 
 ## Architecture
 
-* `problem/<directory>/`: one directory per problem.
-    * `problem.md`: verbatim snapshot of the problem statement; read-only.
-    * `attempt/<yyyymmdd>-<description>/`: one directory per attempt; its inner structure is free.
-* `PROBLEM.toml`: registry mapping each directory to its problem and source commit.
-* `PROBLEM.md`: view generated from `PROBLEM.toml`; do not edit by hand.
-* `script/problem.py`: maintenance script; see `uv run script/problem.py --help`.
+* `problem/<directory>/`: one problem.
+    * `problem.md`: problem statement, read-only.
+    * `attempt/<yyyymmdd>-<approach>/`: one attempt, freely structured.
+* `PROBLEM.toml`: registry of problems and their sources.
+* `PROBLEM.out.md`: generated view of the registry.
+* `script/problem.py`: maintenance of problem directories; see `--help`.
 
 ## Attempt
 
-* Start from `problem/<directory>/problem.md`.
-* Create `attempt/<yyyymmdd>-<description>/` under the problem directory, with the current date and a description of the approach in two to four lowercase hyphenated words, and write only there.
-* Other attempts of the same problem may be read but not modified; do not read or write other problem directories.
-* Do not modify `AGENTS.md`, `PROBLEM.toml`, `PROBLEM.md`, `script/` or any `problem.md`.
-* On finishing, commit only the changes inside the attempt directory, with the message `Attempt <directory>/<attempt>`.
-
-## Maintenance
-
-* To add or refresh problems, edit `PROBLEM.toml`, then run `uv run script/problem.py sync` and `uv run script/problem.py check`.
+* Each attempt creates its own directory under its problem and writes only there.
+* Other attempts of the same problem may be read; other problems are out of scope.
+* On finishing, commit the attempt directory with the message `Attempt <directory>/<attempt>`.
 
 ## Convention
 
