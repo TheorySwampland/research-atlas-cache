@@ -1,0 +1,40 @@
+{
+  "date": "2026-10-28",
+  "timezone": "Asia/Shanghai",
+  "cache_batch": 3,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "previous_cache_batch_commit": "f86924b420a63a716315b60261c29e59663620c8",
+  "target_base_sha": "7c68c74c46b9d0734acddde4357e626797bf65ce",
+  "source_files": [
+    {
+      "path": "work/superspin-route.md",
+      "blob_sha": "351ba7ee6fbcf974e8dbe3bb32f3e9675fd11fdd"
+    },
+    {
+      "path": "work/binary-positive-exterior-column.md",
+      "blob_sha": "e170e4f224f5e34ad5a47ac689ff58c29057ef6f"
+    },
+    {
+      "path": "work/low-rank-superspin-channel.md",
+      "blob_sha": "ed02f1dc3c66b475391d1309ab0cb24dd0d7ba9a"
+    },
+    {
+      "path": "work/su3-central-weak-admission.md",
+      "blob_sha": "6c5ee0523e81c297391e61ca5a2807e34e7f3a64"
+    },
+    {
+      "path": "work/su3-admitted-radiation-response.md",
+      "blob_sha": "e03433c822e7b99eb0b761d8911915e80fec599a"
+    }
+  ],
+  "cache_inherited_notes": [
+    "work/threshold-aperture.md",
+    "work/threshold-charge-flux.md",
+    "work/longitudinal-radiation-repair.md",
+    "work/gauge-capture-asymptotic.md"
+  ],
+  "evidence": "Representation selection and aspect-ratio bound are deductions from explicitly named inherited physical estimates. The source research chain is not independently reproved; the positive-point-spectrum assertion is unresolved."
+}
