@@ -28,6 +28,22 @@ The read-only source main was **fa83ee2114784bf15feb4deebdc192b9a7d71d37**, date
 | [work/scalar-joint-moment-discovery-65.py](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-joint-moment-discovery-65.py) | 391427a32581c4336bb28cc9fe680ff6c69beba1 | Prior diagnostic implementation, not part of the new proof |
 | [work/scalar-joint-moment-discovery-65.json](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-joint-moment-discovery-65.json) | a008ff110b15bee03e0fc897445e654635e33318 | Prior diagnostic data, not part of the new proof |
 
+## Second-continuation input
+
+The first batch was published as [b4165cae4231c12ba1b4e31d3fa1784c61e3373f](https://github.com/ACACIA0047/research-cache/commit/b4165cae4231c12ba1b4e31d3fa1784c61e3373f). At the start of this continuation, target main was a3169914c2e21453abf5452bfbb98326202daf6a. The source main remained the pinned fa83ee2114784bf15feb4deebdc192b9a7d71d37. Publication again uses the latest target main and an expected-head check.
+
+The following additional source notes are relevant to the new proof and its limitations:
+
+| Source file | Git blob SHA | Role |
+| --- | --- | --- |
+| [work/finite-beta-geometry.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/finite-beta-geometry.md) | 78b0f6fa52cbb49cdea8e70e6ec696f3b120422b | Exact global supporting plane for the explicit charge cube |
+| [work/one-nome-adaptive-signed-cycle-58.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-adaptive-signed-cycle-58.md) | 35acae0998212aad2dadde8218808390ef80d420 | Existing admissible contour and complete signed energy-minus-force estimate |
+| [work/one-nome-regularized-collective-flow-60.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-regularized-collective-flow-60.md) | ee0e6bf913901726da647ce58b3085579e0ff9ed | Existing finite-time contour mechanism and its complete normalization |
+| [work/one-nome-exact-shape-gradient-and-contact-correction-60.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-exact-shape-gradient-and-contact-correction-60.md) | f935764c8fbf37ac91e11d37b82112ae03d98306 | Shape/contact conditions that cannot be dropped by a new moment constraint |
+| [work/one-nome-global-curvature-obstruction-61.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-global-curvature-obstruction-61.md) | 56331195c6f40f50f13e6a923e3cc4d128328fe1 | Existing obstruction to a single global-curvature constant; directional replacement still requires certification |
+
+The inherited signed-contour estimate is used only under its stated strict-torus and permitted-step hypotheses. Its remainder, contact handling, and phase coverage are not newly certified by the residual theorem. The new residual conditions also do not overturn the existing global-curvature obstruction.
+
 The source unit contains a large body of earlier work. This attempt read its complete entry and input, the current continuation and completion assessment, and the detailed notes needed by the selected route. It does not adopt every earlier report claim as independently verified.
 
 ## Inheritance
@@ -38,10 +54,11 @@ The following are inherited source inputs:
 - The scalar numerator identity and its original-variable coefficient support.
 - The scalar-denominator subquadratic convolution bound and physical Cauchy transfer.
 - The common-measure functional and compact scalar-regulator limit.
-- The geometric plateau at (A,3,3,0), A at least 4.
+- The geometric plateau at (A,3,3,0), A at least 4, and the global finite-beta geometric supporting plane.
+- The existing signed-cycle energy-minus-force inequality, only within its original hypotheses.
 - The rational physical phase family used by the older positive-part obstruction.
 
-The new content is:
+The first-batch content is:
 
 - A single finite Fourier probability density that certifies a continuous-radius obstruction for the full common-moment energy.
 - Exact rational algebra and a one-sign-change derivative proof, with a dependency-free arithmetic certificate.
@@ -49,9 +66,18 @@ The new content is:
 - Logarithmic convexity and symmetry of the anisotropic envelope, including all choices of a single electric scalar boundary.
 - An exact bivariate Bernstein certificate extending the obstruction to every fixed interior physical fugacity torus, and the continuity argument extending the method gap to an open four-dimensional neighborhood.
 
+The second-continuation content is:
+
+- A uniform finite-rank bound for the complete SU one-body plethystic term, absorbed into the same finite-moment energy; this handles arbitrary rank-dependent approaches to the convergence boundary.
+- Exact finite-rank convexity and radial symmetry for both the phase maximum and the phase mean of the original gauge total variation.
+- A uniform annular Cauchy comparison of those two norms, independent of rank and boundary distance.
+- A finite-rank obstruction for all physical radius sequences, with the explicit threshold N=20000 and a charge cube of sup-norm radius 1/1000.
+- An unconditional real-equilibrium transport-residual deficit, a centered Gram bound for the complete imaginary force, and a finite full-source cancellation-certificate formulation.
+- A third exact arithmetic certificate for the new derivative identity, absorption constants, rank threshold, and neighborhood comparison. It reuses the published floor as an identified input rather than rerunning the unchanged two prior certificates.
+
 The final fixed-interior transfer and its total-variation interpretation use the original exact index directly. They do not require the inherited scalar-numerator support, finite-head assembly, or scalar-denominator convolution statements. Those inputs are retained for the separate scalar-boundary transfer.
 
-The new result concerns the modulus method and does not resolve the signed-index entropy proposition. Separate independent review of the analytic derivation remains pending.
+The obstruction concerns the modulus method; the separate signed residual theorem improves a variational input but has no certified physical numerical target yet. Neither result resolves the signed-index entropy proposition. Targeted internal cross-review checked the new uniform absorption, finite-rank annular comparison, charge-domain extension, and constants. No external peer-review claim is made.
 
 ## Primary literature
 

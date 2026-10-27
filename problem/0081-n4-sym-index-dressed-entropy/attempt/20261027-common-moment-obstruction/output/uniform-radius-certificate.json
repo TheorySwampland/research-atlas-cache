@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "arithmetic": "Python standard-library integers and fractions only",
+  "scope": "Lower bound on a modulus Cauchy estimator; no signed coefficient lower bound",
+  "source_commit": "fa83ee2114784bf15feb4deebdc192b9a7d71d37",
+  "inherited_certificate": {
+    "path": "output/certificate.json",
+    "sha256": "8a3e3d1e735860579de05d3d417200fac8aea34f6ebb28b923f79650bfed26ec",
+    "floor": "615327079/100000000",
+    "minimum_lower_outward": "6.153270791320763295",
+    "proof_reexecuted": false
+  },
+  "first_mode_derivative_identity": true,
+  "energy_absorption_bracket": "30853/132300",
+  "energy_absorption_bracket_above": "1/5",
+  "log2_interval_outward": [
+    "0.693147180559945309",
+    "0.693147180559945310"
+  ],
+  "entropy_upper": 2,
+  "zeta3_upper": "5/4",
+  "one_body_loss": "H >= -116 - 115 max(E,0)",
+  "rank_threshold": 20000,
+  "log_rank_strict_upper": 10,
+  "log_4rank_plus_1_strict_upper": 12,
+  "exponential_lower_sum_terms": 64,
+  "phase_supremum_floor_at_threshold": "3055590909709/500000000000",
+  "phase_mean_floor_at_threshold": "3055090849709/500000000000",
+  "phase_mean_floor_decimal": "6.110181699418000000",
+  "phase_mean_certified_above": "6.11",
+  "beta_interval_outward": [
+    "0.811155735194722379",
+    "0.811155735194722380"
+  ],
+  "gravity_plateau_interval_outward": [
+    "6.083668013960417845",
+    "6.083668013960417847"
+  ],
+  "cube_center": [
+    5,
+    3,
+    3,
+    0
+  ],
+  "cube_sup_norm_radius": "1/1000",
+  "cube_modulus_strict_floor": "610389/100000",
+  "cube_gravity_upper_outward": "6.086101481166002013",
+  "cube_gap_lower_outward": "0.017788518833997987",
+  "cube_gap_certified_above": "0.01778",
+  "analytic_input": [
+    "Exact finite-rank SU product Jensen formula",
+    "Previously certified common-moment floor and bivariate Bernstein derivative",
+    "Uniform full-source one-body absorption",
+    "Finite-rank L1 logconvexity, vacuum monotonicity, and annular comparison",
+    "Error monotonicity for every rank >= 20000",
+    "Finite-rank concavity and the inherited global geometric supporting plane"
+  ]
+}

@@ -1,8 +1,30 @@
 # Research report
 
-Date: 2026-10-27 (Asia/Shanghai). Status: **four new analytic results and two exact arithmetic certificates completed; the original proposition remains unresolved**. The derivations are available for separate independent review.
+Date: 2026-10-27 (Asia/Shanghai). Status: **second continuation completed; the original proposition remains unresolved**. The first batch supplied the common-moment witness, the fixed-radius obstruction, and two exact certificates. This continuation closes the arbitrary rank-dependent-radius gap, includes phase-integrated total variation, gives an explicit charge neighborhood, and adds a quantitative equilibrium-residual theorem for the signed contour route. The new finite arithmetic certificate reports PASS.
 
 ## Result
+
+Let \(M_N(\lambda)\) be the joint phase-and-gauge integral of the absolute value of the full original SU integrand. For \(\alpha_A=(A,3,3,0)\), optimize its complete Cauchy cost at each finite rank:
+\[
+\mathcal U_N^M(\alpha_A)=\inf_{\lambda\in\mathcal C}
+\left\{A\lambda_1+3\lambda_2+3\lambda_3+N^{-2}\log M_N(\lambda)\right\}.
+\]
+The strongest current conclusion is
+\[
+\boxed{\mathcal U_N^M(\alpha_A)\ge
+\left(1-\frac{116}{N}\right)6.15327079
+-\frac{138+\log N}{N}-\frac{4\log(4N+1)}{N^2},
+\qquad A\ge4,\ N\ge116.}
+\]
+It holds uniformly over all physical interior radii, including arbitrary rank-dependent approaches to the convergence boundary. Thus \(\mathcal U_N^M(\alpha_A)>6.11\) for every \(N\ge20000\), and its large-rank lower limit is at least \(6.15327079\), strictly above the gravitational plateau \(\pi\sqrt{15}/2\).
+
+On the explicit four-dimensional cube \(\|\alpha-(5,3,3,0)\|_\infty\le10^{-3}\), the same optimized modulus estimator exceeds the gravitational entropy by more than \(0.01778\), uniformly for all \(N\ge20000\). This strengthens the first batch's qualitative fixed-radius neighborhood. The [combined theorem](../work/adaptive-radius-window-obstruction.md) states the finite-rank, lattice-point, and original-window qualifications in full.
+
+The forward signed route now has an unconditional real-equilibrium deficit bound and a centered covariance constraint for the complete imaginary force. These supply a stronger finite moment target for the inherited admissible complex contour. Its full physical numerical optimization and complete contour remainder remain open; no new coefficient upper rate or lower rate is claimed.
+
+All these obstruction bounds are **lower bounds on an upper estimator**. They are not lower bounds on the signed index, its coefficients, or its local-window entropy.
+
+## First-batch foundation
 
 The source's batch 65 introduced the complete common-eigenvalue-measure functional \(J(t)\) and a decreasing Toeplitz moment hierarchy \(U_M(t)\downarrow J(t)\). It left open whether evaluating that sharper envelope could settle the finite dressed benchmark.
 
@@ -273,9 +295,139 @@ which is precisely the previously certified boundary witness. Consequently
 
 This proves a floor for the full optimized expression; it does not assert that the unknown optimal interior modulus pressure equals the optimal boundary pressure.
 
-For general \(\alpha\in\mathscr D\), this optimized fixed-interior expression is finite, nonnegative, and concave in \(\alpha\), hence continuous. The source proves continuity of the gravitational entropy. Their strict gap therefore persists on some four-dimensional neighborhood of \((5,3,3,0)\), with gap exceeding \(0.03480\). No quantitative radius for this neighborhood is claimed.
+For general \(\alpha\in\mathscr D\), this optimized fixed-interior expression is finite, nonnegative, and concave in \(\alpha\), hence continuous. The source proves continuity of the gravitational entropy. Their strict gap therefore persists on some four-dimensional neighborhood of \((5,3,3,0)\), with gap exceeding \(0.03480\). The first batch claimed no quantitative radius; the finite-rank explicit cube below is the new continuation result.
 
 The [full proof](../work/interior-radius-obstruction.md), [certificate program](../script/interior_certificate.py), and [exact output](interior-certificate.json) preserve the argument. This extension was checked specifically for the Adams derivative factor, positive denominator, triangle substitution, and exact Bernstein basis conversion.
+
+## Uniform control of moving radii
+
+The first batch left a real gap: a term that is lower order for a fixed fugacity radius need not remain lower order if the radius approaches a singular boundary with \(N\). This continuation controls that term uniformly before taking the limit.
+
+For the adapted phase family and the same finite Fourier density, let
+\[
+H(s,t)=\operatorname{Re}\sum_{m\ge1}\frac{f_m}{m},\qquad
+V_N(s,t)=\int_{SU(N)}|F_N(s,t,U)|\,dU.
+\]
+The exact full-SU Jensen formula is
+\[
+\log V_N\ge N(N-1)E+(N-1)H-\log N!-N\mathcal H(w).
+\tag{14}
+\]
+The full diagonal source and SU subtraction are present. The new ingredient is
+\[
+H(s,t)\ge-\log2-\frac{23s}{(1-s)^2}
+\ge-116-115\max\{E(s,t),0\}.
+\tag{15}
+\]
+The first inequality uses the exact cancellation of the real plethystic logarithm of \(2u-u^2\) at \(u=-it\), followed by a complete-source geometric tail estimate. For \(s\ge1/2\), the second uses the elementary estimate
+\[
+E(s,t)\ge\frac1{5(1-s)^2}-1.
+\]
+The energy and the one-body loss are allowed to diverge; equation (15) compares their magnitudes instead of assuming either is uniformly bounded.
+
+Since the charge cost is nonnegative, both \(E\) and \(E_+\) are at most \(F_A=C_A+E\). Substitution in (14), using \(\mathcal H(w)<2\), \(\log N!\le N\log N\), and the inherited floor \(F_A\ge m_0=6.15327079\), proves
+\[
+C_A+N^{-2}\log V_N\ge
+\left(1-\frac{116}{N}\right)m_0-\frac{118+\log N}{N},
+\qquad N\ge116.
+\tag{16}
+\]
+Every inequality holds for every \(0<s<t<1\). Exponential and faster boundary approaches therefore satisfy the same estimate. The full proof is in [uniform-rank-radius-obstruction.md](../work/uniform-rank-radius-obstruction.md).
+
+## Finite-rank phase averaging
+
+Write \(T_N\) for the phase supremum of the gauge total variation and \(M_N\) for its phase mean. Banach-valued three-lines interpolation proves that \(\log T_N\) and \(\log M_N\) are convex at every finite rank. The original integrand's vacuum grading gives \(1\le M_N\le T_N\), and both norms decrease along positive physical decay increments. The two physical exchange symmetries consequently reduce the radial optimization to \((a,b,b,a/2+b,a/2+b)\) before any large-rank limit. Equation (16) thus applies to the infimum of the phase-supremum estimator over all physical radii.
+
+The new uniform phase comparison is
+\[
+\boxed{T_N(\lambda+\tau\omega)
+\le\coth(\tau/4)^4 M_N(\lambda),
+\qquad\omega=(2,2,2,3,3).}
+\tag{17}
+\]
+Four annular Cauchy representations prove (17). A logarithmic half-width \(\tau/2\) around the shifted torus keeps all sixteen corner tori within positive physical decay increments of \(\lambda\); even the dependent \(q\) increment is at least \(\tau\). Hence the constant is independent of \(N\) and the original distance to a convergence face.
+
+At \(A=4\), the shift \(\tau=1/N\) costs \(20/N\). The Cauchy cost increases with \(A\), so for every \(A\ge4\),
+\[
+\mathcal U_N^M(\alpha_A)\ge
+\left(1-\frac{116}{N}\right)m_0
+-\frac{138+\log N}{N}
+-\frac{4\log(4N+1)}{N^2}.
+\tag{18}
+\]
+At \(N=20000\), its certified conservative lower value is \(6.110181699418>6.11\), and the error decreases thereafter. This applies to the joint phase-and-gauge modulus in the actual Cauchy integral, not merely to a separately maximized phase envelope. The detailed finite-rank proof, including an optional coercivity statement, is in [finite-rank-total-variation.md](../work/finite-rank-total-variation.md).
+
+## Explicit charge neighborhood
+
+For arbitrary \(\alpha\in\mathscr D\), the finite-rank optimized estimator \(\mathcal U_N^M(\alpha)\) is finite, nonnegative, and concave. The sup-norm cube of radius one around \(\alpha_0=(5,3,3,0)\) lies inside \(\mathscr D\). Concavity therefore gives
+\[
+\mathcal U_N^M(\alpha_0+h)\ge
+(1-\|h\|_\infty)\mathcal U_N^M(\alpha_0)
+\quad(\|h\|_\infty\le1).
+\]
+The source's exact global geometric supporting plane is
+\[
+\widehat s_{\mathrm{dress}}(\alpha)\le
+\frac{\pi}{\sqrt{15}}(\alpha_2+\alpha_3+\alpha_4+3/2).
+\]
+Thus, throughout \(\|\alpha-\alpha_0\|_\infty\le10^{-3}\) and for every \(N\ge20000\),
+\[
+\mathcal U_N^M(\alpha)>6.10389,
+\qquad
+\widehat s_{\mathrm{dress}}(\alpha)<6.086101481167,
+\]
+\[
+\boxed{\mathcal U_N^M(\alpha)-\widehat s_{\mathrm{dress}}(\alpha)>0.01778.}
+\tag{19}
+\]
+For literal original coefficients the charges are \(\alpha=a/N^2\); every such lattice point in the cube satisfies (19), including rank-dependent choices. Direct common-radius window estimates add a nonnegative supremum of charge costs, and a polynomial lattice count cannot remove the exponential floor. These statements still concern the modulus estimator, not the actual coefficient values. The [combined proof](../work/adaptive-radius-window-obstruction.md) records the exact scope.
+
+## Quantitative residual for the signed contour
+
+The source's batch 58 constructs an admissible small complex displacement of the original gauge cycle and proves a signed upper estimate of the form
+\[
+\limsup_NN^{-2}\log|\mathcal I_N|
+\le\sup_\rho\{E(\rho)-\epsilon L(\rho)\}+\epsilon^2C(\epsilon).
+\tag{20}
+\]
+The present continuation improves the finite variational part; its contour hypotheses, scalar accounting, and remainder remain inherited inputs.
+
+At a fixed strict physical source, write \(f_m=A_m+ib_m\), set \(\mathcal A_1=\sum_m m|A_m|\), and let \(z_m\) be the moments of a genuine circle probability measure. Define
+\[
+E=\sum_m\frac{A_m-1}{m}|z_m|^2,\quad V=\sup_\rho E(\rho),
+\]
+\[
+B_n=z_n+\sum_{k=1}^{n-1}z_kz_{n-k},\qquad
+C_{n,m}=z_mz_{n-m}-\overline{z_m}z_{n+m},
+\]
+\[
+R_n=B_n-\sum_m A_mC_{n,m},\qquad
+D_n=\sum_m b_mC_{n,m}.
+\]
+Actual circle transports give the loop equation \(R_n=0\) at a real-energy maximizer. More usefully, a bounded second derivative along those transports yields the unconditional deficit
+\[
+\boxed{V-E(\rho)\ge\frac{|R_1|^2}{8(1+\mathcal A_1)}.}
+\tag{21}
+\]
+It holds for every measure of finite logarithmic energy. The Haar collision singularity cancels in the pair difference before integration, so neither a smooth density nor an assumed saddle is required. The proof also gives an explicit piecewise quadratic/linear deficit for every higher residual.
+
+The complete imaginary force \(v_\rho\) has zero mean and satisfies \(\int e^{in\theta}v_\rho\,d\rho=-iD_n\). With \(L=\int v_\rho^2d\rho\), its centered covariance therefore obeys
+\[
+\begin{pmatrix}G&-id\\id^*&L\end{pmatrix}\succeq0,
+\quad G_{jk}=z_{n_j-n_k}-z_{n_j}\overline{z_{n_k}},
+\quad d_j=D_{n_j}.
+\tag{22}
+\]
+In particular, \(L\ge|D_1|^2/(1-|z_1|^2)\). This retains correlations and cancellations between all imaginary source modes.
+
+For a certified real-energy cap \(U\ge V\) and a threshold \(a\ge0\), one may now minimize the sum of a justified real-energy deficit and \(\epsilon\) times the force-square lower bound over the high-energy moment set. If a lower certificate is \(\delta\), then
+\[
+\sup_\rho(E-\epsilon L)\le\max\{a,U-\delta\}.
+\tag{23}
+\]
+The note supplies finite Toeplitz and centered Gram conditions, exact source-tail uncertainty disks, and the corresponding semialgebraic objective. Multiple real residual deficits combine by their maximum, not their sum. A pure first-mode example illustrates strict positivity, while the physical application retains the complete bath.
+
+The [full residual proof](../work/transport-residual-signed-bound.md) has no evaluated or certified physical minimum yet. In particular, it does not bypass the source's batch-61 obstruction to a single global-curvature constant. A useful signed bound must still include the actual contour remainder or a separately certified directional/terminal-energy improvement, and must cover the physical phases needed by the coefficient integral. No gravity crossing is claimed from (21)--(23) alone.
 
 ## Consequence
 
@@ -287,12 +439,14 @@ The following distinctions are essential:
 | Common-moment variational envelope | Its optimized value exceeds \(6.15327079\) | Its exact numerical optimum |
 | Original gauge total variation | Its fixed-radius pressure is exactly \(J\) | The pressure of the signed gauge integral |
 | Anisotropic single-boundary extension | Its optimized benchmark value equals the balanced expression | Bounds on other contour classes |
-| Fully interior fugacity optimization | Every fixed physical radius has the same certified lower floor after its full charge cost; the method gap extends to an open neighborhood | Uniform control of arbitrary rank-dependent radii or deformed gauge cycles |
+| Fully interior fugacity optimization | Uniform finite-rank control of all radius sequences, including arbitrarily fast boundary approaches | Bounds on deformed gauge cycles or a separately normalized coefficient transfer |
+| Joint phase-and-gauge total variation | Same optimized large-rank limits as the phase supremum; explicit rank threshold and four-dimensional neighborhood | Cancellation before either absolute-value step |
+| Signed contour variational problem | Exact loop residual, unconditional energy deficit, and centered force Gram constraints | Certified full physical phase minimum and a complete target-crossing contour remainder |
 | Original coefficient window | The previously established upper transfer remains valid | A matching upper or lower rate at this benchmark |
 
-Increasing the hierarchy order or evaluating its global phase grid more accurately cannot close the comparison at this benchmark. The obstruction is present for an actual nonnegative degree-four density, persists under optimization over all fixed interior physical radii, and is attained as a lower rate of the actual modulus integral.
+Increasing the hierarchy order or evaluating its global phase grid more accurately cannot close the comparison at this benchmark. The obstruction is present for an actual nonnegative degree-four density, persists under arbitrary rank-dependent radius optimization, and applies to the actual joint phase-and-gauge modulus integral.
 
-The remaining objective requires a mechanism that keeps the signed gauge integral or exact coefficient assembly under control. A useful continuation should quantify cancellation, construct an admissible deformed gauge contour with a smaller complete variation, or obtain a coefficient estimate that does not pay this modulus pressure. Arbitrary rank-dependent radii and separate two-boundary transfer schemes lack a uniform exclusion theorem in this batch.
+The remaining objective requires control of the signed gauge integral or exact coefficient assembly. The new residual certificate supplies a concrete finite target along the inherited admissible contour route. Its next useful step is a certified full-source optimization with the appropriate energy band, phase domain, and complete contour remainder. Separate boundary normalizations and coefficient-transfer constructions still require their own analysis; the theorem does cover their radius sequences whenever the estimator remains the original full-integrand modulus defined in the combined theorem.
 
 ## Reproduction
 
@@ -301,9 +455,12 @@ From the attempt directory:
 ~~~sh
 UV_CACHE_DIR=/tmp/n4-uv-cache uv run --no-project python script/certificate.py --output output/certificate.json
 UV_CACHE_DIR=/tmp/n4-uv-cache uv run --no-project python script/interior_certificate.py --output output/interior-certificate.json
+UV_CACHE_DIR=/tmp/n4-uv-cache uv run --no-project python script/uniform_radius_certificate.py --output output/uniform-radius-certificate.json
 ~~~
 
-Both saved outputs report PASS. The scripts use only Python's standard library, exact fractions, and Gaussian integers. Their assertions constitute the finite arithmetic certificates; the analytical positivity, compactness, Jensen, and three-lines steps are written in the linked proofs.
+All three saved outputs report PASS. The first two are inherited unchanged from the first published batch. This continuation ran the third script, which checks the new first-mode derivative identity, absorption constants, rank threshold, and exact outward neighborhood comparison. It explicitly records the inherited floor and the hash of its prior certificate; it does not pretend to re-prove that input by reading its output.
+
+The scripts use only Python's standard library, exact fractions, and Gaussian integers. Their assertions constitute finite arithmetic certificates; analytical positivity, compactness, Jensen, three-lines, annular Cauchy, transport differentiation, and covariance arguments are written in the linked proofs. Targeted internal cross-review checked the new uniform-rank absorption, the annular bridge, the charge-domain and concavity argument, and the finite-rank constants. This is not an external peer-review claim.
 
 No exhaustive re-test of the source's other 65 batches was performed. Checks were confined to the new algebraic certificate and the hypotheses used by the new argument.
 
