@@ -1,0 +1,20 @@
+{
+  "status": "all exact rational checks passed",
+  "fixed_charge_coefficient_upper": "33/14336",
+  "fixed_charge_margin_before_correction": "13/43008",
+  "zeta_over_window_times_kappa_upper": "1/128",
+  "good_energy_fraction_lower": "57/112",
+  "retained_coefficient_fraction": "at least 1/2",
+  "guaranteed_dimension": "at least 2^50",
+  "comparison_squared_bound": "2/5 times kappa_* on selected input",
+  "normalized_weak_source_norm_coefficient": "83/160",
+  "normalized_central_source_norm_coefficient": "389/640",
+  "stable_interval_half_width": "2^-26842 sqrt(M) p^-7",
+  "stable_comparison_norm_coefficient": "109/160",
+  "stable_normalized_weak_coefficient": "601/1120",
+  "stable_normalized_central_coefficient": "1207/1920",
+  "finite_diagonal_test_dimension": 8,
+  "finite_diagonal_selected_dimension": 7,
+  "finite_residual_certified_dimension": 7,
+  "scope": "Constant and synthetic operator-algebra checks only. No BFSS good energy, selected basis, physical resolvent, core amplitude, or eigenvalue was numerically computed."
+}
