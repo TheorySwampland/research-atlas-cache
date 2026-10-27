@@ -1,0 +1,226 @@
+{
+  "arithmetic": "Python standard-library fractions.Fraction only",
+  "check_count": 41,
+  "checks": {
+    "absolute_field_mean_below_81_over_10": {
+      "comparison": "strictly positive Fraction",
+      "margin": "773/10000",
+      "passed": true
+    },
+    "aggregate_cap_below_two": {
+      "comparison": "strictly positive Fraction",
+      "margin": "33/50",
+      "passed": true
+    },
+    "aggregate_cap_squared_limit": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "167/50"
+    },
+    "all_profile_distance_above_49_over_50_squared": {
+      "comparison": "strictly positive Fraction",
+      "margin": "417/20000",
+      "passed": true
+    },
+    "balance_residual_improves_existing_multiplier_power": {
+      "comparison": "strictly positive Fraction",
+      "margin": "1/12",
+      "passed": true
+    },
+    "cap_limit_below_183_over_100_squared": {
+      "comparison": "strictly positive Fraction",
+      "margin": "89/10000",
+      "passed": true
+    },
+    "center_harmonic_gram_product": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "157/2650"
+    },
+    "center_harmonic_product_above_one_over_32": {
+      "comparison": "strictly positive Fraction",
+      "margin": "1187/42400",
+      "passed": true
+    },
+    "center_joint_comparison_upper": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-9787717965396611/5553779865930000"
+    },
+    "center_upper_below_minus_seven_quarters": {
+      "comparison": "strictly positive Fraction",
+      "margin": "68603200019111/5553779865930000",
+      "passed": true
+    },
+    "eight_direction_scale_squared": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "157/162"
+    },
+    "eight_gram_eigenvalues": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "157/400"
+    },
+    "eight_gram_eigenvalues_above_19_over_50": {
+      "comparison": "strictly positive Fraction",
+      "margin": "8899/1000000",
+      "passed": true
+    },
+    "joint_denominator_lower_limit": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "47995628471/324000000"
+    },
+    "joint_denominator_positive": {
+      "comparison": "strictly positive Fraction",
+      "margin": "47995628471/324000000",
+      "passed": true
+    },
+    "jordan_defect_above_five": {
+      "comparison": "strictly positive Fraction",
+      "margin": "1269/5000",
+      "passed": true
+    },
+    "jordan_defect_limit": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "26269/5000"
+    },
+    "neighborhood_harmonic_product_above_one_over_32": {
+      "comparison": "strictly positive Fraction",
+      "margin": "26843/1100000",
+      "passed": true
+    },
+    "neighborhood_harmonic_product_lower": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "30609/550000"
+    },
+    "neighborhood_joint_comparison_upper": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-3063187471168461443291967/1816968922016500000000000"
+    },
+    "neighborhood_upper_below_minus_five_thirds": {
+      "comparison": "strictly positive Fraction",
+      "margin": "104717803422884329875901/5450906766049500000000000",
+      "passed": true
+    },
+    "new_full_inertia_lower_bound": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "157/80"
+    },
+    "new_potential_limit": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "80227/20000"
+    },
+    "ninth_field_variance_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "4/5"
+    },
+    "ninth_gram_eigenvalue": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/10"
+    },
+    "ninth_gram_eigenvalue_above_9_over_100": {
+      "comparison": "strictly positive Fraction",
+      "margin": "6399/1000000",
+      "passed": true
+    },
+    "occupation_step_squared_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "5024/25"
+    },
+    "orbit_kinetic_upper_limit": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "640/157"
+    },
+    "original_source_potential_limit": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "19683/5000"
+    },
+    "perturbed_cap_below_two": {
+      "comparison": "strictly positive Fraction",
+      "margin": "169/1000",
+      "passed": true
+    },
+    "perturbed_inertia_above_39_over_20": {
+      "comparison": "strictly positive Fraction",
+      "margin": "13/2000",
+      "passed": true
+    },
+    "perturbed_jordan_defect_above_five": {
+      "comparison": "strictly positive Fraction",
+      "margin": "44511508001/1000000000000",
+      "passed": true
+    },
+    "perturbed_radius_above_179_over_100": {
+      "comparison": "strictly positive Fraction",
+      "margin": "9/1000",
+      "passed": true
+    },
+    "potential_limit_above_four": {
+      "comparison": "strictly positive Fraction",
+      "margin": "227/20000",
+      "passed": true
+    },
+    "radius_defect_above_9_over_100": {
+      "comparison": "strictly positive Fraction",
+      "margin": "5999/1000000",
+      "passed": true
+    },
+    "sqrt2_below_three_halves_squared": {
+      "comparison": "strictly positive Fraction",
+      "margin": "1/4",
+      "passed": true
+    },
+    "sqrt_gap_below_three_halves_squared": {
+      "comparison": "strictly positive Fraction",
+      "margin": "23/80",
+      "passed": true
+    },
+    "sqrt_jordan_limit_above_nine_quarters_squared": {
+      "comparison": "strictly positive Fraction",
+      "margin": "1913/10000",
+      "passed": true
+    },
+    "square_root_potential_below_21_over_10_squared": {
+      "comparison": "strictly positive Fraction",
+      "margin": "7973/20000",
+      "passed": true
+    },
+    "target_occupation_reachable": {
+      "comparison": "strictly positive Fraction",
+      "margin": "786885413/300000000",
+      "passed": true
+    },
+    "target_occupation_squared_margin": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "786885413/300000000"
+    }
+  },
+  "limits": {
+    "balance_residual_squared": "(4/5)*h + (5024/25)*h^2",
+    "bosonic_potential": "80227/20000",
+    "cap_squared": "167/50",
+    "center_joint_comparison_upper": "-9787717965396611/5553779865930000",
+    "full_inertia_lower": "157/80",
+    "jordan_defect": "26269/5000",
+    "matrix_radius_defect": "1/10",
+    "neighborhood_joint_comparison_upper": "-3063187471168461443291967/1816968922016500000000000",
+    "radius": "9/5",
+    "spatial_gram": "diag((157/400)*I_8, 1/10)"
+  },
+  "rank_scope": "All sufficiently large ranks divisible by four, selected from the accepted Haar/expander events. No explicit numerical rank onset is claimed.",
+  "scope": "Rational constants and margins only. This is a full-Fock fiber obstruction, not a physical low-energy spatial source or a claim that every previously excluded parametrized tube is escaped.",
+  "status": "passed"
+}

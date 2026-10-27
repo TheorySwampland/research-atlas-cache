@@ -1,0 +1,176 @@
+{
+  "result": "passed",
+  "source_sha": "104716666422a5bb310d009b335baf713fea58a5",
+  "preceding_cache_sha": "a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d",
+  "check_count": 24,
+  "checks": [
+    {
+      "name": "rank_lower_factorization",
+      "passed": true,
+      "proof": "2(n^2-1)-3n=(2n+1)(n-2)>=0 for n>=2"
+    },
+    {
+      "name": "uniform_delta_bound",
+      "passed": true,
+      "proof": "pi<4 and log(2)>1/2 give c_chi<128; delta_tilde_n <= 2^-36+128/9 <16"
+    },
+    {
+      "name": "uniform_H_norm_coefficient",
+      "passed": true,
+      "proof": "8<c0=8sqrt(2)+1/18<13; h_n^2/2<=1/18<c0"
+    },
+    {
+      "name": "tail_to_H_bound",
+      "passed": true,
+      "proof": "8q_L+delta_tilde||u||^2 <=8(q_L+c0||u||^2)"
+    },
+    {
+      "name": "gradient_square_coefficients",
+      "passed": true,
+      "proof": "|grad theta|^2 <= 8pi^2 n/(K^2 sigma^4 g)+25pi^2/(2sigma^2)"
+    },
+    {
+      "name": "Ward_radius_power",
+      "passed": true,
+      "proof": "sigma*r^2*sigma^-4 <= sigma^-1, paying the Hardy weight"
+    },
+    {
+      "name": "Ward_second_factor_coefficients",
+      "passed": true,
+      "proof": "second factor <= [4pi^2 n kappa/(K^2 h^2)+50pi^2sqrt(2)lambda]H[u]"
+    },
+    {
+      "name": "Ward_gap_coefficient",
+      "passed": true,
+      "proof": "K^2>=48pi^2 a^-2 kappa d^3 n^-2/3 makes the squared gap contribution <=a^2n^2/4"
+    },
+    {
+      "name": "Ward_radial_coefficient",
+      "passed": true,
+      "proof": "lambda=a^2n^2s^2h^2/(600pi^2sqrt(2)) makes the squared radial contribution exactly a^2n^2/4"
+    },
+    {
+      "name": "intrinsic_K_power_identity",
+      "passed": true,
+      "proof": "n*s^2*h^4=d^-3 n^2/3, so its reciprocal is d^3 n^-2/3"
+    },
+    {
+      "name": "explicit_K_coefficient_margin",
+      "passed": true,
+      "proof": {
+        "required_to_chosen_ratio": "3/4"
+      }
+    },
+    {
+      "name": "explicit_K_rank_exponent",
+      "passed": true,
+      "proof": "kappa<=2^14 n^8 and d^3<=n^6 require n^40/3 in K^2"
+    },
+    {
+      "name": "lambda_is_a_valid_tail_parameter",
+      "passed": true,
+      "proof": "n^2s^2h^2=n^5/3/d<=4/3; pi^2sqrt(2)>1 gives 0<lambda<a^2/450<=1"
+    },
+    {
+      "name": "physical_charge_gap_coefficient",
+      "passed": true,
+      "proof": "the gap part of the physical charge debit is <=a^2n^2h^2H/12"
+    },
+    {
+      "name": "physical_charge_radial_coefficient",
+      "passed": true,
+      "proof": "the radial part is a^2n^2h^2H/(12sqrt(2))"
+    },
+    {
+      "name": "physical_charge_total_coefficient",
+      "passed": true,
+      "proof": "1/sqrt(2)<1 implies total physical charge debit <=a^2n^2h^2H/6"
+    },
+    {
+      "name": "global_charge_energy_coefficient",
+      "passed": true,
+      "proof": "n^2h^2 alpha<=8/27 and the prefactor is 1/6"
+    },
+    {
+      "name": "global_charge_norm_coefficient",
+      "passed": true,
+      "proof": "sum_a n_a^2 h_a^2 <=(2/9)N; c0<13<27"
+    },
+    {
+      "name": "product_Gram_loss_coefficients",
+      "passed": true,
+      "proof": "alpha<=2/3, delta<16, and at most N/2 nontrivial children give a^2(6E0+8N||eta||^2)"
+    },
+    {
+      "name": "exact_rank_stress_checks",
+      "passed": true,
+      "proof": {
+        "ranks": [
+          2,
+          1024
+        ],
+        "exact_inequalities": 9207,
+        "fractional_power_method": "cubed to rational identities",
+        "universal_argument": "the factorizations above apply to every n>=2"
+      }
+    },
+    {
+      "name": "all_rank_Ward_rate",
+      "passed": true,
+      "proof": {
+        "absolute": "-3",
+        "relative_to_q": "-5/2"
+      }
+    },
+    {
+      "name": "all_rank_current_rate",
+      "passed": true,
+      "proof": {
+        "absolute": "-7",
+        "relative_to_q": "-13/2"
+      }
+    },
+    {
+      "name": "product_source_rate",
+      "passed": true,
+      "proof": {
+        "Gram_loss": "-7",
+        "extra_source_norm": "-7/2",
+        "existing_source_floor_order": "-13/4",
+        "extra_source_improvement": "-1/4"
+      }
+    },
+    {
+      "name": "universal_symbolic_sine_cosine_product_identities",
+      "passed": true,
+      "proof": {
+        "method": "exact multivariate polynomials with Fraction coefficients",
+        "verified_identities": {
+          "complement_square_difference": true,
+          "union_telescoping_induction": true,
+          "union_inequality_margin": true,
+          "partition_mass_induction": true,
+          "partition_IMS_induction": true
+        },
+        "complement_bound": "1-x^2-(1-x)^2=2x(1-x)>=0 on [0,1]",
+        "union_bound": "1-px=(1-p)+p(1-x), and (1-p)+(1-x)-(1-px)=(1-p)(1-x)>=0",
+        "universal_partition_induction": "Start with empty-product mass=1 and IMS cost=0. Appending a sine/cosine pair with squared weights x and 1-x preserves mass and maps energy to energy+mass*debit. Thus every finite number of children has mass=1 and total IMS cost equal to the sum of the individual debits.",
+        "analytic_coordinate_input": "Different children use disjoint physical coordinate blocks; |grad cos(theta)|^2+|grad sin(theta)|^2=|grad theta|^2."
+      }
+    }
+  ],
+  "analytic_inputs": [
+    "original physical charge product rule and Lipschitz Ward form",
+    "left scalar multiplication commutes with right Clifford action",
+    "all-rank weighted inertia tail",
+    "weighted first Hardy endpoint",
+    "companion explicit geometric bound kappa_n<=2^14 n^8"
+  ],
+  "scope": [
+    "locally Lipschitz masks, first physical form only",
+    "original current uses unchanged noncommuting C_a eta",
+    "joint-support product source need not retain support after C_a",
+    "no q/3 assertion is transferred automatically to the new product source",
+    "no boundedness of the unbounded primitive zeta B is inferred"
+  ]
+}
