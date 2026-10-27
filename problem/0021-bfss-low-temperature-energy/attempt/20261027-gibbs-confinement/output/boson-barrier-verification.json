@@ -1,0 +1,72 @@
+{
+  "casimir": {
+    "cases": [
+      {
+        "analytic_maximum": 4.0,
+        "complex_adjoint_copies": 1,
+        "fock_dimension": 8,
+        "largest_Casimir": 3.9999999999999987,
+        "rank": 2
+      },
+      {
+        "analytic_maximum": 12.0,
+        "complex_adjoint_copies": 2,
+        "fock_dimension": 64,
+        "largest_Casimir": 12.000000000000005,
+        "rank": 2
+      },
+      {
+        "analytic_maximum": 24.0,
+        "complex_adjoint_copies": 3,
+        "fock_dimension": 512,
+        "largest_Casimir": 24.00000000000003,
+        "rank": 2
+      },
+      {
+        "analytic_maximum": 40.0,
+        "complex_adjoint_copies": 4,
+        "fock_dimension": 4096,
+        "largest_Casimir": 40.0,
+        "rank": 2
+      },
+      {
+        "analytic_maximum": 16.0,
+        "complex_adjoint_copies": 1,
+        "fock_dimension": 256,
+        "largest_Casimir": 15.999999999999998,
+        "rank": 3
+      }
+    ],
+    "maximum_absolute_error": 2.842170943040401e-14,
+    "scope": "Exact adjoint exterior modules, not the interacting Hamiltonian."
+  },
+  "constant": {
+    "rank_minimum": 32,
+    "ranks_checked_exactly": 2022,
+    "scope": "Rational constants and determinant-sector inclusion only."
+  },
+  "numpy_version": "2.3.5",
+  "oscillator": {
+    "cutoff_cases": 21,
+    "maximum_radius_norm_over_bound": 0.6756934194315277,
+    "scope": "Finite oscillator algebra with sufficient boundary padding."
+  },
+  "quartic": {
+    "matrix_tuple_cases": 48,
+    "maximum_ratio": 0.31418800051917395,
+    "scope": "Pointwise quartic norm bound, not a probability ensemble for BFSS."
+  },
+  "scipy_version": "1.17.0",
+  "scope": "Algebraic and solvable/model calibration; not proof certification or BFSS thermal data.",
+  "spectral": {
+    "maximum_Ritz_shift_over_bound_above_roundoff": 0.1411159590498865,
+    "maximum_Sylvester_residual": 8.146442993467785e-15,
+    "maximum_pullback_error": 4.27328193424154e-09,
+    "maximum_tail_over_bound": 0.0017091583497537857,
+    "maximum_weighted_residual": 2.386014506256624e-14,
+    "scope": "Positive block-banded toy matrices; no eigenvector-count summation.",
+    "whole_spectral_subspace_cases": 24
+  },
+  "status": "pass",
+  "total_cases": 2120
+}
