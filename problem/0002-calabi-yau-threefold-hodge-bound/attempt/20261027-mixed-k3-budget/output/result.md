@@ -9,13 +9,15 @@
 1. 点或曲线 Mori 基底与 Picard 数一曲面基底的混合配对可闭合。因此在源项目的精确半稳定 K3 链框架内，每端的终端基底现在可为点、曲线或 Picard 数一曲面，任意组合。
 2. 高 Picard 数曲面基底在共同实际底映射情形可控；进一步，对合生成有限群且两收缩配置的完整群轨道并集负定时可控。最新证明已不要求两配置相同，并保留共同收缩中消失的判别式分量。对合无需交换，群阶自动不超过 $16$。
 3. 完整判别式 trace 约束排除所有非零齐次分配方向。对固定 K3、固定对合对及固定 trace 上界，预算无界必迫使两对合共同保持一个 genus-one 边界纤维化；此结论尚未跨变化的几何数据统一。
-4. 共同 genus-one pencil 在有限边界映射情形实际下降到终端 cap，其一般曲面纤维对有界。若双方在 pencil 底上的作用都非平凡且所有 K3 纤维不可约，完整质量与加权亏格均不超过 $8$，终端第三 Betti 数为零，得到一个不要求对合群有限的新整链有界子类。
-5. 完整加权最小选择子截面环的权 $-3$ 在一个数值分支消失，在另一分支由三次常数和四次线性值检测。权 $-9$ 障碍检测把三次常数核内的积分问题化为有限线性求解及两组三次式。新增的二阶扭曲迹规范进一步把 sextic 修正压到 primitive cubic 的对称二次张量空间，并改进充分维数条件。全部论证允许源 Francia／固定曲线情形，未产生非零解。
+4. 共同 genus-one pencil 在有限边界映射情形实际下降到终端 cap，其一般曲面纤维对有界。第四批完全去掉了纤维不可约条件：若双方在 pencil 底上的作用都非平凡，则 $M\le272,\ G\le8$，且终端 $b_3(W_i)=0$。无需对合群有限。进一步允许所有例外曲线均竖直的非有限边界映射，得到另一组绝对预算与终端 Betti 界；有限负半定奇异轨道配置在双非平凡底作用下也进入此分支。
+5. 完整加权最小选择子截面环的权 $-3$ 在一个数值分支消失，在另一分支由三次常数和四次线性值检测。权 $-9$ 障碍检测、二阶中心迹规范和第四批的移动中心关联簇，现给出 $\tau\ne0$ 下捕获全部可积三次类的有限方程检验，并进一步改进充分维数条件。全部论证允许源 Francia／固定曲线情形，仍未产生非零解。
 6. 对一般高秩底项，只保留每端一个法类交数上界不足以控制分配质量。固定 K3 上有明确反例；该反例同时明确违反实际锥曲线判别式有效性，故没有构造目标 CY₃ 反例。
 
 **原题仍然未解决。** 新推导与源项目依赖在各证明稿中分开列示。源项目自述待独立复核的几何结论没有在本批次中自动升级为已独立验证定理。
 
-首批提交：[a3169914c2e21453abf5452bfbb98326202daf6a](https://github.com/ACACIA0047/research-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a)；第二批：[6f437932e504f209cc8c2f234bc4479b7534ce77](https://github.com/ACACIA0047/research-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77)。第三批新增五篇完整证明：[轨道根与总判别式预算](../work/orbit-root-discriminant-budget.md)、[判别式根拓扑](../work/conic-discriminant-root-topology.md)、[共同 pencil 的 cap 纤维](../work/common-pencil-cap-fiber.md)、[不可约 pencil 的绝对竖直预算](../work/irreducible-pencil-vertical-budget.md)、[三次扭曲迹规范](../work/cubic-trace-centered-correction.md)。
+首批提交：[a3169914c2e21453abf5452bfbb98326202daf6a](https://github.com/ACACIA0047/research-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a)；第二批：[6f437932e504f209cc8c2f234bc4479b7534ce77](https://github.com/ACACIA0047/research-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77)；第三批：[b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c](https://github.com/ACACIA0047/research-cache/commit/b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c)。第四批新增四篇完整证明：[可约 pencil 的完整预算](../work/reducible-pencil-vertical-budget.md)、[可约 pencil 的终端拓扑](../work/common-pencil-reducible-topology.md)、[竖直例外边界与半定轨道](../work/vertical-exceptional-pencil.md)、[三次移动中心关联簇](../work/cubic-moving-center-incidence.md)。
+
+提交前发现同一尝试的第四批并行提交 [774b3dc177c691147aa91cbebe74a4fbbac6fd33](https://github.com/ACACIA0047/research-cache/commit/774b3dc177c691147aa91cbebe74a4fbbac6fd33)。本次在它之上合并：完整保留其三篇原稿和来源记录，接续其根质量缺口，并保留判别式质量及底作用群的补充结果。下文单列两组结果的关系，避免把原稿的历史未解项误读为当前缺口。
 
 ## 原题与文献基线
 
@@ -312,6 +314,163 @@ h^{1,1}(X_t)\le29+8\iota,
 \]
 仍未断言每个目标 CY₃ 都落入这一退化类。可约 K3 纤维中，竖直分支不再等于完整 $F$，上述配对左侧不能直接写成 $uM$，这是该路线下一项具体缺口。
 
+### 第四批并行稿：加权根预算与有限底作用
+
+并行提交的 [reducible-pencil-weighted-budget.md](../work/reducible-pencil-weighted-budget.md) 在同一有限边界、双非平凡底作用设定下，由未经修正的实际 $b_i$ 得到
+\[
+\frac{b_1A_1+b_2A_2}{u}
++\frac{b_1h_1^*\Delta_1+b_2h_2^*\Delta_2}{2u}
++\frac{-(b_1-b_2)^2}{u}
+=\frac{2(b_1R_1+b_2R_2)}u\le8.
+\]
+该式保留实际 joint polarization，且各项非负。可约纤维根的总数由秩估计至多为 $36$；非根竖直 prime 是完整不可约纤维。因此它已给出 $G\le8$，并把可能的质量增长局限于有限根支持上的重复系数。
+
+该稿还有保留价值的独立判别式估计：$\Delta_i$ reduced 且 $h_i$ 是有限双覆盖，每条根在 $h_i^*\Delta_i$ 中系数至多二；非根部分的总质量由能量式至多为十六。故
+\[
+\boxed{\sum_iM(h_i^*\Delta_i)\le160,\qquad
+\sum_iG(h_i^*\Delta_i)\le16.}
+\]
+这是有限边界下完整判别式拉回的单独预算，与下文的联合加权预算并存。原稿对出现项给出的条件 $b_iC\ge\varepsilon u$ 会推出 $M\le8/\varepsilon$，但未证明统一 $\varepsilon$；下文通过 signed vertical correction 直接控制质量，无需加入这一分离条件。
+
+并行 [reducible-pencil-topology.md](../work/reducible-pencil-topology.md) 用有限双覆盖的节点提升，结合 K3 奇异纤维的总 Euler 数 $24$，证明每端判别式节点数 $\nu_i\le24$。若 $r_i^\Delta$ 为判别式的有理归一化分量数，conic Euler 公式给出
+\[
+b_3(W_i)=2(\nu_i-r_i^\Delta)\le48.
+\]
+这份节点计数原稿完整保留。下文对整个连通判别式使用 scheme fiber 上同调，将同一设定的结论加强为 $b_3(W_i)=0$。
+
+最后，[pencil-base-dihedral-action.md](../work/pencil-base-dihedral-action.md) 给出独立的底作用结论：若 $\bar\sigma_i$ 是两个非平凡底对合，则
+\[
+\operatorname{ord}(\bar\sigma_1\bar\sigma_2)\le24,\qquad
+|\langle\bar\sigma_1,\bar\sigma_2\rangle|\le48.
+\]
+证明使用相对 Jacobian 的最小 Weierstrass 权 $8,12,24$ 数据：非恒定 $j$ 的一般纤维控制 deck 阶；恒定 $j$ 时最小性确保至少三个坏纤维位置，再由至多二十四个位置控制 Möbius 旋转阶。乘积适当幂沿一般 genus-one 纤维是 Jacobian 平移，可以具有无限阶。有限底作用不意味着整个 K3 deck 群有限。这个补充结果没有被下文的质量证明作为有限群假设使用。
+
+### 所有可约纤维：恢复完整质量预算
+
+第四批 [reducible-pencil-vertical-budget.md](../work/reducible-pencil-vertical-budget.md) 保留有限实际边界、共同 primitive nef fiber class $F$ 和双方非平凡底作用，去掉所有纤维不可约的假设，也不要求 pencil 有 section。
+
+关键是为整个竖直数值子空间构造一个正泛函。若 scheme fiber
+\[
+T=\sum_{j=1}^{k_T}m_jC_j\sim F,\qquad s_T=\sum_jm_j,
+\]
+则令
+\[
+\ell(C_j)=1/s_T,\qquad\ell(F)=1.
+\]
+每个纤维的交矩阵核恰为其重数向量；不同纤维互相正交。因此全部数值关系仅由“各完整纤维等于 $F$”生成，$\ell$ 数值良定义，并被任何保持 pencil 的自同构固定。竖直根空间嵌入 $F^\perp/\mathbb RF$，总秩至多 $18$。Kodaira 表遂给出 $s_T\le34$，且
+\[
+M(D)\le34\ell(D),\qquad G(D)\le\ell(D)
+\]
+对每个有效竖直出现项列表成立，保留全部重复及系数。
+
+实际极化仍给出 $b_1F=b_2F=u>0$。分别添加 signed vertical correction $r_i$，使
+\[
+q_i=b_i+r_i,\qquad \sigma_i^*q_i=q_i,\qquad
+q_iC=u\ell(C)
+\]
+对每条竖直 prime 成立。修正通过逐纤维的半定交矩阵求解，再只对各自对合平均；不要求两个对合生成有限群，也不要求 $q_i$ nef。
+
+令 $e=q_1-q_2$，则 $e$ 与整个竖直子空间正交，所以
+\[
+e(b_1-b_2)=e^2\le0.
+\]
+把完整 trace $n_i+\sigma_i^*n_i=4R_i-h_i^*\Delta_i$ 与各自 $q_i$ 配对，得到精确恒等式
+\[
+\boxed{
+2\ell(A)+\ell(h_1^*\Delta_1+h_2^*\Delta_2)
+=4\ell(R_1+R_2)+\frac{2e^2}{u}\le16.
+}
+\]
+每个 $R_i$ 只在两个固定底点对应的纤维上，且 reduced，故 $\ell(R_i)\le2$。于是
+\[
+\boxed{M\le272,\qquad G\le8.}
+\]
+更精确地，若 $\mathcal D=h_1^*\Delta_1+h_2^*\Delta_2$，则
+\[
+2M+M(\mathcal D)\le544,\qquad
+2G+G(\mathcal D)\le16.
+\]
+旧的 $M\le8$ 是没有可约纤维时的更强特例。新的证明没有将单个纤维分支替换成整个纤维，也没有把 $n_i\in F^\perp$ 偷换成 $n_i$ 竖直。
+
+### 可约 pencil 的终端第三 Betti 数仍为零
+
+[common-pencil-reducible-topology.md](../work/common-pencil-reducible-topology.md) 给出独立于上述质量预算的拓扑证明。对任意 scheme fiber $T\in|F|$，包括非约化者，
+\[
+0\to\mathcal O_S(-F)\to\mathcal O_S\to\mathcal O_T\to0
+\]
+与 $h^0(F)=2$、Serre 对偶给出 $h^1(\mathcal O_T)=1$。任何约化子曲线 $D\subset T$ 的 $H^1(\mathcal O_D)$ 是其商，故维数至多一。有限对合商的取不变量与上同调相容；对两个被交换的纤维，取不变量只保留其中一个。由此，底曲面上每条连通约化竖直曲线 $C$ 都有
+\[
+p_a(C)\le1,\qquad \chi(\mathcal O_C)\ge0.
+\]
+
+实际有限边界使 $W_i,B_i$ 光滑；判别式 $\Delta_i$ 是节点曲线。若节点数为 $\nu_i$，则
+\[
+e(W_i)=2e(B_i)+e(\Delta_i)-\nu_i,\qquad
+e(\Delta_i)=2\chi(\mathcal O_{\Delta_i})+\nu_i.
+\]
+结合 $\rho(W_i)=\rho(B_i)+1$ 与有理连通 Betti 公式，得到
+\[
+b_3(W_i)=-2\chi(\mathcal O_{\Delta_i}).
+\]
+两端分别非负和非正，故
+\[
+\boxed{b_3(W_i)=0.}
+\]
+每个连通判别式分量因此恰有算术亏格一。若 $r_i^{\rm fix}$ 为对合有理固定曲线数，double-cover Euler 还给出
+\[
+\rho(B_i)=10+r_i^{\rm fix}\le20,\qquad
+\rho(W_i)=11+r_i^{\rm fix}\le21.
+\]
+这个计算允许任意可约纤维，不从竖直性错误地推断判别式次数有界。
+
+令
+\[
+Q_{272}=\max_{0\le d\le272\iota}D'_d+2+19\cdot119.
+\]
+结合源 MMP／link／平滑公式，可取整链粗界
+\[
+h^{1,1}(X_t)\le313+272\iota,\qquad
+h^{2,1}(X_t)\le29+136\iota Q_{272}.
+\]
+它仍只适用于既有源 K3 路径框架。
+
+### 非有限边界与负半定轨道配置
+
+[vertical-exceptional-pencil.md](../work/vertical-exceptional-pencil.md) 进一步允许两个实际边界映射非有限，条件是所有 $h_i$-例外曲线均被 $F$ 垂直，并保留两种非平凡底作用。对 quotient factorization $h_i=g_i\pi_i$，上一批已建立
+\[
+n_i+\sigma_i^*n_i=4R_i-h_i^*\Delta_i+D_i,\qquad
+\operatorname{Supp}D_i\subset E_i,\qquad D_i\le1360E_i.
+\]
+这部分逐个端点的证明不需要对合群有限。与 $F$ 配对得到
+\[
+2Fn_i=-Fh_i^*\Delta_i\le0.
+\]
+有效总分配使二者之和非负，故各项均为零；分配及完整判别式总拉回随之竖直。实际极化继续保证 $u>0$，pencil 也通过竖直的双有理收缩下降到正规基底。
+
+每个负定例外配置注入 $F^\perp/\mathbb RF$，至多含 $18$ 条根。每条根位于可约纤维，$\ell(C)\le1/2$，因此 $\ell(E_i)\le9$。带 signed trace 的同一恒等式遂给出
+\[
+2\ell(A)+\ell(h_1^*\Delta_1+h_2^*\Delta_2)
+\le16+1360\cdot18=24496,
+\]
+即
+\[
+\boxed{M\le416432,\qquad G\le12248.}
+\]
+
+判别式拓扑不需要把这个大质量常数代入次数界。光滑 K3 纤维的像是互不相交的光滑椭圆曲线，Euler 贡献为零。其余分支在全部奇异 K3 纤维内；Kodaira Euler 总数 $24$ 控制其分支、归一化亏量和与例外根的接触点。有限商和双有理点替换给出
+\[
+|e(\Delta_i)|\le72,\qquad
+\#\operatorname{Sing}\Delta_i\le43.
+\]
+移除至多 $38$ 个奇异基底／终端奇点像，结合源每条遗漏 conic 纤维 Euler 至多 $2\iota+1$，得到
+\[
+|e(W_i)|\le311+76\iota,\qquad
+b_3(W_i)\le355+76\iota.
+\]
+这些常数与质量／亏格界足以再次完成源整链 Hodge 转移；证明稿列出显式粗式。没有把光滑有限边界的精确 $b_3=0$ 公式用于奇异终端。
+
+还有一个新的轨道入口：若完整例外根轨道是有限集合，其交矩阵负半定且奇异，则某个连通块有正整数核向量，构造有效 nef 平方零类。Hodge 指数迫使所有群平移固定其 primitive ray，得到共同 $F$，全部例外根竖直。**若所得两个底作用都非平凡**，即进入本节；这覆盖了一类上一批负定共同收缩无法处理的配置。带正方向的轨道矩阵、混合／平凡底作用和非竖直例外曲线仍不在结论内。
+
 ## 三次权切向
 
 本节回到截面环，$r$ 表示 $\dim R_1$，与前述 K3 指数无关。对源项目的实际非纤维化最小选择子，令
@@ -468,6 +627,76 @@ q_0=\dim\ker\bigl[T_R^2(-9)\to S_9^*\bigr]
 
 尚未取得实际 $\dim K,p,q_0,\mu_3$ 的足够比较或非零解。所得推进是约束强制修正与缩减一项有效的充分检验，而非预先证明积分存在。
 
+## 可移动三次中心：全部可积类的有限关联簇
+
+第四批 [cubic-moving-center-incidence.md](../work/cubic-moving-center-incidence.md) 把上节的充分切片 $\beta_\xi=0$ 推进为全部可积三次类的有限描述。保留实际全环、$V\ge730$、$K=\ker c_3$、固定低权参数和 $\tau\ne0$；写 $\mu=\mu_3$、$\nu=\mu(\mu+1)/2$，并缩记 $\rho=\rho_6$。
+
+中心规范的一阶代表 $u(\xi)$ 给出 sextic 纯三次映射
+\[
+L_\xi:E_6\to C_3,\qquad
+L_\xi(F)=[u(F)]\bmod R_1R_2.
+\]
+引入可移动中心 $a\in C_3^*$，作实际坐标代换
+\[
+z_j=\widetilde z_j+t a(z_j),\qquad \deg t=3.
+\]
+它不改变切向类。平移后的 sextic 二阶常数恰为
+\[
+\boxed{
+\Psi(\xi,a)=v_6(\xi)+a\circ L_\xi+\rho^*(a^2).
+}
+\]
+施加 $\Psi=0$ 后，权九 syzygy 的标量三级障碍自动消失，剩余障碍仍落在固定的 $q_0$ 维核内。
+
+定义真正需要计算的额外秩
+\[
+\kappa=
+\operatorname{rank}\bigl[
+\ker\rho\to K^*\otimes C_3,\quad
+F\mapsto(\xi\mapsto L_\xi(F))
+\bigr].
+\]
+在 $\ker\rho$ 上，中心迹公式已给出 $v_6=0$，所以新的方程仅为 $a(L_\xi(F))=0$，共 $\kappa$ 个独立双线性式；其余至多 $\nu$ 个二次式。于是存在由
+\[
+p+\nu+\kappa\ \text{个二次式与}\ q_0\ \text{个三次式}
+\]
+定义的齐次闭关联簇 $\mathscr Z\subset K\times C_3^*$，满足：
+
+1. $\xi$ 可积，当且仅当存在 $a$ 使 $(\xi,a)\in\mathscr Z$。
+2. $\mathscr Z\to K$ 是有限态射，每个几何纤维的概形长度至多 $\mu+1$。
+3. $\xi=0$ 的纤维只有 $a=0$ 这个闭点，虽可带非约化结构。
+
+充分性直接使用二阶平坦变形、坐标变换及此前的完整障碍截断。必要性则严格从“$\xi$ 已可积”开始：先证明其精确多项式族除以固定正则参数后在整个 $\mathbb C[t]$ 上有限自由，再取真正的 $t=1$ 纤维。次数 $\mu_3$ 作用的迹恒为 $\tau\ne0$；若有限 Artin 代数没有固定闭点，所有 local factors 都被三循环置换，迹应为零。因此存在固定点。该点的权一、二、四变量均为零，三次变量的值正好给出 $\Psi(\xi,a)=0$。这里没有对仍未积分的 $\mathbb C[t]/(t^3)$ 族假设一般纤维。
+
+有限性也具体可见：$\rho$ 满射使每个辅助二次单项式 $a_i a_j$ 都可用一次项和常数表达，所以坐标环作为 $\mathbb C[K]$-模由 $1,a_1,\ldots,a_\mu$ 生成。维数比较因此给出
+\[
+\boxed{
+\dim K>p+\nu+\kappa+q_0-\mu
+\quad\Longrightarrow\quad
+\text{存在非零可积三次类}.
+}
+\]
+零切向上没有非零中心，故新增辅助变量不会制造伪解。
+
+还可限制允许的平移空间 $A\subset C_3^*$。记相应双线性方程秩为 $\kappa_A$，取
+\[
+\Gamma=\max_{A\subset C_3^*}(\dim A-\kappa_A),\qquad
+0\le\Gamma\le\mu.
+\]
+结合原来的 $p+q$ 判据，得到不会弱于上一批的新条件
+\[
+\boxed{
+\dim K>p+\min\{q,\nu+q_0-\Gamma\}
+\quad\Longrightarrow\quad
+\text{存在非零可积三次类}.
+}
+\]
+若实际矩阵满足 $\kappa=0$，则 $\Gamma=\mu$，二次预算由 $\mu(\mu+1)/2$ 降至 $\mu(\mu-1)/2$。这项矩阵条件尚未由 Hilbert 向量推出。
+
+对单个主障碍为零的 $\xi$，令 $U_\xi=L_\xi(\ker\rho)\subset C_3$，则每个中心属于 $U_\xi^\perp$，纤维长度进一步至多 $1+\mu-\dim U_\xi$。因此若 $U_\xi=C_3$ 且 $\beta_\xi\ne0$，该 $\xi$ 不可积。这是可检查的逐类排除条件；没有声称已在某个实际源上实现它。
+
+这一批仍未取得实际 $\dim K,p,q_0,\kappa$ 的足够比较，也未产生非零可积方向。新增结果是更完整的方程描述及有效计数增益，原始无条件 Hodge 上界并未随之解决。
+
 ## 数值失败记录
 
 固定一个沿光滑 $(4,4)$ 曲线分歧的双覆盖
@@ -485,40 +714,11 @@ M=2N,\qquad G=6N.
 \]
 故所列标量约束不足以推广高秩结论。实际锥曲线正常类还必须满足对所有 nef 底测试类的判别式不等式；这个模型的 $Fn_1=12N$、$En_2=16N$ 却分别应当不超过 $8$，对每个 $N\ge1$ 都违反。因此它精确指出丢失的几何条件，同时不能充当 CY₃ 反例。见 [base-term-diagnostic.md](../work/base-term-diagnostic.md)。
 
-## 第四批：可约共同 pencil 的定量化
-
-前三批的不可约 genus-one pencil 子类得到 \(M,G\le8\) 与 \(b_3=0\)。第四批去掉全部 K3 纤维不可约性，但仍要求两个实际边界映射有限、两个覆盖对合在 pencil 底上作用均非平凡；不要求两个对合交换或生成有限群。
-
-由共同中央实际极化所得 \(b_i\) 的 \(u=Fb_i>0\)、有效分配 \(A_i=n_i+b_i-b_j\) 和完整迹公式 \(n_i+\sigma_i^*n_i=4R_i-h_i^*\Delta_i\)，新的精确能量式为
-\[
-\frac{b_1A_1+b_2A_2}{u}
-+\frac{b_1h_1^*\Delta_1+b_2h_2^*\Delta_2}{2u}
-+\frac{-(b_1-b_2)^2}{u}
-=\frac{2(b_1R_1+b_2R_2)}u\le8.
-\]
-各项非负。任何可约 K3 纤维的素分量均为光滑有理 \((-2)\) 根，且由 \(\rho(S)\le20\) 知这样的**不同**根最多 36 条。其余竖直素曲线均为完整的不可约 genus-one 纤维，交数 \(b_iF=u\)。所以**无附加分离条件**
-\[
-\boxed{G(A_1+A_2)\le8,\quad
-\sum_iM(h_i^*\Delta_i)\le160,\quad
-\sum_iG(h_i^*\Delta_i)\le16.}
-\]
-完整判别式拉回的根分量系数至多 2，不能将其与可能高重数的实际 cap/link 出现项混同。关键仍未闭合的是最多 36 条根上的**重复出现质量** \(M_{\rm root}\)。
-
-另一个独立新引理表明，实际 conic 判别式每个节点必在 K3 双覆盖的约化原像中提升为奇点。Kodaira 分类给出 K3 pencil 全部奇异纤维的奇点总数至多 24，所以每端判别式节点数 \(\nu_i\le24\)。归一化各分量亏格不超过一；若 \(r_i\) 是有理归一化分量数，平滑 conic Mori 模型的 Euler 公式得
-\[
-\boxed{b_3(W_i)=2(\nu_i-r_i)\le48.}
-\]
-至此，**可约共同 pencil 情形的亏格与终端拓扑都不再是整链 Hodge 上界的缺口**；只剩实际出现项的根系数质量及更外层的全局退化产生问题。若能统一给出 \(b_iC\ge\varepsilon Fb_i\)（所有实际出现根，固定 \(\varepsilon>0\)），则 \(M\le8/\varepsilon\)，借源 MMP/平滑引理可得到对应子类的统一 Hodge 上界；目前未证明这样的绝对 \(\varepsilon\)。
-
-同批证明底作用群的有限性：每个非平凡底对合诱导的 Möbius 变换保持 Jacobian 的 \(j\)-函数与 K3 奇异纤维位置，结合权 \(8,12,24\) 的最小 Weierstrass 数据可证明两底对合生成的二面体群阶至多 \(48\)。乘积适当幂沿一般 genus-one 纤维是 Jacobian 平移，可能有无限阶。**有限底作用不等于有限 K3 deck 群。**
-
-完整新证明在 [可约 pencil 终端拓扑](../work/reducible-pencil-topology.md)、[可约 pencil 加权根预算](../work/reducible-pencil-weighted-budget.md)、[底二面体作用](../work/pencil-base-dihedral-action.md)。涉及源 cap/MMP 结果继续标记为待独立数学复核；没有宣称覆盖所有 Calabi–Yau 三维簇。
-
 ## 检查与后续
 
 [精确算术脚本](../script/check_identity.py) 使用标准库 Fraction，对总秩不超过 19 的全部 38 个不可约 ADE 类型检查逆 Cartan 矩阵非负性、逆矩阵恒等式和最大行和 170（在 $D_{19}$ 达到），从而复算 9691 与 12921。它还精确验证三次权 HN 下界的展开及 $V=730$ 时的正值。[输出](check.json) 不声称机器验证几何定理。
 
-四个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。新增的轨道根预算与判别式拓扑接口已交叉核对：严格变换的次数、全部收缩接触点和奇异基底处移除纤维的计数相容。三次迹规范所用 Hilbert 向量也在源全 Chern 接口中核实，未引入有限基点假设。外部原始来源与具体定位保存在 provenance。提交前检查本目录内文件链接、来源固定提交、公式标记和路径范围；这些完整性检查不替代独立数学复核。
+四个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。本批定向交叉核对了竖直泛函的数值关系、逐个对合修正、负半定能量恒等式、scheme fiber 的上同调、非有限边界的严格变换和收缩接触点。新增三次关联簇的坐标平移、全局有限自由参数商、必要性固定点论证、有限投影及维数计数也已逐项读取。Kodaira 表在 Huybrechts 原文中核对，明确其定义不要求 section；新增的基本代数来源为 Stacks 00KD 与 00JB。所有外部定位保存在 provenance。提交前检查本目录内文件链接、来源固定提交、公式标记和路径范围；这些完整性检查不替代独立数学复核。
 
-下一步的几何工作集中在不负定的完整轨道根配置、共同 pencil 的可约纤维和混合底作用，以及终端 cap pencil 向原退化／平滑的延拓。加权工作则是计算真实切向的主障碍与中心二次迹矩，检验新的维数比较。更根本的全局缺口仍是：没有证明任意目标 CY₃ 必能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，更没有满足原题全部假设的无界 Hodge 序列。
+下一步的几何工作集中在共同 pencil 的混合／平凡底作用与水平项、非竖直例外曲线，以及带正方向或尚未导出适用 pencil 的完整轨道配置。可约纤维本身已在双非平凡底作用分支中闭合；pencil 向原退化／平滑的延拓仍未建立。加权工作则是计算真实切向的主障碍、纯 sextic 一阶矩阵与中心二次迹矩，检验移动中心的新维数比较或逐类排除条件。更根本的全局缺口仍是：没有证明任意目标 CY₃ 必能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，更没有满足原题全部假设的无界 Hodge 序列。
 
