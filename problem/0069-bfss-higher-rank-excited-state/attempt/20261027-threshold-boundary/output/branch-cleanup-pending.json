@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-28",
+  "repository": "ACACIA0047/research-cache",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "status": "pending_not_deleted",
+  "deletions_performed": 0,
+  "verification": "Current branch listing and the user's merged PR listing were read. All eight branch heads equal their merged PR heads; PRs #1--#8 report merged=true and base=main.",
+  "execution_blocker": "The exposed GitHub actions have no delete-ref/delete-branch action. Browser has only read actions. The container Git transport test failed with 'Could not resolve host: github.com'.",
+  "script": "script/cleanup-branch.sh",
+  "script_blob": "45e23b9b9721ba09c827654ffa636703f4d84394",
+  "script_check": "bash -n passed; no authenticated remote dry run or deletion was executed",
+  "safety": "Default dry-run; --apply required. Checks merge ancestry in freshly fetched main, exact current head SHA, then uses one atomic push with explicit per-ref leases. No fallback without atomicity or leases.",
+  "branch": [
+    {"name": "attempt/0069-threshold-boundary-20261027-80a2594", "head_sha": "80a2594367721831e04b7d51ba28a0300159def2", "pr": 1, "merged": true, "merge_sha": "608d15df703ab21d22a7a84adb26bc4275e3d9e3"},
+    {"name": "attempt/0069-threshold-boundary-batch002-b592e29d", "head_sha": "b592e29d6e8f1d6e3dedc1649c86e14afde65799", "pr": 2, "merged": true, "merge_sha": "f86924b420a63a716315b60261c29e59663620c8"},
+    {"name": "attempt/0069-threshold-superspin-admission-batch003", "head_sha": "6abed2ca675eb21258541a846adfb56f212d1874", "pr": 3, "merged": true, "merge_sha": "197c684e7719b8f6e2e40cc86aef35461e24ddb1"},
+    {"name": "attempt/0069-zero-average-batch004", "head_sha": "01a49cdb2a58bdd2b09d4c90c6c23d94f7b2613e", "pr": 4, "merged": true, "merge_sha": "b75706edfd24015461bc140dfbe498524b037dce"},
+    {"name": "attempt/0069-frozen-energy-selection-batch005", "head_sha": "b72476ab2c8970e12e65948df8f4339ecbbb353c", "pr": 5, "merged": true, "merge_sha": "c0fa8ac24128526310d7b52267569fb16ca77839"},
+    {"name": "attempt/0069-complete-hermite-detector-batch006", "head_sha": "6db827b5ebe471d39800a4f52bb1b3530b456d3e", "pr": 6, "merged": true, "merge_sha": "b0eee3693e592de846b3788f716e2490ac6c93a3"},
+    {"name": "attempt/0069-charge-compactness-batch007", "head_sha": "414be523b46a2fde56a90b584f1f0474ddd40611", "pr": 7, "merged": true, "merge_sha": "4f1a883aafd48a59d2c54bd15dbaafd6d7aad0c0"},
+    {"name": "attempt/0069-spatial-charge-bound-batch008", "head_sha": "46b9741a9e958b6ab947ca683ca1ecba23c69a10", "pr": 8, "merged": true, "merge_sha": "3829b8a45a863b7fc1aec96371b5248f61be640d"}
+  ]
+}

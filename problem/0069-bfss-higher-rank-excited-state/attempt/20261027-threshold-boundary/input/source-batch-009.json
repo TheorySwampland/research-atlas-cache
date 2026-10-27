@@ -1,0 +1,47 @@
+{
+  "date": "2026-10-28",
+  "cache_batch": 9,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "previous_cache_batch_commit": "3829b8a45a863b7fc1aec96371b5248f61be640d",
+  "target_base_commit": "6404f106d7e2a707c0c87227da5a28abf680b22a",
+  "prior_attempt_blob": "becd6def66248aabae0f4d936b2398420564ad40",
+  "source_files": [
+    {"path": "input/openai/threshold-bound-state/sections/02-algebra.tex", "blob_sha": "23c3fbec0333dfa2ad593fafeb3d5e6c03f1e879", "use": "Canonical closed physical supercharge algebra and covariance only; no ground-state existence theorem imported"},
+    {"path": "work/superspin-route.md", "blob_sha": "351ba7ee6fbcf974e8dbe3bb32f3e9675fd11fdd", "use": "Bounded normalized charges, finite Clifford factorization, and exact superspin action"},
+    {"path": "work/low-rank-superspin-channel.md", "blob_sha": "ed02f1dc3c66b475391d1309ab0cb24dd0d7ba9a", "use": "Equation (11a), conditional full-operator SU(3) sector essential threshold. Channel-model equation (11) is not substituted for it."}
+  ],
+  "cache_dependencies_at_previous_batch_commit": [
+    "work/charge-occupation-localization.md",
+    "work/compact-charge-certificate.md",
+    "work/spatial-charge-enclosure.md",
+    "work/finite-radius-charge-exclusion.md"
+  ],
+  "analytic_check": [
+    "right Clifford action order and the 1/16 residual normalization",
+    "one-dimensional joint characters on End(C^256)",
+    "exact 17-branch decomposition and gap 15 a^2/64",
+    "zero-energy contribution and nonlocal matching projection boundary",
+    "diagonal Spin(9) label equals actual superspin only on the matching branch",
+    "finite positive certificate requires a genuine full-operator sector essential gap",
+    "proper positive spectral preimages and 256-fold physical multiplicity conversion",
+    "two-shell full charge outputs and complete form-domain localization"
+  ],
+  "independent_proof_audit": false,
+  "numerical_research_example_added": false,
+  "physical_trial_inequality_evaluated": false,
+  "sector_threshold_numerically_certified": false,
+  "higher_rank_eigenvalue_certified": false,
+  "maintenance": {
+    "requested_branch_cleanup": true,
+    "verified_merged_branch_count": 8,
+    "branches_deleted": 0,
+    "status": "blocked by exposed deletion capability and container network; pending inventory retained",
+    "cleanup_script_blob": "45e23b9b9721ba09c827654ffa636703f4d84394",
+    "cleanup_script_check": "bash -n passed; actual remote operation not run",
+    "planned_publication": "leased direct main update; no additional temporary branch"
+  },
+  "scope": "Only this existing attempt. Original all-rank assertion remains unresolved."
+}
