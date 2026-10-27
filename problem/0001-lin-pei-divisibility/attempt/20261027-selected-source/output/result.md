@@ -1,8 +1,8 @@
 # Selected-source continuation result
 
-Research date: 2026-10-27. This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. Its first batch integrated the nineteen notes left by the interrupted forty-sixth batch and added three derivations and an exact certificate protocol. Its second batch applies that framework to the actual Kummer branch, integral translation sources, and the complete contracted vacuum return. The [source review](../input/source-review.md) identifies the inherited statements and their scope.
+Research date: 2026-10-27 (UTC). This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. Its first batch integrated the nineteen notes left by the interrupted forty-sixth batch and added three derivations and an exact certificate protocol. Its second batch applies that framework to the actual Kummer branch, integral translation sources, and the complete contracted vacuum return. Its third batch evaluates the complete weight-two return, supplies explicit full-circle endpoints, and preserves the original boundary contact in the finite certificate. The [source review](../input/source-review.md) identifies the inherited statements and their scope.
 
-**The universal Lin–Pei proposition remains unresolved.** The second batch removes a scalar branch-denominator obstruction, replaces a growing translation-height cost by explicit integral source witnesses, and reconstructs contracted charged pairs from finite neutral data. No proof for the complete specified VOA class and no counterexample satisfying all hypotheses have been obtained.
+**The universal Lin–Pei proposition remains unresolved.** The newest arithmetic gain makes one complete observed vacuum channel integral by a permitted auxiliary-prime choice. All two-step returns of the actual weight-two Casimir now depend on two explicit scalars, including every noncommuting current term. Their universal integrality and the remaining complete-source comparison are not established. No counterexample satisfying all hypotheses has been obtained.
 
 ## Objective and unchanged arithmetic target
 
@@ -440,3 +440,310 @@ The reproducible [source-identity checker](../script/check-source-identity.py) u
 The next useful arithmetic input is now more specific: prove divisibility of the actual finite neutral trace/Gram numerator, or exhibit cancellation of its complete contracted source, at the original two-dual normalization. The new ordinary \(C_2\) witnesses can also be inserted as labelled columns into an actual complete relation presentation and tested by the branch certificate (13). A free-row regularity witness and all source-modulus columns must survive that insertion.
 
 The remaining global step still includes the physical square placements, positive partners, secondary record, exterior contribution and the genuine circle relation. The vacuum contracted scalar is only one functional of that larger source. Neither the new reconstruction nor the uniform seed-weight translation bound establishes the prime-specific target in (1) by itself.
+
+## Third batch: the complete weight-two Casimir
+
+The [weight-two calculation](../work/casimir-vacuum-arithmetic.md) now evaluates a complete actual neutral state from the preceding reconstruction. In this and the following sections, `c=pi^delta` denotes the original one-dual clearing scalar; the central charge remains `24n`. Write
+
+\[
+D=\dim V_n,\quad d_1=\dim V_1,\quad h=nm,\quad
+\epsilon=(-1)^h,\quad \omega_U=\sum_t\omega^{(t)}.
+\]
+
+For the actual current form \(\kappa(x,y)=x_1y=-B_V(x,y)\), use the original \(B_V\)-dual current bases to form
+
+\[
+K_r=\sum_{t,a}e_a^{(t)}e^{a\,(t+r)}.
+\]
+
+The sum over \(r\in\mathscr D\) below chooses one representative of every nonzero residue modulo sign in \(\mathbb Z/m\mathbb Z\). Every unordered two-slot orbit occurs once; no division by two changes the state normalization. Define
+
+\[
+\begin{aligned}
+b_\ell&=\ell\sum_{k=1}^{\lfloor n/\ell\rfloor}\dim V_{n-k\ell},\\
+q(z)&=\frac{z}{(1-z)^2},\\
+\Psi(z)&=D\left(\frac1{12}+q(z)\right)
++\sum_{\ell=1}^n b_\ell(z^\ell+z^{-\ell}-2).
+\end{aligned}
+\]
+
+Then the complete contracted weight-two state is
+
+\[
+\boxed{\mathscr C=C_2
+=\epsilon c\left[
+\frac D{12}\omega_U-\frac1{m^2}
+\sum_{r\in\mathscr D}\Psi(\zeta_m^r)K_r
+\right].}
+\tag{25}
+\]
+
+The proof combines the inherited actual neutral transpose with the critical weight-two trace
+\(\operatorname{Tr}_{V_n}o(a)=D B_V(\omega,a)/12\), and evaluates the entire two-slot current trace. All one-slot nonconformal components cancel, while all two-slot current components remain. Thus (25) is a full state identity, not only a conformal projection.
+
+The canonical state denominator is still significant. If the conformal vector has content \(e_\omega\), mode closure proves \(0\le e_\omega\le v_\pi(2)\). Hence requiring the complete state to be integral forces
+
+\[
+v_\pi(cD)\ge v_\pi(12)-e_\omega.
+\]
+
+With unit original \(c\), the ternary inequality already contains the conjectural factor \(3\mid D\) when \(3\nmid n\). Moreover, when \(V_1=0\), its zero-mode action on the original charged top is exactly
+\(\epsilon c\,mnD/12\). Requiring that operator to be integral would assume the local target itself. These are concrete reasons to keep the observed complete source before valuation.
+
+### An actual integral vacuum channel
+
+The physical vacuum observation cancels the current inverse Gram:
+
+\[
+\ell_0(K_r)=-\frac{d_1}{m}q(\zeta_m^r).
+\]
+
+Finite root sums now give the entire scalar
+
+\[
+\boxed{
+\begin{aligned}
+\ell_0(\mathscr C)=\epsilon c\bigg[
+&\frac{nD(m^2-1)}{12m}
++\frac{d_1D(m^2-1)(m^2+6)}{1440m^3}\\
+&+\frac{d_1}{2m^3}
+\sum_{\ell=1}^n\ell(m-\ell)b_\ell
+\bigg]. 
+\end{aligned}}
+\tag{26}
+\]
+
+The first and last terms are automatically integral at both arithmetic primes. Consequently the exact condition is
+
+\[
+\boxed{\ell_0(\mathscr C)\in R
+\quad\Longleftrightarrow\quad
+c\,d_1D(m^2-1)\in288R.}
+\tag{27}
+\]
+
+Choosing the permitted auxiliary prime with
+\(m\equiv1\) or \(-1\pmod{144}\) ensures \(288\mid m^2-1\). There are arbitrarily large primes in these coprime progressions, so the condition \(m>\max(2n,3)\) can also be met. This makes the **whole** direct weight-two vacuum channel integral, without assuming the conjectural divisibility or clearing the current metric separately.
+
+This choice does not make the state (25) integral, and does not control excursions through nonvacuum intermediate states. The distinction is visible in the next complete calculation.
+
+## Third batch: all two-step returns reduce to two explicit scalars
+
+The [current fusion calculation](../work/current-fusion-return.md) retains the noncommutative bracket–bracket term, as well as shared-current-slot fusion. Its only additional seed parameter is the actual invariant
+
+\[
+\Xi=\operatorname{Tr}_{V_1}
+(\kappa^{-1}\operatorname{Kill}_{V_1}).
+\]
+
+No integrality of \(\Xi\) is presumed. If \(\pi^{\delta_{\rm cur}}\) clears the original current inverse Gram, two general bounds do hold:
+
+\[
+\boxed{\pi^{\delta_{\rm cur}}\Xi\in2R,\qquad
+\pi^{3\delta_{\rm cur}}\Xi\in6R.}
+\tag{28}
+\]
+
+The first follows from traceless integral adjoint matrices and the symmetry of the cleared inverse metric. The second follows by contracting the integral alternating tensor
+\(\kappa([x,y],z)\); grouping increasing triples produces \(3!\) times determinants of the cleared inverse metric. In particular, an actually unimodular current metric gives \(\Xi\in6R\), but no such metric is assumed for the canonical order.
+
+Put \(\psi_r=\Psi(\zeta_m^r)\), \(q_r=q(\zeta_m^r)\) for \(r\ne0\), and set \(\psi_0=q_0=0\) as a finite cyclic zero extension. Define the four explicit root moments
+
+\[
+\begin{aligned}
+X_1&=\sum_{\mathscr D}\psi_rq_r,&
+X_2&=\sum_{\mathscr D}\psi_r^2,\\
+X_3&=\sum_{\mathscr D}\psi_r^2q_r,&
+X_*&=\sum_{\mathscr D}(\psi*\psi)_r q_r,
+\end{aligned}
+\]
+
+where the convolution is on all residues modulo \(m\). Both complete scalars are now known:
+
+\[
+\boxed{
+\begin{aligned}
+\mathcal A:=\ell_0(\mathscr C_1\mathscr C)
+=c^2\bigg[
+&\frac{nD^2(m^2-1)}{72m}
++\frac{Dd_1X_1}{3m^3}
++\frac{d_1(m^2-1)X_2}{6m^5}\\
+&-\frac{\Xi X_3}{m^5}
++\frac{2d_1X_*}{m^5}\bigg],\\
+\mathcal B:=B_U(\mathscr C,\mathscr C)
+=c^2\bigg[
+&\frac{nmD^2}{12}+\frac{d_1X_2}{m^3}
+\bigg].
+\end{aligned}}
+\tag{29}
+\]
+
+Every term retains the original \(c^2\). In particular, the nonabelian contribution is the \(\Xi X_3\) term; replacing the currents by commuting variables would lose it.
+
+The four moments are determined by \(m,D,b_1,\ldots,b_n\) without unspecified cyclotomic arithmetic. For example, with
+\(S=\sum_\ell b_\ell\) and \(T=\sum_\ell\ell(m-\ell)b_\ell\),
+
+\[
+\begin{aligned}
+X_1&=\frac{D(m^2-1)(m^2+6)}{1440}+\frac T2,\\
+X_2&=\frac{D^2(m^4+5m-6)}{1440}
++D\left(T-\frac{mS}{6}\right)
++m\left(2S^2+\sum_\ell b_\ell^2\right).
+\end{aligned}
+\]
+
+The companion note gives the polynomial expression for \(X_3\) and an exact length-\(m\) rational Fourier sum for \(X_*\), with proof of each root identity.
+
+For every integer \(\ell\ge1\), the complete raise-and-return scalar on the physical lowest line is
+
+\[
+\boxed{
+J_\ell=\mathscr C_{\ell+1}\mathscr C_{1-\ell}\big|_{\rm vac}
+=\ell\mathcal A+\binom{\ell+1}{3}\mathcal B.}
+\tag{30}
+\]
+
+This follows from quasiprimary self-skew symmetry and the actual mode commutator. The positive mode kills the lowest line. Since
+\(\mathcal A=J_1\) and \(\mathcal B=J_2-2J_1\), for any prescribed DVR fractional ideal \(I\),
+
+\[
+\boxed{J_\ell\in I\text{ for every }\ell\ge1
+\quad\Longleftrightarrow\quad
+\mathcal A,\mathcal B\in I.}
+\tag{31}
+\]
+
+There is no division at two or three in this equivalence. More usefully for the complete source, an arbitrary retained weighted combination is
+
+\[
+\sum_\ell z_\ell J_\ell
+=\left(\sum_\ell\ell z_\ell\right)\mathcal A
++\left(\sum_\ell\binom{\ell+1}{3}z_\ell\right)\mathcal B.
+\]
+
+Thus this entire subfamily contributes only two actual coefficient moments; cancellations between its original terms survive.
+
+The \(V_1=0\) specialization is a useful exact boundary:
+
+\[
+J_\ell=\frac{n(cD)^2}{72m}\ell(m^2\ell^2-1).
+\]
+
+All such returns are integral exactly when \(n(cD)^2\in4R\) at two, or \(n(cD)^2\in3R\) at three. These conditions are attained already at \(\ell=2,3\) and do not improve by putting \(m\) closer to \(\pm1\). At three, with unit \(c\) and \(3\nmid n\), the condition already demands \(3\mid D\). This prevents treating universal two-step integrality as an automatic consequence of the direct-vacuum gain (27). With currents present, the **full sum** (29) must be used before drawing any arithmetic conclusion.
+
+## Third batch: an integral full-circle endpoint for the actual fused state
+
+The [coupled circle comparison](../work/coupled-circle-endpoint.md) supplies the missing literal comparison for the previous ordinary \(C_2\) tail. For original inputs of weights \(p,q\), put \(N=p+q-2\) and \(w_i=a_i b\). With the full vacuum circles
+
+\[
+C_s(v,\mathbf1)=
+\operatorname{Res}_z(1+z)^{\operatorname{wt}v}z^{-s-2}
+Y(v,z)\mathbf1,
+\]
+
+the exact endpoint is
+
+\[
+\boxed{
+T_j(a,b)\equiv_\circ
+(-1)^j\sum_{i=0}^{N}(i+1)
+\binom{N+j}{j+i}w_i.}
+\tag{32}
+\]
+
+The note writes the entire difference as a finite integer combination of the actual circles \(C_s(w_i,\mathbf1)\). The witness never exceeds the original tail's physical weight. Heights \(j=2,\ldots,N+2\) form a unimodular endpoint compiler and recover precisely the weighted tuple
+\((w_0,2w_1,\ldots,(N+1)w_N)\). It does not divide those original weights out.
+
+For an original symmetric tensor of weight-two quasiprimary inputs, let \(v=\sum a_1b\). The alternating current and star-commutator contractions vanish as exact states. The two useful heights give
+
+\[
+\boxed{
+T_2\equiv_\circ2v,\qquad
+T_4\equiv_\circ-3v,\qquad
+v\equiv_\circ-T_2-T_4.}
+\tag{33}
+\]
+
+Moreover \(T_j(\omega,v)=2T_j(\sum a\otimes b)\) as an exact state identity. If the supplied pair tensor is integral, it provides an integral half of the corresponding stress-tail source without changing that tensor's coefficients.
+
+The complete \(\mathscr C\) in (25) is quasiprimary, so this applies directly to the original tensor \(\mathscr C\otimes\mathscr C\). Its fused state is \(\mathscr C_1\mathscr C\), and its observed endpoint is exactly the scalar \(\mathcal A\) in (29):
+\(\ell_0(T_2)=2\mathcal A\), \(\ell_0(T_4)=-3\mathcal A\).
+All these identities retain \(c^2\). The endpoint is not declared zero or integral. Full vacuum circles have zero zero mode on every grade, but the ordinary \(C_2\) tails need not; no implication from ordinary \(C_2\) membership to circle membership has been used. A map to a different native or higher-level circle presentation still needs its own source-preserving proof.
+
+## Third batch: fixing the original Kummer contact
+
+The [contact certificate](../work/contact-preserving-certificate.md) resolves the caveat following (12)–(13) when regularity is known only modulo actual relations. Work on the same chosen Kummer branch \(A\), with a complete relation matrix \(C\), original numerator
+
+\[
+h_{\rm raw}=\pi^{-b}x^{-K}u^{-1}N,\quad
+u=(1+x)y^2,\quad B=\pi^buC,\quad Q=\operatorname{coker}B.
+\]
+
+The original boundary contact is a specified relation-coefficient jet
+\(\beta\in(A/x^K)^q\). It must satisfy the **finite free-row equation**
+\(\overline N=\overline B\beta\). Its unique polynomial representative then gives
+
+\[
+V_\beta=(N-B\widetilde\beta)/x^K,\qquad
+h_\beta=\pi^{-b}u^{-1}V_\beta.
+\]
+
+Only the known vanishing numerator is divided. The exact raw identity retains the pole contact
+\(h_{\rm raw}=h_\beta+x^{-K}C\widetilde\beta\); that last term is not an integral formal relation witness.
+
+Compatible changes of contact can change the regular quotient class. With \(Z=\ker B\), the exact ambiguity is
+
+\[
+\boxed{0\longrightarrow Z/x^KZ
+\longrightarrow\ker\overline B
+\longrightarrow Q[x^K]\longrightarrow0.}
+\tag{34}
+\]
+
+It is finite over \(R\), but can have an \(R\)-free part and change finite conductor into infinite conductor. Constant complete relation matrices have no such \(x\)-torsion, even when the original source has \(\pi\)-torsion. Computing (34) measures the ambiguity; it does not authorize replacing the actual relation image by a saturation or choosing a favorable contact.
+
+For a compatible **fixed** contact, the original all-order equation
+\(Cw=\pi^a h_\beta\) has the exact finite certificate
+
+\[
+\boxed{
+\begin{aligned}
+BH&=g\pi^aN,\\
+H-x^KW&=g\pi^a\widetilde\beta,\qquad g(0,1)\in R^\times,
+\end{aligned}
+\quad w=W/g.}
+\tag{35}
+\]
+
+Equivalently apply the selected-source criterion to
+\[
+\begin{pmatrix}B&0\\I&-x^KI\end{pmatrix},
+\qquad \binom N{\widetilde\beta}.
+\]
+Every original source-modulus column is retained and scaled together with the complete equation. No relation coefficient is divided by \(x^K\).
+The compact cokernel is \(A^r/(x^K\operatorname{im}B)\); its target records both the jet defect and the regular class. The actual scalar-phase example \(m=5,d=-1,K=2\) has exact extra conductor one at both primes, detected at the constant coefficient at two and the linear coefficient at three. It retains its original modulus and nonzero contact.
+
+## Third-batch verification and remaining research step
+
+Run the retained [exact verifier](../script/check-contact-circle-casimir.py) from this attempt directory:
+
+```bash
+uv run --no-project python script/check-contact-circle-casimir.py --output output/contact-circle-casimir-check.json
+```
+
+The [record](contact-circle-casimir-check.json) reports:
+
+| Independent check | Retained scope |
+| --- | --- |
+| Literal full-circle differences | 96 identities in free Hasse labels |
+| Integral endpoint inverse | 45 rows; stress endpoint ideals for weights 1 through 12 |
+| Fixed-contact Kummer certificate | 6 cases at primes 2 and 3 with original clearing 0, 1 and 2 |
+| Complete root moments | 5 exact cyclic-algebra cases, including direct convolution versus rational Fourier evaluation |
+| Full vacuum integrality criterion | 1,360 exact comparisons, including auxiliary primes 431 and 433 |
+| Nonabelian edge fusion and observed return | 6 tensor-loop \(\mathfrak{sl}_2\) cases at levels 1, 2 and 3; original-metric bounds (28) included |
+
+The code uses rational and integer arithmetic only. It rejects a wrong zero contact and deletion of the regular current sum. Actual current modes, rather than the proposed edge table itself, generate the tensor-state fusion checks. Synthetic dimension data are explicitly algebraic fixtures; they are not proposed holomorphic VOA characters. The universal formulas and contact theorem have written proofs, and the finite checks verify arithmetic and normalization details.
+
+The immediate next arithmetic step is to extract the **actual two coefficient moments** multiplying \(\mathcal A,\mathcal B\) from the full \(F_h-X_h\) compiler, and add them before valuation. The higher neutral states through \(24h-\kappa\), mixed-weight channels and every original correction remain. The new full-circle witnesses identify the actual fused endpoint and can enter a complete relation matrix, while (35) ensures that boundary regularization preserves the specified source.
+
+The remaining global comparison still includes physical-square placement, positive partners, secondary data, the exterior contribution and the required native circle source. Neither the auxiliary-prime gain nor the two-scalar compression proves its integrality. The original proposition (1) remains open after this batch.

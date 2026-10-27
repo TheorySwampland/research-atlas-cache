@@ -366,6 +366,8 @@ The reproducible [batch checker](../script/check-source-identity.py) verifies (1
 
 ## Source
 
+The third continuation batch makes the complete weight-two state explicit in [Casimir vacuum arithmetic](casimir-vacuum-arithmetic.md), and evaluates every two-step return of that state in [Current fusion return](current-fusion-return.md). It also shows why the all-state condition `gamma<=0` can already contain the conjectural divisibility in that low weight. The sharper observed channel and its two scalar moments retain cancellations that this sufficient state bound cannot see. The higher neutral rows and the full coefficient tensor in (20), (25)–(28) remain necessary.
+
 The pinned source directory is
 
 <https://github.com/ACACIA0047/lin-pei-divisibility/tree/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work>.

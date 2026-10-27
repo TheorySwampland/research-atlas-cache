@@ -1,0 +1,358 @@
+{
+  "status": "passed",
+  "scope": "exact source algebra; not a VOA-family scan",
+  "circle": {
+    "literal_tail_circle_checks": 96,
+    "unimodular_inverse_rows": 45,
+    "weight_two_star_witness": true,
+    "stress_endpoint_ideal": [
+      {
+        "weight": 1,
+        "coefficient_ideal_generator": 1
+      },
+      {
+        "weight": 2,
+        "coefficient_ideal_generator": 2
+      },
+      {
+        "weight": 3,
+        "coefficient_ideal_generator": 3
+      },
+      {
+        "weight": 4,
+        "coefficient_ideal_generator": 4
+      },
+      {
+        "weight": 5,
+        "coefficient_ideal_generator": 5
+      },
+      {
+        "weight": 6,
+        "coefficient_ideal_generator": 6
+      },
+      {
+        "weight": 7,
+        "coefficient_ideal_generator": 7
+      },
+      {
+        "weight": 8,
+        "coefficient_ideal_generator": 8
+      },
+      {
+        "weight": 9,
+        "coefficient_ideal_generator": 9
+      },
+      {
+        "weight": 10,
+        "coefficient_ideal_generator": 10
+      },
+      {
+        "weight": 11,
+        "coefficient_ideal_generator": 11
+      },
+      {
+        "weight": 12,
+        "coefficient_ideal_generator": 12
+      }
+    ],
+    "symmetric_pair_endpoint": [
+      2,
+      0,
+      -3
+    ]
+  },
+  "contact": {
+    "phase": {
+      "m": 5,
+      "d": -1,
+      "K": 2
+    },
+    "cases": [
+      {
+        "prime": 2,
+        "original_source_clearing": 0,
+        "exact_extra_exponent": 1,
+        "unit_coefficient_index": 0,
+        "zero_contact_rejected": true
+      },
+      {
+        "prime": 2,
+        "original_source_clearing": 1,
+        "exact_extra_exponent": 2,
+        "unit_coefficient_index": 0,
+        "zero_contact_rejected": true
+      },
+      {
+        "prime": 2,
+        "original_source_clearing": 2,
+        "exact_extra_exponent": 3,
+        "unit_coefficient_index": 0,
+        "zero_contact_rejected": true
+      },
+      {
+        "prime": 3,
+        "original_source_clearing": 0,
+        "exact_extra_exponent": 1,
+        "unit_coefficient_index": 1,
+        "zero_contact_rejected": true
+      },
+      {
+        "prime": 3,
+        "original_source_clearing": 1,
+        "exact_extra_exponent": 2,
+        "unit_coefficient_index": 1,
+        "zero_contact_rejected": true
+      },
+      {
+        "prime": 3,
+        "original_source_clearing": 2,
+        "exact_extra_exponent": 3,
+        "unit_coefficient_index": 1,
+        "zero_contact_rejected": true
+      }
+    ],
+    "regular_series": [
+      "3/25",
+      "-4/25",
+      "113/625",
+      "-3024/15625",
+      "15786/78125"
+    ],
+    "compact_annihilator": {
+      "zero_contact_pole": [
+        [
+          0,
+          1
+        ]
+      ],
+      "changed_contact": [
+        [
+          0,
+          1
+        ]
+      ],
+      "original_modulus_retained": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "root_moment": [
+    {
+      "m": 5,
+      "n": 2,
+      "dimensions": [
+        1,
+        5,
+        25
+      ],
+      "moments_X1_X2_X3_Xconv": [
+        "371/12",
+        "133405/72",
+        "-137785/144",
+        "-131705/48"
+      ],
+      "dropping_regular_current_sum_rejected": true
+    },
+    {
+      "m": 7,
+      "n": 3,
+      "dimensions": [
+        1,
+        5,
+        9,
+        37
+      ],
+      "moments_X1_X2_X3_Xconv": [
+        "1085/6",
+        "1093321/48",
+        "-8264875/504",
+        "-37471871/504"
+      ],
+      "dropping_regular_current_sum_rejected": true
+    },
+    {
+      "m": 11,
+      "n": 3,
+      "dimensions": [
+        1,
+        5,
+        9,
+        37
+      ],
+      "moments_X1_X2_X3_Xconv": [
+        "7111/12",
+        "6892181/144",
+        "-10527869/144",
+        "-18755783/48"
+      ],
+      "dropping_regular_current_sum_rejected": true
+    },
+    {
+      "m": 13,
+      "n": 3,
+      "dimensions": [
+        1,
+        5,
+        9,
+        37
+      ],
+      "moments_X1_X2_X3_Xconv": [
+        "12005/12",
+        "1627685/24",
+        "-22401391/144",
+        "-105052133/144"
+      ],
+      "dropping_regular_current_sum_rejected": true
+    },
+    {
+      "m": 17,
+      "n": 3,
+      "dimensions": [
+        1,
+        5,
+        9,
+        37
+      ],
+      "moments_X1_X2_X3_Xconv": [
+        "2516",
+        "2403337/18",
+        "-7530055/12",
+        "-8278543/4"
+      ],
+      "dropping_regular_current_sum_rejected": true
+    }
+  ],
+  "arithmetic": {
+    "scalar_integrality_comparisons": 1360,
+    "auxiliary_prime": [
+      {
+        "m": 431,
+        "v2_m2_minus_1": 5,
+        "v3_m2_minus_1": 3
+      },
+      {
+        "m": 433,
+        "v2_m2_minus_1": 5,
+        "v3_m2_minus_1": 3
+      }
+    ],
+    "stress_excursion_minimum_and_two_scalar_formula": "passed"
+  },
+  "current_fusion": [
+    {
+      "cycle_length": 5,
+      "affine_sl2_level": 1,
+      "Killing_contraction": "12",
+      "original_metric_bounds": [
+        {
+          "prime": 2,
+          "original_inverse_metric_cost": 1,
+          "factor_two_and_alternating_minor_bound": "passed"
+        },
+        {
+          "prime": 3,
+          "original_inverse_metric_cost": 0,
+          "factor_two_and_alternating_minor_bound": "passed"
+        }
+      ],
+      "complete_edge_fusion_and_vacuum_return": "passed"
+    },
+    {
+      "cycle_length": 5,
+      "affine_sl2_level": 2,
+      "Killing_contraction": "6",
+      "original_metric_bounds": [
+        {
+          "prime": 2,
+          "original_inverse_metric_cost": 2,
+          "factor_two_and_alternating_minor_bound": "passed"
+        },
+        {
+          "prime": 3,
+          "original_inverse_metric_cost": 0,
+          "factor_two_and_alternating_minor_bound": "passed"
+        }
+      ],
+      "complete_edge_fusion_and_vacuum_return": "passed"
+    },
+    {
+      "cycle_length": 5,
+      "affine_sl2_level": 3,
+      "Killing_contraction": "4",
+      "original_metric_bounds": [
+        {
+          "prime": 2,
+          "original_inverse_metric_cost": 1,
+          "factor_two_and_alternating_minor_bound": "passed"
+        },
+        {
+          "prime": 3,
+          "original_inverse_metric_cost": 1,
+          "factor_two_and_alternating_minor_bound": "passed"
+        }
+      ],
+      "complete_edge_fusion_and_vacuum_return": "passed"
+    },
+    {
+      "cycle_length": 7,
+      "affine_sl2_level": 1,
+      "Killing_contraction": "12",
+      "original_metric_bounds": [
+        {
+          "prime": 2,
+          "original_inverse_metric_cost": 1,
+          "factor_two_and_alternating_minor_bound": "passed"
+        },
+        {
+          "prime": 3,
+          "original_inverse_metric_cost": 0,
+          "factor_two_and_alternating_minor_bound": "passed"
+        }
+      ],
+      "complete_edge_fusion_and_vacuum_return": "passed"
+    },
+    {
+      "cycle_length": 7,
+      "affine_sl2_level": 2,
+      "Killing_contraction": "6",
+      "original_metric_bounds": [
+        {
+          "prime": 2,
+          "original_inverse_metric_cost": 2,
+          "factor_two_and_alternating_minor_bound": "passed"
+        },
+        {
+          "prime": 3,
+          "original_inverse_metric_cost": 0,
+          "factor_two_and_alternating_minor_bound": "passed"
+        }
+      ],
+      "complete_edge_fusion_and_vacuum_return": "passed"
+    },
+    {
+      "cycle_length": 7,
+      "affine_sl2_level": 3,
+      "Killing_contraction": "4",
+      "original_metric_bounds": [
+        {
+          "prime": 2,
+          "original_inverse_metric_cost": 1,
+          "factor_two_and_alternating_minor_bound": "passed"
+        },
+        {
+          "prime": 3,
+          "original_inverse_metric_cost": 1,
+          "factor_two_and_alternating_minor_bound": "passed"
+        }
+      ],
+      "complete_edge_fusion_and_vacuum_return": "passed"
+    }
+  ]
+}
