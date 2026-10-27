@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "checks_count": 23,
+  "checks": [
+    {
+      "name": "joint_negative_row_coefficient",
+      "status": "PASS",
+      "statement": "Each negative charge sign adds (j/4) q sqrt(lambda) to the sixteen-row mean.",
+      "exact_value": "1/4"
+    },
+    {
+      "name": "first_wrong_sector_cross_coefficient",
+      "status": "PASS",
+      "statement": "a_1(s,q)=s^2+q^2-(7/4)sq.",
+      "exact_value": "-7/4"
+    },
+    {
+      "name": "scalar_square_completion_cross",
+      "status": "PASS",
+      "statement": "The square (s-7q/8)^2 has the exact mixed coefficient.",
+      "exact_value": "-7/4"
+    },
+    {
+      "name": "scalar_square_completion_constant",
+      "status": "PASS",
+      "statement": "Both scalar square completions leave 15/64 of the other squared variable.",
+      "exact_value": "1"
+    },
+    {
+      "name": "annular_gap_dominates_joint_gap",
+      "status": "PASS",
+      "statement": "The quarter-gap outside the doubled charge window dominates 15/64.",
+      "exact_value": "1/64"
+    },
+    {
+      "name": "point_wrong_sector_inverse",
+      "status": "PASS",
+      "statement": "The norm and charge-graph projection bounds have the same factor 64/15.",
+      "exact_value": "64/15"
+    },
+    {
+      "name": "whole_band_wrong_sector_count",
+      "status": "PASS",
+      "statement": "Sixteen negative projections and the separate zero projection give 17.",
+      "exact_value": "17"
+    },
+    {
+      "name": "whole_band_capture_coefficient",
+      "status": "PASS",
+      "statement": "Adding low and high annular norm tails gives 22 r^2/q_-^2.",
+      "exact_value": "22"
+    },
+    {
+      "name": "graph_tail_constant_term",
+      "status": "PASS",
+      "statement": "16(1+kappa)^2+5 has constant coefficient 21.",
+      "exact_value": "21"
+    },
+    {
+      "name": "graph_tail_linear_term",
+      "status": "PASS",
+      "statement": "The mixed graph-tail coefficient is 32 kappa.",
+      "exact_value": "32"
+    },
+    {
+      "name": "Hamiltonian_Sylvester_identity",
+      "status": "PASS",
+      "statement": "[S^2,K]=[S,SK+KS] turns the square-root Ward form into a Hamiltonian Ward form.",
+      "formal_residual": "0"
+    },
+    {
+      "name": "polar_Gram_commutator_sign",
+      "status": "PASS",
+      "statement": "[Z*Z,D]=E*Z-Z*E for E=SZ-ZD; the sign is retained.",
+      "formal_residual": "0"
+    },
+    {
+      "name": "Hamiltonian_average_endpoint_coefficient",
+      "status": "PASS",
+      "statement": "Two endpoints and ||K||<=D_*/(2sqrt(a)) yield D_*/(sqrt(a)T).",
+      "exact_value": "1"
+    },
+    {
+      "name": "mass_time_boundary_power",
+      "status": "PASS",
+      "statement": "D_*=O(N), a=O(N^-1), and generator 2NH give O(sqrt(N)/T).",
+      "exact_value": "1/2"
+    },
+    {
+      "name": "mass_time_boundary_schedule",
+      "status": "PASS",
+      "statement": "The symbolic schedule T=N^(3/2) gives an absolute O(N^-1) boundary.",
+      "exact_value": "-1"
+    },
+    {
+      "name": "relative_mass_time_boundary",
+      "status": "PASS",
+      "statement": "The same boundary is O(N^-1/2) relative to q of order N^-1/2.",
+      "exact_value": "-1/2"
+    },
+    {
+      "name": "polarized_source_squared_loss",
+      "status": "PASS",
+      "statement": "The squared source loss r^2/q_-^2 has power N^-9.",
+      "exact_value": "-9"
+    },
+    {
+      "name": "Hamiltonian_intertwiner_power",
+      "status": "PASS",
+      "statement": "The Hamiltonian error is of order q_+ r.",
+      "exact_value": "-11/2"
+    },
+    {
+      "name": "mass_Duhamel_power",
+      "status": "PASS",
+      "statement": "The mass-scaled dynamical error has power N^-9/2.",
+      "exact_value": "-9/2"
+    },
+    {
+      "name": "relative_signed_bare_current_power",
+      "status": "PASS",
+      "statement": "The intrinsic constant cancels in the bare-current transfer r/q.",
+      "exact_value": "-9/2"
+    },
+    {
+      "name": "relative_bounded_soft_current_power",
+      "status": "PASS",
+      "statement": "The bounded compact-soft transfer retains the essential extra inverse charge.",
+      "exact_value": "-4"
+    },
+    {
+      "name": "polar_capture_current_power",
+      "status": "PASS",
+      "statement": "The original capture contribution to the polar current debit has power -171/14.",
+      "exact_value": "-171/14"
+    },
+    {
+      "name": "polar_source_current_power",
+      "status": "PASS",
+      "statement": "The source-squared contribution to the polar current debit has power -17/2.",
+      "exact_value": "-17/2"
+    }
+  ],
+  "scope": [
+    "work/polarized-band-range.md",
+    "work/hamiltonian-current-average.md"
+  ],
+  "rank_scans": false,
+  "matrix_examples": false,
+  "numeric_physics": false,
+  "analytic_inputs_not_tested": [
+    "The original all-form forest intertwiner and norm-capture bounds, and the actual graded canonical realization.",
+    "The closed physical and canonical supersymmetry algebra, joint spectral calculus, and complete Clifford multiplicity evaluation.",
+    "Unbounded Sylvester equations, their charge-graph domain justification, and inverse-square-root functional calculus.",
+    "The inherited signed hard-current form envelope and the exact bounded hard-current normal form with its soft correction.",
+    "The energy-only graded remainder bound and the commutation of child energy observables with the genuine Hamiltonian evolution."
+  ]
+}

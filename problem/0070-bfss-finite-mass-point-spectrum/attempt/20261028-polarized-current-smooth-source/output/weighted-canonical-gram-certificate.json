@@ -1,0 +1,192 @@
+{
+  "scope": "work/weighted-canonical-gram.md",
+  "status": "pass",
+  "executed_check_groups": 35,
+  "checks": [
+    {
+      "name": "completed_gram_defect",
+      "status": "pass",
+      "detail": "I-A = a(I-F*F)a + aF*(I-k^2)Fa, without commuting F or k."
+    },
+    {
+      "name": "completion_gram_before_functional_calculus",
+      "status": "pass",
+      "detail": "J*J + N(1-a^2)N = NAN; NAN=I is an analytic functional-calculus input."
+    },
+    {
+      "name": "gram_charge_commutator_sign",
+      "status": "pass",
+      "detail": "[Q,V*V] = V*(TV-VQ) - (TV-VQ)*V."
+    },
+    {
+      "name": "normalized_source_product_rule",
+      "status": "pass",
+      "detail": "T(VN)-(VN)Q = (TV-VQ)N+V[Q,N]."
+    },
+    {
+      "name": "returned_normalized_source",
+      "status": "pass",
+      "detail": "(VN)*(T(VN)-(VN)Q) = NSN + NA[Q,N]."
+    },
+    {
+      "name": "connection_four_term_expansion",
+      "status": "pass",
+      "detail": "(Fa-W)*B(Fa-W) retains both ordered cross terms."
+    },
+    {
+      "name": "filtered_tangential_connection_order",
+      "status": "pass",
+      "detail": "aF*k^2BFa = aF*BFa-aF*(1-k^2)BFa."
+    },
+    {
+      "name": "square_complement_factorization",
+      "status": "pass",
+      "detail": "1-k^2=(1+k)(1-k); only functions of the same canonical H commute."
+    },
+    {
+      "name": "duhamel_derivative_sign",
+      "status": "pass",
+      "detail": "The derivative in the Duhamel parameter is -i(TF-FQ)."
+    },
+    {
+      "name": "primitive_filtered_product_rule",
+      "status": "pass",
+      "detail": "Y1(kFa)-(kFa)Y0 retains both distinct spectral-filter commutators."
+    },
+    {
+      "name": "primitive_normalized_product_rule",
+      "status": "pass",
+      "detail": "Y1(XN)-(XN)Y0 = (Y1X-XY0)N+X[Y0,N]."
+    },
+    {
+      "name": "primitive_gram_commutator_sign",
+      "status": "pass",
+      "detail": "[Y0,X*X] has the same actual mixed-intertwiner sign as the charge Gram."
+    },
+    {
+      "name": "weighted_dual_pair_operator_identity",
+      "status": "pass",
+      "detail": "J*Y1e = Y0J*e + (Y1J-JY0)*e before weighted dual extension."
+    },
+    {
+      "name": "radial_missing_momentum_cancellation",
+      "status": "pass",
+      "detail": "After the source skew/trace-bracket identities, fast missing momentum and slow correction cancel in each charge label."
+    },
+    {
+      "name": "unchanged_full_root_returned_source",
+      "status": "pass",
+      "detail": "Z*eZ = aF*E a-aF*B F a retains the original full-root module and actual order."
+    },
+    {
+      "name": "radial_squared_gap_conversion",
+      "status": "pass",
+      "detail": "The local squared-radius loss 4 divided by Omega_in+Omega_out>=2R gives 2/R."
+    },
+    {
+      "name": "inverse_sqrt_commutator_coefficient_1",
+      "status": "pass",
+      "detail": "Ordered-composition expansion at derivative order 1; no rank parameter."
+    },
+    {
+      "name": "inverse_sqrt_commutator_coefficient_2",
+      "status": "pass",
+      "detail": "Ordered-composition expansion at derivative order 2; no rank parameter."
+    },
+    {
+      "name": "inverse_sqrt_commutator_coefficient_3",
+      "status": "pass",
+      "detail": "Ordered-composition expansion at derivative order 3; no rank parameter."
+    },
+    {
+      "name": "beta_coefficient_first_three",
+      "status": "pass",
+      "detail": "Exact rational coefficients multiplying a0^(-r-1/2) in the proven beta integral."
+    },
+    {
+      "name": "half_gap_coefficients_1",
+      "status": "pass",
+      "detail": "At a0=1/2, sqrt(2) factors out; the remaining coefficients are rational."
+    },
+    {
+      "name": "half_gap_coefficients_2",
+      "status": "pass",
+      "detail": "At a0=1/2, sqrt(2) factors out; the remaining coefficients are rational."
+    },
+    {
+      "name": "half_gap_coefficients_3",
+      "status": "pass",
+      "detail": "At a0=1/2, sqrt(2) factors out; the remaining coefficients are rational."
+    },
+    {
+      "name": "weighted_cubic_binomial_coefficients",
+      "status": "pass",
+      "detail": "Coefficients of Omega^3 N Omega^-3 in bounded weak commutators."
+    },
+    {
+      "name": "gram_order",
+      "status": "pass",
+      "detail": "aDa has order 3/2; L*L has order 2."
+    },
+    {
+      "name": "completion_leg_squared_loss_order",
+      "status": "pass",
+      "detail": "The canonical norm defect on an interior band is the square of the 3/2-order leg."
+    },
+    {
+      "name": "canonical_coefficient_difference_order",
+      "status": "pass",
+      "detail": "The high-filter tail, rather than the Gram inverse, limits the difference to order 1."
+    },
+    {
+      "name": "returned_source_order",
+      "status": "pass",
+      "detail": "Filtered normality gives 5/2; the new ordered tail-connection term gives 2."
+    },
+    {
+      "name": "normal_source_order",
+      "status": "pass",
+      "detail": "Polar completion leaves the complete normal source at order 1."
+    },
+    {
+      "name": "connection_compression_order",
+      "status": "pass",
+      "detail": "The four exact connection terms have orders 5/2,2,2,3."
+    },
+    {
+      "name": "ordinary_capture_variant",
+      "status": "pass",
+      "detail": "Using only the original all-form capture changes the inverse correction to order 1/2."
+    },
+    {
+      "name": "sufficient_half_gap_budget",
+      "status": "pass",
+      "detail": "Two quarter-sized unweighted losses suffice for A>=I/2; uniform source budgets remain inputs."
+    },
+    {
+      "name": "total_primitive_pair_returned_order",
+      "status": "pass",
+      "detail": "One linear input radius consumes one of the returned residual's two inverse powers."
+    },
+    {
+      "name": "total_primitive_pair_normal_order",
+      "status": "pass",
+      "detail": "The bounded actual primitive intertwiner times the full normal residual still gains R^-1."
+    },
+    {
+      "name": "unchanged_full_root_pair_orders",
+      "status": "pass",
+      "detail": "The unchanged full-root returned term gains R^-3/2 and the bounded-intertwiner term gains R^-1."
+    }
+  ],
+  "non_tested_analytic_inputs": [
+    "Pinned full-root source module estimates, including filtered connection normality and their actual map identification.",
+    "The physical/canonical self-adjoint charge realizations, bounded principal Clifford symbol, and Duhamel domain argument.",
+    "The gated-fiber Cauchy--Schwarz proof of the mixed radius commutators for the real forest kernels.",
+    "Bounded weak C^j commutator calculus, resolvent domain preservation, beta-integral evaluation, and fractional weighted interpolation.",
+    "The selected-frame unweighted positive Gram lower bound and any external-floor uniformity used to enforce it.",
+    "Weighted operator-class composition, adjoint variants, norm-convergent weighted resolvent integrals, and the analytic graph-domain conclusions.",
+    "The exact sliced fast/slow Clifford realization and even common section, signed-form energy Gronwall, weighted two-sided resolvent estimates, almost-analytic functional calculus, and weighted-dual density extension."
+  ],
+  "boundary": "No examples or rank scans. Arithmetic does not prove the source modules, domains, or positive-point exclusion."
+}
