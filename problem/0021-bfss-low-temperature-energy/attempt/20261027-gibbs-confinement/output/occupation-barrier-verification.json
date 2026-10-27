@@ -1,0 +1,26 @@
+{
+  "CAR": {
+    "coefficient_matrices": 24,
+    "maximum_bandwidth_residual": 0.0,
+    "maximum_delta_norm_squared_over_bound": 0.023193359375,
+    "maximum_full_Clifford_norm_squared_over_bound": 0.8528291610420498,
+    "particle_and_hole_projection_checks": 192,
+    "scope": "Imaginary-skew toy one-particle matrices; not BFSS rank data."
+  },
+  "compression": {
+    "maximum_relative_entropy_identity_residual": 3.1086244689504383e-15,
+    "minimum_variational_upper_bound_margin": 0.511588690885624,
+    "noncommuting_compression_cases": 45,
+    "scope": "Finite positive matrix Gibbs states; no interacting BFSS approximation."
+  },
+  "numpy_version": "2.3.5",
+  "recurrence": {
+    "exact_rational_product_checks": 495,
+    "maximum_resolvent_ratio_above_roundoff": 0.6994924427793988,
+    "positive_Jacobi_eigenvector_recurrence_checks": 1400,
+    "scope": "Exact constant bookkeeping and a positive graded Jacobi toy Hamiltonian."
+  },
+  "scope": "Algebraic/model calibration only; not proof certification or coefficient evidence.",
+  "status": "pass",
+  "total_checks": 2156
+}

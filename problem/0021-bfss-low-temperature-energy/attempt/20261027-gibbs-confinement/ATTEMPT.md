@@ -1,222 +1,118 @@
-# BFSS 实际 Gibbs 局域化、半径集中与费米核控制
+# BFSS 实际 Gibbs 局域化与费米占据数屏障
 
-**目标：** 接续源单元，判定 [题面](../../problem.md) 中指定的 BFSS 完整 singlet 能量极限与 \(t^{14/5}\) 系数命题。  
-**路线：** 从逆质量尺度的实际 Gibbs 局域化继续推进球内问题，精确控制一个指数维数费米限制核的耦合与热权重，同时把质量响应转为实际半径的集中性。  
-**状态：** 两批推导与可复现校准完成；原始命题仍未解决。  
-**当前结论：** 首批的 \(R\sqrt N/m\) 硬壁归约保留。续批证明：删除一个复伴随费米种类的全占据扇区只造成消失的平面压力误差；适当选择自旋配对后，该扇区在足够低温、足够小的固定正质量下，实际 Gibbs 概率也沿全秩序列趋零。另在几乎所有固定正质量处，实际规范化半径围绕其秩依赖均值集中。完整限制核的跨秩控制仍缺失。
+**目标：** 判定 [题面](../../problem.md) 中完整 singlet 能量的顺序极限与 \(t^{14/5}\) 精确系数命题。  
+**路线：** 实际 Gibbs 空间局域化、费米限制核的相互作用控制、占据数有限带宽递推及热力学传递。  
+**状态：** 三批推导和校准完成；原始命题仍未解决。  
+**当前结论：** 从全占据端点推进到宽度 \(K=\lfloor gm^2N^2/4096\rfloor\) 的近空、近满占据带。低能本征态在这些带中的权重指数衰减；沿用明确列出的源热迹上下界后，删除八个种类的全部这些带，对压力、实际 Gibbs 态及规范化能量均只有指数小误差。完整限制核与跨秩比较尚未闭合。
 
-开始日期：2026-10-27（Asia/Shanghai）。
-续批日期：2026-10-28（Asia/Shanghai）。首批已提交为 [df64c7a](https://github.com/ACACIA0047/research-cache/commit/df64c7a7de067fdbc229ef9a375953c70922e004)；续批沿用本尝试目录。
+开始日期：2026-10-27（Asia/Shanghai）。接续日期：2026-10-28（Asia/Shanghai）。
 
-## 接续位置
+## 题面与接续
 
-只读源快照：
-[ACACIA0047/bfss-matrix-model@1047166](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2)。
-该热力学单元最新实质提交为 [9481dbe](https://github.com/ACACIA0047/bfss-matrix-model/commit/9481dbedea618b5c9251f1d092a342da3591eba0)，随后以 [c45a2ab](https://github.com/ACACIA0047/bfss-matrix-model/commit/c45a2abd2b4a6be62133d1b745aed043fb39ada8) 记录暂停与交接。整个源仓库头提交提到的 “batch 108” 属于另一研究单元，本尝试不据此编号。
-
-题面要求依次取 \(N\to\infty\)、\(m\downarrow0\)、\(t\downarrow0\)，并得到
+保持原 Hamiltonian、耦合 \(g_N^2=1/N\)、正标量质量、完整普通 singlet 迹和能量零点。原题要求先 \(N\to\infty\)，再 \(m\downarrow0\)，最后 \(t\downarrow0\)，并证明
 \[
-\frac{e(t)}{t^{14/5}}
-\longrightarrow
-\frac9{14}\,4^{13/5}15^{2/5}
-\left(\frac\pi7\right)^{14/5}.
+\lim_{t\downarrow0}\frac{e(t)}{t^{14/5}}
+=\frac9{14}\,4^{13/5}15^{2/5}\left(\frac\pi7\right)^{14/5}.
 \]
-本批没有改变耦合、调节项、迹、能量零点或极限顺序。
+辅助截断不改变这个题面，也不被当作上述极限已经存在。
 
-## 续批结果：费米限制核与实际半径
+只读源为 [bfss-low-temperature-energy-2@1047166](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2)。第三批重新读取源 main，仍为该快照；缓存起始读取头为 `499f1ec7697b2d9cb43e71c922b02bf4924bd56e`，本尝试文件仍与第二批一致。只修改本尝试目录，不修改题面、源仓库或其它问题。
 
-### 1. 指数维数扇区可以在压力中删除
+首批发布为 [df64c7a](https://github.com/ACACIA0047/research-cache/commit/df64c7a7de067fdbc229ef9a375953c70922e004)，第二批发布为 [a04c5fa](https://github.com/ACACIA0047/research-cache/commit/a04c5fa0f083d9b6d4fc67241b924589ee3d0a31)。此前的 [完整入口](https://github.com/ACACIA0047/research-cache/blob/a04c5fa0f083d9b6d4fc67241b924589ee3d0a31/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留两批的详细常数与比较；证明文件均继续保留。
 
-令 \(P\) 为某一个复伴随费米种类的全占据投影，\(Q=1-P\)，并以闭形式压缩定义
-\[
-A=PHP,\qquad C=QHQ,\qquad \mathcal B=QHP.
-\]
-原算符的空占据与全占据压缩精确同谱；空占据复制仍在 \(C\) 内。全部 Yukawa 耦合的 CAR 计算给出
-\[
-\mathcal B^*\mathcal B\preceq2N|X|^2P,\qquad
-\|\mathcal B\phi\|^2\le\frac4{m^2}q_A[\phi].
-\]
-因此，对 \(I=[b,B]\)、\(0<m\le1\)，令
-\[
-L_{N,m,I}=27+\frac4b\left[
-C_{b/4}+\frac{9(N-1)}{N^2}\log(1/m)
-\right],
-\]
-则在 \(Nm\sqrt L\ge4\) 时，
-\[
-\boxed{
-0\le\frac{\log Z_H(\beta)-\log Z_C(\beta)}{N^2}
-\le\frac{\log2}{N^2}+\frac{2B\sqrt{L_{N,m,I}}}{Nm},
-\qquad\beta\in I.
-}
-\]
-这在每个固定正质量下是 \(O_{m,I}(N^{-1})\)；也允许 \(Nm_N\to\infty\) 的压力比较窗口。顺次删除全部八个种类的全占据扇区，误差上界乘八。证明不需要先假定压力极限存在，也不把压缩热迹当作实际测量概率。
+## 第三批：占据带的指数排除
 
-首批构造的 \(\exp[(3/2-o(1))N^2]\) 内部核见证完全包含在这一类全占据扇区中。其维数与空间支撑并不阻止上述压力替代。其他部分占据关系和玻色迹恒等式所产生的限制核仍然存在。
+### 算符结论
 
-### 2. 低温时，具体全占据扇区的实际 Gibbs 权重趋零
+令 \(d=N^2-1\)、\(W=N|X|^2/2\)、\(g=(27/16)e^{-6}\)。每个复伴随费米种类由一条 \(\Gamma^9\) 正本征方向和一条负本征方向配成，记其占据数为 \(n_j\)。将该种类的 Yukawa 耦合记为 \(D\)，保留其余十四实费米子的比较算符记为 \(G\)。
 
-将复费米种类配成一条 \(\Gamma^9\) 正本征方向和一条负本征方向，可得精确恒等式
+本批明确补足了 **ambient retained module** 的适用范围：带有少量粒子或空穴的物理 singlet，其余费米因子未必自身是 singlet，不能只引用 retained-singlet 的能隙。利用未施加 Gauss 约束前的自旋求和超荷恒等式，同一平衡自旋计算给出
 \[
-A=\frac1{16}\sum_\alpha(Q_\alpha^{\rm ret})^2
-+\frac18H_{\rm bos}+V_m.
+G\succeq gN^2+m^2W.
 \]
-本批给出显式纯玻色估计
+设 \(P_k\) 是某一种类的“至多 \(k\) 粒子”或“至多 \(k\) 空穴”投影。完整 CAR 估计给出
 \[
-H_{\rm bos}\succeq N\sum_I\operatorname{Tr}|X_I|,
-\qquad
-\inf\sigma(H_{\rm bos})\ge18e^{-6}(N^2-1).
+\|D(X)P_k\|^2\le64(k+2)W(X),\qquad
+P_kD=P_kDP_{k+2}.
 \]
-源记录已经蕴含存在某个广延玻色能隙；这里新增的是明确常数、加倍的迹范数系数及其在上述费米压缩中的用途。
+于是原 Hamiltonian 的每个归一化本征态，在 \(E\le gN^2/2\) 时满足
+\[
+\|P_k\psi_E\|^2
+\le\frac{256(k+2)}{gm^2N^2}\|P_{k+2}\psi_E\|^2.
+\]
+取 \(K=\lfloor gm^2N^2/4096\rfloor\)，迭代 \(K\) 次得到
+\[
+\boxed{\|P_K\psi_E\|^2\le4^{-K}.}
+\]
+这一步不依赖源仓库的广延热覆盖或 dilute-block 下界；它控制的是原算符本征态，不是冻结振子。
 
-写 \(g=(27/16)e^{-6}\)。压缩能隙与实际非对角耦合共同给出：每个能量 \(E\le gN^2/2\) 的原算符本征态满足
-\[
-\|P\psi_E\|^2\le\frac{16}{gm^2N^2}.
-\]
-再采用源记录的广延热上界与 dilute-block 正压力下界，存在有限 \(\beta_*\)，使每个固定 \(\beta\ge\beta_*\) 都有 \(m_0(\beta)>0\)，并且对每个固定 \(0<m<m_0(\beta)\)，充分大秩下
-\[
-\boxed{
-\operatorname{Tr}(P\rho_{N,\beta,m})
-\le\frac{16}{gm^2N^2}+e^{-N^2/2}.
-}
-\]
-这次控制的是完整物理 Gibbs 态的实际概率。八个种类可以同时平衡配对，其全占据并集也满足乘八后的界。相应的谱能量加权概率亦趋零。质量和秩的顺序严格保留；没有从继承的压力下界推出对角质量窗口。
+### 实际热力学结论
 
-### 3. 几乎所有固定质量处，实际半径自平均
-
-令 \(s=m^2\)、\(U_s=sW/N^2\)、\(p_N=N^{-2}\log Z_N\)。精确接触恒等式与文中证明的 Harris 谱不等式给出
+沿用 [source.md](work/source.md) 和新证明中逐项列出的广延热迹上界、dilute-block 正压力下界。存在有限 \(\beta_*\)，对任意紧区间 \(I\Subset(\beta_*,\infty)\)，存在 \(m_0(I)>0\)：每个固定 \(0<m<m_0(I)\) 下，充分大秩时在 \(\beta\in I\) 一致成立
 \[
-[W,[H_s,W]]=2W,\qquad
-\operatorname{Var}_\rho(W)
-\le\frac1{\beta^2}\partial_s^2\log Z_N+\frac\beta6\langle W\rangle.
+\operatorname{Tr}[(1-Q)\rho_H]
+\le16(4^{-K}+e^{-N^2/2}),\qquad
+Q=\prod_{j=1}^8\mathbf1_{\{K<n_j<d-K\}}.
 \]
-这把 imaginary-time 协方差转为实际坐标测量方差，未混淆 BMV 辅助变量。对 \(I=[b,B]\)、\(0<a\le1\)，设
-\[
-\kappa_N=\frac{9(N-1)}{2N^2},\qquad K_I=C_b+\frac{27B}{2},
-\]
-则
-\[
-\boxed{
-\int_a^1\operatorname{Var}_{N,\beta,s}(U_s)\frac{ds}{s}
-\le\frac1{N^2}\left[
-\frac{2K_I+2\kappa_N\log(2/a)}{b^2}
-+\frac{K_I+\kappa_N}{6}
-\right].
-}
-\]
-对固定 \(a>0\)，右端在秩上可求和。因此，对每个固定 \(\beta>0\)，在 \(s\in(0,1]\) 的一个零测集之外，实际半径方差沿完整秩序列趋零，且为 \(o(N^{-1+\varepsilon})\)，任意 \(\varepsilon>0\)。均值仍可随秩振荡；这个结论不能替代平面压力唯一性，也不能去掉原题中“每个温度、所有足够小质量”的要求。
-
-上述平面尺度与热权重结论继续保留源热迹定理的研究记录证据等级；实际低温权重另外继承 dilute-block 下界。完整依赖与本批交叉核查边界见 [source.md](work/source.md)。
-
-## 首批结果：逆质量尺度的实际局域化
-
-写
-\[
-H_{N,m}=H_{N,0}+m^2W,\qquad
-W=\frac N2|X|^2,\qquad H_{N,0}\succeq0.
-\]
-首先，单个归一化能量本征态满足完整证明的加权估计
-\[
-\left\|e^{\theta Nm|X|^2/2}\psi_E\right\|^2
-\le 2\exp\left(\frac{4\theta E}{(1-\theta^2)m}\right),
-\qquad 0<\theta<1.
-\]
-它直接给出真实空间插入的热迹不等式
-\[
-\left\langle e^{a_\beta m^2W}\right\rangle_{\beta,m}
-\le2\frac{Z_{N,m}(\beta/2)}{Z_{N,m}(\beta)},
-\qquad
-a_\beta=\min\{1,3\beta/16\},\quad0<m\le1.
-\]
-该部分不使用源单元的长篇热覆盖证明；只使用原算符的非负性、局部动能和正质量谱。
-
-再采用源记录中的
-\[
-Z_{N,m}(\beta)\le e^{C_{\beta_0}N^2}m^{-9(N-1)}
-\]
-及不变 Gaussian 试探下界。对固定逆温区间 \(I\)，得到
-\[
-\Pr_{\rho_{N,\beta,m}}\left\{
-\frac{m|X|}{\sqrt{2N}}\ge r\right\}
-\le2\exp\left[
-N^2(K_I-a_Ir^2)+9(N-1)\log(1/m)
-\right].
-\]
-这里是原相互作用 Gibbs 态中的空间测量概率。
-
-更完整的统一表述如下。给定紧逆温区间 \(I\)、\(\eta\ge0\) 和 \(c>0\)，可选取与 \(N,m\) 无关的 \(R\)，使半径 \(R\sqrt N/m\) 的原 Hamiltonian 的 Dirichlet 限制满足
+将原算符压缩到 \(Q\mathcal H_{\rm phys}\)，得到 \(C\)。写
+\(\alpha_m=(g\log4/4096)m^2\)，则
 \[
 \begin{aligned}
-0\le N^{-2}(\log Z-\log Z^D)&\le C e^{-cN^2},\\
-\|\rho-\rho^D\|_1&\le C N e^{-cN^2/2},\\
-N^{-2}\big|\langle H\rangle_\rho-\langle H^D\rangle_{\rho^D}\big|
-&\le C N e^{-cN^2/2},
+0\le N^{-2}(\log Z_H-\log Z_C)&\le C_{m,I}e^{-\alpha_mN^2/4},\\
+\|\rho_H-\rho_C\|_1&\le C_{m,I}N e^{-\alpha_mN^2/8},\\
+N^{-2}|\langle H\rangle_{\rho_H}-\langle C\rangle_{\rho_C}|
+&\le C_{m,I}N e^{-\alpha_mN^2/8}.
 \end{aligned}
 \]
-对所有充分大的 \(N\)、\(\beta\in I\) 和 \(e^{-\eta N}\le m\le1\) 一致成立。
-对每个固定 \(p>0\)，同一误差阶也控制
-\[
-\left|
-\left\langle(m^2W/N^2)^p\right\rangle_\rho
--\left\langle(m^2W/N^2)^p\right\rangle_{\rho^D}
-\right|.
-\]
-能量结论通过有限秩的方差与凸割线估计得到，没有假定未知平面压力可微。
+能量另经邻近温度上的凸割线证明，没有从迹范数接近直接推断非有界能量接近。投影不随温度变化。
 
-## 与已有结果的区别
+从秩 \(N\) 限制到 \(N-1\) 时，单个种类的所有超出目标外幂容量的态满足 \(d-n_j\le2N-2\)。固定正质量下最终有 \(K\ge2N-2\)，所以本批覆盖了**全部这种超容量扇区**，而不只是原先全占据端点。低占据处的张量关系和玻色迹恒等式造成的限制核仍未被排除。
 
-旧单元的 radial-core-reduction.md **已经**证明固定正质量的实际 Gibbs 尾、硬壁配分函数、迹范数和能量归约。本批复用其 entropy–IMS 与凸割线方法，不重复认领这些结论。
+质量依赖的带宽只是充分估计，常数未优化。热力学结论保留先固定小正质量、再取全秩序列的量词；没有从继承的压力下界推出任意对角质量路径上的结论。
 
-旧文显示的充分半径在小质量下为 \(O_I(\sqrt N/m^2)\)。本批将其改进为 \(O_I(\sqrt N/m)\)，使实际 Gibbs 控制达到新近径向变分估计的尺度，并给出质量窗口与误差常数。该尺度是充分上界，不声称等于物理典型半径。
+证明见 [occupation-barrier.md](work/occupation-barrier.md) 与 [occupation-bulk-transfer.md](work/occupation-bulk-transfer.md)。
 
-对角窗口只表示截断逼近有效；没有证明对角热力学极限等于题面的顺序极限。
+## 前两批的保留结果
+
+首批证明原 Gibbs 态的实际空间指数矩，并将充分硬壁半径改进为 \(R\sqrt N/m\)。采用源广延热迹定理后，在 \(e^{-\eta N}\le m\le1\) 的窗口内得到压力、迹范数、能量及固定次调节项矩的指数小截断误差。旧单元已有固定质量的实际硬壁归约，本尝试不重复认领该方法。
+
+第二批证明，任意固定正温度和正质量下，删除一个或八个全占据种类扇区的规范化压力成本为 \(O_{m,I}(N^{-1})\)。这项全温度结果仍然保留；第三批的指数结果只在规定的低温、小质量区域成立。第二批还给出实际半径方差的对数质量积分界：每个固定温度下，几乎所有固定正质量处的规范化半径沿全秩序列自平均，但中心仍可依赖秩。
 
 ## 证明入口
 
 | 文件 | 内容 |
 | --- | --- |
-| [gibbs-radius-tail.md](work/gibbs-radius-tail.md) | 截断 Agmon 权重、实际指数矩、半径尾及混合能量尾 |
-| [dirichlet-pressure-transfer.md](work/dirichlet-pressure-transfer.md) | entropy–IMS、硬壁压力误差、相对熵恒等式与迹范数 |
-| [energy-window-transfer.md](work/energy-window-transfer.md) | 明确质量窗口内的统一能量与标量调节项矩传递 |
-| [interior-kernel-obstruction.md](work/interior-kernel-obstruction.md) | 大费米限制核仍存在于内部，不能用空间局域化删除 |
-| [balanced-spin-compression.md](work/balanced-spin-compression.md) | 空/满压缩同谱、精确 CAR 非对角界、平衡自旋正平方恒等式 |
-| [extreme-sector-pressure-deletion.md](work/extreme-sector-pressure-deletion.md) | 删除一个或八个全占据扇区的全温压力误差及质量范围 |
-| [bosonic-compression-gap.md](work/bosonic-compression-gap.md) | 显式玻色能隙、十四实费米压缩的质量一致能隙与谱比较 |
-| [low-temperature-extreme-weight.md](work/low-temperature-extreme-weight.md) | 完整 Gibbs 态的低温实际扇区概率及能量加权概率 |
-| [mass-averaged-radius-concentration.md](work/mass-averaged-radius-concentration.md) | 实际半径方差的对数质量积分界与全序列几乎处处集中 |
-| [source.md](work/source.md) | 源版本、证据等级、继承边界与后续方向 |
+| [gibbs-radius-tail.md](work/gibbs-radius-tail.md) | 截断 Agmon 权重、实际指数矩与半径尾 |
+| [dirichlet-pressure-transfer.md](work/dirichlet-pressure-transfer.md) | 空间硬壁的 entropy–IMS 与相对熵传递 |
+| [energy-window-transfer.md](work/energy-window-transfer.md) | 质量窗口内能量和标量矩传递 |
+| [interior-kernel-obstruction.md](work/interior-kernel-obstruction.md) | 空间局域化本身不能删除的内部大核见证 |
+| [balanced-spin-compression.md](work/balanced-spin-compression.md) | 空/满压缩、CAR 非对角界、平衡超荷平方 |
+| [extreme-sector-pressure-deletion.md](work/extreme-sector-pressure-deletion.md) | 全温度的全占据扇区压力删除 |
+| [bosonic-compression-gap.md](work/bosonic-compression-gap.md) | 显式玻色能隙和十四实费米压缩 |
+| [low-temperature-extreme-weight.md](work/low-temperature-extreme-weight.md) | 第二批端点权重的多项式界与源热输入 |
+| [mass-averaged-radius-concentration.md](work/mass-averaged-radius-concentration.md) | 实际半径的几乎处处全序列集中 |
+| [occupation-barrier.md](work/occupation-barrier.md) | 近空/近满占据带的有限带宽递推与指数权重 |
+| [occupation-bulk-transfer.md](work/occupation-bulk-transfer.md) | 占据数 bulk 的压力、Gibbs 态及能量传递 |
+| [source.md](work/source.md) | 前两批的源版本、继承边界与验证记录 |
 
-## 校准
+## 校准与证据边界
 
-执行：
+在尝试目录运行：
 
 ~~~bash
 uv run --no-project --offline python script/check_confinement.py
+uv run --no-project --offline python script/check_compression_and_response.py
+uv run --no-project --offline python script/check_occupation_barrier.py
 ~~~
 
-受限运行环境可改用显式可写缓存：
+前两批保留 1095 个局域化检查与 55 个压缩/响应模型例子。本批未因文件未变而重新运行它们。
 
-~~~bash
-uv --cache-dir /tmp/bfss-uv-cache run --no-project --offline python script/check_confinement.py
-~~~
+新增脚本使用 NumPy；记录运行版本为 2.3.5。新增 **2156 项检查通过**：24 个有限 Fock 系数矩阵及 192 个粒子/空穴投影检查、495 个精确有理数递推积检查、1400 个正 Jacobi 模型本征向量递推检查、45 个不对易 Gibbs 压缩例子。见 [校准脚本](script/check_occupation_barrier.py) 和 [运行记录](output/occupation-barrier-verification.json)。
 
-[校准脚本](script/check_confinement.py) 与 [结果](output/verification.json) 包含 1095 个检查：精确有理数的逆温损失及质量窗口常数、完整可解振子热迹、带负势但整体非负的位移振子、局域化 Gaussian 的指数率。它们用于核对系数与尺度，不是 BFSS 模拟、证明认证或低温系数证据。
-
-续批新增 [压缩与响应校准](script/check_compression_and_response.py) 及 [结果](output/compression-response-verification.json)，同样仅需 Python 标准库：
-
-~~~bash
-uv --cache-dir /tmp/bfss-uv-cache run --no-project --offline python script/check_compression_and_response.py
-~~~
-
-新增 55 个独立模型校准全部通过：40 个显式四模 Fock 矩阵例子核对空/满 CAR 通道恒等式及 600 个正半定主子式；15 个 80 位精度振子例子核对普通方差、Duhamel 协方差、接触项及配分函数的质量二阶导数。它们不是相互作用 BFSS 数据，不能替代解析证明。
+这些是代数、常数及模型校准，不是 BFSS 模拟、独立同行复核或形式证明。第三批没有使用子智能体独立复核。热力学应用继续以源广延热上界及 dilute-block 下界为明确前提；新算符递推、投影变分引理与能量传递的论证写在新文件中。
 
 ## 尚未闭合
 
-| 原题要求 | 本批后的状态 |
-| --- | --- |
-| 每个所需固定正质量下的全序列大 \(N\) 能量极限 | 未证明；已归约到一致控制的实际球内问题 |
-| 随后的 \(m\downarrow0\) 能量极限 | 未证明；不能把局域化当作秩唯一性或极限交换 |
-| 每个足够低温度的有效性 | 未证明；本批在任意固定紧逆温区间上给出逼近 |
-| \(t^{14/5}\) 及精确系数 | 未证明；没有匹配的实际低能态密度渐近 |
+原题所需的固定小质量全序列大 \(N\) 能量极限、随后的零质量能量极限，以及低温 \(t^{14/5}\) 渐近和精确系数，均未由本批推出。
 
-后续优先控制删除上述极端费米扇区之后仍然存在的限制核，并比较完整 singlet Hamiltonian 的跨秩传输。旧源已经有单侧相对秩连续模，不能把该结果重新当作缺失环节；还需要足以选出同一极限的双侧比较或全局放大机制。半径集中仅排除了几乎所有固定质量处的宏观径向涨落，尚未选出公共半径均值或角向矩阵律。以上新结果均未计算实际低能态密度的匹配渐近，因此没有得到 \(t^{14/5}\) 或其精确系数。
+接续重点是：占据数 bulk 内剩余限制核的热贡献，及完整 singlet Hamiltonian 在跨秩映射下的双侧比较。旧源已有单侧相对秩连续模；局部连续性、半径自平均和本批指数截断都不能单独选出唯一平面极限。
