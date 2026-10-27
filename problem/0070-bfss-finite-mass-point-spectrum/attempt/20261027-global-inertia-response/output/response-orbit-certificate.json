@@ -1,0 +1,122 @@
+{
+  "arithmetic": "Python standard-library fractions.Fraction only",
+  "check": {
+    "annular_ward_gain_at_least_9_over_16": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "9/16"
+    },
+    "cube_root_n_at_least_3_over_2_for_n_ge4": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "current_logarithm_power_one_third": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/3"
+    },
+    "current_low_rank_power_minus_one_half": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-1/2"
+    },
+    "current_original_source_power_minus_ten_thirds": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-10/3"
+    },
+    "exp4_less_than_521_over_9": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "exp_half_less_than2": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "full_nine_current_low_rank_power_minus_nine_eighths": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-9/8"
+    },
+    "full_nine_response_observation_rate": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "21/8"
+    },
+    "gauge_observer_cost_197_over_16": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "197/16"
+    },
+    "log100_greater_than_23_over_5": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "log480001_less_than14": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "log_1_plus_360pi_less_than_141_over_20": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "log_8_over_3_less_than_983_over_1000": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "monotonicity_argument_above2_at400": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "observer_cost_less_than_103_over_8": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "observer_cost_rational_slack": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "43/6000"
+    },
+    "source_kappa_infinity_lower_bound": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "66/5"
+    },
+    "source_wide_kappa_n_greater_than13_for_all_n_ge400": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "sqrt2_less_than_17_over_12": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "two_alpha_n_beta_less_than_one_for_n_ge4": {
+      "comparison": "strictly positive Fraction",
+      "passed": true
+    },
+    "ward_base_at_N3": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "521/9"
+    }
+  },
+  "check_count": 22,
+  "classical_input": "pi < 22/7",
+  "exact_constant": {
+    "annular_ward_gain": "9/16",
+    "compact_response_beta_upper": "5905/1568",
+    "gauge_observer_cost": "197/16",
+    "observer_cost_slack_below_103_over_8": "43/6000",
+    "observer_cost_upper": "77207/6000",
+    "source_wide_kappa_lower_for_all_n_ge400": "562406563/42666400",
+    "source_wide_kappa_slack_above13": "7743363/42666400",
+    "two_alpha_beta_upper_for_n_ge4": "1181/1764"
+  },
+  "rank_range": {
+    "compact_response_condition": "n >= 4",
+    "gauge_orbit_calibration": "N >= 3",
+    "source_wider_family_volume_rate": "n >= 400"
+  },
+  "scope": "Constant and rank-power certificate only; it does not certify the full analytical proofs or assert any numerical BFSS eigenvalue.",
+  "status": "passed"
+}

@@ -1,0 +1,125 @@
+{
+  "arithmetic": "Python standard-library fractions.Fraction only",
+  "check": {
+    "Dirichlet_gap_from_delta_1_over_25": {
+      "exact_value": "6/25",
+      "passed": true
+    },
+    "IMS_remainder_rank_power": {
+      "exact_value": "-4",
+      "passed": true
+    },
+    "K0_less_than_4": {
+      "exact_positive_margin": "109/16",
+      "passed": true
+    },
+    "K0_squared_upper": {
+      "exact_value": "147/16",
+      "passed": true
+    },
+    "binary_simplification_margin_at_N3": {
+      "exact_positive_margin": "18",
+      "passed": true
+    },
+    "delta_N_less_than_1_over_25_for_all_N_ge3": {
+      "exact_positive_margin": "864691128455135057/201761263306198220800",
+      "passed": true
+    },
+    "dyadic_IMS_coefficient_without_pi_squared": {
+      "exact_value": "1/7",
+      "passed": true
+    },
+    "dyadic_energy_coefficient": {
+      "exact_value": "4",
+      "passed": true
+    },
+    "e_less_than_3": {
+      "exact_positive_margin": "230358019/817689600",
+      "passed": true
+    },
+    "flag_net_constant_less_than_2_power_9": {
+      "exact_positive_margin": "255",
+      "passed": true
+    },
+    "gap_constant": {
+      "exact_value": "1/67108864",
+      "passed": true
+    },
+    "gap_radius_exponent": {
+      "exact_value": "-5",
+      "passed": true
+    },
+    "gap_rank_exponent": {
+      "exact_value": "-7/2",
+      "passed": true
+    },
+    "minimum_profile_margin_at_N3": {
+      "exact_positive_margin": "1",
+      "passed": true
+    },
+    "minimum_profile_minus_N_constant": {
+      "exact_value": "-2",
+      "passed": true
+    },
+    "minimum_profile_minus_N_linear": {
+      "exact_value": "1",
+      "passed": true
+    },
+    "minimum_profile_radius_power_constant": {
+      "exact_value": "1",
+      "passed": true
+    },
+    "minimum_profile_radius_power_linear": {
+      "exact_value": "-1",
+      "passed": true
+    },
+    "native_mass_window_rank_power": {
+      "exact_value": "-10/3",
+      "passed": true
+    },
+    "optimized_exponential_coefficient_per_dimension": {
+      "exact_value": "1/2",
+      "passed": true
+    },
+    "profile_geometric_series_less_than_2": {
+      "exact_positive_margin": "2/3",
+      "passed": true
+    },
+    "profile_sum_binary_constant": {
+      "exact_value": "43",
+      "passed": true
+    },
+    "profile_sum_binary_linear": {
+      "exact_value": "-41",
+      "passed": true
+    },
+    "shell_radius_exponent_per_q": {
+      "exact_value": "-1/2",
+      "passed": true
+    },
+    "sqrt2_less_than_3_over_2": {
+      "exact_positive_margin": "1/4",
+      "passed": true
+    },
+    "theta_cancellation": {
+      "exact_value": "0",
+      "passed": true
+    },
+    "tube_base_binary_exponent": {
+      "exact_value": "-21",
+      "passed": true
+    }
+  },
+  "check_count": 27,
+  "classical_input": "pi < 4",
+  "rank_range": "Every N >= 3; coefficient inequalities and monotonicity are used, not finite-rank sampling.",
+  "scope": "Exact constants and algebra only. No eigenvalue computation or full formal proof is asserted.",
+  "status": "passed",
+  "theorem": {
+    "auxiliary_profile_observation": "2^(43-41N) R^-(N-1)",
+    "bad_domain_Dirichlet_gap": "> 6/25",
+    "bad_gap_threshold": "2^-26 N^-7/2 max(1,|y|)^-5",
+    "quadratic_form_bound": "1_bad <= 4 L_N + [2^-20N + pi^2/(7(N^2-1)^2)] I",
+    "tube_width": "2^-6 N^-5/8 R^-3/4"
+  }
+}
