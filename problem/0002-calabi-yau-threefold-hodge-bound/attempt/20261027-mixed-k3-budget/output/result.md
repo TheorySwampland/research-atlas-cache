@@ -4,7 +4,7 @@
 
 ## 结论
 
-本尝试从源单元提交 8fd695b4692cba500887221f9a827c61d0c0cb93 的未闭合项出发，经过十个连续批次得到以下推进：
+本尝试从源单元提交 8fd695b4692cba500887221f9a827c61d0c0cb93 的未闭合项出发，经过十一个连续批次得到以下推进：
 
 1. 点或曲线 Mori 基底与 Picard 数一曲面基底的混合配对可闭合。因此在源项目的精确半稳定 K3 链框架内，每端的终端基底现在可为点、曲线或 Picard 数一曲面，任意组合。
 2. 高 Picard 数曲面基底在共同实际底映射情形可控；进一步，对合生成有限群且两收缩配置的完整群轨道并集负定时可控。最新证明已不要求两配置相同，并保留共同收缩中消失的判别式分量。对合无需交换，群阶自动不超过 $16$。
@@ -27,6 +27,11 @@
 18. 上述 canonical 端帽在源框架合格平滑中，若两端分歧均垂直于同一 primitive nef fiber 类，则无需分歧类相同或预设两对合保持该类，得到 $h^{1,1}+h^{2,1}\le450$，分别有 $h^{1,1}\le448,\ h^{2,1}\le20$。完整纤维的二色支撑与 Euler 总数使质量预算绝对化；负半定但非负定联合支撑自动进入此分支。
 19. 加权方向把真实二次初始关系精确归结为完整 Jacobian 行核上的 Hessian。嵌入维数八、固定切向一维且长度二的中心，其 Tor 字符区间可仅用二阶方程数据及其三次乘法缩小；容量饱和时确定相应模，再代入带符号局部与全局迹检验。仍是必要证书，没有把候选代数当作已积分族。
 
+20. 第十一批识别任意双覆盖线丛产生的端帽：对 $A\in\operatorname{Pic}(S)$，$V=\mathbb P_Y(\pi_*A)$ 含实际反典范 K3，法丛为 $2R+(1-\sigma^*)A$，限制像为 $\pi^*H^2(Y)+\mathbb Q A$。有限群轨道和消去全部新增反不变法丛项，因而在指定源平滑中，同一对合仍有 $6200$ 界；一般有限 deck 群也有不依赖 $A_\pm$ 的绝对界。
+21. 实际新修正支撑确实改变共同极化问题：沿 Wehler K3 上两条光滑新支撑曲线各吹起一次，可构造共同极化真实 ample、法丛互逆的射影 d-semistable SNC 配对，而两个 deck 对合乘积具有大于一的谱半径。故“共同极化加数值匹配强制有限群或零熵”不能作为一般归约。此处未断言存在平滑，也未构造无界 Hodge 族。
+22. 无限阶且在 NS 上谱半径一的 deck 乘积自动产生两对合共同保持的 primitive nef fiber 类。canonical 端帽中，两侧底作用均非平凡时仍有 $450$ 界；一平凡一非平凡时有 $416998$ 界。双平凡底作用则得到内禀位移 $s$ 及 $833702+272s$ 的条件界，尚未控制 $s$。
+23. 非零积分加权源类的三次 Veronese 商图是 canonical Fano 的开集，其准 étale 覆盖使实际局部四维环成为 rational Gorenstein。二次初始关系总数因此至少为 $\binom{e-4}{2}$；嵌入维数七、八分别至少三、六条。嵌入维数七的约化固定中心局部迹绝对值降至二，单字符二迹残余仍在；另给出由二次数据认证的等变 minimal reduction 条件及更强字符约束。
+
 **原题仍然未解决。** 新推导与源项目依赖在各证明稿中分开列示。源项目自述待独立复核的几何结论没有在本批次中自动升级为已独立验证定理。
 
 首批提交：[a3169914c2e21453abf5452bfbb98326202daf6a](https://github.com/ACACIA0047/research-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a)；第二批：[6f437932e504f209cc8c2f234bc4479b7534ce77](https://github.com/ACACIA0047/research-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77)；第三批：[b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c](https://github.com/ACACIA0047/research-cache/commit/b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c)。第四批新增四篇完整证明：[可约 pencil 的完整预算](../work/reducible-pencil-vertical-budget.md)、[可约 pencil 的终端拓扑](../work/common-pencil-reducible-topology.md)、[竖直例外边界与半定轨道](../work/vertical-exceptional-pencil.md)、[三次移动中心关联簇](../work/cubic-moving-center-incidence.md)。
@@ -44,6 +49,8 @@
 第八批已发布于 [9f39128fbd7b0e19243e684234d658e0bf081d9b](https://github.com/ACACIA0047/research-cache/commit/9f39128fbd7b0e19243e684234d658e0bf081d9b)。第九批新增 [各向同性法丛与完整纤维预算](../work/isotropic-normal-fiber-budget.md)、[全部分歧类型的双覆盖端帽界](../work/canonical-double-cover-cap-topology-bound.md)、[分歧接触向量与投影极化](../work/ramification-profile-polarization-reduction.md)、[非不变切向超额与有限 Tor](../work/cubic-excess-koszul-fixed-index.md)。旧稿及历史来源完整保留，本批没有新增算例或算术脚本。
 
 第九批已发布于 [042bb5a148a190f4d1f36c4ae48af147f4dbe0d5](https://github.com/ACACIA0047/research-cache/commit/042bb5a148a190f4d1f36c4ae48af147f4dbe0d5)。第十批新增 [有限阶乘积与混合分歧拓扑](../work/finite-product-ramification-topology.md)、[原始修正除子与共同极化](../work/mixed-ramification-polarization-bound.md)、[不同分歧类的共同纤维预算](../work/mixed-ramification-isotropic-bound.md)、[低阶方程与 Tor 长度障碍](../work/cubic-low-jet-tor-obstruction.md)。旧证明及历史来源完整保留，本批没有新增算例或数值实验。
+
+第十批已发布于 [4c43a42ab6612c763045dd576a772baa3cc99fb9](https://github.com/ACACIA0047/research-cache/commit/4c43a42ab6612c763045dd576a772baa3cc99fb9)。第十一批新增 [一般 bundle 端帽的轨道法丛迹](../work/tautological-cap-orbit-trace-bound.md)、[新修正支撑与正熵配对](../work/general-correction-polarization-constraint.md)、[抛物乘积与共同纤维化](../work/parabolic-deck-product-reduction.md)、[canonical 性强制的二次关系与字符](../work/cubic-jet-character-rigidity.md)。按照本批研究负责人的组织要求，团队集中探索新命题与实质缺口，仅作作者基本检查和提交完整性检查，没有再安排独立互审。必要的实际几何构造用于否定不成立的推广，没有开展数值实验或配置枚举。
 
 ## 原题与文献基线
 
@@ -1279,6 +1286,86 @@ Kodaira 各类型的通式给 $(c-2)M\le392$，故 $M(D)+G(D)\le428$，加上至
 
 若两端分歧支撑的联合交矩阵负半定但非负定，先前正核论证自动给上述 $F$；负定联合支撑则直接有 $62$ 界。这里仍未把共同边界 pencil 延拓到一般 CY 平滑，也未证明任意端帽对都落入这些分支。
 
+## 第十一批：一般 bundle 端帽、实际正熵与抛物分支
+
+### 任意线丛产生的真实端帽及其法丛
+
+完整证明见 [OT1–25](../work/tautological-cap-orbit-trace-bound.md)。对光滑有理曲面的 canonical K3 双覆盖 $\pi:S\to Y$，任取线丛 $A$，评价商给出闭嵌入
+\[
+S\hookrightarrow V=\mathbb P_Y(\pi_*A),\qquad
+\mathcal O_V(1)|_S=A.
+\]
+局部双覆盖代数中的坐标为 $[1:t]$，其像由二次方程定义。伴随与 $\operatorname{Pic}(Y)$ 无挠性说明它恰为反典范除子；norm 的行列式公式给出
+\[
+\pi^*(\det\pi_*A-K_Y)=A+\sigma^*A,
+\qquad
+N_{S/V}=2R+(1-\sigma^*)A.
+\]
+反过来，光滑 rank-two bundle 中任何向有理底面有限二比一的反典范 K3 都来自此构造。这里不要求丛分裂，也不限制 $A$ 的反不变部分。
+
+初始拓扑与限制像是
+\[
+b_2(V)=\rho(Y)+1,\quad b_3(V)=0,\qquad
+I=\pi^*H^2(Y,\mathbb Q)+\mathbb Q[A].
+\]
+因此像维数可能比旧模型多一；稿件保留这项，用单侧限制秩下界仍得到
+\[
+h^{1,1}+h^{2,1}\le22+M(D)+\gamma(D),
+\]
+其中 $D$ 是全部实际 cap 修正与 link 缺陷的有效整除子。这一拓扑结论继续要求指定源半稳定平滑。
+
+若两端对合相同，则
+\[
+D+\sigma^*D\equiv8R.
+\]
+质量用轨道和估计，再除以二；亏格则直接用原来整除子 $D$ 与不变测试类的交数估计，避免把二次项放大。由此保留原有全部常数：有理分歧 $62$，一个椭圆分量 $198$，两个椭圆分量 $294$，任意分歧类型 $6200$。这里的共同对合条件不能仅以共同分歧类替代，因为必须同时消去两个任意反不变项。
+
+一般有限乘积的阶记为 $n\le8$，生成群 $\mathfrak G$ 阶为 $2n$。令 $T$ 为全部 $n$ 个反射对合的分歧除子之和，二面体共轭重数给出
+\[
+\sum_{g\in\mathfrak G}g^*D\equiv8T.
+\]
+不同分歧除子无共同分量且交数至多八，故 $T$ 的最大 nef 子除子 $P$ 满足
+\[
+P^2\le n(8n+10).
+\]
+它由唯一性自动群不变。用 $qP$ 作整测试类，$q\le2^{19}$，可同时控制实际 $D$ 的次数、根系数和归一化亏格。完整上界为
+\[
+h^{1,1}+h^{2,1}\le140+27232\cdot2^{19}.
+\]
+若全部正亏格分歧分量之和为 big，则改善为 $49202$。这些常数旨在给出不依赖任意 $A_\pm$ 的统一性；原先更特殊的 canonical 模型继续使用它自己的较小界。
+
+### 共同极化确实允许正熵的新修正支撑
+
+[GC1–32](../work/general-correction-polarization-constraint.md) 首先证明可复用的修正 ampleness 引理：设 $\alpha:\widetilde V\to V$ 沿 $C\subset S$ 吹起，$S'$ 为严格边界，$B$ 为原端帽上的 ample 类，$t>0$。若
+\[
+P=\alpha^*B+tS',\qquad P|_{S'}\text{ ample},
+\]
+则 $P$ 在整个 $\widetilde V$ 上 ample。证明对曲线、曲面及三维体积应用 Nakai–Moishezon；没有把边界 ample 偷换成环境 ample。
+
+此引理给出成对新中心的充分构造准则，并在经典 Wehler incidence K3 的两个双平面投影上实现。两边各做一次普通光滑曲线吹起后，实际积分极化同限为 $2(h_-+h_+)$，法丛互逆；足够高次共同极化的截面给出射影 SNC 粘合。对合乘积特征值为 $7\pm4\sqrt3$，且共同不变的 NS 实子空间为零。
+
+该构造的作用是严格否定“共同极化加线性／数值匹配必迫使有限群或零熵”的推广。它达到实际射影 d-semistable SNC 配对，并明确列出若要继续取得平滑尚须接上的全局接口；本文没有对它附加平滑 CY 的 Hodge 数，也没有声称原题的反例。
+
+### 零熵自动产生共同纤维化，并留下一个内禀位移
+
+[PD 稿](../work/parabolic-deck-product-reduction.md) 从 $\tau$ 无限阶且 NS 谱半径一出发。整格上的特征值为单位根，取非平凡 unipotent 幂；对一般 ample 类的多项式轨道取最高次项，得到非零有理 nef 各向同性射线。固定射线的唯一性与 $\sigma_i\tau\sigma_i=\tau^{-1}$ 使两个对合都保持其 primitive 整生成元 $F$。因此这里不再预设共同 pencil。
+
+每侧对底 $\mathbb P^1$ 的作用只有两个分支：非平凡时 $FR_i=0$，平凡时一般椭圆纤维上的对合有四个固定点，$FR_i=4$。对前述 canonical 端帽及所有允许的实际修正：
+
+| 两侧底作用 | 指定源平滑下的 Hodge 和控制 |
+| --- | --- |
+| 均非平凡 | 已有共同竖直分歧定理给 $450$ |
+| 恰一侧平凡 | 新的逐曲线预算给 $416998$ |
+| 均平凡 | 新的内禀位移 $s$ 给 $833702+272s$，尚无统一 $s$ 界 |
+
+混合分支选用平凡侧的修正 nef 测试类 $P$，有 $P^2=4$、$PF=1$、所有 prime 曲线的度至少 $1/34$。平凡侧的 $PR_h\le6130$，另一侧的分歧位于最多两个完整纤维，$PR_v\le2$。因此任意实际整代表 $D\equiv2R_h+2R_v$ 满足 $PD\le12264$、$FD=8$；对每条水平曲线和竖直曲线分别估计 $1+g$，得到
+\[
+M(D)+\gamma(D)\le34\,PD\le416976.
+\]
+这一步直接用于实际修正，不要求它停留在原分歧支撑。抛物混合分支还另有非负混合交数 $J\le22$ 的几何结论。
+
+双平凡分支的两个归一化有理等向类 $q_\pm$ 由实际对合和共同纤维化唯一确定，$s=q_-q_+\ge0$。它既控制测试次数，也刻画抛物平移的二阶幂零位移。因而下一步缺口是实际共同极化能否约束这个 $s$；本批没有将其假定为有界。
+
 ## 三次权切向
 
 本节回到截面环，$r$ 表示 $\dim R_1$，与前述 K3 指数无关。对源项目的实际非纤维化最小选择子，令
@@ -2216,6 +2303,36 @@ k_\xi=\operatorname{rank}\beta_\xi.
 
 若所有中心嵌入维数至多八，此前的局部结果与本批屏幕已覆盖全部例外类型；对未控制的更高非不变维数中心不能直接套用这个完整性断言。现在还没有证明实际方程强制所有存活秩饱和，或使全部局部集合落入长度界，也没有证明存在非零可积方向。
 
+## 第十一批：源 canonical 性强制二次关系
+
+完整证明见 [JR1–27](../work/cubic-jet-character-rigidity.md)。此处从一条**已经积分的非零**实际三次类出发，不把候选代数预先认作 canonical。源的高权方向定理在第三 Veronese 后保留非零一阶邻域类；其 projectivization 是源中的 canonical Gorenstein Fano 扩张。令实际仿射纤维为 $A_\xi$，则 $t\ne0$ 商图的坐标环是
+\[
+A_\xi^{\mu_3}.
+\]
+固定方案有限使商在余维一 étale；结合实际环的 Cohen–Macaulay 性得到正规性，再由覆盖的 discrepancy 公式上升 canonical 性。因此每个固定中心的四维局部环是 rational Gorenstein。这是对既有源扩张定理的精确接口补充，不是新的普遍积分定理。
+
+### 原先的高阶关系残余受到强制限制
+
+对嵌入维数 $e$ 的局部环取四个一般线性参数构成 maximal ideal 的 minimal reduction。Huneke–Watanabe 的 rational singularity 定理给出 Artin 商的 $\mathfrak n^4=0$。Gorenstein 对偶将其二次层维数压到至多 $e-4$，因而实际完整二次初始关系空间 $\mathcal Q$ 必满足
+\[
+\boxed{\dim\mathcal Q\ge\binom{e-4}{2}.}
+\]
+更精细的必要条件保留了把 $\mathcal Q$ 限制到一般四个线性参数商后的秩。该空间正是 LJ 从完整 Jacobian 行核与 Hessian 提取的实际空间，不是任选低次方程的数量。
+
+于是 $e=7$ 至少有三条独立二次关系。此前 PF 中局部迹绝对值至少三所需的高阶纯关系分支不再可能；最小关系数只能为三或五，约化固定中心的局部迹绝对值至多二。二迹的单字符残余没有被这一事实自动排除。$e=8$ 则至少有六条二次关系，并对一维固定切向的关系挠模给出相应生成元下界。
+
+### 可以用二次数据认证的进一步条件
+
+另设条件 $(\mathrm E)$：能选取两个 $\chi$、两个 $\chi^2$ 字符的**线性函数**，组成 maximal ideal 的 minimal reduction。稿中用完整二次关系与这四个线性式的零维性给出充分判据，也给出四次乘法矩阵满秩的有限证书。这里 minimal reduction 比 system of parameters 更强；原先的全局四个参数不能直接替代它。
+
+在 $(\mathrm E)$ 下，Artin 商的 socle 字符不变，且它的有限迹与原先局部指标相同。于是：
+
+- 对约化固定中心，不限制总嵌入维数，局部指标总是至多一；$e\ge7$ 时非正。这是带符号上界，不是绝对值长度界。
+- 对 $(e,t)=(8,1)$，固定长度至多四，局部指标属于 $\{0,1,2\}$，并恢复绝对值长度界。
+- 若全部中心嵌入维数至多八，并在三个例外类型 $(7,0),(8,0),(8,1)$ 认证 $(\mathrm E)$，则有带符号全局界 $\tau\le\operatorname{length}H_\xi$，约化例外中心还带严格扣减项。
+
+因此正迹超过固定长度时，活跃中心要么存在嵌入维数至少九的分支，要么某个例外中心不能满足上述等变 minimal reduction 条件。下一步需要迫使该条件成立，或控制它失败时的几何；本批没有把有限证书的可写性当成自动满足，也没有构造非零可积方向。
+
 ## 数值失败记录
 
 固定一个沿光滑 $(4,4)$ 曲线分歧的双覆盖
@@ -2237,7 +2354,7 @@ M=2N,\qquad G=6N.
 
 [精确算术脚本](../script/check_identity.py) 使用标准库 Fraction，对总秩不超过 19 的全部 38 个不可约 ADE 类型检查逆 Cartan 矩阵非负性、逆矩阵恒等式和最大行和 170（在 $D_{19}$ 达到），从而复算 9691 与 12921。它还精确验证三次权 HN 下界的展开及 $V=730$ 时的正值。[输出](check.json) 不声称机器验证几何定理。
 
-十个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。第五批定向团队交叉核对了零底项分支、泛纤维不变 Picard 引理、根范数、原始分配系数的 genus 估计、非有限边界实际底项、signed trace、收缩接触点、终端常数及半负定轨道推论；加权稿的有限自由性、全局 Frobenius 配对、双 Koszul 局部迹及求值矩阵秩计数也获交叉检查。
+前十个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。第五批定向团队交叉核对了零底项分支、泛纤维不变 Picard 引理、根范数、原始分配系数的 genus 估计、非有限边界实际底项、signed trace、收缩接触点、终端常数及半负定轨道推论；加权稿的有限自由性、全局 Frobenius 配对、双 Koszul 局部迹及求值矩阵秩计数也获交叉检查。
 
 第六批四篇完整新稿均逐项读取；定向团队复核覆盖水平例外根的 Cauchy–Schwarz 估计、零底项前驱、高亏格固定分量的三种局部情形、矩根的理想性、四次结合子、积分后的半单与整数谱、固定公共商的实际方程消失，以及 lci 双 Koszul Euler 特征、Gorenstein 上升和低余维结论。实际光滑 cap、两种 pencil 及平移例子的范围也逐项检查。这些是团队内的数学复核，不等同于外部独立审查或形式化验证；所有源证明的既有复核边界保留。
 
@@ -2261,5 +2378,9 @@ M=2N,\qquad G=6N.
 
 第十批没有新增源文件快照或主参考，固定源记录仍为二十四条，主参考仍为三十二条。重新直接核读 Mukai Basic Observation 3.4，此次不仅使用阶数上界，还使用其有限固定点公式；实际 link 传递的 (20)–(22) 也已重读。纤维稿作者从 Huybrechts 官方索引正文重新核对 Chapter 11 Remark 1.12 的 Euler 恒等式及既有 Kodaira 定位；加权稿作者重新打开 Stacks 0ASL。历史对象、来源适用范围和新稿依赖按原记录保留，不把本批阅读扩大为对原文献全部证明的审计。本批只作一般性推导及文件、引用和哈希核查，没有新增数学算例、数值输出或算术脚本。
 
-下一步几何工作集中于无限阶 deck 乘积与不同实际修正除子之间的约束：原始除子相等时的共同大类构造，尚不能直接处理新支撑或变化的系数；混合交数在一般共同极化路径中也未获得绝对界。更一般初始端帽的 Betti／限制像及其几何归约仍待控制。共同边界 pencil 尚未延拓到一般 CY 平滑，实各向同性极限也不能自动变成有理 pencil。加权工作则需将本批低阶屏幕用于实际候选的字符区间，必要时取得真实有限 Tor，继续研究更高固定长度与更多非不变方向。更根本的全局缺口仍是：没有证明任意目标 CY₃ 必能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，更没有满足原题全部假设的无界 Hodge 序列。
+第十一批调整了组织方式：由负责人分配一般 bundle 端帽、实际修正极化、抛物动力学及加权局部代数四条探索方向，作者承担必要的推导与文本自检，没有另行安排独立互审。提交前仅核对本尝试路径、历史文件保留、公式标签、文内链接、源固定版本、来源元数据及远端发布完整性。该流程不构成外部数学复核；此前及本批的源依赖边界保留。
+
+本批固定源快照仍为二十四条；JR 所需的 negative-weight extension 原文已经在既有记录内。新登记 Stacks 的 projective bundle 与 norm 条目、Popa 的 Nakai–Moishezon 定位、Grivaux 与 Cantat 的曲面动力学来源、Huneke–Watanabe 原文以及 Kollár 的覆盖公式版本，共七条主参考。Huybrechts 的 Wehler 定位及先前 K3 固定集、纤维预算来源只记录本批用途，不改写历史参考对象。完整读取范围与新结论的依赖见 [provenance](provenance.json)。
+
+下一步几何工作聚焦于两个不同缺口：抛物双平凡底作用的内禀位移 $s$，以及实际正熵配对中修正预算的控制。共同极化已经不能一般性地排除正熵；新的 bundle 法丛公式则提供了接续更广端帽模型的准确起点。加权工作需要将强制二次关系与等变 minimal reduction 证书用于实际候选，或控制认证失败及嵌入维数至少九的活跃中心。全局上仍没有证明任意目标 CY₃ 都能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，亦未得到满足原题全部假设的无界 Hodge 序列。
 

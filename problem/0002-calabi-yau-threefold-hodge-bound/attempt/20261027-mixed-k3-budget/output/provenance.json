@@ -531,6 +531,76 @@
       "reference_type": "Primary mathematical reference",
       "added_in_batch": "ninth_batch",
       "primary_check": "The weighted author opened and read the official Section 15.126 and the precise Lemma 15.126.8 page. The root independently opened the official section and the precise 0ASU page. The general Buchsbaum-Eisenbud self-duality statement is reused from the existing bibliography, without extending its height-three Pfaffian theorem to height four."
+    },
+    {
+      "title": "The Stacks Project: Projective bundles",
+      "author": "The Stacks Project Authors",
+      "locator": "Stable tag 01OA; quotient convention and the evaluation quotient defining a morphism to a projective bundle.",
+      "url": "https://stacks.math.columbia.edu/tag/01OA",
+      "use": "Fixes the quotient convention for P_Y(pi_*A) and its tautological quotient. The anticanonical embedding, converse and normal-class calculation are derived in OT.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "eleventh_batch",
+      "primary_check": "The root author directly opened the official page for this batch. No separate independent review is claimed."
+    },
+    {
+      "title": "The Stacks Project: Norms",
+      "author": "The Stacks Project Authors",
+      "locator": "Stable tag 0BCX; Lemmas 31.18.1, 31.18.2 and 31.18.6 as retrieved.",
+      "url": "https://stacks.math.columbia.edu/tag/0BCX",
+      "use": "Norms by local trivializations and multiplication determinants. OT derives the double-cover identities for det(pi_*A), the pulled-back norm and the anti-invariant normal term.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "eleventh_batch",
+      "primary_check": "The root author directly opened the official page and used the stated locators; no fresh audit of the whole chapter or independent proof review is claimed."
+    },
+    {
+      "title": "Notes for 483-3: Kodaira dimension of algebraic varieties",
+      "author": "Mihnea Popa",
+      "locator": "Theorem 5.1, printed p.16.",
+      "url": "https://people.math.harvard.edu/~mpopa/483-3/notes.pdf",
+      "use": "Nakai-Moishezon in arbitrary dimension. GC checks curve, surface and top self-intersection positivity in its boundary-repair ampleness lemma before applying this criterion.",
+      "reference_type": "Author-hosted lecture notes",
+      "added_in_batch": "eleventh_batch",
+      "primary_check": "The GC author directly opened the author-hosted PDF and checked the theorem locator during this batch; no independent-review round was assigned."
+    },
+    {
+      "title": "Upper bound of multiplicity of F-rational rings and F-pure rings",
+      "author": "Craig Huneke and Kei-ichi Watanabe",
+      "locator": "arXiv:1310.0584, original version 1 dated October 2, 2013; Theorem 3.2(1), printed p.2, and Theorem 5.1(2), printed p.5.",
+      "url": "https://arxiv.org/pdf/1310.0584",
+      "use": "For a rational local ring of dimension d, a minimal reduction J of the maximal ideal contains m^d; the Gorenstein multiplicity estimate specializes in dimension four to 2(e-3). JR retains the minimal-reduction hypothesis and derives its Artin-duality and character consequences.",
+      "reference_type": "Original research paper",
+      "added_in_batch": "eleventh_batch",
+      "primary_check": "The JR author directly opened and read the original-version passages. This does not claim a full-paper independent review."
+    },
+    {
+      "title": "Families of varieties of general type",
+      "author": "János Kollár",
+      "locator": "Author-hosted version dated August 8, 2022; (11.22)-(11.23.4), printed pp.418-419, and printed p.89.",
+      "url": "https://web.math.princeton.edu/~kollar/FromMyHomePage/modbook-final.pdf",
+      "use": "Hurwitz and quasi-etale covering formulas, together with rationality of canonical singularities, in the actual integrated cubic-fiber chart. JR separately proves the chart and retains the nonzero-integration hypothesis.",
+      "reference_type": "Author-hosted research monograph",
+      "added_in_batch": "eleventh_batch",
+      "primary_check": "The JR author directly opened the listed passages; no fresh whole-book audit is claimed."
+    },
+    {
+      "title": "Dynamique des automorphismes des surfaces K3",
+      "author": "Serge Cantat",
+      "locator": "Acta Mathematica 187 (2001), 1-57; Section 1.4, Remark 1.1, Lemma 1.2 and Proposition 1.4, printed pp.7-8; Theorem 2.1 and Corollary 2.2, printed p.11.",
+      "url": "https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6611-11511_2006_Article_BF02392831.pdf",
+      "use": "Finite/parabolic/expanding trichotomy, rationality of the parabolic direction and the entropy formula. PD supplies a separate integral-Lorentz argument adapted to the two-involution pair.",
+      "reference_type": "Original research paper",
+      "added_in_batch": "eleventh_batch",
+      "primary_check": "The PD author opened and read the cited original-paper passages through parsed PDF text this batch; no fresh full-paper audit or independent review is claimed."
+    },
+    {
+      "title": "Parabolic automorphisms of projective surfaces (after M. H. Gizatullin)",
+      "author": "Julien Grivaux",
+      "locator": "arXiv:1307.1771v2, March 10, 2014; Lemma 3.8 and Proposition 3.9, printed p.8; Proposition 4.1, printed p.9; subsequently Moscow Mathematical Journal 16 (2016), 275-298.",
+      "url": "https://arxiv.org/pdf/1307.1771v2",
+      "use": "Integral parabolic-isometry and invariant-nef-class facts, used for context alongside PD's explicit unipotent-orbit and reversing-involution proof.",
+      "reference_type": "Research exposition with proved surface-dynamics statements",
+      "added_in_batch": "eleventh_batch",
+      "primary_check": "The author's unversioned arXiv PDF open returned version 2. The listed passages were read as parsed PDF text; no complete 23-page audit or independent-review round is claimed."
     }
   ],
   "review_status": {
@@ -2446,5 +2516,252 @@
       "note": "Mukai, Artebani-Sarti-Taki, Huybrechts and Stacks 0ASL are all pre-existing primary records. New locators or batch-specific uses are recorded here without changing any historical object."
     },
     "provenance_integrity_check": "The JSON parses. All 25 pre-existing top-level fields, every historical batch object, all 24 source_record objects and all 32 primary_reference objects are structurally unchanged from the exact saved ninth-batch baseline; last_updated already has the current date. A tenth_batch object is appended, with no new source snapshot, primary record, mathematical example or future publication commit. Four frozen manuscripts cover five distinct pinned source-file URLs and four distinct external URLs; 19 unique local hyperlink targets counted per manuscript resolve, as does the additionally equation-cited NR dependency. Reported in-team reviews are complete, while external independent mathematical review remains pending."
+  },
+  "eleventh_batch": {
+    "date": "2026-10-28",
+    "timezone": "Asia/Shanghai",
+    "previous_published_commit": "4c43a42ab6612c763045dd576a772baa3cc99fb9",
+    "target_head_at_intake": "2d2bfc3e3546dbc78fc9fd1231966ae08b6742a0",
+    "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
+    "intake_integrity": {
+      "verified_by": "root",
+      "unchanged_existing_attempt_owned_file_count": 50,
+      "baseline_file": "batch11-baseline.json",
+      "finding": "At intake the root checked all 50 pre-existing attempt-owned file blobs against the target snapshot, without drift. Source pin remains unchanged.",
+      "provenance_baseline": {
+        "bytes": 252093,
+        "git_blob_sha": "2379677c3a74a70811a532f370fdec0abe6b58d5",
+        "historical_top_level_field_count": 26,
+        "source_record_count": 24,
+        "primary_reference_count": 32,
+        "verification": "mixed_pencil checked the current provenance bytes against the baseline record before preparing this additive scratch object. This task does not edit the repository metadata."
+      }
+    },
+    "research_method": "Exploration-first research, as explicitly requested for this batch. Authors derive and perform basic self-checks of their own results; no additional independent in-team mathematical-review round is assigned. GC includes one necessary symbolic geometric countermechanism to disprove an unrestricted implication. There are no optional sampled configurations, numerical experiments or mathematical enumeration. Hash, label, link and JSON checks are document bookkeeping.",
+    "manuscript": [
+      "work/tautological-cap-orbit-trace-bound.md",
+      "work/general-correction-polarization-constraint.md",
+      "work/parabolic-deck-product-reduction.md",
+      "work/cubic-jet-character-rigidity.md"
+    ],
+    "manuscript_dependency": [
+      {
+        "path": "work/tautological-cap-orbit-trace-bound.md",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/canonical-double-cover-cap-topology-bound.md",
+          "work/finite-product-ramification-topology.md",
+          "work/general-correction-polarization-constraint.md",
+          "work/isotropic-normal-fiber-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://arxiv.org/pdf/0903.3481",
+          "https://stacks.math.columbia.edu/tag/01OA",
+          "https://stacks.math.columbia.edu/tag/0BCX",
+          "https://www.impan.pl/~pragacz/mukai.pdf"
+        ]
+      },
+      {
+        "path": "work/general-correction-polarization-constraint.md",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/finite-product-ramification-topology.md",
+          "work/mixed-ramification-polarization-bound.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://people.math.harvard.edu/~mpopa/483-3/notes.pdf",
+          "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+        ]
+      },
+      {
+        "path": "work/parabolic-deck-product-reduction.md",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/common-pencil-all-actions-budget.md",
+          "work/common-pencil-all-actions-topology.md",
+          "work/common-pencil-horizontal-exceptional-budget.md",
+          "work/common-pencil-vertical-contractions-all-actions.md",
+          "work/finite-product-ramification-topology.md",
+          "work/mixed-ramification-isotropic-bound.md",
+          "work/pencil-base-dihedral-action.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6611-11511_2006_Article_BF02392831.pdf",
+          "https://arxiv.org/pdf/1307.1771v2",
+          "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+        ]
+      },
+      {
+        "path": "work/cubic-jet-character-rigidity.md",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/nef-big-negative-weight-extension-integration.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/cubic-codimension-three-fixed-index.md",
+          "work/cubic-excess-koszul-fixed-index.md",
+          "work/cubic-fixed-section-obstruction.md",
+          "work/cubic-low-jet-tor-obstruction.md",
+          "work/cubic-moment-algebra-quotient.md",
+          "work/cubic-obstruction-kernel.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://arxiv.org/pdf/1310.0584",
+          "https://web.math.princeton.edu/~kollar/FromMyHomePage/modbook-final.pdf"
+        ]
+      }
+    ],
+    "review_status": {
+      "tautological_cap_orbit_trace_bound": {
+        "author": "root",
+        "equation_labels": "OT1-OT25",
+        "scope": "Arbitrary line bundles A_i on the marked canonical K3 double covers of smooth rational surfaces; initial caps P_Y(pi_*A_i), ordinary smooth boundary-curve blowups and the source-class internal links. Hodge conclusions require actual normal matching and the specified source semistable smoothing with smooth total space and strict smooth projective Calabi-Yau general fiber.",
+        "conclusion": "The evaluation quotient is a smooth anticanonical embedding, and every such finite degree-two embedding in a rank-two projective bundle is of this form. The initial normal is 2R+(1-sigma*)A and the restriction image is pi*H2(Y,Q)+Q[A]. Finite deck-orbit trace cancels the arbitrary anti-invariant normal terms. Equal involutions give Hodge sum<=6200, retaining rational/one-elliptic/two-elliptic bounds 62/198/294. Finite deck product gives 140+27232*2^19; a big positive-genus ramification orbit gives 49202.",
+        "boundary": "No bound on A or the anti-invariant normal is assumed. Equality of ramification classes does not replace equality of involutions in the same-involution argument. Infinite deck groups, arbitrary singular conic bundles and universal Calabi-Yau degenerations remain outside this theorem; no smoothing is constructed."
+      },
+      "general_correction_polarization_constraint": {
+        "author": "mixed_pencil",
+        "equation_labels": "GC1-GC32",
+        "scope": "A necessary constructive obstruction to dropping MP's actual effective-divisor equality. The construction reaches an actual projective d-semistable SNC pair, without assuming or producing a smoothing.",
+        "conclusion": "A boundary-repair ampleness lemma and paired correction criterion yield two split zero-node canonical caps over P2, each with one smooth foreign-center blowup. On the Wehler incidence K3, the integral ample bundles 5*xi+H-2E restrict to the same 2(h_minus+h_plus), and the normal line bundles are inverse. The actual correction divisor is linearly equivalent to 2R_minus+2R_plus but has new support. The deck product has eigenvalues 7+4sqrt(3),7-4sqrt(3), while the common invariant real Neron-Severi subspace is zero.",
+        "boundary": "Actual common ampleness and inverse normals alone therefore do not force a finite deck group, a common nonzero invariant nef/big class, or cohomological spectral radius at most one. The construction is not an unbounded Hodge family or a counterexample to Calabi-Yau Hodge boundedness. Global smoothing, polarization extension and smooth-fiber Hodge formulas are not asserted."
+      },
+      "cubic_jet_character_rigidity": {
+        "author": "cubic_fixed_sections",
+        "equation_labels": "JR1-JR27",
+        "scope": "Nonzero integrated cubic classes under the accepted pinned extension theorem, with the full minimum selector and full obstruction retained. Candidate tuples are not treated as integrated.",
+        "conclusion": "Each fixed center is a four-dimensional rational Gorenstein singularity, forcing at least binom(c,2) full quadratic initial relations in embedding dimension 4+c and excluding the high-order-only height-three residual. If two linear parameters of each nontrivial character form a minimal reduction, reduced centers have index<=1 in every embedding dimension and index<=0 for e>=7; an e=8 center with one invariant tangent direction has fixed length<=4 and index in {0,1,2}. A finite low-jet test certifies the extra reduction condition. Under the stated local coverage, the signed global trace is at most the total fixed-scheme length.",
+        "boundary": "A system of parameters is not substituted for a minimal reduction. The two-plus-two equivariant reduction is not forced by the available source data, so its failure and higher active embedding dimension remain residual alternatives. No sufficient integration theorem, actual nonzero integrated direction, absolute selector-volume bound or unrestricted Hodge bound is obtained."
+      },
+      "parabolic_deck_product_reduction": {
+        "author": "trivial_pencil",
+        "scope": "An infinite-order deck product of spectral radius one on the Neron-Severi space. The topology applications concern the earlier canonical split double-cover caps, allowing zero or several disjoint original node contractions, ordinary boundary repairs and source links, with actual normal matching and the source semistable smoothing.",
+        "conclusion": "An integral unipotent-orbit proof yields the unique rational nef isotropic ray; the two reversing involutions preserve its primitive fiber class F. The ramification degree is 0 or 4 according as the induced base action is nontrivial or trivial. If m counts trivial base actions, m=0 gives Hodge sum<=450 and m=1 gives <=416998 for arbitrary effective integral correction representatives, including new support. The m=1 mixed ramification intersection is <=22. For m=2, canonical isotropic centers define an intrinsic displacement s=q_minus*q_plus>0 and the bound is 833702+272s.",
+        "boundary": "No absolute bound for s is proved. Parabolicity does not make both ramification divisors vertical. The separately stated conic-MMP interface requires actual terminal endpoint hypotheses and does not identify the initial double-cover involutions with terminal involutions. These are canonical-cap conclusions, not the arbitrary-line-bundle cap class of OT.",
+        "equation_labels": "PD1-PD41",
+        "translation_scope": "Only on W=V0^perp, with T=tau*=sigma_plus* sigma_minus*, (T-I)^2 x=8s(Fx)F and (T-I)^3 x=0. A finite permutation action may remain on V0. The identity s_n=n^2s concerns powers/conjugates of an existing automorphism pair, not constructed normally matched polarized paths or smoothings."
+      }
+    },
+    "batch_review_state": {
+      "author_check": "All four authors froze their manuscripts after author derivation, basic proof/notation/scope checks and document checks. The root authored OT, mixed_pencil authored GC, trivial_pencil authored PD, and cubic_fixed_sections authored JR.",
+      "user_research_strategy": "Exploration first; no additional independent in-team mathematical review was assigned or performed this batch. Metadata extraction and summary assembly do not count as mathematical review.",
+      "boundary": "Imported source results retain their accepted-source status and pending external independent-review boundary. Primary reading is limited to the reported passages, without a whole-paper or whole-book audit."
+    },
+    "source_reuse": {
+      "preserved_source_record_count": 24,
+      "new_source_record_count": 0,
+      "jr": {
+        "path": "research/calabi-yau-threefold-hodge-bounds/work/nef-big-negative-weight-extension-integration.md",
+        "git_blob_sha": "1f0ef7305f1f112cdc1bc4f1e26178f680ef2d1b",
+        "bytes": 23258,
+        "locator": "Equations (13)-(16), (23)-(24); the nonzero integrated negative-weight extension, canonical Fano extension and higher-weight direction.",
+        "use": "JR's additional direct source input. The existing snapshot is reused, not added as a new source record."
+      },
+      "pd_fresh_reading": "The PD author reread the first 280 lines of pinned k3-cap-polarized-mmp.md for KPM11-12 and KPM19-22. That input is confined to the separate actual-terminal interface. Its other source interfaces are reused, without a fresh audit of their full proofs.",
+      "source_scope": "OT and PD use actual integral normal correction, link mass/genus, restriction-rank and prescribed smoothing formulas. GC uses transport only for comparison with its directly checked no-link equality and cites topology only to retain the unproved smoothing interface."
+    },
+    "reused_primary_reference_usage": [
+      {
+        "url": "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf",
+        "use": "GC: freshly opened PDF, Section 15.2.5(i), printed p.318, for the classical Wehler incidence model; no generic Picard-rank or period theorem is used. PD: reuse of Chapter 2 Proposition 3.10 and Chapter 11 Proposition 1.6, Corollary 1.7 and Theorem 1.9 for pencils and fiber data, without a fresh whole-book review."
+      },
+      {
+        "url": "https://arxiv.org/pdf/0903.3481",
+        "use": "OT reuses Theorem 3.1, printed p.10, for ramification genus/component counts at the previously checked locator."
+      },
+      {
+        "url": "https://www.impan.pl/~pragacz/mukai.pdf",
+        "use": "OT reuses Basic Observation 3.4, printed p.4, for finite symplectic product order and fixed-point counts; no new classification proof is claimed."
+      }
+    ],
+    "original_problem_status": "Unresolved. The new cap bounds handle arbitrary tautological line bundles under the stated finite-product or same-involution hypotheses; they do not provide a universal degeneration. The GC construction proves that actual common ampleness does not force finite product when new correction support is allowed, already at the projective d-semistable SNC stage. Parabolic mixed cases require their separately stated conditions and retain a quantitative residual in the two-trivial-base case. Weighted rationality forces additional quadratic relations, but the equivariant minimal-reduction condition is not automatic, and neither integration nor an absolute selector-volume bound is proved.",
+    "artifact_and_provenance_check": {
+      "manuscript": [
+        {
+          "path": "work/tautological-cap-orbit-trace-bound.md",
+          "bytes": 18618,
+          "lines": 311,
+          "git_blob_sha": "c187422561c82520cf9722996f7089e44c518984",
+          "sha256": "e4cbbae004bc4e6038fd83fdbeca444b405ee5aef2372f34eb9aea13cfa0ab3c",
+          "equation_label_count": 25,
+          "equation_label_range": [
+            "OT1",
+            "OT25"
+          ]
+        },
+        {
+          "path": "work/general-correction-polarization-constraint.md",
+          "bytes": 21208,
+          "lines": 370,
+          "git_blob_sha": "2c176d89e1130a07e28551345243de3cc2255f9c",
+          "sha256": "9afd5ada22b641be83a3cabc3ae33bb39a47ad7d1b03e0f57f16ff8cfcd7f398",
+          "equation_label_count": 32,
+          "equation_label_range": [
+            "GC1",
+            "GC32"
+          ]
+        },
+        {
+          "path": "work/parabolic-deck-product-reduction.md",
+          "bytes": 29628,
+          "lines": 494,
+          "git_blob_sha": "3b767381170a9f4b744990496e639b3fa8ba9f77",
+          "sha256": "5cd9e313bda3122373bd42b9edb552a80a278181864c2b3c3779a85b6174c3a1",
+          "equation_label_count": 41,
+          "equation_label_range": [
+            "PD1",
+            "PD41"
+          ]
+        },
+        {
+          "path": "work/cubic-jet-character-rigidity.md",
+          "bytes": 20504,
+          "lines": 328,
+          "git_blob_sha": "391bfacd18cb4c2d14db6cc422cc0ce1e5cd630e",
+          "sha256": "62c9605f950d8d6043c78ec3456ca2e5253119f35174237aa3454418f16d822d",
+          "equation_label_count": 27,
+          "equation_label_range": [
+            "JR1",
+            "JR27"
+          ]
+        }
+      ],
+      "document_check": "The four final files have consecutive unique equation labels, balanced display/inline delimiters, resolving local hyperlinks, and no unexpected control characters or trailing whitespace. These are document checks, not proof certification or mathematical experiments.",
+      "source_link_coverage": {
+        "unique_direct_source_file_count": 6,
+        "all_pinned_at_unchanged_source": true,
+        "all_covered_by_existing_24_records": true
+      },
+      "primary_reference_link_coverage": {
+        "unique_direct_external_url_count": 10,
+        "new_primary_reference_count": 7,
+        "preserved_primary_reference_count": 32,
+        "total_primary_reference_count_after_append": 39,
+        "all_direct_urls_covered": true
+      },
+      "preparation": "The root appended the seven new primary records and eleventh_batch to the existing repository metadata. All historical source/reference items and batch objects were preserved. No future publication commit is inserted.",
+      "root_integrity_check": {
+        "own_files": 54,
+        "new_manuscripts": 4,
+        "updated_entry_result_provenance": 3,
+        "unchanged_existing_files": 47,
+        "local_links_checked": 318,
+        "historical_metadata_preserved": true,
+        "scope": "Document, reference and publication integrity only; no additional mathematical-review round or numerical experiment."
+      }
+    }
   }
 }
