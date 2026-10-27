@@ -4,9 +4,9 @@
 
 路线：接续源单元的共同极化 K3 退化链与加权最小选择子截面环；从混合端点缺口推进到高秩锥曲线端点的完整判别式约束，并推进权 $-3$ 的实际障碍。
 
-状态：已完成六个连续批次，最近接续日期为 2026-10-28（Asia/Shanghai）；原题未解决。第六批允许共同 pencil 的水平例外边界收缩，把预算和终端拓扑归结到其总纤维次数；固定除子含高亏格分量时进一步得到绝对界，并给出实际单 cap 的适用范围反例。加权方向新增三阶／四阶矩条件、有限代数商、整数谱及局部完全交中心障碍。整链 Hodge 与加权推论明确依赖源单元的既有引理，沿用其待独立数学复核状态。
+状态：已完成七个连续批次，最近接续日期为 2026-10-28（Asia/Shanghai）；原题未解决。第七批新增固定椭圆曲线子类的绝对例外次数界，并用实际 Coble 型单 cap 的成对标记证明：即使优化全部共同 pencil，总例外次数仍可无界。加权方向得到实际三次生成元数的两个上界、迫使非局部完全交中心的数值条件，以及控制四次切向方向的有限 septic 模块。整链 Hodge 与加权推论明确依赖源单元的既有引理，沿用其待独立数学复核状态。
 
-一句话结论：共同 genus-one pencil 的整链条件界现在只额外依赖水平例外总次数 $H$，两端固定除子均含亏格至少二分量时有 $H\le342$；可积分三次类还受有限矩代数的整数谱约束，且迹绝对值超过中心长度时必有切空间维数至少七的非局部完全交中心，尚未得到无条件全局上界。
+一句话结论：共同 genus-one pencil 的整链条件界只额外依赖水平例外总次数 $H$，两端固定椭圆类相同时有 $H\le72$；但实际单 cap 的条件连优化后的 $H$ 也不能统一控制，故仍需真正双端共同极化信息，而加权路线已缩减到更明确的生成元数与固定中心矩阵检验。
 
 ## 来源
 
@@ -21,6 +21,8 @@
 第四批合并接续已发布于 [f29d2ee8f4a7aa18ac0b557721f770eedd51437e](https://github.com/ACACIA0047/research-cache/commit/f29d2ee8f4a7aa18ac0b557721f770eedd51437e)。第五批继续保留这些历史证明，新增下列全部底作用预算、拓扑、竖直收缩推广及固定截面障碍四篇稿件；源提交不变。
 
 第五批已发布于 [c4a69a0d7900bd731aca79290736e34ee744ac26](https://github.com/ACACIA0047/research-cache/commit/c4a69a0d7900bd731aca79290736e34ee744ac26)。第六批新增水平例外预算、实际收缩几何、矩代数商和局部完全交中心四篇稿件；全部历史证明与并行贡献保留。
+
+第六批已发布于 [f9777efee59996260c0ef73ed24ac0535ff827b4](https://github.com/ACACIA0047/research-cache/commit/f9777efee59996260c0ef73ed24ac0535ff827b4)。第七批新增固定椭圆曲线约化、非平凡底作用的 Coble 例子、全部 pencil 优化后的次数障碍、三次生成元与 septic 模块四篇稿件，以及 Coble 格计算脚本和精确输出。历史证明及并行稿保持原样。
 
 ## 结果入口
 
@@ -46,6 +48,9 @@
 | [全部底作用与竖直边界收缩](work/common-pencil-vertical-contractions-all-actions.md) | 非有限边界只要例外曲线竖直，令 $L_m=12248+12256m$，同得 $M\le34L_m,\ G\le(1+8mr)L_m$ 及整链条件界；半负定轨道推论不再限制底作用 | 保留 signed trace 与原始系数下界；已作定向团队交叉复核 |
 | [水平例外曲线的定量预算](work/common-pencil-horizontal-exceptional-budget.md) | 对 $H=F(E_1+E_2)$ 给出质量、亏格、完整判别式及整链 Hodge 显式界；固定除子含高亏格分量的一侧有 $FE_i\le171$ | 保留实际底项；关键根估计及高亏格推论已交叉复核 |
 | [水平收缩的实际几何](work/common-pencil-horizontal-contraction-geometry.md) | pencil 的不变底商经双有理边界收缩下降，当且仅当例外曲线竖直；构造九条水平 sections 的实际光滑 cap，并证明固定给定 pencil 的例外次数可无界 | 明确仅为实际单 cap／标记例子；未构造共同极化完整链，也未证明最优 pencil 次数无界 |
+| [固定椭圆曲线的共同 pencil](work/common-pencil-elliptic-fixed-locus-reduction.md) | 单端例外次数：双椭圆固定集至多 $9$，单椭圆且无有理固定分量至多 $18$，一般含椭圆固定分量至多 $36$；给出 $H\le18,27,36,72,180,207$ 的实际附加假设子类 | 按真实商面例外像计数；逐条保留共同类条件与源整链假设 |
+| [非平凡底作用的 Coble 例子](work/common-pencil-nontrivial-base-exceptional-bound.md) | 构造光滑有理 cap、实际 scaling MMP、只有一个根的边界收缩；固定非平凡底作用 pencil 仍有 $FC_n=8n^2$ | 完整单 cap 实现；未构造满足联合极化与平滑条件的双端链 |
+| [优化全部 pencil 的次数障碍](work/common-pencil-optimized-degree-obstruction.md) | 同一 K3、同一对合、同一 cap 的成对标记满足 $\min_F F(C_{-n}+C_n)\ge(q_n-2)/4\to\infty$，$q_{n+1}=34q_n-q_{n-1}$ | 对整个 Néron–Severi 格中的 nef 等向整类证明；不是实际共同极化链的无界例子 |
 | [三次权检测](work/low-weight-window.md) | $r\le w+2$ 时消去 $T_R^1(-3)$；互补分支的四次检测 | 依源乘法、局部结构与完整 HN 引理 |
 | [三次障碍与积分](work/cubic-obstruction-kernel.md) | $T_R^2(-9)$ 由权 $9$ 常数和权 $10$ 线性值检测；三次常数核内，一次线性求解与两组三次式给出完整积分检验 | 依实际全环与源移动曲线引理；未产生非零解 |
 | [三次扭曲迹规范](work/cubic-trace-centered-correction.md) | 中心规范中 $v_6$ 通过 $\operatorname{Sym}^2C_3$ 因子化；无 primitive cubic 时消去标量三级障碍，并改进充分维数条件 | 只用实际二阶平坦变形；未预设积分或迹矩消失 |
@@ -53,17 +58,19 @@
 | [三次迹根与奇异固定截面](work/cubic-fixed-section-obstruction.md) | 三阶提升必满足 $\beta_\xi L_\xi|_{\ker\rho}=0$；非零局部迹中心数为 $1+\operatorname{rank}\beta_\xi$，光滑中心局部迹为 $1$；给出有限 Jacobian 排除证书 | Frobenius 配对、双 Koszul 与矩矩阵秩直接证明；未构造非零可积类 |
 | [矩代数商与整数谱](work/cubic-moment-algebra-quotient.md) | 新三次对称条件与四次结合条件构造有限中心商；固定商将充分计数降至 $\dim M>p_M+q_0+d(d-1)/2$；给出任意秩的有限整数谱及秩一排除式 | 区分候选 Frobenius 商与积分后的半单商；原始残余三级障碍仍保留 |
 | [局部完全交固定中心](work/cubic-lci-fixed-center-bound.md) | lci 中心局部迹为 $0$ 或 $\pm$中心长度；$|\tau|>\operatorname{length}H_\xi$ 强制非 lci 中心及切空间维数 $\ge7$，得到更强 Jacobian 子式证书 | 双 Koszul 直接计算；Gorenstein 上升与低余维事实已核对，未排除一般非 lci 奇点 |
+| [三次生成元数与 septic 模块](work/cubic-numerical-fixed-center-budget.md) | 证明 $\mu\le\min\{V-r+2+k_Z,\ r-4+\Gamma_Z\}$ 并得到新非 lci 数值条件；有限模块 $\mathcal M_\xi$ 使保留四次相对切向的中心至多 $w$ 个 | 保留完整固定除子、全部基点及不完全限制空间；保留 $x$–$w$ Jacobian 耦合，未构造实际排除证书 |
 | [结果说明](output/result.md) | 完整结论、证明关键、来源边界与下一步 | 接续入口 |
 | [来源记录](output/provenance.json) | 固定提交、输入 blob 与所用证明路径 | 可追溯 |
 | [精确检查](output/check.json) | 38 类 ADE 逆 Cartan 常数与权三 HN 恒等式 | 有理数算术检查，不验证几何定理 |
+| [Coble 格复算](output/coble-lattice-check.json) | 全 Picard 格模二条件、反射分解、双曲矩阵、递推与全部 pencil 次数下界的数值项 | 整数／有理数精确检查；几何存在性与 Hodge 推论仍由证明承担 |
 
-运行复算：uv run --no-project python script/check_identity.py。
+运行复算：uv run --no-project python script/check_identity.py；uv run --no-project python script/check_coble_lattice.py。
 
 ## 下一步
 
-1. 在高亏格固定分量子类以外，利用实际共同极化约束 $H$，或有控制地选择共同 pencil。单 cap 的例子排除了对任意指定 pencil 自动给出 $H$ 上界；它仍有另一条低次数共同 pencil，故不能排除这一选择路线。
-2. 处理尚未导出适用共同 pencil 的端点配对、带正方向的完整轨道根配置。有限水平轨道已迫使对合群有限，但没有因此自动得到负定轨道。将 pencil 延拓到原 cap、内部 links 和 CY 平滑仍需证明。
-3. 对实际三次切向核计算主障碍、$L_\xi$、$\beta_\xi$、三／四阶矩及固定商条件；检验新充分维数比较、有限整数谱或 Jacobian 证书。若迹迫使非 lci 中心，仍需实际几何处置；canonical/Gorenstein 本身不排除这种中心。
+1. 在高亏格及本批椭圆固定分量子类以外，利用真正双端共同极化、法丛匹配或平滑条件约束标记，或建立能容许 $H$ 无界的直接拓扑预算。本批 Coble 例子已排除仅凭实际单 cap 条件、再优化共同 pencil 就自动得到统一 $H$ 的路线；它没有排除联合条件的作用。
+2. 处理尚未导出适用共同 pencil 的端点配对、带正方向的完整轨道根配置，以及两侧固定椭圆类不同或不被对方保持的情况。有限群并不自动恢复共同椭圆类或负定轨道。将 pencil 延拓到原 cap、内部 links 和 CY 平滑仍需证明。
+3. 对实际三次切向核计算完整 canonical 移动数据、乘法秩 $m_3$、$L_\xi,\beta_\xi$ 及三／四阶矩，检验本批数值条件。若迹迫使非 lci 中心，先求 septic 模块及至多 $w$ 个四次相对切向支持点，再计算保留 $x$–$w$ 耦合的完整 Jacobian；尚未得到一般非 lci 中心的几何排除。
 4. 无论哪条路线，仍需产生覆盖所有目标 CY₃ 的几何归约，或独立取得绝对选择子体积／Chern deficit 上界。
 
 本批次没有新增孤立 CY₃ 的 Hodge 表，也没有声称原命题已被证明或反驳。

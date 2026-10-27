@@ -1,0 +1,91 @@
+{
+  "ambient_lattice": "Z^(1,10), geometric basis h,e1,...,e10",
+  "matrix_basis": [
+    "f=e9-k",
+    "g=e10-k",
+    "v=e1-e2"
+  ],
+  "matrix": [
+    [
+      25,
+      4,
+      20
+    ],
+    [
+      4,
+      1,
+      4
+    ],
+    [
+      10,
+      2,
+      9
+    ]
+  ],
+  "characteristic_polynomial_coefficients": [
+    1,
+    -35,
+    35,
+    -1
+  ],
+  "expanding_eigenvalue": "17+12*sqrt(2)",
+  "Picard_congruence_checked_on_all_basis_vectors": true,
+  "reflection_factorizations_verified": true,
+  "isometry_and_inverse_verified": true,
+  "q_recurrence": "q_0=2, q_1=34, q_(n+1)=34*q_n-q_(n-1)",
+  "K3_A_square": 8,
+  "K3_negative_remainder_square": -10,
+  "fixed_pencil_parabolic_degrees_verified": "8*n^2, n=0,...,6",
+  "sequence": [
+    {
+      "n": 0,
+      "q_n": 2,
+      "K3_pair_intersection": -2,
+      "K3_sum_square": -8,
+      "derived_all_pencil_degree_lower_bound": null
+    },
+    {
+      "n": 1,
+      "q_n": 34,
+      "K3_pair_intersection": 286,
+      "K3_sum_square": 568,
+      "derived_all_pencil_degree_lower_bound": 8
+    },
+    {
+      "n": 2,
+      "q_n": 1154,
+      "K3_pair_intersection": 332926,
+      "K3_sum_square": 665848,
+      "derived_all_pencil_degree_lower_bound": 288
+    },
+    {
+      "n": 3,
+      "q_n": 39202,
+      "K3_pair_intersection": 384199198,
+      "K3_sum_square": 768398392,
+      "derived_all_pencil_degree_lower_bound": 9800
+    },
+    {
+      "n": 4,
+      "q_n": 1331714,
+      "K3_pair_intersection": 443365544446,
+      "K3_sum_square": 886731088888,
+      "derived_all_pencil_degree_lower_bound": 332928
+    },
+    {
+      "n": 5,
+      "q_n": 45239074,
+      "K3_pair_intersection": 511643454094366,
+      "K3_sum_square": 1023286908188728,
+      "derived_all_pencil_degree_lower_bound": 11309768
+    },
+    {
+      "n": 6,
+      "q_n": 1536796802,
+      "K3_pair_intersection": 590436102659356798,
+      "K3_sum_square": 1180872205318713592,
+      "derived_all_pencil_degree_lower_bound": 384199200
+    }
+  ],
+  "scope": "Exact lattice and arithmetic identities only. Geometric existence, nefness, cap realization, and the all-pencil deduction are mathematical proofs in the accompanying manuscripts; no paired Calabi-Yau path is asserted."
+}
