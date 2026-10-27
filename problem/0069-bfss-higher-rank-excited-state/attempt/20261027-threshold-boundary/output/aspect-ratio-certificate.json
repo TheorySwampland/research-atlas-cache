@@ -1,0 +1,15 @@
+{
+  "status": "all exact rational checks passed",
+  "longitudinal_divisor": 55,
+  "guaranteed_dimension": "at least 2^49",
+  "charge_square_upper": "29179392/7",
+  "original_charge_budget_square": 4194304,
+  "charge_square_margin": "180736/7",
+  "tail_multiplier_from_batch002": "166375/32768",
+  "leading_radiation_coefficient": "12/55",
+  "coarse_radiation_squared_bound": "9/40 times kappa_*",
+  "sufficient_comparison_norm": "1/5 times sqrt(kappa_*)",
+  "total_norm_coefficient": "869/1280",
+  "squared_target_margin": "64039/1638400",
+  "scope": "Coefficient-space arithmetic only; physical comparison and complementary source remain open."
+}
