@@ -1,58 +1,50 @@
 # Attempt
 
 - **目标：** 判定第 81 题精确带符号 SU(N) 超共形指数的局部系数熵是否在整个指定区域等于 dressed 黑洞熵。
-- **路线：** 在完整取模方法障碍之后，用固定第一 Fourier 矩的凸对偶、全模式矩稳定性和实际复轮廓控制相位抵消。
-- **状态：** 第六批已完成。新的有限第一谐波轮廓证书与精确恒等式检查均实际运行 PASS；原始命题仍未解决。
-- **一句话结论：** 同一四维物理相位盒内，完整带符号指数满足 $|\mathcal I_N|\le\exp(2.053N^2+15N)$；相对于真实实压力的认证降低量达到 $0.0084$，是上一批安全降低量的 105 倍。
+- **路线：** 在完整取模障碍之后，用固定第一矩凸对偶、带符号二阶变分和实际复轮廓控制相位抵消。
+- **状态：** 第七批已完成。扩大后的连续相位盒证书与独立的精确恒等式检查均实际运行 PASS；原始命题仍未解决。
+- **一句话结论：** 四个物理相位半宽从 $10^{-6}$ 扩大到 $10^{-4}$，完整带符号指数满足 $|\mathcal I_N|\le\exp(2.045N^2+22N)$；原来的较小盒上仍可同时使用第六批界。
 
 ## Entry
 
-开始日期：2026-10-27。本批日期：2026-10-28。只写当前尝试目录；上两级的 [problem.md](../../problem.md) 只读。源仓库 `ACACIA0047/n4-sym-superconformal-index` 只读，本批重新核对后仍采用固定提交 `fa83ee2114784bf15feb4deebdc192b9a7d71d37`。
+开始日期：2026-10-27。本批日期：2026-10-28。只写当前尝试目录；[problem.md](../../problem.md) 只读。源仓库 `ACACIA0047/n4-sym-superconformal-index` 只读，采用固定提交 `fa83ee2114784bf15feb4deebdc192b9a7d71d37`。本批从 `research-cache/main` 的 `f84483b43449090d79777cc0af7d8883d6edf6d4` 接续。
 
-优先阅读 [第六批报告](output/sixth-continuation.md)、[完整证明](work/projected-contour.md) 和 [来源与限制记录](work/projected-contour-source.md)。上一批为 `29c46c1fee123aade799faf28af8778f3f232bc3`。
+优先阅读 [第七批报告](output/seventh-continuation.md)、[完整证明](work/signed-curvature-contour.md) 与 [来源及失败记录](work/signed-curvature-source.md)。
 
 ## Current result
 
-保留 $P=e^{-1/17}$、$Q=e^{-50/17}$、$X=e^{-1}$，四个独立物理相位分别满足
+保持 $P=e^{-1/17}$、$Q=e^{-50/17}$、$X=e^{-1}$ 和 $q=x_1x_2x_3/p$，在四个独立物理角满足
 \[
-|\alpha-0.3209109977740863|\le10^{-6},\qquad
-|\beta_j+1.6732632256093569|\le10^{-6},
+|\alpha-0.3209109977740863|\le10^{-4},\qquad
+|\beta_j+1.6732632256093569|\le10^{-4}
 \]
-并始终取 $q=x_1x_2x_3/p$。第五批的完整实压力夹逼
+的整个闭盒上，有
 \[
-2.06147<V(\omega)<2.06176
+|\mathcal I_N(\omega)|\le\exp\{2.045N^2+22N\},\qquad N\ge2.
 \]
-继续成立。本批改用保持行列式的实际轮廓
-\[
-\theta_j\longmapsto\theta_j+\frac{i}{125}
-\operatorname{Im}(e^{i\theta_j}\overline{z_1}).
-\]
-仅轮廓方向采用第一谐波，物理源不截断。其完整有限秩结果为
-\[
-|\mathcal I_N(\omega)|\le\exp\{2.053N^2+15N\}
-\le\exp\{N^2[V(\omega)-0.0084]+15N\},\quad N\ge2.
-\]
-证明没有假定所有测度的第一变分均降低能量。完整对偶配方同时吸收可能不利的变分、保留实际位移方差的源余项与 Haar 碰撞项，再用全第一矩区间上的 6000 个正 Bernstein 系数认证。原 SU 标量因子被证明不超过一，Jacobian 与平滑代价均保留。
+采用保持行列式的第一谐波图形轮廓，步长为 $17/1000$。完整源的二阶变分保留符号，用全模式步长为二的二次型控制；只有三阶及以后的指数尾部取模。对偶配方将全部测度的优化归约为六次多项式，1000 个连续第一矩区间共 7000 个 Bernstein 系数已逐项认证为正。
 
-这些仍是固定模长、局部物理相位盒的 canonical 上界，不是原始系数窗口的新界；实压力下界也不是带符号指数下界。
+四维相位盒体积扩大 $10^8$ 倍，$N^2$ 阶上界从 $2.053$ 降为 $2.045$。线性秩代价从 $15N$ 增为 $22N$；在旧小盒上两个界都有效，新有限秩界在 $N>875$ 时数值更小。没有声称对每个有限秩都更优。
 
 ## Verification
 
-[新验证程序](script/projected_contour_certificate.py) 与 [运行输出](output/projected-contour-certificate.json) 均已保存。程序校验三项既有依赖的 Git blob，重新计算源区间、无限尾部、连续对偶非负性及正密度见证。另有 [精确恒等式检查](script/projected_identity_check.py) 与 [输出](output/projected-identity-check.json)，用于检查符号、秩因子、Haar 对角修正及 Jacobian；该有限实例检查不代替一般解析证明。
+[验证程序](script/signed_curvature_certificate.py)、[候选整数](script/curvature-dual-data.json) 与 [实际运行输出](output/signed-curvature-certificate.json) 均已保存。程序重新计算扩大盒上的源区间、无限尾部、两类带状二次型、连续对偶非负性、SU 因子和完整平滑代价。
+
+[独立代数检查](script/signed_curvature_identity_check.py) 与 [输出](output/signed-curvature-identity-check.json) 使用 60 个 Gaussian 有理数实例核对一阶符号、二阶系数、距离二恒等式及平滑界。有限实例检查不代替一般解析证明。执行：
 
 ```sh
-uv run --no-project python script/projected_contour_certificate.py
-uv run --no-project python script/projected_identity_check.py
+uv run --no-project python script/signed_curvature_certificate.py
+uv run --no-project python script/signed_curvature_identity_check.py
 ```
 
-两项均实际运行 PASS。第五批的完整验证程序也在文件哈希核对后复跑并得到 PASS。浮点步长探索及其失效方向保存在 `explore/projected_probe.py` 和 `explore/projected-probe.json`，不进入证明判断。没有外部独立复核的声称。
+两项均实际运行 PASS。既有区间模块的 Git blob 已核对，未修改。浮点探索不进入证明判断；未声称外部独立复核。
 
 ## History
 
-前三批的取模障碍、任意秩依赖半径控制、显式电荷邻域和初始抵消结果保留于 [累计报告](output/report.md) 与 [第三批报告](output/signed-continuation.md)。第四批的唯一固定第一矩优化、力稳定性及一维归约保留于 [第四批报告](output/fourth-continuation.md) 和 [fiber-pressure-rigidity.md](work/fiber-pressure-rigidity.md)。
+前三批的取模障碍、任意秩依赖半径控制、显式电荷邻域与初始抵消保留于 [累计报告](output/report.md) 和 [第三批报告](output/signed-continuation.md)。第四批的一维归约保留于 [第四批报告](output/fourth-continuation.md) 与 [固定第一矩稳定性证明](work/fiber-pressure-rigidity.md)。
 
-第五批的连续凸对偶、全高能带力下界和 Jackson 核见证保留于 [第五批报告](output/fifth-continuation.md)、[证明](work/fiber-dual-force.md)、[整数输入](script/fiber-dual-data.json) 和 [验证程序](script/fiber_dual_certificate.py)。本批重用其全模式配方余项，没有把实平衡密度公式强加给一般近极大测度。既有证明与证书未被删除。
+第五批的连续对偶和非负 Jackson 密度见证保留于 [第五批报告](output/fifth-continuation.md) 与 [对偶证明](work/fiber-dual-force.md)。第六批的第一谐波轮廓及 $2.053N^2+15N$ 界保留于 [第六批报告](output/sixth-continuation.md) 与 [轮廓证明](work/projected-contour.md)。这些旧证书与其原始适用域均未改变。
 
 ## Continuation
 
-原始全区域系数窗口熵等式尚未证明或反驳；完整系数上界基准 $8.133312$ 未改变。新的 $2.053$ 局部 canonical 界仍高于引力目标约 $0.306827$，且未覆盖整个物理相位域。下一步需检验更强的多方向或有限乘积轮廓证书，并保持完整源、碰撞修正与同伦条件。先前全半径取模障碍及源第 61 批的单全局曲率障碍仍在各自适用范围内成立。
+原始全区域系数窗口熵等式尚未证明或反驳；系数上界基准 $8.133312$ 未改变。新界仍高于引力 canonical 比较约 $0.306827$，扩大盒也不是整个物理相位环面。下一步应检验能够利用更大无极点域的完整有限乘积或多方向轮廓证书，保留碰撞、同伦与系数转移的证明条件。此前全半径取模障碍与源第 61 批的单全局曲率障碍仍在各自范围内成立。

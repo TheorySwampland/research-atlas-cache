@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Gaussian-rational operations",
+  "fixture_count": 60,
+  "real_first_moment_fixture_count": 30,
+  "checks": [
+    "zero mean displacement",
+    "first-variation sign",
+    "second-variation factor",
+    "signed distance-two Hessian identity",
+    "Poisson smoothing bound"
+  ],
+  "verifier_git_blob": "2dd514f86f78ac262ebcbdb90fb94666aaa39018",
+  "scope": "Finite algebra regression, not a replacement for the general proof or phase certificate."
+}
