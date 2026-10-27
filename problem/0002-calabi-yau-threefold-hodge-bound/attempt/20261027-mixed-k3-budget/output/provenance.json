@@ -184,6 +184,10 @@
           "work/common-pencil-cap-fiber.md"
         ],
         "prior_record_note": "The earlier locator and use fields are preserved as the first two batches' historical record."
+      },
+      "additional_usage_2026_10_28_batch4": {
+        "locator": "Chapter 11, Theorem 1.9, Remark 1.12, Section 2 (minimal Weierstrass), and Section 4 (Jacobian), printed pp. 212--217 and 224--227",
+        "use": "Kodaira singular-fibre Euler sum 24 and reduced-fibre singular-point bound; genus-one K3 component and Jacobian facts; finite base dihedral order <=48."
       }
     },
     {
@@ -257,7 +261,10 @@
     "irreducible_pencil_vertical_budget": "New absolute allocation and complete discriminant budget for actual finite conic boundary maps preserving a common primitive nef genus-one pencil, with both deck involutions acting nontrivially on its base and every K3 fiber irreducible. The generated group may be infinite and need not be abelian. The actual initial ample central polarization supplies the strict positivity needed in the energy identity; arbitrary unrelated nef base classes would not suffice. Every full occurrence and whole-fiber multiplicity is retained, giving mass<=8, weighted normalization genus<=8, and 2*M+theta_1+theta_2<=4*(ell_1+ell_2)<=16. The direct smooth terminal calculation gives rho(B_i)=10, rho(W_i)=11 and b3(W_i)=0. The resulting whole-path Hodge bounds retain the pinned source index, MMP/source-depth and semistable-path topology hypotheses and pending-review status; their independent reproof and explicit values of the source point-contraction constants are not claimed. The result excludes arbitrary reducible pencil fibers, does not assert a fibration of the smoothing, and does not construct a suitable degeneration for every Calabi-Yau threefold. Independent mathematical review of the complete new deduction remains pending; no formal verification is claimed.",
     "cubic_trace_centered_correction": "New structural deduction for the actual full weighted nonfibred minimum-selector ring with V>=730, relative to the preceding cubic obstruction detector and the pinned weighted strand, tangent cutoff, square-zero quotient, mixed Artin Hilbert-vector and intrinsic extension inputs. For a primary-zero class in the cubic-equation-constant kernel, and tau=V-3*r+9 nonzero, the actual two-jet Artin quotient has a twisted trace whose unique cubic translation gives a centered gauge relative to a chosen actual regular parameter sequence. The pure sextic equation map rho_6 onto Sym^2(C_3) is surjective and the forced sextic correction factors as v_6=-tau^(-1)*rho_6^*(beta), hence vanishes on ker(rho_6). The genuine quartic branch w>0 automatically has tau>=2*w-1>0; w=0 and J=9 is excluded by this argument. If mu_3=0 and tau!=0, v_6 and the scalar tertiary obstruction vanish, while the weight-ten linear obstruction can remain. For general mu_3, beta=0 is only a sufficient stronger quadratic slice, not the full integration locus; the sufficient dimension test is dim(K)>p+min(q,mu_3*(mu_3+1)/2+q_0). No finite-base hypothesis, unconditional nonzero tangent, automatic beta vanishing, bound on the remaining obstruction dimensions, or absolute Hodge bound is obtained. The proof does not use a fictitious nonnilpotent fiber of a two-jet. All imported inputs and the complete new deduction retain pending independent mathematical review; no formal verification is claimed.",
     "third_batch_budget_topology_interface": "Targeted in-team interface review completed for orbit-root-discriminant-budget.md and conic-discriminant-root-topology.md. Checked q*h_i^*Delta_i<=2*T; the reduced inverse image of the strict-transform discriminant has no own-exceptional component and degree at most that of the total pullback; delta(D union E_i) controls D.E_i and every quotient contact point; the proper birational contraction gives the exact Euler relation after replacing all contacts by their image points; and the terminal conic calculation requires only Euler data and point counts at singular-base points, not a missing algebraic delta bound there. The constants 215 and 259 in the terminal Euler/Betti estimates were checked. This was a focused compatibility review of the new arguments, not independent re-proof of the source engineering, a completed external mathematical review, or formal verification.",
-    "third_batch_provenance_check": "Every fixed source-commit file URL in all five third-batch manuscripts is covered by source_record, with path, blob SHA and byte size taken from the pinned source-tree.json. Every directly cited external reference URL in the five manuscripts is covered by primary_reference. JSON parsing, preservation of the first two batches' existing records, exact source metadata, and complete URL coverage were checked. These are provenance-integrity checks, not mathematical proof verification."
+    "third_batch_provenance_check": "Every fixed source-commit file URL in all five third-batch manuscripts is covered by source_record, with path, blob SHA and byte size taken from the pinned source-tree.json. Every directly cited external reference URL in the five manuscripts is covered by primary_reference. JSON parsing, preservation of the first two batches' existing records, exact source metadata, and complete URL coverage were checked. These are provenance-integrity checks, not mathematical proof verification.",
+    "reducible_pencil_topology": "New direct reduction under finite actual boundary maps, two nontrivial base actions, and smooth terminal conic setup. The reduced pullback of the nodal discriminant is vertical on K3; each discriminant node lifts to a singular point of a reduced K3 fibre subcurve, hence nu_i<=24 by Kodaira Euler 24; component-normalization genus<=1 and conic Euler give b3(W_i)=2(nu_i-r_i)<=48. Does not bound root occurrence multiplicities or give universal degeneration. Source smoothness/MMP assumptions retain pending-review status; independent mathematical review remains pending.",
+    "reducible_pencil_weighted_budget": "Exact nonnegative trace-energy equality for actual base classes, with ramification in at most two full fibres per involution, yields weighted occurrence bound <=8 and pullback-discriminant weighted bound <=16; at most 36 distinct reducible-fibre root curves imply occurrence weighted normalization genus <=8 and full discriminant pullback mass <=160 and weighted genus <=16. Root occurrence coefficient mass remains unbounded by current proof. Uniform positive component ratio epsilon suffices for M<=8/epsilon, not proved automatic. Imported cap setup pending separate mathematical review.",
+    "pencil_base_dihedral_action": "Uses elliptic K3 Jacobian Weierstrass j of degree<=24, and for constant j minimal form yields at least 3 distinct singular positions; two induced base involutions therefore form a finite dihedral subgroup of PGL2 of order<=48. A suitable product power acts as fibrewise Jacobian translation, potentially infinite. Does not assume finite group on S or bound affine root multiplicities. Uses standard Jacobian local support comparison; separate mathematical review pending."
   },
   "continuation_batch": {
     "previous_published_commit": "a3169914c2e21453abf5452bfbb98326202daf6a",
@@ -389,5 +396,27 @@
       "unique_direct_external_url_count": 8,
       "missing_url": []
     }
+  },
+  "fourth_batch": {
+    "date": "2026-10-28",
+    "timezone": "Asia/Shanghai",
+    "previous_published_commit": "b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c",
+    "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
+    "manuscript": [
+      "work/reducible-pencil-topology.md",
+      "work/reducible-pencil-weighted-budget.md",
+      "work/pencil-base-dihedral-action.md"
+    ],
+    "direct_pinned_source_path": [
+      "research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md",
+      "research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md",
+      "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md"
+    ],
+    "direct_primary_reference_url": [
+      "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf",
+      "https://www.kurims.kyoto-u.ac.jp/~prims/pdf/44-2/44-2-13.pdf"
+    ],
+    "original_problem_status": "Unresolved: no absolute root occurrence mass bound and no universal K3 path production. Mathematical review of imported source and new derivations remains pending.",
+    "automated_check": "Elementary rank, Euler and arithmetic consistency only; no formal proof verification."
   }
 }
