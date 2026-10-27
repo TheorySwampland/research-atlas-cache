@@ -1,5 +1,6 @@
 {
   "date": "2026-10-27",
+  "last_updated": "2026-10-28",
   "timezone": "Asia/Shanghai",
   "source_repository": "ACACIA0047/calabi-yau-threefold",
   "source_commit": "8fd695b4692cba500887221f9a827c61d0c0cb93",
@@ -118,6 +119,12 @@
       "git_blob_sha": "4292b0f8ae112ddcdff65f466560617ff76bcdac",
       "bytes": 25973,
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/quintic-weight-linear-integration-kernel.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md",
+      "git_blob_sha": "02978126a3d1e0877b4e1c84ae0419587afa2ddf",
+      "bytes": 9922,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md"
     }
   ],
   "primary_reference": [
@@ -168,7 +175,70 @@
       "locator": "Proposition 5.3.3; Remark 15.2.2(ii); Chapter 2, Proposition 3.10, in the author-hosted draft",
       "url": "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf",
       "use": "Finiteness of polarized K3 automorphism groups and of the kernel on the Neron-Severi lattice; a primitive nonzero nef isotropic class defines a base-point-free genus-one pencil. Used only for the fixed-K3, fixed-involution-pair alternative.",
-      "reference_type": "Author-hosted monograph draft"
+      "reference_type": "Author-hosted monograph draft",
+      "additional_usage_2026_10_28": {
+        "locator": "Chapter 2, Corollary 3.12 (also written Corollary 2.3.12), printed p. 33; Chapter 2, Proposition 3.10",
+        "use": "Corollary 3.12 supplies semiampleness of the nef integral multiple explicitly constructed to contract the negative-definite orbit configuration. Proposition 3.10 supplies the primitive nef isotropic boundary pencil in common-pencil-cap-fiber.md.",
+        "manuscript": [
+          "work/orbit-root-discriminant-budget.md",
+          "work/common-pencil-cap-fiber.md"
+        ],
+        "prior_record_note": "The earlier locator and use fields are preserved as the first two batches' historical record."
+      }
+    },
+    {
+      "title": "On Q-conic Bundles",
+      "author": "Shigefumi Mori and Yuri Prokhorov",
+      "locator": "Corollary 2.4.2, printed p. 321; Publ. RIMS 44 (2008), 315-369",
+      "url": "https://www.kurims.kyoto-u.ac.jp/~prims/pdf/44-2/44-2-13.pdf",
+      "use": "A Gorenstein terminal Q-conic bundle has smooth base and admits a rank-three projective-bundle conic embedding. Used for the smooth conic presentation in the common-pencil and irreducible-pencil manuscripts; the local nodal-discriminant calculation is written out in those manuscripts.",
+      "reference_type": "Original research paper",
+      "added_in_batch": "2026-10-28"
+    },
+    {
+      "title": "The Stacks Project: Tsen's theorem",
+      "author": "The Stacks Project Authors",
+      "locator": "Theorem 59.67.10, stable tag 03RD",
+      "url": "https://stacks.math.columbia.edu/tag/03RD",
+      "use": "The function field of a complex curve is C1, so a conic over it has a rational point. Used to obtain a section before identifying the smooth ruled model of a general cap surface fiber.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "2026-10-28"
+    },
+    {
+      "title": "The Stacks Project: the Brauer group of a curve function field",
+      "author": "The Stacks Project Authors",
+      "locator": "Lemma 59.67.11, stable tag 03RF",
+      "url": "https://stacks.math.columbia.edu/tag/03RF",
+      "use": "Equivalent trivial-Brauer formulation over the function field of a curve over an algebraically closed field; alternative reference for the ruled-model section in the common-pencil manuscript.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "2026-10-28"
+    },
+    {
+      "title": "The Stacks Project: Group actions and integral closure",
+      "author": "The Stacks Project Authors",
+      "locator": "Section 15.112, stable tag 0BRE; especially Remark 15.112.5",
+      "url": "https://stacks.math.columbia.edu/tag/0BRE",
+      "use": "Finite-group invariant-ring and quotient facts used when passing the normalization of the reduced discriminant preimage to the smooth involution quotient. Exactness of invariants in characteristic zero and the inequality between normalization defects are proved directly in conic-discriminant-root-topology.md.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "2026-10-28"
+    },
+    {
+      "title": "Canonical Models, author-hosted Chapter 2 draft",
+      "author": "János Kollár",
+      "locator": "Chapter 2, Section 3: Surface Singularities of the Minimal Model Program",
+      "url": "https://web.math.princeton.edu/~kollar/book/chap2.pdf",
+      "use": "Surface singularity and exceptional-configuration facts supporting the rational-tree Euler calculation for the resolution of a klt base in conic-discriminant-root-topology.md.",
+      "reference_type": "Author-hosted book chapter draft",
+      "added_in_batch": "2026-10-28"
+    },
+    {
+      "title": "A note on resolution of rational and hypersurface singularities",
+      "author": "D. A. Stepanov",
+      "locator": "Section 2; arXiv:math/0602080, revised v3; Proc. Amer. Math. Soc. 136 (2008), 2647-2654",
+      "url": "https://arxiv.org/abs/math/0602080",
+      "use": "The rational-surface case recalls the exceptional tree of rational curves. Used only for that surface fact in the base Euler calculation, not to import a higher-dimensional dual-complex conclusion.",
+      "reference_type": "Original research paper",
+      "added_in_batch": "2026-10-28"
     }
   ],
   "review_status": {
@@ -180,7 +250,14 @@
     "finite_deck_group": "New direct deduction relative to the pinned terminal-MMP index, conic, Cartan, intersection-cohomology and semistable-path lemmas, whose pending-review status is retained. Theorem A assumes finite actual boundary maps and a finite deck group generated by the two involutions; Theorem B instead allows nonfinite maps with exactly equal exceptional configurations and retains group finiteness. The order bound, elementary mod-three alternative and finite-cover topology argument are stated with derivations. No assertion covers a merely negative-definite union of unequal contraction loci; no universal degeneration theorem or unrestricted Hodge bound is proved. Separate mathematical review remains pending; no formal verification is claimed.",
     "full_discriminant_allocation": "Direct numerical recession proof and fixed-data compactness consequence, followed by the fixed-K3, fixed-involution-pair genus-one alternative using the cited K3 facts. Full discriminant trace compatibility is established only in the actual finite-boundary-map setting. Failure of a bound for one fixed boundary data set forces a common invariant genus-one boundary pencil. The constant is not uniform as the K3 or involution pair varies, and the pencil is not shown to extend to either cap or to the Calabi-Yau smoothing. Separate mathematical review remains pending; no formal verification is claimed.",
     "cubic_obstruction_kernel": "Complete new relative deduction for the actual full weighted minimum-selector source with V at least 730, using the preceding cubic detector and pinned weighted strand, universal tangent cutoff, quintic integration-kernel and intrinsic extension statements. It gives joint constant/linear detection of T_R^2(-9), the unique second correction in a fixed first-order gauge when the primary obstruction vanishes, and an explicit necessary-and-sufficient quadratic/cubic integration test for actual classes in the cubic-equation-constant kernel with higher obstructions removed by the source cutoff. Only the elementary weight-six constant calculation from the cubic-primary note is reused in the full weighted branch; the special finite-base theorem eliminating the entire degree-minus-six constant kernel is not imported. No nonzero tangent, unconditional dimension inequality or absolute Hodge bound is produced. Imported inputs and new deductions retain pending separate mathematical review; no formal verification is claimed.",
-    "continuation_provenance_check": "Every fixed source-commit file URL in the three continuation manuscripts is recorded with the path, blob SHA and byte size from source-tree.json; JSON parsing and exact URL coverage checked. This is a source-integrity check, not mathematical proof verification."
+    "continuation_provenance_check": "Every fixed source-commit file URL in the three continuation manuscripts is recorded with the path, blob SHA and byte size from source-tree.json; JSON parsing and exact URL coverage checked. This is a source-integrity check, not mathematical proof verification.",
+    "orbit_root_discriminant_budget": "New direct mass and weighted-normalization-genus deduction for actual paired conic endpoints selected by one central ample polarization. The two deck involutions must generate a finite group, and the reduced union of the full group orbits of both actual exceptional loci must be negative definite. Equality of the two exceptional configurations and nefness of either normal class on the common roots are not assumed. The quotient-before-contraction factorization proves exceptional support of the trace correction; the ramification-root table, upper bound on correction coefficients, effective group average, and inverse-Cartan estimate retain the full occurrence divisor and total discriminant pullbacks. For the bounded quotient constant C_Z the bounds are M0=620224*C_Z+25916, G(A)<=M0+128*r*C_Z^2, total pullback mass<=2*M0, and total pullback weighted genus<=2*M0+512*C_Z^2. The conic pushforward, own-exceptional normal inequality, actual MMP occurrence list, fixed index and earlier finite-group inputs are imported at their recorded hypotheses and pending-review status. The new budget/topology interface received a targeted in-team check; independent mathematical review of the result and source inputs remains pending. No affine or indefinite orbit union, arbitrary infinite deck group, universal degeneration theorem or unrestricted Hodge bound is covered; no formal verification is claimed.",
+    "conic_discriminant_root_topology": "New direct curve-topology completion under the same finite-group and negative-definite full-orbit hypotheses as orbit-root-discriminant-budget.md. It bounds the actual discriminants' component counts, normalization genera, singular-point counts and Euler characteristics by retaining strict transforms on the smooth involution quotient and all contacts with the endpoint's own contracted roots. The finite-quotient normalization calculation and the birational Euler replacement of contact points by their images are written out. No bound on algebraic normalization defect at singular points of the original base is asserted or required. The resulting terminal b3 bound and whole-path Hodge corollary import the pinned terminal index/singularity, omitted-fiber Euler, terminal Betti, MMP/intersection-cohomology and semistable-smoothing statements without independently re-proving them. The interface with the new budget was checked in-team, including total-versus-strict pullbacks, degree and contact inequalities, the exact birational Euler relation, and use of only Euler data and point counts at singular-base points. The source imports and the complete new theorem remain pending independent mathematical review; no formal verification or universal degeneration theorem is claimed.",
+    "common_pencil_cap_fiber": "New descent, paired discriminant and horizontal-occurrence budgets, and boundedness of general cap surface-fiber pairs in the actual finite-boundary-map conic setting with a common primitive integral nef isotropic K3 class. Either trivial or nontrivial action on each pencil base is allowed; finiteness of the group generated by the two involutions is not required. The pencil descends to actual morphisms of both terminal caps. Their general surface pairs arise from F_0, F_1 or F_2 with a smooth anticanonical elliptic curve, or from split ruled pairs over elliptic curves with line-bundle degree in [-8,8], by at most sixteen boundary-point blowups. The paired horizontal occurrence mass is at most sixteen; with both base actions nontrivial all occurrences are vertical, but this manuscript alone gives no absolute vertical coefficient bound. Smoothness and actual occurrence data use the source cap/conic hypotheses; the direct argument can alternatively be read under the explicitly stated smooth conic-bundle setup. It does not bound special surface fibers or total terminal-threefold topology, propagate the morphism backward through every cap MMP, glue the pencil through every link, or produce a fibration of the Calabi-Yau smoothing. Independent mathematical review of the new result and imported source inputs remains pending; no formal verification is claimed.",
+    "irreducible_pencil_vertical_budget": "New absolute allocation and complete discriminant budget for actual finite conic boundary maps preserving a common primitive nef genus-one pencil, with both deck involutions acting nontrivially on its base and every K3 fiber irreducible. The generated group may be infinite and need not be abelian. The actual initial ample central polarization supplies the strict positivity needed in the energy identity; arbitrary unrelated nef base classes would not suffice. Every full occurrence and whole-fiber multiplicity is retained, giving mass<=8, weighted normalization genus<=8, and 2*M+theta_1+theta_2<=4*(ell_1+ell_2)<=16. The direct smooth terminal calculation gives rho(B_i)=10, rho(W_i)=11 and b3(W_i)=0. The resulting whole-path Hodge bounds retain the pinned source index, MMP/source-depth and semistable-path topology hypotheses and pending-review status; their independent reproof and explicit values of the source point-contraction constants are not claimed. The result excludes arbitrary reducible pencil fibers, does not assert a fibration of the smoothing, and does not construct a suitable degeneration for every Calabi-Yau threefold. Independent mathematical review of the complete new deduction remains pending; no formal verification is claimed.",
+    "cubic_trace_centered_correction": "New structural deduction for the actual full weighted nonfibred minimum-selector ring with V>=730, relative to the preceding cubic obstruction detector and the pinned weighted strand, tangent cutoff, square-zero quotient, mixed Artin Hilbert-vector and intrinsic extension inputs. For a primary-zero class in the cubic-equation-constant kernel, and tau=V-3*r+9 nonzero, the actual two-jet Artin quotient has a twisted trace whose unique cubic translation gives a centered gauge relative to a chosen actual regular parameter sequence. The pure sextic equation map rho_6 onto Sym^2(C_3) is surjective and the forced sextic correction factors as v_6=-tau^(-1)*rho_6^*(beta), hence vanishes on ker(rho_6). The genuine quartic branch w>0 automatically has tau>=2*w-1>0; w=0 and J=9 is excluded by this argument. If mu_3=0 and tau!=0, v_6 and the scalar tertiary obstruction vanish, while the weight-ten linear obstruction can remain. For general mu_3, beta=0 is only a sufficient stronger quadratic slice, not the full integration locus; the sufficient dimension test is dim(K)>p+min(q,mu_3*(mu_3+1)/2+q_0). No finite-base hypothesis, unconditional nonzero tangent, automatic beta vanishing, bound on the remaining obstruction dimensions, or absolute Hodge bound is obtained. The proof does not use a fictitious nonnilpotent fiber of a two-jet. All imported inputs and the complete new deduction retain pending independent mathematical review; no formal verification is claimed.",
+    "third_batch_budget_topology_interface": "Targeted in-team interface review completed for orbit-root-discriminant-budget.md and conic-discriminant-root-topology.md. Checked q*h_i^*Delta_i<=2*T; the reduced inverse image of the strict-transform discriminant has no own-exceptional component and degree at most that of the total pullback; delta(D union E_i) controls D.E_i and every quotient contact point; the proper birational contraction gives the exact Euler relation after replacing all contacts by their image points; and the terminal conic calculation requires only Euler data and point counts at singular-base points, not a missing algebraic delta bound there. The constants 215 and 259 in the terminal Euler/Betti estimates were checked. This was a focused compatibility review of the new arguments, not independent re-proof of the source engineering, a completed external mathematical review, or formal verification.",
+    "third_batch_provenance_check": "Every fixed source-commit file URL in all five third-batch manuscripts is covered by source_record, with path, blob SHA and byte size taken from the pinned source-tree.json. Every directly cited external reference URL in the five manuscripts is covered by primary_reference. JSON parsing, preservation of the first two batches' existing records, exact source metadata, and complete URL coverage were checked. These are provenance-integrity checks, not mathematical proof verification."
   },
   "continuation_batch": {
     "previous_published_commit": "a3169914c2e21453abf5452bfbb98326202daf6a",
@@ -194,6 +271,122 @@
     "original_problem_status": "Unresolved; all three manuscripts are scoped continuation results.",
     "fixed_source_link_coverage": {
       "unique_pinned_file_url_count": 7,
+      "missing_url": []
+    }
+  },
+  "third_batch": {
+    "date": "2026-10-28",
+    "timezone": "Asia/Shanghai",
+    "previous_published_commit": "6f437932e504f209cc8c2f234bc4479b7534ce77",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77",
+    "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
+    "manuscript": [
+      "work/orbit-root-discriminant-budget.md",
+      "work/conic-discriminant-root-topology.md",
+      "work/common-pencil-cap-fiber.md",
+      "work/irreducible-pencil-vertical-budget.md",
+      "work/cubic-trace-centered-correction.md"
+    ],
+    "manuscript_dependency": [
+      {
+        "path": "work/orbit-root-discriminant-budget.md",
+        "review_status_key": "orbit_root_discriminant_budget",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md"
+        ],
+        "local_proof_dependency": [
+          "work/finite-deck-group.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://arxiv.org/html/2305.18770v2",
+          "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+        ]
+      },
+      {
+        "path": "work/conic-discriminant-root-topology.md",
+        "review_status_key": "conic_discriminant_root_topology",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md"
+        ],
+        "local_proof_dependency": [
+          "work/orbit-root-discriminant-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://arxiv.org/abs/math/0602080",
+          "https://stacks.math.columbia.edu/tag/0BRE",
+          "https://web.math.princeton.edu/~kollar/book/chap2.pdf"
+        ]
+      },
+      {
+        "path": "work/common-pencil-cap-fiber.md",
+        "review_status_key": "common_pencil_cap_fiber",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md"
+        ],
+        "local_proof_dependency": [
+          "work/full-discriminant-allocation.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://stacks.math.columbia.edu/tag/03RD",
+          "https://stacks.math.columbia.edu/tag/03RF",
+          "https://www.kurims.kyoto-u.ac.jp/~prims/pdf/44-2/44-2-13.pdf",
+          "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+        ]
+      },
+      {
+        "path": "work/irreducible-pencil-vertical-budget.md",
+        "review_status_key": "irreducible_pencil_vertical_budget",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md"
+        ],
+        "local_proof_dependency": [
+          "work/common-pencil-cap-fiber.md",
+          "work/full-discriminant-allocation.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://www.kurims.kyoto-u.ac.jp/~prims/pdf/44-2/44-2-13.pdf"
+        ]
+      },
+      {
+        "path": "work/cubic-trace-centered-correction.md",
+        "review_status_key": "cubic_trace_centered_correction",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/quintic-weight-linear-integration-kernel.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md"
+        ],
+        "local_proof_dependency": [
+          "work/cubic-obstruction-kernel.md"
+        ],
+        "direct_primary_reference_url": []
+      }
+    ],
+    "companion_closure": {
+      "budget": "work/orbit-root-discriminant-budget.md",
+      "topology": "work/conic-discriminant-root-topology.md",
+      "review_status_key": "third_batch_budget_topology_interface",
+      "scope": "A finite group generated by the two deck involutions and a negative-definite full orbit union of the actual exceptional configurations; unequal configurations are allowed."
+    },
+    "original_problem_status": "Unresolved. The five manuscripts give scoped geometric and deformation-theoretic continuation results; no universal degeneration theorem, unrestricted Hodge bound or independent re-proof of the source framework is claimed.",
+    "fixed_source_link_coverage": {
+      "unique_pinned_file_url_count": 7,
+      "per_manuscript_unique_pinned_file_url_count": {
+        "work/orbit-root-discriminant-budget.md": 3,
+        "work/conic-discriminant-root-topology.md": 2,
+        "work/common-pencil-cap-fiber.md": 1,
+        "work/irreducible-pencil-vertical-budget.md": 3,
+        "work/cubic-trace-centered-correction.md": 4
+      },
+      "missing_url": []
+    },
+    "primary_reference_link_coverage": {
+      "unique_direct_external_url_count": 8,
       "missing_url": []
     }
   }
