@@ -1,0 +1,272 @@
+{
+  "result": "passed",
+  "source_sha": "104716666422a5bb310d009b335baf713fea58a5",
+  "preceding_cache_sha": "b6db53c6b9f9dbbb7621414f2dac079a1417160f",
+  "checks": [
+    {
+      "name": "rank_two_tail_exponent",
+      "passed": true,
+      "detail": "4/5"
+    },
+    {
+      "name": "rank_two_half_moment_factor",
+      "passed": true,
+      "detail": "8/3"
+    },
+    {
+      "name": "universal_beta_lower_identity",
+      "passed": true,
+      "detail": "beta_n-4/5 = 4(n-2)/(5(9n-8)) >= 0 for n>=2"
+    },
+    {
+      "name": "universal_beta_upper_identity",
+      "passed": true,
+      "detail": "8/9-beta_n = 8/(9(9n-8)) > 0"
+    },
+    {
+      "name": "universal_half_moment_factor",
+      "passed": true,
+      "detail": "8/3-16(n-1)/(7n-8) = 8(n-2)/(3(7n-8)) >= 0"
+    },
+    {
+      "name": "all_rank_t_balance",
+      "passed": true,
+      "detail": "(4-9 beta_n/2)(2n-2)=beta_n; equivalently 4-9 beta_n/2 = 4/(9n-8)"
+    },
+    {
+      "name": "exact_rank_two_exponential_remainder",
+      "passed": true,
+      "detail": "8 * 2^(43-41n) = 2^(46-41n), equal to 2^-36 at n=2"
+    },
+    {
+      "name": "exponential_polynomial_base",
+      "passed": true,
+      "detail": {
+        "2^(41*2-46)/2^4": "4294967296"
+      }
+    },
+    {
+      "name": "exponential_polynomial_induction",
+      "passed": true,
+      "detail": {
+        "lower_ratio": "35184372088832/81",
+        "proof": "2^41(n/(n+1))^4 >= 2^41(2/3)^4 > 1 for n>=2"
+      }
+    },
+    {
+      "name": "dimension_lower_bound",
+      "passed": true,
+      "detail": "d_n-3n^2/4=(n^2-4)/4 >= 0 for n>=2"
+    },
+    {
+      "name": "native_physical_scaling_identity",
+      "passed": true,
+      "detail": "s_n^2 alpha_n = (d_n n^-1/3)(2 d_n^-1 n^-1/3) = 2n^-2/3"
+    },
+    {
+      "name": "physical_curvature_energy_constant",
+      "passed": true,
+      "detail": "A_C=128/3"
+    },
+    {
+      "name": "physical_gram_energy_constant",
+      "passed": true,
+      "detail": "A_G=512/9"
+    },
+    {
+      "name": "norm_coefficient_reductions",
+      "passed": true,
+      "detail": [
+        "s_n^2 delta_tilde_n <= (1+4c_chi/3)n^-7/3",
+        "delta_tilde_n <= (1+16c_chi/9)n^-4"
+      ]
+    },
+    {
+      "name": "universal_rank_envelope_lemma",
+      "passed": true,
+      "detail": {
+        "hypotheses": "n,m>0 and 0<=a<=k",
+        "identity": "min(1,(n/m)^k)n^-a <= m^-a",
+        "low_branch": "(n/m)^(k-a)<=1 when n<=m",
+        "high_branch": "(n/m)^(-a)<=1 when n>=m",
+        "profiles": [
+          {
+            "name": "current_profile",
+            "k": "10/3",
+            "a_values": [
+              "2/3",
+              "10/3",
+              "7/3"
+            ],
+            "nonnegative_low_branch_exponents": [
+              "8/3",
+              "0",
+              "1"
+            ],
+            "high_branch_exponents": [
+              "-2/3",
+              "-10/3",
+              "-7/3"
+            ]
+          },
+          {
+            "name": "gram_profile",
+            "k": "5",
+            "a_values": [
+              "2/3",
+              "10/3",
+              "7/3",
+              "5"
+            ],
+            "nonnegative_low_branch_exponents": [
+              "13/3",
+              "5/3",
+              "8/3",
+              "0"
+            ],
+            "high_branch_exponents": [
+              "-2/3",
+              "-10/3",
+              "-7/3",
+              "-5"
+            ]
+          },
+          {
+            "name": "endpoint_current_fifth_power",
+            "k": "5",
+            "a_values": [
+              "14/3"
+            ],
+            "nonnegative_low_branch_exponents": [
+              "1/3"
+            ],
+            "high_branch_exponents": [
+              "-14/3"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "rational_cubed_profile_stress_checks",
+      "passed": true,
+      "detail": {
+        "exact_inequalities_checked": 30720,
+        "rank_range": [
+          2,
+          257
+        ],
+        "transition_scales": [
+          "1",
+          "2",
+          "3",
+          "7",
+          "16",
+          "64",
+          "256",
+          "1/2",
+          "5/2",
+          "31/2"
+        ],
+        "fractional_power_policy": "all comparisons cubed to rational powers"
+      }
+    },
+    {
+      "name": "componentwise_envelope_maximality",
+      "passed": true,
+      "detail": "lambda_n n^-k<=m^-k and lambda_n<=1 force lambda_n<=min(1,(n/m)^k), with equality for the chosen profile"
+    },
+    {
+      "name": "mixed_endpoint_envelopes",
+      "passed": true,
+      "detail": [
+        "lambda^(5)_n n^-19/3 <= 2^-4/3 m^-5",
+        "lambda^(10/3)_n n^-14/3 <= 2^-4/3 m^-10/3",
+        "lambda^(10/3)_n n^-19/3 <= 2^-3 m^-10/3"
+      ]
+    },
+    {
+      "name": "square_root_current_rates",
+      "passed": true,
+      "detail": {
+        "relative_current_energy": "-5/6",
+        "relative_current_norm": "-1/6",
+        "fifth_profile_gram_energy": "-13/6",
+        "fifth_profile_gram_norm": "-3/2"
+      }
+    },
+    {
+      "name": "polynomial_joint_current_gram_rates",
+      "passed": true,
+      "detail": {
+        "relative_current_energy": "-17/18",
+        "relative_current_norm": "-13/18",
+        "fifth_profile_gram_energy": "-23/9",
+        "fifth_profile_gram_norm": "-7/3"
+      }
+    },
+    {
+      "name": "critical_logarithmic_joint_rates",
+      "passed": true,
+      "detail": {
+        "N_exponents": {
+          "relative_current_energy": "-9/10",
+          "relative_current_norm": "-1/2",
+          "fifth_profile_gram_energy": "-12/5",
+          "fifth_profile_gram_norm": "-2"
+        },
+        "log_exponents": {
+          "relative_current_energy": "-2/15",
+          "relative_current_norm": "-2/3",
+          "gram_energy": "-7/15",
+          "gram_norm": "-1"
+        }
+      }
+    },
+    {
+      "name": "adaptive_epsilon_current_rates",
+      "passed": true,
+      "detail": "m=N^(9/20)epsilon^(-3/10) gives O(N^-4/5 epsilon^1/5 + epsilon)"
+    },
+    {
+      "name": "endpoint_physical_energy_constants",
+      "passed": true,
+      "detail": {
+        "A_H": "32/9",
+        "D_H": "128/27"
+      }
+    },
+    {
+      "name": "endpoint_norm_constants",
+      "passed": true,
+      "detail": {
+        "B_H": "(32/3)sqrt(2)+2/27",
+        "E_H": "(128/9)sqrt(2)+8/81"
+      }
+    },
+    {
+      "name": "fixed_rank_endpoint_comparison",
+      "passed": true,
+      "detail": "beta_n<1 implies 1-1/beta_n<0; the endpoint/polynomial threshold ratio diverges at fixed n as lambda_n->0, with onset depending on kappa_n"
+    }
+  ],
+  "check_count": 25,
+  "scope": {
+    "universal_arguments": [
+      "factored rank inequalities and induction",
+      "nonnegative-exponent rank-envelope proof",
+      "componentwise envelope maximality",
+      "exact rational rate calculations"
+    ],
+    "analytic_inputs": [
+      "the original physical hard-energy/source theorem",
+      "the all-rank weighted inertia tail",
+      "the separately proved intrinsic Hardy endpoint"
+    ],
+    "not_supplied": [
+      "a numerical or rank-uniform bound on kappa_n",
+      "a derivative estimate for a sharp inertia mask",
+      "a positive point-spectrum witness or its exclusion"
+    ]
+  }
+}

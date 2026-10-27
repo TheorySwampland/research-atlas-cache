@@ -1,0 +1,200 @@
+{
+  "arithmetic": "Python standard-library fractions.Fraction and exact integer bit arithmetic",
+  "check_count": 33,
+  "checks": {
+    "adaptive_current_energy_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-17/18"
+    },
+    "adaptive_current_norm_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-13/18"
+    },
+    "adaptive_gram_energy_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-23/9"
+    },
+    "adaptive_gram_is_smaller_than_h_N": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "adaptive_gram_norm_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-7/3"
+    },
+    "clifford_16_all_generator_pairs_anticommute": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "36/1"
+    },
+    "clifford_16_exact_jordan_defect": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "0/1"
+    },
+    "clifford_16_full_inertia_gap_at_unit_radius": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "8/9"
+    },
+    "clifford_16_only_identity_in_common_commutant": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/1"
+    },
+    "clifford_16_quartic_normalization": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "85/96"
+    },
+    "clifford_16_smallest_nontrivial_negative_sign_count": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "2/1"
+    },
+    "first_current_power_at_sqrt_parent_rank": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-5/6"
+    },
+    "first_integer_rank_above_square_root_512": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "full_singular_weight_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "32/13"
+    },
+    "inactive_numerator_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "18/1"
+    },
+    "largest_active_numerator_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1540/1"
+    },
+    "largest_word_count": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "512/1"
+    },
+    "native_energy_weight_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "256/13"
+    },
+    "optimized_rational_numerator": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "673/2"
+    },
+    "original_curvature_energy_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "512/13"
+    },
+    "previous_rank_not_above_square_root_512": {
+      "comparison": "nonnegative exact Fraction",
+      "passed": true
+    },
+    "quarter_moment_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "19/13"
+    },
+    "quarter_power_is_admissible": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "rank_dependent_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "172288/1"
+    },
+    "second_current_power_at_sqrt_parent_rank": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-1/6"
+    },
+    "sign_pair_square_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "12/1"
+    },
+    "squared_inertia_to_jordan_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/274877906944"
+    },
+    "uniform_coefficient_before_rounding": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "344576/1"
+    },
+    "uniform_coefficient_less_than_2_to_19": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "uniform_rank_threshold": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1024/1"
+    },
+    "weighted_threshold_dyadic_exponent": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-66/1"
+    },
+    "weighted_threshold_radius_exponent": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-6/1"
+    },
+    "weighted_threshold_rank_exponent": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-9/2"
+    }
+  },
+  "clifford_16_inertia_sign_multiplicities": {
+    "0": 1,
+    "2": 36,
+    "4": 126,
+    "6": 84,
+    "8": 9
+  },
+  "exact_constants": {
+    "curvature_energy_coefficient": "512/13",
+    "earlier_large_child_current_at_m_sqrt_N": "O(N^(-1/6))",
+    "inverse_jordan_exponent": "1/4",
+    "inverse_jordan_moment_coefficient": "19/13",
+    "primary_all_child_current_at_m_N_two_thirds": "O(N^(-13/18))",
+    "primary_direct_sum_gram_at_m_N_two_thirds": "O(N^(-7/3)) = o(h_N)",
+    "quartic_ceiling_deficit": "2^-38*g_n^2",
+    "rank_dependent_inertia_coefficient": "172288*n^2/(n^2-512)",
+    "rank_dependent_onset": "n >= 23",
+    "uniform_inertia_coefficient": "524288 = 2^19",
+    "uniform_onset": "n >= 32",
+    "weighted_jordan_threshold": "2^-66*n^(-9/2)*rho^(-6)"
+  },
+  "finite_active_direction_bounds": {
+    "1": 4,
+    "2": 28,
+    "3": 100,
+    "4": 220,
+    "5": 388,
+    "6": 604,
+    "7": 868,
+    "8": 1180,
+    "9": 1540
+  },
+  "scope": "Exact constants and algebraic powers only. The tracefree real superoperator argument and clipped-sign estimates are proved in the accompanying note. No numerical BFSS eigenvalue is used.",
+  "status": "passed"
+}
