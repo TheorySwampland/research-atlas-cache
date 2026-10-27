@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "scope": "Exact algebra and constants for work/full-coupled-ward.md; analytic inputs are listed separately.",
+  "named_non_rank_checks": 35,
+  "total_executed_assertions": 10265,
+  "assertions_by_category": {
+    "universal_polynomial": 7,
+    "normalizations": 16,
+    "noncommutative_algebra": 3,
+    "rank_stress": 10230,
+    "mass_window_exponents": 9
+  },
+  "rank_stress": {
+    "first_rank": 2,
+    "last_rank": 1024,
+    "rank_count": 1023,
+    "assertions_per_rank": 10,
+    "actual_executed_assertions": 10230
+  },
+  "universal_algebra_scope": [
+    "Radial derivative and positivity identities are polynomial identities.",
+    "The cube-rank bound uses a positive induction increment at arbitrary child count.",
+    "Ward compression is verified in free noncommutative algebra.",
+    "The analytic proof, not the finite rank loop, gives the all-rank theorem."
+  ],
+  "analytic_inputs_not_computationally_certified": [
+    "Original physical self-adjoint forms and compact physical cores.",
+    "Published weighted inertia-tail and explicit Hardy endpoint.",
+    "Published compact-response identity, norm bounds and original source budget.",
+    "Gauge-invariant locally Lipschitz multiplier and form-closure limits."
+  ],
+  "mass_window_relative_exponents_at_epsilon_N_minus_4": {
+    "local_Ward": "-5/2",
+    "common_radius_Ward": "-23/4",
+    "removed_curvature": "-13/2",
+    "symmetrized_charge": "-7/2",
+    "hard_Hamiltonian_correction": "-3/2"
+  },
+  "symbolic_and_rate_check_names": [
+    "universal_polynomial: exact radial derivative partition",
+    "universal_polynomial: radial IMS positive expansion",
+    "universal_polynomial: radial IMS inequality on every R>=1",
+    "universal_polynomial: individual derivative bound on every R>=1",
+    "universal_polynomial: universal rank cube induction",
+    "universal_polynomial: d>=n for all n>=2",
+    "universal_polynomial: d>=3n^2/4 for all n>=2",
+    "normalizations: Yukawa coefficient squared",
+    "normalizations: physical IMS coefficient",
+    "normalizations: weighted kinetic norm remainder fits G",
+    "normalizations: local radial squared coefficient",
+    "normalizations: local radial coefficient",
+    "normalizations: total local flux coefficient",
+    "normalizations: explicit K pays Hardy calibration",
+    "normalizations: local Hardy rank powers cancel universally",
+    "normalizations: radial Cauchy coefficient squared",
+    "normalizations: spectator coefficient has n^-12 after squaring",
+    "normalizations: spectator coefficient has epsilon^4 after squaring",
+    "normalizations: spectator coefficient denominator exceeds one",
+    "normalizations: c0 rational upper bound",
+    "normalizations: lambda*c0 <= epsilon^2 at every rank",
+    "normalizations: weak charge observation energy constant",
+    "normalizations: total hard row energy factor",
+    "noncommutative_algebra: symmetric full Ward decomposition modulo ZB=BZ",
+    "noncommutative_algebra: hard compression and positive iF sign",
+    "noncommutative_algebra: projection correction is anti-self-adjoint before multiplication by i",
+    "mass_window_exponents: row G exponent",
+    "mass_window_exponents: row H exponent",
+    "mass_window_exponents: row Cauchy exponent",
+    "mass_window_exponents: local Ward relative exponent",
+    "mass_window_exponents: common-radius Ward relative exponent",
+    "mass_window_exponents: curvature relative exponent",
+    "mass_window_exponents: symmetrized charge relative exponent",
+    "mass_window_exponents: hard Hamiltonian correction relative exponent",
+    "mass_window_exponents: existing gate source error stays below original floor"
+  ]
+}

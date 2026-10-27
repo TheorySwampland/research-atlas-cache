@@ -1,0 +1,275 @@
+{
+  "status": "PASS",
+  "certificate": "actual-source-graph-regularization-exact-algebra-v1",
+  "checks_count": 31,
+  "arithmetic": "Fraction and exact binomial coefficients; no floating point or sampled ranks",
+  "source_pin": "104716666422a5bb310d009b335baf713fea58a5",
+  "predecessor_pin": "6875c8ac9e4de5343936e4f452acbb5583e2fe98",
+  "scope": "Exact exponents and algebra only. The actual source-floor premise, signed form, spectral identities, graph closure and product-domain arguments are proved in work/graph-source-regularization.md. non_tested_analytic_inputs are explanatory premises, not executed checks.",
+  "checks": [
+    {
+      "name": "first_source_term",
+      "status": "PASS",
+      "exact_value": "-97/4",
+      "statement": "C_*=K*N^13 gives K^(-7/4)*N^(-97/4)"
+    },
+    {
+      "name": "second_source_term",
+      "status": "PASS",
+      "exact_value": "-123/7",
+      "statement": "C_*=K*N^13 gives K^(-1)*N^(-123/7)"
+    },
+    {
+      "name": "dominant_source_term",
+      "status": "PASS",
+      "N_gap": "187/28",
+      "conclusion": "r_N=O(K^-1*N^(-123/7)); the second original term dominates",
+      "assumptions": [
+        "N>=1",
+        "K>=1"
+      ]
+    },
+    {
+      "name": "external_forest_power",
+      "status": "PASS",
+      "exact_value": "409/14",
+      "statement": "R_N>=K*N^(409/14)"
+    },
+    {
+      "name": "external_floor_increase",
+      "status": "PASS",
+      "exact_value": "12",
+      "statement": "The displayed polynomial external-floor factor increases by N^12"
+    },
+    {
+      "name": "soft_Ward_source_payment",
+      "status": "PASS",
+      "exact_value": "-239/14",
+      "statement": "D<=K implies D*r_N/q=O(N^(-239/14))"
+    },
+    {
+      "name": "all_partition_norm_power",
+      "status": "PASS",
+      "identity": "(x+y)^28-x^28-y^28=sum_{k=1}^{27} binom(28,k)*x^k*y^(28-k)",
+      "mixed_coefficients": [
+        28,
+        378,
+        3276,
+        20475,
+        98280,
+        376740,
+        1184040,
+        3108105,
+        6906900,
+        13123110,
+        21474180,
+        30421755,
+        37442160,
+        40116600,
+        37442160,
+        30421755,
+        21474180,
+        13123110,
+        6906900,
+        3108105,
+        1184040,
+        376740,
+        98280,
+        20475,
+        3276,
+        378,
+        28
+      ],
+      "consequence": "Induction gives sum_a n_a^28 <= (sum_a n_a)^28 <= N^28"
+    },
+    {
+      "name": "high_sector_ratios",
+      "status": "PASS",
+      "premise": "Lambda>=4*q^2",
+      "norm": "||eta_hi||<=2*r/sqrt(Lambda)",
+      "charge": "||T eta_hi||<=2*r",
+      "derivation": "sqrt(Lambda)-q >= sqrt(Lambda)/2"
+    },
+    {
+      "name": "cutoff_balance",
+      "status": "PASS",
+      "exact_value": "1",
+      "statement": "For Lambda=K*N^27, N^28/Lambda=N/K"
+    },
+    {
+      "name": "discarded_form_debit",
+      "status": "PASS",
+      "result": "F_N[eta_hi]<=8*K*N*r^2",
+      "input": "4*K*N*r^2+4*N*r^2; K>=1"
+    },
+    {
+      "name": "current_cross_power",
+      "status": "PASS",
+      "exact_value": "29/2",
+      "statement": "sqrt(K*N^28)*sqrt(K*N*r^2)=K*r*N^(29/2)"
+    },
+    {
+      "name": "normalized_current_power",
+      "status": "PASS",
+      "exact_value": "15",
+      "statement": "Division by q~N^-1/2 gives K*r*N^15"
+    },
+    {
+      "name": "old_floor_does_not_pay_current",
+      "status": "PASS",
+      "exact_value": "47/4",
+      "statement": "The old r=O(N^-13/4) gives a growing upper estimate N^(47/4)"
+    },
+    {
+      "name": "spectral_hard_current_loss",
+      "status": "PASS",
+      "exact_value": "-18/7",
+      "statement": "The enlarged-floor current loss divided by q is O(N^-18/7)"
+    },
+    {
+      "name": "spectral_H_residual",
+      "status": "PASS",
+      "exact_value": "-57/14",
+      "statement": "sqrt(Lambda)*r=O(K^-1/2*N^(-57/14))"
+    },
+    {
+      "name": "actual_small_H_graph",
+      "status": "PASS",
+      "first_source_contribution": "K^(-5/4)*N^(-43/4)",
+      "dominant": "K^(-1/2)*N^(-57/14)",
+      "conclusion": "||H Pi_Lambda eta||<=q^2+residual=O(N^-1)",
+      "caution": "This uses the first-order equation, not the crude cutoff Lambda"
+    },
+    {
+      "name": "child_graph_majorant",
+      "status": "PASS",
+      "bounds": [
+        "sqrt(6)<3",
+        "sqrt(48)<7",
+        "alpha_n<=2/3<1",
+        "h_n*sqrt(alpha_n)<=1"
+      ],
+      "conclusion": "R_n[v]^(1/2)<=S[v]=3||Hv||+7sqrt(q_H[v])+20||v||"
+    },
+    {
+      "name": "gate_first_order_source",
+      "status": "PASS",
+      "exact_value": "-41/2",
+      "statement": "Added source is O(K^-1*N^(-41/2))"
+    },
+    {
+      "name": "first_order_source_preserved_at_new_floor",
+      "status": "PASS",
+      "inequality": "-41/2 < -123/7",
+      "conclusion": "r'_N=O(K^-1*N^(-123/7))"
+    },
+    {
+      "name": "gate_norm_term_vs_charge_term",
+      "status": "PASS",
+      "exact_value": "-12",
+      "statement": "N^28*zeta^2<=N^-12, so N^28*zeta^4<=zeta^2"
+    },
+    {
+      "name": "single_coefficient_gate_current",
+      "status": "PASS",
+      "exact_value": "-11/2",
+      "statement": "The normalized gate-current cost is O(K*zeta*N^(29/2))=O(N^-11/2)"
+    },
+    {
+      "name": "combined_current_loss",
+      "status": "PASS",
+      "spectral": "O(N^-18/7)",
+      "gate": "O(N^-11/2)",
+      "conclusion": "O(N^-18/7)"
+    },
+    {
+      "name": "spectral_norm_loss",
+      "status": "PASS",
+      "exact_value": "-435/14",
+      "statement": "||eta_hi||=O(K^-3/2*N^(-435/14))"
+    },
+    {
+      "name": "gate_norm_loss",
+      "status": "PASS",
+      "exact_value": "-40",
+      "statement": "||u-Phi u||=O(K^-2*N^-40)"
+    },
+    {
+      "name": "noncommuting_outgoing_row_budgets",
+      "status": "PASS",
+      "count": "number of nontrivial children<=N/2",
+      "norm": "||u_row||^2<=N/2",
+      "charge": "q_Hrow[u_row]<=N*q_H[u]+8*B_Q=O(1)",
+      "graph": "||Hrow*u_row||^2<=N*||Hu||^2+8*B_H=O(N^-1)",
+      "domain": "[H,C_a] bounded by 2||H_a P_a||; no projection is commuted"
+    },
+    {
+      "name": "soft_Q_budget",
+      "status": "PASS",
+      "exact_value": "-2",
+      "statement": "B_Q=O(N*tau)=O(N^-2) for tau=N^-3, R_n>=1"
+    },
+    {
+      "name": "soft_H_budget",
+      "status": "PASS",
+      "exact_value": "-5",
+      "statement": "B_H=O(N*tau^2)=O(N^-5)"
+    },
+    {
+      "name": "joint_row_current_loss",
+      "status": "PASS",
+      "exact_value": "-9/2",
+      "statement": "The normalized row gate-current cost is O(K*zeta*N^(31/2))=O(N^-9/2)"
+    },
+    {
+      "name": "joint_row_first_order_residual",
+      "status": "PASS",
+      "inherited": "sqrt(N/2)*r=O(K^-1*N^(-239/14))",
+      "projection": "sqrt(B_Q)=O(N^-1)",
+      "gate": "O(zeta)",
+      "conclusion": "O(N^-1), not the single-coefficient residual"
+    },
+    {
+      "name": "joint_row_spectral_H_part",
+      "status": "PASS",
+      "exact_value": "-25/7",
+      "statement": "sqrt(N/2)*nu_N=O(K^-1/2*N^(-25/7))"
+    },
+    {
+      "name": "joint_row_H_residual",
+      "status": "PASS",
+      "projection": "sqrt(B_H)=O(N^-5/2)",
+      "gate": "O(K^-1*N^-39/2)",
+      "conclusion": "O(N^-5/2)"
+    }
+  ],
+  "non_tested_analytic_inputs": [
+    {
+      "name": "actual_hard_form_envelope",
+      "input": "M_hard=M_bare-S with ||S||<=S_N",
+      "exact_form": "F_N=A_M*N*H+(B_M*N^28+S_N)*I",
+      "upper": "F_N<=K_N*(N*H+N^28*I)",
+      "scope": "Unweighted actual hard current; no arbitrary weighted form envelope is inferred"
+    },
+    {
+      "name": "joint_graph_product_budget",
+      "accuracy": "epsilon_(N,n)=zeta*alpha_n*n/N",
+      "commutator_sum": "sum_a epsilon_(N,n_a)/alpha_(n_a) <= zeta",
+      "norm_sum": "sum_a epsilon_(N,n_a)^2 <= zeta^2",
+      "conclusions": [
+        "||[H,Phi]v||<=59*zeta*S[v]/128",
+        "||(1-Phi)v||<=2^-31*zeta^2*S[v]"
+      ],
+      "assumptions": [
+        "sum_a n_a<=N",
+        "disjoint child coordinate dependence"
+      ]
+    },
+    {
+      "name": "deleted_charge_energy",
+      "exact_bound": "q_H[z]<=2^-31*zeta^2*S[u]*(G+59*zeta*S[u]/128)",
+      "calibration": "G=O(N^-1), S[u]=O(1), zeta<=N^-1",
+      "consequence": "q_H[z]=O(zeta^2/N)"
+    }
+  ]
+}

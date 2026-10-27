@@ -1,0 +1,436 @@
+{
+  "arithmetic": "Python standard-library fractions.Fraction only",
+  "calibrations": {
+    "four_pairs_inner": {
+      "actual_Dirichlet_gap_greater_than": "80/1",
+      "commuting_pair_count": 4,
+      "entropy_margin": "4975363/42666400",
+      "entropy_target": "33/2",
+      "finite_rank_entropy_lower": "708970963/42666400",
+      "log_inverse_lower": "829/100",
+      "log_rotation_upper": "17/1",
+      "log_spectral_upper": "1119/100",
+      "log_unitary_upper": "291/25",
+      "low_projection_squared_observer_exponent": "29/8",
+      "width": "1/4000"
+    },
+    "four_pairs_outer": {
+      "actual_Dirichlet_gap_greater_than": "35/1",
+      "commuting_pair_count": 4,
+      "entropy_margin": "839717/30476000",
+      "entropy_target": "111/8",
+      "finite_rank_entropy_lower": "423694217/30476000",
+      "log_inverse_lower": "38/5",
+      "log_rotation_upper": "17/1",
+      "log_spectral_upper": "2623/250",
+      "log_unitary_upper": "1368/125",
+      "low_projection_squared_observer_exponent": "1/1",
+      "width": "1/2000"
+    },
+    "one_pair_inner": {
+      "actual_Dirichlet_gap_greater_than": "140/1",
+      "commuting_pair_count": 1,
+      "entropy_margin": "2704067/33684000",
+      "entropy_target": "37/2",
+      "finite_rank_entropy_lower": "625858067/33684000",
+      "log_inverse_lower": "33957/1000",
+      "log_rotation_upper": "43/1",
+      "log_spectral_upper": "1769/50",
+      "log_unitary_upper": "39163/1000",
+      "low_projection_squared_observer_exponent": "45/8",
+      "width": "1/562949953421312"
+    },
+    "one_pair_outer": {
+      "actual_Dirichlet_gap_greater_than": "120/1",
+      "commuting_pair_count": 1,
+      "entropy_margin": "14879537/639996000",
+      "entropy_target": "143/8",
+      "finite_rank_entropy_lower": "11454808037/639996000",
+      "log_inverse_lower": "4158/125",
+      "log_rotation_upper": "42/1",
+      "log_spectral_upper": "17343/500",
+      "log_unitary_upper": "3847/100",
+      "low_projection_squared_observer_exponent": "5/1",
+      "width": "1/281474976710656"
+    }
+  },
+  "check_count": 70,
+  "checks": {
+    "actual_compact_response_2alpha_beta_below_one_at400": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "current_logarithm_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/3"
+    },
+    "current_original_source_residual_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-10/3"
+    },
+    "exp_half_below2": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pair_current_low_rank_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-5/2"
+    },
+    "four_pair_regular_stratum_exceeds_previous_family_at400": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_inner_actual_Dirichlet_gap_margin": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_inner_actual_observer_gain": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "29/8"
+    },
+    "four_pairs_inner_all_rank_entropy_margin": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_inner_log_inverse_lower": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_inner_log_rotation_C_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_inner_log_spectral_B_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_inner_log_unitary_A_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_inner_net_error_allocation": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/1"
+    },
+    "four_pairs_inner_rotation_monotonicity_argument_above2": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_inner_tube_inside_radius_two": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_outer_actual_Dirichlet_gap_margin": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_outer_actual_observer_gain": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/1"
+    },
+    "four_pairs_outer_all_rank_entropy_margin": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_outer_log_inverse_lower": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_outer_log_rotation_C_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_outer_log_spectral_B_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_outer_log_unitary_A_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_outer_net_error_allocation": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/1"
+    },
+    "four_pairs_outer_rotation_monotonicity_argument_above2": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "four_pairs_outer_tube_inside_radius_two": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log2_above_693_over1000": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "new_Haar_above_deep_potential_threshold": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "new_Haar_deep_potential_coordinate": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "26205363/2000000"
+    },
+    "new_Haar_exact_ninth_variance_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "6/5"
+    },
+    "new_Haar_exact_occupation_spacing_squared_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "4944/25"
+    },
+    "new_Haar_ground_field_reaches_actual_target": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "new_Haar_inertia_lower": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "309/160"
+    },
+    "new_Haar_limiting_distance_above_seven_hundredths": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "7/100"
+    },
+    "new_Haar_ninth_is_smallest_Gram_eigenvalue": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "new_Haar_quartic_limit": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "323523/80000"
+    },
+    "new_Haar_radius_budget": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "81/25"
+    },
+    "new_center_bosonic_energy_at400_below_503_over1000": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "new_center_commutator_sum_coefficient": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/1"
+    },
+    "new_center_radius_squared": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "9/4"
+    },
+    "new_center_radius_strictly_inside_family": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "new_center_separation_lower": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/6"
+    },
+    "old_minimum_Gram_singular_value_below_one_third_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "old_tube_and_new_outer_four_pair_tube_disjoint_near_center": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_current_low_rank_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-37/2"
+    },
+    "one_pair_inner_actual_Dirichlet_gap_margin": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_inner_actual_observer_gain": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "45/8"
+    },
+    "one_pair_inner_all_rank_entropy_margin": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_inner_log_inverse_lower": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_inner_log_rotation_C_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_inner_log_spectral_B_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_inner_log_unitary_A_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_inner_net_error_allocation": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/1"
+    },
+    "one_pair_inner_rotation_monotonicity_argument_above2": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_inner_tube_inside_radius_two": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_outer_actual_Dirichlet_gap_margin": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_outer_actual_observer_gain": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "5/1"
+    },
+    "one_pair_outer_all_rank_entropy_margin": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_outer_log_inverse_lower": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_outer_log_rotation_C_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_outer_log_spectral_B_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_outer_log_unitary_A_upper": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_outer_net_error_allocation": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/1"
+    },
+    "one_pair_outer_rotation_monotonicity_argument_above2": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_outer_tube_inside_radius_two": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_pair_regular_stratum_exceeds_rotated_four_pair_at400": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "rotation_net_simplification_6R_below12": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "sqrt2_below_17_over12": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "sqrt_one_tenth_below_317_over1000_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "sqrt_three_twentieths_above_387_over1000_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    }
+  },
+  "classical_numerical_input": "pi < 22/7",
+  "dimension_polynomials": {
+    "1": {
+      "cover_coefficients_N2_N_1": [
+        8,
+        2,
+        -9
+      ],
+      "regular_stratum_coefficients_N2_N_1": [
+        8,
+        1,
+        -9
+      ],
+      "spectral_parameter_coefficients_N2_N_1": [
+        7,
+        2,
+        -9
+      ]
+    },
+    "2": {
+      "cover_coefficients_N2_N_1": [
+        7,
+        4,
+        -9
+      ],
+      "regular_stratum_coefficients_N2_N_1": [
+        7,
+        2,
+        -9
+      ],
+      "spectral_parameter_coefficients_N2_N_1": [
+        5,
+        4,
+        -9
+      ]
+    },
+    "3": {
+      "cover_coefficients_N2_N_1": [
+        6,
+        6,
+        -9
+      ],
+      "regular_stratum_coefficients_N2_N_1": [
+        6,
+        3,
+        -9
+      ],
+      "spectral_parameter_coefficients_N2_N_1": [
+        3,
+        6,
+        -9
+      ]
+    },
+    "4": {
+      "cover_coefficients_N2_N_1": [
+        5,
+        8,
+        -9
+      ],
+      "regular_stratum_coefficients_N2_N_1": [
+        5,
+        4,
+        -9
+      ],
+      "spectral_parameter_coefficients_N2_N_1": [
+        1,
+        8,
+        -9
+      ]
+    }
+  },
+  "rank_scope": "Every integer N >= 400",
+  "scope": "Exact scalar constants, symbolic dimension coefficients and rank powers only. No BFSS eigenvalue calculation; the cap-free cover, spectral observer and current transfer are analytical theorems in work/commuting-pair-spatial-exclusion.md.",
+  "status": "passed"
+}

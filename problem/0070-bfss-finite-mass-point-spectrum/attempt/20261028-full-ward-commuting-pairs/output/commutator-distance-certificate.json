@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "arithmetic": "fractions.Fraction; no floating-point operations",
+  "check_count": 6,
+  "successful_assertions": 4939,
+  "matrix_cases": 165,
+  "shift_intervals": 707,
+  "checks": [
+    {
+      "name": "optimal_width_identity",
+      "status": "passed",
+      "detail": "Exact polynomial identity for u^2+2/u>=3 at every positive u."
+    },
+    {
+      "name": "dimension_free_distance_constant",
+      "status": "passed",
+      "detail": "The squared cubed-distance coefficient is exactly 27/32<1."
+    },
+    {
+      "name": "physical_native_normalization",
+      "status": "passed",
+      "detail": "sqrt(n)/s_n^2=n^(5/6)/(n^2-1), with s_n^2=(n^2-1)n^(-1/3)."
+    },
+    {
+      "name": "certified_width_and_source_calibration",
+      "status": "passed",
+      "detail": "Checks both inner thresholds, observer subtraction and parent exponents."
+    },
+    {
+      "name": "rational_spectral_bin_construction",
+      "status": "passed",
+      "detail": "165 matrix/width cases, 707 exact shift intervals; 4926 successful assertions."
+    },
+    {
+      "name": "paired_condition_is_not_total_potential_smallness",
+      "status": "passed",
+      "detail": "A zero first spatial direction coexists with a nonzero Pauli commutator."
+    }
+  ],
+  "scope": "Exact certificates for work/algebraic-commutator-observation.md; finite matrix tests do not replace the universal analytic proof."
+}
