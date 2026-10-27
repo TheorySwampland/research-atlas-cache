@@ -43,3 +43,8 @@ The low-type Chern repair does not restore a positive-cube implication: the new 
 ## Write boundary
 
 Only this attempt directory is submitted to `ACACIA0047/research-cache`. The source repository, the cache problem statement, other attempts and the problem registry are unchanged. Full proofs and exact scope are retained in the individual notes; their new deductions remain pending independent mathematical review.
+
+
+## Third continuation
+
+Coprime-incidence connectedness and smooth-support conormal filtration are recorded in [tangent-coprime-incidence.md](tangent-coprime-incidence.md) and [tangent-conormal-filtration.md](tangent-conormal-filtration.md). They use only the pinned source's actual nodal kernel, the previously published tangent graph and polarization package, elementary finite separable field-degree arguments, and coherent-sheaf filtration on rational support. Their new conclusions are conditional and pending independent review; the source repo remains read-only.

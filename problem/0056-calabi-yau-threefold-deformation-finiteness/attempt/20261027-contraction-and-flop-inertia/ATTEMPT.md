@@ -79,3 +79,14 @@ The previously withdrawn universal negative-prime shortcuts remain conditional. 
 See [source.md](source.md) for the pinned source, authority boundary and continuation record. The relevant primary inputs were read at their theorem statements: Wilson's type-I flop formulas, the genus-zero curve classification, normalization duality, the canonical-curve dichotomy, Rees' multiplicity criterion and the ADE quadratic/cubic-jet list. New argument chains and endpoint hypotheses were checked during integration; this is not an independent audit of the source corpus or independent certification of the new mathematics.
 
 Artifact checks cover the new files' local links, pinned source paths, mathematical delimiters, control characters, final newlines and whitespace. Only this attempt directory is submitted.
+
+
+## Third continuation: coprime incidence and conormal filtration
+
+The 2026-10-28 third batch adds [coprime-incidence connectedness](tangent-coprime-incidence.md) and [conormal filtration](tangent-conormal-filtration.md).
+
+For the actual geometric generic tangent curve with Stein degree d, any horizontal exceptional support component of incidence degree r coprime to d forces numerical r(d−1)-connectedness. The mechanism is field-theoretic: the incidence field and the Stein constant field are linearly disjoint, so all d geometric components meet at each of the r incidence points. This closes d=2 when r is odd and at least three without requiring graph normality.
+
+For a smooth rational reduced support with globally generated conormal (the (-1,-1) or (0,-2) normal type), the full I_D-adic filtration gives b_i≥m_i+2 in the generically noncurvilinear case, where m_i is the generic transverse length. Combined with 2b_i=m_i r_i, the Hessian degrees and h⁰(N_B)≤3, this forces r_i=3 or 4. If r_i=3, necessarily m_i=4 or 6 and b_i=6 or 9. If every connected support has one of the two globally generated conormal types and one noncurvilinear support has r=3, the earlier bounded/fibered conclusion follows. The residual smooth-support case of interest is r=4 with nonordinary (0,-2) normal type; positive-summand normals and reducible supports remain separate.
+
+These are conditional results in the fixed actual-kernel sector, not a universal CY3 deformation-finiteness solution. Earlier proof boundaries, including the unknown higher-type type-III conductor budget and Euler-neutral marked flop directions, remain unchanged.
