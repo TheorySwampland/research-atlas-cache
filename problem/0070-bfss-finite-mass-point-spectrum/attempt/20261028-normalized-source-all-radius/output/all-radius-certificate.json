@@ -1,0 +1,211 @@
+{
+  "analytical_inputs": {
+    "bounded_right_action_observer_commit": "4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e",
+    "finite_rank_pair_cover_commit": "cba923a5636356a5f0438e3a6fdda3e0636e457b",
+    "original_source_commit": "104716666422a5bb310d009b335baf713fea58a5"
+  },
+  "arithmetic": "Python standard-library Fraction; no floating point",
+  "check_count": 42,
+  "checks": {
+    "Dirichlet_gap_energy_power": {
+      "exact_value": "1/1",
+      "passed": true
+    },
+    "Dirichlet_gap_radius_power_cancellation": {
+      "exact_value": "0/1",
+      "passed": true
+    },
+    "a_below_19_over_k": {
+      "passed": true,
+      "strict_positive_margin": "12953519/15839901"
+    },
+    "actual_compact_response_2alpha_beta_below_one": {
+      "passed": true,
+      "strict_positive_margin": "62713703/392"
+    },
+    "actual_current_compact_error_constant": {
+      "exact_value": "640/1",
+      "passed": true
+    },
+    "actual_current_total_energy_constant": {
+      "exact_value": "160/1",
+      "passed": true
+    },
+    "b_below_10_over_k": {
+      "passed": true,
+      "strict_positive_margin": "10/11"
+    },
+    "child_hard_commutator_square_coefficient": {
+      "exact_value": "8/1",
+      "passed": true
+    },
+    "child_hard_energy_coefficient": {
+      "exact_value": "2/1",
+      "passed": true
+    },
+    "combined_mass_gradient_constant_below800": {
+      "passed": true,
+      "strict_positive_margin": "40/3"
+    },
+    "exact_response_weighted_constant": {
+      "exact_value": "80/3",
+      "passed": true
+    },
+    "fixed_onset_theta_N_power": {
+      "exact_value": "-5/2",
+      "passed": true
+    },
+    "form_high_energy_constant": {
+      "exact_value": "40/1",
+      "passed": true
+    },
+    "form_low_mass_constant": {
+      "exact_value": "160/3",
+      "passed": true
+    },
+    "high_energy_integral_test_constant": {
+      "exact_value": "2/1",
+      "passed": true
+    },
+    "high_spectral_split_energy_factor": {
+      "exact_value": "4/1",
+      "passed": true
+    },
+    "k1_complete_codimension_polynomial": {
+      "coefficients_n2_n_1": [
+        "1/1",
+        "-2/1",
+        "-81/1"
+      ],
+      "passed": true
+    },
+    "k1_full_tube_inside_ball2R": {
+      "passed": true,
+      "strict_positive_margin": "281474976710651/1407374883553280"
+    },
+    "k1_gamma_lower_polynomial_degree0": {
+      "passed": true,
+      "strict_positive_margin": "71999/1"
+    },
+    "k1_gamma_lower_polynomial_degree1": {
+      "passed": true,
+      "strict_positive_margin": "600/1"
+    },
+    "k1_gamma_lower_polynomial_degree2": {
+      "passed": true,
+      "strict_positive_margin": "1/1"
+    },
+    "k1_gradient_dyadic_exponent_at_most_minus6": {
+      "nonnegative_margin": "0/1",
+      "passed": true
+    },
+    "k1_theta_gradient_exponent_positive": {
+      "passed": true,
+      "strict_positive_margin": "159117/159119"
+    },
+    "k4_complete_codimension_polynomial": {
+      "coefficients_n2_n_1": [
+        "4/1",
+        "-8/1",
+        "-81/1"
+      ],
+      "passed": true
+    },
+    "k4_full_tube_inside_ball2R": {
+      "passed": true,
+      "strict_positive_margin": "399/2000"
+    },
+    "k4_gamma_lower_polynomial_degree0": {
+      "passed": true,
+      "strict_positive_margin": "312296/1"
+    },
+    "k4_gamma_lower_polynomial_degree1": {
+      "passed": true,
+      "strict_positive_margin": "2400/1"
+    },
+    "k4_gamma_lower_polynomial_degree2": {
+      "passed": true,
+      "strict_positive_margin": "4/1"
+    },
+    "k4_gradient_dyadic_exponent_at_most_minus6": {
+      "nonnegative_margin": "87/2",
+      "passed": true
+    },
+    "k4_theta_gradient_exponent_positive": {
+      "passed": true,
+      "strict_positive_margin": "636717/636719"
+    },
+    "low_spectral_split_factor": {
+      "exact_value": "16/3",
+      "passed": true
+    },
+    "observer_log_dyadic_index_coefficient": {
+      "exact_value": "9/1",
+      "passed": true
+    },
+    "observer_log_energy_scale_coefficient": {
+      "exact_value": "9/2",
+      "passed": true
+    },
+    "observer_log_radius_coefficient": {
+      "exact_value": "18/1",
+      "passed": true
+    },
+    "paid_dyadic_decay_after_entropy_cancellation": {
+      "exact_value": "64/1",
+      "passed": true
+    },
+    "relative_current_compact_error_power": {
+      "exact_value": "-3/2",
+      "passed": true
+    },
+    "relative_current_energy_power": {
+      "exact_value": "-1/2",
+      "passed": true
+    },
+    "sqrt2_below_three_halves_squared": {
+      "passed": true,
+      "strict_positive_margin": "1/4"
+    },
+    "u_below_5_over_k": {
+      "passed": true,
+      "strict_positive_margin": "5/11"
+    },
+    "weighted_gradient_constant_before_rounding": {
+      "exact_value": "760/1",
+      "passed": true
+    },
+    "weighted_gradient_series_below_two": {
+      "passed": true,
+      "strict_positive_margin": "62/63"
+    },
+    "weighted_low_series_below_two": {
+      "passed": true,
+      "strict_positive_margin": "4611686018427387902/4611686018427387903"
+    }
+  },
+  "parameter_scope": "k in {1,4}; energy scale >=1; 0<theta<=1",
+  "polynomial_certificates": {
+    "1": {
+      "coefficients_x2_x_1": [
+        "1/1",
+        "600/1",
+        "71999/1"
+      ],
+      "polynomial": "100*gamma*d-99*k*d",
+      "variable": "x=n-400 >=0"
+    },
+    "4": {
+      "coefficients_x2_x_1": [
+        "4/1",
+        "2400/1",
+        "312296/1"
+      ],
+      "polynomial": "100*gamma*d-99*k*d",
+      "variable": "x=n-400 >=0"
+    }
+  },
+  "rank_scope": "All integers n>=400, by polynomial positivity in n-400",
+  "scope": "Exact algebraic constants and all-rank coefficient inequalities. This does not replace the analytical cover, spectral split, physical source or weak-current arguments. No matrix examples or rank scans are performed.",
+  "status": "passed"
+}

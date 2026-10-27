@@ -1,0 +1,216 @@
+{
+  "status": "PASS",
+  "scope": "work/norm-capture.md",
+  "checks_count": 24,
+  "checks": [
+    {
+      "name": "external_floor_power",
+      "status": "PASS",
+      "statement": "The preceding paid floor is R>=K*N^(409/14).",
+      "exact_value": "409/14"
+    },
+    {
+      "name": "capture_energy_term",
+      "status": "PASS",
+      "statement": "N^(11/2)*q^2/R costs K^-1*N^(-173/7).",
+      "exact_value": "-173/7"
+    },
+    {
+      "name": "capture_first_mass_term",
+      "status": "PASS",
+      "statement": "N^(11/2)/R costs K^-1*N^(-166/7).",
+      "exact_value": "-166/7"
+    },
+    {
+      "name": "capture_second_mass_term",
+      "status": "PASS",
+      "statement": "N^11/R^2 costs K^-2*N^(-332/7).",
+      "exact_value": "-332/7"
+    },
+    {
+      "name": "capture_third_mass_term",
+      "status": "PASS",
+      "statement": "N^(83/2)/R^3 costs K^-3*N^(-323/7).",
+      "exact_value": "-323/7"
+    },
+    {
+      "name": "dominant_capture_term",
+      "status": "PASS",
+      "statement": "All capture terms are bounded by a constant times K^-1*N^(-166/7).",
+      "exact_comparisons": [
+        "-173/7 <= -166/7",
+        "-332/7 <= -166/7",
+        "-323/7 <= -166/7",
+        "-2 <= -1",
+        "-3 <= -1"
+      ],
+      "assumptions": [
+        "N>=1",
+        "K>=1"
+      ]
+    },
+    {
+      "name": "first_source_term",
+      "status": "PASS",
+      "statement": "The first source term is K^(-7/4)*N^(-97/4).",
+      "exact_value": "-97/4"
+    },
+    {
+      "name": "second_source_term",
+      "status": "PASS",
+      "statement": "The second source term is K^-1*N^(-123/7).",
+      "exact_value": "-123/7"
+    },
+    {
+      "name": "source_second_term_dominates",
+      "status": "PASS",
+      "statement": "The second source term controls the total source at this floor.",
+      "exact_comparisons": [
+        "-97/4 <= -123/7",
+        "-7/4 <= -1"
+      ],
+      "assumptions": [
+        "N>=1",
+        "K>=1"
+      ]
+    },
+    {
+      "name": "spectral_norm_tail",
+      "status": "PASS",
+      "statement": "The high-sector norm costs K^(-3/2)*N^(-435/14).",
+      "exact_value": "-435/14"
+    },
+    {
+      "name": "orthogonal_squared_loss",
+      "status": "PASS",
+      "statement": "Orthogonality makes the squared-norm loss K^-3*N^(-435/7).",
+      "exact_value": "-435/7"
+    },
+    {
+      "name": "scalar_gate_squared_norm_loss",
+      "status": "PASS",
+      "statement": "The gate's squared-norm loss is O(zeta^2)=O(K^-2*N^-40).",
+      "exact_value": "-40"
+    },
+    {
+      "name": "subsequent_losses_below_capture",
+      "status": "PASS",
+      "statement": "Both later norm losses are smaller than the original forest-capture debit.",
+      "exact_comparisons": [
+        "-435/7 <= -166/7",
+        "-40 <= -166/7",
+        "-3 <= -1",
+        "-2 <= -1"
+      ],
+      "assumptions": [
+        "N>=1",
+        "K>=1"
+      ]
+    },
+    {
+      "name": "scalar_gate_loss_factorization",
+      "status": "PASS",
+      "statement": "2(1-x)-(1-x^2)=(1-x)^2>=0 for a scalar contraction x.",
+      "cleared_polynomial_residual": "0"
+    },
+    {
+      "name": "safe_normalization_square",
+      "status": "PASS",
+      "statement": "Delta<=1/2 gives mu^-2<=2 and mu^-1<=sqrt(2).",
+      "exact_value": "2"
+    },
+    {
+      "name": "normalization_inverse_loss",
+      "status": "PASS",
+      "statement": "After multiplying by 1-d: 2d-d/(1-d)=d(1-2d)/(1-d)>=0 for 0<=d<=1/2.",
+      "cleared_polynomial_residual": "0"
+    },
+    {
+      "name": "normalized_relative_charge",
+      "status": "PASS",
+      "statement": "Division by q~N^-1/2 gives relative charge residual K^-1*N^(-239/14).",
+      "exact_value": "-239/14"
+    },
+    {
+      "name": "graph_absolute_residual",
+      "status": "PASS",
+      "statement": "The prior Hamiltonian residual is K^-1/2*N^(-57/14).",
+      "exact_value": "-57/14"
+    },
+    {
+      "name": "normalized_relative_Hamiltonian",
+      "status": "PASS",
+      "statement": "Division by q^2~N^-1 gives relative Hamiltonian residual K^-1/2*N^(-43/14).",
+      "exact_value": "-43/14"
+    },
+    {
+      "name": "Rayleigh_quadratic_bound",
+      "status": "PASS",
+      "statement": "(q+e)^2-q^2=2qe+e^2, after Cauchy--Schwarz on the actual cross term.",
+      "cleared_polynomial_residual": "0"
+    },
+    {
+      "name": "Rayleigh_relative_quadratic_term_is_smaller",
+      "status": "PASS",
+      "statement": "The squared relative source term is bounded by the linear relative source term.",
+      "exact_comparisons": [
+        "-239/7 <= -239/14",
+        "-2 <= -1"
+      ],
+      "assumptions": [
+        "N>=1",
+        "K>=1"
+      ]
+    },
+    {
+      "name": "homogeneous_current_normalization",
+      "status": "PASS",
+      "statement": "Clearing 1-d: ((1/3+e)/(1-d)-1/3)*(1-d)=e+d/3.",
+      "cleared_polynomial_residual": "0"
+    },
+    {
+      "name": "canonical_mass_residual",
+      "status": "PASS",
+      "statement": "Multiplication by 2N gives the same mass-scaled residual exponent as division by q^2.",
+      "exact_value": "-43/14"
+    },
+    {
+      "name": "canonical_mass_spectral_probability",
+      "status": "PASS",
+      "statement": "Chebyshev for the spectral measure gives K^-1*w^-2*N^(-43/7).",
+      "exact_value": "-43/7"
+    }
+  ],
+  "non_tested_analytic_inputs_count": 4,
+  "non_tested_analytic_inputs": [
+    {
+      "name": "original_all_form_forest_capture",
+      "source": "source@104716666422a5bb310d009b335baf713fea58a5/work/adaptive-forest-frame.md (15)",
+      "scope": "The original complete adaptive forest map, including all stopped physical cores and centers."
+    },
+    {
+      "name": "same_actual_forest_map",
+      "sources": [
+        "forest-physical-current.md",
+        "recursive-eigenstate-source.md (1)-(3)",
+        "stopped-soft-current-cancellation.md (19)"
+      ],
+      "scope": "Corrections change the retained equation or observables, not the analysis map."
+    },
+    {
+      "name": "preceding_graph_source_and_joint_support",
+      "source": "research-cache@cba923a5636356a5f0438e3a6fdda3e0636e457b/work/graph-source-regularization.md",
+      "scope": "The spectral projection is applied before the own-child smooth graph-gate product; no commutation is presumed."
+    },
+    {
+      "name": "current_homogeneity_and_spectral_theorem",
+      "scope": "Actual signed weak current is quadratic; the spectral observation does not apply a new support-destroying projection."
+    }
+  ],
+  "policy": {
+    "rank_scans": false,
+    "matrix_examples": false,
+    "numeric_physics": false,
+    "proof_scope": "Exact-witness conditional normalized canonical graph source, with all physical sectors retained."
+  }
+}

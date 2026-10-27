@@ -1,0 +1,280 @@
+{
+  "status": "PASS",
+  "scope": "work/natural-mass-window-source.md",
+  "checks_count": 18,
+  "checks": [
+    {
+      "name": "external_floor",
+      "status": "PASS",
+      "meaning": "The selected external floor is at least G*N^(255/14).",
+      "actual": "255/14"
+    },
+    {
+      "name": "both_source_terms",
+      "status": "PASS",
+      "meaning": "Both original residual terms survive substitution.",
+      "actual": [
+        "-7/4",
+        "-5",
+        "-1",
+        "-46/7"
+      ]
+    },
+    {
+      "name": "source_uniform_bound",
+      "status": "PASS",
+      "meaning": "Each source term is bounded by G^-1*N^-5, with no rank upper bound for G.",
+      "assumptions": [
+        "G >= 1",
+        "N >= 1"
+      ],
+      "monomial_powers": [
+        [
+          "-7/4",
+          "-5"
+        ],
+        [
+          "-1",
+          "-46/7"
+        ]
+      ],
+      "majorant_powers": [
+        "-1",
+        "-5"
+      ]
+    },
+    {
+      "name": "capture_exponents",
+      "status": "PASS",
+      "meaning": "The energy term and all three original forest norm terms are retained.",
+      "actual": [
+        "-96/7",
+        "-89/7",
+        "-178/7",
+        "-92/7"
+      ]
+    },
+    {
+      "name": "capture_uniform_bound",
+      "status": "PASS",
+      "meaning": "The first mass term controls the forest defect.",
+      "assumptions": [
+        "G >= 1",
+        "N >= 1"
+      ],
+      "monomial_powers": [
+        [
+          "-1",
+          "-96/7"
+        ],
+        [
+          "-1",
+          "-89/7"
+        ],
+        [
+          "-2",
+          "-178/7"
+        ],
+        [
+          "-3",
+          "-92/7"
+        ]
+      ],
+      "majorant_powers": [
+        "-1",
+        "-89/7"
+      ]
+    },
+    {
+      "name": "first_order_relative_residual",
+      "status": "PASS",
+      "meaning": "Division by q gives the normalized charge scale.",
+      "actual": [
+        "-1",
+        "-9/2"
+      ]
+    },
+    {
+      "name": "natural_window_H_residual",
+      "status": "PASS",
+      "meaning": "A cutoff comparable to q^2 costs q*r, not a growing power of N.",
+      "actual": [
+        "-1",
+        "-11/2"
+      ]
+    },
+    {
+      "name": "Hamiltonian_relative_residual",
+      "status": "PASS",
+      "meaning": "Division of q*r by q^2 recovers r/q.",
+      "actual": [
+        "-1",
+        "-9/2"
+      ]
+    },
+    {
+      "name": "gate_charge_paid",
+      "status": "PASS",
+      "meaning": "The gate's zeta*q charge error is smaller than the complete source.",
+      "assumptions": [
+        "G >= 1",
+        "N >= 1"
+      ],
+      "monomial_powers": [
+        [
+          "-1",
+          "-13/2"
+        ]
+      ],
+      "majorant_powers": [
+        "-1",
+        "-5"
+      ]
+    },
+    {
+      "name": "gate_Hamiltonian_paid",
+      "status": "PASS",
+      "meaning": "The gate's zeta/q^2 error is smaller than the relative graph-source bound.",
+      "assumptions": [
+        "G >= 1",
+        "N >= 1"
+      ],
+      "monomial_powers": [
+        [
+          "-1",
+          "-5"
+        ]
+      ],
+      "majorant_powers": [
+        "-1",
+        "-9/2"
+      ]
+    },
+    {
+      "name": "bare_and_soft_current_terms",
+      "status": "PASS",
+      "meaning": "The bounded soft term costs S*r/q^2 and dominates the charge-scale bare debit.",
+      "actual": [
+        "0",
+        "-9/2",
+        "0",
+        "-4"
+      ]
+    },
+    {
+      "name": "spectral_current_transfer",
+      "status": "PASS",
+      "meaning": "The complete spectral current change is O(q*N^-4).",
+      "assumptions": [
+        "G >= 1",
+        "N >= 1"
+      ],
+      "monomial_powers": [
+        [
+          "0",
+          "-9/2"
+        ],
+        [
+          "0",
+          "-4"
+        ]
+      ],
+      "majorant_powers": [
+        "0",
+        "-4"
+      ]
+    },
+    {
+      "name": "gate_current_terms",
+      "status": "PASS",
+      "meaning": "The soft gate debit uses its quadratic norm error.",
+      "actual": [
+        "0",
+        "-6",
+        "-1",
+        "-23/2"
+      ]
+    },
+    {
+      "name": "gate_current_transfer",
+      "status": "PASS",
+      "meaning": "The gate current debit is smaller than the spectral debit.",
+      "assumptions": [
+        "G >= 1",
+        "N >= 1"
+      ],
+      "monomial_powers": [
+        [
+          "0",
+          "-6"
+        ],
+        [
+          "-1",
+          "-23/2"
+        ]
+      ],
+      "majorant_powers": [
+        "0",
+        "-6"
+      ]
+    },
+    {
+      "name": "orthogonal_spectral_loss",
+      "status": "PASS",
+      "meaning": "The orthogonal squared-norm loss is r^2/\u039b.",
+      "actual": [
+        "-2",
+        "-9"
+      ]
+    },
+    {
+      "name": "gate_norm_loss",
+      "status": "PASS",
+      "meaning": "The norm-squared loss is O(zeta^2), not O(zeta).",
+      "actual": [
+        "-2",
+        "-12"
+      ]
+    },
+    {
+      "name": "gate_norm_loss_paid",
+      "status": "PASS",
+      "meaning": "The displayed total norm defect needs only the forest and spectral terms.",
+      "assumptions": [
+        "G >= 1",
+        "N >= 1"
+      ],
+      "monomial_powers": [
+        [
+          "-2",
+          "-12"
+        ]
+      ],
+      "majorant_powers": [
+        "-2",
+        "-9"
+      ]
+    },
+    {
+      "name": "post_gate_leakage_probability",
+      "status": "PASS",
+      "meaning": "The high-window mass after gating is the square of O(zeta^2).",
+      "actual": [
+        "-4",
+        "-24"
+      ]
+    }
+  ],
+  "non_tested_analytic_inputs_count": 6,
+  "non_tested_analytic_inputs": [
+    "The complete canonical forest source and its admissible external-floor enlargement.",
+    "The fixed-rank signed charge-scale bilinear curvature envelope, including spectator tensoring.",
+    "The bounded compact-soft curvature operator for the actual ordinary hard projections.",
+    "The all-form near-isometric capture of the same full forest.",
+    "Strong spectral commutation and the spectral theorem for the physical canonical charges.",
+    "The previously proved smooth own-child product gate on the total Hamiltonian graph."
+  ],
+  "rank_scans": false,
+  "matrix_examples": false,
+  "numeric_physics": false
+}
