@@ -555,3 +555,8 @@ For a proportional source, the common vector obeys the stronger two-layer thresh
 ## Fifth-batch follow-up
 
 The [rank-profile and large-subspace theorem](pencil-rank-profile.md) strengthens these exclusions using affine fibers of the actual source. Common kernels must satisfy $r_{\rm rest}<\rho/4$ and $r_{\rm rest}<r_{\rm crit}/3$; the entire noncritical source has no common kernel. A critical border-rank cylinder is excluded with arbitrary other components, and three large noncritical coordinate subspaces are detected by every member of the actual pencil. These new statements retain the same base image and complement the whole-source border-rank bounds above.
+
+
+## Sixth-batch continuation
+
+The [ordered Gram theorem](pencil-ordered-gram.md) now proves complete vanishing of the actual common constant kernel and detects the full noncritical source in every pencil direction. Thus the common-kernel exclusions in this note are superseded by that stronger theorem. The full-source evaluation-rank floor remains an input to its quantitative codimension bound; whole-pencil border-rank restrictions remain available for the independent critical-pair problem.

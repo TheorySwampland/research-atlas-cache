@@ -215,9 +215,9 @@ The identity (10) is the original four-coefficient Euler characteristic on dimen
 
 ## Scope and next obligation
 
-The base block $C$ is now proved generically injective. The remaining unknown is a genuinely coupled property of the two independent coefficient layers after quotienting by its shared image.
+The base block $C$ is proved generically injective. The [sixth-batch ordered Gram theorem](pencil-ordered-gram.md) now also proves injectivity of the full actual two-row common-kernel tensor and detects the entire noncritical source in every pencil direction. The independent degree-one branch remains open.
 
 The obstruction above is to the sufficient inequality $\alpha+\beta<1$, not to injectivity of (2) or (3). Both residual maps may still be injective for generic actual coefficients. Their positive source-target dimension margins remain valid. There is no contradiction between those margins and (7)--(11): the exterior coefficient space is constrained, and one isolated even channel has as many degree-one source directions as effective coefficient directions.
 
-A future argument must use information discarded by these scalar Gram bounds, such as the detailed multiplication structure, the incidence of actual two-plane evaluation images, or a controlled normal deformation of a concrete pencil. Neither a new actual pencil witness nor a proof of the required rank-stratum inequalities was obtained in this focused continuation.
+The later ordered argument uses information discarded by this scalar estimate: the exact projection of a full coefficient kernel onto one block has codimension equal to the additional evaluation rank. It works with the actual shared base and does not change any inequality proved above. After that advance, only the independent critical-pair degree-one test remains; no complete degree-one pencil witness is claimed.
 

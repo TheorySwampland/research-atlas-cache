@@ -226,3 +226,8 @@ $$
 For odd $p$, every first normal map at this split is zero, so (15) in particular forces every full actual second Schur map to be singular, even when both clusters move. For even $p$, the statement concerns the complete first- and second-order elimination, including the already nonzero first-normal part. These are restrictions inside the actual projected-power weight family; no claim is made for arbitrary primitive-multiplier perturbations.
 
 The [exact generic B-direction second-normal rank](weighted-lowering-generic.md) is consistent with this obstruction and improves the rank bound. A mixed-cluster second-normal calculation can improve it further, but (13) proves that bounded-order completion at this original collision split cannot be a uniform strategy. A full determinant argument from this split needs control of higher orders growing with $p$, or a different analytic witness.
+
+
+## Sixth-batch all-order continuation
+
+The [all-order cluster reduction](projected-power-all-order-cluster.md) now gives complete actual kernel equations at an arbitrary equal-weight cluster and an explicit Lefschetz spectral filter. It also derives the entire quadratic splitting of a single pair collision. A separate supercritical theorem proves the raw cross multiplier injective; the old-image quotient and the critical diagonal ranks remain unproved. The original matrix's quadratic dependence does not bound the order of its Schur complement, and the Smith-exponent obstruction in this note is unchanged.

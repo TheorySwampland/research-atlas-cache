@@ -1,6 +1,6 @@
-# Continuation after the fifth batch
+# Continuation after the sixth batch
 
-Updated: 2026-10-28 (Asia/Shanghai). The full all-odd-$q$, all-$N$ RC proposition remains unresolved. No new complete RC parameter range is claimed. This handoff identifies the remaining actual maps after the fifth batch, including a new restriction on the order of any collision-based determinant proof.
+Updated: 2026-10-28 (Asia/Shanghai). The full all-odd-$q$, all-$N$ RC proposition remains unresolved. No new complete RC parameter range is claimed. This handoff identifies the actual maps remaining after complete common-constant detection, full noncritical elimination, subdiscriminant-monomial independence, and an exact all-order collision reduction.
 
 ## 1. Actual four-coefficient levelness
 
@@ -24,34 +24,57 @@ P_1=Y_b\oplus Y_c\oplus E
 =(\Lambda^{2s-1}W)^2\oplus\Lambda^{2s-2}W.
 $$
 
-The [fifth-batch rank-profile theorem](pencil-rank-profile.md) now gives the following restrictions on a common source $u=(a,v)$.
-
-- If $r_0,r_1$ are the two coefficient-evaluation ranks and $\rho$ the rank of their combined image, every surviving nonzero common kernel has $r_1<\rho/4$ and $r_1<r_0/3$.
-- The entire $P_1$ contains no common kernel. Its border rank is unrestricted.
-- For a critical closed cone $X\subset P_0$, the actual common-kernel bad locus for $X\oplus P_1$ has codimension at least $\varepsilon_s\mathcal R_s-\dim X+1$, where $\varepsilon_s>5/6$.
-- In particular, the critical atom cone of border rank up to $J_s=\lfloor5\mathcal R_s/(6g_s)\rfloor$ is excluded with arbitrary $P_1$ components. Here $\mathcal R_s=4^{s-1}\operatorname{Cat}_{s+2}/s$ and $g_s=6s^2+5s+1$.
-
-The [preceding whole-source border-rank exclusions](pencil-source-border.md) still apply and are complementary to these cylinder exclusions.
-
-For every member of the same generic actual pencil, the new theorem also proves injection on each of
+The [sixth-batch ordered-Gram theorem](pencil-ordered-gram.md) proves both of the following on a common nonempty open of the actual triple coefficient space:
 
 $$
-Y_b\oplus Y_c,\qquad Y_b\oplus E,\qquad Y_c\oplus E.
+\ker A\cap\ker B=0\quad\text{on all of }P,
 $$
 
-Thus an independent degree-one kernel source plane $H$ must avoid all three subspaces. If $H\subset P_1$, its projections to the three individual slots must all have rank two. These are restrictions on the complete source plane, not only on one chosen basis.
+$$
+\ker(\lambda A+\mu B)\cap P_1=0
+\quad\text{for every }[\lambda:\mu]\in\mathbb P^1.
+$$
 
-### Next actual-pencil target
+There is a nonempty open of fixed base values over which generic actual first-layer pairs satisfy both conclusions. The same base is retained in all directions. The first theorem's bad-locus codimension, within the base-injection open, is strictly larger than $3\mathcal R_s/22+1$, where $\mathcal R_s=4^{s-1}\operatorname{Cat}_{s+2}/s$.
 
-The remaining sources are now more specific: common kernels must be critical-dominated in evaluation rank and avoid the proved critical secant cones; independent source planes must obey the coordinate and whole-pencil border-rank exclusions.
+The new ordered rank-stratum bound is
 
-The new affine-fiber argument is useful beyond its present constants. For fixed noncritical component, projection of the full coefficient kernel to the critical coefficient space has exact codimension $\rho-r_1$; with the critical component fixed, the converse codimension is $\rho-r_0$. Any stronger critical rank-stratum estimate can be combined with these formulas while keeping the actual shared base.
+$$
+\dim Y_\rho\le
+\max\{\alpha_1+\beta_1,\alpha_2+\beta_1+\beta_2\}\rho.
+$$
 
-A next successful argument must exclude the remaining critical-dominated strata, or control the independent-plane equation rank $2e-h$ from the original line note on these reduced source classes. The current results do not prove that every remaining plane intersects a detected cone or coordinate subspace.
+It comes from the exact projected coefficient-kernel codimension $\rho-r_2$ in a source fiber. The actual common-kernel tensor has this maximum below $41/44$. The actual joint tensor on $Z\oplus P_1$ has both thresholds below one, with bad codimension greater than one to cover the projective pencil parameter.
 
-The full-source [scalar Gram obstruction](line-pencil-gram-obstruction.md) remains valid. The new positive Gram bounds apply to specified restricted or joint tensors and do not contradict it.
+The preceding [common-source rank profiles](pencil-rank-profile.md) and [common-source border-rank exclusions](pencil-source-border.md) are superseded by complete vanishing. Their evaluation-rank floors and independent-plane whole-pencil restrictions remain available. The former three-coordinate noncritical theorem is now subsumed by the entire $P_1$ statement.
 
-The separate bundle route still requires no divisorial rank failure and actual slope semistability; neither hypothesis is proved. Even local four-coefficient levelness would need the inherited primitive-separation and remaining global coefficient, incidence, normal-variation and propagation obligations before it could be promoted to full RC.
+### The exact remaining actual-pencil target
+
+Set $\bar T=T/CZ$, $r=\dim\bar T$, $p_1=\dim P_1$, and $k=\dim P_0$. The second theorem gives
+
+$$
+0\longrightarrow P_1\mathcal O
+\longrightarrow\bar T\mathcal O(1)
+\longrightarrow\mathcal Q\longrightarrow0,
+\qquad
+\operatorname{rk}\mathcal Q=r-p_1,\quad\deg\mathcal Q=r.
+$$
+
+The full pencil kernel sheaf is canonically the kernel of the actual induced map $P_0\mathcal O\to\mathcal Q$. The next required theorem is
+
+$$
+\boxed{
+P_0\otimes H^0(\mathcal O(1))
+\longrightarrow H^0(\mathcal Q(1))
+\text{ is injective}.
+}
+$$
+
+Its source and target dimensions are $2k$ and $3r-2p_1$. The known positive margin is $3r-2\dim P$. Any nonzero kernel must have two linearly independent critical-even source coefficients. There is no remaining common-constant branch, and no polynomial kernel can have all coefficients in $P_1$.
+
+The bundle $\mathcal Q$ is determined by the actual base and noncritical first layers. The critical first-layer slots remain independent parameters, but their multiplication map into $\mathcal Q$ has not been shown general or injective. Neither a semistability assumption nor an arbitrary-matrix substitution is justified. The [scalar Gram obstruction](line-pencil-gram-obstruction.md) for the degree-one critical channel remains valid.
+
+The separate global bundle route still requires no divisorial rank failure and actual slope semistability. Even four-coefficient levelness would retain the inherited primitive-separation and further global coefficient, incidence, normal-variation and propagation obligations before implying full RC.
 
 ## 2. Projected powers: exact factors now available
 
@@ -134,6 +157,36 @@ Here $M_{AB}$ is the coefficient of the product of the two parameters. The formu
 
 The decisive choices are therefore an all-order mechanism controlling the residual formal exponents, or a different analytic full-rank witness that avoids this high-order collision. The source's separate pair-collision map has a different order calculation and is not covered by this obstruction.
 
+### New all-order blocks and the double-collision target
+
+The [all-order collision note](projected-power-all-order-cluster.md) now gives a finite exact kernel system for an arbitrary equal-weight A cluster, with all B weights free. Its constant A-degree coefficient is the explicit filter
+
+$$
+h_0=S_{a,p}(W_B^p),\qquad
+S_{a,p}|_{L_B^tP_{p-t}(B)}
+=\frac{a_{\underline t}}{(p+1)_t}\,\mathrm{id}.
+$$
+
+The note specifies every source $E_i$, target $F_i$, primitive lift and product row. For $a=p$, the filter is invertible and positive, but maximal rank of the resulting multiplication blocks remains unknown. No equality between their full kernels and the fifth-batch second-normal residual is asserted.
+
+A separate theorem now proves generic projected-power multiplication injection for $P_q(T_N)\to(T_N)_{2q}$ whenever $N\ge3q$, by a uniform two-cluster same-sign argument. The critical case $N=3q-1$ is the unresolved determinant problem.
+
+For a single pair collision, the entire splitting family with weights $\pm\varepsilon$ is quadratic:
+
+$$
+h(\varepsilon)=h^{(0)}+\varepsilon p(z_1-z_2)G+\varepsilon^2h^{(2)},
+\qquad G=\pi_{p-1}^B(W_B^{p-1}),\quad |B|=3p-3.
+$$
+
+All three terms and both cross blocks are explicit. The supercritical theorem proves the unquotiented cross multiplication by $G$ injective for generic B weights. The precise next test is: at the generic collision, prove the even diagonal block $M_+$ injective, the odd block $M_-$ surjective, and
+
+$$
+\ker M_-\longrightarrow\operatorname{coker}M_+,
+\qquad\beta\longmapsto[-pL_A^2G\beta]
+$$
+
+an isomorphism. Under the inherited Vandermonde determinant identity, these three statements together are equivalent to $c_p\ne0$. The quotient after the old even image is essential and remains unproved. A quadratic original matrix may still have a higher-order Schur expansion; this route does not bypass that issue merely by truncating the original entries.
+
 ## 3. The fixed rectangle operator
 
 The [resultant reduction](projected-power-rectangle-operator.md) identifies the actual rectangle kernel on every distinct-weight configuration with the kernel of
@@ -147,13 +200,33 @@ Both evaluation maps are injective. A nonzero fixed-operator kernel would force 
 
 Put $n=p-1$, $D=n(n+1)$ and $b=\lceil p/2\rceil$. The [degree-band theorem](projected-power-degree-band.md) proves injection in total degree at most $b$. The [new string lemma](projected-power-string-injection.md) extends it to the complete SL2 submodule generated by those highest spaces and to the reflected degree band $D-b\le d\le D$.
 
-The [new symbolic witness families](projected-power-centered-witnesses.md) detect centered power sums, subdiscriminant powers, and specified mixed products. They supply additional highest lines, including degrees of order $p^2$. The string lemma turns each detected line into a whole injective irreducible source submodule. Only one chosen line at any new degree is counted unless image independence is proved.
+The [centered witness families](projected-power-centered-witnesses.md) give nonzero highest lines, including degrees of order $p^2$. The [same-degree theorem](projected-power-same-degree.md) and its [subdiscriminant-algebra extension](projected-power-subdiscriminant-algebra.md) now prove joint independence of all specified monomials
+
+$$
+H^\ell\prod_{j\ge3}\mathfrak D_j^{a_j},\qquad
+H=C_2,\quad\sum a_j>0,
+$$
+
+at each fixed even degree, whenever the sum of their separate-degree costs is at most $n$. This is actual image independence, not merely independence of source polynomials. The proof combines distinct-value strata, exact collision coefficients, lexicographic leading monomials and Bernstein capacity triangles.
+
+The exact count $S_{n,d}$ is given by a two-variable generating function. At $d=2\lfloor n/2\rfloor$, it has the explicit bound $S_{n,d}+1\ge2^{(3n)^{1/3}-4}$. At a higher single degree
+
+$$
+d_K=2\left[\frac{K(K+1)(K+2)}3+K-10\right],
+\quad
+K=\left\lfloor\sqrt{\lfloor n/2\rfloor+9}\right\rfloor-1
+\quad(n\ge14),
+$$
+
+an equal-degree exchange construction gives $S_{n,d_K}\ge2^{K-2}$. Thus an explicit same-degree independent family grows exponentially in $\sqrt n$. All its full source strings are detected by derivative covariance.
+
+At every degree above the complete low band, combine the old line and the new monomial space using the larger known multiplicity. Do not add their dimensions without further independence. The new algebra theorem does not include the pure $H$ power.
 
 ### Next fixed-operator target
 
-Any kernel is derivative-invariant and therefore contains a translation-invariant highest vector. The unresolved objects are the actual maps on the remaining highest-weight multiplicities. Some of those multiplicities occur at degrees already containing a detected line; the new witness families do not imply full-degree injectivity there.
+Any nonzero kernel contains a translation-invariant highest vector. The unresolved maps are now the portions of the highest-weight spaces outside the proved monomial spans, together with the unproved joint relation of the pure $H$ line to those spans. The new monomial theorem is substantial same-degree progress, but does not certify an entire highest-weight space or the entire rectangle source.
 
-A useful next advance would prove image independence for a sufficiently large family inside one highest multiplicity space, or identify a structural kernel. The explicit symbolic specializations now provide nonzero entries for proposed multiplicity calculations, and the source string lemma propagates any such injection.
+A further structural extension could control more highest-weight generators, or identify a genuine kernel. The symbolic collision and capacity method is available as an exact polynomial tool; finite physical parameter enumeration remains outside the research direction. Source-string propagation can be used once any further highest-space injection is established.
 
 The [ordinary-symmetrization obstruction](rectangle-symmetrization-obstruction.md) remains a real limitation: the complete actual covariant family does not factor through ordinary symmetric multiplication. A faithful centered restriction exists, but no invertible comparison with the actual moment contraction is established. No abstract Hermite isomorphism or unproved Jack diagonalization substitutes for that missing map.
 
@@ -161,6 +234,6 @@ The [ordinary-symmetrization obstruction](rectangle-symmetrization-obstruction.m
 
 Continue with general arguments and keep the original quantifiers. No finite $(q,N)$ enumeration, finite physical rank certificate, or numerical parameter table is part of this attempt.
 
-The fifth batch used explicit polynomial identities, positive scalar inequalities, SL2 strings, affine rank-stratum dimensions, actual-map duality and a checked published Hilbert-function theorem. The [source manifest](../source.md) records the exact adopted theorem and the later conjecture-label overlap. Existing symbolic checks are retained; unchanged claims were not rechecked without a concrete reason.
+The fifth batch used explicit polynomial identities, positive scalar inequalities, SL2 strings, affine rank-stratum dimensions, actual-map duality and a checked published Hilbert-function theorem. The sixth batch adds direct ordered-fiber, quotient-bundle, symbolic triangular-independence, all-order Lefschetz and supercritical witness proofs. The [source manifest](../source.md) records the exact adopted theorem and the later conjecture-label overlap. Existing symbolic checks are retained; unchanged claims were not rechecked without a concrete reason.
 
 The RC proposition, full levelness, full pencil theorem and full projected-power determinant remain distinct unresolved claims.

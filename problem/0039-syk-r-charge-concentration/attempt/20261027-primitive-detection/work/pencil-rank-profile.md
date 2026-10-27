@@ -4,7 +4,7 @@ Date: 2026-10-28 (Asia/Shanghai).
 
 Status: proved uniform progress beyond a bound on the border rank of the whole source. Generic actual common kernels must be dominated by their critical even component in a precise evaluation-rank sense. A source cylinder with arbitrary noncritical components is excluded when its critical component has bounded isotropic primitive border rank. Three large coordinate subspaces are detected by every member of a generic actual pencil, without any border-rank restriction.
 
-The same actual base image is retained in every statement. The full common-kernel problem and the full independent degree-one pencil problem remain open. No finite exterior instance, parameter enumeration, numerical rank certificate, or arbitrary-matrix substitution is used.
+The same actual base image is retained in every statement. These are fifth-batch results. The [sixth-batch ordered theorem](pencil-ordered-gram.md) supersedes the common-kernel restrictions by complete vanishing and extends the three-coordinate detection theorem to the entire noncritical source in every pencil direction. The independent critical-pair degree-one problem remains open. No finite exterior instance, parameter enumeration, numerical rank certificate, or arbitrary-matrix substitution is used.
 
 ## 1. Actual source and notation
 

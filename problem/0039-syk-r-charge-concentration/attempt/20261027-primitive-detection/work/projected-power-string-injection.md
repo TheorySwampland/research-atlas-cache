@@ -211,3 +211,29 @@ $$
 and its rank on the whole rectangle source is at least (10), uniformly on the distinct locus. The reflected-band statement (7) transfers in the same way.
 
 The source of the rectangle family is still smaller than the full primitive source of the multiplier. These results therefore do not prove the full determinant scalar nonzero. Within the rectangle problem, the unresolved issue remains injectivity on the undetected highest-weight multiplicities in the middle degrees. The original RC proposition remains open.
+
+
+## Sixth-batch degreewise multiplicity improvement
+
+The [same-degree triangle](projected-power-same-degree.md) and the [general subdiscriminant-monomial theorem](projected-power-subdiscriminant-algebra.md) now detect a specified highest space of dimension $S_{n,d}$ at each even degree. The general family contains the two-index family; their dimensions must not be added. Set $S_{n,d}=0$ for odd $d$.
+
+A safe updated multiplicity above the complete low band is
+
+$$
+m^{(6)}_d=\max\{\mathbf1_{d\in\mathcal D_n},S_{n,d}\},
+\qquad b<d\le\lfloor D/2\rfloor.
+$$
+
+At each such degree choose the larger of the known detected highest spaces. The propagation lemma proves injection on a source submodule $U^{(6)}$ of dimension
+
+$$
+\boxed{
+\dim U^{(6)}
+=L_p+\sum_{d=b+1}^{\lfloor D/2\rfloor}
+(D-2d+1)m^{(6)}_d.
+}
+$$
+
+This is at least the earlier bound (10). It does not require the new chosen module literally to contain the previously chosen $U^\sharp$, and it assumes no independence between an old single line and the new monomial span. Degrees at or below $b$ are already fully accounted for by $L_p$.
+
+For $n\ge14$, the general monomial theorem gives a single explicit degree $d_K$ with multiplicity at least $2^{K-2}$, where $K=\lfloor\sqrt{\lfloor n/2\rfloor+9}\rfloor-1$. Thus it supplies a detected submodule of dimension $(D-2d_K+1)2^{K-2}$ at that degree. The exact formula for $S_{n,d}$ and all source bounds are in the linked proof note. These are actual distinct-weight rectangle contributions; full highest-weight detection remains open.

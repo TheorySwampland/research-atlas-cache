@@ -2,8 +2,8 @@
 
 - **目标：** 判定 [Physics Atlas #39 的完整 RC 命题](../../problem.md)，保留所有奇数 $q\ge3$、所有 $N\ge q$ 和完整复系数空间的量词。
 - **路线：** 接续只读源单元的四系数 primitive 检测与投影幂行列式；优先一般性证明。
-- **状态：** 已推进五批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
-- **一句话结论：** 已确定加权降算子各幂的泛型秩并再次严格改善奇数族二阶秩界；实际商的公共核被限制到临界偶分量占优的区域；固定算子新增二次增长的最高权次数族及完整字符串单射。完整 pencil 与行列式仍未解决。
+- **状态：** 已推进六批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
+- **一句话结论：** 实际商的全部公共常数核已被排除，整个 pencil 在完整非临界源上逐点单射；一次核问题精确缩减为临界偶源上的实际向量丛映射。固定算子已证明满足源约束的子判别式单项式像联合独立；投影幂也已获得精确全阶簇约化和超临界单射定理。完整一次核、行列式与 RC 仍未解决。
 
 ## Provenance
 
@@ -18,7 +18,7 @@
 - [Cartan 两层归约](work/two-layer-reduction.md)：全部 polynomial degree 的同调支撑、两条 exterior Betti 对角线及一次映射判据；明确保留源 top injection 假设。
 - [Symplectic 核丛](work/symplectic-kernel-bundle.md)：精确 socle–section 同构、rank、第一 Chern 类和严格负斜率公式；实际满秩和半稳定性尚待证明。
 - [实际辛线 pencil](work/symplectic-line-pencil.md) 与 [常数块单射定理](work/symplectic-line-base.md)：将 levelness 归约为明确的三行映射，证明所有 $s\ge2$ 的常数块泛型单射，并保留真实系数约束。
-- [Gram 方法障碍](work/line-pencil-gram-obstruction.md)：证明同一标量判据不能继续排除残余 pencil 的一次核，也不能排除常数公共核。
+- [Gram 方法障碍](work/line-pencil-gram-obstruction.md)：证明单一标量判据的局限；第六批以保留分组信息的秩纤维论证排除了全部公共常数核，一次核障碍仍在。
 - [投影幂插值](work/projected-power-interpolation.md)、[精确两簇核](work/projected-power-two-cluster.md) 与 [一阶法向障碍](work/projected-power-normal-order.md)：给出非零作用公式、全部两簇核、泛型秩下界及该特化处一阶补秩的限制。
 - [Weighted lowering](work/weighted-lowering.md)、[完整一阶法向映射](work/projected-power-first-normal.md) 与 [奇偶转移](work/projected-power-parity-transfer.md)：精确法向秩、实际非零扰动子式，以及对每个 $p\ge2$ 严格优于全部未扰动两簇特化的秩界；仍有非零残余核。
 - [Rectangle 算子](work/projected-power-rectangle-operator.md)：通过 resultant 精确消去补集权重，在整个 distinct locus 上将实际限制的核识别为 $\ker\Psi_p$；其单射性仍待证明。
@@ -32,6 +32,12 @@
 - [加权降算子的泛型秩](work/weighted-lowering-generic.md)：经实际转置和一般配置标准形，应用已发表 Cox–Nagata 定理得到各幂的精确格路公式；满射范围扩至 $N\ge3j-k$，并确定奇数族完整二阶泛型秩。
 - [实际 pencil 的秩分层](work/pencil-rank-profile.md)：排除整个非临界公共核，允许非临界分量任意复杂度的柱状排除，以及整个 pencil 在三个大坐标子空间上的单射。
 - [中心化与子判别式向量](work/projected-power-centered-witnesses.md) 和 [完整字符串单射](work/projected-power-string-injection.md)：三族精确非核见证、最高权次数达到二次量级、反射的高总次数带，以及不重复计算同次数的显式秩界。
+
+- [有序分组 Gram 与完整非临界消元](work/pencil-ordered-gram.md)：全部实际公共常数核消失、整个 pencil 在完整非临界源上单射，以及剩余临界偶源的精确向量丛判据。
+- [同次数最高权重数](work/projected-power-same-degree.md)：子判别式与二次中心量的双指标族形成三角评价，在单个最高权次数中给出线性增长的独立像，并传播到完整字符串。
+
+- [子判别式代数](work/projected-power-subdiscriminant-algebra.md)：全部满足源次数约束的非纯子判别式单项式像独立；同一显式次数中可检测随参数平方根指数增长的重数。
+- [全阶簇约化与双碰撞](work/projected-power-all-order-cluster.md)：给出全部实际核方程、明确谱过滤、超临界 projected-power 单射，以及精确二次分裂和剩余商空间判据。
 
 下一步的精确目标、依赖关系及已排除的方法见 [continuation.md](work/continuation.md)。
 

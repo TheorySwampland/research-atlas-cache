@@ -350,7 +350,7 @@ $$
 \tag{17}
 $$
 
-and add its dimension $D-2d+1$. If two choices have the same degree, no image-independence statement is currently available and their dimensions must not be added twice.
+and add its dimension $D-2d+1$. This fifth-batch argument alone does not establish image independence of different choices at the same degree. The [sixth-batch same-degree theorem](projected-power-same-degree.md) now supplies specified independent highest spaces; overlap is accounted for degree by degree rather than added without proof.
 
 The actual rectangle action and evaluation theorem hold on every pairwise-distinct weight configuration. Thus each of these detected source submodules gives a genuine uniform distinct-weight rank contribution. Full rectangle injectivity, the remaining highest multiplicity spaces and full determinant nonvanishing remain unresolved.
 

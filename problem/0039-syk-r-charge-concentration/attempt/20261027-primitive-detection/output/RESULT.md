@@ -1,8 +1,8 @@
 # Result
 
-Updated: 2026-10-28 (Asia/Shanghai). Five batches: Cartan defect, actual symplectic-line maps, and projected powers.
+Updated: 2026-10-28 (Asia/Shanghai). Six batches: Cartan defect, actual symplectic-line maps, and projected powers.
 
-**The exact all-$q$, all-$N$ RC proposition remains neither proved nor refuted. No new complete RC range is claimed.** The results below advance two intermediate routes by general arguments. The Cartan and bundle consequences retain the source's explicitly identified top-injection hypothesis; the new line-base theorem and two-cluster calculation have full proofs in this attempt.
+**The exact all-$q$, all-$N$ RC proposition remains neither proved nor refuted. No new complete RC range is claimed.** The results below advance two intermediate routes by general arguments. The Cartan and bundle consequences retain the source's explicitly identified top-injection hypothesis; the new ordered-Gram, subdiscriminant-independence, all-order cluster and supercritical theorems have full actual-map proofs in this attempt.
 
 ## Proof-status map
 
@@ -12,15 +12,17 @@ Updated: 2026-10-28 (Asia/Shanghai). Five batches: Cartan defect, actual symplec
 | Socle as sections of an actual kernel sheaf; negative slope | Proved under the same setup | No codimension-one rank failure and semistability are unproved |
 | Symplectic-line constant block, for every $s\ge2$ | Generically injective in the full actual coefficient space | Residual pencil still needs a degree-one kernel theorem |
 | Scalar Gram criterion for that residual pencil | Proved insufficient, for all compatible metrics | Does not imply an actual kernel exists |
-| Projected-power rational-vector action | Exact nonzero formula | Images of the larger rectangle family are not known independent |
+| Projected-power rational-vector action | Exact nonzero formula | Full rectangle injectivity remains open |
 | Projected-power two-cluster kernel, for every $p\ge2$ | Exact kernel and generic rank lower bound | Full determinant scalar $c_p$ remains unknown |
 | First normal map at every admissible two-cluster split | Complete map and exact generic rank proved; always singular | Positive first-order rank gains leave residual kernel |
 | Comparison with every unperturbed two-cluster bound | Strictly stronger generic bound for every $p\ge2$ | Full determinant remains unresolved |
-| Rectangle-mode action | Exact fixed operator; low and reflected high bands, full detected SL2 strings, and explicit highest-weight families of quadratic degree | Undetected highest-weight multiplicities remain open |
-| Critical even channel | Two generic actual coefficients detect every source before the base-image quotient | Full-source quotient detection remains open |
-| Actual base quotient | Common kernels must have dominant critical evaluation rank; full noncritical common source is excluded; three coordinate subspaces are detected throughout the pencil | Critical-dominated common sources and remaining independent planes remain open |
+| Rectangle-mode action | Exact fixed operator; low and reflected high bands; independent subdiscriminant monomials and full generated SL2 strings, with an explicit family of size exponential in the square root of the parameter at one degree | Undetected highest-weight multiplicities remain open |
+| Critical even channel | Two generic actual coefficients detect every source before quotienting; complete common detection now also holds after the actual shared-base quotient | Independent critical-pair degree-one test remains open |
+| Actual base quotient | Complete common constant-kernel vanishing; every pencil member injects the full noncritical source; exact quotient-bundle elimination | Remaining degree-one critical coefficients must be independent; their actual map is unproved |
 | Weighted-lowering powers | Exact generic rank for all $1\le k\le j\le N/2$, using published Cox–Nagata input; surjective for $N\ge3j-k$ | No all-distinct rank assertion is made |
 | Odd two-cluster second normal | Complete B-direction block calculation and exact generic rank; strictly stronger than the fourth-batch witness for odd $p\ge5$ | Positive residual remains; B-only curves retain an A-cluster collision |
+| Supercritical projected powers, $N\ge3q$ | Generic multiplication injection proved by a uniform two-cluster witness | Does not settle the critical case $N=3q-1$ |
+| All-order cluster and pair splitting | Exact block kernel equations, known filter spectrum, and a quadratic pair-splitting family | Critical diagonal ranks and the quotient first-normal isomorphism remain open |
 
 ## 1. Cartan defect is confined to two layers
 
@@ -121,7 +123,7 @@ $$
 
 A single actual witness on a symplectic line suffices by openness in the line family and density of their union. The source and target dimensions permit injectivity: the explicit three-row dimension margin is positive for every $s\ge2$. The line note also gives exact rank-stratum incidence criteria, but the required strata bounds remain unproved.
 
-The [Gram obstruction](../work/line-pencil-gram-obstruction.md) establishes a limitation of the successful base-block method. After normalizing the source Gram, the residual degree-one tensor forces a coefficient Gram norm at least one, for any metrics. For the common-constant-kernel tensor, the sum of coefficient and target Gram bounds is strictly greater than one because $\dim P>\dim\bar T$. Thus the scalar condition $\alpha+\beta<1$ cannot prove either remaining statement. This is a method obstruction, not a kernel construction.
+The [Gram obstruction](../work/line-pencil-gram-obstruction.md) establishes a limitation of the successful base-block method. After normalizing the source Gram, the residual degree-one tensor forces a coefficient Gram norm at least one, for any metrics. For the common-constant-kernel tensor, the sum of coefficient and target Gram bounds is strictly greater than one because $\dim P>\dim\bar T$. Thus the scalar condition $\alpha+\beta<1$ cannot prove either remaining statement. This is a method obstruction, not a kernel construction. Section 16 now proves complete common-kernel vanishing by retaining the ordered block information discarded by that scalar bound; the independent degree-one obstruction remains.
 
 ## 4. Projected powers: exact interpolation and two-cluster rank
 
@@ -295,7 +297,7 @@ $$
 
 The proof keeps the actual symmetric tensor. Exact primitive support permits symmetric balancing; a highest-weight coefficient slice gives a uniform evaluation-rank floor $\operatorname{Cat}_{s+2}$; the rank-stratum bound then suffices for two independent coefficients. This theorem is **before quotienting by the base image**. The target irreducibility used in its proof is generally lost after that quotient, and no transfer is asserted.
 
-Separately, for every actual injective base $C$, the residual evaluation map has a nonempty full-rank source chart: the last source component $L^{s-1}$ already evaluates onto $T/CZ$. Generic coefficient pairs have no common kernel on this chart, with bad-pair closure of codimension at least $2\dim(T/CZ)-\dim P+1>0$. Thus any remaining common kernel lies in the lower evaluation-rank locus.
+Separately, for every actual injective base $C$, the residual evaluation map has a nonempty full-rank source chart: the last source component $L^{s-1}$ already evaluates onto $T/CZ$. Generic coefficient pairs have no common kernel on this chart, with bad-pair closure of codimension at least $2\dim(T/CZ)-\dim P+1>0$. This earlier chart argument confined possible common kernels to the lower evaluation-rank locus. Section 16 now excludes that remaining locus as well for a generic actual base and pair.
 
 For proportional degree-one source pairs, their $\mathbb P^1$ ratio lies entirely in an incidence fiber and imposes no extra coefficient condition. The sufficient bound in the line note is sharpened to $\dim S_\rho<2\rho$. Independent source pairs and the lower-rank quotient strata remain open.
 
@@ -407,7 +409,7 @@ $$
 \quad\text{for every }[\lambda:\mu]\in\mathbb P^1.
 $$
 
-Any independent degree-one kernel source plane must therefore have its whole projective line disjoint from $\mathbb P(\Sigma_{H_s^{(1)}})$. A proportional kernel has the stronger common-vector threshold $H_s^{(2)}$. These thresholds grow exponentially, but no claim is made that they reach every source vector; high-border-rank strata remain unresolved.
+Any independent degree-one kernel source plane must therefore have its whole projective line disjoint from $\mathbb P(\Sigma_{H_s^{(1)}})$. A proportional kernel has the stronger common-vector threshold $H_s^{(2)}$. These thresholds grow exponentially without claiming to reach every source vector. Section 16 supersedes the common-vector restriction by complete vanishing; its independent critical-plane problem still retains the whole-pencil restriction here.
 
 ## 12. A specific representation-theoretic shortcut is excluded
 
@@ -532,7 +534,7 @@ $$
 
 The direct actual joint map with $C$ has Gram sum less than $23/24$ or $7/8$; its bad-locus codimension exceeds one and therefore permits the full projective pencil parameter.
 
-These subspaces contain no polynomial kernel with all source coefficients inside them. Any remaining independent degree-one source plane contained in $P_1$ must project injectively to all three individual slots. The critical-dominated common-source region and the remaining independent planes are not excluded.
+These fifth-batch subspaces contain no polynomial kernel with all source coefficients inside them. Section 16 strengthens their whole-pencil injection to the full $P_1$ and eliminates every common constant kernel. Only independent critical-plane degree-one sources remain to be controlled.
 
 ## 15. Detected highest weights of quadratic degree and full source strings
 
@@ -557,9 +559,192 @@ L_p=(D-2b+1)\operatorname{part}(b)
 +2\sum_{d=0}^{b-1}\operatorname{part}(d).
 $$
 
-For each distinct additional highest degree supplied by the three families, one may add a whole string of dimension $D-2d+1$. The central power sums alone add $(n-b)(n^2-b)$ dimensions. The proof states the complete degree set and counts at most one chosen line per additional degree; individual nonvanishing at the same degree is not treated as image independence.
+For each distinct additional highest degree supplied by the three families, one may add a whole string of dimension $D-2d+1$. The central power sums alone add $(n-b)(n^2-b)$ dimensions. That fifth-batch proof states the complete degree set and counts at most one chosen line per additional degree; individual nonvanishing is not treated as image independence. Section 17 now proves joint independence of a much larger specified monomial family at each even degree.
 
 These are injective source submodules for the actual rectangle restriction at every distinct-weight configuration. Undetected highest-weight multiplicities and the full determinant scalar remain open.
+
+## 16. Complete common detection and elimination of the noncritical source
+
+The [ordered-Gram theorem](../work/pencil-ordered-gram.md) closes the entire common-constant-kernel problem for the actual symplectic-line pencil, for every $s\ge2$:
+
+$$
+\boxed{\ker A\cap\ker B=\{0\}\quad\text{on the full source }P.}
+$$
+
+The base $C$ is shared throughout. More precisely, the actual joint map
+
+$$
+\Xi:P\oplus Z^2\longrightarrow T^2,\qquad
+(u,z_0,z_1)\longmapsto
+(F_{\theta_0}u-C_\gamma z_0,\ F_{\theta_1}u-C_\gamma z_1)
+$$
+
+is generically injective in the full actual triple coefficient space. There is a nonempty open of fixed base values over which good first-layer pairs form a nonempty open. This is not an assertion for every base merely known to be injective.
+
+The new general lemma treats two independent coefficient/source blocks with a common target. If their source Grams are identities, coefficient bounds are $\alpha_1,\alpha_2$, and target bounds are $\beta_1,\beta_2$, then a full coefficient-evaluation rank-$\rho$ source stratum has dimension at most
+
+$$
+\Theta\rho,\qquad
+\Theta=\max\{\alpha_1+\beta_1,\ \alpha_2+\beta_1+\beta_2\}.
+$$
+
+Fixing the second source makes the projection of the full coefficient kernel to the first coefficient block have exact codimension $\rho-r_2$. That exact fiber estimate produces the ordered bound. It does not require an invariant metric on the actual quotient.
+
+For $\Xi$, put the critical first-layer source and the first odd base channel in block one. The remaining actual slots form block two. The two independent first layers and the shared base have different repetition factors, all retained in the proof. This gives
+
+$$
+\Theta<\frac{41}{44}.
+$$
+
+On the base-injection open, the bad common-kernel locus in the actual triple parameter space has the quantitative bound
+
+$$
+\operatorname{codim}>\frac3{22}\mathcal R_s+1,
+\qquad \mathcal R_s=\frac{4^{s-1}}s\operatorname{Cat}_{s+2}.
+$$
+
+The same ordered lemma proves a second theorem, strengthening the fifth-batch three-coordinate result to the whole noncritical source:
+
+$$
+\boxed{
+\ker(\lambda A+\mu B)\cap P_1=\{0\}
+\quad\text{for every }[\lambda:\mu]\in\mathbb P^1.
+}
+$$
+
+Here $P_1=(\Lambda^{2s-1}W)^2\oplus\Lambda^{2s-2}W$. The one-layer actual joint map $[C,F_\theta|_{P_1}]$ has ordered bounds below $35/44$ and $125/144$. Its bad-locus codimension exceeds one, which permits all projective pencil directions with the same base.
+
+Let $r=\dim(T/CZ)$, $p_1=\dim P_1$ and $k=\dim P_0$. This gives an actual vector-bundle sequence
+
+$$
+0\longrightarrow P_1\mathcal O
+\longrightarrow (T/CZ)\mathcal O(1)
+\longrightarrow\mathcal Q\longrightarrow0,
+\qquad
+\operatorname{rk}\mathcal Q=r-p_1,\quad\deg\mathcal Q=r.
+$$
+
+The full pencil kernel sheaf is canonically the kernel of $P_0\mathcal O\to\mathcal Q$. Thus the remaining degree-one test is exactly
+
+$$
+\boxed{
+P_0\otimes H^0(\mathcal O(1))
+\longrightarrow H^0(\mathcal Q(1))
+\quad\text{injective},
+}
+$$
+
+with dimensions $2k$ and $3r-2p_1$. Every remaining nonzero degree-one kernel has two independent critical-even source coefficients. The quotient bundle and its map retain the actual base and noncritical layers; no generic-bundle substitution or stability assertion is made.
+
+## 17. Independent subdiscriminant monomials in one highest degree
+
+The [same-degree triangle](../work/projected-power-same-degree.md) first detects independent images of $\mathfrak D_{k+1}^{a}H^\ell$, where $H=C_2=\mathfrak D_2$. The [general monomial theorem](../work/projected-power-subdiscriminant-algebra.md) extends this to every product
+
+$$
+P=H^\ell\prod_{j\ge3}\mathfrak D_j^{a_j},
+\qquad \sum_{j\ge3}a_j>0,
+$$
+
+at a fixed even total degree $d$, subject to the original source bounds
+
+$$
+2\ell+\sum_{j\ge3}j(j-1)a_j=d,
+\qquad
+2\ell+2\sum_{j\ge3}(j-1)a_j\le n,
+\qquad n=p-1.
+$$
+
+**All these actual $\Psi_p$ images are jointly linearly independent.** The proof uses three exact triangular steps: distinct-value strata isolate the largest subdiscriminant; collision coefficients separate monomials in weighted subdiscriminants through their different lexicographic leading monomials; the remaining $\mathfrak D_3$ powers are separated by falling-factorial capacity. The moment functional is not assumed positive on arbitrary nonnegative polynomials.
+
+Write $S_{n,d}$ for the exact number of allowed monomials. The note provides its two-variable generating function. At $d_n=2\lfloor n/2\rfloor$, the separate-degree bound is automatic, and
+
+$$
+S_{n,d_n}
+=[z^{\lfloor n/2\rfloor}]
+\frac1{1-z}\prod_{k\ge2}\frac1{1-z^{k(k+1)/2}}-1,
+$$
+
+$$
+S_{n,d_n}+1\ge 2^{(3n)^{1/3}-4}.
+$$
+
+A different uniform construction gives a larger independent family at a higher single degree. For $n\ge14$, put
+
+$$
+K=\left\lfloor\sqrt{\lfloor n/2\rfloor+9}\right\rfloor-1,
+\qquad
+d_K=2\left[\frac{K(K+1)(K+2)}3+K-10\right].
+$$
+
+For each $k=3,\ldots,K$, choose either $\mathfrak D_k\mathfrak D_{k+2}$ or $H\mathfrak D_{k+1}^2$ and multiply all choices. The two alternatives have equal total degree, and the maximal total separate degree is $2(K^2+2K-8)\le n$. The highest subdiscriminant index distinguishes every choice pattern. Therefore
+
+$$
+\boxed{S_{n,d_K}\ge2^{K-2}.}
+$$
+
+This explicit same-degree family has size exponential in $\sqrt n$, at degree $d_K\sim n^{3/2}/(3\sqrt2)$. The already proved source-string lemma makes the actual operator injective on a source submodule of dimension
+
+$$
+\boxed{(n(n+1)-2d_K+1)\,2^{K-2}.}
+$$
+
+These contributions hold for every distinct ambient-weight configuration through the exact rectangle evaluation map. At each degree, the updated bound takes the larger of the old detected line and the new monomial space; it does not presume their joint independence. The new monomial theorem excludes a pure $H$ power. Full highest-weight detection and full rectangle injectivity remain open.
+
+## 18. Exact collision blocks and an injective supercritical coupling
+
+The [all-order cluster note](../work/projected-power-all-order-cluster.md) supplies a complete actual kernel reduction when a cluster $A$ of size $a$ has equal weights. After translating those weights to zero and writing $W=\sum_{t\in B}w_tz_t$, the constant A-degree coefficient of $h$ is
+
+$$
+h_0=S_{a,p}(W^p),\qquad
+S_{a,p}=\sum_{q=0}^p
+\frac{(-1)^qL_B^qf_B^q}{q!(p+1)_q}.
+$$
+
+On a B-Lefschetz component $L_B^tP_{p-t}(B)$, this filter has the exact scalar
+
+$$
+\frac{a_{\underline t}}{(p+1)_t}.
+$$
+
+For the original $a=p$ collision, it is invertible and positive. Every A-primitive source type has an explicit lift from
+
+$$
+E_i=\ker f_B^{a-2i+1}|_{(T_B)_{p-i}},
+$$
+
+and all output equations are displayed in the note. These characterize the complete kernel at arbitrary B weights, without a Taylor truncation or an unproved identification with the second-normal residual.
+
+A new uniform auxiliary theorem proves generic injection of the actual projected-power multiplication
+
+$$
+\boxed{
+P_q(T_N)\xrightarrow{\;\pi_q(W^q)\;}(T_N)_{2q}
+\quad\text{whenever }N\ge3q.
+}
+$$
+
+The proof uses clusters of sizes $q$ and $N-q$. The primitive coefficient recurrences have alternating signs, so the terms at each target string position all have one sign and cannot cancel. The exact available-position inequality holds for every source type when $N\ge3q$. This leaves the original critical value $N=3q-1$ unresolved.
+
+For a double collision, take $A=\{1,2\}$, weights $\varepsilon,-\varepsilon$, and $|B|=3p-3$. With $\alpha=z_1-z_2$ and $L_A=z_1+z_2$, the complete family is
+
+$$
+h(\varepsilon)=h^{(0)}+\varepsilon p\alpha G+\varepsilon^2h^{(2)},
+\qquad G=\pi_{p-1}^B(W^{p-1}),
+$$
+
+and the quadratic term is explicit. The off-diagonal linear action from the odd source is $\beta\mapsto-pL_A^2G\beta$. The auxiliary theorem proves this unquotiented map generically injective, because $|B|=3(p-1)$.
+
+Let $M_+,M_-$ be the even and odd diagonal blocks at the collision. The odd source exceeds its target by exactly the inherited Vandermonde exponent $\kappa_p$. Consequently the inherited determinant identity gives an exact remaining criterion for $c_p\ne0$: at a generic double collision, $M_+$ is injective, $M_-$ is surjective, and
+
+$$
+\boxed{
+\ker M_-\longrightarrow\operatorname{coker}M_+,
+\qquad\beta\longmapsto[-pL_A^2G\beta]
+\quad\text{is an isomorphism}.
+}
+$$
+
+The two maximal-rank statements and this quotient isomorphism remain unproved. Injection of $G$ before quotienting does not settle them. Also, a quadratic original matrix can have a Schur complement of arbitrarily high order; the new formulas do not contradict the earlier Smith-exponent obstruction.
 
 ## Validation and next step
 
@@ -567,4 +752,6 @@ The [dependency-free exact check](../check/identity.py), with its [saved output]
 
 The fifth batch uses direct all-parameter derivations and a newly adopted published theorem, with its exact duality, parameter normalization, exponent data and version recorded in [the generic-rank note](../work/weighted-lowering-generic.md). No finite exterior instances, numerical ranks or parameter tables were generated. Prior checks were not repeated without a changed premise.
 
-The [source manifest](../source.md) pins all adopted inputs and records their inherited proof status. The [continuation note](../work/continuation.md) records the remaining critical-dominated actual-pencil sources, independent source planes, mixed-cluster higher-order problem, and undetected $\Psi_p$ multiplicities. The full determinant target is still $c_p\ne0$. These intermediate results are not promoted to the original all-$q$, all-$N$ RC proposition.
+The sixth batch adds direct general-parameter proofs of complete constant detection, full noncritical elimination, joint subdiscriminant-image independence, exact all-order collision blocks, and supercritical projected-power injection. The new actual coefficient grouping, quotient-bundle map, triangular image proof, spectral factors and pair-splitting coefficients were checked; unchanged inputs and scalar scripts were not rerun.
+
+The [source manifest](../source.md) pins all adopted inputs and records their inherited proof status. The [continuation note](../work/continuation.md) records the remaining independent critical-pair bundle map, explicit double-collision quotient problem, and undetected $\Psi_p$ multiplicities. The full determinant target is still $c_p\ne0$. These intermediate results are not promoted to the original all-$q$, all-$N$ RC proposition.
