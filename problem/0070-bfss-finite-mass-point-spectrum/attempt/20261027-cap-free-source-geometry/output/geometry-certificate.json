@@ -1,0 +1,28 @@
+{
+  "all_rank_quadratic_minimum": "81/10",
+  "beta_certified_lower_decimal": 13.050927438387408,
+  "exact_identity": {
+    "IMS_power": "7/8",
+    "compressed_gap_power": "-51/4",
+    "current_after_original_floor": "-79/48",
+    "current_gradient_power": "85/48",
+    "current_mass_power": "245/48",
+    "current_source_power": "317/48",
+    "fixed_block_observation_power": "1/8",
+    "observation_power": "1/16",
+    "one_minus_twice_theta": "1/55",
+    "relative_IMS_power": "-1/8",
+    "theta_limit": "27/55",
+    "wide_polynomial_observation_power": "21/8"
+  },
+  "exact_rational_check": "passed",
+  "positive_margin_decimal": {
+    "block_beta_gt_521_over_40": 0.025927438387407437,
+    "fixed_block_gap_gt_25": 0.147119341563786,
+    "log_2_lt_7_over_10": 0.00685281944005469,
+    "log_8_over_3_lt_983_over_1000": 0.004341626531584525,
+    "sqrt_2_lt_17_over_12": 0.006944444444444444,
+    "volume_observation_cost_lt_103_over_8": 0.007166666666666667
+  },
+  "scope": "Exact constant and exponent checks; not a numerical eigenvalue computation or a full formal proof."
+}

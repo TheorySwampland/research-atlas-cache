@@ -1,0 +1,25 @@
+{
+  "exact_rational_check": "passed",
+  "positive_margin_decimal": {
+    "kappa_N_gt_473_over_20_for_N_ge_400": 0.004690643379021119,
+    "log_1000_gt_6907_over_1000": 0.754993830760755,
+    "log_14400001_lt_17": 9754951.753575299,
+    "log_1_plus_4800pi_lt_4811_over_500": 6.491898760787369,
+    "log_1_plus_960pi_lt_8013_over_1000": 1.8205697644758532,
+    "log_200_gt_5298_over_1000": 0.06346323852019112,
+    "log_2880001_lt_15": 389016.3724721106,
+    "physical_Dirichlet_gap_gt_500": 2.5352995622126078,
+    "radius_bound_below_19_over_10": 0.01,
+    "theta_derivative_bound_at_extreme": 0.06344307270233196,
+    "wide_kappa_N_gt_31_over_2_for_N_ge_400": 0.11076837511484447,
+    "wide_physical_Dirichlet_gap_gt_60": 3.221226880268965,
+    "wide_whole_tube_observation_rate": 2.625
+  },
+  "rank_onset": 400,
+  "scope": "Constant certificate; no numerical BFSS eigenvalue claim.",
+  "strict_gap": 500,
+  "tube_width": "1/1000",
+  "wide_strict_gap": 60,
+  "wide_tube_width": "1/200",
+  "wide_whole_tube_squared_observation_rate": "21/8"
+}
