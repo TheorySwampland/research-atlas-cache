@@ -1,0 +1,571 @@
+{
+  "status": "passed",
+  "scope": "literal complete-source coefficients, all singular and raised rows retained; no universal integrality or VOA realization asserted",
+  "integer_filtration": {
+    "h_range": [
+      1,
+      128
+    ],
+    "prime_power_precisions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "independent_carry_valuation_checks": 16768,
+    "prime_power_degree_checks": 1024,
+    "direct_inner_star_polynomial_checks": 3728
+  },
+  "physical_parity_kernels": [
+    {
+      "n": 1,
+      "m": 5,
+      "h": 5,
+      "kappa": 1,
+      "epsilon3": 1,
+      "complete_outer_d_coefficients": 29,
+      "odd_d_coefficients_all_zero_mod2": true,
+      "last_compiler_parity_checks": 50,
+      "next_dyadic_power": 8,
+      "max_inner_e_plus_k": 39,
+      "dyadic_neutral_support_bound": 101
+    },
+    {
+      "n": 1,
+      "m": 5,
+      "h": 5,
+      "kappa": 2,
+      "epsilon3": 1,
+      "complete_outer_d_coefficients": 29,
+      "odd_d_coefficients_all_zero_mod2": true,
+      "last_compiler_parity_checks": 50,
+      "next_dyadic_power": 8,
+      "max_inner_e_plus_k": 39,
+      "dyadic_neutral_support_bound": 100
+    },
+    {
+      "n": 1,
+      "m": 7,
+      "h": 7,
+      "kappa": 1,
+      "epsilon3": 1,
+      "complete_outer_d_coefficients": 41,
+      "odd_d_coefficients_all_zero_mod2": true,
+      "last_compiler_parity_checks": 140,
+      "next_dyadic_power": 8,
+      "max_inner_e_plus_k": 39,
+      "dyadic_neutral_support_bound": 127
+    },
+    {
+      "n": 3,
+      "m": 7,
+      "h": 21,
+      "kappa": 2,
+      "epsilon3": 2,
+      "complete_outer_d_coefficients": 125,
+      "odd_d_coefficients_all_zero_mod2": true,
+      "last_compiler_parity_checks": 420,
+      "next_dyadic_power": 32,
+      "max_inner_e_plus_k": 159,
+      "dyadic_neutral_support_bound": 427
+    },
+    {
+      "n": 1,
+      "m": 431,
+      "h": 431,
+      "kappa": 1,
+      "epsilon3": 1,
+      "complete_outer_d_coefficients": 2585,
+      "odd_d_coefficients_all_zero_mod2": true,
+      "last_compiler_parity_checks": 137920,
+      "next_dyadic_power": 512,
+      "max_inner_e_plus_k": 2559,
+      "dyadic_neutral_support_bound": 8159
+    },
+    {
+      "n": 1,
+      "m": 433,
+      "h": 433,
+      "kappa": 1,
+      "epsilon3": 1,
+      "complete_outer_d_coefficients": 2597,
+      "odd_d_coefficients_all_zero_mod2": true,
+      "last_compiler_parity_checks": 34640,
+      "next_dyadic_power": 512,
+      "max_inner_e_plus_k": 2559,
+      "dyadic_neutral_support_bound": 8185
+    }
+  ],
+  "physical_ternary_kernels_and_full_rows": [
+    {
+      "n": 1,
+      "m": 7,
+      "h": 7,
+      "kappa": 1,
+      "epsilon3": 1,
+      "complete_outer_d_coefficients": 41,
+      "complete_outer_d_template_mod3": [
+        1,
+        1,
+        0
+      ],
+      "last_compiler_template_mod3": [
+        1,
+        1,
+        0
+      ],
+      "last_compiler_template_checks": 210,
+      "auxiliary_m_mod144": 7,
+      "full_weighted_H_nonzero_rows_mod3": 51,
+      "full_normal_groups_mod3": 22,
+      "nonzero_normal_coefficients_mod3": 110,
+      "full_mod3_normal_sha256": "78c6a295d042bbcae26cf2a51212be4effe56e4c2d52e4c8ba5faa70661cc295"
+    },
+    {
+      "n": 2,
+      "m": 5,
+      "h": 10,
+      "kappa": 2,
+      "epsilon3": 2,
+      "complete_outer_d_coefficients": 59,
+      "complete_outer_d_template_mod3": [
+        1,
+        1,
+        0
+      ],
+      "last_compiler_template_mod3": [
+        1,
+        2,
+        1
+      ],
+      "last_compiler_template_checks": 200,
+      "auxiliary_m_mod144": 5,
+      "full_weighted_H_nonzero_rows_mod3": 378,
+      "full_normal_groups_mod3": 300,
+      "nonzero_normal_coefficients_mod3": 2795,
+      "full_mod3_normal_sha256": "f673ded683a3021326c79dea9b57a5379ceab57985ff6d01e1c7ad934e0662ad"
+    },
+    {
+      "n": 1,
+      "m": 433,
+      "h": 433,
+      "kappa": 1,
+      "epsilon3": 1,
+      "complete_outer_d_coefficients": 2597,
+      "complete_outer_d_template_mod3": [
+        1,
+        1,
+        0
+      ],
+      "last_compiler_template_mod3": [
+        1,
+        1,
+        0
+      ],
+      "last_compiler_template_checks": 51960,
+      "auxiliary_m_mod144": 1
+    },
+    {
+      "n": 2,
+      "m": 431,
+      "h": 862,
+      "kappa": 1,
+      "epsilon3": 1,
+      "complete_outer_d_coefficients": 5171,
+      "complete_outer_d_template_mod3": [
+        1,
+        1,
+        0
+      ],
+      "last_compiler_template_mod3": [
+        1,
+        1,
+        0
+      ],
+      "last_compiler_template_checks": 620640,
+      "auxiliary_m_mod144": 143
+    }
+  ],
+  "selected_auxiliary_prime_unit_rows": [
+    {
+      "n": 1,
+      "m": 433,
+      "m_mod144": 1,
+      "h": 433,
+      "beta": "1/433",
+      "kappa": 1,
+      "epsilon3": 1,
+      "prime": 2,
+      "q": 848,
+      "q_prime": 848,
+      "normal_r": 0,
+      "a": 865,
+      "original_gamma_a": 1,
+      "original_raised_weight_count": 1732,
+      "nonzero_raised_coefficients_mod_p": 16,
+      "complete_outer_d_coefficients": 2597,
+      "exact_B0_mod_p": 1,
+      "literal_raised_contributions_mod_p": [
+        {
+          "e": 433,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 465,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 497,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 529,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 689,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 721,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 753,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 785,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1457,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 1,
+          "source_contribution": 1
+        },
+        {
+          "e": 1489,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1521,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1553,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1713,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1745,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1777,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1809,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        }
+      ],
+      "scope": "complete original B0=H_(2h-1) coefficient under the selected auxiliary-prime congruence; no VOA observation value assigned"
+    },
+    {
+      "n": 1,
+      "m": 433,
+      "m_mod144": 1,
+      "h": 433,
+      "beta": "1/433",
+      "kappa": 1,
+      "epsilon3": 1,
+      "prime": 3,
+      "q": 1026,
+      "q_prime": 1026,
+      "normal_r": 0,
+      "a": 865,
+      "original_gamma_a": 1,
+      "original_raised_weight_count": 1732,
+      "nonzero_raised_coefficients_mod_p": 18,
+      "complete_outer_d_coefficients": 2597,
+      "exact_B0_mod_p": 1,
+      "literal_raised_contributions_mod_p": [
+        {
+          "e": 433,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 460,
+          "p_coefficient": 2,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 487,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 514,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 541,
+          "p_coefficient": 2,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 568,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1162,
+          "p_coefficient": 2,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1189,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1216,
+          "p_coefficient": 2,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1243,
+          "p_coefficient": 2,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1270,
+          "p_coefficient": 1,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1297,
+          "p_coefficient": 2,
+          "full_tau": 0,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1891,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 1,
+          "source_contribution": 1
+        },
+        {
+          "e": 1918,
+          "p_coefficient": 2,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1945,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1972,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 1999,
+          "p_coefficient": 2,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        },
+        {
+          "e": 2026,
+          "p_coefficient": 1,
+          "full_tau": 1,
+          "full_inner_I": 0,
+          "source_contribution": 0
+        }
+      ],
+      "scope": "complete original B0=H_(2h-1) coefficient under the selected auxiliary-prime congruence; no VOA observation value assigned"
+    }
+  ],
+  "full_source_fixture": {
+    "h": 5,
+    "beta": "1/5",
+    "kappa": 1,
+    "epsilon3": 1,
+    "original_H_rows": 4740,
+    "reconstruction_is_exact": true,
+    "independent_modular_H_comparisons": {
+      "2": 70,
+      "3": 750
+    },
+    "kernel_components": [
+      {
+        "kernel_index": 0,
+        "exact_kernel_coefficient": 1,
+        "v2": 0,
+        "v3": 0,
+        "nonzero_component_H_rows": 3735,
+        "module_bound": 92,
+        "neutral_bound": 100
+      },
+      {
+        "kernel_index": 1,
+        "exact_kernel_coefficient": -6,
+        "v2": 1,
+        "v3": 1,
+        "nonzero_component_H_rows": 3935,
+        "module_bound": 94,
+        "neutral_bound": 102
+      },
+      {
+        "kernel_index": 2,
+        "exact_kernel_coefficient": 21,
+        "v2": 0,
+        "v3": 1,
+        "nonzero_component_H_rows": 4135,
+        "module_bound": 96,
+        "neutral_bound": 104
+      },
+      {
+        "kernel_index": 3,
+        "exact_kernel_coefficient": -56,
+        "v2": 3,
+        "v3": 0,
+        "nonzero_component_H_rows": 4335,
+        "module_bound": 98,
+        "neutral_bound": 106
+      },
+      {
+        "kernel_index": 4,
+        "exact_kernel_coefficient": 126,
+        "v2": 1,
+        "v3": 2,
+        "nonzero_component_H_rows": 4535,
+        "module_bound": 100,
+        "neutral_bound": 108
+      },
+      {
+        "kernel_index": 5,
+        "exact_kernel_coefficient": -252,
+        "v2": 2,
+        "v3": 2,
+        "nonzero_component_H_rows": 4735,
+        "module_bound": 102,
+        "neutral_bound": 110
+      }
+    ],
+    "complete_normal_form_groups": 1109,
+    "nonzero_normal_form_coefficients": 11090,
+    "coefficient_ideal_valuation_checks": 2218,
+    "normal_form_sha256": "d5aa7a53b4f095e6ed03d39dd7c926accd223fcaf70524944be5d8cfc9d86cff",
+    "unit_normal_coefficients": {
+      "2": 126,
+      "3": 1400
+    },
+    "retained_nonzero_top_diagonal_rows": 33,
+    "minimum_top_diagonal_coefficient_v2": 1,
+    "rational_max_middle_offset": 97,
+    "unit_normal_max_middle_offset": {
+      "2": 78,
+      "3": 80
+    },
+    "rational_neutral_bound": 110,
+    "dyadic_neutral_bound": 101,
+    "ternary_neutral_bound": 106,
+    "retained_actual_unit_row": {
+      "q": 6,
+      "q_prime": 6,
+      "r": 0,
+      "a": 9,
+      "exact_B0": "86007269689576681572081264002452759/710542735760100185871124267578125",
+      "residues_mod_2_3": [
+        1,
+        2
+      ],
+      "scope": "complete singular coefficient in the specified carrier, not an assigned VOA value"
+    }
+  }
+}

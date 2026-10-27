@@ -1,0 +1,288 @@
+{
+  "status": "passed",
+  "scope": "exact tensor current algebra fixtures; no holomorphic VOA realization claim",
+  "generic_graph_checks": [
+    {
+      "slots": 3,
+      "sl2_levels": [
+        1
+      ],
+      "edge_checks": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "exact_mode_pairing": "2152/385"
+        },
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "exact_mode_pairing": "3022/11"
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "exact_mode_pairing": "42932/385"
+        }
+      ],
+      "isolated_HH_HT_TH_TT_checks": 12,
+      "independent_PBW_modes": "passed"
+    },
+    {
+      "slots": 4,
+      "sl2_levels": [
+        2
+      ],
+      "edge_checks": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "exact_mode_pairing": "-13264/55"
+        },
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "exact_mode_pairing": "5002/77"
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "exact_mode_pairing": "18804/35"
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "exact_mode_pairing": "-12452/35"
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "exact_mode_pairing": "3134/5"
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "exact_mode_pairing": "-39692/385"
+        }
+      ],
+      "isolated_HH_HT_TH_TT_checks": 24,
+      "independent_PBW_modes": "passed"
+    },
+    {
+      "slots": 4,
+      "sl2_levels": [
+        2,
+        3
+      ],
+      "edge_checks": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "exact_mode_pairing": "-40960/77"
+        },
+        {
+          "edge": [
+            0,
+            2
+          ],
+          "exact_mode_pairing": "76596/385"
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "exact_mode_pairing": "1225768/1155"
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "exact_mode_pairing": "-291416/385"
+        },
+        {
+          "edge": [
+            1,
+            3
+          ],
+          "exact_mode_pairing": "497936/385"
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "exact_mode_pairing": "-15628/55"
+        }
+      ],
+      "isolated_HH_HT_TH_TT_checks": 24,
+      "independent_PBW_modes": "passed"
+    }
+  ],
+  "weighted_original_metric_checks": [
+    {
+      "affine_sl2_level": 1,
+      "weighted_tau1_contraction": "192",
+      "original_metric_costs": [
+        {
+          "p": 2,
+          "delta_cur": 1,
+          "delta_wedge3": 1,
+          "value_valuation": 6,
+          "cleared_valuation": 8
+        },
+        {
+          "p": 3,
+          "delta_cur": 0,
+          "delta_wedge3": 0,
+          "value_valuation": 1,
+          "cleared_valuation": 1
+        }
+      ]
+    },
+    {
+      "affine_sl2_level": 2,
+      "weighted_tau1_contraction": "12",
+      "original_metric_costs": [
+        {
+          "p": 2,
+          "delta_cur": 2,
+          "delta_wedge3": 4,
+          "value_valuation": 2,
+          "cleared_valuation": 8
+        },
+        {
+          "p": 3,
+          "delta_cur": 0,
+          "delta_wedge3": 0,
+          "value_valuation": 1,
+          "cleared_valuation": 1
+        }
+      ]
+    },
+    {
+      "affine_sl2_level": 3,
+      "weighted_tau1_contraction": "64/27",
+      "original_metric_costs": [
+        {
+          "p": 2,
+          "delta_cur": 1,
+          "delta_wedge3": 1,
+          "value_valuation": 6,
+          "cleared_valuation": 8
+        },
+        {
+          "p": 3,
+          "delta_cur": 1,
+          "delta_wedge3": 3,
+          "value_valuation": -3,
+          "cleared_valuation": 1
+        }
+      ]
+    },
+    {
+      "affine_sl2_level": 9,
+      "weighted_tau1_contraction": "64/2187",
+      "original_metric_costs": [
+        {
+          "p": 2,
+          "delta_cur": 1,
+          "delta_wedge3": 1,
+          "value_valuation": 6,
+          "cleared_valuation": 8
+        },
+        {
+          "p": 3,
+          "delta_cur": 2,
+          "delta_wedge3": 6,
+          "value_valuation": -7,
+          "cleared_valuation": 1
+        }
+      ]
+    },
+    {
+      "affine_sl2_level": 27,
+      "weighted_tau1_contraction": "64/177147",
+      "original_metric_costs": [
+        {
+          "p": 2,
+          "delta_cur": 1,
+          "delta_wedge3": 1,
+          "value_valuation": 6,
+          "cleared_valuation": 8
+        },
+        {
+          "p": 3,
+          "delta_cur": 3,
+          "delta_wedge3": 9,
+          "value_valuation": -11,
+          "cleared_valuation": 1
+        }
+      ]
+    }
+  ],
+  "physical_low_returns": [
+    {
+      "m": 5,
+      "n": 1,
+      "affine_sl2_level": 1,
+      "original_c": 1,
+      "full_Q_terms": 120,
+      "M": "11031/1953125",
+      "T_Q": "26988/1953125",
+      "P": "-11790627/31250000",
+      "V": "-35528673/31250000",
+      "A": "95031/125000",
+      "actual_physical_coordinate": "passed",
+      "complete_nonabelian_triples": "retained"
+    },
+    {
+      "m": 5,
+      "n": 2,
+      "affine_sl2_level": 2,
+      "original_c": 2,
+      "full_Q_terms": 120,
+      "M": "507642/1953125",
+      "T_Q": "440496/1953125",
+      "P": "-52398429/1953125",
+      "V": "-157846626/1953125",
+      "A": "842436/15625",
+      "actual_physical_coordinate": "passed",
+      "complete_nonabelian_triples": "retained"
+    },
+    {
+      "m": 7,
+      "n": 1,
+      "affine_sl2_level": 3,
+      "original_c": 1,
+      "full_Q_terms": 336,
+      "M": "-475253/51883209",
+      "T_Q": "733924/51883209",
+      "P": "-199963373/415065672",
+      "V": "-592719235/415065672",
+      "A": "449121/470596",
+      "actual_physical_coordinate": "passed",
+      "complete_nonabelian_triples": "retained"
+    }
+  ]
+}
