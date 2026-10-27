@@ -4,6 +4,8 @@ Date: 2026-10-27. Status: new synthesis of the two explicit arguments in this at
 
 Continuation on 2026-10-28 (Asia/Shanghai): the section “Sharper conductor and seed budget” below replaces arbitrary normalization defect by the higher-type conductor deficit and then transports the endpoint cost back to the seed prime. The original estimates remain valid.
 
+Fourth-batch refinement: [finite marking](flop-finite-marking.md) closes the fixed-prime marked-norm problem in two Du Val sectors. For smooth irrational ruled seeds, the remaining norm is bounded by the seed degree of the ruling fiber. The resulting fiber-degree escape uses positive uniform spectral charge and the explicit null-wall limit; it is not a uniform bound over varying primes. The separate [vertical-conductor theorem](type-iii-vertical-conductor.md) gives new degree-two constraints but does not remove its uncontrolled section term.
+
 ## Result
 
 The normalization formula supplies a Chern lower bound in a singular-image sector where the earlier universal bound is unavailable. Combining it with the signed-inertia theorem gives a quantitative alternative: divisorial endpoint walls approaching the seed null class require either unbounded marked flop-curve norm or growing singularity defect of the endpoint image curve.

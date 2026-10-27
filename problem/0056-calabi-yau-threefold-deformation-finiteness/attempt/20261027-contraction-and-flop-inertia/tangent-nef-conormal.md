@@ -1,6 +1,8 @@
 # Nonlinear neighborhoods with nef conormal bundle
 
-Date: 2026-10-28 (Asia/Shanghai). Status: a third-batch continuation of [socle duality](tangent-socle.md). The arguments below retain the full actual-kernel hypotheses and are proposed proofs pending independent review.
+Date: 2026-10-28 (Asia/Shanghai). Status: a third-batch continuation of [socle duality](tangent-socle.md), with the fourth-batch zero-degree correction incorporated below. The arguments retain the full actual-kernel hypotheses and are proposed proofs pending independent review.
+
+The subsequent [small-incidence theorem](tangent-small-incidence.md) corrects the zero-degree Hessian count, closes both small branches, and isolates the positive-normal remainder without assuming a list of normal types. The nef-conormal theorem proved here is unchanged.
 
 ## Result and hypotheses
 
@@ -29,7 +31,7 @@ The new conclusions are:
    \tag{N3}
    \]
    Here \(b=h^0(\mathcal O_B)\), and \(L\) is the actual nef-big line bundle supplied by the kernel. Since \(\deg N_{D/Y}=-2\), the conormal hypothesis means precisely the normal types \((-1,-1)\) and \((0,-2)\).
-3. For a noncurvilinear connected thickening on a \((1,-3)\)-curve, the same deformation budget leaves only a small numerical branch \((b_i,m_i,r_i)=(2,4,1)\), or
+3. For a noncurvilinear connected thickening on a \((1,-3)\)-curve, the corrected deformation count leaves the small numerical branches \((b_i,m_i,r_i)=(2,4,1),(3,6,1)\), or
    \[
    a_{i,1}=a_{i,2}=1,\qquad r_i=2,\qquad
    b_i=m_i,\qquad h^0(N_{B_i/Y})=2.
@@ -37,7 +39,7 @@ The new conclusions are:
    \]
    This last line is a remaining case, not an existence assertion or an exclusion.
 
-The first statement is stronger than assuming a split neighborhood. The proof constructs a formal retraction and uses finite-flat duality; it does not identify a \((0,-2)\) neighborhood with its normal bundle. The small branch in item 3 is subsequently closed by the companion [trace-integrality theorem](tangent-trace-integrality.md), because its two-dimensional connected trace algebra is curvilinear.
+The first statement is stronger than assuming a split neighborhood. The proof constructs a formal retraction and uses finite-flat duality; it does not identify a \((0,-2)\) neighborhood with its normal bundle. Both small branches in item 3 are closed by the subsequent small-incidence theorem. The length-three trace algebra is not assumed curvilinear.
 
 ## A sharper first-neighborhood cost
 
@@ -256,7 +258,7 @@ The proof also gives a slightly broader sufficient condition: there is just one 
 
 ## The remaining positive-normal case
 
-For comparison suppose \(N_{D/Y}=\mathcal O(1)\oplus\mathcal O(-3)\) and \(B\) is noncurvilinear. Formula (N6) and (N2) exclude \((a_1,a_2)=(2,1),(1,2),(2,2)\). If one degree is zero, its line bundle on \(B\) is trivial by the Picard restriction isomorphism, and its inverse contributes \(b_i\) to \(h^0(N_{B/Y})\). Thus \((2,0)\) and \((0,2)\) contribute at least \(3+b_i>3\) and are also impossible.
+For comparison suppose \(N_{D/Y}=\mathcal O(1)\oplus\mathcal O(-3)\) and \(B\) is noncurvilinear. Formula (N6) and (N2) exclude \((a_1,a_2)=(2,1),(1,2),(2,2)\). If one degree is zero, its line bundle on \(B\) is trivial by the Picard restriction isomorphism; the other inverse is \(\omega_B\), whose \(H^0\) vanishes by \(H^1(\mathcal O_B)=0\). Hence the exact total cost in this case is \(b_i\le3\). The first-neighborhood cost injects into the already counted trivial inverse and must not be added again. This corrects the earlier \(3+b_i\) and \(b_i+1\) counts.
 
 For any Gorenstein thickening with smooth integral support and generic multiplicity \(m_i\), Riemann–Roch and duality give
 
@@ -265,15 +267,15 @@ m_i r_i=-\deg\omega_{B_i}=2\chi(\mathcal O_{B_i})=2b_i>0.
 \tag{N23}
 \]
 
-If the remaining degrees are \((1,0)\) or \((0,1)\), (N6) gives \(b_i+1\le3\). A transverse embedding-dimension-two Gorenstein algebra has length at least four, so (N23) forces exactly \(b_i=2,m_i=4,r_i=1\). This branch uses all three deformation dimensions.
+A transverse embedding-dimension-two Gorenstein algebra has length at least four. Consequently a zero degree and \(b_i\le3\), together with (N23), force \(r_i=1\), with \((b_i,m_i)=(2,4)\) or \((3,6)\). In particular \((2,0)\) and \((0,2)\) are excluded by Riemann--Roch rather than by adding a second cost. These two small branches use respectively two and three deformation dimensions.
 
 Otherwise \((a_1,a_2)=(1,1)\), so \(r_i=2\), \(b_i=m_i\), and the two Hessian line bundles are isomorphic. Each inverse has at least one global section by (N6); the total bound of three then makes each space exactly one-dimensional. Hence \(h^0(N_{B_i/Y})=2\), proving (N4).
 
-The proof does not bound \(m_i\) in this last case. The formal-retraction argument used for nef conormal fails at higher order for \(\mathcal O(-1)\oplus\mathcal O(3)\), and its negative summand also invalidates the global-generation argument for \(V\). These are concrete missing inputs. Reducible connected reduced supports are another remaining case. Neither is silently included in (N3).
+This proof does not bound \(m_i\) in the last case. The ambient formal-retraction argument used for nef conormal fails at higher order for \(\mathcal O(-1)\oplus\mathcal O(3)\), and its negative summand invalidates the global-generation argument for \(V\). The later [positive-normal analysis](tangent-positive-normal.md) instead obtains a retraction of the actual thickening from a globally generated degree-one Hessian line bundle. It gives a three-dimensional socle and closes the rank-two quadratic-jet subcase, while leaving the stated higher-order cases open. Reducible connected reduced supports remain outside (N3).
 
-There is a useful combined reduction with [trace integrality](tangent-trace-integrality.md). The branch \(b_i=2\) has \(A_i\simeq\mathbf C[\epsilon]/(\epsilon^2)\), so that theorem gives the bounded/fibered alternative, regardless of the other connected supports. Suppose additionally that every connected reduced support is a smooth \(\mathbf P^1\) whose normal type is one of \((-1,-1),(0,-2),(1,-3)\). Any remaining unbounded nonfibered branch must then have exactly one noncurvilinear component, with normal type \((1,-3)\) and the data in (N4); all others are generically curvilinear. Indeed each surviving noncurvilinear component costs at least two dimensions of (N2), the \((0,-2)\) case is excluded, and the ordinary case was closed above. Every connected global trace algebra must also have embedding dimension at least two. This is a conditional reduction under the displayed normal-type list, not a proof that the list exhausts every support in the original problem.
+The [small-incidence theorem](tangent-small-incidence.md) supplies the current combined reduction. Both corrected zero-degree branches give the bounded/fibered alternative, regardless of the other connected supports. If every connected reduction is smooth, any nonfibered case with \(b>49\) must have \(B\) itself connected, supported on one \((1,-3)\)-curve with the data (N4). For all other normal types the first-neighborhood costs, nef-conormal theorem and ordinary-support theorem suffice. No normal-type list is imposed in this newer statement.
 
-The parallel [coprime-incidence theorem](tangent-coprime-incidence.md), preserved during integration, sharpens this remainder further. Work with a nonfibered object with \(b>49\), so residue concentration holds and the tangent curve cannot be numerically three-connected. Its unique noncurvilinear support has \(r_0=2\). If its Stein degree \(d\ge2\) were odd, the coprime criterion would make the curve numerically \(2(d-1)\)-connected, a contradiction. Thus \(d\) is even. Every other connected support is generically curvilinear and has \(1\le r_j\le3\) by its remaining deformation budget and (N23); ambient graph normality there gives \(d\mid r_j\). Consequently, if any other component exists, all such components have \(r_j=2\) and \(d=2\). If the exceptional scheme is connected, this argument gives even Stein degree but no upper bound.
+The [coprime-incidence theorem](tangent-coprime-incidence.md) still forces even Stein degree in the remaining \(r=2\) case. The disappearance of additional connected factors uses a separate fact: under residue concentration, trace-integrality Lemma 1 excludes \(d=2\) when \(B\) is disconnected. The new positive-normal note further controls the quadratic jets and the possible distribution of orders on nodal tangent branches.
 
 ## References and dependency boundary
 

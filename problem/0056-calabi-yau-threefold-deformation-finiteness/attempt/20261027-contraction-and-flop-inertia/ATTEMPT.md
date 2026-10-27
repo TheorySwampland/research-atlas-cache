@@ -10,15 +10,32 @@ Repair the singular-image type-III dependency where possible, use the signed ine
 
 ## Status
 
-The initial batches and parallel continuations on 2026-10-27 and 2026-10-28 (Asia/Shanghai) are recorded below. This continuation starts from the published second batch 3eec518, preserves the concurrent coprime-incidence/conormal-filtration addition 2e6082a, and adds a degree-two conductor criterion, exact Du Val width budgets, and two stronger common-point polarization theorems. The original finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
+The fourth batch on 2026-10-28 (Asia/Shanghai) continues the published 00db885, with the earlier parallel coprime-incidence/conormal-filtration notes preserved. It adds vertical-conductor descent, finite marking in two Du Val sectors, corrected small-incidence arguments, and a positive-normal trace-algebra theorem. The original finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
 
 ## Conclusion
 
-Quadratic conductor gluing controls the degree-two type-III sector, Du Val singularities pay for excess flop width, and either one curvilinear global trace factor or smooth nef-conormal supports suffice for the bounded/fibered common-point alternative.
+The vertical conductor descends even at singular degree-two images; two fixed-seed Du Val sectors have finite marked negative curves; and the smooth-support tangent remainder is isolated to one positive-normal thickening, with its independent quadratic-jet sector now closed.
 
 ## Latest continuation
 
-The latest continuation adds four complete proof notes.
+The fourth batch adds four proof notes.
+
+| Note | New result | Essential scope |
+| --- | --- | --- |
+| [Vertical conductor descent](type-iii-vertical-conductor.md) | In degree-two Stein type, \(Z=\tau^*Z_0\) and \(\mathcal O_{C^{\mathrm n}}(-Z_0)\subseteq\mathfrak c_C\). Thus \(b=2\ell\ge2c(C)\), and the arithmetic-genus penalty is compensated at local CM type at most two. Also \(\operatorname{Sing}C=f\{x:\operatorname{mult}_xE\ge3\}\). | Actual smooth crepant contraction. The remaining section term \(D^2\) is not uniformly controlled; no universal Chern bound follows. |
+| [Finite marking](flop-finite-marking.md) | For a fixed Du Val seed, all negative marked flop classes form a finite set if \(E_0^3>0\) or its resolution is irrational ruled. For smooth irrational ruled seeds, they come from the \(2n\) seed-effective classes \(e_i,F-e_i\), each bounded by the ruling fiber. | Nonpositive elementary simple flops, arbitrary zero steps. These are fixed-seed bounds; a varying-prime bound remains missing. |
+| [Small incidence and isolation](tangent-small-incidence.md) | Corrects the zero-degree Hessian count to \((b_i,m_i,r_i)=(2,4,1)\) or \((3,6,1)\), and closes both. Under residue concentration, disconnected \(B\) excludes double Stein degree. With all connected reductions smooth, a large nonfibered case has one connected \((1,-3)\) support; no normal-type list is assumed. | The full actual-kernel, Hessian and deformation-budget hypotheses. Reducible or singular connected reductions are not included. |
+| [Positive-normal trace algebra](tangent-positive-normal.md) | The residual thickening admits a Hessian-pencil retraction with \(V=\mathcal O(1)\oplus\mathcal O^{m-2}\oplus\mathcal O(-1)\). Its trace algebra has socle dimension three and a canonical ribbon quotient. Independent quadratic jets force the bounded/fibered alternative; nodal remaining jets have branch orders differing by at most four. | The isolated \((1,-3)\), Hessian-degree \((1,1)\) sector. Dependent or vanishing quadratic jets still require control. |
+
+The positive-normal result closes a further genuinely noncurvilinear trace sector: the global algebra has type three, so the earlier one-curvilinear-factor theorem does not apply to it. A degree-one incidence cluster nevertheless has restriction cokernel exactly one. Combining this with the canonical sections on each tangent component bounds a long normalized branch. Independent quadratic jets give orders \(2,m-2\), forcing \(m\le8\) in the hypothetical double-component case. The same socle calculation bounds the actual isolated full base ideal on the canonical ample model by colength four; this is not a multiplicity-two or degree-two conclusion.
+
+One correction to the previous batch is incorporated in [the nef-conormal note](tangent-nef-conormal.md): when a Hessian degree is zero, the positive-degree first-neighborhood contribution lands in the already counted trivial inverse summand. The total cost is \(b_i\), not \(b_i+1\) or \(b_i+3\). This leaves the additional small possibility \((b_i,m_i)=(3,6)\). The new incidence proof closes it without assuming its trace algebra is curvilinear. The nef-conormal theorem itself is unchanged.
+
+For contractions, the new vertical identity is \(\delta=b/2-h^0(\mathcal O_V)\), and a length comparison forces descent to an actual ideal in the image-curve conductor. For flops, Hodge index controls positive-cube seeds, while a negative-definite vertical root space controls irrational ruled resolutions. A rational elliptic surface calculation records why the latter mechanism fails in a semidefinite root space, without claiming those reflection words occur in CY3 flop paths.
+
+## Third-batch continuation
+
+The third batch added the following four complete proof notes.
 
 | Note | New result | Essential scope |
 | --- | --- | --- |
@@ -31,7 +48,7 @@ The trace theorem closes the preceding double-Stein, connecting-length-one-or-tw
 
 The flop theorem sharpens the spectral moment ratio to one in the propagated Du Val sector. It also explains the remaining marking issue: an E-trivial ordinary flop acts on ambient divisor restrictions by a reflection in a surface (−2)-curve, even when the surface itself stays isomorphic. Intrinsic rank and width bounds therefore do not yet bound transported curve norms.
 
-Combining the two new tangent notes gives a more focused smooth-support remainder. If the normal types are assumed to lie in {(-1,-1),(0,-2),(1,-3)}, any unbounded nonfibered branch must have exactly one generically noncurvilinear component, on a (1,-3)-curve, with Hessian degrees (1,1), incidence degree two, bᵢ equal to transverse multiplicity, and h⁰(N)=2. All other components are generically curvilinear, and every connected global trace algebra has embedding dimension at least two. The preserved coprime-incidence theorem additionally forces even Stein degree; if another connected support exists, its incidence degree is two and the Stein degree is exactly two. The displayed normal-type list is an explicit hypothesis of this reduction.
+The third batch isolated a positive-normal remainder under a specified list of normal types. The fourth-batch small-incidence note corrects its small zero-degree count and removes that list: with all connected reductions smooth, a large nonfibered remainder must have \(B\) itself connected on one \((1,-3)\)-curve, with Hessian degrees \((1,1)\), incidence degree two, \(b=m\), and \(h^0(N)=2\). Its Stein degree is even. The positive-normal note gives the stronger current trace and quadratic-jet constraints.
 
 ## Parallel continuation retained
 
@@ -95,9 +112,9 @@ The new results do not supply a rational nef selector on every CY₃, a uniform 
 
 The next concrete tasks are:
 
-1. Control the higher-type curve-conductor deficit of actual degree-one type-III centers, or prove a sufficient local-type restriction. In degree two, control the full conductor's failure to be locally free quadratic at singular image points.
-2. Bound the seed normalization budget χ(Q₀)−p₀ for nonnormal primes, or control the realized reflection words and marked restriction maps in the remaining neutral flop sector. The exact Du Val width budget does not settle that marking problem; mixed-sign and reducible flopping loci require further work.
-3. Treat the common-point branch in which every connected global trace algebra is noncurvilinear, beyond the smooth nef-conormal support sector. Positive-normal smooth supports have the narrower residual data above; reducible connected supports still require separate control.
+1. Control the higher-type curve-conductor deficit of actual degree-one type-III centers, or prove a sufficient local-type restriction. In degree two the vertical divisor now descends; the remaining issues are its section self-intersection and nonquadratic gluing at the forced multiplicity-three locus.
+2. Bound the seed normalization budget χ(Q₀)−p₀ for nonnormal primes, and obtain bounds uniform as Du Val seed primes vary. Fixed-seed marking is now finite in the two sectors above; rational resolutions with nonpositive canonical square, mixed-sign paths and reducible flopping loci still require further work.
+3. Control dependent or vanishing quadratic jets in the isolated positive-normal common-point thickening, using its type-three trace algebra, canonical ribbon and colength-four base ideal. Reducible or singular connected reduced supports require separate treatment.
 
 The previously withdrawn universal negative-prime shortcuts remain conditional. Every new theorem states precisely which hypotheses are retained.
 

@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: new derived result with complete arguments under the hypotheses stated below, pending independent mathematical review. The general deformation-finiteness proposition remains unresolved.
 
+Fourth-batch continuation: [vertical conductor descent](type-iii-vertical-conductor.md) now proves \(Z=\tau^*Z_0\), with \(\mathcal O_{C^{\mathrm n}}(-Z_0)\) contained in the image-curve conductor, even when \(C\) is singular. It also identifies the singular image with the image of the multiplicity-at-least-three locus of \(E\). The uncontrolled section self-intersection and nonquadratic gluing remain; the smooth-image theorem below is unchanged.
+
 ## Result
 
 Let \(f:X\to Y\) be an actual primitive projective crepant type-III contraction from a smooth projective threefold with \(K_X\simeq\mathcal O_X\). Let \(E\) be its exceptional prime and \(C=f(E)_{\mathrm{red}}\) its integral image curve. This note treats **degree-two Stein type**: the normalization of the generic conic \(E_\eta\) has a quadratic constant-field extension of \(\mathbb C(C)\).

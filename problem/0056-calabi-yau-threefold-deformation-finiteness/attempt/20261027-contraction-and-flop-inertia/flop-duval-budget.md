@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: continuation of the Euler-defect and flop-inertia notes. Proofs supplied; independent review pending. This is a geometric refinement of the Euler-neutral sector, not a proof of unrestricted CY3 deformation finiteness.
 
+Fourth-batch continuation: [finite marking](flop-finite-marking.md) controls all negative-step marked covectors for a fixed Du Val seed with positive cube or with irrational ruled resolution. In the smooth irrational ruled case they come from at most \(2(\rho(E_0)-2)\) seed-effective classes, bounded by the ruling fiber. The bounds remain dependent on the seed and do not control every varying prime.
+
 ## 1. Result and relation to the preceding attempt
 
 The preceding Euler identity leaves a normal seed prime in the local sector

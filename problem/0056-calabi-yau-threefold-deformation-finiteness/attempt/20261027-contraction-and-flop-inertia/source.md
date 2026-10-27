@@ -40,7 +40,7 @@ The new relative vanishing application is checked against [Murayama, Relative va
 
 The low-type Chern repair does not restore a positive-cube implication: the new conductor note records the remaining negative-cube numerical branch explicitly. The ordinary-support tangent theorem is conditional on every connected reduced exceptional support being a single smooth (-1,-1)-curve; it does not assert that this hypothesis always holds.
 
-## Current continuation on 2026-10-28
+## Third-batch continuation on 2026-10-28
 
 This batch continues the published second batch [3eec518](https://github.com/ACACIA0047/research-cache/commit/3eec518133b6fefc7f77ba395592f8be0456c78a). At the start of the batch the cache main was `499f1ec7697b2d9cb43e71c922b02bf4924bd56e`, while the source main remained `8fd695b4692cba500887221f9a827c61d0c0cb93`. Only this attempt's files are used as the writable continuation; concurrent work on cache main is preserved by creating the final tree on the freshly read head and updating it with an expected-head check.
 
@@ -59,6 +59,22 @@ Targeted mathematical cross-checks covered the two conductor/width arguments, th
 At publication, an expected-head content check detected the concurrent commit [2e6082a](https://github.com/ACACIA0047/research-cache/commit/2e6082a200342bed1c7ff31ded77e8c5b7a5bc7b). Its two proof notes are preserved byte-for-byte, and its entry/source additions are merged here. The newer nef-conormal theorem strengthens the historical residual boundary of the filtration note; no parallel mathematical content is discarded.
 
 Coprime-incidence connectedness and smooth-support conormal filtration are recorded in [tangent-coprime-incidence.md](tangent-coprime-incidence.md) and [tangent-conormal-filtration.md](tangent-conormal-filtration.md). They use only the pinned source's actual nodal kernel, the previously published tangent graph and polarization package, elementary finite separable field-degree arguments, and coherent-sheaf filtration on rational support. Their new conclusions are conditional and pending independent review; the source repo remains read-only.
+
+## Fourth-batch continuation on 2026-10-28
+
+This batch continues the verified published commit [00db885](https://github.com/ACACIA0047/research-cache/commit/00db885b9e4b9a44cefa9b252cd35289593e6eb1). Both remote heads were refreshed at its start: the cache was at that commit, and the source remained at the pinned 8fd695b4692cba500887221f9a827c61d0c0cb93. The full problem statement and repository workflow were reread; the write boundary remains this same attempt directory.
+
+Four proof notes record the new work: [vertical conductor descent](type-iii-vertical-conductor.md), [finite marking](flop-finite-marking.md), [small incidence and isolation](tangent-small-incidence.md), and [positive-normal trace algebra](tangent-positive-normal.md). The first two address actual contraction geometry and actual surface restriction maps. The tangent pair corrects a small-branch count, removes the earlier prescribed normal-type list, and closes a new sector whose global trace algebra is noncurvilinear.
+
+The correction is substantive and explicit. For a zero Hessian degree, the inverse of the other Hessian line bundle is the dualizing sheaf, with no global sections. Thus the total deformation cost is \(b_i\), and a first-neighborhood contribution to the trivial inverse cannot be added again. The earlier nef-conormal note omitted \((b_i,m_i,r_i)=(3,6,1)\) and used the same double counting to exclude \((2,0)\). Its text is corrected in place with an explanation. Riemann--Roch excludes \((2,0)\), while the new small-incidence proof closes both allowed small branches. This change does not affect the nef-conormal theorem or the large \((1,1)\) branch.
+
+The degree-two conductor argument uses the complete nonreduced vertical conductor subcurve, canonical-module duality, and a fundamental-cycle degree calculation. Its exact length identity then forces descent by equality in two opposing length inequalities. The relevant duality and degree statements were checked in [Kollár, Duality and normalization](https://arxiv.org/pdf/1811.00042), [Stacks 47.16.5](https://stacks.math.columbia.edu/tag/0A7U), [Stacks 53.4](https://stacks.math.columbia.edu/tag/0E31), and [Stacks 33.44](https://stacks.math.columbia.edu/tag/0AYQ). The multiplicity criterion includes its parameter-reduction proof, so no unverified singularity classification is needed.
+
+The marking argument uses surface Hodge index, the numerical ruled lattice, point blowdowns, and a negative-definite vertical root space. Surface statements were checked in [Reid, Chapters on Algebraic Surfaces](https://arxiv.org/pdf/alg-geom/9602006). The zero-step proof permits arbitrary width. The fiber-degree escape corollary explicitly assumes \(R_F>2\), a uniform positive spectral charge, and \(c_2E/(H^2E)\to0\); it is not inferred from a zero-right-side inequality.
+
+The positive-normal proof constructs a retraction of the actual thickening from a Hessian pencil, without constructing a retraction or linearization of its ambient formal neighborhood. [Finite-flat Gorenstein duality](https://stacks.math.columbia.edu/tag/0C16) gives the vector-bundle splitting, and the evaluation algebra yields a canonical ribbon and socle dimension three. The scheme-level incidence divisor was checked against source trace-selection equation (21), before decomposing it into two degree-one Cartier clusters. The new branch-length inequality uses the actual restriction maps and canonical subspaces, with the existing [CFHR canonical theorem](https://people.dm.unipi.it/franciosi/lavori/embeddings.pdf) retained under its stated hypotheses.
+
+Focused cross-checks covered the conductor's vertical duality and length descent, the Hodge and irrational-ruled marking arguments, the corrected small-incidence proof, and the positive-normal algebra and quadratic-jet argument. These are internal research checks, not external certification. The remaining section bound, varying-prime uniformity, higher tangent jets, and arbitrary nonsmooth connected supports are stated in the notes. The universal deformation-finiteness proposition remains unproved.
 
 ## Write boundary
 
