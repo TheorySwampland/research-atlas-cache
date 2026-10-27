@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "exact_checks": 97,
+  "root_fixtures": [
+    {
+      "m": 5,
+      "n": 2,
+      "dimensions": [
+        1,
+        6,
+        25
+      ],
+      "Y": "-7"
+    },
+    {
+      "m": 7,
+      "n": 3,
+      "dimensions": [
+        1,
+        6,
+        11,
+        37
+      ],
+      "Y": "-402/7"
+    },
+    {
+      "m": 11,
+      "n": 3,
+      "dimensions": [
+        1,
+        6,
+        11,
+        37
+      ],
+      "Y": "-3375"
+    },
+    {
+      "m": 13,
+      "n": 3,
+      "dimensions": [
+        1,
+        6,
+        11,
+        37
+      ],
+      "Y": "-10300"
+    },
+    {
+      "m": 17,
+      "n": 3,
+      "dimensions": [
+        1,
+        6,
+        11,
+        37
+      ],
+      "Y": "-56079"
+    }
+  ],
+  "derivative_root_sums": "passed",
+  "explicit_Gamma_integrality": "passed",
+  "six_observation_coefficients": "passed"
+}

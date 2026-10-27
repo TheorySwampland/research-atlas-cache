@@ -1,8 +1,8 @@
 # Selected-source continuation result
 
-Research date: 2026-10-27 (UTC). This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. Its first batch integrated the nineteen notes left by the interrupted forty-sixth batch and added three derivations and an exact certificate protocol. Its second batch applies that framework to the actual Kummer branch, integral translation sources, and the complete contracted vacuum return. Its third batch evaluates the complete weight-two return, supplies explicit full-circle endpoints, and preserves the original boundary contact in the finite certificate. The [source review](../input/source-review.md) identifies the inherited statements and their scope.
+Research date: 2026-10-27 (UTC). This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. Its first batch integrated the nineteen notes left by the interrupted forty-sixth batch and added three derivations and an exact certificate protocol. Its second batch applies that framework to the actual Kummer branch, integral translation sources, and the complete contracted vacuum return. Its third batch evaluates the complete weight-two return and supplies explicit full-circle endpoints and a contact-preserving certificate. Its fourth batch computes actual complete-source moments, the first odd neutral state and its nonabelian three-current channel, integral return interpolation, and the native coupled-circle contact. The [source review](../input/source-review.md) identifies the inherited statements and their scope.
 
-**The universal Lin–Pei proposition remains unresolved.** The newest arithmetic gain makes one complete observed vacuum channel integral by a permitted auxiliary-prime choice. All two-step returns of the actual weight-two Casimir now depend on two explicit scalars, including every noncommuting current term. Their universal integrality and the remaining complete-source comparison are not established. No counterexample satisfying all hypotheses has been obtained.
+**The universal Lin–Pei proposition remains unresolved.** The fourth batch extends the finite arithmetic calculation through the full weight-three one-step channel, including nonabelian currents, and compresses every positive-height two-step return of the actual weight-two/weight-three pair to six original observations. The actual complete-source moments retain a necessary zero-height term and vary with a legal finite compiler, so their companion higher rows cannot be omitted. Universal integrality of the six observations and the remaining complete physical-source comparison are not established. No counterexample satisfying all hypotheses has been obtained.
 
 ## Objective and unchanged arithmetic target
 
@@ -747,3 +747,273 @@ The code uses rational and integer arithmetic only. It rejects a wrong zero cont
 The immediate next arithmetic step is to extract the **actual two coefficient moments** multiplying \(\mathcal A,\mathcal B\) from the full \(F_h-X_h\) compiler, and add them before valuation. The higher neutral states through \(24h-\kappa\), mixed-weight channels and every original correction remain. The new full-circle witnesses identify the actual fused endpoint and can enter a complete relation matrix, while (35) ensures that boundary regularization preserves the specified source.
 
 The remaining global comparison still includes physical-square placement, positive partners, secondary data, the exterior contribution and the required native circle source. Neither the auxiliary-prime gain nor the two-scalar compression proves its integrality. The original proposition (1) remains open after this batch.
+
+## Fourth batch: actual source moments and the rows they must retain
+
+The [actual moment calculation](../work/actual-weight-two-moments.md) now supplies explicit finite sums for the complete \(F_h-X_h\) source, using its original common singular kernel, endpoint paths, raised inputs and \(K_{ij}\) compiler. It fills the previously unspecified coefficient interface in (20)–(24).
+
+One additional observation is necessary. A positive middle grade has the commutator return (30), but grade zero has the actual product \(\mathcal L^2\), where \(\mathcal L=\ell_0(C_2)\). Substituting zero into the positive-return polynomial would incorrectly delete this path. With a fixed legal compiler cutoff \(C\), the complete presentation is
+
+\[
+\boxed{
+c^2\ell_0(F_h-X_h)
+=M_0\mathcal L^2+M_A^{(C)}\mathcal A
++M_B^{(C)}\mathcal B
++\mathcal R_{\ne(2,2)}^{(C)}.}
+\tag{36}
+\]
+
+Every coefficient is given by finite tame-binomial sums in the note; the remainder contains **every** other row of the same collision reconstruction, including mixed weights and regular neutral terms. Each \(C_d\) already contains one original \(c\).
+
+There is an actual finite-window test of whether these moments are intrinsic. At admissible parameters \(h=m=5\), \(n=1\), \(\beta=1/5\), \(\kappa=1\), the two legal \(K_{ij}\) compiler cutoffs \(C=60,61\) both preserve the original module window \(22h+1=111\) and neutral cutoff \(24h-\kappa=119\). Their exact coefficients are:
+
+| Compiler cutoff | \(M_0\bmod27\) | \(M_A\bmod9\) | \(M_B\bmod27\) |
+| --- | ---: | ---: | ---: |
+| \(60\) | 13 | 0 | 6 |
+| \(61\) | 13 | 3 | 15 |
+
+Here \(M_0=g_2^2\), with
+\(g_2=-202520993312/5^{21}\). The complete exact rational moments and all nonzero nested coefficients are retained in the [calculation record](actual-moments-check.json). This is an evaluation of actual source coefficients; it does not assign a VOA value to the isolated block.
+
+Subtracting the two complete presentations gives an actual finite relation
+
+\[
+\boxed{
+3u\mathcal A+9v\mathcal B
+=\mathcal R_{\ne(2,2)}^{(60)}
+-\mathcal R_{\ne(2,2)}^{(61)},
+\qquad u,v\in\mathbb Z_3^\times.}
+\tag{37}
+\]
+
+The exact valuations one and two follow from the recorded rational differences. Thus the low block and its higher companions must be combined before valuation. Neither nonunit factor in (37) is canceled.
+
+The mechanism is visible directly in the actual locality relations. For the pair reconstruction with degree \(D_{lj}\), every \(r>D_{lj}\) satisfies
+
+\[
+\sum_{d=0}^r
+\binom{\alpha+L_j}{r-d}R_d^{lj}=0.
+\]
+
+Its \(R_2\) coefficient is nonzero, so simply retaining \(C_2\) and killing all higher rows does not descend to this actual operator presentation. An integral unit version can be obtained at a suitable higher \(p\)-power index; the note states the exact additional physical weight required and does not insert it into the old cutoff. The concrete comparison (37), in contrast, already lies inside the supplied finite window.
+
+## Fourth batch: integral interpolation of actual returns
+
+For fixed homogeneous neutral states \(a,b\) of weights \(u,v\), the positive-height physical-vacuum return is
+
+\[
+J_{ab}(\ell)
+=P_{ab}(\ell),\qquad
+P_{ab}(x)=\sum_{i=0}^{u+v-1}
+\binom{u-1+x}{i}\ell_0(a_i b).
+\]
+
+The [return interpolation theorem](../work/neutral-return-interpolation.md) proves
+\(P_{ba}(x)=-P_{ab}(-x)\). For a self-return of weight \(w\), the polynomial is odd of degree at most \(2w-1\), with the integer-valued basis
+
+\[
+f_r(x)=\binom{x+r}{2r+1},\qquad0\le r<w.
+\]
+
+The values at heights \(1,\ldots,w\) form a triangular matrix with diagonal one. Consequently
+
+\[
+\boxed{
+J_{aa}(\ell)\in I\ (\ell\ge1)
+\iff J_{aa}(1),\ldots,J_{aa}(w)\in I}
+\tag{38}
+\]
+
+for any DVR fractional ideal \(I\), without a quasiprimary assumption or any arithmetic division. A finite source window \(1\le\ell\le L\) requires only the first \(\min(w,L)\) samples.
+
+Mixed orientations have an integral Newton reconstruction from the first \(u+v-1\) positive samples of one orientation, when those sample heights fit the given window. Otherwise each consecutive finite prefix is retained separately. Zero-height paths remain \(\ell_0(a)\ell_0(b)\), and inserted higher-grade observations retain their reverse paths and mark commutators. This interpolation compresses specified actual states; it does not make the low block of (36) independent of its compiler.
+
+## Fourth batch: the first odd neutral state and six observations
+
+The [odd-source calculation](../work/neutral-odd-source.md) first keeps the orientation of the original opposite-charge pairing. Write \(T=L_{-1}\) and let \(r_0\) be physical reflection. Exact skew symmetry and Virasoro covariance give
+
+\[
+\boxed{
+C_3+r_0C_3=TC_2,\qquad
+Q_3:=2C_3-TC_2=(1-r_0)C_3,\qquad
+L_kQ_3=0\quad(k\ge1).}
+\tag{39}
+\]
+
+Thus \(Q_3\) is a genuine reflection-odd primary. It is not automatically zero. Using the current duals from (25), set
+
+\[
+H_r=\sum_{p,a}
+\left[(Te_a)^{(p)}e^{a\,(p+r)}
+-e_a^{(p)}(Te^a)^{(p+r)}\right],
+\qquad Z(z)=z\Psi'(z).
+\]
+
+The complete state decomposition is
+
+\[
+\boxed{
+Q_3=\frac{\epsilon c}{m^3}
+\sum_{r\in\mathscr D}Z(\zeta_m^r)H_r
++2C_3^{111}.}
+\tag{40}
+\]
+
+Here \(C_3^{111}\) is the complete three-current component, evaluated below. The derivative coefficients \(Z(\zeta_m^r)\) are tame integral: differentiation removes the constant \(D/12\). If \(d_1,D>0\) and \(m>2n+4\), this derivative-current component cannot vanish identically, by the degree of the nonzero polynomial \(z^n(1-z)^3Z(z)\). This rules out the proposed shortcut \(C_3=\tfrac12TC_2\) in general.
+
+For positive-height returns of the **full** states, define
+
+\[
+J_\ell^{de}
+=(C_d)_{\ell+d-1}(C_e)_{e-1-\ell}\big|_{\rm vac},
+\qquad d,e\in\{2,3\}.
+\]
+
+There is just one additional mixed observation \(P=J^{23}_1\):
+
+\[
+\boxed{
+\begin{aligned}
+J^{23}_\ell
+&=\ell P+\binom{\ell}{2}\mathcal A
++2\binom{\ell+1}{4}\mathcal B,\\
+J^{32}_\ell
+&=\ell P-\binom{\ell+1}{2}\mathcal A
+-2\binom{\ell+2}{4}\mathcal B.
+\end{aligned}}
+\tag{41}
+\]
+
+The proof uses the actual reflection parity of \(a_2Q_3\), the reflection-even weight-two physical-vacuum observation, and the original mode commutators. It retains the odd primary rather than setting it to zero.
+
+For the self-return of \(b=C_3\), put
+\(U=\ell_0(b_1b)-\ell_0(b_3b)\),
+\(V=\ell_0(b_3b)\), and \(W=b_5b\). Then
+
+\[
+J^{33}_\ell
+=\ell U+\binom{\ell+1}{3}V+\binom{\ell+2}{5}W,
+\]
+
+with \(U=J^{33}_1\), \(V=J^{33}_2-2J^{33}_1\), and
+\(W=J^{33}_3-4J^{33}_2+5J^{33}_1\). The top vacuum product \(b_5b\) is retained; \(b\) is not replaced by a quasiprimary state. Thus all four positive-height families lie in \(I\) exactly when the six actual observations
+
+\[
+\boxed{
+J^{22}_1,\ J^{22}_2,\ J^{23}_1,\
+J^{33}_1,\ J^{33}_2,\ J^{33}_3\in I.}
+\tag{42}
+\]
+
+The original scalar is \(c^2\) throughout, and the required sample offsets one through three lie inside the retained physical window. When \(V_1=0\), adding the \(C_3\) channels gives no extra integrality condition beyond the prior stress criteria \(n(cD)^2\in4R\) at two and \(n(cD)^2\in3R\) at three. With currents present, integrality of the six entries remains a substantive unresolved arithmetic question.
+
+## Fourth batch: complete nonabelian three-current reconstruction
+
+The [three-current calculation](../work/current-three-point-reconstruction.md) supplies the term \(C_3^{111}\) in (40). Its finite seed data are
+
+\[
+d_s=\dim V_s,\qquad
+K_s(x,y)=\operatorname{Tr}_{V_s}x_0y_0,\qquad
+\tau_s(x,y,z)=\operatorname{Tr}_{V_s}x_0y_0z_0,
+\quad0\le s\le n.
+\]
+
+The original triple traces are integral alternating tensors on the current lattice, with
+\(2\tau_s(x,y,z)=K_s([x,y],z)\). The algorithm retains \(\tau_s\) as an actual trace and never divides this identity by two in an integral source.
+
+For \(J_x(X)=XY(x,X)\), define the balanced trace
+\(F_N(X,Y)=\operatorname{Tr}_{V_N}J_x(X)J_y(Y)J_z(1)\).
+All diagonal poles are simple: the current double pole would leave a zero one-current trace. The actual grade bounds prove
+
+\[
+\boxed{
+X^NY^N(X-Y)(X-1)(Y-1)F_N(X,Y)
+\text{ is a polynomial of bidegree at most }(2N+2,2N+2).}
+\tag{43}
+\]
+
+Its coefficients are recovered by a six-term finite extraction from actual three-mode traces. An integer normal-order algorithm expresses each such trace using only \(d_s\) and \(\tau_s\), \(s\le N\). Hence the full three-slot current contribution is explicitly known from finite actual data. Root differences are units at two and three. The exact orbit factors are \(m^{-2}\) for the action, \(m^{-3}\) for the state reconstruction, and \(m^{-5}\) for its physical-vacuum contraction. Choosing each unordered three-slot translation orbit once introduces no factor \(1/6\).
+
+After the two contractions, the only current-form scalars needed are \(\Xi\) from (28) and
+
+\[
+\Theta_s
+=\frac12\operatorname{Tr}
+(\kappa^{-1}K_s\kappa^{-1}\operatorname{Kill}).
+\]
+
+Here \(\kappa\) denotes the current form. The half has an actual integral tensor interpretation, and the metric bounds are
+
+\[
+\boxed{
+\pi^{2\delta_{\rm cur}}\Theta_s\in R,\qquad
+\pi^{3\delta_{\rm cur}}\Theta_s\in6R,\qquad
+\pi^{2\delta_{\rm cur}}\ell_0(C_3^{111})\in cR.}
+\tag{44}
+\]
+
+The first follows from the even diagonal of the integral zero-mode trace form after clearing the inverse current metric. The second is the alternating three-tensor minor identity. The explicit finite rational coefficient formula is given in the note.
+
+With
+\[
+Y=\sum_{r\in\mathscr D}
+Z(\zeta_m^r)\,\zeta_m^r q'(\zeta_m^r)\in R,
+\]
+the full one-step formula is
+
+\[
+\boxed{
+\ell_0(C_3)
+=-\ell_0(C_2)
++\frac{\epsilon c\,d_1}{m^5}Y
++\ell_0(C_3^{111}).}
+\tag{45}
+\]
+
+For abelian currents the last term is zero. For an actually unimodular current metric it lies in \(6cR\). More generally it is integral if the **separately prescribed** original scalar satisfies \(v_\pi(c)\ge2\delta_{\rm cur}\). Under any of these stated conditions, the permitted auxiliary-prime choice that makes \(\ell_0(C_2)\) integral also makes \(\ell_0(C_3)\) integral. None is inferred by equating the magnetic opposite-top pairing with a seed pairing; the two-step observations (42) are different quantities and remain to be controlled.
+
+## Fourth batch: actual zero contact and a native coupled-circle repair
+
+The [native contact calculation](../work/native-circle-contact.md) checks the original Kummer compiler itself. Each original phase row occurs together with its prescribed Taylor subtraction:
+
+\[
+N=\sum_\eta a_\eta x^{K-k_\eta}
+\bigl(M_{c_\eta}-uT_{c_\eta,k_\eta}\bigr)w_\eta,
+\qquad M_c=uF_c.
+\]
+
+Since \(F_c-T_{c,k}\in x^kA\), the complete numerator lies in \(x^K\) already in the finite free cover of its original labels. Therefore its relation contact in (35) is **exactly \(\beta=0\)**. The actual physical/secondary constant rows also have zero contact. This removes that particular regular-lift uncertainty while preserving the original rational Taylor row and common clearing. It does not prove that the regular source belongs to the required relation module.
+
+For the actual pair \(\mathscr C=C_2\), let
+\(u_3=\mathscr C_0\mathscr C\) and
+\(v_2=\mathscr C_1\mathscr C\), already containing \(c^2\).
+The earlier full vacuum circles are literal invariant-label native physical circles. The note gives a nine-circle integer certificate for \(v_2+T_2+T_4\), using only these two fused labels and the vacuum, with physical weights at most seven.
+
+On their **actual overlapping** translation towers, \(2u_3=Tv_2\), the endpoint map is
+
+\[
+\mu(T^{[k]}v_2)=(-1)^k(k+1)v_2,\qquad
+\mu(T^{[k]}u_3)=(-1)^{k+1}\binom{k+2}{2}v_2.
+\]
+
+Its kernel is exactly the displayed full native vacuum-circle module, including at two. Thus the quotient is \(Rv_2\) with no residual two-torsion from treating the towers as independent. The corrected annular action
+\(\widehat A_\rho=\mu+(1-\mu)\rho^{L_0}\)
+forms a semigroup and has explicit finite integer images on every original circle and coupled tail. It is a corrected linear action preserving this source; no unmodified geometric annulus or VOA homomorphism is asserted.
+
+The remaining placement issue is concrete. These positive-weight repairs cannot change the original physical tuple's vacuum row \((cD_H)^2\). They also do not identify the missing first-charge \(-2,-1,+1\) rows with neutral circles or change the original first and secondary records. Their canonical input costs are still the actual costs of \(u_3,v_2\). The note also proves why a seed coevaluation clearing cannot be substituted for the original magnetic scalar without an additional integral comparison.
+
+## Fourth-batch verification and remaining research step
+
+All four retained checkers use only standard-library exact arithmetic:
+
+| Result and record | Verification |
+| --- | --- |
+| [Actual moments](actual-moments-check.json), [script](../script/check-actual-moments.py) | Both complete compilers, full exact moments and nested coefficients, original grade bounds, exact ternary difference valuations |
+| [Odd source](neutral-odd-check.json), [script](../script/check-neutral-odd-source.py) | 97 derivative-current root and mixed/self coefficient checks |
+| [Native circles](native-circle-contact-check.json), [script](../script/check-native-circle-contact.py) | 40 exact polynomial checks of the nine-circle witness and coupled annular images |
+| [Neutral returns](neutral-return-check.json), [script](../script/check-neutral-return.py) | 96 actual Virasoro self-return families, 300 mixed families, 192 fixed prefixes; 405 cyclicity, 405 transpose and 600 three-current support checks |
+| Independent nonabelian mode calculation in the same record | 250 affine \(\mathfrak{sl}_2\) PBW trace comparisons, plus equality of original-dual and matrix contractions for \(\Theta_s\) and both metric bounds |
+
+These calculations verify the exact source identities and their indexing. The coefficient and dimension fixtures are not claimed to be holomorphic VOA realizations, and no divisibility family scan is used. The universal statements have written proofs in the linked notes.
+
+The next useful arithmetic step is now the complete **coupled** numerator: retain the low/high relation (37), the full weight-three data, all remaining neutral rows through the actual cutoff, and the original correction coefficients before valuation. The six observations (42) provide a finite intrinsic interface for the specified low states, while the complete source coefficients determine how those observations can actually be used. The native repair supplies literal admissible circle images only at its proved original slots and input costs; the full physical-square, positive, secondary and exterior comparison still remains. The Lin–Pei target (1) is not proved by this fourth batch.

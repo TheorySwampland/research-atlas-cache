@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "scope": "exact source algebra, not a VOA-family divisibility scan",
+  "interpolation": {
+    "actual_Virasoro_derivative_self_families": 96,
+    "actual_Virasoro_derivative_mixed_families": 300,
+    "self_fixed_window_prefixes": 192,
+    "fractional_ideal_comparisons": "passed",
+    "zero_height_path_retained_separately": true
+  },
+  "three_current_kernel": {
+    "rectangular_cyclicity": 405,
+    "invariant_transpose": 405,
+    "polynomial_support": 600,
+    "vacuum_three_current_kernel": "passed"
+  },
+  "actual_affine_mode_traces": {
+    "comparisons": 250,
+    "cases": [
+      {
+        "affine_sl2_level": 2,
+        "maximum_seed_weight": 2,
+        "exact_mode_trace_comparisons": 75,
+        "dimensions": [
+          1,
+          3,
+          9
+        ],
+        "zero_mode_cubic_traces": [
+          "0",
+          "-4",
+          "-24"
+        ],
+        "Theta_original_dual_and_matrix_contractions": [
+          "0",
+          "6",
+          "36"
+        ],
+        "Theta_original_metric_bounds": "passed"
+      },
+      {
+        "affine_sl2_level": 3,
+        "maximum_seed_weight": 2,
+        "exact_mode_trace_comparisons": 75,
+        "dimensions": [
+          1,
+          3,
+          9
+        ],
+        "zero_mode_cubic_traces": [
+          "0",
+          "-4",
+          "-24"
+        ],
+        "Theta_original_dual_and_matrix_contractions": [
+          "0",
+          "8/3",
+          "16"
+        ],
+        "Theta_original_metric_bounds": "passed"
+      },
+      {
+        "affine_sl2_level": 4,
+        "maximum_seed_weight": 3,
+        "exact_mode_trace_comparisons": 100,
+        "dimensions": [
+          1,
+          3,
+          9,
+          22
+        ],
+        "zero_mode_cubic_traces": [
+          "0",
+          "-4",
+          "-24",
+          "-88"
+        ],
+        "Theta_original_dual_and_matrix_contractions": [
+          "0",
+          "3/2",
+          "9",
+          "33"
+        ],
+        "Theta_original_metric_bounds": "passed"
+      }
+    ]
+  }
+}

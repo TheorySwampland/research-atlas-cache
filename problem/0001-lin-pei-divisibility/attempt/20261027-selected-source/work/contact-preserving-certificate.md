@@ -380,6 +380,8 @@ Thus the exponent is exactly one at both two and three: at two the constant coef
 
 ## Remaining application
 
+The fourth continuation batch checks the prescribed Taylor row of the actual compiled lower-deck source and proves its free-row regularity, with original relation contact exactly \(\beta=0\); see [Actual contact and native circles](native-circle-contact.md). Thus this particular complete source no longer has an undetermined regular lift. The general theorem above still applies to other representatives and to presentations in which regularity is known only modulo actual relations.
+
 For the actual complete fractional tuple, this supplies a finite procedure: retain the original relation/source matrix, reduce it on the selected Kummer jet, verify the specified contact, and apply (19)–(24). If the contact is only partially known, retain the explicit module (17) instead of silently picking a favorable lift. If no contact is supplied, report (11) and the ambiguity (12) as remaining inputs.
 
 The new primary integral conversion witnesses can enter this procedure as actual columns with their original labels and coefficients. Their uniform translation bounds do not by themselves select a boundary contact or prove the desired critical source relation. The known appended constant rows \(x^KuT\) remain exactly regular with zero pole contact; the earlier compiler already preserves them as \(T\).
