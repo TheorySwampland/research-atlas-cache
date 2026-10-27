@@ -1,8 +1,8 @@
 # Selected-source continuation result
 
-Research date: 2026-10-27 (UTC). This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. Its first batch integrated the nineteen notes left by the interrupted forty-sixth batch and added three derivations and an exact certificate protocol. Its second batch applies that framework to the actual Kummer branch, integral translation sources, and the complete contracted vacuum return. Its third batch evaluates the complete weight-two return and supplies explicit full-circle endpoints and a contact-preserving certificate. Its fourth batch computes actual complete-source moments, the first odd neutral state and its nonabelian three-current channel, integral return interpolation, and the native coupled-circle contact. The [source review](../input/source-review.md) identifies the inherited statements and their scope.
+Updated 2026-10-28 (Asia/Shanghai); the first four batches were recorded on 2026-10-27 UTC. This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. Its first batch integrated the nineteen notes left by the interrupted forty-sixth batch and added three derivations and an exact certificate protocol. Its second batch applies that framework to the actual Kummer branch, integral translation sources, and the complete contracted vacuum return. Its third batch evaluates the complete weight-two return and supplies explicit full-circle endpoints and a contact-preserving certificate. Its fourth batch computes actual complete-source moments, the first odd neutral state and its nonabelian three-current channel, integral return interpolation, and the native coupled-circle contact. Its fifth batch gives a complete compiler normal form with a smaller carrier, the full weight-three top return and its exterior metric cost, closed three-current root moments, and an actual native Ward placement in the original physical square. The [source review](../input/source-review.md) identifies the inherited statements and their scope.
 
-**The universal Lin–Pei proposition remains unresolved.** The fourth batch extends the finite arithmetic calculation through the full weight-three one-step channel, including nonabelian currents, and compresses every positive-height two-step return of the actual weight-two/weight-three pair to six original observations. The actual complete-source moments retain a necessary zero-height term and vary with a legal finite compiler, so their companion higher rows cannot be omitted. Universal integrality of the six observations and the remaining complete physical-source comparison are not established. No counterexample satisfying all hypotheses has been obtained.
+**The universal Lin–Pei proposition remains unresolved.** The fifth batch resolves cutoff dependence at the level of the complete source by explicit integral locality rows and retains the necessary diagonal vacuum correction. It computes the last weight-three self-return coefficient, giving a five-observation criterion under a stated original-metric inequality, and obtains additional dyadic gains in specified one-step and physical-square channels. These gains do not establish the missing canonical operator bounds or eliminate the remaining higher-input, positive, secondary and exterior contributions. No counterexample satisfying all hypotheses has been obtained.
 
 ## Objective and unchanged arithmetic target
 
@@ -1017,3 +1017,263 @@ All four retained checkers use only standard-library exact arithmetic:
 These calculations verify the exact source identities and their indexing. The coefficient and dimension fixtures are not claimed to be holomorphic VOA realizations, and no divisibility family scan is used. The universal statements have written proofs in the linked notes.
 
 The next useful arithmetic step is now the complete **coupled** numerator: retain the low/high relation (37), the full weight-three data, all remaining neutral rows through the actual cutoff, and the original correction coefficients before valuation. The six observations (42) provide a finite intrinsic interface for the specified low states, while the complete source coefficients determine how those observations can actually be used. The native repair supplies literal admissible circle images only at its proved original slots and input costs; the full physical-square, positive, secondary and exterior comparison still remains. The Lin–Pei target (1) is not proved by this fourth batch.
+
+## Fifth batch: a complete compiler normal form
+
+The [complete-source calculation](../work/complete-compiler-normal-form.md) turns the previously observed compensation between low and high rows into an explicit integral identity. Let the last Borcherds compiler use cutoff \(C\), and let \(K_a^{(C)}(z;q)\) be its actual coefficient polynomial, where \(z\) records the middle sector-one grade. For every original neutral label of weight \(h\le a\le2h-1\),
+
+\[
+\boxed{
+K_a^{(C+1)}-K_a^{(C)}
+=\binom{-h-C-\beta-1}{a}
+z^{C+2+q}(z-1)^{2h}.}
+\tag{46}
+\]
+
+The right side is a literal top-locality row after restoring the original two middle charged fields. Sandwiching it between the unchanged outer fields preserves their marks, their original \(c^2\), and every singular or raised-input coefficient. Summing (46) gives a finite telescoping certificate for any two legal cutoffs. Thus full compiler invariance is established before any projection onto the \(C_2,C_3\) block; it does not require treating that isolated block as intrinsic.
+
+The actual third-sector bottom improves the legality threshold. Put
+
+\[
+\varepsilon_3=
+\begin{cases}
+2,&m=2n+1\text{ and }V_1=0,\\
+1,&\text{otherwise}.
+\end{cases}
+\]
+
+Its bottom is \(h-3\beta+\varepsilon_3\). On the actual sector-two input offset \(q'\), the reverse ordering vanishes already for \(C\ge q'+1-\varepsilon_3\). Sector three is used only in this zero-map test; no surviving third-sector path or new lattice cost is introduced.
+
+For fixed original outer offsets \(q,q'\), set
+\(J_0=q+q'+3-\varepsilon_3\), and let \(\mathcal P_j(q,q')\) be the complete four-field observation. It satisfies
+\(\Delta^{2h}\mathcal P_j=0\) for \(j\ge J_0\). The first \(2h\) consecutive observations therefore generate all subsequent ones by integral finite differences. With
+
+\[
+\mathcal D_r=\Delta^r\mathcal P_{J_0},\qquad
+p_0=h+q'+1-\varepsilon_3+\beta,
+\qquad s_a=2h-a-1,
+\]
+
+the complete coefficients are
+
+\[
+B_r(q,q')=
+\sum_{a=h}^{2h-1}\binom{h-1}{a-h}H_a(q,q')
+\binom{-p_0}{r-s_a}.
+\]
+
+Here \(H_a\) is the full original coefficient from the fourth batch, including its common singular kernel. The highest difference has an exact original vacuum insertion,
+\(\mathcal D_{2h-1}=(-1)^hc\,\mathbf1_{q=q'}T^{00}_{h-1+q}\).
+Writing \(\mathcal S_0\) for the unchanged complete one-dual primitive factor gives
+
+\[
+\boxed{
+\begin{aligned}
+c^2\ell_0(F_h-X_h)
+={}&\mathcal S_0^2
+-\sum_{q,q'}\sum_{r=0}^{2h-2}B_r(q,q')\mathcal D_r(q,q')\\
+&-(-1)^hc\sum_qB_{2h-1}(q,q)T^{00}_{h-1+q}.
+\end{aligned}}
+\tag{47}
+\]
+
+This is a finite expression for the **entire** selected source at the original normalization. Its highest vacuum row is not deleted. The full \(h=m=5\) coefficient calculation also shows that its diagonal correction is not simply a multiple of \(\mathcal S_0\) in the fixed collision coordinates: their \((C_0,C_2)\) coefficient vectors have a ternary-unit determinant. This rules out that particular coefficient simplification, not additional identities after actual VOA evaluation.
+
+After extracting the explicit vacuum row, the sufficient uniform cutoffs become
+
+\[
+\boxed{
+B_{\rm new}=21h-\varepsilon_3-1,\qquad
+D_{\rm new}=23h-\varepsilon_3-\kappa-2.}
+\tag{48}
+\]
+
+They replace the previous \(22h+1\) module window and \(24h-\kappa\) neutral cutoff for this complete calculation. If \(\gamma=\gamma_{D_{\rm new}}\) is the actual signed neutral Gram/trace exponent and \(\delta=v_\pi(c)\), the retained diagonal row makes the precise sufficient bound
+
+\[
+c^2\ell_0(F_h-X_h)
+\in\pi^{\min(-2\gamma,\delta-\gamma)}R.
+\]
+
+The distinction matters when \(\gamma<-\delta\). Keeping the highest row unextracted uses one grade larger and retains the pure two-pair bound \(\pi^{-2\gamma_D}R\). Neither version supplies a universal bound on \(\gamma_D\).
+
+## Fifth batch: the complete weight-three top return
+
+Let \(a=C_2\), \(b=C_3\), \(Q=2b-Ta\), and keep \(\mathcal B=B_U(a,a)\). The [new top-return calculation](../work/odd-primary-top-return.md) uses the full primary \(Q\), including its nonabelian three-current component. For the last self-return coefficient \(W=b_5b\), it proves
+
+\[
+\boxed{
+W=-5\mathcal B-\frac{c^2}{m^5}
+\left[d_1\sum_{r\in\mathscr D}Z(\zeta_m^r)^2
++\sum_I\langle F_I,F_I\rangle_{B_V^{\otimes3}}\right].}
+\tag{49}
+\]
+
+Here \(F_I\) is the complete original three-current trace from (43)–(44). The derivative-current norm has a closed expression in the actual dimensions and \(b_\ell\); the three-current norm retains all cross contractions. In particular its additional invariant is
+
+\[
+\Omega_{st}=\langle\tau_s,\tau_t\rangle_{B_V^{\otimes3}}
+=\frac14\operatorname{Tr}
+[(\kappa^{-1}K_s)(\kappa^{-1}K_t)(\kappa^{-1}\operatorname{Kill})].
+\]
+
+This matrix equality is interpreted through the original alternating tensors, without quartering an integral source. The state \(b\) is not quasiprimary; the derivation uses \(Q_5Q=-B_U(Q,Q)\) and the actual translation terms, yielding \(W=-5\mathcal B-B_U(Q,Q)/4\).
+
+Let \(\delta_{\wedge3}\) be the pole exponent of the original inverse current Gram's three-by-three minors. It is the sum of the three largest Smith exponents of the original current Gram, and is at most \(3\delta_{\rm cur}\). If \(\dim V_1<3\), the alternating triple term is zero. The literal alternating contraction gives a factor six, so
+
+\[
+\boxed{
+W+5\mathcal B\in c^2R+6c^2\pi^{-\delta_{\wedge3}}R.}
+\tag{50}
+\]
+
+Consequently, under the explicit original-data inequality
+\(2v_\pi(c)+v_\pi(6)\ge\delta_{\wedge3}\), the six observations in (42) reduce to the five
+
+\[
+J^{22}_1,\quad J^{22}_2,\quad J^{23}_1,\quad
+J^{33}_1,\quad J^{33}_2.
+\]
+
+The omitted third self-return is reconstructed using (49) and the integral interpolation. This is a conditional equivalence for all four positive-height families, not a declaration that the five entries are integral. Actual affine \(\mathfrak{sl}_2\) trace data give \(\Omega_{11}=48/k^3\), showing that a uniform replacement of the exterior cost by \(2\delta_{\rm cur}\) is false for this current-data argument. These modules are normalization checks, not holomorphic counterexamples.
+
+The remaining low observations have a concrete finite computation route. The complete \(a,b\) lie in the subalgebra generated by the seed currents and the tensor Virasoro states. Their unresolved products \(a_1b,b_1b,b_3b\) have weights at most four. They can therefore be evaluated using the actual current form, bracket, dimensions and trace tensors, with all permutation-coordinate coefficients retained; no unknown higher-primary OPE tensor is needed for these particular products.
+
+## Fifth batch: closed root moments and a dyadic one-step improvement
+
+The [closed root-moment calculation](../work/three-current-root-moments.md) replaces the finite two-variable extraction by an explicit generating kernel. With a formal grade variable \(u\), define
+
+\[
+L(z;u)=\frac z{1-z}+\sum_{r\ge1}u^r\sum_{a\mid r}(z^a-z^{-a}),
+\quad B=z\partial_zL,\quad\dot L=u\partial_uL.
+\]
+
+Actual rectangular trace cyclicity gives
+\(\sum_NF_Nu^N=t\,d(u)H+\tau(u)G\), with
+
+\[
+\begin{aligned}
+G&=1+2\{L(Y^{-1})+L(Y/X)-L(X^{-1})\},\\
+H&=\{L(Y/X)-L(X^{-1})\}B(Y^{-1})-\dot L(Y^{-1}).
+\end{aligned}
+\]
+
+The zero-mode correction \(-\dot L\) is part of the full expression. Summing over the original three-slot orbits gives tame rational moments \(h_r(m),g_r(m)\) and the complete convolution
+
+\[
+\boxed{
+\ell_0(C_3^{111})
+=\frac{\epsilon c}{m^5}
+\left[\Xi\sum_{r=0}^{n}h_r(m)d_{n-r}
++\sum_{r=0}^{n-1}g_r(m)\Theta_{n-r}\right].}
+\tag{51}
+\]
+
+The note gives the full finite divisor-convolution formula for every \(h_r\). In particular,
+
+\[
+\begin{aligned}
+h_0&=-\frac{(m^2-1)(m^2-4)(m^2+47)}{181440},\\
+g_0&=\frac{(m^2-1)(m^2-4)}{360},\\
+g_r&=\frac13\sum_{a\mid r}a(m-a)(m-2a)\quad(r>0).
+\end{aligned}
+\tag{52}
+\]
+
+Every positive \(g_r\) is an even integer. If \(m\equiv\pm1\pmod8\), then \(g_0\) is dyadically even too; the previous permitted choice \(m\equiv\pm1\pmod{144}\) already suffices. Combining this with the original current trace bounds yields
+
+\[
+\boxed{
+\pi^{2\delta_{\rm cur}}\ell_0(C_3^{111})\in2cR
+\quad(p=2).}
+\tag{53}
+\]
+
+Thus \(v_\pi(c)+v_\pi(2)\ge2\delta_{\rm cur}\) now suffices for this whole three-current one-step channel to be integral. Together with the prior \(C_2\) and derivative-current calculations, it suffices for the complete one-step \(C_3\) observation. The original magnetic scalar and the seed-current metric remain separate quantities.
+
+The note also states a direct conditional implication for the original target. If \(V_1\ne0\), let \(\gamma_{\rm cur}\) be the content exponent of its actual integral current Gram. The inherited critical trace identity \(K_n=\kappa(D/12-2S_n)\) and integrality of \(K_n\) give
+
+\[
+\boxed{
+\pi^{\gamma_{\rm cur}}D/12\in R,
+\qquad \gamma_{\rm cur}\le v_\pi(n)
+\Longrightarrow nD/12\in R.}
+\tag{54}
+\]
+
+A single unit current pairing entry already gives the local target, without requiring a unimodular current Gram. In particular the nonzero unimodular-current case is a strong sufficient hypothesis that itself settles the local divisibility. It is not established for the general prescribed order, and (54) has no claim when \(V_1=0\).
+
+## Fifth batch: native placement in the original physical square
+
+The [physical-square calculation](../work/native-low-casimir-placement.md) uses the original ordinary \(U_h\) reflected trace, keeping it distinct from the twisted seed-vacuum functional \(\ell_0\). The actual state
+
+\[
+B=C_3+C_2,
+\qquad B+rB=(T+2)C_2
+=C^{\rm phys}_0(C_2,\mathbf1)
+\tag{55}
+\]
+
+provides a one-dual native correction. It is an identity without halving \(Q_3\). For \(Z(a)=(T+\mathrm{wt}(a))a\), the exact original higher-product kernel gives
+
+\[
+\begin{aligned}
+Z(a)*_H b&=k_H C_{H,0}(a,b),\\
+b*_H Z(a)&=Z(b*_H a)-k_H C_{H,0}(b,a),\\
+k_H&=(-1)^H(2H+1)\binom{2H}{H}.
+\end{aligned}
+\]
+
+Expanding the extra numerator gives the literal integer native transfer
+\(C_{H,0}=\sum_{j=0}^{H}\binom Hj C^{\rm phys}_{2H-j}\).
+This places the Ward correction in the actual product slot, with no additional coevaluation or increase beyond its original weight bound. Individual native-circle columns can have nonzero higher-grade returns; the complete weighted Ward combination has the proved zero row.
+
+In the original fixed mode-state compiler, its actual low input coefficients are
+\((cs_{h,i})_{[d]}=\epsilon\binom{h+i-1}{2h-d-1}C_d\) for \(d<h\). Their full paired sum is
+\(\sum_i a_i^{(d)}a_{2h-i}^{(e)}=\binom{4h-1}{d+e}\).
+The second physical placement has no component whose two inputs both have weights at most three. The complete such block of the first placement, including its vacuum term, therefore has the reflected return
+
+\[
+\boxed{
+\operatorname{Tr}_{U_h}(r\,o(Q_{\le3}))
+=(cD)^2\alpha_h
++2\eta_h\epsilon cD\operatorname{Tr}_{U_h}(rA)
++\kappa_h\operatorname{Tr}_{U_h}(rA^2),}
+\tag{56}
+\]
+
+where \(A=o(C_2)|_{U_h}\), \(\alpha_h=\operatorname{Tr}_{U_h}r\), and
+
+\[
+\begin{aligned}
+\eta_h&=-\frac23(4h-1)(2h-1)(2h-3),\\
+\kappa_h&=\frac2{45}(h-2)(h-1)(2h-1)(4h-1)(4h-3)(4h-15).
+\end{aligned}
+\]
+
+The complete odd operator \(o(B)\) anticommutes with reflection; ordinary finite trace cyclicity removes its symmetrized contributions in (56). No nonabelian state component is deleted. The exact coefficient gains are
+
+\[
+\boxed{v_2(2\eta_h)=2,\qquad
+v_2(\kappa_h)=1+v_2(h-1)+v_2(h-2)\ge2.}
+\tag{57}
+\]
+
+They imply divisibility by four of the two displayed positive terms **if** the actual original-cleared operator \(A\) preserves the canonical \(U_h\) lattice. That premise does not follow from integrality of \(\ell_0(C_2)\).
+
+At the state/source level, the reduction has a finite displayed comparison column in the already normalized augmented tuple. It consists of native Ward combinations, explicit reflected-trace commutators, and, for even \(h\), one undivided \(B*_hB\) residual. Its first and secondary records are both zero, while the paired/exterior entries and all marks remain fixed. The residual has zero specified reflected trace but is not declared a native circle. The fixed vacuum augmentation \((cD)^2\) also remains. These qualifications preserve the original source boundary.
+
+## Fifth-batch verification and remaining research step
+
+The four new exact checkers passed after integration into the attempt:
+
+| Result and retained record | Meaningful verification |
+| --- | --- |
+| [Complete compiler](complete-compiler-check.json), [script](../script/check-complete-compiler.py) | 204 one-step certificates; 4,740 nonzero original rows in the complete small-parameter source; 43,944 locality-quotient coefficients; 11,090 normal-form coefficients and independent singular-insertion reconstructions; 33 retained diagonal vacuum rows |
+| [Weight-three top return](odd-primary-top-check.json), [script](../script/check-odd-primary-top.py) | 5 cyclotomic norm cases, 4 independent full tensor-current top-mode cases, 5 original-dual/matrix/minor comparisons, 60 primary-change coefficient identities |
+| [Closed current moments](three-current-moments-check.json), [script](../script/check-three-current-moments.py) | 21 new-kernel/old-mode comparisons, 212 exact Fourier moments, 12 original orbit-sum cases, 93 tame/parity checks with two negative controls for the congruence premise |
+| [Native physical placement](native-low-casimir-check.json), [script](../script/check-native-low-casimir.py) | 4,239 exact native-kernel, original low-input, complete Hankel, factorization, valuation and independent reflected-matrix checks |
+
+All computations use standard-library exact arithmetic. The supporting notes contain the proofs; the checks verify actual source coefficients, mode identities and normalizations. Algebraic fixtures are not claimed to be holomorphic VOA realizations. Independent reviews retained the distinction between a whole Ward combination's zero row and the possibly nonzero rows of its individual native-circle columns, as well as the separate normalization of every augmented tuple entry.
+
+The next arithmetic task is the complete expression (47) in the smaller actual carrier, with its diagonal row and all companion neutral weights. The low observations now have a fully specified Virasoro-current computation interface, and the ordinary physical low block has the explicit coefficients (56)–(57), but their required canonical operator bounds remain unproved. The other low/high and high/high physical blocks, positive partners, exterior contribution and original secondary row still have to be combined. No local norm bound or reflected trace cancellation in this batch replaces that complete comparison. The universal target (1) remains open after the fifth batch.

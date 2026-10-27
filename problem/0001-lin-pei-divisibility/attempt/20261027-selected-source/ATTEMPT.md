@@ -2,15 +2,19 @@
 
 **目标。** 对每个整数 \(n\ge1\) 和中心荷 \(24n\) 的 strongly rational holomorphic complex VOA，证明或否定 \(12\mid n\dim V_n\)。不增加 unitarity 假设。
 
-**路线。** 接续源 unit 中断的第 46 批：以保留原始源的有限局部余核为框架，计算实际完整源的系数矩、权重二／三 Casimir 返回、非交换电流迹和 native 圈接触。
+**路线。** 接续源 unit 中断的第 46 批：保留完整源与原始清分母，推进完整编译的有限差分正规形、权重三返回的外幂成本、闭式电流根矩与实际物理平方中的 native 圈放置。
 
-**状态。** 本尝试第四批完成，更新于 2026-10-27 UTC。原题未解决；没有得到满足完整题面的反例。
+**状态。** 本尝试第五批完成，更新于 2026-10-28（Asia/Shanghai）。原题未解决；没有得到满足完整题面的反例。
 
-**一句话结论。** 已算出完整源的低权重系数及其有限窗口内的表示依赖，补齐非交换三电流通道，并把全部权重二／三正高度两步返回压缩为六个原始观测值；实际 Kummer 接触已确定，完整物理源的合并整性仍待证明。
+**一句话结论。** 已消除完整编译的截断歧义并缩小实际载体，保留不可删去的对角真空修正；权重三末系数和原物理平方低输入块均已显式计算，得到有条件的五观测值判据及真实二进系数增益，完整源的普适整性仍待证明。
 
 ## Entry
 
-- [Integrated result](output/result.md)：四批结果、相互接口与精确剩余问题。
+- [Integrated result](output/result.md)：五批结果、相互接口与精确剩余问题。
+- [Complete compiler normal form](work/complete-compiler-normal-form.md)：完整截断差的局部性证书、实际连续差分正规形、最高真空行及更小物理窗口。
+- [Weight-three top return](work/odd-primary-top-return.md)：完整非交换范数、原始逆 Gram 三阶子式成本、带因子六的五观测值判据。
+- [Closed three-current root moments](work/three-current-root-moments.md)：闭式模迹生成核、完整根矩卷积、额外二进因子及 current-content 条件判据。
+- [Native physical-square placement](work/native-low-casimir-placement.md)：原 higher-Zhu slot 的整 Ward 证书、含真空行的真实低输入块、反射迹与原始记录。
 - [Actual weight-two moments](work/actual-weight-two-moments.md)：完整 \(F_h-X_h\) 的三个实际系数矩、零级返回与同一有限窗口内的编译依赖。
 - [First odd neutral source](work/neutral-odd-source.md)：真实权重三奇 primary、完整导数电流项与六观测值返回编译。
 - [Three-current reconstruction](work/current-three-point-reconstruction.md)：完整非交换三电流迹、原始轨道因子与权重三真空通道的条件整性。
@@ -47,6 +51,10 @@ uv run --no-project python script/check-actual-moments.py --output output/actual
 uv run --no-project python script/check-neutral-odd-source.py --output output/neutral-odd-check.json
 uv run --no-project python script/check-native-circle-contact.py --output output/native-circle-contact-check.json
 uv run --no-project python script/check-neutral-return.py --output output/neutral-return-check.json
+uv run --no-project python script/check-complete-compiler.py --output output/complete-compiler-check.json
+uv run --no-project python script/check-odd-primary-top.py --output output/odd-primary-top-check.json
+uv run --no-project python script/check-three-current-moments.py --output output/three-current-moments-check.json
+uv run --no-project python script/check-native-low-casimir.py --output output/native-low-casimir-check.json
 ```
 
 第一批的 42 份有效证书通过，4 份故意构造的无效证书被拒绝；[记录](output/certificate-check.json) 保留每份证书的类型和结论。第二批的 [新记录](output/source-identity-check.json) 包含 6 组 Kummer 参数、117 个整 current PBW 见证、459 次中性重建系数比较，以及两个实际 Virasoro 源的 Smith 矩阵；并拒绝错误分子、错误符号和删除 regular OPE 尾部的变体。Kummer 与重建数值输入是代数接口检验，不声称具有 VOA 实现；current 检验在整负 loop \(\mathfrak{sl}_2\) 的 PBW 代数内进行。没有进行 VOA 家族整除性扫描。
@@ -55,8 +63,12 @@ uv run --no-project python script/check-neutral-return.py --output output/neutra
 
 第四批的实际系数记录比较了两种合法完整编译，均保持原 \(22h+1\) 模窗口与 \(24h-\kappa\) 中性权重截断。另通过 97 个奇 Casimir 检查、40 个完整 native 圈多项式恒等式、96 组实际 Virasoro 自返回与 300 组混合返回，以及 250 次独立仿射 \(\mathfrak{sl}_2\) PBW 模迹比较。三电流的矩阵／交替张量收缩与原始配对赋值界也均通过。各条证明和可复现 JSON 记录分别链接在结果文件中。
 
+第五批的四个新脚本全部通过：204 个编译一步恒等式；完整小参数源的 4,740 个非零原始行、43,944 个局部性商系数、11,090 个正规形系数及独立奇异插入重建；5 组根范数与 4 组直接非交换顶模作用；21 次旧模迹／新生成核比较、212 个精确 Fourier 矩、12 组原始轨道矩；以及 4,239 个 native 核、完整低输入系数和反射矩阵检查。新证书覆盖原始奇异尾部和保留的 33 个对角真空行，未把代数输入当作 holomorphic VOA 实现。
+
 ## Next step
 
-接下来应利用本批得到的实际耦合关系，将低权重系数与必须保留的高权重行一并估值。孤立的权重二块在同一物理窗口内就依赖合法编译选择，不能据其单独赋值判断完整源。权重二／三两步族虽已压缩为六个真实观测值，其普适整性仍未证明；零级中间态的直接返回乘积单独保留。
+接下来直接估值完整有限差分正规形及其对角真空修正，不再用孤立低权重系数代替完整源。新的统一模窗口为 \(21h-\varepsilon_3-1\)，中性截断为 \(23h-\varepsilon_3-\kappa-2\)。这缩小了所需实际数据，但并未证明其 canonical 配对成本普遍足够。
 
-实际完整 Kummer 源因原始 Taylor 行而已有 \(\beta=0\)，无需另选有利接触。新的 native 圈证书和耦合修复还需在完整带标记 tuple 的实际输出槽位中落地，并保留固定真空行、第一及 secondary 记录。原始 magnetic 清分母 \(c\) 与 seed／current 配对成本不同，不能自动互换。完整 physical-square、positive、secondary、exterior 比较仍是剩余全局步骤。
+权重二／三返回的最后一个系数已有完整公式；五观测值判据须保留原始外幂成本条件，剩余低观测值可在权重至多四的 Virasoro-current 代数中继续精确计算。普通物理 \(U_h\) 上的反射迹与 twisted seed-vacuum 观测仍须区分。
+
+native Ward 修正已放入原物理平方 slot，完整加权圈组合的 first row 为零，secondary row 保留；单个圈列的实际记录、反射交换子及偶数 \(h\) 的未除二余项不能删除。还需控制其余低／高与高／高输入块，以及完整 positive、secondary、exterior 比较。原始 magnetic 清分母 \(c\) 与 seed／current 配对成本没有自动等同。

@@ -1,0 +1,200 @@
+{
+  "status": "passed",
+  "scope": "exact current-mode and root identities; no holomorphic VOA realization claim",
+  "derivative_root_norm": [
+    {
+      "m": 5,
+      "dimensions": [
+        1,
+        5,
+        25
+      ],
+      "exact_root_norm": "-85"
+    },
+    {
+      "m": 7,
+      "dimensions": [
+        1,
+        5,
+        8,
+        37
+      ],
+      "exact_root_norm": "-9715/7"
+    },
+    {
+      "m": 11,
+      "dimensions": [
+        1,
+        5,
+        8,
+        37
+      ],
+      "exact_root_norm": "-107680"
+    },
+    {
+      "m": 13,
+      "dimensions": [
+        1,
+        5,
+        8,
+        37
+      ],
+      "exact_root_norm": "-350570"
+    },
+    {
+      "m": 17,
+      "dimensions": [
+        1,
+        5,
+        8,
+        37
+      ],
+      "exact_root_norm": "-2007511"
+    }
+  ],
+  "actual_tensor_current_top_modes": [
+    {
+      "m": 5,
+      "n": 1,
+      "affine_sl2_level": 1,
+      "original_c": 1,
+      "three_slot_orbits": 2,
+      "actual_current_state_terms": 120,
+      "full_W": "-2770137/125000",
+      "norm_correction": "-186/15625"
+    },
+    {
+      "m": 5,
+      "n": 2,
+      "affine_sl2_level": 2,
+      "original_c": 2,
+      "three_slot_orbits": 2,
+      "actual_current_state_terms": 120,
+      "full_W": "-52729323/31250",
+      "norm_correction": "-3276/15625"
+    },
+    {
+      "m": 7,
+      "n": 1,
+      "affine_sl2_level": 3,
+      "original_c": 1,
+      "three_slot_orbits": 5,
+      "actual_current_state_terms": 336,
+      "full_W": "-482030047/16941456",
+      "norm_correction": "-14783/1058841"
+    },
+    {
+      "m": 7,
+      "n": 2,
+      "affine_sl2_level": 9,
+      "original_c": 3,
+      "three_slot_orbits": 5,
+      "actual_current_state_terms": 336,
+      "full_W": "-34052089991/7260624",
+      "norm_correction": "-392254/453789"
+    }
+  ],
+  "original_metric_contractions": [
+    {
+      "level": 1,
+      "Omega_11": "48",
+      "bounds": [
+        {
+          "prime": 2,
+          "delta_current": 1,
+          "delta_wedge3": 1,
+          "Omega_11_valuation": 4,
+          "two_metric_bound_holds": true
+        },
+        {
+          "prime": 3,
+          "delta_current": 0,
+          "delta_wedge3": 0,
+          "Omega_11_valuation": 1,
+          "two_metric_bound_holds": true
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "Omega_11": "6",
+      "bounds": [
+        {
+          "prime": 2,
+          "delta_current": 2,
+          "delta_wedge3": 4,
+          "Omega_11_valuation": 1,
+          "two_metric_bound_holds": true
+        },
+        {
+          "prime": 3,
+          "delta_current": 0,
+          "delta_wedge3": 0,
+          "Omega_11_valuation": 1,
+          "two_metric_bound_holds": true
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "Omega_11": "16/9",
+      "bounds": [
+        {
+          "prime": 2,
+          "delta_current": 1,
+          "delta_wedge3": 1,
+          "Omega_11_valuation": 4,
+          "two_metric_bound_holds": true
+        },
+        {
+          "prime": 3,
+          "delta_current": 1,
+          "delta_wedge3": 3,
+          "Omega_11_valuation": -2,
+          "two_metric_bound_holds": true
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "Omega_11": "16/243",
+      "bounds": [
+        {
+          "prime": 2,
+          "delta_current": 1,
+          "delta_wedge3": 1,
+          "Omega_11_valuation": 4,
+          "two_metric_bound_holds": true
+        },
+        {
+          "prime": 3,
+          "delta_current": 2,
+          "delta_wedge3": 6,
+          "Omega_11_valuation": -5,
+          "two_metric_bound_holds": false
+        }
+      ]
+    },
+    {
+      "level": 27,
+      "Omega_11": "16/6561",
+      "bounds": [
+        {
+          "prime": 2,
+          "delta_current": 1,
+          "delta_wedge3": 1,
+          "Omega_11_valuation": 4,
+          "two_metric_bound_holds": true
+        },
+        {
+          "prime": 3,
+          "delta_current": 3,
+          "delta_wedge3": 9,
+          "Omega_11_valuation": -8,
+          "two_metric_bound_holds": false
+        }
+      ]
+    }
+  ],
+  "primary_change_coefficients": 60
+}

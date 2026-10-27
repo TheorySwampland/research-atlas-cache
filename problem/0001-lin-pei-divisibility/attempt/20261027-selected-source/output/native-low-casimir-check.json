@@ -1,0 +1,84 @@
+{
+  "status": "passed",
+  "arithmetic": "exact integers only",
+  "scope": "Original fixed physical-state compiler and native Ward identities; matrix fixtures are algebraic, not holomorphic VOA realizations.",
+  "checks_by_group": {
+    "higher_product_kernel_and_native_transfer": 195,
+    "literal_low_component_coefficients": 2246,
+    "complete_hankel_convolutions": 822,
+    "second_placement_low_absence": 48,
+    "exact_coefficient_factorizations_and_valuations": 768,
+    "independent_reflection_matrix_comparisons": 160
+  },
+  "total_checks": 4239,
+  "sample_coefficients": [
+    {
+      "h": 5,
+      "eta": -798,
+      "kappa": 7752,
+      "v2_kappa": 3,
+      "v3_kappa": 1,
+      "odd_square_residual": 0
+    },
+    {
+      "h": 6,
+      "eta": -1518,
+      "kappa": 42504,
+      "v2_kappa": 3,
+      "v3_kappa": 1,
+      "odd_square_residual": 1
+    },
+    {
+      "h": 7,
+      "eta": -2574,
+      "kappa": 152100,
+      "v2_kappa": 2,
+      "v3_kappa": 2,
+      "odd_square_residual": 0
+    },
+    {
+      "h": 8,
+      "eta": -4030,
+      "kappa": 427924,
+      "v2_kappa": 2,
+      "v3_kappa": 0,
+      "odd_square_residual": 1
+    },
+    {
+      "h": 9,
+      "eta": -5950,
+      "kappa": 1026256,
+      "v2_kappa": 4,
+      "v3_kappa": 0,
+      "odd_square_residual": 0
+    },
+    {
+      "h": 10,
+      "eta": -8398,
+      "kappa": 2193360,
+      "v2_kappa": 4,
+      "v3_kappa": 1,
+      "odd_square_residual": 1
+    },
+    {
+      "h": 11,
+      "eta": -11438,
+      "kappa": 4294668,
+      "v2_kappa": 2,
+      "v3_kappa": 1,
+      "odd_square_residual": 0
+    },
+    {
+      "h": 12,
+      "eta": -15134,
+      "kappa": 7848060,
+      "v2_kappa": 2,
+      "v3_kappa": 1,
+      "odd_square_residual": 1
+    }
+  ],
+  "remaining_conditions": [
+    "The actual original-cleared C2 operator integrality is not supplied by these coefficient checks.",
+    "All other input-weight blocks and complete exterior/secondary source entries remain."
+  ]
+}

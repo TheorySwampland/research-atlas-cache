@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "scope": "exact original complete-source coefficients; no VOA fixture or universal integrality assumed",
+  "one_step_compiler_certificates": 204,
+  "actual_bottom_cases": [
+    {
+      "n": 1,
+      "m": 5,
+      "kappa": 1,
+      "epsilon3": 1,
+      "new_module_cutoff": 103,
+      "new_neutral_cutoff": 111,
+      "minimum_middle_offset": 2
+    },
+    {
+      "n": 1,
+      "m": 5,
+      "kappa": 2,
+      "epsilon3": 1,
+      "new_module_cutoff": 103,
+      "new_neutral_cutoff": 110,
+      "minimum_middle_offset": 2
+    },
+    {
+      "n": 2,
+      "m": 5,
+      "kappa": 2,
+      "epsilon3": 2,
+      "new_module_cutoff": 207,
+      "new_neutral_cutoff": 224,
+      "minimum_middle_offset": 1
+    },
+    {
+      "n": 2,
+      "m": 7,
+      "kappa": 1,
+      "epsilon3": 1,
+      "new_module_cutoff": 292,
+      "new_neutral_cutoff": 318,
+      "minimum_middle_offset": 2
+    }
+  ],
+  "full_source_fixture": {
+    "h": 5,
+    "beta": "1/5",
+    "kappa": 1,
+    "epsilon3": 1,
+    "nonzero_original_H_rows": 4740,
+    "complete_groups": 1109,
+    "locality_quotient_coefficients": 43944,
+    "normal_form_coefficients": 11090,
+    "singular_groups": 1105,
+    "singular_insertion_reconstructions": 11090,
+    "retained_diagonal_vacuum_rows": 33,
+    "max_middle_offset": 97,
+    "max_physical_weight": "509/5",
+    "max_neutral_weight": 110,
+    "normal_form_sha256": "d5aa7a53b4f095e6ed03d39dd7c926accd223fcaf70524944be5d8cfc9d86cff",
+    "diagonal_primitive_comparison": {
+      "scope": "full collision coefficient vectors, not independently assigned VOA values",
+      "primitive_C0_C2_mod3": [
+        1,
+        2
+      ],
+      "diagonal_C0_C2_mod3": [
+        0,
+        2
+      ],
+      "determinant_mod3": 1,
+      "exact_primitive_C0_C2": [
+        "252093209236/59604644775390625",
+        "-202520993312/476837158203125"
+      ],
+      "exact_diagonal_C0_C2": [
+        "28486614030895061057016/2910383045673370361328125",
+        "12838370736478443764608/116415321826934814453125"
+      ]
+    }
+  }
+}

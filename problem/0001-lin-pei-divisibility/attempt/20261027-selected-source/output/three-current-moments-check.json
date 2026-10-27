@@ -1,0 +1,203 @@
+{
+  "status": "passed",
+  "scope": "actual mode-kernel identities and exact root arithmetic; no holomorphic VOA fixtures",
+  "kernel_vs_original_mode_reconstruction": 21,
+  "fourier_moment_comparisons": 212,
+  "original_orbit_moment_cases": [
+    {
+      "seed_grade": 1,
+      "cycle_length": 5,
+      "original_three_slot_orbits": 2,
+      "dimension_moments": [
+        "-1/5",
+        "-8/5"
+      ],
+      "triple_trace_moments": [
+        "7/5"
+      ]
+    },
+    {
+      "seed_grade": 1,
+      "cycle_length": 7,
+      "original_three_slot_orbits": 5,
+      "dimension_moments": [
+        "-8/7",
+        "-4"
+      ],
+      "triple_trace_moments": [
+        "6"
+      ]
+    },
+    {
+      "seed_grade": 1,
+      "cycle_length": 11,
+      "original_three_slot_orbits": 15,
+      "dimension_moments": [
+        "-13",
+        "-6"
+      ],
+      "triple_trace_moments": [
+        "39"
+      ]
+    },
+    {
+      "seed_grade": 2,
+      "cycle_length": 5,
+      "original_three_slot_orbits": 2,
+      "dimension_moments": [
+        "-1/5",
+        "-8/5",
+        "-24/5"
+      ],
+      "triple_trace_moments": [
+        "7/5",
+        "4"
+      ]
+    },
+    {
+      "seed_grade": 2,
+      "cycle_length": 7,
+      "original_three_slot_orbits": 5,
+      "dimension_moments": [
+        "-8/7",
+        "-4",
+        "-17"
+      ],
+      "triple_trace_moments": [
+        "6",
+        "10"
+      ]
+    },
+    {
+      "seed_grade": 2,
+      "cycle_length": 11,
+      "original_three_slot_orbits": 15,
+      "dimension_moments": [
+        "-13",
+        "-6",
+        "-63"
+      ],
+      "triple_trace_moments": [
+        "39",
+        "30"
+      ]
+    },
+    {
+      "seed_grade": 3,
+      "cycle_length": 7,
+      "original_three_slot_orbits": 5,
+      "dimension_moments": [
+        "-8/7",
+        "-4",
+        "-17",
+        "-18"
+      ],
+      "triple_trace_moments": [
+        "6",
+        "10",
+        "20"
+      ]
+    },
+    {
+      "seed_grade": 3,
+      "cycle_length": 11,
+      "original_three_slot_orbits": 15,
+      "dimension_moments": [
+        "-13",
+        "-6",
+        "-63",
+        "-100"
+      ],
+      "triple_trace_moments": [
+        "39",
+        "30",
+        "72"
+      ]
+    },
+    {
+      "seed_grade": 4,
+      "cycle_length": 11,
+      "original_three_slot_orbits": 15,
+      "dimension_moments": [
+        "-13",
+        "-6",
+        "-63",
+        "-100",
+        "-177"
+      ],
+      "triple_trace_moments": [
+        "39",
+        "30",
+        "72",
+        "70"
+      ]
+    },
+    {
+      "seed_grade": 4,
+      "cycle_length": 13,
+      "original_three_slot_orbits": 22,
+      "dimension_moments": [
+        "-33",
+        "0",
+        "-88",
+        "-170",
+        "-318"
+      ],
+      "triple_trace_moments": [
+        "77",
+        "44",
+        "110",
+        "114"
+      ]
+    },
+    {
+      "seed_grade": 5,
+      "cycle_length": 13,
+      "original_three_slot_orbits": 22,
+      "dimension_moments": [
+        "-33",
+        "0",
+        "-88",
+        "-170",
+        "-318",
+        "-192"
+      ],
+      "triple_trace_moments": [
+        "77",
+        "44",
+        "110",
+        "114",
+        "170"
+      ]
+    },
+    {
+      "seed_grade": 6,
+      "cycle_length": 17,
+      "original_three_slot_orbits": 40,
+      "dimension_moments": [
+        "-152",
+        "48",
+        "-96",
+        "-340",
+        "-722",
+        "-616",
+        "-1319"
+      ],
+      "triple_trace_moments": [
+        "228",
+        "80",
+        "210",
+        "234",
+        "366",
+        "220"
+      ]
+    }
+  ],
+  "arithmetic": {
+    "exact_tame_and_parity_cases": 93,
+    "congruence_condition_negative_controls": [
+      5,
+      11
+    ]
+  }
+}
