@@ -1,0 +1,73 @@
+{
+  "batch": 15,
+  "date": "2026-10-28",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "recovery_main": "2d2bfc3e3546dbc78fc9fd1231966ae08b6742a0",
+  "previous_report_preserved": "output/batch-014.md",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "source_input": [
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex",
+      "blob_sha": "12c5fffb5f90b48856f60fb0e93c18e2490c5f1b",
+      "role": "Canonical complete physical form, exact transverse slice and Spin(9)-Spin(8) branching. The positive-eigenvalue existence theorem itself is not used."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-exterior-threshold.md",
+      "blob_sha": "2bd6affbfcb32303414409060f655f7c1ab83401",
+      "role": "Substantive inherited full-operator ordinary-sector essential-threshold equality, equation (1). Not independently audited in this batch."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/channel-analysis.md",
+      "blob_sha": "a2ffe750fbf9c2cdbfcc37d5d3a2321b48cca045",
+      "role": "Complete channel branching forces child mu_2 >= parent ordinary rho_3 - 2; earlier unspecified Casimir-confinement bound is replaced by explicit constants."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md",
+      "blob_sha": "ed02f1dc3c66b475391d1309ab0cb24dd0d7ba9a",
+      "role": "Equation (11a), transfer from the finite collection of ordinary constituents to the actual reducing superspin sector. The distinct channel-model threshold is not substituted for it."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-semiclassical-lower.md",
+      "blob_sha": "c482c5144747644e0260919899377e87fd2b5be6",
+      "role": "Context: sharper direction-dependent asymptotic lower coefficient without a finite-weight error rate. Not needed for the new finite-weight bound."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/anisotropic-binding.md",
+      "blob_sha": "656e84e758158770105e7abc139705ce79dfbd35",
+      "role": "Route history: principal-embedding and particular four-color leading semiclassical trial obstructions. These families were not rerun."
+    }
+  ],
+  "cache_input": [
+    {
+      "path": "work/charge-occupation-localization.md",
+      "published_batch": 7,
+      "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",
+      "role": "Full Clifford Yukawa bound, specialized to c_2=8 sqrt(3)."
+    },
+    {
+      "path": "work/filtered-binding-form.md",
+      "published_batch": 10,
+      "blob_sha": "e487e2c18e30cb482e8818e924efe608871b54e4",
+      "role": "Existing exact superspin variational interface to which the new threshold can be supplied. No successful trial is asserted."
+    },
+    {
+      "path": "work/variational-threshold-gap.md",
+      "published_batch": 14,
+      "blob_sha": "149eda2ecdcfc9e88951fd6b55ff17228c69fa8d",
+      "role": "Current dynamical research target; retained unchanged."
+    }
+  ],
+  "primary_external_background": [
+    {
+      "reference": "Hoppe, Lundholm and Trzetrzelewski, arXiv:0809.5270v2, Introduction",
+      "url": "https://arxiv.org/html/0809.5270v2#S1",
+      "read": true,
+      "used_fact": "Fermionic SU(2) fiber is the tensor product of three 256-dimensional Spin(9) modules, each decomposing as 44+84+128. No ground-state claim is adopted from this reference."
+    }
+  ],
+  "new_claim": "Explicit all-color-direction kinetic allocation and optimized finite-weight SU(2) spectral lower bound; conditional explicit full-operator SU(3) superspin essential-threshold lower bound for lambda_3>18.",
+  "validation": "Internal analytic checks of the new argument only. No new numerical example, simulation, research script, independent audit or formal verification.",
+  "unresolved": "No strict subthreshold physical trial, new higher-rank positive eigenstate, actual exclusion interval, whole-band SU(3) moment value, or all-rank solution. Branch deletion remains unperformed."
+}
