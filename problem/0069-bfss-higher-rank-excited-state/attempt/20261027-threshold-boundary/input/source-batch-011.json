@@ -1,0 +1,7 @@
+{
+  "batch": 11,
+  "source": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "previous_cache_commit": "f3f346d0ae94413ae0157714205c202f837b191d",
+  "status": "analytic obstruction and bounded regularization; no eigenvalue"
+}
