@@ -1,0 +1,105 @@
+{
+  "scope": "Exact universal coefficient and exponent identities only",
+  "matrix_examples": false,
+  "rank_scan": false,
+  "passed": 15,
+  "checks": [
+    {
+      "name": "IMS_gradient_cancellation",
+      "status": "PASS",
+      "statement": "(sigma-1)(sigma+1)=r^2 cancels the apparent IMS singularity.",
+      "exact_value": "(Fraction(-1, 1), Fraction(0, 1), Fraction(1, 1))"
+    },
+    {
+      "name": "IMS_gradient_bound_polynomial",
+      "status": "PASS",
+      "statement": "2 sigma^4-sigma-1=(sigma-1)(2 sigma^3+2 sigma^2+2 sigma+1)>=0 for sigma>=1.",
+      "exact_value": "(Fraction(-1, 1), Fraction(-1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(2, 1))"
+    },
+    {
+      "name": "critical_Hardy_coefficient",
+      "status": "PASS",
+      "statement": "The integration-by-parts Cauchy-Schwarz coefficient is four.",
+      "exact_value": "4"
+    },
+    {
+      "name": "cutoff_kinetic_coefficient",
+      "status": "PASS",
+      "statement": "The squared triangle inequality costs two in the cutoff gradient.",
+      "exact_value": "8"
+    },
+    {
+      "name": "cutoff_mass_coefficient",
+      "status": "PASS",
+      "statement": "The cutoff derivative bound 2/a contributes 32/a^2.",
+      "exact_value": "32"
+    },
+    {
+      "name": "outer_mass_upper_coefficient",
+      "status": "PASS",
+      "statement": "Given log(4)>1, C_*=32+4/log(4)^2<36.",
+      "exact_value": "36"
+    },
+    {
+      "name": "graph_mass_coefficient",
+      "status": "PASS",
+      "statement": "Two anchor mass terms and |E|<=9 Delta/2 give 9 Delta C_*.",
+      "exact_value": "9"
+    },
+    {
+      "name": "graph_mass_absorption_margin",
+      "status": "PASS",
+      "statement": "At rank two, d^2=9 and c_2>8 imply 9 C_*<8 d^2 c_2.",
+      "strict_positive_margin": "252"
+    },
+    {
+      "name": "total_reciprocal_coefficient",
+      "status": "PASS",
+      "statement": "Kinetic and mass absorption give 16 Delta d^2 H_2.",
+      "exact_value": "16"
+    },
+    {
+      "name": "explicit_threshold_log_factor",
+      "status": "PASS",
+      "statement": "4 sigma divided by delta/(2 sigma^(3/2) L) is 8 sigma^(5/2) L/delta.",
+      "exact_value": "8"
+    },
+    {
+      "name": "explicit_threshold_sigma_power",
+      "status": "PASS",
+      "statement": "The logarithmic threshold uses sigma^(5/2).",
+      "exact_value": "5/2"
+    },
+    {
+      "name": "explicit_threshold_cancellation",
+      "status": "PASS",
+      "statement": "The estimate L+log L<=2L cancels the threshold's factor 2L.",
+      "exact_value": "1"
+    },
+    {
+      "name": "weighted_observation_sigma_power",
+      "status": "PASS",
+      "statement": "F<=delta sigma^(-3/2) implies sigma^2<=delta^2/(sigma F^2).",
+      "exact_value": "2"
+    },
+    {
+      "name": "relative_rank_two_current_critical_power",
+      "status": "PASS",
+      "statement": "The sufficient rate is delta_N=o(N^(-3/4)).",
+      "exact_value": "0"
+    },
+    {
+      "name": "relative_rank_two_current_at_uniform_width",
+      "status": "PASS",
+      "statement": "The universal choice delta_N=N^-1 gives relative O(N^-1/2).",
+      "exact_value": "-1/2"
+    }
+  ],
+  "analytic_inputs_not_certified_by_this_script": [
+    "The original physical closed form, scalar IMS identity, and nonnegativity of the complementary physical form.",
+    "The two-dimensional logarithmic Hardy inequality and its Hilbert-valued extension, proved in the accompanying note.",
+    "Measurable frozen-anchor spectral coordinates, Fubini, monotone truncation, and form-core closure.",
+    "The actual hard-column energy debit and whole-forest source normalization from the pinned source.",
+    "Elementary logarithmic monotonicity, log(4)>1, and log L<=L for L>=1."
+  ]
+}

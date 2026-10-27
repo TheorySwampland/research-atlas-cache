@@ -1,0 +1,349 @@
+{
+  "status": "PASS",
+  "scope": "work/compatible-graph-range.md",
+  "checks_count": 39,
+  "checks": [
+    {
+      "name": "whole_band_kappa_power",
+      "status": "PASS",
+      "exact_value": "79/4",
+      "statement": "N*kappa*q_+ contributes N^(79/4)*R^(-3/2)."
+    },
+    {
+      "name": "whole_band_first_mass_power",
+      "status": "PASS",
+      "exact_value": "69/4",
+      "statement": "The first iterated mass term has power N^(69/4)."
+    },
+    {
+      "name": "whole_band_second_mass_power",
+      "status": "PASS",
+      "exact_value": "215/8",
+      "statement": "The diagonal source term has power N^(215/8)."
+    },
+    {
+      "name": "whole_band_third_mass_power",
+      "status": "PASS",
+      "exact_value": "15/2",
+      "statement": "The gate source term has power N^(15/2)."
+    },
+    {
+      "name": "kappa_floor_substitution",
+      "status": "PASS",
+      "exact_value": "-32/7",
+      "statement": "N^(79/4)*R^(-3/2)=C_*^(-3/2)*N^(-32/7)."
+    },
+    {
+      "name": "first_mass_floor_substitution",
+      "status": "PASS",
+      "exact_value": "-99/14",
+      "statement": "The first mass term becomes C_*^(-3/2)*N^(-99/14)."
+    },
+    {
+      "name": "second_mass_floor_substitution",
+      "status": "PASS",
+      "exact_value": "-3/2",
+      "statement": "The diagonal source becomes C_*^(-7/4)*N^(-3/2)."
+    },
+    {
+      "name": "third_mass_floor_substitution",
+      "status": "PASS",
+      "exact_value": "-61/7",
+      "statement": "The gate source becomes C_*^-1*N^(-61/7)."
+    },
+    {
+      "name": "absorption_into_complete_source",
+      "status": "PASS",
+      "statement": "The four all-form terms imply the original two-term bound on the whole band.",
+      "exact_comparisons": [
+        "-99/14 <= -32/7",
+        "-61/7 <= -32/7",
+        "-3/2 <= -1"
+      ],
+      "assumptions": [
+        "N>=1",
+        "C_*>=1"
+      ]
+    },
+    {
+      "name": "natural_floor_power",
+      "status": "PASS",
+      "exact_value": "255/14",
+      "statement": "The natural-window external floor is at least G*N^(255/14)."
+    },
+    {
+      "name": "natural_source_first_term",
+      "status": "PASS",
+      "exact_value": "-5",
+      "statement": "The first source contribution is G^(-7/4)*N^-5."
+    },
+    {
+      "name": "natural_source_second_term",
+      "status": "PASS",
+      "exact_value": "-46/7",
+      "statement": "The second source contribution is G^-1*N^(-46/7)."
+    },
+    {
+      "name": "natural_source_uniform_upper",
+      "status": "PASS",
+      "statement": "The sum is O(G^-1*N^-5), with no uniform dominance claim between its two terms.",
+      "exact_comparisons": [
+        "-46/7 <= -5",
+        "-7/4 <= -1"
+      ],
+      "assumptions": [
+        "N>=1",
+        "G>=1"
+      ]
+    },
+    {
+      "name": "spectral_ratio_constant",
+      "status": "PASS",
+      "exact_value": "2",
+      "statement": "sqrt(Lambda)=2*q_+ gives ||TW||<=2r and ||W||<=r/q_+."
+    },
+    {
+      "name": "high_tail_norm_power",
+      "status": "PASS",
+      "exact_value": "-9/2",
+      "statement": "The band-operator high tail is O(G^-1*N^(-9/2))."
+    },
+    {
+      "name": "high_tail_squared_Gram_loss",
+      "status": "PASS",
+      "exact_value": "-9",
+      "statement": "Orthogonal high-tail Gram loss is O(G^-2*N^-9)."
+    },
+    {
+      "name": "gate_mass_power",
+      "status": "PASS",
+      "exact_value": "-12",
+      "statement": "The graph gate has norm error O(G^-2*N^-12)."
+    },
+    {
+      "name": "gate_charge_power",
+      "status": "PASS",
+      "exact_value": "-13/2",
+      "statement": "sqrt(a_Y*b_Y)=O(G^-1*N^(-13/2))."
+    },
+    {
+      "name": "gate_right_charge_power",
+      "status": "PASS",
+      "exact_value": "-25/2",
+      "statement": "q_+*a_Y=O(G^-2*N^(-25/2))."
+    },
+    {
+      "name": "charge_intertwiner_is_source_order",
+      "status": "PASS",
+      "statement": "The gate terms preserve e_Z=O(G^-1*N^-5).",
+      "exact_comparisons": [
+        "-13/2 <= -5",
+        "-25/2 <= -5",
+        "-2 <= -1"
+      ],
+      "assumptions": [
+        "N>=1",
+        "G>=1"
+      ]
+    },
+    {
+      "name": "Hamiltonian_intertwiner_power",
+      "status": "PASS",
+      "exact_value": "-11/2",
+      "statement": "The regularized Hamiltonian error is O(G^-1*N^(-11/2))."
+    },
+    {
+      "name": "Hamiltonian_gate_is_smaller",
+      "status": "PASS",
+      "statement": "The Hamiltonian gate commutator is smaller than the spectrally regularized source.",
+      "exact_comparisons": [
+        "-6 <= -11/2"
+      ],
+      "assumptions": [
+        "N>=1",
+        "G>=1"
+      ]
+    },
+    {
+      "name": "mass_scaled_dynamics_power",
+      "status": "PASS",
+      "exact_value": "-9/2",
+      "statement": "Multiplication of the generator by 2N gives error O(G^-1*N^(-9/2))."
+    },
+    {
+      "name": "capture_leading_power",
+      "status": "PASS",
+      "exact_value": "-89/7",
+      "statement": "The inherited whole-band capture is O(G^-1*N^(-89/7))."
+    },
+    {
+      "name": "gate_Gram_loss_below_tail",
+      "status": "PASS",
+      "statement": "The two remaining Gram orders are G^-1*N^(-89/7) and G^-2*N^-9.",
+      "exact_comparisons": [
+        "-12 <= -9"
+      ],
+      "assumptions": [
+        "N>=1"
+      ]
+    },
+    {
+      "name": "Gram_charge_commutator",
+      "status": "PASS",
+      "statement": "[Z*Z,Q]=E*Z-Z*E when E=TZ-ZQ, T*=T, Q*=Q.",
+      "formal_residual": "0",
+      "relations": []
+    },
+    {
+      "name": "low_window_Hamiltonian_intertwiner",
+      "status": "PASS",
+      "statement": "H Pi F-Pi F Q^2=T Pi R+Pi R Q, only commuting T with its own Pi.",
+      "formal_residual": "0",
+      "relations": [
+        {
+          "left": [
+            "T",
+            "Pi"
+          ],
+          "right": [
+            "Pi",
+            "T"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "polar_forward_error",
+      "status": "PASS",
+      "statement": "T Z B-Z B Q=E B-Z[B,Q], with B=A_Z^-1/2.",
+      "formal_residual": "0",
+      "relations": []
+    },
+    {
+      "name": "projection_Hamiltonian_commutator",
+      "status": "PASS",
+      "statement": "[H,UU*]=D U*-U D*, with D=HU-UK and K*=K.",
+      "formal_residual": "0",
+      "relations": []
+    },
+    {
+      "name": "projection_idempotence",
+      "status": "PASS",
+      "statement": "The isometry identity U*U=I makes UU* an orthogonal projection.",
+      "formal_residual": "0",
+      "relations": [
+        {
+          "left": [
+            "U*",
+            "U"
+          ],
+          "right": []
+        }
+      ]
+    },
+    {
+      "name": "projection_self_adjointness",
+      "status": "PASS",
+      "statement": "(UU*)*=UU*.",
+      "formal_residual": "0",
+      "relations": []
+    },
+    {
+      "name": "projection_vs_actual_graph_Gram",
+      "status": "PASS",
+      "statement": "P-ZZ*=U(I-A_Z)U* when Z=U A_Z^(1/2).",
+      "formal_residual": "0",
+      "relations": []
+    },
+    {
+      "name": "original_weighted_Gram_defect_identity",
+      "status": "PASS",
+      "statement": "(I-FF*)F=F(I-F*F), before inserting the proved radius weights.",
+      "formal_residual": "0",
+      "relations": []
+    },
+    {
+      "name": "ordered_compatibility_remainder",
+      "status": "PASS",
+      "statement": "(I-G)Phi Pi=Phi Pi(I-G)+[I-G,Phi Pi].",
+      "formal_residual": "0",
+      "relations": []
+    },
+    {
+      "name": "polar_commutator_factor",
+      "status": "PASS",
+      "statement": "At a>=1/2, a^-1/2+a^-3/2<=3sqrt(2)<5, since (3sqrt(2))^2=18<25.",
+      "exact_comparisons": [
+        "18 <= 25"
+      ],
+      "assumptions": [
+        "a>=1/2",
+        "||Z||<=1"
+      ]
+    },
+    {
+      "name": "polar_current_capture_power",
+      "status": "PASS",
+      "exact_value": "-171/14",
+      "statement": "The soft current debit G*delta_F/q is O(N^(-171/14))."
+    },
+    {
+      "name": "polar_current_tail_power",
+      "status": "PASS",
+      "exact_value": "-17/2",
+      "statement": "The tail contribution is O(G^-1*N^(-17/2))."
+    },
+    {
+      "name": "polar_current_below_prior_transfer",
+      "status": "PASS",
+      "statement": "Polar correction is smaller than the already paid N^-4 relative hard-current transfer.",
+      "exact_comparisons": [
+        "-171/14 <= -4",
+        "-17/2 <= -4"
+      ],
+      "assumptions": [
+        "N>=1",
+        "G>=1"
+      ]
+    },
+    {
+      "name": "weighted_source_floor_gain",
+      "status": "PASS",
+      "exact_value": "3/2",
+      "statement": "A five-halves source pays one radius power with R^-3/2; the connection endpoint retains no such factor."
+    }
+  ],
+  "non_tested_analytic_inputs_count": 5,
+  "non_tested_analytic_inputs": [
+    {
+      "name": "original_all_form_intertwiner_and_capture",
+      "sources": [
+        "source@104716666422a5bb310d009b335baf713fea58a5/work/forest-physical-current.md (22)-(24)",
+        "source@104716666422a5bb310d009b335baf713fea58a5/work/adaptive-forest-frame.md (15)"
+      ],
+      "scope": "These are whole-form operator premises, not extrapolations from one exact multiplet."
+    },
+    {
+      "name": "native_graph_gate_and_current_envelope",
+      "source": "cache@8ba49a5d7cd510a2ccc0739afe1548b2253598a6/work/natural-mass-window-source.md",
+      "scope": "The original graph domain and unweighted signed hard-current envelope are retained."
+    },
+    {
+      "name": "functional_calculus_and_domains",
+      "scope": "Strong spectral commutation, the inverse-square-root resolvent integral, adjoint graph closure, and Duhamel are analytic arguments in the proof."
+    },
+    {
+      "name": "original_weighted_source_and_reconstruction",
+      "source": "source@104716666422a5bb310d009b335baf713fea58a5/work/recursive-eigenstate-source.md",
+      "scope": "The weighted canonical residual still has the critical connection term; no weighted bound for the new sharp spectral filter or Gram inverse is asserted."
+    },
+    {
+      "name": "prior_polar_scope",
+      "source": "source@104716666422a5bb310d009b335baf713fea58a5/work/stopped-canonical-range-variation.md",
+      "scope": "Polar algebra is prior input; the new result concerns the full physical-root mass band, joint graph support, and quantitative canonical dynamics."
+    }
+  ],
+  "rank_scans": false,
+  "matrix_examples": false,
+  "numeric_physics": false
+}

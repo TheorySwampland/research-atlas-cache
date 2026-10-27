@@ -1,0 +1,238 @@
+{
+  "arithmetic": "Python standard-library Fraction and symbolic polynomial coefficients",
+  "check_count": 40,
+  "checks": {
+    "Hardy_square_completion_coefficient": {
+      "exact_value": "1/4",
+      "passed": true
+    },
+    "U_three_halves_sigma_over_r_squared": {
+      "exponents": [
+        "2/1",
+        "5/6",
+        "-3/2",
+        "0/1",
+        "0/1"
+      ],
+      "passed": true,
+      "variables": [
+        "epsilon",
+        "n",
+        "d",
+        "r",
+        "sigma"
+      ]
+    },
+    "all_n_ge3_quartic_coefficient_margin": {
+      "passed": true,
+      "strict_positive_margin": "7/135"
+    },
+    "all_n_ge3_quartic_coefficient_upper": {
+      "exact_value": "128/135",
+      "passed": true
+    },
+    "all_rank_Bn_below13": {
+      "passed": true,
+      "strict_positive_margin": "17/18"
+    },
+    "complete_pair_graph_degree": {
+      "exact_value": "8/1",
+      "passed": true
+    },
+    "critical_endpoint_16nA": {
+      "exact_value": "16/49",
+      "passed": true
+    },
+    "critical_endpoint_S2": {
+      "exact_value": "1/2",
+      "passed": true
+    },
+    "critical_endpoint_quartic_coefficient_margin": {
+      "passed": true,
+      "strict_positive_margin": "33/49"
+    },
+    "cut_dimension_Hardy_factor_cancellation": {
+      "exact_value": "1/1",
+      "passed": true
+    },
+    "epsilon_N_inverse_current_rate": {
+      "exact_value": "-1/2",
+      "passed": true
+    },
+    "epsilon_smallness_critical_power": {
+      "exact_value": "0/1",
+      "passed": true
+    },
+    "hard_energy_total_coefficient": {
+      "exact_value": "8/3",
+      "passed": true
+    },
+    "hard_projection_error_coefficient": {
+      "exact_value": "32/3",
+      "passed": true
+    },
+    "harmonic_square_sum_upper_bound": {
+      "exact_value": "5/3",
+      "passed": true
+    },
+    "harmonic_tail_telescoping_denominator": {
+      "coefficients_ascending": [
+        "-1/4",
+        "0/1",
+        "1/1"
+      ],
+      "passed": true
+    },
+    "harmonic_tail_telescoping_numerator": {
+      "exact_value": "1/1",
+      "passed": true
+    },
+    "joint_Hardy_denominator_lower_n_ge3": {
+      "exact_value": "15/2",
+      "passed": true
+    },
+    "joint_normal_dimension_per_partner": {
+      "exact_value": "2/1",
+      "passed": true
+    },
+    "large_radius_native_potential_power": {
+      "exact_value": "2/3",
+      "passed": true
+    },
+    "n_times_S_upper_bound": {
+      "exact_value": "10/3",
+      "passed": true
+    },
+    "nine_field_gradient_multiplicity": {
+      "exact_value": "8/1",
+      "passed": true
+    },
+    "nine_field_partner_count": {
+      "exact_value": "8/1",
+      "passed": true
+    },
+    "paid_actual_current_coefficient": {
+      "exponents": [
+        "2/1",
+        "1/1",
+        "0/1",
+        "0/1",
+        "0/1"
+      ],
+      "passed": true,
+      "variables": [
+        "epsilon",
+        "n",
+        "d",
+        "r",
+        "sigma"
+      ]
+    },
+    "pair_anchor_gradient_multiplicity": {
+      "exact_value": "1/1",
+      "passed": true
+    },
+    "pair_current_rank_normalization": {
+      "exponents": [
+        "2/1",
+        "1/1",
+        "0/1",
+        "0/1",
+        "0/1"
+      ],
+      "passed": true,
+      "variables": [
+        "epsilon",
+        "n",
+        "d",
+        "r",
+        "sigma"
+      ]
+    },
+    "pair_threshold_sigma_power_for_weighted_radius": {
+      "exact_value": "-2/1",
+      "passed": true
+    },
+    "physical_bosonic_threshold_n_power": {
+      "exact_value": "8/9",
+      "passed": true
+    },
+    "physical_curvature_to_inverse_U": {
+      "exponents": [
+        "2/1",
+        "1/1",
+        "-1/1",
+        "0/1",
+        "0/1"
+      ],
+      "passed": true,
+      "variables": [
+        "epsilon",
+        "n",
+        "d",
+        "r",
+        "sigma"
+      ]
+    },
+    "physical_energy_factor_universal_polynomial": {
+      "coefficients_ascending": [
+        "0/1",
+        "10/1",
+        "4/1"
+      ],
+      "passed": true
+    },
+    "physical_energy_factor_upper": {
+      "exact_value": "4/3",
+      "passed": true
+    },
+    "quartic_normalization_inverse_factor": {
+      "exact_value": "2/1",
+      "passed": true
+    },
+    "quartic_reciprocal_prefactor": {
+      "exact_value": "16/1",
+      "passed": true
+    },
+    "relative_compact_error_budget_power": {
+      "exact_value": "-3/2",
+      "passed": true
+    },
+    "relative_energy_budget_power": {
+      "exact_value": "-1/2",
+      "passed": true
+    },
+    "relative_mass_budget_power": {
+      "exact_value": "3/2",
+      "passed": true
+    },
+    "sqrt2_below_three_halves_squared": {
+      "passed": true,
+      "strict_positive_margin": "1/4"
+    },
+    "triangular_harmonic_induction_H_coefficient": {
+      "exact_value": "0/1",
+      "passed": true
+    },
+    "triangular_harmonic_induction_remainder": {
+      "exact_value": "1/1",
+      "passed": true
+    },
+    "variance_diagonal_subtraction_factor": {
+      "exact_value": "1/1",
+      "passed": true
+    }
+  },
+  "pinned_inputs": {
+    "damped_original_form": "a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d",
+    "original_source": "104716666422a5bb310d009b335baf713fea58a5",
+    "preceding_actual_current": "8ba49a5d7cd510a2ccc0739afe1548b2253598a6"
+  },
+  "rank_scope": {
+    "joint_quartic": "all integers n>=2",
+    "rank_proof": "n=2 endpoint plus one universal n>=3 bound; no rank scan",
+    "single_pair": "all integers n>=3"
+  },
+  "scope": "Exact coefficient and exponent checks only. The spectral cut, Hardy/Fubini argument, closure on the original physical form domain, and complete-source current transfer are analytical proofs in work/transverse-commutator-current.md. No full proof verification or point-spectrum conclusion is claimed.",
+  "status": "passed"
+}
