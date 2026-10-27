@@ -1,0 +1,16 @@
+{
+  "status": "all exact arithmetic checks passed",
+  "guaranteed_dimension": "at least 2^50",
+  "relative_power_of_two_bound": "2^-3200 times kappa_* times p^-1/2",
+  "relative_component_exponent": {
+    "off_shell": -9838,
+    "curvature_and_transverse_tail": -3202,
+    "longitudinal_tail": -9542
+  },
+  "sufficient_physical_comparison_norm": "7/10 times sqrt(kappa_*)",
+  "total_norm_coefficient": "3609/5120",
+  "squared_target_margin": "82319/26214400",
+  "spectral_window_squared_bound": "41/100",
+  "orthogonal_gram_test": "passed with exact rational spectral multipliers",
+  "scope": "Constant and algebra checks only; no physical comparison, core nonzero margin, or BFSS eigenvalue certified."
+}
