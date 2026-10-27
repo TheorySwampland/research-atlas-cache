@@ -2,83 +2,74 @@
 
 **目标：** 判定 [第 69 题](../../problem.md)：每个固定 \(N\ge3\) 的未形变、去质心、规范单态 BFSS Hamiltonian 是否都有无界正点谱。
 
-**路线：** 从源单元第 108 批接续，研究实际二体通道通量、SU(2) 核心尾幅、完整规范投影下的谱计数，以及原物理源的辐射响应。
+**路线：** 从源单元第 108 批接续，研究实际通道通量、核心尾幅、物理谱响应，以及完整 Hermite 框架中的点谱认证。
 
-**状态：** 已完成五个自然研究批次，最新为 batch 005。原问题仍未解决，未建立任何新秩的正能本征值。物理推论逐项标明继承假设；新推导作了定向检查，未独立审计全部继承证明。
+**状态：** 已完成六个自然研究批次，最新为 batch 006。原问题仍未解决；未建立任何新秩的正能本征值，也未认证实际点谱排除区间。物理推论逐项保留继承假设，未独立审计全部继承证明。
 
-**一句话结论：** 第五批固定实际物理准备后做能量平均，在指定小能窗超过一半的能量处，选出至少 \(2^{50}\) 维的输入子空间，直接证明完整物理比较与源响应界；它不覆盖原固定空间的全部方向或每个能量。
+**一句话结论：** 第六批把被舍弃方向接回点谱问题：在继承矩估计下构造对全部正能本征态都有统一可见性下界的有限物理框架，并把全预解式残差精确落到四层额外 Hermite 输出；已核算一个实际 SU(3) 物理列，但残差仍大。
 
 ## Source
 
-只读源固定于 [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states)，本批再次核对源 main，仍是第 108 批。
+只读源固定于 [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states)，本批再次核对其 main，仍是第 108 批。
 
-本尝试只修改本目录，题面、注册表、其它题目/尝试以及源仓库均不修改。来源记录：[首批](input/source.json)、[第二批](input/source-batch-002.json)、[第三批](input/source-batch-003.json)、[第四批](input/source-batch-004.json)、[第五批](input/source-batch-005.json)。
+只修改本尝试，题面、其它题目/尝试与源仓库均不修改。来源记录：[首批](input/source.json)、[第二批](input/source-batch-002.json)、[第三批](input/source-batch-003.json)、[第四批](input/source-batch-004.json)、[第五批](input/source-batch-005.json)、[第六批](input/source-batch-006.json)。固定基线与后续研究笔记使用不同证据层级；新辅助计算不等于对整条继承证明的独立验证。
 
-源单元允许采用的固定基线论文与后续研究笔记采用不同证据层级。以下 BFSS 推论仍依赖各笔记明确列出的实际物理估计，不能把新辅助计算当作对整条继承证明的独立验证。
+## Latest result: batch 006
 
-## Latest result: batch 005
+报告：[batch-006.md](output/batch-006.md)。
 
-完整报告：[batch-005.md](output/batch-005.md)。证明：[固定准备的能量选择](work/frozen-preparation-energy-selection.md)。
-
-第五批回到原完整立方体，在 \(E_*=3M/4\) 固定载波、紧支撑物理修正及完整 Gram。证明同一个物理准备在长度
+[完整点谱检测](work/complete-hermite-atom-detector.md)使用继承的 SU(3) 一阶矩常数 \(C_M\)，得到谐振子预算 \(K_M=2M+5376C_M+C_M^2\)。保留全部物理 Hermite 层至 \(2n+75\ge4K_M\)，则对每个 \(0<e\le M\)，
 
 \[
-\Gamma=\frac{\sqrt s\sqrt M}{64L}
+\Pi_eP_n\Pi_e\ge\tfrac34\Pi_e.
 \]
 
-的观察能窗中始终满足原源准入。对完整物理响应与自由响应的联合正矩阵做能量积分，得到：好能量集合占该窗的比例严格大于 \(57/112\)，每个好能量处至少保留原系数维数的一半，即至少 \(2^{50}\) 维，并有
+因此有限框架的原子 Gram 不会遗漏任何该能带本征态，其非零谱统一在 \([3/4,1]\)。完整归一化响应随谱高度趋零恢复该 Gram，给出单高度排除/重数上界，以及只保留原子谱的二次响应能量积分。有限高度上的大响应本身仍不证明本征值。**矩常数尚未数值化，实际检测矩阵尚未计算。**
+
+[全残差表示](work/hermite-full-residual.md)直接由完整 BFSS 多项式算子证明
 
 \[
-\|B_E(U_*-W_{\rm C}T_*)P_E\|^2\le\frac25\kappa_*.
+(1-P_{m+4})H_NP_m=0.
 \]
 
-这已经是所选方向上的实际完整物理比较界，包含未知母态点谱与其它通道。原弱源、中心源的实际像分别归一化后，完整响应范数上界为
+试探列的全残差可由多保留四层输出的矩形矩阵精确计算，不留下未估计的空间截断边界项。固定非实谱点的全残差最小二乘随层数增长收敛；未给出实际计算复杂度或随高度趋零的统一速率。
+
+本批还在原模型中精确核算了规范单态 \(\Omega\)：72 维玻色 Gaussian 乘完整费米 Fock 真空。结果为
 
 \[
-\frac{83}{160}\sqrt{\kappa_*},\qquad
-\frac{389}{640}\sqrt{\kappa_*},
+\langle H_3\rangle_\Omega=234,\qquad
+\|H_3\Omega\|^2=60579,\qquad
+\|(H_3-234)\Omega\|^2=5823.
 \]
 
-两者平方均小于目标 \(\kappa_*/2\)。还能在半宽 \(\zeta\sqrt{\kappa_*}/64\) 的更小区间中固定同一个系数子空间，保持严格比较裕量。
-
-**边界：** 好能量及投影尚未数值定位；子空间按真实响应矩阵选择，未必构成完整超多重态或约化扇区。原先指定能量的完整零平均空间、被舍弃方向及物理源输入补空间仍未控制。不能由能量平均排除全部实际点谱。
-
-笔记给出全算子非实预解式的残差认证方法，也展示直接平均随能量移动的准备为什么不成立。标准 Poisson 核积分本身不是新的普遍谱定理；新增工作是固定物理输入的均匀准入、定量能量/维数选择与完整源响应推论。
-
-## Earlier result: batch 004
-
-[第四批报告](output/batch-004.md)与[零平均辐射定理](work/zero-average-radiation.md)保留原边长，仅选纵向偶数正弦模，构造维数至少 \(2^{50}\) 的系数空间，满足
-
-\[
-\|B_zW_{\rm C}T_0\|^2<2^{-3200}\kappa_*p^{-1/2}.
-\]
-
-它保留真实能壳曲率、横向高频质量、负分支及 Weyl 交叉项。该固定空间上整体的物理比较界仍未证明，第五批没有把所选子空间结论冒充这一整体结论。
-
-[物理比较分解](work/physical-comparison-leakage.md)给出通道内系数差与通道外物理谱响应的正交正项分解，保留全部点谱；其谱窗充分判据及完整超荷抽象反例继续有效。
+四阶输出确有非零分量。这里的 234 只是单列压缩能量，**不是**全 BFSS 本征值；全残差核验明确显示它尚不能提供谱认证。
 
 ## Earlier result
 
-[第三批报告](output/batch-003.md)：固定实际阈值通量同时与全部超荷和 Spin(9) 交织，得到有限能量下的[超自旋选择规则](work/threshold-superspin-selection.md)。不允许的超自旋块单极消失，固定提取系数获得三阶空间权重。[\(b/55\) 纵向方案](work/longitudinal-admission-optimization.md)及[算术证书](output/aspect-ratio-certificate.json)继续保留。
+[第五批](output/batch-005.md)在 \(E_*=3M/4\) 固定完整立方体物理准备及 Gram，证明同一输入在指定观察能窗中保持准入。超过 \(57/112\) 的能量处可选出至少 \(2^{50}\) 维输入，使完整物理比较平方不超过 \(2\kappa_*/5\)，归一化弱源与中心源也满足半裕量目标。好能量与投影尚未数值定位；该定理不控制被舍弃方向。[完整证明](work/frozen-preparation-energy-selection.md)。
 
-[第二批报告](output/batch-002.md)：[四次势规范捕获](work/gauge-capture-asymptotic.md)在继承三阶矩估计下给出完整 SU(2) 正点谱计数 \(N_2^+(M)\le C(1+M)^{18}\)，对应 SU(3) 阈值避让宽度 \(cM^{-17}\) 与标量流裕量 \(cM^{-35}\)。[完整超荷通量](work/threshold-charge-flux.md)、[核心残差判据](work/core-incidence-certificate.md)及原 [\(b/32\) 波包修正](work/longitudinal-radiation-repair.md)均保留。
+[第四批](output/batch-004.md)以[纵向零平均](work/zero-average-radiation.md)在原几何下给出至少 \(2^{50}\) 维空间的辐射平方界 \(2^{-3200}\kappa_*p^{-1/2}\)，保留能壳曲率、真 Fourier 尾和 Weyl 交叉项；其整体物理比较仍未证明。[物理比较分解](work/physical-comparison-leakage.md)保留通道内与通道外两个正谱项。
 
-[首批报告](output/batch-001.md)：[实际临界通量](work/threshold-aperture.md)给出规范 \(r^{-7}\) 主项、\(R^{-1/2}\) 壳通量误差和临界对数系数；[核心精确谱系数](work/core-incidence.md)给出 \(L^{11}\lambda_d(L)=(11/2)\|\mathsf A\|^2+O_\delta(L^{-\delta})\)；[全秩规范捕获](work/symmetry-route.md)与[旧完整立方体辐射下界](work/radiation-response-floor.md)均继续保留。
+[第三批](output/batch-003.md)给出固定实际阈值通量的[超自旋选择规则](work/threshold-superspin-selection.md)，并保留 [\(b/55\) 纵向方案](work/longitudinal-admission-optimization.md)。不允许的超自旋块单极消失，不等于全通道或全能量的点谱排除。
+
+[第二批](output/batch-002.md)的[四次势规范捕获](work/gauge-capture-asymptotic.md)在继承矩估计下给出 \(N_2^+(M)\le C(1+M)^{18}\)；[完整超荷通量](work/threshold-charge-flux.md)、[核心残差判据](work/core-incidence-certificate.md)及 [\(b/32\) 修正](work/longitudinal-radiation-repair.md)均保留。
+
+[首批](output/batch-001.md)的[临界通量](work/threshold-aperture.md)、[核心精确谱系数](work/core-incidence.md)、[全秩规范捕获](work/symmetry-route.md)和[旧完整立方体辐射下界](work/radiation-response-floor.md)继续保留。核心尾幅的实际非零裕量尚未计算。
 
 ## Verification
 
-第五批 [check-energy-selection.py](script/check-energy-selection.py) 已用 `uv run --offline` 实际执行，结果见 [energy-selection-certificate.json](output/energy-selection-certificate.json)。检查包含固定载波电荷裕量、能窗位置、测度/维数预算、两种源归一化、稳定区间常数及八维合成对角模型的全残差证书。上传脚本与已执行本地脚本的 Git blob 一致。
+第六批 [check-hermite-detector.py](script/check-hermite-detector.py) 已用 `uv run --offline` 与 SymPy 1.14.0 实际执行，[结果](output/hermite-detector-certificate.json)记录实际 SU(3) 列、色代数、全部空间 gamma 关系与另行标注的合成谱代数例子。远端脚本 blob 与已执行本地脚本一致，输出也按本地 blob 核对。
 
 ~~~bash
-UV_CACHE_DIR=/tmp/bfss-0069-uv-cache uv run --offline python script/check-energy-selection.py
+UV_CACHE_DIR=/tmp/bfss-0069-uv-cache uv run --offline python script/check-hermite-detector.py
 ~~~
 
-此前 [零平均检查](script/check-zero-average.py)、[宽度检查](script/check-aspect-ratio.py)、[下界检查](script/check-radiation-floor.py)及[修正检查](script/check-radiation-repair.py)继续保留。所有脚本均为常数或代数检查，未计算实际 BFSS 好能量、系数投影、预解式或本征值；核心非零裕量也仍未计算。
+此前的[能量选择检查](script/check-energy-selection.py)、[零平均检查](script/check-zero-average.py)、[宽度检查](script/check-aspect-ratio.py)、[下界检查](script/check-radiation-floor.py)与[修正检查](script/check-radiation-repair.py)保留。第六批新增的物理列计算不是本征态计算，合成有限矩阵也不是 BFSS 离散化。
 
 ## Next step
 
-1. 用完整物理非实预解式残差定位并认证一个实际好能量与系数子空间；必须保留空间离散化及边界残差。
-2. 将被能量/维数选择舍弃的方向及完整源输入补空间接回原问题。好集合有正测度，不能替代对可能承载点谱的方向的控制。
-3. 为核心判据计算实际边界电荷 Gram、PDE 残差、紧源行及外部逆常数；对超自旋选择后仍允许的通量块寻找动力学消失、非零下界或实际匹配。
+1. 将源单元的实际 SU(3) 一阶矩常数 \(C_M\) 定量化，才能给出可认证的完整检测截断层数。
+2. 构造可处理的规范/旋转适配 Hermite 块，严格保留四层输出，计算全预解式残差和实际检测矩阵；不得把方形压缩能级当作全空间本征值。
+3. 对实际响应建立点谱排除上界或有严格连续谱余量的原子持久性下界；早先的源输入补空间、核心尾幅与允许阈值通量块仍需动力学控制。
 
-原高秩点谱目标需要这些真正的物理闭合条件。所选大维输入空间的完整响应控制是本批进展，但不是原命题的解决。
+新的检测框架避免只挑选低响应方向而遗漏全部原子，但尚未决定原子是否存在。原始高秩正点谱命题仍未解决。
