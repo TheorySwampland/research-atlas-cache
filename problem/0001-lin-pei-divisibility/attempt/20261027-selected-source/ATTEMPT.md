@@ -2,15 +2,19 @@
 
 **目标。** 对每个整数 \(n\ge1\) 和中心荷 \(24n\) 的 strongly rational holomorphic complex VOA，证明或否定 \(12\mid n\dim V_n\)。不增加 unitarity 假设。
 
-**路线。** 接续源 unit 中断的第 46 批：以实际伴随关系、原始 Gram 收缩和有限顶层返回推进估值，保留原始清分母、完整系数提取和所有边界；用整坐标变换压缩需要控制的实际矩阵格。
+**路线。** 接续源 unit 中断的第 46 批：以探索新结构为主，把完整两次提取合并到同一原 Casimir 矩阵坐标，结合整核降阶、实际电流二次型与 seed Gram 分裂推进算术；保留原始清分母和全部边界。
 
-**状态。** 本尝试第八批完成，更新于 2026-10-28（Asia/Shanghai）。原题未解决；没有得到满足完整题面的反例。
+**状态。** 本尝试第九批完成，更新于 2026-10-28（Asia/Shanghai）。原题未解决；没有得到满足完整题面的反例。本批按用户新安排集中探索，不安排独立复核任务，仅保留必要的形式系数检查。
 
-**一句话结论。** 实际伴随使完整物理交叉迹得到因子二，并把 twisted 四场返回合并为单一原 seed Gram；完整电流森林降到少数 Killing 迹并改善成本，整个第二次系数提取（含 exterior／secondary）压到原带电顶层，反射多项式生成矩阵还可整地减半；剩余关键是这些有限实际分子的普适估值和第一提取中的耦合消去。
+**一句话结论。** 完整 physical／exterior／secondary 源现有统一原顶层 Casimir 坐标与带全余项的二／三进降阶核；电流迹给出直接针对原题的更强整二次型判据，root-free 正高度 Gram 消掉旧返回界的裸 R 项；Hasse 分裂控制 seed 的低权重 Smith 块，完整分次迫使 ω primitive，但磁性与 seed 格仍不能混同，普适估值尚未闭合。
 
 ## Entry
 
-- [Integrated result](output/result.md)：八批结果、相互接口与精确剩余问题。
+- [Integrated result](output/result.md)：九批结果、相互接口与精确剩余问题。
+- [Complete mixed coordinates](work/complete-mixed-coordinates.md)：全源两次提取统一到原顶层矩阵，回文分子与双向整重构，全部正 charged-level partners 和实际未收缩 Casimir 迹。
+- [Complete kernel descent](work/complete-kernel-descent.md)：完整源的 Fibonacci 核降阶、显式四／三倍余项、signed 估值与完整常数坐标的 character 剩余。
+- [Current quadratic arithmetic](work/current-quadratic-arithmetic.md)：原 critical trace 的整二次型判据、无根和的实际正高度向量、精确两电流 Gram 与更强统一成本界。
+- [Seed critical Gram transfer](work/seed-critical-gram-transfer.md)：Hasse 整正交分裂与 Smith 子多重集、低权重拓展、ω primitive，以及原 magnetic／seed 格的真实区别。
 - [Current forest trace reduction](work/current-forest-trace-reduction.md)：353 个完整 crossing 收缩的普适 AS／IHX 证书、原因子二吸收图分母、全正高度返回的一致原始成本界。
 - [Twisted pair Gram](work/twisted-pair-gram.md)：完整物理坐标伴随、正反端点整重构、单一实际 Gram 分子、norm／cross 理想估值与真实系数限制。
 - [Physical adjunction and top return](work/physical-adjunction-top-return.md)：实际交叉迹对称、完整模四余项、第二物理项的有限顶层分解及全部更高 grade 的低返回矩阵族。
@@ -79,6 +83,8 @@ uv run --no-project python script/check-current-forest-traces.py --output output
 uv run --no-project python script/check-twisted-pair-gram.py --output output/twisted-pair-gram-check.json
 uv run --no-project python script/check-physical-adjunction-top-return.py --output output/physical-adjunction-top-return-check.json
 uv run --no-project python script/check-complete-second-source.py --output output/complete-second-source-check.json
+uv run --no-project python script/check-complete-mixed-coordinates.py --output output/complete-mixed-coordinates-check.json
+uv run --no-project python script/check-complete-kernel-descent.py --output output/complete-kernel-descent-check.json
 ```
 
 第一批的 42 份有效证书通过，4 份故意构造的无效证书被拒绝；[记录](output/certificate-check.json) 保留每份证书的类型和结论。第二批的 [新记录](output/source-identity-check.json) 包含 6 组 Kummer 参数、117 个整 current PBW 见证、459 次中性重建系数比较，以及两个实际 Virasoro 源的 Smith 矩阵；并拒绝错误分子、错误符号和删除 regular OPE 尾部的变体。Kummer 与重建数值输入是代数接口检验，不声称具有 VOA 实现；current 检验在整负 loop \(\mathfrak{sl}_2\) 的 PBW 代数内进行。没有进行 VOA 家族整除性扫描。
@@ -95,10 +101,12 @@ uv run --no-project python script/check-complete-second-source.py --output outpu
 
 第八批四个新脚本全部通过：362 个原 forest、353 个 crossing 闭图、9 步普适图证书与 69 条额外 Jacobi 行；完整 twisted 坐标／伴随／mode-shift／section 的精确系数核验和一个原完整源的交叉系数负控制；实际伴随型矩阵、完整整数余项、矩形特征多项式／反射幂、固定顶层 binomial 矩阵族的两向整重构；以及完整第二提取的 36 个原 mode block、50 个 Vandermonde 系数、190 个完整自由词系数、odd 压缩后的 20 个核系数与 142 个自由词系数。所有算术均精确，沿用既有配置作必要规范检查，没有进行 VOA 参数家族扫描。四条数学主线均经独立交叉审读。
 
+第九批以探索和符号推导为主，没有安排独立复核或新增 VOA 算例。两项必要检查通过：以形式变量保留参数的 90 条双向整坐标恒等式、45 条完整卷积恒等式及零端点；9 项普适伴随矩阵递推、步长三／四数据和精确整因子证书。电流二次型、root-free Gram、Hasse 分裂与共形向量 primitivity 均给出直接证明，未用有限参数检查代替普适论证。
+
 ## Next step
 
-优先估值已经得到的原始单一 Gram 分子：\((\mathsf Q_s^{lj})^\dagger=\mathsf Q_s^{jl}\) 给出同一实际向量族，完整 source 矩阵已无除二地收集。norm／cross 界不弱于前批两端最坏成本，但实际交叉系数并非自动为偶数；仍需实际向量关系或完整分子消去。素数间隔范围仍为 \(p=2,h\) 奇数，或 \(p=3,h\equiv1\pmod3\)。全部余项、异常新增 grade 和原 \(cT^{00}\) 最高修正继续保留。
+优先控制完整统一分子 \(\sum_s K_sT_s-\mathcal D_0\)。二进时已可用较小核收集为 \(\sum_j(-1)^j\binom{h-j-1}{j}(T_{4j}+2T_{4j+1})-\mathcal D_0+4\mathcal R\)；三进有两个保留的模三类和完整三倍余项。\(T_s\) 是所有原 grade 对、正 charged-level partners 的合计，不能借物理 cross 对称删去完整 \(T_{4j+1}\)。第二提取已有固定顶层式，但其两族边界及 \(cI\) 端点继续保留。完整最低坐标在 \(m\equiv1\pmod4\) 时只给 \(c^2D^3\) 的剩余，会丢掉 \(D\equiv2\pmod4\) 分支，故应寻找更高坐标与第二项之间的实际消去。
 
-完整电流收缩现只需 \(\dim\mathfrak g\)、\(\operatorname{Tr}J\) 和至多两个 Killing 插入的交替三形式配对，所有正高度返回都满足新的共同成本界。下一步应继续利用这些有限不变量的实际 trace 内容与根系数，证明原 \(S-A-8P\in4R\) 等 residual memberships，并核对 current／exterior 成本与原 magnetic 清分母的关系；不能默认它们相同或相互吸收。
+原 current norm ideal 满足 \(\eta_\kappa\le v_\pi(2n)\) 时，新的整二次型直接给出当地原题。尚未满足该判据的情形，应利用实际补表示与 current 迹关系，而不继续单靠辅助素数同余增加 lower-trace 系数的共同因子：第九批已证明后者的精确上限。完整正高度返回的新理想去掉旧裸 \(R\) 项，偶高度还有实际向量因子二；但 \(4U=S-A-8P\) 的整个分子仍须控制。seed 的 Hasse 正交分裂及 \(\omega\) primitive 可用于 critical discriminant 分析，不能把其 \(\delta_{S,n}\) 直接替换原 \(\delta_{\rm top}(m)\)。
 
-整个 \([x^{4h}y^0]\) 系数现已有原顶层矩阵公式，包含该提取内的 physical／exterior／secondary 组合；其反射矩阵格用 \(\lfloor h/2\rfloor\) 个整生成元即可恢复。两个边界族和 \(\mathsf V_{2h}=cI\) 不能删除，最终总式仍带这一系数的负号。接下来把这些顶层实际分子与第一提取 \([x^{2h}y^{2h}]\) 的全部正 charged-level partners 一起估值。普通物理交叉迹已实际对称，但仍不等同 twisted seed-vacuum 观测，亦不能套用需要 \([r,E]=0\) 的平方同余。原始状态 tuple、两个 records 和 \(10h/16h\) 比较成本继续保持。
+原 twisted 单一 Gram 分子与 prime-spaced 观测仍是互补路线，适用范围和全部原余项不变。普通物理迹、完整 mixed-source 标量和 twisted seed-vacuum 观测继续区分；不引入新 coevaluation、饱和、半投影或更换原 \(c\)。原始状态 tuple、两个 records 和 \(10h/16h\) 比较成本继续保持。

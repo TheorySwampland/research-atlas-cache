@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "scope": "necessary exact formal-variable coordinate and kernel checks",
+  "source_sha": "adaae4f7dae63e75d0921576afbdae399a83a47b",
+  "arithmetic": "rational polynomials, not VOA parameter examples",
+  "coordinates": {
+    "formal_variable": "M = N - 2a",
+    "triangular_size": 9,
+    "two_sided_polynomial_identities": 90,
+    "wrong_inverse_negative_control": "rejected"
+  },
+  "kernel": {
+    "formal_variable": "N",
+    "Vandermonde_polynomial_identities": 45,
+    "endpoint": "[y^N] 1 = 0 for N > 0"
+  },
+  "proof_boundary": "All-index theorem uses finite differences, triangular palindromic bases and actual adjunction/OPE; finite checks are normalization checks only."
+}

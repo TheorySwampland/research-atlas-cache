@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "arithmetic": "formal polynomials over Z[z,t,d,w]",
+  "source_sha": "adaae4f7dae63e75d0921576afbdae399a83a47b",
+  "scope": "universal recurrence data, no parameter or VOA examples",
+  "certificates": [
+    "generic companion Cayley-Hamilton identity",
+    "step-three trace 1+3z and determinant -z^3",
+    "step-four trace 1+4z+2z^2 and determinant z^4",
+    "characteristic recurrence for each step matrix",
+    "complete step-four subsequence initial values",
+    "complete step-three shifted subsequence initial values",
+    "(1+2w)^2=1+4(w+w^2)",
+    "actual step-four trace substitution",
+    "entire ternary trace departure 3z"
+  ],
+  "all_index_argument": {
+    "kernel": "Pascal recurrence gives F_r coefficients",
+    "step_four": "Cayley-Hamilton plus initial values",
+    "dyadic_remainder": "binomial expansion of (1+4(w+w^2))^e",
+    "step_three": "Cayley-Hamilton plus initial values",
+    "ternary_remainder": "binomial expansion of (1+3z)^e"
+  },
+  "limits": "Does not assert actual source integrality or divisibility"
+}

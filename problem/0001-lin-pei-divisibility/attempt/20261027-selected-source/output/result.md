@@ -6,7 +6,9 @@ The seventh batch completes all six low-return scalars, supplies an independent 
 
 The eighth batch imposes the actual invariant-form adjunction on both physical functionals. It obtains a single seed Gram for the complete prime-spaced source, a stronger current-metric bound from a universal finite Lie-graph reduction, and an actual factor two in the ordinary physical cross traces. It also compresses the entire second mixed coefficient, including its exterior and secondary contributions, to original charged-top matrices and reduces its reflected polynomial lattice by integer odd coordinates.
 
-**The universal Lin–Pei proposition remains unresolved.** All six low scalars \((A,B,P,U,V,W)\), the entire ordinary physical-square expression, and the complete second mixed coefficient are now explicit in smaller actual carriers. Their arithmetic has not been proved sufficient at the original magnetic clearing cost. The first mixed extraction still retains every positive charged-level partner. All highest vacuum corrections, exceptional grade costs, source records and remainders of unknown negative valuation remain. No counterexample satisfying all hypotheses has been obtained.
+The ninth batch unifies both complete mixed extractions in integer coordinates of the original uncontracted Casimir traces. Its smaller dyadic and ternary kernels retain explicit full-source remainders. An integral quadratic refinement of the critical current trace strengthens a direct sufficient criterion for the target; a root-free two-current Gram removes the bare constant summand from the current-return cost ideal. Actual Hasse splittings identify low-grade seed Smith blocks inside the critical seed grade, while full grading forces the conformal vector to be primitive. This batch concentrates on exploration and the necessary formal coefficient checks, without a separate independent-review allocation.
+
+**The universal Lin–Pei proposition remains unresolved.** All six low scalars \((A,B,P,U,V,W)\) are explicit, and the entire mixed physical/exterior/secondary scalar now has one finite original-top coordinate formula preserving every positive charged-level partner. Its arithmetic has not been proved sufficient at the original magnetic clearing cost. The seed and magnetic top lattices remain distinct. All highest vacuum corrections, exceptional grade costs, source records and remainders of unknown negative valuation remain. No counterexample satisfying all hypotheses has been obtained.
 
 ## Objective and unchanged arithmetic target
 
@@ -1948,3 +1950,258 @@ All four new checkers passed in the integrated attempt directory:
 The mathematical proofs were independently cross-reviewed, including the full twisted coordinate, generic centroid/graph identities, original metric factors, ordinary adjunction, both top-return boundaries, all source signs and the integer odd-coordinate reconstruction. Necessary normalization checks reused the existing configurations; there was no new VOA-family divisibility scan. No matrix fixture is asserted to be a holomorphic VOA realization.
 
 The next arithmetic tasks are concrete: estimate the original covariant seed rows and their complete numerator in (83)–(84); exploit the reduced current invariants and root coefficients in (85)–(87) to establish the original residual memberships; and combine the fixed top matrices of the complete second coefficient with the full first mixed extraction. The separate source records and original \(10h/16h\) comparison costs remain in force. These reductions improve actual arithmetic interfaces and remove large-carrier redundancy, but a universal absorption of the original denominators and the final divisibility (1) have not been proved.
+
+## Ninth batch: one actual coordinate system for the whole source
+
+The [complete mixed-coordinate theorem](../work/complete-mixed-coordinates.md) works with every original matrix
+\(\mathbf C_{a,i}=c\operatorname{Tr}_{U_a}K_{a,i}\) and
+\(\mathbf R_{a,i}=c\operatorname{Tr}_{U_a}(rK_{a,i})\), with \(N=2h\). Both already contain one original cleared dual. Negative charged levels vanish by the actual gap. On the original reflected top form \(F_{jk}=B(u_j,\sigma u_k)\), the full invariant adjunction gives
+
+\[
+\boxed{(cK_{a,i})^\dagger=r(cK_{a,i})r,
+\qquad \mathbf C_{a,i}^{\dagger_F}=\mathbf C_{a,i},
+\qquad \mathbf R_{a,i}^{\dagger_F}=\mathbf R_{a,i}.}
+\tag{96}
+\]
+
+The two primary-mode signs cancel, since their indices sum to \(2h-2\). Partial trace then proves the two top identities. This is a field-level adjunction proof on the original forms, followed by identities on the actual original matrices; it never presumes that \(F^{-1}\) or its transpose operation preserves the top lattice.
+
+For either matrix family at fixed grade \(a\), the complete mode commutator now reads
+\(A_i-A_{2a-N-i}=G_a(i)\), with \(\deg G_a<N\). Taking the actual \(N\)-th finite difference gives a numerator symmetric under \(i\mapsto2a-i\). Its coefficients below zero vanish, so those above \(2a\) vanish as well. This proves a finite palindromic numerator and the unique expansion
+
+\[
+\boxed{
+\sum_{i\ge0}A_i y^i
+=\sum_{k=0}^{a}B^A_{a,k}y^{a-k}(1-y)^{2k-N},
+\qquad B^A_{a,a}=A_0,
+\qquad \sum_{i\ge0}RA_i=\sum_{i=0}^{a}RA_i
+=\sum_{k=0}^{a}RB^A_{a,k}.}
+\tag{97}
+\]
+
+The note supplies both integer coefficient transformations. The underlying basis \(y^{a-k}(1-y)^{2k}\) is unit triangular in the low coefficients of a palindromic polynomial. Thus (97) is an equality of generated matrix lattices, without saturation, and preserves the best uniform signed cost. For the first extraction its inputs satisfy \(i\le a\le N\); the second uses only the original \(i=0\). The original finite carrier has not grown.
+
+These matrices also have a state interpretation. Before contracting top indices, put \(C_d^{jt}=(cv^j)_{N-d-1}u_t\) and use the same integer \(\mathsf E_k^{jt},\mathsf O_k^{jt}\) coordinates. Ordinary invariant adjunction makes both ordinary and reflected traces of every \(\mathsf O_k^{jt}\) zero. The literal two-point OPE then gives
+\((B^C_{a,k})_{jt}=\epsilon\operatorname{Tr}_{U_a}o(\mathsf E_k^{jt})\) and
+\((B^R_{a,k})_{jt}=\epsilon\operatorname{Tr}_{U_a}(r\,o(\mathsf E_k^{jt}))\).
+Both traces vanish for \(k>a\). In particular,
+\(B^C_{a,0}=c\dim(U_a)I_H\) and \(B^R_{a,0}=c\operatorname{Tr}_{U_a}(r)I_H\).
+These traced vanishings do not assert zero action on all modules.
+
+Substitution of (97) into both original extractions gives the whole source:
+
+\[
+\boxed{
+\mathcal E:=c^2\frac{E_0}{m}
+=\sum_{s=0}^{N-1}K_s\mathcal T_s-\mathcal D_0,
+\quad K_s=\binom{2N-s-1}{s},
+\quad
+\mathcal T_s=\sum_{\substack{a+b=N\\k+l=s}}
+\operatorname{Tr}_H(B^C_{a,k}B^R_{b,l}),
+\quad
+\mathcal D_0=\sum_{a+b=2N}
+\operatorname{Tr}_H(B^C_{a,a}B^R_{b,b}).}
+\tag{98}
+\]
+
+Here \(0\le k\le a\), \(0\le l\le b\). The omitted kernel endpoint has the exact coefficient \(K_N=[y^N]1=0\). Equation (98) includes all of \(\mathcal P+\mathcal O+2\Psi\). It extends the earlier physical kernel to the complete mixed source and preserves every positive charged-level partner. Its second term is precisely (92)–(95), including both boundary families and the \(cI_H\) endpoint. The original marked tuple and the \(10h/16h\) comparison costs remain unchanged.
+
+## Ninth batch: smaller integer kernels with the complete remainders
+
+The [complete kernel descent](../work/complete-kernel-descent.md) identifies
+\(K(z)=\sum_sK_sz^s=F_{4h}(z)\), where
+\(F_0=0,F_1=1,F_{r+1}=F_r+zF_{r-1}\). Cayley–Hamilton for the integer companion matrix \(\begin{pmatrix}1&z\\1&0\end{pmatrix}\) supplies step-three and step-four recurrences for all indices. When \(h\) is odd, its exact step-four trace is \(1+4z+2z^2\), and the even powers appearing in the smaller polynomial yield
+
+\[
+\boxed{F_{4h}(z)=(1+2z)F_h(-z^4)+4R_{4,h}(z),
+\qquad R_{4,h}\in\mathbb Z[z].}
+\tag{99}
+\]
+
+The note gives the remainder by a finite integer binomial sum, using
+\((1+2w)^{2e}=1+4\sum_{j=1}^e4^{j-1}\binom ej(w+w^2)^j\).
+Thus the surviving coefficient itself is now explicit:
+\(K_{4j}\equiv(-1)^j\binom{h-j-1}{j}\pmod4\).
+Writing \(\mathcal T[f]=\sum_s[z^s]f\,\mathcal T_s\), the **entire** dyadic scalar becomes
+
+\[
+\boxed{
+\mathcal E=\sum_{j=0}^{(h-1)/2}(-1)^j\binom{h-j-1}{j}
+(\mathcal T_{4j}+2\mathcal T_{4j+1})
+-\mathcal D_0+4\mathcal T[R_{4,h}].}
+\tag{100}
+\]
+
+The \(\mathcal T_{4j+1}\) term remains. The physical equal-grade cross symmetry did not identify the two complete \(C/R\) matrix families, so its additional factor two is not applied here.
+
+On the ternary branch \(h\equiv1\pmod3\), put \(q=(4h-1)/3\). The step-three trace is \(1+3z\), giving
+
+\[
+\boxed{
+F_{4h}(z)=F_{q+1}(z^3)-zF_q(z^3)+3R_{3,h}(z),
+\quad R_{3,h}\in\mathbb Z[z],
+\quad
+\mathcal E=\sum_j\binom{q-j}{j}\mathcal T_{3j}
+-\sum_j\binom{q-j-1}{j}\mathcal T_{3j+1}
+-\mathcal D_0+3\mathcal T[R_{3,h}].}
+\tag{101}
+\]
+
+Each sum has its natural finite range. Both remainders have degree at most \(2h-1\), so no new observed coordinate is required. The note bounds their valuations using the signed costs of the actual \(B\) matrices or stronger collected bounds for \(\mathcal T_s\). Under the original finite-map integrality premise, these are honest full-source congruences modulo four and three. Without that premise, the exact remainders keep their possibly negative valuations. The original \(c^2\) is never cancelled.
+
+The actual lowest coordinate has an additional character evaluation. If \(m\equiv1\pmod4\), the normalized ordinary and reflected orbifold characters both equal \(Z_V^m\) modulo four. Their product's constant coefficient is therefore that of the actual tensor power \(V^{\otimes2m}\), to which the inherited character-polynomial congruence applies. With \(d_a=\dim U_a\), \(\alpha_a=\operatorname{Tr}_{U_a}r\),
+
+\[
+\boxed{\sum_{a+b=2h}d_a\alpha_b\equiv D^2\pmod4,
+\qquad \mathcal T_0=c^2D\sum_{a+b=2h}d_a\alpha_b
+\equiv c^2D^3\pmod{4c^2R}.}
+\tag{102}
+\]
+
+This is the complete constant-label term, not its physical diagonal summand. It detects dimension parity but loses the branch \(D\equiv2\pmod4\). The higher coordinates and the second extraction therefore carry information that a constant-label replacement would erase.
+
+## Ninth batch: integral current quadratic forms and root-free returns
+
+The [current arithmetic theorem](../work/current-quadratic-arithmetic.md) first strengthens the original critical trace relation. Put
+\(\mathcal B_n=\sum_{a=1}^n a\sum_{j=1}^{\lfloor n/a\rfloor}\dim V_{n-ja}\).
+The original integral current representation has trace-zero matrices
+\(\rho_n(x)=x_0|_{S_n}\), and the inherited identity is
+\(K_n=(D/12-2\mathcal B_n)\kappa\).
+Using its actual second characteristic coefficient gives the integral quadratic form
+
+\[
+\boxed{\mathfrak q_n(x)=\frac D{24}\kappa(x,x)
+=-e_2(\rho_n(x))+\mathcal B_n\kappa(x,x)\in R,
+\qquad
+\eta_\kappa\le v_\pi(2n)\Longrightarrow nD/12\in R,}
+\tag{103}
+\]
+
+where \(\eta_\kappa\) is the valuation of the original current norm ideal and \(V_1\ne0\). Its polar form is \((D/12)\kappa(x,y)\). The criterion may improve the old bilinear-content criterion by a literal factor two, and coincides with it at three. It uses the prescribed lattice, not a better lattice chosen afterwards. If the target fails at denominator depth \(t=-v_\pi(D/12)>v_\pi(n)\), the original current form must satisfy both
+\(\kappa(S_1,S_1)\subset\pi^tR\) and
+\(\kappa(x,x)\in2\pi^tR\).
+
+For the full derivative-current component \(Q_H\), all root sums in every positive-height vector can be performed explicitly. Put \(N=m\ell\),
+\(W_r^{(N)}=\sum_a(e_a)_{-r}(e^a)_{-(N-r)}\mathbf1\), \(1\le r<N/2\), with the original current dual. If \(k\) is the residue of \(s\) in \(0,\ldots,m-1\), define
+
+\[
+\boxed{
+\widehat Z_s=D\frac{k(m-k)(m-2k)}6
++m\sum_{a=1}^n ab_a
+(\mathbf1_{m\mid s+a}-\mathbf1_{m\mid s-a})\in\mathbb Z,
+\quad A_r^{(N)}=(2r-N)\widehat Z_{N-r},
+\quad
+(Q_H)_{2-\ell}\mathbf1_{\rm tw}
+=\frac{\epsilon c}{m^5}\sum_{r<N/2}A_r^{(N)}W_r^{(N)}.}
+\tag{104}
+\]
+
+Here \(b_a=a\sum_j\dim V_{n-ja}\), as in the actual two-current kernel. The denominator six in the first polynomial divides its numerator for every permitted prime \(m\). The complete positive-grade bracket correction vanishes by the symmetric coevaluation identity \(\sum_a[e_a,e^a]=0\); the central contraction belongs only to grade zero. These observations justify the full vector formula, rather than just its commuting part.
+
+The exact Gram has a particularly short nonabelian correction:
+
+\[
+\boxed{
+B_V(W_r^{(N)},W_u^{(N)})
+=d\,r(N-r)\delta_{ru}+\Xi\min(r,u),
+\qquad \Xi=\operatorname{Tr}(\kappa^{-1}\operatorname{Kill}).}
+\tag{105}
+\]
+
+The note proves both mode-order branches directly. The minimum kernel is the integer sum
+\(\min(r,u)=\sum_t\mathbf1_{t\le r}\mathbf1_{t\le u}\), so the full \(HH\) norm is a diagonal square sum plus
+\(\Xi\sum_t(\sum_{r\ge t}A_r^{(N)})^2\), with prefactor \(c^2/m^{10}\). No positivity is used. At odd height each \(r(N-r)\) is even; at even height each actual coefficient \(A_r^{(N)}\) is even. Together with \(\pi^{\delta_{\rm cur}}\Xi\in2R\), this improves the respective \(HH\) bounds to
+\(2c^2(dR+\pi^{-\delta_{\rm cur}}R)\) and
+\(4c^2(dR+2\pi^{-\delta_{\rm cur}}R)\).
+
+Both \(Q_H\) and \(Q_T\) in \(Q=Q_H+2Q_T\) are primary and reflection-odd. Actual twisted adjunction therefore makes the two mixed orders equal; their original two factors become a genuine factor four. Keeping the complete \(TT\) term gives
+
+\[
+\boxed{
+J_\ell^{QQ}\in c^2\left(
+2\pi^{-\delta_{\rm cur}}R
++6\pi^{-(\delta_{\wedge3}+2\delta_{\rm cur})}R\right),
+\quad\ell\ge1;
+\qquad
+\pi^\Delta Q_{2-\ell}\mathbf1_{\rm tw}\in2cS_{m\ell},
+\quad J_\ell^{QQ}\in4c^2\pi^{-2\Delta}R
+\quad(\ell\text{ even}),}
+\tag{106}
+\]
+
+where \(\Delta=\max(\delta_{\rm cur},\delta_{\wedge3})\), with absent alternating terms omitted. If there are no currents, all these returns are zero. The bare \(R\) summand of (87) has disappeared. The two bounds are to be intersected; strict improvement still depends on the actual metric profile. The first three heights transfer this new ideal to \(S,T_Q,Z_Q\), and the even-height vector yields a stronger fourfold bound for \(T_Q\). The residual numerator \(4U=S-A-8P\) still needs its own complete estimate.
+
+The same note limits an unproductive coefficient-only direction. The original lower-trace coefficients satisfy
+\(3g_1-g_2=2(m-2)\) and
+\((m-1)g_3-4(m-4)g_1=-2(m-1)(m-4)\).
+For the stated index ranges, their common ideal is exactly \(2R\) at two and \(R\) at three. Auxiliary-prime congruences alone cannot add another common factor to all of them. This does not forbid actual trace relations or cancellation of their complete observed sum.
+
+## Ninth batch: actual seed Smith blocks and primitive conformal content
+
+The [critical seed Gram transfer](../work/seed-critical-gram-transfer.md) keeps the source's full coordinate-stable seed order \(S\), including divided positive and negative translations. The actual maps
+
+\[
+\boxed{E=T^{[n-1]}:S_1\to S_n,
+\qquad F=L_1^{[n-1]}:S_n\to S_1,
+\qquad FE=nI,
+\qquad E^\dagger=F}
+\tag{107}
+\]
+
+give the exact original Gram comparison
+
+\[
+\boxed{G_1^{-1}=n^{-1}FG_n^{-1}F^{\mathsf T},
+\qquad \delta_{\rm cur}\le\delta_{S,n}+v_\pi(n),
+\qquad p\nmid n\Longrightarrow S_n=E(S_1)\perp\ker F.}
+\tag{108}
+\]
+
+On the hard odd dyadic and nontrivial ternary branches, \(p\nmid n\). The full current Smith multiset is then an actual submultiset of the critical seed Smith multiset. If the latter is \(a_1\ge a_2\ge\cdots\), this gives
+\(\delta_{\rm cur}\le a_1\) and
+\(\delta_{\wedge3}\le a_1+a_2+a_3\) when applicable. The splitting respects all current zero modes, so the critical trace tensors split into the adjoint representation and a genuine integral complementary representation. The complement is retained.
+
+The low-weight extension uses the actual quasiprimary projector and its exact scalar:
+
+\[
+\boxed{\Pi_r=\sum_{j=0}^{r-1}
+\frac{(-1)^j}{\binom{2r-2}{j}}T^{[j]}L_1^{[j]},
+\qquad
+(T^{[n-r]}|_{\ker L_1})^\dagger
+(T^{[n-r]}|_{\ker L_1})
+=\binom{n+r-1}{n-r}I.}
+\tag{109}
+\]
+
+For \(r=1\), the projector is the identity. Integral projectors and unit displayed binomials give orthogonal Smith summands; otherwise both projector costs and the binomial cost remain. At three, \(\Pi_2\) is integral, and for \(n\ge2\), \(3\nmid n\), \(n\not\equiv\pm1\pmod9\), the entire weight-two Smith multiset occurs in the critical seed grade. This is a symbolic residue condition, not a family scan.
+
+Full grading also removes the conformal-content slack in the earlier weight-two state estimate. If \(\pi^{-s}\omega\in S_2\), its index-one mode is \(\pi^{-s}L_0\) and preserves every \(S_j\). Both \(S_2\) and \(S_3\) are nonzero, since \(L_1T\omega=4\omega\) over the coefficient field. Applying the scalar mode on these two grades forces \(s\le\min(v_\pi(2),v_\pi(3))=0\). Thus
+
+\[
+\boxed{e_\omega=0,
+\qquad \delta_{S,n}+v_\pi(D)\ge v_\pi(12),
+\qquad S_n=S_n^\#\Longrightarrow D/12\in R.}
+\tag{110}
+\]
+
+The second and third statements combine this new primitivity observation with the source's already established full descendant-corrected trace Casimir \(\kappa_n=(D/12)\omega\). That Casimir formula is explicitly marked as inherited in the note, and is not presented as a new construction. The primitivity proof needs full graded mode closure; a lone weight-two bilinear lattice does not suffice.
+
+Equations (108) and (106) also give the seed-only sufficient current-return bound
+\(c^2(2\pi^{-a_1}R+6\pi^{-(3a_1+a_2+a_3)}R)\), with the absent exterior term omitted. More structurally, a hypothetical failed target must contain the current Smith block of (108), with the deep even norm condition following (103), inside the actual critical seed Gram. This combines genuine seed and current constraints without altering either lattice.
+
+A critical distinction remains: the original magnetic top conductor is defined on a separately supplied magnetic lattice \(L_+\) and its reflected partner. The source explicitly states that the vector-space identification \(H\cong V_n\) does not identify this lattice with \(S_n\). The canonical opposite top uses a literal dual and still has a selected neutral-discriminant image condition when the seed is nonperfect. Hence neither \(\delta_{S,n}\) nor \(\delta_{\rm cur}\) has been substituted for the original magnetic \(\delta\). No critical self-dual seed order has been constructed here.
+
+## Ninth-batch record and next research step
+
+This batch follows the user's exploration-first direction. The three delegated lines developed new seed, full-source and current arithmetic statements; the lead integrated their interfaces and derived the complete kernel descent and constant-coordinate character residue. There was no separate independent-review task and no new VOA or prime-parameter example scan.
+
+Two small necessary formal coefficient records accompany the proofs:
+
+| Record | Scope |
+| --- | --- |
+| [Complete mixed-coordinate checks](complete-mixed-coordinates-check.json), [script](../script/check-complete-mixed-coordinates.py) | 90 two-way coordinate identities in a formal variable, 45 full convolution polynomial identities and the retained zero endpoint |
+| [Complete kernel descent](complete-kernel-descent-check.json), [script](../script/check-complete-kernel-descent.py) | Nine universal polynomial/recurrence certificates for the generic companion identity, step-three/four traces, initial conditions and exact integral factors |
+
+Both records passed. The general proofs are the finite-difference and OPE arguments, recurrence identities, current characteristic polynomial, Fourier recurrence, exact affine-mode Gram, and Hasse retractions written in the notes. Finite checks are not substituted for those arguments.
+
+The next priority is the **collected** numerator in (100) or (101), using the actual uncontracted Casimir trace matrices together with the full second-source boundary formula. The constant coordinate (102) explains why its higher coordinates cannot be discarded in the even-rank dyadic case. The quadratic criterion (103), the genuine complementary current representation in (108), and the improved positive-height norms provide additional actual arithmetic inputs. Where current content does not settle the local target, the prime-only coefficient strategy has reached its demonstrated limit; actual trace relations, source cancellation or a justified seed/magnetic lattice comparison are needed. The original target (1) remains open after the ninth batch.
