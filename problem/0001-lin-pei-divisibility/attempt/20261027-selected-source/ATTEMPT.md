@@ -2,17 +2,21 @@
 
 **目标。** 对每个整数 \(n\ge1\) 和中心荷 \(24n\) 的 strongly rational holomorphic complex VOA，证明或否定 \(12\mid n\dim V_n\)。不增加 unitarity 假设。
 
-**路线。** 接续源 unit 中断的第 46 批：保留完整源与原始清分母，推进素数分层与实际观测成本、剩余低权重返回、全权重反射约化，以及原物理平方的普通反射迹。
+**路线。** 接续源 unit 中断的第 46 批：保留完整源与原始清分母，计算完整低权重返回与普通物理平方，利用素数间隔的实际模式压缩观测格，并继续控制原始配对成本及保留余项。
 
-**状态。** 本尝试第六批完成，更新于 2026-10-28（Asia/Shanghai）。原题未解决；没有得到满足完整题面的反例。
+**状态。** 本尝试第七批完成，更新于 2026-10-28（Asia/Shanghai）。原题未解决；没有得到满足完整题面的反例。
 
-**一句话结论。** 完整源已有保留余项的素数分层和对角因子二，低权重六标量只剩权重四返回 \(U\) 未显式算出；普通反射迹得到精确公式和更弱的条件性平方判据，同时证实因子四不能仅凭已有反射机制推广到整个低输入块，完整源的普适整性仍待证明。
+**一句话结论。** 六个低返回标量现已全部显式化，两个完整普通物理项已由实际带电谱隙约化为有限 Casimir 公式，完整源也得到保留原对角修正的素数间隔分解和精确实际映射格压缩；剩余关键是这些映射、反射迹及 exterior／secondary 组合的普适估值，而非尚未展开的低返回或物理高输入块。
 
 ## Entry
 
-- [Integrated result](output/result.md)：六批结果、相互接口与精确剩余问题。
+- [Integrated result](output/result.md)：七批结果、相互接口与精确剩余问题。
+- [Complete first return](work/complete-first-return.md)：完整四至六电流 forest／binomial 标量公式，补齐 \(U\)，保留原始 \(c^2\)、外幂配对成本与因子四余项。
+- [Physical weight-four functional](work/physical-weight-four-functional.md)：实际 twisted seed-vacuum 在全部五种权重四分布上的显式公式，以及独立的完整 \(Q_1Q\) 核验。
+- [Complete physical Casimir reduction](work/complete-physical-casimir.md)：由实际带电谱隙获得不除以二的整尾部消元，覆盖两个原物理 placement、完整比较记录和未除二平方余项。
+- [Prime-spaced observations](work/prime-spaced-observations.md)：完整源的实际素数间隔分解、异常补行代价、双向整数 paired-mode 重构和 signed 观测成本。
 - [Complete-source carry filtration](work/complete-source-carry-filtration.md)：完整源二进奇偶与三进系数模板、原始内核的素数幂分层、更小载体与保留高成本余项的 signed 估值。
-- [Complete current low returns](work/current-low-returns.md)：完整非交换 \(P,V\) 的显式电流收缩、加权 Killing 外幂成本与剩余 \(U\) 接口。
+- [Complete current low returns](work/current-low-returns.md)：完整非交换 \(P,V\) 的显式电流收缩、加权 Killing 外幂成本与当时保留的 \(U\) 接口。
 - [Ordinary reflected current trace](work/reflected-current-trace.md)：实际普通 \(U_N\) 上的闭式反射迹、观测因子二、排列反射的平方迹同余及条件性改善。
 - [Integral reflection block](work/integral-reflection-block.md)：全权重整数反射正规形、任意 Hasse 误差的 native 核、完整 \(d,e<h\) 块及实际奇数系数障碍。
 - [Complete compiler normal form](work/complete-compiler-normal-form.md)：完整截断差的局部性证书、实际连续差分正规形、最高真空行及更小物理窗口。
@@ -63,6 +67,10 @@ uv run --no-project python script/check-complete-source-congruences.py --output 
 uv run --no-project python script/check-current-low-returns.py --output output/current-low-returns-check.json
 uv run --no-project python script/check-reflected-current-trace.py --output output/reflected-current-trace-check.json
 uv run --no-project python script/check-integral-reflection-block.py --output output/integral-reflection-block-check.json
+uv run --no-project python script/check-complete-first-return.py --output output/complete-first-return-check.json
+uv run --no-project python script/check-physical-weight-four.py --output output/physical-weight-four-check.json
+uv run --no-project python script/check-complete-physical-casimir.py --output output/complete-physical-casimir-check.json
+uv run --no-project python script/check-prime-spaced-observations.py --output output/prime-spaced-observations-check.json
 ```
 
 第一批的 42 份有效证书通过，4 份故意构造的无效证书被拒绝；[记录](output/certificate-check.json) 保留每份证书的类型和结论。第二批的 [新记录](output/source-identity-check.json) 包含 6 组 Kummer 参数、117 个整 current PBW 见证、459 次中性重建系数比较，以及两个实际 Virasoro 源的 Smith 矩阵；并拒绝错误分子、错误符号和删除 regular OPE 尾部的变体。Kummer 与重建数值输入是代数接口检验，不声称具有 VOA 实现；current 检验在整负 loop \(\mathfrak{sl}_2\) 的 PBW 代数内进行。没有进行 VOA 家族整除性扫描。
@@ -75,10 +83,12 @@ uv run --no-project python script/check-integral-reflection-block.py --output ou
 
 第六批的四个新脚本通过：完整小参数源按原始内核分层重建全部 4,740 个 \(H\) 行和 11,090 个正规形系数，保留 33 个对角行；三进制另独立遍历 \(h=7,10\) 两个完整源，并核对两种辅助素数符号的大参数核；75 个分型非交换边配对、10 个原始度量估值及 3 个完整物理坐标 \(P,V\) 检查；38 个直接 tensor-PBW 反射边迹、4 组完整根系数迹、40 个整数反射矩阵和 162 个带分母的条件性平方检查；以及全权重反射核、2,982 个完整系数矩阵项、42 个非交换有理矩阵和 20 个状态比较。所有结果保留原始 \(c\)、实际配对成本及分支条件，不把系数或矩阵 fixture 当作 holomorphic VOA 实现。
 
+第七批的四个新脚本全部通过：最后返回 \(U\) 的完整四通道 forest 展开与独立的 1,055 项 \(Q_1Q\) 物理求值严格一致，覆盖全部五种权重四分布；另有 828 项 Virasoro／Gram／translation／PBW／Ward 核验。完整物理约化检查了 72 个原 Laurent 核、47 个完整交换子输入、6 套整 gap 逆矩阵、两个 placement 的非交换反射矩阵和 6 个保留未除二余项的自由状态恒等式。素数间隔源保留全部 1,109 个有理外层组及 33 个对角组，核对两种三进制分支和四个原 primitive 编译，并完成 25,715 次实际 pair-section 展开比较与 8,560 次整数逆变换核验。全批经过交叉审读，结论保持原始清分母、真实适用域及尚未证明的算术边界。
+
 ## Next step
 
-接下来继续估值完整有限差分源及其对角真空修正。完整有理中性截断已进一步改为 \(D_{\rm rat}=23h-3-\varepsilon_3-\kappa\)；二进单位层使用 \(D_2=13h+5Q_2-2-\varepsilon_3-\kappa\)，其中 \(Q_2\) 是严格大于 \(h\) 的最小二次幂。较大窗口的余项仍携带其因子二和真实观测成本；不能因系数模二为零而删除。在 \(m=433\equiv1\pmod{144}\) 已由原完整求和分别找到二进、三进单位行，所以强辅助同余本身也不能使全部系数整除；仍须控制实际观测或耦合关系。所需 canonical 配对成本尚无普适界。
+接下来对素数间隔实际映射 \(\mathsf Q_s^{lj}\) 及其完整 source tensor 求 signed conductor／Smith 分子。这条稀疏分支适用 \(p=2\) 且 \(h\) 为奇数，或 \(p=3\) 且 \(h\equiv1\pmod3\)。在该范围，它们与全部 \(T_{pk}^{lj}\) 的 \(R\)-span 精确相同，正反转换均为整数。稀疏源的最高实际词 grade 已另行计价；余项仍保持 \(D_{\rm rat}=23h-3-\varepsilon_3-\kappa\)，对角项保留独立的原 \(c\)。不能因系数模 \(p\) 为零而删去具有未知负赋值的观察，亦不能用较小的旧 vacuum-extracted 窗口给每个新增 sparse word 计价。
 
-权重二／三返回的 \(A,B,P,V,W\) 已完整显式化，下一项是 \(U\)，等价于剩余权重四的 \(\ell_0(Q_1Q)\) 计算。新增 \(P,V\) 公式的因子二不能从整源关系中约掉；带 Killing 插入的三流收缩需保留 \(\delta_{\rm cur}+\delta_{\wedge3}\) 成本。普通物理 \(U_h\) 的反射迹已有公式，但与 twisted seed-vacuum 观测仍严格区分。
+权重二／三的六个返回 \((A,B,P,U,V,W)\) 全部已有显式标量公式。\(U\) 的原分子仍须属于 \(4R\)，其余混合返回的因子二也不能从整源关系中约掉。完整 \(S\) 的充分成本保留 \(\delta_{\rm cur}\)、\(\delta_{\wedge3}\) 及每个三流源自带的因子二；尚未证明这些成本普遍被原 magnetic 清分母吸收。
 
-native Ward 见证已推广到整个 \(d,e<h\) 块，并保留其整数边界矩阵、原始记录及未除二余项。一般新坐标 \(E_j\) 不与反射交换；\(E_2\) 的平方系数在无限多个允许参数上为奇数，所以必须控制真实高权重迹或完整块间抵消。其余低／高与高／高输入块、另一物理 placement、positive、secondary、exterior 比较仍待完成。原始 magnetic 清分母 \(c\) 与 seed／current 配对成本没有自动等同。
+两个完整普通物理 placement 已有统一公式，原低／高与高／高输入均已包含。一般 \(E_j\) 不与反射交换；完整第一项的 \(E_2^2\) 系数对每个奇 \(h\) 都是二进单位，第二项的 \(E_{2h}^2\) 系数为负一。应继续控制实际反射迹、完整项间抵消及保留的 exterior／secondary 来源，不能仅靠系数同余推出原题。全部 gap、native、trace-commutator 和未除二平方比较记录及原始 \(10h/16h\) 成本继续保留。

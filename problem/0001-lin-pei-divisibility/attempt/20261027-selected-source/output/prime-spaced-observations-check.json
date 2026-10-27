@@ -1,0 +1,354 @@
+{
+  "status": "passed",
+  "scope": "actual original coefficient compiler and integral paired-mode identities; no VOA fixture or universal valuation assertion",
+  "template_certificates": {
+    "scope": "generators of the whole integral coefficient-template module",
+    "exact_polynomial_and_diagonal_certificates": 210,
+    "epsilon3_cases": [
+      1,
+      2
+    ]
+  },
+  "complete_source_word_certificates": [
+    {
+      "n": 1,
+      "m": 5,
+      "h": 5,
+      "kappa": 1,
+      "prime": 2,
+      "epsilon3": 1,
+      "groups_checked": 1109,
+      "coefficient_scope": "complete original rational H and B",
+      "nonzero_top_diagonal_groups_in_checked_ring": 33,
+      "max_retained_sparse_middle": 88,
+      "certificate_sha256": "802f46792ba8708fbdd3571e726bef0e6fb2c330485f0e491fcf27af80a6abe8"
+    },
+    {
+      "n": 1,
+      "m": 7,
+      "h": 7,
+      "kappa": 1,
+      "prime": 3,
+      "epsilon3": 1,
+      "groups_checked": 22,
+      "coefficient_scope": "complete actual H and B modulo p; exact universal certificate on residue lifts",
+      "nonzero_top_diagonal_groups_in_checked_ring": 0,
+      "max_retained_sparse_middle": 102,
+      "certificate_sha256": "b58f90f9b9f208154d5af349167502750c49f61879e19997fed12762748f0b9b"
+    },
+    {
+      "n": 2,
+      "m": 5,
+      "h": 10,
+      "kappa": 2,
+      "prime": 3,
+      "epsilon3": 2,
+      "groups_checked": 300,
+      "coefficient_scope": "complete actual H and B modulo p; exact universal certificate on residue lifts",
+      "nonzero_top_diagonal_groups_in_checked_ring": 9,
+      "max_retained_sparse_middle": 198,
+      "certificate_sha256": "741c603b03f61e95efa8051413e6a25e98285cadf5a6558e8fb448931bcced2c"
+    }
+  ],
+  "primitive_full_compiler": [
+    {
+      "n": 1,
+      "m": 5,
+      "h": 5,
+      "kappa": 1,
+      "prime": 2,
+      "exact_primitive_compiler_coefficients": 10,
+      "nonzero_primitive_pair_rows": 14,
+      "retained_prime_spaced_rows": 7,
+      "square_coefficient_checks": 105,
+      "primitive_square_remainder_factor": 4
+    },
+    {
+      "n": 3,
+      "m": 7,
+      "h": 21,
+      "kappa": 2,
+      "prime": 2,
+      "exact_primitive_compiler_coefficients": 42,
+      "nonzero_primitive_pair_rows": 61,
+      "retained_prime_spaced_rows": 31,
+      "square_coefficient_checks": 1891,
+      "primitive_square_remainder_factor": 4
+    },
+    {
+      "n": 1,
+      "m": 7,
+      "h": 7,
+      "kappa": 1,
+      "prime": 3,
+      "exact_primitive_compiler_coefficients": 14,
+      "nonzero_primitive_pair_rows": 20,
+      "retained_prime_spaced_rows": 7,
+      "square_coefficient_checks": 210,
+      "primitive_square_remainder_factor": 3
+    },
+    {
+      "n": 2,
+      "m": 5,
+      "h": 10,
+      "kappa": 2,
+      "prime": 3,
+      "exact_primitive_compiler_coefficients": 20,
+      "nonzero_primitive_pair_rows": 28,
+      "retained_prime_spaced_rows": 10,
+      "square_coefficient_checks": 406,
+      "primitive_square_remainder_factor": 3
+    }
+  ],
+  "exact_paired_mode_sections": {
+    "scope": "full monomial basis of the proved polynomial carrier, not a VOA realization",
+    "independent_infinity_expansion_comparisons": 25715,
+    "integral_span_inverse_checks": 8560,
+    "cases": [
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 1,
+        "output_l": 0,
+        "input_j": 0,
+        "original_collision_rows": 14,
+        "exact_prime_section_rows": 12,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 1,
+        "output_l": 0,
+        "input_j": 2,
+        "original_collision_rows": 16,
+        "exact_prime_section_rows": 13,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 4
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 1,
+        "output_l": 2,
+        "input_j": 0,
+        "original_collision_rows": 16,
+        "exact_prime_section_rows": 13,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 1,
+        "output_l": 0,
+        "input_j": 6,
+        "original_collision_rows": 20,
+        "exact_prime_section_rows": 15,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 6
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 1,
+        "output_l": 6,
+        "input_j": 0,
+        "original_collision_rows": 20,
+        "exact_prime_section_rows": 15,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 2,
+        "output_l": 0,
+        "input_j": 0,
+        "original_collision_rows": 13,
+        "exact_prime_section_rows": 12,
+        "selected_polynomial_residue": 0,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 2,
+        "output_l": 0,
+        "input_j": 2,
+        "original_collision_rows": 15,
+        "exact_prime_section_rows": 13,
+        "selected_polynomial_residue": 0,
+        "integer_prefix_shift": 4
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 2,
+        "output_l": 2,
+        "input_j": 0,
+        "original_collision_rows": 15,
+        "exact_prime_section_rows": 13,
+        "selected_polynomial_residue": 0,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 2,
+        "output_l": 0,
+        "input_j": 6,
+        "original_collision_rows": 19,
+        "exact_prime_section_rows": 15,
+        "selected_polynomial_residue": 0,
+        "integer_prefix_shift": 6
+      },
+      {
+        "h": 5,
+        "prime": 2,
+        "kappa": 2,
+        "output_l": 6,
+        "input_j": 0,
+        "original_collision_rows": 19,
+        "exact_prime_section_rows": 15,
+        "selected_polynomial_residue": 0,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 7,
+        "prime": 3,
+        "kappa": 1,
+        "output_l": 0,
+        "input_j": 0,
+        "original_collision_rows": 20,
+        "exact_prime_section_rows": 16,
+        "selected_polynomial_residue": 2,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 7,
+        "prime": 3,
+        "kappa": 1,
+        "output_l": 0,
+        "input_j": 3,
+        "original_collision_rows": 23,
+        "exact_prime_section_rows": 17,
+        "selected_polynomial_residue": 2,
+        "integer_prefix_shift": 4
+      },
+      {
+        "h": 7,
+        "prime": 3,
+        "kappa": 1,
+        "output_l": 3,
+        "input_j": 0,
+        "original_collision_rows": 23,
+        "exact_prime_section_rows": 17,
+        "selected_polynomial_residue": 2,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 7,
+        "prime": 3,
+        "kappa": 1,
+        "output_l": 0,
+        "input_j": 9,
+        "original_collision_rows": 29,
+        "exact_prime_section_rows": 19,
+        "selected_polynomial_residue": 2,
+        "integer_prefix_shift": 6
+      },
+      {
+        "h": 7,
+        "prime": 3,
+        "kappa": 1,
+        "output_l": 9,
+        "input_j": 0,
+        "original_collision_rows": 29,
+        "exact_prime_section_rows": 19,
+        "selected_polynomial_residue": 2,
+        "integer_prefix_shift": 3
+      },
+      {
+        "h": 10,
+        "prime": 3,
+        "kappa": 2,
+        "output_l": 0,
+        "input_j": 0,
+        "original_collision_rows": 28,
+        "exact_prime_section_rows": 23,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 5
+      },
+      {
+        "h": 10,
+        "prime": 3,
+        "kappa": 2,
+        "output_l": 0,
+        "input_j": 3,
+        "original_collision_rows": 31,
+        "exact_prime_section_rows": 24,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 6
+      },
+      {
+        "h": 10,
+        "prime": 3,
+        "kappa": 2,
+        "output_l": 3,
+        "input_j": 0,
+        "original_collision_rows": 31,
+        "exact_prime_section_rows": 24,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 5
+      },
+      {
+        "h": 10,
+        "prime": 3,
+        "kappa": 2,
+        "output_l": 0,
+        "input_j": 9,
+        "original_collision_rows": 37,
+        "exact_prime_section_rows": 26,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 8
+      },
+      {
+        "h": 10,
+        "prime": 3,
+        "kappa": 2,
+        "output_l": 9,
+        "input_j": 0,
+        "original_collision_rows": 37,
+        "exact_prime_section_rows": 26,
+        "selected_polynomial_residue": 1,
+        "integer_prefix_shift": 5
+      }
+    ]
+  },
+  "retained_obstructions": {
+    "sampling_lattice_checks": [
+      {
+        "length": 10,
+        "prime": 2,
+        "exact_sampling_determinant": "35184372088832",
+        "valuation": 45
+      },
+      {
+        "length": 14,
+        "prime": 3,
+        "exact_sampling_determinant": "26183890704263137277674192438430182020124347",
+        "valuation": 91
+      },
+      {
+        "length": 20,
+        "prime": 3,
+        "exact_sampling_determinant": "4498196224760364601242719132174628305800834098010033971355568455673974002968757862019419449",
+        "valuation": 190
+      }
+    ],
+    "actual_divided_translation_coefficient_checks": 230,
+    "scope": "coefficient obstruction only; no value or integrality assigned to the actual states"
+  }
+}

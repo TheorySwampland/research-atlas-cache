@@ -1,0 +1,282 @@
+{
+  "status": "passed",
+  "arithmetic": "exact integer and rational; standard library only",
+  "original_source_sha": "adaae4f7dae63e75d0921576afbdae399a83a47b",
+  "scope": "complete original physical compiler, both placements, unit gap inversion, and specified reflected identities",
+  "allowed_coefficient_parameters": [
+    {
+      "n": 1,
+      "m": 5
+    },
+    {
+      "n": 1,
+      "m": 7
+    },
+    {
+      "n": 2,
+      "m": 5
+    }
+  ],
+  "original_kernels_and_gap": {
+    "complete_original_cross_star_kernels": 72,
+    "complete_original_commutator_inputs": 47,
+    "gap_certificates": [
+      {
+        "h": 5,
+        "a": 5,
+        "unit_2_by_2_blocks": 5,
+        "full_matrix_determinant": -1,
+        "integer_inverse_size": 10,
+        "inverse_largest_absolute_entry": 35,
+        "literal_native_error_witnesses": 10,
+        "coordinate_range_killed": [
+          6,
+          10
+        ],
+        "scope": "unit algebraic inversion; actual charged-gap zero action is the cited source theorem"
+      },
+      {
+        "h": 5,
+        "a": 10,
+        "unit_2_by_2_blocks": 5,
+        "full_matrix_determinant": -1,
+        "integer_inverse_size": 10,
+        "inverse_largest_absolute_entry": 1820,
+        "literal_native_error_witnesses": 10,
+        "coordinate_range_killed": [
+          11,
+          15
+        ],
+        "scope": "unit algebraic inversion; actual charged-gap zero action is the cited source theorem"
+      },
+      {
+        "h": 7,
+        "a": 7,
+        "unit_2_by_2_blocks": 7,
+        "full_matrix_determinant": -1,
+        "integer_inverse_size": 14,
+        "inverse_largest_absolute_entry": 210,
+        "literal_native_error_witnesses": 14,
+        "coordinate_range_killed": [
+          8,
+          14
+        ],
+        "scope": "unit algebraic inversion; actual charged-gap zero action is the cited source theorem"
+      },
+      {
+        "h": 7,
+        "a": 14,
+        "unit_2_by_2_blocks": 7,
+        "full_matrix_determinant": -1,
+        "integer_inverse_size": 14,
+        "inverse_largest_absolute_entry": 74613,
+        "literal_native_error_witnesses": 14,
+        "coordinate_range_killed": [
+          15,
+          21
+        ],
+        "scope": "unit algebraic inversion; actual charged-gap zero action is the cited source theorem"
+      },
+      {
+        "h": 10,
+        "a": 10,
+        "unit_2_by_2_blocks": 10,
+        "full_matrix_determinant": 1,
+        "integer_inverse_size": 20,
+        "inverse_largest_absolute_entry": 3003,
+        "literal_native_error_witnesses": 20,
+        "coordinate_range_killed": [
+          11,
+          20
+        ],
+        "scope": "unit algebraic inversion; actual charged-gap zero action is the cited source theorem"
+      },
+      {
+        "h": 10,
+        "a": 20,
+        "unit_2_by_2_blocks": 10,
+        "full_matrix_determinant": 1,
+        "integer_inverse_size": 20,
+        "inverse_largest_absolute_entry": 20160075,
+        "literal_native_error_witnesses": 20,
+        "coordinate_range_killed": [
+          21,
+          30
+        ],
+        "scope": "unit algebraic inversion; actual charged-gap zero action is the cited source theorem"
+      }
+    ]
+  },
+  "complete_physical_placements": {
+    "fixtures": [
+      {
+        "h": 5,
+        "first": "-249409",
+        "first_reduced": "-249409",
+        "second": "4/3",
+        "second_reduced": "4/3",
+        "full_two_placement_scalar": "-748223/3",
+        "vacuum_augmentation_return": "36",
+        "retained_original_gap_actions": 20,
+        "first_fixture": {
+          "original_c": "2",
+          "original_D": 3,
+          "r_has_fixed_basis_element": true,
+          "noncommuting_even_coordinates": true,
+          "ordered_reflected_trace_asymmetry": true
+        },
+        "second_fixture": {
+          "original_c": "2",
+          "original_D": 3,
+          "r_has_fixed_basis_element": true,
+          "noncommuting_even_coordinates": true,
+          "ordered_reflected_trace_asymmetry": true
+        },
+        "maximum_original_first_state_weight": 50,
+        "maximum_original_second_state_weight": 80,
+        "maximum_reduced_first_state_weight": 28,
+        "maximum_reduced_second_state_weight": 60
+      },
+      {
+        "h": 7,
+        "first": "-15509666/9",
+        "first_reduced": "-15509666/9",
+        "second": "4/3",
+        "second_reduced": "4/3",
+        "full_two_placement_scalar": "-15509654/9",
+        "vacuum_augmentation_return": "36",
+        "retained_original_gap_actions": 28,
+        "first_fixture": {
+          "original_c": "2",
+          "original_D": 3,
+          "r_has_fixed_basis_element": true,
+          "noncommuting_even_coordinates": true,
+          "ordered_reflected_trace_asymmetry": true
+        },
+        "second_fixture": {
+          "original_c": "2",
+          "original_D": 3,
+          "r_has_fixed_basis_element": true,
+          "noncommuting_even_coordinates": true,
+          "ordered_reflected_trace_asymmetry": true
+        },
+        "maximum_original_first_state_weight": 70,
+        "maximum_original_second_state_weight": 112,
+        "maximum_reduced_first_state_weight": 40,
+        "maximum_reduced_second_state_weight": 84
+      },
+      {
+        "h": 10,
+        "first": "-1858108051/9",
+        "first_reduced": "-1858108051/9",
+        "second": "32/3",
+        "second_reduced": "32/3",
+        "full_two_placement_scalar": "-1858107955/9",
+        "vacuum_augmentation_return": "36",
+        "retained_original_gap_actions": 40,
+        "first_fixture": {
+          "original_c": "2",
+          "original_D": 3,
+          "r_has_fixed_basis_element": true,
+          "noncommuting_even_coordinates": true,
+          "ordered_reflected_trace_asymmetry": true
+        },
+        "second_fixture": {
+          "original_c": "2",
+          "original_D": 3,
+          "r_has_fixed_basis_element": true,
+          "noncommuting_even_coordinates": true,
+          "ordered_reflected_trace_asymmetry": true
+        },
+        "maximum_original_first_state_weight": 100,
+        "maximum_original_second_state_weight": 160,
+        "maximum_reduced_first_state_weight": 58,
+        "maximum_reduced_second_state_weight": 120
+      }
+    ],
+    "ordered_trace_asymmetry_observed": true,
+    "warning": "noncommuting reflected matrix identities only; not VOA examples"
+  },
+  "coefficient_structure": {
+    "complete_endpoint_coefficient_convolutions": 221,
+    "Fibonacci_coefficients_and_congruences": 44,
+    "cases": [
+      {
+        "h": 5,
+        "K4": 1365,
+        "v2_K4": 0,
+        "K_hh": 0,
+        "K_s_mod4": [
+          1,
+          2,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "h": 7,
+        "K4": 8855,
+        "v2_K4": 0,
+        "K_hh": 0,
+        "K_s_mod4": [
+          1,
+          2,
+          0,
+          0,
+          3,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          3,
+          2
+        ]
+      },
+      {
+        "h": 10,
+        "K4": 52360,
+        "v2_K4": 3,
+        "K_hh": 0,
+        "K_s_mod4": [
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          0
+        ]
+      }
+    ]
+  },
+  "literal_comparisons": {
+    "free_noncommuting_literal_state_equalities": 6,
+    "first_undivided_square_coefficient": 1,
+    "second_undivided_square_coefficient": -1,
+    "negative_control": "deleting either square leaves exactly its nonzero free-word residual",
+    "tuple_policy": "comparison changes only the physical entry; original q_C, q_J, q and all marks remain"
+  },
+  "limits": "no universal integrality, native-circle identification of gap rows, or VOA realization is asserted"
+}

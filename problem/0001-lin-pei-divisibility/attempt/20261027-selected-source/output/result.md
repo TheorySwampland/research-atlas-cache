@@ -2,7 +2,9 @@
 
 Updated 2026-10-28 (Asia/Shanghai); the first four batches were recorded on 2026-10-27 UTC. This attempt continues the read-only source unit at commit `adaae4f7dae63e75d0921576afbdae399a83a47b`. Its first batch integrated the nineteen notes left by the interrupted forty-sixth batch and added three derivations and an exact certificate protocol. Its second batch applies that framework to the actual Kummer branch, integral translation sources, and the complete contracted vacuum return. Its third batch evaluates the complete weight-two return and supplies explicit full-circle endpoints and a contact-preserving certificate. Its fourth batch computes actual complete-source moments, the first odd neutral state and its nonabelian three-current channel, integral return interpolation, and the native coupled-circle contact. Its fifth batch gives a complete compiler normal form with a smaller carrier, the full weight-three top return and its exterior metric cost, closed three-current root moments, and an actual native Ward placement in the original physical square. Its sixth batch proves complete-source prime-power filtration and parity rules, evaluates the remaining mixed and weight-two odd returns, computes the ordinary reflected current trace, and extends the integral reflection comparison to the whole physical block below \(h\). The [source review](../input/source-review.md) identifies the inherited statements and their scope.
 
-**The universal Lin–Pei proposition remains unresolved.** The sixth batch strengthens the complete-source estimate without discarding terms of unknown negative valuation, and gives explicit formulas for five of the six low-return scalars \((A,B,P,U,V,W)\), leaving only the weight-four calculation \(U\). It also obtains a weaker sufficient condition for the observed physical square, while proving that its previous coefficient factor four cannot be extended to the whole block by the supplied reflection mechanism alone. These statements retain all original metric costs, the diagonal vacuum correction, the other physical blocks, and the positive, secondary and exterior records. No counterexample satisfying all hypotheses has been obtained.
+The seventh batch completes all six low-return scalars, supplies an independent physical weight-four functional, and reduces both complete ordinary physical placements by the actual charged gap. It also converts the full coefficient templates into an exact actual prime-spaced source decomposition and a smaller, integrally equivalent lattice of paired mode maps.
+
+**The universal Lin–Pei proposition remains unresolved.** All six low scalars \((A,B,P,U,V,W)\) and the entire ordinary physical-square expression are now explicit. Their actual arithmetic has not been proved sufficient at the original magnetic clearing cost. The new prime-spaced map reduction retains the whole source, its highest vacuum correction and every remainder of unknown negative valuation. The exterior and secondary contributions remain in their original placements. No counterexample satisfying all hypotheses has been obtained.
 
 ## Objective and unchanged arithmetic target
 
@@ -1541,3 +1543,182 @@ All four new checkers passed from the integrated attempt directory:
 Every computation uses exact integers and rational or cyclotomic arithmetic. The complete small-source normal-form digest agrees with the preceding compiler checker, so the new filtration has not changed the source. The mathematical notes prove the general statements; finite checks test signs, coefficients, state supports and original normalizations. The affine PBW modules and arbitrary matrix fixtures are not asserted to be holomorphic VOA realizations. Independent mathematical reviews checked the two physical functionals, both parity branches, ramification factors, exterior costs, native-circle bookkeeping and the original two-dual normalization.
 
 The next explicit low calculation is \(U\), or \(\ell_0(Q_1Q)\) at weight four. In parallel, (58) and (61) require actual observation or Gram/trace bounds in their stated carriers. Formula (66) gives more room in one specified physical quadratic channel, while (69) shows that the full block needs arithmetic beyond the previous coefficient gain. The other physical input blocks, opposite placement, positive partners, exterior contribution and original secondary source still have to be combined. The target (1) remains open after the sixth batch.
+
+## Seventh batch: all six low returns are explicit
+
+The [complete first return](../work/complete-first-return.md) closes the remaining weight-four calculation. Retain the actual odd primary \(Q=2C_3-TC_2\), the original physical twisted-vacuum functional \(\ell_0\), and \(S=\ell_0(Q_1Q)-\ell_0(Q_3Q)\). The exact lowest-line return is \(Q_3Q_1\mathbf1_{\rm tw}=S\mathbf1_{\rm tw}\). Applying the original permutation coordinate to the full current source, including its nonabelian three-current part, gives
+
+\[
+\boxed{
+S=\frac{c^2}{m^{12}}
+\sum_{r,s\in\{2,3\}}\ \sum_{|I|=r,\,|J|=s}
+\sum_{F\in\mathcal F_{r+s}}
+\mathscr I_F(I,J)\mathscr K_m(F;I,J),
+\qquad 4U=S-A-8P.}
+\tag{70}
+\]
+
+This is a closed scalar expression. The source tensors are the original \(Z_{j-i}B^{ab}\) and \(2(F_{ijk}^{\sharp})^{abc}\); the latter raises the complete alternating trace tensor with the original current form. Each \(\mathscr I_F\) is an explicitly specified contraction of these tensors with current brackets and the original \(\kappa\). Each \(\mathscr K_m\) is a finite sum of ordinary binomial coefficients and root differences. There is no unevaluated vertex mode, derivative, coefficient extraction or unspecified OPE tensor left in (70).
+
+The fixed forest sets have 9, 44 and 265 members at four, five and six currents. The explicit derivative decorations retain the double-hit factor \(d(d+1)\); the derivative-current difference cancels its two lower coordinate terms before this decoration. Both original sources carry \(c\), and each contributes its source and physical-coordinate powers of \(m^{-3}\). Thus the prefactor is exactly \(c^2/m^{12}\), with no orbit average, \(1/3!\), higher-weight inverse Gram, or replacement clearing scalar.
+
+All root-difference denominators are tame units. Let \(\delta_{\rm cur}\) clear the original inverse current Gram and \(\delta_{\wedge3}\) clear its third exterior minors. The four source channels give
+
+\[
+\boxed{
+S\in c^2\left(
+\pi^{-2\delta_{\rm cur}}R
++2\pi^{-(\delta_{\rm cur}+\delta_{\wedge3})}R
++4\pi^{-2\delta_{\wedge3}}R\right),
+\quad
+\pi^{2\gamma}S\in c^2R,
+\quad
+\gamma=\max\{0,\delta_{\rm cur},\delta_{\wedge3}-v_\pi(2)\}.}
+\tag{71}
+\]
+
+This sufficient bound is taken before cancellations and is not asserted optimal. In particular the original \(U\) is integral precisely when the complete numerator \(S-A-8P\) belongs to \(4R\). Integrality of \(S\) alone does not settle that residue. All six original low observations \((A,B,P,U,V,W)\) are now explicit, so the previously proved integer-valued interpolation evaluates every positive-height two-insertion return in the original weights two and three. Their universal original-cost integrality remains open.
+
+### Independent complete physical weight-four functional
+
+The companion [weight-four functional](../work/physical-weight-four-functional.md) gives \(\ell_0\) on all five tensor distributions
+\((4),(3,1),(2,2),(2,1,1),(1,1,1,1)\), including arbitrary seed states in the first four. It retains the one-slot Virasoro coefficients, every derivative-current correction, the weight-two coordinate vacuum term and the connected nonabelian four-current contribution. Its current PBW table needs no inverse \(V_2\) Gram. With the resulting actual Riesz state \(\Lambda_4\),
+
+\[
+\boxed{
+S=-B_U\!\left(Q,\{(\Lambda_4)_3-(\Lambda_2)_1\}Q\right).}
+\tag{72}
+\]
+
+This provides a calculation independent of the forest formula. In the one retained nonabelian normalization fixture \((m,n,k,c)=(5,1,6,2)\), both arithmetic primes divide the current metric. The complete \(Q\) has 120 PBW terms and \(Q_1Q\) has 1,055, occupying all five distributions. The two independent calculations agree exactly:
+
+\[
+\ell_0(Q_1Q)=\frac{182334944}{3955078125},\qquad
+\ell_0(Q_3Q)=\frac{2383904}{52734375},\qquad
+S=\frac{3542144}{3955078125}.
+\]
+
+The [record](complete-first-return-check.json) retains each source-channel sum and every distribution contribution, as well as the original exterior-metric costs. This is a current-algebra normalization check; no holomorphic VOA realization or counterexample is claimed.
+
+## Seventh batch: both complete ordinary physical placements
+
+The [complete physical reduction](../work/complete-physical-casimir.md) now includes all the original low/high and high/high inputs and the entire second placement. Its decisive additional hypothesis is already part of the actual selected source: every nonzero charge in the magnetic extension begins at integral weight \(h\). This is separate from the fractional lower decks used by \(\ell_0\).
+
+For the full original cross-level state \(\mathfrak D_{a,s}\), with \(a\ge h\), the exact state expansion in the integer coordinates (67) is
+
+\[
+\boxed{
+\mathfrak D_{a,s}
+=\sum_{t=0}^{a-s}(-1)^t
+\left\{\binom{2s+2t}{t}\mathsf E_{h+s+t}
++\binom{2s+2t-1}{t}\mathsf O_{h+s+t-1}\right\}.}
+\tag{73}
+\]
+
+Its zero mode on \(U_a\) is the actual opposite-charge pair whose rightmost mode lowers the ordinary grade by \(s\). For \(s>a-h\), this lands below the nonzero-charge bottom and vanishes, as does the reflected pair. Beginning at \(s=a\) and descending, the two leading coefficient rows on \((E_j,O_{j-1})\) are \((1,1)\) and \((1,0)\). Their determinant is minus one. Integer back-substitution therefore proves
+
+\[
+\boxed{E_j^{(a)}=O_{j-1}^{(a)}=0
+\quad(a<j\le a+h,\ a\ge h).}
+\tag{74}
+\]
+
+This is a zero-operator theorem on the specified ordinary grades, with actual gap and native Ward witnesses, not a zero-trace inference. It divides by neither two nor a Gram determinant. It does not declare gap annihilators to be ordinary native circles or assert zero action on other modules.
+
+Use (73)–(74) in both complete original physical compilers. The full first-placement even coefficient is \(f_{ij}=\binom{h+i-j-1}{2h-2j-1}\); its generating series is \(t^{h-j}(1-t)^{-2h+2j}\). The endpoint \(i=0\) contributes \(E_h\). Exact convolution including both endpoints, followed by the second-placement reduction, gives
+
+\[
+\boxed{
+c^2\mathcal P
+=\sum_{j,k=0}^{h}\binom{4h-j-k-1}{j+k}
+\operatorname{Tr}_{U_h}(rE_j^{(h)}E_k^{(h)})
+-\operatorname{Tr}_{U_{2h}}\!\left(r(E_{2h}^{(2h)})^2\right).}
+\tag{75}
+\]
+
+The sum is ordered; the \(E_j\) generally do not commute with \(r\). The \((h,h)\) coefficient is zero. Each \(E_j\) already contains one original \(c\), so the right side is already at the original two-dual normalization. Its vacuum augmentations remain \((cD)^2\) and zero.
+
+The note also gives the literal state comparison, retaining every gap witness, reflected-trace commutator, full native Ward error and both undivided odd-square residues. Only the physical component changes; the original marked tuple has comparison records \(\Delta\sigma_1=\Delta\sigma_2=0\), and the new representative is not renamed a canonical source. Reduced physical state weights are at most \(6h-2\) and \(12h\), while the comparison labels retain the original \(10h\) and \(16h\) costs. A lower-weight representative does not by itself erase those canonical costs.
+
+For the complete first placement, the weight-four coordinate \(\mathsf E_2=C_3+C_4\) now has coefficient
+
+\[
+\boxed{
+K_4=\binom{4h-5}{4},\qquad v_2(K_4)=v_2(h-2).}
+\tag{76}
+\]
+
+Thus it is a dyadic unit for every odd allowed \(h\), even after all higher inputs have been included. The full coefficient polynomial satisfies \(F_{4h}(x)\equiv F_h(x)^4\pmod2\), where \(F_N(x)=\sum_s\binom{N-s-1}{s}x^s\); only total coordinate index divisible by four can have odd coefficient. These are coefficient facts, not statements that actual traces are units. Further actual relations or cancellations across (75) remain possible. The complete expression still needs its original exterior and secondary partners; (75) does not identify the ordinary physical functional with the twisted-vacuum return (70).
+
+## Seventh batch: actual prime-spaced source and exact map lattice
+
+In this section, use \(p=2\) with \(h\) odd, or \(p=3\) with \(h\equiv1\pmod3\); then \(h\equiv\beta\equiv1\pmod p\). The sparse templates, selected polynomial residue and integral row counts below retain these hypotheses.
+
+The [prime-spaced observation theorem](../work/prime-spaced-observations.md) upgrades the preceding coefficient templates to actual whole-mode words. It first compiles the complete primitive factor, including its original singular tail. Together with the full four-field source, this gives the exact decomposition
+
+\[
+\boxed{\mathcal S:=c^2\ell_0(F_h-X_h)
+=\mathcal S_p^{\rm sp}+p\mathcal R_p.}
+\tag{77}
+\]
+
+In \(\mathcal S_p^{\rm sp}\), both outer offsets and every middle offset are multiples of \(p\); the primitive square is its middle-zero part. All coefficients omitted from the sparse word polynomial remain in \(\mathcal R_p\). Its highest finite difference is extracted using the actual vacuum identity, leaving the original \(c\,T^{00}\) correction with its exact coefficient. Each term still carries the original two duals.
+
+At three with \(\varepsilon_3=2\), the incomplete final template is completed only by adding the literal legal top-locality row \(B_{2h-2}\Delta^{2h}\mathcal P=0\). The highest sparse word grade increases by one relative to the original unextracted word window and by two relative to the vacuum-extracted window. Both increases are included in the new grade table. There is no invented final template coefficient and no new surviving third-sector path.
+
+There is also a new exact operator reduction. At endpoints \(l,j\equiv0\pmod p\), keep the proved original pair polynomial
+\(F_{lj}(t)=t^{-\alpha-L_j}(t-1)^{-2h}P_{lj}(t)\), with
+\(L_j=2h+j-\kappa-1\) and \(\deg P_{lj}\le3h+j+l-\kappa-1\).
+Multiply \(P_{lj}\) by \((1+\cdots+t^{p-1})^{2h}\), select coefficients of exponent \(p-\kappa\) modulo \(p\), and call the resulting polynomial \(\mathsf Q_p^{lj}(y)=\sum_s\mathsf Q_s^{lj}y^s\). The elementary denominator identity gives
+
+\[
+\boxed{
+\sum_{k\in\mathbb Z}T_{pk}^{lj}y^{-k}
+=y^{-a_j}(y-1)^{-2h}\mathsf Q_p^{lj}(y),
+\quad a_j=\frac{2h+j-p-2}{p},
+\quad \#\{s\}=\frac{(2p+1)h+j+l-1}{p}.}
+\tag{78}
+\]
+
+The fractional prefactor is removed before coefficient selection; this uses no average divided by \(p\) and no changed field coordinate. Expansion at infinity expresses every selected mode as an integer combination of the \(\mathsf Q_s\). Multiplication by \(y^{a_j}(y-1)^{2h}\) expresses each \(\mathsf Q_s\) as an integer combination of actual selected modes. Consequently
+
+\[
+\boxed{
+\operatorname{span}_R\{T_{pk}^{lj}:k\in\mathbb Z\}
+=\operatorname{span}_R\{\mathsf Q_s^{lj}:0\le s\le M_{p,lj}\}.}
+\tag{79}
+\]
+
+The row count drops from \(3h+j+l-\kappa\) to that in (78). Every new map still includes its full regular neutral collision tail; this is a reduction of the actual map lattice, not a lower neutral-weight cutoff. Its maximum signed map cost \(d_{p,lj}\) equals the exact best uniform cost of all \(T_{pk}^{lj}\), and is bounded above by the original \(\Gamma(3h+j+l-\kappa-1)\).
+
+Put \(r_p(J)=\max_{0\le j\le J,\ p\mid j}(d_{p,0j}+d_{p,j0})\). The maximum actual sparse middle offsets are \(J_2=10h+5Q_2-2\) and \(J_3=18h+2L_{3,1}(h)-2\), with \(Q_2\) the least power of two greater than \(h\) and \(L_{3,1}\) the preceding ternary carry degree. The retained remainder still uses \(D_{\rm rat}=23h-3-\varepsilon_3-\kappa\), and its diagonal uses \(D_0=3h-\kappa-1\). Thus
+
+\[
+\boxed{
+v_\pi(\mathcal S)\ge
+\min\left\{
+-r_p(J_p),\quad
+v_\pi(p)-2\Gamma(D_{\rm rat}),\quad
+v_\pi(p)+\delta-\Gamma(D_0)
+\right\}.}
+\tag{80}
+\]
+
+This is valid for negative as well as positive signed costs. Substituting the integer conversion into the complete source gives explicit matrices pairing the finite \(\mathsf Q_s^{0j}\) and \(\mathsf Q_t^{j0}\). Their original reachable/observable Smith numerator can retain more cancellation than the uniform cost in (80); no extra coevaluation is needed.
+
+The first native vacuum Ward row has a factor \(p\) on the selected grades, but the \(p\)-th divided translation has difference coefficient \(t\pmod p\) when the grade difference is \(pt\). The actual central weight-two return likewise contains \(\binom{pt+1}{3}\equiv t\pmod p\). Therefore grade spacing alone does not erase the higher divided-coordinate tail or force all observations to acquire an extra factor \(p\). The smaller finite map lattice is a concrete new arithmetic problem, not a universal solution of that problem.
+
+## Seventh-batch verification and next research step
+
+The new checkers run from this attempt directory with their support modules in the same script directory. They use exact rational, integer and cyclotomic arithmetic and preserve the original source normalizations.
+
+| Result and record | Independent exact checks |
+| --- | --- |
+| [Complete first return](complete-first-return-check.json), [script](../script/check-complete-first-return.py) | All four 4–6-current source channels; full 1,055-term independent physical \(Q_1Q\), all five weight distributions, exact \(S,U\) and original exterior-metric costs |
+| [Weight-four functional](physical-weight-four-check.json), [script](../script/check-physical-weight-four.py) | 828 positive Virasoro, Gram, translation, actual PBW reordering and four-point Ward checks; reusable exact [evaluator](../script/physical_weight_four.py) |
+| [Complete physical placements](complete-physical-casimir-check.json), [script](../script/check-complete-physical-casimir.py) | Original Laurent kernels and both integer coordinate arrays, unit triangular gap reconstruction, both full noncommuting reflected placements, endpoint convolution and literal undivided state comparisons |
+| [Actual prime-spaced source](prime-spaced-observations-check.json), [script](../script/check-prime-spaced-observations.py) | All 1,109 rational outer groups and 33 top diagonal groups, both full ternary branches, four original primitive compilers, 25,715 independent paired-section infinity expansions and 8,560 integer inverse-span checks |
+
+Independent mathematical reviews checked the forest coordinate factors and exterior cost, the complete physical gap/reflection proof and literal comparison, and both directions of the paired-mode reconstruction with its exceptional grade costs and signed remainder. The current-algebra and matrix fixtures are normalization checks, not asserted holomorphic VOA realizations. The new work does not use a VOA-family divisibility scan.
+
+The immediate remaining tasks are actual arithmetic: control the finite maps in (79), preferably their complete observed source tensors; establish the residual memberships for the now explicit six low returns at the original \(c\); and evaluate or bound the full ordinary traces in (75) together with the unchanged exterior and secondary combination. The old weight-four calculation gap and unspecified physical high-input blocks are now closed. The universal target (1) remains open after the seventh batch.

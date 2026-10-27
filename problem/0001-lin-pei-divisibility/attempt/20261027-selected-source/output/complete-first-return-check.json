@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "scope": "complete nonabelian current coefficient fixture, no holomorphic VOA claim",
+  "fixture": {
+    "m": 5,
+    "n": 1,
+    "affine_sl2_level": 6,
+    "original_c": 2,
+    "complete_Q_terms": 120
+  },
+  "forest_counts": [
+    1,
+    2,
+    9,
+    44,
+    265
+  ],
+  "shell_blocks": [
+    {
+      "left_slots": 2,
+      "right_slots": 2,
+      "uncontracted_forests": 9,
+      "nonzero_contracted_forests": 7,
+      "unscaled_shell_coefficient": "9000"
+    },
+    {
+      "left_slots": 2,
+      "right_slots": 3,
+      "uncontracted_forests": 44,
+      "nonzero_contracted_forests": 32,
+      "unscaled_shell_coefficient": "10400"
+    },
+    {
+      "left_slots": 3,
+      "right_slots": 2,
+      "uncontracted_forests": 44,
+      "nonzero_contracted_forests": 34,
+      "unscaled_shell_coefficient": "10400"
+    },
+    {
+      "left_slots": 3,
+      "right_slots": 3,
+      "uncontracted_forests": 265,
+      "nonzero_contracted_forests": 196,
+      "unscaled_shell_coefficient": "2013880/81"
+    }
+  ],
+  "S_shell": "3542144/3955078125",
+  "independent_weight_four_check": {
+    "independent_physical_weight_four_profiles": [
+      {
+        "slot_weights": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "PBW_terms": 95,
+        "physical_value": "681088/3955078125"
+      },
+      {
+        "slot_weights": [
+          2,
+          1,
+          1
+        ],
+        "PBW_terms": 570,
+        "physical_value": "-8728928/3955078125"
+      },
+      {
+        "slot_weights": [
+          2,
+          2
+        ],
+        "PBW_terms": 180,
+        "physical_value": "1112032/439453125"
+      },
+      {
+        "slot_weights": [
+          3,
+          1
+        ],
+        "PBW_terms": 180,
+        "physical_value": "-853472/263671875"
+      },
+      {
+        "slot_weights": [
+          4
+        ],
+        "PBW_terms": 30,
+        "physical_value": "2384896/48828125"
+      }
+    ],
+    "full_Q1Q_terms": 1055,
+    "ell_Q1Q": "182334944/3955078125",
+    "T_Q": "2383904/52734375",
+    "S": "3542144/3955078125",
+    "A": "44963/15625",
+    "P": "-50989409/35156250",
+    "U": "34512750869/15820312500",
+    "V": "-454058423/105468750",
+    "original_exterior_metric_costs": [
+      {
+        "p": 2,
+        "delta_cur": 2,
+        "delta_wedge3": 4,
+        "gamma": 3,
+        "valuation_of_S_over_original_c_squared": 5,
+        "cleared_valuation": 11
+      },
+      {
+        "p": 3,
+        "delta_cur": 1,
+        "delta_wedge3": 3,
+        "gamma": 3,
+        "valuation_of_S_over_original_c_squared": -4,
+        "cleared_valuation": 2
+      }
+    ],
+    "full_original_U_formula": "passed"
+  }
+}

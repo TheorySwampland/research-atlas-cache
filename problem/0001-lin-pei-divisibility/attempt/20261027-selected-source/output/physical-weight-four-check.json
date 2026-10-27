@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "arithmetic": "exact rational",
+  "fixture": "affine sl2 at level 6; one current-algebra normalization check, not a holomorphic VOA claim",
+  "lowerings": {
+    "weight_three_positive_Virasoro_checks": 48,
+    "weight_four_positive_Virasoro_checks": 192,
+    "symmetric_weight_two_Gram_checks": 81
+  },
+  "coordinate_compatibility": {
+    "physical_translation_checks": 102,
+    "actual_PBW_reordering_checks": 324,
+    "positions": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "position_scope": "exact rational seed-correlation arguments, not a VOA family or new physical source"
+  },
+  "independent_four_point_Ward_checks": 81,
+  "source_policy": "original c and inverse current metrics remain in caller state; no added coevaluation"
+}
