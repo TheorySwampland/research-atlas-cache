@@ -15,7 +15,7 @@
 
 **原题仍然未解决。** 新推导与源项目依赖在各证明稿中分开列示。源项目自述待独立复核的几何结论没有在本批次中自动升级为已独立验证定理。
 
-首批提交：[a3169914c2e21453abf5452bfbb98326202daf6a](https://github.com/ACACIA0047/research-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a)；第二批：[6f437932e504f209cc8c2f234bc4479b7534ce77](https://github.com/ACACIA0047/research-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77)。本次新增五篇完整证明：[轨道根与总判别式预算](../work/orbit-root-discriminant-budget.md)、[判别式根拓扑](../work/conic-discriminant-root-topology.md)、[共同 pencil 的 cap 纤维](../work/common-pencil-cap-fiber.md)、[不可约 pencil 的绝对竖直预算](../work/irreducible-pencil-vertical-budget.md)、[三次扭曲迹规范](../work/cubic-trace-centered-correction.md)。
+首批提交：[a3169914c2e21453abf5452bfbb98326202daf6a](https://github.com/ACACIA0047/research-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a)；第二批：[6f437932e504f209cc8c2f234bc4479b7534ce77](https://github.com/ACACIA0047/research-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77)。第三批新增五篇完整证明：[轨道根与总判别式预算](../work/orbit-root-discriminant-budget.md)、[判别式根拓扑](../work/conic-discriminant-root-topology.md)、[共同 pencil 的 cap 纤维](../work/common-pencil-cap-fiber.md)、[不可约 pencil 的绝对竖直预算](../work/irreducible-pencil-vertical-budget.md)、[三次扭曲迹规范](../work/cubic-trace-centered-correction.md)。
 
 ## 原题与文献基线
 
@@ -518,7 +518,7 @@ M=2N,\qquad G=6N.
 
 [精确算术脚本](../script/check_identity.py) 使用标准库 Fraction，对总秩不超过 19 的全部 38 个不可约 ADE 类型检查逆 Cartan 矩阵非负性、逆矩阵恒等式和最大行和 170（在 $D_{19}$ 达到），从而复算 9691 与 12921。它还精确验证三次权 HN 下界的展开及 $V=730$ 时的正值。[输出](check.json) 不声称机器验证几何定理。
 
-三个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。新增的轨道根预算与判别式拓扑接口已交叉核对：严格变换的次数、全部收缩接触点和奇异基底处移除纤维的计数相容。三次迹规范所用 Hilbert 向量也在源全 Chern 接口中核实，未引入有限基点假设。外部原始来源与具体定位保存在 provenance。提交前检查本目录内文件链接、来源固定提交、公式标记和路径范围；这些完整性检查不替代独立数学复核。
+四个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。新增的轨道根预算与判别式拓扑接口已交叉核对：严格变换的次数、全部收缩接触点和奇异基底处移除纤维的计数相容。三次迹规范所用 Hilbert 向量也在源全 Chern 接口中核实，未引入有限基点假设。外部原始来源与具体定位保存在 provenance。提交前检查本目录内文件链接、来源固定提交、公式标记和路径范围；这些完整性检查不替代独立数学复核。
 
 下一步的几何工作集中在不负定的完整轨道根配置、共同 pencil 的可约纤维和混合底作用，以及终端 cap pencil 向原退化／平滑的延拓。加权工作则是计算真实切向的主障碍与中心二次迹矩，检验新的维数比较。更根本的全局缺口仍是：没有证明任意目标 CY₃ 必能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，更没有满足原题全部假设的无界 Hodge 序列。
 
