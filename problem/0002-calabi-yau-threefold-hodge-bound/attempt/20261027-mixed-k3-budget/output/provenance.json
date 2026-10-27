@@ -1,0 +1,138 @@
+{
+  "date": "2026-10-27",
+  "timezone": "Asia/Shanghai",
+  "source_repository": "ACACIA0047/calabi-yau-threefold",
+  "source_commit": "8fd695b4692cba500887221f9a827c61d0c0cb93",
+  "source_unit": "research/calabi-yau-threefold-hodge-bounds",
+  "target_repository": "ACACIA0047/research-cache",
+  "target_problem": "problem/0002-calabi-yau-threefold-hodge-bound",
+  "target_problem_blob": "4ad6a0e36817a171b6de7be5309ebd0bae21e175",
+  "target_head_at_intake": "6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c",
+  "attempt": "20261027-mixed-k3-budget",
+  "scope": "Only this attempt directory is published; the source repository and target problem statement remain read-only.",
+  "source_record": [
+    {
+      "path": "AGENTS.md",
+      "git_blob_sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "bytes": 817,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/AGENTS.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/ENTRY.md",
+      "git_blob_sha": "c9ff3ee20a53886d6eb0006434a6ae3d23faa6f1",
+      "bytes": 4059,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/ENTRY.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/README.md",
+      "git_blob_sha": "5c5fea348b9ee82822a9e49b1a032ba463a7361e",
+      "bytes": 322110,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/README.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/input/02-calabi-yau-threefold-hodge-bounds.md",
+      "git_blob_sha": "66d376b0102ac4b5dd58cd0af0b1104a7c3ec016",
+      "bytes": 6608,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/input/02-calabi-yau-threefold-hodge-bounds.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/input/README.md",
+      "git_blob_sha": "625119df07ad0dd6fa4a74d2ff78ad51dd2e5fb4",
+      "bytes": 1842,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/input/README.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/output/result.md",
+      "git_blob_sha": "0ff1fb795a1a50dace9221e65a0c6e85bd8702d6",
+      "bytes": 1039165,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/output/result.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/cdv-full-cone-negative-tangent-vanishing.md",
+      "git_blob_sha": "4a48adedcf19f915277866862b6ea80a51b4d306",
+      "bytes": 10234,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/cdv-full-cone-negative-tangent-vanishing.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/continuation.md",
+      "git_blob_sha": "b4b4270856fc6accf68301e083921bb65f6027e9",
+      "bytes": 1019051,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/continuation.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/cubic-weight-quartic-detection.md",
+      "git_blob_sha": "6d0e8be7ec1b05d0ded8b8a754aff62f9680a7d1",
+      "bytes": 15213,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/cubic-weight-quartic-detection.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md",
+      "git_blob_sha": "1ec38874583e9c5fb6538051c64d427fa81b1c71",
+      "bytes": 14605,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md",
+      "git_blob_sha": "3bc08c148d6f35e451e13fe2a5a79d3748c7e1c5",
+      "bytes": 14428,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+      "git_blob_sha": "b3de529eadb6654b587007f86bd35bb3ae901d76",
+      "bytes": 21351,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/k3-path-mori-base-curve-bound.md",
+      "git_blob_sha": "8f57ba9d9f01309580ecf7e0b83b05d9a5aed676",
+      "bytes": 17520,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-mori-base-curve-bound.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md",
+      "git_blob_sha": "0da7448fbb9986f6c648d938da069505a5f52bfc",
+      "bytes": 24880,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md",
+      "git_blob_sha": "58989ed18f22fa47f354797427ae14319bff36da",
+      "bytes": 11385,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md"
+    }
+  ],
+  "primary_reference": [
+    {
+      "title": "Boundedness of some fibered K-trivial varieties",
+      "locator": "Corollary 1.2",
+      "url": "https://arxiv.org/html/2507.00973v1",
+      "use": "Background: bounded fibred class."
+    },
+    {
+      "title": "On the boundedness of elliptic Calabi-Yau 4-folds",
+      "locator": "Section 1.1.1",
+      "url": "https://arxiv.org/html/2607.27048v1",
+      "use": "Background: unrestricted middle Betti bound is not supplied."
+    },
+    {
+      "title": "Singularities on Fano fibrations and beyond",
+      "locator": "Theorem 1.6",
+      "url": "https://arxiv.org/html/2305.18770v2",
+      "use": "Bounded rationally connected epsilon-lc quotient surfaces."
+    },
+    {
+      "title": "An effective Matsusaka big theorem",
+      "locator": "Theorem 0.1 and introduction",
+      "url": "https://numdam.org/item/10.5802/aif.1378.pdf",
+      "use": "Uniform very ample multiple for smooth polarized surfaces."
+    }
+  ],
+  "review_status": {
+    "new_surface_allocation": "Full direct derivation; exact finite Cartan arithmetic reproduced.",
+    "new_numerical_countermodel": "Explicit K3 construction and exact allocations; not cap or CY realization.",
+    "geometric_hodge_corollary": "Relative to pinned source MMP, conic and semistable topology lemmas; their pending-review status is retained.",
+    "weighted_tangent": "Relative to pinned source multiplication, local polynomial, atomicity and full-cone HN lemmas.",
+    "automated_check": "Finite exact arithmetic and artifact integrity only; not formal proof verification."
+  }
+}

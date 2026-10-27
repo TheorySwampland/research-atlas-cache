@@ -1,0 +1,24 @@
+{
+  "scope": "Exact finite arithmetic only; no geometric theorem verification.",
+  "ade": {
+    "irreducible_ADE_types_checked": 38,
+    "maximum_rank": 19,
+    "maximum_inverse_row_sum": "170",
+    "attained_by": [
+      "D19"
+    ],
+    "inverse_entries_nonnegative": true,
+    "completion_coefficient_constant": 9691,
+    "conic_coefficient_constant": 12921
+  },
+  "weight_three_hn": {
+    "bound_coefficients_V_1_inverseV": [
+      "4/25",
+      "-853/25",
+      "-1/25"
+    ],
+    "minimum_at_V_730": "1508909/18250",
+    "positive_at_threshold": true,
+    "monotonicity": "increasing in V>0; original expression decreases in delta>0"
+  }
+}
