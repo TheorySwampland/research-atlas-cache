@@ -1,0 +1,158 @@
+{
+  "date": "2026-10-27",
+  "timezone": "Asia/Shanghai",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "target_repository": "ACACIA0047/research-cache",
+  "target_start_commit": "6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c",
+  "target_problem": {
+    "path": "problem/0069-bfss-higher-rank-excited-state/problem.md",
+    "blob_sha": "c65ff2c174c3dcef0e6596f68858f9c2366b02c6"
+  },
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "baseline_manuscript_commit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+  "problem_atlas_commit": "56822bf8fe13e9d92d914d7c75507fa7cf489705",
+  "evidence_policy": "New analytic deductions identify the inherited physical-column, tail, moment, and current estimates they require. These inherited research claims are not independently reproved here. The two supplied baseline manuscripts retain the source input authority rule; no assertion of a resolved higher-rank positive point spectrum is made.",
+  "source_files": [
+    {
+      "path": "research/bfss-higher-rank-excited-states/ENTRY.md",
+      "blob_sha": "e00f53874bea0ade67230732fdb54396e185bb80",
+      "bytes": 3825,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/ENTRY.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/STATUS.md",
+      "blob_sha": "4ab9f78b6ddf5d1e5f1d9d68685cda5bb421c90e",
+      "bytes": 667602,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/STATUS.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/69-bfss-higher-rank-excited-states.md",
+      "blob_sha": "895a319909b74a0ba1bdc4d17eb0b336b5c6c8f1",
+      "bytes": 13366,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/69-bfss-higher-rank-excited-states.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/README.md",
+      "blob_sha": "290b69bd7df4b71f612d0b3c366bb00739f5dbd2",
+      "bytes": 1460,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/README.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/01-introduction.tex",
+      "blob_sha": "92e36f929d437f2ea83ebd5877d973e421179900",
+      "bytes": 14136,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/01-introduction.tex"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/output/batch-108.md",
+      "blob_sha": "7fa689bce2e514a694456e4008d3da16ff944f03",
+      "bytes": 15259,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/output/batch-108.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md",
+      "blob_sha": "e170e4f224f5e34ad5a47ac689ff58c29057ef6f",
+      "bytes": 19454,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-stationary-channel-extraction.md",
+      "blob_sha": "88c1d137f4f8c9918be0b8e05e02d7666e5c5b2e",
+      "bytes": 13121,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-stationary-channel-extraction.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-threshold-momentum-extraction.md",
+      "blob_sha": "1b9941b60f24947f6dc02308077b61ffa166f843",
+      "bytes": 9077,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-threshold-momentum-extraction.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md",
+      "blob_sha": "51fba4766fcfc13b5a4d697c5523cfd41f6fd6a1",
+      "bytes": 16237,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md",
+      "blob_sha": "ed02f1dc3c66b475391d1309ab0cb24dd0d7ba9a",
+      "bytes": 22599,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/sector-extension.md",
+      "blob_sha": "cc5087266ea5c2ad73199a32ff37980dd285c3fc",
+      "bytes": 9259,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/sector-extension.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-closed-channel-coercivity.md",
+      "blob_sha": "eed779558cd8b19c821b6f8a6c17232b14174313",
+      "bytes": 16642,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-closed-channel-coercivity.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-ground-force-valley-response.md",
+      "blob_sha": "34d4bb8a8eb7fa500dc3fce52cc35536f0c4907d",
+      "bytes": 13631,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-ground-force-valley-response.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-ground-tail-core-obstruction.md",
+      "blob_sha": "550c664ab6e0ca43838ba2a96df1119f3a99d555",
+      "bytes": 11936,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-ground-tail-core-obstruction.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md",
+      "blob_sha": "30ef842fe0c15d83ff1ebd14e1edd8b0a9c6fbf9",
+      "bytes": 15470,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-rapid-ground-dirichlet-cluster.md",
+      "blob_sha": "d0334edffe35fb6e28f3459f21359c71946a3419",
+      "bytes": 9669,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-rapid-ground-dirichlet-cluster.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-zero-core-inversion.md",
+      "blob_sha": "8c5df5bac25472b83a1800cd58e5617bb73e673c",
+      "bytes": 15953,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-zero-core-inversion.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-zero-free-resolvent.md",
+      "blob_sha": "27acf882209d09a60d9cb50819b688ddc5c8023c",
+      "bytes": 12002,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-zero-free-resolvent.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-zero-resolvent.md",
+      "blob_sha": "ec0b72972ba38f2a51992977fd00aaab6d3c805a",
+      "bytes": 15230,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-zero-resolvent.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md",
+      "blob_sha": "e03433c822e7b99eb0b761d8911915e80fec599a",
+      "bytes": 10104,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md",
+      "blob_sha": "6c5ee0523e81c297391e61ca5a2807e34e7f3a64",
+      "bytes": 14480,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md",
+      "blob_sha": "7dae295e7709c8855a85a32e1269fae54cf96c30",
+      "bytes": 17423,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md"
+    }
+  ]
+}

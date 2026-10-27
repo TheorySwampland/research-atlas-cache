@@ -1,0 +1,22 @@
+{
+  "status": "all exact arithmetic checks passed",
+  "coefficient_lower": {
+    "exact": "295494624635509/738197504000000",
+    "decimal": 0.4002920939644751
+  },
+  "margin_over_two_fifths": {
+    "exact": "215623035509/738197504000000",
+    "decimal": 0.0002920939644751224
+  },
+  "curved_shell_shift_upper": {
+    "exact": "8705/2658455991569831745807614120560689152",
+    "decimal": 3.274457063650564e-33
+  },
+  "squared_comparison_margin": {
+    "exact": "23/6400",
+    "decimal": 0.00359375
+  },
+  "off_diagonal_exponent": 183,
+  "universal_error_exponent": -319,
+  "scope": "Arithmetic certificate for the analytic free-space proof; physical transfer uses the inherited isometric intertwiner."
+}
