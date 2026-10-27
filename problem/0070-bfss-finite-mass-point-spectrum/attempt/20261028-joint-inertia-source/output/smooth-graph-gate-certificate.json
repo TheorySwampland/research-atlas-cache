@@ -1,0 +1,191 @@
+{
+  "status": "PASS",
+  "certificate": "smooth-original-graph-inertia-gate-exact-algebra-v1",
+  "checks_count": 20,
+  "arithmetic": "Fraction and symbolic polynomials; no floating point or sampled ranks",
+  "source_pin": "104716666422a5bb310d009b335baf713fea58a5",
+  "predecessor_pin": "2fd6668ae35eb3eb82d22bbbbabcd1818118060b",
+  "scope": "Exact algebra only. The finite-dimensional inverse-trace calculus, analytic inequalities, domain closure, and spectral statements are proved in work/smooth-graph-core.md.",
+  "checks": [
+    {
+      "name": "adjoint_Casimir_sums",
+      "status": "PASS",
+      "first": "sum_mu B_mu^*B_mu=18*n^2*I_d",
+      "second": "sum_mu B_mu B_mu^*=2*n^2*I_D",
+      "Laplacian": "Delta I=36*n^2*I_d"
+    },
+    {
+      "name": "inverse_trace_Laplacian_positive_part",
+      "status": "PASS",
+      "positive_part": "sum_mu Tr(R I_mu R I_mu R)<=40*n^2*Tr(R)/g",
+      "range": "-36*n^2/g<=Delta(T)/T<=80*n^2/g"
+    },
+    {
+      "name": "logarithmic_Laplacian_gradient_term",
+      "status": "PASS",
+      "statement": "16*n<=8*n^2",
+      "domain": "n=2+x, x>=0",
+      "shifted_coefficients": {
+        "x^1": "16",
+        "x^2": "8"
+      }
+    },
+    {
+      "name": "logarithmic_Laplacian_bound",
+      "status": "PASS",
+      "lower": "Delta(log b)>=-80*n^2/g",
+      "upper": "Delta(log b)<=(36*n^2+16*n)/g<=44*n^2/g",
+      "absolute": "|Delta(log b)|<=80*n^2/g"
+    },
+    {
+      "name": "directional_logarithmic_Hessian",
+      "status": "PASS",
+      "premise": "|T''|<=10*||B||^2*T/g and |T'/T|^2<=4*||B||^2/g",
+      "conclusion": "||Hess(log b)||_op<=56*n/g"
+    },
+    {
+      "name": "inertia_radius_ratio",
+      "status": "PASS",
+      "statement": "2*n^2/d<=8/3",
+      "domain": "n=2+x, x>=0",
+      "shifted_coefficients": {
+        "x^1": "8",
+        "x^2": "2"
+      }
+    },
+    {
+      "name": "weighted_gradient_Hardy_debit",
+      "status": "PASS",
+      "intermediate": "2*kappa_bar+(16/3)*nu_bar",
+      "chosen": "G_n=2*kappa_bar+6*nu_bar"
+    },
+    {
+      "name": "Hardy_Rellich_comparison",
+      "status": "PASS",
+      "statement": "kappa_bar=2^14*n^8 <= nu_bar=2^22*n^15",
+      "domain": "n=2+x, x>=0",
+      "shifted_coefficients": {
+        "x^0": "32767",
+        "x^1": "114688",
+        "x^2": "172032",
+        "x^3": "143360",
+        "x^4": "71680",
+        "x^5": "21504",
+        "x^6": "3584",
+        "x^7": "256"
+      }
+    },
+    {
+      "name": "weighted_gradient_square_root",
+      "status": "PASS",
+      "statement": "sqrt(G_n)<=3*sqrt(nu_bar)"
+    },
+    {
+      "name": "smooth_step_derivatives",
+      "status": "PASS",
+      "first": "2*(15/8)=15/4<4",
+      "second": "4*(10/sqrt(3))<24",
+      "method": "mollification followed by argument 2*s-1/2"
+    },
+    {
+      "name": "outer_threshold_normalization",
+      "status": "PASS",
+      "t": "2^-31*epsilon^2*n^(-3/2)",
+      "gamma": "2^-11*n^(-27/2)",
+      "delta": "t*gamma=2^-42*epsilon^2*n^-15",
+      "gate_outer": "Omega=(delta/d)*sigma^-2"
+    },
+    {
+      "name": "square_root_rank_simplification",
+      "status": "PASS",
+      "statement": "2*sqrt(n)<=n^2; hence 8*sqrt(n)<=4*n^2",
+      "domain": "n=2+x, x>=0",
+      "shifted_coefficients": {
+        "x^0": "8",
+        "x^1": "28",
+        "x^2": "24",
+        "x^3": "8",
+        "x^4": "1"
+      }
+    },
+    {
+      "name": "radial_Laplacian_coefficient",
+      "status": "PASS",
+      "statement": "3*D+4<=28*n^2",
+      "domain": "n=2+x, x>=0",
+      "shifted_coefficients": {
+        "x^0": "27",
+        "x^1": "4",
+        "x^2": "1"
+      }
+    },
+    {
+      "name": "gate_Laplacian_coefficient",
+      "status": "PASS",
+      "preliminary": "[80*n^2+8*sqrt(n*delta)]/K+[(2*D+4)/K+D]*delta",
+      "upper": "B=84*n^2/K+28*n^2*delta",
+      "assumptions": [
+        "K>=1",
+        "delta<=1",
+        "n>=2"
+      ]
+    },
+    {
+      "name": "small_gate_derivative_parameters",
+      "status": "PASS",
+      "exact_A": "epsilon*(2^-20*n^-9+3*2^-21*n^(-15/2))",
+      "bounds": [
+        "A<=5*2^-21<=1",
+        "n^2*sqrt(delta)<=2^-21<=1"
+      ],
+      "assumptions": [
+        "0<epsilon<=1",
+        "n>=2"
+      ]
+    },
+    {
+      "name": "commutator_coefficient_reduction",
+      "status": "PASS",
+      "first": "8*A*sqrt(G)+(24*A^2+4*B)*sqrt(nu_bar)",
+      "second": "<= (48*A+4*B)*sqrt(nu_bar)",
+      "final": "<= (432*n^2/K+256*sqrt(delta))*sqrt(nu_bar)",
+      "assumptions": [
+        "A<=1",
+        "n^2*sqrt(delta)<=1"
+      ]
+    },
+    {
+      "name": "exact_graph_commutator",
+      "status": "PASS",
+      "width": "K=2^22*epsilon^-1*n^(19/2)",
+      "Rellich_root": "sqrt(nu_bar)=2^11*n^(15/2)",
+      "width_part": "27*epsilon/128",
+      "threshold_part": "epsilon/4",
+      "total": "59*epsilon/128<epsilon/2"
+    },
+    {
+      "name": "weighted_deleted_mass",
+      "status": "PASS",
+      "premise": "int sigma^2*(gamma*sigma^-2/g)^2*|u|^2<=h^2*R[u]",
+      "support": "1-chi supported on g<t*gamma*sigma^-2",
+      "conclusion": "||sigma*(1-chi)u||<=t*h*sqrt(R[u])",
+      "note": "This is scalar domination; no upper position moment is assumed."
+    },
+    {
+      "name": "spectral_graph_and_physical_time",
+      "status": "PASS",
+      "spectral_radius": "R_E=sqrt(6*E^2+48*h^2*E+400)",
+      "graph_error": "R_E*(59*epsilon/128+(1+E)*t*h)",
+      "native_Duhamel": "|s|*59*epsilon*R_E/128",
+      "physical_time": "replace s by s/alpha_n for H=L/alpha_n"
+    },
+    {
+      "name": "native_connection_normalization",
+      "status": "PASS",
+      "original": "||A_native||=sqrt(n/g), ||D A_native||<=4*n/g",
+      "gate_extra": "||A_native||*|grad chi|<=4*A*sqrt(n)/(sigma*g)",
+      "weighted_derivative": "||(sigma*Gamma2/(4*n))*|D A_native^epsilon|*u|| <= (1+A/sqrt(n))*h*sqrt(R[u])",
+      "coordinate_sum": "For the coordinate derivative sum, square and multiply the bound by D."
+    }
+  ]
+}

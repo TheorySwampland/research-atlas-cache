@@ -1,0 +1,180 @@
+{
+  "result": "passed",
+  "source_sha": "104716666422a5bb310d009b335baf713fea58a5",
+  "preceding_cache_sha": "2fd6668ae35eb3eb82d22bbbbabcd1818118060b",
+  "check_count": 26,
+  "exact_rank_inequalities": 11253,
+  "checks": [
+    {
+      "name": "tail_exponent_uniform_bound",
+      "passed": true,
+      "proof": "beta_n-4/5=4(n-2)/(5(9n-8))>=0, hence 2/beta_n<=5/2"
+    },
+    {
+      "name": "spectator_radius_cancellation",
+      "passed": true,
+      "proof": "t_eff=t*R_other^(-2/beta) implies R_other^2*t_eff^beta=t^beta for every beta>0"
+    },
+    {
+      "name": "total_radius_factorization",
+      "passed": true,
+      "proof": "(1+s^2)A*rho^2-(A+s^2*r^2)=A(rho^2-1)+s^2(A*rho^2-r^2)>=0 when A>=1 and rho^2>=max(1,r^2)"
+    },
+    {
+      "name": "total_radius_energy_coefficient",
+      "passed": true,
+      "proof": "(1+s^2)<=2s^2 and s^2 alpha=2n^-2/3 give coefficient32"
+    },
+    {
+      "name": "coupled_radial_gradient_constant",
+      "passed": true,
+      "proof": "own-radius derivative <=5/(s sigma); spectator derivative <=(5/2)/(s sigma) because K>=s"
+    },
+    {
+      "name": "full_gradient_square_constants",
+      "passed": true,
+      "proof": "|grad_X theta|^2 <= 8pi^2n/(s^2K^2sigma^4g)+32pi^2/(s^2sigma^2)"
+    },
+    {
+      "name": "physical_radial_debit_constant",
+      "passed": true,
+      "proof": "tail factor8 gives128pi^2 lambda/s^2; lambda denominator1536pi^2sqrt(2) gives epsilon^2 n^2 h^2/(12sqrt(2))"
+    },
+    {
+      "name": "physical_gap_debit_constant",
+      "passed": true,
+      "proof": "K^2>=48pi^2 epsilon^-2 kappa d^3n^-2/3 gives epsilon^2n^2h^2/12"
+    },
+    {
+      "name": "total_physical_debit",
+      "passed": true,
+      "proof": "1/sqrt(2)<1 bounds the sum by epsilon^2n^2h^2 H/6"
+    },
+    {
+      "name": "explicit_K_Hardy_margin",
+      "passed": true,
+      "proof": "kappa<=2^14n^8 and d^3<=n^6 are paid by K=2^10pi epsilon^-1 n^20/3"
+    },
+    {
+      "name": "explicit_K_dominates_native_dilation",
+      "passed": true,
+      "proof": "s<=n^5/6 and 2^10pi epsilon^-1>=1 imply K>=s"
+    },
+    {
+      "name": "valid_tail_parameter",
+      "passed": true,
+      "proof": "n^2s^2h^2<=4/3 and pi^2sqrt(2)>1 imply lambda<=epsilon^2<=1"
+    },
+    {
+      "name": "coupled_product_IMS_symbolic_induction",
+      "passed": true,
+      "proof": {
+        "exact_polynomial_identities": [
+          "c*(-s)+s*c=0",
+          "(-s)^2+c^2=c^2+s^2",
+          "E(c^2+s^2)+MD[(-s)^2+c^2]+2B[c(-s)+sc]=(c^2+s^2)(E+MD)"
+        ],
+        "universal_induction": "For the sine/cosine pair, c^2+s^2=1. Start with partition mass1 and cost0. Appending any coupled angle preserves mass and adds exactly its squared gradient. The correlation B is arbitrary; coordinate independence is not assumed."
+      }
+    },
+    {
+      "name": "product_union_inequality",
+      "passed": true,
+      "proof": "1-px=(1-p)+p(1-x)<=1-p+1-x for p,x in[0,1]; induction gives1-Phi^2<=sum sin(theta_a)^2"
+    },
+    {
+      "name": "global_source_debit_constants",
+      "passed": true,
+      "proof": "source debit <=epsilon^2[(4/81)E+(c0/27)Nnorm^2]"
+    },
+    {
+      "name": "ordinary_Gram_constants",
+      "passed": true,
+      "proof": "lambda<=epsilon^2, alpha<=2/3, delta<16 and #children<=N/2 give epsilon^2(6E+8Nnorm^2)"
+    },
+    {
+      "name": "exact_rank_checks",
+      "passed": true,
+      "proof": {
+        "ranks": [
+          2,
+          1024
+        ],
+        "actual_assertions": 11253,
+        "counting": "incremented once by rank_assert after each successful assertion",
+        "universal_proof": "the note's factorizations and exponent inequalities apply at every rank"
+      }
+    },
+    {
+      "name": "noncommuting_soft_leg_identity",
+      "passed": true,
+      "proof": "A-(I-P)A(I-P)=PA+AP-PAP in the free noncommutative polynomial algebra"
+    },
+    {
+      "name": "compact_second_moment_is_in_range",
+      "passed": true,
+      "proof": "the source response moment p<9/4 includes p=2"
+    },
+    {
+      "name": "observed_hard_energy_row_constants",
+      "passed": true,
+      "proof": "sum||T C_a eta||^2<=N E0+8 B_d"
+    },
+    {
+      "name": "joint_current_loss_constants",
+      "passed": true,
+      "proof": "sum of total-radius losses is epsilon^2(32N E0+256B_d+C_MN^2norm^2)"
+    },
+    {
+      "name": "weighted_and_unprojected_rates",
+      "passed": true,
+      "proof": {
+        "weighted_loss": "-7",
+        "relative_unprojected_current_loss": "-13/2"
+      }
+    },
+    {
+      "name": "single_product_source_rate",
+      "passed": true,
+      "proof": "extra source norm O(N^-7/2) is smaller than original floor O(N^-13/4)"
+    },
+    {
+      "name": "joint_observed_row_current_rate",
+      "passed": true,
+      "proof": {
+        "absolute": "-6",
+        "relative_to_q": "-11/2"
+      }
+    },
+    {
+      "name": "observed_row_residual_rates",
+      "passed": true,
+      "proof": {
+        "inherited_e_row": "-11/4",
+        "compact_projection_commutator": "-1",
+        "new_gate_row": "-3",
+        "total_row": "-1"
+      }
+    },
+    {
+      "name": "intrinsic_calibration_factorizations",
+      "passed": true,
+      "proof": "S/(1+S+D)<=1 and D/(1+S+D)<=1 for S,D>=0; the calibrated hard-current and added soft-Ward source errors are O(N^-3) relative to q"
+    }
+  ],
+  "analytic_inputs": [
+    "all-rank physical weighted tail, Hardy estimate and kappa_n<=2^14 n^8",
+    "original signed-current charge-graph closure",
+    "canonical physical charge product rule",
+    "actual compact-response moment p=2",
+    "sin^2(theta)+cos^2(theta)=1 and their derivative identities"
+  ],
+  "scope": [
+    "the total-radius loss is absolutely form-bounded",
+    "the original signed current is not redefined by a new truncation",
+    "coupled IMS does not require disjoint coordinate dependence",
+    "C_a Phi eta and Phi C_a eta remain distinct",
+    "the full coupled total-H Ward form is not claimed",
+    "no second Hamiltonian-graph or upper position-moment premise"
+  ]
+}

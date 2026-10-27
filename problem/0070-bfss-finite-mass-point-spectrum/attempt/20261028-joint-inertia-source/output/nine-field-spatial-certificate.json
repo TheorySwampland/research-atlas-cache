@@ -1,0 +1,182 @@
+{
+  "arithmetic": "Python standard-library fractions.Fraction only",
+  "check_count": 31,
+  "checks": {
+    "actual_narrow_Dirichlet_gap_above140": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "actual_wide_Dirichlet_gap_above60": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "all_rank_log_argument_above_two": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "amplitude_net_cardinality_subsumed": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "combined_parameter_lipschitz_below2_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "combined_parameter_lipschitz_squared_upper": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "399/100"
+    },
+    "current_logarithm_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/3"
+    },
+    "current_low_rank_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-43/5"
+    },
+    "exp_half_less_than_two": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "gap_above_observed_energy50": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "10/1"
+    },
+    "inner_margin": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/1000"
+    },
+    "log1000_greater_than_69_over10": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log4800001_less_than16": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log500_greater_than_621_over100": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log9600001_less_than17": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log_1_plus_2000pi_less_than_35_over4": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log_1_plus_4000pi_less_than_236_over25": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "narrow_all_rank_entropy_lower": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "2357701529/127999200"
+    },
+    "narrow_entropy_greater_than_92_over5": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "narrow_gap_exponent": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "94/45"
+    },
+    "narrow_observer_gain": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "221/40"
+    },
+    "original_residual_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-10/3"
+    },
+    "rounded_spectrum_operator_bound_at_m100": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "spatial_rotation_output_mesh": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "sqrt2_below_17_over12_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "subextensive_parameter_power": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "83/1"
+    },
+    "total_matrix_parameter_exponent": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "37/8"
+    },
+    "wide_all_rank_entropy_lower": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "657124299/42666400"
+    },
+    "wide_entropy_greater_than_77_over5": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "wide_gap_exponent": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "64/45"
+    },
+    "wide_observer_gain": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "101/40"
+    }
+  },
+  "classical_input": "pi < 22/7",
+  "exact_constants": {
+    "current_low_power": "-43/5",
+    "current_source_residual_power": "-10/3",
+    "matrix_parameter_exponent": "37/8*N^2",
+    "narrow_entropy_lower": "2357701529/127999200",
+    "narrow_entropy_slack_above_92_over5": "2516249/127999200",
+    "narrow_low_projection_squared_exponent": "221/40",
+    "narrow_native_Dirichlet_gap": ">140",
+    "narrow_width": "1/1000",
+    "subextensive_parameter_exponent": "83",
+    "wide_entropy_lower": "657124299/42666400",
+    "wide_entropy_slack_above_77_over5": "61739/42666400",
+    "wide_low_projection_squared_exponent": "101/40",
+    "wide_native_Dirichlet_gap": ">60",
+    "wide_width": "1/500"
+  },
+  "orbit_dimension_remainders_for_N_4m_plus_j": {
+    "0": {
+      "coefficient_of_m": 0,
+      "constant": "0/1"
+    },
+    "1": {
+      "coefficient_of_m": 1,
+      "constant": "5/8"
+    },
+    "2": {
+      "coefficient_of_m": 2,
+      "constant": "5/2"
+    },
+    "3": {
+      "coefficient_of_m": 3,
+      "constant": "45/8"
+    }
+  },
+  "rank_scope": "Every integer N >= 400",
+  "scope": "Exact constants and rank powers only. No simulated or numerical BFSS eigenvalue; analytical cover, observer and source/current interfaces are justified in the accompanying note.",
+  "status": "passed"
+}
