@@ -1,19 +1,33 @@
 # Attempt
 
 - **目标：** 接续第 81 题，判定精确带符号超共形指数的局部系数熵是否在整个指定区域等于 dressed 黑洞熵。
-- **路线：** 用同一个有限 Fourier 矩见证闭合原 unitary 轮廓取模方法的全半径障碍，再把实平衡残差转化为保留相位的复轮廓估计中的定量亏损。
-- **状态：** 第二批接续完成。任意随秩变化的半径、相位平均、显式四维邻域均已有统一有限秩证明；新增一份精确算术证书报告 PASS。带相位残差定理已证明，完整物理源的数值目标尚未认证。原命题仍未解决。
-- **一句话结论：** 即使每个秩独立选择任意物理半径、并对相位与规范变量联合积分取模，基准射线上的优化估计仍有渐近下限 \(6.15327079>\pi\sqrt{15}/2\)；\(N\ge20000\) 时，在 \((5,3,3,0)\) 周围半径 \(10^{-3}\) 的四维立方体内，其与引力预测的缺口统一大于 \(0.01778\)，而新的平衡残差不等式为真正的相位抵消提供了可认证的有限矩目标。
+- **路线：** 在全半径取模障碍之后，保留完整物理源与原 SU 归一化，利用实平衡残差、虚力及可允许的复轮廓定量控制相位抵消。
+- **状态：** 第三批接续完成。四维物理相位盒上的实际带符号积分已有有限秩定量改进；整个深异常相位域已有显式正改进常数。三个新增证书及中心特化均报告 PASS。原命题仍未解决。
+- **一句话结论：** 在指定四维相位盒内，完整签名积分的压力上界比真实总变差压力统一降低至少 \(2\times10^{-9}\)，且全部轮廓余项已计入；另以 Green 容量将源报告全异常域的存在性抵消常数显式化，但这些改进仍不足以达到引力比较值。
 
 ## Entry
 
-日期：2026-10-27，Asia/Shanghai。
+开始日期：2026-10-27；本批更新：2026-10-28，Asia/Shanghai。
 
 题面为上两级目录中的 [problem.md](../../problem.md)，保持只读。源单元为 [n4-sym-index-dressed-entropy](https://github.com/ACACIA0047/n4-sym-superconformal-index/tree/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy)，冻结在提交 fa83ee2114784bf15feb4deebdc192b9a7d71d37。本尝试只写当前目录。
 
 第一批已提交为 [b4165ca](https://github.com/ACACIA0047/research-cache/commit/b4165cae4231c12ba1b4e31d3fa1784c61e3373f)。当前报告保留第一批证明，并把当时明确留下的任意 rank-dependent 半径问题升级为本批的有限秩统一定理。
 
-优先阅读 [累计报告](output/report.md)，或按以下顺序阅读第二批结果：
+优先阅读 [本批带相位报告](output/signed-continuation.md)，历史证明保留在 [累计报告](output/report.md)。第二批已发布为 [ee6ac945](https://github.com/ACACIA0047/research-cache/commit/ee6ac9453ffd90a535ad8aaae3ffdcf22bd2d0f9)。第三批结果入口：
+
+| 内容 | 文件 |
+| --- | --- |
+| 完整源的相位盒定量抵消与有限秩界 | [phase-box-signed-debit.md](work/phase-box-signed-debit.md) |
+| 同盒实压力区间与非空高能带 | [phase-box-real-pressure.md](work/phase-box-real-pressure.md) |
+| 全异常相位域的显式签名改进 | [uniform-signed-pressure-gap.md](work/uniform-signed-pressure-gap.md) |
+| 不依赖平衡假设的 Green 容量力下界 | [green-capacity-force-bound.md](work/green-capacity-force-bound.md) |
+| 真实实平衡测度的精确密度公式 | [equilibrium-density.md](work/equilibrium-density.md) |
+| 相位盒抵消证书 | [phase_box_debit_certificate.py](script/phase_box_debit_certificate.py)、[输出](output/phase-box-debit-certificate.json) |
+| 相位盒实压力证书 | [phase_box_pressure_certificate.py](script/phase_box_pressure_certificate.py)、[输出](output/phase-box-pressure-certificate.json) |
+| 全异常域常数证书 | [uniform_signed_gap_certificate.py](script/uniform_signed_gap_certificate.py)、[输出](output/uniform-signed-gap-certificate.json) |
+| 浮点探索与失败记录 | [force-projection/README.md](explore/force-projection/README.md) |
+
+第二批结果继续作为输入：
 
 | 内容 | 文件 |
 | --- | --- |
@@ -37,14 +51,23 @@
 
 ## Continuation
 
-本批已经闭合任意 \(N\)-依赖内域半径的缺口，包括以任意速度逼近一个或多个收敛边界的序列。相位平均与相位上确界的优化指数也已统一比较。重复细化同一 unitary 轮廓上的总变差层级，不能达到该引力比较值。
-
-新的带相位路线保留完整物理源，证明
+第三批证明在以下四物理相位独立变化的闭盒上成立：
 \[
-V-E(\rho)\ge\frac{|R_1(\rho)|^2}{8(1+\sum_m m|\operatorname{Re}f_m|)}
+|\alpha-0.3209109977740863|\le10^{-6},\qquad
+|\beta_j+1.6732632256093569|\le10^{-6}.
 \]
-以及虚力的中心化 Gram 正性。接下来的具体目标是在真实物理相位域上，为结合实残差、虚力及显式源尾项的有限矩优化给出全局下证书，并计入完整的轮廓余项。源第 61 批已排除的单个全局曲率常数方案仍然受其原障碍约束；新的残差条件不自动解除该障碍。
+固定原 one-nome 模长并保留 \(q=x_1x_2x_3/p\)，令 \(V(\omega)\) 为完整实规范能量压力，则
+\[
+2.03<V(\omega)<2.083543,
+\]
+\[
+|\mathcal I_N(\omega)|\le
+\exp\{N^2[V(\omega)-2\times10^{-9}]+187N+185\},\qquad N\ge2.
+\]
+该结论是实际带符号积分的上界改进；实压力的下界不能转述成指标下界。整个 \(\operatorname{Re}f_1\ge11/8\) 相位域还得到显式改进量 \(d_*=\exp[-50000e^{100}]\)，其数值极小，作用是闭合源报告中仅由紧性得到的存在性常数。
 
-独立的边界归一化与系数转移、精确 Fourier 投影、规范轮廓变形和有向曲率估计，应分别证明其保留相位与接触项的步骤。源仓库其他 Ward、角色与接触路线的未闭合假设仍按原记录保留。
+新的实平衡密度公式给出真实实压力极大测度的连续性与 Toeplitz 上界，但不得未经证明将它施加到 \(E-\epsilon L\) 的极大测度或任意近极大测度上。下一步应利用多模虚力与实残差约束，结合更强的有向曲率或终端轮廓能量证书，争取在引力比较附近获得有用的全相位上界。仅提高当前小步长常数的精度不足以跨过剩余缺口。
 
-本批没有改善源报告中 \(8.133312\) 的已认证系数上界，也没有建立新的系数下界、相等区域或原命题反例。对取模上界表达式的下界，不能转述成带符号指数或其系数的下界。
+前两批排除的任意秩依赖半径及相位平均取模路线仍然受原障碍约束；源第 61 批对单个全局曲率常数方案的障碍也未被解除。独立边界归一化、精确系数投影、进一步轮廓变形与接触项均须保留各自的证明条件。
+
+原问题的完整窗口命题尚未证明或反驳，原基准已认证系数上界 \(8.133312\) 未改进。本批固定模长的 canonical 签名压力界不等同于该系数基准。

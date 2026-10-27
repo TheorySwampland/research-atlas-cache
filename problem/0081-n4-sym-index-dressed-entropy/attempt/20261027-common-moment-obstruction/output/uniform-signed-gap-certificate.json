@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "arithmetic": "Exact integers and fractions; nested exponential constants are symbolic",
+  "source_commit": "fa83ee2114784bf15feb4deebdc192b9a7d71d37",
+  "physical_moduli": [
+    "exp(-1/17)",
+    "exp(-50/17)",
+    "exp(-1)"
+  ],
+  "phase_set": "All four independent physical phases with Re(f1) >= 11/8",
+  "inherited_input": [
+    "|f1| < 57",
+    "|Im(f1)| > 1/20 on the phase set",
+    "|fm| <= 15*(19/20)^m for m >= 2",
+    "Re(fm) < 14/15 for m >= 2",
+    "Source batch-58 finite-rank signed contour theorem"
+  ],
+  "haar_energy_strict_upper": 193,
+  "source_log_majorant": "1539/8",
+  "annulus_halfwidth": "1/20",
+  "annulus_force_majorant": "609957/26",
+  "annulus_force_strict_upper": 25000,
+  "first_force_coefficient_strict_lower": "1/60",
+  "harmonic_measure_strict_lower": "exp(-100)/388",
+  "eta_exact": "exp(-12000*exp(100))",
+  "force_square_strict_lower_exact": "exp(-24000*exp(100))/2",
+  "epsilon_exact": "exp(-25000*exp(100))",
+  "signed_pressure_decrement_exact": "exp(-50000*exp(100))",
+  "decrement_equals_epsilon_squared": true,
+  "B0_majorant": "1311/2",
+  "B1_majorant": "22971/2",
+  "tilted_curvature_majorant": "2889230877/132799",
+  "contour_remainder_strict_upper": 20000000000,
+  "linear_rank_cost_strict_upper": 330,
+  "scalar_log_cost_strict_upper": 193,
+  "finite_rank_bound": "|I_N| <= exp(N^2*(V-d)+330*N+193), all N >= 2",
+  "scope": "Explicit full-phase signed improvement relative to V; no gravitational crossing"
+}

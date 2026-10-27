@@ -1,8 +1,16 @@
 # Research report
 
-Date: 2026-10-27 (Asia/Shanghai). Status: **second continuation completed; the original proposition remains unresolved**. The first batch supplied the common-moment witness, the fixed-radius obstruction, and two exact certificates. This continuation closes the arbitrary rank-dependent-radius gap, includes phase-integrated total variation, gives an explicit charge neighborhood, and adds a quantitative equilibrium-residual theorem for the signed contour route. The new finite arithmetic certificate reports PASS.
+Updated: 2026-10-28 (Asia/Shanghai). Status: **third continuation completed; the original proposition remains unresolved**. The current signed results are in [signed-continuation.md](signed-continuation.md). The following cumulative record preserves the first two continuations. The first batch supplied the common-moment witness, the fixed-radius obstruction, and two exact certificates. This continuation closes the arbitrary rank-dependent-radius gap, includes phase-integrated total variation, gives an explicit charge neighborhood, and adds a quantitative equilibrium-residual theorem for the signed contour route. The new finite arithmetic certificate reports PASS.
 
-## Result
+## Current signed result
+
+The third continuation proves, on a specified closed box of four independent physical phases, \(2.03<V(\omega)<2.083543\) and the actual finite-rank signed bound
+\[
+|\mathcal I_N(\omega)|\le\exp\{N^2[V(\omega)-2\times10^{-9}]+187N+185\},\quad N\ge2.
+\]
+The complete source, SU factor, and contour remainder are retained. On the entire deep exceptional phase set, a separate Green-capacity argument gives the explicit positive decrement \(\exp[-50000e^{100}]\). The exact real-equilibrium density also follows from a Herglotz quadratic equation. Full proofs, verification, and limitations are in [the third report](signed-continuation.md). These results quantify cancellation but remain above the gravitational target; they do not improve the inherited complete coefficient benchmark.
+
+## Second-continuation result
 
 Let \(M_N(\lambda)\) be the joint phase-and-gauge integral of the absolute value of the full original SU integrand. For \(\alpha_A=(A,3,3,0)\), optimize its complete Cauchy cost at each finite rank:
 \[
@@ -20,7 +28,7 @@ It holds uniformly over all physical interior radii, including arbitrary rank-de
 
 On the explicit four-dimensional cube \(\|\alpha-(5,3,3,0)\|_\infty\le10^{-3}\), the same optimized modulus estimator exceeds the gravitational entropy by more than \(0.01778\), uniformly for all \(N\ge20000\). This strengthens the first batch's qualitative fixed-radius neighborhood. The [combined theorem](../work/adaptive-radius-window-obstruction.md) states the finite-rank, lattice-point, and original-window qualifications in full.
 
-The forward signed route now has an unconditional real-equilibrium deficit bound and a centered covariance constraint for the complete imaginary force. These supply a stronger finite moment target for the inherited admissible complex contour. Its full physical numerical optimization and complete contour remainder remain open; no new coefficient upper rate or lower rate is claimed.
+The second continuation supplied an unconditional real-equilibrium deficit bound and a centered covariance constraint for the complete imaginary force. The third continuation evaluates a full-source certificate on a four-dimensional phase box and includes the complete contour remainder, as recorded above. A useful target-crossing bound on the entire phase torus remains open.
 
 All these obstruction bounds are **lower bounds on an upper estimator**. They are not lower bounds on the signed index, its coefficients, or its local-window entropy.
 
@@ -427,7 +435,7 @@ For a certified real-energy cap \(U\ge V\) and a threshold \(a\ge0\), one may no
 \]
 The note supplies finite Toeplitz and centered Gram conditions, exact source-tail uncertainty disks, and the corresponding semialgebraic objective. Multiple real residual deficits combine by their maximum, not their sum. A pure first-mode example illustrates strict positivity, while the physical application retains the complete bath.
 
-The [full residual proof](../work/transport-residual-signed-bound.md) has no evaluated or certified physical minimum yet. In particular, it does not bypass the source's batch-61 obstruction to a single global-curvature constant. A useful signed bound must still include the actual contour remainder or a separately certified directional/terminal-energy improvement, and must cover the physical phases needed by the coefficient integral. No gravity crossing is claimed from (21)--(23) alone.
+At the end of the second continuation, the [full residual proof](../work/transport-residual-signed-bound.md) had no evaluated physical certificate. The third report now gives a certified high-energy debit on a four-phase box. In particular, it does not bypass the source's batch-61 obstruction to a single global-curvature constant. A useful signed bound must still include the actual contour remainder or a separately certified directional/terminal-energy improvement, and must cover the physical phases needed by the coefficient integral. No gravity crossing is claimed from (21)--(23) alone.
 
 ## Consequence
 
@@ -441,14 +449,16 @@ The following distinctions are essential:
 | Anisotropic single-boundary extension | Its optimized benchmark value equals the balanced expression | Bounds on other contour classes |
 | Fully interior fugacity optimization | Uniform finite-rank control of all radius sequences, including arbitrarily fast boundary approaches | Bounds on deformed gauge cycles or a separately normalized coefficient transfer |
 | Joint phase-and-gauge total variation | Same optimized large-rank limits as the phase supremum; explicit rank threshold and four-dimensional neighborhood | Cancellation before either absolute-value step |
-| Signed contour variational problem | Exact loop residual, unconditional energy deficit, and centered force Gram constraints | Certified full physical phase minimum and a complete target-crossing contour remainder |
+| Signed contour variational problem | Exact residual and force constraints; evaluated four-phase-box debit with complete contour remainder; explicit positive decrement throughout the deep exceptional set | A useful complete target-crossing upper bound on the whole physical phase torus |
 | Original coefficient window | The previously established upper transfer remains valid | A matching upper or lower rate at this benchmark |
 
 Increasing the hierarchy order or evaluating its global phase grid more accurately cannot close the comparison at this benchmark. The obstruction is present for an actual nonnegative degree-four density, persists under arbitrary rank-dependent radius optimization, and applies to the actual joint phase-and-gauge modulus integral.
 
-The remaining objective requires control of the signed gauge integral or exact coefficient assembly. The new residual certificate supplies a concrete finite target along the inherited admissible contour route. Its next useful step is a certified full-source optimization with the appropriate energy band, phase domain, and complete contour remainder. Separate boundary normalizations and coefficient-transfer constructions still require their own analysis; the theorem does cover their radius sequences whenever the estimator remains the original full-integrand modulus defined in the combined theorem.
+The remaining objective requires control of the signed gauge integral or exact coefficient assembly. The third continuation certifies the residual mechanism on a concrete full-source energy band and phase box. The next useful step is a stronger multimode or directional contour certificate near the gravitational target, with the appropriate phase-domain coverage and complete remainder. Separate boundary normalizations and coefficient-transfer constructions still require their own analysis; the theorem does cover their radius sequences whenever the estimator remains the original full-integrand modulus defined in the combined theorem.
 
-## Reproduction
+## First-two-continuation reproduction
+
+The three additional programs and their new outputs are listed in [the third report](signed-continuation.md).
 
 From the attempt directory:
 

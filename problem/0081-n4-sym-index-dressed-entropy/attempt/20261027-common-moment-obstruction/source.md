@@ -1,6 +1,6 @@
 # Source record
 
-Date: 2026-10-27 (Asia/Shanghai).
+Started: 2026-10-27; updated: 2026-10-28 (Asia/Shanghai).
 
 ## Repository boundary
 
@@ -46,6 +46,20 @@ The inherited signed-contour estimate is used only under its stated strict-torus
 
 The source unit contains a large body of earlier work. This attempt read its complete entry and input, the current continuation and completion assessment, and the detailed notes needed by the selected route. It does not adopt every earlier report claim as independently verified.
 
+## Third-continuation input
+
+The second batch was published as [ee6ac9453ffd90a535ad8aaae3ffdcf22bd2d0f9](https://github.com/ACACIA0047/research-cache/commit/ee6ac9453ffd90a535ad8aaae3ffdcf22bd2d0f9). The third continuation began from current target main c2250b3abc2742a544f30f08be5a034016e9accd. The source remained unchanged at fa83ee2114784bf15feb4deebdc192b9a7d71d37. Only this existing attempt is modified.
+
+| Source file | Git blob SHA | Additional role |
+| --- | --- | --- |
+| [work/one-nome-uniform-first-mode-ray-and-pressure-57.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-uniform-first-mode-ray-and-pressure-57.md) | 8fa7449353d4b70fe55389e1cbb3750ffc838b69 | Uniform separation of the first imaginary coefficient and geometric source bounds |
+| [work/one-nome-full-bath-pressure-strip-57.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-full-bath-pressure-strip-57.md) | 28eab7e85c3fc39c6b0aa780d5d6838c699ca8ec | Complete higher-mode real-part gap and exact constrained Haar-energy bound |
+| [work/one-nome-global-curvature-certificate-61.json](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-global-curvature-certificate-61.json) | 5b359e28d67e317b9c7b4c3345e51a81b95ce2e2 | Exact displayed-decimal center phase; new interval code recomputes the source and covers four independent phase variations |
+
+The full source's batch-58 finite-rank contour inequality remains the analytic input for both signed bounds. The phase-box Schur proof independently certifies its own complete letter tail majorant; it does not extrapolate an uncertified finite source scan. The real-pressure cap uses the exact Haar first-moment constraint quoted and proved in the pinned source chain.
+
+The third-continuation contributions are the complete-source weighted telescoping/Schur debit, the nonempty phase-box high-energy witness and real-pressure cap, the actual finite-rank signed decrement, a Green-capacity coercivity lemma and explicit full-exceptional-domain decrement, and a Herglotz density theorem for real equilibria. Bounded floating searches are preserved as diagnostics only; their minima and failure to find a positive-energy zero-residual measure are not used as proof inputs.
+
 ## Inheritance
 
 The following are inherited source inputs:
@@ -77,7 +91,7 @@ The second-continuation content is:
 
 The final fixed-interior transfer and its total-variation interpretation use the original exact index directly. They do not require the inherited scalar-numerator support, finite-head assembly, or scalar-denominator convolution statements. Those inputs are retained for the separate scalar-boundary transfer.
 
-The obstruction concerns the modulus method; the separate signed residual theorem improves a variational input but has no certified physical numerical target yet. Neither result resolves the signed-index entropy proposition. Targeted internal cross-review checked the new uniform absorption, finite-rank annular comparison, charge-domain extension, and constants. No external peer-review claim is made.
+The obstruction concerns the modulus method. The third continuation evaluates the separate signed residual theorem on a specified phase box and gives an explicit all-exceptional-phase improvement; neither bound reaches the gravitational target. Neither result resolves the signed-index entropy proposition. Targeted internal cross-review checked the new uniform absorption, finite-rank annular comparison, charge-domain extension, and constants. No external peer-review claim is made.
 
 ## Primary literature
 
@@ -85,3 +99,8 @@ The broader physical prediction is proposed in [Supersymmetric Grey Galaxies, Du
 
 [Deddo, Pando Zayas and Zhou, The Superconformal Index and Black Hole Instabilities, arXiv:2502.01614v2](https://arxiv.org/abs/2502.01614v2) provides finite-rank evidence in U(N). That evidence is context only and is not used to justify any step of the new proof.
 
+
+
+## Potential-theory source
+
+The Green-capacity lemma uses standard equilibrium facts as recorded in S. Pouliasis, [Invariance of Green equilibrium measure on the domain, arXiv:1101.2873v1](https://arxiv.org/html/1101.2873v1), introduction and section 2. The Green kernel's logarithmic normalization and disk formula, and the harmonic-measure Dirichlet convention, are recorded in M. Kourou, [On the spectral value of semigroups of holomorphic functions, arXiv:2011.04972v1](https://arxiv.org/html/2011.04972v1), sections 2.4 and 2.6. The relevant primary text was opened and checked. The annular kernel comparison, conditional-energy estimate, and the physical force/signed-gap consequences are derived in this attempt; they are not claims attributed to those papers.
