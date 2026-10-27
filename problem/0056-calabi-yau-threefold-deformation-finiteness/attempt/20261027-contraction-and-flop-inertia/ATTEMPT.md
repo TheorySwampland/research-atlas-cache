@@ -10,13 +10,26 @@ Repair the singular-image type-III dependency where possible, use the signed ine
 
 ## Status
 
-Natural research batch completed on 2026-10-27 (Asia/Shanghai), with new proofs under explicit hypotheses and a narrower remaining obstruction. The original finiteness proposition is unresolved. This attempt continues the source unit at commit `8fd695b4692cba500887221f9a827c61d0c0cb93`. New deductions remain pending independent mathematical review; inherited source results are identified rather than silently promoted to established literature.
+Two natural research batches completed on 2026-10-27 and 2026-10-28 (Asia/Shanghai). The second continues the published first batch c2250b3 and adds a low-type type-III Chern repair, an exact flop defect identity, and a proof closing the ordinary-support common-point sector. The original finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
 
 ## Conclusion
 
-Signed cubic inertia extends divisorial-wall separation to arbitrarily long flop paths with too few negative-intersection directions; conductor normalization makes the singular-image Chern defect explicit; the actual common-point polarization bound extends to arbitrary generic curvilinear thickness through numerical three-connectedness.
+Low-type conductor control repairs the Chern budget in a singular-image sector, directed flops transport endpoint defect back to the seed prime, and socle duality closes the nonreduced common-point sector supported on ordinary exceptional curves.
 
-## Result
+## Continuation result
+
+The 2026-10-28 continuation adds four proof notes and strengthens the earlier synthesis.
+
+| Note | New result | Essential scope |
+| --- | --- | --- |
+| [Conductor type](conductor-type.md) | Degree-one Stein type-III centers of local Cohen–Macaulay type at most two satisfy c₂E≥4(g−1)≥−4. In general, the negative budget is controlled by the higher-type deficit D(C)=Σ(3δₚ−2cₚ)₊. | Actual smooth crepant type-III contraction. The positive-cube implication remains unavailable even in the low-type singular sector. |
+| [Euler transport](flop-defect-transport.md) | δ_C+Σ n_{j,d} binom(a_jd+1,3)=χ(Q₀)−p₀. A normal seed forces a smooth image curve and only unit-intersection primitive-class contributions at negative steps. | E-nonpositive elementary smooth flop paths and degree-one type-III endpoints. This identity does not require the seed Hessian package or a simple-flop ratio bound. |
+| [Tangent conductor](tangent-conductor.md) | The normalization/conductor budget is exact; corrected incidence degrees r_Dq_{D,j} are divisible by the Stein degree d, and each normalized tangent component has genus at least two. One curvilinear global trace factor forces d≤2. | The actual nodal codimension-two common-point kernel. Global trace curvilinearity is kept distinct from transverse curvilinearity. |
+| [Socle duality](tangent-socle.md) | Smooth-support noncurvilinear thickenings have incidence degree at most four. Over a (-1,-1)-curve the full thickening is forced to (u²,v²), with b_i=8 and h⁰N=2. If every connected support is one such ordinary curve, Y is fibered or b≤49 and L³≤98. | Full Hessian splitting and the total embedded-deformation budget ≤3. No claim that arbitrary exceptional supports are ordinary is made. |
+
+In [the strengthened synthesis](conductor-flop-obstruction.md), bounded marked curve norms along accumulating endpoint walls force both a linearly growing higher-type conductor deficit and a linearly growing seed normalization budget. The remaining normal-seed escape lies in marked norms of the Euler-neutral local sector.
+
+## Initial result
 
 | Note | New result | Essential scope |
 | --- | --- | --- |
@@ -45,15 +58,19 @@ For the polarization result, the actual canonical trace yields a degree-two map.
 
 Normalizing the tangent graph then shows that its finite Stein degree counts the geometric generic curve's irreducible components. The transverse blowup chart as=tⁿ is normal for every n, so such arbitrary-width thickness cannot cause the remaining obstruction. For any horizontal exceptional surface where the ambient graph is generically normal, the Stein field embeds into its incidence function field, forcing d to divide the incidence degree.
 
+The continuation sharpens the first mechanism by an Euler-characteristic identity. Under directed flops the local gain is Σ n_{j,d} binom(a_jd+1,3)≥0. Normalization and ruledness identify the total available gain plus endpoint defect with χ(Q₀)−p₀. The conductor calculation separately uses relative vanishing to push the surface conductor to an ideal inside the curve conductor; canonical-module duality then converts local Cohen–Macaulay type into a Chern bound.
+
+For the new tangent-sector closure, duality on the first infinitesimal neighborhood bounds both Hessian degrees by two. Finite-flat duality in the ordinary formal neighborhood forces a unique noncurvilinear quadratic thickening. The deformation budget permits at most one, and its four nodes form one Galois orbit. A remaining double Stein cover therefore has four cross-nodes and gives a numerically four-connected tangent curve.
+
 ## Remaining obstacle
 
 The new results do not supply a rational nef selector on every CY₃, a uniform minimum ample or movable volume, or a bound on every smooth crepant partner. They do not construct infinitely many deformation classes either.
 
 The next concrete tasks are:
 
-1. Bound the nonreduced conductor contribution strongly enough to prove 4b+q≥6δ−2g−1 in the degree-one type-III sector; separately control the section self-intersection in degree two.
-2. Control the normalized negative-intersection flop matrix on actual paths, or rule out the curve-norm/conductor-defect escape in the synthesis theorem.
-3. Treat the common-point kernel sector in which a horizontal exceptional surface is generically nonnormal, its transverse Artin algebra is noncurvilinear, and conductor gluing joins the components over a finite Stein cover of degree d≥2; preserve the actual global trace and section-ring data.
+1. Control the higher-type curve-conductor deficit of actual degree-one type-III centers, or prove a sufficient local-type restriction. Separately control the horizontal conductor section in degree two.
+2. Bound the seed normalization budget χ(Q₀)−p₀ relative to prime degree, or bound marked curve norms in the surviving Euler-neutral flop sector. Mixed-sign paths require a different argument.
+3. Extend the tangent-sector closure to nonordinary formal neighborhoods and reducible supports. With a curvilinear trace factor only a double Stein cover remains; without one, the corrected incidence residue degrees still require control.
 
 The previously withdrawn universal negative-prime shortcuts remain conditional. Every new theorem states precisely which hypotheses are retained.
 

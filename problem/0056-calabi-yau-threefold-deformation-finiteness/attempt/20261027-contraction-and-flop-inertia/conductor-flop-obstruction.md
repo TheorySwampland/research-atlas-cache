@@ -2,6 +2,8 @@
 
 Date: 2026-10-27. Status: new synthesis of the two explicit arguments in this attempt; conditional on the seed package and the simple-flop path specified below. Independent mathematical review remains pending.
 
+Continuation on 2026-10-28 (Asia/Shanghai): the section “Sharper conductor and seed budget” below replaces arbitrary normalization defect by the higher-type conductor deficit and then transports the endpoint cost back to the seed prime. The original estimates remain valid.
+
 ## Result
 
 The normalization formula supplies a Chern lower bound in a singular-image sector where the earlier universal bound is unavailable. Combining it with the signed-inertia theorem gives a quantitative alternative: divisorial endpoint walls approaching the seed null class require either unbounded marked flop-curve norm or growing singularity defect of the endpoint image curve.
@@ -111,9 +113,72 @@ Equation (CF7) forces M_i→∞. If instead M_i≤M₀, divide (CF4) by h_i and 
 
 This proves the stated alternative. ∎
 
+## Sharper conductor and seed budget
+
+The [conductor-type continuation](conductor-type.md) gives, in the same degree-one endpoint sector,
+
+\[
+c_k\ge4(g-1)-4\mathcal D(C)+2n,
+\qquad
+\mathcal D(C)=\sum_{p\in\operatorname{Sing}C}(3\delta_p-2c_p)_+,
+\tag{CF10}
+\]
+
+where \(c_p\) is the normalized curve-conductor colength and \(n\ge0\) is the unit-coefficient count in its ruled resolution. It is unrelated to the flop multiplicities.
+
+Substitution into (CF6)–(CF7) sharpens (CF3) to
+
+\[
+\boxed{
+M^2\frac{c+4-4g+4\mathcal D(C)-2n}{h}
+\ge\frac{2(R_F-2)\varepsilon}{C_*}.
+}
+\tag{CF11}
+\]
+
+If \(M\le M_0\), this gives
+
+\[
+\boxed{
+\mathcal D(C)\ge
+\frac{(R_F-2)\varepsilon}{2C_*M_0^2}h
+-\frac{c+4}{4}+g+\frac n2.
+}
+\tag{CF12}
+\]
+
+Every singular point of local Cohen–Macaulay type at most two contributes zero to \(\mathcal D(C)\). In particular, paths whose endpoints all have such low-type centers require \(M\to\infty\) as their walls approach the seed null wall, even if the total \(\delta_C\) is unbounded. More generally, \(\mathcal D(C)=o(h)\) suffices for that conclusion.
+
+The [Euler transport identity](flop-defect-transport.md) additionally gives
+
+\[
+\delta_C+\sum_jG_j=\mathfrak d(E_0),
+\qquad
+\mathfrak d(E_0)=\chi(Q_0)-p_0,\qquad G_j\ge0.
+\tag{CF13}
+\]
+
+For a reduced curve, \(c_p\ge\delta_p\), so
+
+\[
+0\le\mathcal D(C)\le\delta_C
+=\mathfrak d(E_0)-\sum_jG_j.
+\tag{CF14}
+\]
+
+Consequently bounded curve norms along an accumulating sequence force not only a linear higher-type endpoint deficit but also a linear seed normalization budget:
+
+\[
+\liminf\frac{\mathfrak d(E_0)}h
+\ge\frac{(R_F-2)\varepsilon}{2C_*M_0^2}>0.
+\tag{CF15}
+\]
+
+If the seed prime is normal, (CF13) makes \(\delta_C=p_0=G_j=0\); its image curve is smooth. The separate matrix estimate in the transport note then identifies the only surviving negative local spectrum as unit intersection in the primitive class. Its marked curve norms remain unbounded by these arguments.
+
 ## Boundary
 
-The proof does not control the defect δ_C across all terminal image curves. It also does not bound the transported curve norms. Those are the two concrete quantities left to estimate.
+The proof does not control the higher-type conductor deficit across all terminal image curves or the seed quotient Euler characteristic across all nonnormal primes. It also does not bound transported curve norms in the Euler-neutral sector. These are the remaining quantities to estimate.
 
 The degree-two Stein sector contains an additional section self-intersection d of uncontrolled sign in (N5); (CF5) is not asserted there. For mixed-sign paths the net endpoint Chern drop no longer bounds total negative variation, so the same conclusion cannot be inferred by dropping (CF1). A general reducible rank-one flop does not automatically inherit the simple-flop constant C_*.
 
