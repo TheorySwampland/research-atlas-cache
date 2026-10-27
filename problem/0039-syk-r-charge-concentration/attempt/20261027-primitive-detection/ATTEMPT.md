@@ -2,8 +2,8 @@
 
 - **目标：** 判定 [Physics Atlas #39 的完整 RC 命题](../../problem.md)，保留所有奇数 $q\ge3$、所有 $N\ge q$ 和完整复系数空间的量词。
 - **路线：** 接续只读源单元的四系数 primitive 检测与投影幂行列式；优先一般性证明。
-- **状态：** 已推进八批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
-- **一句话结论：** raw 二形式 pencil 的最小核次数已精确确定为 $2s$；固定算子的正定压缩检测了一个按参数指数增长的 Schur-Q 空间。投影幂的被迫环境核、较高幂的最大秩、实际簇系数的全部幂及临界环境核的图像结构均已明确。实际商后一次核、双碰撞方阵可逆性、临界行列式与完整 RC 仍未解决。
+- **状态：** 已推进九批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
+- **一句话结论：** 实际 pencil 已排除 raw 核协变的整个线性核心及一族 secant 锥；双碰撞方阵严格消去了最低偶源。固定算子的完整单射次数带已扩至 $d\le p-1$，下一次数的残余核至多一维。平衡 primitive 配对的非退化性与实际簇系数的强制核也已明确；剩余实际一次核、缩减方阵可逆性和完整 RC 仍未解决。
 
 ## Provenance
 
@@ -49,6 +49,11 @@
 - [投影幂的被迫核](work/projected-power-forced-kernel.md)：对所有 $N\ge2a$ 精确计算 $L^cg$ 的 generic 核或像；所有二次及更高幂的 $L^cg^k$ 均具有环境最大秩。
 - [实际簇系数与同权重平移](work/projected-power-cluster-coefficient.md)：证明实际 $H$ 及 $f_B^2H$ 的全幂最大秩，保留 $H,G,J$ 的同一权重关系；给出临界环境 annihilator 向 $h^\perp$ 的精确正合列及剩余图像斜率。
 - [奇次幂和的正定压缩](work/projected-power-odd-compression.md)：通过实际有限变量评价与 Hall 配对，证明受限 duplicated Schur-Q 族的联合单射；给出随参数指数增长的检测空间和合法的次数提升，明确不将这些向量称为最高权向量。
+
+- [实际核核心与 secant 锥](work/pencil-kernel-core.md)：对任意预先给定、维数不超过显式指数规模阈值的最高 primitive 子空间或闭锥，证明同一 base 下整个实际 pencil 的检测；排除 raw 协变的完整 $2s+1$ 维核心，给出进一步商丛和全局协变 border-rank 下界。
+- [平衡 primitive 配对](work/projected-power-balanced-frobenius.md)：证明全部允许的 $L^cg^k$ 平衡配对泛型非退化，给出精确两簇 signature 和实际目标直和；第一幂配对对每个非零实 primitive 乘子均不定，不能被当作正定形式。
+- [再次缩减双碰撞方阵](work/projected-power-collision-reduction.md)：证明同权重 $L^2J\,P_{q-1}$ 与 $G\,P_q$ 联合独立，严格消去整个最低偶源，保留所有源修正；剩余源为 $P_{q+1}\oplus LP_q$，并给出实际簇系数的精确强制核和辅助逆。
+- [完整低次数带的正实性](work/projected-power-stable-accretivity.md)：在全部幂和模式上证明统一 $1/8$ 范数下界，检测整个 $d\le p-1$ 次数带及其完整字符串；下一次数有显式检测超平面，剩余核至多一维。
 
 下一步的精确目标、依赖关系及已排除的方法见 [continuation.md](work/continuation.md)。
 

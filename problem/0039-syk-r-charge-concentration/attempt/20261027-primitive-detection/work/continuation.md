@@ -1,6 +1,6 @@
-# Continuation after the eighth batch
+# Continuation after the ninth batch
 
-Updated: 2026-10-28 (Asia/Shanghai). The full all-odd-$q$, all-$N$ RC proposition remains unresolved. No new complete RC parameter range is claimed. This handoff gives the actual remaining maps after the exact raw kernel covariant, positive Schur-Q detection, complete ambient forced-kernel calculation, actual cluster-coefficient maximal ranks and critical annihilator graph.
+Updated: 2026-10-28 (Asia/Shanghai). The full all-odd-$q$, all-$N$ RC proposition remains unresolved. No new complete RC parameter range is claimed. This handoff gives the actual remaining maps after raw-core and covariant-cone detection in the actual pencil, elimination of the lowest even collision source, the full stable rectangle degree band, and the balanced primitive forms. The earlier exact raw covariant, Schur-Q spaces, ambient rank formulas and annihilator graph remain available.
 
 ## 1. Actual four-coefficient levelness
 
@@ -90,7 +90,46 @@ The same note proves $\dim\ker R_\eta=1$ generically. The [new kernel covariant 
 
 Thus the generic raw pencil has kernel module $\mathbb C[x,y](-2s)$ and degree-$m$ kernel dimension $\max(m-2s+1,0)$. For every $m<2s$ the raw source map is injective. The next quotient question is an intersection of its actual image with the actual eliminated section image; the raw dimension calculation does not establish that intersection vanishes.
 
-The next task must control the effect of the actual quotient and the fixed higher-critical contributions. The raw statement alone is insufficient. An alternative is to retain the earlier quotient by $P_1$ only, which has a larger residual source but leaves the full critical coefficient pair independent. Both quotient constructions are exact; their available independent parameters differ.
+### New actual core and cone detection
+
+The [ninth-batch core theorem](pencil-kernel-core.md) now controls a prescribed part of the top source **after** the actual quotient. Put
+
+$$
+R_s=\binom{2s}{s-1}\operatorname{Cat}_{s+2},\qquad
+\delta_s=\min\left\{\frac{8s+5}{12(4s+3)},
+\frac{14s^2+133s+105}{15(4s+3)(4s+5)}\right\},\qquad
+M_s=\lfloor\delta_sR_s\rfloor.
+$$
+
+For any fixed two-form pair and any prescribed subspace $U\subset X$ of dimension at most $M_s$, generic remaining actual coefficients make every pencil member injective on $H\oplus U$, with the same shared base. This follows from an affine ordered-incidence estimate which retains the higher-critical coefficient's simultaneous action on both source pieces.
+
+The coefficients of $\kappa_s(x\eta_0+y\eta_1)$ are linearly independent, so their span $U_\kappa$ has dimension $2s+1$. The budget contains it for every $s\ge2$. Consequently
+
+$$
+0\to(H\oplus U_\kappa)\mathcal O\to\bar T\mathcal O(1)
+\to\mathcal Q_\kappa\to0
+$$
+
+is an actual quotient sequence, and the remaining degree-one target can be reduced further to
+
+$$
+\boxed{(X/U_\kappa)\otimes H^0(\mathcal O(1))
+\longrightarrow H^0(\mathcal Q_\kappa(1))\quad\text{injective}.}
+$$
+
+Any remaining nonzero degree-one source pair projects to an independent pair in $X/U_\kappa$. The dimension margin remains $3r-2\dim P$. This new quotient depends on the two-form pair; it is not legitimate to fix it and then vary that pair independently. The earlier $\mathcal Q_{\rm top}$ quotient retains that independence and may be preferable for some arguments.
+
+The same theorem detects any prescribed closed cone in $X$ of affine dimension at most $M_s$. In particular, let
+
+$$
+\mathcal C_\kappa=\overline{\kappa_s(P_L^2W)},\qquad
+e_s=9s(2s+1),\qquad r_s=\lfloor M_s/e_s\rfloor.
+$$
+
+No nonzero pointwise actual-pencil kernel can have top projection in the closed $r_s$-secant cone of $\mathcal C_\kappa$. This cone is independent of the actual pair. The bound is nontrivial for every $s\ge4$, with
+$r_s\sim7\,16^s/(135\pi s^4)$. This is a source exclusion, not a quotient by a nonlinear cone; arbitrary independent top-source planes outside it remain unhandled.
+
+The next task must control the remaining actual quotient-image intersection. The exact raw kernel theorem alone is still insufficient. A further alternative is to retain the earlier quotient by $P_1$ only, leaving the full critical coefficient pair independent at the cost of a larger residual source. These quotient constructions are exact but preserve different independent parameters.
 
 ### A structured coefficient family is now excluded as a single witness
 
@@ -262,9 +301,62 @@ $$
 \to\operatorname{coker}D\to0.
 $$
 
-Thus $\mathcal T_H$ is invertible exactly when $M_+$ is injective, $M_-$ is surjective and the actual quotient normal is an isomorphism. Under the inherited determinant identity, this is equivalent to $c_p\ne0$. The new required theorem is generic invertibility of this explicit smaller operator.
+Thus $\mathcal T_H$ is invertible exactly when $M_+$ is injective, $M_-$ is surjective and the actual quotient normal is an isomorphism. Under the inherited determinant identity, this is equivalent to $c_p\ne0$. The ninth batch reduces this operator further, as described next; its generic invertibility has not been inferred from any ambient rank.
 
 The splitting $GV\oplus f_BQ$ is independently proved and uses no critical diagonal rank. It does not identify the old even image with $f_BQ$. The remaining weights appear jointly in $G,H,P_G,R_G$ and cannot be varied independently. No truncated Schur-complement claim is used.
+
+### The lowest even source is now eliminated
+
+The [new collision theorem](projected-power-collision-reduction.md) proves the same-weight joint intersection
+
+$$
+L^2Ju=Gv,\quad u\in P_{q-1},\quad v\in P_q
+\quad\Longrightarrow\quad u=v=0.
+$$
+
+At one uniform actual witness it follows from the exact consecutive-primitive identity
+$L^2J=(\lambda_J/\lambda_G)G(L_D+2(q+1)L_C/q)$ and the invertible lowering factor
+$2(q+2)(1-E_C/q)$ on degree $q-1$.
+
+Common-weight translation then proves that the actual block
+
+$$
+\mathcal B_H:P_{q-1}\to Q,\qquad u\mapsto R_Ga_2(L^2u)
+$$
+
+is generically injective. Its exact leading coefficient is
+$\kappa_q(q+1)(2q+3)R_GL^2J$, with
+$\kappa_q=q(q+1)/[(q+2)(q+3)]$; all three terms of $a_2$ are included.
+
+Choose a rational left inverse $\ell_H$ on the proved nonempty open, put
+$\Pi_H=I-\mathcal B_H\ell_H$, $K_H=\ker\ell_H$, and define
+
+$$
+\iota_H(u)=u-L^2\ell_HR_Ga_2(u),\qquad
+E_0=P_{q+1}\oplus LP_q.
+$$
+
+The exact remaining square is
+
+$$
+\boxed{\mathcal S_H:E_0\to T_{2q+2}\oplus Q\oplus K_H\oplus Q,}
+$$
+
+$$
+\boxed{\mathcal S_Hu=
+(a_0(\iota_Hu),a_1(\iota_Hu),\Pi_HR_Ga_2(u),
+HP_Ga_2(\iota_Hu)).}
+$$
+
+Every retained row contains the displayed source correction. The theorem gives
+$\mathcal T_H\simeq\mathrm{id}_{P_{q-1}}\oplus\mathcal S_H$, with exact kernel and cokernel isomorphisms. The new square has size
+
+$$
+2\left[\binom{3q}{q-2}+\binom{3q}{q-1}\right].
+$$
+
+Under the inherited determinant criterion, **generic invertibility of $\mathcal S_H$ is now the precise remaining target equivalent to $c_p\ne0$**. The remaining primitive degrees $q+1$ and $q$ are coupled through $\iota_H$, the moving complement $K_H$, and the same actual $H,G$.
+
 
 The [new cluster coefficient theorem](projected-power-cluster-coefficient.md) proves all-power ambient maximal rank for the actual $H=S_{a,p}(W^p)$ at every nonempty zero-weight cluster for which $|B|\ge p$. At a pair collision, it also proves the corresponding assertion for the actual $f_B^2H$. The restrictions to $P_q$ and $E=\ker f_B^3$ remain separate: the special two-cluster witness has an explicitly computed odd kernel and, for $p\ge3$, odd cokernel dimension at least $p-2$.
 
@@ -280,6 +372,27 @@ $$
 
 All B-weight translation $w\mapsto w+t$ fixes $G,J,P_G,R_G$ and makes $H$ quadratic, with leading coefficient
 $q(q+1)L^2J/[(q+2)(q+3)]$. The first three rows of $\mathcal T_H(t)$ have degree at most two, and the last row degree at most four. Their leading blocks can be singular, so controlling the coupled lower coefficients remains necessary. The note supplies the full linear and quadratic coefficients; no independent variation of $H,G,J$ is permitted.
+
+The ninth batch uses this coherent translation only where its leading block is proved injective, namely the lowest even block just eliminated. It also proves the full raising defect of the actual cluster coefficient. For a zero cluster of size $a$ and $n_B=3p-1-a\ge p$,
+
+$$
+L^pH=0,\qquad
+\ker(L^cH|_{T_r})=L^{p-c}T_{r-p+c}
+\quad(2r+p+c\le n_B,\ 0\le c<p),
+$$
+
+with the exact dual image in the other half. Every $L^cH^k$, $k\ge2$, has generic ambient maximal rank. In particular
+$L^{a-1}H:T_{p-a}\to T_{2p-1}$ is an isomorphism for $1\le a\le p$.
+
+At the pair collision, the resulting $LH:T_{q-1}\to Q$ inverse gives
+
+$$
+T_q=\operatorname{Ann}_q(H)\oplus LT_{q-1},\qquad
+\pi_q:\operatorname{Ann}_q(H)\xrightarrow{\sim}P_q.
+$$
+
+The odd restriction is the graph slope $(LH)^{-1}H|_{P_q}$; its surjectivity is still unproved. A second auxiliary inverse comes from the nondegenerate primitive form of $fH$:
+$T_{2q}=(fH)P_q\oplus fQ$. This follows by the same-weight translation and the balanced $LJ$ form below. Neither auxiliary inverse is silently substituted for the $G$ inverse in $\mathcal S_H$.
 
 ### What remains useful from the higher-order route
 
@@ -314,7 +427,25 @@ $$
 
 Both actual evaluation maps are injective. A nonzero fixed-operator kernel would force $c_p=0$ for that parameter. Full rectangle injection would still concern a proper subspace of the complete primitive source.
 
-Put $n=p-1$, $D=n(n+1)$ and $b=\lceil p/2\rceil$. The [degree-band theorem](projected-power-degree-band.md) proves injection for total degree at most $b$. The [string lemma](projected-power-string-injection.md) detects the entire source module generated by those highest spaces and the reflected band $D-b\le d\le D$. It uses derivative covariance only; $\Psi_p$ is not assumed to be a full SL2 intertwiner.
+Put $n=p-1$ and $D=n(n+1)$. The [new full-band theorem](projected-power-stable-accretivity.md) proves injection for every entire source degree $0\le d\le n$, superseding the earlier half-band. On the stable symmetric-function space, the actual operator has the uniform estimate
+
+$$
+\operatorname{Re}\langle F,\mathcal T_nF\rangle_{1/2}
+\ge\tfrac18\|F\|_{1/2}^2\qquad(d\le n),
+\qquad
+\langle p_\lambda,p_\mu\rangle_{1/2}
+=\delta_{\lambda\mu}2^{-\ell(\lambda)}z_\lambda.
+$$
+
+It controls even modes by an exact positive-minus-negative square identity and a weighted Fock bound, not by a positive moment measure. The full source submodule $U_n$ generated by all highest spaces through degree $n$ is injected by the existing string lemma. Its exact total dimension and degree profile are
+
+$$
+\dim U_n=(D-2n+1)\operatorname{part}(n)
++2\sum_{d=0}^{n-1}\operatorname{part}(d),\qquad
+\dim(U_n\cap V_j)=\operatorname{part}(\min\{n,j,D-j\}).
+$$
+
+Thus the reflected complete band is $D-n\le d\le D$. These arguments use derivative covariance only; $\Psi_p$ is not assumed to be a full SL2 intertwiner. Earlier low-degree spaces contained in this larger module must not be counted again.
 
 ### The completed monomial sector
 
@@ -389,14 +520,46 @@ preserves injectivity by derivative covariance. It gives a graded injective spac
 
 ### The remaining fixed-operator target
 
-Every nonzero kernel contains a translation-invariant highest vector. The remaining problem is injection on highest spaces outside the proved fixed-multiplier spans, including possible relations mixing different multiplier sectors. The new odd compression supplies a different large detected space, but centering introduces even modes and does not commute with that compression. It is not a proof of the missing highest-space statement. A next proof could control those even modes, identify a Hall test for a larger admissible space, or extend the earlier collision-capacity triangle. Neither the full highest-weight space nor the full rectangle source is certified.
+Every nonzero kernel contains a translation-invariant highest vector, now necessarily of degree at least $n+1=p$. The full stable lift is also strictly accretive at degree $n+1$, where the finite-evaluation kernel is $\mathbb Ce_{n+1}$. The explicit Hall-test source hyperplane
+
+$$
+K_{n+1}=\{F\in V_{n+1}:
+\langle\sigma_{1/2}F,e_{n+1}\rangle_{\mathrm H}=0\}
+$$
+
+is injected. Hence the entire actual kernel at this degree has dimension at most one and, if present, is highest. The detected highest space $H_{n+1}\cap K_{n+1}$ has dimension at least
+$\max\{\operatorname{part}(n+1)-\operatorname{part}(n)-2,0\}$; its strings can be safely added to $U_n$ because the highest degrees differ.
+
+The immediate targets are to remove that possible final line and to handle higher-degree highest spaces. The high-degree Schur-Q space and fixed-multiplier families remain useful, but their overlapping dimensions are not added without a joint-independence theorem. Centering does not commute with the old odd compression, and the new full-mode accretivity alone does not remove the finite-evaluation kernel above the stable band. Neither the full highest-weight space nor the full rectangle source is certified.
 
 The [ordinary-symmetrization obstruction](rectangle-symmetrization-obstruction.md) remains: the complete actual covariant family does not factor through ordinary symmetric multiplication. A faithful centered restriction is known, but no invertible comparison with the actual moment contraction is established. An abstract Hermite isomorphism or unproved Jack diagonalization does not supply that map.
+
+## 4. Balanced primitive inverses and their positivity boundary
+
+The [balanced-form theorem](projected-power-balanced-frobenius.md) extends the earlier primitive Frobenius result to
+
+$$
+[z_{[N]}]L^cg^kxy\quad\text{on }P_r(T_N),
+\qquad g=\pi_aW^a,\quad N\ge2a,\quad ka+c+2r=N.
+$$
+
+For $k=1,a>2r$, its multiplier vanishes universally. In every other allowed case the form is generically nondegenerate. A single actual two-cluster witness proves all cases simultaneously, with coefficient parameter $k(N-2a+1)-c>0$. It gives the canonical actual target splitting
+
+$$
+(T_N)_{N-r}=L^cg^kP_r\oplus f(T_N)_{N-r+1}.
+$$
+
+At the witness the sign on the separate primitive pair $(i,j)$ is
+$(-1)^{(k+1)a+i+j}$. For the first power there is a uniform stronger boundary: $v\mapsto\pi_r\star M_{L^cv}|_{P_r}$ is faithful and trace-free on $P_a$, so every nonzero real primitive multiplier gives an indefinite form. Changing the real weights cannot turn these first-power auxiliary forms into positive definite forms.
+
+The useful current specializations are $LJ$ on $P_q(T_{3q})$ and $Lh$ on $P_{p-1}(T_{3p-1})$. They supply independently justified inverses; neither proves the remaining critical primitive intersection.
 
 ## Validation boundary
 
 All new results are general-parameter proofs. No finite $(q,N)$ enumeration, numerical rank certificate or finite exterior-matrix search was used. The repeated alphabets, finite symbolic sums and invariant-sector decompositions are analytic proof constructions.
 
-The adopted external inputs are recorded in [source.md](../source.md). The published Sturmfels–Xu Cox–Nagata theorem still supplies the established generic weighted-lowering rank and raw corank one. The new exact raw covariant additionally uses two explicitly specialized singular-polynomial statements of Dunkl. Standard Schur-P/Q basis and dominance facts identify the explicit positive-compression source basis. The actual polynomial extension, Hall test, degree lifting, forced-kernel calculation and common-weight identities are proved here.
+The adopted external inputs are recorded in [source.md](../source.md). The published Sturmfels–Xu Cox–Nagata theorem still supplies the established generic weighted-lowering rank and raw corank one. The eighth-batch exact raw covariant additionally uses two explicitly specialized singular-polynomial statements of Dunkl. Standard Schur-P/Q basis and dominance facts identify the explicit positive-compression source basis. The actual polynomial extension, Hall test, degree lifting, forced-kernel calculation and common-weight identities are proved here.
 
 The [existing scalar check](../check/identity.py) and [second-normal coefficient check](../check/second_normal.py), with their saved outputs, were not rerun because their inputs did not change. New actual-map steps and the newly adopted primary statements were checked where they changed the conclusion. Further work should prioritize the displayed remaining maps over repeating settled input checks.
+
+The ninth batch adopts no new external theorem. Its new affine offset, fixed-cone argument, actual consecutive-primitive intersection, full source correction, balanced pairing and weighted Fock/Hall test are proved in the four new notes. Existing scripts and unchanged input proofs were not rerun. The next work should concentrate on the displayed remaining quotient map, reduced square and possible next-degree kernel line.

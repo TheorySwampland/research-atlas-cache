@@ -448,3 +448,10 @@ In particular, in the original critical ambient dimension \(N=3p-1\), take \(a=p
 \]
 
 is generically nondegenerate. This supplies a canonical nondegenerate auxiliary form on the original source space. It does not identify the original degree-p multiplier with the degree-\((p-1)\) multiplier in (27), and therefore does not by itself prove the original projected-power determinant nonzero.
+
+
+## Ninth-batch follow-up
+
+The [balanced-form theorem](projected-power-balanced-frobenius.md) extends (24) to every balanced $L^cg^k$ multiplier, with the exact universal zero case, signatures and canonical target decompositions. For the first power, every nonzero real primitive multiplier gives a trace-free indefinite form.
+
+The [further collision reduction](projected-power-collision-reduction.md) proves the actual same-weight intersection $L^2J P_{q-1}\cap GP_q=0$ with joint injectivity. It uses coherent translation to prove injection of $R_Ga_2$ on the entire lowest even source $L^2P_{q-1}$, then exactly eliminates that source. The smaller square $\mathcal S_H$ has source $P_{q+1}\oplus LP_q$ and dimension $2[\binom{3q}{q-2}+\binom{3q}{q-1}]$. All source corrections are retained. Its generic invertibility, equivalent to the original determinant target under the inherited criterion, remains open.

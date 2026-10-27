@@ -398,3 +398,8 @@ X\otimes H^0(\mathcal O(1))
 \longrightarrow H^0(\mathcal Q_{\mathrm{top}}(1))
 $$
 is still open. No four-coefficient levelness theorem or new complete RC range is claimed.
+
+
+## Ninth-batch actual-quotient follow-up
+
+The [actual-core theorem](pencil-kernel-core.md) now proves that the $2s+1$ coefficient vectors of the generic raw kernel covariant are independent and that their entire span is detected by every member of the actual pencil after the shared-base quotient, with arbitrary compensation by the previously eliminated source. It gives a further quotient by this linear core. A separate fixed-cone theorem excludes global covariant secant cones up to an explicit dimension budget. These are new actual-map arguments; they are not automatic consequences of the raw minimal index. The remaining degree-one quotient map is still unproved.
