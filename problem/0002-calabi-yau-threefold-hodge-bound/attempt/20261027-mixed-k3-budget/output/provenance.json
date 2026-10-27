@@ -350,6 +350,69 @@
       "manuscript": [
         "work/cubic-fixed-section-obstruction.md"
       ]
+    },
+    {
+      "title": "The Stacks Project: regular sequences in Cohen-Macaulay local rings",
+      "author": "The Stacks Project Authors",
+      "locator": "Lemma 10.104.2, stable tag 02JN.",
+      "url": "https://stacks.math.columbia.edu/tag/02JN",
+      "use": "The correct dimension drop characterizes a regular sequence in a Cohen-Macaulay local ring. Used for the invariant restricted equations at a complete-intersection fixed center: a system of parameters is regular, and after choosing such a subsystem the excess Koszul factors have zero Euler characteristic. Also supports the height-two, two-generator complete-intersection conclusion.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "sixth_batch, 2026-10-28",
+      "manuscript": [
+        "work/cubic-lci-fixed-center-bound.md"
+      ]
+    },
+    {
+      "title": "The Stacks Project: Gorenstein rings and quotient by a regular element",
+      "author": "The Stacks Project Authors",
+      "locator": "Section 47.21, Lemma 47.21.7; stable section tag 0DW6.",
+      "url": "https://stacks.math.columbia.edu/tag/0DW6",
+      "use": "For a nonzerodivisor in the maximal ideal, a local ring is Gorenstein if and only if its quotient is Gorenstein. Applied successively to the four actual regular parameters, starting from the invariant perfect pairing on the actual integrated Artin quotient, to prove the fourfold local rings at fixed centers Gorenstein.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "sixth_batch, 2026-10-28",
+      "manuscript": [
+        "work/cubic-lci-fixed-center-bound.md"
+      ]
+    },
+    {
+      "title": "The Stacks Project: Auslander-Buchsbaum",
+      "author": "The Stacks Project Authors",
+      "locator": "Section 10.111, Proposition 10.111.1; stable section tag 090U.",
+      "url": "https://stacks.math.columbia.edu/tag/090U",
+      "use": "Depth of the regular ambient local ring equals the projective dimension plus the depth of a finite quotient of finite projective dimension. Used in the minimal-resolution argument that a Gorenstein four-dimensional local ring of embedding dimension at most six is a complete intersection; a forced non-complete-intersection center therefore has tangent dimension at least seven.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "sixth_batch, 2026-10-28",
+      "manuscript": [
+        "work/cubic-lci-fixed-center-bound.md"
+      ]
+    },
+    {
+      "title": "A Note on Gorenstein Rings of Embedding Codimension Three",
+      "author": "Junzo Watanabe",
+      "locator": "Opening paragraph; Nagoya Mathematical Journal 50 (June 1973), 227-232.",
+      "url": "https://www.cambridge.org/core/journals/nagoya-mathematical-journal/article/note-on-gorenstein-rings-of-embedding-codimension-three/2358D766DFF4F850963B7D83E086B577",
+      "doi": "10.1017/S002776300001566X",
+      "publication_year": 1973,
+      "bibliographic_note": "The original journal article is from 1973. The Cambridge page also gives an online publication date of 22 January 2016; that posting date is not used as the original publication year.",
+      "use": "The opening paragraph explicitly recalls that a height-two Gorenstein quotient of a regular local ring is a complete intersection, hence a non-complete-intersection Gorenstein ring has embedding codimension at least three. The cubic LCI manuscript also writes out its needed low-codimension minimal-resolution argument; no codimension-three classification is imported.",
+      "reference_type": "Original research paper",
+      "added_in_batch": "sixth_batch, 2026-10-28",
+      "manuscript": [
+        "work/cubic-lci-fixed-center-bound.md"
+      ]
+    },
+    {
+      "title": "Elliptic surfaces",
+      "author": "Matthias Schütt and Tetsuji Shioda",
+      "locator": "Section 7.6 (sections as automorphisms), Theorem 11.5 (height pairing), and Section 11.8 (explicit height formula); arXiv:0907.0298v3, author manuscript dated 22 February 2010.",
+      "url": "https://arxiv.org/html/0907.0298v3",
+      "use": "Translation by a section extends over singular fibers of an elliptic surface, and the height pairing is positive definite modulo torsion with its stated intersection formula. Used on a rational elliptic surface with irreducible fibers to obtain height(P)=2, (nP).O=n^2-1, and the translated actual marked-cap examples. It does not assert that the two markings occur in actual jointly polarized or smoothable two-cap data.",
+      "reference_type": "Author research survey and primary mathematical exposition",
+      "added_in_batch": "sixth_batch, 2026-10-28",
+      "manuscript": [
+        "work/common-pencil-horizontal-contraction-geometry.md"
+      ]
     }
   ],
   "review_status": {
@@ -879,5 +942,235 @@
     },
     "provenance_integrity_check": "All pre-existing top-level values and historical objects, including fourth_batch, fourth_batch_extension and concurrent_integration, are preserved. All nineteen source_record entries remain unchanged. Existing primary-reference fields are retained; only named fifth-batch additional-usage objects and four new Stacks entries are appended. Each direct pinned file URL in the four new manuscripts resolves to an existing source_record entry, every external primary-reference URL is covered, and all local proof-dependency paths exist. This is an artifact-integrity check, not mathematical verification. The original top-level intake commit remains its historical value; this batch's intake commit is recorded inside fifth_batch.",
     "original_problem_status": "Unresolved. All common-pencil base-action patterns are now covered for the actual finite-boundary and vertical-exceptional-locus subclasses, and the weighted cubic track has new trace-radical and fixed-section obstructions. No universal K3 degeneration construction, treatment of horizontal boundary-exceptional curves, nonzero actual integrated cubic tangent, absolute selector volume bound or unrestricted Calabi-Yau threefold Hodge bound is established."
+  },
+  "sixth_batch": {
+    "date": "2026-10-28",
+    "timezone": "Asia/Shanghai",
+    "previous_published_commit": "c4a69a0d7900bd731aca79290736e34ee744ac26",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/c4a69a0d7900bd731aca79290736e34ee744ac26",
+    "target_head_at_intake": "c0fa8ac24128526310d7b52267569fb16ca77839",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/c0fa8ac24128526310d7b52267569fb16ca77839",
+    "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
+    "intake_integrity": {
+      "verified_by": "root",
+      "unchanged_existing_attempt_owned_file_count": 28,
+      "finding": "At intake the target main had advanced to c0fa8ac24128526310d7b52267569fb16ca77839, while the previous attempt publication was c4a69a0d7900bd731aca79290736e34ee744ac26. The root reported that all 28 existing attempt-owned files were unchanged. This batch retains the existing attempt contents and records the two commit roles separately."
+    },
+    "manuscript": [
+      "work/common-pencil-horizontal-exceptional-budget.md",
+      "work/common-pencil-horizontal-contraction-geometry.md",
+      "work/cubic-moment-algebra-quotient.md",
+      "work/cubic-lci-fixed-center-bound.md"
+    ],
+    "manuscript_dependency": [
+      {
+        "path": "work/common-pencil-horizontal-exceptional-budget.md",
+        "review_status_key": "sixth_batch.review_status.common_pencil_horizontal_exceptional_budget",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md"
+        ],
+        "local_proof_dependency": [
+          "work/common-pencil-all-actions-budget.md",
+          "work/common-pencil-all-actions-topology.md",
+          "work/common-pencil-vertical-contractions-all-actions.md",
+          "work/orbit-root-discriminant-budget.md",
+          "work/reducible-pencil-vertical-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+        ]
+      },
+      {
+        "path": "work/common-pencil-horizontal-contraction-geometry.md",
+        "review_status_key": "sixth_batch.review_status.common_pencil_horizontal_contraction_geometry",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md"
+        ],
+        "local_proof_dependency": [
+          "work/common-pencil-horizontal-exceptional-budget.md",
+          "work/common-pencil-vertical-contractions-all-actions.md",
+          "work/conic-discriminant-root-topology.md",
+          "work/orbit-root-discriminant-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://arxiv.org/html/0907.0298v3"
+        ]
+      },
+      {
+        "path": "work/cubic-moment-algebra-quotient.md",
+        "review_status_key": "sixth_batch.review_status.cubic_moment_algebra_quotient",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/quintic-weight-linear-integration-kernel.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md"
+        ],
+        "local_proof_dependency": [
+          "work/cubic-fixed-section-obstruction.md",
+          "work/cubic-moving-center-incidence.md",
+          "work/cubic-obstruction-kernel.md",
+          "work/cubic-trace-centered-correction.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://stacks.math.columbia.edu/tag/00JB",
+          "https://stacks.math.columbia.edu/tag/00KD"
+        ]
+      },
+      {
+        "path": "work/cubic-lci-fixed-center-bound.md",
+        "review_status_key": "sixth_batch.review_status.cubic_lci_fixed_center_bound",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md"
+        ],
+        "local_proof_dependency": [
+          "work/cubic-fixed-section-obstruction.md",
+          "work/cubic-moving-center-incidence.md",
+          "work/cubic-obstruction-kernel.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://stacks.math.columbia.edu/tag/02JN",
+          "https://stacks.math.columbia.edu/tag/062D",
+          "https://stacks.math.columbia.edu/tag/090U",
+          "https://stacks.math.columbia.edu/tag/0DW6",
+          "https://www.cambridge.org/core/journals/nagoya-mathematical-journal/article/note-on-gorenstein-rings-of-embedding-codimension-three/2358D766DFF4F850963B7D83E086B577"
+        ]
+      }
+    ],
+    "review_status": {
+      "common_pencil_horizontal_exceptional_budget": {
+        "scope": "The actual common-pencil semistable K3-path/conic-endpoint setting with the actual common polarization, arbitrary base-action pattern m=0,1,2 and possibly horizontal boundary-exceptional roots. No finite generated-group hypothesis, section, or descent of the given pencil through horizontal contractions is required.",
+        "new_conclusion": "The actual nef precursor has a_i*E_i=0, and its corrected vertical part has negative square at most 3060. Negative-definite Cauchy-Schwarz then gives P_i*C<=1611*F*C for every horizontal actual h_i-exceptional root, and P_i*E_i<=9+1611*F*E_i. With H=F*(E_1+E_2), r=lcm(1,...,20), T_m=8+12256*m, K=8*m+680*H and L=T_m+12240+1095480*H, the complete signed paired trace yields M<=34*L, G<=(1+r*K)*L, sum(P_i*U_i)<=2*L and sum(F*U_i)<=2*K. The new contact bound is Xi=J+18*K+2*H*L+9*H+1611*(2*K*H+H^2)+N_H, where J=(68+4*K)*L and N_H=36+min(2,H). Consequently the joint terminal half-b3 is at most C=68*L+3*J/2+Xi/2+259+76*r. The pinned whole-path formulas give h11<=41+(r+1)*34*L and h21<=C+(1+r*K)*L+21+(r*34*L/2)*Q, with Q=max_{0<=d<=r*34*L}Dprime_d+2+19*119. Setting H=0 recovers the previous vertical-contraction constants.",
+        "high_genus_uniform_subclasses": {
+          "locator": "HE37-HE44",
+          "hypothesis": "A smooth component Q of the reduced ramification divisor is fixed pointwise and has genus at least two. Setwise invariance or genus one does not suffice.",
+          "individual_conclusion": "Such an endpoint has trivial base action. Every actual exceptional root satisfies 0<=Q*C<=2, with the pointwise-fixed rational-root case handled separately by Q*C=0 although R*C=-2. The inequalities Q^2>=2 and F*Q<=4 give F*C<=4+sqrt(32)<10, hence the integral bound F*C<=9 and F*E_i<=171.",
+          "two_sided_conclusion": "If both endpoints have such a fixed component, then m=2 and H<=342. One may use K=232576, L=374690920 and M<=12739491280 in the general coefficient and source whole-path bounds.",
+          "one_sided_with_vertical_other": "If one endpoint has such a component and every exceptional curve of the other is vertical, then m is 1 or 2 and H<=171. A uniform choice uses m=2, K=116296, L=187363840 and M<=6370370560.",
+          "boundary": "A high-genus fixed component on only one side does not control horizontal exceptional degrees on the other side. These are absolute bounds within the explicitly stated actual source subclasses, not an unrestricted Calabi-Yau theorem."
+        },
+        "in_team_review_at_recording": "The root read the whole manuscript and its core coefficient, contact, terminal and whole-path derivations. mixed_pencil independently checked the pivotal HE14-HE18 precursor/null-root inequalities within the team and identified no gap. The root derived the high-genus corollary and trivial_pencil independently checked its three ramification-root cases, Cauchy-Schwarz bound and uniform-subclass conclusions before writing HE37-HE44. These are targeted in-team checks, not an external audit or formal proof.",
+        "independent_review_boundary": "The source actual allocation, exceptional-normal, ADE, conic discriminant, index, omitted-fiber, terminal Betti, point-contraction and semistable inputs retain their pending independent mathematical-review status. Independent review of the complete new result remains pending. Outside the stated high-genus or already vertical subclasses, H has not been bounded uniformly for all actual jointly polarized pairs; no universal K3 degeneration is constructed."
+      },
+      "common_pencil_horizontal_contraction_geometry": {
+        "scope": "Structural lemmas for a smooth complex K3 with a preserved primitive nef genus-one pencil, applied to the actual generically degree-two conic boundary factorization. Explicit examples are actual single conic caps and their marked boundary maps, not asserted paired semistable-path realizations.",
+        "new_conclusion": "The quotient of the specified pencil descends through the birational quotient contraction exactly when all actual boundary-exceptional curves are vertical. A horizontal curve with finite orbit forces the pencil-preserving automorphism group finite. Orthogonally projecting F off a negative-definite root configuration yields a nef class with square f-transpose*M^(-1)*f, which is positive if a root is horizontal, so the original square-zero pencil has not been retained. A smooth (2,3) K3 in P1 times P2 gives an actual smooth conic cap with nine horizontal exceptional sections, full correction D=2*E and F*D=18. Translation by sections on its rational elliptic quotient gives two actual marked boundary configurations with the same involution of order two but a union containing an intersection matrix with positive eigenvalue. For a second fixed preserved pencil F_r, translated actual exceptional roots have F_r*C_n=4*n^2-6*n+2, unbounded even while S, the involution, F_r and the conic base are fixed.",
+        "realization_boundary": "The translated pair is not claimed to arise with the source actual complementary allocations from one central ample polarization, to satisfy normal matching, or to be a smoothable K3 path. The unbounded quantity concerns a fixed specified pencil; the original base-change pencil remains available with small degree. No unboundedness of the minimum over all common pencils or counterexample to a Calabi-Yau Hodge bound is asserted.",
+        "in_team_review_at_recording": "The root read the entire geometry manuscript, including the descent, orbit-finiteness, projection and actual marked-cap constructions. The author supplied the derivations and primary elliptic-surface references. No separate completed external or full third-party mathematical audit of these constructions is claimed.",
+        "independent_review_boundary": "The precise actual-cap factorization and source normal/index framework retain their pending-review status. The elementary geometric deductions and explicit marked-cap examples await independent mathematical review. A finite full orbit still requires the separate negative-definite or singular negative-semidefinite condition for the previous orbit reductions; finite group and common pencil alone do not supply it."
+      },
+      "cubic_moment_algebra_quotient": {
+        "scope": "The actual full nonfibred minimum-selector ring with V>=730, tau nonzero, and fixed centered gauge and actual parameters. All first and second correction tensors are the source ones on the primary-zero locus. The t=1 fiber is used only after genuine integration.",
+        "new_conclusion": "For a chosen section j of rho and T_xi=L_xi composed with j, a flat graded third-order lift forces the new cubic symmetry beta(T(x,y),z)=beta(x,T(y,z)), in addition to the preceding beta*L(ker rho)=0. This makes rad(beta) a T-ideal. The explicit quartic fourth-moment identity is exactly the remaining associativity condition for the product x*y=tau^(-1)*beta(x,y)*1-Tbar(x,y) on C*1 plus C/rad(beta). The old cubic condition, the new cubic symmetry and this quartic identity construct a nonzero finite quotient of H_xi and hence a center; only the original q0 residual cubic obstruction remains. Rank(beta)<=1 makes associativity automatic. For genuine integration the quotient is the reduced algebra of the centers with nonzero local trace; the Euler element has reciprocal nonzero integer local traces as eigenvalues, bounded by the actual Artin character multiplicities. In rank one, the quadratic quotient e^2+alpha*e-b/tau has nonzero discriminant and integer nonzero weights c_plus/minus=tau/2*(1 plus/minus alpha/sqrt(alpha^2+4*b/tau)). Thus zero quotient multiplication with odd tau excludes integration, without smoothness or LCI assumptions. The ratio tau*alpha^2/b belongs to the explicit finite rational set determined by d congruent to tau modulo two, |d|<=n0+n1 and d different from plus/minus tau.",
+        "dimension_improvement": "If a fixed linear actual tangent space M and fixed N in C satisfy L_xi(ker rho) subset N, T_xi(N,C) subset N and beta_xi(N,C)=0 identically on M, then on M times N-perp every sextic row involving N vanishes. With d=dim(C/N), only d*(d+1)/2 center quadratics remain and no kappa term is needed. Therefore dim(M)>p_M+d*(d-1)/2+q0 suffices for a nonzero actual integrated tangent. A pointwise bound on rank(beta) is not substituted for these common-quotient identities, and the original q0 is retained.",
+        "in_team_review_at_recording": "The root read the full manuscript and key derivations. mixed_pencil independently checked within the team the third-moment radical ideal, the exact W/tau associator identity, genuine-integration semisimplicity and Euler spectrum, rank-one integral traces, and elimination of all N-containing sextic rows in the dimension count, with no identified mathematical gap. Two TeX formatting issues identified during review were corrected. The author checked all 47 unique equation labels and local links, all 81 basis-index associator identities in an exact rational example, and rank-one signs on positive and negative integer weight pairs. These checks are not formal proof verification.",
+        "independent_review_boundary": "A candidate Frobenius quotient is allowed to be nonreduced; only genuine integration forces semisimplicity. The moment conditions guarantee a center but do not remove the residual q0 obstruction. No actual nonzero family satisfying the fixed-N identities, necessary dimension inequality, q0 vanishing, or actual violating rank-one source direction is produced. The pinned weighted-ring inputs and complete-result external independent review remain pending; no absolute volume or unrestricted Hodge bound follows."
+      },
+      "cubic_lci_fixed_center_bound": {
+        "scope": "The same actual integrated cubic family and finite fixed center algebra, with tau nonzero. The local result applies to local complete intersections, including singular ones, and does not require all fixed centers to be smooth or all local traces positive.",
+        "new_conclusion": "At an LCI fixed center a, the two partial-variable/equation Koszul computations give c_a=chi_0*(1-zeta)^(e1+2-v1)*(1-zeta^2)^(e2+2-v2). Here chi_0 is zero when the number e0 of invariant equations exceeds the invariant ambient dimension v0, and equals the local fixed-scheme length ell_a when e0=v0. The actual invariant pairing makes c_a integral, hence c_a is 0, ell_a or -ell_a. If every nonzero-trace center is LCI, then |tau|<=length(H_xi)<=1+mu-s_xi. A violating trace/length inequality forces a non-LCI center with nonzero local trace. The four actual regular parameters and the perfect Artin pairing make its fourfold local ring Gorenstein; a non-LCI Gorenstein fourfold has embedding codimension at least three, hence tangent dimension at least seven. Thus it must satisfy rank(J_xi(a))<=N-7, yielding an explicit unit-ideal nonintegration certificate using the (N-6)-minors, with N<=6 treated separately. If H_xi is reduced and all nonzero-trace centers are LCI, then |tau|<=1+rank(beta_xi) and tau is congruent to 1+rank(beta_xi) modulo two.",
+        "in_team_review_at_recording": "The root derived and read the complete local calculation and its applications. trivial_pencil independently cross-reviewed the LCI argument within the team and found no gap. In particular the two Tor calculations use finite-dimensional homology, the excess invariant-equation Koszul cancellation is explicit, negative and zero local traces are retained, and the low-codimension Gorenstein argument is separated from the local character calculation. The root and provenance contributor opened the cited primary pages and checked their stated uses.",
+        "independent_review_boundary": "All actual-family dimension, regular-parameter, Gorenstein and trace assertions occur under the assumption of genuine integration. The unit-ideal tests are applied to specified primary-zero candidates by contradiction and do not assume their polynomial fibers flat. The source does not guarantee a violating inequality or exclude non-LCI canonical Gorenstein fixed centers. No actual violating candidate, nonzero integrated direction, absolute selector volume bound or unrestricted Hodge bound is supplied. Source and complete-result external independent review remain pending."
+      }
+    },
+    "batch_review_state": {
+      "root_core_review": "The root read all four manuscripts and their key derivations, including the new high-genus fixed-component corollary HE37-HE44.",
+      "completed_targeted_team_review": [
+        "mixed_pencil: HE14-HE18 precursor norm and actual horizontal exceptional-root test-degree estimates; no gap identified.",
+        "mixed_pencil: cubic-moment-algebra-quotient.md third/fourth moments, radical quotient, true semisimplicity and Euler spectrum, rank-one integer obstruction, and fixed-N dimension count; no gap identified.",
+        "trivial_pencil: cubic-lci-fixed-center-bound.md local character and resulting non-LCI/Jacobian argument; no gap identified.",
+        "trivial_pencil: root-derived high-genus fixed-component corollary HE37-HE44, including the separately handled pointwise-fixed rational-root case; no gap identified."
+      ],
+      "targeted_team_review_in_progress": [],
+      "primary_reference_check": "The five new primary pages were opened and their uses checked. Watanabe is Junzo Watanabe, Nagoya Math. J. 50 (1973), 227-232; the 2016 web posting is not its original publication date. Stacks 0DW6 and 090U are section tags containing Lemma 47.21.7 and Proposition 10.111.1, respectively. Schuett-Shioda arXiv:0907.0298v3 supplies translation and height facts only, not a paired-cap realization.",
+      "status_boundary": "These are completed targeted in-team checks. All source conclusions and complete new results remain subject to external independent mathematical review. No external audit, formal proof verification, or publication of this batch is claimed.",
+      "summary_consistency_review": "Completed by mixed_pencil: both ATTEMPT.md and output/result.md were compared with all four sixth-batch manuscripts. No formula or constant discrepancy was found, including the high-genus square-root sign, the 9/171/342 bounds, all terminal/whole-path constants, residual q0, the fixed-versus-optimized pencil scope, and actual single-cap versus paired-path scope. The root applied three wording clarifications: absolute trace, descent of the invariant base quotient, and explicit primary-zero/tau-nonzero plus old-radical/third-moment hypotheses in the pointwise moment tests. This is targeted in-team review, not an external audit or formal verification."
+    },
+    "reused_primary_reference_usage": [
+      {
+        "url": "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf",
+        "manuscript": [
+          "work/common-pencil-horizontal-exceptional-budget.md"
+        ],
+        "locator": "Chapter 11, Proposition 1.6 and Theorem 1.9.",
+        "use": "The numerical fiber kernel and Kodaira component/multiplicity statements underlying the vertical functional and finite ADE correction space. The new horizontal-null-root and high-genus fixed-curve estimates are derived in the manuscript."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/00JB",
+        "manuscript": [
+          "work/cubic-moment-algebra-quotient.md"
+        ],
+        "locator": "Lemma 10.53.6.",
+        "use": "Finite Artin decomposition used for characters of a nonzero finite center quotient and for the reduced product algebra of centers with nonzero actual local trace."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/00KD",
+        "manuscript": [
+          "work/cubic-moment-algebra-quotient.md"
+        ],
+        "locator": "Section 10.60, Lemma 10.60.12.",
+        "use": "Height estimate for the reduced d-variable homogeneous center incidence, preserving the actual p_M primary quadratics and q0 residual cubics."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/062D",
+        "manuscript": [
+          "work/cubic-lci-fixed-center-bound.md"
+        ],
+        "locator": "Section 15.31, Lemma 15.31.2.",
+        "use": "Regular-sequence Koszul resolutions in the two computations of the same equivariant Tor groups. The new local index formula and excess invariant-equation cancellation are proved in the manuscript."
+      }
+    ],
+    "companion_closure": [
+      {
+        "quantitative_budget": "work/common-pencil-horizontal-exceptional-budget.md",
+        "geometric_scope": "work/common-pencil-horizontal-contraction-geometry.md",
+        "relationship": "The budget now controls coefficient, genus, terminal and whole-path quantities in the single actual exceptional fiber-degree integer H, without assuming that the given pencil descends. The geometry note proves exactly when descent holds and gives actual marked-cap examples showing why arbitrary specified-pencil degrees cannot be deleted from the hypotheses. HE37-HE44 removes H as an unknown in the two explicitly stated high-genus fixed-component subclasses; it does not supply a universal common-pencil reduction."
+      },
+      {
+        "moment_algebra": "work/cubic-moment-algebra-quotient.md",
+        "local_complete_intersection": "work/cubic-lci-fixed-center-bound.md",
+        "relationship": "Both use the existing actual finite center algebra and integer local traces. The moment note adds constructive algebraic center conditions, fixed-quotient equation counts and integer spectral obstructions; the LCI note turns trace/length excess, and reduced-center parity failures, into a necessary non-LCI Gorenstein center of tangent dimension at least seven. These constraints neither construct an actual nonzero integrated class nor exclude every allowed singular center."
+      }
+    ],
+    "fixed_source_link_coverage": {
+      "unique_pinned_file_url_count": 7,
+      "per_manuscript_unique_pinned_file_url_count": {
+        "work/common-pencil-horizontal-exceptional-budget.md": 3,
+        "work/common-pencil-horizontal-contraction-geometry.md": 1,
+        "work/cubic-moment-algebra-quotient.md": 4,
+        "work/cubic-lci-fixed-center-bound.md": 2
+      },
+      "missing_url": [],
+      "fixed_source_unit_url": [
+        "https://github.com/ACACIA0047/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds"
+      ]
+    },
+    "primary_reference_link_coverage": {
+      "unique_direct_external_url_count": 9,
+      "per_manuscript_unique_direct_external_url_count": {
+        "work/common-pencil-horizontal-exceptional-budget.md": 1,
+        "work/common-pencil-horizontal-contraction-geometry.md": 1,
+        "work/cubic-moment-algebra-quotient.md": 2,
+        "work/cubic-lci-fixed-center-bound.md": 5
+      },
+      "missing_url": [],
+      "new_reference_url": [
+        "https://stacks.math.columbia.edu/tag/02JN",
+        "https://stacks.math.columbia.edu/tag/0DW6",
+        "https://stacks.math.columbia.edu/tag/090U",
+        "https://www.cambridge.org/core/journals/nagoya-mathematical-journal/article/note-on-gorenstein-rings-of-embedding-codimension-three/2358D766DFF4F850963B7D83E086B577",
+        "https://arxiv.org/html/0907.0298v3"
+      ]
+    },
+    "provenance_integrity_check": "All pre-existing top-level fields and historical objects are preserved, including fourth_batch, fourth_batch_extension, concurrent_integration and fifth_batch. All nineteen source records and all nineteen pre-existing primary-reference objects are unchanged; five new primary references are appended. Reuse of earlier references is recorded only inside sixth_batch. Every direct pinned file URL in the four new manuscripts is covered by the unchanged source records, every external reference URL is covered, and each local dependency path exists. The original top-level intake commit is preserved as historical metadata; this batch records its own previous publication and target-main intake separately. These checks verify artifact provenance and do not constitute mathematical verification.",
+    "original_problem_status": "Unresolved. The common-pencil geometric class now includes horizontal exceptional curves with an explicit H-dependent budget and absolute high-genus fixed-component subclasses. The weighted branch has new moment/associativity, effective-quotient and integer-spectrum tests, and a stronger non-LCI fixed-center obstruction. A uniform treatment of all actual common-pencil pairs, a global Calabi-Yau-to-K3-path reduction, and an actual nonzero integrated cubic direction or necessary dimension inequality remain unproved; no unrestricted Hodge or absolute selector-volume bound is claimed.",
+    "automated_and_arithmetic_check": {
+      "root_exact_check": "Using Fraction arithmetic, the root checked H=0 recovery of the fifth-batch terminal constant C=(204+64*m)*L+72*m+277+76*r for m=0,1,2; 680*1611=1095480; both H=342 and H=171 coefficient-table rows; r=lcm(1,...,20)=232792560; and 4+sqrt(32)<10 by exact comparison.",
+      "moment_author_check": "All 47 equation labels are unique, local links resolve, display delimiters match and no analogous missing TeX formatting-command escapes remain after the two reported fixes. In exact rational arithmetic, the author checked the associator/W sign in all 81 basis-index cases of a three-dimensional quotient example, and the rank-one weight and ratio identities for selected positive and negative integer weight pairs.",
+      "provenance_check": "JSON parses, the previous 21 top-level fields and all historical objects are preserved, the old 19 primary-reference objects and 19 source records are unchanged, and the four new manuscripts have complete fixed-source/external-reference coverage.",
+      "scope": "Finite arithmetic, local artifact checks and provenance consistency only; these are not a formal verification of the mathematical arguments."
+    }
   }
 }

@@ -4,14 +4,16 @@
 
 ## 结论
 
-本尝试从源单元提交 8fd695b4692cba500887221f9a827c61d0c0cb93 的未闭合项出发，经过五个连续批次得到以下推进：
+本尝试从源单元提交 8fd695b4692cba500887221f9a827c61d0c0cb93 的未闭合项出发，经过六个连续批次得到以下推进：
 
 1. 点或曲线 Mori 基底与 Picard 数一曲面基底的混合配对可闭合。因此在源项目的精确半稳定 K3 链框架内，每端的终端基底现在可为点、曲线或 Picard 数一曲面，任意组合。
 2. 高 Picard 数曲面基底在共同实际底映射情形可控；进一步，对合生成有限群且两收缩配置的完整群轨道并集负定时可控。最新证明已不要求两配置相同，并保留共同收缩中消失的判别式分量。对合无需交换，群阶自动不超过 $16$。
 3. 完整判别式 trace 约束排除所有非零齐次分配方向。对固定 K3、固定对合对及固定 trace 上界，预算无界必迫使两对合共同保持一个 genus-one 边界纤维化；此结论尚未跨变化的几何数据统一。
-4. 共同 genus-one pencil 在有限边界映射情形实际下降到终端 cap，其一般曲面纤维对有界。第五批统一双方在 pencil 底上双非平凡、混合、双平凡的全部作用：令平凡作用数为 $m$、$T_m=8+12256m$，有限边界下 $M\le34T_m,\ G\le(1+8m\iota)T_m$，并控制终端第三 Betti 数。允许例外曲线全部竖直的非有限边界时，把 $T_m$ 换成 $L_m=T_m+12240$ 即得到相应预算与终端拓扑界。无须 section、纤维不可约或对合群有限。第四批 $m=0$ 的精确结果 $b_3(W_i)=0$ 仍保留。
-5. 完整加权最小选择子截面环的权 $-3$ 在一个数值分支消失，在另一分支由三次常数和四次线性值检测。先前的完整三级障碍与有限移动中心关联簇，现在进一步受到三次必要张量 $\beta_\xi L_\xi|_{\ker\rho}=0$ 约束；非零局部迹固定中心数精确为 $1+\operatorname{rank}\beta_\xi$，光滑中心的局部迹恰为 $1$。因此可用中心代数和 Jacobian 秩降给出新的不可积分证书。全部论证仍保留实际全环及源 Francia／固定曲线情形，尚未产生非零可积解。
-6. 对一般高秩底项，只保留每端一个法类交数上界不足以控制分配质量。固定 K3 上有明确反例；该反例同时明确违反实际锥曲线判别式有效性，故没有构造目标 CY₃ 反例。
+4. 共同 genus-one pencil 的三种底作用、可约纤维和水平出现项已统一处理。第六批进一步允许水平例外边界收缩：质量、亏格、完整判别式与终端／整链拓扑仅额外依赖整数 $H=F(E_1+E_2)$。固定除子含亏格至少二分量的一端满足 $FE_i\le171$；双方均满足时 $H\le342$，得到新的绝对有界子类。无须 section、对合群有限或 pencil 经水平收缩下降。
+5. 实际光滑 cap $\mathbb P^1\times\mathbb P^2$ 的光滑 $(2,3)$ K3 边界确有九条水平例外 sections；变动标记可使一个固定给定共同 pencil 的例外次数无界，也可使两负定配置的并集含正方向。该例子仍有另一条低次数共同 pencil，且没有构造实际共同极化完整链，所以不排除有控制地选择 pencil 的路线。
+6. 完整加权最小选择子截面环的权 $-3$ 在一个数值分支消失，在另一分支由三次常数和四次线性值检测。第六批新增三阶矩对称和四阶矩结合条件，构造有限中心商；真正积分后该商必须半单且其局部迹满足有限整数谱。固定公共商条件还把充分维数比较降为 $\dim M>p_M+q_0+d(d-1)/2$，但尚未找到满足它的实际非零方向。
+7. 可积分三次类的 lci 固定中心局部迹只能是零或正负中心长度。因此 $|\tau|>\operatorname{length}H_\xi$ 强制非 lci 固定中心；Gorenstein 性进一步迫使该中心切空间维数至少七，并产生更强的有限 Jacobian 子式证书。没有把 canonical/Gorenstein 假设误当成排除非 lci 奇点的条件。
+8. 对一般高秩底项，只保留每端一个法类交数上界不足以控制分配质量。固定 K3 上有明确数值反例；该反例同时明确违反实际锥曲线判别式有效性，故没有构造目标 CY₃ 反例。
 
 **原题仍然未解决。** 新推导与源项目依赖在各证明稿中分开列示。源项目自述待独立复核的几何结论没有在本批次中自动升级为已独立验证定理。
 
@@ -20,6 +22,8 @@
 提交前发现同一尝试的第四批并行提交 [774b3dc177c691147aa91cbebe74a4fbbac6fd33](https://github.com/ACACIA0047/research-cache/commit/774b3dc177c691147aa91cbebe74a4fbbac6fd33)。本次在它之上合并：完整保留其三篇原稿和来源记录，接续其根质量缺口，并保留判别式质量及底作用群的补充结果。下文单列两组结果的关系，避免把原稿的历史未解项误读为当前缺口。
 
 上述第四批合并接续已发布于 [f29d2ee8f4a7aa18ac0b557721f770eedd51437e](https://github.com/ACACIA0047/research-cache/commit/f29d2ee8f4a7aa18ac0b557721f770eedd51437e)。第五批新增 [全部底作用预算](../work/common-pencil-all-actions-budget.md)、[相应终端拓扑](../work/common-pencil-all-actions-topology.md)、[竖直例外收缩推广](../work/common-pencil-vertical-contractions-all-actions.md) 和 [三次固定截面障碍](../work/cubic-fixed-section-obstruction.md)；所有此前稿件保留。
+
+第五批已发布于 [c4a69a0d7900bd731aca79290736e34ee744ac26](https://github.com/ACACIA0047/research-cache/commit/c4a69a0d7900bd731aca79290736e34ee744ac26)。第六批新增 [水平例外预算](../work/common-pencil-horizontal-exceptional-budget.md)、[实际水平收缩几何](../work/common-pencil-horizontal-contraction-geometry.md)、[矩代数商与整数谱](../work/cubic-moment-algebra-quotient.md) 和 [lci 固定中心障碍](../work/cubic-lci-fixed-center-bound.md)。下文保留此前各阶段结论，并单列这四项新推进。
 
 ## 原题与文献基线
 
@@ -579,6 +583,111 @@ $m=0$ 的既有较小终端常数仍可使用。
 
 上一批有限、奇异、负半定的完整例外根轨道配置所导出的共同 pencil，现在无论两个底作用如何都适用：正 kernel 向量给出不变 primitive nef 平方零类，所有例外根竖直，随后直接代入本定理。仍未覆盖水平例外曲线、无共同 pencil 的实际端点配对或未经其他约化的带正方向轨道配置，也没有构造所有 CY₃ 必备的 K3 退化链。
 
+### 第六批：水平例外收缩只留下一个次数参数
+
+在同一实际共同极化链中，允许 $h_i$ 的例外配置 $E_i$ 对共同 primitive pencil $F$ 含水平根。令
+\[
+H=F(E_1+E_2),\qquad
+K_{m,H}=8m+680H,\qquad
+L_{m,H}=12248+12256m+1095480H.
+\]
+[水平例外预算](../work/common-pencil-horizontal-exceptional-budget.md) 证明
+\[
+\boxed{M\le34L_{m,H},\qquad
+G\le(1+\iota K_{m,H})L_{m,H}.}
+\]
+系数下界仍用于原始 $c_\alpha\ge1/\iota$，不用于分配后可能任意小的 $\lambda_\alpha c_\alpha$。
+
+新的关键是实际底项满足 $b_iE_i=0$。将一个归一化 nef 前驱写成 $a_i=q_i+t_iF+v_i$，其中 $v_i$ 在竖直根空间内，nef 性使每个竖直根上的 $|v_iC|$ 至多一。逆 Cartan 行和界因而给出
+\[
+-v_i^2\le18\cdot170=3060.
+\]
+若 $C$ 是该端的水平例外根、$f=FC\ge1$，则 $a_iC=0$ 和负定正交空间的 Cauchy–Schwarz 不等式给出
+\[
+P_iC\le1532f+\sqrt{6120}\le1611f,
+\qquad P_i=q_i+2F.
+\]
+所以 $P_iE_i\le9+1611FE_i$；预算不再含一个独立的未知测试次数。实际底项为零时只更换辅助 nef 前驱，原来的 $b_i$ 与分配保持不变。
+
+保留 signed exceptional correction $D_i\le1360E_i$ 与完整判别式 $U_i=h_i^*\Delta_i$，两条能量不等式为
+\[
+FA+\tfrac12\sum_iFU_i\le K_{m,H},\qquad
+\sum_iP_iA_i+\tfrac12\sum_iP_iU_i\le L_{m,H}.
+\]
+第二式还舍去了非负的实际底项位移能量。这里没有把第一式误换成仅适用于竖直收缩的 $8m$。
+
+为记录终端拓扑的完整常数，缩写 $K=K_{m,H}$、$L=L_{m,H}$，置
+\[
+J=(68+4K)L,\qquad N_H=36+\min(2,H),
+\]
+\[
+\Xi=J+18K+2HL+9H+1611(2KH+H^2)+N_H.
+\]
+将判别式严格变换的约化拉回与全部 $E_i$ 合并，K3 归一化公式同时控制其奇点缺陷、亏格和收缩接触点，得到
+\[
+\sum_i|e(\Delta_i)|\le136L+2J+\Xi,\qquad
+\sum_i\#\operatorname{Sing}\Delta_i\le J+38.
+\]
+沿源终端纤维与 Betti 公式，
+\[
+\tfrac12\sum_i b_3(W_i)\le
+\mathcal C_{m,H}:=68L+\tfrac32J+\tfrac12\Xi+259+76\iota.
+\]
+令 $M_{m,H}=34L$、$G_{m,H}=(1+\iota K)L$，以及
+\[
+Q_{m,H}=\max_{0\le d\le\iota M_{m,H}}D'_d+2+19\cdot119.
+\]
+源 MMP／半稳定链公式给出
+\[
+\begin{aligned}
+h^{1,1}(X_t)&\le41+(\iota+1)M_{m,H},\\
+h^{2,1}(X_t)&\le\mathcal C_{m,H}+G_{m,H}+21+
+\tfrac{\iota M_{m,H}}2Q_{m,H}.
+\end{aligned}
+\]
+当 $H=0$ 时精确恢复第五批竖直收缩的常数；没有重新声称源常数 $D'_d$ 已被本批独立证明或数值计算。
+
+### 高亏格固定分量给出新的绝对子类
+
+若某端的固定除子 $R_i$ 含光滑亏格至少二的分量 $Q$，则 $Q^2\ge2$ 且 $Q$ nef。对该端任意例外根 $C$，有 $0\le QC\le2$：若 $C$ 逐点固定，它与另一固定分量 $Q$ 不交；若仅作为集合固定，其上两个固定点给出 $R_iC=2$；若被交换，负定性给出 $R_iC\le C\sigma_i(C)\le1$。逐点固定根虽有 $R_iC=-2$，不影响单独的 $QC=0$ 结论。
+
+$Q^2>0$ 迫使 $FQ>0$，故该端的 pencil 底作用必平凡，且 $FQ\le FR_i=4$。按 $Q$ 正交分解并使用 Hodge index，
+\[
+FC\le
+\frac{(FQ)(CQ)}{Q^2}+
+\sqrt{\frac{(FQ)^2}{Q^2}
+\left(2+\frac{(CQ)^2}{Q^2}\right)}
+\le4+\sqrt{32}<10.
+\]
+由于 $FC$ 为整数，每根至多九；每个负定例外配置至多十九根，故
+\[
+\boxed{FE_i\le171.}
+\]
+两侧都有这样的固定分量时 $m=2,H\le342$；一侧满足该条件、另一侧例外曲线全竖直时 $H\le171$。代入上一节即得这些实际子类的绝对整链界，而不要求其例外曲线本身竖直。
+
+### 水平收缩的实际例子与剩余几何条件
+
+[几何稿](../work/common-pencil-horizontal-contraction-geometry.md) 区分有限光滑商 $S\to\overline B$ 与其后的双有理映射 $g:\overline B\to B$，证明给定 pencil 的不变底商经 $g$ 下降，当且仅当全部实际例外曲线竖直；底作用非平凡时，其纤维拉回对应 $2F$。将水平根正交投影掉会产生 nef-big 类，不能继续当作原来的 isotropic pencil。另一方面，任何水平曲线若有有限的全对合群轨道，则该群有限；这仍不保证全部例外轨道负定。
+
+取两条光滑横截平面三次曲线 $A_3,C_3$，在
+\[
+W=\mathbb P^1\times\mathbb P^2,\qquad
+S=\{x^2A_3+y^2C_3=0\}
+\]
+得到实际光滑反典范 K3 边界。投影到 $\mathbb P^2$ 收缩九条 $(-2)$ sections。对原 $\mathbb P^1$ pencil 的纤维类 $F$，有 $FE=9$、$R=2F$，而完整迹的修正恰为
+\[
+D=2E,\qquad FD=18,\qquad Fn=9.
+\]
+因此水平修正项确实存在，不能由一般 conic cap 几何自动删去。
+
+选择一般三次 pencil，使其十二个奇异纤维均不可约；在光滑商 $\overline B=\operatorname{Bl}_9\mathbb P^2$ 上以 Mordell–Weil 平移改变同一 cap 的边界标记，可以得到两组各自负定的例外根，其中一对交数为 $2n^2-2$，对 $n\ge2$ 产生正方向。两覆盖对合仍相同，生成群仅二阶。
+
+进一步固定另一条 pencil $F_{\rm r}=\pi^*(\overline H-\overline E_1)$，其一般纤维是沿四点分歧的双覆盖 $\mathbb P^1$。对某条被平移的实际例外根 $C_n$，
+\[
+\boxed{F_{\rm r}C_n=4n^2-6n+2\longrightarrow\infty.}
+\]
+这说明固定给定 pencil 的 $H$ 不能仅由单 cap 条件统一控制。原来的共同 $F$ 仍对每端满足 $FE_i=9$，故该例子没有证明 $\min_F H$ 无界；也未构造满足实际共同极化及平滑条件的完整 paired path。对这些剩余类，需要从联合极化获得控制，或选择一个次数可控的共同 pencil。例子的固定分量均为亏格一，与上一节高亏格子类不冲突。
+
 ## 三次权切向
 
 本节回到截面环，$r$ 表示 $\dim R_1$，与前述 K3 指数无关。对源项目的实际非纤维化最小选择子，令
@@ -860,6 +969,138 @@ c_a=\frac{9}{(1-\zeta)^h(1-\zeta^2)^{4-h}},
 
 这些判据保留同一实际全环，并把部分剩余问题转为可计算的三次张量、有限中心代数及秩降条件。仍未算出某个实际源的非零可积方向或满足充分维数条件的数据；奇异固定截面也没有仅因 extension 为 canonical 或 Gorenstein 就被排除。原先 $27V\le V_4$ 的体积结论仍以获得非零可积分方向为前提。
 
+## 第六批：矩代数、有限整数谱与更小的积分计数
+
+### 三阶矩对称与四阶矩结合
+
+沿用实际中心规范；本节逐点检验均取主障碍为零的 $\xi\in K$ 且 $\tau\ne0$。记 $C=R_3/(R_1R_2)$、$\mu=\dim C$，固定 $\rho:E_6\to\operatorname{Sym}^2C$ 的线性截面 $j$，令
+\[
+T_\xi(x,y)=L_\xi(j(xy)),\qquad U_\xi=L_\xi(\ker\rho).
+\]
+[矩代数稿](../work/cubic-moment-algebra-quotient.md) 将上一批必要条件 $\beta_\xi(U_\xi,C)=0$ 扩充为新的三次条件
+\[
+\boxed{\beta_\xi(T_\xi(x,y),z)=\beta_\xi(x,T_\xi(y,z)).}
+\]
+它来自真实三阶平坦提升中 sextic 关系乘 cubic 后的扭曲迹，等价于第三矩完全对称。于是 $N_\xi=\operatorname{rad}\beta_\xi$ 对 $T_\xi$ 封闭，可定义商空间 $\overline C=C/N_\xi$ 上的乘法
+\[
+\mathscr A_\xi=\mathbb C\mathbf1\oplus\overline C,\qquad
+x*y=\tau^{-1}\overline\beta_\xi(x,y)\mathbf1-\overline T_\xi(x,y).
+\]
+令 $\lambda(\mathbf1)=\tau$、$\lambda(\overline C)=0$。其乘法配对为 $\operatorname{diag}(\tau,\overline\beta_\xi)$，已经非退化；结合性还需要
+\[
+\begin{aligned}
+\mathcal W_\xi(x,y,z,w)={}&
+\tau\bigl[\beta_\xi(T_\xi(x,y),T_\xi(z,w))-
+\beta_\xi(T_\xi(y,z),T_\xi(x,w))\bigr]\\
+&+\beta_\xi(x,y)\beta_\xi(z,w)-
+\beta_\xi(y,z)\beta_\xi(x,w)=0.
+\end{aligned}
+\]
+结合子的标量部分由第三矩对称消失；向量部分与 $w$ 的配对正是 $\mathcal W_\xi/\tau$。所以旧条件、第三矩对称及 $\mathcal W_\xi=0$ 足以构造有限中心代数 $H_\xi$ 的一个非零商，维数为 $1+\operatorname{rank}\beta_\xi$。这保证 center 存在并消去标量三级障碍，**原始 $q_0$ 个残余三次障碍仍需消失**。秩至多一时结合性自动成立。
+
+此处的候选 Frobenius 商允许非约化。仅在 $\xi$ 真正积分后，实际局部迹及满行秩的中心求值矩阵才进一步证明
+\[
+\mathscr A_\xi\simeq
+\mathbb C^{\{a:c_a\ne0\}}.
+\]
+所以半单性是额外的积分必要条件，并非从配对非退化直接推出。
+
+### 低秩矩的整数谱排除证书
+
+取 $\overline\beta$ 的一组基与逆矩阵 $(\beta^{ij})$，定义 Frobenius Euler 元
+\[
+\mathfrak e_\xi=
+\frac{k+1}{\tau}\mathbf1-
+\sum_{i,j}\beta^{ij}\overline T_\xi(e_i,e_j),
+\qquad k=\operatorname{rank}\beta_\xi.
+\]
+它满足 $\lambda(\mathfrak e_\xi b)=\operatorname{Tr}(m_b)$。真正积分后，其在非零迹中心 $a$ 上的值必须为 $1/c_a$。源 Artin 商的实际字符重数给出
+\[
+n_0=2V-2\dim R_1+6,\qquad
+n_1=n_2=V+\dim R_1-3,
+\]
+因而 $-n_1\le c_a\le n_0$ 且 $c_a\ne0$。得到有限的矩阵检验
+\[
+\boxed{\prod_{\substack{-n_1\le j\le n_0\\j\in\mathbb Z,\ j\ne0}}
+(I-j\,m_{\mathfrak e_\xi})=0.}
+\]
+在固定秩坐标片中，这些矩阵由实际 $L_\xi,\beta_\xi$ 计算，分母可用非零 Gram 子式清除。该检验失败即可否定积分，通过它仍不代替全部残余三级条件。
+
+秩一时，写 $\overline\beta(e,e)=b\ne0$、$\overline T(e,e)=\alpha e$，则
+\[
+\mathscr A_\xi=\mathbb C[e]/(e^2+\alpha e-b/\tau).
+\]
+积分必要求
+\[
+\alpha^2+4b/\tau\ne0,\qquad
+c_\pm=\frac{\tau}{2}
+\left(1\pm\frac{\alpha}{\sqrt{\alpha^2+4b/\tau}}\right)
+\in\mathbb Z\setminus\{0\}.
+\]
+特别是满足旧迹根条件且 $T(C,C)\subset\operatorname{rad}\beta$、$\operatorname{rank}\beta=1$、$\tau$ 为奇数时，不可积分。这个排除式无需假定中心光滑或 lci。更一般地，若 $d_0=c_+-c_-$，则
+\[
+\frac{\tau\alpha^2}{b}=
+\frac{4d_0^2}{\tau^2-d_0^2},\qquad
+d_0\equiv\tau\pmod2,\quad |d_0|\le n_0+n_1,\quad d_0\ne\pm\tau,
+\]
+故左侧只能属于一个由实际字符重数决定的有限有理集合。这里仍要求秩一候选满足旧迹根条件及第三矩对称；它们已通过 center 存在检验，因此整数谱失败说明残余三级障碍必非零。
+
+### 真正消除 sextic 方程的固定商
+
+设固定线性空间 $M\subset K$ 和固定 $N\subset C$ 对全部 $\xi\in M$ 满足
+\[
+L_\xi(\ker\rho)\subset N,\qquad
+T_\xi(N,C)\subset N,\qquad
+\beta_\xi(N,C)=0.
+\]
+第三式是在 $M$ 上核对实际二阶矩的固定二次延拓，不能任意替换主障碍为零处的矩。令 $d=\dim(C/N)$，在辅助中心 $a\in N^\perp$ 上，所有 $\ker\rho$ 方程以及所有含 $N$ 的二次 sextic 方程恒为零，真正只剩 $d(d+1)/2$ 条。纤维仍有限且长度至多 $d+1$，零切向上没有非零中心。
+
+若 $p_M$ 为主障碍二次式在 $M$ 上的张成维数，加入原始 $q_0$ 个残余三次条件后，
+\[
+\boxed{\dim M>p_M+q_0+\frac{d(d-1)}2
+\quad\Longrightarrow\quad M\text{ 内有非零可积分方向}.}
+\]
+这既减少辅助变量，也消除了相应的方程；与只限制中心空间而不减去任何 sextic rows 的旧计数不同。点态 $\operatorname{rank}\beta_\xi\le d$ 并不自动提供同一个固定 $N$。目前尚未在源实际全环中找到满足这些矩阵条件及维数不等式的非零族。
+
+## 第六批：从光滑中心障碍推进到非 lci 中心
+
+[lci 固定中心稿](../work/cubic-lci-fixed-center-bound.md) 保留同一真实积分族及 $\tau\ne0$。在固定中心 $a$ 处记局部中心长度为 $\ell_a$，实际参数 Artin 商的局部整数迹为 $c_a$。新结论是
+\[
+\boxed{X_\xi\text{ 在 }a\text{ 为 lci}
+\quad\Longrightarrow\quad c_a\in\{0,+\ell_a,-\ell_a\}.}
+\]
+证明在完备等变局部表示中把变量和正则方程按 $1,\zeta,\zeta^2$ 分解，再对同一组 Tor 作两次 Koszul 字符计算。令不变变量数为 $v_0$、不变方程数为 $e_0$，固定中心有限迫使 $e_0\ge v_0$。若严格大于，限制到不变变量后的 Koszul Euler 特征为零；若相等，它等于 $\ell_a$。其余非平凡特征因子的模长相消，结合实际 $c_a\in\mathbb Z$，得到上述三种可能。论证只对有限长度的 Koszul 同调取迹。
+
+因此若所有非零迹中心都是 lci，
+\[
+|\tau|\le\sum_{c_a\ne0}\ell_a
+\le\operatorname{length}H_\xi\le1+\mu-s_\xi.
+\]
+反之，
+\[
+\boxed{|\tau|>\operatorname{length}H_\xi}
+\]
+迫使一个非零迹、非 lci 中心。实际参数 Artin 商有完美配对，故为 Gorenstein；沿四个正则参数上升，实际四维局部环也为 Gorenstein。余维至多二的 Gorenstein 局部环为完全交，因此这个被迫出现的中心还必须满足
+\[
+\boxed{\dim T_aX_\xi\ge7.}
+\]
+这些基本代数输入已核对 Stacks 的 Cohen–Macaulay 参数判据、Gorenstein 正则元上升、Auslander–Buchsbaum 公式及 Watanabe 原文的余维二说明；稿内也给出了相应最小自由分解论证。
+
+令 $N_{\rm var}$ 为真实全环的变量数，$J_\xi(a)$ 为候选方程在中心处的 Jacobian。当 $N_{\rm var}\ge7$ 时，取其 $(N_{\rm var}-6)$ 阶子式理想 $D^{(6)}_\xi$。在主障碍为零及上述迹长度不等式下，
+\[
+\boxed{1\in(\Psi(\xi,a))+D^{(6)}_\xi
+\quad\Longrightarrow\quad \xi\text{ 不可积分}.}
+\]
+若 $N_{\rm var}\le6$，迹长度不等式本身已排除积分，无需定义负阶子式。这里仍只在反证的积分假设下赋予候选 $t=1$ 方程真实四维平坦纤维的含义。
+
+若 $H_\xi$ 约化，所有非零迹中心为 lci 还要求
+\[
+|\tau|\le1+\operatorname{rank}\beta_\xi,\qquad
+\tau\equiv1+\operatorname{rank}\beta_\xi\pmod2.
+\]
+这给出另一组触发上述秩降检验的条件。没有断言迹长度或奇偶性违反必在每个实际源发生，也没有用 canonical/Gorenstein 性排除一般非 lci 固定中心。
+
+
 ## 数值失败记录
 
 固定一个沿光滑 $(4,4)$ 曲线分歧的双覆盖
@@ -881,9 +1122,11 @@ M=2N,\qquad G=6N.
 
 [精确算术脚本](../script/check_identity.py) 使用标准库 Fraction，对总秩不超过 19 的全部 38 个不可约 ADE 类型检查逆 Cartan 矩阵非负性、逆矩阵恒等式和最大行和 170（在 $D_{19}$ 达到），从而复算 9691 与 12921。它还精确验证三次权 HN 下界的展开及 $V=730$ 时的正值。[输出](check.json) 不声称机器验证几何定理。
 
-五个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。第五批定向团队交叉核对了零底项分支、泛纤维不变 Picard 引理、根范数、原始分配系数的 genus 估计、非有限边界实际底项、signed trace、收缩接触点、终端常数及半负定轨道推论。加权新增稿的全家族有限自由性、全局不变 Frobenius 配对、双 Koszul 局部迹及求值矩阵秩计数也获交叉检查。四篇完整新稿均逐项读取；这些检查不等同于外部独立数学审查或形式化验证。
+六个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。第五批定向团队交叉核对了零底项分支、泛纤维不变 Picard 引理、根范数、原始分配系数的 genus 估计、非有限边界实际底项、signed trace、收缩接触点、终端常数及半负定轨道推论；加权稿的有限自由性、全局 Frobenius 配对、双 Koszul 局部迹及求值矩阵秩计数也获交叉检查。
 
-既有 Kodaira 表与 K3 纤维来源保持不变；本批新增的基本代数来源为 Stacks 062D、00NQ、0C0S 和 00TX，并核对了各自陈述与实际使用。所有外部定位及依赖范围保存在 provenance。提交前检查本目录内文件链接、来源固定提交、公式标记、历史元数据及路径范围；旧并行稿保持原样。
+第六批四篇完整新稿均逐项读取；定向团队复核覆盖水平例外根的 Cauchy–Schwarz 估计、零底项前驱、高亏格固定分量的三种局部情形、矩根的理想性、四次结合子、积分后的半单与整数谱、固定公共商的实际方程消失，以及 lci 双 Koszul Euler 特征、Gorenstein 上升和低余维结论。实际光滑 cap、两种 pencil 及平移例子的范围也逐项检查。这些是团队内的数学复核，不等同于外部独立审查或形式化验证；所有源证明的既有复核边界保留。
 
-下一步的几何工作集中在非竖直例外曲线，以及带正方向或尚未导出适用共同 pencil 的端点配置。共同 pencil 下三种底作用、可约纤维与水平出现项的预算已统一；pencil 向原退化／平滑的延拓仍未建立。加权工作则是计算真实切向的主障碍、$L_\xi$、$\beta_\xi$ 和三次迹张量，检验移动中心的维数比较，或用中心代数／Jacobian 取得实际不可积分证书；被迹与秩迫使的奇异固定截面仍需几何处置。更根本的全局缺口仍是：没有证明任意目标 CY₃ 必能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，更没有满足原题全部假设的无界 Hodge 序列。
+既有 Kodaira 表、K3 纤维及前五批基本代数来源保持不变。第六批新登记 Stacks 02JN、0DW6、090U，Watanabe 1973 年原文，以及 Schütt–Shioda 的 elliptic surface 综述；它们分别承担局部完全交代数事实与实际椭圆曲面的平移／高度公式。来源记录总数仍为十九个固定源文件，主参考总数增至二十四。全部定位及依赖范围见 provenance。提交前检查本目录内文件链接、来源固定提交、公式标记、历史元数据及路径范围；旧并行稿保持原样。
+
+下一步的几何工作是：在高亏格固定分量子类之外，从实际共同极化控制水平例外总次数，或选择次数可控的共同 pencil；另需处理未导出 pencil 的配对与未能归入适用收缩定理的正方向配置。原退化／平滑的 pencil 延拓仍未建立。加权工作则转为在真实切向中计算主障碍、$L_\xi,\beta_\xi$、矩代数及固定公共商，实际检验新的充分维数比较、整数谱或更强 Jacobian 证书；非 lci 固定截面的几何排除仍未解决。更根本的全局缺口仍是：没有证明任意目标 CY₃ 必能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，更没有满足原题全部假设的无界 Hodge 序列。
 
