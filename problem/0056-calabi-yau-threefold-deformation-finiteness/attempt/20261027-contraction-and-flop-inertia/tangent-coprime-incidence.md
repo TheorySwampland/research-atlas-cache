@@ -54,7 +54,7 @@ b=h^0(B,\mathcal O_B)\le49,\quad L^3\le98.}
 
 No normality assumption on the ambient tangent graph along the exceptional surface is made. This is stronger than the previous divisibility test, which only bounded \(d\) when the graph was normal there.
 
-The case \(d=1\) is already bounded/fibered because \(C\) is geometrically integral. Especially useful instances of (CI4) are \(d=2\) with any odd \(r_D\ge3\), \(d=3\) with \(r_D\ge2\) coprime to 3, and \(d\ge4\) with even \(r_D=1\) replaced by any \(r_D\) coprime to \(d\), including \(r_D=1\).
+The case \(d=1\) is already bounded/fibered because \(C\) is geometrically integral. Especially useful instances of (CI4) are \(d=2\) with any odd \(r_D\ge3\), \(d=3\) with \(r_D\ge2\) coprime to 3, and \(d\ge4\) with any \(r_D\) coprime to \(d\), including \(r_D=1\).
 
 ## Proof: the two function fields
 
