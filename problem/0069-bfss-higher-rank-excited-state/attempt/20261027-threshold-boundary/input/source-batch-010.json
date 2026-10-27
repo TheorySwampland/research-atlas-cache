@@ -1,0 +1,53 @@
+{
+  "date": "2026-10-28",
+  "cache_batch": 10,
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "source_batch": 108,
+  "previous_attempt_commit": "bf2338ae376af55a86085c033bdac87e53348bc6",
+  "initial_cache_main": "9f39128fbd7b0e19243e684234d658e0bf081d9b",
+  "previous_attempt_entry_blob": "81935bdac9aed281177613e2be0ba2afa849083b",
+  "canonical_input": [
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex",
+      "blob_sha": "23c3fbec0333dfa2ad593fafeb3d5e6c03f1e879",
+      "use": "Canonical physical charge formula, exact square and common closed domain. No ground-state existence conclusion used."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/superspin-route.md",
+      "blob_sha": "351ba7ee6fbcf974e8dbe3bb32f3e9675fd11fdd",
+      "use": "Bounded normalized Clifford action and exact superspin factorization, restated and used algebraically."
+    }
+  ],
+  "separate_conditional_dynamical_input": [
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md",
+      "blob_sha": "ed02f1dc3c66b475391d1309ab0cb24dd0d7ba9a",
+      "use": "Equation (11a), qualitative full-operator SU(3) superspin essential threshold. Not numerically quantified or independently re-audited. Equation (11) is not substituted."
+    }
+  ],
+  "cache_dependency": [
+    {"path": "work/complete-charge-matching.md", "blob_sha": "4e20b153050052253ca6697cdcc60b1a5f884ac4"},
+    {"path": "work/multiplet-binding-certificate.md", "blob_sha": "cd269329d22cce44779646c709475cc937dc620b"},
+    {"path": "work/charge-occupation-localization.md", "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455"},
+    {"path": "work/hermite-full-residual.md", "blob_sha": "e99c52859461b744fd687bb2045c1d6cc5d232d8"}
+  ],
+  "primary_background": [
+    {
+      "author": "D. S. Shirokov",
+      "title": "Method of averaging in Clifford algebras",
+      "url": "https://arxiv.org/abs/1412.0246",
+      "use": "Established Clifford conjugation averaging and projection background; Theorem 5.1. The required even-character identity is independently derived in the new note."
+    }
+  ],
+  "new_proof_blob": {
+    "work/local-superspin-filter.md": "368652075a0ce2163aba351ff052c42dd46b18b8",
+    "work/filtered-binding-form.md": "e487e2c18e30cb482e8818e924efe608871b54e4",
+    "output/batch-010.md": "71da21517e9bb52635784b9c5d120efecffd4c04"
+  },
+  "validation": "Internal analytic checks of polynomial and even-Reynolds identities, domains, symmetry, full output, Gram errors and spectral-moment cost. No examples, numerical script, diagonalization, formal verification or independent audit.",
+  "open": "No actual subthreshold filtered trial, numerical full-operator sector threshold, new higher-rank eigenvalue or original-problem resolution.",
+  "branch_cleanup": "No new branch created. Previous eight-branch deletion remains pending; no deletion performed."
+}
