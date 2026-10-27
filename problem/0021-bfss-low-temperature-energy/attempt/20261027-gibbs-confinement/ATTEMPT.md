@@ -1,9 +1,9 @@
-# BFSS 非消失局部带荷权重与投影能量约束
+# BFSS 保留 Gauss 约束的带荷有效算符
 
 **目标：** 判定 [题面](../../problem.md) 中完整 singlet 能量的顺序极限与 \(t^{14/5}\) 精确系数命题。  
-**路线：** 在固定广延 Fock 窗口内，用精确局部 Haar 二阶矩控制混合四次相互作用，估计真正的跨局部 singlet 扇区耦合，再约束全局 Gauss 投影的 Gram 与能量。  
-**状态：** 第九批解析推导完成；原题仍未解决，新证明尚未经独立复核。  
-**当前结论：** 上一批随秩消失的 \(O(M^{-2})\) 必要带荷权重，已提升为固定倍数、固定 Fock 窗口中的正的秩一致下界；并得到能量过滤 Gram 的严格收缩及一族联合 Gram／能量下界。成功扩秩所需的能量上界、Gram 核热控制与熵比较仍缺失。
+**路线：** 在固定广延 Fock 窗口内，用只作用于目标非 singlet 的有限罚项处理不对易投影，再作 Schur 消元，保留局部带荷、自能及内积修正。  
+**状态：** 第十批解析推导完成；原题仍未解决，新证明尚未经独立复核。  
+**当前结论：** 构造了正的带荷有效算符，获得保留重数、误差为能量密度二阶的低能谱比较；其低能子空间上的真正 Gauss 重建具有显式正 Gram 下界和能量上界。高阶单调算符铅笔可将谱误差降为几何秩可求和。结果仍是同一目标秩内的归约，尚未给出所需的跨秩能量／熵放大。
 
 开始日期：2026-10-27（Asia/Shanghai）。本批日期：2026-10-28。
 
@@ -14,118 +14,99 @@
 \lim_{t\downarrow0}\frac{e(t)}{t^{14/5}}
 =\frac9{14}\,4^{13/5}15^{2/5}\left(\frac\pi7\right)^{14/5}.
 \]
-本文的“局部带荷”相对于 tensor-color 源副本的各自 gauge action；目标态仍可严格满足原 \(SU(M)\) Gauss 约束。辅助构造的屏障不是原题反例。
+辅助罚项在原物理 singlet 空间上严格为零，不改变题面能量零点。它的 ambient 热迹没有被当作原题热迹。
 
-本批起始读取缓存 main 为 `bf2338ae376af55a86085c033bdac87e53348bc6`，本尝试入口及第八批证明仍与 `f218fb57c3e82ecbdaa6a93b12f54524a43033a3` 一致。源 main 读取为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。直接接续第八批的局部 singlet 能隙、带荷预算，以及第六批的高 Fock 尾与固定窗口热力学逼近。
+本批起始读取缓存 main 为 `b8533c13a918ae3f9b629ea688f44d1ff957421c`，远端本尝试已推进至第九批；不从对话中较早的第七批重复开始。[第九批完整入口](https://github.com/ACACIA0047/research-cache/blob/b8533c13a918ae3f9b629ea688f44d1ff957421c/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前的常数、量词、来源与索引。提交前读取 `a8280b26460ecfacf949439fa66c53cbcd6ff647`，入口 blob 仍为 `55045fc720e0249b766aeb161be7b23f48cd078d`。源 main 再次核对为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。
 
-前八批提交依次为 `df64c7a`、`a04c5fa`、`9df9425`、`f62d90a`、`0e38ab2`、`c6b75e1`、`d4fa3e9`、`f218fb5`。[第八批完整入口](https://github.com/ACACIA0047/research-cache/blob/f218fb57c3e82ecbdaa6a93b12f54524a43033a3/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前常数、量词、来源与索引；全部旧证明文件继续保留。只修改本尝试目录。
+直接接续第八批的 [局部 singlet 能隙](work/local-singlet-tensor-gap.md)、第九批的 [广延跨扇区耦合](work/local-singlet-offdiagonal.md) 和 [带荷／Gram 约束](work/charged-low-energy-gram.md)。完整谱传递仅另外采用第六批 [高玻色数谱尾](work/high-number-spectral-tail.md)。本批不修改题面、源仓库、其它问题或旧证明文件。
 
-## 第九批：真正跨扇区耦合只有广延阶
+## 第十批：先保留真正 Gauss 约束，再消元
 
-令 \(M=qn\)、\(n,q\ge2\)，保持第八批的 tensor-color 坐标映射及局部源 singlet 投影 \(P\)。令 \(\mathsf P_L\) 为目标频率一玻色总数不超过 \(L=\lceil KM^2\rceil\) 的投影，\(K\ge1\)，并在完整 ambient 有限空间中定义
+固定 \(M=qn\)、\(n,q\ge2\)，在 \(L=\lceil KM^2\rceil\) 的完整 ambient Fock 窗口内，写
 \[
-K_L=\mathsf P_L H_{M,m}^{\rm amb}\mathsf P_L,
-\qquad Q=1-P.
+h=M^{-2}\mathsf P_L H_{M,m}^{\rm amb}\mathsf P_L,
+\qquad \Pi=\Pi_M^s,
+\qquad P=\text{局部源 singlet 的乘积投影},\quad Q=1-P.
 \]
-\(P\) 与数截断对易，但不与原 Hamiltonian 对易。
-
-粗略的 \(\|K_L\|=O(M^3)\) 含有很大的同副本四次势，而这些项本身不改变局部 singlet 支持。本批将其精确分离，用局部 Haar 二阶矩证明任意非单标签的四次迹满足
+既有输入为 \(h\ge0\)、\([h,\Pi]=0\)、\(PhP\ge\kappa_qP\) 和 \(\|QhP\|\le\Lambda_{q,K}\)。其中 \(P\) 不必与 \(\Pi\) 对易。令
 \[
-\left\|\operatorname{Tr}_n(A_1^{U}A_2^{U}A_3^{U}A_4^{U})\right\|_{L^2(d\mathbf U)}
-\le\frac{\sqrt{7/3}}n\prod_{j=1}^4\|A_j\|_{\rm HS}.
+h_\sharp=h+\kappa_q(1-\Pi).
 \]
-同标签矩阵使用同一个 Haar 旋转；不同源标签独立。证明覆盖三加一、二加二及其它标签分配，保留三源同标签加一辅助项的精确迹抵消。
-
-局部物理波函数的点态费米范数在这些旋转下不变，故上述轨道平均可转成实际算符列估计，而不假设物理态随机或副本独立。结果为
+则 \([0,\kappa_q)\) 内的谱恰好是原物理有限窗口谱；全部目标非 singlet 谱被排除在该区间外。相对于 \(P\oplus Q\) 写
 \[
-\boxed{\|QK_LP\|\le\Lambda_{q,K}M^2,\qquad m\ge0,}
+h_\sharp=\begin{pmatrix}A&B^*\\B&C\end{pmatrix},\qquad A\ge\kappa_qI.
 \]
+因此低能物理本征问题与
 \[
-\Lambda_{q,K}=144q^2(q^2+1)^4(2K+10)^2+8\sqrt{K+5}.
+F(x)=C-xI-B(A-xI)^{-1}B^*
 \]
-常数未优化，对辅助正交基一致。该式只约束非对角块，**没有**声称整个 \(K_L\) 的范数也是 \(O(M^2)\)。质量项与 \(P\) 对易，因此非对角界不损失逆质量常数。证明见 [local-singlet-offdiagonal.md](work/local-singlet-offdiagonal.md)。
+的零空间精确等价，并可恢复真正的目标 singlet 本征向量。这一步没有给 \(Q\) 错加一个未经证明的目标 gauge action。
 
-## 第九批：非消失带荷概率与边缘态距离
+## 第十批：正的有效 Hamiltonian 与物理重建
 
-沿用第八批明确的局部能隙
+记 \(\kappa=\kappa_q\)，定义
 \[
-PK_LP\succeq\kappa_qM^2P,
-\qquad
-\kappa_q=\frac{27}{4}e^{-6}(1-q^{-2})q^{-4/3}>0.
+D=C-BA^{-1}B^*,\qquad Z=I+BA^{-2}B^*,\qquad
+h_{\rm eff}=Z^{-1/2}DZ^{-1/2}\ge0.
 \]
-对任意 \(0<a<\kappa_q\)，写
+\(Z\) 是内积修正，不是配分函数。由 \(\|Q\Pi P\|\le1/2\) 得到
 \[
-d_a=\Lambda_{q,K}^2/a,
-\qquad c_a=\kappa_q-a+d_a.
+I\le Z\le\left[1+\frac{(\Lambda_{q,K}+\kappa/2)^2}{\kappa^2}\right]I.
 \]
-完整 Hamiltonian 的正性与新非对角估计给出
+固定 \(q,K\) 后，该条件数不随 \(n,m\) 增长；但没有证明 \(Z\to I\)，不能删除它或自能项。
+
+按重数排列物理有限窗口能级密度 \(e_j\) 与有效能级 \(t_j\)，对每个 \(e_j<\kappa\) 有
 \[
-\boxed{M^{-2}K_L\succeq c_aP-d_aI.}
+\boxed{e_j\le t_j\le\frac{\kappa e_j}{\kappa-e_j},
+\qquad0\le t_j-e_j\le\frac{e_j^2}{\kappa-e_j}.}
 \]
-因此任意有限窗口态 \(\tau\)，只要其实际能量密度不超过 \(e<\kappa_q\)，就满足
+该误差不乘低能态数，不要求低能级之间有谱隙，也不要求跨扇区耦合小。
+
+令 \(E=\mathbf1_{[0,e]}(h_{\rm eff})\)、\(e<\kappa\)，并用静态图等距映射
 \[
-\boxed{
-\operatorname{Tr}[(1-P)\tau]\ge\delta_{q,K}(e),
-\qquad
-\delta_{q,K}(e)=
-\frac{(\kappa_q-e)^2}{\kappa_q^2-e^2+4\Lambda_{q,K}^2}>0.
-}
+U_0=\begin{pmatrix}-A^{-1}B^*\\I\end{pmatrix}Z^{-1/2}.
 \]
-这不是 \(O(M^{-2})\) 的下界，而是在固定 \(q,K,e\) 后不随源秩 \(n\) 消失的正数。允许任意副本相关及任意辅助态；它不表示宏观颜色自由度比例或广延 Casimir 已有下界。
-
-若 \(\tau_\mu\) 为各源边缘态，则对任意各自支持于物理 singlet 的比较态 \(\sigma_\mu\)，还有
+真正的 Gauss Gram 满足
 \[
-\sum_{\mu=0}^{q^2-1}\|\tau_\mu-\sigma_\mu\|_1\ge2\delta_{q,K}(e).
+\boxed{G_E=EU_0^*\Pi U_0E\ge(1-e/\kappa)I_E.}
 \]
-故不仅精确保持局部 singlet 支持不够，低能目标态也不能使所有源边缘态同时在迹范数中逼近这类支持。
-
-## 第九批：能量过滤与联合 Gram 约束
-
-令 \(\Pi=\Pi_M^s\) 是真正的目标 Gauss 投影。对任意局部 singlet 等距嵌入 \(J\)，能量过滤 Gram 满足
+因此无须丢弃核，即可构造物理等距映射
 \[
-\boxed{
-J^*\Pi\mathbf1_{[0,eM^2]}(K_L)\Pi J
-\preceq(1-\delta_{q,K}(e))I,
-\qquad e<\kappa_q.
-}
+V_E=\Pi U_0E G_E^{-1/2},\qquad
+V_E^*hV_E\le h_{\rm eff}|_E+\frac{e^2}{\kappa-e}I_E.
 \]
-这是整个低能子空间的算符估计，不损失本征态数。未过滤的 \(J^*\Pi J\) 不必满足这个收缩界。
+它严格保留任意源密度矩阵的熵。这里的源是带有自能修正的目标有效低能空间，并不是 \(q^2\) 个秩 \(n\) Gibbs 副本。故该上界与 Gram 下界没有解决原乘法扩秩的熵来源问题，也不声称旧局部 singlet 嵌入的 Gram 已获得下界。
 
-对此前待控制的真实 Gram 与能量矩阵
+完整推导见 [gauss-penalized-schur-reduction.md](work/gauss-penalized-schur-reduction.md)。
+
+## 第十批：高阶谱精度与态数渐近的保持
+
+取
 \[
-G=J^*\Pi J,\qquad A=J^*\Pi K_L\Pi J,
+F_p(x)=C-xI-\sum_{r=0}^{p}x^rBA^{-(r+1)}B^*,\qquad p\ge1.
 \]
-极分解及 \(P\succeq JJ^*\) 给出本批的一侧联合形式估计
+其 \(Z\)-归一化形式严格单调下降。按重数排序的非负零点 \(t_j^{(p)}\) 满足
 \[
-\boxed{A\succeq M^2(c_aG^2-d_aG),\qquad0<a<\kappa_q.}
+\boxed{0\le t_j^{(p)}-e_j\le
+\frac{e_j^2}{\kappa-e_j}\left(\frac{e_j}{\kappa}\right)^{p-1},
+\qquad e_j<\kappa.}
 \]
-等价地，在 \((\ker G)^\perp\) 上，传输 Hamiltonian 为
-\(\widetilde H=G^{-1/2}AG^{-1/2}\)，且
-\(M^{-2}\widetilde H\succeq c_aG-d_aI\)。若投影后的某个传输态能量密度不超过 \(e<\kappa_q\)，其原源态的 Gram 期望至多为 \(1-\delta_{q,K}(e)\)。
+在固定 \(e_*<\kappa\) 的窗口，取 \(p=O(\log M)\) 可达到任意指定的 \(O(M^{-r})\) 能量密度误差，\(r>0\)；误差沿几何秩序列可求和。\(p>1\) 时这只是非线性谱证书，未将其冒充普通 Hamiltonian 的 Gibbs 态。
 
-这些是**下界及必要条件**。所需的上界
-\[
-A\preceq G^{1/2}(H_{\rm ref}+o(M^2))G^{1/2}
-\]
-仍未证明；Gram 核的热权重及熵增益也没有闭合。固定的投影概率损失只产生有界对数成本，本身不能排除热力学有效的后选择。证明见 [charged-low-energy-gram.md](work/charged-low-energy-gram.md)。
+利用第六批固定正质量 Fock 谱逼近，以上比较进一步适用于原完整物理低能谱，另加 \(e^{-cM^{3/2}}\) 型误差。由保留重数的计数夹逼，证明了一个条件等价：沿 \(M=qn\) 先取秩、再去质量的累计态数熵，若具有共同渐近 \(D_0x^\alpha\)，则原模型与有效模型具有相同 \(\alpha,D_0\)，反向亦然。证明保留能量阈值的左右缓冲，不假设极限熵在固定能量处连续。
 
-## 完整谱与实际热态的适用范围
+候选能量律的微正则指数为 \(9/14\)，候选态数系数为 \((14/9)C_{\rm target}^{5/14}\)。**本批只证明有效归约不会改变已建立的此类渐近，没有证明该渐近本身、系数数值或所需的系综极限。** 详见 [charged-effective-counting.md](work/charged-effective-counting.md)。
 
-利用第六批的保留重数谱传输，对每个固定 \(0<m\le1\)、固定 \(q\) 和 \(e<\kappa_q\)，可取充分大的固定 \(K(m,e)\)，使原完整物理低能谱投影 \(S_e\) 满足
-\[
-S_ePS_e\preceq
-[1-\delta_{q,K}(e)+Ce^{-cM^{3/2}}]S_e.
-\]
-不假定该低能窗口非空，也不假定其内部有谱隙。这一谱结论不依赖长篇热覆盖或 dilute-block 下界。
+## 证据边界
 
-对固定正质量、紧正逆温区间，第六批的实际 Gibbs 逼近同样将带荷下界传递回原热态；它是原能量密度低于 \(\kappa_q\) 时的定量结论，不先假定平面极限存在。只有进一步将小能量条件落实到指定低温、小质量区域时，才沿用此前明确注明的广延热上界与 dilute-block 下界。该可选应用保留先固定温度及小正质量、再取 \(M=qn\to\infty\) 的量词。
+本批为解析推导，未新增算例、数值校准、参数扫描或旧脚本重跑。Schur／Feshbach 方法为已有工具；正文注明 Griesemer–Hasler 及 Dusson–Sigal–Stamm 的 primary-source 文献，并自含给出所需块合同、余项、计数与极分解证明。第八、九批算符输入及第六批完整谱逼近保持其既有证据等级，未在本批重新认证。
 
-有限窗口算符界允许 \(m=0\)，但完整谱与 Gibbs 传递要求固定正质量；截断系数及最终带荷常数不一致于 \(m\downarrow0\)。
+新有限窗口结论允许 \(m=0\)；完整谱传递要求固定 \(0<m\le1\)，其 cutoff 不一致于零质量。全部新结论不需要长篇广延热覆盖或 dilute-block 下界。未使用子智能体独立复核，未作形式验证。
 
-## 证据边界与剩余目标
+## 保留结果与剩余目标
 
-本批为解析推导，未新增算例、数值校准、参数扫描或旧脚本重跑。Haar 二阶矩有自含 Schur 平均证明，标准来源为 Collins–Sniady 的 Haar 积分论文；新正文逐项标明继承的局部能隙、Fock 谱传输及可选热输入。未使用子智能体独立复核，未作形式验证。
+前九批全部仍有效的结果、证明文件、量词及来源边界保留；完整旧索引见上方固定版本入口。本批从必要带荷概率与一侧 Gram 约束，推进到一个明确允许局部带荷、能重建真正 singlet 低能态的有效谱问题。
 
-前八批所有仍有效的结论、来源等级与质量范围保留。当前核心仍是允许必要局部带荷成分的真正秩传输：控制 Gauss 投影后的能量上界、核热权重和熵，而不只是获得一个非零的投影成功率。
+下一关键量是跨秩的联合比较：\(C-BA^{-1}B^*\)、\(I+BA^{-2}B^*\) 及更高逆矩，连同正确的熵放大。真正目标 Gauss 投影仍包含在这些块中，没有被计算出来。有效模型仍依赖目标秩的完整相互作用，其维数也未获高效算法界。
 
-固定小正质量的全序列大秩能量极限、随后的零质量能量极限，以及 \(t^{14/5}\) 渐近和精确系数，均未由本批证明。
+构造目前只在 \(M=qn\) 的固定倍数序列上使用 tensor 分解；不能把这种子序列的谱归约直接当作所有整数秩的极限证明。固定小正质量下完整序列的大秩能量极限、随后的零质量能量极限，以及 \(t^{14/5}\) 渐近和精确系数，均仍未闭合。
