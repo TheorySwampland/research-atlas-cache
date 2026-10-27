@@ -1,0 +1,376 @@
+{
+  "scope": "exact finite algebraic certificate; no VOA realization asserted",
+  "verified_count": 42,
+  "result": [
+    {
+      "id": "selected-cancellation",
+      "kind": "all_order",
+      "verified": true,
+      "exponent": 0,
+      "claim": "uniform source witness u/g at all orders"
+    },
+    {
+      "id": "selected-exponent-two",
+      "kind": "all_order",
+      "verified": true,
+      "exponent": 2,
+      "claim": "uniform source witness u/g at all orders"
+    },
+    {
+      "id": "selected-exponent-two-lower-bound",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 1,
+      "jet_length": 1,
+      "modulus_exponent": 2,
+      "target_residue_valuation": 1,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "unit-formal-denominator",
+      "kind": "all_order",
+      "verified": true,
+      "exponent": 2,
+      "claim": "uniform source witness u/g at all orders"
+    },
+    {
+      "id": "unit-formal-denominator-lower-bound",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 1,
+      "jet_length": 1,
+      "modulus_exponent": 2,
+      "target_residue_valuation": 1,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "retained-source-row",
+      "kind": "all_order",
+      "verified": true,
+      "exponent": 1,
+      "claim": "uniform source witness u/g at all orders"
+    },
+    {
+      "id": "retained-source-row-lower-bound",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 0,
+      "jet_length": 1,
+      "modulus_exponent": 1,
+      "target_residue_valuation": 0,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "fractional-original-source",
+      "kind": "all_order",
+      "verified": true,
+      "exponent": 2,
+      "claim": "uniform source witness u/g at all orders"
+    },
+    {
+      "id": "unbounded-local-root-p2",
+      "kind": "local_root_obstruction",
+      "verified": true,
+      "point": "-2",
+      "target_value": "1",
+      "claim": "no uniform scalar at any exponent for this fixed presentation"
+    },
+    {
+      "id": "finite-jet-p2-n1",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 1,
+      "jet_length": 1,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p2-n1",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 0,
+      "jet_length": 1,
+      "modulus_exponent": 1,
+      "target_residue_valuation": 0,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p2-n2",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 2,
+      "jet_length": 2,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p2-n2",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 1,
+      "jet_length": 2,
+      "modulus_exponent": 2,
+      "target_residue_valuation": 1,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p2-n3",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 3,
+      "jet_length": 3,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p2-n3",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 2,
+      "jet_length": 3,
+      "modulus_exponent": 3,
+      "target_residue_valuation": 2,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p2-n4",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 4,
+      "jet_length": 4,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p2-n4",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 3,
+      "jet_length": 4,
+      "modulus_exponent": 4,
+      "target_residue_valuation": 3,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p2-n5",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 5,
+      "jet_length": 5,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p2-n5",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 4,
+      "jet_length": 5,
+      "modulus_exponent": 5,
+      "target_residue_valuation": 4,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p2-n6",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 6,
+      "jet_length": 6,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p2-n6",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 5,
+      "jet_length": 6,
+      "modulus_exponent": 6,
+      "target_residue_valuation": 5,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p2-n7",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 7,
+      "jet_length": 7,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p2-n7",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 6,
+      "jet_length": 7,
+      "modulus_exponent": 7,
+      "target_residue_valuation": 6,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p2-n8",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 8,
+      "jet_length": 8,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p2-n8",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 7,
+      "jet_length": 8,
+      "modulus_exponent": 8,
+      "target_residue_valuation": 7,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "unbounded-local-root-p3",
+      "kind": "local_root_obstruction",
+      "verified": true,
+      "point": "-3",
+      "target_value": "1",
+      "claim": "no uniform scalar at any exponent for this fixed presentation"
+    },
+    {
+      "id": "finite-jet-p3-n1",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 1,
+      "jet_length": 1,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p3-n1",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 0,
+      "jet_length": 1,
+      "modulus_exponent": 1,
+      "target_residue_valuation": 0,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p3-n2",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 2,
+      "jet_length": 2,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p3-n2",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 1,
+      "jet_length": 2,
+      "modulus_exponent": 2,
+      "target_residue_valuation": 1,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p3-n3",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 3,
+      "jet_length": 3,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p3-n3",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 2,
+      "jet_length": 3,
+      "modulus_exponent": 3,
+      "target_residue_valuation": 2,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p3-n4",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 4,
+      "jet_length": 4,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p3-n4",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 3,
+      "jet_length": 4,
+      "modulus_exponent": 4,
+      "target_residue_valuation": 3,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p3-n5",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 5,
+      "jet_length": 5,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p3-n5",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 4,
+      "jet_length": 5,
+      "modulus_exponent": 5,
+      "target_residue_valuation": 4,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p3-n6",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 6,
+      "jet_length": 6,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p3-n6",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 5,
+      "jet_length": 6,
+      "modulus_exponent": 6,
+      "target_residue_valuation": 5,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p3-n7",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 7,
+      "jet_length": 7,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p3-n7",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 6,
+      "jet_length": 7,
+      "modulus_exponent": 7,
+      "target_residue_valuation": 6,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    },
+    {
+      "id": "finite-jet-p3-n8",
+      "kind": "jet_witness",
+      "verified": true,
+      "exponent": 8,
+      "jet_length": 8,
+      "claim": "finite jet witness only; the t^N boundary is retained"
+    },
+    {
+      "id": "finite-jet-lower-p3-n8",
+      "kind": "jet_obstruction",
+      "verified": true,
+      "exponent": 7,
+      "jet_length": 8,
+      "modulus_exponent": 8,
+      "target_residue_valuation": 7,
+      "claim": "no source witness at this exponent, already at the stated finite jet"
+    }
+  ],
+  "invalid_certificate_rejected_count": 4
+}

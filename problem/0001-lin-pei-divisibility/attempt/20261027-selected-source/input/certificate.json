@@ -1,0 +1,1320 @@
+{
+  "format_version": 1,
+  "scope": "Finite algebraic interface examples. These are not claimed to be VOA realizations or counterexamples.",
+  "coefficient_order": "ascending polynomial degree; degree-major row order for jet detectors",
+  "certificate": [
+    {
+      "id": "selected-cancellation",
+      "kind": "all_order",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        [
+          [
+            0
+          ],
+          [
+            9
+          ]
+        ]
+      ],
+      "target": [
+        [
+          3,
+          1
+        ],
+        [
+          9
+        ]
+      ],
+      "exponent": 0,
+      "unit": [
+        1
+      ],
+      "witness": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "selected-exponent-two",
+      "kind": "all_order",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        [
+          [
+            0
+          ],
+          [
+            9
+          ]
+        ]
+      ],
+      "target": [
+        [
+          3,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "exponent": 2,
+      "unit": [
+        1
+      ],
+      "witness": [
+        [
+          9
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "selected-exponent-two-lower-bound",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        [
+          [
+            0
+          ],
+          [
+            9
+          ]
+        ]
+      ],
+      "target": [
+        [
+          3,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "exponent": 1,
+      "jet_length": 1,
+      "modulus_exponent": 2,
+      "detector": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "unit-formal-denominator",
+      "kind": "all_order",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            4,
+            4
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 2,
+      "unit": [
+        1,
+        1
+      ],
+      "witness": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "unit-formal-denominator-lower-bound",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            4,
+            4
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 1,
+      "jet_length": 1,
+      "modulus_exponent": 2,
+      "detector": [
+        1
+      ]
+    },
+    {
+      "id": "retained-source-row",
+      "kind": "all_order",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            3
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "exponent": 1,
+      "unit": [
+        1
+      ],
+      "witness": [
+        [
+          3
+        ],
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "retained-source-row-lower-bound",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            3
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "exponent": 0,
+      "jet_length": 1,
+      "modulus_exponent": 1,
+      "detector": [
+        -1,
+        1
+      ]
+    },
+    {
+      "id": "fractional-original-source",
+      "kind": "all_order",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            9,
+            9
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 2,
+      "unit": [
+        1,
+        1
+      ],
+      "witness": [
+        [
+          1
+        ]
+      ],
+      "comment": "Original C=1+t, h_orig=1/9. Both sides multiplied by 9; exponent two is the original source clearing, not a cancelled factor."
+    },
+    {
+      "id": "unbounded-local-root-p2",
+      "kind": "local_root_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "point": -2,
+      "detector": [
+        1
+      ]
+    },
+    {
+      "id": "finite-jet-p2-n1",
+      "kind": "jet_witness",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 1,
+      "jet_length": 1,
+      "witness": [
+        [
+          1
+        ]
+      ],
+      "boundary": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p2-n1",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 0,
+      "jet_length": 1,
+      "modulus_exponent": 1,
+      "detector": [
+        1
+      ]
+    },
+    {
+      "id": "finite-jet-p2-n2",
+      "kind": "jet_witness",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 2,
+      "jet_length": 2,
+      "witness": [
+        [
+          2,
+          -1
+        ]
+      ],
+      "boundary": [
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p2-n2",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 1,
+      "jet_length": 2,
+      "modulus_exponent": 2,
+      "detector": [
+        1,
+        -2
+      ]
+    },
+    {
+      "id": "finite-jet-p2-n3",
+      "kind": "jet_witness",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 3,
+      "jet_length": 3,
+      "witness": [
+        [
+          4,
+          -2,
+          1
+        ]
+      ],
+      "boundary": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p2-n3",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 2,
+      "jet_length": 3,
+      "modulus_exponent": 3,
+      "detector": [
+        1,
+        -2,
+        4
+      ]
+    },
+    {
+      "id": "finite-jet-p2-n4",
+      "kind": "jet_witness",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 4,
+      "jet_length": 4,
+      "witness": [
+        [
+          8,
+          -4,
+          2,
+          -1
+        ]
+      ],
+      "boundary": [
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p2-n4",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 3,
+      "jet_length": 4,
+      "modulus_exponent": 4,
+      "detector": [
+        1,
+        -2,
+        4,
+        -8
+      ]
+    },
+    {
+      "id": "finite-jet-p2-n5",
+      "kind": "jet_witness",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 5,
+      "jet_length": 5,
+      "witness": [
+        [
+          16,
+          -8,
+          4,
+          -2,
+          1
+        ]
+      ],
+      "boundary": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p2-n5",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 4,
+      "jet_length": 5,
+      "modulus_exponent": 5,
+      "detector": [
+        1,
+        -2,
+        4,
+        -8,
+        16
+      ]
+    },
+    {
+      "id": "finite-jet-p2-n6",
+      "kind": "jet_witness",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 6,
+      "jet_length": 6,
+      "witness": [
+        [
+          32,
+          -16,
+          8,
+          -4,
+          2,
+          -1
+        ]
+      ],
+      "boundary": [
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p2-n6",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 5,
+      "jet_length": 6,
+      "modulus_exponent": 6,
+      "detector": [
+        1,
+        -2,
+        4,
+        -8,
+        16,
+        -32
+      ]
+    },
+    {
+      "id": "finite-jet-p2-n7",
+      "kind": "jet_witness",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 7,
+      "jet_length": 7,
+      "witness": [
+        [
+          64,
+          -32,
+          16,
+          -8,
+          4,
+          -2,
+          1
+        ]
+      ],
+      "boundary": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p2-n7",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 6,
+      "jet_length": 7,
+      "modulus_exponent": 7,
+      "detector": [
+        1,
+        -2,
+        4,
+        -8,
+        16,
+        -32,
+        64
+      ]
+    },
+    {
+      "id": "finite-jet-p2-n8",
+      "kind": "jet_witness",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 8,
+      "jet_length": 8,
+      "witness": [
+        [
+          128,
+          -64,
+          32,
+          -16,
+          8,
+          -4,
+          2,
+          -1
+        ]
+      ],
+      "boundary": [
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p2-n8",
+      "kind": "jet_obstruction",
+      "prime": 2,
+      "matrix": [
+        [
+          [
+            2,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 7,
+      "jet_length": 8,
+      "modulus_exponent": 8,
+      "detector": [
+        1,
+        -2,
+        4,
+        -8,
+        16,
+        -32,
+        64,
+        -128
+      ]
+    },
+    {
+      "id": "unbounded-local-root-p3",
+      "kind": "local_root_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "point": -3,
+      "detector": [
+        1
+      ]
+    },
+    {
+      "id": "finite-jet-p3-n1",
+      "kind": "jet_witness",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 1,
+      "jet_length": 1,
+      "witness": [
+        [
+          1
+        ]
+      ],
+      "boundary": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p3-n1",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 0,
+      "jet_length": 1,
+      "modulus_exponent": 1,
+      "detector": [
+        1
+      ]
+    },
+    {
+      "id": "finite-jet-p3-n2",
+      "kind": "jet_witness",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 2,
+      "jet_length": 2,
+      "witness": [
+        [
+          3,
+          -1
+        ]
+      ],
+      "boundary": [
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p3-n2",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 1,
+      "jet_length": 2,
+      "modulus_exponent": 2,
+      "detector": [
+        1,
+        -3
+      ]
+    },
+    {
+      "id": "finite-jet-p3-n3",
+      "kind": "jet_witness",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 3,
+      "jet_length": 3,
+      "witness": [
+        [
+          9,
+          -3,
+          1
+        ]
+      ],
+      "boundary": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p3-n3",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 2,
+      "jet_length": 3,
+      "modulus_exponent": 3,
+      "detector": [
+        1,
+        -3,
+        9
+      ]
+    },
+    {
+      "id": "finite-jet-p3-n4",
+      "kind": "jet_witness",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 4,
+      "jet_length": 4,
+      "witness": [
+        [
+          27,
+          -9,
+          3,
+          -1
+        ]
+      ],
+      "boundary": [
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p3-n4",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 3,
+      "jet_length": 4,
+      "modulus_exponent": 4,
+      "detector": [
+        1,
+        -3,
+        9,
+        -27
+      ]
+    },
+    {
+      "id": "finite-jet-p3-n5",
+      "kind": "jet_witness",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 5,
+      "jet_length": 5,
+      "witness": [
+        [
+          81,
+          -27,
+          9,
+          -3,
+          1
+        ]
+      ],
+      "boundary": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p3-n5",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 4,
+      "jet_length": 5,
+      "modulus_exponent": 5,
+      "detector": [
+        1,
+        -3,
+        9,
+        -27,
+        81
+      ]
+    },
+    {
+      "id": "finite-jet-p3-n6",
+      "kind": "jet_witness",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 6,
+      "jet_length": 6,
+      "witness": [
+        [
+          243,
+          -81,
+          27,
+          -9,
+          3,
+          -1
+        ]
+      ],
+      "boundary": [
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p3-n6",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 5,
+      "jet_length": 6,
+      "modulus_exponent": 6,
+      "detector": [
+        1,
+        -3,
+        9,
+        -27,
+        81,
+        -243
+      ]
+    },
+    {
+      "id": "finite-jet-p3-n7",
+      "kind": "jet_witness",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 7,
+      "jet_length": 7,
+      "witness": [
+        [
+          729,
+          -243,
+          81,
+          -27,
+          9,
+          -3,
+          1
+        ]
+      ],
+      "boundary": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p3-n7",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 6,
+      "jet_length": 7,
+      "modulus_exponent": 7,
+      "detector": [
+        1,
+        -3,
+        9,
+        -27,
+        81,
+        -243,
+        729
+      ]
+    },
+    {
+      "id": "finite-jet-p3-n8",
+      "kind": "jet_witness",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 8,
+      "jet_length": 8,
+      "witness": [
+        [
+          2187,
+          -729,
+          243,
+          -81,
+          27,
+          -9,
+          3,
+          -1
+        ]
+      ],
+      "boundary": [
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "finite-jet-lower-p3-n8",
+      "kind": "jet_obstruction",
+      "prime": 3,
+      "matrix": [
+        [
+          [
+            3,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        [
+          1
+        ]
+      ],
+      "exponent": 7,
+      "jet_length": 8,
+      "modulus_exponent": 8,
+      "detector": [
+        1,
+        -3,
+        9,
+        -27,
+        81,
+        -243,
+        729,
+        -2187
+      ]
+    }
+  ]
+}
+
