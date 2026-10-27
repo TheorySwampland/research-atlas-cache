@@ -1,6 +1,6 @@
-# Continuation after the ninth batch
+# Continuation after the tenth batch
 
-Updated: 2026-10-28 (Asia/Shanghai). The full all-odd-$q$, all-$N$ RC proposition remains unresolved. No new complete RC parameter range is claimed. This handoff gives the actual remaining maps after raw-core and covariant-cone detection in the actual pencil, elimination of the lowest even collision source, the full stable rectangle degree band, and the balanced primitive forms. The earlier exact raw covariant, Schur-Q spaces, ambient rank formulas and annihilator graph remain available.
+Updated: 2026-10-28 (Asia/Shanghai). The full all-odd-$q$, all-$N$ RC proposition remains unresolved. No new complete RC parameter range is claimed. This handoff retains the actual quotient maps and records the new common-weight decomposition, the exact three-cluster first normal, the centered finite-evaluation defect spaces, and the full saturated pencil second class. The immediate open tasks are the corrected collision second normal, rectangle admissibility, and base-dependent pencil transversality.
 
 ## 1. Actual four-coefficient levelness
 
@@ -130,6 +130,39 @@ No nonzero pointwise actual-pencil kernel can have top projection in the closed 
 $r_s\sim7\,16^s/(135\pi s^4)$. This is a source exclusion, not a quotient by a nonlinear cone; arbitrary independent top-source planes outside it remain unhandled.
 
 The next task must control the remaining actual quotient-image intersection. The exact raw kernel theorem alone is still insufficient. A further alternative is to retain the earlier quotient by $P_1$ only, leaving the full critical coefficient pair independent at the cost of a larger residual source. These quotient constructions are exact but preserve different independent parameters.
+
+### The forced first normal and the full second-normal quotient
+
+The [tenth-batch normal theorem](pencil-normal-saturation.md) fixes the actual base and noncritical pencil at order zero and uses
+
+$$
+\theta_a(\varepsilon)=L^{s-1}\eta+\varepsilon\tau,
+\qquad a=\text{highest primitive component of }\tau.
+$$
+
+For every polynomial degree $m\ge1$, the full augmented first normal contains the degree-one generated module $q_\eta\mathbb C[x,y]$, where $q_\eta=L^{s-1}\eta$. Its explicit first correction is $-ap$. In the notation
+
+$$
+Y_m=T\otimes\mathbb C[x,y]_{m+1},\quad
+W_m=\text{fixed base/noncritical image},\quad
+J_m=\operatorname{im}R_m,\quad
+\mathcal K_m=R_m^{-1}(W_m),
+$$
+
+and with $V_m$ the lower critical source, the complete second obstruction is
+
+$$
+\boxed{-[\tau ap]\in
+Y_m/(J_m+W_m+\tau V_m+\tau\mathcal K_m).}
+$$
+
+All raw preimages of the eliminated image are retained. Omitting $\tau\mathcal K_m$ or delaying base columns in $\varepsilon$ gives an insufficient quotient. Any successful detecting functional must annihilate all four spaces in the displayed denominator.
+
+For any fixed $F\subset T^*$ of dimension at most $\binom{4s}{2s+1}$, a generic actual injective base has $C_\gamma^*|_F$ injective, equivalently $\Pi_F(C_\gamma Z)=F^*$. The new proof uses the actual odd base-channel wedge action and projective incidence. Thus predetermined small target-test spaces generally do not descend to the quotient dual. Base-adapted functionals are not excluded.
+
+The note constructs second-normal detectors of degree-$m$ rank $m$, and rank $5m$ for $s\ge4$, in the auxiliary critical-only pencil. They include its whole first-normal ambiguity, but their fixed high-weight test coordinates are filled by a generic actual base. They are not new actual-quotient detections, and they do not prove that the actual classes vanish.
+
+The next concrete target is the degree-one transversality involving $\mathcal K_1=R_1^{-1}(W_1)$, or a complete analysis of the critical-only first-normal kernel followed by a valid base-dependent extension. The full first-normal kernel is still unknown.
 
 ### A structured coefficient family is now excluded as a single witness
 
@@ -355,7 +388,7 @@ $$
 2\left[\binom{3q}{q-2}+\binom{3q}{q-1}\right].
 $$
 
-Under the inherited determinant criterion, **generic invertibility of $\mathcal S_H$ is now the precise remaining target equivalent to $c_p\ne0$**. The remaining primitive degrees $q+1$ and $q$ are coupled through $\iota_H$, the moving complement $K_H$, and the same actual $H,G$.
+Under the inherited determinant criterion, **generic invertibility of $\mathcal S_H$ is now the precise remaining target equivalent to $c_p\ne0$**. The remaining primitive degrees $q+1$ and $q$ are coupled through $\iota_H$, the complement $K_H$, and the same actual $H,G$. The new common-weight coordinates below can hold that complement fixed along common translation on a specified open chart.
 
 
 The [new cluster coefficient theorem](projected-power-cluster-coefficient.md) proves all-power ambient maximal rank for the actual $H=S_{a,p}(W^p)$ at every nonempty zero-weight cluster for which $|B|\ge p$. At a pair collision, it also proves the corresponding assertion for the actual $f_B^2H$. The restrictions to $P_q$ and $E=\ker f_B^3$ remain separate: the special two-cluster witness has an explicitly computed odd kernel and, for $p\ge3$, odd cokernel dimension at least $p-2$.
@@ -393,6 +426,75 @@ $$
 
 The odd restriction is the graph slope $(LH)^{-1}H|_{P_q}$; its surjectivity is still unproved. A second auxiliary inverse comes from the nondegenerate primitive form of $fH$:
 $T_{2q}=(fH)P_q\oplus fQ$. This follows by the same-weight translation and the balanced $LJ$ form below. Neither auxiliary inverse is silently substituted for the $G$ inverse in $\mathcal S_H$.
+
+### Complete common-weight quotient coordinates
+
+The [consecutive decomposition theorem](projected-power-consecutive-decomposition.md) now proves, for every $N\ge3q$ and generic common weights,
+
+$$
+(T_N)_{N-q}
+=\bigoplus_{r=0}^qL^{N-3q+2r}\pi_{q-r}(W^{q-r})P_{q-r}.
+$$
+
+It uses one actual $q+(N-q)$ cluster witness. After cancelling the known ambient isomorphism $L^{N-3q}G$, the entire coefficient determinant is an explicit nonzero Vandermonde product. This proves joint independence of all lower images; it is stronger than separate intersections with the top one.
+
+In the collision at $N=3q$, set $J_r=\pi_{q-r}W^{q-r}$ and $B_r=R_G L^{2r}J_r|_{P_{q-r}}$. Then
+
+$$
+Q=\bigoplus_{r=1}^qB_rP_{q-r},\qquad
+K_0=\bigoplus_{r=2}^qB_rP_{q-r},\qquad\dim K_0=\dim A.
+$$
+
+If $\ell_0$ is the first coordinate projection, the actual choice
+$\ell_H=(\ell_0\mathcal B_H)^{-1}\ell_0$ is valid on a proved nonempty open. It gives $K_H=K_0$, fixed along common weight translation, with all old source corrections unchanged. This chart is not asserted regular at every special point; any regular left inverse can still be used for local normals. These coordinates do not prove the residual square invertible, and the decomposition does not cover $N=3q-1$.
+
+### Exact three-cluster first normal and its remaining second-order sector
+
+The [new normal note](projected-power-three-cluster-normal.md) takes $q\ge2$, $|C|=q$, $|D|=2q$, and the actual weights
+
+$$
+w_C=q/(q+2),\qquad w_D=-2/(q+2),\qquad
+H=\sigma_qLG,\quad\sigma_q=-4(q+1)/(q+2)^2.
+$$
+
+After fixed scalar normalization, the exact kernel is
+
+$$
+\ker\mathcal S_{H_0}
+=\ker(G|_{P_{q+1}})\oplus L\ker(LG|_{P_q}).
+$$
+
+It consists of the middle pairs $i+j=q$, the admissible one-step highest pairs $i+j=q$, and the bare highest pairs $i+j=q+1$. Their dimensions are $M_q,Y_q,Z_q$ in the new note, and $\mathcal K_q=M_q+Y_q+Z_q$.
+
+The complete first normal has exact generic rank
+
+$$
+R_{2s}=\mu_{2s}(s)\mu_{4s}(s-1),\qquad
+R_{2s+1}=\mu_{2s+1}(s)\mu_{4s+2}(s),
+$$
+
+where $\mu_m(j)=\binom mj-\binom m{j-1}$ in the primitive range. All old-image terms, particularly $-(\partial G)\beta$, are included. Only the parity-boundary D-lowering type survives in the cokernel. The exact even residual is the kernel of $\mathrm{id}\otimes f_w$; the odd residual is
+
+$$
+\{(v,u):(\mathrm{id}\otimes f_w)(\mu(q)v+\nu(q)u)=0\},
+\qquad\nu(q)\ne0\quad(q\ge3).
+$$
+
+This gives the valid general bounds
+$\operatorname{rank}_{\rm gen}\mathcal S_H\ge s_q-\mathcal K_q+R_q$ and
+$\operatorname{rank}_{\rm gen}M\ge\binom{3q+2}{q}-\mathcal K_q+R_q$.
+No comparison claiming superiority over every earlier bound has been made.
+
+The entire nonzero bare highest sector
+
+$$
+\mathcal Z_q=\bigoplus_{i+j=q+1}P_i(C)\otimes P_j(D)
+$$
+
+has zero **complete first derivative** of $\mathcal S_H$ in every B-weight direction, including its source corrections. Its columns start at order at least two. In particular
+$\operatorname{ord}\det\mathcal S_H\ge\mathcal K_q+Z_q$ along any actual curve through this point.
+
+The next collision task is the corrected second normal on $\mathcal Z_q$ and the remaining boundary combinations. The uncorrected second coefficient of the augmented map is insufficient: its first bottom coefficient can be an old odd-source image and must be eliminated before taking the second normal. A D-only curve gives the proved gain but keeps the C collision, so both groups must eventually split for a complete witness.
 
 ### What remains useful from the higher-order route
 
@@ -534,6 +636,46 @@ The immediate targets are to remove that possible final line and to handle highe
 
 The [ordinary-symmetrization obstruction](rectangle-symmetrization-obstruction.md) remains: the complete actual covariant family does not factor through ordinary symmetric multiplication. A faithful centered restriction is known, but no invertible comparison with the actual moment contraction is established. An abstract Hermite isomorphism or unproved Jack diagonalization does not supply that map.
 
+### The higher highest-evaluation reduction
+
+The [new highest-evaluation theorem](projected-power-highest-evaluation.md) provides a larger uniform accretive cutoff
+
+$$
+b_n=\max\{n+1,\lfloor29n/28\rfloor\},\qquad n\ge2.
+$$
+
+It proves the stable identity
+
+$$
+\mathsf e_n\mathcal T_nF-\mathcal T_n\mathsf e_{n+1}F
+=-(n+1)\mu_nD_{n+1}F,
+$$
+
+whose boundary vanishes on every actual admissible source. Centering at formal dimension $n$ gives
+
+$$
+c_j=\tau_{-p_1/n}e_j,\qquad
+J_n=(c_{n+1},c_{n+2},\ldots)\subset\mathbb C[c_2,c_3,\ldots].
+$$
+
+For $d\le b_n$, the remaining highest kernel is exactly
+
+$$
+\boxed{V_d\cap\mathcal T_{n,d}^{-1}((J_n)_d),}
+$$
+
+and $(J_n)_d$ has basis
+$c_{n+1+m_1(\nu)}\prod_{a\ge2}c_a^{m_a(\nu)}$ indexed by $\nu\vdash d-n-1$. Thus highest nullity is at most $\operatorname{part}(d-n-1)$, and whole-degree nullity is at most $\sum_{j=0}^{d-n-1}\operatorname{part}(j)$.
+
+The explicit highest Hall-test spaces annihilating this basis are injected. Their guaranteed multiplicity at $n<d\le b_n$ is
+
+$$
+\max\{\operatorname{part}(d)-\operatorname{part}(d-1)
+-2\operatorname{part}(d-n-1)-\operatorname{part}(d-n-2),0\}.
+$$
+
+Their complete strings are jointly detected with the full old stable-band module; the new note gives total and degreewise counts without duplicating that module. The possible degree-$n+1$ kernel remains precisely the admissible part of $\mathbb C\mathcal T_{n,n+1}^{-1}e_{n+1}$. Its separate-degree admissibility, and the small explicit higher preimage spaces, are the concrete unresolved targets. Stable invertibility does not itself answer them.
+
 ## 4. Balanced primitive inverses and their positivity boundary
 
 The [balanced-form theorem](projected-power-balanced-frobenius.md) extends the earlier primitive Frobenius result to
@@ -563,3 +705,6 @@ The adopted external inputs are recorded in [source.md](../source.md). The publi
 The [existing scalar check](../check/identity.py) and [second-normal coefficient check](../check/second_normal.py), with their saved outputs, were not rerun because their inputs did not change. New actual-map steps and the newly adopted primary statements were checked where they changed the conclusion. Further work should prioritize the displayed remaining maps over repeating settled input checks.
 
 The ninth batch adopts no new external theorem. Its new affine offset, fixed-cone argument, actual consecutive-primitive intersection, full source correction, balanced pairing and weighted Fock/Hall test are proved in the four new notes. Existing scripts and unchanged input proofs were not rerun. The next work should concentrate on the displayed remaining quotient map, reduced square and possible next-degree kernel line.
+
+
+The tenth batch adopts no new external theorem. Its new scalar check [collision_normal.py](../check/collision_normal.py), with [saved output](../check/collision_normal.json), verifies ten rational-function identities without any finite parameter value. The new proofs address the all-column joint determinant, complete actual first normal, stable centered evaluation ideal and full saturated pencil quotient. Future work should use these exact remaining maps and avoid repeating settled scalar checks or treating a generic-base-obstructed fixed weight test as an actual quotient detector.

@@ -500,3 +500,8 @@ r_s\sim\frac7{135\pi}\frac{16^s}{s^4}.
 \tag{45}
 $$
 The linear-core theorem remains valid for all $s\ge2$, independently of whether this coarser global-cone budget is nonzero. Neither conclusion excludes general independent top-source planes outside the displayed fixed cones. The complete degree-one pencil and RC questions remain open.
+
+
+## Tenth-batch normal and saturation boundary
+
+The [normal-saturation note](pencil-normal-saturation.md) keeps the actual base fixed and identifies a forced first-normal module when varying the higher-critical coefficient. Its second class retains every raw preimage of the eliminated image. It also proves that a generic base absorbs every predetermined target-test space of dimension at most $\binom{4s}{2s+1}$. Auxiliary critical-only weight detectors therefore do not descend automatically. These results do not alter the actual core/cone exclusions proved here or establish the remaining degree-one quotient injection.

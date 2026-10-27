@@ -2,8 +2,8 @@
 
 - **目标：** 判定 [Physics Atlas #39 的完整 RC 命题](../../problem.md)，保留所有奇数 $q\ge3$、所有 $N\ge q$ 和完整复系数空间的量词。
 - **路线：** 接续只读源单元的四系数 primitive 检测与投影幂行列式；优先一般性证明。
-- **状态：** 已推进九批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
-- **一句话结论：** 实际 pencil 已排除 raw 核协变的整个线性核心及一族 secant 锥；双碰撞方阵严格消去了最低偶源。固定算子的完整单射次数带已扩至 $d\le p-1$，下一次数的残余核至多一维。平衡 primitive 配对的非退化性与实际簇系数的强制核也已明确；剩余实际一次核、缩减方阵可逆性和完整 RC 仍未解决。
+- **状态：** 已推进十批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
+- **一句话结论：** 已证明超临界范围内全部相邻投影幂像的同权重直和分解，并在实际三簇退化点得到精确的一阶秩增益；固定算子的更高次数潜在核被缩到显式中心化分拆理想。实际 pencil 的一阶被迫核、完整二阶商及固定目标检测的局限也已明确。临界二阶法向、rectangle 允许性与完整 RC 仍待解决。
 
 ## Provenance
 
@@ -54,6 +54,12 @@
 - [平衡 primitive 配对](work/projected-power-balanced-frobenius.md)：证明全部允许的 $L^cg^k$ 平衡配对泛型非退化，给出精确两簇 signature 和实际目标直和；第一幂配对对每个非零实 primitive 乘子均不定，不能被当作正定形式。
 - [再次缩减双碰撞方阵](work/projected-power-collision-reduction.md)：证明同权重 $L^2J\,P_{q-1}$ 与 $G\,P_q$ 联合独立，严格消去整个最低偶源，保留所有源修正；剩余源为 $P_{q+1}\oplus LP_q$，并给出实际簇系数的精确强制核和辅助逆。
 - [完整低次数带的正实性](work/projected-power-stable-accretivity.md)：在全部幂和模式上证明统一 $1/8$ 范数下界，检测整个 $d\le p-1$ 次数带及其完整字符串；下一次数有显式检测超平面，剩余核至多一维。
+
+- [全部相邻投影幂的直和](work/projected-power-consecutive-decomposition.md)：用同一实际权重见证和完整 Vandermonde 行列式证明 $N\ge3q$ 的联合分解；给出整个 primitive 商的坐标，并使碰撞残余目标沿共同平移保持固定。
+- [实际三簇点的完整一阶法向](work/projected-power-three-cluster-normal.md)：确定全部特化核、正的一阶秩增益和精确奇偶边界组合；最高 bare 扇区的完整一阶导数为零，下一步是其正确二阶法向。
+- [最高权评价缺陷](work/projected-power-highest-evaluation.md)：在较大统一次数范围内，用中心化评价理想精确描述潜在核，给出小分拆数上界、显式 Hall 检测空间和完整字符串；下一次数的单条候选核线仍保留。
+- [实际 pencil 的法向与饱和商](work/pencil-normal-saturation.md)：证明固定 base 下的一阶被迫核及完整二阶类，给出一般 base 吸收固定小维目标检测空间的定理；辅助五圈检测不能直接下降到实际商。
+- [三簇法向标量检查](check/collision_normal.py)及[结果](check/collision_normal.json)：在 $\mathbb Q(q)$ 中核验十个通参数恒等式，没有有限参数代入或数值秩计算。
 
 下一步的精确目标、依赖关系及已排除的方法见 [continuation.md](work/continuation.md)。
 

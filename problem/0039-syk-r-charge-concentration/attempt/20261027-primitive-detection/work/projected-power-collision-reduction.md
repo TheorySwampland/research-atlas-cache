@@ -465,3 +465,8 @@ $$
 The unknown square map on this source is explicitly (22); its dimension is (24). Neither the primitive degree-q summand nor the highest degree-(q+1) primitive summand has been independently eliminated. Their coupling through the actual correction (21), the moving quotient $K_H$, and the common coefficients H,G remains to be controlled.
 
 The special witness used to prove the new block's injectivity has repeated C/D weights. It certifies that particular block uniformly, and is not claimed to make the full critical determinant nonzero. No new complete RC range is claimed.
+
+
+## Tenth-batch continuation
+
+The [full consecutive decomposition](projected-power-consecutive-decomposition.md) strengthens Theorem 1 to a joint direct sum of all lower projected-power primitive images for $N\ge3q$, and supplies an explicit complete quotient coordinate system. In the collision it permits a residual complement fixed along common translation, with the source corrections above unchanged. The [actual three-cluster normal](projected-power-three-cluster-normal.md) separately computes the whole $H=\sigma_qLG$ kernel and its complete first-normal rank, retaining $\partial G$; a nonzero bare highest sector requires a corrected second normal.

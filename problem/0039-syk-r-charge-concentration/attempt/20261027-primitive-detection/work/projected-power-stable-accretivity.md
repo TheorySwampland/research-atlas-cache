@@ -349,3 +349,8 @@ The actual fixed operator is now injected on the complete degree band $0\le d\le
 The result transfers to the actual projected-power rectangle restriction for every distinct ambient-weight configuration by the previously proved exact resultant/evaluation identification. It does not prove the full rectangle injection, the full primitive determinant scalar, or RC. Above the new band the finite evaluation kernel remains an essential issue, even when the stable operator is accretive.
 
 All operator coefficients in this argument are the actual coefficients in (1). No new external theorem is imported. The elementary Hall and Schur evaluation facts used in Section 6 are the same ones already recorded in the preceding odd-compression note.
+
+
+## Tenth-batch finite-evaluation continuation
+
+The [highest-evaluation theorem](projected-power-highest-evaluation.md) proves the exact stable translation boundary and identifies the highest part of the finite-evaluation ideal in centered elementary coordinates. It obtains explicit small partition kernel bounds and jointly detected highest strings through $b_n=\max(n+1,\lfloor29n/28\rfloor)$. The possible degree-$n+1$ line remains the original rectangle-admissibility test; stable accretivity alone does not remove it.

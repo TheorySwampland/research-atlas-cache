@@ -1,0 +1,19 @@
+{
+  "scope": "exact rational-function identities in the indeterminate q",
+  "finite_parameter_substitution_count": 0,
+  "finite_exterior_instance_count": 0,
+  "numerical_rank_computation_count": 0,
+  "checks": {
+    "actual_h_zero_coefficient": true,
+    "actual_h_first_coefficient": true,
+    "odd_cokernel_middle_column": true,
+    "odd_cokernel_lowest_column": true,
+    "odd_cokernel_odd_column": true,
+    "odd_middle_normal_scalar": true,
+    "odd_highest_normal_scalar": true,
+    "odd_nonzero_positivity_expansion": true,
+    "even_first_normal_coordinate": true,
+    "even_second_normal_coordinate": true
+  },
+  "limitation": "This checks scalar simplifications of the displayed actual normal, including the old-image covector and the positivity expansion. It does not independently certify the primitive derivative formulas, the generic weighted-lowering input, the full determinant, or RC."
+}
