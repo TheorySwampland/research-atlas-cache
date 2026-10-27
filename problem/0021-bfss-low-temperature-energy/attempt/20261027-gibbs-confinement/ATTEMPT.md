@@ -1,110 +1,138 @@
-# BFSS 全整数秩的态数、压力与能量桥接
+# BFSS 趋零 Casimir 罚项与实际跨秩热迹比较
 
 **目标：** 判定 [题面](../../problem.md) 中完整 singlet 能量的顺序极限与 \(t^{14/5}\) 精确系数命题。  
-**路线：** 分开处理固定参数极限的存在性与低温系数；利用既有单侧秩恢复连接全整数秩，并以有限谱和、热倾斜及凸割线补齐态数到能量的推导。  
-**状态：** 第十二批解析推导完成；原题仍未解决，新证明尚未经独立复核。  
-**当前结论：** 在明确继承的热上界及单侧秩连续模下，一个固定倍数秩有效模型的共同低能态数渐近，足以确定原模型全整数秩的压力与能量上下包络系数；不再需要另假设极限压力可微或完整系综等价。匹配态数渐近本身与固定参数能量极限的存在性仍未证明。
+**路线：** 不再提高同秩有效谱的精度；改对一个明确的完整 ambient 热态验证带荷筛选条件，通过次线性补秩建立真实热迹比较。  
+**状态：** 第十三批解析推导完成；原题仍未解决，新证明尚未经独立复核。  
+**当前结论：** 对任意固定 \(0\le a<1/5\)、\(c>0\)，加入 \(cN^{-a}\sum_A(G_N^A)^2\) 的完整 ambient 模型，与原物理模型具有完全相同的全整数秩压力上下极限。证明通过实际带荷 Gibbs 态及 \(O(N^{(1+a)/2})\) 个颜色的筛选恢复，不再把关键映射留作待证假设。所得同秩压力逼近为密度一结论，不是 Gibbs 态的迹范数逼近，也尚未证明压力上下极限重合。
 
 开始日期：2026-10-27（Asia/Shanghai）。本批日期：2026-10-28。
 
 ## 题面与接续
 
-保留原 Hamiltonian、\(g_N^2=1/N\)、正标量质量、完整普通 singlet 迹、未扣除的能量零点，以及先 \(N\to\infty\)、再 \(m\downarrow0\)、最后 \(t\downarrow0\) 的顺序。目标系数仍为
+保留原 Hamiltonian、耦合 \(g_N^2=1/N\)、完整普通 singlet 迹、正标量质量、未扣除的能量零点，以及先 \(N\to\infty\)、再 \(m\downarrow0\)、最后 \(t\downarrow0\) 的顺序。原目标仍为
 \[
+\frac{e(t)}{t^{14/5}}\longrightarrow
 C_{\rm target}=\frac9{14}\,4^{13/5}15^{2/5}(\pi/7)^{14/5}.
 \]
+本批的罚项是一个经过比较的辅助 ambient 模型；在原物理空间上它严格为零，未改变原题的定义。
 
-本批起始读取缓存 main 为 `4c43a42ab6612c763045dd576a772baa3cc99fb9`，本尝试仍是第十一批 `d5ca64857fa04e55ac5a356febac4eb634513a8f`，入口 blob 为 `581556bd167cf7803a07808bc29527b6ba2f624f`。提交准备时读取 `f2b037e6f26491be99ae112e5ee0ff2c10e00bcd`，入口 blob 未变化。源 main 核对为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。
+起始远端 main 为 `4b924fac5da773c8acbb316e1d97616898276211`，即第十二批，入口 blob 为 `7cfaa561765924da5b93b8a96237a467c60e6ba6`。源 main 再次读取为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。源研究入口已完整重读。本批直接读取源 [moment screen recovery](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md) 的完整条件与参数推论，并采用既有单侧秩连续模。
 
-[第十一批完整入口](https://github.com/ACACIA0047/research-cache/blob/d5ca64857fa04e55ac5a356febac4eb634513a8f/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前常数、量词、来源、提交与索引；全部旧证明文件保留。本批只更新本入口并新增两个证明文件，不修改题面、源仓库或其它问题。
+[第十二批完整入口](https://github.com/ACACIA0047/research-cache/blob/4b924fac5da773c8acbb316e1d97616898276211/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前常数、量词、提交、来源和全部证明索引。只更新本入口并新增两篇证明；旧证明、题面、其它尝试及源仓库不作修改。
 
-## 第十二批：全整数秩的压力包络已可连接
+## 第十三批：对真实带荷 Gibbs 态实现筛选
 
-固定正质量和紧正逆温区间，源记录已有
+在完整 ambient 空间中，令
 \[
-(p_n-p_{n+r})_+\le C_{m,I}(r/n)^{1/7}
-+\frac{\log(256n/r)}{(n+r)^2},\qquad1\le9r\le n.
+\mathcal C_N=\sum_A(G_N^A)^2,\qquad
+\widehat H_{N,m}^{a,c}=H_{N,m}^{\rm amb}+cN^{-a}\mathcal C_N,
+\qquad
+\widehat Z_N=\operatorname{Tr}_{\rm amb}e^{-\beta\widehat H_{N,m}^{a,c}}.
 \]
-本批不重复认领这一物理恢复定理，而将它同时用于任意秩的前、后两个 \(q\) 倍数。对每个固定整数 \(q\ge2\)，得到
+这里 \(\mathcal C_N\) 是包含玻色轨道与全部费米贡献的**总** Gauss Casimir，而不是只对费米子的 Casimir。它与原 ambient Hamiltonian 强对易；其核恰为原 singlet 空间。
+
+固定 \(0<m\le1\)、紧正逆温区间，以及有正下界的紧 \(c\) 区间。对 \(0\le a<1/5\)，本批证明存在固定 \(R,C\)，使
 \[
-p_{q\lfloor N/q\rfloor}-o(1)\le p_N
-\le p_{q\lceil N/q\rceil}+o(1).
+q_N=\left\lceil\sqrt{R+1}\,N^{(1+a)/2}\right\rceil,
+\qquad \gamma_a=\frac{1-5a}{14}>0
 \]
-因此在每个固定 \(m,\beta\) 处，
-\[
-\boxed{\liminf_Np_{N,m}=\liminf_np_{qn,m},\qquad
-\limsup_Np_{N,m}=\limsup_np_{qn,m}.}
-\]
-随后取质量包络仍保持等式。这里只需既有单侧连续模，并不要求先构造双侧相邻秩等距映射。
-
-这一结论不把上下包络变成同一个值，也不直接给出固定温度的能量包络相等；但它移除了本尝试系数路线中尚未落实的“只知道可除秩”问题。若某一固定倍数序列的固定参数物理压力极限将来被证明，则全整数秩压力极限随之成立。
-
-## 第十二批：不预设可微性的态数—能量定理
-
-令 \(s_\pm(x)\) 是累计态数 \(N^{-2}\log(1+\mathcal N_{N,m}(x))\) 的顺序上下包络，\(p_\pm(\beta)\) 是规范化压力包络，\(u_\pm(\beta)\) 是实际 Gibbs 能量密度包络。每个包络均先取秩，再取质量；最后才取 \(x\downarrow0\) 或 \(\beta\to\infty\)。
-
-在一个固定暖温度的有限顺序压力上界下，对 \(0<\alpha<1\)、\(D>0\) 及任意有限残余熵 \(s_0\ge0\)，本批证明
+满足
 \[
 \boxed{
- s_\pm(x)=s_0+D x^\alpha+o(x^\alpha)
-\quad\Longleftrightarrow\quad
- p_\pm(\beta)=s_0+A\beta^{-\nu}+o(\beta^{-\nu}),
+Z_{N,m}^s\le\widehat Z_N,
+\qquad
+\log\widehat Z_N\le\log Z_{N+q_N,m}^s+C N^{2-\gamma_a}.
 }
 \]
+这是实际完整热迹的不等式，不是形式矩预算。输出使用题面规定的秩 \(N+q_N\) 耦合及同一个质量和温度。
+
+关键的条件验证是：先以指数小热误差限制到
+\(\mathcal C_N\le RN^{2+a}\) 及固定的 \(|X|^2\le KN\) 空间区域。对中心中性的最高权写
+\(\ell_\lambda=\frac12\sum_i|\lambda_i|\)，证明
 \[
-\nu=\frac{\alpha}{1-\alpha},\qquad
-C=(\alpha D)^{1/(1-\alpha)},\qquad A=C/\nu,
+C_\lambda\ge N\ell_\lambda,\qquad
+\log d_\lambda\le2\ell_\lambda\log N.
 \]
-并推出
+因此全部筛选形状条件成立，表示与电荷标签的总熵损失至多
+\(O(N^{1+a}\log N)=o(N^2)\)。源恢复定理所需的矩预算满足
 \[
-\boxed{u_\pm(\beta)=C\beta^{-1/(1-\alpha)}
-+o(\beta^{-1/(1-\alpha)}).}
+\mathfrak B\le C_RN^a,
+\qquad
+\frac{q_N}{N}\,(N^a)^2
+=O(N^{-(1-5a)/2}).
 \]
-两个符号表示上下包络有同一个渐近系数，不表示固定参数处已经重合。
+这给出上述真实能量／自由熵误差，并解释 \(a<1/5\) 的范围；端点没有纳入结论。
 
-前向证明保留实际高能热尾，先取有限能量网格再细化；反向证明通过真实 Gibbs 能量窗的倾斜估计恢复态数下界，不假设固定能量处熵连续或凹。能量系数直接由有限秩凸割线得到，没有交换求导与秩／质量极限。
+当 \(a>0\) 时罚项的系数趋零，但这不是算符范数趋零：最小非零 Casimir 为 \(2N\)，故最小带荷惩罚仍为 \(2cN^{1-a}\)。不能把结论误写成不加任何罚项的 ungauged BFSS 与原模型等价。
 
-相应的真实能量概率满足条件性集中界：对固定相对窗宽 \(\eta\in(0,1)\)，足够大固定 \(\beta\)、足够小固定正质量及充分大秩，
+完整论证见 [vanishing-casimir-screening.md](work/vanishing-casimir-screening.md)。
+
+## 第十三批：全整数秩压力极限问题的等价改写
+
+记
 \[
-\Pr_\rho\{|(H/N^2)/(C\beta^{-\nu-1})-1|>\eta\}
-\le2\exp[-c_\eta N^2\beta^{-\nu}].
+p_N=N^{-2}\log Z_{N,m}^s,\qquad
+\widehat p_N=N^{-2}\log\widehat Z_N.
 \]
-常数通过 \(J_\nu(a)=1+\nu a-(\nu+1)a^{\nu/(\nu+1)}\) 明确给出。该结论依赖上述尚待证明的共同渐近，不是本批已算出的 BFSS 概率或任意对角极限定理。
-
-完整推导见 [ordered-counting-pressure.md](work/ordered-counting-pressure.md)。有限 \(s_0\) 的扩展及其不能被能量律反推确定的原因见第二篇证明。
-
-## 第十二批：有效态数到原题系数的充分路线
-
-第十批已经证明，固定 \(q\) 有效算符与原物理算符在 \(M=qn\) 上具有保留重数的、带阈值缓冲的 \(x+O(x^2)\) 计数夹逼。将其与上述两项结果组合后，对一个固定 \(q\) 即有条件等价：
+新比较给出
+\[
+0\le\widehat p_N-p_N
+\le p_{N+q_N}-p_N+C N^{-\gamma_a}.
+\]
+\(N+q_N\) 的相邻值最终相差至多二。结合已有单侧有界补秩连续模，得到每个固定正质量和温度处的严格结论
 \[
 \boxed{
- s_{{\rm eff},\pm}^{(q)}(x)=s_0+D x^\alpha+o(x^\alpha)
-\quad\Longleftrightarrow\quad
- s_{{\rm full},\pm}^{\rm all}(x)=s_0+D x^\alpha+o(x^\alpha).
+\limsup_N\widehat p_N=\limsup_Np_N,
+\qquad
+\liminf_N\widehat p_N=\liminf_Np_N.
 }
 \]
-这使有效模型的共同领先态数系数可以传递到原模型的全整数秩，而不是停留在可除秩子序列。
+因此，对任意一个上述固定 \(a,c\)，**明确的 ambient 多项式 Hamiltonian 家族具有全序列压力极限，当且仅当原物理压力具有该极限，且值相同。** 后续按原顺序取质量包络仍保持等式。
 
-特别地，若对一个固定倍数有效模型证明
+这不是把待证跨秩映射换一个名字：本批已用源带荷恢复定理构造并估计了所需输出态。尚未证明的是新 ambient 家族本身的压力收敛，而不是本批的比较不等式。该家族的定义不含 Haar 投影或 singlet 基，但没有据此声称计算高效。
+
+## 第十三批：同秩热力学的密度一控制
+
+对任意固定紧正逆温区间，证明了非负压力差的定量均值界
 \[
-\alpha=9/14,\qquad D=\frac{14}{9}C_{\rm target}^{5/14},
+\sup_{\beta\in I}\frac1N\sum_{n=N}^{2N-1}
+(\widehat p_n-p_n)\le C N^{-\gamma_a}.
 \]
-则原全整数秩包络满足
+因而在一个自然密度为一的秩集合上，同秩压力差趋零；利用统一的一阶热矩，还得到所选紧温度区间上的一致版本。相对熵的精确解释为
 \[
-p_\pm(\beta)=s_0+\frac59C_{\rm target}\beta^{-9/5}
-+o(\beta^{-9/5}),\qquad
-u_\pm(\beta)=C_{\rm target}\beta^{-14/5}+o(\beta^{-14/5}).
+N^{-2}D(\rho_N^s\|\widehat\rho_N)=\widehat p_N-p_N.
 \]
-此时实际 Gibbs 相对能量窗外概率的指数尺度为 \(N^2\beta^{-9/5}\)。**本批没有证明这个有效态数假设，也没有由形式鞍点代入认领目标系数。**
+这里只控制相对熵密度，不控制迹距离。
 
-完整量词、包络夹逼、残余熵、来源及剩余任务见 [all-rank-coefficient-bridge.md](work/all-rank-coefficient-bridge.md)。
+另以罚项系数的凸割线证明，其实际平均能量贡献满足
+\[
+\sup_{\beta\in I}\frac1N\sum_{n=N}^{2N-1}
+\frac{c n^{-a}\langle\mathcal C_n\rangle_{\widehat\rho_n}}{n^2}
+\le C N^{-\gamma_a}.
+\]
+用温度凸割线的积分版本，而不是交换求导与极限，再得到
+\[
+\frac1N\sum_{n=N}^{2N-1}\int_I
+\left|
+\frac{\langle H_{n,m}^{\rm amb}\rangle_{\widehat\rho_n}}{n^2}
+-E_{n,m}(1/\beta)
+\right|d\beta
+\le C N^{-\gamma_a/2}.
+\]
+熵密度也有同阶积分均值界。故对几乎每个固定温度，原相互作用能量在两种 Gibbs 态中的差沿自然密度一秩集合趋零。
 
-## 依赖与工作方向
+**没有**由此推出所有整数秩的能量差趋零、每个温度的能量极限、非 singlet 概率消失或同秩 Gibbs 态趋近。压力上下包络相同，也仍可能是两个不同的值。
 
-抽象包络桥接具有自含证明。BFSS 的应用继承源广延热上界、源单侧物理秩恢复，以及此前固定正质量的有效谱比较；它们的上游证明未在本批重新认证。这里**不需要 dilute-block 正压力下界**，因为假设中的正态数增长自行提供低温压力下界。
+完整推导见 [casimir-pressure-envelope.md](work/casimir-pressure-envelope.md)。
 
-本批是解析推进，没有新增算例、数值校准、参数扫描或旧脚本重跑，没有声称使用不可用的子智能体，也未作独立或形式验证。Laplace／Tauberian、热倾斜和凸分析方法的标准 primary-source 背景在正文中注明，不作为未经核对的 BFSS 输入。
+## 依赖与下一目标
 
-研究重心据此分为两项实质目标：估计带荷、含自能与内积修正的有效算符的领先态数；或构造第十一批联合 Gram／能量判据所需的实际跨秩映射，以选择固定参数的唯一热极限。仅为领先系数继续提高同秩截断精度已非必要，既有 \(x+O(x^2)\) 计数误差足够。
+本批关键继承项是源带荷 moment-screen 恢复定理及有界补秩连续模。它们的上游几何证明没有重新认证。所用实际热预算仅来自初等 ambient 振子上界、一个不变 Gaussian 下界，以及此前径向加权估计的算符部分；**不需要长篇广延热覆盖或 dilute-block 下界，也不限制为足够低温**。所有量词仍先固定严格正质量，常数不一致于 \(m\downarrow0\)。
 
-固定小正质量下每个所需温度的全序列能量极限、随后零质量能量极限，以及匹配的 \(9/14\) 态数渐近均未证明。即使将来证明上述包络系数，也仍须单独完成原题的固定参数存在性要求；不能把小阶包络宽度当成已经为零。
+Casimir 能量罚项本身是已有工具；正文注明 Halimeh–Lang–Hauke 的 primary-source 背景，未从该文导入任何 BFSS 大秩定理。本批新增的是趋零系数下真实 Gibbs 态的筛选、次线性补秩热迹比较，以及由此推出的全秩压力包络和密度一热力学关系。
+
+本批为解析推进，没有新增算例、参数扫描、旧脚本重跑、子智能体独立复核或形式验证。前十二批仍有效的结论及其原有来源等级保留。
+
+下一实质目标可直接落在
+\(H_{N,m}^{\rm amb}+cN^{-a}\mathcal C_N\)
+这个明确的无 singlet 支持限制的算符家族上：证明其固定参数压力收敛，或建立匹配的低温压力渐近。后者在第十二批桥接定理的原有条件下可传回原模型的领先能量系数，但该渐近尚未得到。每个所需固定温度的全序列能量极限、随后的零质量能量极限，以及目标 \(t^{14/5}\) 系数，仍未解决。
