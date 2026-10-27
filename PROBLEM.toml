@@ -1,0 +1,807 @@
+[source]
+repository = "https://github.com/yuriever/theoretical-physics-research-atlas"
+
+[[problem]]
+directory = "0001-lin-pei-divisibility"
+id = 1
+title = "Lin–Pei divisibility for holomorphic VOA characters"
+path = "research/problems/01-lin-pei-divisibility.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0002-calabi-yau-threefold-hodge-bound"
+id = 2
+title = "Uniform boundedness of Hodge numbers for projective CY₃s"
+path = "research/problems/02-calabi-yau-threefold-hodge-bounds.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0003-colored-jones-volume-conjecture"
+id = 3
+title = "Colored-Jones volume conjecture for all hyperbolic knots"
+path = "research/problems/03-colored-jones-volume-conjecture.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0004-bfss-ground-state"
+id = 4
+title = "Unique L² zero-energy state of SU(N) BFSS for every N"
+path = "research/problems/04-bfss-ground-state.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0005-syk-sine2-universality"
+id = 5
+title = "Sine₂ limit at the spectral center of fixed-q=4 SYK"
+path = "research/problems/05-syk-sine2-universality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0006-tree-amplituhedron-positive-geometry"
+id = 6
+title = "Positive geometry of general tree m=4 amplituhedra"
+path = "research/problems/06-tree-amplituhedron-positive-geometry.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0007-yang-mills-existence-mass-gap"
+id = 7
+title = "Four-dimensional Yang–Mills existence and mass gap"
+path = "research/problems/07-yang-mills-existence-mass-gap.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0008-phi4-motivic-coaction"
+id = 8
+title = "Coaction closure of primitive φ⁴ motivic periods (full realization version)"
+path = "research/problems/08-phi4-motivic-coaction.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0009-seven-loop-supergravity"
+id = 9
+title = "Determination of the seven-loop N=8 supergravity four-graviton UV coefficient"
+path = "research/problems/09-seven-loop-supergravity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0010-color-kinematics-duality"
+id = 10
+title = "Color–kinematics representations at all loops and multiplicities"
+path = "research/problems/10-color-kinematics-duality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0011-cft-distance-conjecture"
+id = 11
+title = "2D CFT distance: infinite distance ⇒ gap closure"
+path = "research/problems/11-cft-distance-conjecture.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0012-six-dimensional-a-theorem"
+id = 12
+title = "Weak a-theorem for general six-dimensional unitary RG flows"
+path = "research/problems/12-six-dimensional-a-theorem.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0013-three-dimensional-ising-limit"
+id = 13
+title = "Non-Gaussian conformal scaling limit of critical 3D Ising"
+path = "research/problems/13-three-dimensional-ising-limit.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0014-scale-implies-conformal"
+id = 14
+title = "Scale ⇒ conformal in local unitary 4D QFT"
+path = "research/problems/14-scale-implies-conformal.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0015-three-dimensional-bosonization"
+id = 15
+title = "Independent continuum construction of 3D seed bosonization"
+path = "research/problems/15-three-dimensional-bosonization.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0016-monster-voa-uniqueness"
+id = 16
+title = "FLM uniqueness of the Monster VOA"
+path = "research/problems/16-monster-voa-uniqueness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0017-higgs-branch-reconstruction"
+id = 17
+title = "Higgs branch reconstruction for general 4D N=2 SCFTs"
+path = "research/problems/17-higgs-branch-reconstruction.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0018-sen-noncoprime-vanishing"
+id = 18
+title = "The noncoprime, high-charge L² vanishing sector of Sen's conjecture"
+path = "research/problems/18-sen-noncoprime-vanishing.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0019-calabi-yau-movable-cone"
+id = 19
+title = "The Morrison–Kawamata movable-cone conjecture for CY₃"
+path = "research/problems/19-calabi-yau-movable-cone.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0020-quintic-gepner-stability"
+id = 20
+title = "Gepner-type stability on smooth quintics (locally finite version)"
+path = "research/problems/20-quintic-gepner-stability.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0021-bfss-low-temperature-energy"
+id = 21
+title = "The BFSS low-temperature energy coefficient with a fixed infrared prescription"
+path = "research/problems/21-bfss-low-temperature-energy.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0022-ikkt-anisotropy"
+id = 22
+title = "Large-N spontaneous anisotropy in Euclidean IKKT"
+path = "research/problems/22-ikkt-anisotropy.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0023-vafa-witten-s-duality"
+id = 23
+title = "Vafa–Witten S-duality on specified surfaces at all prime ranks"
+path = "research/problems/23-vafa-witten-s-duality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0024-wrt-asymptotic-expansion"
+id = 24
+title = "SU(2) WRT asymptotics for closed three-manifolds (half-integer version)"
+path = "research/problems/24-wrt-asymptotic-expansion.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0025-martin-sequence-completeness"
+id = 25
+title = "Completeness of the Martin sequence for equality of φ⁴ periods"
+path = "research/problems/25-martin-sequence-completeness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0026-antipodal-amplitude-duality"
+id = 26
+title = "All-loop antipodal amplitude–form-factor duality at symbol level"
+path = "research/problems/26-antipodal-amplitude-duality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0027-heptagon-symbol-bootstrap"
+id = 27
+title = "All-loop existence and uniqueness in the heptagon MHV symbol bootstrap"
+path = "research/problems/27-heptagon-symbol-bootstrap.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0028-virasoro-graded-unitarity"
+id = 28
+title = "Graded unitarity of (2,q) Virasoro minimal VOAs (corrected parity)"
+path = "research/problems/28-virasoro-graded-unitarity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0029-o3-lattice-mass-gap"
+id = 29
+title = "Exponential spin-correlation decay in the planar O(3) lattice sigma model"
+path = "research/problems/29-o3-lattice-mass-gap.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0030-unitary-voa-aqft-locality"
+id = 30
+title = "Universal AQFT-locality of unitary VOAs"
+path = "research/problems/30-unitary-voa-aqft-locality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0031-all-genus-voa-reconstruction"
+id = 31
+title = "Reconstruction of unitary VOAs from all-genus partition functions"
+path = "research/problems/31-all-genus-voa-reconstruction.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0032-finite-group-orbifold-regularity"
+id = 32
+title = "Strong rationality of arbitrary finite-group VOA orbifolds"
+path = "research/problems/32-finite-group-orbifold-regularity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0033-local-p2-ts-st-correspondence"
+id = 33
+title = "Exact TS/ST spectral determinant for local P²"
+path = "research/problems/33-local-p2-ts-st-correspondence.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0034-ads-scalar-collapse"
+id = 34
+title = "Fixed-Gaussian scalar collapse in reflecting AdS₄"
+path = "research/problems/34-ads-scalar-collapse.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0035-ads-riemannian-penrose-inequality"
+id = 35
+title = "Connected time-symmetric asymptotically hyperbolic Penrose inequality"
+path = "research/problems/35-ads-riemannian-penrose-inequality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0036-maulik-toda-gw-bps-correspondence"
+id = 36
+title = "Maulik–Toda sheaf invariants equal GW-defined BPS coefficients"
+path = "research/problems/36-maulik-toda-gw-bps-correspondence.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0037-calabi-yau-fourfold-dt4-gv"
+id = 37
+title = "Genus-zero DT4/GV correspondence with one degree-four insertion"
+path = "research/problems/37-calabi-yau-fourfold-dt4-gv.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0038-six-point-complete-monotonicity"
+id = 38
+title = "All-loop complete monotonicity of the six-point MHV amplitude"
+path = "research/problems/38-six-point-complete-monotonicity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0039-syk-r-charge-concentration"
+id = 39
+title = "Finite-N R-charge concentration in the standard N=2 SYK model"
+path = "research/problems/39-syk-r-charge-concentration.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0040-dbrane-jacobi-coefficient-counting"
+id = 40
+title = "Generic Euler characteristics of the (1,1,1,N) D-brane vacuum quotients"
+path = "research/problems/40-dbrane-jacobi-coefficient-counting.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0041-weil-petersson-diameter"
+id = 41
+title = "Uniform square-root genus bound for the Weil–Petersson diameter"
+path = "research/problems/41-weil-petersson-diameter.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0042-squarefree-aj-conjecture"
+id = 42
+title = "Corrected squarefree AJ conjecture for all knots"
+path = "research/problems/42-squarefree-aj-conjecture.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0043-modular-tensor-category-voa-realization"
+id = 43
+title = "Strongly rational VOA realization of every modular tensor category"
+path = "research/problems/43-modular-tensor-category-voa-realization.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0044-d1-d5-bps-nonrenormalization"
+id = 44
+title = "D1–D5 BPS non-renormalization beyond second-order lifting"
+path = "research/problems/44-d1-d5-bps-nonrenormalization.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0045-higher-dimensional-cft-distance"
+id = 45
+title = "Higher-dimensional CFTs: higher-spin towers at infinite distance"
+path = "research/problems/45-higher-dimensional-cft-distance.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0046-covariant-holographic-entropy-cone"
+id = 46
+title = "Covariant holographic entropy cone equality in a fixed regulated classical geometry class"
+path = "research/problems/46-covariant-holographic-entropy-cone.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0047-yang-mills-theta-pi-cp-breaking"
+id = 47
+title = "Zero-temperature CP breaking in pure SU(2) Yang–Mills at theta = pi"
+path = "research/problems/47-yang-mills-theta-pi-cp-breaking.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0048-yang-mills-cp-broken-deconfined-phase"
+id = 48
+title = "A CP-broken deconfined thermal phase in pure SU(2) Yang–Mills"
+path = "research/problems/48-yang-mills-cp-broken-deconfined-phase.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0049-kerr-cauchy-horizon-inextendibility"
+id = 49
+title = "Generic Lipschitz inextendibility of near-Kerr Cauchy horizons"
+path = "research/problems/49-kerr-cauchy-horizon-inextendibility.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0050-type-iib-degeneration-rank-bound"
+id = 50
+title = "Type-II Calabi–Yau threefold degenerations: the b ≤ 19 bound"
+path = "research/problems/50-type-iib-degeneration-rank-bound.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0051-electric-magnetic-tower-cone-alignment"
+id = 51
+title = "The electric–magnetic S-map and the CY3 infinity cone"
+path = "research/problems/51-electric-magnetic-tower-cone-alignment.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0052-geometric-sublattice-axion-wgc"
+id = 52
+title = "Geometric sublattice axion weak gravity in Calabi–Yau orientifolds"
+path = "research/problems/52-geometric-sublattice-axion-wgc.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0053-calabi-yau-effective-cone-hole"
+id = 53
+title = "Non-trivial Hilbert-basis holes in Calabi–Yau effective cones"
+path = "research/problems/53-calabi-yau-effective-cone-holes.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0054-isolated-atypical-hodge-loci-finiteness"
+id = 54
+title = "Finiteness of isolated maximal atypical Hodge-special points in CY4 families"
+path = "research/problems/54-isolated-atypical-hodge-loci-finiteness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0055-uniform-tadpole-moduli-bound"
+id = 55
+title = "A uniform tadpole cost for complete geometric Hodge-vacuum stabilization"
+path = "research/problems/55-uniform-tadpole-moduli-bound.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0056-calabi-yau-threefold-deformation-finiteness"
+id = 56
+title = "Finiteness of deformation classes of projective CY₃ compactification geometries"
+path = "research/problems/56-calabi-yau-threefold-deformation-finiteness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0057-localized-dgkt-scale-separation"
+id = 57
+title = "Localized rigid-CY DGKT AdS4 families with parametric scale separation"
+path = "research/problems/57-localized-dgkt-scale-separation.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0058-large-gap-full-cft-realization"
+id = 58
+title = "Full CFT realization of the threshold-gap modular-spectrum families"
+path = "research/problems/58-large-gap-full-cft-realization.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0059-integral-modular-extremal-gap"
+id = 59
+title = "Sharp asymptotic primary gap for discrete integral modular spectra"
+path = "research/problems/59-integral-modular-extremal-gap.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0060-virasoro-ope-universality"
+id = 60
+title = "Rigorous large-spin Virasoro mean-field OPE-density universality"
+path = "research/problems/60-virasoro-ope-universality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0061-froissart-growth-elastic-unitarity"
+id = 61
+title = "Froissart growth with exact elastic unitarity"
+path = "research/problems/61-froissart-growth-elastic-unitarity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0062-o4-exact-borel-reconstruction"
+id = 62
+title = "Exact Borel reconstruction of the O(4) finite-density ground-state energy"
+path = "research/problems/62-o4-exact-borel-reconstruction.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0063-syk-strong-subsystem-eth"
+id = 63
+title = "Central-band strong subsystem ETH for fixed-q=4 SYK"
+path = "research/problems/63-syk-strong-subsystem-eth.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0064-ising-energy-diffusion"
+id = 64
+title = "Diffusive energy scaling in a fixed tilted-field Ising chain"
+path = "research/problems/64-ising-energy-diffusion.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0065-unitary-haagerup-c8"
+id = 65
+title = "Unitary Haagerup-center realization at central charge 8"
+path = "research/problems/65-unitary-haagerup-c8.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0066-adjoint-qcd2-sine-law"
+id = 66
+title = "Small-mass k-string sine law in SU(N) adjoint QCD2"
+path = "research/problems/66-adjoint-qcd2-sine-law.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0067-noninteger-renyi-qnec"
+id = 67
+title = "Noninteger sandwiched Rényi QNEC for half-sided modular inclusions"
+path = "research/problems/67-noninteger-renyi-qnec.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0068-cigar-microstate-reflection"
+id = 68
+title = "Cigar reflection from non-singlet MQM microstates"
+path = "research/problems/68-cigar-microstate-reflection.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0069-bfss-higher-rank-excited-state"
+id = 69
+title = "Higher-rank normalizable excited states in BFSS"
+path = "research/problems/69-bfss-higher-rank-excited-states.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0070-bfss-finite-mass-point-spectrum"
+id = 70
+title = "Finite-mass accumulation of the BFSS positive point spectrum"
+path = "research/problems/70-bfss-finite-mass-point-spectrum.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0071-bfss-quadrupole-point-spectrum"
+id = 71
+title = "Finite-mass point-spectrum weight in the BFSS quadrupole response"
+path = "research/problems/71-bfss-quadrupole-point-spectrum.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0072-bfss-massive-asymptotic-sector"
+id = 72
+title = "Covariant massive BFSS asymptotic sector in the ordered scattering limit"
+path = "research/problems/72-bfss-massive-asymptotic-sector.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0073-exotic-seven-sphere-corrected-index-detection"
+id = 73
+title = "Smooth type detection by the corrected BGKT index character"
+path = "research/problems/73-exotic-seven-sphere-corrected-index-detection.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0074-exotic-seven-sphere-kk-index-matching"
+id = 74
+title = "Complete KK index matching with specified supersymmetric boundaries"
+path = "research/problems/74-exotic-seven-sphere-kk-index-matching.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0075-exotic-cone-quantum-chiral-ring"
+id = 75
+title = "Abelian UV realization of the graded chiral branch of an exotic SE cone"
+path = "research/problems/75-exotic-cone-quantum-chiral-ring.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0076-exotic-seven-sphere-supersymmetric-circle"
+id = 76
+title = "Supersymmetry-preserving locally free circles on exotic SE seven-spheres"
+path = "research/problems/76-exotic-seven-sphere-supersymmetric-circle.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0077-nonanomalous-cft-vacuum-reconstruction"
+id = 77
+title = "Nonanomalous compact CFT reconstruction from closed surfaces"
+path = "research/problems/77-nonanomalous-cft-vacuum-reconstruction.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0078-anomalous-analytic-cft-reconstruction"
+id = 78
+title = "Analytic CFT reconstruction with a fixed line-valued sewing anomaly"
+path = "research/problems/78-anomalous-analytic-cft-reconstruction.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0079-local-field-vacuum-sewing-reconstruction"
+id = 79
+title = "Local field reconstruction from all-genus raw vacuum sewing data"
+path = "research/problems/79-local-field-vacuum-sewing-reconstruction.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0080-n4-sym-dressed-unsigned-entropy"
+id = 80
+title = "Dressed unsigned BPS entropy in N=4 SYM"
+path = "research/problems/80-n4-sym-dressed-unsigned-entropy.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0081-n4-sym-index-dressed-entropy"
+id = 81
+title = "Superconformal-index entropy across dressed black-hole phases"
+path = "research/problems/81-n4-sym-index-dressed-entropy.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0082-n4-sym-e2-degeneration"
+id = 82
+title = "Higher quantum lifting and E2 degeneration in N=4 SYM"
+path = "research/problems/82-n4-sym-e2-degeneration.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0083-n4-sym-first-obstruction-parity"
+id = 83
+title = "First-obstruction charge-conjugation selection in N=4 SYM"
+path = "research/problems/83-n4-sym-first-obstruction-parity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0084-n4-sym-classical-bmn-onset"
+id = 84
+title = "All-rank classical BMN onset in N=4 SYM"
+path = "research/problems/84-n4-sym-classical-bmn-onset.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0085-n4-sym-r007-second-obstruction"
+id = 85
+title = "The second quantum obstruction of the SU(3) R-007 class"
+path = "research/problems/85-n4-sym-r007-second-obstruction.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0086-stable-cartan-image-saturation"
+id = 86
+title = "Stable Cartan-image saturation"
+path = "research/problems/86-stable-cartan-image-saturation.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0087-symplectic-cartan-faithfulness"
+id = 87
+title = "Cartan faithfulness of physical symplectic stable cohomology"
+path = "research/problems/87-symplectic-cartan-faithfulness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0088-schur-graviton-completeness"
+id = 88
+title = "Schur-sector graviton completeness in interacting SU(N) SYM"
+path = "research/problems/88-schur-graviton-completeness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0089-ising-subsequential-qft-existence"
+id = 89
+title = "Variance-normalized nonzero QFT from critical 3D Ising"
+path = "research/problems/89-ising-subsequential-qft-existence.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0090-n4-sym-exact-finite-coupling-parity"
+id = 90
+title = "Exact finite coupling parity selection in N=4 SYM"
+path = "research/problems/90-n4-sym-exact-finite-coupling-parity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0091-sixd-ade-chiral-algebra"
+id = 91
+title = "ADE chiral-algebra identification in six-dimensional (2,0) theories"
+path = "research/problems/91-sixd-ade-chiral-algebra.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0092-sixd-exceptional-cohomology-symmetry"
+id = 92
+title = "Exceptional symmetry on exact six-dimensional holomorphic cohomology"
+path = "research/problems/92-sixd-exceptional-cohomology-symmetry.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0093-cft-weak-charge-superadditivity"
+id = 93
+title = "Weak charge superadditivity in unitary CFTs"
+path = "research/problems/93-cft-weak-charge-superadditivity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0094-sinh-gordon-multipoint-convergence"
+id = 94
+title = "Multipoint form-factor convergence for the sinh-Gordon field"
+path = "research/problems/94-sinh-gordon-multipoint-convergence.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0095-calabi-yau-transition-web-connectedness"
+id = 95
+title = "Connectedness of the simply connected Calabi–Yau threefold transition web"
+path = "research/problems/95-calabi-yau-transition-web-connectedness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0096-fermionic-lattice-onsiteability"
+id = 96
+title = "Completeness of fermionic lattice onsiteability obstructions"
+path = "research/problems/96-fermionic-lattice-onsiteability.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0097-smooth-stationary-kerr-uniqueness"
+id = 97
+title = "Smooth stationary Kerr uniqueness without a small-spin hypothesis"
+path = "research/problems/97-smooth-stationary-kerr-uniqueness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0098-xxx-stationary-kpz-scaling"
+id = 98
+title = "Stationary KPZ two-point scaling in the isotropic XXX chain"
+path = "research/problems/98-xxx-stationary-kpz-scaling.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0099-hull-strominger-global-uniqueness"
+id = 99
+title = "Global uniqueness for the Chern Hull–Strominger system in a fixed corrected Aeppli class"
+path = "research/problems/99-hull-strominger-global-uniqueness.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0100-cosmological-tubing-differential-identity"
+id = 100
+title = "Canonical tubing differential identity for cosmological wavefunctions"
+path = "research/problems/100-cosmological-tubing-differential-identity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0101-ads4-boundary-f-inequality"
+id = 101
+title = "Massive-bulk AdS4 boundary F inequality"
+path = "research/problems/101-ads4-boundary-f-inequality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0102-scalar-eft-moment-convex-hull"
+id = 102
+title = "Scalar EFT moment-hull exhaustion"
+path = "research/problems/102-scalar-eft-moment-convex-hull.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0103-fixed-hamiltonian-marginal-complexity-growth"
+id = 103
+title = "Uniform marginal complexity growth for a fixed Hamiltonian"
+path = "research/problems/103-fixed-hamiltonian-marginal-complexity-growth.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0104-complexity-geometry-long-distance-universality"
+id = 104
+title = "Exact long-distance universality of complexity geometry"
+path = "research/problems/104-complexity-geometry-long-distance-universality.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0105-python-lunch-clean-decoding"
+id = 105
+title = "Python's Lunch and optimal clean decoding"
+path = "research/problems/105-python-lunch-clean-decoding.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0106-dssyk-mesonic-spectral-matching"
+id = 106
+title = "DSSYK singlet–meson spectral matching at one positive coupling"
+path = "research/problems/106-dssyk-mesonic-spectral-matching.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0107-three-dimensional-ct-sphere-free-energy-bound"
+id = 107
+title = "Universal stress-tensor / sphere-free-energy bound in three-dimensional CFT"
+path = "research/problems/107-three-dimensional-ct-sphere-free-energy-bound.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0108-higher-point-cft-reflection-positivity"
+id = 108
+title = "Higher-point reflection positivity from weak Euclidean CFT axioms"
+path = "research/problems/108-higher-point-cft-reflection-positivity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0109-qed-modified-scattering-adiabatic-limit"
+id = 109
+title = "All-order modified scattering forms in massive-electron QED"
+path = "research/problems/109-qed-modified-scattering-adiabatic-limit.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0110-quintic-primitive-d4-msw-modularity"
+id = 110
+title = "Quintic primitive-D4 MSW modularity"
+path = "research/problems/110-quintic-primitive-d4-msw-modularity.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0111-topological-mpo-fusion-splitting-compatibility"
+id = 111
+title = "Fusion and splitting compatibility for topological injective MPOs"
+path = "research/problems/111-topological-mpo-fusion-splitting-compatibility.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0112-haar-network-von-neumann-reflected-entropy"
+id = 112
+title = "Von Neumann reflected entropy in Haar random tensor networks"
+path = "research/problems/112-haar-network-von-neumann-reflected-entropy.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0113-ds3-virasoro-partial-wave-transform"
+id = 113
+title = "Two-branch gravitational Virasoro partial-wave transform on the four-punctured sphere"
+path = "research/problems/113-ds3-virasoro-partial-wave-transform.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0114-ds4-canonical-edge-factor"
+id = 114
+title = "Fixed Gaussian tube-splitting test of the dS4 edge factor"
+path = "research/problems/114-ds4-canonical-edge-factor.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+
+[[problem]]
+directory = "0115-bmn-total-index-linear-entropy"
+id = 115
+title = "All-vacuum BMN matrix-model index entropy at quadratic charge"
+path = "research/problems/115-bmn-total-index-linear-entropy.md"
+commit = "9f02d640540885f540e920559bab8e689f8b3e2d"

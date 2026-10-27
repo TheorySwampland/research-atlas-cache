@@ -1,0 +1,107 @@
+"""Maintain the problem directories of research-cache from PROBLEM.toml.
+
+Commands:
+    sync    Create each registered problem directory, write its problem.md snapshot
+            from the local Atlas clone at the registered commit, and regenerate PROBLEM.md.
+    check   Verify that snapshots match the registered source, that every directory under
+            problem/ is registered, and that PROBLEM.md is up to date. Exit 1 on any finding.
+"""
+
+import argparse
+import re
+import subprocess
+import sys
+import tomllib
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+REGISTRY = ROOT / "PROBLEM.toml"
+VIEW = ROOT / "PROBLEM.md"
+PROBLEM_DIR = ROOT / "problem"
+DEFAULT_ATLAS = Path.home() / "Project/Research/reference/theoretical-physics-research-atlas"
+DIRECTORY_PATTERN = re.compile(r"^(\d{4})-[a-z0-9]+(-[a-z0-9]+)*$")
+
+
+def load_registry():
+    with REGISTRY.open("rb") as file:
+        data = tomllib.load(file)
+    return data["source"], data["problem"]
+
+
+def upstream(atlas, commit, path):
+    result = subprocess.run(
+        ["git", "-C", str(atlas), "show", f"{commit}:{path}"],
+        capture_output=True,
+        check=True,
+    )
+    return result.stdout
+
+
+def render_view(source, problems):
+    repository = source["repository"].rstrip("/")
+    lines = [
+        "# Problem",
+        "",
+        f"Generated from `PROBLEM.toml` by `script/problem.py`; do not edit by hand. Source: [{repository.removeprefix('https://github.com/')}]({repository}).",
+        "",
+        "| Directory | ID | Title |",
+        "| --- | --- | --- |",
+    ]
+    for problem in sorted(problems, key=lambda p: p["id"]):
+        link = f"{repository}/blob/{problem['commit']}/{problem['path']}"
+        title = problem["title"].replace("|", "\\|")
+        lines.append(f"| [`{problem['directory']}`](problem/{problem['directory']}/problem.md) | {problem['id']} | [{title}]({link}) |")
+    return "\n".join(lines) + "\n"
+
+
+def sync(atlas):
+    source, problems = load_registry()
+    for problem in problems:
+        directory = PROBLEM_DIR / problem["directory"]
+        directory.mkdir(parents=True, exist_ok=True)
+        (directory / "problem.md").write_bytes(upstream(atlas, problem["commit"], problem["path"]))
+    VIEW.write_text(render_view(source, problems))
+    print(f"Synced {len(problems)} problems.")
+    return 0
+
+
+def check(atlas):
+    source, problems = load_registry()
+    finding = []
+    seen_directory, seen_id = set(), set()
+    for problem in problems:
+        name = problem["directory"]
+        match = DIRECTORY_PATTERN.match(name)
+        if not match or int(match.group(1)) != problem["id"]:
+            finding.append(f"{name}: directory name does not match the pattern or ID {problem['id']}")
+        if name in seen_directory or problem["id"] in seen_id:
+            finding.append(f"{name}: duplicate directory or ID")
+        seen_directory.add(name)
+        seen_id.add(problem["id"])
+        snapshot = PROBLEM_DIR / name / "problem.md"
+        if not snapshot.is_file():
+            finding.append(f"{name}: missing problem.md")
+        elif snapshot.read_bytes() != upstream(atlas, problem["commit"], problem["path"]):
+            finding.append(f"{name}: problem.md differs from {problem['path']} at {problem['commit'][:7]}")
+    if PROBLEM_DIR.is_dir():
+        for directory in sorted(PROBLEM_DIR.iterdir()):
+            if directory.is_dir() and directory.name not in seen_directory:
+                finding.append(f"{directory.name}: not registered in PROBLEM.toml")
+    if not VIEW.is_file() or VIEW.read_text() != render_view(source, problems):
+        finding.append("PROBLEM.md: out of date; run sync")
+    for line in finding:
+        print(line)
+    print(f"Checked {len(problems)} problems: {len(finding)} finding(s).")
+    return 1 if finding else 0
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("command", choices=["sync", "check"])
+    parser.add_argument("--atlas", type=Path, default=DEFAULT_ATLAS, help=f"local Atlas clone (default: {DEFAULT_ATLAS})")
+    args = parser.parse_args()
+    return {"sync": sync, "check": check}[args.command](args.atlas)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
