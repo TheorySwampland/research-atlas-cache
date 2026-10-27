@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-28",
+  "cache_batch": 7,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "previous_cache_batch_commit": "b0eee3693e592de846b3788f716e2490ac6c93a3",
+  "target_base_commit": "c6b75e17f8fc2613af5aac3cb0ea822529b9864a",
+  "prior_attempt_blob": "56bd3d9e20e4266e07b38995befee8f74e861264",
+  "source_files": [
+    {
+      "path": "input/openai/threshold-bound-state/sections/02-algebra.tex",
+      "blob_sha": "23c3fbec0333dfa2ad593fafeb3d5e6c03f1e879",
+      "used_scope": "Massless charge polynomial, kinetic symbol, bracket multiplier square, canonical gauge-singlet charge square and closed domains. No existence or index conclusion is used."
+    },
+    {
+      "path": "work/su3-zero-accumulation.md",
+      "blob_sha": "38798ac8d4b4950b1c30a151c8c34929851207d2",
+      "used_scope": "Equation (3), the qualitative complete SU(3) first-moment estimate, only for band-wide exclusion and multiplicity applications. Its constant remains unevaluated."
+    }
+  ],
+  "cache_dependencies": [
+    {
+      "path": "work/hermite-full-residual.md",
+      "blob_sha": "e99c52859461b744fd687bb2045c1d6cc5d232d8"
+    },
+    {
+      "path": "work/complete-hermite-atom-detector.md",
+      "role": "Previous complete-frame formulation; the new real-charge route retains the earlier scope boundary."
+    }
+  ],
+  "external_background": [
+    {
+      "title": "Computing Spectral Measures and Spectral Types",
+      "author": "Matthew J. Colbrook",
+      "doi": "10.1007/s00220-021-04072-4",
+      "arxiv": "1908.06721",
+      "role": "Prior general rectangular-resolvent methodology; not claimed as a new theorem in this attempt."
+    }
+  ],
+  "new_note": [
+    "work/charge-occupation-localization.md",
+    "work/compact-charge-certificate.md"
+  ],
+  "verification": {
+    "mode": "internal analytic derivation and domain/constant/quantifier check",
+    "new_example_computed": false,
+    "new_numerical_script": false,
+    "new_proofs_independently_reviewed": false,
+    "inherited_moment_proof_independently_audited": false,
+    "actual_BFSS_matrix_evaluated": false,
+    "actual_exclusion_interval_certified": false,
+    "higher_rank_eigenvalue_constructed": false
+  },
+  "evidence_boundary": "The two-shell charge identity, explicit commutator and two-sided penalized-form enclosure use canonical algebra/domain data, not an inherited eigenstate moment bound. Whole-band SU(3) exclusion and multiplicity use the separate qualitative moment premise. A bounded penalty-ratio sequence would imply an actual finite-moment atom, but no such sequence is supplied. The original all-rank question remains unresolved."
+}
