@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "arithmetic": "exact integer and rational; standard library only",
+  "source_sha": "adaae4f7dae63e75d0921576afbdae399a83a47b",
+  "adjunction_arrays": {
+    "full_primary_adjoint_coefficients": 40,
+    "complete_even_odd_coordinate_adjunctions": 41,
+    "scope": "zero-mode coefficient identities; no integral adjoint assumed"
+  },
+  "actual_adjoint_type": {
+    "scope": "one noncommuting rational matrix fixture with actual adjunction type, not a VOA",
+    "h": 5,
+    "original_c": "2",
+    "Gram_diagonal": [
+      4,
+      6,
+      6
+    ],
+    "symmetric_cross_trace_checks": 36,
+    "exact_two_and_four_remainder_identities": 2,
+    "common_operator_clearing": 6,
+    "complete_physical_scalar": "71060075/12",
+    "retained_mod_four_scalar": "27079001/36",
+    "cleared_difference": "186101224",
+    "commuting_square_negative_control": {
+      "Tr_rE2": "1",
+      "Tr_rE_squared": "4"
+    },
+    "reflection_only_ordered_cross_trace_negative_control": [
+      "0",
+      "1"
+    ]
+  },
+  "complete_coefficient_congruences": {
+    "adjacent_mod_four_coefficient_checks": 8,
+    "coefficient_grades": [
+      5,
+      10
+    ],
+    "scope": "two existing algebraic parity branches, not VOA-family tests"
+  },
+  "second_placement_top_compression": {
+    "scope": "marked rectangular algebra fixture; charged gaps are proved in the note, not imposed by arbitrary matrix values",
+    "neutral_dimension": 5,
+    "charged_top_tensor_dimension": 4,
+    "original_c": "2",
+    "reflected_square": "14236888",
+    "vacuum_constant_c_squared_D": "8",
+    "full_characteristic_polynomial": {
+      "0": "1",
+      "1": "-3798",
+      "2": "7296",
+      "3": "13824"
+    },
+    "reflected_power_checks": 5,
+    "charged_reflection_tensor_is_integral": false,
+    "retained_reflection_and_vacuum_negative_controls": "passed"
+  },
+  "fixed_top_pencils": {
+    "scope": "whole binomial coefficient bases, not assigned physical observations",
+    "exact_integral_span_certificates": [
+      {
+        "family": "unreflected_Y",
+        "binomial_degree": 9,
+        "ordinary_anchor_grades": [
+          6,
+          15
+        ],
+        "integer_inverse_size": 10,
+        "largest_integer_inverse_entry": 140140
+      },
+      {
+        "family": "higher_reflected_X",
+        "binomial_degree": 4,
+        "ordinary_anchor_grades": [
+          11,
+          15
+        ],
+        "integer_inverse_size": 5,
+        "largest_integer_inverse_entry": 5005
+      }
+    ],
+    "complete_binomial_product_identities": 50,
+    "unique_highest_degree_pair": [
+      [
+        4,
+        9
+      ]
+    ],
+    "highest_coefficient_actual_vanishing_premise": "The partial top trace of V_{h-1} is zero for odd h, by skew adjunction in the original reflected top form; V_{h-1} itself need not vanish",
+    "higher_reflected_square_degree_bound": 13,
+    "odd_h_degree_bound": 12,
+    "endpoint_vacuum_boundary_is_retained": true
+  },
+  "limits": "No universal cost, integral charged reflection, deletion of native source rows, or VOA realization is inferred."
+}

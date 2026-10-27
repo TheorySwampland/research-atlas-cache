@@ -1,0 +1,246 @@
+{
+  "status": "passed",
+  "arithmetic": "exact rational/integer and rational polynomials; standard library only",
+  "coordinate_inversion": {
+    "formal_orders": 12,
+    "polynomial_identities_in_cover_exponent": 24,
+    "scope": "commuting cover/inversion chart identity; no chosen VOA or numerical cover exponent"
+  },
+  "casimir_adjunction": {
+    "complete_integer_convolution_coefficients": 3800,
+    "retained_terms": "all positive L1 components and all Hasse reflection descendants, including vacuum boundary"
+  },
+  "pair_and_section_adjunction": {
+    "scope": "all monomial coefficients in the stated formal carriers; no independent observation values",
+    "collision_adjoint_comparisons": 8058,
+    "literal_mode_shift_comparisons": 16542,
+    "finite_section_adjoint_coefficients": 5631,
+    "cases": [
+      {
+        "n": 1,
+        "m": 5,
+        "kappa": 1,
+        "prime": 2,
+        "output_l": 0,
+        "input_j": 0,
+        "complete_polynomial_basis_size": 14,
+        "section_rows": 12
+      },
+      {
+        "n": 1,
+        "m": 5,
+        "kappa": 1,
+        "prime": 2,
+        "output_l": 2,
+        "input_j": 0,
+        "complete_polynomial_basis_size": 16,
+        "section_rows": 13
+      },
+      {
+        "n": 1,
+        "m": 5,
+        "kappa": 1,
+        "prime": 2,
+        "output_l": 0,
+        "input_j": 2,
+        "complete_polynomial_basis_size": 16,
+        "section_rows": 13
+      },
+      {
+        "n": 1,
+        "m": 5,
+        "kappa": 1,
+        "prime": 2,
+        "output_l": 2,
+        "input_j": 4,
+        "complete_polynomial_basis_size": 20,
+        "section_rows": 15
+      },
+      {
+        "n": 1,
+        "m": 7,
+        "kappa": 1,
+        "prime": 3,
+        "output_l": 0,
+        "input_j": 0,
+        "complete_polynomial_basis_size": 20,
+        "section_rows": 16
+      },
+      {
+        "n": 1,
+        "m": 7,
+        "kappa": 1,
+        "prime": 3,
+        "output_l": 3,
+        "input_j": 0,
+        "complete_polynomial_basis_size": 23,
+        "section_rows": 17
+      },
+      {
+        "n": 1,
+        "m": 7,
+        "kappa": 1,
+        "prime": 3,
+        "output_l": 0,
+        "input_j": 3,
+        "complete_polynomial_basis_size": 23,
+        "section_rows": 17
+      },
+      {
+        "n": 1,
+        "m": 7,
+        "kappa": 1,
+        "prime": 3,
+        "output_l": 3,
+        "input_j": 6,
+        "complete_polynomial_basis_size": 29,
+        "section_rows": 19
+      },
+      {
+        "n": 2,
+        "m": 5,
+        "kappa": 2,
+        "prime": 3,
+        "output_l": 0,
+        "input_j": 0,
+        "complete_polynomial_basis_size": 28,
+        "section_rows": 23
+      },
+      {
+        "n": 2,
+        "m": 5,
+        "kappa": 2,
+        "prime": 3,
+        "output_l": 3,
+        "input_j": 0,
+        "complete_polynomial_basis_size": 31,
+        "section_rows": 24
+      },
+      {
+        "n": 2,
+        "m": 5,
+        "kappa": 2,
+        "prime": 3,
+        "output_l": 0,
+        "input_j": 3,
+        "complete_polynomial_basis_size": 31,
+        "section_rows": 24
+      },
+      {
+        "n": 2,
+        "m": 5,
+        "kappa": 2,
+        "prime": 3,
+        "output_l": 3,
+        "input_j": 6,
+        "complete_polynomial_basis_size": 37,
+        "section_rows": 26
+      }
+    ]
+  },
+  "retained_source_cross_coefficient": {
+    "scope": "one retained original coefficient obstruction; no claim about its actual Gram value or VOA realization",
+    "configuration": {
+      "n": 1,
+      "m": 5,
+      "kappa": 1,
+      "prime": 2,
+      "middle_j": 16
+    },
+    "original_word_rows": [
+      {
+        "q": 4,
+        "q_prime": 8,
+        "complete_word_coefficient": "0",
+        "residue_mod2": 0,
+        "all_original_a_contributions": []
+      },
+      {
+        "q": 8,
+        "q_prime": 4,
+        "complete_word_coefficient": "3005453383716430941153915702580808014758204345759/6938893903907228377647697925567626953125",
+        "residue_mod2": 1,
+        "all_original_a_contributions": [
+          {
+            "a": 5,
+            "word_coefficient": "17436712529974381023635620088458293602043/17763568394002504646778106689453125",
+            "residue_mod2": 1
+          },
+          {
+            "a": 6,
+            "word_coefficient": "-4323742055609297142179108113676496680669172/88817841970012523233890533447265625",
+            "residue_mod2": 0
+          },
+          {
+            "a": 7,
+            "word_coefficient": "44085138053935500591791125092434389529303418/88817841970012523233890533447265625",
+            "residue_mod2": 0
+          },
+          {
+            "a": 8,
+            "word_coefficient": "-451211620261248869892446102326997910949158791868/277555756156289135105907917022705078125",
+            "residue_mod2": 0
+          },
+          {
+            "a": 9,
+            "word_coefficient": "11172573612046396801376771770193241388749325626834/6938893903907228377647697925567626953125",
+            "residue_mod2": 0
+          }
+        ]
+      }
+    ],
+    "all_nonzero_section_candidate_coefficients": [
+      {
+        "q": 4,
+        "q_prime": 8,
+        "section_cross_coefficient": 1,
+        "word_residue_mod2": 0
+      },
+      {
+        "q": 4,
+        "q_prime": 10,
+        "section_cross_coefficient": 10,
+        "word_residue_mod2": 0
+      },
+      {
+        "q": 6,
+        "q_prime": 8,
+        "section_cross_coefficient": 10,
+        "word_residue_mod2": 0
+      },
+      {
+        "q": 8,
+        "q_prime": 4,
+        "section_cross_coefficient": 1,
+        "word_residue_mod2": 1
+      },
+      {
+        "q": 8,
+        "q_prime": 6,
+        "section_cross_coefficient": 10,
+        "word_residue_mod2": 0
+      },
+      {
+        "q": 10,
+        "q_prime": 4,
+        "section_cross_coefficient": 10,
+        "word_residue_mod2": 0
+      }
+    ],
+    "odd_contributing_original_pairs": [
+      [
+        8,
+        4
+      ]
+    ],
+    "collected_section_coordinates": [
+      15,
+      17
+    ],
+    "exact_collected_cross_coefficient": "12975578938519551155426416975813432943741818768946241/6938893903907228377647697925567626953125",
+    "collected_cross_residue_mod2": 1,
+    "primitive_scope": "retained at j=0; cannot affect this j=16 coefficient",
+    "highest_vacuum_scope": "no top row extracted or discarded in this original word comparison"
+  },
+  "limits": "no universal Gram valuation, reflection-only endpoint equality, seed self-duality, or holomorphic VOA example is asserted"
+}

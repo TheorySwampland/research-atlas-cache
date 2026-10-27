@@ -4,7 +4,9 @@ Updated 2026-10-28 (Asia/Shanghai); the first four batches were recorded on 2026
 
 The seventh batch completes all six low-return scalars, supplies an independent physical weight-four functional, and reduces both complete ordinary physical placements by the actual charged gap. It also converts the full coefficient templates into an exact actual prime-spaced source decomposition and a smaller, integrally equivalent lattice of paired mode maps.
 
-**The universal Lin–Pei proposition remains unresolved.** All six low scalars \((A,B,P,U,V,W)\) and the entire ordinary physical-square expression are now explicit. Their actual arithmetic has not been proved sufficient at the original magnetic clearing cost. The new prime-spaced map reduction retains the whole source, its highest vacuum correction and every remainder of unknown negative valuation. The exterior and secondary contributions remain in their original placements. No counterexample satisfying all hypotheses has been obtained.
+The eighth batch imposes the actual invariant-form adjunction on both physical functionals. It obtains a single seed Gram for the complete prime-spaced source, a stronger current-metric bound from a universal finite Lie-graph reduction, and an actual factor two in the ordinary physical cross traces. It also compresses the entire second mixed coefficient, including its exterior and secondary contributions, to original charged-top matrices and reduces its reflected polynomial lattice by integer odd coordinates.
+
+**The universal Lin–Pei proposition remains unresolved.** All six low scalars \((A,B,P,U,V,W)\), the entire ordinary physical-square expression, and the complete second mixed coefficient are now explicit in smaller actual carriers. Their arithmetic has not been proved sufficient at the original magnetic clearing cost. The first mixed extraction still retains every positive charged-level partner. All highest vacuum corrections, exceptional grade costs, source records and remainders of unknown negative valuation remain. No counterexample satisfying all hypotheses has been obtained.
 
 ## Objective and unchanged arithmetic target
 
@@ -1722,3 +1724,227 @@ The new checkers run from this attempt directory with their support modules in t
 Independent mathematical reviews checked the forest coordinate factors and exterior cost, the complete physical gap/reflection proof and literal comparison, and both directions of the paired-mode reconstruction with its exceptional grade costs and signed remainder. The current-algebra and matrix fixtures are normalization checks, not asserted holomorphic VOA realizations. The new work does not use a VOA-family divisibility scan.
 
 The immediate remaining tasks are actual arithmetic: control the finite maps in (79), preferably their complete observed source tensors; establish the residual memberships for the now explicit six low returns at the original \(c\); and evaluate or bound the full ordinary traces in (75) together with the unchanged exterior and secondary combination. The old weight-four calculation gap and unspecified physical high-input blocks are now closed. The universal target (1) remains open after the seventh batch.
+
+## Eighth batch: actual twisted adjunction and one source Gram
+
+The [twisted pair Gram theorem](../work/twisted-pair-gram.md) proves the full opposite-coordinate identity for the original seed bilinear form:
+\(Y^{\rm tw}(a,z)^\dagger=Y^{\rm tw}(r e^{zL_1}(-z^{-2})^{L_0}a,z^{-1})\).
+The proof uses commuting cover and inversion coordinates and retains every positive Virasoro term. It does not identify the reflected endpoint functional with the original one. In particular it does not force the generally nonzero odd-primary expectation to vanish.
+
+For the actual Casimirs, primarity of both original top inputs gives \(L_1^{[b]}C_d=\binom{d-1}{b}C_{d-b}\). Combining this with full reflection and translation yields
+
+\[
+\boxed{
+(R_d^{lj})^\dagger=\sum_{e=0}^{d}\binom{l-j}{d-e}R_e^{jl},\qquad
+(T_k^{lj})^\dagger=T_{k+l-j}^{jl},\qquad
+P_{lj}(t)^\dagger=P_{jl}(t).}
+\tag{81}
+\]
+
+On the original prime branches \(p=2,h\) odd, or \(p=3,h\equiv1\pmod3\), with \(p\mid j,l\), the exact finite sections consequently satisfy
+\((\mathsf Q_s^{lj})^\dagger=\mathsf Q_s^{jl}\). There is no reciprocal polynomial, index reversal or factor \(1/p\).
+
+Thus the complete four-field observation is an actual symmetric pairing of the same seed vectors. With \(x_j(q)=T_{h-1+q-j}^{j0}\mathbf1\) and \(x_{j,s}=\mathsf Q_s^{j0}\mathbf1\),
+
+\[
+\boxed{
+\mathcal P_j(q,q')=B_V(x_j(q),x_j(q')),
+\qquad
+\mathcal S_p^{\rm sp}=\sum_{j,s,t}\mathsf C_{st}^{(j)}B_V(x_{j,s},x_{j,t}).}
+\tag{82}
+\]
+
+The note gives \(\mathsf C^{(j)}\) explicitly from the unchanged primitive and sparse-word coefficients using the integer section conversion. Both source orders, the exceptional ternary augmentation and all original \(c\)'s remain. Each vector has one original cleared dual, so the quadratic expression has exactly \(c^2\).
+
+For the original seed Gram \(G_j\) and the actual covariant rows \(\Xi_{j,sa}=B_V(x_{j,s},e_a)\), the same observed Gram is
+
+\[
+\boxed{\mathsf H_j=\Xi_jG_j^{-1}\Xi_j^{\mathsf T}.}
+\tag{83}
+\]
+
+This uses one original inverse seed Gram. It evaluates the existing source rather than inserting a new VOA coevaluation. The note supplies an exact integral numerator after clearing the actual rows and inverse Gram, summing every endpoint and source contribution before valuation. Those computational clearings are not a replacement of \(c\).
+
+On the generated, unsaturated lattice \(X_j=\sum_sRx_{j,s}\), let \(b_j\) be the valuation of its bilinear ideal and \(n_j\) that of its norm ideal. Then \(b_j\le n_j\le b_j+v_\pi(2)\). After expressing the source matrix as \(Z_j\) in a basis of \(X_j\), let \(z_j^{\rm diag}\) and \(z_j^{\rm cross}\) be the minimum valuations of \(Z_{aa}\) and \(Z_{ab}+Z_{ba}\), respectively. The refined bound is
+
+\[
+\boxed{
+\mu_p=\min_j\{n_j+z_j^{\rm diag},b_j+z_j^{\rm cross}\}\ge-r_p(J_p),\qquad
+v_\pi\bigl(c^2\ell_0(F_h-X_h)\bigr)\ge
+\min\{\mu_p,\ v_\pi(p)-2\Gamma(D_{\rm rat}),\ v_\pi(p)+\delta-\Gamma(D_0)\}.}
+\tag{84}
+\]
+
+All signed and ramified costs are retained. Symmetry of the Gram does not automatically make its prescribed source matrix symmetric. A necessary negative check from the already used full \(h=5\) compiler gives
+\(\mathsf C_{15,17}^{(16)}+\mathsf C_{17,15}^{(16)}\equiv1\pmod2\).
+This is a limitation of a coefficient inference, not an assertion that the actual Gram entry is a unit or that the complete source cannot cancel.
+
+## Eighth batch: universal current-graph reduction and a stronger cost
+
+The [current forest trace reduction](../work/current-forest-trace-reduction.md) contracts the complete four- to six-current Lie tensors in (70), without a classification or a fit to small Lie algebras. Each actual alternating source has the form
+\(F(x,y,z)=\kappa(A_F[x,y],z)\), where \(A_F\) is a self-adjoint centroid. Centroids can move through connected closed contractions, and they commute where these tensors see the derived algebra. Put
+
+\[
+\boxed{\mathcal I_a(F,G)=\langle F,J^aG\rangle_{B_{\mathfrak g}}
+=\operatorname{Tr}(A_FA_GJ^{a+1}),\qquad a=0,1,2.}
+\tag{85}
+\]
+
+The only invariants needed for the whole scalar are \(\dim\mathfrak g\), \(\operatorname{Tr}J\), \(\mathcal I_a(t,F)\) for \(a\le1\), and \(\mathcal I_a(F,G)\) for \(a\le2\). A Ward forest itself may be disconnected; after the two original sources are attached, every forest with a crossing edge has a connected closed contraction. The nine forests without a crossing edge have zero positive-height shell coefficient.
+
+The remaining 353 contractions have at most six trivalent vertices. Explicit antisymmetry, Killing-bubble and Jacobi certificates reduce them to a short oriented graph table. In particular the tetrahedron is half a bubble graph, and the prism is a quarter of the corresponding cubic Killing trace. The original single three-current source supplies a factor two, and two such sources supply four, so every complete-source conversion coefficient is an integer. No integral source relation is divided by two or four.
+
+The alternating determinant contraction and the even diagonal of the Killing form give
+
+\[
+\boxed{
+\pi^{\delta_{\wedge3}+a\delta_{\rm cur}}\mathcal I_a(F,G)\in6R,
+\qquad \pi^{\delta_{\rm cur}}\operatorname{Tr}J\in2R.}
+\tag{86}
+\]
+
+For the second statement, \(\operatorname{ad}x\) has trace zero; the integral characteristic identity makes \(\operatorname{Tr}(\operatorname{ad}x)^2\) even. Contraction with the cleared symmetric inverse metric then has even diagonal and paired off-diagonal contributions. This is actual Killing trace arithmetic, not a guessed pairing of forest kernels.
+
+The complete improved bound is
+
+\[
+\boxed{
+S\in c^2\mathfrak I,\qquad
+\mathfrak I=R+2\pi^{-\delta_{\rm cur}}R
++6\pi^{-(\delta_{\wedge3}+2\delta_{\rm cur})}R,
+\qquad J_\ell^{QQ}\in c^2\mathfrak I\quad(\ell\ge1).}
+\tag{87}
+\]
+
+The whole positive-height family uses the same graphs and integral binomial shell kernels. It introduces no growing seed-grade Gram cost. The first three heights form a unit triangular interpolation, so \(S,T_Q,Z_Q\) share this bound. The preceding bound (71) remains available, and the two bounds may be intersected; neither dominates for every Smith profile. In the abelian case, the nontrivial Lie tensors vanish and this gives \(S\in c^2R\) without a unimodular-current assumption.
+
+There is also a useful connection with (81): because \(Q\) is primary of weight three and \(rQ=-Q\), its physical adjoint satisfies \((Q_{2-\ell})^\dagger=Q_{2+\ell}\). Thus
+\(J_\ell^{QQ}=B_V(Q_{2-\ell}\mathbf1_{\rm tw},Q_{2-\ell}\mathbf1_{\rm tw})\).
+This is a norm for the original symmetric bilinear form, with no positivity assumption. The original residual condition remains \(S-A-8P\in4R\); the new sufficient bound does not cancel that factor four or identify the current costs with the magnetic clearing.
+
+## Eighth batch: actual ordinary adjunction and the charged-top family
+
+The [ordinary physical theorem](../work/physical-adjunction-top-return.md) uses the same primary-input lowering identity in the ordinary invariant pairing. It proves
+
+\[
+\boxed{
+o(C_d)^\dagger=r\,o(C_d)r,\qquad
+E_j^\dagger=rE_jr,\qquad
+t_{jk}^{(a)}:=\operatorname{Tr}_{U_a}(rE_jE_k)=t_{kj}^{(a)}.}
+\tag{88}
+\]
+
+The last equality follows by taking the adjoint of the entire marked product. It is stronger than the reflection algebra alone and does not require \([r,E_j]=0\). The arbitrary matrices in the seventh-batch checker tested the weaker algebra and were never claimed to be VOA examples.
+
+With \(K_s=\binom{4h-s-1}{s}\), the complete physical scalar becomes
+
+\[
+\boxed{
+c^2\mathcal P=\sum_{j=0}^hK_{2j}t_{jj}^{(h)}
++2\sum_{j<k}K_{j+k}t_{jk}^{(h)}-t_{2h,2h}^{(2h)}.}
+\tag{89}
+\]
+
+This supplies one genuine factor two in every off-diagonal observation. The note proves \(K_{4r+1}\equiv2K_{4r}\pmod4\); for odd \(h\), it combines with the two-carry result to give an exact decomposition into even-coordinate diagonal terms, the twice-weighted \(j+k\equiv0\pmod4\) cross terms, the whole second placement, and an explicitly retained \(4\mathcal R_4\) with integer coefficients. Unknown negative trace valuations still prevent simply deleting that remainder. Adjunction alone also does not imply the earlier commuting-operator square congruence.
+
+For the second placement, let \(L=H\otimes H^-\),
+\(Az=\sum_i u_i\otimes(cv^i)_{2h-1}z\), and \(B(x\otimes y)=x_{-1}y\).
+The actual gap gives \(E_{2h}=BA\). Put \(X=ArB\), \(Y=AB\); the reverse branch of \(Y\) lands in charge \(-2\), weight zero, and vanishes. Consequently
+
+\[
+\boxed{
+\operatorname{Tr}_{U_{2h}}(rE_{2h}^2)=\operatorname{Tr}_{L}(XY),\qquad
+Y=\epsilon cI+Z,\qquad
+Z_{ij}=\sum_{s=0}^{2h-2}\binom{2h-1}{s}o((cv^i)_su_j)|_{H^-}.}
+\tag{90}
+\]
+
+Every neutral input of \(Z\) has weight at most \(2h-1\), including the possibly nonzero uncontracted weight-one entries. The reflected factor retains a different reverse branch: \(X=\epsilon c\Sigma_\sigma+X_{\rm same}\), with \(\operatorname{Tr}\Sigma_\sigma=D\). The whole negative second physical term therefore has vacuum constant \(-c^2D\) and three explicitly retained returns. No charged reflection is presumed integral. Its linear part also matches the original selected opposite-top observation, giving an additional bound when that original selected-map premise holds.
+
+The same factorization works for the highest coordinate \(E_a|_{U_a}\) at every \(a>h\). On the fixed \(L\),
+
+\[
+\boxed{
+Y_a=\sum_{s=0}^{2h-1}\binom{a-1}{s}W_s\quad(a>h),\qquad
+X_a=\sum_{l=0}^{h-1}\binom{a-1}{l}V_l\quad(a>2h).}
+\tag{91}
+\]
+
+The first maps use fixed low neutral states; the second use fixed same-charge singular states and the actual reflected input. Rectangular identities give \(\det(I-tE_a)=\det(I-tY_a)\) and \(\operatorname{Tr}(rE_a^k)=\operatorname{Tr}(X_aY_a^{k-1})\). Thus all higher characteristic data and reflected powers use a fixed top carrier of dimension \(D^2\).
+
+The square-return sequence is an integer-binomial polynomial of degree at most \(3h-2\) for \(a>2h\), reduced to \(3h-3\) for odd \(h\). The latter follows from the actual skew-adjunction \(\operatorname{Tr}_{H^-}V_{h-1}=0\), not from setting \(V_{h-1}=0\). Its extrapolation to \(a=2h\) must add the retained vacuum correction. Both polynomial families admit two-way integer reconstruction from anchors up to \(3h\), inside the original external window \(a\le4h\). This is an exact equality of their map lattices, with no factorial or growing high-grade Gram cost. Their actual costs are still not inferred from a different neutral-map integrality premise.
+
+## Eighth batch: the entire second mixed coefficient, with its boundaries
+
+The [complete second-source theorem](../work/complete-second-source.md) applies these pencils to the full original \([x^{4h}y^0]\) extraction. It includes all its physical, exterior and secondary summands. Write the original one-dual top matrices as
+\(\mathbf C_a=c\operatorname{Tr}_{U_a}K_{a,0}\),
+\(\mathbf R_a=c\operatorname{Tr}_{U_a}(rK_{a,0})\). The specified coefficient is
+
+\[
+\boxed{\mathcal D_0=\sum_{a+b=4h}\operatorname{Tr}_H(\mathbf C_a\mathbf R_b),}
+\tag{92}
+\]
+
+and it enters the total source with a minus sign. Direct invariant adjunction on each original block, followed by rectangular partial trace, gives \(\mathbf C_a=\epsilon\overline Y_a\), \(\mathbf R_a=\epsilon\overline X_a\). This uses the same original matrix indices and needs no reflected-top form transpose.
+
+The complete original matrices have polynomial parts and exact boundary supports
+\(\mathbf C_a=P_a+\mathsf U_a\), \(\mathsf U_a=0\) for \(a>h\), and
+\(\mathbf R_b=Q_b+\mathsf V_b\), \(\mathsf V_b=0\) for \(b>2h\), where
+\(P_a=\sum_{s=0}^{2h-1}\binom{a-1}{s}M_s\),
+\(Q_b=\sum_{l=0}^{h-1}\binom{b-1}{l}N_l\).
+Both endpoints survive; specifically \(\mathsf V_{2h}=cI_H\). The polynomial coefficients are reconstructed integrally from the original traced-matrix anchors, so no separate charged-reflection cost is introduced.
+
+Under \(a+b=4h\), a product \(\mathsf U_a\mathsf V_b\) is impossible because its two supports would force \(a+b\le3h\). The entire coefficient therefore collects to
+
+\[
+\boxed{
+\begin{aligned}
+\mathcal D_0={}&\sum_{s,l}\nu_{sl}\operatorname{Tr}_H(M_sN_l)\\
+&+\sum_{a=0}^{h}\sum_l\binom{4h-a-1}{l}\operatorname{Tr}_H(\mathsf U_aN_l)\\
+&+\sum_{b=0}^{2h}\sum_s\binom{4h-b-1}{s}\operatorname{Tr}_H(M_s\mathsf V_b),\\
+\nu_{sl}={}&\binom{4h-1}{s+l+1}
++(-1)^s\binom{4h-1}{l}+(-1)^l\binom{4h-1}{s}.
+\end{aligned}}
+\tag{93}
+\]
+
+The two extra terms of \(\nu\) are the actual endpoints \(a=0,4h\). The formula is on the original top \(H\), of dimension \(D\), and preserves one original \(c\) per matrix. All boundary words, their reflected positions and the total extraction sign remain. A lower inverse Gram for a large neutral grade has not been inserted.
+
+Full opposite-coordinate adjunction on each same-charge state provides an additional matrix constraint:
+
+\[
+\boxed{
+N_l=(-1)^{l+1}\sum_{s=l}^{h-1}\binom{2h-l-2}{s-l}N_s,
+\qquad Q_a=-Q_{2h-a}.}
+\tag{94}
+\]
+
+Thus the actual reflected polynomial is odd about \(a=h\). Let \(q=\lfloor h/2\rfloor\). The integer-valued odd polynomials \(B_j(x)=\binom{x+j-1}{2j-1}\) have a unit triangular evaluation matrix at \(x=1,\ldots,q\), yielding
+
+\[
+\boxed{
+Q_a=\sum_{j=1}^{q}B_j(a-h)D_j,
+\qquad
+\operatorname{span}_R\{N_0,\ldots,N_{h-1}\}
+=\operatorname{span}_R\{D_1,\ldots,D_q\}.}
+\tag{95}
+\]
+
+The inverse coefficient formula is integral as well. This reduces the reflected matrix family from \(h\) to \(\lfloor h/2\rfloor\) generators with the same best uniform signed cost. The note transforms the entire coefficient tensor \(\nu\) and its first boundary line into this basis, while retaining the complete second boundary line and \(cI_H\) endpoint. The lower polynomial values used in the reconstruction are not substituted for lower actual matrices with their boundary omitted.
+
+Equations (92)–(95) evaluate the whole second mixed coefficient. They leave the canonical marked tuple and its separate first/secondary records fixed, and do not replace the first extraction \([x^{2h}y^{2h}]\) or any of its positive charged-level partners. The note gives an explicit signed trace-cost bound for the collected finite matrices. It does not assert that their original-cost numerator has the universal required valuation.
+
+## Eighth-batch verification and next research step
+
+All four new checkers passed in the integrated attempt directory:
+
+| Result and record | Independent exact checks |
+| --- | --- |
+| [Universal forest traces](current-forest-traces-check.json), [script](../script/check-current-forest-traces.py) | All 362 original forests, 353 crossing closed contractions, nine zero-shell kernels, nine universal proof steps and 69 additional Jacobi rows; 353 signs independently compared with the already retained current fixture |
+| [Twisted paired Gram](twisted-pair-gram-check.json), [script](../script/check-twisted-pair-gram.py) | Full cover-coordinate identity, 3,800 adjunction coefficients, 8,058 collision comparisons, 16,542 mode-shift comparisons, 5,631 finite-section coefficients, and a complete original-source cross-coefficient negative check |
+| [Physical adjunction and top returns](physical-adjunction-top-return-check.json), [script](../script/check-physical-adjunction-top-return.py) | Actual adjunction-type cross traces, complete integer two/four remainders, rectangular determinant and five marked powers, two integer anchor inverses and 50 full binomial-product identities; retained noncommutation and vacuum-boundary negative controls |
+| [Complete second source](complete-second-source-check.json), [script](../script/check-complete-second-source.py) | 36 original mode blocks, both primary signs and nonunimodular forms, 50 full Vandermonde coefficients, 190 original free-word coefficients, two integral anchor inverses, odd-coordinate lattice equivalence, 20 compressed coefficients and 142 compressed free-word coefficients |
+
+The mathematical proofs were independently cross-reviewed, including the full twisted coordinate, generic centroid/graph identities, original metric factors, ordinary adjunction, both top-return boundaries, all source signs and the integer odd-coordinate reconstruction. Necessary normalization checks reused the existing configurations; there was no new VOA-family divisibility scan. No matrix fixture is asserted to be a holomorphic VOA realization.
+
+The next arithmetic tasks are concrete: estimate the original covariant seed rows and their complete numerator in (83)–(84); exploit the reduced current invariants and root coefficients in (85)–(87) to establish the original residual memberships; and combine the fixed top matrices of the complete second coefficient with the full first mixed extraction. The separate source records and original \(10h/16h\) comparison costs remain in force. These reductions improve actual arithmetic interfaces and remove large-carrier redundancy, but a universal absorption of the original denominators and the final divisibility (1) have not been proved.

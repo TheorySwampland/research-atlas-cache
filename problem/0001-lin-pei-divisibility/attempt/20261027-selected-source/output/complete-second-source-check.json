@@ -1,0 +1,1056 @@
+{
+  "status": "passed",
+  "arithmetic": "exact rational and integer",
+  "source_sha": "adaae4f7dae63e75d0921576afbdae399a83a47b",
+  "scope": "whole second extraction including original physical/exterior/secondary summands",
+  "partial_trace_and_original_adjunction": {
+    "scope": "exact rectangular-mode normalization, not VOA realizations",
+    "original_mode_packages": [
+      {
+        "epsilon": -1,
+        "neutral_dimension": 4,
+        "charged_top_dimension": 3,
+        "original_c": "2",
+        "neutral_Gram": [
+          [
+            "4",
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            "2",
+            "4",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "6",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "10"
+          ]
+        ],
+        "neutral_Gram_inverse_has_denominators": true,
+        "original_neutral_reflection": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "independent_original_K_block_checks": 9,
+        "C": [
+          [
+            "76/3",
+            "-38/3",
+            "88/3"
+          ],
+          [
+            "58/3",
+            "34/3",
+            "-74/3"
+          ],
+          [
+            "-8",
+            "-34/3",
+            "22/3"
+          ]
+        ],
+        "R": [
+          [
+            "22",
+            "-10/3",
+            "14/3"
+          ],
+          [
+            "92/3",
+            "-34/3",
+            "4/3"
+          ],
+          [
+            "-40/3",
+            "2/3",
+            "-20/3"
+          ]
+        ],
+        "barY": [
+          [
+            "-76/3",
+            "38/3",
+            "-88/3"
+          ],
+          [
+            "-58/3",
+            "-34/3",
+            "74/3"
+          ],
+          [
+            "8",
+            "34/3",
+            "-22/3"
+          ]
+        ],
+        "barX": [
+          [
+            "-22",
+            "10/3",
+            "-14/3"
+          ],
+          [
+            "-92/3",
+            "34/3",
+            "-4/3"
+          ],
+          [
+            "40/3",
+            "-2/3",
+            "20/3"
+          ]
+        ]
+      },
+      {
+        "epsilon": -1,
+        "neutral_dimension": 5,
+        "charged_top_dimension": 3,
+        "original_c": "2",
+        "neutral_Gram": [
+          [
+            "2",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "5"
+          ]
+        ],
+        "neutral_Gram_inverse_has_denominators": true,
+        "original_neutral_reflection": [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "independent_original_K_block_checks": 9,
+        "C": [
+          [
+            "58/3",
+            "-2/3",
+            "8"
+          ],
+          [
+            "-8",
+            "12",
+            "-12"
+          ],
+          [
+            "-30",
+            "22/3",
+            "-34/3"
+          ]
+        ],
+        "R": [
+          [
+            "24",
+            "8",
+            "0"
+          ],
+          [
+            "-88/3",
+            "-50/3",
+            "14/3"
+          ],
+          [
+            "-14",
+            "46/3",
+            "-18"
+          ]
+        ],
+        "barY": [
+          [
+            "-58/3",
+            "2/3",
+            "-8"
+          ],
+          [
+            "8",
+            "-12",
+            "12"
+          ],
+          [
+            "30",
+            "-22/3",
+            "34/3"
+          ]
+        ],
+        "barX": [
+          [
+            "-24",
+            "-8",
+            "0"
+          ],
+          [
+            "88/3",
+            "50/3",
+            "-14/3"
+          ],
+          [
+            "14",
+            "-46/3",
+            "18"
+          ]
+        ]
+      },
+      {
+        "epsilon": 1,
+        "neutral_dimension": 4,
+        "charged_top_dimension": 3,
+        "original_c": "2",
+        "neutral_Gram": [
+          [
+            "4",
+            "2",
+            "0",
+            "0"
+          ],
+          [
+            "2",
+            "4",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "6",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "10"
+          ]
+        ],
+        "neutral_Gram_inverse_has_denominators": true,
+        "original_neutral_reflection": [
+          1,
+          0,
+          2,
+          3
+        ],
+        "independent_original_K_block_checks": 9,
+        "C": [
+          [
+            "-76/3",
+            "38/3",
+            "-88/3"
+          ],
+          [
+            "-58/3",
+            "-34/3",
+            "74/3"
+          ],
+          [
+            "8",
+            "34/3",
+            "-22/3"
+          ]
+        ],
+        "R": [
+          [
+            "-22",
+            "10/3",
+            "-14/3"
+          ],
+          [
+            "-92/3",
+            "34/3",
+            "-4/3"
+          ],
+          [
+            "40/3",
+            "-2/3",
+            "20/3"
+          ]
+        ],
+        "barY": [
+          [
+            "-76/3",
+            "38/3",
+            "-88/3"
+          ],
+          [
+            "-58/3",
+            "-34/3",
+            "74/3"
+          ],
+          [
+            "8",
+            "34/3",
+            "-22/3"
+          ]
+        ],
+        "barX": [
+          [
+            "-22",
+            "10/3",
+            "-14/3"
+          ],
+          [
+            "-92/3",
+            "34/3",
+            "-4/3"
+          ],
+          [
+            "40/3",
+            "-2/3",
+            "20/3"
+          ]
+        ]
+      },
+      {
+        "epsilon": 1,
+        "neutral_dimension": 5,
+        "charged_top_dimension": 3,
+        "original_c": "2",
+        "neutral_Gram": [
+          [
+            "2",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "2",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "3",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "3",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0",
+            "5"
+          ]
+        ],
+        "neutral_Gram_inverse_has_denominators": true,
+        "original_neutral_reflection": [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "independent_original_K_block_checks": 9,
+        "C": [
+          [
+            "-58/3",
+            "2/3",
+            "-8"
+          ],
+          [
+            "8",
+            "-12",
+            "12"
+          ],
+          [
+            "30",
+            "-22/3",
+            "34/3"
+          ]
+        ],
+        "R": [
+          [
+            "-24",
+            "-8",
+            "0"
+          ],
+          [
+            "88/3",
+            "50/3",
+            "-14/3"
+          ],
+          [
+            "14",
+            "-46/3",
+            "18"
+          ]
+        ],
+        "barY": [
+          [
+            "-58/3",
+            "2/3",
+            "-8"
+          ],
+          [
+            "8",
+            "-12",
+            "12"
+          ],
+          [
+            "30",
+            "-22/3",
+            "34/3"
+          ]
+        ],
+        "barX": [
+          [
+            "-24",
+            "-8",
+            "0"
+          ],
+          [
+            "88/3",
+            "50/3",
+            "-14/3"
+          ],
+          [
+            "14",
+            "-46/3",
+            "18"
+          ]
+        ]
+      }
+    ],
+    "two_grade_product_checks": [
+      {
+        "epsilon": -1,
+        "original_complete_pair_trace": "-256/9",
+        "partial_trace_expression": "-256/9",
+        "original_extractor_contribution": "256/9"
+      },
+      {
+        "epsilon": 1,
+        "original_complete_pair_trace": "-256/9",
+        "partial_trace_expression": "-256/9",
+        "original_extractor_contribution": "256/9"
+      }
+    ],
+    "vacuum_boundary": {
+      "charged_reflection_matrix": [
+        [
+          "2",
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "4",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "6"
+        ]
+      ],
+      "nonunimodular_field_interchange": true,
+      "full_interchange_trace": "3",
+      "partial_trace": [
+        [
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "original_V_2h": [
+        [
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "2"
+        ]
+      ],
+      "epsilon_policy": "the two original signs cancel to V_2h = c I"
+    }
+  },
+  "complete_coefficient": {
+    "formal_coefficient_h": 5,
+    "complete_nu_coefficients": 50,
+    "exact_free_word_coefficients": 190,
+    "retained_U_support": [
+      0,
+      5
+    ],
+    "retained_V_support": [
+      0,
+      10
+    ],
+    "forbidden_UV_terms": 0,
+    "b_2h_boundary_coefficients": [
+      -1,
+      -9,
+      -36,
+      -84,
+      -126,
+      -126,
+      -84,
+      -36,
+      -9,
+      -1
+    ],
+    "vacuum_endpoint_coefficient_nu00": 21,
+    "negative_controls": [
+      "remove both sum endpoints",
+      "drop b=2h V boundary",
+      "reverse the total second-extractor sign"
+    ]
+  },
+  "integer_anchor_inverses": {
+    "C_moment_reconstruction": {
+      "shift": 5,
+      "number_of_anchors": 10,
+      "forward_shift_matrix": [
+        [
+          1,
+          5,
+          10,
+          10,
+          5,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          15,
+          20,
+          15,
+          6,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          7,
+          21,
+          35,
+          35,
+          21,
+          7,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          28,
+          56,
+          70,
+          56,
+          28,
+          8,
+          1,
+          0
+        ],
+        [
+          1,
+          9,
+          36,
+          84,
+          126,
+          126,
+          84,
+          36,
+          9,
+          1
+        ],
+        [
+          1,
+          10,
+          45,
+          120,
+          210,
+          252,
+          210,
+          120,
+          45,
+          10
+        ],
+        [
+          1,
+          11,
+          55,
+          165,
+          330,
+          462,
+          462,
+          330,
+          165,
+          55
+        ],
+        [
+          1,
+          12,
+          66,
+          220,
+          495,
+          792,
+          924,
+          792,
+          495,
+          220
+        ],
+        [
+          1,
+          13,
+          78,
+          286,
+          715,
+          1287,
+          1716,
+          1716,
+          1287,
+          715
+        ],
+        [
+          1,
+          14,
+          91,
+          364,
+          1001,
+          2002,
+          3003,
+          3432,
+          3003,
+          2002
+        ]
+      ],
+      "exact_integer_inverse": [
+        [
+          2002,
+          -15015,
+          51480,
+          -105105,
+          140140,
+          -126126,
+          76440,
+          -30030,
+          6930,
+          -715
+        ],
+        [
+          -1287,
+          9867,
+          -34320,
+          70785,
+          -95095,
+          86086,
+          -52416,
+          20670,
+          -4785,
+          495
+        ],
+        [
+          792,
+          -6204,
+          21912,
+          -45705,
+          61930,
+          -56441,
+          34552,
+          -13686,
+          3180,
+          -330
+        ],
+        [
+          -462,
+          3696,
+          -13266,
+          28017,
+          -38335,
+          35211,
+          -21693,
+          8638,
+          -2016,
+          210
+        ],
+        [
+          252,
+          -2058,
+          7512,
+          -16083,
+          22252,
+          -20626,
+          12804,
+          -5131,
+          1204,
+          -126
+        ],
+        [
+          -126,
+          1050,
+          -3900,
+          8475,
+          -11875,
+          11126,
+          -6970,
+          2815,
+          -665,
+          70
+        ],
+        [
+          56,
+          -476,
+          1800,
+          -3975,
+          5650,
+          -5361,
+          3396,
+          -1385,
+          330,
+          -35
+        ],
+        [
+          -21,
+          182,
+          -701,
+          1575,
+          -2275,
+          2191,
+          -1407,
+          581,
+          -140,
+          15
+        ],
+        [
+          6,
+          -53,
+          208,
+          -476,
+          700,
+          -686,
+          448,
+          -188,
+          46,
+          -5
+        ],
+        [
+          -1,
+          9,
+          -36,
+          84,
+          -126,
+          126,
+          -84,
+          36,
+          -9,
+          1
+        ]
+      ],
+      "determinant": 1,
+      "actual_anchor_grades": [
+        6,
+        15
+      ]
+    },
+    "R_moment_reconstruction": {
+      "shift": 10,
+      "number_of_anchors": 5,
+      "forward_shift_matrix": [
+        [
+          1,
+          10,
+          45,
+          120,
+          210
+        ],
+        [
+          1,
+          11,
+          55,
+          165,
+          330
+        ],
+        [
+          1,
+          12,
+          66,
+          220,
+          495
+        ],
+        [
+          1,
+          13,
+          78,
+          286,
+          715
+        ],
+        [
+          1,
+          14,
+          91,
+          364,
+          1001
+        ]
+      ],
+      "exact_integer_inverse": [
+        [
+          1001,
+          -3640,
+          5005,
+          -3080,
+          715
+        ],
+        [
+          -286,
+          1066,
+          -1495,
+          935,
+          -220
+        ],
+        [
+          66,
+          -252,
+          361,
+          -230,
+          55
+        ],
+        [
+          -11,
+          43,
+          -63,
+          41,
+          -10
+        ],
+        [
+          1,
+          -4,
+          6,
+          -4,
+          1
+        ]
+      ],
+      "determinant": 1,
+      "actual_anchor_grades": [
+        11,
+        15
+      ]
+    },
+    "scope": "integer identity on the original trace anchors; no divided source relation"
+  },
+  "odd_reflected_trace_reconstruction": {
+    "formal_coefficient_h": 5,
+    "original_coefficient_count": 5,
+    "odd_basis_count": 2,
+    "complete_adjunction_basis_identities": 5,
+    "adjunction_matrix": [
+      [
+        -1,
+        -8,
+        -28,
+        -56,
+        -70
+      ],
+      [
+        0,
+        1,
+        7,
+        21,
+        35
+      ],
+      [
+        0,
+        0,
+        -1,
+        -6,
+        -15
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        -1
+      ]
+    ],
+    "odd_basis_value_matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "odd_basis_integer_inverse": [
+      [
+        1,
+        0
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "N_from_D_integer_matrix": [
+      [
+        -4,
+        -10
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        0,
+        -3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "D_from_N_integer_matrix": [
+      [
+        1,
+        5,
+        10,
+        10,
+        5
+      ],
+      [
+        -1,
+        -4,
+        -5,
+        0,
+        5
+      ]
+    ],
+    "compressed_nu_coefficients": [
+      [
+        105,
+        2345
+      ],
+      [
+        175,
+        3164
+      ],
+      [
+        -840,
+        2954
+      ],
+      [
+        -8736,
+        -19940
+      ],
+      [
+        -38745,
+        -106030
+      ],
+      [
+        -116295,
+        -336480
+      ],
+      [
+        -261615,
+        -777224
+      ],
+      [
+        -461905,
+        -1411424
+      ],
+      [
+        -655029,
+        -2056950
+      ],
+      [
+        -755835,
+        -2442440
+      ]
+    ],
+    "compressed_free_word_coefficients": 142,
+    "original_b_2h_boundary_retained": true,
+    "scope": "exact R-span on the actual adjunction subspace; lower Q values are computed from the polynomial, not substituted lower R anchors"
+  },
+  "original_source_policy": "one original c per matrix, original second-extractor minus retained, no additional Gram/transpose conductor",
+  "limits": "coefficient-field matrix checks do not supply universal integral VOA realizations or valuations"
+}
