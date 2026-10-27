@@ -1,0 +1,62 @@
+{
+  "constants": {
+    "exact_constant_cases": 500
+  },
+  "determinant": {
+    "rank_calibration": [
+      {
+        "N": 2,
+        "maximum_determinant_residual": 4.58351393378187e-16,
+        "maximum_energy_residual": 7.105427357601002e-15,
+        "maximum_restriction_residual": 0.0,
+        "nonzero_fock_coefficients": 3
+      },
+      {
+        "N": 3,
+        "maximum_determinant_residual": 6.167196723702565e-16,
+        "maximum_energy_residual": 1.4210854715202004e-14,
+        "maximum_restriction_residual": 3.2438511805556817e-18,
+        "nonzero_fock_coefficients": 16
+      },
+      {
+        "N": 4,
+        "maximum_determinant_residual": 1.425110439924865e-14,
+        "maximum_energy_residual": 2.842170943040401e-14,
+        "maximum_restriction_residual": 7.40633691354934e-17,
+        "nonzero_fock_coefficients": 121
+      }
+    ],
+    "scope": "Sparse determinant oscillator state and exact Gaussian contraction of the other eight matrices; not a BFSS Gibbs state."
+  },
+  "numpy_version": "2.3.5",
+  "representation": {
+    "entropy_rate_lower_bound": 1.8479528671433427,
+    "exact_midoccupation_counts": [
+      {
+        "N": 2,
+        "occupation_per_species": 1,
+        "singlet_dimension": 91
+      },
+      {
+        "N": 3,
+        "occupation_per_species": 4,
+        "singlet_dimension": 6275420928
+      }
+    ],
+    "scope": "Exact weight-character counts at two small ranks; asymptotic inequality is proved analytically.",
+    "weyl_denominator_checks": 199
+  },
+  "scope": "Algebraic/model calibration only. No BFSS simulation, external review, formal proof, or coefficient evidence.",
+  "spectral": {
+    "cases": 24,
+    "maximum_eigenvalue_error_over_bound": 0.015635564752995112,
+    "maximum_form_identity_residual": 4.916705893910817e-15,
+    "maximum_form_ratio": 0.6994951205551617,
+    "maximum_identity_residual": 1.4085565860536365e-15,
+    "maximum_intertwining_identity_residual": 1.7237936534992093e-14,
+    "maximum_recurrence_ratio": 0.6953168993081744,
+    "scope": "Positive block-banded toy Hamiltonians; whole spectral subspaces, not individual eigenvectors only.",
+    "spectral_projection_recurrences": 120
+  },
+  "status": "pass"
+}
