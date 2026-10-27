@@ -1,5 +1,5 @@
 {
-  "scope": "symbolic polynomial identities in an indeterminate k=2s",
+  "scope": "symbolic polynomial identities in indeterminates k=2s, s, and p",
   "finite_exterior_instance_count": 0,
   "numerical_rank_computation_count": 0,
   "euler_difference_identity": {
@@ -29,6 +29,47 @@
       4
     ],
     "positive_for_all_u_nonnegative": true
+  },
+  "line_pencil_dimension_margin": {
+    "passed": true,
+    "cross_multiplied_coefficients_ascending": [
+      -60,
+      -24,
+      102,
+      36
+    ],
+    "numerator_at_s_equal_u_plus_one": [
+      9,
+      48,
+      35,
+      6
+    ],
+    "positive_for_all_u_nonnegative": true
+  },
+  "line_base_target_ratio": {
+    "passed": true,
+    "cross_multiplied_coefficients_ascending": [
+      16,
+      56,
+      48
+    ],
+    "strictly_less_than_three_eighths_for_s_nonnegative": true
+  },
+  "two_cluster_normal_order": {
+    "passed": true,
+    "cross_multiplied_difference_coefficients_ascending": [
+      -4,
+      24,
+      -39,
+      15
+    ],
+    "numerator_at_p_equal_u_plus_two": [
+      8,
+      48,
+      51,
+      15
+    ],
+    "strictly_greater_than_two_thirds_for_p_at_least_two": true
   },
   "limitation": "These arithmetic checks do not certify the inherited top injection, levelness, bundle stability, projected-power determinant, or RC."
 }

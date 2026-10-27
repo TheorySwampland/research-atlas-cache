@@ -62,8 +62,47 @@ shifted_cubic = add(
 assert shifted_cubic == (14, 63, 33, 4)
 assert all(coefficient > 0 for coefficient in shifted_cubic)
 
+# Actual symplectic-line section-map margin, in an indeterminate s.
+s = (0, 1)
+line_left = add(
+    scale(18, mul(s, (3, 4), (5, 4))),
+    scale(-1, mul((5, 7), (4, 6), (3, 6))),
+)
+line_right = scale(6, (-10, -4, 17, 6))
+assert line_left == line_right
+line_shifted = add(
+    scale(6, mul((1, 1), (1, 1), (1, 1))),
+    scale(17, mul((1, 1), (1, 1))),
+    scale(-4, (1, 1)),
+    (-10,),
+)
+assert line_shifted == (9, 48, 35, 6)
+assert all(coefficient > 0 for coefficient in line_shifted)
+
+# The actual line-base tensor has total source/target Gram ratio < 3/8.
+base_ratio_left = scale(8, mul((2, 3), (1, 2)))
+base_ratio_right = add(scale(3, mul((5, 4), (3, 4))), (-29, -40))
+assert base_ratio_left == base_ratio_right
+
+# Forced determinant order at the two-cluster point, in indeterminate p.
+p = (0, 1)
+normal_order_numerator = mul(p, (-1, 1), (-2, 5))
+normal_order_denominator = mul((-1, 3), (-2, 3))
+normal_order_difference = add(
+    scale(3, normal_order_numerator), scale(-2, normal_order_denominator)
+)
+assert normal_order_difference == (-4, 24, -39, 15)
+normal_order_shifted = add(
+    scale(15, mul((2, 1), (2, 1), (2, 1))),
+    scale(-39, mul((2, 1), (2, 1))),
+    scale(24, (2, 1)),
+    (-4,),
+)
+assert normal_order_shifted == (8, 48, 51, 15)
+assert all(coefficient > 0 for coefficient in normal_order_shifted)
+
 report = {
-    "scope": "symbolic polynomial identities in an indeterminate k=2s",
+    "scope": "symbolic polynomial identities in indeterminates k=2s, s, and p",
     "finite_exterior_instance_count": 0,
     "numerical_rank_computation_count": 0,
     "euler_difference_identity": {
@@ -78,6 +117,25 @@ report = {
         "passed": True,
         "coefficients_ascending": list(shifted_cubic),
         "positive_for_all_u_nonnegative": True,
+    },
+    "line_pencil_dimension_margin": {
+        "passed": True,
+        "cross_multiplied_coefficients_ascending": list(line_left),
+        "numerator_at_s_equal_u_plus_one": list(line_shifted),
+        "positive_for_all_u_nonnegative": True,
+    },
+    "line_base_target_ratio": {
+        "passed": True,
+        "cross_multiplied_coefficients_ascending": list(base_ratio_left),
+        "strictly_less_than_three_eighths_for_s_nonnegative": True,
+    },
+    "two_cluster_normal_order": {
+        "passed": True,
+        "cross_multiplied_difference_coefficients_ascending": list(
+            normal_order_difference
+        ),
+        "numerator_at_p_equal_u_plus_two": list(normal_order_shifted),
+        "strictly_greater_than_two_thirds_for_p_at_least_two": True,
     },
     "limitation": (
         "These arithmetic checks do not certify the inherited top injection, "

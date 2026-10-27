@@ -41,3 +41,13 @@ The four-coefficient detection problem is an intermediate bottleneck. Its soluti
 
 No generic-kernel stability theorem is imported without checking its hypotheses.
 
+
+## New proofs and publication scope
+
+The first batch was committed as [`0b5ca9a8543d9ed5104f62f817cdaa3fb11dfcb6`](https://github.com/ACACIA0047/research-cache/commit/0b5ca9a8543d9ed5104f62f817cdaa3fb11dfcb6). The second batch stays in the same isolated attempt and adds the actual line-base theorem, the residual Gram obstruction, the interpolation formula, the exact two-cluster kernel, and the normal-order obstruction. The top-level result and entry are updated to describe both batches.
+
+The line-base proof adapts the compact invariant-tensor and rank-stratum method of the pinned joint strong-symbol source, with all new degrees, effective primitive support, transport inequalities and constants checked explicitly. Its actual generic injection does not depend on an additional unproved matrix-rank hypothesis. The two-cluster calculation and its rank-fraction consequence are direct Boolean Lefschetz arguments. The first-normal-map obstruction additionally uses the pinned Vandermonde determinant identity, including the possibility that its scalar is zero.
+
+The interpolation follow-up also consulted [Raicu--Sam--Weyman--Yang, arXiv:2602.15175v2](https://arxiv.org/html/2602.15175v2) concerning powers of binary forms. No abstract representation isomorphism or theorem about a square locus is used to assert injectivity of the actual mode operator. That moment-map identification remains unproved.
+
+Only this attempt directory is a publication target. The source repository, the destination problem statement, and all other attempts are unchanged by this work. No finite physical instance or numerical rank certificate was generated.
