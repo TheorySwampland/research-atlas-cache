@@ -2,7 +2,8 @@
 
 Commands:
     sync    Create each registered problem directory, write its problem.md snapshot
-            from the local Atlas clone at the registered commit, and regenerate PROBLEM.out.md.
+            from the local Atlas clone at the registered commit, and regenerate PROBLEM.out.md
+            with the attempt count of each problem.
     check   Verify that snapshots match the registered source, that every directory under
             problem/ is registered, and that PROBLEM.out.md is up to date. Exit 1 on any finding.
 """
@@ -37,6 +38,11 @@ def upstream(atlas, commit, path):
     return result.stdout
 
 
+def attempt_count(directory):
+    attempt = PROBLEM_DIR / directory / "attempt"
+    return sum(1 for path in attempt.iterdir() if path.is_dir()) if attempt.is_dir() else 0
+
+
 def render_view(source, problems):
     repository = source["repository"].rstrip("/")
     lines = [
@@ -44,13 +50,13 @@ def render_view(source, problems):
         "",
         f"Source: [{repository.removeprefix('https://github.com/')}]({repository}).",
         "",
-        "| ID | Directory | Title |",
-        "| --- | --- | --- |",
+        "| ID | Directory | Title | Attempt |",
+        "| --- | --- | --- | --- |",
     ]
     for problem in sorted(problems, key=lambda p: p["id"]):
         link = f"{repository}/blob/{problem['commit']}/{problem['path']}"
         title = problem["title"].replace("|", "\\|")
-        lines.append(f"| {problem['id']} | [`{problem['directory']}`](problem/{problem['directory']}/problem.md) | [{title}]({link}) |")
+        lines.append(f"| {problem['id']} | [`{problem['directory']}`](problem/{problem['directory']}/problem.md) | [{title}]({link}) | {attempt_count(problem['directory'])} |")
     return "\n".join(lines) + "\n"
 
 
