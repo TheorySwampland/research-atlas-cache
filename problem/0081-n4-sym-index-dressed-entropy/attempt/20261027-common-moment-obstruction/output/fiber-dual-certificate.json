@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact integer/Fraction and outward 120-bit interval arithmetic",
+  "source_commit": "fa83ee2114784bf15feb4deebdc192b9a7d71d37",
+  "physical_phase_box_halfwidth": "1/1000000",
+  "source_cutoff": 256,
+  "data_sha256": "4d7982d6a91ebab86c446360310e58205839a271d8fa9db61a1431cf45bc5598",
+  "interval_source_blob": "7be943f4efc8f73c3e5f65f1ded611ee917719e3",
+  "dual_count": 23,
+  "dual_degree": 48,
+  "maximum_positivity_repair": "5141/500000000",
+  "complete_force_Jacobi_safe_bound": "3",
+  "finite_Jacobi_row_upper": "537381563/200000000",
+  "infinite_Jacobi_row_upper": "2098571/1000000000",
+  "pressure_and_force": {
+    "pressure_cap": "6443/3125",
+    "evaluated_cap_upper": "2061756453/1000000000",
+    "energy_band": "103/50",
+    "force_floor": "16",
+    "evaluated_force_floor": "16318901/1000000",
+    "active_panel_count": 15,
+    "panel_count": 1000,
+    "active_first_moment_enclosure": [
+      "923/1000",
+      "469/500"
+    ],
+    "gap_square_upper": "1756453/1000000000",
+    "real_D1_upper": "-193177539/125000000"
+  },
+  "positive_density_witness": {
+    "degree": 254,
+    "nonzero_weight_count": 93,
+    "weight_sum": 9999999996,
+    "energy_enclosure": [
+      "685043567860618279459467270526857277/332306998946228968225951765070086144",
+      "2740272831613672570389615588158687049/1329227995784915872903807060280344576"
+    ],
+    "energy_safe_lower": "206147/100000",
+    "first_moment_enclosure": [
+      "1236924013784495919386317998673138937/1329227995784915872903807060280344576",
+      "1236924013784495919386317998673139121/1329227995784915872903807060280344576"
+    ]
+  },
+  "contour": {
+    "epsilon": "1/100000",
+    "tilted_source_safe_upper": "429",
+    "remainder_safe_upper": "750000",
+    "decrement": "1/12500",
+    "finite_rank_linear_safe_upper": "187",
+    "SU_scalar_log_safe_upper": "185",
+    "combined_pressure_cap": "25771/12500"
+  },
+  "finite_rank_result": "|I_N(omega)| <= exp(N^2*(V(omega)-1/12500)+187*N+185), N>=2",
+  "scope": "The same four-independent-phase box, complete source and SU normalization. No gravitational crossing or coefficient-window bound."
+}
