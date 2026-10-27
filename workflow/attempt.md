@@ -2,10 +2,6 @@
 
 在题目目录 `problem/<directory>/` 中尝试一道题，题面为其中的 `problem.md`。
 
-启动会话时给出：
-
-> Attempt the problem in `problem/<directory>/` following `AGENTS.md`.
-
 ## Directory
 
 每次尝试在 `attempt/` 下新开一个目录，名称为 `<yyyymmdd>-<approach>`：日期为开始当天，`<approach>` 用几个连字符相连的英文单词概括路线。
