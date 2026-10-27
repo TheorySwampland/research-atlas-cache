@@ -10,12 +10,12 @@ Scratch repository for trying problems.
 * `PROBLEM.toml`: registry of problems and their sources.
 * `PROBLEM.out.md`: generated view of the registry.
 * `script/problem.py`: maintenance of problem directories; see `--help`.
+* `workflow/`: workflows, routed below.
 
-## Attempt
+## Workflow Routing
 
-* Each attempt creates its own directory under its problem and writes only there.
-* Other attempts of the same problem may be read; other problems are out of scope.
-* On finishing, commit the attempt directory with the message `Attempt <directory>/<attempt>`.
+* Attempting a problem: [Attempt](workflow/attempt.md).
+* Adding or refreshing problems: [Problem Maintenance](workflow/problem-maintenance.md).
 
 ## Convention
 
