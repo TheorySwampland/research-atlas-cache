@@ -1,0 +1,30 @@
+{
+  "status": "all exact algebra checks passed",
+  "sympy_version": "1.14.0",
+  "bfss_column": {
+    "physical_model": "undeformed SU(3), 72 bosonic coordinates, 128 Majoranas",
+    "state": "normalized bosonic oscillator vacuum times color-singlet complex-fermion vacuum",
+    "gamma_and_color_algebra": "exactly verified",
+    "quartic_monomial_count_per_spatial_pair": 143,
+    "pair_potential_mean": "6",
+    "pair_potential_second_moment": "135/2",
+    "total_potential_second_moment": "52326",
+    "yukawa_column_norm_squared": "576",
+    "hamiltonian_expectation": "234",
+    "hamiltonian_column_norm_squared": "60579",
+    "residual_norm_squared_at_expectation": "5823",
+    "required_outer_Hermite_shell": 4,
+    "explicit_four_shell_component": "1/2"
+  },
+  "spectral_algebra": {
+    "synthetic_frame_dimension": 3,
+    "synthetic_atom_count": 4,
+    "synthetic_visibility": "3/4",
+    "height_monotonicity": "all principal minors nonnegative",
+    "synthetic_exclusion_interval": "[5/2,7/2]",
+    "synthetic_response_trace_upper": "11272899/1686183425",
+    "synthetic_Wiener_limit": "9/4",
+    "actual_vacuum_single_column_LS_residual_squared_at_eta_1_over_16": "1490688/1490689"
+  },
+  "scope": "One actual physical BFSS column plus synthetic spectral-algebra tests. No BFSS eigenvalue, moment constant, full detector matrix, or exclusion interval has been certified."
+}

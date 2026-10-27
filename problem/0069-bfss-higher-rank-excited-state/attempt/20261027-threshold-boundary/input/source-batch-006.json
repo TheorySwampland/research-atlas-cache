@@ -1,0 +1,52 @@
+{
+  "date": "2026-10-28",
+  "cache_batch": 6,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "source_main_rechecked": true,
+  "previous_cache_commit": "c0fa8ac24128526310d7b52267569fb16ca77839",
+  "target_base_commit": "f84483b43449090d79777cc0af7d8883d6edf6d4",
+  "prior_attempt_blob": "e301f1b35a8ab2d5f379b654d90161a7e63ab7cf",
+  "source_file": [
+    {
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "path": "research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md",
+      "blob_sha": "38798ac8d4b4950b1c30a151c8c34929851207d2",
+      "used": "Equation (3), uniform first spatial moment for all positive band eigenvectors. Qualitative inherited input; its constant is not evaluated or independently audited."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "path": "problem/0069-bfss-higher-rank-excited-state/problem.md",
+      "blob_sha": "c65ff2c174c3dcef0e6596f68858f9c2366b02c6",
+      "used": "Exact Hamiltonian, trace-orthonormal color basis, Majorana normalization, full gauge-singlet Clifford carrier and self-adjoint core prescription."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/frozen-preparation-energy-selection.md",
+      "blob_sha": "68916fb8c94f2c8810e09e2f8653496eb5d14e71",
+      "used": "Previous energy-selection quantifier boundary and normalized-resolvent residual budget."
+    }
+  ],
+  "external_primary_source": {
+    "author": "Matthew J. Colbrook",
+    "title": "Computing Spectral Measures and Spectral Types",
+    "year": 2021,
+    "doi": "10.1007/s00220-021-04072-4",
+    "url": "https://link.springer.com/article/10.1007/s00220-021-04072-4",
+    "used": "Standard spectral-measure and rectangular-resolvent computation background. The specialized BFSS support and visibility deductions are proved in the new notes."
+  },
+  "verification": {
+    "command": "UV_CACHE_DIR=/tmp/bfss-0069-uv-cache uv run --offline python script/check-hermite-detector.py",
+    "sympy_version": "1.14.0",
+    "executed_script_blob": "d74358fcce9fc66c4902a355f5fbb36a216820a7",
+    "executed_output_blob": "89e0fd8de12e84c15419bede0316c9f16595e4d4",
+    "actual_SU3_physical_column_checked": true,
+    "synthetic_finite_frame_test_separately_labelled": true,
+    "complete_BFSS_detector_matrix_computed": false,
+    "uniform_moment_constant_certified": false,
+    "BFSS_eigenvalue_or_exclusion_interval_certified": false,
+    "inherited_proof_chain_independently_audited": false
+  }
+}
