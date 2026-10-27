@@ -1,0 +1,40 @@
+{
+  "color_contraction": {
+    "maximum_quartic_relative_error": 1.3921844560192462e-15,
+    "maximum_same_copy_yukawa_coefficient_error": 4.441401700751561e-16,
+    "non_gaussian_copy_color_cases": 16,
+    "scope": "Exact finite color contractions and Gaussian-scale-mixture moments; not BFSS Gibbs data."
+  },
+  "exact_algebra": {
+    "exact_identity_cases": 120,
+    "rational_constant_checks": 3,
+    "retained_AM_GM_floor": 0.6965002790637104,
+    "stated_floor": 0.5
+  },
+  "formal_budget": {
+    "formal_moment_cases": 120,
+    "minimum_energy_floor_margin": 5.999708331398497,
+    "scope": "Algebraic budgets satisfying the hypotheses, not constructed physical states."
+  },
+  "numpy_version": "2.3.5",
+  "oscillator": {
+    "exact_squeezed_thermal_oscillator_cases": 36,
+    "maximum_dilation_derivative_over_bound": 0.9412752665656693,
+    "scope": "Exact one-oscillator thermal covariance and squeezing formulas."
+  },
+  "python_version": "3.13.5",
+  "relative_entropy": {
+    "finite_matrix_state_cases": 96,
+    "maximum_compressed_relative_entropy_identity_residual": 8.881784197001252e-16,
+    "maximum_squared_derivative_over_entropy_bound": 0.2833180869181338,
+    "minimum_tested_relative_entropy": 7.00498247391268e-06,
+    "scope": "Finite positive matrix Gibbs states and unitary perturbations; not BFSS truncations."
+  },
+  "scope": "Algebra, color contractions, and solvable/finite matrix calibration only; not proof certification or BFSS coefficient evidence.",
+  "status": "pass",
+  "tensor_coefficient": {
+    "basis_cases": 36,
+    "largest_B_squared_over_q_squared_A": 0.06250000000000003
+  },
+  "total_calibration_cases": 427
+}
