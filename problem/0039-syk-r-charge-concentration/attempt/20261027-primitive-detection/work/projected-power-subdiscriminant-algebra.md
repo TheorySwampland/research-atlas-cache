@@ -494,3 +494,7 @@ $$
 $$
 
 This is an exponential in $\sqrt n$, with no partition-asymptotic input. The common degree grows as $n^{3/2}/(3\sqrt2)$, whereas every source variable still has degree at most $n$. The same propagation lemma makes the generated source submodule injective, with dimension at least $(D-2d_K+1)2^{K-2}$. As before, overlaps with an already selected line at the same degree are handled by taking the larger certified multiplicity rather than adding them without an independence proof.
+
+## Follow-up
+
+The [seventh-batch multiplier theorem](projected-power-multiplier-sector.md) removes this note's pure-$H$ exclusion and proves joint image independence after any one fixed product of centered power sums. It also supplies an odd-degree family of the same exponential-in-$\sqrt n$ size. The proof justifies the formal binary-multiplicity expansion using its degree bound and interpolation at actual integer multiplicities. Different fixed multiplier sectors are not claimed jointly independent.

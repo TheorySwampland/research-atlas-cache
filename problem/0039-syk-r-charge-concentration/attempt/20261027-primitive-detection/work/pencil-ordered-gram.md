@@ -531,3 +531,7 @@ Thus the two critical-even source coefficients must themselves be linearly indep
 The full Toeplitz critical channel still has as many effective coefficient directions as degree-one critical source directions. Its earlier scalar Gram obstruction is unchanged. Neither theorem proves injection of (29), four-coefficient levelness, or a new complete RC range.
 
 The preceding border-rank and rank-profile restrictions on common constant kernels are superseded by their complete vanishing. The preceding three-coordinate noncritical subspace theorem is strengthened to the entire $P_1$ in every pencil direction. Independent critical-plane constraints from earlier notes remain relevant to the exact residual problem (29).
+
+## Follow-up
+
+The [seventh-batch top primitive reduction](pencil-top-primitive.md) strengthens the pointwise subspace injection from $P_1$ to $P_1\oplus(L\Lambda^{2s-2}W/\mathbb CD)$, with no source-complexity restriction. The residual source is then the single irreducible $P_L^{2s}W$. The quotient in the present note remains useful because it keeps the full critical coefficient pair independent; the smaller new quotient keeps only the primitive two-form slots independent.

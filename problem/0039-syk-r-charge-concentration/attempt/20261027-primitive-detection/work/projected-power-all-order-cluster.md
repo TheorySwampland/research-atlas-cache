@@ -434,3 +434,9 @@ This is a concrete all-order continuation point: the entire splitting family is 
 For a p-site collision, moving only B keeps the Vandermonde identically zero. Equations (2)–(15) characterize its complete actual kernel without implying that a B-only deformation could prove full determinant nonvanishing.
 
 The double-collision splitting (17) genuinely moves the colliding A weights apart. It supplies an exact quadratic pencil and the necessary and sufficient criterion (22), rather than another finite-order rank gain along a curve whose determinant is forced to vanish identically.
+
+## Follow-up
+
+The [sharp strong Lefschetz theorem](projected-power-strong-lefschetz.md) extends the supercritical injection to all full Boolean homogeneous pieces and all powers, down to the sharp ambient threshold $N=3a-1$. It does not establish the critical primitive intersection.
+
+The [primitive Frobenius theorem](projected-power-primitive-frobenius.md) separately proves that the actual multiplier $G$ gives a nondegenerate form on $P_{p-1}(T_B)$. Its resulting decomposition $(T_B)_{2p-2}=GP_{p-1}(T_B)\oplus f_B(T_B)_{2p-1}$ turns the three conditions in (22) into invertibility of one explicitly smaller square operator. The old even image is not identified with the lowering image, and the new square operator's invertibility remains unproved.
