@@ -1,0 +1,21 @@
+{
+  "fermion_CAR": {
+    "cases": 40,
+    "coefficient_ensemble": "20 deterministic imaginary-skew integer matrices",
+    "maximum_CAR_channel_identity_residual": 0.0,
+    "model": "four complex modes, two extreme and two retained, exact Fock matrices",
+    "positive_semidefinite_principal_minors_checked": 600,
+    "role": "independent finite-Fock normalization of equation (9), not BFSS rank data"
+  },
+  "oscillator_response": {
+    "arithmetic": "decimal.Decimal, 80 digits",
+    "cases": 15,
+    "maximum_Harris_gap_over_contact": "0.99999999999333333333339682539682476190476191117524450851290978287659049847270830",
+    "maximum_mass_second_derivative_relative_error": "5.00000000000000033333326388888891421957210177178943709848611016E-17",
+    "model": "one scalar oscillator, W=x^2/2",
+    "role": "ordinary versus Duhamel variance and radial contact normalization"
+  },
+  "scope": "Finite-Fock CAR and solvable-oscillator response calibration; not interacting BFSS data, proof certification, or low-temperature evidence.",
+  "status": "pass",
+  "total_model_cases": 55
+}

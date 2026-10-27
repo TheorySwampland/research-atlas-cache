@@ -6,6 +6,8 @@ Exponential localization of the actual Gibbs state to a fixed normalized-radius 
 
 This is an obstruction to discarding the restriction kernel by spatial localization or dimension counting. It is not a lower bound on the kernel's actual Gibbs weight, a failure of planar convergence, or a claim that localization and occupation projection preserve each other's support properties.
 
+**Continuation, 2026-10-28:** the witness below remains valid, but its concrete top-species sector is now controlled by its interaction. [Extreme-sector pressure deletion](extreme-sector-pressure-deletion.md) proves vanishing normalized pressure cost for removing that entire sector at fixed positive mass. With balanced spin pairing, [low-temperature extreme weight](low-temperature-extreme-weight.md) further proves vanishing actual Gibbs probability in the prescribed rank-first, small-mass, sufficiently-low-temperature regime, conditional on the stated source heat and positive-pressure bounds. Spatial localization alone did not provide either result. The other parts of the adjacent-rank restriction kernel remain unresolved.
+
 ## Provenance
 
 All source statements below refer to `ACACIA0047/bfss-matrix-model` at commit `104716666422a5bb310d009b335baf713fea58a5`:
