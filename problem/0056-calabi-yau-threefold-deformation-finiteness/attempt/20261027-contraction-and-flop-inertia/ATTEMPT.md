@@ -10,13 +10,31 @@ Repair the singular-image type-III dependency where possible, use the signed ine
 
 ## Status
 
-The sixth batch on 2026-10-28 (Asia/Shanghai) continues the verified published 849c61e. It closes the bounded/fibered polarization conclusion throughout the retained actual nodal codimension-two common-point kernel sector, without a smooth-support or local-planarity assumption. In degree-two Type III, it proves analytic unibranchness of the image, identifies exactly the support of vertical degeneration, and improves the Chern estimate to \(c_2E\ge-2-4\eta(C)\). The original finiteness proposition remains unresolved; kernel existence or another bounded selector for arbitrary CY3s is still missing. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
+The seventh batch on 2026-10-28 (Asia/Shanghai) continues the verified published f4d5b7e. It proves that the canonical full base is the scheme-theoretic contraction fiber, giving multiplicity at most two directly; when \(b>9\), that fiber is a reduced nodal rational chain. Applying established boundedness theorems to the sixth-batch volume bound proves boundedness and finitely many of the specified smooth deformation classes for the entire retained actual common-point parameter sector. In actual degree-two Type III, the moving Hilbert branch is smooth, so the image curve is smooth and \(c_2E\ge-2\). The unrestricted finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. The new arguments have received focused internal cross-checks and remain proposed proofs pending external mathematical review.
 
 ## Conclusion
 
-Under the full retained actual-kernel package, either \(Y\) is fibered or its supplied nef-big line bundle satisfies \(L^3\le98\), with arbitrary nonreduced and reducible support. Degree-two Type III images are analytically unibranch and satisfy \(c_2E\ge-2-4\eta(C)\); \(\eta=0\) forces a smooth image. These conditional advances do not supply a universal kernel or a universal prime-divisor Chern bound.
+The full retained actual nodal codimension-two common-point kernel package now yields finitely many smooth projective deformation classes of its parameter threefolds \(Y\), including arbitrary nonreduced and reducible initial support. In its residue-concentrated branch, a nonreduced, nonplanar or non-chain canonical full base forces \(b\le9,\ L^3\le18\). The separate degree-two Type III theorem gives a smooth image and the unique negative numerical pair \((E^3,c_2E)=(7,-2)\). Neither result constructs the required kernel or another bounded selector on arbitrary CY3s, and the degree-one singular-image conductor problem remains open.
 
 ## Latest continuation
+
+The seventh batch adds three proof notes.
+
+| Note | New result | Essential scope |
+| --- | --- | --- |
+| [Full base as contraction fiber](tangent-fiber-base.md) | The natural vertex quotient gives \(J\mathcal O_Y=\mathfrak m_p\mathcal O_Y\), \(\overline J=\mathfrak m_p\), and \(e(J)\le2\) directly. For \(b>9\), the reduced quadratic tangent cone gives \((Y,I_Q^{\,2})\) log canonical; the full base \(Q\) is a reduced nodal rational chain, with component normals only \((-1,-1)\) or \((0,-2)\). | The complete retained actual-kernel package and residue-concentrated branch. The natural algebra map is essential. The original thicker curve \(B_0\) need not be reduced. |
+| [Boundedness of the actual parameter sector](tangent-sector-boundedness.md) | The fibered alternative and the nef-big Cartier bound \(L^3\le98\) imply algebraic boundedness and finitely many of the exact smooth projective deformation classes. All smooth crepant models over the supplied nonfibered ample models are also bounded. For a fixed ample model there is a uniform finite model count. | Martinelli--Schreieder--Tasin and Engel--Filipazzi--Greer--Mauri--Svaldi are applied with their actual hypotheses. This includes parameter threefolds \(Y\), not arbitrary derived-equivalent source varieties without the retained package. |
+| [Smooth degree-two Type III images](type-iii-smooth-image.md) | Rationality of the contraction forces a nonzero quadratic Hilbert obstruction at a \((1,-3)\) ruling fiber. The Calabi--Yau critical-locus theorem makes the moving reduced Hilbert branch smooth. Hence \(C\) is smooth, \(P=Z=0\), and \(c_2E=8(g-1)+3r\ge-2\). | An actual primitive projective crepant degree-two Type III contraction from a smooth projective threefold with trivial canonical bundle, with the established embedded ruling family. No degree-one conclusion is inferred. |
+
+The first proof removes the Lech bootstrap and Clifford improvement from the volume route: the natural map already identifies the relevant closed fiber and gives the required multiplicity. The previous socle bound remains an independent structural theorem. Log canonicity then excludes every nonreduced or nonplanar canonical full base in the large branch, strengthening the earlier planar and ribbon exclusions. A local arbitrary-width model records why this still does not bound the original trace thickness.
+
+The boundedness proof applies directly to the supplied nef-big Cartier line bundle on the smooth parameter threefold. A finite stratification of the resulting projective families proves finiteness for exactly the smooth-family equivalence relation in the problem. The fixed-model count is restricted to smooth crepant models admitting a morphism to that ample model; arbitrary marked flop paths are not thereby counted.
+
+The contraction proof uses only the second and third neighborhoods of an embedded rational fiber, followed by the critical-locus theorem for stable sheaves. A nonzero quadratic obstruction forces a cubic potential, whose reduced one-dimensional critical branch must be smooth. The previous support identity then eliminates all degree-two image singularities. In [the conductor/flop synthesis](conductor-flop-obstruction.md), degree-two accumulating endpoints now force marked-norm escape without an extra branch-multiplicity hypothesis.
+
+## Sixth-batch continuation
+
+The historical batch sections below, through “Initial result,” record the conclusions and remaining cases at their respective dates. Their open boundaries are superseded by the seventh-batch results above wherever explicitly indicated; the detailed earlier arguments remain available in their proof notes.
 
 The sixth batch adds four proof notes.
 
@@ -34,8 +52,6 @@ The Type III argument uses the genuine Hilbert family of embedded ruling curves.
 The [conductor/flop synthesis](conductor-flop-obstruction.md) is updated with the stronger endpoint bound. The fifth-batch compact Schoen obstruction remains unchanged: unrestricted fixed markings need not be finite, while the displayed infinitely many markings have one automorphism orbit and isomorphic unmarked outputs.
 
 ## Fifth-batch continuation
-
-The following historical batch sections, through “Initial result,” record the conclusions and remaining cases at their respective dates. Statements of an open boundary there are superseded by the sixth-batch results above where explicitly indicated.
 
 The fifth batch adds four proof notes.
 
@@ -123,39 +139,30 @@ The letters b in the conductor formula and in the polarization theorem denote di
 
 ## Main proof mechanism
 
-For an eventual exceptional prime E, the marked flop formula has the signed decomposition
+For the current polarization proof, the canonical-vertex quotient is a natural quotient of the local ring of the ample model. Its radical therefore pulls back to the maximal ideal of the contraction point. The actual evaluation ideal upstairs is exactly that scheme fiber ideal, so equality of all valuation orders gives equality of integral closures and the immediate Samuel multiplicity bound two. The complete moving system, vanishing, smooth section curve and Castelnuovo bound force degree two when \(b>9\). The retained quotient-index and branch calculation yields the existing fibration or volume bound \(98\).
 
-\[
-q_E^{(0)}=q_E^{(k)}+P_E-N_E,
-\qquad P_E,N_E\succeq0.
-\]
+The reduced quadratic tangent cone also gives a log canonical ideal pair, by inversion of adjunction twice along normal Cartier divisors. Crepancy transfers its discrepancy inequality to the smooth threefold. Point blowups force a local smooth surface containing the full base; transverse weighted valuations force generic reducedness. Cohen--Macaulayness removes embedded or residual nilpotents, and conormal generation turns the resulting rational tree into a chain.
 
-Only E-negative flops contribute to N_E and can remove negative inertia. The terminal exceptional Hessian has negative index one in type III and zero in type II, independent of normality or smoothness of its image curve. Compactness against the seed null face turns this into one uniform separation neighborhood and a spectral charge lower bound.
+For degree-two Type III, contraction vanishing kills \(H^1\) on every infinitesimal neighborhood of an embedded ruling fiber. Its normal bundle is \((0,-2)\) or \((1,-3)\). In the second case, the third neighborhood has a nonzero extension class that gives a nonzero quadratic Hilbert obstruction. The stable-sheaf critical chart has tangent dimension two and a potential of order three. Every reduced critical curve divides that potential twice, so the moving branch is unique and smooth. The normalization-to-Hilbert map has no derivative zero, and the preceding support theorem gives a smooth contraction image.
 
-For type III, resolve the normalization of E and contract vertical (−1)-curves to a ruled surface. The conductor is effective and the square change is a sum q=Σa_j². Combining that square budget with 2E³+c₂E=12(1−p_a(C)) gives the exact arithmetic-genus correction. The missing uniform estimate is recorded explicitly, not assumed.
-
-For the polarization result, the actual canonical trace yields a degree-two map. The isolated full base ideal then has Samuel multiplicity two. The quotient involution forces a reduced quadratic tangent cone; its normal blowup has K=E and E³=2. The smooth crepant volume form supplies the required discrepancy statement, permitting the existing minimal-degree branch calculation beyond reduced B.
-
-Normalizing the tangent graph then shows that its finite Stein degree counts the geometric generic curve's irreducible components. The transverse blowup chart as=tⁿ is normal for every n, so such arbitrary-width thickness cannot cause the remaining obstruction. For any horizontal exceptional surface where the ambient graph is generically normal, the Stein field embeds into its incidence function field, forcing d to divide the incidence degree.
-
-The continuation sharpens the first mechanism by an Euler-characteristic identity. Under directed flops the local gain is Σ n_{j,d} binom(a_jd+1,3)≥0. Normalization and ruledness identify the total available gain plus endpoint defect with χ(Q₀)−p₀. The conductor calculation separately uses relative vanishing to push the surface conductor to an ideal inside the curve conductor; canonical-module duality then converts local Cohen–Macaulay type into a Chern bound.
-
-For the earlier ordinary-support closure, duality on the first infinitesimal neighborhood bounds both Hessian degrees by two. Finite-flat duality in the ordinary formal neighborhood forces a unique noncurvilinear quadratic thickening. The deformation budget permits at most one, and its four nodes form one Galois orbit. A remaining double Stein cover therefore has four cross-nodes and gives a numerically four-connected tangent curve.
+The flop arguments retain the full seed spectral package and nonpositive elementary simple-flop paths. Signed inertia gives a positive spectral charge, while the now uniform degree-two endpoint bound forces transported curve norms to escape along accumulating walls. Degree-one endpoints still carry the higher-type conductor and seed normalization budgets. Fixed-seed Du Val marking is finite in the positive-square and irrational-ruled sectors; the Schoen example excludes an unrestricted rational-square-zero extension.
 
 ## Remaining obstacle
 
-The new results do not supply a rational nef selector on every CY₃, a uniform minimum ample or movable volume, or a bound on every smooth crepant partner. They do not construct infinitely many deformation classes either.
+The new results prove deformation finiteness inside the retained actual parameter sector. They do not supply a rational nef selector, a suitable kernel, or a uniform minimum polarization volume on every CY3, and do not construct infinitely many deformation classes.
 
 The next concrete tasks are:
 
-1. Control the higher-type curve-conductor deficit of actual degree-one Type III centers, or prove a sufficient local-type restriction. In degree two, bound the multiplicities of the now necessarily unibranch singular images, measured by \(\eta(C)\), or the actual divisorial nonimmersion \(a\). The section term now has an exact differential expression; it need not be bounded separately to use the new Chern estimate.
-2. Bound the seed normalization budget χ(Q₀)−p₀ for nonnormal primes, and obtain bounds uniform as Du Val seed primes vary. Fixed-seed marking is finite in the two earlier sectors, but an unrestricted extension to rational square-zero seeds is false by the compact Schoen construction. Use the source's no-selector hypotheses or a justified symmetry quotient; mixed-sign paths and reducible flopping loci remain outside the present estimates.
-3. Establish an existence mechanism for the required actual nodal codimension-two common-point kernel, or another bounded selector on arbitrary CY3s. The bounded/fibered polarization conclusion inside the entire retained kernel sector is now covered, including nonplanar, nonreduced and reducible support. Hypotheses outside that package must still be justified; the new proof does not promote them to universal inputs.
+1. Control the higher-type curve-conductor deficit of actual degree-one Type III centers, or prove a sufficient local-type restriction. The degree-two singular-image boundary is now closed by the smooth-image theorem; its conclusion is not transferred to degree one, where special ruling fibers need not form the same embedded constant Hilbert family.
+2. Bound the seed normalization budget \(\chi(Q_0)-p_0\) for nonnormal primes, and obtain bounds uniform as Du Val seed primes vary. Fixed-seed marking is finite in the two earlier sectors, but an unrestricted extension to rational square-zero seeds is false by the compact Schoen construction. The relevant no-selector hypotheses or a justified symmetry quotient must enter. Mixed-sign paths and reducible flopping loci remain outside the present estimates.
+3. Establish an existence mechanism for the required actual nodal codimension-two common-point kernel, or another bounded selector on arbitrary CY3s. The entire retained parameter sector is now bounded and has finitely many of the exact smooth deformation classes. An arbitrary derived-equivalent source does not inherit that conclusion without its own coverage argument; the inverse kernel need not have the required actual ideal-kernel form.
 
-The previously withdrawn universal negative-prime shortcuts remain conditional. Every new theorem states precisely which hypotheses are retained.
+The withdrawn universal negative-prime shortcuts remain conditional outside the sectors proved here. Every new theorem states precisely which hypotheses are retained.
 
 ## Source and verification
 
 See [source.md](source.md) for the pinned source, authority boundary and continuation record. The relevant primary inputs were read at their theorem statements: Wilson's type-I flop formulas, the genus-zero curve classification, normalization duality, the canonical-curve generation and hyperelliptic theorems, Rees' multiplicity criterion, the ADE resolution statements, and Toda's local GV positivity/width conventions. New argument chains and endpoint hypotheses received focused integration checks and targeted cross-checks; this is not an independent audit of the source corpus or independent certification of the new mathematics.
+
+The seventh batch additionally checks the natural canonical-vertex map, the critical-chart dimension and quadratic obstruction, the two log-canonicity transfers, and the precise boundedness corollaries and smooth-family relation. The upstream index/branch package remains retained rather than independently recertified.
 
 Artifact checks cover the new files' local links, pinned source paths, mathematical delimiters, control characters, final newlines and whitespace. Only this attempt directory is submitted.

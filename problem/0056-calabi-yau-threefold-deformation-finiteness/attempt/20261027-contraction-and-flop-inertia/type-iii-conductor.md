@@ -4,6 +4,8 @@ Date: 2026-10-27. Status: new derived result with a complete argument, pending i
 
 Third-batch continuation: [quadratic conductor](type-iii-quadratic-conductor.md) proves that in actual degree-two Stein type the normalization is already a smooth P¹-bundle, so the q term below vanishes. It controls the section self-intersection when the full conductor morphism is locally free quadratic, a condition proved equivalent to smoothness of the image curve. The unrestricted singular-image case remains open.
 
+Seventh-batch continuation: the [critical-Hilbert proof](type-iii-smooth-image.md) closes the degree-two singular-image sector: \(C\) is smooth, its vertical conductor vanishes, and \(c_2E\ge-2\). The degree-one conductor formula and its unresolved higher-type deficit below remain unchanged; no universal all-prime estimate is inferred.
+
 ## Goal and source boundary
 
 The pinned source is `ACACIA0047/calabi-yau-threefold`, commit `8fd695b4692cba500887221f9a827c61d0c0cb93`, unit `research/calabi-yau-threefold-deformation-finiteness`.

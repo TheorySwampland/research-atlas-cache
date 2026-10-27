@@ -5,6 +5,8 @@ Date: 2026-10-28 (Asia/Shanghai). Status: fifth-batch deductions under the actua
 
 **Sixth-batch strengthening.** [Hilbert scheme control](type-iii-hilbert-degeneration.md) improves the branch estimate to \(a_q\le\max(e_qm_i-2,0)\), proves \(z\ge r+2u\), and gives \(c_2E\ge8(g-1)+3r-4\eta+6u\ge-2-4\eta\). It also proves that the image is analytically unibranch and \(\operatorname{Supp}P=\operatorname{Supp}Z\) is exactly the inverse image of \(\operatorname{Sing}C\). Thus \(\eta=0\) forces a smooth image, excluding the hypothetical numerical remainder (D31) below. This note retains the foundational differential construction and its earlier weaker estimates.
 
+Seventh-batch continuation: [the critical-Hilbert proof](type-iii-smooth-image.md) now forces \(P=Z=0\) and a smooth image in the exact degree-two Type III setting used here. In particular \(a=0,\ z=r\), \(c_2E=8(g-1)+3r\ge-2\), and the only negative numerical pair is \((7,-2)\). The differential formulas below remain valid, while their historical singular-image possibilities are superseded. The degree-one boundary is unaffected.
+
 ## Result
 
 Keep the notation of [quadratic conductor](type-iii-quadratic-conductor.md) and [vertical conductor descent](type-iii-vertical-conductor.md). Thus
@@ -399,11 +401,11 @@ E^3=10-6\delta.
 \tag{D32}
 \]
 
-These were necessary conditions left by the fifth-batch estimate, not an example. The sixth-batch [Hilbert and compact-fiber proof](type-iii-hilbert-degeneration.md) excludes (D31): smooth analytic branches force the entire image to be smooth, with Chern bound \(-2\). The unrestricted universal \(-6\) claim remains unproved because arbitrary \(\eta(C)\) is still uncontrolled.
+These were necessary conditions left by the fifth-batch estimate, not an example. The sixth-batch [Hilbert and compact-fiber proof](type-iii-hilbert-degeneration.md) excludes (D31): smooth analytic branches force the entire image to be smooth, with Chern bound \(-2\). The seventh-batch critical-Hilbert argument further excludes all singular images in this exact degree-two sector. The unrestricted all-prime \(-6\) claim remains unproved outside the sectors covered here.
 
-If normalization is immersive in codimension one, then \(a=0\). The fifth-batch identity alone allowed \(c_2E=-4\) or \(-2\) when the Chern intersection was negative. The sixth-batch support equality now forces \(C\) to be smooth; its residual-zero bound gives \(z\ge r\). Thus the negative case has \(g=t=0\), \(r=z=2\), and the unique numerical pair \((E^3,c_2E)=(7,-2)\). The former \(-4\) alternative and its unresolved image defect are excluded in this immersive sector. This does not assert realization of that pair or a positive-cube theorem when \(a>0\).
+If normalization is immersive in codimension one, then \(a=0\). The fifth-batch identity alone allowed \(c_2E=-4\) or \(-2\) when the Chern intersection was negative. The sixth-batch support equality now forces \(C\) to be smooth; its residual-zero bound gives \(z\ge r\). Thus the negative case has \(g=t=0\), \(r=z=2\), and the unique numerical pair \((E^3,c_2E)=(7,-2)\). The former \(-4\) alternative and its unresolved image defect are excluded in this immersive sector. This does not assert realization of that pair. The seventh-batch theorem rules out \(a>0\) entirely within this degree-two sector.
 
-The unrestricted problem now includes bounding \(\eta(C)\) or the actual divisorial differential defect \(a\) for selected singular-image contractions. Neither has been bounded uniformly here. No claim about all prime divisors, mixed-sign flop paths, or universal deformation finiteness follows.
+The remaining contraction problem includes the higher-type conductor deficit in degree-one singular-image contractions. The degree-two defects \(\eta(C)\) and \(a\) vanish by the seventh-batch theorem, under its exact hypotheses. No claim about all prime divisors, mixed-sign flop paths, or universal deformation finiteness follows.
 
 ## Inputs and verification
 
@@ -415,4 +417,3 @@ The geometric inputs from the existing notes are precisely: the smooth ruled nor
 - [Conductor type](conductor-type.md): its canonical-module inequality, applied to a single Gorenstein transverse plane branch in the proof of \(2P\leq Z\).
 
 The new argument does not use a smoothness assertion for arbitrary type-III images, a classification of all threefold contraction germs, or an ambient formal linearization.
-

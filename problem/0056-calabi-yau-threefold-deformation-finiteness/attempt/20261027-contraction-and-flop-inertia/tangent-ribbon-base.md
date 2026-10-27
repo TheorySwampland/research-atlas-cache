@@ -5,6 +5,8 @@ Date: 2026-10-28 (Asia/Shanghai). Status: fifth-batch proposed proof, pending in
 
 **Sixth-batch continuation.** The [general full-base theorem](tangent-full-base.md) now removes all smooth-support and local-planarity restrictions from the \(L^3\le98\) bounded/fibered conclusion in the actual kernel sector. The present ribbon proof remains an independent stronger \(b\le9\) result in its stated local case. [Planar full bases](tangent-planar-base.md) extends that stronger conclusion to bases nonreduced along every component.
 
+Seventh-batch continuation: [the full-fiber theorem](tangent-fiber-base.md) extends the large-base exclusion beyond ribbons: any nonreduced or nonplanar canonical full base forces \(b\le9,\ L^3\le18\). The ribbon blowup below is an explicit earlier proof in its stated sector. The original trace thickening \(B_0\) must still be distinguished from its canonical full base \(Q_0\).
+
 ## Result and exact hypotheses
 
 Retain the actual common-point source's canonical ample model

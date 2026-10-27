@@ -5,6 +5,8 @@ Date: 2026-10-27 (Asia/Shanghai). Status: a new conditional theorem in the actua
 
 **Sixth-batch continuation.** [Full-base duality](tangent-full-base.md) now proves the same bounded/fibered conclusion for the entire retained actual nodal codimension-two kernel sector, without the numerical three-connectedness hypothesis below. Its new inputs are the universal socle bound four, Lech's multiplicity estimate, and a smooth sectional Clifford argument. This note remains the source of the precise quotient-index and branch package used by that proof.
 
+Seventh-batch continuation: the [natural full-fiber proof](tangent-fiber-base.md) gives the required multiplicity bound directly from the retained canonical-vertex algebra map, and strengthens the large-base geometry to a reduced nodal rational chain. Applying established boundedness results to the resulting volume bound gives [finitely many smooth deformation classes of all retained parameter threefolds](tangent-sector-boundedness.md). The upstream index and branch inputs remain explicit hypotheses.
+
 ## Result
 
 Keep the actual setting of the pinned source [common-point source constraint][source]: smooth connected complex projective threefolds X and Y satisfy K_X=K_Y=0 and H^1(O)=H^2(O)=0; an equivalence D^b(Y)≃D^b(X) is given by the ideals of a flat family of connected reduced nodal curves on X, with smooth general member; and a point x∈X lies on every member. Assume that the **full** maximal-minor scheme B⊂Y of the gradient at x has codimension two. No reducedness assumption is made on B.

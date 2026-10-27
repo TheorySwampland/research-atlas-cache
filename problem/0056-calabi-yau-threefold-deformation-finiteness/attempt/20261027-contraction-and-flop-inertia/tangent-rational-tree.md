@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: sixth-batch proposed deductions in the retained actual nodal common-point ideal-kernel setting, pending independent mathematical review. These structural results are independent of and supplement the companion full-base theorem, which now establishes the bounded/fibered alternative throughout this actual kernel sector. The universal Calabi--Yau deformation-finiteness problem remains unresolved.
 
+Seventh-batch continuation: the [natural quotient and log-canonicity proof](tangent-fiber-base.md) identifies each canonical closed fiber with its scheme contraction fiber. In the selected large residue-concentrated branch \(b>9\), the full base \(Q_0\) is reduced and is a nodal rational chain; the original \(B_0\) may still have arbitrary nilpotent thickness. The other factors retain the general tree conclusions below. The [boundedness theorem](tangent-sector-boundedness.md) now completes the smooth-deformation-finiteness consequence for the full retained parameter sector.
+
 ## Setting and results
 
 Retain the actual full codimension-two lci exceptional curve

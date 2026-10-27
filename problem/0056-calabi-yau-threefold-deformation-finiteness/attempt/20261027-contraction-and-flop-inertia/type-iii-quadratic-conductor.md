@@ -9,6 +9,8 @@ Fifth-batch continuation: [the normalization differential](type-iii-normalizatio
 
 **Sixth-batch strengthening.** The [Hilbert-degeneration theorem](type-iii-hilbert-degeneration.md) proves analytic unibranchness of every actual degree-two image and rules out vertical degeneration over all smooth image points, even when the global image is singular. It extends the differential estimate to \(c_2E\ge-2-4\eta(C)\); \(\eta=0\) forces the smooth-image case treated here.
 
+Seventh-batch continuation: [smoothness of the moving Hilbert branch](type-iii-smooth-image.md) proves that the image in this actual degree-two Type III setting is always smooth. Thus the quadratic-flatness criterion below is automatically satisfied, the vertical conductor vanishes, and the displayed Chern formula reduces to \(c_2E=8(g-1)+3r\ge-2\). The previous singular-image remainder in this precise sector is closed.
+
 ## Result
 
 Let \(f:X\to Y\) be an actual primitive projective crepant type-III contraction from a smooth projective threefold with \(K_X\simeq\mathcal O_X\). Let \(E\) be its exceptional prime and \(C=f(E)_{\mathrm{red}}\) its integral image curve. This note treats **degree-two Stein type**: the normalization of the generic conic \(E_\eta\) has a quadratic constant-field extension of \(\mathbb C(C)\).

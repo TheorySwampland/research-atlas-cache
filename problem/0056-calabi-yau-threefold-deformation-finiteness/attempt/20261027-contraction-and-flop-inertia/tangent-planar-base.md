@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: sixth-batch proposed deduction in the retained actual common-point kernel setting, pending independent mathematical review. The companion [full-base theorem](tangent-full-base.md) now obtains the general bounded/fibered conclusion without planarity. This note retains an independent explicit blowup proof and the stronger bound \(b\le9\) for planar bases nonreduced along every component. Reducible supports are allowed. Neither result establishes kernel existence for arbitrary Calabi--Yau threefolds.
 
+Seventh-batch continuation: [full base as contraction fiber](tangent-fiber-base.md) proves that for \(b>9\) the canonical full base must be a reduced nodal rational chain. Consequently any nonreduced or nonplanar full base already forces \(b\le9,\ L^3\le18\), without an initial planarity or nonfibered hypothesis. The explicit planar blowup below remains useful independently.
+
 ## Result and precise scope
 
 Keep the actual common-point setup and its canonical ample model

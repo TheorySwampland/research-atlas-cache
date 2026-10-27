@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: sixth-batch proposed proof, with targeted internal cross-checks; pending independent mathematical review. The conclusion applies to the actual nodal codimension-two common-point ideal kernel and the explicitly retained ample-model and quotient-index package. It is not an existence theorem for that kernel on arbitrary Calabi--Yau threefolds, and it is not a solution of unrestricted deformation finiteness.
 
+Seventh-batch continuation: the [natural contraction-fiber identification](tangent-fiber-base.md) gives \(J\mathcal O_Y=\mathfrak m_p\mathcal O_Y\) and \(e(J)\le2\) directly in the residue-concentrated branch. It removes the Lech bootstrap and Clifford improvement from this volume proof; the socle theorem below remains independently valid. For \(b>9\), the canonical full base is a reduced nodal rational chain, although the original \(B_0\) may be nonreduced. The [boundedness application](tangent-sector-boundedness.md) now proves finitely many of the specified smooth deformation classes throughout the retained parameter sector.
+
 ## Theorem and exact retained hypotheses
 
 Retain the actual kernel setting of [the source constraint][source] and [trace selection][trace]. Thus \(Y\) is a smooth connected complex projective threefold with
@@ -435,4 +437,3 @@ The unrestricted problem still requires a valid route placing arbitrary Calabi--
 - The actual canonical-vertex extension, quotient-index theorem, Rees application and scroll branch estimates are inherited as documented in [polarization](tangent-curve-polarization.md) and [source](source.md). This is a focused verification of their new inputs, not a new audit of the entire source corpus or its accepted external manuscripts.
 
 The canonical closed fiber and socle calculation, moving-intersection formula, complete sectional restriction, use of Clifford, and both possible base multiplicities were checked independently within this batch. Those checks are not external mathematical certification.
-

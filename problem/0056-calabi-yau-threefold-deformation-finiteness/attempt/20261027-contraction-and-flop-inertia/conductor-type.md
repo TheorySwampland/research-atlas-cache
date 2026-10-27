@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: new derived result with a complete argument, pending independent mathematical review. This note continues the published normalization calculation. It proves a uniform Chern lower bound for all degree-one Stein contractions whose image curve has local Cohen–Macaulay type at most two. The general deformation-finiteness proposition, unrestricted center-type bound, and positive-cube shortcut remain open.
 
+Seventh-batch continuation: [the degree-two smooth-image theorem](type-iii-smooth-image.md) eliminates image singularities in that precise contraction sector. The higher-type conductor deficit studied here remains a degree-one boundary; its bounds are not needed to recover \(c_2E\ge-2\) in degree two.
+
 ## Result
 
 Keep the setup of [the normalization note](type-iii-conductor.md): \(f:X\to Y\) is an actual primitive projective crepant type-III contraction from a smooth projective \(K\)-trivial threefold, with exceptional prime \(E\) and reduced integral image curve \(C\). Assume the generic fiber of \(E\to C\) is geometrically integral, equivalently its normalization has degree-one Stein type. Let

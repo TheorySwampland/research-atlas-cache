@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: sixth-batch proposed deductions, pending independent mathematical review. This note strengthens the normalization-differential argument using the actual family of embedded ruling fibers. It does not prove an unrestricted prime-divisor Chern bound or deformation finiteness.
 
+Seventh-batch continuation: [the critical-Hilbert argument](type-iii-smooth-image.md) proves that every moving reduced Hilbert branch in this exact degree-two setting is smooth. Combined with the support theorem below, it gives \(P=Z=0\), a smooth image \(C\), and \(c_2E=8(g-1)+3r\ge-2\). Thus the singular-image possibilities left by the sixth-batch inequalities are excluded. The embedded-family, separation and support arguments below are inputs to the new proof.
+
 ## Setup and main conclusions
 
 Retain the actual degree-two Type III contraction of [the differential note](type-iii-normalization-differential.md):
@@ -395,4 +397,3 @@ The sole inherited geometric package is [normalization differential](type-iii-no
 - [Stacks, Theorem 37.53.4](https://stacks.math.columbia.edu/tag/03H0): Stein factorization and connected fibers for the proper map with \(f_*\mathcal O_E=\mathcal O_C\).
 
 The strict derivative inequality and the ramification contribution were sharpened during targeted independent cross-checking of the Hilbert argument. No classification of contraction germs, equivariant Lefschetz calculation, or equisingularity theorem is imported.
-
