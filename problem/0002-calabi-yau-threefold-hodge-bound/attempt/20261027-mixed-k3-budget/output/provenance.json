@@ -518,6 +518,19 @@
       "reference_type": "Author-hosted original research paper",
       "added_in_batch": "eighth_batch",
       "primary_check": "The root and mixed_pencil directly inspected the relevant scanned original PDF pages, including the hypotheses of Theorem 1.5, Theorem 2.1 and Corollary 2.2."
+    },
+    {
+      "title": "The Stacks Project: Structure of modules over a PID",
+      "author": "The Stacks Project Authors",
+      "locator": "Section 15.126, stable tag 0ASL; Lemmas 15.126.3 and 15.126.8. Lemma 15.126.8 has precise stable tag 0ASU.",
+      "url": "https://stacks.math.columbia.edu/tag/0ASL",
+      "alternate_url": [
+        "https://stacks.math.columbia.edu/tag/0ASU"
+      ],
+      "use": "Cyclic decomposition of finite torsion modules over C[[z]], and freeness of finite submodules of free modules over a PID, in the embedding-dimension-eight fixed-center calculation. The finite minimal-complex decomposition, equivariant character splitting, relation-module splitting, and finite truncation formula are proved in the manuscript.",
+      "reference_type": "Primary mathematical reference",
+      "added_in_batch": "ninth_batch",
+      "primary_check": "The weighted author opened and read the official Section 15.126 and the precise Lemma 15.126.8 page. The root independently opened the official section and the precise 0ASU page. The general Buchsbaum-Eisenbud self-duality statement is reused from the existing bibliography, without extending its height-three Pfaffian theorem to height four."
     }
   ],
   "review_status": {
@@ -1866,5 +1879,274 @@
       "note": "The Buchsbaum-Eisenbud author PDF and DOI are aliases of one new reference, not two separate bibliography records."
     },
     "provenance_integrity_check": "The JSON parses; all original historical fields and both record prefixes are preserved. Four new manuscripts have full coverage of seven distinct pinned source-file URLs and five distinct external URLs including the Buchsbaum-Eisenbud DOI alias. All local dependencies resolve. All requested in-team reviews are complete; complete-result and source-proof external independent review remains pending."
+  },
+  "ninth_batch": {
+    "date": "2026-10-28",
+    "timezone": "Asia/Shanghai",
+    "previous_published_commit": "9f39128fbd7b0e19243e684234d658e0bf081d9b",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/9f39128fbd7b0e19243e684234d658e0bf081d9b",
+    "target_head_at_intake": "f4d5b7e0d8c225c2a3e63670a5c176894f4bf13f",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/f4d5b7e0d8c225c2a3e63670a5c176894f4bf13f",
+    "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
+    "intake_integrity": {
+      "verified_by": "root",
+      "unchanged_existing_attempt_owned_file_count": 42,
+      "finding": "The root verified all 42 pre-existing attempt-owned files against their recorded Git blobs at ninth-batch intake, without drift. Target main was f4d5b7e0d8c225c2a3e63670a5c176894f4bf13f; the preceding attempt publication was 9f39128fbd7b0e19243e684234d658e0bf081d9b. Source main and source pin remained 8fd695b4692cba500887221f9a827c61d0c0cb93. No future publication commit is predicted.",
+      "provenance_baseline": {
+        "origin": "Exact output/provenance.json content in batch8-manifest.json",
+        "local_saved_copy": "batch9-prior-provenance.json",
+        "git_blob_sha": "8b038ec0aa48a88995427d602d7d675f979417d0",
+        "bytes": 181983,
+        "verified_by": "cubic_fixed_sections",
+        "finding": "The manifest content has the recorded Git blob SHA and byte count, and exactly matched the working provenance before the ninth-batch edits. The baseline was saved before editing."
+      }
+    },
+    "manuscript": [
+      "work/canonical-double-cover-cap-topology-bound.md",
+      "work/isotropic-normal-fiber-budget.md",
+      "work/ramification-profile-polarization-reduction.md",
+      "work/cubic-excess-koszul-fixed-index.md"
+    ],
+    "supporting_artifact": [],
+    "research_method": "General proofs, exact symbolic derivations and primary-source reading only. No new numerical examples, sampled lattice configurations, mathematical computation scripts, arithmetic-run outputs or experimental datasets were produced. File hashes, labels, links and JSON preservation checks are document bookkeeping, not mathematical experiments.",
+    "new_source_snapshot_verification": {
+      "new_source_record_count": 0,
+      "preserved_source_record_count": 24,
+      "finding": "No new source file or source revision is introduced. All pre-existing source_record objects are retained unchanged. New manuscript uses of recorded sources are listed in this batch rather than retroactively changing historical records."
+    },
+    "manuscript_dependency": [
+      {
+        "path": "work/canonical-double-cover-cap-topology-bound.md",
+        "review_status_key": "ninth_batch.review_status.canonical_double_cover_cap_topology_bound",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/common-pencil-elliptic-fixed-locus-reduction.md",
+          "work/isotropic-normal-fiber-budget.md",
+          "work/negative-support-normal-matching-budget.md",
+          "work/negative-support-restriction-rank.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://arxiv.org/pdf/0903.3481",
+          "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+        ]
+      },
+      {
+        "path": "work/isotropic-normal-fiber-budget.md",
+        "review_status_key": "ninth_batch.review_status.isotropic_normal_fiber_budget",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/negative-support-normal-matching-budget.md",
+          "work/reducible-pencil-vertical-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+        ]
+      },
+      {
+        "path": "work/ramification-profile-polarization-reduction.md",
+        "review_status_key": "ninth_batch.review_status.ramification_profile_polarization_reduction",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/coble-common-polarization-ordering.md",
+          "work/negative-support-normal-matching-budget.md",
+          "work/negative-support-restriction-rank.md"
+        ],
+        "direct_primary_reference_url": []
+      },
+      {
+        "path": "work/cubic-excess-koszul-fixed-index.md",
+        "review_status_key": "ninth_batch.review_status.cubic_excess_koszul_fixed_index",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/cubic-codimension-three-fixed-index.md",
+          "work/cubic-fixed-section-obstruction.md",
+          "work/cubic-lci-fixed-center-bound.md",
+          "work/cubic-moment-algebra-quotient.md",
+          "work/cubic-numerical-fixed-center-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://doi.org/10.2307/2373926",
+          "https://eisenbud.github.io/papers/pdfs/1977-002.pdf",
+          "https://stacks.math.columbia.edu/tag/00KD",
+          "https://stacks.math.columbia.edu/tag/062D",
+          "https://stacks.math.columbia.edu/tag/0ASL"
+        ]
+      }
+    ],
+    "review_status": {
+      "canonical_double_cover_cap_topology_bound": {
+        "scope": "Two actual smooth rational node caps constructed from canonical K3 double covers of smooth rational surfaces, each with one selected (-1)-curve meeting its branch transversely in two distinct points. The transported ramification classes are equal in NS(S), but the ramification divisors, quotient covers and cohomology restriction images need not agree. Arbitrary ordinary smooth boundary-curve blowups and source-class internal links are allowed. The Hodge bound additionally assumes actual inverse-normal matching and the source semistable smoothing with smooth total space and a strict smooth projective Calabi-Yau general fiber.",
+        "new_cap_and_rank_conclusion": "The cap construction extends to every allowed ramification genus, with normal class 2R, b2=rho(Y)+1, b3=0 and full restriction image pi^*H2(Y,Q). The residual chain restriction rank satisfies kappa>=max(r_minus,r_plus) without invertible link transfer or equal endpoint images. Hence the Hodge sum is at most 22-|r_minus-r_plus|+M(D)+G(D). Equal transported ramification classes force equal cap ranks and D numerically equivalent to 4R.",
+        "new_surface_and_uniform_conclusion": "For integral nef-big H with d=H^2 and an effective integral null-root divisor N, every effective integral D numerically equivalent to mH+N has M(D)<=M(N)+m*d+m*sqrt(K*d*(1+2*d)) and G(D)<=m*d+m^2*d/2, where the full inverse-Cartan norm K<=3230. This controls the positive-genus ramification branch. Together with the negative-support and isotropic-fiber results it gives Hodge-sum bounds 22+4s<=62 for all-rational ramification, 158+4q<=198 for one elliptic plus q rational components, 294 for two elliptic components, and <6182 for one genus-at-least-two component plus rational components. A single deliberately unoptimized bound is 6200.",
+        "source_boundary": "The arbitrary-link effective normal defect and topology budget, restriction surjectivity and chain cohomology are inherited from pinned sources. FT14 supplies the existing inverse-Cartan row bound 170; FT40-41 are used for general restriction and chain formulas, without importing the source separate Fano-endpoint boundedness theorem.",
+        "in_team_review_at_recording": "The root completed NC1-NC31. mixed_pencil independently reviewed the whole manuscript and reported no gap; trivial_pencil independently reviewed NC28-NC31, including the exact whole-fiber application and elliptic-branch constants, and reported no gap. The root froze the text. The provenance author read the complete manuscript for scope and dependency recording, without presenting that reading as a new full mathematical audit.",
+        "independent_review_boundary": "This is a conditional uniform theorem for the specified node-cap construction and equal transported ramification class. It does not bound unrelated ramification classes or arbitrary initial caps, infer common ampleness from normal matching, assert a smoothing, or establish a degeneration of every strict projective Calabi-Yau threefold. Imported source results and the complete theorem remain pending external independent mathematical review."
+      },
+      "isotropic_normal_fiber_budget": {
+        "scope": "A smooth projective K3 with a fixed primitive nef integral fiber class F, and an integral line-bundle class alpha perpendicular to F with an effective integral representative. No section or deck action is assumed. Actual-path consequences use specified smooth anticanonical K3 caps, arbitrary ordinary smooth connected boundary-curve blowups, actual inverse-normal matching and the pinned smooth two-boundary K3-link class. Hodge statements additionally require initial cap b1=0 and the source proper semistable smoothing with smooth total space and strict smooth projective Calabi-Yau general fiber.",
+        "new_integral_classification": "All effective integral representatives are exactly D=Z_fix+sum k_t*T_t, with k_t nonnegative integers summing to M, and T_t the complete scheme fibers. The fixed divisor contains rational reducible-fiber components but no subtractable whole scheme fiber; it need not have negative definite support. The complete linear system is Z_fix+p^*|O_P1(M)| and h0(alpha)=M+1. Fiber-kernel and coprime-multiplicity arguments prove the classification directly. A given effective representative with negative semidefinite but nondefinite support itself forces a primitive genus-one pencil, without a finite-group hypothesis.",
+        "new_rational_negative_part_conclusion": "For alpha numerically mF+Z with m>=0 and effective rational-coefficient negative-definite vertical Z, each fiber has an exact residue eta_t modulo integers solving z_tj+eta_t*mu_tj integral. If an integral representative exists, Z_sat=Z+sum eta_t*T_t is the integral fixed part and M=m-sum eta_t is a nonnegative integer. Failure of the congruences or of that nonnegative integrality excludes a normally matched path. For integral Z, eta_t=0, Z_fix=Z and M=m. No coefficient rounding discards actual components.",
+        "new_matching_and_topology_conclusion": "The rank-eighteen component bound and the scheme-multiplicity Kodaira table give mass(T_t)<=34. Smooth fibers have mass one and normalization genus one; singular-fiber components contribute normalization genus zero. Thus mass(D)+33*gamma(D)<=K+34M and gamma(D)<=M, where K=mass(Z_fix). The actual repeated cap centers and link defects yield A+33*G_eff<=K+34M. The exact polarization comparison retains the initial-normal term, F*H_plus-F*H_minus=L*F*N_minus^0. For smoothing, h11=B0+A-kappa-1 and h21=G0+G_eff+21-kappa, so h11+h21<=B0+G0+K+34M+20-2*kappa. A separately proved lower bound on kappa may be substituted; no universal one is claimed here.",
+        "in_team_review_at_recording": "trivial_pencil froze IF1-IF38 after author review. The root independently read and checked the whole manuscript, reporting no gap. mixed_pencil independently checked IF9-IF23: integral fiber differences, the floor-defined complete linear system, rational negative-part saturation, positive semidefinite-kernel reduction to a primitive whole fiber, and the IF17/IF23 budgets; no gap was identified. The author clarified the phrase not negative definite during review. The provenance author read all IF1-IF38 for scope and dependencies, without describing that reading as a separate full mathematical audit.",
+        "primary_reference_check": "The author freshly read official indexed Huybrechts excerpts corresponding to printed pp.32, 210 and 212 for the cited primitive-pencil, fiber-kernel and Kodaira-table results. Two direct PDF opens timed out; no fresh complete PDF download or whole-book audit is claimed. The fiber intersection-matrix identity and integral classification are proved explicitly in the manuscript.",
+        "independent_review_boundary": "K, M and the initial cap Betti numbers remain inputs and are not uniformly bounded for arbitrary caps. The theorem does not realize every classified divisor as prescribed defects, infer common ampleness from normal matching, construct a smoothing or give a universal Calabi-Yau degeneration. Full source-relative results retain pending external independent mathematical review."
+      },
+      "ramification_profile_polarization_reduction": {
+        "scope": "Fix one smooth canonical double cover of a smooth rational surface with a K3 cover and q disjoint rational ramification components, 1<=q<=10. Both endpoints are actual node caps for that same cover. Allow arbitrary permitted boundary-curve repairs and pinned source-class internal links, with actual normal matching and one ample rational divisor on the path. No smoothing is needed for the polarization statements.",
+        "new_fixed_projection_conclusion": "The two actual endpoint polarizations have the same orthogonal projection J away from the rational ramification span. J is nef and big, with precisely those ramification curves as null primes. A selected contraction curve is the unique strict minimum of J-degree inside its whole contact-profile family. For one fixed J there is at most one selected curve per profile, hence at most q*(q+1)/2<=55 selected curves. With A*J=1 for fixed ample A, pairwise distinct selected curves force J^2 to tend to zero; an isotropic limit need not be rational and does not automatically give a pencil.",
+        "new_actual_coefficient_conclusion": "Actual strict exceptional fibers force the chronological blowup coefficients to decrease strictly and remain positive; branch-fiber and node-plane tests bound their sums. The componentwise normal budget has n_minus,j+n_plus,j+e_j=4 and gives 0<=lambda_i,j<2a_i. The exact comparison is 2*(x_minus+x_plus)*(I+1)+B_minus*C_plus+B_plus*C_minus=w dot Delta_p, with x_i=a_i-epsilon_i>0 and w_j=lambda_minus,j-lambda_plus,j+theta_j. Thus I+1<s*(a_minus+a_plus+2L)/(x_minus+x_plus). Without extra cap boundary blowups it improves to I+1<2sL/(x_minus+x_plus), where s=||Delta_p||_1/2 is 1 or 2 for distinct profiles.",
+        "in_team_review_at_recording": "mixed_pencil froze RP1-RP29 after the root independently read the entire manuscript and found no mathematical gap. trivial_pencil independently checked RP16-RP29, including total-transform coefficients, all actual exceptional-fiber/branch-fiber/conic tests, cross-profile signs, factors of two and strict bounds, reporting no gap. Both reviews identified the same wording issue: an intersection sequence must tend to infinity, or one must pass to a divergent subsequence, rather than merely be unbounded. The corrected text is frozen. The provenance author read the full manuscript for scope and dependencies.",
+        "independent_review_boundary": "The 55 bound fixes the actual projected polarization J as well as the cover. It is not a global finite-curve assertion while J varies or for unrelated covers. The actual ratio in the intersection bound has no proved uniform positive denominator gap. The manuscript neither excludes all distinct-profile pairs nor constructs unbounded actual paths, and it does not import Coble scaling walls without the required nefness. External independent review of the full source-relative conclusions remains pending."
+      },
+      "cubic_excess_koszul_fixed_index": {
+        "scope": "The actual full minimum-selector cubic setting, with xi in ker(c3), primary obstruction zero and tau=V-3r+9 nonzero. Four-dimensional Gorenstein fibers, regular parameters with characters (zeta,zeta,zeta^2,zeta^2), invariant socle and integer local indices are used only after actual integration is assumed. Candidate polynomial algebras and their finite relation modules remain necessary-test objects.",
+        "new_general_duality_conclusion": "For embedding codimension c=e-4, invariant tangent dimension t and d=c-t=v1+v2-4, finite Tor is supported in degrees 0 through d and satisfies T_i=Ext_S^t(T_{d-i},S) twisted by the actual top character delta=v1+2*v2 modulo three. The two finite Euler computations give iota*(1-zeta)^v1*(1-zeta^2)^v2=9*Xi. A single integral virtual-character coefficient q gives |iota|=|q|/3^floor((d-1)/2) for d>=1. The length bound |iota|<=ell holds whenever d<=2, independently of total embedding dimension; in particular all e=8 centers with t>=2 satisfy it.",
+        "new_middle_homology_conclusion": "For d=3 the exact local formula depends on the three character lengths of T1 and gives |iota|<=floor((ell+h1)/3). For d=4 it also uses the self-dual middle Tor representation, whose length is 2*h1-2*ell, and gives |iota|<=floor(h1/3). An index exceeding ell therefore requires h1>=2*ell+3 or h1>=3*ell+3 respectively. At a reduced e=8 center h1 is the minimal equation number n and the second free rank is 2n-2; no parity, Pfaffian order or universal height-four Betti bound is presumed.",
+        "new_dvr_and_candidate_conclusion": "For e=8,t=1, the fixed algebra is C[[z]]/(z^ell). The actual relation module N=I/JI splits as S plus T1; T1 is annihilated by z^ell. Truncation N/z^(ell+1)N therefore determines every T1 character length by subtracting ell+1 from its invariant part. Its minimal generator counts are q_j=n_j-1_{j=0}, with cyclic exponents between 1 and ell, yielding finite signed index intervals. Under integration the second free representation has character U+chi^delta*conj(U). The actual unchanged low equations give lambda_0<=n_0-1 and lambda_2<=n_2. The finite-module identities do not themselves imply integration or bound the number of torsion generators.",
+        "new_global_conclusion": "The exact noninvariant tangent count is N_a=u_a+q_a+v_a, retaining the x-w Jacobian coupling; integration requires N_a>=4. Trace excess |tau|>length(H_xi) forces an active center with N_a>=7, regardless of invariant tangent dimension. If every N_a<=8, the stated middle-Tor correction budget and the signed residual-length inequality are necessary. If every total embedding dimension is at most eight, only the types (e,t)=(7,0),(8,1),(8,0) require additional data: minimal relations, the DVR truncation, or minimal relations and their first syzygies respectively.",
+        "in_team_review_at_recording": "The author froze EK1-EK41 after a complete symbolic and source check. The root independently read the entire manuscript and checked the character parity patterns and powers of three, d=4 middle-length bound, DVR splitting and truncation, minimal-complex decomposition, low-jet torsion inclusion and global signed budgets, finding no core gap. The author and root read the official Stacks 0ASL/0ASU material; the author visually reread the original Buchsbaum-Eisenbud p.455 general self-duality statement. No numerical examples or computational experiments were performed.",
+        "independent_review_boundary": "No universal h1 or height-four equation-number bound is proved. For more than eight noninvariant tangent directions further middle homology remains uncontrolled. Necessary local spectra and signed global inequalities do not construct a nonzero integrated direction or a sufficient integration criterion. Source inputs and complete new results remain pending external independent mathematical review."
+      }
+    },
+    "batch_review_state": {
+      "root_core_review": "The root read and checked all four complete frozen ninth-batch manuscripts: NC1-NC31, IF1-IF38, RP1-RP29 and EK1-EK41. No core gap was identified. The source-relative, actual-integration, fixed-projection and smoothing hypotheses remain explicit.",
+      "completed_targeted_team_review": [
+        "mixed_pencil: complete NC1-NC31, including the joint null-root norm estimate, mass/genus bounds, one-sided residual restriction-rank bound, equal ramification classes without equal divisors/images, elliptic interfaces and constant 6200; no gap identified.",
+        "trivial_pencil: NC28-NC31 exact whole-fiber application, integral fixed part, joint A+33G budget and elliptic constants; no gap identified.",
+        "root: complete IF1-IF38 integral fiber classification, rational negative-part completion, semidefinite reduction and actual matching/topology consequences; no gap identified.",
+        "mixed_pencil: IF9-IF23 integral fiber differences, complete linear system, rational residue saturation, semidefinite positive kernel and the IF17/IF23 comparisons; no gap identified.",
+        "root: complete RP1-RP29 fixed-projection finiteness, polarization escape, actual coefficient tests and relative intersection bounds; no gap identified after the divergent-sequence wording correction.",
+        "trivial_pencil: RP16-RP29 total-transform and actual fiber/conic tests, cross-profile signs, degree-two factors and strict relative bounds; no gap identified after the same wording correction.",
+        "root: complete EK1-EK41 finite Tor duality, character/divisibility pattern, d=4 middle bound, DVR splitting and truncation, minimal-complex character identities, low-jet torsion inclusion and global signed certificates; no core gap identified.",
+        "mixed_pencil: checked the ninth-batch geometry summary and ATTEMPT entry against IF/NC/RP; all formulas and constants agree. The summary now explicitly limits the 55-choice result to all-rational ramification components.",
+        "cubic_fixed_sections: checked the ninth-batch weighted summary and ATTEMPT entry against EK; all Tor thresholds, signed certificates and actual-syzygy requirements agree. The summary now explicitly distinguishes embedding dimension eight from local dimension four, and retains actual integration for the restricted self-dual complex character identity."
+      ],
+      "targeted_team_review_in_progress": [],
+      "primary_reference_check": "The weighted author and root directly opened the official Stacks 0ASL section and precise 0ASU lemma. The author visually reread the original Buchsbaum-Eisenbud printed p.455 for general self-duality. The root freshly reopened Artebani-Sarti-Taki Theorem 3.1, arXiv:0903.3481v2 printed p.10, and reread pinned FT14 and FT40-41. Huybrechts direct PDF access timed out for the root; the IF author read fresh official indexed excerpts at pp.32, 210 and 212. No fresh complete-book verification is claimed. All 31 previous primary-reference objects remain unchanged.",
+      "status_boundary": "Completed items are in-team mathematical reviews, not an external audit or formal proof. Source conclusions and complete new results retain their external independent-review boundary."
+    },
+    "reused_primary_reference_usage": [
+      {
+        "url": "https://eisenbud.github.io/papers/pdfs/1977-002.pdf",
+        "manuscript": [
+          "work/cubic-excess-koszul-fixed-index.md"
+        ],
+        "locator": "Theorem 1.5, original printed p.455.",
+        "use": "General Gorenstein minimal-resolution self-duality in arbitrary embedding codimension. The equivariant character is proved from the actual parameter quotient. The height-three Pfaffian theorem is not extended to height four."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/062D",
+        "manuscript": [
+          "work/cubic-excess-koszul-fixed-index.md"
+        ],
+        "locator": "Lemma 15.31.2.",
+        "use": "Regular Koszul resolutions and finite Euler computations; the historical primary-reference object remains unchanged."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/00KD",
+        "manuscript": [
+          "work/cubic-excess-koszul-fixed-index.md"
+        ],
+        "locator": "Proposition 10.60.9.",
+        "use": "At least four noninvariant generators are required for a primary ideal in the actual four-dimensional ring; the historical object remains unchanged."
+      },
+      {
+        "url": "https://arxiv.org/pdf/0903.3481",
+        "manuscript": [
+          "work/canonical-double-cover-cap-topology-bound.md"
+        ],
+        "locator": "Artebani-Sarti-Taki, Theorem 3.1, printed p.10, quoting Nikulin fixed-locus classification.",
+        "use": "The rank/discriminant-length formulas give the ramification types, genus<=10 and genus+rational-component count<=11. They do not supply cap existence, actual matching or smoothing."
+      },
+      {
+        "url": "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf",
+        "manuscript": [
+          "work/canonical-double-cover-cap-topology-bound.md",
+          "work/isotropic-normal-fiber-budget.md"
+        ],
+        "locator": "Chapter 2, Proposition 3.10, printed p.32; Chapter 11, Proposition 1.6 and Corollary 1.7, printed pp.209-210; Theorem 1.9 and the Kodaira table, printed pp.211-212.",
+        "use": "Primitive nef-isotropic pencils, connected scheme fibers and their component intersection kernel, and Kodaira scheme multiplicities. IF gives an explicit weighted matrix proof of the kernel and uses the rank-eighteen component bound for mass<=34. The root reuses the previously recorded primary results; the IF author freshly read official indexed excerpts, while direct PDF requests timed out. No new whole-book audit is asserted."
+      }
+    ],
+    "companion_closure": {
+      "geometry": "The exact integral whole-fiber classification, including its fixed rational divisor and joint A+33*G budget, supplies the one- and two-elliptic ramification branches of the equal-ramification-class node-cap theorem. The nef-big null-root norm bound supplies the remaining positive-genus branch. These combine into the explicit conditional uniform Hodge-sum bound 6200 without requiring equal actual ramification divisors, involutions, restriction images or a common preserved pencil.",
+      "polarization": "The fixed-projection finiteness and relative coefficient estimates refine the previous rational-ramification ordering argument without treating finitely many profiles as a globally finite curve set.",
+      "weighted": "The index length theorem is governed by noninvariant tangent count rather than total embedding dimension. Exact middle-Tor data and a finite DVR relation-module computation replace the previously undifferentiated embedding-dimension-eight residual by checkable necessary conditions."
+    },
+    "original_problem_status": "Unresolved. The new uniform node-cap bound is conditional on the stated equal ramification-class geometry and source smoothing framework; unrelated ramification classes and arbitrary caps remain outside it. Polarization ratios are not uniformly bounded. The weighted branch still lacks actual homology bounds or a nonzero integrated direction and an absolute selector-volume bound. No reduction of every strict projective Calabi-Yau threefold to the controlled geometry is established.",
+    "artifact_and_provenance_check": {
+      "no_new_mathematical_computation": "No new examples, calculation scripts, sampled arithmetic runs or experimental outputs. The current checks are limited to prose proofs, primary reading, file hashes, label/link structure and JSON preservation.",
+      "artifact_structure_status": "All four manuscripts are frozen after the reported author and targeted in-team reviews. The final structural check found consecutive unique equation labels, balanced display and inline TeX delimiters, no trailing whitespace, resolving local dependencies, fully pinned source-file citations and complete external reference coverage. These are document checks, not formal verification or mathematical computation experiments.",
+      "historical_preservation_check": "The 24 previous top-level fields, all 24 source_record objects, all first 31 primary_reference objects and every historical batch object are retained unchanged, apart from the allowed last_updated field and append-only new primary reference. A ninth_batch object is appended; no publication commit is invented.",
+      "artifact_structure_check": {
+        "manuscript": [
+          {
+            "path": "work/canonical-double-cover-cap-topology-bound.md",
+            "bytes": 18778,
+            "lines": 375,
+            "equation_label_count": 31,
+            "git_blob_sha": "c7ebecedf113953c379f40d2a4c96428cae5e685"
+          },
+          {
+            "path": "work/isotropic-normal-fiber-budget.md",
+            "bytes": 24606,
+            "lines": 452,
+            "equation_label_count": 38,
+            "git_blob_sha": "03475fb4ed184a0e1dc562f98b45ae68a348af91"
+          },
+          {
+            "path": "work/ramification-profile-polarization-reduction.md",
+            "bytes": 16938,
+            "lines": 351,
+            "equation_label_count": 29,
+            "git_blob_sha": "d9c70a1317d3c3775279e3a4ba169ba1f973121f"
+          },
+          {
+            "path": "work/cubic-excess-koszul-fixed-index.md",
+            "bytes": 26704,
+            "lines": 513,
+            "equation_label_count": 41,
+            "git_blob_sha": "4eac8b567f3d39dc12d5eb1ef5697fa8085c708f"
+          }
+        ],
+        "duplicate_equation_labels_within_each_manuscript": [],
+        "balanced_display_and_inline_delimiters": true,
+        "local_link_count_by_manuscript": {
+          "work/canonical-double-cover-cap-topology-bound.md": 4,
+          "work/isotropic-normal-fiber-budget.md": 2,
+          "work/ramification-profile-polarization-reduction.md": 3,
+          "work/cubic-excess-koszul-fixed-index.md": 5
+        },
+        "missing_local_link": [],
+        "trailing_whitespace": []
+      }
+    },
+    "fixed_source_link_coverage": {
+      "unique_direct_source_file_count": 6,
+      "all_covered_by_source_record": true,
+      "all_source_file_links_pinned": true,
+      "source_commit": "8fd695b4692cba500887221f9a827c61d0c0cb93"
+    },
+    "primary_reference_link_coverage": {
+      "unique_direct_external_url_count": 7,
+      "all_covered_by_primary_reference_or_alternate_url": true,
+      "note": "The Buchsbaum-Eisenbud author PDF and DOI are one existing reference. Stacks 0ASL is the sole new record; 0ASU is its precise alternate locator, not a second reference."
+    },
+    "provenance_integrity_check": "The JSON parses. All 24 pre-existing top-level fields and all historical batch objects are structurally preserved, except the permitted last_updated field and append-only primary_reference extension. Every one of the 24 source-record objects and the first 31 primary-reference objects is unchanged from the exact saved eighth-batch manifest baseline. Final totals are 24 source records and 32 primary references. Four frozen manuscripts cover six distinct pinned source-file URLs and seven distinct external URLs, with 14 resolving local dependency targets counted per manuscript. All reported in-team reviews are complete; external independent mathematical review remains pending. No new mathematical examples, computation outputs, source revision or future publication commit is claimed."
   }
 }
