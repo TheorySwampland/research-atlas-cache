@@ -4,17 +4,19 @@
 
 ## 结论
 
-本尝试从源单元提交 8fd695b4692cba500887221f9a827c61d0c0cb93 的未闭合项出发，经过七个连续批次得到以下推进：
+本尝试从源单元提交 8fd695b4692cba500887221f9a827c61d0c0cb93 的未闭合项出发，经过八个连续批次得到以下推进：
 
 1. 点或曲线 Mori 基底与 Picard 数一曲面基底的混合配对可闭合。因此在源项目的精确半稳定 K3 链框架内，每端的终端基底现在可为点、曲线或 Picard 数一曲面，任意组合。
 2. 高 Picard 数曲面基底在共同实际底映射情形可控；进一步，对合生成有限群且两收缩配置的完整群轨道并集负定时可控。最新证明已不要求两配置相同，并保留共同收缩中消失的判别式分量。对合无需交换，群阶自动不超过 $16$。
 3. 完整判别式 trace 约束排除所有非零齐次分配方向。对固定 K3、固定对合对及固定 trace 上界，预算无界必迫使两对合共同保持一个 genus-one 边界纤维化；此结论尚未跨变化的几何数据统一。
 4. 共同 genus-one pencil 的三种底作用、可约纤维、水平出现项及水平例外边界收缩已统一处理：质量、亏格、完整判别式与终端／整链拓扑仅额外依赖整数 $H=F(E_1+E_2)$。固定除子含亏格至少二分量的一端满足 $FE_i\le171$。第七批新增椭圆固定分量子类：单端界为 $9$、$18$ 或一般的 $36$；两侧固定椭圆类相同时 $H\le72$，双双椭圆时进一步为 $18$。这些结论逐条保留共同类条件及原整链假设。
-5. 第六批的实际 $(2,3)$ K3 cap 已展示水平例外及指定 pencil 次数无界。第七批用 Coble 覆盖构造实际光滑有理 cap 和真实 scaling MMP，再通过同一 cap 的成对标记证明 $\min_F F(E_1+E_2)\to\infty$，最小值遍历全部共同 primitive genus-one pencils。因此仅凭个别 cap 条件，优化 pencil 也不能自动控制 $H$；尚未构造满足共同极化、法丛匹配及平滑条件的双端链。
+5. 第六批的实际 $(2,3)$ K3 cap 已展示水平例外及指定 pencil 次数无界。第七批用 Coble 覆盖构造实际光滑有理 cap 和真实 scaling MMP，再通过同一 cap 的成对标记证明 $\min_F F(E_1+E_2)\to\infty$，最小值遍历全部共同 primitive genus-one pencils。因此仅凭个别 cap 条件，优化 pencil 也不能自动控制 $H$。第八批证明，实际共同极化严格排序却排除了不同 Coble 收缩标记组成同一条匹配链，即使允许额外普通光滑边界曲线吹起。这保留了单 cap 结论，并闭合其双端实现障碍。
 6. 完整加权最小选择子截面环的权 $-3$ 在一个数值分支消失，在另一分支由三次常数和四次线性值检测。第六批新增三阶矩对称和四阶矩结合条件，构造有限中心商；真正积分后该商必须半单且其局部迹满足有限整数谱。固定公共商条件还把充分维数比较降为 $\dim M>p_M+q_0+d(d-1)/2$，但尚未找到满足它的实际非零方向。
 7. 可积分三次类的 lci 固定中心局部迹只能是零或正负中心长度。因此 $|\tau|>\operatorname{length}H_\xi$ 强制非 lci 固定中心；Gorenstein 性进一步迫使该中心切空间维数至少七，并产生更强的有限 Jacobian 子式证书。没有把 canonical/Gorenstein 假设误当成排除非 lci 奇点的条件。
 8. 第七批从完整 canonical 固定除子及全部移动基点得到实际三次生成元数的两个上界，因而给出新数值子分支，迫使可积分方向具有非 lci 固定中心。一个显式 septic 有限模块又把保留四次相对切向方向的中心缩减至至多 $w$ 个；完整 Jacobian 公式保留权一与权四变量的耦合。尚未在实际非零方向上完成排除证书。
 9. 对一般高秩底项，只保留每端一个法类交数上界不足以控制分配质量。固定 K3 上有明确数值反例；该反例同时明确违反实际锥曲线判别式有效性，故没有构造目标 CY₃ 反例。
+10. 第八批得到不依赖共同 pencil 的负定支撑定理：初始法丛和若由负定有效配置支撑，则全部边界吹起和内部 link 缺陷之和恰等于该实际除子。再要求个别法类落在支撑空间、两端限制像均包含该空间，便有精确秩 $\operatorname{rank}\delta=22k+\dim(I_-+I_+)$。对同一有理分歧除子的单节点双覆盖端帽子类，任何满足源框架全部假设的平滑都有 $h^{1,1}+h^{2,1}\le62$；同商 Coble 子类进一步为 $h^{2,1}=10,\ h^{1,1}\le16$。
+11. 加权方向把 $|c_a|\le\ell_a$ 推广到嵌入维数七的全部非约化固定中心。同为嵌入维数七的约化中心有精确关系字符公式；迹绝对值至少三迫使最小局部理想包含于 $\mathfrak m^4$。实际切空间上的非零不变二次初始关系恢复长度界，由此给出新的全局必要证书。更高嵌入维数及低次关系退化的约化中心尚未排除。
 
 **原题仍然未解决。** 新推导与源项目依赖在各证明稿中分开列示。源项目自述待独立复核的几何结论没有在本批次中自动升级为已独立验证定理。
 
@@ -27,6 +29,8 @@
 第五批已发布于 [c4a69a0d7900bd731aca79290736e34ee744ac26](https://github.com/ACACIA0047/research-cache/commit/c4a69a0d7900bd731aca79290736e34ee744ac26)。第六批新增 [水平例外预算](../work/common-pencil-horizontal-exceptional-budget.md)、[实际水平收缩几何](../work/common-pencil-horizontal-contraction-geometry.md)、[矩代数商与整数谱](../work/cubic-moment-algebra-quotient.md) 和 [lci 固定中心障碍](../work/cubic-lci-fixed-center-bound.md)。下文保留此前各阶段结论，并单列这四项新推进。
 
 第六批已发布于 [f9777efee59996260c0ef73ed24ac0535ff827b4](https://github.com/ACACIA0047/research-cache/commit/f9777efee59996260c0ef73ed24ac0535ff827b4)。第七批新增 [固定椭圆曲线约化](../work/common-pencil-elliptic-fixed-locus-reduction.md)、[非平凡底作用的 Coble 例子](../work/common-pencil-nontrivial-base-exceptional-bound.md)、[优化全部 pencil 的次数障碍](../work/common-pencil-optimized-degree-obstruction.md)、[三次生成元数与 septic 模块](../work/cubic-numerical-fixed-center-budget.md)，并附 Coble 格的精确复算。此前证明与并行贡献完整保留；下列旧段的历史未解项须结合第七批结论阅读。
+
+第七批已发布于 [41a5df193447fd8d4e73c72265beb73a39cf6fb4](https://github.com/ACACIA0047/research-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4)。第八批新增 [负定支撑匹配预算](../work/negative-support-normal-matching-budget.md)、[精确限制秩](../work/negative-support-restriction-rank.md)、[Coble 共同极化排序](../work/coble-common-polarization-ordering.md)、[余维三固定中心局部迹](../work/cubic-codimension-three-fixed-index.md)。本批不新增算例或数值脚本；下列旧段的开放问题继续保留其历史语境，并以第八批的明确范围更新。
 
 ## 原题与文献基线
 
@@ -818,7 +822,145 @@ F(C_{-n}+C_n)\ge\frac{q_n-2\sqrt5}{4}
 
 这些是统一下界，不是已算出的精确最小值。另有 $C_{-n}C_n=q_n^2/4-3>2$，因此两侧各自负定，完整并集却有正方向，即使对合群仅有二阶。
 
-结论的范围是实际单 cap 条件下的成对边界标记。没有证明这些标记同时满足原问题需要的共同极化、法丛匹配及可平滑链条件；同一 cap 的拓扑本身也没有变化。因此它排除了一种仅靠单端条件选择低次数 pencil 的证明路线，不给出实际整链 Hodge 数无界，更不反驳原题。下一步必须使用真正双端条件，或直接控制不依赖 $H$ 上界的拓扑量。
+结论的范围是实际单 cap 条件下的成对边界标记；同一 cap 的拓扑本身没有变化。因此它排除了一种仅靠单端条件选择低次数 pencil 的证明路线，不给出实际整链 Hodge 数无界，更不反驳原题。第八批下面使用真正双端条件，证明这些不同 Coble 收缩标记不能组成实际共同极化链，并直接控制相应负定支撑子类的拓扑。
+
+## 第八批：负定法丛支撑与真正双端约束
+
+### 全部匹配缺陷由一个实际除子锁定
+
+[负定支撑稿](../work/negative-support-normal-matching-budget.md) 从两个初始光滑反典范 K3 端帽出发。用实际粘合及 orbit 标记把所有边界运到同一 $S$，设
+
+\[
+N_-^0+N_+^0\equiv Z_0=\sum_\nu d_\nu R_\nu,\qquad d_\nu\ge0,
+\]
+
+其中 $R_\nu$ 的交矩阵负定。允许任意多次普通光滑连通边界曲线吹起，以及源框架中的任意光滑射影双 K3 边界 links。记两端实际吹起中心总除子为 $B_\pm$，links 的实际有效法丛缺陷总和为 $E$。法丛匹配先给出数值等价；本批证明它自动加强为
+
+\[
+\boxed{B_-+B_++E=Z_0}
+\]
+
+的有效除子等式。
+
+关键是负定支撑上的有效代表唯一性。对任意 ample $A$，令 $M=-(R_\nu R_\eta)$，$v_\nu=AR_\nu$。正定且非对角元非正的矩阵满足 $M^{-1}v>0$，从而
+
+\[
+Q=A+\sum_\nu(M^{-1}v)_\nu R_\nu
+\]
+
+nef 且 big，零交的素曲线恰为这些 $R_\nu$。与 $Z_0$ 数值等价的任意有效除子必须全部落在这个支撑内；交矩阵可逆再强制系数相同。故实际链一旦存在，全部 $d_\nu$ 自动为整数，全部新增中心和缺陷曲线均为有理 $(-2)$-曲线，并且
+
+\[
+b_-+b_++\operatorname{mass}(E)=\operatorname{mass}(Z_0).
+\]
+
+源 link 定点预算于是把内部固定曲线／孤立点贡献 $a_i$ 与 cap 吹起数 $b=b_-+b_+$ 一起控制：
+
+\[
+b+\sum_i a_i\le\operatorname{mass}(Z_0),\qquad g_i=0.
+\]
+
+这条路线不需要共同 pencil 或 $H$ 上界。若只使用法丛和的负定性，不能擅自断言两端极化差也落在支撑空间。实际极化传递给出的精确形式是
+
+\[
+H_+-H_-=L N_-^0-T,\qquad
+LB_-\le T\le L(Z_0-B_+)\le LZ_0,
+\]
+
+其中 $L\ge0$ 来自实际极化传递；有内部 link 时 $L>0$，无内部 link 时取 $L=0$。只有再控制个别 $N_-^0$，才得到对应的支撑结论。拓扑部分还明确要求初始端帽 $b_1=0$；有理连通端帽满足此条件。
+
+### Coble 收缩曲线由实际极化唯一选出
+
+[共同极化排序稿](../work/coble-common-polarization-ordering.md) 对第七批的实际 cap $V_E$ 证明如下性质。令 $\pi:S\to Y$ 为固定 Coble 商，$R$ 为唯一有理分歧曲线，$C_E=\pi^*E$ 为所选 $(-1)$-曲线的拉回。初始法类都是 $2R$，因此两端之和为 $4R$，上述定理迫使所有附加边界吹起及 link 缺陷都沿 $R$，两端实际极化之差落在 $\mathbb Q[R]$。
+
+对经过这些吹起后的一个 cap，设 $H$ 是其实际 ample 限制。把其 ample 类写回原始环境，但不假设写回的类仍 ample。原 cap 中避开全部附加中心的零截面、环境例外平面内一般直线及过节点的严格变换纤维，分别强制 $D$ ample、$\varepsilon>0$ 和 $a-\varepsilon>0$。于是对任何不同的 $(-1)$-曲线 $E'$，都有
+
+\[
+\boxed{
+HC_{E'}-HC_E
+=2\bigl[(a-\varepsilon)(EE'+1)+(b_E^*D)E'\bigr]>0.
+}
+\]
+
+也就是说，所选例外曲线是全部这类拉回曲线中唯一的最小次数曲线。另一方面 $RC_E=RC_{E'}=2$，所以增加 $\mathbb Q[R]$ 中的类不改变这两个次数的比较。若双端选择不同 $E_-,E_+$，两端 ample 性要求相反的严格排序，而实际极化传递要求排序相同，矛盾。
+
+因此同一 Coble 商上的实际共同极化匹配链必须选择同一收缩曲线。第七批使最优 $H$ 无界的不同双曲标记被排除，结论允许全部上述附加边界吹起。它并未证明选择同一曲线就一定有平滑。多个有理分歧分量时，相同接触向量 $(R_jC_E)_j$ 的两个选择也必须相同；不同接触向量的情况尚未由此排序论证排除。
+
+### 从完整限制映射得到精确秩
+
+[限制秩稿](../work/negative-support-restriction-rank.md) 在负定匹配条件上增加两项明确假设：
+
+\[
+\mathcal W=\operatorname{span}_{\mathbb Q}[R_j],\qquad
+[N_-^0],[N_+^0]\in\mathcal W,\qquad
+\mathcal W\subset I_-\cap I_+,
+\]
+
+其中 $I_\pm$ 为初始端帽 $H^2$ 在完整 $H^2(S,\mathbb Q)$ 中的限制像。设 $d=\dim(I_-+I_+)$，内部 links 数为 $k$。则完整差限制映射满足
+
+\[
+\boxed{\operatorname{rank}\delta=22k+d.}
+\]
+
+证明在 $S^\circ=S\setminus\bigcup R_j$ 上比较两个实际开胞。Thom 同构及 excision 给出 $H^2(S)\to H^2(S^\circ)$ 的核恰为 $\mathcal W$；缺陷外的两个开胞拼成 $\mathbb P^1$-丛，法类在此处的有理第一陈类为零，故两截面限制之差落在 $\mathcal W$。这只需要第一陈类消失，不需要法丛全纯平凡。源 link 的入端限制满射允许逐个消去 $22$ 维内部变量；传递算子 $J_i$ 满足 $(J_i-1)H^2(S)\subset\mathcal W$。消元不假设 $J_i$ 可逆，端点包含 $\mathcal W$ 的条件保证最终剩余像恰为 $I_-+I_+$。
+
+对有理连通初始端帽及确有源框架内严格 CY 平滑的路径，得
+
+\[
+\boxed{
+\begin{aligned}
+h^{1,1}&=b_2(V_-^0)+b_2(V_+^0)+b+\sum_i a_i-d-1,\\
+h^{2,1}&=\tfrac12\bigl(b_3(V_-^0)+b_3(V_+^0)\bigr)+21-d.
+\end{aligned}}
+\]
+
+额外零缺陷 links 的数量不会增加剩余不确定量。
+
+### 有理分歧单节点端帽的绝对子类
+
+进一步取光滑有理曲面上的 canonical 双覆盖 $\pi:S\to Y$，分歧原像为 $q$ 条互不相交的光滑有理曲线之和 $R$。把一条与分歧横截于两个不同点的 $(-1)$-曲线收缩，双覆盖分歧产生一个普通节点；按第七批的环境点吹起构造得到光滑有理端帽 $V_E$。这一构造及以下计算不要求底面反典范类 nef。
+
+本批直接计算
+
+\[
+N_{S/V_E}=2R,\qquad
+\rho(Y)=10+q,\qquad b_2(V_E)=11+q,\qquad b_3(V_E)=0,
+\]
+
+\[
+I_E=\pi^*H^2(Y,\mathbb Q),\qquad \dim I_E=10+q,
+\qquad [R_j]\in I_E.
+\]
+
+两端可以来自不同有理商，只要运到 $S$ 的完整分歧除子相同，且都按上述单节点方式构造。则
+
+\[
+1\le q\le10,\qquad 10+q\le d\le20,\qquad
+b+\sum_i a_i\le4q,
+\]
+
+\[
+\boxed{
+h^{1,1}=21+2q+b+\sum_i a_i-d,\qquad h^{2,1}=21-d.
+}
+\]
+
+因此该明确子类的所有合格平滑均满足
+
+\[
+\boxed{
+h^{1,1}\le11+5q,\qquad h^{2,1}\le11-q,\qquad
+h^{1,1}+h^{2,1}\le22+4q\le62.
+}
+\]
+
+若两端限制像相同，则 $h^{2,1}=11-q$。特别地，同商 Coble 标记有 $q=1$，从而
+
+\[
+\boxed{h^{2,1}=10,\qquad h^{1,1}\le16.}
+\]
+
+相同分歧支撑没有被用来推断两商对合或限制像必相同。这里的 $62$ 是该单节点端帽子类的条件统一界，不是全部 CY₃ 的上界，也不保证任意候选匹配存在射影平滑。一般端帽的初始 Betti 数、个别法类及限制像支撑条件仍需另行控制。
 
 ## 三次权切向
 
@@ -1388,6 +1530,113 @@ $D_1=(A_4,\pi_aA_7)$。精确公式是
 因此，一旦数值条件迫使非 lci 中心，而上述精确切空间维数在全部中心都至多六，就得到不可积分证书。现在已经把检验缩减为明确的生成元数据、有限模块及小矩阵；尚未给出真实非零候选满足这一证书。一般非 lci 固定中心、实际余下 Jacobian 秩以及无条件选择子体积界仍未解决。
 
 
+## 第八批：嵌入余维三的非 lci 固定中心
+
+[余维三局部迹稿](../work/cubic-codimension-three-fixed-index.md) 继续使用实际完整最小选择子环，保留 $\xi\in\ker c_3$ 及 $\tau=V-3r+9\ne0$ 的假设。对已经积分的这类 primary-zero 三次方向，固定中心的完成局部环 $A$ 为四维 Gorenstein 环，实际四参数商 $Q_a$ 有完美不变配对，参数字符为 $(\zeta,\zeta,\zeta^2,\zeta^2)$。局部迹 $c_a=\operatorname{Tr}(g\mid Q_a)$ 为整数，且 $\sum_a c_a=\tau$。这些局部性质只在假定已经积分后使用；候选方程仍只接受必要性检验。
+
+### 非约化固定中心也满足长度界
+
+设局部嵌入维数恰为七，取最小等变表示
+
+\[
+A=P/I,\qquad I\subset\mathfrak m_P^2,\qquad
+P=\mathbb C[[z_1,\ldots,z_{v_0},x_1,\ldots,x_{v_1},y_1,\ldots,y_{v_2}]],
+\]
+
+其中三类变量的字符分别为 $1,\zeta,\zeta^2$，总数为七。固定局部代数为 $H_a=A/(x,y)$；$v_0$ 就是它的切空间维数，$v_0=0$ 等价于 $H_a=\mathbb C$。
+
+本批将前批 lci 长度界加强为
+
+\[
+\boxed{\dim T_aX_\xi=7,\quad H_a\text{ 非约化}
+\quad\Longrightarrow\quad |c_a|\le\ell_a:=\operatorname{length}H_a.}
+\]
+
+证明不是假设该 Gorenstein 环为完全交。其最小自由分解长度为三；实际参数商的 socle 字符强制末项字符为 $\chi^\delta$，其中 $\delta\equiv v_1+2v_2\pmod3$。普通 Gorenstein 对偶经等变比较给出分解对偶。再令 $S=\mathbb C[[z]]$，$T_i=\operatorname{Tor}_i^P(A,S)$，这些 Tor 群均有限长，且
+
+\[
+T_i\simeq\operatorname{Ext}_S^{v_0}(T_{3-v_0-i},S)\otimes\chi^\delta,
+\]
+
+\[
+c_a(1-\zeta)^{v_1}(1-\zeta^2)^{v_2}
+=9\sum_i(-1)^i\operatorname{Tr}(g\mid T_i).
+\]
+
+四维参数数目强制 $0\le v_0\le3$。当 $v_0>0$，上述有限对偶及普通 Euler 长度恒等式直接给出长度界；$v_0=3$ 时恰有 $c_a=\ell_a$，$v_0=2$ 时只有 $0,\pm\ell_a$。推导不在无限维幂级数自由模上取迹。
+
+因此 $|\tau|>\operatorname{length}H_\xi$ 所迫使的非 lci 中心已经更具体：某个非零迹中心必须嵌入维数至少八，或者嵌入维数恰为七而固定局部代数约化。
+
+### 约化中心的关系字符与 Pfaffian 阶数
+
+对剩余约化情形，设 $n_j$ 为最小局部关系空间 $I/\mathfrak m_PI$ 的字符 $\zeta^j$ 维数，$n=\sum_jn_j$，$\chi_1=n_0+n_1\zeta+n_2\zeta^2$。则
+
+\[
+\boxed{
+c_a=
+\frac{9(1-\chi_1+\zeta^\delta\overline{\chi_1}-\zeta^\delta)}
+{(1-\zeta)^{v_1}(1-\zeta^2)^{v_2}},
+\qquad |c_a|\le\left\lfloor\frac{n+1}{3}\right\rfloor.
+}
+\]
+
+原始 Buchsbaum–Eisenbud 定理给出 $n=2m+1$ 为奇数，理想由一个矩阵元落在最大理想中的奇数阶交替矩阵的 submaximal Pfaffians 最小生成。因此
+
+\[
+I\subset\mathfrak m_P^m,
+\qquad
+\boxed{|c_a|\ge3\ \Longrightarrow\ n\ge9,\ I\subset\mathfrak m_P^4.}
+\]
+
+若实际最小局部理想中存在二次或三次初始关系，就有 $|c_a|\le2$。若存在非零二次初始关系，则 $n\le5$；要达到 $|c_a|=2$，必须 $\delta\ne0$ 且全部五条最小关系均有同一非平凡字符 $\zeta^\delta$。因此，非零不变二次初始关系进一步强制
+
+\[
+\boxed{|c_a|\le1=\ell_a.}
+\]
+
+这里始终区分普通局部阶数与原始 weighted degree。权至多八的方程经消去带线性项的变量后，并不自动产生所需普通低阶关系。本批使用原始 Pfaffian 定理，等变字符由本地证明导出，没有引用未经核实的等变 Pfaffian 版本。
+
+### 实际二次、三次方程给出的必要证书
+
+$\xi\in\ker c_3$ 的 primary-zero 方向保持权二、权三方程不变：$F_2(x)$ 及 $F_3^{xxx}(x)+F_3^{xy}(x,y)$。它们在固定中心的一阶 jet 为零，所以在完整 Jacobian 的核 $V_a=\ker J_\xi(a)$ 上限制后，得到真正最小局部二次初始关系
+
+\[
+\mathcal Q_{a,2}=\operatorname{span}\{F_2|_{V_a}\},\qquad
+\mathcal Q_{a,0}=\operatorname{span}\{F_3^{xy}|_{V_a}\}.
+\]
+
+两空间字符分别为 $\zeta^2$ 和 $1$，设维数为 $\lambda_{a,2},\lambda_{a,0}$。消去线性关系时，因这些行的一阶 jet 原本为零，二次限制不会被变量替换的二阶修正改变。嵌入维数七的任何积分候选必须满足
+
+\[
+\lambda_{a,0}+\lambda_{a,2}\le5.
+\]
+
+约化固定中心若 $\lambda_{a,0}>0$，就恢复长度界；若 $\lambda_{a,2}>0$ 且 $\delta\ne2$，同样恢复。实际计算必须保留完整 $x$–$w$ Jacobian 耦合。在 septic 模块之外，先前的 Schur 商只把 $w$ 表为 $x$ 的线性函数，不能任意把 $w$ 独立设零。精确关系字符则由实际候选理想模其最大理想倍数，再取一阶 jet 映射的核得到，不能直接数原始 weighted 方程行数。
+
+设所有中心的嵌入维数至多七，$\mathcal E$ 为嵌入维数七且 $H_a=\mathbb C$ 的全部中心，按上述关系字符公式算得 $\widehat c_a$。积分的一个保留符号的必要条件是
+
+\[
+\boxed{
+\left|\tau-\sum_{a\in\mathcal E}\widehat c_a\right|
+\le\operatorname{length}H_\xi-\#\mathcal E.
+}
+\]
+
+此式不要求先找到低阶关系。若进一步每个这些约化中心都有二次或三次初始关系，令 $b_\xi$ 为尚未由更强检验降到 $|c_a|\le1$ 的中心数，$k_\xi=\operatorname{rank}\beta_\xi$，则
+
+\[
+|\tau|\le\ell_\xi+\min\{b_\xi,k_\xi+1\}\le2\ell_\xi,
+\qquad \ell_\xi=\operatorname{length}H_\xi.
+\]
+
+从而更强的迹超额
+
+\[
+|\tau|>\ell_\xi+k_\xi+1
+\]
+
+迫使某个非零迹中心嵌入维数至少八，或具有约化固定局部代数、嵌入维数七且最小局部理想包含于 $\mathfrak m^4$。可直接使用的充分数值条件为 $|\tau|>\mu-s_\xi+k_\xi+2$。这些都是实际积分必须通过的有限局部条件；本批没有证明所需二次限制处处非零，也没有产生非零可积方向。
+
 ## 数值失败记录
 
 固定一个沿光滑 $(4,4)$ 曲线分歧的双覆盖
@@ -1409,7 +1658,7 @@ M=2N,\qquad G=6N.
 
 [精确算术脚本](../script/check_identity.py) 使用标准库 Fraction，对总秩不超过 19 的全部 38 个不可约 ADE 类型检查逆 Cartan 矩阵非负性、逆矩阵恒等式和最大行和 170（在 $D_{19}$ 达到），从而复算 9691 与 12921。它还精确验证三次权 HN 下界的展开及 $V=730$ 时的正值。[输出](check.json) 不声称机器验证几何定理。
 
-七个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。第五批定向团队交叉核对了零底项分支、泛纤维不变 Picard 引理、根范数、原始分配系数的 genus 估计、非有限边界实际底项、signed trace、收缩接触点、终端常数及半负定轨道推论；加权稿的有限自由性、全局 Frobenius 配对、双 Koszul 局部迹及求值矩阵秩计数也获交叉检查。
+八个批次均逐一读取新证明并核对其源输入适用条件，没有重新审计源单元的全部历史证明。第五批定向团队交叉核对了零底项分支、泛纤维不变 Picard 引理、根范数、原始分配系数的 genus 估计、非有限边界实际底项、signed trace、收缩接触点、终端常数及半负定轨道推论；加权稿的有限自由性、全局 Frobenius 配对、双 Koszul 局部迹及求值矩阵秩计数也获交叉检查。
 
 第六批四篇完整新稿均逐项读取；定向团队复核覆盖水平例外根的 Cauchy–Schwarz 估计、零底项前驱、高亏格固定分量的三种局部情形、矩根的理想性、四次结合子、积分后的半单与整数谱、固定公共商的实际方程消失，以及 lci 双 Koszul Euler 特征、Gorenstein 上升和低余维结论。实际光滑 cap、两种 pencil 及平移例子的范围也逐项检查。这些是团队内的数学复核，不等同于外部独立审查或形式化验证；所有源证明的既有复核边界保留。
 
@@ -1421,5 +1670,9 @@ M=2N,\qquad G=6N.
 
 第七批追加两个固定源文件：free-double-quartic-generation 与 canonical-quartic-cohomology-bound；追加 Cantat–Dolgachev、Cantat–Dujardin、Artebani–Sarti–Taki、Nikulin 原始书目及 Stacks 0BS6，主参考总数二十九，固定源文件总数二十一。Nikulin 固定集公式实际核于 Artebani–Sarti–Taki Theorem 3.1；原 Nikulin 记录用于正确归属，并未声称完整审计其原始证明。复用的 Huybrechts 偶幺模格签名条件另有精确定位。全部定位、检查范围与源证明的保留状态见 [provenance](provenance.json)。提交前检查本目录内文件链接、固定源提交及 blob、公式标记、历史元数据及路径范围；旧并行稿保持原样。
 
-下一步几何工作是使用真正双端共同极化、法丛匹配及可平滑性约束 Coble 型标记，或建立容许 $H$ 无界的直接拓扑控制；仅依靠单 cap 条件优化共同 pencil 已不够。还需处理不共享椭圆类的固定集、未导出 pencil 的配对及带正方向的完整轨道配置。原退化／平滑的 pencil 延拓仍未建立。加权工作则计算真实 canonical 移动数据、乘法秩及主障碍，应用本批非 lci 数值条件，再以 septic 模块缩减中心并检验完整 Jacobian；尚未解决一般非 lci 固定截面的几何排除。更根本的全局缺口仍是：没有证明任意目标 CY₃ 必能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，更没有满足原题全部假设的无界 Hodge 序列。
+第八批四篇新稿均已完整读取并作团队交叉复核：NM1–35 的负定有效代表、法丛匹配及拓扑预算；PO1–29 的实际 ample 测试、附加吹起稳定性及多分歧接触向量；NR1–30 的补集限制核、两截面比较、不假设传递可逆的消元、单节点端帽限制像与两商版本；PF1–43 的有限 Tor、等变对偶、Pfaffian 阶数、实际二次初始关系、最小关系字符及全局带符号迹界。针对摘要易遗漏条件，已显式写入 NM 拓扑部分的初始 $b_1=0$ 和 PF 全局界的中心嵌入维数前提。团队内部复核不等于外部独立数学审查。
+
+第八批新增固定源文件 k3-link-polarization-transport、link-divisor-budget、link-topology-projectivity，源记录总数为二十四；源 FT40–41 只用于一般 link 限制满射和链上同调公式，不引入其另行的 Fano 端点假设。新增 Hatcher 的 Thom／Leray–Hirsch 原始教材定位及 Buchsbaum–Eisenbud 的原始论文，主参考总数为三十一。后者扫描页的 Theorem 1.5、Theorem 2.1、Corollary 2.2 已直接视觉核对。所有新结论、输入使用范围及内部复核记录见 [provenance](provenance.json)。本批未增加算例或算术输出，保留旧算例的历史状态。
+
+下一步几何工作是将负定匹配和共同极化排序扩展到个别法类／限制像不满足本批支撑条件的端帽、不同分歧接触向量，以及法丛支撑带正方向或非有理分量的情形。还需处理不共享椭圆类的固定集、未导出 pencil 的配对及带正方向的完整轨道配置；原退化／平滑的 pencil 延拓仍未建立。加权工作优先检验实际低次方程在完整切空间上的限制及最小局部关系字符，针对嵌入维数至少八或约化、低次关系全退化的剩余中心继续推进。更根本的全局缺口仍是：没有证明任意目标 CY₃ 必能进入上述退化类，也没有绝对选择子体积／Chern deficit 上界，更没有满足原题全部假设的无界 Hodge 序列。
 

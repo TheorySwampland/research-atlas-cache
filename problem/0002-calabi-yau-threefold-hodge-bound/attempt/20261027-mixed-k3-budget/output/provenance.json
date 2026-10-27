@@ -137,6 +137,24 @@
       "git_blob_sha": "b50e5c88c0236257ea5778e1d1d90a464acd433b",
       "bytes": 10146,
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/canonical-quartic-cohomology-bound.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+      "git_blob_sha": "9ce6321ac1377293989a82d911ad963dbd864325",
+      "bytes": 8126,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+      "git_blob_sha": "d86d8b096bb27d2d73622400db57614ede8037d4",
+      "bytes": 13631,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md",
+      "git_blob_sha": "257eb5c301aed9d703600081f68ffaba2c095baf",
+      "bytes": 18860,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
     }
   ],
   "primary_reference": [
@@ -476,6 +494,30 @@
       "use": "Riemann-Roch and Serre duality on the smooth resolved moving curve in the new primitive-cubic upper bound. The incomplete bicanonical image, basepoint-free-pencil sequence, full fixed divisor and all successive point multiplicities are handled in the manuscript.",
       "reference_type": "Primary mathematical reference",
       "added_in_batch": "seventh_batch"
+    },
+    {
+      "title": "Algebraic Topology",
+      "author": "Allen Hatcher",
+      "locator": "Section 4.D, Theorem 4D.1, Corollary 4D.9 and Theorem 4D.10.",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
+      "use": "Leray-Hirsch for the open projective bundle and the oriented normal-bundle Thom isomorphism in the restriction comparison outside the negative support. The manuscript explicitly proves the excision reduction when the support curves intersect and the resulting kernel of H2 restriction; no holomorphic triviality of the normal bundle is assumed.",
+      "reference_type": "Author-hosted textbook",
+      "added_in_batch": "eighth_batch",
+      "primary_check": "The root directly opened the official author-hosted PDF and checked the cited Section 4.D statements."
+    },
+    {
+      "title": "Algebra Structures for Finite Free Resolutions, and Some Structure Theorems for Ideals of Codimension 3",
+      "author": "David A. Buchsbaum and David Eisenbud",
+      "locator": "American Journal of Mathematics 99(3) (1977), 447-485; Theorem 1.5, printed p. 455; Theorem 2.1 and Corollary 2.2, printed pp. 456-457.",
+      "url": "https://eisenbud.github.io/papers/pdfs/1977-002.pdf",
+      "doi": "10.2307/2373926",
+      "alternate_url": [
+        "https://doi.org/10.2307/2373926"
+      ],
+      "use": "Self-duality of the minimal Gorenstein resolution and the odd alternating Pfaffian presentation of a height-three Gorenstein ideal. The new manuscript derives its own equivariant twist from the actual regular-parameter quotient and invariant socle pairing, then uses minimality to bound local equation order and fixed indices. No unverified equivariant Pfaffian theorem is imported.",
+      "reference_type": "Author-hosted original research paper",
+      "added_in_batch": "eighth_batch",
+      "primary_check": "The root and mixed_pencil directly inspected the relevant scanned original PDF pages, including the hypotheses of Theorem 1.5, Theorem 2.1 and Corollary 2.2."
     }
   ],
   "review_status": {
@@ -1530,5 +1572,299 @@
       "scope": "Exact finite arithmetic and artifact/provenance consistency only; these checks are not formal verification of the mathematical arguments.",
       "provenance_check": "The JSON parses. All 22 pre-existing top-level historical fields were preserved structurally, with only permitted append-only changes to source_record and primary_reference. The original 19 source records and 24 primary-reference objects remain unchanged; final totals are 21 and 29. Four new manuscripts have complete coverage of six distinct pinned source-file URLs and seven distinct external URLs including the Nikulin DOI alias, and all local links resolve. All requested targeted in-team mathematical reviews are complete; full external independent review remains pending."
     }
+  },
+  "eighth_batch": {
+    "date": "2026-10-28",
+    "timezone": "Asia/Shanghai",
+    "previous_published_commit": "41a5df193447fd8d4e73c72265beb73a39cf6fb4",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4",
+    "target_head_at_intake": "41a5df193447fd8d4e73c72265beb73a39cf6fb4",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4",
+    "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
+    "intake_integrity": {
+      "verified_by": "root",
+      "unchanged_existing_attempt_owned_file_count": 38,
+      "local_intake_record": "batch8-baseline.json",
+      "finding": "At eighth-batch intake, both target main and the preceding attempt publication were 41a5df193447fd8d4e73c72265beb73a39cf6fb4. The root verified the 38 pre-existing attempt-owned files against the recorded Git blobs without drift. The source main/pin remained 8fd695b4692cba500887221f9a827c61d0c0cb93. These are historical intake checks; no future publication commit is predicted."
+    },
+    "manuscript": [
+      "work/negative-support-normal-matching-budget.md",
+      "work/negative-support-restriction-rank.md",
+      "work/coble-common-polarization-ordering.md",
+      "work/cubic-codimension-three-fixed-index.md"
+    ],
+    "supporting_artifact": [],
+    "research_method": "General symbolic proofs and primary-source verification only. No new numerical examples, lattice experiments, symbolic-computation scripts or experimental datasets were produced in this batch. File hashes, labels, links and JSON preservation are bookkeeping checks, not mathematical experiments.",
+    "new_source_snapshot_verification": [
+      {
+        "path": "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+        "git_blob_sha": "9ce6321ac1377293989a82d911ad963dbd864325",
+        "pinned_bytes": 8126,
+        "local_bytes": 8127,
+        "verified_by": [
+          "root",
+          "trivial_pencil"
+        ],
+        "finding": "The local snapshot contains one added terminal newline. Removing that byte gives the exact pinned byte count and Git blob SHA. The source content and source pin are unchanged."
+      },
+      {
+        "path": "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+        "git_blob_sha": "d86d8b096bb27d2d73622400db57614ede8037d4",
+        "pinned_bytes": 13631,
+        "local_bytes": 13632,
+        "verified_by": [
+          "root",
+          "trivial_pencil"
+        ],
+        "finding": "The local snapshot contains one added terminal newline. Removing that byte gives the exact pinned byte count and Git blob SHA. The source content and source pin are unchanged."
+      },
+      {
+        "path": "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md",
+        "git_blob_sha": "257eb5c301aed9d703600081f68ffaba2c095baf",
+        "pinned_bytes": 18860,
+        "local_bytes": 18861,
+        "verified_by": [
+          "root",
+          "trivial_pencil"
+        ],
+        "finding": "The local snapshot contains one added terminal newline. Removing that byte gives the exact pinned byte count and Git blob SHA. The source content and source pin are unchanged."
+      }
+    ],
+    "manuscript_dependency": [
+      {
+        "path": "work/negative-support-normal-matching-budget.md",
+        "review_status_key": "eighth_batch.review_status.negative_support_normal_matching_budget",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/coble-common-polarization-ordering.md",
+          "work/common-pencil-nontrivial-base-exceptional-bound.md",
+          "work/common-pencil-optimized-degree-obstruction.md",
+          "work/negative-support-restriction-rank.md"
+        ],
+        "direct_primary_reference_url": []
+      },
+      {
+        "path": "work/negative-support-restriction-rank.md",
+        "review_status_key": "eighth_batch.review_status.negative_support_restriction_rank",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/coble-common-polarization-ordering.md",
+          "work/common-pencil-nontrivial-base-exceptional-bound.md",
+          "work/negative-support-normal-matching-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf"
+        ]
+      },
+      {
+        "path": "work/coble-common-polarization-ordering.md",
+        "review_status_key": "eighth_batch.review_status.coble_common_polarization_ordering",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/common-pencil-nontrivial-base-exceptional-bound.md",
+          "work/common-pencil-optimized-degree-obstruction.md",
+          "work/negative-support-normal-matching-budget.md"
+        ],
+        "direct_primary_reference_url": []
+      },
+      {
+        "path": "work/cubic-codimension-three-fixed-index.md",
+        "review_status_key": "eighth_batch.review_status.cubic_codimension_three_fixed_index",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/cubic-fixed-section-obstruction.md",
+          "work/cubic-lci-fixed-center-bound.md",
+          "work/cubic-moment-algebra-quotient.md",
+          "work/cubic-numerical-fixed-center-budget.md",
+          "work/cubic-obstruction-kernel.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://doi.org/10.2307/2373926",
+          "https://eisenbud.github.io/papers/pdfs/1977-002.pdf",
+          "https://stacks.math.columbia.edu/tag/00KD",
+          "https://stacks.math.columbia.edu/tag/062D"
+        ]
+      }
+    ],
+    "review_status": {
+      "negative_support_normal_matching_budget": {
+        "scope": "Two specified smooth projective anticanonical K3 caps whose initial normal sum is numerically equivalent to an effective divisor on negative-definite prime support; any additional ordinary smooth boundary-curve blowups and arbitrary smooth source-class internal K3 links with actual normal matching. The support and actual-polarization statements do not require rational connectedness. The smoothing corollary explicitly requires b1 of both initial caps to vanish, as for rationally connected caps.",
+        "new_conclusion": "An elementary nef-and-big test constructed from the inverse negative intersection matrix proves that an effective real divisor numerically equivalent to Z0 on negative-definite support is literally Z0. Consequently B_-+B_++sum(E_link)=Z0 as actual effective divisors, every coefficient of Z0 is integral when such a path exists, and the number of connected cap centers plus total link-defect multiplicity equals mass(Z0). All these curves are rational. The actual shared polarization obeys H_+-H_-=L*N_-^0-T with L*B_-<=T<=L*(Z0-B_+); the individual initial normal cannot be dropped from the transport space without an additional hypothesis.",
+        "topology_conclusion": "The source arbitrary-link genus bound gives g_link=0 and b+sum(a_link)<=mass(Z0), including isolated fixed-point contributions. For an indicated strict projective Calabi-Yau semistable smoothing, h11<=b2(V_-^0)+b2(V_+^0)+mass(Z0)-kappa-1 and h21=(b3(V_-^0)+b3(V_+^0))/2+21-kappa. This bypasses the common-pencil horizontal-degree parameter. The Coble case has total defect-and-repair cycle exactly 4R and yields h11<=27-kappa, h21=21-kappa before the companion exact rank calculation.",
+        "in_team_review_at_recording": "The author derived and checked NM1-NM35. mixed_pencil independently read all NM1-NM35 and reread the corresponding pinned integral-defect, valuation-count, fixed-curve genus and smoothing inputs; no gap was identified. The root independently read the whole manuscript and verified the uniqueness lemma, actual divisor identity, retained normal term and mass/genus bounds. The root requested an explicit b1(initial caps)=0 hypothesis in the smoothing corollary; the author added it while leaving the support and polarization statements general.",
+        "independent_review_boundary": "No smoothing existence, common ample bundle, arbitrary-cap normal-support reduction or universal initial-cap Betti bound is asserted. The source automatic action, arbitrary-link defect and smoothing inputs, and the complete new conclusions, remain subject to external independent mathematical review."
+      },
+      "negative_support_restriction_rank": {
+        "scope": "Normally matched paths with effective negative normal support, both individual initial normal classes in its rational span W, and W contained in both initial cap restriction images I_- and I_+. The initial caps are rationally connected. The restriction-rank theorem itself does not assume a smoothing or equality of the two cap images.",
+        "new_conclusion": "Excision and the Thom isomorphism give ker[H2(S,Q)->H2(S minus support,Q)]=W, including intersecting support curves. The actual reciprocal open-cell transition glues an open P1-bundle outside the defect support. Vanishing of the rational first Chern class there, without holomorphic triviality, implies that the two link restriction maps differ by W. Source restriction surjectivity then permits triangular elimination with no invertibility assumption on the maps J_i. Since W is contained in I_+, all residual J_i errors and kernel contributions are absorbed, yielding rank(delta)=22*k+dim(I_-+I_+).",
+        "cap_and_hodge_conclusion": "For a smooth canonical K3 double cover of a rational surface with q disjoint rational ramification curves, resolving one ordinary branch node in the ambient P1-bundle gives an actual smooth rational cap with normal 2R, b2=11+q, b3=0, and restriction image pi^*H2(Y,Q) of dimension 10+q. With the same transported ramification support at both ends, 1<=q<=10, d=dim(I_-+I_+) lies between 10+q and 20, the total repair budget is at most 4q, h21=21-d<=11-q, h11<=11+5q, and h11+h21<=22+4q<=62. If the images agree, h21=11-q. For quotient-induced Coble markings, q=1 and d=11, so h21=10 and h11<=16.",
+        "in_team_review_at_recording": "The root derived the complete NR1-NR30 argument. trivial_pencil independently read all NR1-NR30 and checked the open projective bundle, the rational-cohomology rather than holomorphic-triviality hypothesis, excision with intersections, arbitrary splitting without J_i invertibility, compensation by W contained in I_+, the general rational-ramification cap construction, restriction image, Betti numbers and all Hodge constants. No gap was identified; only two minor wording clarifications were suggested. mixed_pencil additionally independently checked NR22-NR30, including the general single-node cap construction, the image pi^*H2(Y), rational-surface rank, q<=10, and Hodge constants; no gap was identified.",
+        "independent_review_boundary": "The numerical Hodge conclusions require an actual path and the source semistable smoothing. They do not construct any such smoothing, identify involutions merely from ramification support, or cover caps without the support/image hypotheses. Imported source statements and the full new theorem remain pending external independent mathematical review."
+      },
+      "coble_common_polarization_ordering": {
+        "scope": "Two actual marked node-resolution caps from one Coble canonical double cover, with arbitrary ordinary smooth boundary-curve repairs and actual source-class internal links. The comparison uses the given global ample rational divisor and the transported markings; unrelated new gluing maps would change the problem.",
+        "new_conclusion": "Normal matching forces the total added cap-center and link-defect cycle to be exactly 4R, so all additional cap centers are copies of R. Three actual ambient objects survive every such repair: the infinity section, an exceptional line avoiding the two ramification points, and the strict transform of the node fiber, which is disjoint from the K3. Their ample tests give D ample, epsilon>0 and a-epsilon>0 without assuming the pushforward polarization is ample. The selected (-1)-curve is therefore the unique minimum among pulled-back (-1)-curve classes for the actual restricted polarization. Link transport changes the endpoint restrictions only by a multiple of R, while every comparison class has R-degree two, so the degree ordering is preserved. Distinct selected Coble roots at the two ends are impossible.",
+        "extension_and_mmp_boundary": "For canonical double covers with several disjoint rational ramification curves, the same argument excludes distinct chosen curves with the same ramification-intersection profile. In the equal-curve Coble case, R+C_E is the primitive common pencil and both specified boundary maps have vertical exceptional curve. Applying the earlier MMP-selected common-pencil budget after extra repairs still requires that the actual global scaling MMP selects those maps; this is not inferred merely from equality of the initial marked curves.",
+        "in_team_review_at_recording": "The author completed PO1-PO29. The root read the complete manuscript and found no gap. trivial_pencil independently checked PO7-PO15 and PO24-PO29: each actual ambient test avoids all repair centers, the node-fiber disjointness calculation and strict inequalities hold, the degree-two pullback factors and correction cancellation are correct, and the generalized ordering argument does not import Halphen nefness.",
+        "independent_review_boundary": "This excludes the distinct seventh-batch Coble contraction markings from jointly polarized normally matched paths in the stated class. It preserves the earlier individual-cap and all-pencil obstruction theorems and does not assert a smoothing for equal markings, a bound for arbitrary actual conic pairs, or a universal Hodge theorem. Source-relative complete-result review remains pending."
+      },
+      "cubic_codimension_three_fixed_index": {
+        "scope": "The actual full minimum-selector cubic family after an actual integration is assumed. Candidate polynomial rings, center schemes and Jacobian tests are kept separate from flat four-dimensional Gorenstein fibers until integration is established. The local theorem concerns embedding dimension seven, hence Gorenstein embedding codimension three, and the global trace is the inherited tau=V-3*r+9.",
+        "new_local_conclusion": "The actual invariant Artin pairing and regular parameters determine the equivariant top character delta=v1+2*v2 modulo three. Combining a self-dual length-three resolution with two finite Tor computations proves |c_a|<=length(H_a) at every nonreduced fixed center of embedding dimension seven. At a reduced such center, the exact index is 9*(1-chi1+zeta^delta*conj(chi1)-zeta^delta)/((1-zeta)^v1*(1-zeta^2)^v2), where chi1 is the actual minimal local relation representation. It has |c_a|<=floor((n+1)/3). The odd Pfaffian generator count n=2m+1 forces I into m_P^m; |c_a|>=3 therefore requires n>=9 and I contained in m_P^4. A nonzero invariant quadratic initial relation restores |c_a|<=1 at a reduced center.",
+        "candidate_and_global_conclusion": "The unchanged weight-two equations and mixed xy terms of the unchanged cubic equations restrict to genuine quadratic initial relations on the full Jacobian kernel; formal elimination preserves their quadratic jets. Their character-zero and character-two dimensions have sum at most five at an integrated embedding-dimension-seven center and give sharper index tests. The true minimal local relation representation is ker of the conormal linear-jet map, with actual local equation dependencies retained. Under integration and tangent dimension at most seven, the signed exceptional-center formula bounds |tau-sum(c_hat_a)| by total center length minus the number of reduced dimension-seven centers. If every such reduced center has an ordinary relation of order at most three, |tau| is at most total length plus the number of active unclassified centers. The excess |tau|>length(H_xi)+k_xi+1 forces an active center of embedding dimension at least eight, or a reduced dimension-seven center whose whole local ideal lies in the fourth power of the maximal ideal.",
+        "in_team_review_at_recording": "The author froze PF1-PF43 after symbolic derivations and primary-source checks, with no numerical examples or computational experiment. mixed_pencil independently reviewed all PF1-PF43, including equivariant duality, both Tor computations, the length Euler identity, reduced-center characters, Pfaffian order, actual low-quadratic restrictions, the conormal linear-jet kernel, and signed/refined global trace budgets; no core gap was found. The explicit hypothesis that every center has embedding dimension at most seven was added before PF40 during review. The root then read the complete frozen manuscript and independently checked the proofs, finding no gap. The root and mixed_pencil visually checked the relevant Buchsbaum-Eisenbud scanned pages. trivial_pencil read the complete manuscript for provenance, without representing that reading as a separate full mathematical audit.",
+        "independent_review_boundary": "The source Hilbert vector and weighted degree cutoff do not prove that every restricted invariant quadratic is nonzero, do not bound the remaining reduced-center minimal relation count, and do not control higher indices at embedding dimension at least eight. No nonzero integrated class, sufficient integration test, absolute selector-volume bound or unrestricted Hodge bound is produced. Complete new results and imported ring inputs remain pending external independent mathematical review.",
+        "review_clarification": "PF40 explicitly assumes all centers have embedding dimension at most seven; it does not bound indices at higher embedding dimension. PF42 retains the higher-dimensional alternative. The absence of quadratic and cubic minimal-local relations follows under |tau|>length(H_xi)+k_xi+1; the weaker excess |tau|>length(H_xi) only forces embedding dimension at least eight or a reduced fixed center of embedding dimension seven."
+      }
+    },
+    "batch_review_state": {
+      "root_core_review": "The root read and checked all four final eighth-batch manuscripts: NM1-NM35, NR1-NR30, PO1-PO29 and PF1-PF43. The source-relative boundaries and the explicit b1 hypothesis in the NM smoothing corollary remain in place.",
+      "completed_targeted_team_review": [
+        "mixed_pencil: all NM1-NM35, with rereading of the pinned actual integral defect, valuation, fixed-curve genus and smoothing inputs; no gap identified.",
+        "trivial_pencil: all NR1-NR30, including rational-cohomology support kernel, open bundle, exact image-sum rank without invertible J_i, general rational-ramification cap geometry and Hodge sum <=62; no gap identified.",
+        "mixed_pencil: NR22-NR30 single-node cap geometry, normal, full restriction image, Betti ranks, general q range and Hodge constants; no gap identified.",
+        "trivial_pencil: PO7-PO15 and PO24-PO29 actual ample tests through every allowed repair, strict ordering, scaling factors and generalized ramification profiles; no gap identified.",
+        "mixed_pencil: all PF1-PF43, including equivariant self-duality, finite Tor and ordinary Euler identities, nonreduced length bound, reduced relation-character formula, Pfaffian order, actual tangent-space quadratic restrictions, conormal relation kernel and the signed/refined global budgets. No core gap was found; the explicit all-centers e<=7 condition before PF40 was retained."
+      ],
+      "targeted_team_review_in_progress": [],
+      "primary_reference_check": "The root directly opened the official Hatcher textbook and checked Section 4.D. The root and mixed_pencil directly inspected printed pp. 455-457 of the Buchsbaum-Eisenbud 1977 original, including Theorem 1.5 and Theorem 2.1/Corollary 2.2. The equivariant twist is proved in the manuscript, not imported as an unchecked equivariant theorem. The weighted author reopened Stacks 062D, Lemma 15.31.2, and 00KD, Proposition 10.60.9; their existing reference objects remain unchanged.",
+      "status_boundary": "Completed items are in-team mathematical reviews. Imported source proofs and complete new results remain subject to external independent review. No external audit, formal verification, new numerical experiment or future publication commit is claimed."
+    },
+    "reused_primary_reference_usage": [
+      {
+        "url": "https://stacks.math.columbia.edu/tag/062D",
+        "manuscript": [
+          "work/cubic-codimension-three-fixed-index.md"
+        ],
+        "use": "Regular Koszul resolutions in the two finite Tor computations and the ordinary Euler-length identity. The existing primary-reference object is unchanged.",
+        "locator": "Lemma 15.31.2, tag 062D; reopened and checked by the weighted author in this batch."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/00KD",
+        "manuscript": [
+          "work/cubic-codimension-three-fixed-index.md"
+        ],
+        "use": "A primary ideal in a four-dimensional local ring needs at least four generators, bounding the invariant tangent dimension at an embedding-dimension-seven fixed center. The existing primary-reference object is unchanged.",
+        "locator": "Proposition 10.60.9, tag 00KD; reopened and checked by the weighted author in this batch."
+      }
+    ],
+    "companion_closure": {
+      "geometry": "The previous individual-cap/all-pencil growth obstruction remains correct. It cannot be promoted to a jointly polarized path: the new actual ample ordering excludes its distinct Coble markings, and the negative-support theorem bounds topology directly for all matched paths in the stated initial-cap class.",
+      "cohomology": "The support identity fixes the rational centers, while the open-bundle restriction comparison fixes the full cohomology rank. Together they yield h21=10 and h11<=16 in the Coble quotient-image class and h11+h21<=62 for the general rational-ramification single-node-cap class, conditional on the source smoothing hypotheses.",
+      "weighted": "Under the stronger excess |tau|>length(H_xi)+k_xi+1, an active center must have embedding dimension at least eight, or be a reduced fixed center of embedding dimension seven whose whole minimal local ideal lies in the fourth power of its maximal ideal, so all quadratic and cubic initial relations vanish. The weaker inequality |tau|>length(H_xi) only gives the embedding-dimension-eight or reduced-dimension-seven alternative. The unchanged actual equations provide necessary tests, not a universal nonvanishing theorem or integration construction."
+    },
+    "original_problem_status": "Unresolved. This batch closes a specific jointly polarized Coble-marking escape and obtains explicit conditional Hodge bounds for negative-support rational-ramification node-cap paths. General caps need not have the required normal support or restriction images, and no reduction of every strict projective Calabi-Yau threefold to these paths is established. The weighted branch still leaves reduced high-order codimension-three centers and embedding dimension at least eight, without a nonzero integrated direction or an absolute selector bound.",
+    "artifact_and_provenance_check": {
+      "source_blob_verification": [
+        {
+          "path": "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "git_blob_sha": "9ce6321ac1377293989a82d911ad963dbd864325",
+          "pinned_bytes": 8126,
+          "local_bytes": 8127,
+          "verified_by": [
+            "root",
+            "trivial_pencil"
+          ],
+          "finding": "The local snapshot contains one added terminal newline. Removing that byte gives the exact pinned byte count and Git blob SHA. The source content and source pin are unchanged."
+        },
+        {
+          "path": "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "git_blob_sha": "d86d8b096bb27d2d73622400db57614ede8037d4",
+          "pinned_bytes": 13631,
+          "local_bytes": 13632,
+          "verified_by": [
+            "root",
+            "trivial_pencil"
+          ],
+          "finding": "The local snapshot contains one added terminal newline. Removing that byte gives the exact pinned byte count and Git blob SHA. The source content and source pin are unchanged."
+        },
+        {
+          "path": "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md",
+          "git_blob_sha": "257eb5c301aed9d703600081f68ffaba2c095baf",
+          "pinned_bytes": 18860,
+          "local_bytes": 18861,
+          "verified_by": [
+            "root",
+            "trivial_pencil"
+          ],
+          "finding": "The local snapshot contains one added terminal newline. Removing that byte gives the exact pinned byte count and Git blob SHA. The source content and source pin are unchanged."
+        }
+      ],
+      "no_new_mathematical_computation": "There are no new calculation scripts, sampled examples, experimental data or arithmetic-run artifacts. The current checks cover file integrity, source blobs, formula-label structure, links and provenance only.",
+      "artifact_structure_status": "All four manuscripts are frozen after author and targeted in-team review. The final structural check found consecutive unique equation labels, balanced display and inline TeX delimiters, no trailing whitespace, fully pinned source-file citations, complete external reference coverage and resolving local links. The display-delimiter check excludes the TeX array-row spacing notation from its delimiter count.",
+      "artifact_structure_check": {
+        "manuscript": [
+          {
+            "path": "work/negative-support-normal-matching-budget.md",
+            "bytes": 21021,
+            "lines": 425,
+            "equation_label_count": 35
+          },
+          {
+            "path": "work/negative-support-restriction-rank.md",
+            "bytes": 19104,
+            "lines": 347,
+            "equation_label_count": 30
+          },
+          {
+            "path": "work/coble-common-polarization-ordering.md",
+            "bytes": 16328,
+            "lines": 267,
+            "equation_label_count": 29
+          },
+          {
+            "path": "work/cubic-codimension-three-fixed-index.md",
+            "bytes": 29401,
+            "lines": 510,
+            "equation_label_count": 43
+          }
+        ],
+        "equation_label_count_by_manuscript": {
+          "work/negative-support-normal-matching-budget.md": 35,
+          "work/negative-support-restriction-rank.md": 30,
+          "work/coble-common-polarization-ordering.md": 29,
+          "work/cubic-codimension-three-fixed-index.md": 43
+        },
+        "duplicate_equation_labels_within_each_manuscript": [],
+        "balanced_display_and_inline_delimiters": true,
+        "local_link_count_by_manuscript": {
+          "work/negative-support-normal-matching-budget.md": 4,
+          "work/negative-support-restriction-rank.md": 3,
+          "work/coble-common-polarization-ordering.md": 3,
+          "work/cubic-codimension-three-fixed-index.md": 5
+        },
+        "missing_local_link": []
+      },
+      "historical_preservation_check": "All 23 pre-existing top-level fields are structurally preserved, apart from the permitted append-only extensions to source_record and primary_reference and the last_updated field. Every one of the first 21 source records and first 29 primary-reference objects is unchanged. Final totals are 24 source records and 31 primary references. The previous seventh-batch scopes and review records remain historical statements, without retroactive rewriting."
+    },
+    "fixed_source_link_coverage": {
+      "unique_direct_source_file_count": 7,
+      "all_covered_by_source_record": true,
+      "all_source_file_links_pinned": true,
+      "source_commit": "8fd695b4692cba500887221f9a827c61d0c0cb93"
+    },
+    "primary_reference_link_coverage": {
+      "unique_direct_external_url_count": 5,
+      "all_covered_by_primary_reference_or_alternate_url": true,
+      "note": "The Buchsbaum-Eisenbud author PDF and DOI are aliases of one new reference, not two separate bibliography records."
+    },
+    "provenance_integrity_check": "The JSON parses; all original historical fields and both record prefixes are preserved. Four new manuscripts have full coverage of seven distinct pinned source-file URLs and five distinct external URLs including the Buchsbaum-Eisenbud DOI alias. All local dependencies resolve. All requested in-team reviews are complete; complete-result and source-proof external independent review remains pending."
   }
 }
