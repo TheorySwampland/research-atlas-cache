@@ -6,13 +6,13 @@
 
 **状态：** 已完成本尝试的三个自然研究批次，最新为 batch 003。原问题仍未解决，未建立任何新秩的正能本征值。新增结论明确列出继承性物理假设；对新推导作了定向交叉检查，尚未单独复核全部继承输入。
 
-**一句话结论：** 完整 SU(2) 正点谱计数改进到端点 \(M^{18}\)；新的准入波包满足辐射分量目标；实际阈值通量与全部超荷交织；核心尾幅获得严格有限残差判据，但非零裕量尚未计算。
+**一句话结论：** 在前两批的谱计数与核心判据之上，第三批得到固定能量阈值通量的完整超自旋选择规则，并在保持准入维数下进一步放宽辐射物理比较的误差预算；原高秩正点谱仍未解决。
 
 ## Source
 
 只读接续源：固定于提交 [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states) 的源研究单元。其 [batch 108](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/output/batch-108.md) 明确记录原命题未解。
 
-本尝试只修改本目录。题面、注册表、其它尝试和源仓库均保持原状。[首批来源记录](input/source.json) 与 [第二批来源记录](input/source-batch-002.json) 固定输入版本、依赖文件及 blob SHA。
+本尝试只修改本目录。题面、注册表、其它尝试和源仓库均保持原状。[首批来源记录](input/source.json) 与 [第二批来源记录](input/source-batch-002.json) 与 [第三批来源记录](input/source-batch-003.json) 固定输入版本、依赖文件及 blob SHA。
 
 源单元的输入规则允许直接采用两篇固定基线论文。它们与后续研究笔记采用不同的证据层级；本尝试的 BFSS 推论均逐项列明后续研究假设。新证明中的规范 Gaussian 估计、四次势体积积分、自由辐射界、临界 Newton 核和残差矩阵论证在各笔记内展开。
 
