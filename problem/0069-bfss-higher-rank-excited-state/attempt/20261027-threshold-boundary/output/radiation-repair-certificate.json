@@ -1,0 +1,12 @@
+{
+  "status": "all exact finite checks passed",
+  "charge_square_upper": "80289792/49",
+  "charge_square_budget": 4194304,
+  "radiation_squared_upper_coarse": "25/64 times kappa_*",
+  "comparison_norm_sufficient": "1/16 times sqrt(kappa_*)",
+  "total_norm_coefficient": "177/256",
+  "total_squared_margin": "1439/65536",
+  "relative_fourier_tail_exponent": -9533,
+  "minimum_dimension": "2^49",
+  "scope": "Arithmetic certificate for an analytic coefficient-space theorem; the physical comparison and complementary source remain open."
+}

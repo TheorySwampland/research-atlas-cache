@@ -83,7 +83,7 @@ For nine adjoint coordinate copies of any fixed SU(\(N\)), radial position cutof
 
 \[
 \boxed{
-\operatorname{Tr}_{\rm phys}\!left(\chi_R e^{\Delta/K^2}\chi_R\right)
+\operatorname{Tr}_{\rm phys}\!\left(\chi_R e^{\Delta/K^2}\chi_R\right)
 \le C_N\dim F\,(RK)^{8(N^2-1)},\qquad RK\ge1.
 }
 \]

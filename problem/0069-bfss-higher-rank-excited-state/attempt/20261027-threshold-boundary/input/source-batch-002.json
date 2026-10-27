@@ -1,0 +1,177 @@
+{
+  "date": "2026-10-28",
+  "timezone": "Asia/Shanghai",
+  "cache_batch": 2,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "previous_cache_batch": {
+    "number": 1,
+    "commit": "608d15df703ab21d22a7a84adb26bc4275e3d9e3",
+    "report": "output/batch-001.md",
+    "input_manifest": "input/source.json"
+  },
+  "continuation_start_target_commit": "c2250b3abc2742a544f30f08be5a034016e9accd",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "evidence_policy": "New analytic deductions are conditional on the inherited physical estimates identified in each note. Targeted internal cross-checks cover the new arguments; they do not independently validate the original research chain. The supplied baseline manuscripts retain the source input authority rule. No actual higher-rank positive eigenvalue, physical core nonzero certificate, or full admitted-source radiation bound is claimed.",
+  "new_note_dependencies": {
+    "work/gauge-capture-asymptotic.md": [
+      "research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md",
+      "research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md"
+    ],
+    "work/longitudinal-radiation-repair.md": [
+      "research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md",
+      "research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md"
+    ],
+    "work/threshold-charge-flux.md": [
+      "research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md",
+      "research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md",
+      "research/bfss-higher-rank-excited-states/work/binary-positive-high-frequency-extraction.md",
+      "research/bfss-higher-rank-excited-states/work/binary-positive-neutral-charge.md",
+      "research/bfss-higher-rank-excited-states/work/physical-eigenstate-momentum-tail.md",
+      "research/bfss-higher-rank-excited-states/work/su3-explicit-fast-vacuum-derivative.md",
+      "research/bfss-higher-rank-excited-states/work/su3-numerical-retained-graph.md",
+      "research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md",
+      "research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md"
+    ],
+    "work/core-incidence-certificate.md": [
+      "research/bfss-higher-rank-excited-states/input/README.md",
+      "research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/01-introduction.tex",
+      "research/bfss-higher-rank-excited-states/work/su2-ground-tail-boundary-matrix.md",
+      "research/bfss-higher-rank-excited-states/work/su2-ground-tail-core-obstruction.md",
+      "research/bfss-higher-rank-excited-states/work/su2-zero-core-inversion.md",
+      "research/bfss-higher-rank-excited-states/work/su2-zero-resolvent.md"
+    ]
+  },
+  "source_files": [
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/README.md",
+      "blob_sha": "290b69bd7df4b71f612d0b3c366bb00739f5dbd2",
+      "bytes": 1460,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/README.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/01-introduction.tex",
+      "blob_sha": "92e36f929d437f2ea83ebd5877d973e421179900",
+      "bytes": 14136,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/01-introduction.tex"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md",
+      "blob_sha": "baf8c06402baea2ad23633e277ae5a55418bcdb3",
+      "bytes": 14313,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md",
+      "blob_sha": "e170e4f224f5e34ad5a47ac689ff58c29057ef6f",
+      "bytes": 19454,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-positive-high-frequency-extraction.md",
+      "blob_sha": "b5e7f91825b8754ed4e7ab116c4878c55b500d6e",
+      "bytes": 14054,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-high-frequency-extraction.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-positive-neutral-charge.md",
+      "blob_sha": "9653bee207859868c70c33d9a68582e9a1550f47",
+      "bytes": 9345,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-neutral-charge.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md",
+      "blob_sha": "51fba4766fcfc13b5a4d697c5523cfd41f6fd6a1",
+      "bytes": 16237,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/physical-eigenstate-momentum-tail.md",
+      "blob_sha": "850f9b0d67f1588f5c28e32182afeaa8d7c8426e",
+      "bytes": 11635,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/physical-eigenstate-momentum-tail.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-ground-tail-boundary-matrix.md",
+      "blob_sha": "d038fac3327882710a3106b8e8dbd850daa3beff",
+      "bytes": 11002,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-ground-tail-boundary-matrix.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-ground-tail-core-obstruction.md",
+      "blob_sha": "550c664ab6e0ca43838ba2a96df1119f3a99d555",
+      "bytes": 11936,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-ground-tail-core-obstruction.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md",
+      "blob_sha": "30ef842fe0c15d83ff1ebd14e1edd8b0a9c6fbf9",
+      "bytes": 15470,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-zero-core-inversion.md",
+      "blob_sha": "8c5df5bac25472b83a1800cd58e5617bb73e673c",
+      "bytes": 15953,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-zero-core-inversion.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-zero-resolvent.md",
+      "blob_sha": "ec0b72972ba38f2a51992977fd00aaab6d3c805a",
+      "bytes": 15230,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-zero-resolvent.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md",
+      "blob_sha": "e03433c822e7b99eb0b761d8911915e80fec599a",
+      "bytes": 10104,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md",
+      "blob_sha": "6c5ee0523e81c297391e61ca5a2807e34e7f3a64",
+      "bytes": 14480,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-explicit-fast-vacuum-derivative.md",
+      "blob_sha": "65846c224fa5cc8e20470dd430b8b2612e6d03f1",
+      "bytes": 11840,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-explicit-fast-vacuum-derivative.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-numerical-retained-graph.md",
+      "blob_sha": "2ed01fdaf041ce482720c09db68266ea43b1f752",
+      "bytes": 12528,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-numerical-retained-graph.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md",
+      "blob_sha": "38798ac8d4b4950b1c30a151c8c34929851207d2",
+      "bytes": 14172,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md"
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md",
+      "blob_sha": "7dae295e7709c8855a85a32e1269fae54cf96c30",
+      "bytes": 17423,
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md"
+    }
+  ],
+  "verification": {
+    "radiation_arithmetic_script": "script/check-radiation-repair.py",
+    "radiation_arithmetic_result": "output/radiation-repair-certificate.json",
+    "targeted_cross_checks": [
+      "quartic gauge capture and singular-volume exponents",
+      "full-mixture radiation integral, true Fourier tails, Weyl reconstruction and admission budget",
+      "fixed-column charge defect, matrix principal terms, second-jet extraction and critical-weight flux",
+      "one-sided core residual identity, collar energy budget, Schur tail and strict finite source margin"
+    ],
+    "complete_inherited_physics_audit": false,
+    "bfss_numerical_eigenvalue_computation": false,
+    "core_positive_margin_computed": false
+  },
+  "prior_report_correction": "One missing LaTeX delimiter backslash was repaired in the batch-001 gauge-capture formula; no mathematical claim changed."
+}
