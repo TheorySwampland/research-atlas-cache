@@ -1,51 +1,67 @@
 # Attempt
 
-- **目标：** 判定第 81 题精确带符号 SU(N) 超共形指数的局部系数窗口熵是否在整个指定区域等于 dressed 黑洞熵。
-- **路线：** 从原始带符号系数出发，只在标量 dressing 方向作有限强度高斯局域化，以实际局域化范数的解析压力和切线控制恢复原定全序列窗口极限。
-- **状态：** 第九批解析推导完成；未追求新数值界。充分判据及其几何目标已证明，物理压力的下界与切线条件尚未证明，原题仍未解决。
-- **一句话结论：** 一个固定正强度的标量高斯惩罚即可唯一选出整条受支持 dressed 射线上的任一点；对实际 signed 系数，一项范数下界与八个方向的压力切线控制足以推出该点原始窗口熵等式。
+- **目标：** 判定第 81 题原始带符号 SU(N) 超共形指数的局部系数窗口熵是否在整个指定区域等于 dressed 黑洞熵。
+- **路线：** 以精确 signed 系数和标量高斯局域化为最终对象，解析推进其实际轮廓工具；保留完整椭圆乘积、全部物理相位和原 SU 归一化。
+- **状态：** 第十批解析推导完成。补上额外向量零点处的对数可积性与一致压力极限，未追求新数值界；原题及第九批所需的实际 signed 范数下界仍未解决。
+- **一句话结论：** 在与手征极点保持正距离的紧参数族上，完整乘积的集体轮廓总变差压力具有一致的大秩精确变分极限；允许有限个集体谐波及穿过额外向量零点，不再要求整个源的对数 Fourier 级数沿轮廓收敛。
 
 ## Entry
 
-开始日期：2026-10-27。本批日期：2026-10-28。仅写当前尝试目录；[problem.md](../../problem.md) 只读。源仓库 `ACACIA0047/n4-sym-superconformal-index` 只读，本批核对后仍固定于 `fa83ee2114784bf15feb4deebdc192b9a7d71d37`。本批开始读取的目标 main 为 `f802f10e6314b149e809266a699cf88acc63b9a3`；第八批发布提交为 `6404f106d7e2a707c0c87227da5a28abf680b22a`。
+开始日期：2026-10-27。本批日期：2026-10-28。只写当前尝试目录；[problem.md](../../problem.md) 只读。源仓库 `ACACIA0047/n4-sym-superconformal-index` 只读，来源固定于 `fa83ee2114784bf15feb4deebdc192b9a7d71d37`。本批从目标 main 的 `b8533c13a918ae3f9b629ea688f44d1ff957421c` 读取；上一批本尝试提交为 `8daa84de40d637d62beb15981d5139efe9be80ae`。发布时保留并行提交。
 
-优先阅读 [第九批报告](output/ninth-continuation.md)、[系数桥接定理](work/scalar-gaussian-coefficient-bridge.md)、[严格环面上的精确高斯滤波](work/scalar-gaussian-transform.md)、[dressed 射线的解析暴露](work/scalar-gaussian-dressed-ray.md) 和 [来源及边界](work/scalar-gaussian-source.md)。
+优先阅读 [第十批报告](output/tenth-continuation.md)、[平移对数能量引理](work/vector-zero-log-energy.md)、[完整无极点域压力定理](work/pole-free-collective-pressure.md) 和 [来源及适用边界](work/pole-free-source.md)。
 
 ## Current result
 
-令 n=N²，只在 a₁ 方向局域化，保留另外三个原始电荷的独立参数：
+在固定紧的严格内域半径上允许整个四维物理相位环面，并取一个紧的有限谐波族
 \[
- G_{N,\tau}(u,\lambda)=\frac1{2n}\log\sum_a|c_N(a)|^2
- e^{-2\lambda\cdot a_\perp-2\tau(a_1-nu)^2/n},\qquad\tau>0.
+H_t(\theta)=\sum_{j=1}^J t_j\sin j\theta,\qquad
+h_{t,\rho}(\theta)=\int H_t(\theta-\phi)\,d\rho(\phi).
 \]
-该量是原始 already-signed 系数的平方范数，不是 unsigned 态计数或规范被积函数的总变差。解析证明给出精确倾斜恒等式、凸性、尾控制，以及“一项全序列下界加八个方向的上切线条件”到原始窗口熵的充分定理。证明固定窗口后取所有整数秩极限，再缩小窗口，没有剔除零系数子序列。
-
-在受支持射线 α_A=(A,3,3,0)，A≥4 上，固定比较几何的混合压力对任意固定 τ>0 都有唯一最大点 α_A，且
+只要求集体图形轮廓与手征极点保持统一正距离。实际有限秩变形
 \[
- (u,\lambda)=(A,g,g,g),\quad g=\pi/\sqrt{15},\qquad
- \mathcal P_\tau=\pi\sqrt{15}/10,\quad
- \nabla\mathcal P_\tau=(0,-3,-3,0).
+\theta_i\longmapsto\theta_i+i h_{t,\rho_N}(\theta_i)
 \]
-若实际指数的局域化压力满足这些值和切线数据，则原始窗口熵等于 π√15/2。**这些物理压力假设本批尚未证明。** 几何上的唯一极值与系数桥接定理不依赖旧的小相位盒，但不能据此声称已完成全相位物理比较。
+保持行列式、中心方向与原积分同伦类。可能穿过的向量零点以有限乘积显式保留；剩余源的全部模式仍在精确、正常收敛的指数中，没有源截断或 Taylor 主项替代。
 
-## Integral connection
+令 \(\mathcal T_N^\xi\) 为该完整 pullback 的总变差，\(V_\xi\) 为精确乘积能量的测度上确界。解析定理给出
+\[
+\sup_\xi\left|N^{-2}\log\mathcal T_N^\xi-V_\xi\right|\longrightarrow0.
+\]
+该一致性允许在同一个紧参数族内随秩选择相位与轮廓。证明显式保留原 SU 标量、Weyl 因子、集体 Jacobian 和配对对角修正。
 
-局域化范数被精确表示成原始 SU(N) 指数在任意严格内域环面上的标量高斯 Fourier 滤波的 L² 范数，完整保留 q=x₁x₂x₃/p 与全部源项。另有精确的自相关表示和一维热方程恒等式。先对新增 Fourier 积分取模只会回到原 canonical 上界及一个显式代价，不会产生所缺的下界。
+关键引理说明：有限 Haar 对数能量控制所有角度平移的对数配对，并对固定测度的 Poisson 逼近给出统一可积性。每个额外向量因子的负对数可由两项这样的平移核控制，且该下界不依赖径向位移。因此向量零点进入、重合或相切时，仍可证明光滑正密度试探的完备性、变分压力连续性和截断压力的一致收敛。
 
-因此第八批的轮廓总变差压力极限仍只能作为相应上界输入，不能替代本批判据中的原始带符号范数下界。
+## Coefficient target retained
 
-## Verification
+第九批的主目标没有被总变差结果替换。对于原始 already-signed 系数，
+\[
+G_{N,\tau}(u,\lambda)=\frac1{2N^2}\log\sum_a|c_N(a)|^2
+ e^{-2\lambda\cdot a_\perp-2\tau(a_1-N^2u)^2/N^2}
+\]
+仍需实际范数下压力和方向切线控制。[第九批桥接定理](work/scalar-gaussian-coefficient-bridge.md) 与 [精确滤波表示](work/scalar-gaussian-transform.md) 保持原样；其匹配假设没有在本批被证明。
 
-本批给出解析证明，未新增数值优化、采样算例、相位网格或小数上界。五项 Gaussian 指数、倾斜和热方程归一化恒等式另经精确符号代数核对；这不等同于形式化证明验证。未声称外部独立复核。旧数值证书保持原样且未重跑。
+本批对原始系数只给出扩大的、尚未求值的解析上界判据
+\[
+s_+(\alpha)\le\beta\cdot\alpha+
+\max_\omega\min_{t\in T}V_{\beta,\omega,t}.
+\]
+这不是引力熵比较，也不能从总变差的匹配下极限推出 signed 指数或高斯范数下界。
 
-一般 Gaussian ensemble 与 supporting-parabola 原理是既有理论；本批不据为新发明。原仓库已有四电荷高斯强度趋于无穷的局域化公式；本批区别在于仅惩罚标量方向、强度固定、完整严格环面表示、全序列切线判据及其在受支持射线上的精确数据。
+## Scope and verification
+
+第八批严格凸纤维与 Herglotz 密度定理依赖解析核。本批跨越零点后保留了真正的对数奇性，**没有**把那些光滑核结论一并推广。新的有限秩上界使用截断值 \(V_{\xi,R}\)，再以指定次序移除截断；未声称对奇性精确压力 \(V_\xi\) 已获得 O(N) 误差。
+
+本批没有新增数值优化、采样算例、相位网格或小数压力界。解析推导内部核对了正则化对数的符号、平移一致性、经验测度依赖、无序配对因子、完整归一化及极限顺序；未声称形式化验证或外部独立复核。旧证明与数值证书未修改、未重跑。
 
 ## History
 
-[第八批](output/eighth-continuation.md) 保留精确轮廓总变差压力、有限维非凸外层与唯一凸纤维的解析结果。它们没有被改称为 signed 指数下界。
+[第九批](output/ninth-continuation.md) 保留固定强度标量高斯暴露、原始系数充分判据与热滤波。受支持射线上的比较几何已求出，但实际物理范数的假设仍然缺失。
 
-[累计报告](output/report.md)、[第三批](output/signed-continuation.md)、[第四批](output/fourth-continuation.md)、[第五批](output/fifth-continuation.md)、[第六批](output/sixth-continuation.md) 与 [第七批](output/seventh-continuation.md) 保留此前结果及各自适用域，既有证明与程序未删除。
+[第八批](output/eighth-continuation.md) 保留对数 Fourier 管域内的光滑精确能量和唯一凸纤维。上游第 58 批已经提供完整乘积、较大无极点域与截断上界；本批新增的是零点处的可积性及匹配的一致总变差压力，而不是重新声称发现那个乘积。
+
+[累计报告](output/report.md)、[第三批](output/signed-continuation.md)、[第四批](output/fourth-continuation.md)、[第五批](output/fifth-continuation.md)、[第六批](output/sixth-continuation.md) 与 [第七批](output/seventh-continuation.md) 均保留原结果及原适用域。
 
 ## Continuation
 
-下一项实质任务是对精确 filtered 指数证明局域化范数的下压力和方向切线控制，或找到能排除这些必要匹配数据的解析机制。不能用几何压力代替实际压力，不能用单个 scalar 方向的质量下界冒充另外三个电荷的定位，也不能把热方程恒等式及其未知初始数据当成已求解的渐近。原始全区域熵等式仍未证明或反驳。
+原始全区域系数窗口熵等式仍未证明或反驳。实质缺口仍是完整 signed 积分及标量滤波的非抵消控制、实际局域化范数的下压力与另外三个电荷的定位。新的零点穿越工具扩大了可合法研究的有限位移轮廓域，但不能以未求值的变分表示替代这些问题的答案。
