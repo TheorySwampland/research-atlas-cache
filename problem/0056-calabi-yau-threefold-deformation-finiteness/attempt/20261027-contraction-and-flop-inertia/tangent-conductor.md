@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: new deductions in the actual nodal common-point kernel setting. The local conductor budget is unrestricted within that setting. A new global selector bounds the Stein degree by two when just one global trace factor is curvilinear. The statements below are proposed proofs, not an independently reviewed solution of CY3 deformation finiteness.
 
+Third-batch continuation: [trace integrality](tangent-trace-integrality.md) closes the one-curvilinear-factor remainder identified here. Under residue concentration it excludes the connecting-length-one-or-two branch and then forces d=1. Consequently a single such global trace factor suffices for the bounded/fibered polarization alternative. The no-curvilinear-factor branch remains open beyond the separate [nef-conormal support theorem](tangent-nef-conormal.md).
+
 ## Result
 
 Retain the actual ideal-kernel equivalence, full codimension-two local complete intersection B⊂Y, and tangent graph from the published [normalization note][previous]. Write
@@ -227,7 +229,7 @@ and split N_B=O_B(−p)\oplus O_B(−q). It gives b=pq(p+q)/2, but h⁰(N_B) is 
 
 ## Remaining target
 
-The actual unbounded nonfibered common-point branch now divides into two concrete cases:
+At the end of the second batch, the remaining common-point branch divided into the following two cases. Case 1 is now closed by the third-batch trace-integrality note linked above; case 2 retains its stated obstruction.
 
 1. **At least one trace factor is curvilinear.** Then d=2 is the only unresolved Stein degree, the two normalization components have common genus at least two, and failure of numerical three-connectedness remains the necessary obstruction. The exact trace algebra and its two normalization points can be used in a subsequent conductor-gluing argument.
 2. **No trace factor is curvilinear.** The corrected degrees r_Dq_{D,j}, rather than r_D alone, control d. The new conductor and discrepancy budget still applies, but no universal upper bound for the q_{D,j} has been proved. Here the full Hessian splitting and h⁰(N_B)≤3 remain essential global restrictions absent from the raw local pencil.

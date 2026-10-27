@@ -10,13 +10,40 @@ Repair the singular-image type-III dependency where possible, use the signed ine
 
 ## Status
 
-Two natural research batches completed on 2026-10-27 and 2026-10-28 (Asia/Shanghai). The second continues the published first batch c2250b3 and adds a low-type type-III Chern repair, an exact flop defect identity, and a proof closing the ordinary-support common-point sector. The original finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
+The initial batches and parallel continuations on 2026-10-27 and 2026-10-28 (Asia/Shanghai) are recorded below. This continuation starts from the published second batch 3eec518, preserves the concurrent coprime-incidence/conormal-filtration addition 2e6082a, and adds a degree-two conductor criterion, exact Du Val width budgets, and two stronger common-point polarization theorems. The original finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
 
 ## Conclusion
 
-Low-type conductor control repairs the Chern budget in a singular-image sector, directed flops transport endpoint defect back to the seed prime, and socle duality closes the nonreduced common-point sector supported on ordinary exceptional curves.
+Quadratic conductor gluing controls the degree-two type-III sector, Du Val singularities pay for excess flop width, and either one curvilinear global trace factor or smooth nef-conormal supports suffice for the bounded/fibered common-point alternative.
 
-## Continuation result
+## Latest continuation
+
+The latest continuation adds four complete proof notes.
+
+| Note | New result | Essential scope |
+| --- | --- | --- |
+| [Quadratic conductor](type-iii-quadratic-conductor.md) | In degree-two Stein type, the normalized exceptional surface is already a smooth P¹-bundle. The image curve is smooth exactly when the full conductor morphism is locally free of rank two. In that sector c₂E=8(g−1)+3(r+b)≥−2; its only negative case has (E³,c₂E)=(7,−2). | Actual smooth crepant type-III contraction. Singular-image, nonquadratic conductor gluing remains unresolved; generic double-cover data do not imply quadratic flatness. |
+| [Du Val width budget](flop-duval-budget.md) | Every prime transform remains Du Val along a nonpositive simple-flop path. The exact budgets are Σw=ρ(S₀)−ρ(Sₖ), k₋=ρ(E₀)−ρ(Eₖ), and Σ(w−1)=r(E₀)−r(Eₖ). Zero steps cannot replenish total ADE rank. | An assumed Du Val seed; alternatively a normal seed promoted to Du Val by the preceding degree-one endpoint identity. Arbitrarily many zero steps are allowed. |
+| [Trace integrality](tangent-trace-integrality.md) | One curvilinear connected global trace factor suffices for Y fibered or b≤49 and L³≤98. Under residue concentration, it forces Stein degree d=1. | Actual nodal codimension-two common-point ideal kernel. No smooth-support, reducedness, or transverse-curvilinearity assumption is added. |
+| [Nef conormal supports](tangent-nef-conormal.md) | A full connected thickening on a (0,−2)-curve must be generically transversely curvilinear. The same bounded/fibered alternative holds when each connected reduced support is one smooth rational curve with nef conormal. | Full Hessian splitting and the global embedded-deformation budget ≤3. Nonlinear (0,−2) neighborhoods are included without assuming formal linearization. |
+
+The trace theorem closes the preceding double-Stein, connecting-length-one-or-two obstruction when any global trace factor is curvilinear. Its key argument uses the actual distinguished algebra inside the canonical divisor, whose restrictions to both truncated branches must be faithful. The remaining common-point branch has no curvilinear connected trace factor.
+
+The flop theorem sharpens the spectral moment ratio to one in the propagated Du Val sector. It also explains the remaining marking issue: an E-trivial ordinary flop acts on ambient divisor restrictions by a reflection in a surface (−2)-curve, even when the surface itself stays isomorphic. Intrinsic rank and width bounds therefore do not yet bound transported curve norms.
+
+Combining the two new tangent notes gives a more focused smooth-support remainder. If the normal types are assumed to lie in {(-1,-1),(0,-2),(1,-3)}, any unbounded nonfibered branch must have exactly one generically noncurvilinear component, on a (1,-3)-curve, with Hessian degrees (1,1), incidence degree two, bᵢ equal to transverse multiplicity, and h⁰(N)=2. All other components are generically curvilinear, and every connected global trace algebra has embedding dimension at least two. The preserved coprime-incidence theorem additionally forces even Stein degree; if another connected support exists, its incidence degree is two and the Stein degree is exactly two. The displayed normal-type list is an explicit hypothesis of this reduction.
+
+## Parallel continuation retained
+
+The parallel 2026-10-28 commit [2e6082a](https://github.com/ACACIA0047/research-cache/commit/2e6082a200342bed1c7ff31ded77e8c5b7a5bc7b) added [coprime-incidence connectedness](tangent-coprime-incidence.md) and [conormal filtration](tangent-conormal-filtration.md).
+
+For the actual geometric generic tangent curve with Stein degree d, any horizontal exceptional support component of incidence degree r coprime to d forces numerical r(d−1)-connectedness. The mechanism is field-theoretic: the incidence field and the Stein constant field are linearly disjoint, so all d geometric components meet at each of the r incidence points. This closes d=2 when r is odd and at least three without requiring graph normality.
+
+For a smooth rational reduced support with globally generated conormal (the (-1,-1) or (0,-2) normal type), the full I_D-adic filtration gives b_i≥m_i+2 in the generically noncurvilinear case, where m_i is the generic transverse length. Combined with 2b_i=m_i r_i, the Hessian degrees and h⁰(N_B)≤3, this forces r_i=3 or 4. If r_i=3, necessarily m_i=4 or 6 and b_i=6 or 9. If every connected support has one of the two globally generated conormal types and one noncurvilinear support has r=3, the earlier bounded/fibered conclusion follows. That filtration note left r=4 with nonordinary (0,-2) normal type as a residual case. The present [nef-conormal proof](tangent-nef-conormal.md) closes the full (0,-2) noncurvilinear sector; its formal retraction and Frobenius-module argument do not assume formal linearization. The coprime-incidence theorem remains useful for further restrictions beyond this sector.
+
+These are conditional results in the fixed actual-kernel sector, not a universal CY3 deformation-finiteness solution. The higher-type type-III conductor budget and marked flop directions remain unresolved, with their refined current boundaries described below.
+
+## Second-batch result
 
 The 2026-10-28 continuation adds four proof notes and strengthens the earlier synthesis.
 
@@ -68,25 +95,14 @@ The new results do not supply a rational nef selector on every CY₃, a uniform 
 
 The next concrete tasks are:
 
-1. Control the higher-type curve-conductor deficit of actual degree-one type-III centers, or prove a sufficient local-type restriction. Separately control the horizontal conductor section in degree two.
-2. Bound the seed normalization budget χ(Q₀)−p₀ relative to prime degree, or bound marked curve norms in the surviving Euler-neutral flop sector. Mixed-sign paths require a different argument.
-3. Extend the tangent-sector closure to nonordinary formal neighborhoods and reducible supports. With a curvilinear trace factor only a double Stein cover remains; without one, the corrected incidence residue degrees still require control.
+1. Control the higher-type curve-conductor deficit of actual degree-one type-III centers, or prove a sufficient local-type restriction. In degree two, control the full conductor's failure to be locally free quadratic at singular image points.
+2. Bound the seed normalization budget χ(Q₀)−p₀ for nonnormal primes, or control the realized reflection words and marked restriction maps in the remaining neutral flop sector. The exact Du Val width budget does not settle that marking problem; mixed-sign and reducible flopping loci require further work.
+3. Treat the common-point branch in which every connected global trace algebra is noncurvilinear, beyond the smooth nef-conormal support sector. Positive-normal smooth supports have the narrower residual data above; reducible connected supports still require separate control.
 
 The previously withdrawn universal negative-prime shortcuts remain conditional. Every new theorem states precisely which hypotheses are retained.
 
 ## Source and verification
 
-See [source.md](source.md) for the pinned source, authority boundary and continuation record. The relevant primary inputs were read at their theorem statements: Wilson's type-I flop formulas, the genus-zero curve classification, normalization duality, the canonical-curve dichotomy, Rees' multiplicity criterion and the ADE quadratic/cubic-jet list. New argument chains and endpoint hypotheses were checked during integration; this is not an independent audit of the source corpus or independent certification of the new mathematics.
+See [source.md](source.md) for the pinned source, authority boundary and continuation record. The relevant primary inputs were read at their theorem statements: Wilson's type-I flop formulas, the genus-zero curve classification, normalization duality, the canonical-curve generation and hyperelliptic theorems, Rees' multiplicity criterion, the ADE resolution statements, and Toda's local GV positivity/width conventions. New argument chains and endpoint hypotheses received focused integration checks and targeted cross-checks; this is not an independent audit of the source corpus or independent certification of the new mathematics.
 
 Artifact checks cover the new files' local links, pinned source paths, mathematical delimiters, control characters, final newlines and whitespace. Only this attempt directory is submitted.
-
-
-## Third continuation: coprime incidence and conormal filtration
-
-The 2026-10-28 third batch adds [coprime-incidence connectedness](tangent-coprime-incidence.md) and [conormal filtration](tangent-conormal-filtration.md).
-
-For the actual geometric generic tangent curve with Stein degree d, any horizontal exceptional support component of incidence degree r coprime to d forces numerical r(d−1)-connectedness. The mechanism is field-theoretic: the incidence field and the Stein constant field are linearly disjoint, so all d geometric components meet at each of the r incidence points. This closes d=2 when r is odd and at least three without requiring graph normality.
-
-For a smooth rational reduced support with globally generated conormal (the (-1,-1) or (0,-2) normal type), the full I_D-adic filtration gives b_i≥m_i+2 in the generically noncurvilinear case, where m_i is the generic transverse length. Combined with 2b_i=m_i r_i, the Hessian degrees and h⁰(N_B)≤3, this forces r_i=3 or 4. If r_i=3, necessarily m_i=4 or 6 and b_i=6 or 9. If every connected support has one of the two globally generated conormal types and one noncurvilinear support has r=3, the earlier bounded/fibered conclusion follows. The residual smooth-support case of interest is r=4 with nonordinary (0,-2) normal type; positive-summand normals and reducible supports remain separate.
-
-These are conditional results in the fixed actual-kernel sector, not a universal CY3 deformation-finiteness solution. Earlier proof boundaries, including the unknown higher-type type-III conductor budget and Euler-neutral marked flop directions, remain unchanged.

@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: new deductions from the actual Hessian splitting and the embedded-deformation budget. Complete proposed proofs are recorded below; independent review is pending. The general CY3 deformation-finiteness problem remains open.
 
+Third-batch continuation: [nef conormal supports](tangent-nef-conormal.md) handles arbitrary nonlinear (0,-2) neighborhoods using a formal retraction and finite-flat duality, and extends the bounded/fibered result to smooth nef-conormal supports. It also narrows the positive-normal (1,-3) remainder. The distinct [trace-integrality criterion](tangent-trace-integrality.md) closes every actual kernel having even one curvilinear connected global trace algebra.
+
 ## Result
 
 Retain the actual nodal common-point ideal-kernel setting of [the source constraint][source] and [trace selection][trace]. In particular, the full degeneracy curve \(B\subset Y\) is a codimension-two regular immersion, \(Y\) is a smooth \(K\)-trivial threefold, and its connected components satisfy

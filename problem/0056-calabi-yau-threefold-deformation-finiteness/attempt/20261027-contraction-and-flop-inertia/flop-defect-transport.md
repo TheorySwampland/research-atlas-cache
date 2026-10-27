@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: a new exact transport identity for actual directed flop paths, with normal-prime and smooth-prime consequences. Proof supplied; independent review pending. The unrestricted CY3 deformation-finiteness problem remains open.
 
+Third-batch continuation: [Du Val transport](flop-duval-budget.md) proves the intermediate normality not needed for the identity here, and gives exact ADE and width budgets along nonpositive simple-flop paths, including zero-intersection steps. The separate [degree-two formula](type-iii-quadratic-conductor.md) retains its cover-genus correction; normality alone is not substituted for a Du Val hypothesis in that sector.
+
 ## Result
 
 The conductor defect of a type-III endpoint cannot be created by flops that are nonpositive against the eventual exceptional prime. It is paid for by a cohomological normalization defect already present on the seed prime. Every nontrivial local cubic Euler gain consumes part of that same budget.

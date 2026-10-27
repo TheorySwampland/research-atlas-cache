@@ -176,10 +176,12 @@ Consequently bounded curve norms along an accumulating sequence force not only a
 
 If the seed prime is normal, (CF13) makes \(\delta_C=p_0=G_j=0\); its image curve is smooth. The separate matrix estimate in the transport note then identifies the only surviving negative local spectrum as unit intersection in the primitive class. Its marked curve norms remain unbounded by these arguments.
 
+The third-batch [Du Val refinement](flop-duval-budget.md) proves that every prime transform in this normal-seed sector remains Du Val, and gives the exact simple-flop identities Σw=ρ(S₀)−ρ(Sₖ) and Σ(w−1)=r(E₀)−r(Eₖ). The spectral moment ratio is then exactly one. Zero-intersection steps preserve the intrinsic resolution but can reflect marked divisor restrictions, which is the remaining norm mechanism not controlled by those budgets.
+
 ## Boundary
 
 The proof does not control the higher-type conductor deficit across all terminal image curves or the seed quotient Euler characteristic across all nonnormal primes. It also does not bound transported curve norms in the Euler-neutral sector. These are the remaining quantities to estimate.
 
-The degree-two Stein sector contains an additional section self-intersection d of uncontrolled sign in (N5); (CF5) is not asserted there. For mixed-sign paths the net endpoint Chern drop no longer bounds total negative variation, so the same conclusion cannot be inferred by dropping (CF1). A general reducible rank-one flop does not automatically inherit the simple-flop constant C_*.
+The degree-two Stein sector contains an additional section self-intersection d in (N5); (CF5) is not asserted there. The new [quadratic-conductor theorem](type-iii-quadratic-conductor.md) controls d and gives c₂E≥−2 precisely in its smooth-image/full-quadratic-conductor sector. Singular-image conductor gluing remains outside that bound. For mixed-sign paths the net endpoint Chern drop no longer bounds total negative variation, so the same conclusion cannot be inferred by dropping (CF1). A general reducible rank-one flop does not automatically inherit the simple-flop constant C_*.
 
 No compact CY₃ family realizing either escape is constructed. The conclusion narrows a remaining route to finiteness under its explicit hypotheses; it does not settle the original deformation-class proposition.
