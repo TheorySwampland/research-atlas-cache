@@ -1,0 +1,34 @@
+{
+  "scope": "symbolic polynomial identities in an indeterminate k=2s",
+  "finite_exterior_instance_count": 0,
+  "numerical_rank_computation_count": 0,
+  "euler_difference_identity": {
+    "passed": true,
+    "cross_multiplied_coefficients_ascending": [
+      60,
+      51,
+      12,
+      3
+    ]
+  },
+  "negative_slope_identity": {
+    "passed": true,
+    "cross_multiplied_coefficients_ascending": [
+      60,
+      -27,
+      -63,
+      -12
+    ]
+  },
+  "slope_cubic_at_k_equal_u_plus_one": {
+    "passed": true,
+    "coefficients_ascending": [
+      14,
+      63,
+      33,
+      4
+    ],
+    "positive_for_all_u_nonnegative": true
+  },
+  "limitation": "These arithmetic checks do not certify the inherited top injection, levelness, bundle stability, projected-power determinant, or RC."
+}

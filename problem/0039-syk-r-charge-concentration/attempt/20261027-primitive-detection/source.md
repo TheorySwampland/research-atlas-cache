@@ -1,0 +1,43 @@
+# Source
+
+Date: 2026-10-27 (Asia/Shanghai).
+
+## Authorization and destination
+
+Owner authorized continued research in `ACACIA0047/research-cache` and specified `ACACIA0047/syk-r-concentration` as read-only. The destination already contains problem 0039. Its governing [attempt workflow](https://github.com/ACACIA0047/research-cache/blob/6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c/workflow/problem-attempt.md) requires writes confined to a new attempt directory and the commit message `Attempt 0039-syk-r-charge-concentration/20261027-primitive-detection`.
+
+Destination baseline observed: `6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c`. No other problem or attempt is a write target.
+
+## Pinned source
+
+All source-unit links below use source commit `6a5d7c246b392972ddbc4c51fea1fe70cc464d35`.
+
+- [ENTRY.md](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/ENTRY.md): complete research instruction, read in full. Its current direction is general arguments, without further finite-instance enumeration or numerical rank certificates.
+- [Input statement](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/input/39-syk-r-charge-concentration.md) and [input authority](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/input/README.md), read in full.
+- [RESULT.md](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/output/RESULT.md): current status and route index, read selectively; not a claim that all 2,735 source-unit files were independently reviewed.
+- [Final Euler continuation](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/continuation-20261027-euler.md): the immediate continuation point.
+
+## Used mathematical input
+
+1. [Joint strong-symbol socle](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-joint-strong-symbol-socle.md) and [deleted quotient](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-forced-socle-in-deleted-joint-quotient.md): generic top coefficient injection. The new two-layer theorem states this hypothesis explicitly; it does not re-certify the entire inherited proof chain.
+2. [Four-coefficient Euler obstruction](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-four-coefficient-euler-obstruction.md): Hilbert function, positive Euler characteristic, and conditional fixed-vector detection.
+3. [Primitive separation](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-primitive-separation-and-contraction-exclusion.md): generic $(D,a,b,c,d)_q\cap\operatorname{Ann}(D)_q=0$. Used only when interpreting a prospective levelness theorem as detection of actual primitive residuals.
+4. [Projected-power Vandermonde](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md): $\det M(a)=c_p\Delta(a)^{\kappa_p}$, with the scalar still undetermined.
+5. [Collision quotient](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-collision-normal-map.md): actual quotient normal map and its unresolved ranks.
+
+These are research records with their stated proof status, not independently certified external theorems. New arguments and inherited inputs are distinguished in each result.
+
+## Current boundary
+
+The source records the full RC proposition as unresolved. Its inherited uniform coverage is $q\le N\le3q+2$, with additional finite coverage and a separate all-$N$ cubic result. The first uncovered **uniform** lower-gap statement is generic $H_C^{q+1}=0$ at $N=3q+3$. Those inherited ranges were not independently re-proved in this attempt.
+
+The four-coefficient detection problem is an intermediate bottleneck. Its solution alone must not be labeled a proof of all-$q$, all-$N$ RC: the original coefficient, normal-variation, incidence and propagation obligations have to be tracked separately.
+
+## Literature check
+
+- [Eisenbud–Schreyer, arXiv:math/0005055](https://arxiv.org/abs/math/0005055) supplies general BGG context. The two-strand statement here is derived directly by dualizing the Cartan resolution, with its grading displayed.
+- [Brambilla, arXiv:math/0505290v2](https://arxiv.org/abs/math/0505290v2) concerns generic cokernel bundles under specific hypotheses, including special stability applications.
+- [Song, arXiv:2401.03586v1](https://arxiv.org/html/2401.03586v1) concerns kernels of general matrices between sums of line bundles. It does not establish stability for the coefficient-constrained exterior bundle map arising here.
+
+No generic-kernel stability theorem is imported without checking its hypotheses.
+
