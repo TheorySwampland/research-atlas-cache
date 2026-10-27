@@ -51,3 +51,17 @@ The line-base proof adapts the compact invariant-tensor and rank-stratum method 
 The interpolation follow-up also consulted [Raicu--Sam--Weyman--Yang, arXiv:2602.15175v2](https://arxiv.org/html/2602.15175v2) concerning powers of binary forms. No abstract representation isomorphism or theorem about a square locus is used to assert injectivity of the actual mode operator. That moment-map identification remains unproved.
 
 Only this attempt directory is a publication target. The source repository, the destination problem statement, and all other attempts are unchanged by this work. No finite physical instance or numerical rank certificate was generated.
+
+## Third batch: 2026-10-28
+
+At the start of this continuation, remote target `main` was `fcff4ccf2d523974569923de35213eb9ebcb4471`, and source `main` still matched the pinned `6a5d7c246b392972ddbc4c51fea1fe70cc464d35`. The current source snapshot is therefore unchanged.
+
+New direct proofs in this batch are:
+
+- Stable weighted-lowering surjectivity, the complete actual first-normal map at every admissible two-cluster specialization, and the parity-transfer identity giving a strict improvement over the best unperturbed two-cluster rank bound for every parameter.
+- A Sylvester-resultant reduction of the entire rectangle action to a fixed operator, with exact kernel/rank identification on every distinct-weight configuration.
+- Actual two-coefficient detection on the critical symmetric even channel before quotienting by the base image, plus a full-evaluation source chart after the actual quotient and the removal of a redundant proportional-pair parameter.
+
+The normal-map proof uses the preceding exact two-cluster theorem and derives all derivative constants from the actual projector. The new all-split first-order singularity does not require the source Vandermonde determinant identity. The parity-transfer comparison uses Pascal's identity with the primitive truncation endpoints retained. The rectangle proof uses the prior actual divided-symmetrization formula and then derives the needed resultant and evaluation identities directly. The critical-even proof checks its primitive support, invariant metric rescaling, highest-weight rank floor and two-layer incidence bounds explicitly.
+
+The direct calculations and scope boundaries were cross-checked. No new external theorem is imported, and no finite parameter enumeration or numerical rank certificate was used. The unresolved fixed-operator injectivity, residual higher-order ranks, base-image quotient strata and full RC proposition remain visibly separate from the new theorems.

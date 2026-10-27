@@ -289,3 +289,9 @@ It comes from a square of a degree-(p-1) binary form. An abstract Hermite recipr
 ## Further consequence
 
 The [normal-order calculation](projected-power-normal-order.md) proves the uniform fraction bound $\operatorname{rank}M>d/3$ on a nonempty distinct-weight open, and proves that every first normal map at the split $p+(2p-1)$ is singular. The latter follows from the forced Vandermonde vanishing order and does not rule out higher-order rank recovery.
+
+## Complete first-normal follow-up
+
+The [first-normal theorem](projected-power-first-normal.md) computes the entire normal map at every admissible two-cluster point and its exact generic rank $R_{p;a,b}$. The [parity-transfer theorem](projected-power-parity-transfer.md) proves a strict improvement over the best of the unperturbed ranks in this note for every $p$. Every first normal map still has a nonzero kernel.
+
+The moment profile in the historical paragraph above is now proved to be the exact actual rectangle operator by the [resultant calculation](projected-power-rectangle-operator.md). Its injectivity, rather than its identification, is the remaining obligation.

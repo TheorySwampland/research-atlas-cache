@@ -211,3 +211,7 @@ No outside theorem beyond standard interpolation, Boolean Lefschetz decompositio
 
 - D. Grinberg, A. Kirillov, B. Shapiro, *Matching algebras and their Dunkl subalgebras*, arXiv:2609.34260 (2026), https://arxiv.org/abs/2609.34260. This identifies matching-polynomial models with two-row Specht modules and gives the Boolean quotient presentation. It does not prove the needed projected-multiplier rank.
 - C. Raicu, S. V. Sam, J. Weyman, F. Yang, *Powers of binary forms and derived Hermite reciprocity*, arXiv:2602.15175 (2026), https://arxiv.org/abs/2602.15175. Potentially relevant to a future actual-operator identification; no theorem from it is asserted to apply here.
+
+## Subsequent exact reduction
+
+The [resultant follow-up](projected-power-rectangle-operator.md) now evaluates (12) on the entire rectangle space. It proves that the complementary-weight dependence cancels exactly and identifies the actual restriction kernel on every distinct-weight configuration with the kernel of one fixed operator $\Psi_p$. This strengthens the action formula without assuming the images of the rectangle inputs are independent; the injectivity of $\Psi_p$ remains open.

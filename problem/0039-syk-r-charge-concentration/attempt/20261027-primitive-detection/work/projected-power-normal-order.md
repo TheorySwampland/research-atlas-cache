@@ -142,3 +142,7 @@ Thus the exact two-cluster kernel cannot be removed in one step by an invertible
 
 The pair-collision normal map from the source is a different specialization with a different forced order. Statement (11) must not be transferred to that map.
 
+
+## Stronger first-normal classification
+
+The [next calculation](projected-power-first-normal.md) identifies the complete first normal map at every admissible two-cluster split. It proves all-split singularity directly, including a positive but incomplete generic rank when an even cluster is present and the zero map when both clusters are odd. The explicit ranks yield the [strict all-parameter bound improvement](projected-power-parity-transfer.md). The determinant-order argument in this note remains valid and provides independent information for higher-order work.

@@ -262,10 +262,10 @@ $$
 r(u)=\operatorname{rank}[\mathcal A\to\bar T,\ \theta\mapsto F_\theta u].
 $$
 
-A proportional nonzero pair $(u_0,u_1)=(\lambda u,\mu u)$ imposes exactly $2r(u)$ independent conditions on the two coefficient layers: each layer must annihilate $u$. The parameter $[\lambda:\mu]$ contributes one projective dimension. Hence the bounds
+A proportional nonzero pair $(u_0,u_1)=(\lambda u,\mu u)$ imposes exactly $2r(u)$ independent conditions on the two coefficient layers: each layer must annihilate $u$. The ratio $[\lambda:\mu]$ lies entirely in the incidence fiber once that common kernel exists, so it adds no parameter cost to the coefficient projection. The [critical-even and source-chart note](critical-even-detection.md) supplies this sharpening of the original sufficient condition. Hence the bounds
 
 $$
-\dim\{[u]:r(u)=r\}+1<2r
+\dim\{[u]:r(u)=r\}<2r
 \tag{14}
 $$
 
@@ -308,3 +308,5 @@ for all occurring $(e,h)$, together with (14), suffice to prove (11) for generic
 The [base block is now generically injective](symplectic-line-base.md). The concrete unresolved task is to construct one actual triple $(C,F_e,F_f)$ making (10) injective, or to establish (14)--(16) on one actual $C$-injective base. The positive dimension margin is proved uniformly. The geometric reduction needs neither full semistability nor a claim that the pencil is a general matrix pencil. The original all-$q$, all-$N$ RC statement remains unresolved.
 
 The [scalar Gram obstruction](line-pencil-gram-obstruction.md) shows that the sufficient estimate used for the base block cannot, even after arbitrary metric optimization, prove the remaining common constant kernel or degree-one pencil kernel vanishing. The actual rank-stratum conditions above retain information that the scalar estimate loses.
+
+The [next batch](critical-even-detection.md) proves two partial results: a quantitative generic two-coefficient detector on the critical even channel before quotienting by $CZ$, and a nonempty full-evaluation source chart for every actual injective base after quotienting. Generic coefficient pairs avoid common kernel vectors in the latter chart. Lower-rank source strata and the independent-pair criterion (16) remain unresolved.
