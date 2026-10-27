@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact Gaussian rational arithmetic",
+  "case_count": 6,
+  "rank_range": [
+    2,
+    7
+  ],
+  "source_mode_count": 5,
+  "check": [
+    "determinant-preserving mean-zero displacement",
+    "telescoped full finite-source D1",
+    "sign and N-squared normalization of the first source variation",
+    "pair-variance second-order normalization",
+    "Haar chord distortion with diagonal term",
+    "real symmetric Jacobian, zero row sum, row norm at most two"
+  ],
+  "scope": "Finite-fixture regression, not a replacement for the analytic all-mode proof."
+}

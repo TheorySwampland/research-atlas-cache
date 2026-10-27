@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "arithmetic": "exact integer/Fraction and outward 120-bit interval arithmetic",
+  "source_commit": "fa83ee2114784bf15feb4deebdc192b9a7d71d37",
+  "previous_attempt_commit": "29c46c1fee123aade799faf28af8778f3f232bc3",
+  "dependency_git_blob": {
+    "interval_source.py": "7be943f4efc8f73c3e5f65f1ded611ee917719e3",
+    "fiber_dual_certificate.py": "c32b019652cc57d77b745c0b06eb6ba0fcd417bd",
+    "fiber-dual-data.json": "1b06b4c0176f1c624aac960bcfc9719e939bb718"
+  },
+  "physical_phase_box_halfwidth": "1/1000000",
+  "contour": "theta_j + i*eta*Im(exp(i*theta_j)*conj(z1))",
+  "eta": "1/125",
+  "complete_source": {
+    "tilted_head_upper": "54726218229/100000000",
+    "tilted_tail_upper": "1663091899/1000000000",
+    "tilted_sum_upper": "137231318547/250000000",
+    "tilted_safe_upper": "549",
+    "positive_real_source_sum_upper": "9579455601/1000000000",
+    "positive_real_source_sum_safe_upper": "10",
+    "SU_log_prefactor_upper": "-423373331/100000000",
+    "SU_prefactor_safe_upper": "1"
+  },
+  "Jacobi_quadratic_safe_upper": "3",
+  "dual_count": 24,
+  "maximum_continuum_positivity_repair": "5141/500000000",
+  "continuum_panel": {
+    "panel_count": 1000,
+    "covered_first_moment_interval": [
+      "0",
+      "1"
+    ],
+    "polynomial_degree": 5,
+    "positive_Bernstein_coefficient_count": 6000,
+    "smallest_Bernstein_coefficient_safe_lower": "19758601/250000000000",
+    "selected_dual_run": [
+      {
+        "first_panel": 0,
+        "last_panel": 786,
+        "dual_index": 0
+      },
+      {
+        "first_panel": 787,
+        "last_panel": 872,
+        "dual_index": 1
+      },
+      {
+        "first_panel": 873,
+        "last_panel": 877,
+        "dual_index": 2
+      },
+      {
+        "first_panel": 878,
+        "last_panel": 882,
+        "dual_index": 3
+      },
+      {
+        "first_panel": 883,
+        "last_panel": 887,
+        "dual_index": 4
+      },
+      {
+        "first_panel": 888,
+        "last_panel": 892,
+        "dual_index": 5
+      },
+      {
+        "first_panel": 893,
+        "last_panel": 897,
+        "dual_index": 6
+      },
+      {
+        "first_panel": 898,
+        "last_panel": 902,
+        "dual_index": 7
+      },
+      {
+        "first_panel": 903,
+        "last_panel": 907,
+        "dual_index": 8
+      },
+      {
+        "first_panel": 908,
+        "last_panel": 912,
+        "dual_index": 9
+      },
+      {
+        "first_panel": 913,
+        "last_panel": 917,
+        "dual_index": 10
+      },
+      {
+        "first_panel": 918,
+        "last_panel": 922,
+        "dual_index": 11
+      },
+      {
+        "first_panel": 923,
+        "last_panel": 927,
+        "dual_index": 12
+      },
+      {
+        "first_panel": 928,
+        "last_panel": 932,
+        "dual_index": 13
+      },
+      {
+        "first_panel": 933,
+        "last_panel": 937,
+        "dual_index": 14
+      },
+      {
+        "first_panel": 938,
+        "last_panel": 942,
+        "dual_index": 15
+      },
+      {
+        "first_panel": 943,
+        "last_panel": 947,
+        "dual_index": 16
+      },
+      {
+        "first_panel": 948,
+        "last_panel": 952,
+        "dual_index": 17
+      },
+      {
+        "first_panel": 953,
+        "last_panel": 957,
+        "dual_index": 18
+      },
+      {
+        "first_panel": 958,
+        "last_panel": 962,
+        "dual_index": 19
+      },
+      {
+        "first_panel": 963,
+        "last_panel": 967,
+        "dual_index": 20
+      },
+      {
+        "first_panel": 968,
+        "last_panel": 972,
+        "dual_index": 21
+      },
+      {
+        "first_panel": 973,
+        "last_panel": 977,
+        "dual_index": 22
+      },
+      {
+        "first_panel": 978,
+        "last_panel": 999,
+        "dual_index": 23
+      }
+    ]
+  },
+  "signed_pressure_safe_upper": "2053/1000",
+  "real_pressure_witness_safe_lower": "206147/100000",
+  "relative_to_real_pressure_decrement": "21/2500",
+  "finite_rank_linear_bound": "56733413/3875000",
+  "finite_rank_linear_safe_bound": "15",
+  "finite_rank_result": "|I_N(omega)| <= exp((2053/1000)*N^2+15*N), N>=2",
+  "relative_finite_rank_result": "|I_N(omega)| <= exp(N^2*(V(omega)-21/2500)+15*N), N>=2",
+  "scope": "Same closed four-independent-phase box and full SU index. No global phase or coefficient-window result."
+}
