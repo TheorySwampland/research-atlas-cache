@@ -105,3 +105,7 @@ $$
 $$
 
 This application uses the actual normal-map derivation, including its nonzero scalar; representation type alone would not imply the rank claim. The [parity-transfer note](projected-power-parity-transfer.md) extends the strict rank gain to every $p$ and compares it with the best previous two-cluster bound.
+
+## Fourth-batch follow-up
+
+The [power version](weighted-lowering-power.md) proves that $f_w^k:P_j(T_n)\to P_{j-k}(T_n)$ is generically surjective for $n\ge4j-2k$, and supplies the exact rank for every two-valued weight without that inequality. The $k=2$ formula gives the simultaneous witness in the [odd second-normal theorem](projected-power-second-normal.md). No generic rank formula outside the proved stable range is asserted.

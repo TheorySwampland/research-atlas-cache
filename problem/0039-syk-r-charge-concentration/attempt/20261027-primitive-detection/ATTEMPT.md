@@ -2,8 +2,8 @@
 
 - **目标：** 判定 [Physics Atlas #39 的完整 RC 命题](../../problem.md)，保留所有奇数 $q\ge3$、所有 $N\ge q$ 和完整复系数空间的量词。
 - **路线：** 接续只读源单元的四系数 primitive 检测与投影幂行列式；优先一般性证明。
-- **状态：** 已推进三批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
-- **一句话结论：** 已给出所有两簇点的精确一阶法向秩，并严格改进每个参数下的最佳两簇秩界；rectangle 作用已化为固定算子，辛线临界偶通道也获得实际双系数检测定理，剩余完整 pencil 与行列式仍未解决。
+- **状态：** 已推进四批一般性研究，最新一批为 2026-10-28；完整 RC 尚未证明或反驳，未新增完整 RC 参数范围。
+- **一句话结论：** 已证明固定算子的统一低次数单射带、奇数族的完整二阶法向分块和严格秩增益，并在同一个实际 base 商后排除指数增长的低原子 border-rank 源类；高次数核与完整 pencil、行列式仍未解决。
 
 ## Provenance
 
@@ -23,7 +23,12 @@
 - [Weighted lowering](work/weighted-lowering.md)、[完整一阶法向映射](work/projected-power-first-normal.md) 与 [奇偶转移](work/projected-power-parity-transfer.md)：精确法向秩、实际非零扰动子式，以及对每个 $p\ge2$ 严格优于全部未扰动两簇特化的秩界；仍有非零残余核。
 - [Rectangle 算子](work/projected-power-rectangle-operator.md)：通过 resultant 精确消去补集权重，在整个 distinct locus 上将实际限制的核识别为 $\ker\Psi_p$；其单射性仍待证明。
 - [临界偶通道检测](work/critical-even-detection.md)：取 base-image 商之前的双系数检测与 Catalan 余维界，以及实际商上的满 evaluation 开集；两种结论的作用范围分别保留。
+- [固定算子的次数带](work/projected-power-degree-band.md)：对每个 $p\ge2$，证明总次数 $d\le\lceil p/2\rceil$ 上单射；剩余核可限制为更高次数的平移不变输入。
+- [Weighted lowering 幂](work/weighted-lowering-power.md) 与 [奇数族二阶法向映射](work/projected-power-second-normal.md)：包含像消去项的完整分块、同一个解析方向上的符号秩，以及明确的剩余类型。
+- [实际商的源复杂度界](work/pencil-source-border.md)：共享同一个 base 的联合 incidence 排除了低原子 border-rank 公共核，并对整个实际 pencil 的独立一次核源直线给出限制。
+- [普通对称乘法的障碍](work/rectangle-symmetrization-obstruction.md)：证明实际协变族不经该乘法因子化；另给出单射的中心取值比较映射，保留它与实际算子的未闭合区别。
 - [符号恒等式检查](check/identity.py) 及 [结果](check/identity.json)：Euler、斜率、维数余量和法向消失阶公式的全参数代数核验。
+- [二阶系数检查](check/second_normal.py) 及 [结果](check/second_normal.json)：在两个独立不定元中核验实际二阶代表与旧像的系数和非零行列式，不代入任何有限参数值。
 
 下一步的精确目标、依赖关系及已排除的方法见 [continuation.md](work/continuation.md)。
 

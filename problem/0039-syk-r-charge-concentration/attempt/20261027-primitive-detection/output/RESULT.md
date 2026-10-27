@@ -1,6 +1,6 @@
 # Result
 
-Updated: 2026-10-28 (Asia/Shanghai). Three batches: Cartan defect, actual symplectic-line maps, and projected powers.
+Updated: 2026-10-28 (Asia/Shanghai). Four batches: Cartan defect, actual symplectic-line maps, and projected powers.
 
 **The exact all-$q$, all-$N$ RC proposition remains neither proved nor refuted. No new complete RC range is claimed.** The results below advance two intermediate routes by general arguments. The Cartan and bundle consequences retain the source's explicitly identified top-injection hypothesis; the new line-base theorem and two-cluster calculation have full proofs in this attempt.
 
@@ -16,8 +16,10 @@ Updated: 2026-10-28 (Asia/Shanghai). Three batches: Cartan defect, actual symple
 | Projected-power two-cluster kernel, for every $p\ge2$ | Exact kernel and generic rank lower bound | Full determinant scalar $c_p$ remains unknown |
 | First normal map at every admissible two-cluster split | Complete map and exact generic rank proved; always singular | Positive first-order rank gains leave residual kernel |
 | Comparison with every unperturbed two-cluster bound | Strictly stronger generic bound for every $p\ge2$ | Full determinant remains unresolved |
-| Rectangle-mode action | Exact weight-independent operator and kernel identification on the entire distinct locus | Injectivity of the fixed operator is open |
-| Critical even channel | Two generic actual coefficients detect every source before the base-image quotient | No transfer through the actual quotient is claimed |
+| Rectangle-mode action | Exact fixed operator; injective for homogeneous degree $d\le\lceil p/2\rceil$ | Higher-degree translation-invariant inputs remain open |
+| Critical even channel | Two generic actual coefficients detect every source before the base-image quotient | Full-source quotient detection remains open |
+| Actual base quotient | Uniform exclusion of low isotropic-primitive border-rank source cones, including a whole-pencil version | Larger source border rank remains uncontrolled |
+| Odd two-cluster second normal | Complete B-direction block calculation and a simultaneous symbolic rank witness | Higher-order residual and generic weighted-power ranks outside the proved stable range remain open |
 
 ## 1. Cartan defect is confined to two layers
 
@@ -296,8 +298,124 @@ Separately, for every actual injective base $C$, the residual evaluation map has
 
 For proportional degree-one source pairs, their $\mathbb P^1$ ratio lies entirely in an incidence fiber and imposes no extra coefficient condition. The sufficient bound in the line note is sharpened to $\dim S_\rho<2\rho$. Independent source pairs and the lower-rank quotient strata remain open.
 
+## 9. A growing injective degree band for the fixed operator
+
+The [Schur-positive degree-band theorem](../work/projected-power-degree-band.md) proves
+
+$$
+\boxed{\Psi_p|_{\mathscr P_{p,d}}\text{ is injective for }
+0\le d\le\left\lceil\frac p2\right\rceil,\qquad p\ge2.}
+$$
+
+Here $d$ is total polynomial degree and the original separate-degree bound is retained. The statement is uniform in $p$, and the exact rectangle action transfers it to every distinct-weight configuration.
+
+Set $n=p-1$. In this band both homogeneous spaces identify with the stable Schur space. In positive degree, the actual operator has the form $I+T$, where $T$ is entrywise Schur-positive and every diagonal entry is at least $1/n$. With weights $s_\lambda(1^n)$, its column sums satisfy the exact bound
+
+$$
+\frac{s_\lambda(1^{n+1})}{s_\lambda(1^n)}-1
+\le\frac{d}{n+1-d},
+$$
+
+with equality only at the column partition. Subtracting $I/n$ leaves an entrywise nonnegative remainder. Its norm gives a positive inverse estimate for $2d<n+2$; the unique equality column rules out a kernel at the remaining endpoint. No finite matrix has been constructed to obtain this conclusion.
+
+A nonzero rectangle kernel would therefore contain a nonzero translation-invariant homogeneous vector of degree at least $\lceil p/2\rceil+1$. This excludes a whole parameter-dependent degree band, while leaving the higher-degree Cartan multiplicity maps unresolved.
+
+## 10. Complete second-normal blocks for the odd original split
+
+For odd $p=2s+1\ge3$ at the original split $p+(2p-1)$, the first normal map vanishes. The [new second-normal theorem](../work/projected-power-second-normal.md) computes the actual next map in a centered direction supported on the larger cluster:
+
+$$
+\mathcal Q_w=[M_2-M_1R],\qquad M_0R=M_1|_{\ker M_0}.
+$$
+
+The image-elimination term $M_1R$ is essential and is included throughout. On every original kernel type $P_i(T_A)\otimes P_{p-i}(T_B)$, the answer is a nonzero cokernel-position vector times
+
+$$
+\operatorname{id}\otimes f_w^2:
+P_i(T_A)\otimes P_{p-i}(T_B)
+\longrightarrow P_i(T_A)\otimes P_{p-i-2}(T_B).
+$$
+
+The scalar nonvanishing is proved directly at the boundary. In every interior block, the actual second-normal representative and the one-dimensional old image have a nonzero two-by-two determinant. Its normalization and polynomial simplifications are given explicitly and checked in independent indeterminates.
+
+The [weighted-lowering-power theorem](../work/weighted-lowering-power.md) proves generic surjectivity of $f_w^k:P_j(T_n)\to P_{j-k}(T_n)$ when $n\ge4j-2k$. It also gives the exact rank at any two-valued weight without that stable-range assumption.
+
+Taking the same further split of $B$ into $p-1,p$ for every block yields an exact second-normal witness rank
+
+$$
+H_p=\sum_{i=1}^{(p-1)/2}\mu_p(i)J_{p,i}>0,
+$$
+
+where $J_{p,i}$ is the explicit two-string sum in the proof. Hence
+
+$$
+\boxed{\operatorname{rank}M_{\mathrm{gen}}\ge d-K_p+H_p
+\quad\text{for every odd }p\ge3.}
+$$
+
+Every original kernel type contributes positively. For all odd $p\ge5$, $H_p$ is strictly larger than the preceding explicit odd gain $G_p$. The comparison is not asserted against the optimized bound over all first-normal-corrected splits.
+
+The exact residual for this witness consists of the internal two-string degrees zero and one, so $H_p<K_p$. This is a witness residual, not a formula for the generic second-normal kernel. Full determinant nonvanishing is still open.
+
+## 11. Detection after the same actual base quotient
+
+The [source-border theorem](../work/pencil-source-border.md) now makes a positive advance through the actual $CZ$ quotient, using joint incidence in the base and layer coefficients. No balancing or semistability of the quotient tensor is assumed.
+
+For the full four-slot source $P$, every nonzero vector has unprojected coefficient-evaluation rank at least
+
+$$
+\mathcal R_s=\frac{4^{s-1}}s\operatorname{Cat}_{s+2}.
+$$
+
+The proof uses many independent torus-weight coefficient slices in every source slot. Let $\beta_s=\dim Z/\dim T<3/8$. For any closed source cone $X\subset P$, the bad actual coefficient triples with a common quotient kernel in $X\setminus\{0\}$ have closure of codimension at least
+
+$$
+2(1-\beta_s)\mathcal R_s-\dim X+1.
+$$
+
+The shared-base equation rank is exactly $2\rho+\sigma$, not the rank of two independently chosen bases. A tangent estimate for the original base tensor controls the additional $z$-source dimensions after projecting modulo the first-layer evaluation image.
+
+Define $\Sigma_h$ as the closure of sums of $h$ isotropic primitive highest-weight atoms in their specified source slots. This is the border rank used here; it is not ordinary matrix rank. Each atom cone has dimension at most
+
+$$
+g_s=6s^2+5s+1.
+$$
+
+Consequently, with
+
+$$
+H_s^{(2)}=\left\lfloor\frac{5\mathcal R_s}{4g_s}\right\rfloor\ge1,
+$$
+
+a generic actual triple, with base injective, satisfies
+
+$$
+\boxed{\ker A\cap\ker B\cap\Sigma_{H_s^{(2)}}=\{0\}.}
+$$
+
+A one-layer version gives the threshold
+
+$$
+H_s^{(1)}=\left\lfloor\frac{5\mathcal R_s}{8g_s}\right\rfloor,
+$$
+
+which is nontrivial for every $s\ge3$. Its bad locus has codimension greater than one, enough to allow the entire pencil parameter. Thus, for the same generic base and layers,
+
+$$
+\ker(\lambda A+\mu B)\cap\Sigma_{H_s^{(1)}}=\{0\}
+\quad\text{for every }[\lambda:\mu]\in\mathbb P^1.
+$$
+
+Any independent degree-one kernel source plane must therefore have its whole projective line disjoint from $\mathbb P(\Sigma_{H_s^{(1)}})$. A proportional kernel has the stronger common-vector threshold $H_s^{(2)}$. These thresholds grow exponentially, but no claim is made that they reach every source vector; high-border-rank strata remain unresolved.
+
+## 12. A specific representation-theoretic shortcut is excluded
+
+The [symmetrization obstruction](../work/rectangle-symmetrization-obstruction.md) proves that the complete actual SL2-covariant rectangle family does not factor through ordinary symmetric multiplication for any $p\ge3$, even followed by an arbitrary target linear map. An explicit source-slot interchange gives a nonzero variance polynomial. Abstract Hermite reciprocity therefore cannot supply that particular injection argument.
+
+The same note gives a faithful centered-evaluation comparison map under the separate-degree bound. Its connection to the actual moment operator is not proved. The degree-band theorem above remains the established positive result for the fixed operator.
+
 ## Validation and next step
 
-The [dependency-free exact check](../check/identity.py), with its [saved output](../check/identity.json), verifies polynomial identities and positivity rewritings in indeterminates. It verifies scalar algebra only. It builds no finite exterior instance and performs no numerical rank computation. Proofs were cross-checked at the actual coefficient-space, projection, grading and rank-stratum steps; this is not a claim of formal verification.
+The [dependency-free exact check](../check/identity.py), with its [saved output](../check/identity.json), verifies polynomial identities and positivity rewritings in indeterminates. It verifies scalar algebra only. It builds no finite exterior instance and performs no numerical rank computation. The [new bivariate check](../check/second_normal.py), with [saved output](../check/second_normal.json), also verifies all four interior coefficient reductions and the nonzero second-normal determinant identity in independent $p,r$, without substituting parameter values. Proofs were cross-checked at the actual coefficient-space, projection, grading and rank-stratum steps; this is not a claim of formal verification.
 
-The [source manifest](../source.md) pins all adopted inputs and records their inherited proof status. The [continuation note](../work/continuation.md) records the unresolved actual pencil, the residual higher-order projected-power map, and the newly isolated $\Psi_p$ injectivity question; the full determinant target is still $c_p\ne0$. Neither is silently promoted to the original all-$q$, all-$N$ RC proposition.
+The [source manifest](../source.md) pins all adopted inputs and records their inherited proof status. The [continuation note](../work/continuation.md) records the remaining high-border-rank actual-pencil sources, the residual higher-order projected-power map, and the higher-degree translation-invariant $\Psi_p$ inputs. The full determinant target is still $c_p\ne0$. These intermediate results are not promoted to the original all-$q$, all-$N$ RC proposition.

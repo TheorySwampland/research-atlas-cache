@@ -1,0 +1,15 @@
+{
+  "scope": "exact integer polynomial algebra in independent indeterminates p,r",
+  "finite_parameter_substitution_count": 0,
+  "finite_exterior_instance_count": 0,
+  "numerical_rank_computation_count": 0,
+  "checks": {
+    "old_image_plus_coefficient": true,
+    "old_image_minus_coefficient": true,
+    "second_normal_plus_coefficient": true,
+    "second_normal_minus_coefficient": true,
+    "nonzero_quotient_determinant": true
+  },
+  "verified_identity": "2r(F_minus G_plus - F_plus G_minus) = -4p^2(2p-1)(p-1)(p+r+2)",
+  "limitation": "This verifies the scalar simplifications after the primitive-product calculation. It does not certify that calculation, generic ranks outside the stated stable range, the full determinant, or RC."
+}

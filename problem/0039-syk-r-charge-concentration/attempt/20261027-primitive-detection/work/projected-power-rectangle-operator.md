@@ -338,3 +338,7 @@ Equation (16) at $k=0$ makes $\ker\Psi_p$ invariant under $\mathsf e_X$. This di
 The previously tentative moment profile is now an exact actual-operator formula. The remaining rectangle problem is a parameter-free injectivity question for (1). The degree bound, evaluation injectivity and normalization are all proved. No evaluation at selected physical instances, no numerical ranks, and no generic-matrix replacement enter the derivation.
 
 No external literature result is needed for the proof. The only ingredients beyond the preceding interpolation note are the Sylvester determinant, pure-power polarization, elementary beta integration and Vandermonde exterior powers.
+
+## Fourth-batch follow-up
+
+The [degree-band theorem](projected-power-degree-band.md) proves injectivity of (1) in every homogeneous degree $d\le\lceil p/2\rceil$, uniformly for $p\ge2$. Together with (18), it confines any nonzero kernel to a translation-invariant homogeneous vector of degree at least $\lceil p/2\rceil+1$. The [symmetrization obstruction](rectangle-symmetrization-obstruction.md) excludes one proposed factorization of the complete covariant family and gives a separate faithful centered-evaluation comparison. Full injectivity of (1) and its relation to that comparison remain open.

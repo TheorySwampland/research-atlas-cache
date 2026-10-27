@@ -280,3 +280,7 @@ The independent-pair incidence condition, including its exact rank $2e-h$, is un
 The prequotient pair theorem gives an actual uniform detector and a quantitative bad-locus bound for the critical even channel where the scalar one-coefficient Gram criterion cannot succeed. Its target is the full irreducible $T$, which is essential to (7). The quotient by a fixed actual image $CZ$ usually breaks this target irreducibility. No balanced Gram statement for that quotient, no semistability statement, and no preservation of the new codimension bound through that quotient has been proved.
 
 Separately, the regular source chart and its exclusion are proved for the actual quotient, with every base coefficient retained. They leave lower evaluation-rank sources and the independent degree-one source-pair strata unresolved. Consequently this note does not establish four-coefficient levelness, a full line-pencil witness, or any new complete RC range.
+
+## Fourth-batch follow-up
+
+The [source-border theorem](pencil-source-border.md) gives a new joint-incidence proof through the same actual base image, using the original base tensor before quotienting. It supplies a rank floor on the full four-slot source and excludes explicit isotropic-primitive border-rank cones from the common quotient kernel; a smaller threshold is excluded from every member of the generic actual pencil. This result does not assume that the prequotient codimension bound above survives unchanged. High-border-rank source strata remain open.

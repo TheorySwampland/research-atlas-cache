@@ -398,3 +398,7 @@ Thus the first correction $k_1=-(p-1)K_1(\alpha f_{w_B}\beta)/(2i+1)$ explicitly
 ## Comparison with the previous bound
 
 The [parity-transfer identity](projected-power-parity-transfer.md) proves that the corrected minimum $\min_{a,b}(K_{p;a,b}-R_{p;a,b})$ is strictly less than $\min_{a,b}K_{p;a,b}$ for every $p\ge2$. Thus the new theorem strictly improves the best of all the unperturbed two-cluster rank bounds, not only the bound at one chosen even split.
+
+## Fourth-batch follow-up
+
+The [second-normal calculation](projected-power-second-normal.md) now uses (14) to compute $[M_2-M_1R]$ on every original kernel block for odd $p$, in directions supported on the larger cluster. Each block is a nonzero cokernel-position vector times weighted lowering squared. A simultaneous symbolic witness gives a further rank bound and displays its remaining two-string degrees zero and one. This advances the higher-order calculation while leaving full determinant nonvanishing open.

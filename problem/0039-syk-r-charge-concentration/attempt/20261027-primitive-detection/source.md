@@ -1,6 +1,6 @@
 # Source
 
-Date: 2026-10-27 (Asia/Shanghai).
+Started: 2026-10-27. Updated: 2026-10-28 (Asia/Shanghai).
 
 ## Authorization and destination
 
@@ -48,7 +48,7 @@ The first batch was committed as [`0b5ca9a8543d9ed5104f62f817cdaa3fb11dfcb6`](ht
 
 The line-base proof adapts the compact invariant-tensor and rank-stratum method of the pinned joint strong-symbol source, with all new degrees, effective primitive support, transport inequalities and constants checked explicitly. Its actual generic injection does not depend on an additional unproved matrix-rank hypothesis. The two-cluster calculation and its rank-fraction consequence are direct Boolean Lefschetz arguments. The first-normal-map obstruction additionally uses the pinned Vandermonde determinant identity, including the possibility that its scalar is zero.
 
-The interpolation follow-up also consulted [Raicu--Sam--Weyman--Yang, arXiv:2602.15175v2](https://arxiv.org/html/2602.15175v2) concerning powers of binary forms. No abstract representation isomorphism or theorem about a square locus is used to assert injectivity of the actual mode operator. That moment-map identification remains unproved.
+The interpolation follow-up also consulted [Raicu--Sam--Weyman--Yang, arXiv:2602.15175v2](https://arxiv.org/html/2602.15175v2) concerning powers of binary forms. No abstract representation isomorphism or theorem about a square locus is used to assert injectivity of the actual mode operator. Identification with an injective map covered by that literature remains unproved.
 
 Only this attempt directory is a publication target. The source repository, the destination problem statement, and all other attempts are unchanged by this work. No finite physical instance or numerical rank certificate was generated.
 
@@ -65,3 +65,20 @@ New direct proofs in this batch are:
 The normal-map proof uses the preceding exact two-cluster theorem and derives all derivative constants from the actual projector. The new all-split first-order singularity does not require the source Vandermonde determinant identity. The parity-transfer comparison uses Pascal's identity with the primitive truncation endpoints retained. The rectangle proof uses the prior actual divided-symmetrization formula and then derives the needed resultant and evaluation identities directly. The critical-even proof checks its primitive support, invariant metric rescaling, highest-weight rank floor and two-layer incidence bounds explicitly.
 
 The direct calculations and scope boundaries were cross-checked. No new external theorem is imported, and no finite parameter enumeration or numerical rank certificate was used. The unresolved fixed-operator injectivity, residual higher-order ranks, base-image quotient strata and full RC proposition remain visibly separate from the new theorems.
+
+## Fourth batch: 2026-10-28
+
+The preceding third batch was published as [d66880b70b891480e70283ee6be36b03990f470a](https://github.com/ACACIA0047/research-cache/commit/d66880b70b891480e70283ee6be36b03990f470a). At the start of this continuation, target main still had that head, and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35.
+
+New direct proofs in this batch are:
+
+- A uniform injective degree band $d\le\lceil p/2\rceil$ for the actual fixed rectangle operator. The proof uses Schur branching, Pieri positivity and the hook-content formula, including an explicit endpoint argument. Together with the previously proved translation covariance, it confines any nonzero kernel to a higher-degree translation-invariant homogeneous input.
+- Generic surjectivity of powers of weighted lowering in the stated stable range, with exact two-valued-weight ranks outside it. The complete odd original-split second-normal map includes the source-lift correction $M_1R$, identifies every nonzero primitive block with weighted lowering squared, and yields a simultaneous analytic rank witness with its residual types displayed.
+- A full-source evaluation-rank floor and a joint incidence estimate through the same actual base image. The resulting border-rank exclusions cover the common quotient kernel and, at a smaller threshold, every member of the actual pencil. The base tensor is kept fixed across its repeated rows; no invariant metric is assumed for a quotient by a source-dependent image.
+- A counterexample to ordinary symmetric-multiplication factorization of the complete covariant rectangle family, together with a separate faithful centered-evaluation comparison map. The latter is not identified with the actual moment operator.
+
+The degree-band argument was independently reviewed. The weighted-power and two-row quotient arguments were independently reviewed; the one-row and whole-pencil extension was checked against the same parameter-incidence calculation. The complete second-normal projection coefficients, product components, source correction, cokernel determinant and residual decomposition were checked directly. The dependency-free [bivariate check](check/second_normal.py) verifies five identities in independent indeterminates, with [saved output](check/second_normal.json); it performs no finite exterior calculation or numerical rank computation.
+
+The binary-forms paper above was consulted again for its explicit distinction between a specific Foulkes--Howe restriction map and an abstract Hermite-reciprocity isomorphism (Theorem 1.4 and Section 4.5). No result from that paper is imported to assert injectivity of $\Psi_p$. Full fixed-operator injectivity, the determinant scalar, high-border-rank pencil sources, and the complete RC proposition remain open.
+
+Publication remains confined to this attempt. Any concurrent destination commits are preserved by publishing on the current target head with an expected-head check. No write is made to the source repository or another attempt.
