@@ -1,0 +1,120 @@
+# Conductor growth or curve escape along directed flop paths
+
+Date: 2026-10-27. Status: new synthesis of the two explicit arguments in this attempt; conditional on the seed package and the simple-flop path specified below. Independent mathematical review remains pending.
+
+## Result
+
+The normalization formula supplies a Chern lower bound in a singular-image sector where the earlier universal bound is unavailable. Combining it with the signed-inertia theorem gives a quantitative alternative: divisorial endpoint walls approaching the seed null class require either unbounded marked flop-curve norm or growing singularity defect of the endpoint image curve.
+
+This statement concerns actual paths and actual endpoint contractions. It does not assume the unrestricted inequality c₂E ≥ −6 and does not establish finiteness of all flop paths.
+
+## Hypothesis
+
+Use the seed notation and explicit input package (ND1)–(ND3) of [flop inertia](flop-inertia.md). Fix its Euclidean norm on the marked numerical curve space. Consider a finite path of simple flops, each with one reduced exceptional curve C_j, from X to X_k. Let E_k be the exceptional prime of a primitive type-III contraction on X_k, and E_j its strict transforms. Require
+
+\[
+E_j C_j\le0\quad\text{at every step}.
+\tag{CF1}
+\]
+
+Assume the generic exceptional fiber of E_k over its reduced image curve C is geometrically integral. In the notation of [the conductor formula](type-iii-conductor.md), this is the degree-one Stein sector. Set
+
+\[
+h=H^2E_0,\qquad c=c_2(X)E_0,\qquad
+g=g(C^{\mathrm n}),\qquad
+\delta_C=p_a(C)-g,\qquad
+M=\max_j\|[C_j]\|.
+\tag{CF2}
+\]
+
+The norm is taken after transport to the seed marking. It is not automatically the ample degree on the seed. Retain the actual-curve local moment ratio C_* = 410/29 used in (ND19); alternatively take any fixed positive C_* for which the same moment-ratio bound is known on the chosen paths.
+
+For endpoint covering functionals sufficiently close to the seed null ray, there is a seed-dependent constant ε>0, independent of the endpoint and the path, such that
+
+\[
+\boxed{
+M^2\,\frac{c+4-4g+12\delta_C}{h}
+\ge\frac{2(R_F-2)\varepsilon}{C_*}.
+}
+\tag{CF3}
+\]
+
+In particular, the numerator in (CF3) must be positive. If the collection of image defects δ_C is bounded, every sequence of such endpoint walls approaching α must have M→∞. Conversely, if M≤M₀ uniformly, then
+
+\[
+\boxed{
+\delta_C\ge
+\frac{(R_F-2)\varepsilon}{6C_*M_0^2}\,h
+-\frac{c+4}{12}
++\frac g3.
+}
+\tag{CF4}
+\]
+
+Thus bounded curve norm forces a linear lower bound on the arithmetic normalization defect in terms of the seed degree of the eventual exceptional prime.
+
+## Proof
+
+Write c_k=c₂(X_k)E_k. The degree-one conductor formula (N4) gives
+
+\[
+c_k=4(g-1)-12\delta_C+8b+2q
+\ge4(g-1)-12\delta_C,
+\qquad b,q\ge0.
+\tag{CF5}
+\]
+
+The path is nonpositive with respect to E, so its net Chern drop is its total negative Chern variation:
+
+\[
+\Delta_E=c-c_k=2\sum_j S_j(-E_jC_j)\ge0.
+\tag{CF6}
+\]
+
+The spectral estimate (ND21), with m=R_F−2 for a type-III endpoint, gives
+
+\[
+M^2\frac{\Delta_E}{h}\ge
+\frac{2(R_F-2)\varepsilon}{C_*}.
+\tag{CF7}
+\]
+
+Combine (CF5) and (CF6):
+
+\[
+0\le\Delta_E\le c+4-4g+12\delta_C.
+\]
+
+Equation (CF3) follows, and elementary rearrangement with M≤M₀ proves (CF4).
+
+For a sequence of endpoint walls approaching α, the compactness argument in the flop note proves
+
+\[
+\frac{c_i}{h_i}\longrightarrow0.
+\tag{CF8}
+\]
+
+Since c_i is a positive integer under the seed prime-positivity hypothesis, h_i→∞. If δ_{C_i}≤D, then (CF5) supplies the independent uniform lower bound c_{k_i}≥−4−12D. Hence
+
+\[
+0\le\frac{\Delta_{E_i}}{h_i}
+\le\frac{c_i+4+12D}{h_i}\longrightarrow0.
+\]
+
+Equation (CF7) forces M_i→∞. If instead M_i≤M₀, divide (CF4) by h_i and use (CF8) to obtain
+
+\[
+\liminf_i\frac{\delta_{C_i}}{h_i}
+\ge\frac{(R_F-2)\varepsilon}{6C_*M_0^2}>0.
+\tag{CF9}
+\]
+
+This proves the stated alternative. ∎
+
+## Boundary
+
+The proof does not control the defect δ_C across all terminal image curves. It also does not bound the transported curve norms. Those are the two concrete quantities left to estimate.
+
+The degree-two Stein sector contains an additional section self-intersection d of uncontrolled sign in (N5); (CF5) is not asserted there. For mixed-sign paths the net endpoint Chern drop no longer bounds total negative variation, so the same conclusion cannot be inferred by dropping (CF1). A general reducible rank-one flop does not automatically inherit the simple-flop constant C_*.
+
+No compact CY₃ family realizing either escape is constructed. The conclusion narrows a remaining route to finiteness under its explicit hypotheses; it does not settle the original deformation-class proposition.
