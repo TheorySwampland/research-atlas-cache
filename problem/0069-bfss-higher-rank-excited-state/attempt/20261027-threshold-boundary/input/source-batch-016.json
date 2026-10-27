@@ -1,0 +1,61 @@
+{
+  "batch": 16,
+  "date": "2026-10-28",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_cache_main": "4b924fac5da773c8acbb316e1d97616898276211",
+  "previous_attempt_commit": "f2b037e6f26491be99ae112e5ee0ff2c10e00bcd",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_file": [
+    {
+      "path": "work/anisotropic-binding.md",
+      "blob_sha": "656e84e758158770105e7abc139705ce79dfbd35",
+      "use": "Exact classical SU(2)+1 threshold F(b,c,d), and previously unsuccessful color families. The new covariance identity is proved independently from 3 by 3 matrix algebra."
+    },
+    {
+      "path": "work/su2-semiclassical-trial.md",
+      "blob_sha": "d4bd963299127ef39708b548cd4646ebd16d3eee",
+      "use": "Equation (4): sharp full-operator ordinary SU(3) essential-threshold asymptotic. Inherited research premise for the quantum comparison, not for construction or energy evaluation of the new trial."
+    },
+    {
+      "path": "work/su2-semiclassical-lower.md",
+      "blob_sha": "c482c5144747644e0260919899377e87fd2b5be6",
+      "use": "Inherited lower half of the sharp threshold asymptotic; full angular/Gauss minimization convention."
+    },
+    {
+      "path": "work/su3-exterior-threshold.md",
+      "blob_sha": "2bd6affbfcb32303414409060f655f7c1ab83401",
+      "use": "Inherited full-operator exterior equality, kept distinct from a channel-model comparison."
+    },
+    {
+      "path": "input/openai/threshold-bound-state/sections/02-algebra.tex",
+      "blob_sha": "23c3fbec0333dfa2ad593fafeb3d5e6c03f1e879",
+      "use": "Canonical physical BFSS normalization and charge-form realization."
+    }
+  ],
+  "cache_dependency": [
+    "work/charge-occupation-localization.md",
+    "work/su2-color-averaged-threshold.md",
+    "work/variational-threshold-gap.md"
+  ],
+  "primary_background": [
+    {
+      "reference": "P. O. Boykin, M. Sitharam, P. H. Tiep, P. Wocjan, Mutually Unbiased Bases and Orthogonal Decompositions of Lie Algebras, quant-ph/0506089",
+      "url": "https://arxiv.org/abs/quant-ph/0506089",
+      "use": "Acknowledgment of the established orthogonal-Cartan/clock-shift construction. All matrix identities needed here are explicitly proved."
+    }
+  ],
+  "result": [
+    "Exact full SU(3) quartic covariance identity.",
+    "Sharp all-color isotropic rank-four classical core minimum and the necessary dispersion v>5/128 for a subthreshold equal-four-angular rank-four configuration.",
+    "Exact angularly anisotropic energy of the two-orthogonal-Cartan family and its sharp ratio to the classical breakup threshold.",
+    "Actual gauge-singlet quantum highest-polynomial trial family with full leading energy 3*2^(1/3)*J^(4/3), including angular-envelope kinetic cost and exact Yukawa expectation.",
+    "Every nonzero ordinary-label component in that trial space has the same energy; under the source sharp threshold it fails binding asymptotically by the factor 2^(5/3)/3."
+  ],
+  "discovery": "A bounded classical variational search suggested the relevant core covariance. Floating-point minima are not used as evidence for any theorem, global minimum, or quantum spectrum. The final covariance and family bounds have analytic proofs.",
+  "validation": "Only necessary internal derivation checks; no independent audit, formal verification, toy spectral example, or new quantum diagonalization.",
+  "open": "The result excludes these specified compact-core families as a leading binding mechanism, not the full quantum sectors. No new positive eigenvalue, all-rank solution, or actual spectral exclusion interval is established.",
+  "publication": "Only this attempt; preserve concurrent main changes; use a leased update without a temporary branch. Earlier branch cleanup is not claimed completed."
+}
