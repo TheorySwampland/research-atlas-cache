@@ -2148,5 +2148,303 @@
       "note": "The Buchsbaum-Eisenbud author PDF and DOI are one existing reference. Stacks 0ASL is the sole new record; 0ASU is its precise alternate locator, not a second reference."
     },
     "provenance_integrity_check": "The JSON parses. All 24 pre-existing top-level fields and all historical batch objects are structurally preserved, except the permitted last_updated field and append-only primary_reference extension. Every one of the 24 source-record objects and the first 31 primary-reference objects is unchanged from the exact saved eighth-batch manifest baseline. Final totals are 24 source records and 32 primary references. Four frozen manuscripts cover six distinct pinned source-file URLs and seven distinct external URLs, with 14 resolving local dependency targets counted per manuscript. All reported in-team reviews are complete; external independent mathematical review remains pending. No new mathematical examples, computation outputs, source revision or future publication commit is claimed."
+  },
+  "tenth_batch": {
+    "date": "2026-10-28",
+    "timezone": "Asia/Shanghai",
+    "previous_published_commit": "042bb5a148a190f4d1f36c4ae48af147f4dbe0d5",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/042bb5a148a190f4d1f36c4ae48af147f4dbe0d5",
+    "target_head_at_intake": "a8280b26460ecfacf949439fa66c53cbcd6ff647",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/a8280b26460ecfacf949439fa66c53cbcd6ff647",
+    "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
+    "intake_integrity": {
+      "verified_by": "root",
+      "unchanged_existing_attempt_owned_file_count": 46,
+      "finding": "The root verified all 46 pre-existing attempt-owned files against their recorded Git blobs at tenth-batch intake, without drift. Target main was a8280b26460ecfacf949439fa66c53cbcd6ff647; the preceding attempt publication was 042bb5a148a190f4d1f36c4ae48af147f4dbe0d5. Source main and the source pin remained 8fd695b4692cba500887221f9a827c61d0c0cb93. No future publication commit is predicted.",
+      "provenance_baseline": {
+        "origin": "Exact working output/provenance.json, checked against its record in batch10-baseline.json before editing",
+        "local_saved_copy": "batch10-prior-provenance.json",
+        "git_blob_sha": "5ec20ef585cc5162b064ee76854026cef999da24",
+        "bytes": 215306,
+        "verified_by": "mixed_pencil",
+        "finding": "The saved bytes have the recorded Git blob SHA and size. All 25 historical top-level fields, 24 source records, 32 primary-reference records and historical batch objects are taken from this exact baseline."
+      }
+    },
+    "manuscript": [
+      "work/finite-product-ramification-topology.md",
+      "work/mixed-ramification-polarization-bound.md",
+      "work/mixed-ramification-isotropic-bound.md",
+      "work/cubic-low-jet-tor-obstruction.md"
+    ],
+    "supporting_artifact": [],
+    "research_method": "General proofs, exact symbolic derivations and primary-source reading only. No new mathematical examples, sampled configurations, numerical experiments, arithmetic scripts or experimental datasets were produced. The checks of file hashes, labels, links and JSON preservation are document bookkeeping, not mathematical computations.",
+    "new_source_snapshot_verification": {
+      "new_source_record_count": 0,
+      "preserved_source_record_count": 24,
+      "finding": "No new source file or source revision is introduced. Every historical source_record object is retained unchanged. Uses of existing recorded sources are described in this batch rather than rewriting historical records."
+    },
+    "manuscript_dependency": [
+      {
+        "path": "work/finite-product-ramification-topology.md",
+        "review_status_key": "tenth_batch.review_status.finite_product_ramification_topology",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/canonical-double-cover-cap-topology-bound.md",
+          "work/finite-deck-group.md",
+          "work/isotropic-normal-fiber-budget.md",
+          "work/negative-support-normal-matching-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://arxiv.org/pdf/0903.3481",
+          "https://www.impan.pl/~pragacz/mukai.pdf"
+        ]
+      },
+      {
+        "path": "work/mixed-ramification-polarization-bound.md",
+        "review_status_key": "tenth_batch.review_status.mixed_ramification_polarization_bound",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/canonical-double-cover-cap-topology-bound.md",
+          "work/coble-common-polarization-ordering.md",
+          "work/finite-product-ramification-topology.md",
+          "work/negative-support-normal-matching-budget.md",
+          "work/negative-support-restriction-rank.md",
+          "work/ramification-profile-polarization-reduction.md"
+        ],
+        "additional_local_dependency_locator": "The same-rational-ramification corollary explicitly invokes NR24-NR29 of negative-support-restriction-rank.md; this dependency is cited by equation label rather than a new Markdown hyperlink.",
+        "direct_primary_reference_url": [
+          "https://arxiv.org/pdf/0903.3481",
+          "https://www.impan.pl/~pragacz/mukai.pdf"
+        ]
+      },
+      {
+        "path": "work/mixed-ramification-isotropic-bound.md",
+        "review_status_key": "tenth_batch.review_status.mixed_ramification_isotropic_bound",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md",
+          "research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/canonical-double-cover-cap-topology-bound.md",
+          "work/finite-product-ramification-topology.md",
+          "work/isotropic-normal-fiber-budget.md",
+          "work/negative-support-normal-matching-budget.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf"
+        ]
+      },
+      {
+        "path": "work/cubic-low-jet-tor-obstruction.md",
+        "review_status_key": "tenth_batch.review_status.cubic_low_jet_tor_obstruction",
+        "direct_pinned_source_path": [
+          "research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md"
+        ],
+        "local_dependency_or_companion_link": [
+          "work/cubic-codimension-three-fixed-index.md",
+          "work/cubic-excess-koszul-fixed-index.md",
+          "work/cubic-fixed-section-obstruction.md",
+          "work/cubic-moment-algebra-quotient.md",
+          "work/cubic-numerical-fixed-center-budget.md",
+          "work/cubic-obstruction-kernel.md"
+        ],
+        "direct_primary_reference_url": [
+          "https://stacks.math.columbia.edu/tag/0ASL"
+        ]
+      }
+    ],
+    "review_status": {
+      "finite_product_ramification_topology": {
+        "scope": "Two actual canonical K3 double covers of possibly different smooth projective rational surfaces, with their actual transported markings. Initial caps are split canonical-bundle caps with zero, one or several disjoint branch-transverse (-1)-curves contracted and their ambient nodes resolved. Arbitrary further ordinary smooth connected boundary-curve blowups and source-class links are allowed. Hodge statements assume actual inverse-normal matching and the source semistable smoothing with smooth total space and strict smooth projective Calabi-Yau general fiber. Ramification classes, actual ramification divisors and endpoint restriction images need not agree.",
+        "new_cap_and_fixed_intersection_conclusion": "The initial data remain N=2R, b2=rho(Y)+1, b3=0 and I=pi^*H2(Y,Q), independently of the number of disjoint original nodes. If the deck product is nonidentity and finite order, its symplectic fixed locus has at most eight points. Simultaneous finite-group linearization proves transverse intersections of the two ramification divisors, not merely finite intersection support. There are no shared components and R_minus*R_plus<=8.",
+        "new_nef_and_reference_divisor_conclusion": "An effective reference divisor D0 has a coordinatewise maximal nef subdivisor P and a rational negative-definite remainder N, with PN=0; the proof uses the compact coefficient polytope and a Perron-vector contradiction. In the K3 case the negative matrix is ADE and a denominator q<=2^19 clears P. For integral nef-big H of square d>=2 and B=H*D0, every effective integral D numerically equivalent to D0 has mass(D)+genus(D)<=K0+92B+B^2/(2d), where K0 retains D0's original H-null coefficient mass. This allows new actual support and does not presume that the reference positive-degree part is nef.",
+        "new_uniform_and_mixed_conclusion": "For finite deck product the Hodge sum is <15000000. With distinct involutions and the sum of positive-genus ramification components big, the explicit estimate is 12338<12500. Otherwise P^2<=64 and each negative ADE block has at most nine vertices; lcm(1,...,10)=2520 clears all block denominators, giving 14837858<15000000. Equal involutions reduce to the earlier 6200 theorem. Without finite product, the off-diagonal mixed intersection J gives the general bound 66+(92*2^19+1/2)*(288+8J).",
+        "source_boundary": "The arbitrary-link effective normal defect, topology budget, restriction surjectivity and chain cohomology remain inherited source inputs. FT14 supplies the existing inverse-Cartan row constant 170; FT40-41 enter only restriction and chain formulas. No source separate Fano boundedness theorem, MMP choice or bounded-family theorem is imported.",
+        "in_team_review_at_recording": "The root authored and checked FP1-FP29 and froze the final manuscript. mixed_pencil independently reviewed FP6-FP12 and FP24-FP29, including multi-node geometry, cap/rank cancellation, fixed-locus transversality, all substituted constants and the blockwise denominator bound, reporting no gap. trivial_pencil independently reviewed FP13-FP23 and FP27-FP29, as well as FP6-FP9: maximal nef construction, Perron negativity, Cartan denominators, reference-root norm, integral genus estimate, isotropic/big alternatives and final constants; no gap was found.",
+        "independent_review_boundary": "The finite-product hypothesis is not proved for arbitrary normally matched canonical-cap paths. The mixed-intersection estimate does not construct an unbounded sequence or realize every effective divisor as defects. Arbitrary initial caps need not have the stated initial Betti and restriction data. No universal Calabi-Yau degeneration is established, and imported source statements and complete new results remain pending external independent mathematical review."
+      },
+      "mixed_ramification_polarization_bound": {
+        "scope": "The same zero-or-several-node canonical-cap class, arbitrary ordinary smooth connected boundary-curve repairs and source-class links, with actual inverse-normal matching and one actual ample rational divisor on the whole path. The additional hypothesis is equality D=2R_minus+2R_plus as actual effective divisors on the marked K3, not just numerical equality. No equal quotient, equal ramification class, chosen MMP or nefness of the contracted base anticanonical class is assumed. The finite-group conclusion does not require a smoothing.",
+        "new_actual_ample_conclusion": "Actual strict exceptional fibers force every chronological total-transform blowup coefficient to be positive and strictly decreasing for repeated centers. The infinity section, disjoint node fibers and general lines in the original node planes show that the pushed-down restriction Xi has the form aR+sum x_j*C_j+B, with a,x_j>0 and B nef-big, without asserting that the pushed-down ambient divisor is ample. These tests remain valid for arbitrary intersecting center curves, including a center equal to an original node curve. An own ramification component with at most two occurrences has total polarization cost lambda<a, by its contact-two fiber.",
+        "new_common_big_class_conclusion": "The source transport identity retains the term 2L*R_minus. Exact cycle equality makes exclusive ramification coefficients satisfy f_Q>-a_minus on minus-only primes and f_Q<a_plus on plus-only primes; shared-prime coefficients can be increased on both sides. This constructs a rational big class K fixed by both deck involutions. K3 Riemann-Roch writes a multiple of K as ample plus effective; Hodge index bounds the orbit of the ample class and its finite polarized stabilizer gives a finite full stabilizer of K. Thus the deck group is finite of order at most sixteen. Distinct involutions have disjoint component sets and transverse mixed intersection at most eight.",
+        "new_exact_cycle_topology_conclusion": "Independently of the finite-group proof, exact cycle equality and the fixed-locus count give mass(D)+genus(D)<=48. Under the source smoothing, the Hodge sum is <=70-|rho(Y_minus)-rho(Y_plus)|<=70. This is distinct from the companion 15000000 bound, which allows any effective integral representative numerically equivalent to the normal sum. Negative-definite ramification support makes exact cycle equality automatic. If both ramification divisors are the same nonempty union of q disjoint rational curves, actual common ampleness forces the two involutions themselves to coincide; the existing exact-rank result gives h21=11-q and h11<=11+5q, including Coble h21=10 and h11<=16.",
+        "in_team_review_at_recording": "mixed_pencil authored and froze MP1-MP32. The root independently read the complete manuscript and checked the arbitrary-center positivity, node-plane tests, exclusive coefficient bounds, signed transport, big stabilizer proof, exact-cycle 70 bound and same-rational-ramification rank corollary, reporting no gap. trivial_pencil independently checked MP10-MP16, MP19-MP22 and MP23-MP25, including the possibility that one side's node curve belongs to the other ramification divisor, and reported no gap.",
+        "independent_review_boundary": "Numerical normal matching alone does not imply the exact correction cycle. New support or different coefficients can prevent the common-big-class construction, so finite deck product is not proved for all actual paths. The theorem neither constructs a common polarization nor asserts a smoothing. Its source-relative geometry and smoothing corollaries remain pending external independent mathematical review."
+      },
+      "mixed_ramification_isotropic_bound": {
+        "scope": "The same zero-or-several-node canonical-cover caps, ordinary smooth boundary-curve repairs, source-class links and actual inverse-normal matching. There is a primitive nef integral F with F^2=0 and F*R_minus=F*R_plus=0. Equality of ramification classes, preservation of F by either deck involution, finiteness of the deck group and equality of restriction images are not required. Hodge claims additionally assume the specified source semistable smoothing.",
+        "new_vertical_and_extraction_conclusion": "Each reduced vertical ramification component is rational or an entire smooth elliptic fiber. The rational counts satisfy q_i<=10 and r_i=10+q_i. An elliptic component, or q_i=10, forces that side to preserve F and act nontrivially on its base. A reducible fiber fully covered by the two ramification supports has no shared component and has a bipartite intersection graph. Its coefficients in D0 are all two; exact scheme-multiplicity floors determine which whole fibers can be extracted and retain the fixed rational remainder.",
+        "new_euler_and_topology_conclusion": "Every effective integral representative is D=Z_fix+sum k_t*T_t with fixed integer M=sum k_t and K=mass(Z_fix). Uniformly A+33*G_eff<=K+34M<=612. In the only remaining rational regime q_minus,q_plus<=9, one has K<=36-2M. If c is the maximum fiber scheme mass, the same-pencil Euler sum 24 gives M<=24-e(T)+k_T^0 for a fiber attaining c. Symbolic Kodaira-family inequalities yield (c-2)M<=392 and mass(D)+genus(D)<=428. Therefore h11+h21<=450, h11<=448 and h21<=20. Elliptic and q_i=10 cases have smaller bounds. The coefficient 612 in the weighted A+33G budget is not replaced by 428.",
+        "new_semidefinite_and_polarization_conclusion": "Negative-semidefinite ramification support automatically enters the theorem: the negative-definite case has unique effective correction and Hodge sum<=62; otherwise a positive primitive support kernel supplies the common genus-one fiber class. If an actual common ample divisor exists, its two endpoint restrictions satisfy F*H_plus=F*H_minus. This is an identity for the given polarization, not a construction of ampleness.",
+        "in_team_review_at_recording": "trivial_pencil authored, reread and froze MI1-MI36. The root independently read and checked the whole manuscript and reported no gap. mixed_pencil read the complete text for provenance and independently checked MI14-MI17 and MI25-MI32: the two-color extraction rule, exact fixed mass, distinction between original and movable fiber positions, Euler expenditure, symbolic Kodaira inequalities, 428/450 and individual 448/20 bounds; no gap was found. The final clarification explicitly records b1(B)=b3(B)=0 for the rational base, with no changed mathematical conclusion.",
+        "primary_reference_check": "The author reused Huybrechts Chapter 2 Proposition 3.10 and Chapter 11 Proposition 1.6, Corollary 1.7 and Theorem 1.9 at their recorded locators. For this batch the author freshly read official indexed PDF text at printed p.213, Remark 1.12 equation (1.1), verifying the singular-fiber Euler sum 24. Direct PDF open timed out. This is recorded as official indexed-text retrieval, not a fresh complete PDF or whole-book audit.",
+        "independent_review_boundary": "The result controls every effective integral correction representative under common verticality, but does not realize such divisors as defects or produce common ampleness or a smoothing. No arbitrary pair of ramification divisors is assumed to have semidefinite support. No reduction of all Calabi-Yau threefolds to this cap/pencil class is proved. Imported sources and the complete conditional theorem remain pending external independent mathematical review."
+      },
+      "cubic_low_jet_tor_obstruction": {
+        "scope": "The actual full minimum-selector cubic setting, with xi in ker(c3), primary obstruction zero and tau=V-3r+9 nonzero. The exact polynomial tuple is only a candidate before integration is separately assumed. Candidate local module and jet calculations do not presume Cohen-Macaulayness or Gorensteinness. Actual four-dimensional Gorenstein structure, integer local indices, their sum and the exact active-center count are used only under integration. The full third obstruction is retained.",
+        "new_double_center_conclusion": "The full quadratic initial relation space is the image of Hessians of constant row combinations with zero first jet, restricted to the complete coupled Jacobian tangent space. For a center with total embedding dimension eight, one invariant tangent direction and H=C[[z]]/(z^2), zero-axis quadratic spaces W_j give cubic multiplication ranks r_j modulo J1*Q. With torsion generator counts q_j and row capacities U_j, u_j<=q_j<=U_j and q_j+r_j<=b_j<=2q_j. A saturated rank r_j=U_j forces the character block to be free over H, with b_j=2U_j. Relevant-block saturation gives a necessary exact even local index. All signed numerator intervals retain the required divisibility by three.",
+        "new_longer_factor_conclusion": "For H=C[[z]]/(z^ell), the top-power rank in the actual finite quotient P/(JI+m^(ell+2)) detects length-ell cyclic summands. The denominator requires the actual equation jets through order ell; it is not replaced by a quadratic product space for ell>2. Mixed invariant-normal quadratic derivatives supply a quotient of T_j onto rho_j copies of C[[z]]/(z^(ell-1)). Hilbert layers combine these as b_j>=q_j+(ell-2)*max(rho_j,r_j_top)+r_j_top, avoiding double counting. Invariant zero-axis lifts must be actual when ell>2.",
+        "new_row_and_global_conclusion": "The exact source septic/octic counts, row Jacobian ranks and actual low-degree equation counts give finite upper capacities, without replacing them by minimal local equation numbers. A separate reduced embedding-dimension-eight screen bounds its signed local index from raw equation capacities and finite Tor duality, without computing first syzygies or assuming a height-four Betti bound. Finite integer local sets combine in a Laurent polynomial whose u^(k+1)*v^tau coefficient must be positive; this keeps both the signed total trace and the exact number of nonzero-index centers. The local screens cover all exceptional types when every center has total embedding dimension at most eight.",
+        "direct_source_check": "The author freshly read local pinned weighted-francia-top-resolution-strand.md lines 1-95, especially equations (3)-(5), for equation cutoff eight, e7=mu*w and e8=binom(w+1,2). This is reuse of the unchanged existing snapshot, not a new source record. No new formula for the remaining primitive equation counts is assumed. The root separately reread the same pinned source equations (1)-(13), checking (3) and (5) against LJ2/LJ28; the accepted-source external-review boundary remains unchanged.",
+        "in_team_review_at_recording": "cubic_fixed_sections authored, checked and froze LJ1-LJ38. The root independently read the full manuscript and found no core gap. mixed_pencil read the complete text and independently reviewed LJ4-LJ15, LJ20-LJ27 and LJ31-LJ34: minimal Hessian space, double-axis lifts and rank direction, higher finite-jet denominator, normal-derivative quotient, Hilbert-layer maximum, reduced character sign and signed/active coefficient test. Two purely typographical TeX errors were found during that reading and corrected by the author before freeze; no mathematical conclusion changed.",
+        "primary_reference_check": "The author freshly reopened official Stacks Section 15.126, tag 0ASL, and used Lemma 15.126.3 for cyclic decomposition and Lemma 15.126.8 for free/torsion splitting. Both locators belong to the existing historical reference; no primary-reference object is added or rewritten.",
+        "independent_review_boundary": "The available source data do not force saturation of the jet ranks or place every signed local set within the length range. A nonempty set, a compatible Laurent coefficient or permissible local characters do not prove integration. Unspecified higher noninvariant tangent dimensions remain outside these screens. No actual nonzero integrated direction, uniform height-four Betti bound, absolute selector volume bound or unrestricted Calabi-Yau Hodge bound is obtained. External independent review remains pending."
+      }
+    },
+    "batch_review_state": {
+      "root_core_review": "The root completed the proof and self-check of FP1-FP29 and independently read the entire frozen MP1-MP32, MI1-MI36 and LJ1-LJ38 manuscripts. All four are frozen after the reported author and in-team reviews. No core gap was identified. Actual effective-cycle equality, common verticality, finite-product and actual-integration hypotheses remain separate.",
+      "completed_targeted_team_review": [
+        "mixed_pencil: FP6-FP12 and FP24-FP29, including zero/multiple-node cap data, residual-rank cancellation, shared-component diagonal accounting, finite-group transversality and all constants; no gap identified.",
+        "trivial_pencil: FP6-FP9, FP13-FP23 and FP27-FP29, including the nef coefficient polytope, Perron-vector negativity, ADE denominators, reference-root norm, integral genus bound, isotropic/big alternatives and final common denominator; no gap identified.",
+        "root: complete MP1-MP32, including arbitrary-center actual ampleness tests, the signed common-big-class construction, its finite stabilizer and the exact-cycle 70 and same-rational-ramification consequences; no gap identified.",
+        "trivial_pencil: MP10-MP16, MP19-MP22 and MP23-MP25, including arbitrary intersecting centers, node-curve centers, exclusive cost bounds, shared coefficients and the big-class stabilizer; no gap identified.",
+        "root: complete MI1-MI36, including vertical component structure, scheme-fiber extraction, two-color graph, Euler expenditure and all uniform bounds; no gap identified.",
+        "mixed_pencil: MI14-MI17 and MI25-MI32, including fixed-versus-moving fiber bookkeeping, the two Kodaira-family quadratic identities, and 428/450/448/20; no gap identified.",
+        "root: complete LJ1-LJ38, retaining candidate-versus-integration distinctions, the finite top-power jet module, signed reduced and nonreduced screens, and the active-center coefficient test; no core gap identified.",
+        "mixed_pencil: LJ4-LJ15, LJ20-LJ27 and LJ31-LJ34, including genuine zero-axis lifts, rank direction, normal-derivative quotient, layer combination, character sign and finite signed activity; no core gap identified after two author-corrected TeX typos.",
+        "mixed_pencil: checked the tenth-batch natural-cycle and finite-product result summaries against MP and FP. The exact-cycle 70 bound and numerical-cycle finite-product 15000000 bound remain distinct; the sharper positive-genus branch is explicitly limited to distinct involutions.",
+        "mixed_pencil: final ATTEMPT status, all four new entry rows and next-step scope, plus result top conclusions 16-19, agree with the frozen manuscripts. Canonical-cap/source-smoothing assumptions, exact-cycle 70, numerical-cycle finite-product 15000000, vertical 450 and e8/t1/double-factor scope remain distinct.",
+        "trivial_pencil: reviewed the new MI result summary. The root incorporated the reported scope clarifications, including the all-rational hypothesis for the 198 subcase, the nondefinite condition when semidefinite support supplies a pencil, and the prescribed cap/smoothing framework.",
+        "cubic_fixed_sections: reviewed the new LJ result summary and entry. The root incorporated the reported missing plus sign, rho_0=0, equivariant character twist and embedding-dimension-eight scope clarifications."
+      ],
+      "targeted_team_review_in_progress": [],
+      "primary_reference_check": "The root freshly opened Mukai Basic Observation 3.4 at printed p.4 and verified the finite-order symplectic fixed-point formula, its finite locus and the bound of eight, rather than only reusing the automorphism-order statement. Artebani-Sarti-Taki Theorem 3.1 is reused from the previously checked printed p.10, without claiming a new classification proof. The MI author freshly retrieved Huybrechts's official indexed printed p.213 for the Euler sum 24, with direct PDF timeout recorded. The LJ author freshly opened official Stacks 0ASL for its two PID lemmas. The root reread pinned link transport (20)-(22), and the LJ author reread the pinned weighted strand (3)-(5). No new source snapshot or primary-reference object is introduced. The root also directly reread pinned weighted-francia-top-resolution-strand.md equations (1)-(13), especially (3) and (5), and confirmed the cutoff-eight, septic and octic counts used in LJ2/LJ28; this does not claim a new independent proof of the accepted source strand.",
+      "status_boundary": "Completed items are in-team mathematical reviews and document checks, not an external audit or a formal proof. All inherited source conclusions and complete new results retain the external independent-review boundary."
+    },
+    "reused_primary_reference_usage": [
+      {
+        "url": "https://www.impan.pl/~pragacz/mukai.pdf",
+        "manuscript": [
+          "work/finite-product-ramification-topology.md",
+          "work/mixed-ramification-polarization-bound.md"
+        ],
+        "locator": "Basic Observation 3.4, printed p.4.",
+        "use": "A nonidentity finite-order symplectic automorphism has order two through eight and finite fixed locus of size 24/(n*product_(p|n)(1+1/p))<=8. The transverse-intersection conclusion is proved separately by simultaneous finite-group linearization. The root freshly opened the primary PDF for this use."
+      },
+      {
+        "url": "https://arxiv.org/pdf/0903.3481",
+        "manuscript": [
+          "work/finite-product-ramification-topology.md",
+          "work/mixed-ramification-polarization-bound.md"
+        ],
+        "locator": "Artebani-Sarti-Taki, Theorem 3.1, printed p.10.",
+        "use": "The fixed-locus types give genus<=10 and genus plus rational-component count<=11. These imply per-side positive diagonal sum<=18, mass<=11 and mass plus normalization genus<=12. The reference is reused at its previously checked locator, not treated as cap existence, actual matching or smoothing."
+      },
+      {
+        "url": "https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf",
+        "manuscript": [
+          "work/mixed-ramification-isotropic-bound.md"
+        ],
+        "locator": "Chapter 2 Proposition 3.10, printed p.32; Chapter 11 Proposition 1.6 and Corollary 1.7, pp.209-210; Theorem 1.9 and its Kodaira table, pp.211-212; Remark 1.12 equation (1.1), p.213.",
+        "use": "Primitive genus-one pencils, connected scheme fibers, fiber intersection kernels and multiplicity/Euler tables are reused. The new same-pencil refinement uses sum of singular-fiber Euler numbers equal to 24. The author freshly read official indexed PDF text for the p.213 identity; direct PDF open timed out, so no fresh full-book audit is claimed."
+      },
+      {
+        "url": "https://stacks.math.columbia.edu/tag/0ASL",
+        "manuscript": [
+          "work/cubic-low-jet-tor-obstruction.md"
+        ],
+        "locator": "Section 15.126, Lemma 15.126.3 and Lemma 15.126.8.",
+        "use": "Finite torsion modules over C[[z]] decompose into cyclic summands, and the invariant free summand splits off. The new jet ranks, derivative quotient and signed finite-assignment tests are proved in the manuscript. The author freshly reopened this existing primary source."
+      }
+    ],
+    "companion_closure": {
+      "geometry": "The same cap data extend the preceding equal-class 6200 result to zero or several disjoint original nodes. Finite deck product controls all effective integral correction representatives via mixed intersection and the reference-divisor norm. Actual exact correction cycle gives its own direct 70 topology bound and, with one actual common ample divisor, forces a finite deck group. Common verticality instead controls arbitrary representatives by the same-pencil scheme-fiber and Euler budget, giving 450 without a group or equal-class hypothesis.",
+      "weighted": "Full equation jets now constrain the first previously uncontrolled one-variable torsion character lengths and sometimes determine the exact index. A separate reduced row-count screen and a finite Laurent coefficient keep both signed trace and active-center number. These remain necessary candidate tests, with actual local index interpretations only under integration."
+    },
+    "original_problem_status": "Unresolved. The new absolute estimates concern explicitly defined canonical-cap classes under finite deck product, exact actual correction cycle, or common verticality, plus the source smoothing framework. No universal geometric reduction of all strict projective Calabi-Yau threefolds is established. Infinite product with a different actual correction representative and more general initial caps remain outside the new uniform bounds. The weighted direction still lacks a general forced exclusion or an actual nonzero integrated direction and an absolute selector-volume bound.",
+    "artifact_and_provenance_check": {
+      "no_new_mathematical_computation": "No new mathematical examples, sampled configurations, numerical experiments, arithmetic scripts or experimental outputs. Only proof review, primary reading and document hashes/labels/links/JSON preservation were checked.",
+      "artifact_structure_status": "All four manuscripts are frozen after the reported author and in-team reviews. The final structural check found consecutive unique equation labels, balanced display and inline TeX delimiters, no control-character damage or trailing whitespace, resolving local dependencies, fully pinned source-file citations and complete external reference coverage. These are document checks, not formal verification or mathematical experiments.",
+      "historical_preservation_check": "All 25 historical top-level fields, all 24 source_record objects, all 32 primary_reference objects and all historical batch objects are preserved structurally unchanged. Only the permitted last_updated field may be refreshed; it already has the current date. A tenth_batch object is appended, and no future publication commit is inserted.",
+      "artifact_structure_check": {
+        "manuscript": [
+          {
+            "path": "work/finite-product-ramification-topology.md",
+            "bytes": 22660,
+            "lines": 389,
+            "equation_label_count": 29,
+            "equation_label_range": [
+              "FP1",
+              "FP29"
+            ],
+            "git_blob_sha": "9d9d87b93cf615668465968b3d524a24bf31ca22",
+            "sha256": "2063287b45a2ed21a9022f3c97535760db65856d377c758c49035f910e22c89a"
+          },
+          {
+            "path": "work/mixed-ramification-polarization-bound.md",
+            "bytes": 21630,
+            "lines": 356,
+            "equation_label_count": 32,
+            "equation_label_range": [
+              "MP1",
+              "MP32"
+            ],
+            "git_blob_sha": "c76f1fb7fe633a319991ed4f5584667aacffb499",
+            "sha256": "40195e437b36a50e5ca6ba185eba940c2bde9be424e00e14980e15add4dd9e8a"
+          },
+          {
+            "path": "work/mixed-ramification-isotropic-bound.md",
+            "bytes": 23479,
+            "lines": 426,
+            "equation_label_count": 36,
+            "equation_label_range": [
+              "MI1",
+              "MI36"
+            ],
+            "git_blob_sha": "8a1f3723e6506059e9c80cb143e90cd87c140da8",
+            "sha256": "5150e636df5a4eda7af510d4e728e57e00ca8544aa8a93648f134a4a62b36ecd"
+          },
+          {
+            "path": "work/cubic-low-jet-tor-obstruction.md",
+            "bytes": 29159,
+            "lines": 494,
+            "equation_label_count": 38,
+            "equation_label_range": [
+              "LJ1",
+              "LJ38"
+            ],
+            "git_blob_sha": "45eda9c7d3ee076f074264981ed51a0b70a0f933",
+            "sha256": "0116f4c79a8af81fa95167a42bc6cc972bc494aa1055ff034415b0f05a89e3b0"
+          }
+        ],
+        "duplicate_equation_labels_within_each_manuscript": [],
+        "consecutive_equation_labels": true,
+        "balanced_display_and_inline_delimiters": true,
+        "unexpected_control_character": [],
+        "unique_local_link_target_count_by_manuscript": {
+          "work/finite-product-ramification-topology.md": 4,
+          "work/mixed-ramification-polarization-bound.md": 5,
+          "work/mixed-ramification-isotropic-bound.md": 4,
+          "work/cubic-low-jet-tor-obstruction.md": 6
+        },
+        "missing_local_link": [],
+        "trailing_whitespace": []
+      }
+    },
+    "fixed_source_link_coverage": {
+      "unique_direct_source_file_count": 5,
+      "all_covered_by_source_record": true,
+      "all_source_file_links_pinned": true,
+      "source_commit": "8fd695b4692cba500887221f9a827c61d0c0cb93"
+    },
+    "primary_reference_link_coverage": {
+      "unique_direct_external_url_count": 4,
+      "all_covered_by_primary_reference_or_alternate_url": true,
+      "new_primary_reference_count": 0,
+      "preserved_primary_reference_count": 32,
+      "note": "Mukai, Artebani-Sarti-Taki, Huybrechts and Stacks 0ASL are all pre-existing primary records. New locators or batch-specific uses are recorded here without changing any historical object."
+    },
+    "provenance_integrity_check": "The JSON parses. All 25 pre-existing top-level fields, every historical batch object, all 24 source_record objects and all 32 primary_reference objects are structurally unchanged from the exact saved ninth-batch baseline; last_updated already has the current date. A tenth_batch object is appended, with no new source snapshot, primary record, mathematical example or future publication commit. Four frozen manuscripts cover five distinct pinned source-file URLs and four distinct external URLs; 19 unique local hyperlink targets counted per manuscript resolve, as does the additionally equation-cited NR dependency. Reported in-team reviews are complete, while external independent mathematical review remains pending."
   }
 }
