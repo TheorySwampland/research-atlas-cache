@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-28",
+  "timezone": "Asia/Shanghai",
+  "cache_batch": 5,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "previous_cache_batch_commit": "b75706edfd24015461bc140dfbe498524b037dce",
+  "target_start_commit": "05229b6b25db892fa866f907cd1c15c2a980a39c",
+  "target_base_commit": "29c46c1fee123aade799faf28af8778f3f232bc3",
+  "prior_attempt_blob": "02e35626656ff317b19c7b5593d6db51dbf33f4b",
+  "source_files": [
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md",
+      "blob_sha": "6c5ee0523e81c297391e61ca5a2807e34e7f3a64",
+      "use": "Frozen compact preparation, sharpened first-order charge budget, support, complete Gram, uniform weak-source admission, central-source tail."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md",
+      "blob_sha": "e03433c822e7b99eb0b761d8911915e80fec599a",
+      "use": "Full physical source-response comparison, uniform on the original energy band."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su3-complete-singleton-radiation.md",
+      "blob_sha": "77b3b3f15ac23972a1c02bb4e2da6d77bc23f761",
+      "use": "Isometric Cartan intertwiner; no quantitative convergence or scattering completeness."
+    }
+  ],
+  "previous_cache_reference": {
+    "path": "work/physical-comparison-leakage.md",
+    "blob_sha": "f289fcb36febff89eae3bdc07eebc1b40a5ee37a",
+    "use": "Interpretation of the full comparison and the retained point-spectrum obstruction."
+  },
+  "external_background": {
+    "author": "Matthew J. Colbrook",
+    "title": "Computing Spectral Measures and Spectral Types",
+    "publication_date": "2021-04-11",
+    "doi": "10.1007/s00220-021-04072-4",
+    "url": "https://link.springer.com/article/10.1007/s00220-021-04072-4",
+    "use": "Standard Poisson-kernel spectral-calculus background; the needed identity is proved directly in the new note."
+  },
+  "verification": {
+    "script": "script/check-energy-selection.py",
+    "output": "output/energy-selection-certificate.json",
+    "execution": "UV_CACHE_DIR=/tmp/bfss-0069-uv-cache uv run --offline python script/check-energy-selection.py",
+    "executed_script_git_blob": "2b636f87c523a6daf7483d6aa9a1a08c030a4589",
+    "executed_output_git_blob": "c4e0722b5ead1013171de251fc2e93667addcff1",
+    "bfss_resolvent_computed": false,
+    "good_energy_or_basis_numerically_located": false,
+    "inherited_physics_independently_audited": false
+  },
+  "evidence_policy": "The full-response theorem is conditional on the three named physical source constructions. It selects energies and coefficient directions and does not bound the prior full fixed packet space at every energy. No higher-rank eigenvalue, absence theorem, full source-complement bound, or core-tail nonzero margin is claimed."
+}
