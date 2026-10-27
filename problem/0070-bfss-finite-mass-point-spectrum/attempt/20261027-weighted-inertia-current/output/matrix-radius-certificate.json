@@ -1,0 +1,148 @@
+{
+  "arithmetic": "Python standard-library fractions.Fraction only",
+  "check_count": 29,
+  "checks": {
+    "all_rank_entropy_calibration_derivative_at400": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "all_rank_entropy_calibration_slack_at400": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "asymptotic_entropy_lower": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "358/25"
+    },
+    "cube_root_lower_at4": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "current_logarithm_power_one_third": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "1/3"
+    },
+    "current_low_power_minus3": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-3/1"
+    },
+    "e_greater_than_2": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "e_less_than_3": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "five_over_sqrt2_less_than_four_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "fourier_integrability_excess_is_increasing": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "fourier_integrability_threshold_at_36": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "0/1"
+    },
+    "intrinsic_relation_observer_gain": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "9/8"
+    },
+    "log24_less_than4": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log2_greater_than_69_over_100": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log2_less_than_7_over_10": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log37_less_than_181_over_50": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log400_less_than6": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "log_8_over_3_less_than_983_over_1000": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "observer_cost_less_than_103_over_8": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "one_over_sqrt2_less_than_three_quarters_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "original_source_residual_power_minus_ten_thirds": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "-10/3"
+    },
+    "pi_upper_less_than_4": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "prefactor_constant_upper": {
+      "comparison": "exact Fraction equality",
+      "passed": true,
+      "value": "111/5"
+    },
+    "small_ball_coefficient_less_than_4_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "sqrt2_less_than_17_over_12_squared": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "target_net_coefficient_less_than_37": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "two_alpha_beta_less_than_one_for_n_ge4": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "two_log_n_comparison_derivative_at400": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    },
+    "two_log_n_upper_at400": {
+      "comparison": "strictly positive exact Fraction",
+      "passed": true
+    }
+  },
+  "classical_input": "pi < 22/7",
+  "exact_constants": {
+    "all_rank_entropy_calibration_slack_at400": "255759/5",
+    "asymptotic_entropy_lower": "358/25",
+    "certified_all_rank_entropy": "14",
+    "compact_response_condition_upper": "1181/1764",
+    "delta": "1/67108864",
+    "observer_cost_upper": "77207/6000",
+    "observer_gain": "9/8",
+    "small_ball_coefficient": "4",
+    "volume_base": "37*delta",
+    "volume_prefactor": "24*N^2/delta"
+  },
+  "rank_ranges": {
+    "displayed_actual_observation_and_current_calibration": "N >= 400",
+    "gaussian_small_ball_and_geometric_volume": "N >= 36"
+  },
+  "scope": "Checks scalar constants and powers only. Does not certify the analytical Fourier proof or prove any BFSS point-spectrum claim.",
+  "status": "passed"
+}

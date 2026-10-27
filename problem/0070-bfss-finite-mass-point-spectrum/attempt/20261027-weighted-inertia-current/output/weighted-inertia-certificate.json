@@ -1,0 +1,254 @@
+{
+  "status": "PASS",
+  "certificate": "weighted-full-inertia-exact-algebra-v1",
+  "arithmetic": "fractions.Fraction; no floating point; no numerical rank sampling",
+  "source_pin": "104716666422a5bb310d009b335baf713fea58a5",
+  "predecessor_pin": "4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e",
+  "scope": "Exact algebra and constants only; analytic statements are proved in the companion notes.",
+  "checks_count": 25,
+  "checks": [
+    {
+      "name": "weighted_path_coefficient",
+      "status": "PASS",
+      "statement": "sum_{a<=j<b}(b-a) = N*j*(N-j)/2",
+      "residual_coefficients": {}
+    },
+    {
+      "name": "root_cut_normalization",
+      "status": "PASS",
+      "statement": "g/N >= (2*eta_A^2/N^2)*2, hence f_all^2 <= N*g/4",
+      "path_constant": "2",
+      "cut_constant": "1/4"
+    },
+    {
+      "name": "tail_matching",
+      "status": "PASS",
+      "statement": "(4 - (9/2)*beta_N)*(2*N-2) = beta_N",
+      "residual_coefficients": {}
+    },
+    {
+      "name": "positive_low_tail_power",
+      "status": "PASS",
+      "statement": "4 - (9/2)*beta_N = 4/(9*N-8) > 0",
+      "residual_coefficients": {}
+    },
+    {
+      "name": "beta_denominator",
+      "status": "PASS",
+      "statement": "9*N-8 > 0",
+      "domain": "N >= 3; u = N - 3 >= 0",
+      "shifted_coefficients": {
+        "u^0": "19",
+        "u^1": "9"
+      }
+    },
+    {
+      "name": "beta_lower_endpoint",
+      "status": "PASS",
+      "statement": "beta_N >= 16/19",
+      "domain": "N >= 3; u = N - 3 >= 0",
+      "shifted_coefficients": {
+        "u^1": "8"
+      }
+    },
+    {
+      "name": "beta_upper_endpoint",
+      "status": "PASS",
+      "statement": "beta_N < 8/9",
+      "domain": "N >= 3; u = N - 3 >= 0",
+      "shifted_coefficients": {
+        "u^0": "8"
+      }
+    },
+    {
+      "name": "all_nontrivial_profiles_included",
+      "status": "PASS",
+      "statement": "q_min = 2*N-2 >= N = theta*N^2 for theta=1/N",
+      "domain": "N >= 3; u = N - 3 >= 0",
+      "shifted_coefficients": {
+        "u^0": "1",
+        "u^1": "1"
+      }
+    },
+    {
+      "name": "unweighted_gamma",
+      "status": "PASS",
+      "eta_powers": {
+        "2": "-6",
+        "N": "-5/8",
+        "rho": "-3/4"
+      },
+      "gamma_powers": {
+        "2": "-10",
+        "N": "-9/4",
+        "rho": "-3/2"
+      },
+      "identity": "Gamma = 4*eta^2/N"
+    },
+    {
+      "name": "weighted_gamma",
+      "status": "PASS",
+      "eta_powers": {
+        "2": "-8",
+        "N": "-5/8",
+        "rho": "-3/2"
+      },
+      "gamma_powers": {
+        "2": "-14",
+        "N": "-9/4",
+        "rho": "-3"
+      },
+      "identity": "Gamma = 4*eta^2/N"
+    },
+    {
+      "name": "annular_width_comparison",
+      "status": "PASS",
+      "statement": "(2^-8 * 2^(3/2))^2 < (2^-6)^2",
+      "left": "1/8192",
+      "right": "1/4096"
+    },
+    {
+      "name": "profile_base_constant",
+      "status": "PASS",
+      "assumptions": [
+        "pi < 4",
+        "e < 3",
+        "sqrt(2) < 3/2"
+      ],
+      "net_bound": "1+64*pi < 2^9",
+      "K_squared_upper_bound": "147/16",
+      "K_bound": "sqrt(e*(1+32*sqrt(2)))/4 < 4",
+      "total_base_bound": "2^-21",
+      "N_power": "5+8*(-5/8)=0"
+    },
+    {
+      "name": "profile_count",
+      "status": "PASS",
+      "statement": "4*2^(N-1)*(2^-21)^(2*N-2) = 2^(43-41*N)",
+      "residual_coefficients": {}
+    },
+    {
+      "name": "weighted_radius_power",
+      "status": "PASS",
+      "statement": "R^(-2*q_min) = R^(-4*(N-1))",
+      "residual_coefficients": {}
+    },
+    {
+      "name": "weighted_radius_summability",
+      "status": "PASS",
+      "statement": "R^2*R^(-4*(N-1)) <= 1 for R>=1",
+      "domain": "N >= 3; u = N - 3 >= 0",
+      "shifted_coefficients": {
+        "u^0": "6",
+        "u^1": "4"
+      }
+    },
+    {
+      "name": "weighted_exponential_debit",
+      "status": "PASS",
+      "statement": "8*2^(43-41*N) <= 2^(-20*N)",
+      "domain": "N >= 3; u = N - 3 >= 0",
+      "shifted_coefficients": {
+        "u^0": "17",
+        "u^1": "21"
+      }
+    },
+    {
+      "name": "unweighted_exponential_debit",
+      "status": "PASS",
+      "statement": "4*2^(43-41*N) <= 2^(-20*N)",
+      "domain": "N >= 3; u = N - 3 >= 0",
+      "shifted_coefficients": {
+        "u^0": "18",
+        "u^1": "21"
+      }
+    },
+    {
+      "name": "IMS_and_geometric_series",
+      "status": "PASS",
+      "annular_gradient_coefficient": "1/4",
+      "weighted_energy_coefficient": "8",
+      "weighted_defect": "2*pi^2/((log 2)^2*d^2)",
+      "unweighted_energy_coefficient": "4",
+      "unweighted_defect": "pi^2/(7*d^2)",
+      "geometric_series": {
+        "sum 2^-k": "2",
+        "sum 2^(-3*k)": "8/7"
+      }
+    },
+    {
+      "name": "layer_cake_coefficients",
+      "status": "PASS",
+      "beta_min": "16/19",
+      "half_power_excess": "19/13",
+      "half_power_full_bad_weight": "32/13",
+      "three_quarter_power_excess": "57/7",
+      "monotonicity": "p/(beta-p) and beta/(beta-p) decrease with beta for beta>p>0"
+    },
+    {
+      "name": "dimension_lower_bound",
+      "status": "PASS",
+      "statement": "d_N >= (8/9)*N^2",
+      "domain": "N >= 3; u = N - 3 >= 0",
+      "shifted_coefficients": {
+        "u^1": "2/3",
+        "u^2": "1/9"
+      }
+    },
+    {
+      "name": "polynomial_absorbed_by_exponential",
+      "status": "PASS",
+      "statement": "N^4 <= 2^(20*N) for every integer N>=1",
+      "induction_base": "1 <= 2^20",
+      "induction_step": "((N+1)/N)^4 <= 16 <= 2^20 for N>=1"
+    },
+    {
+      "name": "physical_curvature_form",
+      "status": "PASS",
+      "exact_dilation": "s_n^2*alpha_n = 2*n^(-2/3)",
+      "energy_coefficient": "512/13",
+      "residual_bound": "s_n^2*delta_n^w <= (1+(9/8)*c_chi)*n^(-7/3)",
+      "rank_conservation": "sum_{n_a>=m} n_a^(-7/3) <= N*m^(-10/3)",
+      "singular_weight_definition": "monotone truncation; the analytic form bound supplies integrability"
+    },
+    {
+      "name": "complete_source_floor_budget",
+      "status": "PASS",
+      "hypothesis": "Pinned source r_N=O(N^-13/4); tau_a=N^-3, R_{n_a}>=1, sum_a n_a<=N",
+      "first_residual_exponent": "-13/4",
+      "soft_budget_exponent": "-2",
+      "residual_over_charge_exponent": "-11/4",
+      "sqrt_soft_budget_over_charge_exponent": "-1/2",
+      "hard_energy_exponent": "-1",
+      "inherited_N_19_over_6_r_squared_exponent": "-10/3",
+      "analytic_input": "sqrt(E_I) <= q*||eta|| + r_N + C*sqrt(B)"
+    },
+    {
+      "name": "relative_actual_current",
+      "status": "PASS",
+      "general_bound": "N^(-1/2)*m^(-2/3) + N^(3/2)*m^(-10/3)",
+      "half_rank_powers": [
+        "-5/6",
+        "-1/6"
+      ],
+      "finite_rank_choice": "m=max(3,ceil(sqrt(N)))",
+      "critical_rank_power": "9/20",
+      "critical_choice": "m>=N^(9/20)*ell_N with ell_N -> infinity",
+      "critical_N_powers": [
+        "-4/5",
+        "0"
+      ],
+      "critical_ell_powers": [
+        "-2/3",
+        "-10/3"
+      ]
+    },
+    {
+      "name": "mechanical_connection_half_power",
+      "status": "PASS",
+      "identity": "rho^2*Z_n = 2^-7*n^(-9/8)*rho^(1/2)*||K_y||*1_bad",
+      "assumption": "||K_y||=g_n^(-1/2) on g_n>0",
+      "limitation": "No first reciprocal moment or squared connection bound is certified."
+    }
+  ]
+}
