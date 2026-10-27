@@ -1,0 +1,56 @@
+{
+  "interior_kernel_gaussian": {
+    "cases": 7,
+    "limiting_rate": 1.3808376874802462,
+    "sample": [
+      {
+        "chernoff_rate_per_rank_squared": 1.7562791351346847,
+        "rank": 3
+      },
+      {
+        "chernoff_rate_per_rank_squared": 1.5847634459636022,
+        "rank": 4
+      },
+      {
+        "chernoff_rate_per_rank_squared": 1.4301267986060635,
+        "rank": 8
+      },
+      {
+        "chernoff_rate_per_rank_squared": 1.3930562923299172,
+        "rank": 16
+      },
+      {
+        "chernoff_rate_per_rank_squared": 1.3838858908921114,
+        "rank": 32
+      },
+      {
+        "chernoff_rate_per_rank_squared": 1.3815993358380672,
+        "rank": 64
+      },
+      {
+        "chernoff_rate_per_rank_squared": 1.3810280744214336,
+        "rank": 128
+      }
+    ]
+  },
+  "mass_window": {
+    "arithmetic": "fractions.Fraction, exact",
+    "cases": 48
+  },
+  "oscillator": {
+    "exact_thermal_trace_cases": 640,
+    "ground_state_cases": 320,
+    "minimum_logarithmic_ground_bound_slack": 0.6931498810997293,
+    "minimum_logarithmic_thermal_bound_slack": 0.6931471940599235,
+    "model": "D-dimensional oscillator with nonnegative shifted H0",
+    "role": "factor, mass scaling, and negative-potential calibration only"
+  },
+  "scope": "Exact-rational constants and solvable-model calibration; not BFSS numerical evidence, proof certification, or a planar-limit computation.",
+  "status": "pass",
+  "temperature_loss": {
+    "arithmetic": "fractions.Fraction, exact",
+    "cases": 80,
+    "maximum_fraction_of_allowed_temperature_loss": "1"
+  },
+  "total_cases": 1095
+}
