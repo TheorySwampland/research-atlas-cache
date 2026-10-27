@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: new derived result with a complete argument under the actual-contraction hypotheses below, pending independent mathematical review. This note does not prove a universal Chern bound or deformation finiteness.
 
+Fifth-batch continuation: [the normalization differential](type-iii-normalization-differential.md) now expresses the remaining section term through actual divisorial and isolated failures of immersion. It gives \(c_2E\ge8(g-1)-4\eta(C)\), in particular \(-8\) when every analytic image branch is smooth, and strengthens the smooth-image criterion to \(C\) smooth if and only if \(Z=0\). The descent and multiplicity results below are retained.
+
 ## Result
 
 Keep the actual primitive crepant type-III setup of [the quadratic-conductor note](type-iii-quadratic-conductor.md). The ambient threefold \(X\) is smooth projective with \(K_X\simeq\mathcal O_X\), the exceptional prime is \(E\), and its reduced integral image curve is \(C\). Assume degree-two Stein type. The previous note proves that the normalization is a smooth projective-line bundle
@@ -382,4 +384,4 @@ The duality and degree steps use:
 * [Stacks Project, Section 33.44, especially Lemma 33.44.6](https://stacks.math.columbia.edu/tag/0AYQ), degree on a proper one-dimensional scheme and its fundamental-cycle formula.
 * The ordinary parameter-reduction proof (V24) is included to make the multiplicity test independent of a surface-singularity list.
 
-All of (V1)–(V5) concern an actual smooth crepant contraction. No claim is made that every abstract conductor algebra satisfying these necessary conditions is realizable. The remaining degree-two obstacle is the section term and nonquadratic gluing at the forced multiplicity-three locus; neither the original finiteness problem nor the unrestricted negative-prime shortcuts are settled.
+All of (V1)–(V5) concern an actual smooth crepant contraction. No claim is made that every abstract conductor algebra satisfying these necessary conditions is realizable. The subsequent differential theorem replaces the free section term by image-branch multiplicity and actual nonimmersion data, still requiring uniform control in the general singular-image sector. Neither the original finiteness problem nor the unrestricted negative-prime shortcuts are settled.

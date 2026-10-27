@@ -10,13 +10,30 @@ Repair the singular-image type-III dependency where possible, use the signed ine
 
 ## Status
 
-The fourth batch on 2026-10-28 (Asia/Shanghai) continues the published 00db885, with the earlier parallel coprime-incidence/conormal-filtration notes preserved. It adds vertical-conductor descent, finite marking in two Du Val sectors, corrected small-incidence arguments, and a positive-normal trace-algebra theorem. The original finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
+The fifth batch on 2026-10-28 (Asia/Shanghai) continues the published b9088d9, with the earlier parallel coprime-incidence/conormal-filtration notes preserved. It closes the entire smooth-connected-reduction tangent sector, gives a degree-two Type III Chern estimate through the normalization differential, and constructs actual compact flops showing that a rational seed with \(K_E^2=0\) can have infinitely many negative markings. The original finiteness proposition remains unresolved. The source remains pinned to 8fd695b4692cba500887221f9a827c61d0c0cb93. New deductions are proposed proofs pending independent mathematical review.
 
 ## Conclusion
 
-The vertical conductor descends even at singular degree-two images; two fixed-seed Du Val sectors have finite marked negative curves; and the smooth-support tangent remainder is isolated to one positive-normal thickening, with its independent quadratic-jet sector now closed.
+Smooth connected reductions now imply the bounded/fibered alternative in the actual common-point kernel sector; the degree-two Chern bound depends on image-branch multiplicity rather than an uncontrolled section term; and an actual Schoen example rules out unrestricted fixed-marking finiteness for rational seeds with canonical square zero.
 
 ## Latest continuation
+
+The fifth batch adds four proof notes.
+
+| Note | New result | Essential scope |
+| --- | --- | --- |
+| [Ribbon-base exclusion](tangent-ribbon-base.md) | The positive-normal canonical ribbon is the actual full base scheme. Its blowup and a sectional-genus calculation force a double map; the resulting reduced-quadric valuation contradicts the doubled ribbon valuation when \(b>9\). Combined with the previous isolation theorem, every smooth connected reduction gives the fibered alternative or \(b\le49,\ L^3\le98\). | The actual nodal codimension-two ideal kernel and inherited ample-model/index package. No condition on the remaining quadratic jets is needed. Singular or reducible connected reductions remain open. |
+| [Ribbon neighborhood](tangent-ribbon-neighborhood.md) | The actual globally generated conormal has restriction \(\mathcal O\oplus\mathcal O(1)\), the full ideal satisfies \(I_B\subseteq I_R^2\), and the full-ribbon conormal is a forced nonsplit extension with direct image \(\mathcal O^{\oplus4}\). | Independent necessary local conditions before the global ribbon contradiction. They are not a realization or a standalone volume theorem. |
+| [Normalization differential](type-iii-normalization-differential.md) | In degree-two Stein type, \(c_2E=4(t-1)-2a+z\), with \(a\le r+2\eta(C)\), \(2P\le Z\), and \(z\ge0\). Thus \(c_2E\ge8(g-1)-4\eta(C)\); smooth analytic image branches give the uniform bound \(-8\). A smooth entire image forces \(Z=0\). | Actual smooth projective crepant Type III contraction. Here \(\eta(C)=\sum(m_{\text{branch}}-1)\); arbitrary branch multiplicity remains uncontrolled. The universal \(-6\) claim is not restored. |
+| [Schoen marking obstruction](flop-schoen-obstruction.md) | On one smooth strict projective CY3 and one smooth rational \(E\) with \(E^3=0\), infinitely many distinct marked negative ordinary flops are already available as first steps. Their degrees grow quadratically, but all belong to one automorphism orbit and have isomorphic unmarked outputs. | A classical fiber-product construction, with both projective small resolutions supplied explicitly. It has a nef Chern-zero abelian-surface fiber and does not refute the source's no-selector sector or deformation finiteness. |
+
+The ribbon proof strengthens the fourth batch substantially: dependent and vanishing quadratic jets no longer remain as a large smooth-support obstruction. It uses the full base ideal upstairs, not its colength-four quotient downstairs. The blowup has \(G=2F\), \(K_\Omega=G\), \(G^3=2\). A hypothetical birational image would give a curve of genus \(2b\) and degree \(2b-2\) in \(\mathbf P^{b-1}\), contrary to Castelnuovo's bound \(b\). The inherited quotient-index lemma then applies with the newly proved multiplicity \(e(\mathfrak j)=2\); its exceptional divisor has ideal order one, incompatible with the order two on the only divisor above the base point.
+
+The differential calculation removes the free section term from an actual degree-two lower bound. It first proves that each normalized ruling fiber is embedded as a smooth rational curve in the ambient threefold. The resulting rank-two tangent quotient records divisorial and isolated failures of immersion. Pullbacks of functions on the actual image curve bound the divisorial failure by branch multiplicity. The new estimate is also inserted into [the conductor/flop synthesis](conductor-flop-obstruction.md): sublinear \(\eta(C)\) forces marked-norm escape along the specified accumulating endpoint paths.
+
+The Schoen example changes the appropriate marking target. Rank and width budgets cannot imply unrestricted fixed-seed marking finiteness in the rational \(K^2=0\) sector: infinitely many one-step choices occur on a single compact model. Restrictions from the no-selector hypotheses or a suitable symmetry quotient must enter any extension. This is a boundary example for a proposed stronger intermediate statement, not a counterexample to the user's deformation-finiteness problem.
+
+## Fourth-batch continuation
 
 The fourth batch adds four proof notes.
 
@@ -112,9 +129,9 @@ The new results do not supply a rational nef selector on every CY₃, a uniform 
 
 The next concrete tasks are:
 
-1. Control the higher-type curve-conductor deficit of actual degree-one type-III centers, or prove a sufficient local-type restriction. In degree two the vertical divisor now descends; the remaining issues are its section self-intersection and nonquadratic gluing at the forced multiplicity-three locus.
-2. Bound the seed normalization budget χ(Q₀)−p₀ for nonnormal primes, and obtain bounds uniform as Du Val seed primes vary. Fixed-seed marking is now finite in the two sectors above; rational resolutions with nonpositive canonical square, mixed-sign paths and reducible flopping loci still require further work.
-3. Control dependent or vanishing quadratic jets in the isolated positive-normal common-point thickening, using its type-three trace algebra, canonical ribbon and colength-four base ideal. Reducible or singular connected reduced supports require separate treatment.
+1. Control the higher-type curve-conductor deficit of actual degree-one Type III centers, or prove a sufficient local-type restriction. In degree two, bound the image-branch multiplicity invariant \(\eta(C)\) or the actual divisorial nonimmersion \(a\). The section term now has an exact differential expression; it need not be bounded separately to use the new Chern estimate.
+2. Bound the seed normalization budget χ(Q₀)−p₀ for nonnormal primes, and obtain bounds uniform as Du Val seed primes vary. Fixed-seed marking is finite in the two earlier sectors, but an unrestricted extension to rational square-zero seeds is false by the compact Schoen construction. Use the source's no-selector hypotheses or a justified symmetry quotient; mixed-sign paths and reducible flopping loci remain outside the present estimates.
+3. Treat singular or reducible connected reductions in the actual common-point scheme. The whole smooth-support branch, including its degenerate positive-normal jets, is now covered. Existence of the required actual kernel, or another bounded selector on arbitrary CY3s, remains a separate global gap.
 
 The previously withdrawn universal negative-prime shortcuts remain conditional. Every new theorem states precisely which hypotheses are retained.
 

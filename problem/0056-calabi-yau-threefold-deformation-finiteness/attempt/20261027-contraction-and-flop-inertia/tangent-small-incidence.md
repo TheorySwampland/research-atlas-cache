@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: fourth-batch proposed deductions in the actual nodal common-point ideal-kernel setting. The small-parameter count below corrects the previous nef-conormal note; the corrected branch is then closed by a separate geometric argument.
 
+Fifth-batch continuation: [ribbon-base exclusion](tangent-ribbon-base.md) closes the positive-normal remainder isolated below, including dependent and vanishing quadratic jets. Thus, if every connected reduction of the full \(B\) is smooth, the actual kernel satisfies the fibered alternative or \(b\le49,\ L^3\le98\). This note's isolation proof and small-parameter correction are retained.
+
 ## Retained setting and results
 
 Retain the actual kernel, full codimension-two lci scheme \(B\subset Y\), tangent graph, and Hessian package of [socle duality](tangent-socle.md). Write

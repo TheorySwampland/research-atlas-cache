@@ -4,6 +4,8 @@ Date: 2026-10-28 (Asia/Shanghai). Status: a third-batch continuation of [socle d
 
 The subsequent [small-incidence theorem](tangent-small-incidence.md) corrects the zero-degree Hessian count, closes both small branches, and isolates the positive-normal remainder without assuming a list of normal types. The nef-conormal theorem proved here is unchanged.
 
+The fifth-batch [ribbon-base theorem](tangent-ribbon-base.md) now closes that remaining positive-normal case globally. Together these results cover every smooth connected reduction in the actual-kernel sector, without assuming nef conormal or a normal-type list. Singular or reducible connected reductions are still outside that extension.
+
 ## Result and hypotheses
 
 Use the actual nodal common-point ideal-kernel equivalence, the full codimension-two degeneracy curve \(B\subset Y\), and the source Hessian package. On each connected component \(B_i\),

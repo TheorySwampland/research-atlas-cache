@@ -2,7 +2,9 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: new derived result with complete arguments under the hypotheses stated below, pending independent mathematical review. The general deformation-finiteness proposition remains unresolved.
 
-Fourth-batch continuation: [vertical conductor descent](type-iii-vertical-conductor.md) now proves \(Z=\tau^*Z_0\), with \(\mathcal O_{C^{\mathrm n}}(-Z_0)\) contained in the image-curve conductor, even when \(C\) is singular. It also identifies the singular image with the image of the multiplicity-at-least-three locus of \(E\). The uncontrolled section self-intersection and nonquadratic gluing remain; the smooth-image theorem below is unchanged.
+Fourth-batch continuation: [vertical conductor descent](type-iii-vertical-conductor.md) proves \(Z=\tau^*Z_0\), with \(\mathcal O_{C^{\mathrm n}}(-Z_0)\) contained in the image-curve conductor, even when \(C\) is singular. It also identifies the singular image with the image of the multiplicity-at-least-three locus of \(E\).
+
+Fifth-batch continuation: [the normalization differential](type-iii-normalization-differential.md) gives \(c_2E=4(t-1)-2a+z\) and \(c_2E\ge8(g-1)-4\eta(C)\), removing the free section term from an actual lower bound. It also proves that a smooth entire image forces \(Z=0\). Thus the higher vertical exponents treated formally below are excluded in that global sector; the old formulas remain valid, with \(b=0\).
 
 ## Result
 
@@ -66,7 +68,7 @@ c_2(X)E=8(g-1)+3(r+b)\geq-2.}
 \tag{Q5}
 \]
 
-The formula permits arbitrary higher-order vertical degeneration of the rank-two conic. It does not assume that \(E\) is semismooth or that \((X,E)\) is log canonical.
+The derivation of this formula allows arbitrary higher-order vertical degeneration of the rank-two conic, without assuming semismoothness or log canonicity of \((X,E)\). The fifth-batch differential comparison further proves that the actual projective smooth-image sector has \(b=0\), so only the ordinary crossing and pinch exponents survive there.
 
 If \(c_2(X)E<0\) in this sector, the only possibility is
 
@@ -392,6 +394,8 @@ Here \(a_j=-E_j\gamma_j\ge0\) uses the primitive integral flop class. The cover-
 There is a stronger exclusion if the seed is already Du Val. The discrepancy comparison in [Du Val transport](flop-duval-budget.md), §3, preserves normality under every nonpositive elementary flop. Its endpoint is then normal and cannot have degree-two Stein type. This exclusion does not require the detailed simple-flop width bookkeeping of that note.
 
 ## What remains
+
+The historical boundary in the following paragraphs is refined by the fifth-batch differential theorem. The section term has an exact differential expression; bounding \(\eta(C)\) or the divisorial nonimmersion now suffices for a uniform degree-two Chern estimate. Smooth analytic branches already give the bound \(-8\). Arbitrary branch multiplicities and the full deformation-finiteness problem remain uncontrolled.
 
 The unrestricted degree-two formula (Q2) still has the section term \(d\) when \(C\) is singular. The argument does not prove that the full conductor map is always locally free of rank two.
 

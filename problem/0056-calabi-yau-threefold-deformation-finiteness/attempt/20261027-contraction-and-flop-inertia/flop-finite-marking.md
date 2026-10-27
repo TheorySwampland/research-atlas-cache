@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: new deduction from the preceding Du Val transport theorem; proofs supplied, independent review pending. This note controls actual marked restrictions in two additional sectors. The bounds depend on the fixed seed prime and do not prove unrestricted CY3 deformation finiteness.
 
+Fifth-batch boundary: [the Schoen construction](flop-schoen-obstruction.md) gives one fixed compact smooth strict CY3 and smooth rational \(E\) with \(E^3=0\), admitting infinitely many distinct marked negative ordinary flops as first steps. Both projective small resolutions are constructed. The markings form one automorphism orbit and all specified outputs are isomorphic. Thus unrestricted fixed-seed finiteness cannot extend to every rational \(K^2=0\) seed; the two positive-cube/irrational-ruled results here are unchanged. The example has a nef Chern-zero abelian-surface fiber and is outside the source's no-selector sector.
+
 ## 1. Setup and results
 
 Retain the hypotheses of [Du Val transport](flop-duval-budget.md): a fixed prime Du Val Cartier divisor \(E=E_0\) in a smooth projective threefold with trivial canonical bundle, and an arbitrary finite path of projective elementary simple flops satisfying \(E_jC_j\le0\). Every ambient model is smooth. Let \(S_j\to E_j\) be the minimal resolution, and transport ambient divisor classes to the fixed vector space \(V=N^1(X_0)_{\mathbb R}\). Write

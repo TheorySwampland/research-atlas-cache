@@ -4,7 +4,9 @@ Date: 2026-10-27. Status: new synthesis of the two explicit arguments in this at
 
 Continuation on 2026-10-28 (Asia/Shanghai): the section “Sharper conductor and seed budget” below replaces arbitrary normalization defect by the higher-type conductor deficit and then transports the endpoint cost back to the seed prime. The original estimates remain valid.
 
-Fourth-batch refinement: [finite marking](flop-finite-marking.md) closes the fixed-prime marked-norm problem in two Du Val sectors. For smooth irrational ruled seeds, the remaining norm is bounded by the seed degree of the ruling fiber. The resulting fiber-degree escape uses positive uniform spectral charge and the explicit null-wall limit; it is not a uniform bound over varying primes. The separate [vertical-conductor theorem](type-iii-vertical-conductor.md) gives new degree-two constraints but does not remove its uncontrolled section term.
+Fourth-batch refinement: [finite marking](flop-finite-marking.md) closes the fixed-prime marked-norm problem in two Du Val sectors. For smooth irrational ruled seeds, the remaining norm is bounded by the seed degree of the ruling fiber. The resulting fiber-degree escape uses positive uniform spectral charge and the explicit null-wall limit; it is not a uniform bound over varying primes.
+
+Fifth-batch refinement: the [normalization differential](type-iii-normalization-differential.md) supplies a degree-two lower bound through image-branch multiplicity, with no free section term. Its spectral consequence is proved below. The [compact Schoen example](flop-schoen-obstruction.md) also shows that unrestricted fixed-seed marking finiteness fails for rational \(K^2=0\) seeds; it has a nef Chern-zero fiber and lies outside the no-selector hypotheses used here.
 
 ## Result
 
@@ -180,10 +182,47 @@ If the seed prime is normal, (CF13) makes \(\delta_C=p_0=G_j=0\); its image curv
 
 The third-batch [Du Val refinement](flop-duval-budget.md) proves that every prime transform in this normal-seed sector remains Du Val, and gives the exact simple-flop identities Σw=ρ(S₀)−ρ(Sₖ) and Σ(w−1)=r(E₀)−r(Eₖ). The spectral moment ratio is then exactly one. Zero-intersection steps preserve the intrinsic resolution but can reflect marked divisor restrictions, which is the remaining norm mechanism not controlled by those budgets.
 
+## Degree-two endpoints and branch multiplicity
+
+For this section replace the degree-one endpoint assumption by degree-two Stein type, while retaining the actual nonpositive simple-flop path, marked norm and full seed spectral package. In particular \(R_F>2\) and the positive uniform spectral constant are retained. Put
+\[
+\eta(C)=\sum_{p,i}(m_{p,i}-1),
+\]
+where \(m_{p,i}\) are the multiplicities of the analytic branches of the image curve. The [differential theorem](type-iii-normalization-differential.md) proves
+\[
+c_k\ge8(g-1)-4\eta(C).
+\tag{CF16}
+\]
+Consequently (CF6)–(CF7) now give
+\[
+\boxed{
+M^2\frac{c+8-8g+4\eta(C)}h
+\ge\frac{2(R_F-2)\varepsilon}{C_*}.}
+\tag{CF17}
+\]
+If \(M\le M_0\), this rearranges to
+\[
+\boxed{
+\eta(C)\ge
+\frac{(R_F-2)\varepsilon}{2C_*M_0^2}h
+-\frac{c+8}{4}+2g.}
+\tag{CF18}
+\]
+
+Thus along an accumulating sequence with the source null-wall limit \(c/h\to0\), bounded marked norms force a linear image-branch multiplicity deficit:
+\[
+\liminf\frac{\eta(C)}h
+\ge\frac{(R_F-2)\varepsilon}{2C_*M_0^2}>0.
+\tag{CF19}
+\]
+Conversely \(\eta(C)=o(h)\) forces \(M\to\infty\). This applies in particular when all analytic image branches are smooth, even if their number or contact orders make the normalization defect \(\delta_C\) unbounded.
+
+The proof is the same signed Chern-drop calculation as before, with the new actual degree-two endpoint bound. It does not replace the degree-one deficit \(\mathcal D(C)\) by \(\eta(C)\) in (CF10), and it does not transfer (CF13) to degree two. The latter Euler identity has the additional cover-genus term recorded in the quadratic-conductor note. Du Val seeds cannot reach a degree-two endpoint along these nonpositive paths.
+
 ## Boundary
 
 The proof does not control the higher-type conductor deficit across all terminal image curves or the seed quotient Euler characteristic across all nonnormal primes. It also does not bound transported curve norms in the Euler-neutral sector. These are the remaining quantities to estimate.
 
-The degree-two Stein sector contains an additional section self-intersection d in (N5); (CF5) is not asserted there. The new [quadratic-conductor theorem](type-iii-quadratic-conductor.md) controls d and gives c₂E≥−2 precisely in its smooth-image/full-quadratic-conductor sector. Singular-image conductor gluing remains outside that bound. For mixed-sign paths the net endpoint Chern drop no longer bounds total negative variation, so the same conclusion cannot be inferred by dropping (CF1). A general reducible rank-one flop does not automatically inherit the simple-flop constant C_*.
+The degree-two formula contains a section self-intersection, but the new differential calculation removes it from (CF16). Its unresolved quantity is now \(\eta(C)\), or the divisorial nonimmersion of the actual normalization map. The smooth-image theorem still gives the stronger bound \(c_2E\ge-2\), now with no vertical conductor. For mixed-sign paths the net endpoint Chern drop no longer bounds total negative variation, so the same conclusion cannot be inferred by dropping (CF1). A general reducible rank-one flop does not automatically inherit the simple-flop constant \(C_*\).
 
-No compact CY₃ family realizing either escape is constructed. The conclusion narrows a remaining route to finiteness under its explicit hypotheses; it does not settle the original deformation-class proposition.
+The Schoen note constructs unbounded marked negative curves on a compact CY3, but fails the present no-selector seed hypotheses and does not realize the accumulating endpoint scenario proved here. Its markings are all in one automorphism orbit. The conclusion narrows a remaining route to finiteness under the explicit hypotheses; it does not settle the original deformation-class proposition.

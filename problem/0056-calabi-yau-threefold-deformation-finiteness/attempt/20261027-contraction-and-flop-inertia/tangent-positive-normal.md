@@ -2,6 +2,8 @@
 
 Date: 2026-10-28 (Asia/Shanghai). Status: new fourth-batch deductions, pending independent mathematical review. This note studies the residual smooth-support case of the actual nodal common-point ideal kernel. It does not claim that the remaining higher-order branch exists, or that it has been excluded.
 
+Fifth-batch continuation: [ribbon-base exclusion](tangent-ribbon-base.md) identifies the canonical ribbon below with the full base scheme whenever this component carries the concentrated residue. Its blowup then proves \(b\le9\), without a condition on the quadratic jets. Combined with the previous isolation theorem, this closes the whole large smooth-connected-reduction branch. [The ribbon-neighborhood calculation](tangent-ribbon-neighborhood.md) separately forces \(I_B\subseteq I_R^2\) under that actual-base hypothesis. The open higher-jet boundary at the end of this fourth-batch note is therefore historical.
+
 ## Hypotheses and results
 
 Let one connected full exceptional component \(B\subset Y\) have reduction \(D\simeq\mathbf P^1\). Retain the actual-kernel hypotheses, in particular the codimension-two regular immersion, \(H^1(\mathcal O_B)=0\), and the full Hessian splitting. Assume the surviving positive-normal data
@@ -254,6 +256,8 @@ There is also a concrete consequence on the canonical ample model. If the full e
 where \(\mathfrak b\) is the full isolated base ideal of the actual polarization. This is a colength bound. It does not by itself give the degree-two rational map or the multiplicity-two discrepancy calculation used by the three-connected theorem.
 
 ## Exact remaining boundary
+
+The fifth-batch ribbon-base theorem supersedes this section for the large isolated component: its dependent and vanishing quadratic jets no longer need a separate classification to obtain the bounded/fibered conclusion. The local algebra statements here remain valid and do not themselves assert realizability. Singular or reducible connected reduced supports, and existence of the required actual kernel, remain outside that conclusion.
 
 The new local structure alone does not force the trace algebra to be curvilinear: it instead forces type three. It also does not force linear independence of the two quadratic jets. The possible higher-order remainder consists of dependent quadratic jets, or vanishing quadratic jets, subject to (P1)–(P6); the nodal part of that remainder additionally obeys (P18). The ribbon and type-three statements provide concrete algebraic constraints for the next step, while (P7) closes the independent-jet sector.
 
