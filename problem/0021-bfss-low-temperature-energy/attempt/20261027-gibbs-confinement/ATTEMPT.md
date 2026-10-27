@@ -1,9 +1,9 @@
-# BFSS 固定 Fock 归约与独立扩秩能量障碍
+# BFSS 局部 singlet 扩秩屏障与带荷传输目标
 
 **目标：** 判定 [题面](../../problem.md) 中完整 singlet 能量的顺序极限与 \(t^{14/5}\) 精确系数命题。  
-**路线：** 保留固定 Fock 窗口的指数精度归约，以相对熵控制真实热态及截断热态的伸缩恒等式，再检验源记录中的独立 tensor-color 扩秩。  
-**状态：** 第七批推导及代数/模型校准完成；原题仍未解决，新证明尚未经独立复核。  
-**当前结论：** 匹配动能与质量项的现有独立 tensor-color 构造，即使输入实际 Gibbs 态，输出试探能量密度也至少为 \(1/2\)，对秩倍数和辅助正交基一致；低能源态因此遭受非消失的自由熵损失。固定 Fock 近似不能消除这一损失。该下界只约束这类 ambient 试探态，不是目标 BFSS 热态能量的下界。
+**路线：** 将独立 tensor-color 扩秩的分析推进到任意纠缠源态；在原 Hamiltonian 中保留正的混合四次项，区分局部 singlet 支持与目标全局 Gauss 投影。  
+**状态：** 第八批解析推导完成；原题仍未解决，新证明尚未经独立复核。  
+**当前结论：** 在原 tensor-color 坐标映射下，只要各源副本仍处于各自的 singlet 子空间，任意副本纠缠、任意辅助态及其纠缠都不能消除固定倍数扩秩的正能量密度下界。要绕过这个屏障，需要允许局部带荷分量或改变映射；全局 singlet 投影所需的联合 Gram/能量控制仍缺失。
 
 开始日期：2026-10-27（Asia/Shanghai）。本批日期：2026-10-28。
 
@@ -14,84 +14,103 @@
 \lim_{t\downarrow0}\frac{e(t)}{t^{14/5}}
 =\frac9{14}\,4^{13/5}15^{2/5}\left(\frac\pi7\right)^{14/5}.
 \]
-本批既不更改题面，也不把辅助截断或某类试探态的失败当作原题的反例。
+对辅助构造的能量下界不等于原 BFSS 热态的能量下界，也不是原题的反例。
 
-本批起始读取的缓存 main 为 `c6b75e17f8fc2613af5aac3cb0ea822529b9864a`，与第六批提交一致。源 main 再次核对为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。直接阅读第六批 [有限 Fock 秩归约](work/finite-fock-rank-reduction.md) 及源 [tensor-color 扩秩](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/tensor-color-amplification.md)，只修改本尝试目录。
+本批起始读取的缓存 main 为 `41a5df193447fd8d4e73c72265beb73a39cf6fb4`；本尝试入口仍与第七批 `d4fa3e9576feea686896179f139d9f9a39801e87` 一致。源 main 核对为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。直接接续 [独立扩秩障碍](work/tensor-amplification-gap.md) 与 [相对熵 virial 控制](work/relative-entropy-virial.md)。只修改本尝试目录，不修改题面、源仓库或其它问题。
 
-前六批提交依次为 `df64c7a`、`a04c5fa`、`9df9425`、`f62d90a`、`0e38ab2`、`c6b75e1`。[第六批完整入口](https://github.com/ACACIA0047/research-cache/blob/c6b75e17f8fc2613af5aac3cb0ea822529b9864a/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留前批常数、量词、来源与索引；全部旧证明文件继续保留。
+前七批提交依次为 `df64c7a`、`a04c5fa`、`9df9425`、`f62d90a`、`0e38ab2`、`c6b75e1`、`d4fa3e9`。[第七批完整入口](https://github.com/ACACIA0047/research-cache/blob/d4fa3e9576feea686896179f139d9f9a39801e87/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前结果、来源和索引；所有旧证明文件继续保留。
 
-## 第七批：相对熵控制伸缩恒等式
+## 第八批：任意相关局部 singlet 的算符屏障
 
-写 \(H=T+V+F+M\)，其中 \(M=m^2W\)、\(W=n|X|^2/2\)。对任意有限能量物理密度矩阵 \(\sigma\)，令
+令源秩为 \(n\ge2\)、固定倍数为 \(q\ge2\)、目标秩为 \(M=qn\)。沿用匹配动能和质量项的实际酉坐标映射
 \[
-\mathfrak d=D(\sigma\|\rho_{n,\beta,m}),\quad
-E_\sigma=\langle H\rangle_\sigma,\quad
-\mathcal B_\sigma=E_\sigma+32(n^2-1)/m^2,
+X_I=q^{-1/2}\sum_{\mu=0}^{q^2-1}A_I^\mu\otimes s_\mu
++I_n\otimes B_I/\sqrt n,
+\qquad s_0=I_q/\sqrt q,
+\]
+其中 \(\{s_\mu\}\) 是 Hermitian 正交基。源副本各自包含全部原玻色与费米模式，辅助因子补齐所有剩余目标模式。
+
+把目标 Hamiltonian 压缩到 \(q^2\) 个源物理 singlet 子空间的张量积，辅助因子完全不加 singlet 限制，记为 \(K_{\mathrm{loc},m}\)。在紧支光滑局部 singlet 形式核上得到精确分解
+\[
+K_{\mathrm{loc},m}
+=\sum_\mu(T_\mu+a_\mu V_\mu+b_\mu F_\mu+m^2W_\mu)
++H_{\mathrm{aux},m}+\mathcal R_{\mathrm{loc}},
 \]
 \[
-\mathcal V_\sigma
-=2\langle T\rangle_\sigma-4\langle V\rangle_\sigma
--\langle F\rangle_\sigma-2\langle M\rangle_\sigma.
+a_\mu=q^{-1}\operatorname{Tr}s_\mu^4,
+\quad b_\mu=q^{-1/2}\operatorname{Tr}s_\mu^3,
+\quad H_{\mathrm{aux},m}\succeq0,
+\quad\mathcal R_{\mathrm{loc}}\succeq0.
 \]
-对保持 Gauss 条件的酉伸缩直接使用 Gibbs 变分原理，而不形式地移动无界交换子，得到
+局部 singlet 选择规则使跨副本 Yukawa 项精确消失；不同 commutator 通道的交叉项也消失或由迹恒等式抵消，留下完整的正混合四次项。这里没有把相关四次矩替换成独立 Gaussian 矩，也不要求辅助态独立、纯净或居于真空。
+
+对每个非恒等辅助方向，迹零条件加强 Cauchy–Schwarz 为
 \[
-|\mathcal V_\sigma|
-\le\frac{\mathfrak d}{\beta h}+64\mathcal B_\sigma h,
-\qquad0<h\le1/4.
+b_\mu^2\le a_\mu-q^{-2}\qquad(\mu\ge1).
 \]
-在 \(\mathfrak d\le4\beta\mathcal B_\sigma\) 时，
-\[
-\boxed{|\mathcal V_\sigma|\le16\sqrt{\mathcal B_\sigma\mathfrak d/\beta}.}
-\]
-因此，固定正质量和正温度下，有界能量密度与 \(D(\sigma_n\|\rho_n)=o(n^2)\) 足以保证规范化伸缩缺陷趋零。实际 Gibbs 态满足精确 virial 恒等式；第六批的固定 Fock Gibbs 态则有 \(e^{-c n^{3/2}}\) 型规范化缺陷。
-
-玻色整体反演另给出 \(\langle F\rangle_\sigma\le\mathfrak d/(2\beta)\)。对原 Gibbs 态及固定 Fock Gibbs 态，均有精确符号 \(\langle F\rangle\le0\)：后者的 cutoff 保持反演，却不保持伸缩，二者不能混淆。完整证明见 [relative-entropy-virial.md](work/relative-entropy-virial.md)。
-
-## 第七批：实际 Gibbs 输入的独立扩秩仍有正能量下限
-
-源构造将 \(q^2\) 个独立秩 \(n\) 副本以匹配动能、质量项的缩放嵌入秩 \(qn\)，并补齐辅助玻色和费米模式。其熵恰好乘以 \(q^2\)，但 Yukawa 与连通四次项的倍数不同。旧源已精确计算这些项；此前仅对一般物理试探态给出正负两种误差例子，尚未确定实际低能 Gibbs 输入的误差符号。
-
-本批将辅助基的三次、四次迹系数作联合估计，再利用上述热态伸缩、反演符号和坐标不确定性，得到
+结合伸缩后的超荷正性与既有纯玻色能隙，得到
 \[
 \boxed{
-\frac{\operatorname{Tr}\Sigma_q(\rho_{n,\beta,m})H_{qn,m}^{\rm amb}}{(qn)^2}
-\ge\frac12,
-\qquad n,q\ge2,\quad\beta,m>0.
+K_{\mathrm{loc},m}\succeq
+9e^{-6}(n^2-1)(q^2-1)q^{-4/3}I,
+\qquad
+\frac{K_{\mathrm{loc},m}}{(qn)^2}\succeq\kappa_q I,
 }
 \]
-常数未优化。设源能量密度为 \(e_{n,m}(\beta)\)、压力为 \(p_{n,m}(\beta)\)，则该试探态的自由熵满足
 \[
-\frac{S(\Sigma_q)-\beta\langle H_{qn,m}^{\rm amb}\rangle_{\Sigma_q}}{(qn)^2}
-\le p_{n,m}(\beta)-\beta\left(\frac12-e_{n,m}(\beta)\right).
+\kappa_q=\frac{27}{4}e^{-6}(1-q^{-2})q^{-4/3}>0.
 \]
-源能量密度不超过 \(1/4\) 时，损失至少为 \(\beta/4\)，不能作为二倍、三倍秩迭代中的消失误差。
+这是与源态无关的形式下界，允许任意副本间和副本—辅助纠缠，不需要 Gibbs、Spin(9) 对称或 virial 假设。正质量时适用于通常的闭形式压缩；质量零时适用于指定局部紧支核的 Friedrichs 闭包。下界不赋予质量零 Gibbs 迹有限性。
 
-对充分大的固定 Fock 截断，此正能量下限只有 \(e^{-c n^{3/2}}\) 型修正；对次指数个不同辅助基的独立构造作概率混合，也只能多获得次广延混合熵，无法填补固定缺口。一般近 Gibbs 源态也有明确的相对熵修正版。
+每个固定 \(q\) 的下界为正，包括跨秩判据使用的二倍和三倍；不声称它在 \(q\to\infty\) 时一致远离零。数值下界弱于第七批的 \(1/2\)，但适用态类更大。证明见 [local-singlet-tensor-gap.md](work/local-singlet-tensor-gap.md)。
 
-**这只是现有独立副本构造的障碍。** 输出不是已证明的目标 singlet 态，不能据此约束目标物理压力或断言原题为假。跨副本相关、经过定量控制的 singlet 后选择，以及其它保留相互作用的扩秩机制均未被排除。完整推导及适用范围见 [tensor-amplification-gap.md](work/tensor-amplification-gap.md)。
+## 第八批：辅助自由熵与带荷传输要求
 
-上述试探态能量下限及固定 cutoff 稳定性不依赖长篇广延热覆盖或 dilute-block 定理。只有进一步把“源能量密度足够小”落实到规定的低温、小质量区域时，才另行采用前批明确记录的热迹上下界；该条件推论保持先固定温度及小正质量、再取全秩序列的量词。
+辅助 Hamiltonian 为
+\[
+H_{\mathrm{aux},m}=n^{-1}T_q+V_q+n^{-1/2}F_q+nm^2W_q.
+\]
+对任意 \(m,\beta>0\)，完整辅助迹的初等振子上界是
+\[
+Z_{\mathrm{aux}}(\beta)
+\le 2^{8(q^2-1)}
+\exp\!\left[\frac{32\beta(q^2-1)}{n^2m^2}\right]
+[2\sinh(\beta m/(2\sqrt2))]^{-9(q^2-1)}.
+\]
+固定 \(q,m\) 与紧正逆温区间时，其对数上界为 \(O(1)\)。因此任意混合、激发且纠缠的辅助态也不能用自由熵补回广延缺口；不能只看辅助熵而忽略其能量。
 
-## 保留结果
+若任意联合态 \(\omega\) 的每个源边缘态均为同一个物理态 \(\sigma\)，记
+\[
+e_\sigma=n^{-2}\langle H_{n,m}\rangle_\sigma,
+\quad\delta_\sigma=n^{-2}D(\sigma\|\rho_{n,\beta,m}),
+\]
+并令 \(\mathcal I(\omega)\ge0\) 为包括辅助因子的总相关信息，则
+\[
+\boxed{
+\frac{S(\omega)-\beta\langle H_{qn,m}^{\mathrm{amb}}\rangle_\omega}{(qn)^2}
+\le p_{n,m}(\beta)-\beta(\kappa_q-e_\sigma)-\delta_\sigma
+-\frac{\mathcal I(\omega)}{(qn)^2}
++\frac{\log Z_{\mathrm{aux}}(\beta)}{(qn)^2}.
+}
+\]
+当源能量密度不超过 \(\kappa_q/2\) 时，损失非消失。该式允许实际 Gibbs 边缘态，也允许受控固定 Fock Gibbs 边缘态。其证明不使用长篇广延热覆盖或 dilute-block 下界。只有把小源能量条件落实到题面低温、小质量区域的可选推论，才继承此前明确记录的热迹上下界及其顺序量词。
 
-前六批的实际空间局域化、费米占据边缘屏障、低/高玻色数谱屏障、保留重数的谱传输、显式限制核，以及几乎所有固定质量处的半径集中继续保留。第六批已经把每个固定正质量的完整热力学归约到一个充分大的固定 \(KN^2\) Fock 窗口，截断误差沿几何秩序列可求和。本批不改变这些结果的证据等级或质量适用范围。
+源边缘态支持于 singlet 子空间时，联合态自动支持于它们的局部 singlet 张量积。这不是“密度矩阵规范不变”所能替代的条件：规范不变的边缘态仍可能含带荷表示。
 
-新论证没有构造成功的跨秩热替代；它排除了一个此前对实际 Gibbs 输入仍留有符号余地的具体候选，并给出可复用的近 Gibbs 伸缩控制。
+真正的目标 singlet 投影 \(\Pi_M^s\) 通常不保持上述局部支持，所以仍可能绕过屏障。有限窗口中，对候选嵌入 \(J\) 定义
+\[
+G=J^*\Pi_M^sJ,\qquad A=J^*\Pi_M^sH_M^{(L)}\Pi_M^sJ.
+\]
+存活子空间的极分解给出精确传输 Hamiltonian \(G^{-1/2}AG^{-1/2}\)。本批写明了所需的联合 Gram/能量形式比较及核的热控制，但**没有证明该缺失估计**。另给出一个有限窗口内局部带荷权重的必要下界，只有 \(O(M^{-2})\) 量级，未把它夸大为宏观带荷比例。详见 [charged-tensor-transport-budget.md](work/charged-tensor-transport-budget.md)。
 
-## 校准与证据边界
+## 保留结果与证据边界
 
-新增 [校准脚本](script/check_tensor_gap.py) 与 [运行记录](output/tensor-gap-verification.json)。运行命令：
+前七批的空间及 Fock 局域化、费米占据屏障、谱传输、显式限制核、半径集中、固定 Fock 指数精度热力学归约，以及独立 Gibbs 扩秩的较强下界均保留。它们各自的质量适用范围、来源依赖和未解边界未被升级。
 
-~~~bash
-OPENBLAS_NUM_THREADS=1 uv run --no-project --offline python script/check_tensor_gap.py
-~~~
-
-Python 3.13.5、NumPy 2.3.5 下共 **427 项代数与模型校准通过**：36 组辅助正交基、16 组独立色收缩与非高斯尺度混合矩、120 组精确有理数恒等式、3 个有理数常数检查、120 组形式矩预算、96 个有限矩阵热态/压缩例子、36 个精确挤压热振子例子。四次色收缩最大相对误差小于 \(1.4\times10^{-15}\)，压缩相对熵恒等式最大残差小于 \(9\times10^{-16}\)。
-
-形式矩预算没有被冒充成已构造的 BFSS 态；这些检查均不是相互作用 BFSS Gibbs 模拟、同行独立复核、形式证明或精确低温系数证据。未修改的前批校准没有重复运行，本批没有使用子智能体独立复核。标准 virial 与热态变分方法的 primary-source 文献已在新证明中注明。
+本批为解析推导，未新增算例、数值校准或测试，也未重复运行旧脚本。证明依赖的既有纯玻色能隙及 ambient 超荷正性已在新正文中定位；新选择规则、四次项分解、系数严格余量和辅助熵预算均给出完整推导。未使用子智能体独立复核，未作形式验证。
 
 ## 尚未闭合
 
-固定小正质量下完整序列的大秩能量极限、随后零质量能量极限，以及低温 \(t^{14/5}\) 渐近与精确系数均未证明。
+固定小正质量的全序列大秩能量极限、随后的零质量能量极限，以及低温 \(t^{14/5}\) 渐近与精确系数仍未证明。
 
-下一关键目标仍在固定广延 Fock 窗口中：构造带有必要跨副本相关或可控 singlet 投影的秩传输，同时控制完整 Hamiltonian 与剩余代数核。独立复制的正确熵倍数、空间局域化或单侧连续模，都不能替代这一步。
+本批将“增加副本相关”细化为必要的结构要求：在现有 tensor-color 映射下，仅纠缠物理 singlet 副本不够，必须研究局部带荷表示在目标 Gauss 约束下的耦合，或采用不同的秩传输。下一实质缺口是这种传输的完整相互作用与熵控制，而不是更多独立副本或小秩算例。
