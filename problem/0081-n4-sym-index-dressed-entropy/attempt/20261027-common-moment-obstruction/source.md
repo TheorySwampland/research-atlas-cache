@@ -104,3 +104,8 @@ The broader physical prediction is proposed in [Supersymmetric Grey Galaxies, Du
 ## Potential-theory source
 
 The Green-capacity lemma uses standard equilibrium facts as recorded in S. Pouliasis, [Invariance of Green equilibrium measure on the domain, arXiv:1101.2873v1](https://arxiv.org/html/1101.2873v1), introduction and section 2. The Green kernel's logarithmic normalization and disk formula, and the harmonic-measure Dirichlet convention, are recorded in M. Kourou, [On the spectral value of semigroups of holomorphic functions, arXiv:2011.04972v1](https://arxiv.org/html/2011.04972v1), sections 2.4 and 2.6. The relevant primary text was opened and checked. The annular kernel comparison, conditional-energy estimate, and the physical force/signed-gap consequences are derived in this attempt; they are not claims attributed to those papers.
+
+
+## Fourth-continuation dependency
+
+Fourth-batch improvements use the previous attempt's exact rational interval outputs (phase-box-pressure-certificate.json and phase-box-debit-certificate.json) on the four-independent-phase box. Those outputs remain unchanged, and the new small standard-library script asserts their exact interval endpoints before certifying the stronger bounds. The complete source $|f_m|\le15e^{-m/17}$ for $m\ge2$ and the inherited finite-rank signed-contour inequality continue to be taken from the pinned source (fa83ee2114784bf15feb4deebdc192b9a7d71d37, one-nome-full-bath-pressure-strip-57.md and one-nome-adaptive-signed-cycle-58.md). The fixed-first-moment uniqueness and force-rigidity results are newly proved in work/fiber-pressure-rigidity.md rather than attributed to those inputs. No original coefficient normalization, gravitational target, or other attempt is changed.

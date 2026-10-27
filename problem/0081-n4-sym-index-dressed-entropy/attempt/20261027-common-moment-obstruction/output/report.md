@@ -1,8 +1,19 @@
 # Research report
 
-Updated: 2026-10-28 (Asia/Shanghai). Status: **third continuation completed; the original proposition remains unresolved**. The current signed results are in [signed-continuation.md](signed-continuation.md). The following cumulative record preserves the first two continuations. The first batch supplied the common-moment witness, the fixed-radius obstruction, and two exact certificates. This continuation closes the arbitrary rank-dependent-radius gap, includes phase-integrated total variation, gives an explicit charge neighborhood, and adds a quantitative equilibrium-residual theorem for the signed contour route. The new finite arithmetic certificate reports PASS.
+Updated: 2026-10-28 (Asia/Shanghai). Status: **fourth continuation completed; the original proposition remains unresolved**. The current signed results are in [signed-continuation.md](signed-continuation.md). The following cumulative record preserves the first two continuations. The first batch supplied the common-moment witness, the fixed-radius obstruction, and two exact certificates. This continuation closes the arbitrary rank-dependent-radius gap, includes phase-integrated total variation, gives an explicit charge neighborhood, and adds a quantitative equilibrium-residual theorem for the signed contour route. The new finite arithmetic certificate reports PASS.
 
-## Current signed result
+## Fourth continuation: sharper signed pressure and first-moment rigidity
+
+The exact third-moment positivity inequality and a refined complete-source contour remainder now prove, on the same four-independent-phase box,
+\[
+2.03<V(\omega)<2.0712,\qquad
+|\mathcal I_N(\omega)|\le
+\exp\left\{N^2[V(\omega)-6.7\cdot10^{-8}]+187N+185\right\}
+\quad(N\ge2).
+\]
+This is a stronger full signed-integral bound, **not** an original coefficient-window result. The fourth continuation also proves uniqueness of the full real higher-mode optimizer at each fixed first moment, a weighted near-optimizer rigidity inequality, and an $O(\epsilon^2)$ first-moment reduction for the complete signed variational functional. Full proof: [fourth-continuation.md](fourth-continuation.md); [real/signed cap](../work/sharper-phase-box-pressure.md); [fiber rigidity](../work/fiber-pressure-rigidity.md); [exact certificate](sharper-signed-certificate.json).
+
+## Previous third signed result
 
 The third continuation proves, on a specified closed box of four independent physical phases, \(2.03<V(\omega)<2.083543\) and the actual finite-rank signed bound
 \[

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "arithmetic": "Python standard-library exact Fraction arithmetic; rational atanh log tail",
+  "phase_box": "four independent original angles, each center deviation <= 1/1000000",
+  "source_commit": "fa83ee2114784bf15feb4deebdc192b9a7d71d37",
+  "inherited_certificates": [
+    "phase-box-pressure-certificate.json",
+    "phase-box-debit-certificate.json"
+  ],
+  "source_real_mode_3_upper": "277663557394431655267446467030278137/1329227995784915872903807060280344576",
+  "F_9_10_certified_upper": "41/20",
+  "tangent_point": "1161/1250",
+  "F3_tangent_certified_upper": "2589/1250",
+  "real_pressure_upper": "2589/1250",
+  "head_tilt_upper": "75313/200",
+  "geometric_source_tail_certified_upper": "1/5",
+  "tilted_source_upper": "75353/200",
+  "contour_remainder_upper": "82549649/125",
+  "contour_remainder_safe_bound": "661000",
+  "contour_epsilon": "1/3125000",
+  "raw_debit_lower": "27/200196416",
+  "net_debit_lower": "16417755503/244380390625000000",
+  "net_debit_safe_bound": "67/1000000000",
+  "finite_rank_linear_safe_bound": "187",
+  "finite_rank_scalar_safe_bound": "185",
+  "finite_rank_result": "|I_N(omega)| <= exp(N^2*(V(omega)-67/10^9)+187*N+185), all N>=2",
+  "combined_box_result": "|I_N(omega)| <= exp(N^2*(2589/1250-67/10^9)+187*N+185), all N>=2",
+  "scope": "Fixed one-nome moduli, independent four-angle box. No gravitational crossing or charge-coefficient bound."
+}

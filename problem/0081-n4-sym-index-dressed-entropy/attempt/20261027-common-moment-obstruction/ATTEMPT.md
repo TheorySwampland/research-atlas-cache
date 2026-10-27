@@ -2,8 +2,8 @@
 
 - **目标：** 接续第 81 题，判定精确带符号超共形指数的局部系数熵是否在整个指定区域等于 dressed 黑洞熵。
 - **路线：** 在全半径取模障碍之后，保留完整物理源与原 SU 归一化，利用实平衡残差、虚力及可允许的复轮廓定量控制相位抵消。
-- **状态：** 第三批接续完成。四维物理相位盒上的实际带符号积分已有有限秩定量改进；整个深异常相位域已有显式正改进常数。三个新增证书及中心特化均报告 PASS。原命题仍未解决。
-- **一句话结论：** 在指定四维相位盒内，完整签名积分的压力上界比真实总变差压力统一降低至少 \(2\times10^{-9}\)，且全部轮廓余项已计入；另以 Green 容量将源报告全异常域的存在性抵消常数显式化，但这些改进仍不足以达到引力比较值。
+- **状态：** 第四批接续完成：实压力界已收紧，定量相位抵消证书提高 33.5 倍；固定第一矩凸性与力稳定性已证明。四维物理相位盒上的实际带符号积分已有有限秩定量改进；整个深异常相位域已有显式正改进常数。三个新增证书及中心特化均报告 PASS。原命题仍未解决。
+- **一句话结论：** 在指定四维相位盒内，完整签名积分的压力上界比真实总变差压力统一降低至少 \(6.7\times10^{-8}\)，且全部轮廓余项已计入；另以 Green 容量将源报告全异常域的存在性抵消常数显式化，但这些改进仍不足以达到引力比较值。
 
 ## Entry
 
@@ -71,3 +71,13 @@
 前两批排除的任意秩依赖半径及相位平均取模路线仍然受原障碍约束；源第 61 批对单个全局曲率常数方案的障碍也未被解除。独立边界归一化、精确系数投影、进一步轮廓变形与接触项均须保留各自的证明条件。
 
 原问题的完整窗口命题尚未证明或反驳，原基准已认证系数上界 \(8.133312\) 未改进。本批固定模长的 canonical 签名压力界不等同于该系数基准。
+
+
+## Fourth continuation (2026-10-28)
+
+- Exact complete-real-pressure cap: $V(\omega)<2.0712$ throughout the unchanged four-angle physical box.
+- Improved actual finite-rank signed bound: $|\mathcal I_N(\omega)|\le\exp\{N^2[V(\omega)-6.7\times10^{-8}]+187N+185\}$ for every $N\ge2$.
+- Unique real higher-mode optimizer at fixed first Fourier moment; weighted moment rigidity and an $O(\epsilon^2)$ reduction of the full signed variational problem to a scalar first moment.
+- New technical files: [fiber-pressure-rigidity.md](work/fiber-pressure-rigidity.md), [sharper-phase-box-pressure.md](work/sharper-phase-box-pressure.md), [fourth-continuation.md](output/fourth-continuation.md), [sharper_signed_certificate.py](script/sharper_signed_certificate.py), [saved certificate](output/sharper-signed-certificate.json).
+
+These are canonical signed pressure results, not a new coefficient-window upper bound. The original problem and previous method obstructions remain open/valid in their stated senses.
