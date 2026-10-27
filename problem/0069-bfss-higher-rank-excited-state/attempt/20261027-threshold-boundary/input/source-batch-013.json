@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-28",
+  "batch": 13,
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_batch": 108,
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "previous_cache_commit": "41309854d46e81cc28431d5ef527080c491b550c",
+  "source_file": [
+    {
+      "path": "input/openai/threshold-bound-state/sections/02-algebra.tex",
+      "blob_sha": "23c3fbec0333dfa2ad593fafeb3d5e6c03f1e879",
+      "use": "Canonical charge/domain and principal symbol, not bound-state existence."
+    },
+    {
+      "path": "work/su3-exterior-threshold.md",
+      "use": "Read to locate the qualitative sector threshold and its still-unevaluated constants. Not a premise of the new core/prefilter theorem."
+    }
+  ],
+  "cache_dependency": [
+    {
+      "path": "work/local-superspin-filter.md",
+      "blob_sha": "368652075a0ce2163aba351ff052c42dd46b18b8"
+    },
+    {
+      "path": "work/filtered-binding-form.md",
+      "blob_sha": "e487e2c18e30cb482e8818e924efe608871b54e4"
+    },
+    {
+      "path": "work/charge-occupation-localization.md",
+      "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455"
+    },
+    {
+      "path": "ATTEMPT.md",
+      "blob_sha": "0cc71755c33eb4ff797059b42c64efe41a3c5389"
+    }
+  ],
+  "primary_background": [
+    {
+      "author": "Paul R. Chernoff",
+      "title": "Essential self-adjointness of powers of generators of hyperbolic equations",
+      "journal": "Journal of Functional Analysis 12 (1973), 401-414",
+      "doi": "10.1016/0022-1236(73)90003-7",
+      "use": "Background only. The finite-propagation and graph-core steps needed here are proved directly."
+    },
+    {
+      "author": "Lashi Bandara; Hemanth Saratchandran",
+      "title": "Essential self-adjointness of powers of first-order differential operators on non-compact manifolds with low-regularity metrics",
+      "journal": "Journal of Functional Analysis 273 (2017), 3719-3758",
+      "doi": "10.1016/j.jfa.2017.09.001",
+      "arxiv": "1606.06190",
+      "use": "Section 3.4 for propagation/core context; no low-regularity hypothesis is imported."
+    }
+  ],
+  "validation": "Internal analytic checks; no numerical example, new research script, independent review, or formal verification. Local text/provenance checks only.",
+  "branch_cleanup": "Eight old attempt branches remain. No deletion capability in exposed connector; container DNS for github.com unavailable and gh absent. No new branch is created.",
+  "scope": "Canonical fixed-rank core and prefilter deductions; quantitative threshold and actual successful binding inequality remain unestablished. Original all-rank question unresolved.",
+  "filter_input_commit": "b8533c13a918ae3f9b629ea688f44d1ff957421c",
+  "preserved_existing_record": [
+    {
+      "path": "output/batch-011.md",
+      "blob_sha": "a424020569d933091437e609fcd2c359a9c53c7d"
+    },
+    {
+      "path": "output/batch-012.md",
+      "blob_sha": "a3aaeb6d3d5e833d318c4ae1a3ce01f4638639d2"
+    },
+    {
+      "path": "input/source-batch-011.json",
+      "blob_sha": "3555a2f0ba8ad7de5f319279696e5789290acfd9"
+    }
+  ]
+}

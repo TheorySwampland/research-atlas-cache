@@ -4,105 +4,80 @@
 
 **路线：** 接续源单元第 108 批，研究通道通量、核心尾幅、完整物理残差及真正超自旋扇区中的变分认证。
 
-**状态：** 已完成十个自然研究批次，最新为 batch 010。原问题仍未解决；没有新的高秩正能本征态或实际排除区间。第十批构造精确保留超自旋的局部多项式试探映射，但尚未证明其能量低于有效的全算子扇区阈值。
+**状态：** 已完成十三个自然研究批次，最新为 batch 013。原问题仍未解决；没有新的高秩正能本征态或实际排除区间。第十三批补上精确筛选后试探空间的形式域稠密性，并控制筛选的高能放大；尚无实际束缚不等式通过认证。
 
-**一句话结论：** 第十批不再仅以谱隙压住 Clifford 匹配误差，而用原始超荷的有限多项式将不需要的分支精确消去，得到真正超自旋试探空间及全输出能量 Gram；代价是高微分阶数和高能权重放大，实际束缚不等式仍未闭合。
+**一句话结论：** 局部超自旋筛选后的完整有限 Hermite 空间确实构成目标能量形式域的核心，不再只有非零重叠；紧时间预滤波为 \(H^8\) 放大提供统一的范数及能量误差预算，但不自动产生非零低能权重。
 
 ## Source
 
-只读源固定于 [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states)，本批再次核对其 main，仍是第 108 批。只写本尝试；题面、其它题目/尝试及源仓库不修改。
+只读源固定于 [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states)，本批复查其 main 仍为第 108 批。以当前远端 `41309854d46e81cc28431d5ef527080c491b550c` 为发布基线，保留其中已有的第十一、十二批报告；旧入口仍标第十批，本次一并更新索引。只写本尝试；题面、其它题目/尝试及源仓库不修改。
 
-来源记录：[首批](input/source.json)、[第二批](input/source-batch-002.json)、[第三批](input/source-batch-003.json)、[第四批](input/source-batch-004.json)、[第五批](input/source-batch-005.json)、[第六批](input/source-batch-006.json)、[第七批](input/source-batch-007.json)、[第八批](input/source-batch-008.json)、[第九批](input/source-batch-009.json)、[第十批](input/source-batch-010.json)。规范算子代数与外部动力学命题分开列明，未独立审计整条继承研究链。
+来源记录：[首批](input/source.json)、[第二批](input/source-batch-002.json)、[第三批](input/source-batch-003.json)、[第四批](input/source-batch-004.json)、[第五批](input/source-batch-005.json)、[第六批](input/source-batch-006.json)、[第七批](input/source-batch-007.json)、[第八批](input/source-batch-008.json)、[第九批](input/source-batch-009.json)、[第十批](input/source-batch-010.json)、[第十三批](input/source-batch-013.json)。规范算子代数与动力学命题分开列明，未独立审计整条继承研究链。
 
-## Latest result: batch 010
+## Latest result: batch 013
 
-报告：[batch-010.md](output/batch-010.md)。证明：[局部超自旋筛选](work/local-superspin-filter.md)与[筛选后的束缚形式](work/filtered-binding-form.md)。
+报告：[batch-013.md](output/batch-013.md)。证明：[筛选后的形式域核心](work/superspin-filter-core.md)与[有限传播预滤波](work/finite-propagation-prefilter.md)。
 
-在完整物理多重态映射空间上定义
+沿用第十批的精确局部算子 \(\mathcal Z=\mathbb H^8\mathcal E\)。固定局部对角 Spin(9) 标签和辅助手征后，完整有限 Hermite 种子经 \(\mathcal Z\) 映到实际正能超自旋重数空间。第十三批证明这些像的并集在目标能量形式范数中稠密，并推广到任意固定 Hamiltonian 图范数。
 
-\[
-\mathcal A U=\frac1{16}\sum_{\alpha=1}^{16}Q_\alpha U\gamma_\alpha,
-\qquad c_8=\prod_{j=0}^{7}(1-j^2/64).
-\]
+关键是原始超荷的传播速度为 \(1/\sqrt2\)。偶的紧时间光滑化保持完整局部对角标签，将紧支撑 L2 输入变成真正的光滑紧支撑物理场，由此证明各个固定超荷幂的共同核心。筛选的范数和能量形式误差分别由 \(Q^{16}\)、\(Q^{17}\) 控制，而非仅凭一次超荷正则性。没有把非局部匹配投影与空间或 Hermite 截断交换。
 
-得到精确恒等式
+因此，完整筛选试探的广义 Rayleigh–Ritz 值单调逼近每个实际亚阈值本征能。在有效全算子扇区阈值之下，任何已经存在的正能态最终都能被某个有限试探空间检出。这不证明该态存在，也未给出实用的所需层数。
 
-\[
-\boxed{\mathcal Z=c_8^{-1}\prod_{j=0}^{7}
-(\mathcal A^2-j^2\mathbb H/64)=\mathbb H^8\mathcal E.}
-\]
-
-\(\mathcal E\) 只保留由 \(I\) 与辅助手征矩阵 \(\Gamma\) 表示的两个极端 Clifford 字符，并在物理零能空间上为零。所有中间分支被多项式精确消去。另一独立表达式是消去能量分母后的偶 Clifford 平均；没有在构造中应用 \(H^{-1/2}\) 或其它非局部投影。
-
-\(\mathcal Z\) **不是**有界投影：它在保留分支上乘以 \(H^8\)。结论用于明确的全局 Schwartz 或光滑紧支撑物理试探，未把高阶算子的定义域混同于一次超荷形式域。
-
-加上局部辅助条件 \(U\Gamma=\epsilon U\)，筛选后的空间恰为一个实际正能超自旋重数空间的拷贝。种子的局部对角 Spin(9) 标签成为每个物理输出列的真正超自旋标签。这里需要的是偶 Clifford 匹配，不是将只有 128 个非零辅助列的映射错误宣称为全部奇超荷的交织子。
-
-若种子最高 Hermite 占据数为 \(m\)，筛选后的全部输出在 \(m+32\) 层以内，完整能量形式所需超荷输出在 \(m+34\) 层以内；若另外计算 Hamiltonian 算子残差，则需至 \(m+36\)。中间所有输出行必须保留，特别是每次 \(\mathcal A\) 作用会翻转辅助手征。
-
-令 \(\Phi=\mathcal ZS_m\)，其精确有限矩阵为
+为控制 \(H^8\) 的高能放大，取已知平滑标量能窗 \(b\) 支持于 \((\delta,\Lambda)\)，以 \(f(q)=q^{-16}b(q^2)\) 的 Fourier 核构造紧时间近似 \(f_T\)。有限时间后的实际筛选满足
 
 \[
-\mathsf G=\Phi^*\Phi,\qquad
-\mathsf E=\frac1{16}\sum_\alpha(Q_\alpha\Phi)^*(Q_\alpha\Phi).
+\|\mathcal Zf_T(Q)-b(\mathbb H)\mathcal E\|\le r_{16}(T),\qquad
+\|\mathbb H^{1/2}(\mathcal Zf_T(Q)-b(\mathbb H)\mathcal E)\|
+\le r_{17}(T).
 \]
 
-在可靠的实际超自旋扇区本质谱阈值 \(T_\lambda>0\) 下，若某个 \(r\) 维系数空间真正满足
+\(r_j\) 是明确的标量 Fourier 尾导数 L1 范数，笔记给出其完整导数预算。种子支撑于 \(B_R\) 时，输出支撑于 \(B_{R+T/\sqrt2}\)，匹配与超自旋标签始终精确。该估计作用于完整物理 Hilbert 空间，不只作用于一个渐近通道。
+
+若有限输出的归一化最小奇异值确有下界 \(g>0\)，范数及能量平方根总误差为 \(d_0,d_1\)，则实际能量商有界于
 
 \[
-\mathsf G\succeq gI>0,\qquad
-\mathsf E\preceq q\mathsf G,\qquad q<T_\lambda,
+\left(\sqrt\Lambda+\frac{\sqrt\Lambda d_0+d_1}{g}\right)^2.
 \]
 
-就有至少 \(256r\) 个物理正能本征向量，能量位于 \((0,q]\)，未必处于同一能量。此处不再需要第九批的匹配误差阈值或电荷中心优化，但矩阵及试探族也已改变，不能据此宣称不变计算的数值改进倍数。
+**边界：** 未计算实际传播子、非零归一化、阈值常数或通过严格束缚测试的试探。无低能物理谱时不能凭预滤波得到虚假的正裕量。新核心定理与误差界不使用尚未知的 \(C_M\)，但也不替代缺失的动力学估计。
 
-**实际代价：** 若种子的保留分支对应 \(v\)，筛选后能量商为
+## Earlier result: batch 011–012
 
-\[
-\frac{\langle v,h^{17}v\rangle}{\langle v,h^{16}v\rangle}
-\ge\frac{\langle v,hv\rangle}{\|v\|^2}.
-\]
+[第十一批](output/batch-011.md)记录了有界预解式正则化仍有高能偏置、纯对称性不能推出束缚的限制。[第十二批](output/batch-012.md)明确指出，筛选后的能量变分收敛需真正的 \(D(H^{17/2})\) 图核心，不能由 Hilbert 稠密或仅 \(H^8\) 核心直接推出。两份既有报告均保持原样；第十三批补证这一图核心并给出有限传播误差预算，仍未提供非循环的实际束缚上界。
 
-筛选解决的是精确角动量标签，不是自动降低能量。分母可能很小甚至为零，因此保留严格归一化证书及逐因子误差预算。未证明筛选试探的形式范数稠密性，只有对每个实际正能本征多重态的非零可见性结论。
+## Earlier result: batch 010
 
-**边界：** 没有计算实际 \(\mathsf G,\mathsf E\)，没有通过任何上述严格束缚测试。SU(3)、\(\lambda_3>6\) 的全算子阈值仍继承源单元的定性结论及审阅状态，常数未定量化；通道模型阈值不能替代它。筛选代数对任意固定秩有效，并不意味着所有秩都有正扇区阈值。
+[第十批](output/batch-010.md)的[局部筛选](work/local-superspin-filter.md)用原始超荷的有限多项式精确消去中间 Clifford 分支，保留两个极端字符；辅助手征再选择一个真正超自旋重数空间拷贝。[筛选后的束缚形式](work/filtered-binding-form.md)给出完整归一化与能量 Gram。该批仅证明非零重叠、未证明形式稠密性；第十三批补上后者。
 
-## Earlier result: batch 009
-
-[第九批](output/batch-009.md)的[完整超荷匹配](work/complete-charge-matching.md)给出局部残差
-\(\frac1{16}\sum_\alpha\|Q_\alpha U-aU\gamma_\alpha\|^2\)
-及不匹配分支谱隙 \(15a^2/64\)。[有限束缚证书](work/multiplet-binding-certificate.md)在有效全算子扇区阈值下给出严格残差测试。它仍有效，且比新多项式筛选所需输出阶数低；尚无通过该测试的试探空间。
+完整有限输出仍为：种子层数 \(m\)，筛选后至 \(m+32\)，能量形式的全部超荷输出至 \(m+34\)，若另求 Hamiltonian 算子残差则至 \(m+36\)。这些对象不能混同。原始筛选的高阶能量矩比值通常提高高能权重，不能被当成降能机制。
 
 ## Earlier result
 
-[第八批](output/batch-008.md)：[空间超荷双侧界](work/spatial-charge-enclosure.md)及[固定半径排除判据](work/finite-radius-charge-exclusion.md)，后者另需有效本征空间一阶矩。
+[第九批](output/batch-009.md)的[完整超荷匹配](work/complete-charge-matching.md)有非匹配分支谱隙 \(15a^2/64\)；[有限束缚证书](work/multiplet-binding-certificate.md)另需有效全算子扇区阈值，尚无通过测试的试探。
 
-[第七批](output/batch-007.md)：[占据局域化](work/charge-occupation-localization.md)与[紧性超荷证书](work/compact-charge-certificate.md)，含完整 Yukawa 界 \(4\sqrt{2N(N^2-1)}|X|\) 和两层全超荷输出。
+[第八批](output/batch-008.md)：[空间双侧界](work/spatial-charge-enclosure.md)与[固定半径排除判据](work/finite-radius-charge-exclusion.md)，后者另需有效本征空间一阶矩。[第七批](output/batch-007.md)：[占据局域化](work/charge-occupation-localization.md)、[紧性证书](work/compact-charge-certificate.md)、完整 Yukawa 界及两层超荷输出。
 
-[第六批](output/batch-006.md)：[完整点谱检测](work/complete-hermite-atom-detector.md)与[四层全 Hamiltonian 残差](work/hermite-full-residual.md)。历史 Gaussian 列不是本征态证书，未继续扩展算例。
+[第六批](output/batch-006.md)：[完整点谱检测](work/complete-hermite-atom-detector.md)与[四层 Hamiltonian 残差](work/hermite-full-residual.md)。历史 Gaussian 列不是本征态证书，未扩展算例。[第五批](output/batch-005.md)：[固定准备的能量选择](work/frozen-preparation-energy-selection.md)不控制被舍弃方向。
 
-[第五批](output/batch-005.md)：[固定准备的能量选择](work/frozen-preparation-energy-selection.md)控制所选好能量与输入，不控制被舍弃方向。
+[第四批](output/batch-004.md)：[零平均辐射](work/zero-average-radiation.md)与[物理比较分解](work/physical-comparison-leakage.md)。[第三批](output/batch-003.md)：[阈值超自旋选择](work/threshold-superspin-selection.md)。[第二批](output/batch-002.md)：[谱计数](work/gauge-capture-asymptotic.md)、[超荷通量](work/threshold-charge-flux.md)、[核心残差](work/core-incidence-certificate.md)。
 
-[第四批](output/batch-004.md)：[零平均辐射](work/zero-average-radiation.md)与[物理比较分解](work/physical-comparison-leakage.md)，保留真实能壳与通道内外谱项。
-
-[第三批](output/batch-003.md)：[固定阈值超自旋选择](work/threshold-superspin-selection.md)。[第二批](output/batch-002.md)：[谱计数](work/gauge-capture-asymptotic.md)、[完整超荷通量](work/threshold-charge-flux.md)、[核心残差判据](work/core-incidence-certificate.md)。
-
-[首批](output/batch-001.md)：[临界通量](work/threshold-aperture.md)、[核心谱系数](work/core-incidence.md)、[全秩规范捕获](work/symmetry-route.md)、[旧立方体辐射下界](work/radiation-response-floor.md)。核心尾幅的实际非零裕量仍未计算。
+[首批](output/batch-001.md)：[临界通量](work/threshold-aperture.md)、[核心谱系数](work/core-incidence.md)、[规范捕获](work/symmetry-route.md)、[旧立方体辐射下界](work/radiation-response-floor.md)。核心尾幅的实际非零裕量仍未计算。
 
 ## Verification
 
-第十批以多项式谱值和偶字符平均两种推导核对同一恒等式，并检查右 Clifford 因子顺序、两极端分支、零能贡献、辅助手征翻转、超自旋协变、明确的多项式域、32/34/36 层输出、非零归一化和能量矩比值。Clifford 平均是已有理论，未声称发明该通用方法。
+第十三批内部检查了实际传播速度、偶核的旋转协变、所有固定幂的核心构造、\(16/17\) 阶图范数区别、仅在证明中使用的严格正谱窗逆、Hermite 全输出、Fourier 约定、支撑增长和非零归一化预算。有限传播、幂次核心与 Rayleigh–Ritz 机制是已有理论；具体应用与证明边界已标明。
 
-本批没有数值算例、物理仿真、新检查脚本、机器证明或独立审阅。以前的研究文件、脚本及输出均保持原样。新的解析证明未宣称由旧脚本验证。
+本批没有数值算例、物理仿真、新研究脚本、机器证明或独立审阅。旧研究文件、脚本及输出保持原样。新的解析证明未宣称由旧脚本验证。
 
 ## Branch maintenance
 
-第九批已核对本尝试 8 个临时分支对应 PR #1--#8 均已合并。**删除仍待执行。** 本批环境复查仍不能解析 github.com，亦无 gh 可执行程序；没有执行远端删除。保留[待清理清单](output/branch-cleanup-pending.json)及[带 SHA 租约的清理脚本](script/cleanup-branch.sh)，不新增临时分支。
+本尝试 8 个已合并临时分支仍在，删除未执行。本批复查仍无分支删除接口，容器也无 gh 且不能解析 github.com。保留[待清单](output/branch-cleanup-pending.json)及[租约清理脚本](script/cleanup-branch.sh)，不新增临时分支。
 
 ## Next step
 
-1. 在精确筛选后的物理超自旋试探族中，证明一个真正低于全算子扇区阈值的能量上界，并控制 \(H^8\) 带来的高能权重；不能把筛选恒等式本身当作束缚结论。
-2. 为 SU(3) 可用扇区建立定量有效阈值与可处理的非零种子；没有正扇区阈值时，继续寻求统一紧性或其它嵌入点谱机制。
-3. 保留物理源补空间、核心尾幅、阈值通量及能带矩常数的独立动力学缺口，无必要时不增加算例。
+1. 对实际超自旋试探获得非零归一化下界与完整能量上界，真正满足有效全算子扇区阈值；核心稠密性并不替代该不等式。
+2. 为 SU(3) 可用扇区定量化阈值。预滤波需同时支付标量 Fourier 尾、完整波传播/图范数误差和高阶有限输出，不能只控制种子的 L2 误差。
+3. 无正扇区阈值的秩仍需紧性或其它嵌入点谱机制；物理源补空间、核心尾幅和允许阈值通量块的动力学缺口继续保留。
 
-第十批解决的是精确局部超自旋试探的构造与完整有限输出接口；原始高秩正点谱断言尚未决定。
+第十三批关闭的是试探族形式不完备与未受控高能滤波误差，不是高秩正点谱原命题。
