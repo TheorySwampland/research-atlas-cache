@@ -12,8 +12,8 @@ Scratch repository for trying problems.
 
 ## Workflow
 
-* Attempting a problem: [Attempt](workflow/attempt.md).
-* Adding or refreshing problems: [Problem Maintenance](workflow/problem-maintenance.md).
+* Researcher, attempting a problem: [Problem Attempt](workflow/problem-attempt.md).
+* Designer, adding or refreshing problems: [Problem Maintenance](workflow/problem-maintenance.md).
 
 ## Convention
 

@@ -1,6 +1,6 @@
 # Problem Maintenance
 
-按 [Physics Atlas](https://github.com/yuriever/theoretical-physics-research-atlas) 维护题目目录。题目登记在 `PROBLEM.toml`，脚本为 `script/problem.py`，用法见 `--help`。
+设计者按 [Physics Atlas](https://github.com/yuriever/theoretical-physics-research-atlas) 维护题目目录。题目登记在 `PROBLEM.toml`，脚本为 `script/problem.py`，用法见 `--help`。
 
 ## Registration
 
@@ -20,4 +20,4 @@ Atlas 修改题面后，按需刷新对应题目。
 
 改动 `PROBLEM.toml` 后，或有新尝试后，先运行 `sync` 再运行 `check`，提交 `PROBLEM.toml`、`PROBLEM.out.md` 与改动的题目目录。
 
-* 尝试不改 `PROBLEM.out.md`，所以有新尝试后 `check` 会报告它过期，由维护同步。
+* 研究者不改 `PROBLEM.out.md`，所以有新尝试后 `check` 会报告它过期，由设计者同步。
