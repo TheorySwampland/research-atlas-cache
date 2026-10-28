@@ -1,0 +1,67 @@
+{
+  "batch": 18,
+  "date": "2026-10-28",
+  "target_repository": "ACACIA0047/research-cache",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_remote_main": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
+  "previous_attempt_commit": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
+  "previous_attempt_entry_blob": "c2acfba7c6dad8cab456a86d5f406aa505ad9ca8",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "dependency": [
+    {
+      "repository": "ACACIA0047/research-cache",
+      "commit": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
+      "path_relative_to_attempt": "work/su3-quartic-core-geometry.md",
+      "blob_sha": "322388270c21f374fece6b8e120947294b3549d9",
+      "use": "Exact SU(3) Cayley-Hamilton covariance identity and original kinetic/quartic normalization."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "commit": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
+      "path_relative_to_attempt": "work/su3-global-equal-angular-minimum.md",
+      "blob_sha": "e80496c86d8ad1e1c262035a128aac0c2eeb87e0",
+      "use": "Previous equal-angular result, covariance lower function and Lyapunov kinetic formulation. Unequal weights require the new full repeated-block argument, not the old opposite-pairing assertion."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "commit": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
+      "path_relative_to_attempt": "work/su3-equal-angular-quantum-escape.md",
+      "blob_sha": "7f475f2f59728d9bfd3358b642de9be7731dd6d9",
+      "use": "Full physical semiclassical scaling, moment-based tightness, complete highest-weight angular support and energy lower semicontinuity; extended here to arbitrary positive-threshold rays."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "path_relative_to_attempt": "work/charge-occupation-localization.md",
+      "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",
+      "use": "Full Clifford Yukawa bound, c_3=16 sqrt(3), with no state selection."
+    },
+    {
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "path": "research/bfss-higher-rank-excited-states/work/su2-classical-minimum.md",
+      "blob_sha": "1c2d737a7f27b9aa6c55fa764b54a53ab907a141",
+      "use": "Exact child minimum F and full-angular SU(2)+1 breakup comparator. The needed finite child minimization and explicit approaching configuration are also given in the new proof."
+    },
+    {
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "path": "research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md",
+      "blob_sha": "d4bd963299127ef39708b548cd4646ebd16d3eee",
+      "use": "Equation (4), with its source exterior/lower dependencies, is assumed only when translating the stated-moment quantum inequality into a necessary condition for actual subthreshold eigenstates."
+    }
+  ],
+  "primary_background": [
+    {
+      "author": "Ky Fan",
+      "title": "Maximum Properties and Inequalities for the Eigenvalues of Completely Continuous Operators",
+      "journal": "Proceedings of the National Academy of Sciences 37 (1951), 760-766",
+      "doi": "10.1073/pnas.37.11.760",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16578416/",
+      "scope": "Primary attribution for the trace maximum principle. The required finite-dimensional projection proof is included in the batch; no unseen theorem from this paper is assumed."
+    }
+  ],
+  "new_result": "The complete SU(3) classical constrained infimum at every angular spectrum (a,b,c,d) is F(b,c,d), unattained at finite nonzero angular momentum. For a>b and c>0 the pointwise excess is at least (a^2-b^2)/(2|X|^2). All fixed positive-threshold quantum angular rays have a strict leading energy excess under a uniform scaled first-radius budget.",
+  "validation": "Analytic exploration with necessary internal derivation checks. A small scalar relaxation search guided the harmonic-radius inequality; no floating-point value is evidence for the theorem. No quantum example, spectral diagonalization, independent audit, machine verification or new research script.",
+  "boundary": "No higher-rank quantum eigenstate, actual quantum exclusion interval, all-rank result or subleading binding sign is proved. First-moment divergence is not probability escape. The actual-threshold interpretation retains the source theorem as a separate premise.",
+  "publication_scope": "Only this existing attempt directory; expected-SHA main update, no new branch. Previous branch-cleanup inventory remains pending and unchanged."
+}
