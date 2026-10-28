@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-28",
+  "continuation": "energy-shifted-fast-gap",
+  "repository": "ACACIA0047/research-cache",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_remote_main": "af25b8c402fe12d8b5dd1e74718458ae5aa9d911",
+  "previous_entry_blob": "fcc991606ac8d2f33c26388835c16d6b94ca13e0",
+  "entry_archive": "ENTRY-before-energy-shifted-fast-gap.md",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "dependency": [
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex",
+      "blob": "12c5fffb5f90b48856f60fb0e93c18e2490c5f1b",
+      "use": "Canonical complete supercharge average, including the displayed ambient calculation before gauge restriction; transverse spatial branching and full Clifford fiber. Not the claimed eigenvalue existence theorem."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/04-fast-analysis.tex",
+      "blob": "1c9d35c9ec034476d03c2bc5cf45ee2dac635b1d",
+      "use": "Scalar-center fast oscillator normalization, neutral vacuum and Spin(8)-singlet transformation. The new scalar-normal Jacobian is derived separately and is not identified with the fixed-axis source density."
+    },
+    {
+      "cache_path": "work/charge-occupation-localization.md",
+      "at_commit": "af25b8c402fe12d8b5dd1e74718458ae5aa9d911",
+      "blob": "a6a97c4a341e49600dd326cab1d4832470e6c455",
+      "use": "Full Yukawa trace-norm estimate, c_2=8 sqrt(3), c_3=16 sqrt(3)."
+    },
+    {
+      "cache_path": "work/su2-color-averaged-threshold.md",
+      "at_commit": "af25b8c402fe12d8b5dd1e74718458ae5aa9d911",
+      "use": "Color-averaged kinetic allocation, slice-fermion bound 6 and full fermionic Casimir bound 78. This continuation explicitly extends their proofs to all child color sectors and derives a smooth envelope."
+    }
+  ],
+  "consulted_not_reproved": [
+    {
+      "source_path": "research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md",
+      "use": "Identify existing fixed finite-window normal form and avoid rediscovering it. Its spectral-response estimates are not premises of the new local gap."
+    },
+    {
+      "source_path": "research/bfss-higher-rank-excited-states/work/binary-positive-physical-response-graph.md",
+      "blob": "d4a4d8c6b31d40f0000ccff4610954160dd991d9",
+      "use": "Boundary between fixed-window estimates and uniform growing-window dynamics."
+    },
+    {
+      "source_path": "research/bfss-higher-rank-excited-states/work/su3-numerical-binary-normal-foot.md",
+      "blob": "8717a1cf6ab39d064be034fc4a78a3d2245a93a9",
+      "use": "Distinguish the full-child true normal from the scalar normal used here; its foot is not substituted into the new density."
+    }
+  ],
+  "primary_external": {
+    "url": "https://arxiv.org/html/0809.5270v2#S1",
+    "title": "Construction of the Zero-Energy State of SU(2)-Matrix Theory: Near the Origin",
+    "authors": "Hoppe, Lundholm, Trzetrzelewski",
+    "use": "Only F_16=44+84+128 and F_48=F_16 tensor-cubed. No ground-state existence inference.",
+    "checked": true
+  },
+  "new_proof": [
+    "Scalar-normal flag uniqueness, exact Y-dependent density and child-energy-preserving full kinetic lower estimate.",
+    "Complete quartic/Yukawa form comparison on the scalar-center vacuum-orthogonal local tube, with all charged child representations.",
+    "All-fast-grade angular redistribution estimate and explicit lower-baseline fast-complement gap."
+  ],
+  "boundary": [
+    "The comparison is local and imposes a zero scalar-vacuum moment, not a globally reducing physical subspace.",
+    "E_rho is a lower comparison energy, not the sharp threshold or an arbitrary child eigenvalue e; the difference e-E_rho remains in the general shifted bound.",
+    "No control of all lower-child transitions, global projection tails, other shape regions, signed ground-channel interaction or new eigenstate is claimed.",
+    "No subagent execution, independent audit, numerical example or spectrum calculation occurred. Only necessary derivation and exact scalar-budget checks were performed.",
+    "No temporary branch created; previous pending branch deletion was not executed."
+  ]
+}
