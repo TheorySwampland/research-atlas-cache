@@ -1,0 +1,63 @@
+{
+  "batch": 17,
+  "date": "2026-10-28",
+  "target_repository": "ACACIA0047/research-cache",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_remote_main": "57ace64969e6f33862352ec3d7a16ea15819d31a",
+  "previous_attempt_commit": "6cfa0ab867da65aca786271f3dd3244c0ec7cf67",
+  "previous_attempt_entry_blob": "36c038057cee7640ce805131f7336b38dbfc1c32",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "dependency": [
+    {
+      "kind": "cache algebra identity",
+      "path": "work/su3-quartic-core-geometry.md",
+      "blob_sha": "322388270c21f374fece6b8e120947294b3549d9",
+      "use": "Exact SU(3) covariance identity; its matrix-size and normalization assumptions are retained."
+    },
+    {
+      "kind": "cache full-operator coefficient bound",
+      "path": "work/charge-occupation-localization.md",
+      "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",
+      "use": "Full Yukawa bound 16 sqrt(3) |X| at rank three; not a vacuum expectation."
+    },
+    {
+      "kind": "inherited quantum threshold, used only in final spectral corollary",
+      "path": "research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md",
+      "blob_sha": "d4bd963299127ef39708b548cd4646ebd16d3eee",
+      "use": "Equation (4), sharp full-operator ordinary SU(3) sector threshold asymptotic; inherits its stated exterior and lower-bound proof chain."
+    }
+  ],
+  "primary_background": [
+    {
+      "author": "Lawrence C. Evans and Maciej Zworski",
+      "title": "Lectures on Semiclassical Analysis, version 0.2",
+      "url": "https://math.mit.edu/~vwg/semiclassicalEvansZworski.pdf",
+      "location": "Chapter 5, Theorems 5.2-5.4, printed pages 75-79",
+      "use": "Standard existence and positivity of semiclassical measures and local principal-symbol support calculus. Tightness and BFSS angular constraints are proved in the new note.",
+      "inspection": "Parsed theorem text and page screenshots inspected."
+    }
+  ],
+  "result_scope": [
+    "Global classical infimum on equal-three/equal-four angular rays, all position ranks and colors, with explicit Gauss-law-compatible escape and nonattainment.",
+    "Uniform classical positive excess on each bounded natural-scale configuration region.",
+    "Explicit quantum leading excess under a stated uniform first-radius-moment budget.",
+    "Conditional necessity of divergent scaled first moment for actual subthreshold ordinary-sector eigenstate families."
+  ],
+  "not_established": [
+    "A positive eigenvalue at any new color rank.",
+    "Quantum absence or an actual exclusion interval.",
+    "Arbitrary unequal angular weights or all color ranks.",
+    "Escape of all probability mass inferred merely from first-moment divergence.",
+    "The sign of a subleading intercluster quantum binding correction."
+  ],
+  "validation": "Necessary internal analytic checks only; no numerical example, search, new research script, independent review or formal verification.",
+  "branch_cleanup": "No branch deletion executed and no new temporary branch created; existing pending inventory and cleanup script retained.",
+  "local_delivery_blob": {
+    "ATTEMPT.md": "c2acfba7c6dad8cab456a86d5f406aa505ad9ca8",
+    "output/batch-017.md": "80e3126111143a76dcecd6e060ff683efe647795",
+    "work/su3-equal-angular-quantum-escape.md": "7f475f2f59728d9bfd3358b642de9be7731dd6d9",
+    "work/su3-global-equal-angular-minimum.md": "e80496c86d8ad1e1c262035a128aac0c2eeb87e0"
+  }
+}
