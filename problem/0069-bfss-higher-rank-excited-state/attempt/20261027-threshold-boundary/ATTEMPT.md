@@ -2,75 +2,69 @@
 
 **目标：** 判定[第 69 题](../../problem.md)：每个固定 N>=3 的未形变、去质心、规范单态 BFSS Hamiltonian 是否有无界正点谱。
 
-**状态：** 最新编号批次仍为 batch 018；本次为“无谱窗压缩的完整力模型排斥”续篇，接续 `a45554581d009f8aefe8dfa4358499d362c9d39c`。原问题仍未解决，没有新的高秩正能本征态或原始父算子的谱排除区间。
+**状态：** 最新编号批次仍为 batch 018；本次为“带荷阈值与快模间隙的定量化”续篇，接续 `597cef09ec054bf2f4c512d5fc1894035082e8be`。原问题仍未解决，没有新的高秩正能本征态或全局点谱排除区间。
 
-**本次结论：** 在明确高角动量范围中，不用本征态方程、时间平均或能量窗投影，直接得到完整五阶力模型高于最低允许通道能量的排斥下界。全部子能级、跨能级相干项及其重复回流均保留；原始父算子的高阶余项和快补空间尚未纳入这一结论。
+**本次结论：** 把此前只有定性收敛的带荷子阈值推进到有限尺度误差界，并量化实际物理最高权试探的上界。整个局部快补空间相对于尖锐阈值的充分分离半径可取 O(k^(5/6)sqrt(log(k)))，不再含未知谱亏损 D_k。完整父算子的相对高阶余项仍未闭合。
 
 ## Current continuation
 
-报告：[无压缩力模型排斥](output/continuation-uncompressed-force-repulsion.md)。证明：[瞬时相干力强制估计](work/su2-coherent-force-coercivity.md)、[完整子谱模型的排斥下界](work/su3-uncompressed-force-repulsion.md)。来源：[固定版本记录](input/source-uncompressed-force-repulsion.json)。
+报告：[定量带荷间隙续篇](output/continuation-quantitative-charged-gap.md)。证明：[有限 Gauss 缺陷与带荷子阈值](work/su2-quantitative-charged-threshold.md)、[定量尖锐阈值与完整快模间隙](work/su3-quantitative-sharp-fast-gap.md)。来源：[固定版本记录](input/source-quantitative-charged-gap.json)。
 
-对全部普通子标签 mu_2>=ell>14，保留完整 Clifford 纤维及允许的带荷颜色空间。将颜色平均的横向振子估计在加入 Yukawa 项前优化，再与独立径向/角向逆平方估计组合，得到任意归一化相干态的
-
-\[
-\langle U\rangle\langle T\rangle^2\ge3L_\ell^2D_\ell/32,
-\qquad \langle T\rangle\le\langle h\rangle/\chi_\ell.
-\]
-
-其中 L_ell、D_ell、chi_ell 均为证明中给出的有限权重显式常数，不含未知本征态矩或谱隙。定义
+新的经典不等式保留实际 Gauss 误差，而不先令其为零：对 SU(2) 完整角动量参数 l_1>=l_2>=l_3、l_2>0，
 
 \[
-K_\ell=(3L_\ell^2D_\ell\chi_\ell^2/32)^{3/2},
-\qquad \mathcal M=(|\nabla U|^2+V_F(\nabla U))/4.
+H_B\ge\left(1-\frac{|\mathcal G|^2}{4(l_2^2+l_3^2)}\right)_+^{2/3}F(l_1,l_2,l_3).
 \]
 
-原始力多项式与完整 Yukawa 范数给出
+证明利用完整角动量尾不等式，误差只除以第二协方差本征值，没有除以可能为零的第三个本征值。结合正的 Gaussian 相空间概率、完整角动量方差和颜色 Casimir，在 mu_2>=ck、mu_1<=Mk、e_2(mu,tau)<=E_0 k^(4/3) 上得到
 
 \[
-\langle\mathcal M\rangle\ge K_\ell/\langle h\rangle^3-24.
+e_2(\mu,\tau)\ge k^{4/3}F(\mu_1/k,\mu_2/k,\mu_3/k)
+-Ck^{5/6}-C_G\tau(\tau+1)k^{-2/3}.
 \]
 
-这里 h 的期望不是本征值；不同子能量间的全部相干项均保留。进一步对 E^{-3} 取凸切线，得到作用于整个子 Hilbert 空间的线性形式不等式
+下界常数在证明中显式给出。能量上限本身也显式限制 mu_1/k，因此可用于整个允许子标签集合。所有带荷子态和完整 Clifford 纤维均保留。
+
+另一方面，对已有精确最高权调和多项式构造收缩的规范/旋转不变形状包络，完整支付归一化与动能。它在重合形状和第三权重为零时仍给出统一上界。对父标签 rho_3>=ck、rho_1<=Ak，最低允许普通通道能量满足
 
 \[
-\boxed{\mathcal M+\frac{3K_\ell}{\Lambda^4}h
-\ge\left(\frac{4K_\ell}{\Lambda^3}-24\right)I.}
+\tau_\rho=k^{4/3}F(\rho_2/k,\rho_3/k,\rho_4/k)
++O_{c,A}(k^{5/6}\sqrt{\log(k+2)}).
 \]
 
-这一步不是仅证明一个低能窗内的正矩阵，而是以显式的子能量预算支付其完整补空间。因此在此范围内，不需要再假定模型演化留在准备窗内，也不需要控制微小子谱分母。
+下侧可去掉对数。将 tau_rho 识别为实际父算子的本质谱底，仍以源单元已列明的完整外部阈值定理为前提；并未由模型直接推断。
 
-对完整五阶系数 Hamiltonian
+对每个快占据 j，完整物理约束给出 mu_i>=rho_(i+1)-j-2、tau<=j/2。新的定量下界与高占据处的环境子 Hamiltonian 非负性合成作用于**全部占据级**的
 
 \[
-\mathsf H_a=T_C+h+a(C)\mathcal M,
+h_2^{amb}\ge k^{4/3}f_\rho-C_0k^{5/6}-Vk^{1/3}\mathcal N_f.
 \]
 
-设 e_* 为最低允许子通道能量、Lambda>=e_*，并令 nu=3K_ell/Lambda^4、gamma=K_ell/Lambda^3-24。若 gamma>0、0<=nu a<=1，则
+代入已证明的原始物理局部形式比较，得到
 
 \[
-\boxed{\mathsf H_a\ge T_C+e_*+\gamma a(C).}
+q_3[\Psi]\ge(\tau_\rho+\sqrt{3/2}R_0)\|\Psi\|^2,
+\qquad R_0\ge\max\{2^{20},C_*k^{5/6}\sqrt{\log(k+2)}\}.
 \]
 
-所有子能级和相互跃迁均包含在这个闭形式结论中，中心动能没有损失。该**模型**没有低于 e_* 的谱，也没有恰处于 e_* 的 L2 本征态；不排除高于阈值的嵌入点谱。
-
-对普通父标签 rho，标量快基态通道强制 mu_2>=rho_3-2，可取 ell=rho_3-2。只有将 e_* 识别为真正父算子的本质谱底时，才另用源单元已列明的全算子外部定理。在固定正阈值角动量射线 rho/k->(a,b,c,d)、c>0 上，选 Lambda=E_0 k^(4/3) 高于通道底，则 gamma 为 k^2 阶、nu 为 k^(2/3) 阶。对于实际 a=(sqrt(3/2)R)^(-5) 和 R=k^(1/3)L，排斥项为 k^(1/3)L^(-5) 阶，用于支付子能量混合的比例仅为 O(k^(-1)L^(-5))。
-
-**严格边界：** 此处是完整子谱的五阶残余模型，不是完整 H_3 的直接下界。源单元的六阶误差仍只具有其明确的有限源估计，尚未给出对所有高能系数字段成立、相对于 k^2 R^(-5) 的小形式界。物理快图、全部快补空间、投影/坐标边界流及其它形状区域仍须联合处理。e_* 是最低允许通道能量，不能替换为任意更高的指定子本征能量。
+适用域仍是明确的标量法向管、实际平测度拉回和逐纤维快真空正交条件。常数由新下界及实际试探的有限预算定义，不含未知子谱收敛模。该尺度仍大于自然的 k^(1/3)，没有把此前单个 Yukawa 源像的自然尺度间隙推广成整个补空间的自然尺度定理。
 
 ## Remaining task
 
-在本次高角动量范围中，完整五阶力模型内部的子能级回流已经不再是符号判断的缺口；下一目标是实际父算子的余项与快图耦合相对于上述显式排斥量的统一控制。此前尖锐局部快间隙、实际混合 Yukawa 源的转移矩与尾界继续作为互补输入，不能在未支付投影边界和物理余项时宣称已经获得全局 Feshbach 逆。
+本次关闭了尖锐局部快间隙中的定量收敛率缺口，并未关闭全局谱问题。局部受约束形式不是完整 Hamiltonian 的约化子空间；仍须将实际快图、高阶余项、投影及坐标边界流、其它形状区域合入同一全算子估计。
 
-领先经典 SU(3) 紧核心路线已由第十八批任意角动量定理覆盖，不重复改变颜色形状、位置秩或角动量比例来寻找相同领先机制。固定低角动量的高径向激发、其它非紧尺度及其它秩仍不由本次结论决定。
+上一续篇已证明：在明确高角动量范围内，保留完整子谱和全部跨能级相干项的五阶力模型有 k^2 R^(-5) 阶排斥。下一动力学任务依然是让原始父算子的余项与慢快耦合相对于此正量受控，不能仅凭新的局部间隙宣称获得全局 Feshbach 逆。
+
+领先经典 SU(3) 紧核心路线由第十八批任意角动量定理覆盖，不重复改变颜色形状、位置秩或不等角动量来搜索同一领先机制。其它角动量尺度、固定低角动量的高径向激发以及其它颜色秩仍不由本次结论决定。
 
 ## Preserved history
 
-此前入口逐字归档为[本次续篇前的入口](ENTRY-before-uncompressed-force-repulsion.md)，使用原 Git blob `ad3d76d8842a6f95832c5a8388dc536eb1d8cce2`，其相对链接保持有效。该归档继续链接前两份历史入口，全部早期文件索引保留。
+此前入口逐字归档为[本次定量化前的入口](ENTRY-before-quantitative-charged-gap.md)，使用原 Git blob `a811f5b7b10a7e31111ed2e74c404aec15ec9bfc`。该归档继续连接全部早期入口，原有相对链接与文件索引保持有效。
 
-[尖锐能量平移与实际跃迁](output/continuation-sharp-shifted-gap.md)、[能量平移快模间隙](output/continuation-energy-shifted-fast-gap.md)、[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)、[第十八批](output/batch-018.md)及所有更早证明、报告、脚本和来源记录均未改写。
+[无谱窗压缩的力模型排斥](output/continuation-uncompressed-force-repulsion.md)、[尖锐能量平移与实际跃迁](output/continuation-sharp-shifted-gap.md)、[能量平移快模间隙](output/continuation-energy-shifted-fast-gap.md)、[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)及全部编号批次的原文件均保留。
 
 ## Source and maintenance
 
-只读源固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。初始远端基线为 `7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1`；只写本尝试，按最新 main 的预期 SHA 快进发布并保留并发修改。
+只读源固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。初始远端基线为 `d4674b2931b240ca0ecfbf37a0fdf85578e954a9`。仅写本尝试，按最新 main 预期 SHA 快进发布，保留所有并发修改。
 
-本次为解析研究，仅进行新推导必需的系数、凸性方向、全颜色空间和闭形式定义域检查。没有新增数值算例、谱对角化、研究脚本、独立复核、机器证明或不可用的子智能体执行记录。未新增临时分支；旧分支删除未执行，原有待清单与清理脚本保持原样。
+本次为解析探索，只作新推导必需的代数、定义域、尺度和归一化检查；没有数值算例、谱对角化、研究脚本、独立复核、机器证明或不可用的子智能体执行记录。未新增临时分支；旧分支删除未执行，原有待清单和清理脚本保持原样。

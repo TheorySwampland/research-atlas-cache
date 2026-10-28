@@ -1,0 +1,83 @@
+{
+  "date": "2026-10-28",
+  "continuation": "quantitative-charged-gap",
+  "target_repository": "ACACIA0047/research-cache",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_remote_main": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
+  "previous_attempt_commit": "597cef09ec054bf2f4c512d5fc1894035082e8be",
+  "previous_entry_blob": "a811f5b7b10a7e31111ed2e74c404aec15ec9bfc",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "dependency": [
+    {
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "path": "research/bfss-higher-rank-excited-states/work/su2-classical-minimum.md",
+      "commit": "104716666422a5bb310d009b335baf713fea58a5",
+      "role": "Exact zero-Gauss SU(2) minimum F and its boundary optimizer. The finite nonzero Gauss defect inequality is new."
+    },
+    {
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "path": "research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md",
+      "commit": "104716666422a5bb310d009b335baf713fea58a5",
+      "blob": "d4bd963299127ef39708b548cd4646ebd16d3eee",
+      "role": "Exact invariant highest-weight harmonic polynomial, pointwise shape envelope, invariant fermion, harmonic kinetic identity and bounded-shift ordinary channel construction. The uniform moving-shape rate is newly proved. Its exact full-parent exterior identification is used only when explicitly stated."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
+      "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su3-angular-fast-gap.md",
+      "role": "Ambient child coercivity, full finite Clifford rotation bound and ordinary angular redistribution. These inherited physical estimates are not independently re-audited."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
+      "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su3-scalar-normal-kinetic-split.md",
+      "role": "Original-Hamiltonian local form comparison retaining the child coefficient one, three quarters of the full scalar fast occupation, exact density and boundary convention. Still a constrained local form, not a global reducing complement."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
+      "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su3-mixed-yukawa-energy-transfer.md",
+      "role": "Eigenfunction radial localization and weighted polynomial domains. The finite scaled first and second radius budgets are evaluated in the new proof."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
+      "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su2-charged-threshold-bridge.md",
+      "role": "Earlier qualitative charged lower limit and sharp local gap with unevaluated spectral deficit. The new rate strengthens, rather than overwrites, that result; the exact color constraint tau<=j/2 is retained."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
+      "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su3-uncompressed-force-repulsion.md",
+      "role": "Current physical-relative-remainder target; its complete force-model sign theorem is unchanged and is not promoted to a parent theorem."
+    }
+  ],
+  "external_primary_background": [
+    {
+      "author": "Johannes Keller and Caroline Lasser",
+      "title": "Propagation of Quantum Expectations with Husimi Functions",
+      "identifier": "arXiv:1207.7211v2",
+      "url": "https://arxiv.org/html/1207.7211",
+      "section": "2.2",
+      "role": "Standard Weyl/anti-Wick Gaussian convolution background. Only degree-at-most-four identities are used, and their constants are derived directly in the new note."
+    }
+  ],
+  "new_result": [
+    "All-configuration finite-Gauss-defect SU(2) classical bound with no third-covariance inverse.",
+    "Uniform charged quantum lower error C k^(5/6)+C_G tau(tau+1) k^(-2/3), with displayed finite constants.",
+    "Uniform exact physical trial upper error O(k^(5/6) sqrt(log(k))) through repeated radii and the third-weight boundary.",
+    "Two-sided lowest ordinary channel threshold rate and an all-grade energy redistribution inequality.",
+    "Sufficient whole local fast-complement sharp-threshold radius O(k^(5/6) sqrt(log(k))), conditional on the inherited local comparison and, for the actual parent threshold interpretation, its exterior theorem."
+  ],
+  "not_proved": [
+    "Natural k^(1/3) radius for the whole sharp-threshold fast complement.",
+    "Uniform relative order-six parent remainder at the k^2 R^(-5) repulsion scale.",
+    "Global reducing Feshbach inverse, global spectral exclusion, a new higher-rank eigenstate, or the original all-rank assertion."
+  ],
+  "execution": "Analytic continuation with necessary internal derivation checks only. No numerical example, spectral diagonalization, new research script, independent audit, formal verification, or subagent execution.",
+  "publication": "Expected-SHA fast-forward of current main; preserve concurrent work and all earlier proof files; archive the prior entry by its exact blob; create no temporary branch.",
+  "branch_cleanup": "Old pending cleanup unchanged; no branch deletion performed in this continuation."
+}
