@@ -32,9 +32,11 @@ is exact. For any interval \(A\) containing all the shifted scalar charges \(a-d
 \[
 \max_{b\in A}|r_{N,J}(b,m)|
 \ge \frac{|q_{N,J}(a,m)|}{\|D_{N-J}\|_1}
-=\frac{|q_{N,J}(a,m)|}{2^{N-J-1}}
+\ge\frac{|q_{N,J}(a,m)|}{2^{N-J-1}}
 \quad(N-J\ge2).
 \]
+Here \(\|D_m\|_1\le2^{m-1}\); equality is not required and is not generally valid because subset exponents can coincide and cancel. This normalization correction is recorded in the fifteenth continuation; the safe transfer bound is unchanged.
+
 The denominator cost is only \(O(N)\), not \(O(N^2)\). Thus an actual exponentially large coefficient of the *fully assembled polynomial* \(Q_{N,J}\) would transfer its \(N^2\)-rate to some coefficient of the original residual, **provided the full scalar shift interval fits the prescribed local window**.
 
 This last qualification is decisive: \(\deg D_{N-J}=\Theta(N^2)\) for \(J=o(N)\), so the displayed detector is not local in scalar charge and does not itself prove the prescribed shrinking-window lower bound. A new localized detector \(Q\) with \(o(N^2)\) scalar shift width, or a proven concentration theorem for the convolution, is required. The finite charge-stencil theorem of batch eleven does not remove this issue automatically.
