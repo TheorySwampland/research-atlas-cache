@@ -1,98 +1,120 @@
-# BFSS 实际角块带荷预算与降秩比较
+# BFSS 有限环境相干筛选与可解码低能子码
 
 **目标：** 判定 [题面](../../problem.md) 中完整 singlet 能量的顺序极限与 \(t^{14/5}\) 精确系数命题。  
-**路线：** 从此前的补秩筛选转向实际降秩：直接控制物理热态或均匀谱态取角块后产生的总 Gauss 电荷，再与保留完整相互作用的角块恒等式组合。  
-**状态：** 第十六批解析推导完成；原题仍未解决，新证明尚未经独立复核。  
-**当前结论：** 删去 \(r\) 个颜色后，实际角块边缘态的总 Casimir 均值有 \(O(rN^2)\) 上界。由此得到从原物理秩 \(N\) 向较小秩 \(N-r\) 的 Casimir 罚项模型的真实热迹及谱计数比较，误差在 \(r=o(N^a)\) 时消失。该降秩方向已具体实现，但与旧补秩构造的可用尺度尚不匹配，未形成同秩闭环。
+**路线：** 将连续 flavor 筛选离散为有限 Kraus 通道，控制相干环境的大小，再推导有序谱比较与可恢复量子子码；不把仅有的熵界当作相干恢复。  
+**状态：** 第十七批解析推导完成；原题仍未解决，新推导尚未经独立复核。  
+**当前结论：** 连续平均可以用多项式个完整 flavor 赋值替代，同时保留整个源低能空间的能量形式界。所得通道的环境对数维数为次广延阶，给出带明确索引除数的有序谱比较；任意具有正广延态数率的源能量窗中，存在相同领先对数维数的可解码量子子码。降秩／补秩尺度仍未闭合，匹配低能态数与固定参数热极限尚未得到。
 
 开始日期：2026-10-27（Asia/Shanghai）。本批日期：2026-10-28。
 
 ## 题面与接续
 
-保持原 Hamiltonian、\(g_N^2=1/N\)、全部费米模式、普通完整 singlet 迹、正标量质量、未扣除的能量零点，以及先 \(N\to\infty\)、再 \(m\downarrow0\)、最后 \(t\downarrow0\) 的顺序。目标仍为
+保持原 Hamiltonian、\(g_n^2=1/n\)、全部原费米模式、普通完整 singlet 迹、正标量质量、未扣除的能量零点，以及先 \(n\to\infty\)、再 \(m\downarrow0\)、最后 \(t\downarrow0\) 的顺序。目标仍为
 \[
 \frac{e(t)}{t^{14/5}}\longrightarrow
 C_{\rm target}=\frac9{14}4^{13/5}15^{2/5}(\pi/7)^{14/5}.
 \]
 
-本批起始读取 main 为 `3849a09b2b61bb6bf30c028093dedc8b27f6e213`；本尝试入口仍为第十五批 `27827842630ce355926e7a1ebc19777de9822299` 的版本，blob 为 `8eaf8aead0763436ce4e5099cd18647e1fa1f488`。提交准备时读取 `3bc7a3ce3f4ac5f0565a49ef8c76c84d0e11e808`，入口未变。源 main 保持 `104716666422a5bb310d009b335baf713fea58a5`，只读。
+本批起始读取 main 为 `732f19d6164ea7f5e0e29046ac969123d0b6b1d1`，即第十六批；入口 blob 为 `2285c99dbb145c8580f07f64c7f68fd2fb383270`。准备提交时读取 `a45554581d009f8aefe8dfa4358499d362c9d39c`，入口仍未变化。源 main 再次读取为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。
 
-[第十五批完整入口](https://github.com/ACACIA0047/research-cache/blob/27827842630ce355926e7a1ebc19777de9822299/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前结果、量词、提交和证明索引。直接读取了第十五批热传递，以及源完整缺陷比较中的实际角块、边界熵和完整 Yukawa 归一化。只修改本入口并新增两篇证明，保留全部旧文件和其它并行工作。
+[第十六批完整入口](https://github.com/ACACIA0047/research-cache/blob/732f19d6164ea7f5e0e29046ac969123d0b6b1d1/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前结果、量词、提交、依赖及证明索引。直接接续第十五批 [统一谱筛选通道](work/uniform-spectral-screen-channel.md)，并读取源带荷恢复、未作 flavor 平均的角块导数上界，以及固定旁观块几何。第十六批的角块电荷估计与两向比较完整保留；没有将当前新通道冒充其逆映射。本批只新增两篇证明并更新入口。
 
-## 第十六批：实际角块的总 Gauss 电荷
+## 第十七批：连续平均的有限分支化
 
-固定 \(N\ge4\)、\(n=N-r\ge N/2\)。将原物理态对角块以外的全部玻色、费米模式作偏迹，并按 \(Y=\sqrt{N/n}\,X_{\rm corner}\) 作酉伸缩，得到真正的秩 \(n\) ambient 态 \(\tau_n\)。它是规范不变的，但通常不支持于 singlet。
-
-令
+固定 \(0<m\le1\)、\(0\le a<1/5\)、\(c>0\) 和有限源能量密度窗 \(E_*\)。设
 \[
-\mathcal K_N(\rho)=\sum_{I,a}\operatorname{Tr}\rho\,p_I^a|X|^2p_I^a.
+\widehat H_n=H_{n,m}^{\rm amb}+cn^{-a}\mathcal C_n,
+\quad \mathscr E_n=\mathbf1_{[0,E_*n^2]}(\widehat H_n)\mathscr H_n^{\rm amb},
 \]
-本批给出完整有限态估计
 \[
-\boxed{\begin{aligned}
-\operatorname{Tr}(\mathcal C_n\tau_n)
-\le{}&48r(Nr-1)+128nr^2+8rn^2\\
-&+\frac{8rn}{N(N^2-1)}\mathcal K_N(\rho).
-\end{aligned}}
+q_n=\left\lceil\sqrt{R+1}\,n^{(1+a)/2}\right\rceil,
+\quad R=\max\{1,E_*/c\},\quad M_n=n+q_n,
+\quad\gamma=(1-5a)/14.
 \]
-这里 \(\mathcal C_n\) 包含角块玻色轨道及全部角块费米贡献。证明对随机基本表示投影使用精确 Haar 二阶矩，先保留九个轨道流的总和，再利用原完整 Gauss 约束将其转换为有界的完整费米 Casimir；没有把九个轨道流分别粗估，也没有把边缘态误当成 singlet。
+这里 \(\mathcal C_n\) 是总 Gauss Casimir，而非只含费米项的 Casimir。
 
-通过带 \(|X|^2\) 权重的本征方程积分分部，直接证明实际 Gibbs 态及任意固定上能量密度内的均匀物理谱态满足
+将径向极分解、表示因子偏迹、局域化和各个实际 singlet 分支写成 Kraus 算符后，每个完整 flavor 赋值本身已是保迹通道。所需 Kraus 数至多
 \[
-\mathcal K_N(\rho)\le C N^4,
+\Gamma_n=J_n\sum_{\lambda\in\mathscr L_n}d_\lambda,
+\qquad J_n\le\lceil256n/q_n\rceil,
+\qquad \log\Gamma_n=O(n^{1+a}\log n).
+\]
+无需以另一个高维 Haar 离散化来实现颜色 twirl，也不额外损失第二个表示维数因子。
+
+源逐 flavor 导数及完整轨道／势界给出保守估计
+\[
+\|\Xi_{\boldsymbol u}^{*}(H_{M_n,m}^s)\|\le Cn^4
+\]
+在整个有限源空间上一致成立。这一步使用未平均的算符界，不能只由旧平均能量界推出。另一方面，初等振子热上界给出 \(\log\dim\mathscr E_n=O(n^2)\)。因此用自含的有界矩阵浓缩论证，可选 \(s_n=O(n^7)\) 个完整赋值，使其有限平均 \(\widetilde\Psi_n\) 满足
+\[
+\boxed{
+\widetilde\Psi_n(I)\le\Gamma_nI,
 \qquad
-\boxed{\operatorname{Tr}(\mathcal C_n\tau_n)\le C rN^2.}
-\]
-这是实际态中的矩估计，不是假设不同矩可因子化。常数先固定正质量；热态结论在紧正逆温区间一致，谱态结论不损失低能态数。证明见 [corner-gauss-budget.md](work/corner-gauss-budget.md)。
-
-## 第十六批：真实降秩热迹
-
-源记录已有保留完整相互作用的精确角块能量恒等式。本批沿用而不重新认领它；与新 Casimir 预算及已知边界熵控制结合，对
-\[
-\widehat H_{n,m}^{a,c}=H_{n,m}^{\rm amb}+cn^{-a}\mathcal C_n
-\]
-得到
-\[
-\boxed{
-\log Z_{N,m}^s(\beta)
-\le\log\widehat Z_{n,m}^{a,c}(\beta)
-+C\,[Nr+c\,rN^2n^{-a}].
+\widetilde\Psi_n^*(H_{M_n,m}^s)
+\le H_{n,m}^{\rm amb}|_{\mathscr E_n}+\epsilon_n n^2I,
+\qquad \epsilon_n\le Cn^{-\gamma}.
 }
 \]
-该式对固定 \(a\ge0\)、有界 \(c\ge0\)、正质量和紧正逆温区间成立，使用原秩 \(n\) 耦合与同一个质量、温度。其目标是较小秩的罚项 ambient 热迹，而不是未经证明的较小秩物理热迹。
+同一通道对窗口内所有输入态成立，与温度无关。有限选择由正概率论证保证存在；没有声称已数值选出或能够高效计算这些赋值。
 
-特别地，取此前已比较过的 \(0<a<1/5\)，并令 \(r=O(N^b)\)、\(0\le b<a\)，规范化误差为 \(O(N^{b-a})\)。实际输出边缘态的罚项能量已被控制，不再是待验证的电荷矩条件。
+其 Stinespring 环境维数可取
+\[
+D_n\le s_n\Gamma_n,
+\qquad \boxed{\log D_n=O(n^{1+a}\log n)=o(n^2).}
+\]
+因而存在精确等距映射
+\[
+\mathcal V_n:\mathscr E_n\longrightarrow
+\mathcal H_{M_n}^s\otimes\mathbb C^{D_n},
+\qquad
+\mathcal V_n^*(H_{M_n,m}^s\otimes I)\mathcal V_n
+\le H_{n,m}^{\rm amb}|_{\mathscr E_n}+\epsilon_n n^2I.
+\]
+环境是数学上的分支记录，**不是原模型新增的零能量自由度**。有限平均也未被证明在 diamond norm 中逼近旧连续通道。完整推导见 [finite-flavor-coherent-screen.md](work/finite-flavor-coherent-screen.md)。
 
-## 第十六批：真实降秩态数
+## 第十七批：有序谱而非仅平均能量
 
-对原物理均匀谱态，在被删因子中取有限玻色占据投影，再作偏迹。得到的好分支是原边缘态的正子密度矩阵，因此目标正能量不会增加；这一点不要求删去因子的占据投影与相互作用 Hamiltonian 对易。
-
-对任意固定上能量密度 \(E_*\)，上述 \(0\le b<a<1/5\) 的秩范围给出
+将上述精确等距映射用于 min--max，保留环境带来的重数，得到
 \[
 \boxed{
-\widehat{\mathcal N}_{N-r}^{a,c}
-\left(e+O(N^{-(a-b)})\right)
-\ge
-\exp[-O(N^{1+b}\log N)]\,\mathcal N_N^s(e),
-\qquad0\le e\le E_*.
+E^{s,(M_n)}_{\lceil j/D_n\rceil}
+\le\widehat E^{(n)}_j+\epsilon_n n^2,
+\qquad \widehat E_j^{(n)}\le E_*n^2.
 }
 \]
-两个态数均为实际未截断 Hamiltonian 的累计本征态数；密度阈值分别按各自秩平方归一化。完整证明保留精确阈值、有限被删空间维数和概率因子，见 [downward-soft-gauss-comparison.md](work/downward-soft-gauss-comparison.md)。这不是逐能级保重数的等距映射，也不要求微正则熵凹性、系综等价或低能级间隙。
-
-## 剩余尺度障碍
-
-此前向上筛选需要
+于是同一固定通道同时给出所有 \(0\le x\le E_*\) 的累计态数比较
 \[
-q_n\asymp n^{(1+a)/2}.
+\mathcal N_{M_n}^s\!\left[(n/M_n)^2(x+\epsilon_n)\right]
+\ge\left\lceil\widehat{\mathcal N}_n(x)/D_n\right\rceil.
 \]
-本批降秩后的罚项密度预算为 \(O(rn^{-a})\)。若直接代入 \(r=q_n\)，该预算变为 \(n^{(1-a)/2}\)，并不趋零。因此不能把两个已证明的方向拼接成同秩物理比较；这只是现有上界的尺度失配，不是对更好构造的不可能性证明。
+不再另付谱 Markov 步骤的窗口概率因子，也不需要在通道本身的误差之外再引入正能量松弛。但索引除数 \(D_n\) 不能删去；这不是直接进入原物理空间的逐能级保重数等距映射。
 
-当前新的具体控制目标是：进一步利用角块与边界的联合玻色／费米电荷抵消，或改用不产生该罚项代价的降秩机制。本批已把实际边缘态的总电荷及其热力学后果写成可继续改进的显式量，而未选择出唯一热极限。
+## 第十七批：保持领先维数的可解码量子子码
 
-## 依赖与证据边界
+令 \(d_n(x)=\widehat{\mathcal N}_n(x)\)。对有限环境维数 \(D\)、恒等像预算 \(\Gamma\) 的通道，本批直接计算 Haar 随机 \(k\) 维子空间的二阶矩，得到记录与逻辑参考的解耦界
+\[
+\mathbb E\|\rho_{RE}-\pi_R\otimes\sigma_E\|_1
+\le\sqrt{2kD\Gamma/d}.
+\]
+应用于同一筛选通道的任意较小源窗，对任意固定 \(s>0\)，只要该窗有正广延态数率，就存在编码和解码，使
+\[
+\log k_n\ge\log d_n(x)-\log D_n-\log\Gamma_n
+-4s\log n-O(1),
+\]
+且一个 \(k_n\) 维最大纠缠态传输并解码后的迹范数误差不超过 \(2n^{-s}\)。因此
+\[
+\boxed{n^{-2}\log k_n=n^{-2}\log d_n(x)-o(1).}
+\]
+每个编码输入态的真实物理输出平均能量都不超过 \(n^2(x+\epsilon_n)\)，而非仅对平均码态成立。
 
-新总 Casimir 推导自含。应用中的热矩只用初等 ambient 振子上界、不变 Gaussian 下界及既有径向算符估计；不需要长篇广延热覆盖、dilute-block 下界或几何筛选恢复。角块完整相互作用恒等式及原有边界熵界按固定源版本引用，未重新认证其上游证明。Haar 二阶矩和量子熵的标准 primary-source 背景在正文注明。
+这比“Rényi 熵损失次广延”多控制了实际量子相干信息；但仅对选出的子码给出纠缠传输结论，**没有**证明整个源空间的可逆恢复或 diamond-norm 接近恒等。输出具有平均能量预算，不被宣称严格支持于相应目标谱窗；解码器也没有低能量实现或高效算法保证。谱比较与量子码结论的精确区分见 [coherent-screen-spectrum-code.md](work/coherent-screen-spectrum-code.md)。
 
-本批没有新增算例、参数扫描、旧脚本重跑、独立子智能体复核或形式验证，也未声称使用不可用的团队能力。前十五批仍有效的结论及其来源边界全部保留。
+## 依赖、取舍与剩余目标
 
-固定小正质量下每个所需温度的全序列能量极限、随后零质量能量极限，以及匹配的低能态数渐近和 \(t^{14/5}\) 精确系数仍未解决。
+新的有限分支、相干环境、有序谱和解耦推导均在正文给出。矩阵浓缩及 one-shot decoupling 的标准 primary-source 背景已注明，未将它们当作 BFSS 热力学结论。筛选几何、径向整谱能量预算及未平均导数估计仍是固定源版本的继承输入。本批不使用长篇广延热覆盖或 dilute-block 下界，全部结论先固定严格正质量。
+
+本轮没有改善第十六批的 \(O(rN^2)\) 角块电荷界，也未证明旁观块可以在原物理模型中无代价吸收这个环境。现有向下范围 \(r=o(N^a)\) 与向上缓冲 \(q_n\asymp n^{(1+a)/2}\) 仍失配。因此不能由本批的相干等距映射或子码推出同秩闭环、乘法扩秩或唯一热极限。
+
+本批为解析探索，没有新增算例、数值抽样、参数扫描、旧脚本重跑、独立子智能体复核或形式验证。没有调用不可用的子智能体能力。前十六批仍有效的结论、来源等级及量词全部保留。
+
+原题所需的固定小正质量全序列能量极限、随后零质量能量极限，以及匹配的 \(9/14\) 态数渐近和 \(t^{14/5}\) 精确系数仍未证明。下一实质目标仍是实际角块电荷／几何恢复的尺度改进，或对明确的罚项 Hamiltonian 取得匹配态数估计；本批提供了可用于后续相干跨秩论证的有限记录，而不是这些缺口的替代。
