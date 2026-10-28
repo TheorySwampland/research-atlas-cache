@@ -2,60 +2,79 @@
 
 **目标：** 判定[第 69 题](../../problem.md)：每个固定 N>=3 的未形变、去质心、规范单态 BFSS Hamiltonian 是否有无界正点谱。
 
-**状态：** 最新编号批次仍为 batch 018；其后有阈值刚性、主颜色超额、内禀块局域化及本次能量平移快模间隙续篇。原问题仍未解决，没有新的高秩正能本征态或全局点谱排除区间。
+**状态：** 最新编号批次仍为 batch 018；本次为“尖锐能量平移与实际 Yukawa 跃迁”续篇，接续 `8898a329c499c8f92636f2f8083da94c92b058f3`。原问题仍未解决，没有新的高秩正能本征态或全局点谱排除区间。
 
-**本次结论：** 在明确的 SU(2)+1 局部管与快基态正交条件下，得到原始完整物理算子的下界，完整带荷子 Hamiltonian 的系数保持为一，另保留正的快模占据项。不再先用零代替子系统能量，但任意给定激发能量仍需单独控制较低子能通道。
+**本次结论：** 在已列明的全算子阈值定理前提下，整个局部快补空间可以相对于实际尖锐阈值取得正间隙，所需半径为 R_k=o(k^(4/3))，但尚无显式收敛速率。另一方面，实际混合 Yukawa 源有精确标量 Gram、显式向下能量矩及任意固定幂的跃迁尾界；其正确截断后的物理源像已能在自然高角动量尺度上取得相对于实际子本征能量的正间隙。这两种范围不能混同。
 
 ## Current continuation
 
-报告：[能量平移后的快模间隙](output/continuation-energy-shifted-fast-gap.md)。证明：[标量法向坐标及完整子能量](work/su3-scalar-normal-kinetic-split.md)、[角动量分配与快模间隙](work/su3-angular-fast-gap.md)。来源：[固定版本记录](input/source-energy-shifted-fast-gap.json)。
+报告：[尖锐能量平移与跃迁续篇](output/continuation-sharp-shifted-gap.md)。证明：[带荷子阈值与整个局部快补空间](work/su2-charged-threshold-bridge.md)、[实际混合 Yukawa 源的能量转移](work/su3-mixed-yukawa-energy-transfer.md)。来源：[固定版本记录](input/source-sharp-shifted-gap.json)。
 
-对 X_i=C_i H_p+B_i+Y_i、C dot Y=0 的标量中心法向坐标，R=|C|>2^20、|B|<2^-12 R、|Y|<1，显式推导包含 Y 依赖的准确测度密度。完整规范动能通过正平方分解保留全部子系统和横向导数，密度代价不超过 512/R^2。该坐标不等同于前一续篇的协方差投影或源单元的完整慢流形真法向坐标。
-
-对真实平测度拉回 phi，若每个 C,B 纤维均与标量中心快基态正交，则
+对普通父标签 rho^(k)/k -> (a,b,c,d)、c>0，完整快占据 j 对子标签与颜色自旋给出
 
 \[
-q_3[\Psi]\ge\langle\phi,h_2^{amb}\phi\rangle+
-\frac34\langle\omega\mathcal N_f\rangle-2^{15}\langle R^{-2}\rangle,
-\qquad\omega=\sqrt{3/2}R.
+\mu_i\ge\rho_{i+1}-j-2\quad(i=1,2,3),\qquad\tau\le j/2.
 \]
 
-这里保留全部快模及全部 128 个 Majorana。h_2^amb 包括带 SU(2) 颜色荷的子态；快激发可能携带颜色荷，不能错误地只保留规范单态子系统。子系统非负性来自全部十六个超荷平方的平均，不是带荷空间上单个超荷的平方恒等式。中心中性使非零快模总占据至少为二。
+新证明将尖锐 SU(2) 半经典下界推广到 tau=o(k) 的带荷子系统：缩放后的完整 Gauss Casimir 趋零，因此极限测度满足经典 Gauss 约束，而不是在有限 k 时擅自删去带荷子态。
 
-普通 Spin(9) 父标签 rho 与快占据 j 强制子标签满足 mu_2>=rho_3-j-2。设
+对每个 E_k/k^(4/3)->F(b,c,d)，拼接全部低快占据与全部高快占据，得到存在
 
 \[
-t=(\rho_3-16\sqrt2)_+,\qquad
-E_\rho=3^{4/3}t^{4/3}/4,\qquad v_\rho=(3t)^{1/3},
+k^{1/3}=o(R_k),\qquad R_k=o(k^{4/3}),\qquad
+q_3[\Psi]\ge(E_k+\sqrt{3/2}R_k)\|\Psi\|^2.
 \]
 
-得到同一原始物理形式上的
+该式作用于此前明确的局部标量法向管及快基态正交形式。在继承的尖锐普通扇区全算子阈值定理下，E_k 可取实际本质谱阈值。半径公式中保留低占据带荷谱亏损 D_k；已证明其为 o(k^(4/3))，尚未求出有效收敛速率，不能将结果宣传成整个快补空间在 R=O(k^(1/3)) 上的尖锐间隙。
+
+实际混合 Yukawa 顶点 V_Y 从标量快真空产生的源 S_C 满足
 
 \[
-q_3[\Psi]\ge E_\rho\|\Psi\|^2+
-\langle(3\omega/4-v_\rho)\mathcal N_f\rangle-2^{15}\langle R^{-2}\rangle.
+S_C^*S_C=192I/\omega,\qquad J_C=\sqrt{\omega/192}S_C,
+\qquad J_C^*J_C=I,\quad\mathcal N_fJ_C=2J_C,
+\quad\omega=\sqrt{3/2}|C|.
 \]
 
-在明确半径条件下，局部快补空间高于 E_rho 的间隙至少为 sqrt(3/2)R_0/2。半径随角动量的幂为三分之一；同时保留固定几何入口半径。
+包括全部子系统与中心 Clifford 方向。若 h_2 psi=e psi，则完整带荷输出上的精确转移恒等式为
 
-**严格边界：** E_rho 是显式下比较能量，不是精确子本征值或尖锐解离阈值。在任意实际激发能量 e 处仍须支付 e-E_rho，不能把上述自然尺度结论冒充在任意 e 处成立的 Feshbach 间隙。局部快基态正交形式不构成全 Hamiltonian 的约化子空间；截断、投影尾部、边界流、相互作用快基态及较低子能回流仍须处理。尚未确定快基态通道的有符号束缚修正。
+\[
+J_C^*h_2^{amb}J_C=h_2^{amb}-V_{F,2}/24,\qquad
+\|(h_2^{amb}-e)J_C\psi\|^2=\frac23\langle|B|^2\rangle_\psi.
+\]
 
-## Research direction
+令 beta_mu=sqrt(3/8)(mu_2-16sqrt(2)+2)>0，原始本征方程给出显式矩界
 
-优先控制随高能窗增长的带荷子系统向下跃迁，以及与实际校正快图之间的比较。已有固定有限子能窗的五阶 normal form 和响应不重复构造；新局部形式下界为它们提供保留完整子能量的补空间接口，尚未完成全局拼接。
+\[
+\langle1+|B|^2\rangle\le(1+e/\beta_\mu)^2+1/(8\beta_\mu).
+\]
 
-SU(3) 的领先经典紧核心路线已由任意角动量全局定理覆盖，不再通过改变颜色形状或位置秩重复搜索相同机制。次领先量子相互作用、不同非紧尺度及嵌入点谱仍是原始问题的动力学缺口。
+因此，向下能量跃迁的宽度为 O(e/mu_2+1)，不再以整个 e 为预算。完整加权图范数证明进一步给出：在 mu_2>=c_0 k、e<=E_0 k^(4/3) 的族上，对每个固定 N，低于 e-Delta 的源输出权重至多为 C_N(k^(1/3)/Delta)^(2N)。所有带荷本征态与可能的连续谱均保留；没有宣称 N 增长时的统一性或指数尾界。
+
+对该源作实际子坐标截断和径向快坐标截断，后者的完整 Gram 仍能精确标量归一化，且快真空正交性不被破坏。经准确测度拉回原物理空间后，有
+
+\[
+q_3[\Psi]\ge(e+\sqrt{3/2}R_0)\|\Psi\|^2,
+\qquad R_0\ge\max\{2^{20},4e/(2^{-12}\beta_\mu)\}.
+\]
+
+这里 e 是真实子本征能量。该半径在上述高角动量族中是 O(k^(1/3))，但结论只覆盖完整混合 Yukawa 源像，不覆盖所有快补空间向量。该差别与上一续篇的非尖锐标量基线障碍均已在证明中明确。
+
+## Remaining task
+
+局部快正交形式不是全 Hamiltonian 的约化子空间；源输出的跃迁尾很小，也不排除谱分母很小。当前结果没有给出全局 Feshbach 逆或完整束缚修正符号。
+
+下一步应把其它原始耦合顶点及重复回流也纳入实际子能量预算，并控制校正快基态图、投影尾部和边界流，使局部正间隙能够参与完整全局谱论证。整个快补空间的 D_k 速率仍有独立定量任务，不能用一个源顶点的精确矩界直接替代。
+
+领先经典 SU(3) 紧核心路线已由第十八批覆盖；不重复通过改变颜色形状、位置秩或不等角动量寻找相同领先束缚机制。
 
 ## Preserved history
 
-此前入口逐字归档为[本次续篇前的完整入口](ENTRY-before-energy-shifted-fast-gap.md)，Git blob 为 `fcc991606ac8d2f33c26388835c16d6b94ca13e0`。其中保留全部早期报告与证明的索引。下列原文件均未改写：
+此前入口逐字归档为[本次续篇前的入口](ENTRY-before-sharp-shifted-gap.md)，使用原 Git blob `657d672137c13001dcf91c906f818c28e51cae48`，其相对链接保持有效。该归档还链接[更早的完整入口](ENTRY-before-energy-shifted-fast-gap.md)。
 
-[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)，以及[第十八批](output/batch-018.md)、[第十七批](output/batch-017.md)、[第十六批](output/batch-016.md)、[第十五批](output/batch-015.md)和更早批次。
-
-归档入口保留在同一目录，原有相对链接及全部文件索引继续有效。
+[能量平移快模间隙](output/continuation-energy-shifted-fast-gap.md)、[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)、[第十八批](output/batch-018.md)及所有更早证明、报告、脚本和来源记录均保留原文件。
 
 ## Source and maintenance
 
-源仓库只读固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。本次接续 `af25b8c402fe12d8b5dd1e74718458ae5aa9d911`，只写本尝试目录，按 main 预期 SHA 快进发布并保留并发修改。
+只读源固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，已核对 main。初始远端基线为 `386a3fb62ed8ad79b9be146f568d22519fbe0d0f`；只写本尝试，按最新 main 的预期 SHA 快进发布并保留并发修改。
 
-本次为解析推导，仅作必要的内部系数、测度、完整颜色空间与定义域检查。没有数值算例、新研究脚本、独立复核或子智能体执行记录。未新增临时分支，旧分支清理仍未执行；原有待清单与清理脚本不变。
+本次为解析研究，仅作新推导必要的内部代数、全颜色空间、尺度和定义域检查。没有数值算例、玩具谱模型、新研究脚本、独立复核、机器证明或子智能体执行记录。未新增临时分支，旧分支删除未执行，原有待清单与清理脚本保持原样。

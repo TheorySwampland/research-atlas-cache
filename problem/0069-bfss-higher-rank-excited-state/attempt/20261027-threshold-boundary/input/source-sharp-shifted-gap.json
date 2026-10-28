@@ -1,0 +1,86 @@
+{
+  "continuation": "sharp-shifted-gap",
+  "date": "2026-10-28",
+  "target_repository": "ACACIA0047/research-cache",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_remote_main": "386a3fb62ed8ad79b9be146f568d22519fbe0d0f",
+  "previous_attempt_commit": "8898a329c499c8f92636f2f8083da94c92b058f3",
+  "previous_attempt_entry_blob": "657d672137c13001dcf91c906f818c28e51cae48",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "local_dependency": [
+    {
+      "path": "work/su3-scalar-normal-kinetic-split.md",
+      "ref": "8898a329c499c8f92636f2f8083da94c92b058f3",
+      "use": "Inherited local full-physical form comparison with the complete ambient child energy at coefficient one; scalar-normal chart, exact density, support convention, all fast grades, and residual neutrality. This proof chain is not independently re-audited."
+    },
+    {
+      "path": "work/su3-angular-fast-gap.md",
+      "blob_sha": "2867a35fabdff6a3c706060cf642f1061084ecff",
+      "ref": "8898a329c499c8f92636f2f8083da94c92b058f3",
+      "use": "Ambient child nonnegativity, spatial/color coercivity, and complete fast-grade angular restriction; the new proof adds all three angular coordinates and the compensating color-spin budget."
+    },
+    {
+      "path": "work/su2-color-averaged-threshold.md",
+      "ref": "8898a329c499c8f92636f2f8083da94c92b058f3",
+      "use": "Complete child Clifford weight and Casimir bounds and explicit coercivity; no unknown eigenstate moment is inserted."
+    },
+    {
+      "path": "work/charge-occupation-localization.md",
+      "ref": "8898a329c499c8f92636f2f8083da94c92b058f3",
+      "use": "Full Yukawa norm bound and the trace-orthonormal adjoint normalization."
+    }
+  ],
+  "pinned_source_dependency": [
+    {
+      "path": "work/su2-classical-minimum.md",
+      "use": "Exact Gauss-constrained classical SU(2) minimum F, boundary convention, and coordinatewise monotonicity."
+    },
+    {
+      "path": "work/su2-semiclassical-lower.md",
+      "blob_sha": "c482c5144747644e0260919899377e87fd2b5be6",
+      "use": "Reference singlet semiclassical argument. The tau=o(k) charged extension and uniform low-grade infimum are proved in the new note, not assumed from this singlet statement."
+    },
+    {
+      "path": "work/su2-semiclassical-trial.md",
+      "use": "Sharp full-operator ordinary-sector threshold asymptotic, with its inherited exterior comparison; used only when the scalar sequence E_k is identified with the actual sector essential threshold."
+    },
+    {
+      "path": "input/openai/threshold-bound-state/sections/04-fast-analysis.tex",
+      "use": "Complete scalar-center fast vacuum, oscillator normalization, neutrality and covariant section. No equality of scalar-normal and true-normal charts is presumed."
+    },
+    {
+      "path": "input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex",
+      "use": "Actual SU(2) supercharge/form and Yukawa normalization. No new audit of the supplied positive-state theorem is claimed."
+    }
+  ],
+  "external_reference": [
+    {
+      "url": "https://arxiv.org/abs/0903.0563",
+      "title": "Trace identities for commutators, with applications to the distribution of eigenvalues",
+      "author": "Evans M. Harrell II and Joachim Stubbe",
+      "use": "Primary background for spectral commutator sum rules; not a black-box BFSS transition estimate. All source constants and Clifford identities are derived in the new note.",
+      "accessed": "2026-10-28"
+    }
+  ],
+  "new_result": [
+    "Uniform sharp semiclassical charged-child lower bound when tau=o(k), including all allowed child angular labels.",
+    "Entire constrained local fast complement above a sharp-coefficient energy E_k at radii k^(1/3)<<R_k<<k^(4/3); the spectral deficit is proved subleading but has no evaluated rate.",
+    "Exact complete mixed-Yukawa vacuum-source Gram 192/omega and child-energy transfer identities, retaining both child and center Clifford contributions.",
+    "Explicit source eigenstate radius moment and arbitrary fixed polynomial downward-transition suppression on high-angular families.",
+    "A properly supported full-physical source-image gap at the actual child eigenenergy with radius O(e/mu_2), not an entire-complement natural-scale gap.",
+    "Finite polynomial source responses for the coefficient reference without assuming a positive full resolvent."
+  ],
+  "not_claimed": [
+    "A new higher-rank eigenstate or the all-rank unbounded point-spectrum assertion.",
+    "A global reducing fast complement, full Feshbach inverse or sign of the complete ground-channel interaction.",
+    "An explicit convergence rate for the charged spectral deficit or a sharp-threshold all-vector gap at radius proportional to k^(1/3).",
+    "Negligible small spectral denominators from small transition weight alone.",
+    "Uniformity in arbitrarily increasing commutator order.",
+    "Independent audit, machine verification, numerical example or subagent execution.",
+    "Deletion of previously pending temporary branches."
+  ],
+  "publication": "Only this attempt changes. Archive the exact prior entry blob, preserve all earlier proof and report files, and publish on the latest main through an expected-SHA fast-forward without creating a branch."
+}
