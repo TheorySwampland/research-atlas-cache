@@ -1,0 +1,11 @@
+{
+  "scope": "Exact scalar identities in independent symbols; no rank or proof certificate.",
+  "check": {
+    "negative_loss_generating_derivative": true,
+    "binomial_loss_ratio": true,
+    "rational_majorant": true,
+    "gap_positive_certificate": true,
+    "gap_shift_coefficients_positive": true
+  },
+  "all_passed": true
+}
