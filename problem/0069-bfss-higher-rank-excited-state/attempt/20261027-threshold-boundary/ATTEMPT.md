@@ -2,79 +2,75 @@
 
 **目标：** 判定[第 69 题](../../problem.md)：每个固定 N>=3 的未形变、去质心、规范单态 BFSS Hamiltonian 是否有无界正点谱。
 
-**状态：** 最新编号批次仍为 batch 018；本次为“尖锐能量平移与实际 Yukawa 跃迁”续篇，接续 `8898a329c499c8f92636f2f8083da94c92b058f3`。原问题仍未解决，没有新的高秩正能本征态或全局点谱排除区间。
+**状态：** 最新编号批次仍为 batch 018；本次为“无谱窗压缩的完整力模型排斥”续篇，接续 `a45554581d009f8aefe8dfa4358499d362c9d39c`。原问题仍未解决，没有新的高秩正能本征态或原始父算子的谱排除区间。
 
-**本次结论：** 在已列明的全算子阈值定理前提下，整个局部快补空间可以相对于实际尖锐阈值取得正间隙，所需半径为 R_k=o(k^(4/3))，但尚无显式收敛速率。另一方面，实际混合 Yukawa 源有精确标量 Gram、显式向下能量矩及任意固定幂的跃迁尾界；其正确截断后的物理源像已能在自然高角动量尺度上取得相对于实际子本征能量的正间隙。这两种范围不能混同。
+**本次结论：** 在明确高角动量范围中，不用本征态方程、时间平均或能量窗投影，直接得到完整五阶力模型高于最低允许通道能量的排斥下界。全部子能级、跨能级相干项及其重复回流均保留；原始父算子的高阶余项和快补空间尚未纳入这一结论。
 
 ## Current continuation
 
-报告：[尖锐能量平移与跃迁续篇](output/continuation-sharp-shifted-gap.md)。证明：[带荷子阈值与整个局部快补空间](work/su2-charged-threshold-bridge.md)、[实际混合 Yukawa 源的能量转移](work/su3-mixed-yukawa-energy-transfer.md)。来源：[固定版本记录](input/source-sharp-shifted-gap.json)。
+报告：[无压缩力模型排斥](output/continuation-uncompressed-force-repulsion.md)。证明：[瞬时相干力强制估计](work/su2-coherent-force-coercivity.md)、[完整子谱模型的排斥下界](work/su3-uncompressed-force-repulsion.md)。来源：[固定版本记录](input/source-uncompressed-force-repulsion.json)。
 
-对普通父标签 rho^(k)/k -> (a,b,c,d)、c>0，完整快占据 j 对子标签与颜色自旋给出
-
-\[
-\mu_i\ge\rho_{i+1}-j-2\quad(i=1,2,3),\qquad\tau\le j/2.
-\]
-
-新证明将尖锐 SU(2) 半经典下界推广到 tau=o(k) 的带荷子系统：缩放后的完整 Gauss Casimir 趋零，因此极限测度满足经典 Gauss 约束，而不是在有限 k 时擅自删去带荷子态。
-
-对每个 E_k/k^(4/3)->F(b,c,d)，拼接全部低快占据与全部高快占据，得到存在
+对全部普通子标签 mu_2>=ell>14，保留完整 Clifford 纤维及允许的带荷颜色空间。将颜色平均的横向振子估计在加入 Yukawa 项前优化，再与独立径向/角向逆平方估计组合，得到任意归一化相干态的
 
 \[
-k^{1/3}=o(R_k),\qquad R_k=o(k^{4/3}),\qquad
-q_3[\Psi]\ge(E_k+\sqrt{3/2}R_k)\|\Psi\|^2.
+\langle U\rangle\langle T\rangle^2\ge3L_\ell^2D_\ell/32,
+\qquad \langle T\rangle\le\langle h\rangle/\chi_\ell.
 \]
 
-该式作用于此前明确的局部标量法向管及快基态正交形式。在继承的尖锐普通扇区全算子阈值定理下，E_k 可取实际本质谱阈值。半径公式中保留低占据带荷谱亏损 D_k；已证明其为 o(k^(4/3))，尚未求出有效收敛速率，不能将结果宣传成整个快补空间在 R=O(k^(1/3)) 上的尖锐间隙。
-
-实际混合 Yukawa 顶点 V_Y 从标量快真空产生的源 S_C 满足
+其中 L_ell、D_ell、chi_ell 均为证明中给出的有限权重显式常数，不含未知本征态矩或谱隙。定义
 
 \[
-S_C^*S_C=192I/\omega,\qquad J_C=\sqrt{\omega/192}S_C,
-\qquad J_C^*J_C=I,\quad\mathcal N_fJ_C=2J_C,
-\quad\omega=\sqrt{3/2}|C|.
+K_\ell=(3L_\ell^2D_\ell\chi_\ell^2/32)^{3/2},
+\qquad \mathcal M=(|\nabla U|^2+V_F(\nabla U))/4.
 \]
 
-包括全部子系统与中心 Clifford 方向。若 h_2 psi=e psi，则完整带荷输出上的精确转移恒等式为
+原始力多项式与完整 Yukawa 范数给出
 
 \[
-J_C^*h_2^{amb}J_C=h_2^{amb}-V_{F,2}/24,\qquad
-\|(h_2^{amb}-e)J_C\psi\|^2=\frac23\langle|B|^2\rangle_\psi.
+\langle\mathcal M\rangle\ge K_\ell/\langle h\rangle^3-24.
 \]
 
-令 beta_mu=sqrt(3/8)(mu_2-16sqrt(2)+2)>0，原始本征方程给出显式矩界
+这里 h 的期望不是本征值；不同子能量间的全部相干项均保留。进一步对 E^{-3} 取凸切线，得到作用于整个子 Hilbert 空间的线性形式不等式
 
 \[
-\langle1+|B|^2\rangle\le(1+e/\beta_\mu)^2+1/(8\beta_\mu).
+\boxed{\mathcal M+\frac{3K_\ell}{\Lambda^4}h
+\ge\left(\frac{4K_\ell}{\Lambda^3}-24\right)I.}
 \]
 
-因此，向下能量跃迁的宽度为 O(e/mu_2+1)，不再以整个 e 为预算。完整加权图范数证明进一步给出：在 mu_2>=c_0 k、e<=E_0 k^(4/3) 的族上，对每个固定 N，低于 e-Delta 的源输出权重至多为 C_N(k^(1/3)/Delta)^(2N)。所有带荷本征态与可能的连续谱均保留；没有宣称 N 增长时的统一性或指数尾界。
+这一步不是仅证明一个低能窗内的正矩阵，而是以显式的子能量预算支付其完整补空间。因此在此范围内，不需要再假定模型演化留在准备窗内，也不需要控制微小子谱分母。
 
-对该源作实际子坐标截断和径向快坐标截断，后者的完整 Gram 仍能精确标量归一化，且快真空正交性不被破坏。经准确测度拉回原物理空间后，有
+对完整五阶系数 Hamiltonian
 
 \[
-q_3[\Psi]\ge(e+\sqrt{3/2}R_0)\|\Psi\|^2,
-\qquad R_0\ge\max\{2^{20},4e/(2^{-12}\beta_\mu)\}.
+\mathsf H_a=T_C+h+a(C)\mathcal M,
 \]
 
-这里 e 是真实子本征能量。该半径在上述高角动量族中是 O(k^(1/3))，但结论只覆盖完整混合 Yukawa 源像，不覆盖所有快补空间向量。该差别与上一续篇的非尖锐标量基线障碍均已在证明中明确。
+设 e_* 为最低允许子通道能量、Lambda>=e_*，并令 nu=3K_ell/Lambda^4、gamma=K_ell/Lambda^3-24。若 gamma>0、0<=nu a<=1，则
+
+\[
+\boxed{\mathsf H_a\ge T_C+e_*+\gamma a(C).}
+\]
+
+所有子能级和相互跃迁均包含在这个闭形式结论中，中心动能没有损失。该**模型**没有低于 e_* 的谱，也没有恰处于 e_* 的 L2 本征态；不排除高于阈值的嵌入点谱。
+
+对普通父标签 rho，标量快基态通道强制 mu_2>=rho_3-2，可取 ell=rho_3-2。只有将 e_* 识别为真正父算子的本质谱底时，才另用源单元已列明的全算子外部定理。在固定正阈值角动量射线 rho/k->(a,b,c,d)、c>0 上，选 Lambda=E_0 k^(4/3) 高于通道底，则 gamma 为 k^2 阶、nu 为 k^(2/3) 阶。对于实际 a=(sqrt(3/2)R)^(-5) 和 R=k^(1/3)L，排斥项为 k^(1/3)L^(-5) 阶，用于支付子能量混合的比例仅为 O(k^(-1)L^(-5))。
+
+**严格边界：** 此处是完整子谱的五阶残余模型，不是完整 H_3 的直接下界。源单元的六阶误差仍只具有其明确的有限源估计，尚未给出对所有高能系数字段成立、相对于 k^2 R^(-5) 的小形式界。物理快图、全部快补空间、投影/坐标边界流及其它形状区域仍须联合处理。e_* 是最低允许通道能量，不能替换为任意更高的指定子本征能量。
 
 ## Remaining task
 
-局部快正交形式不是全 Hamiltonian 的约化子空间；源输出的跃迁尾很小，也不排除谱分母很小。当前结果没有给出全局 Feshbach 逆或完整束缚修正符号。
+在本次高角动量范围中，完整五阶力模型内部的子能级回流已经不再是符号判断的缺口；下一目标是实际父算子的余项与快图耦合相对于上述显式排斥量的统一控制。此前尖锐局部快间隙、实际混合 Yukawa 源的转移矩与尾界继续作为互补输入，不能在未支付投影边界和物理余项时宣称已经获得全局 Feshbach 逆。
 
-下一步应把其它原始耦合顶点及重复回流也纳入实际子能量预算，并控制校正快基态图、投影尾部和边界流，使局部正间隙能够参与完整全局谱论证。整个快补空间的 D_k 速率仍有独立定量任务，不能用一个源顶点的精确矩界直接替代。
-
-领先经典 SU(3) 紧核心路线已由第十八批覆盖；不重复通过改变颜色形状、位置秩或不等角动量寻找相同领先束缚机制。
+领先经典 SU(3) 紧核心路线已由第十八批任意角动量定理覆盖，不重复改变颜色形状、位置秩或角动量比例来寻找相同领先机制。固定低角动量的高径向激发、其它非紧尺度及其它秩仍不由本次结论决定。
 
 ## Preserved history
 
-此前入口逐字归档为[本次续篇前的入口](ENTRY-before-sharp-shifted-gap.md)，使用原 Git blob `657d672137c13001dcf91c906f818c28e51cae48`，其相对链接保持有效。该归档还链接[更早的完整入口](ENTRY-before-energy-shifted-fast-gap.md)。
+此前入口逐字归档为[本次续篇前的入口](ENTRY-before-uncompressed-force-repulsion.md)，使用原 Git blob `ad3d76d8842a6f95832c5a8388dc536eb1d8cce2`，其相对链接保持有效。该归档继续链接前两份历史入口，全部早期文件索引保留。
 
-[能量平移快模间隙](output/continuation-energy-shifted-fast-gap.md)、[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)、[第十八批](output/batch-018.md)及所有更早证明、报告、脚本和来源记录均保留原文件。
+[尖锐能量平移与实际跃迁](output/continuation-sharp-shifted-gap.md)、[能量平移快模间隙](output/continuation-energy-shifted-fast-gap.md)、[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)、[第十八批](output/batch-018.md)及所有更早证明、报告、脚本和来源记录均未改写。
 
 ## Source and maintenance
 
-只读源固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，已核对 main。初始远端基线为 `386a3fb62ed8ad79b9be146f568d22519fbe0d0f`；只写本尝试，按最新 main 的预期 SHA 快进发布并保留并发修改。
+只读源固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。初始远端基线为 `7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1`；只写本尝试，按最新 main 的预期 SHA 快进发布并保留并发修改。
 
-本次为解析研究，仅作新推导必要的内部代数、全颜色空间、尺度和定义域检查。没有数值算例、玩具谱模型、新研究脚本、独立复核、机器证明或子智能体执行记录。未新增临时分支，旧分支删除未执行，原有待清单与清理脚本保持原样。
+本次为解析研究，仅进行新推导必需的系数、凸性方向、全颜色空间和闭形式定义域检查。没有新增数值算例、谱对角化、研究脚本、独立复核、机器证明或不可用的子智能体执行记录。未新增临时分支；旧分支删除未执行，原有待清单与清理脚本保持原样。

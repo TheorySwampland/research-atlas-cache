@@ -1,0 +1,72 @@
+{
+  "date": "2026-10-28",
+  "continuation": "uncompressed-force-repulsion",
+  "target_repository": "ACACIA0047/research-cache",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_remote_main": "7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1",
+  "previous_attempt_commit": "a45554581d009f8aefe8dfa4358499d362c9d39c",
+  "previous_attempt_entry_blob": "ad3d76d8842a6f95832c5a8388dc536eb1d8cce2",
+  "entry_archive": "ENTRY-before-uncompressed-force-repulsion.md",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "cache_dependency": [
+    {
+      "path": "work/su2-color-averaged-threshold.md",
+      "blob_sha": "b6d167a44dc4f0fee803fbc1b88dcab0f1660736",
+      "used": "The variable-kinetic transverse oscillator inequality before adding Yukawa, full color-sphere gradient allocation, and the independent radial/angular inverse-square constant. No eigenstate moment premise is used."
+    },
+    {
+      "path": "work/su3-angular-fast-gap.md",
+      "blob_sha": "2867a35fabdff6a3c706060cf642f1061084ecff",
+      "used": "Ambient child extension retaining every compensating color representation; the ordinary-parent child-label condition at fast grade zero."
+    },
+    {
+      "path": "work/charge-occupation-localization.md",
+      "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",
+      "used": "The complete-fiber Yukawa bound c_2=8 sqrt(3), closed-form normalization, and cutoff domain framework."
+    },
+    {
+      "path": "work/su3-mixed-yukawa-energy-transfer.md",
+      "blob_sha": "40fdbff05def34a3bbc0f6a555bf04cc16cc5e9f",
+      "used": "Continuation context and distinction between a source-image gap and the full complementary inverse. Its transition theorem is preserved, not an assumption needed for the new uncertainty product."
+    }
+  ],
+  "source_dependency": [
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-force-yukawa-bound.md",
+      "blob_sha": "892a8c3dc28f2ae44653c8a8ac0ac8e48fd7e1b2",
+      "used": "Original force multiplier and scalar polynomial identity Phi=tau U+3 det(C)>=2 U^(3/2). Its scalar inequality is also proved in the new note. The weaker c_2 bound is intentionally sufficient."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md",
+      "blob_sha": "baf8c06402baea2ad23633e277ae5a55418bcdb3",
+      "used": "Identification of the completed order-five coefficient as M, with no remaining constant, after the stated physical normalization and unitary removal. Its remainder remains a finite-source, not global relative-form, result."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-positive-child-force-sign.md",
+      "blob_sha": "59f5b65799e504ff94dccff1908fe9268a0b268e",
+      "used": "Comparison with the prior exact-eigenvalue sign and finite-time coherent averaging; not used as a stationarity assumption in the new proof."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/binary-positive-window-outer-average.md",
+      "blob_sha": "54e95bab6fcdf156a7fb9e4fc0f778fb5f6cf7d9",
+      "used": "Prior full-child force-model definition and explicit retained leakage boundary. The new affine inequality replaces window leakage estimates only in its stated high-angular regime."
+    },
+    {
+      "path": "research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md",
+      "blob_sha": "d4bd963299127ef39708b548cd4646ebd16d3eee",
+      "used": "Inherited sharp ordinary-parent full-operator threshold asymptotic, only for the interpretation of the reference channel bottom and existence of an eventual O(k^(4/3)) upper comparison. No explicit rate or superspin identification is inferred."
+    }
+  ],
+  "primary_external_source": [
+    {
+      "url": "https://arxiv.org/html/0809.5270v2#S1",
+      "used": "F_16=44+84+128 and the three-color Clifford tensor product only; no bound-state existence theorem. HTML checked during this continuation."
+    }
+  ],
+  "new_result": "An instantaneous angular kinetic-potential product, a force lower bound in terms of the full energy expectation, and its affine uncompressed form. The latter yields H_force>=T_center+e_min+gamma a on the complete allowed child space without a spectral window, time averaging, or small spectral denominators.",
+  "boundary": "The force model is not the original SU(3) parent Hamiltonian. No uniform parent remainder domination, full corrected fast-graph/complement comparison, embedded-spectrum exclusion, new higher-rank eigenstate or all-rank resolution is claimed.",
+  "method": "Analytic exploration and necessary internal derivation/domain checks only. No numerical examples, independent audit, machine verification or unavailable subagent execution.",
+  "publication": "Expected-SHA fast-forward of current main, retaining concurrent changes and all old proof files. No temporary branch creation or claimed branch deletion."
+}
