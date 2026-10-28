@@ -1,0 +1,76 @@
+{
+  "continuation": "intrinsic-block-localization",
+  "date": "2026-10-28",
+  "target_repository": "ACACIA0047/research-cache",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_remote_main": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
+  "previous_attempt_commit": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
+  "previous_attempt_entry_blob": "c12f7b62e929a55725ba24e9c5d937842af1a27f",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "dependency": [
+    {
+      "repository": "ACACIA0047/research-cache",
+      "ref": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
+      "path": "work/su3-dominant-color-defect.md",
+      "blob_sha": "562eee112460ec3f5d049a807fdc5502019a91c8",
+      "use": "Exact original quartic defect, full excess budget, and explicit near-threshold cone inclusion. Only the classical error corollary needs the small-excess hypotheses."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "ref": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
+      "path": "work/su3-threshold-minimizer-rigidity.md",
+      "blob_sha": "54ae87ff99075d032bfc9e034ac1e2ee6467b0ac",
+      "use": "Inherited equal-angular covariance and outer-radius bounds. Earlier theorem preserved, not independently re-audited."
+    },
+    {
+      "repository": "ACACIA0047/research-cache",
+      "ref": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
+      "path": "work/charge-occupation-localization.md",
+      "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",
+      "use": "Full-fiber Yukawa norm bound 16 sqrt(3) |X|, original physical form normalization and domain framework."
+    },
+    {
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "ref": "104716666422a5bb310d009b335baf713fea58a5",
+      "path": "research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex",
+      "use": "Canonical gauge-singlet nonnegative charge form, inherited through the charge-occupation note; no ground-state or positive-state existence theorem used."
+    }
+  ],
+  "background": [
+    {
+      "author": "Antoine Levitt",
+      "title": "Mathematical methods in quantum mechanics, time-independent perturbation theory",
+      "url": "https://www.imo.universite-paris-saclay.fr/~antoine.levitt/blog/quantum-mechanics/sec_perturbation_indep.html",
+      "location": "Theorem 7.1 and isolated-cluster extension",
+      "use": "Background on smooth isolated spectral projections; all finite-dimensional constants needed here are derived directly."
+    },
+    {
+      "author": "Markus Klein and Elke Rosenberger",
+      "title": "The tunneling effect for Schrodinger operators on a vector bundle",
+      "year": 2021,
+      "doi": "10.1007/s13324-021-00485-5",
+      "location": "Equation (2.3)",
+      "use": "Background matrix/vector-bundle IMS identity only, not its well assumptions or tunneling conclusions."
+    }
+  ],
+  "new_proof": [
+    {"path": "work/su3-intrinsic-block-projector.md", "blob_sha": "68120991a1bdf57d5673738b8f577be9de43100b"},
+    {"path": "work/su3-intrinsic-quantum-tube.md", "blob_sha": "3d275569aff5ade913b4013f7295177a963168e1"}
+  ],
+  "scope": {
+    "new_quantum_eigenvalue": false,
+    "signed_effective_interaction": false,
+    "fast_spectral_complement_bound": false,
+    "unknown_eigenstate_moment_used": false,
+    "sharp_quantum_threshold_used": false,
+    "numerical_example_added": false,
+    "independent_audit_performed": false,
+    "subagent_execution_claimed": false,
+    "temporary_branch_created": false,
+    "old_branch_deletion_performed": false,
+    "physical_state_space": "Original gauge-singlet SU(3), all ordinary rotation types and both fermion parities. Scalar localization is not claimed to preserve nonlocal superspin."
+  },
+  "publication": "Expected-SHA fast-forward of main; rebuild from latest tree on conflict and preserve concurrent changes. Only this attempt is changed."
+}
