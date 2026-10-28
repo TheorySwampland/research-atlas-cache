@@ -1,117 +1,98 @@
-# BFSS 整个低能空间上的线性筛选通道
+# BFSS 实际角块带荷预算与降秩比较
 
 **目标：** 判定 [题面](../../problem.md) 中完整 singlet 能量的顺序极限与 \(t^{14/5}\) 精确系数命题。  
-**路线：** 将逐态归一化的带荷恢复改造成整个低能空间上的单一线性通道；同时控制能量形式与恒等算符的像，传递 Rényi 熵、积分态数及实际热态的 Casimir 能量。  
-**状态：** 第十五批解析推导完成；原题仍未解决，新推导尚未经独立复核。  
-**当前结论：** 构造了与输入态和温度无关的完全正保迹跨秩通道，适用于给定低能窗口中的所有密度矩阵。规范化能量增量趋零，所有 Rényi 熵的损失均为次广延阶；得到凸谱函数与 Riesz 均值比较，并在实际 Gibbs 比较中保留原先舍去的有利罚项能量。尚未选出固定参数唯一热极限或求得匹配低能态数。
+**路线：** 从此前的补秩筛选转向实际降秩：直接控制物理热态或均匀谱态取角块后产生的总 Gauss 电荷，再与保留完整相互作用的角块恒等式组合。  
+**状态：** 第十六批解析推导完成；原题仍未解决，新证明尚未经独立复核。  
+**当前结论：** 删去 \(r\) 个颜色后，实际角块边缘态的总 Casimir 均值有 \(O(rN^2)\) 上界。由此得到从原物理秩 \(N\) 向较小秩 \(N-r\) 的 Casimir 罚项模型的真实热迹及谱计数比较，误差在 \(r=o(N^a)\) 时消失。该降秩方向已具体实现，但与旧补秩构造的可用尺度尚不匹配，未形成同秩闭环。
 
 开始日期：2026-10-27（Asia/Shanghai）。本批日期：2026-10-28。
 
-## 题面与并行接续
+## 题面与接续
 
-保留原 Hamiltonian、\(g_n^2=1/n\)、全部原费米子、普通完整 singlet 迹、正标量质量、未扣除的能量零点，以及先 \(n\to\infty\)、再 \(m\downarrow0\)、最后 \(t\downarrow0\) 的顺序。目标仍为
+保持原 Hamiltonian、\(g_N^2=1/N\)、全部费米模式、普通完整 singlet 迹、正标量质量、未扣除的能量零点，以及先 \(N\to\infty\)、再 \(m\downarrow0\)、最后 \(t\downarrow0\) 的顺序。目标仍为
 \[
 \frac{e(t)}{t^{14/5}}\longrightarrow
 C_{\rm target}=\frac9{14}4^{13/5}15^{2/5}(\pi/7)^{14/5}.
 \]
 
-本轮最初读取 `57ace64969e6f33862352ec3d7a16ea15819d31a` 时，远端仍为第十三批。准备提交时，读取 `bb714a434a8cff08717dac0e146a0af7d15a21a4`，发现同方向的第十四批已经发布；其入口 blob 为 `b0ad844a1c9dc4b1d232d523efc2d489c65fd401`。因此保留远端成果，不覆盖或重复认领最小熵／实际态数比较，转而推进统一线性恢复。后续读取 `68c46c859f978c32ebf29d53eb9fc8c46e827061` 时，该入口未变化。
+本批起始读取 main 为 `3849a09b2b61bb6bf30c028093dedc8b27f6e213`；本尝试入口仍为第十五批 `27827842630ce355926e7a1ebc19777de9822299` 的版本，blob 为 `8eaf8aead0763436ce4e5099cd18647e1fa1f488`。提交准备时读取 `3bc7a3ce3f4ac5f0565a49ef8c76c84d0e11e808`，入口未变。源 main 保持 `104716666422a5bb310d009b335baf713fea58a5`，只读。
 
-[第十四批完整入口](https://github.com/ACACIA0047/research-cache/blob/bb714a434a8cff08717dac0e146a0af7d15a21a4/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md)、[最小熵筛选](work/min-entropy-screening.md) 与 [谱计数比较](work/casimir-spectral-counting.md) 保留此前常数、量词、提交和证明索引。源 main 为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。源带荷恢复的实际分支等距映射、完整 flavor 平均和点态势预算仍为明确继承项。本批只更新入口并新增两篇证明，旧文件不修改。
+[第十五批完整入口](https://github.com/ACACIA0047/research-cache/blob/27827842630ce355926e7a1ebc19777de9822299/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前结果、量词、提交和证明索引。直接读取了第十五批热传递，以及源完整缺陷比较中的实际角块、边界熵和完整 Yukawa 归一化。只修改本入口并新增两篇证明，保留全部旧文件和其它并行工作。
 
-## 第十五批：先线性化整个谱空间的径向局域化
+## 第十六批：实际角块的总 Gauss 电荷
 
-固定 \(0<m\le1\)、\(0\le a<1/5\)、\(c>0\) 与有限能量密度窗 \(E_*>0\)。记
+固定 \(N\ge4\)、\(n=N-r\ge N/2\)。将原物理态对角块以外的全部玻色、费米模式作偏迹，并按 \(Y=\sqrt{N/n}\,X_{\rm corner}\) 作酉伸缩，得到真正的秩 \(n\) ambient 态 \(\tau_n\)。它是规范不变的，但通常不支持于 singlet。
+
+令
 \[
-\widehat H_n=H_{n,m}^{\rm amb}+cn^{-a}\mathcal C_n,
-\quad \mathcal C_n=\sum_A(G_n^A)^2,
-\quad S_n=\mathbf1_{[0,E_*n^2]}(\widehat H_n),
-\quad \mathscr E_n=S_n\mathscr H_n^{\rm amb}.
+\mathcal K_N(\rho)=\sum_{I,a}\operatorname{Tr}\rho\,p_I^a|X|^2p_I^a.
 \]
-\(\mathcal C_n\) 为总 Gauss Casimir。令
+本批给出完整有限态估计
 \[
-q_n=\left\lceil\sqrt{R+1}\,n^{(1+a)/2}\right\rceil,
-\quad R=\max\{1,E_*/c\},\quad M_n=n+q_n,
-\quad \gamma=(1-5a)/14>0.
+\boxed{\begin{aligned}
+\operatorname{Tr}(\mathcal C_n\tau_n)
+\le{}&48r(Nr-1)+128nr^2+8rn^2\\
+&+\frac{8rn}{N(N^2-1)}\mathcal K_N(\rho).
+\end{aligned}}
 \]
+这里 \(\mathcal C_n\) 包含角块玻色轨道及全部角块费米贡献。证明对随机基本表示投影使用精确 Haar 二阶矩，先保留九个轨道流的总和，再利用原完整 Gauss 约束将其转换为有界的完整费米 Casimir；没有把九个轨道流分别粗估，也没有把边缘态误当成 singlet。
 
-第十四批使用的 \(f\rho f/\operatorname{Tr}(f\rho f)\) 随输入态而变。本批改用整个 \(\mathscr E_n\) 上的径向 Gram。由 \(m^2W_n\le H_{n,m}^{\rm amb}\)、\(W_n=n|X|^2/2\)，直接有
+通过带 \(|X|^2\) 权重的本征方程积分分部，直接证明实际 Gibbs 态及任意固定上能量密度内的均匀物理谱态满足
 \[
-S_n|X|^2S_n\le(2E_*/m^2)nI.
-\]
-取径向截断尺度 \(K_n=K_0n^\gamma\)，得到
-\[
-G_n=S_nf_n^2S_n,\qquad
-(1-\delta_n)I\le G_n\le I,\qquad
-\delta_n\le\tfrac12n^{-\gamma}.
-\]
-于是 \(V_n=f_nS_nG_n^{-1/2}\) 是固定的线性等距映射，不丢弃核。利用标量局域化恒等式，在不假设 \(G_n\) 与能量对易的情况下控制其能量形式。
-
-对后续几何恢复，另证明其常数可由 \(\langle T\rangle/n^2\)、\(\langle V+m^2W\rangle/n^2\)、\(\langle|X|^2\rangle/n\) 控制，独立于有限硬半径。这样才可使用增长的 \(K_n\)，而不是将它代入一个未控制的 \(C_{K_n}\)。这些正矩在整个径向像空间中一致有界。
-
-## 第十五批：单一物理通道的联合算符界
-
-把固定径向极分解、源规范 twirl 和完整 flavor 平均的带荷筛选组合，得到一个完全正保迹通道
-\[
-\Psi_n:\mathcal D(\mathscr E_n)\longrightarrow
-\mathcal D(\mathcal H_{M_n}^s).
-\]
-它对同一窗口内所有输入态同时成立，且与温度无关。其输出是真正的目标 singlet 态，使用原秩 \(M_n\) 耦合与相同质量。联合预算为
-\[
-\boxed{
-\Psi_n(I_{\mathscr E_n})\le\Gamma_nI,
+\mathcal K_N(\rho)\le C N^4,
 \qquad
-\Psi_n^*(H_{M_n,m}^s)
-\le H_{n,m}^{\rm amb}|_{\mathscr E_n}+\varepsilon_n n^2I,
-}
+\boxed{\operatorname{Tr}(\mathcal C_n\tau_n)\le C rN^2.}
 \]
+这是实际态中的矩估计，不是假设不同矩可因子化。常数先固定正质量；热态结论在紧正逆温区间一致，谱态结论不损失低能态数。证明见 [corner-gauss-budget.md](work/corner-gauss-budget.md)。
+
+## 第十六批：真实降秩热迹
+
+源记录已有保留完整相互作用的精确角块能量恒等式。本批沿用而不重新认领它；与新 Casimir 预算及已知边界熵控制结合，对
 \[
-\log\Gamma_n=O(n^{1+a}\log n)=o(n^2),\qquad
-0\le\varepsilon_n\le Cn^{-\gamma}.
+\widehat H_{n,m}^{a,c}=H_{n,m}^{\rm amb}+cn^{-a}\mathcal C_n
 \]
-这里能量参考是**未加罚项**的原 ambient Hamiltonian，强于仅以 \(\widehat H_n\) 作上界。无界目标能量的通道伴随按有限源空间上的二次型定义。证明见 [统一谱筛选通道](work/uniform-spectral-screen-channel.md)。
-
-这是实际线性通道，不只是逐态存在性；但它不是等距编码或可逆恢复。源 twirl 可以抹去相干性，不能据此声称保真度或纠缠得到保留。
-
-## 第十五批：Rényi 熵、积分态数与实际热态
-
-令 \(B_n=\lceil\Gamma_n\rceil\)。通过输出谱的分组 majorization，证明对所有 \(0\le\alpha\le\infty\)，
-\[
-\boxed{S_\alpha(\Psi_n\rho)\ge S_\alpha(\rho)-\log B_n.}
-\]
-同一预算适用于任意有限参考系统的联合输入，且不依赖参考维数。von Neumann 条件熵也满足相同损失界；这仍不是相干信息恢复定理。
-
-对任意非负、凸、单调下降且目标迹有限的标量谱函数 \(g\)，有限特征值序与真实输出态中的标量 Jensen 不等式给出
-\[
-\operatorname{Tr}_{\mathscr E_n}
- g(H_{n,m}^{\rm amb}|_{\mathscr E_n}+\varepsilon_n n^2)
-\le\Gamma_n\operatorname{Tr}_s g(H_{M_n,m}^s).
-\]
-没有使用错误的指数算符单调性。特别地，对 \(0\le x\le E_*\)，得到完整算符的 Riesz 均值比较
+得到
 \[
 \boxed{
-\operatorname{Tr}_{\rm amb}(n^2x-\widehat H_n)_+
-\le\Gamma_n\operatorname{Tr}_s
-[n^2(x+\varepsilon_n)-H_{M_n,m}^s]_+.
+\log Z_{N,m}^s(\beta)
+\le\log\widehat Z_{n,m}^{a,c}(\beta)
++C\,[Nr+c\,rN^2n^{-a}].
 }
 \]
-该积分态数比较不再付出谱 Markov 步骤中的逆窗口概率因子，但没有将积分态数认作无缓冲的逐能级比较。
+该式对固定 \(a\ge0\)、有界 \(c\ge0\)、正质量和紧正逆温区间成立，使用原秩 \(n\) 耦合与同一个质量、温度。其目标是较小秩的罚项 ambient 热迹，而不是未经证明的较小秩物理热迹。
 
-在任意固定紧正逆温区间，利用初等振子上界与不变 Gaussian 下界选取足够大的同一 \(E_*\)。将同一通道应用于实际低能条件 Gibbs 态，并控制其能量加权高能尾，得到
+特别地，取此前已比较过的 \(0<a<1/5\)，并令 \(r=O(N^b)\)、\(0\le b<a\)，规范化误差为 \(O(N^{b-a})\)。实际输出边缘态的罚项能量已被控制，不再是待验证的电荷矩条件。
+
+## 第十六批：真实降秩态数
+
+对原物理均匀谱态，在被删因子中取有限玻色占据投影，再作偏迹。得到的好分支是原边缘态的正子密度矩阵，因此目标正能量不会增加；这一点不要求删去因子的占据投影与相互作用 Hamiltonian 对易。
+
+对任意固定上能量密度 \(E_*\)，上述 \(0\le b<a<1/5\) 的秩范围给出
 \[
 \boxed{
-\log\widehat Z_n+
-\beta cn^{-a}\langle\mathcal C_n\rangle_{\widehat\rho_n}
-\le\log Z_{M_n,m}^s+\log B_n+
-\beta\varepsilon_n n^2+Cn^2e^{-dn^2}.
+\widehat{\mathcal N}_{N-r}^{a,c}
+\left(e+O(N^{-(a-b)})\right)
+\ge
+\exp[-O(N^{1+b}\log N)]\,\mathcal N_N^s(e),
+\qquad0\le e\le E_*.
 }
 \]
-与此前的基本热迹比较不同，这里保留了实际罚项平均能量；不需要对罚项系数作凸割线或交换求导与大秩极限。另给出适用于任意低能输入态的相对熵传递式。完整推导见 [Rényi／Riesz 与热传递](work/renyi-riesz-screen-transport.md)。
+两个态数均为实际未截断 Hamiltonian 的累计本征态数；密度阈值分别按各自秩平方归一化。完整证明保留精确阈值、有限被删空间维数和概率因子，见 [downward-soft-gauss-comparison.md](work/downward-soft-gauss-comparison.md)。这不是逐能级保重数的等距映射，也不要求微正则熵凹性、系综等价或低能级间隙。
 
-## 证据边界与剩余目标
+## 剩余尺度障碍
 
-谱窗口与几何参数可在整个指定温度区间固定，全部结论先固定严格正质量。本批不依赖长篇广延热覆盖或 dilute-block 下界；源带荷恢复几何及其动能预算仍保持原有证据等级，未重新认证。没有新增算例、数值校准、扫描、旧脚本重跑、子智能体独立复核或形式验证。
+此前向上筛选需要
+\[
+q_n\asymp n^{(1+a)/2}.
+\]
+本批降秩后的罚项密度预算为 \(O(rn^{-a})\)。若直接代入 \(r=q_n\)，该预算变为 \(n^{(1-a)/2}\)，并不趋零。因此不能把两个已证明的方向拼接成同秩物理比较；这只是现有上界的尺度失配，不是对更好构造的不可能性证明。
 
-通道需要实际源谱投影和径向 Gram，没有高效算法结论。它的目标秩是 \(n+o(n)\)，不是提供平方秩熵放大的乘法扩秩。强化热迹式中仍有移动的目标秩，故不能直接推出每个整数秩上的同秩压力差或罚项能量密度趋零。
+当前新的具体控制目标是：进一步利用角块与边界的联合玻色／费米电荷抵消，或改用不产生该罚项代价的降秩机制。本批已把实际边缘态的总电荷及其热力学后果写成可继续改进的显式量，而未选择出唯一热极限。
 
-前十四批的谱包络、基态包络及其原有条件全部保留。本批新增统一通道及联合能量／熵／谱测试控制，没有计算匹配的 \(9/14\) 低能态数。固定参数全序列能量极限、随后的零质量极限和精确 \(t^{14/5}\) 系数仍未解决；这些仍是下一实质目标。
+## 依赖与证据边界
+
+新总 Casimir 推导自含。应用中的热矩只用初等 ambient 振子上界、不变 Gaussian 下界及既有径向算符估计；不需要长篇广延热覆盖、dilute-block 下界或几何筛选恢复。角块完整相互作用恒等式及原有边界熵界按固定源版本引用，未重新认证其上游证明。Haar 二阶矩和量子熵的标准 primary-source 背景在正文注明。
+
+本批没有新增算例、参数扫描、旧脚本重跑、独立子智能体复核或形式验证，也未声称使用不可用的团队能力。前十五批仍有效的结论及其来源边界全部保留。
+
+固定小正质量下每个所需温度的全序列能量极限、随后零质量能量极限，以及匹配的低能态数渐近和 \(t^{14/5}\) 精确系数仍未解决。
