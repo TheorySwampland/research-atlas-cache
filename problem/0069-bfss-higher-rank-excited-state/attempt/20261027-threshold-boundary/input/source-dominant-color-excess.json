@@ -1,0 +1,61 @@
+{
+  "continuation": "dominant-color-excess",
+  "date": "2026-10-28",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_cache_main": "520d11a71d31f4ead628c40173cb1fea976e5cc1",
+  "reconciled_cache_main": "68c46c859f978c32ebf29d53eb9fc8c46e827061",
+  "concurrency": "Numbered batch 017, numbered batch 018, and a threshold-rigidity continuation appeared during this work. Their existing files are preserved. This contribution is a named continuation, not an overwrite or reassignment of those results.",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "source_unit": "research/bfss-higher-rank-excited-states",
+  "source_batch": 108,
+  "read_only_problem": {
+    "path": "problem/0069-bfss-higher-rank-excited-state/problem.md",
+    "blob_sha": "c65ff2c174c3dcef0e6596f68858f9c2366b02c6",
+    "use": "Original trace normalization, gauge-singlet setting, all-rank exact positive-point-spectrum target."
+  },
+  "cache_dependency": [
+    {
+      "path": "work/su3-quartic-core-geometry.md",
+      "blob_sha": "322388270c21f374fece6b8e120947294b3549d9",
+      "locator": "Section 1, exact covariance identity",
+      "use": "Cayley--Hamilton identity for the original full SU(3) quartic potential. The new proof expands its dominant-color defect exactly."
+    },
+    {
+      "path": "work/su3-global-equal-angular-minimum.md",
+      "blob_sha": "e80496c86d8ad1e1c262035a128aac0c2eeb87e0",
+      "use": "Previously published global equal-angular classical minimum and full angular kinetic pairing inequality; preserved unchanged."
+    },
+    {
+      "path": "work/su3-threshold-minimizer-rigidity.md",
+      "blob_sha": "54ae87ff99075d032bfc9e034ac1e2ee6467b0ac",
+      "locator": "Equations (12)-(15), (18)-(20)",
+      "use": "Explicit small-excess regime and all-eight-direction covariance bounds. The new proof replaces its total-energy commutator budget by threshold-excess control and derives an absolute full-position bound."
+    },
+    {
+      "path": "ATTEMPT.md",
+      "blob_sha_before_update": "4eca78cb75cb1134eee1add982f4b1b5a860ac42",
+      "use": "Reconciled status after the concurrent numbered batch 018 and threshold-rigidity continuation."
+    }
+  ],
+  "new_proof": {
+    "path": "work/su3-dominant-color-defect.md",
+    "blob_sha": "562eee112460ec3f5d049a807fdc5502019a91c8",
+    "result": "Exact nonnegative dominant-color potential decomposition, complete threshold-excess commutator bound, full-position SU(2)+1 approximation squared error at most 40 delta/q_*, and full angular least-squares momentum surplus at most 2 delta."
+  },
+  "report": {
+    "path": "output/continuation-dominant-color-excess.md",
+    "blob_sha": "53abab988d210e2497def08ebc5570be83231640"
+  },
+  "independent_of": [
+    "Quantum essential-threshold identification",
+    "Eigenstate first-moment constant",
+    "Born--Oppenheimer or one-loop interaction approximation",
+    "Existence of a positive eigenstate"
+  ],
+  "validation": "Necessary internal algebra and scale-budget checks only. No new physical or toy spectral example, quantum diagonalization, research script, independent audit or formal verification. Earlier exploratory draft blobs were not published over concurrent files.",
+  "publication": "Only this attempt; expected-SHA fast-forward main update; no new temporary branch.",
+  "branch_cleanup": "No deletion performed or claimed; prior pending inventory and cleanup script preserved.",
+  "original_problem_status": "Unresolved. The subleading quantum binding sign and the original all-rank positive point-spectrum assertion are not determined."
+}
