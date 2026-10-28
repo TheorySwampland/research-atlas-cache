@@ -1,0 +1,56 @@
+{
+  "continuation": "20261028-threshold-rigidity",
+  "date": "2026-10-28",
+  "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
+  "initial_cache_main": "57ace64969e6f33862352ec3d7a16ea15819d31a",
+  "concurrent_publication_read": "84803753b22c32b404845bb1f12d4f04d287b52a",
+  "concurrency": "Batch 017 and subsequently batch 018 were found already published while preparing this work. Their proofs, reports and source manifests are preserved. This uses unique continuation filenames and contributes quantitative stability rather than overwriting or re-attributing either global-minimum theorem.",
+  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
+  "source_main_rechecked": true,
+  "source_read_only": true,
+  "cache_dependency": [
+    {
+      "path": "work/su3-global-equal-angular-minimum.md",
+      "blob_sha": "e80496c86d8ad1e1c262035a128aac0c2eeb87e0",
+      "use": "Global equal-angular theorem, complete paired-inertia kinetic bound, covariance lower function and scalar endpoint reduction. The present continuation retains the previously discarded nonnegative terms to prove stability."
+    },
+    {
+      "path": "work/su3-equal-angular-quantum-escape.md",
+      "blob_sha": "7f475f2f59728d9bfd3358b642de9be7731dd6d9",
+      "use": "Full physical semiclassical measure construction under a scaled first-radius-moment budget; actual ordinary-threshold comparison retains its separate source premise."
+    },
+    {
+      "path": "work/su3-quartic-core-geometry.md",
+      "blob_sha": "322388270c21f374fece6b8e120947294b3549d9",
+      "use": "Exact SU(3) Cayley--Hamilton covariance identity and original normalization."
+    },
+    {
+      "path": "work/charge-occupation-localization.md",
+      "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",
+      "use": "Complete Yukawa bound c_3=16 sqrt(3), physical form closure and scalar cutoff justification."
+    },
+    {
+      "path": "output/batch-018.md",
+      "blob_sha": "4d59ff9d0b1f2920362cc5bcd8bf6affd00a528d",
+      "use": "Concurrent arbitrary-angular classical theorem and updated global research direction. Preserved; not re-attributed to this continuation."
+    }
+  ],
+  "primary_background": [
+    {
+      "title": "Lawrence C. Evans and Maciej Zworski, Lectures on Semiclassical Analysis, version 0.2",
+      "url": "https://math.mit.edu/~vwg/semiclassicalEvansZworski.pdf",
+      "location": "Theorem 5.2, printed pp. 75-77, and compact symbol composition.",
+      "consultation": "Text and page screenshots consulted. Standard semiclassical background, not a BFSS spectral input."
+    }
+  ],
+  "new_result": [
+    "Global AM--GM stability budget for internal paired radii at the equal-angular breakup minimum.",
+    "Explicit small-excess outer separation, internal covariance convergence and collapse of every unused position direction.",
+    "Quantitative selection of a repeated-eigenvalue U(1) color generator and its embedded su(2) centralizer.",
+    "Additional additive finite-radius gap and its greatest-convex-minorant quantum first-moment consequence, with an ordinary-isotypic density-matrix extension."
+  ],
+  "scope": "No full quantum channel-graph error is inferred from normalized color-frame control. No quantum eigenvalue, signed effective force, or all-rank point-spectrum conclusion is established. Ordinary and separately prescribed superspin thresholds are not identified.",
+  "exploration": "Short targeted classical optimization and symbolic derivative checks informed the route. No floating-point value is a theorem premise; no quantum numerical example, new research script, independent audit or formal proof verification was added.",
+  "publication": "Only this attempt; preserve all concurrent work; expected-SHA main update with no new branch. Existing branch cleanup remains unexecuted."
+}
