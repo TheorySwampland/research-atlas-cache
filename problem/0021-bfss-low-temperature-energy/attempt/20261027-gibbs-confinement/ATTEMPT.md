@@ -1,120 +1,98 @@
-# BFSS 有限环境相干筛选与可解码低能子码
+# BFSS 热平均旁观块间隙与扩大筛选范围
 
 **目标：** 判定 [题面](../../problem.md) 中完整 singlet 能量的顺序极限与 \(t^{14/5}\) 精确系数命题。  
-**路线：** 将连续 flavor 筛选离散为有限 Kraus 通道，控制相干环境的大小，再推导有序谱比较与可恢复量子子码；不把仅有的熵界当作相干恢复。  
-**状态：** 第十七批解析推导完成；原题仍未解决，新推导尚未经独立复核。  
-**当前结论：** 连续平均可以用多项式个完整 flavor 赋值替代，同时保留整个源低能空间的能量形式界。所得通道的环境对数维数为次广延阶，给出带明确索引除数的有序谱比较；任意具有正广延态数率的源能量窗中，存在相同领先对数维数的可解码量子子码。降秩／补秩尺度仍未闭合，匹配低能态数与固定参数热极限尚未得到。
+**路线：** 改进实际筛选几何的跨块间隙，而非继续增加同秩谱近似精度；利用九维平移的热核平均，并把新间隙代回完整归一化态的能量预算。  
+**状态：** 第十八批解析推导完成；原题仍未解决。  
+**当前结论：** 对有界 expander 旁观块与任意角块，构造了 \(O(n)\) 个固定平移，使每个角块至少四分之三的分支具有 \(c\Lambda^2 n^{-2/9}\) 跨块间隙，并给出不含分支数损失的局域化。实际带荷恢复范围由 \(q=o(n^{3/5})\) 扩大到 \(q=o(n^{41/63})\)；相应 Casimir 罚项指数由 \(a<1/5\) 扩大到 \(a<19/63\)。固定参数热极限及匹配态数渐近仍未得到。
 
 开始日期：2026-10-27（Asia/Shanghai）。本批日期：2026-10-28。
 
 ## 题面与接续
 
-保持原 Hamiltonian、\(g_n^2=1/n\)、全部原费米模式、普通完整 singlet 迹、正标量质量、未扣除的能量零点，以及先 \(n\to\infty\)、再 \(m\downarrow0\)、最后 \(t\downarrow0\) 的顺序。目标仍为
+保持原 Hamiltonian、\(g_n^2=1/n\)、全部原费米模式、普通完整 singlet 迹、正标量质量、未扣除的能量零点，以及先 \(n\to\infty\)、再 \(m\downarrow0\)、最后 \(t\downarrow0\) 的顺序。原目标仍为
 \[
 \frac{e(t)}{t^{14/5}}\longrightarrow
-C_{\rm target}=\frac9{14}4^{13/5}15^{2/5}(\pi/7)^{14/5}.
+\frac9{14}4^{13/5}15^{2/5}(\pi/7)^{14/5}.
 \]
 
-本批起始读取 main 为 `732f19d6164ea7f5e0e29046ac969123d0b6b1d1`，即第十六批；入口 blob 为 `2285c99dbb145c8580f07f64c7f68fd2fb383270`。准备提交时读取 `a45554581d009f8aefe8dfa4358499d362c9d39c`，入口仍未变化。源 main 再次读取为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。
+本批开始读取的远端 main 为 `7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1`，入口 blob 为 `d51b8a9a0b888f00ef471b614baa465e4db278da`，即第十七批。源 main 读取为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。[第十七批完整入口](https://github.com/ACACIA0047/research-cache/blob/7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留全部此前索引、量词及依赖；旧证明文件不修改。
 
-[第十六批完整入口](https://github.com/ACACIA0047/research-cache/blob/732f19d6164ea7f5e0e29046ac969123d0b6b1d1/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留此前结果、量词、提交、依赖及证明索引。直接接续第十五批 [统一谱筛选通道](work/uniform-spectral-screen-channel.md)，并读取源带荷恢复、未作 flavor 平均的角块导数上界，以及固定旁观块几何。第十六批的角块电荷估计与两向比较完整保留；没有将当前新通道冒充其逆映射。本批只新增两篇证明并更新入口。
+提交准备时读取 `d4674b2931b240ca0ecfbf37a0fdf85578e954a9`，本尝试入口 blob 未变化；提交保留该远端的全部并行更新。
 
-## 第十七批：连续平均的有限分支化
+本批直接读取源平移 expander 间隙、固定旁观块 reach 和未专门化的完整轨道动能预算，并接续已记录的全法向 cutoff、角块导数、点态势预算及第十五批统一谱筛选通道。只在本尝试目录新增两篇证明并更新本入口。
 
-固定 \(0<m\le1\)、\(0\le a<1/5\)、\(c>0\) 和有限源能量密度窗 \(E_*\)。设
+## 第十八批：新的确定性跨块间隙
+
+设 \(B=(B_I)_{I=1}^9\) 是大小为 \(q\) 的有界 Hermitian expander，具有与 \(q\) 无关的正 adjoint 间隙及范数界。对任意大小为 \(n\) 的 Hermitian 九元组 \(A\)，定义有限维矩阵
 \[
-\widehat H_n=H_{n,m}^{\rm amb}+cn^{-a}\mathcal C_n,
-\quad \mathscr E_n=\mathbf1_{[0,E_*n^2]}(\widehat H_n)\mathscr H_n^{\rm amb},
+K_{A,B}(v)=\sum_I(A_I\otimes I-I\otimes B_I^{\mathsf T}-v_I I)^2.
 \]
-\[
-q_n=\left\lceil\sqrt{R+1}\,n^{(1+a)/2}\right\rceil,
-\quad R=\max\{1,E_*/c\},\quad M_n=n+q_n,
-\quad\gamma=(1-5a)/14.
-\]
-这里 \(\mathcal C_n\) 是总 Gauss Casimir，而非只含费米项的 Casimir。
+这里的 \(K\) 是矩形 intertwiner 惯量，不是物理 BFSS Hamiltonian。
 
-将径向极分解、表示因子偏迹、局域化和各个实际 singlet 分支写成 Kraus 算符后，每个完整 flavor 赋值本身已是保迹通道。所需 Kraus 数至多
+首先证明：在无迹矩阵空间中，\(K_{B,B}(v)\) 对所有实平移 \(v\) 都有统一正下界。再由 Lieb 迹凹性及常系数酉平行输运的 Brownian bridge 恒等式得到
 \[
-\Gamma_n=J_n\sum_{\lambda\in\mathscr L_n}d_\lambda,
-\qquad J_n\le\lceil256n/q_n\rceil,
-\qquad \log\Gamma_n=O(n^{1+a}\log n).
+\int_{\mathbb R^9}\operatorname{Tr}e^{-sK_{A,B}(v)}\,dv
+\le n(\pi/s)^{9/2}
+\left[1+2^{9/2}(q^2-1)e^{-g_*s/2}\right]^{1/2}.
 \]
-无需以另一个高维 Haar 离散化来实现颜色 twirl，也不额外损失第二个表示维数因子。
+该估计不需要 \(A\) 的算符范数上界，也没有假设 BFSS 扭曲热迹或费米路径积分被积函数为正。
 
-源逐 flavor 导数及完整轨道／势界给出保守估计
+取 \(s\asymp n^{2/9}\)，在一个固定九维立方体内离散平移，得到 \(J_n=O(n)\) 个与 \(A\) 无关的分支。每个角块至少四分之三的分支具有 \(c\Lambda^2 n^{-2/9}\) 的矩形间隙。因可用分支占固定正比例，相应规范不变分割满足
 \[
-\|\Xi_{\boldsymbol u}^{*}(H_{M_n,m}^s)\|\le Cn^4
+\sum_j\chi_j^2=1,\qquad
+\sum_j|\nabla\chi_j|^2\le C\Lambda^{-2}n^{2/9},
 \]
-在整个有限源空间上一致成立。这一步使用未平均的算符界，不能只由旧平均能量界推出。另一方面，初等振子热上界给出 \(\log\dim\mathscr E_n=O(n^2)\)。因此用自含的有界矩阵浓缩论证，可选 \(s_n=O(n^7)\) 个完整赋值，使其有限平均 \(\widetilde\Psi_n\) 满足
+右侧不再多付 \(J_n\) 因子。旧的 \(\Lambda^2q/n\) 间隙仍有效；在本批需要的 \(q=o(n^{7/9})\) 范围，新界更强。完整证明见 [heat-averaged-spectator-gap.md](work/heat-averaged-spectator-gap.md)。
+
+## 第十八批：完整相互作用下的恢复尺度
+
+对原来同一个硬电荷范围 \(C_\lambda\le32nq^2\)，保留整个法向 Gaussian、实际矩阵 Gram 归一化及完整 flavor 平均。令
 \[
-\boxed{
-\widetilde\Psi_n(I)\le\Gamma_nI,
-\qquad
-\widetilde\Psi_n^*(H_{M_n,m}^s)
+b_{nq}=1+q^2/n,\qquad
+\mathcal A_{nq}=n^{2/9}(q/n)b_{nq},\qquad
+z_{nq}=q^3n^{-23/9}(1+q^2/n)^2.
+\]
+选择几何小参数为 \(z_{nq}^{1/7}/4\)、\(\Lambda^2=\mathcal A_{nq}z_{nq}^{-3/7}\)，逐项保留垂直、角块、轨道、Jacobian、局域化和全部乘法相互作用，得到实际物理输出
+\[
+\langle H_{n+q,m}^s\rangle_{\Phi(\sigma)}
+\le\langle H_{n,m}^{\rm amb}\rangle_\sigma
++C n^2z_{nq}^{1/7}.
+\]
+特别地，\(q=o(n^{41/63})\) 时能量密度误差趋零，熵损失仍为次广延阶。
+
+新管宽比旧管宽大，因此不能继续套用旧的混合四次势简化。本批单独保留并控制了新的 \(u^2\langle|A|^2\rangle\) 项；否则上述范围扩大并无证明。完整预算见 [heat-improved-screen-recovery.md](work/heat-improved-screen-recovery.md)。
+
+## 第十八批：真实热迹与谱计数的扩大适用范围
+
+对
+\[
+\widehat H_{n,m}^{a,c}=H_{n,m}^{\rm amb}+cn^{-a}\mathcal C_n,
+\qquad 0\le a<19/63,
+\]
+其中 \(\mathcal C_n\) 是总 Gauss Casimir，固定严格正质量与有限低能窗口。仍取 \(q_n\asymp n^{(1+a)/2}\)，新误差为
+\[
+\epsilon_n=O(n^{-\eta_a}),\qquad
+\eta_a=\frac{19-63a}{126}>0.
+\]
+经整谱径向极分解，得到同一窗口内适用于所有输入态、与温度无关的完全正保迹通道：
+\[
+\Psi_n^*(H_{n+q_n,m}^s)
 \le H_{n,m}^{\rm amb}|_{\mathscr E_n}+\epsilon_n n^2I,
-\qquad \epsilon_n\le Cn^{-\gamma}.
-}
+\qquad \Psi_n(I)\le\Gamma_nI,
+\quad\log\Gamma_n=O(n^{1+a}\log n).
 \]
-同一通道对窗口内所有输入态成立，与温度无关。有限选择由正概率论证保证存在；没有声称已数值选出或能够高效计算这些赋值。
-
-其 Stinespring 环境维数可取
+在固定紧正逆温区间内选择同一足够大窗口，进一步有
 \[
-D_n\le s_n\Gamma_n,
-\qquad \boxed{\log D_n=O(n^{1+a}\log n)=o(n^2).}
+\log\widehat Z_n+
+\beta cn^{-a}\langle\mathcal C_n\rangle_{\widehat\rho_n}
+\le\log Z_{n+q_n,m}^s+C n^{2-\eta_a}.
 \]
-因而存在精确等距映射
-\[
-\mathcal V_n:\mathscr E_n\longrightarrow
-\mathcal H_{M_n}^s\otimes\mathbb C^{D_n},
-\qquad
-\mathcal V_n^*(H_{M_n,m}^s\otimes I)\mathcal V_n
-\le H_{n,m}^{\rm amb}|_{\mathscr E_n}+\epsilon_n n^2I.
-\]
-环境是数学上的分支记录，**不是原模型新增的零能量自由度**。有限平均也未被证明在 diamond norm 中逼近旧连续通道。完整推导见 [finite-flavor-coherent-screen.md](work/finite-flavor-coherent-screen.md)。
+对应实际累计态数具有 \(O(n^{-\eta_a})\) 密度阈值偏移与 \(e^{o(n^2)}\) 因子损失。此前的全整数秩压力上下包络分别相等、右正则化谱包络分别相等的推导，因而扩展到这一更弱罚项范围。这里仍未把上、下包络视为同一个值。
 
-## 第十七批：有序谱而非仅平均能量
+## 证据边界与剩余目标
 
-将上述精确等距映射用于 min--max，保留环境带来的重数，得到
-\[
-\boxed{
-E^{s,(M_n)}_{\lceil j/D_n\rceil}
-\le\widehat E^{(n)}_j+\epsilon_n n^2,
-\qquad \widehat E_j^{(n)}\le E_*n^2.
-}
-\]
-于是同一固定通道同时给出所有 \(0\le x\le E_*\) 的累计态数比较
-\[
-\mathcal N_{M_n}^s\!\left[(n/M_n)^2(x+\epsilon_n)\right]
-\ge\left\lceil\widehat{\mathcal N}_n(x)/D_n\right\rceil.
-\]
-不再另付谱 Markov 步骤的窗口概率因子，也不需要在通道本身的误差之外再引入正能量松弛。但索引除数 \(D_n\) 不能删去；这不是直接进入原物理空间的逐能级保重数等距映射。
+新热平均几何论证在正文给出；Lieb 迹凹性及常系数平行输运是明确引用的标准工具。物理恢复仍继承源法向管、全 fermion 动能和点态势估计的既有证据等级，未重复独立复核。热应用仅用初等振子上界和不变 Gaussian 下界，不使用长篇广延热覆盖或 dilute-block 下界。全部未截断谱／热结论先固定正质量，常数不一致于零质量。
 
-## 第十七批：保持领先维数的可解码量子子码
+本批扩大了允许的筛选规模，却没有改变同一 \(a\) 下所需缓冲 \(q_n\asymp n^{(1+a)/2}\)。第十六批降秩罚项预算仍为 \(O(rn^{-a})\)，只在 \(r=o(n^a)\) 时趋零。因此两向构造仍不能直接拼成同秩闭环；需继续改进实际边缘电荷、筛选载体或另寻秩比较机制。
 
-令 \(d_n(x)=\widehat{\mathcal N}_n(x)\)。对有限环境维数 \(D\)、恒等像预算 \(\Gamma\) 的通道，本批直接计算 Haar 随机 \(k\) 维子空间的二阶矩，得到记录与逻辑参考的解耦界
-\[
-\mathbb E\|\rho_{RE}-\pi_R\otimes\sigma_E\|_1
-\le\sqrt{2kD\Gamma/d}.
-\]
-应用于同一筛选通道的任意较小源窗，对任意固定 \(s>0\)，只要该窗有正广延态数率，就存在编码和解码，使
-\[
-\log k_n\ge\log d_n(x)-\log D_n-\log\Gamma_n
--4s\log n-O(1),
-\]
-且一个 \(k_n\) 维最大纠缠态传输并解码后的迹范数误差不超过 \(2n^{-s}\)。因此
-\[
-\boxed{n^{-2}\log k_n=n^{-2}\log d_n(x)-o(1).}
-\]
-每个编码输入态的真实物理输出平均能量都不超过 \(n^2(x+\epsilon_n)\)，而非仅对平均码态成立。
-
-这比“Rényi 熵损失次广延”多控制了实际量子相干信息；但仅对选出的子码给出纠缠传输结论，**没有**证明整个源空间的可逆恢复或 diamond-norm 接近恒等。输出具有平均能量预算，不被宣称严格支持于相应目标谱窗；解码器也没有低能量实现或高效算法保证。谱比较与量子码结论的精确区分见 [coherent-screen-spectrum-code.md](work/coherent-screen-spectrum-code.md)。
-
-## 依赖、取舍与剩余目标
-
-新的有限分支、相干环境、有序谱和解耦推导均在正文给出。矩阵浓缩及 one-shot decoupling 的标准 primary-source 背景已注明，未将它们当作 BFSS 热力学结论。筛选几何、径向整谱能量预算及未平均导数估计仍是固定源版本的继承输入。本批不使用长篇广延热覆盖或 dilute-block 下界，全部结论先固定严格正质量。
-
-本轮没有改善第十六批的 \(O(rN^2)\) 角块电荷界，也未证明旁观块可以在原物理模型中无代价吸收这个环境。现有向下范围 \(r=o(N^a)\) 与向上缓冲 \(q_n\asymp n^{(1+a)/2}\) 仍失配。因此不能由本批的相干等距映射或子码推出同秩闭环、乘法扩秩或唯一热极限。
-
-本批为解析探索，没有新增算例、数值抽样、参数扫描、旧脚本重跑、独立子智能体复核或形式验证。没有调用不可用的子智能体能力。前十六批仍有效的结论、来源等级及量词全部保留。
-
-原题所需的固定小正质量全序列能量极限、随后零质量能量极限，以及匹配的 \(9/14\) 态数渐近和 \(t^{14/5}\) 精确系数仍未证明。下一实质目标仍是实际角块电荷／几何恢复的尺度改进，或对明确的罚项 Hamiltonian 取得匹配态数估计；本批提供了可用于后续相干跨秩论证的有限记录，而不是这些缺口的替代。
+本批未新增算例、数值抽样、参数扫描或旧脚本重跑，未调用不可用的子智能体，也未作独立或形式验证。新推导尚待后续复核。前十七批所有仍有效的结果及其原有条件保留。固定参数全序列能量极限、随后零质量能量极限，以及匹配的 \(9/14\) 低能态数渐近和 \(t^{14/5}\) 精确系数仍未证明。
