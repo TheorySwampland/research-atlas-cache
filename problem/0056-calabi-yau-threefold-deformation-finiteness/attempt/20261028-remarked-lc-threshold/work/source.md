@@ -1,6 +1,6 @@
 # Source record and dependency boundary
 
-Date: 2026-10-28. This note records the source state used by this attempt and distinguishes inherited results from the new deductions in the sibling proof notes.
+Date: 2026-10-28; continued 2026-10-29. This note records the source state used by this attempt and distinguishes inherited results from the new deductions in the sibling proof notes.
 
 ## Repository intake
 
@@ -11,6 +11,8 @@ The working-repository intake was [00a653727ca9a942994dd60e4f560813fb56fb67](htt
 Only the new directory `attempt/20261028-remarked-lc-threshold/` is changed. The original problem, reference, previous attempt and repository index remain unchanged.
 
 ## The four requested proof notes
+
+The first batch was published as [2fcae4258981f94fc159d2ffd72abbb17e84b320](https://github.com/ACACIA0047/research-cache/commit/2fcae4258981f94fc159d2ffd72abbb17e84b320). At the second intake, the reference head was unchanged and the working head was [c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb](https://github.com/ACACIA0047/research-cache/commit/c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb). The continuation stays in this same attempt and preserves the other unit's work.
 
 All paths in this table are relative to the pinned reference unit's `work/` directory.
 
@@ -29,7 +31,9 @@ In particular, `general-dual-contact.md` supplies the finite low-degree seed bud
 
 The reference's current status withdraws the unrestricted argument for \(c_2E\ge-6\) on every prime divisor: its cited type-III proof does not treat an arbitrary singular image curve in the required nonnormal situation. Consequences depending on that bound, including the unrestricted closed-effective-cone Chern–Dickson argument, remain conditional.
 
-This attempt does not use the disputed prime bound. The local fibration collar is repaired by a different input: its generators are actual effective movable classes, so the effective-cone chamber theorem applies. This repairs that particular collar; it does not repair the old theorem for arbitrary polyhedral cones in the closed pseudoeffective cone.
+This attempt does not use the disputed prime bound. The first batch repairs the local fibration collar using its actual effective movable generators and the effective-cone chamber theorem. The second batch additionally repairs Chern–Dickson on rational polyhedral subcones of the closed movable cone: the integral Chern evaluations there are already nonnegative, so the disputed affine prime correction is unnecessary. Neither argument repairs the theorem for arbitrary generators in the closed pseudoeffective cone.
+
+The precise original [rational-movable descent proof](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-exceptional-selection.md) was reread in the second batch. Its October 27 correction explicitly retains both the available-negative-flop construction and the integer Chern termination bound. These give a nef endpoint for each integral closed movable generator without assuming effectivity or numerical semiampleness. The new finite-wall budget combines that retained descent with the inherited actual-wall attainment criterion; it does not reuse the withdrawn prime-divisor section.
 
 ## Primary proof input
 
@@ -46,8 +50,11 @@ This attempt does not use the disputed prime bound. The local fibration collar i
 | [Nabijou–Wemyss, arXiv:2109.13289v2](https://arxiv.org/pdf/2109.13289), §2.6, Lemma 2.9, equations (2.H)–(2.I), and the proof of Theorem A.4 | A simultaneous deformation to disjoint ordinary curves, extension of the actual line bundle, and the total-space flop. The flatness of the required \(R^1\) sheaf is proved in this attempt using multiplication by the parameter; it is not inferred merely from a virtual Euler characteristic. |
 | [de Fernex–Ein–Mustaţă, arXiv:1004.3336v2](https://arxiv.org/pdf/1004.3336), Propositions 2.11 and 2.19(ii) | Compatibility of lct with completion and continuity under maximal-ideal approximation. Combined with algebraic Kawakita inversion, these justify the formal ADE case actually used, through the principal ideals \(f^b g_N^a\). |
 | [Gachet–Lin–Stenger–Wang, arXiv:2406.07307v2](https://arxiv.org/html/2406.07307v2), Proposition 4.13 and Remark 2.6 | Finite Mori-chamber interiors meeting a polyhedral cone in the actual effective cone, with the good-minimal-model hypothesis available in dimension three. The later author PDF numbers the proposition 4.12. |
-| [Li, arXiv:2309.04673v1](https://arxiv.org/pdf/2309.04673), Theorems 1.3 and 4.9; proof of Corollary 6.3 | Relative cone control for generic fibre dimension at most two, and the polarization map used to remove the relative numerical kernel when the fibrewise birational group is finite. |
+| [Li, arXiv:2309.04673v1](https://arxiv.org/pdf/2309.04673), Theorems 1.3 and 4.9; Proposition 3.2(3); proofs of Corollaries 6.3–6.4 | Relative cone control for generic fibre dimension at most two, the rational-interior formulation of polyhedral type, and the polarization map used to remove the relative numerical kernel in the finite-group case. |
 | [Ambro, arXiv:math/0308143](https://arxiv.org/pdf/math/0308143), Theorem 0.2; [Lehmann, arXiv:1109.4382](https://arxiv.org/pdf/1109.4382), Theorem 1.2 | The actual fibration base is klt, hence \(\mathbb Q\)-factorial in dimension at most two; a pseudoeffective relatively numerically trivial divisor is numerically a pullback. |
+| [Kawamata, arXiv:alg-geom/9701006](https://arxiv.org/pdf/alg-geom/9701006), Lemmas 4.1(3) and 4.2 | Properness of the relative closed movable cone over the quotient by vertical classes, and the K3 generic-restriction kernel. Together they prove pointedness of the closed relative movable cone, including reducible fibres, in the new K3 collar argument. |
+| [Looijenga, arXiv:0908.0165](https://arxiv.org/pdf/0908.0165), Proposition–Definition 4.1, Application 4.14 and Corollary 4.15 | A rational polyhedral Dirichlet domain obtained by minimizing a positive rational dual functional and finite generation of the faithful lattice action. The new norm estimate and invariant absolute lift are derived in the K3 note, not asserted as statements of the relative theorem. |
+| [Lazić–Peternell, arXiv:1207.3653v3](https://arxiv.org/pdf/1207.3653), Theorem 1.4, Lemmas 2.4 and 3.2, and Theorem 3.9 | Known cone/model finiteness in the infinite-group rank-two case and the group structure supplying a hyperbolic selfmap. The rank-two finite integer descent, explicit original-system coefficient and anchored model count are the quantitative deductions of this attempt. |
 
 The exact six Cartan columns in `local-elephant.md` were computed with rational arithmetic and can be checked by multiplying by the displayed star-diagram Cartan matrix. Their role is to prove six universal constants, not to test examples of the general conjecture. The central partial-resolution, exceptional-cycle, adjunction and auxiliary-multiple steps were separately checked within their stated scope.
 
@@ -55,4 +62,10 @@ The exact six Cartan columns in `local-elephant.md` were computed with rational 
 
 The question addressed here is fixed-seed selection among actual smooth birational models. The finite positive-threshold sector directly implies that a uniform fixed-seed coefficient would give finitely many ordinary model types. Conversely, finitely many ordinary model types would give such a coefficient by finitely many actual base-ideal resolutions and a choice of marking for each type.
 
-Neither direction gives bounded representatives covering all birational classes. Even if fixed-seed selection were proved for every seed, the global representative input and the deformation/model-realization comparison would still need to be supplied before deducing the original unpolarized smooth deformation-finiteness assertion. The original question remains unresolved.
+The continuation checked the already established [general model-realization/closure theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-model-realization.md), together with its cited general commutation statement in [rank-two-closure.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/rank-two-closure.md) and its [bounded-deformation-class/fixed-orbit criterion](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-birational-counterexample.md). Despite the historical filename, the commutation theorem is not restricted to rank two. These are inherited unit results, independent of the withdrawn prime-bound argument.
+
+They give \(C(Z)=D(B(Z))=B(D(Z))\), and finiteness of ordinary \(B(Z)\) is equivalent to boundedness and finite specified deformation classes of the entire alternating component \(C(Z)\). Consequently every global selector proved in this attempt controls that component. The rank-two model upper bound also bounds its deformation classes. A local sector or fibre neighborhood alone does not give this conclusion until all models are covered.
+
+This comparison is therefore an available bridge, not a new family-uniformity hypothesis left to assume. If an algebraically bounded set of smooth strict representatives meeting every target birational class were obtained, finite stratification would give finitely many fixed deformation seeds \(Z_i\) and all targets would lie in \(\bigcup_i C(Z_i)\). Individual model finiteness for those finitely many seeds would suffice; no common lc coefficient across the entire representative family is needed.
+
+The remaining global inputs are coverage by such smooth representatives or another finite alternating-component cover, and fixed-seed selection for the seeds not reached by the present mechanisms. Bounded singular representatives require a separate smooth/crepant-realization bridge before this reduction applies. Neither input is supplied here, and the original global question remains unresolved.

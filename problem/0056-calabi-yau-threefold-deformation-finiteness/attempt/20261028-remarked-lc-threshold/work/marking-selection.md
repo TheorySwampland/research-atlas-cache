@@ -1,6 +1,6 @@
 # An effective fibration collar and a marking selector
 
-Date: 2026-10-28. Status: a new dependency repair and a geometric sufficient selection theorem, with full derivations below. The uniform positive coefficient for an arbitrary fixed seed is not proved.
+Date: 2026-10-28; continued 2026-10-29. Status: a dependency repair and a geometric sufficient selection theorem, with full derivations below. The second batch allows finite ordinary model atlases after re-marking in the geometric branch and replaces full-group minimization in that theorem by a finite selfmap descent. The uniform positive coefficient for an arbitrary fixed seed is not proved.
 
 Fix a smooth strict projective Calabi–Yau threefold \(Z\) and a very ample integral divisor \(H\). Every other threefold below is smooth, strict, projective, and birational to \(Z\), unless a base is explicitly specified. A marking identifies its divisor space with \(N^1(Z)_{\mathbb R}\) by strict transform. Ordinary isomorphism classes and marked ample chambers are kept distinct.
 
@@ -216,11 +216,13 @@ E_R=\{a\in K:\ell(a)=0\text{ for some }\ell\in R\}.
 
 It too is compact, as the projection of a closed subset of \(R\times K\).
 
-**Theorem 3.** Suppose every point of \(E_R\) belongs to an open neighborhood meeting finitely many marked ample-chamber interiors, and these neighborhoods are supplied by a proved geometric mechanism. In particular Theorem 1 provides such neighborhoods at real ample pullbacks from the displayed finite-group fibrations. Then all smooth models of \(Z\) have finitely many ordinary isomorphism types. Moreover a finite marked list and an actual positive coefficient for \(|\phi^*H|\) can be selected as in Theorem 2.
+**Theorem 3.** Suppose every point of \(E_R\) belongs to an open neighborhood for which a proved geometric mechanism supplies finitely many ordinary model types, with actual chosen markings, covering all marked ample chambers meeting that neighborhood. The original chambers in the neighborhood need not be finite. Then all smooth models of \(Z\) have finitely many ordinary isomorphism types. Moreover a finite marked list and an actual positive coefficient for \(|\phi^*H|\) can be selected as in Theorem 2.
+
+Theorem 1 supplies the stronger finite-marked-chamber version at real ample pullbacks from the displayed finite-group fibrations. The new [K3 fibration construction](relative-marking.md) supplies the ordinary-model version when the fibrewise birational group has a regular subgroup of finite index; that subgroup may be infinite. Its Dirichlet reduction and invariant Chern coordinate construct the required re-markings. These two cases can occur together in one contact cover.
 
 This hypothesis does not assume positivity of an optimized lc threshold, boundedness of all models, or a movable-cone fundamental domain. It permits reduced dual functionals on the boundary. Only their possible contact directions need geometric control.
 
-**Proof.** Compactness extracts finitely many of the supplied neighborhoods covering \(E_R\); write their union as \(U\subset K\). There are finitely many marked chamber types meeting \(U\). If \(R\) is empty, every nonzero minimizing Chern form would normalize to a point of \(R\), so only the zero form occurs and the finite-form argument below applies. Assume \(R\ne\varnothing\).
+**Proof.** Compactness extracts finitely many of the supplied neighborhoods covering \(E_R\); write their union as \(U\subset K\). Their geometric constructions provide a finite atlas of ordinary models with chosen markings. This does not assert that the initial marked chambers meeting \(U\) form a finite set. If \(R\) is empty, every nonzero terminal Chern form produced below would normalize to a point of \(R\), so only the zero form occurs and the finite-form argument below applies. Assume \(R\ne\varnothing\).
 
 If \(K\setminus U\ne\varnothing\), compactness and (12) give
 
@@ -232,14 +234,14 @@ M=\max_{a\in K}c_0(a)<\infty.
 \tag{13}
 \]
 
-For a given smooth model \(X\), choose a marking minimizing the nonnegative integer
+For a given smooth model \(X\), start from any marking and lower the integer
 
 \[
 t=c_2(X)\phi^*H.
 \tag{14}
 \]
 
-The minimum exists by movable Chern nonnegativity. Its transported Chern form \(c_X\) lies in \(C^*\), and minimality under composition with each \(g_j\) gives \(c_X(g_j^*H)\ge t\). For \(t>0\), therefore \(c_X/t\in R\).
+whenever composition with one of the specified \(g_j\) lowers it. All such heights belong to \(c_0(H)+2\mathbb Z_{\ge0}\), so this is an actual finite procedure with at most \((t_{\rm initial}-c_0(H))/2\) strict steps. Its terminal marking satisfies \(c_X(g_j^*H)\ge t\) for every \(j\), while movable Chern nonnegativity gives \(c_X\in C^*\). For \(t>0\), therefore \(c_X/t\in R\). No minimum over the full birational group is needed; see also [reduced-envelope.md](reduced-envelope.md).
 
 Choose a class \(a\in K\) ample on the marked model. A directed flop sequence for \(a\) from \(Z\) to that model decreases its Chern degree, giving
 
@@ -248,7 +250,7 @@ c_X(a)\le c_0(a)\le M.
 \tag{15}
 \]
 
-If \(a\in U\), this marked chamber belongs to the finite geometric list. Otherwise (13)–(15) give \(t\delta\le M\). If \(K\setminus U\) is empty, every chamber is already in the geometric list.
+If \(a\in U\), the underlying ordinary model belongs to the finite geometric atlas, and we use its chosen marking. Otherwise (13)–(15) give \(t\delta\le M\). If \(K\setminus U\) is empty, every underlying model is already covered by that atlas.
 
 It remains to handle \(t\le M/\delta\), including \(t=0\). Because \(H\) is interior to \(C\), the truncated dual-cone slice
 
@@ -258,16 +260,16 @@ It remains to handle \(t\le M/\delta\), including \(t=0\). Because \(H\) is inte
 
 is compact. Integral Chern forms therefore occupy only finitely many lattice points in it. Distinct marked ample chambers have distinct Chern forms: take a rational ample class on one of two distinct chambers and direct flops from the other chamber to its ample model. At least one negative step occurs, and the Chern transformation strictly decreases its value. Equal Chern forms would contradict that strict decrease. This uses no lower bound on the Chern degree of an arbitrary prime divisor.
 
-Thus the minimizing markings lie in finitely many chambers, either from the geometric collar or from the finite integral slice. Each chamber determines one marked ample model by its section ring. Apply the finite log-resolution construction (9)–(10) to this produced list. It gives the promised actual marking and member on each underlying model. \(\square\)
+Thus the outside branch has finitely many terminal marked chambers, while the inside branch has finitely many ordinary models with markings supplied by its geometric construction. Each outside chamber determines one marked ample model by its section ring. Combining these gives a finite marked atlas for all ordinary models, without asserting finiteness of the original markings in the geometric branch. Apply the finite log-resolution construction (9)–(10) to this produced list. It gives the promised actual marking and member on each underlying model. \(\square\)
 
 The original strict dual-decrease criterion is the case where \(E_R\) is empty. The new theorem allows a nonempty contact set when the geometry supplies local collars. It is a sufficient theorem; no verification of its global contact-cover hypothesis is claimed for every seed.
 
 ### A coefficient without enumerating the bounded Chern slice
 
-The actual-member bound in [local-refinement.md](local-refinement.md) gives a quantitative integration of the two mechanisms. Let \(\varepsilon_U>0\) be the finite-resolution coefficient for the finitely many geometric neighborhoods, with \(\varepsilon_U=1\) if that list is empty. In the nonempty outside sector of the proof, assume \(M>0\). Choose the Chern-minimizing marking used there. Its Chern excess is
+The actual-member bound in [local-refinement.md](local-refinement.md) gives a quantitative integration of the two mechanisms. Let \(\varepsilon_U>0\) be the finite-resolution coefficient for the finitely many geometric neighborhoods, with \(\varepsilon_U=1\) if that list is empty. In the nonempty outside sector of the proof, assume \(M>0\). Use the terminal marking constructed there. Its Chern excess is
 
 \[
-\lambda_H(X)=t-c_0(H)\le t\le M/\delta,
+\Delta_\phi=t-c_0(H)\le t\le M/\delta,
 \]
 
 because \(c_0(H)\ge0\). The local construction therefore produces an actual member with coefficient at least \(\min\{1,5\delta/(8M)\}\). In the geometric sector use the actual marking and member from the finite atlas. Thus the same geometric hypotheses give the concrete positive coefficient
@@ -289,10 +291,10 @@ Suppose pairwise nonisomorphic smooth models admit Chern-minimizing markings who
 \qquad \ell_\infty(a_\infty)=0.
 \]
 
-The limiting functional satisfies the reduction inequalities for every birational selfmap. Local finiteness in the big cone makes \(a_\infty\) nonbig. Theorem 1 further shows that \(a_\infty\) cannot lie in an ample pullback face of any actual contraction with finite fibrewise birational group: eventually \(a_n\) would enter its finite chamber collar.
+The limiting functional satisfies the reduction inequalities for every birational selfmap. Local finiteness in the big cone makes \(a_\infty\) nonbig. Theorem 1 further shows that \(a_\infty\) cannot lie in an ample pullback face of any actual contraction with finite fibrewise birational group: eventually \(a_n\) would enter its finite chamber collar. The [new K3 collar](relative-marking.md) also excludes a fibre ray on a marked K3 fibration over a curve whose fibrewise birational group is virtually regular. In this case the contradiction is with finitely many ordinary model types after re-marking, which is enough because the original \(X_n\) are pairwise nonisomorphic.
 
 This exclusion is now independent of the disputed prime bound. If \(\operatorname{Bir}(Z)\) itself is finite, it applies to every actual fibration on every marked smooth model. A further statement that every rational closed movable ray supplies such a fibration still needs effectivity and semiampleness; the present note makes no unconditional claim of that kind.
 
-The remaining problem is therefore specific: supply enough actual collars or selfmaps to cover all reduced nonbig contact directions, including irrational directions not known to belong to any fibration face, and handle fibration faces with infinite fibrewise group without assuming an absolute collar from relative model finiteness alone. Neither ACC nor the fixed canonical surface ring resolves that problem.
+The remaining problem is therefore specific: supply enough actual collars or selfmaps to cover all reduced nonbig contact directions, including irrational directions not known to belong to any fibration face. For a K3 fibration with genuinely nonregular fibrewise symmetry, the new note identifies the uncontrolled absolute lift cocycle and the possible loss of retained base twist. Elliptic and abelian fibrations have additional generic \(\operatorname{Pic}^0\) and zero-Chern-coordinate issues. Relative model finiteness alone does not resolve these absolute problems. Neither ACC nor the fixed canonical surface ring resolves them.
 
-Even success for every fixed seed would establish only the fixed-birational-class layer. The bounded-representative layer across all birational classes remains separate, and the original global smooth deformation-finiteness proposition still needs both layers and the inherited deformation/model comparison. No new uniform bound for seed volume is obtained here.
+A global contact cover for one seed gives finite ordinary models and, through the reference's already proved closure theorem, a bounded alternating deformation/birational component. The [updated layer comparison](source.md#layer-separation) explains the finite smooth-representative seed reduction: no extra family-uniform coefficient is required once that finite list is selected. What remains is actual coverage of all target components and selection for the uncovered seeds. No new uniform bound for seed volume is obtained here.

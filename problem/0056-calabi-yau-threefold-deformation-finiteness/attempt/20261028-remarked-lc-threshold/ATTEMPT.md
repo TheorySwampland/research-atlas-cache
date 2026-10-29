@@ -10,15 +10,15 @@ Here \(\phi^*H\) means strict transform. Markings may be replaced, and \(T\) nee
 
 ## Route
 
-Construct actual members using generic Du Val elephants and the base divisor on a common resolution; compare their valuative cost with the virtual first moment through directed complete-local refinements; count positive-threshold marked sectors by the seed's finite set of low-degree rays; and produce geometric marking atlases near actual fibration faces.
+Construct actual members using generic Du Val elephants and the base divisor on a common resolution; compare their valuative cost with the virtual first moment through directed complete-local refinements; count finite wall sectors; and select markings by finite integer descent, rational movable sectors and actual fibration geometry. The second batch makes these selectors quantitative in rank two and extends the K3 fibration mechanism to infinite virtually regular symmetry.
 
 ## Status
 
-Completed research batch: **progress; the unrestricted fixed-seed positive lower bound remains open**. The reference is pinned to [535f63b](https://github.com/ACACIA0047/calabi-yau-threefold/commit/535f63be490220aa2c32d32dcb444323f30d7892); the working-repository intake was [00a6537](https://github.com/ACACIA0047/research-cache/commit/00a653727ca9a942994dd60e4f560813fb56fb67). The original problem, current handoff, four requested proofs and relevant earlier attempt were read before this continuation. Only this new attempt directory is changed.
+Two completed research batches: **progress; the unrestricted fixed-seed positive lower bound remains open**. The reference remains pinned to [535f63b](https://github.com/ACACIA0047/calabi-yau-threefold/commit/535f63be490220aa2c32d32dcb444323f30d7892). The first batch was published as [2fcae42](https://github.com/ACACIA0047/research-cache/commit/2fcae4258981f94fc159d2ffd72abbb17e84b320); the October 29 continuation checked working head [c2b1edc](https://github.com/ACACIA0047/research-cache/commit/c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb). The original problem, current handoff, four requested proofs and relevant earlier attempt were read before the first batch. The continuation additionally read the precise retained rational-movable descent and the primary relative reduction proofs. Only this same attempt directory is changed.
 
 ## Conclusion
 
-An actual lc member can now be constructed with coefficient \(\min\{1,5/(16S)\}\) from the original virtual first moment \(S\), including reducible extremal links; positive-threshold sectors have a direct finite marked-model bound, and a geometric fibration collar gives a real marking selector on its covered sector. What remains is to prevent the minimized cost from diverging across genuinely different models of an arbitrary fixed seed.
+An actual lc member can be constructed with coefficient \(\min\{1,5/(16S)\}\) from the original virtual first moment \(S\), including reducible extremal links. The second batch supplies actual finite marking procedures and positive coefficients for rational polyhedral movable sectors and rank-two seeds with infinite birational group, a general finite-selfmap envelope criterion, and a K3 fibre neighborhood with infinite virtually regular symmetry. A local escape theorem forces high-degree walls to contribute at the same valuation computing the threshold. What remains is to exclude escape across genuinely different models of an arbitrary seed. Global fixed-seed conclusions also control their entire alternating deformation/birational component through the reference's already proved closure theorem.
 
 ## Main result: from Chern cost to an actual member
 
@@ -155,16 +155,93 @@ This avoids the disputed universal prime bound \(c_2E\ge-6\). It repairs this co
 
 The finite list is a genuine geometric marking atlas. Resolve its transported base ideals, choose one common general seed hyperplane, and take the minimum of the finitely many positive discrepancy-to-multiplicity ratios. This constructs a positive coefficient and an actual member for every ordinary model admitting a marking in the collar.
 
-A further sufficient theorem combines these collars with integer Chern minimization: if the contact directions of the reduced dual Chern forms are covered by proved finite-chamber neighborhoods, compactness and the positive pairing away from that cover bound the remaining minimizing Chern heights. This produces a finite marking atlas and actual lc members globally for such a seed. The contact-cover hypothesis is a geometric condition; it is not verified here for every seed.
+A further sufficient theorem combines these collars with a terminating descent using finitely many supplied selfmaps: if the contact directions of the reduced dual Chern forms are covered by proved finite ordinary-model atlases after re-marking, compactness and the positive pairing away from that cover bound the remaining terminal Chern heights. This produces a finite marking atlas and actual lc members globally for such a seed. The contact-cover hypothesis is a geometric condition; it is not verified here for every seed.
+
+## Second batch: concrete selection and localized escape
+
+### Rational movable sectors have a finite auxiliary-history certificate
+
+[dual-selection.md](work/dual-selection.md) repairs Chern–Dickson on every rational polyhedral subcone
+\[
+P=\operatorname{Cone}(E_1,\ldots,E_r)
+\subseteq\overline{\operatorname{Mov}}(Z),
+\]
+with integral generators. Effectivity and semiampleness are not assumed. The vectors \((c_\phi(E_i))_i\) are nonnegative integral and form an antichain for distinct marked ample chambers meeting \(P\).
+
+More concretely, run an \(E_i\)-negative history to a nef endpoint \(Z_i\). The reference's retained rational descent bounds its length by \(\lfloor c_0(E_i)/2\rfloor\). Its crossed walls are exactly those actual seed-oriented wall classes \(\beta\) with \(E_i\beta<0\). The union of these finite sets contains every inversion set of a chamber meeting \(P\). Therefore
+\[
+\#\{\text{marked ample chambers meeting }P\}
+\le2^{\sum_i\lfloor c_0(E_i)/2\rfloor}.
+\]
+Record the actual endpoint budget
+\[
+B=\sum_i\frac{c_2(Z_i)H_i-c_2(Z)H}{2}.
+\]
+It gives an actual original-system coefficient \(\varepsilon_P=\min\{1,5/(16B)\}\), with coefficient one if \(B=0\). Thus finitely many auxiliary nef-endpoint constructions supply the coefficient, without assuming positivity of an optimized threshold.
+
+If the whole closed movable cone is rational polyhedral, this controls all models of the seed. In rank two a single rational boundary ray has a finite one-sided chamber neighborhood; two rational boundary rays give full coverage. No unproved universal prime-divisor bound is used.
+
+### A finite pair of selfmaps gives an explicit rank-two coefficient
+
+Suppose \(\rho(Z)=2\) and \(\operatorname{Bir}(Z)\) is infinite. An actual selfmap \(g\) has an integral action \(G=g^*\) with determinant one and trace \(a\ge3\). Starting from any marking, compose with \(g\) or \(g^{-1}\) whenever this lowers \(c_\phi(H)\). The heights lie in \(c_0(H)+2\mathbb Z_{\ge0}\), so this procedure terminates.
+
+Writing \(b=c_2(Z)H>0\), terminality and the ample contact comparison give
+\[
+\boxed{\varepsilon_g=\min\left\{1,\frac5{8(a-1)b}\right\}},
+\qquad
+\boxed{\#\{\text{ordinary smooth models of }Z\}\le(a-2)b+1}.
+\]
+The coefficient is realized by an effective member of the selected unscaled \(|\phi^*H|\). The model count follows from a two-coordinate antichain anchored at the seed. The zero-Chern case has only the seed model and coefficient one. Known underlying rank-two cone/model finiteness is credited to Lazić–Peternell; the new outputs are the finite procedure, the quantitative member construction and the explicit count.
+
+[reduced-envelope.md](work/reduced-envelope.md) abstracts the mechanism: terminality makes Chern forms nonnegative on integral classes in the sum of the closed movable cone and the cone generated by \(g_j^*H-H\). A finite rational envelope containing all terminal ample chambers then gives a finite actual atlas. Its generators may lie outside the effective cone. The rank-two pair \(GH-H,G^{-1}H-H\) constructs such an envelope explicitly. No general higher-rank envelope is assumed.
+
+### K3 fibre neighborhoods allow infinite regular symmetry
+
+[relative-marking.md](work/relative-marking.md) treats \(f:Y\to B\) with K3 generic fibre and \(B\) a curve, under
+\[
+[\operatorname{Bir}(Y/B):\operatorname{Aut}(Y/B)]<\infty.
+\]
+The regular subgroup may be infinite. Relative Dirichlet reduction minimizes a positive rational functional and bounds the norm of the selected relative class. The absolute coordinate \(t=c_2(Y)v/24\) is invariant under these regular maps because \(c_2(Y)F=24\). Actual globally movable lifts then place all selected classes near \(F\) in one rational polyhedral movable cone.
+
+This gives finitely many **ordinary** model types after re-marking in a true neighborhood of \(F\), and actual lc members from a finite atlas. It does not claim finitely many original marked chambers there. The mixed contact selector now accepts precisely this weaker geometric input.
+
+For nonregular fibrewise maps the same splitting has a cocycle \(b_g(w)\). Relative norm reduction does not control the resulting absolute fibre coordinate. The note identifies the possible loss of the invariant retained base twist \(e(v)=t-\tau(w)\) as the remaining obstruction. The abelian and elliptic cases have additional zero-Chern and generic \(\operatorname{Pic}^0\) issues.
+
+### Threshold escape has a local witness
+
+[valuation-selection.md](work/valuation-selection.md) works with the actual complete base ideal and \(\kappa_\phi=\max_v v(\mathfrak b_\phi)/A(v)\). If \(E\) computes it, then for every directed history and every cutoff \(Q\),
+\[
+\sum_{\substack{\text{original walls }i:\ F_i(E)>0\\Q_i>Q}}
+\frac{F_i(E)}{A(E)}
+\ge\kappa_\phi-\frac{16}{5}B_Q(Z,H).
+\]
+Hence collapse forces high-degree walls contributing at the same computing valuation, rather than only somewhere in the total history. Grouping by original walls avoids an unproved degree-cutoff invariance under local refinement. The note also improves the cost bound by the maximum sum of wall moments over one seed location.
+
+The exact re-marking cocycle contains a signed term. A candidate descent must control all prime divisors on one common log resolution, not just improve the current computing divisor. The local witness has not yet produced the required global selfmap.
+
+## Rechecked bridge to the other layers
+
+The reference's [closure theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-model-realization.md) already establishes
+\[
+B(Z)\text{ finite}
+\ \Longleftrightarrow\
+C(Z)\text{ has finitely many specified smooth deformation classes}
+\ \Longleftrightarrow\
+C(Z)\text{ is algebraically bounded},
+\]
+where \(C(Z)=D(B(Z))=B(D(Z))\) is the closure under arbitrary finite alternation of the two operations. Thus any selector here covering all models of one seed also controls that entire component. The rank-two number \((a-2)b+1\) also bounds its deformation classes. This does not assert constancy of individual model counts or coefficients under deformation.
+
+If an algebraically bounded collection of **smooth strict** representatives meeting every target birational class were supplied, choose finitely many deformation seeds \(Z_1,\ldots,Z_s\) in it. All targets would then lie in \(\bigcup_i C(Z_i)\). Fixed-seed model finiteness for that finite list would suffice; no additional family-uniform \(\varepsilon\) or model count is required. This clarifies the remaining global gap: representative/component coverage and selection for the uncovered seeds. Bounded singular representatives still require a separate bridge to the stipulated smooth seeds.
 
 ## Continuation
 
-The local singularity-construction interface is now quantitative. The next step should target the still-uncontrolled **selection of markings**.
+The member construction and the new controlled sectors are quantitative. Continue targeting the still-uncontrolled **selection of markings**.
 
-1. Extend the actual fibration collar mechanism to faces with infinite fibrewise birational group. Relative finite model types alone do not control the absolute transverse lifts; a real reduction by selfmaps with control of that lift is needed.
-2. Address reduced nonbig contact directions not lying in any known actual fibration face, particularly irrational ones. Produce a geometric neighborhood or a selfmap that strictly improves the relevant Chern height. Do not import the withdrawn universal prime estimate.
-3. A proposed counterexample must provide pairwise nonisomorphic smooth models for one fixed \((Z,H)\), surviving all changes of marking. The known high-degree repeated-marking examples do not do this.
-4. After fixed-seed selection, still check global coverage by bounded representatives and the separate deformation/model-realization passage. No seed-volume bound was obtained in this batch.
+1. For K3 fibrations with nonregular fibrewise symmetry, control the explicit lift cocycle or exclude loss of retained base twist on selected contact sequences. The virtually regular case is now handled. Elliptic and abelian cases also need a replacement for the numerical-kernel and positive-coordinate inputs.
+2. Address reduced nonbig contact directions outside these neighborhoods, particularly irrational ones. Construct a finite selfmap envelope or a geometric contact cover. In rank two, finite-group escape at an irrational end remains uncovered. Do not import the withdrawn universal prime estimate.
+3. Use the computing-valuation high-degree witness to seek an actual global selfmap satisfying the simultaneous discrepancy inequalities. A merely local flop changes the model and is not itself such a selfmap.
+4. A proposed counterexample must give pairwise nonisomorphic smooth models for one fixed seed, surviving all re-markings; it must also avoid all finite-model alternating components covered by the inherited closure theorem.
+5. For the global problem, seek bounded smooth representatives or another finite component cover. Then apply fixed-seed selection to the finite chosen list and the existing closure theorem. No seed-volume bound or full component cover was obtained in this batch.
 
 ## Proof map and source
 
@@ -176,6 +253,10 @@ The local singularity-construction interface is now quantitative. The next step 
 | [model-finiteness.md](work/model-finiteness.md) | Finite marked sectors, Boolean count, actual threshold maxima and cohomology budget |
 | [common-hyperplane.md](work/common-hyperplane.md) | A simultaneous actual member on finite sectors and one very general seed member for all markings |
 | [marking-selection.md](work/marking-selection.md) | Effective fibration collar, actual finite atlas, mixed geometric/Chern selector and remaining escape |
+| [dual-selection.md](work/dual-selection.md) | Movable Chern–Dickson repair, finite auxiliary wall histories, rank-two re-marking, actual coefficient and model count |
+| [reduced-envelope.md](work/reduced-envelope.md) | General finite-selfmap descent and a rational envelope allowed outside the movable cone |
+| [relative-marking.md](work/relative-marking.md) | K3 fibre neighborhoods with infinite virtually regular symmetry, controlled absolute lift and the nonregular cocycle |
+| [valuation-selection.md](work/valuation-selection.md) | High-degree walls at the computing valuation, local incidence bound and exact simultaneous descent certificate |
 | [source.md](work/source.md) | Pinned intake, the four requested proofs, primary references and the retained dependency correction |
 
 The fixed-birational-class layer has advanced. Bounded representatives across all birational classes and the original global smooth deformation-finiteness assertion remain unproved.
