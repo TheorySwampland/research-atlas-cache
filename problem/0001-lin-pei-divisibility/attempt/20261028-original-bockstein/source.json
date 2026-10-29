@@ -1,0 +1,146 @@
+{
+  "task": "Original unscaled arithmetic Bockstein construction for Lin–Pei divisibility",
+  "date": "2026-10-28",
+  "timezone": "America/Los_Angeles",
+  "working_repository": "ACACIA0047/research-cache",
+  "working_branch": "main",
+  "working_problem": "problem/0001-lin-pei-divisibility",
+  "attempt": "20261028-original-bockstein",
+  "working_head_at_initial_read": "00a653727ca9a942994dd60e4f560813fb56fb67",
+  "reference_repository": "ACACIA0047/lin-pei-divisibility",
+  "reference_commit": "edd7239f8a61783a03d6cfcba003655f43e8bae1",
+  "required_reading": [
+    "research/lin-pei-divisibility-3/work/original-selected-period-character.md",
+    "research/lin-pei-divisibility-3/work/selected-character-bockstein.md",
+    "research/lin-pei-divisibility-3/work/full-secondary-cap-defect.md",
+    "research/lin-pei-divisibility-3/work/incoming-secondary-quadratic-coherence.md",
+    "research/lin-pei-divisibility-3/work/selected-endpoint-integration.md"
+  ],
+  "reference_source": [
+    {
+      "path": "research/lin-pei-divisibility/ENTRY.md",
+      "git_blob_sha": "c07514ee421205ec13a0660543c9c8ca9a6f14d9",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/ENTRY.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility/input/problem.md",
+      "git_blob_sha": "0654b908dc626f9cfdd5fdc67355303e711c55f3",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/input/problem.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility/work/status.md",
+      "git_blob_sha": "cd1881808d9a9c18bd55980242d00656f1e59734",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/work/status.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility/output/result.md",
+      "git_blob_sha": "a6553376a17e2fb4816faad188f1047f50e32e8f",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/output/result.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility/msg/pause-2026-10-08.md",
+      "git_blob_sha": "7179d9963ee854e51b5402e28d3823d8a2bedb61",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/msg/pause-2026-10-08.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/ENTRY.md",
+      "git_blob_sha": "93136b09fc354c18b035c523552454d319ef8fad",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/ENTRY.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/status.md",
+      "git_blob_sha": "0740517e956d52a0e92f1e34c68bff7df5c2b4e1",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/status.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/original-selected-period-character.md",
+      "git_blob_sha": "f222bcf17a6bd536b378fc090bc9d10c10b2bc3a",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/original-selected-period-character.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/selected-character-bockstein.md",
+      "git_blob_sha": "f4d0929912f6ece51600ce6a791702c58675cbee",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-character-bockstein.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/full-secondary-cap-defect.md",
+      "git_blob_sha": "f505b6ccaadbd18b971d9dbda4246030f2dcad22",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-secondary-cap-defect.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/incoming-secondary-quadratic-coherence.md",
+      "git_blob_sha": "883ed2be448d5de23e8a856bdc7ec12b366b901c",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/incoming-secondary-quadratic-coherence.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/selected-endpoint-integration.md",
+      "git_blob_sha": "1a5dc7757ccb844fdd539df501c35d507f080e27",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-endpoint-integration.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/selected-endpoint-gram-distribution.md",
+      "git_blob_sha": "bf061719808249393b4e698528f7f5b8c9da8a8f",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-endpoint-gram-distribution.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/selected-endpoint-derived-extension.md",
+      "git_blob_sha": "81759a775feaec76dc3c0050d1eb8feb1e818eeb",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-endpoint-derived-extension.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/unscaled-selected-period.md",
+      "git_blob_sha": "b2835121c6e4450008ffdb7f2e2827504ae7cc00",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/unscaled-selected-period.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md",
+      "git_blob_sha": "4e84488a59a0cd29c1727d002e5a2c977a899d39",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/finite-sphere-period-saturation.md",
+      "git_blob_sha": "b75ab7b46624493f73225304c359b9a191885c50",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/finite-sphere-period-saturation.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md",
+      "git_blob_sha": "41fbc302f895477b4e071a9d64f003bae879d2c3",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/theta-period-trace-source.md",
+      "git_blob_sha": "f594d97624f442b275e86f44473b947922877d09",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/theta-period-trace-source.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/divided-translation-period.md",
+      "git_blob_sha": "3dbbeacc11d262ecb96ecfffd99a9e49c40cf90f",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/divided-translation-period.md"
+    },
+    {
+      "path": "research/lin-pei-divisibility-3/work/selected-single-factor-period.md",
+      "git_blob_sha": "76c5840e5f7107d2609d00369399a82b3072a69c",
+      "url": "https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-single-factor-period.md"
+    }
+  ],
+  "prior_attempt": {
+    "path": "problem/0001-lin-pei-divisibility/attempt/20261027-selected-source",
+    "entry_blob_sha": "e9fec8b3283295ccf5a279e694350658151e5ea3",
+    "scope": "Read-only history; continues reference unit 2, batch 9. No edit."
+  },
+  "primary_comparison": {
+    "title": "Chiral homology of the projective line and extensions of vertex algebra modules",
+    "url": "https://arxiv.org/html/2408.06444v1",
+    "scope": "Published characteristic-zero comparison; integral finite-source and coefficient-extension statements are separate explicit inputs from pinned reference proofs."
+  },
+  "result_status": {
+    "physical_two_cochain_constructed": false,
+    "physical_rational_primitive_constructed": false,
+    "selected_character_evaluation_proved": false,
+    "actual_selected_endpoint_lift_constructed": false,
+    "universal_T2_integrality_proved": false,
+    "Lin_Pei_proved": false
+  },
+  "result_boundary": "New conditional source and endpoint theorems, explicit raw-cap failure, exact second-order residual criterion, and finite original-cycle detection packet. No arithmetic normalization, homological degree, primal or dual lattice, or fixed holomorphic clearing factor is changed.",
+  "validation": "Complete author derivation and targeted source/identity checks; no example-family calculation and no claim of independent whole-project review."
+}
