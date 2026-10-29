@@ -1,5 +1,7 @@
 # Actual source branch divisors bypass the quotient-MMP compatibility number
 
+**Continuation update:** the exact retained high-volume quartic field assumed below is now excluded by [marked-companion-volume-exclusion.md](marked-companion-volume-exclusion.md), under the same inherited atomicity and positivity inputs. The general integral-moving extraction and branch-volume comparison remain valid; the hypothetical quartic sequence conditions record the earlier stage of this attempt.
+
 Date: 2026-10-28. Reference snapshot: `535f63be490220aa2c32d32dcb444323f30d7892`.
 
 Status: complete deductions from the cited effective birationality theorem and the existing actual branch-volume theorem. This produces another eligible integral movable-big divisor on the original smooth source and a new necessary singularity condition on every putative unbounded retained quartic sequence. It does not prove the required quantitative lower bound for that singularity threshold, or a uniform bound for the earlier MMP number $\tau$.

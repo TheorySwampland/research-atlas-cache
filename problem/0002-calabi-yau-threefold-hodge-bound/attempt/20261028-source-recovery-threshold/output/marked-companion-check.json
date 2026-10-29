@@ -1,0 +1,173 @@
+{
+  "theorem_note": "../work/marked-companion-volume-exclusion.md",
+  "status": "all exact arithmetic certificates passed",
+  "domain": "all integers m >= 51, m^4 <= V < (m+1)^4",
+  "conclusion": "Q_m^3 < 26m^3 < 27m^3 <= Nm^3",
+  "certificates": [
+    {
+      "name": "lower floor bound N >= m-24",
+      "polynomial_coefficients_ascending": [
+        -36,
+        6,
+        7
+      ],
+      "variable": "origin + u, u >= 0",
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        18477,
+        720,
+        7
+      ],
+      "strictly_positive": true,
+      "verified": true
+    },
+    {
+      "name": "upper floor bound N <= m-20",
+      "polynomial_coefficients_ascending": [
+        35,
+        0,
+        2,
+        1
+      ],
+      "variable": "origin + u, u >= 0",
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        137888,
+        8007,
+        155,
+        1
+      ],
+      "strictly_positive": true,
+      "verified": true
+    },
+    {
+      "name": "jet surplus m^4 > (m+5)^3(m-16)",
+      "polynomial_coefficients_ascending": [
+        2000,
+        1075,
+        165,
+        1
+      ],
+      "variable": "origin + u, u >= 0",
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        618641,
+        25708,
+        318,
+        1
+      ],
+      "strictly_positive": true,
+      "verified": true
+    },
+    {
+      "name": "multipoint ratio N^3 <= (N+4)(N-1)^2",
+      "polynomial_coefficients_ascending": [
+        4,
+        -7,
+        2
+      ],
+      "variable": "origin + u, u >= 0",
+      "origin": 3,
+      "shifted_coefficients_ascending": [
+        1,
+        5,
+        2
+      ],
+      "strictly_positive": true,
+      "verified": true
+    },
+    {
+      "name": "residual cube upper bound < 26m^3",
+      "polynomial_coefficients_ascending": [
+        -36,
+        -4,
+        -8,
+        1
+      ],
+      "variable": "origin + u, u >= 0",
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        111603,
+        6983,
+        145,
+        1
+      ],
+      "strictly_positive": true,
+      "verified": true
+    },
+    {
+      "name": "m-24 >= 27",
+      "polynomial_coefficients_ascending": [
+        -51,
+        1
+      ],
+      "variable": "origin + u, u >= 0",
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        0,
+        1
+      ],
+      "strictly_positive": false,
+      "verified": true
+    }
+  ],
+  "endpoint_examples": [
+    {
+      "m": 51,
+      "V": 6765201,
+      "N": 27,
+      "Q_m_cube": 3183624,
+      "companion_lower_budget": 3581577
+    },
+    {
+      "m": 51,
+      "V": 7311615,
+      "N": 31,
+      "Q_m_cube": 3199434,
+      "companion_lower_budget": 4112181
+    },
+    {
+      "m": 52,
+      "V": 7311616,
+      "N": 28,
+      "Q_m_cube": 3374592,
+      "companion_lower_budget": 3937024
+    },
+    {
+      "m": 52,
+      "V": 7890480,
+      "N": 32,
+      "Q_m_cube": 3391024,
+      "companion_lower_budget": 4499456
+    },
+    {
+      "m": 100,
+      "V": 100000000,
+      "N": 76,
+      "Q_m_cube": 24000000,
+      "companion_lower_budget": 76000000
+    },
+    {
+      "m": 100,
+      "V": 104060400,
+      "N": 80,
+      "Q_m_cube": 24060400,
+      "companion_lower_budget": 80000000
+    },
+    {
+      "m": 1000,
+      "V": 1000000000000,
+      "N": 976,
+      "Q_m_cube": 24000000000,
+      "companion_lower_budget": 976000000000
+    },
+    {
+      "m": 1000,
+      "V": 1004006004000,
+      "N": 980,
+      "Q_m_cube": 24006004000,
+      "companion_lower_budget": 980000000000
+    }
+  ],
+  "limitation": "The geometric companion and birth-order lemmas are not machine-verified."
+}

@@ -1,5 +1,7 @@
 # Actual quartic branch multiplicity and the source base defect
 
+**Continuation update:** [marked-companion-volume-exclusion.md](marked-companion-volume-exclusion.md) uses the full-jet surplus in §8 to exclude the exact retained quartic branch for \(m\ge51\). The calculations below are retained as the first batch's conditional deductions and the route to that exclusion; the final research frontier is now the degree-one case described in the new note.
+
 Date: 2026-10-28.
 Reference snapshot: 535f63be490220aa2c32d32dcb444323f30d7892.
 Status: new deduction in the actual retained quartic branch, within the adopted-input and inherited-proof framework, using the source branch-volume floor proved in this attempt. The argument is complete below. It gives a necessary linear base-defect budget and a marked-point/residual-base dichotomy. It does not bound the defect or the original minimum absolutely.

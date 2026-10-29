@@ -4,6 +4,10 @@
 
 ## 使用原则
 
+本次续算新增 [完整 jet 的四次分支排除](work/marked-companion-volume-exclusion.md)。其一般命题只使用显式的 section atomicity、完整 leading/next jets、nef 点吹起类和普通光滑中心主化；应用于当前 CY 构造时，原子性及多点正性仍按下列采用输入和历史证明地位使用。新证明经过本轮多路交叉检查，但未被机器形式化或外部独立认证。
+
+本次重新核对了最小选择子的原始 strict-decrement 链、Küchle 的 nef-big 原始定理和 Bierstone–Milman 的光滑中心主化。既未把旧内部输入改称为已发表定理，也未从单一 quartic 分支排除推断全局有界性。
+
 用户要求的三份证明均已全文精读；历史总结果与大型 continuation 只对本路线相关内容定向阅读。第二单元的当前交接、源端恢复相关后续和已清理的 ordinary point planes 已纳入本轮起点。
 
 `input/README.md` 允许采用的三个 openai/math 指定版本稿件是本项目的明确输入。其他内部证明保留各自“待独立数学复核”的研究状态。本轮假设审核并不声称独立认证全部历史研究，也不把这些内部结果改称为已发表定理。新推导在 `work/` 中给出完整论证。
@@ -21,6 +25,7 @@
 | [calabi-yau-threefold-hodge-bounds/work/movable-volume-saturation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/movable-volume-saturation.md) | 完整最小体积定义与 smooth flop 实现 |
 | [calabi-yau-threefold-hodge-bounds/work/section-preserving-volume-replacement.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/section-preserving-volume-replacement.md) | 最小选择子与完整截面空间 |
 | [calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md) | 混合交数与 covering-curve 输入 |
+| [calabi-yau-threefold-hodge-bounds/work/negative-chern-prime-short-path.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/negative-chern-prime-short-path.md) | 本次重读 “A strict decrement of movable volume”；对子系统原子性的具体输入 |
 | [calabi-yau-threefold-hodge-bounds/work/minimum-selector-surface-projection-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-surface-projection-bound.md) | 六截面 surface-image 的 Hodge 有界分支 |
 | [calabi-yau-threefold-hodge-bounds/work/small-wall-nef-trace-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/small-wall-nef-trace-production.md) | nef 实现与谱的前提 |
 | [calabi-yau-threefold-hodge-bounds-2/ENTRY.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/ENTRY.md) | 第二单元目标与资源边界 |
@@ -61,6 +66,7 @@
 | [Ein, Kuchle, Lazarsfeld — Local positivity of ample line bundles](https://www.math.stonybrook.edu/~roblaz/Reprints/Ein.Kuchle.Laz.LPALB.pdf) | Theorem 3.1；Inherited local positivity input; original theorem checked |
 | [Oliver Kuchle — Multiple point Seshadri constants and the dimension of adjoint linear series](https://www.numdam.org/article/AIF_1996__46_1_63_0.pdf) | Theorem 1.1；Finite-multipoint inherited positivity input |
 | [Osamu Fujino — Effective base point free theorem for log canonical pairs—Kollar type theorem](https://www.math.kyoto-u.ac.jp/~fujino/effective-final.pdf) | Theorem 1.1 and Remark 1.2；Inherited uniform 1536 multiple |
+| [Edward Bierstone, Pierre D. Milman — Functoriality in resolution of singularities](https://arxiv.org/pdf/math/0702375) | §1.1、Theorem 1.3、admissible blowing-up 的定义；主化由光滑中心吹起组成，并在原理想为单位的开集保持同构 |
 
 Birkar 的新使用是 Corollary 1.4 对 **原 CY 上任意整 big 除子** 的结论，不是误将 Theorem 1.1 的 nef 假设删除。令 CY 边界为零、辅助伪有效除子为零，统一整数仅依维数；它不依赖分歧阈值。这一点使新源端构造的指数计算保持显式。
 

@@ -250,6 +250,13 @@
       "blob_sha": "177b2515c148194d916b88cf4e8cce7a68ae4a51",
       "size_bytes": 9665,
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/negative-chern-prime-short-path.md",
+      "role": "续算：strict-decrement 原始证明；实际最小选择子的子系统原子性",
+      "blob_sha": "62991d2e13d021bf906727f7506eaa283bd71a13",
+      "size_bytes": 14610,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/negative-chern-prime-short-path.md"
     }
   ],
   "published_sources": [
@@ -301,7 +308,26 @@
       "locator": "Theorem 1.1 and Remark 1.2",
       "url": "https://www.math.kyoto-u.ac.jp/~fujino/effective-final.pdf",
       "role": "Inherited uniform 1536 multiple"
+    },
+    {
+      "author": "Edward Bierstone, Pierre D. Milman",
+      "title": "Functoriality in resolution of singularities",
+      "locator": "Section 1.1 and Theorem 1.3; admissible blowings-up",
+      "url": "https://arxiv.org/pdf/math/0702375",
+      "role": "Smooth-center principalization, isomorphic where the original ideal is a unit; arXiv original checked."
     }
   ],
-  "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness."
+  "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness.",
+  "continuations": [
+    {
+      "user_date": "2026-10-28",
+      "previous_attempt_commit": "5c8e7612ae57256b47d1f196c4d3ff921aa6dafe",
+      "working_head_at_start": "c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb",
+      "main_result": "Full point-jet birationality criterion; excludes the exact retained proper quartic field under audited inherited inputs.",
+      "proof": "work/marked-companion-volume-exclusion.md",
+      "arithmetic_check": "output/marked-companion-check.json",
+      "review_status": "Independent derivation and cross-check within this research session; not formalized or externally certified.",
+      "scope": "No uniform minimum-volume or original MMP-threshold bound; no global Hodge, birational-boundedness, or all-smooth-model deformation conclusion."
+    }
+  ]
 }
