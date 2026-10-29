@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "date_utc": "2026-10-29",
+  "scope": "Exact polynomial identities and local curvilinear arithmetic only; no CY existence, inherited theorem, or global bound is certified.",
+  "universal_identities": [
+    "delta_n = binom(n,3)*Delta + binom(n,2)*delta_2",
+    "epsilon_n - delta_n = n^2*eta/2 - h1(nM)",
+    "eta=2*Delta: delta_n=Delta*binom(n,3)",
+    "eta=2*Delta: epsilon_n=Delta*binom(n+2,3)-h1(nM)",
+    "surface delta_2 = K.Z + N.Z/2 + sum b*(b-1)/2",
+    "(d+alpha)^2 - (d+Delta)*d = d*(2*alpha-Delta)+alpha^2"
+  ],
+  "local_enumeration": {
+    "k_range": [
+      1,
+      12
+    ],
+    "degree_range": [
+      1,
+      8
+    ],
+    "monomial_cases": 139128,
+    "colength_cases": 96,
+    "power_colength": "k*binom(n+2,3)",
+    "multiplier_colength": "k*binom(n,3)",
+    "all_powers_integrally_closed": "Finite enumeration agrees with the general membership proof in the note."
+  },
+  "point_principalization": [
+    {
+      "k": 1,
+      "sigma": "2",
+      "lct": "3"
+    },
+    {
+      "k": 2,
+      "sigma": "2",
+      "lct": "5/2"
+    },
+    {
+      "k": 3,
+      "sigma": "2",
+      "lct": "7/3"
+    },
+    {
+      "k": 4,
+      "sigma": "2",
+      "lct": "9/4"
+    },
+    {
+      "k": 5,
+      "sigma": "2",
+      "lct": "11/5"
+    },
+    {
+      "k": 6,
+      "sigma": "2",
+      "lct": "13/6"
+    },
+    {
+      "k": 7,
+      "sigma": "2",
+      "lct": "15/7"
+    },
+    {
+      "k": 8,
+      "sigma": "2",
+      "lct": "17/8"
+    },
+    {
+      "k": 9,
+      "sigma": "2",
+      "lct": "19/9"
+    },
+    {
+      "k": 10,
+      "sigma": "2",
+      "lct": "21/10"
+    },
+    {
+      "k": 11,
+      "sigma": "2",
+      "lct": "23/11"
+    },
+    {
+      "k": 12,
+      "sigma": "2",
+      "lct": "25/12"
+    }
+  ],
+  "evidence_boundary": [
+    "The all-Chern Du Val theorem is an inherited internal pending-review input.",
+    "Local models are not asserted to occur on an actual minimum-volume CY.",
+    "The quadratic adjoint gap is not the quadratic normalized-ring gap.",
+    "No old-quartic MMP tau bound or sublinear complete source-volume divisor is produced."
+  ]
+}

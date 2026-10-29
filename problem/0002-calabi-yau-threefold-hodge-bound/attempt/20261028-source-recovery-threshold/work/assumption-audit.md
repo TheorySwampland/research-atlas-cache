@@ -4,6 +4,14 @@ Date: 2026-10-28 (user time).
 Reference snapshot: ACACIA0047/calabi-yau-threefold at 535f63be490220aa2c32d32dcb444323f30d7892.
 Status: targeted hypothesis and proof-chain audit for the new source-recovery attempt. This does not certify every inherited research proof independently.
 
+### Fifth-batch addition: inherited Du Val input, separately scoped
+
+On 2026-10-29 UTC the pinned `work/all-chern-canonical-section-normality.md` was recovered and read in full, together with its `nef-big-conductor-normality.md` dependency. In the actual **nonfibred smooth-flop minimum-selector** sector, for \(V\ge730\), it supplies a general normal Du Val \(H\)-member and freeness of \(|2H|\), with **no Chern restriction**. Its conductor theorem is an internal **pending-review** research proof, not one of the three adopted manuscripts in §2. Our application audit does not claim independent certification of its entire conductor/cusp calculation.
+
+The [new source-recovery note](du-val-source-recovery.md) records the exact input and proves its plt consequences, one-canonical complete-ring recovery, and freeness of all complete multiples from degree two on the original qualified marked tuple. The [curvilinear equality classification](curvilinear-adjoint-equality.md) uses this free-double conclusion when applied to the actual selector. Its local theorem is independently proved assuming that freeness.
+
+By contrast, the [positive-moving-multiple cohomology and exact normalization-gap formula](graded-normalization-cohomology.md) need only the previously audited degree-one equality and strict CY hypotheses. They do not require this additional normality input. Neither proof layer changes the following Chern/Hodge assumptions, supplies a smaller complete integral source volume, or bounds the old quartic MMP \(\tau\).
+
 ## 1. Correct minimum and model
 
 For a smooth strict projective complex Calabi–Yau threefold, use

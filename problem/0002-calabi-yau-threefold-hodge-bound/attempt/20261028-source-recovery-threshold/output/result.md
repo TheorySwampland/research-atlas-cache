@@ -1,10 +1,107 @@
-# 源端恢复：基点保留、精确端点与二次正规化检验
+# 源端恢复：一次典范修正与两种缺口的等号分类
 
-更新日期：2026-10-29（UTC）。状态：第四批次已排除实际点系统的全部新增残余基点，把恢复端点和逐次正规化缺口精确归约到原完整 $|H|$；新结果经过内部交叉核查，待外部独立数学复核。**源端恢复成本已确定，但统一体积上界和原始全局 Hodge 上界仍未解决。**
+更新日期：2026-10-29（UTC）。状态：第五批次完成历史 all-Chern Du Val 输入审计、一次典范恢复、二次伴随等号分类及正规化缺口的精确上同调公式。新结果经过内部交叉核查；继承的 conductor 定理及相关推论仍待外部独立数学复核。**尚未得到统一体积上界或原始全局 Hodge 上界。**
 
 工作目录为 `problem/0002-calabi-yau-threefold-hodge-bound/`，本次独立尝试为 `20261028-source-recovery-threshold`。参考仓库固定于 `535f63be490220aa2c32d32dcb444323f30d7892`。版本、原始证明和已采用输入的地位见 [SOURCES.md](../SOURCES.md)。
 
-## 当前结果：残余几何就是原基点，恢复端点已经确定
+## 当前结果：恢复改进为一次，二次伴随等号允许有限曲线型基底
+
+本批次承接 [c8735e1fee12](https://github.com/ACACIA0047/research-cache/commit/c8735e1fee12997e18e32d5ed267442083da3aa8)。仍在实际非纤维化 smooth-flop 最小选择子上计算，保持 $V=H^3=\mu_{\rm mov}(X)$、$m=\lfloor V^{1/4}\rfloor\ge51$ 及此前 reserve-21 点组。设 $a:Z\to X$ 是原完整 $|H|$ 基理想 $I$ 的主化，$a^*H=M_H+F_H$，并记
+
+$$d=M_H^3,\qquad \Delta=V-d<26m^3,\qquad \eta=K_ZM_H^2.$$
+
+### 1. 历史输入补全后，源端残余只需一次典范修正
+
+参考仓库的 `all-chern-canonical-section-normality.md` 已在同一实际最小选择子、$V\ge730$ 范围证明一般 $D\in|H|$ normal Du Val，以及 $|2H|$ 自由；**没有额外 Chern 下界**。此定理原已标记待复核，其核心是内部 nef-big conductor 证明，并非三个明确采用的 `openai/math` 稿件之一。本次把遗漏的历史输入补入并逐项核查假设，没有把它作为新发表定理。
+
+Du Val 截面是 klt。Kollár 原始 plt inversion 及差异数的整性给所有例外赋值 $v(I)\le a_X(v)$，从而
+
+$$F_H\le K_Z,\qquad \sigma_{\rm res}=\sigma_H\ge1,
+\qquad\mathcal J(I)=\mathcal O_X,\quad \operatorname{lct}(I)>1.$$
+
+于是
+
+$$\boxed{R(Z,M_H+K_Z)=R(X,H),\qquad
+R(W,M_U+K_W)=R(T,Q_{m-2}).}$$
+
+体积曲线在 $0<t\le1$ 上统一为
+
+$$\operatorname{vol}_W(K_W+tM_U)=t^3V-N\max\{tm-2,0\}^3.$$
+
+原基曲线的一般点阶数只能为一，原点阶数至多二；此前可能讨论的曲线阶数二、点阶数三已不在该实际分支内。Reider 奇偶性／整除性及截面提升还给全部 $|nH|$ 在 $n\ge2$ 时自由。通过原完整 jets 的三角乘积修正，原已合格的**同一固定点组**对全部 $|nQ_m|$、$n\ge2$ 同时自由，无需另取可数个非常一般条件。完整审计、证明与原始文献见 [du-val-source-recovery.md](../work/du-val-source-recovery.md)。
+
+这里一次恢复的每个 graded piece 是 $n(M_H+K_Z)$，不是 $nM_H+K_Z$。恢复的是原 $H$ 的完整环，完整 CY 源端体积仍为 $V$；旧 proper-quartic MMP 的 $\tau$ 没有被替换成 $\sigma_H$。
+
+### 2. 二次伴随缺口的全部等号几何
+
+区分
+
+$$\delta_n=h^0(X,nH)-h^0(Z,K_Z+nM_H),\qquad
+\epsilon_n=h^0(X,nH)-h^0(Z,nM_H).$$
+
+第一项是伴随缺口，第二项是第一正规像的环缺口。局部消失给 $\delta_n=h^0(V(\mathcal J(I^n)),nH)$。因此在完整 $|2H|$ 自由的明确假设下，
+
+$$\boxed{\delta_2=0\Longleftrightarrow\mathcal J(I^2)=\mathcal O_X
+\Longleftrightarrow\operatorname{lct}(I)>2.}$$
+
+阈值大于二先排除基曲线；若某基点的线性初始项秩至多一，权重 $(2,1,1)$ 又给阈值至多二。故实际理想含两个独立正则参数，剩余一维 DVR 将它精确化为
+
+$$\boxed{I_p=(x,y,z^{k_p}),\qquad k_p\ge1.}$$
+
+这是原局部环中的原始理想等式，不只是整闭包相等。对每点作 $k_p$ 次普通点吹起，最终严格变换的基系数与普通差异数为 $b_j=j$、$a_j=2j$。非空等号分支于是满足
+
+$$\boxed{\sigma_H=2,\quad \Delta=\sum_p k_p,\quad \eta=2\Delta,
+\quad \operatorname{lct}(I)=2+\frac1{\max_p k_p},\quad
+\mathcal J(I^n)=I^{\max(n-2,0)}.}$$
+
+此时 $\delta_n=\Delta\binom n3$。没有给出非空情形在实际最小 CY 上的实现，因而它不是一个反例。也没有证明这份有限曲线型长度必须为零。恢复 $2M_H+K_Z$ 只给完整 $2H$，体积为 $8V$。详见 [curvilinear-adjoint-equality.md](../work/curvilinear-adjoint-equality.md)。
+
+独立曲面论证更精确地解释了代价。设一般 Du Val 截面的最小解消为 $\Sigma$，$|K_\Sigma|=|N_\Sigma|+Z_0$，并以 $b_i$ 表示随后解消其移动系统的点重数，则
+
+$$\Delta=(K_\Sigma+N_\Sigma)Z_0+\sum b_i^2,\qquad
+\eta=N_\Sigma Z_0+\sum b_i(b_i+1),$$
+
+$$\delta_2=K_\Sigma Z_0+\tfrac12N_\Sigma Z_0+\tfrac12\sum b_i(b_i-1).$$
+
+因此等号恰允许无固定 canonical 曲线和一串简单基点。$K_\Sigma$-平凡的非零固定循环仍付出 $-Z_0^2>0$ 的体积缺口，没有 crepant 零代价漏洞。完整证明见 [canonical-surface-defects.md](../work/canonical-surface-defects.md)。
+
+### 3. 正规化缺口包含不可省略的第一上同调
+
+仅用此前已有的一阶截面等式及 strict CY 假设，在一般移动截面上证明 canonical 固定部恰为 $K_Z|_S$，进而得到
+
+$$H^2(Z,nM_H)=H^3(Z,nM_H)=0\qquad(n\ge1).$$
+
+该消失不需要本批次新增的 Du Val 输入。Riemann–Roch 因而给出精确等式
+
+$$\boxed{\epsilon_n=\frac{n^3-n}{6}\Delta+
+\frac{n^2+n}{4}\eta-h^1(Z,nM_H),\qquad h^1(Z,M_H)=\eta/2.}$$
+
+特别地
+
+$$\epsilon_2-\delta_2=2\eta-h^1(Z,2M_H).$$
+
+在曲线型等号分支，这成为 $\epsilon_2=4\Delta-h^1(Z,2M_H)$；若基底非空，完整 $2H$ 自由强迫 $\epsilon_2>0$。所以二次伴随缺口为零并不消去二次正规化缺口。对正规第一像 $g:Z\to Y_H$ 还证明 $R^2g_*\mathcal O_Z=0$，但没有消除 $R^1g_*\mathcal O_Z$；不声称 $Y_H$ 有理奇点，也不把完整环的历史四次生成定理误用于第一正规化环。
+
+混合 Hodge 指数还给 $\eta\ge\sqrt{Vd}-d$（使用 $F_H\le K_Z$），说明两个原基点缺口具有可比的量级，并未界定 $V$。详见 [graded-normalization-cohomology.md](../work/graded-normalization-cohomology.md)。
+
+### 4. 三次检验、验证与下一步
+
+一般伴随多项式可以写成
+
+$$\boxed{\delta_n=\binom n3\Delta+\binom n2\delta_2.}$$
+
+由于完整 $3H$ 自由，而光滑三维簇上的任何非单位理想都有 $\operatorname{lct}\le3$，得到
+
+$$\boxed{\delta_3=0\Longleftrightarrow\Delta=0\Longleftrightarrow\eta=0
+\Longleftrightarrow |H|\text{ 自由}\Longleftrightarrow\epsilon_2=0.}$$
+
+四份新证明已相互审阅；plt inversion、Howald 公式及曲面分解均直接核对原始文献。[算术证书](../script/check_canonical_defects.py) 检查一般多项式恒等式、逐点主化系数及局部幂／乘子理想长度，见 [输出](canonical-defect-check.json)。有限计算不认证几何实现，conductor 输入仍保留待复核状态。
+
+下一步必须进一步控制正的 $\delta_2$，或排除等号分支的非零曲线型长度；正规化侧则要控制精确的 $h^1$ 项。即使消去全部基点，也仍需真正不同的源端整 big 类才能推导新的体积下降。**没有证明旧 $\tau$ 的亚临界下界、$CV^\theta$（$\theta<1$）完整源端竞争类、统一 $V$／Hodge 界、全局双有理有界性或所有光滑模型的变形有限性。**
+
+以下保留前四批次历史。原 $\sigma_H\ge1/2$、两次典范修正及 $n\ge4$ 自由性是在较弱输入下的有效结果，现已由明确附加的历史输入加强。
+
+## 第四批次记录：残余几何就是原基点，恢复端点已经确定
 
 本批次承接 [93e3eafae7b0](https://github.com/ACACIA0047/research-cache/commit/93e3eafae7b0b9da6469a7f53e4341e388274b61)。保持同一个实际整最小选择子 $H$、$V=H^3$、$m=\lfloor V^{1/4}\rfloor\ge51$ 和
 

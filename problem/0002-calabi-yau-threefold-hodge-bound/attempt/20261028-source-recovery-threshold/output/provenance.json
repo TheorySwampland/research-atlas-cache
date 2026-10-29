@@ -320,6 +320,34 @@
       "blob_sha": "cbeb2941ea9b05880ddea8851a3b281e308f0c1a",
       "size_bytes": 14812,
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/canonical-image-base-defect-bound.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/all-chern-canonical-section-normality.md",
+      "blob_sha": "4a74010a70ef6b9135bb7a54a13a82ba43cdf442",
+      "role": "Inherited all-Chern normal Du Val general member and free double, actual nonfibred minimum selector V>=730; internal pending-review input, not one of the three adopted manuscripts.",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/all-chern-canonical-section-normality.md",
+      "size_bytes": 8723
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/nef-big-conductor-normality.md",
+      "blob_sha": "284c57c6ad56f57f0fcce7e363e7e317c10e8e60",
+      "role": "Inherited conductor/cusp normality proof dependency; application hypotheses audited, full proof not independently certified.",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/nef-big-conductor-normality.md",
+      "size_bytes": 13239
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/near-high-chern-quadratic-freeness.md",
+      "blob_sha": "e237af869fb03ffd33c4144243756a9472e1d043",
+      "role": "Original Reider parity lemma and reference to all-Chern extension; old high-Chern restriction not retained for the later theorem.",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/near-high-chern-quadratic-freeness.md",
+      "size_bytes": 12677
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/free-double-quartic-generation.md",
+      "blob_sha": "51d87efd3e0cc7e421b7a798fbd4ffd4b5ebc58e",
+      "role": "Full source ring generated in degrees <=4 under its exact hypotheses; does not eliminate first normalized-ring defects or their H1 term.",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/free-double-quartic-generation.md",
+      "size_bytes": 9120
     }
   ],
   "published_sources": [
@@ -427,6 +455,34 @@
       "locator": "Definition 1.3; Theorems 2.2-2.3, PDF pp. 10-11; Remark 3.16, PDF p. 22",
       "url": "https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.PCMI.Short.Course.MI.pdf",
       "role": "Multiplier ideal definition, local vanishing, and equal integral closures via equal invertible pullbacks"
+    },
+    {
+      "author": "Janos Kollar",
+      "title": "Singularities of pairs",
+      "locator": "Theorem 7.5.1 and its proof, PDF p. 43",
+      "url": "https://arxiv.org/pdf/alg-geom/9601026",
+      "role": "Primary plt inversion proof: normal Du Val Cartier member makes the ambient pair plt; discrepancy integrality gives F<=K."
+    },
+    {
+      "author": "Andreas Hoering and Eleonora Secci",
+      "title": "Fano fourfolds with large anticanonical base locus",
+      "locator": "Theorem 2.7, arXiv PDF p. 5; published JIMJ 24 (2025), DOI 10.1017/S1474748024000604",
+      "url": "https://arxiv.org/pdf/2309.17029",
+      "role": "Cross-check of the exact plt/klt inversion hypotheses; original Kollar proof is the main source."
+    },
+    {
+      "author": "J. A. Howald",
+      "title": "Multiplier ideals of monomial ideals",
+      "locator": "Main Theorem, preprint PDF p. 2; proof pp. 6-8; published Trans. AMS 353 (2001), 2665-2671",
+      "url": "https://arxiv.org/pdf/math/0003232",
+      "role": "Newton-interior formula cross-checked against explicit successive point principalization of (x,y,z^k); ideal lct computed directly without coefficient-one truncation."
+    },
+    {
+      "author": "The Stacks Project Authors",
+      "title": "Factorization birational maps",
+      "locator": "Lemma 54.17.1, tag 0C5R, statement and proof",
+      "url": "https://stacks.math.columbia.edu/tag/0C5R",
+      "role": "Proper birational morphisms of regular surfaces factor into point blowups, used for exact canonical fixed-part and multiplicity identities."
     }
   ],
   "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness.",
@@ -485,6 +541,32 @@
       "arithmetic_check": "output/residual-geometry-check.json",
       "review_status": "Three independent derivations/reviews in-session; primary proof inputs reread; arithmetic certified exactly; geometry not machine-formalized or externally certified.",
       "scope": "Actual nonfibred minimum-selector and retained very-general tuple only. No old quartic MMP tau bound, no sublinear integral CY source competitor, no uniform V/Hodge/birational bound or all-smooth-model deformation finiteness.",
+      "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19"
+    },
+    {
+      "date_utc": "2026-10-29",
+      "previous_attempt_commit": "c8735e1fee12997e18e32d5ed267442083da3aa8",
+      "working_head_at_start": "7821c69d255a80194a116f0f9e03a0dec156e082",
+      "main_results": [
+        "Recovered the pinned all-Chern Du Val/free-double input in its actual nonfibred minimum-selector V>=730 scope, without a Chern restriction; its internal pending-review conductor dependency is explicit.",
+        "Plt inversion gives F_H<=K_Z, sigma_res=sigma_H>=1, trivial coefficient-one multiplier ideal, one-canonical full-ring recovery, and the complete marked volume profile through t=1.",
+        "Reider plus source lifting makes every complete nH free for n>=2; deterministic jet correction transfers this to nQ_m on the same original qualified tuple, without new countable generality.",
+        "Quadratic adjoint equality is equivalent to lct(b_H)>2 and exactly classifies the raw base ideal as unit or finite curvilinear (x,y,z^k); nonempty equality has sigma_H=2, Delta=sum k and eta=2*Delta.",
+        "In the curvilinear branch every ideal power is integrally closed, J(I^n)=I^max(n-2,0), delta_n=Delta*binom(n,3), and the source normalization gap retains its H1 evaluation term.",
+        "Canonical surface fixed-part and point-multiplicity formulas account for Delta and eta exactly, including H-trivial crepant curves; delta_n=binom(n,3)*Delta+binom(n,2)*delta_2 and cubic adjoint vanishing detects source freeness.",
+        "Without the newly recovered Du Val input, H2(Z,nM)=H3(Z,nM)=0 for all positive n and epsilon_n=(n^3-n)*Delta/6+(n^2+n)*eta/4-h1(Z,nM), with h1(M)=eta/2.",
+        "The normalized first image satisfies R2g_*O_Z=0; R1 remains uncontrolled. Mixed intersections give eta>=sqrt(V*d)-d in the one-canonical scope. Historical quartic generation does not eliminate the normalized-ring gap."
+      ],
+      "proofs": [
+        "work/du-val-source-recovery.md",
+        "work/canonical-surface-defects.md",
+        "work/curvilinear-adjoint-equality.md",
+        "work/graded-normalization-cohomology.md"
+      ],
+      "arithmetic_check": "output/canonical-defect-check.json",
+      "review_status": "Three mathematical subanalyses and cross-reviews completed in-session; primary inputs read; exact polynomial and 139128 local monomial checks pass. Geometry is not machine-formalized or independently externally certified.",
+      "inherited_input_boundary": "The all-Chern conductor/normality theorem is an internal pending-review proof, not one of the three explicitly adopted openai/math manuscripts. New consequences invoking it remain conditional on that input.",
+      "scope": "No actual nonempty curvilinear minimum-selector example is asserted. Recovery returns H or 2H, with complete source volume V or 8V. No old quartic MMP tau bound, sublinear integral source competitor, uniform V/Hodge/birational bound, or all-smooth-model deformation finiteness.",
       "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19"
     }
   ]

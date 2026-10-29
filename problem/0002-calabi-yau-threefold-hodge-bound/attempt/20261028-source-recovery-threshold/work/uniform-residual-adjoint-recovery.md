@@ -1,5 +1,7 @@
 # Exact residual adjoint recovery and the original normalization defect
 
+**Fifth-batch refinement (2026-10-29 UTC).** The lc-only conclusions below remain valid in their stated scope. Under the separately audited, internal pending-review all-Chern Du Val input, [du-val-source-recovery.md](du-val-source-recovery.md) strengthens \(F_H\le2K_Z\) to \(F_H\le K_Z\), \(\sigma_H\ge1/2\) to \(\sigma_H\ge1\), and two canonical corrections to one. The [curvilinear equality note](curvilinear-adjoint-equality.md) classifies \(\delta_2=0\); the [graded cohomology note](graded-normalization-cohomology.md) computes the distinct normalization gap. The old quartic \(\tau\) and complete source-volume obstruction remain unchanged.
+
 Date: 2026-10-29 UTC. Continuation of the actual reserve-twenty-one construction. This note uses the [marked-tuple base-preservation theorem](marked-tuple-base-preservation.md), the proved birationality of the full \(U\)-map, and the same adopted minimum-selector and local-positivity inputs as the [assumption audit](assumption-audit.md). It gives exact section-ring, threshold, and Riemann–Roch identities. It does not give a uniform bound for the selected CY volume.
 
 ## 1. Main conclusions

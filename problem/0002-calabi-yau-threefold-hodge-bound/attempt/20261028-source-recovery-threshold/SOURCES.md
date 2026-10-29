@@ -2,6 +2,22 @@
 
 参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
 
+## 第五批次新增来源与证明边界（2026-10-29 UTC）
+
+新增四份证明：[Du Val 输入与一次恢复](work/du-val-source-recovery.md)、[canonical 曲面缺口](work/canonical-surface-defects.md)、[曲线型等号分类](work/curvilinear-adjoint-equality.md)、[正规化缺口上同调](work/graded-normalization-cohomology.md)。本批次先补全此前历史读取的遗漏，再作新推导；不是把历史定理重新宣布为本次结果。
+
+**继承输入的准确地位。** 原 [all-chern-canonical-section-normality.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/all-chern-canonical-section-normality.md) 在实际 nonfibred smooth-flop 最小选择子、$V\ge730$ 下给一般 normal Du Val 截面及自由的 $|2H|$，没有 Chern 额外假设。其依赖的 [nef-big-conductor-normality.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/nef-big-conductor-normality.md) 保留 **pending separate mathematical review** 状态；不属于 `input/README.md` 明确采用的三个稿件。本批次核查了应用所需假设和证明链，未声称独立认证其全部 conductor/cusp 计算。另核对 [near-high-chern-quadratic-freeness.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/near-high-chern-quadratic-freeness.md) 的独立 Reider 引理及其指向 all-Chern 扩展的后续说明。
+
+**直接核查的原始文献。** [Kollár, Singularities of pairs, Theorem 7.5.1 及其证明](https://arxiv.org/pdf/alg-geom/9601026)（PDF 第 43 页）给 plt inversion；Höring–Secci 的 [Theorem 2.7](https://arxiv.org/pdf/2309.17029) 作交叉核对。由此得到 $F_H\le K_Z$、一次典范恢复和残余端点至少一。Reider 的两个基点例外及奇偶性仍按下列已读原始讲义使用；本次明确给出所有 $n\ge2$ 的整除性推广及固定 tuple 的转移证明。
+
+[Howald, Multiplier ideals of monomial ideals, Main Theorem](https://arxiv.org/pdf/math/0003232)（PDF 第 2 页，及后文证明）用于独立核对 $(x,y,z^k)$ 的 Newton 内部公式。主文同时写出 $k$ 次普通点主化：最终严格变换满足 $b_j=j,a_j=2j$，直接计算阈值与所有整数次乘子理想，因此无需把未证的奇异正规吹起性质当作输入。[Stacks Project, Lemma 54.17.1 / 0C5R](https://stacks.math.columbia.edu/tag/0C5R) 的原始证明核对了正则曲面双有理态射分解为点吹起，供 canonical 固定部／点重数公式使用。
+
+**两个不同证据层。** 新的 $H^2(Z,nM_H)=H^3(Z,nM_H)=0$、精确 $\epsilon_n$ 和 $R^2g_*\mathcal O_Z=0$ 只用此前已证的一阶等式及 strict CY 条件，不依赖本批次补回的 Du Val 输入。一次恢复、所有完整倍数从二次起自由，以及在实际 selector 上应用曲线型分类，则明确依赖该输入。局部分类本身只需 $|2H|$ 自由及既有伴随缺口识别，不需要 Chern 的 $V^{3/4}$ 估计。
+
+还完整读取了 [free-double-quartic-generation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/free-double-quartic-generation.md)，确认它控制完整源端环的生成次数，并不消去第一正规化环的二次缺口或 $h^1$ 项。其自身的 pending-review 状态也不改变。
+
+[新算术证书](script/check_canonical_defects.py) 核对多项式及局部幂／乘子理想长度；有限枚举仅补充文中的一般证明，不宣称几何实现。三路交叉审阅均未发现阻断性问题，仍不构成外部独立认证。Forum #19 最新相关讨论已只读查看，未读取其他 problem 目录，也未把其他单元报告当作本次证明输入。
+
 ## 第四批次新增来源与证明边界（2026-10-29 UTC）
 
 新增 [marked-tuple-base-preservation.md](work/marked-tuple-base-preservation.md)、[uniform-residual-adjoint-recovery.md](work/uniform-residual-adjoint-recovery.md) 和 [quadratic-normalization-test.md](work/quadratic-normalization-test.md)。它们在既有实际假设下排除新增残余基点，识别原基理想的全部残余赋值，并将恢复端点及逐次正规化缺口归约到原完整 $|H|$。

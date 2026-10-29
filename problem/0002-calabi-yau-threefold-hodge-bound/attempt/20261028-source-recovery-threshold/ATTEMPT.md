@@ -1,15 +1,63 @@
-# 源端恢复：实际点系统保留原基点，恢复端点已精确
+# 源端恢复：一次典范修正、精确缺口与曲线型基点分类
 
 - **目标：** 沿“潜在无界序列受到约束”路线，推进 strict projective CY 三维簇的统一 Hodge 和上界；优先处理实际最小可动体积的源端恢复代价。
-- **路线：** 移动实际标记点组，用单点正性排除新增残余基点；将恢复代价和逐次环缺口精确归约到原完整 $|H|$。
-- **状态：** 第四批次续算完成。已证明残余基点赋值原样保留、精确恢复端点及二次正规化判据；统一 $V$ 上界及全局目标仍开放。新证明经过内部交叉核查，待外部独立数学复核。
-- **一句话结论：** 实际第一 $U$-正规像恰是原第一 $H$-正规像的标记点吹起；残余缺口逐次数相等，清理前恢复端点为 $2/m$、清理后至少为 $1/2$，而清理已经补回主导体积 $Nm^3$。
+- **路线：** 在实际原基点上区分伴随缺口与正规化缺口；核查历史 Du Val 截面输入，研究恢复端点及其等号几何。
+- **状态：** 第五批次续算完成。补回历史 all-Chern 输入后，将恢复改进为一次典范修正，分类二次伴随等号分支，并得到正规化缺口的精确上同调公式。历史 conductor 定理及新推论均保留待独立数学复核的证据地位；统一 $V$ 上界仍开放。
+- **一句话结论：** 在明确的 Du Val 输入下，残余端点至少为 $1$；二次伴随缺口为零恰对应空基底或局部 $(x,y,z^k)$ 的有限基底，非空时端点恰为 $2$，但完整恢复后的 CY 源端类仍是 $H$，体积仍是 $V$。
 
 ## 任务与来源
 
 题目为本目录所属的 [problem.md](../../problem.md)。本尝试只修改自己的目录。参考仓库固定于 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`；初始工作仓库为 `ACACIA0047/research-cache@00a653727ca9a942994dd60e4f560813fb56fb67`。开始日期为用户时区的 2026-10-28。
 
 已阅读两个 Hodge 单元的入口、相关历史与当前交接，精读用户指定的三份原始证明及其相关后续。旧交接中的配额暂停属于此前批次；本轮用户明确指定在本仓库新建尝试并继续。
+
+## 第五批次：一次恢复与两种二次缺口的精确区别
+
+续算日期：2026-10-29（UTC）；承接 [c8735e1fee12](https://github.com/ACACIA0047/research-cache/commit/c8735e1fee12997e18e32d5ed267442083da3aa8)。仍使用实际非纤维化 smooth-flop 最小选择子及同一个合格 retained 点组，未把任意局部模型当作实际 CY 反例。
+
+**先纠正历史输入的使用范围。** pinned reference 的 `all-chern-canonical-section-normality.md` 已在 $V\ge730$ 的同一最小选择子分支证明一般 $H$ 截面 normal Du Val，并给 $|2H|$ 自由，**没有额外 Chern 条件**。这不是本次新发现的定理；其内部 conductor 证明明确仍待复核，也不属于三个明确采用的 `openai/math` 稿件。新应用的这一依赖单独列在 [du-val-source-recovery.md](work/du-val-source-recovery.md)。
+
+由已直接核查的 plt inversion，原基理想 $I=\mathfrak b_H$ 满足 $v(I)\le a_X(v)$，所以
+
+$$F_H\le K_Z,\qquad \sigma_{\rm res}=\sigma_H\ge1,\qquad
+R(Z,M_H+K_Z)=R(X,H),\qquad
+R(W,M_U+K_W)=R(T,Q_{m-2}).$$
+
+完整体积曲线统一延伸至 $0<t\le1$；曲线一般点阶数二、点阶数三已不属于该实际分支。Reider 与提升还给全部 $|nH|$、$|nQ_m|$ 在 $n\ge2$ 时自由。后一个结论对原已合格的**同一固定 tuple** 同时成立，无需另取可数个非常一般条件。
+
+**两个缺口现在有不同的精确检测意义。** 记 $\Delta=V-M_H^3$、$\eta=K_ZM_H^2$，以及
+
+$$\delta_n=h^0(nH)-h^0(K_Z+nM_H),\qquad
+\epsilon_n=h^0(nH)-h^0(nM_H).$$
+
+乘子理想、局部赋值和独立曲面论证共同给
+
+$$\boxed{\delta_2=0\Longleftrightarrow\operatorname{lct}(I)>2
+\Longleftrightarrow I=\mathcal O_X\text{ 或其非空基底有限且局部 }I_p=(x,y,z^{k_p}).}$$
+
+非空等号分支有
+
+$$\sigma_H=2,\qquad \Delta=\sum_p k_p,\qquad
+\eta=2\Delta,\qquad \mathcal J(I^n)=I^{\max(n-2,0)},\qquad
+\delta_n=\Delta\binom n3.$$
+
+这是对**实际原始理想**的分类，未断言非空情形一定能在实际最小 CY 上实现。一般情形还有
+
+$$\delta_n=\binom n3\Delta+\binom n2\delta_2,\qquad
+\delta_3=0\Longleftrightarrow |H|\text{ 自由}\Longleftrightarrow\epsilon_2=0.$$
+
+因此二次伴随缺口为零仍可留下有限曲线型厚点，不能替代二次正规化检验。主证明见 [curvilinear-adjoint-equality.md](work/curvilinear-adjoint-equality.md)。[canonical-surface-defects.md](work/canonical-surface-defects.md) 给 $\Delta,\eta$ 的 canonical 固定曲线／点重数分解，并核查 $H$-平凡及 crepant 曲线不存在零代价漏项。
+
+**正规化缺口的上同调项已确定。** 独立于上述新增 Du Val 输入，证明原移动部分满足 $H^2(Z,nM_H)=H^3(Z,nM_H)=0$，并得到
+
+$$\boxed{\epsilon_n=\frac{n^3-n}{6}\Delta+
+\frac{n^2+n}{4}\eta-h^1(Z,nM_H),\qquad h^1(Z,M_H)=\eta/2.}$$
+
+正规第一像的 $R^2g_*\mathcal O_Z=0$，但尚未消除 $R^1g_*\mathcal O_Z$，因此不声称其有理奇点。历史完整环四次生成定理也不能把新增生成元放进第一正规化环。详见 [graded-normalization-cohomology.md](work/graded-normalization-cohomology.md)。
+
+四份证明已交叉复核。[新算术证书](script/check_canonical_defects.py) 核对精确多项式、逐点主化与局部幂／乘子理想长度，见 [输出](output/canonical-defect-check.json)；它不认证继承的几何定理或任何 CY 实现。**本批次没有证明旧 quartic MMP 的 $\tau$ 下界、亚线性完整源端体积竞争类或统一 $V$ 上界。** 一次恢复仍返回 $H$；曲线型等号分支的 $2M_H+K_Z$ 返回 $2H$、体积 $8V$。
+
+以下保留前四批次的历史计算。第四批次的 $\sigma_H\ge1/2$、两次典范修正和 $n\ge4$ 自由性仍是较弱输入下的有效结论，现已在明确附加的历史 Du Val 输入下加强。
 
 ## 第四批次：残余基点原样保留，源端恢复端点确定
 
@@ -133,7 +181,7 @@ $$Q_m^3=V-Nm^3<26m^3<Nm^3.$$
 
 本轮交叉检查了伴随赋值是否出现在实际主化模型上、源端素除子的原子性排除、标记平面的保持、首次出现的基点阶数及后续有效扣除的符号。[精确算术脚本](script/check_marked_companion_budget.py) 用平移后的多项式非负系数验证全部 $m\ge51$ 的常数，结果见 [marked-companion-check.json](output/marked-companion-check.json)。几何证明未被机器形式化。
 
-第四批次已把新增残余基点排除，并把环缺口精确归约到原第一 $H$-正规像。下一步应控制原二次正规化缺口或其原基点几何，同时识别一个真正不同于 $pH$ 的整 big 源端类；仅继续标记点清理或非负 adjunction 不会给出亚线性源端体积。较早点数的旧 proper 字段另需自己的完整预算，不能借用已被排除的新 quartic 分支。原 [有限置换检查](script/check_quartic_inertia.py) 和 [历史障碍](work/recovery-barriers.md) 作为历史记录保留。
+第五批次已区分二次伴随和正规化缺口，并分类了前者为零的实际局部几何。下一步应控制正的 $\delta_2$，或在等号分支排除非零曲线型长度／控制 $h^1(nM_H)$；同时仍需识别一个真正不同于 $pH$ 的整 big 源端类。即使证明 $|H|$ 自由，也尚无统一 $V$ 界。仅继续标记点清理或非负 adjunction 不会给出亚线性源端体积。较早点数的旧 proper 字段另需自己的完整预算，不能借用已被排除的新 quartic 分支。原 [有限置换检查](script/check_quartic_inertia.py) 和 [历史障碍](work/recovery-barriers.md) 作为历史记录保留。
 
 ## 目前不能声称的结论
 

@@ -1,5 +1,7 @@
 # Quadratic normalization detects freeness on the actual source and jet model
 
+**Fifth-batch refinement (2026-10-29 UTC).** Under the separately audited internal Du Val input, [all complete multiples are free from degree two](du-val-source-recovery.md), including \(|nQ_m|\) on the original qualified tuple without further generality. The theorem below retains its stated broader lc-based proof. The new [curvilinear classification](curvilinear-adjoint-equality.md) concerns the different quadratic **adjoint** defect, which can vanish without eliminating a finite degree-one base. The exact difference between the two gaps is proved in [graded-normalization-cohomology.md](graded-normalization-cohomology.md).
+
 Date: 2026-10-29 (UTC). New deduction after the actual marked-tuple base-preservation theorem. The main result replaces the former fourth-degree source test and degree-1536 residual test by an exact quadratic test. It also identifies the two quadratic defects. No argument below makes that defect vanish or bounds the selected source volume.
 
 All actual minimum-selector, nonfibred smooth-flop and adopted-input hypotheses remain those of assumption-audit.md. In particular, the marked-point geometry is applied only to the actual retained tuple, not to an arbitrary nef-big polarization.
