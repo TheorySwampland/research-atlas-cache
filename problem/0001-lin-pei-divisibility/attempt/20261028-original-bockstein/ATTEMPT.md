@@ -1,25 +1,30 @@
-# Lin–Pei：原始 Bockstein 与有限 endpoint 提升
+# Lin–Pei：原始 Bockstein 与完整碰撞关系
 
 **目标。** 对中心荷 \(c=24n\) 的每个 strongly rational holomorphic complex VOA，证明 \(12\mid nD\)，其中 \(D=\dim V_n\)。本尝试先集中于 \(n\) 奇、\(D\equiv2\pmod4\) 的二进分支。
 
-**路线。** 在完整原始 sphere residue 复形上寻找实际 \(c_{\mathrm{phys}}:C_2\to R\) 与有理 \(f:C_1\to K\)，使 \(fd_2=c_{\mathrm{phys}}\)，并由原物理构造计算 \(\chi(W_n)=n^2D^2/24\bmod R\)、\(\chi(q_\omega)=0\)。先检验原始二阶 Gram，再构造同一 extension 的 Hasse endpoint；所有 unit、两端 creator、incoming correction、wedge/exchange、原 dual/Gram、物理分次与固定 \(\alpha\) 均保留。
+**路线。** 检验完整原始 sphere 复形上的 \(c_{\mathrm{phys}}:C_2\to R\)、\(f:C_1\to K\)、\(fd_2=c_{\mathrm{phys}}\)，以及由物理求值产生的 selected character；保留 unit、两端 creator、全部 incoming、wedge/exchange、原 dual/Gram、物理分次与固定 \(\alpha\)。根据新算出的原始源障碍，继续追踪取 scalar trace 之前的实际矩阵装饰与 transport/current contact。
 
-**状态。** 第一自然批次完成，2026-10-28。已得到新的原始源障碍、二阶 endpoint 的实际 residual 构造判据、以及不依赖 torsion 指数的有限 endpoint 阶数。尚未构造目标物理 \(c_{\mathrm{phys}}\)、\(f\) 或非零 selected character；未证明完整 Lin–Pei，也未证明普适 \(\mathcal T_2=nD^2/12\) 的积分性。
+**状态。** 第二自然批次完成，2026-10-29 UTC。已在完整原始复形中给出实际有限二链，使 \(W_n=\beta_nq_\omega+d_2\mathcal B_n^{\mathrm{sel}}\)。因此任意满足物理分次的真实 character 都有 \(\chi(W_n)=0\)，无需任何 higher endpoint 前提。未构造非零物理 selected character，未证明二进分支、普适 \(\mathcal T_2=nD^2/12\) 积分性或完整 Lin–Pei。
 
-**一句话结论。** 原始二阶提升化为 \(S_2/2S_2\) 上保留全部 mode 的修正问题，所需 higher endpoint 降至 \(J_*=2^{\lfloor\log_2(n-2)\rfloor}\)；非零物理 character 必须在显式有限原始周期 packet 中显现，而已排除的 scalar、unit-only 修复和 relative 提取均无法提供该值。
+**一句话结论。** 完整碰撞关系将所有权二 scalar trace 周期约化为实际 vacuum top 周期；原 \(W_n\) 的 half-value 无法作为物理分次 ordinary-sphere character 的值实现，剩余 mixed incoming 研究必须保留明确的原始 translation 与 Virasoro transport defect。
 
-## 阅读入口
+## 当前阅读入口
 
-- [结果](output/result.md)：本批最强结论、证据边界及下一步。
-- [原始源与 Bockstein 障碍](work/source-bockstein.md)：新增实际 stress boundary、零生成元缺陷判据、真实 conductor 检验、非闭 secondary 提取的障碍，以及实际正模 vacuum defect 方程。
-- [二阶 endpoint 状态构造](work/endpoint-state.md)：参考态 \(t_2^0\)、完整 residual、必要且充分的实际 mode 方程、原始 \(2\)-torsion Gram 周期与剩余 current-action parity。
-- [有限 endpoint 窗口](work/endpoint-window.md)：完整 Hasse trace 方程的整参数变换、局部单位消元，以及额外全局 \(2\chi=0\) 情形的加强界。
-- [有限原始周期 witness](work/source-defect.md)：保留 \(q_\omega\) 的实际 source 恒等式、至多 \(\lfloor(n-2)^2/4\rfloor\) 个周期的显式递推及其与 endpoint 的关系。
-- [构造交接](work/construction-handoff.md)：历史接口、未取消的 \(\alpha\) 行、完整 incoming cap 条件与下一实际构造。
-- [来源清单](source.json)：固定来源提交、关键文件 Git blob 与已有尝试边界。
+- [结果](output/result.md)：第二批主定理、精确系数、路线变化与未解决事项。
+- [完整原始源关系](work/source-relation.md)：任意 \(a\in S_2\) 的实际 collision 二链、两端 residue、整数递推及 selected primitive；主证明不依赖 integral extension comparison。
+- [周期的精确系数](work/vacuum-defect.md)：形式级数闭式、约数和公式及 dyadic parity；适用于 ramified DVR。
+- [矩阵装饰与原始 contact](work/decorated-period.md)：完整 decorated collision、\(T\) 与 \(L_{-r}\) 的 transport 周期、实际 current primitive 和原 Gram conductor 的限制。
+- [构造交接](work/construction-handoff.md)：最新结论的使用边界、未取消的 \(\alpha\) 行、完整 incoming cap 条件与下一实际计算。
+- [来源清单](source.json)：固定来源提交、关键文件 Git blob、批次状态与核查范围。
+
+## 第一批结果的当前地位
+
+[二阶 endpoint 状态构造](work/endpoint-state.md) 与 [有限 endpoint 窗口](work/endpoint-window.md) 仍是对固定真实 extension 的条件性结果；它们不再是证明当前 \(\chi(W_n)=0\) 所需的前提。[原始周期 packet](work/source-defect.md) 中的 conformal trace 周期也被第二批实际碰撞关系约化到 \(Rq_\omega\)，不能再作为物理 selected half-value 的潜在探测通道。
+
+[原始 Bockstein 障碍](work/source-bockstein.md) 的 raw-half、unit、stress、零生成元缺陷与 conductor 判据保留为历史结果。第二批结论更强：即使另有非零、高 conductor、非 inner 的 character，只要它尊重完整原始关系并满足 \(\chi(q_\omega)=0\)，仍不能在这个固定 \(W_n\) 上产生非零值。这里没有断言所有 character 或整个 \(H_1\) 为零。
 
 ## 证据与范围
 
-本批采用参考仓库指定五稿及必要原始证明中的完整 source、integral extension comparison、Gram 和 full-contact trace identity 作为明确输入；新结论在这些输入的原始假设下给出逐式证明。文献中的 characteristic-zero Ext／chiral homology 比较不被直接提升为积分同调消失。
+主定理直接展开原始二阶 residue 与 literal coevaluation，并完整证明 current endpoint 的零迹；只倒置常数项为一的形式幂级数，不取消任何非单位整数。新二链与整数递推、生成函数闭式及矩阵装饰公式已经交叉核查。另对 \(n\le32\) 的独立形式 rank 变量核对了系数递推与约数和、平方奇偶公式，没有代入 VOA 例族，也没有用有限计算替代一般证明。
 
-未进行例族枚举、toy VOA 替代或数值推断。核查针对新增源边界、二阶 residual 和整二项式消元中的具体疑点；没有重跑无变化的历史计算。所有改动仅在本尝试目录内，既有尝试与题面保持原状。
+所有本地与远程改动仅限本尝试目录；题面、既有尝试及参考仓库不改动。真实 secondary half-cap、原始物理 Gram、固定清分母与完整 incoming 源均保留。

@@ -1,5 +1,7 @@
 # A finite original-source witness for endpoint failure
 
+**Second-batch update (2026-10-29 UTC).** The complete descendant collision in [source-relation.md](source-relation.md) now reduces every conformal return \(e_{r,m}\), and therefore this note's trace-defect packet, to \(Rq_\omega\) by explicit actual two-chains. A physically graded character kills the whole packet already. The previous conditional witness statements remain logically true, but the packet supplies no surviving channel for the required nonzero selected value; no cycle has been added as an artificial boundary.
+
 Reference snapshot: `ACACIA0047/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1`.
 
 This note derives a finite family of explicit **original sphere one-cycles** that must detect any physically graded character with the required nonzero selected value. The cycles are not declared boundaries. Their vanishing under an actual endpoint lift is a separate consequence of the complete endpoint/contact theorem. No physical selected character or degree-two physical cochain is constructed.

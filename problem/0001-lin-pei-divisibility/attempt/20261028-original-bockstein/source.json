@@ -139,8 +139,32 @@
     "selected_character_evaluation_proved": false,
     "actual_selected_endpoint_lift_constructed": false,
     "universal_T2_integrality_proved": false,
-    "Lin_Pei_proved": false
+    "Lin_Pei_proved": false,
+    "unscaled_weight_two_source_primitive_constructed": true,
+    "unconditional_physical_selected_vanishing_proved": true,
+    "closed_stress_coefficient_proved": true,
+    "decorated_transport_source_primitive_constructed": true,
+    "binary_branch_proved": false
   },
-  "result_boundary": "New conditional source and endpoint theorems, explicit raw-cap failure, exact second-order residual criterion, and finite original-cycle detection packet. No arithmetic normalization, homological degree, primal or dual lattice, or fixed holomorphic clearing factor is changed.",
-  "validation": "Complete author derivation and targeted source/identity checks; no example-family calculation and no claim of independent whole-project review."
+  "result_boundary": "Actual finite original two-chains prove Theta_{k,a}=lambda_k q_a+d2 L_{a,k} for every a in S2, hence W_n=beta_n q_omega+d2 Bsel. Every genuine physically graded character kills W_n without endpoint assumptions. This does not kill all H1, construct the physical half-cap comparison, eliminate the dyadic branch, prove universal T2 integrality, or prove Lin-Pei. All original normalizations, duals, grades and alpha remain.",
+  "validation": "Direct five-residue/normal-product and Hasse expansion, self-contained original current trace lemma, explicit recursive primitives, independent algebraic cross-checks of the collision and decorated translation signs. Exact formal rank-vector coefficient checks through n=32 verify recursion against divisor and square-parity formulae; no VOA example ranks assigned and no finite computation used as the general proof.",
+  "last_updated": "2026-10-29",
+  "last_updated_timezone": "Etc/UTC",
+  "continuation_head_at_initial_read": "c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb",
+  "batch": 2,
+  "batch_history": [
+    {
+      "batch": 1,
+      "commit": "c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb",
+      "date": "2026-10-28",
+      "timezone": "America/Los_Angeles",
+      "result": "Original raw-cap obstruction, D2 residual, finite endpoint window and conditional source packet."
+    },
+    {
+      "batch": 2,
+      "date": "2026-10-29",
+      "timezone": "Etc/UTC",
+      "result": "Unconditional original-source weight-two period reduction, exact selected coefficient, and retained matrix transport contacts; endpoint hypothesis unnecessary for the scalar selected vanishing."
+    }
+  ]
 }

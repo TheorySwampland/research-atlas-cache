@@ -1,5 +1,7 @@
 # Original Bockstein source obstruction and conductor gate
 
+**Second-batch update (2026-10-29 UTC).** A stronger obstruction now follows from [source-relation.md](source-relation.md): the complete original source has \(W_n=\beta_nq_\omega+d_2\mathcal B_n^{\mathrm{sel}}\). Thus every genuine physically graded character kills the selected cycle, including any new non-inner or higher-conductor positive-mode construction. The historical candidate and conductor results below remain valid; the current continuation retains the matrix transport terms in [decorated-period.md](decorated-period.md), without assigning them the physical half-value.
+
 Research date: 2026-10-28. Reference commit: `edd7239f8a61783a03d6cfcba003655f43e8bae1` in `ACACIA0047/lin-pei-divisibility`. All claims below are author derivations. The original VOA target is not solved and no physical selected character is constructed.
 
 ## Input and scope

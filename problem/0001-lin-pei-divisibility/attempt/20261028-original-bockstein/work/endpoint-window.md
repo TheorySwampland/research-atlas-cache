@@ -1,5 +1,7 @@
 # Finite endpoint criterion and its original Gram obstruction
 
+**Second-batch update (2026-10-29 UTC).** The additional full normal-product collision rows in [source-relation.md](source-relation.md) give an explicit original primitive for \(W_n-\beta_nq_\omega\). Hence physical grading alone already implies \(\chi(W_n)=0\) in this source. The finite Hasse implications below remain valid but are superseded as a requirement for that selected vanishing; they do not supply the missing physical half-cap comparison.
+
 Research date: 2026-10-28 (Owner's timezone). This is a new conditional endpoint result for the original unscaled Lin–Pei route. It does not construct the missing physical Bockstein cochain or a selected character.
 
 ## Source

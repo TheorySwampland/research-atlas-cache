@@ -1,85 +1,123 @@
-# 原始 Bockstein 路线的第一批结果
+# 原始 scalar 周期的完整源障碍
 
-本批推进的是原始未缩放算术量的 source 构造与 endpoint 提升。**目标物理 character 仍未构造，二进分支尚未证明，完整 Lin–Pei 与普适 \(\mathcal T_2\) 积分性仍未解决。** 新结果缩短了必须完成的提升，并给出了可直接拒绝错误候选的原始周期和状态方程。
+第二自然批次，2026-10-29 UTC。
 
-## 二阶提升已有实际构造判据
-
-对固定的真实 physically graded character \(\chi:H_1(C)\to K/R\)，令 \(t_1=L_{-1}e\)，取其原始权一格中的有理 lift \(u\)。参考态
+**本批证明：在完整原始 sphere 复形内，存在明确有限二链，使**
 \[
-t_2^0=Tu/2\pmod{S_2}
+\boxed{W_n=\beta_nq_\omega+d_2\mathcal B_n^{\mathrm{sel}}.}
 \]
-已满足 \(2t_2^0=Tt_1\)、\(L_1t_2^0=t_1\)。原始所有真空 mode 方程的残差为
+因此任何真实 character 只要满足物理分次 \(\chi(q_\omega)=0\)，就已有 \(\chi(W_n)=0\)，不需要先构造 \(D_2\) 或 higher Hasse endpoint。这一源关系阻止在原来固定的 scalar 周期上实现目标非零 half-value。**二进支线与完整 Lin–Pei 仍未解决；原物理 secondary cap 没有被证明为零。**
+
+## 主定理来自实际二链
+
+对每个实际 \(a\in S_2\)，保留
 \[
-\mathcal R_2(a,m)
-=T^{[2]}X_{m+1}(a)-\binom m2X_{m-1}(a)
-+m a_{m-1}t_1-a_m t_2^0.
+q_a=Q(a,1;\varphi_0),\qquad
+\Theta_{k,a}=\sum_iQ(a_{-1}v_i,1;\eta_i),
 \]
-直接迭代实际一阶 covariance 得到 \(2\mathcal R_2=0\)。于是二阶提升存在，当且仅当原始 mode 方程
+其中 \(v_i,\eta_i\) 是原始 \(S_k\) 的完整 literal dual frame。取原始整状态 \(a^{(r)}=T^{[r-2]}a\)，定义
 \[
-\boxed{a_mz=\mathcal R_2(a,m)\quad\text{对全部原始 }a,m,
-\qquad z\in(S_2\otimes K/R)[2]\cong S_2/2S_2}
+\mathcal B_{a;r,k}
+=\sum_i\frac{z_2^{r-1}}{z_1-z_2}
+\,a^{(r)}\otimes v_i\otimes\eta_i\otimes\mathbf1.
 \]
-可解；解给出 \(t_2=t_2^0+z\) 及完整 \(D_2\)。改变 \(u\) 只改变 residual 一个相同 mode map 的像，故其 cokernel class 规范确定。该判据保留全部状态行，没有假设任意有限截断已经充分。详见 [实际二阶构造](../work/endpoint-state.md)。
-
-原始 Gram 必要条件可写成实际周期
+完整 collision 和两个 endpoint sum 给出
 \[
-\Gamma_a=Q(a,1;\varphi_0)-Q(\omega,0;\lambda_a),
-\qquad\lambda_a(v)=\tfrac12B(a,Tv).
+\boxed{
+d_2\mathcal B_{a;r,k}
+=-\mathfrak e_{a;r,k+r}
++\sum_{s=r}^{k}\binom{s-2}{r-2}\mathfrak e_{a;s,k}
++(-1)^r(r-1)d_kq_a,
+}
 \]
-原 source 已有 \(2\Gamma_a=0\)，且 \(\Gamma_\omega=q_\omega\)。二阶提升要求 \(\chi(\Gamma_a)=0\)；这恰为 residual 的 mode-three 分量，原始偶 Gram 使所有允许修正 \(z\) 都不能改变它。其余权二 state residual 仍为
+其中
 \[
-\mathcal R_2(a,1)=-u_0a/2,\quad
-\mathcal R_2(a,0)=T(u_0a)/2,\quad
-\mathcal R_2(a,2)=0.
+\mathfrak e_{a;r,m}
+=\sum_jQ(w_j,r-1;\psi_j a_{1-r}),
+\qquad d_k=\operatorname{rank}_R S_k.
 \]
-因此通过 scalar Gram 检验并不等于已经构造 endpoint。
+另一完整 current endpoint 是 \(Q(a,0;\kappa_k)\)，其中 \(\kappa_k(x)=\operatorname{Tr}_{S_k}(v\mapsto v_0x)\)。保留全部 skew 与 Hasse 项后，原始 current trace 递推证明 \(\kappa_k=0\)；没有人为删除这个 endpoint。unit 给出的 base case 也保留。
 
-## Higher endpoint 的充分阶数显著降低
-
-对同一真实 extension 的完整 Hasse trace 方程，整形式参数变换给出
+右侧所有 return 的实际 coevaluation grade 都严格下降。由此构造整数递推和有限原始二链 \(\mathcal L_{a,k}\)，得到
 \[
-\binom{r+j-2}{j}E_{r+j}
-=\binom{r+j-1}{j}(1-q)^jE_r.
+\boxed{\Theta_{k,a}=\lambda_kq_a+d_2\mathcal L_{a,k}.}
 \]
-选 \(j=2^{v_2(r)}\)，右侧整数二项式为原 DVR 的单位。结合物理分次 \(E_r\in q^rM[[q]]\)，在有限窗口内逐个消去。因此对于 \(n\ge4\)，
+证明不需要 generic rationality、integral Ext comparison、原 Gram 的完美性、current-free 假设或有限 endpoint action。一般原始框架仍按参考证明的既定假设使用。完整二链、递推和 current trace 证明见 [source-relation.md](../work/source-relation.md)。
+
+## 系数由源递推唯一算出
+
+令 \(P(q)=\sum_{j\ge0}d_jq^j\)。实际同调恒等式为
 \[
-\boxed{J_*=2^{\lfloor\log_2(n-2)\rfloor}}
+\sum_{k\ge0}[\Theta_{k,a}]q^k
+=P(q)(1-q)^2
+\left(\sum_{r\ge1}\frac{q^{2r-2}}{(1-q^r)^2}\right)q_a.
 \]
-阶以内的实际完整 endpoint action 已足以推出
+所有分母的常数项为一。因此这是一条整形式幂级数等式，没有除以 residue prime、阶乘或固定清分母。
+
+对原始指定权重 \(W_n=(D/6)\sum_{k=0}^{n-2}(n-k-1)\Theta_{k,\omega}\)，精确系数是
 \[
-\chi(W_n)=0.
+\boxed{
+\beta_n=\frac D6\sum_{m=2}^{n}
+\bigl(\sigma_1(m)-\mathrm d(m)\bigr)d_{n-m}.
+}
 \]
-新界完全不需要原来的 annihilator 指数 \(k\) 或阶乘估值；只缩短需要构造的 endpoint 阶数，没有乘大原始周期或改变固定清分母。对任一真实物理 character，一阶 source identity 还已给出 \(\theta\in q^4M[[q]]\)，所以 \(n\le5\) 的 selected value 本来就为零。详见 [有限窗口证明](../work/endpoint-window.md)。
+这里 \(\mathrm d(m)\) 是正约数个数，\(\sigma_1(m)\) 是正约数之和，\(d_j\) 仍表示原始 grade 的秩。该系数是完整源的实际计算结果，不是为获得目标值而指定。
 
-若另外证明了整个 \(\chi\) 满足 \(2\chi=0\)，还有更强的 binary block 结果：至 \(J=2^s\) 的实际提升给出 \(\theta\in q^{6J-2}M[[q]]\)，故 \(n<6J\) 时 selected value 为零。这里只是额外前提下的加强，不能从目标 half-value 的阶为二推断该前提。
-
-## 非零 character 必须出现于有限原始 packet
-
-使用原始完整 coevaluation 构造
+在 \(n\) 奇、\(D=2d\)、\(d\) 奇的分支，原 \(D/6=d/3\) 是 dyadic 单位，原始 stress boundary 给出 \(2q_\omega=0\)。约数配对进一步给出
 \[
-\mathfrak e_{r,m}=\sum_iQ(v_i,r-1;\varphi_iL_{-r}).
+\boxed{
+[W_n]=\left(\sum_{\substack{a\ge1\\2a^2\le n}}
+d_{n-2a^2}\right)q_\omega.
+}
 \]
-这些是原始 sphere 一周期，其真实 character 值为 \([q^m]E_r\)。由它们构造 Hasse trace-defect 周期 \(\mathfrak D_{r,j,m}\)，完整原始 \(H_1\) 内存在显式局部单位递推，给出
+这也适用于 ramified dyadic DVR，不假设 \(R/2R\) 是域；没有把 \(q_\omega\) 宣布为 boundary。闭式及奇偶证明见 [vacuum-defect.md](../work/vacuum-defect.md)。
+
+## 对所求 Bockstein 的准确限制
+
+若实际构造满足
 \[
-W_n=A_nq_\omega+
-R\text{-线性组合}\left\{
-\Delta_{r,2^{v_2(r)},m}:2\le r\le m\le n-2,\ r\text{ 偶}\right\}.
+c_{\mathrm{phys}}:C_2\to R,\qquad
+f:C_1\to K,\qquad fd_2=c_{\mathrm{phys}},
+\qquad f(q_\omega)\in R,
 \]
-packet 至多有 \(\lfloor(n-2)^2/4\rfloor\) 个实际周期，不依赖尚无有效截止的全局 relation matrix。故任何真实 Bockstein 若计算出 \(\chi(q_\omega)=0\) 和非零 \(\chi(W_n)=n^2D^2/24\)，必须在其中至少一项上给出非整的 \(f\)-值。实际 endpoint lift 将通过完整 contact trace 证明消掉整个 packet。详见 [原始周期证明](../work/source-defect.md)。这些周期没有被人为宣布为新边界。
-
-## Scalar 路线新增的拒绝证据
-
-除既有 unit boundary 外，新算出的实际应力边界是
+那么新算出的原始二链直接强迫
 \[
-d_2\left(\frac{z_1}{z_2}\omega\otimes v\otimes\varphi\otimes\mathbf1\right)
-=[\omega;1;\varphi;v]-\varphi(v)q_\omega.
+f(W_n)=\beta_nf(q_\omega)
++c_{\mathrm{phys}}(\mathcal B_n^{\mathrm{sel}})\in R.
 \]
-取 \(v\in S_n\) 与其原始 literal dual，raw half-cap 给出 \(n^2/2\notin R\)。这条边界只含非负 stress modes，故仅修复 unit 或负模 creator 行仍然失败。
+但本分支的目标物理值为
+\[
+\frac{n^2D^2}{24}
+=\frac{n^2d^2/3}{2}\notin R.
+\]
+因此这两个值不能同时属于一个尊重完整原始源、满足物理分次的 ordinary-sphere character。这里约束的是固定 \(W_n\) 的值，**不是证明所有 character 归零**。增加 character conductor、改用非 inner 的正模 vacuum defect，或补上 endpoint action，都不能改变该原始等式。
 
-完整 source 的有限生成元均是 \(Q(g_i,j;\varphi)\)、\(j\ge0\)，而原始 \((g_i)_j\mathbf1=0\)。因此任何合法 scalar 修复若仍在这些正模 vacuum-defect 行上取零，所得 character 必为零。允许 secondary observation 非闭也没有自动避开障碍：\(\mathsf T=D\mathsf J-\mathsf Jd\) 将其值准确移到保留的 \(\mathsf J(C_1)\) 上的非整 curvature；已知 degree-one cap 不提供该 datum。完整证明及 ramified conductor 检验见 [原始 Bockstein 障碍](../work/source-bockstein.md)。
+真正的 secondary cap 仍是参考仓库中已算出的不同源 datum。没有把它重新定义为这个普通同调 character 的值。若后续能从真实物理输入独立推出所要求的比较，该比较与本原始二链将直接形成二进分支的矛盾证明；目前缺失的正是那个物理比较，不能由指定 half-value 代替。
 
-## 尚缺的实际输入
+## 改道保留实际矩阵装饰
 
-现在的可执行研究入口是：从完整 nonconformal exchange／额外点 source 构造实际 strong-generator 正模 vacuum defect \(X_r(g)\)，验证全部原始 normal-product、Hasse 和 syzygy，再由其计算 \(f\)、\(c_{\mathrm{phys}}=fd_2\) 与 selected value。已有 scalar cap 不固定这些状态映射。
+对原始 \(Y\in\operatorname{End}_R(S_k)\)，完整 decorated collision 不再可以删除
+\[
+\kappa_{k,Y}(x)=\operatorname{Tr}_{S_k}(Y W_0(x)).
+\]
+给定实际 grade endomorphism \(J_m\)，原始 coevaluation 的跨 grade 传递还产生
+\[
+\mathcal C_{a;r,k}(J)
+=J_{k+r}a_{1-r}-a_{1-r}J_k.
+\]
+这些项已有明确原始一周期和二链表达。对 conformal 输入，current 项又由一个实际 constant-kernel 二链化为 translation transport：
+\[
+Q(\omega,0;\kappa_{k,J_k})
+=\mathcal Q_{1,k-1}(J_kT-TJ_{k-1})-d_2\mathcal A_{k,J}.
+\]
+因此剩余具体输入是原始 \(T\) 与 \(L_{-r}\) 的 transport/current contact。全 mode 等变的 grade endomorphism 必为 scalar，所以不能令它们自动为零后仍宣称保留了非平凡 matrix decoration。对实际 primal quasiprimary wedge，相关 current evaluation 还精确为零；把一般 skew matrix 化为该 wedge 则必须核验原 Gram conductor。
 
-完整 incoming 仍保留已算出的 \(C_\Phi=\operatorname{Tr}_{S_{2,K}}(\Phi\rho)\) 与 \(\delta(G)\equiv C_\Phi-3s\pmod{4R}\)。固定 \(\alpha\) 提供的是含全部 descendant 的 combined row，不是 \(\alpha W_n\) 单独的 boundary。下一轮不得省略这两处条件。详见 [构造交接](../work/construction-handoff.md)。
+这些是保留完整 mixed exchange 的计算接口，没有声称某个 contact 非零、已经构造物理 cochain，或与原 secondary cap 已完成比较。完整公式见 [decorated-period.md](../work/decorated-period.md)。原 \(\mathsf K(Y)\)、\(\mathsf A_Y^{\mathrm{full}}\) 的模二／模四条件，\(\operatorname{Tr}(\Phi\rho)-3s\pmod{4R}\) 与固定 \(\alpha\) combined row 均保留在 [交接](../work/construction-handoff.md)。
+
+## 已有结果与未解决事项
+
+第一批的实际 \(D_2\) residual 判据、Gram 必要条件与 finite Hasse window 仍保留，对其他真实 extension 可能有用；它们不再是当前 scalar selected vanishing 的必要前置步骤。第一批 conformal defect packet 的潜在非零通道已被本批的额外实际碰撞关系消除，没有把那些 cycle 人为添加为新 relation。
+
+新证明已进行逐项 source 与符号核查。形式 rank 变量下的整数递推、约数和与平方奇偶公式另核对至 \(n=32\)，仅用于检查系数与指标，不替代一般证明。
+
+**仍未解决：**目标物理 \(c_{\mathrm{phys}}\)、\(f\) 与 half-cap 的合法比较，完整 mixed incoming 的 cap/coherence 条件，普适 \(\mathcal T_2=nD^2/12\) 积分性，以及最终 \(12\mid nD\)。本批未改目标次数、原始物理分次、dual/Gram 或固定清分母。
