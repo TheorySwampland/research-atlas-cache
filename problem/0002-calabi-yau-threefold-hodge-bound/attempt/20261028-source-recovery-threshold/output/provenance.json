@@ -348,6 +348,48 @@
       "role": "Full source ring generated in degrees <=4 under its exact hypotheses; does not eliminate first normalized-ring defects or their H1 term.",
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/free-double-quartic-generation.md",
       "size_bytes": 9120
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/birational-finite-base-quadratic-freeness.md",
+      "blob_sha": "f689047a07f448f44faa982be91dc017dfb30741",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/birational-finite-base-quadratic-freeness.md",
+      "size_bytes": 15212,
+      "role": "Finite-base trace theorem and exact cubic quotient; residual LGP and degree condition are checked independently in the actual curvilinear branch without importing high-Chern bounds."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/finite-base-multiplication-and-deformation.md",
+      "blob_sha": "b5e46e2f34b1aaec0dcc26b0620505daa3189c2b",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-multiplication-and-deformation.md",
+      "size_bytes": 11267,
+      "role": "Higher-degree restriction quotients and actual multiplication on the full finite base; no deformation-finiteness conclusion imported."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/thick-base-flat-persistence-classification.md",
+      "blob_sha": "08095190a1a33b7d9adec2b6e088b634da04cfd8",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/thick-base-flat-persistence-classification.md",
+      "size_bytes": 18481,
+      "role": "Parameter reductions and trace duality retain raw thick base schemes; bounded-length smoothing applications are not used."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md",
+      "blob_sha": "02978126a3d1e0877b4e1c84ae0419587afa2ddf",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md",
+      "size_bytes": 9922,
+      "role": "Historical low-Chern quartic budget and module presentation; cubic subalgebra is kept distinct from the normalized first-image ring."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/canonical-quartic-fixed-quotient.md",
+      "blob_sha": "4e474e24635bb3ab8fc8c5ff478036c4b165cfc9",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/canonical-quartic-fixed-quotient.md",
+      "size_bytes": 8089,
+      "role": "Pending-review exact primitive quartic quotient on the entire canonical fixed scheme; supplies q4<=h1(O_Z0)."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/canonical-degree-cycle-cohomology.md",
+      "blob_sha": "fec01bf1d278079cba91e00b6e56341f99f47754",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/canonical-degree-cycle-cohomology.md",
+      "size_bytes": 10236,
+      "role": "Pending-review aggregate canonical cycle cohomology bound h1(O_D)<=KD under KD<K^2, including all multiplicities."
     }
   ],
   "published_sources": [
@@ -452,16 +494,16 @@
     {
       "author": "Robert Lazarsfeld",
       "title": "A short course on multiplier ideals",
-      "locator": "Definition 1.3; Theorems 2.2-2.3, PDF pp. 10-11; Remark 3.16, PDF p. 22",
+      "locator": "Definition 1.3; Theorems 2.2-2.3, PDF pp. 10-11; Remark 3.16, PDF p. 22; sixth continuation: Theorem 3.13 and proof through Theorem 3.15, printed pp. 21–22",
       "url": "https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.PCMI.Short.Course.MI.pdf",
-      "role": "Multiplier ideal definition, local vanishing, and equal integral closures via equal invertible pullbacks"
+      "role": "Multiplier ideal definition, local vanishing, and equal integral closures via equal invertible pullbacks; Skoda in dimension three gives J(I^3)=I*J(I^2) for the actual finite-base cubic comparison."
     },
     {
       "author": "Janos Kollar",
       "title": "Singularities of pairs",
-      "locator": "Theorem 7.5.1 and its proof, PDF p. 43",
+      "locator": "Theorem 7.5.1 and its proof, PDF p. 43; sixth continuation: Corollaries 11.9 and 11.13, PDF pp. 61 and 63",
       "url": "https://arxiv.org/pdf/alg-geom/9601026",
-      "role": "Primary plt inversion proof: normal Du Val Cartier member makes the ambient pair plt; discrepancy integrality gives F<=K."
+      "role": "Primary plt inversion proof: normal Du Val Cartier member makes the ambient pair plt; discrepancy integrality gives F<=K. The rational/CM criterion and canonical Gorenstein rationality were read directly for the ordinary base blowup and small first-image contraction."
     },
     {
       "author": "Andreas Hoering and Eleonora Secci",
@@ -483,6 +525,34 @@
       "locator": "Lemma 54.17.1, tag 0C5R, statement and proof",
       "url": "https://stacks.math.columbia.edu/tag/0C5R",
       "role": "Proper birational morphisms of regular surfaces factor into point blowups, used for exact canonical fixed-part and multiplicity identities."
+    },
+    {
+      "author": "The Stacks Project Authors",
+      "title": "Generically finite morphisms",
+      "locator": "Lemma 33.17.3, tag 0BFP, statement and proof",
+      "url": "https://stacks.math.columbia.edu/tag/0BFP",
+      "role": "A proper birational morphism to a normal target is an isomorphism near a finite fiber; places finite base centers in the smooth ample-model locus."
+    },
+    {
+      "author": "Edoardo Ballico",
+      "title": "Subsets of a projective variety X in projective space spanning a given point",
+      "locator": "Proof of Lemma 1, PDF p. 5",
+      "url": "https://ajms.ksu.edu.sa/sites/ajms.ksu.edu.sa/files/imce_images/subsets-of-a-projective-variety-x-pn-spanni_2012_arab-journal-of-mathematica.pdf",
+      "role": "General complementary linear sections in characteristic zero are reduced and in linear general position. Primary PDF successfully opened after an initial timeout."
+    },
+    {
+      "author": "Mark Andrea A. de Cataldo and Luca Migliorini",
+      "title": "The perverse filtration and the Lefschetz hyperplane theorem",
+      "locator": "Annals of Mathematics 171 (2010); Section 2, pp. 2091–2092, and Theorem 5.1.1, p. 2099",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n3-p14-p.pdf",
+      "role": "Primary coefficient scope includes arbitrary fields; affine compact-support Artin vanishing supports the actual mod-two even-surface restriction without using a mod-two decomposition theorem."
+    },
+    {
+      "author": "Sebastien Boucksom, Charles Favre, and Mattias Jonsson",
+      "title": "Differentiability of volumes of divisors and a problem of Teissier",
+      "locator": "Theorem A and volume-root concavity, PDF p. 2",
+      "url": "https://arxiv.org/pdf/math/0608260",
+      "role": "Primary support for the already inherited tangent mixed-intersection inequality at the actual nef-big minimum; not presented as a new result."
     }
   ],
   "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness.",
@@ -567,6 +637,33 @@
       "review_status": "Three mathematical subanalyses and cross-reviews completed in-session; primary inputs read; exact polynomial and 139128 local monomial checks pass. Geometry is not machine-formalized or independently externally certified.",
       "inherited_input_boundary": "The all-Chern conductor/normality theorem is an internal pending-review proof, not one of the three explicitly adopted openai/math manuscripts. New consequences invoking it remain conditional on that input.",
       "scope": "No actual nonempty curvilinear minimum-selector example is asserted. Recovery returns H or 2H, with complete source volume V or 8V. No old quartic MMP tau bound, sublinear integral source competitor, uniform V/Hodge/birational bound, or all-smooth-model deformation finiteness.",
+      "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19"
+    },
+    {
+      "date_utc": "2026-10-29",
+      "previous_attempt_commit": "687f9ff1b52bf10c48749fce1d25b07ec61ef74f",
+      "working_head_at_start": "b3e3ab7a9c8cc0744cfa7b234527cfa8d01401e0",
+      "main_results": [
+        "Actual finite curvilinear base blowup is normal canonical Gorenstein with K=2E; source section atomicity makes its morphism to the normalized first image small.",
+        "The non-isomorphism image is finite and equals the non-Q-Gorenstein locus. R1 of the resolution has finite length lambda, h1(nM)=lambda for n sufficiently large, lambda=h2(O_Y), and lambda=0 iff the first image is rational iff it is Cohen–Macaulay.",
+        "In the actual delta2=0 branch, trace duality independently supplies the residual degree condition and gives the actual subspace identity R1*R2=H0(3H*I)=H0(K_Z+3M), with primitive cubic count q3=Delta=delta3 and q4=0.",
+        "Actual degree-two multiplication into degree four reconstructs the entire finite curvilinear base algebra, including all thicknesses. General finite-base cubic loss, under explicit exact-quotient hypotheses, is sum length(I_p/Q_p)+3*delta2.",
+        "With the inherited full fixed-cycle theorem, general primitive quartic count is at most min(delta2,V-sqrt(V*(V-Delta))), hence at most (13+o(1))*V^(3/4).",
+        "Degree-one source trace is H for every signed exceptional correction retaining at least two independent sections. Fixed-model negative adjunction satisfies sigma_r<=sigma_H/(1+r*sigma_H).",
+        "For actual complete curvilinear ideal-power cuts H0(H*I^q) with three-dimensional image, sublinear first moving cube forces sigma_q=O(V^(-1/12)); higher-degree signed adjunction cannot acquire a source fixed divisor before the explicit critical r/p scale.",
+        "New sufficiently general dense point tuples have free qQ_k whenever qH is free and q(m-k)>=3. Even q=4 gives residual Hodge sum <2976*V^(3/4)-2N0-1874 without adding the Du Val/free-double input.",
+        "Free 2A and full-ring generation in degrees <=4 imply 6A very ample even with degree-one base curves. Under those extra recorded inputs, dense q=2 surfaces give rho+N0<92*V^(3/4)-37 and Hodge sum <1048*V^(3/4)-2N0-722."
+      ],
+      "proofs": [
+        "work/curvilinear-small-image.md",
+        "work/finite-base-cubic-recovery.md",
+        "work/signed-adjoint-source-barrier.md",
+        "work/dense-even-hodge-control.md"
+      ],
+      "arithmetic_check": "output/dense-recovery-check.json",
+      "review_status": "All four mathematical notes independently cross-reviewed in-session; original source statements read. Twelve universal positive-polynomial certificates, four polynomial identities and ninety separately labeled exact integer instances pass. No geometric machine formalization or external independent certification.",
+      "inherited_input_boundary": "All actual-minimum/adopted-input qualifications remain. The curvilinear classification application and coefficient 1048 additionally use the internal pending-review all-Chern Du Val/free-double theorem; coefficient 1048 also uses the audited internal quartic-generation theorem. The general q4 budget uses pending-review fixed-cycle results. Both Hodge constants retain the intrinsic small-model Chern input.",
+      "scope": "No assertion of a realized nonempty curvilinear minimum-selector example. Lambda and Delta need not vanish by these arguments. New dense tuples are not asserted to extend a fixed earlier retained tuple. Sigma_q is not the old quartic MMP tau. No sublinear complete integral CY source-volume competitor, uniform V/Hodge/birational bound, or all-smooth-model deformation finiteness.",
       "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19"
     }
   ]

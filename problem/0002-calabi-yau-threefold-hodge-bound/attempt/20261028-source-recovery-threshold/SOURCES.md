@@ -2,6 +2,33 @@
 
 参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
 
+## 第六批次新增来源与证明边界（2026-10-29 UTC）
+
+新增 [第一正规像的小收缩](work/curvilinear-small-image.md)、[三次伴随与完整环](work/finite-base-cubic-recovery.md)、[有符号伴随的源端障碍](work/signed-adjoint-source-barrier.md)、[dense 偶数截面与 Hodge 常数](work/dense-even-hodge-control.md)。四稿已经内部交叉审阅；几何尚未被机器形式化或外部独立认证。
+
+**第一正规像。** 原始 [Stacks Project, Lemma 33.17.3 / 0BFP](https://stacks.math.columbia.edu/tag/0BFP) 核查了正规目标上有限纤维附近的同构结论。[Kollár, Singularities of pairs](https://arxiv.org/pdf/alg-geom/9601026) 的 Corollary 11.13（PDF 第 63 页）给 Gorenstein canonical 的有理性；Corollary 11.9（PDF 第 61 页）及其证明给 CM、典范层推前相等与有理奇点的准确等价。普通 curvilinear 吹起的方程、$K=2E$、小收缩和 $g_*\omega_Z=\omega_Y$ 均在新稿中直接证明，没有把目标 Q-Gorenstein 当作隐含前提。
+
+**实际三次商。** 新读取以下固定版本原文，逐项保留其 pending-review 地位：
+
+| 文件 | 新应用及范围核查 |
+| --- | --- |
+| [birational-finite-base-quadratic-freeness.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/birational-finite-base-quadratic-freeness.md) | 有限基底、CY 消失与双有理首次映射给三次生成；精确三次商另需残余 LGP 与度数条件。本批在实际曲线型支直接证明该度数条件，未移用高 Chern 限制。 |
+| [finite-base-multiplication-and-deformation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-multiplication-and-deformation.md) | 实际高次 restriction quotient 和四次乘法；不导入变形方向结论。 |
+| [thick-base-flat-persistence-classification.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/thick-base-flat-persistence-classification.md) | 参数约化与 Artin 迹配对，保留厚度；不导入长度五的平滑化范围。 |
+| [canonical-quartic-fixed-quotient.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/canonical-quartic-fixed-quotient.md) | 完整 quartic 商在整个固定循环上的识别及 $q_4\le h^1(\mathcal O_{Z_0})$。 |
+| [canonical-degree-cycle-cohomology.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/canonical-degree-cycle-cohomology.md) | $KZ_0<K^2$ 时的全循环 $h^1\le KZ_0$；不删除非约化或 null 分量。 |
+| [low-chern-quartic-ring-interface.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md) | 与旧低 Chern quartic 预算对照，区别 cubic subalgebra 和第一正规化环。 |
+
+[Ballico 的原始论文](https://ajms.ksu.edu.sa/sites/ajms.ksu.edu.sa/files/imce_images/subsets-of-a-projective-variety-x-pn-spanni_2012_arab-journal-of-mathematica.pdf) 的 Lemma 1 证明（PDF 第 5 页）明确给特征零下一般互补线性截面的 LGP。初次 PDF 打开超时，根端随后已成功读取该段。[Lazarsfeld, A short course on multiplier ideals](https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.PCMI.Short.Course.MI.pdf) 的 Theorem 3.13 及 Theorem 3.15 证明（第 21–22 页）核查 Skoda 的准确维数界，供一般有限基底中 $\mathcal J(I^3)=I\mathcal J(I^2)$ 的子空间包含使用。
+
+**有符号源端障碍。** 本批使用实际 section atomicity；其输入来源仍是原审计。重新读取 [minimum-selector-surface-projection-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-surface-projection-bound.md)，只在指定 $s(X)>42$ 的 image-dimension 推论中使用任意六截面定理。混合交数的旧输入也与 [Boucksom–Favre–Jonsson, Theorem A](https://arxiv.org/pdf/math/0608260) 的体积微分／凹性作核对。新 $\sigma_q$ 始终是指定实际 ideal-power 系统的参数，不改称旧 quartic MMP 的 $\tau$。
+
+**两个 Hodge 常数的不同输入层。** 重新全文阅读第二单元的 [positive-hodge-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/positive-hodge-production.md) 和 [small-model-chern-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/small-model-chern-bound.md)。新的 $2976$ 路线仍使用这些内部输入，但不增加 Du Val／free-double 输入；$1048$ 路线额外使用后者及 [free-double-quartic-generation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/free-double-quartic-generation.md)，并直接证明任意一次基底下的 $6A$ very ample。历史有限基底的更强 $6A$ 正规生成结果没有被冒称为本批新发现。
+
+[de Cataldo–Migliorini 的已发表原刊 PDF](https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n3-p14-p.pdf) 的 Section 2（pp. 2091–2092）明确允许任意域系数；Theorem 5.1.1（p. 2099）给需要的紧支撑 Artin 消失。本批逐项核查模二 perverse 支持条件、各向同性和 torsion 抵消，不使用模二分解定理。
+
+[本批算术证书](script/check_dense_recovery.py) 给全范围多项式认证与有限整数样例两个独立层次，详见 [输出](output/dense-recovery-check.json)。未重复扩张旧测试，也未把数值相容数据或局部 curvilinear 模型当作实际最小 CY 的存在证明。Forum #19 在本次提交前只读核查，读取时没有上一条本尝试报告之后的新评论；未把其他单元报告作为新证明前提。
+
 ## 第五批次新增来源与证明边界（2026-10-29 UTC）
 
 新增四份证明：[Du Val 输入与一次恢复](work/du-val-source-recovery.md)、[canonical 曲面缺口](work/canonical-surface-defects.md)、[曲线型等号分类](work/curvilinear-adjoint-equality.md)、[正规化缺口上同调](work/graded-normalization-cohomology.md)。本批次先补全此前历史读取的遗漏，再作新推导；不是把历史定理重新宣布为本次结果。

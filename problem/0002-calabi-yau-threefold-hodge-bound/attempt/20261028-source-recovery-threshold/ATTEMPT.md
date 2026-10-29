@@ -1,15 +1,68 @@
-# 源端恢复：一次典范修正、精确缺口与曲线型基点分类
+# 源端恢复：孤立小收缩、三次缺口与临界代价
 
 - **目标：** 沿“潜在无界序列受到约束”路线，推进 strict projective CY 三维簇的统一 Hodge 和上界；优先处理实际最小可动体积的源端恢复代价。
-- **路线：** 在实际原基点上区分伴随缺口与正规化缺口；核查历史 Du Val 截面输入，研究恢复端点及其等号几何。
-- **状态：** 第五批次续算完成。补回历史 all-Chern 输入后，将恢复改进为一次典范修正，分类二次伴随等号分支，并得到正规化缺口的精确上同调公式。历史 conductor 定理及新推论均保留待独立数学复核的证据地位；统一 $V$ 上界仍开放。
-- **一句话结论：** 在明确的 Du Val 输入下，残余端点至少为 $1$；二次伴随缺口为零恰对应空基底或局部 $(x,y,z^k)$ 的有限基底，非空时端点恰为 $2$，但完整恢复后的 CY 源端类仍是 $H$，体积仍是 $V$。
+- **路线：** 用实际最小性的截面原子性控制第一正规像和有符号伴随系统；将原基点缺口与完整环生成联系起来，同时改进高体积残余的 Hodge 常数。
+- **状态：** 第六批次完成。曲线型分支的第一像缺陷集中到有限个小收缩点，三次恢复损失获得实际子空间识别；负伴随路线出现精确临界代价。历史输入及新推论仍待独立数学复核；统一 $V$ 上界仍开放。
+- **一句话结论：** 在明确输入下，曲线型分支满足 $q_3=\Delta=\delta_3$、$h^1(nM)=\lambda$（$n\gg0$）；该分支的完整负伴随系统若有次线性移动体积，其恢复阈值必须降至 $O(V^{-1/12})$，仍不能产生更小的实际 CY 源端类。
 
 ## 任务与来源
 
 题目为本目录所属的 [problem.md](../../problem.md)。本尝试只修改自己的目录。参考仓库固定于 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`；初始工作仓库为 `ACACIA0047/research-cache@00a653727ca9a942994dd60e4f560813fb56fb67`。开始日期为用户时区的 2026-10-28。
 
 已阅读两个 Hodge 单元的入口、相关历史与当前交接，精读用户指定的三份原始证明及其相关后续。旧交接中的配额暂停属于此前批次；本轮用户明确指定在本仓库新建尝试并继续。
+
+## 第六批次：孤立小收缩、完整环识别与负伴随代价
+
+续算日期：2026-10-29（UTC）；承接 [687f9ff1b52b](https://github.com/ACACIA0047/research-cache/commit/687f9ff1b52bf10c48749fce1d25b07ec61ef74f)。原实际最小选择子和各历史输入的范围不变。新 Hodge 构造另选充分一般的 dense 点组，不声称此前固定 retained tuple 自动扩展到它。
+
+**曲线型分支的第一像只剩有限个小收缩缺陷。** 在 $\delta_2=0$ 的有限曲线型分支，原理想在完整 CY ample 模型 $T$ 上的普通吹起 $\mathcal X$ 已是 Gorenstein canonical，且 $K_{\mathcal X}=2E$。实际截面原子性迫使到第一正规像 $b:\mathcal X\to Y$ 没有例外素除子。其非同构像是有限集，恰等于 $Y$ 的非 $\mathbf Q$-Gorenstein locus。令
+
+$$\lambda=\operatorname{length}R^1g_*\mathcal O_Z.$$
+
+则
+
+$$h^1(Z,nM)=\lambda\ (n\gg0),\qquad
+\lambda=h^2(Y,\mathcal O_Y),\qquad
+\lambda=0\Longleftrightarrow Y\text{ rational}\Longleftrightarrow Y\text{ CM}.$$
+
+没有证明 $\lambda=0$；即使为零也不推出 $\Delta=0$。详见 [curvilinear-small-image.md](work/curvilinear-small-image.md)。
+
+**三次伴随缺口就是实际新增三次生成元。** 补齐低 Chern 分支的残余度数条件后，迹配对给
+
+$$\boxed{R_1R_2=H^0(X,3H\otimes I)=H^0(Z,K_Z+3M),\qquad q_3=\Delta=\delta_3,\quad q_4=0.}$$
+
+并可从实际二次／四次乘法恢复整个有限代数 $\prod_p\mathbf C[z]/(z^{k_p})$，保留厚度。一般基底分支另有
+
+$$q_4\le\min\{\delta_2,\ V-\sqrt{V(V-\Delta)}\}\le(13+o(1))V^{3/4}.$$
+
+这里一般 $q_4$ 界还使用注明待复核的历史固定循环定理；完整环和第一正规化环始终区分。详见 [finite-base-cubic-recovery.md](work/finite-base-cubic-recovery.md)。
+
+**负伴随也不能免费离开原源端类。** 任何至少二维的一次有符号例外修正系统恢复的源端 trace 仍是 $H$。固定主化上负修正满足
+
+$$\sigma_r\le\frac{\sigma_H}{1+r\sigma_H}.$$
+
+非空曲线型分支的完整 $W_q=H^0(HI^q)$ 若有三维像及移动 cube $d_q$，则
+
+$$d_q+3\le V/12\Longrightarrow
+\sigma_q<4(2\Delta/V)^{1/3}<4\cdot52^{1/3}V^{-1/12}$$
+
+（同时要求 $(V/(2\Delta))^{1/3}\ge4$，无界残余序列中最终满足）。高次 $pM-rK_Z$ 要真正出现源固定除子、从而有机会给新类 $pH-D$，必要有
+
+$$\frac rp>\frac12\bigl((V/\Delta)^{1/3}-4\bigr).$$
+
+这是指定构造的必要代价；$\sigma_q$ 不是旧 quartic MMP 的 $\tau$，也没有构造实际反例。详见 [signed-adjoint-source-barrier.md](work/signed-adjoint-source-barrier.md)。
+
+**高体积残余的 Hodge 常数改进。** 对 $V\ge168^4$、$h^{1,1}+h^{2,1}>42$ 的同一非纤维化最小选择子，取
+
+$$N_0=\left\lfloor\frac{V-36}{m(m+1)(m+2)}\right\rfloor.$$
+
+新 dense 偶数截面与 $6A$ very ample 推论给
+
+$$\boxed{h^{1,1}+h^{2,1}<1048V^{3/4}-2N_0-722.}$$
+
+此式依赖历史 Du Val／自由双倍及四次生成输入；不增加这两项输入时，另一条已写出的构造给系数 $2976$。两者都保留原小模型 Chern 等研究输入地位。新方法改变常数，不改变指数，不产生新的最小源端体积。详见 [dense-even-hodge-control.md](work/dense-even-hodge-control.md)。
+
+四份证明已经内部交叉复核；[本批算术证书](script/check_dense_recovery.py) 与 [输出](output/dense-recovery-check.json) 区分全范围多项式认证和有限算术样例，不认证几何。**旧 $\tau$ 的亚临界下界、实际完整体积亚线性竞争类、统一 $V$／Hodge 上界及全局有界性仍未得到。**
 
 ## 第五批次：一次恢复与两种二次缺口的精确区别
 
@@ -181,7 +234,7 @@ $$Q_m^3=V-Nm^3<26m^3<Nm^3.$$
 
 本轮交叉检查了伴随赋值是否出现在实际主化模型上、源端素除子的原子性排除、标记平面的保持、首次出现的基点阶数及后续有效扣除的符号。[精确算术脚本](script/check_marked_companion_budget.py) 用平移后的多项式非负系数验证全部 $m\ge51$ 的常数，结果见 [marked-companion-check.json](output/marked-companion-check.json)。几何证明未被机器形式化。
 
-第五批次已区分二次伴随和正规化缺口，并分类了前者为零的实际局部几何。下一步应控制正的 $\delta_2$，或在等号分支排除非零曲线型长度／控制 $h^1(nM_H)$；同时仍需识别一个真正不同于 $pH$ 的整 big 源端类。即使证明 $|H|$ 自由，也尚无统一 $V$ 界。仅继续标记点清理或非负 adjunction 不会给出亚线性源端体积。较早点数的旧 proper 字段另需自己的完整预算，不能借用已被排除的新 quartic 分支。原 [有限置换检查](script/check_quartic_inertia.py) 和 [历史障碍](work/recovery-barriers.md) 作为历史记录保留。
+第六批次将曲线型等号分支的剩余正规化上同调集中到有限不变量 $\lambda$，并识别实际三次损失为 $\Delta$。下一步仍须控制正的 $\delta_2$，或进一步排除／约束 $\Delta,\lambda$；源端路线则必须识别真正不同于 $pH$ 的整 big 类。高次负伴随只有跨过本批必要尺度后才可能出现源固定除子，此后仍须重新计算其完整体积与恢复阈值。即使证明 $|H|$ 自由，也尚无统一 $V$ 界。较早点数的旧 proper 字段另需自己的完整预算，不能借用已被排除的新 quartic 分支。原 [有限置换检查](script/check_quartic_inertia.py) 和 [历史障碍](work/recovery-barriers.md) 作为历史记录保留。
 
 ## 目前不能声称的结论
 

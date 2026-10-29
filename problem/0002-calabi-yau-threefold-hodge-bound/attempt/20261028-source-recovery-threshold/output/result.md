@@ -1,10 +1,130 @@
-# 源端恢复：一次典范修正与两种缺口的等号分类
+# 源端恢复：孤立小收缩、完整环识别与临界代价
 
-更新日期：2026-10-29（UTC）。状态：第五批次完成历史 all-Chern Du Val 输入审计、一次典范恢复、二次伴随等号分类及正规化缺口的精确上同调公式。新结果经过内部交叉核查；继承的 conductor 定理及相关推论仍待外部独立数学复核。**尚未得到统一体积上界或原始全局 Hodge 上界。**
+更新日期：2026-10-29（UTC）。状态：第六批次完成曲线型分支第一正规像的小收缩定理、实际三次伴随空间识别、负伴随的临界恢复代价，以及残余 Hodge 常数改进。新结果经过内部交叉核查；继承的 conductor、固定循环、小模型 Chern 等研究输入仍保留待独立数学复核的地位。**尚未得到统一体积上界或原始全局 Hodge 上界。**
 
 工作目录为 `problem/0002-calabi-yau-threefold-hodge-bound/`，本次独立尝试为 `20261028-source-recovery-threshold`。参考仓库固定于 `535f63be490220aa2c32d32dcb444323f30d7892`。版本、原始证明和已采用输入的地位见 [SOURCES.md](../SOURCES.md)。
 
-## 当前结果：恢复改进为一次，二次伴随等号允许有限曲线型基底
+## 当前结果：第六批次
+
+承接 [687f9ff1b52b](https://github.com/ACACIA0047/research-cache/commit/687f9ff1b52bf10c48749fce1d25b07ec61ef74f)。仍以实际最小体积 $V=H^3=\mu_{\rm mov}(X)$ 为唯一源端体积变量；$H$ 在选择子的光滑 nef 模型上，$\Delta=V-M^3$ 是完整第一次映射的原基点损失。原子性、非纤维化 smooth-flop 范围、采用输入和待复核研究输入均保持原审计。
+
+### 1. 第一正规像的残余几何集中到有限点
+
+在上一批分类出的 $\delta_2=0$ 分支，非空原基底局部为实际理想 $I_p=(x,y,z^{k_p})$。有限基底不能落在完整 ample-model 态射 $X\to T$ 的非平凡纤维上，因此对应中心位于 $T$ 的光滑处。
+
+普通吹起 $\beta:\mathcal X=\operatorname{Bl}_I T\to T$ 无需再次正规化。局部图 $z^k=xw$ 直接给 Gorenstein canonical 性，且
+
+$$K_{\mathcal X}=2E,\qquad L=\beta^*A-E.$$
+
+每个约化例外分量是由完整原截面嵌入的线性平面，$L|_{\mathbf P^2}=\mathcal O(1)$。对到第一正规像的 $b:\mathcal X\to Y$，任何收缩曲线 $C$ 满足
+
+$$E\cdot C=\beta^*A\cdot C>0.$$
+
+若有例外素除子，其像便落在某个标记平面；至少两个包含该平面的实际源超平面截面会共含一个源素除子，违反最小选择子的截面原子性。故 **$b$ 是 small**。其非同构像 $\Sigma$ 是有限集，并且
+
+$$\boxed{\Sigma=\operatorname{NonQG}(Y).}$$
+
+这是因为 $K_{\mathcal X}\cdot C=2\beta^*A\cdot C>0$，而若目标在该点 Q-Gorenstein，smallness 会迫使这个交数为零。
+
+因此，令 $\lambda=\operatorname{length}R^1g_*\mathcal O_Z$，有
+
+$$\boxed{h^1(Z,nM)=\lambda\ (n\gg0),\quad
+\lambda=h^2(Y,\mathcal O_Y),\quad
+\lambda=0\Longleftrightarrow Y\text{ rational}\Longleftrightarrow Y\text{ CM}.}$$
+
+一般分支此前只能得到固定模型上的 $O(n)$；本分支现在得到最终常数。其精确 Hilbert 多项式为
+
+$$\chi(Y,nB)=\frac V6n^3+\frac{c_2(X)H}{12}n-\Delta\binom{n+2}{3}+\lambda.$$
+
+尚未证明 $\lambda=0$，也没有统一稳定次数。非 Q-Gorenstein 点未必非有理；即使 $b$ 是同构或 $\lambda=0$，也没有推出 $\Delta=0$。主证明与 Kollár 原始判据见 [curvilinear-small-image.md](../work/curvilinear-small-image.md)。
+
+### 2. 三次恢复损失被完整环精确记录
+
+设 $R_n=H^0(nH)$。对曲线型基底，一般三个一次截面的有限完全交是原基底 $B_{\rm base}$ 与残余约化线性截面 $\Gamma$ 的不交并。迹配对给 $\deg\Gamma\ge h^0(H)-2$，因而补齐历史精确三次商定理的适用条件，未借用高 Chern 估计。
+
+由此得到实际子空间等式
+
+$$\boxed{R_1R_2=H^0(X,3H\otimes I)=H^0(Z,K_Z+3M),\qquad q_3=\Delta=\delta_3.}$$
+
+该分支的完整环至多三次生成，故 $q_4=0$；这不意味着第一正规化环已等于完整环。通过 $R/(R_1)$ 中二次截面乘到四次的实际乘法数据，进一步恢复
+
+$$H^0(B_{\rm base},\mathcal O_{B_{\rm base}})
+\simeq\prod_p\mathbf C[z]/(z^{k_p}),$$
+
+保留每个厚点长度。一般有限基底在明确保留精确三次商假设时，伴随与乘法空间之间的差还分解为
+
+$$\dim\frac{R_1R_2}{H^0(K_Z+3M)}
+=\sum_p\ell(I_p/Q_p)+3\delta_2,$$
+
+其中 $Q_p$ 是三个实际一般截面给出的参数约化。
+
+对可能含基曲线的一般分支，历史固定循环定理和当前缺口公式另给
+
+$$q_4\le\min\{\delta_2,\ V-\sqrt{V(V-\Delta)}\}
+\le(13+o(1))V^{3/4}.$$
+
+后一个结论保留历史固定循环证明的待复核地位。完整证明见 [finite-base-cubic-recovery.md](../work/finite-base-cubic-recovery.md)。
+
+### 3. 有符号伴随仍需支付临界恢复代价
+
+原子性将此前的非负伴随限制加强为：**一次任意有符号例外修正，只要还保留两个独立截面，完整源端 trace 就仍为 $H$。** 辅助模型上可能很小的 moving cube 不能改变这一事实。
+
+固定原主化上的负伴随 $H^0(M-rK_Z)$ 满足
+
+$$\sigma_r\le\frac{\sigma_H}{1+r\sigma_H}.$$
+
+证明只使用该固定模型上计算 $\sigma_H$ 的实际例外素除子，没有把其系数不等式错误地扩展到所有更高赋值。
+
+在非空曲线型分支，选用 $K_Z=2F$ 的显式点主化，令 $W_q=H^0(HI^q)$。其实际截面数和三维 moving cube 满足
+
+$$\dim W_q\ge h^0(H)-\Delta\left[\binom{q+2}{3}-1\right],\qquad
+d_q\ge\dim W_q-3,\qquad \sigma_q\le2/q.$$
+
+所以在 $t=(V/(2\Delta))^{1/3}\ge4$ 时，
+
+$$\boxed{d_q+3\le V/12\Longrightarrow
+\sigma_q<4(2\Delta/V)^{1/3}
+<4\cdot52^{1/3}V^{-1/12}.}$$
+
+这说明此指定完整负伴随族不能在无界残余序列中，同时具有次线性 moving cube 和 $\gamma<1/12$ 的恢复阈值下界。它不是旧 quartic 阈值 $\tau$ 的反例，也不证明存在这样的实际 CY 序列。
+
+更高次 $pM-rK_Z$ 若真正出现非零源固定除子 $D$、从而可能给新源类 $pH-D$，则必要有
+
+$$\frac rp>\frac12((V/\Delta)^{1/3}-4)
+>\frac{V^{1/12}}{2\cdot26^{1/3}}-2.$$
+
+达到这个尺度也不保证 $D$ 存在。若存在，须相对新类重新计算恢复阈值，不能沿用 $2/q$。详见 [signed-adjoint-source-barrier.md](../work/signed-adjoint-source-barrier.md)。
+
+### 4. 更密的偶数截面将 Hodge 系数降到 1048
+
+本节在 $V\ge168^4$、$h^{1,1}+h^{2,1}>42$ 的既定非纤维化实际最小选择子上成立。新选
+
+$$N_0=\left\lfloor\frac{V-36}{m(m+1)(m+2)}\right\rfloor,\qquad m=\lfloor V^{1/4}\rfloor$$
+
+个充分一般点，继承的多点定理给 $P=\pi^*H-mE$ nef-big。完整 $qH$ 自由且 $q(m-k)\ge3$ 时，KV 消失提供所需 jets，已证关联空间引理排除新增基点，故 $|q(\pi^*H-kE)|$ 自由。取 $q=2,k=m-2$，原小模型上的 perverse Artin／模二各向同性论证可直接用于这份较小的偶数截面。
+
+另由“完整环至多四次生成、$2A$ 自由”，偶 Veronese 的生成次数至多三。仿射坐标比值直接证明 **$6A$ very ample**，包括原一次系统含基曲线的情形。它把原小模型 Chern 比较加强为 $e(X)+36c_2(X)H\ge0$，最终给
+
+$$\boxed{
+h^{1,1}+N_0<92V^{3/4}-37,\qquad
+h^{1,1}+h^{2,1}<1048V^{3/4}-2N_0-722.
+}$$
+
+精确式还保留非负局部奇点和精细 Chern 修正。此结论依赖历史 all-Chern Du Val／自由双倍和四次生成输入；不增添它们时，使用已发表的 $|4H|$ 自由性、$q=4,k=m-1$ 和原 Chern 比较，仍给
+
+$$h^{1,1}+h^{2,1}<2976V^{3/4}-2N_0-1874.$$
+
+两种证明都保留此前小模型 Chern 等内部输入。新 dense tuple 不被说成原固定 reserve-21 tuple 的自动扩展。**指数仍为 $3/4$**；辅助曲面只用于上同调限制，未当成实际 CY 体积竞争类。见 [dense-even-hodge-control.md](../work/dense-even-hodge-control.md)。
+
+### 5. 本批验证及尚存的原题缺口
+
+三项子研究及根端常数推导完成交叉审阅；Kollár Corollaries 11.9/11.13、Skoda Theorem 3.13、一般线性位置和 perverse Artin 的原始文献均逐项核查。[算术证书](../script/check_dense_recovery.py) 的 [输出](dense-recovery-check.json) 给 12 个全范围正系数证书、4 个精确恒等式及独立标明的 90 个有限整数检查。它们不认证几何存在或历史定理。
+
+仍缺少排除全局 Hodge 无界候选的机制。具体而言，正的 $\delta_2$、曲线型分支的 $\Delta$ 与 $\lambda$ 尚未消除；源端尚无体积不超过 $CV^\theta$、$\theta<1$ 的实际整大可动竞争类，旧 proper 字段也没有自己的完整恢复预算或所需 $\tau$ 下界。统一 $V$ 界是原题的一个充分方向，直接统一控制残余 Hodge 和也可以解决原题，现均未得到。
+
+单一基底分支的小收缩定理、常数改进、全局 Hodge／双有理有界性及所有光滑模型的变形有限性是不同结论；本批只得到前两类指定范围内的结果。
+
+## 第五批次记录：一次恢复与二次伴随等号分类
 
 本批次承接 [c8735e1fee12](https://github.com/ACACIA0047/research-cache/commit/c8735e1fee12997e18e32d5ed267442083da3aa8)。仍在实际非纤维化 smooth-flop 最小选择子上计算，保持 $V=H^3=\mu_{\rm mov}(X)$、$m=\lfloor V^{1/4}\rfloor\ge51$ 及此前 reserve-21 点组。设 $a:Z\to X$ 是原完整 $|H|$ 基理想 $I$ 的主化，$a^*H=M_H+F_H$，并记
 

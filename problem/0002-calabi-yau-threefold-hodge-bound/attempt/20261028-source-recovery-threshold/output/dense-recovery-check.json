@@ -1,0 +1,948 @@
+{
+  "status": "PASS",
+  "purpose": "Exact arithmetic audit, not a geometric verification.",
+  "universal_algebraic_certificates": {
+    "method": "Exact integer polynomial identities and nonnegative coefficients after m=51+t with positive constant term, t>=0.",
+    "domain": {
+      "V": "positive integer",
+      "m": "floor(V^(1/4))>=51",
+      "N0": "floor((V-36)/(m*(m+1)*(m+2)))",
+      "x": "positive real fourth root of V"
+    },
+    "identities": [
+      {
+        "name": "D_m",
+        "both_sides_coefficients_ascending": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "exact": true
+      },
+      {
+        "name": "D_m_minus_(m-1)^3",
+        "both_sides_coefficients_ascending": [
+          1,
+          -1,
+          6
+        ],
+        "exact": true
+      },
+      {
+        "name": "D_m_minus_(m-2)^3",
+        "both_sides_coefficients_ascending": [
+          8,
+          -10,
+          9
+        ],
+        "exact": true
+      },
+      {
+        "name": "one_minus_y_times_one_plus_y",
+        "both_sides_coefficients_ascending": [
+          1,
+          0,
+          -1
+        ],
+        "exact": true
+      }
+    ],
+    "positive_polynomials": [
+      {
+        "name": "dense_floor_lower_N_ge_m_minus_3",
+        "polynomial_m_coefficients_ascending": [
+          -36,
+          6,
+          7
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          18477,
+          720,
+          7
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "m^4-36-(m-3)D_m>0, so N0>=m-3 when V>=m^4."
+      },
+      {
+        "name": "dense_floor_upper_N_le_m_plus_1",
+        "polynomial_m_coefficients_ascending": [
+          35,
+          0,
+          2,
+          1
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          137888,
+          8007,
+          155,
+          1
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "(m+2)D_m-((m+1)^4-36)>0, so N0<=m+1 when V<(m+1)^4."
+      },
+      {
+        "name": "positive_unmarked_cube_margin",
+        "polynomial_m_coefficients_ascending": [
+          0,
+          2,
+          3
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          7905,
+          308,
+          3
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "D_m-m^3>0. With N0<=(V-36)/D_m this implies V-N0*m^3>0."
+      },
+      {
+        "name": "dense_nef_input_scalar_margin",
+        "polynomial_m_coefficients_ascending": [
+          32,
+          32,
+          -15,
+          1
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          95300,
+          6305,
+          138,
+          1
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "m^3-15m^2+32m+32>0; arithmetic margin in the inherited dense-point nef estimate."
+      },
+      {
+        "name": "single_point_two_point_scalar_margin",
+        "polynomial_m_coefficients_ascending": [
+          -3375,
+          -2025,
+          -405,
+          -27,
+          1
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          2023569,
+          276588,
+          11070,
+          177,
+          1
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "m^4>27(m+5)^3, hence V^(1/3)/3>m+5 for V>=m^4."
+      },
+      {
+        "name": "volume_envelope_j1_quadratic_majorant",
+        "polynomial_m_coefficients_ascending": [
+          -1,
+          1
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          50,
+          1
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "D_m-(m-1)^3 < 6m^2."
+      },
+      {
+        "name": "volume_envelope_j1_final_denominator_numerator",
+        "polynomial_m_coefficients_ascending": [
+          -36,
+          12,
+          12
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          31788,
+          1236,
+          12
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "6m/(m+2)+1+36/D_m < 7."
+      },
+      {
+        "name": "quadratic_point_contribution_j1",
+        "polynomial_m_coefficients_ascending": [
+          -1,
+          4
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          203,
+          4
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "(m-1)^2/[m(m+2)]<1."
+      },
+      {
+        "name": "volume_envelope_j2_quadratic_majorant",
+        "polynomial_m_coefficients_ascending": [
+          -8,
+          10
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          502,
+          10
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "D_m-(m-2)^3 < 9m^2."
+      },
+      {
+        "name": "volume_envelope_j2_final_denominator_numerator",
+        "polynomial_m_coefficients_ascending": [
+          -36,
+          18,
+          18
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          47700,
+          1854,
+          18
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "9m/(m+2)+1+36/D_m < 10."
+      },
+      {
+        "name": "quadratic_point_contribution_j2",
+        "polynomial_m_coefficients_ascending": [
+          -4,
+          6
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          302,
+          6
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "(m-2)^2/[m(m+2)]<1."
+      },
+      {
+        "name": "strict_binomial_cube_slack",
+        "polynomial_m_coefficients_ascending": [
+          8,
+          10,
+          3
+        ],
+        "after_m_equals_51_plus_t_coefficients_ascending": [
+          8321,
+          316,
+          3
+        ],
+        "all_coefficients_nonnegative": true,
+        "constant_coefficient_positive": true,
+        "conclusion_for_every_real_m_at_least_51": "(q+2)^3-6*binom(q+2,3)=3q^2+10q+8>0 for q>=51; the raw coefficients also prove it for q>=0."
+      }
+    ],
+    "floor_envelopes": [
+      {
+        "j": 1,
+        "k": "m-1",
+        "volume_envelope": "0<V-N0*k^3<7*V^(3/4)",
+        "point_square_envelope": "N0*k^2<V^(3/4)",
+        "proof_chain": [
+          "N0>(V-36)/D_m-1",
+          "(V-N0*k^3)/x^3 < x*(D_m-k^3)/D_m +(k/x)^3*(1+36/D_m)",
+          "previous expression < 6*m/(m+2)+1+36/D_m < 7",
+          "N0*k^2/x^3 < x*k^2/D_m < k^2/[m(m+2)] < 1"
+        ]
+      },
+      {
+        "j": 2,
+        "k": "m-2",
+        "volume_envelope": "0<V-N0*k^3<10*V^(3/4)",
+        "point_square_envelope": "N0*k^2<V^(3/4)",
+        "proof_chain": [
+          "N0>(V-36)/D_m-1",
+          "(V-N0*k^3)/x^3 < x*(D_m-k^3)/D_m +(k/x)^3*(1+36/D_m)",
+          "previous expression < 9*m/(m+2)+1+36/D_m < 10",
+          "N0*k^2/x^3 < x*k^2/D_m < k^2/[m(m+2)] < 1"
+        ]
+      }
+    ],
+    "hodge_coefficients": [
+      {
+        "q": 2,
+        "k": "m-2",
+        "very_ample_multiple_on_original_target": 6,
+        "chern_e_plus_coefficient_c": 36,
+        "rho_plus_N0": {
+          "V_three_quarters_coefficient": 92,
+          "constant_term": -37,
+          "strict": true
+        },
+        "hodge_sum": {
+          "V_three_quarters_coefficient": 1048,
+          "N0_coefficient": -2,
+          "constant_term": -722,
+          "strict": true
+        }
+      },
+      {
+        "q": 4,
+        "k": "m-1",
+        "very_ample_multiple_on_original_target": 16,
+        "chern_e_plus_coefficient_c": 96,
+        "rho_plus_N0": {
+          "V_three_quarters_coefficient": 336,
+          "constant_term": -73,
+          "strict": true
+        },
+        "hodge_sum": {
+          "V_three_quarters_coefficient": 2976,
+          "N0_coefficient": -2,
+          "constant_term": -1874,
+          "strict": true
+        }
+      }
+    ],
+    "primitive_quartic_rationalization": {
+      "assumptions": [
+        "0<=Delta<V",
+        "q4<=V-sqrt(V*(V-Delta))",
+        "Delta<26*m^3, m=floor(V^(1/4))>=51"
+      ],
+      "identity": "V-sqrt(V*(V-Delta))=Delta/(1+sqrt(1-Delta/V))",
+      "ratio_bound": "Delta/V<26/m<=26/51",
+      "square_root_lower_bound": "sqrt(1-Delta/V)>5/sqrt(51)",
+      "exact_constant": "26/(1+5/sqrt(51))=51-5*sqrt(51)",
+      "positive_constant_certificate": "51^2>25*51",
+      "radical_product_certificate": "(51-5*sqrt(51))*(1+5*sqrt(51)/51)=26",
+      "conclusion": "q4<(51-5*sqrt(51))*V^(3/4)",
+      "asymptotic_conclusion": "q4<=(13+o(1))*V^(3/4) if V tends to infinity",
+      "geometric_q4_bound_is_an_input_not_computationally_proved": true
+    }
+  },
+  "sampled_exact_integer_checks": {
+    "warning": "Finite arithmetic instances only. They prove no geometric realization, no source minimality, no image dimension, and no threshold estimate for the old normal-closure branch.",
+    "critical_rounding": {
+      "sample_count": 35,
+      "verified_integer_formulas": [
+        "2*Delta*(q+2)^3<=V<2*Delta*(q+4)^3",
+        "q=2*floor((t-3)/2)+1 with t=(V/(2*Delta))^(1/3), established by the exact cube bracket",
+        "2*Delta*(2*q)^3>V, hence 2/q<4/t",
+        "12*Delta*binom(q+2,3)<=V",
+        "2*Delta*q^3<V",
+        "Delta^4<26^4*V^3"
+      ],
+      "records": [
+        {
+          "V": 1024,
+          "Delta": 1,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 1025,
+          "Delta": 1,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 1457,
+          "Delta": 1,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 1458,
+          "Delta": 1,
+          "floor_t": 9,
+          "r": 3,
+          "q": 7
+        },
+        {
+          "V": 1459,
+          "Delta": 1,
+          "floor_t": 9,
+          "r": 3,
+          "q": 7
+        },
+        {
+          "V": 9825,
+          "Delta": 1,
+          "floor_t": 16,
+          "r": 6,
+          "q": 13
+        },
+        {
+          "V": 9826,
+          "Delta": 1,
+          "floor_t": 17,
+          "r": 7,
+          "q": 15
+        },
+        {
+          "V": 9827,
+          "Delta": 1,
+          "floor_t": 17,
+          "r": 7,
+          "q": 15
+        },
+        {
+          "V": 524287,
+          "Delta": 1,
+          "floor_t": 63,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 524288,
+          "Delta": 1,
+          "floor_t": 64,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 524289,
+          "Delta": 1,
+          "floor_t": 64,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 7168,
+          "Delta": 7,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 7169,
+          "Delta": 7,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 10205,
+          "Delta": 7,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 10206,
+          "Delta": 7,
+          "floor_t": 9,
+          "r": 3,
+          "q": 7
+        },
+        {
+          "V": 10207,
+          "Delta": 7,
+          "floor_t": 9,
+          "r": 3,
+          "q": 7
+        },
+        {
+          "V": 68781,
+          "Delta": 7,
+          "floor_t": 16,
+          "r": 6,
+          "q": 13
+        },
+        {
+          "V": 68782,
+          "Delta": 7,
+          "floor_t": 17,
+          "r": 7,
+          "q": 15
+        },
+        {
+          "V": 68783,
+          "Delta": 7,
+          "floor_t": 17,
+          "r": 7,
+          "q": 15
+        },
+        {
+          "V": 3670015,
+          "Delta": 7,
+          "floor_t": 63,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 3670016,
+          "Delta": 7,
+          "floor_t": 64,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 3670017,
+          "Delta": 7,
+          "floor_t": 64,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 54272,
+          "Delta": 53,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 54273,
+          "Delta": 53,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 77273,
+          "Delta": 53,
+          "floor_t": 8,
+          "r": 2,
+          "q": 5
+        },
+        {
+          "V": 77274,
+          "Delta": 53,
+          "floor_t": 9,
+          "r": 3,
+          "q": 7
+        },
+        {
+          "V": 77275,
+          "Delta": 53,
+          "floor_t": 9,
+          "r": 3,
+          "q": 7
+        },
+        {
+          "V": 520777,
+          "Delta": 53,
+          "floor_t": 16,
+          "r": 6,
+          "q": 13
+        },
+        {
+          "V": 520778,
+          "Delta": 53,
+          "floor_t": 17,
+          "r": 7,
+          "q": 15
+        },
+        {
+          "V": 520779,
+          "Delta": 53,
+          "floor_t": 17,
+          "r": 7,
+          "q": 15
+        },
+        {
+          "V": 27787263,
+          "Delta": 53,
+          "floor_t": 63,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 27787264,
+          "Delta": 53,
+          "floor_t": 64,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 27787265,
+          "Delta": 53,
+          "floor_t": 64,
+          "r": 30,
+          "q": 61
+        },
+        {
+          "V": 1000000000000000000000000,
+          "Delta": 25999999999999999999,
+          "floor_t": 26,
+          "r": 11,
+          "q": 23
+        },
+        {
+          "V": 16000000000000000000000000000000000000,
+          "Delta": 207999999999999999999999999999,
+          "floor_t": 337,
+          "r": 167,
+          "q": 335
+        }
+      ]
+    },
+    "small_volume_necessary_condition": {
+      "sample_count": 35,
+      "premise": "12*Delta*(binom(q+2,3)-1)>=V",
+      "conclusions": [
+        "2*Delta*(q+2)^3>V",
+        "2*Delta*(2*q)^3>V for these t>=8 (the mathematical argument only needs t>=4)"
+      ],
+      "records": [
+        {
+          "V": 1024,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 8
+        },
+        {
+          "V": 1025,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 8
+        },
+        {
+          "V": 1457,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 1458,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 1459,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 9825,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 9826,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 9827,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 524287,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 524288,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 524289,
+          "Delta": 1,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 7168,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 8
+        },
+        {
+          "V": 7169,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 8
+        },
+        {
+          "V": 10205,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 10206,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 10207,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 68781,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 68782,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 68783,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 3670015,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 3670016,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 3670017,
+          "Delta": 7,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 54272,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 8
+        },
+        {
+          "V": 54273,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 8
+        },
+        {
+          "V": 77273,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 77274,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 77275,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 9
+        },
+        {
+          "V": 520777,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 520778,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 520779,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 17
+        },
+        {
+          "V": 27787263,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 27787264,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 27787265,
+          "Delta": 53,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 64
+        },
+        {
+          "V": 1000000000000000000000000,
+          "Delta": 25999999999999999999,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 26
+        },
+        {
+          "V": 16000000000000000000000000000000000000,
+          "Delta": 207999999999999999999999999999,
+          "least_q_satisfying_section_loss_at_least_V_over_12": 337
+        }
+      ]
+    },
+    "higher_degree_fixed_divisor_necessary_condition": {
+      "sample_count": 20,
+      "premise": "6*Delta*(binom(s+2,3)-1)>=V-6, q=p+2r, s=ceil(q/p)",
+      "conclusions": [
+        "Delta*(s+2)^3>V",
+        "Delta*(4p+2r)^3>V*p^3, equivalent to r/p>(((V/Delta)^(1/3))-4)/2"
+      ],
+      "records": [
+        {
+          "V": 1024,
+          "Delta": 1,
+          "p": 1,
+          "least_r_satisfying_numeric_necessary_condition": 5,
+          "q": 11,
+          "s": 11
+        },
+        {
+          "V": 1024,
+          "Delta": 1,
+          "p": 2,
+          "least_r_satisfying_numeric_necessary_condition": 9,
+          "q": 20,
+          "s": 10
+        },
+        {
+          "V": 1024,
+          "Delta": 1,
+          "p": 7,
+          "least_r_satisfying_numeric_necessary_condition": 29,
+          "q": 65,
+          "s": 10
+        },
+        {
+          "V": 1024,
+          "Delta": 1,
+          "p": 31,
+          "least_r_satisfying_numeric_necessary_condition": 125,
+          "q": 281,
+          "s": 10
+        },
+        {
+          "V": 1458,
+          "Delta": 1,
+          "p": 1,
+          "least_r_satisfying_numeric_necessary_condition": 5,
+          "q": 11,
+          "s": 11
+        },
+        {
+          "V": 1458,
+          "Delta": 1,
+          "p": 2,
+          "least_r_satisfying_numeric_necessary_condition": 10,
+          "q": 22,
+          "s": 11
+        },
+        {
+          "V": 1458,
+          "Delta": 1,
+          "p": 7,
+          "least_r_satisfying_numeric_necessary_condition": 32,
+          "q": 71,
+          "s": 11
+        },
+        {
+          "V": 1458,
+          "Delta": 1,
+          "p": 31,
+          "least_r_satisfying_numeric_necessary_condition": 140,
+          "q": 311,
+          "s": 11
+        },
+        {
+          "V": 68783,
+          "Delta": 7,
+          "p": 1,
+          "least_r_satisfying_numeric_necessary_condition": 10,
+          "q": 21,
+          "s": 21
+        },
+        {
+          "V": 68783,
+          "Delta": 7,
+          "p": 2,
+          "least_r_satisfying_numeric_necessary_condition": 20,
+          "q": 42,
+          "s": 21
+        },
+        {
+          "V": 68783,
+          "Delta": 7,
+          "p": 7,
+          "least_r_satisfying_numeric_necessary_condition": 67,
+          "q": 141,
+          "s": 21
+        },
+        {
+          "V": 68783,
+          "Delta": 7,
+          "p": 31,
+          "least_r_satisfying_numeric_necessary_condition": 295,
+          "q": 621,
+          "s": 21
+        },
+        {
+          "V": 27787263,
+          "Delta": 53,
+          "p": 1,
+          "least_r_satisfying_numeric_necessary_condition": 40,
+          "q": 81,
+          "s": 81
+        },
+        {
+          "V": 27787263,
+          "Delta": 53,
+          "p": 2,
+          "least_r_satisfying_numeric_necessary_condition": 79,
+          "q": 160,
+          "s": 80
+        },
+        {
+          "V": 27787263,
+          "Delta": 53,
+          "p": 7,
+          "least_r_satisfying_numeric_necessary_condition": 274,
+          "q": 555,
+          "s": 80
+        },
+        {
+          "V": 27787263,
+          "Delta": 53,
+          "p": 31,
+          "least_r_satisfying_numeric_necessary_condition": 1210,
+          "q": 2451,
+          "s": 80
+        },
+        {
+          "V": 1000000000000000000000000,
+          "Delta": 25999999999999999999,
+          "p": 1,
+          "least_r_satisfying_numeric_necessary_condition": 16,
+          "q": 33,
+          "s": 33
+        },
+        {
+          "V": 1000000000000000000000000,
+          "Delta": 25999999999999999999,
+          "p": 2,
+          "least_r_satisfying_numeric_necessary_condition": 32,
+          "q": 66,
+          "s": 33
+        },
+        {
+          "V": 1000000000000000000000000,
+          "Delta": 25999999999999999999,
+          "p": 7,
+          "least_r_satisfying_numeric_necessary_condition": 109,
+          "q": 225,
+          "s": 33
+        },
+        {
+          "V": 1000000000000000000000000,
+          "Delta": 25999999999999999999,
+          "p": 31,
+          "least_r_satisfying_numeric_necessary_condition": 481,
+          "q": 993,
+          "s": 33
+        }
+      ]
+    }
+  },
+  "not_certified": [
+    "Actual multipoint nefness or the adopted positivity input",
+    "Incidence geometry and source minimality",
+    "Perverse restriction, torsion cancellation, or the singular-Chern theorem",
+    "The internal all-Chern Du Val and quartic-generation inputs",
+    "Existence of a minimum-selector CY with nonempty curvilinear base",
+    "A uniform source volume bound or a lower bound for the old quartic MMP threshold"
+  ]
+}
