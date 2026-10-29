@@ -14,11 +14,11 @@ Construct actual members using generic Du Val elephants and the base divisor on 
 
 ## Status
 
-Two completed research batches: **progress; the unrestricted fixed-seed positive lower bound remains open**. The reference remains pinned to [535f63b](https://github.com/ACACIA0047/calabi-yau-threefold/commit/535f63be490220aa2c32d32dcb444323f30d7892). The first batch was published as [2fcae42](https://github.com/ACACIA0047/research-cache/commit/2fcae4258981f94fc159d2ffd72abbb17e84b320); the October 29 continuation checked working head [c2b1edc](https://github.com/ACACIA0047/research-cache/commit/c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb). The original problem, current handoff, four requested proofs and relevant earlier attempt were read before the first batch. The continuation additionally read the precise retained rational-movable descent and the primary relative reduction proofs. Only this same attempt directory is changed.
+Third completed research batch: **progress; the unrestricted fixed-seed positive lower bound remains open**. The reference remains pinned to [535f63b](https://github.com/ACACIA0047/calabi-yau-threefold/commit/535f63be490220aa2c32d32dcb444323f30d7892). The preceding batches were published as [2fcae42](https://github.com/ACACIA0047/research-cache/commit/2fcae4258981f94fc159d2ffd72abbb17e84b320) and [9b24c4c](https://github.com/ACACIA0047/research-cache/commit/9b24c4c3987d0169b05fe0c430371b2c59965fd1); the third intake found the working head still at the latter commit and the reference unchanged. The original problem, current handoff, four requested proofs and relevant earlier attempt were read before the first batch. This continuation develops the nonregular relative symmetry and absolute-selection interface. Only this same attempt directory is changed.
 
 ## Conclusion
 
-An actual lc member can be constructed with coefficient \(\min\{1,5/(16S)\}\) from the original virtual first moment \(S\), including reducible extremal links. The second batch supplies actual finite marking procedures and positive coefficients for rational polyhedral movable sectors and rank-two seeds with infinite birational group, a general finite-selfmap envelope criterion, and a K3 fibre neighborhood with infinite virtually regular symmetry. A local escape theorem forces high-degree walls to contribute at the same valuation computing the threshold. What remains is to exclude escape across genuinely different models of an arbitrary seed. Global fixed-seed conclusions also control their entire alternating deformation/birational component through the reference's already proved closure theorem.
+The actual-member conversion \(\min\{1,5/(16S)\}\) now supports several real marking selectors. The third batch proves that bounded \(c_2\)-degree of a transformed K3 fibre allows only finitely many ordinary smooth models, with arbitrary nonregular fibrewise symmetry and bounded horizontal corrections allowed. It also constructs an invariant volume-intercept sector, identifies the exact vertical support/morphism/Chern-contact locus, and supplies finite numerical/geometric certificates for higher-rank selection. Remaining escape requires unbounded fibre cost and, near a K3 fibre ray, a specified volume cancellation. Arbitrary-seed positivity and global representative coverage remain open; the alternating-component comparison is already available.
 
 ## Main result: from Chern cost to an actual member
 
@@ -219,6 +219,101 @@ Hence collapse forces high-degree walls contributing at the same computing valua
 
 The exact re-marking cocycle contains a signed term. A candidate descent must control all prime divisors on one common log resolution, not just improve the current computing divisor. The local witness has not yet produced the required global selfmap.
 
+## Third batch: nonregular symmetry and bounded horizontal cost
+
+### A nonbig Chern value now controls an absolute model sector
+
+[fibre-chern-selection.md](work/fibre-chern-selection.md) proves the following geometric statement. Let \(f:Y\to B\) be a projective Calabi–Yau threefold contraction with
+\[
+\ker\bigl(N^1(Y)\to N^1(Y/B)\bigr)=f^*N^1(B).
+\]
+For an ample integral \(A_B\) and \(L=f^*A_B\), every prescribed finite \(M\) gives only finitely many ordinary smooth models admitting some marking with
+\[
+c_\phi(L)\le M.
+\]
+They admit actual selected members of the original \(|\theta^*H|\) with one positive coefficient. The theorem does not require the fibrewise birational group to be finite or virtually regular.
+
+The proof uses Li's finite actual relative cone and globally movable lifts \(L_i\). Re-mark a rational ample class into
+\[
+P=f^*N^1(B)+\operatorname{Cone}(L_i).
+\]
+This rational cone is allowed outside the effective cone. The group fixes the base-pullback space, and the single bound on \(c_\phi(L)\) bounds its integral Chern restriction there. Recording both signs with fixed shifts, together with nonnegative \(c_\phi(L_i)\), produces a Dickson antichain: any comparable pair would violate strict Chern decrease at an ample class. A finite atlas follows without controlling the signed absolute lift itself.
+
+Every K3 fibration over a curve satisfies the kernel hypothesis. If \(F\) is its general fibre, then
+\[
+c_\phi(F)=24+
+2\sum_{\beta\in I_\phi}w_\beta(F\beta).
+\]
+Only horizontal walls contribute. Thus bounded horizontal first moment, with arbitrary intervening vertical modifications, gives finite ordinary models and actual lc selection. This is larger than the exact relative sector. In particular, along any pairwise nonisomorphic sequence,
+\[
+\boxed{c_{\phi_n}(F)\longrightarrow\infty
+\quad\text{for every choice of markings }\phi_n.}
+\]
+The same holds after minimizing over all markings. Infinite vertical flops alone cannot realize the remaining counterexample.
+
+### Nonregular K3 lifts have a controlled intrinsic volume quantity
+
+[k3-cocycle.md](work/k3-cocycle.md) writes
+\[
+v=tF+s(w),\quad s(w)\in\ker c_2(Y),\qquad
+Q(w)=F\,s(w)^2.
+\]
+For relatively big \(w\), define the intrinsic cubic intercept by an actual relative nef endpoint:
+\[
+\operatorname{vol}(s(w)+TF)=\mathcal V(w)+3TQ(w)
+\qquad(T\gg0).
+\]
+The nonregular absolute lift cocycle is exactly
+\[
+b_g(w)=\frac{\mathcal V(w)-\mathcal V(g_Bw)}{3Q(w)}.
+\]
+On a fixed rational Dirichlet cone \(\Sigma\), a finite cover by actual relative nef pieces and the K3 Hodge index theorem give
+\[
+|\mathcal V(w')|\le C_\Sigma Q(w')\|w'\|.
+\]
+The bound includes approaches to relative isotropic faces; no semiampleness of arbitrary irrational classes is assumed.
+
+Let \(m(w)=\min_g\xi(g_Bw)>0\) be the attained relative orbit height from Dirichlet reduction, and let
+\[
+\mathfrak h(v)=t+\frac{\mathcal V(w)}{3Q(w)}.
+\]
+Both are invariant under fibrewise re-marking. A fixed, constructed \(A_*\) gives an actual selector whenever
+\[
+\mathfrak h(v)\ge A_*m(qv).
+\]
+The chosen class enters one rational cone of actual movable divisors, so finite generator histories supply the coefficient \(\min\{1,5/(16B)\}\). This includes thin relative directions when their volume intercept is retained.
+
+For a sequence of genuinely different models approaching \(F\) and escaping this sector, the original relative directions must satisfy
+\[
+\frac{Q(w_n)}{\|w_n\|^2}\to0,\qquad
+\mathfrak h(v_n)=O(m(w_n))\to0,\qquad
+\frac{\mathcal V(w_n)}{3Q(w_n)}\to-1.
+\]
+After actual re-marking and division by \(m(w_n)\), a subsequence lies in a fixed compact set and limits to an absolute volume-zero class with nonzero relative image. That limit may still be relatively big; it is not automatically rational, nef, or one of finitely many isotropic cusp rays. The bounded-fibre-Chern theorem additionally forces unbounded horizontal cost.
+
+### Actual vertical support supplies the missing global morphism
+
+[local-wall-geometry.md](work/local-wall-geometry.md) treats any supplied fibration \(f:Z\to W\), with base dimension one or two, including elliptic and abelian cases. Let \(B_\phi\) be the seed image of the actual fixed divisor resolving the complete \(|\phi^*H|\), and \(L=f^*A\) for an ample integral base divisor. It proves
+\[
+\dim f(B_\phi)\le0
+\iff f\circ\phi\text{ extends to a morphism}
+\iff c_\phi(L)=c_0(L)
+\iff\text{all inversion walls are }L\text{-trivial}.
+\]
+The support-to-morphism implication descends along connected resolution fibres contained in the fixed divisor. Kawamata's relative model and contraction-face finiteness then gives a finite relative atlas and one finite base point set \(P_f\) supporting all relative histories. In an equidimensional elliptic fibration, its inverse image is a fixed finite union of seed curves; over a curve it consists of whole surface fibres.
+
+An actual global \(g\in\operatorname{Bir}(Z/W)\) re-marks each model into that atlas. Finite recorded histories give an actual original-system coefficient. This controls the exact vertical sector without any finite-group hypothesis, but does not turn the local high-degree computing valuation into a horizontal valuation automatically.
+
+### Finite certificates make the group input reviewable
+
+[higher-rank-selection.md](work/higher-rank-selection.md) gives a finite degree-descent certificate: actual selfmap matrices and a rational outer cone determine a terminal cone; finite nef-model witnesses for its rays prove it movable; strict integer degree reduction sends every model's ample class there. Fixed generator histories then compute the lc coefficient and a \(2^N\) model bound. Its existence corresponds to a polyhedral-type cone action, so this is not claimed to bypass the cone conjecture.
+
+A separate quantitative certificate uses Chern covectors \(c_i\) of actual supplied models. If finite cone arithmetic puts every terminal Chern direction in \(\operatorname{Cone}(c_i)\), strict ample comparison improves this to
+\[
+c_\phi\in\operatorname{Conv}(0,c_1,\ldots,c_k).
+\]
+Thus \(T_0=\max_i c_i(H)\) bounds terminal Chern height, giving coefficient \(\min\{1,5/[8(T_0-c_0(H))]\}\), with coefficient one at equality, and a finite lattice-polytope model count. The required finite geometric containment is explicitly part of the certificate.
+
 ## Rechecked bridge to the other layers
 
 The reference's [closure theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-model-realization.md) already establishes
@@ -237,11 +332,11 @@ If an algebraically bounded collection of **smooth strict** representatives meet
 
 The member construction and the new controlled sectors are quantitative. Continue targeting the still-uncontrolled **selection of markings**.
 
-1. For K3 fibrations with nonregular fibrewise symmetry, control the explicit lift cocycle or exclude loss of retained base twist on selected contact sequences. The virtually regular case is now handled. Elliptic and abelian cases also need a replacement for the numerical-kernel and positive-coordinate inputs.
-2. Address reduced nonbig contact directions outside these neighborhoods, particularly irrational ones. Construct a finite selfmap envelope or a geometric contact cover. In rank two, finite-group escape at an irrational end remains uncovered. Do not import the withdrawn universal prime estimate.
-3. Use the computing-valuation high-degree witness to seek an actual global selfmap satisfying the simultaneous discrepancy inequalities. A merely local flop changes the model and is not itself such a selfmap.
-4. A proposed counterexample must give pairwise nonisomorphic smooth models for one fixed seed, surviving all re-markings; it must also avoid all finite-model alternating components covered by the inherited closure theorem.
-5. For the global problem, seek bounded smooth representatives or another finite component cover. Then apply fixed-seed selection to the finite chosen list and the existing closure theorem. No seed-volume bound or full component cover was obtained in this batch.
+1. Exclude unbounded horizontal fibre-Chern cost after optimizing markings, or cover the corresponding nonbig absolute contacts. For K3 approaches to a fibre ray, the cubic calculation now gives the precise simultaneous cancellation conditions above. A limit may be relatively big and must not be misidentified as an elliptic cusp.
+2. For elliptic and abelian fibrations, control the extra generic-\(\operatorname{Pic}^0\) numerical-kernel directions under translations. The bounded-base-Chern theorem would extend once those selected kernel coordinates are controlled; the exact zero-cost relative sector is already handled.
+3. Apply finite matrix/nef-history or actual-model-Chern certificates when genuine selfmaps and geometric witnesses are available. Do not treat formal higher-rank block matrices as realized Calabi–Yau data. The finite-group irrational-end case remains uncovered.
+4. Use the computing-valuation witness together with the support/morphism theorem to seek an actual global re-marking. A merely local flop changes the model; a high-degree computing divisor need not be the horizontal defect. Keep those two issues separate.
+5. A counterexample must give pairwise nonisomorphic models surviving all markings and all controlled alternating components. For the global affirmative route, seek bounded smooth representatives or a finite component cover, then use the existing finite-seed/closure comparison. No seed-volume bound or full cover was obtained here.
 
 ## Proof map and source
 
@@ -257,6 +352,10 @@ The member construction and the new controlled sectors are quantitative. Continu
 | [reduced-envelope.md](work/reduced-envelope.md) | General finite-selfmap descent and a rational envelope allowed outside the movable cone |
 | [relative-marking.md](work/relative-marking.md) | K3 fibre neighborhoods with infinite virtually regular symmetry, controlled absolute lift and the nonregular cocycle |
 | [valuation-selection.md](work/valuation-selection.md) | High-degree walls at the computing valuation, local incidence bound and exact simultaneous descent certificate |
+| [fibre-chern-selection.md](work/fibre-chern-selection.md) | Bounded nonbig base-pullback Chern value, shifted kernel antichain, actual atlas with arbitrary nonregular fibrewise symmetry |
+| [k3-cocycle.md](work/k3-cocycle.md) | Relative cubic intercept, isotropic-face estimate, invariant actual selector and compact remaining contact regime |
+| [local-wall-geometry.md](work/local-wall-geometry.md) | Vertical actual support, extension to a fibration morphism, uniform finite base centres and relative re-marking |
+| [higher-rank-selection.md](work/higher-rank-selection.md) | Finite matrix/nef-history certificate, polyhedral-type scope and quantitative actual-Chern convex-hull certificate |
 | [source.md](work/source.md) | Pinned intake, the four requested proofs, primary references and the retained dependency correction |
 
 The fixed-birational-class layer has advanced. Bounded representatives across all birational classes and the original global smooth deformation-finiteness assertion remain unproved.
