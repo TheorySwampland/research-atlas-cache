@@ -1,0 +1,461 @@
+{
+  "status": "all exact arithmetic certificates passed",
+  "notes": [
+    "../work/degree-one-field-transition.md",
+    "../work/degree-one-point-unloading.md",
+    "../work/degree-one-section-rings.md"
+  ],
+  "certificates": [
+    {
+      "claim": "q_lower > 23m^3",
+      "polynomial_coefficients_ascending": [
+        36,
+        -6,
+        -7,
+        1
+      ],
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        114174,
+        7083,
+        146,
+        1
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "q_upper < 26m^3",
+      "polynomial_coefficients_ascending": [
+        -36,
+        -4,
+        -8,
+        1
+      ],
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        111603,
+        6983,
+        145,
+        1
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "23m^3 > 21(m+1)^3",
+      "polynomial_coefficients_ascending": [
+        -21,
+        -63,
+        -63,
+        2
+      ],
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        98205,
+        9117,
+        243,
+        2
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "adjoint image upper bound < 31m^3",
+      "polynomial_coefficients_ascending": [
+        124,
+        -252,
+        124
+      ],
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        309796,
+        12396,
+        124
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "ray floor lower bound",
+      "polynomial_coefficients_ascending": [
+        -36,
+        6,
+        7
+      ],
+      "origin": 54,
+      "shifted_coefficients_ascending": [
+        20700,
+        762,
+        7
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "ray floor upper bound",
+      "polynomial_coefficients_ascending": [
+        36,
+        -4,
+        -4,
+        1
+      ],
+      "origin": 54,
+      "shifted_coefficients_ascending": [
+        145620,
+        8312,
+        158,
+        1
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "2*(v-(3p-7)) > 0",
+      "polynomial_coefficients_ascending": [
+        14,
+        144,
+        -126,
+        29
+      ],
+      "origin": 54,
+      "shifted_coefficients_ascending": [
+        4206830,
+        240228,
+        4572,
+        29
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "2*(9(p+1)-v) > 0",
+      "polynomial_coefficients_ascending": [
+        18,
+        -48,
+        -22,
+        25
+      ],
+      "origin": 54,
+      "shifted_coefficients_ascending": [
+        3869874,
+        216276,
+        4028,
+        25
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "3*(8p-16-v) > 0",
+      "polynomial_coefficients_ascending": [
+        -48,
+        -96,
+        4,
+        24
+      ],
+      "origin": 54,
+      "shifted_coefficients_ascending": [
+        3785568,
+        210288,
+        3892,
+        24
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "29m^3-v > 0",
+      "polynomial_coefficients_ascending": [
+        0,
+        -96,
+        100,
+        1
+      ],
+      "origin": 54,
+      "shifted_coefficients_ascending": [
+        443880,
+        19452,
+        262,
+        1
+      ],
+      "domain": "m = origin + u, u >= 0",
+      "strictly_positive": true
+    }
+  ],
+  "jet_length_coefficients_ascending_in_nk": [
+    "0",
+    "1/3",
+    "1/2",
+    "1/6"
+  ],
+  "point_unloading_cube_coefficient": 1,
+  "sample_data": [
+    {
+      "m": 54,
+      "V": 8503056,
+      "c": 12,
+      "N": 30,
+      "Q_m_cube": 3779136,
+      "p": 673056,
+      "v": 4122576,
+      "adjoint_endpoint": "1/27",
+      "rational_endpoint_volume": 432,
+      "denominator_cleared_source_volume": 8503056,
+      "dimensions": [
+        {
+          "n": 1,
+          "k": 0,
+          "dim_S_k_n": 1417177,
+          "jet_length": 0
+        },
+        {
+          "n": 1,
+          "k": 52,
+          "dim_S_k_n": 673057,
+          "jet_length": 744120
+        },
+        {
+          "n": 1,
+          "k": 54,
+          "dim_S_k_n": 585577,
+          "jet_length": 831600
+        },
+        {
+          "n": 2,
+          "k": 0,
+          "dim_S_k_n": 11337410,
+          "jet_length": 0
+        },
+        {
+          "n": 2,
+          "k": 52,
+          "dim_S_k_n": 5549810,
+          "jet_length": 5787600
+        },
+        {
+          "n": 2,
+          "k": 54,
+          "dim_S_k_n": 4862810,
+          "jet_length": 6474600
+        },
+        {
+          "n": 4,
+          "k": 0,
+          "dim_S_k_n": 90699268,
+          "jet_length": 0
+        },
+        {
+          "n": 4,
+          "k": 52,
+          "dim_S_k_n": 45053668,
+          "jet_length": 45645600
+        },
+        {
+          "n": 4,
+          "k": 54,
+          "dim_S_k_n": 39608788,
+          "jet_length": 51090480
+        },
+        {
+          "n": 10,
+          "k": 0,
+          "dim_S_k_n": 1417176010,
+          "jet_length": 0
+        },
+        {
+          "n": 10,
+          "k": 52,
+          "dim_S_k_n": 710074810,
+          "jet_length": 707101200
+        },
+        {
+          "n": 10,
+          "k": 54,
+          "dim_S_k_n": 625476610,
+          "jet_length": 791699400
+        }
+      ],
+      "realization": "unrealized numerical data only"
+    },
+    {
+      "m": 60,
+      "V": 12960000,
+      "c": 12,
+      "N": 36,
+      "Q_m_cube": 5184000,
+      "p": 928080,
+      "v": 5693760,
+      "adjoint_endpoint": "1/30",
+      "rational_endpoint_volume": 480,
+      "denominator_cleared_source_volume": 12960000,
+      "dimensions": [
+        {
+          "n": 1,
+          "k": 0,
+          "dim_S_k_n": 2160001,
+          "jet_length": 0
+        },
+        {
+          "n": 1,
+          "k": 58,
+          "dim_S_k_n": 928081,
+          "jet_length": 1231920
+        },
+        {
+          "n": 1,
+          "k": 60,
+          "dim_S_k_n": 798481,
+          "jet_length": 1361520
+        },
+        {
+          "n": 2,
+          "k": 0,
+          "dim_S_k_n": 17280002,
+          "jet_length": 0
+        },
+        {
+          "n": 2,
+          "k": 58,
+          "dim_S_k_n": 7671026,
+          "jet_length": 9608976
+        },
+        {
+          "n": 2,
+          "k": 60,
+          "dim_S_k_n": 6651362,
+          "jet_length": 10628640
+        },
+        {
+          "n": 4,
+          "k": 0,
+          "dim_S_k_n": 138240004,
+          "jet_length": 0
+        },
+        {
+          "n": 4,
+          "k": 58,
+          "dim_S_k_n": 62345380,
+          "jet_length": 75894624
+        },
+        {
+          "n": 4,
+          "k": 60,
+          "dim_S_k_n": 54256324,
+          "jet_length": 83983680
+        },
+        {
+          "n": 10,
+          "k": 0,
+          "dim_S_k_n": 2160000010,
+          "jet_length": 0
+        },
+        {
+          "n": 10,
+          "k": 58,
+          "dim_S_k_n": 983265850,
+          "jet_length": 1176734160
+        },
+        {
+          "n": 10,
+          "k": 60,
+          "dim_S_k_n": 857512810,
+          "jet_length": 1302487200
+        }
+      ],
+      "realization": "unrealized numerical data only"
+    },
+    {
+      "m": 600,
+      "V": 129600000000,
+      "c": 12,
+      "N": 576,
+      "Q_m_cube": 5184000000,
+      "p": 967564800,
+      "v": 6012057600,
+      "adjoint_endpoint": "1/300",
+      "rational_endpoint_volume": 4800,
+      "denominator_cleared_source_volume": 129600000000,
+      "dimensions": [
+        {
+          "n": 1,
+          "k": 0,
+          "dim_S_k_n": 21600000001,
+          "jet_length": 0
+        },
+        {
+          "n": 1,
+          "k": 598,
+          "dim_S_k_n": 967564801,
+          "jet_length": 20632435200
+        },
+        {
+          "n": 1,
+          "k": 600,
+          "dim_S_k_n": 760204801,
+          "jet_length": 20839795200
+        },
+        {
+          "n": 2,
+          "k": 0,
+          "dim_S_k_n": 172800000002,
+          "jet_length": 0
+        },
+        {
+          "n": 2,
+          "k": 598,
+          "dim_S_k_n": 8153167106,
+          "jet_length": 164646832896
+        },
+        {
+          "n": 2,
+          "k": 600,
+          "dim_S_k_n": 6497049602,
+          "jet_length": 166302950400
+        },
+        {
+          "n": 4,
+          "k": 0,
+          "dim_S_k_n": 1382400000004,
+          "jet_length": 0
+        },
+        {
+          "n": 4,
+          "k": 598,
+          "dim_S_k_n": 66874553860,
+          "jet_length": 1315525446144
+        },
+        {
+          "n": 4,
+          "k": 600,
+          "dim_S_k_n": 53636659204,
+          "jet_length": 1328763340800
+        },
+        {
+          "n": 10,
+          "k": 0,
+          "dim_S_k_n": 21600000000010,
+          "jet_length": 0
+        },
+        {
+          "n": 10,
+          "k": 598,
+          "dim_S_k_n": 1060369424650,
+          "jet_length": 20539630575360
+        },
+        {
+          "n": 10,
+          "k": 600,
+          "dim_S_k_n": 853630848010,
+          "jet_length": 20746369152000
+        }
+      ],
+      "realization": "unrealized numerical data only"
+    }
+  ],
+  "limitations": [
+    "No unbounded family of Calabi-Yau threefolds or surfaces is constructed.",
+    "The geometric proofs, vanishing inputs and ring-normalization assertions are not machine-verified.",
+    "The endpoint 2/m is not the earlier quartic quotient-MMP tau."
+  ]
+}

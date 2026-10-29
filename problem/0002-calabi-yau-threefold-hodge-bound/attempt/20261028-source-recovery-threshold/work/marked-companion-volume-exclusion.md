@@ -4,6 +4,8 @@ Date: 2026-10-28. Reference snapshot: 535f63be490220aa2c32d32dcb444323f30d7892.
 
 **Status:** new complete deduction in the adopted-input and inherited-proof framework. The geometric argument was developed and checked along independent lines in this continuation; it remains a research proof for external mathematical review. It excludes the actual retained quartic branch. It does not prove a uniform bound for the source minimum or for the earlier MMP threshold.
 
+**Continuation scope clarification (2026-10-29 UTC):** this theorem concerns the field after the actual twenty-point deletion, at reserve 21. It does not identify or exclude a proper field at the earlier reserve-1 count. The current complete generic canonical map is birational; the old normal-closure budget cannot be relabelled onto the earlier field. See [degree-one-field-transition.md](degree-one-field-transition.md). Actual degree-one recovery is now computed in [degree-one-point-unloading.md](degree-one-point-unloading.md) and [degree-one-section-rings.md](degree-one-section-rings.md).
+
 The decisive object is the original full point-jet system \(U\), not the adjoint system \(A\). Its marked exceptional planes have complete Veronese images. A map of degree greater than one would require additional divisors over each of those images. Section atomicity forces those divisors into the actual residual base. Their base orders then cost more nef cube than the residual system possesses.
 
 ## 1. A general criterion on a smooth threefold

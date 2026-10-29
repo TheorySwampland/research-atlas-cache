@@ -257,6 +257,62 @@
       "blob_sha": "62991d2e13d021bf906727f7506eaa283bd71a13",
       "size_bytes": 14610,
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/negative-chern-prime-short-path.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md",
+      "role": "第一单元第一正规像与完整环的差；第四次自由性判据",
+      "blob_sha": "e8593d253de1c50b9b22ba4e5ee8c3f631f8609f",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md",
+      "size_bytes": 13931
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-section-field.md",
+      "role": "当前完整 adjoint residue 与 canonical 字段等式",
+      "blob_sha": "6cbc4c2379a7d3f0089fca08f13b72d64ca03431",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-section-field.md",
+      "size_bytes": 14009
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-excess-production.md",
+      "role": "旧／新点数、二十点删除与允许字段变全",
+      "blob_sha": "c1043110aacf2eee01845148d71faecb19a5a031",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-excess-production.md",
+      "size_bytes": 10702
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/nonextracting-field-production.md",
+      "role": "有限群固定 adjoint ratios 的 packing 及任意中间点数条件",
+      "blob_sha": "90ed09e91f83d23fd91d98dc5965dadf94f8e4e9",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/nonextracting-field-production.md",
+      "size_bytes": 24197
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/low-degree-canonical-core.md",
+      "role": "generic canonical map 与 degree-one trace 的历史范围",
+      "blob_sha": "a9d3daacc8b1ed4f5aafb04c10dc75a9db6b3ce7",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/low-degree-canonical-core.md",
+      "size_bytes": 7208
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/ruled-target-production.md",
+      "role": "新 retained 四次字段是 ruled-target 生产的前提",
+      "blob_sha": "ea9b3ecc68cc10af5e7da2729a09eeb1777cbb2c",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/ruled-target-production.md",
+      "size_bytes": 14256
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-excess-control.md",
+      "role": "不同 reserve-186／二十一点删除版本的计数区别",
+      "blob_sha": "6d81afa4840b831a9e15bae14d47baf6cefb3391",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-excess-control.md",
+      "size_bytes": 9573
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-canonical-cover-constraint.md",
+      "role": "旧三次字段的 fixed-divisor 约束不排除新 identity 字段",
+      "blob_sha": "785584d127f140c4e4f9a4826814145ce42aed63",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-canonical-cover-constraint.md",
+      "size_bytes": 11754
     }
   ],
   "published_sources": [
@@ -315,6 +371,20 @@
       "locator": "Section 1.1 and Theorem 1.3; admissible blowings-up",
       "url": "https://arxiv.org/pdf/math/0702375",
       "role": "Smooth-center principalization, isomorphic where the original ideal is a unit; arXiv original checked."
+    },
+    {
+      "author": "Jie Liu",
+      "title": "Note on quasi-polarized canonical Calabi-Yau threefolds",
+      "locator": "Theorem 1.2; Lemma 2.1(2), arXiv v1 pages 1-3",
+      "url": "https://arxiv.org/pdf/1809.00481",
+      "role": "Original source |4H| freeness and integral Cartier ample descent; does not apply to the non-CY point blowup"
+    },
+    {
+      "author": "Arnaud Beauville",
+      "title": "L'application canonique pour les surfaces de type general",
+      "locator": "Theorem 5.5 and Remark 5.6(1), Inventiones Math. 55 (1979), printed pp. 137-138",
+      "url": "https://math.univ-cotedazur.fr/~beauvill/pubs/ac.pdf",
+      "role": "Birational canonical volume and actual image degree at least 3p_g-7; original fixed part is permitted"
     }
   ],
   "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness.",
@@ -328,6 +398,28 @@
       "arithmetic_check": "output/marked-companion-check.json",
       "review_status": "Independent derivation and cross-check within this research session; not formalized or externally certified.",
       "scope": "No uniform minimum-volume or original MMP-threshold bound; no global Hodge, birational-boundedness, or all-smooth-model deformation conclusion."
+    },
+    {
+      "date_utc": "2026-10-29",
+      "previous_attempt_commit": "4ddb6e59a523466f18d997c8f6d445ea82c1bfa5",
+      "working_head_at_start": "28e2d694ef393a8d343b4a2094dc8456c7c6bbe9",
+      "main_results": [
+        "Exact old/new field distinction: current full canonical field is F; earlier proper fields are not eliminated and cannot inherit the retained 5740 cover budget.",
+        "Projective contraction of actual marked planes on the normalized first U-image; integral Cartier polarization restores exactly N*m^3 and leaves residual volume defect less than 26*V^(3/4).",
+        "Exact smooth complete-volume endpoints before and after unloading are min(2/m,sigma_res) and sigma_res; these are not the old quartic MMP tau.",
+        "All-degree surjection S_m,n/B_U,n -> R_H,n/B_H,n; original first-image volume defect bounded by residual jet-ring defect; fourth-degree sufficient test for |H| freeness.",
+        "Exact point-ring Hilbert function and adjoint volume profile; nonnegative complete adjunction preserves source trace pH.",
+        "Residual multiplier-ideal cohomology identifies the two marked adjoint-layer defect."
+      ],
+      "proofs": [
+        "work/degree-one-field-transition.md",
+        "work/degree-one-point-unloading.md",
+        "work/degree-one-section-rings.md"
+      ],
+      "arithmetic_check": "output/degree-one-recovery-check.json",
+      "review_status": "Full derivations and cross-review in-session; not machine-formalized or externally independently certified.",
+      "scope": "No tau lower bound, no sublinear complete integral source-volume competitor, no unbounded geometric counterexample, and no global Hodge/birational/deformation-finiteness conclusion.",
+      "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19"
     }
   ]
 }

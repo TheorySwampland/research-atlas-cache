@@ -1,10 +1,101 @@
-# 源端恢复：完整 jet 系统排除实际四次分支
+# 源端恢复：degree-one 的精确代价与原系统归一化缺口
 
-日期：2026-10-28。状态：本次续算已形成完整分支排除证明，并经过本轮交叉检查；新结果待外部独立数学复核。**指定点数的实际四次分支在已采用输入下被排除；统一体积上界和原始全局 Hodge 上界仍未解决。**
+更新日期：2026-10-29（UTC）。状态：第三批次已完成实际点平面收缩、完整点环恢复和逐次归一化缺口比较；新结果待外部独立数学复核。**源端恢复成本得到精确分解，统一体积上界和原始全局 Hodge 上界仍未解决。**
 
 工作目录为 `problem/0002-calabi-yau-threefold-hodge-bound/`，本次独立尝试为 `20261028-source-recovery-threshold`。参考仓库固定于 `535f63be490220aa2c32d32dcb444323f30d7892`。版本、原始证明和已采用输入的地位见 [SOURCES.md](../SOURCES.md)。
 
-## 零、本次续算：完整点系统已经双有理
+## 当前结果：点恢复代价已精确，残余缺口尚未消失
+
+本批次承接 [4ddb6e59a523](https://github.com/ACACIA0047/research-cache/commit/4ddb6e59a523466f18d997c8f6d445ea82c1bfa5)，继续研究已经证明双有理的**实际完整** $U$，保持原最小选择子及精确 reserve-21 点数。所有 nonfibred、smooth flop 和采用输入的假设仍按下文及 [假设审核](../work/assumption-audit.md) 执行。
+
+### 1. 删点后的字段已变全，旧字段不能一并删除
+
+历史点数为
+
+$$N_{\rm old}=\left\lfloor(V-36)/D_m\right\rfloor-1,\qquad N_{\rm new}=N_{\rm old}-20.$$
+
+上一批证明的是 $K_{U,\rm new}=R_{\rm new}=\mathbf C(X)$。原 adjoint residue 等式随即说明新的完整 generic canonical map 也双有理，但 $R_{\rm old}\subsetneq\mathbf C(X)$ 仍不能据此排除。旧 proper 字段至多在二十次单点删除中的某一步变全；degree-preserving 新 quartic 才能使用的 $5740V^{3/4}$ 闭包预算，不能转移到旧字段。
+
+当前标记 canonical 曲线是实际光滑平面曲线，满足 $C_i^2=-m$、$g(C_i)=(m-1)(m-2)/2$、$K_SC_i=m(m-2)$；它们给双有理 $U$-residue 子系统贡献 $2C_i$，并非自动成为完整 canonical 系统的固定部分。Beauville 的双有理 Castelnuovo 下界将实际新 adjoint 像的度数限制在 $\frac{21}{2}m^3<w<31m^3$，仍未界定 $V$。文稿中的无界数值射线只证明这些不等式彼此相容，未被任何 CY 或曲面族实现。见 [字段衔接证明](../work/degree-one-field-transition.md)。
+
+### 2. 在实际第一正规像上卸除全部已知点条件
+
+令 $Y$ 是第一 $U$-像的正规化，$B$ 为 ample Cartier 超平面类，$g:W\to Y$ 为纯 $U$ 主化后的双有理映射。完整 next jets 给沿全部标记平面的局部 immersion；proper birational 到 normal 目标的连通纤维使 $g$ 在这些平面附近成为同构。于是 $T_i\simeq\mathbf P^2$ 在 $Y$ 的光滑部分，法丛为 $\mathcal O(-1)$。
+
+逐次加入 $T_i$ 的精确序列和 Serre 消失，直接证明
+
+$$D=B+m\sum_iT_i$$
+
+半丰富，给出收缩这些平面到光滑点的实际射影映射 $c:Y\to Y^-$。所得 $L$ 为整 ample Cartier 类，$c^*L=D$；这里没有把 nef-big 自动当成 semiample，也没有假定 $Y$ 是 $\mathbf Q$-Gorenstein。
+
+剩余吹起中心避开标记平面，故与最初点吹起交换，实际得到光滑 $W^-$ 和精确源端式
+
+$$
+(g^-)^*L=(a^-)^*H-F_{\rm res}^-,\qquad
+H^0(Y^-,nL)=H^0\!\left(X,nH\otimes(a^-)_*\mathcal O_{W^-}(-nF_{\rm res}^-)\right).
+$$
+
+所有残余基点和无限近赋值都被保留。恢复量为
+
+$$
+\boxed{L^3=B^3+Nm^3=V-\delta_{\rm res},\quad
+0\le\delta_{\rm res}=Q_m^3-B^3<26V^{3/4}.}
+$$
+
+对于所有充分大的 $n$，还准确增加 $N\binom{nm+2}{3}$ 个截面。若残余基点非空，负性引理迫使一个源端例外素除子在 $Y^-$ 上存活，具有正 canonical order；不能将该目标称为 crepant CY。
+
+光滑完整体积恢复端点同样精确分离：
+
+$$\boxed{\sigma_{\rm before}=\min\{2/m,\sigma_{\rm res}\},\qquad
+\sigma_{\rm after}=\sigma_{\rm res}.}$$
+
+端点只保证弱增，而代价是补回 $Nm^3$ 的主导体积。这两个光滑参数与旧 quartic quotient-MMP 的 $\tau$ 不同。所有结论都针对实际模型，没有构造或声称存在 $V\to\infty$ 的 CY 反例。完整证明见 [实际点清理](../work/degree-one-point-unloading.md)。
+
+### 3. 原完整系统的归一化缺口也受到约束
+
+记 $R_H$ 为原完整环，$B_H$ 为原第一像正规化环，$S_m=R(Q_m)$ 为完整点环，$B_U$ 为第一 $U$-像正规化环。nef-big 消失给每个 $n\ge1$ 的精确公式
+
+$$
+\dim S_{m,n}=\frac{n^3(V-Nm^3)}6-\frac{n^2Nm^2}2+\frac{n(c-4Nm)}{12},\qquad
+\dim R_{H,n}-\dim S_{m,n}=N\binom{nm+2}{3}.
+$$
+
+更强的是，原 $H$ 的完整 jets 的乘积，已经在 $A_H=\mathbf C[H^0(H)]$ 的每个次数独立生成所需点 jets。因此
+
+$$R_{H,n}=A_{H,n}+S_{m,n},\qquad
+\boxed{S_{m,n}/B_{U,n}\twoheadrightarrow R_{H,n}/B_{H,n}\quad(n\ge1).}$$
+
+这得到原第一正规像的体积缺口
+
+$$0\le V-d_H\le\delta_{\rm res}<26V^{3/4},$$
+
+以及一个有限次数的充分条件：
+
+$$\boxed{B_{U,4}=S_{m,4}\Longrightarrow|H|\text{ 自由}.}$$
+
+后者正确地使用 Liu 对原 CY 的 $|4H|$ 自由性，而未把点吹起模型套入 CY 定理。在 $c<48V^{3/4}$ 的审核分支，第四次原环缺口小于 $\frac{880}{3}V^{3/4}$。该上界不迫使缺口为零；$|H|$ 自由本身也不等于 $V$ 有界。
+
+完整点环与第一像正规化环的差仍然重要：前者的 Proj 正是 CY ample model 在这些光滑点的普通吹起，后者可能保留额外基点抽取。完整点环满足
+
+$$21V^{3/4}<Q_m^3<26V^{3/4},$$
+
+故其准确源端恢复尺度为 $4/3$。其光滑 adjoint 体积曲线是
+
+$$\operatorname{vol}(K_T+tQ_m)=t^3V-N\max\{tm-2,0\}^3.$$
+
+端点处的小有理类 $(2/m)H$ 在清分母后返回 $H$ 或 $2H$。更一般地，任何完整 $|pM+rK_W|$，$p\ge1,r\ge0$，的移动部分都仍以 $pH$ 为源端 trace，完整源端体积为 $p^3V$。这些操作没有生成另一亚线性整源端类。见 [完整环与恢复证明](../work/degree-one-section-rings.md)。
+
+### 4. 验证与下一步
+
+三份新证明经过分工推导与交叉审查，仍待外部独立数学复核。[算术证书](../script/check_degree_one_recovery.py) 验证全部新常数、点长度多项式和明确未实现的数值射线，结果见 [degree-one-recovery-check.json](degree-one-recovery-check.json)。它不认证几何存在或深层 vanishing 输入。
+
+本轮将当前 degree-one 恢复问题分成已知点条件和残余基点两部分，并把后一部分与原系统逐次环缺口相连。下一步需要新的几何输入控制残余缺口、或构造真正不同的整 big 源端类。仅消除既知点条件、规范化点环、或继续非负 adjunction 都不降低原源端最小体积。较早点数的 proper 字段应保留各自的真实预算。
+
+**未证明：** $\tau\ge aV^{-\gamma}$（$\gamma<1/12$）、新的 $CV^\theta$（$\theta<1$）整大可动源端除子、统一 $V$ 上界、全局 Hodge 或双有理有界性、所有光滑模型的变形有限性。
+
+以下第零节保存第二批次的 retained 分支排除；第一至六节保存第一批次的条件恢复计算。它们均不能用来排除未满足其实际点数／字段假设的旧分支。
+
+## 零、第二批次：完整点系统已经双有理
 
 新证明见 [marked-companion-volume-exclusion.md](../work/marked-companion-volume-exclusion.md)。它从前一批次的局部 $1+3$ 分解出发，证明另外三张 sheet 无法由实际剩余基点提供。证明不用正规闭包的 canonical-volume 预算或 $\tau$ 的下界。
 

@@ -2,9 +2,17 @@
 
 参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
 
+## 第三批次新增来源与证明边界（2026-10-29 UTC）
+
+本次新增 [degree-one-field-transition.md](work/degree-one-field-transition.md)、[degree-one-point-unloading.md](work/degree-one-point-unloading.md) 和 [degree-one-section-rings.md](work/degree-one-section-rings.md)。新证明继续使用已审核的实际最小选择子、nonfibred smooth flop 范围及同一个 reserve-21 完整点系统。
+
+重新核查原 adjoint residue、删除二十点的字段链及第一正规像的完整环，确认当前字段变全并不排除此前的 proper 字段；旧四次闭包的 $5740$ 常数也不能转用于后者。点平面清理是实际射影收缩，全部残余基点理想被保留。Liu 原文只用于 CY 源端的 Cartier ample descent 和 $|4H|$ 自由性；Fujino 原文另行提供非-CY 点模型的 $|1536Q_m|$ 自由性，两者没有混用。Beauville 原始论文明确允许 canonical 固定部分，其 image-degree 下界可以用于当前双有理 canonical map。
+
+新来源读取、几何推导和交叉核查均已记录；这些仍是采用输入框架内的研究证明，不构成外部认证。精确算术证书不能代替几何存在证明；数值相容射线未被实现为任何 CY 或曲面族。完整版本、blob SHA、大小及本次记录见 [provenance.json](output/provenance.json)。
+
 ## 使用原则
 
-本次续算新增 [完整 jet 的四次分支排除](work/marked-companion-volume-exclusion.md)。其一般命题只使用显式的 section atomicity、完整 leading/next jets、nef 点吹起类和普通光滑中心主化；应用于当前 CY 构造时，原子性及多点正性仍按下列采用输入和历史证明地位使用。新证明经过本轮多路交叉检查，但未被机器形式化或外部独立认证。
+第二批次新增 [完整 jet 的四次分支排除](work/marked-companion-volume-exclusion.md)。其一般命题只使用显式的 section atomicity、完整 leading/next jets、nef 点吹起类和普通光滑中心主化；应用于当前 CY 构造时，原子性及多点正性仍按下列采用输入和历史证明地位使用。新证明经过本轮多路交叉检查，但未被机器形式化或外部独立认证。
 
 本次重新核对了最小选择子的原始 strict-decrement 链、Küchle 的 nef-big 原始定理和 Bierstone–Milman 的光滑中心主化。既未把旧内部输入改称为已发表定理，也未从单一 quartic 分支排除推断全局有界性。
 
@@ -54,6 +62,14 @@
 | [calabi-yau-threefold-hodge-bounds-2/work/quartic-threshold-ray.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/quartic-threshold-ray.md) | cleanup 几何与剩余曲线阈值 |
 | [calabi-yau-threefold-hodge-bounds-2/work/transition-denominator-repair.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/transition-denominator-repair.md) | 先前 integral-Weil 提取，区别新 Corollary 1.4 使用 |
 | [calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md) | 实际 source-prime 单独 crepant 操作 |
+| [calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md) | 第一单元第一正规像与完整环的差；第四次自由性判据 |
+| [calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-section-field.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-section-field.md) | 当前完整 adjoint residue 与 canonical 字段等式 |
+| [calabi-yau-threefold-hodge-bounds-2/work/elliptic-excess-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-excess-production.md) | 旧／新点数、二十点删除与允许字段变全 |
+| [calabi-yau-threefold-hodge-bounds-2/work/nonextracting-field-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/nonextracting-field-production.md) | 有限群固定 adjoint ratios 的 packing 及任意中间点数条件 |
+| [calabi-yau-threefold-hodge-bounds-2/work/low-degree-canonical-core.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/low-degree-canonical-core.md) | generic canonical map 与 degree-one trace 的历史范围 |
+| [calabi-yau-threefold-hodge-bounds-2/work/ruled-target-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/ruled-target-production.md) | 新 retained 四次字段是 ruled-target 生产的前提 |
+| [calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-excess-control.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-excess-control.md) | 不同 reserve-186／二十一点删除版本的计数区别 |
+| [calabi-yau-threefold-hodge-bounds-2/work/elliptic-canonical-cover-constraint.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-canonical-cover-constraint.md) | 旧三次字段的 fixed-divisor 约束不排除新 identity 字段 |
 
 ## 已发表与原始文献
 
@@ -67,6 +83,8 @@
 | [Oliver Kuchle — Multiple point Seshadri constants and the dimension of adjoint linear series](https://www.numdam.org/article/AIF_1996__46_1_63_0.pdf) | Theorem 1.1；Finite-multipoint inherited positivity input |
 | [Osamu Fujino — Effective base point free theorem for log canonical pairs—Kollar type theorem](https://www.math.kyoto-u.ac.jp/~fujino/effective-final.pdf) | Theorem 1.1 and Remark 1.2；Inherited uniform 1536 multiple |
 | [Edward Bierstone, Pierre D. Milman — Functoriality in resolution of singularities](https://arxiv.org/pdf/math/0702375) | §1.1、Theorem 1.3、admissible blowing-up 的定义；主化由光滑中心吹起组成，并在原理想为单位的开集保持同构 |
+| [Jie Liu — Note on quasi-polarized canonical Calabi-Yau threefolds](https://arxiv.org/pdf/1809.00481) | Theorem 1.2; Lemma 2.1(2), arXiv v1 pages 1-3；Original source $\lvert4H\rvert$ freeness and integral Cartier ample descent; does not apply to the non-CY point blowup |
+| [Arnaud Beauville — L'application canonique pour les surfaces de type general](https://math.univ-cotedazur.fr/~beauvill/pubs/ac.pdf) | Theorem 5.5 and Remark 5.6(1), Inventiones Math. 55 (1979), printed pp. 137-138；Birational canonical volume and actual image degree at least 3p_g-7; original fixed part is permitted |
 
 Birkar 的新使用是 Corollary 1.4 对 **原 CY 上任意整 big 除子** 的结论，不是误将 Theorem 1.1 的 nef 假设删除。令 CY 边界为零、辅助伪有效除子为零，统一整数仅依维数；它不依赖分歧阈值。这一点使新源端构造的指数计算保持显式。
 
