@@ -1,5 +1,7 @@
 # Degree-one image geometry: actual point unloading and the remaining base defect
 
+**Fourth-continuation update:** [Marked-tuple base preservation](marked-tuple-base-preservation.md) identifies the first image exactly as \(Y_U=\operatorname{Bl}_{\mathcal P}Y_H\). Thus unloading returns the original first \(H\)-image, \(\delta_{\rm res}=V-d_H\), and the section increment below is exact in every degree. [Uniform residual adjoint recovery](uniform-residual-adjoint-recovery.md) proves \(\sigma_{\rm res}=\sigma_H\ge1/2\), so the pre-unloading endpoint is exactly \(2/m\). These strengthen the earlier conditional formulas without changing their source-volume boundary.
+
 Date: 2026-10-29 (UTC). Status: new deductions after the full-\(U\) birationality theorem, within the inherited minimum-selector framework. This note proves a projective operation on the normalized first image, separately identifies the full point-divisor section model, and preserves the distinction between their volumes and the original source volume. The source trace and the full point-ring model are tracked separately throughout.
 
 

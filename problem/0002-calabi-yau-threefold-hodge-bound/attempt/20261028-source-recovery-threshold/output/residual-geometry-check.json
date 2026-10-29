@@ -1,0 +1,168 @@
+{
+  "status": "all exact arithmetic certificates passed",
+  "date_utc": "2026-10-29",
+  "proofs": [
+    "../work/marked-tuple-base-preservation.md",
+    "../work/uniform-residual-adjoint-recovery.md",
+    "../work/quadratic-normalization-test.md"
+  ],
+  "positive_certificates": [
+    {
+      "claim": "m^4 > 27(m+5)^3: two correlated points can be separated",
+      "polynomial_coefficients_ascending": [
+        -3375,
+        -2025,
+        -405,
+        -27,
+        1
+      ],
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        2023569,
+        276588,
+        11070,
+        177,
+        1
+      ],
+      "domain": "m = 51 + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "m^4 > 27(m+6)^3: first Seshadri term",
+      "polynomial_coefficients_ascending": [
+        -5832,
+        -2916,
+        -486,
+        -27,
+        1
+      ],
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        1764990,
+        267435,
+        10989,
+        177,
+        1
+      ],
+      "domain": "m = 51 + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "m^4(m-21)^2 > (m+6)^3(m-20)^3: second Seshadri term",
+      "polynomial_coefficients_ascending": [
+        1728000,
+        604800,
+        27360,
+        -7336,
+        213
+      ],
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        571596237,
+        59171364,
+        2229030,
+        36116,
+        213
+      ],
+      "domain": "m = 51 + u, u >= 0",
+      "strictly_positive": true
+    },
+    {
+      "claim": "surface nef square lower bound > 5",
+      "polynomial_coefficients_ascending": [
+        -5,
+        80,
+        76,
+        19
+      ],
+      "origin": 51,
+      "shifted_coefficients_ascending": [
+        2722120,
+        156089,
+        2983,
+        19
+      ],
+      "domain": "m = 51 + u, u >= 0",
+      "strictly_positive": true
+    }
+  ],
+  "two_marked_layers_polynomial_in_nm": [
+    0,
+    0,
+    1
+  ],
+  "rr_identity": "delta_n = n*delta_1 + (n^3-n)*Delta/6 - (n^2-n)*eta/4",
+  "actual_preserved_base_specialization": "delta_1=0, Delta=V-d_H, eta=M_H^2*K_Z",
+  "ordinary_point_polynomial_checks": [
+    {
+      "b": 1,
+      "coefficients_in_n": [
+        "0",
+        "1/3",
+        "-1/2",
+        "1/6"
+      ]
+    },
+    {
+      "b": 2,
+      "coefficients_in_n": [
+        "0",
+        "2/3",
+        "-2",
+        "4/3"
+      ]
+    },
+    {
+      "b": 3,
+      "coefficients_in_n": [
+        "0",
+        "1",
+        "-9/2",
+        "9/2"
+      ]
+    },
+    {
+      "b": 4,
+      "coefficients_in_n": [
+        "0",
+        "4/3",
+        "-8",
+        "32/3"
+      ]
+    },
+    {
+      "b": 5,
+      "coefficients_in_n": [
+        "0",
+        "5/3",
+        "-25/2",
+        "125/6"
+      ]
+    },
+    {
+      "b": 6,
+      "coefficients_in_n": [
+        "0",
+        "2",
+        "-18",
+        "36"
+      ]
+    },
+    {
+      "b": 7,
+      "coefficients_in_n": [
+        "0",
+        "7/3",
+        "-49/2",
+        "343/6"
+      ]
+    }
+  ],
+  "quadratic_gap_upper_constant": "128/3",
+  "limitations": [
+    "Incidence differentiation, Seshadri inputs, KV vanishing, subadjunction, and Reider are not machine-formalized.",
+    "The preserved ideals are compared by integral closure and all divisorial orders, not asserted equal as raw ideals.",
+    "No unbounded CY family or lower-volume integral source competitor is constructed.",
+    "The exact smooth endpoint 2/m is not the earlier quartic quotient-MMP tau."
+  ]
+}

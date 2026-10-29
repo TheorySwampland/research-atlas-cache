@@ -2,6 +2,18 @@
 
 参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
 
+## 第四批次新增来源与证明边界（2026-10-29 UTC）
+
+新增 [marked-tuple-base-preservation.md](work/marked-tuple-base-preservation.md)、[uniform-residual-adjoint-recovery.md](work/uniform-residual-adjoint-recovery.md) 和 [quadratic-normalization-test.md](work/quadratic-normalization-test.md)。它们在既有实际假设下排除新增残余基点，识别原基理想的全部残余赋值，并将恢复端点及逐次正规化缺口归约到原完整 $|H|$。
+
+关联空间的最高 jet 微分、单一标记归属和原基点保留是本批次完整写出的推导。排除相关两点依赖 [Ein–Küchle–Lazarsfeld, Theorem 3.1](https://www.math.stonybrook.edu/~roblaz/Reprints/Ein.Kuchle.Laz.LPALB.pdf) 及原最小选择子 covering 输入已给出的单点下界；两点吹起上的凸组合与消失论证也对照其 Lemma 4.1。没有假定相关两点独立，也没有删除 covering 输入的研究证据范围。
+
+直接重读了 [Kawamata, Proposition 4.2](https://arxiv.org/pdf/math/0003169) 及证明、[Subadjunction II, Theorem 1](https://arxiv.org/pdf/alg-geom/9712014)、[Reider 的原论文书目信息](https://annals.math.princeton.edu/1988/127-2/p04)，以及 [Lazarsfeld 对 Reider Theorem 2.1(i) 的完整证明](https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.LLS.pdf)。后二者的读取范围明确区分：Reider 原站提供题名、页码与 DOI，具体两个例外及证明直接从 Lazarsfeld 的原始证明讲义核对。
+
+Kawamata 的 CY 命题用于原完整 $|nH|$；点模型的独立 $\operatorname{lct}>2/3$ 推导重新核对其证明中的 ample 余量和 subadjunction，未直接把 $K_T=2E$ 的模型当作 CY。所有次数的实际基点保留进一步将残余阈值提升到至少一，并将 Liu 在原 CY 源端的 $|nH|$（$n\ge4$）自由性正确转移到实际 $|nQ_m|$。
+
+新的二次正规化检验和 RR discrepancy 度数界保留各自定义；伴随一阶缺陷为零不意味着正规化缺口为零。基理想只声称整闭包／所有除子阶数相等。新证明已完成内部多路交叉核查，仍待外部独立数学复核；[算术证书](script/check_residual_geometry.py) 不机器认证几何定理。
+
 ## 第三批次新增来源与证明边界（2026-10-29 UTC）
 
 本次新增 [degree-one-field-transition.md](work/degree-one-field-transition.md)、[degree-one-point-unloading.md](work/degree-one-point-unloading.md) 和 [degree-one-section-rings.md](work/degree-one-section-rings.md)。新证明继续使用已审核的实际最小选择子、nonfibred smooth flop 范围及同一个 reserve-21 完整点系统。
@@ -63,6 +75,7 @@
 | [calabi-yau-threefold-hodge-bounds-2/work/transition-denominator-repair.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/transition-denominator-repair.md) | 先前 integral-Weil 提取，区别新 Corollary 1.4 使用 |
 | [calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md) | 实际 source-prime 单独 crepant 操作 |
 | [calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md) | 第一单元第一正规像与完整环的差；第四次自由性判据 |
+| [calabi-yau-threefold-hodge-bounds/work/canonical-image-base-defect-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/canonical-image-base-defect-bound.md) | 第四批次重读原基点体积缺口及 discrepancy 度数；未将该文高 Chern 的 Harris 估计移用于当前低 Chern 分支；新度数界另由 RR 推出 |
 | [calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-section-field.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-section-field.md) | 当前完整 adjoint residue 与 canonical 字段等式 |
 | [calabi-yau-threefold-hodge-bounds-2/work/elliptic-excess-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-excess-production.md) | 旧／新点数、二十点删除与允许字段变全 |
 | [calabi-yau-threefold-hodge-bounds-2/work/nonextracting-field-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/nonextracting-field-production.md) | 有限群固定 adjoint ratios 的 packing 及任意中间点数条件 |
@@ -85,6 +98,11 @@
 | [Edward Bierstone, Pierre D. Milman — Functoriality in resolution of singularities](https://arxiv.org/pdf/math/0702375) | §1.1、Theorem 1.3、admissible blowing-up 的定义；主化由光滑中心吹起组成，并在原理想为单位的开集保持同构 |
 | [Jie Liu — Note on quasi-polarized canonical Calabi-Yau threefolds](https://arxiv.org/pdf/1809.00481) | Theorem 1.2; Lemma 2.1(2), arXiv v1 pages 1-3；Original source $\lvert4H\rvert$ freeness and integral Cartier ample descent; does not apply to the non-CY point blowup |
 | [Arnaud Beauville — L'application canonique pour les surfaces de type general](https://math.univ-cotedazur.fr/~beauvill/pubs/ac.pdf) | Theorem 5.5 and Remark 5.6(1), Inventiones Math. 55 (1979), printed pp. 137-138；Birational canonical volume and actual image degree at least 3p_g-7; original fixed part is permitted |
+| [Yujiro Kawamata — On effective non-vanishing and base-point-freeness](https://arxiv.org/pdf/math/0003169) | Proposition 4.2、证明及 Theorem 3.1；原 CY 完整一般成员 lc，及独立点模型阈值的证明改写 |
+| [Yujiro Kawamata — Subadjunction of log canonical divisors II](https://arxiv.org/pdf/alg-geom/9712014) | Theorem 1（PDF p. 1）、证明中的微扰（PDF p. 4）；独立阈值附录的最小 lc 中心 |
+| [Igor Reider — Vector bundles of rank 2 and linear systems on algebraic surfaces](https://annals.math.princeton.edu/1988/127-2/p04) | Annals of Mathematics 127 (1988), 309–316，DOI 10.2307/2007055；书目信息核对 |
+| [Robert Lazarsfeld — Lectures on linear series](https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.LLS.pdf) | Theorem 2.1(i)，PDF p. 7；§4 的完整证明，PDF pp. 22–23；Reider 两个基点例外及 adjunction 奇偶性 |
+| [Robert Lazarsfeld — A short course on multiplier ideals](https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.PCMI.Short.Course.MI.pdf) | Definition 1.3、Theorems 2.2–2.3、Remark 3.16；消失、乘子理想与相同整闭包的基理想 |
 
 Birkar 的新使用是 Corollary 1.4 对 **原 CY 上任意整 big 除子** 的结论，不是误将 Theorem 1.1 的 nef 假设删除。令 CY 边界为零、辅助伪有效除子为零，统一整数仅依维数；它不依赖分歧阈值。这一点使新源端构造的指数计算保持显式。
 

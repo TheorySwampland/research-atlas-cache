@@ -1,5 +1,7 @@
 # The forced degree-one outcome in the original jet-pencil pipeline
 
+**Fourth-continuation update:** [Marked-tuple base preservation](marked-tuple-base-preservation.md) now proves that the actual residual base has exactly the original complete \(H\)-base orders. Consequently the obstruction in §8 is zero and both marked adjoint layers lift. The old/new field distinction and all budget restrictions below remain unchanged. See [uniform residual adjoint recovery](uniform-residual-adjoint-recovery.md) for the exact formulas.
+
 Date: 2026-10-29 (UTC). Status: new deductions and exact reconciliation with the historical pipeline, using the full-jet birationality theorem proved in the current attempt. These statements retain the inherited selector, positivity and adjoint-section inputs. They do not prove a uniform bound for the source minimum.
 
 All reference-repository citations below are pinned at `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`.

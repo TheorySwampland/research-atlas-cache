@@ -1,10 +1,112 @@
-# 源端恢复：degree-one 的精确代价与原系统归一化缺口
+# 源端恢复：基点保留、精确端点与二次正规化检验
 
-更新日期：2026-10-29（UTC）。状态：第三批次已完成实际点平面收缩、完整点环恢复和逐次归一化缺口比较；新结果待外部独立数学复核。**源端恢复成本得到精确分解，统一体积上界和原始全局 Hodge 上界仍未解决。**
+更新日期：2026-10-29（UTC）。状态：第四批次已排除实际点系统的全部新增残余基点，把恢复端点和逐次正规化缺口精确归约到原完整 $|H|$；新结果经过内部交叉核查，待外部独立数学复核。**源端恢复成本已确定，但统一体积上界和原始全局 Hodge 上界仍未解决。**
 
 工作目录为 `problem/0002-calabi-yau-threefold-hodge-bound/`，本次独立尝试为 `20261028-source-recovery-threshold`。参考仓库固定于 `535f63be490220aa2c32d32dcb444323f30d7892`。版本、原始证明和已采用输入的地位见 [SOURCES.md](../SOURCES.md)。
 
-## 当前结果：点恢复代价已精确，残余缺口尚未消失
+## 当前结果：残余几何就是原基点，恢复端点已经确定
+
+本批次承接 [93e3eafae7b0](https://github.com/ACACIA0047/research-cache/commit/93e3eafae7b0b9da6469a7f53e4341e388274b61)。保持同一个实际整最小选择子 $H$、$V=H^3$、$m=\lfloor V^{1/4}\rfloor\ge51$ 和
+
+$$N=\left\lfloor\frac{V-36}{m(m+1)(m+2)}\right\rfloor-21.$$
+
+令 $T=\operatorname{Bl}_{\mathcal P}X$、$Q_m=\pi^*H-mE$、$U=H^0(T,Q_m)$。nonfibred smooth-flop 范围、最小选择子的 covering 输入及三个明确采用稿件的证据地位仍按 [假设审核](../work/assumption-audit.md) 执行。以下新结果没有重复套用 Chern/Hodge 的 $V^{3/4}$ 上界去证明几何核心。
+
+### 1. 实际点条件不产生新的残余基点
+
+先在固定的 $|H|$ 基点主化 $a:Z\to X$ 上写 $a^*H=M_H+F_H$，使 $M_H$ 由完整 $H^0(H)$ 生成。对变化的标记点组研究额外基点关联空间。完整 jets 使其评价向量的表示唯一；沿参数微分，并模去各活跃标记的最高已出现 jet 空间，每个活跃标记贡献秩三，而另一端只有三维切空间。因此只能有一个活跃标记，关联空间在点组方向有限、在另一端支配 $Z$。这同时排除了新增基曲线及位于固定原例外集合上的新条件。
+
+唯一标记关联的两端各自都是非常一般点。用继承的单点界
+
+$$\epsilon(H;x)\ge V^{1/3}/3>m+5,$$
+
+在两点吹起上将 $\pi^*H-(m+2)E_q-3E_x$ 写成 nef 类的凸组合，且保留正系数的 nef-big $\pi^*H$。Kawamata–Viehweg 消失于是使完整单点系统 $H^0(H\otimes I_q^m)$ 在 $x$ 的评价满射，矛盾。这里不曾把相关的两点当成独立非常一般点，也没有假定任何联合两点 Seshadri 定理。
+
+结论是：固定原基点主化后，完整 $U$ 只增加规定的 $N$ 个普通 $m$ 重点。原基点除子的全部系数不变；源端残余基理想与原基理想具有相同**整闭包及所有除子赋值**，并未证明原始理想逐项相等。
+
+完整 next jets 保证标记平面附近的 immersion，连通纤维和其余曲线的正交数给实际正规像同构
+
+$$\boxed{Y_U\simeq\operatorname{Bl}_{\mathcal P}Y_H,\quad
+B_U=\beta^*B_H-m\sum E_i,\quad
+d_U=d_H-Nm^3.}$$
+
+其中本式的 $B_U,B_H$ 表示两像上的超平面 Cartier 类；下文同符号的带次数项表示其截面环。特别地
+
+$$\boxed{\delta_{\rm res}=V-Nm^3-d_U=V-d_H=:\Delta<26V^{3/4}.}$$
+
+吹下已知标记平面准确返回原第一正规像 $Y_H$，并没有自动得到 CY full-ring 模型。见 [完整关联空间及分离证明](../work/marked-tuple-base-preservation.md)。
+
+### 2. 所有次数的正规化缺口相等；次数二已经检测自由性
+
+记 $R_H$ 为完整源端环，$B_H$ 为第一 $H$-像正规化环，$S_m=R(Q_m)$ 为完整点环，$B_U$ 为第一 $U$-像正规化环。刚才的实际吹起识别给
+
+$$B_{U,n}=B_{H,n}\cap S_{m,n}.$$
+
+结合上批已证的 $R_{H,n}=\mathbf C[H^0(H)]_n+S_{m,n}$，得到每个 $n\ge1$ 的自然同构
+
+$$\boxed{S_{m,n}/B_{U,n}\simeq R_{H,n}/B_{H,n}.}$$
+
+不是只有渐近或维数相等，而是具体包含映射诱导的商空间同构。没有新增的、隐藏于上次满射核中的残余正规化缺陷。
+
+新的原源端二次判据为：若 $H^3\ge5$ 且第一 $H$-映射双有理，则
+
+$$\boxed{B_{H,2}=R_{H,2}\Longleftrightarrow |H|\text{ 自由}.}$$
+
+其关键是完整 $|2H|$ 的基理想阈值至少一。若二次正规化空间已完整，则原基理想阈值至少二，迫使一般 $H$-成员光滑。在该曲面上应用 Reider，并用 $K_D=H|_D$ 的交数奇偶性排除两个基点例外，再用消失提升 $|2H|$ 的自由性，最终排除原基点。
+
+于是本批次实际系统满足
+
+$$B_{U,2}=S_{m,2}\Longleftrightarrow B_{H,2}=R_{H,2}
+\Longleftrightarrow |H|\text{ 自由}\Longleftrightarrow |Q_m|\text{ 自由}.$$
+
+同一个非常一般点组也允许对所有完整倍数应用基点保留：原 jets 的乘积提供 $nH$ 所需的 $nm+1$ 阶 jets，而单点正性缩放后仍大于 $nm+5$。因此 $|nQ_m|$ 与 $|nH|$ 对每个 $n\ge1$ 同时自由；结合原 CY 上的 Liu 定理，实际 $|nQ_m|$ 对全部 $n\ge4$ 自由。这是通过新几何转移得到的结论，没有把非 CY 点模型直接代入 Liu 的定理。
+
+这里比较的是正规化空间，未要求原次数一乘法满射。审核后的低 Chern 分支还给共同缺口
+
+$$0\le\dim(S_{m,2}/B_{U,2})=\dim(R_{H,2}/B_{H,2})<\frac{128}{3}V^{3/4}.$$
+
+这个上界没有迫使缺口为零。完整证明、实际二次见证以及所有完整倍数的推广见 [quadratic-normalization-test.md](../work/quadratic-normalization-test.md)。
+
+### 3. 残余阈值统一，整个小参数体积曲线确定
+
+Kawamata 的原 CY 一般成员 lc 定理给 $v(\mathfrak b_H)\le a_X(v)+1$。原子性排除了固定源端素除子，故所有正基点赋值的普通差异数 $a_X(v)\ge1$。利用基点保留定理，精确得到
+
+$$\boxed{\sigma_{\rm res}=\sigma_H\ge\tfrac12,\qquad
+\sigma_U=\min\{2/m,\sigma_H\}=2/m.}$$
+
+这两个参数是完整体积恢复的光滑端点，不是旧 quartic quotient-MMP 的 $\tau$。在实际主化 $W$ 上，对全部 $0<t\le1/2$，
+
+$$\boxed{\operatorname{vol}(K_W+tM)=t^3V-N\max\{tm-2,0\}^3.}$$
+
+整次数的对应结果是
+
+$$R(W,M+2K_W)=R(T,Q_{m-4}),\qquad
+R(Z,M_H+2K_Z)=R(X,H).$$
+
+因此残余部分只需两次 canonical correction，标记部分则准确承担随 $m$ 增长的恢复代价。清理之后极化体积已经是 $d_H=V-O(V^{3/4})$；完整 CY 源端环仍是 $R(X,H)$、体积仍是 $V$。
+
+另外，实际一阶伴随缺陷准确为零，所以上批的两层标记 adjoint jet 障碍已消除。对高次伴随缺陷
+
+$$\delta_n=h^0(T,K_T+nQ_m)-h^0(W,K_W+nM),$$
+
+令 $\eta=M_H^2K_Z$，Riemann–Roch 和消失给
+
+$$\boxed{\delta_n=\frac{n^3-n}{6}\Delta-\frac{n^2-n}{4}\eta,
+\quad\eta\in2\mathbf Z_{\ge0},\quad\eta\le2\Delta<52V^{3/4}.}$$
+
+这是原第一正规像的 discrepancy 加权度数约束。$\delta_1=0$ 不意味着乘子理想平凡、系统自由或正规化缺口消失；伴随缺陷与上述商空间缺陷不是同一对象。见 [完整阈值、环和 RR 证明](../work/uniform-residual-adjoint-recovery.md)。该文还独立核查了严格六阶正性及残余 $\operatorname{lct}>2/3$ 的原始论证；基点保留定理进一步将实际阈值加强为至少一。
+
+### 4. 验证、剩余目标和不变的结论边界
+
+关联空间微分、相关两点分离、平面附近局部同构、Reider 奇偶性和 RR 项均经过三路推导与交叉核查。重新阅读 Kawamata 的非消失与 subadjunction 原始证明，以及 Reider 定理的原文书目信息和 Lazarsfeld 的完整证明。[精确算术证书](../script/check_residual_geometry.py) 覆盖全部 $m\ge51$ 的正性余量、曲面平方及 RR/点长度恒等式；[输出](residual-geometry-check.json) 通过。该证书不机器认证几何定理。
+
+下一步已经缩小为原完整 $|H|$ 的基点／二次正规化缺口，或另一真正不同的整 big 源端类。点系统本身不再引入额外未知残余几何；其小 cube 仍然来自已知标记条件，吹下它们会补回 $Nm^3$，不能作为 CY 体积下降。
+
+**仍未证明：** 旧 $\tau\ge aV^{-\gamma}$（$\gamma<1/12$）、完整体积 $\le CV^\theta$（$\theta<1$）的同 flop 类整大可动竞争除子、统一 $V$ 或 Hodge 上界、全局双有理有界性、所有光滑模型的变形有限性。
+
+以下保留前三批次记录。其中未知残余端点、仅满射的环比较和第四次检测目标，已由本节的精确结果加强；旧／新字段区别及其预算限制仍然有效。
+
+## 第三批次记录：点恢复代价与残余缺口比较
 
 本批次承接 [4ddb6e59a523](https://github.com/ACACIA0047/research-cache/commit/4ddb6e59a523466f18d997c8f6d445ea82c1bfa5)，继续研究已经证明双有理的**实际完整** $U$，保持原最小选择子及精确 reserve-21 点数。所有 nonfibred、smooth flop 和采用输入的假设仍按下文及 [假设审核](../work/assumption-audit.md) 执行。
 

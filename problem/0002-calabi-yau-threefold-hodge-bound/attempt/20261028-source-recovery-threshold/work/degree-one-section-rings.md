@@ -1,5 +1,7 @@
 # Degree-one jet rings: exact recovery cost and a sublinear original-image defect
 
+**Fourth-continuation update:** [Marked-tuple base preservation](marked-tuple-base-preservation.md) upgrades the all-degree quotient surjection below to an isomorphism. The [quadratic normalization theorem](quadratic-normalization-test.md) improves the fixed-degree freeness test to degree two, identifies source and jet freeness, and proves \(|nQ_m|\) free for every \(n\ge4\) on the same very-general tuple. The [uniform residual adjoint calculation](uniform-residual-adjoint-recovery.md) gives the moving-system profile throughout \(0<t\le\sigma_H\), with \(\sigma_H\ge1/2\). No smaller integral CY source volume follows.
+
 Date: 2026-10-29 (UTC). Continuation after the actual full \(U\)-map was proved birational. New deductions below use the same minimum selector, same retained tuple, and full section spaces. They give a degree-by-degree comparison of normalized-ring defects, an exact marked-point recovery profile, and an obstruction to obtaining a new source class by nonnegative adjunction. No uniform source-volume bound is proved.
 
 

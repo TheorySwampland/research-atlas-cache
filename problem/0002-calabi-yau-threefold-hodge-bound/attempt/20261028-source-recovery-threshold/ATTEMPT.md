@@ -1,15 +1,57 @@
-# 源端恢复：双有理点系统的精确代价
+# 源端恢复：实际点系统保留原基点，恢复端点已精确
 
 - **目标：** 沿“潜在无界序列受到约束”路线，推进 strict projective CY 三维簇的统一 Hodge 和上界；优先处理实际最小可动体积的源端恢复代价。
-- **路线：** 核对删点前后的实际字段；对完整 jet 双有理像作射影点平面收缩，并比较其完整环与原源端环。
-- **状态：** 第三批次续算完成。已精确分离已知点条件与残余基点的恢复成本，并控制原第一正规像的逐次环缺口；统一 $V$ 上界及全局目标仍开放。新证明待外部独立数学复核。
-- **一句话结论：** 当前双有理点系统的实际点清理补回 $Nm^3$，使极化体积变为 $V-O(V^{3/4})$；原 $|H|$ 的归一化缺口逐次数受该点系统的残余缺口控制。
+- **路线：** 移动实际标记点组，用单点正性排除新增残余基点；将恢复代价和逐次环缺口精确归约到原完整 $|H|$。
+- **状态：** 第四批次续算完成。已证明残余基点赋值原样保留、精确恢复端点及二次正规化判据；统一 $V$ 上界及全局目标仍开放。新证明经过内部交叉核查，待外部独立数学复核。
+- **一句话结论：** 实际第一 $U$-正规像恰是原第一 $H$-正规像的标记点吹起；残余缺口逐次数相等，清理前恢复端点为 $2/m$、清理后至少为 $1/2$，而清理已经补回主导体积 $Nm^3$。
 
 ## 任务与来源
 
 题目为本目录所属的 [problem.md](../../problem.md)。本尝试只修改自己的目录。参考仓库固定于 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`；初始工作仓库为 `ACACIA0047/research-cache@00a653727ca9a942994dd60e4f560813fb56fb67`。开始日期为用户时区的 2026-10-28。
 
 已阅读两个 Hodge 单元的入口、相关历史与当前交接，精读用户指定的三份原始证明及其相关后续。旧交接中的配额暂停属于此前批次；本轮用户明确指定在本仓库新建尝试并继续。
+
+## 第四批次：残余基点原样保留，源端恢复端点确定
+
+续算日期：2026-10-29（UTC）；承接 [93e3eafae7b0](https://github.com/ACACIA0047/research-cache/commit/93e3eafae7b0b9da6469a7f53e4341e388274b61)。继续使用同一个实际最小选择子、$m\ge51$、reserve-21 点数与完整 $U=H^0(Q_m)$；所有 nonfibred smooth-flop 和采用输入的范围不变。
+
+**新增残余基点已排除。** 在固定的原 $|H|$ 基点解消上，移动标记点的关联空间具有如下约束：任何新增基点分支只能依赖一个标记点，而且两端都支配源端。两端因而可同时落在单点 Seshadri 好集合；不要求二者独立。已有 $\epsilon(H;x)\ge V^{1/3}/3>m+5$，配合两点吹起上的 nef 凸组合与 Kawamata–Viehweg 消失，分离该标记点的 $m$ 阶消失条件和另一端的点值，产生矛盾。
+
+所以在固定原基点主化之后，没有新增曲线、额外点或无限近条件。准确说，源端残余基理想与原 $|H|$ 基理想的**整闭包和所有除子赋值相同**，不声称未经整闭包的理想必然相等。两层 jets 与连通纤维进一步给
+
+$$Y_U\simeq\operatorname{Bl}_{\mathcal P}Y_H,\qquad
+\delta_{\rm res}=V-d_H.$$
+
+这里 $Y_H$ 是原第一正规像，仍不能自动视为 crepant CY。完整证明见 [marked-tuple-base-preservation.md](work/marked-tuple-base-preservation.md)。
+
+**环缺口与自由性已精确归约。** 对每个 $n\ge1$，上一批次的满射加强为同构
+
+$$\boxed{S_{m,n}/B_{U,n}\simeq R_{H,n}/B_{H,n}.}$$
+
+Kawamata 的一般成员 lc 定理，加上阈值大于 $3/2$ 时的一般成员光滑性和 Reider 的奇偶性排除，给出
+
+$$\boxed{B_{U,2}=S_{m,2}\ \Longleftrightarrow\
+B_{H,2}=R_{H,2}\ \Longleftrightarrow\ |H|\text{ 自由}
+\ \Longleftrightarrow\ |Q_m|\text{ 自由}.}$$
+
+这是二次**正规化空间**的检验，不是要求原乘法映射满射。目前未证明该二次缺口为零。对同一个非常一般点组，还证明 $|nQ_m|$ 与 $|nH|$ 对每个 $n\ge1$ 同时自由；因此实际 $|nQ_m|$ 对所有 $n\ge4$ 自由。这里先在原 CY 上使用 Liu，再由新证明转移。见 [quadratic-normalization-test.md](work/quadratic-normalization-test.md)。
+
+**恢复成本不再含未知的新增残余项。** 原系统的 lc 基点约束给 $\sigma_H\ge1/2$，于是
+
+$$\boxed{\sigma_{\rm res}=\sigma_H\ge\tfrac12,\qquad
+\sigma_U=\tfrac2m,\qquad
+\operatorname{vol}(K_W+tM)=t^3V-N\max\{tm-2,0\}^3\ (0<t\le\tfrac12).}$$
+
+还有完整环等式 $R(W,M+2K_W)=R(T,Q_{m-4})$；卸除标记平面后，两次 canonical correction 恢复的正是 $R(X,H)$。一阶残余伴随缺陷现在准确为零，两层标记 adjoint jets 全部提升。
+
+记 $\Delta=V-d_H$、$\eta=M_H^2K_Z$，其中 $Z\to X$ 是固定原基点解消。Riemann–Roch 与消失给所有 $n\ge1$ 的伴随缺陷
+
+$$\delta_n=\frac{n^3-n}{6}\Delta-\frac{n^2-n}{4}\eta,\qquad
+\eta\in2\mathbf Z_{\ge0},\quad \eta\le2\Delta<52V^{3/4}.$$
+
+伴随缺陷与正规化环缺陷仍是不同对象。完整证明和独立的六阶余量阈值论证见 [uniform-residual-adjoint-recovery.md](work/uniform-residual-adjoint-recovery.md)。[算术证书](script/check_residual_geometry.py) 验证全部 $m\ge51$ 的余量及精确多项式恒等式；[输出](output/residual-geometry-check.json) 通过，几何论证未被机器形式化。
+
+**剩余目标：** 原 $|H|$ 的基点／正规化缺口仍可能非零。即使消除它，标记点吹下仍补回 $Nm^3$，源端完整类仍是 $H$、体积仍是 $V$。本批次没有得到旧 quartic MMP 的 $\tau$ 下界、亚线性整源端竞争类或全局有界性。
 
 ## 第三批次：degree-one 的实际源端恢复
 
@@ -91,7 +133,7 @@ $$Q_m^3=V-Nm^3<26m^3<Nm^3.$$
 
 本轮交叉检查了伴随赋值是否出现在实际主化模型上、源端素除子的原子性排除、标记平面的保持、首次出现的基点阶数及后续有效扣除的符号。[精确算术脚本](script/check_marked_companion_budget.py) 用平移后的多项式非负系数验证全部 $m\ge51$ 的常数，结果见 [marked-companion-check.json](output/marked-companion-check.json)。几何证明未被机器形式化。
 
-第三批次已完成 degree-one 字段衔接、实际点清理及环缺口比较。下一步应控制残余环在第 $4$ 次的差额或其几何来源，同时识别一个真正不同于 $pH$ 的整 big 源端类；仅继续已知点清理或非负 adjunction 不会给出亚线性源端体积。较早点数的旧 proper 字段另需自己的完整预算，不能借用已被排除的新 quartic 分支。原 [有限置换检查](script/check_quartic_inertia.py) 和 [历史障碍](work/recovery-barriers.md) 作为前一批次记录保留。
+第四批次已把新增残余基点排除，并把环缺口精确归约到原第一 $H$-正规像。下一步应控制原二次正规化缺口或其原基点几何，同时识别一个真正不同于 $pH$ 的整 big 源端类；仅继续标记点清理或非负 adjunction 不会给出亚线性源端体积。较早点数的旧 proper 字段另需自己的完整预算，不能借用已被排除的新 quartic 分支。原 [有限置换检查](script/check_quartic_inertia.py) 和 [历史障碍](work/recovery-barriers.md) 作为历史记录保留。
 
 ## 目前不能声称的结论
 
