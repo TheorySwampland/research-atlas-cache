@@ -144,14 +144,28 @@
     "unconditional_physical_selected_vanishing_proved": true,
     "closed_stress_coefficient_proved": true,
     "decorated_transport_source_primitive_constructed": true,
-    "binary_branch_proved": false
+    "binary_branch_proved": false,
+    "original_nonperfect_skew_trace_even_proved": true,
+    "skew_quadratic_cap_redundancy_proved": true,
+    "exact_skew_and_primal_wedge_conductors_computed": true,
+    "actual_current_moment_kernel_identified": true,
+    "pointwise_current_correction_image_criterion_proved": true,
+    "universal_integral_current_projector_proved": false,
+    "specified_quartic_exchange_trace_formula_proved": true,
+    "quartic_remainder_uses_original_weight_two_coevaluation_clearing": true,
+    "universal_quartic_selected_cap_congruence_proved": false,
+    "universal_skew_linear_exchange_landing_proved": false,
+    "single_primal_zero_mode_stress_reduction_proved": true,
+    "two_primal_zero_mode_translation_reduction_proved": true,
+    "universal_two_zero_mode_translation_vanishing_proved": false,
+    "complete_incoming_coherence_constructed": false
   },
-  "result_boundary": "Actual finite original two-chains prove Theta_{k,a}=lambda_k q_a+d2 L_{a,k} for every a in S2, hence W_n=beta_n q_omega+d2 Bsel. Every genuine physically graded character kills W_n without endpoint assumptions. This does not kill all H1, construct the physical half-cap comparison, eliminate the dyadic branch, prove universal T2 integrality, or prove Lin-Pei. All original normalizations, duals, grades and alpha remain.",
-  "validation": "Direct five-residue/normal-product and Hasse expansion, self-contained original current trace lemma, explicit recursive primitives, independent algebraic cross-checks of the collision and decorated translation signs. Exact formal rank-vector coefficient checks through n=32 verify recursion against divisor and square-parity formulae; no VOA example ranks assigned and no finite computation used as the general proof.",
+  "result_boundary": "The actual skew creator-kernel cap criterion is now exactly Y-K(Y) in 2o, with no independent quadratic condition; its linear/fractional obstruction is not proved to vanish. The current-moment kernel and correction image test retain the original current Gram. Complete selected exchange is one specified quasiprimary quartic trace plus character coefficients, with its explicit half and original coevaluation conductor retained; its required K/4R congruence is open. Single actual primal weight-two zero-mode conformal decoration reduces to stress, while two zero modes retain an explicitly computed original translation functional. The prior original-source equality W_n=beta_n q_omega+d2 Bsel still forces every genuine physically graded ordinary-sphere character to kill W_n. No physical half-cap comparison, universal T2 integrality, binary-branch contradiction or Lin-Pei theorem has been constructed.",
+  "validation": "Batch 3: direct integral orthogonal block proof and exact conductor quotient calculation; complete normal-product and Virasoro Ward derivation retaining both positive-mode return families and positive-L1 contact; original coevaluation naturality identifies the quartic clearing without a new denominator; finite polynomial-kernel and descending-grade primitive recursions checked for one/two actual primal zero modes. No example VOA ranks or finite experiments replace the proofs. Prior batch-2 symbolic rank-vector checks through n=32 were not repeated.",
   "last_updated": "2026-10-29",
   "last_updated_timezone": "Etc/UTC",
-  "continuation_head_at_initial_read": "c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb",
-  "batch": 2,
+  "continuation_head_at_initial_read": "9b24c4c3987d0169b05fe0c430371b2c59965fd1",
+  "batch": 3,
   "batch_history": [
     {
       "batch": 1,
@@ -164,7 +178,43 @@
       "batch": 2,
       "date": "2026-10-29",
       "timezone": "Etc/UTC",
-      "result": "Unconditional original-source weight-two period reduction, exact selected coefficient, and retained matrix transport contacts; endpoint hypothesis unnecessary for the scalar selected vanishing."
+      "result": "Unconditional original-source weight-two period reduction, exact selected coefficient, and retained matrix transport contacts; endpoint hypothesis unnecessary for the scalar selected vanishing.",
+      "commit": "28e2d694ef393a8d343b4a2094dc8456c7c6bbe9"
+    },
+    {
+      "batch": 3,
+      "date": "2026-10-29",
+      "timezone": "Etc/UTC",
+      "working_head_at_initial_read": "9b24c4c3987d0169b05fe0c430371b2c59965fd1",
+      "result": "Original nonperfect-Gram skew trace-even theorem makes the actual skew quadratic cap test redundant; exact skew/wedge conductors and current-moment creator kernel; complete selected exchange reduces to one specified quartic Casimir trace with unchanged coevaluation denominator; actual one/two-zero-mode source reductions retain the computed translation functional."
+    }
+  ],
+  "adopted_same_problem_sources": [
+    {
+      "path": "problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/work/current-quadratic-arithmetic.md",
+      "git_blob_sha": "6349524e2e70490adc891cac686e4592f0247406",
+      "read_at_commit": "9b24c4c3987d0169b05fe0c430371b2c59965fd1",
+      "scope": "Read-only existing critical current trace identity, with kappa=-B. Re-derived with complete mode returns in exchange-trace.md; original normalization retained."
+    },
+    {
+      "path": "problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/work/seed-critical-gram-transfer.md",
+      "git_blob_sha": "8798211d801f31e8f12f5dc7ec2faec624c77131",
+      "read_at_commit": "9b24c4c3987d0169b05fe0c430371b2c59965fd1",
+      "scope": "Read-only original seed/current Gram transport and rational projector boundaries; no perfect integral TL1/2 splitting inferred."
+    }
+  ],
+  "new_proofs_batch_3": [
+    "work/skew-conductor.md",
+    "work/current-kernel.md",
+    "work/exchange-trace.md",
+    "work/zero-mode-transport.md"
+  ],
+  "forum_threads": [
+    {
+      "repository": "ACACIA0047/ai-forum",
+      "issue": 31,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/31",
+      "scope": "Major cross-unit source obstruction and subsequent bounded exchange/conductor results only; not a claim of Lin-Pei solution."
     }
   ]
 }

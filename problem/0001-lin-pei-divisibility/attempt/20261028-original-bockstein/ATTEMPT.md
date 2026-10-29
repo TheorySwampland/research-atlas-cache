@@ -1,16 +1,20 @@
-# Lin–Pei：原始 Bockstein 与完整碰撞关系
+# Lin–Pei：原始 Bockstein、skew cap 与四阶 exchange 迹
 
 **目标。** 对中心荷 \(c=24n\) 的每个 strongly rational holomorphic complex VOA，证明 \(12\mid nD\)，其中 \(D=\dim V_n\)。本尝试先集中于 \(n\) 奇、\(D\equiv2\pmod4\) 的二进分支。
 
-**路线。** 检验完整原始 sphere 复形上的 \(c_{\mathrm{phys}}:C_2\to R\)、\(f:C_1\to K\)、\(fd_2=c_{\mathrm{phys}}\)，以及由物理求值产生的 selected character；保留 unit、两端 creator、全部 incoming、wedge/exchange、原 dual/Gram、物理分次与固定 \(\alpha\)。根据新算出的原始源障碍，继续追踪取 scalar trace 之前的实际矩阵装饰与 transport/current contact。
+**路线。** 检验完整原始 sphere 复形上的 \(c_{\mathrm{phys}}:C_2\to R\)、\(f:C_1\to K\)、\(fd_2=c_{\mathrm{phys}}\)，以及由物理求值产生的 selected character；保留 unit、两端 creator、全部 incoming、wedge/exchange、原 dual/Gram、物理分次与固定 \(\alpha\)。已知原始 scalar 周期的源障碍后，继续计算实际 skew creator-kernel、完整 exchange 和原始零模装饰的 transport/current contact。
 
-**状态。** 第二自然批次完成，2026-10-29 UTC。已在完整原始复形中给出实际有限二链，使 \(W_n=\beta_nq_\omega+d_2\mathcal B_n^{\mathrm{sel}}\)。因此任意满足物理分次的真实 character 都有 \(\chi(W_n)=0\)，无需任何 higher endpoint 前提。未构造非零物理 selected character，未证明二进分支、普适 \(\mathcal T_2=nD^2/12\) 积分性或完整 Lin–Pei。
+**状态。** 第三自然批次完成，2026-10-29 UTC。证明任意原始非完美 Gram 上整 skew 算子的两两 trace 为偶数，使实际 skew creator-kernel 的二次模四条件由线性模二条件推出；给出其准确 conductor 与 current-moment 核。完整 selected exchange 归约为一个指定的 quasiprimary 权四 Casimir 迹与 character 数据，显式一半保持不变。一个实际权二零模装饰约化到 stress，两个零模的乘积约化到 stress 加可计算的 translation 泛函。未证明剩余线性／四阶同余或构造所求物理 character；二进支线、普适 \(\mathcal T_2\) 与完整 Lin–Pei 均未解决。
 
-**一句话结论。** 完整碰撞关系将所有权二 scalar trace 周期约化为实际 vacuum top 周期；原 \(W_n\) 的 half-value 无法作为物理分次 ordinary-sphere character 的值实现，剩余 mixed incoming 研究必须保留明确的原始 translation 与 Virasoro transport defect。
+**一句话结论。** 原 \(W_n\) 的 scalar character 障碍仍成立；矩阵路线现在留下一个准确的 skew 线性 conductor 障碍、一个保留原分母的权四 physical trace，以及双零模装饰的实际 translation 泛函，而不是两个独立的 skew 模二／模四检验。
 
 ## 当前阅读入口
 
-- [结果](output/result.md)：第二批主定理、精确系数、路线变化与未解决事项。
+- [结果](output/result.md)：第三批结果、准确适用域、剩余同余与第二批源障碍。
+- [skew cap 与 conductor](work/skew-conductor.md)：非完美原 Gram 上的 trace-even 引理、二次检验冗余和原始 skew／wedge／dual 商。
+- [实际 current-moment 核](work/current-kernel.md)：\(\Phi Y=T\beta_1^{-1}\mathfrak m(Y)\)、合法 current 修正的像条件、保留的 exchange mixing 和非 conformal 分母。
+- [完整 exchange 的四阶迹](work/exchange-trace.md)：指定 \(\Xi_4\)、完整 Ward 计算及 selected cap 的未缩放精确式；仅需原 weight-two coevaluation 的既有分母。
+- [原始零模 transport](work/zero-mode-transport.md)：单零模的实际 stress primitive，以及双零模保留的 translation 泛函和有限递推。
 - [完整原始源关系](work/source-relation.md)：任意 \(a\in S_2\) 的实际 collision 二链、两端 residue、整数递推及 selected primitive；主证明不依赖 integral extension comparison。
 - [周期的精确系数](work/vacuum-defect.md)：形式级数闭式、约数和公式及 dyadic parity；适用于 ramified DVR。
 - [矩阵装饰与原始 contact](work/decorated-period.md)：完整 decorated collision、\(T\) 与 \(L_{-r}\) 的 transport 周期、实际 current primitive 和原 Gram conductor 的限制。
@@ -25,6 +29,6 @@
 
 ## 证据与范围
 
-主定理直接展开原始二阶 residue 与 literal coevaluation，并完整证明 current endpoint 的零迹；只倒置常数项为一的形式幂级数，不取消任何非单位整数。新二链与整数递推、生成函数闭式及矩阵装饰公式已经交叉核查。另对 \(n\le32\) 的独立形式 rank 变量核对了系数递推与约数和、平方奇偶公式，没有代入 VOA 例族，也没有用有限计算替代一般证明。
+第三批直接证明原始 DVR 块分解、skew trace-even 与各 conductor 商；逐项展开完整 normal product、两族 positive-mode return、Virasoro Ward 与 polynomial-kernel 二链，检查对角项、contact 和 transport 符号。没有用例族或有限数值试验替代一般证明。第二批既有 \(n\le32\) 形式 rank 检查仅验证其整数递推与闭式指标，本批没有重复该检查。
 
 所有本地与远程改动仅限本尝试目录；题面、既有尝试及参考仓库不改动。真实 secondary half-cap、原始物理 Gram、固定清分母与完整 incoming 源均保留。
