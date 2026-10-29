@@ -1,0 +1,98 @@
+{
+  "scope": "Finite cycle calculation only; geometric hypotheses are proved in the accompanying note.",
+  "permutations_checked": 24,
+  "bound": "pushforward(reduced source normal-closure branch) <= 2 pushforward(original ramification) = 8 Delta",
+  "rows": [
+    {
+      "cycle_type": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "inertia_order": 1,
+      "source_closure_inertia_orders": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "reduced_source_branch_push": 0,
+      "original_ramification_push": 0,
+      "normalized_Delta_coefficient": "0",
+      "eight_Delta_coefficient": "0",
+      "permutation_count": 1
+    },
+    {
+      "cycle_type": [
+        2,
+        1,
+        1
+      ],
+      "inertia_order": 2,
+      "source_closure_inertia_orders": [
+        1,
+        2,
+        2
+      ],
+      "reduced_source_branch_push": 2,
+      "original_ramification_push": 1,
+      "normalized_Delta_coefficient": "1/4",
+      "eight_Delta_coefficient": "2",
+      "permutation_count": 6
+    },
+    {
+      "cycle_type": [
+        2,
+        2
+      ],
+      "inertia_order": 2,
+      "source_closure_inertia_orders": [
+        1,
+        1
+      ],
+      "reduced_source_branch_push": 0,
+      "original_ramification_push": 2,
+      "normalized_Delta_coefficient": "1/2",
+      "eight_Delta_coefficient": "4",
+      "permutation_count": 3
+    },
+    {
+      "cycle_type": [
+        3,
+        1
+      ],
+      "inertia_order": 3,
+      "source_closure_inertia_orders": [
+        1,
+        3
+      ],
+      "reduced_source_branch_push": 1,
+      "original_ramification_push": 2,
+      "normalized_Delta_coefficient": "1/2",
+      "eight_Delta_coefficient": "4",
+      "permutation_count": 8
+    },
+    {
+      "cycle_type": [
+        4
+      ],
+      "inertia_order": 4,
+      "source_closure_inertia_orders": [
+        1
+      ],
+      "reduced_source_branch_push": 0,
+      "original_ramification_push": 3,
+      "normalized_Delta_coefficient": "3/4",
+      "eight_Delta_coefficient": "6",
+      "permutation_count": 6
+    }
+  ],
+  "constant_checks": {
+    "source_branch_recovery": 45920,
+    "visible_source_branch_degree": 130,
+    "chern_volume_threshold": 531441,
+    "hodge_volume_threshold": 796594176,
+    "hodge_sum_constant": 36243581184
+  }
+}

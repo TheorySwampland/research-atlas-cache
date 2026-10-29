@@ -1,0 +1,68 @@
+# 来源、版本和证据地位
+
+参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
+
+## 使用原则
+
+用户要求的三份证明均已全文精读；历史总结果与大型 continuation 只对本路线相关内容定向阅读。第二单元的当前交接、源端恢复相关后续和已清理的 ordinary point planes 已纳入本轮起点。
+
+`input/README.md` 允许采用的三个 openai/math 指定版本稿件是本项目的明确输入。其他内部证明保留各自“待独立数学复核”的研究状态。本轮假设审核并不声称独立认证全部历史研究，也不把这些内部结果改称为已发表定理。新推导在 `work/` 中给出完整论证。
+
+旧交接的配额暂停由本轮明确的新任务恢复；它不限制当前用户要求的新尝试。工作仓库原有 `20261027-mixed-k3-budget/ATTEMPT.md` 已只读查看，用于确认并行目录边界；其中的不同 K3 路线不作为本轮新证明的输入。
+
+## 参考仓库证明链
+
+| 固定版本文件 | 在本轮中的作用 |
+| --- | --- |
+| [calabi-yau-threefold-hodge-bounds/ENTRY.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/ENTRY.md) | 研究目标与范围 |
+| [calabi-yau-threefold-hodge-bounds/input/README.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/input/README.md) | 已采用输入的权威地位 |
+| [calabi-yau-threefold-hodge-bounds/work/continuation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/continuation.md) | 历史与交接；只取与本路线有关内容 |
+| [calabi-yau-threefold-hodge-bounds/output/result.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/output/result.md) | 历史总结果；定向阅读相关部分 |
+| [calabi-yau-threefold-hodge-bounds/work/movable-volume-saturation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/movable-volume-saturation.md) | 完整最小体积定义与 smooth flop 实现 |
+| [calabi-yau-threefold-hodge-bounds/work/section-preserving-volume-replacement.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/section-preserving-volume-replacement.md) | 最小选择子与完整截面空间 |
+| [calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md) | 混合交数与 covering-curve 输入 |
+| [calabi-yau-threefold-hodge-bounds/work/minimum-selector-surface-projection-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-surface-projection-bound.md) | 六截面 surface-image 的 Hodge 有界分支 |
+| [calabi-yau-threefold-hodge-bounds/work/small-wall-nef-trace-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/small-wall-nef-trace-production.md) | nef 实现与谱的前提 |
+| [calabi-yau-threefold-hodge-bounds-2/ENTRY.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/ENTRY.md) | 第二单元目标与资源边界 |
+| [calabi-yau-threefold-hodge-bounds-2/input/README.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/input/README.md) | 三个指定稿件作为采用输入 |
+| [calabi-yau-threefold-hodge-bounds-2/work/continuation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/continuation.md) | 当前交接 |
+| [calabi-yau-threefold-hodge-bounds-2/output/result.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/output/result.md) | 当前结果总览 |
+| [calabi-yau-threefold-hodge-bounds-2/work/quota-frontier-route.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/quota-frontier-route.md) | 已完成的相邻 adjoint 前沿 |
+| [calabi-yau-threefold-hodge-bounds-2/work/residual-source-route.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/residual-source-route.md) | 此前源端转移批次 |
+| [calabi-yau-threefold-hodge-bounds-2/work/iterated-degree-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/iterated-degree-production.md) | 用户指定：小 cube 不能重置的完整证明 |
+| [calabi-yau-threefold-hodge-bounds-2/work/crepant-volume-recovery.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/crepant-volume-recovery.md) | 用户指定：精确源端 trace 与临界恢复 |
+| [calabi-yau-threefold-hodge-bounds-2/work/normal-closure-source-transfer.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-source-transfer.md) | 用户指定：实际 norm 源端除子与 tau |
+| [calabi-yau-threefold-hodge-bounds-2/work/minimum-degree-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/minimum-degree-production.md) | 最小选择子实际低 degree 映射 |
+| [calabi-yau-threefold-hodge-bounds-2/work/normal-selector-feedback.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-selector-feedback.md) | Chern 次线性估计 |
+| [calabi-yau-threefold-hodge-bounds-2/work/selector-volume-deficit.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/selector-volume-deficit.md) | 实际 jet 点数与局部正性 |
+| [calabi-yau-threefold-hodge-bounds-2/work/positive-hodge-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/positive-hodge-production.md) | 完整 Hodge 和的次线性估计 |
+| [calabi-yau-threefold-hodge-bounds-2/work/nef-model-hodge-transfer.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/nef-model-hodge-transfer.md) | 小 ample 模型与源端 Picard 转移 |
+| [calabi-yau-threefold-hodge-bounds-2/work/small-model-chern-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/small-model-chern-bound.md) | 小 ample 模型上的 Euler–Chern 比较 |
+| [calabi-yau-threefold-hodge-bounds-2/work/ruled-height-repair.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/ruled-height-repair.md) | 实际 quartic 全局分歧预算与 5740 常数 |
+| [calabi-yau-threefold-hodge-bounds-2/work/orbifold-tensor-descent.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/orbifold-tensor-descent.md) | 实际源端 B 的 bigness 与 lct 体积比较 |
+| [calabi-yau-threefold-hodge-bounds-2/work/normal-closure-local-constraint.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-local-constraint.md) | finite-smooth 区域的 lct 下界 |
+| [calabi-yau-threefold-hodge-bounds-2/work/normal-closure-branch-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-branch-production.md) | 实际分歧、惯性与坏中心定位 |
+| [calabi-yau-threefold-hodge-bounds-2/work/normal-closure-canonical-representation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-canonical-representation.md) | 四源形式与群表示的实际范围 |
+| [calabi-yau-threefold-hodge-bounds-2/work/normal-closure-volume.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-volume.md) | 普通 bounded-degree closure 不足的历史限制 |
+| [calabi-yau-threefold-hodge-bounds-2/work/quotient-mmp-volume-transfer.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/quotient-mmp-volume-transfer.md) | 固定源反例及其准确适用边界 |
+| [calabi-yau-threefold-hodge-bounds-2/work/transfer-threshold-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/transfer-threshold-production.md) | 已产生的 point-plane cleanup |
+| [calabi-yau-threefold-hodge-bounds-2/work/quartic-threshold-ray.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/quartic-threshold-ray.md) | cleanup 几何与剩余曲线阈值 |
+| [calabi-yau-threefold-hodge-bounds-2/work/transition-denominator-repair.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/transition-denominator-repair.md) | 先前 integral-Weil 提取，区别新 Corollary 1.4 使用 |
+| [calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md) | 实际 source-prime 单独 crepant 操作 |
+
+## 已发表与原始文献
+
+| 来源 | 精确使用 |
+| --- | --- |
+| [Caucher Birkar — Geometry of polarised varieties](https://www.numdam.org/item/10.1007/s10240-022-00136-w.pdf) | Corollary 1.4, printed p. 51; proof p. 88 in published version；Uniform birational multiple for every big integral divisor on (X,0); independent of branch lct |
+| [Mircea Mustata — IMPANGA lecture notes on log canonical thresholds](https://www.impan.pl/~pragacz/mustata1.pdf) | Property 1.18, p. 11；Local lct at least reciprocal ordinary multiplicity |
+| [Janos Kollar — Flops](https://doi.org/10.1017/S0027763000001240) | Theorems 2.4 and 3.5；Smooth Cartier flop and effective directed termination |
+| [Ein, Lazarsfeld, Mustata, Nakamaye, Popa — Asymptotic invariants of base loci](https://www.numdam.org/item/10.5802/aif.2225.pdf) | Theorem A/B; nef-big case；Zero asymptotic valuation of nef-big divisors |
+| [Ein, Kuchle, Lazarsfeld — Local positivity of ample line bundles](https://www.math.stonybrook.edu/~roblaz/Reprints/Ein.Kuchle.Laz.LPALB.pdf) | Theorem 3.1；Inherited local positivity input; original theorem checked |
+| [Oliver Kuchle — Multiple point Seshadri constants and the dimension of adjoint linear series](https://www.numdam.org/article/AIF_1996__46_1_63_0.pdf) | Theorem 1.1；Finite-multipoint inherited positivity input |
+| [Osamu Fujino — Effective base point free theorem for log canonical pairs—Kollar type theorem](https://www.math.kyoto-u.ac.jp/~fujino/effective-final.pdf) | Theorem 1.1 and Remark 1.2；Inherited uniform 1536 multiple |
+
+Birkar 的新使用是 Corollary 1.4 对 **原 CY 上任意整 big 除子** 的结论，不是误将 Theorem 1.1 的 nef 假设删除。令 CY 边界为零、辅助伪有效除子为零，统一整数仅依维数；它不依赖分歧阈值。这一点使新源端构造的指数计算保持显式。
+
+所有对源端体积的比较都涉及实际完整线性系；只在证明里比较其解消上的子系列，未将子系列的小 moving cube 当成新 CY 最小体积。
+

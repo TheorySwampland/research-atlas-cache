@@ -1,0 +1,307 @@
+{
+  "reference_repository": "ACACIA0047/calabi-yau-threefold",
+  "reference_commit": "535f63be490220aa2c32d32dcb444323f30d7892",
+  "working_repository": "ACACIA0047/research-cache",
+  "working_initial_commit": "00a653727ca9a942994dd60e4f560813fb56fb67",
+  "attempt": "problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold",
+  "user_date": "2026-10-28",
+  "reference_files": [
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/ENTRY.md",
+      "role": "研究目标与范围",
+      "blob_sha": "c9ff3ee20a53886d6eb0006434a6ae3d23faa6f1",
+      "size_bytes": 4059,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/ENTRY.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/input/README.md",
+      "role": "已采用输入的权威地位",
+      "blob_sha": "625119df07ad0dd6fa4a74d2ff78ad51dd2e5fb4",
+      "size_bytes": 1842,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/input/README.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/continuation.md",
+      "role": "历史与交接；只取与本路线有关内容",
+      "blob_sha": "b4b4270856fc6accf68301e083921bb65f6027e9",
+      "size_bytes": 1019051,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/continuation.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/output/result.md",
+      "role": "历史总结果；定向阅读相关部分",
+      "blob_sha": "0ff1fb795a1a50dace9221e65a0c6e85bd8702d6",
+      "size_bytes": 1039165,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/output/result.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/movable-volume-saturation.md",
+      "role": "完整最小体积定义与 smooth flop 实现",
+      "blob_sha": "42e27a9f2d26a2eccfe57cecb186000f7cbb38a1",
+      "size_bytes": 13187,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/movable-volume-saturation.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/section-preserving-volume-replacement.md",
+      "role": "最小选择子与完整截面空间",
+      "blob_sha": "8b6fba2ae5812b2f11a049feb595f38b5b1717f5",
+      "size_bytes": 11076,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/section-preserving-volume-replacement.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md",
+      "role": "混合交数与 covering-curve 输入",
+      "blob_sha": "556442f37808004a365b8c11021df71171c326a7",
+      "size_bytes": 13442,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-surface-projection-bound.md",
+      "role": "六截面 surface-image 的 Hodge 有界分支",
+      "blob_sha": "70c23f7347389c4cf2a9ffd8b446fcc0a3379cd8",
+      "size_bytes": 12917,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-surface-projection-bound.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/small-wall-nef-trace-production.md",
+      "role": "nef 实现与谱的前提",
+      "blob_sha": "f5cbba214d7d4171b92bea7359dea031094406c4",
+      "size_bytes": 12574,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/small-wall-nef-trace-production.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/ENTRY.md",
+      "role": "第二单元目标与资源边界",
+      "blob_sha": "a820bec8a97bb011dd35d0c2134b51111b4ffea6",
+      "size_bytes": 4170,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/ENTRY.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/input/README.md",
+      "role": "三个指定稿件作为采用输入",
+      "blob_sha": "2bbe0cf32414a436c347b2673b73e60aa7977168",
+      "size_bytes": 3066,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/input/README.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/continuation.md",
+      "role": "当前交接",
+      "blob_sha": "d7e533297810bf927810d6918bdbb212685f56d6",
+      "size_bytes": 12336,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/continuation.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/output/result.md",
+      "role": "当前结果总览",
+      "blob_sha": "fa8e430b0f544d57b146da986245b0b63035d310",
+      "size_bytes": 10321,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/output/result.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/quota-frontier-route.md",
+      "role": "已完成的相邻 adjoint 前沿",
+      "blob_sha": "b2005e3361900bd8f392e3dc438ccc11a376bf96",
+      "size_bytes": 24536,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/quota-frontier-route.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/residual-source-route.md",
+      "role": "此前源端转移批次",
+      "blob_sha": "3f57f59012a61343554a977e042e44d3fa749448",
+      "size_bytes": 42761,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/residual-source-route.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/iterated-degree-production.md",
+      "role": "用户指定：小 cube 不能重置的完整证明",
+      "blob_sha": "3242f129fb4d3135b4f8d45cff7f9b6923ffd5eb",
+      "size_bytes": 12257,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/iterated-degree-production.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/crepant-volume-recovery.md",
+      "role": "用户指定：精确源端 trace 与临界恢复",
+      "blob_sha": "b0c7eb7b6295d7cb4face280f485306238871d0a",
+      "size_bytes": 15724,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/crepant-volume-recovery.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-source-transfer.md",
+      "role": "用户指定：实际 norm 源端除子与 tau",
+      "blob_sha": "1bebb17005b3fb909e749c3bbcc6211b3ed1ef8f",
+      "size_bytes": 13046,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-source-transfer.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/minimum-degree-production.md",
+      "role": "最小选择子实际低 degree 映射",
+      "blob_sha": "bb8f2373a4bcac77879a4945ac7a35227ef4e87e",
+      "size_bytes": 15040,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/minimum-degree-production.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/normal-selector-feedback.md",
+      "role": "Chern 次线性估计",
+      "blob_sha": "8a122da75fb27cd22c4cbf53e0ce8d64e208a69a",
+      "size_bytes": 14654,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-selector-feedback.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/selector-volume-deficit.md",
+      "role": "实际 jet 点数与局部正性",
+      "blob_sha": "a4f503c0d0c8425834c2f091942f5d83c7f80fc5",
+      "size_bytes": 19132,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/selector-volume-deficit.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/positive-hodge-production.md",
+      "role": "完整 Hodge 和的次线性估计",
+      "blob_sha": "6eb9dc1a72f3b84b182bad9f21b7701b207ef466",
+      "size_bytes": 13704,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/positive-hodge-production.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/nef-model-hodge-transfer.md",
+      "role": "小 ample 模型与源端 Picard 转移",
+      "blob_sha": "68648bc1f9599c44844ca9ae644100f2c6a80545",
+      "size_bytes": 10006,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/nef-model-hodge-transfer.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/small-model-chern-bound.md",
+      "role": "小 ample 模型上的 Euler–Chern 比较",
+      "blob_sha": "2eab749c5d4d65483280ab88f2d89f572a447e46",
+      "size_bytes": 15975,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/small-model-chern-bound.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/ruled-height-repair.md",
+      "role": "实际 quartic 全局分歧预算与 5740 常数",
+      "blob_sha": "56fc3d6e745a75b5561bc7afb1950aea4f4c298f",
+      "size_bytes": 17200,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/ruled-height-repair.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/orbifold-tensor-descent.md",
+      "role": "实际源端 B 的 bigness 与 lct 体积比较",
+      "blob_sha": "32f46697f8423ecbcb381965e49eecc080131562",
+      "size_bytes": 13257,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/orbifold-tensor-descent.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-local-constraint.md",
+      "role": "finite-smooth 区域的 lct 下界",
+      "blob_sha": "ed4f93675b8c59a74b1be91bb91b6732836462a9",
+      "size_bytes": 11452,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-local-constraint.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-branch-production.md",
+      "role": "实际分歧、惯性与坏中心定位",
+      "blob_sha": "406d4b5f7fc69de83ae5ac1b162282d41116c8f5",
+      "size_bytes": 15714,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-branch-production.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-canonical-representation.md",
+      "role": "四源形式与群表示的实际范围",
+      "blob_sha": "81b180f09aa5609ba1e868f2e835cbf588335dd4",
+      "size_bytes": 14364,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-canonical-representation.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-volume.md",
+      "role": "普通 bounded-degree closure 不足的历史限制",
+      "blob_sha": "aff6b7a942d34d80d8633b841eeceac4cb08382d",
+      "size_bytes": 19079,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/normal-closure-volume.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/quotient-mmp-volume-transfer.md",
+      "role": "固定源反例及其准确适用边界",
+      "blob_sha": "0111958bc42e4d3682ddced332e7d1684a549bf7",
+      "size_bytes": 8504,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/quotient-mmp-volume-transfer.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/transfer-threshold-production.md",
+      "role": "已产生的 point-plane cleanup",
+      "blob_sha": "43c3792ecd0c8724cbca315c5f850b1a4f532769",
+      "size_bytes": 11930,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/transfer-threshold-production.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/quartic-threshold-ray.md",
+      "role": "cleanup 几何与剩余曲线阈值",
+      "blob_sha": "30d0c611dd54ac9483337a9307f38b8ff65eb363",
+      "size_bytes": 15827,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/quartic-threshold-ray.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/transition-denominator-repair.md",
+      "role": "先前 integral-Weil 提取，区别新 Corollary 1.4 使用",
+      "blob_sha": "7d328df24a4f533ad3154eb91e0d1a5fd47b4e8c",
+      "size_bytes": 9788,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/transition-denominator-repair.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md",
+      "role": "实际 source-prime 单独 crepant 操作",
+      "blob_sha": "177b2515c148194d916b88cf4e8cce7a68ae4a51",
+      "size_bytes": 9665,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/source-prime-volume-descent.md"
+    }
+  ],
+  "published_sources": [
+    {
+      "author": "Caucher Birkar",
+      "title": "Geometry of polarised varieties",
+      "locator": "Corollary 1.4, printed p. 51; proof p. 88 in published version",
+      "url": "https://www.numdam.org/item/10.1007/s10240-022-00136-w.pdf",
+      "role": "Uniform birational multiple for every big integral divisor on (X,0); independent of branch lct"
+    },
+    {
+      "author": "Mircea Mustata",
+      "title": "IMPANGA lecture notes on log canonical thresholds",
+      "locator": "Property 1.18, p. 11",
+      "url": "https://www.impan.pl/~pragacz/mustata1.pdf",
+      "role": "Local lct at least reciprocal ordinary multiplicity"
+    },
+    {
+      "author": "Janos Kollar",
+      "title": "Flops",
+      "locator": "Theorems 2.4 and 3.5",
+      "url": "https://doi.org/10.1017/S0027763000001240",
+      "role": "Smooth Cartier flop and effective directed termination"
+    },
+    {
+      "author": "Ein, Lazarsfeld, Mustata, Nakamaye, Popa",
+      "title": "Asymptotic invariants of base loci",
+      "locator": "Theorem A/B; nef-big case",
+      "url": "https://www.numdam.org/item/10.5802/aif.2225.pdf",
+      "role": "Zero asymptotic valuation of nef-big divisors"
+    },
+    {
+      "author": "Ein, Kuchle, Lazarsfeld",
+      "title": "Local positivity of ample line bundles",
+      "locator": "Theorem 3.1",
+      "url": "https://www.math.stonybrook.edu/~roblaz/Reprints/Ein.Kuchle.Laz.LPALB.pdf",
+      "role": "Inherited local positivity input; original theorem checked"
+    },
+    {
+      "author": "Oliver Kuchle",
+      "title": "Multiple point Seshadri constants and the dimension of adjoint linear series",
+      "locator": "Theorem 1.1",
+      "url": "https://www.numdam.org/article/AIF_1996__46_1_63_0.pdf",
+      "role": "Finite-multipoint inherited positivity input"
+    },
+    {
+      "author": "Osamu Fujino",
+      "title": "Effective base point free theorem for log canonical pairs—Kollar type theorem",
+      "locator": "Theorem 1.1 and Remark 1.2",
+      "url": "https://www.math.kyoto-u.ac.jp/~fujino/effective-final.pdf",
+      "role": "Inherited uniform 1536 multiple"
+    }
+  ],
+  "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness."
+}
