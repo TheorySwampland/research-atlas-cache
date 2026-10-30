@@ -4,6 +4,8 @@ Date: 2026-10-29. Third batch of the same attempt. Status: a proved bounded-fibr
 
 The key change from the preceding K3 collar is that a relative reducer need not preserve an absolute splitting or keep an ample class near the fibre ray. Instead, it places that class in a fixed rational cone with lineality equal to the base-pullback space. A bound on the Chern restriction to that space makes the cone usable in a shifted integer antichain argument. Thus the absolute lift cocycle need not be bounded in this sector.
 
+**Fourth-batch continuation.** [kernel-translation.md](kernel-translation.md) handles the additional kernel of every abelian surface fibration over a curve by actual regular translations. [elliptic-kernel.md](elliptic-kernel.md) treats an extra elliptic kernel by a proved semiample class on its surface base and an actual abelian surface pencil. Together they remove hypothesis (1.1) from the finite-sector conclusion for every nontrivial fibration of a strict CY3. The theorem and proof below retain their original, useful kernel-equality scope.
+
 ## 1. Geometric hypotheses and statement
 
 Let \(f:Y\to B\) be a projective contraction, where \(Y\) is a smooth strict projective Calabi–Yau threefold and \(0<\dim B<3\). Write

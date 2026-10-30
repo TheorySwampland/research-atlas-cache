@@ -10,15 +10,17 @@ Here \(\phi^*H\) means strict transform. Markings may be replaced, and \(T\) nee
 
 ## Route
 
-Construct actual members using generic Du Val elephants and the base divisor on a common resolution; compare their valuative cost with the virtual first moment through directed complete-local refinements; count finite wall sectors; and select markings by finite integer descent, rational movable sectors and actual fibration geometry. The second batch makes these selectors quantitative in rank two and extends the K3 fibration mechanism to infinite virtually regular symmetry.
+Construct actual members using generic Du Val elephants and the base divisor on a common resolution; compare their valuative cost with the virtual first moment through directed complete-local refinements; count finite wall sectors; and select markings by finite integer descent, rational movable sectors and actual fibration geometry. The fourth batch uses regular translations and an actual change of fibration to remove the numerical-kernel obstruction from bounded-base-Chern selection.
 
 ## Status
 
-Third completed research batch: **progress; the unrestricted fixed-seed positive lower bound remains open**. The reference remains pinned to [535f63b](https://github.com/ACACIA0047/calabi-yau-threefold/commit/535f63be490220aa2c32d32dcb444323f30d7892). The preceding batches were published as [2fcae42](https://github.com/ACACIA0047/research-cache/commit/2fcae4258981f94fc159d2ffd72abbb17e84b320) and [9b24c4c](https://github.com/ACACIA0047/research-cache/commit/9b24c4c3987d0169b05fe0c430371b2c59965fd1); the third intake found the working head still at the latter commit and the reference unchanged. The original problem, current handoff, four requested proofs and relevant earlier attempt were read before the first batch. This continuation develops the nonregular relative symmetry and absolute-selection interface. Only this same attempt directory is changed.
+Fourth completed research batch: **progress; the unrestricted fixed-seed positive lower bound remains open**. The preceding batches were published as [2fcae42](https://github.com/ACACIA0047/research-cache/commit/2fcae4258981f94fc159d2ffd72abbb17e84b320), [9b24c4c](https://github.com/ACACIA0047/research-cache/commit/9b24c4c3987d0169b05fe0c430371b2c59965fd1) and [ba61afb](https://github.com/ACACIA0047/research-cache/commit/ba61afb3efc05845ac85e1f80fb6aec5adf7ab1f). The fourth intake found working head [0e10d31](https://github.com/ACACIA0047/research-cache/commit/0e10d31773c6b3252586fef3b2957719eb6d0769), with this attempt unchanged. The reference head advanced to [a874b1c](https://github.com/ACACIA0047/calabi-yau-threefold/commit/a874b1c4fc5bdb2eb40c9e8c89a2b3423b5bdb9a), but its delta only adds sibling-unit checkpoints; the selected reference unit remains exactly the pinned [535f63b](https://github.com/ACACIA0047/calabi-yau-threefold/commit/535f63be490220aa2c32d32dcb444323f30d7892) source. The original problem, current handoff, four requested proofs and relevant earlier attempt were read before the first batch. Only this same attempt directory is changed.
 
 ## Conclusion
 
-The actual-member conversion \(\min\{1,5/(16S)\}\) now supports several real marking selectors. The third batch proves that bounded \(c_2\)-degree of a transformed K3 fibre allows only finitely many ordinary smooth models, with arbitrary nonregular fibrewise symmetry and bounded horizontal corrections allowed. It also constructs an invariant volume-intercept sector, identifies the exact vertical support/morphism/Chern-contact locus, and supplies finite numerical/geometric certificates for higher-rank selection. Remaining escape requires unbounded fibre cost and, near a K3 fibre ray, a specified volume cancellation. Arbitrary-seed positivity and global representative coverage remain open; the alternating-component comparison is already available.
+For every nontrivial fibration of a fixed smooth strict CY3, bounded Chern value of an ample base pullback now implies finitely many ordinary smooth models and actual lc selection in the original unscaled hyperplane systems, without any numerical-kernel or group restriction. Abelian kernels are reduced by actual regular translations; an extra elliptic kernel produces a proved semiample base class and an actual abelian surface pencil. A new mixed-cubic inequality bounds horizontal Chern cost by the generic polarization degree of an integral ample divisor. Remaining escape requires unbounded cost after all markings; no uniform bound covering every model, or global representative cover, has yet been obtained. The alternating-component comparison is already available.
+
+The interrupted fourth-batch publication was recovered at working head [ad807e3](https://github.com/ACACIA0047/research-cache/commit/ad807e36513ad7fa5078a01292e55df2b4eb6242). The only intervening change in this attempt was [elliptic-null-ray-gap.md](work/elliptic-null-ray-gap.md), added in [efab8d7](https://github.com/ACACIA0047/research-cache/commit/efab8d7c34cf3588e35483af5bf3eedd273c3be5). Its surface counterexample is retained and reconciled with the effective klt boundary supplied by the actual fibration; the detailed proof uses that extra hypothesis and does not infer semiampleness from nefness alone.
 
 ## Main result: from Chern cost to an actual member
 
@@ -314,6 +316,77 @@ c_\phi\in\operatorname{Conv}(0,c_1,\ldots,c_k).
 \]
 Thus \(T_0=\max_i c_i(H)\) bounds terminal Chern height, giving coefficient \(\min\{1,5/[8(T_0-c_0(H))]\}\), with coefficient one at equality, and a finite lattice-polytope model count. The required finite geometric containment is explicitly part of the certificate.
 
+## Fourth batch: actual kernel reduction and a fibration switch
+
+### Bounded base Chern value works for every nontrivial fibration
+
+Let \(f:Y\to B\) be any supplied contraction from a smooth strict projective CY3, with \(0<\dim B<3\). Fix an ample integral \(A_B\) and put \(L=f^*A_B\). For every prescribed finite \(M\), the fourth batch proves
+\[
+\boxed{
+\#\{X/\simeq:\exists\phi:X\dashrightarrow Y,\
+                 c_2(X)\phi^*L\le M\}<\infty.
+}
+\]
+These sectors include models on which the transformed \(L\) is nonnef and the original map to \(B\) is only rational. No condition on the fibrewise group's size or regularity is imposed. A finite actual atlas, followed by the common-member construction, supplies a positive coefficient for the original \(|\theta^*H|\), with the usual virtual-degree and first-twist cohomology consequences.
+
+The previous numerical-kernel hypothesis is removed by two geometric constructions.
+
+In [kernel-translation.md](work/kernel-translation.md), an abelian surface fibration over a curve admits actual regular translations \(g_i\) for a basis \(D_i\) of the extra kernel. They act trivially on the full relative numerical space and satisfy
+\[
+g_i^*A=A+a_iD_i+t_iF,\qquad
+g_i^*D_j=D_j+\lambda_{ij}F,\qquad
+\lambda_{ij}=-\frac{2a_iAD_iD_j}{A^2F}.
+\]
+Hodge index makes \((\lambda_{ij})\) full rank. If \(m=c_\phi(F)>0\), actual translations reduce the kernel Chern coordinates modulo the lattice \(m\Lambda\), with
+\[
+|c'_\phi(D_j)|\le\frac m2\sum_i|\lambda_{ij}|.
+\]
+At \(m=0\), positivity on every positive and negative iterate forces those coordinates to vanish. The reduction preserves the already selected relative class, so a shifted integer antichain gives a finite atlas. Together with the K3 theorem, this treats every fibration to a curve.
+
+For an elliptic or genus-one fibration to a surface, [elliptic-kernel.md](work/elliptic-kernel.md) constructs a regular translation from any extra kernel direction using Kawamata's relative translation representation. Its ample orbit has the form
+\[
+(g^n)^*A=A+nE+\binom n2 f^*Q.
+\]
+Actual ample orbits make \(Q\) nef. Cubic invariance forces \(Q^2=0\), and Chern invariance gives \(c_2(Y)f^*Q=0\). The class is nonzero and rational. Ambro supplies an effective klt log Calabi–Yau boundary on the base; strictness gives \(\chi(\mathcal O_B)=1\); surface Riemann–Roch gives an effective multiple of \(Q\); surface log abundance proves semiampleness. Thus
+\[
+Y\longrightarrow B\longrightarrow\mathbb P^1
+\]
+is an **actual abelian surface fibration**. Its fibre \(F'=r f^*Q\) satisfies
+\[
+c_\phi(F')\le n\,c_\phi(L)\le nM
+\]
+for one fixed \(n\), because \(nA_B-rQ\) is ample. The abelian translation theorem then supplies the atlas. This is an auxiliary geometric construction on the seed, not an assumed bound for the unresolved kernel coordinates.
+
+In particular, \(\rho(B)=1\) already forces the elliptic kernel to equal the pullback space. More generally, an extra kernel cannot occur unless the same threefold has an abelian surface pencil.
+
+### Mixed intersection degree pays the horizontal cost
+
+[horizontal-selection.md](work/horizontal-selection.md) proves that for every nonzero integral seed-nef \(L\), every marking, and every integral ample \(A_X\), with seed transform \(A\),
+\[
+\boxed{
+0\le\frac{c_\phi(L)-c_0(L)}2
+\le LA^2-L_XA_X^2
+\le LA^2-1.
+}
+\]
+The proof polarizes the actual cubic flop formula and compares the third and first virtual moments. On the target ample chamber, every inverted wall has integral \(A\beta\le-1\); its mixed contribution therefore pays its Chern contribution.
+
+For a K3 fibre this gives \(c_\phi(F)\le22+2FA^2\); for an abelian fibre it gives \(c_\phi(F)\le2(FA^2-1)\). Thus bounded integral generic polarization degree is quantitatively contained in the bounded-fibre-Chern sector. The analogous bounded mixed-degree criterion now applies to every supplied fibration through the full theorem above.
+
+[volume-contact.md](work/volume-contact.md) provides a direct constructive refinement for K3 fibres. On Li's fixed actual relative cone, bounded positive square and lattice denominators give finitely many reduced relative lattice classes, with norm \(O(D+\sqrt D)\). Positivity against a seed ample square bounds their absolute integral lifts below; positive fibre twists cover the unbounded upper tail. The resulting finite rational movable cone has fixed generator histories, which give the explicit coefficient \(\min\{1,5/(16B)\}\). This is an additional construction, not a qualitatively larger sector than the Chern theorem.
+
+Taking \(L=H\) in the mixed inequality also gives an actual-member coefficient directly from the supplied marking's mixed defect \(HA^2-H_XA_X^2\).
+
+### The remaining obstruction is now absolute
+
+For every fixed supplied fibration, pairwise nonisomorphic models must have
+\[
+\min_\phi c_\phi(L)\longrightarrow\infty.
+\]
+For a curve fibration, the minimum generic square over all markings and integral ample divisors diverges as well, by the mixed inequality. A map preserving that pencil fixes its numerical fibre class and preserves both quantities. Relative reduction cannot lower their levels.
+
+The new fibration switch removes the kernel obstruction with a fixed comparison of costs. It does not construct a universal cost bound across all ordinary models. A further absolute re-marking that changes the pencil, or a bounded integral polarization construction, is still required.
+
 ## Rechecked bridge to the other layers
 
 The reference's [closure theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-model-realization.md) already establishes
@@ -332,9 +405,9 @@ If an algebraically bounded collection of **smooth strict** representatives meet
 
 The member construction and the new controlled sectors are quantitative. Continue targeting the still-uncontrolled **selection of markings**.
 
-1. Exclude unbounded horizontal fibre-Chern cost after optimizing markings, or cover the corresponding nonbig absolute contacts. For K3 approaches to a fibre ray, the cubic calculation now gives the precise simultaneous cancellation conditions above. A limit may be relatively big and must not be misidentified as an elliptic cusp.
-2. For elliptic and abelian fibrations, control the extra generic-\(\operatorname{Pic}^0\) numerical-kernel directions under translations. The bounded-base-Chern theorem would extend once those selected kernel coordinates are controlled; the exact zero-cost relative sector is already handled.
-3. Apply finite matrix/nef-history or actual-model-Chern certificates when genuine selfmaps and geometric witnesses are available. Do not treat formal higher-rank block matrices as realized Calabi–Yau data. The finite-group irrational-end case remains uncovered.
+1. Exclude unbounded horizontal base-Chern cost after optimizing markings, or cover the corresponding nonbig absolute contacts. The bounded-cost theorem now applies to every nontrivial fibration. For K3 approaches to a fibre ray, the cubic calculation gives precise cancellation conditions; a limit may be relatively big and must not be misidentified as an elliptic cusp.
+2. Seek a selfmap moving a pencil, or a construction of an integral ample divisor with bounded seed mixed degree. The mixed-cubic inequality converts such data into the required Chern bound. Fibrewise translations preserve the cost; their numerical-kernel reduction and the auxiliary elliptic-to-abelian switch are now proved and need not be assumed again.
+3. Apply finite matrix/nef-history or actual-model-Chern certificates when genuine selfmaps and geometric witnesses are available, including seeds without a supplied fibration. Do not treat formal higher-rank block matrices as realized Calabi–Yau data. The finite-group irrational-end case remains uncovered.
 4. Use the computing-valuation witness together with the support/morphism theorem to seek an actual global re-marking. A merely local flop changes the model; a high-degree computing divisor need not be the horizontal defect. Keep those two issues separate.
 5. A counterexample must give pairwise nonisomorphic models surviving all markings and all controlled alternating components. For the global affirmative route, seek bounded smooth representatives or a finite component cover, then use the existing finite-seed/closure comparison. No seed-volume bound or full cover was obtained here.
 
@@ -356,6 +429,11 @@ The member construction and the new controlled sectors are quantitative. Continu
 | [k3-cocycle.md](work/k3-cocycle.md) | Relative cubic intercept, isotropic-face estimate, invariant actual selector and compact remaining contact regime |
 | [local-wall-geometry.md](work/local-wall-geometry.md) | Vertical actual support, extension to a fibration morphism, uniform finite base centres and relative re-marking |
 | [higher-rank-selection.md](work/higher-rank-selection.md) | Finite matrix/nef-history certificate, polyhedral-type scope and quantitative actual-Chern convex-hull certificate |
+| [kernel-translation.md](work/kernel-translation.md) | Actual regular translations and full-rank parabolic dual reduction for every abelian surface fibration over a curve |
+| [elliptic-kernel.md](work/elliptic-kernel.md) | Isotropic base class, proved semiampleness, actual abelian pencil switch and bounded-base-Chern selection for all fibrations |
+| [elliptic-null-ray-gap.md](work/elliptic-null-ray-gap.md) | Retained numerical-only counterexample and its exclusion by the actual base's effective klt log Calabi–Yau boundary |
+| [horizontal-selection.md](work/horizontal-selection.md) | Mixed-cubic inequality paying horizontal Chern cost, sector comparison and fixed-pencil descent obstruction |
+| [volume-contact.md](work/volume-contact.md) | Finite relative lattice data and absolute lift envelope for bounded integral generic K3 degree, with explicit history coefficient |
 | [source.md](work/source.md) | Pinned intake, the four requested proofs, primary references and the retained dependency correction |
 
 The fixed-birational-class layer has advanced. Bounded representatives across all birational classes and the original global smooth deformation-finiteness assertion remain unproved.
