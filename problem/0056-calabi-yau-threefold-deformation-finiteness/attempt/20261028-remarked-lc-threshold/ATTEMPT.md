@@ -10,15 +10,15 @@ Here \(\phi^*H\) means strict transform. Markings may be replaced, and \(T\) nee
 
 ## Route
 
-Construct actual members using generic Du Val elephants and the base divisor on a common resolution; compare their valuative cost with the virtual first moment through directed complete-local refinements; count finite wall sectors; and select markings by finite integer descent, rational movable sectors and actual fibration geometry. The fourth batch uses regular translations and an actual change of fibration to remove the numerical-kernel obstruction from bounded-base-Chern selection.
+Construct actual members using generic Du Val elephants and the base divisor on a common resolution; compare their valuative cost with the virtual first moment through directed complete-local refinements; count finite wall sectors; and select markings by finite integer descent, rational movable sectors and actual fibration geometry. The fourth batch removes the numerical-kernel obstruction from bounded-base-Chern selection. The fifth constructs primal translation reduction, a full-class two-pencil criterion, and an explicit realized rank-four specialization.
 
 ## Status
 
-Fourth completed research batch: **progress; the unrestricted fixed-seed positive lower bound remains open**. The preceding batches were published as [2fcae42](https://github.com/ACACIA0047/research-cache/commit/2fcae4258981f94fc159d2ffd72abbb17e84b320), [9b24c4c](https://github.com/ACACIA0047/research-cache/commit/9b24c4c3987d0169b05fe0c430371b2c59965fd1) and [ba61afb](https://github.com/ACACIA0047/research-cache/commit/ba61afb3efc05845ac85e1f80fb6aec5adf7ab1f). The fourth intake found working head [0e10d31](https://github.com/ACACIA0047/research-cache/commit/0e10d31773c6b3252586fef3b2957719eb6d0769), with this attempt unchanged. The reference head advanced to [a874b1c](https://github.com/ACACIA0047/calabi-yau-threefold/commit/a874b1c4fc5bdb2eb40c9e8c89a2b3423b5bdb9a), but its delta only adds sibling-unit checkpoints; the selected reference unit remains exactly the pinned [535f63b](https://github.com/ACACIA0047/calabi-yau-threefold/commit/535f63be490220aa2c32d32dcb444323f30d7892) source. The original problem, current handoff, four requested proofs and relevant earlier attempt were read before the first batch. Only this same attempt directory is changed.
+Fifth completed research batch: **progress; the unrestricted fixed-seed positive lower bound remains open**. The preceding batches were published as [2fcae42](https://github.com/ACACIA0047/research-cache/commit/2fcae4258981f94fc159d2ffd72abbb17e84b320), [9b24c4c](https://github.com/ACACIA0047/research-cache/commit/9b24c4c3987d0169b05fe0c430371b2c59965fd1), [ba61afb](https://github.com/ACACIA0047/research-cache/commit/ba61afb3efc05845ac85e1f80fb6aec5adf7ab1f) and [5a20210](https://github.com/ACACIA0047/research-cache/commit/5a2021060f657e1efdb0de53465667250075ede1). The fourth intake found working head [0e10d31](https://github.com/ACACIA0047/research-cache/commit/0e10d31773c6b3252586fef3b2957719eb6d0769), with this attempt unchanged. The reference head advanced to [a874b1c](https://github.com/ACACIA0047/calabi-yau-threefold/commit/a874b1c4fc5bdb2eb40c9e8c89a2b3423b5bdb9a), but its delta only adds sibling-unit checkpoints; the selected reference unit remains exactly the pinned [535f63b](https://github.com/ACACIA0047/calabi-yau-threefold/commit/535f63be490220aa2c32d32dcb444323f30d7892) source. The fifth batch also reads its complete canonical-cover proof in quotient-zero-contraction.md. The original problem, current handoff, four requested proofs and relevant earlier attempt were read before the first batch. Only this same attempt directory is changed.
 
 ## Conclusion
 
-For every nontrivial fibration of a fixed smooth strict CY3, bounded Chern value of an ample base pullback now implies finitely many ordinary smooth models and actual lc selection in the original unscaled hyperplane systems, without any numerical-kernel or group restriction. Abelian kernels are reduced by actual regular translations; an extra elliptic kernel produces a proved semiample base class and an actual abelian surface pencil. A new mixed-cubic inequality bounds horizontal Chern cost by the generic polarization degree of an integral ample divisor. Remaining escape requires unbounded cost after all markings; no uniform bound covering every model, or global representative cover, has yet been obtained. The alternating-component comparison is already available.
+Bounded base-Chern sectors are controlled for every nontrivial fibration, and bounded abelian generic degree now has an actual primal translation reduction and finite-history coefficient. Two nonproportional abelian pencils with no common vertical prime give a full-class selector with coefficient one; with finite fundamental group, an infinite regular pencil orbit instead forces a periodic reducible-fibre component. A realized Wehler rank-four descent is recorded as a constructive application of established geometry, also with coefficient one. The unrestricted fixed-seed cost bound and a global representative cover remain unproved.
 
 The interrupted fourth-batch publication was recovered at working head [ad807e3](https://github.com/ACACIA0047/research-cache/commit/ad807e36513ad7fa5078a01292e55df2b4eb6242). The only intervening change in this attempt was [elliptic-null-ray-gap.md](work/elliptic-null-ray-gap.md), added in [efab8d7](https://github.com/ACACIA0047/research-cache/commit/efab8d7c34cf3588e35483af5bf3eedd273c3be5). Its surface counterexample is retained and reconciled with the effective klt boundary supplied by the actual fibration; the detailed proof uses that extra hypothesis and does not infer semiampleness from nefness alone.
 
@@ -387,6 +387,57 @@ For a curve fibration, the minimum generic square over all markings and integral
 
 The new fibration switch removes the kernel obstruction with a fixed comparison of costs. It does not construct a universal cost bound across all ordinary models. A further absolute re-marking that changes the pencil, or a bounded integral polarization construction, is still required.
 
+## Fifth batch: primal reduction and full-class geometric entry criteria
+
+### Actual translations reduce every relatively big abelian polarization
+
+[abelian-polarization-descent.md](work/abelian-polarization-descent.md) strengthens the bounded-degree sector constructively. Let \(K=\ker q\), and let \(F_0\) be the primitive positive fibre lattice class. For the actual regular translations \(g_1,\ldots,g_r\) already constructed, and **every relatively big movable integral lift** \(U\), the vectors
+\[
+\delta_i(U)=[g_i^*U-U]\in(K\cap\Lambda)/\mathbb ZF_0
+\]
+span a full lattice. To prove this, an integral relation would give an actual unipotent \(h\) with \(h^*U=U+tF_0\). Cubic invariance and \(F_0U^2>0\) force \(t=0\). After adding a fixed fibre twist, \(U\) is big; its integral cone stabilizer is finite, so the unipotent action is the identity. The original independent translation displacements then kill the relation.
+
+The bounded-square lattice argument applies to the generic abelian surface as well as to a K3 surface. On Li's fixed actual relative cone it gives finitely many relative classes \(w\). One fixed denominator clears their lift coefficients, scaling only the auxiliary ample class. For each \(w\), reduce the extra-kernel coordinates modulo the full lattice above. There are finitely many representatives \(R\), and actual translates give a movable upper lift by
+\[
+h_R^*U=U+mR+tF_0
+\quad\Longrightarrow\quad
+U+R+\tfrac tmF_0
+=\left(1-\tfrac1m\right)U+\tfrac1m h_R^*U.
+\]
+An ample-square intersection bounds the remaining fibre coefficient below. The finite lower candidates and positive fibre tails form a finite rational movable envelope. Its recorded generator histories supply
+\[
+\varepsilon_D=\min\{1,5/(16B_D)\}
+\]
+with the zero-budget convention. This reduces the actual ample class and constructs the original unscaled \(|\theta^*H|\) member. Its qualitative finite sector was already contained in the bounded-Chern theorem; the new contribution is the full-rank primal reduction and finite-history construction, not an all-model degree bound.
+
+### Two abelian pencils can give coefficient one for the whole class
+
+[abelian-pencil-switch.md](work/abelian-pencil-switch.md) treats two **actual morphisms on the same smooth seed**,
+\[
+f_i:Y\longrightarrow\mathbb P^1,\qquad
+F_i\text{ abelian surface fibres},\qquad
+\mathbb R_{\ge0}F_1\ne\mathbb R_{\ge0}F_2.
+\]
+Their product has two-dimensional image. Its Stein factorization is a surface-valued \(c_2\)-contraction with ample base pullback \(F_1+F_2\). It is equidimensional exactly when the two pencils share no vertical prime divisor.
+
+In that case the reference's canonical-cover/purity theorem forces \(\pi_1(Y)\) to be infinite. Beauville decomposition gives a finite étale cover by an abelian threefold or \(K3\times E\). Neither has a small contraction: the first has no rational curves, and every rational curve on the second moves in its elliptic-factor direction, so contracting it contracts a divisor. This descends through the finite étale cover. Flop connectivity therefore gives
+\[
+\boxed{\#B(Y)=1,\qquad \varepsilon(Y,H)=1.}
+\]
+The selected marking is an actual isomorphism, and a seed hyperplane supplies an actual member of the original unscaled system. The no-small-contraction argument also applies directly to every smooth seed with the stated étale splitting.
+
+The converse obstruction is concrete. On a seed with finite fundamental group, every pair of different abelian pencils shares a component of a reducible fibre. A fixed pencil has only finitely many such components. If an actual **regular** automorphism has an infinite pencil orbit, a pigeonhole argument gives a periodic prime among those components; after taking a power it is fixed and remains vertical for the whole power-orbit. If every fibre is irreducible, no second pencil is possible. This does not cover the nonnef transform produced by a nonregular selfmap, and it does not bound the corrections supported on a common vertical divisor.
+
+### A realized rank-four specialization with four actual selfmaps
+
+[wehler-marking-descent.md](work/wehler-marking-descent.md) records the geometric reduction for a nonempty open family of smooth \((2,2,2,2)\) hypersurfaces in \((\mathbb P^1)^4\). Cantat–Oguiso's established Wehler cone/model theorem is explicitly credited; this is a constructive specialization, not a new qualitative finiteness theorem.
+
+The four degree-two projections give actual deck pseudo-involutions, with
+\[
+G_iH_i=-H_i+2\sum_{j\ne i}H_j,\qquad G_iH_j=H_j\quad(j\ne i).
+\]
+The actual contracted curves identify the seed nef chamber with the positive orthant. For the transported integral ample class \(A=\sum a_iH_i\), the positive integer \(\nu(A)=\sum a_i\) decreases by \(4|a_i|\) whenever a negative coefficient is reflected. Termination and a small common-ample perturbation give an actual isomorphism marking. Thus the original arbitrary very ample \(H\) has coefficient one, with no Chern or first-twist correction. The update count is at most \(\lfloor(\nu(A_{\mathrm{initial}})-4)/4\rfloor\). Infinite repeated markings here do not produce different ordinary models.
+
 ## Rechecked bridge to the other layers
 
 The reference's [closure theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-model-realization.md) already establishes
@@ -399,6 +450,8 @@ C(Z)\text{ is algebraically bounded},
 \]
 where \(C(Z)=D(B(Z))=B(D(Z))\) is the closure under arbitrary finite alternation of the two operations. Thus any selector here covering all models of one seed also controls that entire component. The rank-two number \((a-2)b+1\) also bounds its deformation classes. This does not assert constancy of individual model counts or coefficients under deformation.
 
+The fifth-batch full-class selectors give \(\#B(Y)=1\), so their entire alternating components each contain at most one specified deformation class. This does not assert that every member of that deformation class still has only one ordinary model, or that the particular pencil and coefficient persist through arbitrary deformation.
+
 If an algebraically bounded collection of **smooth strict** representatives meeting every target birational class were supplied, choose finitely many deformation seeds \(Z_1,\ldots,Z_s\) in it. All targets would then lie in \(\bigcup_i C(Z_i)\). Fixed-seed model finiteness for that finite list would suffice; no additional family-uniform \(\varepsilon\) or model count is required. This clarifies the remaining global gap: representative/component coverage and selection for the uncovered seeds. Bounded singular representatives still require a separate bridge to the stipulated smooth seeds.
 
 ## Continuation
@@ -406,8 +459,8 @@ If an algebraically bounded collection of **smooth strict** representatives meet
 The member construction and the new controlled sectors are quantitative. Continue targeting the still-uncontrolled **selection of markings**.
 
 1. Exclude unbounded horizontal base-Chern cost after optimizing markings, or cover the corresponding nonbig absolute contacts. The bounded-cost theorem now applies to every nontrivial fibration. For K3 approaches to a fibre ray, the cubic calculation gives precise cancellation conditions; a limit may be relatively big and must not be misidentified as an elliptic cusp.
-2. Seek a selfmap moving a pencil, or a construction of an integral ample divisor with bounded seed mixed degree. The mixed-cubic inequality converts such data into the required Chern bound. Fibrewise translations preserve the cost; their numerical-kernel reduction and the auxiliary elliptic-to-abelian switch are now proved and need not be assumed again.
-3. Apply finite matrix/nef-history or actual-model-Chern certificates when genuine selfmaps and geometric witnesses are available, including seeds without a supplied fibration. Do not treat formal higher-rank block matrices as realized Calabi–Yau data. The finite-group irrational-end case remains uncovered.
+2. For a proposed regular abelian-pencil switch on a finite-fundamental-group seed, analyze the forced common vertical primes and the periodic component of an infinite orbit. A switch with no such common prime already belongs to the solved étale-splitting class. Nonregular switches need a separate argument because their transformed fibre classes need not be nef.
+3. Seek a bounded integral ample degree construction, or actual absolute maps crossing the remaining chamber facets. The mixed-cubic inequality turns that data into a Chern budget. Fibrewise translations now reduce both Chern restrictions and ample classes constructively, but preserve the cost level. The Wehler note gives a genuine rank-four realization of a four-map descent; arbitrary higher-rank matrices still require geometric realization, and finite-group irrational ends remain uncovered.
 4. Use the computing-valuation witness together with the support/morphism theorem to seek an actual global re-marking. A merely local flop changes the model; a high-degree computing divisor need not be the horizontal defect. Keep those two issues separate.
 5. A counterexample must give pairwise nonisomorphic models surviving all markings and all controlled alternating components. For the global affirmative route, seek bounded smooth representatives or a finite component cover, then use the existing finite-seed/closure comparison. No seed-volume bound or full cover was obtained here.
 
@@ -434,6 +487,9 @@ The member construction and the new controlled sectors are quantitative. Continu
 | [elliptic-null-ray-gap.md](work/elliptic-null-ray-gap.md) | Retained numerical-only counterexample and its exclusion by the actual base's effective klt log Calabi–Yau boundary |
 | [horizontal-selection.md](work/horizontal-selection.md) | Mixed-cubic inequality paying horizontal Chern cost, sector comparison and fixed-pencil descent obstruction |
 | [volume-contact.md](work/volume-contact.md) | Finite relative lattice data and absolute lift envelope for bounded integral generic K3 degree, with explicit history coefficient |
+| [abelian-polarization-descent.md](work/abelian-polarization-descent.md) | Full-rank actual translation displacement for every relatively big lift, primal kernel reduction and a finite-history abelian degree selector |
+| [abelian-pencil-switch.md](work/abelian-pencil-switch.md) | Two-pencil equidimensionality criterion, étale-splitting full-class selector and the periodic shared-divisor obstruction |
+| [wehler-marking-descent.md](work/wehler-marking-descent.md) | Actual four-map rank-four descent, explicit termination bound and coefficient one in established Wehler geometry |
 | [source.md](work/source.md) | Pinned intake, the four requested proofs, primary references and the retained dependency correction |
 
 The fixed-birational-class layer has advanced. Bounded representatives across all birational classes and the original global smooth deformation-finiteness assertion remain unproved.

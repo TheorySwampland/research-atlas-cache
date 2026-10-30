@@ -6,6 +6,8 @@ Date: 2026-10-28 (America/Los_Angeles). Fourth batch of the same attempt.
 
 Together with the preceding K3 result, the theorem covers every smooth strict Calabi–Yau threefold contraction to a curve. It is still a theorem for each prescribed finite bound on the transformed fibre's Chern value. It does not prove such a bound over all ordinary models.
 
+The fifth-batch [abelian-polarization-descent.md](abelian-polarization-descent.md) uses these same actual translations to reduce the ample class itself. Their displacement has full rank for every relatively big polarization, producing a finite-history selector on bounded generic-degree sectors.
+
 ## 1. Statement
 
 Let \(f:Y\to B\) be a projective contraction from a smooth strict projective Calabi–Yau threefold to a smooth projective curve, with geometric generic fibre an abelian surface. A section is not required: the generic fibre may be a torsor under an abelian surface. Set

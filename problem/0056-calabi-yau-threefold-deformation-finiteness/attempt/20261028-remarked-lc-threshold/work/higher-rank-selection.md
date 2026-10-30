@@ -2,6 +2,8 @@
 
 Date: 2026-10-29. Status: finite sufficient certificates in arbitrary Picard rank, with actual re-marking procedures and explicit member bounds. The degree certificate is equivalent in existence to an appropriate polyhedral-type cone action; that scope is made explicit below. The second certificate gives a quantitative refinement when the dual generators are Chern covectors of actual supplied models. No realization of a new higher-rank Calabi–Yau class is asserted from formal matrices alone.
 
+The fifth-batch [wehler-marking-descent.md](wehler-marking-descent.md) supplies a concrete rank-four realization in established Wehler geometry: four actual deck maps, a rational outer cone justified by nef intersections, and terminal rays already nef on the seed. This is a constructive application of Cantat–Oguiso's known reduction, not a new cone theorem inferred from matrices.
+
 Fix the smooth strict projective seed \((Z,H)\). Put
 
 \[
