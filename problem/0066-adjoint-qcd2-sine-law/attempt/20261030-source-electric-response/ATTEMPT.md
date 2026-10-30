@@ -10,15 +10,15 @@ T_{N,k}(m,g)/(gm)\longrightarrow c_N\sin(\pi k/N),\qquad c_N>0.
 
 ## Approach
 
-Develop the missing source electric construction and quantify the remaining mass-response selection problem. Parallel analytic routes concern the SU(4) current source, SU(4) defect-channel minima, and the occupied affine-grade scale relevant to SU(2) mass coherence. A separate collar estimate identifies which genuine endpoint moments would suffice to preserve the bulk tangent class.
+Develop the missing source electric construction and quantify the remaining mass-response selection problem. Parallel analytic routes concern the SU(4) current source, SU(4) defect-channel minima, and the occupied affine-grade scale relevant to SU(2) mass coherence. The continuation uses the exact current-ground equation for fractional inverse moments, retains a genuine compact complement action in matter extraction, and classifies the eight-phase selection problem quantitatively.
 
 ## Status
 
-First research batch completed on 2026-10-31 (Asia/Shanghai). Four new analytic results are recorded below, with complete local derivations and explicit imported premises. The revised conjecture remains unresolved. This attempt imports the reference unit's continuum/tangent framework as a stated premise; it does not independently certify that long proof chain. No spatial lattice diagonalization, DMRG, or numerical tension fit is used.
+Two research batches completed on 2026-10-31 (Asia/Shanghai). The first was published in commit [c554c9e](https://github.com/ACACIA0047/research-cache/commit/c554c9e5ab82790ab29a34e287a63bd26ea7ba61). Four further analytic notes now strengthen its estimates and identify the precise remaining physical interface. The revised conjecture remains unresolved. This attempt imports the reference unit's continuum/tangent framework as a stated premise; it does not independently certify that long proof chain. No spatial lattice diagonalization, DMRG, or numerical tension fit is used.
 
 ## Conclusion
 
-A Cartan Hardy estimate localizes the mass-coherence problem at the full occupied scale; the SU(4) current source now admits a closed auxiliary electric form; and the SU(4) sine-shape error is exactly a difference of two minimizing-channel defects. A physical endpoint/reclosure construction and a positive occupied-scale fermion pairing remain necessary.
+The actual SU(2) current ground now has every fractional inverse-grade moment below the critical exponent one, and its specified sign family has a polylogarithmic total splitting bound. The SU(4) matter source admits a genuine compact complement action with a circumference-independent Casimir moment, supported by a local current-variance form inequality. The eight-phase hypergroup problem is completely parameterized, with sharp sine-ratio stability bounds and a local conditional-expectation-valued adjoint identity. Positive occupied-annulus pairing and the canonical source cut/bridge Ward identity remain unproved; these upper bounds and local algebraic results do not establish the sine law.
 
 ## Scope and provenance
 
@@ -37,7 +37,7 @@ Reference progress and proof map: [STATUS.md](https://github.com/ACACIA0047/adjo
 
 The current reference record derives ordered spectral limits and finite nonnegative bulk slopes, while retaining nonvanishing and the all-rank sine profile as open. These are imported research claims with their own hypotheses and outstanding review, rather than external theorems established anew here.
 
-## Result
+## First batch
 
 | Record | New conclusion | Remaining premise or gap |
 | --- | --- | --- |
@@ -46,12 +46,23 @@ The current reference record derives ordered spectral limits and finite nonnegat
 | [Defect response](work/defect-response.md) | The eight-point SU(4) hypergroup has phase orbits of size \(4n\), \(n\leq6\), with mass-character multiplicity \(n-1\). A saturated conditional Haar atom fixes the eight-phase sine profile; on the full tangent class, \(g(\alpha_{4,2}-\sqrt2\alpha_{4,1})=\delta_0-\delta_1\). | Physical application needs the actual charged tangent lift. Neither the required atom saturation nor equality/strictness of the selection defects follows from positivity alone. |
 | [Adaptive collar](work/adaptive-collar.md) | Given a legitimate selectable-width physical reclosure, subextensive endpoint half-Casimir moment is sufficient. A trace-norm localization estimate preserves the physical-band mass density. | The endpoint action, admissible isotypic instrument, and complete collar estimate are explicit hypotheses; they have not been established for the canonical source. |
 
-For the detailed Chinese synthesis and next task, read [progress.md](output/progress.md).
+The first-batch Chinese synthesis is [progress.md](output/progress.md).
+
+## Second batch
+
+| Record | New conclusion | Remaining premise or gap |
+| --- | --- | --- |
+| [Fractional inverse moments](work/annular-response.md) | For the exact positive current ground, with \(D_h=1+G_h^2\), \(K\asymp gL\), \(\operatorname{Tr}(X_L^2D_h^{-\beta})\leq e^{C_0\beta}(1-\beta)^{-C_1}K^{-2\beta}\) for \(0\leq\beta<1\). The canonical sign pair inherits polynomial low-pair tails and a total splitting \(O(g\log^B(e+gL))\). | Uses the exact ground equation, not merely vanishing excess density. The critical inverse moment and positive annular affinity are not proved. This is not an improvement on the separate optimal odd-gap trial bound. |
+| [Genuine complement transport](work/endpoint-transport.md) | A local two-output unitary gives a full ordinary target factor and a genuine SU(4) complement action. Translation-averaged cup outputs satisfy \(\langle Q_{\rm c}^2\rangle\leq C[1+(g\ell)^2]\). A current-only smooth electric estimate gives \(\langle\overline E_\ell^2\rangle\leq C[1+(g\ell)^{-2}]\). | These are the actual matter complement and auxiliary electric observable. Their canonical two-anchor identification still needs the nonperiodic cut-frame boundary Ward identity, electric-core intertwining and inherited form-domain comparison. |
+| [Local current variance](work/local-current-variance.md) | A state-independent local form inequality bounds \(J(f)^2\) by the local shifted stress and explicit smearing norms. It transfers by local normality to the punctured source and controls mixed collar-current second moments without a global ordinary-spin source extension. | This supplies an analytic moment estimate; a smooth charge by itself is not a compact endpoint action, and a local bound alone does not cancel a global rotor coefficient. |
+| [Joint selection and stability](work/joint-selection.md) | The positive eight-phase profiles are exactly \((-1,-b_1,-t,-b_3)\), \(q\leq t\leq1\), \(r\leq b_1,b_3\leq t/r\). Sharp envelope stability and the local conditional-expectation-valued adjoint identity are proved. Physical detailed balance would give \(t=b_1b_3\). | Physical flux/phase-selector realization, mass-character multiplicity, atom saturation and nonzero amplitude remain dynamical inputs. A commuting mirrored action alone does not force the desired orbit or ratio. |
+
+Here \(r=\sqrt2-1\), \(q=r^2\); the displayed eight-phase classification is per positive orientation, with reversed and competing branches treated explicitly in its note. The detailed Chinese continuation is [continuation.md](output/continuation.md).
 
 ## Continuation
 
-1. Use the source current form to identify the actual compact endpoint action at the cut, then prove a selectable-width reclosure estimate. A sufficient endpoint target is \(\langle\sqrt{1+C_{\rm endpoint}}\rangle=o(gL)\); global Sugawara only gives a borderline \(O(gL)\) estimate.
-2. On the SU(2) sign-reduced tangent family, prove positive conductance on one fixed annulus of the occupied supercharge scale. The pair-localization step is now available and need not be rederived.
-3. Once the actual SU(4) charged channel exists, evaluate its two mass-selection defects. Equality proves the sine shape; a separate strict selection inequality proves a nonzero coefficient. No full vacuum classification is required by this criterion.
+1. Identify the source's actual cut-frame holonomy multiplication and electric derivative so that the Gauss identity with a nonzero boundary term is valid. Then implement the two-anchor core-preserving bridge map. The new complement and smooth-electric moments provide its analytic inputs; a fresh Haar bridge in a product state is not the transformed physical bridge. A fixed-width physical absorption estimate may use a bounded first Casimir moment; the optional half-Casimir criterion still requires its stated full adjustable-width hypothesis.
+2. On the actual SU(2) sign family, obtain a positive lower bound for conductance on one fixed occupied annulus. Fractional inverse moments and the nearly volume-independent upper splitting estimate do not supply this lower bound. At exponent one the present weighted Schur proof is critical.
+3. Preserve the two-sided conditional-expectation identity through the charged gauge/flux lift. Then control mass-character multiplicity, the conditional Haar atom deficit and competing orientations, or directly evaluate the two mass-selection defects on the full tangent class. Equality fixes the sine shape; strict selection and nonzero amplitude require their own proof.
 
 Only this attempt directory is authored or published. The working `problem.md`, reference input, and both reference units remain unchanged.
