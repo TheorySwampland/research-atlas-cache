@@ -1,13 +1,13 @@
 # Current spectrum and stationary spin transport
 
 - **Goal:** determine the fixed infinite-temperature, zero-field XXX stationary KPZ two-point conjecture in [the problem](../../problem.md).
-- **Route:** positive current spectral measures, exact carrier contact, and critical classical-current fluctuation.
-- **Status:** analytic batch completed; the KPZ conjecture remains unresolved.
-- **Conclusion:** new pointwise transport and difference-current bounds are \(M_2(t)\ge c t^{5/7}(\log t)^{-1/4}\) and \(zG_{D_a}(0,z)\le C_a z^{6/17}\); the selected classical flow has an exact \(t^2\log(1/|t|)\) spin cusp, while the required low-frequency KPZ limit remains open.
+- **Route:** positive current spectra, carrier covariance, and the selected classical flow's physical norming source.
+- **Status:** two analytic batches completed; the KPZ conjecture remains unresolved.
+- **Conclusion:** the difference-current bound now has explicit growing-target control, and the actual norming-source Gram norm diverges at least as \(\sqrt L\), ruling out a proposed uniform source bound; positive carrier scheduling and deterministic linear classical gauges have sharp limitations, while the required low-frequency KPZ limit remains open.
 
 Started on 2026-10-30 (Asia/Shanghai). Only this attempt directory is writable. The problem statement and the reference repository are read-only.
 
-The batch was completed on 2026-10-31 (Asia/Shanghai). The directory keeps its start date.
+The latest batch was completed on 2026-10-31 (Asia/Shanghai). The directory keeps its start date.
 
 ## Reference
 
@@ -17,6 +17,10 @@ The existing reference gives an Abel current lower bound of order \(z^{-1/7}(\lo
 
 ## Record
 
+- [Norming-source Gram](work/norming-source-gram.md): passage from deterministic spectral parameters to random poles, a \(\sqrt L\) squared-norm lower bound for every nonempty bounded band, and persistence after conserved-spin subtraction.
+- [Uniform target response](work/uniform-target-response.md): \(zG_{D_a}(0,z)\le C\min\{1,a^{48/17}[1+\log(2a)]^4z^{6/17}\}\), its finite-momentum error, and an explicit admissible growing-target diagonal.
+- [Carrier averaging frontier](work/carrier-averaging-frontier.md): unequal fresh-carrier absorption, arbitrary convex averaging, and a sharp obstruction to improving the present primitive/source certificate by positive scheduling.
+- [Linear current gauge](work/linear-current-gauge.md): sharp source-cost lower bound for every finite signed linear spin correction, the smooth finite-cylinder obstruction, and a precise spatial-covariance condition that would improve the temporally regularized current bound.
 - [Pointwise transport](work/pointwise-transport.md): complete two-frequency spectral argument, quantitative low-frequency mass, and an analytic sharpness construction.
 - [Pauli-weight absorption](work/pauli-weight-absorption.md): fresh-row weighted filtration, complete source/contact bound, and the improved difference-current response exponent \(6/17\).
 - [Sharp contact capacity](work/sharp-contact-capacity.md): the two logarithmic regions and the complete coefficient \(25/288\).
@@ -25,8 +29,10 @@ The existing reference gives an Abel current lower bound of order \(z^{-1/7}(\lo
 - [Critical spin cusp](work/critical-spin-cusp.md): sharp small-time covariance, logarithmic truncated spectral moment, and the generator-domain threshold.
 - [Research report](output/report.md): result, source boundary, and continuation priority.
 
-The new derivations are not independently reviewed. They use the explicitly cited reference estimates and identities as inputs and do not claim a fresh proof of their carrier algebra. No numerical simulation is used.
+The new derivations use the explicitly cited reference estimates and identities as inputs and do not claim a fresh proof of their carrier algebra. The new norming-source conditional step received a targeted check; the complete batch is not independently reviewed. No numerical simulation is used.
 
 ## Next step
 
-The new difference-current estimate controls the full overlap/contact contribution, but still freezes only on lengths larger than \(t^{14/17}\), and its constants are fixed-target constants. The original comparison needs the shorter \(t^{2/3}\) scale on a compatible growing-target diagonal. The classical cusp is a high-frequency statement; the selected flow's low-frequency spin covariance and exact long-time shape remain the other main gap. The report specifies both continuation targets and records which tempting substitutions fail.
+The difference-current estimate now has explicit target-size growth, but its \(6/17\) response exponent still fails at the critical \(t^{2/3}\) comparison scale. Optimizing positive sizes and averaging weights cannot repair that exponent within the current certificate. The next quantum object is the joint covariance of carrier heights after conserved-spin subtraction, or a fixed-probe current estimate with a more efficient primitive.
+
+For the classical route, the unmodified sum of norming sources cannot satisfy the required bounded Gram estimate, even after total-spin subtraction. A covariance-controlled replacement must retain its physical-spin source and dynamical cost. Separately, the already existing time-regularized current has finite variance; a uniform spatial Fejér bound for that nonlocal current would improve its point-current variance to \(O(T)\). This Fejér bound and the selected flow's exact long-time KPZ profile remain unproved. The report records the precise remaining quantities.
