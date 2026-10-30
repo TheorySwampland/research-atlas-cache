@@ -390,6 +390,62 @@
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/canonical-degree-cycle-cohomology.md",
       "size_bytes": 10236,
       "role": "Pending-review aggregate canonical cycle cohomology bound h1(O_D)<=KD under KD<K^2, including all multiplicities."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/parameter-base-cubic-kernel-bound.md",
+      "role": "Full-ring cubic-constant detector; zero-kernel part requires a>beta, with exact parameter base and residual position.",
+      "blob_sha": "77e6f35d0dbb28b470206c86dc30ec9dd1d9c12a",
+      "size_bytes": 15199,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/parameter-base-cubic-kernel-bound.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/cdv-full-cone-negative-tangent-vanishing.md",
+      "role": "Additional pending-review orbifold HN Ext criterion, numerically specialized without claiming a new proof of the criterion.",
+      "blob_sha": "4a48adedcf19f915277866862b6ea80a51b4d306",
+      "size_bytes": 10234,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/cdv-full-cone-negative-tangent-vanishing.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/cubic-weight-quartic-detection.md",
+      "role": "Full-ring quartic detection with explicit a and residual-degree conditions; no arbitrary Artin tangent lifting.",
+      "blob_sha": "6d0e8be7ec1b05d0ded8b8a754aff62f9680a7d1",
+      "size_bytes": 15213,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/cubic-weight-quartic-detection.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/cartier-cone-cyclotomic-constant-obstruction.md",
+      "role": "General Cartier elimination for already integrated graded extensions; no imported automatic integration claim.",
+      "blob_sha": "d4414b96bcef2a3517a7529bffe47f739d6f0a5f",
+      "size_bytes": 7422,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/cartier-cone-cyclotomic-constant-obstruction.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-positive-prime-degree.md",
+      "role": "Actual minimum positive prime-degree floor, with no extra volume/Chern range; distinguished from its later weight-seven application.",
+      "blob_sha": "897bfea6f591760cd7445101321ae56afafeed81",
+      "size_bytes": 8429,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-positive-prime-degree.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/semismall-cone-tangent-source-injection.md",
+      "role": "Full-cone cotangent-complex comparison only; no use of the separate genus-dependent source injection.",
+      "blob_sha": "f9bb402ef98847de49f720a4951ed559a82e7894",
+      "size_bytes": 15816,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/semismall-cone-tangent-source-injection.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/parameter-base-minimum-cubic-kernel-vanishing.md",
+      "role": "Historical high-Chern minimum-selector comparison; its free-pencil route is not imported into the new quadric-hull proof.",
+      "blob_sha": "c735a7b2a9e912a292c3b7df691a8aa2aa66f6ee",
+      "size_bytes": 10923,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/parameter-base-minimum-cubic-kernel-vanishing.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/finite-base-degree-seven-syzygy-count.md",
+      "role": "Prior mixed Artin annihilator structure checked to avoid a false novelty claim.",
+      "blob_sha": "6f6daceee7f17ea374ed0c7495e7b15dcc199b7b",
+      "size_bytes": 7114,
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-degree-seven-syzygy-count.md"
     }
   ],
   "published_sources": [
@@ -501,9 +557,9 @@
     {
       "author": "Janos Kollar",
       "title": "Singularities of pairs",
-      "locator": "Theorem 7.5.1 and its proof, PDF p. 43; sixth continuation: Corollaries 11.9 and 11.13, PDF pp. 61 and 63",
+      "locator": "Theorem 7.5.1 and its proof, PDF p. 43; sixth continuation: Corollaries 11.9 and 11.13, PDF pp. 61 and 63; seventh continuation: Theorem 2.17.1, PDF p. 13, and 2.17.3/2.17.6, PDF p. 14",
       "url": "https://arxiv.org/pdf/alg-geom/9601026",
-      "role": "Primary plt inversion proof: normal Du Val Cartier member makes the ambient pair plt; discrepancy integrality gives F<=K. The rational/CM criterion and canonical Gorenstein rationality were read directly for the ordinary base blowup and small first-image contraction."
+      "role": "Primary plt inversion proof: normal Du Val Cartier member makes the ambient pair plt; discrepancy integrality gives F<=K. The rational/CM criterion and canonical Gorenstein rationality were read directly for the ordinary base blowup and small first-image contraction. Exact global nef-big and relative Grauert-Riemenschneider hypotheses rechecked for the new surface cohomology budget."
     },
     {
       "author": "Andreas Hoering and Eleonora Secci",
@@ -524,7 +580,7 @@
       "title": "Factorization birational maps",
       "locator": "Lemma 54.17.1, tag 0C5R, statement and proof",
       "url": "https://stacks.math.columbia.edu/tag/0C5R",
-      "role": "Proper birational morphisms of regular surfaces factor into point blowups, used for exact canonical fixed-part and multiplicity identities."
+      "role": "Proper birational morphisms of regular surfaces factor into point blowups, used for exact canonical fixed-part and multiplicity identities. Reused in the seventh continuation for the generic regular-local surface factorization; finite residue-field extensions retained."
     },
     {
       "author": "The Stacks Project Authors",
@@ -553,6 +609,48 @@
       "locator": "Theorem A and volume-root concavity, PDF p. 2",
       "url": "https://arxiv.org/pdf/math/0608260",
       "role": "Primary support for the already inherited tangent mixed-intersection inequality at the actual nef-big minimum; not presented as a new result."
+    },
+    {
+      "author": "The Stacks Project Authors",
+      "title": "Applications of Zariski's Main Theorem, I",
+      "locator": "Lemma 37.44.1, Tag 02LS",
+      "url": "https://stacks.math.columbia.edu/tag/02LS",
+      "role": "Proper finite-fiber morphisms are finite; normalized graph is only claimed finite over the product."
+    },
+    {
+      "author": "The Stacks Project Authors",
+      "title": "Relatively ample sheaves",
+      "locator": "Lemma 29.38.7(2), Tag 0892",
+      "url": "https://stacks.math.columbia.edu/tag/0892",
+      "role": "Finite normalization preserves the relative ample tautological bundle on the actual base blowup."
+    },
+    {
+      "author": "David Eisenbud, Mark Green, Klaus Hulek, and Sorin Popescu",
+      "title": "Small Schemes and Varieties of Minimal Degree",
+      "locator": "Equation (*) on PDF p. 1; Theorems 0.1 and 0.2 on PDF p. 2",
+      "url": "https://eisenbud.github.io/papers/pdfs/2006-002.pdf",
+      "role": "Degree versus linear span for actual exceptional-image ranks; minimal-degree fourfold classification and quadratic generation of rational normal curves."
+    },
+    {
+      "author": "Aldo Conca and Daniele Faenzi",
+      "title": "A remark on hyperplane sections of rational normal scrolls",
+      "locator": "Introduction and Section 2, PDF pp. 1-3",
+      "url": "https://dfaenzi.perso.math.cnrs.fr/publis/CF.RNS.pdf",
+      "role": "Primary cross-check of scroll dimensions, projective embeddings and linear rulings; no new theorem inferred from an unrelated hyperplane classification."
+    },
+    {
+      "author": "The Stacks Project Authors",
+      "title": "The cotangent complex of a local complete intersection",
+      "locator": "Section 92.14, Proposition 92.14.4, Tag 08SH",
+      "url": "https://stacks.math.columbia.edu/tag/08SH",
+      "role": "Two-term lci cotangent complex. The note separately proves generic conormal injectivity for the normal lci target before using ordinary-cotangent Ext."
+    },
+    {
+      "author": "The Stacks Project Authors",
+      "title": "Quadratic transformations",
+      "locator": "Section 54.3, Lemmas 54.3.1, 54.3.2 and 54.3.5, Tag 0AGP",
+      "url": "https://stacks.math.columbia.edu/tag/0AGP",
+      "role": "Regular-local surface point blowups, residue-field projective lines and strict decrease of the residual ideal length; rational normalization of remaining divisorial image curves."
     }
   ],
   "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness.",
@@ -664,6 +762,33 @@
       "review_status": "All four mathematical notes independently cross-reviewed in-session; original source statements read. Twelve universal positive-polynomial certificates, four polynomial identities and ninety separately labeled exact integer instances pass. No geometric machine formalization or external independent certification.",
       "inherited_input_boundary": "All actual-minimum/adopted-input qualifications remain. The curvilinear classification application and coefficient 1048 additionally use the internal pending-review all-Chern Du Val/free-double theorem; coefficient 1048 also uses the audited internal quartic-generation theorem. The general q4 budget uses pending-review fixed-cycle results. Both Hodge constants retain the intrinsic small-model Chern input.",
       "scope": "No assertion of a realized nonempty curvilinear minimum-selector example. Lambda and Delta need not vanish by these arguments. New dense tuples are not asserted to extend a fixed earlier retained tuple. Sigma_q is not the old quartic MMP tau. No sublinear complete integral CY source-volume competitor, uniform V/Hodge/birational bound, or all-smooth-model deformation finiteness.",
+      "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19"
+    },
+    {
+      "date_utc": "2026-10-30",
+      "batch": 7,
+      "previous_attempt_commit": "08e391ee27eafd8b429f3419099c33a79a4f1fee",
+      "working_head_at_start": "08e391ee27eafd8b429f3419099c33a79a4f1fee",
+      "working_head_at_baseline_verification": "f4d689e67be996f2eb22145e62766f7e0c6e082b",
+      "main_results": [
+        "For the normalized actual first-base blowup, the finite graph map gives Delta=sum b_i e_i with positive integral e_i=PME_i+M^2E_i. The full exceptional-image restriction rank is at most 3Delta.",
+        "Actual atomicity excludes every first-image-contracted prime that is not already source-exceptional when r-3Delta>=2; the integer defect budget verifies this for floor(V^(1/4))>=468. The original source first map contracts no source prime, without adding a Du Val or finite-base assumption.",
+        "The normalized graph to first-image morphism has fibers of dimension at most one, but is not asserted small. Its remaining divisorial image curves have rational normalization, by generic regular-local surface principalization with residue-field extensions retained; their contraction fibers are not thereby rational.",
+        "In the actual finite-curvilinear branch, a nef-big divisor on a general moving surface gives lambda<=4Delta^3. A common raw-span argument strengthens this to lambda<=4(max k_p)^2*Delta under explicit codimension and positive-square conditions, automatic for floor(V^(1/4))>=468; reduced finite base gives lambda<=4Delta.",
+        "A general section-atomic complete birational threefold system with h1(O)=0, r>=9 and d>=2r-7 has no rational-normal-curve residual. Koszul quadric lifting gives a fixed minimal-degree fourfold host whose scroll ruling would force a forbidden actual source prime.",
+        "The finite-curvilinear detector consequence ker c3=0 is obtained under its separately identified pending-review full-ring input. This geometric route does not use the orbifold HN input and is not misreported as stronger than the larger historical package.",
+        "A separate numerical specialization of the existing pending-review full-cone Ext criterion gives vanishing in every negative weight of absolute value at least two for V^(1/4)>=136, and in every negative weight for V^(1/4)>=327, conditional on the required crepant lci CY ample model and full-cone bridge. The current model construction is still only asserted from V>=168^4."
+      ],
+      "proofs": [
+        "work/general-first-image-contraction.md",
+        "work/curvilinear-cohomology-budget.md",
+        "work/atomic-quadric-hull.md",
+        "work/low-chern-cone-cutoff.md"
+      ],
+      "arithmetic_check": "output/first-image-check.json",
+      "review_status": "Independent mathematical subanalyses and adversarial cross-review in-session; primary statements directly checked. Fifteen exact identities and twelve universal nonnegative-coefficient certificates pass. No finite sample scan, geometric machine formalization or external independent certification.",
+      "inherited_input_boundary": "All actual selector and adopted-input qualifications persist. The general no-source-prime and quadric-hull theorems do not add the internal Du Val/free-double input. The finite-curvilinear application retains it. The detector corollary and full-cone numerical cutoff each retain their own distinct pending-review inputs; the latter is an application of an existing theorem, not a new proof of it.",
+      "scope": "No realized nonempty minimum-selector example is asserted. Delta and lambda are not proved zero; no uniform cohomology stabilization degree is obtained. The full CY ample model is distinguished from the normalized first image. No old quartic MMP tau lower bound, sublinear complete integral CY source competitor, uniform V/Hodge/birational bound, or deformation finiteness of all smooth models is proved.",
       "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19"
     }
   ]

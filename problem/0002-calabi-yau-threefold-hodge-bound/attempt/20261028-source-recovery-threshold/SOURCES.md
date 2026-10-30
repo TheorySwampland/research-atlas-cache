@@ -2,6 +2,35 @@
 
 参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
 
+## 第七批次新增来源与证明边界（2026-10-30 UTC）
+
+新增 [一般第一像与源素因子](work/general-first-image-contraction.md)、[有限曲线型上同调预算](work/curvilinear-cohomology-budget.md)、[固定二次包络排除 RNC](work/atomic-quadric-hull.md) 和 [历史完整锥判据的低 Chern 特化](work/low-chern-cone-cutoff.md)。最后一篇明确是既有内部定理的数值应用，不是新的 orbifold HN 证明。新稿经内部交叉审阅，尚未机器形式化或外部独立认证。
+
+**一般图与次数预算。** [Stacks Project, 37.44.1 / 02LS](https://stacks.math.columbia.edu/tag/02LS) 核对 proper 加 finite fibers 得 finite；[29.38.7 / 0892](https://stacks.math.columbia.edu/tag/0892) 核对有限正规化保持相对 ample 的使用。正规图仅被证明有限映到乘积，不被误作普通 graph 的闭嵌入。[Eisenbud–Green–Hulek–Popescu 原始作者 PDF](https://eisenbud.github.io/papers/pdfs/2006-002.pdf) 第 1 页的 degree–span 不等式直接用于每个实际 Rees 例外分量的限制秩；其 Theorems 0.1–0.2（第 2 页）给四维最小次数分类和有理正规曲线的二次生成。[Conca–Faenzi 原稿](https://dfaenzi.perso.math.cnrs.fr/publis/CF.RNS.pdf) 的 introduction 与 Section 2 核对 scroll 的维数、嵌入和线性 ruling。核心 RNC 证明另外直接写出 Koszul 提升，不假定中间像 CM、项目正规或 $H^1(M)=0$。
+
+**剩余收缩像曲线。** [Stacks Project, Section 54.3 / 0AGP](https://stacks.math.columbia.edu/tag/0AGP)，尤其 Lemmas 54.3.1、54.3.2、54.3.5，核对二维 regular-local 理想的点吹起、例外 $\mathbf P^1$、正则性和残余长度递减；[54.17.1 / 0C5R](https://stacks.math.columbia.edu/tag/0C5R) 另给正则曲面分解。证明保留中心剩余域的有限扩张。得到的是第一像侧曲线的正规化为 $\mathbf P^1$，没有将它混同为收缩纤维的有理性或 $R^1$ 消失。
+
+**厚度与上同调。** [Kollár, Singularities of pairs](https://arxiv.org/pdf/alg-geom/9601026)，Theorem 2.17.1（PDF 第 13 页）及 2.17.3、2.17.6（PDF 第 14 页）直接核对全局 KV 与相对 GR 的准确使用。平面及共同 raw span 的逆像可以有额外曲线；新证明先用实际原子性排除未标记的除子，再选一般曲面不含剩余固定曲线。所得 $k_*\ell-J$ 的有效 Cartier 比较保留非约化厚度。$\lambda\le4k_*^2\Delta$ 的应用仍继承有限曲线型分类和 smallness 的全部输入，其中 all-Chern Du Val／自由双倍是内部待复核结果，不是三份明确采用稿件之一。
+
+**本批新读的固定版本内部资料。** 下表原文均在同一 CY 单元；准确 blob SHA、大小和读取角色写入 provenance。
+
+| 文件 | 本次使用与范围 |
+| --- | --- |
+| [parameter-base-cubic-kernel-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/parameter-base-cubic-kernel-bound.md) | 核对消失部分只需 $a>\beta$，而三维核上界才需 $a\ge\beta+4$；长度五不是该一般消失定理的假设。新 RNC 几何证明独立于此检测器。 |
+| [cubic-weight-quartic-detection.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/cubic-weight-quartic-detection.md) | 保留 full ring、实际 conormal map、$a\ge\max\{3,M+2\}$ 和 $d\ge2a+1$。不从任意 Artin tangent 推回 full-ring tangent。 |
+| [cartier-cone-cyclotomic-constant-obstruction.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/cartier-cone-cyclotomic-constant-obstruction.md) | 只对已经实际积分的 graded extension 使用常数值障碍；未移用小基底范围的“primary zero 自动积分”。 |
+| [parameter-base-minimum-cubic-kernel-vanishing.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/parameter-base-minimum-cubic-kernel-vanishing.md) | 核对历史高 Chern 的 scroll／pencil 机制；本批不用其高 Chern 或 free-pencil 输入。 |
+| [finite-base-degree-seven-syzygy-count.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-degree-seven-syzygy-count.md) | 识别既有混合 Artin 配对结构，避免把原 annihilator 等式冒称新结果。 |
+| [minimum-selector-positive-prime-degree.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-positive-prime-degree.md) | 实际 nef minimum 的正素因子次数 floor。floor 本身无附加 Chern 或体积门槛；$V\ge137,c\le2V+24$ 只用于其后续 weight-seven 数值应用。 |
+| [cdv-full-cone-negative-tangent-vanishing.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/cdv-full-cone-negative-tangent-vanishing.md) | 额外采用才得到完整负权 cutoff；本批精确验证 $x=136,327$ 的全范围正多项式特化，未独立重证其 orbifold HN 定理。 |
+| [semismall-cone-tangent-source-injection.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/semismall-cone-tangent-source-injection.md) | 只使用其完整锥 cotangent-complex 同构；同文另一个 semismall source injection 的 genus 假设不在此应用中。 |
+
+[Stacks Project, Proposition 92.14.4 / 08SH](https://stacks.math.columbia.edu/tag/08SH) 的两项 cotangent complex 与正文的泛点单射证明核对：这里 normal lci 的 ordinary $\Omega$ 与 cotangent complex 给相同 derived Ext；没有误换成仅 locally trivial 的 $H^1(T_Y(-wA))$。原始 Guenancia／GKPT 结果没有被当成直接声称该内部 full-cone 消失定理。
+
+本轮还重读 all-Chern normality、nef-big conductor、degree-one-normalization-base-obstruction，以及与旧字段有关的 nonextracting-field-production 范围。当前一阶像结构定理不自动覆盖旧 proper-field normal closure，也未改变旧 $\tau$ 的含义。
+
+[新算术脚本](script/check_first_image.py) 和 [输出](output/first-image-check.json) 给 15 个精确恒等式、12 个全参数非负系数证书；不把有限数值扫描、局部基点模型或抽象锥当成实际最小 CY 的实现。Forum #19 已只读核查；未读取其他 problem 目录，亦未把其他单元讨论当成数学输入。
+
 ## 第六批次新增来源与证明边界（2026-10-29 UTC）
 
 新增 [第一正规像的小收缩](work/curvilinear-small-image.md)、[三次伴随与完整环](work/finite-base-cubic-recovery.md)、[有符号伴随的源端障碍](work/signed-adjoint-source-barrier.md)、[dense 偶数截面与 Hodge 常数](work/dense-even-hodge-control.md)。四稿已经内部交叉审阅；几何尚未被机器形式化或外部独立认证。

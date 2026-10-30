@@ -1,10 +1,119 @@
-# 源端恢复：孤立小收缩、完整环识别与临界代价
+# 源端恢复：一般第一像、基点厚度与孤立缺陷
 
-更新日期：2026-10-29（UTC）。状态：第六批次完成曲线型分支第一正规像的小收缩定理、实际三次伴随空间识别、负伴随的临界恢复代价，以及残余 Hodge 常数改进。新结果经过内部交叉核查；继承的 conductor、固定循环、小模型 Chern 等研究输入仍保留待独立数学复核的地位。**尚未得到统一体积上界或原始全局 Hodge 上界。**
+更新日期：2026-10-30（UTC）。状态：第七批次排除一般基底下高体积第一映射的源素因子收缩，建立有限曲线型分支的上同调厚度预算，并排除有理正规曲线残余。另单列历史完整锥判据在当前低 Chern 区域的数值后果。新结果经过内部交叉核查；继承研究输入仍保留待独立数学复核的地位。**尚未得到统一体积上界或原始全局 Hodge 上界。**
 
 工作目录为 `problem/0002-calabi-yau-threefold-hodge-bound/`，本次独立尝试为 `20261028-source-recovery-threshold`。参考仓库固定于 `535f63be490220aa2c32d32dcb444323f30d7892`。版本、原始证明和已采用输入的地位见 [SOURCES.md](../SOURCES.md)。
 
-## 当前结果：第六批次
+## 当前结果：第七批次
+
+承接 [08e391ee27ea](https://github.com/ACACIA0047/research-cache/commit/08e391ee27eafd8b429f3419099c33a79a4f1fee)。仍使用实际最小选择子
+
+$$V=H^3=\mu_{\rm mov}(X),\qquad
+r=h^0(X,H)=V/6+c_2(X)H/12,\qquad
+\Delta=V-M^3<26m^3,\quad m=\lfloor V^{1/4}\rfloor.$$
+
+源端是已审计的 nonfibred smooth-flop 残余；完整 CY ample 模型 $f:X\to T$ 从 $V\ge168^4$ 的既定范围取得。以下一般第一像结论不增加 Du Val 输入；有限曲线型结论仍保留该分类所需的自由双倍／内部 Du Val 依赖。
+
+### 1. 一般基底的例外像只占次线性截面维数
+
+令 $\beta:\mathcal B=\operatorname{Norm}\operatorname{Bl}_{\mathfrak b_A}T\to T$ 是实际原基理想的正规吹起，$P=\beta^*A=M+F$，$F=\sum b_iE_i$。$M$ 定义到第一正规像 $b:\mathcal B\to Y$ 的双有理态射。正规图的乘积态射 $(\beta,b):\mathcal B\to T\times Y$ **有限**，无需断言闭嵌入或 $\mathcal B$ 光滑、canonical、CM。
+
+每个 $E_i$ 的 $b$-像维数只能是一或二。定义
+
+$$e_i=PME_i+M^2E_i.$$
+
+若像是曲面，$M^2E_i\ge1$；若像是曲线，$\beta(E_i)=C_i$ 也必须是曲线，并有有限对应 $E_i\to C_i\times D_i$，所以
+
+$$PME_i=\nu_i(A\cdot C_i)(B\cdot D_i)\ge1.$$
+
+因此完整缺口精确分配为正整数预算
+
+$$\boxed{\Delta=\sum b_i e_i,\qquad e_i\in\mathbf Z_{>0},\qquad
+\#\{E_i\}\le\sum b_i\le\Delta.}$$
+
+非退化像的次数—张成空间界进一步给
+
+$$\operatorname{rank}\left[R_1\to\bigoplus_iH^0(E_i,M)\right]
+\le\sum_i(e_i+\dim b(E_i))\le3\Delta.$$
+
+其核 $W$ 是实际源截面空间，$\dim W\ge r-3\Delta$，全部截面同时消失于所有例外像。若有非 $\beta$-例外的素因子 $D$ 被 $b$ 收缩，一般收缩曲线满足 $M C=0$、$F C=P C>0$，故 $b(D)\subset b(F)$。于是 $W$ 的截面共同含有 $D$ 的实际源素因子；只要 $\dim W\ge2$ 就违反截面原子性。
+
+整数缺口给
+
+$$\boxed{r-3\Delta\ge\frac{m^3(m-468)}6+3.}$$
+
+故 $m\ge468$ 时，**第一完整 $H$-映射不收缩源素因子**。正规图到第一像的纤维至多一维，但仍可能有源例外曲面映到曲线；不能推广上一批有限曲线型分支的 smallness。剩余除子收缩的像曲线有 $\mathbf P^1$ 正规化：源基曲线一般点上的二维 regular-local 理想主化提供几何有理纤维，有限乘积对应迫使目标曲线有理。这里有理的是像曲线，不是另一投影的收缩纤维，故没有自动的 $R^1$ 消失。
+
+即使对核 $W$ 再主化，它只要有两个截面，源端 trace 仍是 $H$。在 $\dim W\ge6$ 的既定 $s(X)>42$ 范围内可证明其像三维，但新移动 cube 仍至少为 $r-3\Delta-3=V/6-O(V^{3/4})$。没有循环重用缺口估计，也没有源端体积下降。完整证明见 [general-first-image-contraction.md](../work/general-first-image-contraction.md)。
+
+### 2. 孤立上同调缺陷受到最大基点厚度控制
+
+在实际有限曲线型分支，原理想局部为 $(x,y,z^{k_p})$，普通吹起 $\mathcal X$ 已是 canonical Gorenstein，$K_{\mathcal X}=2E$，且 $\mathcal X\to Y$ small。沿用显式 crepant 主化 $q:Z\to\mathcal X$。在一般光滑 $S\in|M|$ 上设 $\ell=M|_S$、$J=q^*E|_S$，则
+
+$$K_S=\ell+2J,\qquad
+\ell^2=d=V-\Delta,\quad \ell J=\Delta,\quad J^2=-\Delta.$$
+
+先逐点使用包含例外 raw plane 的实际超平面，得到 $k_p\ell-J_p$ nef；和为 $\Delta\ell-J$。当 $d\ge4$ 时其平方为正。KV 消失使 $h^1(Z,nM)$ 从 $2\Delta$ 起不增。结合此前
+
+$$h^1(Z,nM)\le n^2\Delta,\qquad
+h^1(Z,nM)=\lambda\quad(n\gg0),$$
+
+给出 $\lambda\le4\Delta^3$。
+
+更强地，令 $k_*=\max k_p$，$\Lambda$ 是全部例外 raw planes 的共同线性张成空间。如果 $\operatorname{codim}\Lambda\ge2$，所有位于其逆像中的额外源素因子均被原子性排除；一般 $S$ 不包含剩余有限个固定曲线分量。通过一个包含 $\Lambda$ 的超平面 $G$，有 $k_*G-E\ge0$ 且为 Cartier，故
+
+$$D_*=k_*\ell-J\ \text{nef},\qquad
+D_*^2=k_*^2d-(2k_*+1)\Delta.$$
+
+平方为正时，同一论证从 $2k_*$ 起给单调性，因而
+
+$$\boxed{\lambda\le4k_*^2\Delta.}$$
+
+$m\ge468$ 统一满足这两个条件：余维至少 $r-3\Delta\ge3$，且 $d>3\Delta$。约化有限基底于是满足 $\lambda\le4\Delta$；单个厚点时恢复 $4\Delta^3$。证明允许 raw planes 重合及正规化逆像中的额外曲线，没有误将约化平面当成 Cartier 除子。
+
+另写出精确序列
+
+$$0\to\mathcal O_Y\to\omega_Y
+\to b_*\mathcal O_{2E}(2E)
+\to R^1b_*\mathcal O_{\mathcal X}\to0.$$
+
+中间例外层全局无上同调，并不迫使右端为零；不能把层满射直接升级为全局截面满射。新的界也不给统一稳定次数。见 [curvilinear-cohomology-budget.md](../work/curvilinear-cohomology-budget.md)。
+
+### 3. 有理正规曲线残余导致真正的源素因子矛盾
+
+这一核心结论只需光滑射影三维簇、$H^1(\mathcal O_X)=0$、完整双有理移动系统和截面原子性，不需要 $K_X=0$、nef $H$、curvilinear 或 Du Val。若 $r\ge9,d\ge2r-7$，一般余维三残余 $\Gamma$ 不在有理正规曲线上。
+
+关键是固定主化上的 Koszul 序列；$H^1(\mathcal O_Z)=H^2(-M)=0$ 使所有 $\Gamma$ 的 quadrics 提升为整个第一像的 quadrics，不需要错误的 $H^1(M)=0$。若 $\Gamma$ 落在有理正规曲线上，固定二次包络的一般截面就是这条曲线。于是原三维像包含于次数 $r-4$ 的四维最小次数簇。$r\ge9$ 排除线性空间、quadric 和四维 Veronese cone，剩下 rational normal scroll。其一般 $\mathbf P^3$ ruling 切出实际源素因子 $D$，而 $r-4$ 个独立超平面截面共同含 $D$，违反原子性。
+
+现有低 Chern 预算在 $V^{1/4}\ge51$ 已给更强的 $d\ge2r-5$。有限曲线型分支再结合明确记录待复核的完整环 parameter-base detector，且 $a=r-3>\Delta$，得到 $\ker c_3=0$；后一个不等式在 $V^{1/4}\ge157$ 已满足。此检测器路线排除具有非零初始切向量的实际三次权 graded extension，但本身不证明全部 $T_R^1(-3)$ 消失。见 [atomic-quadric-hull.md](../work/atomic-quadric-hull.md)。
+
+### 4. 更大历史输入包已有完整负权消失的数值后果
+
+单独复核历史完整锥判据
+
+$$c<w\delta-\delta^2/V\Longrightarrow T_R^1(-w)=0,\qquad
+\delta=r-3,\quad w\ge1.$$
+
+它使用额外的 orbifold HN 论证和 full-cone cotangent bridge，两项都仍待独立复核。这里 $R$ 是**完整 CY ample 模型的 section ring**，不是第一像的正规化环。正素因子次数 floor 本身不要求 $V\ge137$ 或 $c\le2V+24$；那是原文后续 weight-seven 应用的范围，已在新审计中区分。
+
+代入 $c<48V^{3/4}-36$ 的精确算式给：
+
+| 数值条件 | 额外历史输入下的结论 |
+| --- | --- |
+| $V^{1/4}\ge136$ | $T_R^1(-w)=0$ 对所有 $w\ge2$ |
+| $V^{1/4}\ge327$ | $T_R^1(-w)=0$ 对所有 $w\ge1$ |
+
+所需 crepant lci CY ample 模型仍必须存在；当前已审计的小模型范围是 $V\ge168^4$。因此 136 不是较低体积小模型构造定理。以上是历史判据的数值特化；在该更大输入包下，当前三次权消失比第 3 节的检测器结论更强，不能将后者冒称为所有历史方法都尚未得到的新消失结论。独立的新内容是第 3 节的实际源素因子机制。见 [low-chern-cone-cutoff.md](../work/low-chern-cone-cutoff.md)。
+
+### 5. 验证、接续方向与原题缺口
+
+四份证明和数值特化已交叉核查。[精确算术脚本](../script/check_first_image.py) 用标准 Python 有理系数多项式验证 15 个恒等式、12 个全参数非负系数证书，见 [输出](first-image-check.json)；没有用有限样例扫描代替一般证明，也没有将几何输入机器认证。
+
+下一步应处理剩余源例外曲面到有理曲线的实际收缩、非零 $\Delta$ 及基点最大厚度，而非重复从辅助小 cube 恢复相同的 $H$。在有限曲线型分支，即使控制了 $\lambda$，也没有使原基底消失；即使原系统自由，完整源体积仍是 $V$。若从负权消失导出体积矛盾，还缺一个独立的、确实迫使相关延拓存在的定理，现有论证没有提供它。
+
+**距离 CY3 #2 的缺口保持明确：** 未得到旧 quartic MMP 参数 $\tau\ge aV^{-\gamma}$（$\gamma<1/12$），未构造同一实际 CY flop 类内完整体积 $CV^\theta$（$\theta<1$）的整大可动竞争类，也未统一控制 $V$。单个分支或构型排除、全局 Hodge／双有理有界性、所有光滑模型的变形有限性仍是不同层次的命题。以下保留此前六批次的证明摘要作为历史记录。
+
+## 历史结果：第六批次
 
 承接 [687f9ff1b52b](https://github.com/ACACIA0047/research-cache/commit/687f9ff1b52bf10c48749fce1d25b07ec61ef74f)。仍以实际最小体积 $V=H^3=\mu_{\rm mov}(X)$ 为唯一源端体积变量；$H$ 在选择子的光滑 nef 模型上，$\Delta=V-M^3$ 是完整第一次映射的原基点损失。原子性、非纤维化 smooth-flop 范围、采用输入和待复核研究输入均保持原审计。
 

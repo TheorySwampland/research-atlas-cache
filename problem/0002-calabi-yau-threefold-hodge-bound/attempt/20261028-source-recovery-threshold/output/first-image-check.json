@@ -1,0 +1,667 @@
+{
+  "title": "Exact first-image arithmetic certificates",
+  "arithmetic": "standard Python Fraction; exact multivariate coefficient dictionaries",
+  "scope": "Conditional arithmetic only. No check here certifies geometry, nefness, cohomology vanishing, cone deformation criteria, or realization by an actual CY selector.",
+  "hypotheses": {
+    "floor_volume": "m is a nonnegative integer, V >= m^4, c >= 0, r = V/6 + c/12",
+    "integer_base_budget": "Delta is a nonnegative integer and Delta < 26*m^3, hence Delta <= 26*m^3-1",
+    "continuous_volume": "x = V^(1/4) > 0, Delta < 26*x^3, c < 48*x^3-36",
+    "cone_interval": "0 <= c <= cmax = 48*x^3-36; cone weight w is 1 or 2 in the endpoint checks"
+  },
+  "identities": [
+    {
+      "name": "floor_section_budget",
+      "description": "Every term on the right is nonnegative under the integer base budget; therefore r-3Delta >= m^3(m-468)/6+3.",
+      "holds": true,
+      "lhs_coefficients": {
+        "1": "-3",
+        "Delta": "-3",
+        "c": "1/12",
+        "m^3": "78",
+        "m^4": "-1/6",
+        "V": "1/6"
+      },
+      "rhs_coefficients": {
+        "1": "-3",
+        "Delta": "-3",
+        "c": "1/12",
+        "m^3": "78",
+        "m^4": "-1/6",
+        "V": "1/6"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "residual_degree_exact_positive_slacks",
+      "description": "Both slacks are positive under the strict retained bounds, giving d-(2r-5)>2V/3-34V^(3/4)+11.",
+      "holds": true,
+      "lhs_coefficients": {
+        "1": "-6",
+        "x^3": "34",
+        "Delta": "-1",
+        "c": "-1/6"
+      },
+      "rhs_coefficients": {
+        "1": "-6",
+        "x^3": "34",
+        "Delta": "-1",
+        "c": "-1/6"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "residual_degree_cutoff_factorization",
+      "description": "At x>=51 the displayed lower bound is at least 11.",
+      "holds": true,
+      "lhs_coefficients": {
+        "1": "11",
+        "x^3": "-34",
+        "x^4": "2/3"
+      },
+      "rhs_coefficients": {
+        "1": "11",
+        "x^3": "-34",
+        "x^4": "2/3"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "small_base_exact_positive_slack",
+      "description": "Thus a-Delta > V/6-26V^(3/4)-3, with a=r-3.",
+      "holds": true,
+      "lhs_coefficients": {
+        "x^3": "26",
+        "Delta": "-1",
+        "c": "1/12"
+      },
+      "rhs_coefficients": {
+        "x^3": "26",
+        "Delta": "-1",
+        "c": "1/12"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "lambda_surface_square",
+      "description": "Uses only the formal substitutions ell^2=d, ell.J=Delta, J^2=-Delta in (Delta*ell-J)^2.",
+      "holds": true,
+      "lhs_coefficients": {
+        "Delta": "-1",
+        "Delta^2": "-2",
+        "Delta^2*d": "1"
+      },
+      "rhs_coefficients": {
+        "Delta": "-1",
+        "Delta^2": "-2",
+        "Delta^2*d": "1"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "adjoint_surface_decomposition",
+      "description": "Exact identity n*ell-K_S=(n-1-2Delta)*ell+2D when K_S=ell+2J.",
+      "holds": true,
+      "lhs_coefficients": {
+        "J": "-2",
+        "ell": "-1",
+        "n*ell": "1"
+      },
+      "rhs_coefficients": {
+        "J": "-2",
+        "ell": "-1",
+        "n*ell": "1"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "lambda_cubic_bound_arithmetic",
+      "description": "Given the separate geometric monotonicity and h^1(nM)<=n^2Delta inputs, substituting n=2Delta gives 4Delta^3.",
+      "holds": true,
+      "lhs_coefficients": {
+        "Delta^3": "4"
+      },
+      "rhs_coefficients": {
+        "Delta^3": "4"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "maximum_thickness_square_decomposition",
+      "description": "At d>=3Delta+1, k>=1, this proves positivity; at d=3Delta+1 the last summand is zero.",
+      "holds": true,
+      "lhs_coefficients": {
+        "d*k^2": "1",
+        "Delta": "-1",
+        "Delta*k": "-2"
+      },
+      "rhs_coefficients": {
+        "d*k^2": "1",
+        "Delta": "-1",
+        "Delta*k": "-2"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "d_greater_than_three_Delta_floor_slack",
+      "description": "Thus d-3Delta=V-4Delta >= m^3(m-104)+4.",
+      "holds": true,
+      "lhs_coefficients": {
+        "1": "-4",
+        "Delta": "-4",
+        "m^3": "104",
+        "m^4": "-1",
+        "V": "1"
+      },
+      "rhs_coefficients": {
+        "1": "-4",
+        "Delta": "-4",
+        "m^3": "104",
+        "m^4": "-1",
+        "V": "1"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "maximum_thickness_adjoint_decomposition",
+      "description": "Exact identity needed if D_*=k*ell-J is separately proved nef.",
+      "holds": true,
+      "lhs_coefficients": {
+        "J": "-2",
+        "ell": "-1",
+        "n*ell": "1"
+      },
+      "rhs_coefficients": {
+        "J": "-2",
+        "ell": "-1",
+        "n*ell": "1"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "maximum_thickness_lambda_bound_arithmetic",
+      "description": "The same conditional cohomology argument now gives 4*k^2*Delta; k=1 specializes to 4*Delta.",
+      "holds": true,
+      "lhs_coefficients": {
+        "Delta*k^2": "4"
+      },
+      "rhs_coefficients": {
+        "Delta*k^2": "4"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "cone_weight_1_derivative_numerator",
+      "description": "After dividing by 72*x^4, this is -dF/dc. A positive value certifies strict decrease in c.",
+      "holds": true,
+      "lhs_coefficients": {
+        "1": "-36",
+        "x^4": "68",
+        "c": "1"
+      },
+      "rhs_coefficients": {
+        "1": "-36",
+        "x^4": "68",
+        "c": "1"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "cone_weight_1_endpoint_numerator",
+      "description": "Exact numerator of F(weight, cmax, x), with positive denominator 36*x^4.",
+      "holds": true,
+      "lhs_coefficients": {
+        "1": "-1296",
+        "x^3": "1728",
+        "x^4": "1152",
+        "x^6": "-576",
+        "x^7": "-1632",
+        "x^8": "5"
+      },
+      "rhs_coefficients": {
+        "1": "-1296",
+        "x^3": "1728",
+        "x^4": "1152",
+        "x^6": "-576",
+        "x^7": "-1632",
+        "x^8": "5"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "cone_weight_2_derivative_numerator",
+      "description": "After dividing by 72*x^4, this is -dF/dc. A positive value certifies strict decrease in c.",
+      "holds": true,
+      "lhs_coefficients": {
+        "1": "-36",
+        "x^4": "62",
+        "c": "1"
+      },
+      "rhs_coefficients": {
+        "1": "-36",
+        "x^4": "62",
+        "c": "1"
+      },
+      "difference_coefficients": {}
+    },
+    {
+      "name": "cone_weight_2_endpoint_numerator",
+      "description": "Exact numerator of F(weight, cmax, x), with positive denominator 36*x^4.",
+      "holds": true,
+      "lhs_coefficients": {
+        "1": "-1296",
+        "x^3": "1728",
+        "x^4": "936",
+        "x^6": "-576",
+        "x^7": "-1488",
+        "x^8": "11"
+      },
+      "rhs_coefficients": {
+        "1": "-1296",
+        "x^3": "1728",
+        "x^4": "936",
+        "x^6": "-576",
+        "x^7": "-1488",
+        "x^8": "11"
+      },
+      "difference_coefficients": {}
+    }
+  ],
+  "positive_coefficient_certificates": [
+    {
+      "name": "plane_span_codimension_at_m_468",
+      "description": "For all real t>=0, the lower bound is strictly greater than 2. Hence the required codimension >=2 is certified for integer m>=468.",
+      "substitutions": {
+        "m": {
+          "1": "468",
+          "t": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t"
+      ],
+      "shifted_coefficients": {
+        "1": "1",
+        "t": "17083872",
+        "t^2": "109512",
+        "t^3": "234",
+        "t^4": "1/6"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "1",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "at_least_six_sections_at_m_469",
+      "description": "For every m>=469, the floor-section lower bound is greater than 6, in particular at least 6.",
+      "substitutions": {
+        "m": {
+          "1": "469",
+          "t": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t"
+      ],
+      "shifted_coefficients": {
+        "1": "103161691/6",
+        "t": "51910796/3",
+        "t^2": "110215",
+        "t^3": "704/3",
+        "t^4": "1/6"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "103161691/6",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "residual_degree_at_x_51",
+      "description": "The lower polynomial is >=11 for every x>=51; the actual residual degree difference is strictly larger.",
+      "substitutions": {
+        "x": {
+          "1": "51",
+          "t": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t"
+      ],
+      "shifted_coefficients": {
+        "1": "11",
+        "t": "88434",
+        "t^2": "5202",
+        "t^3": "102",
+        "t^4": "2/3"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "11",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "small_base_at_x_157",
+      "description": "The displayed lower bound is strictly positive for all x>=157.",
+      "substitutions": {
+        "x": {
+          "1": "157",
+          "t": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t"
+      ],
+      "shifted_coefficients": {
+        "1": "3869875/6",
+        "t": "1971920/3",
+        "t^2": "12403",
+        "t^3": "236/3",
+        "t^4": "1/6"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "3869875/6",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "lambda_surface_square_at_d_4_Delta_1",
+      "description": "All coefficients are nonnegative, so D^2>=1 for every d>=4 and Delta>=1.",
+      "substitutions": {
+        "d": {
+          "1": "4",
+          "u": "1"
+        },
+        "Delta": {
+          "1": "1",
+          "s": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "s",
+        "u"
+      ],
+      "shifted_coefficients": {
+        "u": "1",
+        "s": "3",
+        "s*u": "2",
+        "s^2": "2",
+        "s^2*u": "1"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "0",
+      "strictly_positive_for_all_parameters": false
+    },
+    {
+      "name": "maximum_thickness_square_positive",
+      "description": "Coefficientwise nonnegativity proves D_*^2>=1 simultaneously for k>=1, Delta>=1, d>=3Delta+1.",
+      "substitutions": {
+        "k": {
+          "1": "1",
+          "t": "1"
+        },
+        "Delta": {
+          "1": "1",
+          "s": "1"
+        },
+        "d": {
+          "1": "4",
+          "u": "1",
+          "s": "3"
+        }
+      },
+      "nonnegative_variables": [
+        "t",
+        "s",
+        "u"
+      ],
+      "shifted_coefficients": {
+        "u": "1",
+        "t": "6",
+        "t*u": "2",
+        "t*s": "4",
+        "t^2": "4",
+        "t^2*u": "1",
+        "t^2*s": "3"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "0",
+      "strictly_positive_for_all_parameters": false
+    },
+    {
+      "name": "d_greater_than_three_Delta_at_m_104",
+      "description": "The lower bound is >=4 for every m>=104, hence d>3Delta (and, for integral data, d>=3Delta+1).",
+      "substitutions": {
+        "m": {
+          "1": "104",
+          "t": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t"
+      ],
+      "shifted_coefficients": {
+        "1": "4",
+        "t": "1124864",
+        "t^2": "32448",
+        "t^3": "312",
+        "t^4": "1"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "4",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "cone_weight_1_strict_c_decrease",
+      "description": "F decreases strictly with c throughout x>=1, c>=0, hence its minimum on the permitted interval is at cmax.",
+      "substitutions": {
+        "x": {
+          "1": "1",
+          "t": "1"
+        },
+        "c": {
+          "s": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t",
+        "s"
+      ],
+      "shifted_coefficients": {
+        "1": "32",
+        "s": "1",
+        "t": "272",
+        "t^2": "408",
+        "t^3": "272",
+        "t^4": "68"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "32",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "cone_weight_1_endpoint_positive_at_x_327",
+      "description": "Every shifted coefficient is nonnegative and the constant is positive, proving F>0 for every x>=327 and 0<=c<=cmax.",
+      "substitutions": {
+        "x": {
+          "1": "327",
+          "t": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t"
+      ],
+      "shifted_coefficients": {
+        "1": "495168654396442005",
+        "t": "2011714178823396792",
+        "t^2": "42927969882757932",
+        "t^3": "393377647940424",
+        "t^4": "2003664473982",
+        "t^5": "6124618440",
+        "t^6": "11233836",
+        "t^7": "11448",
+        "t^8": "5"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "495168654396442005",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "cone_weight_2_strict_c_decrease",
+      "description": "F decreases strictly with c throughout x>=1, c>=0, hence its minimum on the permitted interval is at cmax.",
+      "substitutions": {
+        "x": {
+          "1": "1",
+          "t": "1"
+        },
+        "c": {
+          "s": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t",
+        "s"
+      ],
+      "shifted_coefficients": {
+        "1": "26",
+        "s": "1",
+        "t": "248",
+        "t^2": "372",
+        "t^3": "248",
+        "t^4": "62"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "26",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "cone_weight_2_endpoint_positive_at_x_136",
+      "description": "Every shifted coefficient is nonnegative and the constant is positive, proving F>0 for every x>=136 and 0<=c<=cmax.",
+      "substitutions": {
+        "x": {
+          "1": "136",
+          "t": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t"
+      ],
+      "shifted_coefficients": {
+        "1": "3240014224816880",
+        "t": "9659525406674944",
+        "t^2": "492079644392960",
+        "t^3": "10814287956928",
+        "t^4": "132253799336",
+        "t^5": "971087872",
+        "t^6": "4279616",
+        "t^7": "10480",
+        "t^8": "11"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "3240014224816880",
+      "strictly_positive_for_all_parameters": true
+    },
+    {
+      "name": "cone_delta_positive_for_all_weights_extension",
+      "description": "At x>=136, c>=0, delta>0. Thus the weight-2 result also implies F(w)>0 for every w>=2, because F is affine increasing in w.",
+      "substitutions": {
+        "x": {
+          "1": "136",
+          "t": "1"
+        },
+        "c": {
+          "s": "1"
+        }
+      },
+      "nonnegative_variables": [
+        "t",
+        "s"
+      ],
+      "shifted_coefficients": {
+        "1": "171050999/3",
+        "s": "1/12",
+        "t": "5030912/3",
+        "t^2": "18496",
+        "t^3": "272/3",
+        "t^4": "1/6"
+      },
+      "all_coefficients_nonnegative": true,
+      "constant": "171050999/3",
+      "strictly_positive_for_all_parameters": true
+    }
+  ],
+  "cone_certificates": [
+    {
+      "weight": 1,
+      "cutoff": 327,
+      "interval": "0 <= c <= 48*x^3-36",
+      "endpoint_numerator_coefficients": {
+        "1": "-1296",
+        "x^3": "1728",
+        "x^4": "1152",
+        "x^6": "-576",
+        "x^7": "-1632",
+        "x^8": "5"
+      },
+      "endpoint_denominator": "36*x^4",
+      "derivative_denominator": "72*x^4",
+      "negative_derivative_numerator_coefficients": {
+        "1": "-36",
+        "x^4": "68",
+        "c": "1"
+      },
+      "shifted_endpoint_coefficients": {
+        "1": "495168654396442005",
+        "t": "2011714178823396792",
+        "t^2": "42927969882757932",
+        "t^3": "393377647940424",
+        "t^4": "2003664473982",
+        "t^5": "6124618440",
+        "t^6": "11233836",
+        "t^7": "11448",
+        "t^8": "5"
+      },
+      "endpoint_constant": "495168654396442005",
+      "proved_for_all_parameters": true
+    },
+    {
+      "weight": 2,
+      "cutoff": 136,
+      "interval": "0 <= c <= 48*x^3-36",
+      "endpoint_numerator_coefficients": {
+        "1": "-1296",
+        "x^3": "1728",
+        "x^4": "936",
+        "x^6": "-576",
+        "x^7": "-1488",
+        "x^8": "11"
+      },
+      "endpoint_denominator": "36*x^4",
+      "derivative_denominator": "72*x^4",
+      "negative_derivative_numerator_coefficients": {
+        "1": "-36",
+        "x^4": "62",
+        "c": "1"
+      },
+      "shifted_endpoint_coefficients": {
+        "1": "3240014224816880",
+        "t": "9659525406674944",
+        "t^2": "492079644392960",
+        "t^3": "10814287956928",
+        "t^4": "132253799336",
+        "t^5": "971087872",
+        "t^6": "4279616",
+        "t^7": "10480",
+        "t^8": "11"
+      },
+      "endpoint_constant": "3240014224816880",
+      "proved_for_all_parameters": true
+    }
+  ],
+  "summary": {
+    "all_checks_passed": true,
+    "identity_count": 15,
+    "positive_coefficient_certificate_count": 12,
+    "cone_cutoffs": {
+      "weight_1": 327,
+      "weight_2_and_higher": 136
+    },
+    "finite_sample_testing_used": false,
+    "new_dependencies": []
+  }
+}
