@@ -310,3 +310,8 @@ This note proves an actual local marking-selection theorem for a larger sector t
 For a K3 fibration with nonregular fibrewise symmetry, the remaining target can now be stated at the level of geometry: control the cocycle (5.2), or prove a positive retained base twist in (5.7) for the chambers that can occur in the selected contact sequence. For elliptic and abelian fibrations, one must first control the generic `Pic^0` directions and find a replacement for the positive Chern coordinate. Simply invoking the relative cone theorem or relative finiteness does not accomplish either step.
 
 Even a successful fixed-seed contact cover would establish only finiteness inside that birational class and its actual lc coefficient. It would not produce bounded representatives for all birational classes, nor by itself prove global deformation finiteness.
+
+
+## Sixth-batch discharge of the virtual-regularity hypothesis
+
+When actual lifts generating the full relative numerical image are supplied, [maximal-null-normalizer.md](maximal-null-normalizer.md) makes the finite-index regularity assumption testable. Enumerate the mod-3 image of those generators and form Schreier generators for the congruence kernel. The full relative group is virtually regular exactly when each Schreier word satisfies the exact ample Chern equality detecting regularity. The numerical-action kernel is already regular by the relative ample criterion. Thus the collar theorem above can be invoked from a finite actual input package rather than an unverified group-theoretic assumption.

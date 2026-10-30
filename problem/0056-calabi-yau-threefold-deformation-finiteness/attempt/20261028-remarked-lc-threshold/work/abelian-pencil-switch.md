@@ -258,3 +258,8 @@ nonregular pencil changes, and unbounded optimized horizontal cost
 remains outside this new full-class criterion. Consequently no global
 smooth deformation-finiteness claim is made.
 
+
+
+## Sixth-batch continuation
+
+The shared-divisor branch is refined in [persistent-branch-localization.md](persistent-branch-localization.md): a fixed finite set of ramified prime valuations persists through arbitrary smooth markings and meets every flopping curve. [nonregular-pencil-return.md](nonregular-pencil-return.md) extends the periodic-prime obstruction from regular automorphisms to arbitrary actual birational selfmaps whenever infinitely many iterates return to actual pencils.

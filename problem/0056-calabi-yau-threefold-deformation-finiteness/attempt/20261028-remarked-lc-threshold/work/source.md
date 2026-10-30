@@ -118,3 +118,12 @@ They give \(C(Z)=D(B(Z))=B(D(Z))\), and finiteness of ordinary \(B(Z)\) is equiv
 This comparison is therefore an available bridge, not a new family-uniformity hypothesis left to assume. If an algebraically bounded set of smooth strict representatives meeting every target birational class were obtained, finite stratification would give finitely many fixed deformation seeds \(Z_i\) and all targets would lie in \(\bigcup_i C(Z_i)\). Individual model finiteness for those finitely many seeds would suffice; no common lc coefficient across the entire representative family is needed.
 
 The remaining global inputs are coverage by such smooth representatives or another finite alternating-component cover, and fixed-seed selection for the seeds not reached by the present mechanisms. Bounded singular representatives require a separate smooth/crepant-realization bridge before this reduction applies. Neither input is supplied here, and the original global question remains unresolved.
+
+
+## Sixth-batch source boundary
+
+This batch adopts the pinned unit's complete proofs of the full-null contraction, equidimensional Chern cover and singular product factor. It uses only the rational semiample branch supplied by the actual pencil systems, not an unproved numerical-semiampleness statement and not the withdrawn universal lower bound on (c_2) of arbitrary prime divisors.
+
+The open-product step uses standard threefold canonical MMP and Kawamata flop connectivity. The recurrence-return statements are proved in [nonregular-pencil-return.md](nonregular-pencil-return.md) by an explicit mod-3 matrix logarithm/exponential and Strassmann argument. The maximal-null construction is the actual semiample (c_2)-contraction of Oguiso–Sakurai; the new use is the exact stabilizer / congruence test.
+
+The Kummer note uses the standard scalar quotient-type CY3 and derives the projective small contraction, branch contacts and quadratic degree growth directly. It is not presented as a new quotient construction. All growing links there are conjugate by actual automorphisms, so they do not produce infinitely many ordinary smooth models.

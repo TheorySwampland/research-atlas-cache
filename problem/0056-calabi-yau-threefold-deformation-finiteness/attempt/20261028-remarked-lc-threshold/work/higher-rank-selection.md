@@ -286,3 +286,8 @@ The point of this calculation is a verifiable matrix pattern which forces the re
 Both certificates make a finite re-marking procedure concrete and attach a numerical actual-member bound to it. The degree version uses a terminal rational closed-movable sector and its finite flop histories; the actual-Chern version uses the finite containment (12) and the convex-hull estimate (13). Failure to verify either certificate is not a counterexample to the target selector.
 
 Whenever either certificate covers the seed's whole smooth birational orbit, the inherited [closure theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-model-realization.md#proof-of-the-closure-theorem) makes its entire alternating deformation/birational component algebraically bounded, with at most the resulting ordinary-model bound many specified smooth deformation classes. This does not supply a finite collection of components or bounded representatives covering every strict CY3, and it does not prove that every seed admits one of the certificates.
+
+
+## Sixth-batch finite regularity certificate
+
+[maximal-null-normalizer.md](maximal-null-normalizer.md) gives a separate finite certificate for a supplied actual generating menu: enumerate the finite mod-3 image and test the Schreier generators of the congruence kernel by exact ample Chern equalities. This decides whether the supplied group is virtually regular. The test is complementary to the terminal-cone and Chern-convex-hull certificates above; passing it does not by itself prove either geometric coverage hypothesis.
