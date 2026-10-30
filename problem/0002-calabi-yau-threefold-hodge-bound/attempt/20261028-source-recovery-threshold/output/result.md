@@ -1,10 +1,62 @@
-# 源端恢复：Rees 局部化、有效稳定与厚点提升障碍
+# 源端恢复：高阶 jet 固定曲线与微分提升代价
 
-更新日期：2026-10-30（UTC）。状态：第八批次完成一般 Rees 支持局部化、有限曲线型分支的线性上同调界与有效稳定，以及实际截面环厚点变形和完整环提升障碍。三份新稿已内部交叉核查；继承研究输入仍保留待外部独立复核的地位。**尚未得到统一体积上界或原始全局 Hodge 上界。**
+更新日期：2026-10-29（America/Los_Angeles；UTC 2026-10-30）。第九批次将有限基底的高阶 Nadel 缺陷推到实际源曲线，给出次数及首项秩约束，并把完整环的切片提升代价识别为明确的微分项。新稿已内部交叉核查；历史输入与新推导均保留待外部独立数学复核的地位。**尚未得到统一体积或原题全局 Hodge 上界。**
 
-工作目录为 `problem/0002-calabi-yau-threefold-hodge-bound/`，本次独立尝试为 `20261028-source-recovery-threshold`。参考仓库固定于 `535f63be490220aa2c32d32dcb444323f30d7892`。版本、原始证明和已采用输入的地位见 [SOURCES.md](../SOURCES.md)。
+本尝试为 CY3 #2 的 20261028-source-recovery-threshold。参考仓库固定于 535f63be490220aa2c32d32dcb444323f30d7892。完整版本与证据地位见 [SOURCES.md](../SOURCES.md)。
 
-## 当前结果：第八批次
+## 当前结果：第九批次
+
+续算日期：2026-10-29（America/Los_Angeles；UTC 2026-10-30）；承接 [63896698cb00](https://github.com/ACACIA0047/research-cache/commit/63896698cb0034c601d9660212cc57204727f4d1)。继续保留实际 nonfibred smooth-flop 最小选择子、有限曲线型分类及各历史输入的准确范围；不把曲线次数当作完整除子体积。
+
+**Nadel 缺陷必须回到每个原基点。** 写 $I_p=(x,y,z^{k_p})$、$\Delta=\sum k_p>0$、$W_j=H^0(HI^{j+1})$。当 $j>2,\dim W_j\ge2$ 时，令 $c=2/j$，由实际 $W_j$ 的基理想 $\mathfrak b_j$ 构造
+
+$$\mathfrak a_j=\mathcal J_X(I^{1-c}\mathfrak b_j^c)\subset I.$$
+
+在指定主化上用绝对消失加 Serre 定理证明所需高阶推前为零，得到
+
+$$H^{>0}(X,H\mathfrak a_j)=0,\qquad
+H^1(X,H\otimes I/\mathfrak a_j)\simeq H^0(B_0,H|_{B_0}).$$
+
+完整 $H$ 截面在 $B_0$ 上限制为零，但向 $V(\mathfrak a_j)$ 的截面满射，故每个基点必在其曲线分量上。进一步删掉零维 torsion 后，整个非约化 $B_0$ 仍作为闭子概形包含于纯一维 CM 源概形。这里没有声称约化曲线本身奇异；奇异性属于高阶系统在曲线一般点的横截理想。
+
+**这些实际固定曲线及例外首项有量化约束。** 横截 lct 不超过 $2/j$；二维局部 multiplicity–lct 不等式给
+
+$$\boxed{j^2\sum_{\text{distinct reduced }C}H\cdot C\le V.}$$
+
+基点均由其中正 $H$ 次数的曲线覆盖。按实际长度预算选择 $j$，次数规模为 $O(V^{1/3}\Delta^{2/3})$，仅代入一次既有估计可写为 $O(V^{5/6})$，不反推 $V$ 有界。每个原基点的例外平面首项系统都有公共零点，因此若 $s=\#\operatorname{Supp}B_0$，
+
+$$\dim W_j-\dim W_{j+1}\le\Delta\binom{j+3}{2}-s.$$
+
+$m\ge2964$ 是 $j=3$ 系统至少二维的一个充分范围；结论本身只需实际维数条件。见 [high-jet-source-curves.md](../work/high-jet-source-curves.md)。
+
+**lc 临界边界只能落在极端缺陷值。** 若某个实际 $G_j\in|L-jE|$ 满足 $(\mathcal X,(2/j)G_j)$ lc，则经 small morphism 推下的是 $K_Y+\Gamma_j$ 为 $\mathbf Q$-Cartier 的 lc 对，不预设 $K_Y$ 为 $\mathbf Q$-Cartier。Fujino 的 ample 消失给
+
+$$\lambda=\Delta,\qquad h^1(Z,nM)=\Delta\ (n\ge1),\qquad
+\operatorname{reg}(\nu_*\mathcal O_Y)=4.$$
+
+因此 $\lambda\ne\Delta$ 时所有这种实际残余边界都严格不 lc；没有证明存在 lc 边界，亦未把该 lct 等同于旧恢复阈值 $\tau$。
+
+**小收缩与 nef 失败各自给真实源曲线。** 普通基底吹起上一个约化纯一维收缩纤维下降为原 CY 源端中的曲线，其一次截面限制秩为一，次数等于与原基底的交长度，因而不超过 $\Delta$。另在 $V>27\Delta$ 时，$P-3F$ 不能 nef，否则 KV 消失与 $h^1(M)=\Delta$ 矛盾；所得同一源曲线满足 $q\le H\cdot C<3q$，并固定于所有非零 $W_j$（$j\ge2$）。只有等号 $H\cdot C=q$ 才说明它被第一映射收缩，不能把 $\Delta$ 的小纤维预算擅加到所有此类曲线上。见 [small-fiber-source-curves.md](../work/small-fiber-source-curves.md)。
+
+**厚点提升窗口现在有精确微分含义。** 令 $T$ 为完整 CY ample 模型、$R$ 为其完整环，与第一正规像 $Y$ 区分。Gorenstein 维数四、$a(R)=0$、穿孔 lci 和分次局部对偶给
+
+$$\Delta-s\le h^2(T,\Omega_T(2A))+3h^1(T,\Omega_T(3A))
++3\dim\operatorname{coker}\Gamma_4+\dim H^0_{\mathfrak m}(\Omega_R)_5,$$
+
+其中 $\Gamma_4$ 是 $R_1\otimes R_3\oplus\bigwedge^2R_2$ 的混合 Gaussian 映射。实际曲线型分支中，其像生成 $\Omega_T(4A)$ 这个层，但尚未证明全局截面映射满射。最后一项是权五顶点微分挠率，需要保留真正的 Kähler 关系。额外采用原 orbifold HN／完整锥消失时只去掉第一项；其他三项均未消失。见 [cone-differential-window.md](../work/cone-differential-window.md)。
+
+三份新稿完成内部交叉审查；[算术脚本](../script/check_source_curve_budget.py) 和 [输出](source-curve-budget-check.json) 核对 4 个精确恒等式、2 个全范围 cutoff、7 个 Euler 权数计算和四项对偶窗口，不认证几何。**尚未排除非空基底、得到旧 $\tau$ 的亚临界下界或构造实际亚线性完整体积竞争类；统一 $V$/Hodge／双有理有界性与所有光滑模型的变形有限性仍分别开放。**
+
+## 接下来真正需要补的论证
+
+1. 控制实际 \(W_j\) 的首项映射或固定源曲线：若在允许的阶数找到一个原基点，其约化例外平面首项无公共零点，即可排除这个非空有限曲线型分支。现有长度预算本身不证明这种生成。
+2. 将小纤维的源曲线等式 \(H[D_y]=\ell(B_0\cap D_y)\) 与实际限制秩、曲线邻域结合。基底厚度、非约化纤维及 formal 上同调仍可能承载缺陷；目前不能从约化纤维的次数或 genus 界推出 \(\lambda=0\)。
+3. 研究 \(\Gamma_4\) 的全局余核、真正 Kähler 关系后的权五顶点挠率，以及 \(H^1(T,\Omega_T(3A))\)。已有层生成和负切向消失不足以去掉它们；即使全部去掉，厚点预算至多先给 \(\Delta=s\)，仍须排除约化基点。
+4. 保留源端恢复的最终检验：任何新构造必须给同一 CY flop 类的实际整大可动除子及其完整体积，或给旧 proper-quartic \(\tau\) 的亚临界下界。上述曲线结论尚未完成这一步。
+
+单一 retained 四次分支的闭合、仍存的 earlier proper fields、全局 Hodge／双有理有界性，以及所有光滑模型的变形有限性继续分别处理。以下仅保存旧批次历史结论。
+
+## 第八批次结果（历史）
 
 承接 [05e069caf797](https://github.com/ACACIA0047/research-cache/commit/05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc)。继续使用已经审计的实际最小选择子
 

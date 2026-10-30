@@ -2,6 +2,31 @@
 
 参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
 
+## 第九批次新增来源与证明边界（2026-10-29 America/Los_Angeles；UTC 2026-10-30）
+
+新增 [高阶 jet 的实际源曲线](work/high-jet-source-curves.md)、[小纤维的源曲线识别](work/small-fiber-source-curves.md)、[完整环的微分提升窗口](work/cone-differential-window.md)。三稿经内部交叉核查，根端另行检查关键推导和原始定理，仍未获外部独立认证。有限曲线型、ordinary blowup 正规性与 smallness 继续保留其历史输入范围。
+
+**混合乘子理想、源支撑与次数。** [Lazarsfeld, A short course on multiplier ideals](https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.PCMI.Short.Course.MI.pdf)，Theorems 2.3–2.4，核查乘子理想与 Nadel 消失。新证明用绝对消失、Serre 和 Leray 明确得到相对推前为零；没有省略相对正性的依据。[de Fernex–Ein–Mustaţă, Multiplicities and log canonical threshold](https://arxiv.org/pdf/math/0205171)，Theorems 0.1、1.2，原文直接允许在光滑簇上子概形的不可约分量一般点取局部环，故二维公式 $e(I)\ge4/\operatorname{lct}(I)^2$ 可用于源曲线。它约束横截理想，不断言曲线本身奇异。
+
+**lc 端点。** [Fujino, Fundamental Theorems for the Log Minimal Model Program](https://www.math.kyoto-u.ac.jp/~fujino/2011-47-03-03.pdf)，Theorem 8.1，printed p. 751 / PDF p. 25，取空的 lc-center 并集及单位 non-lc ideal，直接给 lc 对的 ample 消失。这里只证明 $K_Y+\Gamma_j$ 为 $\mathbf Q$-Cartier，未误加 $K_Y$ 本身的该性质；没有假定 lc 边界存在。该残余 lct 与历史恢复 MMP 的 $\tau$ 分开。
+
+**真实小纤维与原基底交长。** [Stacks 0806](https://stacks.math.columbia.edu/tag/0806)，Lemma 31.33.5，给 ordinary blowup 的泛性质及唯一性；[0FVA](https://stacks.math.columbia.edu/tag/0FVA)，Lemma 42.59.11 的证明，识别 regular-immersion 的完整 Artin 例外射影平面。源曲线上的原基理想实际可逆，才使 $H[D_y]=\ell(B_0\cap D_y)$ 成立；一般 normalized Rees graph 或另一条仅满足 $q\le e<3q$ 的曲线不能自动套用这个等式。$\Delta$ 只控制正次数分量，不控制原 ample contraction 的 $H$-null 分量数。
+
+**分次对偶与 Gaussian。** [Stacks 08SH](https://stacks.math.columbia.edu/tag/08SH)，Proposition 92.14.4，及 [08PZ](https://stacks.math.columbia.edu/tag/08PZ)，Lemma 92.5.4，核查 lci cotangent complex 和其同调有限生成。[Stacks 0A81](https://stacks.math.columbia.edu/tag/0A81) 的局部对偶及 [0DW6](https://stacks.math.columbia.edu/tag/0DW6)，Lemma 47.21.6，支持维数四有限长度 Ext 的唯一度数；[Jeffries, Math 615: Local Cohomology](https://jack-jeffries.github.io/UM/LCnotes.pdf)，Theorem 4.58，printed p. 73，明确核对分次局部对偶的 $a$-shift。本稿从完整环的顶局部上同调独立算出 $a(R)=0$，不假定 standard grading。
+
+[Greb–Rollenske, Torsion and cotorsion in the sheaf of Kähler differentials on some mild singularities](https://arxiv.org/pdf/1012.5940)，Theorem 2、printed pp. 2–3，核查 normal lci 且 codimension-two smooth 时的微分反身性。只在穿孔锥使用该结论；不把 lci ample 模型等同于 lci 锥顶，也不将该文一般例子冒充实际最小 CY 分支反例。Gaussian 的正权 Euler 分裂是复向量空间分裂，不是线丛的代数联络。层生成与全局截面满射严格分开。
+
+本批重读并核查以下固定版本历史原文；准确 blob 与大小加入 provenance：
+
+| 文件 | 使用范围 |
+| --- | --- |
+| [semismall-cone-tangent-source-injection.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/semismall-cone-tangent-source-injection.md) | 完整 section cone 的穿孔 torsor 与 Atiyah 构造；新高阶窗口明确增加 normal lci 穿孔范围，不推翻历史一般 non-lci kernel 警告。 |
+| [section-atomic-serre-cohomology.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/section-atomic-serre-cohomology.md) | 实际限制秩满足 $2\rho<r-1$ 时，任意曲线概形的 $H^1(H)$ 消失。只用于小纤维源曲线的条件 genus 推论；保留 pending-review 状态。 |
+| [atomic-selector-curve-effectivity.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/atomic-selector-curve-effectivity.md) | 历史 intrinsic one-section 条件与新 restriction-rank-one 条件不混用。 |
+| [one-section-base-curve-obstruction.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/one-section-base-curve-obstruction.md) | 比较实际 ideal-power 障碍的已有范围，未将 complete-base curve 结论移给所有小纤维。 |
+
+[算术检查](output/source-curve-budget-check.json) 只核查新次数、cutoff 和分次指标，不认证几何。未循环调用 $V^{3/4}$，未将曲线次数、辅助 cube 或层生成冒作完整源端体积下降。Forum #19 在本批开始时已读至上一条自身报告之后，没有新评论作为输入。
+
 ## 第八批次新增来源与证明边界（2026-10-30 UTC）
 
 新增 [Rees 支持局部化](work/rees-support-localization.md)、[实际 jet-nef 与有效稳定](work/jet-nef-effective-stabilization.md)、[厚点的实际截面环变形](work/curvilinear-slice-lifting.md)。新推导已交叉核查，尚未外部独立认证。一般图层不增加 Du Val；有限曲线型应用仍保留分类及 smallness 的原输入地位。只有完整环负权消失的条件推论使用额外 orbifold HN／full-cone bridge。

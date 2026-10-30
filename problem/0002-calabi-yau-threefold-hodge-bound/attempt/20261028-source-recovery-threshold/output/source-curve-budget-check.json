@@ -1,0 +1,207 @@
+{
+  "scope": "Exact arithmetic only; no geometric theorem or actual CY example is certified.",
+  "hypotheses": [
+    "V>=m^4; r>=V/6; positive integral Delta<=26m^3-1",
+    "W_j=H^0(X,H I^(j+1)); actual curve statements require their proved geometric hypotheses",
+    "Full CY section ring has dimension four and a-invariant zero"
+  ],
+  "identities": [
+    {
+      "name": "leading_jet_target_binomial_difference",
+      "lhs": {
+        "0": "3",
+        "1": "5/2",
+        "2": "1/2"
+      },
+      "rhs": {
+        "0": "3",
+        "1": "5/2",
+        "2": "1/2"
+      }
+    },
+    {
+      "name": "mixed_multiplier_F_coefficient_times_j",
+      "lhs": {
+        "1": "3"
+      },
+      "rhs": {
+        "1": "3"
+      }
+    },
+    {
+      "name": "three_jet_section_budget_factorization",
+      "lhs": {
+        "0": "17",
+        "3": "-494",
+        "4": "1/6"
+      },
+      "rhs": {
+        "0": "17",
+        "3": "-494",
+        "4": "1/6"
+      }
+    },
+    {
+      "name": "common_curve_nef_failure_cube_factorization",
+      "lhs": {
+        "0": "27",
+        "3": "-702",
+        "4": "1"
+      },
+      "rhs": {
+        "0": "27",
+        "3": "-702",
+        "4": "1"
+      }
+    }
+  ],
+  "universal_cutoffs": [
+    {
+      "name": "three_jet_section_budget",
+      "parameter": "m=2964+t, t>=0",
+      "coefficients_in_t": {
+        "0": "17",
+        "1": "4339936224",
+        "2": "4392648",
+        "3": "1482",
+        "4": "1/6"
+      },
+      "conclusion": "r-19Delta-2>0 for every m>=2964"
+    },
+    {
+      "name": "common_curve_nef_failure_cube",
+      "parameter": "m=702+t, t>=0",
+      "coefficients_in_t": {
+        "0": "27",
+        "1": "345948408",
+        "2": "1478412",
+        "3": "2106",
+        "4": "1"
+      },
+      "conclusion": "V-27Delta>0 for every m>=702"
+    }
+  ],
+  "curve_degree_exponent": {
+    "formula": "V^(1/3) Delta^(2/3), with inherited Delta=O(V^(3/4)), gives O(V^(5/6))",
+    "warning": "A degree budget for reduced source curves; not a bound for the complete volume V."
+  },
+  "euler_horizontal_checks": [
+    {
+      "weight": 4,
+      "partition": [
+        1,
+        3
+      ],
+      "horizontal_coefficients": [
+        "1/4",
+        "-3/4"
+      ]
+    },
+    {
+      "weight": 4,
+      "partition": [
+        2,
+        2
+      ],
+      "horizontal_coefficients": [
+        "1/2",
+        "-1/2"
+      ]
+    },
+    {
+      "weight": 4,
+      "partition": [
+        3,
+        1
+      ],
+      "horizontal_coefficients": [
+        "3/4",
+        "-1/4"
+      ]
+    },
+    {
+      "weight": 5,
+      "partition": [
+        1,
+        4
+      ],
+      "horizontal_coefficients": [
+        "1/5",
+        "-4/5"
+      ]
+    },
+    {
+      "weight": 5,
+      "partition": [
+        2,
+        3
+      ],
+      "horizontal_coefficients": [
+        "2/5",
+        "-3/5"
+      ]
+    },
+    {
+      "weight": 5,
+      "partition": [
+        3,
+        2
+      ],
+      "horizontal_coefficients": [
+        "3/5",
+        "-2/5"
+      ]
+    },
+    {
+      "weight": 5,
+      "partition": [
+        4,
+        1
+      ],
+      "horizontal_coefficients": [
+        "4/5",
+        "-1/5"
+      ]
+    }
+  ],
+  "lifting_window": [
+    {
+      "koszul_column": 0,
+      "cotangent_degree": 1,
+      "negative_weight": -2,
+      "multiplicity": 1,
+      "dual_local_cohomology_degree": 3,
+      "dual_positive_weight": 2
+    },
+    {
+      "koszul_column": -1,
+      "cotangent_degree": 2,
+      "negative_weight": -3,
+      "multiplicity": 3,
+      "dual_local_cohomology_degree": 2,
+      "dual_positive_weight": 3
+    },
+    {
+      "koszul_column": -2,
+      "cotangent_degree": 3,
+      "negative_weight": -4,
+      "multiplicity": 3,
+      "dual_local_cohomology_degree": 1,
+      "dual_positive_weight": 4
+    },
+    {
+      "koszul_column": -3,
+      "cotangent_degree": 4,
+      "negative_weight": -5,
+      "multiplicity": 1,
+      "dual_local_cohomology_degree": 0,
+      "dual_positive_weight": 5
+    }
+  ],
+  "unproved_geometry": [
+    "The actual jet-system and source-curve conclusions are proved in work notes, not by this script.",
+    "Sheaf generation of Omega_T(4A) does not certify global Gaussian surjectivity.",
+    "No vanishing of H1(Omega_T(3A)) or degree-five vertex differential torsion is certified.",
+    "No old MMP tau bound, sublinear complete CY source divisor, or uniform V bound is certified."
+  ]
+}

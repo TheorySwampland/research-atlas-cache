@@ -1,15 +1,60 @@
-# 源端恢复：Rees 局部化、有效稳定与厚点提升障碍
+# 源端恢复：高阶 jet 固定曲线与微分提升代价
 
 - **目标：** 沿“潜在无界序列受到约束”路线，推进 strict projective CY 三维簇的统一 Hodge 和上界；优先处理实际最小可动体积的源端恢复代价。
-- **路线：** 用实际最小性的截面原子性约束 Rees 配置及高阶消失系统，再把有限基点厚度转化为第一像上同调与完整环提升的可核查代价。
-- **状态：** 第八批次完成。得到一般 Rees 支持局部化、有限曲线型分支的线性缺陷界和明确稳定次数，以及实际三线性截面环的厚点变形与提升障碍。历史输入及新推论仍待外部独立数学复核；统一体积上界仍开放。
-- **一句话结论：** 同一实际有限曲线型分支中，$m\ge468$ 给与最大厚度无关的 $\lambda\le4\Delta$；$m\ge1404$ 给 $\lambda\le\Delta$ 和 $n\ge\Delta+3-\lambda$ 的明确稳定，而厚点强迫实际截面环出现 $\Delta-s$ 个权 $-2$ 变形方向，尚不能提升为完整 CY 锥的变形。
+- **路线：** 将高阶消失系统的缺陷推回实际 CY 源曲线，再把完整环提升代价写成可直接研究的微分上同调和映射。
+- **状态：** 第九批次完成。高阶 jet 的 Nadel 缺陷必须穿过每个原基点；获得实际源曲线次数与首项秩预算，并识别完整环的低权微分提升障碍。历史输入及新推论仍待外部独立数学复核；统一体积上界仍开放。
+- **一句话结论：** 非空有限曲线型基底必须作为完整概形包含于高阶 jet 的纯一维固定源概形；其约化曲线满足 $j^2\sum H\cdot C\le V$，而厚点的完整环提升仍由微分上同调、Gaussian 余核及顶点微分挠率承载。
 
 ## 任务与来源
 
 题目为本目录所属的 [problem.md](../../problem.md)。本尝试只修改自己的目录。参考仓库固定于 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`；初始工作仓库为 `ACACIA0047/research-cache@00a653727ca9a942994dd60e4f560813fb56fb67`。开始日期为用户时区的 2026-10-28。
 
 已阅读两个 Hodge 单元的入口、相关历史与当前交接，精读用户指定的三份原始证明及其相关后续。旧交接中的配额暂停属于此前批次；本轮用户明确指定在本仓库新建尝试并继续。
+
+## 第九批次：逐基点的源曲线与完整环微分窗口
+
+续算日期：2026-10-29（America/Los_Angeles；UTC 2026-10-30）；承接 [63896698cb00](https://github.com/ACACIA0047/research-cache/commit/63896698cb0034c601d9660212cc57204727f4d1)。继续保留实际 nonfibred smooth-flop 最小选择子、有限曲线型分类及各历史输入的准确范围；不把曲线次数当作完整除子体积。
+
+**Nadel 缺陷必须回到每个原基点。** 写 $I_p=(x,y,z^{k_p})$、$\Delta=\sum k_p>0$、$W_j=H^0(HI^{j+1})$。当 $j>2,\dim W_j\ge2$ 时，令 $c=2/j$，由实际 $W_j$ 的基理想 $\mathfrak b_j$ 构造
+
+$$\mathfrak a_j=\mathcal J_X(I^{1-c}\mathfrak b_j^c)\subset I.$$
+
+在指定主化上用绝对消失加 Serre 定理证明所需高阶推前为零，得到
+
+$$H^{>0}(X,H\mathfrak a_j)=0,\qquad
+H^1(X,H\otimes I/\mathfrak a_j)\simeq H^0(B_0,H|_{B_0}).$$
+
+完整 $H$ 截面在 $B_0$ 上限制为零，但向 $V(\mathfrak a_j)$ 的截面满射，故每个基点必在其曲线分量上。进一步删掉零维 torsion 后，整个非约化 $B_0$ 仍作为闭子概形包含于纯一维 CM 源概形。这里没有声称约化曲线本身奇异；奇异性属于高阶系统在曲线一般点的横截理想。
+
+**这些实际固定曲线及例外首项有量化约束。** 横截 lct 不超过 $2/j$；二维局部 multiplicity–lct 不等式给
+
+$$\boxed{j^2\sum_{\text{distinct reduced }C}H\cdot C\le V.}$$
+
+基点均由其中正 $H$ 次数的曲线覆盖。按实际长度预算选择 $j$，次数规模为 $O(V^{1/3}\Delta^{2/3})$，仅代入一次既有估计可写为 $O(V^{5/6})$，不反推 $V$ 有界。每个原基点的例外平面首项系统都有公共零点，因此若 $s=\#\operatorname{Supp}B_0$，
+
+$$\dim W_j-\dim W_{j+1}\le\Delta\binom{j+3}{2}-s.$$
+
+$m\ge2964$ 是 $j=3$ 系统至少二维的一个充分范围；结论本身只需实际维数条件。见 [high-jet-source-curves.md](work/high-jet-source-curves.md)。
+
+**lc 临界边界只能落在极端缺陷值。** 若某个实际 $G_j\in|L-jE|$ 满足 $(\mathcal X,(2/j)G_j)$ lc，则经 small morphism 推下的是 $K_Y+\Gamma_j$ 为 $\mathbf Q$-Cartier 的 lc 对，不预设 $K_Y$ 为 $\mathbf Q$-Cartier。Fujino 的 ample 消失给
+
+$$\lambda=\Delta,\qquad h^1(Z,nM)=\Delta\ (n\ge1),\qquad
+\operatorname{reg}(\nu_*\mathcal O_Y)=4.$$
+
+因此 $\lambda\ne\Delta$ 时所有这种实际残余边界都严格不 lc；没有证明存在 lc 边界，亦未把该 lct 等同于旧恢复阈值 $\tau$。
+
+**小收缩与 nef 失败各自给真实源曲线。** 普通基底吹起上一个约化纯一维收缩纤维下降为原 CY 源端中的曲线，其一次截面限制秩为一，次数等于与原基底的交长度，因而不超过 $\Delta$。另在 $V>27\Delta$ 时，$P-3F$ 不能 nef，否则 KV 消失与 $h^1(M)=\Delta$ 矛盾；所得同一源曲线满足 $q\le H\cdot C<3q$，并固定于所有非零 $W_j$（$j\ge2$）。只有等号 $H\cdot C=q$ 才说明它被第一映射收缩，不能把 $\Delta$ 的小纤维预算擅加到所有此类曲线上。见 [small-fiber-source-curves.md](work/small-fiber-source-curves.md)。
+
+**厚点提升窗口现在有精确微分含义。** 令 $T$ 为完整 CY ample 模型、$R$ 为其完整环，与第一正规像 $Y$ 区分。Gorenstein 维数四、$a(R)=0$、穿孔 lci 和分次局部对偶给
+
+$$\Delta-s\le h^2(T,\Omega_T(2A))+3h^1(T,\Omega_T(3A))
++3\dim\operatorname{coker}\Gamma_4+\dim H^0_{\mathfrak m}(\Omega_R)_5,$$
+
+其中 $\Gamma_4$ 是 $R_1\otimes R_3\oplus\bigwedge^2R_2$ 的混合 Gaussian 映射。实际曲线型分支中，其像生成 $\Omega_T(4A)$ 这个层，但尚未证明全局截面映射满射。最后一项是权五顶点微分挠率，需要保留真正的 Kähler 关系。额外采用原 orbifold HN／完整锥消失时只去掉第一项；其他三项均未消失。见 [cone-differential-window.md](work/cone-differential-window.md)。
+
+三份新稿完成内部交叉审查；[算术脚本](script/check_source_curve_budget.py) 和 [输出](output/source-curve-budget-check.json) 核对 4 个精确恒等式、2 个全范围 cutoff、7 个 Euler 权数计算和四项对偶窗口，不认证几何。**尚未排除非空基底、得到旧 $\tau$ 的亚临界下界或构造实际亚线性完整体积竞争类；统一 $V$/Hodge／双有理有界性与所有光滑模型的变形有限性仍分别开放。**
+
+以下保留前八批次记录。
 
 ## 第八批次：Rees 支持、实际 jets 与厚点提升代价
 

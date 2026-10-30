@@ -431,7 +431,8 @@
       "role": "Full-cone cotangent-complex comparison only; no use of the separate genus-dependent source injection.",
       "blob_sha": "f9bb402ef98847de49f720a4951ed559a82e7894",
       "size_bytes": 15816,
-      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/semismall-cone-tangent-source-injection.md"
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/semismall-cone-tangent-source-injection.md",
+      "continuation_9_recheck": "Full-section puncture torsor and Atiyah comparison; new higher differential window is restricted to the normal lci puncture."
     },
     {
       "path": "research/calabi-yau-threefold-hodge-bounds/work/parameter-base-minimum-cubic-kernel-vanishing.md",
@@ -474,6 +475,27 @@
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-multiplicity-sextic-vanishing.md",
       "size_bytes": 8488,
       "role": "Historical sextic tangent vanishing is a vanishing result, not a forcing theorem; its length-five application is not imported."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/section-atomic-serre-cohomology.md",
+      "blob_sha": "abcd3d0edee89e1236d43af44ac5acac070d5166",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/section-atomic-serre-cohomology.md",
+      "size_bytes": 9409,
+      "role": "Pending-review actual-rank scheme vanishing used only for the source-fiber genus corollary."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/atomic-selector-curve-effectivity.md",
+      "blob_sha": "c9ba3db6eb9da70603fe15e6253d95541e0a301e",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/atomic-selector-curve-effectivity.md",
+      "size_bytes": 21246,
+      "role": "Historical intrinsic one-section conclusions are not substituted for rank-one restriction."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/one-section-base-curve-obstruction.md",
+      "blob_sha": "d0e935593f28925c52e5a052861244df6dd9e59d",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/one-section-base-curve-obstruction.md",
+      "size_bytes": 17101,
+      "role": "Historical complete-base-curve and actual ideal-power scope retained; not promoted to all small fibers."
     }
   ],
   "published_sources": [
@@ -717,6 +739,55 @@
       "locator": "Lemma 42.59.11, Tag 0FVA, first paragraph of proof",
       "url": "https://stacks.math.columbia.edu/tag/0FVA",
       "role": "Exceptional divisor of a regular-immersion blowup is the projectivized conormal bundle; actual reduced integral curve application."
+    },
+    {
+      "author": "Tommaso de Fernex, Lawrence Ein, Mircea Mustata",
+      "title": "Multiplicities and log canonical threshold",
+      "locator": "Theorems 0.1 and 1.2; generic irreducible-component local rings",
+      "url": "https://arxiv.org/pdf/math/0205171",
+      "role": "Two-dimensional multiplicity-lct inequality gives j^2 times reduced source-curve degree at most V; no intrinsic singularity of the curve is asserted."
+    },
+    {
+      "author": "Osamu Fujino",
+      "title": "Fundamental Theorems for the Log Minimal Model Program",
+      "locator": "Theorem 8.1, printed p.751 / PDF p.25",
+      "url": "https://www.math.kyoto-u.ac.jp/~fujino/2011-47-03-03.pdf",
+      "role": "Ample vanishing for an actual lc pair with K_Y+Gamma Q-Cartier. Conditional: existence of an lc residual boundary is not proved."
+    },
+    {
+      "author": "Jack Jeffries",
+      "title": "Math 615: Local Cohomology, Winter 2018",
+      "locator": "Theorem 4.58 and Definition 4.54, printed p.73",
+      "url": "https://jack-jeffries.github.io/UM/LCnotes.pdf",
+      "role": "Precise graded local-duality shift; the full-section ring independently has a-invariant zero and need not be standard graded."
+    },
+    {
+      "author": "The Stacks Project",
+      "title": "Local duality and Gorenstein rings",
+      "locator": "Tags 0A81 and 0DW6; Lemmas 47.18.4 and 47.21.6",
+      "url": "https://stacks.math.columbia.edu/tag/0A81",
+      "role": "Finite-length Ext is concentrated in degree four; negative cotangent homology contributes only from total degree five."
+    },
+    {
+      "author": "The Stacks Project",
+      "title": "Finite cotangent homology and local complete intersections",
+      "locator": "Tag 08PZ, Lemma 92.5.4; Tag 08SH, Proposition 92.14.4",
+      "url": "https://stacks.math.columbia.edu/tag/08PZ",
+      "role": "Normal lci puncture has cotangent complex equal to its cotangent sheaf; negative full-ring homologies are finite-length vertex modules."
+    },
+    {
+      "author": "Daniel Greb and Soenke Rollenske",
+      "title": "Torsion and cotorsion in the sheaf of Kahler differentials on some mild singularities",
+      "locator": "Theorem 2, printed p.2; terminal Gorenstein threefold remark on p.3",
+      "url": "https://arxiv.org/pdf/1012.5940",
+      "role": "Reflexivity on the normal lci puncture, smooth in codimension two. No example from this paper is asserted to satisfy the actual CY minimum hypotheses."
+    },
+    {
+      "author": "The Stacks Project",
+      "title": "Universal property of blowing up",
+      "locator": "Tag 0806, Lemma 31.33.5; Tag 0FVA, exceptional projective bundle",
+      "url": "https://stacks.math.columbia.edu/tag/0806",
+      "role": "Actual rank-one source restriction makes the original ideal invertible on the reduced fiber image; proves source-curve identification and the base-intersection length formula."
     }
   ],
   "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness.",
@@ -884,6 +955,38 @@
       "scope": "No actual nonempty minimum-selector example is constructed. Delta and lambda are not proved zero; effective stabilization is now obtained in the displayed ranges. No old quartic MMP tau lower bound, sublinear complete integral CY source competitor, uniform V/Hodge/birational bound, or all-smooth-model deformation finiteness.",
       "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19",
       "working_head_at_publication_baseline": "9b4d555144988b9b1b284974e13a1682427764ca"
+    },
+    {
+      "batch": 9,
+      "date_user": "2026-10-29",
+      "timezone": "America/Los_Angeles",
+      "date_utc": "2026-10-30",
+      "previous_attempt_commit": "63896698cb0034c601d9660212cc57204727f4d1",
+      "working_head_at_start": "63896698cb0034c601d9660212cc57204727f4d1",
+      "working_head_at_baseline_verification": "63896698cb0034c601d9660212cc57204727f4d1",
+      "baseline_verification": "All 47 pre-existing own-attempt files matched remote Git blob hashes at the starting commit.",
+      "main_results": [
+        "For actual W_j=H0(H I^(j+1)), j>2 and dim W_j>=2, a_j=J(I^(1-2/j) b_j^(2/j)) lies between b_j and I. Absolute Nadel/KV plus Serre-Leray prove exact source pushforward and vanishing.",
+        "Every original finite base point lies on a fixed source curve. The entire nonreduced curvilinear base is contained in the pure one-dimensional CM quotient of the multiplier scheme; H1(H I/a_j)=H0(B0,H) has dimension Delta.",
+        "Generic transverse lct<=2/j and the local Samuel inequality give j^2 sum_C H.C<=V for distinct reduced components. The O(V^(5/6)) degree scale is not a source-volume bound.",
+        "Every reduced exceptional-plane leading-jet image has a common zero. With s the base-point count, dim W_j-dim W_(j+1)<=Delta binom(j+3,2)-s. A sufficient j=3 section range is m>=2964.",
+        "An actual lc critical residual pair forces lambda=Delta, h1(nM)=Delta for all n>=1 and regularity exactly four. No lc boundary existence or converse is proved; lambda!=Delta forces strict non-lc residual behavior.",
+        "Reduced ordinary-blowup small fibers descend isomorphically to actual rank-one restriction curves, with H[D_y]=length(B0 intersection D_y)<=Delta. Original H-null components are distinguished. Pending historical atomic Serre vanishing additionally bounds arithmetic genus by degree.",
+        "For V>27Delta, uniformly m>=702, P-3F cannot be nef. A source curve has q<=e<3q and is fixed in all nonzero W_j, j>=2. Only e=q allows the small-fiber degree bound.",
+        "T_R^i(-n) is dual to H_m^(4-i)(Omega_R)_n for i=1,...,4. The lifting budget is H2(Omega_T(2A))+3H1(Omega_T(3A))+3coker Gamma4+degree-five vertex differential torsion.",
+        "The actual mixed Gaussian image sheaf-generates Omega_T(4A). Global Gaussian surjectivity and degree-five torsion vanishing are unproved; the separate conditional HN input removes only the first H2 term."
+      ],
+      "proofs": [
+        "work/high-jet-source-curves.md",
+        "work/small-fiber-source-curves.md",
+        "work/cone-differential-window.md"
+      ],
+      "arithmetic_check": "output/source-curve-budget-check.json",
+      "review_status": "Three mathematical analyses and cross-review, followed by root audit of all new drafts and critical primary statements. Four rational-polynomial identities, two universal positive-coefficient cutoffs, seven Euler horizontal checks and four duality-window indices pass. No machine formalization of geometry or external certification.",
+      "inherited_input_boundary": "Actual minimum-selector, nonfibred smooth-flop, curvilinear/free-double, ordinary-blowup and smallness hypotheses persist. The genus corollary reuses the pending section-atomic Serre theorem; optional first-term deletion uses the pending orbifold HN/full-cone input.",
+      "scope": "No actual nonempty minimum-selector example is constructed. Delta and lambda are not eliminated. No old proper-quartic MMP tau lower bound, actual sublinear complete integral CY source competitor, uniform V/Hodge/birational bound, or all-smooth-model deformation-finiteness theorem.",
+      "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19",
+      "forum_read_boundary": "At start 85 comments read; no comments after own issuecomment-6511943383."
     }
   ]
 }
