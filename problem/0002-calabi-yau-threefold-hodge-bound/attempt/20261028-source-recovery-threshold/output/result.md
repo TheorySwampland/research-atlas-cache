@@ -1,10 +1,127 @@
-# 源端恢复：一般第一像、基点厚度与孤立缺陷
+# 源端恢复：Rees 局部化、有效稳定与厚点提升障碍
 
-更新日期：2026-10-30（UTC）。状态：第七批次排除一般基底下高体积第一映射的源素因子收缩，建立有限曲线型分支的上同调厚度预算，并排除有理正规曲线残余。另单列历史完整锥判据在当前低 Chern 区域的数值后果。新结果经过内部交叉核查；继承研究输入仍保留待独立数学复核的地位。**尚未得到统一体积上界或原始全局 Hodge 上界。**
+更新日期：2026-10-30（UTC）。状态：第八批次完成一般 Rees 支持局部化、有限曲线型分支的线性上同调界与有效稳定，以及实际截面环厚点变形和完整环提升障碍。三份新稿已内部交叉核查；继承研究输入仍保留待外部独立复核的地位。**尚未得到统一体积上界或原始全局 Hodge 上界。**
 
 工作目录为 `problem/0002-calabi-yau-threefold-hodge-bound/`，本次独立尝试为 `20261028-source-recovery-threshold`。参考仓库固定于 `535f63be490220aa2c32d32dcb444323f30d7892`。版本、原始证明和已采用输入的地位见 [SOURCES.md](../SOURCES.md)。
 
-## 当前结果：第七批次
+## 当前结果：第八批次
+
+承接 [05e069caf797](https://github.com/ACACIA0047/research-cache/commit/05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc)。继续使用已经审计的实际最小选择子
+
+$$V=H^3=\mu_{\rm mov}(X),\quad r=V/6+c_2(X)H/12,\quad
+d=M^3,\quad\Delta=V-d<26m^3,\quad m=\lfloor V^{1/4}\rfloor.$$
+
+一般图层结论只需正规双有理图与两端极化。应用到原 CY 选择子时，保留非纤维化 smooth-flop、原子性及既定小 ample 模型范围。有限曲线型分支仍保留其分类所需的内部 Du Val／自由双倍输入；完整锥消失另外依赖已单列的 orbifold HN 与 cotangent bridge。
+
+### 1. 每个连通 Rees 配置都必须有保留下来的曲面
+
+在原基理想的正规吹起 $\beta:\mathcal B\to T$ 上，$P=\beta^*A=M+F$、$M=b^*B$。有限图态射 $(\beta,b)$ 使 $P$ 及 $F$ 相对 $b$ ample。令
+
+$$\mathcal H=\bigcup_{\dim b(E_i)=2}b(E_i).$$
+
+在 $Y\setminus\mathcal H$ 上，整个 Cartier $F$ 既有效、例外又相对 nef，负性引理迫使它为零。于是 $P=M$；相对 ample 与从基底拉回的性质合在一起排除正维纤维。因此
+
+$$\boxed{b^{-1}(Y\setminus\mathcal H)\simeq Y\setminus\mathcal H,\qquad
+b(\operatorname{Supp}F)=\mathcal H.}$$
+
+将 $F$ 按其支持的连通分量分解，每一块仍是 Cartier。若某块全部被收缩，同一负性论证给矛盾。因此每个连通配置含 surviving prime。结合上一批的源素因子排除，单 Rees prime 的连通配置使 $b$ small；实际约化整 regular-immersion 曲线基底也满足这一条件。任意参数理想或非约化 lci 基底并没有被断言只有一个 Rees prime。
+
+vanishing kernel 只需限制到 surviving 分量，故
+
+$$\dim W_F\ge r-3\alpha,\qquad\alpha=FM^2.$$
+
+旧混合 Hodge 不等式给 $\alpha\ge\sqrt{Vd}-d$。用于剩余被收缩 Rees 分量的独立预算后，
+
+$$\boxed{\Delta_{\rm exc}\le\Delta-\alpha
+\le V-\sqrt{Vd}
+=\frac{\Delta}{1+\sqrt{d/V}}.}$$
+
+所有剩余例外素因子的数量也不超过这个整数预算。在原无界残余中它是 $(1/2+o(1))\Delta$。以上无需 Du Val、目标 Q-Gorenstein 或分量各自为 Cartier；也没有把 $W_F$ 视为新的源类，其源端 trace 仍是 $H$。见 [完整证明](../work/rees-support-localization.md)。
+
+### 2. 实际 jet 空间给线性缺陷界，稳定次数变得有效
+
+有限曲线型分支 $I_p=(x,y,z^{k_p})$ 中，$\Delta=\sum k_p$。在选定的 crepant 主化上 $K_Z=2F$；对一般 $S\in|M|$ 记 $\ell=M|_S,\ J=F|_S$，有
+
+$$K_S=\ell+2J,\qquad\ell^2=d,\quad\ell J=\Delta,\quad J^2=-\Delta.$$
+
+新论证使用实际源端 $W_j=H^0(X,H I^{j+1})$，而不只使用 reduced exceptional planes。长度预算给
+
+$$\dim W_j\ge r-\left(\binom{j+3}{3}-1\right)\Delta.$$
+
+当 $\dim W_j\ge2$ 时，原子性排除其固定源素因子；一般 $H$ 曲面不含其有限个固定曲线分量。在该曲面上，非例外曲线由适当截面的有效性给非负交数，例外曲线由 $L|_{\mathbf P^2}=\mathcal O(1)$、$E|_{\mathbf P^2}=\mathcal O(-1)$ 给非负交数。因此
+
+$$\boxed{\ell-jJ\text{ nef},\qquad
+(\ell-jJ)^2=d-j(j+2)\Delta.}$$
+
+取 $j=1$ 已在 $r-3\Delta\ge2,\ d>3\Delta$ 下给 $\lambda\le4\Delta$，不再含 $k_*^2$。取 $j=2$，在
+
+$$r-9\Delta\ge2,\qquad d>8\Delta$$
+
+下有 $H^i(S,n\ell)=0$ 对 $i>0,n\ge2$。于是 $h^1(Z,nM)$ 从 $n=1$ 起不增，起值为 $\Delta$，故 $\lambda\le\Delta$。
+
+要控制稳定次数，还需排除正值平台。一般目标超平面避开有限缺陷集，其推前层由上述消失成为 4-regular。若某次正一阶上同调从 $n-1$ 到 $n$（$n\ge4$）不降，则限制截面满射；4-regular 乘法将满射传到所有更高次数，违反 Serre 最终消失。因此正值每步至少降一，得到：
+
+| 条件 | $\lambda$ 上界 | 明确稳定次数 $h^1(Z,nM)=\lambda$ | 第一像层正则性 |
+| --- | --- | --- | --- |
+| $r-3\Delta\ge2,\ d>3\Delta$；$m\ge468$ 足够 | $4\Delta$ | $n\ge3+4\Delta-\lambda$ | $\operatorname{reg}(\nu_*\mathcal O_Y)\le4+4\Delta-\lambda$ |
+| $r-9\Delta\ge2,\ d>8\Delta$；$m\ge1404$ 足够 | $\Delta$ | $n\ge3+\Delta-\lambda$ | $\operatorname{reg}(\nu_*\mathcal O_Y)\le4+\Delta-\lambda$ |
+
+第二行还有 $h^1(Z,nM)=\lambda+h^1(Y,nB)$ 对所有 $n\ge1$，以及 $3\Delta\le\epsilon_2\le4\Delta-\lambda$。令 $N=\Delta+3$，可从单一次数读取
+
+$$\lambda=\Delta\binom{N+2}{3}-\epsilon_N.$$
+
+这使既有 $\lambda=0\iff Y$ rational $\iff Y$ CM 的判据可在明确次数核查；它没有证明判据必成立，也不等价于基底为空。没有用新 $\epsilon_2$ 界循环重估原 $\Delta$。见 [完整证明](../work/jet-nef-effective-stabilization.md)。
+
+### 3. 高阶 residual 除子的 klt 恢复捷径被实际非消失阻断
+
+同一非空分支中，任何存在的 $G_j\in|L-jE|$、$j>2$ 都满足
+
+$$\boxed{\operatorname{lct}_{\mathcal X}(G_j)\le2/j.}$$
+
+因为若 $(\mathcal X,(2/j)G_j)$ klt，则 $K_{\mathcal X}+(2/j)G_j\sim_{\mathbf Q}(2/j)L$，而剩余 $(1-2/j)L$ nef-big，KV 会迫使 $H^1(\mathcal X,L)=0$，与实际 $\Delta>0$ 矛盾。
+
+在光滑 $Z$ 上令 $N_j$ 为相应 multiplier ideal 定义的非 klt 子概形。Nadel 给
+
+$$H^1(N_j,M|_{N_j})\simeq H^1(Z,M),\qquad
+h^1(N_j,M|_{N_j})=\Delta.$$
+
+因此其支持正维。精确相对推前还保留 $R^1g_*\mathcal O_{N_j}=R^1g_*\mathcal O_Z$；若 $N_j$ 的第一像是有限集，必有 $\lambda=\Delta$。若 $\lambda<\Delta$，非 klt 支持的第一像必须正维。没有未经核查便将解消上的正维支持推成目标上的正维支持。
+
+该 lct 是当前实际 residual 除子的阈值，区别于原基理想的 $2+1/k_*$、普通 discrepancy 恢复参数及旧 proper-quartic MMP 的 $\tau$。本结果没有给出 $\tau$ 的下界。
+
+### 4. 厚点强迫实际切片变形，但完整环提升有低权代价
+
+令 $R$ 为完整 CY 源 section ring，$S=R/(s_1,s_2,s_3)$ 为三一般线性正则切片，$s=\#\operatorname{Supp}B$。在实际有限代数 $D=\mathcal O(B)\oplus\mathbf C^d$ 中，既有迹计算给
+
+$$S_n=F_nt^n,\quad F_1=(0,U),\quad
+F_2=\mathcal O(B)\oplus U^\perp,\quad
+F_3=\ker\operatorname{Tr},\quad F_n=D\ (n\ge4).$$
+
+新构造先对有限 Frobenius 代数的一阶乘法作保持单位的基变换，使修正的迹为零，再用权二参数在整个 $S$ 上定义乘法。它逐项满足低次闭合，在 punctured base orbit 的局部化留下独立的 Jacobian 类。因此
+
+$$\boxed{\bigoplus_p\mathbf C[z_p]/(z_p^{k_p-1})
+\hookrightarrow T_S^1(-2),\qquad
+\dim T_S^1(-2)\ge\Delta-s.}$$
+
+每个 $k_p\ge2$ 的点还至少有一个全阶、有限生成的 flat 切片变形。这里变形的是实际三线性切片；没有从任意 Artin 商直接宣称完整 $R$ 的变形存在。
+
+正则商的余切三角及三列 Koszul 谱序列给
+
+$$\Delta-s\le
+\dim T_R^1(-2)+3\dim T_R^2(-3)
++3\dim T_R^3(-4)+\dim T_R^4(-5).$$
+
+若额外采用此前注明的完整锥消失 $T_R^1(-2)=0$，第一个项删除，仍必须保留后三项；没有退化或直接分裂假设。此窗口不同于历史 $T_R^2(-m)=0$ 的 $m\ge7$ 范围。该显式乘法构造也不能简单将参数改成权 $\ge3$，因为两次基底支撑的二次乘积将落入零空间。见 [完整构造与提升边界](../work/curvilinear-slice-lifting.md)。
+
+### 5. 验证与下一步
+
+三份新证明已独立交叉核查。原始负性、Nadel、正则性乘法及余切三角文献均直接读取；历史文件固定版本与 SHA 已补入 [来源](../SOURCES.md) 和 [provenance](provenance.json)。[新脚本](../script/check_jet_stabilization.py) 给 11 个精确恒等式、4 个全参数非负系数证书及 Koszul 指标核查，见 [输出](jet-stabilization-check.json)。这些核验不认证几何、历史待复核输入或任何实际非空基底 CY 的存在。
+
+剩余目标更加具体：一般基底需处理包含 surviving 曲面的混合 Rees 配置；有限曲线型分支需控制非 klt 恢复中心、消除 $\Delta$ 或约束上述低权高阶余切窗口。即使后三项同时消失，也只会迫使所有基点约化，不使基底为空。
+
+**原题缺口仍在：** 没有证明旧 $\tau\ge aV^{-\gamma}$（$\gamma<1/12$），没有构造同一 CY flop 类内完整体积 $CV^\theta$（$\theta<1$）的整大可动除子，也没有统一控制 $V$。单一分支闭合、全局 Hodge／双有理有界性及所有光滑模型的变形有限性仍严格区分。以下前七批次为历史记录，其中“无统一稳定次数”是本批之前的状态。
+
+## 历史结果：第七批次
 
 承接 [08e391ee27ea](https://github.com/ACACIA0047/research-cache/commit/08e391ee27eafd8b429f3419099c33a79a4f1fee)。仍使用实际最小选择子
 

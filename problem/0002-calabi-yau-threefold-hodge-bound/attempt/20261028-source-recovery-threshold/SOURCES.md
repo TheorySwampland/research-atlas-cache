@@ -2,6 +2,27 @@
 
 参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
 
+## 第八批次新增来源与证明边界（2026-10-30 UTC）
+
+新增 [Rees 支持局部化](work/rees-support-localization.md)、[实际 jet-nef 与有效稳定](work/jet-nef-effective-stabilization.md)、[厚点的实际截面环变形](work/curvilinear-slice-lifting.md)。新推导已交叉核查，尚未外部独立认证。一般图层不增加 Du Val；有限曲线型应用仍保留分类及 smallness 的原输入地位。只有完整环负权消失的条件推论使用额外 orbifold HN／full-cone bridge。
+
+**负性与 Rees 配置。** [Fujino, Fundamental Theorems for the Log Minimal Model Program](https://www.math.kyoto-u.ac.jp/~fujino/2011-47-03-03.pdf)，Lemma 4.16(1)，printed p. 740 / PDF p. 14，直接核查正规 proper birational 态射上的负性符号：对本稿的 nef exceptional $D$，代入文献的 $B=-D$。限制和连通分量分解均作用于整个 Cartier $F$，未假定 individual Rees primes 为 $\mathbf Q$-Cartier。[Stacks 0892](https://stacks.math.columbia.edu/tag/0892) 核查有限拉回的 ample；[Stacks 0FVA](https://stacks.math.columbia.edu/tag/0FVA) 的证明明确识别 regular-immersion 吹起的例外除子为射影丛。新的 single-prime 应用只涵盖已核对的实际约化整曲线等情形，不涵盖任意非约化参数理想。混合 Hodge 不等式是本尝试既有输入；新增的是 contracted-prime 的预算和局部化用途。
+
+**有效稳定及 Nadel 障碍。** [Stacks 08A2](https://stacks.math.columbia.edu/tag/08A2) 的 regularity 定义和传播，以及 [08A7](https://stacks.math.columbia.edu/tag/08A7) 的乘法满射，补齐原“仅单调而无稳定次数”缺口；新稿另给三截面 Koszul 证明。[Lazarsfeld, A short course on multiplier ideals](https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.PCMI.Short.Course.MI.pdf)，Theorems 2.3–2.4 及证明，直接核查 local/Nadel vanishing。[Fujino 同文](https://www.math.kyoto-u.ac.jp/~fujino/2011-47-03-03.pdf)，Theorems 3.2、3.4(i)，核查 normal Nadel 与 birational torsion-free。相对推前使用 log resolution 上差为 pullback 的精确等式；不将负 pullback 声称为绝对 big。此处的 residual lct 不是旧 MMP $\tau$。
+
+**实际截面环与提升窗口。** Frobenius 归一化、低次乘法闭合、局部非平凡性、全阶单位方向和有限生成均在新稿直接证明。[Stacks 08SM](https://stacks.math.columbia.edu/tag/08SM)，Lemma 92.16.1，给一阶代数变形的余切分类；[08QR](https://stacks.math.columbia.edu/tag/08QR) 给 transitivity；[08SH](https://stacks.math.columbia.edu/tag/08SH)，Lemma 92.14.2 与 Proposition 92.14.4，核查正则商的 shift。三正则线性切片出现 $T_R^2(-3),T_R^3(-4),T_R^4(-5)$，不能误写成三个 $T_R^2$ 项。
+
+新读的固定版本历史原文如下；准确 blob 和大小已入 provenance：
+
+| 文件 | 本次核查及不采用的越界推论 |
+| --- | --- |
+| [finite-base-cusp-tangent-lifting-barrier.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-cusp-tangent-lifting-barrier.md) | 旧 cusp 商及三切片谱序列不是新结果；本批新增的是实际切片的 $\Delta-s$ 维权 $-2$ 类。 |
+| [curvilinear-base-parameter-square-zero.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/curvilinear-base-parameter-square-zero.md) | 只用实际光滑曲线型点的一般三生成元恰等于原参数理想；未移用 singular multiplicity-two 情形。 |
+| [finite-base-degree-seven-obstruction-vanishing.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-degree-seven-obstruction-vanishing.md) | 保留 residual LGP、$a\ge M+3,d\ge2a+1$ 等假设；其权 $\le-7$ 消失不消掉新低权提升窗口。 |
+| [finite-base-multiplicity-sextic-vanishing.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-multiplicity-sextic-vanishing.md) | 旧 top-weight 消失不是 forcing；未把长度五应用扩成当前任意厚度的存在定理。 |
+
+另重读用户指定三份源端恢复原文，维持“retained 四次分支已闭合、旧 proper fields 未因此全部排除、5740 预算不可移用”的审计。未读写其他 problem 目录。[新算术证书](output/jet-stabilization-check.json) 只核查 11 个恒等式、4 个全范围正系数证明和指标，不替代几何证明。完整源端体积、第一正规像、实际切片及其 Artin/有限代数始终区分。
+
 ## 第七批次新增来源与证明边界（2026-10-30 UTC）
 
 新增 [一般第一像与源素因子](work/general-first-image-contraction.md)、[有限曲线型上同调预算](work/curvilinear-cohomology-budget.md)、[固定二次包络排除 RNC](work/atomic-quadric-hull.md) 和 [历史完整锥判据的低 Chern 特化](work/low-chern-cone-cutoff.md)。最后一篇明确是既有内部定理的数值应用，不是新的 orbifold HN 证明。新稿经内部交叉审阅，尚未机器形式化或外部独立认证。

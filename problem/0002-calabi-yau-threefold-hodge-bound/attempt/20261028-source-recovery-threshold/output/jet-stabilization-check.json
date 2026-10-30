@@ -1,0 +1,298 @@
+{
+  "title": "Source jet and effective-stabilization arithmetic",
+  "scope": "Exact arithmetic conditional on the displayed geometric inputs. No geometry, cotangent lifting, or actual-selector existence is certified.",
+  "hypotheses": [
+    "V >= m^4, m an integer; c >= 0; r=V/6+c/12",
+    "D=Delta is a positive integer, D<26m^3, so D<=26m^3-1",
+    "d=V-D; ell^2=d, ell.J=D, J^2=-D"
+  ],
+  "identities": [
+    {
+      "name": "actual_jet_colength_cost",
+      "role": "The coefficient in length(I/I^(j+1)); no evaluation surjectivity assumed.",
+      "lhs": {
+        "j": "11/6",
+        "j^2": "1",
+        "j^3": "1/6"
+      },
+      "rhs": {
+        "j": "11/6",
+        "j^2": "1",
+        "j^3": "1/6"
+      },
+      "difference": {}
+    },
+    {
+      "name": "jet_nef_surface_square",
+      "role": "Intersection-number expansion only, not a nefness proof.",
+      "lhs": {
+        "d": "1",
+        "D*j": "-2",
+        "D*j^2": "-1"
+      },
+      "rhs": {
+        "d": "1",
+        "D*j": "-2",
+        "D*j^2": "-1"
+      },
+      "difference": {}
+    },
+    {
+      "name": "j_two_surface_vanishing",
+      "role": "Adjoint decomposition for n>=2.",
+      "lhs": {
+        "J": "-2",
+        "ell": "-1",
+        "n*ell": "1"
+      },
+      "rhs": {
+        "J": "-2",
+        "ell": "-1",
+        "n*ell": "1"
+      },
+      "difference": {}
+    },
+    {
+      "name": "j_one_surface_vanishing",
+      "role": "Adjoint decomposition for n>=3.",
+      "lhs": {
+        "J": "-2",
+        "ell": "-1",
+        "n*ell": "1"
+      },
+      "rhs": {
+        "J": "-2",
+        "ell": "-1",
+        "n*ell": "1"
+      },
+      "difference": {}
+    },
+    {
+      "name": "jet_1_section_lower_bound_slack",
+      "role": "All right-hand summands are nonnegative under the inherited budget.",
+      "lhs": {
+        "1": "-3",
+        "D": "-3",
+        "c": "1/12",
+        "m^3": "78",
+        "m^4": "-1/6",
+        "V": "1/6"
+      },
+      "rhs": {
+        "1": "-3",
+        "D": "-3",
+        "c": "1/12",
+        "m^3": "78",
+        "m^4": "-1/6",
+        "V": "1/6"
+      },
+      "difference": {}
+    },
+    {
+      "name": "jet_1_positive_square_slack",
+      "role": "This is the lower bound for d-j(j+2)Delta.",
+      "lhs": {
+        "1": "-4",
+        "D": "-4",
+        "m^3": "104",
+        "m^4": "-1",
+        "V": "1"
+      },
+      "rhs": {
+        "1": "-4",
+        "D": "-4",
+        "m^3": "104",
+        "m^4": "-1",
+        "V": "1"
+      },
+      "difference": {}
+    },
+    {
+      "name": "jet_2_section_lower_bound_slack",
+      "role": "All right-hand summands are nonnegative under the inherited budget.",
+      "lhs": {
+        "1": "-9",
+        "D": "-9",
+        "c": "1/12",
+        "m^3": "234",
+        "m^4": "-1/6",
+        "V": "1/6"
+      },
+      "rhs": {
+        "1": "-9",
+        "D": "-9",
+        "c": "1/12",
+        "m^3": "234",
+        "m^4": "-1/6",
+        "V": "1/6"
+      },
+      "difference": {}
+    },
+    {
+      "name": "jet_2_positive_square_slack",
+      "role": "This is the lower bound for d-j(j+2)Delta.",
+      "lhs": {
+        "1": "-9",
+        "D": "-9",
+        "m^3": "234",
+        "m^4": "-1",
+        "V": "1"
+      },
+      "rhs": {
+        "1": "-9",
+        "D": "-9",
+        "m^3": "234",
+        "m^4": "-1",
+        "V": "1"
+      },
+      "difference": {}
+    },
+    {
+      "name": "curvilinear_normalization_gap_polynomial",
+      "role": "Substitute eta=2Delta in the inherited all-degree gap polynomial.",
+      "lhs": {
+        "D*n": "1/3",
+        "D*n^2": "1/2",
+        "D*n^3": "1/6"
+      },
+      "rhs": {
+        "D*n": "1/3",
+        "D*n^2": "1/2",
+        "D*n^3": "1/6"
+      },
+      "difference": {}
+    },
+    {
+      "name": "contracted_budget_rationalization",
+      "role": "For t=sqrt(d/V), gives V-sqrt(Vd)=Delta/(1+sqrt(d/V)).",
+      "lhs": {
+        "1": "1",
+        "t^2": "-1"
+      },
+      "rhs": {
+        "1": "1",
+        "t^2": "-1"
+      },
+      "difference": {}
+    },
+    {
+      "name": "nadel_boundary_canonical_cancellation",
+      "role": "Multiply M-K-(2/j)(M-jF)=(1-2/j)M by j; j>2 is required.",
+      "lhs": {
+        "ell": "-2",
+        "j*ell": "1"
+      },
+      "rhs": {
+        "ell": "-2",
+        "j*ell": "1"
+      },
+      "difference": {}
+    }
+  ],
+  "universal_positive_certificates": [
+    {
+      "name": "jet_1_at_least_two_sections",
+      "scope": "Every m=468+t with real t>=0",
+      "role": "The universal section lower bound is >2.",
+      "shifted_coefficients": {
+        "1": "1",
+        "t": "17083872",
+        "t^2": "109512",
+        "t^3": "234",
+        "t^4": "1/6"
+      },
+      "positive_constant": "1",
+      "all_coefficients_nonnegative": true
+    },
+    {
+      "name": "jet_1_positive_square",
+      "scope": "Every m=104+t with real t>=0",
+      "role": "The relevant surface square is >0.",
+      "shifted_coefficients": {
+        "1": "4",
+        "t": "1124864",
+        "t^2": "32448",
+        "t^3": "312",
+        "t^4": "1"
+      },
+      "positive_constant": "4",
+      "all_coefficients_nonnegative": true
+    },
+    {
+      "name": "jet_2_at_least_two_sections",
+      "scope": "Every m=1404+t with real t>=0",
+      "role": "The universal section lower bound is >2.",
+      "shifted_coefficients": {
+        "1": "7",
+        "t": "461264544",
+        "t^2": "985608",
+        "t^3": "702",
+        "t^4": "1/6"
+      },
+      "positive_constant": "7",
+      "all_coefficients_nonnegative": true
+    },
+    {
+      "name": "jet_2_positive_square",
+      "scope": "Every m=234+t with real t>=0",
+      "role": "The relevant surface square is >0.",
+      "shifted_coefficients": {
+        "1": "9",
+        "t": "12812904",
+        "t^2": "164268",
+        "t^3": "702",
+        "t^4": "1"
+      },
+      "positive_constant": "9",
+      "all_coefficients_nonnegative": true
+    }
+  ],
+  "slice_total_degree_one_index_check": [
+    {
+      "koszul_column": 0,
+      "cotangent_degree": 1,
+      "weight": -2,
+      "multiplicity": 1
+    },
+    {
+      "koszul_column": -1,
+      "cotangent_degree": 2,
+      "weight": -3,
+      "multiplicity": 3
+    },
+    {
+      "koszul_column": -2,
+      "cotangent_degree": 3,
+      "weight": -4,
+      "multiplicity": 3
+    },
+    {
+      "koszul_column": -3,
+      "cotangent_degree": 4,
+      "weight": -5,
+      "multiplicity": 1
+    }
+  ],
+  "cohomology_bounds": [
+    {
+      "sufficient_m": 468,
+      "lambda_upper": "4Delta",
+      "stabilization_degree": "3+4Delta-lambda",
+      "regularity_upper": "4+4Delta-lambda"
+    },
+    {
+      "sufficient_m": 1404,
+      "lambda_upper": "Delta",
+      "stabilization_degree": "3+Delta-lambda",
+      "regularity_upper": "4+Delta-lambda"
+    }
+  ],
+  "cohomology_bounds_status": "Recorded conclusions of the written nef/KV and strict-descent proofs; the script checks their numerical scopes, not those proofs.",
+  "summary": {
+    "all_checks_passed": true,
+    "exact_identity_count": 11,
+    "universal_positive_certificate_count": 4,
+    "finite_sample_testing_used": false,
+    "new_dependencies": []
+  }
+}

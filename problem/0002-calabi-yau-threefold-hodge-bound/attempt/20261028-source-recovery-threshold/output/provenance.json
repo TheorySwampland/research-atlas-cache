@@ -446,6 +446,34 @@
       "blob_sha": "6f6daceee7f17ea374ed0c7495e7b15dcc199b7b",
       "size_bytes": 7114,
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-degree-seven-syzygy-count.md"
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/finite-base-cusp-tangent-lifting-barrier.md",
+      "blob_sha": "0a3e8843a4d951a47a6c9e12f5a6fd4cdc839239",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-cusp-tangent-lifting-barrier.md",
+      "size_bytes": 6733,
+      "role": "Historical cusp quotient is not automatically a full cone tangent; exact regular-slice cotangent triangle and all higher Koszul lifting groups."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/curvilinear-base-parameter-square-zero.md",
+      "blob_sha": "be7778848d876a6427fb56d5abb18b41cf56945a",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/curvilinear-base-parameter-square-zero.md",
+      "size_bytes": 5928,
+      "role": "Actual smooth curvilinear parameter ideals equal their general triple reduction; singular multiplicity-two square-zero extension not imported."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/finite-base-degree-seven-obstruction-vanishing.md",
+      "blob_sha": "2f96e218c8ddb786e5d6cdede898c3b80c282edf",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-degree-seven-obstruction-vanishing.md",
+      "size_bytes": 11487,
+      "role": "Historical degree-seven obstruction vanishing retains residual position and dimension assumptions; its weights do not remove the new -3,-4,-5 higher-cotangent window."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/finite-base-multiplicity-sextic-vanishing.md",
+      "blob_sha": "ed24be3354146689859ef18b652cfb34f540f0f3",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/finite-base-multiplicity-sextic-vanishing.md",
+      "size_bytes": 8488,
+      "role": "Historical sextic tangent vanishing is a vanishing result, not a forcing theorem; its length-five application is not imported."
     }
   ],
   "published_sources": [
@@ -552,7 +580,8 @@
       "title": "A short course on multiplier ideals",
       "locator": "Definition 1.3; Theorems 2.2-2.3, PDF pp. 10-11; Remark 3.16, PDF p. 22; sixth continuation: Theorem 3.13 and proof through Theorem 3.15, printed pp. 21–22",
       "url": "https://www.math.stonybrook.edu/~roblaz/Reprints/Lazarsfeld.PCMI.Short.Course.MI.pdf",
-      "role": "Multiplier ideal definition, local vanishing, and equal integral closures via equal invertible pullbacks; Skoda in dimension three gives J(I^3)=I*J(I^2) for the actual finite-base cubic comparison."
+      "role": "Multiplier ideal definition, local vanishing, and equal integral closures via equal invertible pullbacks; Skoda in dimension three gives J(I^3)=I*J(I^2) for the actual finite-base cubic comparison.",
+      "batch_8_additional_use": "Batch 8: directly reread Theorems 2.3 and 2.4 and proof; exact local and global Nadel use in the actual residual-divisor obstruction."
     },
     {
       "author": "Janos Kollar",
@@ -622,7 +651,8 @@
       "title": "Relatively ample sheaves",
       "locator": "Lemma 29.38.7(2), Tag 0892",
       "url": "https://stacks.math.columbia.edu/tag/0892",
-      "role": "Finite normalization preserves the relative ample tautological bundle on the actual base blowup."
+      "role": "Finite normalization preserves the relative ample tautological bundle on the actual base blowup.",
+      "batch_8_additional_use": "Batch 8: finite graph pullback makes P and F relatively b-ample."
     },
     {
       "author": "David Eisenbud, Mark Green, Klaus Hulek, and Sorin Popescu",
@@ -643,7 +673,8 @@
       "title": "The cotangent complex of a local complete intersection",
       "locator": "Section 92.14, Proposition 92.14.4, Tag 08SH",
       "url": "https://stacks.math.columbia.edu/tag/08SH",
-      "role": "Two-term lci cotangent complex. The note separately proves generic conormal injectivity for the normal lci target before using ordinary-cotangent Ext."
+      "role": "Two-term lci cotangent complex. The note separately proves generic conormal injectivity for the normal lci target before using ordinary-cotangent Ext.",
+      "batch_8_additional_use": "Batch 8: Lemma 92.14.2 and Proposition 92.14.4; regular quotient shift and local hypersurface Jacobian tangent computation."
     },
     {
       "author": "The Stacks Project Authors",
@@ -651,6 +682,41 @@
       "locator": "Section 54.3, Lemmas 54.3.1, 54.3.2 and 54.3.5, Tag 0AGP",
       "url": "https://stacks.math.columbia.edu/tag/0AGP",
       "role": "Regular-local surface point blowups, residue-field projective lines and strict decrease of the residual ideal length; rational normalization of remaining divisorial image curves."
+    },
+    {
+      "author": "Osamu Fujino",
+      "title": "Fundamental Theorems for the Log Minimal Model Program",
+      "locator": "Lemma 4.16(1), printed p. 740; Theorems 3.2 and 3.4(i), printed pp. 734-735",
+      "url": "https://www.math.kyoto-u.ac.jp/~fujino/2011-47-03-03.pdf",
+      "role": "Negativity on normal proper birational graphs, normal Nadel, and exact relative multiplier-ideal pushforward via the birational torsion-free theorem."
+    },
+    {
+      "author": "The Stacks Project",
+      "title": "Regularity and multiplication",
+      "locator": "33.35.6, Tags 08A2 and 08A7",
+      "url": "https://stacks.math.columbia.edu/tag/08A2",
+      "role": "Definition, persistence and multiplication from 4-regular hyperplane restriction; strict positive H1 descent and effective stabilization."
+    },
+    {
+      "author": "The Stacks Project",
+      "title": "Deformations of ring maps and the cotangent complex",
+      "locator": "92.16.1, Tag 08SM",
+      "url": "https://stacks.math.columbia.edu/tag/08SM",
+      "role": "Classification of genuine first-order algebra deformations; explicit actual-slice multiplication supplies the flat family."
+    },
+    {
+      "author": "The Stacks Project",
+      "title": "The fundamental triangle",
+      "locator": "Section 92.7, Tag 08QR",
+      "url": "https://stacks.math.columbia.edu/tag/08QR",
+      "role": "Actual regular-slice cotangent comparison; higher Koszul columns and weights retained."
+    },
+    {
+      "author": "The Stacks Project",
+      "title": "Blow up formula",
+      "locator": "Lemma 42.59.11, Tag 0FVA, first paragraph of proof",
+      "url": "https://stacks.math.columbia.edu/tag/0FVA",
+      "role": "Exceptional divisor of a regular-immersion blowup is the projectivized conormal bundle; actual reduced integral curve application."
     }
   ],
   "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness.",
@@ -790,6 +856,34 @@
       "inherited_input_boundary": "All actual selector and adopted-input qualifications persist. The general no-source-prime and quadric-hull theorems do not add the internal Du Val/free-double input. The finite-curvilinear application retains it. The detector corollary and full-cone numerical cutoff each retain their own distinct pending-review inputs; the latter is an application of an existing theorem, not a new proof of it.",
       "scope": "No realized nonempty minimum-selector example is asserted. Delta and lambda are not proved zero; no uniform cohomology stabilization degree is obtained. The full CY ample model is distinguished from the normalized first image. No old quartic MMP tau lower bound, sublinear complete integral CY source competitor, uniform V/Hodge/birational bound, or deformation finiteness of all smooth models is proved.",
       "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19"
+    },
+    {
+      "date_utc": "2026-10-30",
+      "batch": 8,
+      "previous_attempt_commit": "05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc",
+      "working_head_at_start": "05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc",
+      "working_head_at_baseline_verification": "05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc",
+      "main_results": [
+        "For the normal first-image graph, b is an isomorphism away from surviving Rees surface images, and every connected Rees support contains a surviving prime. The proof uses whole Cartier restrictions and negativity, without Du Val or Q-Gorenstein assumptions.",
+        "Actual source-prime exclusion combines with the single-prime connected-support criterion to give b small, including reduced integral regular-immersion curve bases. The exceptional-image restriction cost improves to 3alpha with alpha=FM^2; all remaining divisorial contractions have positive integral budget at most V-sqrt(Vd).",
+        "The actual high-jet source spaces H0(H I^(j+1)) produce ell-jJ nef on a general moving surface whenever their dimension is at least two. For m>=468 this gives lambda<=4Delta independent of largest thickness; for r-9Delta>=2 and d>8Delta, uniformly m>=1404, it gives lambda<=Delta.",
+        "A 4-regular hyperplane restriction eliminates positive cohomology plateaus, proving stabilization by n=3+4Delta-lambda in the first range and n=3+Delta-lambda in the stronger range. The corresponding regularity bounds for nu_*O_Y are 4+4Delta-lambda and 4+Delta-lambda.",
+        "In the stronger range, h1(nM)=lambda+h1(Y,nB) for n>=1 and 3Delta<=epsilon2<=4Delta-lambda. A single explicit degree Delta+3 determines lambda and hence tests the inherited rational/CM equivalence, without forcing lambda=0.",
+        "For every effective residual G_j in |L-jE| with j>2 and Delta>0, lct(G_j)<=2/j. Nadel's non-klt scheme carries H1 of dimension Delta and the exact relative R1 defect; a finite first-image support forces lambda=Delta. This is not the historical MMP tau.",
+        "Actual finite-curvilinear trace multiplication gives an injection of sum_p C[z]/(z^(k_p-1)) into T_S^1(-2) for the actual three-linear regular slice S. Each thick point has one explicit all-orders finitely generated flat slice deformation.",
+        "The full-ring lifting cost is Delta-s <= dim T_R^1(-2)+3dim T_R^2(-3)+3dim T_R^3(-4)+dim T_R^4(-5). The first term vanishes only under the separately conditional full-cone input; old weight-at-most-minus-seven vanishing does not remove the remaining low-weight window."
+      ],
+      "proofs": [
+        "work/rees-support-localization.md",
+        "work/jet-nef-effective-stabilization.md",
+        "work/curvilinear-slice-lifting.md"
+      ],
+      "arithmetic_check": "output/jet-stabilization-check.json",
+      "review_status": "Three mathematical analyses with independent cross-review; root directly checked primary statements and critical derivations. Eleven exact identities, four universal positive-coefficient certificates and Koszul index checks pass. No finite sample scan, machine formalization of geometry, or external independent certification.",
+      "inherited_input_boundary": "Actual minimum-selector and adopted-input qualifications persist. Graph-layer negativity adds no Du Val. Curvilinear applications retain their classified-branch/free-double dependency; full-ring negative rigidity retains its separate pending-review HN and cotangent-bridge inputs. Slice deformations are not promoted to full CY cone deformations.",
+      "scope": "No actual nonempty minimum-selector example is constructed. Delta and lambda are not proved zero; effective stabilization is now obtained in the displayed ranges. No old quartic MMP tau lower bound, sublinear complete integral CY source competitor, uniform V/Hodge/birational bound, or all-smooth-model deformation finiteness.",
+      "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19",
+      "working_head_at_publication_baseline": "9b4d555144988b9b1b284974e13a1682427764ca"
     }
   ]
 }

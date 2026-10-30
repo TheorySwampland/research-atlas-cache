@@ -1,15 +1,55 @@
-# 源端恢复：一般第一像、基点厚度与孤立缺陷
+# 源端恢复：Rees 局部化、有效稳定与厚点提升障碍
 
 - **目标：** 沿“潜在无界序列受到约束”路线，推进 strict projective CY 三维簇的统一 Hodge 和上界；优先处理实际最小可动体积的源端恢复代价。
-- **路线：** 将实际原基点缺口转化为例外像的截面维数预算，用最小性的截面原子性排除源素因子收缩，并控制有限曲线型分支的孤立上同调缺陷。
-- **状态：** 第七批次完成。一般基底下的高体积第一映射不收缩源素因子；有限曲线型分支获得统一的 $\lambda$ 上界；有理正规曲线残余已排除。历史输入及新推论仍待独立数学复核；统一 $V$ 上界仍开放。
-- **一句话结论：** 在已审计的残余及 $m=\lfloor V^{1/4}\rfloor\ge468$ 下，第一映射不收缩源素因子；有限曲线型分支进一步有 $\lambda\le4(\max k_p)^2\Delta$，但尚未产生实际完整体积小于 $V$ 的 CY 竞争类。
+- **路线：** 用实际最小性的截面原子性约束 Rees 配置及高阶消失系统，再把有限基点厚度转化为第一像上同调与完整环提升的可核查代价。
+- **状态：** 第八批次完成。得到一般 Rees 支持局部化、有限曲线型分支的线性缺陷界和明确稳定次数，以及实际三线性截面环的厚点变形与提升障碍。历史输入及新推论仍待外部独立数学复核；统一体积上界仍开放。
+- **一句话结论：** 同一实际有限曲线型分支中，$m\ge468$ 给与最大厚度无关的 $\lambda\le4\Delta$；$m\ge1404$ 给 $\lambda\le\Delta$ 和 $n\ge\Delta+3-\lambda$ 的明确稳定，而厚点强迫实际截面环出现 $\Delta-s$ 个权 $-2$ 变形方向，尚不能提升为完整 CY 锥的变形。
 
 ## 任务与来源
 
 题目为本目录所属的 [problem.md](../../problem.md)。本尝试只修改自己的目录。参考仓库固定于 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`；初始工作仓库为 `ACACIA0047/research-cache@00a653727ca9a942994dd60e4f560813fb56fb67`。开始日期为用户时区的 2026-10-28。
 
 已阅读两个 Hodge 单元的入口、相关历史与当前交接，精读用户指定的三份原始证明及其相关后续。旧交接中的配额暂停属于此前批次；本轮用户明确指定在本仓库新建尝试并继续。
+
+## 第八批次：Rees 支持、实际 jets 与厚点提升代价
+
+续算日期：2026-10-30（UTC）；承接 [05e069caf797](https://github.com/ACACIA0047/research-cache/commit/05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc)。仍取实际 $V=H^3=\mu_{\mathrm{mov}}(X)$，保留 nonfibred smooth-flop 残余、原子性及各历史输入的准确范围。
+
+**一般第一像的剩余缺陷必须依附于保留的 Rees 曲面。** 对原基理想的正规图 $\mathcal B$，$P=M+F$ 且 $F$ 相对第一像态射 $b$ ample。把整个 Cartier $F$ 限制到 surviving Rees 曲面像的补集，负性引理迫使其为零，进而 $b$ 在该补集同构。每个连通 Rees 配置都必须含至少一个映到曲面的分量。结合此前排除源素因子的定理，若每个连通配置仅有一个 Rees 素除子，则 $b$ small；实际约化整 lci 曲线基底属于这一类。共同截面核的余维改进为 $3\alpha$，其中 $\alpha=FM^2$，剩余除子收缩另有
+
+$$\Delta_{\rm exc}\le V-\sqrt{Vd}
+=\frac{\Delta}{1+\sqrt{d/V}}=(\tfrac12+o(1))\Delta.$$
+
+这些新结论不增加 Du Val 假设，未将单个 Rees 分量误作 Cartier。见 [rees-support-localization.md](work/rees-support-localization.md)。
+
+**实际 jet 系统去掉了上同调界中的最大厚度因子。** 有限曲线型分支中，令 $W_j=H^0(HI^{j+1})$；实际长度公式给
+
+$$\dim W_j\ge r-\left\{\binom{j+3}{3}-1\right\}\Delta.$$
+
+若该维数至少二，源端原子性排除固定素因子。选一般 $H$ 曲面避开其固定曲线，得到 $\ell-jJ$ nef。这是实际源端系统的结论。取 $j=1,2$，结合曲面消失和 4-regular 乘法，排除正上同调的长期平台，得到：
+
+| 充分范围 | 孤立缺陷界 | $h^1(Z,nM)=\lambda$ 的充分次数 | $\operatorname{reg}(\nu_*\mathcal O_Y)$ |
+| --- | --- | --- | --- |
+| $m\ge468$ | $\lambda\le4\Delta$ | $n\ge3+4\Delta-\lambda$ | $\le4+4\Delta-\lambda$ |
+| $m\ge1404$ | $\lambda\le\Delta$ | $n\ge3+\Delta-\lambda$ | $\le4+\Delta-\lambda$ |
+
+第二行的准确几何数值条件是 $r-9\Delta\ge2,\ d>8\Delta$，可在个别选择子上更早成立。这里 $\nu_*\mathcal O_Y$ 是第一正规像的有限推前层，不是完整 CY 环。另有 $\epsilon_2\ge3\Delta$，未将它返喂原预算或范围。见 [jet-nef-effective-stabilization.md](work/jet-nef-effective-stabilization.md)。
+
+**消去例外典范项的 klt 边界捷径有实际障碍。** 非空分支中，每个存在的 $G_j\in|L-jE|$、$j>2$ 都有 $\operatorname{lct}_{\mathcal X}(G_j)\le2/j$；否则 KV 将与 $h^1(Z,M)=\Delta>0$ 矛盾。对应 Nadel 非 klt 子概形承载全部 $\Delta$ 维一阶上同调。此阈值不是旧 proper-quartic MMP 的 $\tau$，也没有得到其亚临界下界。
+
+**非约化基点给实际截面环的变形，并精确留下提升账目。** 对完整源环 $R$ 的三一般线性正则切片 $S=R/(s_1,s_2,s_3)$，在实际有限迹代数中构造 flat 的权 $-2$ 变形，证明
+
+$$\dim T_S^1(-2)\ge\sum_p(k_p-1)=\Delta-s.$$
+
+每个厚点至少一个方向还可显式整合到全阶。若额外采用历史完整锥消失 $T_R^1(-2)=0$，则
+
+$$\Delta-s\le3\dim T_R^2(-3)+3\dim T_R^3(-4)+\dim T_R^4(-5).$$
+
+不能从这些截面类直接推出完整 $R$ 的负权类；旧权 $\le-7$ 的障碍消失不控制此低权窗口。即使将右端全消掉，也只迫使基点约化，不迫使基底为空。见 [curvilinear-slice-lifting.md](work/curvilinear-slice-lifting.md)。
+
+三份新稿已交叉核查；[脚本](script/check_jet_stabilization.py) 和 [输出](output/jet-stabilization-check.json) 给 11 个精确恒等式、4 个全参数正系数证书及谱序列指标核查，不认证几何或 CY 实现。**尚未消除 $\Delta,\lambda$，未产生同一 CY flop 类的亚线性完整体积竞争类，未控制旧 $\tau$ 或统一 $V$；分支闭合、全局 Hodge／双有理有界性和所有光滑模型的变形有限性仍分开。**
+
+以下保留前七批次的历史记录。其中第七批次“未得统一稳定次数”的状态已由本批次的明确次数界推进。
 
 ## 第七批次：一般第一像、厚度预算与残余曲线排除
 
