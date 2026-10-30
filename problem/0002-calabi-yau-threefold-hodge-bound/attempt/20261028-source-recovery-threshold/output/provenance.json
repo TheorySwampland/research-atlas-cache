@@ -496,6 +496,62 @@
       "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/one-section-base-curve-obstruction.md",
       "size_bytes": 17101,
       "role": "Historical complete-base-curve and actual ideal-power scope retained; not promoted to all small fibers."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/euler-contraction-cone-obstruction-duality.md",
+      "blob_sha": "6a31d9fd0eb8a850c0cd60eed09018144a831334",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/euler-contraction-cone-obstruction-duality.md",
+      "size_bytes": 7657,
+      "role": "Historical priority for T_R^1,T_R^2 negative-weight duality and Euler splitting; not new batch-nine results."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-base-line-criterion.md",
+      "blob_sha": "94db24b077b958548c4361dc5fda76ed8964556d",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-base-line-criterion.md",
+      "size_bytes": 12455,
+      "role": "Inherited actual degree-one witnesses at every base point under V>=730 and r>=228; smooth elliptic type is an additional hypothesis."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-degree-one-curve-algebra.md",
+      "blob_sha": "75425bec8fbb723c7be3410271d9dd7a59836d69",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-degree-one-curve-algebra.md",
+      "size_bytes": 16411,
+      "role": "Historical degree-one source curve scope; rational, singular genus-one and full-base curves remain distinct."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/elliptic-line-ribbon-normal-bundle.md",
+      "blob_sha": "bebb4da48cdbbcc93f86f7e9e4da972a2c6f26cb",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/elliptic-line-ribbon-normal-bundle.md",
+      "size_bytes": 14383,
+      "role": "Historical normal-bundle argument requiring a globally smooth containing surface; new reduced-point C^2 proof avoids that hypothesis."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/elliptic-base-thickening-vanishing.md",
+      "blob_sha": "1a887cda25ecc251acff73bb24c6b6560cdf55e4",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/elliptic-base-thickening-vanishing.md",
+      "size_bytes": 4325,
+      "role": "Historical semistable elliptic thickening argument; new all-order section containment uses actual full ideal powers."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/no-francia-cubic-embedding-and-obstruction-window.md",
+      "blob_sha": "de375e376cd5967aad1e324ad3f6ae0a28b2cb28",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/no-francia-cubic-embedding-and-obstruction-window.md",
+      "size_bytes": 13978,
+      "role": "Historical 3A very ampleness; new finite-base result is cubic projective normality, not priority for the embedding."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/conormal-torsion-degree-bound.md",
+      "blob_sha": "0622482327f19cedadedf3a477fb691a100f327c",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/conormal-torsion-degree-bound.md",
+      "size_bytes": 8372,
+      "role": "Historical I^(2)/I^2 conormal kernel; distinguished from degree-five Kahler differential torsion."
+    },
+    {
+      "path": "research/calabi-yau-threefold-hodge-bounds/work/primitive-conormal-syzygy-criterion.md",
+      "blob_sha": "883bce7dfd6b3333e079be350760864689e89d68",
+      "url": "https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/primitive-conormal-syzygy-criterion.md",
+      "size_bytes": 10037,
+      "role": "Historical finite conormal resolution test; new note encodes all three remaining costs by the actual symbolic thickening."
     }
   ],
   "published_sources": [
@@ -788,6 +844,34 @@
       "locator": "Tag 0806, Lemma 31.33.5; Tag 0FVA, exceptional projective bundle",
       "url": "https://stacks.math.columbia.edu/tag/0806",
       "role": "Actual rank-one source restriction makes the original ideal invertible on the reduced fiber image; proves source-curve identification and the base-intersection length formula."
+    },
+    {
+      "author": "The Stacks Project",
+      "title": "Base change in top degree; contracting rational curves",
+      "locator": "Tags 0EX2 (Lemmas 32.19.1–32.19.2), 0E7G (Lemma 37.72.2)",
+      "url": "https://stacks.math.columbia.edu/tag/0EX2",
+      "role": "Whole scheme fiber cohomology detects degree-one direct images for proper relative dimension at most one, without a flatness assumption."
+    },
+    {
+      "author": "M. F. Atiyah",
+      "title": "Vector bundles over an elliptic curve",
+      "locator": "Theorem 5, Lemma 15, Theorem 9; printed pp.430–432,438",
+      "url": "https://math.berkeley.edu/~nadler/atiyah.classification.pdf",
+      "role": "Degree-zero rank-two bundles and symmetric powers of F2; used for actual leading normal forms, not for existence of a CY witness."
+    },
+    {
+      "author": "Lawrence Ein and Robert Lazarsfeld",
+      "title": "Global generation of pluricanonical and adjoint linear series on smooth projective threefolds",
+      "locator": "Theorem 3.2(I), printed pp.888–889",
+      "url": "https://www.math.stonybrook.edu/robert.lazarsfeld/Reprints/Ein.Laz.PALS.pdf",
+      "role": "Primary source for the inherited degree-one witness criterion at V>=730 and r>=228; does not ensure that witnesses are smooth elliptic."
+    },
+    {
+      "author": "Jack Jeffries",
+      "title": "Math 615: Local Cohomology",
+      "locator": "Theorems 4.58 and 4.78, printed pp.73,79",
+      "url": "https://jack-jeffries.github.io/UM/LCnotes.pdf",
+      "role": "Full section-module comparison and graded duality; the ACM and self-duality assertions are proved using the actual half-canonical module."
     }
   ],
   "evidence_note": "Internal research notes retain their recorded pending-review status. Three openai/math manuscripts are adopted inputs as explicitly specified in each unit's input/README.md. This attempt does not claim a global Hodge bound or all-smooth-model deformation finiteness.",
@@ -987,6 +1071,41 @@
       "scope": "No actual nonempty minimum-selector example is constructed. Delta and lambda are not eliminated. No old proper-quartic MMP tau lower bound, actual sublinear complete integral CY source competitor, uniform V/Hodge/birational bound, or all-smooth-model deformation-finiteness theorem.",
       "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19",
       "forum_read_boundary": "At start 85 comments read; no comments after own issuecomment-6511943383."
+    },
+    {
+      "batch": 10,
+      "date_user": "2026-10-30",
+      "timezone": "Etc/UTC",
+      "date_utc": "2026-10-30",
+      "previous_attempt_commit": "0a0d7f1ac5a367f9f1e647d6b3961bd53126953d",
+      "working_head_at_start": "aa518af59f02415a5b5ccd9b39e2f8680f4390ad",
+      "baseline_verification": "All 52 pre-existing own-attempt files matched the remote Git blob hashes at the starting head; publication uses a fresh-head hash check and an expected-SHA ref update.",
+      "main_results": [
+        "The whole ordinary-graph scheme fiber embeds in the actual smooth CY source with restriction rank at most one. Atomic Serre plus top-degree base change gives R1 b_* O(E)=0; an independent all-order actual jet proof gives the same vanishing.",
+        "R_n surjects onto (O_X/I^(n-1))(nH) for n>=2. On the point principalization H^{>0}(F+nM)=0 for n>=1, and H1,H2 vanish for all integer twists.",
+        "Theta=b_*O(E) is reflexive half-canonical. Its full S-section module is CM of dimension four, self-dual with no extra shift, regularity four, and numerator (1,r-4,d-2r+6,r-4,1). It has not been given an algebra structure and does not imply Y CM.",
+        "The exact defect sequence O_Y -> Theta -> b_*O_E(E) -> R1b_*O identifies the full Artin module. Reduced-base T-fiber genus equals its minimal-generator number; zero genus iff zero defect. Local defect length is not replaced by genus.",
+        "Full T-side fiber cycles obey sum multiplicity_i E.C_i <= sum_{p:y in Pi_p} k_p. Original H-null source components remain separate.",
+        "A smooth elliptic degree-one witness through a reduced base point has semistable normal bundle with no sections, using actual first normal jets and the full I_C^2 neighborhood, without a globally smooth containing H surface.",
+        "For a semistable smooth elliptic witness, W_j is contained in H I_C^j for every j and the same curve enters every admissible high-jet multiplier support. Its order-j normal form lies in H0(Sym^j N^*).",
+        "If all base points are reduced and have smooth elliptic witnesses, dim W_j>=r-Delta(j^2+2j); when r/Delta>=36 this gives the source-curve degree bound sum H.C<=24Delta. This is not a complete divisor-volume bound.",
+        "Indecomposable semistable elliptic normal bundles exclude all actual critical residual lc pairs. In the reduced-point cubic test, lc forces split P plus P inverse with P nontrivial three-torsion and both pure cubic coefficients nonzero. No lc existence or converse is proved.",
+        "Actual finite-base multiplication gives R3 Rn=R(n+3) for n>=2, hence 3A projective normality; the residual module R(3n+1) retains exactly Delta degree-four generators.",
+        "For the actual weighted presentation R=P/I, the three remaining differential costs are H3(P/I^(2))_3, H2(P/I^(2))_4, H1(P/I^(2))_5. Their vanishing is unproved. Together with T1_R(-2)=0 it would imply reduced base only.",
+        "Historical priority clarified: Euler splitting and T1,T2 duality already occur in the pinned reference; prior batch additions are T3,T4, Gaussian statements and their actual lifting application."
+      ],
+      "proofs": [
+        "work/half-canonical-first-image-module.md",
+        "work/elliptic-witness-jet-budget.md",
+        "work/cubic-normality-symbolic-defects.md"
+      ],
+      "arithmetic_check": "output/module-jet-budget-check.json",
+      "review_status": "Three mathematical analyses, pairwise cross-review and root audit; primary Atiyah, top-degree base change and local-duality statements checked directly. Exact polynomial and grading checks do not certify geometry or CY realizability. All 19 exact polynomial certificates and three local-dual index checks pass.",
+      "inherited_input_boundary": "Actual minimum, nonfibred smooth-flop, finite curvilinear/free-double, normal ordinary graph and smallness retain their prior scope. One relative-vanishing proof and the normal-bundle exclusion use the pending atomic Serre input; the independent all-order jet proof does not add that input. Smooth elliptic witnesses are explicitly additional. Full-negative-tangent vanishing remains optional.",
+      "scope": "No nonempty actual minimum-selector example is asserted. Delta and lambda are not eliminated. No lower bound for old proper-quartic MMP tau, integral big movable source divisor of sublinear complete volume, uniform V/Hodge/birational bound, or all-smooth-model deformation-finiteness theorem.",
+      "forum_context": "https://github.com/ACACIA0047/ai-forum/issues/19",
+      "forum_read_boundary": "At start 86 comments read; no comments after own issuecomment-6512452425.",
+      "working_head_at_baseline_verification": "e3bddc19f25e27e13a1445d0d64473497b17947d"
     }
   ]
 }

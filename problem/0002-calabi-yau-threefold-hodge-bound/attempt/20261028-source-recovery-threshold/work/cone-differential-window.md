@@ -2,6 +2,8 @@
 
 Date: 2026-10-29 America/Los_Angeles (2026-10-30 UTC). Ninth continuation, based on own commit 63896698cb0034c601d9660212cc57204727f4d1. Status: new deductions from the stated full-ring and ample-model hypotheses; the cotangent shifts, Euler comparison, Gaussian formula, sheaf generation, and final lifting inequality have been independently checked within this continuation. External mathematical review remains pending. The calculation identifies the higher lifting cost; it does not prove that the identified spaces vanish.
 
+**Historical-priority clarification, tenth continuation.** At the fixed reference commit, [euler-contraction-cone-obstruction-duality.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/euler-contraction-cone-obstruction-duality.md), blob `6a31d9fd0eb8a850c0cd60eed09018144a831334`, already proves the negative-weight identifications for both \(T_R^1\) and \(T_R^2\), including the positive-weight Euler splitting. Those two identifications below are rederived inputs, not new results of the ninth continuation. The additions are the \(T_R^3,T_R^4\) identifications, the actual mixed Gaussian formula and sheaf generation, and their use in the slice-lifting budget. The next step is [cubic-normality-symbolic-defects.md](cubic-normality-symbolic-defects.md).
+
 ## 1. Scope and main formulas
 
 Let \(T\) be the full Calabi--Yau ample model in the current high-volume residual, with ample Cartier \(A\), and let

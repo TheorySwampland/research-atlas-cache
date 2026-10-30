@@ -2,6 +2,29 @@
 
 参考版本固定为 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`。所有下列仓库链接指向该不可变版本。初始工作版本是 `00a653727ca9a942994dd60e4f560813fb56fb67`。完整路径、原始 blob SHA 和大小另见 [provenance.json](output/provenance.json)。
 
+## 第十批次新增来源与证明边界（2026-10-30 UTC）
+
+新增 [半典范 ACM 模](work/half-canonical-first-image-module.md)、[椭圆见证与二次 jet 预算](work/elliptic-witness-jet-budget.md)、[三次正规生成与符号平方缺陷](work/cubic-normality-symbolic-defects.md)。三稿独立交叉审查后由根端完整复核；没有将数值核查称为几何认证。约化光滑椭圆见证是明确附加假设，不由一般度一见证存在定理推出。
+
+**相对消失与模结构。** 直接读取 [Stacks, Section 32.19 / 0EX2](https://stacks.math.columbia.edu/tag/0EX2)，Lemmas 32.19.1–32.19.2，及 [0E7G](https://stacks.math.columbia.edu/tag/0E7G)，Lemma 37.72.2：相对维数至多一时最高次上同调与任意基变换交换，无须添加平坦性。完整 ordinary graph 的闭浸入论证保留全部概形结构；独立 all-order jet 证明还用绝对 KV、Serre 与 Leray 核查相对消失。[Jeffries, Math 615: Local Cohomology](https://jack-jeffries.github.io/UM/LCnotes.pdf)，Theorems 4.58、4.78（printed pp. 73、79），核对全截面模、局部上同调与分次对偶。$N$ 的自对偶来自与乘法相容的 Serre 配对，不由对称 Hilbert 分子猜测；$\Theta$ 的 ACM 性不被转写成 $\mathcal O_Y$ 的 CM 性。
+
+**实际椭圆曲线。** [Ein–Lazarsfeld, Global generation of pluricanonical and adjoint linear series on smooth projective threefolds](https://www.math.stonybrook.edu/robert.lazarsfeld/Reprints/Ein.Laz.PALS.pdf)，Theorem 3.2(I)、printed pp. 888–889，是 pinned 度一见证判据的原始输入。历史参数为 $(\sigma_3,\sigma_2,\sigma_1,\sigma_0)=(9,15,15/8,3/2)$，对应 $V\ge730,r\ge228$；不把其存在结论升级为 smooth elliptic。[Atiyah, Vector bundles over an elliptic curve](https://math.berkeley.edu/~nadler/atiyah.classification.pdf)，Theorem 5、Lemma 15 及 Theorem 9（printed pp. 430–432、438），核查 degree-zero rank-two 分类、$\operatorname{Sym}^j\mathscr F_2=\mathscr F_{j+1}$ 及其一维纯幂截面。新法丛排除使用实际 $I_C^2$ 邻域与实际 normal jets；lc 根重数限制另给直接 divisorial valuation 证明，不把必要条件当充分条件。
+
+**历史归属与依赖。** 下列原文均在同一不可变 reference pin 读取；准确 SHA/大小见 provenance：
+
+| 历史原文 | 本轮用途与边界 |
+| --- | --- |
+| `minimum-selector-base-line-criterion.md`、`minimum-selector-degree-one-curve-algebra.md` | 复用每基点度一见证与其类型边界；不作为本次新发现。 |
+| `section-atomic-serre-cohomology.md` | 任意实际源子概形的 $2\rho<r-1$ 消失；用于完整纤维证明之一及 reduced-point normal-bundle 排除。内部 pending-review 地位不变。 |
+| `elliptic-line-ribbon-normal-bundle.md`、`elliptic-base-thickening-vanishing.md` | 核对旧的光滑包含曲面假设及半稳定厚化消失；新 $I_C^2$ 论证不依赖 primitive ribbon 延拓。 |
+| `no-francia-cubic-embedding-and-obstruction-window.md`、`birational-finite-base-quadratic-freeness.md` | 历史已有 $3A$ very ample、$6A$ 射影正规；本次新增 $R_3R_n=R_{n+3}$ 和 $3A$ 射影正规。 |
+| `euler-contraction-cone-obstruction-duality.md` | 历史已有 $T_R^1,T_R^2$ 对偶及 Euler splitting；上批原稿新增归属澄清，不改变其正确公式。 |
+| `conormal-torsion-degree-bound.md`、`primitive-conormal-syzygy-criterion.md` | 复用 conormal kernel 与实际 resolution 思路；新的 $H^1(P/I^{(2)})_5$ 不等同于 $I^{(2)}/I^2$。 |
+
+本轮三项 symbolic-thickening 消失仍未获证明；需另加 full-cone $T_R^1(-2)=0$ 才能由三项消失推出 $\Delta=s$，也不能推出空基底。把线性切片替换成幂会改变实际带过滤代数，旧切片类的延拓本身仍是提升问题；未把这点冒称为实际最小 CY 反例。
+
+[算术脚本](script/check_module_jet_budget.py) 和 [输出](output/module-jet-budget-check.json) 只核查本轮精确多项式及指标。Forum #19 起始读取 86 条评论，没有上一条本尝试报告之后的新讨论；未把论坛报告当成数学输入。所有修改限于本尝试，未读写其他题目目录。
+
 ## 第九批次新增来源与证明边界（2026-10-29 America/Los_Angeles；UTC 2026-10-30）
 
 新增 [高阶 jet 的实际源曲线](work/high-jet-source-curves.md)、[小纤维的源曲线识别](work/small-fiber-source-curves.md)、[完整环的微分提升窗口](work/cone-differential-window.md)。三稿经内部交叉核查，根端另行检查关键推导和原始定理，仍未获外部独立认证。有限曲线型、ordinary blowup 正规性与 smallness 继续保留其历史输入范围。

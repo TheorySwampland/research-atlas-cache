@@ -1,0 +1,340 @@
+{
+  "status": "all exact arithmetic certificates passed",
+  "method": "Fraction polynomial identities; coefficientwise positivity; no sampling",
+  "scope": "Arithmetic only. No geometric theorem or actual-selector existence is certified; no uniform V-bound follows.",
+  "halfcanonical_RR": "(V-Delta)n^3/6+(c+2Delta)n/12",
+  "Hilbert_numerator_coefficients": [
+    {
+      "degree": 0,
+      "coefficients": [
+        {
+          "monomial": {},
+          "coefficient": "1"
+        }
+      ]
+    },
+    {
+      "degree": 1,
+      "coefficients": [
+        {
+          "monomial": {},
+          "coefficient": "-4"
+        },
+        {
+          "monomial": {
+            "r": 1
+          },
+          "coefficient": "1"
+        }
+      ]
+    },
+    {
+      "degree": 2,
+      "coefficients": [
+        {
+          "monomial": {},
+          "coefficient": "6"
+        },
+        {
+          "monomial": {
+            "d": 1
+          },
+          "coefficient": "1"
+        },
+        {
+          "monomial": {
+            "r": 1
+          },
+          "coefficient": "-2"
+        }
+      ]
+    },
+    {
+      "degree": 3,
+      "coefficients": [
+        {
+          "monomial": {},
+          "coefficient": "-4"
+        },
+        {
+          "monomial": {
+            "r": 1
+          },
+          "coefficient": "1"
+        }
+      ]
+    },
+    {
+      "degree": 4,
+      "coefficients": [
+        {
+          "monomial": {},
+          "coefficient": "1"
+        }
+      ]
+    }
+  ],
+  "Hilbert_tail_reason": "For n>=5 all five Hilbert values are cubic-polynomial values; their fourth difference is identically zero.",
+  "jet_bound_assumptions": [
+    "V>0, c>=0, r=V/6+c/12, integral Delta>=1",
+    "r/Delta>=36, x=sqrt(r/Delta), k=floor(x), j=k-2",
+    "k=6+a with a>=0; x=k+u with 0<=u<1; Delta=1+b with b>=0",
+    "The geometric subbranch must separately supply dim(W_j)>=r-Delta(j^2+2j) and source-curve degree<=V/j^2."
+  ],
+  "jet_bound_conclusions": [
+    "j>=4; r-Delta(j^2+2j)>=12Delta>=12>2",
+    "j>=sqrt(r/Delta)/2",
+    "V/j^2<=4VDelta/r<=24Delta",
+    "The last expression bounds the stated source-curve degrees only, not a source-divisor volume."
+  ],
+  "certificates": [
+    {
+      "name": "halfcanonical_RR_subtraction",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "RR_rewrite_in_r_and_d",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "Hilbert_numerator_degree_0",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "Hilbert_numerator_degree_1",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "Hilbert_numerator_degree_2",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "Hilbert_numerator_degree_3",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "Hilbert_numerator_degree_4",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "cubic_fourth_difference_zero_for_all_n",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "fat_point_codimension",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "jet_sum_initial_value",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "jet_sum_telescope",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "normalized_budget_gap",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "normalized_budget_gap_at_least_12",
+      "domain": "a>=0, u>=0",
+      "coefficients": [
+        {
+          "monomial": {
+            "a": 1
+          },
+          "coefficient": "2"
+        },
+        {
+          "monomial": {
+            "a": 1,
+            "u": 1
+          },
+          "coefficient": "2"
+        },
+        {
+          "monomial": {
+            "u": 1
+          },
+          "coefficient": "12"
+        },
+        {
+          "monomial": {
+            "u": 2
+          },
+          "coefficient": "1"
+        }
+      ],
+      "nonnegative_coefficients": true,
+      "strictly_positive_constant": false,
+      "verified": true
+    },
+    {
+      "name": "r_minus_Delta_times_jet_cost_exceeds_2",
+      "domain": "a>=0, u>=0, b=Delta-1>=0",
+      "coefficients": [
+        {
+          "monomial": {},
+          "coefficient": "10"
+        },
+        {
+          "monomial": {
+            "a": 1
+          },
+          "coefficient": "2"
+        },
+        {
+          "monomial": {
+            "a": 1,
+            "b": 1
+          },
+          "coefficient": "2"
+        },
+        {
+          "monomial": {
+            "a": 1,
+            "b": 1,
+            "u": 1
+          },
+          "coefficient": "2"
+        },
+        {
+          "monomial": {
+            "a": 1,
+            "u": 1
+          },
+          "coefficient": "2"
+        },
+        {
+          "monomial": {
+            "b": 1
+          },
+          "coefficient": "12"
+        },
+        {
+          "monomial": {
+            "b": 1,
+            "u": 1
+          },
+          "coefficient": "12"
+        },
+        {
+          "monomial": {
+            "b": 1,
+            "u": 2
+          },
+          "coefficient": "1"
+        },
+        {
+          "monomial": {
+            "u": 1
+          },
+          "coefficient": "12"
+        },
+        {
+          "monomial": {
+            "u": 2
+          },
+          "coefficient": "1"
+        }
+      ],
+      "nonnegative_coefficients": true,
+      "strictly_positive_constant": true,
+      "verified": true
+    },
+    {
+      "name": "j_at_least_4",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "twice_j_minus_x_identity",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "j_greater_than_x_over_2",
+      "domain": "a>=0, t=1-u>0",
+      "coefficients": [
+        {
+          "monomial": {},
+          "coefficient": "1"
+        },
+        {
+          "monomial": {
+            "a": 1
+          },
+          "coefficient": "1"
+        },
+        {
+          "monomial": {
+            "t": 1
+          },
+          "coefficient": "1"
+        }
+      ],
+      "nonnegative_coefficients": true,
+      "strictly_positive_constant": true,
+      "verified": true
+    },
+    {
+      "name": "positive_square_comparison_factorization",
+      "residual_coefficients": [],
+      "verified": true
+    },
+    {
+      "name": "r_times_24Delta_minus_4VDelta_over_r",
+      "residual_coefficients": [],
+      "verified": true
+    }
+  ],
+  "symbolic_local_dual_indices": [
+    {
+      "cotangent_index": 2,
+      "cotangent_weight": -3,
+      "Omega_local_cohomology_index": 2,
+      "symbolic_thickening_local_cohomology_index": 3,
+      "positive_internal_degree": 3,
+      "polynomial_ring_Ext_index": "N-3",
+      "polynomial_ring_Ext_internal_degree": -3,
+      "polynomial_ring_canonical_module": "P(-sigma)",
+      "verified": true
+    },
+    {
+      "cotangent_index": 3,
+      "cotangent_weight": -4,
+      "Omega_local_cohomology_index": 1,
+      "symbolic_thickening_local_cohomology_index": 2,
+      "positive_internal_degree": 4,
+      "polynomial_ring_Ext_index": "N-2",
+      "polynomial_ring_Ext_internal_degree": -4,
+      "polynomial_ring_canonical_module": "P(-sigma)",
+      "verified": true
+    },
+    {
+      "cotangent_index": 4,
+      "cotangent_weight": -5,
+      "Omega_local_cohomology_index": 0,
+      "symbolic_thickening_local_cohomology_index": 1,
+      "positive_internal_degree": 5,
+      "polynomial_ring_Ext_index": "N-1",
+      "polynomial_ring_Ext_internal_degree": -5,
+      "polynomial_ring_canonical_module": "P(-sigma)",
+      "verified": true
+    }
+  ],
+  "index_check_limitation": "The cotangent comparison, symbolic-ideal identification and local-duality theorems remain mathematical inputs."
+}

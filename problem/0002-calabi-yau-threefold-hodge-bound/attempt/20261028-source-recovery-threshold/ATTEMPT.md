@@ -1,15 +1,67 @@
-# 源端恢复：高阶 jet 固定曲线与微分提升代价
+# 源端恢复：半典范 ACM 模与椭圆曲线的全阶 jet 约束
 
 - **目标：** 沿“潜在无界序列受到约束”路线，推进 strict projective CY 三维簇的统一 Hodge 和上界；优先处理实际最小可动体积的源端恢复代价。
-- **路线：** 将高阶消失系统的缺陷推回实际 CY 源曲线，再把完整环提升代价写成可直接研究的微分上同调和映射。
-- **状态：** 第九批次完成。高阶 jet 的 Nadel 缺陷必须穿过每个原基点；获得实际源曲线次数与首项秩预算，并识别完整环的低权微分提升障碍。历史输入及新推论仍待外部独立数学复核；统一体积上界仍开放。
-- **一句话结论：** 非空有限曲线型基底必须作为完整概形包含于高阶 jet 的纯一维固定源概形；其约化曲线满足 $j^2\sum H\cdot C\le V$，而厚点的完整环提升仍由微分上同调、Gaussian 余核及顶点微分挠率承载。
+- **路线：** 从完整小纤维及实际 ideal jets 构造第一像的半典范 ACM 模，再以椭圆度一曲线约束高阶首项，并精确定位完整环的符号加厚障碍。
+- **状态：** 第十批次完成。已得相对半典范消失、全次数 ACM 模、条件性的二次 jet 预算及三次射影正规性；新推论经内部交叉核查，外部数学复核仍待完成；统一体积上界开放。
+- **一句话结论：** 有限曲线型分支的第一像缺陷被识别为例外 Artin 平面层的商；约化光滑椭圆见证子分支的高阶 jet 代价降到二次，但尚未给出同一 CY flop 类的完整体积下降。
 
 ## 任务与来源
 
 题目为本目录所属的 [problem.md](../../problem.md)。本尝试只修改自己的目录。参考仓库固定于 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`；初始工作仓库为 `ACACIA0047/research-cache@00a653727ca9a942994dd60e4f560813fb56fb67`。开始日期为用户时区的 2026-10-28。
 
 已阅读两个 Hodge 单元的入口、相关历史与当前交接，精读用户指定的三份原始证明及其相关后续。旧交接中的配额暂停属于此前批次；本轮用户明确指定在本仓库新建尝试并继续。
+
+## 第十批次：完整纤维、半典范模与椭圆见证
+
+续算日期：2026-10-30（UTC；对应此前 America/Los_Angeles 记录的 2026-10-29）；承接 [0a0d7f1ac5a3](https://github.com/ACACIA0047/research-cache/commit/0a0d7f1ac5a367f9f1e647d6b3961bd53126953d)。本批仍在实际 nonfibred smooth-flop 最小选择子、有限曲线型基底与已证 small ordinary graph 的范围；完整假设见 [assumption-audit.md](work/assumption-audit.md) 及三份新稿。内部输入的 pending-review 地位不变。
+
+**完整概形纤维可以回到实际 CY 源端。** ordinary graph 到 $X\times Y$ 是闭浸入，所以整个 $b_X$ 纤维（含一般点重数、嵌入点）都是实际源子概形，完整 $H$ 截面在其上限制秩至多一。历史原子 Serre 定理在 $r\ge4$ 时给纤维上的 $H^1(H)$ 消失；相对维数至多一的最高次基变换无需平坦性，因而
+
+$$\boxed{R^1b_*\mathcal O_{\mathcal X}(E)=0.}$$
+
+独立地，以实际 $R_n|_{B_0}$ 满射逐层校正 ideal jets，证明所有 $n\ge2$ 都有
+
+$$R_n\twoheadrightarrow H^0(X,(\mathcal O_X/I^{n-1})(nH)).$$
+
+在 $K_Z=2F$、$P=M+F$ 的主化上，这给 $H^{>0}(Z,F+nM)=0$（$n\ge1$）；对偶给所有整数 $n$ 的中间上同调消失。这条证明不增加原子 Serre 输入。
+
+**第一像有精确的半典范 ACM 模，但不能把它当作 CY 环。** 令 $\Theta=b_*\mathcal O(E)$、$d=V-\Delta$，则 $\Theta^{[2]}=\omega_Y$，$\nu_*\Theta$ 的正则度恰为四。其完整截面模 $N$ 是 $S=\operatorname{Sym}R_1$ 上维数四的 Cohen–Macaulay 自对偶模，Hilbert 级数为
+
+$$\boxed{\operatorname{Hilb}_N(t)=
+\frac{1+(r-4)t+(d-2r+6)t^2+(r-4)t^3+t^4}{(1-t)^4}.}$$
+
+这里 $\Theta$ 未被赋予代数结构，也没有推出 $Y$ 本身 CM。剩余完整缺陷 $\mathcal R=R^1b_*\mathcal O$ 满足
+
+$$0\to\mathcal O_Y\to\Theta\to b_*\mathcal O_E(E)\to\mathcal R\to0.$$
+
+约化基底时，它是线性平面上 $\mathcal O(-1)$ 之和的 Artin 商；$T$ 端完整纤维泛点约化，故 $\mathcal R_y$ 的最小生成元数等于约化纤维的算术亏格。亏格零等价于该点缺陷为零，亏格不能替代缺陷长度。完整纤维循环另有 $\sum m_i e_i\le\sum_{p:y\in\Pi_p}k_p$。见 [half-canonical-first-image-module.md](work/half-canonical-first-image-module.md)。
+
+**光滑椭圆见证把高阶 jet 损失从三次改为二次。** 历史上已知 $V\ge730,r\ge228$ 时每个基点有度一曲线见证；这不保证它光滑椭圆。新证明在约化基点、有光滑椭圆见证、$r\ge10$ 时，用实际一阶法向 jets 和完整 $I_C^2$ 邻域排除不稳定法丛，得到 $N_{C/X}$ 半稳定且无截面。随后对每个 $j$ 证明
+
+$$W_j=H^0(HI^{j+1})\subset H^0(HI_C^j),\qquad
+\text{第 }j\text{ 阶法向首项}\in H^0(C,\operatorname{Sym}^jN_{C/X}^*).$$
+
+同一曲线进入每个适用的高阶乘子理想支持。如果全部基点均约化并各有光滑椭圆见证，则
+
+$$\boxed{\dim W_j\ge r-\Delta(j^2+2j).}$$
+
+因此当 $r/\Delta\ge36$，可取平方根规模的 $j$，将已有实际源曲线次数预算改进为 $\sum H C_i\le24\Delta$。混合基点类型则保留逐点混合预算；未用此代替源端除子体积。另证明不可分解半稳定法丛排除所有这些残余 lc 边界；约化点处 $j=3$ 若 lc，则必须是非平凡三阶挠线丛的分裂型 $P\oplus P^{-1}$，且实际首项两个纯立方系数皆非零。这些只是 lc 必要条件。见 [elliptic-witness-jet-budget.md](work/elliptic-witness-jet-budget.md)。
+
+**完整环的三次正规生成与符号平方障碍。** 实际有限基底乘法给
+
+$$R_3R_n=R_{n+3}\quad(n\ge2),$$
+
+故 $3A$ 射影正规；历史已有 $3A$ very ample 与 $6A$ 射影正规，新增的是三次正规生成及 residue-module 的准确生成元描述。对实际加权表示 $R=P/I$，记 $D=P/I^{(2)}$，厚点的三个剩余微分提升代价分别是
+
+$$H^3_{\mathfrak n}(D)_3,\qquad H^2_{\mathfrak n}(D)_4,\qquad H^1_{\mathfrak n}(D)_5.$$
+
+最后一项不是 conormal kernel $I^{(2)}/I^2$。三项全部为零再加 $T_R^1(-2)=0$，才给 $\Delta=s$；尚未证明该消失，即使成立也只排除厚点。见 [cubic-normality-symbolic-defects.md](work/cubic-normality-symbolic-defects.md)。并已在上批 [cone-differential-window.md](work/cone-differential-window.md) 补记历史归属：$T_R^1,T_R^2$ 对偶与 Euler splitting 已有，新增窗口是 $T_R^3,T_R^4$ 及其实际应用。
+
+三稿经交叉审查和根端复核；[精确算术脚本](script/check_module_jet_budget.py) 与 [输出](output/module-jet-budget-check.json) 核对 Hilbert 分子、jet 多项式、平方根选择及对偶指标，不认证几何。**仍未消除非空基底、证明旧 proper-quartic MMP 的 $\tau$ 下界，或构造同一 CY flop 类内完整体积 $O(V^\theta)$、$\theta<1$ 的实际整大可动除子；统一 $V$/Hodge／双有理有界性和所有光滑模型的变形有限性仍分别开放。**
+
+下一步优先研究半典范模的实际乘法及平面 Artin 缺陷能否控制恢复代价；在椭圆子分支继续处理存活的分裂挠率型、非光滑见证及 $H$-null 附件；完整环路线则须直接控制上述三个实际符号加厚缺陷，不能用形式上的高次切片平移替代提升。
+
+以下保留前九批次记录。
 
 ## 第九批次：逐基点的源曲线与完整环微分窗口
 
