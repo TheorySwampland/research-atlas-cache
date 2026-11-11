@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REGISTRY = ROOT / "PROBLEM.toml"
 VIEW = ROOT / "PROBLEM.out.md"
 PROBLEM_DIR = ROOT / "problem"
-DEFAULT_ATLAS = Path.home() / "Project/Research/reference/theoretical-physics-research-atlas"
+DEFAULT_ATLAS = Path.home() / "Project/Research/TopicRef/theoretical-physics-research-atlas"
 DIRECTORY_PATTERN = re.compile(r"^(\d{4})-[a-z0-9]+(-[a-z0-9]+)*$")
 
 
