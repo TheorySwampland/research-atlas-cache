@@ -5,15 +5,15 @@ attempts and the original problem statement are read-only.
 
 ## 1. Pinned continuation
 
-- Working repository: `ACACIA0047/research-cache`.
+- Working repository: `ACACIA0047/research-atlas-cache`.
 - Attempt:
   `problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-response-nine`.
 - Working head first read:
   `2949babeffe8f7d80e7b64fabb8377d6279d1a1d`.
 - Immediate predecessor:
-  [pfaffian-pencil-closure at 2949babe](https://github.com/ACACIA0047/research-cache/tree/2949babeffe8f7d80e7b64fabb8377d6279d1a1d/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-pencil-closure).
+  [pfaffian-pencil-closure at 2949babe](https://github.com/ACACIA0047/research-atlas-cache/tree/2949babeffe8f7d80e7b64fabb8377d6279d1a1d/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-pencil-closure).
 - Earlier accepted actual-compound attempt:
-  [actual-pfaffian-eta-compound at 690b1809](https://github.com/ACACIA0047/research-cache/tree/690b1809bb04fb7042d50767d823a35ce5663105/problem/0039-syk-r-charge-concentration/attempt/20261028-actual-pfaffian-eta-compound).
+  [actual-pfaffian-eta-compound at 690b1809](https://github.com/ACACIA0047/research-atlas-cache/tree/690b1809bb04fb7042d50767d823a35ce5663105/problem/0039-syk-r-charge-concentration/attempt/20261028-actual-pfaffian-eta-compound).
 - Reference snapshot:
   `ACACIA0047/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
 

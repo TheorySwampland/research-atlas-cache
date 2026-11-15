@@ -2,7 +2,7 @@
 
 ## Scope
 
-The writable destination is `ACACIA0047/research-cache`, problem `0070-bfss-finite-mass-point-spectrum`. The problem statement is read-only. The repository's `AGENTS.md` and `workflow/problem-attempt.md` require one new attempt directory and a commit containing only that directory; this attempt follows that boundary.
+The writable destination is `ACACIA0047/research-atlas-cache`, problem `0070-bfss-finite-mass-point-spectrum`. The problem statement is read-only. The repository's `AGENTS.md` and `workflow/problem-attempt.md` require one new attempt directory and a commit containing only that directory; this attempt follows that boundary.
 
 The source research unit is `research/bfss-finite-mass-point-spectrum` in `ACACIA0047/bfss-matrix-model`. Its remote `main` was read at commit [`104716666422a5bb310d009b335baf713fea58a5`](https://github.com/ACACIA0047/bfss-matrix-model/commit/104716666422a5bb310d009b335baf713fea58a5). Its latest own-unit substantive report was batch 100, published in commit `1acba155ca6e1425dda26f3d58eded9d7186b1b2`. All scientific source links in this attempt use the pinned snapshot.
 

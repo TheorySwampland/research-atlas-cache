@@ -101,7 +101,7 @@ Thus (4) is an actual source cut, with a paid derivative, not a reinterpretation
 
 ## Pinned inputs
 
-The source unit is unchanged at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding [transverse quartic theorem](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/transverse-commutator-current.md) gives the frozen spectral cut and its exact harmonic variance coefficient. Its Euclidean, pre-energy estimate is
+The source unit is unchanged at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding [transverse quartic theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/transverse-commutator-current.md) gives the frozen spectral cut and its exact harmonic variance coefficient. Its Euclidean, pre-energy estimate is
 
 $$
 \int p_n^{-1}|v|^2\le d^{-1}\|\nabla v\|^2.
@@ -121,9 +121,9 @@ h^4\|\Delta(\sigma^{-1}u)\|^2\le\mathcal R_n[u],
 \tag{10}
 $$
 
-Equation (9) is the physical two-function IMS globalization. Equation (10) is the [original quartic graph regularity theorem](https://github.com/ACACIA0047/research-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/graph-regularity.md). It uses the original scalar quartic and full matrix Yukawa bound and does not require an upper position moment. Compact smooth physical vectors form the original operator core.
+Equation (9) is the physical two-function IMS globalization. Equation (10) is the [original quartic graph regularity theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/graph-regularity.md). It uses the original scalar quartic and full matrix Yukawa bound and does not require an upper position moment. Compact smooth physical vectors form the original operator core.
 
-For the final whole-band application, the input is the [published compatible graph range](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/compatible-graph-range.md). The new quartic multiplication is applied after that specific isometry. No spectral or Gram operator is commuted through a spatial multiplier.
+For the final whole-band application, the input is the [published compatible graph range](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/compatible-graph-range.md). The new quartic multiplication is applied after that specific isometry. No spectral or Gram operator is commuted through a spatial multiplier.
 
 ## A second reciprocal quartic moment by transverse Rellich
 
@@ -681,7 +681,7 @@ $$
 \tag{40}
 $$
 
-The [published whole-forest charge-form envelope](https://github.com/ACACIA0047/research-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/natural-mass-window-source.md) has coefficient $\widehat C_N\le G_N$ for the genuine bare curvature, and the bounded compact-soft correction has norm $\mathfrak S_N\le G_N$. Apply it to the two mixed terms in the difference of the hard-curvature compressions, using (40). This proves the whole-band signed-form estimate
+The [published whole-forest charge-form envelope](https://github.com/ACACIA0047/research-atlas-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/natural-mass-window-source.md) has coefficient $\widehat C_N\le G_N$ for the genuine bare curvature, and the bounded compact-soft correction has norm $\mathfrak S_N\le G_N$. Apply it to the two mixed terms in the difference of the hard-curvature compressions, using (40). This proves the whole-band signed-form estimate
 
 $$
 \left\|

@@ -5,13 +5,13 @@ statement and all preceding attempts remain read-only.
 
 ## 1. Pinned inputs and repository workflow
 
-- Working repository: `ACACIA0047/research-cache`.
+- Working repository: `ACACIA0047/research-atlas-cache`.
 - Attempt:
   `problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-four-shadow`.
 - Working branch first read:
   `0e10d31773c6b3252586fef3b2957719eb6d0769`.
 - Immediate predecessor:
-  [response-nine at bf50d591](https://github.com/ACACIA0047/research-cache/tree/bf50d591f52cd0561075ba9e33ed627af9542b52/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-response-nine).
+  [response-nine at bf50d591](https://github.com/ACACIA0047/research-atlas-cache/tree/bf50d591f52cd0561075ba9e33ed627af9542b52/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-response-nine).
 - Reference head was checked and remains
   `41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
 - The preceding

@@ -1,6 +1,6 @@
 # Batch 006: complete atom visibility and exact Hermite residuals
 
-Date: 2026-10-28. This continues the same attempt after [batch 005](batch-005.md), merged at [c0fa8ac24128526310d7b52267569fb16ca77839](https://github.com/ACACIA0047/research-cache/commit/c0fa8ac24128526310d7b52267569fb16ca77839). The read-only source main was checked and remains at `104716666422a5bb310d009b335baf713fea58a5`, source batch 108. Only this attempt is changed.
+Date: 2026-10-28. This continues the same attempt after [batch 005](batch-005.md), merged at [c0fa8ac24128526310d7b52267569fb16ca77839](https://github.com/ACACIA0047/research-atlas-cache/commit/c0fa8ac24128526310d7b52267569fb16ca77839). The read-only source main was checked and remains at `104716666422a5bb310d009b335baf713fea58a5`, source batch 108. Only this attempt is changed.
 
 **The original higher-rank unbounded positive point-spectrum assertion remains unresolved.** This batch does not produce an eigenvalue or certify an eigenvalue-free interval. It changes the finite-dimensional observable so that an actual band eigenvector cannot evade detection merely by belonging to the directions discarded in batch 005.
 

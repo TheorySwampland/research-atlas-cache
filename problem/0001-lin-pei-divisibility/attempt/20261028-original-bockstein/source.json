@@ -2,7 +2,7 @@
   "task": "Original unscaled arithmetic Bockstein construction for Lin–Pei divisibility",
   "date": "2026-10-28",
   "timezone": "America/Los_Angeles",
-  "working_repository": "ACACIA0047/research-cache",
+  "working_repository": "ACACIA0047/research-atlas-cache",
   "working_branch": "main",
   "working_problem": "problem/0001-lin-pei-divisibility",
   "attempt": "20261028-original-bockstein",

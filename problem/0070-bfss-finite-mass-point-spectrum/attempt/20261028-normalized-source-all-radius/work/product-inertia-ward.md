@@ -104,7 +104,7 @@ X_a=s_{n_a}y_a,\quad L_n=\alpha_nH_n.
 $$
 
 Write $\rho_n=\max(1,|y|)$, $\sigma_n=\sqrt{1+|y|^2}$ and
-$\beta_n=8(n-1)/(9n-8)$. The [preceding full-Ward attempt](https://github.com/ACACIA0047/research-cache/tree/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs) retains, for every $n\ge2$,
+$\beta_n=8(n-1)/(9n-8)$. The [preceding full-Ward attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs) retains, for every $n\ge2$,
 
 $$
 \begin{split}

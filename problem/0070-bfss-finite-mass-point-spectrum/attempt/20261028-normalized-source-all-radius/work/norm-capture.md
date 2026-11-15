@@ -66,7 +66,7 @@ $$
 
 The conclusion is conditional on the exact physical witness (1). It constructs a normalized quasimode for the actual canonical total Hamiltonian, carrying the inherited unweighted hard current. It does not turn that quasimode into a point eigenstate or construct an original physical witness.
 
-The preceding [graph-source note](https://github.com/ACACIA0047/research-cache/blob/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs/work/graph-source-regularization.md) stated that no rank-uniform lower capture had been proved there and therefore withheld normalization. Its displayed source, current, and domain estimates remain valid. The present note supplements that derivation with the already available forest theorem. Any interpretation of the previous frontier as saying that norm capture of the complete original forest was still unavailable is superseded by (4). No older file is modified.
+The preceding [graph-source note](https://github.com/ACACIA0047/research-atlas-cache/blob/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs/work/graph-source-regularization.md) stated that no rank-uniform lower capture had been proved there and therefore withheld normalization. Its displayed source, current, and domain estimates remain valid. The present note supplements that derivation with the already available forest theorem. Any interpretation of the previous frontier as saying that norm capture of the complete original forest was still unavailable is superseded by (4). No older file is modified.
 
 ## The existing capture theorem applies to the same map
 

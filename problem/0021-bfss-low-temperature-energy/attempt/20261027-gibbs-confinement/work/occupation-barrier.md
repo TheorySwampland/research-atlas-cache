@@ -39,7 +39,7 @@ The eigenstate statement uses only the operator estimates proved below and in th
 
 ## Provenance and ambient reference operator
 
-The preceding batch, published as [a04c5fa](https://github.com/ACACIA0047/research-cache/commit/a04c5fa0f083d9b6d4fc67241b924589ee3d0a31), supplies:
+The preceding batch, published as [a04c5fa](https://github.com/ACACIA0047/research-atlas-cache/commit/a04c5fa0f083d9b6d4fc67241b924589ee3d0a31), supplies:
 
 - [Balanced spin compression](balanced-spin-compression.md): the empty/full compression identity, its gamma/Jacobi calculation, and the partial-color Hilbert–Schmidt contraction.
 - [Bosonic compression gap](bosonic-compression-gap.md): the explicit full-scalar estimate \(H_{\rm bos}=T+V\succeq18e^{-6}(N^2-1)\).

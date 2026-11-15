@@ -5,12 +5,12 @@ statement and all previous attempts are read-only.
 
 ## 1. Pinned starting point
 
-- Working repository: `ACACIA0047/research-cache`.
+- Working repository: `ACACIA0047/research-atlas-cache`.
 - This attempt: `problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-pencil-closure`.
 - Working `main` first read this turn:
   `c2b1edcb83cf0e047aa05ab21368e0fe36fa28cb`.
 - Preceding accepted attempt:
-  [20261028-actual-pfaffian-eta-compound at 690b180](https://github.com/ACACIA0047/research-cache/tree/690b1809bb04fb7042d50767d823a35ce5663105/problem/0039-syk-r-charge-concentration/attempt/20261028-actual-pfaffian-eta-compound).
+  [20261028-actual-pfaffian-eta-compound at 690b180](https://github.com/ACACIA0047/research-atlas-cache/tree/690b1809bb04fb7042d50767d823a35ce5663105/problem/0039-syk-r-charge-concentration/attempt/20261028-actual-pfaffian-eta-compound).
 - Reference repository and snapshot:
   `ACACIA0047/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
 

@@ -9,7 +9,7 @@ The source research unit is pinned to
 The source `main` branch was checked again during this batch and still had that exact SHA. The source repository and older published attempts were read only. No other research problem, partner unit, or forum material was consulted for this continuation.
 
 The immediate predecessor is
-[`a8280b26460ecfacf949439fa66c53cbcd6ff647`, `20261028-compatible-range-transverse-current`](https://github.com/ACACIA0047/research-cache/tree/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current).
+[`a8280b26460ecfacf949439fa66c53cbcd6ff647`, `20261028-compatible-range-transverse-current`](https://github.com/ACACIA0047/research-atlas-cache/tree/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current).
 Its compatible graph range, true-source capture, bounded hard-current normal form, and transverse quartic observation are inputs. The new proofs identify which earlier operator and which actual source map each conclusion uses.
 
 **The original increasing-rank finite-mass positive point-spectrum problem remains open.** An approximate intertwiner, a nearly stationary column, or an isometric range does not construct an exact positive eigenvalue. None of the new results gives a rank-uniform exclusion of the remaining signed current.
@@ -41,13 +41,13 @@ The following inputs are inherited analytical theorems. The finite certificates 
 | Actual sliced radial Clifford contraction | [block-line-projection.md, equations (8)--(16)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/block-line-projection.md), [ancestor-adapted-frame.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/ancestor-adapted-frame.md), [recursive-common-frame.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/recursive-common-frame.md), and [common-fast-band.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/common-fast-band.md). The half-density, gauge-equivariant fermions, actual principal symbol and retained even fast parity are essential to the special primitive calculation. |
 
 The additional own-repository inputs are the predecessor's
-[transverse quartic theorem](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/transverse-commutator-current.md),
-[compatible graph range](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/compatible-graph-range.md), and
-[hard-current normal form](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/hard-current-dynamics.md).
+[transverse quartic theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/transverse-commutator-current.md),
+[compatible graph range](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/compatible-graph-range.md), and
+[hard-current normal form](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/hard-current-dynamics.md).
 The quartic graph budget is the earlier
-[original graph-regularity theorem at `2fd6668ae35eb3eb82d22bbbbabcd1818118060b`](https://github.com/ACACIA0047/research-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/graph-regularity.md).
+[original graph-regularity theorem at `2fd6668ae35eb3eb82d22bbbbabcd1818118060b`](https://github.com/ACACIA0047/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/graph-regularity.md).
 The whole-forest current transfer uses the
-[natural-window source theorem at `8ba49a5d7cd510a2ccc0739afe1548b2253598a6`](https://github.com/ACACIA0047/research-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/natural-mass-window-source.md).
+[natural-window source theorem at `8ba49a5d7cd510a2ccc0739afe1548b2253598a6`](https://github.com/ACACIA0047/research-atlas-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/natural-mass-window-source.md).
 
 ## Exact polarization is separate from spatial source support
 

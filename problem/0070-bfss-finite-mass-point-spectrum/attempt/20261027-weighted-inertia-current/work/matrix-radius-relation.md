@@ -72,7 +72,7 @@ $$
 $$
 The normalization is the accepted own-unit input in [the actual heat/source bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md). Every source-repository reference here is pinned to that same commit and remains read-only.
 
-The [actual volume observer](https://github.com/ACACIA0047/research-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md) proved in the earlier research-cache attempt gives, for any measurable $S\subset B_D(2)$ with $|S|/|B_D(2)|\le e^{-\kappa d}$,
+The [actual volume observer](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md) proved in the earlier research-atlas-cache attempt gives, for any measurable $S\subset B_D(2)$ with $|S|/|B_D(2)|\le e^{-\kappa d}$,
 
 $$
  \|\mathbf1_S\mathbf1_{[0,1]}(L_N)\|^2
@@ -431,7 +431,7 @@ This deletion statement is localized inside radius two. It does not claim an all
 
 ## Compact response and original current
 
-The previously proved [exact compact-response observer](https://github.com/ACACIA0047/research-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md) applies to a Hilbert-space-valued map satisfying
+The previously proved [exact compact-response observer](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md) applies to a Hilbert-space-valued map satisfying
 
 $$
  L_nT=vT\mu,\qquad \|v\|\le b,\quad\|\mu\|\le M,

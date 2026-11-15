@@ -45,7 +45,7 @@ No upper radius moment is assumed. At $n=2$, the exponent is $4/5$ and the expon
 
 ## Why the proof includes rank two
 
-Use the full proof of [the preceding weighted inertia theorem](https://github.com/ACACIA0047/research-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/weighted-inertia.md). Its ingredients are valid for $n=2$ as well:
+Use the full proof of [the preceding weighted inertia theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/weighted-inertia.md). Its ingredients are valid for $n=2$ as well:
 
 - The spectral cut uses a traceless Hermitian minimizer and binary splits, and proves $f_{\rm all}^2\le ng_n/4$ for every $n\ge2$.
 - The least broken color dimension is $Q_n=2n-2\ge n$. Thus the same choice $\theta=1/n$ is admissible, including equality at $n=2$.

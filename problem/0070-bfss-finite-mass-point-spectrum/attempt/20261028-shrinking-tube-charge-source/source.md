@@ -14,9 +14,9 @@ Only the new attempt directory is written. The original problem statement, sourc
 
 ## Pinned analytic input
 
-1. [Global quartic observation](https://github.com/ACACIA0047/research-cache/blob/3bc7a3ce3f4ac5f0565a49ef8c76c84d0e11e808/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-global-quartic-confinement/work/global-quartic-observation.md), especially its affine phase: on the complete actual low spectral window, exp((V/rho-T)_+/4) P_E has norm at most sqrt(2). Its scalar damping, spectral norm absorption, original domain, and matrix-Yukawa treatment are inherited. This batch does not re-audit that proof.
+1. [Global quartic observation](https://github.com/ACACIA0047/research-atlas-cache/blob/3bc7a3ce3f4ac5f0565a49ef8c76c84d0e11e808/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-global-quartic-confinement/work/global-quartic-observation.md), especially its affine phase: on the complete actual low spectral window, exp((V/rho-T)_+/4) P_E has norm at most sqrt(2). Its scalar damping, spectral norm absorption, original domain, and matrix-Yukawa treatment are inherited. This batch does not re-audit that proof.
 
-2. [Differential fast tail](https://github.com/ACACIA0047/research-cache/blob/3bc7a3ce3f4ac5f0565a49ef8c76c84d0e11e808/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-global-quartic-confinement/work/differential-fast-tail.md): the original Cartesian gradient obeys the damped exponential estimate with constant 4 sqrt(C). The derivative is not a derivative of a projected fast line.
+2. [Differential fast tail](https://github.com/ACACIA0047/research-atlas-cache/blob/3bc7a3ce3f4ac5f0565a49ef8c76c84d0e11e808/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-global-quartic-confinement/work/differential-fast-tail.md): the original Cartesian gradient obeys the damped exponential estimate with constant 4 sqrt(C). The derivative is not a derivative of a projected fast line.
 
 3. [Ordered root partition](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/root-partition.md): proper ordered binary gaps, the off-block tuple, original scalar localization, the enlarged block algebra including relative centers, and the distinction between existing exterior norm and a positive exterior-norm theorem.
 

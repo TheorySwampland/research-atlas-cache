@@ -171,7 +171,7 @@ non_tested_analytic_inputs = [
     },
     {
         "name": "preceding_graph_source_and_joint_support",
-        "source": "research-cache@cba923a5636356a5f0438e3a6fdda3e0636e457b/work/graph-source-regularization.md",
+        "source": "research-atlas-cache@cba923a5636356a5f0438e3a6fdda3e0636e457b/work/graph-source-regularization.md",
         "scope": "The spectral projection is applied before the own-child smooth graph-gate product; no commutation is presumed."
     },
     {

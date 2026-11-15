@@ -1,6 +1,6 @@
 # Batch 003: fixed-energy superspin selection and optimized admitted radiation
 
-Date: 2026-10-28 (Asia/Shanghai). Source BFSS main remains at commit 104716666422a5bb310d009b335baf713fea58a5 (source batch 108). This continues the same cache attempt after [batch 002](batch-002.md), merged at [f86924b420a63a716315b60261c29e59663620c8](https://github.com/ACACIA0047/research-cache/commit/f86924b420a63a716315b60261c29e59663620c8).
+Date: 2026-10-28 (Asia/Shanghai). Source BFSS main remains at commit 104716666422a5bb310d009b335baf713fea58a5 (source batch 108). This continues the same cache attempt after [batch 002](batch-002.md), merged at [f86924b420a63a716315b60261c29e59663620c8](https://github.com/ACACIA0047/research-atlas-cache/commit/f86924b420a63a716315b60261c29e59663620c8).
 
 **The original question remains unresolved.** No positive energy eigenvalue for a new rank is shown. This batch makes two smaller, proved deductions under explicitly listed inherited physical-column and response assumptions.
 

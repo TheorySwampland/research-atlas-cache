@@ -10,7 +10,7 @@ All operators retain the canonical physical factors, all free centers, and all f
 
 ## 1. The actual hard normal form
 
-For a selected set $I$ of nontrivial children, the preceding [hard-current theorem](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/hard-current-dynamics.md) gives, with the actual ordinary compact projections $C_a=I-P_a$,
+For a selected set $I$ of nontrivial children, the preceding [hard-current theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/hard-current-dynamics.md) gives, with the actual ordinary compact projections $C_a=I-P_a$,
 
 $$
 \mathcal M_{I,\alpha}^{\rm hard}

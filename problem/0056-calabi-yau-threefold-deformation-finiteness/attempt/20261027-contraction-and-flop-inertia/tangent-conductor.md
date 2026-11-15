@@ -238,7 +238,7 @@ No conclusion here identifies every two-generator transverse ideal with a monomi
 
 ## Reference
 
-[previous]: https://github.com/ACACIA0047/research-cache/blob/c2250b3abc2742a544f30f08be5a034016e9accd/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-normalization.md
+[previous]: https://github.com/ACACIA0047/research-atlas-cache/blob/c2250b3abc2742a544f30f08be5a034016e9accd/problem/0056-calabi-yau-threefold-deformation-finiteness/attempt/20261027-contraction-and-flop-inertia/tangent-normalization.md
 [trace]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
 
 The local normalization/conductor identity is proved from finite duality in (5)–(6). For the surrounding published two-dimensional Rees-valuation theory, see W. Heinzer and M.-K. Kim, *Complete ideals and multiplicities in two-dimensional regular local rings*, Journal of Algebra 377 (2013), 250–268, [doi:10.1016/j.jalgebra.2012.11.014](https://doi.org/10.1016/j.jalgebra.2012.11.014). The exact multiplicity and discrepancy formulas used here are derived above rather than imported from an unstated general theorem.

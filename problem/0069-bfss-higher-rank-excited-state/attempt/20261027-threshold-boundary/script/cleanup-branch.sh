@@ -14,7 +14,7 @@ if (( $# > 1 )) || [[ "$mode" != "--dry-run" && "$mode" != "--apply" ]]; then
   exit 2
 fi
 command -v git >/dev/null || { echo 'Git is required.' >&2; exit 2; }
-repo='https://github.com/ACACIA0047/research-cache.git'
+repo='https://github.com/ACACIA0047/research-atlas-cache.git'
 tmp="$(mktemp -d)"
 trap 'rm -rf -- "$tmp"' EXIT
 

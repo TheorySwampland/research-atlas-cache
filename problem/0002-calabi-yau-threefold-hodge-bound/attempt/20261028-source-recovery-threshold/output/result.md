@@ -6,7 +6,7 @@
 
 ## 当前结果：第十批次
 
-续算日期：2026-10-30（UTC；对应此前 America/Los_Angeles 记录的 2026-10-29）；承接 [0a0d7f1ac5a3](https://github.com/ACACIA0047/research-cache/commit/0a0d7f1ac5a367f9f1e647d6b3961bd53126953d)。本批仍在实际 nonfibred smooth-flop 最小选择子、有限曲线型基底与已证 small ordinary graph 的范围；完整假设见 [assumption-audit.md](../work/assumption-audit.md) 及三份新稿。内部输入的 pending-review 地位不变。
+续算日期：2026-10-30（UTC；对应此前 America/Los_Angeles 记录的 2026-10-29）；承接 [0a0d7f1ac5a3](https://github.com/ACACIA0047/research-atlas-cache/commit/0a0d7f1ac5a367f9f1e647d6b3961bd53126953d)。本批仍在实际 nonfibred smooth-flop 最小选择子、有限曲线型基底与已证 small ordinary graph 的范围；完整假设见 [assumption-audit.md](../work/assumption-audit.md) 及三份新稿。内部输入的 pending-review 地位不变。
 
 **完整概形纤维可以回到实际 CY 源端。** ordinary graph 到 $X\times Y$ 是闭浸入，所以整个 $b_X$ 纤维（含一般点重数、嵌入点）都是实际源子概形，完整 $H$ 截面在其上限制秩至多一。历史原子 Serre 定理在 $r\ge4$ 时给纤维上的 $H^1(H)$ 消失；相对维数至多一的最高次基变换无需平坦性，因而
 
@@ -58,7 +58,7 @@ $$H^3_{\mathfrak n}(D)_3,\qquad H^2_{\mathfrak n}(D)_4,\qquad H^1_{\mathfrak n}(
 
 ## 第九批次结果（历史记录）
 
-续算日期：2026-10-29（America/Los_Angeles；UTC 2026-10-30）；承接 [63896698cb00](https://github.com/ACACIA0047/research-cache/commit/63896698cb0034c601d9660212cc57204727f4d1)。继续保留实际 nonfibred smooth-flop 最小选择子、有限曲线型分类及各历史输入的准确范围；不把曲线次数当作完整除子体积。
+续算日期：2026-10-29（America/Los_Angeles；UTC 2026-10-30）；承接 [63896698cb00](https://github.com/ACACIA0047/research-atlas-cache/commit/63896698cb0034c601d9660212cc57204727f4d1)。继续保留实际 nonfibred smooth-flop 最小选择子、有限曲线型分类及各历史输入的准确范围；不把曲线次数当作完整除子体积。
 
 **Nadel 缺陷必须回到每个原基点。** 写 $I_p=(x,y,z^{k_p})$、$\Delta=\sum k_p>0$、$W_j=H^0(HI^{j+1})$。当 $j>2,\dim W_j\ge2$ 时，令 $c=2/j$，由实际 $W_j$ 的基理想 $\mathfrak b_j$ 构造
 
@@ -110,7 +110,7 @@ $$\Delta-s\le h^2(T,\Omega_T(2A))+3h^1(T,\Omega_T(3A))
 
 ## 第八批次结果（历史）
 
-承接 [05e069caf797](https://github.com/ACACIA0047/research-cache/commit/05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc)。继续使用已经审计的实际最小选择子
+承接 [05e069caf797](https://github.com/ACACIA0047/research-atlas-cache/commit/05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc)。继续使用已经审计的实际最小选择子
 
 $$V=H^3=\mu_{\rm mov}(X),\quad r=V/6+c_2(X)H/12,\quad
 d=M^3,\quad\Delta=V-d<26m^3,\quad m=\lfloor V^{1/4}\rfloor.$$
@@ -227,7 +227,7 @@ $$\Delta-s\le
 
 ## 历史结果：第七批次
 
-承接 [08e391ee27ea](https://github.com/ACACIA0047/research-cache/commit/08e391ee27eafd8b429f3419099c33a79a4f1fee)。仍使用实际最小选择子
+承接 [08e391ee27ea](https://github.com/ACACIA0047/research-atlas-cache/commit/08e391ee27eafd8b429f3419099c33a79a4f1fee)。仍使用实际最小选择子
 
 $$V=H^3=\mu_{\rm mov}(X),\qquad
 r=h^0(X,H)=V/6+c_2(X)H/12,\qquad
@@ -336,7 +336,7 @@ $$c<w\delta-\delta^2/V\Longrightarrow T_R^1(-w)=0,\qquad
 
 ## 历史结果：第六批次
 
-承接 [687f9ff1b52b](https://github.com/ACACIA0047/research-cache/commit/687f9ff1b52bf10c48749fce1d25b07ec61ef74f)。仍以实际最小体积 $V=H^3=\mu_{\rm mov}(X)$ 为唯一源端体积变量；$H$ 在选择子的光滑 nef 模型上，$\Delta=V-M^3$ 是完整第一次映射的原基点损失。原子性、非纤维化 smooth-flop 范围、采用输入和待复核研究输入均保持原审计。
+承接 [687f9ff1b52b](https://github.com/ACACIA0047/research-atlas-cache/commit/687f9ff1b52bf10c48749fce1d25b07ec61ef74f)。仍以实际最小体积 $V=H^3=\mu_{\rm mov}(X)$ 为唯一源端体积变量；$H$ 在选择子的光滑 nef 模型上，$\Delta=V-M^3$ 是完整第一次映射的原基点损失。原子性、非纤维化 smooth-flop 范围、采用输入和待复核研究输入均保持原审计。
 
 ### 1. 第一正规像的残余几何集中到有限点
 
@@ -456,7 +456,7 @@ $$h^{1,1}+h^{2,1}<2976V^{3/4}-2N_0-1874.$$
 
 ## 第五批次记录：一次恢复与二次伴随等号分类
 
-本批次承接 [c8735e1fee12](https://github.com/ACACIA0047/research-cache/commit/c8735e1fee12997e18e32d5ed267442083da3aa8)。仍在实际非纤维化 smooth-flop 最小选择子上计算，保持 $V=H^3=\mu_{\rm mov}(X)$、$m=\lfloor V^{1/4}\rfloor\ge51$ 及此前 reserve-21 点组。设 $a:Z\to X$ 是原完整 $|H|$ 基理想 $I$ 的主化，$a^*H=M_H+F_H$，并记
+本批次承接 [c8735e1fee12](https://github.com/ACACIA0047/research-atlas-cache/commit/c8735e1fee12997e18e32d5ed267442083da3aa8)。仍在实际非纤维化 smooth-flop 最小选择子上计算，保持 $V=H^3=\mu_{\rm mov}(X)$、$m=\lfloor V^{1/4}\rfloor\ge51$ 及此前 reserve-21 点组。设 $a:Z\to X$ 是原完整 $|H|$ 基理想 $I$ 的主化，$a^*H=M_H+F_H$，并记
 
 $$d=M_H^3,\qquad \Delta=V-d<26m^3,\qquad \eta=K_ZM_H^2.$$
 
@@ -553,7 +553,7 @@ $$\boxed{\delta_3=0\Longleftrightarrow\Delta=0\Longleftrightarrow\eta=0
 
 ## 第四批次记录：残余几何就是原基点，恢复端点已经确定
 
-本批次承接 [93e3eafae7b0](https://github.com/ACACIA0047/research-cache/commit/93e3eafae7b0b9da6469a7f53e4341e388274b61)。保持同一个实际整最小选择子 $H$、$V=H^3$、$m=\lfloor V^{1/4}\rfloor\ge51$ 和
+本批次承接 [93e3eafae7b0](https://github.com/ACACIA0047/research-atlas-cache/commit/93e3eafae7b0b9da6469a7f53e4341e388274b61)。保持同一个实际整最小选择子 $H$、$V=H^3$、$m=\lfloor V^{1/4}\rfloor\ge51$ 和
 
 $$N=\left\lfloor\frac{V-36}{m(m+1)(m+2)}\right\rfloor-21.$$
 
@@ -655,7 +655,7 @@ $$\boxed{\delta_n=\frac{n^3-n}{6}\Delta-\frac{n^2-n}{4}\eta,
 
 ## 第三批次记录：点恢复代价与残余缺口比较
 
-本批次承接 [4ddb6e59a523](https://github.com/ACACIA0047/research-cache/commit/4ddb6e59a523466f18d997c8f6d445ea82c1bfa5)，继续研究已经证明双有理的**实际完整** $U$，保持原最小选择子及精确 reserve-21 点数。所有 nonfibred、smooth flop 和采用输入的假设仍按下文及 [假设审核](../work/assumption-audit.md) 执行。
+本批次承接 [4ddb6e59a523](https://github.com/ACACIA0047/research-atlas-cache/commit/4ddb6e59a523466f18d997c8f6d445ea82c1bfa5)，继续研究已经证明双有理的**实际完整** $U$，保持原最小选择子及精确 reserve-21 点数。所有 nonfibred、smooth flop 和采用输入的假设仍按下文及 [假设审核](../work/assumption-audit.md) 执行。
 
 ### 1. 删点后的字段已变全，旧字段不能一并删除
 

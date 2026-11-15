@@ -5,7 +5,7 @@
   "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
   "source_unit": "research/bfss-higher-rank-excited-states",
   "source_batch": 108,
-  "target_repository": "ACACIA0047/research-cache",
+  "target_repository": "ACACIA0047/research-atlas-cache",
   "target_start_commit": "6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c",
   "target_problem": {
     "path": "problem/0069-bfss-higher-rank-excited-state/problem.md",

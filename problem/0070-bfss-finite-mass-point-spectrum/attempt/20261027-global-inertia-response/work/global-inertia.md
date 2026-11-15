@@ -91,9 +91,9 @@ The only source inputs used here are the actual operator bound and the
 [pointwise spectral cut](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-adaptive-block-inertia.md).
 
 The complete operator-norm flag net is from the previous attempt,
-[block geometry at commit 0e191fb](https://github.com/ACACIA0047/research-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/block-geometry.md).
+[block geometry at commit 0e191fb](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/block-geometry.md).
 Its subharmonic beta-moment argument is from that attempt's
-[volume observation](https://github.com/ACACIA0047/research-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md).
+[volume observation](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md).
 
 The new work is a partial-coordinate version of that observer, a positive radial comparison that supplies a global potential floor, and an all-profile shell sum. The target operator is never replaced.
 

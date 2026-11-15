@@ -32,7 +32,7 @@ P. M. H. Wilson, [Flops, Type III contractions and Gromov–Witten invariants on
 
 ## Continuation on 2026-10-28
 
-The continuation starts from this attempt's published commit [c2250b3](https://github.com/ACACIA0047/research-cache/commit/c2250b3abc2742a544f30f08be5a034016e9accd). The source repository's remote main was refreshed and remains at the pinned commit above. The complete target and repository write boundary are unchanged.
+The continuation starts from this attempt's published commit [c2250b3](https://github.com/ACACIA0047/research-atlas-cache/commit/c2250b3abc2742a544f30f08be5a034016e9accd). The source repository's remote main was refreshed and remains at the pinned commit above. The complete target and repository write boundary are unchanged.
 
 Four new notes advance the remaining defects: [conductor type](conductor-type.md), [Euler transport](flop-defect-transport.md), [tangent conductor](tangent-conductor.md), and [socle duality](tangent-socle.md). The combination estimate is strengthened in [the conductor/flop synthesis](conductor-flop-obstruction.md).
 
@@ -42,7 +42,7 @@ The low-type Chern repair does not restore a positive-cube implication: the new 
 
 ## Third-batch continuation on 2026-10-28
 
-This batch continues the published second batch [3eec518](https://github.com/ACACIA0047/research-cache/commit/3eec518133b6fefc7f77ba395592f8be0456c78a). At the start of the batch the cache main was `499f1ec7697b2d9cb43e71c922b02bf4924bd56e`, while the source main remained `8fd695b4692cba500887221f9a827c61d0c0cb93`. Only this attempt's files are used as the writable continuation; concurrent work on cache main is preserved by creating the final tree on the freshly read head and updating it with an expected-head check.
+This batch continues the published second batch [3eec518](https://github.com/ACACIA0047/research-atlas-cache/commit/3eec518133b6fefc7f77ba395592f8be0456c78a). At the start of the batch the cache main was `499f1ec7697b2d9cb43e71c922b02bf4924bd56e`, while the source main remained `8fd695b4692cba500887221f9a827c61d0c0cb93`. Only this attempt's files are used as the writable continuation; concurrent work on cache main is preserved by creating the final tree on the freshly read head and updating it with an expected-head check.
 
 The four additions are [quadratic type-III conductor](type-iii-quadratic-conductor.md), [Du Val flop budgets](flop-duval-budget.md), [trace integrality](tangent-trace-integrality.md), and [nef conormal supports](tangent-nef-conormal.md). Earlier notes receive short forward links so that their historical remaining-case statements are not mistaken for the latest boundary.
 
@@ -56,13 +56,13 @@ Targeted mathematical cross-checks covered the two conductor/width arguments, th
 
 ## Parallel continuation preserved
 
-At publication, an expected-head content check detected the concurrent commit [2e6082a](https://github.com/ACACIA0047/research-cache/commit/2e6082a200342bed1c7ff31ded77e8c5b7a5bc7b). Its two proof notes are preserved byte-for-byte, and its entry/source additions are merged here. The newer nef-conormal theorem strengthens the historical residual boundary of the filtration note; no parallel mathematical content is discarded.
+At publication, an expected-head content check detected the concurrent commit [2e6082a](https://github.com/ACACIA0047/research-atlas-cache/commit/2e6082a200342bed1c7ff31ded77e8c5b7a5bc7b). Its two proof notes are preserved byte-for-byte, and its entry/source additions are merged here. The newer nef-conormal theorem strengthens the historical residual boundary of the filtration note; no parallel mathematical content is discarded.
 
 Coprime-incidence connectedness and smooth-support conormal filtration are recorded in [tangent-coprime-incidence.md](tangent-coprime-incidence.md) and [tangent-conormal-filtration.md](tangent-conormal-filtration.md). They use only the pinned source's actual nodal kernel, the previously published tangent graph and polarization package, elementary finite separable field-degree arguments, and coherent-sheaf filtration on rational support. Their new conclusions are conditional and pending independent review; the source repo remains read-only.
 
 ## Fourth-batch continuation on 2026-10-28
 
-This batch continues the verified published commit [00db885](https://github.com/ACACIA0047/research-cache/commit/00db885b9e4b9a44cefa9b252cd35289593e6eb1). Both remote heads were refreshed at its start: the cache was at that commit, and the source remained at the pinned 8fd695b4692cba500887221f9a827c61d0c0cb93. The full problem statement and repository workflow were reread; the write boundary remains this same attempt directory.
+This batch continues the verified published commit [00db885](https://github.com/ACACIA0047/research-atlas-cache/commit/00db885b9e4b9a44cefa9b252cd35289593e6eb1). Both remote heads were refreshed at its start: the cache was at that commit, and the source remained at the pinned 8fd695b4692cba500887221f9a827c61d0c0cb93. The full problem statement and repository workflow were reread; the write boundary remains this same attempt directory.
 
 Four proof notes record the new work: [vertical conductor descent](type-iii-vertical-conductor.md), [finite marking](flop-finite-marking.md), [small incidence and isolation](tangent-small-incidence.md), and [positive-normal trace algebra](tangent-positive-normal.md). The first two address actual contraction geometry and actual surface restriction maps. The tangent pair corrects a small-branch count, removes the earlier prescribed normal-type list, and closes a new sector whose global trace algebra is noncurvilinear.
 
@@ -78,7 +78,7 @@ Focused cross-checks covered the conductor's vertical duality and length descent
 
 ## Fifth-batch continuation on 2026-10-28
 
-This batch continues the verified published commit [b9088d9](https://github.com/ACACIA0047/research-cache/commit/b9088d9e1230e2e7b902200e4b7806a9d01c6478). At its start, the cache main was f84483b43449090d79777cc0af7d8883d6edf6d4; all 21 files of this attempt matched the preceding published contents. The source main was refreshed and remained at the pinned commit. The same attempt and write boundary are retained.
+This batch continues the verified published commit [b9088d9](https://github.com/ACACIA0047/research-atlas-cache/commit/b9088d9e1230e2e7b902200e4b7806a9d01c6478). At its start, the cache main was f84483b43449090d79777cc0af7d8883d6edf6d4; all 21 files of this attempt matched the preceding published contents. The source main was refreshed and remained at the pinned commit. The same attempt and write boundary are retained.
 
 The four additions are [ribbon-base exclusion](tangent-ribbon-base.md), [ribbon neighborhood](tangent-ribbon-neighborhood.md), [the normalization differential](type-iii-normalization-differential.md), and [the Schoen marking obstruction](flop-schoen-obstruction.md). The first now closes the entire smooth-connected-reduction common-point sector, using the previous isolation theorem; the second supplies independent local consequences of identifying the actual full base ideal. The contraction result replaces the free section term by differential defects. The compact example disproves an unrestricted stronger marking statement without producing new unmarked deformation types.
 
@@ -94,7 +94,7 @@ Focused internal cross-checks covered the ribbon blowup, genus and divisor-valua
 
 ## Sixth-batch continuation on 2026-10-28
 
-This batch continues the verified published commit [849c61e](https://github.com/ACACIA0047/research-cache/commit/849c61edd004718203a1bf4169d22a1facb213b1). At its start the cache main was 9c17984b68300f30ff6a910ba649dd9581725181; all 25 files of this attempt matched the preceding publication. The source main remained at the pinned 8fd695b4692cba500887221f9a827c61d0c0cb93. The problem and write boundary were reread. Concurrent cache commits are preserved by building on a fresh head and using an expected-head, non-forced update.
+This batch continues the verified published commit [849c61e](https://github.com/ACACIA0047/research-atlas-cache/commit/849c61edd004718203a1bf4169d22a1facb213b1). At its start the cache main was 9c17984b68300f30ff6a910ba649dd9581725181; all 25 files of this attempt matched the preceding publication. The source main remained at the pinned 8fd695b4692cba500887221f9a827c61d0c0cb93. The problem and write boundary were reread. Concurrent cache commits are preserved by building on a fresh head and using an expected-head, non-forced update.
 
 The four additions are [full-base duality](tangent-full-base.md), [rational support trees](tangent-rational-tree.md), [planar full bases](tangent-planar-base.md), and [Hilbert scheme control of Type III degeneration](type-iii-hilbert-degeneration.md). The first closes the bounded/fibered polarization conclusion in the entire retained actual nodal codimension-two kernel sector. The next two retain independent structural information and a stronger local bound. The last substantially narrows the geometry of singular degree-two images.
 
@@ -112,7 +112,7 @@ Targeted independent checks within the batch covered the full-base cohomology an
 
 ## Seventh-batch continuation on 2026-10-28
 
-This batch continues the verified published commit [f4d5b7e](https://github.com/ACACIA0047/research-cache/commit/f4d5b7e0d8c225c2a3e63670a5c176894f4bf13f). At its start the cache main was that commit, and all 29 files of this attempt matched their published blobs. The source main was refreshed and remained at the pinned 8fd695b4692cba500887221f9a827c61d0c0cb93. The same problem, attempt and write boundary are retained. Publication uses a fresh parent and a non-forced expected-head update to preserve concurrent work.
+This batch continues the verified published commit [f4d5b7e](https://github.com/ACACIA0047/research-atlas-cache/commit/f4d5b7e0d8c225c2a3e63670a5c176894f4bf13f). At its start the cache main was that commit, and all 29 files of this attempt matched their published blobs. The source main was refreshed and remained at the pinned 8fd695b4692cba500887221f9a827c61d0c0cb93. The same problem, attempt and write boundary are retained. Publication uses a fresh parent and a non-forced expected-head update to preserve concurrent work.
 
 The three additions are [full base as contraction fiber](tangent-fiber-base.md), [boundedness of the actual parameter sector](tangent-sector-boundedness.md), and [smooth degree-two Type III images](type-iii-smooth-image.md). The first simplifies the polarization proof and strengthens its geometric exclusions; the second completes the boundedness-to-deformation-finiteness consequence inside that retained sector; the third eliminates all singular-image cases in the precise degree-two contraction setting.
 
@@ -126,7 +126,7 @@ Focused internal cross-checks covered the natural algebra quotient, integral clo
 
 ## Eighth-batch continuation on 2026-10-28
 
-This batch continues the published [8242446](https://github.com/ACACIA0047/research-cache/commit/8242446f6351a2e571ecd4fc3dfcfc15ee7820e1). At its start cache main was 2d2bfc3e3546dbc78fc9fd1231966ae08b6742a0, and all 32 files of this attempt matched their seventh-batch published blobs. The source main was refreshed and remained at 8fd695b4692cba500887221f9a827c61d0c0cb93. The same problem and attempt boundary are retained; publication uses a fresh parent and a non-forced expected-head update to preserve concurrent work.
+This batch continues the published [8242446](https://github.com/ACACIA0047/research-atlas-cache/commit/8242446f6351a2e571ecd4fc3dfcfc15ee7820e1). At its start cache main was 2d2bfc3e3546dbc78fc9fd1231966ae08b6742a0, and all 32 files of this attempt matched their seventh-batch published blobs. The source main was refreshed and remained at 8fd695b4692cba500887221f9a827c61d0c0cb93. The same problem and attempt boundary are retained; publication uses a fresh parent and a non-forced expected-head update to preserve concurrent work.
 
 The three additions are [deformation-invariant nef-big spectrum](deformation-nef-spectrum.md), [bounded birational presentation of actual sources](tangent-source-birational.md), and [canonical degree-one conic normalization](type-iii-conic-normalization.md). These are new deductions with proofs, not assertions that the original finiteness problem has been settled.
 
@@ -140,4 +140,4 @@ The user directs this phase toward exploration and asks that independent review 
 
 ## Write boundary
 
-Only this attempt directory is submitted to `ACACIA0047/research-cache`. The source repository, the cache problem statement, other attempts and the problem registry are unchanged. Full proofs and exact scope are retained in the individual notes; their new deductions remain pending independent mathematical review.
+Only this attempt directory is submitted to `ACACIA0047/research-atlas-cache`. The source repository, the cache problem statement, other attempts and the problem registry are unchanged. Full proofs and exact scope are retained in the individual notes; their new deductions remain pending independent mathematical review.

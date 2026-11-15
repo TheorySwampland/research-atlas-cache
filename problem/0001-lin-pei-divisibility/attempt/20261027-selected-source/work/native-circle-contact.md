@@ -1,6 +1,6 @@
 # Actual contact and native circles for the contracted weight-two pair
 
-Research continuation after `research-cache` commit `499f1ec`. The source remains pinned at `ACACIA0047/lin-pei-divisibility@adaae4f7dae63e75d0921576afbdae399a83a47b`, unit `research/lin-pei-divisibility-2`. The universal Lin–Pei assertion remains open.
+Research continuation after `research-atlas-cache` commit `499f1ec`. The source remains pinned at `ACACIA0047/lin-pei-divisibility@adaae4f7dae63e75d0921576afbdae399a83a47b`, unit `research/lin-pei-divisibility-2`. The universal Lin–Pei assertion remains open.
 
 ## Results and their exact scope
 

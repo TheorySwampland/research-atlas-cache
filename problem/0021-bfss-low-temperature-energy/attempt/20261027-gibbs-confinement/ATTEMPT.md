@@ -15,7 +15,7 @@
 \frac9{14}4^{13/5}15^{2/5}(\pi/7)^{14/5}.
 \]
 
-本批开始读取的远端 main 为 `7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1`，入口 blob 为 `d51b8a9a0b888f00ef471b614baa465e4db278da`，即第十七批。源 main 读取为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。[第十七批完整入口](https://github.com/ACACIA0047/research-cache/blob/7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留全部此前索引、量词及依赖；旧证明文件不修改。
+本批开始读取的远端 main 为 `7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1`，入口 blob 为 `d51b8a9a0b888f00ef471b614baa465e4db278da`，即第十七批。源 main 读取为 `104716666422a5bb310d009b335baf713fea58a5`，保持只读。[第十七批完整入口](https://github.com/ACACIA0047/research-atlas-cache/blob/7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1/problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/ATTEMPT.md) 保留全部此前索引、量词及依赖；旧证明文件不修改。
 
 提交准备时读取 `d4674b2931b240ca0ecfbf37a0fdf85578e954a9`，本尝试入口 blob 未变化；提交保留该远端的全部并行更新。
 

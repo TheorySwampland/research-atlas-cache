@@ -73,7 +73,7 @@ L_{n,\Omega}^D\ge
 \tag{4}
 $$
 
-The published [full-volume observer](https://github.com/ACACIA0047/research-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md#a-concrete-native-calibration) gives for arbitrary measurable $S\subset B_D(2)$,
+The published [full-volume observer](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md#a-concrete-native-calibration) gives for arbitrary measurable $S\subset B_D(2)$,
 
 $$
 \frac{|S|}{|B_D(2)|}\le e^{-\kappa d}
@@ -83,7 +83,7 @@ $$
 \tag{5}
 $$
 
-The exact bounded-right-action version is pinned to [the compact-response theorem](https://github.com/ACACIA0047/research-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md#a-dimension-free-observation-lemma-for-a-bounded-right-action). If $T$ is a bounded map into the original Hamiltonian graph and
+The exact bounded-right-action version is pinned to [the compact-response theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md#a-dimension-free-observation-lemma-for-a-bounded-right-action). If $T$ is a bounded map into the original Hamiltonian graph and
 
 $$
 L_nT=v(y)T\mu,\qquad
@@ -100,7 +100,7 @@ $$
 
 No localized or global Gram operator is required to commute with $\mu$. The native calibration in that theorem is $R=2$, slice radius $3/4$, orbit-lift parameter $1/2$, and local negative-potential bound $22\sqrt2$.
 
-The immediately preceding family is [nine-field spatial exclusion](https://github.com/ACACIA0047/research-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/nine-field-spatial-exclusion.md). We denote its central set by $\mathcal F_n^{\rm old}$ only when comparing coverage below.
+The immediately preceding family is [nine-field spatial exclusion](https://github.com/ACACIA0047/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/nine-field-spatial-exclusion.md). We denote its central set by $\mathcal F_n^{\rm old}$ only when comparing coverage below.
 
 ## A rank-uniform operator-norm net for the diagonalizing unitaries
 
@@ -331,7 +331,7 @@ This is a bounded original quartic cost; it does not claim that a chosen fermion
 
 ### A near-balanced inherited fiber beyond the old family and deep-potential threshold
 
-The elementary example (16) establishes geometric separation only; its small quartic cost also places it within the earlier deep-potential barrier. A second example uses precisely the already accepted Haar and chiral-occupation inputs from [the preceding nine-field fiber construction](https://github.com/ACACIA0047/research-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/surviving-nine-field.md), with a changed ninth amplitude. Restrict here to sufficiently large ranks divisible by four, and set
+The elementary example (16) establishes geometric separation only; its small quartic cost also places it within the earlier deep-potential barrier. A second example uses precisely the already accepted Haar and chiral-occupation inputs from [the preceding nine-field fiber construction](https://github.com/ACACIA0047/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/surviving-nine-field.md), with a changed ninth amplitude. Restrict here to sufficiently large ranks divisible by four, and set
 
 $$
 r=\frac95,\qquad t=\frac3{20},\qquad

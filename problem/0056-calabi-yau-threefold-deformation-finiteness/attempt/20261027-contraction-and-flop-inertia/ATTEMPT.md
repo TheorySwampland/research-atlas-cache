@@ -120,7 +120,7 @@ The third batch isolated a positive-normal remainder under a specified list of n
 
 ## Parallel continuation retained
 
-The parallel 2026-10-28 commit [2e6082a](https://github.com/ACACIA0047/research-cache/commit/2e6082a200342bed1c7ff31ded77e8c5b7a5bc7b) added [coprime-incidence connectedness](tangent-coprime-incidence.md) and [conormal filtration](tangent-conormal-filtration.md).
+The parallel 2026-10-28 commit [2e6082a](https://github.com/ACACIA0047/research-atlas-cache/commit/2e6082a200342bed1c7ff31ded77e8c5b7a5bc7b) added [coprime-incidence connectedness](tangent-coprime-incidence.md) and [conormal filtration](tangent-conormal-filtration.md).
 
 For the actual geometric generic tangent curve with Stein degree d, any horizontal exceptional support component of incidence degree r coprime to d forces numerical r(d−1)-connectedness. The mechanism is field-theoretic: the incidence field and the Stein constant field are linearly disjoint, so all d geometric components meet at each of the r incidence points. This closes d=2 when r is odd and at least three without requiring graph normality.
 

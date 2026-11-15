@@ -109,7 +109,7 @@ $$
 
 ## Inputs and unchanged source
 
-The baseline is [the published global current theorem](https://github.com/ACACIA0047/research-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/global-current.md). The companion [all-rank tail note](all-rank-tail.md) proves its weighted input at every $n\ge2$, with the exact exponential remainder
+The baseline is [the published global current theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/global-current.md). The companion [all-rank tail note](all-rank-tail.md) proves its weighted input at every $n\ge2$, with the exact exponential remainder
 
 $$
 d_n=n^2-1,\quad h_n=d_n^{-1},\quad

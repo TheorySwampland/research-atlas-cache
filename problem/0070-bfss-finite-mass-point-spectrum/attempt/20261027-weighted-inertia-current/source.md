@@ -9,9 +9,9 @@ The source main branch was checked at the start of this batch and remained at
 Only its `research/bfss-finite-mass-point-spectrum` unit was consulted. Its latest own-unit report is batch 100. The original question concerns exact canonical positive point eigenvalues at increasing ranks with a strictly positive finite limit of `2 N epsilon`; no quasimode, thermal, deformed or finite-box substitute is used.
 
 The immediate published continuation is
-[4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e](https://github.com/ACACIA0047/research-cache/commit/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e),
+[4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e](https://github.com/ACACIA0047/research-atlas-cache/commit/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e),
 which contains the previous global full-inertia form estimate and the exact compact-response observer. The earlier complete flag cover and ambient volume observer are pinned at
-[0e191fbb6a7b186836e88be76dfe007ab6f5dd20](https://github.com/ACACIA0047/research-cache/commit/0e191fbb6a7b186836e88be76dfe007ab6f5dd20).
+[0e191fbb6a7b186836e88be76dfe007ab6f5dd20](https://github.com/ACACIA0047/research-atlas-cache/commit/0e191fbb6a7b186836e88be76dfe007ab6f5dd20).
 Those proofs were used at their stated scope; this batch does not repeat their complete derivations.
 
 ## Inherited operator interfaces
@@ -19,11 +19,11 @@ Those proofs were used at their stated scope; this batch does not repeat their c
 | Pinned input | Role and retained hypotheses |
 | --- | --- |
 | [Actual heat/source bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md) | Exact native dilation, physical nonnegativity, and the complete Yukawa bound $\|\Phi\|\le4\sqrt2|y|$. |
-| [Previous global inertia proof](https://github.com/ACACIA0047/research-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/global-inertia.md) | Partial-coordinate Hilbert-valued Kato observer, full flag net, positive radial comparison operator, scalar form IMS and the original all-radius normalization. |
-| [Previous exact-response theorem](https://github.com/ACACIA0047/research-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md) | Dimension-free observation for $LT=vT\mu$, without assuming spectral range or Gram/right-action commutation. Used for the new intrinsic relation class. |
+| [Previous global inertia proof](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/global-inertia.md) | Partial-coordinate Hilbert-valued Kato observer, full flag net, positive radial comparison operator, scalar form IMS and the original all-radius normalization. |
+| [Previous exact-response theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md) | Dimension-free observation for $LT=vT\mu$, without assuming spectral range or Gram/right-action commutation. Used for the new intrinsic relation class. |
 | [Hard-current energy](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) | Exact physical curvature normalization; complete hard energy $\sqrt{\mathcal E_I}\le q\|\eta\|+r_N+C\sqrt{\mathcal B}$; original soft projection and all noncommuting charge corrections. |
 | [Stopped family current](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md) | Complete first-order residual, source floor $r_N=O(N^{-13/4})$, total-energy split, local Ward weights, all pattern measures and prior scalar curvature weights. |
-| [Earlier ambient observer](https://github.com/ACACIA0047/research-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md) | Whole actual low spectral-space observation from ordinary configuration volume, with calibrated cost $103/8$. It is not a heat-trace estimate or a physical Gaussian ansatz. |
+| [Earlier ambient observer](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md) | Whole actual low spectral-space observation from ordinary configuration volume, with calibrated cost $103/8$. It is not a heat-trace estimate or a physical Gaussian ansatz. |
 
 The source status and selected earlier notes were also searched to identify already-established constraints. In particular, symmetry-sector continuum and the absence of a general signed-current bound remain part of the baseline. No new symmetry-based exclusion is inferred here.
 

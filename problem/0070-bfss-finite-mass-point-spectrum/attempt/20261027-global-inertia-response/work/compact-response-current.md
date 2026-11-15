@@ -306,7 +306,7 @@ The explicit source-geometry onset here is $n\ge400$. For a threshold valid befo
 
 ## Actual current of the full-nine polynomial family
 
-Let $\mathcal F_n$ be the compact $SO(9)$-saturated full nine-component polynomial family of the preceding attempt's [polynomial-family theorem](https://github.com/ACACIA0047/research-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/polynomial-family.md), at its published fivefold wider calibration. Use a new distance symbol to keep it distinct from the source cap distance:
+Let $\mathcal F_n$ be the compact $SO(9)$-saturated full nine-component polynomial family of the preceding attempt's [polynomial-family theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/polynomial-family.md), at its published fivefold wider calibration. Use a new distance symbol to keep it distinct from the source cap distance:
 
 $$
 \ell_n(y)=\operatorname{dist}_{\rm Eucl}(y,\mathcal F_n),\qquad

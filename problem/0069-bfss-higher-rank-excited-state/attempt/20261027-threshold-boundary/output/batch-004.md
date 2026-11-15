@@ -1,6 +1,6 @@
 # Batch 004: zero-average radiation and the exact comparison obstruction
 
-Date: 2026-10-28. This continues the same cache attempt after [batch 003](batch-003.md), published at [197c684e7719b8f6e2e40cc86aef35461e24ddb1](https://github.com/ACACIA0047/research-cache/commit/197c684e7719b8f6e2e40cc86aef35461e24ddb1). Source BFSS main was rechecked and remains at `104716666422a5bb310d009b335baf713fea58a5`, source batch 108. The source repository and all other problem/attempt directories are read-only.
+Date: 2026-10-28. This continues the same cache attempt after [batch 003](batch-003.md), published at [197c684e7719b8f6e2e40cc86aef35461e24ddb1](https://github.com/ACACIA0047/research-atlas-cache/commit/197c684e7719b8f6e2e40cc86aef35461e24ddb1). Source BFSS main was rechecked and remains at `104716666422a5bb310d009b335baf713fea58a5`, source batch 108. The source repository and all other problem/attempt directories are read-only.
 
 **The original all-rank positive point-spectrum assertion remains unresolved. No higher-rank positive eigenvalue or absence theorem is established.** The physical consequences below retain the inherited preparation, source-response and Cartan-wave-operator assumptions.
 

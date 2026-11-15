@@ -2,7 +2,7 @@
 
 ## Result
 
-The coupled logarithmic gate from the [preceding attempt](https://github.com/ACACIA0047/research-cache/tree/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source) has a controlled **full** Hamiltonian Ward form, including derivatives in the other interacting children. No change to its outer threshold, inner threshold, source calibration or inherited floor is needed.
+The coupled logarithmic gate from the [preceding attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source) has a controlled **full** Hamiltonian Ward form, including derivatives in the other interacting children. No change to its outer threshold, inner threshold, source calibration or inherited floor is needed.
 
 The extra derivatives have a special common-radius direction. A weighted kinetic estimate for the full original Hamiltonian pays this direction, while the existing bad-region observation supplies an additional factor of the gate parameter. For the actual hard columns $u_a=C_a\eta$, the result is
 

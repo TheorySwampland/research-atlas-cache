@@ -6,7 +6,7 @@ The complete physical mass band admits an exactly isometric map into a positive 
 
 The simultaneous left/right projection itself is prior algebra: see [point-quadratic-ward-resonance.md, equations (14)--(17)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/point-quadratic-ward-resonance.md). The new assertions below concern its quantitative action on the **actual approximate forest source**, a whole-band polar isometry, and its use in the companion [Hamiltonian-time current theorem](hamiltonian-current-average.md).
 
-This is a different realization from the predecessor's [good-inertia graph range](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/compatible-graph-range.md). The present range has exact positive annular spectral support and exact normalized Clifford covariance. No spatial support or radial weighted mapping property of its nonlocal polarization projection is asserted.
+This is a different realization from the predecessor's [good-inertia graph range](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/compatible-graph-range.md). The present range has exact positive annular spectral support and exact normalized Clifford covariance. No spatial support or radial weighted mapping property of its nonlocal polarization projection is asserted.
 
 ## 1. The whole-band input
 
@@ -423,7 +423,7 @@ The normalized column $\xi/\|\xi\|$ retains the exact polarization and all the d
 
 ## 6. Current transfer and limits of the projection
 
-The predecessor's [natural-window current transfer](https://github.com/ACACIA0047/research-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/natural-mass-window-source.md) uses the fixed-rank signed charge-form envelope, summed over the real graded forest, and the bounded compact-soft correction. Its constants are
+The predecessor's [natural-window current transfer](https://github.com/ACACIA0047/research-atlas-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/natural-mass-window-source.md) uses the fixed-rank signed charge-form envelope, summed over the real graded forest, and the bounded compact-soft correction. Its constants are
 
 $$
 \widehat C_N=2\sqrt N\max_{2\le n\le N}C_n,

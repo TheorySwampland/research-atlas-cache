@@ -47,7 +47,7 @@ At every fixed positive mass, the error per \(N^2\) is exponentially small. The 
 
 ## Source and boundary
 
-This note continues [9df9425](https://github.com/ACACIA0047/research-cache/commit/9df94255a8bd736242d0dd2c61dc19ba066ade07). The following operator inputs have explicit arguments in the preceding batch:
+This note continues [9df9425](https://github.com/ACACIA0047/research-atlas-cache/commit/9df94255a8bd736242d0dd2c61dc19ba066ade07). The following operator inputs have explicit arguments in the preceding batch:
 \[
 H=G_j+D_j,\quad [G_j,P_{j,k}^{\pm}]=0,\quad
 G_j\succeq a+m^2W,\quad G_j\succeq\tfrac18H_{\rm bos}+m^2W,

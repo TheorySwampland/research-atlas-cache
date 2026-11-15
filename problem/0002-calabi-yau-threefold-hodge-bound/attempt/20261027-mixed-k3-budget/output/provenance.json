@@ -5,7 +5,7 @@
   "source_repository": "ACACIA0047/calabi-yau-threefold",
   "source_commit": "8fd695b4692cba500887221f9a827c61d0c0cb93",
   "source_unit": "research/calabi-yau-threefold-hodge-bounds",
-  "target_repository": "ACACIA0047/research-cache",
+  "target_repository": "ACACIA0047/research-atlas-cache",
   "target_problem": "problem/0002-calabi-yau-threefold-hodge-bound",
   "target_problem_blob": "4ad6a0e36817a171b6de7be5309ebd0bae21e175",
   "target_head_at_intake": "6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c",
@@ -626,7 +626,7 @@
   },
   "continuation_batch": {
     "previous_published_commit": "a3169914c2e21453abf5452bfbb98326202daf6a",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "manuscript": [
       "work/finite-deck-group.md",
@@ -643,7 +643,7 @@
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "previous_published_commit": "6f437932e504f209cc8c2f234bc4479b7534ce77",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "manuscript": [
       "work/orbit-root-discriminant-budget.md",
@@ -777,13 +777,13 @@
     "original_problem_status": "Unresolved: no absolute root occurrence mass bound and no universal K3 path production. Mathematical review of imported source and new derivations remains pending.",
     "automated_check": "Elementary rank, Euler and arithmetic consistency only; no formal proof verification.",
     "published_commit": "774b3dc177c691147aa91cbebe74a4fbbac6fd33",
-    "published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/774b3dc177c691147aa91cbebe74a4fbbac6fd33"
+    "published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/774b3dc177c691147aa91cbebe74a4fbbac6fd33"
   },
   "fourth_batch_extension": {
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "previous_published_commit": "b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c",
     "target_head_at_intake": "499f1ec7697b2d9cb43e71c922b02bf4924bd56e",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "manuscript": [
@@ -913,7 +913,7 @@
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "origin_commit": "774b3dc177c691147aa91cbebe74a4fbbac6fd33",
-    "origin_commit_url": "https://github.com/ACACIA0047/research-cache/commit/774b3dc177c691147aa91cbebe74a4fbbac6fd33",
+    "origin_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/774b3dc177c691147aa91cbebe74a4fbbac6fd33",
     "origin_provenance_blob": "da72537b75c879c4e05870c383c960977c044c86",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "preserved_manuscript": [
@@ -963,7 +963,7 @@
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "previous_published_commit": "f29d2ee8f4a7aa18ac0b557721f770eedd51437e",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/f29d2ee8f4a7aa18ac0b557721f770eedd51437e",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/f29d2ee8f4a7aa18ac0b557721f770eedd51437e",
     "target_head_at_intake": "f29d2ee8f4a7aa18ac0b557721f770eedd51437e",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "manuscript": [
@@ -1135,9 +1135,9 @@
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "previous_published_commit": "c4a69a0d7900bd731aca79290736e34ee744ac26",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/c4a69a0d7900bd731aca79290736e34ee744ac26",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/c4a69a0d7900bd731aca79290736e34ee744ac26",
     "target_head_at_intake": "c0fa8ac24128526310d7b52267569fb16ca77839",
-    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/c0fa8ac24128526310d7b52267569fb16ca77839",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/c0fa8ac24128526310d7b52267569fb16ca77839",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "intake_integrity": {
       "verified_by": "root",
@@ -1365,9 +1365,9 @@
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "previous_published_commit": "f9777efee59996260c0ef73ed24ac0535ff827b4",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/f9777efee59996260c0ef73ed24ac0535ff827b4",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/f9777efee59996260c0ef73ed24ac0535ff827b4",
     "target_head_at_intake": "b0eee3693e592de846b3788f716e2490ac6c93a3",
-    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/b0eee3693e592de846b3788f716e2490ac6c93a3",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/b0eee3693e592de846b3788f716e2490ac6c93a3",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "intake_integrity": {
       "verified_by": "root",
@@ -1660,9 +1660,9 @@
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "previous_published_commit": "41a5df193447fd8d4e73c72265beb73a39cf6fb4",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4",
     "target_head_at_intake": "41a5df193447fd8d4e73c72265beb73a39cf6fb4",
-    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "intake_integrity": {
       "verified_by": "root",
@@ -1954,9 +1954,9 @@
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "previous_published_commit": "9f39128fbd7b0e19243e684234d658e0bf081d9b",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/9f39128fbd7b0e19243e684234d658e0bf081d9b",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/9f39128fbd7b0e19243e684234d658e0bf081d9b",
     "target_head_at_intake": "f4d5b7e0d8c225c2a3e63670a5c176894f4bf13f",
-    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/f4d5b7e0d8c225c2a3e63670a5c176894f4bf13f",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/f4d5b7e0d8c225c2a3e63670a5c176894f4bf13f",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "intake_integrity": {
       "verified_by": "root",
@@ -2223,9 +2223,9 @@
     "date": "2026-10-28",
     "timezone": "Asia/Shanghai",
     "previous_published_commit": "042bb5a148a190f4d1f36c4ae48af147f4dbe0d5",
-    "previous_published_commit_url": "https://github.com/ACACIA0047/research-cache/commit/042bb5a148a190f4d1f36c4ae48af147f4dbe0d5",
+    "previous_published_commit_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/042bb5a148a190f4d1f36c4ae48af147f4dbe0d5",
     "target_head_at_intake": "a8280b26460ecfacf949439fa66c53cbcd6ff647",
-    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-cache/commit/a8280b26460ecfacf949439fa66c53cbcd6ff647",
+    "target_head_at_intake_url": "https://github.com/ACACIA0047/research-atlas-cache/commit/a8280b26460ecfacf949439fa66c53cbcd6ff647",
     "source_commit_unchanged": "8fd695b4692cba500887221f9a827c61d0c0cb93",
     "intake_integrity": {
       "verified_by": "root",

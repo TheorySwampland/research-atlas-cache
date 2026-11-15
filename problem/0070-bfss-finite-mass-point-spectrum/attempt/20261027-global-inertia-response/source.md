@@ -8,7 +8,7 @@ The read-only source unit is
 [bfss-finite-mass-point-spectrum](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum), pinned to commit `104716666422a5bb310d009b335baf713fea58a5`. Its main branch was checked at the start of this continuation and still had that commit. The latest substantive report of this particular unit is batch 100. The full unit entry, original problem and input description had already been read in the preceding research batch; no new source revision required restarting that audit.
 
 The immediate destination baseline is the published
-[cap-free source geometry attempt](https://github.com/ACACIA0047/research-cache/tree/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry).
+[cap-free source geometry attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry).
 Its complete flag cover, volume observer and full-nine-component polynomial-family calibration are explicit inherited inputs to this new batch.
 
 ## Input map

@@ -81,7 +81,7 @@ s_n^2=d_nn^{-1/3},\quad
 \alpha_n=\frac2{d_nn^{1/3}},\quad L_n=\alpha_nH_n.
 $$
 
-The [preceding attempt](https://github.com/ACACIA0047/research-cache/tree/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity) supplies, at every $n\ge2$,
+The [preceding attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity) supplies, at every $n\ge2$,
 
 $$
 \rho_n^2\mathbf1_{\{g_n<t\Gamma_n\}}

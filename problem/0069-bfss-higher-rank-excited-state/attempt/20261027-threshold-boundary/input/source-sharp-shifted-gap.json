@@ -1,7 +1,7 @@
 {
   "continuation": "sharp-shifted-gap",
   "date": "2026-10-28",
-  "target_repository": "ACACIA0047/research-cache",
+  "target_repository": "ACACIA0047/research-atlas-cache",
   "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
   "initial_remote_main": "386a3fb62ed8ad79b9be146f568d22519fbe0d0f",
   "previous_attempt_commit": "8898a329c499c8f92636f2f8083da94c92b058f3",

@@ -143,7 +143,7 @@ This proves the second part of (2). The two bounds in (2) imply (3), since 12^2+
 
 ## 4. Stronger payment for the existing common-radius quartic gate
 
-Use exactly the scalar product gate Phi_epsilon in the preceding [common-radius quartic theorem](https://github.com/ACACIA0047/research-cache/blob/f4eea43370f764c70505b60d86083188e0aaf8bd/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-radial-ward-equivariant-source/work/common-radius-quartic-source-gate.md). Its parameters and order are not changed. That proof uses the damped Laplacian and potential budget, the transverse reciprocal-potential estimates, and the original form budget. Therefore, for an input u in Ran P_E, every occurrence of its graph budget can be replaced by 16C||u|| in the same derivation.
+Use exactly the scalar product gate Phi_epsilon in the preceding [common-radius quartic theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/f4eea43370f764c70505b60d86083188e0aaf8bd/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-radial-ward-equivariant-source/work/common-radius-quartic-source-gate.md). Its parameters and order are not changed. That proof uses the damped Laplacian and potential budget, the transverse reciprocal-potential estimates, and the original form budget. Therefore, for an input u in Ran P_E, every occurrence of its graph budget can be replaced by 16C||u|| in the same derivation.
 
 The resulting explicit operator bounds are
 

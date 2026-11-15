@@ -26,7 +26,7 @@ $$
 \tag{1}
 $$
 
-Here $H$ is the unchanged canonical total Hamiltonian, including all terminal patterns, centers, and label measures. The original source remains pinned to [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum); the preceding cache is [8ba49a5d7cd510a2ccc0739afe1548b2253598a6](https://github.com/ACACIA0047/research-cache/tree/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius).
+Here $H$ is the unchanged canonical total Hamiltonian, including all terminal patterns, centers, and label measures. The original source remains pinned to [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum); the preceding cache is [8ba49a5d7cd510a2ccc0739afe1548b2253598a6](https://github.com/ACACIA0047/research-atlas-cache/tree/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius).
 
 For every nontrivial child $a$ retain the actual ordinary projection
 

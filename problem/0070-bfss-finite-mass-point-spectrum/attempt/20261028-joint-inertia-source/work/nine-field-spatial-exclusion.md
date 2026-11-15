@@ -2,7 +2,7 @@
 
 ## Result
 
-The full-nine near-balanced negative comparison fibers constructed in the [preceding batch](https://github.com/ACACIA0047/research-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/surviving-nine-field.md) do not support an actual low-energy spatial packet in their complete fixed-width family neighborhood. The conclusion includes all their gauge and spatial rotations and an interval of both radial amplitudes.
+The full-nine near-balanced negative comparison fibers constructed in the [preceding batch](https://github.com/ACACIA0047/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/surviving-nine-field.md) do not support an actual low-energy spatial packet in their complete fixed-width family neighborhood. The conclusion includes all their gauge and spatial rotations and an interval of both radial amplitudes.
 
 Let $\mathcal F_N$ be the compact family defined below. It contains every center of the preceding construction at ranks divisible by four, and is defined at every rank $N\ge400$. Write
 
@@ -87,7 +87,7 @@ The source unit remains read-only at commit
    \tag{6}
    $$
 
-The published [full-volume observer, native calibration](https://github.com/ACACIA0047/research-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md#a-concrete-native-calibration), at cache commit `0e191fbb6a7b186836e88be76dfe007ab6f5dd20`, gives, for arbitrary measurable $S\subset B_D(2)$,
+The published [full-volume observer, native calibration](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md#a-concrete-native-calibration), at cache commit `0e191fbb6a7b186836e88be76dfe007ab6f5dd20`, gives, for arbitrary measurable $S\subset B_D(2)$,
 
 $$
 \frac{|S|}{|B_D(2)|}\le e^{-\kappa d}
@@ -389,7 +389,7 @@ This is a native form-source statement. It does not by itself replace the entire
 
 ## Exact compact response and current consequence
 
-The published [bounded-right-action observation lemma](https://github.com/ACACIA0047/research-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md#a-dimension-free-observation-lemma-for-a-bounded-right-action), at cache commit `4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e`, applies to a bounded map $T$ into the original Hamiltonian graph satisfying $L_nT=v(y)T\mu$, where $v$ is a bounded scalar multiplication operator with $\|v\|_\infty\le b$, $\|\mu\|\le M$, and $2bM\le1$. It requires no commutation of $T^*T$ with $\mu$. Use its native calibration $R=2$, $s=3/4$, $\theta=1/2$, and $W=22\sqrt2$, whose observer cost is less than $103/8$. Substituting (23) gives
+The published [bounded-right-action observation lemma](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md#a-dimension-free-observation-lemma-for-a-bounded-right-action), at cache commit `4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e`, applies to a bounded map $T$ into the original Hamiltonian graph satisfying $L_nT=v(y)T\mu$, where $v$ is a bounded scalar multiplication operator with $\|v\|_\infty\le b$, $\|\mu\|\le M$, and $2bM\le1$. It requires no commutation of $T^*T$ with $\mu$. Use its native calibration $R=2$, $s=3/4$, $\theta=1/2$, and $W=22\sqrt2$, whose observer cost is less than $103/8$. Substituting (23) gives
 
 $$
 \|\mathbf1_{\{\ell_n\le2\cdot10^{-3}\}}T\|^2

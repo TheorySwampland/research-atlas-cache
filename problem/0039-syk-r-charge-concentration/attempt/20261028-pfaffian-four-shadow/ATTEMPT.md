@@ -9,7 +9,7 @@
 
 承接 [pfaffian-response-nine](../20261028-pfaffian-response-nine/ATTEMPT.md)，
 固定提交
-[bf50d591](https://github.com/ACACIA0047/research-cache/commit/bf50d591f52cd0561075ba9e33ed627af9542b52)。
+[bf50d591](https://github.com/ACACIA0047/research-atlas-cache/commit/bf50d591f52cd0561075ba9e33ed627af9542b52)。
 本轮首次读取工作仓库 head 为
 `0e10d31773c6b3252586fef3b2957719eb6d0769`；参考仓库仍为
 `41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`。

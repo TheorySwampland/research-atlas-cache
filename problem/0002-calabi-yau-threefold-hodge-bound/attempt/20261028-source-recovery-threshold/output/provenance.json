@@ -1,7 +1,7 @@
 {
   "reference_repository": "ACACIA0047/calabi-yau-threefold",
   "reference_commit": "535f63be490220aa2c32d32dcb444323f30d7892",
-  "working_repository": "ACACIA0047/research-cache",
+  "working_repository": "ACACIA0047/research-atlas-cache",
   "working_initial_commit": "00a653727ca9a942994dd60e4f560813fb56fb67",
   "attempt": "problem/0002-calabi-yau-threefold-hodge-bound/attempt/20261028-source-recovery-threshold",
   "user_date": "2026-10-28",

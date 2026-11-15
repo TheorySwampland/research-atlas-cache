@@ -7,7 +7,7 @@ Date: 2026-10-29.
 - Status: the full four-shadow raw source is excluded at every coefficient rank; the actual four-response bivectors are classified; complete second-compound and first-wall injectivity remain open.
 - One-sentence conclusion: every nonzero raw source now has joint quadratic shadow at least five for odd \(q\ge9\), while for odd \(q\ge11\) four actual responses occur exactly on Pfaffian secants and tangents.
 
-This attempt is based on research-cache commit 7821c69d255a80194a116f0f9e03a0dec156e082 and reference commit 41e72e3ce8b1713e56ea117ba3e3da4ea839ecea. Only this attempt directory will be submitted.
+This attempt is based on research-atlas-cache commit 7821c69d255a80194a116f0f9e03a0dec156e082 and reference commit 41e72e3ce8b1713e56ea117ba3e3da4ea839ecea. Only this attempt directory will be submitted.
 
 ## New results
 

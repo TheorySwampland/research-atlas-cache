@@ -112,7 +112,7 @@ $$
 \frac1{2s_n^2}=\frac{h_n^2}{\alpha_n}.
 $$
 
-The full inertia $g_n$ and its zeros are unchanged. The previous [all-rank tail and adaptive theorem](https://github.com/ACACIA0047/research-cache/tree/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint) give, with $\rho_n=\max\{1,|y|\}$,
+The full inertia $g_n$ and its zeros are unchanged. The previous [all-rank tail and adaptive theorem](https://github.com/ACACIA0047/research-atlas-cache/tree/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint) give, with $\rho_n=\max\{1,|y|\}$,
 
 $$
 \rho_n^2\mathbf1_{\{g_n<t\Gamma_n\}}

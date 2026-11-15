@@ -14,7 +14,7 @@ Develop the missing source electric construction and quantify the remaining mass
 
 ## Status
 
-Two research batches completed on 2026-10-31 (Asia/Shanghai). The first was published in commit [c554c9e](https://github.com/ACACIA0047/research-cache/commit/c554c9e5ab82790ab29a34e287a63bd26ea7ba61). Four further analytic notes now strengthen its estimates and identify the precise remaining physical interface. The revised conjecture remains unresolved. This attempt imports the reference unit's continuum/tangent framework as a stated premise; it does not independently certify that long proof chain. No spatial lattice diagonalization, DMRG, or numerical tension fit is used.
+Two research batches completed on 2026-10-31 (Asia/Shanghai). The first was published in commit [c554c9e](https://github.com/ACACIA0047/research-atlas-cache/commit/c554c9e5ab82790ab29a34e287a63bd26ea7ba61). Four further analytic notes now strengthen its estimates and identify the precise remaining physical interface. The revised conjecture remains unresolved. This attempt imports the reference unit's continuum/tangent framework as a stated premise; it does not independently certify that long proof chain. No spatial lattice diagonalization, DMRG, or numerical tension fit is used.
 
 ## Conclusion
 

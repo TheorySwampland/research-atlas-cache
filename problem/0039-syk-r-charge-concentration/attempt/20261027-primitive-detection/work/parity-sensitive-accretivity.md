@@ -8,7 +8,7 @@ The finite-variable kernel remains an admissibility/intersection problem. No ful
 
 ## 1. Setup and dependency
 
-Reuse the actual lift and Hermitian-part identity from [stable accretivity](projected-power-stable-accretivity.md), Sections 1-3, and the finite-evaluation identification from [highest evaluation](projected-power-highest-evaluation.md). These files were read at research-cache commit `520d11a71d31f4ead628c40173cb1fea976e5cc1`; their tenth-batch publication is `f0a605ed864c90ad3f231cf00d12be5004b3ee4d`.
+Reuse the actual lift and Hermitian-part identity from [stable accretivity](projected-power-stable-accretivity.md), Sections 1-3, and the finite-evaluation identification from [highest evaluation](projected-power-highest-evaluation.md). These files were read at research-atlas-cache commit `520d11a71d31f4ead628c40173cb1fea976e5cc1`; their tenth-batch publication is `f0a605ed864c90ad3f231cf00d12be5004b3ee4d`.
 
 On $\Lambda=\mathbb C[p_1,p_2,\ldots]$, with $\deg p_j=j$, use
 

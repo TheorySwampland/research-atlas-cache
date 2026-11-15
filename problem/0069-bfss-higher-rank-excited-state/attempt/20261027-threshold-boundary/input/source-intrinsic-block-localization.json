@@ -1,7 +1,7 @@
 {
   "continuation": "intrinsic-block-localization",
   "date": "2026-10-28",
-  "target_repository": "ACACIA0047/research-cache",
+  "target_repository": "ACACIA0047/research-atlas-cache",
   "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
   "initial_remote_main": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
   "previous_attempt_commit": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
@@ -11,21 +11,21 @@
   "source_main_rechecked": true,
   "dependency": [
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "ref": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
       "path": "work/su3-dominant-color-defect.md",
       "blob_sha": "562eee112460ec3f5d049a807fdc5502019a91c8",
       "use": "Exact original quartic defect, full excess budget, and explicit near-threshold cone inclusion. Only the classical error corollary needs the small-excess hypotheses."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "ref": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
       "path": "work/su3-threshold-minimizer-rigidity.md",
       "blob_sha": "54ae87ff99075d032bfc9e034ac1e2ee6467b0ac",
       "use": "Inherited equal-angular covariance and outer-radius bounds. Earlier theorem preserved, not independently re-audited."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "ref": "3849a09b2b61bb6bf30c028093dedc8b27f6e213",
       "path": "work/charge-occupation-localization.md",
       "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",

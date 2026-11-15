@@ -1,7 +1,7 @@
 {
   "batch": 17,
   "date": "2026-10-28",
-  "target_repository": "ACACIA0047/research-cache",
+  "target_repository": "ACACIA0047/research-atlas-cache",
   "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
   "initial_remote_main": "57ace64969e6f33862352ec3d7a16ea15819d31a",
   "previous_attempt_commit": "6cfa0ab867da65aca786271f3dd3244c0ec7cf67",

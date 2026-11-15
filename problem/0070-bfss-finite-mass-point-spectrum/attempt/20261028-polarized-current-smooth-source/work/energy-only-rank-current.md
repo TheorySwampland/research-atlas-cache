@@ -91,7 +91,7 @@ $$
 The radius $R_n^{\rm ext}\ge1$ is the original intrinsic compact-response radius. The even $D^{\rm soft}$ and $D^{\rm hard}$ are bounded at each rank, uniformly for $0\le\tau\le1/2$. The odd $L^{\rm soft}$ includes the actual $[H_n,P_{n,\tau}]$ correction. No compact projection is commuted through $H_n$.
 
 For the detailed derivation and domain statement see
-[hard-current-dynamics.md](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/hard-current-dynamics.md).
+[hard-current-dynamics.md](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/hard-current-dynamics.md).
 All currents below use the original signed charge-graph forms. No absolute multiplication bound for $|M|$ is inferred.
 
 ## An all-rank weighted operator column

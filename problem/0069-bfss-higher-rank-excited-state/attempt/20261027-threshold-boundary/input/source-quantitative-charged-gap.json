@@ -1,7 +1,7 @@
 {
   "date": "2026-10-28",
   "continuation": "quantitative-charged-gap",
-  "target_repository": "ACACIA0047/research-cache",
+  "target_repository": "ACACIA0047/research-atlas-cache",
   "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
   "initial_remote_main": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
   "previous_attempt_commit": "597cef09ec054bf2f4c512d5fc1894035082e8be",
@@ -25,31 +25,31 @@
       "role": "Exact invariant highest-weight harmonic polynomial, pointwise shape envelope, invariant fermion, harmonic kinetic identity and bounded-shift ordinary channel construction. The uniform moving-shape rate is newly proved. Its exact full-parent exterior identification is used only when explicitly stated."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
       "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su3-angular-fast-gap.md",
       "role": "Ambient child coercivity, full finite Clifford rotation bound and ordinary angular redistribution. These inherited physical estimates are not independently re-audited."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
       "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su3-scalar-normal-kinetic-split.md",
       "role": "Original-Hamiltonian local form comparison retaining the child coefficient one, three quarters of the full scalar fast occupation, exact density and boundary convention. Still a constrained local form, not a global reducing complement."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
       "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su3-mixed-yukawa-energy-transfer.md",
       "role": "Eigenfunction radial localization and weighted polynomial domains. The finite scaled first and second radius budgets are evaluated in the new proof."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
       "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su2-charged-threshold-bridge.md",
       "role": "Earlier qualitative charged lower limit and sharp local gap with unevaluated spectral deficit. The new rate strengthens, rather than overwrites, that result; the exact color constraint tau<=j/2 is retained."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "commit": "d4674b2931b240ca0ecfbf37a0fdf85578e954a9",
       "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/su3-uncompressed-force-repulsion.md",
       "role": "Current physical-relative-remainder target; its complete force-model sign theorem is unchanged and is not promoted to a parent theorem."

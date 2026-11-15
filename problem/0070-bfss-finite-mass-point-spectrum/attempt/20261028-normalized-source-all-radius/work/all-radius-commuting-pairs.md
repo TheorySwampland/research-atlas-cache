@@ -136,7 +136,7 @@ The theorem also yields growing actual Dirichlet gaps on every full dyadic tube 
 
 The source unit remains read-only at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum).
 
-The preceding cache [commuting-pair theorem](https://github.com/ACACIA0047/research-cache/blob/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs/work/commuting-pair-spatial-exclusion.md) proves, at every integer $n\ge400$, the complete finite-rank cover
+The preceding cache [commuting-pair theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs/work/commuting-pair-spatial-exclusion.md) proves, at every integer $n\ge400$, the complete finite-rank cover
 
 $$
 \frac{|\{\operatorname{dist}(y,\mathcal F_{n,k}(R_*))\le\epsilon\}|}
@@ -168,7 +168,7 @@ $$
 \tag{12}
 $$
 
-The general [bounded-right-action volume observer](https://github.com/ACACIA0047/research-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md#a-dimension-free-observation-lemma-for-a-bounded-right-action) is used before its fixed-window specialization. If $LT=v_0T\mu$, $\|v_0\|_\infty\le b$, $\|\mu\|\le M$, and the potential is bounded below by $-W$ on every radius-$s$ ball about $S$, it gives
+The general [bounded-right-action volume observer](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md#a-dimension-free-observation-lemma-for-a-bounded-right-action) is used before its fixed-window specialization. If $LT=v_0T\mu$, $\|v_0\|_\infty\le b$, $\|\mu\|\le M$, and the potential is bounded below by $-W$ on every radius-$s$ ball about $S$, it gives
 
 $$
 \|\mathbf1_ST\|^2
@@ -517,7 +517,7 @@ The original current has its established signed weak interpretation. The bad-reg
 
 ## Actual commutator and spatial-Gram criteria at every radius
 
-The preceding [cap-free commutator approximation](https://github.com/ACACIA0047/research-cache/blob/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs/work/algebraic-commutator-observation.md) defines
+The preceding [cap-free commutator approximation](https://github.com/ACACIA0047/research-atlas-cache/blob/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs/work/algebraic-commutator-observation.md) defines
 
 $$
 \mathcal C_{k,n}(y)=

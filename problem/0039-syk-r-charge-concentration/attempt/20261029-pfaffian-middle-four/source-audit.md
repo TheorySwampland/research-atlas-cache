@@ -5,7 +5,7 @@ and the problem statement remain read-only.
 
 ## 1. Repository and frozen inputs
 
-The working repository is ACACIA0047/research-cache. Its main head
+The working repository is ACACIA0047/research-atlas-cache. Its main head
 at the start of this continuation was
 7821c69d255a80194a116f0f9e03a0dec156e082, the preceding
 [four-shadow attempt](../20261028-pfaffian-four-shadow/ATTEMPT.md).

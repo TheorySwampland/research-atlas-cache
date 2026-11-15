@@ -4,7 +4,7 @@ Started: 2026-10-27; updated: 2026-10-28 (Asia/Shanghai).
 
 ## Repository boundary
 
-Owner authorized continuation in [ACACIA0047/research-cache](https://github.com/ACACIA0047/research-cache). The source repository was used read-only. The target's [AGENTS.md](https://github.com/ACACIA0047/research-cache/blob/6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c/AGENTS.md) and [problem-attempt workflow](https://github.com/ACACIA0047/research-cache/blob/6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c/workflow/problem-attempt.md) place this attempt under problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/.
+Owner authorized continuation in [ACACIA0047/research-atlas-cache](https://github.com/ACACIA0047/research-atlas-cache). The source repository was used read-only. The target's [AGENTS.md](https://github.com/ACACIA0047/research-atlas-cache/blob/6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c/AGENTS.md) and [problem-attempt workflow](https://github.com/ACACIA0047/research-atlas-cache/blob/6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c/workflow/problem-attempt.md) place this attempt under problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/.
 
 Initial target main was **6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c**. Publication is based on the latest target main with an expected-head check, so independent concurrent work is preserved. The existing problem statement is read-only and semantically matches the source input; source links are expanded differently.
 
@@ -30,7 +30,7 @@ The read-only source main was **fa83ee2114784bf15feb4deebdc192b9a7d71d37**, date
 
 ## Second-continuation input
 
-The first batch was published as [b4165cae4231c12ba1b4e31d3fa1784c61e3373f](https://github.com/ACACIA0047/research-cache/commit/b4165cae4231c12ba1b4e31d3fa1784c61e3373f). At the start of this continuation, target main was a3169914c2e21453abf5452bfbb98326202daf6a. The source main remained the pinned fa83ee2114784bf15feb4deebdc192b9a7d71d37. Publication again uses the latest target main and an expected-head check.
+The first batch was published as [b4165cae4231c12ba1b4e31d3fa1784c61e3373f](https://github.com/ACACIA0047/research-atlas-cache/commit/b4165cae4231c12ba1b4e31d3fa1784c61e3373f). At the start of this continuation, target main was a3169914c2e21453abf5452bfbb98326202daf6a. The source main remained the pinned fa83ee2114784bf15feb4deebdc192b9a7d71d37. Publication again uses the latest target main and an expected-head check.
 
 The following additional source notes are relevant to the new proof and its limitations:
 
@@ -48,7 +48,7 @@ The source unit contains a large body of earlier work. This attempt read its com
 
 ## Third-continuation input
 
-The second batch was published as [ee6ac9453ffd90a535ad8aaae3ffdcf22bd2d0f9](https://github.com/ACACIA0047/research-cache/commit/ee6ac9453ffd90a535ad8aaae3ffdcf22bd2d0f9). The third continuation began from current target main c2250b3abc2742a544f30f08be5a034016e9accd. The source remained unchanged at fa83ee2114784bf15feb4deebdc192b9a7d71d37. Only this existing attempt is modified.
+The second batch was published as [ee6ac9453ffd90a535ad8aaae3ffdcf22bd2d0f9](https://github.com/ACACIA0047/research-atlas-cache/commit/ee6ac9453ffd90a535ad8aaae3ffdcf22bd2d0f9). The third continuation began from current target main c2250b3abc2742a544f30f08be5a034016e9accd. The source remained unchanged at fa83ee2114784bf15feb4deebdc192b9a7d71d37. Only this existing attempt is modified.
 
 | Source file | Git blob SHA | Additional role |
 | --- | --- | --- |

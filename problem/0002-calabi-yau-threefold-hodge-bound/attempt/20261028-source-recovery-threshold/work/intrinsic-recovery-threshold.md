@@ -1,6 +1,6 @@
 # Exact source-volume recovery after moving the source class to a nef chamber
 
-Date: 2026-10-28. Research note for the new research-cache attempt. Status: complete derivations of a resolution-independent recovery parameter, its sharpness, and its monotonicity under the actual point cleanup. No lower bound with exponent less than 1/12 is proved.
+Date: 2026-10-28. Research note for the new research-atlas-cache attempt. Status: complete derivations of a resolution-independent recovery parameter, its sharpness, and its monotonicity under the actual point cleanup. No lower bound with exponent less than 1/12 is proved.
 
 ## 1. Actual data and notation
 

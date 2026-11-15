@@ -9,7 +9,7 @@
 
 本批承接 [pfaffian-pencil-closure](../20261028-pfaffian-pencil-closure/ATTEMPT.md)，
 其固定提交为
-[2949babe](https://github.com/ACACIA0047/research-cache/commit/2949babeffe8f7d80e7b64fabb8377d6279d1a1d)，
+[2949babe](https://github.com/ACACIA0047/research-atlas-cache/commit/2949babeffe8f7d80e7b64fabb8377d6279d1a1d)，
 也是本批首次读取的工作仓库 head。参考证明仍固定于
 `syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`，
 单元为 `research/syk-r-charge-concentration-3/work/`。

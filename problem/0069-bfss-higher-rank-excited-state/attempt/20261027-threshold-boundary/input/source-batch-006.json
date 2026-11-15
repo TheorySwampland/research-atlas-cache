@@ -17,13 +17,13 @@
       "used": "Equation (3), uniform first spatial moment for all positive band eigenvectors. Qualitative inherited input; its constant is not evaluated or independently audited."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "path": "problem/0069-bfss-higher-rank-excited-state/problem.md",
       "blob_sha": "c65ff2c174c3dcef0e6596f68858f9c2366b02c6",
       "used": "Exact Hamiltonian, trace-orthonormal color basis, Majorana normalization, full gauge-singlet Clifford carrier and self-adjoint core prescription."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/work/frozen-preparation-energy-selection.md",
       "blob_sha": "68916fb8c94f2c8810e09e2f8653496eb5d14e71",
       "used": "Previous energy-selection quantifier boundary and normalized-resolvent residual budget."

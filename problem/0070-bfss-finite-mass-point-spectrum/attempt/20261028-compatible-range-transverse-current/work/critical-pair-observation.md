@@ -84,7 +84,7 @@ Because $\log(4\sigma/D_{ij})\ge\log4>1$, (5) also implies (3)--(4) with $16$ re
 
 ## The weighted kinetic input
 
-The normalization in (1) is pinned to [the original unit](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding [all-radius observation](https://github.com/ACACIA0047/research-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/all-radius-commuting-pairs.md) uses the same physical form, potential bound, and source convention.
+The normalization in (1) is pinned to [the original unit](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding [all-radius observation](https://github.com/ACACIA0047/research-atlas-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/all-radius-commuting-pairs.md) uses the same physical form, potential bound, and source convention.
 
 For completeness, set $m=\sigma^{-1/2}$ and $\widetilde m=(1-\sigma^{-1})^{1/2}$. Their squared gradient sum is
 

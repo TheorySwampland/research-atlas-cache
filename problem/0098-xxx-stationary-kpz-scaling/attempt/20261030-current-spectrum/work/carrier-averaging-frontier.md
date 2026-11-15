@@ -79,7 +79,7 @@ J(k),(z-\delta_{D_a}(k))^{-1}J(k)\rangle_k.
 
 The construction uses the following adopted results:
 
-- [Pauli-weight absorption and the collective-spin degree filtration](https://github.com/ACACIA0047/research-cache/blob/3c26d5af627aaed46ec81ac1b16495659f65edf1/problem/0098-xxx-stationary-kpz-scaling/attempt/20261030-current-spectrum/work/pauli-weight-absorption.md), including exact-span source/detector partition and physical-current anchoring;
+- [Pauli-weight absorption and the collective-spin degree filtration](https://github.com/ACACIA0047/research-atlas-cache/blob/3c26d5af627aaed46ec81ac1b16495659f65edf1/problem/0098-xxx-stationary-kpz-scaling/attempt/20261030-current-spectrum/work/pauli-weight-absorption.md), including exact-span source/detector partition and physical-current anchoring;
 - [fixed-interval rank-one contraction](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/fixed-carrier-current-bound.md);
 - [the boundary transformation and half-chain factorization](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/boundary-spin-transform.md);
 - [the finite-parameter current-height identity and primitive norms](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/iterated-current-gauge.md).

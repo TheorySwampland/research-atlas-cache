@@ -2,7 +2,7 @@
 
 ## Repository boundary
 
-The authorized destination is ACACIA0047/research-cache. Its AGENTS.md and workflow/problem-attempt.md require a separate attempt under the existing problem, preservation of problem.md, and a commit containing only the attempt directory. This attempt is:
+The authorized destination is ACACIA0047/research-atlas-cache. Its AGENTS.md and workflow/problem-attempt.md require a separate attempt under the existing problem, preservation of problem.md, and a commit containing only the attempt directory. This attempt is:
 
 problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/.
 
@@ -26,7 +26,7 @@ The target ENTRY.md, input/README.md, and actual statement input/21-bfss-low-tem
 
 The accepted finite-rank threshold-bound-state and relative-SU(2) positive-eigenvalue manuscripts are not reaudited or used to infer a thermal density of states. This batch does not need their spectral conclusions.
 
-The first batch was published as [df64c7a7de067fdbc229ef9a375953c70922e004](https://github.com/ACACIA0047/research-cache/commit/df64c7a7de067fdbc229ef9a375953c70922e004). The 2026-10-28 continuation keeps the same attempt directory and the same source snapshot. The source main ref was checked again at the start of the continuation and still pointed to the pinned snapshot.
+The first batch was published as [df64c7a7de067fdbc229ef9a375953c70922e004](https://github.com/ACACIA0047/research-atlas-cache/commit/df64c7a7de067fdbc229ef9a375953c70922e004). The 2026-10-28 continuation keeps the same attempt directory and the same source snapshot. The source main ref was checked again at the start of the continuation and still pointed to the pinned snapshot.
 
 ## Mathematical dependency
 

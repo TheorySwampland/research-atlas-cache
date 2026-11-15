@@ -3,7 +3,7 @@
 Date: 2026-10-28. Reference snapshot:
 `ACACIA0047/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
 Initial working-repository head:
-`ACACIA0047/research-cache@00a653727ca9a942994dd60e4f560813fb56fb67`.
+`ACACIA0047/research-atlas-cache@00a653727ca9a942994dd60e4f560813fb56fb67`.
 All new work belongs only to this attempt. The statement in
 [the problem directory](../../problem.md) is read-only.
 
@@ -29,9 +29,9 @@ results, current state, and the relevant original proofs:
 - [Current continuation-17](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/continuation-17.md) and
   [quota handoff](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/quota-handoff-2.md).
 - The existing working-repository attempt
-  [20261027-primitive-detection](https://github.com/ACACIA0047/research-cache/blob/00a653727ca9a942994dd60e4f560813fb56fb67/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/ATTEMPT.md)
+  [20261027-primitive-detection](https://github.com/ACACIA0047/research-atlas-cache/blob/00a653727ca9a942994dd60e4f560813fb56fb67/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/ATTEMPT.md)
   and its
-  [continuation-11](https://github.com/ACACIA0047/research-cache/blob/00a653727ca9a942994dd60e4f560813fb56fb67/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/continuation-11.md)
+  [continuation-11](https://github.com/ACACIA0047/research-atlas-cache/blob/00a653727ca9a942994dd60e4f560813fb56fb67/problem/0039-syk-r-charge-concentration/attempt/20261027-primitive-detection/work/continuation-11.md)
   were read to avoid confusing its auxiliary projected-power results with
   the requested actual-compound route. That attempt was not modified.
 

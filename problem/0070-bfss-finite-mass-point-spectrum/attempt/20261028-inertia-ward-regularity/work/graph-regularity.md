@@ -134,7 +134,7 @@ No derivative of the fermion matrix and no commutation with it is used. Its full
 
 ## Removing the radius-moment premise
 
-The preceding [original-form Hardy globalization](https://github.com/ACACIA0047/research-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/endpoint-hardy.md) already proves, with $m_0=\sigma^{-1/2}$,
+The preceding [original-form Hardy globalization](https://github.com/ACACIA0047/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/endpoint-hardy.md) already proves, with $m_0=\sigma^{-1/2}$,
 
 $$
 \|\nabla(m_0u)\|^2
@@ -352,7 +352,7 @@ Consequently $\|D\mathcal A_y\|_{\rm op}\le4n/g_n$. The version of (23) for this
 
 ## A graph endpoint for the Jordan defect
 
-The preceding [Jordan theorem](https://github.com/ACACIA0047/research-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/jordan-defect.md) proves $g_n\le2^{19}\sqrt{J_n}$ for $n\ge32$. Define
+The preceding [Jordan theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/jordan-defect.md) proves $g_n\le2^{19}\sqrt{J_n}$ for $n\ge32$. Define
 
 $$
 \Delta_n^{(2)}=

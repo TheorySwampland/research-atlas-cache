@@ -1,7 +1,7 @@
 {
   "batch": 18,
   "date": "2026-10-28",
-  "target_repository": "ACACIA0047/research-cache",
+  "target_repository": "ACACIA0047/research-atlas-cache",
   "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
   "initial_remote_main": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
   "previous_attempt_commit": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
@@ -11,28 +11,28 @@
   "source_main_rechecked": true,
   "dependency": [
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "commit": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
       "path_relative_to_attempt": "work/su3-quartic-core-geometry.md",
       "blob_sha": "322388270c21f374fece6b8e120947294b3549d9",
       "use": "Exact SU(3) Cayley-Hamilton covariance identity and original kinetic/quartic normalization."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "commit": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
       "path_relative_to_attempt": "work/su3-global-equal-angular-minimum.md",
       "blob_sha": "e80496c86d8ad1e1c262035a128aac0c2eeb87e0",
       "use": "Previous equal-angular result, covariance lower function and Lyapunov kinetic formulation. Unequal weights require the new full repeated-block argument, not the old opposite-pairing assertion."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "commit": "ed6f1b4a82eb5197ed8438295f02ef31bcd2aee9",
       "path_relative_to_attempt": "work/su3-equal-angular-quantum-escape.md",
       "blob_sha": "7f475f2f59728d9bfd3358b642de9be7731dd6d9",
       "use": "Full physical semiclassical scaling, moment-based tightness, complete highest-weight angular support and energy lower semicontinuity; extended here to arbitrary positive-threshold rays."
     },
     {
-      "repository": "ACACIA0047/research-cache",
+      "repository": "ACACIA0047/research-atlas-cache",
       "path_relative_to_attempt": "work/charge-occupation-localization.md",
       "blob_sha": "a6a97c4a341e49600dd326cab1d4832470e6c455",
       "use": "Full Clifford Yukawa bound, c_3=16 sqrt(3), with no state selection."

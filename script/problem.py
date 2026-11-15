@@ -1,4 +1,4 @@
-"""Maintain the problem directories of research-cache from PROBLEM.toml.
+"""Maintain the problem directories of research-atlas-cache from PROBLEM.toml.
 
 Commands:
     sync    Create each registered problem directory, write its problem.md snapshot

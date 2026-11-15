@@ -1,7 +1,7 @@
 {
   "date": "2026-10-28",
   "continuation": "uncompressed-force-repulsion",
-  "target_repository": "ACACIA0047/research-cache",
+  "target_repository": "ACACIA0047/research-atlas-cache",
   "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
   "initial_remote_main": "7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1",
   "previous_attempt_commit": "a45554581d009f8aefe8dfa4358499d362c9d39c",

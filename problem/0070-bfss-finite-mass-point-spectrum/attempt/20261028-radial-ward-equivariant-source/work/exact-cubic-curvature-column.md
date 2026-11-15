@@ -51,7 +51,7 @@ Neither conclusion supplies a useful growth bound for its constants as $n\to\inf
 All source-repository inputs are confined to the same research unit at
 [`104716666422a5bb310d009b335baf713fea58a5`](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum).
 The preceding own attempt is
-[`65343d3ff74e0164d19970fbb393606feec16058`](https://github.com/ACACIA0047/research-cache/tree/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source).
+[`65343d3ff74e0164d19970fbb393606feec16058`](https://github.com/ACACIA0047/research-atlas-cache/tree/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source).
 
 Write $Q_{n,\alpha}^2=H_n$, $P_{0,n}=\mathbf1_{\{0\}}(H_n)$, $P_{+,n}=I-P_{0,n}$, $f_n=r_n^2/2$, and
 
@@ -342,7 +342,7 @@ for every actual prefix is not used or proved. The bounded commutator and its di
 ## 6. The whole curvature column at the cubic endpoint
 
 The preceding
-[cubic logarithmic calculation](https://github.com/ACACIA0047/research-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/cubic-logarithmic-curvature-column.md)
+[cubic logarithmic calculation](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/cubic-logarithmic-curvature-column.md)
 kept a general positive regularizer $0<\rho\le e$. Its ordered positive-input estimates from (5) were
 
 $$

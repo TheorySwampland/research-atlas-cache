@@ -449,7 +449,7 @@ $$
 
 This lies strictly above the source determinant exclusion threshold. In particular the ninth direction does not merely replace the original rank-eight tuple by another spatially deficient center.
 
-The exact [Jordan/potential identity from the preceding batch](https://github.com/ACACIA0047/research-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/jordan-defect.md) gives
+The exact [Jordan/potential identity from the preceding batch](https://github.com/ACACIA0047/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/jordan-defect.md) gives
 
 $$
 \begin{aligned}

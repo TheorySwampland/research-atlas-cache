@@ -45,7 +45,7 @@ These conclusions improve the old sufficient R>>N^{23/2} scale for separated slo
 
 ## 1. Inherited physical map
 
-The source is [the preceding binary-charge-source theorem at 386a3fb62ed8ad79b9be146f568d22519fbe0d0f](https://github.com/ACACIA0047/research-cache/blob/386a3fb62ed8ad79b9be146f568d22519fbe0d0f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-shrinking-tube-charge-source/work/binary-charge-source.md). We retain exactly its smooth spectral-cut frame, shrinking scalar gate, physical slice density, fermion implementation, and direct-integral labels.
+The source is [the preceding binary-charge-source theorem at 386a3fb62ed8ad79b9be146f568d22519fbe0d0f](https://github.com/ACACIA0047/research-atlas-cache/blob/386a3fb62ed8ad79b9be146f568d22519fbe0d0f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-shrinking-tube-charge-source/work/binary-charge-source.md). We retain exactly its smooth spectral-cut frame, shrinking scalar gate, physical slice density, fermion implementation, and direct-integral labels.
 
 Write A=A_{R,L}. The source provides the contraction and capture estimates
 
