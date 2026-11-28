@@ -24,7 +24,7 @@
     "all_excited_dimer_states": "All open internal eigenspaces and multiplicities; retained closed space and eliminated higher states remain in exact responses.",
     "numerical_work": false,
     "only_new_attempt_modified": true,
-    "high_energy_objective": "Uniform SU(3) positive point upper bound over all physical sectors and all inherited child thresholds. Test complete operator-valued ends plus a polynomial absorbed growing core and same-interface outgoing gluing; fixed lambda9 remains the first actual-transport diagnostic."
+    "high_energy_objective": "Uniform SU(3) positive point upper bound over all physical sectors and all inherited child thresholds. Keep actual full-channel matching as the diagnostic; compare global dynamical frameworks after the exact representation and local-reduction audit. The prior current/CAP route remains a candidate, not a mandatory method."
   },
   "result_status": "Unresolved: no new SU(3) eigenvalue, no proven empty positive interval, no upper bound on SU(3) positive point spectrum.",
   "deduction": [
@@ -65,7 +65,14 @@
     "Homogeneity gives grad Phi=(Hess Phi)z, so a fixed-window actual bulk charge residual R^(-5/2)n_R has a Young remainder C_(epsilon,I) R^(-3)n_R^2 after spending retained Hessian kinetic and Hardy terms. The actual weighted graph/source return is NOT inferred from the unweighted square sum.",
     "Inside the SAME growing physical core and original fixed lambda9 sector, exact compact annular physical dimer packets satisfy ||(H3-E)u||<=C sqrt(E)/R for every sufficiently large E and R>=cE. Consequently the scaled CAP inverse, if it exists, is at least c R_h/h; linear R(E) already requires loss at least h^(-2).",
     "For the principal SU(3) rotating core, the full fixed-angular-momentum quartic variation is (3/2)tr(G_0-2b_0)^2+(1/4)(g+4tr b)^2. The allowed second-order relaxation b=G/2-gI/4 cancels it in ALL seven radial spin-three zero directions.",
-    "An exact unit-modulus edge-phase family gives all-order flat SU(3) relative equilibria at the same full momentum and energy. A separate exact constrained path has energy change -96x^3(1-4x)/[(1-2x)(1+4x)], x=b^2 in (0,1/8), proving that the principal rotator is not a constrained local energy minimum. No dynamical instability or quantum eigenstate conclusion is inferred."
+    "An exact unit-modulus edge-phase family gives all-order flat SU(3) relative equilibria at the same full momentum and energy. A separate exact constrained path has energy change -96x^3(1-4x)/[(1-2x)(1+4x)], x=b^2 in (0,1/8), proving that the principal rotator is not a constrained local energy minimum. No dynamical instability or quantum eigenstate conclusion is inferred.",
+    "Exact complete color-module identity F3_even = F3_odd = 2^15 copies of adjoint^tensor16 as SU(3) representations, without asserting simultaneous Spin(9) or dynamical equivalence.",
+    "Exact total color support p,q>=0, p=q mod 3, 2p+q<=48, p+2q<=48. Necessity follows from the root lattice and dominance; sufficiency uses Biswal-Jeralds 2026 Theorem 1(1) in type A with an explicit Gelfand-Tsetlin weight witness.",
+    "On the complete physical Gauss Hilbert space, the sharp total bosonic color Casimir bound is 576 in the problem normalization, in both fermion parities. Hence ||h G_B Psi||<=24h||Psi||, with local semiclassical measures supported on zero color moment map; no global tightness is assumed.",
+    "The regular-orbit vertical kinetic form is bounded by 288 h^2/c for states localized where the mechanical inertia is at least c I. No uniform extension through singular strata is inferred.",
+    "The actual color anticommutator map on Sym^2(adj) has eigenvalues -6,-3,2 on 1,8,27. Exact Clifford commutators then prove Lie_R{Gamma_I tensor A_a}=so(128), retaining all microscopic fermions.",
+    "The actual Yukawa coefficient commutant on the full complex fermion module is span_C{I, physical fermion parity}.",
+    "The complete physical Hamiltonian has no extra C^2 fiber-multiplication reducing projector: arbitrary physical horizontal first jets force horizontal constancy; 9 spatial matrices in 8 color dimensions make mechanical curvature span su(3), forcing full constancy; the Yukawa commutant leaves only 0,I,Pi_even,Pi_odd."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -88,7 +95,11 @@
     "The existing globally buffered moving-scale fast graph and its exact positive operator Gram; the new construction keeps these and changes only the complete-column coordinate transport.",
     "The degree-five convex normal-radius floor supplies a profile construction; its original positivity does not by itself imply the new degree-two Hardy estimate.",
     "The principal SU(3) linear rotating spectrum and positive frozen-path quartic are inherited. The new result includes stable-direction relaxation, an exact flat family and an exact sixth-order constrained energy descent.",
-    "Finite-window actual charge graph bounds and the full Green/Feshbach identities are inherited. Identifying the exact returned test is bookkeeping for the unresolved original matching problem, not a new exclusion theorem."
+    "Finite-window actual charge graph bounds and the full Green/Feshbach identities are inherited. Identifying the exact returned test is bookkeeping for the unresolved original matching problem, not a new exclusion theorem.",
+    "The equal-parameter type-A tensor support theorem predates Biswal-Jeralds 2026; the paper is an explicit external input, not a newly proved BFSS result.",
+    "The three binary pair charts are Weyl-related embeddings of the same physical channel; their duplication does not increase actual radiation rank.",
+    "The occupied fast-fiber child-color constraint j_child<=n/2 is inherited, not a consequence of the new total-color bound.",
+    "All actual matching, excited-dimer and complementary-return constructions are retained. The new local commutant classification does not assert injectivity on the actual conservative matching kernel."
   ],
   "paper": {
     "author": "Mai Qi",
@@ -489,6 +500,38 @@
       "role": "完整 signed partition 的投影次序及同一物理响应条件；仅使用代数要求，不转用其他 rank 的分析结论",
       "read_scope": "Complete common principal and ordered cutoff identities (1)-(7); common-response mismatch identities (33)-(34), with regular-response limitations.",
       "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/complete-child-signed-partition-current.md"
+    },
+    {
+      "author": "Rekha Biswal; Sam Jeralds",
+      "title": "Components of V(m rho) tensor V(n rho)",
+      "version": "arXiv:2605.29802v1",
+      "url": "https://arxiv.org/html/2605.29802v1",
+      "read_scope": "Theorem 1(1), its stated type-A consequence, Section 1.2 equal-parameter provenance, and tensor-cone proof structure. The external theorem is used as an input, not independently re-proved.",
+      "role": "Exact finite total-color support via m=n=8, with every required weight condition checked analytically in color-reduction.md."
+    },
+    {
+      "author": "Shrawan Kumar",
+      "title": "Components of V(rho) tensor V(rho)",
+      "version": "arXiv:1508.03071v1",
+      "url": "https://arxiv.org/pdf/1508.03071",
+      "read_scope": "Introduction exterior-algebra identity and type-A saturation statement.",
+      "role": "Provenance for the Kostant exterior character identity, independently derived in the new note for A2."
+    },
+    {
+      "author": "Nicolas Crampe; Loic Poulain d’Andecy; Luc Vinet",
+      "title": "The missing label of su3 and its symmetry",
+      "version": "arXiv:2110.03521; Communications in Mathematical Physics 400 (2023)",
+      "url": "https://arxiv.org/pdf/2110.03521",
+      "read_scope": "Definition and action of the missing-label algebra on two-irrep Littlewood-Richardson multiplicity spaces; symmetry and tridiagonal operator scope.",
+      "role": "Useful for nontrivial intermediate adjoint coupling, but the final two-irrep singlet coupling is one-dimensional and does not resolve orbital multiplicity or the actual radiation kernel."
+    },
+    {
+      "author": "Adwait Gaikwad; Tanay Kibe; Sam van Leuven; Kayleigh Mathieson",
+      "title": "To gauge or to double gauge? Matrix models, global symmetry, and black hole cohomologies",
+      "version": "arXiv:2512.02103v2",
+      "url": "https://arxiv.org/html/2512.02103v2",
+      "read_scope": "Section 3 and Appendix A.2; bosonic and rotational-singlet scope and SU(3) invariant organization.",
+      "role": "Gram/invariant organization does not by itself cover the full fermionic BFSS operator or all Spin(9) types, so no wholesale coordinate rewrite is adopted."
     }
   ],
   "workflow": {
@@ -497,30 +540,33 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "9e7875b36ec15fe050f4003d8a39dce2a9269605",
-    "user_facing_review_date": "2026-11-27",
-    "report": "work/joint-current.md",
-    "core_report": "work/core-response.md",
-    "objective_priority": "Pay the concrete signed common-current obstruction and test the SAME growing-core gate; retain the actual matching field, all channels and complete returns.",
+    "parent_cache_commit": "829bc957465f84c617ead3673ac424e7f6b53183",
+    "user_facing_review_date": "2026-11-28",
+    "report": "work/color-reduction.md",
+    "operator_report": "work/yukawa-reduction.md",
+    "objective_priority": "Reassess representation-theory applicability and then prove constraints on the ACTUAL full Hamiltonian; original unbounded positive-point assertion remains the target.",
     "new_derivation": [
-      "Strict degree-two common Cartan current with all incompatible Hardy weights, the full signed quantum term, a specified logarithmic kinetic IMS and retained Hessian kinetic.",
-      "A source-current Young improvement compatible with the degenerate binary Hessian; remaining weighted actual graph return is explicitly unpaid.",
-      "Fixed-sector exact compact physical dimer packets yield a growing-core CAP floor R_h/h at all sufficiently large energies, requiring at least h^-2 at a linear physical interface.",
-      "Full fixed-momentum quartic relaxation cancels the frozen restoring term in all seven principal SU(3) radial zero modes.",
-      "An exact flat edge-phase rotating family and an exact same-Gauss/same-full-momentum sixth-order decreasing-energy path."
+      "Exact complete color-module identity F3_even = F3_odd = 2^15 copies of adjoint^tensor16 as SU(3) representations, without asserting simultaneous Spin(9) or dynamical equivalence.",
+      "Exact total color support p,q>=0, p=q mod 3, 2p+q<=48, p+2q<=48. Necessity follows from the root lattice and dominance; sufficiency uses Biswal-Jeralds 2026 Theorem 1(1) in type A with an explicit Gelfand-Tsetlin weight witness.",
+      "On the complete physical Gauss Hilbert space, the sharp total bosonic color Casimir bound is 576 in the problem normalization, in both fermion parities. Hence ||h G_B Psi||<=24h||Psi||, with local semiclassical measures supported on zero color moment map; no global tightness is assumed.",
+      "The regular-orbit vertical kinetic form is bounded by 288 h^2/c for states localized where the mechanical inertia is at least c I. No uniform extension through singular strata is inferred.",
+      "The actual color anticommutator map on Sym^2(adj) has eigenvalues -6,-3,2 on 1,8,27. Exact Clifford commutators then prove Lie_R{Gamma_I tensor A_a}=so(128), retaining all microscopic fermions.",
+      "The actual Yukawa coefficient commutant on the full complex fermion module is span_C{I, physical fermion parity}.",
+      "The complete physical Hamiltonian has no extra C^2 fiber-multiplication reducing projector: arbitrary physical horizontal first jets force horizontal constancy; 9 spatial matrices in 8 color dimensions make mechanical curvature span su(3), forcing full constancy; the Yukawa commutant leaves only 0,I,Pi_even,Pi_odd."
     ],
     "executed_checks": [
-      "The scalar profile parameter order has uniform constants: L for slow derivative/IMS, delta for incompatible Jacobi weights, eta for the flat start. No normal Hessian inverse is used.",
-      "The new generator does not commute with a conic partition: [A_Phi,theta]=-ic(q-A)Dtheta is retained through the complete signed Hamiltonian identity.",
-      "The actual core test is D_E^* C_E^{-*} A f, with the entire old complementary return. Same-trace Green cancellation does not give a sign for the interior weighted response.",
-      "The localized absorbing core inverse exists at each finite interface by Fredholm and physical Cauchy uniqueness. A hypothetical original eigenfield forces the exact local lower bound m_c/(sigma <Psi,W_R Psi>); this is a diagnostic, not an exclusion result.",
-      "Trial-packet exact Gram and normal-form flows have double-sided compact buffers, so the physical vector lies strictly inside W_h=0; complete a M P_e0 output remains in the residual.",
-      "The principal rotating path is classical and has nonzero scaled angular momentum. Fixed lambda9 compact semiclassical measures instead have zero spatial momentum map; these scopes are not interchanged.",
-      "Exact constrained energy descent rejects a local energy minimum but is not promoted to Lyapunov instability, a quantum quasimode, or a CAP upper bound.",
-      "No numerical calculations, unchanged old attempt and read-only main repository."
+      "Explicit root-lattice/dominance necessity and Gelfand-Tsetlin sufficiency for every allowed total-color highest weight; both physical parities retained.",
+      "Casimir normalization, sharpness on the full physical Hilbert space, h scaling, localization requirement and singular-stratum limitation independently reviewed.",
+      "Color anticommutator identity, all Clifford grades, and the missing scalar grade-three block independently checked; no numerical rank calculation.",
+      "C^2 multiplier domain verified by compact local H^2 approximation and gauge averaging.",
+      "Principal stabilizer and arbitrary horizontal jet argument checked on FULL Gauss space; not silently restricted to a fixed Spin(9) sector.",
+      "Mechanical curvature span established pointwise from 9>8; no unproved holonomy, global kernel choice or uniform inverse through a singular stratum.",
+      "Complete formula-by-formula review of yukawa-reduction.md found no blocking issue; independent counterexample review confirmed the stated local-multiplier scope.",
+      "Actual atomic open projection retains the child point-spectrum factor on general angular types; no continuous child component is counted as a new atomic dimer.",
+      "No eigenkernel exclusion inferred from coefficient algebra; no numerical work; old attempt and main repository remain read-only."
     ],
-    "next_gate": "Match the actual returned weak tests on a common physical neck and bound the weighted complete graph/source return, including continuous-child coherence. Then connect to a CAP upper bound on the SAME growing interface, paying its R_h/h flight scale and occupied layer. The core joint kernel remains the target.",
-    "spectral_status": "No new SU(3) eigenstate, empty positive interval, or uniform positive-point upper bound. Signed scalar overlap terms are paid; actual physical synthesis and the growing-core upper bound are still unresolved.",
+    "next_gate": "Obtain a dynamical constraint on the actual child-energy-projected global transmission. Total-color high-weight asymptotics and extra smooth local fermion subbundles cannot supply that constraint; nonlocal angular/radial structure and the same-core coherent return remain unresolved.",
+    "spectral_status": "No new SU(3) eigenstate, empty positive interval, or uniform positive-point upper bound. New results are exact full-operator structure theorems, not a claimed evaluation of ker A_E intersect ker T_E.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -668,10 +714,40 @@
       "next_gate": "Match the actual returned weak tests on a common physical neck and bound the weighted complete graph/source return, including continuous-child coherence. Then connect to a CAP upper bound on the SAME growing interface, paying its R_h/h flight scale and occupied layer. The core joint kernel remains the target.",
       "spectral_status": "No new SU(3) eigenstate, empty positive interval, or uniform positive-point upper bound. Signed scalar overlap terms are paid; actual physical synthesis and the growing-core upper bound are still unresolved.",
       "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "829bc957465f84c617ead3673ac424e7f6b53183",
+      "user_facing_review_date": "2026-11-28",
+      "report": "work/color-reduction.md",
+      "operator_report": "work/yukawa-reduction.md",
+      "objective_priority": "Reassess representation-theory applicability and then prove constraints on the ACTUAL full Hamiltonian; original unbounded positive-point assertion remains the target.",
+      "new_derivation": [
+        "Exact complete color-module identity F3_even = F3_odd = 2^15 copies of adjoint^tensor16 as SU(3) representations, without asserting simultaneous Spin(9) or dynamical equivalence.",
+        "Exact total color support p,q>=0, p=q mod 3, 2p+q<=48, p+2q<=48. Necessity follows from the root lattice and dominance; sufficiency uses Biswal-Jeralds 2026 Theorem 1(1) in type A with an explicit Gelfand-Tsetlin weight witness.",
+        "On the complete physical Gauss Hilbert space, the sharp total bosonic color Casimir bound is 576 in the problem normalization, in both fermion parities. Hence ||h G_B Psi||<=24h||Psi||, with local semiclassical measures supported on zero color moment map; no global tightness is assumed.",
+        "The regular-orbit vertical kinetic form is bounded by 288 h^2/c for states localized where the mechanical inertia is at least c I. No uniform extension through singular strata is inferred.",
+        "The actual color anticommutator map on Sym^2(adj) has eigenvalues -6,-3,2 on 1,8,27. Exact Clifford commutators then prove Lie_R{Gamma_I tensor A_a}=so(128), retaining all microscopic fermions.",
+        "The actual Yukawa coefficient commutant on the full complex fermion module is span_C{I, physical fermion parity}.",
+        "The complete physical Hamiltonian has no extra C^2 fiber-multiplication reducing projector: arbitrary physical horizontal first jets force horizontal constancy; 9 spatial matrices in 8 color dimensions make mechanical curvature span su(3), forcing full constancy; the Yukawa commutant leaves only 0,I,Pi_even,Pi_odd."
+      ],
+      "executed_checks": [
+        "Explicit root-lattice/dominance necessity and Gelfand-Tsetlin sufficiency for every allowed total-color highest weight; both physical parities retained.",
+        "Casimir normalization, sharpness on the full physical Hilbert space, h scaling, localization requirement and singular-stratum limitation independently reviewed.",
+        "Color anticommutator identity, all Clifford grades, and the missing scalar grade-three block independently checked; no numerical rank calculation.",
+        "C^2 multiplier domain verified by compact local H^2 approximation and gauge averaging.",
+        "Principal stabilizer and arbitrary horizontal jet argument checked on FULL Gauss space; not silently restricted to a fixed Spin(9) sector.",
+        "Mechanical curvature span established pointwise from 9>8; no unproved holonomy, global kernel choice or uniform inverse through a singular stratum.",
+        "Complete formula-by-formula review of yukawa-reduction.md found no blocking issue; independent counterexample review confirmed the stated local-multiplier scope.",
+        "Actual atomic open projection retains the child point-spectrum factor on general angular types; no continuous child component is counted as a new atomic dimer.",
+        "No eigenkernel exclusion inferred from coefficient algebra; no numerical work; old attempt and main repository remain read-only."
+      ],
+      "next_gate": "Obtain a dynamical constraint on the actual child-energy-projected global transmission. Total-color high-weight asymptotics and extra smooth local fermion subbundles cannot supply that constraint; nonlocal angular/radial structure and the same-core coherent return remain unresolved.",
+      "spectral_status": "No new SU(3) eigenstate, empty positive interval, or uniform positive-point upper bound. New results are exact full-operator structure theorems, not a claimed evaluation of ker A_E intersect ker T_E.",
+      "analytic_only": true
     }
   ],
   "literature_reassessment": {
-    "review_date_user_timezone": "2026-11-27",
+    "review_date_user_timezone": "2026-11-28",
     "search_scope": "Relevant recent primary BFSS and embedded-spectrum literature; no claim of exhaustive literature exclusion.",
     "paper": [
       {
@@ -737,6 +813,38 @@
         "url": "https://arxiv.org/pdf/hep-th/0004113",
         "read_scope": "Abstract and Section 1 scope of rotational Bohr-Sommerfeld quantization",
         "relevance": "Rotational ansatz quantization is related to conjectured scattering resonances, not a full BFSS embedded-eigenstate or h^infinity residual theorem."
+      },
+      {
+        "author": "Rekha Biswal; Sam Jeralds",
+        "title": "Components of V(m rho) tensor V(n rho)",
+        "version": "arXiv:2605.29802v1",
+        "url": "https://arxiv.org/html/2605.29802v1",
+        "read_scope": "Theorem 1(1), its stated type-A consequence, Section 1.2 equal-parameter provenance, and tensor-cone proof structure. The external theorem is used as an input, not independently re-proved.",
+        "relevance": "Exact finite total-color support via m=n=8, with every required weight condition checked analytically in color-reduction.md."
+      },
+      {
+        "author": "Shrawan Kumar",
+        "title": "Components of V(rho) tensor V(rho)",
+        "version": "arXiv:1508.03071v1",
+        "url": "https://arxiv.org/pdf/1508.03071",
+        "read_scope": "Introduction exterior-algebra identity and type-A saturation statement.",
+        "relevance": "Provenance for the Kostant exterior character identity, independently derived in the new note for A2."
+      },
+      {
+        "author": "Nicolas Crampe; Loic Poulain d’Andecy; Luc Vinet",
+        "title": "The missing label of su3 and its symmetry",
+        "version": "arXiv:2110.03521; Communications in Mathematical Physics 400 (2023)",
+        "url": "https://arxiv.org/pdf/2110.03521",
+        "read_scope": "Definition and action of the missing-label algebra on two-irrep Littlewood-Richardson multiplicity spaces; symmetry and tridiagonal operator scope.",
+        "relevance": "Useful for nontrivial intermediate adjoint coupling, but the final two-irrep singlet coupling is one-dimensional and does not resolve orbital multiplicity or the actual radiation kernel."
+      },
+      {
+        "author": "Adwait Gaikwad; Tanay Kibe; Sam van Leuven; Kayleigh Mathieson",
+        "title": "To gauge or to double gauge? Matrix models, global symmetry, and black hole cohomologies",
+        "version": "arXiv:2512.02103v2",
+        "url": "https://arxiv.org/html/2512.02103v2",
+        "read_scope": "Section 3 and Appendix A.2; bosonic and rotational-singlet scope and SU(3) invariant organization.",
+        "relevance": "Gram/invariant organization does not by itself cover the full fermionic BFSS operator or all Spin(9) types, so no wholesale coordinate rewrite is adopted."
       }
     ]
   }
