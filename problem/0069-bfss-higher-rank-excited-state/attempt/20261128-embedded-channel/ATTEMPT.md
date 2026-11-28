@@ -353,3 +353,16 @@ Qi 定理 3.1 的散射完备性作为明确输入：完整原子渠道穷尽绝
 这给出原诊断扇区真正需要的约化空间：\(\operatorname{Hom}_{\mathrm{Spin}(7)}(V_{(9,9,9,0)},\mathcal F_{\rm fast})\)，而非一个 invariant scalar seed。collinear 逆平方算子必须保留 fast–parent 耦合 \(C_8(T)=C_8(S^{\rm fast})+C_8(J^\lambda)-2S^{\rm fast}\cdot(J^\lambda)^t\)，不能只代入父 Casimir。
 
 **状态与下一步：** 目前只完成父表示的分支账本；尚未计算完整 fast/Clifford fiber 中 220 个块的实际重数与 crossing 矩阵元。下一步应先求这些稳定子类型在完整三占据及相邻共振占据中的重数，再构造固定 \(\lambda\) 的有限矩阵 radial operator。没有由此得到辐射下界或谱结论；没有数值计算。
+
+
+## 精确 Spin(8) 重数的 Weyl 公式
+
+本轮把下一步化成有限、精确的表示环系数问题，见 [fixed-type-exact-multiplicity.md](work/fixed-type-exact-multiplicity.md)。四个完整占据的 chirality-resolved characters 是 \((v+s_+)^3(v+s_-)^3\)、\((v+s_+)^3(v+s_-)^4\)、\((v+s_+)^4(v+s_-)^3\)、\((v+s_+)^4(v+s_-)^4\)，并用 \(\frac12(1\pm\text{fermion parity})\) 精确投影到物理宇称。
+
+对父分支 \(\mu_r=(9,9,r,0)\) 与法向谐波 \(\Lambda_l=(l,0,0,0)\)，得到 Weyl 交错系数公式
+\[
+\mathsf M_{r,l}^{p,q,\varepsilon}=\sum_{w\in W(D_4)}(-1)^{\ell(w)}m_{p,q}^{\varepsilon}(\mu_r+\rho-w(\Lambda_l+\rho)).
+\]
+其中 \(m\) 是有限 Laurent character 的权系数。该公式精确保留低权和 Weyl 抵消，可直接给出完整 tensor-product multiplicities；目前尚未逐项求值，也尚未压缩实际 Yukawa/bend maps。
+
+手征支撑优化给出 \(r=9\) 时 \(P,T_+,T_-,D\) 的必要次数分别为 \(18,17,17,15\)。本轮未做数值谱计算，未得辐射单射或谱结论。
