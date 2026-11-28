@@ -1,6 +1,40 @@
 # 解析审查记录
 
-## 本次实际禁阻连接审查
+## 本次完整端点核审查
+
+续于 cache `e9b55290e292a74bba149d91bfcceeafbcee11d0`。审查 [端点 Fock 核](../work/endpoint-fock-kernel.md)、[能量分层](../work/endpoint-energy-kernel.md)、[完整正手征核](../work/endpoint-chirality-kernel.md) 与 [实际端点运输](../work/endpoint-transport.md)。旧记录以下保留。
+
+**源与能量。** 独立核对 $S_{(4,p,p)}\mathbb C^4$ 的全部 $\operatorname{Spin}(5)$ 分支、完整三份 $\Lambda\mathbb C^4$ 的 character 和总宇称。$R_{22}$ 不能由三个 spectator 最高权和补偿，余下 $R_{20}$ 重数为 $21$、$R_{21}$ 重数为 $14$，所以完整源维数为 $21+3\cdot14=63$。逐个 $(N_q,N_5)$ 占据块重算实际 $g$ 层，最大维数确为 $12$。$P_7$ 与 charge 占据投影交换来自实际 Ward 固定补空间；不能把这个关系误写成 $P_7$ 与第五数算子交换。
+
+**相干消去。** 同一 $g$ 锁定每个 charge 块的第五数，故只有 $p=1$ 的残余真空和 $p=3$ 的残余顶态可以相消。两个未使用活动 flavor 的 $(1,1)$、$(3,3)$ 投影均在相应完整源上单射：源的 $SO(4)$ 不变性和偶置换的传递性给出证明，未使用数值秩。复变换后这些是对偶 CAR 中的代数占据投影，不是未经证明的 Hermitian 正交投影。
+
+**反射与 Lie 代数。** 固定残余标量相位后，$s=I-2zw^t$ 的 Fock 作用确为 $(-1)^{N_b}$；四个物理模式使行列式真空因子为一。共同数算子权重投影分别抽出矩阵单位，$ab=1/2$ 时另用 $sD_1s$，避免漏掉零系数。迷向情形先从一对相反根得到真实的 $N_1=N_2=N_5$，再使用有限维 $\mathfrak{sl}_2$ 零权定理补回另一根。未把未消掉非对角项的矩阵对角元直接当成本征条件。
+
+**退化平面。** $AB\ne0$、$\Delta=0$ 时，写 $y=(C/A)x+u$，以固定 $x$ 的复正交 boost 缩放零向量 $u$。原物理源被逐点固定，$P_7$ 是框架的有限 Clifford 多项式，因此同一个核向量在极限共线框架中仍在核内。已证明的共线单射遂排除它。这不是一般位置推论，也没有转动残余 scalar 的自旋指标。最终单标量充分条件 $ab\notin\{0,1/2,1\}$ 已逐案交叉审核；没有把三个值说成实际核的充要分类。
+
+**独立的完整正手征定理。** 对任意内部能量的整体物理源，$a,b,x,y$ 均非零即使 $P_+$ 单射。由 $\mathfrak{so}_4$ 的 adjoint Casimir 提取两个标准模块：独立 $x,y$ 产生 $\mathfrak{sl}_5$，共线时产生非退化形式的 $\mathfrak{so}_5$。相应负反射不变量的物理第一最高权均为 $5/2$，而保留的完整 charge 模至多为 $2$；这项核判定没有从生成元张成维数直接跳到旋量结论。
+
+**实际动态。** 纯呼吸固定 $5\oplus2$ 分解、签名 $(2,3)$ 的不变量、原 flavor 相位与两侧 $7$ 维 ODE 均按完整矩阵核对。井端条件是已付的解析归一化，不只是 $s\to-\infty$ 的有界极限。原复 flavor 的双线性量与合作基底的实平方严格区分。实际 $\beta=z_a^2\gamma$ 和 $\gamma(0)=-675/7664$ 付出了近井严格负号；没有据此宣称有限距离处不回零。
+
+**解析 crest 与 Gram。** 任意一个实际 crest 单射点足以使固定能量的某个解析 minor 不恒零，从而在最小匹配点只有有限阶消失。与完整正常多项式结合后，有限维 analytic germ 的共同核为空便有某个有限 jet 单射。二维 crest 的缩放给 $c\epsilon^{L+1}e^{-2S_*/\epsilon}$ 局部观测 Gram 下界。该正积分不是单个相干 Laplace 积分，也未当作全部出射范数；奇偶相消、实际交叉、外部 FIO 与指数相对误差仍须保留。
+
+**实际 corner。** [corner-action.md](../work/corner-action.md) 的 $Q=\nabla^2S_T-\operatorname{diag}(j/u^2,j/v^2)$ 满足带正源的矩阵 Riccati 方程。真实向内轨道的两个分离能量均为正且一致有界，支付 $0\le Q\le CI$；不是先假设 corner 解析。随后 $D_u=O(uD)$ 和准确的差能量微分恒等式给出一致三次 action 与所需速度差，根审查分别核对了源的符号、常数 supersolution、分母下界与余项阶数。
+
+**实际连接源。** [breathing-response.md](../work/breathing-response.md) 保留完整 $5\times2$ 第一形变源及残余框架导数。实际 charge 变分在互补二块中为零，故五态源确有齐次 charge 约束；去电荷用不定正交框架的逆，未使用 Euclidean 投影。四态链的最后一个系数包括移动框架项。两次移位都保持第二观测分量，最终标量源与 Riccati 严格余量由三份独立精确推导相符。完整井端向量的四个系数已另算核对；其相对符号是 $(-,+,+,+)$，不能由链首源定号推出观测定号。
+
+**局部抵消与齐次模式。** [corner-response.md](../work/corner-response.md) 的纯角向对偶振幅逐项精确相消，共同有限能量漂移也仅给共同归一化；实际不等漂移与正则局部 Cartan particular 项再次相消。这没有去掉外区继承的齐次数据。四态链完整 indicial 指数 $0,1/2,1/2,1$ 中的指数零模式会被真实第二行观测，已明确保留；没有将 $c^3$ 宣称为完整振幅的第一个允许幂。
+
+**精确证书与限度。** 根实际执行 [endpoint_transport_check.py](../work/endpoint_transport_check.py) 和 [corner_response_check.py](../work/corner_response_check.py)，均退出零。后者验证完整角向双解、形状／Yukawa 相干项、实际 charge 框架、四态联络、源的消元、两个 $\mathrm{SL}_2$ 因子、Riccati 屏障及全部 indicial 模式。两者只有精确参数代数；未近似实际连接系数。终端连接与全部开放渠道的同场匹配仍未证明。
+
+**新增实际连接非零定理。** [breathing-connection.md](../work/breathing-connection.md) 的 N.1–24 已由根及独立审查逐式通过。增广的常数坐标把严格正源变成单向相邻边；二阶 compound 的非对角项仍非负，足以直接证明正前缀／负后缀的保持，不要求原混号向量落在正锥中。角点变量 $x=\sqrt\lambda$ 的留数谱为 $0,1,1,2$，系数的 $x,x^2$ 项均为零，全部可能共振分子因此消失。若两整数观测系数同为零，首先半整数首模的中央系数会违反符号顺序；再令该系数为零，实际强迫的下一项给 $(5m_2+m_3)/2=9/32>0$，又与该顺序矛盾。全部侧模均保留。由此真实 $C_0,C_1$ 不能同时为零，且 $C_0=0$ 时的三个严格符号也已核对。
+
+**实际模式馈入。** [corner-mode-observation.md](../work/corner-mode-observation.md) 的两个快模观测与危险 Cartan 模馈入均经三份独立代数推导相符。后者所需快／Cartan 比例由真实呼吸标架固定，包含完整 Yukawa 后残余观测恰为零；没有调整极化来人为消去它。条件式系数 $5/16$ 与 $35/96$ 按同一 Jacobi 参数和两侧 reciprocal 归一化另算一致。模式代数与实际混合轨道的一致匹配余项仍明确分开，尚未据此宣布实际 crest 单射。
+
+**实际匹配的已付部分。** [corner-matching.md](../work/corner-matching.md) 的真实各向异性参数由精确 $D_u=f(u,D)D$ 定义，受 $|f|\le Cu$ 支配的积分给 $D_{\rm end}/\delta\to1$。对完整七维系统，以 $\sqrt u\|U_F\|+u\|U_C\|$ 加权，角向奇异增益被对应权重抵消，两个 Yukawa 交叉核沿真实虚时间可积；因此固定外截面的 $O(\delta^2)$ 初值余项只给快输出 $O(c^{7/2})$。这没有替换真实的参数依赖系数。根另核对了固定 cutoff 近似连接误差及 Green 上限项为何仍会破坏 $C_0=0$ 时的第二项比较，该缺口明确保留。
+
+根执行的第三份精确证书 [corner_mode_observation_check.py](../work/corner_mode_observation_check.py) 也退出零，覆盖两个快模、危险 Cartan 模的全部方程、固定呼吸匹配及两个条件式常数。所有这些运算均未近似实际连接或散射数据。
+
+## 前次实际禁阻连接审查
 
 续于 cache e9848e377af87f8fdbd6a3dda76b3b5f56d7c4e5。本节审查 [实际路径](../work/forbidden-path.md)、[岸边与完整第二交叉](../work/forbidden-shore-match.md)、[实际运输](../work/forbidden-transport.md) 及 [crest 观测块](../work/crest-observation-kernel.md)。旧审查记录以下保留。
 
