@@ -41,7 +41,10 @@
     "Critical decay dichotomy: nonzero e2 tail gives all subcritical exponential moments but divergence at kappa_2; vanishing e2 tail gives a full physical moment at gamma_1(E) between kappa_2 and kappa_3.",
     "Required large separation exponent is paid by choosing a larger actual fixed complementary gap and complete finite internal window before moving the interface.",
     "Exact same-core trace Schur: Z_< = Z_o^> - B_o2 C_2^(-1) Z_2^>, with C_2 invertible, B_o2=O(R^(-5/4)), and A_2,R=-C_2^(-1)Z_2^>.",
-    "Actual eigenkernel decay filtration K_>=K intersect ker A_2,R; its codimension in K is at most the complete e2 channel multiplicity, without excluding the faster subkernel."
+    "Actual eigenkernel decay filtration K_>=K intersect ker A_2,R; its codimension in K is at most the complete e2 channel multiplicity, without excluding the faster subkernel.",
+    "Same actual core source identity B_E(c)=2 Im <D_Lambda f,j_E(c)>-C_V[f]=<f,i[H_Lambda,D_Lambda]f>, with complete coherent child energies and source reinjection.",
+    "Same-field instantaneous child force bound <f,Mf> >= n b((2m-B_E(c))^2/(4mn)), n=||f||^2>0 and m=<f,H_Lambda f>; no replacement of effective child energy by parent E.",
+    "An exact compactly supported fixed-sector SU(3) radial high-frequency sequence makes the full force-square commutator negative at order k^2; this rejects that operator-positivity route, without asserting anything about the actual joint kernel."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -50,7 +53,9 @@
     "Complex-strip physical exterior resolvent construction.",
     "Actual complementary Combes-Thomas bound, exponential separated-support reconstruction, and polynomial Feshbach form estimate.",
     "All-order polynomial/Schwartz decay; these source results explicitly do not supply the new positive exponential moment.",
-    "Exact BFSS charge algebra and weighted charge IMS; ordinary virial, norm crossing and qualitative local point-spectrum finiteness are not counted as new results."
+    "Exact BFSS charge algebra and weighted charge IMS; ordinary virial, norm crossing and qualitative local point-spectrum finiteness are not counted as new results.",
+    "Same-child-energy positivity of the fifth-order force coefficient at energy >24^(4/3); the finite-source normal form is not identified with the full Feshbach interaction.",
+    "Complete angular exclusion bounds the first row in terms of energy; it is not an energy upper bound at fixed ordinary label."
   ],
   "paper": {
     "author": "Mai Qi",
@@ -199,6 +204,34 @@
       "git_blob_sha": "bbc412c2d6fcf8c4411aa3fd4a61369f9d6f9544",
       "role": "实际超荷归一化、主符号及核心定义域限制；用于加权 IMS 检验",
       "read_scope": "actual-charge-defect section, equations (2)-(6); fixed-core diagnostic scope"
+    },
+    {
+      "title": "binary-positive-child-force-sign.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-child-force-sign.md",
+      "git_blob_sha": "59f5b65799e504ff94dccff1908fe9268a0b268e",
+      "role": "Complete child charge/virial identity, explicit single-energy force bound, and the off-energy coherent limitation.",
+      "read_scope": "full"
+    },
+    {
+      "title": "binary-force-yukawa-bound.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-force-yukawa-bound.md",
+      "git_blob_sha": "892a8c3dc28f2ae44653c8a8ac0ac8e48fd7e1b2",
+      "role": "Actual child force multiplier, sharp force/Yukawa bounds, and ordered double commutator.",
+      "read_scope": "full"
+    },
+    {
+      "title": "binary-fifth-order-normal-form.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md",
+      "git_blob_sha": "baf8c06402baea2ad23633e277ae5a55418bcdb3",
+      "role": "Definition and finite-source scope of the fifth-order coefficient; no unproved identification with current Feshbach V_E.",
+      "read_scope": "operator statement and convention/source section"
+    },
+    {
+      "title": "su3-complete-angular-exclusion.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-complete-angular-exclusion.md",
+      "git_blob_sha": "11d56c9fa3578ccf7fff5bcb3e2062cc37bde10e",
+      "role": "Check that existing global first-row exclusion does not apply to fixed lambda_1=9 or imply a high-energy bound.",
+      "read_scope": "complete physical statement and remaining-high-energy section"
     }
   ],
   "workflow": {
@@ -207,11 +240,11 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "88b68a3f6f2c7767081892b0874043dae5a5e860",
-    "date": "2026-11-28",
-    "new_derivation": "work/closed-channel-tail.md",
-    "core_and_source": "Original c, A_*, T_* remain fixed. Only the same physical exterior candidate's trace is transported to a farther interface; the enlarged finite internal window is an exact Feshbach representation.",
-    "spectral_status": "First closed-tail asymptotic and critical exponential dichotomy proved from stated inputs; the actual common core kernel remains undecided.",
+    "parent_cache_commit": "a3857f449af6f0517b25b7496cecb657d90f631e",
+    "new_derivation": "work/core-force-test.md",
+    "core_and_source": "Unchanged original c, A_*, T_* and actual full j_E(c); the form identity is applied to the same actual radiation-free field, not arbitrary radiating test sources.",
+    "objective_priority": "Direct attempt to close the common core kernel through the physical child force sign; no further exterior regularity hierarchy.",
+    "spectral_status": "The force estimate retains an uncontrolled actual core injection. A direct full-space force-commutator positivity route fails. No eigenvalue construction, interval exclusion, or SU(3) point-spectrum upper bound.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -229,6 +262,14 @@
       "new_derivation": "work/closed-channel-tail.md",
       "core_and_source": "Original c, A_*, T_* remain fixed. Only the same physical exterior candidate's trace is transported to a farther interface; the enlarged finite internal window is an exact Feshbach representation.",
       "spectral_status": "First closed-tail asymptotic and critical exponential dichotomy proved from stated inputs; the actual common core kernel remains undecided.",
+      "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "a3857f449af6f0517b25b7496cecb657d90f631e",
+      "new_derivation": "work/core-force-test.md",
+      "core_and_source": "Unchanged original c, A_*, T_* and actual full j_E(c); the form identity is applied to the same actual radiation-free field, not arbitrary radiating test sources.",
+      "objective_priority": "Direct attempt to close the common core kernel through the physical child force sign; no further exterior regularity hierarchy.",
+      "spectral_status": "The force estimate retains an uncontrolled actual core injection. A direct full-space force-commutator positivity route fails. No eigenvalue construction, interval exclusion, or SU(3) point-spectrum upper bound.",
       "analytic_only": true
     }
   ]
