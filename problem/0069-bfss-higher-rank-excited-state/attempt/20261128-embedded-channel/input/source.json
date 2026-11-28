@@ -327,6 +327,27 @@
       "git_blob_sha": "e170e4f224f5e34ad5a47ac689ff58c29057ef6f",
       "role": "Full exterior column has fixed-window constants; scope is not full core injectivity",
       "read_scope": "statement, actual response and physical domain; delegated full review"
+    },
+    {
+      "title": "regular-occupation-chart-gluing.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/regular-occupation-chart-gluing.md",
+      "git_blob_sha": "b1eb98b4d89d44fda715eb70339c76051c076d07",
+      "role": "Exact covariant tube embedding, full neutral band, cutoff and Gram normalization, including noncolliding collinear configurations.",
+      "read_scope": "Result and equations (1)-(15), actual complement and transition scope"
+    },
+    {
+      "title": "su3-cartan-fast-cost.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md",
+      "git_blob_sha": "4cc6617c02d0ec815e229bf202ef8ae2720c25e2",
+      "role": "Inherited regular Spin(7) branching and complete Cartan fermion accounting; N>=5 is a specialization, not a new result.",
+      "read_scope": "full"
+    },
+    {
+      "title": "decorated-yukawa-vertex.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/decorated-yukawa-vertex.md",
+      "git_blob_sha": "c9860292af825ddaf487fca678edcf66bf4b42d0",
+      "role": "Actual complete splitting maps with BB/FF/BF/FB and Gauss-spin terms; K* K scalar identity used in a fixed-direction coherent row.",
+      "read_scope": "full text; inherited coefficient script not executed"
     }
   ],
   "workflow": {
@@ -335,17 +356,16 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "b96799440c6b90d42d9ae9973c40e719c5c21f77",
-    "user_facing_review_date": "2026-11-27",
-    "report": "work/roadmap.md",
-    "objective_priority": "Reassess actual spectral progress and recent primary papers; prioritize full high-energy core transmission rather than equivalent criteria.",
+    "parent_cache_commit": "712c0cf0266a2dcd0c5f158738a9be0c725c1748",
+    "report": "work/collinear-core-jet.md",
+    "objective_priority": "Check complete same-core radiation without promoting a prepared contact coefficient to a spectral theorem.",
     "executed_checks": [
-      "Growing child window and designed buffer: already paid in main batch 047/049, so no duplicate theorem written.",
-      "Exact complete-child charge velocity compression still degenerates at an excited threshold.",
-      "Existing compact quasimode precision is insufficient to refute the current polynomial-height criterion.",
-      "Normal maximal-domain limits do not automatically inherit the minimal boundary domain."
+      "For smooth actual covariant occupation coefficients in lambda=(9,9,9,0), collinear Spin(8) branching forces N+j>=14 for a nonzero j-th normal jet; all Cartan factors and coherent multiplicities are retained.",
+      "At frozen fast energy 4(a+b) and a fixed bend direction, the actual complete cubic row from N=7 to the full N=6 circulation +/-2 target has a CCR/CAR right inverse; an isolated N=5 positive Gram cannot decide the complete row.",
+      "The fixed-direction inverse has an unproved normal Taylor divisibility when the full bend variable is restored; direct N=6 input, remaining rows and global core return prevent a claim about actual matching data.",
+      "Moving the coercive core and combining Dirichlet conormal bands were checked against existing main results; neither supplied a new estimate on the unresolved actual core response."
     ],
-    "spectral_status": "No new SU(3) eigenstate, excluded interval, or point-spectrum upper bound. Strategy and applicability reassessment, not a claimed spectral advance.",
+    "spectral_status": "No new SU(3) eigenstate, excluded energy interval, or point-spectrum upper bound. The jet rule is already implicit in the correctly constructed physical sector and does not reduce the actual joint kernel. This is a scope and coherent-row check, not claimed spectral progress.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -385,6 +405,19 @@
         "Normal maximal-domain limits do not automatically inherit the minimal boundary domain."
       ],
       "spectral_status": "No new SU(3) eigenstate, excluded interval, or point-spectrum upper bound. Strategy and applicability reassessment, not a claimed spectral advance.",
+      "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "712c0cf0266a2dcd0c5f158738a9be0c725c1748",
+      "report": "work/collinear-core-jet.md",
+      "objective_priority": "Check complete same-core radiation without promoting a prepared contact coefficient to a spectral theorem.",
+      "executed_checks": [
+        "For smooth actual covariant occupation coefficients in lambda=(9,9,9,0), collinear Spin(8) branching forces N+j>=14 for a nonzero j-th normal jet; all Cartan factors and coherent multiplicities are retained.",
+        "At frozen fast energy 4(a+b) and a fixed bend direction, the actual complete cubic row from N=7 to the full N=6 circulation +/-2 target has a CCR/CAR right inverse; an isolated N=5 positive Gram cannot decide the complete row.",
+        "The fixed-direction inverse has an unproved normal Taylor divisibility when the full bend variable is restored; direct N=6 input, remaining rows and global core return prevent a claim about actual matching data.",
+        "Moving the coercive core and combining Dirichlet conormal bands were checked against existing main results; neither supplied a new estimate on the unresolved actual core response."
+      ],
+      "spectral_status": "No new SU(3) eigenstate, excluded energy interval, or point-spectrum upper bound. The jet rule is already implicit in the correctly constructed physical sector and does not reduce the actual joint kernel. This is a scope and coherent-row check, not claimed spectral progress.",
       "analytic_only": true
     }
   ],
@@ -427,4 +460,3 @@
     ]
   }
 }
-
