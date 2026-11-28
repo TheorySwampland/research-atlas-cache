@@ -377,3 +377,19 @@ l\ge3\ (P),\qquad l\ge2\ (T),\qquad l\ge1\ (D).
 其中 \(n=6,7,8\) 分别对应 \(P,T,D\)，整数向上取整。故 \(r=9\) 时最低必要次数分别为 \(18,17,15\)，径向逆平方系数至少为 \(1763/8,1599/8,1295/8\)。完整推导见 [fixed-type-collinear-angular-bound-sharp.md](work/fixed-type-collinear-angular-bound-sharp.md)。
 
 这是必要权支撑，不是实际 tensor-product 分解；不可把它写成 crossing 单射。先前粗界仍成立但不再作为有效估计。下一步应在这些高次谐波空间计算完整 multiplicities 和 Yukawa/bend 矩阵。
+
+
+## Spin(8) 手征分辨修正
+
+对精确 multiplicity 计算，不能把每个一量子因子写成 \(V_8\oplus S_+\oplus S_-\)。真实因子是 \(U_\pm=V_8\oplus S_\pm\)；只有限制到 Spin(7) 后两者才同构为 \(1\oplus7\oplus8\)。完整占据的手征因子数为：\(P=(3,3)\)，两个 triangle circulations 分别为 \((3,4),(4,3)\)，\(D=(4,4)\)，次序为 \((n_+,n_-)\)。物理 Cartan Clifford 已贡献其中两正、两负因子。
+
+用 \(h_\pm(1,b,c,d)=\max\{1,(1+b+c\pm d)/2\}\) 重新优化，得到 orientation-resolved 必要界：
+\[
+P:\ l\ge12+\max(0,r-3),\quad
+T_+:(3,4):\ l\ge11+\max(0,r-3),
+\]
+\[
+T_-:(4,3):\ l\ge\lceil11+\max(0,r-7/2)\rceil,\quad
+D:\ l\ge10+\max(0,r-4).
+\]
+因此原先 chirality-blind 支撑界仍然有效，但合并的 24 维 \(U\) 不能用于精确 Spin(8) multiplicity 计算。详见 [chirality-resolved-fixed-type-support.md](work/chirality-resolved-fixed-type-support.md)。下一步按这四种真实张量积计算 character multiplicities，再压缩实际耦合矩阵。
