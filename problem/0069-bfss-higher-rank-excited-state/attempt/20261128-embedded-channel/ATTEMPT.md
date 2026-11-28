@@ -366,3 +366,14 @@ l\ge3\ (P),\qquad l\ge2\ (T),\qquad l\ge1\ (D).
 相应径向密度共轭后的逆平方系数至少为 \(143/4,99/4,63/4\)。这不是精确 Hom 分解，也不保证最低阶出现；其余最高权坐标还可能提高最低阶。它明确说明原固定父类型不能由 invariant scalar seed 或固定方向 packet 代替。
 
 **下一步：** 计算 \(V_{(9,9,r,0)}\) 与 \(\mathcal F_j\otimes\mathcal H_l\) 的实际 Spin(8) tensor-product multiplicities，随后在允许谐波的完整径向矩阵系统中计算 crossing/Yukawa 映射。尚无辐射单射或谱结论。
+
+
+## 更强的固定类型最高权支撑界
+
+上一节仅使用第一坐标所得 \(l\ge3,2,1\) 是正确但很粗的界，现由完整 Spin(8) 支撑函数优化取代。对父分支 \((9,9,r,0)\)，取 dominant 泛函 \((1,b,c,d)\)，并用单根完整 fiber \(U=V_8\oplus S_+\oplus S_-\) 的支撑函数 \(\max\{1,(1+b+c+d)/2\}\)，得到
+\[
+\boxed{l\ge18-n+\max(0,r-n/2)},
+\]
+其中 \(n=6,7,8\) 分别对应 \(P,T,D\)，整数向上取整。故 \(r=9\) 时最低必要次数分别为 \(18,17,15\)，径向逆平方系数至少为 \(1763/8,1599/8,1295/8\)。完整推导见 [fixed-type-collinear-angular-bound-sharp.md](work/fixed-type-collinear-angular-bound-sharp.md)。
+
+这是必要权支撑，不是实际 tensor-product 分解；不可把它写成 crossing 单射。先前粗界仍成立但不再作为有效估计。下一步应在这些高次谐波空间计算完整 multiplicities 和 Yukawa/bend 矩阵。
