@@ -607,5 +607,69 @@ The retained low-block boundary source in (R.24a) is still
 present. The high-fast estimate neither suppresses that
 source nor supplies the finite-system matching theorem.
 
+## Global form control of the collar amplitude
+
+The outstanding moment in (R.32) is supplied, for global
+physical form vectors, by [regular collar moment][collar],
+equations (L.3),(L.18)--(L.20). For any fixed compact regular
+collar \(K_1\), that result proves
+\[
+ \|t\Psi\|_{K_1}^2
+ \le C_{K_1}\bigl(
+     \mathfrak q^{\rm glob}_\epsilon[\Psi]
+                                      +\|\Psi\|^2\bigr).
+\tag{R.33}
+\]
+Here and below the local field is the exact unitary slice
+pullback of the global vector. The proof uses a bounded
+spectral-window cutoff, a decaying multiplier in the other
+Cartan coordinates, and a radial fast cutoff. The latter
+commutes exactly with the skew Gauss rotation fields. The
+remaining dangerous charge commutator is
+\(O(\epsilon^2|t|)\) times the same cut vector; the
+fixed-axis quartic potential absorbs its square before the
+fast cutoff is removed. This also proves that the compact
+slow cutoff used in (R.31) is form-admissible. It does not
+assume an occupation bound in order to localize.
+
+Consequently the actual source in (R.31) satisfies
+\[
+ \boxed{
+ \|F_\chi\|_{{\cal Y}_Q^*}
+ \le C_{\chi,K_1}\epsilon
+    \bigl(\mathfrak q^{\rm glob}_\epsilon[\Psi]
+                                      +\|\Psi\|^2\bigr)^{1/2}.}
+\tag{R.34}
+\]
+In particular, a globally normalized actual eigenfield with
+\(0\le z\le\Lambda\) has source norm at most
+\(C_{\chi,K_1}\epsilon\sqrt{1+\Lambda}\). Combining this
+with (R.29) gives the absolute same-field estimate
+\[
+ \boxed{
+ \|\chi_0R_QF_\chi\|_{{\cal Y}_Q}
+      +\|\chi_0R_QF_\chi\|_{{\cal X}_\epsilon}
+ \le C_{a,\chi,\chi_0}\epsilon\sqrt{1+\Lambda}\,
+                                  e^{-ad/\epsilon}.}
+\tag{R.35}
+\]
+The local Schur return has the additional
+\(O(\epsilon\sqrt{M(a)+1})\) factor in (R.30).
+Every prescribed fixed rate \(a>0\) is available by increasing
+the fixed complete occupation cutoff to \(M(a)\) and taking
+\(\epsilon\) sufficiently small. Thus this pure high-fast
+boundary contribution can be made smaller than any prescribed
+absolute scale \(e^{-(S_*+\sigma)/\epsilon}\).
+
+This conclusion uses the bounded global physical form norm.
+For a merely local homogeneous solution its collar norm is
+still an input. Even for a globally normalized eigenfield,
+comparison with its own selected-well core amplitude times
+\(e^{-S_*/\epsilon}\) requires a separate lower bound for
+that core amplitude relative to the global normalization.
+The present estimate does not supply such a bound or remove
+the complete retained low-block boundary source.
+
+[collar]: regular-collar-moment.md
 [occupation]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-occupation-comparison.md
 [slice]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/04-fast-analysis.tex

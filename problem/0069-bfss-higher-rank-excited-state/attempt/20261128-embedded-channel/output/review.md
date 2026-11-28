@@ -1,6 +1,18 @@
 # 解析审查记录
 
-## 本次实际 crest 匹配审查
+## 本次实际边界矩审查
+
+续于 cache `9f564ce7e507a4a13a5c3204f2f050d9c6fd782b`。根及三项独立审查逐式核对 [regular-collar-moment.md](../work/regular-collar-moment.md) 的 L.1–23，以及 [full-fast-remainder.md](../work/full-fast-remainder.md) 新增 R.33–35。
+
+**确用实际算子。** 重新读取 pinned `04-fast-analysis.tex` 的 `fast:E-coordinate`、`fast:R-coordinate` 和主仓 occupation comparison 的缩放。Gauss 的 fast-linear slow derivative 仅含 $r\perp e$，所以轴谱窗口不会产生快乘子；其 fast derivative 是压缩的 skew 颜色旋转，径向快 cutoff 的该交换子严格为零。密度和完整 Clifford 项均为乘法，未删除任何物理分量。
+
+**定义域与吸收。** 以 $X_e$ 谱投影定义对角及非对角分量的模平方，全局重建乘子，不依赖全局 eigenframe。固定快 cutoff 后，谱隙下界、对角衰减和有界快支撑使物理梯度有界，charge product rule 先于任何矩估计合法。上界中的唯一危险项是同一个 $\epsilon^4\|t m_N\psi\|^2$。下界直接来自非负物理动能和 $[X_e,X_r]_{\rm off}=L^{1/2}[b_e,t_r]$，未把紧图 coercivity 外推到无界 $\beta$。固定 cutoff 后，势能乘以该乘子有界，因而从物理 core 作 charge 图逼近即可延拓势能下界；没有预设全局动能、势能分别可积。小 $\epsilon$ 吸收后才用 Fatou 移除截断。
+
+**实际源与量词。** 已付矩使任意紧 slow cutoff 的图范数受到同一全局 form 控制。两项 charge 交换子配对都保留，完整高块测试向量的线性快矩由真实 coercivity 控制，得到实际源 $C\epsilon\sqrt{\mathfrak q^{\rm glob}+\|\Psi\|^2}$。分离支撑的权仍在源的开邻域恒为零，目标 plateau 及局部图范数的支撑处理不变。最终界对全局归一化的同一本征场成立；任意局部齐次场不能仅凭局部 $L^2$ 归一化套用。选定核心的相对幅度、全部低带边界源和相干出射核仍未支付。没有新增谱结论或数值验证。
+
+**完整占据检测。** L.22–23 只将已付局部图范数接到原全向量 coercivity，再用 $\mathcal N+1\ge M+2$ 的高尾谱不等式。slow cutoff 与 $P_M(b)$ 逐点对易，无需微分投影，因此纯 $L^2$ 尾界没有 $\epsilon\sqrt M$ 条件。固定局部质量给固定完整低带检测；慢空间仍无限维，也不选择井态方向。先取族极限再令 $M\to\infty$ 的次序明确，不将其误写成对慢变量或根碰撞的紧性。
+
+## 前次实际 crest 匹配审查
 
 续于 cache `8f42ac3295de54f95685d87443f69193e4c49066`。审查对象为 [实际 crest 运输](../work/crest-transport.md) 及其四份证明。以下核验关闭的是实际有限领先运输的端点关口，未把它提升为完整 BFSS 出射定理。
 

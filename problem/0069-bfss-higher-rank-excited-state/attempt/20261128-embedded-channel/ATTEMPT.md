@@ -6,9 +6,36 @@
 
 **状态：未解决。** 没有建立新的 SU(3) 正能本征态，没有排除一个完整正能区间，也没有证明 SU(3) 正点谱有上界。
 
-**一句话结论：** 同一实际井归一化场在充分小的首个 crest 点已严格满足 $\beta\notin\{0,1/2,1\}$；因此完整同能物理轨道暗源的实际 $P_{\mathbf7}$ 观测核为空，原先可能的真空／顶态相干抵消也已排除。解析延拓继而支付每个固定有限正常层在真正最小匹配点附近的观测 germ 无核。余下关口是完整 BFSS 场在隧穿尺度上的相对精度、完整后续交叉和全部开放渠道的同场相干振幅。
+**一句话结论：** 同一实际井归一化场的有限 crest 观测 germ 核已经闭合；现在又从完整全局物理能量证明了正则边界的快变量矩控制，使同一个实际本征场的高快模边界回注获得任意固定指数率的绝对上界。选定核心振幅与全局归一化的关系、完整低带边界匹配及全部开放渠道的相干出射仍未解决。
 
-## 本次实际 crest 核判决
+## 本次实际边界源闭合
+
+续于 cache `9f564ce7e507a4a13a5c3204f2f050d9c6fd782b`。[正则边界快变量矩](work/regular-collar-moment.md) 证明此前保留的局部矩确能由同一个场的全局物理 form 能量控制，而非另加假设。对固定紧正则 slow 区域 $K_c$，完整 fast 变量不作截断，有
+\[
+\boxed{\|t\psi\|_{K_c}^{2}
+\le C_{K_c}\bigl(\mathfrak q^{\rm glob}_\epsilon[\Psi]+\|\Psi\|^2\bigr).}
+\]
+常数在小 $\epsilon$ 下统一；定理适用于整个全局物理 form domain，保留全部 fermion 与 Cartan 分量。
+
+**证明没有局部化循环。** 使用轴谱窗口、其余对角变量的衰减因子与径向快 cutoff 的乘积。实际 Gauss 旋转与径向快 cutoff 精确对易，快线性慢导数又没有轴向分量。唯一危险项因此是同一个已截断向量上的 $C\epsilon^4\|t m_N\psi\|^2$。直接以物理非负动能和精确轴向四次势吸收它，再移除 cutoff；没有把紧图估计外推到无界对角变量，也没有预设独立的全局动能或势能矩。
+
+**同场高快返回已获实际幅度界。** 同一结果支付任意紧 slow cutoff 的 form 定义域及图范数，进而得到
+\[
+\|Q_M[\mathscr H_\epsilon,\chi]\psi\|_{\mathcal Y_Q^*}
+\le C_\chi\epsilon
+\bigl(\mathfrak q^{\rm glob}_\epsilon[\Psi]+\|\Psi\|^2\bigr)^{1/2}.
+\]
+结合 [完整高快补块](work/full-fast-remainder.md) 的分离支撑估计，对全局归一化、$z\le\Lambda$ 的同一个实际本征场，距源有固定缓冲距离 $d>0$ 的目标处满足
+\[
+\|\chi_0R_QQ_M[\mathscr H_\epsilon,\chi]\psi\|_{\mathcal Y_Q}
++\|\chi_0R_QQ_M[\mathscr H_\epsilon,\chi]\psi\|_{\mathcal X_\epsilon}
+\le C_a\epsilon\sqrt{1+\Lambda}\,e^{-ad/\epsilon}.
+\]
+每个固定 $a$ 由更大的固定完整占据 cutoff $M(a)$ 支付，局部 Schur 返回还带 $O(\epsilon\sqrt{M(a)+1})$。所有保留低带的边界数据仍在精确方程中。
+
+**剩余量词。** 这是相对全局归一化的绝对界；与该场自身的核心振幅乘 $e^{-S_*/\epsilon}$ 比较，仍须控制核心与全局归一化的比例。新估计不保证本征场在选定旋转井有质量，也不把完整低带边界源设为零。原命题的谱状态不变。
+
+## 前次实际 crest 核判决
 
 续于 cache `8f42ac3295de54f95685d87443f69193e4c49066`。主结论与依赖链见 [实际 crest 运输](work/crest-transport.md)。这一轮支付了上次留下的一致余项，没有更换实际候选或只验证任意测试源。
 
@@ -42,7 +69,7 @@ C_0=0\Longrightarrow
 e^{-\varphi/\epsilon}\right\|_{\mathcal X_\epsilon^*\to\mathcal X_\epsilon}
 \le C,
 \]
-只需 $M\ge C(1+\Lambda+\|d\varphi\|_\infty^2)$ 与相应小参数条件。保留所有 $\mathcal N\le M$ 的低带，完整移动投影给同权 Schur 返回界 $O(\epsilon^2(M+1))$。所以已在实际 Agmon 权中受控的残差经过无限高快补空间后不损失该指数精度；不再要求先证明整个形式级数的最优 Gevrey 阶。这里使用真正较强的 form domain，实际边界源 $Q_M[\mathscr H_\epsilon,\chi]\Psi$ 完整保留；尚未证明它对所有实际候选的一致归一化界，也未把这个二阶 Schur 界当作三阶交叉的相对误差。
+只需 $M\ge C(1+\Lambda+\|d\varphi\|_\infty^2)$ 与相应小参数条件。保留所有 $\mathcal N\le M$ 的低带，完整移动投影给同权 Schur 返回界 $O(\epsilon^2(M+1))$。所以已在实际 Agmon 权中受控的残差经过无限高快补空间后不损失该指数精度；不再要求先证明整个形式级数的最优 Gevrey 阶。这里使用真正较强的 form domain，实际边界源 $Q_M[\mathscr H_\epsilon,\chi]\Psi$ 完整保留。本 checkpoint 尚未支付的全局归一化源界已由上方新定理补齐；这个二阶 Schur 界仍不能当作三阶交叉的相对误差。
 
 **反复换片只排除已付的一类。** [实际多次交叉 action](work/repeated-crossing-action.md) 给出奇数次真实等腰 crest 切换的交错校准式。若切换尺度单调，完整路径的作用量不低于已知单次最小，等号只容零长度切换对退化。与此同时，两片之间的短 crest 距离差具有会改号的精确三次项，证明不能用统一的距离大小关系删除全部多换路径。尺度回头及一般非等腰切换仍保留，未据此删去相干贡献。
 
