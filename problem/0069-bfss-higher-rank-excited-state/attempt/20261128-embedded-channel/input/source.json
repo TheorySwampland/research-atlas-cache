@@ -53,7 +53,13 @@
     "On the SAME actual old Feshbach coefficient, h=(1-P^2)u=E_E(s_0-W_Eu); interpolation between H^1_(b+5/2) and the actual PM H^K_(b-K/2) gives every fixed derivative j the weight b+2-j/2, with K>=3J-2.",
     "The complete finite point-window post-five source jet maps the actual raw u to L2_(b+6), its exact high-filter remainder to L2_(b+7). Full child output and the literal collar source remain. This does not identify the complete new physical defect with that jet.",
     "The OLD actual mixed column gains one radial weight as B_0:X_b -> D^*_(Q_0,b+1); hence B_0^*R_0(E):L2_b -> Y_(b+1), without assuming L2 output. Proof uses the actual charge blocks and exact same-cutoff high-child exclusion.",
-    "A six-weight L2 source has an absorbable weak current pairing with the old actual coefficient, including the dilation zero-order term and full finite-child correction. Global weighted norms are not replaced by local relative annular mass."
+    "A six-weight L2 source has an absorbable weak current pairing with the old actual coefficient, including the dilation zero-order term and full finite-child correction. Global weighted norms are not replaced by local relative annular mass.",
+    "Retain the OLD orthogonal physical projection and exact complementary inverse; use V_0=I_0+Phi(V_1-I_0)chi solely as a reversible complete-column coordinate map. No new orthogonal projection or auxiliary Gram is required.",
+    "The actual capped complete chart/graph/flow difference gains 5/4 weights, with exact old-boundary buffers and physical charge-form domain control. G=Q_0V_0 maps Y_b to physical L2_(b+1/2); the unstandardized old coefficient identification is explicit.",
+    "Full patch Hamiltonian sources, proper-kernel tails and output momentum graphs are paid on the SAME actual candidate. T is only a child taper; center caps do not destroy the existing finite Gram's invertibility.",
+    "The complete fifth-order off-window source J U* T a(1-Pi)M Pi N is retained. Its direct old-retained feedback has six L2 weights; its complete old-complement return has six form-dual weights, including all degeneracies and coherence.",
+    "Exact same-field equation (K_nf-E)f=s_nf with ||s_nf||_(Y_(b+6)) <= C_pol(||f||_(X_b)+literal collar seminorm). The coordinate transport uses only C_E^(-1) on Y, with no unproved L2 upgrade or resolvent boundary value.",
+    "Re-filtering the SAME f after its source proof gives the high remainder H2_(b+7/4), legal Dirichlet weak-current pairing, and T_C[f]+c(E-E_*)<f,af> <= C_coll S^2 with fixed E_* and polynomial onset. The same candidate's core injection remains; no actual joint-kernel exclusion follows."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -72,7 +78,8 @@
     "Prepared annular full-output source norm with ordinary center derivatives and exact physical Gram; polynomializing its constants is a scope check, not actual core injectivity.",
     "Actual Cartesian PM derivative ladder and termwise physical extraction mechanism; the new result is its interpolation with the old actual 5/2-weight Feshbach equation.",
     "Joint through-five coefficient inventory and complete child word bounds; the new finite-point source estimate uses those actual word classifications without any ground-tail extrapolation.",
-    "Exact Schur algebra is retained as a coordinate-transport identity; it is not itself counted as a new spectral conclusion."
+    "Exact Schur algebra is retained as a coordinate-transport identity; it is not itself counted as a new spectral conclusion.",
+    "The existing globally buffered moving-scale fast graph and its exact positive operator Gram; the new construction keeps these and changes only the complete-column coordinate transport."
   ],
   "paper": {
     "author": "Mai Qi",
@@ -438,6 +445,20 @@
       "git_blob_sha": "ed626607f7ec1f65ff921a58f52d1cab9da19e72",
       "role": "Actual fast-dependent slow-base shift and finite-source-only polar scope; identifies the obstruction to claiming an unrestricted new/old column Neumann inverse.",
       "read_scope": "full"
+    },
+    {
+      "title": "binary-global-ground-column.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-global-ground-column.md",
+      "git_blob_sha": "6db12c53ef8c56aeb8be376390feeb53b8696f4b",
+      "role": "单一全局 moving graph、proper kernel、精确 fast Gram 和双侧边界缓冲；本次仅把最终 ground 输入换成已有任意阶词界的完整点谱窗，不使用 ground 连续响应旋转",
+      "read_scope": "Global geometric column and GGC9-GGC13, inner-domain realization, finite child Gram and full source construction; ground finite-moment exponent requirement distinguished from the full point-window case."
+    },
+    {
+      "title": "covariant-fast-moment.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/covariant-fast-moment.md",
+      "git_blob_sha": "914e7fdb6f99bc4a76bbbca4ceda59db3d840d3f",
+      "role": "旧 covariant 与新 quadratic fast 线的区别及 commuting-tuple 二阶消失；支付完整 capped chart 比较中的 O(K^2/m^2) 项",
+      "read_scope": "Separated vacuum and finite oscillator graph bounds; Banach-valued commutator-ideal argument and phase matching."
     }
   ],
   "workflow": {
@@ -446,25 +467,27 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "1a6563a0f2888785e121c577acd686a00dc4e713",
+    "parent_cache_commit": "db2cf9611793eddbf604a083ba95289ca07c8e3f",
     "user_facing_review_date": "2026-11-27",
-    "report": "work/actual-source-graph.md",
-    "objective_priority": "Pay the actual source and complete-return budgets needed for the fifth-order escape framework; retain the original core candidate and full complement.",
+    "report": "work/actual-frame-transfer.md",
+    "objective_priority": "Complete the actual same-candidate fifth-order end transport so the full-child positive current can be used on the original matching field; then return to the core and cross-cluster kernel obstruction.",
     "new_derivation": [
-      "Exact old-raw high-energy remainder gains two radius powers after interpolation with the actual parent momentum graph.",
-      "Complete finite point-window post-five source jet has a six-weight L2 bound; the high remainder has seven weights, with literal collar seminorms.",
-      "OLD actual Hamiltonian mixed column has one-weight form-dual gain, with exact same-cutoff internal exclusion.",
-      "Weighted weak-current source pairing keeps dilation zero-order and child terms; no unsupported local mass bound."
+      "Complete-column capped chart comparison with 5/4-weight gain and strict physical inner buffers; old physical decomposition retained.",
+      "Full high-frequency patch sources and the complete fifth-order excited-child off-window return have a six-weight form-dual budget on the actual field.",
+      "Exact nonisometric coordinate Feshbach transport closes the actual normal-form equation without a new auxiliary Gram or a new complementary gap.",
+      "Legal H^-1 current pairing and exact weighted energy yield a sourced binary-end estimate with fixed energy threshold; literal same-core injection remains."
     ],
     "executed_checks": [
-      "Internal momentum scale R^(1/2) does not pay arbitrary actual PM tails; R^(3/4) is compatible with the finite bounded graph recursion and provides strict R^(-m/4) tails.",
-      "Complete Schur current only needs the actual columns f,Af,af; a third-order child offblock and sixth-order return can suffice, without differentiating the complementary inverse.",
-      "New/old physical chart overlap is not unrestricted operator-near-identity just because its finite-source jet is small. A complete-column cap and exact Gram Hamiltonian-source proof remain necessary.",
-      "The complete a Q_Lambda M Pi_Lambda output is still fifth order; only a subsequent actual mixed-column return gains another weight. No omitted degeneracy or coherent term.",
-      "Retained a source-only R^-10 Schur observation as scope information, not as a new ten-weight operator theorem or actual kernel result."
+      "The new true-normal column is isometric in the larger physical chart before restriction; only its buffered patch enters the OLD Dirichlet exterior. The old unstandardized coefficient identification is used throughout.",
+      "The existing finite Gram contains only child tapering, not an input center high-pass deletion. Center caps remain internal to bounded graph/generator realization and the outer complete-column patch.",
+      "Actual physical charge estimates pay V_0:X -> physical form domain; V_0:Y -> physical form dual follows through I_0S+G. Adjoint X estimates pay S-I on Y.",
+      "The full Delta_5 output is retained, a stays inside the nonlocal graph/flow, and the direct old-retained projection uses capped complete-column comparison plus the explicit output PM bound.",
+      "The new source budget is proved before re-filtering f for current absorption. Neither C_E^(-1) nor the full returned source is asserted L2-bounded.",
+      "The fixed E_* is obtained by absorbing a fixed multiple of <a>, not by selecting an onset that depends on (E-E_*)^(-1). Radial half-density and nine-dimensional weighted kinetic identities are distinguished.",
+      "No homogeneous parent equation is used to discard its localized core source. All excited dimers, degeneracies, cross-energy terms, high child and fast feedback remain."
     ],
-    "next_gate": "Prove the capped COMPLETE new/old physical-column weighted kernel bounds and exact Gram source, then use the old actual inverse to transport the same candidate. Pay the resulting H^-1 current with its actual low filter, high remainder and literal collar. Cross-cluster assembly and the growing core remain later independent gates.",
-    "spectral_status": "No new SU(3) eigenstate, excluded interval, or positive-point upper bound. Actual old-coefficient/source and mixed-column estimates are new; new-frame current and the original common matching kernel remain unresolved.",
+    "next_gate": "Use the paid actual binary current in a same-interface joint physical cluster current and control the growing-core return on the original conservative matching kernel. Do not spend the next iteration merely increasing remote remainder order.",
+    "spectral_status": "No new SU(3) eigenstate, excluded positive interval, or uniform positive-point upper bound. The same-field actual normal-form/source/current transport gate is closed in the diagnostic sector; core injection, cross-cluster assembly and all-label high-energy coverage remain unresolved.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -560,6 +583,30 @@
       ],
       "next_gate": "Prove the capped COMPLETE new/old physical-column weighted kernel bounds and exact Gram source, then use the old actual inverse to transport the same candidate. Pay the resulting H^-1 current with its actual low filter, high remainder and literal collar. Cross-cluster assembly and the growing core remain later independent gates.",
       "spectral_status": "No new SU(3) eigenstate, excluded interval, or positive-point upper bound. Actual old-coefficient/source and mixed-column estimates are new; new-frame current and the original common matching kernel remain unresolved.",
+      "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "db2cf9611793eddbf604a083ba95289ca07c8e3f",
+      "user_facing_review_date": "2026-11-27",
+      "report": "work/actual-frame-transfer.md",
+      "objective_priority": "Complete the actual same-candidate fifth-order end transport so the full-child positive current can be used on the original matching field; then return to the core and cross-cluster kernel obstruction.",
+      "new_derivation": [
+        "Complete-column capped chart comparison with 5/4-weight gain and strict physical inner buffers; old physical decomposition retained.",
+        "Full high-frequency patch sources and the complete fifth-order excited-child off-window return have a six-weight form-dual budget on the actual field.",
+        "Exact nonisometric coordinate Feshbach transport closes the actual normal-form equation without a new auxiliary Gram or a new complementary gap.",
+        "Legal H^-1 current pairing and exact weighted energy yield a sourced binary-end estimate with fixed energy threshold; literal same-core injection remains."
+      ],
+      "executed_checks": [
+        "The new true-normal column is isometric in the larger physical chart before restriction; only its buffered patch enters the OLD Dirichlet exterior. The old unstandardized coefficient identification is used throughout.",
+        "The existing finite Gram contains only child tapering, not an input center high-pass deletion. Center caps remain internal to bounded graph/generator realization and the outer complete-column patch.",
+        "Actual physical charge estimates pay V_0:X -> physical form domain; V_0:Y -> physical form dual follows through I_0S+G. Adjoint X estimates pay S-I on Y.",
+        "The full Delta_5 output is retained, a stays inside the nonlocal graph/flow, and the direct old-retained projection uses capped complete-column comparison plus the explicit output PM bound.",
+        "The new source budget is proved before re-filtering f for current absorption. Neither C_E^(-1) nor the full returned source is asserted L2-bounded.",
+        "The fixed E_* is obtained by absorbing a fixed multiple of <a>, not by selecting an onset that depends on (E-E_*)^(-1). Radial half-density and nine-dimensional weighted kinetic identities are distinguished.",
+        "No homogeneous parent equation is used to discard its localized core source. All excited dimers, degeneracies, cross-energy terms, high child and fast feedback remain."
+      ],
+      "next_gate": "Use the paid actual binary current in a same-interface joint physical cluster current and control the growing-core return on the original conservative matching kernel. Do not spend the next iteration merely increasing remote remainder order.",
+      "spectral_status": "No new SU(3) eigenstate, excluded positive interval, or uniform positive-point upper bound. The same-field actual normal-form/source/current transport gate is closed in the diagnostic sector; core injection, cross-cluster assembly and all-label high-energy coverage remain unresolved.",
       "analytic_only": true
     }
   ],
