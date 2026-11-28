@@ -333,3 +333,23 @@ Qi 定理 3.1 的散射完备性作为明确输入：完整原子渠道穷尽绝
 ## 工作边界
 
 只新增本尝试。题面、旧尝试及 BFSS 主仓均保持只读。没有运行数值计算、谱对角化或数值截断。三项并行解析核查分别检查了渠道与扇区、Qi 的边界值范围、实际匹配与闭渠道反馈；最终公式另经交叉复核。旧定理的完整依赖链作为固定版本研究输入使用，其状态与本轮推论在正文中分别标明。
+
+
+## 固定诊断类型的稳定子分支（本轮）
+
+续于本轮提交。为避免把高权旋转井的 \((k,k,0,0)\) 当成原固定诊断扇区，单独计算了 \(\lambda=(9,9,9,0)\) 的精确
+\(\mathrm{Spin}(9)\to\mathrm{Spin}(8)\to\mathrm{Spin}(7)\) 分支：
+\[
+\operatorname{Res}^{\mathrm{Spin}(9)}_{\mathrm{Spin}(8)}V_{(9,9,9,0)}
+=\bigoplus_{r=0}^{9}V_{(9,9,r,0)},
+\]
+以及
+\[
+\boxed{\operatorname{Res}^{\mathrm{Spin}(9)}_{\mathrm{Spin}(7)}V_{(9,9,9,0)}
+=\bigoplus_{s=0}^{9}\bigoplus_{t=0}^{s}(s-t+1)V_{(9,s,t)}.}
+\]
+总稳定子 intertwiner multiplicity 为 220。相应父、Spin(8)、Spin(7) Casimir 见 [fixed-sector-branching.md](work/fixed-sector-branching.md)。
+
+这给出原诊断扇区真正需要的约化空间：\(\operatorname{Hom}_{\mathrm{Spin}(7)}(V_{(9,9,9,0)},\mathcal F_{\rm fast})\)，而非一个 invariant scalar seed。collinear 逆平方算子必须保留 fast–parent 耦合 \(C_8(T)=C_8(S^{\rm fast})+C_8(J^\lambda)-2S^{\rm fast}\cdot(J^\lambda)^t\)，不能只代入父 Casimir。
+
+**状态与下一步：** 目前只完成父表示的分支账本；尚未计算完整 fast/Clifford fiber 中 220 个块的实际重数与 crossing 矩阵元。下一步应先求这些稳定子类型在完整三占据及相邻共振占据中的重数，再构造固定 \(\lambda\) 的有限矩阵 radial operator。没有由此得到辐射下界或谱结论；没有数值计算。
