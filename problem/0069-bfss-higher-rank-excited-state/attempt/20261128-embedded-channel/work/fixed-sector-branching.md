@@ -40,7 +40,7 @@
 }
 \tag{1}
 \]
-父表示限制后出现的 Spin(7) 不可约分量总重数为
+总的 Spin(7) intertwiner multiplicity 为
 \[
 \sum_{s=0}^{9}\sum_{t=0}^{s}(s-t+1)
 =\sum_{s=0}^{9}\frac{(s+1)(s+2)}2

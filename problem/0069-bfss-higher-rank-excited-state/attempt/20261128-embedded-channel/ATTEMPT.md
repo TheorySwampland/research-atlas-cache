@@ -348,7 +348,7 @@ Qi 定理 3.1 的散射完备性作为明确输入：完整原子渠道穷尽绝
 \boxed{\operatorname{Res}^{\mathrm{Spin}(9)}_{\mathrm{Spin}(7)}V_{(9,9,9,0)}
 =\bigoplus_{s=0}^{9}\bigoplus_{t=0}^{s}(s-t+1)V_{(9,s,t)}.}
 \]
-总稳定子 intertwiner multiplicity 为 220。相应父、Spin(8)、Spin(7) Casimir 见 [fixed-sector-branching.md](work/fixed-sector-branching.md)。
+父表示限制后出现的 Spin(7) 不可约分量总重数为 220；这不是实际 fast–parent Hom 空间的维数。相应父、Spin(8)、Spin(7) Casimir 见 [fixed-sector-branching.md](work/fixed-sector-branching.md)。
 
 这给出原诊断扇区真正需要的约化空间：\(\operatorname{Hom}_{\mathrm{Spin}(7)}(V_{(9,9,9,0)},\mathcal F_{\rm fast})\)，而非一个 invariant scalar seed。collinear 逆平方算子必须保留 fast–parent 耦合 \(C_8(T)=C_8(S^{\rm fast})+C_8(J^\lambda)-2S^{\rm fast}\cdot(J^\lambda)^t\)，不能只代入父 Casimir。
 
