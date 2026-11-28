@@ -1,5 +1,7 @@
 # Physical dark-kernel exclusion on actual shape trajectories
 
+**Quantum continuation.** The subsequent [same-candidate normal calculation](quantum-dark-kernel.md) resolves the low-normal-mode gate left at the end of this note. It derives the full three-mode harmonic operator and its actual matrix source, solves the complete shifted internal equation, and proves that every fixed finite normal level acquires a nonzero first correction in the actual residual-seven component. The correction cannot hide entirely in the residual scalar. It does not substitute a quantum width into the real parameter below. The complete crest and outgoing matching kernel remain unproved.
+
 Date: 2026-11-28. This note proves an empty **leading transport** kernel for a specified family of actual real principal trajectories close to the occupied rotating well. It acts on the compulsory dark projector derived from the actual supercharges. It is not yet an empty radiation kernel, and it does not replace the original core matching equation.
 
 The result distinguishes two cases that cannot be decided from a generic mixing claim. The exact equilateral relative equilibrium has the nonzero invariant dark space proved in [the orbit calculation](rotating-orbit-dark-kernel.md). A sufficiently small nonzero anisotropic radial velocity, evolving by the actual Hamilton equations at the same angular momentum, eliminates every physical leading amplitude that would remain in that compulsory dark space throughout a local time interval.
