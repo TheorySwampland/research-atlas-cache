@@ -24,7 +24,7 @@
     "all_excited_dimer_states": "All open internal eigenspaces and multiplicities; retained closed space and eliminated higher states remain in exact responses.",
     "numerical_work": false,
     "only_new_attempt_modified": true,
-    "high_energy_objective": "Uniform SU(3) positive point upper bound over all physical sectors and all inherited child thresholds; the fixed lambda9 window remains only a method test."
+    "high_energy_objective": "Uniform SU(3) positive point upper bound over all physical sectors and all inherited child thresholds. Test complete operator-valued ends plus a polynomial absorbed growing core and same-interface outgoing gluing; fixed lambda9 remains the first actual-transport diagnostic."
   },
   "result_status": "Unresolved: no new SU(3) eigenvalue, no proven empty positive interval, no upper bound on SU(3) positive point spectrum.",
   "deduction": [
@@ -45,7 +45,11 @@
     "Actual eigenkernel decay filtration K_>=K intersect ker A_2,R; its codimension in K is at most the complete e2 channel multiplicity, without excluding the faster subkernel.",
     "Same actual core source identity B_E(c)=2 Im <D_Lambda f,j_E(c)>-C_V[f]=<f,i[H_Lambda,D_Lambda]f>, with complete coherent child energies and source reinjection.",
     "Same-field instantaneous child force bound <f,Mf> >= n b((2m-B_E(c))^2/(4mn)), n=||f||^2>0 and m=<f,H_Lambda f>; no replacement of effective child energy by parent E.",
-    "An exact compactly supported fixed-sector SU(3) radial high-frequency sequence makes the full force-square commutator negative at order k^2; this rejects that operator-positivity route, without asserting anything about the actual joint kernel."
+    "An exact compactly supported fixed-sector SU(3) radial high-frequency sequence makes the full force-square commutator negative at order k^2; this rejects that operator-positivity route, without asserting anything about the actual joint kernel.",
+    "Complete SU(2) smooth-core form inequality: M+i[H2,D2]/9 >= |grad U|^2/16+H2/18+T/12+U/6-592/27; keeps all child spectra, degeneracies and cross-energy coherence, and holds before Gauss projection for the summed charge algebra.",
+    "For the specified fifth-order model H_nf=T_C+H2+aM, the corrected current A=D_C+(5/9)aD2 has cone bulk control of T_C+a(H2+T+U+|grad U|^2), up to C a. Its complete mixed and force remainders are absorbed analytically.",
+    "The compact-cone model source estimate c(E-C)<a> <= 2|Im<Af,s>|+C|Re<af,s>| retains the actual candidate's full intertwining, complement and cutoff sources; no parent spectral claim.",
+    "A single Weyl-invariant smooth convex homogeneous Cartan radius matches all three binary faces to a common regular branch. Its signed bi-Laplacian and exact negative kinetic IMS in localized bulk sums are retained; no physical global current estimate is inferred."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -59,7 +63,9 @@
     "Complete angular exclusion bounds the first row in terms of energy; it is not an energy upper bound at fixed ordinary label.",
     "SU(3) finite total positive point multiplicity under every finite ceiling and finite total at-or-below-own-threshold multiplicity over all labels.",
     "Batch 047 complete growing high-row child word bounds and actual buffered elimination; batch 049 all-label SU(2) positive point-band polynomial moment/count budget.",
-    "Full high-energy finite-height observation criterion and actual compact quasimode resolvent floor."
+    "Full high-energy finite-height observation criterion and actual compact quasimode resolvent floor.",
+    "Complete physical SU(2) positive point-band polynomial moment and derivative budgets; they do not cover zero modes to arbitrary order or colored child point spectra.",
+    "Prepared annular full-output source norm with ordinary center derivatives and exact physical Gram; polynomializing its constants is a scope check, not actual core injectivity."
   ],
   "paper": {
     "author": "Mai Qi",
@@ -348,6 +354,55 @@
       "git_blob_sha": "c9860292af825ddaf487fca678edcf66bf4b42d0",
       "role": "Actual complete splitting maps with BB/FF/BF/FB and Gauss-spin terms; K* K scalar identity used in a fixed-direction coherent row.",
       "read_scope": "full text; inherited coefficient script not executed"
+    },
+    {
+      "title": "positive-eigenvalues-relative-su2-bfss.tex",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex",
+      "git_blob_sha": "12c5fffb5f90b48856f60fb0e93c18e2490c5f1b",
+      "role": "Exact sixteen-charge sum identities before Gauss projection; complete-child square completion uses only these summed identities.",
+      "read_scope": "lem:form and full proof; normalization and gauge-scope statement"
+    },
+    {
+      "title": "binary-positive-physical-response-graph.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-physical-response-graph.md",
+      "git_blob_sha": "d4a4d8c6b31d40f0000ccff4610954160dd991d9",
+      "role": "Ordinary-center source graph R^-6 budget, exact full-coefficient isometry, proper cutoff and finite Gram; only prepared annular inputs, not all actual coefficients.",
+      "read_scope": "full"
+    },
+    {
+      "title": "binary-joint-remainder-valuation.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-joint-remainder-valuation.md",
+      "git_blob_sha": "d05d6730c5e18a858b1743bf48bc843825e57017",
+      "role": "Ground-column differentiated remainder and source-order scope; not silently extended to arbitrary full-child fields.",
+      "read_scope": "full"
+    },
+    {
+      "title": "occupied-fast-fiber.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/occupied-fast-fiber.md",
+      "git_blob_sha": "e875c8ec761a29459664b1498acdd999c64ed32f",
+      "role": "Intermediate occupied binary region includes colored child carriers and joint Gauss singlets.",
+      "read_scope": "Exact level formula, first occupied level, color bound and Clifford factor"
+    },
+    {
+      "title": "high-energy-radiation-scale.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-radiation-scale.md",
+      "git_blob_sha": "93e9480538e01bfdc1ac72fedae2005b27b629dd",
+      "role": "Actual vacuum exterior interface cannot be moved to R=o(E); growing physical core is required for chosen layout.",
+      "read_scope": "Result and actual vacuum-complement obstruction; no numerical work"
+    },
+    {
+      "title": "rotating-orbit-stability.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/rotating-orbit-stability.md",
+      "git_blob_sha": "868b37a7c61578303564cefb68c1fc446054afc4",
+      "role": "Full constrained principal SU(3) rotator retains genuine zero-frequency Jordan blocks; no all-order quantum quasimode follows.",
+      "read_scope": "Analytical result and exact constrained spectrum; numerical pilot not executed"
+    },
+    {
+      "title": "su3-coupled-escape.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-coupled-escape.md",
+      "git_blob_sha": "d85cfdeb801886285da00830342f3266d4ff94d8",
+      "role": "Actual same-field overlap matching, inner complement, common current and full Hamiltonian partition remainder; fixed-window eigenstate identity is not a new inhomogeneous global estimate.",
+      "read_scope": "Result and equations (1)-(25)"
     }
   ],
   "workflow": {
@@ -356,16 +411,24 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "712c0cf0266a2dcd0c5f158738a9be0c725c1748",
-    "report": "work/collinear-core-jet.md",
-    "objective_priority": "Check complete same-core radiation without promoting a prepared contact coefficient to a spectral theorem.",
-    "executed_checks": [
-      "For smooth actual covariant occupation coefficients in lambda=(9,9,9,0), collinear Spin(8) branching forces N+j>=14 for a nonzero j-th normal jet; all Cartan factors and coherent multiplicities are retained.",
-      "At frozen fast energy 4(a+b) and a fixed bend direction, the actual complete cubic row from N=7 to the full N=6 circulation +/-2 target has a CCR/CAR right inverse; an isolated N=5 positive Gram cannot decide the complete row.",
-      "The fixed-direction inverse has an unproved normal Taylor divisibility when the full bend variable is restored; direct N=6 input, remaining rows and global core return prevent a claim about actual matching data.",
-      "Moving the coercive core and combining Dirichlet conormal bands were checked against existing main results; neither supplied a new estimate on the unresolved actual core response."
+    "parent_cache_commit": "d8b77c49fd528647a881739715abb027399cc127",
+    "user_facing_review_date": "2026-11-27",
+    "report": "work/escape-framework.md",
+    "objective_priority": "Test a full high-energy absence mechanism before further local contact calculations; adjust at concrete operator and overlap obstructions.",
+    "new_derivation": [
+      "Complete-child force and dilation square completion, including nongauge summed identities.",
+      "Threshold-gap-free compact-cone fifth-order model bulk and source inequalities with every correction term retained.",
+      "Explicit single Weyl-invariant convex Cartan generator for three binary faces, with exact quantum and partition remainders."
     ],
-    "spectral_status": "No new SU(3) eigenstate, excluded energy interval, or point-spectrum upper bound. The jet rule is already implicit in the correctly constructed physical sector and does not reduce the actual joint kernel. This is a scope and coherent-row check, not claimed spectral progress.",
+    "executed_checks": [
+      "Absorbed growing core layout uses the same physical R(E)>=cE interface; no fixed scaled core is silently attached to a far vacuum theorem.",
+      "Known h^(4/3) compact quasimodes disprove nontrapping h^-1 but do not disprove some fixed polynomial CAP bound. Reviewed rotating-membrane sources do not supply full physical h^infinity quasimodes.",
+      "Prepared physical gauge-singlet positive-point source current can use unweighted T_C in Young's inequality; its annular support and complete fixed H_C^(J+1) budget are explicit.",
+      "Actual continuous-child coupling a P M Q_ac f is a leading term. Even in lambda3>4, the exact smooth Schur return has only five-weight control and must be reidentified in the same fifth-order physical frame.",
+      "Neck source norms and IMS cannot be absorbed using only the isolated binary R^-5 H2 bound. Common-current assembly still retains both signed -Delta^2 Phi/4 and kinetic IMS."
+    ],
+    "next_gate": "Compute the complete actual fifth-order Schur return/current in the same normalized frame for the original diagnostic sector, then construct the joint physical 111/21 current and directional outgoing overlap estimate. Polynomial core bound remains a separate unproved gate.",
+    "spectral_status": "No new SU(3) eigenstate, excluded positive interval, or uniform positive-point upper bound. New child/model structure is proved; actual global kernel is undecided.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -419,6 +482,27 @@
       ],
       "spectral_status": "No new SU(3) eigenstate, excluded energy interval, or point-spectrum upper bound. The jet rule is already implicit in the correctly constructed physical sector and does not reduce the actual joint kernel. This is a scope and coherent-row check, not claimed spectral progress.",
       "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "d8b77c49fd528647a881739715abb027399cc127",
+      "user_facing_review_date": "2026-11-27",
+      "report": "work/escape-framework.md",
+      "objective_priority": "Test a full high-energy absence mechanism before further local contact calculations; adjust at concrete operator and overlap obstructions.",
+      "new_derivation": [
+        "Complete-child force and dilation square completion, including nongauge summed identities.",
+        "Threshold-gap-free compact-cone fifth-order model bulk and source inequalities with every correction term retained.",
+        "Explicit single Weyl-invariant convex Cartan generator for three binary faces, with exact quantum and partition remainders."
+      ],
+      "executed_checks": [
+        "Absorbed growing core layout uses the same physical R(E)>=cE interface; no fixed scaled core is silently attached to a far vacuum theorem.",
+        "Known h^(4/3) compact quasimodes disprove nontrapping h^-1 but do not disprove some fixed polynomial CAP bound. Reviewed rotating-membrane sources do not supply full physical h^infinity quasimodes.",
+        "Prepared physical gauge-singlet positive-point source current can use unweighted T_C in Young's inequality; its annular support and complete fixed H_C^(J+1) budget are explicit.",
+        "Actual continuous-child coupling a P M Q_ac f is a leading term. Even in lambda3>4, the exact smooth Schur return has only five-weight control and must be reidentified in the same fifth-order physical frame.",
+        "Neck source norms and IMS cannot be absorbed using only the isolated binary R^-5 H2 bound. Common-current assembly still retains both signed -Delta^2 Phi/4 and kinetic IMS."
+      ],
+      "next_gate": "Compute the complete actual fifth-order Schur return/current in the same normalized frame for the original diagnostic sector, then construct the joint physical 111/21 current and directional outgoing overlap estimate. Polynomial core bound remains a separate unproved gate.",
+      "spectral_status": "No new SU(3) eigenstate, excluded positive interval, or uniform positive-point upper bound. New child/model structure is proved; actual global kernel is undecided.",
+      "analytic_only": true
     }
   ],
   "literature_reassessment": {
@@ -456,6 +540,38 @@
         "url": "https://arxiv.org/pdf/2611.30425",
         "read_scope": "Assumptions A.1-A.6, Proposition 1.1, Theorem 1.3, Section 4 and equation (26)",
         "relevance": "Strict positive on-shell coupling density is an independent assumption; analyticity alone does not imply it."
+      },
+      {
+        "author": "T. J. Christiansen; K. Datchev",
+        "title": "Resolvent estimates on asymptotically cylindrical manifolds and on the half line",
+        "version": "arXiv:1705.08969v2",
+        "url": "https://arxiv.org/pdf/1705.08969",
+        "read_scope": "Section 3.1, assumptions (3.1)-(3.3), Theorem 3.1 and (3.4); gluing proof requirements in Section 4",
+        "relevance": "Some fixed polynomial absorbed-core loss can suffice with the stated repulsive end and outgoing gluing. Its compact cross-section and scalar hypotheses are not established for BFSS."
+      },
+      {
+        "author": "T. J. Christiansen; K. Datchev",
+        "title": "Resolvent estimates, wave decay, and resonance-free regions for star-shaped waveguides",
+        "version": "arXiv:1910.01038v2",
+        "url": "https://arxiv.org/pdf/1910.01038",
+        "read_scope": "Theorem 7 and Section 5 proof",
+        "relevance": "Threshold-uniform geometry provides a useful comparison; Dirichlet star-shaped boundary sign is not a BFSS theorem."
+      },
+      {
+        "author": "M. Axenides; E. G. Floratos; L. Perivolaropoulos",
+        "title": "Metastability of Spherical Membranes in Supermembrane and Matrix Theory",
+        "version": "arXiv:hep-th/0007198v2",
+        "url": "https://arxiv.org/pdf/hep-th/0007198",
+        "read_scope": "Section IV, exact frequency statement and closing paragraphs after (4.43)",
+        "relevance": "Linear fluctuation statement leaves higher-order and finite-deformation issues; does not construct full physical all-order quantum quasimodes."
+      },
+      {
+        "author": "Konstantin G. Savvidy",
+        "title": "The Discrete Bound State Spectrum of the Rotating D0-brane System",
+        "version": "arXiv:hep-th/0004113v2",
+        "url": "https://arxiv.org/pdf/hep-th/0004113",
+        "read_scope": "Abstract and Section 1 scope of rotational Bohr-Sommerfeld quantization",
+        "relevance": "Rotational ansatz quantization is related to conjectured scattering resonances, not a full BFSS embedded-eigenstate or h^infinity residual theorem."
       }
     ]
   }
