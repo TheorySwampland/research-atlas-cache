@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "problem": "Physics Atlas #69: higher-rank normalizable excited states in BFSS",
+  "attempt": "20261128-embedded-channel",
+  "path": "problem/0069-bfss-higher-rank-excited-state/attempt/20261128-embedded-channel",
+  "requested_directory_date": "20261128",
+  "objective": "Determine unbounded positive point spectrum; SU(3) upper boundedness would refute the assertion.",
+  "working_repository": "ACACIA0047/research-atlas-cache",
+  "working_baseline": "f6d78d1b50b038870c717a2a617c6b940d15be7b",
+  "read_only_main_repository": "ACACIA0047/bfss-matrix-model",
+  "read_only_main_commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+  "scope": {
+    "sector": {
+      "ordinary_spin9_highest_weight": [
+        9,
+        9,
+        9,
+        0
+      ],
+      "color_conjugation": "+",
+      "fermion_parity": "even"
+    },
+    "energy_window": "Compact interval strictly between the first two DISTINCT energies of the COMPLETE admitted SU(2) operator; shrink to avoid full Qi threshold set.",
+    "all_excited_dimer_states": "All open internal eigenspaces and multiplicities; retained closed space and eliminated higher states remain in exact responses.",
+    "numerical_work": false,
+    "only_new_attempt_modified": true
+  },
+  "result_status": "Unresolved: no new SU(3) eigenvalue, no proven empty positive interval, no upper bound on SU(3) positive point spectrum.",
+  "deduction": [
+    "Threshold-free real-axis exterior contraction O(R^(-3/2)) in inherited 1<s<5/4 graph spaces.",
+    "Exact complete closed-source reinjection O(R^(-5/2)) and open-closed-open feedback O(R^(-4)) operator bounds.",
+    "Convergent all-order outgoing-amplitude expansion on the SAME actual matching source, with quantitative remainder.",
+    "Explicit unresolved restriction to the actual Hermitian matching kernel, including all coherent terms.",
+    "Outgoing Gram invariance under interface motion in the original fixed core norm."
+  ],
+  "inherited_not_new": [
+    "Complete finite core matching identity M=A-iT*T.",
+    "Exact Fano response and conservative overlap obstruction.",
+    "Surjectivity/full row rank of exterior radiation.",
+    "Complex-strip physical exterior resolvent construction."
+  ],
+  "paper": {
+    "author": "Mai Qi",
+    "title": "The Matrix in Pieces: Complete BFSS Scattering at Finite Rank",
+    "version": "arXiv:2611.31649v1",
+    "url": "https://arxiv.org/html/2611.31649v1#S3.SS2",
+    "used_sections": [
+      "2.2",
+      "3.2 Theorem 3.1",
+      "4.4",
+      "Appendix F.4"
+    ],
+    "input_status": "Explicit literature input; theorem proof not independently audited in full.",
+    "use": "Full atomic channel completeness, pp/ac separation, threshold local finiteness; not an injectivity theorem on the actual core."
+  },
+  "source": [
+    {
+      "title": "problem.md",
+      "url": "https://github.com/ACACIA0047/research-atlas-cache/blob/f6d78d1b50b038870c717a2a617c6b940d15be7b/problem/0069-bfss-higher-rank-excited-state/problem.md",
+      "git_blob_sha": "c65ff2c174c3dcef0e6596f68858f9c2366b02c6",
+      "role": "题面及 N≥3 的量词",
+      "read_scope": "full"
+    },
+    {
+      "title": "ATTEMPT.md",
+      "url": "https://github.com/ACACIA0047/research-atlas-cache/blob/f6d78d1b50b038870c717a2a617c6b940d15be7b/problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary/ATTEMPT.md",
+      "git_blob_sha": "e4f6aaf73613ea14b3d217de85f1cce90fec84ee",
+      "role": "旧尝试当前状态与禁止重复的路线",
+      "read_scope": "full"
+    },
+    {
+      "title": "STATUS.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/STATUS.md",
+      "git_blob_sha": "4ab9f78b6ddf5d1e5f1d9d68685cda5bb421c90e",
+      "role": "主仓 batch 108 当前状态",
+      "read_scope": "current-result section and batch-108 summary; historical batches not reread"
+    },
+    {
+      "title": "batch-108.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/output/batch-108.md",
+      "git_blob_sha": "7fa689bce2e514a694456e4008d3da16ff944f03",
+      "role": "最新批次的实际映射、完整源和未闭合项",
+      "read_scope": "full"
+    },
+    {
+      "title": "su3-zero-threshold-channel-criterion.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-zero-threshold-channel-criterion.md",
+      "git_blob_sha": "0da490b593be9473e2821558468e72b1634b01a7",
+      "role": "指定扇区全部允许子态的整体紧性与阈值",
+      "read_scope": "full"
+    },
+    {
+      "title": "sector-extension.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/sector-extension.md",
+      "git_blob_sha": "cc5087266ea5c2ad73199a32ff37980dd285c3fc",
+      "role": "明确非零的普通类型与二聚体渠道",
+      "read_scope": "explicit internal type and saturation construction"
+    },
+    {
+      "title": "global-exterior-feshbach.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/global-exterior-feshbach.md",
+      "git_blob_sha": "f9d4a516272996fbadf086d1167a57114168b218",
+      "role": "固定实际投影、补空间谱隙、加权相互作用与重建",
+      "read_scope": "full"
+    },
+    {
+      "title": "distorted-exterior-matching.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/distorted-exterior-matching.md",
+      "git_blob_sha": "d6d1b83653df09b147281ea4b7f475fe74c7fbdd",
+      "role": "自由及畸变外部逆、振幅归一化、光学恒等式",
+      "read_scope": "full"
+    },
+    {
+      "title": "threshold-conormal-response.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/threshold-conormal-response.md",
+      "git_blob_sha": "1d666d94f0cd4761f6be86475f4971459c3dfffc",
+      "role": "复条带物理外部 LAP 与固定有限图",
+      "read_scope": "one-reference-inverse construction and weighted radiation-free field"
+    },
+    {
+      "title": "fixed-tail-high-row-resolvent.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/fixed-tail-high-row-resolvent.md",
+      "git_blob_sha": "f43d8020f230d73d0bd31db867fd28920311bcaa",
+      "role": "完整 Feshbach 形式的复参数控制",
+      "read_scope": "uniform-exterior-inverse construction"
+    },
+    {
+      "title": "finite-core-radiation-matrix.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/finite-core-radiation-matrix.md",
+      "git_blob_sha": "3e5acecb72c7b431b72e230650d3ef92b3d0b82e",
+      "role": "全部边界与极点的精确有限匹配",
+      "read_scope": "full"
+    },
+    {
+      "title": "core-fano-reduction.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/core-fano-reduction.md",
+      "git_blob_sha": "b770719f0fb65ae3b864f22c64622935d742bb71",
+      "role": "同一完成边界核心的精确 Fano 公式与既有缺口",
+      "read_scope": "exact-core-response, conservative-overlap and complete-core structure"
+    },
+    {
+      "title": "bfss-boundary-radiation-rank.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/bfss-boundary-radiation-rank.md",
+      "git_blob_sha": "049f92e69c5a71f2c2e03703f4a8373382ab4569",
+      "role": "既有满行秩与限制单射性的区分",
+      "read_scope": "result and independent audit"
+    },
+    {
+      "title": "supersymmetric-radiation-matrix.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/supersymmetric-radiation-matrix.md",
+      "git_blob_sha": "96da39f171369def1adda1c6d2d277c2de59121c",
+      "role": "完整超荷约束的冗余与普通核的作用域",
+      "read_scope": "result and independent audit"
+    },
+    {
+      "title": "su3-admitted-radiation-response.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md",
+      "git_blob_sha": "e03433c822e7b99eb0b761d8911915e80fec599a",
+      "role": "batch 108 实际 source response 的剩余列",
+      "read_scope": "full"
+    },
+    {
+      "title": "positive-threshold-weighted-resolvent.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/positive-threshold-weighted-resolvent.md",
+      "git_blob_sha": "ae6ff8f34b91172b545127a5ac21410d59e36dbf",
+      "role": "完整父 resolvent 的真实本征投影不可删除",
+      "read_scope": "result and independent audit"
+    }
+  ],
+  "workflow": {
+    "root_agents_blob_sha": "4988618fc35eaa10ddea9bacb0cd24656103311a",
+    "problem_attempt_blob_sha": "1f04e37a6b4b98c53f55f6ff5ea5a4bd692266ca",
+    "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
+  }
+}
+
