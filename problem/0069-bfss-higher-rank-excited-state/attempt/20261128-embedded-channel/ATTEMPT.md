@@ -353,3 +353,16 @@ Qi 定理 3.1 的散射完备性作为明确输入：完整原子渠道穷尽绝
 这给出原诊断扇区真正需要的约化空间：\(\operatorname{Hom}_{\mathrm{Spin}(7)}(V_{(9,9,9,0)},\mathcal F_{\rm fast})\)，而非一个 invariant scalar seed。collinear 逆平方算子必须保留 fast–parent 耦合 \(C_8(T)=C_8(S^{\rm fast})+C_8(J^\lambda)-2S^{\rm fast}\cdot(J^\lambda)^t\)，不能只代入父 Casimir。
 
 **状态与下一步：** 目前只完成父表示的分支账本；尚未计算完整 fast/Clifford fiber 中 220 个块的实际重数与 crossing 矩阵元。下一步应先求这些稳定子类型在完整三占据及相邻共振占据中的重数，再构造固定 \(\lambda\) 的有限矩阵 radial operator。没有由此得到辐射下界或谱结论；没有数值计算。
+
+
+## 固定父类型的实际快模支撑与角动量下界
+
+续于本轮。把父表示 branching 与真实 fast fiber 接合，见 [fixed-type-collinear-angular-bound.md](work/fixed-type-collinear-angular-bound.md)。主仓的完整 fiber 为 \(\mathcal F_P=U^{\widehat\otimes6}\)、\(\mathcal F_T=U^{\widehat\otimes7}\)、\(\mathcal F_D=U^{\widehat\otimes8}\)，其中 \(U=V_8\oplus S_+\oplus S_-\)，且 Cartan Clifford 模块的四个 \(U\) 因子已计入。故 Spin(8) 第一最高权坐标上界分别为 6、7、8。
+
+而父类型 \((9,9,9,0)\) 限制到 Spin(8) 的所有分支均有第一坐标 9。次数 \(l\) 的法向谐波最多增加第一坐标 \(l\)，所以任何非零 collinear Taylor 分量必须满足
+\[
+l\ge3\ (P),\qquad l\ge2\ (T),\qquad l\ge1\ (D).
+\]
+相应径向密度共轭后的逆平方系数至少为 \(143/4,99/4,63/4\)。这不是精确 Hom 分解，也不保证最低阶出现；其余最高权坐标还可能提高最低阶。它明确说明原固定父类型不能由 invariant scalar seed 或固定方向 packet 代替。
+
+**下一步：** 计算 \(V_{(9,9,r,0)}\) 与 \(\mathcal F_j\otimes\mathcal H_l\) 的实际 Spin(8) tensor-product multiplicities，随后在允许谐波的完整径向矩阵系统中计算 crossing/Yukawa 映射。尚无辐射单射或谱结论。
