@@ -2,6 +2,8 @@
 
 This note evaluates the finite Weyl-character formula for the two candidate parent types. All arithmetic is integer weight-multiplicity arithmetic; no spectral numerics are used.
 
+**Correction on continuation.** The table below has been reproduced by the saved [exact integer character script](fixed_type_multiplicity.py). Its interpretation as independent radial subblocks was incorrect: the complete shape kinetic operator has explicit nonzero couplings between the indicated parent branches, proved in [branch transport](branch-transport-audit.md). The original \((9,9,9,0),C=+1\) actual matching diagnostic remains fixed; \((6,6,6,0)\) is only an auxiliary local probe. Physical color conjugation must be imposed separately.
+
 ## Exact coefficient computation
 
 Use the chirality-resolved parity characters and the D4 Weyl-alternation formula in [fixed-type-exact-multiplicity.md](fixed-type-exact-multiplicity.md). To make the finite computation reproducible, each factor is expanded in the doubled orthogonal weight lattice:
@@ -30,7 +32,7 @@ Odd parity also vanishes. The reason is visible before the full sum: the large W
 
 **Consequence:** the \((9,9,9,0)\) sector is not a useful diagnostic for the three principal collinear occupation fibers \(P,T_+,T_-,D\). No normal Taylor order rescues it there. This does not imply absence from higher occupation bands or from the full BFSS Hilbert space. It does invalidate using the previous three-band crossing program in that parent type.
 
-## Replace it by the already realized high-row type
+## Auxiliary high-row type
 
 The main repository already constructs the ordinary type
 \[
@@ -61,8 +63,8 @@ The maximum possible \(l\) in this calculation is bounded a priori: the Weyl ter
 
 ## What this changes
 
-The previous fixed-type plan should be transferred from \((9,9,9,0)\) to \((6,6,6,0)\), not expanded with more normal-form estimates in the absent sector. The replacement is not arbitrary: the pinned main-repository construction gives explicit nontrivial Spin(7) intertwiners for \((6,6,6,0)\), including the triangle dark coefficient and the protected double-short alternative.
+The absence result concerns only this low occupation model. It does not change the fixed sector and complete admitted dimer spectrum in the original matching problem. The pinned main repository already supplies nontrivial Spin(7) intertwiners for the auxiliary type \((6,6,6,0)\), including the triangle dark coefficient and the protected double-short alternative; the low-band support restriction itself was also already known there.
 
-The next calculation is now sharply defined: restrict the actual collinear Yukawa and bend maps to the multiplicity spaces in (2), with the Spin(7) body covariance, Weyl action, and both triangle orientations imposed. In particular, the \(r=0\) branch is the only one in this three-band system that can test a common kernel involving all four blocks. The \(r=1,2\) branches provide separate subblocks and must not be silently mixed with it.
+The labels in (2) diagonalize a local stabilizer restriction, not the complete shape Hamiltonian. In particular, \(r=0,1,2\) must be allowed to mix through the actual mechanical and fast connection. Moreover, in the physical negative-conjugation sector the genuine two-quantum long-pair observation is exactly absent by main batch 030. The later main batch 038–046 higher-pair preparation results and global-continuation obstruction already go beyond a further low-band compression. Such a compression is therefore not the next task toward the original matching kernel.
 
-**Scope:** exact finite representation multiplicities and a correction of the previous diagnostic sector. This is not a crossing-kernel computation, radiation injectivity, an embedded eigenstate, or a positive-point-spectrum bound.
+**Scope:** exact finite representation multiplicities. The overextended sector replacement and branchwise-decoupling claims are corrected above. This is not a crossing-kernel computation, radiation injectivity, an embedded eigenstate, or a positive-point-spectrum bound.

@@ -1,6 +1,6 @@
 # Exact Weyl-character formula for fixed-type channel multiplicities
 
-This note reduces the required Spin(8) tensor-product multiplicities to an exact finite coefficient formula. It does not claim the large multiplicities or the crossing kernel have been evaluated.
+This note records the exact finite Spin(8) coefficient formula. The coefficients have since been evaluated in [the table](fixed-type-exact-multiplicities.md) and reproduced by a saved exact-integer script. The actual crossing kernel has not been evaluated; the interpretation of the local branches is corrected in [branch transport](branch-transport-audit.md).
 
 ## Chirality-resolved physical fibers
 
@@ -58,31 +58,12 @@ This follows by multiplying the character of \(\mathcal F\otimes V_{\Lambda_l}\)
 
 Every term is an integer coefficient in a finite Laurent polynomial. In particular, (5) is an exact symbolic-algebra target; no diagonalization of a huge physical Hamiltonian is required to evaluate these representation multiplicities.
 
-## Chirality-resolved support bound
+## Superseded support optimization
 
-For dominant \(v=(1,b,c,d)\), \(1\ge b\ge c\ge d\ge0\), the supports are
-\[
-h_\pm(v)=\max\left\{1,\frac{1+b+c\pm d}{2}\right\}.
-\]
-Occurrence requires
-\[
-l\ge9+9b+rc-p h_+(v)-q h_-(v).
-\]
-Optimizing the piecewise-linear expression gives
-\[
-\boxed{
-\begin{aligned}
-P=(3,3):\quad&l\ge12+\max(0,r-3),\\
-T_+=(3,4):\quad&l\ge11+\max(0,r-3),\\
-T_-=(4,3):\quad&l\ge\left\lceil11+\max(0,r-\tfrac72)\right\rceil,\\
-D=(4,4):\quad&l\ge10+\max(0,r-4).
-\end{aligned}}
-\tag{6}
-\]
-At \(r=9\), the minima are \(18,17,17,15\). The radial coefficient is \(((l+3)^2-1/4)/2\), giving \(1763/8,1599/8,1599/8,1295/8\).
+The preceding version optimized a necessary support inequality only over \(1\ge b\ge c\ge d\ge0\). This is not the full D4 dominant chamber, which permits \(-c\le d\le c\), and the reported values were not physical minimum harmonic degrees. The exact multiplicity calculation shows that the parent type \((9,9,9,0)\) is absent from all four displayed fibers at every degree. Consequently no radial channel or centrifugal coefficient for this parent can be inferred from those necessary inequalities. The obsolete minima are removed rather than used to select a crossing calculation.
 
 ## Scope and next step
 
-Formula (5) has not been evaluated across all \(r,l\), and it does not yet impose the Spin(7) body covariance, Weyl identification between root labels, or the actual BFSS coupling maps. The next exact algebraic task is to evaluate (5) on the first allowed harmonic degrees and the physical parity sectors, then construct the actual Yukawa and bend matrices on the resulting multiplicity spaces.
+Formula (5) has now been evaluated in the companion table. A physical use must still impose color conjugation and Weyl identification and retain the actual shape-connection mixing. A local representation calculation does not replace the original full-channel matching data; the subsequent audit gives an explicit nonzero cross-branch kinetic coefficient.
 
 No numerical spectral computation is involved. No crossing injectivity, stationary radiation lower bound, embedded eigenstate, or SU(3) point-spectrum bound is claimed.

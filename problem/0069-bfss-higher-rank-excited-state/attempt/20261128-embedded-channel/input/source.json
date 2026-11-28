@@ -24,12 +24,12 @@
     "all_excited_dimer_states": "All open internal eigenspaces and multiplicities; retained closed space and eliminated higher states remain in exact responses.",
     "numerical_work": false,
     "only_new_attempt_modified": true,
-    "high_energy_objective": "Uniform SU(3) positive point upper bound over all physical sectors and all inherited child thresholds. The former full-sector fixed-polynomial growing-core CAP gate is now disproved for absorption vanishing on the occupied rotating well; further frameworks must allow such arbitrarily accurate quasimodes while deciding exact physical transmission.",
+    "high_energy_objective": "Uniform SU(3) positive-point upper bound across all physical sectors and inherited child thresholds. Both the stated growing-core fixed-polynomial CAP gate and the original batch108 full complement fixed-power small-response gate are disproved. Replacement analysis permits extremely narrow resonances and must decide exact matched-field radiation zeros.",
     "high_energy_probe": {
       "ordinary_spin9_highest_weight": "(k,k,0,0), k -> infinity",
       "energy_scale": "E_km=(27k/sqrt(6))^(2/3)(1+O_m(1/k))",
       "support": "rho/E near 2/9, in a regular commuting tube with all three pair separations comparable",
-      "relation_to_fixed_sector": "Tests the all-sector sufficient CAP gate; does not replace or evaluate the fixed (9,9,9,0), C+, even diagnostic window.",
+      "relation_to_fixed_sector": "Tests and disproves the two all-sector sufficient core/response gates, then supplies a concrete regular forbidden escape geometry. Does not replace or evaluate the original fixed lambda9,C+,even diagnostic window.",
       "cap_condition": "Absorption vanishes on the constructed support; a zero-absorption ball |x|<=A/h with A>2/9 suffices."
     }
   },
@@ -85,7 +85,20 @@
     "The exact Spin(9) type (k,k,0,0) yields scalar radial coefficient epsilon^2 k(k+6)/2. Exact branching and Casimir identities control the whole finite fast-band multiplicity and prove the scalar principal centrifugal term; the physical Weyl space is nonzero without discarding coherent degeneracies.",
     "For every prescribed fixed m, finite-order differential band columns and an auxiliary full matrix well produce normalized compactly supported vectors of the actual Gauss Hamiltonian with ||(H3-E_km) Psi_km|| <= C_m L_k epsilon_k^m, epsilon_k=sqrt(6)/(27k), L_k=epsilon_k^(-2/3), E_km=L_k(1+O_m(epsilon_k)). All physical reconstruction and weighted fast graph remainders are included.",
     "In the original scaling h=E^(-3/4), the residual is O_m(h^(2m)) and h|x| is near 2/9. If absorption vanishes on this tube, in particular for a zero-absorption core |x|<=A/h with A>2/9, no uniform fixed polynomial CAP inverse bound can hold on the full physical space. Each fixed-m family suffices to contradict any putative fixed inverse power.",
-    "This disproves the selected growing-core sufficient gate, not absence of point spectrum. The fast gap is pointwise in slow phase space, all actual open channels remain, and neither a nonzero exact eigenstate nor an empty actual matching kernel has been established."
+    "This disproves the selected growing-core sufficient gate, not absence of point spectrum. The fast gap is pointwise in slow phase space, all actual open channels remain, and neither a nonzero exact eigenstate nor an empty actual matching kernel has been established.",
+    "At the original batch108 radii, source, height and admitted map, physical occupied-well quasimodes satisfy A_M Psi=Psi and U*Psi=0 exactly by support. Full source-response differences and the nonreal spectral theorem yield ||zeta(H-E-i*zeta)^(-1) Cweak(1-UU*)|| -> 1 along M=E=E_k. The original full complement small-response gate is false; fixed-power lowering of height does not repair it.",
+    "The full microscopic angular-compensation bound retains all fast excitations: orbital Spin8 first weight is at least k-16. Combining its Casimir with the exact longitudinal quartic cost and full Yukawa bound gives q(H-E)>=gamma L on a specified regular collinear collar. Weighted IMS on the same actual homogeneous field gives a complete interior/Cauchy-data upper bound L^(-3/2) exp(-c L^(3/2)) times its actual boundary-shell norm. The same argument applies with lambda2 in place of k.",
+    "The high-angular triangle well has a finite regular forbidden T111/P004 crest a+b=3c. Its minimized normalized energy cubed is11/9; the P4 principal escape-branch floor cubed is8/9. These are occupation-branch data, not exact child atomic thresholds.",
+    "The entire neutral fast cluster on that crest is T111,+ plus T111,- plus P004, with complete gap2min(c,a-c,b-c) to its infinite complement. Complete canonical first and second direct coupling blocks vanish; two second-order time orders cancel, including all fermionic/Cartan decorations and coherent terms. The second-order zero holds on a regular neighborhood in the stated dressing convention.",
+    "The complete third coefficient retains raw H3, internal/folded blocks and Weyl/Berry derivatives. This endpoint uses only intermediate N<=7 exactly. Subsequent steps evaluate a nonzero entry, prove the full block covector-independent and Cartan-scalar, and determine a forced supersymmetric kernel; the remaining scalar block and actual transported matching kernel remain unknown.",
+    "The P4 principal shape Hamiltonian separates on an invariant symplectic isosceles submanifold. Explicit energy-one data give an outgoing spectator ray with positive asymptotic kinetic margin delta*=1-(1000/1089)^(1/3), compact internal motion and a gap to the entire fast complement. An open phase-space neighborhood also escapes. This is not yet the outgoing wavefront of the same matched core.",
+    "An exact full-child spectral projection inequality tests an actual outgoing coefficient using relative residuals at the internal energy. It keeps excited point states, all degeneracy and continuous child data. Open spectral weight alone is not an outgoing amplitude; no replacement by a prepared packet or absolute O(epsilon^infinity) error is permitted.",
+    "Corrected the interpretation of the existing exact multiplicity table: the original lambda9 fixed diagnostic remains; middle Spin8 labels are mixed by the actual J12 shape connection. Explicit physical intertwining vectors verify the mixing. An explicit symmetry-allowed degree-five map shows no parity/charge selection rule alone forces the P4 third coefficient to vanish; it is not claimed to equal the BFSS coefficient.",
+    "Complete selected third coefficient first evaluated at a=b=3c/2 and full xi=0, then proved xi-independent: <P+,K3 T+>=-4sqrt(2)/(3c^(7/2)); the other selected target is zero. Exact potential+Gauss, linked Clifford, rawH3/frame/Moyal, and on-crest dressing contributions are included. Complex-covector evaluation of this symbol is paid; the actual reduced transport and complete matching kernel are not.",
+    "Complete total-degree filtration proves the ENTIRE on-crest third block independent of the slow covector and scalar on the Cartan module: K3_4T=M3_fast(q) tensor I_C. Any decorated endpoint needs five charged fast factors, exhausting degree<=5. The selected nonzero coefficient therefore holds for real or complex slow covectors, before angular quantization.",
+    "The actual sixteen supercharges, transformed by the same global-first and complete-cluster dressing, have identically zero first/second T4 blocks by degree. Their third-order commutation equation proves M3_fast intertwines all sixteen leading fast charges on the crest. No polynomial degree is assigned to infinite occupation projectors.",
+    "Cl16 factorization with Sdim256 and Spin7 characters W=1+7+8,V=1+7 gives full fast source S tensor2W and target S tensorV^2. The absent target8 forces D=S tensor2*8 of dimension4096 inside the complete leading vertex kernel (source dimension8192). At the calculated isosceles crest and a small regular crest neighborhood, the observed vector block has rank2; only a2x2 scalar multiplicity matrix remains, giving dimker=4608-256rank(m1).",
+    "The forced leading kernel has the exact actual-charge projector P_D=(16/63) C_sup(6-C_sup), where C_sup is the Spin7 Casimir after subtracting the canonical charge-spin lift from the fast generator. It is C-preserved and Weyl-covariant. Actual triangle-band transport, its base derivative and Cartan/angular terms, higher vertices, other routes and same-core matching must still be tested; no all-order protected eigenstate follows."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -570,6 +583,139 @@
       "url": "https://arxiv.org/abs/1309.4178",
       "read_scope": "The scalar nondegenerate potential well with vector-bundle lower-order matrix terms, and its theorem scope.",
       "role": "Applicability check only. The new proof uses an actual auxiliary matrix eigenproblem plus uniform elliptic localization; it does not directly apply this theorem to a general k-dependent effective pseudodifferential operator."
+    },
+    {
+      "title": "su3-central-weak-admission.md",
+      "git_blob_sha": "6c5ee0523e81c297391e61ca5a2807e34e7f3a64",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md",
+      "role": "Original height, radii, admitted isometry support and the full-input response differences."
+    },
+    {
+      "title": "su3-weak-source-localization.md",
+      "git_blob_sha": "b3b2cbcd5c121ff9739e917c307a3144b8e9bae5",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/su3-weak-source-localization.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-weak-source-localization.md",
+      "role": "Original central/weak source difference, including the full operator norm error."
+    },
+    {
+      "title": "fixed-type-shape-crossing.md",
+      "git_blob_sha": "7b4733a37fb83a105798f7f90d43c3c3c87aebbc",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/fixed-type-shape-crossing.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/fixed-type-shape-crossing.md",
+      "role": "Actual parent-fast angular connection and mixed branch terms."
+    },
+    {
+      "title": "extremal-angular-selection.md",
+      "git_blob_sha": "45228491114353a41ccad2f665d6c974a98c3f87",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/extremal-angular-selection.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/extremal-angular-selection.md",
+      "role": "Exact negative-conjugation P2 exclusion for the auxiliary lambda6 type; not full channel absence."
+    },
+    {
+      "title": "su3-neutral-graph-rotation-obstruction.md",
+      "git_blob_sha": "d11571d27629a09dba7f9127359b08ff37b8a215",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/su3-neutral-graph-rotation-obstruction.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-neutral-graph-rotation-obstruction.md",
+      "role": "Complete neutral occupation charge classification; prior branch floors not counted as new."
+    },
+    {
+      "title": "equilateral-pair-transfer.md",
+      "git_blob_sha": "db334fd8776b4b02802b24e1a631b1de673edb98",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/equilateral-pair-transfer.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/equilateral-pair-transfer.md",
+      "role": "Actual spectral-slice cubic/quartic support, Gauss and Berry terms."
+    },
+    {
+      "title": "second-order-crossing-vertex.md",
+      "git_blob_sha": "7d735b39e60e3d060d44822ff442cbe7060c3fda",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/second-order-crossing-vertex.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/second-order-crossing-vertex.md",
+      "role": "Canonical off-cluster convention and complete Weyl contribution."
+    },
+    {
+      "title": "higher-pair-crossing.md",
+      "git_blob_sha": "694dcc4df517ae3d3c0eefccb16d85344b9e1962",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/higher-pair-crossing.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/higher-pair-crossing.md",
+      "role": "Higher-pair support and degree rules; distinguish previously prepared process from new triangle-to-P4 crest."
+    },
+    {
+      "title": "regular-band-subprincipal.md",
+      "git_blob_sha": "73603cd28eb00efa0df4b1d39f816653963abb79",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/regular-band-subprincipal.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/regular-band-subprincipal.md",
+      "role": "Complete subprincipal frame/metric structure and Cartan coupling."
+    },
+    {
+      "title": "higher-pair-differential-closure-obstruction.md",
+      "git_blob_sha": "560ad4f3a05db1c5e5a8a0a5eee3cec966c56a43",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/higher-pair-differential-closure-obstruction.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/higher-pair-differential-closure-obstruction.md",
+      "role": "Existing local homogeneous-data/global reach obstruction; no repeated prepared-source radiation claim."
+    },
+    {
+      "title": "stationary-core-prepared-angle.md",
+      "git_blob_sha": "062548c52e55fb951678df19853edb61725925bd",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/stationary-core-prepared-angle.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/stationary-core-prepared-angle.md",
+      "role": "Existing exact issue of prepared columns versus the same matched core."
+    },
+    {
+      "author": "Andre Martinez; Vania Sordoni",
+      "title": "Widths of highly excited resonances in multidimensional molecular predissociation",
+      "version": "arXiv:1806.07142v2",
+      "url": "https://arxiv.org/pdf/1806.07142",
+      "read_scope": "Theorem3.4 and assumptions4–6; actual-well visibility, transverse crossing and complex-symbol ellipticity.",
+      "role": "Scalar two-band simple-resonance input does not establish the complete degenerate BFSS coupling or matched-field visibility."
+    },
+    {
+      "author": "Alain Grigis; Andre Martinez",
+      "title": "Resonance widths in a case of multidimensional phase space tunneling",
+      "version": "arXiv:1205.7004v1",
+      "url": "https://arxiv.org/pdf/1205.7004",
+      "read_scope": "Theorem3.1 and its actual coupling ellipticity/geometry hypotheses.",
+      "role": "Phase-space tunnelling lower widths require actual coupling input; no direct application to the BFSS cluster."
+    },
+    {
+      "author": "Vincent Louatron",
+      "title": "Semiclassical resonances for matrix Schrodinger operators with vanishing interactions at crossings of classical trajectories",
+      "version": "arXiv:2306.02350v2",
+      "url": "https://arxiv.org/pdf/2306.02350",
+      "read_scope": "Theorem2.4, equations(2.9)–(2.10), and the stated possible zero of the leading coefficient at quantized energies.",
+      "role": "Nonzero local transfer can coexist with a vanishing coherent leading width coefficient; not an exact eigenvalue claim or a forbidden-crest BFSS theorem."
+    },
+    {
+      "title": "04-fast-analysis.tex exact spectral slice",
+      "git_blob_sha": "1c9d35c9ec034476d03c2bc5cf45ee2dac635b1d",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/04-fast-analysis.tex",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/04-fast-analysis.tex",
+      "read_scope": "Exact slice, density, gauge-momentum and charge formula; actual coordinate provenance for complete static term classification.",
+      "role": "Read-only exact Hamiltonian/charge source, not a new scattering or kernel theorem."
     }
   ],
   "workflow": {
@@ -578,33 +724,46 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "b8fd9229d5877bceaadcf6494bea422f1cfc321a",
+    "parent_cache_commit": "aa6482b1500d8f4603dfc6fafc596abb58e1c025",
     "user_facing_review_date": "2026-11-28",
-    "report": "work/occupied-rotating-well.md",
-    "objective_priority": "Test the strongest unproved gate of the selected global absence framework before further endpoint expansion; retain the original unbounded positive-point objective.",
+    "report": "work/rotating-well-escape-crest.md",
+    "supporting_report": [
+      "work/nonperturbative-kernel-audit.md",
+      "work/rotating-well-crossing-barrier.md",
+      "work/rotating-well-outgoing-shore.md",
+      "work/branch-transport-audit.md"
+    ],
+    "objective_priority": "Reject the literal failed batch108 full complement gate, then pursue actual coherent matrix predissociation in the established high-angular obstruction family; preserve the original uniform positive-point objective.",
     "new_derivation": [
-      "The complete residual-T2-neutral fast band with total occupation three consists exactly of (N12,N23,N31)=(1,1,1), with two charge circulations. Its entire degenerate principal eigenvalue is the triangle perimeter; in the chosen equilateral neighborhood it has a uniform gap to the full fast complement.",
-      "At full rank-four spatial angular momentum j J0, the constrained kinetic minimum is (j^2/2) tr(G^-1). Combined with the perimeter, it has a strict nondegenerate minimum in all three shape directions at G0=(2/81)I, j^2=2/243, with normalized total energy one and rho/L=2/9.",
-      "The exact Spin(9) type (k,k,0,0) yields scalar radial coefficient epsilon^2 k(k+6)/2. Exact branching and Casimir identities control the whole finite fast-band multiplicity and prove the scalar principal centrifugal term; the physical Weyl space is nonzero without discarding coherent degeneracies.",
-      "For every prescribed fixed m, finite-order differential band columns and an auxiliary full matrix well produce normalized compactly supported vectors of the actual Gauss Hamiltonian with ||(H3-E_km) Psi_km|| <= C_m L_k epsilon_k^m, epsilon_k=sqrt(6)/(27k), L_k=epsilon_k^(-2/3), E_km=L_k(1+O_m(epsilon_k)). All physical reconstruction and weighted fast graph remainders are included.",
-      "In the original scaling h=E^(-3/4), the residual is O_m(h^(2m)) and h|x| is near 2/9. If absorption vanishes on this tube, in particular for a zero-absorption core |x|<=A/h with A>2/9, no uniform fixed polynomial CAP inverse bound can hold on the full physical space. Each fixed-m family suffices to contradict any putative fixed inverse power.",
-      "This disproves the selected growing-core sufficient gate, not absence of point spectrum. The fast gap is pointwise in slow phase space, all actual open channels remain, and neither a nonzero exact eigenstate nor an empty actual matching kernel has been established."
+      "At the original batch108 radii, source, height and admitted map, physical occupied-well quasimodes satisfy A_M Psi=Psi and U*Psi=0 exactly by support. Full source-response differences and the nonreal spectral theorem yield ||zeta(H-E-i*zeta)^(-1) Cweak(1-UU*)|| -> 1 along M=E=E_k. The original full complement small-response gate is false; fixed-power lowering of height does not repair it.",
+      "The full microscopic angular-compensation bound retains all fast excitations: orbital Spin8 first weight is at least k-16. Combining its Casimir with the exact longitudinal quartic cost and full Yukawa bound gives q(H-E)>=gamma L on a specified regular collinear collar. Weighted IMS on the same actual homogeneous field gives a complete interior/Cauchy-data upper bound L^(-3/2) exp(-c L^(3/2)) times its actual boundary-shell norm. The same argument applies with lambda2 in place of k.",
+      "The high-angular triangle well has a finite regular forbidden T111/P004 crest a+b=3c. Its minimized normalized energy cubed is11/9; the P4 principal escape-branch floor cubed is8/9. These are occupation-branch data, not exact child atomic thresholds.",
+      "The entire neutral fast cluster on that crest is T111,+ plus T111,- plus P004, with complete gap2min(c,a-c,b-c) to its infinite complement. Complete canonical first and second direct coupling blocks vanish; two second-order time orders cancel, including all fermionic/Cartan decorations and coherent terms. The second-order zero holds on a regular neighborhood in the stated dressing convention.",
+      "The complete third coefficient retains raw H3, internal/folded blocks and Weyl/Berry derivatives. This endpoint uses only intermediate N<=7 exactly. Subsequent steps evaluate a nonzero entry, prove the full block covector-independent and Cartan-scalar, and determine a forced supersymmetric kernel; the remaining scalar block and actual transported matching kernel remain unknown.",
+      "The P4 principal shape Hamiltonian separates on an invariant symplectic isosceles submanifold. Explicit energy-one data give an outgoing spectator ray with positive asymptotic kinetic margin delta*=1-(1000/1089)^(1/3), compact internal motion and a gap to the entire fast complement. An open phase-space neighborhood also escapes. This is not yet the outgoing wavefront of the same matched core.",
+      "An exact full-child spectral projection inequality tests an actual outgoing coefficient using relative residuals at the internal energy. It keeps excited point states, all degeneracy and continuous child data. Open spectral weight alone is not an outgoing amplitude; no replacement by a prepared packet or absolute O(epsilon^infinity) error is permitted.",
+      "Corrected the interpretation of the existing exact multiplicity table: the original lambda9 fixed diagnostic remains; middle Spin8 labels are mixed by the actual J12 shape connection. Explicit physical intertwining vectors verify the mixing. An explicit symmetry-allowed degree-five map shows no parity/charge selection rule alone forces the P4 third coefficient to vanish; it is not claimed to equal the BFSS coefficient.",
+      "Complete selected third coefficient first evaluated at a=b=3c/2 and full xi=0, then proved xi-independent: <P+,K3 T+>=-4sqrt(2)/(3c^(7/2)); the other selected target is zero. Exact potential+Gauss, linked Clifford, rawH3/frame/Moyal, and on-crest dressing contributions are included. Complex-covector evaluation of this symbol is paid; the actual reduced transport and complete matching kernel are not.",
+      "Complete total-degree filtration proves the ENTIRE on-crest third block independent of the slow covector and scalar on the Cartan module: K3_4T=M3_fast(q) tensor I_C. Any decorated endpoint needs five charged fast factors, exhausting degree<=5. The selected nonzero coefficient therefore holds for real or complex slow covectors, before angular quantization.",
+      "The actual sixteen supercharges, transformed by the same global-first and complete-cluster dressing, have identically zero first/second T4 blocks by degree. Their third-order commutation equation proves M3_fast intertwines all sixteen leading fast charges on the crest. No polynomial degree is assigned to infinite occupation projectors.",
+      "Cl16 factorization with Sdim256 and Spin7 characters W=1+7+8,V=1+7 gives full fast source S tensor2W and target S tensorV^2. The absent target8 forces D=S tensor2*8 of dimension4096 inside the complete leading vertex kernel (source dimension8192). At the calculated isosceles crest and a small regular crest neighborhood, the observed vector block has rank2; only a2x2 scalar multiplicity matrix remains, giving dimker=4608-256rank(m1).",
+      "The forced leading kernel has the exact actual-charge projector P_D=(16/63) C_sup(6-C_sup), where C_sup is the Spin7 Casimir after subtracting the canonical charge-spin lift from the fast generator. It is C-preserved and Weyl-covariant. Actual triangle-band transport, its base derivative and Cartan/angular terms, higher vertices, other routes and same-core matching must still be tested; no all-order protected eigenstate follows."
     ],
     "executed_checks": [
-      "Independent exact review of neutral occupation parity, the full-complement gap, rank-four moment constraint, all shape Hessian coefficients and the perimeter-area inequality.",
-      "Exact determinant harmonic/radial conjugation, Spin(9)-Spin(8)-Spin(7) interlacing, stable multiplicity and Casimir polarization checked without numerical representation calculations.",
-      "Nonzero physical Weyl trial space established using the standard S3 shape representation and polynomial degrees zero, one and three; exact parent angular type retained.",
-      "Projection-recursion diagonal and off-diagonal signs checked. No physical real-energy complement resolvent or unproved limiting absorption principle is used.",
-      "Review identified and repaired the gap between finite-rank symbols and pointwise finite Hermite output by using finite-polynomial-momentum differential columns. These columns also preserve exact compact slow support.",
-      "Actual Taylor remainder stated on fast-weighted semiclassical Sobolev graphs. Each fixed order closes on finite Hermite jets, with all fast cutoff sources paid; no arbitrary-fast-state relative boundedness is asserted.",
-      "Uniform reduced shape symbols proved by fixed-plane shape trivialization and finitely many epsilon*d(rho_k)(M) words. No automatic pseudodifferential restriction theorem at a Weyl wall is assumed.",
-      "Uncut effective differential operator distinguished from the auxiliary high-momentum-cutoff operator. Their difference on localized well eigenfields is O(epsilon^infinity) in every fixed semiclassical Sobolev graph.",
-      "CAP energy rescaling, inverse lower-bound quantifiers and the precise zero-absorption support condition independently verified.",
-      "No numerical work, no eigenstate claim, no child threshold deletion, no use of scattering completeness as injectivity. Old attempt and main repository remain read-only."
+      "Original source definitions, exact support separation and full-input response constants independently checked. No real-axis parent resolvent boundary value used.",
+      "Full physical angular/quartic/Yukawa form bound and weighted IMS shell identity independently reviewed without fast truncation.",
+      "Heron/Gram crest, complete neutral fast cluster and complete second-order cancellation independently reviewed.",
+      "Reduced symplectic separation, rational allowed-shore certificate, full fast gap and open escaping tube independently reviewed.",
+      "Exact integer character calculation reproduces old multiplicity values; interpretation corrected with explicit physical branch mixing. No numerical spectral calculation.",
+      "Predissociation primary sources checked for actual state/coupling visibility and coherent-path limitations.",
+      "All files confined to the requested new cache attempt. Main and old attempts are read-only.",
+      "The exact symbolic quintic certificate was independently reproduced. A separate complete term-family audit pays static rawH3, frame, Clifford/folded and Moyal contributions. The subsequent total-degree proof pays real/complex covector independence of the symbol; high-angular operator transport and same-core matching remain separate.",
+      "Independent total-degree, Clifford/covector factorization and actual-supercharge audits confirm the forced4096-dimensional leading fast kernel, the rank refinement near the computed crest, and the explicit superspin-Casimir projector. The complete physical matching kernel remains open."
     ],
-    "next_gate": "Replace the failed full-sector polynomial CAP requirement by a framework allowing arbitrarily accurate occupied-band quasimodes. Determine exact coherent outgoing-kernel behavior beyond any fixed algebraic order, retaining complete channels and the same actual matched field; no width nonvanishing or full-rank transmission theorem is yet proved.",
-    "spectral_status": "Original #69 unresolved. The stated CAP gate is disproved, but there is no new actual SU(3) eigenvalue, empty positive interval, positive-point upper bound, or evaluation of the exact matching kernel.",
-    "analytic_only": true
+    "next_gate": "Use the actual triangle-band transport to test preservation or leakage of the explicit projector P_D(q), keeping its base derivative and full Cartan/angular coupling. Compute the remaining scalar2x2 leading block and subsequent vertices as needed; connect the same actual core data to complete hierarchical2+1 and breakup amplitudes. Leading-kernel membership is not exact nonradiation.",
+    "spectral_status": "Unresolved: no new SU(3) eigenvalue, no proven empty positive interval, no upper bound on SU(3) positive point spectrum.",
+    "analytic_only": true,
+    "exact_symbolic_arithmetic": "Integer representation coefficients and any symbolic commutator calculations are exact algebra, not numerical BFSS eigenvalue or scattering verification."
   },
   "continuation_history": [
     {
@@ -810,6 +969,35 @@
       "next_gate": "Replace the failed full-sector polynomial CAP requirement by a framework allowing arbitrarily accurate occupied-band quasimodes. Determine exact coherent outgoing-kernel behavior beyond any fixed algebraic order, retaining complete channels and the same actual matched field; no width nonvanishing or full-rank transmission theorem is yet proved.",
       "spectral_status": "Original #69 unresolved. The stated CAP gate is disproved, but there is no new actual SU(3) eigenvalue, empty positive interval, positive-point upper bound, or evaluation of the exact matching kernel.",
       "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "b8fd9229d5877bceaadcf6494bea422f1cfc321a",
+      "user_facing_review_date": "2026-11-28",
+      "report": "work/occupied-rotating-well.md",
+      "objective_priority": "Test the strongest unproved gate of the selected global absence framework before further endpoint expansion; retain the original unbounded positive-point objective.",
+      "new_derivation": [
+        "The complete residual-T2-neutral fast band with total occupation three consists exactly of (N12,N23,N31)=(1,1,1), with two charge circulations. Its entire degenerate principal eigenvalue is the triangle perimeter; in the chosen equilateral neighborhood it has a uniform gap to the full fast complement.",
+        "At full rank-four spatial angular momentum j J0, the constrained kinetic minimum is (j^2/2) tr(G^-1). Combined with the perimeter, it has a strict nondegenerate minimum in all three shape directions at G0=(2/81)I, j^2=2/243, with normalized total energy one and rho/L=2/9.",
+        "The exact Spin(9) type (k,k,0,0) yields scalar radial coefficient epsilon^2 k(k+6)/2. Exact branching and Casimir identities control the whole finite fast-band multiplicity and prove the scalar principal centrifugal term; the physical Weyl space is nonzero without discarding coherent degeneracies.",
+        "For every prescribed fixed m, finite-order differential band columns and an auxiliary full matrix well produce normalized compactly supported vectors of the actual Gauss Hamiltonian with ||(H3-E_km) Psi_km|| <= C_m L_k epsilon_k^m, epsilon_k=sqrt(6)/(27k), L_k=epsilon_k^(-2/3), E_km=L_k(1+O_m(epsilon_k)). All physical reconstruction and weighted fast graph remainders are included.",
+        "In the original scaling h=E^(-3/4), the residual is O_m(h^(2m)) and h|x| is near 2/9. If absorption vanishes on this tube, in particular for a zero-absorption core |x|<=A/h with A>2/9, no uniform fixed polynomial CAP inverse bound can hold on the full physical space. Each fixed-m family suffices to contradict any putative fixed inverse power.",
+        "This disproves the selected growing-core sufficient gate, not absence of point spectrum. The fast gap is pointwise in slow phase space, all actual open channels remain, and neither a nonzero exact eigenstate nor an empty actual matching kernel has been established."
+      ],
+      "executed_checks": [
+        "Independent exact review of neutral occupation parity, the full-complement gap, rank-four moment constraint, all shape Hessian coefficients and the perimeter-area inequality.",
+        "Exact determinant harmonic/radial conjugation, Spin(9)-Spin(8)-Spin(7) interlacing, stable multiplicity and Casimir polarization checked without numerical representation calculations.",
+        "Nonzero physical Weyl trial space established using the standard S3 shape representation and polynomial degrees zero, one and three; exact parent angular type retained.",
+        "Projection-recursion diagonal and off-diagonal signs checked. No physical real-energy complement resolvent or unproved limiting absorption principle is used.",
+        "Review identified and repaired the gap between finite-rank symbols and pointwise finite Hermite output by using finite-polynomial-momentum differential columns. These columns also preserve exact compact slow support.",
+        "Actual Taylor remainder stated on fast-weighted semiclassical Sobolev graphs. Each fixed order closes on finite Hermite jets, with all fast cutoff sources paid; no arbitrary-fast-state relative boundedness is asserted.",
+        "Uniform reduced shape symbols proved by fixed-plane shape trivialization and finitely many epsilon*d(rho_k)(M) words. No automatic pseudodifferential restriction theorem at a Weyl wall is assumed.",
+        "Uncut effective differential operator distinguished from the auxiliary high-momentum-cutoff operator. Their difference on localized well eigenfields is O(epsilon^infinity) in every fixed semiclassical Sobolev graph.",
+        "CAP energy rescaling, inverse lower-bound quantifiers and the precise zero-absorption support condition independently verified.",
+        "No numerical work, no eigenstate claim, no child threshold deletion, no use of scattering completeness as injectivity. Old attempt and main repository remain read-only."
+      ],
+      "next_gate": "Replace the failed full-sector polynomial CAP requirement by a framework allowing arbitrarily accurate occupied-band quasimodes. Determine exact coherent outgoing-kernel behavior beyond any fixed algebraic order, retaining complete channels and the same actual matched field; no width nonvanishing or full-rank transmission theorem is yet proved.",
+      "spectral_status": "Original #69 unresolved. The stated CAP gate is disproved, but there is no new actual SU(3) eigenvalue, empty positive interval, positive-point upper bound, or evaluation of the exact matching kernel.",
+      "analytic_only": true
     }
   ],
   "literature_reassessment": {
@@ -927,6 +1115,30 @@
         "url": "https://arxiv.org/abs/1309.4178",
         "read_scope": "The scalar nondegenerate potential well with vector-bundle lower-order matrix terms, and its theorem scope.",
         "relevance": "Applicability check only. The new proof uses an actual auxiliary matrix eigenproblem plus uniform elliptic localization; it does not directly apply this theorem to a general k-dependent effective pseudodifferential operator."
+      },
+      {
+        "author": "Andre Martinez; Vania Sordoni",
+        "title": "Widths of highly excited resonances in multidimensional molecular predissociation",
+        "version": "arXiv:1806.07142v2",
+        "url": "https://arxiv.org/pdf/1806.07142",
+        "read_scope": "Theorem3.4 and assumptions4–6; actual-well visibility, transverse crossing and complex-symbol ellipticity.",
+        "relevance": "Scalar two-band simple-resonance input does not establish the complete degenerate BFSS coupling or matched-field visibility."
+      },
+      {
+        "author": "Alain Grigis; Andre Martinez",
+        "title": "Resonance widths in a case of multidimensional phase space tunneling",
+        "version": "arXiv:1205.7004v1",
+        "url": "https://arxiv.org/pdf/1205.7004",
+        "read_scope": "Theorem3.1 and its actual coupling ellipticity/geometry hypotheses.",
+        "relevance": "Phase-space tunnelling lower widths require actual coupling input; no direct application to the BFSS cluster."
+      },
+      {
+        "author": "Vincent Louatron",
+        "title": "Semiclassical resonances for matrix Schrodinger operators with vanishing interactions at crossings of classical trajectories",
+        "version": "arXiv:2306.02350v2",
+        "url": "https://arxiv.org/pdf/2306.02350",
+        "read_scope": "Theorem2.4, equations(2.9)–(2.10), and the stated possible zero of the leading coefficient at quantized energies.",
+        "relevance": "Nonzero local transfer can coexist with a vanishing coherent leading width coefficient; not an exact eigenvalue claim or a forbidden-crest BFSS theorem."
       }
     ]
   }

@@ -2,6 +2,8 @@
 
 **后续判决（续于 cache b8fd922）。** [完整三占据旋转井](occupied-rotating-well.md) 已构造任意指定阶的真实物理紧准模，支撑在 \(\rho/E\approx2/9\)。当本页吸收在该井上为零——特别是接口 \(R(E)=AE\)、\(A>2/9\)——下述 (F.4) 的全扇区固定多项式上界不成立。本页的子块/current 推导保留；以 (F.4) 为必要关口的所选充分路线停止。无点谱本身并未因此被否定，原 #69 仍未解决。
 
+**实际补列的进一步结算（续于 cache aa6482b）。** [原有限高度补列](nonperturbative-kernel-audit.md) 保持主仓源、半径、高度及 admitted 列，证明其完整补响应范数趋于一；另选一个固定幂的高度不能恢复全空间小响应目标。下一路线必须允许超多项式长驻留，并判定实际泄漏是否精确为零。[完整共线屏障](rotating-well-crossing-barrier.md) 与 [正规四量子交叉](rotating-well-escape-crest.md) 分别给出同一实际齐次场的指数上界和首个可计算的正规逃逸交叉，均未声称已完成 (F.1)。
+
 **目标：** 证明某个统一的 \(E_*<\infty\) 满足
 \[
 \sigma_{\rm p}(H_3)\cap(E_*,\infty)=\varnothing.
