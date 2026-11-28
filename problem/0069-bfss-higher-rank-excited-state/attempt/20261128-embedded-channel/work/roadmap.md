@@ -1,0 +1,170 @@
+# 原命题路线重评
+
+**目标：** 判定 #69 的全秩无界正点谱断言。本 attempt 只研究 SU(3)；证明
+\[
+\exists E_*<\infty,\qquad
+\sigma_{\mathrm p}(H_3)\cap(E_*,\infty)=\varnothing
+\tag{R.1}
+\]
+就足以否定它。构造一个正本征态只算里程碑。
+
+**状态：** 本轮完成路线与新文献的重评，并实际检验了下述候选推进步骤；没有得到新的 SU(3) 谱排除或本征态。下文的主线是研究优先级判断，不是已获得的证明。此次没有把等价核公式、已有定理的参数实例或更高正则性记为原命题进展。
+
+主仓全部引用固定于 [batch 108 提交](https://github.com/ACACIA0047/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states)。其仓内推导按各自范围作为研究输入使用，保留“待独立复核”的原资格。重评根据完整路线状态与相关证明依赖进行，没有声称重新独立证明全部历史定理。文献检索截至 2026-11-27；没有检到可直接判定本题实际核心核的新定理，不等于宣称不存在这样的文献。
+
+## 已有结果的结算
+
+| 结果 | 对原命题的确切作用 | 后续处置 |
+| --- | --- | --- |
+| SU(3) 正点谱与零之间有间隙，任一有限能量顶下总点重数有限 | 排除有限能量聚点；仍容许趋于无穷的点谱 | 作为完成高能上界后收尾的输入 |
+| 所有处于自身扇区阈值以下或恰在该阈值上的 SU(3) 正点态，总重数有限 | 无界序列若存在，最终必须严格嵌入自身连续谱 | 停止阈值以下构造与结合能支线 |
+| 每个能带的完整第一行排除曲线 | 限制标签随能量的增长；不限制固定标签的高能点谱 | 保留为全标签覆盖的外层截断 |
+| 完整激发二聚体渠道、外部 Feshbach、有限边界匹配、阈值重建 | 支付渠道、定义域、补空间和匹配的实际构造 | 直接复用，不重做 |
+| 本 attempt 的完整振幅、指数衰减、首闭尾和 force 检验 | 提供实际源公式和失败机制；尚未排除一个完整正能窗 | 保存为工具，暂停提高衰减阶数 |
+| 紧核心准模、标量保守中心、局部非零转换系数 | 有局部动力学内容；尚未支付完整辐射宽度及其零点 | 不作为正点谱存在证据 |
+
+前两项分别见 [零聚集排除](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md) 和最终的 [全标签有限结合空间](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-all-label-finite-binding.md)。后者包括两种权格、两种共轭号，并分别处理普通类型与精确 superspin；两套分解不相加。
+
+完整第一行界为
+\[
+E\in[M/2,M],\quad M\ge1
+\quad\Longrightarrow\quad
+\lambda_1<96+2^{7260}(1+M)^{3/2}.
+\tag{R.2}
+\]
+来源是 [完整角动量排除](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-complete-angular-exclusion.md)。它容许固定 \(\lambda=(9,9,9,0)\) 上 \(E\to\infty\)，不能倒用为能量上界。
+
+这里的“自身阈值以上”不等于“避开全部子阈值”：一个态可以高于最低连续谱阈值，同时恰好位于更高激发二聚体阈值。最终证明仍须包含后一种情况。
+
+## 新文献的实际作用
+
+| 原始文献 | 核查的精确内容 | 是否补上本题缺口 |
+| --- | --- | --- |
+| Mai Qi, *The Matrix in Pieces: Complete BFSS Scattering at Finite Rank*, [2611.31649v1](https://arxiv.org/html/2611.31649v1#S3.SS2) | Thm 3.1 的波算子范围是 \(\mathcal H_{\rm ac}\)，式 (3.4) 明确保留 \(P_{\rm pp}\)；完整原子渠道含正能子束缚态 | 可作为完整渠道输入；不是父本征核单射定理 |
+| Kabir Bajaj–Henry W. Lin, *Solving the SU(2) BFSS model*, [2611.14512v1](https://arxiv.org/html/2611.14512v1) | §4.1 的保护依赖 SU(2)；正文指出 SU(3) 三单粒渠道已包含有关 superspin \(\mathbf{84},\mathbf{128}\) | 不能把 SU(2) 正态保护搬到 SU(3) |
+| Alexander Michel–Jaroslav Scheinpflug–Xi Yin, *99.9…% of the SU(2) BFSS ground state*, [2611.09837v1](https://arxiv.org/html/2611.09837v1) | Appendix B 为辅助算子 \(H_{\rm aux}=\frac1{16}\sum_\alpha Q_\alpha R^2Q_\alpha\) 的 gap 与基态保真度证书 | 共享零空间不等于共享正谱；不给 \(H_3\) 正谱上界 |
+| Sergio Sanjurjo–Themistocles Zikopoulos, *Bound States of Two D0-Branes and the Three-Graviton Coupling*, [2611.17325v2](https://arxiv.org/html/2611.17325v2) | §IV 的激发态保护仍属于 SU(2)；三引力子尾归一化不等于正能父态的全部二聚体跃迁矩阵 | 没有实际 SU(3) 核判定 |
+| Toshimitsu Takaesu–Tamotsu Teruya, *Non-Perturbative Analysis of Resonances by a Contraction Mapping on Complex Domains*, [2611.30425v1](https://arxiv.org/pdf/2611.30425) | Prop. 1.1 的正点谱排除要求 A.4：指定耦合向量的壳上密度在所有正能处严格正；Thm 1.3 另加解析与小耦合条件 | 把严格辐射正性列为假设，没有证明实际 BFSS 源满足它 |
+
+Qi 的严格非阈值 LAP 还须避开父点谱，或先作真实点投影扣除。只避开渠道阈值，不足以把其完整父 resolvent 边界值直接用于待判的本征能量。本 attempt 已有的实际外部 Dirichlet 边界值可继续在其证明空间内使用。
+
+新 Friedrichs–Lee 论文值得核查的细节是：它的整性条件不蕴含 A.4。在其 §4.2、式 (26) 的实际例子中，
+\[
+S=|k|,\qquad g(k)=|k|u(|k|^2),\qquad
+\rho_g^S(\lambda)=|\mathbb S^{d-1}|\lambda^{d+1}|u(\lambda^2)|^2.
+\tag{R.3}
+\]
+作者另选 \(u(x)=e^{-ax}\) 才有处处严格正性；同一整函数类别的
+\(u(x)=(x-\lambda_0^2)e^{-ax}\) 在正能 \(\lambda_0\) 精确为零。
+因此“源解析”“力为多项式”“耦合非零”均不能支付实际核心壳上的正性。这是定理适用性检查，不另开模型构造支线。
+
+## 路线选择
+
+**优先攻 SU(3) 高能实际匹配的辐射非退化。** 这个优先级来自量词和未支付项：只需一个秩的高能排除；构造方向则没有新秩的真态，之后还须建立无界序列和所有秩。它不是已经有成功概率保证的方案。
+
+既有精确关系
+\[
+\ker(H_{3,\lambda,\chi}-E)
+\cong\ker A_{\lambda,\chi}(E)\cap\ker T_{\lambda,\chi}(E)
+\tag{R.4}
+\]
+仍是目标的定位式，不是本轮结果。真正要计算的是满足同一核心保守匹配的场经过整个核心与外部后的完整辐射；不能只计算任意源的辐射，不能从 conormal 非零推壳上非零。
+
+当前固定的 \((9,9,9,0),C+,\mathrm{even}\) 与第一对允许阈值间的区间保留为方法检验。只完成这个区间不能决定 (R.1)，更不能继续无限地逐窗积累而没有高能机制。
+
+### 路线图
+
+| 阶段 | 必须完成的工作 | 可验收结果 | 停止条件 |
+| --- | --- | --- | --- |
+| 核心传输 | 对完整实际保守候选空间，计算或严格估计核心到全部开放渠道的相干映射；所有残余低边界坐标、闭子态、简并和补空间均保留 | 一个新的完整能窗／扇区族无点谱；或一个满足全部匹配的非零态 | 只有未知矩阵的改名、满行秩、任意源辐射或更快尾衰减时，不记进展并停止该支线 |
+| 高能覆盖 | 将已验证机制用于 \(E\in[M/2,M]\)，同时保留增长的激发子窗和 (R.2) 内全部标签 | 至少一个确切的高能候选族被整体排除，并说明未覆盖部分 | 单个准备 packet、单个 Cartan aperture 或固定有限子窗不能作为覆盖 |
+| 阈值接合 | 对更高子阈值及趋近它们的父候选保持实际匹配，处理零中心动量块 | 没有留下可承载无界序列的阈值例外 | 不用避阈值 LAP、散射完备性或形式上的超荷可逆性替代这一关 |
+| 全局收尾 | 取得所有剩余标签与能量共用的有限 \(E_*\) | (R.1)，继而以有限顶下点重数有限完成 #69 的否定 | 每个固定标签各有上界、却没有全标签共同上界，仍未完成 |
+
+第一阶段尚未完成。其真正未求值部分是低边界核心传输／相干自能，而不是高子能量窗口或外部权重。优先检查必须作用于这部分的 BFSS 特殊机制；目前没有一个已知符号估计可直接关闭它。
+
+完整有限高度路线保留为备选。它的优势是直接覆盖所有阈值与标签；问题是当前要求的固定多项式高度上界比没有点谱更强，且没有完整核心驻留估计。除非新工作直接控制其完整补列，否则暂停继续优化已准备的 Cartan 子空间。
+
+正态构造路线暂不优先。只有出现实际非零共同核，才重新评估构造方向；仅得到共振或更精确准模不满足这一触发条件。
+
+## 本轮已经执行的推进检查
+
+### 增长子窗：发现已完成，停止重做
+
+最初候选步骤是用全正点带的多项式图范数和双窗缓冲，统一激发二聚体渠道。逐项回查后确认这不是新缺口：
+
+- [SU(2) point band energy budget](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md)，batch 049，已给全部正点态的每个固定空间矩、多项式点数和完整相干点带界。
+- [Growing child window word bound](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-child-window-word-bound.md)，batch 047，已在完整 \(\mu_2>2\) 子空间支付任意固定坐标／微分词，且没有重数或能级间距损失。
+- [Growing energy smooth elimination](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-energy-smooth-elimination.md) 已设计 \(\Lambda\ge E+4\delta\) 的缓冲，保留全部窗口、实际快补空间、回注和能量导数。选 \(\Lambda=2M,\delta=M/4,E\le M\) 只是已有定理的参数选择。
+
+故没有另写增长窗定理。低行含连续子谱时，固定窗响应的连续谱 LAP 常数仍不能由点态高矩推得；这也没有被上述检查悄然消除。
+
+### 超荷捷径：阈值速度仍退化
+
+实际全渠道超荷 intertwiner 与其在真正共同核上的冗余已经在 [supersymmetric radiation matrix](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/supersymmetric-radiation-matrix.md) 支付。
+
+本轮进一步检验“选正超荷支，能否消除激发阈值的速度退化”。先完成整个正能超多重态，不能把单个 \(Q_\alpha\) 错当成保持固定普通类型。对一个完整二聚体能量 \(e\) 和真实开放动量 \(k\ge0\)，取
+\[
+\mathsf Q=q_\alpha(e)+k\beta_\alpha,\qquad
+q_\alpha(e)^2=e,\quad
+\beta_\alpha^2=\tfrac12,\quad
+\{q_\alpha(e),\beta_\alpha\}=0,\quad
+E=e+\tfrac{k^2}{2}.
+\tag{R.5}
+\]
+\(\beta_\alpha\) 是完整中心 Clifford 径向系数，保留所有子态简并。
+令 \(P_s=(I+s\mathsf Q/\sqrt E)/2\)，\(s=\pm1\)。
+由 \(\{\mathsf Q,\beta_\alpha\}=kI\)，左右压缩立即得到
+\[
+2s\sqrt E\,P_s\beta_\alpha P_s=kP_s,
+\qquad
+\boxed{P_s\beta_\alpha P_s=\frac{s k}{2\sqrt E}P_s.}
+\tag{R.6}
+\]
+故即使 \(e=E>0\) 时 \(\mathsf Q\) 可逆，同支径向流仍精确为零。超荷不改变子能量，不能把该阈值块自动送入较低阈值的开放块。这个检查否定了所提的速度捷径；它没有判断其他开放幅，也没有增加实际核心核约束。
+
+### 完整有限高度：精度门槛，不能凭准模宣布成败
+
+主仓批次 108 尚未控制的两列是
+\[
+\zeta R_H(z)(U-W_{\rm C}T)U^*,
+\qquad
+\zeta R_H(z)\mathcal C_{\rm weak}(1-UU^*).
+\tag{R.7}
+\]
+来源为 [admitted radiation response](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md)。第二列含未覆盖核心和二聚体，不能由完整 Cartan 波算子的存在删除。当前准备的 Cartan 空间不覆盖普通 \(\lambda_3>4\) 的渠道。
+
+为判断量子陷获是否已否定这一备选路线，取真实紧支撑单位矢量 \(u_E\)，使核心 cutoff \(\chi_Eu_E=u_E\)，记
+\(\delta_E=\|(H_3-E)u_E\|\)。对其谱测度使用 \(x\mapsto\zeta^2/(x+\zeta^2)\) 的凸性，得到
+\[
+\left\|\zeta(H_3-E-i\zeta)^{-1}\chi_E\right\|^2
+\ge\frac{\zeta^2}{\delta_E^2+\zeta^2}.
+\tag{R.8}
+\]
+这是主仓 [core resolvent floor](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-core-resolvent-floor.md) 的已有谱测度论证，此处只代入当前活动尺度：
+\[
+\zeta\asymp E^{-9/2},\qquad \kappa\asymp E^{-4}.
+\]
+要用准模阻断低于 \(\kappa\) 的范数目标，需要
+\[
+\delta_E\lesssim E^{-5/2},
+\tag{R.9}
+\]
+临界阶还要比较真实常数；\(O(E^{-L})\)、\(L>5/2\) 足够。现有 \(O(1)\) 原能量残差不够，无速率 \(o(1)\) 也不够。
+按 \(h=E^{-3/4}\) 换算，要求的缩放残差约为 \(h^{14/3}\)，远小于现有 \(h^{4/3}\)。
+因此没有宣称该有限高度路线已被准模推翻，也没有宣称已有全响应上界。
+
+### 紧核心正常形：边界域不能省略
+
+还检验了“先证完整四次正常形的最小域无实核，就能排除 breathing 浓缩”这一候选步骤。主仓已证明完整正常形存在无限 deficiency，并有最小 graph 域局部紧性；它没有证明最小域的实核为空。见 [maximal domain](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/quartic-escape-maximal-domain.md) 与 [graph local compactness](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/quartic-graph-local-compactness.md)。有关明确 sector 的结论不自动推广到当前 \(\lambda_9,C+\)。
+
+更重要的是，从实际父本征列得到的局部正常形极限，先满足最大域分布方程。物理无穷远的零辐射不等于正常坐标无穷远的全部边界配对为零：在 \(Q=h^{1/3}y\) 下，\(y\to\infty\) 可以仍有 \(Q\to0\)，属于原紧核心内部。实际核心的出去和返回必须共同决定这个边界关系。故没有另开脱离实际匹配的最小域谱研究，并把它宣称为父态排除。
+
+## 当前未解决项
+
+本轮没有找到一个尚未支付、又可直接闭合实际核心核的简单引理。增长窗、高矩、缓冲消元已完成；超荷、辅助 gap、普通正交换子及准模精度都没有代替核心传输。
+
+下一轮若仍沿本主线推进，新增推导必须直接作用于完整实际保守候选及其相干核心传输，并说明得到的估计排除了哪一族真实候选。若暂时做不到，应报告这一数学障碍；不把进一步等价有限化或工具升级列为原命题增量。
+
+本轮的交付是这份有据的路线选择、已执行的适用性检查与停止决策。#69 仍未解决；没有新增 SU(3) 正本征态、无点谱能窗或正点谱上界。全程未运行数值计算，旧尝试与主仓保持只读。
+
