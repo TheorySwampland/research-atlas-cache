@@ -59,7 +59,13 @@
     "Full patch Hamiltonian sources, proper-kernel tails and output momentum graphs are paid on the SAME actual candidate. T is only a child taper; center caps do not destroy the existing finite Gram's invertibility.",
     "The complete fifth-order off-window source J U* T a(1-Pi)M Pi N is retained. Its direct old-retained feedback has six L2 weights; its complete old-complement return has six form-dual weights, including all degeneracies and coherence.",
     "Exact same-field equation (K_nf-E)f=s_nf with ||s_nf||_(Y_(b+6)) <= C_pol(||f||_(X_b)+literal collar seminorm). The coordinate transport uses only C_E^(-1) on Y, with no unproved L2 upgrade or resolvent boundary value.",
-    "Re-filtering the SAME f after its source proof gives the high remainder H2_(b+7/4), legal Dirichlet weak-current pairing, and T_C[f]+c(E-E_*)<f,af> <= C_coll S^2 with fixed E_* and polynomial onset. The same candidate's core injection remains; no actual joint-kernel exclusion follows."
+    "Re-filtering the SAME f after its source proof gives the high remainder H2_(b+7/4), legal Dirichlet weak-current pairing, and T_C[f]+c(E-E_*)<f,af> <= C_coll S^2 with fixed E_* and polynomial onset. The same candidate's core injection remains; no actual joint-kernel exclusion follows.",
+    "A common Weyl-invariant degree-two Cartan radius has exact outer-only binary plateaus and a regular total-radius branch. A single sum of all three r_a^(-7/2)s_a^(-7/2) Hardy weights pays the complete signed bi-Laplacian, incompatible-frame terms, and a specified slow logarithmic kinetic IMS, while retaining a fixed Hessian kinetic fraction.",
+    "The exact compatible degree-two Hardy remainder is c/r^2[(49/4)(A+q/t^2)-(1+t^2)^2(D^2X+2DX)/(4t^2)]; the ramp bound D^2X+2DX<=46q and a separately paid flat start prove strict positivity without dividing by normal curvature.",
+    "Homogeneity gives grad Phi=(Hess Phi)z, so a fixed-window actual bulk charge residual R^(-5/2)n_R has a Young remainder C_(epsilon,I) R^(-3)n_R^2 after spending retained Hessian kinetic and Hardy terms. The actual weighted graph/source return is NOT inferred from the unweighted square sum.",
+    "Inside the SAME growing physical core and original fixed lambda9 sector, exact compact annular physical dimer packets satisfy ||(H3-E)u||<=C sqrt(E)/R for every sufficiently large E and R>=cE. Consequently the scaled CAP inverse, if it exists, is at least c R_h/h; linear R(E) already requires loss at least h^(-2).",
+    "For the principal SU(3) rotating core, the full fixed-angular-momentum quartic variation is (3/2)tr(G_0-2b_0)^2+(1/4)(g+4tr b)^2. The allowed second-order relaxation b=G/2-gI/4 cancels it in ALL seven radial spin-three zero directions.",
+    "An exact unit-modulus edge-phase family gives all-order flat SU(3) relative equilibria at the same full momentum and energy. A separate exact constrained path has energy change -96x^3(1-4x)/[(1-2x)(1+4x)], x=b^2 in (0,1/8), proving that the principal rotator is not a constrained local energy minimum. No dynamical instability or quantum eigenstate conclusion is inferred."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -79,7 +85,10 @@
     "Actual Cartesian PM derivative ladder and termwise physical extraction mechanism; the new result is its interpolation with the old actual 5/2-weight Feshbach equation.",
     "Joint through-five coefficient inventory and complete child word bounds; the new finite-point source estimate uses those actual word classifications without any ground-tail extrapolation.",
     "Exact Schur algebra is retained as a coordinate-transport identity; it is not itself counted as a new spectral conclusion.",
-    "The existing globally buffered moving-scale fast graph and its exact positive operator Gram; the new construction keeps these and changes only the complete-column coordinate transport."
+    "The existing globally buffered moving-scale fast graph and its exact positive operator Gram; the new construction keeps these and changes only the complete-column coordinate transport.",
+    "The degree-five convex normal-radius floor supplies a profile construction; its original positivity does not by itself imply the new degree-two Hardy estimate.",
+    "The principal SU(3) linear rotating spectrum and positive frozen-path quartic are inherited. The new result includes stable-direction relaxation, an exact flat family and an exact sixth-order constrained energy descent.",
+    "Finite-window actual charge graph bounds and the full Green/Feshbach identities are inherited. Identifying the exact returned test is bookkeeping for the unresolved original matching problem, not a new exclusion theorem."
   ],
   "paper": {
     "author": "Mai Qi",
@@ -408,15 +417,15 @@
       "title": "rotating-orbit-stability.md",
       "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/rotating-orbit-stability.md",
       "git_blob_sha": "868b37a7c61578303564cefb68c1fc446054afc4",
-      "role": "Full constrained principal SU(3) rotator retains genuine zero-frequency Jordan blocks; no all-order quantum quasimode follows.",
-      "read_scope": "Analytical result and exact constrained spectrum; numerical pilot not executed"
+      "role": "Full constrained principal SU(3) rotator retains genuine zero-frequency Jordan blocks; no all-order quantum quasimode follows.；本次用其完整约束约定检验冻结四阶项，完成二阶松弛与精确六阶路径",
+      "read_scope": "Full analytical rotating-frame equations, principal symplectic slice, exact Gauss/full momentum paths, frozen quartic and scope. Existing numerical pilot was not rerun or used as a premise."
     },
     {
       "title": "su3-coupled-escape.md",
       "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-coupled-escape.md",
       "git_blob_sha": "d85cfdeb801886285da00830342f3266d4ff94d8",
-      "role": "Actual same-field overlap matching, inner complement, common current and full Hamiltonian partition remainder; fixed-window eigenstate identity is not a new inhomogeneous global estimate.",
-      "read_scope": "Result and equations (1)-(25)"
+      "role": "Actual same-field overlap matching, inner complement, common current and full Hamiltonian partition remainder; fixed-window eigenstate identity is not a new inhomogeneous global estimate.；本次核查同一场 charge 源、真实 neck 提取和完整 Hamiltonian partition 的适用边界",
+      "read_scope": "Full proof revisited, especially (3)-(12) and (22)-(25); bounded-window source constants kept energy dependent, and old conic commutation not copied to the new generator."
     },
     {
       "title": "physical-eigenstate-momentum-tail.md",
@@ -459,6 +468,27 @@
       "git_blob_sha": "914e7fdb6f99bc4a76bbbca4ceda59db3d840d3f",
       "role": "旧 covariant 与新 quadratic fast 线的区别及 commuting-tuple 二阶消失；支付完整 capped chart 比较中的 O(K^2/m^2) 项",
       "read_scope": "Separated vacuum and finite oscillator graph bounds; Banach-valued commutator-ideal argument and phase matching."
+    },
+    {
+      "title": "convex-normal-radius-floor.md",
+      "git_blob_sha": "8186a48f9d5d085900e2282e4324e93b0dc0f5ca",
+      "role": "慢 normal-radius floor 的实际 profile 与全阶平台匹配；本次重新证明二次齐次 Hardy 余量",
+      "read_scope": "Full profile and derivative construction (5)-(14); original degree-five composition, mixed and incompatible-weight budgets distinguished from the new degree-two proof.",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/convex-normal-radius-floor.md"
+    },
+    {
+      "title": "graf-current-switching-obstruction.md",
+      "git_blob_sha": "9665781661d0330658bf9593b60ea27624af829c",
+      "role": "凸性不足以给 current 正号；完整 signed bi-Laplacian 与 switching 障碍",
+      "read_scope": "Current identity, convex switching construction, negative-switch mechanism, exact angular condition, and narrow interpolation limitation.",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/graf-current-switching-obstruction.md"
+    },
+    {
+      "title": "complete-child-signed-partition-current.md",
+      "git_blob_sha": "bc1d00c41747de165c17cb36b92b1f221c7e8041",
+      "role": "完整 signed partition 的投影次序及同一物理响应条件；仅使用代数要求，不转用其他 rank 的分析结论",
+      "read_scope": "Complete common principal and ordered cutoff identities (1)-(7); common-response mismatch identities (33)-(34), with regular-response limitations.",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/complete-child-signed-partition-current.md"
     }
   ],
   "workflow": {
@@ -467,27 +497,30 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "db2cf9611793eddbf604a083ba95289ca07c8e3f",
+    "parent_cache_commit": "9e7875b36ec15fe050f4003d8a39dce2a9269605",
     "user_facing_review_date": "2026-11-27",
-    "report": "work/actual-frame-transfer.md",
-    "objective_priority": "Complete the actual same-candidate fifth-order end transport so the full-child positive current can be used on the original matching field; then return to the core and cross-cluster kernel obstruction.",
+    "report": "work/joint-current.md",
+    "core_report": "work/core-response.md",
+    "objective_priority": "Pay the concrete signed common-current obstruction and test the SAME growing-core gate; retain the actual matching field, all channels and complete returns.",
     "new_derivation": [
-      "Complete-column capped chart comparison with 5/4-weight gain and strict physical inner buffers; old physical decomposition retained.",
-      "Full high-frequency patch sources and the complete fifth-order excited-child off-window return have a six-weight form-dual budget on the actual field.",
-      "Exact nonisometric coordinate Feshbach transport closes the actual normal-form equation without a new auxiliary Gram or a new complementary gap.",
-      "Legal H^-1 current pairing and exact weighted energy yield a sourced binary-end estimate with fixed energy threshold; literal same-core injection remains."
+      "Strict degree-two common Cartan current with all incompatible Hardy weights, the full signed quantum term, a specified logarithmic kinetic IMS and retained Hessian kinetic.",
+      "A source-current Young improvement compatible with the degenerate binary Hessian; remaining weighted actual graph return is explicitly unpaid.",
+      "Fixed-sector exact compact physical dimer packets yield a growing-core CAP floor R_h/h at all sufficiently large energies, requiring at least h^-2 at a linear physical interface.",
+      "Full fixed-momentum quartic relaxation cancels the frozen restoring term in all seven principal SU(3) radial zero modes.",
+      "An exact flat edge-phase rotating family and an exact same-Gauss/same-full-momentum sixth-order decreasing-energy path."
     ],
     "executed_checks": [
-      "The new true-normal column is isometric in the larger physical chart before restriction; only its buffered patch enters the OLD Dirichlet exterior. The old unstandardized coefficient identification is used throughout.",
-      "The existing finite Gram contains only child tapering, not an input center high-pass deletion. Center caps remain internal to bounded graph/generator realization and the outer complete-column patch.",
-      "Actual physical charge estimates pay V_0:X -> physical form domain; V_0:Y -> physical form dual follows through I_0S+G. Adjoint X estimates pay S-I on Y.",
-      "The full Delta_5 output is retained, a stays inside the nonlocal graph/flow, and the direct old-retained projection uses capped complete-column comparison plus the explicit output PM bound.",
-      "The new source budget is proved before re-filtering f for current absorption. Neither C_E^(-1) nor the full returned source is asserted L2-bounded.",
-      "The fixed E_* is obtained by absorbing a fixed multiple of <a>, not by selecting an onset that depends on (E-E_*)^(-1). Radial half-density and nine-dimensional weighted kinetic identities are distinguished.",
-      "No homogeneous parent equation is used to discard its localized core source. All excited dimers, degeneracies, cross-energy terms, high child and fast feedback remain."
+      "The scalar profile parameter order has uniform constants: L for slow derivative/IMS, delta for incompatible Jacobi weights, eta for the flat start. No normal Hessian inverse is used.",
+      "The new generator does not commute with a conic partition: [A_Phi,theta]=-ic(q-A)Dtheta is retained through the complete signed Hamiltonian identity.",
+      "The actual core test is D_E^* C_E^{-*} A f, with the entire old complementary return. Same-trace Green cancellation does not give a sign for the interior weighted response.",
+      "The localized absorbing core inverse exists at each finite interface by Fredholm and physical Cauchy uniqueness. A hypothetical original eigenfield forces the exact local lower bound m_c/(sigma <Psi,W_R Psi>); this is a diagnostic, not an exclusion result.",
+      "Trial-packet exact Gram and normal-form flows have double-sided compact buffers, so the physical vector lies strictly inside W_h=0; complete a M P_e0 output remains in the residual.",
+      "The principal rotating path is classical and has nonzero scaled angular momentum. Fixed lambda9 compact semiclassical measures instead have zero spatial momentum map; these scopes are not interchanged.",
+      "Exact constrained energy descent rejects a local energy minimum but is not promoted to Lyapunov instability, a quantum quasimode, or a CAP upper bound.",
+      "No numerical calculations, unchanged old attempt and read-only main repository."
     ],
-    "next_gate": "Use the paid actual binary current in a same-interface joint physical cluster current and control the growing-core return on the original conservative matching kernel. Do not spend the next iteration merely increasing remote remainder order.",
-    "spectral_status": "No new SU(3) eigenstate, excluded positive interval, or uniform positive-point upper bound. The same-field actual normal-form/source/current transport gate is closed in the diagnostic sector; core injection, cross-cluster assembly and all-label high-energy coverage remain unresolved.",
+    "next_gate": "Match the actual returned weak tests on a common physical neck and bound the weighted complete graph/source return, including continuous-child coherence. Then connect to a CAP upper bound on the SAME growing interface, paying its R_h/h flight scale and occupied layer. The core joint kernel remains the target.",
+    "spectral_status": "No new SU(3) eigenstate, empty positive interval, or uniform positive-point upper bound. Signed scalar overlap terms are paid; actual physical synthesis and the growing-core upper bound are still unresolved.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -607,6 +640,33 @@
       ],
       "next_gate": "Use the paid actual binary current in a same-interface joint physical cluster current and control the growing-core return on the original conservative matching kernel. Do not spend the next iteration merely increasing remote remainder order.",
       "spectral_status": "No new SU(3) eigenstate, excluded positive interval, or uniform positive-point upper bound. The same-field actual normal-form/source/current transport gate is closed in the diagnostic sector; core injection, cross-cluster assembly and all-label high-energy coverage remain unresolved.",
+      "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "9e7875b36ec15fe050f4003d8a39dce2a9269605",
+      "user_facing_review_date": "2026-11-27",
+      "report": "work/joint-current.md",
+      "core_report": "work/core-response.md",
+      "objective_priority": "Pay the concrete signed common-current obstruction and test the SAME growing-core gate; retain the actual matching field, all channels and complete returns.",
+      "new_derivation": [
+        "Strict degree-two common Cartan current with all incompatible Hardy weights, the full signed quantum term, a specified logarithmic kinetic IMS and retained Hessian kinetic.",
+        "A source-current Young improvement compatible with the degenerate binary Hessian; remaining weighted actual graph return is explicitly unpaid.",
+        "Fixed-sector exact compact physical dimer packets yield a growing-core CAP floor R_h/h at all sufficiently large energies, requiring at least h^-2 at a linear physical interface.",
+        "Full fixed-momentum quartic relaxation cancels the frozen restoring term in all seven principal SU(3) radial zero modes.",
+        "An exact flat edge-phase rotating family and an exact same-Gauss/same-full-momentum sixth-order decreasing-energy path."
+      ],
+      "executed_checks": [
+        "The scalar profile parameter order has uniform constants: L for slow derivative/IMS, delta for incompatible Jacobi weights, eta for the flat start. No normal Hessian inverse is used.",
+        "The new generator does not commute with a conic partition: [A_Phi,theta]=-ic(q-A)Dtheta is retained through the complete signed Hamiltonian identity.",
+        "The actual core test is D_E^* C_E^{-*} A f, with the entire old complementary return. Same-trace Green cancellation does not give a sign for the interior weighted response.",
+        "The localized absorbing core inverse exists at each finite interface by Fredholm and physical Cauchy uniqueness. A hypothetical original eigenfield forces the exact local lower bound m_c/(sigma <Psi,W_R Psi>); this is a diagnostic, not an exclusion result.",
+        "Trial-packet exact Gram and normal-form flows have double-sided compact buffers, so the physical vector lies strictly inside W_h=0; complete a M P_e0 output remains in the residual.",
+        "The principal rotating path is classical and has nonzero scaled angular momentum. Fixed lambda9 compact semiclassical measures instead have zero spatial momentum map; these scopes are not interchanged.",
+        "Exact constrained energy descent rejects a local energy minimum but is not promoted to Lyapunov instability, a quantum quasimode, or a CAP upper bound.",
+        "No numerical calculations, unchanged old attempt and read-only main repository."
+      ],
+      "next_gate": "Match the actual returned weak tests on a common physical neck and bound the weighted complete graph/source return, including continuous-child coherence. Then connect to a CAP upper bound on the SAME growing interface, paying its R_h/h flight scale and occupied layer. The core joint kernel remains the target.",
+      "spectral_status": "No new SU(3) eigenstate, empty positive interval, or uniform positive-point upper bound. Signed scalar overlap terms are paid; actual physical synthesis and the growing-core upper bound are still unresolved.",
       "analytic_only": true
     }
   ],
