@@ -31,13 +31,20 @@
     "Exact complete closed-source reinjection O(R^(-5/2)) and open-closed-open feedback O(R^(-4)) operator bounds.",
     "Convergent all-order outgoing-amplitude expansion on the SAME actual matching source, with quantitative remainder.",
     "Explicit unresolved restriction to the actual Hermitian matching kernel, including all coherent terms.",
-    "Outgoing Gram invariance under interface motion in the original fixed core norm."
+    "Outgoing Gram invariance under interface motion in the original fixed core norm.",
+    "Actual all-channel radiation-free exterior fields have a positive exponential physical L2 moment on the fixed threshold-free window.",
+    "Unit radial cell interpolation gives ||V_E||_(X_gamma^0 -> Y_gamma) <= C R^(-5(1-theta)/2), gamma < a theta; no inference from polynomial moments alone.",
+    "A mixed terminal-open / Dirichlet-closed inverse with a full-trace subtraction defines the exact finite core trace matrix Z_E.",
+    "Exact same-core factorization T_E = -S_E Z_E, with S_0 = -diag(sqrt(k_a/2)/h_a^+(R)) and ||S_E-S_0|| <= C R^(-3/2); S_E is invertible.",
+    "The remaining actual kernel is ker A_E intersect ker Z_E; no positive lower bound on Z_E restricted to ker A_E has been obtained."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
     "Exact Fano response and conservative overlap obstruction.",
     "Surjectivity/full row rank of exterior radiation.",
-    "Complex-strip physical exterior resolvent construction."
+    "Complex-strip physical exterior resolvent construction.",
+    "Actual complementary Combes-Thomas bound, exponential separated-support reconstruction, and polynomial Feshbach form estimate.",
+    "All-order polynomial/Schwartz decay; these source results explicitly do not supply the new positive exponential moment."
   ],
   "paper": {
     "author": "Mai Qi",
@@ -165,12 +172,34 @@
       "git_blob_sha": "ae6ff8f34b91172b545127a5ac21410d59e36dbf",
       "role": "完整父 resolvent 的真实本征投影不可删除",
       "read_scope": "result and independent audit"
+    },
+    {
+      "title": "all-order-channel-division.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/all-order-channel-division.md",
+      "git_blob_sha": "8fbb75a4d46182629335dffa5c44d746df64e06d",
+      "role": "既有逐阶多项式权重的准确范围；明确没有指数矩结论",
+      "read_scope": "full"
+    },
+    {
+      "title": "threshold-channel-decay.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/threshold-channel-decay.md",
+      "git_blob_sha": "1c21fef235ef0b29f481a5023e8283b13764af60",
+      "role": "阈值有限矩与非阈值 Schwartz 衰减的既有范围",
+      "read_scope": "result, nonthreshold Schwartz scope and decay conclusion"
     }
   ],
   "workflow": {
     "root_agents_blob_sha": "4988618fc35eaa10ddea9bacb0cd24656103311a",
     "problem_attempt_blob_sha": "1f04e37a6b4b98c53f55f6ff5ea5a4bd692266ca",
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
+  },
+  "continuation": {
+    "parent_cache_commit": "9f6e40e0da06839047772ef17c390f9f57ffc839",
+    "date": "2026-11-28",
+    "new_derivation": "work/exponential-field.md",
+    "core_and_source": "The same exact augmented matching coordinates and physical collar source, with complete complementary reinjection.",
+    "spectral_status": "The actual common kernel is still undecided; the exponential trace test is equivalent to the previous complete radiation test.",
+    "analytic_only": true
   }
 }
 
