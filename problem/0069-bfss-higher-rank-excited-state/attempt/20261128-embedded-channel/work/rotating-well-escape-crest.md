@@ -797,6 +797,8 @@ Consequently \(\mathcal S\otimes\mathbf8\) contains four even \(H\)-singlets in 
 
 ### Transport scope
 
+**Subsequent calculation.** The explicit projector (C.72) has now been tested in the complete actual first transport: see [the covariant defect](dark-band-transport.md). The actual rotating well orbit retains a physically admitted nonzero parallel dark subspace, whereas [actual anisotropic shape trajectories](shape-transport-kernel.md) with sufficiently small nonzero radial velocity have no physical leading amplitude that stays in this compulsory subspace throughout a local interval. The latter uses a complete dynamical jet, quaternionic reflection closure and the retained charge-module representation. It is not a determination of the remaining scalar block in (C.70), a complex forbidden passage, or the full matching kernel. The following paragraph records the starting scope of this continuation.
+
 Equations (C.69) and (C.72) decide a nontrivial part of the full **leading local vertex kernel**. They do not construct an exact nonradiating core field. The next calculation is specifically whether the actual triangle-band transport preserves this \(P_{\mathcal D}(q)\), including its base derivative, the full Cartan coupling, and the actual angular dynamics. Higher canonical coefficients and other outgoing routes also remain. The same matched core data must be tested against those operators. Treating \(\mathcal D\) as an invariant physical channel without proving that statement would recreate the gap this calculation is intended to expose.
 
 ## Scope and next coefficient

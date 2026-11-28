@@ -6,9 +6,64 @@
 
 **状态：未解决。** 没有建立新的 SU(3) 正能本征态，没有排除一个完整正能区间，也没有证明 SU(3) 正点谱有上界。
 
-**一句话结论：** 原有限高度补列小响应要求已被直接否决；正规四量子交叉的完整前三阶结构已经推进到核判定：前两阶为零，第三阶既有明确非零块，也有超对称强制的非零核。这个局部核尚未识别为实际共同出射核。
+**一句话结论：** 实际第一运输的共同核已推进到可区分的判决：精确旋转轨道保留物理暗态，但保持角动量的实际非零形状运动使强制暗核在物理领先振幅上为空。这个局部运输结论尚未转化为同一匹配核心的全出射核判定。
 
-## 本次原补列判决与正规交叉
+## 本次实际运输与形状核判决
+
+续于 cache `cd7db1a7b032da853164c376972aba8dc3d50ebb`。本次沿已给出的规范强制投影 $P_{\mathcal D}$ 继续计算，未另选测试源。主要证明在 [实际形状运输核](work/shape-transport-kernel.md)，其动力学和表示论输入分别为 [形状导数证书](work/shape-transport-jet.md) 与 [完整核表示](work/shape-kernel-representation.md)。
+
+**全部第一运输已约化为实际 Clifford 方程。** 从内禀形式及实际根超荷直接求得
+\[
+H_{1,T}=\mathcal B_T\cdot\xi
+-\frac{i\sigma}{2}\sum_r\frac{(\alpha_r\cdot\theta_C)^tQ_{r,\sigma}}{r}.
+\]
+全部快与 Cartan 因子构成 $\mathrm{Cl}_{56}$；根联络、Cartan 旋转及带内 Yukawa 都是其实际二次生成元。剩余八平面的 Cartan 系数有精确 Gram
+\[
+\beta^2=\frac{a^2+b^2+c^2}{2abc}>0.
+\]
+计入 $P_{\mathcal D}$ 的基底导数和任意真实角运动后，离核分量仍是八个等强度 Clifford 双线性的完整相干和。其 $128$ 维活动暗半块的核为 $35$ 维、秩为 $93$；复速度的全迷向特例也已处理，代数秩保持，正性不被延用。因而“整个暗丛不保持”仍不能推出“没有实际平行暗态”。完整源及该核的推导见 [源项](work/dark-transport-source.md)、[Clifford 核](work/dark-clifford-transport.md) 和 [协变运输](work/dark-band-transport.md)。
+
+**精确旋转轨道确实保留物理暗态。** 对原高角动量井的实际 rank-four 等边相对平衡，把快态和完整 Cartan 空间的共转项全部计入。单位根长时，实际 $56$ 维实基本矩阵满足
+\[
+(4M^4+33M^2+27)R=0,
+\qquad R^tM^2R=-\frac{15}{4}I_8,
+\qquad R^tM^4R=\frac{387}{16}I_8.
+\]
+完整残余循环空间精确为四个八维方向；其活动 $\mathrm{Cl}_{32}$ 的 flavor Spin(4) 不变量共 $588$ 维，负残余手征占 $294$ 维。因此沿整条实际轨道持续留在强制暗空间内的最大初始空间为
+\[
+\boxed{\dim\mathcal K_{\mathrm{orbit}}=294\cdot2^{12}
+\quad\text{每个 circulation}.}
+\]
+这不是冻结 Yukawa 的替代运动。进一步构造了零内部运输能量、偶宇称的 Spin(5) 单态，支付周期、实际相干父表示及等边增强 Weyl 稳定子；至少一个物理 $C$ 号保留。相干评估对 $k\ge7$ 是同构，按 Hilbert--Schmidt 规范有
+\[
+\mathcal E_k\mathcal E_k^*=Ck^{-11/2}(I+O(k^{-1})),
+\]
+所以这项实际父表示入射没有隐藏的指数小量。完整证明见 [实际轨道核](work/rotating-orbit-dark-kernel.md)，基本矩阵来源为 [轨道源矩阵](work/rotating-orbit-transport.md)。尚未求其横向量子本征态。
+
+**实际形状运动改变了共同核判决。** 保持两个角动量 $j$，在单位井点令 $\dot u(0)=\delta$、$\dot v(0)=-\delta$，随后严格按
+\[
+\ddot u=j^2/u^3-\partial_u W,\qquad
+\ddot v=j^2/v^3-\partial_v W,
+\qquad W=\sqrt2u+\sqrt2\sqrt{u^2+3v^2}
+\]
+演化。完整系数的一阶参数导数包括角速度、Yukawa、根框架及实际形状频率 $21/2$。对同一运输后的残余八平面，原四阶关系的真实横向导数满足
+\[
+\boxed{F_1^t(1-P_{\mathcal C_0})F_1=\frac{210681}{8}I_8.}
+\]
+十六个完整领先超荷保持平行，故所有残余线都在固定四十维补空间内；上式证明每个充分小的非零 $\delta$ 都张满这个补空间。这里不把张满本身当作核证明。
+
+随后使用实际残余线的反射乘积构造全测地闭包。直接核对的 Wolf 原始分类把闭包限制为 $\mathbb RP^4,\mathbb CP^4,\mathbb HP^4$，由点反射乘积生成的连通群均含锚定的实 flavor SO(5)。一个共同暗态必须处在负手征的完整 $672$ 维不变量中。其物理 Spin(5) 第一最高权一律为 $5/2$；保留的实际超荷 $\mathrm{Cl}_{16}$ 因子第一最高权至多为 $2$，无法配成物理单态。因此，对每个充分小的非零真实 $\delta$，
+\[
+\boxed{
+\bigcap_{|t|<T}\ker\bigl[(1-P_{\mathcal D}(q_\delta(t)))
+U_\delta(t)\big|_{\mathcal F^{\operatorname{Spin}(5)}}\bigr]=0.
+}
+\]
+这是同一个领先振幅满足实际运输方程后的完整共同核，不是独立测试源能否被某个算子看见。有限维解析性还给出一个有限幂的运输 Gram 下界 $C|\delta|^{2m}$；它不是辐射 Gram，也没有宣称穿越禁阻区的宽度下界。所有证书均为精确代数，没有数值积分或谱离散化。
+
+**下一关已经更具体。** 精确旋转轨道上的非零核与真实形状运动下的空核必须同时保留：前者排除“反复绕行必定泄漏”的捷径，后者排除把强制暗空间延续为这族运动上的不变物理带。当前应将该有限阶离核机制带入同一井候选的横向量子方程及复禁阻传播，求出剩余标量重数块和首次高阶有效耦合，再接完整 SU(2) 子谱及全部相干出射渠道。非零 $\delta$ 使主能量提高 $O(\delta^2)$，不能自动代替集中在 $\delta=0$ 的最低法向态。原固定诊断扇区和阈值间区间仍保留；没有新精确本征态、无点谱窗口或 SU(3) 正点谱上界。
+
+## 前次原补列判决与正规交叉
 
 续于 cache `aa6482b1500d8f4603dfc6fafc596abb58e1c025`。本次新增证明集中在 [原有限高度补列](work/nonperturbative-kernel-audit.md)、[完整共线屏障](work/rotating-well-crossing-barrier.md)、[正规四量子交叉](work/rotating-well-escape-crest.md) 和 [实际主逃逸轨道](work/rotating-well-outgoing-shore.md)。没有重做阈值以下结合能估计，也没有把占据分支底当作实际 SU(2) 原子阈值。
 
