@@ -366,3 +366,27 @@ Qi 定理 3.1 的散射完备性作为明确输入：完整原子渠道穷尽绝
 其中 \(m\) 是有限 Laurent character 的权系数。该公式精确保留低权和 Weyl 抵消，可直接给出完整 tensor-product multiplicities；目前尚未逐项求值，也尚未压缩实际 Yukawa/bend maps。
 
 手征支撑优化给出 \(r=9\) 时 \(P,T_+,T_-,D\) 的必要次数分别为 \(18,17,17,15\)。本轮未做数值谱计算，未得辐射单射或谱结论。
+
+
+## 精确 multiplicity 求值与诊断扇区调整
+
+本轮按 chirality-resolved Spin(8) character 和 D4 Weyl 交错公式作精确整数系数求值，见 [fixed-type-exact-multiplicities.md](work/fixed-type-exact-multiplicities.md)。关键结果是：原先选的 \((9,9,9,0)\) 在三占据主共振的 \(P,T_+,T_-,D\) 四个完整快模 fiber 中，对所有法向谐波次数都没有相应 Spin(8) tensor-product multiplicity（两种宇称均为零）。因此该类型不能用于此前三主占据 crossing 诊断；这不排除它在更高占据带或完整 BFSS 中出现。
+
+据此把固定诊断类型改为主仓已有实际 intertwiners 的 \(\lambda_0=(6,6,6,0)\)。其父分支 \(\mu_r=(6,6,r,0)\) 的精确偶宇称 multiplicities 为：
+\[
+\begin{array}{c|c|l}
+r&\text{block}&(l,m)\\
+0&P&(6,1)\\
+0&T_+&(5,15),(6,24),(7,16)\\
+0&T_-&(5,15),(6,24),(7,16)\\
+0&D&(4,120),(5,432),(6,676),(7,464),(8,140)\\
+1&P&\varnothing\\
+1&T_+,T_-&(5,12),(6,24),(7,12)\\
+1&D&(4,144),(5,609),(6,944),(7,640),(8,160)\\
+2&P,T_+,T_-&\varnothing\\
+2&D&(4,36),(5,176),(6,296),(7,176),(8,36)
+\end{array}
+\]
+\(r=3,4,5,6\) 在四个主块中均无分量；奇宇称也均为零。对 \(\lambda_0\)，Weyl 公式的非零次数范围有有限先验上界 \(l\le14\)，故表中零项是穷尽的。
+
+**路线调整：** 后续固定类型 crossing 只在 \(\lambda_0=(6,6,6,0)\) 的完整实际 multiplicity spaces 上继续。特别是 \(r=0\) 是唯一同时含四个主块的父分支；\(r=1\) 无长二聚体，\(r=2\) 只含 double-short。下一步在这些精确重数空间上压缩真实 collinear Yukawa 与 bend maps，并施加 Spin(7) body covariance、Weyl 识别和两个 triangle orientations。此处仍未计算共同核或辐射单射。
