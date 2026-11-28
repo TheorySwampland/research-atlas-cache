@@ -49,7 +49,11 @@
     "Complete SU(2) smooth-core form inequality: M+i[H2,D2]/9 >= |grad U|^2/16+H2/18+T/12+U/6-592/27; keeps all child spectra, degeneracies and cross-energy coherence, and holds before Gauss projection for the summed charge algebra.",
     "For the specified fifth-order model H_nf=T_C+H2+aM, the corrected current A=D_C+(5/9)aD2 has cone bulk control of T_C+a(H2+T+U+|grad U|^2), up to C a. Its complete mixed and force remainders are absorbed analytically.",
     "The compact-cone model source estimate c(E-C)<a> <= 2|Im<Af,s>|+C|Re<af,s>| retains the actual candidate's full intertwining, complement and cutoff sources; no parent spectral claim.",
-    "A single Weyl-invariant smooth convex homogeneous Cartan radius matches all three binary faces to a common regular branch. Its signed bi-Laplacian and exact negative kinetic IMS in localized bulk sums are retained; no physical global current estimate is inferred."
+    "A single Weyl-invariant smooth convex homogeneous Cartan radius matches all three binary faces to a common regular branch. Its signed bi-Laplacian and exact negative kinetic IMS in localized bulk sums are retained; no physical global current estimate is inferred.",
+    "On the SAME actual old Feshbach coefficient, h=(1-P^2)u=E_E(s_0-W_Eu); interpolation between H^1_(b+5/2) and the actual PM H^K_(b-K/2) gives every fixed derivative j the weight b+2-j/2, with K>=3J-2.",
+    "The complete finite point-window post-five source jet maps the actual raw u to L2_(b+6), its exact high-filter remainder to L2_(b+7). Full child output and the literal collar source remain. This does not identify the complete new physical defect with that jet.",
+    "The OLD actual mixed column gains one radial weight as B_0:X_b -> D^*_(Q_0,b+1); hence B_0^*R_0(E):L2_b -> Y_(b+1), without assuming L2 output. Proof uses the actual charge blocks and exact same-cutoff high-child exclusion.",
+    "A six-weight L2 source has an absorbable weak current pairing with the old actual coefficient, including the dilation zero-order term and full finite-child correction. Global weighted norms are not replaced by local relative annular mass."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -65,7 +69,10 @@
     "Batch 047 complete growing high-row child word bounds and actual buffered elimination; batch 049 all-label SU(2) positive point-band polynomial moment/count budget.",
     "Full high-energy finite-height observation criterion and actual compact quasimode resolvent floor.",
     "Complete physical SU(2) positive point-band polynomial moment and derivative budgets; they do not cover zero modes to arbitrary order or colored child point spectra.",
-    "Prepared annular full-output source norm with ordinary center derivatives and exact physical Gram; polynomializing its constants is a scope check, not actual core injectivity."
+    "Prepared annular full-output source norm with ordinary center derivatives and exact physical Gram; polynomializing its constants is a scope check, not actual core injectivity.",
+    "Actual Cartesian PM derivative ladder and termwise physical extraction mechanism; the new result is its interpolation with the old actual 5/2-weight Feshbach equation.",
+    "Joint through-five coefficient inventory and complete child word bounds; the new finite-point source estimate uses those actual word classifications without any ground-tail extrapolation.",
+    "Exact Schur algebra is retained as a coordinate-transport identity; it is not itself counted as a new spectral conclusion."
   ],
   "paper": {
     "author": "Mai Qi",
@@ -233,8 +240,8 @@
       "title": "binary-fifth-order-normal-form.md",
       "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md",
       "git_blob_sha": "baf8c06402baea2ad23633e277ae5a55418bcdb3",
-      "role": "Definition and finite-source scope of the fifth-order coefficient; no unproved identification with current Feshbach V_E.",
-      "read_scope": "operator statement and convention/source section"
+      "role": "Complete fifth-order ordered inventory, actual source-only scope and cutoff-unitary construction; no identification with the full new-frame physical defect.",
+      "read_scope": "full; displayed inputs and scope revisited this continuation"
     },
     {
       "title": "su3-complete-angular-exclusion.md",
@@ -275,8 +282,8 @@
       "title": "growing-energy-smooth-elimination.md",
       "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-energy-smooth-elimination.md",
       "git_blob_sha": "cdf6ceff8f03589fb72a65c41e71cd44fc79a6fc",
-      "role": "Designed buffer and actual complementary reinjection already paid",
-      "read_scope": "full via delegated read; root result and complementary budget"
+      "role": "Actual raw W gain, exact smooth filter and fixed weighted Sobolev polynomial budgets; used before taking any resolvent boundary value.",
+      "read_scope": "full; displayed inputs and scope revisited this continuation"
     },
     {
       "title": "su3-finite-height-return-observation.md",
@@ -373,8 +380,8 @@
       "title": "binary-joint-remainder-valuation.md",
       "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-joint-remainder-valuation.md",
       "git_blob_sha": "d05d6730c5e18a858b1743bf48bc843825e57017",
-      "role": "Ground-column differentiated remainder and source-order scope; not silently extended to arbitrary full-child fields.",
-      "read_scope": "full"
+      "role": "Full pre-projection word grading, scalar parity and borderline r^-6 p_C^2 / r^-7 p_C^4; combined with complete finite-window word bounds, not extrapolated ground-tail norms.",
+      "read_scope": "full; displayed inputs and scope revisited this continuation"
     },
     {
       "title": "occupied-fast-fiber.md",
@@ -403,6 +410,34 @@
       "git_blob_sha": "d85cfdeb801886285da00830342f3266d4ff94d8",
       "role": "Actual same-field overlap matching, inner complement, common current and full Hamiltonian partition remainder; fixed-window eigenstate identity is not a new inhomogeneous global estimate.",
       "read_scope": "Result and equations (1)-(25)"
+    },
+    {
+      "title": "physical-eigenstate-momentum-tail.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/physical-eigenstate-momentum-tail.md",
+      "git_blob_sha": "850f9b0d67f1588f5c28e32182afeaa8d7c8426e",
+      "role": "Actual Cartesian derivative ladder and strict square-root momentum-tail boundary; E/R tracking yields fixed-order polynomial budgets beyond R>=c(1+E).",
+      "read_scope": "full"
+    },
+    {
+      "title": "binary-unfiltered-ground-extraction.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-unfiltered-ground-extraction.md",
+      "git_blob_sha": "3ac9c55dfbd9552067c913aea7e0bed0253e3f52",
+      "role": "Read termwise chart, kernel and exact Gram derivative transfer UGE4-UGE6; finite-point adaptation uses complete child word bounds, not its ground moment conclusion.",
+      "read_scope": "full"
+    },
+    {
+      "title": "threshold-local-schur-comparison.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/threshold-local-schur-comparison.md",
+      "git_blob_sha": "7ff3e6acaefbeb75f4b1ff238f1fec0b7cf98230",
+      "role": "Actual uneliminated charge blocks (6)-(7), fast form gap, and boundary-domain distinction used to prove the OLD complete mixed-column one-weight estimate.",
+      "read_scope": "full"
+    },
+    {
+      "title": "binary-normal-chart-transfer.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-normal-chart-transfer.md",
+      "git_blob_sha": "ed626607f7ec1f65ff921a58f52d1cab9da19e72",
+      "role": "Actual fast-dependent slow-base shift and finite-source-only polar scope; identifies the obstruction to claiming an unrestricted new/old column Neumann inverse.",
+      "read_scope": "full"
     }
   ],
   "workflow": {
@@ -411,24 +446,25 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "d8b77c49fd528647a881739715abb027399cc127",
+    "parent_cache_commit": "1a6563a0f2888785e121c577acd686a00dc4e713",
     "user_facing_review_date": "2026-11-27",
-    "report": "work/escape-framework.md",
-    "objective_priority": "Test a full high-energy absence mechanism before further local contact calculations; adjust at concrete operator and overlap obstructions.",
+    "report": "work/actual-source-graph.md",
+    "objective_priority": "Pay the actual source and complete-return budgets needed for the fifth-order escape framework; retain the original core candidate and full complement.",
     "new_derivation": [
-      "Complete-child force and dilation square completion, including nongauge summed identities.",
-      "Threshold-gap-free compact-cone fifth-order model bulk and source inequalities with every correction term retained.",
-      "Explicit single Weyl-invariant convex Cartan generator for three binary faces, with exact quantum and partition remainders."
+      "Exact old-raw high-energy remainder gains two radius powers after interpolation with the actual parent momentum graph.",
+      "Complete finite point-window post-five source jet has a six-weight L2 bound; the high remainder has seven weights, with literal collar seminorms.",
+      "OLD actual Hamiltonian mixed column has one-weight form-dual gain, with exact same-cutoff internal exclusion.",
+      "Weighted weak-current source pairing keeps dilation zero-order and child terms; no unsupported local mass bound."
     ],
     "executed_checks": [
-      "Absorbed growing core layout uses the same physical R(E)>=cE interface; no fixed scaled core is silently attached to a far vacuum theorem.",
-      "Known h^(4/3) compact quasimodes disprove nontrapping h^-1 but do not disprove some fixed polynomial CAP bound. Reviewed rotating-membrane sources do not supply full physical h^infinity quasimodes.",
-      "Prepared physical gauge-singlet positive-point source current can use unweighted T_C in Young's inequality; its annular support and complete fixed H_C^(J+1) budget are explicit.",
-      "Actual continuous-child coupling a P M Q_ac f is a leading term. Even in lambda3>4, the exact smooth Schur return has only five-weight control and must be reidentified in the same fifth-order physical frame.",
-      "Neck source norms and IMS cannot be absorbed using only the isolated binary R^-5 H2 bound. Common-current assembly still retains both signed -Delta^2 Phi/4 and kinetic IMS."
+      "Internal momentum scale R^(1/2) does not pay arbitrary actual PM tails; R^(3/4) is compatible with the finite bounded graph recursion and provides strict R^(-m/4) tails.",
+      "Complete Schur current only needs the actual columns f,Af,af; a third-order child offblock and sixth-order return can suffice, without differentiating the complementary inverse.",
+      "New/old physical chart overlap is not unrestricted operator-near-identity just because its finite-source jet is small. A complete-column cap and exact Gram Hamiltonian-source proof remain necessary.",
+      "The complete a Q_Lambda M Pi_Lambda output is still fifth order; only a subsequent actual mixed-column return gains another weight. No omitted degeneracy or coherent term.",
+      "Retained a source-only R^-10 Schur observation as scope information, not as a new ten-weight operator theorem or actual kernel result."
     ],
-    "next_gate": "Compute the complete actual fifth-order Schur return/current in the same normalized frame for the original diagnostic sector, then construct the joint physical 111/21 current and directional outgoing overlap estimate. Polynomial core bound remains a separate unproved gate.",
-    "spectral_status": "No new SU(3) eigenstate, excluded positive interval, or uniform positive-point upper bound. New child/model structure is proved; actual global kernel is undecided.",
+    "next_gate": "Prove the capped COMPLETE new/old physical-column weighted kernel bounds and exact Gram source, then use the old actual inverse to transport the same candidate. Pay the resulting H^-1 current with its actual low filter, high remainder and literal collar. Cross-cluster assembly and the growing core remain later independent gates.",
+    "spectral_status": "No new SU(3) eigenstate, excluded interval, or positive-point upper bound. Actual old-coefficient/source and mixed-column estimates are new; new-frame current and the original common matching kernel remain unresolved.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -502,6 +538,28 @@
       ],
       "next_gate": "Compute the complete actual fifth-order Schur return/current in the same normalized frame for the original diagnostic sector, then construct the joint physical 111/21 current and directional outgoing overlap estimate. Polynomial core bound remains a separate unproved gate.",
       "spectral_status": "No new SU(3) eigenstate, excluded positive interval, or uniform positive-point upper bound. New child/model structure is proved; actual global kernel is undecided.",
+      "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "1a6563a0f2888785e121c577acd686a00dc4e713",
+      "user_facing_review_date": "2026-11-27",
+      "report": "work/actual-source-graph.md",
+      "objective_priority": "Pay the actual source and complete-return budgets needed for the fifth-order escape framework; retain the original core candidate and full complement.",
+      "new_derivation": [
+        "Exact old-raw high-energy remainder gains two radius powers after interpolation with the actual parent momentum graph.",
+        "Complete finite point-window post-five source jet has a six-weight L2 bound; the high remainder has seven weights, with literal collar seminorms.",
+        "OLD actual Hamiltonian mixed column has one-weight form-dual gain, with exact same-cutoff internal exclusion.",
+        "Weighted weak-current source pairing keeps dilation zero-order and child terms; no unsupported local mass bound."
+      ],
+      "executed_checks": [
+        "Internal momentum scale R^(1/2) does not pay arbitrary actual PM tails; R^(3/4) is compatible with the finite bounded graph recursion and provides strict R^(-m/4) tails.",
+        "Complete Schur current only needs the actual columns f,Af,af; a third-order child offblock and sixth-order return can suffice, without differentiating the complementary inverse.",
+        "New/old physical chart overlap is not unrestricted operator-near-identity just because its finite-source jet is small. A complete-column cap and exact Gram Hamiltonian-source proof remain necessary.",
+        "The complete a Q_Lambda M Pi_Lambda output is still fifth order; only a subsequent actual mixed-column return gains another weight. No omitted degeneracy or coherent term.",
+        "Retained a source-only R^-10 Schur observation as scope information, not as a new ten-weight operator theorem or actual kernel result."
+      ],
+      "next_gate": "Prove the capped COMPLETE new/old physical-column weighted kernel bounds and exact Gram source, then use the old actual inverse to transport the same candidate. Pay the resulting H^-1 current with its actual low filter, high remainder and literal collar. Cross-cluster assembly and the growing core remain later independent gates.",
+      "spectral_status": "No new SU(3) eigenstate, excluded interval, or positive-point upper bound. Actual old-coefficient/source and mixed-column estimates are new; new-frame current and the original common matching kernel remain unresolved.",
       "analytic_only": true
     }
   ],
