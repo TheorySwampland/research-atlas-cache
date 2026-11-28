@@ -1,6 +1,32 @@
 # 解析审查记录
 
-## 本次完整端点核审查
+## 本次实际 crest 匹配审查
+
+续于 cache `8f42ac3295de54f95685d87443f69193e4c49066`。审查对象为 [实际 crest 运输](../work/crest-transport.md) 及其四份证明。以下核验关闭的是实际有限领先运输的端点关口，未把它提升为完整 BFSS 出射定理。
+
+**作用量导数。** [uniform-corner-action.md](../work/uniform-corner-action.md) 的实际 HJ 根、特征速度及二阶 Riccati 方程逐式核对。固定入口数据仅先有 $O(t_0^{-1})$；bootstrap 中的非线性系数为 $O(t)$，其积分相对界为 $O(t_0^2M)=O(t_0)$，所以确能在一个固定小截面闭合，未循环使用待证一致二阶导数。三阶变分及混合导数均受控；有限实际四次系数保留。固定 $u$ 与固定平方总半径的 $D$ 导数明确区分。真实轨道的两次参数变分给统一 $O(\delta^2)$ 余项。
+
+**精确背景。** [uniform-corner-transport.md](../work/uniform-corner-transport.md) 的两个真实 charge 在正则 Cartan 平面上只有秩一，另一方程来自快变量的零观测要求；没有误称两个 Ward 方程自动决定两个系数。分母严格为正。恒等式 $Y_T-Y_-=\tan\theta\,Y_+$ 使另外两个快方程同时满足；完整残差只在一个 Ward 相容 Cartan 方向。用实际 Newton 方程消去动量导数后，残差及其两次 $D$ 导数界均已核对。
+
+**保留同阶非线性。** 背景标量的二阶参数导数可能为 $O(u^{-1})$，因此背景的二阶快范数可达到 $c^{5/2}$；该项仅由完整背景的精确零观测消去。正文保留完整背景，没有用其一阶 Taylor 多项式替代。其余场的一阶响应严格只在旧四态 charge 补空间内。
+
+**连接不移。** [uniform-connection-audit.md](../work/uniform-connection-audit.md) 独立核对了背景一阶快分量只有旧 $r_0$ 与外部方向、正则 Cartan 的五块分量只有 $k_4$。两个实际快方程因此强制得到旧的 $a/(2\lambda)$ 与 $p=-S_2/b_1$ 移位，四个连接系数恰好保持。完整 Fuchs 展开乘回奇异移动框架后，余场的快部分为 $O(u^{3/2})$，Cartan 部分为 $O(u)$；没有漏掉同阶半整数模。
+
+**复合解与传播。** 根和独立审查分别核对完整残差恒等式：保留完整实际一阶场后，所有线性上限齐次项严格相消；误差才是二阶各向异性量。四个显式模式的残差阶和实际矩阵的参数导数逐块检查。完整 Cartan→fast 传播多出一次积分，得到 $\Phi_{FC}(u,t)\le Ct^2/\sqrt u$。其余项给 $O(c^{7/2}(1+|\log c|))$ 快输出，足以保护实际 $C_0=0$ 时的下一项。
+
+**正向配对。** [forward-corner-transport.md](../work/forward-corner-transport.md) 保留实际呼吸解的 Cartan 常数，其快修正只使用正确的 $O(u^{3/2})$，没有错误加强为 $O(u^{5/2})$。与完整呼吸解精确拼接后，实际七分量传播给 $O(c^{3/2}(1+|\log c|))$ 的正向误差。配对常数 $5/16$、$35/96$ 再次独立重算一致；在 $C_0=0$ 分支，两侧误差乘积都低于 $c^3$ 首项。
+
+**实际核结论与限度。** 小 crest 的真实 $\beta$ 非异常前提已证明。按每个固定 $g$ 的完整物理定义域使用既有核定理，再用实际解析延拓与全横向正常多项式，得到匹配点附近的观测 germ 无核。局部 Gram 与单个相干 Laplace 振幅、最终出射范数继续明确区分；完整 BFSS 指数相对精度与全渠道匹配仍未支付。
+
+根独立执行新精确证书 [uniform_corner_transport_check.py](../work/uniform_corner_transport_check.py)，退出码为零；实际 charge 列、全部快方程、残差标量化、呼吸兼容性及奇异源抵消均为精确恒等式。没有参数采样、轨道积分或连接系数数值估计。四份解析证明和主结论经过交叉审核。
+
+**完整高快补空间。** 根重新读取 pinned 主仓 `high-energy-occupation-comparison.md` 的完整实际 charge、任意向量 coercivity 与薄壳 Schur 证明，并对 [full-fast-remainder.md](../work/full-fast-remainder.md) 逐项审查。加权实部恒等式准确为原 form 减去 charge 主符号作用于 $d\varphi$ 的平方；其损失只有常数及 $\epsilon^2\mathcal N$，可由真实高快能隙吸收。Lax–Milgram 放在较强的实际 form domain，而非把它误当作与 $\mathcal X_\epsilon$ 等价。两个 cross block 的 adjoint 对应相反权，未当作同权 Hermitian 平方。移动投影的 $M$ 因子仍由固定宽度壳层补偿，不能把余项估计直接作用于任意高占据向量。该逆是局部有隙 Dirichlet 补块的逆，不是带未知父本征极点的全算子 resolvent。
+
+**同场与边界。** 实际高块和低块方程中的 cutoff 源及其 Schur 返回全部保留。分离支撑的指数估计选择权在源的开邻域恒为零，所以也适用于导数型 form-dual 源；指数率可通过增大固定完整 $M$ 来提高。输出 cutoff 的图范数项只有有限系数损失。这个估计仍乘以同一个实际场的 collar form norm；未由全局 $L^2$ 归一化擅自推出该局部强图范数的一致界。低占据的边界回注也没有被高快隙估计消去。快梯算符的阶乘预算仅针对固定原始低阶 vertex 的词，常数允许依赖固定起始占据，未提升为整个慢符号递推的 Gevrey 定理。
+
+**多次换片。** [repeated-crossing-action.md](../work/repeated-crossing-action.md) 的交错校准由每段实际距离不等式求和，负项完整保留。单调尺度时严格凸 $G(c)$ 给单谷序列，奇数交错和非负；等号排除任何正长度 excursion。根独立计算两个单位法向梯度平方差，得到 $208/9-55/(4c^3)$，并重推短 Agmon 弦的三次项。两处有理尺度的相反次序均为精确代数判定，不是数值 geodesic 测试。这只否决统一距离次序的删除办法，不是更低全局多换路径的反例，也未把非等腰交点自动还原。
+
+## 前次完整端点核审查
 
 续于 cache `e9b55290e292a74bba149d91bfcceeafbcee11d0`。审查 [端点 Fock 核](../work/endpoint-fock-kernel.md)、[能量分层](../work/endpoint-energy-kernel.md)、[完整正手征核](../work/endpoint-chirality-kernel.md) 与 [实际端点运输](../work/endpoint-transport.md)。旧记录以下保留。
 
