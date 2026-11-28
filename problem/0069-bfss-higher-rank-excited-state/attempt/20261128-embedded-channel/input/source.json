@@ -24,7 +24,14 @@
     "all_excited_dimer_states": "All open internal eigenspaces and multiplicities; retained closed space and eliminated higher states remain in exact responses.",
     "numerical_work": false,
     "only_new_attempt_modified": true,
-    "high_energy_objective": "Uniform SU(3) positive point upper bound over all physical sectors and all inherited child thresholds. Keep actual full-channel matching as the diagnostic; compare global dynamical frameworks after the exact representation and local-reduction audit. The prior current/CAP route remains a candidate, not a mandatory method."
+    "high_energy_objective": "Uniform SU(3) positive point upper bound over all physical sectors and all inherited child thresholds. The former full-sector fixed-polynomial growing-core CAP gate is now disproved for absorption vanishing on the occupied rotating well; further frameworks must allow such arbitrarily accurate quasimodes while deciding exact physical transmission.",
+    "high_energy_probe": {
+      "ordinary_spin9_highest_weight": "(k,k,0,0), k -> infinity",
+      "energy_scale": "E_km=(27k/sqrt(6))^(2/3)(1+O_m(1/k))",
+      "support": "rho/E near 2/9, in a regular commuting tube with all three pair separations comparable",
+      "relation_to_fixed_sector": "Tests the all-sector sufficient CAP gate; does not replace or evaluate the fixed (9,9,9,0), C+, even diagnostic window.",
+      "cap_condition": "Absorption vanishes on the constructed support; a zero-absorption ball |x|<=A/h with A>2/9 suffices."
+    }
   },
   "result_status": "Unresolved: no new SU(3) eigenvalue, no proven empty positive interval, no upper bound on SU(3) positive point spectrum.",
   "deduction": [
@@ -72,7 +79,13 @@
     "The regular-orbit vertical kinetic form is bounded by 288 h^2/c for states localized where the mechanical inertia is at least c I. No uniform extension through singular strata is inferred.",
     "The actual color anticommutator map on Sym^2(adj) has eigenvalues -6,-3,2 on 1,8,27. Exact Clifford commutators then prove Lie_R{Gamma_I tensor A_a}=so(128), retaining all microscopic fermions.",
     "The actual Yukawa coefficient commutant on the full complex fermion module is span_C{I, physical fermion parity}.",
-    "The complete physical Hamiltonian has no extra C^2 fiber-multiplication reducing projector: arbitrary physical horizontal first jets force horizontal constancy; 9 spatial matrices in 8 color dimensions make mechanical curvature span su(3), forcing full constancy; the Yukawa commutant leaves only 0,I,Pi_even,Pi_odd."
+    "The complete physical Hamiltonian has no extra C^2 fiber-multiplication reducing projector: arbitrary physical horizontal first jets force horizontal constancy; 9 spatial matrices in 8 color dimensions make mechanical curvature span su(3), forcing full constancy; the Yukawa commutant leaves only 0,I,Pi_even,Pi_odd.",
+    "The complete residual-T2-neutral fast band with total occupation three consists exactly of (N12,N23,N31)=(1,1,1), with two charge circulations. Its entire degenerate principal eigenvalue is the triangle perimeter; in the chosen equilateral neighborhood it has a uniform gap to the full fast complement.",
+    "At full rank-four spatial angular momentum j J0, the constrained kinetic minimum is (j^2/2) tr(G^-1). Combined with the perimeter, it has a strict nondegenerate minimum in all three shape directions at G0=(2/81)I, j^2=2/243, with normalized total energy one and rho/L=2/9.",
+    "The exact Spin(9) type (k,k,0,0) yields scalar radial coefficient epsilon^2 k(k+6)/2. Exact branching and Casimir identities control the whole finite fast-band multiplicity and prove the scalar principal centrifugal term; the physical Weyl space is nonzero without discarding coherent degeneracies.",
+    "For every prescribed fixed m, finite-order differential band columns and an auxiliary full matrix well produce normalized compactly supported vectors of the actual Gauss Hamiltonian with ||(H3-E_km) Psi_km|| <= C_m L_k epsilon_k^m, epsilon_k=sqrt(6)/(27k), L_k=epsilon_k^(-2/3), E_km=L_k(1+O_m(epsilon_k)). All physical reconstruction and weighted fast graph remainders are included.",
+    "In the original scaling h=E^(-3/4), the residual is O_m(h^(2m)) and h|x| is near 2/9. If absorption vanishes on this tube, in particular for a zero-absorption core |x|<=A/h with A>2/9, no uniform fixed polynomial CAP inverse bound can hold on the full physical space. Each fixed-m family suffices to contradict any putative fixed inverse power.",
+    "This disproves the selected growing-core sufficient gate, not absence of point spectrum. The fast gap is pointwise in slow phase space, all actual open channels remain, and neither a nonzero exact eigenstate nor an empty actual matching kernel has been established."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -532,6 +545,31 @@
       "url": "https://arxiv.org/html/2512.02103v2",
       "read_scope": "Section 3 and Appendix A.2; bosonic and rotational-singlet scope and SU(3) invariant organization.",
       "role": "Gram/invariant organization does not by itself cover the full fermionic BFSS operator or all Spin(9) types, so no wholesale coordinate rewrite is adopted."
+    },
+    {
+      "title": "High-energy occupation comparison",
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/high-energy-occupation-comparison.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-occupation-comparison.md",
+      "read_scope": "Complete note: actual high-energy charge, residual torus constraint, full fast square and allowed slow semiclassical momentum graphs.",
+      "role": "Read-only actual-operator input. Its existing low-order comparison is not counted as an arbitrary-order L2 quasimode theorem."
+    },
+    {
+      "author": "Gianluca Panati; Herbert Spohn; Stefan Teufel",
+      "title": "Space-Adiabatic Perturbation Theory",
+      "version": "arXiv:math-ph/0201055v3; Advances in Theoretical and Mathematical Physics 7 (2003), 145-204",
+      "url": "https://arxiv.org/pdf/math-ph/0201055",
+      "read_scope": "Full-band superadiabatic recursion and Section 4.5 treatment limitations for unbounded fast Hamiltonians and momentum cutoffs.",
+      "role": "Primary structural template. BFSS-specific finite-Hermite weighted graphs and finite-order differential realization are supplied in the new proof; the bounded-symbol theorem is not directly invoked."
+    },
+    {
+      "author": "Matthias Ludewig; Elke Rosenberger",
+      "title": "Asymptotic eigenfunctions for Schrödinger operators on a vector bundle",
+      "version": "arXiv:1309.4178v3; Reviews in Mathematical Physics 32 (2020), 2050020",
+      "url": "https://arxiv.org/abs/1309.4178",
+      "read_scope": "The scalar nondegenerate potential well with vector-bundle lower-order matrix terms, and its theorem scope.",
+      "role": "Applicability check only. The new proof uses an actual auxiliary matrix eigenproblem plus uniform elliptic localization; it does not directly apply this theorem to a general k-dependent effective pseudodifferential operator."
     }
   ],
   "workflow": {
@@ -540,33 +578,32 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "829bc957465f84c617ead3673ac424e7f6b53183",
+    "parent_cache_commit": "b8fd9229d5877bceaadcf6494bea422f1cfc321a",
     "user_facing_review_date": "2026-11-28",
-    "report": "work/color-reduction.md",
-    "operator_report": "work/yukawa-reduction.md",
-    "objective_priority": "Reassess representation-theory applicability and then prove constraints on the ACTUAL full Hamiltonian; original unbounded positive-point assertion remains the target.",
+    "report": "work/occupied-rotating-well.md",
+    "objective_priority": "Test the strongest unproved gate of the selected global absence framework before further endpoint expansion; retain the original unbounded positive-point objective.",
     "new_derivation": [
-      "Exact complete color-module identity F3_even = F3_odd = 2^15 copies of adjoint^tensor16 as SU(3) representations, without asserting simultaneous Spin(9) or dynamical equivalence.",
-      "Exact total color support p,q>=0, p=q mod 3, 2p+q<=48, p+2q<=48. Necessity follows from the root lattice and dominance; sufficiency uses Biswal-Jeralds 2026 Theorem 1(1) in type A with an explicit Gelfand-Tsetlin weight witness.",
-      "On the complete physical Gauss Hilbert space, the sharp total bosonic color Casimir bound is 576 in the problem normalization, in both fermion parities. Hence ||h G_B Psi||<=24h||Psi||, with local semiclassical measures supported on zero color moment map; no global tightness is assumed.",
-      "The regular-orbit vertical kinetic form is bounded by 288 h^2/c for states localized where the mechanical inertia is at least c I. No uniform extension through singular strata is inferred.",
-      "The actual color anticommutator map on Sym^2(adj) has eigenvalues -6,-3,2 on 1,8,27. Exact Clifford commutators then prove Lie_R{Gamma_I tensor A_a}=so(128), retaining all microscopic fermions.",
-      "The actual Yukawa coefficient commutant on the full complex fermion module is span_C{I, physical fermion parity}.",
-      "The complete physical Hamiltonian has no extra C^2 fiber-multiplication reducing projector: arbitrary physical horizontal first jets force horizontal constancy; 9 spatial matrices in 8 color dimensions make mechanical curvature span su(3), forcing full constancy; the Yukawa commutant leaves only 0,I,Pi_even,Pi_odd."
+      "The complete residual-T2-neutral fast band with total occupation three consists exactly of (N12,N23,N31)=(1,1,1), with two charge circulations. Its entire degenerate principal eigenvalue is the triangle perimeter; in the chosen equilateral neighborhood it has a uniform gap to the full fast complement.",
+      "At full rank-four spatial angular momentum j J0, the constrained kinetic minimum is (j^2/2) tr(G^-1). Combined with the perimeter, it has a strict nondegenerate minimum in all three shape directions at G0=(2/81)I, j^2=2/243, with normalized total energy one and rho/L=2/9.",
+      "The exact Spin(9) type (k,k,0,0) yields scalar radial coefficient epsilon^2 k(k+6)/2. Exact branching and Casimir identities control the whole finite fast-band multiplicity and prove the scalar principal centrifugal term; the physical Weyl space is nonzero without discarding coherent degeneracies.",
+      "For every prescribed fixed m, finite-order differential band columns and an auxiliary full matrix well produce normalized compactly supported vectors of the actual Gauss Hamiltonian with ||(H3-E_km) Psi_km|| <= C_m L_k epsilon_k^m, epsilon_k=sqrt(6)/(27k), L_k=epsilon_k^(-2/3), E_km=L_k(1+O_m(epsilon_k)). All physical reconstruction and weighted fast graph remainders are included.",
+      "In the original scaling h=E^(-3/4), the residual is O_m(h^(2m)) and h|x| is near 2/9. If absorption vanishes on this tube, in particular for a zero-absorption core |x|<=A/h with A>2/9, no uniform fixed polynomial CAP inverse bound can hold on the full physical space. Each fixed-m family suffices to contradict any putative fixed inverse power.",
+      "This disproves the selected growing-core sufficient gate, not absence of point spectrum. The fast gap is pointwise in slow phase space, all actual open channels remain, and neither a nonzero exact eigenstate nor an empty actual matching kernel has been established."
     ],
     "executed_checks": [
-      "Explicit root-lattice/dominance necessity and Gelfand-Tsetlin sufficiency for every allowed total-color highest weight; both physical parities retained.",
-      "Casimir normalization, sharpness on the full physical Hilbert space, h scaling, localization requirement and singular-stratum limitation independently reviewed.",
-      "Color anticommutator identity, all Clifford grades, and the missing scalar grade-three block independently checked; no numerical rank calculation.",
-      "C^2 multiplier domain verified by compact local H^2 approximation and gauge averaging.",
-      "Principal stabilizer and arbitrary horizontal jet argument checked on FULL Gauss space; not silently restricted to a fixed Spin(9) sector.",
-      "Mechanical curvature span established pointwise from 9>8; no unproved holonomy, global kernel choice or uniform inverse through a singular stratum.",
-      "Complete formula-by-formula review of yukawa-reduction.md found no blocking issue; independent counterexample review confirmed the stated local-multiplier scope.",
-      "Actual atomic open projection retains the child point-spectrum factor on general angular types; no continuous child component is counted as a new atomic dimer.",
-      "No eigenkernel exclusion inferred from coefficient algebra; no numerical work; old attempt and main repository remain read-only."
+      "Independent exact review of neutral occupation parity, the full-complement gap, rank-four moment constraint, all shape Hessian coefficients and the perimeter-area inequality.",
+      "Exact determinant harmonic/radial conjugation, Spin(9)-Spin(8)-Spin(7) interlacing, stable multiplicity and Casimir polarization checked without numerical representation calculations.",
+      "Nonzero physical Weyl trial space established using the standard S3 shape representation and polynomial degrees zero, one and three; exact parent angular type retained.",
+      "Projection-recursion diagonal and off-diagonal signs checked. No physical real-energy complement resolvent or unproved limiting absorption principle is used.",
+      "Review identified and repaired the gap between finite-rank symbols and pointwise finite Hermite output by using finite-polynomial-momentum differential columns. These columns also preserve exact compact slow support.",
+      "Actual Taylor remainder stated on fast-weighted semiclassical Sobolev graphs. Each fixed order closes on finite Hermite jets, with all fast cutoff sources paid; no arbitrary-fast-state relative boundedness is asserted.",
+      "Uniform reduced shape symbols proved by fixed-plane shape trivialization and finitely many epsilon*d(rho_k)(M) words. No automatic pseudodifferential restriction theorem at a Weyl wall is assumed.",
+      "Uncut effective differential operator distinguished from the auxiliary high-momentum-cutoff operator. Their difference on localized well eigenfields is O(epsilon^infinity) in every fixed semiclassical Sobolev graph.",
+      "CAP energy rescaling, inverse lower-bound quantifiers and the precise zero-absorption support condition independently verified.",
+      "No numerical work, no eigenstate claim, no child threshold deletion, no use of scattering completeness as injectivity. Old attempt and main repository remain read-only."
     ],
-    "next_gate": "Obtain a dynamical constraint on the actual child-energy-projected global transmission. Total-color high-weight asymptotics and extra smooth local fermion subbundles cannot supply that constraint; nonlocal angular/radial structure and the same-core coherent return remain unresolved.",
-    "spectral_status": "No new SU(3) eigenstate, empty positive interval, or uniform positive-point upper bound. New results are exact full-operator structure theorems, not a claimed evaluation of ker A_E intersect ker T_E.",
+    "next_gate": "Replace the failed full-sector polynomial CAP requirement by a framework allowing arbitrarily accurate occupied-band quasimodes. Determine exact coherent outgoing-kernel behavior beyond any fixed algebraic order, retaining complete channels and the same actual matched field; no width nonvanishing or full-rank transmission theorem is yet proved.",
+    "spectral_status": "Original #69 unresolved. The stated CAP gate is disproved, but there is no new actual SU(3) eigenvalue, empty positive interval, positive-point upper bound, or evaluation of the exact matching kernel.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -744,6 +781,35 @@
       "next_gate": "Obtain a dynamical constraint on the actual child-energy-projected global transmission. Total-color high-weight asymptotics and extra smooth local fermion subbundles cannot supply that constraint; nonlocal angular/radial structure and the same-core coherent return remain unresolved.",
       "spectral_status": "No new SU(3) eigenstate, empty positive interval, or uniform positive-point upper bound. New results are exact full-operator structure theorems, not a claimed evaluation of ker A_E intersect ker T_E.",
       "analytic_only": true
+    },
+    {
+      "parent_cache_commit": "b8fd9229d5877bceaadcf6494bea422f1cfc321a",
+      "user_facing_review_date": "2026-11-28",
+      "report": "work/occupied-rotating-well.md",
+      "objective_priority": "Test the strongest unproved gate of the selected global absence framework before further endpoint expansion; retain the original unbounded positive-point objective.",
+      "new_derivation": [
+        "The complete residual-T2-neutral fast band with total occupation three consists exactly of (N12,N23,N31)=(1,1,1), with two charge circulations. Its entire degenerate principal eigenvalue is the triangle perimeter; in the chosen equilateral neighborhood it has a uniform gap to the full fast complement.",
+        "At full rank-four spatial angular momentum j J0, the constrained kinetic minimum is (j^2/2) tr(G^-1). Combined with the perimeter, it has a strict nondegenerate minimum in all three shape directions at G0=(2/81)I, j^2=2/243, with normalized total energy one and rho/L=2/9.",
+        "The exact Spin(9) type (k,k,0,0) yields scalar radial coefficient epsilon^2 k(k+6)/2. Exact branching and Casimir identities control the whole finite fast-band multiplicity and prove the scalar principal centrifugal term; the physical Weyl space is nonzero without discarding coherent degeneracies.",
+        "For every prescribed fixed m, finite-order differential band columns and an auxiliary full matrix well produce normalized compactly supported vectors of the actual Gauss Hamiltonian with ||(H3-E_km) Psi_km|| <= C_m L_k epsilon_k^m, epsilon_k=sqrt(6)/(27k), L_k=epsilon_k^(-2/3), E_km=L_k(1+O_m(epsilon_k)). All physical reconstruction and weighted fast graph remainders are included.",
+        "In the original scaling h=E^(-3/4), the residual is O_m(h^(2m)) and h|x| is near 2/9. If absorption vanishes on this tube, in particular for a zero-absorption core |x|<=A/h with A>2/9, no uniform fixed polynomial CAP inverse bound can hold on the full physical space. Each fixed-m family suffices to contradict any putative fixed inverse power.",
+        "This disproves the selected growing-core sufficient gate, not absence of point spectrum. The fast gap is pointwise in slow phase space, all actual open channels remain, and neither a nonzero exact eigenstate nor an empty actual matching kernel has been established."
+      ],
+      "executed_checks": [
+        "Independent exact review of neutral occupation parity, the full-complement gap, rank-four moment constraint, all shape Hessian coefficients and the perimeter-area inequality.",
+        "Exact determinant harmonic/radial conjugation, Spin(9)-Spin(8)-Spin(7) interlacing, stable multiplicity and Casimir polarization checked without numerical representation calculations.",
+        "Nonzero physical Weyl trial space established using the standard S3 shape representation and polynomial degrees zero, one and three; exact parent angular type retained.",
+        "Projection-recursion diagonal and off-diagonal signs checked. No physical real-energy complement resolvent or unproved limiting absorption principle is used.",
+        "Review identified and repaired the gap between finite-rank symbols and pointwise finite Hermite output by using finite-polynomial-momentum differential columns. These columns also preserve exact compact slow support.",
+        "Actual Taylor remainder stated on fast-weighted semiclassical Sobolev graphs. Each fixed order closes on finite Hermite jets, with all fast cutoff sources paid; no arbitrary-fast-state relative boundedness is asserted.",
+        "Uniform reduced shape symbols proved by fixed-plane shape trivialization and finitely many epsilon*d(rho_k)(M) words. No automatic pseudodifferential restriction theorem at a Weyl wall is assumed.",
+        "Uncut effective differential operator distinguished from the auxiliary high-momentum-cutoff operator. Their difference on localized well eigenfields is O(epsilon^infinity) in every fixed semiclassical Sobolev graph.",
+        "CAP energy rescaling, inverse lower-bound quantifiers and the precise zero-absorption support condition independently verified.",
+        "No numerical work, no eigenstate claim, no child threshold deletion, no use of scattering completeness as injectivity. Old attempt and main repository remain read-only."
+      ],
+      "next_gate": "Replace the failed full-sector polynomial CAP requirement by a framework allowing arbitrarily accurate occupied-band quasimodes. Determine exact coherent outgoing-kernel behavior beyond any fixed algebraic order, retaining complete channels and the same actual matched field; no width nonvanishing or full-rank transmission theorem is yet proved.",
+      "spectral_status": "Original #69 unresolved. The stated CAP gate is disproved, but there is no new actual SU(3) eigenvalue, empty positive interval, positive-point upper bound, or evaluation of the exact matching kernel.",
+      "analytic_only": true
     }
   ],
   "literature_reassessment": {
@@ -845,6 +911,22 @@
         "url": "https://arxiv.org/html/2512.02103v2",
         "read_scope": "Section 3 and Appendix A.2; bosonic and rotational-singlet scope and SU(3) invariant organization.",
         "relevance": "Gram/invariant organization does not by itself cover the full fermionic BFSS operator or all Spin(9) types, so no wholesale coordinate rewrite is adopted."
+      },
+      {
+        "author": "Gianluca Panati; Herbert Spohn; Stefan Teufel",
+        "title": "Space-Adiabatic Perturbation Theory",
+        "version": "arXiv:math-ph/0201055v3; Advances in Theoretical and Mathematical Physics 7 (2003), 145-204",
+        "url": "https://arxiv.org/pdf/math-ph/0201055",
+        "read_scope": "Full-band superadiabatic recursion and Section 4.5 treatment limitations for unbounded fast Hamiltonians and momentum cutoffs.",
+        "relevance": "Primary structural template. BFSS-specific finite-Hermite weighted graphs and finite-order differential realization are supplied in the new proof; the bounded-symbol theorem is not directly invoked."
+      },
+      {
+        "author": "Matthias Ludewig; Elke Rosenberger",
+        "title": "Asymptotic eigenfunctions for Schrödinger operators on a vector bundle",
+        "version": "arXiv:1309.4178v3; Reviews in Mathematical Physics 32 (2020), 2050020",
+        "url": "https://arxiv.org/abs/1309.4178",
+        "read_scope": "The scalar nondegenerate potential well with vector-bundle lower-order matrix terms, and its theorem scope.",
+        "relevance": "Applicability check only. The new proof uses an actual auxiliary matrix eigenproblem plus uniform elliptic localization; it does not directly apply this theorem to a general k-dependent effective pseudodifferential operator."
       }
     ]
   }
