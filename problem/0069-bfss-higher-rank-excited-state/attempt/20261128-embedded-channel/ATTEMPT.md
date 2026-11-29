@@ -6,9 +6,65 @@
 
 **状态：未解决。** 没有建立新的 SU(3) 正能本征态，没有排除一个完整正能区间，也没有证明 SU(3) 正点谱有上界。
 
-**一句话结论：** 同一实际井归一化场的有限 crest 观测 germ 核已经闭合；现在又从完整全局物理能量证明了正则边界的快变量矩控制，使同一个实际本征场的高快模边界回注获得任意固定指数率的绝对上界。选定核心振幅与全局归一化的关系、完整低带边界匹配及全部开放渠道的相干出射仍未解决。
+**一句话结论：** 在当前高权、井能附近的实际本征族中，所有留在缩放紧区域的质量只能进入完整旋转井；另已证明全 SU(2) 子空间的第二行最高权能量界，因而整个保留子能带的相对角动量都有统一下界。质量逃向缩放无穷远、完整低带边界匹配与全部开放渠道的精确相干出射核仍未解决。下方旧记录按各自 checkpoint 阅读。
 
-## 本次实际边界源闭合
+## 本次完整低带与同场核心定位
+
+续于 cache `fd02bc5b69e4b090dffe6b1073a8a746d83d73f6`。本次新增三份解析证明：[完整低能主能面](work/low-sheet-energy.md)、[实际紧核心集中](work/compact-core-concentration.md)、[完整子角动量预算](work/child-angular-budget.md)。没有作数值谱、轨道或散射计算。
+
+**完整低能主能面已分类。** 在同一旋转井的归一化
+\[
+\epsilon k=j=\frac{\sqrt3}{2},\qquad E_0=\frac92,
+\qquad \lambda_k=(k,k,0,0)
+\]
+下，先固定完整快占据 cutoff，再令 $k\to\infty$。所有中性占据只有
+\[
+000,\quad200,020,002,\quad400,040,004,\quad111
+\]
+可能到达井能附近；其余主势有同一个严格下界 $\inf U_n>21/4$。证明覆盖完整非等腰 Gram 锥，保留全部快／Cartan 修饰与两个 triangle circulation。四量子带与异根两量子带的实 allowed sublevel 还满足严格分离
+\[
+\inf_G\max(U_{4,c},U_{2,a})^3
+=\frac{81}{8}(5+\sqrt{21})>E_0^3\qquad(a\ne c).
+\]
+这不删除禁阻区域的实际交叉或相干返回。每一 pair 主流的 spectator 都作直线运动；固定 rank-four 角动量给出在 $\operatorname{tr}G\le R^2$ 内总驻留时间不超过 $2R^2/j$。真空主流也完全逃逸。
+
+**集中结论针对同一个实际本征场。** 若完整物理场满足
+\[
+\|\Psi_\epsilon\|=1,\qquad
+\mathscr H_\epsilon\Psi_\epsilon=z_\epsilon\Psi_\epsilon,
+\qquad z_\epsilon\longrightarrow E_0,
+\]
+则对任何支撑与等边井轨道 $\mathcal W$ 分离的紧缩放构型 cutoff，
+\[
+\boxed{\|\chi(X/L)\Psi_\epsilon\|\longrightarrow0.}
+\]
+普通缩放测度的二次、四次角动量 Casimir 首先排除紧区域内非正则 commuting 构型。轴切片矩估计再支付完整快尾和慢动量尾；有限实际列的伴随直接作用于同一全局本征场。在两量子带的实 crossing 处保留整个简并簇，其异根首阶块因真实占据距离而为零，故各根 trace measure 独立不变而无须删除相干项。完整 leading projection 的收缩性给全局有限测度；驻留时间界遂排除所有 pair／真空紧质量，只剩 $T_{111}$ 井。
+
+若另有 $z_\epsilon\le E_0+C\epsilon$，该场的井部分还以任意预先指定的多项式精度进入一个统一有限正常层空间。有限秩指约化 multiplicity space，完整且随 $k$ 增长的 magnetic 因子保留。**只要某个缩放紧集确实携带正比例质量，选定核心与全局归一化的比例现在就有正下界**，此前高快边界返回的绝对指数界可在这个分支转成相对核心比较。仍不能排除所有质量逃向 $|X|/L\to\infty$；多项式核心定位也不等于隧穿尺度的相对误差控制。
+
+**完整 SU(2) 子角动量预算已得到新指数。** 对实际全物理 SU(2) Hamiltonian，在普通 Spin(9) 类型 $\nu$ 上证明
+\[
+\boxed{H_2|_\nu\ge c_*(\nu_2-C_*)_+^{4/3}.}
+\]
+这是完整闭形式不等式，适用于全部快模、全部 fermion、点谱与连续谱。固定 color Gram 后使用右 Spin(8) 分枝与完整 spin 补偿，避免对移动最大奇异轴作未付微分；再以真实四次势支付横向角动量。它不是阈值以下结合能估计。
+
+因此整个 $\mathbf1_{[0,C_E L]}(H_2)$ 子能带都有 $\nu_2=O(L^{3/4})$。精确 tensor support 给
+\[
+\ell_{\rm rel}\ge k-\nu_2-2
+\quad\Longrightarrow\quad
+\boxed{\ell_{\rm rel}\ge k-C_1\sqrt{k}-C_2.}
+\]
+所有激发二聚体、能级简并和相干叠加均保留。完整 binary 比较算子的 $R^3$ 径向 current 因而有不依赖子阈值距离的严格正项；但实际 SU(3) 耦合、能带投影和 partition overlap 的交换子，以及无界乘子的定义域仍须支付，不能由比较 current 宣布全算子边界值存在。
+
+**已经实际检查了外区接法。** 直接套主仓旧外区逆不成立：其 $\lambda_3>4$ 限制与当前父类型不同，完整 child 谱带也不再有旧有限窗的截断 Gram 逆。事实上对全 $P_\Lambda=\mathbf1_{[0,\Lambda]}(H_2)$ 和任意固定 child cutoff，实际逃逸 charge packets 给出
+\[
+\|P_\Lambda-P_\Lambda\theta(B/r)^2P_\Lambda\|=1.
+\]
+这是完整 child 投影的算子范数结论，未据此判定每个 parent fiber 或实际候选。另按主仓已付的兼容 aggregate current 加二次径向权，其真实 bulk／neck 预算分别仍为 $C_Er^{1/2}n_r^2$ 和 $C_Ern_r^2$，不能仅靠把外端推远吸收。更强的实际同场估计仍可能成立，但并未由这些已有界提供。
+
+**接下来的实际关口。** 对缩放无穷远分支，须保留三体真空、连续 child 谱及完整 partition，支付新的实际外区 current／边界估计；对井质量分支，继续支付完整低带同场边界关系及禁阻交叉的相对精度，再判定全部真实出射振幅的共同核。两项均未由散射完备性、局部正 Gram 或比较算子替代。当前结果只覆盖这个高权／近井能量机制；其他高能几何、增长正常数与全扇区共同上界仍属原命题的量词。
+
+## 前次实际边界源闭合
 
 续于 cache `9f564ce7e507a4a13a5c3204f2f050d9c6fd782b`。[正则边界快变量矩](work/regular-collar-moment.md) 证明此前保留的局部矩确能由同一个场的全局物理 form 能量控制，而非另加假设。对固定紧正则 slow 区域 $K_c$，完整 fast 变量不作截断，有
 \[

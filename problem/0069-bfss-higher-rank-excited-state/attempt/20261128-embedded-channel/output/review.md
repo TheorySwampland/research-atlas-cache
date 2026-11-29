@@ -1,6 +1,26 @@
 # 解析审查记录
 
-## 本次实际边界矩审查
+## 本次完整低带与同场集中审查
+
+续于 cache `fd02bc5b69e4b090dffe6b1073a8a746d83d73f6`。根和三项独立审查分别核对 [low-sheet-energy.md](../work/low-sheet-energy.md)、[compact-core-concentration.md](../work/compact-core-concentration.md)、[child-angular-budget.md](../work/child-angular-budget.md)。没有作数值模拟或谱离散化。
+
+**完整主能面。** 共同角势只在先固定完整 occupation cutoff 后使用；有限 fast／Cartan Spin(7) 权和实际 parent Casimir 支付统一主符号，未外推到 occupation 与 $k$ 同阶。中性同奇偶规则、奇支的三个最小模式、偶支的完整 scalene Gram 优化以及单根 $N\ge6$ 的 sharp infimum 分别核对。严格隙和 $4/2$、$4/4$ allowed sublevel 分离覆盖整个正 Gram 锥，未只验等腰切片。后一分离不删除 forbidden crossing。
+
+**实际有限测度。** Cartesian IMS 控制紧构型的 semiclassical 动量尾；中央二次／四次 Casimir 的最高齐次项给 rank-four angular momentum，排除 compact 非正则 commuting 极限。有限高阶角算子转移到 compact phase 测试上，未预设 Cartesian 四阶 Sobolev 矩。轴切片到内禀 normal tube 先实施完整 leading fast unitary，再只比较有限 Hermite 近似；基点位移的 $\epsilon^2t^2$ 由一个实际慢半经典导数支付，未对未知全场作需要高快矩的 Taylor 展开。
+
+**同场 current。** 保留每个 crossing 的完整 cluster，只在其补空间解有隙 Sylvester 方程；实际 finite-order 列的伴随直接作用于同一全局 $L^2$ 本征场，残差先在负 Sobolev 空间控制，再经 compact phase 测试进入 current。两量子异根占据距离为四，首阶 Hamiltonian／Berry 项不能连接它们。完整 matrix measure 的非对角 coherence 保留，但首阶 trace current 无跨根馈入。leading projection 的收缩性和全 magnetic trace 给总质量不超过一；有限 root cover 与单位分解不放大该限度。完整流、rank-two approximation 界及紧驻留积分共同排除所有 pair／真空有限不变测度，没有以非捕获一句话代替量子推导。
+
+**有限正常层的准确限度。** 在 $z\le E_0+C\epsilon$ 下，缓冲 phase cutoff 与实际 adjoint residual 支付任意预先指定幂的 annulus ellipticity，再接到同一场的辅助井方程。互补谱隙为 $\delta\epsilon$，故高正常层尾为相应多项式高阶。固定秩只指约化 multiplicity space；完整 magnetic 因子随 $k$ 增长而保留。正比例核心只在存在正比例 compact mass 的分支得到；缩放无穷远逃逸及指数相对 WKB 精度均未假定。
+
+**全 SU(2) 形式界。** 固定 color Gram 后的 Haar 分解使物理类型成为 body coefficient 的严格左类型；右 Spin(8) 的全部分枝满足 $\mu_1\ge\nu_2$。实际 orbital 导数为 $\mathcal R_A+S_A$，完整 Clifford spin 的固定预算按范数扣除。逐点 wedge Cauchy 界的常数、两半动能的分配、实际 quartic identity 和 $s_1$ 的精确极小值分别重推。闭形式延拓只用已得常数下界，不预设极限场的独立动能／势能矩。全子谱投影的第二行界涵盖连续与点谱，未将主仓较粗的总角标签 $O(E^{3/2})$ 重写为新结果。
+
+**完整渠道角动量与比较 current。** Tensor support 由 cyclic lowest/highest vector 直接证明，并对照 Khare 的 PRV 公式；Spin(9) 到 Spin(8) 分枝对照 Molev §4.1。(全部实际 child) $\otimes\mathcal H_\ell\otimes(44\oplus84\oplus128)$ 给精确 $\ell\ge k-\nu_2-2$。径向半密度常数 12、$R^3$ current 的量子项 $-3\epsilon^2/2$ 均核对。current 的阈值统一正性只在完整 binary 比较算子的指定域上得到；真实耦合、能带投影及 partition cutoff 项没有设零，未声称 LAP 或 SU(3) 紧性。
+
+**实际外区接法的否定检查。** 根重新读取 pinned `global-exterior-feshbach.md` 的 (1),(6)–(14)、`growing-energy-smooth-elimination.md` 的 (1),(5)–(12)，确认旧投影确用 $\nu_2>2$ 的有限 child 窗及 $\lambda_3>4$ 的完整补隙。全 child cutoff-Gram 范数一的证明直接用 `su2-positive-eigenfunction-decay.md` 的 (5)–(10) 构造物理 charge Weyl packet，再通过 $H_2=Q^2$ 的谱定理投影，未预设 Hamiltonian 二次图范数；该反例未声称落入每一个 parent／离散纤维。`su3-aggregate-weak-virial.md` 的 (2),(5),(9),(43),(45) 显示二次径向权的实际源与 neck 预算增长，且 $n_r$ 含真实 graph／source 范数。已付兼容 aggregate 与尚未拼接的纯 spectator $A_3$ 严格区分。这是现有证明预算不足，未把上界增长误说成实际误差必有坏符号或更强紧性不可能。
+
+**文献适用边界。** 重新核对 Grigis–Martinez 与 Martinez–Sordoni 的实际传播、真实井态可见性和 crossing coupling 假设；标量双带定理不直接支付完整简并 BFSS 匹配。Jecko 的矩阵非捕获定理要求其指定的有限矩阵无穷远结构，不能仅凭本轮各根逃逸就用于具有实际 child operator 和多 partition 的外区。此次以原始论文核对具体接口，未声称检索穷尽或无新相关成果。
+
+## 前次实际边界矩审查
 
 续于 cache `9f564ce7e507a4a13a5c3204f2f050d9c6fd782b`。根及三项独立审查逐式核对 [regular-collar-moment.md](../work/regular-collar-moment.md) 的 L.1–23，以及 [full-fast-remainder.md](../work/full-fast-remainder.md) 新增 R.33–35。
 

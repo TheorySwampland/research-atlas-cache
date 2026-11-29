@@ -33,7 +33,7 @@
       "cap_condition": "Absorption vanishes on the constructed support; a zero-absorption ball |x|<=A/h with A>2/9 suffices."
     }
   },
-  "result_status": "Unresolved spectral problem. Actual finite7 matching proves small-crest nonexceptionality and complete physical fixed-energy P7 injection, with zero full crest-observation germ kernel at every fixed finite normal level near the true minimum. The complete high-fast block has a same-Agmon-weight inverse and Schur bound. A new global physical form estimate now pays its actual collar source, giving arbitrary fixed exponential-rate absolute high-Q boundary return for the same normalized eigenfield. Monotone isosceles repeated-switch scales cannot improve the single-switch action. Selected-core/global normalization, complete low-band boundary matching, coherent amplitudes in all excited SU2 channels and a uniform all-sector SU3 positive-point upper bound remain unproved.",
+  "result_status": "Unresolved spectral problem. The actual rectangular high-parent near-well eigenfamily has all scaled-compact mass concentrated at the complete equilateral T111 well; O(epsilon) energy excess gives same-field finite normal-core localization, and positive compact mass pays the core/global ratio on that branch. A new full physical SU2 form bound H2|nu>=c*(nu2-C)_+^(4/3) controls the entire child spectral band and forces all admitted relative partial waves to be k-O(sqrt(k)). Exact comparison-current positivity is uniform at child thresholds. Scaled-infinity mass, actual all-partition coupling and low-band matching, exponentially relative transport and the coherent all-open-channel kernel remain unproved. No new SU3 eigenstate, empty full positive interval or all-sector positive-point upper bound is claimed.",
   "deduction": [
     "Threshold-free real-axis exterior contraction O(R^(-3/2)) in inherited 1<s<5/4 graph spaces.",
     "Exact complete closed-source reinjection O(R^(-5/2)) and open-closed-open feedback O(R^(-4)) operator bounds.",
@@ -157,7 +157,14 @@
     "For the actual T111/P004 sheets with true isosceles crest switches, a path with an odd number of switches satisfies L>=Sstar+G(c1)-G(c2)+...+G(cN), where G=ST+SP-Sstar is strictly convex and nonnegative. A monotone crest-scale sequence gives a nonnegative single-valley alternating sum, so this complete repeated-switch subclass cannot improve the one-switch minimum; equality only removes zero-length switch pairs. Conversely the actual local same-sheet distance difference has cubic coefficient (208/9-55/(4*c^3))/(24*n(c)^3), which changes sign. Both uniform distance orderings used by a simple uncrossing shortcut are false. This does not prove a lower-action global repeated path, does not eliminate returning-scale patterns, and does not reduce general scalene switches.",
     "The actual fixed-axis slice admits a uniform regular-collar fast-moment bound on the entire global physical form domain: ||t psi||_Kc^2 <= C_Kc*(q_global[Psi]+||Psi||^2). The proof uses the globally reconstructed multiplier chi_e(b_e)*exp(-sqrt(1+|beta|^2))*theta_N(t). The exact Gauss fast rotation annihilates radial theta_N, and the fast-linear slow derivative has no b_e component. Its only dangerous commutator is epsilon^2*t times the same multiplier. The exact physical axis quartic potential absorbs the resulting epsilon^4*||t m_N psi||^2 before N tends to infinity. Bounded physical-gradient multipliers and charge-core approximation pay the domain steps; no unproved separate kinetic/potential moment or compact-chart comparison at unbounded beta is used.",
     "The same global-form estimate pays every compact regular slow cutoff graph norm and bounds the actual form-dual boundary source by ||Q_M[Hscaled,chi]psi||_(Y_Q^*) <= C*epsilon*sqrt(q_global[Psi]+||Psi||^2). Combining it with the previously proved separated-support inverse gives an absolute C_a*epsilon*sqrt(1+Lambda)*exp(-a*d/epsilon) high-Q boundary response for the same globally normalized eigenfield of scaled energy at most Lambda. Every fixed a is available after a correspondingly larger fixed complete cutoff M(a); the coherent local Schur return has the extra epsilon*sqrt(M(a)+1) factor. The previous unpaid collar norm is now controlled. Low-band boundary data and the ratio of selected-core amplitude to global normalization remain explicit and unresolved.",
-    "A direct full-occupation tail consequence is ||Q_M psi||_K0^2 <= C_K*(q_global[Psi]+||Psi||^2)/(M+2), obtained by applying the actual compact-chart form coercivity to chi*psi after the new localization theorem. The pointwise scalar chi commutes with the moving occupation projection, so no projection derivative or epsilon*sqrt(M) restriction is needed for this L2 estimate. If the local norm is at least delta and the global form-plus-norm is at most B, a fixed M+2 >= 2*C_K*B/delta^2 detects a retained norm at least delta/sqrt(2). This detects the complete retained occupation space only; it does not show mass in the chosen rotating well or in its T111 direction."
+    "A direct full-occupation tail consequence is ||Q_M psi||_K0^2 <= C_K*(q_global[Psi]+||Psi||^2)/(M+2), obtained by applying the actual compact-chart form coercivity to chi*psi after the new localization theorem. The pointwise scalar chi commutes with the moving occupation projection, so no projection derivative or epsilon*sqrt(M) restriction is needed for this L2 estimate. If the local norm is at least delta and the global form-plus-norm is at most B, a fixed M+2 >= 2*C_K*B/delta^2 detects a retained norm at least delta/sqrt(2). This detects the complete retained occupation space only; it does not show mass in the chosen rotating well or in its T111 direction.",
+    "In the actual rectangular-parent scaling lambda_k=(k,k,0,0), epsilon*k=sqrt(3)/2, E0=9/2, every first-fixed complete occupation cutoff has the common full-Gram principal symbol 2*tr(G*Xi^2)+(j^2/2)*tr(G^-1)+n_a*a+n_b*b+n_c*c. Neutrality forces common occupation parity. The only sheets reaching the well-energy region are 000, the three N=2 single-root sheets, the three N=4 single-root sheets, and the complete 111 band. Every other neutral principal potential has one uniform strict gap above 21/4, proved by the full scalene Gram minimization and finitely many minimal occupation patterns. All fast/Cartan decorations and both triangle circulations remain. No uniform bounded-fast-spin asymptotics for occupation growing with k is asserted.",
+    "The full-shape allowed-sublevel separation is inf_G max(U_4c,U_2a)^3=81*(5+sqrt(21))/8>E0^3 for distinct roots; the distinct N=4 value is 81*(2+sqrt(3))/2. This keeps the mandatory inter-root crossing in the forbidden region rather than deleting it. Every retained pair principal flow is the actual central-force child plus free spectator: fixed rank-four angular momentum forces each simple bivector norm at least j, hence both-time complete escape and at most 2*R^2/j total residence in tr(G)<=R^2. The vacuum is also complete free escape. Finite invariant trace measures on these full flows therefore vanish, with no global tightness premise.",
+    "For actual globally normalized SU3 eigenfamilies in lambda_k=(k,k,0,0), epsilon*k=sqrt(3)/2 and z_epsilon->9/2, all scaled-compact mass can only concentrate at the equilateral T111 well orbit. The proof first uses actual Cartesian IMS and the leading quadratic/quartic central characters to exclude compact nonregular commuting mass. It then pays the fixed-axis to intrinsic-normal comparison root by root, controls full occupation and slow-momentum tails, takes the adjoint of complete-cluster actual finite-order columns on the same global field, and derives root-wise trace invariance. Distinct N=2 roots have exactly zero first-order cross block by actual occupation distance four; their full off-diagonal coherent measure is retained. Orthogonal intrinsic leading projections, a square partition and the full magnetic trace give total measure at most one. Complete nontriangle residence bounds force all compact nontriangle mass to vanish. All mass escaping to |X|/L->infinity remains possible.",
+    "If the same actual eigenfamily also satisfies z_epsilon<=E0+C*epsilon, its well coefficient can be localized into a uniformly finite normal-level auxiliary spectral space at every prescribed fixed polynomial order. Buffered elliptic annuli and compact momentum tests pay the adjoint distribution residual; the complementary spectral gap delta*epsilon gives a tail O(epsilon^(A-1)). The rank is finite only in the reduced multiplicity space, with the full growing magnetic factor retained. A positive scaled-compact mass fraction then implies a positive selected-core/global norm ratio on that subsequence, permitting the prior absolute high-Q boundary estimate to be compared with the same core amplitude. This is not exponential WKB relative accuracy and does not exclude the scaled-infinity branch.",
+    "The actual complete physical SU2 Hamiltonian satisfies the closed-form lower bound H2|_nu >= c_star*(nu_2-C_star)_+^(4/3), with no fast cutoff, no point-spectrum assumption and all 48 real Clifford fermions retained. At fixed color Gram, Haar orbit disintegration makes the body coefficient strictly left-nu; the right Spin8 branching mu_1>=nu_2 controls the orbital derivative after subtracting only the fixed full spin norm. The pointwise wedge estimate gives kinetic control m_nu^2/(2*r_perp^2). Splitting the kinetic estimate and using the exact quartic singular-value identity yields the stated exponent and a constant lower bound that extends by physical form closure without separate global kinetic/potential moments. Thus the entire spectral band [0,Lambda], including its continuous part, has nu_2<=C_star+(Lambda/c_star)^(3/4).",
+    "Exact tensor support, proved by a cyclic lowest/highest vector and checked against the PRV formula, gives relative ell>=k-nu_2-2 in the full child tensor relative-orbital tensor (44+84+128) channel. On every energetically buffered actual child band [0,C_E*L], the new full-H2 bound gives ell>=k-C1*sqrt(k)-C2 and epsilon^2*ell*(ell+7)>=j^2*(1-O(k^-1/2)), retaining every excited child and degeneracy. The exact radial comparison identity i/epsilon*[K,A3]=3*p*R^2*p+epsilon^2*(ell*(ell+7)+12)-3*epsilon^2/2 yields positivity independent of distance from each child threshold. The complete SU3 coupling, child projection, partition commutator and unbounded multiplier domain are not discharged by this comparison identity.",
+    "A direct extension of the pinned exterior inverse was checked and fails its hypotheses: its lambda3>4 full complementary gap and compact-resolvent child nu2>2 finite-window Gram do not apply to the current lambda3=0 parent with the retained three-body scalar channel. On the full child projector P_Lambda, actual escaping charge Weyl packets prove ||P_Lambda-P_Lambda*theta(B/r)^2*P_Lambda||=1 for every fixed r and Lambda>0; this is a full-child operator statement, not a classification of every parent fiber. The already matched aggregate weak-current budget at quadratic radial weight b=2 is only C_E*r^(1/2)*n_r^2 in the bulk and C_E*r*n_r^2 at the Hamiltonian neck, with fixed-energy-window constants and complete graph/source annular norms. It cannot directly absorb the new comparison positivity by taking a distant exterior. These are precise limits of the existing proof, not a negative-sign claim or a no-tightness theorem."
   ],
   "inherited_not_new": [
     "Complete finite core matching identity M=A-iT*T.",
@@ -784,6 +791,49 @@
       "read_scope": "Primary paper: Lie-triple criterion p448; Lemma1 p449; Theorem1 and uniqueness p451; standard embedding structure in Proposition1.",
       "relevance": "Explicit input for classifying the actual residual-line reflection closure in HP4. The BFSS dynamical full span, reflection closure and physical representation obstruction are proved separately.",
       "role": "Read-only primary geometric classification; not a BFSS spectral or scattering theorem."
+    },
+    {
+      "author": "Alexander I. Molev",
+      "title": "Gelfand-Tsetlin bases for classical Lie algebras",
+      "version": "arXiv:math/0211289v2",
+      "url": "https://arxiv.org/pdf/math/0211289",
+      "read_scope": "Section4.1, equation4.4, printed page48 (PDF page50), and Theorem4.1. Exact B_n to D_n interlacing including integer/half-integer consistency.",
+      "relevance": "Primary input for the right Spin8 Casimir support at fixed physical SU2 Gram. The moving-axis full-H2 form estimate is proved separately.",
+      "role": "Read-only primary representation or scattering scope input; not a new BFSS spectral conclusion."
+    },
+    {
+      "author": "Apoorva Khare",
+      "title": "Representations of complex semi-simple Lie groups and Lie algebras",
+      "version": "arXiv:1208.0416",
+      "url": "https://arxiv.org/pdf/1208.0416",
+      "read_scope": "Section3.1 and Theorem3.1, printed pages10-11; the PRV tensor multiplicity formula and its necessary weight support.",
+      "relevance": "Checks the exact tensor-support implication used for the relative partial-wave lower bound. The note also supplies a direct cyclic-vector proof of the required implication.",
+      "role": "Read-only primary representation or scattering scope input; not a new BFSS spectral conclusion."
+    },
+    {
+      "author": "Thierry Jecko",
+      "title": "Non-trapping condition for semiclassical Schrodinger operators with matrix-valued potentials",
+      "version": "Author manuscript dated2004-11-30",
+      "url": "https://jecko.perso.math.cnrs.fr/fich/nouv2-codim1.pdf",
+      "read_scope": "Section1, Theorem1.3, the finite-matrix long-range limit M_infinity and Section3 matrix escape-current structure.",
+      "relevance": "Scope check only. Individual BFSS pair-flow nontrapping does not verify a finite matrix asymptotic limit or an actual full-child/all-partition limiting-absorption theorem.",
+      "role": "Read-only primary representation or scattering scope input; not a new BFSS spectral conclusion."
+    },
+    {
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/su3-aggregate-weak-virial.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-aggregate-weak-virial.md",
+      "read_scope": "Equations2,5,7-9 and43-45: the same-field charge feedback, compatible aggregate generator and full Hamiltonian neck error, with fixed physical-energy-window constants.",
+      "role": "Read-only actual exterior hypothesis and domain audit; no wholesale extension to the new rectangular-parent continuum-child regime."
+    },
+    {
+      "repository": "ACACIA0047/bfss-matrix-model",
+      "commit": "5394bf6c33dceef59993e4a8b5145716daa3bcfa",
+      "path": "research/bfss-higher-rank-excited-states/work/su2-positive-eigenfunction-decay.md",
+      "url": "https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-positive-eigenfunction-decay.md",
+      "read_scope": "Equations5-10: full physical scalar tube, Weyl equivariance, actual charge embedding and diagonal/off-diagonal defects used for the escaping packet Gram obstruction.",
+      "role": "Read-only source for the exact exterior-hypothesis audit."
     }
   ],
   "workflow": {
@@ -792,28 +842,37 @@
     "commit_message": "Attempt 0069-bfss-higher-rank-excited-state/20261128-embedded-channel"
   },
   "continuation": {
-    "parent_cache_commit": "9f564ce7e507a4a13a5c3204f2f050d9c6fd782b",
-    "user_facing_review_date": "2026-11-28",
-    "report": "work/regular-collar-moment.md",
+    "parent_cache_commit": "fd02bc5b69e4b090dffe6b1073a8a746d83d73f6",
+    "user_facing_review_date": "2026-11-29",
+    "report": "work/compact-core-concentration.md",
     "supporting_report": [
-      "work/full-fast-remainder.md",
-      "work/crest-transport.md"
+      "work/low-sheet-energy.md",
+      "work/child-angular-budget.md",
+      "work/regular-collar-moment.md",
+      "work/full-fast-remainder.md"
     ],
-    "objective_priority": "Pay the actual high-fast boundary source for the same globally normalized physical candidate, preserving the entire retained low-band boundary problem and the original all-sector positive-point objective.",
+    "objective_priority": "Advance the original positive-point objective by locating the same actual high-parent eigenfield in the complete low-band system and controlling every energetically retained excited child angular sector, without replacing the outgoing-kernel test by completeness or a comparison source.",
     "new_derivation": [
-      "The actual fixed-axis slice admits a uniform regular-collar fast-moment bound on the entire global physical form domain: ||t psi||_Kc^2 <= C_Kc*(q_global[Psi]+||Psi||^2). The proof uses the globally reconstructed multiplier chi_e(b_e)*exp(-sqrt(1+|beta|^2))*theta_N(t). The exact Gauss fast rotation annihilates radial theta_N, and the fast-linear slow derivative has no b_e component. Its only dangerous commutator is epsilon^2*t times the same multiplier. The exact physical axis quartic potential absorbs the resulting epsilon^4*||t m_N psi||^2 before N tends to infinity. Bounded physical-gradient multipliers and charge-core approximation pay the domain steps; no unproved separate kinetic/potential moment or compact-chart comparison at unbounded beta is used.",
-      "The same global-form estimate pays every compact regular slow cutoff graph norm and bounds the actual form-dual boundary source by ||Q_M[Hscaled,chi]psi||_(Y_Q^*) <= C*epsilon*sqrt(q_global[Psi]+||Psi||^2). Combining it with the previously proved separated-support inverse gives an absolute C_a*epsilon*sqrt(1+Lambda)*exp(-a*d/epsilon) high-Q boundary response for the same globally normalized eigenfield of scaled energy at most Lambda. Every fixed a is available after a correspondingly larger fixed complete cutoff M(a); the coherent local Schur return has the extra epsilon*sqrt(M(a)+1) factor. The previous unpaid collar norm is now controlled. Low-band boundary data and the ratio of selected-core amplitude to global normalization remain explicit and unresolved.",
-      "A direct full-occupation tail consequence is ||Q_M psi||_K0^2 <= C_K*(q_global[Psi]+||Psi||^2)/(M+2), obtained by applying the actual compact-chart form coercivity to chi*psi after the new localization theorem. The pointwise scalar chi commutes with the moving occupation projection, so no projection derivative or epsilon*sqrt(M) restriction is needed for this L2 estimate. If the local norm is at least delta and the global form-plus-norm is at most B, a fixed M+2 >= 2*C_K*B/delta^2 detects a retained norm at least delta/sqrt(2). This detects the complete retained occupation space only; it does not show mass in the chosen rotating well or in its T111 direction."
+      "In the actual rectangular-parent scaling lambda_k=(k,k,0,0), epsilon*k=sqrt(3)/2, E0=9/2, every first-fixed complete occupation cutoff has the common full-Gram principal symbol 2*tr(G*Xi^2)+(j^2/2)*tr(G^-1)+n_a*a+n_b*b+n_c*c. Neutrality forces common occupation parity. The only sheets reaching the well-energy region are 000, the three N=2 single-root sheets, the three N=4 single-root sheets, and the complete 111 band. Every other neutral principal potential has one uniform strict gap above 21/4, proved by the full scalene Gram minimization and finitely many minimal occupation patterns. All fast/Cartan decorations and both triangle circulations remain. No uniform bounded-fast-spin asymptotics for occupation growing with k is asserted.",
+      "The full-shape allowed-sublevel separation is inf_G max(U_4c,U_2a)^3=81*(5+sqrt(21))/8>E0^3 for distinct roots; the distinct N=4 value is 81*(2+sqrt(3))/2. This keeps the mandatory inter-root crossing in the forbidden region rather than deleting it. Every retained pair principal flow is the actual central-force child plus free spectator: fixed rank-four angular momentum forces each simple bivector norm at least j, hence both-time complete escape and at most 2*R^2/j total residence in tr(G)<=R^2. The vacuum is also complete free escape. Finite invariant trace measures on these full flows therefore vanish, with no global tightness premise.",
+      "For actual globally normalized SU3 eigenfamilies in lambda_k=(k,k,0,0), epsilon*k=sqrt(3)/2 and z_epsilon->9/2, all scaled-compact mass can only concentrate at the equilateral T111 well orbit. The proof first uses actual Cartesian IMS and the leading quadratic/quartic central characters to exclude compact nonregular commuting mass. It then pays the fixed-axis to intrinsic-normal comparison root by root, controls full occupation and slow-momentum tails, takes the adjoint of complete-cluster actual finite-order columns on the same global field, and derives root-wise trace invariance. Distinct N=2 roots have exactly zero first-order cross block by actual occupation distance four; their full off-diagonal coherent measure is retained. Orthogonal intrinsic leading projections, a square partition and the full magnetic trace give total measure at most one. Complete nontriangle residence bounds force all compact nontriangle mass to vanish. All mass escaping to |X|/L->infinity remains possible.",
+      "If the same actual eigenfamily also satisfies z_epsilon<=E0+C*epsilon, its well coefficient can be localized into a uniformly finite normal-level auxiliary spectral space at every prescribed fixed polynomial order. Buffered elliptic annuli and compact momentum tests pay the adjoint distribution residual; the complementary spectral gap delta*epsilon gives a tail O(epsilon^(A-1)). The rank is finite only in the reduced multiplicity space, with the full growing magnetic factor retained. A positive scaled-compact mass fraction then implies a positive selected-core/global norm ratio on that subsequence, permitting the prior absolute high-Q boundary estimate to be compared with the same core amplitude. This is not exponential WKB relative accuracy and does not exclude the scaled-infinity branch.",
+      "The actual complete physical SU2 Hamiltonian satisfies the closed-form lower bound H2|_nu >= c_star*(nu_2-C_star)_+^(4/3), with no fast cutoff, no point-spectrum assumption and all 48 real Clifford fermions retained. At fixed color Gram, Haar orbit disintegration makes the body coefficient strictly left-nu; the right Spin8 branching mu_1>=nu_2 controls the orbital derivative after subtracting only the fixed full spin norm. The pointwise wedge estimate gives kinetic control m_nu^2/(2*r_perp^2). Splitting the kinetic estimate and using the exact quartic singular-value identity yields the stated exponent and a constant lower bound that extends by physical form closure without separate global kinetic/potential moments. Thus the entire spectral band [0,Lambda], including its continuous part, has nu_2<=C_star+(Lambda/c_star)^(3/4).",
+      "Exact tensor support, proved by a cyclic lowest/highest vector and checked against the PRV formula, gives relative ell>=k-nu_2-2 in the full child tensor relative-orbital tensor (44+84+128) channel. On every energetically buffered actual child band [0,C_E*L], the new full-H2 bound gives ell>=k-C1*sqrt(k)-C2 and epsilon^2*ell*(ell+7)>=j^2*(1-O(k^-1/2)), retaining every excited child and degeneracy. The exact radial comparison identity i/epsilon*[K,A3]=3*p*R^2*p+epsilon^2*(ell*(ell+7)+12)-3*epsilon^2/2 yields positivity independent of distance from each child threshold. The complete SU3 coupling, child projection, partition commutator and unbounded multiplier domain are not discharged by this comparison identity.",
+      "A direct extension of the pinned exterior inverse was checked and fails its hypotheses: its lambda3>4 full complementary gap and compact-resolvent child nu2>2 finite-window Gram do not apply to the current lambda3=0 parent with the retained three-body scalar channel. On the full child projector P_Lambda, actual escaping charge Weyl packets prove ||P_Lambda-P_Lambda*theta(B/r)^2*P_Lambda||=1 for every fixed r and Lambda>0; this is a full-child operator statement, not a classification of every parent fiber. The already matched aggregate weak-current budget at quadratic radial weight b=2 is only C_E*r^(1/2)*n_r^2 in the bulk and C_E*r*n_r^2 at the Hamiltonian neck, with fixed-energy-window constants and complete graph/source annular norms. It cannot directly absorb the new comparison positivity by taking a distant exterior. These are precise limits of the existing proof, not a negative-sign claim or a no-tightness theorem."
     ],
     "executed_checks": [
-      "Root and three independent agents reread or checked the pinned exact slice source and occupation comparison. They verified B_b_e=0, the skew Gauss radial-cutoff identity, all fast-derivative beta growth, the actual density term and full fermion multiplicity.",
-      "The spectral-projector reconstruction, bounded physical-gradient multiplier, global charge-form product rule, fixed-cut potential bound, small-epsilon absorption and Fatou limit were independently audited. No localization estimate presupposes its own fast moment.",
-      "Compact slow cutoff graph admissibility, both terms in the actual charge-form commutator source, the high-Q test-vector moment, buffered derivative-source support and the target plateau were checked against the exact weighted high-block theorem.",
-      "The complete moving-occupation L2 tail and fixed-mass detection corollary were checked directly using the full form comparison and spectral inequality. The occupied low space is not confused with the selected well or a finite-dimensional slow space.",
-      "All proofs are analytic. No trajectory integration, spectral discretization, parameter sampling or numerical scattering calculation was used. The original low-block boundary source, all physical degeneracies and coherent terms remain."
+      "Root and independent agents checked the full scalene Gram minimizations, all neutral minimal occupation patterns, fixed-complete-cutoff angular asymptotics, both-time flow completeness and the compact residence bound analytically.",
+      "Root and independent agents audited Cartesian form localization, leading central-character constraints, the root-wise leading fast unitary, finite-Hermite coordinate comparison, same-field adjoint distribution residual, complete N2 crossing trace current, magnetic trace, square-partition contraction and global finite-measure exhaustion.",
+      "The same-field finite-normal corollary was checked using buffered elliptic compact-phase tests and a delta*epsilon spectral gap. No arbitrary uncut differential adjoint was presumed L2 bounded, and no magnetic rank or exponential-accuracy claim was substituted.",
+      "The full SU2 fixed-Gram right-Casimir argument, actual spin compensation, pointwise wedge bound, exact scalar minimization, form closure, complete spectral band and tensor support were independently rederived. Molev section4.1 equation4.4 and Khare section3.1 Theorem3.1 were opened as primary representation inputs.",
+      "The binary radial half-density term12 and exact R3-current quantum correction were independently checked. The pinned actual exterior Feshbach and aggregate weak-virial source/partition hypotheses were read rather than extrapolated to the current angular sector.",
+      "Primary predissociation and finite-matrix nontrapping theorems were checked for their actual coupling, outgoing microsupport, channel-at-infinity and same-state visibility assumptions. None is directly asserted to prove the complete BFSS outgoing kernel.",
+      "No numerical integration, spectral discretization, parameter sampling or numerical scattering calculation was performed. All writes are confined to the authorized cache attempt.",
+      "The actual exterior test A31-33 was checked against pinned finite-window gap/Gram hypotheses, an actual charge Weyl-packet construction and the exact weak-current radial exponents. The full-child Gram counterexample was not silently restricted to every physical parent fiber; existing upper-bound growth was not confused with an actual bad-sign lower bound."
     ],
-    "next_gate": "Compare the complete retained low-occupation Schur system and its actual boundary data with the finite crossing transport at sufficient relative order, and control the chosen core amplitude relative to the global field when using the absolute high-Q return bound. The fixed-level actual crest-observation germ is already injective; an O(epsilon^2) Schur norm is still insufficient by itself for the first epsilon^3 vertex. Preserve both complete crossing clusters, returning-scale and scalene repeated paths, all excited SU2 channels, growing normal occupation, other high-energy geometries and all child thresholds.",
-    "spectral_status": "Unresolved: no new SU(3) eigenvalue, no proven empty positive interval, no upper bound on SU(3) positive point spectrum.",
+    "next_gate": "For the scaled-infinity branch, pay the actual full-child and all-partition exterior estimate; the new angular comparison positivity alone does not control its coupling, spectral cutoff Gram, neck or multiplier domain. For the positive-well-mass branch, compare the complete retained low-band actual boundary relation with both forbidden crossing transports at error relative to the same tunneling amplitude and test the complete coherent outgoing kernel. Preserve other high-energy geometries, growing normal occupation, every excited child threshold and the final all-sector quantifier.",
+    "spectral_status": "Unresolved: no new SU3 eigenvalue, no proven empty full positive interval, no upper bound on SU3 positive point spectrum.",
     "analytic_only": true
   },
   "continuation_history": [
@@ -1313,10 +1372,35 @@
       "spectral_status": "Unresolved: no new SU(3) eigenvalue, no proven empty positive interval, no upper bound on SU(3) positive point spectrum.",
       "analytic_only": true,
       "exact_symbolic_arithmetic": "The new Python certificate checks exact finite parameter identities for the actual charge-compatible background and residual. It does not approximate trajectories, spectra, scattering amplitudes or connection coefficients."
+    },
+    {
+      "parent_cache_commit": "9f564ce7e507a4a13a5c3204f2f050d9c6fd782b",
+      "user_facing_review_date": "2026-11-28",
+      "report": "work/regular-collar-moment.md",
+      "supporting_report": [
+        "work/full-fast-remainder.md",
+        "work/crest-transport.md"
+      ],
+      "objective_priority": "Pay the actual high-fast boundary source for the same globally normalized physical candidate, preserving the entire retained low-band boundary problem and the original all-sector positive-point objective.",
+      "new_derivation": [
+        "The actual fixed-axis slice admits a uniform regular-collar fast-moment bound on the entire global physical form domain: ||t psi||_Kc^2 <= C_Kc*(q_global[Psi]+||Psi||^2). The proof uses the globally reconstructed multiplier chi_e(b_e)*exp(-sqrt(1+|beta|^2))*theta_N(t). The exact Gauss fast rotation annihilates radial theta_N, and the fast-linear slow derivative has no b_e component. Its only dangerous commutator is epsilon^2*t times the same multiplier. The exact physical axis quartic potential absorbs the resulting epsilon^4*||t m_N psi||^2 before N tends to infinity. Bounded physical-gradient multipliers and charge-core approximation pay the domain steps; no unproved separate kinetic/potential moment or compact-chart comparison at unbounded beta is used.",
+        "The same global-form estimate pays every compact regular slow cutoff graph norm and bounds the actual form-dual boundary source by ||Q_M[Hscaled,chi]psi||_(Y_Q^*) <= C*epsilon*sqrt(q_global[Psi]+||Psi||^2). Combining it with the previously proved separated-support inverse gives an absolute C_a*epsilon*sqrt(1+Lambda)*exp(-a*d/epsilon) high-Q boundary response for the same globally normalized eigenfield of scaled energy at most Lambda. Every fixed a is available after a correspondingly larger fixed complete cutoff M(a); the coherent local Schur return has the extra epsilon*sqrt(M(a)+1) factor. The previous unpaid collar norm is now controlled. Low-band boundary data and the ratio of selected-core amplitude to global normalization remain explicit and unresolved.",
+        "A direct full-occupation tail consequence is ||Q_M psi||_K0^2 <= C_K*(q_global[Psi]+||Psi||^2)/(M+2), obtained by applying the actual compact-chart form coercivity to chi*psi after the new localization theorem. The pointwise scalar chi commutes with the moving occupation projection, so no projection derivative or epsilon*sqrt(M) restriction is needed for this L2 estimate. If the local norm is at least delta and the global form-plus-norm is at most B, a fixed M+2 >= 2*C_K*B/delta^2 detects a retained norm at least delta/sqrt(2). This detects the complete retained occupation space only; it does not show mass in the chosen rotating well or in its T111 direction."
+      ],
+      "executed_checks": [
+        "Root and three independent agents reread or checked the pinned exact slice source and occupation comparison. They verified B_b_e=0, the skew Gauss radial-cutoff identity, all fast-derivative beta growth, the actual density term and full fermion multiplicity.",
+        "The spectral-projector reconstruction, bounded physical-gradient multiplier, global charge-form product rule, fixed-cut potential bound, small-epsilon absorption and Fatou limit were independently audited. No localization estimate presupposes its own fast moment.",
+        "Compact slow cutoff graph admissibility, both terms in the actual charge-form commutator source, the high-Q test-vector moment, buffered derivative-source support and the target plateau were checked against the exact weighted high-block theorem.",
+        "The complete moving-occupation L2 tail and fixed-mass detection corollary were checked directly using the full form comparison and spectral inequality. The occupied low space is not confused with the selected well or a finite-dimensional slow space.",
+        "All proofs are analytic. No trajectory integration, spectral discretization, parameter sampling or numerical scattering calculation was used. The original low-block boundary source, all physical degeneracies and coherent terms remain."
+      ],
+      "next_gate": "Compare the complete retained low-occupation Schur system and its actual boundary data with the finite crossing transport at sufficient relative order, and control the chosen core amplitude relative to the global field when using the absolute high-Q return bound. The fixed-level actual crest-observation germ is already injective; an O(epsilon^2) Schur norm is still insufficient by itself for the first epsilon^3 vertex. Preserve both complete crossing clusters, returning-scale and scalene repeated paths, all excited SU2 channels, growing normal occupation, other high-energy geometries and all child thresholds.",
+      "spectral_status": "Unresolved: no new SU(3) eigenvalue, no proven empty positive interval, no upper bound on SU(3) positive point spectrum.",
+      "analytic_only": true
     }
   ],
   "literature_reassessment": {
-    "review_date_user_timezone": "2026-11-28",
+    "review_date_user_timezone": "2026-11-29",
     "search_scope": "Relevant recent primary BFSS and embedded-spectrum literature; no claim of exhaustive literature exclusion.",
     "paper": [
       {
@@ -1478,8 +1562,32 @@
         "url": "https://arxiv.org/pdf/math-ph/0005006",
         "read_scope": "Section1.1 hypothesesH0-H1 and Section1.2 theorem scope; actual common-domain analytic family and isolated multiplicity-one electronic eigenvalue.",
         "relevance": "Provides an exponential real-time BO template, not a directly applicable degenerate-cluster forbidden matching theorem. An unspecified absolute exponential remainder also does not establish error relative to the actual BFSS tunnelling amplitude."
+      },
+      {
+        "author": "Alexander I. Molev",
+        "title": "Gelfand-Tsetlin bases for classical Lie algebras",
+        "version": "arXiv:math/0211289v2",
+        "url": "https://arxiv.org/pdf/math/0211289",
+        "read_scope": "Section4.1, equation4.4, printed page48 (PDF page50), and Theorem4.1. Exact B_n to D_n interlacing including integer/half-integer consistency.",
+        "relevance": "Primary input for the right Spin8 Casimir support at fixed physical SU2 Gram. The moving-axis full-H2 form estimate is proved separately."
+      },
+      {
+        "author": "Apoorva Khare",
+        "title": "Representations of complex semi-simple Lie groups and Lie algebras",
+        "version": "arXiv:1208.0416",
+        "url": "https://arxiv.org/pdf/1208.0416",
+        "read_scope": "Section3.1 and Theorem3.1, printed pages10-11; the PRV tensor multiplicity formula and its necessary weight support.",
+        "relevance": "Checks the exact tensor-support implication used for the relative partial-wave lower bound. The note also supplies a direct cyclic-vector proof of the required implication."
+      },
+      {
+        "author": "Thierry Jecko",
+        "title": "Non-trapping condition for semiclassical Schrodinger operators with matrix-valued potentials",
+        "version": "Author manuscript dated2004-11-30",
+        "url": "https://jecko.perso.math.cnrs.fr/fich/nouv2-codim1.pdf",
+        "read_scope": "Section1, Theorem1.3, the finite-matrix long-range limit M_infinity and Section3 matrix escape-current structure.",
+        "relevance": "Scope check only. Individual BFSS pair-flow nontrapping does not verify a finite matrix asymptotic limit or an actual full-child/all-partition limiting-absorption theorem."
       }
     ],
-    "latest_followup": "Re-read Qi Theorem3.1 and checked primary predissociation/exponential BO hypotheses against the actual new connector and complete degenerate transport. Recent primary-source search did not supply a direct SU3 kernel theorem; no exhaustive absence claim."
+    "latest_followup": "Re-read the actual propagation and complex-crossing assumptions in Grigis-Martinez2014 and Martinez-Sordoni1806.07142; read Jecko finite-matrix nontrapping conditions and exact primary Spin9/Spin8 and tensor-support statements in Molev and Khare. These inputs do not replace the matched-field BFSS kernel test. The new operator and concentration conclusions are separately derived in this attempt; no exhaustive literature-absence claim is made."
   }
 }
