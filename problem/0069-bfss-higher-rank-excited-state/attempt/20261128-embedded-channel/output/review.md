@@ -1,5 +1,25 @@
 # 解析审查记录
 
+## 本次实际外区与全范数审查
+
+续于 cache `bb06387c1fd20ac792775f8e539723d3dc9da53e`。根及三项独立解析审查交叉核对 [assembled-escape.md](../work/assembled-escape.md) 的 G.1–34、[actual-exterior-current.md](../work/actual-exterior-current.md) 的 AC.1–34、[unprojected-angular-current.md](../work/unprojected-angular-current.md) 的 U.1–32 及 U.21a–b、[escape-current-domain.md](../work/escape-current-domain.md) 的 D.1–18。此次为解析推导，没有数值积分、参数采样或谱离散化。
+
+**全 child 与 charge 轨道。** 任意 $\eta>0$ 的混合角动量／能量下界直接在实际完整 child form 上推导，Young 极小值中的 $k^{-2}\eta^{-3}$ 次数与系数分别复核。所有归一化超荷乘积由同一实际场确定；超荷像不被指派原普通类型，使用完整有限 Clifford 轨道给出的第二行至多 8 的偏移。能量损失用实际全图估计支付，不把 inner complement 假定为独立解，也不引入完整连续子谱的不可逆 cutoff Gram。
+
+**精确几何与退化边缘。** 三个 Jacobi 短轴平方和下界保证平滑最大值至多一支活动。凸性、齐次性、深 binary 上精确 spectator 分支、neck 上的完整 Hessian 下界及正则化四阶导数均逐式检查。Graf correction 的 child Hessian 在纯 spectator 边界趋零时，使用 $H_y\le CH_g$、$(H_g-H_y)^2\le CwH_g$ 与 Euler 导出的向量平方界；没有除以趋零权重或偷用全梯度正性。
+
+**同场实际 source。** 重新读取 pinned weighted defect、continuous source map、threshold complementary reconstruction 与 coupled escape 的实际恒等式。外区起点取 $r_*\ge C(E+1)$，显式保留逆的 $1+E/(c_gr)$ 因子；常数不依赖固定能窗。实际局部本征场与 Schur minimizer 的差由两项 charge cutoff source 重构，因此 $r^3\|g_r\|^2+r^2q_3[g_r]\le Cb_r^2$ 是同场结论。先证明强无权 extraction 图和，再证明较小的 $\sum b_r^2$ 预算，二者用途没有混同。
+
+**bulk 与完整 neck。** 一阶弱 current 将误差写成 $F$ 配对 $af$、$[S,a]f$；不微分未知 $F$ 或快补场。正导数保留后，含 $\sqrt E$ 的源仍给可吸收项及 $\sum(w/r^2)(1+E/r)b_r^2$。嵌套实现采用 spectator current 加实际 scalar correction，不直接交换产生未控的 $a_gU_2g_2$。不同 chart 的系数差及其一阶导数均由实际 charge 方程支付；局部 bare child kinetic 只在固定正则 overlap 从 $V_F\ge-Cr$ 导出。完整 scalar Hamiltonian IMS 保留 $[a_g,\theta]\ne0$ 的项。共同 enlarged 动能另由平方partition与实际 chart 差导数重建，避免在某个 $\theta\to0$ 处借用不存在的正项。
+
+**child 原点和真实质量。** 只作用于 child 的平方partition把渐近 projection 限制在有 buffer 的外区；它与 spectator current 对易，但未假定与 fast projection 对易。完整补场的图估计来自 extraction 与 raw re-embedding 的复合，未从正交性推出图范数。物理外区质量检测直接对 $J_c^*\chi_{c,r}\zeta_I$ 重构，未使用虚假的 $J_c^*\chi_{c,r}=\chi_{c,r}J_c^*$。每个 orbit 成员分别检测后再平均；平均局部质量不被等同于原场局部质量，结论仅使用平均包含原场的固定正权重。
+
+**定义域与极限。** 固定 $L,s>0$ 时，用强无权图和消去最外 cutoff；随后令 $s\downarrow0$，再令 $k\to\infty$。没有预设 cubic moment 或含快投影的全局 self-adjoint flow。内 scaled annulus 由前次紧集中、原场 eigen-IMS 及有限 charge product rule 得到质量和缩放图同时趋零。child-energy 的 $\eta$ 与 source 的 Young 小参数分别选择；固定 $\eta$ 后先取 $k\to\infty$，最后 $\eta\downarrow0$，不损失误差吸收所需的正动能。
+
+**新结论与量词。** G.31 排除指定 $(k,k,0,0)$ 近井实际族的全部或部分缩放无穷远逃逸。加 $O(\epsilon)$ 能量余量后，G.32 的核心范数趋一来自实际列的 leading isometry 与完整井浓缩；多项式余项未改称指数余项。固定两侧井窗的共同核心映射在每个同能 eigenspace 上有统一下界，由违反序列与 G.32 反证；它不适用于不同能量的任意组合。约化固定秩与完整增长 magnetic 因子分别保留。没有据此声称任意核心的出射延拓、完整相干出射核为零、LAP、空正能区间或 SU(3) 正点谱上界。
+
+## 历史审查 checkpoint
+
 ## 本次完整低带与同场集中审查
 
 续于 cache `fd02bc5b69e4b090dffe6b1073a8a746d83d73f6`。根和三项独立审查分别核对 [low-sheet-energy.md](../work/low-sheet-energy.md)、[compact-core-concentration.md](../work/compact-core-concentration.md)、[child-angular-budget.md](../work/child-angular-budget.md)。没有作数值模拟或谱离散化。

@@ -1,5 +1,19 @@
 # 原命题路线重评
 
+## 当前关口：从非零核心到真实出射
+
+**缩放无穷远分支已闭合（续于 cache bb06387c，2026-11-29）。** [拼接逃逸](assembled-escape.md) 将实际全 child 的角动量—能量形式不等式、精确 Graf 几何、完整 charge source／Hamiltonian neck 与实际定义域闭合到同一归一化本征族。对 $\lambda_k=(k,k,0,0)$、$L=(k/(\sqrt3/2))^{2/3}$、$E_k/L\to9/2$，全部范数集中于完整等边 $T_{111}$ 井轨道。前次留下的全部或部分 scaled-infinity 逃逸不再是这个族的备选。
+
+**这个改进来自实际外区估计。** [无谱截断 current](unprojected-angular-current.md) 直接以任意小 $\eta H_2/L$ 代价获得统一 spectator 角项；[实际外区证明](actual-exterior-current.md) 保留加权正导数后，得到统一 $O(\epsilon^2)$ 的 bulk 与完整 neck 余项。[域证明](escape-current-domain.md) 使用强无权图和移除外 cutoff，并以同场 compact concentration、charge product rule 和 eigen-IMS 控制内边界。旧有限 child 窗 Gram 逆没有被重新使用，连续 child 谱、三体真空和整个 inner complement 均保留。
+
+**同能实际本征场现在有非零、唯一的完整核心。** 固定两侧 $O(\epsilon)$ 井能窗内，有限阶实际列及辅助核心投影可共同固定；每个同能 eigenspace 上 $\|\mathcal T_k\Psi\|\ge\frac12\|\Psi\|$，约化重数由固定核心秩控制。这个结果消除了独立的零核心全局 $L^2$ 场，并使此前绝对高快返回界可相对于同一核心比较。它没有为任意核心给出唯一出射延拓，不能直接当作 complete outgoing map 的单射。
+
+**下一步只支付仍缺的接口。** 首先在真实完整保留低带上建立该核心满足的边界关系；保留未知补数据的实际方程，不能自由指定入射场。随后用已经求出的完整 crest 观测与两次 forbidden crossing，证明实际运输误差相对于同一隧穿幅度足够小，最后检验全部实际开放渠道振幅的共同核。任意固定多项式精度不能代替这项相对精度，单一局部正 Gram 不能删除相干消去。这个族的完整出射核若闭合，再扩展到增长正常数、其他高能机制及全部物理标签。
+
+原固定 $(9,9,9,0),C+,\mathrm{even}$ 避阈值诊断窗继续保留；本次没有排除一个完整正能区间，没有构造 SU(3) 本征态，也没有给出原题所需的全扇区正点谱上界。以下是历史 checkpoint，旧的“scaled-infinity 未决”只描述其当时状态。
+
+## 前次紧区域关口
+
 **完整低带与实际紧质量已定位（续于 cache fd02bc5b，2026-11-29）。** [低能主能面](low-sheet-energy.md) 在完整非等腰形状空间中只留下真空、每根的二／四量子带与完整 triangle，其余中性主势统一高于 $21/4$。所有 pair／真空主流完全逃逸，并有定量紧驻留时间界。[实际核心集中](compact-core-concentration.md) 已将它接到同一全局归一化的物理本征场：先由实际 Casimir 排除紧非正则构型，再用全快尾、有限实际列的伴随和完整 crossing trace current，证明 $z_\epsilon\to9/2$ 时全部缩放紧质量只能在等边 $T_{111}$ 井。若能量余量为 $O(\epsilon)$，同一井部分进入统一有限的约化正常层；若井质量有正下界，则此前高快返回绝对界与核心幅度的比例关口已在这个分支支付。全部质量逃向 $|X|/L\to\infty$ 仍是明确备选。
 
 **整个子能带的第二行预算已增强。** [完整子角动量](child-angular-budget.md) 给实际全 $H_2$ 形式界 $H_2|_\nu\ge c(\nu_2-C)_+^{4/3}$，从而对全部子谱带 $[0,C_E L]$ 有 $\nu_2=O(L^{3/4})$。精确 tensor support 进一步强制当前父类型的所有 binary 相对分波满足 $\ell\ge k-C\sqrt k-C'$。这包含连续子谱、全部激发、简并与相干项，不以固定快占据代替实际子谱。比较算子的 $R^3$ current 出现不依赖子阈值距离的正项，但完整 SU(3) coupling、能带投影及 hierarchy cutoff 的交换子仍须在真实域上控制。

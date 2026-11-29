@@ -6,9 +6,52 @@
 
 **状态：未解决。** 没有建立新的 SU(3) 正能本征态，没有排除一个完整正能区间，也没有证明 SU(3) 正点谱有上界。
 
-**一句话结论：** 在当前高权、井能附近的实际本征族中，所有留在缩放紧区域的质量只能进入完整旋转井；另已证明全 SU(2) 子空间的第二行最高权能量界，因而整个保留子能带的相对角动量都有统一下界。质量逃向缩放无穷远、完整低带边界匹配与全部开放渠道的精确相干出射核仍未解决。下方旧记录按各自 checkpoint 阅读。
+**一句话结论：** 当前 $(k,k,0,0)$ 高权、井能附近的实际本征族，其全部范数集中于完整等边 $T_{111}$ 井；此前未排除的缩放无穷远逃逸分支已闭合。再加 $O(\epsilon)$ 能量余量，同一个场的有限约化核心捕获全部主范数，并在每个同能实际本征空间上单射。完整低带边界关系、指数相对匹配和全部开放渠道的精确相干出射核仍未解决；结论尚不覆盖所有高能物理族。下方旧记录按各自 checkpoint 阅读。
 
-## 本次完整低带与同场核心定位
+## 本次实际外区闭合与全范数集中
+
+续于 cache `bb06387c1fd20ac792775f8e539723d3dc9da53e`。本次新增 [拼接逃逸定理](work/assembled-escape.md)、[实际外区 current](work/actual-exterior-current.md)、[无子谱截断的角动量 current](work/unprojected-angular-current.md)、[实际乘子定义域](work/escape-current-domain.md)。它们支付前次明确留下的实际 coupling、完整 partition neck 与无界乘子极限，并将前次紧区域结论升级为全范数结论。
+
+对同一实际归一化本征族，固定
+\[
+\lambda_k=(k,k,0,0),\qquad j=\frac{\sqrt3}{2},\qquad
+L=(k/j)^{2/3},\qquad \epsilon=L^{-3/2},\qquad
+\frac{E_k}{L}\longrightarrow E_0=\frac92.
+\]
+若 $\mathcal W$ 表示完整等边旋转井轨道，则对每个开邻域 $U\supset\mathcal W$，
+\[
+\boxed{\|\mathbf1_{\{X/L\notin U\}}\Psi_k\|\longrightarrow0.}
+\]
+该断言同时排除全部质量逃逸和部分质量逃逸，不预先指定井内极化。
+
+**真正新增的外区估计。** 将前次全 $H_2$ 的第二行形式界与精确 tensor support 合并，直接在整个 child 空间得到
+\[
+\epsilon^2\ell(\ell+7)+\eta H_2/L
+\ge j^2-O(k^{-1})-O(\eta^{-3}k^{-2}),\qquad\eta>0.
+\]
+这一步不再引入 child 能带投影，因而无须给完整连续子谱的 cutoff Gram 求逆。随后构造精确光滑的 Graf 函数：深 binary 区域只作用于 spectator，所有实际 partition neck 保留完整正动能。原本增长的 source／neck 上界被改进为
+\[
+|\mathcal E_{\rm bulk}|+|\mathcal E_{\rm neck}|
+\le\delta\mathcal T_\sigma+
+C_\delta\sum_r\frac{w_\sigma(r)}{r^2}(1+E/r)b_r^2,
+\qquad \sum_{r\ge C(E+1)}b_r^2\le C\|\Psi\|^2.
+\]
+其中 $b_r$ 保留同场实际图范数和 charge 源。物理 current 除以 $L^3$ 后余项为 $O(\epsilon^2)$。所有 excited／continuous child、内补空间、简并、相干项和正规三体渠道均保留。child 原点用只作用于 child 的平方partition处理；未把渐近 fast 投影虚构为全局光滑投影。有限外截断、正则化消失和 $k\to\infty$ 的次序已在实际 form domain 上支付，内边界项由前次紧集中与同场 eigen-IMS 消失。
+
+**核心与同能场。** 若再有 $E_k/L\le E_0+C\epsilon$，对每个预先固定的列阶数 $A$，同一场的核心系数满足
+\[
+\|P_{\rm low}f_k^{[A]}\|\to1,\qquad
+\|(1-P_{\rm low})f_k^{[A]}\|=O(\epsilon^{A-1}).
+\]
+在固定两侧 $O(\epsilon)$ 井窗中，可统一选择线性核心映射 $\mathcal T_k\Psi=P_{\rm low}f_k^{[A]}$。对充分大的 $k$ 及窗内每个同能 eigenspace，
+\[
+\boxed{\|\mathcal T_k\Psi\|\ge\tfrac12\|\Psi\|.}
+\]
+因此同能、同完整核心的两个实际全局 $L^2$ 匹配场必相同；约化本征重数不超过固定核心秩，完整增长 magnetic 因子仍在。该断言没有推广到不同能量的任意线性组合，也没有为任意核心构造出射延拓。
+
+**剩余关口已缩小，但原题未结。** 此族的核心／全局范数比例已不再需要“存在正比例紧质量”这个附加分支条件。接下来须对同一核心求实际完整低带边界关系，把两次 forbidden crossing 运输接到真实全部开放渠道，并将误差控制到相对于隧穿振幅的尺度。固定幂次的有限核心定位不是指数相对精度，同能核心单射也不是出射核单射。当前高权近井族之外的能量几何、增长正常数及全物理扇区仍须覆盖，才能得到 SU(3) 正点谱的共同上界。本次没有调用未证的 resolvent 边界值或以散射完备性替代上述核判定。
+
+## 前次完整低带与同场核心定位
 
 续于 cache `fd02bc5b69e4b090dffe6b1073a8a746d83d73f6`。本次新增三份解析证明：[完整低能主能面](work/low-sheet-energy.md)、[实际紧核心集中](work/compact-core-concentration.md)、[完整子角动量预算](work/child-angular-budget.md)。没有作数值谱、轨道或散射计算。
 
