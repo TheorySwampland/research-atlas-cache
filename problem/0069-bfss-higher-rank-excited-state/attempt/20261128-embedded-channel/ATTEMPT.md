@@ -6,9 +6,52 @@
 
 **状态：未解决。** 没有建立新的 SU(3) 正能本征态，没有排除一个完整正能区间，也没有证明 SU(3) 正点谱有上界。
 
-**一句话结论：** 当前 $(k,k,0,0)$ 高权、井能附近的实际本征族，其全部范数集中于完整等边 $T_{111}$ 井；此前未排除的缩放无穷远逃逸分支已闭合。再加 $O(\epsilon)$ 能量余量，同一个场的有限约化核心捕获全部主范数，并在每个同能实际本征空间上单射。完整低带边界关系、指数相对匹配和全部开放渠道的精确相干出射核仍未解决；结论尚不覆盖所有高能物理族。下方旧记录按各自 checkpoint 阅读。
+**一句话结论：** 在已定位的 $(k,k,0,0)$ 近井族中，加入外区吸收与完整有限核心观测后的实际全算子已获 $C/\epsilon$ 逆界，实际弱匹配场也有统一稳定性界；完整高快补块可在指定禁阻相位中作任意固定阶算子展开，规范三阶交叉系数已有同权 $O(\epsilon^4)$ 的实际 Schur 余项。实际场的低带相干返回、相对于同一隧穿幅度的匹配及全部开放渠道的共同核仍未闭合；原题的全物理高能量词仍未覆盖。下方旧记录按各自 checkpoint 阅读。
 
-## 本次实际外区闭合与全范数集中
+## 本次实际匹配稳定性与同权交叉
+
+续于 cache `b6dba2376cd8fad0229456b520a182ca44d24aed`。本次新增 [实际低带边界估计](work/actual-low-boundary.md)、[实际高快解析与同权展开](work/analytic-low-transport.md)、[固定渠道能量的交叉反馈](work/crossing-feedback.md)。继续使用前次完整近井核心，保留全部 fast、Cartan、magnetic 与开放 child 分量；没有数值计算。
+
+**实际辅助逆已经建立。** 在固定两侧 $O(\epsilon)$ 井窗中，令 $\mathcal T_\epsilon$ 为同一有限核心映射；选物理、规范及 Spin(9) 不变的外区函数 $w(X/L)$，在包含井与所需传播图的固定球内为零，在更外区为一。对完整物理实现定义
+\[
+\mathcal B_\epsilon(z)=H_3/L-z-iw^2-i\epsilon\mathcal T_\epsilon^*\mathcal T_\epsilon.
+\]
+在实际全局形式空间 $\mathcal Y_\epsilon$ 上，证明
+\[
+\boxed{\|\mathcal B_\epsilon(z)^{-1}\|_{L^2\to L^2}
++\|\mathcal B_\epsilon(z)^{-1}\|_{\mathcal Y_\epsilon^*\to\mathcal Y_\epsilon}
+\le C/\epsilon.}
+\]
+这是带有核心阻尼的完整辅助算子，不是原物理 resolvent 的边界值。证明处理真实吸收准模：其全局物理残差仅为 $o(\sqrt\epsilon)$，故不能直接套本征态传播；对实际有限 Hermite 的 phase 测试先用 $[w,A]=O(\epsilon)$ 将吸收 current 压到 $o(\epsilon)$，再由完整低带传播、紧性及核心方程得到矛盾。固定 $\epsilon$ 的 Fredholm 论证支付真实逆，而非只给形式估计。该逆还在宽度 $c\epsilon$ 的复能条带全纯。
+
+**匹配场本身有新稳定性界。** 对该窗中任意实际形式域向量，
+\[
+\boxed{\|u\|_{\mathcal Y_\epsilon}\le C\left[
+\epsilon^{-1}\|(H_3/L-z)u\|_{\mathcal Y_\epsilon^*}
++\|\mathcal T_\epsilon u\|+\|wu\|\right].}
+\]
+因此实际方程残差、完整核心及外区数据共同控制同一个场，右端没有人为挑选的辐射测试源。不过，对真正本征场 $\Psi$、$c=\mathcal T_\epsilon\Psi$，精确关系仍是
+\[
+\Psi=-i\epsilon\mathcal B_\epsilon^{-1}\mathcal T_\epsilon^*c
+      -i\mathcal B_\epsilon^{-1}w^2\Psi.
+\]
+第二项就是必须控制的同场返回。前次外区范数趋零，加本次多项式逆界，仍不足以把它从隧穿尺度的相干方程中删去。
+
+**三阶交叉已接到实际算子。** 从主仓精确轴切片的 Gauss 动量出发，保留完整 $\epsilon$ 依赖的三次、四次快项，在包含真实动量平方与完整交换子势的强形式图上证明共同定义域、复慢协变量的高快逆及阶乘参数导数界。再证明紧慢协变量 cutoff 在冻结强图与实际形式图间的双向有界性，得到指定 $e^{S/\epsilon}$ 相位中实际高快 Dirichlet 逆的任意固定阶局部展开。相位图外的实际源仍以精确余项保留，没有从局部展开宣布全局出射。
+
+在正规首个 crest 的完整 $P_T\oplus P_4$ 簇中，用能量无关的规范列 $J$ 及同权转移的行 $\check J_S$，完整低带 Schur 算子满足
+\[
+V_0P_4\check J_S\mathcal F_{M,S}(z)J_SP_TV_1
+=\epsilon^3V_0\operatorname{Op}_\epsilon\bigl((K_3)_{4T}(b,\xi+i\,dS)\bigr)V_1
++O_{L^2\to L^2}(\epsilon^4).
+\]
+这里 $V_0,V_1$ 是有缓冲的局部 phase cutoff；$K_3$ 是此前保留全部内部矩阵、折叠项与 Weyl 修正的规范系数。完整三阶列可用固定 $M\ge13$ 容纳，选定三阶端点系数的精确支持仍只需全部中性占据 $N\le7$；权的 coercivity 可能要求更大的固定 $M$。真实无限高快返回通过列残差与实际高逆受控，未用原来的 $O(\epsilon^2)$ 粗界遮住三阶项。有限列在轴切片与内禀 normal 坐标之间的同权比较也已支付；没有对未知全快场作 Taylor 展开。这仍是局部算子比较，实际保留低带的加权范数与 Cauchy 数据尚待控制。
+
+**固定能量的路径接口也已细化。** 对主作用量的 spectator 能量 $r$，完整两变量相位 $\Phi(c,r)$ 在实际最小点有严格正 Hessian；固定渠道能量的 crest 驻点 $\widehat c(r)$ 与优化全部能量的同步分支 $r_P(c)$ 严格单调，却不是互逆。固定 $r$ 的实际 eikonal 及完整动量匹配已核对。该结果给出正确的渠道能量 saddle 和条件性相干 Gram，但 $r$ 尚未被替换成完整 SU(2) 精确子谱；只沿等腰径向观察也不能检测所有横向正常模。
+
+**下一关仍针对原命题。** 用实际边界稳定性和同权交叉展开，控制同一核心所产生的完整低带返回；随后连接第二完整 crossing、全部激发及连续 child 谱，判定真实共同出射核。增长正常数、其他高能机制及全部物理标签继续保留。新增辅助逆不是 LAP，局部交叉非零或条件 Gram 不是相干出射非零。本次没有新增 SU(3) 本征态、空正能区间或正点谱上界。
+
+## 前次实际外区闭合与全范数集中
 
 续于 cache `bb06387c1fd20ac792775f8e539723d3dc9da53e`。本次新增 [拼接逃逸定理](work/assembled-escape.md)、[实际外区 current](work/actual-exterior-current.md)、[无子谱截断的角动量 current](work/unprojected-angular-current.md)、[实际乘子定义域](work/escape-current-domain.md)。它们支付前次明确留下的实际 coupling、完整 partition neck 与无界乘子极限，并将前次紧区域结论升级为全范数结论。
 

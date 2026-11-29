@@ -1,6 +1,24 @@
 # 解析审查记录
 
-## 本次实际外区与全范数审查
+## 本次实际边界与同权算子审查
+
+续于 cache `b6dba2376cd8fad0229456b520a182ca44d24aed`。根与独立解析审查核对 [actual-low-boundary.md](../work/actual-low-boundary.md) 的 B.1–28、[analytic-low-transport.md](../work/analytic-low-transport.md) 的 A.1–35、[crossing-feedback.md](../work/crossing-feedback.md) 的 F.1–26 及 F.22a–c。三阶实际列与坐标权重桥另经两项独立复核。没有数值积分、参数采样、谱离散化或散射模拟。
+
+**实际吸收准模。** 加核心阻尼后的完整物理算子使用全局 self-adjoint 域，没有把轴切片的局部 Dirichlet 算子误当成全局类型保持的物理实现。外区吸收是规范与 Spin(9) 不变的物理径向函数。虚部恒等式仅给全局物理残差 $o(\sqrt\epsilon)$；审查明确拒绝直接套 $o(\epsilon)$ 传播。实际有限 Hermite／compact phase 测试的 $[w,A]=O(\epsilon)$ 及 $\|wAu\|\le C\|wu\|+C\epsilon\|u\|$ 支付吸收配对，测试不要求未知输入有高快矩。外区紧性、完整 crossing trace 及核心 gap 接在同一准模上。
+
+**真逆与弱匹配稳定性。** 局部物理椭圆性给固定 $\epsilon$ 的紧扰动 Fredholm 指数零；统一下界再给实际逆。真实形式图由实部恒等式与 duality 支付，非 Hilbert-Schmidt 或有限矩阵替代。宽度 $c\epsilon$ 的复条带用小扰动解析性得到。B.27 的弱源观测界另用归一化违反序列证明，有限实际列及其伴随均在完整 charge 图中一致有界；快多项式只作用于有限输出列，角导数用 $\epsilon k=j$ 控制。该界含 $\|wu\|$，未误删实际外区数据。
+
+**强共同快域。** 从 pinned 精确切片逐项重建 Gauss 动量、完整交换子势、密度及全部 fermion 项。快图含实际动量平方和四次势；没有以弱振子图上界完整四次项。比较基点时保留同一个 $\epsilon t p_t$ 组合，精确动量恒等式使新增项只需 $p_t,t$ 与有界慢协变量，未分别估计不受控的 $t p_t$。复协变量实部损失被完整高占据隙吸收。固定完整投影、有限秩 Kato 平凡化及完整 Cartan 空间均保留。
+
+**从符号到实际逆。** compact phase 双向图映射用实际 Gauss 分子恒等式证明；$A_h(hD_b)$ 有界且 $t$ 与之对易，故不预设 $t(hD_b)v$。left composition 因真实慢微分阶数为二而在两次协变量微分后精确终止；算子值因子次序未交换。冻结图的 Riesz 同构不依赖慢相空间点，有限 Taylor／分部积分可统一参数。右量子化的协变量尾通过带外层 base cutoff 的负阶 Fourier 乘子转为实际 form dual，残差乘真实高逆得到 A.26。光滑 phase cutoff 直接作用于加权未知场；没有假设一般 $e^{S/\epsilon}Ae^{-S/\epsilon}$ 有界。图外源保留为精确项。
+
+**实际三阶规范块。** 原 C.26–28 确实在邻域内给前两阶端点恒零，而不只在一个 crest 点为零。完整三阶列用占据预算 $4+3\cdot3=13$，不能用端点系数的 $N\le7$ 预算代替。列误差直接在有限 Hermite 输入的实际 form dual 为 $O(\epsilon^4)$；$Q_MJ_S=0$ 给 $\mathcal B_SJ_S=Q_ME_{4,S}$，于是完整高逆直接控制 Schur 返回。$\check J_S$ 不是同权 Hilbert adjoint；乘 $-z$ 的 Gram 修正保留，未混淆能量依赖 Feshbach 系数与规范系数。坐标 pullback 的权差为 $e^{O(\epsilon|t|^2)}$，由有限列 Gaussian 吸收；固定物理 tube 的 $e^{-c/\epsilon^2}$ 尾支付固定相位的 $e^{C/\epsilon}$。这里只运输完整有限列及其诱导系数，不在任意未知快向量上展开，也不创建一个未经证明的全局 normal-tube 高逆。
+
+**固定能量作用量。** turning root 的平方参数化支付能量微分，内部 travel time 的导数由严格凸性 Jacobi 方程给正号；spectator 导数与混合导数独立重算。既有单次优化作用量的严格二阶下界和 $\Phi_{rr}>0$ 给联合 Hessian 正定。固定 $r$ 的 $\widehat c(r)$ 与优化能量的 $r_P(c)$ 的导数乘积严格介于零、一，不可互称反函数。固定 $r$ 的 eikonal、切向匹配和法向分支连续性支付实际复动量匹配。条件 Laplace Gram 仅适用于其明确有限振幅模型；精确 child 能谱和全部横向正常模未假定已包含。
+
+**保留的缺口。** 同场精确返回 $-i\mathcal B^{-1}w^2\Psi$、完整低带加权输入及相位补数据仍在方程中。局部同权 $\epsilon^3+O(\epsilon^4)$ 算子结论不等于实际振幅的指数相对误差，辅助吸收逆也不等于物理 LAP。两个原始 BO 文献只核对其明示假设；没有用有界分子相互作用定理直接处理 BFSS 无界快势。当前全部结论未判定实际共同出射核，未给原题全物理高能谱上界。
+
+## 前次实际外区与全范数审查
 
 续于 cache `bb06387c1fd20ac792775f8e539723d3dc9da53e`。根及三项独立解析审查交叉核对 [assembled-escape.md](../work/assembled-escape.md) 的 G.1–34、[actual-exterior-current.md](../work/actual-exterior-current.md) 的 AC.1–34、[unprojected-angular-current.md](../work/unprojected-angular-current.md) 的 U.1–32 及 U.21a–b、[escape-current-domain.md](../work/escape-current-domain.md) 的 D.1–18。此次为解析推导，没有数值积分、参数采样或谱离散化。
 
