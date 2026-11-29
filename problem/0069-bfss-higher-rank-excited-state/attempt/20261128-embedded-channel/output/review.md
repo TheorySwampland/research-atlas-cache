@@ -1,6 +1,30 @@
 # 解析审查记录
 
-## 本次实际边界与同权算子审查
+## 本次实际补空间与紧源审查
+
+续于 [cache 0bac3ac7](https://github.com/ACACIA0047/research-atlas-cache/commit/0bac3ac73b7d68e1a908b91984f3ffe019dabb78)。根及独立审查逐段核对 [紧源外区](../work/forced-exterior-current.md) F.1–28、[完整核心返回](../work/core-complement-return.md)、[实际内向权](../work/weighted-low-field.md) L.1–25、[局部返回作用量](../work/return-action-gap.md) G.1–22。紧源证明获得三方独立审查；全部工作为解析推导。
+
+**实际投影和强图。** 整个辅助低空间、全部简并及 magnetic 因子共同重建，再用精确 Gram 平方根成为实际等距列 $U$。$V=QHU$ 的小量先从整列残差得到，再明确支付至十七阶物理图；$H^mQ$ 不被当作 $QH^m$。在正规 tube 中，commuting 基点使四次势二阶消失，$h^{-2}V_4(b+ht)$ 从 $t^2$ 起步；每个固定 Hamiltonian 词只增加有限快矩和慢导数。fast／slow cutoff 误差用预先提高的固定阶支付。列和残差的紧支撑是后续论证的真实假设。
+
+**完整迫源 charge 轨道。** $F\in D(H^{17})$ 与实际方程递推给 $u\in D(H^{18})$，因此全部十六 charge 乘积、范数和能量恒等式合法。重复 charge 带来的 $F_I$ 不能删去；它们与 $F$ 有同一紧支撑。全局 orbit 范数只用统一近等界，外区才使用精确齐次代数。紧相空间 current 的新增配对除 $h$ 后为 $o(1)$；角 Casimir 和完整低带 trace 传播仍作用于同一个物理场。
+
+**外区、内壳和常数。** 源球、实际 fast 支撑、全部 enlarged collar 与嵌套 neck 一起用于选择固定 scaled onset，并保留 $r_*\ge C(E+1)$。因此局部互补方程、配对 current、chart 差和质量检测没有未记的新源。强无权图预算、外 cutoff 极限、再去正则化、最后 $h\to0$ 的次序不变。内壳上的局部齐次 IMS 和完整 charge product rule 同时支付质量及图范数消失。小 Young 参数和 child 能量贸易参数仍分开选择。
+
+**新无点谱结论的范围。** F.19 的整窗 $C/h$ 估计由违反序列、迫源全范数集中及旧 B.27 得出，右端不再需要 $wu$。它只适用于固定紧支撑的强源，不能外推为任意带权源 LAP。对 $Q$ 方程，$UV^*v$ 的十七阶图为 $O(h^N)\|v\|$，可吸收；于是 $H_Q$ 整窗无点谱。原场的 $g=-Vc$ 确为同一紧源，给 F.27 的全局固定幂次余场界。没有把这一结论误写为原 $H$ 无点谱。
+
+**返回的代数与谱域。** 两种次序的 resolvent 虚部恒等式分别支付 $S^*S=SS^*=1$ 和伴随 coupling。Cayley 解的符号为 $d=-\mathcal Bc+i\mathcal K_S\mathcal Bc+d_-$；代回时吸收 Gram 精确抵消。$\ker(1+S)$ 与 $\ker(H_Q-z)$ 的双向映射包括真实 $L^2$ 域；新定理才允许删除 $d_-$。开放端 Weyl 序列是固定 $k$ 后向无穷远的实际 operator quasimode，使用完整物理 fast 重建及强源残差，未把 charge Weyl 误当平方图。$-1$ 的本质近似谱与无 point 相容，具体源 $\mathcal Bc$ 的谱可积性仍必须检查。
+
+**完整内角势垒。** 坐标 Cartan 权上界一、八颜色 Clifford 权上界十六给 $\ell\ge2k-16$；这是完整 isotype 的 harmonic support，不是选择一个 magnetic 权。$a_h=2j^2+38jh-432h^2$ 的正 $h/r^2$ 余量支付无固定比例损失的领先对数权。截断 Agmon 权、完整 IMS、Fatou 极限、Cauchy 迹的实际椭圆次数和球内 DtN 平方完成的边界符号分别核对。内向权与实际井作用量的固定差仍保留。
+
+**实际局部路径。** 由已付 shore phase 的校准先推出固定端点 index 的平方形式，才给两点作用量的局部非共轭性。局部距离仅比较受控管域中的路径。完整 crest Hessian 支付 transmitted phase；其 $C^1$ 拼接保留真实法向动量。作用量缺陷恒等式允许任意非等腰与非单调路径，固定 detour／return 才给统一差。附近 $E+O(h)$ 的比较明确以旧曲线在新密度下的长度为参照，未把旧曲线误称新能量特征。任意短换片对的反例也保留，未据几何差删除未知边界振幅。
+
+**实际物理 LAP 与原始输入。** 对 [物理补边界](../work/physical-complement-boundary.md) M.1–25 另作根及独立逐段审查。根亲读 Qi 4.20–22、C.1–3 的实际 lift 和 mixed field 估计、F.4；Golénia–Jecko Theorem 1.2／Remark 4.6；Kato Theorem 1。旋转不变性在碰撞距离、cylindrical collar 与 lift 的构造层面支付，未从分别 $C^2(A_g)$ 推出平均后的 $C^2$。混合交换子常数在紧群上统一。$H^d$、$A^d$ 的新增一、二交换子是实际紧光滑列给出的有界有限秩，尤其 $[B_1,F_A]$ 的行必须转移到相应列上。
+
+**形式紧性及有次序的权。** 能量函数差的紧性明确为 Hilbert 到 form graph，才可接无界一阶交换子。对 $Q$ 缩窗使用新无 atom 结论，不对原未知本征态先作假设。半径转换先取 adjoint、再交换能量 cutoff、最后插值；$Q$ 与物理半径从未交换。结果只在固定 $k$、固定非阈值窗成立。真实原本征场的 $-i\eta R_Q(z+i\eta)v$ 由谱定理和 $H_Q$ 无 atom 在 $L^2$ 中消失，所以 M.21 确为同场边界公式。
+
+**核判据与渠道桥的区别。** M.23 的逆向用当前物理扇区原 $H$ 在非点能量的 LAP，与非实 Schur 公式矛盾；其他扇区的 atom 无影响，也没有调用未知本征能量处的原 resolvent。结论是实际有限矩阵奇异与原本征态存在等价，不是其核已判零。M.25 的相干渠道 Gram 严格限于能量测度／几乎处处等式；边界谱密度连续不能擅自提供每个候选能量的全部 stationary 渠道迹。原题的全部实际出射核、隧穿相对精度与全物理高能量词仍未完成。旧外部 Dirichlet 渠道接口依赖 $\lambda_3>4$ 的紧 child 子空间，不能直接搬到当前 $\lambda_k$。
+
+## 前次实际边界与同权算子审查
 
 续于 cache `b6dba2376cd8fad0229456b520a182ca44d24aed`。根与独立解析审查核对 [actual-low-boundary.md](../work/actual-low-boundary.md) 的 B.1–28、[analytic-low-transport.md](../work/analytic-low-transport.md) 的 A.1–35、[crossing-feedback.md](../work/crossing-feedback.md) 的 F.1–26 及 F.22a–c。三阶实际列与坐标权重桥另经两项独立复核。没有数值积分、参数采样、谱离散化或散射模拟。
 

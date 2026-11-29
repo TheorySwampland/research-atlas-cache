@@ -6,9 +6,100 @@
 
 **状态：未解决。** 没有建立新的 SU(3) 正能本征态，没有排除一个完整正能区间，也没有证明 SU(3) 正点谱有上界。
 
-**一句话结论：** 在已定位的 $(k,k,0,0)$ 近井族中，加入外区吸收与完整有限核心观测后的实际全算子已获 $C/\epsilon$ 逆界，实际弱匹配场也有统一稳定性界；完整高快补块可在指定禁阻相位中作任意固定阶算子展开，规范三阶交叉系数已有同权 $O(\epsilon^4)$ 的实际 Schur 余项。实际场的低带相干返回、相对于同一隧穿幅度的匹配及全部开放渠道的共同核仍未闭合；原题的全物理高能量词仍未覆盖。下方旧记录按各自 checkpoint 阅读。
+**一句话结论：** 在 $(k,k,0,0)$ 的固定两侧近井窗中，完整有限核心的实际正交补已经证明无点谱；同一候选场的完整补分量有任意预定固定幂次的全局小量界。以 Qi 的物理交换子框架为明示输入，进一步建立该补空间在固定非阈值子窗上的真实 LAP，得到有定义的有限核心边界矩阵及精确的本征态存在判据。其逐点全部渠道振幅、相干核与隧穿相对精度仍未判定；原题的全物理高能量词也未覆盖。下方旧记录按各自 checkpoint 阅读。
 
-## 本次实际匹配稳定性与同权交叉
+## 本次实际补空间与同场返回
+
+续于 [cache 0bac3ac7](https://github.com/ACACIA0047/research-atlas-cache/commit/0bac3ac73b7d68e1a908b91984f3ffe019dabb78)。本次的主要新谱结论见 [紧源外区证明](work/forced-exterior-current.md)，完整返回见 [核心补空间](work/core-complement-return.md)；另有 [实际内向权](work/weighted-low-field.md) 和 [局部返回作用量](work/return-action-gap.md)。全程解析，保留全部低带、激发与连续 child、Clifford 简并、magnetic 因子及相干项。
+
+**先把同一个完整核心做成真正的正交分解。** 固定
+\[
+h k=\sqrt3/2,\quad L=h^{-2/3},\quad
+I_h=[9/2-C_-h,\,9/2+C_+h].
+\]
+完整有限阶物理列经精确 Gram 归一化成为 $U_h$，令
+\[
+P=U_hU_h^*,\quad Q=1-P,\quad K=U_h^*H_hU_h,\quad
+V=QH_hU_h,\qquad H_h=H_3/L.
+\]
+对任意预先固定的 $N>2$，共同核心可以一次选择到满足
+\[
+\sum_{m=0}^{17}\|H_h^mU_h\|\le C_N,\qquad
+\sum_{m=0}^{17}\|H_h^mV\|\le C_Nh^N.
+\]
+所有列都有同一个固定缩放紧支撑。这是整个简并核心的算子图界，未只挑一个辅助井态。
+
+**完整正交补在整井窗无点谱。** 新证明先处理实际方程 $(H_h-z)u=F$：若归一化场的紧支撑源满足 $\sum_{m\le17}\|H_h^mF\|=o(h)$，则该场全部范数仍集中于完整等边井。关键是完整十六超荷轨道的所有源及代数缺陷都支撑在同一球内；把实际外区起点放在其外，原先的全部 child／neck current 方程在那里仍严格齐次。紧区域 current 的新误差除以 $h$ 后趋零，内外边界极限也逐项保留。
+
+于是对这类实际紧源场有去掉外区观测项的新估计
+\[
+\|u\|_{\mathcal Y_h}\le
+C\left[h^{-1}\sum_{m=0}^{17}\|H_h^m(H_h-z)u\|
+       +\|U_h^*u\|\right].
+\]
+对 $H_Q=QH_hQ|_{Q\mathcal H}$ 的实际 $L^2$ 解，余源 $UV^*v$ 同样紧支撑且可吸收，故
+\[
+\boxed{\ker(H_Q-z)=0\quad(z\in I_h,\ h\text{ 足够小}).}
+\]
+这是取走核心后的实际算子的新排除；原 Hamiltonian 的核心仍在，不能由此宣布 SU(3) 井窗没有本征态。
+
+**同一候选的全局余场得到定量控制。** 对实际本征场 $\Psi=U_hc+v$，
+\[
+\boxed{\|v\|_{\mathcal Y_h}\le C_Nh^{N-1}\|c\|,\qquad
+\|(K-z)c\|\le C_Nh^{2N-1}\|c\|.}
+\]
+这里 $N$ 必须先固定；尚未证明可令 $N$ 随 $h^{-1}$ 增长。它控制了同一场的完整低带外区分量，但仍不能乘上固定 $e^{S/h}$ 后当作小误差。
+
+**返回方程的一个真实自由项已消去。** 令 $w=0$ 于核心支撑附近、远端为一。实际吸收补逆 $R_Q=(H_Q-z-iw^2)^{-1}$ 有 $C_N/h$ 的 Hilbert／form-dual 界。设
+\[
+\mathcal B=wR_QV,\quad F=K-z-V^*R_QV,\quad
+S=1+2iwR_Qw .
+\]
+则 $S$ 精确酉，$-\operatorname{Im}F=\mathcal B^*\mathcal B$。同一场的 $d=w\Psi$ 满足
+\[
+Fc-i\mathcal B^*Sd=0,\qquad
+\mathcal Bc+\tfrac12(1+S)d=0.
+\]
+新的补空间无点谱定理给 $\ker(1+S)=0$，故没有独立的齐次 $d_-$。但是在实际 $C+$、偶宇称子族中，正规三体开放端给出 $-1$ 的本质近似谱；不能给 $1+S$ 使用有界逆。所需条件仍是针对实际源 $\mathcal Bc$ 的
+\[
+\int_{|\zeta|=1}|1+\zeta|^{-2}\,d\mu_{\mathcal Bc}(\zeta)<\infty,
+\quad
+\bigl(\operatorname{Re}F-\mathcal B^*\mathcal K_S\mathcal B\bigr)c=0,
+\quad
+\mathcal K_S=i(1-S)(1+S)^{-1}.
+\]
+这保留完整相干返回；吸收 Gram 的正性不能独自代替物理辐射核。
+
+**另两项真正支付的接口。** 完整物理球谐与 fermion 权预算强制 $\ell\ge2k-16$，因而同一本征场获得领先项为 $-2j\log r$ 的实际内向 Agmon 权及严格正的球内 Dirichlet-to-Neumann 图。该权与井归一化的 $S_T$ 仍差一个固定作用量，不能冒充所需隧穿相对界。对实际首个 crest 至第二 crossing 前的固定管域，已构造两指定能面的共同校准：任意非等腰、回头及重复换片路径都有精确非负作用量缺陷；固定横向偏离有 $c\delta^2$ 差，跨两固定相位面的返回有两倍相位距离的差。任意短换片对没有统一正差，其他低带及管外返回仍未受此估计控制。
+
+**补空间的物理边界值也已支付。** [物理补空间边界](work/physical-complement-boundary.md) 以 [Qi](https://arxiv.org/html/2611.31649v1) 的物理 $C^2$／紧余项 Mourre 框架为明示输入。先在碰撞几何与正常 lift 层面选择保持当前 Spin(9)／离散扇区的共轭场，再把 $H$ 和该场分别作有界有限秩改动，使 $P/Q$ 真正约化。完整形式图上的紧性支付 Mourre 转移；上面的无点谱结论才允许缩窗消去紧余项。因而对每个固定充分大的 $k$、
+\[
+J\Subset\operatorname{int}(I_h)\setminus L^{-1}\mathcal T_3,
+\qquad\tfrac12<s<1,
+\]
+真实边界值
+\[
+\mathcal R_Q^\pm(z)Q:
+L^2_s\longrightarrow L^2_{-s}
+\]
+在每个 $z\in J$ 存在且局部范数连续。权是实际物理半径；因子次序明确，未假定 $Q$ 与半径对易。这里常数允许依赖 $k$ 与阈值距离，没有高能统一 LAP 声明。
+
+现在可以真实定义
+\[
+\Sigma_Q^+(z)=V^*\mathcal R_Q^+(z)V,\qquad
+F_Q^+(z)=K-z-\Sigma_Q^+(z).
+\]
+同一本征场满足 $v=-\mathcal R_Q^+(z)Vc$ 与 $F_Q^+(z)c=0$。再利用原 Hamiltonian 在当前扇区非点能量处的 LAP 和非实 Schur 恒等式，得到精确的**存在性**判据
+\[
+\boxed{F_Q^+(z)\text{ 奇异}
+\quad\Longleftrightarrow\quad
+z\in\sigma_{\rm pp}(H_h\text{ 在当前物理扇区}),\qquad z\in J.}
+\]
+这使待判核心矩阵在真实能量处有定义；尚未计算其核。也未额外宣称每个矩阵核方向都已逐一重建为 $L^2$ 场。
+
+**实际振幅接口仍有明确欠项。** Stone 公式先给实际源 $Vc$ 的连续矩阵谱密度。另取 Qi 完整散射与 Kato 有限秩散射为输入，可与全部原子渠道的相干 Gram 在能量测度层面、几乎处处相认。时间依赖完备性没有提供每个候选能量的逐点 stationary 渠道迹，因此尚未把该 Gram 直接用于实际出射非零判定。下一步须支付这一逐点桥，并在同一核心上判定全部幅度与完整匹配方程的共同核。全局多项式余场、内向权及局部两能面作用量差均不等于隧穿相对精度。原固定诊断扇区、增长正常数、其他高能几何和全标签共同上界继续保留。
+
+## 前次实际匹配稳定性与同权交叉
 
 续于 cache `b6dba2376cd8fad0229456b520a182ca44d24aed`。本次新增 [实际低带边界估计](work/actual-low-boundary.md)、[实际高快解析与同权展开](work/analytic-low-transport.md)、[固定渠道能量的交叉反馈](work/crossing-feedback.md)。继续使用前次完整近井核心，保留全部 fast、Cartan、magnetic 与开放 child 分量；没有数值计算。
 
