@@ -18,7 +18,7 @@ Scratch repository for trying problems.
 ## Convention
 
 * LaTeX
-    * Prefer `pdfLaTeX` with `-synctex=1 -output-directory=.aux`.
+    * Prefer `latexmk` for its default configuration.
 
 * Python
     * Use `uv` for dependencies and `uv run <command>` for execution.
