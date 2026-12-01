@@ -2,7 +2,7 @@
 
 **Target.** The non-Gaussian component of problem 0013 for the zero-field nearest-neighbor critical Ising model on \(\mathbb Z^3\). The full scaling-limit, OS, and conformal clauses remain outside the result of this attempt.
 
-**Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Reveal the red parity, exact independent current completion, and independent neutral blue factors, then contract their actual connected components. Inside a source block, factor through two-terminal pieces: retain the coarse sourced parity and compose only local events anchored to its source component. Use source-weighted estimates to assess the remaining geometric premise.
+**Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Reveal the red parity, exact independent current completion, and independent neutral blue factors, then contract their actual connected components. Inside a source block, first factor through two-terminal pieces, then use the multi-terminal boundary-syndrome factorization and its connectivity-partition kernels. Retain the stochastic local kernels and the distinguished root/source functional; use Euclidean price only to guide a compression whose probability error is controlled.
 
 **Status.** Continuing. Exact normalized composition now works inside certain single two-connected blocks and can retain neutral relays previously discarded. A new original-source-weighted upper bound rules out importing a sublogarithmically dense sprinkling background on the bounded-SQ-height branch. A tree-prism example separately disproves a general ordinary-capacity shortcut. No improved critical joining lower bound or non-Gaussian subsequence is proved.
 
@@ -88,6 +88,7 @@ Here the expectation includes the original source bias and, when used, the origi
 ## Reading map
 
 * [Two-terminal composition within one source block, and neutral reveal](work/within-block-composition.md).
+* [Multi-terminal boundary syndromes, partition tensors, and safe stochastic compression](work/multi-terminal-partition-tensor.md).
 * [Original-source-law bound and the cost of dense sprinkling](work/critical-bond-cost.md).
 * [Exact source survival, closed cuts, and the ordinary-capacity obstruction](work/source-marked-capacity.md).
 * [Connected-shore cut: exact rank and automatic compatibility](work/quotient-rank.md).

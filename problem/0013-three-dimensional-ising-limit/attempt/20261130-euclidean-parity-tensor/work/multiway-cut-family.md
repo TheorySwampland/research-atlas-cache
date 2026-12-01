@@ -194,3 +194,16 @@ Thus the remaining issue is the actual source-law distribution of root-touched b
 
 The subtractions here are exact event decompositions inside a valid switching-connection certificate. They do not substitute a conditional discrepancy for the marginal Binder deficit.
 
+
+
+## 8. Multi-terminal extension: retain the full partition output
+
+The two-terminal decomposition is a special case of the exact multi-terminal boundary-syndrome factorization. For connected pieces \(H_i\) whose sources and shared vertices lie in their boundaries, the uniform global affine cycle law factors into a uniform affine code of compatible boundary syndromes and independent local cycle spaces. This remains true inside one two-connected block; articulation structure is not required.
+
+For each revealed background, a local cycle configuration induces a partition of the background-component classes meeting that piece. The global physical connection event is exactly the statement that the join of these local partitions identifies the red-root class with the blue-source class. The resulting partition-kernel contraction is recorded in [multi-terminal-partition-tensor.md](multi-terminal-partition-tensor.md).
+
+The three-port triangle example shows a strict improvement over the root-unit cut family: a neutral cycle can attach a red-root port to a pair already anchored to the blue source, even though the cut's root-unit affine target is incompatible. The correct local state is the full connectivity partition, not one parity bit or one selected cut.
+
+A tensor-inspired approximation must retain the row-stochastic local kernels. If each kernel is approximated uniformly in row-wise total variation by \(\varepsilon_i\), the global connection probability changes by at most \(\sum_i\varepsilon_i\). A Euclidean price bound without this normalization does not give a probability estimate.
+
+The critical target is now the original-source-weighted expectation of the partition-tensor contraction, or a probability-safe compressed approximation to it. No positive critical lower bound has been obtained.
