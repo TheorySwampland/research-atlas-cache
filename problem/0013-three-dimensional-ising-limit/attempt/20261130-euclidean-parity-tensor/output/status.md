@@ -1,8 +1,19 @@
 # Status
 
-**State:** open. The latest continuation proves an obstruction to positive shifted crossing, exhibits realizable parity kernels whose color tensors lose marked connectivity, and estimates the original-law cost of fixed macroscopic four-port rows. It also proves a source-averaged one-sided error bound for stochastic partition refinement in a fixed physical box. The exact partition factorization remains valid, with the triangle comparison and conditional-law scope corrected. No improved critical joining lower bound or non-Gaussianity is proved.
+**State:** open. The latest continuation proves an exact conditioning theorem for high-color partition encoding: below \(n\) colors the map is non-injective; at \(q\ge n\) it is injective but the marked two-terminal connection decoder has sharp Lipschitz constant \(L_n\ge(n-2)!\), with an explicit asymptotic. This closes the generic high-color workaround. Earlier positive-crossing and color-sewing obstructions, original-law port costs, and the marked local-compression estimate remain. No critical joining lower bound or non-Gaussianity is proved.
 
 ## Latest result
+
+### High-color encoding is injective but factorially ill-conditioned
+
+For an \(n\)-class partition interface, the raw equality-color tensor is the partition-lattice zeta transform. If \(q<n\), it is non-injective. If \(q\ge n\), Möbius inversion recovers the law, but the marked two-terminal connection probability has exact local Lipschitz constant
+\[
+L_n=\sum_{m=2}^{n}[S(n,m)-S(n-1,m)](m-2)!\ge(n-2)!,
+\qquad
+L_n\sim\frac{2n!}{n(n-1)(\log2)^{n-1}}.
+\]
+The exact derivation is in [partition-color-conditioning.md](../work/partition-color-conditioning.md); its integer checks through \(n=7\) are in [partition-conditioning-verification.json](partition-conditioning-verification.json). A large interface therefore cannot be made probabilistically stable merely by increasing the number of colors. After a valid background contraction, the relevant parameter is the number of remaining incident classes \(k\), and the decoder constant is \(L_k\). This is a finite encoding result, not a bound on the critical source-weighted distribution of \(k\).
+
 
 ### Positive crossing cannot retain the algebraic rank saving
 

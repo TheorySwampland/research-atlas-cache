@@ -4,11 +4,22 @@
 
 **Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Reveal the red parity, exact independent current completion, and independent neutral blue factors, then contract their actual connected components. Factor the remaining law into boundary syndromes and local connectivity-partition kernels. Test the tensor paper's crossing mechanism against positivity, composition, and the original source-weighted mass; control any approximation in the marked connection probability.
 
-**Status.** Continuing. The direct positive color implementation of shifted crossing is obstructed even with small total-variation error. Realizable parity kernels can have identical binary color tensors but different marked connections, including after component-color normalization. A fixed macroscopic four-port seed has original weight at most \(CA_R^2/R^3\le C/R^2\). A positive result is a one-sided source-averaged compression bound for stochastic refinements in a fixed physical box. The exact partition factorization remains valid; the previous triangle comparison with root-unit bonds is corrected. No improved critical joining lower bound or non-Gaussian subsequence is proved.
+**Status.** Continuing. A new exact partition-lattice calculation closes the generic high-color workaround: fewer than \(n\) colors are non-injective, while \(q\ge n\) is injective but the marked two-terminal connection functional has sharp condition number \(L_n=K_n-1\ge(n-2)!\), with \(L_n\sim 2n!/[n(n-1)(\log2)^{n-1}]\). The positive-crossing obstruction, binary color collisions, and original-law interface estimates remain. No critical connection floor or non-Gaussian subsequence is proved.
 
-**Conclusion.** Generic positive color crossing cannot supply the desired compression. A viable continuation must retain partition and source information and control its marked error under the original law; worst-row total variation is sufficient but is not necessary. The new interface estimate provides such an error criterion for sparse modifications, without supplying the missing positive critical connection mass.
+**Conclusion.** Color encoding has a non-injective/ill-conditioned dichotomy. A stable route must retain the partition basis or reduce the effective interface to a bounded number of background classes after a legitimate reveal, then prove that such interfaces carry positive mass under the unchanged critical source law. The factorial decoder condition is an exact finite obstruction, not a critical Ising estimate.
 
-## Current continuation
+## Latest continuation: high-color conditioning
+
+For an \(n\)-class interface, the raw \(q\)-color tensor is non-injective when \(q<n\). Taking \(q\ge n\) restores the full partition law by Möbius inversion, but the exact Lipschitz constant for reading the marked two-terminal join probability is
+\[
+L_n=\sum_{m=2}^{n}[S(n,m)-S(n-1,m)](m-2)!,
+\qquad L_n\ge(n-2)!.
+\]
+In fact \(L_n\sim 2n!/[n(n-1)(\log2)^{n-1}]\). Thus high color count trades exact information loss for factorial instability. The derivation and a finite exact verifier are in [partition-color-conditioning.md](work/partition-color-conditioning.md).
+
+This sharpens the next route: contract a legitimately revealed background first and count the *effective* incident classes \(k\), not merely the physical ports. The same decoder constant is then \(L_k\). No scale-uniform source-weighted bound on \(k\) has been proved.
+
+## Previous continuation
 
 Let \(P\) be the normalized tensor of two opposite wires with alphabet sizes \(m,n\). If a probability tensor \(Q=\sum_kA_k\), with \(A_k\ge0\), approximates \(P\) within total variation \(\varepsilon\), and \(r_k\) is each summand's rank across one of the two alternate crossing cuts, then
 \[
@@ -116,6 +127,7 @@ Here the expectation includes the original source bias and, when used, the origi
 
 * [Positive crossing rank obstruction, stochastic error, and verified Euclidean price](work/euclidean-price-audit.md).
 * [Probability-preserving partition sewing and realizable binary-color counterexamples](work/stochastic-partition-sewing.md).
+* [High-color injectivity and the exact marked-decoder condition number](work/partition-color-conditioning.md).
 * [Original-law port cost, marked compression error, and adaptive selection](work/marked-partition-estimate.md).
 * [Two-terminal composition within one source block, and neutral reveal](work/within-block-composition.md).
 * [Multi-terminal boundary syndromes, partition tensors, and safe stochastic compression](work/multi-terminal-partition-tensor.md).

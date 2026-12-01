@@ -1,0 +1,11 @@
+{
+  "verified": true,
+  "rows": [
+    {"n": 2, "bell_number": 2, "decoder_l1": 2, "probability_lipschitz": 1, "factorial_lower_bound": 1},
+    {"n": 3, "bell_number": 5, "decoder_l1": 4, "probability_lipschitz": 3, "factorial_lower_bound": 1},
+    {"n": 4, "bell_number": 15, "decoder_l1": 12, "probability_lipschitz": 11, "factorial_lower_bound": 2},
+    {"n": 5, "bell_number": 52, "decoder_l1": 52, "probability_lipschitz": 51, "factorial_lower_bound": 6},
+    {"n": 6, "bell_number": 203, "decoder_l1": 300, "probability_lipschitz": 299, "factorial_lower_bound": 24},
+    {"n": 7, "bell_number": 877, "decoder_l1": 2164, "probability_lipschitz": 2163, "factorial_lower_bound": 120}
+  ]
+}
