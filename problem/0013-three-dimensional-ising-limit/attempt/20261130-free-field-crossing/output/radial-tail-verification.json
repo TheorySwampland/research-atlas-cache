@@ -1,0 +1,102 @@
+{
+  "status": "pass",
+  "arithmetic": "exact SymPy and Fraction arithmetic",
+  "kernel": {
+    "odd_spin_two_energy": "7/2",
+    "odd_spin_two_total": "232/3",
+    "odd_spin_two_descendant": "392/15",
+    "odd_spin_two_primary": "256/5",
+    "even_energy_coefficients": "pass",
+    "free_even_polynomial_bound": "5*E**4 - 6*E**3 + 14*E**2 - 8*E + 5",
+    "crossing_even_Gram": [
+      [
+        "3/2",
+        "3"
+      ],
+      [
+        "3",
+        "37/4"
+      ]
+    ],
+    "enlarged_even_Gram": [
+      [
+        "80/9",
+        "160/9"
+      ],
+      [
+        "160/9",
+        "10432/81"
+      ]
+    ],
+    "odd_Wick_contractions": "pass, all 3! terms",
+    "enlarged_odd_Gram": [
+      [
+        "212*sqrt(2)/9",
+        "340*sqrt(2)/27"
+      ],
+      [
+        "340*sqrt(2)/27",
+        "212*sqrt(2)/9"
+      ]
+    ],
+    "unequal_Ward_one_particle_spectrum": "Q=n(2*n-1), pass"
+  },
+  "energy_tail": [
+    {
+      "configuration": "crossing radius, q bounded by 7/40",
+      "cutoff": 32,
+      "exact_operator_bound": "4337830395291403904329842250118518758800564627330033328093307/160872896248639989433429245034057215403622400000000000000000000000000000000",
+      "certified_rational_upper": "3/100000000000000"
+    },
+    {
+      "configuration": "r=1/2",
+      "cutoff": 32,
+      "exact_operator_bound": "51163298466547181/9849372385059274752000000",
+      "certified_rational_upper": "3/500000000"
+    }
+  ],
+  "odd_Ward": {
+    "radius": "1/2",
+    "species": [
+      "phi epsilon",
+      "epsilon phi"
+    ],
+    "basis": [
+      "1",
+      "Q"
+    ],
+    "Gram": [
+      [
+        "4552/675",
+        "5576/1125",
+        "1098808/151875",
+        "30728/16875"
+      ],
+      [
+        "5576/1125",
+        "4552/675",
+        "30728/16875",
+        "1098808/151875"
+      ],
+      [
+        "1098808/151875",
+        "30728/16875",
+        "4156027624/34171875",
+        "2406901288/56953125"
+      ],
+      [
+        "30728/16875",
+        "1098808/151875",
+        "2406901288/56953125",
+        "4156027624/34171875"
+      ]
+    ],
+    "leading_principal_minor": [
+      "4552/675",
+      "238191616/11390625",
+      "298220100367679488/129746337890625",
+      "7630864712449292427272912896/36947297000885009765625"
+    ],
+    "Q2_method": "independent bra and ket midpoint derivatives, including unequal-dimension terms"
+  }
+}

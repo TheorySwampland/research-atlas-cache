@@ -22,6 +22,13 @@
   snapshot was `0325c522ea93ff9f0a8e4279ccd49e620bd282ef`; later unrelated
   updates are preserved when committing this continuation.
 
+* Second step committed as `2bfc952a651778aee8f5ccfb54082c8b5653f27e`.
+  The third step continues the same attempt with external-null
+  certificates, explicit crossing geometry and moment optimization,
+  vacuum normalization, and direct radial tails. Its starting repository
+  snapshot was `e0852bc1c96ed41f68565558214edbb4b9a9c6ea`.
+  Concurrent changes outside this attempt are preserved.
+
 ## Primary source
 
 1. OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*,
@@ -78,18 +85,49 @@
    reversed parameter-operator order, exact four-jet Gram, and frozen-slice
    regression are derived explicitly here.
 
+9. Matthijs Hogervorst and Slava Rychkov,
+   *Radial Coordinates for Conformal Blocks*,
+   [arXiv:1303.1111v2](https://arxiv.org/abs/1303.1111v2).
+   Primary source for the standard radial coordinate and its
+   energy/angular interpretation. The explicit crossing-frame involution,
+   mixed covariance factors, normalization identities and finite tail
+   constants in this attempt are derived directly.
+10. Miguel F. Paulos and Zechuan Zheng, *Bounding 3d CFT correlators*,
+    [arXiv:2107.01215v2](https://arxiv.org/pdf/2107.01215v2),
+    section 5, equation (5.1), with the reduced-correlator convention
+    stated earlier in that paper. The displayed homogeneous candidate
+    was checked as a possible positive recession direction. The
+    negative radial coefficient found after literal conversion at
+    external dimension one means that this candidate is not used as
+    a positive input here. This limited source check does not assess
+    the paper's numerical correlator bounds. The positive auxiliary-
+    vacuum counterexample and the normalization repair in this attempt
+    are independent of that candidate.
+
 ## Status of the calculation
 
 Wick/Hermite identities, Gaussian-state covariance diagonalization,
-Schmidt truncation, and Christoffel variational bounds are standard
-ingredients. The explicit benchmark, metric counterchecks, primary
-residues and rational witness are worked calculations in this attempt.
-They are internally checked, not claimed externally peer-reviewed or
-new as abstract theorems. The continuation adds an analytic bounded-sewing
-repair, a tree cutoff theorem, exact primary-sensitive four-point jets,
-and an explicit local-pair tail completion. Its finite-bond upper bound
-is proved for the Gaussian mode algebra. The source audit's separate
-hypothetical tensor-restriction tradeoff remains conditional; no general
-3D CFT spectral-geometry theorem is claimed. The finite jet relaxation is
-specified as a necessary condition and has not been optimized over
-interacting Ising data.
+Schmidt truncation, Christoffel variational bounds, radial conformal
+representation theory and free-field shortening are established
+ingredients. The explicit kernels, finite Gram matrices, normalization
+counterexample, primary residues and exact witnesses are worked
+calculations in this attempt, internally checked rather than claimed
+externally peer-reviewed or new as abstract theorems.
+
+The first two steps supplied a compensated bounded-sewing repair, a
+global tree cutoff theorem, primary-sensitive four-point jets and a
+small-radius local-pair bridge. The third step provides a direct radial
+completion at the actual crossing geometry, a crossed odd-sector
+control, an explicit four-variable crossing matrix, an exact supremum
+for its stated smaller cone, and a finite external-null certificate.
+The ordinary free field's spin-two selection is known; the present
+calculation makes its shortening input and finite positive interface
+explicit and independently checkable. No assumption from the original
+tensor paper is silently imported as a three-dimensional CFT theorem.
+
+The norm-capped relaxation and its primary bound assume a declared
+channel support condition. The near-free estimate additionally requires
+a uniform bilocal preparation bound or a directly certified four-point
+defect norm. The generalized-free formula is a control, not a bound on
+unknown interacting data. No interacting Ising optimization or new
+Ising exclusion is asserted.

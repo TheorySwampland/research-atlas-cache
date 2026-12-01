@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "arithmetic": "exact symbolic derivatives and rational arithmetic",
+  "coefficient": {
+    "free_spin_two_factor": "(Delta - 3)*(Delta + 2)/4",
+    "free_absent_7/2_factor": "11/16",
+    "free_stress_factor": "0",
+    "GFF_3/4_and_free_odd_7/2_factor": "0",
+    "slot_factor_direct_harmonic_check": "pass",
+    "GFF_double_trace_factor": "n*(2*n+2*j+1)/2"
+  },
+  "free": {
+    "external_dimension": "1/2",
+    "radius": "1/2",
+    "vacuum_component": "0",
+    "pair_norm": "544/225",
+    "pair_defect_inner_product": "0",
+    "defect_norm": "0",
+    "defect_cross_inner_product": "0",
+    "symmetrized_defect_norm": "0",
+    "direct_fourth_derivative_check": "pass",
+    "incorrect_omitted_midpoint_norm_lower": "3/32",
+    "free_stress_mass_retained": "1/4",
+    "free_7/2_primary_mass_forced": "0 by zero defect Gram diagonal and c=11/16"
+  },
+  "GFF": {
+    "external_dimension": "3/4",
+    "radius": "1/2",
+    "vacuum_component": "3/16",
+    "pair_norm": "9728/3375",
+    "pair_defect_inner_product": "53888/253125",
+    "defect_norm": "130963744/56953125",
+    "defect_cross_inner_product": "269536/3796875",
+    "symmetrized_defect_norm": "67503392/56953125",
+    "direct_fourth_derivative_check": "pass",
+    "GFF_7/2_primary_mass_retained": "21/40",
+    "subtracted_Gram_determinant": [
+      "41330086724/7688671875",
+      "528353675044/192216796875"
+    ]
+  },
+  "mixed_scope": {
+    "epsilon_only_Delta4_primary_mass_retained": "4/3",
+    "free_odd_7/2_primary_mass_per_orientation": "2/5",
+    "scope": "free phi defect constrains phi-pair primary weight, not all epsilon-pair weight"
+  }
+}

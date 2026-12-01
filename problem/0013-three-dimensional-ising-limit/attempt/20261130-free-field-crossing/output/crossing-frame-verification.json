@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "arithmetic": "exact SymPy algebra and differentiation",
+  "selfdual_radius": "-1 + sqrt(2)",
+  "selfdual_rho": "(1 - sqrt(2))**2",
+  "conformal_involution_and_Jacobian": "pass",
+  "selfdual_scale": [
+    "1",
+    "2/(2 - sqrt(2))**2",
+    "1",
+    "(1 - sqrt(2))**2"
+  ],
+  "phi_moment": [
+    "3/2",
+    "5*sqrt(2)/4"
+  ],
+  "epsilon_moment": [
+    "37/4",
+    "41*sqrt(2)/4"
+  ],
+  "mixed_crossed_norm_and_energy": [
+    "4",
+    "7*sqrt(2)/2"
+  ],
+  "scalar_four_jet_parameter_count": 9,
+  "gap_assumption": "g>sqrt(2)*delta; not implied by unitarity alone",
+  "free_phi_mass_upper": "1 + sqrt(2)",
+  "free_phi_larger_Gram_upper": "-1 + 8*sqrt(2)",
+  "tail_geometric_ratio": "6 - 4*sqrt(2)",
+  "minimum_tail_cutoff": 3
+}

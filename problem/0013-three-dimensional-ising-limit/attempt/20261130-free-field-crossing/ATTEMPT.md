@@ -1,127 +1,159 @@
 # Attempt: Free-field crossing
 
 **Target.** Develop the continuum crossing route associated with problem
-0013, beginning with exact free-field tests of the proposed transfer from
-Euclidean tensor spectral geometry. The target is the
-\(\mathbb Z_2\)-even spin-two primary sector of mixed identical-pair probes.
+0013, beginning with exact free-field tests of the transfer from Euclidean
+tensor spectral geometry. The main target is the spin-two primary weight
+seen by mixed identical-pair probes; the crossed odd pair is retained as
+an essential positive control.
 
-**Route.** Retain the radial Hilbert metric and corrected sewing pairing;
-control finite intermediate-state approximations; realize the commuting
-primary variables \((D,Q,J^2)\) as four-point derivatives; and use a direct
-positive spectral-atom constraint inside a finite crossing relaxation.
+**Route.** Control the radial norm of the prepared image, realize primary
+moments and external shortening by actual four-point derivatives, and
+combine their finite positive Gram constraints with explicit crossing
+identities. Approximation errors enter as positive matrix completions.
 
-**Status.** The second free-field step is completed. Corrected Gaussian
-sewing is now bounded on a sharp damping domain, with explicit physical
-energy tails. Actual local \(\phi\phi\) and \(\epsilon\epsilon\) radial
-states have been embedded in that construction. A four-jet primary Gram
-matrix, an exact false-exclusion regression, and a certified mixed
-\(8\times8\) tail completion are derived and checked. A finite crossing-jet
-outer relaxation is specified; no interacting Ising optimization has been
-run or certified.
+**Status.** The third free-field step is completed. There is now an exact
+finite null certificate, a concrete crossing frame including the odd
+channel, a four-variable crossing SDP with an analytically determined
+supremum, and direct radial tails valid at the crossing point. Four new
+exact symbolic verifiers pass. No interacting Ising exclusion has been
+computed or certified.
 
-**Conclusion.** The tensor-inspired route works as a norm-controlled
-free-field construction: the compensated preparation map can be bounded
-even though the inverse metric itself is unbounded, and its energy tail
-provides a safe finite primary-atom constraint. Transfer to an interacting
-CFT still requires analogous analytic control or certified unknown jets.
+**Conclusion.** The useful tensor-inspired transfer is control of the
+prepared map and its null direction. For the ordinary free scalar,
+external harmonicity supplies a four-derivative Gram row that exactly
+excludes every spin-two primary coupled to `phi x phi` away from the
+stress dimension. Near the free value, the same construction gives a
+quantitative primary-weight estimate if its bilocal defect norm is
+uniformly bounded. Establishing that bound for interacting candidates is
+the next analytic target.
 
 ## Result
 
-1. For one Gaussian mode, the corrected pair map
-   \(B_r(f\otimes g)=(r^Nf)(r^Ng)\) is a bounded linear Hilbert-tensor map
-   exactly for \(r^2\le1/3\), compact below the threshold and noncompact
-   at it. Its squared singular values are explicitly geometric.
-   The compensated form is \(B_r^*B_r\), interpreted with a half-inverse
-   metric on each side, not an everywhere-defined inverse operator.
-2. On the complete 3D free scalar oscillator space,
-   \(\mathcal B_\tau(f\otimes g)=(e^{-\tau D}f)(e^{-\tau D}g)\) is bounded
-   exactly for \(\tau\ge\log3\). At \(\tau=\log4\), a proved weighted
-   trace bound gives positive energy-tail error
-   \(\operatorname{Tr}\mathcal R_L<7(3/4)^{2L}\).
-   Corrected Gaussian trees with \(m\) external legs have the sharp global
-   Hilbert condition \(\tau>\log(m-1)\), and a uniform association error.
-   At fixed damping, the finite approximation bond dimension has
-   \(\log R_\varepsilon=O((\log(1/\varepsilon))^{2/3})\) at fixed damping.
-3. The commuting observables \(D,Q=\sum_\mu P_\mu K_\mu,J^2\) identify a
-   spin-two primary by the joint value \((\Delta_*,0,6)\). The first basis
-   \((1,D,Q,J^2)\) uses only four-point derivatives through order four.
-   Exact free-field jets verify positivity and retain the stress atom.
-   Prematurely restricting the Ward operator before composing \(Q^2\)
-   instead produces a negative Gram determinant: an explicit regression
-   against false exclusion.
-4. At actual insertion radius \(r=1/8\), the free mixed local pair states
-   admit an explicit compensated Gaussian preparation with known input
-   Gram \(R_U\). Their primary-moment matrix satisfies
+1. **Exact finite null certificate.** For a normalized scalar pair of
+   external dimension sum \(s\), the external Laplacian defect
+   \(\widehat\Xi\) has primary overlap
    \[
-   0\preceq H-H_L\preceq
-   84(L+1)^4(3/4)^{2L}(I_4\otimes R_U),\qquad L\ge6.
+   \Pi_{\Delta,j}^{\mathrm{prim}}\widehat\Xi
+   =c_s(\Delta,j)\Pi_{\Delta,j}^{\mathrm{prim}}\Psi,
+   \qquad
+   c_s=\frac{(\Delta-s)(\Delta-s+1)-j(j+1)}4.
    \]
-   Adding this positive tail before applying the atom inequality gives a
-   certified finite-cutoff outer constraint.
-5. The initial benchmark remains available: exact mixed Wick kernels,
-   primary/descendant residue separation, a generalized-free positive
-   control, the wrong-metric sewing counterexample, and a degree-eight
-   rational certificate for a known free **energy** atom. The source
-   paper's chiral pairing and state-counting assumptions were separately
-   audited; no unrestricted tensor theorem is assumed to transfer to CFT.
+   The Gram of \((\Psi,\widehat\Xi)\) uses four-point derivatives only
+   through order four. For the ordinary free \(\phi\), its defect row is
+   exactly zero and \(c_1(\Delta,2)=(\Delta-3)(\Delta+2)/4\).
+   The \(\phi\phi\)-coupled weight at \(7/2\) is therefore exactly zero.
+   The stress atom, the genuine crossed odd atom at \(7/2\), and the
+   \(\epsilon\epsilon\)-only atom at dimension four are retained.
+2. **Concrete crossing matrix.** At \(r_*=\sqrt2-1\), the primary-sensitive
+   Gram for \((1,D,Q-c_*D,J^2)\), \(c_*=-3+9\sqrt2/4\), is affine in four
+   moment variables. With declared support \(D\ge g>\sqrt2\delta\), its
+   small-cone atom supremum is exactly
+   \(\sqrt2\delta/(\Delta_*-\sqrt2\delta)\), approached by divergent
+   higher moments. Even the known free four-variable matrix admits a
+   spurious positive finite atom before the external-null row is added.
+   This explicitly separates the weaker moment relaxation from the exact
+   shortening certificate.
+3. **Normalization and norm control.** A positive random-amplitude model
+   exhibits the extra zero-energy state allowed by the unnormalized
+   relaxation. A residual support localizer and the first crossing
+   derivative give a finite atom cap. An explicit outer-radius norm cap
+   bounds all four moment variables, makes that strengthened feasible
+   set compact, and gives a strict analytic primary-sensitive improvement.
+   The support hypothesis is an input, not a consequence of unitarity.
+4. **A tail at the actual crossing frame.** The earlier global Gaussian
+   preparation has \(r<1/3\), while \(r_*>1/3\); asymmetric damping does
+   not close that gap. Direct radial evolution does:
+   \[
+   0\preceq H_{\rm aug}(r)-H_{{\rm aug},L}(r)
+   \preceq(r/R)^{2L}H_{\rm aug}(R),\qquad r<R<1.
+   \]
+   This includes the external-null vector. For the earlier eight-column
+   even free Gram, a sharper rational tail at \(L=32\) is below
+   \(3\times10^{-14}\) at crossing and \(6\times10^{-9}\) at \(r=1/2\).
+5. **Crossed positive control.** The finite conformal map sends mixed
+   even data to the ordered odd \(\phi\epsilon,\epsilon\phi\) block.
+   Its exact Wick kernel and unequal-dimension Ward action retain a
+   spin-two primary at \(7/2\) with residue \(256/5\). The independent
+   generalized-free \(\delta=3/4\) control retains residue \(336/5\).
+   Thus the even exclusion is not an accidental exclusion of the whole
+   theory's dimension-seven-halves sector.
+6. **Earlier construction retained.** The sharp compensated Gaussian
+   sewing domain, global tree threshold, finite-bond bound, correct
+   primary Ward composition, exact Wick residue separation and the
+   original tensor-paper source audit remain in their detailed notes.
 
 ## Reading map
 
-* [Current result and next mathematical target](output/report.md).
-* [Sharp bounded sewing, spectrum, and physical energy tail](work/bounded-sewing.md).
-* [Global Gaussian tree condition and finite bond](work/gaussian-tree.md).
-* [Primary moments from four-point jets and the finite relaxation](work/primary-jet.md).
-* [Actual mixed radial preparation and safe tail completion](work/radial-tail-completion.md).
-* [Initial mixed Wick kernel and primary residue](work/wick-gram.md).
-* [Initial regulated tensor and metric obstruction](work/wick-tensor.md).
-* [Spectral-atom principle and first rational certificate](work/spectral-atom.md).
-* [Original shifted-crossing source audit](work/shifted-crossing-audit.md).
+* [Current report and next target](output/report.md).
+* [External-null theorem and near-free transfer input](work/external-null.md).
+* [Explicit four-variable crossing matrix and exact small-cone supremum](work/crossing-jet.md).
+* [Crossing frame, conditional normalization cap and retained configuration](work/crossing-frame.md).
+* [Direct radial tail and crossed odd primary](work/direct-radial-tail.md).
+* [Vacuum degeneracy and normalization repair](work/vacuum-normalization.md).
+* [Earlier primary Ward construction](work/primary-jet.md).
+* [Earlier bounded sewing](work/bounded-sewing.md),
+  [Gaussian tree](work/gaussian-tree.md), and
+  [small-radius local bridge](work/radial-tail-completion.md).
+* [Initial mixed Wick kernel](work/wick-gram.md),
+  [tensor metric obstruction](work/wick-tensor.md),
+  [spectral-atom principle](work/spectral-atom.md), and
+  [source-paper audit](work/shifted-crossing-audit.md).
 * [Source and attribution](reference.md).
 
 ## Reproduction
 
-Run from this attempt directory. The new exact symbolic checks require
-SymPy 1.14.0 and the Python standard library:
+Run from this attempt directory. The four current verifiers use SymPy
+1.14.0 and the Python standard library; no numerical SDP solver is used:
+
+```sh
+uv run --no-project python script/verify_external_null.py
+uv run --no-project python script/verify_crossing_jet.py
+uv run --no-project python script/verify_crossing_frame.py
+uv run --no-project python script/verify_radial_tail.py
+```
+
+If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
+Recorded exact results are
+[external-null-verification.json](output/external-null-verification.json),
+[crossing-jet-verification.json](output/crossing-jet-verification.json),
+[crossing-frame-verification.json](output/crossing-frame-verification.json),
+and [radial-tail-verification.json](output/radial-tail-verification.json).
+The analytic proofs, including inequalities that do not require symbolic
+computation, are in the linked notes.
+
+Earlier reproducible checks remain:
 
 ```sh
 uv run --no-project python script/verify_sewing.py
 uv run --no-project python script/verify_ward.py
-```
-
-Their recorded results are [sewing-verification.json](output/sewing-verification.json)
-and [ward-verification.json](output/ward-verification.json). If SymPy is
-absent, add `--with sympy==1.14.0` immediately after `--no-project`.
-The Ward script optionally accepts `--output <path>`.
-
-The earlier exact rational certificate uses only the standard library:
-
-```sh
 uv run --no-project python script/certify_atom.py
-```
-
-The earlier broader Wick/tensor regression uses NumPy, SymPy and mpmath:
-
-```sh
 uv run --no-project --with numpy==2.3.5 --with sympy==1.14.0 --with mpmath==1.3.0 python script/verify.py
 ```
 
-Those checked outputs remain [verification.json](output/verification.json)
-and [atom-certificate.json](output/atom-certificate.json). All rational
-checks distinguish proved identities from numerical cross-checks.
+Their records are [sewing-verification.json](output/sewing-verification.json),
+[ward-verification.json](output/ward-verification.json),
+[atom-certificate.json](output/atom-certificate.json), and
+[verification.json](output/verification.json).
 
 ## Boundary
 
 * Only this attempt directory is written. The problem statement and
   parallel attempts remain read-only.
-* Gaussian mode multiplication is not the full spacetime OPE. The local
-  pair bridge is explicit and has the stated radius restriction; its
-  tail bound does not cover the earlier \(r=1/2\) Ward configuration.
-* Tree sewing does not establish loop convergence. Finite Hilbert norm of
-  each separate cubic vertex does not ensure a globally finite sewn norm.
-* The joint-atom LMI on known free data is a calibration. Unknown Ising
-  jets must be varied over a valid feasible set; free values cannot be
-  substituted as assumptions about the interacting theory.
-* Empty \((3,4)\) refers to the ordinary free scalar's even pair-probe
-  primary sector. The full theory has an odd primary at \(7/2\).
+* The free equation of motion is an explicit additional null input.
+  It is not inferred from the weaker four-variable positive matrix alone.
+  The familiar free-field shortening theorem is not claimed as a new
+  classification theorem.
+* The exact exclusion concerns the weight visible in the free
+  `phi x phi` pair. It does not remove the crossed odd primary or every
+  primary visible only in `epsilon x epsilon`.
+* Small norm of a single-field descendant does not by itself bound its
+  bilocal product. Interacting use needs a uniform preparation estimate
+  or a direct certified four-point defect norm.
+* The conditional norm cap assumes a channel gap \(g>\sqrt2\delta\).
+  Neither its numerical value nor free-field moments are substituted for
+  unknown Ising data.
+* The direct radial argument now covers the crossing and \(r=1/2\)
+  geometries. It does not claim a bounded global CFT multiplication map
+  or prove loop sewing convergence.
 * No new Ising gap, isolated Ising solution, proof of non-Gaussianity,
   or resolution of problem 0013 is asserted.
