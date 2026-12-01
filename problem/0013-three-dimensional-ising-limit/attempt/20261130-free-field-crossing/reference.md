@@ -8,8 +8,10 @@
   The parallel `20261130-euclidean-parity-tensor` attempt was read to
   establish the boundary and was not edited.
 * This continues the earlier mixed-Gram and spectral-moment discussion.
-  The earlier research unit is available at
-  [ising-model-cache, pinned crossing commit](https://github.com/ACACIA0047/ising-model-cache/tree/5e8708e3f26f708249ec04efed461483c5bcb967/research/critical-3d-ising-crossing).
+  The earlier research unit was first pushed to ising-model-cache by
+  mistake (branch `research/critical-3d-ising-crossing`, tip `5e8708e`,
+  since deleted); its files are kept unchanged in
+  [`prior/critical-3d-ising-crossing/`](prior/critical-3d-ising-crossing/ENTRY.md).
   The present notes give their own definitions and proofs; earlier
   qualitative projector approximations are not used as uniform
   certificates here.
