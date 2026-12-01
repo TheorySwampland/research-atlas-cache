@@ -117,7 +117,7 @@ To insert the full common-core bound, rather than just its residual part, let \(
 \]
 has \(Eg=Eg^2=q+\mu^2/s\), since the two summands have disjoint support. If \(s=0\), take \(g=\mathbf1_C\). It can therefore be used directly as one local factor in (1.2), retaining both the common event and the residual certificate. An exact blockwise cover can likewise be collapsed to the constant one before composing other factors.
 
-Spatially disjoint drawings do not by themselves imply conditional independence. The following application uses the actual direct-sum factorization of cycle spaces over graph blocks. Within a single two-connected block, a further proposed spatial gluing would need its own separator law and normalizer.
+Spatially disjoint drawings do not by themselves imply conditional independence. The following application uses the actual direct-sum factorization of cycle spaces over graph blocks. Within a single two-connected block, further spatial gluing needs its own separator law and normalizer. The continuation [within-block-composition.md](within-block-composition.md) supplies such a law for two-terminal network substitution, retaining the coarse sourced parity and the source anchoring of every local factor. It also shows how independent neutral factors may be revealed into the background instead of discarded.
 
 ## 3. Apply the rule to the actual blue source corridor
 

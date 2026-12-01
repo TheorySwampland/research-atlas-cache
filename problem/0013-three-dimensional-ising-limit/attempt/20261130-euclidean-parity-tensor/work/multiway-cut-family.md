@@ -178,11 +178,11 @@ Third, [normalized gluing](normalized-gluing.md) composes the independent cycle 
 \]
 The original source weight, red reveal, and completion probability are all inside this expectation. A stronger local affine-core certificate may replace \(q_B\); its equal-first-and-second-moment normalization is given in the gluing note. The earlier residual-overlap target remains useful inside a large block whose simple bond certificate is too small.
 
-The real quantitative trial was to activate all nearest-neighbor native contacts and substitute the inherited thick-window estimates. Under exactly TH's Gaussian native-containment, source-comparison, and SQ inputs, the result is still only
+The real quantitative trial was to activate all nearest-neighbor native contacts and substitute the inherited thick-window estimates. Using TH's proved containment for a Gaussian source profile, together with its source-comparison and SQ inputs, the result is still only
 \[
  p_R\ge c/(R^2A_R^4\mathcal L_R),
 \]
-and at bounded SQ height \(c/(R^2\log R)\). This does not improve the older \(cR^{-2}\) bound in that same hypothesis context. The full-current coupling itself is an unconditional finite-volume identity; its use of that first-moment lower input is conditional on the retained TH hypotheses.
+and at bounded SQ height \(c/(R^2\log R)\). This does not improve the older \(cR^{-2}\) bound on the same SQ sequence. The full-current coupling is an unconditional finite-volume identity. The first-moment estimate uses the proved containment and the selected-scale source comparisons; no Gaussian scaling-limit assumption occurs. The earlier wording treating “Gaussian containment” as an additional hypothesis is corrected.
 
 Thus the remaining issue is the actual source-law distribution of root-touched bonds and their background-class cover sizes. On a branch with \(p_R\to0\), every fixed-cost such bond must disappear in probability, as quantified in the gluing note. Excluding that source geometry, or obtaining a stronger local certificate within its large blocks, is the next physical step. No critical occurrence bound is inferred from the finite encounter examples.
 

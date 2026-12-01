@@ -2,11 +2,40 @@
 
 **Target.** The non-Gaussian component of problem 0013 for the zero-field nearest-neighbor critical Ising model on \(\mathbb Z^3\). The full scaling-limit, OS, and conformal clauses remain outside the result of this attempt.
 
-**Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Marginalize off-corridor cycle factors when useful; reveal the red parity and an independent exact completion of the full current union; collapse their actual connected components. Connected-shore blue cuts then give automatically compatible local probabilities. Compose independent source blocks with a normalized product witness, using affine core subtraction inside a block when useful.
+**Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Reveal the red parity, exact independent current completion, and independent neutral blue factors, then contract their actual connected components. Inside a source block, factor through two-terminal pieces: retain the coarse sourced parity and compose only local events anchored to its source component. Use source-weighted estimates to assess the remaining geometric premise.
 
-**Status.** Continuing. The connected-shore rank, full-current quotient, and normalized block composition are proved as finite-volume statements. A genuine non-forced FK encounter example checks the composition. Substitution of the inherited thick-window inputs, with their Gaussian-containment and SQ hypotheses retained, does not improve the old vanishing scale floor. No scale-uniform critical connection estimate or non-Gaussian subsequence has been proved.
+**Status.** Continuing. Exact normalized composition now works inside certain single two-connected blocks and can retain neutral relays previously discarded. A new original-source-weighted upper bound rules out importing a sublogarithmically dense sprinkling background on the bounded-SQ-height branch. A tree-prism example separately disproves a general ordinary-capacity shortcut. No improved critical joining lower bound or non-Gaussian subsequence is proved.
 
-**Conclusion.** The current concrete target is the original-law expectation of the normalized success probabilities of root-touched bonds in the blue source corridor. The linear algebra now supplies their exact rank and automatic compatibility; their critical occurrence probability remains the missing input.
+**Conclusion.** The remaining target is a positive original-law average of the connection budget carried by useful, source-anchored pieces. The finite tensor algebra can handle more internal structure, but neither ordinary electrical capacity nor a dense-background assumption supplies the missing critical probability.
+
+## Current continuation
+
+Suppose a blue graph is obtained by inserting connected two-terminal pieces \(H_e\) into a coarse graph \(M\). Its sourced affine law factors exactly as
+\[
+ \eta_e=\tau_e\gamma_e+\xi_e,\qquad
+ \tau\sim\operatorname{Unif}(\gamma_M+Z(M)),\qquad
+ \xi_e\sim\operatorname{Unif}Z(H_e),
+\]
+with independent local cycle variables and with the coarse parity averaged at its original weight. If \(I(\tau)\) consists of the occupied coarse edges in its source component, valid local root-unit certificates give
+\[
+ p_R\ge E_{\rm src}E_{\tau\mid\mathcal H}
+ \left[1-\prod_{e\in I(\tau)}(1-2^{1-k_e})\right].
+\]
+Unusable local pieces contribute zero. This applies even when the original graph is a single two-connected block. On two parallel chains of \(m\) diamonds, the best single global root-unit bond has value \(1/2\), while the composition gives \(1-2^{-m}\); retaining the two anchored even end pieces recovers the exact odd-union value \(1-2^{-m-2}\). These are finite conditional examples.
+
+The new physical-law estimate is complementary. In the fixed source-free macroscopic window, with the complete two-current support \(\mathcal H_{\rm cur}\), switching and the retained endpoint normalizers give
+\[
+ P_{\rm src}(x\leftrightarrow y\text{ in }\mathcal H_{\rm cur})
+ \le [G_c(x-y)+Ch_R]^2.
+\]
+On the inherited SQ sequence this implies, for \(L\asymp R\),
+\[
+ P_{\rm src}(Q_\ell\leftrightarrow\partial Q_{8L})
+ \le \min\{1,C\ell^2A_R^2\mathcal L_R/R\},
+ \quad A_R=R^{3/2}h_R,\quad
+ \mathcal L_R=1+\log_+(R/A_R^2).
+\]
+Consequently a background touching every box of radius \(\ell=o(\log R)\) has vanishing original mass on a bounded-height branch. This pays the failure of that proposed sprinkling route; it does not show that source joining itself vanishes.
 
 ## Current finite result
 
@@ -58,6 +87,9 @@ Here the expectation includes the original source bias and, when used, the origi
 
 ## Reading map
 
+* [Two-terminal composition within one source block, and neutral reveal](work/within-block-composition.md).
+* [Original-source-law bound and the cost of dense sprinkling](work/critical-bond-cost.md).
+* [Exact source survival, closed cuts, and the ordinary-capacity obstruction](work/source-marked-capacity.md).
 * [Connected-shore cut: exact rank and automatic compatibility](work/quotient-rank.md).
 * [Normalized source-block composition and non-forced example](work/normalized-gluing.md).
 * [Full-current activation, auxiliary FK coupling, and paid thick-window substitution](work/contact-activation.md).
@@ -73,6 +105,8 @@ Here the expectation includes the original source bias and, when used, the origi
 * [Result and remaining gap](output/status.md).
 
 ## Correction in this continuation
+
+The inherited “Gaussian native containment” concerns a Gaussian source profile, not an assumed Gaussian field or scaling limit. NMT4 is a proved original-law containment theorem; TH transfers it to compact separated sources using SQ normalizer comparisons. The earlier description as an additional Gaussian-containment hypothesis is corrected. This changes the assumption statement, not the previously calculated lower-bound order.
 
 The initial binary three-output example has one shared bit, \(\Delta_3(2)\), not \(\Delta_3(4)\). Binary indices do not require tensor coefficients in characteristic two; the Fourier calculation is over \(\mathbb C\), and no \(\mathbb F_2\)-to-\(\mathbb C\) field extension exists. The disjoint-cycle packing bound also does not identify the matching rank. Both points are corrected in their original notes.
 

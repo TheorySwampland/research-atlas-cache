@@ -1,6 +1,6 @@
 # Full-current activation and a source-weighted quotient
 
-Date: 2026-11-30. Status: exact finite-volume coupling and connection certificates, without a Gaussian hypothesis. The thick-window substitution in Section 7 is conditional on exactly TH's inherited Gaussian-containment and SQ hypotheses. No improved critical exponent or scale-uniform connection lower bound is claimed.
+Date: 2026-11-30; source-input clarification 2026-12-01. Status: exact finite-volume coupling and connection certificates. The thick-window substitution in Section 7 uses TH's proved containment for a Gaussian source profile and its selected SQ/source-comparison estimates. It does not assume a Gaussian scaling limit. No improved critical exponent or scale-uniform connection lower bound is claimed.
 
 The principal extension is to collapse components of the revealed red odd graph together with an independent, correctly priced completion of the **full two-current union**. The blue affine cycle law remains uniform if its FK graph is sampled through a separate auxiliary coupling. This produces a larger valid quotient event and an original-source-weighted lower bound. The auxiliary FK in this construction is not the FK graph obtained by supplementing the positive current support.
 
@@ -196,11 +196,11 @@ This is a path-overlap capacity bound for the actual independent completion. The
 
 ## 7. What the already-paid thick-window estimates actually yield
 
-Use exactly the source law, fixed near/far proportions, and source-free window \(W_H\) in [native-thick-overlap.md](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md), with \(H=\lfloor\epsilon R\rfloor\), on its selected SQ sequence. This section retains TH's inherited Gaussian-containment hypothesis: TH10 applies the Gaussian native containment theorem NMT4 to the fixed lower-source auxiliary law \(Q_{g,R}\), choosing a fixed sufficiently large \(M\) so that
+Use exactly the source law, fixed near/far proportions, and source-free window \(W_H\) in [native-thick-overlap.md](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md), with \(H=\lfloor\epsilon R\rfloor\), on its selected SQ sequence. TH10 transfers NMT4's proved native containment for a Gaussian source profile to the fixed lower-source auxiliary law \(Q_{g,R}\), choosing a fixed sufficiently large \(M\) so that
 \[
                  Q_{g,R}(S\subset Q_{MR})\ge 3/4.
 \]
-Together with TH's source comparison \(\alpha_R\ge\alpha_0>0\), this containment input and the traversal estimate TH11 give the lower bound \(\mathbf E_RN_H\ge c/R\). That lower bound is used only under these Gaussian-containment and SQ assumptions, or with TH10 supplied explicitly as an input; it is not an unconditional critical estimate. The upper estimates TH13--TH18 hold on the SQ sequence without this additional containment input. In this precise inherited context, the estimates used below are
+Together with TH's source comparison \(\alpha_R\ge\alpha_0>0\), this containment theorem and the traversal estimate TH11 give the lower bound \(\mathbf E_RN_H\ge c/R\) on that SQ sequence. Here “Gaussian” describes the source template \(w_R(x)=\exp(-|x|_2^2/(2R^2))\), not the scaling limit of the Ising field. NMT4 supplies containment in the original critical law for all sufficiently large real scales; TH's transfer to separated compact source profiles uses its SQ normalizer comparisons. The earlier wording “Gaussian-containment hypothesis” was inaccurate and is corrected here. In this inherited context, the estimates used below are
 \[
  \mathbf E_R N_H\ge c/R,
  \quad q_i(x)\le Ch_R,
@@ -225,7 +225,7 @@ Terms are restricted to shifts that remain inside the window. GKS along a neares
                    \mathbf E_R Z_{W_H}^2
                      \le CA_R^4\mathcal L_R.                        \tag{CA13}
 \]
-Because \(Z\) is integer-valued, \(\mu_Z\le\mathbf EZ^2\). Under exactly the inherited Gaussian-containment and SQ assumptions stated above, substituting (CA12)--(CA13) into (CA9), and retaining the old Wick-normalization fraction, proves only
+Because \(Z\) is integer-valued, \(\mu_Z\le\mathbf EZ^2\). On the inherited SQ sequence with the stated source comparisons and proved containment, substituting (CA12)--(CA13) into (CA9), and retaining the old Wick-normalization fraction, proves only
 \[
  \boxed{
  \bar p_R\ge\frac{c}{R^2A_R^4\mathcal L_R},
@@ -234,7 +234,7 @@ Because \(Z\) is integer-valued, \(\mu_Z\le\mathbf EZ^2\). Under exactly the inh
  }
  \tag{CA14}
 \]
-At bounded SQ height this is \(c/(R^2\log R)\). In the same inherited hypothesis context, the older direct native-intersection certificate \(cR^{-2}\) remains stronger. The present finite-range activation has therefore not improved the best inherited scale floor.
+At bounded SQ height this is \(c/(R^2\log R)\). On the same SQ sequence, the older direct native-intersection certificate \(cR^{-2}\) remains stronger. The present finite-range activation has therefore not improved the best inherited scale floor.
 
 The logarithm here is a property of the positive upper comparison diagram, not a proved lower bound on the actual contact second moment. Adding the finitely many shifted diagrams does not remove the existing zero-shift diagram. The actual first-moment input is still only \(c/R\). No independent-layer assumption, event-sensitive replacement of the coefficient \(h_R\) by \(q_i(x)\), or unproved window-mass growth has entered this substitution.
 
@@ -255,6 +255,7 @@ For fixed probes, exhaust the free boxes as in the original current construction
 * [Actual red-component quotient](source-quotient.md), especially AR1--AR3.
 * [Positive-support FK completion](ladder-obstruction.md), LO4--LO5; this is a different joint coupling from the auxiliary FK of Section 2.
 * [Original affine source/FK law](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
-* [Native thick-window measure, paid mass, and two-visit diagram](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md), TH1, TH10--TH11 (including the Gaussian-containment input), TH13--TH18, TH23--TH26.
+* [Native thick-window measure, paid mass, and two-visit diagram](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md), TH1, TH10--TH11 (containment transferred from a Gaussian source profile), TH13--TH18, TH23--TH26.
+* [Native mass lower tail and containment](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md), NMT1--NMT4. The Gaussian source profile and the original critical measure are stated separately.
 
 The substantive extension is the full-current component quotient under an independent auxiliary FK coupling, with its original source-weighted average. The direct-contact calculation separately shows that available finite-range native data still leave the old power and logarithmic deficit.

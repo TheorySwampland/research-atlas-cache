@@ -1,8 +1,66 @@
 # Status
 
-**State:** open. The latest continuation proves automatic affine compatibility for connected-shore cuts, a larger quotient for the full integer-current union, and normalized composition over source blocks. The inherited thick-window data were substituted with their assumptions intact and still give a vanishing bound. No critical-scale connection floor or non-Gaussianity is proved.
+**State:** open. The latest continuation extends exact normalized composition inside a single two-connected block, retains neutral relays without changing their law, and proves a source-weighted upper bound that makes a proposed dense-sprinkling premise too rare on the low-height branch. Ordinary electrical capacity also fails as a general graphwise shortcut. These results strengthen the finite certificate and constrain two proposed routes; no improved critical joining lower bound or non-Gaussianity is proved.
 
 ## Result
+
+### Composition inside a single source block
+
+For a two-terminal network substitution \(K=\bigcup_eH_e\) with coarse graph \(M\), the uniform sourced parity is exactly parametrized by
+\[
+ \eta_e=\tau_e\gamma_e+\xi_e,\qquad
+ \tau\in\gamma_M+Z(M),\qquad \xi_e\in Z(H_e).
+\]
+The coarse sourced parity and all local cycles are independent and uniform. After revealing \(\tau\), only the pieces corresponding to occupied coarse edges in its source component are automatically anchored to the original blue source component. Their valid local certificates combine as
+\[
+ p_R\ge E_{\rm src}E_{\tau\mid\mathcal H}
+ \left[1-\prod_{e\in I(\tau)}(1-q_e)\right],
+ \qquad q_e=2^{1-k_e}
+\]
+when a root-touched connected-shore bond is available; otherwise \(q_e=0\). Every coarse state and favorable-record fraction remains in the average. A decomposition into single physical edges can expose the entire original parity and is not a useful reduction by itself.
+
+On a graph formed by two parallel chains of \(m\ge2\) diamonds, the graph is one two-connected source block, the best single global root-unit bond is \(1/2\), and the composition gives \(1-2^{-m}\). Two further anchored even end pieces recover the exact odd-union probability \(1-2^{-m-2}\). This identifies a genuine internal structure that the original articulation-block decomposition misses.
+
+Independently reveal the blue cycle factors outside its source corridor before contracting the background. Their actual connectivity can only enlarge a fixed root-unit event, while the retained source-block law stays uniform. A simple-cycle core with dangling neutral contacts has old corridor-only certificate zero and improved averaged certificate equal to its exact odd joining probability \(1-2^{-m}\). These are finite conditional examples; their prevalence in the critical source law is unproved. See [within-block composition](../work/within-block-composition.md).
+
+### Original-law cost of a dense background
+
+The new estimate concerns the complete positive support of both original currents, including its exterior and neutral components. For the unchanged four-profile source law in a source-free macroscopic window,
+\[
+ P_{\rm src}(x\leftrightarrow y)
+ \le [G_c(x-y)+\mathsf R_{13}(x,y)]
+      [G_c(x-y)+\mathsf R_{24}(x,y)]
+ \le [G_c(x-y)+Ch_R]^2,
+\]
+where \(\mathsf R_{ij}=[F_i(x)F_j(y)+F_i(y)F_j(x)]/C_{ij,R}\). Switching transfers the observation pair between the two currents; the original endpoint prior cancels the two source denominators before the Lebowitz upper bound is summed.
+
+On the inherited SQ sequence, summing this envelope and using the length of an actual path gives
+\[
+ P_{\rm src}(Q_\ell\leftrightarrow\partial Q_{8L})
+ \le \min\{1,C\ell^2A_R^2\mathcal L_R/R\},
+ \qquad L\asymp R,\quad 1\le\ell\le L/4.
+\]
+Thus the dense boundary-cluster premise in the recent double-current sprinkling criterion has probability at most that quantity, even when evaluated in the full support. At bounded SQ height, every \(\ell=o(\log R)\) gives a vanishing bound. A fixed probability \(\delta\) for that dense premise would require \(\ell\ge c\sqrt{\delta R/(A_R^2\mathcal L_R)}\). A bounded-height subsequence is not assumed to exist; the general-height inequality is retained.
+
+This is a paid failure of a particular attempted favorable family under the original measure. It neither bounds the actual four-source joining probability from above by the same vanishing quantity nor excludes sparse source-adapted certificates. See [critical bond cost](../work/critical-bond-cost.md).
+
+### Ordinary capacity does not control the source event
+
+For the tree prism \(K=T_{n,L}\square K_2\), with the blue sources at the two root copies and the red background at the leaf copies, the blue source component projects exactly to independent Bernoulli-\(1/2\) percolation on the subdivided tree. Its leaf-hit probability satisfies
+\[
+ q_{n+1}=1-(1-2^{-L}q_n)^2,\qquad
+ q_n\le(2^{1-L})^n,
+\]
+while the effective resistance from the wired source pair to the target is \(\tfrac L2(1-2^{-n})\). For fixed \(L\ge2\), a uniformly bounded resistance therefore coexists with exponentially vanishing source survival. Every edge is in the two-terminal source core, and the graph is a single two-connected block.
+
+The finite physical-graph version also survives the exact full-current completion after choosing \(L\) large enough. This is an abstract bounded-degree obstruction: arbitrary cubic-lattice subdivision need not preserve the resistance, and an infinite lattice exterior can add parity and completion relays. No annealed critical-lattice counterexample is claimed.
+
+The same note supplies a complementary closed-cut certificate. A blue edge set \(F\) is entirely absent with probability
+\[
+ \mathbf1_{\{s,t\text{ connected in }K\setminus F\}}
+ 2^{-|F|+c(K\setminus F)-1}.
+\]
+The resulting sum over compatible separating bonds, with exact completion and source weights retained when used, is another explicit target. No critical cut-count estimate is supplied. See [source-marked capacity](../work/source-marked-capacity.md).
 
 ### Connected-shore rank and normalized composition
 
@@ -24,7 +82,7 @@ Direct native adjacency has exact activation \(1-(1-\tanh^2\beta_c)^J\). For the
 \[
  p_R\ge\frac{(E Z)^2}{E Z^2+\tanh^{-2}\beta_c\,E Z}.
 \]
-Under exactly the inherited TH Gaussian-containment/source-comparison/SQ inputs, substitution gives only \(c/(R^2A_R^4\mathcal L_R)\), or \(c/(R^2\log R)\) on the bounded-height branch. This does not improve the older \(cR^{-2}\) certificate in that same hypothesis context. The unconditional finite-volume coupling must be distinguished from this conditional use of the old window estimates. Rich source-plus-vacuum bridge contacts are not native lower input.
+Using the inherited TH source comparisons, selected SQ sequence, and proved containment for a Gaussian source profile, substitution gives only \(c/(R^2A_R^4\mathcal L_R)\), or \(c/(R^2\log R)\) on the bounded-height branch. This does not improve the older \(cR^{-2}\) certificate on that same sequence. No Gaussian field or scaling-limit assumption is involved: “Gaussian” labels the endpoint envelope in the containment theorem. Rich source-plus-vacuum bridge contacts are not native lower input.
 
 ### Affine core subtraction
 
@@ -66,6 +124,7 @@ The continuation establishes three distinct limitations:
 
 ## Correction
 
+* “Gaussian-containment hypothesis” in the previous continuation was inaccurate. The inspected CT/NMT theorem proves containment for the Gaussian source template in the original critical law. SQ comparisons transfer it to the fixed compact source sector used by TH. The bound \(EN_H\ge c/R\) remains valid on that selected sequence without assuming a Gaussian scaling limit.
 * The three binary output maps \(x,y,x+y\) produce the XOR tensor equivalent over \(\mathbb C\) to \(\Delta_3(2)\). The initial factor-of-two error and invalid change-of-characteristic argument are corrected.
 * The four-region scalar quotient has at most one independent cycle bit. An \(m\)-bit quotient requires additional vector outputs and a proven image statement.
 * The macroscopic disjoint-cycle packing number is not a trace rank. The previous implication from its \(O(R^2)\) bound to the relevant matching modes is withdrawn.
@@ -73,14 +132,20 @@ The continuation establishes three distinct limitations:
 
 ## Remaining estimate
 
-The current explicit geometric target is
+After the two-terminal and neutral-reveal refinements, the stronger explicit target is
+\[
+ E_{\rm src}E_{\tau\mid\mathcal H}
+ \min\left\{\sum_{e\in I(\tau)}q_e,1\right\}\ge c>0,
+\]
+where \(q_e\) is a valid normalized local connection certificate and \(I(\tau)\) retains the actual coarse source-component test. A useful decomposition, neutral reveal, and coarse state must all keep their original probabilities. This remains unproved.
+
+The earlier special-case target is
 \[
  E_{\rm src}\min\left\{\sum_B2^{1-k_B^*},1\right\}\ge c>0
 \]
 along an unbounded critical sequence, with each \(k_B^*\) the optimized number of background classes covering a root-touched connected-shore bond. No such estimate is proved. A vanishing \(p_R\) would force every fixed-cost bond to disappear in probability: if \(N_k\) counts blocks with \(k_B^*\le k\), then
 \[
- P_{
-m src}(N_k\ge m)
+ P_{\rm src}(N_k\ge m)
  \le p_R/[1-(1-2^{1-k})^m].
 \]
 This is a necessary geometry for the vanishing-deficit alternative, not a contradiction to it. The remaining difficulty can lie in source-corridor avoidance or inside large blocks whose relevant class covers remain costly.
@@ -100,11 +165,11 @@ A positive bound here would still be returned to the prescribed field probe thro
 
 ## Next step
 
-Estimate the source-weighted distribution of actual connected-shore bond class counts after the full-current background reveal. Within a large source block, seek a stronger normalized local witness or use affine core subtraction to control its residual overlap. Covered neutral factors may be removed only after verifying the product-cover implication in the affine core note. Small geometric diameter of a cycle is not sufficient.
+Estimate the joint original-source law of useful two-terminal pieces and the coarse component that anchors them, or control the compatible closed-cut mass inside a region with no useful such decomposition. Retain the actual neutral parity relays in the known background when independent of the remaining variables. The next lower-bound argument must tolerate a sparse physical background: on the stated low-height branch, a sublogarithmically dense one is too rare, and ordinary capacity cannot replace source survival even graphwise.
 
 The next claimed advance toward non-Gaussianity must be a new source-weighted estimate for those actual families. The finite identities and examples above are tools and route tests; they are not that estimate.
 
 ## Verification
 
-The algebraic proofs were checked directly, and the signed Gram bound and full-current ladder completion received an independent derivation during this continuation. No numerical critical-scaling evidence is used. This is an internal mathematical check, not a claim of external peer review.
+The new two-terminal factorization, diamond and neutral examples, tree-prism survival/capacity calculation, and source-weighted connectivity estimate were checked directly and independently within this continuation. The source-input audit traced CT containment through NMT and TH, distinguishing a Gaussian profile from a Gaussian field. No numerical critical-scaling evidence is used. This is an internal mathematical check, not a claim of external peer review.
 
