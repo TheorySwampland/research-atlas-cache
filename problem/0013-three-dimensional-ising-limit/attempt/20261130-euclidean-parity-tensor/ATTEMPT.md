@@ -4,9 +4,9 @@
 
 **Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Reveal the red parity, exact independent current completion, and independent neutral blue factors, then contract their actual connected components. Inside a source block, first factor through two-terminal pieces, then use the multi-terminal boundary-syndrome factorization and its connectivity-partition kernels. Retain the stochastic local kernels and the distinguished root/source functional; use Euclidean price only to guide a compression whose probability error is controlled.
 
-**Status.** Continuing. Exact normalized composition now works inside certain single two-connected blocks and can retain neutral relays previously discarded. A new original-source-weighted upper bound rules out importing a sublogarithmically dense sprinkling background on the bounded-SQ-height branch. A tree-prism example separately disproves a general ordinary-capacity shortcut. No improved critical joining lower bound or non-Gaussian subsequence is proved.
+**Status.** Continuing. Exact normalized composition now works inside certain single two-connected blocks, and the multi-terminal partition tensor retains even-cycle relays missed by root-unit cuts. Its stochastic-kernel contraction is exact, with a total-variation error bound for safe compression. The original-source-weighted dense-sprinkling obstruction and tree-prism capacity counterexample remain. No improved critical joining lower bound or non-Gaussian subsequence is proved.
 
-**Conclusion.** The remaining target is a positive original-law average of the connection budget carried by useful, source-anchored pieces. The finite tensor algebra can handle more internal structure, but neither ordinary electrical capacity nor a dense-background assumption supplies the missing critical probability.
+**Conclusion.** The remaining target is a positive original-law average of the normalized partition-tensor contraction. Euclidean price may guide compression of boundary channels, but probability control requires row-stochastic kernels and a summable total-variation error. The critical average remains unproved.
 
 ## Current continuation
 

@@ -145,11 +145,11 @@ K_i(110,\{\{a,b,c\}\})=\tfrac12.
 \]
 If the rest of the revealed coarse graph has already anchored \(\{a,b\}\) to the blue source component, while \(c\) is the red-root class, this piece joins the two source components with exact conditional probability \(1/2\). The success is the neutral local cycle: the boundary syndrome is unchanged, but the cycle joins the third port to the already blue-anchored pair.
 
-The connected-shore root-unit test on the cut \(F=\{ac,bc\}=\delta(\{c\})\) cannot see this event. If \(x=\eta_{ac}\) and \(y=\eta_{bc}\), the endpoint trace on the three classes is
+The corresponding root-unit affine test on the local cut \(F=\{ac,bc\}=\delta(\{c\})\) is incompatible. If \(x=\eta_{ac}\) and \(y=\eta_{bc}\), the endpoint trace on the three classes is
 \[
 T_F(x,y)=(x,y,x+y).
 \]
-For the fixed affine syndrome \(110\), the attainable cut traces are \(\{000,110\}\), so the root unit \(e_c=001\) is incompatible. The root-unit certificate is therefore zero, even though the exact partition kernel gives \(1/2\).
+For the fixed affine syndrome \(110\), the attainable cut traces are \(\{000,110\}\), so the root unit \(e_c=001\) is absent. This is a local trace obstruction; the cut is not asserted to be an admissible source-separating bond in every global decomposition. The point is that the full partition kernel detects a physical connection carried by an even cycle, while this particular root-unit trace test does not.
 
 This is a strict finite example of information lost by reducing a local piece to one marked cut and one root-unit event. It is not a claim about how often this triangle configuration occurs under the critical Ising source law.
 

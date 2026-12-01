@@ -176,7 +176,7 @@ J_o(\pi_1,\ldots,\pi_m)\prod_iK_i(b_i,\pi_i),
 \]
 where \(J_o\) tests whether the join of local partitions connects the red-root class to the blue-source class. This retains even-cycle relays that are invisible to a single root-unit cut.
 
-A three-port triangle gives a strict finite example. With boundary syndrome \(110\), the two equally likely local parities are \(\{ab\}\) and \(\{ac,bc\}\). If \(a,b\) are blue-anchored and \(c\) is the red root, the partition kernel gives exact connection probability \(1/2\). The connected-shore root-unit cut on \(\delta(\{c\})\) has affine trace set \(\{000,110\}\), so its root unit \(001\) is incompatible and that certificate is zero.
+A three-port triangle gives a strict finite example. With boundary syndrome \(110\), the two equally likely local parities are \(\{ab\}\) and \(\{ac,bc\}\). If \(a,b\) are blue-anchored and \(c\) is the red root, the partition kernel gives exact connection probability \(1/2\). The local root-unit trace target on \(\delta(\{c\})\) has affine trace set \(\{000,110\}\), so its root unit \(001\) is incompatible. This cut is not asserted to be a global source-separating bond; the example only shows that the local trace test misses a connection carried by an even cycle.
 
 For any row-stochastic approximations \(\widetilde K_i\) with uniform row-wise total-variation errors at most \(\varepsilon_i\), the global connection probability changes by at most \(\sum_i\varepsilon_i\). This is the safe probability norm for any Euclidean-price-guided tensor compression. The spectral price can guide boundary-channel compression, but cannot replace stochastic normalization.
 
