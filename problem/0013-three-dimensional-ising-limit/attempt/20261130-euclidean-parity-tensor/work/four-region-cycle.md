@@ -9,11 +9,11 @@ y_{ij}(\xi)=\sum_{e\in E(V_i,V_j)}\xi_e\pmod2,
 \]
 The vector \(y(\xi)\) is an even subgraph of the four-region quotient graph \(Q\): at each region, the sum of incident interface parities vanishes. This follows by summing the even-degree condition \(\partial\xi=0\) over all vertices in that region.
 
-For \(Q=C_4\),
+For the abstract quotient graph \(Q=C_4\),
 \[
 Z(C_4)=\{(0,0,0,0),(1,1,1,1)\}.
 \]
-The abstract quotient code tensor is therefore
+If the quotient map \(Z(K)\to Z(C_4)\) is onto, its quotient code tensor is exactly
 \[
 T_{C_4}
 =\sum_{t\in\mathbb F_2}
@@ -26,13 +26,13 @@ If its four interface parties are placed at the corners of a square of side \(R\
 \boxed{H(T_{C_4})=W(\text{square})=2R.}
 \tag{1.1}
 \]
-Thus one macroscopic quotient cycle is one shared parity bit with price \(2R\). If the quotient image contains \(m\) independent bits with this same four-interface pattern, the abstract code tensor is \(\Delta_4(2^m)\), its price is \(2mR\), and two independent uniform quotient traces agree with probability \(2^{-m}\), provided their affine offsets are compatible.
+Thus one macroscopic quotient cycle is one shared parity bit with price \(2R\). More generally, if the common quotient image of the two color trace maps is an \(m\)-dimensional subspace with the same \(m\) independent four-interface coordinates, the quotient tensor is \(\Delta_4(2^m)\), its price is \(2mR\), and two independent uniform traces agree with probability \(2^{-m}\), provided their affine offsets are compatible.
 
 The quotient map is a useful algebraic compression, but aggregating all physical edges in an interface into one output bit requires grouping those edge legs at one party. The resulting price is evaluated at the *grouped* placement. It cannot be combined directly with a local-network upper bound computed with every edge party at its physical midpoint. This placement issue prevents the abstract quotient formula (1.1) from immediately giving a bound for the full FK graph.
 
 ## 2. A physical cycle gives a valid restriction
 
-There is a placement-independent way to extract a macroscopic witness. Define the full cycle-space tensor at physical edge midpoints by
+There is a placement-consistent way to extract a macroscopic witness. Define the full cycle-space tensor at physical edge midpoints by
 \[
 T_{Z(K)}=\sum_{\xi\in Z(K)}\bigotimes_{e\in E(K)}e_{\xi_e}.
 \]
