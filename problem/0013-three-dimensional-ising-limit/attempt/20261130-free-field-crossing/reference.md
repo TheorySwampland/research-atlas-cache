@@ -1,0 +1,66 @@
+# Source and attribution
+
+## Target and provenance
+
+* [Problem 0013](../../problem.md) is read-only. This attempt addresses a
+  continuum crossing method, not the full specified lattice proposition.
+* Initial repository snapshot: `5f0521fd92c2329eed8cf6e18a3ece5b83c2e796`.
+  The parallel `20261130-euclidean-parity-tensor` attempt was read to
+  establish the boundary and was not edited.
+* This continues the earlier mixed-Gram and spectral-moment discussion.
+  The earlier research unit is available at
+  [ising-model-cache, pinned crossing commit](https://github.com/ACACIA0047/ising-model-cache/tree/5e8708e3f26f708249ec04efed461483c5bcb967/research/critical-3d-ising-crossing).
+  The present notes give their own definitions and proofs; earlier
+  qualitative projector approximations are not used as uniform
+  certificates here.
+
+## Primary source
+
+1. OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*,
+   24 November 2026. Inspected at commit
+   `3344da59991ed94f9ba711217b29c1d760badfa6`:
+   [introduction](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex),
+   [crossing appendix](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/crossing-appendix.tex),
+   [curvature argument](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/curvature.tex).
+   Source for the algebraic spectral rules, chiral-fermion pairing,
+   intermediate-state shift, Pascal factorization and chiral counting.
+   The inverse-norm lower bound and physical 3D comparison are derived
+   in this attempt. No comment thread was used.
+2. Filip Kos, David Poland and David Simmons-Duffin,
+   *Bootstrapping Mixed Correlators in the 3D Ising Model*,
+   [arXiv:1406.4858](https://arxiv.org/abs/1406.4858).
+   Source for the established mixed-correlator/semidefinite-bootstrap
+   framework. This attempt does not claim that mixed positivity is new.
+3. Miguel F. Paulos, *Analytic Functional Bootstrap for CFTs in d > 1*,
+   [arXiv:1910.08563v3](https://arxiv.org/pdf/1910.08563),
+   section 3.1, equations (3.9)–(3.10).
+   Source for generalized-free crossing and dimensions
+   \(2\Delta_\phi+2n+\ell\). The normalized radial residues in this
+   attempt are derived directly, without importing block conventions.
+4. Edouard Pauwels, Mihai Putinar and Jean-Bernard Lasserre,
+   *Data analysis from empirical moments and the Christoffel function*,
+   [arXiv:1810.08480v2](https://arxiv.org/abs/1810.08480).
+   Primary reference for the established moment/Christoffel method.
+   The scalar and matrix atom inequalities, singular cases, and stated
+   exponential-moment density result are proved explicitly in the note.
+5. Duccio Pappadopulo, Slava Rychkov, Johnny Espin and Riccardo Rattazzi,
+   *OPE Convergence in Conformal Field Theory*,
+   [arXiv:1208.6449v3](https://arxiv.org/abs/1208.6449).
+   Background for genuine radial OPE convergence and energy-tail control.
+   It is not used to infer a uniform numerical tail constant over the
+   unknown interacting candidate set.
+6. Asger Kjærulff Jensen and Péter Vrana,
+   *The asymptotic spectrum of LOCC transformations*,
+   [arXiv:1807.05130v3](https://arxiv.org/abs/1807.05130).
+   Context for norm-sensitive bipartite spectral quantities. No LOCC
+   transformation law for CFT crossing is assumed in this attempt.
+
+## Status of the calculation
+
+Wick/Hermite identities, Gaussian-state covariance diagonalization,
+Schmidt truncation, and Christoffel variational bounds are standard
+ingredients. The explicit benchmark, metric counterchecks, primary
+residues and rational witness are worked calculations in this attempt.
+They are internally checked, not claimed externally peer-reviewed or
+new as abstract theorems. The displayed hypothetical 3D rank tradeoff is
+explicitly conditional and is not counted among the proved results.
