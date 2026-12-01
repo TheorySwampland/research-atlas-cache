@@ -1,6 +1,6 @@
 # Multiway cut family after affine core subtraction
 
-**Status.** The continuation replaces the raw-price compression target with a stronger, exactly normalized witness certificate. The critical source-weighted estimate remains open.
+**Status.** The raw-price target has been replaced by normalized affine witnesses. The latest continuation gives automatic compatibility for connected-shore cuts and a product bound over actual source blocks, including full-current activation; see Section 7. The critical source-weighted estimate remains open.
 
 ## 1. What the two-cut price establishes
 
@@ -153,6 +153,38 @@ This confirms that the relevant compression must act on a justified observable o
 The next Ising input must construct actual physical cuts for which enough witness mass remains after the common-event subtraction and the residual overlap in (4) is controlled under the original source law. A useful first structure would be a family whose distinct intersections equal one affine core, or factor into a bounded number of cores with a controlled remainder.
 
 The finite algebra is now available, including compatibility, source-dependent offsets, and exact counting. The unsolved part is the probability and geometry of that family at criticality. No exponent, macroscopic cluster-volume law, or genericity of the affine kernels is assumed.
+
+## 7. Continuation: an explicit normalized block estimate
+
+Three new finite results make the construction more concrete.
+
+First, [full-current activation](contact-activation.md) realizes the positive support union as
+\[
+ \eta_r\cup\eta_b\cup\zeta,
+ \qquad \zeta\sim\operatorname{Ber}(\tanh^2\beta_c)
+\]
+independently of the native parities. The auxiliary FK supplements are generated independently of \(\zeta\). They retain the usual source-conditioned FK marginal and uniform affine parity law, but are not required to contain the full current. Reveal \(\eta_r,\zeta\), and use the actual components of their union as the quotient classes.
+
+Second, [the connected-shore theorem](quotient-rank.md) replaces the unspecified compatibility test by a checkable sufficient geometry. In a blue source block, take a source-separating cut whose two shores are connected. If endpoint marks use \(k_B\) known connected classes, including the red source class, the cycle trace image is the entire even code on those classes. The affine source image is the entire odd coset. The root-unit event therefore has exact probability \(q_B=2^{1-k_B}\), with no extra affine hypothesis.
+
+Third, [normalized gluing](normalized-gluing.md) composes the independent cycle variables of distinct source-corridor blocks. With each bond chosen before the blue draw,
+\[
+ \boxed{
+ p_R\ge E_{\rm src}\left[1-\prod_B(1-q_B)\right]
+ \ge(1-e^{-1})E_{\rm src}
+        \min\left\{\sum_Bq_B,1\right\}.
+ }
+ \tag{7}
+\]
+The original source weight, red reveal, and completion probability are all inside this expectation. A stronger local affine-core certificate may replace \(q_B\); its equal-first-and-second-moment normalization is given in the gluing note. The earlier residual-overlap target remains useful inside a large block whose simple bond certificate is too small.
+
+The real quantitative trial was to activate all nearest-neighbor native contacts and substitute the inherited thick-window estimates. Under exactly TH's Gaussian native-containment, source-comparison, and SQ inputs, the result is still only
+\[
+ p_R\ge c/(R^2A_R^4\mathcal L_R),
+\]
+and at bounded SQ height \(c/(R^2\log R)\). This does not improve the older \(cR^{-2}\) bound in that same hypothesis context. The full-current coupling itself is an unconditional finite-volume identity; its use of that first-moment lower input is conditional on the retained TH hypotheses.
+
+Thus the remaining issue is the actual source-law distribution of root-touched bonds and their background-class cover sizes. On a branch with \(p_R\to0\), every fixed-cost such bond must disappear in probability, as quantified in the gluing note. Excluding that source geometry, or obtaining a stronger local certificate within its large blocks, is the next physical step. No critical occurrence bound is inferred from the finite encounter examples.
 
 ## Read-only input
 

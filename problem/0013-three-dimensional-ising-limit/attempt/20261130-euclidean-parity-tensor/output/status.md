@@ -1,8 +1,30 @@
 # Status
 
-**State:** open. The continuation proves stronger finite connection certificates and closes incorrect intermediate claims from the first version. It does not prove a critical-scale connection floor or non-Gaussianity.
+**State:** open. The latest continuation proves automatic affine compatibility for connected-shore cuts, a larger quotient for the full integer-current union, and normalized composition over source blocks. The inherited thick-window data were substituted with their assumptions intact and still give a vanishing bound. No critical-scale connection floor or non-Gaussianity is proved.
 
 ## Result
+
+### Connected-shore rank and normalized composition
+
+After the permitted background reveal, a blue source-separating bond whose physical endpoint marks occupy \(k\) connected background classes, including the red source class, has cycle trace image equal to the entire even code on those classes. Its sourced trace is the entire odd coset, so the root-unit event is automatically compatible and has exact probability \(2^{1-k}\). An arbitrary small cut with a disconnected shore can fail compatibility; an explicit four-edge ladder cut demonstrates the difference.
+
+Normalize a local witness so \(Eg_i=Eg_i^2=p_i\). For conditionally independent local variables, the union witness \(1-\prod_i(1-g_i)\) has equal first and second moments \(1-\prod_i(1-p_i)\). The equality survives the original outer average. Applying it to the blue source-corridor blocks gives
+\[
+ p_R\ge E_{\rm src}\left[1-\prod_B(1-q_B)\right]
+ \ge(1-e^{-1})E_{\rm src}\min\left\{\sum_Bq_B,1\right\},
+ \qquad q_B=2^{1-k_B}.
+\]
+The local common-core certificate can be normalized and used in the same product. A non-forced matched-channel cycle example has true odd joining probability \(1/2\); \(m\) independent source-corridor encounters have probability \(1-2^{-m}\), recovered exactly by the composition.
+
+### Full-current background and the paid failure test
+
+Given the two native parities, the full positive support union equals their union plus independent Bernoulli-\(\tanh^2\beta_c\) completion. Generate the auxiliary FK supplements independently of that completion. Revealing the red parity and the completion then enlarges the sound component quotient while leaving the blue conditional cycle law uniform. This auxiliary FK is different from the positive-support FK used in the original ladder upper bound.
+
+Direct native adjacency has exact activation \(1-(1-\tanh^2\beta_c)^J\). For the count \(Z\) of common vertices and nearest-neighbor contacts, it gives
+\[
+ p_R\ge\frac{(E Z)^2}{E Z^2+\tanh^{-2}\beta_c\,E Z}.
+\]
+Under exactly the inherited TH Gaussian-containment/source-comparison/SQ inputs, substitution gives only \(c/(R^2A_R^4\mathcal L_R)\), or \(c/(R^2\log R)\) on the bounded-height branch. This does not improve the older \(cR^{-2}\) certificate in that same hypothesis context. The unconditional finite-volume coupling must be distinguished from this conditional use of the old window estimates. Rich source-plus-vacuum bridge contacts are not native lower input.
 
 ### Affine core subtraction
 
@@ -51,7 +73,21 @@ The continuation establishes three distinct limitations:
 
 ## Remaining estimate
 
-For the original source-weighted record law, augmented by an unconditioned red reveal if used, the exact averaged certificate is
+The current explicit geometric target is
+\[
+ E_{\rm src}\min\left\{\sum_B2^{1-k_B^*},1\right\}\ge c>0
+\]
+along an unbounded critical sequence, with each \(k_B^*\) the optimized number of background classes covering a root-touched connected-shore bond. No such estimate is proved. A vanishing \(p_R\) would force every fixed-cost bond to disappear in probability: if \(N_k\) counts blocks with \(k_B^*\le k\), then
+\[
+ P_{
+m src}(N_k\ge m)
+ \le p_R/[1-(1-2^{1-k})^m].
+\]
+This is a necessary geometry for the vanishing-deficit alternative, not a contradiction to it. The remaining difficulty can lie in source-corridor avoidance or inside large blocks whose relevant class covers remain costly.
+
+Inside an individual block the earlier residual-overlap target remains available:
+
+For the original source-weighted record law, including the red reveal and permitted independent completion when used, the exact averaged certificate is
 \[
  p_R\ge
  \mathbb E_{\rm src}[\mathbf1_{F_R}q]
@@ -64,7 +100,7 @@ A positive bound here would still be returned to the prescribed field probe thro
 
 ## Next step
 
-Construct actual blue cut families after the red-component quotient, and establish enough residual witness mass and controlled residual overlap in the original critical law. Covered neutral factors may be removed only after verifying the product-cover implication in the affine core note. Small geometric diameter of a cycle is not sufficient.
+Estimate the source-weighted distribution of actual connected-shore bond class counts after the full-current background reveal. Within a large source block, seek a stronger normalized local witness or use affine core subtraction to control its residual overlap. Covered neutral factors may be removed only after verifying the product-cover implication in the affine core note. Small geometric diameter of a cycle is not sufficient.
 
 The next claimed advance toward non-Gaussianity must be a new source-weighted estimate for those actual families. The finite identities and examples above are tools and route tests; they are not that estimate.
 

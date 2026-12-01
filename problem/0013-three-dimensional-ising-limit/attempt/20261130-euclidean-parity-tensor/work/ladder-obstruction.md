@@ -110,6 +110,8 @@ P(a,b,c,d\text{ joined in }n_r+n_b\mid K,K)
 \]
 At the actual finite \(\beta=\beta_c\), the bracket is strictly below one. The lower bound (LO1) also applies to full joining because odd edges are positive. The exact full joining probability need not equal either bound.
 
+The later [activation construction](contact-activation.md) uses a different joint coupling: its FK is sampled from native parity independently of the full-current Bernoulli completion. That auxiliary FK need not contain the current, so an exterior completion can leave its component. Equation (LO5) is conditional on the positive-support FK used here and must not be transferred to an auxiliary-FK ladder without estimating its exterior.
+
 ## 6. What an averaged argument must add
 
 The original source-weighted law may make such narrow series records rare. These calculations neither prove nor disprove that claim. A successful averaged theorem must quantify their mass or replace the raw price by an invariant that distinguishes serial obstructions from physically redundant connections. An estimate of average total price alone has no such distinction.

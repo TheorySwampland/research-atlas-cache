@@ -2,13 +2,33 @@
 
 **Target.** The non-Gaussian component of problem 0013 for the zero-field nearest-neighbor critical Ising model on \(\mathbb Z^3\). The full scaling-limit, OS, and conformal clauses remain outside the result of this attempt.
 
-**Route.** Use the Euclidean tensor theorem to audit the linear cost of FK parity witnesses, then retain the missing affine event data. First marginalize independent blocks outside the two-terminal source corridor when useful. Reveal one color under its original law, collapse its actual connected components, and estimate a family of remaining-color witnesses after subtracting their common affine event.
+**Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Marginalize off-corridor cycle factors when useful; reveal the red parity and an independent exact completion of the full current union; collapse their actual connected components. Connected-shore blue cuts then give automatically compatible local probabilities. Compose independent source blocks with a normalized product witness, using affine core subtraction inside a block when useful.
 
-**Status.** Continuing; exact finite certificates and quantitative obstructions are proved in this attempt. The affine core subtraction can strictly outperform every old nonnegative prior on a fixed witness family, including an exponentially separated physical example. No scale-uniform critical connection estimate or non-Gaussian subsequence has been proved.
+**Status.** Continuing. The connected-shore rank, full-current quotient, and normalized block composition are proved as finite-volume statements. A genuine non-forced FK encounter example checks the composition. Substitution of the inherited thick-window inputs, with their Gaussian-containment and SQ hypotheses retained, does not improve the old vanishing scale floor. No scale-uniform critical connection estimate or non-Gaussian subsequence has been proved.
 
-**Conclusion.** The raw-price compression proposed initially is insufficient. The usable continuation is a sound source-component quotient combined with affine core subtraction. The remaining target is a positive source-weighted residual witness mass with controlled residual overlap.
+**Conclusion.** The current concrete target is the original-law expectation of the normalized success probabilities of root-touched bonds in the blue source corridor. The linear algebra now supplies their exact rank and automatic compatibility; their critical occurrence probability remains the missing input.
 
-## Main finite result
+## Current finite result
+
+The full two-current support has the exact native representation
+\[
+ \operatorname{supp}(n_r+n_b)\stackrel{\rm law}{=}
+ \eta_r\cup\eta_b\cup\zeta,
+ \qquad \zeta\sim\operatorname{Ber}(\tanh^2\beta_c)
+\]
+on all physical edges, independently of the native parities. Build the auxiliary FK graphs by independent parity supplementation, then reveal \(\eta_r,\zeta\). This leaves the blue affine cycle law uniform. The auxiliary FK in this construction need not contain the full current.
+
+In a blue source-corridor block, let a source-separating cut have two connected shores. If its endpoint marks use \(k_B\) revealed background-component classes, including the red source class, its cycle trace rank is exactly \(k_B-1\) and its root-unit probability is
+\[
+ q_B=2^{1-k_B}
+\]
+with automatic affine compatibility. Optimize the class count before drawing the blue cycle. Different source blocks have independent cycle variables, giving
+\[
+ \boxed{p_R\ge E_{\rm src}\left[1-\prod_B(1-q_B)\right].}
+\]
+The expectation retains every original source, red, and completion weight. This is a proved lower certificate. No constant lower estimate for its right side has been obtained at criticality.
+
+## Local affine refinement
 
 Let \(E_\alpha\) be valid affine connection witnesses in the remaining uniform binary space, let \(C\subseteq\bigcap_\alpha E_\alpha\), and write
 \[
@@ -38,6 +58,9 @@ Here the expectation includes the original source bias and, when used, the origi
 
 ## Reading map
 
+* [Connected-shore cut: exact rank and automatic compatibility](work/quotient-rank.md).
+* [Normalized source-block composition and non-forced example](work/normalized-gluing.md).
+* [Full-current activation, auxiliary FK coupling, and paid thick-window substitution](work/contact-activation.md).
 * [Current target and source-weighted transfer](work/multiway-cut-family.md).
 * [Affine core subtraction, exact improvement, and physical theta example](work/affine-core-subtraction.md).
 * [Sound source quotient and the one-color reveal](work/source-quotient.md).
