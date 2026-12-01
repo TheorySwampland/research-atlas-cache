@@ -1,78 +1,164 @@
-# Multiway cut families: target estimate and failure tests
+# Multiway cut family after affine core subtraction
 
-## 1. Proposed use of the Euclidean geometry
+**Status.** The continuation replaces the raw-price compression target with a stronger, exactly normalized witness certificate. The critical source-weighted estimate remains open.
 
-For a finite source record, place the input party and all candidate-cut parties in one Hilbert spectral space. The Hilbert-space theorem allows a common isometry-invariant price system; a regular simplex placement gives every pair of cut parties the same nondegenerate triangle geometry with the input.
+## 1. What the two-cut price establishes
 
-The two-cut identity (2.2) then assigns a common geometric quantity to each pair:
+For a compatible physical cut family, the exact equilateral identity remains
 \[
-H_{\alpha\gamma}
-=\ell\left(r_\alpha+r_\gamma-\frac12c_{\alpha\gamma}\right).
+ H_{\alpha\gamma}
+ =\ell\left(r_\alpha+r_\gamma-\tfrac12c_{\alpha\gamma}\right),
+ \qquad
+ D=\sum_{\alpha,\gamma}\nu_\alpha\nu_\gamma I_{\alpha\gamma}
+       2^{\,2(r_\alpha+r_\gamma)-2H_{\alpha\gamma}/\ell}.
+ \tag{1}
 \]
-The second-moment denominator can be rewritten exactly as
+It identifies the old overlap rank with a spectral-price deficit. It does not bound that deficit.
+
+The original three-map example needed a factor-of-two and coefficient-field correction, now made in [parity-relation-tensor.md](parity-relation-tensor.md). Pairwise-independent outputs can have a triple relation, but that fact alone does not improve a second moment.
+
+Two stronger obstructions now delimit the price-only route:
+
+* [Signed affine geometry](signed-affine-geometry.md) gives event families with identical full multiway tensor prices at every placement and \(D=1\) versus \(D=2^r\).
+* [The ladder](ladder-obstruction.md) has actual source-compatible critical FK records, raw price \(O(R)\), and conditional connection probability exponentially small in \(R\).
+
+The four-region packing estimate also does not identify the number of disjoint cycles with the matching rank. Thus no inference from a small total price to a constant matching probability is retained.
+
+## 2. A sound source quotient
+
+There is already one exact preliminary reduction: [source block reduction](source-block-reduction.md) marginalizes all cycle factors in blocks outside the two-terminal block-cut corridor. The retained two-source odd graph has exactly its uniform affine cycle law. Its connection is a subevent of original connection, and no outer FK/source weight is changed. This removes independent tensor factors without conditioning them to be zero. It can discard helpful neutral relays, so it is an optional lower-certificate construction, not an equality for the original connection probability.
+
+Begin with the actual physical marked cuts. A linear quotient preserving the exact equality event leaves its rank and all joint ranks unchanged. To lower the rank, enlarge the event using a valid physical implication.
+
+A quotient is sound when every one of its vertex classes is guaranteed connected in every allowed odd-union realization. The source-mandatory vertices
 \[
-D(K_r,K_b)=
-\sum_{\alpha,\gamma}\nu_\alpha\nu_\gamma I_{\alpha\gamma}
-2^{\,2(r_\alpha+r_\gamma)-2H_{\alpha\gamma}/\ell}.
-\tag{1.1}
+ D(K;s,t)=\bigcap_{\gamma:s\leadsto t}V(\gamma)
 \]
-This suggests a route different from counting geometric exits or estimating one collision point: control the exponential price deficit for the *whole source-weighted family* of cut maps.
+give such a class: every two-source odd graph contains an \(s\)-to-\(t\) path.
+After grouping only such classes, equality of aggregate traces still forces four-source connection. If the marks occupy at most \(k\) classes, the compatible event has probability at least \(2^{1-k}\).
 
-For three or more cuts, \(T_{\mathcal A}\) contains higher-order linear dependencies not determined by the pairwise values \(c_{\alpha\gamma}\). The example in (2.4) shows that these dependencies have a nonzero Euclidean price even when all pairwise intersections vanish. A higher-moment version of the cut certificate should therefore be formulated using the full relation tensor, not only pairwise row-space intersections.
+The full proof and a strict rank reduction are in [source-quotient.md](source-quotient.md). This step is an available physical certificate, not a theorem that typical critical source records have few classes. It does not identify distant sites at zero Euclidean spectral price.
 
-## 2. The missing Ising estimate
-
-Write \(\mathbb P_R^{\rm src}\) for the original four-source FK law, including its two-point-function bias and original normalizers. A sufficient next lemma would be
+There is a stronger adaptive form. First reveal the entire red odd graph under its original uniform cycle law and aggregate its actual connected components by \(Q_{\eta_r}\). Handshaking makes every red source-cut trace equal to \(e_o\), the unit vector of its source component. A blue cut selected after this reveal supplies the event
 \[
-\boxed{
-\sup_{R\in\mathcal R}
-\mathbb E_{\mathbb P_R^{\rm src}}
-\left[
-\sum_{\alpha,\gamma}
-\nu_\alpha\nu_\gamma I_{\alpha\gamma}
-2^{\,2(r_\alpha+r_\gamma)-2H_{\alpha\gamma}/\ell}
-\right]\le C<\infty,
-}
-\tag{2.1}
+ Q_{\eta_r}T_b(\gamma_b+\xi_b)=e_o,
+ \qquad \xi_b\sim\operatorname{Unif}Z(K_b).
 \]
-where:
+Its probability is zero or \(2^{-\operatorname{rank}(Q_{\eta_r}T_b|_{Z(K_b)})}\). The blue family and its common events may depend on the revealed red graph. All red samples are subsequently averaged with their original weights. This is a legitimate extension of the original choice rule, which fixed both cuts before either color was revealed.
 
-- the source profiles, positive near/far ratio, and cut prior are fixed;
-- the cuts remain a positive macroscopic distance from the four source supports;
-- \(\mathcal R\) is an unbounded sequence of exact-critical scales;
-- no conditioning on a successful match and no deletion of source mass is permitted.
+## 3. Remove a common affine event before taking the second moment
 
-By the existing second-moment identity, (2.1) would give a constant lower bound on the probability of at least one compatible cut pair. The original switching identity would then give \(\limsup B_R>0\).
+Fix a source FK record, including a red reveal if the adaptive construction is used, and any finite family of valid events \(E_\alpha\). Each event has the form
+\[
+ E_\alpha=\{L_\alpha z=d_\alpha\},\qquad
+ z\sim\operatorname{Unif}V.
+\]
+Let
+\[
+ p_\alpha=P(E_\alpha),\quad
+ p_{\alpha\gamma}=P(E_\alpha\cap E_\gamma).
+\]
+These are exactly zero or the inverse power of two supplied by the corresponding compatible binary rank. The uniform space \(V\) is the joint cycle space for a family fixed before either color, or \(Z(K_b)\) for a family selected after the red reveal.
 
-Equation (2.1) is not a new estimate: by (2.2) it is exactly the old denominator \(D\). The research content must be an independent geometric or combinatorial upper bound on the price deficit, or a multiway replacement that controls the relevant higher moments.
+Let \(C\) be an affine event contained in every \(E_\alpha\), with probability \(q\). One may take the full common intersection; if it is incompatible, set \(C=\varnothing\) and \(q=0\). Put
+\[
+ t=\sum_\alpha(p_\alpha-q),\qquad
+ O=\sum_{\alpha\ne\gamma}(p_{\alpha\gamma}-q).
+ \tag{2}
+\]
+Here \(O\ge0\) counts only overlap outside the common event. The variable
+\[
+ Y=\sum_\alpha\bigl(\mathbf1_{E_\alpha}-\mathbf1_C\bigr)
+\]
+vanishes on \(C\), has \(\mathbb EY=t\), and has \(\mathbb EY^2=t+O\).
+Its nonzero set is contained in the physical connection event outside \(C\).
+Therefore
+\[
+ \boxed{p_{\mathrm{conn}}(K_r,K_b)
+       \ge q+\frac{t^2}{t+O}.}
+ \tag{3}
+\]
+If \(t+O=0\), the fraction is defined as zero. All probabilities in (2)--(3) are taken in the original conditional cycle-space law, not in a law conditioned to avoid the core.
 
-## 3. A four-region test
+If every distinct pair of witnesses meets exactly in \(C\), then \(O=0\) and (3) is the exact union probability
+\[
+ P\Bigl(\bigcup_\alpha E_\alpha\Bigr)
+ =q+t=\sum_\alpha p_\alpha-(N-1)q.
+\]
+Large individual ranks are compatible with a constant union probability.
 
-For four macroscopic regions, the cycle-space boundary identity gives linear relations among the interface traces: every physical interface edge is counted at both incident regions. This only shows that the joint trace image lies in a corresponding linear subspace. It does **not** show that the image is the full even-parity code. To use Fourier diagonalization, one must first identify an \(m\)-dimensional quotient on which the trace map is onto the even-parity subspace; that surjectivity is an additional rank condition.
+This is strictly stronger than merely choosing a better old prior. For \(V=\mathbb F_2^m\), \(M=2^m\), and \(N\) distinct nonzero vectors, take \(E_v=\{0,v\}\). Every old nonnegative prior has
+\[
+ D\ge \frac M4\left(1+\frac1N\right),
+\]
+whereas core subtraction gives the exact probability \((N+1)/M\).
+Taking \(N\) proportional to \(M\) separates an exponentially small old certificate from a constant new one. This is an abstract affine example, not a critical FK occurrence estimate.
 
-A cleaner finite test is the quotient graph \(C_4\). Its cycle-space tensor is exactly a four-party diagonal tensor, with price equal to the mean width of the four interface sites. The detailed calculation and the comparison with the full FK cycle-space tensor are in [four-region-cycle.md](four-region-cycle.md).
+[Affine core subtraction](affine-core-subtraction.md) also supplies an actual marked-cut realization for three binary lines and its tensor-product extension. Repeated neutral factors can make the best old family denominator grow exponentially; a blockwise affine identity removes them exactly. On that validation graph physical connection is already certain. The example validates the stronger certificate and does not prove favorable critical mass.
 
-The next target is a source-aware upper price bound for this macroscopic quotient, not an assertion based on overlap of convex hulls. The local parity-network budget currently gives only \(O(R^3)\), while one macroscopic four-way cycle costs \(O(R)\); this leaves room for \(O(R^2)\) independent modes and does not close the problem.
+## 4. The quantitative estimate now required
 
-A useful result must preserve the actual affine offsets as well as the linear trace maps. The price is insensitive to offsets, so any final argument must separately prove a source-weighted compatibility estimate or retain the compatibility indicator throughout.
+Let \(\mathbb P_R^{\mathrm{src}}\) be the original four-source FK law: endpoints carry their prescribed nonnegative profile weights times \(G_{ab}G_{cd}\), with the original normalizer, and the two FK graphs are conditioned on their respective source connections.
 
-## 4. Failure tests that must be passed
+For the adaptive version, extend this record law by the full original red uniform cycle sample. In the following expectation notation this red sample is included when used; the outer FK source bias and its normalizer remain unchanged.
 
-1. **Weak-coupling test.** A nonzero algebraic relation tensor can retain the same price while a physical connection probability tends to zero. Therefore no price statement alone may be reported as a probability lower bound.
-2. **Comb-support test.** Opposite cubic-comb FK supports can have identical vertex sets and overlapping macroscopic convex hulls while odd meeting/direct adjacency is only \(O_f(N^{-2})\). Do not infer a parity match from FK overlap or mean-width overlap.
-3. **Source-weight test.** Any restriction to a favorable submeasure must pay its original source-normalizer fraction. Do not replace the original law by a conditioned law.
-4. **Thickness test.** The existing native thick-window calculation has a paid first moment only of order \(R^{-1}\) and an off-layer comparison-diagram cost of order \(\log R\) on the bounded-height branch. Do not repackage that estimate as a constant intersection bound.
-5. **Gaussian-mixture test.** A nonzero conditional/posterior tensor discrepancy is not by itself a nonzero marginal Binder deficit. The argument must return to the original four-source switching identity or the original Binder quantity.
+Choose a measurable set \(F_R\) of records on which the family is defined, before sampling its remaining uniform variables. On all other records use the zero lower bound. Then
+\[
+ \begin{aligned}
+ p_R
+ &\ge \mathbb E_{\mathrm{src}}\!\left[
+       \mathbf1_{F_R}\left(q+\frac{t^2}{t+O}\right)\right]\\
+ &\ge \mathbb E_{\mathrm{src}}[\mathbf1_{F_R}q]
+   +\frac{
+       \bigl(\mathbb E_{\mathrm{src}}[\mathbf1_{F_R}t]\bigr)^2
+      }{\mathbb E_{\mathrm{src}}[\mathbf1_{F_R}(t+O)]}.
+ \end{aligned}
+ \tag{4}
+\]
+The second inequality is Cauchy--Schwarz and retains the mass of \(F_R\).
+It does not renormalize onto the favorable set.
 
-## 5. Current assessment
+For example, the following genuinely new sufficient target would close the connection part along an unbounded exact-critical scale sequence:
+\[
+ \mathbb E_{\mathrm{src}}[\mathbf1_{F_R}t]\ge c_0>0,
+ \qquad
+ \mathbb E_{\mathrm{src}}[\mathbf1_{F_R}(t+O)]\le C<\infty.
+ \tag{5}
+\]
+An alternative is
+\[
+ \mathbb P_{\mathrm{src}}(F_R)\ge\varepsilon,\qquad
+ t\ge t_0>0,\quad O\le C_0t^2\quad\text{on }F_R,
+ \tag{6}
+\]
+which gives \(p_R\ge\varepsilon/(t_0^{-1}+C_0)\).
 
-The Euclidean tensor theory supplies a new exact invariant for the linear part of the cut-routing problem and a way to expose higher-order dependencies among cuts. It has not yet supplied the missing FK average, a bound on the affine compatibility probability, or a positive Binder floor.
+Unlike the old uniform bound on \(D\), these conditions allow the common affine event to contribute a divergent amount to the old second moment. The finite examples prove that this is a genuine relaxation of that obstruction. Neither (5) nor (6) has yet been proved for the critical cubic-lattice source law.
 
-The next productive calculation is to bound the price of the actual macroscopic cycle quotient after retaining the source paths. If the best upper bound remains \(O(R^3)\), while a macroscopic shared cycle costs only \(O(R)\), the resulting \(O(R^2)\) rank allowance is too weak. The route must then find a genuinely source-aware compression or stop.
+For separated profiles \(w_{abcd}\), the exact transfer is
+\[
+ -\frac{\sum w_{abcd}U_4(a,b,c,d)}
+        {2\sum w_{abcd}G_{ab}G_{cd}}=p_R.
+\]
+To obtain a Binder floor for a chosen field probe, the ratio of this source normalizer to its variance squared must retain its already required positive lower bound. That normalization is not replaced by an unweighted geometric probability.
 
-## Read-only inputs
+## 5. Why microscopic price is not the target
 
-- https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md
-- https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
-- https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-spde/work/radial-replica-tensor.md
-- https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/work/shared-mass-cancellation.md
+[Microscopic price](microscopic-price.md) proves, with uniform conditional lower-tail control, that the raw source cycle tensor pays for a positive density of local cycles attached to the source component. Its price is comparable to the component's actual vertex mass, not automatically the ambient volume.
+
+This confirms that the relevant compression must act on a justified observable or witness family. The source quotient and affine core removal both specify exactly what is removed and why the resulting connection implication remains true. A generic macroscopic aggregation or an upper bound on raw total price does not do so.
+
+## 6. Next research question
+
+The next Ising input must construct actual physical cuts for which enough witness mass remains after the common-event subtraction and the residual overlap in (4) is controlled under the original source law. A useful first structure would be a family whose distinct intersections equal one affine core, or factor into a bounded number of cores with a controlled remainder.
+
+The finite algebra is now available, including compatibility, source-dependent offsets, and exact counting. The unsolved part is the probability and geometry of that family at criticality. No exponent, macroscopic cluster-volume law, or genericity of the affine kernels is assumed.
+
+## Read-only input
+
+* [Original affine cut-routing certificate](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
+* [Original native thick-overlap limitation](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md).
+* [Full-response cancellation warning](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/work/shared-mass-cancellation.md).
+
+The subtractions here are exact event decompositions inside a valid switching-connection certificate. They do not substitute a conditional discrepancy for the marginal Binder deficit.
+

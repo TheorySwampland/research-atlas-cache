@@ -2,6 +2,8 @@
 
 ## 1. The quotient-cycle tensor
 
+This note is an auxiliary finite-graph calculation. It does not replace the thermodynamic source graph by a graph confined to the source window. Tensor coefficients are complex, while the code and all parities are binary.
+
 Let \(K\) be a finite FK base graph and partition its vertices into four connected macroscopic regions \(V_1,\ldots,V_4\). For each pair \(i,j\), define the aggregate interface parity
 \[
 y_{ij}(\xi)=\sum_{e\in E(V_i,V_j)}\xi_e\pmod2,
@@ -26,7 +28,9 @@ If its four interface parties are placed at the corners of a square of side \(R\
 \boxed{H(T_{C_4})=W(\text{square})=2R.}
 \tag{1.1}
 \]
-Thus one macroscopic quotient cycle is one shared parity bit with price \(2R\). More generally, if the common quotient image of the two color trace maps is an \(m\)-dimensional subspace with the same \(m\) independent four-interface coordinates, the quotient tensor is \(\Delta_4(2^m)\), its price is \(2mR\), and two independent uniform traces agree with probability \(2^{-m}\), provided their affine offsets are compatible.
+Thus one macroscopic quotient cycle is one shared parity bit with price \(2R\). This particular quotient has dimension at most one. It does not carry an arbitrary number \(m\) of independent bits. If a different, explicitly constructed quotient has \(m\)-bit vector outputs at each of the four parties, and its image is exactly \(\{(u,u,u,u):u\in\mathbb F_2^m\}\), its tensor is instead \(\Delta_4(2^m)\) and its price is \(2mR\). Those are additional hypotheses, not consequences of partitioning a physical graph into four regions.
+
+Two independent uniform traces on the same such image agree with probability \(2^{-m}\) when their affine cosets agree. Even then, equality of these coarse labels need not certify physical connection. The original argument requires real physical marks or a sound connected-class quotient; see [source-quotient.md](source-quotient.md).
 
 The quotient map is a useful algebraic compression, but aggregating all physical edges in an interface into one output bit requires grouping those edge legs at one party. The resulting price is evaluated at the *grouped* placement. It cannot be combined directly with a local-network upper bound computed with every edge party at its physical midpoint. This placement issue prevents the abstract quotient formula (1.1) from immediately giving a bound for the full FK graph.
 
@@ -69,13 +73,19 @@ at the two endpoints and the physical edge midpoint. Contracting the vertex legs
 
 Each \(P_v\) is local at one site and has zero price. The three sites of \(C_e\) lie on a unit segment, so its price is \(1\). Tensor-product additivity and restriction monotonicity therefore give the deterministic upper bound
 \[
-\boxed{H(T_{Z(K)})\le |E(K)|\le C R^3.}
+\boxed{H(T_{Z(K)})\le |E(K)|.}
 \tag{3.1}
 \]
-Combining (2.1) and (3.1) gives only \(m\le C R^2\). This is far from the \(m=O(1)\), or an appropriate exponential-integrability substitute, needed for a constant matching probability.
+If \(K\) is additionally contained in a box of side \(O(R)\), then \(|E(K)|\le CR^3\). Combining this with (2.1) bounds the number of vertex-disjoint macroscopic cycles by \(O(R^2)\). That packing number is not the rank of a trace map, a pairwise row-space intersection, or the whole cycle-space quotient. No identification between those quantities has been proved.
+
+**Correction on continuation.** The initial research consequence implicitly treated this disjoint-cycle count as a matching-rank bound. The argument establishes only the stated packing estimate. Moreover, source locations at scale \(R\) do not confine their FK components to an \(O(R)\) box.
 
 ## 4. Research consequence
 
-The Euclidean theory prices each macroscopic shared cycle correctly, but the elementary local representation pays once for every microscopic edge. The next theorem must compress the *source-relevant macroscopic cycle quotient* without paying for all local cycles and without changing the affine source paths or the source normalizer.
+The Euclidean theory prices an extracted shared cycle, but it does not identify the extracted modes with the modes causing a small source-connection probability. The continuation supplies two sharper checks:
 
-This is not a proof of non-Gaussianity. It isolates the precise improvement required: replace the \(O(R^3)\) upper budget by \(O(R)\) on a positive source-weighted family of records, or obtain a different bound that directly controls the exponential moment of the macroscopic quotient-cycle rank.
+1. [Microscopic price](microscopic-price.md) proves that the raw tensor price is of the order of actual source-component mass, with an exponentially small lower-tail exception under the original source-conditioned FK law. On the full graph the price is of volume order.
+2. [The ladder obstruction](ladder-obstruction.md) gives a source-compatible family with raw price \(O(R)\) and an exponentially small odd connection probability. The full integer-current connection probability is also exponentially small in that example. Consequently a linear raw price bound would not by itself be sufficient.
+
+The replacement target is the actual affine witness family. [Source quotient](source-quotient.md) permits aggregation only inside classes guaranteed connected in every odd-current realization. [Affine core subtraction](affine-core-subtraction.md) then removes a shared affine event before estimating the residual overlap. Those constructions preserve the probability problem; a generic four-region aggregation does not.
+

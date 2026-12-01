@@ -2,7 +2,7 @@
 
 ## 1. The exact Ising interface
 
-Fix a finite pair of FK base graphs \(K_r,K_b\) and the two source paths \(\gamma_r,\gamma_b\) used in the existing four-source routing construction. Work over \(\mathbb F_2\). Let
+Fix a finite pair of FK source components \(K_r,K_b\) and the two source paths \(\gamma_r,\gamma_b\) used in the existing four-source routing construction. All cycle spaces, trace maps, and ranks use \(\mathbb F_2\). All tensors below have coefficients in \(\mathbb C\), with bases indexed by these finite binary spaces. These are two different roles for a field; no change of characteristic is invoked. Let
 \[
 V=Z(K_r)\oplus Z(K_b)
 \]
@@ -33,7 +33,9 @@ D(K_r,K_b)=
 \sum_{\alpha,\gamma}\nu_\alpha\nu_\gamma
 I_{\alpha\gamma}\,2^{c_{\alpha\gamma}},
 \]
-where \(\nu\) is the chosen cut-pair prior and \(I_{\alpha\gamma}\) is simultaneous affine compatibility. If the source-weighted expectation of \(D\) is uniformly bounded on an unbounded critical sequence, the existing second-moment argument gives a positive connection probability and hence a positive Binder deficit.
+where \(\nu\) is a probability on individually compatible, physically valid marked-cut certificates, and \(I_{\alpha\gamma}\) is simultaneous affine compatibility. The cuts and \(\nu\) may depend on the FK record and source locations, before the uniform cycle variables are sampled. If no compatible certificate is available, the bound on that record is zero; it cannot be discarded without paying its original probability.
+
+For a family available on the whole original source-weighted law, a uniform bound on \(\mathbb E_{\rm src}D\) gives \(\mathbb E_{\rm src}(1/D)\ge 1/\mathbb E_{\rm src}D\). More generally, on a measurable favorable set \(F\), Cauchy--Schwarz gives a connection lower bound \(\mathbb P_{\rm src}(F)^2/\mathbb E_{\rm src}[\mathbf1_F D]\). Returning through the original switching identity requires the original two-point normalizers and fixed positive source-profile fraction. No such uniform estimate has been established here.
 
 ## 2. Two-cut relation tensor
 
@@ -55,7 +57,7 @@ Choose a basis of \(U_A\cap U_B\), extend it separately to bases of \(U_A,U_B\),
 \otimes E_{02}(2)^{\otimes(r_B-c)}
 \otimes L_0.
 \]
-Here \(L_0\) is a nonzero local tensor at party \(0\); it contributes zero price. Thus the factorization is exact, not an inequality.
+Here \(L_0\) is a nonzero local tensor at party \(0\); it contributes zero price. Unused output coordinates give fixed local factors or zero padding, removable and reinsertable by local maps. Thus the factorization is an exact equivalence for price, not an inequality.
 
 Place the three parties at \(x_0,x_A,x_B\) in a Euclidean spectral flat. Let
 \[
@@ -101,7 +103,7 @@ T_{\mathcal A}=\sum_{z\in V}e_z^{(0)}
 \qquad U_i=\operatorname{row}(A_i).
 \]
 For every nonempty \(I\subseteq\{1,\ldots,k\}\), a basis of
-\(\bigcap_{i\in I}U_i\) is readable from the input and from each output in \(I\). Projecting away all other coordinates gives a diagonal restriction. Hence
+\(\bigcap_{i\in I}U_i\) is readable from the input and from each output in \(I\). Choose a linear section of this shared readout at the input, set all complementary input coordinates to zero, read only the shared coordinates at the retained outputs, and contract other outputs against the all-ones covector. This explicitly gives one summand per shared label, without any cancellation of fibers. Hence
 \[
 \boxed{
 H(T_{\mathcal A};x_0,\ldots,x_k)
@@ -122,24 +124,31 @@ A_1(x,y)=x,\qquad A_2(x,y)=y,\qquad A_3(x,y)=x+y.
 The three row spaces are distinct lines, so every pairwise intersection is zero. Nevertheless, after contracting the input leg of \(T_{A_1,A_2,A_3}\) against the all-ones covector, the output tensor is
 \[
 \mathcal A_G=\sum_{x,y\in G}e_x\otimes e_y\otimes e_{x+y},
-\qquad G=\mathbb F_2^2.
+\qquad G=\mathbb F_2.
 \]
 Over \(\mathbb C\), the finite Fourier transform on each leg gives
 \[
 \mathcal A_G\ \simeq\ \Delta_{\{1,2,3\}}(|G|)
-=\Delta_{\{1,2,3\}}(4).
+=\Delta_{\{1,2,3\}}(2).
 \]
-The paper's field-extension invariance of spectral values lets this computation be used for the tensor defined over \(\mathbb F_2\). By restriction monotonicity,
+Indeed, the binary Hadamard transform sends this tensor to a nonzero scalar multiple of \(e_0^{\otimes3}+e_1^{\otimes3}\). It is invertible over \(\mathbb C\). It is not invertible in characteristic two, and \(\mathbb F_2\) is not a subfield of \(\mathbb C\). By restriction monotonicity for the complex coefficient tensor,
 \[
 \boxed{H(T_{A_1,A_2,A_3})\ge
-2W(\operatorname{conv}\{x_1,x_2,x_3\}).}
+W(\operatorname{conv}\{x_1,x_2,x_3\}).}
 \tag{2.4}
 \]
-For an equilateral output triangle of side \(\ell\), the right side is \(3\ell\).
+For an equilateral output triangle of side \(\ell\), the right side is \(3\ell/2\).
 
-Thus pairwise transverse row spaces do not imply that three outputs are jointly independent: a non-distributive linear relation can create a Fourier-shared label. The Euclidean price sees this higher-order dependency. This is the first concrete reason to study the full cut family rather than only the pairwise second-moment ranks.
+Thus pairwise transverse row spaces do not imply that three outputs are jointly independent: a non-distributive linear relation can create a Fourier-shared label. This finite example does not improve the existing second-moment estimate. Pairwise independence already removes its off-diagonal inflation, and no benefit from a higher moment follows merely from the presence of a three-way relation.
+
+**Correction on continuation.** The first committed version used \(G=\mathbb F_2^2\) after defining one-bit output maps and consequently overstated this bound by a factor of two. It also incorrectly treated a change of characteristic as a field extension. The tensor convention and calculation above replace both claims.
+
+## 6. The next probabilistic construction
+
+The useful higher-order object is an actual intersection of affine witness events, including its compatibility and exact probability. [Affine core subtraction](affine-core-subtraction.md) derives a stronger connection certificate by removing a shared intersection from the second moment and paying it separately. It can improve an exponentially small old certificate to an exact constant in a finite affine example. This is a new finite certificate, not a source-weighted critical estimate.
 
 ## References
 
 - OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*, especially the price calculus, mean-width law, Hilbert-space extension, and crossing theorem: https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026
 - Existing affine cut-routing identity and its exact source-biased measure: https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md
+
