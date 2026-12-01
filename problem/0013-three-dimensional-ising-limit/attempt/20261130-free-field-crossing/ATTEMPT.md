@@ -6,26 +6,31 @@ tensor spectral geometry. The main target is the spin-two primary weight
 seen by mixed identical-pair probes; the crossed odd pair is retained as
 an essential positive control.
 
-**Route.** Control the radial norm of the prepared image, realize primary
-moments and external shortening by actual four-point derivatives, and
-combine their finite positive Gram constraints with explicit crossing
-identities. Approximation errors enter as positive matrix completions.
+**Route.** Control prepared radial states with the correct pairing metric,
+realize primary moments and external shortening by actual four-point
+derivatives, and combine finite positive Gram constraints with explicit
+crossing identities. Use conformal-generator energy shifts to turn an
+outer-radius pair norm into a positive finite-bond completion for the
+external-defect jet.
 
-**Status.** The third free-field step is completed. There is now an exact
-finite null certificate, a concrete crossing frame including the odd
-channel, a four-variable crossing SDP with an analytically determined
-supremum, and direct radial tails valid at the crossing point. Four new
-exact symbolic verifiers pass. No interacting Ising exclusion has been
-computed or certified.
+**Status.** The fourth step is completed. In addition to the exact free
+null certificate, crossing-frame matrix, and radial tails, the
+symmetrized external-Laplacian defect now has an explicit polynomial
+energy majorant. Under the declared channel-gap condition
+g>sqrt(2)*delta, this gives a candidate-uniform defect norm and a finite
+Gram tail completion using only the ordinary pair-state outer norm; no
+separate bilocal multiplication-map bound is needed for this finite
+estimate. Five exact symbolic verifiers pass. No interacting Ising
+exclusion has been computed or certified.
 
-**Conclusion.** The useful tensor-inspired transfer is control of the
-prepared map and its null direction. For the ordinary free scalar,
-external harmonicity supplies a four-derivative Gram row that exactly
-excludes every spin-two primary coupled to `phi x phi` away from the
-stress dimension. Near the free value, the same construction gives a
-quantitative primary-weight estimate if its bilocal defect norm is
-uniformly bounded. Establishing that bound for interacting candidates is
-the next analytic target.
+**Conclusion.** The tensor-inspired transfer now has a precise
+representation-theoretic form: the external defect is a finite
+conformal-generator probe, and its P^2 part shifts radial energy by
+exactly two. This yields an explicit polynomial tail and a positive
+finite completion. The remaining Ising bottleneck is to justify a
+sufficient sigma x sigma support gap or replace it by a spin-resolved
+crossing functional. The present estimate is finite but does not scale
+as O(delta-1/2), so it is not yet a near-shortening proof.
 
 ## Result
 
@@ -77,7 +82,24 @@ the next analytic target.
    generalized-free \(\delta=3/4\) control retains residue \(336/5\).
    Thus the even exclusion is not an accidental exclusion of the whole
    theory's dimension-seven-halves sector.
-6. **Earlier construction retained.** The sharp compensated Gaussian
+7. **Conformal-algebra defect bound.** The symmetrized defect is
+   \[
+   \widehat\Xi_+
+   =\tfrac14[r^2P^2+(D-2\delta)(D-2\delta+1)-J^2]\Psi.
+   \]
+   The unitary representation bounds imply
+   \[
+   \|\widehat\Xi_+\|^2\le\int p_{\rm def}(E)\,d\mu_\Psi(E),\quad
+   p_{\rm def}(E)=\frac{256E^4+1408E^3+2928E^2+2704E+955}{128}.
+   \]
+   Since P^2 raises D by two, the defect tail begins at input
+   energy L-2. Under g>sqrt(2)*delta, the ordinary pair-state
+   outer norm gives an explicit defect bound and positive Gram
+   completion in [conformal-descendant-bound.md](work/conformal-descendant-bound.md).
+   This removes the need for a separate bounded bilocal multiplication
+   map for a finite norm/tail certificate, but does not give an
+   O(delta-1/2) estimate.
+8. **Earlier construction retained.** The sharp compensated Gaussian
    sewing domain, global tree threshold, finite-bond bound, correct
    primary Ward composition, exact Wick residue separation and the
    original tensor-paper source audit remain in their detailed notes.
@@ -85,6 +107,7 @@ the next analytic target.
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Conformal-algebra defect norm and shifted tail](work/conformal-descendant-bound.md).
 * [External-null theorem and near-free transfer input](work/external-null.md).
 * [Explicit four-variable crossing matrix and exact small-cone supremum](work/crossing-jet.md).
 * [Crossing frame, conditional normalization cap and retained configuration](work/crossing-frame.md).
@@ -102,7 +125,7 @@ the next analytic target.
 
 ## Reproduction
 
-Run from this attempt directory. The four current verifiers use SymPy
+Run from this attempt directory. The five current verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -110,6 +133,7 @@ uv run --no-project python script/verify_external_null.py
 uv run --no-project python script/verify_crossing_jet.py
 uv run --no-project python script/verify_crossing_frame.py
 uv run --no-project python script/verify_radial_tail.py
+uv run --no-project python script/verify_conformal_descendant_bound.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
@@ -117,7 +141,8 @@ Recorded exact results are
 [external-null-verification.json](output/external-null-verification.json),
 [crossing-jet-verification.json](output/crossing-jet-verification.json),
 [crossing-frame-verification.json](output/crossing-frame-verification.json),
-and [radial-tail-verification.json](output/radial-tail-verification.json).
+and [radial-tail-verification.json](output/radial-tail-verification.json),
+plus [conformal-descendant-verification.json](output/conformal-descendant-verification.json).
 The analytic proofs, including inequalities that do not require symbolic
 computation, are in the linked notes.
 
@@ -146,9 +171,10 @@ Their records are [sewing-verification.json](output/sewing-verification.json),
 * The exact exclusion concerns the weight visible in the free
   `phi x phi` pair. It does not remove the crossed odd primary or every
   primary visible only in `epsilon x epsilon`.
-* Small norm of a single-field descendant does not by itself bound its
-  bilocal product. Interacting use needs a uniform preparation estimate
-  or a direct certified four-point defect norm.
+* The conformal-algebra estimate controls a finite defect norm/tail from
+  the ordinary pair norm under g>sqrt(2)*delta. It does not turn the
+  small one-particle descendant norm into an O(delta-1/2) bilocal bound;
+  that sharper transfer remains open.
 * The conditional norm cap assumes a channel gap \(g>\sqrt2\delta\).
   Neither its numerical value nor free-field moments are substituted for
   unknown Ising data.

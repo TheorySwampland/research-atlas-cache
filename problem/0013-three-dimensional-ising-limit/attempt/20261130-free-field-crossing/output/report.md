@@ -494,9 +494,39 @@ proofs remain in [bounded-sewing.md](../work/bounded-sewing.md),
 [primary-jet.md](../work/primary-jet.md), and
 [radial-tail-completion.md](../work/radial-tail-completion.md).
 
+## Conformal-algebra control of the external defect
+
+The symmetrized defect is a finite conformal-generator probe,
+\[
+\widehat\Xi_+
+=\frac14[r^2P^2+(D-2\delta)(D-2\delta+1)-J^2]\Psi_\delta.
+\]
+The unitary representation bounds imply
+\[
+\|\widehat\Xi_+\|^2\le\int p_{\rm def}(E)d\mu_\Psi(E),\qquad
+p_{\rm def}(E)=\frac{256E^4+1408E^3+2928E^2+2704E+955}{128}.
+\]
+The \(P^2\) term raises radial energy by exactly two. Under the
+existing crossing support hypothesis \(g>\sqrt2\delta\), the ordinary
+pair-state outer norm therefore supplies both a candidate-uniform
+defect norm bound and the positive tail completion
+\[
+0\preceq H_{\rm aug}-H_{{\rm aug},L}
+\preceq2C_{\delta,g}
+\operatorname{diag}\left(e^{-\beta L},
+p_{\rm def}(L-2)e^{-\beta(L-2)}\right),\quad L\ge6.
+\]
+The outer defect Gram is no longer an independent input. The full
+derivation and exact controls are in
+[conformal-descendant-bound.md](../work/conformal-descendant-bound.md).
+
+This is a finite norm/tail result, not a near-free estimate:
+the right-hand side does not scale as \(\delta-\tfrac12\). The
+\(\sigma\times\sigma\) support gap remains an explicit assumption.
+
 ## Verification and next target
 
-Four new scripts use exact SymPy differentiation and rational or
+Five new scripts use exact SymPy differentiation and rational or
 algebraic arithmetic:
 
 | Check | Verified content | Recorded result |
@@ -505,6 +535,7 @@ algebraic arithmetic:
 | [Crossing jet](../script/verify_crossing_jet.py) | Affine matrix, independent midpoint \(Q^2\), free principal minors, spurious finite atom, dual identity and recession limit | [JSON](crossing-jet-verification.json) |
 | [Crossing frame](../script/verify_crossing_frame.py) | Radius involution, finite conformal Jacobian, mixed covariance, first moments and norm-cap constants | [JSON](crossing-frame-verification.json) |
 | [Radial tail](../script/verify_radial_tail.py) | Exact energy coefficients, rational tail bounds, odd Wick contractions, unequal Ward action and positive Gram | [JSON](radial-tail-verification.json) |
+| [Conformal defect](../script/verify_conformal_descendant_bound.py) | Polynomial (P^2) norm bound, rational quartic majorant, crossing cap, free/GFF defect controls | [JSON](conformal-descendant-verification.json) |
 
 All four pass. No floating-point SDP optimum is used as a proof. Analytic
 steps such as the Schur-complement construction, support inequalities
@@ -512,13 +543,12 @@ and uniform-tail lemma are proved in the notes rather than inferred from
 the numerical size of a residual. Reproduction commands and retained
 older checks appear in [ATTEMPT.md](../ATTEMPT.md).
 
-The next target is to bound the external-defect Gram uniformly over an
-interacting crossing candidate class, with the required support and
-normalization inputs stated explicitly. A productive extension is to
-retain the defect as an additional finite jet, carry its outer-radius
-Gram and crossed odd channel, and derive a candidate-uniform upper bound
-on its norm. That would convert the conditional near-shortening estimate
-into an actual crossing statement. Present results establish the free
-calibration, expose a failure of the weaker finite cone, and supply the
-precise quantity that an interacting continuation must control. They do
-not assert a new Ising gap or non-Gaussianity proof.
+The next target is to justify or avoid the support condition
+(g>sqrt2Delta_sigma), preferably by a spin-resolved crossing
+functional. A second target is to obtain a defect estimate that scales
+as (O(Delta_sigma-1/2)); the present polynomial energy majorant is
+finite but does not exploit the small one-particle descendant norm.
+Present results establish the free calibration, expose a failure of the
+weaker finite cone, and provide a finite defect completion under an
+explicit spectral hypothesis. They do not assert a new Ising gap or
+non-Gaussianity proof.

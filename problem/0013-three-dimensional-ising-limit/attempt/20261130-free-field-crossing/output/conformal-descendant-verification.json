@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "arithmetic": "exact SymPy algebra and rational inequalities",
+  "energy_operator_bound": {
+    "S_E": "2*E**2 + 4*E + 9/4",
+    "P2_norm_squared": "3*S(E)*S(E+1)",
+    "defect_majorant": "(256*E**4 + 1408*E**3 + 2928*E**2 + 2704*E + 955)/128",
+    "majorant": "P(E) <= 2*(E+139/100)**4",
+    "majorant_difference": "3*(1000000*E**3 + 2585000*E**2 + 2999600*E + 42361)/25000000"
+  },
+  "crossing_frame": {
+    "beta": "log((3 + 2*sqrt(2))/2)",
+    "beta_interval": "(1,2)",
+    "defect_filter_constant": "512*exp(-4 + 139*log((3 + 2*sqrt(2))/2)/100)/log((3 + 2*sqrt(2))/2)**4",
+    "tail_cutoff": "L >= 6"
+  },
+  "free_control": {
+    "delta": "1/2",
+    "defect_norm": "0",
+    "outer_pair_norm": "80/9",
+    "crossing_gap_cap": "-1 + 8*sqrt(2)"
+  },
+  "generalized_free_control": {
+    "delta": "3/4",
+    "defect_norm": "3*(-162 + 491*sqrt(2))*(sqrt(2) - 1)/4096",
+    "outer_pair_norm": "448*sqrt(2)/27",
+    "crossing_gap": "g=3/2",
+    "crossing_gap_cap": "-65 + 64*sqrt(2)"
+  },
+  "scope": "finite defect norm and tail follow from the pair-state outer norm under g>sqrt(2)*delta; no O(delta-1/2) estimate is claimed"
+}
