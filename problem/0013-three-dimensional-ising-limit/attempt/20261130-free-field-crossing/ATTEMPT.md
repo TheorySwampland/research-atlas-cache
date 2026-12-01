@@ -82,7 +82,7 @@ as O(delta-1/2), so it is not yet a near-shortening proof.
    generalized-free \(\delta=3/4\) control retains residue \(336/5\).
    Thus the even exclusion is not an accidental exclusion of the whole
    theory's dimension-seven-halves sector.
-7. **Conformal-algebra defect bound.** The symmetrized defect is
+6. **Conformal-algebra defect bound.** The symmetrized defect is
    \[
    \widehat\Xi_+
    =\tfrac14[r^2P^2+(D-2\delta)(D-2\delta+1)-J^2]\Psi.
@@ -99,7 +99,7 @@ as O(delta-1/2), so it is not yet a near-shortening proof.
    This removes the need for a separate bounded bilocal multiplication
    map for a finite norm/tail certificate, but does not give an
    O(delta-1/2) estimate.
-8. **Earlier construction retained.** The sharp compensated Gaussian
+7. **Earlier construction retained.** The sharp compensated Gaussian
    sewing domain, global tree threshold, finite-bond bound, correct
    primary Ward composition, exact Wick residue separation and the
    original tensor-paper source audit remain in their detailed notes.

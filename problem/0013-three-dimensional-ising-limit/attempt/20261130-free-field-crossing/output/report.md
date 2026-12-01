@@ -537,16 +537,16 @@ algebraic arithmetic:
 | [Radial tail](../script/verify_radial_tail.py) | Exact energy coefficients, rational tail bounds, odd Wick contractions, unequal Ward action and positive Gram | [JSON](radial-tail-verification.json) |
 | [Conformal defect](../script/verify_conformal_descendant_bound.py) | Polynomial (P^2) norm bound, rational quartic majorant, crossing cap, free/GFF defect controls | [JSON](conformal-descendant-verification.json) |
 
-All four pass. No floating-point SDP optimum is used as a proof. Analytic
+All five pass. No floating-point SDP optimum is used as a proof. Analytic
 steps such as the Schur-complement construction, support inequalities
 and uniform-tail lemma are proved in the notes rather than inferred from
 the numerical size of a residual. Reproduction commands and retained
 older checks appear in [ATTEMPT.md](../ATTEMPT.md).
 
 The next target is to justify or avoid the support condition
-(g>sqrt2Delta_sigma), preferably by a spin-resolved crossing
+\(g>\sqrt2\Delta_\sigma\), preferably by a spin-resolved crossing
 functional. A second target is to obtain a defect estimate that scales
-as (O(Delta_sigma-1/2)); the present polynomial energy majorant is
+as \(O(\Delta_\sigma-\tfrac12)\); the present polynomial energy majorant is
 finite but does not exploit the small one-particle descendant norm.
 Present results establish the free calibration, expose a failure of the
 weaker finite cone, and provide a finite defect completion under an
