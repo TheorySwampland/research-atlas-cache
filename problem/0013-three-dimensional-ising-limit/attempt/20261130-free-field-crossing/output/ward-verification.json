@@ -1,0 +1,84 @@
+{
+  "status": "pass",
+  "arithmetic": "exact SymPy rational and symbolic differentiation",
+  "radius": "1/2",
+  "q": "1/4",
+  "c": "1",
+  "basis": [
+    "1",
+    "D",
+    "Q",
+    "J2"
+  ],
+  "gram": [
+    [
+      "544/225",
+      "11296/3375",
+      "22592/16875",
+      "139264/50625"
+    ],
+    [
+      "11296/3375",
+      "110432/16875",
+      "1385536/253125",
+      "7626752/759375"
+    ],
+    [
+      "22592/16875",
+      "1385536/253125",
+      "262272128/11390625",
+      "35946496/2278125"
+    ],
+    [
+      "139264/50625",
+      "7626752/759375",
+      "35946496/2278125",
+      "330612736/11390625"
+    ]
+  ],
+  "leading_principal_minor": [
+    "544/225",
+    "52625408/11390625",
+    "9246019837493248/129746337890625",
+    "108728139032841875881984/295578376007080078125"
+  ],
+  "Q2_bra_ket": "262272128/11390625",
+  "Q2_full_composition": "262272128/11390625",
+  "incorrect_frozen_Q2": "39772928/11390625",
+  "incorrect_frozen_gram_determinant": "-2463091342180352/129746337890625",
+  "low_level_Q": [
+    {
+      "external_dimension": "1/2",
+      "energy": "3",
+      "Q_P2_coefficient": "128/3",
+      "direct_Q_at_configuration": "22592/16875"
+    },
+    {
+      "external_dimension": "3/4",
+      "energy": "7/2",
+      "Q_P2_coefficient": "128",
+      "direct_Q_at_configuration": "215552/84375"
+    }
+  ],
+  "target_energy": "7/2",
+  "atom_bound": [
+    {
+      "basis": "1,D",
+      "raw": "6578176/18129825",
+      "normalized": "205568/1369809"
+    },
+    {
+      "basis": "1,D,Q",
+      "raw": "564332265472/2316834857475",
+      "normalized": "1037375488/10297043811"
+    },
+    {
+      "basis": "1,D,Q,J2",
+      "raw": "23826110676992/105849503650845",
+      "normalized": "218989987840/2352211192241"
+    }
+  ],
+  "stress_atom_bound": "372282979328/979845153705",
+  "actual_stress_atom_mass": "1/4",
+  "scope": "known free-field jet calibration; no interacting crossing optimization executed"
+}

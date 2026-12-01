@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "arithmetic": "exact SymPy and rational arithmetic; no numeric grid",
+  "mehler": {
+    "semigroup": "pass",
+    "kernel_and_spectrum": "pass, positive radical branch for 0<t<1/3",
+    "endpoint_B_norm_squared": "3*sqrt(3)/4",
+    "number_trace_determinant": "(1-t^2)*((1-2*t*z)^2-t^2)"
+  },
+  "network": {
+    "equal_damping_norm_determinant": "(1-q^2)^(m-1)*(1-(m-1)^2*q^2)",
+    "collective_schmidt_invariant": "pass for symbolic m,p",
+    "balanced_four_leg_zeta_equals_eta_squared": "pass",
+    "anisotropic_four_leg_determinant": "pass"
+  },
+  "full_field_trace": {
+    "sum_high_mode_t_squared": "767/1040400",
+    "sum_high_mode_u": "13/96",
+    "logarithmic_tail_upper": "738297292/2478427875",
+    "full_weighted_trace_upper": "48/7 < 7",
+    "inequality_input": "positive logarithm and exponential series"
+  },
+  "mixed_preparation": {
+    "gaussian_to_physical_mixed_subtraction": "pass",
+    "input_Gram": [
+      [
+        "16/9",
+        "1568/585"
+      ],
+      [
+        "1568/585",
+        "2464576/342225"
+      ]
+    ],
+    "input_Gram_determinant": "4096/729",
+    "phi_exponential_moment_upper": "112/9",
+    "polynomial_tail_matrix_multiplier": 84,
+    "polynomial_tail_phi_multiplier": "448/3",
+    "minimum_energy_cutoff_used": 6
+  }
+}

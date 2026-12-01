@@ -14,6 +14,12 @@
   qualitative projector approximations are not used as uniform
   certificates here.
 
+* First benchmark committed as `11b0779efab2fa4adb32ba394f15fe91970d5732`.
+  Continuation on 1 December 2026 develops bounded sewing and finite
+  primary jets within the same attempt. The concurrent repository
+  snapshot was `0325c522ea93ff9f0a8e4279ccd49e620bd282ef`; later unrelated
+  updates are preserved when committing this continuation.
+
 ## Primary source
 
 1. OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*,
@@ -55,6 +61,21 @@
    Context for norm-sensitive bipartite spectral quantities. No LOCC
    transformation law for CFT crossing is assumed in this attempt.
 
+7. Wei-Kuo Chen, Nikos Dafnis and Grigoris Paouris,
+   *Improved Hölder and reverse Hölder inequalities for correlated
+   Gaussian random vectors*,
+   [arXiv:1306.2410](https://arxiv.org/pdf/1306.2410), Theorem 1 and section 3.
+   Primary source for the Gaussian Hölder and hypercontractive ingredient.
+   The stronger linear Hilbert-tensor norm, compensated-form domain,
+   full-mode threshold and explicit trace constant are calculated directly
+   in this attempt, rather than inferred from the product-input bound.
+8. David Simmons-Duffin, *TASI Lectures on the Conformal Bootstrap*,
+   [arXiv:1602.07982](https://arxiv.org/abs/1602.07982).
+   Source for scalar Ward conventions, radial adjoints, and conformal
+   representation background. The normalized midpoint operator,
+   reversed parameter-operator order, exact four-jet Gram, and frozen-slice
+   regression are derived explicitly here.
+
 ## Status of the calculation
 
 Wick/Hermite identities, Gaussian-state covariance diagonalization,
@@ -62,5 +83,11 @@ Schmidt truncation, and Christoffel variational bounds are standard
 ingredients. The explicit benchmark, metric counterchecks, primary
 residues and rational witness are worked calculations in this attempt.
 They are internally checked, not claimed externally peer-reviewed or
-new as abstract theorems. The displayed hypothetical 3D rank tradeoff is
-explicitly conditional and is not counted among the proved results.
+new as abstract theorems. The continuation adds an analytic bounded-sewing
+repair, a tree cutoff theorem, exact primary-sensitive four-point jets,
+and an explicit local-pair tail completion. Its finite-bond upper bound
+is proved for the Gaussian mode algebra. The source audit's separate
+hypothetical tensor-restriction tradeoff remains conditional; no general
+3D CFT spectral-geometry theorem is claimed. The finite jet relaxation is
+specified as a necessary condition and has not been optimized over
+interacting Ising data.
