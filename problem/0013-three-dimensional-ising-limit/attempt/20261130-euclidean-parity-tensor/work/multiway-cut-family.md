@@ -202,15 +202,42 @@ The two-terminal decomposition is a special case of the exact multi-terminal bou
 
 For each revealed background, a local cycle configuration induces a partition of the background-component classes meeting that piece. The global physical connection event is exactly the statement that the join of these local partitions identifies the red-root class with the blue-source class. The resulting partition-kernel contraction is recorded in [multi-terminal-partition-tensor.md](multi-terminal-partition-tensor.md).
 
-The three-port triangle example shows information beyond the local root-unit trace test: a neutral cycle can attach a red-root port to a pair already anchored to the blue source, even though the corresponding local affine target is incompatible. This is not asserted to be a global source-separating bond counterexample. The correct local state is the full connectivity partition, not one parity bit or one selected cut.
+The corrected three-port triangle shows information beyond boundary syndrome: its two allowed parities have different connections to the root. It does not improve on the admissible root-unit bond family. The source-separating bond \(\delta(\{a\})\), with one endpoint marked per crossing edge, gives the same exact probability \(1/2\). The earlier comparison used a non-source-separating cut and a two-endpoint trace and is withdrawn.
 
-A tensor-inspired approximation must retain the row-stochastic local kernels. If each kernel is approximated uniformly in row-wise total variation by \(\varepsilon_i\), the global connection probability changes by at most \(\sum_i\varepsilon_i\). A Euclidean price bound without this normalization does not give a probability estimate.
+A stochastic approximation can be controlled by uniform row-wise total variation: errors \(\varepsilon_i\) change the global connection probability by at most \(\sum_i\varepsilon_i\). This is sufficient, not necessary. Section 10 below gives an original-law marked error bound for monotone refinement even when the worst-row total variation is one. A Euclidean price bound alone provides neither error estimate.
 
 The critical target is now the original-source-weighted expectation of the partition-tensor contraction, or a probability-safe compressed approximation to it. No positive critical lower bound has been obtained.
 
 
 ## 9. Four-port crossing seed
 
-For a four-cycle with all four boundary ports odd, the two uniform parity configurations are the two alternating matchings. Their partition kernel is a positive equal mixture of the pairings \(\{12\}|\{34\}\) and \(\{23\}|\{41\}\). After assigning auxiliary colors to connected components, this gives the positive two-channel tensor in [multi-terminal-partition-tensor.md](multi-terminal-partition-tensor.md), with the explicit square-placement bound \(H\le2\ell\log_2q+2\ell\).
+For a four-cycle with all four boundary ports odd, the two uniform parity configurations are the two alternating matchings. Their partition kernel is a positive equal mixture of the pairings \(\{12\}|\{34\}\) and \(\{23\}|\{41\}\). Its raw auxiliary color tensor has the verified square-placement bound
+\[
+H\le\min\{2\ell\log_2q+2\ell,\;2\sqrt2\,\ell\log_2q\}.
+\]
+The center-star bound is stronger for binary colors. The formula remains an algebraic embedding of one partition row, not a probability-preserving crossing operation.
 
-This is a local crossing seed, not an application of the paper's shifted-crossing identity. A large-piece transfer still needs a positivity- and normalization-preserving decomposition, or a row-wise total-variation error bound.
+Two new obstructions make this distinction precise. [Stochastic partition sewing](stochastic-partition-sewing.md) proves that ordinary color contraction weights closed components by \(q\), and that distinct realizable parity kernels can have identical binary color tensors but different marked connection probabilities. This remains a compositional problem after component-color normalization.
+
+[The price audit](euclidean-price-audit.md) proves that any positive approximation to the normalized opposite-wire tensor of label sizes \(m,n\), with error \(\varepsilon\) and ranks \(r_k\) across the two alternate cuts, obeys
+\[
+\sum_k r_k\ge(1-2\varepsilon)_+mn.
+\]
+The tensor paper's generic crossing rank saving therefore cannot be retained by a nonnegative implementation with small stochastic error. This does not rule out a restricted physical partition family, or a signed method with an independently controlled marked contraction.
+
+## 10. A paid physical interface and marked compression error
+
+The [marked-interface estimate](marked-partition-estimate.md) applies the inherited full-current envelope under the unchanged original source law. A finite parity piece with exactly four fixed mutually \(R\)-separated odd ports has original probability
+\[
+\alpha_R\le CA_R^2/R^3\le C/R^2.
+\]
+The coarse row probability is included. Thus the fixed \(C_4\) row does not provide constant mass at four prescribed macroscopic sites. Constant contribution through comparable fixed separated port bundles requires at least order \(R^{3/2}/A_R\gtrsim R\) physical candidates per bundle. Adaptive choice among \(M_R\) prescribed four-port sets retains the bound \(CM_RA_R^2/R^3\), and hence needs \(M_R\gtrsim R^3/A_R^2\gtrsim R^2\) for such a contribution. These are physical interface budgets, not universal rank lower bounds.
+
+There is also a useful sufficient compression theorem. Couple each changed partition to a refinement \(\rho\preceq\pi\), keeping the original source syndrome and a pointwise valid connection certificate. If all changes have physical support in a fixed source-free box \(Q_\ell\), then
+\[
+0\le E_{\rm src}J-E_{\rm src}\widetilde J
+\le \min\{1,C\ell^2A_R^2\mathcal L_R/R\}.
+\]
+The proof does not sum errors over the local factors: any lost source-joining path produces a macroscopic arm from that same box. A deterministic collection of boxes gives the sum of its arm bounds. Adaptive selection must instead retain its label budget or information; if the selected-arm probability is \(\delta\) and the fixed-box bound is \(p\), then \(I(\mathcal H;X)\ge\delta\log(1/p)-h_2(\delta)\).
+
+This supplies an event-sensitive alternative to worst-row total variation. It has not constructed a compressed kernel with a positive original source-joining average. That estimate, with the marked error paid and the source-to-Wick comparison fraction retained, remains the next physical target.

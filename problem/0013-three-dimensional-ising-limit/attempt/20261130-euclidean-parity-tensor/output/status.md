@@ -1,6 +1,53 @@
 # Status
 
-**State:** open. The latest continuation extends exact normalized composition inside a single two-connected block to arbitrary multi-terminal pieces, retaining their full connectivity partitions and neutral-cycle relays. A probability-safe stochastic-kernel contraction is now exact on every finite graph. The earlier source-weighted dense-sprinkling obstruction and ordinary-capacity counterexample remain in force. No improved critical joining lower bound or non-Gaussianity is proved.
+**State:** open. The latest continuation proves an obstruction to positive shifted crossing, exhibits realizable parity kernels whose color tensors lose marked connectivity, and estimates the original-law cost of fixed macroscopic four-port rows. It also proves a source-averaged one-sided error bound for stochastic partition refinement in a fixed physical box. The exact partition factorization remains valid, with the triangle comparison and conditional-law scope corrected. No improved critical joining lower bound or non-Gaussianity is proved.
+
+## Latest result
+
+### Positive crossing cannot retain the algebraic rank saving
+
+For the normalized opposite-wire tensor \(P\) of alphabet sizes \(m,n\), let \(Q=\sum_k A_k\) be a probability tensor with every \(A_k\ge0\). Assign each summand either alternate crossing cut, and denote its ordinary flattening rank by \(r_k\). Then
+\[
+\|Q-P\|_{\rm TV}\le\varepsilon
+\quad\Longrightarrow\quad
+\sum_k r_k\ge(1-2\varepsilon)_+mn.
+\]
+The exact case follows because each positive summand stays on the diagonal target support. The robust case assigns the target labels to strictly diagonally dominant principal submatrices and pays the off-support probability. At any fixed error strictly below \(1/2\), the exponent remains \(t+u\), not the tensor paper's algebraic \(\sqrt{t^2+u^2}\). For the paper's shifted construction the obstruction applies when \(|\delta|<2tu\).
+
+This concerns a positive replacement in the fixed color-wire basis. A deterministic pairing has only one partition state, so the theorem is not an impossibility result for all partition compression. A signed decomposition is not excluded; a rank sum \(o(mn)\) requires at least \(1/2-o(1)\) negative off-support mass in unit-total-mass normalization, a constant lower bound rather than a divergent sign problem. The source-pinned proof and improved square price bound are in [the price audit](../work/euclidean-price-audit.md).
+
+### Even a complete binary color tensor can lose the marked event
+
+Ordinary sewing of equality-color tensors multiplies each closed component by the color number \(q\). The probability partition join gives that component weight one. A two-terminal rank calculation rules out repairing every sewing by a local scalar normalization alone.
+
+For three external terminals, a simple cycle and a three-path theta graph have different uniform even-parity partition laws but exactly the same entire raw binary color tensor. Their pair connection probabilities are \(1/2\) and \(1/4\). Series/parallel amplification produces equal raw terminal tensors with marked connection probabilities tending to \(1-e^{-1}\) and zero. These are finite conditional graph families, not critical-lattice or full-exterior upper bounds.
+
+Normalizing colors separately on each component permits final pair readout but still loses compositional information: a three-cycle star and a theta graph have identical normalized binary color distributions, while the same later wiring produces marked connection probabilities \(3/8\) and \(1/2\). Retaining the partition basis, its source marks, and the stochastic join avoids this loss. See [stochastic partition sewing](../work/stochastic-partition-sewing.md).
+
+### Original-law port cost and a weaker marked error norm
+
+For four fixed source-free physical ports separated by distances comparable to \(R\), the event that a finite blue piece has precisely those four odd boundary vertices satisfies
+\[
+\alpha_R\le\tfrac12\sum_{i<j}
+ P_{\rm src}(x_i\leftrightarrow x_j\text{ in the full union})
+\le C A_R^2/R^3\le C/R^2.
+\]
+The source normalizers and the coarse row probability remain in \(\alpha_R\). The last bound uses \(h_R=G_c(n_Re_1)\), \(n_R\asymp R\), and the infrared bound, so a bounded-height branch is unnecessary. Thus a conditional \(C_4\) row of probability \(1/2\) cannot supply constant original mass at four fixed macroscopic sites.
+
+Comparable deterministic port bundles require at least order \(R^{3/2}/A_R\gtrsim R\) physical candidates to support constant contribution through a cross-bundle connection. Adaptive selection from a catalogue of \(M_R\) fixed four-port sets costs at most \(CM_RA_R^2/R^3\); its necessary catalogue size is \(M_R\gtrsim R^3/A_R^2\gtrsim R^2\). These budgets count physical endpoints or decoded choices, not abstract tensor rank.
+
+There is also a positive compression result. Couple each local partition to a refinement that only forgets physical connections. If all altered pieces lie in one fixed source-free physical box \(Q_\ell\), then
+\[
+0\le E_{\rm src}J-E_{\rm src}\widetilde J
+\le \min\{1,C\ell^2A_R^2\mathcal L_R/R\}.
+\]
+The estimate allows arbitrarily many modified local kernels in that same box and worst-row total variation equal to one. A loss of the marked connection implies that an actual source-joining component enters the box and exits its macroscopic neighborhood. The original full-current arm estimate pays that event. Several fixed boxes give the sum of their arm bounds.
+
+For adaptive box selection with selected arm probability \(\delta\), fixed-box bound \(p\), and location label \(X\), the paid bounds are \(\delta\le Mp\) for \(M\) possible decoded boxes, and
+\[
+I(\mathcal H;X)\ge\delta\log(1/p)-h_2(\delta).
+\]
+Selection after observing remaining blue cycles preserves this pathwise certificate bound but does not automatically preserve a product kernel. The selection state or its correct conditional law must be kept. See [the marked-interface estimate](../work/marked-partition-estimate.md).
 
 ## Result
 
@@ -124,6 +171,9 @@ The continuation establishes three distinct limitations:
 
 ## Correction
 
+* The three-port triangle does not improve on the proved root-unit bond family. Its valid source-separating bond already recovers \(1/2\); the earlier comparison used a cut that did not separate the sources and marked both endpoints of each crossing edge. That comparison is withdrawn.
+* The multi-terminal identity requires the conditional uniform affine law after the background reveal. Arbitrarily restricting the blue graph does not recreate that law. The common ground set, original syndrome weights, private-class marginalization, and root/source state in any effective interface are now explicit.
+* The \(C_4\) raw color formula and square-price bound are valid, but neither is a stochastic crossing move. Probability normalization alone does not recover the information lost by the binary color representation.
 * “Gaussian-containment hypothesis” in the previous continuation was inaccurate. The inspected CT/NMT theorem proves containment for the Gaussian source template in the original critical law. SQ comparisons transfer it to the fixed compact source sector used by TH. The bound \(EN_H\ge c/R\) remains valid on that selected sequence without assuming a Gaussian scaling limit.
 * The three binary output maps \(x,y,x+y\) produce the XOR tensor equivalent over \(\mathbb C\) to \(\Delta_3(2)\). The initial factor-of-two error and invalid change-of-characteristic argument are corrected.
 * The four-region scalar quotient has at most one independent cycle bit. An \(m\)-bit quotient requires additional vector outputs and a proven image statement.
@@ -174,23 +224,25 @@ p(B_0,K)=
 \sum_{b\in\mathcal C_A}\sum_{\pi_1,\ldots,\pi_m}
 J_o(\pi_1,\ldots,\pi_m)\prod_iK_i(b_i,\pi_i),
 \]
-where \(J_o\) tests whether the join of local partitions connects the red-root class to the blue-source class. This retains even-cycle relays that are invisible to a single root-unit cut.
+where \(J_o\) tests whether the join of local partitions connects the red-root class to the blue-source class. This retains all represented connectivity information beyond the boundary syndromes, including neutral relays. It is an exact representation, not itself a new lower estimate.
 
-A three-port triangle gives a strict finite example. With boundary syndrome \(110\), the two equally likely local parities are \(\{ab\}\) and \(\{ac,bc\}\). If \(a,b\) are blue-anchored and \(c\) is the red root, the partition kernel gives exact connection probability \(1/2\). The local root-unit trace target on \(\delta(\{c\})\) has affine trace set \(\{000,110\}\), so its root unit \(001\) is incompatible. This cut is not asserted to be a global source-separating bond; the example only shows that the local trace test misses a connection carried by an even cycle.
+A three-port triangle with boundary syndrome \(110\) has the two equally likely parities \(\{ab\}\) and \(\{ac,bc\}\). Its connection to root \(c\) has probability \(1/2\), which is not determined by boundary syndrome alone. The admissible bond \(\delta(\{a\})\), marked at \(b,c\), also recovers exactly \(1/2\). The previous claim that this example improves on root-unit bonds is withdrawn. The successful parity is a sourced path, not an occupied neutral cycle.
 
-For any row-stochastic approximations \(\widetilde K_i\) with uniform row-wise total-variation errors at most \(\varepsilon_i\), the global connection probability changes by at most \(\sum_i\varepsilon_i\). This is the safe probability norm for any Euclidean-price-guided tensor compression. The spectral price can guide boundary-channel compression, but cannot replace stochastic normalization.
+For any row-stochastic approximations \(\widetilde K_i\) with uniform row-wise total-variation errors at most \(\varepsilon_i\), the global connection probability changes by at most \(\sum_i\varepsilon_i\). This remains a sufficient probability criterion. The newer marked refinement bound above can be substantially weaker. Neither criterion follows from a spectral price alone.
 
 The detailed factorization, partition kernel, triangle calculation, total-variation bound, and tree-decomposition state count are in [multi-terminal-partition-tensor.md](../work/multi-terminal-partition-tensor.md). The critical source-weighted average of this contraction remains unestimated.
 
 ## Next step
 
-Estimate the joint original-source law of useful two-terminal pieces and the coarse component that anchors them, or control the compatible closed-cut mass inside a region with no useful such decomposition. Retain the actual neutral parity relays in the known background when independent of the remaining variables. The next lower-bound argument must tolerate a sparse physical background: on the stated low-height branch, a sublogarithmically dense one is too rare, and ordinary capacity cannot replace source survival even graphwise.
+Construct a distribution-sensitive stochastic partition reduction whose retained source-joining mass can be estimated, while paying the marked error and every adaptive interface choice. The new small-box refinement theorem allows sparse physical modifications but does not license deleting an entire macroscopic tiling. Large random port bundles must retain their original law. The earlier useful two-terminal composition and compatible closed-cut estimate remain available inside this framework.
 
 The next claimed advance toward non-Gaussianity must be a new source-weighted estimate for those actual families. The finite identities and examples above are tools and route tests; they are not that estimate.
 
 ## Verification
 
 The new two-terminal factorization, diamond and neutral examples, tree-prism survival/capacity calculation, and source-weighted connectivity estimate were checked directly and independently within this continuation. The source-input audit traced CT containment through NMT and TH, distinguishing a Gaussian profile from a Gaussian field. No numerical critical-scaling evidence is used. This is an internal mathematical check, not a claim of external peer review.
+
+The latest positive-crossing rank proof, its TV and signed extensions, the realizable raw and normalized color collisions, the amplification, and the marked original-law error estimates were independently cross-checked. The original tensor paper's mean-width and shifted-crossing statements were inspected at the pinned source commit, and WC4 was reread to verify the height-to-infrared deduction. The triangle and effective-interface corrections were also checked. No numerical experiment was needed.
 
 
 ### Four-port crossing seed
@@ -202,6 +254,7 @@ For a four-cycle with boundary syndrome \(1111\), the uniform affine parity has 
 \]
 At square-corner placement of side \(\ell\), the Euclidean sum inequality gives
 \[
-H(\mathsf X_q)\le 2\ell\log_2q+2\ell.
+H(\mathsf X_q)\le
+\min\{2\ell\log_2q+2\ell,\;2\sqrt2\,\ell\log_2q\}.
 \]
-This is a positive local two-channel crossing seed, structurally analogous to the shifted-crossing theorem but not its exact identity. The general algebraic crossing decomposition does not automatically preserve nonnegative stochastic kernels. A probability-level transfer must retain normalization or pay a row-wise total-variation error. The full calculation and caveat are in [multi-terminal-partition-tensor.md](../work/multi-terminal-partition-tensor.md).
+The first bound is the original ordinary-sum calculation; the second comes from four wires to the square center. This is a positive mixture of alternate pairings, a different target from the paper's opposite-wire tensor. Its color coefficient normalization differs from that target by TV \(1-1/q\). The raw color representation also loses stochastic sewing and marked information, as proved above. The full corrected calculation is in [multi-terminal-partition-tensor.md](../work/multi-terminal-partition-tensor.md); the generic positive crossing shortcut is ruled out by [the price audit](../work/euclidean-price-audit.md).

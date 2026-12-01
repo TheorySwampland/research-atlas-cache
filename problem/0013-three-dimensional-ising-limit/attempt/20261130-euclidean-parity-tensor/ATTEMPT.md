@@ -2,13 +2,40 @@
 
 **Target.** The non-Gaussian component of problem 0013 for the zero-field nearest-neighbor critical Ising model on \(\mathbb Z^3\). The full scaling-limit, OS, and conformal clauses remain outside the result of this attempt.
 
-**Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Reveal the red parity, exact independent current completion, and independent neutral blue factors, then contract their actual connected components. Inside a source block, first factor through two-terminal pieces, then use the multi-terminal boundary-syndrome factorization and its connectivity-partition kernels. Retain the stochastic local kernels and the distinguished root/source functional; use Euclidean price only to guide a compression whose probability error is controlled.
+**Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Reveal the red parity, exact independent current completion, and independent neutral blue factors, then contract their actual connected components. Factor the remaining law into boundary syndromes and local connectivity-partition kernels. Test the tensor paper's crossing mechanism against positivity, composition, and the original source-weighted mass; control any approximation in the marked connection probability.
 
-**Status.** Continuing. Exact normalized composition now works inside certain single two-connected blocks, and the multi-terminal partition tensor retains even-cycle relays missed by root-unit cuts. A four-port cycle gives a positive two-channel crossing seed with an explicit Euclidean-price bound. The stochastic-kernel contraction is exact, with a total-variation error bound for safe compression. The original-source-weighted dense-sprinkling obstruction and tree-prism capacity counterexample remain. No improved critical joining lower bound or non-Gaussian subsequence is proved.
+**Status.** Continuing. The direct positive color implementation of shifted crossing is obstructed even with small total-variation error. Realizable parity kernels can have identical binary color tensors but different marked connections, including after component-color normalization. A fixed macroscopic four-port seed has original weight at most \(CA_R^2/R^3\le C/R^2\). A positive result is a one-sided source-averaged compression bound for stochastic refinements in a fixed physical box. The exact partition factorization remains valid; the previous triangle comparison with root-unit bonds is corrected. No improved critical joining lower bound or non-Gaussian subsequence is proved.
 
-**Conclusion.** The remaining target is a positive original-law average of the normalized partition-tensor contraction. Euclidean price may guide compression of boundary channels, but probability control requires row-stochastic kernels and a summable total-variation error. The critical average remains unproved.
+**Conclusion.** Generic positive color crossing cannot supply the desired compression. A viable continuation must retain partition and source information and control its marked error under the original law; worst-row total variation is sufficient but is not necessary. The new interface estimate provides such an error criterion for sparse modifications, without supplying the missing positive critical connection mass.
 
 ## Current continuation
+
+Let \(P\) be the normalized tensor of two opposite wires with alphabet sizes \(m,n\). If a probability tensor \(Q=\sum_kA_k\), with \(A_k\ge0\), approximates \(P\) within total variation \(\varepsilon\), and \(r_k\) is each summand's rank across one of the two alternate crossing cuts, then
+\[
+\boxed{\sum_k r_k\ge(1-2\varepsilon)_+mn.}
+\]
+Thus the paper's algebraic exponent \(\sqrt{t^2+u^2}\) cannot replace \(t+u\) in a universal positive implementation with small error. This is a statement about the fixed color-wire basis, not a lower bound for all partition encodings. The square seed's previous price upper bound was correct; a center-star construction improves the binary bound to \(2\sqrt2\,\ell\).
+
+There is an earlier information loss even before taking a spectral price. The raw binary color tensors of a three-port cycle and a three-path theta graph agree exactly, while their marked connection probabilities are \(1/2\) and \(1/4\). Series and parallel composition gives equal entire raw terminal tensors with connection probabilities tending to \(1-e^{-1}\) and zero. Component-normalized color laws fix final pair readout, but a realizable three-cycle star and theta graph still have identical normalized color laws and different probabilities \(3/8,1/2\) after a future wiring. Full partition join, with closed components given weight one, remains faithful.
+
+For the actual critical source law, the inherited full-current envelope yields a new cost for a fixed four-odd-port row:
+\[
+\alpha_R\le C A_R^2/R^3\le C/R^2.
+\]
+The bound includes the row's coarse-syndrome probability. A catalogue of \(M_R\) fixed macroscopic four-port sets costs at most \(CM_RA_R^2/R^3\), even when its member is selected adaptively. Constant contribution through this construction requires \(M_R\gtrsim R^3/A_R^2\gtrsim R^2\); fixed separated port bundles have a corresponding physical endpoint budget. These are not universal tensor-rank bounds.
+
+A useful approximation theorem goes in the other direction. Replace any number of local partitions supported in one fixed source-free \(Q_\ell\) by stochastic refinements, so every retained connection remains physical. With the original source law and all exterior connections retained,
+\[
+\boxed{0\le E_{\rm src}J-E_{\rm src}\widetilde J
+ \le \min\{1,C\ell^2A_R^2\mathcal L_R/R\}.}
+\]
+The worst row-wise total variation can be one. The error is small whenever the original probability of a macroscopic current arm from that box is small. Adaptive selection has a separate paid bound: if a selected box has arm probability \(\delta\) and each fixed box has probability at most \(p\), then
+\[
+I(\mathcal H;X)\ge\delta\log(1/p)-h_2(\delta).
+\]
+No low-information useful selector or scale-uniform retained connection lower bound has been constructed.
+
+## Earlier composition
 
 Suppose a blue graph is obtained by inserting connected two-terminal pieces \(H_e\) into a coarse graph \(M\). Its sourced affine law factors exactly as
 \[
@@ -87,6 +114,9 @@ Here the expectation includes the original source bias and, when used, the origi
 
 ## Reading map
 
+* [Positive crossing rank obstruction, stochastic error, and verified Euclidean price](work/euclidean-price-audit.md).
+* [Probability-preserving partition sewing and realizable binary-color counterexamples](work/stochastic-partition-sewing.md).
+* [Original-law port cost, marked compression error, and adaptive selection](work/marked-partition-estimate.md).
 * [Two-terminal composition within one source block, and neutral reveal](work/within-block-composition.md).
 * [Multi-terminal boundary syndromes, partition tensors, and safe stochastic compression](work/multi-terminal-partition-tensor.md).
 * [Original-source-law bound and the cost of dense sprinkling](work/critical-bond-cost.md).
@@ -106,6 +136,8 @@ Here the expectation includes the original source bias and, when used, the origi
 * [Result and remaining gap](output/status.md).
 
 ## Correction in this continuation
+
+The triangle example does not improve on the admissible root-unit family: the source-separating bond \(\delta(\{a\})\), with one physical endpoint marked per edge, already gives its exact probability \(1/2\). The earlier comparison used a non-source-separating cut and a two-endpoint trace. It is withdrawn. The multi-terminal note also now makes conditional uniformity, arbitrary-subgraph marginalization, the common partition ground set, and the marked effective interface explicit. Its raw color tensor is kept distinct from a stochastic partition state.
 
 The inherited “Gaussian native containment” concerns a Gaussian source profile, not an assumed Gaussian field or scaling limit. NMT4 is a proved original-law containment theorem; TH transfers it to compact separated sources using SQ normalizer comparisons. The earlier description as an additional Gaussian-containment hypothesis is corrected. This changes the assumption statement, not the previously calculated lower-bound order.
 

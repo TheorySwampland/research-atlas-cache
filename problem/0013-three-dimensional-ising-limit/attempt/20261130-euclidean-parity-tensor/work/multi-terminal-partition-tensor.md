@@ -1,6 +1,6 @@
 # Multi-terminal partition tensors for source-conditioned parity
 
-**Status.** Exact finite-graph theorem. This extends the two-terminal network factorization to arbitrary connected pieces with several shared ports. It retains the full connectivity partition of each piece, including even-cycle relays that a root-unit cut test can miss. It gives an exact normalized tensor contraction and a safe total-variation criterion for approximate compression. No critical-scale estimate is proved.
+**Status.** Exact finite-graph theorem. This extends the two-terminal network factorization to arbitrary connected pieces with several shared ports. It retains the full connectivity partition of each piece and gives an exact normalized tensor contraction and a sufficient total-variation criterion for approximate compression. The corrected triangle example demonstrates information beyond the boundary syndrome; it does not improve on the best admissible root-unit bond. An auxiliary color-equality tensor is not, by itself, a faithful replacement for the stochastic partition kernel. No critical-scale lower estimate is proved.
 
 ## 1. Multi-terminal boundary factorization
 
@@ -53,7 +53,7 @@ Consequently, under the uniform sourced-parity law,
 (b_i)_i\sim\operatorname{Unif}(\mathcal C_A),\qquad
 \xi_i\sim\operatorname{Unif}Z(H_i)
 \]
-are mutually independent, and
+have the following independence: the entire coarse vector \((b_i)_i\) is independent of all local cycle variables, and the \(\xi_i\) are independent of one another. The individual \(b_i\) can be correlated by the equations defining \(\mathcal C_A\). Moreover,
 \[
 \eta|_{H_i}=s_i(b_i)+\xi_i.
 \]
@@ -71,7 +71,7 @@ This is the multi-terminal analogue of the two-terminal substitution
 
 ## 2. The local connectivity-partition kernel
 
-Reveal a background graph \(B_0\) before drawing the remaining blue cycles. It may contain the red odd graph, the independent full-current completion, and any neutral cycle factors already revealed by a valid marginalization. Contract every connected component of \(B_0\). For each piece \(H_i\), let \(\mathcal P_i\) be the set of background-component classes meeting \(V_i\).
+Condition on records for which the remaining parity on \(K\) still has the uniform affine law in Theorem 1. Reveal a background graph \(B_0\) without changing that conditional law. It may contain the red odd graph, the independent full-current completion, and neutral cycle factors disjoint from the remaining factors and revealed by an exact marginalization. Merely observing a function of the remaining parity would not justify this hypothesis. Contract every connected component of \(B_0\). For each piece \(H_i\), let \(\mathcal P_i\) be the set of background-component classes meeting \(V_i\).
 
 For a local parity \(\eta_i=s_i(b_i)+\xi_i\), let
 \[
@@ -100,7 +100,7 @@ A necessary support condition is especially useful. Every block \(D\) of \(\pi_i
 \]
 Indeed, each connected component of an edge set contains an even number of its odd-degree vertices. Condition (2.1) is necessary but need not determine the kernel: the cycle variables decide which even groups of ports are actually joined.
 
-Let \(o\) be the background class containing the red source pair, and let \(s\) be the background class of one blue source. The global connected components of \(B_0\cup\eta\), after contraction of \(B_0\), are exactly the join
+Let \(o\) be the background class containing the red source pair, and let \(s\) be the background class of one blue source. Work on the common finite set \(\mathcal P=\{o,s\}\cup\bigcup_i\mathcal P_i\), extending each local partition by singleton blocks outside \(\mathcal P_i\). The global connected components meeting this set in \(B_0\cup\eta\), after contraction of \(B_0\), are exactly the join
 \(\pi_1\vee\cdots\vee\pi_m\) of the local partitions. Write
 \[
 J_o(\pi_1,\ldots,\pi_m)
@@ -120,13 +120,15 @@ J_o(\pi_1,\ldots,\pi_m)
 }
 \tag{2.2}
 \]
-If \(o=s\), the expression is one. If only a subgraph of the original blue graph is decomposed, (2.2) is a sufficient connection probability and hence a lower bound for the full graph.
+If \(o=s\), the expression is one. Keeping only part of a realized blue graph gives a lower connection event. Its probability, however, must be evaluated under its actual marginal law. Formula (2.2) applies to that restriction only after proving the required affine factorization and its boundary-syndrome weights; arbitrary edge deletion does not establish a new uniform sourced law.
 
 *Proof.* Theorem 1 makes the local cycle variables independent conditional on the complete coarse syndrome \(b\). Their induced partitions therefore have product law \(\prod_iK_i(b_i,\pi_i)\). Contracting the revealed background first, the union of the local occupied edge sets connects the two distinguished classes exactly when the join of their partitions does. Average this indicator first over the local partitions and then over the uniform coarse code \(\mathcal C_A\). \(\square\)
 
 The original source weights are outside this conditional identity. If \(B_0,K\) are sampled under the prescribed source-weighted law, the unconditional connection probability is the expectation of (2.2) under that unchanged law. No favorable-record conditioning or source-normalizer replacement occurs.
 
-## 3. A three-port test that the root-unit cut misses
+A class truly private to one piece may subsequently be forgotten after its contribution to the retained terminal partition has been computed. Every class with another-piece incidence, possible exterior background contact, or distinguished source/root mark must remain. The forgetting operation gives each vanished component weight one. This is a stochastic marginal; summing an auxiliary color at that component is a different operation, analyzed in [stochastic partition sewing](stochastic-partition-sewing.md).
+
+## 3. Boundary syndrome does not determine connectivity
 
 Take one triangle \(H\) with boundary ports \(a,b,c\). Its cycle space has dimension one. Fix the boundary syndrome \(b_i=(1,1,0)\), with coordinates \(a,b,c\), and choose \(s_i(b_i)=\{ab\}\). The two equally likely local parities are
 \[
@@ -143,19 +145,15 @@ Thus
 K_i(110,\{\{a,b\},\{c\}\})=
 K_i(110,\{\{a,b,c\}\})=\tfrac12.
 \]
-If the rest of the revealed coarse graph has already anchored \(\{a,b\}\) to the blue source component, while \(c\) is the red-root class, this piece joins the two source components with exact conditional probability \(1/2\). The success is the neutral local cycle: the boundary syndrome is unchanged, but the cycle joins the third port to the already blue-anchored pair.
+Take \(a,b\) to be the blue sources and \(c\) to be the red-root class, with the three background classes distinct. Every allowed parity joins \(a\) to \(b\); it also hits \(c\) precisely in the second state. Thus the exact conditional marked connection probability is \(1/2\). The two configurations differ by a cycle-space element, while the successful configuration itself is a sourced path, not an occupied neutral cycle.
 
-The corresponding root-unit affine test on the local cut \(F=\{ac,bc\}=\delta(\{c\})\) is incompatible. If \(x=\eta_{ac}\) and \(y=\eta_{bc}\), the endpoint trace on the three classes is
-\[
-T_F(x,y)=(x,y,x+y).
-\]
-For the fixed affine syndrome \(110\), the attainable cut traces are \(\{000,110\}\), so the root unit \(e_c=001\) is absent. This is a local trace obstruction; the cut is not asserted to be an admissible source-separating bond in every global decomposition. The point is that the full partition kernel detects a physical connection carried by an even cycle, while this particular root-unit trace test does not.
+An admissible root-unit bond recovers exactly the same answer. Use the source-separating cut \(\delta(\{a\})=\{ab,ac\}\), with connected shores \(\{a\}\) and \(\{b,c\}\). Mark \(ab\) at \(b\) and \(ac\) at \(c\), one actual endpoint per crossing edge. The attainable marked traces are \(e_b,e_c\), each with probability \(1/2\), and the root-unit target is \(e_c\).
 
-This is a strict finite example of information lost by reducing a local piece to one marked cut and one root-unit event. It is not a claim about how often this triangle configuration occurs under the critical Ising source law.
+The earlier comparison using \(\delta(\{c\})\) and \(T(x,y)=(x,y,x+y)\) was not a comparison with the proved root-unit family: that cut does not separate \(a,b\), and that map records both endpoints rather than one mark per edge. That comparison is withdrawn. The valid conclusion is that boundary syndrome alone loses connectivity information. Strict gains over a single admissible global bond are instead supplied by the independent diamond example in [within-block composition](within-block-composition.md). No critical occurrence estimate follows from this triangle calculation.
 
 ## 4. Tensor interpretation and a safe compression norm
 
-The coarse boundary law is the normalized affine-code tensor
+The coarse boundary law is represented by the unnormalized affine-code tensor
 \[
 T_{\mathcal C_A}=\sum_{b\in\mathcal C_A}\bigotimes_i e_{b_i}.
 \]
@@ -184,11 +182,13 @@ Let \(\widetilde p(B_0,K)\) be the contraction obtained by replacing every \(K_i
 \]
 The estimate is uniform in the coarse syndrome and hence survives its original uniform average. Thus a tensor-inspired compression is safe for this probability problem if it preserves stochasticity and controls row-wise total-variation error. A price or rank estimate without this normalization is not enough.
 
-For a tree decomposition with adhesion size \(w\), a direct exact dynamic program can pass the pair
+Uniform row total variation is sufficient, not necessary. The [marked-interface estimate](marked-partition-estimate.md), MP10--MP12, gives a more useful one-sided alternative: refine local partitions by forgetting only true connections. If every modified physical piece lies in one fixed source-free box \(Q_\ell\), the source-averaged loss is at most \(C\ell^2A_R^2\mathcal L_R/R\), regardless of the number of local kernels changed inside that box. This relies on the actual original-law probability of a macroscopic current arm, not on a spectral-price inequality.
+
+For an exact elimination scheme, a safe state retains the boundary syndrome, every connectivity class that can still meet an unprocessed piece, and the two distinguished source/root marks. The relevant interface is measured after accounting for all background identifications. A small separator in the physical blue graph need not remain a small interface after background components connect distant pieces. If the scheme has at most \(w\) active parity coordinates and at most \(w\) active connectivity classes at every step, a crude bound, retaining the two marks separately, is \(2^w\operatorname{Bell}(w+2)\) states for the pair
 \[
 (\text{boundary syndrome},\text{connectivity partition})
 \]
-across each separator. There are at most \(2^w\,\mathrm{Bell}(w)\) such states. This is useful at bounded adhesion, but the natural separators of an \(R\)-scale three-dimensional box have size \(O(R^2)\). The open opportunity is to use the Euclidean tensor geometry to compress these boundary states while retaining (4.1), rather than to discard the probability normalization.
+across the effective interface. The bound concerns state storage, not a cost bound for contracting an arbitrary large piece. Forgetting a private class is safe only after all of its possible future incidences have been processed; whether the marked connection has already occurred must be retained. The earlier unqualified \(2^w\operatorname{Bell}(w)\) count omitted the marked state and the possible increase in the interface caused by background wiring.
 
 ## 5. The critical Ising target
 
@@ -199,7 +199,7 @@ A sufficient new estimate would be
 \limsup_{R\to\infty}
 \mathbb E_{\mathrm{src},R}\bigl[p(B_0,K)\bigr]>0
 \]
-along an unbounded exact-critical scale sequence, with the prescribed two-point source normalizers and the already-paid positive Binder comparison fraction unchanged. The triangle calculation shows why the local partition kernels may be stronger than the current root-unit bond family: they retain even cycles that join a background root to a blue-anchored boundary group. It does not show that those cycles have enough source-weighted mass at criticality.
+along an unbounded exact-critical scale sequence, with the prescribed two-point source normalizers and the already-paid positive Binder comparison fraction unchanged. When \(K\) and the background include all remaining relevant factors, this is an exact reformulation of the connection target, not a new estimate. The triangle calculation verifies the need to retain connectivity beyond boundary syndrome; it does not establish a gain over the admissible root-unit family.
 
 The next physical task is to estimate the original-law distribution of local partition kernels on multi-terminal pieces, especially the probability that a neutral cycle joins a root class to a boundary group already attached to the blue source. No such critical estimate is proved here.
 
@@ -226,7 +226,7 @@ K(1111,\pi)=\tfrac12\mathbf1_{\{\pi=\pi_+\}}
              +\tfrac12\mathbf1_{\{\pi=\pi_-\}}.
 \]
 
-Attach an auxiliary \(q\)-valued color to each connected component. The tensor imposing equality of colors within each block of a partition is
+For an integer \(q\ge1\), form the auxiliary raw color-equality embedding of the local partition law. The tensor imposing equality of colors within each block of a partition is
 \[
 P_\pi(q)=\bigotimes_{D\in\pi}\Delta_D(q).
 \]
@@ -244,8 +244,21 @@ Place the four ports at the corners of a square of side \(\ell\). Each summand h
 \boxed{H(\mathsf X_q)\le 2\ell\log_2q+2\ell.}
 \tag{6.2}
 \]
-For binary colors this is \(H(\mathsf X_2)\le4\ell\). The factor \(1/2\) does not change the price; it remains essential in the normalized probability kernel.
+For binary colors this is \(H(\mathsf X_2)\le4\ell\). A center-star construction gives the stronger elementary bound
+\[
+H(\mathsf X_q)\le
+\min\{2\ell\log_2q+2\ell,\;2\sqrt2\,\ell\log_2q\},
+\]
+and hence \(H(\mathsf X_2)\le2\sqrt2\,\ell\). The [price audit](euclidean-price-audit.md), Section 1, verifies the mean-width formula and ordinary-sum inequality against the original paper and proves the center construction. The factor \(1/2\) does not change the price; it remains essential in the normalized partition kernel.
 
-Equation (6.1) is a positive two-channel crossing seed: the four ports are paired in one of two alternating ways. It is structurally analogous to the two alternative factorizations in the paper's shifted-crossing theorem, but it is **not** that theorem's identity. In particular, the shifted-crossing decomposition is algebraic over a field and does not by itself guarantee nonnegative summands or row-stochastic local kernels. A transfer to the Ising probability contraction must preserve positivity and normalization, or pay a row-wise total-variation error as in (4.1).
+Equation (6.1) is a positive mixture of two alternate pairings. It is not the paper's shifted-crossing decomposition of two opposite wires. After coefficient normalization, these two targets have total-variation distance \(1-1/q\), already \(1/2\) for binary colors.
 
-The useful next question is whether a large four-terminal Ising piece admits a positive partition-kernel decomposition whose terms factor across alternate port cuts, with the Euclidean price controlling the required boundary channels and a summable stochastic error. The \(C_4\) calculation supplies the exact finite seed; no such large-piece decomposition or critical source-weighted estimate is proved here.
+Moreover, the raw color array is not the stochastic partition state. Ordinary color sewing weights every newly closed component by \(q\); raw binary color tensors can coincide for two actual parity kernels with different marked connection probabilities. Even component-normalized binary color distributions can coincide while giving different answers after a future physical wiring. The exact realizable examples and the probability-preserving partition join are in [stochastic partition sewing](stochastic-partition-sewing.md).
+
+There is a separate obstruction to turning shifted crossing into a generic positive probability identity. For the normalized two-wire tensor with label sizes \(m,n\), every positive approximation with total-variation error \(\varepsilon\) and alternate-cut ranks \(r_k\) satisfies
+\[
+\sum_k r_k\ge(1-2\varepsilon)_+mn.
+\]
+Thus the paper's asymptotic crossing rank saving cannot survive a universal nonnegative replacement with small error in the fixed color-wire basis. This does not obstruct every partition representation: a deterministic pairing is itself only one partition state. The precise theorem and its scope are in [the price audit](euclidean-price-audit.md).
+
+Finally, a four-odd-port row at four fixed mutually \(R\)-separated physical sites has original source-weighted mass at most \(CA_R^2/R^3\le C/R^2\). Port bundles and adaptive choices must retain their sizes or selection information. Those estimates, together with a valid marked compression bound, are proved in [the marked-interface note](marked-partition-estimate.md). The next task is therefore a distribution-sensitive approximation of actual partition kernels with an original-law error and retained connection mass; the finite \(C_4\) identity and its Euclidean price do not supply it.
