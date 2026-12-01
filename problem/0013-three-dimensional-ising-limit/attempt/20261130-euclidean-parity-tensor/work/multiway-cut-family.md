@@ -22,11 +22,11 @@ For three or more cuts, \(T_{\mathcal A}\) contains higher-order linear dependen
 
 ## 2. The missing Ising estimate
 
-A sufficient next lemma would be a source-scale-uniform bound
+Write \(\mathbb P_R^{\rm src}\) for the original four-source FK law, including its two-point-function bias and original normalizers. A sufficient next lemma would be
 \[
 \boxed{
 \sup_{R\in\mathcal R}
-\mathbb E_{\widehat{\mathbb P}_R}
+\mathbb E_{\mathbb P_R^{\rm src}}
 \left[
 \sum_{\alpha,\gamma}
 \nu_\alpha\nu_\gamma I_{\alpha\gamma}
@@ -37,7 +37,6 @@ A sufficient next lemma would be a source-scale-uniform bound
 \]
 where:
 
-- \(\widehat{\mathbb P}_R\) is exactly the original four-source FK law, including its \(G(a,c)G(b,d)\) bias and the original normalizers;
 - the source profiles, positive near/far ratio, and cut prior are fixed;
 - the cuts remain a positive macroscopic distance from the four source supports;
 - \(\mathcal R\) is an unbounded sequence of exact-critical scales;
@@ -47,15 +46,13 @@ By the existing second-moment identity, (2.1) would give a constant lower bound 
 
 Equation (2.1) is not a new estimate: by (2.2) it is exactly the old denominator \(D\). The research content must be an independent geometric or combinatorial upper bound on the price deficit, or a multiway replacement that controls the relevant higher moments.
 
-## 3. A concrete intermediate target
+## 3. A four-region test
 
-For a family \(\mathcal A\) of candidate cuts, derive an upper bound on the Euclidean price of its relation tensor from the actual embedded FK graph, while retaining all external source labels. Combine that upper bound with the restriction lower bounds (2.3) and the group-relation witnesses (2.4). The desired output is a bound on the number of independent parity channels that can be shared by several geometrically separated cuts.
+For four macroscopic regions, the cycle-space boundary identity gives linear relations among the interface traces: every physical interface edge is counted at both incident regions. This only shows that the joint trace image lies in a corresponding linear subspace. It does **not** show that the image is the full even-parity code. To use Fourier diagonalization, one must first identify an \(m\)-dimensional quotient on which the trace map is onto the even-parity subspace; that surjectivity is an additional rank condition.
 
-The first test case should be four cuts forming the interfaces of a partition into four macroscopic regions. The cycle-space boundary identity gives a linear relation among the four interface traces (each physical interface is counted twice). The resulting even-parity relation tensor is Fourier-equivalent to a four-party diagonal tensor. Its price is
-\[
-W(\operatorname{conv}\{x_1,x_2,x_3,x_4\})\,m
-\]
-for an \(m\)-bit common quotient. Determine whether the FK source graph gives a competing upper bound on this same price that is uniform in \(R\).
+A cleaner finite test is the quotient graph \(C_4\). Its cycle-space tensor is exactly a four-party diagonal tensor, with price equal to the mean width of the four interface sites. The detailed calculation and the comparison with the full FK cycle-space tensor are in [four-region-cycle.md](four-region-cycle.md).
+
+The next target is a source-aware upper price bound for this macroscopic quotient, not an assertion based on overlap of convex hulls. The local parity-network budget currently gives only \(O(R^3)\), while one macroscopic four-way cycle costs \(O(R)\); this leaves room for \(O(R^2)\) independent modes and does not close the problem.
 
 A useful result must preserve the actual affine offsets as well as the linear trace maps. The price is insensitive to offsets, so any final argument must separately prove a source-weighted compatibility estimate or retain the compatibility indicator throughout.
 
@@ -71,7 +68,7 @@ A useful result must preserve the actual affine offsets as well as the linear tr
 
 The Euclidean tensor theory supplies a new exact invariant for the linear part of the cut-routing problem and a way to expose higher-order dependencies among cuts. It has not yet supplied the missing FK average, a bound on the affine compatibility probability, or a positive Binder floor.
 
-The next productive calculation is to derive the four-interface relation tensor and its exact rank/price decomposition for a finite partitioned graph, then seek an FK-graph upper bound on the same price. If the best upper bound is of order \(R^2\) or \(R^3\) while the mean-width lower bound is only order \(R\), this route does not close the required constant-probability estimate and should be stopped or redesigned rather than dressed up as progress.
+The next productive calculation is to bound the price of the actual macroscopic cycle quotient after retaining the source paths. If the best upper bound remains \(O(R^3)\), while a macroscopic shared cycle costs only \(O(R)\), the resulting \(O(R^2)\) rank allowance is too weak. The route must then find a genuinely source-aware compression or stop.
 
 ## Read-only inputs
 
