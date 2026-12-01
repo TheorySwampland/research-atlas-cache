@@ -202,3 +202,50 @@ A sufficient new estimate would be
 along an unbounded exact-critical scale sequence, with the prescribed two-point source normalizers and the already-paid positive Binder comparison fraction unchanged. The triangle calculation shows why the local partition kernels may be stronger than the current root-unit bond family: they retain even cycles that join a background root to a blue-anchored boundary group. It does not show that those cycles have enough source-weighted mass at criticality.
 
 The next physical task is to estimate the original-law distribution of local partition kernels on multi-terminal pieces, especially the probability that a neutral cycle joins a root class to a boundary group already attached to the blue source. No such critical estimate is proved here.
+
+
+## 6. A four-port crossing seed
+
+There is a small local model directly analogous to the alternate-pairing structure in the tensor paper's shifted-crossing theorem. Let \(H=C_4\) have cyclic boundary ports \(1,2,3,4\), and fix boundary syndrome
+\[
+b=(1,1,1,1).
+\]
+The two affine parity configurations are the alternating edge sets
+\[
+\eta_+=\{12,34\},\qquad
+\eta_-=\{23,41\},
+\]
+each with probability \(1/2\). Their connectivity partitions are the two pairings
+\[
+\pi_+=\{\{1,2\},\{3,4\}\},\qquad
+\pi_-=\{\{2,3\},\{4,1\}\}.
+\]
+Thus the local partition kernel is exactly
+\[
+K(1111,\pi)=\tfrac12\mathbf1_{\{\pi=\pi_+\}}
+             +\tfrac12\mathbf1_{\{\pi=\pi_-\}}.
+\]
+
+Attach an auxiliary \(q\)-valued color to each connected component. The tensor imposing equality of colors within each block of a partition is
+\[
+P_\pi(q)=\bigotimes_{D\in\pi}\Delta_D(q).
+\]
+The corresponding positive color tensor is
+\[
+\mathsf X_q
+=\tfrac12\left[
+ E_{12}(q)\otimes E_{34}(q)
+ +E_{23}(q)\otimes E_{41}(q)
+\right].
+\tag{6.1}
+\]
+Place the four ports at the corners of a square of side \(\ell\). Each summand has price \(2\ell\log_2q\), and the shared-bit price of the four sites is \(W(\square)=2\ell\). The ordinary-sum inequality for Euclidean prices therefore gives
+\[
+\boxed{H(\mathsf X_q)\le 2\ell\log_2q+2\ell.}
+\tag{6.2}
+\]
+For binary colors this is \(H(\mathsf X_2)\le4\ell\). The factor \(1/2\) does not change the price; it remains essential in the normalized probability kernel.
+
+Equation (6.1) is a positive two-channel crossing seed: the four ports are paired in one of two alternating ways. It is structurally analogous to the two alternative factorizations in the paper's shifted-crossing theorem, but it is **not** that theorem's identity. In particular, the shifted-crossing decomposition is algebraic over a field and does not by itself guarantee nonnegative summands or row-stochastic local kernels. A transfer to the Ising probability contraction must preserve positivity and normalization, or pay a row-wise total-variation error as in (4.1).
+
+The useful next question is whether a large four-terminal Ising piece admits a positive partition-kernel decomposition whose terms factor across alternate port cuts, with the Euclidean price controlling the required boundary channels and a summable stochastic error. The \(C_4\) calculation supplies the exact finite seed; no such large-piece decomposition or critical source-weighted estimate is proved here.

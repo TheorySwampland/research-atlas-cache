@@ -207,3 +207,10 @@ The three-port triangle example shows information beyond the local root-unit tra
 A tensor-inspired approximation must retain the row-stochastic local kernels. If each kernel is approximated uniformly in row-wise total variation by \(\varepsilon_i\), the global connection probability changes by at most \(\sum_i\varepsilon_i\). A Euclidean price bound without this normalization does not give a probability estimate.
 
 The critical target is now the original-source-weighted expectation of the partition-tensor contraction, or a probability-safe compressed approximation to it. No positive critical lower bound has been obtained.
+
+
+## 9. Four-port crossing seed
+
+For a four-cycle with all four boundary ports odd, the two uniform parity configurations are the two alternating matchings. Their partition kernel is a positive equal mixture of the pairings \(\{12\}|\{34\}\) and \(\{23\}|\{41\}\). After assigning auxiliary colors to connected components, this gives the positive two-channel tensor in [multi-terminal-partition-tensor.md](multi-terminal-partition-tensor.md), with the explicit square-placement bound \(H\le2\ell\log_2q+2\ell\).
+
+This is a local crossing seed, not an application of the paper's shifted-crossing identity. A large-piece transfer still needs a positivity- and normalization-preserving decomposition, or a row-wise total-variation error bound.

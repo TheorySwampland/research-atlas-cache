@@ -192,3 +192,16 @@ The next claimed advance toward non-Gaussianity must be a new source-weighted es
 
 The new two-terminal factorization, diamond and neutral examples, tree-prism survival/capacity calculation, and source-weighted connectivity estimate were checked directly and independently within this continuation. The source-input audit traced CT containment through NMT and TH, distinguishing a Gaussian profile from a Gaussian field. No numerical critical-scaling evidence is used. This is an internal mathematical check, not a claim of external peer review.
 
+
+### Four-port crossing seed
+
+For a four-cycle with boundary syndrome \(1111\), the uniform affine parity has exactly two configurations, the two alternating matchings \(\{12,34\}\) and \(\{23,41\}\), each with probability \(1/2\). After assigning an auxiliary color to each connected component, the local tensor is the positive sum
+\[
+\mathsf X_q=\tfrac12\bigl(E_{12}(q)\otimes E_{34}(q)
++E_{23}(q)\otimes E_{41}(q)\bigr).
+\]
+At square-corner placement of side \(\ell\), the Euclidean sum inequality gives
+\[
+H(\mathsf X_q)\le 2\ell\log_2q+2\ell.
+\]
+This is a positive local two-channel crossing seed, structurally analogous to the shifted-crossing theorem but not its exact identity. The general algebraic crossing decomposition does not automatically preserve nonnegative stochastic kernels. A probability-level transfer must retain normalization or pay a row-wise total-variation error. The full calculation and caveat are in [multi-terminal-partition-tensor.md](../work/multi-terminal-partition-tensor.md).
