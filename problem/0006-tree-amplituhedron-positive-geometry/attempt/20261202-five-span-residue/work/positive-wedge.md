@@ -24,6 +24,15 @@ A minor with one inside column and three exterior columns factors into the posit
 
 To fill a neighborhood, choose a hyperplane \(H\) containing \(W+S_0\) and complementary to \(\ker q\). Lift nearby points of smooth \(T\) through \(q|_H\). Their exterior matrices still have rank two and can be written smoothly as \(a_j(v+\delta_j v')\) with \(a_j>0\) and increasing \(\delta_j\), by near-base coordinates in their two-dimensional column spans. Use the same perturbation with coefficient \(a_j\delta_j^2\). The factors for \(p_1,p_5\) persist, with \(c_1,c_5\) from the varying source and signs by continuity. The map from the \(T\) patch and the two parameters is locally invertible: it is the identity on the patch at \(\tau=\eta=0\), and its transverse Jacobian in the bracket coordinates is invertible. It fills the whole positive wedge in that neighborhood. The integer calculation in [the test](../script/check-wedge.py) checks all source minors and physical brackets at one fixed \(Z\); the preceding analytic argument does not specialize \(Z\).
 
+## The complete reached region on the Schubert ridge
+
+The rank argument also identifies \(\mathcal A\cap T\) as a set, including its nongeneric points:
+\[
+\mathcal A\cap T=q\bigl(\{W\in\operatorname{Gr}_{\ge0}(4,9):
+                           \operatorname{rank} C_{6789}\le2\}\bigr).
+\]
+Indeed both \(r\ge3\) cases have intersection dimension at most one. Conversely \(r\le2\) gives \(\dim(W\cap S_0)\ge2\), and \(q\) is injective on \(S_0\). This is a single closed positive source region. It identifies the full intersection, not yet its status as a single recursive boundary pair of either outer facet. Comparing the actual boundary closures with this full reached set is what would allow the two residues to be matched by uniqueness.
+
 ## Consequence for the residue test
 
-In the complex triple compatibility criterion, set the middle residue to zero. There is only the equality of the two remaining unoriented residues: the outer facets induce opposite orientations on their common real wedge edge. If the two remaining residues are shown to be canonical forms for the *same complete oriented ridge*, uniqueness identifies them up to this sign. Local wedge equality proves the sign, not that global identification. The next test is to identify the complete real ridge and compare the actual residue candidates from both outer facet constructions.
+In the complex triple compatibility criterion, set the middle residue to zero. There is only the equality of the two remaining unoriented residues: the outer facets induce opposite orientations on their common real wedge edge. If the two remaining residues are shown to be canonical forms for the *same complete oriented ridge*, uniqueness identifies them up to this sign. Local wedge equality proves the sign, not that global identification. The next test is to show that the complete reached set is the common recursive boundary pair and compare the actual residue candidates from both outer facet constructions.
