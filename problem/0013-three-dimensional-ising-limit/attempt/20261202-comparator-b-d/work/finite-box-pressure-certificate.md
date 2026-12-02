@@ -28,3 +28,21 @@ There is also a field-by-field scale diagnostic without a guessed prefactor. For
  24\beta_c y(h)<L_*(h)\le\max(1,96\beta_c y(h)).
 \]
 The stopping size measures \(m_c(h)/h\) up to constants, not just lattice correlation length. This gives a finite bound under any certified pressure computation, but the relevant box volume can be of order \(\chi_R^3\), and one size on its own does not certify an infinite subsequence. The crude small-field estimate \(P_L(h_R)\le h_R^2\chi_L/2\) still pays the growth from \(R\) to \(L\) and is not the required nonlinear finite-volume estimate.
+
+## A lower bound that can rule out the test on a candidate sequence
+
+Aizenman–Barsky–Fernández [Theorem 1(iii), equation (1.4)](https://webspace.science.uu.nl/~ferna107/papers/_87_ABF_JSP.pdf#page=4) gives the exact critical nearest-neighbor bound \(m_c(h)\ge c h^{1/3}\) at small positive \(h\). Consequently
+\[
+ \frac{m_c(h_R)}{\sqrt{\chi_R/R^3}}
+ \ge c\lambda^{1/3}\left(\frac{R^{3/2}}{\chi_R}\right)^{2/3},
+ \qquad
+ \frac{L_*(h_R)}{\chi_R}
+ \ge c'\lambda^{-2/3}\left(\frac{R^{3/2}}{\chi_R}\right)^{2/3}.
+\]
+The second bound uses \(P(h_R)\ge h_R m_c(h_R)/2\). In particular a sequence with \(\chi_R=o(R^{3/2})\) cannot certify B by this bulk-field test, and no fixed multiple of \(\chi_R\) passes the pressure test on that sequence. Either conclusion holds even if the sequence admits a nonsummable OS tangent. The check uses the original zero- and positive-field lattice laws, not a counterexample to non-Gaussianity.
+
+A logarithmic exponent of \(3/2\) cannot replace this necessary amplitude bound. Even adding bubble divergence to an exponent-level argument does not recover the amplitude at the level of positive rotationally invariant covariances. For example, in three dimensions consider the positive Yukawa mixture
+\[
+ G(r)=\frac{1}{r}\int_0^1 e^{-tr}\frac{dt}{\sqrt{t\log(e/t)}}.
+\]
+For \(r\to\infty\), \(G(r)\asymp r^{-3/2}/\sqrt{\log r}\): after \(s=tr\), the interval \(1/2\le s\le1\) gives the lower bound, and splitting the upper bound at \(s=\sqrt r\) gives the same order (the second piece is exponentially small). Its mass in a radius-\(R\) ball is \(\asymp R^{3/2}/\sqrt{\log R}\), by integrating \(r^2G(r)\), while the large-distance bubble diverges as \(\int^infty dr/(r\log r)\). This is a covariance example only. It shows that the known slope and the bubble condition do not by themselves select a sequence eligible for the bulk-field or free-box tests.
