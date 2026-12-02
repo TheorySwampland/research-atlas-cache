@@ -1,0 +1,61 @@
+{
+  "status": "pass",
+  "checks": 50,
+  "scope": "Exact generalized-free composite epsilon=:sigma^2:/sqrt(2); selected mixed Laplacian vector, not a bounded full local product map.",
+  "six_field_wick": "a*g**2 + 2*ell*ellb*g + 2*g*h*hb",
+  "leading_defect_norm": "-96*t**(7/2)/(t - 1)**7",
+  "outer_cap_per_eps": "456916232/6561",
+  "rational_tail_L32_per_eps": "38457276044847560824996823478021/214748364800000000000000000000000000000000",
+  "finite_trace_leading_coefficient": {
+    "2": "1/3",
+    "3": "3/5",
+    "4": "57/70",
+    "5": "125/126",
+    "6": "1585/1386",
+    "7": "3283/2574",
+    "8": "35833/25740",
+    "9": "72769/48620",
+    "10": "1470127/923780"
+  },
+  "local_contraction_ratio_leading": {
+    "1": "1/(3*distance**6)",
+    "2": "1/(10*distance**10)",
+    "3": "1/(21*distance**14)",
+    "4": "1/(36*distance**18)",
+    "5": "1/(55*distance**22)",
+    "6": "1/(78*distance**26)"
+  },
+  "finite_Riesz_correction_rank": 2,
+  "samples": [
+    {
+      "delta": "1/2",
+      "r": "1/3",
+      "norm": "0"
+    },
+    {
+      "delta": "1/2",
+      "r": "1/2",
+      "norm": "0"
+    },
+    {
+      "delta": "3/4",
+      "r": "1/3",
+      "norm": "107473340997*sqrt(3)/2621440000000"
+    },
+    {
+      "delta": "3/4",
+      "r": "1/2",
+      "norm": "17279296589*sqrt(3)/8201250000"
+    },
+    {
+      "delta": "1",
+      "r": "1/3",
+      "norm": "267752072619/819200000000"
+    },
+    {
+      "delta": "1",
+      "r": "1/2",
+      "norm": "128506038616/7688671875"
+    }
+  ]
+}

@@ -6,30 +6,29 @@ tensor spectral geometry. The main target is the spin-two primary weight
 seen by mixed identical-pair probes; the crossed odd pair is retained as
 an essential positive control.
 
-**Route.** Control prepared radial states with the correct pairing metric,
-realize primary moments and external shortening by actual four-point
-derivatives, and combine finite positive Gram constraints with explicit
-crossing identities. Use conformal-generator energy shifts to turn an
-outer-radius pair norm into a positive finite-bond completion for the
-external-defect jet.
+**Route.** Keep the tensor cuts and pairing metric explicit. Develop an
+exact free-boson commutator model of the source paper's two crossed cuts,
+and use the realigned even-channel spectrum for physical mixed crossing.
+Control selected external-defect preparations by actual four-point
+derivatives and radial energy tails.
 
-**Status.** The current continuation adds an exact reproducing-kernel
-formula for the full external trace ideal and a level-uniform GFF sewing
-bound. The trace-ideal mass of a radial coherent leg is (O(\delta-1/2))
-at every fixed radius; in GFF the sewing Gram splits into the direct
-Shapovalov pairing and a crossed rank-one evaluation term. Six exact
-symbolic verifiers pass. The interacting connected four-point kernel
-remains uncontrolled, so no Ising exclusion has been computed or
-certified.
+**Status.** The previous unweighted even/odd rank bound is withdrawn:
+realignment changes rank, and an exact Gaussian fixture violates that
+bound with zero tails. The replacement is a norm-sensitive spectral
+witness. A separate bosonic CCR identity has the source paper's correct
+two crossed cuts and exact intermediate energies \(E+h,E-h\). For
+\(\epsilon=:\!\sigma^2\!:/\sqrt2\), the full local trace-leg sewing
+map is unbounded, but the selected mixed Laplacian defect has a uniform
+\(O(\delta-1/2)\) squared norm and a squared-norm tail of the same order.
+The interacting realigned even block remains uncontrolled. All ten
+current exact verifiers were executed successfully; their records are
+generated from the actual runs.
 
-**Conclusion.** The external null ideal is now controlled exactly in the
-free/GFF benchmark: its radial reproducing kernel is (O(\delta-1/2)),
-and the direct/crossed Fock sewing has a cutoff-uniform norm on that
-ideal. The interacting transfer reduces to a sharply defined problem:
-control the connected four-point Gram compressed to the trace ideal.
-Crossing permutes this connected kernel but does not make it positive by
-itself. This is the remaining tensor-inspired step; no interacting
-Ising result is asserted.
+**Conclusion.** The tensor-inspired construction now has an exact free
+two-cut identity, a valid metric-dependent finite crossing witness, and
+a matching-order prepared-defect tail. Neither a raw sum of channel
+ranks nor a bounded full local product is a valid substitute. No new
+Ising exclusion or non-Gaussianity theorem is asserted.
 
 ## Result
 
@@ -86,7 +85,8 @@ Ising result is asserted.
    \widehat\Xi_+
    =\tfrac14[r^2P^2+(D-2\delta)(D-2\delta+1)-J^2]\Psi.
    \]
-   The unitary representation bounds imply
+   For \(1/2\le\delta\le1\) and \(r<1\), the unitary representation
+   bounds imply
    \[
    \|\widehat\Xi_+\|^2\le\int p_{\rm def}(E)\,d\mu_\Psi(E),\quad
    p_{\rm def}(E)=\frac{256E^4+1408E^3+2928E^2+2704E+955}{128}.
@@ -98,7 +98,7 @@ Ising result is asserted.
    This removes the need for a separate bounded bilocal multiplication
    map for a finite norm/tail certificate, but does not give an
    O(delta-1/2) estimate.
-7. **Exact null-ideal kernel and GFF sewing.** The radial scalar-module
+7. **Exact trace kernel and fixed-leg GFF sewing.** The radial scalar-module
    kernel decomposes into harmonic and trace towers. Its trace-ideal
    diagonal is
    \[
@@ -110,29 +110,59 @@ Ising result is asserted.
    K_{\mathcal N,\delta}(t)
    \le2\varepsilon\frac{t-\log(1-t)}{(1-t)^2}.
    \]
-   At the crossing frame this is at most
-   \((3+\sqrt2)\varepsilon/4\). In GFF the two-particle sewing Gram is
-   exactly direct Shapovalov plus crossed rank-one evaluation, giving a
-   cutoff-uniform sewing bound on the external null ideal. The interacting
-   connected four-point term is the remaining obstruction. See
+   This estimate assumes \(0\le\varepsilon\le1/2\) and controls the
+   trace projection of a specified coherent vector, summed over all
+   levels. At the crossing frame it is at most
+   \((3+\sqrt2)\varepsilon/4\). With the second fundamental leg fixed,
+   the GFF two-particle Gram is direct pairing plus a rank-one term.
+   The bound is uniform in the first leg's cutoff. Generic trace and
+   harmonic spaces are not conformal submodules. See
    [external-null-ladder.md](work/external-null-ladder.md).
-8. **Mixed identity-pairing factorization.** The exact
-   \(\sigma\sigma|\epsilon\epsilon\) identity exchange is
-   \(S_\sigma\otimes S_\epsilon\), while the crossed
-   \(\sigma\epsilon|\sigma\epsilon\) channel has no identity. After
-   finite external descendant insertion,
+8. **Corrected mixed identity and spectral witness.** With the actual
+   transported external pair metrics, the exact equation is
    \[
    S_\sigma\otimes S_\epsilon
-   =F_{\rm odd}-F_{\rm even}^{\rm off},
+   =G_{\rm odd}-\mathcal R(E_{\rm even}),
    \]
-   with the odd term positive and the even mixed term an off-diagonal
-   block of the full positive \(2\times2\) even OPE factorization.
-   Restricting the \(\sigma\) leg to its trace ideal gives a central
-   matrix whose finite-cutoff singular values are \(O(\Delta_\sigma-1/2)\).
-   A conditional finite-rank bound follows once both OPE tails are below
-   that least singular value. See
+   where \(\mathcal R\) changes the even matrix cut. In whitened
+   coordinates, with tail error at most \(\eta<1\),
+   \[
+   (d-r_o)(1-\eta)^2
+   \le\|[-\operatorname{Herm}\mathcal R(E_K)]_+\|_F^2
+   \le\sum_i\lambda_i(A)\lambda_i(B).
+   \]
+   The last budget uses the full positive even block. A four-mode
+   Gaussian fixture has ranks \(d=40,r_o=24,r_e=10\), disproving the
+   earlier unweighted bound. The negative-spectrum witness certifies
+   \(r_o\ge23\). See
    [mixed-identity-crossing.md](work/mixed-identity-crossing.md).
-9. **Earlier construction retained.** The sharp compensated Gaussian
+9. **Exact bosonic crossing with shifted energy.** Free oscillator CCR
+   gives \(I=G_+-\Gamma(G_-)\), with positive native Grams in two
+   crossed cuts. A mode shell of energy \(h\) acting on
+   external Fock states below \(E\) factors exactly through
+   \(W_{E+h}\) and \(W_{E-h}\); there is no tail. The creation output
+   must be retained before compressing operators. For fixed chaos,
+   one-leg mode damping gives bounded multiplication precisely when
+   its weights are Hilbert–Schmidt. At damping parameter
+   \(r_*=\sqrt2-1\), an explicit squared-norm bound is below \(9/4\).
+   This is a mode-algebra statement, with the spacetime transport still
+   separate. See [bosonic-crossing.md](work/bosonic-crossing.md).
+10. **Composite GFF metric and mixed defect.** For
+    \(\epsilon=:\!\sigma^2\!:/\sqrt2\), a fixed finite trace-leg Gram
+    has a positive rank-two correction of relative order
+    \(\varepsilon=\delta-1/2\). Its local contraction grows with cutoff,
+    so the full trace-leg map is unbounded. The specified antipodal
+    Laplacian vector nevertheless satisfies, for \(1/2\le\delta\le1\),
+    \[
+    \|\Xi_{\sigma\epsilon}(1/\sqrt2)\|^2<69642\varepsilon,
+    \qquad
+    \|(1-P_{\le32})\Xi_{\sigma\epsilon}(r_*)\|^2
+    <1.8\times10^{-10}\varepsilon.
+    \]
+    The odd primary at \(\Delta=3\delta+2\) is retained, while a
+    quantitative bound controls higher spin-two prepared weight. See
+    [composite-sewing.md](work/composite-sewing.md).
+11. **Earlier construction retained.** The sharp compensated Gaussian
    sewing domain, global tree threshold, finite-bond bound, correct
    primary Ward composition, exact Wick residue separation and the
    original tensor-paper source audit remain in their detailed notes.
@@ -140,6 +170,8 @@ Ising result is asserted.
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Bosonic CCR, exact shifted energy and fixed-chaos damping](work/bosonic-crossing.md).
+* [Composite mixed Gram, local obstruction and matching-order tail](work/composite-sewing.md).
 * [Conformal-algebra defect norm and shifted tail](work/conformal-descendant-bound.md).
 * [Exact trace-ideal kernel and GFF sewing](work/external-null-ladder.md).
 * [Mixed central identity-pairing factorization](work/mixed-identity-crossing.md).
@@ -160,7 +192,7 @@ Ising result is asserted.
 
 ## Reproduction
 
-Run from this attempt directory. The seven current verifiers use SymPy
+Run from this attempt directory. The ten current verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -171,6 +203,9 @@ uv run --no-project python script/verify_radial_tail.py
 uv run --no-project python script/verify_conformal_descendant_bound.py
 uv run --no-project python script/verify_external_null_ladder.py
 uv run --no-project python script/verify_mixed_identity_pairing.py
+uv run --no-project python script/verify_crossing_realignment.py
+uv run --no-project python script/verify_bosonic_crossing.py
+uv run --no-project python script/verify_composite_sewing.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
@@ -181,7 +216,10 @@ Recorded exact results are
 and [radial-tail-verification.json](output/radial-tail-verification.json),
 plus [conformal-descendant-verification.json](output/conformal-descendant-verification.json)
 and [external-null-ladder-verification.json](output/external-null-ladder-verification.json)
-and [mixed-identity-pairing-verification.json](output/mixed-identity-pairing-verification.json).
+and [mixed-identity-pairing-verification.json](output/mixed-identity-pairing-verification.json),
+plus [crossing-realignment-verification.json](output/crossing-realignment-verification.json),
+[bosonic-crossing-verification.json](output/bosonic-crossing-verification.json),
+and [composite-sewing-verification.json](output/composite-sewing-verification.json).
 The analytic proofs, including inequalities that do not require symbolic
 computation, are in the linked notes.
 
@@ -210,10 +248,15 @@ Their records are [sewing-verification.json](output/sewing-verification.json),
 * The exact exclusion concerns the weight visible in the free
   `phi x phi` pair. It does not remove the crossed odd primary or every
   primary visible only in `epsilon x epsilon`.
-* The exact (O(\delta-1/2)) trace-ideal kernel and the cutoff-uniform
-  sewing estimate are established only for the free/GFF Fock map. The
-  interacting connected four-point kernel is not separately positive;
-  a crossing-controlled bound on its null-ideal compression remains open.
+* The \(O(\delta-1/2)\) kernel estimate is for a specified coherent
+  trace projection, not every unit trace vector. The fixed-leg
+  fundamental sewing bound does not extend to the full local composite
+  map. The interacting connected kernel is not separately positive.
+* The unweighted mixed even/odd rank bound is withdrawn. Its replacement
+  retains realignment, negative spectrum, external metric and tails.
+* The bosonic identity is exact free oscillator algebra. Its shell size
+  and state-count exponent do not establish the source paper's
+  asymptotic Euclidean-price theorem for three-dimensional CFTs.
 * The conformal-algebra estimate controls a finite defect norm/tail from
   the ordinary pair norm under g>sqrt(2)*delta; it remains conditional.
 * The conditional norm cap assumes a channel gap \(g>\sqrt2\delta\).

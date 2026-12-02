@@ -53,6 +53,12 @@ def gegenbauer_legendre_coeff(j, k, d):
 def main():
     checks = 0
 
+    # The trace sector is not a conformal submodule above the free bound.
+    for mu in range(3):
+        assert sp.simplify(K(mu, r2, delta)
+                           -4*(delta-sp.Rational(1, 2))*coords[mu]) == 0
+        checks += 1
+
     # Exact scalar-module trace ladder.
     for j in range(5):
         H = sp.expand((coords[0]+I*coords[1])**j / sp.sqrt(2)**j)
@@ -140,7 +146,7 @@ def main():
     simple_bound = sp.simplify(
         2*tstar*(2-tstar)/(1-tstar)**3
     )
-    assert simple_bound == (3+sp.sqrt(2))/4
+    assert sp.simplify(simple_bound-(3+sp.sqrt(2))/4) == 0
     checks += 1
 
     # Direct coordinate verification of the one-particle Laplacian norm
@@ -200,8 +206,10 @@ def main():
         "free_P2_norm": str(free_trace),
         "gff_delta_3_4_P2_norm": str(gff_trace),
         "scope": (
-            "uniform free/GFF null-ideal sewing only; the interacting "
-            "connected four-point kernel is not bounded by this argument"
+            "fixed fundamental second leg after vacuum subtraction; "
+            "the O(eps) kernel bounds a specified coherent projection, "
+            "not all unit vectors in the trace sector. Composite local "
+            "sewing and interacting connected kernels require separate bounds."
         ),
     }
     print(json.dumps(result, indent=2))

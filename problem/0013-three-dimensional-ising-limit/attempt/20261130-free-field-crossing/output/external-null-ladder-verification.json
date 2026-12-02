@@ -1,7 +1,7 @@
 {
   "status": "pass",
   "arithmetic": "exact SymPy polynomial, Pochhammer and algebraic identities",
-  "checks": 115,
+  "checks": 118,
   "verified_trace_ladder": "j=0,...,4; k=0,...,3",
   "verified_Gegenbauer_Legendre": "degree N <= 8",
   "trace_kernel": "(1-t)**(-2*delta) - hyper([delta,1],[1/2],t)",
@@ -10,5 +10,5 @@
   "GFF_sewing": "||B(f tensor k)||^2 = ||f||^2||k||^2 + |<f,k>|^2; null-ideal bound = (1-r^2)^(-2delta)+K_N(r^2)",
   "free_P2_norm": "0",
   "gff_delta_3_4_P2_norm": "9/2",
-  "scope": "uniform free/GFF null-ideal sewing only; the interacting connected four-point kernel is not bounded by this argument"
+  "scope": "fixed fundamental second leg after vacuum subtraction; the O(eps) kernel bounds a specified coherent projection, not all unit vectors in the trace sector. Composite local sewing and interacting connected kernels require separate bounds."
 }

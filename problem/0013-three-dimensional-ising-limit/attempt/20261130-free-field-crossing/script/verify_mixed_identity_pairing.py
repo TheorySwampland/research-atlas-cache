@@ -59,13 +59,18 @@ def main():
             checks += 1
 
     level_two = sp.simplify(trace_norm(delta, 0, 1))
-    assert level_two == 12*delta*(2*delta-1)
+    assert sp.simplify(level_two-12*delta*(2*delta-1)) == 0
     checks += 1
 
     for ncut in range(0, 8):
         for mcut in range(0, 5):
             rank = trace_dim_formula(ncut)*sp.binomial(mcut+3, 3)
-            assert rank >= 0
+            direct_even_dimension = sum(
+                (2*jv+1)
+                for level in range(mcut+1)
+                for jv in range(level % 2, level+1, 2)
+            )
+            assert rank == direct_trace_dim(ncut)*direct_even_dimension
             checks += 1
 
     result = {
@@ -79,9 +84,10 @@ def main():
             "dim(N_sigma through N)*binomial(M+3,3)"
         ),
         "scope": (
-            "finite external Shapovalov pairing only; the OPE tail "
-            "condition needed for a finite-rank crossing conclusion "
-            "remains unproved"
+            "finite external Shapovalov pairing only; this script does "
+            "not verify a crossing rank-sum bound. That earlier claim "
+            "was invalid because the even and odd matrix cuts differ. "
+            "See verify_crossing_realignment.py for the corrected witness."
         ),
     }
     print(json.dumps(result, indent=2))

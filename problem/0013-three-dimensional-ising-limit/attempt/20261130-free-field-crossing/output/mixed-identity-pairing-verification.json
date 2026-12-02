@@ -14,7 +14,29 @@
     "8": 84,
     "9": 120
   },
-  "level_two_norm": "12*(eps + 1/2)*(2*eps)",
+  "leading_trace_norms": {
+    "j=0,k=1": "12",
+    "j=0,k=2": "1440",
+    "j=0,k=3": "1209600",
+    "j=0,k=4": "3657830400",
+    "j=1,k=1": "60",
+    "j=1,k=2": "16800",
+    "j=1,k=3": "25401600",
+    "j=1,k=4": "120708403200",
+    "j=2,k=1": "840",
+    "j=2,k=2": "423360",
+    "j=2,k=3": "1005903360",
+    "j=2,k=4": "6904520663040",
+    "j=3,k=1": "22680",
+    "j=3,k=2": "17962560",
+    "j=3,k=3": "61647505920",
+    "j=3,k=4": "577020655411200",
+    "j=4,k=1": "997920",
+    "j=4,k=2": "1141620480",
+    "j=4,k=3": "5342783846400",
+    "j=4,k=4": "65395674279936000"
+  },
+  "level_two_norm": "12*eps*(2*eps + 1)",
   "central_pairing_rank": "dim(N_sigma through N)*binomial(M+3,3)",
-  "scope": "finite external Shapovalov pairing only; the OPE tail condition needed for a finite-rank crossing conclusion remains unproved"
+  "scope": "finite external Shapovalov pairing only; this script does not verify a crossing rank-sum bound. That earlier claim was invalid because the even and odd matrix cuts differ. See verify_crossing_realignment.py for the corrected witness."
 }

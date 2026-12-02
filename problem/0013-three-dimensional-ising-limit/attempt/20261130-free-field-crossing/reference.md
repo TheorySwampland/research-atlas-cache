@@ -31,6 +31,23 @@
 
 ## Primary source
 
+The continuation on 2 December 2026 starts from
+`6ffda95f91f4458f7bcd9827c4ee906319555e9f` in the same attempt.
+It corrects that commit's mixed rank inference: the even and odd
+factorizations use different matrix cuts. The trace-metric formulas
+remain, but the unweighted rank sum is withdrawn. A failing structural
+SymPy equality and its incorrectly reported success are corrected,
+and output records are regenerated from actual executions. No file in
+another attempt is changed.
+
+The new worked results are the realignment/negative-spectrum witness,
+the exact Gaussian counterfixture, the bosonic CCR construction with
+energy shifts, the fixed-chaos Hilbert–Schmidt damping criterion, and
+the composite GFF selected-defect tail. The source appendix was
+re-read at the pinned commit below to check the two factorization cuts;
+the CCR construction is derived here as a free oscillator benchmark,
+not attributed to the paper as a three-dimensional CFT theorem.
+
 1. OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*,
    24 November 2026. Inspected at commit
    `3344da59991ed94f9ba711217b29c1d760badfa6`:
@@ -126,8 +143,18 @@ explicit and independently checkable. No assumption from the original
 tensor paper is silently imported as a three-dimensional CFT theorem.
 
 The norm-capped relaxation and its primary bound assume a declared
-channel support condition. The near-free estimate additionally requires
-a uniform bilocal preparation bound or a directly certified four-point
-defect norm. The generalized-free formula is a control, not a bound on
-unknown interacting data. No interacting Ising optimization or new
-Ising exclusion is asserted.
+channel support condition. The polynomial conformal-defect estimate
+also assumes \(1/2\le\delta\le1\). The trace-kernel estimate concerns a
+specified coherent projection; its projection operator is not small.
+At generic dimension the trace and harmonic sectors are not conformal
+submodules.
+
+For the composite GFF, the full local trace-leg multiplication map is
+unbounded, although a specified mixed Laplacian vector has an explicit
+\(O(\delta-1/2)\) squared norm and a squared-norm tail of the same order.
+The corresponding
+interacting defect or realigned-even-block estimate remains an input.
+The generalized-free result is a control, not a bound on unknown Ising
+data. The fixed-chaos mode damping theorem is separate from a local
+spacetime preparation, and whitening retains its inverse-metric cost.
+No interacting Ising optimization or new Ising exclusion is asserted.
