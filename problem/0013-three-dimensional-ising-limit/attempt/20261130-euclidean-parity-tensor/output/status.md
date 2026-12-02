@@ -1,8 +1,97 @@
 # Status
 
-**State:** open. The latest result is a continuous marked Shannon information deficit, with an exact source-joining formula, a paid local compression error, and a sharp bound for removing a source-record reveal. It retains the critical current law, fixed endpoint profiles, original two-point normalizers, and fixed-scale free-volume order. No positive critical connection floor or non-Gaussianity is proved.
+**State:** open. The latest continuation proves a global original-critical-law marked-error estimate for independent native-edge thinning. It also gives an exact neutral-relay reduction, relative completion-thinning stability, and a legitimate backbone-domain source–vacuum transfer. The new quantitative result controls approximation error; the positive source-joining floor and non-Gaussianity remain unproved.
 
 ## Latest result
+
+### A quadratic global error under the original critical law
+
+Retain the independent full-current completion, the complete exterior, and the two certain source-pair relations. Delete each eligible native physical edge in a fixed source-free window \(W_R\) with fresh independent probability \(\varepsilon\), using one deletion bit when both colors occupy the same edge. Logical restoration of the source pairs keeps the final terminal partition below the original partition and retains every physical source position.
+
+A pair-respecting cut has an even number of edges in each native color. After contracting all certainly retained edges for connectivity, every nonempty editable cut has at least two distinct physical edges. Two edge-disjoint marked paths therefore give
+\[
+E(J-J^D\mid\mathcal F)
+\le\mathbf1_J\min\{1,\varepsilon^2M^2/4\},
+\]
+where \(M\) counts editable native edges in the original joining component.
+
+The original full-current pair envelope bounds its coefficient:
+\[
+E_{\rm src}[\mathbf1_J M^2]
+\le C\sum_{x,y\in W_R}P_{\rm src}(x\leftrightarrow y)
+\le CR^3A_R^2\mathcal L_R.
+\]
+After fixed-\(R\) free exhaustion, on the inherited SQ scales,
+\[
+\boxed{\delta_R(\varepsilon)
+\le\min\{1,C\varepsilon^2R^3A_R^2\mathcal L_R\}
+\le\min\{1,C'\varepsilon^2R^4\}.}
+\]
+The last inequality uses the already-paid infrared bound \(A_R^2\le CR\). No bounded-height branch is assumed. The quadratic independence concerns only the added deletion bits, not two arms sampled from the critical current law.
+
+### A growing number of real edits with vanishing marked loss
+
+Condition on the native parity outside a deterministic family of vertex-disjoint plaquettes. Their remaining affine cycle states are independent, and a designated edge has occupancy at least \(t_c^4/(1+t_c^4)\). Including the independent completion-off and deletion bits gives, for the explicit choice
+\[
+\varepsilon_R=(R^2\log R)^{-1},
+\]
+the original-law bounds
+\[
+\delta_R\le C/\log^2R,\qquad
+P_{\rm src}(N_{\rm del}<cR/\log R)
+\le e^{-c'R/\log R}.
+\]
+The marked Shannon deficit obeys
+\[
+\boxed{
+0\le\frac{\mathcal D_R-\mathcal D_R^D}{R}
+=O\!\left(\frac{\log\log R}{\log^2R}\right).
+}
+\]
+Here the thinned deficit is a fixed-scale finite-volume liminf. The procedure retains the original source normalization and does not need whole-component convergence. The actual deletions have vanishing density; their count does not by itself imply tensor compression or positive retained joining.
+
+The same note gives the exact leading coefficient
+\(F_G(\varepsilon)=N_2(G;r,s)\varepsilon^2+O(m^3\varepsilon^3)\).
+A long two-arc cycle shows why a fixed deletion density is not controlled by parity alone. The full proof is in [global-marked-compression.md](../work/global-marked-compression.md).
+
+### Neutral relays and completion thinning
+
+Conditioning on the entire native union leaves independent completion edges between its components, with physical multiplicity retained as
+\(r_{CD}(s)=1-(1-s)^{m_{CD}}\).
+The direct edge and all one-component relays have the exact normalized kernel
+\[
+q_2=1-(1-r_{AB})\prod_{C\ne A,B}(1-r_{AC}r_{CB}).
+\]
+This dominates the earlier direct-contact certificate and includes arbitrarily long paths inside neutral native components, while retaining the actual completion cost.
+
+For the event \(q_L\) using at most \(L\) completion edges,
+\[
+q_L(\alpha(1-\varepsilon_c))
+\ge(1-\varepsilon_c)^Lq_L(\alpha),
+\qquad j(uv)\ge j(u)j(v).
+\]
+The corresponding relative deficit bound survives native averaging and composes with the quadratic native error. Completion-only bridges have genuine first-order loss; an exact pivotal integral records it. A fixed catalogue of \(M_R\) macroscopic relay templates has original mass at most \(C\alpha^2M_RA_R^2/R^3\); random component-adapted relays retain their actual selection law.
+
+The kernel, source-weighted score moment bound, combined thinning theorem, and catalogue payment are in [completion-quotient.md](../work/completion-quotient.md). The required positive critical relay score remains unestimated.
+
+### A residual vacuum from the actual blue current
+
+The actual blue backbone reveal leaves a sourceless residual current on \(H_\gamma=\Gamma\setminus\bar\gamma\). It gives the exact sufficient attachment probability
+\[
+m_\gamma(x)=
+\frac{G_{H_\gamma}(a,x)G_\Gamma(x,c)}{G_\Gamma(a,c)}
+\]
+and the deletion-gap certificate
+\[
+p_\gamma\ge1-G_{H_\gamma}(a,c)/G_\Gamma(a,c).
+\]
+A second mixed-domain switching supplies a joint-attachment upper kernel; its neutral term is retained in the resulting mass/energy lower certificate. The original source normalizers cancel before endpoint summation, and fixed-\(R\) limsup passage preserves every backbone weight.
+
+This provides a legitimate source-plus-vacuum transfer without adding a new current. The remaining domain correlation cannot be replaced by a whole-space correlation in a lower bound. The precise construction and unestimated domain-mass target are in [backbone-domain-transfer.md](../work/backbone-domain-transfer.md).
+
+## Previous result: marked information deficit
+
+
 
 ### A geometric deficit that retains the joining amplitude
 
@@ -314,11 +403,13 @@ The detailed factorization, partition kernel, triangle calculation, total-variat
 
 ## Next step
 
-Construct an original-law stochastic partition reduction whose retained marked Shannon deficit has an order-\(R\) lower bound. Pay its physical refinement error through the entropy modulus above, and any conditional revelation through the sharp nonlinear conversion. The small-box theorem allows sparse physical modifications but does not license deleting an entire macroscopic tiling. Large random port bundles retain their original law, and all adaptive locations retain their paid loss. The earlier two-terminal composition and compatible closed-cut estimate remain available for constructing a sufficient certificate.
+Estimate a positive original-law source certificate using the new concrete reductions: either the saturated neutral-relay score, or the actual blue-backbone deletion gap and mixed-domain attachment mass. The global native thinning theorem now supplies a paid approximation error across a macroscopic window; bounded completion distance supplies a separate relative stability bound. Any retained deficit still needs its own lower estimate, and any source reveal retains the sharp nonlinear conversion. Fixed-density removal, a small deterministic relay catalogue, and unpriced adaptive choices are not justified by these results.
 
 The next claimed advance toward non-Gaussianity must be a new source-weighted estimate for those actual families. The finite identities and examples above are tools and route tests; they are not that estimate.
 
 ## Verification
+
+The latest native cut-parity theorem, critical pair-envelope summation, conditional plaquette concentration, exact two-edge-cut coefficient, and finite-volume Shannon passage were independently cross-checked. The completion quotient, original-law relay moments, relative thinning, information inequality, and combined error bound were also checked. The backbone factorization and mixed-domain switching were verified against arXiv:2510.23423v2, Definition 5.6, Lemma 5.7, and Eq. (5.10); the new attachment second moment and source-normalizer cancellation received separate review. No new numerical experiment was used.
 
 The new Shannon cut identity, positive-gap geometry, compression continuity, reveal chain rule, sharp nonlinear conversion, and max-information cut theorem were independently cross-checked. The mean-width primary source and the original compact source-profile/Wick formulas were reread at their pinned commits. The rooted application was checked for target overlap, FK dependence, retained source normalization, and fixed-scale free exhaustion. The high-color note now distinguishes a sharp local condition number from an unproved necessary precision for all fixed-tolerance recovery problems. These are proof audits; no new numerical experiment was needed.
 

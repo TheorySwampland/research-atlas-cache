@@ -2,13 +2,94 @@
 
 **Target.** The non-Gaussian component of problem 0013 for the zero-field nearest-neighbor critical Ising model on \(\mathbb Z^3\). The full scaling-limit, OS, and conformal clauses remain outside the result of this attempt.
 
-**Route.** Keep the original source-weighted partition law and its marked connection event. Compare the Shannon information width of the four source colors with the two certain source wires. On the existing crossed source sector, their difference is a positive geometric factor times the actual connection information. Control physical approximation errors and the information added by a legitimate reveal before using conditional tensor kernels.
+**Route.** Use normalized source partition kernels with an explicit marked Shannon deficit. Preserve the original source-pair relations, and control stochastic simplification of the actual native and completion support separately. Use the original blue backbone to expose a legitimate sourceless residual on its explored-edge complement when mixed-domain switching is needed.
 
-**Status.** An exact marked-deficit identity and two quantitative passage theorems are proved. The deficit is \(\Delta=g\,j(p)\), where \(g\asymp R\) throughout the prescribed endpoint prior and \(j(p)=1-h_2((1-p)/2)\asymp p^2\). The existing original-law marked compression estimate yields an entropy-modulus error bound for this deficit. Revealed conditional certificates pass to the unrevealed deficit by a sharp nonlinear inequality. The earlier max-information width has been audited: its full four-terminal version contains the source-wire baseline and has a rare-atom instability, and its network cut bound has only the upper-bound direction. No positive critical deficit has been estimated.
+**Status.** A new original-critical-law global approximation bound is proved:
+\[
+\delta_R(\varepsilon)
+\le C\varepsilon^2R^3A_R^2\mathcal L_R
+\le C'\varepsilon^2R^4.
+\]
+For \(\varepsilon_R=(R^2\log R)^{-1}\), the procedure removes at least order \(R/\log R\) actual native physical edges with probability tending to one, while its original source-weighted marked loss is at most \(C/\log^2R\). The normalized Shannon deficit changes by \(O(\log\log R/\log^2R)\). Exact neutral-relay kernels, relative completion-thinning bounds, and a backbone-domain attachment certificate are also proved. The critical positive joining lower bound remains unestimated.
 
-**Conclusion.** The tensor-inspired route now has a continuous amplitude-sensitive geometric observable, a paid local approximation error, and an explicit removal-of-reveal bound. These results preserve a connection lower bound if one is supplied; they do not produce that lower bound. No non-Gaussian subsequence is proved.
+**Conclusion.** The tensor-inspired approximation now has a paid error bound for edits spread over a whole three-dimensional macroscopic window. The result controls preservation of a possible nonzero deficit; it has not produced a positive retained deficit or a non-Gaussian subsequence.
 
-## Latest continuation: a marked information deficit
+## Latest continuation: global native-edge compression
+
+Keep the exact support coupling
+\[
+H=\eta_r\cup\eta_b\cup\zeta,\qquad
+\zeta\sim\operatorname{Ber}(\tanh^2\beta_c),
+\]
+and thin the physical native-union edges in a fixed source-free window independently, retaining every completion edge and the exterior. Restore the two known source-pair relations in the final partition readout. This is a certificate for the original graph; it need not coincide with literal connectivity of the thinned physical support. All four spatial positions and their wire costs remain.
+
+Every cut respecting both source pairs has an even number of occupied edges in each native color. After contracting the certainly retained edges for connectivity, a nonempty cut therefore has at least two distinct editable physical edges. On original joining, there are two paths with disjoint deletion variables. If their total editable length is at most \(M\), the conditional marked loss is bounded by \(\varepsilon^2M^2/4\).
+
+The original full-current envelope pays this random coefficient:
+\[
+E_{\rm src}[\mathbf1_J M^2]
+\le C\sum_{x,y\in W_R}P_{\rm src}(x\leftrightarrow y)
+\le C R^3A_R^2\mathcal L_R.
+\]
+This gives the displayed global bound, with the exact critical coupling and all endpoint normalizers retained. It uses independence only for fresh deletion bits; the two current paths are not assumed independent.
+
+A conditional plaquette argument also pays the number of real edits. With
+\(\varepsilon_R=(R^2\log R)^{-1}\),
+\[
+\boxed{
+\delta_R\le C/\log^2R,\qquad
+P_{\rm src}(N_{\rm del}<cR/\log R)
+\le e^{-c'R/\log R}.
+}
+\]
+The Shannon-deficit continuity theorem then yields
+\[
+\boxed{
+0\le\frac{\mathcal D_R-\mathcal D_R^D}{R}
+=O\!\left(\frac{\log\log R}{\log^2R}\right).
+}
+\]
+The fixed-\(R\) thinned deficit uses a liminf; no convergence of complete refined components is assumed. The thinning density vanishes, and no tensor-rank saving or positive retained deficit is inferred from the deletion count. See [global-marked-compression.md](work/global-marked-compression.md) for the proof, exact two-edge-cut sensitivity, and the long-cycle limitation.
+
+## Completion relays have a separate, explicit cost
+
+Conditional on the entire native union, contract its actual components. If \(m_{CD}\) physical edges join two different components, their completion connection has probability
+\[
+r_{CD}(s)=1-(1-s)^{m_{CD}},
+\]
+with independent quotient-edge variables. The exact direct-plus-one-component relay certificate is
+\[
+q_2(s)=1-(1-r_{AB}(s))
+\prod_{C\ne A,B}(1-r_{AC}(s)r_{CB}(s)),
+\]
+with value one when the native source components already coincide. Parallel physical contacts are saturated before relay branches are combined, so shared-edge dependencies are retained.
+
+For routes requiring at most \(L\) completion edges,
+\[
+q_L(\alpha(1-\varepsilon_c))
+\ge(1-\varepsilon_c)^Lq_L(\alpha),
+\qquad \alpha=\tanh^2\beta_c.
+\]
+The inequality \(j(uv)\ge j(u)j(v)\) gives a relative Shannon-deficit bound, both conditionally and after the original native average. It composes with the global native error above. Completion alone can have a linear thinning loss through a single bridge, so the native quadratic estimate is not applied to completion edges. The exact kernel, source-weighted score bound, combined approximation inequality, and paid fixed-relay catalogue are in [completion-quotient.md](work/completion-quotient.md). Their positive critical relay mass remains unproved.
+
+## The blue backbone supplies a legitimate residual vacuum
+
+Reveal the actual blue native backbone \(\gamma\), together with its explored-edge set \(\bar\gamma\), and retain
+\(H_\gamma=\Gamma\setminus\bar\gamma\).
+The residual blue current is sourceless on this domain, while the red current retains its original source law. Mixed-domain switching therefore gives, for a backbone site \(x\),
+\[
+m_\gamma(x)=
+\frac{G_{H_\gamma}(a,x)G_\Gamma(x,c)}
+     {G_\Gamma(a,c)}.
+\]
+This is a sufficient physical attachment probability using the two original currents. There is also a deletion-gap lower certificate
+\[
+p_\gamma\ge
+1-\frac{G_{H_\gamma}(a,c)}{G_\Gamma(a,c)}.
+\]
+A second switching yields a joint-attachment upper kernel and a normalized second-moment certificate. The original endpoint factors cancel explicitly before summation; the domain factor \(G_{H_\gamma}\) remains. This removes the earlier need to add a fresh vacuum current, while retaining the price of the explored domain. See [backbone-domain-transfer.md](work/backbone-domain-transfer.md). No lower bound for its original source-weighted domain mass or deletion gap is yet available.
+
+## Previous continuation: a marked information deficit
 
 At fixed endpoints write
 \[
@@ -208,6 +289,9 @@ Here the expectation includes the original source bias and, when used, the origi
 
 ## Reading map
 
+* [Global native-edge thinning and its original critical-law error](work/global-marked-compression.md).
+* [Neutral completion relays and relative thinning stability](work/completion-quotient.md).
+* [Actual blue-backbone residual and mixed-domain source transfer](work/backbone-domain-transfer.md).
 * [Marked Shannon deficit, source geometry, and paid compression continuity](work/marked-information-deficit.md).
 * [Source disclosure cost and sharp removal-of-reveal bound](work/source-reveal-information.md).
 * [Two-anchor max-information width and the limits of its network cut bound](work/probabilistic-euclidean-price.md).
