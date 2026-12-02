@@ -570,9 +570,43 @@ external trace ideal, or a finite crossing-cone obstruction to such a
 bound. This is the precise remaining tensor-inspired sewing problem;
 the GFF estimate is not being promoted to an Ising theorem.
 
+## Mixed crossing supplies a central identity pairing
+
+The \(\sigma\sigma|\epsilon\epsilon\) OPE channel contains the identity,
+whereas the crossed \(\sigma\epsilon|\sigma\epsilon\) channel has no
+identity because \(\langle\sigma\epsilon\rangle=0\). Applying finite
+external descendant probes turns that identity term into the tensor
+product \(S_\sigma\otimes S_\epsilon\) of Shapovalov pairings. The exact
+mixed crossing equation therefore takes the form
+\[
+S_\sigma\otimes S_\epsilon
+=F_{\rm odd}-F_{\rm even}^{\rm off},
+\]
+where the odd factorization is positive and the even mixed term is the
+off-diagonal block of the full positive \(2\times2\) even OPE matrix.
+
+On the \(\sigma\) trace ideal, the central matrix is
+\[
+C_{N,M}(\varepsilon)
+=\varepsilon C_{N,M}^{(1)}+O(\varepsilon^2),
+\qquad C_{N,M}^{(1)}\succ0.
+\]
+Its rank is
+\[
+\left[\binom{N+3}{3}-(N+1)^2\right]\binom{M+3}{3}.
+\]
+If the two OPE factorizations are truncated at compatible energy cutoffs
+with total operator-norm tail smaller than \(s_{\min}(C_{N,M})\), their
+finite-rank difference must have full rank. This gives a conditional
+lower bound on the total number of even and odd intermediate states.
+The missing input is precisely the tensor-paper-style shifted energy
+cutoff and a uniform OPE-tail estimate at accuracy \(O(\Delta_\sigma-1/2)\).
+The derivation and exact dimension verifier are in
+[mixed-identity-crossing.md](../work/mixed-identity-crossing.md).
+
 ## Verification and next target
 
-Six new scripts use exact SymPy differentiation and rational or
+Seven new scripts use exact SymPy differentiation and rational or
 algebraic arithmetic:
 
 | Check | Verified content | Recorded result |
@@ -583,18 +617,18 @@ algebraic arithmetic:
 | [Radial tail](../script/verify_radial_tail.py) | Exact energy coefficients, rational tail bounds, odd Wick contractions, unequal Ward action and positive Gram | [JSON](radial-tail-verification.json) |
 | [Conformal defect](../script/verify_conformal_descendant_bound.py) | Polynomial (P^2) norm bound, rational quartic majorant, crossing cap, free/GFF defect controls | [JSON](conformal-descendant-verification.json) |
 | [Null-ideal kernel](../script/verify_external_null_ladder.py) | Exact Gegenbauer/Legendre decomposition, trace-ideal kernel, (O(\varepsilon)) bound, GFF direct/crossed sewing checks | [JSON](external-null-ladder-verification.json) |
+| [Mixed identity pairing](../script/verify_mixed_identity_pairing.py) | Exact trace-ideal dimensions, leading Shapovalov eigenvalues and finite central-pairing rank | [JSON](mixed-identity-pairing-verification.json) |
 
-All six pass. No floating-point SDP optimum is used as a proof. Analytic
+All seven pass. No floating-point SDP optimum is used as a proof. Analytic
 steps such as the Schur-complement construction, support inequalities
 and uniform-tail lemma are proved in the notes rather than inferred from
 the numerical size of a residual. Reproduction commands and retained
 older checks appear in [ATTEMPT.md](../ATTEMPT.md).
 
-The next target is to control the connected four-point Gram after
-compression to the external trace ideal. The free/GFF direct and crossed
-pairings already give a cutoff-uniform bound; the interacting connected
-term is crossing-symmetric but not separately positive. A finite
-shifted-crossing factorization or an explicit recession obstruction is
-needed before transferring the (O(\Delta_\sigma-\tfrac12)) external
-null factor to Ising. No new Ising gap or non-Gaussianity theorem is
-claimed.
+The next target is to derive the two intermediate-energy cutoffs for
+the even and odd mixed OPE factorizations and bound their tails in the
+same external Shapovalov metric. The tail must be smaller than the least
+singular value of the null-ideal central pairing, which is
+(O(\Delta_\sigma-\tfrac12)) at fixed external cutoffs. This is the
+precise point where the tensor paper's two-cut/Euclidean-price estimate
+must enter. No Ising exclusion or non-Gaussianity theorem is yet claimed.

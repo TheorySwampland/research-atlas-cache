@@ -116,7 +116,23 @@ Ising result is asserted.
    cutoff-uniform sewing bound on the external null ideal. The interacting
    connected four-point term is the remaining obstruction. See
    [external-null-ladder.md](work/external-null-ladder.md).
-8. **Earlier construction retained.** The sharp compensated Gaussian
+8. **Mixed identity-pairing factorization.** The exact
+   \(\sigma\sigma|\epsilon\epsilon\) identity exchange is
+   \(S_\sigma\otimes S_\epsilon\), while the crossed
+   \(\sigma\epsilon|\sigma\epsilon\) channel has no identity. After
+   finite external descendant insertion,
+   \[
+   S_\sigma\otimes S_\epsilon
+   =F_{\rm odd}-F_{\rm even}^{\rm off},
+   \]
+   with the odd term positive and the even mixed term an off-diagonal
+   block of the full positive \(2\times2\) even OPE factorization.
+   Restricting the \(\sigma\) leg to its trace ideal gives a central
+   matrix whose finite-cutoff singular values are \(O(\Delta_\sigma-1/2)\).
+   A conditional finite-rank bound follows once both OPE tails are below
+   that least singular value. See
+   [mixed-identity-crossing.md](work/mixed-identity-crossing.md).
+9. **Earlier construction retained.** The sharp compensated Gaussian
    sewing domain, global tree threshold, finite-bond bound, correct
    primary Ward composition, exact Wick residue separation and the
    original tensor-paper source audit remain in their detailed notes.
@@ -126,6 +142,7 @@ Ising result is asserted.
 * [Current report and next target](output/report.md).
 * [Conformal-algebra defect norm and shifted tail](work/conformal-descendant-bound.md).
 * [Exact trace-ideal kernel and GFF sewing](work/external-null-ladder.md).
+* [Mixed central identity-pairing factorization](work/mixed-identity-crossing.md).
 * [External-null theorem and near-free transfer input](work/external-null.md).
 * [Explicit four-variable crossing matrix and exact small-cone supremum](work/crossing-jet.md).
 * [Crossing frame, conditional normalization cap and retained configuration](work/crossing-frame.md).
@@ -143,7 +160,7 @@ Ising result is asserted.
 
 ## Reproduction
 
-Run from this attempt directory. The six current verifiers use SymPy
+Run from this attempt directory. The seven current verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -153,6 +170,7 @@ uv run --no-project python script/verify_crossing_frame.py
 uv run --no-project python script/verify_radial_tail.py
 uv run --no-project python script/verify_conformal_descendant_bound.py
 uv run --no-project python script/verify_external_null_ladder.py
+uv run --no-project python script/verify_mixed_identity_pairing.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
@@ -162,7 +180,8 @@ Recorded exact results are
 [crossing-frame-verification.json](output/crossing-frame-verification.json),
 and [radial-tail-verification.json](output/radial-tail-verification.json),
 plus [conformal-descendant-verification.json](output/conformal-descendant-verification.json)
-and [external-null-ladder-verification.json](output/external-null-ladder-verification.json).
+and [external-null-ladder-verification.json](output/external-null-ladder-verification.json)
+and [mixed-identity-pairing-verification.json](output/mixed-identity-pairing-verification.json).
 The analytic proofs, including inequalities that do not require symbolic
 computation, are in the linked notes.
 
