@@ -13,24 +13,23 @@ crossing identities. Use conformal-generator energy shifts to turn an
 outer-radius pair norm into a positive finite-bond completion for the
 external-defect jet.
 
-**Status.** The fourth step is completed. In addition to the exact free
-null certificate, crossing-frame matrix, and radial tails, the
-symmetrized external-Laplacian defect now has an explicit polynomial
-energy majorant. Under the declared channel-gap condition
-g>sqrt(2)*delta, this gives a candidate-uniform defect norm and a finite
-Gram tail completion using only the ordinary pair-state outer norm; no
-separate bilocal multiplication-map bound is needed for this finite
-estimate. Five exact symbolic verifiers pass. No interacting Ising
-exclusion has been computed or certified.
+**Status.** The current continuation adds an exact reproducing-kernel
+formula for the full external trace ideal and a level-uniform GFF sewing
+bound. The trace-ideal mass of a radial coherent leg is (O(\delta-1/2))
+at every fixed radius; in GFF the sewing Gram splits into the direct
+Shapovalov pairing and a crossed rank-one evaluation term. Six exact
+symbolic verifiers pass. The interacting connected four-point kernel
+remains uncontrolled, so no Ising exclusion has been computed or
+certified.
 
-**Conclusion.** The tensor-inspired transfer now has a precise
-representation-theoretic form: the external defect is a finite
-conformal-generator probe, and its P^2 part shifts radial energy by
-exactly two. This yields an explicit polynomial tail and a positive
-finite completion. The remaining Ising bottleneck is to justify a
-sufficient sigma x sigma support gap or replace it by a spin-resolved
-crossing functional. The present estimate is finite but does not scale
-as O(delta-1/2), so it is not yet a near-shortening proof.
+**Conclusion.** The external null ideal is now controlled exactly in the
+free/GFF benchmark: its radial reproducing kernel is (O(\delta-1/2)),
+and the direct/crossed Fock sewing has a cutoff-uniform norm on that
+ideal. The interacting transfer reduces to a sharply defined problem:
+control the connected four-point Gram compressed to the trace ideal.
+Crossing permutes this connected kernel but does not make it positive by
+itself. This is the remaining tensor-inspired step; no interacting
+Ising result is asserted.
 
 ## Result
 
@@ -99,7 +98,25 @@ as O(delta-1/2), so it is not yet a near-shortening proof.
    This removes the need for a separate bounded bilocal multiplication
    map for a finite norm/tail certificate, but does not give an
    O(delta-1/2) estimate.
-7. **Earlier construction retained.** The sharp compensated Gaussian
+7. **Exact null-ideal kernel and GFF sewing.** The radial scalar-module
+   kernel decomposes into harmonic and trace towers. Its trace-ideal
+   diagonal is
+   \[
+   K_{\mathcal N,\delta}(t)
+   =(1-t)^{-2\delta}-{}_2F_1(\delta,1;\tfrac12;t),
+   \]
+   and for \(\delta=\tfrac12+\varepsilon\),
+   \[
+   K_{\mathcal N,\delta}(t)
+   \le2\varepsilon\frac{t-\log(1-t)}{(1-t)^2}.
+   \]
+   At the crossing frame this is at most
+   \((3+\sqrt2)\varepsilon/4\). In GFF the two-particle sewing Gram is
+   exactly direct Shapovalov plus crossed rank-one evaluation, giving a
+   cutoff-uniform sewing bound on the external null ideal. The interacting
+   connected four-point term is the remaining obstruction. See
+   [external-null-ladder.md](work/external-null-ladder.md).
+8. **Earlier construction retained.** The sharp compensated Gaussian
    sewing domain, global tree threshold, finite-bond bound, correct
    primary Ward composition, exact Wick residue separation and the
    original tensor-paper source audit remain in their detailed notes.
@@ -108,6 +125,7 @@ as O(delta-1/2), so it is not yet a near-shortening proof.
 
 * [Current report and next target](output/report.md).
 * [Conformal-algebra defect norm and shifted tail](work/conformal-descendant-bound.md).
+* [Exact trace-ideal kernel and GFF sewing](work/external-null-ladder.md).
 * [External-null theorem and near-free transfer input](work/external-null.md).
 * [Explicit four-variable crossing matrix and exact small-cone supremum](work/crossing-jet.md).
 * [Crossing frame, conditional normalization cap and retained configuration](work/crossing-frame.md).
@@ -125,7 +143,7 @@ as O(delta-1/2), so it is not yet a near-shortening proof.
 
 ## Reproduction
 
-Run from this attempt directory. The five current verifiers use SymPy
+Run from this attempt directory. The six current verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -134,6 +152,7 @@ uv run --no-project python script/verify_crossing_jet.py
 uv run --no-project python script/verify_crossing_frame.py
 uv run --no-project python script/verify_radial_tail.py
 uv run --no-project python script/verify_conformal_descendant_bound.py
+uv run --no-project python script/verify_external_null_ladder.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
@@ -142,7 +161,8 @@ Recorded exact results are
 [crossing-jet-verification.json](output/crossing-jet-verification.json),
 [crossing-frame-verification.json](output/crossing-frame-verification.json),
 and [radial-tail-verification.json](output/radial-tail-verification.json),
-plus [conformal-descendant-verification.json](output/conformal-descendant-verification.json).
+plus [conformal-descendant-verification.json](output/conformal-descendant-verification.json)
+and [external-null-ladder-verification.json](output/external-null-ladder-verification.json).
 The analytic proofs, including inequalities that do not require symbolic
 computation, are in the linked notes.
 
@@ -171,10 +191,12 @@ Their records are [sewing-verification.json](output/sewing-verification.json),
 * The exact exclusion concerns the weight visible in the free
   `phi x phi` pair. It does not remove the crossed odd primary or every
   primary visible only in `epsilon x epsilon`.
+* The exact (O(\delta-1/2)) trace-ideal kernel and the cutoff-uniform
+  sewing estimate are established only for the free/GFF Fock map. The
+  interacting connected four-point kernel is not separately positive;
+  a crossing-controlled bound on its null-ideal compression remains open.
 * The conformal-algebra estimate controls a finite defect norm/tail from
-  the ordinary pair norm under g>sqrt(2)*delta. It does not turn the
-  small one-particle descendant norm into an O(delta-1/2) bilocal bound;
-  that sharper transfer remains open.
+  the ordinary pair norm under g>sqrt(2)*delta; it remains conditional.
 * The conditional norm cap assumes a channel gap \(g>\sqrt2\delta\).
   Neither its numerical value nor free-field moments are substituted for
   unknown Ising data.

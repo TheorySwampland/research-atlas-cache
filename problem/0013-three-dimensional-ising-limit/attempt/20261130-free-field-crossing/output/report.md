@@ -524,9 +524,55 @@ This is a finite norm/tail result, not a near-free estimate:
 the right-hand side does not scale as \(\delta-\tfrac12\). The
 \(\sigma\times\sigma\) support gap remains an explicit assumption.
 
+## Exact trace-ideal kernel and GFF sewing
+
+The scalar module's radial coherent kernel has the Gegenbauer expansion
+\[
+(1-2tc+t^2)^{-\delta}
+=\sum_{N\ge0}t^NC_N^\delta(c).
+\]
+The exact Gegenbauer-to-Legendre connection coefficient at
+\(N=j+2k\) contains \((\delta-\tfrac12)_k\). Removing the harmonic
+\(k=0\) tower leaves the trace-ideal kernel
+\[
+K_{\mathcal N,\delta}(t)
+=(1-t)^{-2\delta}-{}_2F_1(\delta,1;\tfrac12;t).
+\]
+For \(\delta=\tfrac12+\varepsilon\),
+\[
+K_{\mathcal N,\delta}(t)
+\le2\varepsilon\frac{t-\log(1-t)}{(1-t)^2}.
+\]
+At \(r_*=\sqrt2-1\), this gives the explicit bound
+\(K_{\mathcal N,\delta}(r_*^2)\le(3+\sqrt2)\varepsilon/4\).
+This controls the complete trace ideal after summing all levels, not
+only the level-two Laplacian state.
+
+For GFF the vacuum-subtracted pair sewing is the bosonic two-particle
+creation map, whose norm is exactly
+\[
+\|\mathcal B(f\otimes g)\|^2
+=\|f\|^2\|g\|^2+|\langle f,g\rangle|^2.
+\]
+The first term is the direct Shapovalov pairing and the second is the
+crossed rank-one evaluation. Compressing the latter to the trace ideal
+uses \(K_{\mathcal N,\delta}\), giving a sewing bound uniform in
+descendant cutoff. The independent one-sided Laplacian calculation
+reproduces the exact two-Wick-pairing defect norm in the earlier
+four-point derivative note. Details and the exact symbolic verifier are
+in [external-null-ladder.md](../work/external-null-ladder.md).
+
+For an interacting CFT, the same four-point Gram contains a connected
+kernel in addition to the disconnected direct/crossed pairings. The
+connected kernel is crossing-symmetric but is not separately positive.
+The next target is a cutoff-uniform bound on its compression to the
+external trace ideal, or a finite crossing-cone obstruction to such a
+bound. This is the precise remaining tensor-inspired sewing problem;
+the GFF estimate is not being promoted to an Ising theorem.
+
 ## Verification and next target
 
-Five new scripts use exact SymPy differentiation and rational or
+Six new scripts use exact SymPy differentiation and rational or
 algebraic arithmetic:
 
 | Check | Verified content | Recorded result |
@@ -536,19 +582,19 @@ algebraic arithmetic:
 | [Crossing frame](../script/verify_crossing_frame.py) | Radius involution, finite conformal Jacobian, mixed covariance, first moments and norm-cap constants | [JSON](crossing-frame-verification.json) |
 | [Radial tail](../script/verify_radial_tail.py) | Exact energy coefficients, rational tail bounds, odd Wick contractions, unequal Ward action and positive Gram | [JSON](radial-tail-verification.json) |
 | [Conformal defect](../script/verify_conformal_descendant_bound.py) | Polynomial (P^2) norm bound, rational quartic majorant, crossing cap, free/GFF defect controls | [JSON](conformal-descendant-verification.json) |
+| [Null-ideal kernel](../script/verify_external_null_ladder.py) | Exact Gegenbauer/Legendre decomposition, trace-ideal kernel, (O(\varepsilon)) bound, GFF direct/crossed sewing checks | [JSON](external-null-ladder-verification.json) |
 
-All five pass. No floating-point SDP optimum is used as a proof. Analytic
+All six pass. No floating-point SDP optimum is used as a proof. Analytic
 steps such as the Schur-complement construction, support inequalities
 and uniform-tail lemma are proved in the notes rather than inferred from
 the numerical size of a residual. Reproduction commands and retained
 older checks appear in [ATTEMPT.md](../ATTEMPT.md).
 
-The next target is to justify or avoid the support condition
-\(g>\sqrt2\Delta_\sigma\), preferably by a spin-resolved crossing
-functional. A second target is to obtain a defect estimate that scales
-as \(O(\Delta_\sigma-\tfrac12)\); the present polynomial energy majorant is
-finite but does not exploit the small one-particle descendant norm.
-Present results establish the free calibration, expose a failure of the
-weaker finite cone, and provide a finite defect completion under an
-explicit spectral hypothesis. They do not assert a new Ising gap or
-non-Gaussianity proof.
+The next target is to control the connected four-point Gram after
+compression to the external trace ideal. The free/GFF direct and crossed
+pairings already give a cutoff-uniform bound; the interacting connected
+term is crossing-symmetric but not separately positive. A finite
+shifted-crossing factorization or an explicit recession obstruction is
+needed before transferring the (O(\Delta_\sigma-\tfrac12)) external
+null factor to Ising. No new Ising gap or non-Gaussianity theorem is
+claimed.
