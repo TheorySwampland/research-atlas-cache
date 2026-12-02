@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "arithmetic": "exact integer enumeration",
+  "all_nonempty_target_sets_checked_through_n": 7,
+  "condition_numbers": [
+    {"nuisance_count": 0, "L_k": 1},
+    {"nuisance_count": 1, "L_k": 3},
+    {"nuisance_count": 2, "L_k": 11},
+    {"nuisance_count": 3, "L_k": 51},
+    {"nuisance_count": 4, "L_k": 299},
+    {"nuisance_count": 5, "L_k": 2163},
+    {"nuisance_count": 6, "L_k": 18731},
+    {"nuisance_count": 7, "L_k": 189171},
+    {"nuisance_count": 8, "L_k": 2183339}
+  ],
+  "partition_enumeration": [
+    {"terminal_count": 2, "target_sets_checked": 1, "condition_numbers": [1]},
+    {"terminal_count": 3, "target_sets_checked": 3, "condition_numbers": [1, 3]},
+    {"terminal_count": 4, "target_sets_checked": 7, "condition_numbers": [1, 3, 11]},
+    {"terminal_count": 5, "target_sets_checked": 15, "condition_numbers": [1, 3, 11, 51]},
+    {"terminal_count": 6, "target_sets_checked": 31, "condition_numbers": [1, 3, 11, 51, 299]},
+    {"terminal_count": 7, "target_sets_checked": 63, "condition_numbers": [1, 3, 11, 51, 299, 2163]}
+  ]
+}

@@ -2,13 +2,29 @@
 
 **Target.** The non-Gaussian component of problem 0013 for the zero-field nearest-neighbor critical Ising model on \(\mathbb Z^3\). The full scaling-limit, OS, and conformal clauses remain outside the result of this attempt.
 
-**Route.** Retain normalized probability tensors and distinguished source events alongside the Euclidean price. Reveal the red parity, exact independent current completion, and independent neutral blue factors, then contract their actual connected components. Factor the remaining law into boundary syndromes and local connectivity-partition kernels. Test the tensor paper's crossing mechanism against positivity, composition, and the original source-weighted mass; control any approximation in the marked connection probability.
+**Route.** Retain normalized probability tensors and distinguished source events alongside Euclidean price. Reveal the red source component together with the exact independent full-current completion; use it as a macroscopic target bundle for the unrevealed blue source component. Encode the resulting rooted partition event with its marked binary color coefficient. In parallel, extend the deterministic mean-width price to a probability-sensitive max-information width, and seek a source-weighted lower bound on that stochastic price.
 
-**Status.** Continuing. A new exact partition-lattice calculation closes the generic high-color workaround: fewer than \(n\) colors are non-injective, while \(q\ge n\) is injective but the marked two-terminal connection functional has sharp condition number \(L_n=K_n-1\ge(n-2)!\), with \(L_n\sim 2n!/[n(n-1)(\log2)^{n-1}]\). The positive-crossing obstruction, binary color collisions, and original-law interface estimates remain. No critical connection floor or non-Gaussian subsequence is proved.
+**Status.** A sharp rooted target-set decoder has been proved: its condition number depends only on the number of nuisance terminals, not the target-bundle size. The actual red source component plus the independent full-current completion gives a source-anchored target bundle on every record, with mean width at least \(cR\) and zero nuisance terminals; its conditional joining probability is read by one binary tensor coefficient with unit error constant. A new max-information width functional exactly recovers the tensor paper's deterministic partition price and assigns a noisy binary wire the value \(d\log_2(1+p)\), retaining its connection amplitude \(p\). The critical lower bound on this stochastic price remains open.
 
-**Conclusion.** Color encoding has a non-injective/ill-conditioned dichotomy. A stable route must retain the partition basis or reduce the effective interface to a bounded number of background classes after a legitimate reveal, then prove that such interfaces carry positive mass under the unchanged critical source law. The factorial decoder condition is an exact finite obstruction, not a critical Ising estimate.
+**Conclusion.** The relevant interface is a random macroscopic source component, not a prescribed finite port set. The algebraic price controls its geometric scale, while the marked coefficient and max-information width retain the missing probability amplitude. The next target is a source-weighted order-\(R\) lower bound on this probability-sensitive price. No non-Gaussian subsequence is proved.
 
-## Latest continuation: high-color conditioning
+## Latest continuation: source-component bundle and probabilistic price
+
+The exact rooted target-set decoder is in [rooted-target-set-decoder.md](work/rooted-target-set-decoder.md). For a root \(r\), target set \(B\), and \(N\) nuisance terminals, its sharp color-decoder constant is
+\[
+L_N=\sum_{j=0}^{N}\binom Nj2^{N-j}F_j
+\sim\frac{2N!}{(\log2)^{N+1}},
+\qquad F_j=\sum_kS(j,k)k!.
+\]
+When \(N=0\), two colors read the root-to-\(B\) event from one coefficient with constant one, independent of \(|B|\).
+
+For the actual source law, reveal the red native parity and the independent Bernoulli completion of the full two-current support. The component \(B_R\) containing the red source pair is then physically connected and satisfies \(W(B_R)\ge cR\) on every source record. Conditional on the independent blue auxiliary FK source component, its uniform blue affine parity induces a partition on the blue root pair and all of \(B_R\). Contract the always-connected blue source pair into one root. The event that this root block meets \(B_R\) is a sufficient four-source joining event, and its conditional probability is exactly one minus a single binary equality-color coefficient. No fixed four-port event or favorable-record reweighting is used.
+
+The note [probabilistic-euclidean-price.md](work/probabilistic-euclidean-price.md) defines a probability-sensitive extension of the deterministic mean-width formula using order-\(\infty\) mutual information across hyperplane cuts. For a deterministic partition, it equals the sum of the tensor-paper prices of its diagonal blocks. For a binary noisy wire with connection probability \(p\), it is \(d\log_2(1+p)\), not the full rank price \(d\) for every \(p>0\). Applied to the two source components, this turns the non-Gaussianity target into an order-\(R\) lower bound on the source-weighted stochastic information price.
+
+This max-information functional is not the tensor paper's algebraic spectral point and does not inherit shifted crossing automatically. The positive-crossing obstruction remains relevant. The missing result is a probability-preserving crossing or information-flow lower bound under the original critical source law.
+
+## Previous continuation: high-color conditioning
 
 For an \(n\)-class interface, the raw \(q\)-color tensor is non-injective when \(q<n\). Taking \(q\ge n\) restores the full partition law by Möbius inversion, but the exact Lipschitz constant for reading the marked two-terminal join probability is
 \[

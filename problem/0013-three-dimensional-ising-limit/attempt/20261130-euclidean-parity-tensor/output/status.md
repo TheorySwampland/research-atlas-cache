@@ -1,8 +1,21 @@
 # Status
 
-**State:** open. The latest continuation proves an exact conditioning theorem for high-color partition encoding: below \(n\) colors the map is non-injective; at \(q\ge n\) it is injective but the marked two-terminal connection decoder has sharp Lipschitz constant \(L_n\ge(n-2)!\), with an explicit asymptotic. This closes the generic high-color workaround. Earlier positive-crossing and color-sewing obstructions, original-law port costs, and the marked local-compression estimate remain. No critical joining lower bound or non-Gaussianity is proved.
+**State:** open. The latest continuation gives an exact source-component target-set interface with zero nuisance terminals. The revealed red source component, enlarged by the independent full-current completion, is a connected target bundle of mean width at least \(cR\) on every source record. Conditional on the blue auxiliary FK source component, the root-to-bundle joining probability is read by one binary equality-color coefficient with unit stability constant. A probability-sensitive max-information width is also defined; it exactly recovers the deterministic partition mean-width price and assigns a noisy wire the amplitude-sensitive value \(d\log_2(1+p)\). No order-\(R\) lower bound for this stochastic price, no critical connection floor, and no non-Gaussianity are proved.
 
 ## Latest result
+
+### Source-component target bundle: no nuisance terminals
+
+For each original source record, reveal the red native parity and the independent Bernoulli completion of the full two-current support. Its red-source component \(B_R\) is connected and has \(W(B_R)\ge |a-c|\ge cR\). Conditional on the independent blue auxiliary FK source component, the blue parity remains uniform on its source affine cycle space; the blue source pair is always connected. Contract that pair to a root and take every vertex of \(B_R\) as a target terminal. The rooted event that the blue root component meets \(B_R\) is sufficient for full four-source joining. It is read exactly by the binary coloring root \(0\), all targets \(1\), with decoder condition number \(L_0=1\), regardless of \(|B_R|\). The conditional probability and source-weighted averaging are recorded in [rooted-target-set-decoder.md](../work/rooted-target-set-decoder.md).
+
+### Probability-sensitive Euclidean price
+
+For a finite classical random vector placed in \(\mathbb R^3\), integrate order-\(\infty\) mutual information across affine hyperplane cuts. The resulting \(\mathcal W_\infty\) is monotone under local stochastic maps and additive under independent products. For a deterministic partition with independent uniform colors per block, it equals exactly \(\sum_{D\in\pi}W(D)\log_2q\), the sum of the tensor paper's diagonal-block prices. For a binary noisy wire whose endpoints are connected with probability \(p\),
+\[
+\mathcal W_\infty=d\log_2(1+p).
+\]
+Thus the source-pair color channel carries an amplitude-sensitive stochastic price. A positive order-\(R\) lower bound on its original-source average is equivalent to the desired positive joining probability. The definition, proofs, and limitations are in [probabilistic-euclidean-price.md](../work/probabilistic-euclidean-price.md). This is a new probability invariant, not a spectral point on the unrestricted algebraic tensor semiring; shifted crossing has not been transferred.
+
 
 ### High-color encoding is injective but factorially ill-conditioned
 
