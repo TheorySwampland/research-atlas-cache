@@ -2,33 +2,38 @@
 
 **Target.** Develop the continuum crossing route associated with problem
 0013, beginning with exact free-field tests of the transfer from Euclidean
-tensor spectral geometry. The main target is the spin-two primary weight
-seen by mixed identical-pair probes; the crossed odd pair is retained as
-an essential positive control.
+tensor spectral geometry. Construct central identities for large
+composite external families and quantify both crossed factorizations.
+The physical mixed-correlator target remains the spin-two primary weight
+seen by identical-pair probes, with the crossed odd pair as a positive
+control.
 
 **Route.** Keep the tensor cuts and pairing metric explicit. Develop an
-exact free-boson commutator model of the source paper's two crossed cuts,
-and use the realigned even-channel spectrum for physical mixed crossing.
-Control selected external-defect preparations by actual four-point
-derivatives and radial energy tails.
+exact free-boson composite model of the source paper's two crossed cuts.
+Track native rank, Hilbert norm and the central error after partial
+transpose. Use the realigned even-channel spectrum for physical mixed
+crossing and actual four-point derivatives for prepared-defect tails.
 
-**Status.** The previous unweighted even/odd rank bound is withdrawn:
-realignment changes rank, and an exact Gaussian fixture violates that
-bound with zero tails. The replacement is a norm-sensitive spectral
-witness. A separate bosonic CCR identity has the source paper's correct
-two crossed cuts and exact intermediate energies \(E+h,E-h\). For
-\(\epsilon=:\!\sigma^2\!:/\sqrt2\), the full local trace-leg sewing
-map is unbounded, but the selected mixed Laplacian defect has a uniform
-\(O(\delta-1/2)\) squared norm and a squared-norm tail of the same order.
-The interacting realigned even block remains uncontrolled. All ten
-current exact verifiers were executed successfully; their records are
-generated from the actual runs.
+**Status.** Exact energy-shell composites now give an exponentially
+large external family and the positive two-cut identity
+\(I=C_h^\dagger C_h-\Gamma(R_h^\dagger R_h)\).
+Its crossed exact rank has the full leading central entropy, and its
+norm cost is exponential in energy. At fixed particle degree, the
+complete native spectrum also gives a robust approximate-rank
+obstruction. Signed attenuation filtering does not remove the cost:
+in a scalable family its regrouped matrix retains more than \(3/4\)
+of the central dimension, even at operator-norm error below \(3/5\).
+Variable-degree energy shells have a genuine small positive eigenvalue
+\(\lambda_-(n)\sim27/n\), allowing a controlled finite spectral
+deletion. Exponential compression remains open. Three new exact
+verifiers pass 54, 94 and 480 checks; their JSON is generated from
+actual executions.
 
-**Conclusion.** The tensor-inspired construction now has an exact free
-two-cut identity, a valid metric-dependent finite crossing witness, and
-a matching-order prepared-defect tail. Neither a raw sum of channel
-ranks nor a bounded full local product is a valid substitute. No new
-Ising exclusion or non-Gaussianity theorem is asserted.
+**Conclusion.** The next concrete tensor-inspired problem is a
+squared-eigenvalue tail estimate for the variable-degree energy-shell
+crossed Gram. The earlier mixed rank-sum claim remains withdrawn;
+its norm-sensitive witness and selected GFF defect tail remain valid.
+No interacting Ising exclusion or non-Gaussianity theorem is asserted.
 
 ## Result
 
@@ -162,7 +167,59 @@ Ising exclusion or non-Gaussianity theorem is asserted.
     The odd primary at \(\Delta=3\delta+2\) is retained, while a
     quantitative bound controls higher spin-two prepared weight. See
     [composite-sewing.md](work/composite-sewing.md).
-11. **Earlier construction retained.** The sharp compensated Gaussian
+11. **An exponentially large composite central identity.** An external
+    occupation antichain, in particular an exact positive-energy shell,
+    has
+    \[
+    I=C_h^\dagger C_h-\Gamma(R_h^\dagger R_h),\qquad
+    R_h=(e^Q-I)|_{U_h\otimes W_E},\quad Q=\sum_i b_i a_i.
+    \]
+    A nested occupation pair gives an indefinite crossed remainder.
+    The exact rank equals the rank of the first contraction \(Q\).
+    For the ordinary three-dimensional free scalar,
+    \[
+    \operatorname{rank}R_h\ge d(h-\tfrac12)D(E-\tfrac12),\qquad
+    \|C_h\|^2=\binom{2h+\lfloor2E\rfloor}{2h}.
+    \]
+    The rank has central leading entropy for comparable \(h,E\).
+    Nevertheless the \(h=3/2\) shell has invariant spectral blocks
+    with \(\lambda_-(n)\sim27/n\). Deleting the directions with
+    \(n=N,\ldots,M\) has central operator-norm error at most
+    \(54/\sqrt N\). This is a finite, polynomial-count deletion.
+    See [composite-crossing.md](work/composite-crossing.md).
+12. **Complete composite spectrum and an approximation bound.** For
+    \(m\) modes, external degree \(p\), physical degree \(k\), put
+    \(D_j=\binom{m+j-1}{j}\). The positive crossed remainder has
+    \[
+    \lambda_j=\binom{m+p+k-1}{j}-1,\qquad
+    d_j=D_{p-j}D_{k-j}-D_{p-j-1}D_{k-j-1},
+    \]
+    and rank \(R_0=D_{p-1}D_{k-1}\). With creation held exact,
+    central operator-norm error \(\eta\) permits only
+    \[
+    \operatorname{rank}Z
+    \ge R_0-\frac{\eta^2D_pD_k}{(m+p+k-2)^2}.
+    \]
+    The fixed-energy joint-harmonic character is
+    \(Z_{\rm Fock}(x)Z_{\rm Fock}(y)\prod_\omega(1-(xy)^\omega)\),
+    with one factor per distinct mode energy. See
+    [composite-spectrum.md](work/composite-spectrum.md).
+13. **Signed contraction-filter obstruction.** Attenuation and exact
+    constant extraction give
+    \(I=Q_\gamma-\gamma\Gamma(G_-)\),
+    \(Q_\gamma=I+\gamma\Gamma(G_-)\), after all signed cancellations.
+    For \(m=p,k=2p,p\ge6\),
+    \[
+    \min_\gamma\operatorname{rank}Q_\gamma
+    =\frac{3p^2}{4p^2-1}D_pD_{2p}>\frac34D_pD_{2p}.
+    \]
+    The same floor holds for operator-norm error below \(3/5\).
+    Factoring through the physical creation target requires
+    exponentially many auxiliary copies. The optimal extraction
+    weight cost on \([a,1]\) is
+    \(T_{p-1}((1+a)/(1-a))\). These are obstructions for this specified
+    filter family. See [contraction-filter.md](work/contraction-filter.md).
+14. **Earlier construction retained.** The sharp compensated Gaussian
    sewing domain, global tree threshold, finite-bond bound, correct
    primary Ward composition, exact Wick residue separation and the
    original tensor-paper source audit remain in their detailed notes.
@@ -170,6 +227,9 @@ Ising exclusion or non-Gaussianity theorem is asserted.
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Energy-shell composite identity, exact cost and small spectral deletion](work/composite-crossing.md).
+* [Complete fixed-degree spectrum and robust approximate-rank bound](work/composite-spectrum.md).
+* [Signed contraction filter, sharp rank floor and extrapolation cost](work/contraction-filter.md).
 * [Bosonic CCR, exact shifted energy and fixed-chaos damping](work/bosonic-crossing.md).
 * [Composite mixed Gram, local obstruction and matching-order tail](work/composite-sewing.md).
 * [Conformal-algebra defect norm and shifted tail](work/conformal-descendant-bound.md).
@@ -192,7 +252,7 @@ Ising exclusion or non-Gaussianity theorem is asserted.
 
 ## Reproduction
 
-Run from this attempt directory. The ten current verifiers use SymPy
+Run from this attempt directory. The thirteen current verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -206,6 +266,9 @@ uv run --no-project python script/verify_mixed_identity_pairing.py
 uv run --no-project python script/verify_crossing_realignment.py
 uv run --no-project python script/verify_bosonic_crossing.py
 uv run --no-project python script/verify_composite_sewing.py
+uv run --no-project python script/verify_composite_crossing.py
+uv run --no-project python script/verify_composite_spectrum.py
+uv run --no-project python script/verify_contraction_filter.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
@@ -219,7 +282,10 @@ and [external-null-ladder-verification.json](output/external-null-ladder-verific
 and [mixed-identity-pairing-verification.json](output/mixed-identity-pairing-verification.json),
 plus [crossing-realignment-verification.json](output/crossing-realignment-verification.json),
 [bosonic-crossing-verification.json](output/bosonic-crossing-verification.json),
-and [composite-sewing-verification.json](output/composite-sewing-verification.json).
+[composite-sewing-verification.json](output/composite-sewing-verification.json),
+[composite-crossing-verification.json](output/composite-crossing-verification.json),
+[composite-spectrum-verification.json](output/composite-spectrum-verification.json),
+and [contraction-filter-verification.json](output/contraction-filter-verification.json).
 The analytic proofs, including inequalities that do not require symbolic
 computation, are in the linked notes.
 
@@ -254,9 +320,14 @@ Their records are [sewing-verification.json](output/sewing-verification.json),
   map. The interacting connected kernel is not separately positive.
 * The unweighted mixed even/odd rank bound is withdrawn. Its replacement
   retains realignment, negative spectrum, external metric and tails.
-* The bosonic identity is exact free oscillator algebra. Its shell size
-  and state-count exponent do not establish the source paper's
+* The bosonic identity is exact free oscillator algebra. The composite
+  shell now has exponential size, but the direct crossed factor retains
+  its leading entropy. This does not establish the source paper's
   asymptotic Euclidean-price theorem for three-dimensional CFTs.
+* The fixed-degree and attenuation approximation bounds concern their
+  specified decompositions. The energy-shell exact-rank obstruction
+  alone does not exclude approximate compression; its small-eigenvalue
+  example removes only polynomially many directions.
 * The conformal-algebra estimate controls a finite defect norm/tail from
   the ordinary pair norm under g>sqrt(2)*delta; it remains conditional.
 * The conditional norm cap assumes a channel gap \(g>\sqrt2\delta\).

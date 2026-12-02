@@ -1,6 +1,149 @@
-# Free-field crossing: exact cut, metric and tail
+# Free-field crossing: composite identity and spectral cost
 
 ## Current outcome
+
+The composite continuation constructs a central identity with an
+exponentially large external wire. For normalized oscillator monomials
+\(M_\alpha=a^\alpha/\sqrt{\alpha!}\) on an exact external energy shell
+\(U_h\), define
+\[
+C_h(e_\alpha\otimes\psi)=M_\alpha^\dagger\psi,\qquad
+R_h=(e^Q-I)|_{U_h\otimes W_E},\quad Q=\sum_i b_i a_i.
+\]
+The exact identity is
+\[
+\boxed{I=C_h^\dagger C_h-\Gamma(R_h^\dagger R_h).}
+\]
+Both native matrices are positive, and their cuts match the two crossed
+cuts in the tensor paper. All lower contractions are included.
+
+The large family has a definite cost. In the ordinary three-dimensional
+scalar, the crossed exact rank has the full leading central entropy.
+The creation squared norm is exactly
+\(\binom{2h+\lfloor2E\rfloor}{2h}\), exponential in energy for
+comparable \(h,E\). At fixed particle degree, a complete spectrum
+shows that allowing a fixed small central error does not remove the
+leading rank. A different signed attenuation filter also fails to
+produce an inexpensive factorization: its regrouped first term retains
+more than \(3/4\) of the central dimension in a scalable family, even
+with operator-norm error below \(3/5\).
+
+Variable-degree energy shells are more delicate. The actual
+three-dimensional \(h=3/2\) shell has invariant positive eigenvalues
+asymptotic to \(27/n\). Their deletion gives a controlled central error.
+This removes polynomially many directions, so the desired exponential
+saving is still open. The next precise target is the squared-eigenvalue
+tail of the variable-degree crossed Gram.
+
+The three new verifiers were executed successfully: 54 composite-shell,
+94 spectral, and 480 filter checks. Their scope is exact free oscillator
+algebra. The physical mixed-crossing witness and prepared GFF tail
+remain below; no interacting Ising result has been inferred.
+
+## Energy-shell central pairing
+
+An external occupation antichain is exactly the condition for this
+particular crossed remainder to be positive for every physical cutoff.
+Exact positive-energy shells are antichains. A comparable pair
+\(\alpha<\beta\) instead produces a two-dimensional principal block
+with determinant \(-\binom{\beta}{\alpha}<0\).
+
+The proper-contraction target retains a residual external occupation:
+\[
+R_h:U_h\otimes W_E\longrightarrow
+\bigoplus_{e(\nu)<h}\mathbb C e_\nu\otimes W_{E-h+e(\nu)}.
+\]
+Since \(e^Q-I=K(Q)Q\) with invertible \(K(Q)\), its exact rank is the
+rank of the first contraction. The unique ground mode of energy \(1/2\)
+then gives
+\[
+\operatorname{rank}R_h\ge d(h-\tfrac12)D(E-\tfrac12).
+\]
+Writing \(c_3=3(\zeta(3)/2)^{1/3}\), the three-dimensional Fock count
+therefore implies, for comparable large \(h,E\),
+\[
+\log\operatorname{rank}R_h
+=c_3(h^{2/3}+E^{2/3})+o(h^{2/3}+E^{2/3}).
+\]
+This is the full leading entropy of \(U_h\otimes W_E\). Counting only
+the physical target \(W_{E-h}\) would omit an essential auxiliary wire.
+
+Exact rank does not settle approximation. In the full \(h=3/2\)
+shell, a modewise charge block has nonzero matrix
+\[
+\begin{pmatrix}
+3&\sqrt3\,b\\
+\sqrt3\,b&b^2+c
+\end{pmatrix},
+\qquad b^2=\binom{n+3}{3},\quad c=\tfrac32(n+3)(n+4).
+\]
+Its small positive eigenvalue is \(27/n+O(n^{-2})\).
+Deleting these eigenvalues for \(n=N,\ldots,M\), when included in the
+physical cutoff, changes the central identity by operator norm at most
+\(54/\sqrt N\). The general sufficient budget is
+\[
+\|\Gamma\Delta\|_{\rm op}\le\|\Delta\|_F
+=\left(\sum_{\rm discarded}\lambda_j^2\right)^{1/2}.
+\]
+This uses Frobenius isometry, not operator-norm invariance of partial
+transpose. Proofs and the exact Fock norm are in
+[composite-crossing.md](../work/composite-crossing.md).
+
+## Fixed-degree spectrum and signed filtering
+
+For \(m\) modes, external degree \(p\), physical degree \(k\), and
+\(D_j=\binom{m+j-1}{j}\), all proper contractions form a positive
+matrix \(Q_{p,k}\). Its spectrum is
+\[
+\lambda_j=\binom{m+p+k-1}{j}-1,\qquad
+d_j=D_{p-j}D_{k-j}-D_{p-j-1}D_{k-j-1},
+\quad 0\le j\le\min(p,k).
+\]
+Consequently its rank is \(R_0=D_{p-1}D_{k-1}\).
+For any matrix \(Z\) of rank at most \(r\),
+\[
+\|Q_{p,k}-Z\|_F^2
+\ge\max(R_0-r,0)(m+p+k-2)^2.
+\]
+Holding creation exact, a central operator-norm error at most \(\eta\)
+therefore requires
+\[
+r\ge R_0-\frac{\eta^2D_pD_k}{(m+p+k-2)^2}.
+\]
+At \(m=p=n,k=2n\), this retains the central leading entropy.
+The energy-shell joint-kernel character is also explicit:
+\[
+Z_{\rm joint}(x,y)
+=Z_{\rm Fock}(x)Z_{\rm Fock}(y)\prod_\omega(1-(xy)^\omega).
+\]
+It counts common kernels of the distinct energy-shell contractions,
+not an unrestricted kernel across energy-mixed inputs. The complete
+derivation is in [composite-spectrum.md](../work/composite-spectrum.md).
+
+Attenuation with an independent vacuum ancilla gives another exact
+route to central extraction. After every signed cancellation, its
+two-cut identity is
+\[
+I=Q_\gamma-\gamma\Gamma(G_-),\qquad
+Q_\gamma=I+\gamma\Gamma(G_-).
+\]
+The spectrum of \(\Gamma(G_-)\) is
+\((-1)^j\binom{k-j}{p-j}\) on the corresponding two-row Schur summand.
+For \(m=p,k=2p,p\ge6\), this implies the sharp rank floor
+\[
+\min_\gamma\operatorname{rank}Q_\gamma
+=\frac{3p^2}{4p^2-1}D_pD_{2p}>\frac34D_pD_{2p}.
+\]
+The same floor holds under operator-norm error below \(3/5\).
+Factoring through \(H_{3p}\) costs at least
+\(\exp[p\log(729/256)-O(\log p)]\) auxiliary copies.
+The best constant-extraction weights on \([a,1]\) also have exact
+total variation \(T_{p-1}((1+a)/(1-a))\).
+These are bounds on this fully regrouped filter, not on arbitrary
+two-cut relations. See
+[contraction-filter.md](../work/contraction-filter.md).
+
+## Retained mixed-crossing result
 
 The continuation separates two constructions that the previous version
 had conflated. The physical mixed-correlator identity is
@@ -755,7 +898,7 @@ estimates are for the explicit GFF family and selected preparation.
 
 ## Verification and correction record
 
-Ten current scripts use exact SymPy differentiation and rational or
+Thirteen current scripts use exact SymPy differentiation and rational or
 algebraic arithmetic:
 
 | Check | Verified content | Recorded result |
@@ -770,10 +913,15 @@ algebraic arithmetic:
 | [Realignment](../script/verify_crossing_realignment.py) | 57 checks: sharp countermodel, Gaussian ranks/spectra, norm budget and weighted oscillator blocks | [JSON](crossing-realignment-verification.json) |
 | [Bosonic crossing](../script/verify_bosonic_crossing.py) | 43 checks: two-cut CCR, exact energy shift and boundary commutator | [JSON](bosonic-crossing-verification.json) |
 | [Composite sewing](../script/verify_composite_sewing.py) | 50 checks: physical Wick norm, finite Riesz Gram, null limit and rational tail | [JSON](composite-sewing-verification.json) |
+| [Composite crossing](../script/verify_composite_crossing.py) | 54 checks: antichain identity, actual energy target, exact rank/norm, tagged family and small positive spectral block | [JSON](composite-crossing-verification.json) |
+| [Composite spectrum](../script/verify_composite_spectrum.py) | 94 checks: complete native/PT spectra, rank, Frobenius approximation threshold and energy-shell character | [JSON](composite-spectrum-verification.json) |
+| [Contraction filter](../script/verify_contraction_filter.py) | 480 checks: independent ancilla Gram, signed regrouping, sharp rank floor, spectral separation and optimal interpolation | [JSON](contraction-filter-verification.json) |
 
-All ten listed scripts were executed successfully with SymPy 1.14.0,
-and their JSON records were regenerated from stdout. The general
-analytic claims remain supported by the proofs in the notes.
+The first ten listed scripts were executed successfully in the preceding
+continuation. The three new scripts were executed in this continuation,
+again with SymPy 1.14.0. Every recorded JSON comes from a successful
+program run. The general analytic claims remain supported by the proofs
+in the notes.
 
 The previous mixed-pairing script stopped at a structural equality
 comparison between algebraically equal SymPy expressions. Its earlier
@@ -795,11 +943,17 @@ fixtures. Reproduction commands are in [ATTEMPT.md](../ATTEMPT.md).
 
 ## Next target
 
-For the source-paper route, enlarge the polynomial-size oscillator
-shell to a composite-operator family while isolating a central full
-contraction and retaining the norm cost of the lower contractions.
-The known \(E\pm h\) identity alone has too small an external family to
-supply the paper's asymptotic geometry.
+For the source-paper route, the large external family and central
+isolation are now explicit. The remaining target is a controlled
+spectral deletion in the variable-degree energy-shell crossed Gram:
+bound the sum of squared discarded eigenvalues in the original
+central metric while retaining sufficiently few directions to beat
+the central leading entropy. A concrete strong benchmark is retained
+rank at most a polynomial times \(D(E+h)\), with a fixed central
+operator-norm error below one. The small invariant block proves that
+some approximate deletion is possible, but does not establish that
+asymptotic benchmark. Fixed-degree grouping and the specified
+attenuation filter already have robust obstructions.
 
 For physical mixed crossing, the finite interface is the realigned
 even spectrum together with positive diagonal tail budgets in the

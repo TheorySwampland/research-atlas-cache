@@ -309,9 +309,15 @@ The original source and free state-count derivation are recorded in
 [reference.md](../reference.md). These calculations establish an exact
 free-field model of the tensor identity, not a new classification result.
 
-The next structural question is how to replace the polynomial-size
-single-mode shell by a large composite-operator family while isolating
-a central full contraction. Composite commutators contain lower
-contractions; their cancellation and metric cost must be proved before
-using the source paper's asymptotic argument. For an interacting CFT,
-neither the oscillator algebra nor these norm bounds can be assumed.
+The composite continuation now resolves the first structural question.
+[composite-crossing.md](composite-crossing.md) replaces the small mode
+shell by an exponentially large energy-shell family, with an exact
+two-cut identity. Its crossed exact rank retains the leading central
+entropy and its norm cost is exponential in energy.
+[composite-spectrum.md](composite-spectrum.md) supplies the full
+fixed-degree spectrum and a robust approximation bound, while
+[contraction-filter.md](contraction-filter.md) computes the cost of
+signed central extraction. Variable-degree shells still admit controlled
+small-eigenvalue deletions; the remaining question is a large enough
+squared-eigenvalue tail saving. For an interacting CFT, neither the
+oscillator algebra nor these norm bounds can be assumed.

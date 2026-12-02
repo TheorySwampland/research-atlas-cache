@@ -29,6 +29,17 @@
   snapshot was `e0852bc1c96ed41f68565558214edbb4b9a9c6ea`.
   Concurrent changes outside this attempt are preserved.
 
+* The composite continuation on 3 December 2026 starts from
+  `ef3f853463374e1f45883b71cb4a5b0c85271699`.
+  It extends the single-mode CCR construction to energy-shell
+  occupation antichains, derives the complete fixed-degree crossed
+  spectrum and a robust approximation bound, and evaluates signed
+  attenuation filters after all cancellations. Three new verifiers
+  record 54, 94 and 480 exact checks from actual successful runs.
+  The newly displayed identities, rank/norm estimates and spectral
+  deletion are derived in this attempt. They are not attributed to
+  the tensor paper as three-dimensional CFT statements.
+
 ## Primary source
 
 The continuation on 2 December 2026 starts from
@@ -47,6 +58,17 @@ the composite GFF selected-defect tail. The source appendix was
 re-read at the pinned commit below to check the two factorization cuts;
 the CCR construction is derived here as a free oscillator benchmark,
 not attributed to the paper as a three-dimensional CFT theorem.
+
+The composite extension follows the same pinned source motivation:
+preserve the full central pairing, the two crossed cuts and the actual
+intermediate cost. Normal ordering, Bargmann contraction, the
+Fischer/Pieri decompositions and Chebyshev interpolation are standard
+ingredients; the notes give explicit coefficient and spectral proofs
+for their use here. No claim of abstract novelty or external peer
+review is made. The independent final audit removed an invalid
+extension of the fixed-degree ancilla lower bound to simultaneously
+mixed external and physical particle numbers, and supplied a
+two-dimensional counterexample in the verifier.
 
 1. OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*,
    24 November 2026. Inspected at commit
@@ -158,3 +180,14 @@ The generalized-free result is a control, not a bound on unknown Ising
 data. The fixed-chaos mode damping theorem is separate from a local
 spacetime preparation, and whitening retains its inverse-metric cost.
 No interacting Ising optimization or new Ising exclusion is asserted.
+
+The new exact energy-shell rank obstruction does not itself rule out
+approximate tensor compression. A true invariant block exhibits a
+positive eigenvalue asymptotic to \(27/n\) and an explicit simultaneous
+deletion budget. The stronger approximation obstructions apply to
+the specified fixed-degree remainder with creation held exact and
+to the specified signed attenuation regrouping, respectively.
+The joint-harmonic character counts kernels within fixed energy
+blocks, not a global kernel that permits cancellations across external
+energies. A uniform spectral-tail saving for large variable-degree
+shells remains unproved.

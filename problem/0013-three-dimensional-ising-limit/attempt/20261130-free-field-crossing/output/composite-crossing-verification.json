@@ -1,0 +1,182 @@
+{
+  "status": "pass",
+  "checks": 54,
+  "check_name": [
+    "w[1, 3]:h3:E3: two-cut identity",
+    "w[1, 3]:h3:E3: creation energy",
+    "w[1, 3]:h3:E3: retained residual energy",
+    "w[1, 3]:h3:E3: exponential/Q kernel rank",
+    "w[1, 3]:h3:E3: ground-mode rank lower bound",
+    "w[1, 3]:h3:E3: creation target diagonal",
+    "w[1, 3]:h3:E3: sharp creation norm",
+    "w[1, 3]:h3:E3: crossed ground Rayleigh",
+    "w[1, 3, 3, 3]:h3:E3: two-cut identity",
+    "w[1, 3, 3, 3]:h3:E3: creation energy",
+    "w[1, 3, 3, 3]:h3:E3: retained residual energy",
+    "w[1, 3, 3, 3]:h3:E3: exponential/Q kernel rank",
+    "w[1, 3, 3, 3]:h3:E3: ground-mode rank lower bound",
+    "w[1, 3, 3, 3]:h3:E3: creation target diagonal",
+    "w[1, 3, 3, 3]:h3:E3: sharp creation norm",
+    "w[1, 3, 3, 3]:h3:E3: crossed ground Rayleigh",
+    "w[1, 3, 3, 3]:h4:E4: two-cut identity",
+    "w[1, 3, 3, 3]:h4:E4: creation energy",
+    "w[1, 3, 3, 3]:h4:E4: retained residual energy",
+    "w[1, 3, 3, 3]:h4:E4: exponential/Q kernel rank",
+    "w[1, 3, 3, 3]:h4:E4: ground-mode rank lower bound",
+    "w[1, 3, 3, 3]:h4:E4: creation target diagonal",
+    "w[1, 3, 3, 3]:h4:E4: sharp creation norm",
+    "w[1, 3, 3, 3]:h4:E4: crossed ground Rayleigh",
+    "w[1, 3, 3, 3]:h6:E3: two-cut identity",
+    "w[1, 3, 3, 3]:h6:E3: creation energy",
+    "w[1, 3, 3, 3]:h6:E3: retained residual energy",
+    "w[1, 3, 3, 3]:h6:E3: exponential/Q kernel rank",
+    "w[1, 3, 3, 3]:h6:E3: ground-mode rank lower bound",
+    "w[1, 3, 3, 3]:h6:E3: creation target diagonal",
+    "w[1, 3, 3, 3]:h6:E3: sharp creation norm",
+    "w[1, 3, 3, 3]:h6:E3: crossed ground Rayleigh",
+    "nested family: exact indefinite block",
+    "nested family: negative determinant",
+    "tagged cumulative family: central identity",
+    "tagged cumulative family: explicitly pinched",
+    "charge n0,g1: exact full block",
+    "charge n0,g1: exact spectrum",
+    "charge n0,g1: positive rank two",
+    "charge n4,g1: exact full block",
+    "charge n4,g1: exact spectrum",
+    "charge n4,g1: positive rank two",
+    "charge n0,g3: exact full block",
+    "charge n0,g3: exact spectrum",
+    "charge n0,g3: positive rank two",
+    "charge n4,g3: exact full block",
+    "charge n4,g3: exact spectrum",
+    "charge n4,g3: positive rank two",
+    "charge n20,g3: exact full block",
+    "charge n20,g3: exact spectrum",
+    "charge n20,g3: positive rank two",
+    "small positive eigenvalue: exact asymptotic coefficient",
+    "cancellation trial quotient coefficient",
+    "tail majorant positive difference"
+  ],
+  "shell_fixture": [
+    {
+      "mode_integer_energy": [
+        1,
+        3
+      ],
+      "external_integer_energy": 3,
+      "internal_integer_cutoff": 3,
+      "external_dimension": 2,
+      "internal_dimension": 5,
+      "central_rank": 10,
+      "creation_rank": 9,
+      "crossed_rank": 4,
+      "ground_rank_lower": 3,
+      "creation_squared_norm": "20",
+      "crossed_ground_squared_norm": "19"
+    },
+    {
+      "mode_integer_energy": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "external_integer_energy": 3,
+      "internal_integer_cutoff": 3,
+      "external_dimension": 4,
+      "internal_dimension": 7,
+      "central_rank": 28,
+      "creation_rank": 22,
+      "crossed_rank": 4,
+      "ground_rank_lower": 3,
+      "creation_squared_norm": "20",
+      "crossed_ground_squared_norm": "19"
+    },
+    {
+      "mode_integer_energy": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "external_integer_energy": 4,
+      "internal_integer_cutoff": 4,
+      "external_dimension": 4,
+      "internal_dimension": 11,
+      "central_rank": 44,
+      "creation_rank": 32,
+      "crossed_rank": 29,
+      "ground_rank_lower": 28,
+      "creation_squared_norm": "70",
+      "crossed_ground_squared_norm": "69"
+    },
+    {
+      "mode_integer_energy": [
+        1,
+        3,
+        3,
+        3
+      ],
+      "external_integer_energy": 6,
+      "internal_integer_cutoff": 3,
+      "external_dimension": 10,
+      "internal_dimension": 7,
+      "central_rank": 70,
+      "creation_rank": 50,
+      "crossed_rank": 16,
+      "ground_rank_lower": 12,
+      "creation_squared_norm": "84",
+      "crossed_ground_squared_norm": "83"
+    }
+  ],
+  "nested_failure": {
+    "principal_block": "Matrix([[0, sqrt(2)], [sqrt(2), 2]])",
+    "determinant": "-2"
+  },
+  "tagged_fixture": {
+    "external_dimension": 5,
+    "internal_dimension": 5,
+    "central_rank": 25,
+    "creation_rank": 24,
+    "crossed_rank": 10
+  },
+  "small_eigenvalue_block": [
+    {
+      "n": 0,
+      "high_mode_multiplicity": 1,
+      "b_squared": "1",
+      "c": "18",
+      "nonzero_spectrum_polynomial": "z**2 - 20*z + 18"
+    },
+    {
+      "n": 4,
+      "high_mode_multiplicity": 1,
+      "b_squared": "35",
+      "c": "84",
+      "nonzero_spectrum_polynomial": "z**2 - 120*z + 84"
+    },
+    {
+      "n": 0,
+      "high_mode_multiplicity": 3,
+      "b_squared": "1",
+      "c": "18",
+      "nonzero_spectrum_polynomial": "z**2 - 22*z + 54"
+    },
+    {
+      "n": 4,
+      "high_mode_multiplicity": 3,
+      "b_squared": "35",
+      "c": "84",
+      "nonzero_spectrum_polynomial": "z**2 - 122*z + 252"
+    },
+    {
+      "n": 20,
+      "high_mode_multiplicity": 3,
+      "b_squared": "1771",
+      "c": "828",
+      "nonzero_spectrum_polynomial": "z**2 - 2602*z + 2484"
+    }
+  ],
+  "small_eigenvalue_asymptotic": "9*g/n; g=3 for full three-dimensional h=3/2 shell",
+  "scope": "Exact free oscillator model in its Fock metric; exact rank entropy does not rule out approximate rank compression."
+}
