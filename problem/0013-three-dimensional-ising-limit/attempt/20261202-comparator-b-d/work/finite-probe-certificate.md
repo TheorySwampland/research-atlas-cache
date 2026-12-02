@@ -1,0 +1,18 @@
+# Finite separated-probe certificate for B
+
+**Status:** Quantitative reduction for the exact lattice law, not a Binder lower bound. The source's [contact decomposition](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/contact-moment-decomposition.md) already proves qualitative separation on every non-Gaussian tangent. The additional feature here is a mesh-uniform cubic error before taking a limit and a finite list of probes selected from the size of the putative Binder gap.
+
+Let $G(x-y)$ be the two-point function and $K(x_1,x_2,x_3,x_4)=-U_4(x_1,x_2,x_3,x_4)$. Lebowitz and GKS give $0\le K\le 2G_{ij}G_{kl}$ for **each** pairing (subtract the third pairing from the four-point function first). This argument also covers repeated labels. Put $\chi_N=\sum_{|x|_\infty\le N}G(x)$. Let $f\ge0$ be smooth, compactly supported, and positive on an open cube, and write $Z_R=\operatorname{Var}(\sum_x f(x/R)\sigma_x)$.
+
+For fixed $L$ containing the support, $Z_R\ge c_f R^3\chi_{c_f' R}$, by counting pairs in an interior cube where $f$ is bounded below. Uniformly for integer $R$ large, $\chi_{2LR}\le C_f\chi_{c_f'R}$ by the finite fixed-ratio susceptibility comparison ([sharp fixed-ratio comparison, equation (17)](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md)). No limit covariance or contact exclusion is required.
+
+For the near-collision $|x_1-x_2|_\infty\le\delta R$, use the pairing $13|24$. The sums in $x_3,x_4$ cost at most $\chi_{2LR}^2$. The number of ordered anchors $x_1,x_2$ is at most $C_LR^3(1+\delta R)^3$. Summing over the six choices of close pair proves
+```text
+Z_R^(-2) sum_{min_{i<j}|x_i-x_j|_∞ ≤ δR} K(x_1,x_2,x_3,x_4) prod_i f(x_i/R)
+  ≤ C_f (δ + R^(-1))^3 .
+```
+The bound includes exact diagonals and also holds for the sum of configurations with any specified coordinate in a slab of fixed-plane thickness $\delta R$ with exponent 1 instead of 3, by counting just that anchor. It does not replace the actual $K$ by a product lower bound.
+
+If the normalized one-probe fourth deficit is at least $b>0$ on infinitely many $R$, choose $\delta$ with $C_f(2\delta)^3<b/2$. Take one fixed smooth nonnegative partition of unity on the compact support with at most $C_f'\delta^{-3}$ members and support diameters at most $\delta/4$. For any tuple of lattice points at pairwise distances larger than $\delta R$, every partition term contributing to the tuple has the four member supports separated by at least $\delta/2$ in macroscopic coordinates. With $K\ge0$, the separated partition terms therefore sum to at least $b/2$ after normalization. One of at most $C_f''\delta^{-12}$ test quartets carries at least $c_f b\delta^{12}$ along an infinite subsequence. For that quartet, compactness and mixed-moment convergence give a strictly nonzero separated fourth cumulant. Passing to B still uses the OS theorem for the resulting tangent; its positive reflected norm follows from a nonzero crossed covariance when the four probes have a strict two-versus-two reflection split. If a limit is known Euclidean invariant and its separated four-point function analytic, nonvanishing extends to such a split by analyticity rather than assuming a generic four-box partition has that property.
+
+The numerical or proof target may therefore be a one-probe fixed-strength Binder estimate, with no optimization of moving windows or unknown contact term. No such estimate is established here.
