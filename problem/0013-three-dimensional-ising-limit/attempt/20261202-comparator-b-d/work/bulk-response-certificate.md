@@ -1,6 +1,6 @@
 # A single scaled bulk field tests Gaussianity on a nonsummable tangent
 
-**Status:** Conditional certificate using the exact critical free law. Unlike the wired-cutoff certificate, this test needs only a bound at one homogeneous field value per scale, but it needs a nonsummable covariance on the same selected OS tangent. The scaled bulk upper bound and the nonsummability of the usual contact-free selector are not proved here.
+**Status:** Conditional certificate using the exact critical free law. Unlike the wired-cutoff certificate, this test needs only a bound at one homogeneous field value per scale, but it needs a nonsummable covariance on the same selected OS tangent. The [scale drift selection](nonsummable-tangent.md) supplies a nonsummable actual OS tangent; the matching scaled bulk upper bound is still open.
 
 Work with integer \(R\) and \(A_R=\sqrt{R^3\chi_R}\). Suppose \(X_R(f)=A_R^{-1}\sum_x f(x/R)\sigma_x\) converges, with mixed moments, to a scalar OS tangent along \(R_j\), and that its covariance is a nonnegative locally finite displacement measure \(C\) with \(C(\mathbb R^3)=\infty\). For one fixed \(\lambda>0\), set \(h_R=\lambda/A_R\). If along any infinite subsequence of these same scales
 \[
