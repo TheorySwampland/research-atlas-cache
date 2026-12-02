@@ -1,6 +1,6 @@
 # Conditioning of the partition-to-color encoding
 
-**Status.** Exact finite combinatorics. The low-color obstruction is not repaired by taking more colors: fewer than (n) colors cannot encode all partitions of an (n)-point interface, while (q\ge n) makes the raw equality-color tensor injective but leaves the marked two-terminal connection functional factorially ill-conditioned. Its exact Lipschitz constant is computed below. This closes the generic high-color workaround, not every structured partition compression and not the critical Ising problem.
+**Status.** Exact finite combinatorics. Fewer than \(n\) colors cannot encode all partitions of an \(n\)-point interface, while \(q\ge n\) makes the raw equality-color tensor injective. For unrestricted partition laws, however, the marked two-terminal connection functional has a factorial worst-case Lipschitz constant in uniform color-coordinate error. This is an obstruction to a uniform linear stability bound in that norm; it is not an impossibility theorem for structured laws, other error norms, or fixed-tolerance nonlinear recovery. No critical Ising lower bound is proved.
 
 ## 1. The partition zeta transform
 
@@ -112,13 +112,13 @@ For \(q\ge n\), the tensor \(R_q(\mu)\) is a faithful algebraic encoding of the 
 \[
 \varepsilon_{\mathrm{conn}}\le(K_n-1)\varepsilon.
 \]
-Thus a fixed accuracy for the physical event requires color-tensor accuracy at least of order \(1/(n-2)!\). The direct decoder is a signed sum of \(K_n\) product-coordinate evaluations; its coefficient mass is not a stochastic normalization.
+Thus the linear guarantee (6), with the top coordinate kept at one, requires \(\varepsilon\le\delta/(K_n-1)\) to certify event error at most \(\delta\). The sharp local condition number does not by itself establish a necessary precision for every fixed-tolerance recovery problem: positivity can restrict the size of a direction that realizes the local worst case. The direct decoder is a signed sum of \(K_n\) product-coordinate evaluations; its coefficient mass is not a stochastic normalization.
 
 The Euclidean spectral theorem evaluates a shared \(q\)-valued label on a placed set \(S\) at price
 \[
 H(\Delta_S(q))=W(S)\log_2q,
 \]
-with \(W(S)\) the mean width. This is an algebraic price statement. It does not provide the coordinate error \(\varepsilon\) required above. In particular, for an effective interface with \(n\asymp R^2\) background classes, (7) demands accuracy exponentially small in \(R^2\log R\), even though the common-label price grows only like \(W(S)\log R\). No contradiction with the tensor theorem is involved: the missing quantity is the stability of the marked decoder, not the price of the encoded tensor.
+with \(W(S)\) the mean width. This is an algebraic price statement. It does not provide the coordinate error \(\varepsilon\) required above. In particular, for an effective interface with \(n\asymp R^2\) background classes, the worst-case linear guarantee demands accuracy exponentially small in \(R^2\log R\), even though the common-label price grows only like \(W(S)\log R\). No contradiction with the tensor theorem is involved: the missing quantity is the stability of the marked decoder, not the price of the encoded tensor.
 
 This gives a sharp dichotomy for the generic color route:
 

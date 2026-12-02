@@ -1,10 +1,10 @@
 # A probabilistic Euclidean price for random partitions
 
-**Status.** Exact finite probability invariant. It extends the tensor paper's mean-width formula from deterministic shared labels to normalized random color channels, while retaining the channel amplitude. For a two-terminal random partition with connection probability \(p\), the price is exactly \(d\log_2(1+p)\), rather than the algebraic rank price \(d\) for every \(p>0\). Applied to the two current source components, this gives an information-geometric quantity whose order-\(R\) lower bound is equivalent to the desired non-Gaussian connection floor. No such lower bound is proved.
+**Status.** Exact finite probability identities and a restricted stochastic-network cut bound. The two-anchor quantity retains the connection amplitude: a binary noisy wire has width \(d\log_2(1+p)\). Under the original source prior, an order-\(R\) lower bound on this quantity is equivalent to the desired source-joining floor and would imply a Binder lower bound. The full four-terminal width does not isolate this floor: it already contains the two source wires at \(p=0\), and its max-information can diverge as a rare color pattern disappears. The cut bound proved below has the direction “information width is at most wire budget”; a lower bound on network cost cannot be substituted for a lower bound on the information width. No critical lower bound is proved.
 
 ## 1. Max-information across a cut
 
-For finite random variables \(X,Y\), define the order-\(\infty\) mutual information
+For finite random variables \(X,Y\), define
 \[
 I_\infty(X;Y)
 :=D_\infty(P_{XY}\Vert P_X\otimes P_Y)
@@ -12,12 +12,16 @@ I_\infty(X;Y)
 \frac{P_{XY}(x,y)}{P_X(x)P_Y(y)}.
 \tag{1.1}
 \]
-It is nonnegative, contracts under separate stochastic maps on \(X\) and \(Y\), and is additive under independent products:
+This is the max-relative entropy against the *actual product of the marginals*. No optimization over a replacement marginal is included; in particular it is not Sibson's order-\(\infty\) mutual information.
+
+It is nonnegative, contracts under independent local stochastic maps on \(X\) and \(Y\), and is additive under independent products:
 \[
 I_\infty((X_1,X_2);(Y_1,Y_2))
 =I_\infty(X_1;Y_1)+I_\infty(X_2;Y_2)
 \]
-when the two pairs are independent. These are the data-processing and tensor-product properties needed for a probability-preserving analogue of wire price.
+when the two pairs are independent. To see contraction directly, if
+\(P_{XY}\le cP_XP_Y\), applying the product stochastic kernel gives
+\(P_{X'Y'}\le cP_{X'}P_{Y'}\). Taking the least such \(c\) proves the claim. Product additivity follows by maximizing a product of likelihood ratios. A shared random local map is not a product kernel and is not covered by this argument.
 
 For a finite random vector \(X=(X_1,\ldots,X_m)\), with site positions \(x_i\in\mathbb R^3\), let
 \[
@@ -33,13 +37,11 @@ I_\infty(X_{I_{u,t}};X_{I_{u,t}^c})\,dt\,d\sigma(u),
 }
 \tag{1.2}
 \]
-taking the integrand to be zero if one side is empty. The integral is finite because the integrand vanishes outside the projection interval of the finite site set. It is translation- and rotation-invariant and scales linearly with spatial dilation.
+taking the integrand to be zero if one side is empty. The integral is finite for each fixed finite law, since its finitely many positive atom probabilities have a positive minimum and the integrand vanishes outside the projection interval. The functional is translation- and rotation-invariant and scales linearly with spatial dilation. Finiteness for each law does not imply continuity or a uniform bound along varying laws; Section 5 gives an explicit failure.
 
-## 2. Exact recovery of the tensor paper's mean-width law
+## 2. Exact recovery of the deterministic mean-width law
 
-Let \(\pi\) be a deterministic partition of the sites. Assign an independent uniform \(q\)-valued color to each block of \(\pi\), and let every site inherit its block's color. For a hyperplane cut, let \(c_\pi(u,t)\) be the number of blocks of \(\pi\) meeting both sides.
-
-The two sides share exactly \(c_\pi(u,t)\) independent uniform labels. All other labels are local to one side. Therefore
+Let \(\pi\) be a deterministic partition of the sites. Assign an independent uniform \(q\)-valued color to each block of \(\pi\), and let every site inherit its block's color. For a hyperplane cut, let \(c_\pi(u,t)\) be the number of blocks meeting both sides. The sides share exactly \(c_\pi(u,t)\) independent uniform labels; all other labels are local. Hence
 \[
 I_\infty(X_{I_{u,t}};X_{I_{u,t}^c})
 =c_\pi(u,t)\log_2q.
@@ -55,23 +57,27 @@ Integrating block by block gives
 \end{aligned}
 \tag{2.1}
 \]
-Here \(W(D)=2\int_{S^2}\operatorname{width}_u(D)d\sigma(u)\), the three-dimensional normalization of the paper's mean width. Thus the new functional agrees **exactly** with the sum of Euclidean spectral prices of the diagonal tensors of a deterministic partition.
+Here \(W(D)=2\int_{S^2}\operatorname{width}_u(D)d\sigma(u)\) is the three-dimensional normalization of the tensor paper's mean width. In particular, a segment of length \(d\) has \(W=d\), and a planar convex polygon has \(W\) equal to half its perimeter. The primary source is the pinned [mean-width theorem](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/ew.tex).
 
-For a random partition \(\Pi\), first sample \(\Pi\), then color its blocks independently and uniformly. The resulting color law is a normalized probability tensor. Its \(\mathcal W_\infty\) retains the probabilities of different partitions; it is not the average of (2.1), because \(I_\infty\) is nonlinear in mixtures.
+For a random partition \(\Pi\), first sample \(\Pi\), then color its blocks independently and uniformly. This gives a normalized probability tensor. Its \(\mathcal W_\infty\) can retain amplitude information that algebraic rank loses, but it need not determine the partition law. The realizable color collisions in [stochastic-partition-sewing.md](stochastic-partition-sewing.md) still apply. Moreover, the width is generally not the expectation of (2.1), since \(I_\infty\) is nonlinear in mixtures. There is no automatic faithful stochastic-sewing algebra behind this color encoding.
 
 ## 3. The noisy-wire calculation
 
-Let \(X,Y\) be uniform \(q\)-valued variables generated as follows: with probability \(p\), set \(Y=X\); with probability \(1-p\), draw \(Y\) independently and uniformly. Then
+Let \(X,Y\) be uniform \(q\)-valued variables generated by setting \(Y=X\) with probability \(p\), and drawing \(Y\) independently and uniformly with probability \(1-p\). Then
 \[
-P(X=x,Y=y)=
-\frac{p}{q}\mathbf1_{\{x=y\}}+\frac{1-p}{q^2},
+P(X=x,Y=y)
+=\frac{p}{q}\mathbf1_{\{x=y\}}+\frac{1-p}{q^2},
 \]
-and
+so
 \[
 \boxed{I_\infty(X;Y)=\log_2(1+(q-1)p).}
 \tag{3.1}
 \]
-For \(q=2\), this is \(\log_2(1+p)\). If the two variables are placed at sites \(x,y\), the hyperplane definition gives
+If the variables are placed at sites \(x,y\), then
+\[
+2\int_{S^2}|u\cdot(x-y)|\,d\sigma(u)=|x-y|
+\]
+and therefore
 \[
 \boxed{
 \mathcal W_\infty(X,Y;x,y)
@@ -79,53 +85,217 @@ For \(q=2\), this is \(\log_2(1+p)\). If the two variables are placed at sites \
 }
 \tag{3.2}
 \]
-At \(p=1\), this recovers the ordinary wire price \(|x-y|\log_2q\). At \(p=0\), it vanishes continuously. For binary colors and \(0\le p\le1\),
+For binary colors,
 \[
 p\le\log_2(1+p)\le\frac{p}{\ln2},
+\qquad 0\le p\le1.
 \tag{3.3}
 \]
-so a constant stochastic wire price per unit distance is equivalent to a constant connection probability.
+Thus this particular two-terminal width tends continuously to zero with the connection probability and is comparable to \(d p\).
 
-## 4. Exact interface to the Ising Binder deficit
+## 4. Exact interface to the Ising source average
 
-Condition on the four source endpoints and sample the two original independent currents with the unchanged source weights. Their two source pairs are each connected in their own current support. Assign an independent fair bit to every connected component of the **union** support. Let \(X_a\) and \(X_b\) be the colors at one red source and one blue source.
-
-If the two source components remain disjoint, \(X_a,X_b\) are independent. If they join, the colors agree. Hence, after averaging the current configurations,
+First work on a finite free graph \(\Gamma\) at the actual coupling \(\beta_c\), large enough to contain the fixed compact source profiles at scale \(R\). For four endpoints \(\mathbf a=(a,b,c,d)\), use the original independent sourced currents with sources \(\{a,c\}\) and \(\{b,d\}\). Write
 \[
-P(X_a=x,X_b=y)
-=\frac{p_R}{2}\mathbf1_{\{x=y\}}
-+\frac{1-p_R}{4},
+p_\Gamma(\mathbf a)
+=\mathbf P_\Gamma^{ac,bd}
+ \bigl(a\leftrightarrow b
+       \text{ in }\operatorname{supp}(n_r+n_b)\bigr).
 \]
-where \(p_R\) is the original source-weighted four-source joining probability at these endpoints. Therefore
+Each source pair is connected in its own current. Assign independent fair colors to the components of the entire union support, including the exterior. The anchor colors \(X_a,X_b\), after averaging the currents at these fixed endpoints, obey
+\[
+P_\Gamma(X_a=x,X_b=y\mid\mathbf a)
+=\frac{p_\Gamma(\mathbf a)}2\mathbf1_{\{x=y\}}
+ +\frac{1-p_\Gamma(\mathbf a)}4.
+\]
+Consequently
 \[
 \boxed{
-\mathcal W_\infty(X_a,X_b;a,b)
-=|a-b|\log_2(1+p_R).
+\mathcal W_\infty(P_\Gamma^{\mathbf a};a,b)
+=|a-b|\log_2(1+p_\Gamma(\mathbf a)).
 }
 \tag{4.1}
 \]
-The full four-terminal color vector can only increase the cut max-information relative to this two-anchor marginal, by data processing. Thus (4.1) is a rigorous lower contribution to the probabilistic Euclidean price of the source partition.
+The notation \(P_\Gamma^{\mathbf a}\) here denotes this two-anchor color law, not the current measure.
 
-For the prescribed separated source profiles, \(|a-b|\asymp R\) on the chosen cross-pair support. By (3.3), a positive order-\(R\) lower bound on the source-averaged stochastic wire price is equivalent to a positive lower bound on the original joining probability, and hence to the desired Binder deficit after retaining the already-paid Wick normalization fraction.
+Keep the endpoint prior explicit. With the original profiles and pairing,
+\[
+\pi_{\Gamma,R}(\mathbf a)
+=\frac{
+ f_1(a/R)f_2(b/R)f_3(c/R)f_4(d/R)
+ G_\Gamma(a,c)G_\Gamma(b,d)}
+ {C_{13,\Gamma,R}C_{24,\Gamma,R}},
+\tag{4.2}
+\]
+where the two \(C\)'s are their original pair normalizers. Define
+\[
+\bar p_{\Gamma,R}
+=\sum_{\mathbf a}\pi_{\Gamma,R}(\mathbf a)p_\Gamma(\mathbf a),
+\qquad
+\mathcal I_{\Gamma,R}
+=\sum_{\mathbf a}\pi_{\Gamma,R}(\mathbf a)
+ |a-b|\log_2(1+p_\Gamma(\mathbf a)).
+\tag{4.3}
+\]
+This averages the width of the conditional color law at its actual anchor positions. It does not first mix endpoint positions or reveal the sampled current configuration as an additional color variable.
 
-This construction retains the exact current law and all source normalizers. It does not condition on a favorable FK record. The source-component target-set decoder in [rooted-target-set-decoder.md](rooted-target-set-decoder.md) supplies an exact binary coefficient for the same conditional joining event, with zero nuisance terminals. The probabilistic price supplies the complementary amplitude-sensitive geometric quantity.
-
-## 5. Why this is not yet a proof
-
-The original tensor price is invariant under arbitrary local invertible transformations and therefore assigns the same full wire price to every nonzero two-terminal matrix \(P_p\), \(p>0\). The new \(\mathcal W_\infty\) deliberately restricts to normalized classical probability laws and local stochastic maps; it is not a spectral point on the full algebraic tensor semiring. The shifted-crossing theorem and CAT(0) extension do not automatically transfer to it. The positive-crossing obstruction is a warning that a probability-preserving crossing decomposition may not retain the algebraic rank saving.
-
-The precise new target is now:
+For the inherited separated compact profiles and fixed positive near/far ratio, there are constants \(c,C>0\), independent of \(R,\Gamma\), such that
+\(cR\le |a-b|\le CR\) on the endpoint support. Hence
 \[
 \boxed{
-\limsup_{R\to\infty}
-\frac1R\,
-\mathbb E_{\rm src}\,
-\mathcal W_\infty(X_a,X_b;a,b)>0.
+cR\,\bar p_{\Gamma,R}
+\le \mathcal I_{\Gamma,R}
+\le \frac{CR}{\ln2}\,\bar p_{\Gamma,R}.
+}
+\tag{4.4}
+\]
+No source-normalizer comparison is lost in these inequalities.
+
+At fixed \(R\), first exhaust the free graphs \(\Gamma\). The switching identity
+\[
+-U_{4,\Gamma}(a,b,c,d)
+=2G_\Gamma(a,c)G_\Gamma(b,d)p_\Gamma(\mathbf a)
+\]
+and convergence of the spin correlations identify the limit of each \(p_\Gamma(\mathbf a)\). The compact endpoint sum is finite at fixed \(R\), so (4.2)--(4.4) pass to the original free-exhaustion prescription. Denote the limits by \(\pi_R,p(\mathbf a),\bar p_R,\mathcal I_R\). This argument does not assert convergence in total variation of the complete infinite source-component records.
+
+After this fixed-scale volume limit, and only then along the inherited scale sequence, the already-paid Wick fraction gives the sufficient Binder bound
+\[
+\mathfrak B_R(\varphi)\ge w_*\bar p_R
+\ge \frac{w_*\ln2}{CR}\mathcal I_R,
+\qquad w_*>0.
+\tag{4.5}
+\]
+The four-source switching and profile normalization are those retained in [contact-activation.md](contact-activation.md), Section 4, and [critical-bond-cost.md](critical-bond-cost.md), Section 1. An order-\(R\) lower bound on \(\mathcal I_R\) is equivalent to a lower bound on this source-joining average, and is sufficient for the desired non-Gaussian Binder floor.
+
+The rooted target-set construction in [rooted-target-set-decoder.md](rooted-target-set-decoder.md) reads a *sufficient conditional hit event* after retaining the blue source component. If its probability is \(q_\Gamma(\mathcal H)\), then
+\[
+\bar p_{\Gamma,R}\ge
+\widetilde{\mathbf E}_{\Gamma,R}q_\Gamma(\mathcal H).
+\]
+This need not be equality: discarded blue components and other background excursions can produce additional full joining paths. The stable rooted readout therefore supplies a lower certificate for (4.3), rather than an exact decoder of every full-current joining mechanism.
+
+## 5. Exact four-terminal width and its limitation
+
+At fixed endpoints the full four-terminal color vector has the form
+\[
+(X_a,X_c,X_b,X_d)=(U,U,V,V),
+\]
+where \((U,V)\) has the binary noisy-wire law with parameter \(p=p_\Gamma(\mathbf a)\). A nontrivial hyperplane cut has one of three types:
+
+| Cut type | Variables observed on the two sides, up to repetitions | \(I_\infty\) for \(0\le p<1\) |
+|---|---|---|
+| Neither source pair split; the complete pairs are separated | \(U\mid V\) | \(\log_2(1+p)\) |
+| Exactly one source pair split | \(U\mid(U,V)\), or its symmetric form | \(1\) |
+| Both source pairs split | \((U,V)\mid(U,V)\) | \(2-\log_2(1-p)\) |
+
+For the last row, copying a finite variable \(Z\) to both sides gives
+\[
+I_\infty(Z;Z)=\log_2\frac1{\min_{z:P_Z(z)>0}P_Z(z)}.
+\]
+Here the least atom is \((1-p)/4\) for \(p<1\). At \(p=1\) these atoms disappear, \(U=V\) is one fair bit, and **every nontrivial cut has information \(1\)**. This is a discontinuity of max-relative entropy at a change of support.
+
+Let \(\lambda_0,\lambda_1,\lambda_2\) be twice the hyperplane measures of the three cut classes, respectively, with the same \(dt\,d\sigma\) measure as in (1.2). Put
+\[
+B_{\mathrm{wire}}=|a-c|+|b-d|,
+\qquad W_4=W(\{a,b,c,d\}).
+\]
+Counting split source pairs and nontrivial cuts gives
+\[
+B_{\mathrm{wire}}=\lambda_1+2\lambda_2,
+\qquad W_4=\lambda_0+\lambda_1+\lambda_2.
+\]
+The exact full width is therefore
+\[
+\boxed{
+\mathcal W_\infty^{(4)}(p)
+=B_{\mathrm{wire}}
+ +\lambda_0\log_2(1+p)
+ -\lambda_2\log_2(1-p),
+\quad 0\le p<1;
+\qquad
+\mathcal W_\infty^{(4)}(1)=W_4.
 }
 \tag{5.1}
 \]
-By (4.1)--(3.3), this is equivalent, up to fixed geometric constants, to the original non-Gaussian joining-probability target. A useful tensor-theoretic advance would be a lower bound on this normalized stochastic price from a positive, normalization-preserving crossing factorization of the source partition kernel. No such crossing inequality is proved here.
+
+Several consequences matter for the tensor transfer. First,
+\(\mathcal W_\infty^{(4)}(0)=B_{\mathrm{wire}}\asymp R\), even when the two source components never join. Second, if \(\lambda_2>0\), the full width diverges as \(p\uparrow1\), although its value at \(p=1\) is finite. Third, the exact original source-pair relations cannot be removed by declaring the two distant sites of each pair colocated.
+
+For example, take the source pairs to be the two diagonals of a planar rectangle with side lengths \(R,\rho R\), \(\rho>0\). No hyperplane separates the two complete intersecting diagonals, so
+\[
+\lambda_0=0,\qquad
+B_{\mathrm{wire}}=2R\sqrt{1+\rho^2},\qquad
+W_4=R(1+\rho),\qquad
+\lambda_2=B_{\mathrm{wire}}-W_4>0.
+\]
+Thus even the increase above the independent-wire baseline can be governed by rare unequal colors, rather than by a stable connection amplitude. This example is a finite geometry calculation, not a change in the prescribed Ising source profiles.
+
+Data processing does give
+\(\mathcal W_\infty^{(4)}\ge\mathcal W_\infty(X_a,X_b;a,b)\):
+for cuts separating the two anchors, discard the remaining coordinates locally; the two-anchor integrand is zero for other cuts. But the order-\(R\) baseline in (5.1) prevents using a lower bound on the full width as a lower bound on the two-anchor quantity. The latter is the amplitude probe in (4.3).
+
+The separate [marked information-deficit calculation](marked-information-deficit.md) uses Shannon information to subtract the two-wire baseline with a finite, continuous amplitude factor. It addresses this stability defect of the full max-information width; its remaining source-average lower bound is still an additional physical estimate.
+
+## 6. A cut-set bound for an explicitly restricted stochastic model
+
+Place a finite graph \(G=(V,E)\) at sites \(x_v\in\mathbb R^3\). Give each edge \(e\) an independent uniform label \(Z_e\in[q_e]\). At each vertex, sample an output from a normalized stochastic kernel depending only on its incident edge labels and independent private randomness. Outputs may be vectors or constants. There is no postselection, and the edge labels are independent before the local kernels are applied.
+
+For a vertex cut \(A\mid A^c\), let \(Z_\partial\) be the vector of labels on crossing edges and let
+\[
+Q_A=\prod_{e\in\partial A}q_e.
+\]
+Conditionally on \(Z_\partial\), the outputs on the two sides are independent: internal edge labels and private randomness are disjoint independent families. Writing their conditional probabilities as \(a_z(x),b_z(y)\),
+\[
+P(x,y)=\frac1{Q_A}\sum_z a_z(x)b_z(y)
+\le Q_A P_X(x)P_Y(y),
+\]
+since \(\sum_z a_zb_z\le(\sum_z a_z)(\sum_z b_z)\). Consequently
+\[
+\boxed{
+I_\infty(X_A;X_{A^c})
+\le\sum_{e\in\partial A}\log_2q_e.
+}
+\tag{6.1}
+\]
+Integrating over the geometric cuts yields
+\[
+\boxed{
+\mathcal W_\infty(X;x)
+\le\sum_{e=\{v,w\}\in E}|x_v-x_w|\log_2q_e.
+}
+\tag{6.2}
+\]
+The identity used for each edge is the same segment integral as in (3.2). Discarding unobserved outputs preserves the bound.
+
+This is an exact cut-set theorem for the stated independent-edge, local-readout model. A general normalized tensor network, a posterior obtained by conditioning, or a multistage protocol with interacting messages does not automatically have this conditional-independence representation. Its use would require a separate construction.
+
+Most importantly, (6.2) gives a lower bound on the wire budget *from a known information width*. Its converse is false. In the two-vertex version, supply one shared fair edge bit \(Z\) at budget \(d\), set \(X=Z\), and set \(Y=Z\oplus N\), where \(N\) is an independent bit with
+\[
+P(N=1)=\frac{1-p}{2}.
+\]
+This realizes exactly the noisy binary wire for every \(p\in[0,1]\). For \(p>0\), a realization in this two-vertex independent-edge model requires at least one shared nontrivial label, so its minimal wire budget is \(d\); nevertheless
+\[
+\mathcal W_\infty=d\log_2(1+p)\longrightarrow0
+\quad\text{as }p\downarrow0.
+\tag{6.3}
+\]
+Thus even a lower bound on the minimal allowed network budget need not imply a comparable lower bound on this information width. A matching construction or an additional quantitative theorem would be needed. There is no proved “irreducible stochastic price” characterization of \(\mathcal W_\infty\) here.
+
+## 7. Remaining critical target
+
+The original tensor price is invariant under arbitrary local invertible transformations. Every binary two-terminal matrix \(P_p\) with \(p>0\) has rank two and hence the full algebraic wire price \(d\), irrespective of its probability amplitude. The two-anchor \(\mathcal W_\infty\) instead uses normalized classical laws and local stochastic maps. It is not a spectral point on the full algebraic tensor semiring, so the shifted-crossing theorem and CAT(0) extension do not transfer automatically. The [positive-crossing obstruction](euclidean-price-audit.md) still applies to a proposed nonnegative implementation in the fixed wire basis.
+
+The unresolved sufficient target is
+\[
+\boxed{
+\limsup_{R\to\infty,\ R\in\mathrm{SQ}}
+\frac{\mathcal I_R}{R}>0.
+}
+\tag{7.1}
+\]
+By (4.4), this is an equivalent reformulation of the original source-joining floor on that sequence, not an independent estimate toward it. The finite cut theorem (6.2), the deterministic mean-width theorem, and the full four-terminal width each fail to supply the required direction by themselves. A useful continuation must prove a lower bound on the **original source-averaged two-anchor amplitude**, or on a sufficient rooted certificate whose full original average is retained.
 
 ## Verification
 
-The deterministic-partition identity (2.1) follows by counting the independent block labels crossing each hyperplane. The noisy-wire formula (3.1) is a direct four-entry calculation. The Ising relation (4.1) follows by conditioning on whether the two source components are joined. These are exact finite probability identities; no critical exponent or numerical input is used.
+The deterministic partition formula follows by counting shared independent labels. The noisy-wire and four-terminal formulas follow from their displayed atom probabilities. The source-average comparison retains the original current law, endpoint weights, and free-volume order. The restricted network theorem follows from conditional independence and a single nonnegative sum inequality. All results in this note are exact finite identities or inequalities; no numerical experiment, critical exponent, or new infinite-component convergence assertion is used.
+

@@ -1,21 +1,77 @@
 # Status
 
-**State:** open. The latest continuation gives an exact source-component target-set interface with zero nuisance terminals. The revealed red source component, enlarged by the independent full-current completion, is a connected target bundle of mean width at least \(cR\) on every source record. Conditional on the blue auxiliary FK source component, the root-to-bundle joining probability is read by one binary equality-color coefficient with unit stability constant. A probability-sensitive max-information width is also defined; it exactly recovers the deterministic partition mean-width price and assigns a noisy wire the amplitude-sensitive value \(d\log_2(1+p)\). No order-\(R\) lower bound for this stochastic price, no critical connection floor, and no non-Gaussianity are proved.
+**State:** open. The latest result is a continuous marked Shannon information deficit, with an exact source-joining formula, a paid local compression error, and a sharp bound for removing a source-record reveal. It retains the critical current law, fixed endpoint profiles, original two-point normalizers, and fixed-scale free-volume order. No positive critical connection floor or non-Gaussianity is proved.
 
 ## Latest result
 
-### Source-component target bundle: no nuisance terminals
+### A geometric deficit that retains the joining amplitude
 
-For each original source record, reveal the red native parity and the independent Bernoulli completion of the full two-current support. Its red-source component \(B_R\) is connected and has \(W(B_R)\ge |a-c|\ge cR\). Conditional on the independent blue auxiliary FK source component, the blue parity remains uniform on its source affine cycle space; the blue source pair is always connected. Contract that pair to a root and take every vertex of \(B_R\) as a target terminal. The rooted event that the blue root component meets \(B_R\) is sufficient for full four-source joining. It is read exactly by the binary coloring root \(0\), all targets \(1\), with decoder condition number \(L_0=1\), regardless of \(|B_R|\). The conditional probability and source-weighted averaging are recorded in [rooted-target-set-decoder.md](../work/rooted-target-set-decoder.md).
-
-### Probability-sensitive Euclidean price
-
-For a finite classical random vector placed in \(\mathbb R^3\), integrate order-\(\infty\) mutual information across affine hyperplane cuts. The resulting \(\mathcal W_\infty\) is monotone under local stochastic maps and additive under independent products. For a deterministic partition with independent uniform colors per block, it equals exactly \(\sum_{D\in\pi}W(D)\log_2q\), the sum of the tensor paper's diagonal-block prices. For a binary noisy wire whose endpoints are connected with probability \(p\),
+For the full four-terminal component-color law with source pairs \(ac\mid bd\), define
 \[
-\mathcal W_\infty=d\log_2(1+p).
+S=|a-c|+|b-d|,\qquad
+g=S-W(\{a,b,c,d\}),\qquad
+j(p)=1-h_2((1-p)/2).
 \]
-Thus the source-pair color channel carries an amplitude-sensitive stochastic price. A positive order-\(R\) lower bound on its original-source average is equivalent to the desired positive joining probability. The definition, proofs, and limitations are in [probabilistic-euclidean-price.md](../work/probabilistic-euclidean-price.md). This is a new probability invariant, not a spectral point on the unrestricted algebraic tensor semiring; shifted crossing has not been transferred.
+The hyperplane integral of Shannon mutual information satisfies
+\[
+\boxed{\mathcal W_1=S-g\,j(p),\qquad
+\Delta=S-\mathcal W_1=g\,j(p).}
+\]
+The center rectangle has \(g/R=2\sqrt{1+\rho^2}-1-\rho>0\). The allowed profile perturbations alter this ratio by at most \(8\eta\), so \(g_-R\le g\le g_+R\) on the entire original endpoint prior. The positive geometry is paid by the existing compact source sector, without selecting a favorable sampled record.
 
+Writing \(\mathcal D_R=E_{\pi_R}\Delta\) after fixed-\(R\) free exhaustion gives
+\[
+\frac{g_-}{2\ln2}\bar p_R^{\,2}
+\le\frac{\mathcal D_R}{R}
+\le g_+\bar p_R,\qquad
+\mathfrak B_R(\varphi)\ge
+\frac{w_*}{g_+}\frac{\mathcal D_R}{R}
+\]
+on the inherited SQ scales. Thus a positive order-\(R\) deficit would give the required Binder floor. Geometry alone does not supply this deficit: \(p=0\) is an admissible source-color channel at the same positions.
+
+### The original marked compression error controls the geometric error
+
+A physical refinement only retains true connections. Restore its two source-pair identifications as certified logical relations, retaining their physical positions and the baseline \(S\). If the full original average of the resulting marked loss is at most \(\delta_R\), then
+\[
+\boxed{0\le\mathcal D_R-\mathcal D'_R
+\le g_+R\,h_2(\delta_R/2).}
+\]
+Here \(\mathcal D'_R\) can be defined using a fixed-\(R\) liminf of refined finite-volume deficits; no whole-record convergence is assumed. The previously proved one-box theorem supplies
+\[
+\delta_R\le\min\{1,C\ell^2A_R^2\mathcal L_R/R\}
+\]
+for its allowed fixed source-free support and original source law. Consequently vanishing paid marked loss preserves the deficit per unit scale, with no factorial interface-class factor. This does not justify macroscopic tilings or unpriced adaptive locations. The identity, geometry, source normalization, and entropy-modulus proof are in [marked-information-deficit.md](../work/marked-information-deficit.md).
+
+### A reveal can be removed with a sharp nonlinear bound
+
+For a legitimate pre-color record \(\mathcal H\),
+\[
+E\,j(p_{\mathcal H})-j(p)
+=I(\mathcal H;X_a\oplus X_b)\in[0,p-j(p)].
+\]
+A full reveal gives \(E j(p_{\mathcal H})=p\), whereas \(j(p)\asymp p^2\). Conditional information therefore cannot be substituted for unrevealed information with a uniform linear comparison.
+
+For the separate synthetic channel of a sound rooted certificate \(q_{\mathcal H}\le p_{\mathcal H}\), let
+\(\mathcal A_R=E_{\pi_R}[g\,E(j(q_{\mathcal H})\mid a,b,c,d)]\) and
+\(\bar g_R=E_{\pi_R}g\). Then
+\[
+\boxed{\mathcal D_R\ge
+\bar g_R j(\mathcal A_R/\bar g_R)
+\ge\frac{\mathcal A_R^2}{2\ln2\,\bar g_R}.}
+\]
+The finite-volume inequality passes with a \(\limsup\) for \(\mathcal A_R\) at fixed \(R\). Also \(\bar p_R\ge\mathcal A_R/(g_+R)\). These are exact conversion bounds under the original weights, not a lower estimate for \(\mathcal A_R\). See [source-reveal-information.md](../work/source-reveal-information.md).
+
+### Corrected role of max-information width and rooted decoding
+
+The two-anchor max-information width still equals \(d\log_2(1+p)\) and detects the desired amplitude. The complete four-terminal width instead contains both source wires already at \(p=0\) and has a rare-atom divergence when cuts split both pairs and \(p\uparrow1\). The independent-edge local-readout cut theorem gives only
+\[
+\mathcal W_\infty\le\sum_e |e|\log_2q_e.
+\]
+A minimum-budget lower bound cannot reverse this inequality; the noisy shared-bit channel is an exact counterexample. The restricted model, correct source averaging, and full cut calculation are in [probabilistic-euclidean-price.md](../work/probabilistic-euclidean-price.md).
+
+The [rooted target-set decoder](../work/rooted-target-set-decoder.md) remains a unit-stable binary final readout when all non-root terminals are targets. Its actual Ising application is a finite-volume direct-hit lower certificate; it handles target/source overlap, keeps proper FK supplementation and original record weights, and claims only the target-width lower bound \(W\ge cR\). Logical root identification is not a free physical contraction, and marginalizing all nuisance vertices does not establish an efficient local tensor representation.
+
+## Previous result
 
 ### High-color encoding is injective but factorially ill-conditioned
 
@@ -258,11 +314,13 @@ The detailed factorization, partition kernel, triangle calculation, total-variat
 
 ## Next step
 
-Construct a distribution-sensitive stochastic partition reduction whose retained source-joining mass can be estimated, while paying the marked error and every adaptive interface choice. The new small-box refinement theorem allows sparse physical modifications but does not license deleting an entire macroscopic tiling. Large random port bundles must retain their original law. The earlier useful two-terminal composition and compatible closed-cut estimate remain available inside this framework.
+Construct an original-law stochastic partition reduction whose retained marked Shannon deficit has an order-\(R\) lower bound. Pay its physical refinement error through the entropy modulus above, and any conditional revelation through the sharp nonlinear conversion. The small-box theorem allows sparse physical modifications but does not license deleting an entire macroscopic tiling. Large random port bundles retain their original law, and all adaptive locations retain their paid loss. The earlier two-terminal composition and compatible closed-cut estimate remain available for constructing a sufficient certificate.
 
 The next claimed advance toward non-Gaussianity must be a new source-weighted estimate for those actual families. The finite identities and examples above are tools and route tests; they are not that estimate.
 
 ## Verification
+
+The new Shannon cut identity, positive-gap geometry, compression continuity, reveal chain rule, sharp nonlinear conversion, and max-information cut theorem were independently cross-checked. The mean-width primary source and the original compact source-profile/Wick formulas were reread at their pinned commits. The rooted application was checked for target overlap, FK dependence, retained source normalization, and fixed-scale free exhaustion. The high-color note now distinguishes a sharp local condition number from an unproved necessary precision for all fixed-tolerance recovery problems. These are proof audits; no new numerical experiment was needed.
 
 The new two-terminal factorization, diamond and neutral examples, tree-prism survival/capacity calculation, and source-weighted connectivity estimate were checked directly and independently within this continuation. The source-input audit traced CT containment through NMT and TH, distinguishing a Gaussian profile from a Gaussian field. No numerical critical-scaling evidence is used. This is an internal mathematical check, not a claim of external peer review.
 

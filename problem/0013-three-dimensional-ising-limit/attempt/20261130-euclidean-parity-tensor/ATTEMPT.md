@@ -2,27 +2,94 @@
 
 **Target.** The non-Gaussian component of problem 0013 for the zero-field nearest-neighbor critical Ising model on \(\mathbb Z^3\). The full scaling-limit, OS, and conformal clauses remain outside the result of this attempt.
 
-**Route.** Retain normalized probability tensors and distinguished source events alongside Euclidean price. Reveal the red source component together with the exact independent full-current completion; use it as a macroscopic target bundle for the unrevealed blue source component. Encode the resulting rooted partition event with its marked binary color coefficient. In parallel, extend the deterministic mean-width price to a probability-sensitive max-information width, and seek a source-weighted lower bound on that stochastic price.
+**Route.** Keep the original source-weighted partition law and its marked connection event. Compare the Shannon information width of the four source colors with the two certain source wires. On the existing crossed source sector, their difference is a positive geometric factor times the actual connection information. Control physical approximation errors and the information added by a legitimate reveal before using conditional tensor kernels.
 
-**Status.** A sharp rooted target-set decoder has been proved: its condition number depends only on the number of nuisance terminals, not the target-bundle size. The actual red source component plus the independent full-current completion gives a source-anchored target bundle on every record, with mean width at least \(cR\) and zero nuisance terminals; its conditional joining probability is read by one binary tensor coefficient with unit error constant. A new max-information width functional exactly recovers the tensor paper's deterministic partition price and assigns a noisy binary wire the value \(d\log_2(1+p)\), retaining its connection amplitude \(p\). The critical lower bound on this stochastic price remains open.
+**Status.** An exact marked-deficit identity and two quantitative passage theorems are proved. The deficit is \(\Delta=g\,j(p)\), where \(g\asymp R\) throughout the prescribed endpoint prior and \(j(p)=1-h_2((1-p)/2)\asymp p^2\). The existing original-law marked compression estimate yields an entropy-modulus error bound for this deficit. Revealed conditional certificates pass to the unrevealed deficit by a sharp nonlinear inequality. The earlier max-information width has been audited: its full four-terminal version contains the source-wire baseline and has a rare-atom instability, and its network cut bound has only the upper-bound direction. No positive critical deficit has been estimated.
 
-**Conclusion.** The relevant interface is a random macroscopic source component, not a prescribed finite port set. The algebraic price controls its geometric scale, while the marked coefficient and max-information width retain the missing probability amplitude. The next target is a source-weighted order-\(R\) lower bound on this probability-sensitive price. No non-Gaussian subsequence is proved.
+**Conclusion.** The tensor-inspired route now has a continuous amplitude-sensitive geometric observable, a paid local approximation error, and an explicit removal-of-reveal bound. These results preserve a connection lower bound if one is supplied; they do not produce that lower bound. No non-Gaussian subsequence is proved.
 
-## Latest continuation: source-component bundle and probabilistic price
+## Latest continuation: a marked information deficit
 
-The exact rooted target-set decoder is in [rooted-target-set-decoder.md](work/rooted-target-set-decoder.md). For a root \(r\), target set \(B\), and \(N\) nuisance terminals, its sharp color-decoder constant is
+At fixed endpoints write
 \[
-L_N=\sum_{j=0}^{N}\binom Nj2^{N-j}F_j
-\sim\frac{2N!}{(\log2)^{N+1}},
-\qquad F_j=\sum_kS(j,k)k!.
+S=|a-c|+|b-d|,\qquad
+g=S-W(\{a,b,c,d\}),\qquad
+j(p)=1-h_2((1-p)/2).
 \]
-When \(N=0\), two colors read the root-to-\(B\) event from one coefficient with constant one, independent of \(|B|\).
+Each original current joins its own source pair. After fair component coloring of the full union, the four colors are therefore \((U,V,U,V)\), with the two-bit noisy-wire parameter equal to the original full joining probability \(p\). Integrating Shannon mutual information over geometric cuts gives the exact identity
+\[
+\boxed{\mathcal W_1=S-g\,j(p),\qquad
+\Delta:=S-\mathcal W_1=g\,j(p).}
+\]
+The center rectangle has
+\[
+g_0=R[2\sqrt{1+\rho^2}-1-\rho]>0.
+\]
+Every endpoint in the actual compact profile moves by at most \(\eta R\), changing \(g\) by at most \(8\eta R\); the prescribed \(\eta<\rho/20\), \(\rho<1/10\) therefore give fixed \(g_-R\le g\le g_+R\). No new endpoint conditioning is introduced.
 
-For the actual source law, reveal the red native parity and the independent Bernoulli completion of the full two-current support. The component \(B_R\) containing the red source pair is then physically connected and satisfies \(W(B_R)\ge cR\) on every source record. Conditional on the independent blue auxiliary FK source component, its uniform blue affine parity induces a partition on the blue root pair and all of \(B_R\). Contract the always-connected blue source pair into one root. The event that this root block meets \(B_R\) is a sufficient four-source joining event, and its conditional probability is exactly one minus a single binary equality-color coefficient. No fixed four-port event or favorable-record reweighting is used.
+Let \(\mathcal D_R=E_{\pi_R}[g\,j(p)]\), after fixed-\(R\) free exhaustion and with the original two-point endpoint prior. Then
+\[
+\frac{g_-}{2\ln2}\bar p_R^{\,2}
+\le\frac{\mathcal D_R}{R}
+\le g_+\bar p_R,\qquad
+\mathfrak B_R(\varphi)\ge
+\frac{w_*}{g_+}\frac{\mathcal D_R}{R}
+\]
+on the inherited SQ scales. An order-\(R\) deficit is thus equivalent to a positive joining floor on this sector and would imply a Binder floor. This is an exact reformulation, not an independently established lower estimate. The proof is in [marked-information-deficit.md](work/marked-information-deficit.md).
 
-The note [probabilistic-euclidean-price.md](work/probabilistic-euclidean-price.md) defines a probability-sensitive extension of the deterministic mean-width formula using order-\(\infty\) mutual information across hyperplane cuts. For a deterministic partition, it equals the sum of the tensor-paper prices of its diagonal blocks. For a binary noisy wire with connection probability \(p\), it is \(d\log_2(1+p)\), not the full rank price \(d\) for every \(p>0\). Applied to the two source components, this turns the non-Gaussianity target into an order-\(R\) lower bound on the source-weighted stochastic information price.
+The same note transfers the existing marked physical compression bound into this observable. Restore the two source-pair identifications in a physical refinement as known logical relations, retaining all four spatial positions. If its original averaged marked loss is at most \(\delta_R\), then
+\[
+\boxed{0\le\mathcal D_R-\mathcal D'_R
+\le g_+R\,h_2(\delta_R/2).}
+\]
+The refined deficit is defined by a fixed-\(R\) liminf when no refined-record limit is known. For modifications inside one allowed fixed source-free box,
+\[
+\delta_R\le
+\min\{1,C\ell^2A_R^2\mathcal L_R/R\}.
+\]
+Whenever this paid loss vanishes, the normalized deficit changes by \(o(1)\). No number-of-classes factor enters; the physical support and adaptive-selection restrictions remain.
 
-This max-information functional is not the tensor paper's algebraic spectral point and does not inherit shifted crossing automatically. The positive-crossing obstruction remains relevant. The missing result is a probability-preserving crossing or information-flow lower bound under the original critical source law.
+## Revealing a source record has an exact information cost
+
+Let \(\mathcal H\) be an original-law record disclosed before drawing the fresh component colors, and \(p_{\mathcal H}=P(J=1\mid\mathcal H)\). The exact mixture identity is
+\[
+E\,j(p_{\mathcal H})-j(p)
+=I(\mathcal H;X_a\oplus X_b).
+\]
+For a sound rooted conditional certificate \(q_{\mathcal H}\le p_{\mathcal H}\), use its separate normalized synthetic channel and set
+\[
+\mathcal A_R=E_{\pi_R}\bigl[g\,E(j(q_{\mathcal H})\mid a,b,c,d)\bigr],
+\qquad \bar g_R=E_{\pi_R}g.
+\]
+At finite volume, and with \(\limsup\) for the certificate average after fixed-scale exhaustion,
+\[
+\boxed{\mathcal D_R\ge
+\bar g_R\,j(\mathcal A_R/\bar g_R)
+\ge\frac{\mathcal A_R^2}{2\ln2\,\bar g_R}.}
+\]
+This nonlinear conversion is sharp for the abstract source-channel class. A linear removal-of-reveal bound fails: revealing \(J\) changes \(g j(p)\) to \(gp\), whose ratio can diverge when \(p\) is small. The original source prior and all failed records remain in the average. See [source-reveal-information.md](work/source-reveal-information.md).
+
+## Audit of the earlier probability price
+
+The two-anchor max-information width remains valid and equals \(d\log_2(1+p)\). Its full four-terminal counterpart has the source-wire baseline \(S\) even at \(p=0\), and a term \(-\lambda_2\log_2(1-p)\) from cuts splitting both source pairs. It can diverge as \(p\uparrow1\), followed by a finite value at \(p=1\). The Shannon deficit avoids this instability within the calibrated source-color family.
+
+For independent uniform edge labels and independent local stochastic readouts, the proved cut-set theorem is
+\[
+\mathcal W_\infty\le\sum_e |e|\log_2q_e.
+\]
+A lower bound on the minimum realization budget does not imply an information-width lower bound: even the two-vertex noisy channel has minimum nontrivial label budget \(d\) for every \(p>0\), while its information width tends to zero. The model assumptions, exact four-terminal formula, and counterexample are in [probabilistic-euclidean-price.md](work/probabilistic-euclidean-price.md). No probability-preserving shifted-crossing theorem is inferred.
+
+## Previous continuation: stable rooted readout
+
+The rooted target-set decoder in [rooted-target-set-decoder.md](work/rooted-target-set-decoder.md) is exact. For \(n_0\) nuisance terminals its sharp constant is
+\[
+L_{n_0}=\sum_{r=0}^{n_0}\binom{n_0}{r}2^{n_0-r}F_r
+\sim\frac{2n_0!}{(\ln2)^{n_0+1}},
+\qquad F_r=\sum_jS(r,j)j!.
+\]
+With no nuisance terminals, a root colored \(0\) and all targets colored \(1\) read the hit probability from one raw equality coefficient with constant one.
+
+In finite free volume, reveal the red parity and the independent full-current completion, and use the red-source component as target. It has \(W\ge |a-c|\ge cR\); no uniform upper width is asserted. The properly supplemented blue auxiliary FK graph retains the conditional uniform blue parity. Logical identification of the always-connected blue source pair supplies a root, and an overlap with the target is handled as a certain hit. The resulting direct-hit event is sufficient for full joining but can omit neutral relays. This is a stable final readout after marginalization, not an efficient compositional compression or a free spatial contraction.
 
 ## Previous continuation: high-color conditioning
 
@@ -141,6 +208,10 @@ Here the expectation includes the original source bias and, when used, the origi
 
 ## Reading map
 
+* [Marked Shannon deficit, source geometry, and paid compression continuity](work/marked-information-deficit.md).
+* [Source disclosure cost and sharp removal-of-reveal bound](work/source-reveal-information.md).
+* [Two-anchor max-information width and the limits of its network cut bound](work/probabilistic-euclidean-price.md).
+* [Sharp rooted target-set readout and its direct-hit source certificate](work/rooted-target-set-decoder.md).
 * [Positive crossing rank obstruction, stochastic error, and verified Euclidean price](work/euclidean-price-audit.md).
 * [Probability-preserving partition sewing and realizable binary-color counterexamples](work/stochastic-partition-sewing.md).
 * [High-color injectivity and the exact marked-decoder condition number](work/partition-color-conditioning.md).
