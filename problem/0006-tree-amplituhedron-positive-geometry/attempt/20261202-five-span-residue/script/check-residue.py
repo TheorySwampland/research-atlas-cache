@@ -352,3 +352,50 @@ def check_projected_wall(lo, hi, active, delta, normalized):
 if not triple:
     check_projected_wall(3,4,(1,2,3),-8928,(-48771072,-23623488,-27179712))
     check_projected_wall(2,3,(1,2,9),-82944,(-11943936,-199065600,-597196800))
+
+
+def check_full_fiber_wall():
+    cols = source_cols(0, 0)
+    cols[4] = [x+F(2*a-b,100) for x,a,b in zip(cols[3],cols[5],cols[6])]
+    for inds in combinations(range(1,10),4):
+        minor = constant_det([cols[j-1] for j in inds])
+        zero = sum(j>=6 for j in inds)>=3 or {4,5}.issubset(inds) and inds[2]>=6
+        assert minor == 0 if zero else minor > 0
+
+    L = (1,2,3,4,8,9)
+    u0, v0 = cols[6:8]
+    base = constant_det([cols[0],cols[1],u0,v0])
+    assert base > 0
+
+    def value(i,t):
+        inds = sorted((i-1+j)%9+1 for j in range(4))
+        c = [[x+kap[j-1]*(u*t[0]+v*t[1]) for x,u,v in zip(cols[j-1],u0,v0)]
+             for j in inds]
+        # D4/[c4,c5,u0,v0] extends to the coefficient of the exterior
+        # pair (6,7) in the fixed exterior basis.
+        if i == 4:
+            return F(constant_det([cols[0],cols[1],*c[2:]]),base)
+        return constant_det(c)
+
+    h = {i:value(i,(0,0)) for i in L}
+    G = {i:[value(i,t)-h[i] for t in ((1,0),(0,1))] for i in L}
+    total = F(0)
+    for i,j in ((1,2),(1,4),(2,8),(3,4),(4,8),(8,9)):
+        u,v=G[i]
+        w,z=G[j]
+        g=u*z-v*w
+        assert g
+        t=(F(v*h[j]-z*h[i],g),F(w*h[i]-u*h[j],g))
+        q=1+kap[6]*t[0]+kap[7]*t[1]
+        assert q
+        contrib=F(1,abs(g)*q)
+        for l in set(L)-{i,j}:
+            assert value(l,t)
+            contrib/=value(l,t)
+        total+=contrib
+    assert total
+    print("45 exterior-quotient wall: full-dimensional positive fiber; nonzero six-term H coefficient:",total)
+
+
+if not triple:
+    check_full_fiber_wall()
