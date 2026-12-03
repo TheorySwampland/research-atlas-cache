@@ -284,3 +284,71 @@ def check_reduced_fiber():
 
 if not triple:
     check_reduced_fiber()
+
+
+def check_projected_wall(lo, hi, active, delta, normalized):
+    cols = source_cols(0, 0)
+    cols[hi-1] = cols[lo-1][:]
+    values = [constant_det([cols[j] for j in inds]) for inds in combinations(range(9), 4)]
+    assert min(values) == 0 and sum(v > 0 for v in values) == 84
+
+    def cyclic(i):
+        return tuple(sorted((i-1+j) % 9+1 for j in range(4)))
+
+    def normal_gradient(inds):
+        return [constant_det([[int(q==j) for q in range(4)] if i==hi else cols[i-1]
+                              for i in inds]) for j in (1, 2, 3)]
+
+    basis = [normal_gradient(cyclic(i)) for i in active]
+    assert constant_det(basis) == delta
+    retained = (1, 2, 3, 4, 5, 6, 9)
+    hit = []
+    for inds in combinations(retained, 4):
+        val = constant_det([cols[i-1] for i in inds])
+        if not {lo, hi}.issubset(inds):
+            assert val > 0
+            continue
+        assert val == 0
+        g = normal_gradient(inds)
+        coeff = tuple(F(constant_det([g if i==j else u for j,u in enumerate(basis)]), delta)
+                      for i in range(3))
+        assert all(x >= 0 for x in coeff) and any(coeff)
+        if inds not in tuple(map(cyclic, active)) and 0 in coeff:
+            # A row with a zero can be supported by two basis rows with at least one
+            # other column in common: all three functionals annihilate that column.
+            supported = [set(cyclic(i)) for i,x in zip(active, coeff) if x]
+            assert len(supported) == 2
+            assert (set.intersection(set(inds), *supported) - {lo, hi})
+        hit.append(coeff)
+    assert len(hit) == 10
+
+    b, c = cols[6:8]
+    L = (1, 2, 3, 4, 8, 9)
+
+    def eval_at(i, t):
+        return constant_det([[x + kap[j-1]*(t[0]*u + t[1]*v)
+                              for x,u,v in zip(cols[j-1], b, c)] for j in cyclic(i)])
+
+    h = {i: eval_at(i, (0, 0)) for i in L}
+    grad = {i: [eval_at(i,t)-h[i] for t in ((1,0),(0,1))] for i in L}
+    assert set(active) == {i for i in L if h[i]==0}
+    cross = [constant_det([grad[i],grad[j]]) for i,j in zip(active, active[1:]+active[:1])]
+    assert tuple(cross) == normalized and all(x<0 for x in cross)
+    incidents = []
+    for i,j in ((1,2),(1,4),(2,8),(3,4),(4,8),(8,9)):
+        u,v=grad[i]
+        w,z=grad[j]
+        g=u*z-v*w
+        assert g
+        t=(F(v*h[j]-z*h[i],g), F(w*h[i]-u*h[j],g))
+        assert 1+kap[6]*t[0]+kap[7]*t[1]
+        zeros=tuple(k for k in L if eval_at(k,t)==0)
+        if len(zeros)>2:
+            incidents.append(((i,j),zeros,t))
+    assert incidents == [((1,2),active,(0,0))]
+    print(f"Projected {lo}||{hi} wall: one pole from the (1,2) root, triangle collapses.")
+
+
+if not triple:
+    check_projected_wall(3,4,(1,2,3),-8928,(-48771072,-23623488,-27179712))
+    check_projected_wall(2,3,(1,2,9),-82944,(-11943936,-199065600,-597196800))

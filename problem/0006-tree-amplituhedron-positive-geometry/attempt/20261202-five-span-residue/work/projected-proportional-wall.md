@@ -1,0 +1,33 @@
+# Degree-one residues on two projected proportional-column walls
+
+For the rank-four nine-point five-span target ridge, there are smooth boundary patches obtained by the source degenerations \(3\parallel4\) and \(2\parallel3\). The positive lifting triangle collapses to one point at each wall. The six-term formula has only one singular term there and its residue is the degree-one pushforward of the independently normalized positive source boundary form. These are two local target normalization results, not a classification of all boundaries.
+
+## Source orthant
+
+Use the moment-curve fixture and notation of [the six-term formula](five-span-source-form.md), with \(c_4=c_3\) for the first wall or \(c_3=c_2\) for the second. In each case the exterior rank is two and all six ordered exterior pair minors remain positive in their positive orientation. The source has exactly 84 positive four-minors. The positive insertion coordinates for exterior columns 7 and 8 remain strict; only the retained seven-column Grassmannian inequalities need checking.
+
+For the pair \(l,l+1\), keep the other retained columns fixed and use displacement of \(c_{l+1}\) modulo \(c_l\) as three normal coordinates. Write the first component of that displacement as zero. The only nonstrict retained minors are the ten containing the pair. They are linear in this displacement. For \(3\parallel4\) the three basis minors are \((D_1,D_2,D_3)\); for \(2\parallel3\) they are \((D_1,D_2,D_9)\). The determinants of their normal coefficient matrices are respectively \(-8928\) and \(-82944\) and the [exact check](../script/check-residue.py) verifies all ten expansions in each basis have nonnegative coefficients. Every zero coefficient outside the basis rows is structural: the corresponding minor and the two basis rows on which it is supported share a third column besides the pair. All three linear forms on the three-dimensional quotient then annihilate that column, so the absent third component stays zero on the proportional-column stratum. The other coefficients are strict and stay so in a neighborhood of the fixture. The same linear inversion works for nearby other columns and coefficients. Thus the positive source ridge is locally the orthant of these three independent minors, and the source form has the usual normalized ordered triple residue there. Equivalently its coefficient is computed directly from the product form in the source chart, restricting all strict denominators and taking the Jacobian of the three minor coordinates.
+
+## Collapsing fiber and image wall
+
+Over a smooth target ridge point \(Y\) choose an exterior-rank-two lift \(C(Y)\) and use the affine coordinates \(C(Y)+E(Y)t\kappa^t\) of the rank-two fiber. Here the lift can be chosen smoothly through the fixture. In fact, with \(U\) the source coordinate span of labels 1 through 5 and \(W\) the fixture source plane, \(W+U\) is disjoint from the external kernel. In the exterior quotient this is the independence of the restriction of \(\kappa\) from the two exterior rows. Extend \(W+U\) to a complement of the kernel. The inverse on this complement sends \(Y\) to a source plane with the same two-dimensional intersection with \(U\) as the intersection of \(Y\) with the first-five external span. This is a section through the fixture, and in particular the rank-two source ridge map is a submersion there.
+
+Write \(D_i=h_i(Y)+g_i(Y)t\) for the three active minors. With \(E=[c_7,c_8]\) at the fixtures their gradient rows and cyclic cross products are
+\[
+\begin{array}{c|c|c}
+ & g_i\ \text{in active order} & \det(g_i,g_{i+1})\ \text{cyclically}\\ \hline
+3\parallel4 &(-25872,-33768),(25200,34776),(-1512,-3024)
+&-48771072,-23623488,-27179712\\
+2\parallel3 &(-25056,-33264),(7776,10800),(28800,14400)
+&-11943936,-199065600,-597196800
+\end{array}
+\]
+Hence near each image the three normals span the plane with a positive relation \(\sum_i\mu_i g_i=0\), using the negative cross products of the other two rows. For \(H(Y)=\sum_i\mu_i h_i(Y)\), the map \(t\mapsto(D_i)_i\) is an affine isomorphism onto the plane \(\sum_i\mu_i D_i=H(Y)\). The orthant section is empty for \(H<0\), a triangle for \(H>0\), and a singleton for \(H=0\). These three tests are necessary across the whole lifting fiber, not only in the chart of a putative positive lift. For \(Y\) close enough to the fixture, the whole feasible triangle is close to the fixture, so all other positivity conditions follow from the source orthant proof. On the source the wall function pulls back to \(\sum_i\mu_i D_i\); its differential is nonzero by independence of the three source normals. This proves \(H=0\) is a smooth boundary patch of the target. The positive source stratum \(D_i=0\) for all three active indices maps isomorphically onto it locally, with inverse given by the unique \((D_1,D_2)=(0,0)\) lift.
+
+## Residue comparison
+
+The exact affine replay checks all six root determinants and \(Q\) at each root. In both cases only the \((1,2)\) root has a third vanishing line, respectively \(D_3\) or \(D_9\). Thus the other five terms are regular. On this root the last active minor is \(H/\mu_i\).
+
+To compare normalization, use source coordinates \((D_5,D_7,P_1,P_5,t,Y)\) locally in the ambient fibration, with the coordinates \(Y\) along the target ridge. Their normal determinant is a unit: first solve \(D_5,D_7\) in the fiber, then on their common cut \(P_1,P_5\) are the remaining two normal equations times units, by the product factorization of \(D_6\). The four residues of the top-cell form in these coordinates give the independently normalized source ridge form. The same Jacobian calculation gives the reduced \(t\)-form with the target volume kept in the residue composition. Therefore the rational term at \((1,2)\) first takes the \(D_1,D_2\) residues in the rank-two fiber, and its remaining logarithmic normal is \(D_i=H/\mu_i\). Replacing \(D_i\) by \(H\) leaves the logarithmic residue unchanged. The resulting coefficient is exactly the normalized source triple residue transported by the degree-one inverse. For the induced orientations the sign is fixed by \(D_i\ge0\) and \(H\ge0\); exchanging the order of the normal differentials exchanges the corresponding residue sign. No factor arises from a second positive lift or the five other rational terms.
+
+The two calculations use the same pulling fan, and the second wall function is nonzero at the first fixture (and conversely), as can be checked at the unique \((1,2)\) root. This method uses transverse collapse of a triangle. It does not address degenerations where the two-dimensional chart or its normal determinant collapses, such as a pair lying on the interface with the exterior block.
