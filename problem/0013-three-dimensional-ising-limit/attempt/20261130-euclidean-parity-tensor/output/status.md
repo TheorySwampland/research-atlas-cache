@@ -1,8 +1,80 @@
 # Status
 
-**State:** open. The latest continuation proves a global original-critical-law marked-error estimate for independent native-edge thinning. It also gives an exact neutral-relay reduction, relative completion-thinning stability, and a legitimate backbone-domain source–vacuum transfer. The new quantitative result controls approximation error; the positive source-joining floor and non-Gaussianity remain unproved.
+**State:** open. The latest continuation proves a constant-factor comparison from a whole-domain backbone relay to the original two-current joining event. It also proves a boundary-energy lower estimate without a pointwise deleted-domain correlation assumption, and identifies the relay's exact normalized cycle-rank cost. These are new quantitative reductions. The required critical relay or reciprocal-energy lower bound, and hence non-Gaussianity, remain unproved.
 
 ## Latest result
+
+### A whole-domain probe with a fixed transfer cost
+
+For the original blue backbone \(\gamma\), let \(H=\Gamma\setminus\bar\gamma\),
+\(r_\gamma=G_H(a,c)/G_\Gamma(a,c)\), and \(q_\gamma=1-r_\gamma\).
+Mixed-domain switching gives
+\[
+p_\gamma=q_\gamma+r_\gamma\widetilde p_\gamma.
+\]
+The transferred branch uses \(\mathbf P_H^{ac}\otimes\mathbf P_\Gamma^\varnothing\), with the original explored-blue counts. Failure of the transfer already forces joining. Its exact total-current variation cost is \(q_\gamma\), not a new conditioning cost involving a discarded vacuum partition factor.
+
+The random source domain can now be removed for a specific comparison probe. Draw the red and blue backbones independently from their original whole-\(\Gamma\) source laws; independently draw one whole-\(\Gamma\) sourceless native parity and the unchanged Bernoulli completion with \(\alpha=\tanh^2\beta_c\). Let \(\bar u_{\Gamma,R}\) be their joining probability under the original endpoint prior. Then
+\[
+\boxed{\bar p_{\Gamma,R}\ge
+\tfrac12(\bar u_{\Gamma,R}+\mathfrak d_{\Gamma,R})
+\ge\tfrac12\bar u_{\Gamma,R},\qquad
+\mathfrak d_{\Gamma,R}=E_{\rm src}q_\gamma.}
+\]
+For red paths avoiding \(\bar\gamma\), unnormalized backbone monotonicity supplies the transfer; paths using a deleted edge already join the original blue backbone. The complete even-count completion is retained through the two existing currents. This comparison law does not insert an arbitrary third current into the target union.
+
+At fixed scale, take the prescribed free exhaustion before the scale limit. In particular,
+\[
+\mathfrak B_R(\varphi)\ge
+\frac{w_*}{2}\limsup_\Gamma\bar u_{\Gamma,R},\qquad
+\frac{\mathcal D_R}{R}\ge
+\frac{g_-}{8\ln2}
+\bigl(\limsup_\Gamma\bar u_{\Gamma,R}\bigr)^2.
+\]
+All source normalizers and the original positive near/far ratio are retained. The whole-domain probe's positive critical lower bound is still missing. See [backbone-source-transfer.md](../work/backbone-source-transfer.md).
+
+### A whole-domain boundary energy
+
+For \(U=V(\gamma)\) and its entire outside vertex boundary \(B\), Simon–Lieb and mixed-domain switching give a mean-at-least-one attachment witness with weights
+\[
+\theta_y^{(x)}
+=\frac{G_\Gamma(a,c)G_\Gamma(y,x)}
+       {G_\Gamma(a,x)G_\Gamma(y,c)},\qquad x\in U,\ y\in B.
+\]
+Its upper second-moment kernel uses whole-domain two- and four-spin correlations, retaining the neutral term. Optimize the resulting energy over probability mixtures of the anchors \(x\in U\), obtaining \(\mathscr E_\gamma^*\ge1\). No positive-semidefinite or convexity claim about the entrywise upper kernel is needed.
+
+Paying one actual boundary edge at probability \(\alpha\), and then accounting for the deletion branch without double counting, yields
+\[
+\boxed{p_\gamma\ge
+(1-\alpha)q_\gamma+\alpha/\mathscr E_\gamma^*.}
+\]
+Source-overlap records use their certain-joining branch. Averaging retains the full original source/backbone law. It is enough to bound \(E_{\rm src}[1/\mathscr E_\gamma^*]\) below, or to establish a positive-mass bounded-energy quantile; bounded mean energy is stronger than necessary.
+
+An exact finite-tree family has both earlier direct-domain and deletion-gap certificates zero, while this bound recovers the true probability \(\alpha^L\). Its energy grows as \(\alpha^{-(L-1)}\), so the improvement does not supply a free long-range lower bound. The full proof and finite-exhaustion prescription are in [backbone-boundary-activation.md](../work/backbone-boundary-activation.md).
+
+### The relay's cycle-rank price is explicit
+
+The improved relay law \(\mathsf Q_\Gamma\) is one sourceless native parity plus \(\operatorname{Ber}(\tanh^2\beta_c)\). Relative to double sourceless-current support \(\mathsf D_\Gamma\),
+\[
+\frac{d\mathsf Q_\Gamma}{d\mathsf D_\Gamma}
+=R_\Gamma=Z_t2^{-c(\omega)},\qquad
+E_{\mathsf D_\Gamma}R_\Gamma=1,\qquad
+Z_t=\sum_{\partial\eta=\varnothing}t^{|\eta|}.
+\]
+Here \(t=\tanh\beta_c\) and \(c(\omega)\) is the support's cycle rank. For a nonnegative attachment witness \(X\), with the original endpoint/backbone law retained,
+\[
+\bar u_{\Gamma,R}\ge
+\frac{(EX)^2}{E[X^2/R_\Gamma]}.
+\]
+For pair-connection witnesses, the mean is an explicit sum of ordinary \(G_\Gamma(x,y)^2\) terms. Its weighted second-moment price cannot be omitted. Integrating the density onto the endpoint/backbone record and the relevant relay port partition gives the stronger denominator \(E[X^2/E(R_\Gamma\mid\mathcal F)]\), and cancels independent unused components that this observation does not record. Arbitrary exterior connections remain part of the conditional law.
+
+A chain of \(N\) articulation squares has relay/double-current connection ratio
+\[
+\left[1-\frac{(1-t^4)^2}{4}\right]^N.
+\]
+Thus even this strengthened relay has no graph-uniform lower comparison by a constant times \(G^2\). The example is a finite subgraph diagnostic, not a critical-lattice conclusion. See [backbone-relay-cycle-cost.md](../work/backbone-relay-cycle-cost.md).
+
+## Previous result
 
 ### A quadratic global error under the original critical law
 
@@ -403,11 +475,13 @@ The detailed factorization, partition kernel, triangle calculation, total-variat
 
 ## Next step
 
-Estimate a positive original-law source certificate using the new concrete reductions: either the saturated neutral-relay score, or the actual blue-backbone deletion gap and mixed-domain attachment mass. The global native thinning theorem now supplies a paid approximation error across a macroscopic window; bounded completion distance supplies a separate relative stability bound. Any retained deficit still needs its own lower estimate, and any source reveal retains the sharp nonlinear conversion. Fixed-density removal, a small deterministic relay catalogue, and unpriced adaptive choices are not justified by these results.
+Estimate one of the two new original-law targets: the whole-domain two-backbone relay, including its conditional cycle-rank density, or the reciprocal of the optimized boundary energy. A positive bounded-energy quantile suffices for the latter and keeps rare long-backbone tails out of an unnecessary mean-energy assumption. The relay moment formulation makes \(G^2\) available in the numerator, but its density-weighted denominator is still unpaid at criticality.
 
-The next claimed advance toward non-Gaussianity must be a new source-weighted estimate for those actual families. The finite identities and examples above are tools and route tests; they are not that estimate.
+The earlier global native thinning theorem still supplies a paid approximation error across a macroscopic window, and bounded completion distance supplies relative stability. These error controls do not imply a positive retained deficit. The next advance toward non-Gaussianity must bound the actual source-weighted target, with the fixed temperature, source geometry, and full exterior retained.
 
 ## Verification
+
+The exact source-mixture law, total-variation identity, whole-domain factor-two comparison, preservation of the full even-count completion, and source-normalizer cancellation received independent proof audits. The path-versus-explored-set hypothesis was checked directly in arXiv:2510.23423v2, Eq. (5.15). The boundary first-contact conditioning, Simon–Lieb mass bound, repeated-source convention, anchor-mixture optimization, overlap accounting, and exact tree family were independently checked. The relay density was checked against Klausen's Theorem 4.1 and by its finite support formula; its square-chain obstruction and weighted moment bounds were derived exactly. No numerical critical-scaling experiment was used.
 
 The latest native cut-parity theorem, critical pair-envelope summation, conditional plaquette concentration, exact two-edge-cut coefficient, and finite-volume Shannon passage were independently cross-checked. The completion quotient, original-law relay moments, relative thinning, information inequality, and combined error bound were also checked. The backbone factorization and mixed-domain switching were verified against arXiv:2510.23423v2, Definition 5.6, Lemma 5.7, and Eq. (5.10); the new attachment second moment and source-normalizer cancellation received separate review. No new numerical experiment was used.
 
