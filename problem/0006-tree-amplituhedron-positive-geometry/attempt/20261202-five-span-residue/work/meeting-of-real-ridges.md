@@ -23,3 +23,19 @@ The outer intersection is locally \(y=0,\ hx=0\). Its branches are \(x=y=0\) (fi
 On the open five-span branch with \(h\ne0\), the reduced scalar multiplies the smooth ambient target volume divided by \(p q\), with the bracket scaling in the fiber formula. At fixed tangential coordinates on that branch, \(dp\wedge dq\) is a unit times \(h\,dx\wedge dy\). Thus the twofold **differential-form** residue includes the inverse \(h\); inspecting just the stripped scalar misses it. The exact replay at the wall checks that all six reduced affine root determinants and nonactive factors (including \(Q\)) are nonzero and that their sum with common sign stripped is nonzero. The stripped scalar extends across \(h=0\) from the interior, with the orientation continued from \(h>0\). This gives a nonzero candidate coefficient on the contact, after the explicit transverse Jacobian.
 
 There is also a useful local constraint on the common-triple calculation. Suppose a candidate ambient top form has only simple poles on \(p,q,\ell\) in this chart, and its first \(p\)-residue is logarithmic along the generic five-span branch. Write the top form as \(F\,dy\wedge dx\wedge dh\wedge dV/(y q \ell)\) with \(F\) regular. On \(y=0\), the denominator becomes \(h v_3 x^2\). Logarithmic behavior at generic \(x=0,\ h\ne0\) forces \(F(0,x,h,V)\) to be divisible by \(x\) on the entire patch. Consequently the first residue is a regular coefficient times \(dx\wedge dh\wedge dV/(xh)\). Its two possible orders of further residue at the contact are opposite. This does not assume the canonical recursion, but is conditional on the stated pole control; it specifies a test for any independent common-triple candidate at this contact. The triangle-collapse arguments for the \(23\) and \(34\) walls do not address this crossed pair of branches.
+
+## Full contact residue checked independently on both branches
+
+On the same rational contact fixture now vary three source coordinates:
+\[
+ c_5\longmapsto c_5+h c_2,\qquad
+ c_9\longmapsto c_9-x c_1+y c_2 .
+\]
+Here \(y=0\) is the first outer cut. The other outer bracket is a nonzero constant times \(hx-y\) or \(hx+y\), according to the signed transverse convention, as follows by the augmented determinant (in this choice the expression is proportional to \(hx-y\)). Consequently on \(y=0\), \(x=0\) is the five-span branch and \(h=0\) is the common-triple branch. The corresponding transverse section is real: the exact check along \(x=2h^2,\ y=h^3,\ h\downarrow0\) verifies the sign of the first nonzero coefficient of every source four-minor.
+
+Recompute the **full four-dimensional fiber** sum on this three-variable slice. For each of the nine pulling fans, compute every affine coefficient by sparse integer determinants, fix its orientation sign on that positive approach, and take the \(y\) residue first. Each contributing denominator on this first cut is a monomial in \(x,h\) times a unit at the contact, verified by comparing the componentwise minimum exponent with the actual support of the leading \(y\)-coefficient. Each of the remaining two branch poles is at most simple term by term. Then take \(x\) followed by \(h\), and separately \(h\) followed by \(x\); selecting the first branch is done in the full fiber formula, not by using the reduced two-dimensional five-span formula for both. There are six nonzero contributions in each order for each fan, with common unsigned-coordinate coefficient
+\[
+ \frac{4085404189355221764127496248423231}
+ {131103428275186025361601549628709339004553743319040000000000000000}.
+\]
+The ordered differential residues therefore cancel on this slice. The coefficient uses the same suppressed smooth target volume as before. This gives an exact test of the predicted contact compatibility, including both branches at the **same** point. It is not an independent canonical form on the entire common-triple region, or proof of equality at all its contacts.

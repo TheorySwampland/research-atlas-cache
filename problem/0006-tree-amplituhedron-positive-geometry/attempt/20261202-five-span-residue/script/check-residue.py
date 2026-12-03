@@ -449,3 +449,110 @@ def check_meeting_of_ridges():
 
 if not triple:
     check_meeting_of_ridges()
+
+
+def check_contact_orders():
+    """Full three-normal calculation at the common contact, not the 2D formula."""
+    base=source_cols(0,0)
+    base[4]=[-x+100*(2*a-b) for x,a,b in zip(base[0],base[5],base[6])]
+    # Variables, in array order: x,y,h. On y=0, the second outer bracket
+    # vanishes precisely at x=0 or h=0.
+    u=(0,0,0)
+    section=[[{u:v} for v in col] for col in base]
+    for j in range(4):
+        section[4][j][(0,0,1)] = base[1][j]
+        section[8][j][(1,0,0)] = -base[0][j]
+        section[8][j][(0,1,0)] = base[1][j]
+
+    def mul(a,b):
+        c={}
+        for I,v in a.items():
+            for J,w in b.items():
+                T=tuple(i+j for i,j in zip(I,J))
+                c[T]=c.get(T,0)+v*w
+        return {I:v for I,v in c.items() if v}
+
+    def d3(a):
+        d={}
+        for p in permutations(range(len(a))):
+            v={u:1}
+            for i,j in enumerate(p):
+                v=mul(v,a[i][j])
+                if not v:
+                    break
+            d=add(d,scale(v,(-1)**sum(i>j for i,j in combinations(p,2))))
+        return d
+
+    def line(i):
+        inds=sorted((i+j)%9 for j in range(4))
+        cols=[section[j] for j in inds]
+        h0=d3(cols)
+        h=[]
+        for j in range(4):
+            cols2=[[add(v,{u:kap[k]}) if l==j else v for l,v in enumerate(col)]
+                   for col,k in zip(cols,inds)]
+            h.append(add(d3(cols2),scale(h0,-1)))
+        return h+[h0]
+
+    def sign_interior(poly):
+        # x=2h^2,y=h^3 lies in the positive wedge on the five-span side.
+        vals={}
+        for (i,j,k),v in poly.items():
+            w=2*i+3*j+k
+            vals[w]=vals.get(w,0)+2**i*v
+        val=vals[min(k for k,v in vals.items() if v)]
+        return 1 if val>0 else -1
+
+    strict = 0
+    for inds in combinations(range(9),4):
+        poly = d3([section[i] for i in inds])
+        diag = {}
+        for (i,j,k), coeff in poly.items():
+            w = 2*i+3*j+k
+            diag[w] = diag.get(w,0)+2**i*coeff
+        if any(diag.values()):
+            strict += 1
+            assert diag[min(w for w in diag if diag[w])] > 0
+    assert strict == 120
+    h=[line(i) for i in range(9)]
+
+    def residue(j, perm):
+        a=d3([h[i][:4] for i in j])
+        terms=[d3([h[i] for i in j+(q,)]) for q in range(9) if q not in j]
+        assert a and all(terms)
+        first = 4*min(I[1] for I in a)-sum(min(I[1] for I in p) for p in terms)
+        if first == -1:
+            for p in terms:
+                ymin = min(I[1] for I in p)
+                leading = [(i,k) for (i,j,k) in p if j == ymin]
+                assert (min(i for i,k in leading), min(k for i,k in leading)) in leading
+        (i,j,k), av=val(a,perm)
+        exp=[4*i,4*j,4*k]
+        co=F(sign_interior(a)*av**4)
+        for term in terms:
+            e,w=val(term,perm)
+            for r in range(3):
+                exp[r]-=e[r]
+            co/=w
+        assert exp[0] >= -1
+        if exp[0] != -1:
+            return 0
+        assert exp[1] >= -1
+        if exp[1] != -1:
+            return 0
+        assert exp[2] >= -1
+        return co if exp[2] == -1 else 0
+
+    target = F(4085404189355221764127496248423231,
+               131103428275186025361601549628709339004553743319040000000000000000)
+    for v in range(9):
+        ps=[tuple(sorted(set(range(n))-f-{v})) for f in facets if v not in f]
+        ah=[residue(j,(1,0,2)) for j in ps]
+        ax=[residue(j,(1,2,0)) for j in ps]
+        assert sum(map(bool,ah))==sum(map(bool,ax))==6
+        assert sum(ah)==sum(ax)==target
+    print("Contact, 9 fans and both branches:",target)
+
+
+if not triple:
+    check_contact_orders()
