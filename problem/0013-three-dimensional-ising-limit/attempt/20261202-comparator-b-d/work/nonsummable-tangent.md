@@ -51,3 +51,14 @@ Use the normalized dilation \(T\) and its variance cocycle from above, averaging
 since \(V_{2^\ell}\asymp 2^{3\ell}\chi_{2^\ell}\) uniformly. Its limiting mean is at least \(9/2\). Select an ergodic component and a two-sided Birkhoff representative as before. Though the whole set \(E_a\) need not be invariant under \(T\), the invariant component gives full measure to representatives whose full integer orbit stays in \(E_a\). For \(\gamma<2\), the previous OS argument applies directly to that representative. For \(\gamma=2\), the backward iterates all remain in \(E_a\); a uniform strict bound on \(M(2)/M(1)\) there would contradict the backward subpower estimate. Compactness and continuity of the ratio give saturation at a member of \(E_a\), which is Coulomb Gaussian by the existing endpoint theorem. In both cases the resulting OS tangent is a limit on eligible lattice cutoffs.
 
 Thus the susceptibility lower amplitude is not an extra gap in selecting the limit. The magnetic response upper bound is still needed on the selected lattice sequence, and the Coulomb Gaussian branch necessarily fails that test.
+
+### An every-scale floor before the subsequence extraction
+
+The axial source inequality also gives a uniform finite-scale bound, weaker than the retained \(3/2\) exponent but not limited to selected scales:
+\[
+ u(n)\ge \frac{c}{n\sqrt{\chi_n}},
+ \qquad \chi_n\ge c' n^{4/3}.
+\]
+Indeed, MMS gives \(u(k)\le C\chi_{4n}/k^3\) for \(1\le k\le4n\), while the critical infrared bound gives \(u(k)\le C/k\) and \(\chi_{4n}\le Cn^2\). Put \(s=\sqrt{\chi_{4n}}\ge1\). Splitting the axial sum at \(s\), for \(k\le s\) its summands are bounded by a constant, and for \(k>s\) they are at most \(C s^2/k^2\). Including \(k=0\), the sum is at most \(Cs\). The bracket of (1.13) is therefore at most \(C(s^2+ns)\le C'ns\). The norm comparisons give \(\chi_{4n}\le C\chi_n\): outside \(\Lambda_n\) but inside \(\Lambda_{4n}\), \(G(x)\le u(n)\) by MMS and \(n^3u(n)\le C\chi_n\). This proves the axial estimate, and \(n^3u(n)\le C\chi_n\) then yields the susceptibility floor.
+
+The distinction matters for the pressure test: this holds even at scales outside the amplitude-eligible set, but \(4/3\) is below the necessary \(3/2\) scale there. Thus it does not license dropping the restricted selection or provide a magnetic upper bound.
