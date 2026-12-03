@@ -1,0 +1,140 @@
+{
+  "status": "pass",
+  "checks": 70,
+  "check_name": [
+    "3D finite mode degeneracy",
+    "passive disjoint pair 0",
+    "passive exact energy pair 0",
+    "passive disjoint pair 1",
+    "passive exact energy pair 1",
+    "charge n=2, spectator=0: entire input block has four columns",
+    "charge n=2, spectator=0: passive occupation remains fixed",
+    "charge n=2, spectator=0: exact physical energy",
+    "charge n=2, spectator=0: exact active Gram",
+    "charge n=2, spectator=0: all output charges conserved",
+    "charge n=2, spectator=1: entire input block has four columns",
+    "charge n=2, spectator=1: passive occupation remains fixed",
+    "charge n=2, spectator=1: exact physical energy",
+    "charge n=2, spectator=1: exact active Gram",
+    "charge n=2, spectator=1: all output charges conserved",
+    "charge n=5, spectator=0: entire input block has four columns",
+    "charge n=5, spectator=0: passive occupation remains fixed",
+    "charge n=5, spectator=0: exact physical energy",
+    "charge n=5, spectator=0: exact active Gram",
+    "charge n=5, spectator=0: all output charges conserved",
+    "charge n=5, spectator=1: entire input block has four columns",
+    "charge n=5, spectator=1: passive occupation remains fixed",
+    "charge n=5, spectator=1: exact physical energy",
+    "charge n=5, spectator=1: exact active Gram",
+    "charge n=5, spectator=1: all output charges conserved",
+    "distinct n and spectator charge blocks have no Gram cross terms",
+    "active n=2: exact characteristic polynomial",
+    "active n=2: two positive-rank directions",
+    "active n=5: exact characteristic polynomial",
+    "active n=5: two positive-rank directions",
+    "active n=20: exact characteristic polynomial",
+    "active n=20: two positive-rank directions",
+    "pure projector PT: diagonal Schmidt eigenvalue 0",
+    "pure projector PT: diagonal Schmidt eigenvalue 1",
+    "pure projector PT: diagonal Schmidt eigenvalue 2",
+    "pure projector PT: diagonal Schmidt eigenvalue 3",
+    "pure projector PT: Schmidt pair block 0,1",
+    "pure projector PT: Schmidt pair block 0,2",
+    "pure projector PT: Schmidt pair block 0,3",
+    "pure projector PT: Schmidt pair block 1,2",
+    "pure projector PT: Schmidt pair block 1,3",
+    "pure projector PT: Schmidt pair block 2,3",
+    "pure projector PT: exact direct sum support",
+    "spectator PT: exact preserved block 0,0",
+    "spectator PT: exact preserved block 0,1",
+    "spectator PT: exact preserved block 1,1",
+    "spectator PT: no coupling between different spectator product labels",
+    "spectator Frobenius square counts full multiplicity",
+    "different n after PT: exact physical-energy block 0",
+    "different n after PT: exact physical-energy block 1",
+    "different n after PT: no coupling between physical-energy blocks",
+    "small-eigenvalue bound: T/c exact division",
+    "small-eigenvalue bound: lower estimate positive difference",
+    "PT upper estimate: trial quotient upper bound",
+    "PT upper estimate: positive difference",
+    "small-eigenvalue trial vector exact Rayleigh quotient",
+    "small eigenvalue below three: polynomial sign",
+    "Schmidt dominance starts at n=2",
+    "small-eigenvalue asymptotic coefficient",
+    "PT error asymptotic coefficient",
+    "disjoint spectator generating function: every finite coefficient agrees",
+    "disjoint spectator generating function: all coefficients nonnegative",
+    "one-mode disjoint generating factor identity",
+    "padding representation at integer energy 24",
+    "padding representation at integer energy 25",
+    "padding representation at integer energy 26",
+    "padding representation at integer energy 27",
+    "padding representation at integer energy 28",
+    "padding modes exist and can be mutually disjoint",
+    "removed entropy coefficient below full central coefficient"
+  ],
+  "invariant_charge_fixture": [
+    {
+      "n": 2,
+      "spectator_pair": 0,
+      "external_integer_energy": 15,
+      "physical_integer_energy": 17,
+      "charge_block_dimension": 4
+    },
+    {
+      "n": 2,
+      "spectator_pair": 1,
+      "external_integer_energy": 15,
+      "physical_integer_energy": 17,
+      "charge_block_dimension": 4
+    },
+    {
+      "n": 5,
+      "spectator_pair": 0,
+      "external_integer_energy": 15,
+      "physical_integer_energy": 20,
+      "charge_block_dimension": 4
+    },
+    {
+      "n": 5,
+      "spectator_pair": 1,
+      "external_integer_energy": 15,
+      "physical_integer_energy": 20,
+      "charge_block_dimension": 4
+    }
+  ],
+  "exact_disjoint_fixture": {
+    "mode_integer_energy": [
+      5,
+      5,
+      7
+    ],
+    "cutoff_each_copy": 18,
+    "nonzero_bivariate_coefficient_count": 48,
+    "coefficient_12_12": 0,
+    "coefficient_17_17": 0
+  },
+  "padding_base_case": {
+    "24": [
+      2,
+      2
+    ],
+    "25": [
+      5,
+      0
+    ],
+    "26": [
+      1,
+      3
+    ],
+    "27": [
+      4,
+      1
+    ],
+    "28": [
+      0,
+      4
+    ]
+  },
+  "scope": "Exact finite occupation and partial-transpose checks. Entropy asymptotics are proved separately by canonical concentration and lattice padding."
+}

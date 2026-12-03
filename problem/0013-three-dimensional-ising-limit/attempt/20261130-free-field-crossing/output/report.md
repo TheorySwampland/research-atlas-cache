@@ -1,6 +1,228 @@
-# Free-field crossing: composite identity and spectral cost
+# Free-field crossing: rank obstruction and output reweighting
 
 ## Current outcome
+
+The original energy-shell creation identity cannot achieve the desired
+rank exponent by approximating its crossed term. This now holds for
+arbitrary approximating matrices, with the error measured in the
+central operator norm. On balanced shells \(h=E=L\), a crossed rank
+at most \(\operatorname{poly}(L)D(2L)\) forces
+\[
+\boxed{\liminf_{L\to\infty}\frac1L
+\log\|\Gamma(G_{L,L}-Z_L)\|_{\rm op}
+\ge4(1-1/\sqrt2)\log2.}
+\]
+The error must grow exponentially in energy. Keeping every ground
+contraction, rather than only the first one, is what yields this
+stronger bound.
+
+There is also a constructive spectral result. Disjoint spectators
+replicate the small eigenvalue into
+\(\exp[c_3\,7^{1/3}L^{2/3}+o(L^{2/3})]\) removable directions
+at central error tending to zero. Partial transpose retains orthogonal
+spectator blocks, so the error is a maximum over blocks. This proves
+that an absolute Frobenius square-sum budget is too restrictive for
+this example. The removed exponent is below the full central exponent
+\(2c_3\), and the remaining rank retains that larger exponent.
+
+The route therefore moves to changing the creation term as well.
+An explicit energy-diagonal physical output weight preserves its rank
+\(32\), reduces the crossed rank from \(29\) to \(15\), and leaves the
+\(44\)-dimensional central identity exact with both native Grams
+positive. Every physical energy block preserves its creation rank.
+This gives a concrete family of variables for the next asymptotic
+construction, rather than another truncation of the original Gram.
+Its direct tensor powers retain the full crossed rank exponent.
+
+The three new verifiers were executed successfully: 25 product-gap
+checks, 70 spectator checks, and the output-filter fixture with
+411 exact principal-minor checks plus the identities, ranks and
+energy constraints. The results concern free-field crossing;
+the interacting mixed-correlator input remains separate.
+
+## Product compression and the stronger error bound
+
+Let \(G_h=R_h^\dagger R_h\) on \(U_h\otimes W_E\).
+Fix an external particle number \(p\), and require at least \(s,t\)
+ground quanta on the external and physical legs. This defines a
+product subspace of dimension
+\[
+M=d(h-s/2,p-s)D(E-t/2).
+\]
+Different contraction orders have different external particle numbers.
+Within order \(q\), the largest residual external energy is \(h-q/2\),
+and only the all-ground contraction attains it. These orthogonal
+projections give
+\[
+PG_hP\succeq g_{s,t}P,\qquad
+g_{s,t}=\sum_{q\ge1}\binom sq\binom tq
+=\binom{s+t}{s}-1.
+\]
+
+Because \(P\) is a real occupation-diagonal product projection,
+partial transpose commutes with compression and preserves its
+Frobenius norm. Thus
+\[
+\|\Gamma(G_h-Z)\|_{\rm op}\le\eta
+\quad\Longrightarrow\quad
+\|P(G_h-Z)P\|_F\le\eta\sqrt M.
+\]
+Every singular value of \(PG_hP\) on this subspace is at least
+\(g_{s,t}\), giving
+\[
+\boxed{\operatorname{rank}Z\ge
+(1-\eta^2/g_{s,t}^2)_+M.}
+\]
+The local dimension \(M\), not the full central dimension, enters the
+error budget. Selecting the largest particle-number block loses at
+most \(2h-s+1\), a polynomial factor. Any fixed central operator
+error therefore leaves the full leading rank entropy.
+
+For the sharper result, take \(s=t=\lfloor2aL\rfloor\). The selected
+block has entropy \(2c_3(1-a)^{2/3}L^{2/3}\), while its gap has
+logarithm \(4a(\log2)L+O(\log L)\). If
+\[
+\limsup\frac{\log(1+\operatorname{rank}Z_L)}{L^{2/3}}
+\le\kappa<2c_3,
+\]
+then
+\[
+\liminf\frac{\log\|\Gamma(G_{L,L}-Z_L)\|_{\rm op}}L
+\ge4\log2\left[1-\left(\frac{\kappa}{2c_3}\right)^{3/2}\right].
+\]
+The physical-target bound above follows by taking
+\(\kappa=c_3\,2^{2/3}\). Full proof, error conventions and exact
+fixtures are in [energy-shell-rank.md](../work/energy-shell-rank.md).
+
+## Spectator amplification with the actual central error
+
+The active \(h_0=3/2\) block has small eigenvalue
+\(\lambda_n=27/n+O(n^{-2})\). Its normalized eigenvector has three
+equal leading Schmidt coefficients. The partial-transposed spectral
+deletion therefore has operator norm
+\[
+\epsilon_n=9/n+O(n^{-2})\le18/(n+1),\qquad n\ge2.
+\]
+Choose spectator occupations only in modes of energy at least \(5/2\),
+with disjoint occupied modes on the two legs. Fixing their modewise
+charges leaves only \(3/2\) of external energy, so no additional
+common spectator occupation can enter the charge block. Each copy
+is a genuine invariant spectral block of the full scalar theory.
+
+The spectator projector is diagonal in a product basis. After
+partial transpose, different spectator labels stay orthogonal;
+different \(n\) stay in distinct active physical-energy spaces.
+Thus exponentially many copies can be deleted with error
+\(\max_n\epsilon_n\), while the Frobenius norm still counts their
+full multiplicity.
+
+Their exact partition function is
+\[
+Z_\perp(x,y)=\prod_{\ell\ge2}
+\left[
+\frac{1-(xy)^{\ell+1/2}}
+{(1-x^{\ell+1/2})(1-y^{\ell+1/2})}
+\right]^{2\ell+1}.
+\]
+At equal inverse temperatures \(t\), its leading logarithm is
+\((7A/4)t^{-2}\), where \(A=2\zeta(3)\). A canonical concentration
+argument, followed by independent \(5/2,7/2\) padding on the two
+legs, proves the exact double-shell count at every sufficiently large
+half-integer target. Consequently, for \(0<a<1\), there is a
+positive spectral deletion with
+\[
+\log\operatorname{rank}\Delta_L
+=c_3\,7^{1/3}L^{2/3}+o(L^{2/3}),\qquad
+\|\Gamma\Delta_L\|_{\rm op}=O(L^{-a}).
+\]
+Its Frobenius squared norm is exponentially large. Since
+\(7^{1/3}<2\), its removal does not change the remaining rank's
+leading coefficient. See
+[spectator-compression.md](../work/spectator-compression.md).
+
+## Changing the creation output
+
+Write \(A=C_h^\dagger C_h\). If
+\[
+A'-\Gamma Z=I+H,\qquad \|H\|_{\rm op}\le\eta,\qquad
+\delta A=A'-A,
+\]
+then a product witness of dimension \(M\) and gap \(g\) gives
+\[
+\|P\delta AP\|_F
+\ge[g\sqrt{(M-r)_+}-\eta\sqrt M]_+,\qquad
+r=\operatorname{rank}Z.
+\]
+If \(s=\operatorname{rank}A'\) and \(s_0=\operatorname{rank}A\),
+the corresponding operator-norm bound divides the right side by
+\(\sqrt{\min(M,s+s_0)}\). For fixed error below the witness gap and
+both ranks at most a polynomial times \(D(E+h)\), this requires
+\[
+\log\|A'-A\|_{\rm op}
+\ge\frac{c_3}{2}
+\big[h^{2/3}+E^{2/3}-(h+E)^{2/3}\big]
++o(h^{2/3}+E^{2/3}).
+\]
+On balanced shells with crossed rank at most
+\(\operatorname{poly}(L)D(2L)\), the stronger error theorem and
+\(\Gamma(G-Z)=H-\delta A\) directly imply
+\[
+\liminf_{L\to\infty}\frac{\log\|\delta A_L\|_{\rm op}}L
+\ge4(1-1/\sqrt2)\log2
+\]
+for bounded \(\|H_L\|_{\rm op}\), even without a rank bound on
+the modified creation term.
+The independent trace bound is
+\[
+s\|A'\|_{\rm op}+r\|Z\|_{\rm op}\ge(1-\eta)d.
+\]
+For positive native Grams the creation term alone obeys
+\(s\|A'\|_{\rm op}\ge(1-\eta)d\). A low-rank identity must retain
+these norm costs in the central Fock metric.
+
+A useful exact operation is to remove a shared positive contribution:
+\[
+0\preceq D\preceq A,\qquad 0\preceq\Gamma D\preceq G
+\quad\Longrightarrow\quad
+I=(A-D)-\Gamma(G-\Gamma D).
+\]
+For the complete homogeneous family
+\(\operatorname{Sym}^pV\otimes\operatorname{Sym}^kV\),
+\(\dim V\ge2,\ p,k\ge1\), no nonzero positive \(D\le A\)
+can leave \(G-\Gamma D\) positive. Orthogonal coherent products in
+\(\ker G\) force \(D\) to vanish on the entire symmetric creation
+range. The energy antichain below has different structure and admits
+such a subtraction.
+
+Use integer mode energies \((1,3,3,3)\) and external energy and
+physical cutoff four, corresponding to \(h=E=2\) in physical units.
+Multiply physical creation outputs with two ground quanta and one
+or two excited quanta by \(1/\sqrt2\), and those with three ground
+quanta and one excited quantum by \(1/\sqrt3\). Leave the other
+outputs unchanged. The resulting \(C'=TC\) has
+\[
+A'=C^\dagger T^2C,\qquad Z=\Gamma A'-I,
+\]
+\[
+0\preceq A'\preceq A,\qquad0\preceq Z\preceq G,\qquad
+A'-\Gamma Z=I.
+\]
+Creation rank stays \(32\), crossed rank drops \(29\to15\), and
+its compression to the \(21\)-dimensional witness has rank \(7\).
+The creation-Gram change has rank \(12\), operator norm \(2\),
+and squared Frobenius norm \(39\). The filter preserves energy
+and has \(W=T^2\) in \([1/3,1]\). A large Gram deformation need
+not mean a large \(W-I\), since \(C^\dagger(W-I)C\) contains the
+original creation norm.
+
+Direct tensor powers of this positive identity give crossed rank
+\(44^q-29^q\); they retain the full leading exponent. The next
+problem is a genuinely large-energy choice of output weight, not
+that tensor power. The complete construction, homogeneous obstruction
+and energy accounting are in
+[crossing-deformation.md](../work/crossing-deformation.md).
+
+## Previous composite construction
 
 The composite continuation constructs a central identity with an
 exponentially large external wire. For normalized oscillator monomials
@@ -31,9 +253,11 @@ with operator-norm error below \(3/5\).
 Variable-degree energy shells are more delicate. The actual
 three-dimensional \(h=3/2\) shell has invariant positive eigenvalues
 asymptotic to \(27/n\). Their deletion gives a controlled central error.
-This removes polynomially many directions, so the desired exponential
-saving is still open. The next precise target is the squared-eigenvalue
-tail of the variable-degree crossed Gram.
+That first deletion removes polynomially many directions. The
+continuation above extends it to an exponential family and resolves
+the remaining-rank question with the creation term fixed. The
+Frobenius square-sum criterion remains a sufficient estimate, but
+does not capture the actual error of the spectator direct sum.
 
 The three new verifiers were executed successfully: 54 composite-shell,
 94 spectral, and 480 filter checks. Their scope is exact free oscillator
@@ -79,8 +303,9 @@ shell, a modewise charge block has nonzero matrix
 \]
 Its small positive eigenvalue is \(27/n+O(n^{-2})\).
 Deleting these eigenvalues for \(n=N,\ldots,M\), when included in the
-physical cutoff, changes the central identity by operator norm at most
-\(54/\sqrt N\). The general sufficient budget is
+physical cutoff and \(N\ge2\), changes the central identity by operator
+norm at most \(18/(N+1)\): their partial transposes remain separated
+by physical energy. The earlier general sufficient budget is
 \[
 \|\Gamma\Delta\|_{\rm op}\le\|\Delta\|_F
 =\left(\sum_{\rm discarded}\lambda_j^2\right)^{1/2}.
@@ -898,7 +1123,7 @@ estimates are for the explicit GFF family and selected preparation.
 
 ## Verification and correction record
 
-Thirteen current scripts use exact SymPy differentiation and rational or
+Sixteen current scripts use exact SymPy differentiation and rational or
 algebraic arithmetic:
 
 | Check | Verified content | Recorded result |
@@ -916,12 +1141,15 @@ algebraic arithmetic:
 | [Composite crossing](../script/verify_composite_crossing.py) | 54 checks: antichain identity, actual energy target, exact rank/norm, tagged family and small positive spectral block | [JSON](composite-crossing-verification.json) |
 | [Composite spectrum](../script/verify_composite_spectrum.py) | 94 checks: complete native/PT spectra, rank, Frobenius approximation threshold and energy-shell character | [JSON](composite-spectrum-verification.json) |
 | [Contraction filter](../script/verify_contraction_filter.py) | 480 checks: independent ancilla Gram, signed regrouping, sharp rank floor, spectral separation and optimal interpolation | [JSON](contraction-filter-verification.json) |
+| [Energy-shell rank](../script/verify_energy_shell_rank.py) | 25 checks: product gap, stronger binomial gap, local partial-transpose metric and coexistence with a small global eigenvalue | [JSON](energy-shell-rank-verification.json) |
+| [Spectator compression](../script/verify_spectator_compression.py) | 70 checks: complete invariant blocks, error block structure, eigenvalue bounds, exact count factor and lattice padding | [JSON](spectator-compression-verification.json) |
+| [Crossing deformation](../script/verify_crossing_deformation.py) | Exact identity, ranks, positive domination, energy transport, output filter and homogeneous span; 411 nonnegative principal minors | [JSON](crossing-deformation-verification.json) |
 
-The first ten listed scripts were executed successfully in the preceding
-continuation. The three new scripts were executed in this continuation,
-again with SymPy 1.14.0. Every recorded JSON comes from a successful
-program run. The general analytic claims remain supported by the proofs
-in the notes.
+The thirteen earlier scripts retain their recorded successful runs.
+The final three scripts were executed in this continuation with
+SymPy 1.14.0. Every recorded JSON comes from a successful program run.
+The general analytic claims remain supported by the proofs in the
+notes; in particular, the entropy asymptotics are not numerical fits.
 
 The previous mixed-pairing script stopped at a structural equality
 comparison between algebraically equal SymPy expressions. Its earlier
@@ -943,17 +1171,25 @@ fixtures. Reproduction commands are in [ATTEMPT.md](../ATTEMPT.md).
 
 ## Next target
 
-For the source-paper route, the large external family and central
-isolation are now explicit. The remaining target is a controlled
-spectral deletion in the variable-degree energy-shell crossed Gram:
-bound the sum of squared discarded eigenvalues in the original
-central metric while retaining sufficiently few directions to beat
-the central leading entropy. A concrete strong benchmark is retained
-rank at most a polynomial times \(D(E+h)\), with a fixed central
-operator-norm error below one. The small invariant block proves that
-some approximate deletion is possible, but does not establish that
-asymptotic benchmark. Fixed-degree grouping and the specified
-attenuation filter already have robust obstructions.
+For the source-paper route, optimize energy-diagonal physical output
+weights in
+\[
+A_W=C_h^\dagger WC_h,\qquad
+G_W=\Gamma(A_W)-I\succeq0.
+\]
+The creation rank remains at most \(D(E+h)\). The target is to bring
+the crossed rank to a polynomial times the same physical dimension,
+while retaining the actual native norms and the central pairing.
+The finite example proves that this positive output reweighting can
+decrease rank without changing the creation rank or energy transport.
+The full large-energy three-dimensional construction is open.
+
+The original creation term is no longer a candidate for that rank
+target at bounded error. Neither its small spectral directions nor
+direct tensor powers of the new finite example overcome the
+remaining-rank obstruction. The diagonal-weight feasibility condition,
+its kernels and the shared positive subtractions are the next
+concrete objects to analyze.
 
 For physical mixed crossing, the finite interface is the realigned
 even spectrum together with positive diagonal tail budgets in the

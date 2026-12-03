@@ -8,32 +8,35 @@ The physical mixed-correlator target remains the spin-two primary weight
 seen by identical-pair probes, with the crossed odd pair as a positive
 control.
 
-**Route.** Keep the tensor cuts and pairing metric explicit. Develop an
-exact free-boson composite model of the source paper's two crossed cuts.
-Track native rank, Hilbert norm and the central error after partial
-transpose. Use the realigned even-channel spectrum for physical mixed
-crossing and actual four-point derivatives for prepared-defect tails.
+**Route.** Keep the tensor cuts and pairing metric explicit. Use exact
+free-boson composite identities to test large external families.
+Control approximate rank by product compressions, measure actual
+central error after partial transpose, and vary the physical creation
+output weights when the original factorization is too expensive.
+Retain the physical mixed-crossing and prepared-defect analysis below.
 
-**Status.** Exact energy-shell composites now give an exponentially
-large external family and the positive two-cut identity
-\(I=C_h^\dagger C_h-\Gamma(R_h^\dagger R_h)\).
-Its crossed exact rank has the full leading central entropy, and its
-norm cost is exponential in energy. At fixed particle degree, the
-complete native spectrum also gives a robust approximate-rank
-obstruction. Signed attenuation filtering does not remove the cost:
-in a scalable family its regrouped matrix retains more than \(3/4\)
-of the central dimension, even at operator-norm error below \(3/5\).
-Variable-degree energy shells have a genuine small positive eigenvalue
-\(\lambda_-(n)\sim27/n\), allowing a controlled finite spectral
-deletion. Exponential compression remains open. Three new exact
-verifiers pass 54, 94 and 480 checks; their JSON is generated from
-actual executions.
+**Status.** The approximate-rank question for the original energy-shell
+creation Gram is resolved. Product compressions have the binomial
+gap \(\binom{s+t}{s}-1\), so every bounded-central-error crossed
+approximant retains the full leading entropy. On \(h=E=L\), rank at
+most \(\operatorname{poly}(L)D(2L)\) forces error exponential in \(L\),
+with lower exponential rate \(4(1-1/\sqrt2)\log2\).
+At the same time, an explicit spectator construction deletes
+\(\exp[c_3\,7^{1/3}L^{2/3}+o(L^{2/3})]\) directions at error tending
+to zero; the remaining rank keeps its larger leading exponent.
+Changing both cuts has genuine freedom: an energy-diagonal output
+filter preserves creation rank \(32\), reduces crossed rank \(29\)
+to \(15\), and keeps the \(44\)-dimensional central identity exact.
+The new verifiers pass 25 and 70 exact checks, plus the output-filter
+fixture with 411 exact principal-minor checks and its algebraic checks.
 
-**Conclusion.** The next concrete tensor-inspired problem is a
-squared-eigenvalue tail estimate for the variable-degree energy-shell
-crossed Gram. The earlier mixed rank-sum claim remains withdrawn;
-its norm-sensitive witness and selected GFF defect tail remain valid.
-No interacting Ising exclusion or non-Gaussianity theorem is asserted.
+**Conclusion.** Spectral truncation of the original creation identity
+cannot produce the desired rank exponent. The next concrete problem
+is an asymptotic, energy-diagonal output weight \(W\) for which
+\(G_W=\Gamma(C_h^\dagger WC_h)-I\succeq0\) has the shifted physical
+entropy, with the full Gram norm cost retained. A finite positive
+example exists; its direct tensor powers do not solve that asymptotic
+problem. No interacting Ising conclusion is asserted.
 
 ## Result
 
@@ -185,7 +188,9 @@ No interacting Ising exclusion or non-Gaussianity theorem is asserted.
     Nevertheless the \(h=3/2\) shell has invariant spectral blocks
     with \(\lambda_-(n)\sim27/n\). Deleting the directions with
     \(n=N,\ldots,M\) has central operator-norm error at most
-    \(54/\sqrt N\). This is a finite, polynomial-count deletion.
+    \(54/\sqrt N\). This was the first, polynomial-count deletion;
+    result 15 below supplies an exponential spectator amplification
+    and a sharper central operator-error estimate.
     See [composite-crossing.md](work/composite-crossing.md).
 12. **Complete composite spectrum and an approximation bound.** For
     \(m\) modes, external degree \(p\), physical degree \(k\), put
@@ -219,7 +224,69 @@ No interacting Ising exclusion or non-Gaussianity theorem is asserted.
     weight cost on \([a,1]\) is
     \(T_{p-1}((1+a)/(1-a))\). These are obstructions for this specified
     filter family. See [contraction-filter.md](work/contraction-filter.md).
-14. **Earlier construction retained.** The sharp compensated Gaussian
+14. **Variable-degree approximate rank and exponential error.** Fix
+    external particle number \(p\) and ground occupancies at least
+    \(s,t\) on the two legs. The product compression of the crossed
+    Gram \(G_h\) has dimension
+    \(M=d(h-s/2,p-s)D(E-t/2)\) and gap
+    \(g_{s,t}=\binom{s+t}{s}-1\). Any matrix \(Z\) satisfies
+    \[
+    \|\Gamma(G_h-Z)\|_{\rm op}\le\eta
+    \quad\Longrightarrow\quad
+    \operatorname{rank}Z\ge
+    (1-\eta^2/g_{s,t}^2)_+M.
+    \]
+    Selecting the largest \(p\) block loses only a polynomial factor.
+    Thus fixed central error leaves full leading rank entropy.
+    If \(h=E=L\) and
+    \(\operatorname{rank}Z_L\le\operatorname{poly}(L)D(2L)\), then
+    \[
+    \liminf_{L\to\infty}\frac1L
+    \log\|\Gamma(G_{L,L}-Z_L)\|_{\rm op}
+    \ge4(1-1/\sqrt2)\log2.
+    \]
+    Positivity of \(Z\) is not required. See
+    [energy-shell-rank.md](work/energy-shell-rank.md).
+15. **Exponentially many removable directions with vanishing error.**
+    The small active block can be replicated by disjoint spectator
+    occupations. Their product projectors stay orthogonal after
+    partial transpose, so central error is a maximum, not a sum.
+    For any fixed \(0<a<1\), a positive spectral deletion obeys
+    \[
+    \log\operatorname{rank}\Delta_L
+    =c_3\,7^{1/3}L^{2/3}+o(L^{2/3}),\qquad
+    \|\Gamma\Delta_L\|_{\rm op}=O(L^{-a}).
+    \]
+    Its Frobenius cost is exponentially large. The deleted exponent
+    is strictly below \(2c_3\), so the remaining rank retains that
+    central exponent, consistent with result 14. The exact double-shell
+    count is proved by canonical concentration and lattice padding.
+    See [spectator-compression.md](work/spectator-compression.md).
+16. **Changing both cuts and an energy-preserving output filter.**
+    Let \(A'-\Gamma Z=I+H\), \(\|H\|_{\rm op}\le\eta\),
+    \(\delta A=A'-C^\dagger C\), and let a product witness have
+    dimension \(M\), gap \(g\). With \(r=\operatorname{rank}Z\),
+    \[
+    \|P\delta AP\|_F
+    \ge[g\sqrt{(M-r)_+}-\eta\sqrt M]_+.
+    \]
+    If both native ranks have only shifted physical entropy, the
+    creation Gram must change by an operator norm exponential in
+    half the central entropy difference. On balanced shells the
+    binomial-gap theorem strengthens this to an exponential in
+    energy, without a rank bound on the modified creation term.
+    This is measured relative to the central identity, not relative
+    to the original large Gram.
+    A concrete positive output weight \(W\), with spectrum in
+    \([1/3,1]\), nevertheless gives an exact finite identity with
+    creation/crossed ranks \((32,15)\) instead of \((32,29)\).
+    Every physical energy block retains its creation rank.
+    Common positive subtraction is impossible for the complete
+    homogeneous \(\operatorname{Sym}^pV\otimes\operatorname{Sym}^kV\)
+    family with \(\dim V\ge2,\ p,k\ge1\), but succeeds in this energy antichain.
+    Direct tensor powers have crossed rank \(44^q-29^q\).
+    See [crossing-deformation.md](work/crossing-deformation.md).
+17. **Earlier construction retained.** The sharp compensated Gaussian
    sewing domain, global tree threshold, finite-bond bound, correct
    primary Ward composition, exact Wick residue separation and the
    original tensor-paper source audit remain in their detailed notes.
@@ -227,6 +294,9 @@ No interacting Ising exclusion or non-Gaussianity theorem is asserted.
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Product gap, approximate rank and exponential central-error bound](work/energy-shell-rank.md).
+* [Spectator amplification and exact entropy of removable directions](work/spectator-compression.md).
+* [Changing both cuts, shared positive subtraction and output reweighting](work/crossing-deformation.md).
 * [Energy-shell composite identity, exact cost and small spectral deletion](work/composite-crossing.md).
 * [Complete fixed-degree spectrum and robust approximate-rank bound](work/composite-spectrum.md).
 * [Signed contraction filter, sharp rank floor and extrapolation cost](work/contraction-filter.md).
@@ -252,7 +322,7 @@ No interacting Ising exclusion or non-Gaussianity theorem is asserted.
 
 ## Reproduction
 
-Run from this attempt directory. The thirteen current verifiers use SymPy
+Run from this attempt directory. The sixteen current verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -269,6 +339,9 @@ uv run --no-project python script/verify_composite_sewing.py
 uv run --no-project python script/verify_composite_crossing.py
 uv run --no-project python script/verify_composite_spectrum.py
 uv run --no-project python script/verify_contraction_filter.py
+uv run --no-project python script/verify_energy_shell_rank.py
+uv run --no-project python script/verify_spectator_compression.py
+uv run --no-project python script/verify_crossing_deformation.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
@@ -285,7 +358,10 @@ plus [crossing-realignment-verification.json](output/crossing-realignment-verifi
 [composite-sewing-verification.json](output/composite-sewing-verification.json),
 [composite-crossing-verification.json](output/composite-crossing-verification.json),
 [composite-spectrum-verification.json](output/composite-spectrum-verification.json),
-and [contraction-filter-verification.json](output/contraction-filter-verification.json).
+[contraction-filter-verification.json](output/contraction-filter-verification.json),
+[energy-shell-rank-verification.json](output/energy-shell-rank-verification.json),
+[spectator-compression-verification.json](output/spectator-compression-verification.json),
+and [crossing-deformation-verification.json](output/crossing-deformation-verification.json).
 The analytic proofs, including inequalities that do not require symbolic
 computation, are in the linked notes.
 
@@ -324,10 +400,15 @@ Their records are [sewing-verification.json](output/sewing-verification.json),
   shell now has exponential size, but the direct crossed factor retains
   its leading entropy. This does not establish the source paper's
   asymptotic Euclidean-price theorem for three-dimensional CFTs.
-* The fixed-degree and attenuation approximation bounds concern their
-  specified decompositions. The energy-shell exact-rank obstruction
-  alone does not exclude approximate compression; its small-eigenvalue
-  example removes only polynomially many directions.
+* The product-compression theorem now rules out a lower remaining-rank
+  exponent at fixed central error for the original energy-shell
+  creation Gram. The spectator deletion removes exponentially many
+  directions with a strictly smaller exponent. Arbitrary changes of
+  both cuts are governed by the separate deformation bounds.
+* The finite output filter preserves positivity and exact energy
+  transport, but does not establish the required large-energy
+  three-dimensional construction. Its auxiliary \(m\)-parameter
+  family and its tensor powers are not that limit.
 * The conformal-algebra estimate controls a finite defect norm/tail from
   the ordinary pair norm under g>sqrt(2)*delta; it remains conditional.
 * The conditional norm cap assumes a channel gap \(g>\sqrt2\delta\).

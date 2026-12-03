@@ -324,3 +324,8 @@ paper's inexpensive shifted factorization. New central relations,
 different operator families, and controlled additional cuts remain
 possible. No interacting CFT oscillator algebra or Ising conclusion
 is assumed.
+
+The later output reweighting in
+[crossing-deformation.md](crossing-deformation.md) changes both native
+Grams and has a finite positive, energy-preserving rank improvement.
+It is outside the one-parameter attenuation regrouping (3).

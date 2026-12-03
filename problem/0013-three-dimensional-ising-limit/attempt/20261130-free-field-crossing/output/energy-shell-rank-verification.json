@@ -1,0 +1,72 @@
+{
+  "product_fixture": {
+    "integer_external_energy": 6,
+    "external_particle_number": 4,
+    "integer_physical_cutoff": 4,
+    "ground_threshold": [
+      3,
+      1
+    ],
+    "dimension": 21,
+    "spectrum": {
+      "3": 11,
+      "9": 3,
+      "15": 1,
+      "19": 3,
+      "34": 3
+    },
+    "gap": 3,
+    "rank_lower_bound_at_central_operator_error_one": 19
+  },
+  "nonlinear_gap_fixture": {
+    "ground_threshold": [
+      2,
+      2
+    ],
+    "dimension": 3,
+    "first_contraction_gap": 4,
+    "full_binomial_gap": 5
+  },
+  "small_eigenvalue_fixture": {
+    "integer_external_energy": 3,
+    "integer_physical_cutoff": 22,
+    "charge_ground_difference": 19,
+    "invariant_block_dimension": 4,
+    "nullity": 2,
+    "nonzero_characteristic_polynomial": "z**2 - 2302*z + 2277",
+    "trace": 2302,
+    "determinant": 2277,
+    "identity_shifted_determinant": -24,
+    "positive_eigenvalue_below_one": true,
+    "same_energy_product_gap": 3
+  },
+  "checks": 25,
+  "check_name": [
+    "product dimensions are 3 times 7",
+    "shifted count agrees with dimension",
+    "fixed external particle number separates every contraction order",
+    "ground first-contraction Gram is occupancy product",
+    "ground occupancy product is at least three",
+    "first contraction dominates isolated ground contraction",
+    "full Gram dominates first contraction",
+    "exact 21-dimensional product-block spectrum",
+    "factorial-metric and normalized Gram agree spectrally",
+    "central error one forces rank at least nineteen",
+    "all-ground contraction sum attains the binomial gap",
+    "first-contraction gap is strictly weaker",
+    "charge difference is fixed for all four columns",
+    "four columns exhaust external energy-three shell",
+    "complete invariant charge-block Gram",
+    "charge-block characteristic polynomial has two null directions",
+    "nonzero block trace and determinant",
+    "both nonzero eigenvalues are positive",
+    "identity-shifted determinant is negative",
+    "nonzero global eigenvalue lies strictly between zero and one",
+    "same-energy ground-cubic product compression has minimum three",
+    "ground-cubic entry agrees with product-compression formula",
+    "partial transpose commutes with real diagonal product compression",
+    "compressed partial transpose preserves Frobenius norm",
+    "compressed support dimension is product rank six"
+  ],
+  "status": "pass"
+}

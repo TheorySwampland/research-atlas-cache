@@ -282,7 +282,11 @@ Variable-degree energy-shell remainders need not have the same lower
 bound on their nonzero native eigenvalues. An invariant block with a
 positive eigenvalue asymptotic to \(27/n\), and a controlled spectral
 deletion, are given in [composite-crossing.md](composite-crossing.md).
-They require a separate spectral-tail estimate.
+The later [product-compression theorem](energy-shell-rank.md) resolves
+their remaining-rank question without assuming a global positive
+spectral gap. The [spectator construction](spectator-compression.md)
+also shows why the actual central operator error can be much smaller
+than an absolute Frobenius spectral-tail estimate.
 
 ## Exact joint-harmonic character for energy shells
 

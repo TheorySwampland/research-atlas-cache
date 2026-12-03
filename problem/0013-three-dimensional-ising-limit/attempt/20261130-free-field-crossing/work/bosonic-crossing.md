@@ -317,7 +317,10 @@ entropy and its norm cost is exponential in energy.
 [composite-spectrum.md](composite-spectrum.md) supplies the full
 fixed-degree spectrum and a robust approximation bound, while
 [contraction-filter.md](contraction-filter.md) computes the cost of
-signed central extraction. Variable-degree shells still admit controlled
-small-eigenvalue deletions; the remaining question is a large enough
-squared-eigenvalue tail saving. For an interacting CFT, neither the
-oscillator algebra nor these norm bounds can be assumed.
+signed central extraction. Variable-degree shells admit exponential
+families of controlled small-eigenvalue deletions, but
+[energy-shell-rank.md](energy-shell-rank.md) proves that their remaining
+rank retains the full leading entropy with creation fixed. The next
+route is the energy-preserving output reweighting constructed in
+[crossing-deformation.md](crossing-deformation.md). For an interacting
+CFT, neither the oscillator algebra nor these norm bounds can be assumed.

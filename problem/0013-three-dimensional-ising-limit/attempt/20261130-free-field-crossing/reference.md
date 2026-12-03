@@ -42,6 +42,19 @@
 
 ## Primary source
 
+The next continuation on 3 December 2026 begins at repository head
+`e73004aecaa108633ddd3c2f456dcb9d3b1f0dee`, with this attempt's
+previous research committed as
+`09526ef78b368c7230344573956a0a5cca02c93e`. It resolves the
+fixed-creation approximate-rank question by a product compression
+with a binomial ground-contraction gap. It also constructs an
+exponential spectator deletion and a positive energy-preserving
+change of both cuts. The exact local proofs and entropy arguments
+are derived in this attempt. Its three verifiers record 25 and 70
+exact checks and an output-filter fixture with 411 exact nonnegative
+principal-minor checks plus the matrix, energy and homogeneous-span
+identities.
+
 The continuation on 2 December 2026 starts from
 `6ffda95f91f4458f7bcd9827c4ee906319555e9f` in the same attempt.
 It corrects that commit's mixed rank inference: the even and odd
@@ -143,6 +156,16 @@ two-dimensional counterexample in the verifier.
     vacuum counterexample and the normalization repair in this attempt
     are independent of that candidate.
 
+11. Tatsuya Tate, *A spectral analogue of the Meinardus theorem on
+    asymptotics of the number of partitions*,
+    [arXiv:math/0702857v2](https://arxiv.org/abs/math/0702857v2),
+    published in *Asymptotic Analysis* 67 (2010), 101–123.
+    Background for spectral bosonic state counting under the paper's
+    integrality and geometric hypotheses. The new bivariate spectator
+    coefficient is proved here by its explicit partition function,
+    canonical concentration and lattice padding, rather than inferred
+    from the one-copy theorem.
+
 ## Status of the calculation
 
 Wick/Hermite identities, Gaussian-state covariance diagonalization,
@@ -181,7 +204,7 @@ data. The fixed-chaos mode damping theorem is separate from a local
 spacetime preparation, and whitening retains its inverse-metric cost.
 No interacting Ising optimization or new Ising exclusion is asserted.
 
-The new exact energy-shell rank obstruction does not itself rule out
+The preceding exact energy-shell rank obstruction did not itself rule out
 approximate tensor compression. A true invariant block exhibits a
 positive eigenvalue asymptotic to \(27/n\) and an explicit simultaneous
 deletion budget. The stronger approximation obstructions apply to
@@ -189,5 +212,20 @@ the specified fixed-degree remainder with creation held exact and
 to the specified signed attenuation regrouping, respectively.
 The joint-harmonic character counts kernels within fixed energy
 blocks, not a global kernel that permits cancellations across external
-energies. A uniform spectral-tail saving for large variable-degree
-shells remains unproved.
+energies.
+
+The new continuation settles the remaining-rank question for the
+original energy-shell creation Gram: bounded central operator error
+retains full leading entropy, and the shifted physical-rank target
+forces error exponential in energy. An explicit spectral deletion
+removes exponentially many directions at vanishing central error;
+its smaller entropy coefficient leaves the remaining exponent intact.
+Its large Frobenius cost shows that the earlier squared-eigenvalue
+criterion was sufficient but not necessary.
+
+For the new output-weight construction, the exact finite identities
+and energy constraints are checked. No asymptotic three-dimensional
+family of weights achieving the shifted physical rank has yet been
+constructed. The homogeneous no-subtraction lemma concerns complete
+symmetric-power spaces, not every fixed-particle subspace. Direct
+tensor powers of the finite example retain the full crossed exponent.

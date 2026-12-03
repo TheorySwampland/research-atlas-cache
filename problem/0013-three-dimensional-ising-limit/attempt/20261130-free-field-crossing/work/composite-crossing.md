@@ -24,7 +24,12 @@ Three quantitative conclusions delimit what this construction gives.
    eigenvalues of the crossed Gram. An exact three-dimensional block
    has eigenvalue \(27/n+O(n^{-2})\); deleting it changes the central
    tensor by operator norm at most that value. Thus a quantitative
-   approximate-rank problem remains meaningful.
+   approximate-rank problem remains meaningful. The continuation in
+   [spectator-compression.md](spectator-compression.md) removes
+   exponentially many such directions at vanishing error, while
+   [energy-shell-rank.md](energy-shell-rank.md) proves that the
+   remaining rank still has the full leading entropy with creation
+   fixed.
 
 These statements concern the free oscillator model and its fixed Fock
 pairing. No local interacting operator algebra is assumed.
@@ -320,6 +325,13 @@ most \(18g/\sqrt N=54/\sqrt N\). This removes \(M-N+1\) directions.
 It is a controlled finite compression, not an exponential compression
 of the whole energy shell.
 
+The subsequent spectator analysis sharpens this simultaneous error to
+\(18/(N+1)\) for \(N\ge2\): after partial transpose, different \(n\)
+still lie in different physical-energy spaces. It also amplifies the
+deletion to exponentially many genuine invariant blocks. The
+Frobenius square-sum remains valid but is not a necessary central-error
+budget. See [spectator-compression.md](spectator-compression.md).
+
 ## Cumulative family with an explicit energy record
 
 The raw product on \(U_{\le H}\) has the indefinite remainder (5).
@@ -358,7 +370,15 @@ obstruction are in [composite-spectrum.md](composite-spectrum.md).
 The separate signed attenuation proposal is resolved in
 [contraction-filter.md](contraction-filter.md).
 
-The next question is whether a much larger spectral part of the
-crossed Gram can be discarded with the squared-eigenvalue budget (17)
-bounded in the central Fock metric. The exact-rank obstruction and
-large operator norm alone do not settle that question.
+The subsequent product-compression theorem resolves the remaining-rank
+question that exact rank and the largest norm alone did not settle.
+Any crossed approximant at bounded central operator error retains the
+full leading entropy when creation is fixed; reducing rank to the
+shifted physical target forces error exponential in energy. The proof
+uses a binomial lower gap on a product subspace and is in
+[energy-shell-rank.md](energy-shell-rank.md).
+
+The next candidate is to change the physical creation output weights
+as well. A positive, energy-preserving finite example and the
+necessary deformation costs are in
+[crossing-deformation.md](crossing-deformation.md).
