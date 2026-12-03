@@ -223,3 +223,64 @@ def check_owner():
 
 if not triple:
     check_owner()
+
+
+def check_reduced_fiber():
+    cols = source_cols(0, 0)
+    f, e, a, b, c, d = [cols[i-1] for i in (1, 5, 6, 7, 8, 9)]
+    delta0 = constant_det([f, e, b, c])
+
+    def augmented5(inds, x, y):
+        s = source_cols(x, y)
+        return constant_det([s[i-1] + [kap[i-1]] for i in inds])
+
+    xi_num = augmented5((1, 5, 7, 8, 6), 0, 0)
+    zeta_num = augmented5((1, 5, 7, 8, 9), 0, 0)
+    sign = -1 if xi_num*zeta_num*delta0 > 0 else 1
+    assert (F(xi_num, delta0), F(zeta_num, delta0)) == (-120, 45)
+    p1 = augmented5((1, 6, 7, 8, 9), 0, 1)
+    p5 = augmented5((5, 6, 7, 8, 9), 1, 0)
+    assert p1 == p5 == 12000
+
+    L = (1, 2, 3, 4, 8, 9)
+    pair = {(1, 2), (1, 4), (2, 8), (3, 4), (4, 8), (8, 9)}
+    poles = [tuple(sorted(set(range(n))-facet-{5}))
+             for facet in facets if 5 not in facet]
+    reduced = {}
+
+    def ridge_minor(i, t):
+        lam = [x*t[0]+y*t[1] for x, y in zip(b, c)]
+        inds = sorted((i-1+j) % n for j in range(4))
+        return constant_det([[x + kap[j]*u for x, u in zip(cols[j], lam)]
+                             for j in inds])
+
+    gradients = {i: tuple(ridge_minor(i, t)-ridge_minor(i, (0, 0))
+                          for t in ((1, 0), (0, 1))) for i in L}
+    for j in poles:
+        aj, bs = terms(j)
+        assert aj.get((0, 0))
+        outside = [i for i in range(n) if i not in j]
+        assert [i for i, poly in zip(outside, bs) if not poly.get((0, 0))] == [5]
+        b6 = bs[outside.index(5)]
+        if not {4, 6}.issubset(j):
+            assert b6.get((1, 0)) or b6.get((0, 1))
+            continue
+        i, l = ij = tuple(q+1 for q in j if q not in (4, 6))
+        u, v = gradients[i]
+        w, z = gradients[l]
+        di, dl = ridge_minor(i, (0, 0)), ridge_minor(l, (0, 0))
+        g = u*z-v*w
+        t = (F(-di*z+v*dl, g), F(w*di-u*dl, g))
+        assert ridge_minor(i, t) == ridge_minor(l, t) == 0
+        q = 1 + kap[6]*t[0] + kap[7]*t[1]
+        value = F(sign, abs(g)*p1*p5)/q
+        for q in set(L)-set(ij):
+            value /= ridge_minor(q, t)
+        reduced[ij] = value
+        assert value == coef(aj, bs, (0, 1)) == coef(aj, bs, (1, 0))
+    assert set(reduced) == pair and sum(reduced.values()) == expected
+    print("Six two-dimensional terms match their full four-dimensional residues individually.")
+
+
+if not triple:
+    check_reduced_fiber()
