@@ -2,6 +2,9 @@
 from fractions import Fraction as F
 from itertools import combinations, permutations
 from math import comb
+from sys import argv
+
+triple = "--triple" in argv
 
 one = {(0, 0): 1}
 
@@ -54,6 +57,15 @@ assert all(sum(k * c[i] for k, c in zip(kap, z)) == 0 for i in range(8))
 
 
 def source_cols(x, y):
+    if triple:
+        # Start in rotated order 234567891, undo the signed shift.
+        c = [v(i, 4) for i in range(1, 4)]
+        d = 100
+        c += [[d*d, 4*d*d+h*d, 16*d*d+8*h*d+h*h, 64*d*d+48*h*d+12*h*h]
+              for h in range(1, 7)]
+        c[3][-1] -= x
+        c[-1][-1] += y
+        return [[-a for a in c[-1]]] + c[:-1]
     c = [v(i, 4) for i in range(1, 6)]
     dv = [0, 1, 12, 108]
     c += [[u + h * d for u, d in zip(v(6, 4), dv)] for h in range(1, 5)]
@@ -62,7 +74,8 @@ def source_cols(x, y):
 
 
 tiny = F(1, 10**9)
-for x, y, positive in [(0, 0, 105), (tiny, 0, 117), (0, tiny, 117), (tiny, tiny, 120)]:
+counts = (111, 121, 121, 125) if triple else (105, 117, 117, 120)
+for (x, y), positive in zip([(0, 0), (tiny, 0), (0, tiny), (tiny, tiny)], counts):
     c = source_cols(x, y)
     minors = [constant_det([c[i] for i in j]) for j in combinations(range(n), 4)]
     assert min(minors) >= 0 and sum(w > 0 for w in minors) == positive
@@ -137,13 +150,20 @@ def mapped(p):
 
 expected = F(173746581464422620741350736392261,
              195179354814413930616707103316004595329654784000000000000)
+if triple:
+    expected = F(
+        142860021060697402581831769387696958573250371385095015580028146552527149968608407,
+        47297305699235577228252129193088848670914860331239838481396950386623531631607902357931955655691302380503761930977280000000000000000000000000000000,
+    )
 for point in range(n):
     poles = [tuple(sorted(set(range(n))-f-{point})) for f in facets if point not in f]
     assert len(poles) == 15
     for perm in ((0,1),(1,0)):
         numbers = [coef(*terms(pole), perm) for pole in poles]
-        assert sum(bool(x) for x in numbers) == 6
+        assert sum(bool(x) for x in numbers) == (10 if triple else 6)
         assert sum(numbers) == expected, (point, perm, sum(numbers))
+    if triple:
+        continue
     middle = []
     for pole in poles:
         a, bs = terms(pole)
@@ -161,4 +181,45 @@ for point in range(n):
             middle.append(c)
     assert middle == [F(49, 67517584299875605250865912348672000000000000)]
 print("9 fans, both orders:", expected)
-print("Middle divisor: simple pole; its residue is regular along the ridge.")
+if not triple:
+    print("Middle divisor: simple pole; its residue is regular along the ridge.")
+
+
+def check_owner():
+    point = 5  # Pull from cyclic-polytope vertex 6.
+    poles = sorted(tuple(sorted(set(range(n)) - f - {point})) for f in facets if point not in f)
+    negative_counts = []
+    owner_ratio = None
+    for j in poles:
+        a, bs = terms(j)
+        contribution = coef(a, bs, (0, 1))
+        if not contribution:
+            continue
+        assert a.get((0, 0))
+        outside = [i for i in range(n) if i not in j]
+        assert [i for i, b in zip(outside, bs) if not b.get((0, 0))] == [5]
+        d6 = bs[outside.index(5)]
+        assert all(i >= 1 and j >= 1 for i, j in d6) and d6.get((1, 1))
+        counts = []
+        for x, y in [(0, 0), (tiny, tiny)]:
+            def ev(poly):
+                return sum(c*x**i*y**k for (i, k), c in poly.items())
+
+            rows = [list(map(ev, h[i])) for i in j]
+            lam = [F(constant_det([[r[i] if i != u else -r[-1] for i in range(4)]
+                                   for r in rows]))/ev(a) for u in range(4)]
+            lift = [[w+kap[i]*lam[q] for q, w in enumerate(c)]
+                    for i, c in enumerate(source_cols(x, y))]
+            counts.append(sum(constant_det([lift[i] for i in rows]) < 0
+                              for rows in combinations(range(n), 4)))
+        negative_counts.append(counts)
+        if counts == [0, 0]:
+            assert owner_ratio is None
+            owner_ratio = contribution/expected
+    assert negative_counts == [[0, 0], [5, 5], [43, 53], [7, 8], [38, 44], [31, 46]]
+    assert owner_ratio == F(11473438213126066571257883554217224000, 607591795381085904732503525163736717)
+    print("Only positive contributing lift, ratio to total:", owner_ratio)
+
+
+if not triple:
+    check_owner()

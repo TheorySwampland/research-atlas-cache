@@ -15,3 +15,18 @@ The differential-form residues differ by the sign of the ordered normal differen
 For 1245, the bracket is \(\alpha x+\beta y\), with \(\alpha=6772211712000000\) and \(\beta=270888468480000\). Use \(x=\beta(u-w),\ y=\alpha w\). Exactly one term per fan has a simple pole in \(u\), whose coefficient extends to \(w=0\) and is nonzero there. Thus the first residue survives on the complex middle divisor, while its further residue along the five-span ridge is zero. The middle divisor can support a pole of the global form without supplying a real facet in the neighborhood of the positive wedge.
 
 This is a calculation at the stated fixture, not a test at all points. It does not identify an independently normalized canonical form on the reached ridge.
+
+## Why counting only locally positive lifts does not normalize the answer
+
+For the pulling fan at vertex 6, the six contributing fiber roots are all regular at the origin (each \(A_J(0,0)\ne0\)). For every contributing root, only the remaining cyclic minor \(D_6\) vanishes, and its fiber value has an \(xy\) factor with nonzero coefficient. The analytic double pole of each term comes from this *one* degenerate cyclic minor, not from two independent simple source minors.
+
+Solving the fiber systems and checking all source minors in the exact replay shows that only the root with \(J=\{1,2,5,7\}\) is nonnegative among the contributing roots, both at the ridge and at \(x=y=10^{-9}\). The other five have strictly negative minors already at the ridge and hence remain outside the nonnegative source region locally. Nevertheless their rational summands contribute to the double coefficient. The positive root alone contributes approximately 18.8835 times the **signed sum**; dropping the other five is not a multiplicity-one proof. Any comparison with an independently normalized ridge form must account for this cancellation.
+
+## Common-triple fixture
+
+For the [other component](common-triple-ridge.md), start in rotated source order \(234567891\). Use the first three moment-curve columns at parameters 1, 2, 3. For the six exterior columns use
+\[
+ 100^2\left[v(4)+\frac{h}{100}v'(4)+\frac{h^2}{2\cdot100^2}v''(4)\right],
+ \qquad h=1,\dots,6.
+\]
+Add \(-xe_4\) to the first exterior column and \(+ye_4\) to the last, then undo the signed shift. Exact source positivity holds at the same four choices of \(x,y\) (111, 121, 121 and 125 positive minors). The axes correspond to the same outer brackets; 1245 is strict at the origin. The same replay with `--triple` finds ten contributing terms in each of the 18 fan/order cases, with a common nonzero rational coefficient printed by the script. This checks both real components at one fixture each, but still not their intrinsic normalization.
