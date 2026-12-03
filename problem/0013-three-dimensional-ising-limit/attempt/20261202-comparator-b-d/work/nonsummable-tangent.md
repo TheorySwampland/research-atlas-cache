@@ -31,3 +31,23 @@ If \(\gamma<2\), the inner mass tends to zero, so there is no contact term, and 
 If \(\gamma=2\), \(h(r)=M_P(r)/r^2\) is subpower as \(r\downarrow0\). If every actual tangent had \(M(2)/M(1)\le4-\delta\) for some \(\delta>0\), applying that bound to all the actual dilates of \(P\) and iterating backwards would make \(h(2^{-j})\ge(4/(4-\delta))^j h(1)\), a contradiction. Compactness of normalized tangents and the endpoint identity then give a Coulomb Gaussian tangent (possibly on a different sequence), which is OS and has infinite total covariance mass. This is the only use of the endpoint case.
 
 The bulk field bound still has to be proved along the resulting sequence. In the Coulomb case the [bulk response certificate](bulk-response-certificate.md) instead forces that normalized magnetic response to diverge. In the anomalous case, this selection determines two logarithmic slopes but gives no dilation fixed point or matching thermodynamic upper bound.
+
+## Keeping the critical susceptibility amplitude on the same sequence
+
+The [matched-field test](finite-box-pressure-certificate.md#a-lower-bound-that-can-rule-out-the-test-on-a-candidate-sequence) necessarily fails on cutoffs with \(\chi_R=o(R^{3/2})\). The exact-model input permits a stronger version of the selection above: one can impose \(\chi_R\ge aR^{3/2}\) for some fixed \(a>0\) on the lattice sequence yielding the nonsummable OS law.
+
+Let \(u(n)=G_{\beta_c}(ne_1)\). At criticality the sharp length is infinite, so [Duminil-Copin–Panis, Theorem 1.3, (1.13)](https://arxiv.org/html/2404.05700v2#S1.SS1) gives
+\[
+ c\le u(n)\left[\chi_{4n}+ n\sum_{k=0}^{4n}(k+2)u(k)\right]
+\]
+for all large \(n\). The MMS comparisons give \(c' n^3u(n)\le\chi_n\), by summing over the cube of radius \(\lfloor n/3\rfloor\). If \(\limsup\chi_n/n^{3/2}<\infty\), take \(A\) such that \(\chi_n\le A n^{3/2}\) for all \(n\ge1\). Then \(u(k)\le C A k^{-3/2}\) for positive \(k\), so the bracket is at most \(C(1+A)n^{3/2}\). The lower bound gives \(u(n)\ge c_A n^{-3/2}\) and hence \(\chi_n\ge c'_A n^{3/2}\) at every sufficiently large scale. In the other case \(\chi_n/n^{3/2}\) is unbounded, also on dyadic scales by monotonicity of \(\chi_n\). In particular the finite-limsup case cannot have limsup zero.
+
+Set \(q_j=\chi_{2^j}/2^{3j/2}\). For some \(a>0\), there are intervals \([i,j)\) of diverging length on which all \(q_\ell\ge a\) and with \(\log q_j-\log q_i\) bounded below uniformly. In the finite-limsup case any sufficiently late interval works. In the unbounded case, if eventually all \(q_\ell\ge a\), take a fixed late start and endpoints with \(q_j\to\infty\). Otherwise take endpoints with \(q_j\to\infty\) and start at the last upcrossing before each endpoint. The upcrossing value is bounded above by \(Da\), where \(D\) is a uniform upper bound on the successive ratio \(q_{\ell+1}/q_\ell\) from susceptibility doubling. The same bound implies the excursion lengths tend to infinity.
+
+Use the normalized dilation \(T\) and its variance cocycle from above, averaging over just these intervals. Endpoint cancellation gives an invariant limit, supported on the compact limit set \(E_a\) of \(P_{2^\ell}\) with \(q_\ell\ge a\). Support follows because for any neighborhood of this limit set all sufficiently late eligible points belong to the neighborhood, and an initial finite prefix has zero asymptotic weight. The cocycle sum on \([i,j)\) is
+\[
+ \tfrac92(j-i)+\log_2(q_j/q_i)+O(1),
+\]
+since \(V_{2^\ell}\asymp 2^{3\ell}\chi_{2^\ell}\) uniformly. Its limiting mean is at least \(9/2\). Select an ergodic component and a two-sided Birkhoff representative as before. Though the whole set \(E_a\) need not be invariant under \(T\), the invariant component gives full measure to representatives whose full integer orbit stays in \(E_a\). For \(\gamma<2\), the previous OS argument applies directly to that representative. For \(\gamma=2\), the backward iterates all remain in \(E_a\); a uniform strict bound on \(M(2)/M(1)\) there would contradict the backward subpower estimate. Compactness and continuity of the ratio give saturation at a member of \(E_a\), which is Coulomb Gaussian by the existing endpoint theorem. In both cases the resulting OS tangent is a limit on eligible lattice cutoffs.
+
+Thus the susceptibility lower amplitude is not an extra gap in selecting the limit. The magnetic response upper bound is still needed on the selected lattice sequence, and the Coulomb Gaussian branch necessarily fails that test.
