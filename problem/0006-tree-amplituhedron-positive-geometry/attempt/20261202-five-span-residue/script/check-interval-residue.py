@@ -64,3 +64,31 @@ assert roots[1,4] == s.Rational(1,84) > hi
 assert roots[2,8] == s.Rational(1,29) > hi
 assert sum(coefficients.values()) != coefficients[1,2]
 print('Positive interval:',lo,hi,'; the two other polar roots are outside.')
+
+# Adapted one-dimensional contour: restrict to A=0 before taking the limit.
+# Starting with u=t1, solve D1=A=0 for t2; the Jacobian is abs(D1_t2).
+T=(u, s.cancel(-(aff[1][0]+aff[1][1]*u)/aff[1][2]))
+A2=abs(aff[1][2].subs(h,0))
+B_over_H=s.cancel(val(aff[2],T)/H).subs(h,0)
+factors={
+    'opening':B_over_H,
+    'Q':val(Qaff,T).subs(h,0),
+    **{str(i):val(aff[i],T).subs(h,0) for i in (3,4,8,9)},
+}
+factors={k:s.expand(v) for k,v in factors.items()}
+assert all(f.subs(u,0)>0 and f.coeff(u)!=0 for f in factors.values())
+poles={k:-v.subs(u,0)/v.coeff(u) for k,v in factors.items()}
+assert len(set(poles.values()))==6
+assert poles['opening']==hi and poles['9']==lo
+omega=1/(A2*s.prod(factors.values()))
+rr={k:s.cancel(1/(A2*v.coeff(u)*s.prod(
+    f.subs(u,poles[k]) for j,f in factors.items() if j!=k
+))) for k,v in factors.items()}
+assert sum(rr.values())==0
+matches={(1,2):'opening',(1,4):'4',(2,8):'8'}
+for pair,k in matches.items():
+    assert -rr[k]==660*coefficients[pair]
+assert -sum(r for k,r in rr.items() if poles[k]>0)==sum(
+    r for k,r in rr.items() if poles[k]<0)==660*expected
+assert s.degree(s.denom(s.cancel(omega)),u)==6
+print('Vertical contour factor roots:',poles)
