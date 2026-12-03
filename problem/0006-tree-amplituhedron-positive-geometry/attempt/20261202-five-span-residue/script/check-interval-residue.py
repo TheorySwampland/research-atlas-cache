@@ -92,3 +92,42 @@ assert -sum(r for k,r in rr.items() if poles[k]>0)==sum(
     r for k,r in rr.items() if poles[k]<0)==660*expected
 assert s.degree(s.denom(s.cancel(omega)),u)==6
 print('Vertical contour factor roots:',poles)
+
+# Staircase decomposition of the Fourier/Laplace section.
+L=sorted(v for v in poles.values() if v<0)
+R=sorted(v for v in poles.values() if v>0)
+def staircase(L,R,i=0,j=0):
+    g=R[j]-L[i]
+    if i==len(L)-1 and j==len(R)-1:
+        return 1/g
+    return ((staircase(L,R,i+1,j) if i+1<len(L) else 0)+
+            (staircase(L,R,i,j+1) if j+1<len(R) else 0))/g
+
+assert staircase(L,R)/(A2*s.prod(abs(f.coeff(u)) for f in factors.values()))==660*expected
+
+# A reached Q-versus-D4 endpoint collision: align exterior 6,7,8.
+d=s.Symbol('delta',positive=True)
+Cb=[c.subs(h,0) for c in C]
+Cb[5]=E+(2-2*d)*V
+Cb[6]=E+(2-d)*V
+Z=[c+(E-V/3)*k*u for c,k in zip(Cb,K)]
+fp={'opening':factors['opening'],
+    'Q':s.expand(s.det(s.Matrix([[1+K[i]*u for i in (6,7)],
+                                 [2-d-K[6]*u/3,2-K[7]*u/3]]))),
+    **{str(i):minr([Z[j] for j in sorted((i-1+n)%9 for n in range(4))])
+       for i in (3,4,8,9)}}
+assert all(s.expand(f).subs(d,1)==factors[k] for k,f in fp.items())
+bracket=minr([Cb[i-1].col_join(s.Matrix([K[i-1]])) for i in (4,5,6,7,8)])
+assert bracket == -360*d
+positivenormal=-bracket
+left,right=[-fp[k].subs(u,0)/fp[k].coeff(u) for k in ('Q','4')]
+assert s.limit((right-left)/d,d,0)==s.Rational(5,294)
+assert all(fp[k].subs({u:0,d:0})>0 for k in ('opening','3','8','9'))
+gapslope=s.limit((right-left)/positivenormal,d,0)
+passive=s.prod(fp[k].subs({u:0,d:0}) for k in ('opening','3','8','9'))
+norm=s.cancel(1/(gapslope*A2*abs(fp['Q'].coeff(u).subs(d,0)*fp['4'].coeff(u).subs(d,0))*passive))
+lp=[-fp[k].subs(u,0)/fp[k].coeff(u) for k in ('3','9','Q')]
+rp=[-fp[k].subs(u,0)/fp[k].coeff(u) for k in ('4','opening','8')]
+scale=A2*s.prod((-1 if k in ('4','opening','8') else 1)*f.coeff(u) for k,f in fp.items())
+assert s.limit(s.cancel(positivenormal*staircase(lp,rp)/scale),d,0)==norm
+print('Positive augmented 9123 bracket times contour, at the reached 678 collision:',norm)
