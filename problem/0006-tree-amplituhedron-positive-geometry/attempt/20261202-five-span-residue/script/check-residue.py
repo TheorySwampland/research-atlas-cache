@@ -399,3 +399,53 @@ def check_full_fiber_wall():
 
 if not triple:
     check_full_fiber_wall()
+
+
+def check_meeting_of_ridges():
+    cols = source_cols(0, 0)
+    cols[4] = [-x+100*(2*a-b) for x,a,b in zip(cols[0],cols[5],cols[6])]
+    for inds in combinations(range(1,10),4):
+        m=constant_det([cols[j-1] for j in inds])
+        zero=sum(j>=6 for j in inds)>=3 or {1,5}.issubset(inds) and inds[2]>=6
+        assert m == 0 if zero else m>0
+
+    L=(1,2,3,4,8,9)
+    b,c=cols[6:8]
+    positive = [set(I) for I in combinations(range(1,10),4)
+                if constant_det([cols[j-1] for j in I]) > 0]
+    edge = [(i,i%9+1) for i in range(1,10)]
+    support = {frozenset(a+b) for a,b in combinations(edge,2) if len(set(a+b)) == 4}
+    assert {tuple(sorted(S)) for S in support if not any(not (S & I) for I in positive)} == {
+        (1,2,3,4), (1,2,4,5), (2,3,4,5)
+    }
+    assert constant_det([cols[0],cols[4],b,c])==0
+    assert constant_det([cols[0],cols[1],b,c])>0
+
+    def value(i,t):
+        inds=sorted((i-1+j)%9+1 for j in range(4))
+        return constant_det([[x+kap[j-1]*(u*t[0]+v*t[1]) for x,u,v in zip(cols[j-1],b,c)]
+                             for j in inds])
+
+    h={i:value(i,(0,0)) for i in L}
+    G={i:[value(i,t)-h[i] for t in ((1,0),(0,1))] for i in L}
+    total=F(0)
+    for i,j in ((1,2),(1,4),(2,8),(3,4),(4,8),(8,9)):
+        a,b_=G[i]
+        w,z=G[j]
+        g=a*z-b_*w
+        assert g
+        t=(F(b_*h[j]-z*h[i],g),F(w*h[i]-a*h[j],g))
+        q=1+kap[6]*t[0]+kap[7]*t[1]
+        assert q
+        contrib=F(1,abs(g)*q)
+        for l in set(L)-{i,j}:
+            assert value(l,t)
+            contrib/=value(l,t)
+        total+=contrib
+    assert total == F(4085404189355221764127496248423231,
+                      56902529633327267952084005915238428387393117760000000000)
+    print("15 quotient wall at intersection of real ridges: regular reduced coefficient",total)
+
+
+if not triple:
+    check_meeting_of_ridges()
