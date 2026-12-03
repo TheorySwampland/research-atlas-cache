@@ -140,3 +140,49 @@ assert (beta,eta,j_ax)==(165,252,-990*588)
 assert -j_ax/(beta*eta)>0
 assert beta*eta/(-j_ax*s.prod(fp[k].subs({u:0,d:0}) for k in ('3','8','9')))==norm
 print('Independent source-corner normalization and ordered sign: +',norm)
+
+# Mixed endpoint collision: the 123 triple and 67 exterior pair degenerate.
+Cs=[c.subs(h,0) for c in C]
+Cs[0]=d*Cs[0]+(1-d)*(2*Cs[1]-Cs[2])
+Cs[5]=E+(1-d)*V
+Zm=[c+(E-V/3)*k*u for c,k in zip(Cs,K)]
+def cols(S,Z=Zm):
+    return [Z[j-1] for j in S]
+def min_m(S,Z=Zm):
+    return minr(cols(S,Z))
+def at_corner(f):
+    return f.subs({d:0,u:0})
+minors={S:min_m(S) for S in combinations(range(1,10),4)}
+assert all(at_corner(v)>=0 for v in minors.values())
+assert {S for S,v in minors.items() if at_corner(v)==0 and 2<=sum(j<=5 for j in S)<=3} == (
+    {(1,2,3,j) for j in range(6,10)} | {(*ij,6,7) for ij in combinations(range(1,6),2)})
+k4=s.expand(minr([Zm[j-1][:3,0].col_join(s.Matrix([K[j-1]])) for j in (1,2,3,4)]))
+triple234=s.det(s.Matrix.hstack(*[c[:3,0] for c in cols((2,3,4))]))
+Fm={'opening':s.cancel(-triple234/k4),'Q':factors['Q'],
+    '3':min_m((3,4,5,6)), '4':min_m((4,5,6,7)), '8':min_m((1,2,8,9)), '9':min_m((1,2,3,9))}
+assert all(s.expand(f.subs(d,1))==factors[k] for k,f in Fm.items())
+Pm=minr([Cs[j-1].col_join(s.Matrix([K[j-1]])) for j in (1,2,3,6,7)])
+assert Pm == 3*d*(192*d+659) or s.expand(Pm-3*d*(192*d+659))==0
+Lm,Rm=[-Fm[k].subs(u,0)/Fm[k].coeff(u) for k in ('9','4')]
+gm=s.limit((Rm-Lm)/Pm,d,0)
+assert gm==s.Rational(1,146160)
+assert s.limit(Fm['9'].subs(u,Rm)/Pm,d,0)==s.Rational(5,168)
+A2m=at_corner(-3*k4)
+jm=A2m*at_corner(Fm['4'].coeff(u))
+assert (A2m,jm)==(270,-270*336)
+cof=[s.Matrix.hstack(*cols((2,3,4,9),[c.subs(d,0) for c in Cs])).inv()*
+     Cs[j-1].subs(d,0) for j in (6,7,8)]
+assert [v[2] for v in cof]==[s.Rational(29,10),s.Rational(29,10),s.Rational(29,20)]
+assert all(v[3]>0 for v in cof)
+bm=1/at_corner(Fm['opening'])
+tm=at_corner(Fm['9'].coeff(u))*gm
+passive_m=s.prod(at_corner(Fm[k]) for k in ('Q','3','8'))
+source_m=bm/(tm*abs(jm)*passive_m)
+assert (bm,tm,passive_m,source_m)==(45,s.Rational(5,168),232,s.Rational(1,13920))
+print('Independent mixed-corner normalization, positive ordered sign: +',source_m)
+Fm={k:s.expand(f) for k,f in Fm.items()}
+Lm_all=[-Fm[k].subs(u,0)/Fm[k].coeff(u) for k in ('3','Q','9')]
+Rm_all=[-Fm[k].subs(u,0)/Fm[k].coeff(u) for k in ('4','opening','8')]
+mm=-3*k4*s.prod((-1 if k in ('4','opening','8') else 1)*f.coeff(u)
+                for k,f in Fm.items())
+assert s.limit(s.cancel(Pm*staircase(Lm_all,Rm_all)/mm),d,0)==source_m
