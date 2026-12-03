@@ -131,3 +131,12 @@ rp=[-fp[k].subs(u,0)/fp[k].coeff(u) for k in ('4','opening','8')]
 scale=A2*s.prod((-1 if k in ('4','opening','8') else 1)*f.coeff(u) for k,f in fp.items())
 assert s.limit(s.cancel(positivenormal*staircase(lp,rp)/scale),d,0)==norm
 print('Positive augmented 9123 bracket times contour, at the reached 678 collision:',norm)
+
+# Independent source corner calculation, with ordered relative sign.
+beta=1/fp['opening'].subs({u:0,d:0})
+eta=1/(fp['Q'].coeff(u).subs(d,0)*gapslope)
+j_ax=-aff[1][2].subs(h,0)*fp['4'].coeff(u).subs(d,0)
+assert (beta,eta,j_ax)==(165,252,-990*588)
+assert -j_ax/(beta*eta)>0
+assert beta*eta/(-j_ax*s.prod(fp[k].subs({u:0,d:0}) for k in ('3','8','9')))==norm
+print('Independent source-corner normalization and ordered sign: +',norm)
