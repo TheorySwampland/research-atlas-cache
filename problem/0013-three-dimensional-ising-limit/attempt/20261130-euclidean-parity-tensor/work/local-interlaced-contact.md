@@ -1,0 +1,59 @@
+# First visits in interlaced order on the physical source currents
+
+Use the zero-field nearest-neighbor model at \(\beta_c\), first in a finite free host. Keep both original endpoint priors, their two-point weights and their independent sourced currents. For this experiment choose a uniform order of the incident bonds at each vertex, independently over vertices and colors and independently of the currents. From the designated starting endpoint of each pair follow its ordered native odd-edge backbone. For each deterministic realization these are standard backbone explorations. The averaged rule has cubic and reflection symmetry, so the magnetic-chain upper estimates and [the every-radius intersection estimate (B1)–(B6)](bubble-native-intersection.md) hold under this rule as well. The earlier choice of one global random cubic orientation is a different extraction rule on the same current law.
+
+There exists a fixed lattice cube with four specified interior sites such that, uniformly over its translates \(Q\) disjoint from the source supports, if \(H_Q\) denotes both paths visiting \(Q\), then
+\[
+ \Pr(C_Q)\ \ge\ \eta\,\Pr(H_Q),\qquad \eta>0.                      \tag{L1}
+\]
+Here \(C_Q\) means that the red backbone first visits the four specified sites in order \(1234\), and the blue first visits them in order \(2413\). The paths, partner labels and weights on both sides are exactly those of the preceding experiment. The constant depends on the fixed cube size and \(\beta_c\).
+
+## Conditioning at the first entry
+
+Reveal both endpoint pairs, all parities of bonds other than the internal bonds of \(Q\), and priorities at vertices outside \(Q\). Stop each greedy exploration at first entry in \(Q\), or at its terminal if that comes first. Every query prior to and including the entering bond originates at a vertex outside \(Q\). Thus \(H_Q\) and the first entry vertex \(v\) of each successful exploration are measurable in this exterior information. Some crossing bonds may have been queried. All internal bonds and all priorities inside \(Q\) remain unqueried.
+
+For a fixed exterior, the conditional parity configuration on the internal bonds \(E_Q\) has mass proportional to \(t^{|\xi|}\), \(t=\tanh\beta_c\), over \(\partial\xi=D\). The defect \(D\) consists of the parities required at the boundary vertices, and has even cardinality for every feasible exterior. This law follows directly by summing the even and odd current multiplicities on each bond. It holds with the original magnetic source weights since we are conditioning on the selected endpoints. Any specified feasible parity filling has conditional probability at least \((t/2)^{|E_Q|}\). Conditional fillings and vertex priorities of the two colors are independent given the separate exteriors.
+
+## Two prescribed prefixes
+
+Take \(Q=[-100,100]^3\cap\mathbb Z^3\), translated as appropriate. Its four marks are \((x,0,0)\) at \(x=-2,-1,1,2\), labeled from left to right. For either color construct a simple bond path \(P\) from its entry vertex \(v\) to its last required mark. First travel on the outer boundary to \((x_{\rm first},-100,0)\), then along increasing \(y\) to the first mark. The boundary part uses at most four coordinate segments. If \(v\) is on the bottom \(y=-100\), move on that face. If \(v\) is on a side face, first go down that face to the bottom. If \(v\) is on the top only, go to a side on the top face and descend there. On the bottom connect to the desired gate in at most two coordinate segments. Omit zero-length steps.
+
+For red, go along the \(x\)-axis from mark 1 through 2 and 3 to 4. For blue, from mark 2 to 4 move one step in \(+z\), traverse at \(z=1\), then return to the axis. From mark 4 to 1 do the same in \(+y\), and from mark 1 to 3 in \(-z\). The negative-\(y\) entrance and the three bridges meet only at their consecutive joints. The blue trace has at most fourteen coordinate segments and is simple, as is the red trace. The marks are fixed before revealing either port.
+
+Deleting all bonds of either \(P\) leaves the cube connected. Indeed choose in each coordinate one plane that contains no in-plane bond of \(P\). Each coordinate segment rules out at most one plane in each of the two directions transverse to the segment. There are 201 candidate planes in each direction. From a vertex outside the three chosen planes, the three steps toward these planes point along distinct bonds within the cube. At most two are bonds of the simple path. Repeatedly take an available step, which strictly decreases the sum of the distances to the planes. Upon reaching one plane, its intact in-plane grid connects the vertex to the common intersection of the three planes.
+
+Set all bonds of \(P\) odd. Complete the remaining internal parities on \(E_Q\setminus E(P)\) to the defect \(D\triangle\partial P\), which is even. Such a filling exists by connectivity, for example by pairing defects on a spanning tree. On the path vertices preceding its final site require the prescribed outgoing bond to have first priority at that vertex. This costs at most a fixed factor \(6^{-|P|}\) in the lower bound, independently of the parities. All preceding steps of the initial exploration originated outside \(Q\), so each of the prescribed internal bonds is fresh at first arrival. Simplicity of \(P\) now forces the greedy backbone to follow its entire prefix. Source clearance keeps the terminal outside this prefix. Applying the construction to both colors gives a fixed positive conditional probability on \(H_Q\), proving (L1). Uniformity in the finite free host permits exhaustion at fixed source radius.
+
+## What the local insertion counts
+
+Tile the lattice by disjoint translates of this fixed cube. Let \(W^-\) be the part of a source-free thick window \(W\) at distance more than the cube diameter from its complement. Write \(N^-=|\Gamma_1\cap\Gamma_2\cap W^-|\), and \(Y=\sum_{Q\subset W}\mathbf1_{C_Q}\). The two original paths give the deterministic inequality \(N^-\le |Q|\sum_{Q\subset W}\mathbf1_{H_Q}\). Summation of (L1) gives
+\[
+            E X_{1234,2413}\ \ge\ E Y\ \ge\ 
+                     \eta\,E N^-/|Q|.                               \tag{L2}
+\]
+Every successful cell supplies its own distinct quadruple. Taking the observation window with the fixed margins of (B6) retains that first-moment bound in \(W^-\). The normalized first-moment supply in (L2) is much smaller than the \(J B_D^3\) scale of [the non-Gaussianity criterion (O7)](native-order-affinity.md#four-common-sites-in-incompatible-visit-orders). The insertion proves actual interlaced visits on the original four-source current experiment and localizes their size; the criterion still requires interlacing on growing length scales.
+
+## A separated tetrahedron on the two original paths
+
+For integer \(g\ge1\) use disjoint cubic tiles of side \(200g+1\). In a tile \(Q=[-100g,100g]^3\) select four strings of \(g\) consecutive sites on the \(x\)-axis. Their left endpoints have \(x\)-coordinates \(-6g,-2g,2g,6g\), respectively. Every pair of strings is separated by at least \(3g\). Enter the first appropriate string at its left endpoint from the negative-\(y\) face as above. Both colors traverse each string from left to right. Red visits \(1,2,3,4\) using the axis for the gaps. Blue visits \(2,4,1,3\), joining the right end of one string to the left end of the next along a rail at \(z=g\), \(y=g\), \(z=-g\), respectively. Each rail includes the two transverse spokes between the axis and the indicated height. A blue route first reaches the negative-\(y\) face at the \(x\)-coordinate of string 2's left endpoint and \(z=0\). All strings and connectors lie inside the tile, the paths are simple, and their lengths including the boundary approach are at most \(C g\).
+
+The unused three-plane argument still gives connectivity of \(Q\setminus E(P)\) for each prefix. It suffices to resample \(O(g)\) bonds. Here is a local parity argument. Let \(F\) contain the bonds of \(P\) and all bonds of every elementary plaquette of \(Q\) incident to a bond of \(P\). It is connected and \(|F|\le C|P|\). If \(F\setminus E(P)\) were disconnected, take a nonempty cut \(K\) in \(F\) contained in \(E(P)\). Each elementary plaquette of \(Q\) touching \(K\) is contained in \(F\), so its boundary meets \(K\) an even number of times. These plaquette boundaries generate the cycle space in a lattice cube. The indicator of \(K\) is therefore a gradient modulo two on \(Q\), and its nonzero support disconnects \(Q\). This contradicts the connectivity after deleting \(E(P)\). Thus \(F\setminus E(P)\) connects all defect sites of \(F\). Given the exterior up to first entry, \(P\) and \(F\) are fixed by the port. Further condition on the internal parities outside \(F\). The residual defect on \(F\) has even cardinality by feasibility. One can set all \(P\) bonds odd and complete the new defect inside \(F\setminus E(P)\). The filling probability is at least \((t/2)^{|F|}\). The priority cost is at least \(6^{-|P|}\). For each tile the conditional probability of both prescribed prefixes, given its two entries, is consequently at least \(\exp(-C g)\).
+
+Each successful tile contains at least \(g^4\) distinct interlaced quadruples, even if there were other shared sites. Choose one site from each string. The two source paths also contain an actual subdivision of \(K_4\) with four branch vertices separated by at least \(3g\). The six interstring paths have disjoint interiors and realize the six different edges of \(K_4\) upon shrinking the strings. On each string the branch vertex is the median of the three attachment sites counted with multiplicity. The three subpaths to it from those attachments have disjoint interiors, so the subdivision already exists before contraction. Write \(Y_g\) for the number of successful tiles in \(W\), \(N\) for the full number of exact common sites there, and \(\mu^-=E|\Gamma_1\cap\Gamma_2\cap W^-_g|\), where \(W^-_g\) is the portion at distance more than the maximum-norm tile diameter from \(W^c\). Since at most \(C g^3\) sites of \(W^-_g\) are assigned to each tile, the preceding conditional estimate gives
+\[
+ E Y_g\ge c\,e^{-C g}\mu^-/g^3,\qquad
+ E X_{1234,2413}\ge g^4 E Y_g.
+\]
+For the probability of the geometry itself put \(Z=gY_g\). Disjoint tiles and shared strings give \(0\le Z\le N\) and \(E Z\ge e^{-C' g}\mu^-\). The [tagged native occupation bound (N2)](native-backbone-overlap.md) gives \(E[N\mathbf1_{\{N>T\}}]\le C J\exp(-c\sqrt{T/b})\), \(b=1+B_{C_0R}\), using the two source normalizations in \(J=R^3h_1h_2\). For \(\mu^->0\) take \(T=C'b[g+1+\log_+(J/\mu^-)]^2\) with \(C'\) sufficiently large to retain at least half the lower bound for \(E Z\). On the retained event \(Z\le T\), so
+\[
+  \Pr(Y_g>0)\ \ge\
+    \frac{c\,e^{-C g}\mu^-}{b[g+1+\log_+(J/\mu^-)]^2}.             \tag{L3}
+\]
+This estimate uses the full occupation tail on the same original paths.
+
+In the equal, reflected smooth-profile experiment in (B6), take \(1\le g\le c_0 R\) with a sufficiently small fixed \(c_0\). The thinner witness slab of (B6) stays inside \(W^-_g\) by its macroscopic margins. Write \(l=\log(2+b)\). Formula (B6) in both bubble ranges gives \(\mu^-\ge c/(b^3 l^4)\), and the true source leg prefactor gives \(J\le C b^3\). Hence, on every sufficiently large integer radius,
+\[
+     \Pr(Y_g>0)\ \ge\
+       \frac{c\,e^{-C g}}{b^4 l^4(g+l)^2}.                          \tag{L4}
+\]
+In particular, for \(g\to\infty\), \(g=o(\log R)\) and \(b=R^{o(1)}\), a physical subdivision with branch separation \(3g\) and at least \(g^4\) interlaced quadruples has probability at least \(R^{-o(1)}\). The source probability can still decay, and (L3)–(L4) do not reach the normalized four-visit criterion (O7). A one-color insertion at the first approach to the already revealed red path is treated in [the first-approach calculation](first-approach-order.md).

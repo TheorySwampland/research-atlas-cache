@@ -1,6 +1,16 @@
 # Status
 
-**State.** Open. At every sufficiently large radius in the critical three-dimensional nearest-neighbor free Ising model, the probability that two original sourced backbones meet in a fixed source-free slab obeys
+**State.** Open. Two independent native backbones on the original critical sourced currents can realize the interlaced orders \(1234\) and \(2413\) at growing separations. The fixed-size construction gives a positive conditional probability per visited cube. After revealing red, the first approach by blue has probability at least \(e^{-Cg}\) of being routed through four actual red sites separated on scale \(g\), in the sense of the first-entry comparison (F1). Independently randomizing incident bond priorities at each vertex is part of this estimate. Both current endpoints in each pair retain their original two-point weight and normalization. [First-approach estimate](../work/first-approach-order.md) · [Physical subdivision](../work/local-interlaced-contact.md).
+
+## The remaining two-scale question
+
+In the same original experiment, one path visits \(x\), goes out to distance \(D\), then returns within \(t\) of \(x\). The other path only needs to come within \(t\) of \(x\) once. If \(t=R^{\alpha+o(1)}\), \(D=R^{\beta+o(1)}\) with \(0\le\alpha<\beta\le1\), the probability of this event on the square-marginal branch is at most \(R^{-3(\beta-\alpha)/2+o(1)}\). The corresponding finite-radius bound converts any measured probability into a lower bound for the physical Binder deficit at a fixed multiple of \(D\). A probability lower bound exceeding this exponent on an unbounded sequence would exclude the all-Gaussian alternative. When the excursion crosses a fresh coordinate plane, comparison to a reflected terminal removes the thermal factor at scale \(D\). [Native return](../work/native-excursion-return.md) · [Reflection at the first visit](../work/reflected-native-excursion.md).
+
+At every sufficiently large \(R\) a subdivision of the complete graph on four vertices with branch sites separated by \(3g\) and at least \(g^4\) genuine interlaced quadruples has probability at least \(c e^{-Cg}/[b_R^4\ell_R^4(g+\ell_R)^2]\), \(1\le g\le c_0R\), \(b_R=1+B_{C_0R}\), \(\ell_R=\log(2+b_R)\). All four sites of each constructed tuple have comparable distances. Even summing every tuple of diameter bounded by any fixed power of \(b_R\) contributes at most \(b_R^{-3+o(1)}\) to the normalized four-visit test on the square-marginal branch. The lower bound for the mixed-scale excursion remains missing. [Construction (L3)–(L4)](../work/local-interlaced-contact.md) · [Scale cutoff (F4)](../work/first-approach-order.md).
+
+A separate finite-scale obstruction gives an extra \((r/D)^3\) when the four interlaced near visits consist of two close pairs of diameter \(r\) separated by \(D\). The sharp-length comparison also improves the ordinary native meeting estimate and supplies unconditional radii with both fixed positive Wick weight and probability at least \(c\log R/[b_R^4\ell_R^4]\). [Packed visits (I5)–(I6)](../work/interlaced-approach.md) · [Thermal scale selection (S2)–(S5)](../work/thermal-shell-contact.md).
+
+**Earlier state.** Open. At every sufficiently large radius in the critical three-dimensional nearest-neighbor free Ising model, the probability that two original sourced backbones meet in a fixed source-free slab obeys
 \[
  \Pr(\Gamma_1\cap\Gamma_2\cap W_R\ne\varnothing)
      \ge c\, b_R^{-4}[\log(2+b_R)]^{-6},
