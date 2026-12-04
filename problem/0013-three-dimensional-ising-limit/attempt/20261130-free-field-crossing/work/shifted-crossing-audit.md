@@ -139,12 +139,11 @@ paper. For the full three-dimensional scalar Fock space,
  \left(t^{3/2}+u^{3/2}\pm\delta\right)^{2/3}.
 \]
 
-This is a conditional dimensional audit, **not** a three-dimensional
-shifted-crossing theorem. No suitable central coefficient identity,
-complete intermediate-state factorization, or norm control for that
-physical construction has been proved here. In particular, neither the
-paper's parallelogram rigidity nor its CAT(0) conclusion can simply be
-assigned to the space of three-dimensional CFTs.
+The subsequent [ordered tower calculation](tower-crossing.md) realizes
+this counting bound for signed cuts on the scalar Fock space and gives
+[native norm bounds](tower-norm.md). The formal field construction
+uses the physical energy grading. The paper's parallelogram rigidity
+and CAT(0) result concern its tensor preorder.
 
 ## Concrete continuation
 

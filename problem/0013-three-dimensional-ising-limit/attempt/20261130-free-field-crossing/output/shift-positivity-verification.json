@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "forward_terms": [
+    -7,
+    -4,
+    -3,
+    -3
+  ],
+  "reverse_terms": [
+    -6,
+    -3,
+    -3,
+    -4
+  ],
+  "forward_and_reverse_diagonal": [
+    -1,
+    -2
+  ],
+  "direct_tower_columns": 20,
+  "basis_coefficient_checks": 2776,
+  "finite_certificates": [
+    {
+      "active_pole_order": 3,
+      "max_abs_shift": 2,
+      "second_mode_index": 4,
+      "min_ratio": "135/7"
+    },
+    {
+      "active_pole_order": 5,
+      "max_abs_shift": 7,
+      "second_mode_index": 9,
+      "min_ratio": "225/2"
+    },
+    {
+      "active_pole_order": 7,
+      "max_abs_shift": 15,
+      "second_mode_index": 21,
+      "min_ratio": "97526/19"
+    },
+    {
+      "active_pole_order": 9,
+      "max_abs_shift": 32,
+      "second_mode_index": 40,
+      "min_ratio": "62617698/1813"
+    }
+  ]
+}

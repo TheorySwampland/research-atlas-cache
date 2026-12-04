@@ -1,0 +1,69 @@
+{
+  "status": "pass",
+  "mixed_positive_matrix": {
+    "dimension": 32,
+    "code": [
+      0,
+      3,
+      5,
+      6
+    ],
+    "native_ranks": [
+      18,
+      12
+    ]
+  },
+  "random_ensemble": [
+    {
+      "code_bits": 0,
+      "codes": 1,
+      "exact_mean_first_rank": "32",
+      "exact_mean_crossed_rank": "0"
+    },
+    {
+      "code_bits": 1,
+      "codes": 7,
+      "exact_mean_first_rank": "201/7",
+      "exact_mean_crossed_rank": "53/7"
+    },
+    {
+      "code_bits": 2,
+      "codes": 7,
+      "exact_mean_first_rank": "146/7",
+      "exact_mean_crossed_rank": "99/7"
+    },
+    {
+      "code_bits": 3,
+      "codes": 1,
+      "exact_mean_first_rank": "15",
+      "exact_mean_crossed_rank": "17"
+    }
+  ],
+  "finite_shell_embedding": {
+    "external_energy": "7/2",
+    "physical_energy": "5/2",
+    "output_energy": 6,
+    "external_dimension": 22,
+    "physical_dimension": 9,
+    "output_capacity": 210,
+    "padded_verified_ranks": [
+      162,
+      116
+    ],
+    "rank_upper_bounds_after_coordinate_compression": [
+      162,
+      116
+    ]
+  },
+  "auxiliary_oscillator_dimensions": [
+    2,
+    4,
+    5,
+    6
+  ],
+  "asymptotic_upper_coefficient": 1.7390565362884407,
+  "first_and_crossed_norm_upper_exponents": [
+    1,
+    1.4125989480318006
+  ]
+}

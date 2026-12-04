@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "doubled_energy_cutoff": 31,
+  "independent_character_comparisons": 64,
+  "padding_injections_checked": 7629,
+  "entropy_inequality_grid_checks": 5151,
+  "finite_shell": [
+    {
+      "doubled_energy": 10,
+      "dimension": 92,
+      "scalar_multiplicity": 3,
+      "largest_spin": 4
+    },
+    {
+      "doubled_energy": 20,
+      "dimension": 4495,
+      "scalar_multiplicity": 24,
+      "largest_spin": 9
+    },
+    {
+      "doubled_energy": 30,
+      "dimension": 134522,
+      "scalar_multiplicity": 268,
+      "largest_spin": 14
+    }
+  ]
+}

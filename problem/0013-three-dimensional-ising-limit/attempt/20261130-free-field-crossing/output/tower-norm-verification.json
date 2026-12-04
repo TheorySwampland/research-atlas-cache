@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "ground_diagonal_checks": 24,
+  "individual_vertex_bounds": 36,
+  "balanced_forward_diagonal": {
+    "1": 2,
+    "2": 10,
+    "3": 83,
+    "4": 818,
+    "8": 14151058,
+    "16": 10982080380254738
+  }
+}

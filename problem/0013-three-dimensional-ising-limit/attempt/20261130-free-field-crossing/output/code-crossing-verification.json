@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "matrix_checks": [
+    {
+      "qubits": 2,
+      "generators": [
+        1
+      ],
+      "central_dimension": 16,
+      "rank_A": 12,
+      "rank_Z": 4,
+      "norm_A": 2,
+      "norm_Z": 2,
+      "rectangular_product_ranks": [
+        6,
+        3
+      ],
+      "distinguishes_reversed_complementary_pair": true
+    },
+    {
+      "qubits": 3,
+      "generators": [
+        3,
+        6
+      ],
+      "central_dimension": 64,
+      "rank_A": 28,
+      "rank_Z": 10,
+      "norm_A": 4,
+      "norm_Z": 12,
+      "rectangular_product_ranks": [
+        23,
+        10
+      ],
+      "distinguishes_reversed_complementary_pair": true
+    }
+  ],
+  "uniform_ensemble": {
+    "qubits": 4,
+    "code_dimension": 2,
+    "codes_checked": 35
+  },
+  "threshold": {
+    "random_code_exponent": 1.660964047443681,
+    "full_code_converse": 1.6015547139479192,
+    "physical_target_exponent": 1.5874010519681994,
+    "retained_external_log_dimension_threshold": 0.8887034843120574
+  }
+}

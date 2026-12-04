@@ -1,6 +1,42 @@
-# Free-field crossing and the rank of a reweighted multiplication map
+# Order-sensitive free-field crossing
 
 ## Current outcome
+
+On balanced shells write \(s_L=\log d(L)\sim c_3 L^{2/3}\).
+The central log dimension is \(2s_L+o(s_L)\); the shifted physical
+cutoff has \(\log D(2L)=2^{2/3}s_L+o(s_L)\).
+
+| Exact construction | External and physical input | Native rank or energy conclusion |
+|---|---|---|
+| Two orders of [tower fields](../work/tower-crossing.md) | Full external shell and full physical cutoff | Both Hermitian signed cuts attain the shifted physical exponent \(2^{2/3}\) as an upper bound. |
+| [Mixed local dimensions and a binary code](../work/ordered-transport.md) | Same full inputs | Two positive cuts. The first fits \(H_{L+e}\) at each \(e\); the second has log rank at most \(1.739057s_L+o(s_L)\) and an abstract graded output. |
+| [Rotationally equivariant code](../work/spin-shell-code.md) | Spin-zero external subspace of dimension \(\lfloor d(L)^\alpha\rfloor\), full physical cutoff | Both positive cuts fit the actual \(H_{L+e}\) for every \(e\le L\) and each fixed \(\alpha<0.88870\). |
+
+The formal tower fields use the scalar oscillator Hilbert space and
+its Hamiltonian. Their normal products and a finite pole-order
+multiplier supply an invertible central pairing. Exact-shell
+whitening is contractive. On a normalized ground occupation both
+native diagonals have logarithm \(4L\log(1+\sqrt8)+O(\log L)\);
+an energy-damped vertex bounds each log norm by \(O(L)\).
+See [tower-norm.md](../work/tower-norm.md).
+
+A negative expectation persists under arbitrary real shift weights
+of total mass one supported on \(|s|\le\theta L\) for any fixed
+\(\theta<1/3\), even on the single physical shell \(e=L\).
+The [finite-difference witness](../work/shift-positivity.md) bounds it
+by \(-1/2\) in the normalized Hilbert metric. The code construction
+imposes positivity through group characters. Its identification of
+labels with energy states does not supply a local Ising operator.
+
+The full-shell positive factors can be chosen with
+\(\|T^\dagger T\|\le d(L)^{1+o(1)}\) and
+\(\|Z\|\le d(L)^{3-2^{2/3}+o(1)}\). For the restricted family the
+rotation-equivariant construction also admits external spin
+\(j\le\epsilon_\alpha L\), with \(\lfloor d(L)^\alpha\rfloor\)
+multiplicity copies at each spin for a sufficiently small fixed
+\(\epsilon_\alpha>0\).
+
+## Earlier bound for reweighted multiplication
 
 For the ordinary three-dimensional scalar, consider every positive
 crossed representation \(C_h^\dagger W C_h-\Gamma Z=I\). Its exact
@@ -1179,6 +1215,12 @@ algebraic arithmetic:
 | [Shifted-shell rank](../script/verify_shifted_rank.py) | Occupied marker modes, 32 rectangular transpose identities, an energy-mixing weight | [JSON](shifted-rank-verification.json) |
 | [Variable marker energy](../script/verify_adaptive_marker.py) | Finite occupation counts and the central-rank lower bound | [JSON](adaptive-marker-verification.json) |
 | [Exact deletion](../script/verify_marker_deletion.py) | Positive charge blocks, accessible output splits, and ranks at both parities of the cutoff | [JSON](marker-deletion-verification.json) |
+| [Ordered tower fields](../script/verify_tower_crossing.py) | Complete oscillator columns, shell pairing, signs and energy shifts | [JSON](tower-crossing-verification.json) |
+| [Tower norm](../script/verify_tower_norm.py) | Ground diagonals and single-vertex coefficient bounds | [JSON](tower-norm-verification.json) |
+| [Shift weights](../script/verify_shift_positivity.py) | Signed diagonal entries and the full space of coefficients in finite windows | [JSON](shift-positivity-verification.json) |
+| [Binary code](../script/verify_code_crossing.py) | Swap orbits, Bell supports, ranks and norms | [JSON](code-crossing-verification.json) |
+| [Ordered energy transport](../script/verify_ordered_transport.py) | Mixed local dimensions, positivity and an actual scalar output shell | [JSON](ordered-transport-verification.json) |
+| [Spin-resolved construction](../script/verify_spin_shell_code.py) | Independent character counts and exact-energy spin padding | [JSON](spin-shell-code-verification.json) |
 
 The earlier scripts retain their recorded successful runs.
 Every recorded JSON comes from a successful program run.
@@ -1205,18 +1247,14 @@ fixtures. Reproduction commands are in [ATTEMPT.md](../ATTEMPT.md).
 
 ## Next target
 
-For the tensor-paper route, consider an energy-transporting creation
-map \(T\) that distinguishes the two orders. The quantitative first
-test is its action on \(J=(V_{ij}-V_{ji})/\sqrt2\). If the two native
-ranks are at most \(\operatorname{poly}(L)D(2L)\) and the central
-error is bounded away from one on the low side, then
-\[
-\log\|TJ\|_{\rm op}\ \ge\
-\tfrac14(2-2^{2/3})c_3L^{2/3}+o(L^{2/3}).
-\]
-This is a necessary condition on a new map. A scalar bicharacter
-on the multiplication columns can be locally rephased on the marked
-subspace and still obeys the rank obstruction.
+The open free-field target is now an exact **positive** identity
+on the full external shell with both native rank exponents at most
+\(2^{2/3}\). The binary swap-code converse bounds the common
+exponent from below by \(1.60155\ldots\) on its own complete dyadic
+label spaces. The mixed-dimension construction and the signed tower
+construction have different remaining constraints. A general
+positive lower bound beyond the binary swap family, or a positive
+ordered factorization that attains the target, would distinguish them.
 
 For physical mixed crossing, the finite interface is the realigned
 even spectrum together with positive diagonal tail budgets in the

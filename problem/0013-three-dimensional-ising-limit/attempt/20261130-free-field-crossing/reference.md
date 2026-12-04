@@ -248,3 +248,22 @@ are reduced Euler products with polynomially bounded multiplicities.
 The fixed energy shift in the exact rank-density limit therefore
 preserves their leading ratios.
 [Article](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v11i1r49)
+
+## Ordered fields and positive factors
+
+The tensor paper's [crossing appendix](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/crossing-appendix.tex)
+isolates a full contraction with a pole-order multiplier, in a chiral
+fermion space. In this continuation the tower multiplicities, odd
+bosonic kernels, dual fields, exact-shell norm control and scalar
+shift obstruction are derived for the original three-dimensional
+scalar oscillator Hilbert space. The binary-code and mixed-alphabet
+positive constructions use separate, energy-graded maps. Their
+rank estimates and the spin-resolved multiplicity argument are in
+the proof notes linked from [the report](output/report.md).
+
+The parallel lattice calculation retains the weights of the four
+magnetic sources and asks whether two source paths connect through an
+ordinary current after sampling an FK cluster. Its path/cluster
+estimates and the CFT limit require physical input beyond the
+two-cut identities on an abstract Hilbert space.
+[Parallel attempt at the inspected revision](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-path-connector.md)

@@ -1,0 +1,143 @@
+{
+  "status": "pass",
+  "external_and_physical_doubled_cutoff": 4,
+  "complete_output_column_checks": 1122,
+  "nonzero_offdiagonal_pairing_columns": 132,
+  "unequal_order_columns_with_central_term": 462,
+  "physical_basis_size": 11,
+  "max_observed_doubled_intermediate_energy": {
+    "-1": {
+      "forward": 6,
+      "reverse": 8
+    },
+    "0": {
+      "forward": 8,
+      "reverse": 6
+    },
+    "1": {
+      "forward": 10,
+      "reverse": 4
+    }
+  },
+  "shell_pairing_spectral_floor_checks": 12,
+  "negative_native_diagonal_count": 217,
+  "balanced_negative_minor": [
+    {
+      "block": [
+        4,
+        2,
+        3,
+        "forward"
+      ],
+      "states": [
+        [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        ]
+      ],
+      "twice_hermitian_minor": [
+        [
+          6,
+          18
+        ],
+        [
+          18,
+          48
+        ]
+      ]
+    }
+  ],
+  "first_negative_native_diagonal_by_shift": {
+    "-1": [
+      -1,
+      [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [],
+      "reverse",
+      -1
+    ],
+    "0": null,
+    "1": [
+      1,
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "reverse",
+      -2
+    ]
+  }
+}

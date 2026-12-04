@@ -8,29 +8,29 @@ The physical mixed-correlator target remains the spin-two primary weight
 seen by identical-pair probes, with the crossed odd pair as a positive
 control.
 
-**Route.** Keep the tensor cuts and pairing metric explicit. Use exact
-free-boson composite identities to test large external families.
-Test the alternating input killed by Fock multiplication, bound crossed
-rank under arbitrary output reweighting, and measure the central error
-of an approximate identity before taking a partial transpose.
-Retain the physical mixed-crossing and prepared-defect analysis below.
+**Route.** Organize the scalar oscillators into towers, compare two
+orders of normal products and extract the central coefficient as in
+the tensor paper. Use a second construction from binary linear codes
+to impose positivity while preserving the physical output energy.
 
-**Status.** Every exact positive identity
-\(C_h^\dagger W C_h-\Gamma Z=I\) in this three-dimensional free field
-satisfies \(\operatorname{rank}Z\ge d(h-3/2)D(E-3/2)\).
-Consequently the crossed rank divided by the central dimension tends
-to one, uniformly in the output weight. On comparable shells the same
-unit rank fraction holds for any central operator error tending to
-zero. On balanced shells any fixed error below one still requires
-a positive fraction of the central dimension. An energy-preserving filter deletes
-exponentially many directions exactly at every sufficiently large
-balanced energy. Their fraction tends to zero.
+**Status.** On the full free-scalar external shell the ordered-field
+construction gives the target ranks for two signed cuts. At
+\(h=E=L\), each rank is at most \(\operatorname{poly}(L)D(2L)\);
+the native norms grow exponentially in \(L\). Any normalized scalar
+combination supported on \(|s|\le\theta L,\ \theta<1/3\), still has a
+crossed expectation at most \(-1/2\) at sufficiently large \(L\).
+An independent exact positive construction fits its first factor in
+the physical shell \(H_{L+e}\) for each input energy \(e\), and gives
+\(\limsup\log\operatorname{rank}Z/\log d(L)\le1.739057\) for the
+full physical cutoff. Here \(d\) counts an exact shell and \(D\) a cutoff.
 
-**Conclusion.** Reweighting the output cannot deliver the proposed
-low-rank crossing. A candidate creation map must distinguish the two
-orders of a pair of equal-energy markers. The alternating-input bound
-below quantifies how strongly it must distinguish them. The result is
-for free-field multiplication.
+**Conclusion.** Order-sensitive maps lower the positive crossed rank
+exponent from two. The full-shell positive target is \(2^{2/3}\).
+It is attained on a restricted scalar external family: both positive
+factors fit \(H_{L+e}\) equivariantly under rotations for any external
+log dimension below the fixed fraction \(0.88870\) of \(\log d(L)\).
+The constructions concern the free field; the interacting crossing
+input for problem 0013 remains open.
 
 ## Result
 
@@ -295,10 +295,27 @@ for free-field multiplication.
     gives the exact shifted-shell bound at the top of this file.
     A filter on the balanced output shell supplies the complementary
     example of an exponential absolute rank saving at zero error.
+19. **Ordered fields on the scalar Fock space.** One oscillator tower
+    starts at \(1/2\) and two start at each \(r+1/2\), \(r\ge1\).
+    Their local formal kernels and pole-order multiplier yield the
+    signed cuts and shift obstruction summarized above. The two
+    real diagonal entries at the normalized all-ground balanced
+    input have log magnitude \(4L\log(1+\sqrt8)+O(\log L)\).
+20. **Positive ordered maps.** A mixed-dimension code gives the
+    full-shell exponent \(1.739057\) and controls both operator
+    norms in powers of \(d(L)\). Two rotationally equivariant
+    factors fit the physical output shells on the restricted
+    external entropy range above, including \(j\le\epsilon_\alpha L\)
+    for a sufficiently small positive \(\epsilon_\alpha\).
 
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Full signed tower identity and shifted intermediate energies](work/tower-crossing.md).
+* [Native tower norms](work/tower-norm.md) and [failure of scalar shift averages](work/shift-positivity.md).
+* [Positive constructions using binary codes](work/code-crossing.md).
+* [Physical output energy on the full external shell](work/ordered-transport.md).
+* [Rotation-equivariant positive factors and spin-resolved entropy](work/spin-shell-code.md).
 * [Alternating input, spectral floor, exchange phases and error threshold](work/antisymmetric-crossing.md).
 * [Unrestricted marker occupations and the exact rank fraction](work/shifted-rank.md).
 * [Variable marker energy and approximate rank density](work/adaptive-marker.md).
@@ -331,7 +348,7 @@ for free-field multiplication.
 
 ## Reproduction
 
-Run from this attempt directory. The twenty current verifiers use SymPy
+Run from this attempt directory. The twenty-six current verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -355,6 +372,12 @@ uv run --no-project python script/verify_antisymmetric_crossing.py
 uv run --no-project python script/verify_shifted_rank.py
 uv run --no-project python script/verify_adaptive_marker.py
 uv run --no-project python script/verify_marker_deletion.py
+uv run --no-project python script/verify_tower_crossing.py
+uv run --no-project python script/verify_tower_norm.py
+uv run --no-project python script/verify_shift_positivity.py
+uv run --no-project python script/verify_code_crossing.py
+uv run --no-project python script/verify_ordered_transport.py
+uv run --no-project python script/verify_spin_shell_code.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
