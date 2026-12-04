@@ -1,0 +1,45 @@
+{
+  "status": "pass",
+  "balanced_shell": [
+    {
+      "integer_energy": 6,
+      "physical_energy": "3",
+      "shell_dimension": 15,
+      "balanced_central_dimension": 225,
+      "marker_count": 5,
+      "ground_occupied_dimension": 9,
+      "charge_blocks_checked_positive": 175,
+      "creation_rank_before_and_after": 100,
+      "strictly_attenuated_output_rows": 35,
+      "original_crossed_rank": 96,
+      "modified_crossed_rank": 32,
+      "zero_charge_rank_before_and_after": [
+        12,
+        8
+      ],
+      "deleted_singletons": 60,
+      "total_rank_decrease": 64,
+      "indefinite_difference_principal_minor": -36
+    },
+    {
+      "integer_energy": 7,
+      "physical_energy": "7/2",
+      "shell_dimension": 22,
+      "balanced_central_dimension": 484,
+      "marker_count": 5,
+      "ground_occupied_dimension": 15,
+      "charge_blocks_checked_positive": 427,
+      "creation_rank_before_and_after": 233,
+      "strictly_attenuated_output_rows": 65,
+      "original_crossed_rank": 226,
+      "modified_crossed_rank": 101,
+      "zero_charge_rank_before_and_after": [
+        16,
+        11
+      ],
+      "deleted_singletons": 120,
+      "total_rank_decrease": 125,
+      "indefinite_difference_principal_minor": -1225
+    }
+  ]
+}

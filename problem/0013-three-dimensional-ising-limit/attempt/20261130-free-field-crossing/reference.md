@@ -223,9 +223,28 @@ its smaller entropy coefficient leaves the remaining exponent intact.
 Its large Frobenius cost shows that the earlier squared-eigenvalue
 criterion was sufficient but not necessary.
 
-For the new output-weight construction, the exact finite identities
-and energy constraints are checked. No asymptotic three-dimensional
-family of weights achieving the shifted physical rank has yet been
-constructed. The homogeneous no-subtraction lemma concerns complete
-symmetric-power spaces, not every fixed-particle subspace. Direct
-tensor powers of the finite example retain the full crossed exponent.
+The finite output-weight construction and energy constraints are
+checked. The subsequent alternating-input argument rules out the
+shifted physical rank for every output weight on this creation map.
+It applies to the free-field occupation model of this attempt.
+
+## Exchange and partition counting
+
+The alternating-input identity, the shifted-shell operator bound,
+the variable-energy marker estimate, and the exact high-energy filter
+are derived in this attempt. The source paper motivates testing
+both cut ranks of one pairing. The rank bounds here are specific
+to positive crossing and bosonic multiplication. See
+[antisymmetric-crossing.md](work/antisymmetric-crossing.md),
+[shifted-rank.md](work/shifted-rank.md),
+[adaptive-marker.md](work/adaptive-marker.md) and
+[marker-deletion.md](work/marker-deletion.md).
+
+Bell's consecutive-coefficient ratio theorem is stated as Theorem A
+in J. P. Bell and S. N. Burris, *Partition Identities I. Sandwich
+Theorems and Logical 0–1 Laws*, Electronic Journal of Combinatorics
+11 (2004), R49. Both the shell count and the cumulative count here
+are reduced Euler products with polynomially bounded multiplicities.
+The fixed energy shift in the exact rank-density limit therefore
+preserves their leading ratios.
+[Article](https://www.combinatorics.org/ojs/index.php/eljc/article/view/v11i1r49)

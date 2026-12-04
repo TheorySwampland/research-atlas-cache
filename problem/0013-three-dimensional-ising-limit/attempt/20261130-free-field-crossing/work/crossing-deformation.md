@@ -362,4 +362,9 @@ The finite example demonstrates genuine freedom in the optimization
 \[
 A_W=C^\dagger WC,\qquad G_W=\Gamma(A_W)-I\ge0
 \]
-with energy-diagonal physical output weights \(W\). An asymptotic choice that lowers both native ranks to the physical shifted-shell entropy in the fixed three-dimensional model remains unproved. The present fixed-cut theorem and norm tradeoff do not settle that problem.
+with energy-diagonal physical output weights \(W\). The subsequent
+[alternating-input theorem](antisymmetric-crossing.md) rules out the
+shifted physical rank target for this entire reweighting class.
+The [shifted-shell bound](shifted-rank.md) and
+[exact high-energy construction](marker-deletion.md) quantify the
+surviving rank fraction and the attainable absolute savings.

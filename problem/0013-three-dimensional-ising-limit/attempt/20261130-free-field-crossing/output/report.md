@@ -1,6 +1,40 @@
-# Free-field crossing: rank obstruction and output reweighting
+# Free-field crossing and the rank of a reweighted multiplication map
 
 ## Current outcome
+
+For the ordinary three-dimensional scalar, consider every positive
+crossed representation \(C_h^\dagger W C_h-\Gamma Z=I\). Its exact
+rank satisfies
+\[
+ \frac{d(h-3/2)D(E-3/2)}{d(h)D(E)}
+ \ \le\ \frac{\operatorname{rank} Z}{d(h)D(E)}\ \le\ 1.
+\]
+Both bounds tend to one when \(h,E\to\infty\). This includes
+arbitrarily large output weights and weights mixing physical energies.
+The creation map sends the two orders of two equal-energy bosonic
+modes to the same output. Transposing the projector on the resulting
+alternating kernel forces the other cut to have large rank.
+The [exchange calculation](../work/antisymmetric-crossing.md) gives a
+spectral bound and the [shifted-shell proof](../work/shifted-rank.md)
+gives the exact rank fraction.
+
+On balanced shells \(h=E=L\), a fixed residual norm \(\eta<1\)
+still leaves a positive fraction of the central dimension. When
+\(\eta_L\to0\), that fraction tends to one. These approximate
+statements use two modes at energy of order \(L^{1/3}\) and a
+[local estimate for shifted shell dimensions](../work/adaptive-marker.md).
+The optimal limiting residual norm at rank
+\(\operatorname{poly}(L)D(2L)\) is one when the output weight varies.
+
+A rotationally invariant filter explicitly deletes
+\(\exp[c_3 L^{2/3}+o(L^{2/3})]\) directions at zero error while
+preserving every creation rank. In doubled energy units its
+top-shell crossed ranks change from \(96\) to \(32\) at \(H=6\)
+and from \(226\) to \(101\) at \(H=7\). Other input energies keep
+their original ranks. The [construction](../work/marker-deletion.md)
+gives the exact number deleted for every integer \(H\ge6\).
+
+## Comparison with the unmodified creation Gram
 
 The original energy-shell creation identity cannot achieve the desired
 rank exponent by approximating its crossed term. This now holds for
@@ -25,13 +59,10 @@ that an absolute Frobenius square-sum budget is too restrictive for
 this example. The removed exponent is below the full central exponent
 \(2c_3\), and the remaining rank retains that larger exponent.
 
-The route therefore moves to changing the creation term as well.
-An explicit energy-diagonal physical output weight preserves its rank
+An earlier finite energy-diagonal physical output weight preserves its creation rank
 \(32\), reduces the crossed rank from \(29\) to \(15\), and leaves the
 \(44\)-dimensional central identity exact with both native Grams
 positive. Every physical energy block preserves its creation rank.
-This gives a concrete family of variables for the next asymptotic
-construction, rather than another truncation of the original Gram.
 Its direct tensor powers retain the full crossed rank exponent.
 
 The three new verifiers were executed successfully: 25 product-gap
@@ -1144,10 +1175,13 @@ algebraic arithmetic:
 | [Energy-shell rank](../script/verify_energy_shell_rank.py) | 25 checks: product gap, stronger binomial gap, local partial-transpose metric and coexistence with a small global eigenvalue | [JSON](energy-shell-rank-verification.json) |
 | [Spectator compression](../script/verify_spectator_compression.py) | 70 checks: complete invariant blocks, error block structure, eigenvalue bounds, exact count factor and lattice padding | [JSON](spectator-compression-verification.json) |
 | [Crossing deformation](../script/verify_crossing_deformation.py) | Exact identity, ranks, positive domination, energy transport, output filter and homogeneous span; 411 nonnegative principal minors | [JSON](crossing-deformation-verification.json) |
+| [Alternating input](../script/verify_antisymmetric_crossing.py) | Positive complex output mixing, a central residual, two and three markers, scalar exchange phases | [JSON](antisymmetric-crossing-verification.json) |
+| [Shifted-shell rank](../script/verify_shifted_rank.py) | Occupied marker modes, 32 rectangular transpose identities, an energy-mixing weight | [JSON](shifted-rank-verification.json) |
+| [Variable marker energy](../script/verify_adaptive_marker.py) | Finite occupation counts and the central-rank lower bound | [JSON](adaptive-marker-verification.json) |
+| [Exact deletion](../script/verify_marker_deletion.py) | Positive charge blocks, accessible output splits, and ranks at both parities of the cutoff | [JSON](marker-deletion-verification.json) |
 
-The thirteen earlier scripts retain their recorded successful runs.
-The final three scripts were executed in this continuation with
-SymPy 1.14.0. Every recorded JSON comes from a successful program run.
+The earlier scripts retain their recorded successful runs.
+Every recorded JSON comes from a successful program run.
 The general analytic claims remain supported by the proofs in the
 notes; in particular, the entropy asymptotics are not numerical fits.
 
@@ -1171,25 +1205,18 @@ fixtures. Reproduction commands are in [ATTEMPT.md](../ATTEMPT.md).
 
 ## Next target
 
-For the source-paper route, optimize energy-diagonal physical output
-weights in
+For the tensor-paper route, consider an energy-transporting creation
+map \(T\) that distinguishes the two orders. The quantitative first
+test is its action on \(J=(V_{ij}-V_{ji})/\sqrt2\). If the two native
+ranks are at most \(\operatorname{poly}(L)D(2L)\) and the central
+error is bounded away from one on the low side, then
 \[
-A_W=C_h^\dagger WC_h,\qquad
-G_W=\Gamma(A_W)-I\succeq0.
+\log\|TJ\|_{\rm op}\ \ge\
+\tfrac14(2-2^{2/3})c_3L^{2/3}+o(L^{2/3}).
 \]
-The creation rank remains at most \(D(E+h)\). The target is to bring
-the crossed rank to a polynomial times the same physical dimension,
-while retaining the actual native norms and the central pairing.
-The finite example proves that this positive output reweighting can
-decrease rank without changing the creation rank or energy transport.
-The full large-energy three-dimensional construction is open.
-
-The original creation term is no longer a candidate for that rank
-target at bounded error. Neither its small spectral directions nor
-direct tensor powers of the new finite example overcome the
-remaining-rank obstruction. The diagonal-weight feasibility condition,
-its kernels and the shared positive subtractions are the next
-concrete objects to analyze.
+This is a necessary condition on a new map. A scalar bicharacter
+on the multiplication columns can be locally rephased on the marked
+subspace and still obeys the rank obstruction.
 
 For physical mixed crossing, the finite interface is the realigned
 even spectrum together with positive diagonal tail budgets in the

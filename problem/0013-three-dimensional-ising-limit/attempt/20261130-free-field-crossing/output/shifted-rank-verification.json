@@ -1,0 +1,51 @@
+{
+  "fixture": {
+    "central_dimension": 18,
+    "shifted_dimension": 6,
+    "rectangular_transpose_identities": 32,
+    "geometric_eigenvalues": {
+      "3/2": 3,
+      "5/2": 3
+    },
+    "exact_and_perturbed": [
+      {
+        "rank_Z": 18,
+        "rank_X": 6,
+        "positive_definiteness_margin_test": "3/256",
+        "compressed_error_F_squared": "0"
+      },
+      {
+        "rank_Z": 18,
+        "rank_X": 6,
+        "positive_definiteness_margin_test": "139/6400",
+        "compressed_error_F_squared": "1/100"
+      }
+    ]
+  },
+  "three_dimensional_scalar": [
+    {
+      "twice_balanced_energy": 4,
+      "central_dimension": 44,
+      "shifted_rank_bound": 2,
+      "rank_fraction_floor": 0.045454545454545456
+    },
+    {
+      "twice_balanced_energy": 16,
+      "central_dimension": 3109910,
+      "shifted_rank_bound": 277450,
+      "rank_fraction_floor": 0.08921480042830822
+    },
+    {
+      "twice_balanced_energy": 64,
+      "central_dimension": 18786180636491166192,
+      "shifted_rank_bound": 3944946372571854549,
+      "rank_fraction_floor": 0.20999193230948732
+    },
+    {
+      "twice_balanced_energy": 256,
+      "central_dimension": 23730410592125915469635374603185956710435595498500398,
+      "shifted_rank_bound": 8771234026251899803924916929559916213302942556316500,
+      "rank_fraction_floor": 0.369619985806833
+    }
+  ]
+}

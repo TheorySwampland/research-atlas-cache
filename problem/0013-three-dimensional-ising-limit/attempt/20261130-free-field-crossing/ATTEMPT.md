@@ -10,33 +10,27 @@ control.
 
 **Route.** Keep the tensor cuts and pairing metric explicit. Use exact
 free-boson composite identities to test large external families.
-Control approximate rank by product compressions, measure actual
-central error after partial transpose, and vary the physical creation
-output weights when the original factorization is too expensive.
+Test the alternating input killed by Fock multiplication, bound crossed
+rank under arbitrary output reweighting, and measure the central error
+of an approximate identity before taking a partial transpose.
 Retain the physical mixed-crossing and prepared-defect analysis below.
 
-**Status.** The approximate-rank question for the original energy-shell
-creation Gram is resolved. Product compressions have the binomial
-gap \(\binom{s+t}{s}-1\), so every bounded-central-error crossed
-approximant retains the full leading entropy. On \(h=E=L\), rank at
-most \(\operatorname{poly}(L)D(2L)\) forces error exponential in \(L\),
-with lower exponential rate \(4(1-1/\sqrt2)\log2\).
-At the same time, an explicit spectator construction deletes
-\(\exp[c_3\,7^{1/3}L^{2/3}+o(L^{2/3})]\) directions at error tending
-to zero; the remaining rank keeps its larger leading exponent.
-Changing both cuts has genuine freedom: an energy-diagonal output
-filter preserves creation rank \(32\), reduces crossed rank \(29\)
-to \(15\), and keeps the \(44\)-dimensional central identity exact.
-The new verifiers pass 25 and 70 exact checks, plus the output-filter
-fixture with 411 exact principal-minor checks and its algebraic checks.
+**Status.** Every exact positive identity
+\(C_h^\dagger W C_h-\Gamma Z=I\) in this three-dimensional free field
+satisfies \(\operatorname{rank}Z\ge d(h-3/2)D(E-3/2)\).
+Consequently the crossed rank divided by the central dimension tends
+to one, uniformly in the output weight. On comparable shells the same
+unit rank fraction holds for any central operator error tending to
+zero. On balanced shells any fixed error below one still requires
+a positive fraction of the central dimension. An energy-preserving filter deletes
+exponentially many directions exactly at every sufficiently large
+balanced energy. Their fraction tends to zero.
 
-**Conclusion.** Spectral truncation of the original creation identity
-cannot produce the desired rank exponent. The next concrete problem
-is an asymptotic, energy-diagonal output weight \(W\) for which
-\(G_W=\Gamma(C_h^\dagger WC_h)-I\succeq0\) has the shifted physical
-entropy, with the full Gram norm cost retained. A finite positive
-example exists; its direct tensor powers do not solve that asymptotic
-problem. No interacting Ising conclusion is asserted.
+**Conclusion.** Reweighting the output cannot deliver the proposed
+low-rank crossing. A candidate creation map must distinguish the two
+orders of a pair of equal-energy markers. The alternating-input bound
+below quantifies how strongly it must distinguish them. The result is
+for free-field multiplication.
 
 ## Result
 
@@ -290,10 +284,25 @@ problem. No interacting Ising conclusion is asserted.
    sewing domain, global tree threshold, finite-bond bound, correct
    primary Ward composition, exact Wick residue separation and the
    original tensor-paper source audit remain in their detailed notes.
+18. **Exchange of equal-energy modes.** Multiplication annihilates
+    the alternating two-marker input before any output operation.
+    Its transposed projector bounds the positive crossed rank from
+    below by \(M(1-\eta^2)_+\), where \(M\) counts the passive
+    product space and \(\eta\) is the central residual norm. Target
+    rank \(\operatorname{poly}(L)D(2L)\) forces limiting error at
+    least one. The bound one is attainable with a strictly positive
+    output weight. Allowing arbitrary occupations in the marked modes
+    gives the exact shifted-shell bound at the top of this file.
+    A filter on the balanced output shell supplies the complementary
+    example of an exponential absolute rank saving at zero error.
 
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Alternating input, spectral floor, exchange phases and error threshold](work/antisymmetric-crossing.md).
+* [Unrestricted marker occupations and the exact rank fraction](work/shifted-rank.md).
+* [Variable marker energy and approximate rank density](work/adaptive-marker.md).
+* [Exact positive rank deletion at high energy](work/marker-deletion.md).
 * [Product gap, approximate rank and exponential central-error bound](work/energy-shell-rank.md).
 * [Spectator amplification and exact entropy of removable directions](work/spectator-compression.md).
 * [Changing both cuts, shared positive subtraction and output reweighting](work/crossing-deformation.md).
@@ -322,7 +331,7 @@ problem. No interacting Ising conclusion is asserted.
 
 ## Reproduction
 
-Run from this attempt directory. The sixteen current verifiers use SymPy
+Run from this attempt directory. The twenty current verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -342,6 +351,10 @@ uv run --no-project python script/verify_contraction_filter.py
 uv run --no-project python script/verify_energy_shell_rank.py
 uv run --no-project python script/verify_spectator_compression.py
 uv run --no-project python script/verify_crossing_deformation.py
+uv run --no-project python script/verify_antisymmetric_crossing.py
+uv run --no-project python script/verify_shifted_rank.py
+uv run --no-project python script/verify_adaptive_marker.py
+uv run --no-project python script/verify_marker_deletion.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
@@ -362,6 +375,11 @@ plus [crossing-realignment-verification.json](output/crossing-realignment-verifi
 [energy-shell-rank-verification.json](output/energy-shell-rank-verification.json),
 [spectator-compression-verification.json](output/spectator-compression-verification.json),
 and [crossing-deformation-verification.json](output/crossing-deformation-verification.json).
+The exchange and high-energy records are
+[antisymmetric-crossing-verification.json](output/antisymmetric-crossing-verification.json),
+[shifted-rank-verification.json](output/shifted-rank-verification.json),
+[adaptive-marker-verification.json](output/adaptive-marker-verification.json)
+and [marker-deletion-verification.json](output/marker-deletion-verification.json).
 The analytic proofs, including inequalities that do not require symbolic
 computation, are in the linked notes.
 
@@ -405,10 +423,10 @@ Their records are [sewing-verification.json](output/sewing-verification.json),
   creation Gram. The spectator deletion removes exponentially many
   directions with a strictly smaller exponent. Arbitrary changes of
   both cuts are governed by the separate deformation bounds.
-* The finite output filter preserves positivity and exact energy
-  transport, but does not establish the required large-energy
-  three-dimensional construction. Its auxiliary \(m\)-parameter
-  family and its tensor powers are not that limit.
+* The reweighting theorem applies to every creation form that factors
+  through ordinary multiplication on these shells. A new creation
+  map that acts on the alternating input is subject to the leakage
+  bound in [antisymmetric-crossing.md](work/antisymmetric-crossing.md).
 * The conformal-algebra estimate controls a finite defect norm/tail from
   the ordinary pair norm under g>sqrt(2)*delta; it remains conditional.
 * The conditional norm cap assumes a channel gap \(g>\sqrt2\delta\).
