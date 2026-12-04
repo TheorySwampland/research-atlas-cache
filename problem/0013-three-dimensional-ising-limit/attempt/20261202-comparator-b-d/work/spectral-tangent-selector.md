@@ -27,10 +27,17 @@ test on the two-point function of just one actual tangent.
 
 ## Proof
 
-Karamata's Laplace–Stieltjes theorem gives
-\(F(t)/H(1/t)\to\Gamma(1+\alpha)\) as \(t\downarrow0\); see the
-[Laplace–Stieltjes form in Appendix A of Langer–Woracek](https://doi.org/10.1017/prm.2023.85).
-In particular \(F(tr)/F(t)\to r^{-\alpha}\) for every \(r>0\). Use
+By Tonelli,
+\[
+ F(t)=\int_0^\infty e^{-u}H(u/t)\,du.
+\]
+Dividing by \(H(1/t)\), regular variation gives the integrand limit
+\(e^{-u}u^\alpha\). For \(u\le1\) use monotonicity of \(H\); for
+\(u\ge1\) use the uniform bound \(H(u/t)/H(1/t)\le C u^{\alpha+1}\)
+from Potter's bound (see [Langer–Woracek, Appendix A](https://doi.org/10.1017/prm.2023.128)).
+This proves \(F(t)/H(1/t)\to\Gamma(1+\alpha)\), including an
+atom at mass zero. In particular \(F(tr)/F(t)\to r^{-\alpha}\)
+for every \(r>0\). Use
 \(0<\epsilon<2-\alpha\). Potter's bound gives
 \(F(tr)/F(t)\le C r^{-\alpha-\epsilon}\) for \(0<r\le1\), uniformly
 for sufficiently small \(t\); for \(r\ge1\) the quotient is at most 1
