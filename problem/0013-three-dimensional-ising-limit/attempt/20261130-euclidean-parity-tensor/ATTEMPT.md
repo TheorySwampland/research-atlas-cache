@@ -4,17 +4,52 @@
 
 **Route.** Use normalized source partition kernels with an explicit marked Shannon deficit. Preserve the original source-pair relations and the actual native/completion laws. Reveal a native backbone, transfer the existing source assignments by switching, and pay the cost of returning to whole-domain backbone laws.
 
-**Status.** A constant-factor comparison now removes the random-domain restriction for a concrete relay probe:
+**Status.** On the inherited critical scales, retain each original backbone's first site on each of \(D\asymp R\) parallel layers. Let \(N\) count the layers on which those two sites coincide in the fixed source-free window. With \(A_R=R^{3/2}h_R\),
 \[
-\boxed{\bar p_{\Gamma,R}\ge
-\tfrac12(\bar u_{\Gamma,R}+\mathfrak d_{\Gamma,R})
-\ge\tfrac12\bar u_{\Gamma,R}.}
+\boxed{\frac{c}{R^{4/3}A_R^{4/3}}\le P(N>0)\le\frac{C}{R}.}
 \]
-Here the probe uses two independent original whole-domain source backbones, one independent whole-domain sourceless native parity, and the unchanged completion parameter \(\alpha=\tanh^2\beta_c\). A second estimate removes the need for a pointwise deleted-domain correlation lower bound by paying an explicit whole-domain boundary energy. The relay law has an exact cycle-rank density relative to double sourceless current, with its normalization retained. None of these results yet bounds the relevant critical energy or joining probability uniformly in scale.
+The lower bound pays repeated hits of the same two paths. The upper bound follows from the actual smooth source priors. At bounded \(A_R\), the thick-window lower bound improves the single-layer \(cR^{-2}\) certificate to \(cR^{-4/3}\) for a literal native-backbone intersection. Earlier arguments for unrestricted current joining and the fourth deficit give stronger rates for their respective observables.
 
-**Conclusion.** The random-domain loss is now paid for a specific whole-domain probe, and its remaining probability cost is explicit. The earlier global native-thinning theorem remains available to control approximation error. A positive retained deficit and a non-Gaussian subsequence remain unproved.
+**Conclusion.** A bounded number of backbone sites per layer cannot sustain a positive short-displacement relay probability. On the bounded-height branch even full-exterior relays between fixed numbers of such sites contribute at most \(C\log R/R\). The optimized boundary energy also requires a growing effective number of anchors. For the full relay, an exact conditional parity law now prices each successful double-current route by the cycle rank observed on that route. Proving positive critical mass for sufficiently many low-cost routes or a diffuse finite-energy charge remains open.
 
-## Latest continuation: a whole-domain relay comparison
+## Native intersection in a thick window
+
+For the independent, reflected compact source priors choose mirror exploration orders and observe first visits in a slab of \(D\) layers. The reflected positive subprofiles give \(E N=\mu\ge cD/R^2\). Once the red first visits on two different layers have been read, there is one ordered site pair for the blue path to match. The native two-visit inequality and the probability of the first match together give
+\[
+E N^2\le\mu+C(D h_R A_R)^{2/3}\mu^{1/3}.
+\]
+It follows that \(P(N>0)\ge cD/[R^2\min\{D,1+C R^{1/3}A_R^{4/3}\}]\). The event joins the physical currents before any completion is drawn. The proof keeps the four original source weights and takes free exhaustion at each fixed \(R\). [Layer intersection proof](work/layer-backbone-intersection.md).
+
+Conversely, translating the compact source records parallel to the layers bounds each covariantly selected site's point mass by \(C/R^2\). For \(k_r,k_b\) slots chosen separately from the two backbones on each layer, their chance to share a component of the whole-domain relay satisfies
+\[
+P(\text{a selected pair joins with displacement }\le\ell)
+\le Ck_rk_b(1+\ell)/R,\qquad 0\le\ell\le R.
+\]
+At bounded \(A_R\), the upper bound over all displacements is \(Ck_rk_b\log R/R\). A positive success probability there requires \(k_rk_b\gtrsim R/\log R\). [Sparse-port proof](work/sparse-backbone-port.md).
+
+## What the boundary energy requires
+
+The first moment for the endpoint anchor \(b\) localizes to \(B\cap Q_{MR}\) with expected loss at most \(C/M\) under the original four-source law. Its reciprocal-energy contribution is nevertheless \(O(h_R)\). Disjoint source-free cubes give a nearby vertex outside the native backbone with a uniform tail. The corresponding diagonal energy term controls the loss even when anchors are chosen after the entire backbone is seen.
+
+For weights \(\kappa_x\) on the blue backbone put \(N_{\rm eff}=(\sum_x\kappa_x^2)^{-1}\). The expected best reciprocal energy over all choices with \(N_{\rm eff}\le K_R\) tends to zero whenever
+\[
+K_R=o\!\left(\frac{\max\{h_R^{-1/2},\,h_R^{-3/4}/A_R\}}{(\log R)^2}\right).
+\]
+This excludes \(o(\sqrt R/(\log R)^2)\) effective anchors on every SQ sequence, and \(o(R^{9/8}/(\log R)^2)\) on a bounded-height branch. The estimate concerns the original normalized boundary energy from the preceding round. The deletion gain is separate. [Localized energy proof](work/localized-backbone-energy.md).
+
+## The rank paid by a relay path
+
+Use the forward coupling of the double-vacuum support and the one-parity relay. Reveal the support, the parity of the total current, and the fresh completion on its odd edges. After contracting all edges certain to survive, the remaining relay is a uniform even subgraph of an Eulerian multigraph \(K\). If a route uses edges \(P\), its exact probability of surviving is
+\[
+2^{-d_K(P)},\qquad d_K(P)=|P|+k(K)-k(K\setminus P).
+\]
+The all-ones trace is feasible because the quotient is Eulerian. The exponent counts independent cycle bits observed on that route. A long arc of a single cycle pays one bit.
+
+This yields a positive first-moment estimate for a pair \(x,y\) of \(G_\Gamma(x,y)^2\) times the expected survival of a minimum-rank route under two \(xy\)-sourced currents. The upper second-moment kernel uses the ordinary two- and four-spin correlations. On a chain of squares the route calculation reproduces the exact loss. Controlling the original-weight mass of successful routes with small rank on the three-dimensional lattice would give a uniform lower bound. [Conditional relay and moment proof](work/relay-path-rank.md).
+
+## Earlier whole-domain relay comparison
+
+The older fixed-endpoint complete-component argument already implies the factor-two comparison below, including its scalar deletion correction. Its stronger conditional consequence is \((1-p_\gamma)^2\le (1-u_\gamma)v_\gamma\), where \(v_\gamma\le r_\gamma\) retains the source weight and the probability that the bonds between two marked components stay closed. The path-weight proof and exact total-current transfer are recorded alongside this attribution in [BP9](work/backbone-source-transfer.md).
 
 Reveal the original blue backbone \(\gamma\), let \(H=\Gamma\setminus\bar\gamma\), and set
 \[
@@ -384,6 +419,10 @@ Here the expectation includes the original source bias and, when used, the origi
 
 ## Reading map
 
+* [First-visit intersection across a source-free slab](work/layer-backbone-intersection.md).
+* [Original-law limits on sparse backbone ports](work/sparse-backbone-port.md).
+* [Localization and the necessary number of boundary anchors](work/localized-backbone-energy.md).
+* [Local route rank and a spin-correlation second moment](work/relay-path-rank.md).
 * [Whole-domain backbone relay and its constant-factor source comparison](work/backbone-source-transfer.md).
 * [Actual boundary activation and optimized whole-domain correlation energy](work/backbone-boundary-activation.md).
 * [Relay cycle-rank density and paid double-current moment certificate](work/backbone-relay-cycle-cost.md).

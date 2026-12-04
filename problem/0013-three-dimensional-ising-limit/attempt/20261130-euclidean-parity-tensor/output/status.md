@@ -1,8 +1,42 @@
 # Status
 
-**State:** open. The latest continuation proves a constant-factor comparison from a whole-domain backbone relay to the original two-current joining event. It also proves a boundary-energy lower estimate without a pointwise deleted-domain correlation assumption, and identifies the relay's exact normalized cycle-rank cost. These are new quantitative reductions. The required critical relay or reciprocal-energy lower bound, and hence non-Gaussianity, remain unproved.
+**State.** Open. There is now a two-sided critical estimate for a sparse observable that certifies physical joining. Keep each backbone's first vertex per layer in a source-free slab of thickness proportional to \(R\). On the inherited scales the probability of at least one exact match lies between \(cR^{-4/3}A_R^{-4/3}\) and \(C/R\), where \(A_R=R^{3/2}h_R\). The full original joining probability and its Binder consequence still lack a scale-uniform positive lower bound.
 
 ## Latest result
+
+### What one marked site per layer preserves
+
+Let \(N\) count matched first visits in \(D\) layers. Orient the two paths from their original sources using reflected orders. The fixed lower source profiles preserve their normalizing fraction under the layer reflection and give \(E N=\mu\ge cD/R^2\). A pair of matches in layers \(s,t\) costs at most the smaller of the single-layer match probability \(p_s\) and \(Ch_RA_R(1+|s-t|)^{-3/2}\). The latter is the two-visit upper for the blue backbone evaluated at the unique selected red pair. It gives
+\[
+E N^2\le \mu+C(Dh_RA_R)^{2/3}\mu^{1/3}.
+\]
+In a slab with \(D\asymp R\) and bounded \(A_R\), \(cR^{-4/3}\le P(N>0)\le C/R\). This improves the lower estimate for actual native-backbone intersection visible to these sparse records. The previous unrestricted-current and broad-sector Binder rates quoted in the proof apply to different observables. [Layer intersection](../work/layer-backbone-intersection.md).
+
+For \(k_r,k_b\) sites per layer selected independently from the respective source records by tangentially translation-covariant rules, tangential smoothing bounds each individual probability mass by \(C/R^2\). Using \(G_c(x-y)^2\) as an upper bound for a relay connection gives
+\[
+P(\text{a selected pair joins in the relay})\le
+C k_r k_b\frac{b_R}{R}\,[1+\log_+(R/b_R)],\qquad b_R=1+A_R^2.
+\]
+If the endpoint displacement is at most \(\ell\le R\), the upper bound \(Ck_r k_b(1+\ell)/R\) holds at every SQ height, including for relay paths that leave the slab. Thus constant success at bounded height requires \(k_r k_b\gtrsim R/\log R\) in this construction. [Sparse backbone port](../work/sparse-backbone-port.md).
+
+### Necessary spread of a boundary charge
+
+An endpoint anchor retains its normalized first moment inside \(Q_{MR}\) at an original-source expected loss of \(O(1/M)\), but its reciprocal energy is at most \(Ch_R\) in expectation. Disjoint fixed cubes have a uniform positive conditional probability of isolating an interior vertex in native parity. This produces a nearby outside-boundary site and exposes the diagonal contribution of each anchor. For any mixture chosen from the entire backbone, its effective support is \(1/\sum_x\kappa_x^2\). The expected best reciprocal energy among mixtures with effective support at most \(K_R\) vanishes if
+\[
+K_R=o\!\left(\frac{\max\{h_R^{-1/2},h_R^{-3/4}/A_R\}}
+                       {(\log R)^2}\right).
+\]
+This rules out \(o(R^{9/8}/(\log R)^2)\) effective anchors on a bounded-height subsequence. The complete path, the deletion branch, and the source normalizers remain in the comparison. [Localized backbone energy](../work/localized-backbone-energy.md).
+
+### Cycle rank on successful routes
+
+Given double-vacuum support, total parity and completion on the total-odd edges, contract every edge certain to survive in the one-parity relay. The remaining graph \(K\) is Eulerian and the remaining random support is its uniform even subgraph. A selected route \(P\) survives with probability \(2^{-(|P|+k(K)-k(K\setminus P))}\). A pair's lower attachment mass is now expressed by \(G_\Gamma(x,y)^2\) times the survival factor under two \(xy\)-sourced currents. An upper second moment uses ordinary two- and four-spin functions and includes coinciding sites. On the chain of squares the rank has an exact binomial law and gives the exact relay probability. A scale-uniform mass of successful routes with bounded projection rank remains unproved. [Relay path rank](../work/relay-path-rank.md).
+
+### Attribution of the factor-two comparison
+
+The fixed-endpoint avoidance argument in the older Ising repository already implies the previous round's factor-two bound, including its scalar deletion correction. Conditional on the blue backbone, weighted Cauchy–Schwarz in that argument gives \((1-p_\gamma)^2\le(1-u_\gamma)v_\gamma\), with \(v_\gamma\le r_\gamma\) retaining the original complete-component crossing-bond cost. The total-current identity from switching, the path-weight derivation, and the explicit comparison of both proofs are in [the source-transfer note, BP9](../work/backbone-source-transfer.md).
+
+## Previous whole-domain estimate
 
 ### A whole-domain probe with a fixed transfer cost
 
@@ -475,11 +509,13 @@ The detailed factorization, partition kernel, triangle calculation, total-variat
 
 ## Next step
 
-Estimate one of the two new original-law targets: the whole-domain two-backbone relay, including its conditional cycle-rank density, or the reciprocal of the optimized boundary energy. A positive bounded-energy quantile suffices for the latter and keeps rare long-backbone tails out of an unnecessary mean-energy assumption. The relay moment formulation makes \(G^2\) available in the numerator, but its density-weighted denominator is still unpaid at criticality.
+Estimate the mass of routes with bounded projection rank between the complete backbones under the double-current comparison. The forward construction places the local survival cost in the first moment and leaves an upper second moment of ordinary spin correlations. Alternatively, estimate the reciprocal boundary energy of a charge with effective support above the demonstrated obstruction. For fixed numbers of marked sites per layer, all submacroscopic endpoint displacements together already have vanishing success probability.
 
 The earlier global native thinning theorem still supplies a paid approximation error across a macroscopic window, and bounded completion distance supplies relative stability. These error controls do not imply a positive retained deficit. The next advance toward non-Gaussianity must bound the actual source-weighted target, with the fixed temperature, source geometry, and full exterior retained.
 
 ## Verification
+
+The original source smoothing, reflected first visits, fixed-volume passage, and the repeat-hit summation were independently checked against WC and TH. The path-rank coupling was checked by direct parity enumeration in the proof and by the exact square-block formula. The localized energy estimate received a separate check of the diagonal inequality, cube conditioning, exceptional source mass, and the \(4n\) cutoff in Duminil-Copin–Panis, Theorem 1.3. The earlier complete-component argument was reread at its pinned commit to correct the attribution of the previous comparison.
 
 The exact source-mixture law, total-variation identity, whole-domain factor-two comparison, preservation of the full even-count completion, and source-normalizer cancellation received independent proof audits. The path-versus-explored-set hypothesis was checked directly in arXiv:2510.23423v2, Eq. (5.15). The boundary first-contact conditioning, Simon–Lieb mass bound, repeated-source convention, anchor-mixture optimization, overlap accounting, and exact tree family were independently checked. The relay density was checked against Klausen's Theorem 4.1 and by its finite support formula; its square-chain obstruction and weighted moment bounds were derived exactly. No numerical critical-scaling experiment was used.
 

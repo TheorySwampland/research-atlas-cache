@@ -1,6 +1,6 @@
 # Exact source transfer after a blue backbone reveal
 
-**Status.** An exact finite-volume source transfer, followed by a factor-two comparison with a whole-graph probe. The probe samples two independent native source backbones, one independent whole-graph sourceless native parity, and independent completion at the original parameter \(\alpha=\tanh^2\beta_c\); its joining probability is at most twice the original two-current joining probability. The proof uses the original deletion-gap branch, unnormalized backbone monotonicity, and completion bits already supplied by the original currents, retaining every original source weight. It does not insert a third current into the original target union. No scale-uniform critical lower bound for the probe is yet proved.
+**Status.** The finite-volume switching identity identifies the exchanged total-current law and its exact variation cost. The ensuing path-weight proof recovers the factor-two comparison for two original backbones with one vacuum parity and completion \(\alpha=\tanh^2\beta_c\). The earlier complete-component avoidance argument already implies that comparison, including its scalar deletion correction. Formula (BP9) below gives the stronger conditional consequence and its attribution. A scale-uniform critical lower bound for this probe remains open.
 
 ## 1. The conditional union law
 
@@ -293,4 +293,30 @@ There are now two legitimate next targets: the sum of the deletion and transferr
 
 The [global marked compression theorem](global-marked-compression.md) controls a different physical error: it deletes designated native edges while retaining original completion. Its deletion eligibility uses the separate native parities, which are not determined by the total current preserved by (ST3). Therefore (ST8) does not automatically transport that theorem to the exchanged source assignment. Union observables, full source joining, and the corresponding marked terminal channel do transfer; a color-dependent compression would require its own coupled construction.
 
+## Comparison with the earlier complete-component estimate
+
+The [fixed-endpoint path-defect note, Eqs. (9)–(12)][FIXED], already implies the factor-two inequality. The last bound in (BP7) should be credited to that earlier comparison as well. Its avoidance proof also gives a stronger bound at the fixed-blue-backbone level. The derivation in (ST3) describes the full transferred total-current law, and (BP3)–(BP5) separately count the red paths using an explored edge.
+
+Let \(S\) be the complete marked blue native component, including its internal parity record. It contains \(\gamma\). Independently sample the whole-domain red \(ac\)-sourced current plus a vacuum current. Write \(h(S)\) for the probability that their component of \(a\) hits \(S\). The full support of their union contains the red native backbone, the vacuum parity, and the independent completion of (BP1a) in the same coupling. Any relay component touching both the red backbone and \(\gamma\) then belongs to the augmented red source component and meets \(S\). Therefore \(u_\gamma\le h(S)\) on every such \(S\).
+
+Put \(D_S=\Gamma\setminus V(S)\), \(r_S=G_{D_S}(a,c)/G_\Gamma(a,c)\), using zero if either red endpoint is removed. For \(r_S>0\), draw \(T\) as the component of \(a\) in the correctly normalized \(ac\)-sourced-plus-vacuum union on \(D_S\). Let \(m(S,T)\) count physical bonds between the two vertex sets and set
+\[
+v_\gamma=E\!\left[
+ r_S E_{T\mid S}(1-\alpha)^{m(S,T)}\,\middle|\,\gamma
+\right],
+\qquad v_\gamma\le E[r_S\mid\gamma]\le r_\gamma .
+\]
+The integrand on \(r_S=0\) is zero. The final domain comparison holds because every edge of \(\bar\gamma\) touches \(S\).
+
+For clarity, the older avoidance identities give \(1-h(S)=r_SE_T A^2\) and \(1-\rho(S)=r_SE_T AB\), where \(\rho(S)\) is physical conditional joining, \(A\) is the vacuum partition ratio defined in the cited note, and \(B^2=(1-\alpha)^{m(S,T)}\). The internal native record already wires \(S\), its exterior has the sourceless law on \(D_S\), and crossing blue counts are even. These identities therefore hold after revealing the internal parity that determines \(\gamma\). Both avoidances vanish on exceptional records with \(r_S=0\). Cauchy–Schwarz in the joint conditional measure of \(S,T\), retaining the weight \(r_S\), gives
+\[
+\boxed{\ (1-p_\gamma)^2
+\le (1-E[h(S)\mid\gamma])v_\gamma
+\le (1-u_\gamma)v_\gamma .\ }
+\tag{BP9}
+\]
+In particular \(p_\gamma\ge1-\sqrt{r_\gamma(1-u_\gamma)}
+\ge (u_\gamma+1-r_\gamma)/2\). Thus the older component calculation already pays the fixed factor and the scalar deletion correction. Formula (BP9) retains the crossing-bond factor and the conditional original weight of the larger native component. The exact total-current transfer, route-rank and sparse-intersection results in this attempt give additional information about the laws and the geometry inside this comparison.
+
 [ARM]: https://arxiv.org/html/2510.23423v2
+[FIXED]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md
