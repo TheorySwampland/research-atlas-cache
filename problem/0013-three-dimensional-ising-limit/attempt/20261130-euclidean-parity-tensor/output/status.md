@@ -1,8 +1,21 @@
 # Status
 
-**State.** Open. There is now a two-sided critical estimate for a sparse observable that certifies physical joining. Keep each backbone's first vertex per layer in a source-free slab of thickness proportional to \(R\). On the inherited scales the probability of at least one exact match lies between \(cR^{-4/3}A_R^{-4/3}\) and \(C/R\), where \(A_R=R^{3/2}h_R\). The full original joining probability and its Binder consequence still lack a scale-uniform positive lower bound.
+**State.** Open. In the remaining square-marginal regime the original four-source Binder deficit has a uniform positive lower bound under a weaker close-approach hypothesis. The required positive frequency of these reports on the actual critical lattice is still unknown.
 
-## Latest result
+## A near approach in the original four-source law
+
+With probability \(\rho>0\) suppose the same two native magnetic backbones come within \(g\) sites of one another in \(\zeta M\) separated cells, where \(M\to\infty\) slowly as in the [gap estimate](../work/backbone-gap-transfer.md). Write \(L=\lceil C_\epsilon(1+g)^{1+\epsilon}\rceil\), \(\mathcal B=1+B_{C_1L}\), \(J_R=R^3\bar h_R^2\), and \(H=C\mathcal B[1+\log_+(J_R(1+L)^3/M)]\). The fourth cumulant obeys
+\[
+ d_R(F)\ge c\min\!\left\{1,\frac{M g^2q(C_2g)^2}
+ {H^2\min\{H,g\mathcal B\}^{\,2}}\right\}.
+\]
+For \(g=M^{\alpha+o(1)}\) and \(\log(2+J_R)\le M^{\lambda+o(1)}\), this suffices when \(\alpha+2\lambda+2\min(\alpha,\lambda)<1\). For example \(\alpha=1/4,\lambda=1/8\) is covered. The two improvements come from an ordered native-backbone multivisit estimate and the two operator bounds for coordinate-level input sites. The original endpoint weights and the common-domain completion remain in the proof.
+
+On a separate ordinary FK report, many marked contacts on opposite shores can belong to a single FK cluster with positive probability. Recovering any physical pair of marks in a single vacuum current on this event costs at most \(b^{-1+o(1)}\) for the two separated path lists and \(R^{-1/2+o(1)}\) for a path list opposite a full augmented component in a separated window. Exact local ranks give sufficient physical connections on geometries where an exterior parity constraint survives; their occurrence under critical sampling still needs a lower bound. [Marked-pair recovery](../work/fk-port-recovery.md) · [Local cycle quotient](../work/fk-local-cycle-quotient.md).
+
+Suppose the relay may also use neutral components of the original red current outside its source component. For specified table sites, a path alternating through at most \(m\) connected pieces costs at most the sum of the odd convolution powers through \(m\) of the physical two-point bound \(G^2\). Estimating the longest step shows that even a slowly increasing \(m\) preserves both decay exponents above. A bilinear tensor gives an exact probability for the sufficient test that two parity legs reach the same actual connected set, including cases with independent parity traces at the two shores. [Alternating current and tensor proof](../work/relay-portal-tensor.md).
+
+## Earlier native intersection estimate
 
 ### What one marked site per layer preserves
 
