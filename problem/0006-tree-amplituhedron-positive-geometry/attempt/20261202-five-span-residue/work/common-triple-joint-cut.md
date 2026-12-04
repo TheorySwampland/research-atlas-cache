@@ -58,3 +58,5 @@ The other two weights stay strict. For \(V\ge0\) use the apex term as a uniform 
    =\frac{\alpha(0)}{P_3(0)P_4(0)}\bigg|_{v=H=0}
 \]
 with the same ordered coefficient in either order, up to the wedge sign. The smooth tangential factor is restored in the same convention as the single cuts; no special-pivot pole is divided out. This is a statement about the form **on the double ridge**. The orders that take either \(1289/2389\) or \(3489\) before reaching that ridge remain separate ambient questions.
+
+The [ambient follow-up](common-triple-ambient-collision.md) resolves the four independent leading orders before the ridge and distinguishes the two physical bracket equations.
