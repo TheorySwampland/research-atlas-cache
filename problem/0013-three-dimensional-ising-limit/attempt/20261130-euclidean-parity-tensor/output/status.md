@@ -1,6 +1,8 @@
 # Status
 
-**State.** Open. In the remaining square-marginal regime the original four-source Binder deficit has a uniform positive lower bound under a weaker close-approach hypothesis. The required positive frequency of these reports on the actual critical lattice is still unknown.
+**State.** Open. The new [block-diagonal connection witness](../work/block-diagonal-connection.md) sums actual within-cell connections in a single common deleted-domain double-vacuum sample. The intercell second-moment terms involve \(G^2\) and \(G^4\); the local numerator can be normalized by individual boundary potentials. If a positive original probability supplies \(R^\mu\) approaches within \(R^\gamma\) at separation \(R^\sigma\), then \(\mu>\gamma,\ \sigma>\gamma,\ \mu+6\sigma>8\gamma\) suffices for a positive Binder deficit on the square-marginal branch. The known common-cell theorem does not yet supply such rates.
+
+**Previous state.** Open. In the remaining square-marginal regime the original four-source Binder deficit has a uniform positive lower bound under a weaker close-approach hypothesis. The required positive frequency of these reports on the actual critical lattice is still unknown.
 
 ## A near approach in the original four-source law
 
