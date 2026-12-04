@@ -1,0 +1,38 @@
+{
+  "ball_constant": {
+    "numerical_values": [
+      [
+        0.6,
+        0.354352001435
+      ],
+      [
+        0.75,
+        0.169765272631
+      ],
+      [
+        0.875,
+        0.062359571682
+      ],
+      [
+        0.95,
+        0.019835282176
+      ],
+      [
+        0.99,
+        0.003456500895
+      ]
+    ],
+    "exact_endpoint_slope": "1/3"
+  },
+  "green_comparison": {
+    "minimum_two_component_entry": "836/35619",
+    "minimum_one_jump_entry": "39/1748"
+  },
+  "exact_cube": {
+    "configurations": 256,
+    "conditional_exteriors": 64,
+    "conditional_mean_cross_error": "106/798525",
+    "conditional_mean_squared_error": "746/287469",
+    "cubic_covariance": "-1492/31941"
+  }
+}

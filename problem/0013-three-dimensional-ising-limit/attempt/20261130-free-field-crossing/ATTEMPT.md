@@ -13,24 +13,27 @@ orders of normal products and extract the central coefficient as in
 the tensor paper. Use a second construction from binary linear codes
 to impose positivity while preserving the physical output energy.
 
-**Status.** On the full free-scalar external shell the ordered-field
-construction gives the target ranks for two signed cuts. At
-\(h=E=L\), each rank is at most \(\operatorname{poly}(L)D(2L)\);
-the native norms grow exponentially in \(L\). Any normalized scalar
-combination supported on \(|s|\le\theta L,\ \theta<1/3\), still has a
-crossed expectation at most \(-1/2\) at sufficiently large \(L\).
-An independent exact positive construction fits its first factor in
-the physical shell \(H_{L+e}\) for each input energy \(e\), and gives
-\(\limsup\log\operatorname{rank}Z/\log d(L)\le1.739057\) for the
-full physical cutoff. Here \(d\) counts an exact shell and \(D\) a cutoff.
+**Status.** On the full ordinary free-scalar shell at \(h=E=L\), two signed
+cuts fit \(\operatorname{poly}(L)D(2L)\) apiece. With two positive cuts,
+the first factor fits the actual physical \(H_{L+e}\) at every energy
+\(e\), and the second has rank exponent at most
+\(4-2^{2/3}-\log_2(8/5)=1.73452704\ldots\) relative to \(d(L)\).
+Here \(d\) is the exact-shell count and \(D\) the cutoff count.
+The full positive target for each side is \(2^{2/3}=1.58740105\ldots\).
 
-**Conclusion.** Order-sensitive maps lower the positive crossed rank
-exponent from two. The full-shell positive target is \(2^{2/3}\).
-It is attained on a restricted scalar external family: both positive
-factors fit \(H_{L+e}\) equivariantly under rotations for any external
-log dimension below the fixed fraction \(0.88870\) of \(\log d(L)\).
-The constructions concern the free field; the interacting crossing
-input for problem 0013 remains open.
+**Conclusion.** Arbitrary nonnegative weighted qubit swaps, even after
+high-entropy product compression, require a second exponent of at least
+\(1.63179888\ldots\) under the physical first-cut cap. With site permutation
+symmetry on complete qubit legs, positivity forces it above \(1.95533\),
+including for signed swap coefficients. Both factors can attain the
+physical cap equivariantly for external entropy fraction below \(0.88870\).
+The full-shell positive optimum remains open.
+
+For a candidate Ising limit, a subthreshold angular contrast at two radii
+forces a positive four-point Wick deficit at one of two specified
+geometries. A visible stress tensor also gives a fixed perpendicular
+geometry. A lattice estimate establishing the required angular contrast,
+or the indicated continuum spectral input, is still needed.
 
 ## Result
 
@@ -302,15 +305,37 @@ input for problem 0013 remains open.
     real diagonal entries at the normalized all-ground balanced
     input have log magnitude \(4L\log(1+\sqrt8)+O(\log L)\).
 20. **Positive ordered maps.** A mixed-dimension code gives the
-    full-shell exponent \(1.739057\) and controls both operator
+    earlier full-shell upper exponent \(1.739057\) and controls both operator
     norms in powers of \(d(L)\). Two rotationally equivariant
     factors fit the physical output shells on the restricted
     external entropy range above, including \(j\le\epsilon_\alpha L\)
     for a sufficiently small positive \(\epsilon_\alpha\).
 
+21. **Full-shell positive bounds.** Allocating the number of four-symbol
+    sites by energy gives the uniform upper exponent \(1.73452704\ldots\).
+    The compressed weighted-swap converse also covers termwise
+    partial-transpose-positive groups of quadratic Bell signs after a
+    common change of basis. A separate interpolation theorem gives the
+    sharp signed rank tradeoff with site permutation symmetry.
+22. **Gaussian rank and angular data.** A Gaussian long scalar requires
+    log state count of order \(E^{3/4}\). A physical upper count of order
+    \(E^{2/3}\) would force a separated four-point Ising Wick deficit,
+    given convergence of the moment hierarchy and radial reconstruction.
+    Independently, comparing aligned and perpendicular antipodal pairs
+    gives a finite-radius four-point test using the actual two-point function.
+23. **Conditioning across two disjoint balls.** The normalized Riesz
+    Gaussian has a strictly positive conditional covariance after observing
+    the entire exterior for \(1/2<\delta<1\). A nearest-neighbor lattice
+    Gibbs field screens the two interiors given the raw exterior. Their
+    difference gives an explicit residual norm that a Gaussian scaling
+    limit would have to retain under exterior polynomial prediction.
+
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Energy-dependent rectangular sites and full-cutoff upper bound](work/adaptive-transport.md).
+* [Weighted swaps under compression](work/compressed-swap-converse.md), [quadratic Bell signs](work/quadratic-swap.md), and [permutation-invariant signed and positive bounds](work/symmetric-swap.md).
+* [Two-angle four-point Wick test](work/angular-wick-gap.md), [long-scalar state count](work/gaussian-entropy.md), and [two-ball screening and exterior prediction](work/boundary-screening.md).
 * [Full signed tower identity and shifted intermediate energies](work/tower-crossing.md).
 * [Native tower norms](work/tower-norm.md) and [failure of scalar shift averages](work/shift-positivity.md).
 * [Positive constructions using binary codes](work/code-crossing.md).
@@ -348,7 +373,7 @@ input for problem 0013 remains open.
 
 ## Reproduction
 
-Run from this attempt directory. The twenty-six current verifiers use SymPy
+Run from this attempt directory. The thirty-three listed verifiers use SymPy
 1.14.0 and the Python standard library; no numerical SDP solver is used:
 
 ```sh
@@ -378,6 +403,13 @@ uv run --no-project python script/verify_shift_positivity.py
 uv run --no-project python script/verify_code_crossing.py
 uv run --no-project python script/verify_ordered_transport.py
 uv run --no-project python script/verify_spin_shell_code.py
+uv run --no-project python script/verify_adaptive_transport.py
+uv run --no-project python script/verify_compressed_swap_converse.py
+uv run --no-project python script/verify_quadratic_swap.py
+uv run --no-project python script/verify_symmetric_swap.py
+uv run --no-project python script/verify_gaussian_entropy.py
+uv run --no-project python script/verify_angular_wick_gap.py
+uv run --no-project python script/verify_boundary_screening.py
 ```
 
 If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.

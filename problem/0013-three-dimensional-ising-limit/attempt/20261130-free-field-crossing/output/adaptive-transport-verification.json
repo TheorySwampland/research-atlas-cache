@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "small_codes_enumerated": 192,
+  "fixed_layout_and_rate_mean_checks": 28,
+  "finite_layouts": [
+    {
+      "M": 36,
+      "N": 28,
+      "capacity": 35138753210820096,
+      "four_symbol_sites": 0,
+      "code_dimension": 12
+    },
+    {
+      "M": 36,
+      "N": 28,
+      "capacity": 20334926626632000,
+      "four_symbol_sites": 3,
+      "code_dimension": 15
+    },
+    {
+      "M": 36,
+      "N": 28,
+      "capacity": 9806581127812500,
+      "four_symbol_sites": 7,
+      "code_dimension": 20
+    },
+    {
+      "M": 36,
+      "N": 28,
+      "capacity": 8172150939843750,
+      "four_symbol_sites": 8,
+      "code_dimension": 21
+    }
+  ],
+  "corrected_rank_slope_lower_bound": 0.07359556857393162,
+  "corrected_norm_slope_lower_bound": 1.0298139883393698,
+  "crossed_rank_exponent_upper_bound": 1.7345270429191628,
+  "crossed_norm_exponent_upper_bound": 1.4125989480318006
+}

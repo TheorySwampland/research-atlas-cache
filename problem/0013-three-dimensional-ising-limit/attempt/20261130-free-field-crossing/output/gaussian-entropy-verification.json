@@ -1,0 +1,32 @@
+{
+  "status": "pass",
+  "radial_polynomial_identities": 65,
+  "positive_jet_floors": 196,
+  "branching_coefficients": 968,
+  "finite_rank": [
+    {
+      "delta": "3/4",
+      "energy_cutoff": 14,
+      "order": 3,
+      "distinct_mode_minor": 1140,
+      "exact_order_rank": 29344,
+      "rank_up_to_order": 39229
+    },
+    {
+      "delta": "5/4",
+      "energy_cutoff": 14,
+      "order": 3,
+      "distinct_mode_minor": 1140,
+      "exact_order_rank": 16306,
+      "rank_up_to_order": 22978
+    },
+    {
+      "delta": "2",
+      "energy_cutoff": 14,
+      "order": 3,
+      "distinct_mode_minor": 120,
+      "exact_order_rank": 4426,
+      "rank_up_to_order": 8914
+    }
+  ]
+}

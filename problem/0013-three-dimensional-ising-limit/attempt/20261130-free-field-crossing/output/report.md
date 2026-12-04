@@ -9,8 +9,51 @@ cutoff has \(\log D(2L)=2^{2/3}s_L+o(s_L)\).
 | Exact construction | External and physical input | Native rank or energy conclusion |
 |---|---|---|
 | Two orders of [tower fields](../work/tower-crossing.md) | Full external shell and full physical cutoff | Both Hermitian signed cuts attain the shifted physical exponent \(2^{2/3}\) as an upper bound. |
-| [Mixed local dimensions and a binary code](../work/ordered-transport.md) | Same full inputs | Two positive cuts. The first fits \(H_{L+e}\) at each \(e\); the second has log rank at most \(1.739057s_L+o(s_L)\) and an abstract graded output. |
+| [Energy-dependent code and tiling](../work/adaptive-transport.md) | Same full inputs | Both cuts are positive. The first fits \(H_{L+e}\) at each \(e\). The second has log rank at most \((4-2^{2/3}-\log_2(8/5))s_L+o(s_L)\) and an abstract graded output. |
 | [Rotationally equivariant code](../work/spin-shell-code.md) | Spin-zero external subspace of dimension \(\lfloor d(L)^\alpha\rfloor\), full physical cutoff | Both positive cuts fit the actual \(H_{L+e}\) for every \(e\le L\) and each fixed \(\alpha<0.88870\). |
+
+Under a first rank exponent at most \(2^{2/3}\), the positive construction
+above gives a second exponent at most \(1.73452704\ldots\).
+For [nonnegative weighted partial swaps](../work/compressed-swap-converse.md)
+with arbitrary high-entropy product restrictions the second must be at
+least \(1.63179888\ldots\). [Quadratic Bell-sign groups](../work/quadratic-swap.md)
+with termwise positive partial transpose reduce to the same swaps.
+On complete qubit legs with site permutation symmetry, the optimal signed
+second exponent is \(1.844985716\ldots\), and positivity raises its lower
+bound above \(1.95533\), allowing arbitrary signed coefficients.
+[Symmetric swap theorem](../work/symmetric-swap.md)
+
+## A four-point quantity for the Ising limit
+
+Let \(Q(r)\) be the normalized four-point function of two aligned
+antipodal pairs minus its value when their axes are perpendicular, and
+\(D(r,u)\) the Wick deficit at angle cosine \(u\). At \(0<r_1<r_2<1\)
+put \(b=(r_1/r_2)^{2\delta+2}\). For a scalar with Riesz covariance
+and the Lebowitz sign,
+\[
+       D(r_1,0)+bD(r_2,1)\ge Q(r_1)-bQ(r_2).
+\]
+A strictly positive right side identifies two configurations, one of
+which must have a deficit at least the right side divided by \(1+b\).
+For \(1/2<\delta<1\), a visible spin-two stress atom gives the
+perpendicular deficit directly at sufficiently small fixed \(r\).
+The lattice test retains the covariance correction at each scale.
+The needed positive contrast on critical three-dimensional scales
+remains to be proved. [Proof and finite test](../work/angular-wick-gap.md)
+
+Two other estimates would also distinguish an Ising limit from a
+Gaussian long scalar. Its Gaussian radial space requires log state count
+at least \((4(\zeta(4)/27)^{1/4}+o(1))E^{3/4}\). A lower physical
+growth exponent would give a separated four-point deficit through the
+ferromagnetic moment inequality. Across two disjoint balls, conditioning
+on the entire exterior of a Riesz Gaussian leaves a positive residual
+covariance with an explicit lower bound. For lattice spins, approximating
+one raw conditional mean by fixed-scale exterior polynomial observables
+uniformly in lattice spacing would contradict that bound. Each conclusion
+requires its respective physical estimate.
+[State count](../work/gaussian-entropy.md) · [Screening bound](../work/boundary-screening.md)
+
+## Free-field construction
 
 The formal tower fields use the scalar oscillator Hilbert space and
 its Hamiltonian. Their normal products and a finite pole-order
@@ -1247,14 +1290,16 @@ fixtures. Reproduction commands are in [ATTEMPT.md](../ATTEMPT.md).
 
 ## Next target
 
-The open free-field target is now an exact **positive** identity
-on the full external shell with both native rank exponents at most
-\(2^{2/3}\). The binary swap-code converse bounds the common
-exponent from below by \(1.60155\ldots\) on its own complete dyadic
-label spaces. The mixed-dimension construction and the signed tower
-construction have different remaining constraints. A general
-positive lower bound beyond the binary swap family, or a positive
-ordered factorization that attains the target, would distinguish them.
+For the full-shell positive target, an improvement beyond the weighted
+binary swap converse must use different local operators, coefficients
+of mixed sign that retain positive cuts, or another construction outside
+its dimensional hypotheses. The adaptive upper bound leaves room
+between \(1.73452704\ldots\) and the target \(2^{2/3}\).
+
+For the scalar four-point function the most direct outstanding estimate is
+a strictly positive corrected two-radius angular contrast in fixed
+continuum windows of the critical lattice model. A verified spin-two
+band below \(2\delta+2\) would also suffice under radial reconstruction.
 
 For physical mixed crossing, the finite interface is the realigned
 even spectrum together with positive diagonal tail budgets in the

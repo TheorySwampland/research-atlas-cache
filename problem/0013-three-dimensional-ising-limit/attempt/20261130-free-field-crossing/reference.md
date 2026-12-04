@@ -267,3 +267,34 @@ ordinary current after sampling an FK cluster. Its path/cluster
 estimates and the CFT limit require physical input beyond the
 two-cut identities on an abstract Hilbert space.
 [Parallel attempt at the inspected revision](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-path-connector.md)
+
+
+## Rank converse and scaling-limit input
+
+The energy-dependent code, the compressed-swap rank bounds, the
+quadratic reduction, and the interpolation and positivity bounds for
+symmetric swaps are derived in this attempt. The dimension-free
+estimate used for arbitrary product projections is Corollary 14 of
+Cubitt, Kastoryano, Montanaro and Temme, *Quantum reverse
+hypercontractivity*. The symplectic action on Pauli labels is standard
+Clifford theory. [Reverse hypercontractivity](https://arxiv.org/abs/1504.06143) ·
+[Dehaene and De Moor](https://doi.org/10.1103/PhysRevA.68.042318)
+
+The angular test uses the positive radial expansion of Hogervorst and
+Rychkov and the scalar stress Ward identity in the normalization
+specified in [the calculation](work/angular-wick-gap.md). The implication
+from a failure of the full Wick hierarchy to an Ising four-point deficit
+uses the ferromagnetic comparison in Aizenman and Duminil-Copin,
+Eq. (5.43). The angular jet coefficients use the classical Gegenbauer
+connection formula. [Radial expansion](https://arxiv.org/abs/1303.1111) ·
+[Moment inequality](https://www.ihes.fr/~duminil/publi/20194dising.pdf) ·
+[Gegenbauer coefficients](https://dlmf.nist.gov/18.18.E16)
+
+The two-ball calculation uses the fractional Gaussian field domain
+decomposition, the Riesz and jump kernel constants, and the fractional
+Dirichlet torsion on a ball. The explicit cross-component lower bound
+and its comparison to lattice conditional-mean prediction are derived
+in [boundary-screening.md](work/boundary-screening.md).
+[Fractional Gaussian fields, §5](https://arxiv.org/abs/1407.5598) ·
+[Fractional Laplacian conventions](https://arxiv.org/abs/1507.07356) ·
+[Dyda, Theorem 1](https://arxiv.org/abs/1103.3387)

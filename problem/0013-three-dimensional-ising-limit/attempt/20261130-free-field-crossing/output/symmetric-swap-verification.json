@@ -1,0 +1,76 @@
+{
+  "status": "pass",
+  "integer_native_transform_checks": 203,
+  "binary_form_support_tests": 354,
+  "small_signed_fixtures": [
+    {
+      "n": 1,
+      "individual_level_threshold": 1,
+      "interpolated_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "n": 2,
+      "individual_level_threshold": 6,
+      "interpolated_ranks": [
+        1,
+        6
+      ]
+    },
+    {
+      "n": 3,
+      "individual_level_threshold": 9,
+      "interpolated_ranks": [
+        10,
+        10
+      ]
+    },
+    {
+      "n": 4,
+      "individual_level_threshold": 54,
+      "interpolated_ranks": [
+        67,
+        54
+      ]
+    },
+    {
+      "n": 5,
+      "individual_level_threshold": 90,
+      "interpolated_ranks": [
+        106,
+        106
+      ]
+    },
+    {
+      "n": 6,
+      "individual_level_threshold": 540,
+      "interpolated_ranks": [
+        694,
+        693
+      ]
+    },
+    {
+      "n": 7,
+      "individual_level_threshold": 945,
+      "interpolated_ranks": [
+        1156,
+        1156
+      ]
+    },
+    {
+      "n": 8,
+      "individual_level_threshold": 5670,
+      "interpolated_ranks": [
+        7459,
+        7458
+      ]
+    }
+  ],
+  "equal_rank_exponent": 1.738723437278078,
+  "crossed_exponent_at_physical_creation_budget": 1.8449857162296102,
+  "positive_common_lower_bound": 1.792481250360578,
+  "certified_positive_second_lower_bound_at_physical_budget": "195533/100000",
+  "rational_Bernstein_tilt_checks": 105
+}

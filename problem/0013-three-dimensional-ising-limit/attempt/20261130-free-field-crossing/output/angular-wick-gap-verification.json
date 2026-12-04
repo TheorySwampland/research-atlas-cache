@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "angular": {
+    "ward_weight": "6*d**2/(pi**2*c_T)",
+    "free_stress_weight": "16",
+    "free_total_spin_two_at_energy_three": "64/3",
+    "positive_wick_coefficients": 52,
+    "wick_curvature_checks": 54,
+    "positive_measure_log_convexity_tests": 3
+  },
+  "finite_ising": {
+    "graph": "7 by 7 periodic square Ising graph",
+    "edge_weight_equal_over_unequal": 2,
+    "comparison_scale_pairs": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "positive_perpendicular_deficits": [
+      "1070717159379925786280314311659186222904291332789262/2131348520583032997428934278872506575764023732432575",
+      "27333683800787837221906868742865379451778112247222/21321086458270470998419710485473331848145999509375"
+    ],
+    "corrected_inequalities_checked": 3
+  }
+}

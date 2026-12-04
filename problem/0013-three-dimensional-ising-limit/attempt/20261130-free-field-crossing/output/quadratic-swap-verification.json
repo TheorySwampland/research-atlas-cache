@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "bell_projector_partial_transposes": 20,
+  "exhaustive_checks": [
+    {
+      "qubit_pairs": 1,
+      "quadratic_functions": 16,
+      "admissible_reflections": 5,
+      "compatible_generator_pairs": 4
+    },
+    {
+      "qubit_pairs": 2,
+      "quadratic_functions": 2048,
+      "admissible_reflections": 97,
+      "compatible_generator_pairs": 576
+    }
+  ],
+  "all_two_pair_group_checks": {
+    "all_boolean_sign_functions": 65536,
+    "admissible": 233,
+    "group_order_and_count": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        232
+      ],
+      [
+        4,
+        1080
+      ],
+      [
+        8,
+        80
+      ]
+    ],
+    "least_invariant_dimension": 9,
+    "least_normalized_crossed_support_sum": "25/64"
+  }
+}

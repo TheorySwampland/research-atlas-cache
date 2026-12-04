@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "weighted_swap_fixtures": 255,
+  "uniform_marginal_values": 1087,
+  "complex_compressed_ranks": [
+    6,
+    6
+  ],
+  "bell_tilt_probability": "3/8",
+  "finite_reverse_holder_lower_bound": "9/64",
+  "common_exponent_lower_bound": 1.6015547139479192,
+  "physical_first_exponent_crossed_floor": 1.6317988843815656
+}
