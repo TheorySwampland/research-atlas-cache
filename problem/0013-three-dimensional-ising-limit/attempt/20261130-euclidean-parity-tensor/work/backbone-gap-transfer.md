@@ -42,7 +42,7 @@ by Cauchy–Schwarz for \(z\) in that cube. An exterior leg was already bounded,
        \le C\bar h_R(k+1)!\mathcal B^k,\qquad
  P(u\in\Gamma,\ S_u>t)\le C\bar h_R e^{-ct/\mathcal B}.              \tag{G4}
 \]
-The exponential moment follows by summing \((k+1)c^k\) for \(0<c<1\). This argument uses the **ordered native backbone**. The larger sourced-plus-vacuum cluster used for the earlier estimate has a different multivisit bound.
+The exponential moment follows by summing \((k+1)c^k\) for \(0<c<1\). This argument uses the **ordered native backbone**. The larger sourced-plus-vacuum cluster used for the earlier estimate has a different multivisit bound. The corresponding tagged-site exponential estimate for a full-window source profile was already obtained in the [magnetic backbone mass budget, (3)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/magnetic-backbone-mass-budget.md). Here it is localized to a near approach of two independently sampled paths.
 
 Independence of the original colors and the one-visit case of (G3) bound the probability that the other backbone comes within \(C_0L\) of \(u\) by \(C(1+L)^3\bar h_R\). Summing over the working box gives the following expected number of bad sites of either color:
 \[
