@@ -1,6 +1,22 @@
 # Status
 
-**State.** Open. On the remaining square-marginal branch the physical probability of an exact meeting of the two original ordered backbones in a source-free slab is at least \(c_\varepsilon R^{-\varepsilon}\) for every \(\varepsilon>0\). There is still no scale-independent positive lower bound.
+**State.** Open. At every sufficiently large radius in the critical three-dimensional nearest-neighbor free Ising model, the probability that two original sourced backbones meet in a fixed source-free slab obeys
+\[
+ \Pr(\Gamma_1\cap\Gamma_2\cap W_R\ne\varnothing)
+     \ge c\, b_R^{-4}[\log(2+b_R)]^{-6},
+ \qquad b_R=1+\sum_{|x|_\infty\le C_0R}G(x)^2 .
+\]
+Four fixed separated smooth profiles and their ordinary two-point pair normalizations are used at every radius. This bound can vanish with the critical bubble. On the square-marginal branch it gives an explicit form of the earlier subpower rate. [Finite-radius proof](../work/bubble-native-intersection.md).
+
+## Visit order at four shared sites
+
+When the red backbone first visits four distinct shared sites in order \(1234\) and the blue in order \(2413\) or \(3142\), their six magnetic legs form the complete graph \(K_4\). Its anchored magnetic sum at diameter \(D\) is comparable to the sum of the **cubes of individual shell weights**, \(\sum_j a_j^3\), for \(a_j=2^{3j}G(2^je_1)^2\) and \(a_0=1\). The expected number of such quadruples in the actual pair law is at most \(CJ\sum_j a_j^3\), with \(J=R^3h_1h_2\) from the two source factors. A positive limsup of this expectation divided by \(JB_D^3\) would certify non-Gaussianity on possibly smaller scales through the fixed broad Binder probe. The probability of a single exact intersection does not supply that input. [Four-point criterion](../work/native-order-affinity.md#four-common-sites-in-incompatible-visit-orders).
+
+For general joint orders a ranked spanning tree determines which scale sums are independent. Equations (V1)–(V4) give a two-sided finite-radius formula and at least two powers of maximal normalized shell mass as suppression for any pair that admits no common recursive split. Under slow variation the pairwise normalized magnetic contraction tends to the probability that the orders agree on a random binary interval tree. Its row sum is \(2^k\), and coinciding orders retain an entire factor \(B_D^k\) in the unnormalized diagram. An auxiliary hierarchical site-set model also shows why local occupation bounds and order upper bounds alone allow the literal meeting probability to decay. [Finite-radius contraction](../work/primitive-visit-order.md) · [Limiting matrix](../work/hierarchical-chain-contraction.md) · [Hierarchical example](../work/native-order-affinity.md#a-normalized-hierarchy-that-attains-the-bubble-cost).
+
+At polynomial gap \(g\asymp R^\gamma\), the square-marginal probability of \(R^\mu\) approaches packed at separation \(s\ge20(g+1)\) is at most \(\exp[-R^{\mu/2-o(1)}]\). A bubble-dependent tail holds without the exponent hypothesis. At each prescribed cell scale, truncating actual overlap counts from both ends also gives a lower bound for multiple separated cells with exact meetings when their mean is large enough. [Packing and multiplicity estimates, (P1)–(P5)](../work/packed-approach-tail.md).
+
+**Earlier state.** Open. On the remaining square-marginal branch the physical probability of an exact meeting of the two original ordered backbones in a source-free slab is at least \(c_\varepsilon R^{-\varepsilon}\) for every \(\varepsilon>0\). There is still no scale-independent positive lower bound.
 
 ## Exact native intersection
 

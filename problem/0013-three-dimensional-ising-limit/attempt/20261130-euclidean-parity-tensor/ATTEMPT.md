@@ -4,7 +4,21 @@
 
 **Route.** Use normalized source partition kernels with an explicit marked Shannon deficit. Preserve the original source-pair relations and the actual native/completion laws. Reveal a native backbone, transfer the existing source assignments by switching, and pay the cost of returning to whole-domain backbone laws.
 
-**Status.** Open. In the remaining square-marginal regime, two independent ordered backbones of the original critical sourced currents satisfy
+**Status.** Open. At the exact three-dimensional critical point, four fixed, mutually separated smooth source profiles and a fixed source-free slab \(W_R\) give, at every sufficiently large integer radius,
+\[
+ \Pr(\Gamma_1\cap\Gamma_2\cap W_R\ne\varnothing)
+ \ \ge\ \frac{c}{b_R^4[\log(2+b_R)]^6},\qquad
+ b_R=1+\sum_{|x|_\infty\le C_0R}\langle\sigma_0\sigma_x\rangle_{\beta_c}^{\,2}.
+\]
+The paths are independent ordered backbones of the original sourced currents. Their literal meeting joins the four terminals. The estimate requires no prescribed critical exponent. The critical bubble \(b_R\) diverges. [Finite-radius proof, (B1)–(B6)](work/bubble-native-intersection.md).
+
+**Conclusion.** Keeping both visit orders in the magnetic tensor distinguishes repeated returns in the same order from four visits in the interlaced orders \(1234\) and \(2413\) (or \(3142\)). The latter diagram uses all six edges of \(K_4\). With \(D\) the window diameter bound, \(a_0=1\), and \(a_j=2^{3j}G(2^je_1)^2\), its anchored sum is comparable to \(\sum_{j\le\log_2 D}a_j^3\), while identical orders give \(B_D^3\), \(B_D=\sum_{|x|_\infty\le D}G(x)^2\). A lower bound \(\theta J B_D^3\) on the expected number of genuinely interlaced quadruples would force a normalized fourth-cumulant deficit at least \(c\sqrt{\theta}\) along a sequence of radii. Here \(J=R^3 h_1h_2\) uses the normalized exterior-leg bounds of the two physical source pairs. The required lower bound on these quadruples, and hence the non-Gaussianity claim, remain open. [Four-site criterion, (O6)–(O7)](work/native-order-affinity.md#four-common-sites-in-incompatible-visit-orders) · [All visit orders, (V1)–(V5)](work/primitive-visit-order.md).
+
+For a slowly varying divergent bubble the entire fixed-order magnetic matrix has an explicit recursive limit with row sum \(2^k\) for \(k\) internal links. On the square-marginal branch, \(R^\mu\) separated approaches at a polynomial gap have probability at most \(\exp[-R^{\mu/2-o(1)}]\) in the geometry of (P1). [Order contraction](work/hierarchical-chain-contraction.md) · [Approach probability and exact contact multiplicity](work/packed-approach-tail.md).
+
+## Earlier square-marginal estimate
+
+**Earlier status.** Open. In the remaining square-marginal regime, two independent ordered backbones of the original critical sourced currents satisfy
 \[
  \boxed{\Pr(\Gamma_1\cap\Gamma_2\cap W_R\ne\varnothing)
           \ \ge\ c_\varepsilon R^{-\varepsilon}
@@ -12,7 +26,7 @@
 \]
 Here \(W_R\) is a fixed-shape source-free thick slab. The estimate holds in the original reflected four-window experiment on its inherited scales. A second, fixed choice of four mutually separated compact source profiles gives it on **every sufficiently large integer radius** on this branch. In the latter construction each terminal profile is a finite sum of bumps and each path uses one randomized cubic orientation of its exploration order. A shared site already connects the four physical terminals. [Local cooling and intersection](work/thermally-filled-backbone.md) · [Every-radius construction](work/symmetric-source-window.md) · [Native overlap moment](work/native-backbone-overlap.md).
 
-**Conclusion.** Exact native intersection now has a lower bound decaying more slowly than every fixed negative power. Its probability may still tend to zero. For a uniform Binder deficit it also suffices that, with fixed positive probability, the same paths come within \(M^A\) sites in at least \(\zeta M\) cells separated by \(cR/M\), for any fixed finite \(A>0\), if \(M=R^{o(1)}\to\infty\) and \(\log(2+J_R)\le M^{\lambda+o(1)}\) with \(\lambda<1/7\). Here \(J_R=R^{-3}(\sum_{Q_R}G)^2\). Counting actual path sites shows that such a supply requires \(J_R\ge M^{1-o(1)}\). It also rules out a fixed positive probability of \(R^\mu\) approaches for any \(\mu>0\) at polynomial gap \(R^\gamma\) and separation \(R^\sigma\), \(0<\gamma<\sigma\), on the square-marginal branch. The slow-diagonal supply remains open. [Conditional transfer, (T5)–(T6)](work/thermally-filled-backbone.md) · [Two-scale count, (C1)–(C3)](work/near-approach-count.md).
+**Earlier conclusion.** Exact native intersection now has a lower bound decaying more slowly than every fixed negative power. Its probability may still tend to zero. For a uniform Binder deficit it also suffices that, with fixed positive probability, the same paths come within \(M^A\) sites in at least \(\zeta M\) cells separated by \(cR/M\), for any fixed finite \(A>0\), if \(M=R^{o(1)}\to\infty\) and \(\log(2+J_R)\le M^{\lambda+o(1)}\) with \(\lambda<1/7\). Here \(J_R=R^{-3}(\sum_{Q_R}G)^2\). Counting actual path sites shows that such a supply requires \(J_R\ge M^{1-o(1)}\). It also rules out a fixed positive probability of \(R^\mu\) approaches for any \(\mu>0\) at polynomial gap \(R^\gamma\) and separation \(R^\sigma\), \(0<\gamma<\sigma\), on the square-marginal branch. The slow-diagonal supply remains open. [Conditional transfer, (T5)–(T6)](work/thermally-filled-backbone.md) · [Two-scale count, (C1)–(C3)](work/near-approach-count.md).
 
 ## Earlier magnetic transfer estimate
 
