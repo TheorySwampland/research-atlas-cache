@@ -1,0 +1,46 @@
+{
+  "status": "pass",
+  "conditional_filter": {
+    "delta": "259/500",
+    "r_plus": "1/4",
+    "r_minus": "214358881/1719926784",
+    "step": "11/12",
+    "degree": 4,
+    "number_of_radii": 9,
+    "hypothetical_angular_weight_at_energy_three": "9/2",
+    "unfiltered_cost_over_r_cubed_exceeds": 36,
+    "filtered_cost_over_r_cubed_at_most": "3267/1000",
+    "coefficient_norm_at_most": 42377183127,
+    "guaranteed_positive_deficit_at_least": "227/500000000000000",
+    "unnormalized_polynomial_coefficients": [
+      "1728812073/500000",
+      "-2507486703/100000",
+      "16690646843/250000",
+      "-77467324623/1000000",
+      "16547327287/500000"
+    ]
+  },
+  "free_endpoint": {
+    "free_angular_atom": 32,
+    "degree_of_free_tail_moment_matrix": 5,
+    "chebyshev_norm_degrees_checked": 8
+  },
+  "planar_ising": {
+    "radii": [
+      "1/2",
+      "7/20",
+      "49/200"
+    ],
+    "filter": "x-1/3",
+    "energy_two_mass": 1,
+    "all_three_single_radius_bounds_vanish": true,
+    "two_endpoint_test_positive": false,
+    "certified_deficit_exceeds": "123/1000000"
+  },
+  "current_weights": {
+    "geometry": "nearest-neighbor 8-cycle",
+    "source_quadruples": 16,
+    "exact_deficit": "97301250/134954689",
+    "exact_source_weighted_probability": "48650625/134954689"
+  }
+}

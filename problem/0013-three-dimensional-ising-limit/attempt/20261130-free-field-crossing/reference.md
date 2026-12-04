@@ -298,3 +298,21 @@ in [boundary-screening.md](work/boundary-screening.md).
 [Fractional Gaussian fields, §5](https://arxiv.org/abs/1407.5598) ·
 [Fractional Laplacian conventions](https://arxiv.org/abs/1507.07356) ·
 [Dyda, Theorem 1](https://arxiv.org/abs/1103.3387)
+
+
+## Angular projection and code rank
+
+The solved planar calibration uses the full-plane two- and four-spin
+correlations in Chelkak, Hongler and Izyurov, Eq. (1.6). The connection
+probability uses the random-current identity, with the pair sources
+permuted to the two packet pairs. The fixed-interval polynomial bound,
+finite-window Ward weight and lattice reflection estimates are derived
+in the linked proof notes. [Planar spin correlation](https://arxiv.org/pdf/1202.2838#page=6) ·
+[Duminil-Copin, Eq. (24)](https://www.unige.ch/~duminil/publi/2016EMS_proceedings.pdf#page=15)
+
+For the random binary code benchmark, the distance and error exponents
+are related to the typical-code and erasure-channel literature.
+The conversion to the native crossing ranks, shortening argument
+for adaptive product restrictions, and mixed-alphabet native norm
+bounds are developed here. [Barg and Forney](https://user.eng.umd.edu/~abarg/reprints/rce.pdf) ·
+[Chan, Fu and Xiong](https://doi.org/10.1007/s10623-024-01516-5)

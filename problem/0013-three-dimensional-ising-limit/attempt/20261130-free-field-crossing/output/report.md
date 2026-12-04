@@ -23,6 +23,47 @@ second exponent is \(1.844985716\ldots\), and positivity raises its lower
 bound above \(1.95533\), allowing arbitrary signed coefficients.
 [Symmetric swap theorem](../work/symmetric-swap.md)
 
+On a balanced dyadic block the crossed rank fraction is exactly the
+ambiguity probability for a binary erasure channel at erasure
+probability \(1/4\). The second exponent \(1.73452704\ldots\) at
+the physical first-rank cap holds in probability for random binary
+codes even under adaptive high-entropy leg restrictions. For every
+code with standard dyadic padding it is at least \(1.65395386\ldots\).
+Separate choices of the mixed-alphabet maps lower the full-shell
+operator norm exponents to \(0.498247\) and \(0.997562\), simultaneously
+with the preceding rank budgets. [Code rank](../work/expurgated-crossing.md) ·
+[Native norm](../work/positive-rank-gap.md)
+
+## Tests on fixed positive windows
+
+A squared polynomial in \(q^D\) amplifies the distinction between a
+subthreshold angular state and generalized-free states of energies
+at least \(2\delta+2\). All tested radii can lie in an arbitrary
+prescribed interval \(0<r_-<r_+<1\). The proof gives the coefficient
+norm, the Wick error and a single tested configuration whose deficit
+is strictly positive. Four positive lattice windows at that
+configuration correspond to an exact two-current connection probability
+averaged with the original pair-source weights.
+In critical planar Ising the angular mass at energy two gives a deficit
+above \(1.23\times10^{-4}\) at one of three radii between \(0.245\)
+and \(0.5\). [Fixed-interval proof](../work/annular-crossing.md)
+
+A separate finite-lattice test uses a transverse quadrupole of the
+spin-pair observable and its scalar component. Projection against
+nearest-neighbor bond energies bounds the first norm from below;
+projection in the difference of two reflection forms bounds the second
+from above. Coupling derivatives and true two-point data supply these
+terms. The scalar comparison certifies positive deficits for
+five coupling choices on a finite three-dimensional slab. At edge weight
+ratios \(5/3,7/4\), each bond channel alone certifies zero while their
+combination certifies \(D_\perp/W_\perp>0.00819\). The finite examples
+use a lattice-spin bound whose normalized cost grows with refinement.
+On a separate periodic cylinder the two-plane estimate loses a near
+deficit slightly larger than the true far deficit, even for complete
+probe spaces.
+[Finite lattice test](../work/lattice-angular-response.md) ·
+[Separated reflection](../work/separated-reflection.md)
+
 ## A four-point quantity for the Ising limit
 
 Let \(Q(r)\) be the normalized four-point function of two aligned
@@ -71,9 +112,9 @@ by \(-1/2\) in the normalized Hilbert metric. The code construction
 imposes positivity through group characters. Its identification of
 labels with energy states does not supply a local Ising operator.
 
-The full-shell positive factors can be chosen with
-\(\|T^\dagger T\|\le d(L)^{1+o(1)}\) and
-\(\|Z\|\le d(L)^{3-2^{2/3}+o(1)}\). For the restricted family the
+The [refined construction](../work/positive-rank-gap.md) gives
+\(\|T^\dagger T\|\le d(L)^{0.498247+o(1)}\) and
+\(\|Z\|\le d(L)^{0.997562+o(1)}\). For the restricted family the
 rotation-equivariant construction also admits external spin
 \(j\le\epsilon_\alpha L\), with \(\lfloor d(L)^\alpha\rfloor\)
 multiplicity copies at each spin for a sufficiently small fixed
@@ -1296,10 +1337,13 @@ of mixed sign that retain positive cuts, or another construction outside
 its dimensional hypotheses. The adaptive upper bound leaves room
 between \(1.73452704\ldots\) and the target \(2^{2/3}\).
 
-For the scalar four-point function the most direct outstanding estimate is
-a strictly positive corrected two-radius angular contrast in fixed
-continuum windows of the critical lattice model. A verified spin-two
-band below \(2\delta+2\) would also suffice under radial reconstruction.
+For the scalar four-point function the outstanding physical estimate is
+a positive fixed-window response at the critical lattice point. The
+two-sided nearest-neighbor bond test retains both angular sectors.
+For two separated reflection planes the near-plane source connection
+enters with coefficient one. The spectral sufficient condition is a
+nonzero even-spin angular band below \(2\delta+2\) on the same scaling
+subsequence.
 
 For physical mixed crossing, the finite interface is the realigned
 even spectrum together with positive diagonal tail budgets in the

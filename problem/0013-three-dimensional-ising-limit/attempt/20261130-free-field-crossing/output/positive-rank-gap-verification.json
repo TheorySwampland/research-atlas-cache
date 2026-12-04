@@ -1,0 +1,206 @@
+{
+  "status": "pass",
+  "swap": [
+    {
+      "dimension": 4,
+      "rank_A": 3,
+      "norm_Z": 2,
+      "universal_norm_Z_lower": "2",
+      "rank_Z_negative_slots": 1,
+      "perturbed_positive_inertia": 3
+    },
+    {
+      "dimension": 9,
+      "rank_A": 6,
+      "norm_Z": 3,
+      "universal_norm_Z_lower": "1 + sqrt(3)",
+      "rank_Z_negative_slots": 3,
+      "perturbed_positive_inertia": 8
+    },
+    {
+      "dimension": 16,
+      "rank_A": 10,
+      "norm_Z": 4,
+      "universal_norm_Z_lower": "6/5 + 4*sqrt(6)/5",
+      "rank_Z_negative_slots": 6,
+      "perturbed_positive_inertia": 15
+    }
+  ],
+  "mixed_matrix_ranks": [
+    18,
+    12
+  ],
+  "mixed_ensemble": [
+    {
+      "alphabet": [
+        2,
+        4
+      ],
+      "rate_checks": [
+        {
+          "code_bits": 0,
+          "code_count": 1,
+          "mean_native_crossed_norm": "0",
+          "native_crossed_norm_bound": "15/8"
+        },
+        {
+          "code_bits": 1,
+          "code_count": 7,
+          "mean_native_crossed_norm": "2",
+          "native_crossed_norm_bound": "15/4"
+        },
+        {
+          "code_bits": 2,
+          "code_count": 7,
+          "mean_native_crossed_norm": "6",
+          "native_crossed_norm_bound": "15/2"
+        },
+        {
+          "code_bits": 3,
+          "code_count": 1,
+          "mean_native_crossed_norm": "14",
+          "native_crossed_norm_bound": "15"
+        }
+      ]
+    },
+    {
+      "alphabet": [
+        4
+      ],
+      "rate_checks": [
+        {
+          "code_bits": 0,
+          "code_count": 1,
+          "mean_native_crossed_norm": "0",
+          "native_crossed_norm_bound": "5/4"
+        },
+        {
+          "code_bits": 1,
+          "code_count": 3,
+          "mean_native_crossed_norm": "4/3",
+          "native_crossed_norm_bound": "5/2"
+        },
+        {
+          "code_bits": 2,
+          "code_count": 1,
+          "mean_native_crossed_norm": "4",
+          "native_crossed_norm_bound": "5"
+        }
+      ]
+    },
+    {
+      "alphabet": [
+        8
+      ],
+      "rate_checks": [
+        {
+          "code_bits": 0,
+          "code_count": 1,
+          "mean_native_crossed_norm": "0",
+          "native_crossed_norm_bound": "9/8"
+        },
+        {
+          "code_bits": 1,
+          "code_count": 7,
+          "mean_native_crossed_norm": "8/7",
+          "native_crossed_norm_bound": "9/4"
+        },
+        {
+          "code_bits": 2,
+          "code_count": 7,
+          "mean_native_crossed_norm": "24/7",
+          "native_crossed_norm_bound": "9/2"
+        },
+        {
+          "code_bits": 3,
+          "code_count": 1,
+          "mean_native_crossed_norm": "8",
+          "native_crossed_norm_bound": "9"
+        }
+      ]
+    },
+    {
+      "alphabet": [
+        2,
+        2
+      ],
+      "rate_checks": [
+        {
+          "code_bits": 0,
+          "code_count": 1,
+          "mean_native_crossed_norm": "0",
+          "native_crossed_norm_bound": "9/4"
+        },
+        {
+          "code_bits": 1,
+          "code_count": 3,
+          "mean_native_crossed_norm": "8/3",
+          "native_crossed_norm_bound": "9/2"
+        },
+        {
+          "code_bits": 2,
+          "code_count": 1,
+          "mean_native_crossed_norm": "8",
+          "native_crossed_norm_bound": "9"
+        }
+      ]
+    },
+    {
+      "alphabet": [
+        4,
+        4
+      ],
+      "rate_checks": [
+        {
+          "code_bits": 0,
+          "code_count": 1,
+          "mean_native_crossed_norm": "0",
+          "native_crossed_norm_bound": "25/16"
+        },
+        {
+          "code_bits": 1,
+          "code_count": 15,
+          "mean_native_crossed_norm": "8/5",
+          "native_crossed_norm_bound": "25/8"
+        },
+        {
+          "code_bits": 2,
+          "code_count": 35,
+          "mean_native_crossed_norm": "24/5",
+          "native_crossed_norm_bound": "25/4"
+        },
+        {
+          "code_bits": 3,
+          "code_count": 15,
+          "mean_native_crossed_norm": "56/5",
+          "native_crossed_norm_bound": "25/2"
+        },
+        {
+          "code_bits": 4,
+          "code_count": 1,
+          "mean_native_crossed_norm": "24",
+          "native_crossed_norm_bound": "25"
+        }
+      ]
+    }
+  ],
+  "wick_row_bound": {
+    "doubled_energies": [
+      6,
+      3
+    ],
+    "native_creation_norm": 84,
+    "physical_dimension": 3
+  },
+  "shell_exponent": {
+    "native_creation_upper_exponent": 0.4982467042276688,
+    "native_crossed_upper_exponent": 0.9975614487529567,
+    "crossed_rank_upper_exponent": 1.7345270429191628,
+    "crossed_norm_derivative_lower_bound": 0.3593017933056634,
+    "middle_uncorrected_creation_upper": 0.43546181840290454,
+    "middle_corrected_creation_upper": 0.36582421881133903,
+    "small_shell_block_bit_fraction_upper": 0.4621649927296976,
+    "balanced_universal_norm_lower_exponent": 0.41259894803180064,
+    "balanced_rms_schmidt_lower_exponent": 0.2062994740159002
+  }
+}

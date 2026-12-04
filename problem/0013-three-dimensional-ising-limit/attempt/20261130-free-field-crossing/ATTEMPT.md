@@ -13,27 +13,32 @@ orders of normal products and extract the central coefficient as in
 the tensor paper. Use a second construction from binary linear codes
 to impose positivity while preserving the physical output energy.
 
-**Status.** On the full ordinary free-scalar shell at \(h=E=L\), two signed
-cuts fit \(\operatorname{poly}(L)D(2L)\) apiece. With two positive cuts,
-the first factor fits the actual physical \(H_{L+e}\) at every energy
-\(e\), and the second has rank exponent at most
-\(4-2^{2/3}-\log_2(8/5)=1.73452704\ldots\) relative to \(d(L)\).
-Here \(d\) is the exact-shell count and \(D\) the cutoff count.
-The full positive target for each side is \(2^{2/3}=1.58740105\ldots\).
+**Status.** In the full ordinary free-scalar construction the first
+positive cut fits the actual \(H_{L+e}\) at every energy \(e\le L\);
+the second rank exponent is at most \(1.73452704\ldots\) relative to
+\(d(L)=\dim H_L\). The same rank budgets now admit native Gram norm
+exponents at most \(0.498247\) and \(0.997562\). The balanced second
+rank exponent is sharp for typical binary swap codes, even when
+both high-entropy leg restrictions are selected after seeing the code.
+The target for both positive ranks is \(2^{2/3}=1.58740105\ldots\).
 
-**Conclusion.** Arbitrary nonnegative weighted qubit swaps, even after
-high-entropy product compression, require a second exponent of at least
-\(1.63179888\ldots\) under the physical first-cut cap. With site permutation
-symmetry on complete qubit legs, positivity forces it above \(1.95533\),
-including for signed swap coefficients. Both factors can attain the
-physical cap equivariantly for external entropy fraction below \(0.88870\).
-The full-shell positive optimum remains open.
+**Conclusion.** In a reflection-positive conformal limit with the Lebowitz
+sign, positive angular spectral weight of the chosen pair below \(2\delta+2\)
+forces a four-positive-window Wick deficit at finitely many tested
+radii in **any prescribed compact radial interval** of positive length
+inside \((0,1)\). At least one geometry in the list has the stated deficit. Its
+lattice connection probability keeps the
+original four-source weights. For the known
+planar Ising field, three radii and the energy-two angular atom alone
+certify a normalized deficit exceeding \(1.23\times10^{-4}\).
 
-For a candidate Ising limit, a subthreshold angular contrast at two radii
-forces a positive four-point Wick deficit at one of two specified
-geometries. A visible stress tensor also gives a fixed perpendicular
-geometry. A lattice estimate establishing the required angular contrast,
-or the indicated continuum spectral input, is still needed.
+For the three-dimensional lattice model, projecting onto both scalar
+and quadrupole bond responses gives a finite test that uses only spin
+two-point data, coupling derivatives and bond susceptibilities. It gives
+a positive lower bound for five coupling choices on a finite slab.
+These examples use the bounded lattice-spin amplitude. A uniform
+lower bound in critical macroscopic windows, or the subthreshold
+spectral weight on a scaling subsequence, remains open.
 
 ## Result
 
@@ -330,9 +335,31 @@ or the indicated continuum spectral input, is still needed.
     difference gives an explicit residual norm that a Gaussian scaling
     limit would have to retain under exterior polynomial prediction.
 
+24. **Fixed radial interval.** A squared polynomial in the dilation operator
+    suppresses the generalized-free angular spectrum. The resulting
+    inequality specifies the radius list, signs, precision loss and
+    original weighted current connection probability. Three planar
+    Ising radii already suffice when each single-radius stress bound
+    vanishes.
+25. **Ordinary lattice response.** The anisotropic nearest-neighbor
+    bond susceptibility yields a lower bound on the quadrupole norm.
+    A second reflection comparison bounds the scalar norm from above.
+    A version at two separated planes gives the exact loss from
+    discarding the nearer four-point deficit.
+26. **Rank and norm budgets.** The erasure ambiguity of a binary code
+    gives its exact crossed-rank fraction. Typical exponents hold even
+    under adaptive high-dimensional product compression. For all binary
+    codes with standard balanced dyadic padding the second exponent
+    at the physical first cap is at least \(1.65395386\ldots\).
+    Explicit mixed alphabets improve both native norm upper bounds.
+    The positive full-shell rank optimum remains open.
+
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Angular spectrum on a prescribed radial interval and planar Ising calibration](work/annular-crossing.md).
+* [Scalar and quadrupole lattice bond response](work/lattice-angular-response.md) and [two separated reflection planes](work/separated-reflection.md).
+* [Random and deterministic code rank](work/expurgated-crossing.md) and [positive Gram norm and Schmidt rank](work/positive-rank-gap.md).
 * [Energy-dependent rectangular sites and full-cutoff upper bound](work/adaptive-transport.md).
 * [Weighted swaps under compression](work/compressed-swap-converse.md), [quadratic Bell signs](work/quadratic-swap.md), and [permutation-invariant signed and positive bounds](work/symmetric-swap.md).
 * [Two-angle four-point Wick test](work/angular-wick-gap.md), [long-scalar state count](work/gaussian-entropy.md), and [two-ball screening and exterior prediction](work/boundary-screening.md).
@@ -373,8 +400,9 @@ or the indicated continuum spectral input, is still needed.
 
 ## Reproduction
 
-Run from this attempt directory. The thirty-three listed verifiers use SymPy
-1.14.0 and the Python standard library; no numerical SDP solver is used:
+Run from this attempt directory. The thirty-eight listed verifiers use the Python
+standard library and SymPy 1.14.0. The code-rank and separated-plane
+checks also use NumPy 2.3.5, and the latter uses threadpoolctl 3.6.0.
 
 ```sh
 uv run --no-project python script/verify_external_null.py
@@ -410,9 +438,14 @@ uv run --no-project python script/verify_symmetric_swap.py
 uv run --no-project python script/verify_gaussian_entropy.py
 uv run --no-project python script/verify_angular_wick_gap.py
 uv run --no-project python script/verify_boundary_screening.py
+uv run --no-project python script/verify_annular_crossing.py
+uv run --no-project python script/verify_lattice_angular_response.py
+uv run --no-project python script/verify_separated_reflection.py
+uv run --no-project python script/verify_expurgated_crossing.py
+uv run --no-project python script/verify_positive_rank_gap.py
 ```
 
-If SymPy is absent, add `--with sympy==1.14.0` after `--no-project`.
+If the dependencies are absent, add `--with sympy==1.14.0 --with numpy==2.3.5 --with threadpoolctl==3.6.0` after `--no-project`.
 Recorded exact results are
 [external-null-verification.json](output/external-null-verification.json),
 [crossing-jet-verification.json](output/crossing-jet-verification.json),

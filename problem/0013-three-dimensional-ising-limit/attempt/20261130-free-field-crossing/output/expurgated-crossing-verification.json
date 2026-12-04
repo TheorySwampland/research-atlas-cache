@@ -1,0 +1,103 @@
+{
+  "scope": "Exact small-code and projection identities; branch values are analytic limits.",
+  "subspaces_enumerated_by_length": {
+    "1": 2,
+    "2": 5,
+    "3": 16,
+    "4": 67,
+    "5": 374,
+    "6": 2825
+  },
+  "weighted_product_projection": {
+    "ambient_qubits": 4,
+    "leg_dimensions": [
+      8,
+      11
+    ],
+    "unbiased_mass": "11/32",
+    "tilted_mass": "173/500",
+    "code_count": 35,
+    "dyadic_cylinder_minimum_flag_mass": "1/6"
+  },
+  "adaptive_product_projection": {
+    "qubits_per_leg": 3,
+    "projection_pairs": 2,
+    "code_pair_checks": 32,
+    "alignment_of_disjoint_legs": "one-site Pauli flip",
+    "tolerance": "1e-12"
+  },
+  "limiting_tradeoff": [
+    {
+      "rate": 0.1,
+      "creation_exponent": 1.9,
+      "crossed_exponent": 1.3679613073527845
+    },
+    {
+      "rate": 0.2780719051126377,
+      "creation_exponent": 1.7219280948873623,
+      "crossed_exponent": 1.6
+    },
+    {
+      "rate": 0.33903595255631885,
+      "creation_exponent": 1.660964047443681,
+      "crossed_exponent": 1.6609640474436813
+    },
+    {
+      "rate": 0.41259894803180064,
+      "creation_exponent": 1.5874010519681994,
+      "crossed_exponent": 1.734527042919163
+    },
+    {
+      "rate": 0.6,
+      "creation_exponent": 1.584962500721156,
+      "crossed_exponent": 1.9219280948873623
+    },
+    {
+      "rate": 0.7,
+      "creation_exponent": 1.584962500721156,
+      "crossed_exponent": 1.990764649735502
+    },
+    {
+      "rate": 0.75,
+      "creation_exponent": 1.584962500721156,
+      "crossed_exponent": 2
+    },
+    {
+      "rate": 0.85,
+      "creation_exponent": 1.584962500721156,
+      "crossed_exponent": 2
+    }
+  ],
+  "all_code_straight_line_bound": {
+    "balanced_cap_crossed_exponent": 1.653953860467401,
+    "worst_cut_exponent": 1.6131471927654584,
+    "finite_prefix_checked": "every positive prefix kernel test for all enumerated codes"
+  },
+  "balanced_rate_ensemble_mean_to_first_moment": [
+    {
+      "length": 32,
+      "dimension": 13,
+      "ratio": "0.97590526029870075733405652"
+    },
+    {
+      "length": 64,
+      "dimension": 26,
+      "ratio": "0.99784323442487739925909760"
+    },
+    {
+      "length": 128,
+      "dimension": 53,
+      "ratio": "0.99996646850854445335870214"
+    },
+    {
+      "length": 256,
+      "dimension": 106,
+      "ratio": "0.99999999542392612921350799"
+    },
+    {
+      "length": 512,
+      "dimension": 211,
+      "ratio": "0.99999999999999995568304970"
+    }
+  ]
+}
