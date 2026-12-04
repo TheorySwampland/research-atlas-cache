@@ -1,0 +1,27 @@
+# Interior quotient gaps and the normalized fusion residue
+
+On the strict-height \(6789\) interval chart, either interior quotient gap \(g_2\) or \(g_3\) can close with the other three gaps positive. In contrast to the endpoint ties, the lift interval shrinks linearly in the closing gap. The target residue has the unit positive \(\operatorname{Gr}(2,4)\) base, a duplication logarithm, and the two surviving inside convexity logarithms. This is a chart-wide calculation, not just the earlier [23 overlap fixture](fusion-interval-overlap.md).
+
+## The closing interval
+
+Use the [strict base](interval-strict-base-volume.md), with normalized ordinates \(y_i\) and endpoint reference \(y_1=y_5=0\). Write \(q_j=(y_{j+1}-y_j)/g_j\), \(T_i=q_{i+1}-q_i\). For \(g=g_2\) the four slopes are \(q_1,w=q_2,q_3,q_4\). The exact conditions from the three consecutive inside tests are
+\[
+   q_1\le w\le q_3,\qquad q_3\le q_4.
+\]
+Choose the lifted representative with \(y_3-y_2=0\), possible uniquely even at \(g=0\) because its lift derivative \(K=\kappa_3/m_3-\kappa_2/m_2\) is positive and bounded away from zero locally. This choice is an affine frame before the common repivot scaling; it is equivalent to subtracting the divided-difference affine adjustment as in the strict chart, since that adjustment does not alter the tests. More precisely one may impose zero on the intercept of \(y_3-y_2\) in a fixed frame with the two inside endpoint ordinates as affine gauge; its residual derivative differs from \(K\) by \(O(g)\). Denote this nonzero effective derivative by \(K_g\). With lift coordinate \(t=gz\) the affected slopes have \(w=K_g z\), and \(q_1,q_3,q_4\) change by \(O(gz)\). The left and right roots for \(z\) are then smooth in the base and the target coordinates. At \(g=0\) they are \(q_1/K,\ q_3/K\), computed in the unique fused representative. Their difference is \((q_3-q_1)/K\).
+
+On the open fusion face where \(q_3-q_1\) and \(q_4-q_3\) are positive and all exterior adjacent tests are strict at this representative, all these strict inequalities persist for sufficiently small \(g\) across the tiny interval. In particular no other root can compete for the maximum lower or minimum upper root. The true source fiber has width \(g(q_3-q_1)/K+O(g^2)\). At \(g=0\), triples 123 and 234 force \(y_2=y_3\) by their opposite signs, so the two columns have the same normalized inside quotient and ray coordinates. Their actual ratio is \(m_3/m_2>0\); every nonnegative lift is this one lift. The two surviving consecutive differences are those of the retained list \(1,2,4,5\).
+
+For \(g=g_3\), \(K=\kappa_4/m_4-\kappa_3/m_3<0\), and the shrinking interval is instead the solutions of \(q_2\le q_3\le q_4\). The active positive-slope test is \(T_3\) with the convention \(T_1,T_3\) positive, \(T_2\) negative. At its root the other inside inequalities tend to the two consecutive differences on \(1,2,3,5\). The width is \(g(q_4-q_2)/|K|+O(g^2)\), and labels 3 and 4 positively fuse.
+
+## Target volume at the tie
+
+Work first with nonzero \(g\). On the stated open patch, the target simplex containing the point is the section at \(T_1=0\) for \(g_2\), or at \(T_3=0\) for \(g_3\). The other two chambers have strict separation from this patch. In the strict source/target normalization the active slope magnitude can be removed by dividing the test by that magnitude, as for every other test; the induced extra differentials wedge to zero against the full base. The relative section is the unit projective simplex on the five **surviving** tests. At \(g_2=0\) the surviving inside tests are \(q_3-q_1,q_4-q_3\), at \(g_3=0\) they are \(q_2-q_1,q_4-q_2\); in both cases the exterior simplex tests have their ordinary strict limits. These five tests remain legitimate independent relative coordinates after fixing their common ray scale. Indeed the unique representative is now determined by the fused-ordinate equality; the two retained divided differences are nonsingular coordinates modulo affine ordinate adjustments, and the two independent exterior test positions are unchanged. Thus the relative form is smooth and nonzero up to the open face after taking the base residue; the diverging active slopes create no additional pole.
+
+All gap singularity comes from the base \(\omega_{2,5}\). In order
+\[
+ (d\log m_2,d\log m_3,d\log m_4,\ dx_2,dx_3,dx_4)
+\]
+the scalar density of its last factor has denominator \(g_1g_2g_3g_4\). At \(g_2=0\), use \(dx_3=dx_2+dg_2\); the normal-first sign is positive in the tangent order \((d\log m_2,d\log m_3,d\log m_4,dx_2,dx_4)\). At \(g_3=0\), use \(dx_4=dx_3+dg_3\); the sign is negative with tangent order \((d\log m_2,d\log m_3,d\log m_4,dx_2,dx_3)\). The other gaps become the three denominators of the retained positive \(\operatorname{Gr}(2,4)\) chart. Expressing one mass as the retained mass times the duplication ratio has logarithmic Jacobian of absolute value one. The other factors are the three original height logarithms and the five-test projective section described above, with the relative orientation from its active lower root.
+
+These are transversely simple normalized residues on the open fusion faces, with exact thin-fiber control. At intersections with exterior collapses or the simultaneous vanishing of both interior gaps, the passive inequalities require a different local analysis. The [exact replay](../script/check-interval-interior-gap.py) checks both fused sources, all four generators of the local rank/positivity data, the slope-width identity, and the base signs.
