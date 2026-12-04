@@ -13,32 +13,37 @@ orders of normal products and extract the central coefficient as in
 the tensor paper. Use a second construction from binary linear codes
 to impose positivity while preserving the physical output energy.
 
-**Status.** In the full ordinary free-scalar construction the first
-positive cut fits the actual \(H_{L+e}\) at every energy \(e\le L\);
-the second rank exponent is at most \(1.73452704\ldots\) relative to
-\(d(L)=\dim H_L\). The same rank budgets now admit native Gram norm
-exponents at most \(0.498247\) and \(0.997562\). The balanced second
-rank exponent is sharp for typical binary swap codes, even when
-both high-entropy leg restrictions are selected after seeing the code.
-The target for both positive ranks is \(2^{2/3}=1.58740105\ldots\).
+**Status.** On a \(2\times2\) spatial Ising square, two distinct magnetic
+modes propagate across a layer while their alternating product has no
+state on that layer. The determinant of a magnetic two-point matrix
+alone gives a strict four-positive-window Wick deficit for all finite
+positive couplings on free prisms of at least six layers. On refining
+Euclidean time at fixed spatial square, the normalized lower bound is
+\(1.303915290\times10^{-6}\) for the specified quantum Ising example.
 
-**Conclusion.** In a reflection-positive conformal limit with the Lebowitz
-sign, positive angular spectral weight of the chosen pair below \(2\delta+2\)
-forces a four-positive-window Wick deficit at finitely many tested
-radii in **any prescribed compact radial interval** of positive length
-inside \((0,1)\). At least one geometry in the list has the stated deficit. Its
-lattice connection probability keeps the
-original four-source weights. For the known
-planar Ising field, three radii and the energy-two angular atom alone
-certify a normalized deficit exceeding \(1.23\times10^{-4}\).
+**Conclusion.** The separating-layer test now has an estimate using
+conditional two-point functions in place of a microscopic spin-amplitude
+bound. It certifies a normalized Wick deficit exceeding \(0.00285\)
+on a homogeneous \(3\times3\times8\) slab with four fixed windows.
+A separate determinant test detects an excess of the alternating
+pair norm over its Wick value on a homogeneous \(3\times3\times6\)
+slab. Combining nearest-neighbor bond responses at two depths
+certifies a positive deficit even though each single-depth test
+gives zero.
+For a putative three-dimensional Riesz covariance, explicit positive
+balls give \(2\det K>0.24K_{XX}K_{YY}\) for every
+\(1/2\le\Delta_\sigma\le1\). The critical bulk estimate still needed
+is a quantitative comparison with the reflected alternating pair
+response as both transverse directions widen.
 
-For the three-dimensional lattice model, projecting onto both scalar
-and quadrupole bond responses gives a finite test that uses only spin
-two-point data, coupling derivatives and bond susceptibilities. It gives
-a positive lower bound for five coupling choices on a finite slab.
-These examples use the bounded lattice-spin amplitude. A uniform
-lower bound in critical macroscopic windows, or the subthreshold
-spectral weight on a scaling subsequence, remains open.
+On the generalized-free scalar, twelve positive pair probes resolve the
+two-particle shell at \(2\Delta_\sigma+2\); at the ordinary free endpoint
+its rank is eleven. An interior spectral filter tests the corresponding
+multiplicity at ordinary four-point configurations in any fixed radial
+interval. For the separate positive free-shell code construction, the
+balanced crossed-rank exponent now lies between \(1.67066989\ldots\)
+and \(1.73452704\ldots\) within the binary code class, including
+adaptive high-entropy complex restrictions.
 
 ## Result
 
@@ -354,9 +359,34 @@ spectral weight on a scaling subsequence, remains open.
     Explicit mixed alphabets improve both native norm upper bounds.
     The positive full-shell rank optimum remains open.
 
+27. **Two magnetic modes and an absent alternating product.** A
+    four-site slice has no spin-even rotation-invariant mirror-odd
+    function. Its Gaussian comparison transmits the exterior square of
+    two magnetic modes. Physical two-point functions determine the
+    resulting exact positive mass on four separated windows. The
+    explicit temporal-continuum bound uses fixed positive-width packets.
+28. **A buffered scalar estimate.** Variances of conditional pair
+    expectations and their losses as the separating layer moves give
+    bounds with no measured same-half quartet. The finite calculation
+    compares the bounds to the original-law deficit.
+29. **Continuum multiplicity and weighted radii.** A positive Fejér
+    filter can test an interior multiplet while allowing lower physical
+    states. Signed sums of angular bond responses can independently
+    cancel the leading Wick background through any fixed number of
+    even powers. Matching to a local stress tensor remains a physical
+    assumption in the near-unitarity rate estimate.
+30. **Codings on arbitrary products.** A shortened-prefix erasure
+    bound with a positive-rate suffix raises the all-binary-code
+    crossed-rank lower exponent under the physical first budget
+    to \(1.67066989\ldots\), allowing both product restrictions to see
+    the selected code.
+
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Two magnetic modes across a separating layer](work/separator-determinant.md) and [conditional two-point response across a buffer](work/response-without-contact.md).
+* [Four-point spectral multiplicities](work/band-multiplicity.md) and [multi-radius angular cancellation](work/crossing-response-transfer.md).
+* [Deterministic code lower bound under adaptive compression](work/deterministic-compression.md).
 * [Angular spectrum on a prescribed radial interval and planar Ising calibration](work/annular-crossing.md).
 * [Scalar and quadrupole lattice bond response](work/lattice-angular-response.md) and [two separated reflection planes](work/separated-reflection.md).
 * [Random and deterministic code rank](work/expurgated-crossing.md) and [positive Gram norm and Schmidt rank](work/positive-rank-gap.md).
@@ -400,7 +430,7 @@ spectral weight on a scaling subsequence, remains open.
 
 ## Reproduction
 
-Run from this attempt directory. The thirty-eight listed verifiers use the Python
+Run from this attempt directory. The forty-four listed verifiers use the Python
 standard library and SymPy 1.14.0. The code-rank and separated-plane
 checks also use NumPy 2.3.5, and the latter uses threadpoolctl 3.6.0.
 
@@ -443,6 +473,12 @@ uv run --no-project python script/verify_lattice_angular_response.py
 uv run --no-project python script/verify_separated_reflection.py
 uv run --no-project python script/verify_expurgated_crossing.py
 uv run --no-project python script/verify_positive_rank_gap.py
+uv run --no-project python script/verify_separator_determinant.py
+uv run --no-project python script/verify_wide_separator.py
+uv run --no-project python script/verify_response_without_contact.py
+uv run --no-project python script/verify_band_multiplicity.py
+uv run --no-project python script/verify_crossing_response_transfer.py
+uv run --no-project python script/verify_deterministic_compression.py
 ```
 
 If the dependencies are absent, add `--with sympy==1.14.0 --with numpy==2.3.5 --with threadpoolctl==3.6.0` after `--no-project`.

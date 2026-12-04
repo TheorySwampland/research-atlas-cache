@@ -316,3 +316,27 @@ The conversion to the native crossing ranks, shortening argument
 for adaptive product restrictions, and mixed-alphabet native norm
 bounds are developed here. [Barg and Forney](https://user.eng.umd.edu/~abarg/reprints/rce.pdf) ·
 [Chan, Fu and Xiong](https://doi.org/10.1007/s10623-024-01516-5)
+
+
+## Separating layers and radial multiplicity
+
+The finite-prism determinant follows from the spin monomials on a square,
+the two magnetic transfer eigenvectors and the four-spin Lebowitz sign.
+The quantum-square limit uses the elementary finite-matrix transfer
+product. The rank-twelve pair frame, interior filter and bounds for
+conditional responses are derived in this attempt. The Gaussian
+multiplet calculation uses the same one-particle normalization as
+[gaussian-entropy.md](work/gaussian-entropy.md).
+
+A read-only parallel result already proves a strict finite-cylinder
+threshold above two magnetic masses, using an exponential bound on
+current avoidance at fixed transverse diameter. The determinant test
+here compares two transmitted vector modes to the mirror-odd even
+sector. Its numerical value depends on their separate magnetic overlaps.
+[Parallel cylinder threshold at inspected revision](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/cylinder-pair-threshold.md)
+
+The binary-code lower bound uses a classical first linear-programming
+distance upper bound with a shortened suffix. The additional prefix
+tilt and retained Bell mass concern compression on two arbitrary
+high-entropy product factors.
+[Distance theorem and rate calculation](work/deterministic-compression.md)

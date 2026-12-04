@@ -6,6 +6,41 @@ On balanced shells write \(s_L=\log d(L)\sim c_3 L^{2/3}\).
 The central log dimension is \(2s_L+o(s_L)\); the shifted physical
 cutoff has \(\log D(2L)=2^{2/3}s_L+o(s_L)\).
 
+## Two magnetic modes in finite Ising transfer
+
+On a free \(2\times2\times2h\) prism two magnetic depth profiles span
+two states in the transverse vector channel. Their alternating product
+is spin-even, mirror-odd and rotation invariant. No function of the four
+separating spins has these symmetries. In the Wick comparison this
+channel has reflected norm \(2\det K>0\), with \(K\) measured entirely
+from magnetic two-point functions. A signed expansion with the Lebowitz
+inequality localizes the discrepancy to at least one of 32 ordinary
+positive-weight four-window configurations. For a spatial quantum Ising
+square with \(J=\Gamma=1\), this certifies a relative deficit above
+\(1.303915290\times10^{-6}\) with fixed positive temporal thickness in
+the continuous-time limit. [Proof and finite checks](../work/separator-determinant.md)
+
+On a wider square the alternating product can propagate. Its reflected
+norm admits a lower bound from ordinary magnetic two-point responses to
+perimeter bond perturbations and the corresponding bond susceptibilities.
+On a homogeneous \(3\times3\times6\) prism at \(e^{2\beta}=3/2\), every
+individual bond depth gives zero lower bound on the four-window deficit.
+Two depths together give \(D/W>1.01595\times10^{-6}\) for at least one
+ordinary configuration. [Bond projection](../work/separator-determinant.md#a-lower-bound-from-bond-responses-at-several-depths)
+
+A separating plane also provides a scalar estimate by conditioning.
+At fixed four windows on a homogeneous \(3\times3\times8\) finite slab,
+moving the cut one layer farther reduces the conditional variance enough
+to certify \(D_\perp/W_\perp>0.00285\), using the original boundary
+marginal and conditional two-point functions. The measured ratio is
+about \(0.00322\). For fixed positive smooth balls in a putative
+Riesz limit the magnetic determinant exceeds \(0.12K_{XX}K_{YY}\);
+the alternating conditional pair response at critical bulk scales
+is unknown. [Conditional scalar response](../work/response-without-contact.md) ·
+[Macroscopic determinant](../work/separator-determinant.md)
+
+## Free-field rank bounds
+
 | Exact construction | External and physical input | Native rank or energy conclusion |
 |---|---|---|
 | Two orders of [tower fields](../work/tower-crossing.md) | Full external shell and full physical cutoff | Both Hermitian signed cuts attain the shifted physical exponent \(2^{2/3}\) as an upper bound. |
@@ -28,13 +63,28 @@ ambiguity probability for a binary erasure channel at erasure
 probability \(1/4\). The second exponent \(1.73452704\ldots\) at
 the physical first-rank cap holds in probability for random binary
 codes even under adaptive high-entropy leg restrictions. For every
-code with standard dyadic padding it is at least \(1.65395386\ldots\).
+deterministic binary code under arbitrary adaptive product restrictions
+of local log dimension \(n-o(n)\) it is at least \(1.67066989\ldots\).
+[Deterministic compressed-code bound](../work/deterministic-compression.md)
 Separate choices of the mixed-alphabet maps lower the full-shell
 operator norm exponents to \(0.498247\) and \(0.997562\), simultaneously
 with the preceding rank budgets. [Code rank](../work/expurgated-crossing.md) ·
 [Native norm](../work/positive-rank-gap.md)
 
 ## Tests on fixed positive windows
+
+The two-radius angular test now also admits cancellation among translated
+transverse pairs before squaring their Gaussian norm. With \(n\) radii,
+the leading Wick norm is \(O((a/s)^{4n})\). A local Ward-visible stress
+tensor with uniform positive strength gives a normalized deficit of
+order at least \((2\delta-1)^{2+3/(n-1)}\) for the specified near-unitarity
+family; the shape and constants are specified in the proof. Separately,
+an interior spectral filter bounds the \(k\)-th visible physical
+eigenvalue near any Gaussian two-particle atom. At \(2\delta+2\)
+six axes and two depth profiles resolve 12 Gaussian directions for a
+long scalar and 11 at the ordinary free endpoint.
+[Angular response](../work/crossing-response-transfer.md) ·
+[Band multiplicity](../work/band-multiplicity.md)
 
 A squared polynomial in \(q^D\) amplifies the distinction between a
 subthreshold angular state and generalized-free states of energies

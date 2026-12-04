@@ -1,0 +1,59 @@
+{
+  "scope": "Exact finite shortening and native erasure counts, numerical complex projection identities, and analytic asymptotic constants. The MRRW distance theorem is an external input.",
+  "prefix_enumeration": {
+    "1": {
+      "codes": 2,
+      "prefix_cases": 6,
+      "nonzero_shortening": 2
+    },
+    "2": {
+      "codes": 5,
+      "prefix_cases": 35,
+      "nonzero_shortening": 18
+    },
+    "3": {
+      "codes": 16,
+      "prefix_cases": 240,
+      "nonzero_shortening": 146
+    },
+    "4": {
+      "codes": 67,
+      "prefix_cases": 2077,
+      "nonzero_shortening": 1370
+    },
+    "5": {
+      "codes": 374,
+      "prefix_cases": 23562,
+      "nonzero_shortening": 16230
+    },
+    "6": {
+      "codes": 2825,
+      "prefix_cases": 358775,
+      "nonzero_shortening": 253246
+    }
+  },
+  "adaptive_compression": {
+    "qubits_per_leg": 4,
+    "prefix_length": 2,
+    "leg_pairs": 2,
+    "fixed_prefix_suffix_subset_checks": 128,
+    "code_projection_checks": 134,
+    "includes_initially_disjoint_complex_legs": true,
+    "matrix_tolerance": 1e-12
+  },
+  "asymptotic_bound": {
+    "suffix_entropy_argument": "1/86",
+    "prefix_identity_probability": "33/70",
+    "suffix_rate": 0.09140162014739274,
+    "prefix_rate": 0.5285714285714286,
+    "suffix_MRRW_cost": 0.7855919893652816,
+    "prefix_tilt_cost": 0.1645908107752811,
+    "interpolation_slope": -1.420503352755907,
+    "interpolation_intercept": 0.9154282972319749,
+    "balanced_rate": 0.41259894803180064,
+    "balanced_prefix_fraction": 0.734719831276318,
+    "balanced_crossed_exponent_bound": 1.670669891790758,
+    "worst_cut_exponent_bound": 1.6218025080652345,
+    "plotkin_balanced_crossed_bound": 1.653953860467401
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "status": "pass",
+  "coefficient_checks": [
+    {
+      "radii": 2,
+      "first_unremoved_Wick_norm_power": 8,
+      "near_unitarity_deficit_power": "5"
+    },
+    {
+      "radii": 3,
+      "first_unremoved_Wick_norm_power": 12,
+      "near_unitarity_deficit_power": "7/2"
+    },
+    {
+      "radii": 4,
+      "first_unremoved_Wick_norm_power": 16,
+      "near_unitarity_deficit_power": "3"
+    },
+    {
+      "radii": 5,
+      "first_unremoved_Wick_norm_power": 20,
+      "near_unitarity_deficit_power": "11/4"
+    },
+    {
+      "radii": 6,
+      "first_unremoved_Wick_norm_power": 24,
+      "near_unitarity_deficit_power": "13/5"
+    }
+  ],
+  "finite_ferromagnet": {
+    "graph": "two reflected radius-two cross-shaped slices, 18 spins",
+    "ordinary_transverse_and_vertical_equal_spin_weight": 2,
+    "all_configurations": 262144,
+    "partition": 7398830466,
+    "odd_bond_projection": "289310537628/2100369640415",
+    "Wick_quadratic_form": "184196814824440/695304225278283",
+    "prescribed_four_window_true_normalized_deficit": "2249769701524610/7386141623007299",
+    "prescribed_four_window_certified_lower_bound": "0"
+  },
+  "continuum": {
+    "delta": "13/25",
+    "Ward_strength": "1/3",
+    "inner_radius_over_gap": "1/20",
+    "radii_ratio": 2,
+    "lower_bounds_are_conditional_on_Ward_and_Lebowitz": true,
+    "one_radius_projection_over_Wick": {
+      "lower_numerator": 755688421115555680,
+      "upper_numerator": 755688421115555681,
+      "denominator": 1000000000000000000
+    },
+    "two_radius_projection_over_Wick": {
+      "lower_numerator": 2084232986209125346,
+      "upper_numerator": 2084232986209125347,
+      "denominator": 1000000000000000000
+    },
+    "two_radius_projection_minus_Wick": {
+      "lower_numerator": 98028929848,
+      "upper_numerator": 98028929849,
+      "denominator": 1000000000000000000
+    },
+    "prescribed_four_window_normalized_lower_bound": {
+      "lower_numerator": 98674656,
+      "upper_numerator": 98674657,
+      "denominator": 1000000000000000000
+    }
+  }
+}

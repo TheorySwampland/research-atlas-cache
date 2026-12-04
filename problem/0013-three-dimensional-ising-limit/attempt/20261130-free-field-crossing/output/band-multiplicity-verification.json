@@ -1,0 +1,111 @@
+{
+  "scope": "Exact spectral and Gram fixtures; the finite tests use generalized-free data.",
+  "interior_filter": {
+    "polynomials_checked": 33,
+    "exact_rational_grid_points_per_polynomial": 41,
+    "direct_trigonometric_agreement_tolerance": 2e-13,
+    "even_N_center_half_degree_example": 4,
+    "moment_fixture": {
+      "number_of_radii": 9,
+      "q": "4/5",
+      "r_minus": "32768/390625",
+      "r_plus": "1/2",
+      "target_x": "4/5",
+      "band_endpoints_x": [
+        "1/2",
+        "49/50"
+      ],
+      "certified_pointwise_leakage_bound": "20/81",
+      "outside_grid_points": 262,
+      "coefficient_l1_norm": "32985564037890625/6272449297553",
+      "native_filtered_equals_spectral": true,
+      "positive_tail_below_matrix_cap": true
+    }
+  },
+  "fixed_annulus_scaling": {
+    "annulus_radius_ratio": "4",
+    "energy_interval_and_target": [
+      3.0,
+      3.5,
+      4.0
+    ],
+    "limit_N_times_sine_squared_gap_half": 0.0231306353,
+    "limit_N_times_the_leakage_upper_bound": 86.46541568,
+    "samples": [
+      {
+        "N": 64,
+        "N_times_sine_squared_gap_half": 0.0225396882
+      },
+      {
+        "N": 1024,
+        "N_times_sine_squared_gap_half": 0.0230943365
+      },
+      {
+        "N": 16384,
+        "N_times_sine_squared_gap_half": 0.0231283691
+      },
+      {
+        "N": 262144,
+        "N_times_sine_squared_gap_half": 0.0231304937
+      }
+    ]
+  },
+  "level_two_gram": {
+    "normalized_icosahedral_line_count": 6,
+    "off_diagonal_squared_dot": "1/5",
+    "wick_kernel_coefficient_matches_symbolically": true,
+    "two_angular_block_multiplicities": [
+      1,
+      5
+    ],
+    "shell_gram_rank_by_delta": {
+      "1/2": 11,
+      "3/4": 12
+    },
+    "smallest_eigenvalue_right_slope_at_half": "81/2080",
+    "full_determinant_order_at_free_endpoint": 1
+  },
+  "boson_character": {
+    "degrees": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "two_particle_shell_dimensions": {
+      "long": [
+        1,
+        3,
+        12,
+        28,
+        66,
+        126,
+        236,
+        396,
+        651,
+        1001,
+        1512
+      ],
+      "short": [
+        1,
+        3,
+        11,
+        22,
+        45,
+        73,
+        119,
+        172,
+        249,
+        335,
+        451
+      ]
+    }
+  }
+}
