@@ -1,0 +1,562 @@
+{
+  "amplitudes": [
+    -0.0188248505970167,
+    -0.00941242529850835,
+    0.006274950199005567
+  ],
+  "profiles": {
+    "base": {
+      "partition": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "df": 1000000.0
+      },
+      "arrival": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "df": 1000000.0
+      },
+      "reciprocal_return": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "df": 1000000.0
+      },
+      "modified_witness": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "df": 1000000.0
+      },
+      "physical_four_point": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "df": 1000000.0
+      },
+      "transported_witness": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "df": 1000000.0
+      },
+      "jensen_return": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "df": 1000000.0
+      },
+      "jensen_fraction_of_exact": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "df": 1000000.0
+      },
+      "two_point_return_over_native_witness": {
+        "estimate": 0.007868376055497167,
+        "ci95": [
+          0.0056690663402805775,
+          0.010920906201224134
+        ],
+        "df": 14.357713795057471
+      },
+      "native_witness_fraction_of_physical": {
+        "estimate": 0.022728131714605037,
+        "ci95": [
+          0.016396071709581107,
+          0.031505593558399526
+        ],
+        "df": 14.0937956330028
+      }
+    },
+    "stage_1": {
+      "partition": {
+        "estimate": 1.021983427719102,
+        "ci95": [
+          1.021335469437552,
+          1.0226317970800154
+        ],
+        "df": 11.0
+      },
+      "arrival": {
+        "estimate": 1.0327709863464563,
+        "ci95": [
+          0.8725858984771491,
+          1.222362075871851
+        ],
+        "df": 11.004985063382549
+      },
+      "reciprocal_return": {
+        "estimate": 0.9995701826889438,
+        "ci95": [
+          0.9253930336900534,
+          1.079693183053997
+        ],
+        "df": 11.0
+      },
+      "modified_witness": {
+        "estimate": 1.0323270834981682,
+        "ci95": [
+          0.9009217018833776,
+          1.1828988080717655
+        ],
+        "df": 11.00763924627161
+      },
+      "physical_four_point": {
+        "estimate": 1.008817416733723,
+        "ci95": [
+          0.9300311939319168,
+          1.0942778983602608
+        ],
+        "df": 11.005353864772902
+      },
+      "transported_witness": {
+        "estimate": 1.0233041840619317,
+        "ci95": [
+          0.8795417095788248,
+          1.1905648608979464
+        ],
+        "df": 17.96418414490688
+      },
+      "jensen_return": {
+        "estimate": 0.9202295219088111,
+        "ci95": [
+          0.7871020087762443,
+          1.0758737286277873
+        ],
+        "df": 19.36099178680032
+      },
+      "jensen_fraction_of_exact": {
+        "estimate": 0.8992727052634798,
+        "ci95": [
+          0.8745801510681471,
+          0.9246624193840003
+        ],
+        "df": 11.0
+      },
+      "two_point_return_over_native_witness": {
+        "estimate": 0.006724055015413404,
+        "ci95": [
+          0.004361778114781303,
+          0.01036570743869054
+        ],
+        "df": 17.055887162046012
+      },
+      "native_witness_fraction_of_physical": {
+        "estimate": 0.022728131714605037,
+        "ci95": [
+          0.016396071709581107,
+          0.031505593558399526
+        ],
+        "df": 14.0937956330028
+      }
+    },
+    "stage_2": {
+      "partition": {
+        "estimate": 1.0385710416076215,
+        "ci95": [
+          1.0374659493611338,
+          1.039677310980813
+        ],
+        "df": 11.0
+      },
+      "arrival": {
+        "estimate": 1.083253516152413,
+        "ci95": [
+          0.9316672464121909,
+          1.2595035242200736
+        ],
+        "df": 11.017563072606919
+      },
+      "reciprocal_return": {
+        "estimate": 1.0359375934071064,
+        "ci95": [
+          0.9258714055142235,
+          1.159088282716839
+        ],
+        "df": 11.0
+      },
+      "modified_witness": {
+        "estimate": 1.122183040572717,
+        "ci95": [
+          0.9199714524527282,
+          1.3688411452242706
+        ],
+        "df": 11.010108482727894
+      },
+      "physical_four_point": {
+        "estimate": 1.0131338889771402,
+        "ci95": [
+          0.9369989034883731,
+          1.095455152799633
+        ],
+        "df": 11.016349068187635
+      },
+      "transported_witness": {
+        "estimate": 1.1076354791622582,
+        "ci95": [
+          0.9000010274838566,
+          1.363172171179562
+        ],
+        "df": 14.324095681685092
+      },
+      "jensen_return": {
+        "estimate": 0.9353248935178825,
+        "ci95": [
+          0.7578308267851216,
+          1.1543904332124664
+        ],
+        "df": 15.219641633788434
+      },
+      "jensen_fraction_of_exact": {
+        "estimate": 0.8444338513111732,
+        "ci95": [
+          0.8179784208990744,
+          0.8717449152955123
+        ],
+        "df": 11.0
+      },
+      "two_point_return_over_native_witness": {
+        "estimate": 0.006978283391841251,
+        "ci95": [
+          0.0037595225559017087,
+          0.01295282535821035
+        ],
+        "df": 13.913778839811027
+      },
+      "native_witness_fraction_of_physical": {
+        "estimate": 0.022728131714605037,
+        "ci95": [
+          0.016396071709581107,
+          0.031505593558399526
+        ],
+        "df": 14.0937956330028
+      }
+    },
+    "stage_3": {
+      "partition": {
+        "estimate": 1.052041100715557,
+        "ci95": [
+          1.0501718220683358,
+          1.053913706630362
+        ],
+        "df": 11.0
+      },
+      "arrival": {
+        "estimate": 1.105766040001236,
+        "ci95": [
+          0.882228982007087,
+          1.3859423802177842
+        ],
+        "df": 11.021837791585105
+      },
+      "reciprocal_return": {
+        "estimate": 1.053906821266634,
+        "ci95": [
+          0.9148845852454002,
+          1.2140543253490403
+        ],
+        "df": 11.0
+      },
+      "modified_witness": {
+        "estimate": 1.1653743722822965,
+        "ci95": [
+          0.9280078980032297,
+          1.463454600434478
+        ],
+        "df": 11.021471842520715
+      },
+      "physical_four_point": {
+        "estimate": 1.0523360803128803,
+        "ci95": [
+          0.9245400079365126,
+          1.1977969762497525
+        ],
+        "df": 11.01660951955103
+      },
+      "transported_witness": {
+        "estimate": 1.1074165317374727,
+        "ci95": [
+          0.861930014239113,
+          1.422820129831606
+        ],
+        "df": 17.444110676152704
+      },
+      "jensen_return": {
+        "estimate": 0.8850373530440251,
+        "ci95": [
+          0.6733771988425485,
+          1.1632278574765438
+        ],
+        "df": 20.80043034574196
+      },
+      "jensen_fraction_of_exact": {
+        "estimate": 0.7991910249483566,
+        "ci95": [
+          0.7545475128006488,
+          0.8464759124144787
+        ],
+        "df": 11.0
+      },
+      "two_point_return_over_native_witness": {
+        "estimate": 0.005741205460835933,
+        "ci95": [
+          0.0029969108940353195,
+          0.010998471862855417
+        ],
+        "df": 16.562314645448875
+      },
+      "native_witness_fraction_of_physical": {
+        "estimate": 0.022728131714605037,
+        "ci95": [
+          0.016396071709581107,
+          0.031505593558399526
+        ],
+        "df": 14.0937956330028
+      }
+    },
+    "reverse": {
+      "partition": {
+        "estimate": 1.052041100715557,
+        "ci95": [
+          1.0501718220683358,
+          1.053913706630362
+        ],
+        "df": 11.0
+      },
+      "arrival": {
+        "estimate": 0.9314972312749058,
+        "ci95": [
+          0.7369038363464061,
+          1.177476692447195
+        ],
+        "df": 11.020282666583446
+      },
+      "reciprocal_return": {
+        "estimate": 0.9871012872880114,
+        "ci95": [
+          0.8840155878668329,
+          1.1022078849501316
+        ],
+        "df": 11.0
+      },
+      "modified_witness": {
+        "estimate": 0.9194821160966781,
+        "ci95": [
+          0.7566620892357859,
+          1.11733807448383
+        ],
+        "df": 11.029329015088111
+      },
+      "physical_four_point": {
+        "estimate": 0.9415614048024703,
+        "ci95": [
+          0.8546634116038576,
+          1.0372947606940706
+        ],
+        "df": 11.029703045892022
+      },
+      "transported_witness": {
+        "estimate": 0.9765503464849176,
+        "ci95": [
+          0.7920288936547581,
+          1.2040603402980201
+        ],
+        "df": 16.127438674148966
+      },
+      "jensen_return": {
+        "estimate": 0.8053677694697914,
+        "ci95": [
+          0.6512123166351758,
+          0.9960150131253083
+        ],
+        "df": 16.95073752580891
+      },
+      "jensen_fraction_of_exact": {
+        "estimate": 0.824706859578417,
+        "ci95": [
+          0.7980379091866663,
+          0.8522670369492501
+        ],
+        "df": 11.0
+      },
+      "two_point_return_over_native_witness": {
+        "estimate": 0.005013222319977832,
+        "ci95": [
+          0.0032394965796635733,
+          0.0077581184025000425
+        ],
+        "df": 13.327296248406004
+      },
+      "native_witness_fraction_of_physical": {
+        "estimate": 0.022728131714605037,
+        "ci95": [
+          0.016396071709581107,
+          0.031505593558399526
+        ],
+        "df": 14.0937956330028
+      }
+    }
+  },
+  "responses_at_entry": [
+    {
+      "arrival": {
+        "estimate": -3.2768817396267784,
+        "ci95": [
+          -11.416812124220778,
+          4.86304864496722
+        ],
+        "df": 11.0
+      },
+      "reciprocal_return": {
+        "estimate": 0.49549747899512947,
+        "ci95": [
+          -3.262605579714167,
+          4.253600537704426
+        ],
+        "df": 11.0
+      },
+      "physical_four_point": {
+        "estimate": -0.2348339310116751,
+        "ci95": [
+          -4.449441247214788,
+          3.9797733851914385
+        ],
+        "df": 11.0
+      },
+      "transported_witness": {
+        "estimate": -2.546550329632156,
+        "ci95": [
+          -9.821372051259964,
+          4.728271391995652
+        ],
+        "df": 19.054135688442553
+      }
+    },
+    {
+      "arrival": {
+        "estimate": -1.386219440124847,
+        "ci95": [
+          -18.861591528294987,
+          16.089152648045292
+        ],
+        "df": 11.004723413415192
+      },
+      "reciprocal_return": {
+        "estimate": -3.5964193942543616,
+        "ci95": [
+          -14.400239891811996,
+          7.2074011033032725
+        ],
+        "df": 11.0
+      },
+      "physical_four_point": {
+        "estimate": -0.030113251210574923,
+        "ci95": [
+          -6.1323069714115395,
+          6.072080468990389
+        ],
+        "df": 11.009685609833051
+      },
+      "transported_witness": {
+        "estimate": -4.952525583176194,
+        "ci95": [
+          -19.800349876381983,
+          9.895298710029593
+        ],
+        "df": 15.000472219902234
+      }
+    },
+    {
+      "arrival": {
+        "estimate": 5.589129584218643,
+        "ci95": [
+          -15.806247951914628,
+          26.984507120351914
+        ],
+        "df": 11.010499012537016
+      },
+      "reciprocal_return": {
+        "estimate": 3.1641428390186825,
+        "ci95": [
+          -5.8289693854875555,
+          12.15725506352492
+        ],
+        "df": 11.0
+      },
+      "physical_four_point": {
+        "estimate": 5.666832948120117,
+        "ci95": [
+          -5.508413629332292,
+          16.842079525572526
+        ],
+        "df": 11.009620669002596
+      },
+      "transported_witness": {
+        "estimate": 3.0864394751271838,
+        "ci95": [
+          -15.739999774963996,
+          21.912878725218363
+        ],
+        "df": 19.423242458336404
+      }
+    }
+  ],
+  "uncertainty": "Delete one complete replica in each independent ensemble. Pointwise Welch–Satterthwaite t intervals on log ratios; slopes on their original scale.",
+  "holdout_sha256": {
+    "witness/validation/replica-00.csv": "d167e1d3ab28bc54af22a7bb61abf9bc7800d3197add84619a3e36c576250872",
+    "witness/validation/replica-01.csv": "b33967125c9a6a8f5635dc4b34ad3aa1a7880c27d280af49e95039b0aa842037",
+    "witness/validation/replica-02.csv": "409bd0aafd02e0b10012961dd02125a02d2f3be3417c33108dbb65f056553509",
+    "witness/validation/replica-03.csv": "780c6207e8d0878849983e3bb6809388e9c25b2591e67ca00b2ad0c8fdbdccd2",
+    "witness/validation/replica-04.csv": "268096e251f0041a37989388254e0474bf0aa923a116946129869cd091683bc1",
+    "witness/validation/replica-05.csv": "92ec66f4c781863c4294e4c3c9d1e7e29287eef0b1cc3d79671cf2b0977c948e",
+    "witness/validation/replica-06.csv": "76213530b65de0cac1f46066900347f8bc521c24321cebd054d3c73bf6fcab75",
+    "witness/validation/replica-07.csv": "0dcf7f325698e4fac39b767ce716dd85b435dfec3c00313d1044b7ebfaf413c2",
+    "witness/validation/replica-08.csv": "78c62b7501314849f1f3c27347b69a897964b274797919c6c4d95cfda359a613",
+    "witness/validation/replica-09.csv": "ff9b19a30c1e0f25d455a8aa8268590486bce213c063050df416ffb910f5745f",
+    "witness/validation/replica-10.csv": "53d9162774f32650b9520a49bcc88d12de01f051293e0167390507025e689116",
+    "witness/validation/replica-11.csv": "65f2fdf0dd4f39e8e8ec61d52a5f852f08128d98ee3d855df6c5dde98208c643",
+    "meeting/holdout-01.csv": "ddf2cbb08928b8a6c4175beb050bed33afe719cb1d0e16ccff530fb46b7406a5",
+    "meeting/holdout-02.csv": "4739061b3d48ec92684e96cfa2e79591e42d23d252abfec249e7b1b535676e6b",
+    "meeting/holdout-03.csv": "171995fb684cb5b8f3fd75234541726b725de9a72d185074190601d2f8000b36",
+    "meeting/holdout-04.csv": "17ed2f7479e3cb8d87c28a25102d2d0a2d9b88a0e1bda66f20ecbcd6a827b01b",
+    "meeting/holdout-05.csv": "0e1e76e8b0902b616cdab1c2e1c8cbd60dce10a71a8609e0c3fe4e1eea3278ec",
+    "meeting/holdout-06.csv": "065369af9c20c80c156214736cf4e08182ec5d1484ed0e2730471ba5e37062ab",
+    "meeting/holdout-07.csv": "63bfb066f42e4ea0916e876b1edd69aaf81dfaead71dd2e1c218cfc6150ac9bf",
+    "meeting/holdout-08.csv": "51b11e909879ec556c48636f2c271bbd6edc34170c48bb61143f9020b3991706",
+    "meeting/holdout-09.csv": "daa7fde8ed0661314bb44ca095259555e6fb20947cd1a8b079b5d178bda61dc2",
+    "meeting/holdout-10.csv": "24a1ec0c720face3be0146fe65f1a6709fb2e026598dcf79fbb9c87bd72e5d72",
+    "meeting/holdout-11.csv": "b62437fe314f728d9e5fba7350e36dc5179799ec41b58d17087d567169f24e49",
+    "meeting/holdout-12.csv": "8fd228f79983fa4555070d09ed5e591f5d1a95f79c1423b43671783ac9f4425d",
+    "spin/holdout-01.csv": "174a210431a6e17488916181ccdf5f12d0951581b3aea16319313e6840e27afe",
+    "spin/holdout-02.csv": "be82d140efadb935ee2f056774d9938948efd514c202c926ecccce527f861719",
+    "spin/holdout-03.csv": "b9d954df058e131bb5e1aeb741a7befe03a4f7dd278ab9cde88cb1446e1e1494",
+    "spin/holdout-04.csv": "7b03b4ff40cf23852d15c999cbe86797f88f8abdf8a167c05aab45bcfe49e1e6",
+    "spin/holdout-05.csv": "042087a6377a7d89a9bd1b0d5a5a14e05ff348f318f949f21432ff6d33265683",
+    "spin/holdout-06.csv": "d2e0358d69deceae71c09c2974dc6a6b05911ff6a49b79bd1071144738f6e0db",
+    "spin/holdout-07.csv": "f62c2471696aa5405217af8a97c7bc4863248100b34afee8fa71e9aa6e71eda4",
+    "spin/holdout-08.csv": "0afb2e883b7aef5b4060c8d77090de12e497b3ee05abb1d636f1b07c1fe95518",
+    "spin/holdout-09.csv": "cc17567ac42a96eb3fb81838b394ba43d31cd6be5552f592a3213a23b8f6417a",
+    "spin/holdout-10.csv": "7ce907db82d18218f6562f2523f78bc239143d89c3f907a64f19d1ae876a9308",
+    "spin/holdout-11.csv": "2fb0b7f366e1ea1571434649838edc98b878d006410b10e9bfb4c74ec416f2a9",
+    "spin/holdout-12.csv": "dff8f2573906cc33a9df635cb679937a4f4a799f04dc3b32e33dbb90e28398b6"
+  }
+}

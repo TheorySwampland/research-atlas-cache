@@ -1,0 +1,43 @@
+{
+  "R": 8,
+  "box_side": 48,
+  "base_coupling": 0.221654626,
+  "radii": [
+    1,
+    2,
+    4
+  ],
+  "group_sizes": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+  ],
+  "positive_group": "tetrahedron of the four source windows",
+  "candidate_base_amplitudes_ordered": [
+    -0.045,
+    -0.0225,
+    0.0225,
+    0.045
+  ],
+  "amplitude_at_level": "divide the base amplitude by the one-based level number; add the result to the source-facing group and subtract it from its reflected group",
+  "selection": "On pilot records only, starting from zero, keep all previous levels frozen and choose the candidate with largest transported four-arm certificate ratio S(J)/S(0) times K(0)/K(J). Exact ties are broken by ascending absolute amplitude then ascending signed amplitude. One nonzero pair must be chosen at every level.",
+  "groups": "5 independent pilot and 12 independent validation replicates for each of witness, full meeting and spin. Independent raw validation may be collected blind; freeze selection before reading it.",
+  "primary": "validation transported certificate ratio for the final three-level profile against the original, with a pointwise approximate 95 percent jackknife t interval over independent simulation replicas",
+  "secondary": [
+    "arrival ratio",
+    "reciprocal median return ratio",
+    "raw witness ratio",
+    "physical connected four-point ratio",
+    "spin partition ratio",
+    "nested one-, two- and three-level results",
+    "reversed-sign final profile",
+    "Jensen lower bound on transfer using only selected-model conditional meeting log-likelihood and ordinary partition ratio",
+    "unconditional two-point upper bound in the doubled log-coupling interpolation",
+    "log responses at the introduction of each frozen level"
+  ],
+  "criterion": "a lower endpoint above one separates an improvement over the unmodified certificate at this finite size; any conclusion about an unbounded scale sequence requires a separate argument",
+  "spin_symmetry": "Spatial inversion interchanges the two groups in all levels. The base-spin exponential is averaged with its inverse, giving cosh exactly."
+}

@@ -1,0 +1,282 @@
+{
+  "all_levels": [
+    -0.0188248505970167,
+    -0.00941242529850835,
+    0.006274950199005567
+  ],
+  "stages": [
+    {
+      "chosen": [
+        -0.0188248505970167,
+        0.0,
+        0.0
+      ],
+      "candidates": [
+        {
+          "amplitudes": [
+            -0.00941242529850835,
+            0.0,
+            0.0
+          ],
+          "metrics": {
+            "partition": 1.005506695005024,
+            "arrival": 1.0362766123943017,
+            "reciprocal_return": 1.0248287264058376,
+            "modified_witness": 1.0620060408842078,
+            "physical_four_point": 1.0104745972101017,
+            "transported_witness": 1.0509972678347217,
+            "jensen_return": 1.0197093506126225,
+            "jensen_fraction_of_exact": 0.9702302582702627,
+            "two_point_return_over_native_witness": 0.008540305743567025,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            0.00941242529850835,
+            0.0,
+            0.0
+          ],
+          "metrics": {
+            "partition": 1.005506695005024,
+            "arrival": 0.9758306316035534,
+            "reciprocal_return": 0.965444658405028,
+            "modified_witness": 0.9421104707896553,
+            "physical_four_point": 0.9993502152229816,
+            "transported_witness": 0.9427230378686068,
+            "jensen_return": 0.914602085632047,
+            "jensen_fraction_of_exact": 0.9701705049023326,
+            "two_point_return_over_native_witness": 0.006352658102418287,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            0.0,
+            0.0
+          ],
+          "metrics": {
+            "partition": 1.0222053781496954,
+            "arrival": 1.075263615204825,
+            "reciprocal_return": 1.0453146158035072,
+            "modified_witness": 1.1239887728153217,
+            "physical_four_point": 1.0297835773362474,
+            "transported_witness": 1.0914805766496645,
+            "jensen_return": 0.9689477300661192,
+            "jensen_fraction_of_exact": 0.8877370342588561,
+            "two_point_return_over_native_witness": 0.0082047569918548,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            0.0188248505970167,
+            0.0,
+            0.0
+          ],
+          "metrics": {
+            "partition": 1.0222053781496954,
+            "arrival": 0.9710132388499795,
+            "reciprocal_return": 0.9151589763774077,
+            "modified_witness": 0.8886314817148584,
+            "physical_four_point": 1.008707492581536,
+            "transported_witness": 0.880960524483294,
+            "jensen_return": 0.7816594154640896,
+            "jensen_fraction_of_exact": 0.8872808641710171,
+            "two_point_return_over_native_witness": 0.004472352270903715,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        }
+      ]
+    },
+    {
+      "chosen": [
+        -0.0188248505970167,
+        -0.00941242529850835,
+        0.0
+      ],
+      "candidates": [
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            -0.004706212649254175,
+            0.0
+          ],
+          "metrics": {
+            "partition": 1.0267222314319777,
+            "arrival": 1.1951008035915118,
+            "reciprocal_return": 1.036662888192438,
+            "modified_witness": 1.23891665073228,
+            "physical_four_point": 0.9966101933798347,
+            "transported_witness": 1.2431306231483585,
+            "jensen_return": 1.0827259712368207,
+            "jensen_fraction_of_exact": 0.8709671784085761,
+            "two_point_return_over_native_witness": 0.01021599014387734,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            0.004706212649254175,
+            0.0
+          ],
+          "metrics": {
+            "partition": 1.0250458004348626,
+            "arrival": 0.9938681674475617,
+            "reciprocal_return": 1.0489531612320515,
+            "modified_witness": 1.0425211560920256,
+            "physical_four_point": 1.064980723762745,
+            "transported_witness": 0.9789108223561396,
+            "jensen_return": 0.8609907550331166,
+            "jensen_fraction_of_exact": 0.8795395202198284,
+            "two_point_return_over_native_witness": 0.006562540808098173,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            -0.00941242529850835,
+            0.0
+          ],
+          "metrics": {
+            "partition": 1.038693533577116,
+            "arrival": 1.3830138421820766,
+            "reciprocal_return": 1.0162695693563186,
+            "modified_witness": 1.4055148818082068,
+            "physical_four_point": 0.9646379099848759,
+            "transported_witness": 1.4570388197061872,
+            "jensen_return": 1.2122434390634838,
+            "jensen_fraction_of_exact": 0.831991174612584,
+            "two_point_return_over_native_witness": 0.012903772627019755,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            0.00941242529850835,
+            0.0
+          ],
+          "metrics": {
+            "partition": 1.03530841872825,
+            "arrival": 0.9303657052380025,
+            "reciprocal_return": 1.0526599262990148,
+            "modified_witness": 0.9793586947069667,
+            "physical_four_point": 1.1028114604154169,
+            "transported_witness": 0.8880563268158758,
+            "jensen_return": 0.7516735253108093,
+            "jensen_fraction_of_exact": 0.8464255054698313,
+            "two_point_return_over_native_witness": 0.005112209164300986,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        }
+      ]
+    },
+    {
+      "chosen": [
+        -0.0188248505970167,
+        -0.00941242529850835,
+        0.006274950199005567
+      ],
+      "candidates": [
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            -0.00941242529850835,
+            -0.0031374750995027834
+          ],
+          "metrics": {
+            "partition": 1.0430194125722836,
+            "arrival": 1.2452312789291031,
+            "reciprocal_return": 1.0202886256424473,
+            "modified_witness": 1.2704953101855614,
+            "physical_four_point": 0.9197091704419429,
+            "transported_witness": 1.3814098532637846,
+            "jensen_return": 1.1469935972912206,
+            "jensen_fraction_of_exact": 0.8303065122789439,
+            "two_point_return_over_native_witness": 0.010884242837984125,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            -0.00941242529850835,
+            0.0031374750995027834
+          ],
+          "metrics": {
+            "partition": 1.0415115394721541,
+            "arrival": 1.554437640684589,
+            "reciprocal_return": 1.0039452924994576,
+            "modified_witness": 1.5605703518492564,
+            "physical_four_point": 1.014735413949971,
+            "transported_witness": 1.53790863154619,
+            "jensen_return": 1.242619966221651,
+            "jensen_fraction_of_exact": 0.8079933623705199,
+            "two_point_return_over_native_witness": 0.014483275157004536,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            -0.00941242529850835,
+            -0.006274950199005567
+          ],
+          "metrics": {
+            "partition": 1.0545811827613716,
+            "arrival": 1.1294295033947415,
+            "reciprocal_return": 1.0149370622669274,
+            "modified_witness": 1.1462998622130536,
+            "physical_four_point": 0.8802770730070318,
+            "transported_witness": 1.3022034736146044,
+            "jensen_return": 1.043959491345588,
+            "jensen_fraction_of_exact": 0.8016869195163541,
+            "two_point_return_over_native_witness": 0.008574045490621076,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        },
+        {
+          "amplitudes": [
+            -0.0188248505970167,
+            -0.00941242529850835,
+            0.006274950199005567
+          ],
+          "metrics": {
+            "partition": 1.0515291099272102,
+            "arrival": 1.770849312128491,
+            "reciprocal_return": 0.9868040424434785,
+            "modified_witness": 1.747481259766648,
+            "physical_four_point": 1.0693390944533658,
+            "transported_witness": 1.6341694312223205,
+            "jensen_return": 1.2458183849472582,
+            "jensen_fraction_of_exact": 0.7623557026246753,
+            "two_point_return_over_native_witness": 0.015613334058741902,
+            "native_witness_fraction_of_physical": 0.026333958162364262
+          }
+        }
+      ]
+    }
+  ],
+  "pilot_sha256": {
+    "witness/pilot/replica-00.csv": "e9bceb1f1705c075273369013b8b54c851aad0a232ae1498e84dcdf81a7a7590",
+    "witness/pilot/replica-01.csv": "572d2aa026dfab39178c9b55bb861f8f02ac6a00282db1f52afaff4ddcc34f20",
+    "witness/pilot/replica-02.csv": "226d710014fd6bc523bef5537d1f37d1f64ce62a87bab94c27a15beb0ef82030",
+    "witness/pilot/replica-03.csv": "6e7a12dad0d4db4359b68c8ffe421f554d07d6da693e90e43015e66f03c77c2c",
+    "witness/pilot/replica-04.csv": "824b410eb11e6c5920c41f6b6341f4f1b96f5172db977d01175015bd67d72f9f",
+    "meeting/pilot-01.csv": "822903e5101a428a8af0772dacfecc5f89b3204c3faa0048bdda39c0adf2e503",
+    "meeting/pilot-02.csv": "a20ef1314b8040ba1cb6301c6edef24e85badbe8f29a2e5c184ab5e7346063b8",
+    "meeting/pilot-03.csv": "fcb86b555be0cfd22ff46b8cdeb29cc1026010c23b0abf10ba9fed7795e31a75",
+    "meeting/pilot-04.csv": "a4c3230201c1a070663d11c0748f12947613e04b42ff0fa839c6f6c75fb5c7ce",
+    "meeting/pilot-05.csv": "f888fd63ad549541ae38b8cdcad6b97e68f5adc16925644487a5434acd0fc031",
+    "spin/pilot-01.csv": "a496093214e578738fd524bc5865ba3d58af80370bd3464a09a5c96beb7369b5",
+    "spin/pilot-02.csv": "7a818d40d0ce5952f2846f4128c7a5245e2bc3e11e887670ee51e07d65d63638",
+    "spin/pilot-03.csv": "9a410cc0946ee4fccdae4dc908636830c0fba3d2ebc8413145377da477696341",
+    "spin/pilot-04.csv": "d0bfb0b336d41f70683dbc42ce59fe3c8d4ce4bede78f3addd51622db28b93f0",
+    "spin/pilot-05.csv": "8cf8de0dfc42a336684cf7cf7b9787538b8d0990a89799e93bf754422ba5d473"
+  },
+  "protocol_sha256": "b3955f280a85f264d655098cff95680f06c912bba8864e696722e647d1b64757"
+}
