@@ -40,3 +40,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [One-sided original-scale condition for C on the marginal branch](work/one-sided-scale-uniqueness.md)
 
 [Mass-resolved vacuum stress benchmark](work/mass-resolved-stress-norm.md)
+
+[Trace-free signed test of the actual Ward exterior](work/tracefree-ward-precision-test.md)
