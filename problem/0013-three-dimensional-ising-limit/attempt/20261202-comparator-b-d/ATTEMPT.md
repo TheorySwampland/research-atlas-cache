@@ -12,3 +12,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Spectral selector for an interior Gaussian tangent](work/spectral-tangent-selector.md)
 
 [Spectral criterion for B or D and E](work/spectral-tail-dichotomy.md)
+
+[Exact boundary prediction rank at fixed tangential momentum](work/reflected-boundary-rank.md)
