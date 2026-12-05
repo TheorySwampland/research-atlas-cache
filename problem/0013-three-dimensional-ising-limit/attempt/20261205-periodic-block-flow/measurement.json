@@ -1,0 +1,416 @@
+{
+  "8": {
+    "window_bound": {
+      "value": 0.12386530485381946,
+      "se": 0.006702219963722002
+    },
+    "window_weak_C_over_native_C": {
+      "value": 0.793825399931232,
+      "se": 0.0107831758004701
+    },
+    "window_tuned_C_over_native_C": {
+      "value": 0.9116285197243559,
+      "se": 0.012322751609686267
+    },
+    "window_tuned_minus_bound": {
+      "value": 0.11203181026582552,
+      "se": 0.009616384689040374
+    },
+    "window_weak_minus_bound": {
+      "value": 0.049834757583096495,
+      "se": 0.004280135243198002
+    },
+    "window_native_signal": {
+      "value": 0.295459759096936,
+      "se": 0.005820627768969906
+    },
+    "window_native_signal_over_own_C2": {
+      "value": 1.5895530332503918,
+      "se": 0.012860546749700733
+    },
+    "window_native_log_four": {
+      "value": -0.019682483141232127,
+      "se": 0.0005482779425684039
+    },
+    "window_native_wick_log_gap": {
+      "value": 0.324007717892665,
+      "se": 0.006901218927010747
+    },
+    "window_weak_signal": {
+      "value": 0.17370006243691594,
+      "se": 0.0035871125676821625
+    },
+    "window_weak_signal_over_own_C2": {
+      "value": 1.4829505710163666,
+      "se": 0.009480859910700587
+    },
+    "window_weak_log_four": {
+      "value": -0.012380545519877308,
+      "se": 0.00024034836315007832
+    },
+    "window_weak_wick_log_gap": {
+      "value": 0.1849181121842922,
+      "se": 0.003965430557683679
+    },
+    "window_tuned_signal": {
+      "value": 0.23589711511964498,
+      "se": 0.005309071597081635
+    },
+    "window_tuned_signal_over_own_C2": {
+      "value": 1.5270860356779858,
+      "se": 0.011530968341723857
+    },
+    "window_tuned_log_four": {
+      "value": -0.01592532089815002,
+      "se": 0.000378054653755623
+    },
+    "window_tuned_wick_log_gap": {
+      "value": 0.2552949823176154,
+      "se": 0.00600231542756146
+    },
+    "point_bound": {
+      "value": 0.3882085918289246,
+      "se": 0.0473713015213994
+    },
+    "point_weak_C_over_native_C": {
+      "value": 0.7936054620565302,
+      "se": 0.011703187867294712
+    },
+    "point_tuned_C_over_native_C": {
+      "value": 0.9929864644076498,
+      "se": 0.015788544471051786
+    },
+    "point_tuned_minus_bound": {
+      "value": 1.0686374672725383,
+      "se": 0.07278759013066999
+    },
+    "point_weak_minus_bound": {
+      "value": 0.5864385698545401,
+      "se": 0.039832513527949094
+    },
+    "point_native_signal": {
+      "value": 1.637714129654671,
+      "se": 0.02541991071983563
+    },
+    "point_native_signal_over_own_C2": {
+      "value": 1.637714129654671,
+      "se": 0.02541991071983563
+    },
+    "point_native_log_four": {
+      "value": -0.020488962620347533,
+      "se": 0.0008220074667450463
+    },
+    "point_native_wick_log_gap": {
+      "value": 1.7917570912806753,
+      "se": 0.02891445902523649
+    },
+    "point_weak_signal": {
+      "value": 0.974647161683465,
+      "se": 0.03685413222655935
+    },
+    "point_weak_signal_over_own_C2": {
+      "value": 1.5475266114980804,
+      "se": 0.02498539582065067
+    },
+    "point_weak_log_four": {
+      "value": -0.013110098528256264,
+      "se": 0.0005003937981535124
+    },
+    "point_weak_wick_log_gap": {
+      "value": 1.035862764223196,
+      "se": 0.039786238866820554
+    },
+    "point_tuned_signal": {
+      "value": 1.4568460591014631,
+      "se": 0.0573993512131751
+    },
+    "point_tuned_signal_over_own_C2": {
+      "value": 1.4774983560434036,
+      "se": 0.026710164249177295
+    },
+    "point_tuned_log_four": {
+      "value": -0.01622268511016275,
+      "se": 0.0007655290410513076
+    },
+    "point_tuned_wick_log_gap": {
+      "value": 1.5917683168647474,
+      "se": 0.06434494228723427
+    }
+  },
+  "16": {
+    "window_bound": {
+      "value": 0.1411273272128855,
+      "se": 0.010970657972596718
+    },
+    "window_weak_C_over_native_C": {
+      "value": 0.8218228672633707,
+      "se": 0.017107679215629383
+    },
+    "window_tuned_C_over_native_C": {
+      "value": 0.9262369185727706,
+      "se": 0.02190887936648647
+    },
+    "window_tuned_minus_bound": {
+      "value": 0.10238181543837117,
+      "se": 0.016984897574118064
+    },
+    "window_weak_minus_bound": {
+      "value": 0.04582875635733418,
+      "se": 0.008338865426197781
+    },
+    "window_native_signal": {
+      "value": 0.2929481813852891,
+      "se": 0.008347280750560867
+    },
+    "window_native_signal_over_own_C2": {
+      "value": 1.5667671731209627,
+      "se": 0.012508330594769608
+    },
+    "window_native_log_four": {
+      "value": -0.006375589745429671,
+      "se": 0.00022893468958531192
+    },
+    "window_native_wick_log_gap": {
+      "value": 0.30095034946665533,
+      "se": 0.008815739741385149
+    },
+    "window_weak_signal": {
+      "value": 0.18695608357021964,
+      "se": 0.005530533245207849
+    },
+    "window_weak_signal_over_own_C2": {
+      "value": 1.4804604722068748,
+      "se": 0.01764610353174673
+    },
+    "window_weak_log_four": {
+      "value": -0.0042240955212225866,
+      "se": 0.00011569492784093118
+    },
+    "window_weak_wick_log_gap": {
+      "value": 0.19052884736928716,
+      "se": 0.005693654647482835
+    },
+    "window_tuned_signal": {
+      "value": 0.2435091426512567,
+      "se": 0.00848034416864845
+    },
+    "window_tuned_signal_over_own_C2": {
+      "value": 1.518045379188452,
+      "se": 0.008523623665822353
+    },
+    "window_tuned_log_four": {
+      "value": -0.005356498871470173,
+      "se": 0.0001535919150104149
+    },
+    "window_tuned_wick_log_gap": {
+      "value": 0.24929715348968423,
+      "se": 0.008831164049444057
+    },
+    "point_bound": {
+      "value": 0.4601640720344714,
+      "se": 0.08866204724018044
+    },
+    "point_weak_C_over_native_C": {
+      "value": 0.8200291058049857,
+      "se": 0.017577729638768337
+    },
+    "point_tuned_C_over_native_C": {
+      "value": 1.0142295046623282,
+      "se": 0.026109763933248084
+    },
+    "point_tuned_minus_bound": {
+      "value": 1.068641261280802,
+      "se": 0.11793537629164595
+    },
+    "point_weak_minus_bound": {
+      "value": 0.6018807920632299,
+      "se": 0.09139847747643601
+    },
+    "point_native_signal": {
+      "value": 1.6120329065588155,
+      "se": 0.04121800677376374
+    },
+    "point_native_signal_over_own_C2": {
+      "value": 1.6120329065588155,
+      "se": 0.04121800677376374
+    },
+    "point_native_log_four": {
+      "value": -0.006552299118230853,
+      "se": 0.0003573265040807939
+    },
+    "point_native_wick_log_gap": {
+      "value": 1.6554196982318758,
+      "se": 0.04273943212928784
+    },
+    "point_weak_signal": {
+      "value": 1.0620448640977012,
+      "se": 0.08068129733725528
+    },
+    "point_weak_signal_over_own_C2": {
+      "value": 1.57937161480205,
+      "se": 0.0779957399686646
+    },
+    "point_weak_log_four": {
+      "value": -0.004535393433430538,
+      "se": 0.00036599996360212283
+    },
+    "point_weak_wick_log_gap": {
+      "value": 1.0819613676750475,
+      "se": 0.08245861529740366
+    },
+    "point_tuned_signal": {
+      "value": 1.5288053333152734,
+      "se": 0.09094042821830407
+    },
+    "point_tuned_signal_over_own_C2": {
+      "value": 1.4862083892127256,
+      "se": 0.05106538524800256
+    },
+    "point_tuned_log_four": {
+      "value": -0.005952154549234532,
+      "se": 0.00032872522381572765
+    },
+    "point_tuned_wick_log_gap": {
+      "value": 1.5709858364579643,
+      "se": 0.09411349327339784
+    }
+  },
+  "32": {
+    "window_bound": {
+      "value": 0.10127917218881652,
+      "se": 0.015307064806484335
+    },
+    "window_weak_C_over_native_C": {
+      "value": 0.7704873682175652,
+      "se": 0.021510136100387607
+    },
+    "window_tuned_C_over_native_C": {
+      "value": 0.9037543507977173,
+      "se": 0.022032399401267895
+    },
+    "window_tuned_minus_bound": {
+      "value": 0.12399167641573867,
+      "se": 0.019464892234656375
+    },
+    "window_weak_minus_bound": {
+      "value": 0.053939713586429905,
+      "se": 0.009723366771310775
+    },
+    "window_native_signal": {
+      "value": 0.29145851847289245,
+      "se": 0.009690053022379472
+    },
+    "window_native_signal_over_own_C2": {
+      "value": 1.573425556489499,
+      "se": 0.02095867727443351
+    },
+    "window_native_log_four": {
+      "value": -0.0018865857984525555,
+      "se": 8.490315669297316e-05
+    },
+    "window_native_wick_log_gap": {
+      "value": 0.2936598983190485,
+      "se": 0.009839185493942184
+    },
+    "window_weak_signal": {
+      "value": 0.15521888577524642,
+      "se": 0.00802863856936931
+    },
+    "window_weak_signal_over_own_C2": {
+      "value": 1.4115067600165243,
+      "se": 0.02424040716012905
+    },
+    "window_weak_log_four": {
+      "value": -0.0010270717583575552,
+      "se": 5.0366964513967885e-05
+    },
+    "window_weak_wick_log_gap": {
+      "value": 0.15593447043504424,
+      "se": 0.008091697662570141
+    },
+    "window_tuned_signal": {
+      "value": 0.2252708486045552,
+      "se": 0.008512213850124808
+    },
+    "window_tuned_signal_over_own_C2": {
+      "value": 1.4889278038648106,
+      "se": 0.01892354211244394
+    },
+    "window_tuned_log_four": {
+      "value": -0.0014670797831382633,
+      "se": 5.046610661217102e-05
+    },
+    "window_tuned_wick_log_gap": {
+      "value": 0.22667653068752094,
+      "se": 0.008600988566961912
+    },
+    "point_bound": {
+      "value": 0.39475820343494894,
+      "se": 0.1533762574168131
+    },
+    "point_weak_C_over_native_C": {
+      "value": 0.7818260916852342,
+      "se": 0.027711712773642566
+    },
+    "point_tuned_C_over_native_C": {
+      "value": 0.99189732992549,
+      "se": 0.03283070978111726
+    },
+    "point_tuned_minus_bound": {
+      "value": 1.117824826420524,
+      "se": 0.14227555446111975
+    },
+    "point_weak_minus_bound": {
+      "value": 0.4535023714738952,
+      "se": 0.1500401842730044
+    },
+    "point_native_signal": {
+      "value": 1.5784444894183665,
+      "se": 0.10726421192507733
+    },
+    "point_native_signal_over_own_C2": {
+      "value": 1.5784444894183665,
+      "se": 0.10726421192507733
+    },
+    "point_native_log_four": {
+      "value": -0.0018461625712754303,
+      "se": 0.00016878700348247632
+    },
+    "point_native_wick_log_gap": {
+      "value": 1.5900574540628434,
+      "se": 0.10797985989398501
+    },
+    "point_weak_signal": {
+      "value": 0.8482605749088441,
+      "se": 0.1095760602689332
+    },
+    "point_weak_signal_over_own_C2": {
+      "value": 1.3877427356875296,
+      "se": 0.1262743943535275
+    },
+    "point_weak_log_four": {
+      "value": -0.0010078826891402356,
+      "se": 0.00013078253292090515
+    },
+    "point_weak_wick_log_gap": {
+      "value": 0.8521759724050992,
+      "se": 0.11018386537755416
+    },
+    "point_tuned_signal": {
+      "value": 1.5125830298554732,
+      "se": 0.13026049916047833
+    },
+    "point_tuned_signal_over_own_C2": {
+      "value": 1.5373961218834744,
+      "se": 0.10572502850165809
+    },
+    "point_tuned_log_four": {
+      "value": -0.0017619476256583286,
+      "se": 0.00013707032427403394
+    },
+    "point_tuned_wick_log_gap": {
+      "value": 1.5235415800706982,
+      "se": 0.13124395738568592
+    }
+  }
+}
