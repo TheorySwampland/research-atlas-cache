@@ -1,0 +1,13 @@
+{
+  "beta": 0.221654626,
+  "pilot_radii": [4, 8],
+  "geometry": "L=6R free outer box; the outermost grid surface and both central coordinate planes in every direction form a connected separator. Four of the eight chambers contain tetrahedral windows. Six faces of each chamber have three groups by transverse l-infinity distance to the projected window center, with thresholds R/4 and R/2.",
+  "calibration": "At each R match the wired mean squared m^2 to the native interwindow C from independent homogeneous pilot chains. Use only this two-point datum to select the scalar path location. Room simulations with all contact fractions one and with all zero are baselines.",
+  "paths": {
+    "uniform": "all three contact fractions equal lambda in [0,1]",
+    "near_first": "open contact groups in order 0,1,2, one group at a time from zero to one over lambda in [0,3], previous groups stay open",
+    "far_first": "same schedule in order 2,1,0"
+  },
+  "primary": "On independent validation chains compare y=C_soft/C_native with x/sqrt(3), x=m^2/C_native. The monotone return lower normalized by C_native^2 is 3y^2-x^2. Report the plugged-in estimates and uncertainty, and compare R4 with R8.",
+  "scope": "The infinite-scale argument uses infinite-host C and original variance; finite free-box numerical checks use their own native free-box C and V. No finite-size extrapolation to all R."
+}
