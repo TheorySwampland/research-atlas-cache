@@ -122,3 +122,5 @@ The control-plane source is [Amplituhedron #6](https://github.com/ACACIA0047/res
 [Strict split-facet normalization for both rank-four gap types](work/corank-one-strict-split.md).
 
 [Contiguous 1234 facet and normalized fiber residue](work/corank-one-contiguous-facet.md).
+
+[Contiguous corank-one residue in any rank and nonempty strict patches for all positive external data](work/corank-one-contiguous-any-rank.md)
