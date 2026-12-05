@@ -6,6 +6,47 @@ On balanced shells write \(s_L=\log d(L)\sim c_3 L^{2/3}\).
 The central log dimension is \(2s_L+o(s_L)\); the shifted physical
 cutoff has \(\log D(2L)=2^{2/3}s_L+o(s_L)\).
 
+## Alternating magnetic modes in the critical bulk
+
+At the exact critical coupling in the infinite simple cubic model, choose
+a sequence using only the growth of the box susceptibility. On that
+sequence the bulk magnetic two-point function has a nonzero positive
+Yukawa mass measure away from contact. Applying Qiu's two-point rotation
+theorem and line Stieltjes representation fixes the angular geometry
+without assigning a spin dimension. Common positive radial smearing
+changes only the mass measure. On the compact square with diameter one
+and depths 1 and 2, \(\liminf\det K/(K_{11}K_{22})\ge0.09\).
+[Selection and determinant](../work/bulk-magnetic-modes.md#a-common-subsequence-of-the-infinite-critical-lattice)
+
+The four-site selection rule fails quantitatively in wide sections.
+With depths 1 and 4 and diameter 128 the original reflected alternating
+norm differs from \(2\det K\) by at most 5.52% in relative units in the
+limsup. For any fixed \(k\) one can transmit \(\binom{k}{2}\) alternating
+pair modes with normalized least eigenvalue at least \(3/8\) in the
+liminf along the same sequence. The windows and their dimensions are
+specified for each \(k\). The estimate uses switching on the lattice
+before taking a limit. [Wide-section estimate](../work/bulk-magnetic-modes.md#any-prescribed-number-of-depth-modes)
+
+In the ordinary free theory the alternating product of two gradient
+packets sees none of the parity-even scalar sector. At relative depth
+difference \(t\), even after optimizing over the full stress family
+the missed fraction is \(5t^4/12+O(t^6)\). Including the spin-four
+current reduces it to \(21t^8/256+O(t^{10})\). For a scalar with a
+Ward-visible stress tensor, \(C_T\le C_{T,\mathrm{free}}\) and
+\(\epsilon=2\Delta_\sigma-1>0\) near zero, \(n\) radii give a
+relative deficit at least \(c_n[\epsilon\log(1/\epsilon)]^{1+2/n}\)
+on a specified positive aggregate of windows. Neither stress hypothesis
+is established for the lattice spin. [Tensor resolution](../work/plane-bond-projection.md) · [Ward test](../work/widening-mode.md)
+
+A dilute interface calculation preserves the true partition cost of
+ordinary exchange bonds and gives four fixed smooth shapes with
+\(D_R/W_R\ge cR^{-5}/\sqrt{\log(2+R)}\) in the full critical state at
+every sufficiently large scale. It gives an explicit contribution
+from currents crossing the same selected bond. For four suitably placed
+collinear windows the parallel source inequality directly gives the
+stronger all-scale bound \(cR^{-2}\). The scale-independent target
+remains open. [Bulk comparison and quantitative limits](../work/uniform-window-crossing.md)
+
 ## Two magnetic modes in finite Ising transfer
 
 On a free \(2\times2\times2h\) prism two magnetic depth profiles span
@@ -1388,7 +1429,7 @@ its dimensional hypotheses. The adaptive upper bound leaves room
 between \(1.73452704\ldots\) and the target \(2^{2/3}\).
 
 For the scalar four-point function the outstanding physical estimate is
-a positive fixed-window response at the critical lattice point. The
+a strictly positive scale-independent relative deficit for fixed macroscopic windows at the critical lattice point. The
 two-sided nearest-neighbor bond test retains both angular sectors.
 For two separated reflection planes the near-plane source connection
 enters with coefficient one. The spectral sufficient condition is a

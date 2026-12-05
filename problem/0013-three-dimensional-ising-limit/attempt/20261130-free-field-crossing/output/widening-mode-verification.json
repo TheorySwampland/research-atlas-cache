@@ -1,0 +1,38 @@
+{
+  "tensor": {
+    "curl_norm_coefficient": 4,
+    "ward_component_sample": "-sqrt(10)/250"
+  },
+  "free_endpoint": {
+    "wick_through_degree_ten": "6240*u**10 - 960*u**8 + 96*u**6",
+    "projection_through_degree_ten": "4440*u**10 - 960*u**8 + 96*u**6",
+    "relative_leading_loss": "75/4"
+  },
+  "two_radius_free_endpoint": {
+    "radii": [
+      1,
+      2
+    ],
+    "scaled_coefficients": [
+      "4/3",
+      "-1/24"
+    ],
+    "first_relative_loss_degree": 8,
+    "first_relative_loss_coefficient": "69319/8"
+  },
+  "example": {
+    "delta": "13/25",
+    "CTfree_over_CT": "1",
+    "a_over_s": "1/8",
+    "projected_over_wick": {
+      "lower_numerator": 1111178357522284778,
+      "upper_numerator": 1111178357522284779,
+      "denominator": 1000000000000000000
+    },
+    "prescribed_normalized_gap": {
+      "lower_numerator": 4534367467,
+      "upper_numerator": 4534367468,
+      "denominator": 1000000000000000000
+    }
+  }
+}

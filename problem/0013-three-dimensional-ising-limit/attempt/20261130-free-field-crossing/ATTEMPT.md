@@ -13,28 +13,34 @@ orders of normal products and extract the central coefficient as in
 the tensor paper. Use a second construction from binary linear codes
 to impose positivity while preserving the physical output energy.
 
-**Status.** On a \(2\times2\) spatial Ising square, two distinct magnetic
-modes propagate across a layer while their alternating product has no
-state on that layer. The determinant of a magnetic two-point matrix
-alone gives a strict four-positive-window Wick deficit for all finite
-positive couplings on free prisms of at least six layers. On refining
-Euclidean time at fixed spatial square, the normalized lower bound is
-\(1.303915290\times10^{-6}\) for the specified quantum Ising example.
+**Status.** In the infinite cubic Ising model at its critical coupling,
+one sequence of dilations supports any prescribed number of independent
+mirror-odd alternating pair modes. For \(k\) separated depths in the
+specified wide geometry, their \(\binom{k}{2}\)-row reflected Gram has
+normalized least eigenvalue at least \(3/8\) in the liminf. This uses
+two-point rotation and the current switching bound. For the compact
+two-depth square the normalized magnetic determinant is at least 9%
+on the same sequence. No spin dimension enters either bound.
 
-**Conclusion.** The separating-layer test now has an estimate using
-conditional two-point functions in place of a microscopic spin-amplitude
-bound. It certifies a normalized Wick deficit exceeding \(0.00285\)
-on a homogeneous \(3\times3\times8\) slab with four fixed windows.
-A separate determinant test detects an excess of the alternating
-pair norm over its Wick value on a homogeneous \(3\times3\times6\)
-slab. Combining nearest-neighbor bond responses at two depths
-certifies a positive deficit even though each single-depth test
-gives zero.
-For a putative three-dimensional Riesz covariance, explicit positive
-balls give \(2\det K>0.24K_{XX}K_{YY}\) for every
-\(1/2\le\Delta_\sigma\le1\). The critical bulk estimate still needed
-is a quantitative comparison with the reflected alternating pair
-response as both transverse directions widen.
+**Conclusion.** A wide transverse section carries the alternating product
+which disappeared on a four-site slice. With depths 1 and 4 and transverse
+diameter 128, its reflected norm stays within 5.52% of the Wick value
+in the limsup. A local probe sensitive to the compact geometry is the curl
+of the momentum density. In the three-dimensional free scalar two magnetic
+gradients have zero overlap with every parity-even scalar probe. The
+leading relative loss from restricting their tensor channel to the full
+stress family is \(5t^4/12\), where \(t\) is the depth difference divided
+by the depth sum. A constant critical four-window deficit still needs a
+quantitative comparison at a fixed geometry.
+
+The four-site prism, its continuous-time limit and the homogeneous
+\(3\times3\times8\) conditional-pair bound \(D/W>0.00285\) remain
+finite-section calibrations. A separate sparse collection of ordinary
+bonds gives \(D_R/W_R\ge c R^{-5}/\sqrt{\log(2+R)}\) for four fixed
+smooth separated packet shapes at all sufficiently large critical scales.
+For four thick windows near collinear centers, a single-site specialization
+of the parallel four-source estimate gives the stronger \(cR^{-2}\)
+at every sufficiently large scale.
 
 On the generalized-free scalar, twelve positive pair probes resolve the
 two-particle shell at \(2\Delta_\sigma+2\); at the ordinary free endpoint
@@ -384,6 +390,8 @@ adaptive high-entropy complex restrictions.
 ## Reading map
 
 * [Current report and next target](output/report.md).
+* [Magnetic transmission through a wide critical section](work/bulk-magnetic-modes.md) and [comparison with a sparse interface](work/uniform-window-crossing.md).
+* [Resolution by free tensor currents](work/plane-bond-projection.md) and [stress-curl projection in four positive windows](work/widening-mode.md).
 * [Two magnetic modes across a separating layer](work/separator-determinant.md) and [conditional two-point response across a buffer](work/response-without-contact.md).
 * [Four-point spectral multiplicities](work/band-multiplicity.md) and [multi-radius angular cancellation](work/crossing-response-transfer.md).
 * [Deterministic code lower bound under adaptive compression](work/deterministic-compression.md).
@@ -430,7 +438,7 @@ adaptive high-entropy complex restrictions.
 
 ## Reproduction
 
-Run from this attempt directory. The forty-four listed verifiers use the Python
+Run from this attempt directory. The forty-eight listed verifiers use the Python
 standard library and SymPy 1.14.0. The code-rank and separated-plane
 checks also use NumPy 2.3.5, and the latter uses threadpoolctl 3.6.0.
 
@@ -479,6 +487,10 @@ uv run --no-project python script/verify_response_without_contact.py
 uv run --no-project python script/verify_band_multiplicity.py
 uv run --no-project python script/verify_crossing_response_transfer.py
 uv run --no-project python script/verify_deterministic_compression.py
+uv run --no-project python script/verify_bulk_magnetic_modes.py
+uv run --no-project python script/verify_plane_bond_projection.py
+uv run --no-project python script/verify_widening_mode.py
+uv run --no-project python script/verify_uniform_window_crossing.py
 ```
 
 If the dependencies are absent, add `--with sympy==1.14.0 --with numpy==2.3.5 --with threadpoolctl==3.6.0` after `--no-project`.

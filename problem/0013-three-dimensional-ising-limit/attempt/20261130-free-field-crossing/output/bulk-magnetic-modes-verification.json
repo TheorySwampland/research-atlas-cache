@@ -1,0 +1,22 @@
+{
+  "unit_dipole": {
+    "lower_fraction": "9/100",
+    "Bernstein_degree": 1795,
+    "least_coefficient_index": 1766,
+    "least_coefficient_strict_lower": "1/4000",
+    "shell_mass_countercheck": "-1000 log(49/50)",
+    "upper_fraction_for_that_mass": "1/10"
+  },
+  "wide_square": {
+    "depths": [
+      1,
+      4
+    ],
+    "diameter": 128,
+    "relative_chiral_norm_error_cap": "3276800/59383441",
+    "depth_ratio": 289,
+    "normalized_magnetic_off_diagonal_row_sum_cap": "1/2",
+    "normalized_quartic_Gram_error_cap": "1/8",
+    "normalized_physical_Gram_lower": "3/8"
+  }
+}

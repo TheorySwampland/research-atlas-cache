@@ -340,3 +340,19 @@ distance upper bound with a shortened suffix. The additional prefix
 tilt and retained Bell mass concern compression on two arbitrary
 high-entropy product factors.
 [Distance theorem and rate calculation](work/deterministic-compression.md)
+
+## Wide sections and a local stress probe
+
+The critical bulk argument uses Qiu's Theorem A and Stieltjes line
+Lemma 4.2, together with the radial Fourier density in Theorem 4.3.
+The two-sided scale selection, mass-uniform magnetic determinant,
+comparison with the physical alternating norm and many-mode lower bound
+are given in the new note. Absolute fourth-cumulant monotonicity follows
+from Camia–Jiang–Newman with their corrected proof. The continuum
+stress-response calculation uses the normalizations of the earlier Ward
+note. The free-field partial-wave decomposition and quantitative losses
+are computed directly here.
+[Rotation and Stieltjes input](https://arxiv.org/html/2611.35889v1#S4.SS1) ·
+[Switching input](https://arxiv.org/abs/1912.07973) ·
+[Monotonicity erratum](https://arxiv.org/abs/2611.09151) ·
+[Magnetic modes](work/bulk-magnetic-modes.md) · [Sparse interface](work/uniform-window-crossing.md)
