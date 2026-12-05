@@ -14,3 +14,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Spectral criterion for B or D and E](work/spectral-tail-dichotomy.md)
 
 [Exact boundary prediction rank at fixed tangential momentum](work/reflected-boundary-rank.md)
+
+[An actual critical tangent with joint microscopic-plane trace convergence](work/actual-plane-trace.md)
