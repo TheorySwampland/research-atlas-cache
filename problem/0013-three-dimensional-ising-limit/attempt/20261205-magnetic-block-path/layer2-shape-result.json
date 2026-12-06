@@ -1,0 +1,96 @@
+{
+  "size": [
+    {
+      "L": 8,
+      "training": "raw/shape-path/L8-layer2-training.json",
+      "first_stage": {
+        "d": 4.992852506486643,
+        "a": 1.328253479339202,
+        "u": 0.1
+      },
+      "validation": {
+        "joint_support_size": 4383,
+        "max_abs_log_conditional_normalization_error": 4.440892098500626e-16,
+        "max_abs_log_sum_marginal_error_vs_scalar": 5.1514348342607263e-14,
+        "max_abs_fitted_target_error": 1.9306778398231472e-13,
+        "observed_count": 147456,
+        "observed_weighted_mean_D_shift": 0.17738287302799566,
+        "endpoint_abs_error_vs_scalar": {
+          "w2": 4.996003610813204e-16,
+          "F": 0.0,
+          "K": 5.828670879282072e-16
+        }
+      },
+      "scalar_endpoint": {
+        "w2": 0.19443028553344335,
+        "F": 0.04444699670416064,
+        "K": 0.06896241109368831
+      },
+      "shaped_endpoint": {
+        "w2": 0.19443028553344285,
+        "F": 0.04444699670416064,
+        "K": 0.06896241109368773
+      },
+      "pseudocount_per_abs_sum": 64,
+      "at_zero_sum": {
+        "pooled_count": 2486,
+        "support_size": 161,
+        "baseline_mean": 0.8509788471536661,
+        "empirical_mean": 1.1987756436041834,
+        "target_mean": 1.1900466259677782,
+        "fitted_mean": 1.1900466259678077,
+        "gamma": 0.6664686678313956
+      },
+      "gamma_range": [
+        -1.5272232284769416,
+        0.7377240863029328
+      ]
+    },
+    {
+      "L": 16,
+      "training": "raw/shape-path/L16-layer2-training.json",
+      "first_stage": {
+        "d": 4.815133303245855,
+        "a": 1.2577822385739579,
+        "u": 0.1
+      },
+      "validation": {
+        "joint_support_size": 4383,
+        "max_abs_log_conditional_normalization_error": 4.440892098500626e-16,
+        "max_abs_log_sum_marginal_error_vs_scalar": 6.661338147750939e-14,
+        "max_abs_fitted_target_error": 1.981401154260709e-13,
+        "observed_count": 1179648,
+        "observed_weighted_mean_D_shift": 0.2468040088988023,
+        "endpoint_abs_error_vs_scalar": {
+          "w2": 2.1371793224034263e-15,
+          "F": 6.765421556309548e-16,
+          "K": 1.2698175844150228e-15
+        }
+      },
+      "scalar_endpoint": {
+        "w2": 0.1515933101441789,
+        "F": 0.02368334362412677,
+        "K": 0.045258251417280876
+      },
+      "shaped_endpoint": {
+        "w2": 0.15159331014418104,
+        "F": 0.023683343624127447,
+        "K": 0.045258251417282146
+      },
+      "pseudocount_per_abs_sum": 64,
+      "at_zero_sum": {
+        "pooled_count": 31054,
+        "support_size": 161,
+        "baseline_mean": 0.8443383942129011,
+        "empirical_mean": 1.2516885908417594,
+        "target_mean": 1.2508507988055024,
+        "fitted_mean": 1.2508507988053457,
+        "gamma": 0.7782442440466184
+      },
+      "gamma_range": [
+        0.0,
+        5.038643100298941
+      ]
+    }
+  ]
+}
