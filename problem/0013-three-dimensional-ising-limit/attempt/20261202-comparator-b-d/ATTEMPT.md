@@ -80,3 +80,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Averaged pinned-covariance stability](work/pinned-covariance-stability.md). Uniform conditional concentration and native mean influence control one pin, but the absolute error does not close after summing a layer.
 
 [Pinned plaquette has both signs](work/pinned-plaquette-sign-obstruction.md). Explicit free induced nearest-neighbor examples and exact balanced weighted variants separate this sign question from generic ferromagnetism.
+
+[Two compact Coulomb null tests](work/compact-coulomb-wick-null-tests.md). Explicit full-flux expansion and disjoint external magnetic probes give incompatible conditions on the Wick-only compact coefficient.
