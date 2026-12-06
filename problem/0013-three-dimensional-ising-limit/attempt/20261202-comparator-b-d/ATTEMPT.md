@@ -86,3 +86,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Compact Coulomb Hessian correction](work/compact-coulomb-hessian-correction.md). Two sector scalars cannot pass the nulls; one local scalar Hessian repairs the Wick benchmark and has controlled full native mixed response.
 
 [Five-frame compact Yukawa null](work/compact-yukawa-five-frame-null.md). Single-mass repair passes; finite exterior rotations detect every normalized three-coefficient Wick tensor for a genuine mass mixture.
+
+[Split FK survivor merge](work/split-fk-survivor-merge.md). Two independent original-weight subgraph samples lower-bound the retained deletion response; one- and two-attachment decorations explain transparency without a multiport estimate.
