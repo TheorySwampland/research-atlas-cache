@@ -54,3 +54,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact closed-collar Ward data and microscopic rewire obstruction](work/closed-collar-rewire-ward.md)
 
 [Two equal-target Ward tests for the flat magnetic shear](work/flat-shear-identical-ward-test.md)
+
+[Area-optimal cubical collar: the native Wick part vanishes off Coulomb](work/area-optimal-closed-collar.md). Exact closed Ward reference with area-order rewiring; matching the signed connected response remains open.
