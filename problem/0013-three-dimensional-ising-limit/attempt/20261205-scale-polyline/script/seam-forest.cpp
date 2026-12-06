@@ -175,7 +175,35 @@ void verify() {
         last=a[1];
     }
 }
+void measure_forest(const Quotient& g, const std::vector<int>& spin, std::mt19937_64& local,
+                    std::ostream& out) {
+    for(int h : {0,2,4}) {
+        const auto moments=g.evaluate(h);
+        out<<moments[0]<<','<<moments[1]<<',';
+    }
+    auto conditional_spin=spin;
+    double t=0;
+    for(int i=1;i<=16;i++) {
+        t+=g.step(conditional_spin,local);
+        if(i==1 || i==4)out<<t/i<<',';
+    }
+    out<<t/16<<'\n';
 }
+void measure_reveal(Quotient g, std::vector<int> spin, std::mt19937_64& reveal_rng,
+                    std::mt19937_64& local, std::ostream& out, int final_stage=128) {
+    int previous=0;
+    for(int stage : {8,32,128,512}) {
+        if(stage>final_stage)break;
+        auto next=g.reveal(spin,stage-previous,reveal_rng);
+        g=std::move(next.first);
+        spin=std::move(next.second);
+        previous=stage;
+        out<<stage<<',';
+        measure_forest(g,spin,local,out);
+    }
+}
+}
+#ifndef SEAM_FOREST_LIBRARY
 int main(int argc,char** argv){
     try{
         verify();if(argc==2 && std::string(argv[1])=="--verify")return 0;
@@ -198,13 +226,7 @@ int main(int argc,char** argv){
             chain.sweep(nullptr,[&](const auto& parts,const auto& seam,double s2,double s4,const auto& initial){
                 Quotient g(parts,seam,s2,s4,unit);
                 auto outer=initial;
-                auto measure=[&](){
-                    for(int h:{0,2,4}){auto a=g.evaluate(h);out<<a[0]<<','<<a[1]<<',';}
-                    auto spin=outer;double t=0;
-                    for(int i=1;i<=16;i++){t+=g.step(spin,local);if(i==1||i==4)out<<t/i<<',';}
-                    out<<t/16<<'\n';
-                };
-                if(!adaptive){measure();return;}
+                if(!adaptive){measure_forest(g,outer,local,out);return;}
                 if(versus){
                     const auto original=g;
                     for(int arm=0;arm<3;arm++){
@@ -214,17 +236,13 @@ int main(int argc,char** argv){
                             auto next=g.reveal(outer,n,reveal_rng,arm==0);
                             g=std::move(next.first);outer=std::move(next.second);
                         }
-                        out<<arm<<',';measure();
+                        out<<arm<<',';measure_forest(g,outer,local,out);
                     }
                     return;
                 }
-                int previous=0;
-                for(int stage:{8,32,128}){
-                    auto next=g.reveal(outer,stage-previous,reveal_rng);
-                    g=std::move(next.first);outer=std::move(next.second);previous=stage;
-                    out<<stage<<',';measure();
-                }
+                measure_reveal(std::move(g),std::move(outer),reveal_rng,local,out);
             });
         }
     }catch(const std::exception& e){std::cerr<<e.what()<<'\n';return 1;}
 }
+#endif

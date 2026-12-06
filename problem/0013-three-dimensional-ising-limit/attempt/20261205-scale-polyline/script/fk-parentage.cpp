@@ -61,7 +61,18 @@ public:
         parts_.reserve(2 * seam_.size());
     }
 
+    // Conditional FK bonds are fresh draws given these parent Ising spins.
+    void observe_spins(const std::uint8_t* signs, const Observer& observe) {
+        std::copy_n(signs, volume_, spin_.begin());
+        update(nullptr,observe,true);
+    }
+
     void sweep(std::ostream* output = nullptr, const Observer& observe = {}) {
+        update(output,observe,false);
+    }
+
+private:
+    void update(std::ostream* output, const Observer& observe, bool observation_only) {
         std::fill(tree_.begin(), tree_.end(), -1);
         for (int x = 0; x < side_; ++x) {
             const bool along_x = x + 1 != half_ && x + 1 != side_;
@@ -110,6 +121,10 @@ public:
             for (const auto part : parts_) initial_signs.push_back(spin_[part.root] ? 1 : -1);
             observe(parts_, seam_parts_, interior_second, interior_fourth, initial_signs);
         }
+        if (observation_only) {
+            clear_report();
+            return;
+        }
         if (join_seam_) {
             for (std::size_t j = 0; j < seam_.size(); ++j) {
                 const auto [a, b] = seam_[j];
@@ -133,9 +148,13 @@ public:
             }
         }
         if (output && join_seam_) write(*output, ranked, variance_sample, prospective);
+        clear_report();
+        for (int i = 0; i < volume_; ++i) spin_[i] = next_color_[root(i)];
+    }
+
+    void clear_report() {
         for (const auto part : parts_) part_index_[part.root] = -1;
         parts_.clear();
-        for (int i = 0; i < volume_; ++i) spin_[i] = next_color_[root(i)];
     }
 
 private:

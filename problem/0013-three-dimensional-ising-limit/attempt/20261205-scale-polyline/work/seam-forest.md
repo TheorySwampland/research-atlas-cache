@@ -50,8 +50,49 @@
 
 重读原有的自由 \(128^3\) 记录，从 32 对接触继续到 128 对，森林条件四阶平均增加 \(0.1155\pm0.0157\)，新增方差费用的上界估为 \(0.0471\pm0.0045\)，这一段净增量的下界估计为 \(0.0684\pm0.0135\)。从 8 对到 32 对，同一读数为 \(0.0541\pm0.0429\)。这些批次在同一个父块接缝内。若要对全程给出统一正下界，起始子块报告的费用和无界尺度上的增量仍须另证。[配对增量与各尺寸](../output/seam-forest-increment.json)
 
+### 与最大原簇的关系
+
+记 \(e_s=E[k_{Q_s}-k_s]\) 为第 \(s\) 阶段用可算森林替代真实条件图所损失的四阶。式 (1) 给 \(B_s=d_I-e_s\)，故净增量 \(B_t-B_s=e_s-e_t\) 正是收回的损失。终点 \(B_t\) 还包含开始查询时的余额，数值上须同时报告。
+
+这个增量可接到旧路线的最大簇问题。设 \(a_C=|C|/U\) 为原盒完整 FK 簇的质量，\(a_1=\max_C a_C\)，\(T=\sum_C a_C^2\)。查询完其余接缝键后，各簇有独立符号，故 \(E k_{Q_s}=2E\sum_C a_C^4-3E\operatorname{Var}(T\mid\mathcal A_s)\)。由 \(k_s\ge0\)、\(e_t\ge0\) 与 \(E T^2\le E Y^4\le3\)，
+\[
+ B_t-B_s\le 2E\sum_C a_C^4\le 2\sqrt{3E a_1^4}.
+\]
+若选出的无界尺度上增量始终至少为 \(\delta>0\)，则同一列上 \(E a_1^4\ge\delta^2/12\)。这个必要条件刻画了固定增益对原簇几何的要求。
+
+### 利用同一报告的两段条件更新
+
+取同一真实条件图上前四步的平均 \(A\) 和后十二步的平均 \(C\)。它们都可用原记录的 `t4` 和 `t16` 算出。给定报告，FK 边的平衡更新先抽自旋、再抽边，转移算子可写为条件期望与其伴随的乘积。其谱非负，所以同一簇平方和在不同步的协方差非负，\(\operatorname{Cov}(A,C\mid\mathcal A_t)\ge0\)。由全协方差公式，\(\operatorname{Var}(v_t)\le\operatorname{Cov}(A,C)\)。同理，\(E(v_t-v_s)^2\le\operatorname{Cov}(A-g_s,C-g_s)\)。[Swendsen–Wang 算子的表示，引理 4](https://arxiv.org/pdf/1201.5793)
+
+抽样时，用两条不同原链的均值乘积估计协方差中的均值乘积，以免把同一链的时间相关性计入这一项。所有阶段共用前三批 `t16` 的平均值作二点单位，整链删除时重新估计单位。原有 \(128^3\) 数据按此法给 \(32\to128\) 净增量下界 \(0.0771\pm0.0143\)，查完 128 对的绝对下界为 \(0.1739\pm0.0307\)。下文并列给出原先的方差估计和这项协方差检验。[原尺寸复算](../output/seam-forest-128-lag.json)
+
+还能给同一段增量取另一侧的界。令 \(H=g_t-g_s\)，则 \(E(v_t-v_s)^2=\operatorname{Var}(v_t-g_s)-\operatorname{Var}(v_s-g_s)\)。用 \(H\) 预测第一项，用较早阶段的平均值 \(\bar T_s\) 估计第二项，可得
+\[
+ E(v_t-v_s)^2\ge\max\{0,\ 2\operatorname{Cov}(\bar T_t-g_s,H)-\operatorname{Var}(H)-\operatorname{Var}(\bar T_s-g_s)\}.
+\]
+这给出净增量的上界。另有一个不涉及森林近似质量的零值核验，\(\operatorname{Cov}(\bar T_t-\bar T_s,g_s)=0\)，因为两个条件读数给定较早报告的均值均为 \(v_s\)。对同一批构形，直接由两个终点作差所得的估计与按增量结算的估计可能有不同的抽样误差。比较二者时，按同一条原链同时删除所有阶段。
+
+## 在边长 256 的最后一道接缝扩大预算
+
+边长由 128 加倍时，三个内部切面的总面积成为原来的四倍。在 \(256^3\) 的自由盒上考察两种预算。都先按真实接触和当前两簇质量选 8 对，再在实际生成的条件图上加查 24 对、96 对。第一种到此停止，第二种在同一份报告上再查 384 对，达到 512 对。增加第四批的决定在取得第一批正式结果前作出。两个终点共用原盒的磁化单位，可在同一份报告上直接相减。
+
+每链先预热 1024 步，再每八步取一份，共 64 份。四条链只跑到 128 对，另四条链同时记录 128、512 对。后一组按新增方差单算得到净增量下界估计 \(+0.124\pm0.062\)，直接从两个终点的下界估计作差为 \(-0.049\pm0.062\)。为核验这个分歧，固定全部规则，用八条新链同步复测两个终点。各组各有半数全正起步、半数随机起步。下表的 ± 为删除整条链得到的一倍标准误。
+
+| 样本 | 查到 128 对的绝对下界估计 | 查到 512 对的绝对下界估计 | 两个下界估计的配对差 | 单算新增方差的净增量下界估计 |
+| --- | ---: | ---: | ---: | ---: |
+| 扩大预算首批，4 链 | \(0.181\pm0.074\) | \(0.132\pm0.041\) | \(-0.049\pm0.062\) | \(+0.124\pm0.062\) |
+| 独立复测，8 链 | \(0.085\pm0.076\) | \(0.259\pm0.059\) | \(+0.174\pm0.033\) | \(+0.175\pm0.072\) |
+| 有两个终点的全部 12 链 | \(0.119\pm0.056\) | \(0.220\pm0.045\) | \(+0.101\pm0.044\) | \(+0.158\pm0.051\) |
+
+12 链中，从 128 对到 512 对，条件四阶增益为 \(0.204\pm0.060\)，新增方差费用的上界估为 \(0.045\pm0.009\)。按同一报告前四步与后十二步的协方差计算，512 对终点的绝对下界估为 \(0.219\pm0.043\)。把每条链按时间均分，常规绝对下界估计为 \(0.230,0.224\)。独立复测中，上述鞅协方差（真值为零）估为 \(0.0035\pm0.0107\)。所有 16 条链均有 \(32\to128\) 的读数，净增量的下界估计为 \(0.043\pm0.021\)。[独立复测](../output/seam-forest-256-confirm.json) · [两档预算的配对数据](../output/seam-forest-256-area-pooled.json) · [全部链的共同阶段](../output/seam-forest-256-all.json)
+
+同口径的 \(128^3\) 自由盒查 128 对给绝对下界估计 \(0.162\pm0.028\)。这次测到按接缝面积增配预算在 \(256^3\) 的收益。每份报告都是同一父盒最后一次接合的整盒读数。要推到原场非高斯，仍需在无界好尺度上证明绝对下界高于同一个正数。[原尺寸](../output/seam-forest-128-lag.json) · [本机用时与复现](metal-fk-pilot.md#在边长-256-上测接缝四阶)
+
 ~~~sh
 python3 script/seam-forest-increment.py
+python3 script/seam-forest-increment.py --side 256 --chains output/raw/metal-seam/confirm-256-?-64.csv --output output/seam-forest-256-confirm.json
+python3 script/seam-forest-increment.py --side 256 --chains output/raw/metal-seam/{area,confirm}-256-?-64.csv --output output/seam-forest-256-area-pooled.json
+python3 script/seam-forest-increment.py --side 256 --chains output/raw/metal-seam/{reveal,area,confirm}-256-?-64.csv --output output/seam-forest-256-all.json
 uv run script/seam-forest.py --output output/seam-forest.json
 uv run script/seam-forest.py --reveal --output output/seam-forest-reveal.json
 uv run script/seam-forest.py --versus --sides 128 --kept 512 --output output/seam-forest-versus.json
