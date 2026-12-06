@@ -101,9 +101,9 @@ def write_archive(path, records, meta):
 def comparable(meta):
     # Samples saved before the reorganization name the coupling source under 20261205-periodic-block-flow/.
     source = meta["coupling_source"]
-    for prefix in ("20261205-periodic-block-flow/", "output/"):
-        if source.startswith(prefix):
-            return {**meta, "coupling_source": source[len(prefix):]}
+    legacy = "20261205-periodic-block-flow/"
+    if source.startswith(legacy):
+        return {**meta, "coupling_source": "output/" + source[len(legacy):]}
     return meta
 
 
