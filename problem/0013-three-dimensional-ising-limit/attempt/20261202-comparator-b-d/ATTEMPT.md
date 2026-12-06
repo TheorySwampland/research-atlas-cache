@@ -74,3 +74,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Native plaquette sign test](work/reflected-plaquette-conditional-variance.md). After linear plane subtraction the signed connected response is conditional covariance variance up to explicit nonlinear prediction error.
 
 [Reflected plaquette variance ceiling](work/reflected-plaquette-variance-ceiling.md). A single bounded-weight layer cannot pay the sub-Coulomb signal from conditional variance alone; strict magnetic buffers leave a signed boundary response.
+
+[Four buffered probes and the pinned covariance](work/four-buffered-pinned-covariance.md). Reflection removes both conditional means; the signed test reduces to one native pinned covariance plus a controlled correction.
