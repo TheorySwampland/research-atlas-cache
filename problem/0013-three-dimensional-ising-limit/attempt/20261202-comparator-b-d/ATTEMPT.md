@@ -90,3 +90,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Split FK survivor merge](work/split-fk-survivor-merge.md). Two independent original-weight subgraph samples lower-bound the retained deletion response; one- and two-attachment decorations explain transparency without a multiport estimate.
 
 [Two-crossing upper budget for genuine deletion records](work/two-crossing-deletion-budget.md)
+
+[Exact checkerboard transport of the original metric score](work/checkerboard-metric-score.md)
