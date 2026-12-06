@@ -82,3 +82,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Pinned plaquette has both signs](work/pinned-plaquette-sign-obstruction.md). Explicit free induced nearest-neighbor examples and exact balanced weighted variants separate this sign question from generic ferromagnetism.
 
 [Two compact Coulomb null tests](work/compact-coulomb-wick-null-tests.md). Explicit full-flux expansion and disjoint external magnetic probes give incompatible conditions on the Wick-only compact coefficient.
+
+[Compact Coulomb Hessian correction](work/compact-coulomb-hessian-correction.md). Two sector scalars cannot pass the nulls; one local scalar Hessian repairs the Wick benchmark and has controlled full native mixed response.
