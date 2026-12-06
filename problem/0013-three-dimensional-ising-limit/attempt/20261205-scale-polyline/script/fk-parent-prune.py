@@ -31,7 +31,8 @@ REPLICAS = 4
 
 def metadata(side, replica):
     burn, kept = SIZES[side]
-    seed = int.from_bytes(sha256(f"{FORMAT}/{side}/{replica}".encode()).digest()[:8], "big")
+    seed_format = FORMAT.replace("-deep-pair/", "-deep/")
+    seed = int.from_bytes(sha256(f"{seed_format}/{side}/{replica}".encode()).digest()[:8], "big")
     return {"L": side, "replica": replica, "burn": burn, "kept": kept, "seed": seed}
 
 
@@ -75,6 +76,8 @@ def load(sample):
             start = 2 + 6 * i + 3 * level
             available, selected, opened = edges[:, start:start + 3].T
             limit=(np.ceil(available*budget/100)+parents-1 if ARMS[1].startswith("P") else parents*budget)
+            if ARMS[1]=="P90last2" and i==0 and level==0 and sample["L"]>32:
+                limit=available
             if (np.any(selected > available) or np.any(selected > limit)
                     or np.any(opened > edges[:, level])):
                 raise ValueError(f"invalid seam audit in {raw_path(sample)}")
@@ -100,6 +103,27 @@ def sign_average(ranks, variances, unit, model):
     return truncated, completed, error, residual
 
 
+def gaussian_contraction_limit(variance):
+    """Largest raw negative fourth cumulant at this variance below N(0,1) in convex order."""
+    if variance <= 2/math.pi:
+        return 2*variance**2
+    if variance >= 1:
+        return 0.
+    lo,hi=0.,12.
+    for _ in range(55):
+        a=(lo+hi)/2
+        phi=math.exp(-a*a/2)/math.sqrt(2*math.pi)
+        tail=math.erfc(a/math.sqrt(2))/2
+        b=phi/tail
+        v=1-2*(a*phi+tail-tail*b*b)
+        if v<variance:
+            lo=a
+        else:
+            hi=a
+    m4=3-2*((a**3+3*a)*phi+3*tail-tail*b**4)
+    return 3*variance**2-m4
+
+
 def estimate(group, model):
     edges, variances, ranks = (np.concatenate(items) for items in zip(*group))
     unit = math.sqrt(variances[:, 0].mean())
@@ -107,10 +131,22 @@ def estimate(group, model):
     truncated, completed, error, residual = sign_average(ranks, variances, unit, model)
     result = {"native_sd": unit, "gaussian_absolute": gaussian}
     for arm, label in enumerate(ARMS):
+        v=variances[:,arm].mean()/unit**2
+        # Conditional on the edited FK partition its signs are independent.
+        # Every omitted rank is bounded by the smallest retained rank.
+        top_fourth=2*np.mean(np.sum((ranks[:,arm,:]/unit)**4,axis=1))
+        edited_lower=top_fourth-3*np.var(variances[:,arm]/unit**2)
+        omitted_fourth=2*np.mean((ranks[:,arm,-1]/unit)**2*residual[:,arm])
+        benchmark_shift=gaussian-math.sqrt(2/math.pi*(v+model["SMOOTH"]**2))
         values = {
-            "variance_fraction": variances[:, arm].mean() / unit**2,
-            "native_k4_lower_from_edited_masses": 2*np.mean(np.sum((ranks[:,arm,:]/unit)**4,axis=1))
-                -3*np.var(variances[:,0]/unit**2),
+            "variance_fraction": v,
+            "native_k4_lower_from_edited_masses": top_fourth-3*np.var(variances[:,0]/unit**2),
+            "edited_k4_lower_native_units": edited_lower,
+            "edited_k4_upper_native_units": edited_lower+omitted_fourth,
+            "edited_k4_lower_own_units": edited_lower/v**2,
+            "edited_k4_upper_own_units": (edited_lower+omitted_fourth)/v**2,
+            "gaussian_benchmark_shift": benchmark_shift,
+            "absolute_gap_vs_edited_variance": (completed[:,arm]-error[:,arm]).mean()-gaussian+benchmark_shift,
             "mean_largest_mass_in_native_units": ranks[:, arm, 0].mean() / unit,
             "mean_largest_mass_ratio_to_paired_native": np.mean(ranks[:, arm, 0] / ranks[:, 0, 0]),
             "tail_variance_in_native_units": residual[:, arm].mean(),
@@ -121,6 +157,12 @@ def estimate(group, model):
             "wrapped_absolute_loss_against_native": (completed[:, 0] - completed[:, arm]).mean(),
         }
         if arm:
+            native=result["native"]
+            values["paired_own_k4_lower_difference"]=edited_lower/v**2-native["edited_k4_lower_own_units"]
+            values["paired_shape_gap_difference"]=values["absolute_gap_vs_edited_variance"]-native["absolute_gap_vs_edited_variance"]
+            limit=gaussian_contraction_limit(v)
+            values["gaussian_contraction_k4_limit"]=limit
+            values["edited_k4_margin_above_gaussian_contraction"]=edited_lower-limit
             for level, name in enumerate(LEVELS):
                 start = 2 + 6 * (arm - 1) + 3 * level
                 available, selected, opened = edges[:, start:start + 3].T
@@ -144,26 +186,51 @@ def panel(side, model):
         for arm in ARMS
     }
     split = [estimate(subgroup, model) for subgroup in (group[:2], group[2:])]
-    return {
+    result = {
         "L": side, "n": sum(sample["kept"] for sample in samples), "chains": samples,
         "native_sd": central["native_sd"], "gaussian_absolute": central["gaussian_absolute"],
         "arms": arms,
         "two_chain_wrapped_absolute_gaps": [
             {arm: float(entry[arm]["wrapped_absolute_gaussian_gap"]) for arm in ARMS} for entry in split],
     }
+    if ARMS[1]=="P90last2":
+        measure="wrapped_absolute_gaussian_gap_lower"
+        def extra_loss(x):
+            return x["P90last2"][measure]-x["P90"][measure]
+        result["loss_from_adding_fine_pruning"]={
+            "mean":extra_loss(central),
+            "chain_se":float(jackknife*np.std([extra_loss(x) for x in leave_one_out]))}
+    if side==256:
+        # A short pilot warrants checking time windows independently of the
+        # split into independent chain replicas. Re-estimate the spin unit
+        # in each half to keep both measurements comparable.
+        time_halves=[]
+        for split_index in range(2):
+            half_group=[tuple(np.array_split(a,2)[split_index] for a in chain) for chain in group]
+            half=estimate(half_group,model)
+            time_halves.append({
+                "native_sd":half["native_sd"],
+                "P90_convex_gap_lower":half["P90"]["wrapped_absolute_gaussian_gap_lower"],
+                "P90_paired_loss":half["P90"]["wrapped_absolute_loss_against_native"]})
+        result["time_half_diagnostics"]=time_halves
+        result["native_variance_by_chain"]=[float(np.mean(chain[1][:,0])) for chain in group]
+    return result
 
 
 def main():
     global ARMS,BUDGETS,RAW,FORMAT,SIZES
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--sides", type=int, nargs="+", choices=SIZES, default=list(SIZES))
+    parser.add_argument("--sides", type=int, nargs="+", choices=[*SIZES, 256], default=list(SIZES))
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--summarize-only", action="store_true")
     parser.add_argument("--fraction",action="store_true")
     parser.add_argument("--confirm",action="store_true",help="longer independent fixed-fraction check")
     parser.add_argument("--deep",action="store_true",help="start at fixed side 8, compare 75 and 90 percent per parent")
+    parser.add_argument("--matched-depth", action="store_true", help="compare 90 percent only at the last two joins to 90 percent at every join")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
+    if 256 in args.sides and not (args.fraction and args.deep):
+        parser.error("side 256 is available for --fraction --deep")
     if args.fraction:
         ARMS=("native","P50","P75")
         BUDGETS=(50,75)
@@ -179,8 +246,15 @@ def main():
         if args.confirm or not args.fraction:
             parser.error("--deep requires --fraction and has its own ensemble")
         ARMS=("native","P75","P90");BUDGETS=(75,90)
+        SIZES={**SIZES,256:(384,96)}
         RAW=OUTPUT/"raw"/"fk-parent-fraction-deep"
         FORMAT="fk-parent-fraction-deep/1"
+    if args.matched_depth:
+        if not args.deep:
+            parser.error("--matched-depth requires --fraction --deep")
+        ARMS=("native","P90last2","P90");BUDGETS=(90,90)
+        RAW=OUTPUT/"raw"/"fk-parent-fraction-deep-pair"
+        FORMAT="fk-parent-fraction-deep-pair/1"
     if args.output is None:
         args.output=OUTPUT/(FORMAT.split("/")[0]+"-result.json")
     if not args.summarize_only:
@@ -192,6 +266,7 @@ def main():
                             HERE / "fk-parent-prune.cpp", "-o", binary], check=True)
             with ThreadPoolExecutor(args.workers) as pool:
                 mode="--deep-fraction" if args.deep else ("--fraction" if args.fraction else "")
+                if args.matched_depth: mode="--matched-depth"
                 list(pool.map(lambda sample: collect(binary, sample,mode), samples))
     model = runpy.run_path(str(HERE / "cluster-absolute.py"))
     result = {
@@ -210,6 +285,9 @@ def main():
                     "pointwise bounded by absolute value.",
         "panels": [panel(side, model) for side in args.sides],
     }
+    if args.matched_depth:
+        result["arm_rules"] = {"P90last2":"leave finer joins uncut; keep 90% at the last two joins",
+                               "P90":"keep 90% at every join"}
     args.output.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n")
 
 

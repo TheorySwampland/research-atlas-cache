@@ -99,10 +99,10 @@ struct Audit {
 
 class Chain {
 public:
-    Chain(int side, std::uint64_t seed, bool fractional=false, bool deep=false)
+    Chain(int side, std::uint64_t seed, bool fractional=false, bool deep=false, bool depth_match=false)
         : side_(side), area_(side * side), volume_(side * area_), leaf_(deep ? 8 : side / 4),
           rng_(seed), spin_(volume_), next_color_(volume_), internal_step_(side),
-          native_(volume_), edited_{Forest(volume_), Forest(volume_)}, fractional_(fractional), deep_(deep) {
+          native_(volume_), edited_{Forest(volume_), Forest(volume_)}, fractional_(fractional), deep_(deep), depth_match_(depth_match) {
         for (auto& sign : spin_) sign = static_cast<std::uint8_t>(rng_() >> 63);
         for (int i = 0; i < side_; ++i) internal_step_[i] = ((i + 1) % leaf_) != 0;
         for(int w=2*leaf_;w<=side_;w*=2){
@@ -130,7 +130,9 @@ public:
             contact_weight_[j] = std::tanh(beta * j);
     }
 
-    void sweep(std::ostream* out = nullptr,bool audit_only=false) {
+    using WindowObserver = std::function<void(Forest&,Forest&)>;
+    void sweep(std::ostream* out = nullptr,bool audit_only=false,const WindowObserver& windows={}) {
+        const bool measure=out || static_cast<bool>(windows);
         native_.reset();
         for (int x = 0; x < side_; ++x) {
             for (int y = 0; y < side_; ++y) {
@@ -146,15 +148,16 @@ public:
 
         std::array<int, 2> native_open{};
         std::array<Counters, budgets.size()> counters;
-        if (out)
+        if (measure)
             for (auto& forest : edited_) forest = native_;
         Audit audit(out && audit_only ? volume_ : 0);
         if(!audit.leaf.empty())
             for(int i=0;i<volume_;i++) audit.leaf[i]=native_.root(i);
         for (std::size_t jlevel=0;jlevel<layers_.size();++jlevel) for(const auto& edges:layers_[jlevel]) {
             const int level = jlevel+1==layers_.size();
-            if (out) {
-                const auto first = rank_pairs(edited_.front(), edges, jlevel==0 ? 1 : 0);
+            leave_first_arm_uncut_=depth_match_ && jlevel+2<layers_.size();
+            if (measure) {
+                const auto first = rank_pairs(edited_.front(), edges, jlevel==0 && !leave_first_arm_uncut_ ? 1 : 0);
                 if (jlevel==0) {
                     // The two arms have the same input leaf components at this parent.
                     join_group(edges, first, first, level, counters, native_open,audit);
@@ -176,6 +179,7 @@ public:
             }
         }
 
+        if(windows)windows(native_,edited_[1]);
         if(out && audit_only) {
             for(int j=0;j<2;j++){
                 std::vector<int> full(volume_),modified(volume_);
@@ -218,7 +222,7 @@ private:
     std::vector<std::uint8_t> spin_, next_color_, internal_step_;
     Forest native_;
     std::array<Forest, budgets.size()> edited_;
-    bool fractional_,deep_;
+    bool fractional_,deep_,depth_match_,leave_first_arm_uncut_=false;
     std::vector<std::vector<std::vector<Bond>>> layers_;
     std::vector<double> contact_weight_;
 
@@ -236,7 +240,8 @@ private:
     }
 
     int budget_for(int available,int arm) const {
-        const int percent=deep_ ? (arm==0 ? 75 : 90) : fractions[arm];
+        if (depth_match_ && leave_first_arm_uncut_ && arm==0) return available;
+        const int percent=deep_ ? (arm==0 && !depth_match_ ? 75 : 90) : fractions[arm];
         return fractional_ ? (available*percent+99)/100 : std::min(available,budgets[arm]);
     }
 
@@ -316,21 +321,24 @@ private:
 
 }  // namespace
 
+#ifndef FK_PARENT_PRUNE_LIBRARY
 int main(int argc, char** argv) {
     try {
         const bool audit=argc==7 && std::string(argv[6])=="--audit-fraction";
-        const bool deep=argc==7 && std::string(argv[6])=="--deep-fraction";
+        const bool depth_match=argc==7 && std::string(argv[6])=="--matched-depth";
+        const bool deep=depth_match || (argc==7 && std::string(argv[6])=="--deep-fraction");
         const bool fractional=audit || deep || (argc==7 && std::string(argv[6])=="--fraction");
         if (argc != 6 && !fractional) throw std::invalid_argument("expected side seed burn kept csv [--fraction]");
         const int side = std::stoi(argv[1]);
         const auto seed = std::stoull(argv[2]);
         const int burn = std::stoi(argv[3]), kept = std::stoi(argv[4]);
-        if (side < 4 || side > 128 || side % 4 || burn < 0 || kept <= 0)
+        if (side < 4 || side > (deep ? 256 : 128) || side % 4 || burn < 0 || kept <= 0)
             throw std::invalid_argument("invalid sample parameters");
         if(deep && (side<32 || (side&(side-1))))throw std::invalid_argument("deep mode requires dyadic side at least 32");
         std::ofstream out(argv[5]);
         out.exceptions(std::ios::failbit | std::ios::badbit);
-        const std::array<std::string,2> arms=deep ? std::array<std::string,2>{"P75","P90"} :
+        const std::array<std::string,2> arms=depth_match ? std::array<std::string,2>{"P90last2","P90"} :
+            deep ? std::array<std::string,2>{"P75","P90"} :
             (fractional ? std::array<std::string,2>{"P50","P75"} : std::array<std::string,2>{"B128","B1024"});
         if(audit){
             for(int j=0;j<2;j++)for(std::string key:{"full2","mod2","dirty","outer_full2","outer_mod2","lower_max","root_max","max_product","nonterminal","no_degree_two","discarded"}){
@@ -350,7 +358,7 @@ int main(int argc, char** argv) {
         }
         out << '\n';
         const auto start = std::chrono::steady_clock::now();
-        Chain chain(side, seed,fractional,deep);
+        Chain chain(side, seed,fractional,deep,depth_match);
         for (int i = 0; i < burn; ++i) chain.sweep();
         for (int i = 0; i < kept; ++i) {
             chain.sweep(&out,audit);
@@ -364,3 +372,4 @@ int main(int argc, char** argv) {
         return 1;
     }
 }
+#endif
