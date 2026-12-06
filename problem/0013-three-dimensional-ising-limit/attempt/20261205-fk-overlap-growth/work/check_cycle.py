@@ -3,6 +3,7 @@
 from collections import Counter
 from fractions import Fraction
 from itertools import product
+from math import prod
 
 
 VERTICES = range(6)
@@ -73,8 +74,97 @@ def exact_overlap(rows, column):
     return first
 
 
+def check_native_join(rows):
+    # Removing the seam leaves two independent three-site paths. Within each
+    # internal report, normalization of the native weights gives the seam law.
+    count = 1 << len(INTERNAL)
+    groups = [rows[mask::count] for mask in range(count)]
+    base = [sum(row[1] for row in group) for group in groups]
+    native = [sum(row[4] for row in group) for group in groups]
+    report_z = [n / w for n, w in zip(native, base)]
+    mean_z = sum(native) / sum(base)
+    for x, y in product(VERTICES, repeat=2):
+        connected = [
+            sum(row[4] for row in group if row[0][x] == row[0][y])
+            / Fraction(native[mask])
+            for mask, group in enumerate(groups)
+        ]
+        for mask, group in enumerate(groups):
+            for edge, (u, v) in enumerate(INTERNAL):
+                if mask & (1 << edge):
+                    continue
+                # Every edge of a child path joins distinct old components.
+                returned = joined = newly_joined = 0
+                for labels, _, _, _, weight, _ in group:
+                    same = labels[x] == labels[y]
+                    back = labels[u] == labels[v]
+                    returned += weight * back
+                    joined += weight * (same and back)
+                    if not same and {labels[x], labels[y]} == {labels[u], labels[v]}:
+                        newly_joined += weight
+                rho = Fraction(returned, native[mask])
+                after = mask | (1 << edge)
+                assert report_z[after] == report_z[mask] * (1 + rho)
+                cov = Fraction(joined, native[mask]) - connected[mask] * rho
+                gain = (cov + Fraction(newly_joined, native[mask])) / (1 + rho)
+                assert cov >= 0 and connected[after] - connected[mask] == gain
+
+        # Reveal the internal edges in a fixed order and compare both ways of
+        # evaluating the change in connectivity caused by reweighting reports.
+        gain_sum = Fraction(0)
+        for i in range(len(INTERNAL)):
+            bit = 1 << i
+            for history in range(bit):
+                closed = list(range(history, count, 2 * bit))
+                opened = list(range(history + bit, count, 2 * bit))
+                old_mass = sum(base[m] for m in closed)
+                new_mass = sum(base[m] for m in opened)
+
+                def increment(values):
+                    high = sum(base[m] * values[m] for m in opened) / new_mass
+                    low = sum(base[m] * values[m] for m in closed) / old_mass
+                    return high - low
+
+                dk, dz = increment(connected), increment(report_z)
+                assert dk >= 0 and dz >= 0
+                gain_sum += old_mass * new_mass / (old_mass + new_mass) * dk * dz
+        exact = sum(w * k for w, k in zip(native, connected)) / sum(native)
+        independent = sum(w * k for w, k in zip(base, connected)) / sum(base)
+        assert exact - independent == gain_sum / (sum(base) * mean_z)
+
+
+def check_mirror_face(spins, full_z):
+    # A two-site window in each of the reflected three-site rows.
+    half = [(s, 2 ** ((s[0] == s[1]) + (s[1] == s[2])))
+            for s in product((-1, 1), repeat=3)]
+    half_z = sum(weight for _, weight in half)
+    even = {}
+    odd = {}
+    for mask in range(8):
+        sites = [u for u in range(3) if mask & (1 << u)]
+        if len(sites) % 2 == 0:
+            score = sum(w * prod(s[u] for u in sites) for s, w in half)
+            even[mask] = Fraction(score, half_z)
+        else:
+            score = sum(w * (s[0] + s[1]) * prod(s[u] for u in sites) for s, w in half)
+            odd[mask] = Fraction(score, 2 * half_z)
+    denominator = sum(T**m.bit_count() * h**2 for m, h in even.items())
+    numerator = sum(T**m.bit_count() * j**2 for m, j in odd.items())
+    direct = Fraction(sum(w * (s[0] + s[1]) * (s[3] + s[4]) for s, w in spins),
+                      4 * full_z)
+    assert numerator / denominator == direct
+    for u in range(3):
+        value = Fraction(0)
+        for mask, h in even.items():
+            changed = mask ^ (1 << u)
+            probability = T**mask.bit_count() * h**2 / denominator
+            value += probability * T**(changed.bit_count() - mask.bit_count()) * (odd[changed] / h)**2
+        assert value == direct
+
+
 def main():
     rows = [weights(mask) for mask in range(1 << len(EDGES))]
+    check_native_join(rows)
     nonmonotone = False
     for mask, row in enumerate(rows):
         for i in range(len(EDGES)):
@@ -99,6 +189,7 @@ def main():
     spins = [(s, 2 ** sum(s[x] == s[y] for x, y in EDGES))
              for s in product((-1, 1), repeat=len(VERTICES))]
     z = sum(w for _, w in spins)
+    check_mirror_face(spins, z)
     spin_sum = sum(
         Fraction(sum(w * s[x] * s[y] for s, w in spins), z) ** 2
         for x in VERTICES for y in VERTICES
