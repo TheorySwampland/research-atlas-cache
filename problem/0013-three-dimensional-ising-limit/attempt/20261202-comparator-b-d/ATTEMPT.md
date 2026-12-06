@@ -84,3 +84,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Two compact Coulomb null tests](work/compact-coulomb-wick-null-tests.md). Explicit full-flux expansion and disjoint external magnetic probes give incompatible conditions on the Wick-only compact coefficient.
 
 [Compact Coulomb Hessian correction](work/compact-coulomb-hessian-correction.md). Two sector scalars cannot pass the nulls; one local scalar Hessian repairs the Wick benchmark and has controlled full native mixed response.
+
+[Five-frame compact Yukawa null](work/compact-yukawa-five-frame-null.md). Single-mass repair passes; finite exterior rotations detect every normalized three-coefficient Wick tensor for a genuine mass mixture.
