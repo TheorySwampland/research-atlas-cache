@@ -97,3 +97,28 @@ uv run script/seam-forest.py --output output/seam-forest.json
 uv run script/seam-forest.py --reveal --output output/seam-forest-reveal.json
 uv run script/seam-forest.py --versus --sides 128 --kept 512 --output output/seam-forest-versus.json
 ~~~
+
+## 把接缝键留在森林里能收回多少四点
+
+固定已经取得的子块和接缝报告 \(\mathcal A\)。令 \(Q\) 为报告给出的真实条件图，\(H\subseteq Q\) 为两枢纽森林。在 \(H\) 上补回一条原有耦合 \(e=xy\)，强度取原值 \(J\)。选键只用这份报告。原窗随每次收缩把权重相加，始终沿用原盒的单位。此处补键是把耦合项保留在配分函数里，两端符号和该键开闭都继续求和。
+
+对四个非负窗 \(X_i\)，记 \(G_{ij}=\langle X_iX_j\rangle_H\)，\(K_H=-\kappa_{4,H}(X_1,X_2,X_3,X_4)\)，\(\Delta\) 表示补键后的增量。则
+\[
+ \Delta K \ge
+ \Delta G_{12}\Delta G_{34}+\Delta G_{13}\Delta G_{24}+\Delta G_{14}\Delta G_{23}.
+\]
+特别地，取四个窗都等于归一整盒磁化 \(Y\)，就有 \(\Delta k\ge 3(\Delta v)^2\)。这笔收益直接加到式 (1) 的下界上，因为决定原条件方差 \(v_Q\) 的报告相同。对四个不同的窗，取报告平均后原来扣除的是三个配对的 \(\operatorname{Cov}(G^Q_{ij},G^Q_{kl})\)，这些协方差也保持原值。
+
+证明。写 \(B=\sigma_x\sigma_y\)、\(c=\langle B\rangle_H\)、\(t=\tanh J\)、\(a=t/(1+tc)\)。增键后相对于 \(H\) 的权重是 \((1+tB)/(1+tc)\)，所以每个矩 \(\langle f\rangle\) 的增量恰为 \(a\operatorname{Cov}_H(f,B)\)。把它代入 \(K=\sum_{ij|kl}G_{ij}G_{kl}-\langle X_1X_2X_3X_4\rangle\)。关于 \(a\) 的一次项恰为 \(a\,\partial_{J_e}K|_{J_e=0}\)，因为 \(a'(0)=1\)。铁磁零场的负连通四点对任一键强单调，按非负窗权求和后该导数仍非负。余下的二次项就是上式的三个乘积。各个 \(\Delta G_{ij}\) 也由二点单调性非负。[Camia、Jiang 与 Newman，勘误中的定理 1](https://arxiv.org/html/2611.09151v1)
+
+这给出能针对原窗选的键。以普通树为例，\(P_{uv}\) 表示同一树上两站之间的路径，\(t(A)=\prod_{b\in A}\tanh J_b\)。树上边自旋乘积独立，故同树站对 \(u,v\) 对弦 \(xy\) 的响应是
+\[
+ \operatorname{Cov}_H(\sigma_u\sigma_v,\sigma_x\sigma_y)
+ =t(P_{uv}\mathbin{\triangle}P_{xy})
+    \big[1-t(P_{uv}\cap P_{xy})^2\big].
+\]
+若路径没有共边，该站对给零。用窗权对 \(u,v\) 求和即可找到同一条弦同时帮助哪两对窗。对含两枢纽的图，直接在整个条件图 \(H\) 上求矩，再用上述增键式。
+
+允许补回的键数可随边长增长。去掉两枢纽后，只选同树弦且其树路径两两不共边。给定两枢纽的符号，余图的块是桥和单环。沿块树把带原窗源的权重消元，每个环用两态传递矩阵，保留到四阶，再按配分权重合并枢纽符号。固定四个窗时，每份选定图的矩计算量正比于其点边数。逐键计算增益时取当步更新后的 \(\Delta G_{ij}\)，逐步下界可以相加。
+
+这个推导量出了删环时确实丢掉的一部分四点。要推出无界尺度的正下界，还要在原子块的联合分布下估计补环后的四阶均值，并支付原有的报告间涨落。即使每步增益都是正的，许多很小的二点增量平方后相加也可能趋零。[前层删键的回传与三个尺寸](seam-grid-flow.md#接到已经测过的末层两枢纽)
