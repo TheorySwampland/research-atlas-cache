@@ -1,0 +1,333 @@
+{
+  "format": "native-octant-sign/1",
+  "beta": 0.221654626,
+  "block": "top octants in u=(physical+L/4) mod L, even corners 000,011,101,110",
+  "conditional_integration": "exact eight-spin sum at L4; exact four-slice tensor transfer at L8",
+  "radial_predictor": "conditional expectation of the square of the actual mean over the four even blocks",
+  "radial_bound": "freeze separate slopes from training; retain the signed predictor covariance and use Cauchy only on residuals",
+  "uncertainty": "delete one replica in each independent training, holdout, or native-audit stratum; variances add",
+  "size": [
+    {
+      "L": 4,
+      "draws": {
+        "condition": {
+          "replicas": 16,
+          "burn": 1024,
+          "kept": 16384,
+          "stride": 2
+        },
+        "audit": {
+          "replicas": 12,
+          "burn": 1024,
+          "kept": 32768,
+          "stride": 2
+        }
+      },
+      "training_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "holdout_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "conditional_log_four_body_max_abs": 2.6645352591003757e-15,
+      "exact_L4_K_audit": 0.1393441054,
+      "estimate": {
+        "A_over_V_squared": {
+          "value": 0.23243760420871887,
+          "se": 0.0020559492258481887
+        },
+        "signed_cost_over_V_squared": {
+          "value": 0.09225747450004038,
+          "se": 0.002851009449643892
+        },
+        "cauchy_cost_over_V_squared": {
+          "value": 1.1738574524894012,
+          "se": 0.0018493973144821112
+        },
+        "cauchy_lower_over_V_squared": {
+          "value": -0.9414198482806824,
+          "se": 0.0034337688538726816
+        },
+        "radial_corrected_cost_over_V_squared": {
+          "value": 1.1738535863911617,
+          "se": 0.0018464878638748163
+        },
+        "radial_corrected_lower_over_V_squared": {
+          "value": -0.9414159821824428,
+          "se": 0.003430328969778178
+        },
+        "signed_reconstruction_over_V_squared": {
+          "value": 0.1401801297086785,
+          "se": 0.0014076905418739535
+        },
+        "conditional_C": {
+          "value": 0.2934134288215648,
+          "se": 0.0007902234297271952
+        },
+        "conditional_F": {
+          "value": 0.11809264492681637,
+          "se": 0.0011121125433961542
+        },
+        "audit_C": {
+          "value": 0.2919862535264784,
+          "se": 0.0012219217160532008
+        },
+        "audit_F": {
+          "value": 0.1181182861328125,
+          "se": 0.0016621895949943805
+        },
+        "audit_V": {
+          "value": 1.0,
+          "se": 0.0
+        },
+        "audit_K": {
+          "value": 0.13764963061247426,
+          "se": 0.0014452787307394186
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.13764963061247426,
+          "se": 0.0014452787307394186
+        },
+        "conditional_minus_audit_K_over_V_squared": {
+          "value": 0.0025304990962042306,
+          "se": 0.0020175290013303726
+        },
+        "signed_cost_01|23_over_V_squared": {
+          "value": 0.030894893183150293,
+          "se": 0.0010749121692549852
+        },
+        "signed_cost_02|13_over_V_squared": {
+          "value": 0.031088598415672575,
+          "se": 0.0008684050423172685
+        },
+        "signed_cost_03|12_over_V_squared": {
+          "value": 0.030273982901217508,
+          "se": 0.0011527216615811703
+        },
+        "cauchy_cost_01|23_over_V_squared": {
+          "value": 0.3915623139539445,
+          "se": 0.0008401184978745616
+        },
+        "cauchy_cost_02|13_over_V_squared": {
+          "value": 0.39158294372256075,
+          "se": 0.0008455145435392569
+        },
+        "cauchy_cost_03|12_over_V_squared": {
+          "value": 0.39071219481289593,
+          "se": 0.0005709435672780183
+        },
+        "radial_corrected_cost_01|23_over_V_squared": {
+          "value": 0.3915600541527856,
+          "se": 0.0008389635745532064
+        },
+        "radial_corrected_cost_02|13_over_V_squared": {
+          "value": 0.3915824421226458,
+          "se": 0.0008446412408866538
+        },
+        "radial_corrected_cost_03|12_over_V_squared": {
+          "value": 0.39071109011573024,
+          "se": 0.0005710790010527833
+        },
+        "radial_training_slope_01": {
+          "value": 1.0782692908401694,
+          "se": 0.00613142126320157
+        },
+        "radial_training_slope_02": {
+          "value": 1.073263809723606,
+          "se": 0.007218817324674933
+        },
+        "radial_training_slope_03": {
+          "value": 1.0756821749115688,
+          "se": 0.00668588090761635
+        },
+        "radial_training_slope_12": {
+          "value": 1.0752090715225266,
+          "se": 0.004358384700455194
+        },
+        "radial_training_slope_13": {
+          "value": 1.0727948863245453,
+          "se": 0.005909231565453103
+        },
+        "radial_training_slope_23": {
+          "value": 1.078198140425799,
+          "se": 0.005953368404229307
+        }
+      }
+    },
+    {
+      "L": 8,
+      "draws": {
+        "condition": {
+          "replicas": 16,
+          "burn": 1536,
+          "kept": 128,
+          "stride": 32
+        },
+        "audit": {
+          "replicas": 12,
+          "burn": 1024,
+          "kept": 8192,
+          "stride": 1
+        }
+      },
+      "training_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "holdout_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "conditional_log_four_body_max_abs": 1.7763568394002505e-14,
+      "exact_L4_K_audit": null,
+      "estimate": {
+        "A_over_V_squared": {
+          "value": 0.5369373201634926,
+          "se": 0.0756226378501516
+        },
+        "signed_cost_over_V_squared": {
+          "value": 0.2081592349385112,
+          "se": 0.09294588505931949
+        },
+        "cauchy_cost_over_V_squared": {
+          "value": 2.102667216488014,
+          "se": 0.04805254401308702
+        },
+        "cauchy_lower_over_V_squared": {
+          "value": -1.5657298963245212,
+          "se": 0.07941827280454576
+        },
+        "radial_corrected_cost_over_V_squared": {
+          "value": 2.1027216286019708,
+          "se": 0.04740180011261018
+        },
+        "radial_corrected_lower_over_V_squared": {
+          "value": -1.565784308438478,
+          "se": 0.07954940899435431
+        },
+        "signed_reconstruction_over_V_squared": {
+          "value": 0.3287780852249815,
+          "se": 0.036702095025709085
+        },
+        "conditional_C": {
+          "value": 0.16114441354261722,
+          "se": 0.005878376675020832
+        },
+        "conditional_F": {
+          "value": 0.035053667934097345,
+          "se": 0.00490644958014086
+        },
+        "audit_C": {
+          "value": 0.15455501805323238,
+          "se": 0.0008083308436673502
+        },
+        "audit_F": {
+          "value": 0.033540755819190804,
+          "se": 0.0006361507545444526
+        },
+        "audit_V": {
+          "value": 0.3603519423934792,
+          "se": 0.0006406194178812615
+        },
+        "audit_K": {
+          "value": 0.038121004997114155,
+          "se": 0.0004583060347277545
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.2935692794191232,
+          "se": 0.003318373565600212
+        },
+        "conditional_minus_audit_K_over_V_squared": {
+          "value": 0.035208805805858265,
+          "se": 0.03685709834106562
+        },
+        "signed_cost_01|23_over_V_squared": {
+          "value": 0.08061134550401818,
+          "se": 0.034268628842162925
+        },
+        "signed_cost_02|13_over_V_squared": {
+          "value": 0.06264373609243709,
+          "se": 0.03294091196637571
+        },
+        "signed_cost_03|12_over_V_squared": {
+          "value": 0.06490415334205593,
+          "se": 0.03091651939269518
+        },
+        "cauchy_cost_01|23_over_V_squared": {
+          "value": 0.7071450268593028,
+          "se": 0.022112125443535427
+        },
+        "cauchy_cost_02|13_over_V_squared": {
+          "value": 0.6948762296818451,
+          "se": 0.014123765537950141
+        },
+        "cauchy_cost_03|12_over_V_squared": {
+          "value": 0.7006459599468658,
+          "se": 0.014899483229397287
+        },
+        "radial_corrected_cost_01|23_over_V_squared": {
+          "value": 0.7071671283684764,
+          "se": 0.022083355606644716
+        },
+        "radial_corrected_cost_02|13_over_V_squared": {
+          "value": 0.6949044769333848,
+          "se": 0.013570895313800579
+        },
+        "radial_corrected_cost_03|12_over_V_squared": {
+          "value": 0.7006500233001095,
+          "se": 0.014899297801689344
+        },
+        "radial_training_slope_01": {
+          "value": 0.9854367467459895,
+          "se": 0.057885487987546336
+        },
+        "radial_training_slope_02": {
+          "value": 1.1174718587877852,
+          "se": 0.05097735615386704
+        },
+        "radial_training_slope_03": {
+          "value": 0.9949571295094192,
+          "se": 0.05293560094423387
+        },
+        "radial_training_slope_12": {
+          "value": 1.0068952209143862,
+          "se": 0.07027854532251768
+        },
+        "radial_training_slope_13": {
+          "value": 1.041109113959373,
+          "se": 0.050960563914250356
+        },
+        "radial_training_slope_23": {
+          "value": 1.0358806525796878,
+          "se": 0.06503275262515229
+        }
+      }
+    }
+  ]
+}

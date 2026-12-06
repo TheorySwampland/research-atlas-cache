@@ -1,0 +1,1270 @@
+{
+  "format": "native-octant-sign-lower/1",
+  "identity": "A - half of the sum of pair variances + sum over partitions [Cov(D,h)-Var(h)/2]",
+  "periodic_pooling": "pool all six pair means; D and every predictor are antisymmetric and centered by symmetry",
+  "free_centering": "retain all six pair means and center each opposite-edge difference and its predictors separately",
+  "triangle_parallel": "exact pair correlation of the graph of the two adjacent triangles sharing the queried edge",
+  "training": "fit all frozen coefficients on replicas 00\u201307; compute lower endpoints on independent replicas 08\u201315",
+  "uncertainty": "stratified delete-one-chain jackknife with predictor refit; illustrative one-sided t7 multiplier",
+  "case": [
+    {
+      "boundary": "periodic",
+      "L": 4,
+      "draws": {
+        "predict": {
+          "replicas": 16,
+          "burn": 1024,
+          "kept": 16384,
+          "stride": 2
+        },
+        "audit-pairs": {
+          "replicas": 12,
+          "burn": 1024,
+          "kept": 32768,
+          "stride": 2
+        }
+      },
+      "training_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "holdout_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "baseline": {
+        "A_over_V_squared": {
+          "value": 0.23243760420871887,
+          "se": 0.0020559492258481887
+        },
+        "half_pair_variance_over_V_squared": {
+          "value": 1.1738630684600175,
+          "se": 0.0018510980974730052
+        },
+        "signed_reconstruction_over_V_squared": {
+          "value": 0.14018167571166606,
+          "se": 0.0014064825141530937
+        },
+        "cauchy_lower_over_V_squared": {
+          "value": -0.9414250649281866,
+          "se": 0.0034368601735312696
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.1376496306124696,
+          "se": 0.001445278730739939
+        },
+        "audit_V": {
+          "value": 1.0,
+          "se": 0.0
+        },
+        "conditional_minus_audit_K_over_V_squared": {
+          "value": 0.002532045099196467,
+          "se": 0.002016686309803202
+        }
+      },
+      "predictors": {
+        "zero_predictor": {
+          "value": -0.9414254642512987,
+          "se": 0.00343693693906466,
+          "approximate_one_sided_95": -0.9479384597508262,
+          "reward": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "difference_R2": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "training_weights": {}
+        },
+        "block_sign": {
+          "value": -0.0799001187155517,
+          "se": 0.0016822559414461469,
+          "approximate_one_sided_95": -0.08308799372459214,
+          "reward": {
+            "value": 0.861525345535747,
+            "se": 0.004350937342957619
+          },
+          "difference_R2": {
+            "value": 0.7965233528000352,
+            "se": 0.0010299051053418464
+          },
+          "training_weights": {
+            "block_sign": 0.6470130399752488
+          }
+        },
+        "face_sign": {
+          "value": 0.010103338900632752,
+          "se": 0.0012586636912836847,
+          "approximate_one_sided_95": 0.00771817120565017,
+          "reward": {
+            "value": 0.9515288031519314,
+            "se": 0.004269249439370197
+          },
+          "difference_R2": {
+            "value": 0.8797360594203588,
+            "se": 0.0005157581694844668
+          },
+          "training_weights": {
+            "face_sign": 0.9810838313443271
+          }
+        },
+        "direct_bond": {
+          "value": 0.049791815924983496,
+          "se": 0.0012093153095287992,
+          "approximate_one_sided_95": 0.04750016341342642,
+          "reward": {
+            "value": 0.9912172801762822,
+            "se": 0.004244014810460692
+          },
+          "difference_R2": {
+            "value": 0.9164300452105324,
+            "se": 0.00019101032896717636
+          },
+          "training_weights": {
+            "direct_bond": 1.3257338708205795
+          }
+        },
+        "triangle_average": {
+          "value": 0.11961944799393631,
+          "se": 0.0013728374666852653,
+          "approximate_one_sided_95": 0.11701792099456773,
+          "reward": {
+            "value": 1.061044912245235,
+            "se": 0.004398402637769664
+          },
+          "difference_R2": {
+            "value": 0.9809891901061039,
+            "se": 4.3422900739582604e-05
+          },
+          "training_weights": {
+            "triangle_average": 1.1512451112485422
+          }
+        },
+        "two_triangle_parallel": {
+          "value": 0.13740367905300932,
+          "se": 0.0014068787485959015,
+          "approximate_one_sided_95": 0.13473764382442008,
+          "reward": {
+            "value": 1.078829143304308,
+            "se": 0.004436316938064877
+          },
+          "difference_R2": {
+            "value": 0.9974316028842611,
+            "se": 1.062905585248253e-05
+          },
+          "training_weights": {
+            "two_triangle_parallel": 1.0279776140317234
+          }
+        },
+        "two_triangle_plus_length_three": {
+          "value": 0.13831963189119767,
+          "se": 0.0014056785777672662,
+          "approximate_one_sided_95": 0.1356558709863287,
+          "reward": {
+            "value": 1.0797450961424964,
+            "se": 0.004435540542576633
+          },
+          "difference_R2": {
+            "value": 0.9982784471813686,
+            "se": 7.721540769071359e-06
+          },
+          "training_weights": {
+            "two_triangle_plus_length_three": 0.9729637935100719
+          }
+        },
+        "stage1_signs": {
+          "value": 0.026149081625397197,
+          "se": 0.00137573265092717,
+          "approximate_one_sided_95": 0.02354206825189021,
+          "reward": {
+            "value": 0.9675745458766959,
+            "se": 0.0043223363936992715
+          },
+          "difference_R2": {
+            "value": 0.8945711526181664,
+            "se": 0.0004760165589927463
+          },
+          "training_weights": {
+            "block_sign": 0.19243326604360828,
+            "face_sign": 0.7337618383007581
+          }
+        },
+        "stage2_add_direct_bond": {
+          "value": 0.08383161837954689,
+          "se": 0.0013347011515986433,
+          "approximate_one_sided_95": 0.08130235969726746,
+          "reward": {
+            "value": 1.0252570826308456,
+            "se": 0.004342324482911684
+          },
+          "difference_R2": {
+            "value": 0.9479015483070535,
+            "se": 0.0001655584999036934
+          },
+          "training_weights": {
+            "block_sign": 0.1983270017263086,
+            "face_sign": 0.10468277249887743,
+            "direct_bond": 0.8830389163330251
+          }
+        },
+        "stage3_add_triangles": {
+          "value": 0.13893656407953991,
+          "se": 0.0014080055916655997,
+          "approximate_one_sided_95": 0.1362683934833336,
+          "reward": {
+            "value": 1.0803620283308386,
+            "se": 0.004439397797832115
+          },
+          "difference_R2": {
+            "value": 0.998848831903832,
+            "se": 7.131657122676705e-06
+          },
+          "training_weights": {
+            "block_sign": 0.007405525984252431,
+            "face_sign": -0.01127369624108879,
+            "direct_bond": -0.07611344132633731,
+            "triangle_average": -0.259937369318956,
+            "two_triangle_parallel": 1.312990259342623
+          }
+        },
+        "stage3_with_length_three": {
+          "value": 0.13988344998566538,
+          "se": 0.0014062095234965296,
+          "approximate_one_sided_95": 0.13721868293863945,
+          "reward": {
+            "value": 1.081308914236964,
+            "se": 0.004437860246153813
+          },
+          "difference_R2": {
+            "value": 0.9997242753722968,
+            "se": 1.6128626673284462e-06
+          },
+          "training_weights": {
+            "block_sign": -0.0013039553661079594,
+            "face_sign": 0.00737682367244631,
+            "direct_bond": 0.0743043419000197,
+            "triangle_average": -0.14363190784055074,
+            "two_triangle_parallel": 0.4977093139410333,
+            "two_triangle_plus_length_three": 0.5680371092815929
+          }
+        }
+      }
+    },
+    {
+      "boundary": "periodic",
+      "L": 8,
+      "draws": {
+        "predict": {
+          "replicas": 16,
+          "burn": 1536,
+          "kept": 128,
+          "stride": 32
+        },
+        "audit-pairs": {
+          "replicas": 12,
+          "burn": 1024,
+          "kept": 8192,
+          "stride": 1
+        }
+      },
+      "training_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "holdout_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "baseline": {
+        "A_over_V_squared": {
+          "value": 0.5369373201634926,
+          "se": 0.0756226378501516
+        },
+        "half_pair_variance_over_V_squared": {
+          "value": 2.1058236378028807,
+          "se": 0.047372518452621255
+        },
+        "signed_reconstruction_over_V_squared": {
+          "value": 0.329978712369961,
+          "se": 0.037259378573157864
+        },
+        "cauchy_lower_over_V_squared": {
+          "value": -1.5647650486787796,
+          "se": 0.07919106456496355
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.29356927941912214,
+          "se": 0.0033183735655997054
+        },
+        "audit_V": {
+          "value": 0.3603519423934792,
+          "se": 0.0006406194178812615
+        },
+        "conditional_minus_audit_K_over_V_squared": {
+          "value": 0.03640943295083887,
+          "se": 0.0374120921074206
+        }
+      },
+      "predictors": {
+        "zero_predictor": {
+          "value": -1.5688863176393881,
+          "se": 0.07967436321326878,
+          "approximate_one_sided_95": -1.7198692359285324,
+          "reward": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "difference_R2": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "training_weights": {}
+        },
+        "block_sign": {
+          "value": -0.267605889612025,
+          "se": 0.03586410840942848,
+          "approximate_one_sided_95": -0.335568375047892,
+          "reward": {
+            "value": 1.301280428027363,
+            "se": 0.10269053511626894
+          },
+          "difference_R2": {
+            "value": 0.6852937978540559,
+            "se": 0.024426428359011862
+          },
+          "training_weights": {
+            "block_sign": 0.777139263926792
+          }
+        },
+        "face_sign": {
+          "value": -0.0532815438497489,
+          "se": 0.026732309131824037,
+          "approximate_one_sided_95": -0.10393926965455544,
+          "reward": {
+            "value": 1.5156047737896392,
+            "se": 0.10070716032424591
+          },
+          "difference_R2": {
+            "value": 0.7981635081152538,
+            "se": 0.019532924614640932
+          },
+          "training_weights": {
+            "face_sign": 1.0763062482889318
+          }
+        },
+        "direct_bond": {
+          "value": 0.11904089034755992,
+          "se": 0.028002281743298378,
+          "approximate_one_sided_95": 0.0659765664440095,
+          "reward": {
+            "value": 1.687927207986948,
+            "se": 0.09971181316891081
+          },
+          "difference_R2": {
+            "value": 0.8889137360008347,
+            "se": 0.004744660613305134
+          },
+          "training_weights": {
+            "direct_bond": 1.0911735306412809
+          }
+        },
+        "triangle_average": {
+          "value": 0.2840360759075329,
+          "se": 0.034690246533702715,
+          "approximate_one_sided_95": 0.21829805872616626,
+          "reward": {
+            "value": 1.852922393546921,
+            "se": 0.10504025284686117
+          },
+          "difference_R2": {
+            "value": 0.9758052121997305,
+            "se": 0.001559972773638262
+          },
+          "training_weights": {
+            "triangle_average": 1.0514212706048613
+          }
+        },
+        "two_triangle_parallel": {
+          "value": 0.32233583427722623,
+          "se": 0.037159070152041576,
+          "approximate_one_sided_95": 0.2519193963391074,
+          "reward": {
+            "value": 1.8912221519166144,
+            "se": 0.10676119645806759
+          },
+          "difference_R2": {
+            "value": 0.995975028255327,
+            "se": 0.0005537907057565901
+          },
+          "training_weights": {
+            "two_triangle_parallel": 1.0060714485869027
+          }
+        },
+        "two_triangle_plus_length_three": {
+          "value": 0.3255272824358037,
+          "se": 0.03713211031608675,
+          "approximate_one_sided_95": 0.2551619333868193,
+          "reward": {
+            "value": 1.8944136000751919,
+            "se": 0.10636560806322588
+          },
+          "difference_R2": {
+            "value": 0.9976557417911183,
+            "se": 0.00022331601902227162
+          },
+          "training_weights": {
+            "two_triangle_plus_length_three": 0.9902664999059354
+          }
+        },
+        "stage1_signs": {
+          "value": -0.029520716913961558,
+          "se": 0.029306468185691898,
+          "approximate_one_sided_95": -0.0850564741258477,
+          "reward": {
+            "value": 1.5393656007254266,
+            "se": 0.10286877154402034
+          },
+          "difference_R2": {
+            "value": 0.8106766812793677,
+            "se": 0.019872816743047052
+          },
+          "training_weights": {
+            "block_sign": 0.26644330448760706,
+            "face_sign": 0.7820387793028556
+          }
+        },
+        "stage2_add_direct_bond": {
+          "value": 0.15009385240652595,
+          "se": 0.027928179844283797,
+          "approximate_one_sided_95": 0.09716995160160816,
+          "reward": {
+            "value": 1.718980170045914,
+            "se": 0.10070002578667787
+          },
+          "difference_R2": {
+            "value": 0.9052671690085577,
+            "se": 0.006164781767088775
+          },
+          "training_weights": {
+            "block_sign": 0.15865472256524318,
+            "face_sign": 0.12576717800530968,
+            "direct_bond": 0.8240300630669253
+          }
+        },
+        "stage3_add_triangles": {
+          "value": 0.3231729585147503,
+          "se": 0.037280885580632875,
+          "approximate_one_sided_95": 0.252525680339451,
+          "reward": {
+            "value": 1.8920592761541384,
+            "se": 0.1068189120137847
+          },
+          "difference_R2": {
+            "value": 0.996415883305209,
+            "se": 0.0005349720589177721
+          },
+          "training_weights": {
+            "block_sign": 0.002757443727044011,
+            "face_sign": 0.0033378304506682804,
+            "direct_bond": 0.005963372313562296,
+            "triangle_average": -0.16705615606011734,
+            "two_triangle_parallel": 1.1534989418584631
+          }
+        },
+        "stage3_with_length_three": {
+          "value": 0.3285202795231768,
+          "se": 0.03728740731633116,
+          "approximate_one_sided_95": 0.25786064265872927,
+          "reward": {
+            "value": 1.8974065971625649,
+            "se": 0.10654092394351838
+          },
+          "difference_R2": {
+            "value": 0.9992319449651577,
+            "se": 0.0001161705682484455
+          },
+          "training_weights": {
+            "block_sign": -0.0002952042097608125,
+            "face_sign": -0.0014286085332216824,
+            "direct_bond": -0.010321106798221185,
+            "triangle_average": 0.13577276457305115,
+            "two_triangle_parallel": 0.22072802611192133,
+            "two_triangle_plus_length_three": 0.6591354794596719
+          }
+        }
+      }
+    },
+    {
+      "boundary": "free",
+      "L": 4,
+      "draws": {
+        "predict": {
+          "replicas": 16,
+          "burn": 1024,
+          "kept": 16384,
+          "stride": 2
+        },
+        "audit-pairs": {
+          "replicas": 12,
+          "burn": 1024,
+          "kept": 32768,
+          "stride": 2
+        }
+      },
+      "training_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "holdout_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "baseline": {
+        "A_over_V_squared": {
+          "value": 0.0026797757032991486,
+          "se": 0.0001894720062944911
+        },
+        "half_pair_variance_over_V_squared": {
+          "value": 0.13457992396743115,
+          "se": 0.00027716051515044014
+        },
+        "signed_reconstruction_over_V_squared": {
+          "value": 0.0006084214345004947,
+          "se": 0.00020711161063452987
+        },
+        "cauchy_lower_over_V_squared": {
+          "value": -0.1318968249240439,
+          "se": 0.000384856607884504
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.0025366551449729335,
+          "se": 0.0012965255714265217
+        },
+        "audit_V": {
+          "value": 1.0,
+          "se": 0.0
+        },
+        "conditional_minus_audit_K_over_V_squared": {
+          "value": -0.0019282337104724388,
+          "se": 0.001312963737740878
+        }
+      },
+      "predictors": {
+        "zero_predictor": {
+          "value": -0.13190014826413202,
+          "se": 0.00038484008453229935,
+          "approximate_one_sided_95": -0.13262942022432073,
+          "reward": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "difference_R2": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "training_weights": {}
+        },
+        "block_sign": {
+          "value": -0.10020720409046982,
+          "se": 0.00024421121596989576,
+          "approximate_one_sided_95": -0.10066998434473277,
+          "reward": {
+            "value": 0.031692944173662196,
+            "se": 0.00032523307242089797
+          },
+          "difference_R2": {
+            "value": 0.2391765622837998,
+            "se": 0.0017390319932188718
+          },
+          "training_weights": {
+            "block_sign": 0.12639288645643942
+          }
+        },
+        "face_sign": {
+          "value": -0.08730900839716518,
+          "se": 0.00016025433637093935,
+          "approximate_one_sided_95": -0.08761269036458812,
+          "reward": {
+            "value": 0.04459113986696684,
+            "se": 0.0003965028253782057
+          },
+          "difference_R2": {
+            "value": 0.3365151398764742,
+            "se": 0.0017226010755382786
+          },
+          "training_weights": {
+            "face_sign": 0.2698521928068213
+          }
+        },
+        "direct_bond": {
+          "value": -0.006223561707574432,
+          "se": 0.0001876360592988895,
+          "approximate_one_sided_95": -0.006579132039945828,
+          "reward": {
+            "value": 0.12567658655655758,
+            "se": 0.0005137979253924325
+          },
+          "difference_R2": {
+            "value": 0.9484411977458287,
+            "se": 8.967982258538011e-05
+          },
+          "training_weights": {
+            "direct_bond": 1.1645749212646659
+          }
+        },
+        "triangle_average": {
+          "value": -0.0012299615185780988,
+          "se": 0.00020230385193085814,
+          "approximate_one_sided_95": -0.001613327317987075,
+          "reward": {
+            "value": 0.13067018674555392,
+            "se": 0.0005334621965844562
+          },
+          "difference_R2": {
+            "value": 0.986126308983188,
+            "se": 2.640482840662671e-05
+          },
+          "training_weights": {
+            "triangle_average": 1.0978500265351687
+          }
+        },
+        "two_triangle_parallel": {
+          "value": 0.00043538374733176344,
+          "se": 0.0002067163892271164,
+          "approximate_one_sided_95": 4.3656189746377834e-05,
+          "reward": {
+            "value": 0.13233553201146378,
+            "se": 0.0005392601151897181
+          },
+          "difference_R2": {
+            "value": 0.9986941396502715,
+            "se": 4.229639490828166e-06
+          },
+          "training_weights": {
+            "two_triangle_parallel": 1.0183166544128426
+          }
+        },
+        "two_triangle_plus_length_three": {
+          "value": 0.0006042667484299213,
+          "se": 0.00020711068530942977,
+          "approximate_one_sided_95": 0.00021179199976855193,
+          "reward": {
+            "value": 0.13250441501256194,
+            "se": 0.0005399272342988842
+          },
+          "difference_R2": {
+            "value": 0.999968645906601,
+            "se": 2.2377607790114381e-07
+          },
+          "training_weights": {
+            "two_triangle_plus_length_three": 0.9975381169716995
+          }
+        },
+        "stage1_signs": {
+          "value": -0.08722848426536366,
+          "se": 0.00015460716263020026,
+          "approximate_one_sided_95": -0.08752146483854789,
+          "reward": {
+            "value": 0.04467166399876836,
+            "se": 0.00039475848897637127
+          },
+          "difference_R2": {
+            "value": 0.33712282986954156,
+            "se": 0.0016963949672773333
+          },
+          "training_weights": {
+            "block_sign": -0.011348461641887185,
+            "face_sign": 0.28752899893837364
+          }
+        },
+        "stage2_add_direct_bond": {
+          "value": -0.005955991503251157,
+          "se": 0.00019047250012170432,
+          "approximate_one_sided_95": -0.006316936890981786,
+          "reward": {
+            "value": 0.12594415676088086,
+            "se": 0.000517327995435794
+          },
+          "difference_R2": {
+            "value": 0.9504604649142225,
+            "se": 0.00011450107245132164
+          },
+          "training_weights": {
+            "block_sign": 0.0015791566571000228,
+            "face_sign": 0.022504038786415707,
+            "direct_bond": 1.128819485843762
+          }
+        },
+        "stage3_add_triangles": {
+          "value": 0.00048753739796617013,
+          "se": 0.00020691121993571075,
+          "approximate_one_sided_95": 9.544063618799825e-05,
+          "reward": {
+            "value": 0.1323876856620982,
+            "se": 0.0005396618727944852
+          },
+          "difference_R2": {
+            "value": 0.9990877266518747,
+            "se": 3.7844326513624607e-06
+          },
+          "training_weights": {
+            "block_sign": 0.00047172991771372744,
+            "face_sign": -0.00100308285168579,
+            "direct_bond": -1.9892967064402425,
+            "triangle_average": 3.7830320740504586,
+            "two_triangle_parallel": -0.7937666766084664
+          }
+        },
+        "stage3_with_length_three": {
+          "value": 0.000607650620561978,
+          "se": 0.00020711168879556226,
+          "approximate_one_sided_95": 0.00021517397029438757,
+          "reward": {
+            "value": 0.132507798884694,
+            "se": 0.0005399362378404871
+          },
+          "difference_R2": {
+            "value": 0.9999941829125452,
+            "se": 4.350593220389362e-08
+          },
+          "training_weights": {
+            "block_sign": -5.411257225261469e-06,
+            "face_sign": -1.995562827181024e-05,
+            "direct_bond": 0.46560394539219235,
+            "triangle_average": -0.9275594758809246,
+            "two_triangle_parallel": 0.5671226797495557,
+            "two_triangle_plus_length_three": 0.8956194456667174
+          }
+        }
+      }
+    },
+    {
+      "boundary": "free",
+      "L": 8,
+      "draws": {
+        "predict": {
+          "replicas": 16,
+          "burn": 1536,
+          "kept": 128,
+          "stride": 32
+        },
+        "audit-pairs": {
+          "replicas": 12,
+          "burn": 1024,
+          "kept": 8192,
+          "stride": 1
+        }
+      },
+      "training_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "holdout_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "baseline": {
+        "A_over_V_squared": {
+          "value": -0.001620461492107639,
+          "se": 0.006535704590937268
+        },
+        "half_pair_variance_over_V_squared": {
+          "value": 0.4480929011238625,
+          "se": 0.019962575902581745
+        },
+        "signed_reconstruction_over_V_squared": {
+          "value": 0.005597604762770618,
+          "se": 0.004853242728165834
+        },
+        "cauchy_lower_over_V_squared": {
+          "value": -0.44848606008714287,
+          "se": 0.02085265708277883
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.0019011222664418372,
+          "se": 0.002632331685297859
+        },
+        "audit_V": {
+          "value": 0.27782945890541283,
+          "se": 0.0005484966010504288
+        },
+        "conditional_minus_audit_K_over_V_squared": {
+          "value": 0.0036964824963287815,
+          "se": 0.005524280231096347
+        }
+      },
+      "predictors": {
+        "zero_predictor": {
+          "value": -0.44971336261597017,
+          "se": 0.02105868524058499,
+          "approximate_one_sided_95": -0.4896195711468787,
+          "reward": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "difference_R2": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "training_weights": {}
+        },
+        "block_sign": {
+          "value": -0.39930827014494646,
+          "se": 0.016838345490644106,
+          "approximate_one_sided_95": -0.431216934849717,
+          "reward": {
+            "value": 0.050405092471023746,
+            "se": 0.010713252517630558
+          },
+          "difference_R2": {
+            "value": 0.11070476242030713,
+            "se": 0.020294163232354178
+          },
+          "training_weights": {
+            "block_sign": 0.15480550321008016
+          }
+        },
+        "face_sign": {
+          "value": -0.3680172119367313,
+          "se": 0.014910993169836177,
+          "approximate_one_sided_95": -0.39627354399357084,
+          "reward": {
+            "value": 0.08169615067923884,
+            "se": 0.018618648852464562
+          },
+          "difference_R2": {
+            "value": 0.17942934946102818,
+            "se": 0.03436325055780905
+          },
+          "training_weights": {
+            "face_sign": 0.4333313478573872
+          }
+        },
+        "direct_bond": {
+          "value": -0.05643123623864538,
+          "se": 0.006462476075224414,
+          "approximate_one_sided_95": -0.06867762840119564,
+          "reward": {
+            "value": 0.3932821263773248,
+            "se": 0.018246239060992445
+          },
+          "difference_R2": {
+            "value": 0.8637659853472875,
+            "se": 0.007608686205103569
+          },
+          "training_weights": {
+            "direct_bond": 1.1255234358150152
+          }
+        },
+        "triangle_average": {
+          "value": -0.01138843589548809,
+          "se": 0.00498941303045012,
+          "approximate_one_sided_95": -0.020843373588191067,
+          "reward": {
+            "value": 0.43832492672048207,
+            "se": 0.02211594111537676
+          },
+          "difference_R2": {
+            "value": 0.962693539415383,
+            "se": 0.002175952849444915
+          },
+          "training_weights": {
+            "triangle_average": 1.0982933041560663
+          }
+        },
+        "two_triangle_parallel": {
+          "value": 0.0028636976348763656,
+          "se": 0.00491737334450302,
+          "approximate_one_sided_95": -0.006454724852956858,
+          "reward": {
+            "value": 0.45257706025084654,
+            "se": 0.023188324854715097
+          },
+          "difference_R2": {
+            "value": 0.9939955166385874,
+            "se": 0.0003251862088125035
+          },
+          "training_weights": {
+            "two_triangle_parallel": 1.017989949365406
+          }
+        },
+        "two_triangle_plus_length_three": {
+          "value": 0.00537164090838206,
+          "se": 0.004861322429438116,
+          "approximate_one_sided_95": -0.0038405650954031695,
+          "reward": {
+            "value": 0.4550850035243522,
+            "se": 0.023224469936466652
+          },
+          "difference_R2": {
+            "value": 0.9995037153273739,
+            "se": 7.461378328532424e-05
+          },
+          "training_weights": {
+            "two_triangle_plus_length_three": 0.9886764209504546
+          }
+        },
+        "stage1_signs": {
+          "value": -0.3670992134109968,
+          "se": 0.01505960247375255,
+          "approximate_one_sided_95": -0.39563716009875793,
+          "reward": {
+            "value": 0.08261414920497336,
+            "se": 0.018797540518622695
+          },
+          "difference_R2": {
+            "value": 0.18144555067625356,
+            "se": 0.034705132893780945
+          },
+          "training_weights": {
+            "block_sign": 0.015825185230968892,
+            "face_sign": 0.41195687022242716
+          }
+        },
+        "stage2_add_direct_bond": {
+          "value": -0.05524245822401513,
+          "se": 0.006149413670632695,
+          "approximate_one_sided_95": -0.06689559712986408,
+          "reward": {
+            "value": 0.39447090439195504,
+            "se": 0.018715235414393294
+          },
+          "difference_R2": {
+            "value": 0.8663768998646209,
+            "se": 0.006613659656572567
+          },
+          "training_weights": {
+            "block_sign": 0.0031701915023261435,
+            "face_sign": 0.06460290656451566,
+            "direct_bond": 1.0817525048885284
+          }
+        },
+        "stage3_add_triangles": {
+          "value": 0.0030887617294379746,
+          "se": 0.004870751111762001,
+          "approximate_one_sided_95": -0.006141311627351018,
+          "reward": {
+            "value": 0.4528021243454081,
+            "se": 0.023201403363916545
+          },
+          "difference_R2": {
+            "value": 0.9944898251676731,
+            "se": 0.00026242223472008875
+          },
+          "training_weights": {
+            "block_sign": 0.0013871174344316022,
+            "face_sign": -0.00019703302099519335,
+            "direct_bond": -0.24831431306260043,
+            "triangle_average": 0.32507743526730826,
+            "two_triangle_parallel": 0.9217778723897367
+          }
+        },
+        "stage3_with_length_three": {
+          "value": 0.0055065042803354,
+          "se": 0.004855272213045045,
+          "approximate_one_sided_95": -0.0036942365633849603,
+          "reward": {
+            "value": 0.45521986689630556,
+            "se": 0.023243414199388152
+          },
+          "difference_R2": {
+            "value": 0.9997999159059142,
+            "se": 3.068470757349688e-05
+          },
+          "training_weights": {
+            "block_sign": 0.00038384956896419153,
+            "face_sign": -0.0005955748037895997,
+            "direct_bond": 0.09567082899405772,
+            "triangle_average": -0.14972857557973177,
+            "two_triangle_parallel": 0.27454699092487583,
+            "two_triangle_plus_length_three": 0.7807967200931651
+          }
+        }
+      }
+    }
+  ],
+  "free_L8_confirmation": {
+    "primary_predictor": "two_triangle_parallel",
+    "secondary_predictor": "stage3_with_length_three",
+    "training_source": "original free L8 replicas 00\u201307",
+    "independent_confirmatory_draws": {
+      "replicas": 16,
+      "burn": 1536,
+      "kept": 384,
+      "stride": 32
+    },
+    "independent_native_audit_draws": {
+      "replicas": 12,
+      "burn": 1024,
+      "kept": 8192,
+      "stride": 1
+    },
+    "baseline": {
+      "A_over_V_squared": {
+        "value": 0.005216736973320276,
+        "se": 0.004907702946960764
+      },
+      "half_pair_variance_over_V_squared": {
+        "value": 0.48340608259426887,
+        "se": 0.007523578073104303
+      },
+      "signed_reconstruction_over_V_squared": {
+        "value": 0.0017854544359555337,
+        "se": 0.003682585141902831
+      },
+      "cauchy_lower_over_V_squared": {
+        "value": -0.47676062449146783,
+        "se": 0.008949929958561089
+      },
+      "audit_K_over_V_squared": {
+        "value": 0.0019539703057664015,
+        "se": 0.0026189552937017713
+      },
+      "audit_V": {
+        "value": 0.2775126843177281,
+        "se": 0.00036824658813855616
+      },
+      "conditional_minus_audit_K_over_V_squared": {
+        "value": -0.00016851586981086775,
+        "se": 0.0045210822339262725
+      }
+    },
+    "predictors": {
+      "zero_predictor": {
+        "value": -0.4781893456209486,
+        "se": 0.008970651123715156,
+        "approximate_one_sided_95": -0.49518872950038884,
+        "reward": {
+          "value": 0.0,
+          "se": 0.0
+        },
+        "difference_R2": {
+          "value": 0.0,
+          "se": 0.0
+        },
+        "training_weights": {}
+      },
+      "block_sign": {
+        "value": -0.43545217392288377,
+        "se": 0.007557650509492547,
+        "approximate_one_sided_95": -0.44977392163837215,
+        "reward": {
+          "value": 0.04273717169806483,
+          "se": 0.004713601769070504
+        },
+        "difference_R2": {
+          "value": 0.08904044898398433,
+          "se": 0.008728012857059654
+        },
+        "training_weights": {
+          "block_sign": 0.15480550321008016
+        }
+      },
+      "face_sign": {
+        "value": -0.3887700535649431,
+        "se": 0.006684502518542598,
+        "approximate_one_sided_95": -0.4014371858375813,
+        "reward": {
+          "value": 0.08941929205600549,
+          "se": 0.005903212586396804
+        },
+        "difference_R2": {
+          "value": 0.18629997250981567,
+          "se": 0.009704365152553626
+        },
+        "training_weights": {
+          "face_sign": 0.4333313478573872
+        }
+      },
+      "direct_bond": {
+        "value": -0.06013938762349142,
+        "se": 0.00326245272092444,
+        "approximate_one_sided_95": -0.06632173552964324,
+        "reward": {
+          "value": 0.4180499579974572,
+          "se": 0.0105118784493606
+        },
+        "difference_R2": {
+          "value": 0.8709831390062451,
+          "se": 0.0020856050049845557
+        },
+        "training_weights": {
+          "direct_bond": 1.1255234358150152
+        }
+      },
+      "triangle_average": {
+        "value": -0.014914043147875183,
+        "se": 0.0036129269603234915,
+        "approximate_one_sided_95": -0.021760539737688198,
+        "reward": {
+          "value": 0.4632753024730734,
+          "se": 0.011268196015122548
+        },
+        "difference_R2": {
+          "value": 0.9652075534343662,
+          "se": 0.0008611927994592708
+        },
+        "training_weights": {
+          "triangle_average": 1.0982933041560663
+        }
+      },
+      "two_triangle_parallel": {
+        "value": -0.0010756278137054012,
+        "se": 0.0036676380057072593,
+        "approximate_one_sided_95": -0.008025801834520658,
+        "reward": {
+          "value": 0.4771137178072432,
+          "se": 0.011391837129065673
+        },
+        "difference_R2": {
+          "value": 0.9940390990332791,
+          "se": 0.00016574898422793945
+        },
+        "training_weights": {
+          "two_triangle_parallel": 1.017989949365406
+        }
+      },
+      "two_triangle_plus_length_three": {
+        "value": 0.0014663635220143133,
+        "se": 0.003684120244951229,
+        "approximate_one_sided_95": -0.005515044342168266,
+        "reward": {
+          "value": 0.4796557091429629,
+          "se": 0.011417170646585593
+        },
+        "difference_R2": {
+          "value": 0.9993351923603003,
+          "se": 4.369963393574215e-05
+        },
+        "training_weights": {
+          "two_triangle_plus_length_three": 0.9886764209504546
+        }
+      },
+      "stage1_signs": {
+        "value": -0.38842471865638883,
+        "se": 0.006546076160473085,
+        "approximate_one_sided_95": -0.40082953298048535,
+        "reward": {
+          "value": 0.0897646269645598,
+          "se": 0.005879236962132137
+        },
+        "difference_R2": {
+          "value": 0.18701945800887387,
+          "se": 0.009533340733348746
+        },
+        "training_weights": {
+          "block_sign": 0.015825185230968892,
+          "face_sign": 0.41195687022242716
+        }
+      },
+      "stage2_add_direct_bond": {
+        "value": -0.05867013078575385,
+        "se": 0.003271883804524753,
+        "approximate_one_sided_95": -0.06487035059532825,
+        "reward": {
+          "value": 0.4195192148351948,
+          "se": 0.010471290909895757
+        },
+        "difference_R2": {
+          "value": 0.8740442514595727,
+          "se": 0.0020436272460720635
+        },
+        "training_weights": {
+          "block_sign": 0.0031701915023261435,
+          "face_sign": 0.06460290656451566,
+          "direct_bond": 1.0817525048885284
+        }
+      },
+      "stage3_add_triangles": {
+        "value": -0.0008828180292762116,
+        "se": 0.0036626725839330023,
+        "approximate_one_sided_95": -0.007823582575829251,
+        "reward": {
+          "value": 0.4773065275916724,
+          "se": 0.011394399081579869
+        },
+        "difference_R2": {
+          "value": 0.994440807173803,
+          "se": 0.00015009291979097545
+        },
+        "training_weights": {
+          "block_sign": 0.0013871174344316022,
+          "face_sign": -0.00019703302099519335,
+          "direct_bond": -0.24831431306260043,
+          "triangle_average": 0.32507743526730826,
+          "two_triangle_parallel": 0.9217778723897367
+        }
+      },
+      "stage3_with_length_three": {
+        "value": 0.0016735820366629867,
+        "se": 0.003682799569544704,
+        "approximate_one_sided_95": -0.005305323147624228,
+        "reward": {
+          "value": 0.47986292765761157,
+          "se": 0.011421589645903715
+        },
+        "difference_R2": {
+          "value": 0.9997669202648156,
+          "se": 1.4885576700725969e-05
+        },
+        "training_weights": {
+          "block_sign": 0.00038384956896419153,
+          "face_sign": -0.0005955748037895997,
+          "direct_bond": 0.09567082899405772,
+          "triangle_average": -0.14972857557973177,
+          "two_triangle_parallel": 0.27454699092487583,
+          "two_triangle_plus_length_three": 0.7807967200931651
+        }
+      }
+    }
+  }
+}

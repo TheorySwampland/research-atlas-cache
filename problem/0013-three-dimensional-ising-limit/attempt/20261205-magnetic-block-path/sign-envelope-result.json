@@ -1,0 +1,1772 @@
+{
+  "format": "sign-envelope/2",
+  "sign_law": "four gauge-oriented even octant signs, with nonnegative original window amplitudes",
+  "scope": {
+    "odds": "sum of absolute omitted couplings controls the conditional parity odds",
+    "omissions_arbitrary": "maximum over feasible equality sectors of every omitted edge, valid for all omitted signs and magnitudes",
+    "omission_signs_only": "maximum over feasible corners with each omitted strength zero or saturated at its known sign",
+    "omission_integer_caps": "known signs and integer-ceiling absolute coupling caps only; evaluate all interval corners",
+    "omission_dyadic_caps": "known signs and power-of-two absolute coupling caps, with 1/32 the smallest cap",
+    "omission_quarter_bands": "known signs and quarter-unit absolute coupling intervals only; evaluate all interval corners",
+    "omission_sixteenth_bands": "known signs and sixteenth-unit absolute coupling intervals only; evaluate all interval corners",
+    "adaptive_all_rules": "pointwise minimum over all fixed valid scopes and proper connected subgraphs in the budget"
+  },
+  "lower_formula": "native two-point Wick term minus the averaged amplitude product times the pointwise upper envelope",
+  "direct_audit": "independent native two-point data determine the primary Wick term; native direct F only supplies the audit K",
+  "uncertainty": "replica jackknife SE describe sampling; conservative simultaneous Hoeffding lower bounds assume stationary independent replica averages, with no claim of a certified burn-in",
+  "verification": {
+    "synthetic_full_graphs": 4096,
+    "minimum_upper_slack_by_budget_and_rule": [
+      [
+        1.1590306492337277e-10,
+        7.367251253498353e-11,
+        7.367251253498353e-11,
+        4.501565786796391e-11,
+        2.999822612537173e-13,
+        2.999822612537173e-13,
+        2.999822612537173e-13
+      ],
+      [
+        2.9953817204386723e-13,
+        7.367251253498353e-11,
+        7.367251253498353e-11,
+        2.999822612537173e-13,
+        2.999822612537173e-13,
+        2.999822612537173e-13,
+        2.999822612537173e-13
+      ],
+      [
+        2.9953817204386723e-13,
+        4.8162585031263916e-12,
+        2.9953817204386723e-13,
+        2.999822612537173e-13,
+        2.999822612537173e-13,
+        2.999822612537173e-13,
+        2.999822612537173e-13
+      ]
+    ],
+    "max_abs_error_single_edge_identity": 3.8512526501222055e-12
+  },
+  "size": [
+    {
+      "boundary": "free",
+      "L": 4,
+      "predict_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "audit_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "moment": {
+        "native_V": {
+          "estimate": 1.0,
+          "replica_se": 0.0
+        },
+        "independent_native_W": {
+          "estimate": 0.0032792495460146,
+          "replica_se": 0.00013475691025264852
+        },
+        "paired_conditional_native_W": {
+          "estimate": 0.003153947369194435,
+          "replica_se": 4.502558217150366e-05
+        },
+        "direct_audit_F": {
+          "estimate": 0.0007425944010416666,
+          "replica_se": 0.001281646534405398
+        },
+        "direct_audit_K_over_V_squared": {
+          "estimate": 0.0025366551449729335,
+          "replica_se": 0.0012965255714265217
+        }
+      },
+      "budget": [
+        {
+          "max_kept_edges": 3,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.19784663876899933,
+                "replica_se": 0.00038479886875063274
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.19456738922298472,
+                "replica_se": 0.00040771263685664746
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.19469269139980488,
+                "replica_se": 0.0003508230207946216
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.21910781162967985,
+                "replica_se": 0.00037592828875027606
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.21582856208366524,
+                "replica_se": 0.00039935135300076885
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.2159538642604854,
+                "replica_se": 0.00035861420683576964
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.10049165539482216,
+                "replica_se": 0.0003562915035240816
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.09721240584880755,
+                "replica_se": 0.00038092395611761116
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.09733770802562773,
+                "replica_se": 0.0003338316663351885
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.08416764739344135,
+                "replica_se": 0.0003319302206558853
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.08088839784742674,
+                "replica_se": 0.00035824167296045535
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.08101370002424692,
+                "replica_se": 0.0003087503659356673
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.022715487568526732,
+                "replica_se": 0.00019776551456487758
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.019436238022512133,
+                "replica_se": 0.00023931281539431017
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.019561540199332296,
+                "replica_se": 0.00018044403141749126
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.024715195091384947,
+                "replica_se": 0.0002358114167496608
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.021435945545370347,
+                "replica_se": 0.0002715997958952152
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.02156124772219051,
+                "replica_se": 0.00022984213050977886
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.008390171179032974,
+                "replica_se": 0.00022337862233018515
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.005110921633018375,
+                "replica_se": 0.0002608781972012454
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.00523622380983854,
+                "replica_se": 0.0002161207820065479
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.008190696484959476,
+                "replica_se": 0.0002232336926482391
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.004911446938944877,
+                "replica_se": 0.00026075411098237523
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.005036749115765042,
+                "replica_se": 0.00021611842322178
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.166595458984375
+        },
+        {
+          "max_kept_edges": 4,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.08094902783688479,
+                "replica_se": 0.0002540087352242956
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.07766977829087018,
+                "replica_se": 0.00028754106216519307
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.07779508046769036,
+                "replica_se": 0.00022039686119651128
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.21910781162967985,
+                "replica_se": 0.00037592828875027606
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.21582856208366524,
+                "replica_se": 0.00039935135300076885
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.2159538642604854,
+                "replica_se": 0.00035861420683576964
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.05966837464662747,
+                "replica_se": 0.00039822135349448226
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.05638912510061287,
+                "replica_se": 0.0004204041760494514
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.056514427277433034,
+                "replica_se": 0.00037660704864413944
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.044286634380074026,
+                "replica_se": 0.000319025431241717
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.04100738483405943,
+                "replica_se": 0.00034631871251753697
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.04113268701087959,
+                "replica_se": 0.0002997428389674365
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.011304057100622518,
+                "replica_se": 0.0002092797188334987
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.008024807554607919,
+                "replica_se": 0.00024891248577736837
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.008150109731428084,
+                "replica_se": 0.0001988520149159859
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.011937385862824966,
+                "replica_se": 0.00024049549627487598
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.008658136316810366,
+                "replica_se": 0.0002756764563566125
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.008783438493630532,
+                "replica_se": 0.0002346387909712194
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.00502067863502981,
+                "replica_se": 0.00022021719461181818
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.0017414290890152098,
+                "replica_se": 0.0002581763692973076
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.001866731265835375,
+                "replica_se": 0.0002141880409330308
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.004895119526484094,
+                "replica_se": 0.00021964026821693022
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.001615869980469494,
+                "replica_se": 0.0002576844432309514
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.0017411721572896592,
+                "replica_se": 0.00021362343028376361
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.5804595947265625
+        },
+        {
+          "max_kept_edges": 5,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.02474824541954325,
+                "replica_se": 0.00023448407657634655
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.02146899587352865,
+                "replica_se": 0.00027044815959570206
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.021594298050348813,
+                "replica_se": 0.0002198895403667929
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.051239402714755466,
+                "replica_se": 0.0002223556975855401
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.04796015316874087,
+                "replica_se": 0.00026000284827207737
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.04808545534556103,
+                "replica_se": 0.0001968681559686185
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.019104302264171594,
+                "replica_se": 0.00026345101966014287
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.015825052718156995,
+                "replica_se": 0.0002959152997410059
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.01595035489497716,
+                "replica_se": 0.0002501673791915307
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.015232698953850323,
+                "replica_se": 0.0002445031809612694
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.011953449407835723,
+                "replica_se": 0.0002791795665177156
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.012078751584655888,
+                "replica_se": 0.00023274236536277392
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.005899810254110207,
+                "replica_se": 0.0002150206301654673
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.002620560708095607,
+                "replica_se": 0.00025375834224236854
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.002745862884915772,
+                "replica_se": 0.00020745582925239093
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.005404469289920099,
+                "replica_se": 0.0002248094654119952
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.0021252197439054986,
+                "replica_se": 0.0002621044078218973
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.002250521920725664,
+                "replica_se": 0.00021927944685733587
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.0033037384480303234,
+                "replica_se": 0.00021551484102388146
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -2.4488902015723426e-05,
+                "replica_se": 0.00025417724438349956
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.00014979107883588859,
+                "replica_se": 0.00021032720313182075
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.0032346498794744317,
+                "replica_se": 0.00021529767425476049
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 4.459966654016831e-05,
+                "replica_se": 0.0002539931365221299
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -8.070251027999685e-05,
+                "replica_se": 0.00021006248061219363
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.8262557983398438
+        }
+      ]
+    },
+    {
+      "boundary": "free",
+      "L": 8,
+      "predict_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "audit_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "moment": {
+        "native_V": {
+          "estimate": 0.27782945890541283,
+          "replica_se": 0.0005484966010504481
+        },
+        "independent_native_W": {
+          "estimate": 0.0005818853123412214,
+          "replica_se": 2.6112744511715214e-05
+        },
+        "paired_conditional_native_W": {
+          "estimate": 0.0005639122599252799,
+          "replica_se": 0.000137932886612652
+        },
+        "direct_audit_F": {
+          "estimate": 0.00043513918983536506,
+          "replica_se": 0.00020251579740136335
+        },
+        "direct_audit_K_over_V_squared": {
+          "estimate": 0.0019011222664418372,
+          "replica_se": 0.002632331685297859
+        }
+      },
+      "budget": [
+        {
+          "max_kept_edges": 3,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.01781749589982354,
+                "replica_se": 0.0009401037812316479
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.22329041820015133,
+                "replica_se": 0.012228957481379156
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.22352326230914993,
+                "replica_se": 0.011244182810226554
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.018695413802802194,
+                "replica_se": 0.0009608625959014865
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.2346640016717966,
+                "replica_se": 0.012500728441513679
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.2348968457807952,
+                "replica_se": 0.011772572929529275
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.008597939804085191,
+                "replica_se": 0.0006994051212159725
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.10384941982134747,
+                "replica_se": 0.009084744908494738
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.10408226393034603,
+                "replica_se": 0.008485334934062266
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.006796032313643661,
+                "replica_se": 0.0005798023952748477
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.08050538596443917,
+                "replica_se": 0.0075334823693632876
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.08073823007343774,
+                "replica_se": 0.006881293038018836
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.0026778485934095685,
+                "replica_se": 0.00037514747450439746
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.027153579224040512,
+                "replica_se": 0.0048770600077208785
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.027386423333039093,
+                "replica_se": 0.004513035172831415
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.0017596178071683458,
+                "replica_se": 0.00040535471393467486
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.015257735138716099,
+                "replica_se": 0.005264766828688435
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.01549057924771468,
+                "replica_se": 0.004925221999187864
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.000540714894712332,
+                "replica_se": 0.00038769199264452746
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.0005333701247872337,
+                "replica_se": 0.0050339309352839335
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.00030052601578865344,
+                "replica_se": 0.004903795801898605
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.0005392002630108685,
+                "replica_se": 0.00038760764375627755
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.00055299244941115,
+                "replica_se": 0.005032837863342488
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.00032014834041256974,
+                "replica_se": 0.004902577146347393
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.1318359375
+        },
+        {
+          "max_kept_edges": 4,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.008235908155928912,
+                "replica_se": 0.0005675400992090331
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.09915923506066276,
+                "replica_se": 0.007380461886634845
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.09939207916966133,
+                "replica_se": 0.006591431595263717
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.018695413802802194,
+                "replica_se": 0.0009608625959014865
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.2346640016717966,
+                "replica_se": 0.012500728441513679
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.2348968457807952,
+                "replica_se": 0.011772572929529275
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.0044334187228331524,
+                "replica_se": 0.00048208449216659245
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.04989730428031351,
+                "replica_se": 0.006263494608867197
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.050130148389312096,
+                "replica_se": 0.00574355225783414
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.003266624485113893,
+                "replica_se": 0.00042660305707669266
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.03478127621902291,
+                "replica_se": 0.005543292562098895
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.03501412032802149,
+                "replica_se": 0.005010737361919398
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.0012045083352879588,
+                "replica_se": 0.0003866930475145037
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.008066192634671697,
+                "replica_se": 0.0050223517890616775
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.008299036743670277,
+                "replica_se": 0.004775454949554341
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.0008036735038815147,
+                "replica_se": 0.00038638836080852454
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.0028733056940178536,
+                "replica_se": 0.005017581316160658
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.003106149803016434,
+                "replica_se": 0.004813213481600486
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.00030107461307765854,
+                "replica_se": 0.0003825364726093018
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.0036379528392905688,
+                "replica_se": 0.004966862844155027
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.0034051087302919883,
+                "replica_se": 0.004846472545433387
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.0002984341865370902,
+                "replica_se": 0.0003823018407033405
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.003672160037432912,
+                "replica_se": 0.004963825336246411
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.0034393159284343317,
+                "replica_se": 0.004842114948644996
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.6162109375
+        },
+        {
+          "max_kept_edges": 5,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.002536778588684011,
+                "replica_se": 0.00043156271917541066
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.02532599207876443,
+                "replica_se": 0.005605350948338233
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.02555883618776301,
+                "replica_se": 0.005265839365050323
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.0045755288830750945,
+                "replica_se": 0.0004248607440801131
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.051738366826363354,
+                "replica_se": 0.0055250713458210995
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.05197121093536193,
+                "replica_se": 0.004439799845499578
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.0012827835335881546,
+                "replica_se": 0.000374042090731637
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.00908026183021527,
+                "replica_se": 0.004859062050667096
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.009313105939213851,
+                "replica_se": 0.0045763879919542266
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.001005811620670577,
+                "replica_se": 0.00038349822467135934
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.005492041154704186,
+                "replica_se": 0.0049806409518963046
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.005724885263702766,
+                "replica_se": 0.004661853890044126
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.00044841591478182144,
+                "replica_se": 0.00038872638565214644
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.001729119919871319,
+                "replica_se": 0.005047135317750069
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.0014962758108727386,
+                "replica_se": 0.004855230013678035
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.0003311508228100068,
+                "replica_se": 0.00038421006206066234
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.0032483101622919988,
+                "replica_se": 0.004988548554965342
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.0030154660532934184,
+                "replica_se": 0.004833332667785942
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.00018146645579216164,
+                "replica_se": 0.0003828946339666824
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.0051874979119684575,
+                "replica_se": 0.004971289722895026
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.004954653802969877,
+                "replica_se": 0.004858127399511597
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.00017845285101013265,
+                "replica_se": 0.0003829911642549192
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.005226539700981603,
+                "replica_se": 0.004972532555714178
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.004993695591983023,
+                "replica_se": 0.004858826139183043
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.89453125
+        }
+      ]
+    },
+    {
+      "boundary": "periodic",
+      "L": 4,
+      "predict_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "audit_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "moment": {
+        "native_V": {
+          "estimate": 1.0,
+          "replica_se": 0.0
+        },
+        "independent_native_W": {
+          "estimate": 0.2557652499526739,
+          "replica_se": 0.002137913368165622
+        },
+        "paired_conditional_native_W": {
+          "estimate": 0.2582727746354948,
+          "replica_se": 0.0013932286709790497
+        },
+        "direct_audit_F": {
+          "estimate": 0.1181182861328125,
+          "replica_se": 0.0016621895949943805
+        },
+        "direct_audit_K_over_V_squared": {
+          "estimate": 0.1376469638198614,
+          "replica_se": 0.0014436828196539575
+        }
+      },
+      "budget": [
+        {
+          "max_kept_edges": 3,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.6452276917160071,
+                "replica_se": 0.0006476842480925561
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.3894624417633332,
+                "replica_se": 0.0022338684954599486
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.38695491708051233,
+                "replica_se": 0.0010272023184969867
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.559459410427732,
+                "replica_se": 0.0006037712429332313
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.30369416047505804,
+                "replica_se": 0.0022215339933420813
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.30118663579223715,
+                "replica_se": 0.0009127563275957344
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.2875301942432379,
+                "replica_se": 0.0009449859526657393
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.03176494429056398,
+                "replica_se": 0.002337449896899793
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.029257419607743085,
+                "replica_se": 0.0013016060931066947
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.26651497004800573,
+                "replica_se": 0.000904342770475044
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.010749720095331816,
+                "replica_se": 0.002321316311124306
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.008242195412510922,
+                "replica_se": 0.0012436257039260344
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.22706279850719624,
+                "replica_se": 0.0008144318994059266
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.028702451445477672,
+                "replica_se": 0.002287787771746152
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.031209976128298567,
+                "replica_se": 0.0011245507595995358
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.15162892173589043,
+                "replica_se": 0.0010846787536277149
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.10413632821678348,
+                "replica_se": 0.002397332177307235
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.10664385289960437,
+                "replica_se": 0.0013840149611153972
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.12569759654976911,
+                "replica_se": 0.0011111089560669513
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.1300676534029048,
+                "replica_se": 0.0024094058773966387
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.1325751780857257,
+                "replica_se": 0.0014133483274210404
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.12567700963378337,
+                "replica_se": 0.0011112032681298166
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.13008824031889055,
+                "replica_se": 0.002409449371305332
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.13259576500171144,
+                "replica_se": 0.0014136466122331192
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.2495269775390625
+        },
+        {
+          "max_kept_edges": 4,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.3895902154799049,
+                "replica_se": 0.0006692687930636677
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.133824965527231,
+                "replica_se": 0.0022402219281022523
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.1313174408444101,
+                "replica_se": 0.000815667880743287
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.559459410427732,
+                "replica_se": 0.0006037712429332313
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.30369416047505804,
+                "replica_se": 0.0022215339933420813
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.30118663579223715,
+                "replica_se": 0.0009127563275957344
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.21731929084782464,
+                "replica_se": 0.0010200553050261512
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.03844595910484927,
+                "replica_se": 0.0023687942914261827
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.040953483787670164,
+                "replica_se": 0.0013741336346756036
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.19353004228184587,
+                "replica_se": 0.0009598868151418344
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.06223520767082805,
+                "replica_se": 0.002343513658518851
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.06474273235364894,
+                "replica_se": 0.0012966752283754142
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.1715619006327079,
+                "replica_se": 0.0009520452988881759
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.08420334931996601,
+                "replica_se": 0.0023403127613454474
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.0867108740027869,
+                "replica_se": 0.0012561753360473796
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.13433704412248965,
+                "replica_se": 0.0010974359528995474
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.12142820583018427,
+                "replica_se": 0.002403131132605504
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.12393573051300516,
+                "replica_se": 0.0013832659059817348
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.12151060604735034,
+                "replica_se": 0.0011129199338577168
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.13425464390532357,
+                "replica_se": 0.0024102415540686226
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.13676216858814447,
+                "replica_se": 0.0014100135240811965
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.12149138080268679,
+                "replica_se": 0.0011128303359842842
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.13427386914998712,
+                "replica_se": 0.002410200183899287
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.13678139383280802,
+                "replica_se": 0.0014100820490046385
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.5011672973632812
+        },
+        {
+          "max_kept_edges": 5,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.20015999934261414,
+                "replica_se": 0.0009771039356239865
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.055605250610059775,
+                "replica_se": 0.0023506181465293677
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.05811277529288067,
+                "replica_se": 0.0012593697768701411
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.3628523889385986,
+                "replica_se": 0.00073401303491821
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.1070871389859247,
+                "replica_se": 0.002260408968574297
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": -0.10457961430310381,
+                "replica_se": 0.000718726331141903
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.15871166539363596,
+                "replica_se": 0.0010548295442319628
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.09705358455903795,
+                "replica_se": 0.0023839754481046753
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.09956110924185885,
+                "replica_se": 0.0013719919175508917
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.14875779401196107,
+                "replica_se": 0.00103019281402761
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.10700745594071284,
+                "replica_se": 0.00237317736460118
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.10951498062353374,
+                "replica_se": 0.0013461013686068438
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.14163499069507046,
+                "replica_se": 0.0010481644132411937
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.11413025925760345,
+                "replica_se": 0.0023810338525452617
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.11663778394042434,
+                "replica_se": 0.0013450035605770164
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.12332866125795147,
+                "replica_se": 0.001109433041039583
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.13243658869472244,
+                "replica_se": 0.002408633480281215
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.13494411337754333,
+                "replica_se": 0.00140154227708564
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.11914802965524211,
+                "replica_se": 0.0011150680994614585
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.13661722029743179,
+                "replica_se": 0.0024112342143014385
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.13912474498025268,
+                "replica_se": 0.0014097122967999512
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.11913024435342662,
+                "replica_se": 0.0011147895793176203
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.1366350055992473,
+                "replica_se": 0.0024111054261347514
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.1391425302820682,
+                "replica_se": 0.0014095217338326775
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.6287002563476562
+        }
+      ]
+    },
+    {
+      "boundary": "periodic",
+      "L": 8,
+      "predict_replicas": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "audit_replicas": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "moment": {
+        "native_V": {
+          "estimate": 0.3603519423934792,
+          "replica_se": 0.0006406194178812418
+        },
+        "independent_native_W": {
+          "estimate": 0.07166066004016436,
+          "replica_se": 0.0007488390274607038
+        },
+        "paired_conditional_native_W": {
+          "estimate": 0.07774666038413339,
+          "replica_se": 0.005767866098696892
+        },
+        "direct_audit_F": {
+          "estimate": 0.033540755819190804,
+          "replica_se": 0.0006361507545444571
+        },
+        "direct_audit_K_over_V_squared": {
+          "estimate": 0.29356080235881427,
+          "replica_se": 0.0033257131180445478
+        }
+      },
+      "budget": [
+        {
+          "max_kept_edges": 3,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.07678504131690596,
+                "replica_se": 0.0042430933550651456
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.039462782237660345,
+                "replica_se": 0.03320057374398507
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.007405413804358425,
+                "replica_se": 0.017654909421362976
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.0776171764414919,
+                "replica_se": 0.0040289313770022
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.04587104217001336,
+                "replica_se": 0.03158214298450459
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.0009971538720054103,
+                "replica_se": 0.019556013334142898
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.04383771971674967,
+                "replica_se": 0.004480944038658194
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.21426404006621674,
+                "replica_se": 0.03489446733904762
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.26113223610823555,
+                "replica_se": 0.03201399526928517
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.04254381615560377,
+                "replica_se": 0.0044433904194254095
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.22422837170207457,
+                "replica_se": 0.034604603484904906
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.27109656774409335,
+                "replica_se": 0.03258762240187182
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.04063557898142079,
+                "replica_se": 0.004507667577663027
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.238923677143998,
+                "replica_se": 0.03508855370847513
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.2857918731860168,
+                "replica_se": 0.03206971925740778
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.035737083967201336,
+                "replica_se": 0.004909990656649869
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.2766469127111463,
+                "replica_se": 0.03814349564973779
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.323515108753165,
+                "replica_se": 0.0364293702584357
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.035228577739141655,
+                "replica_se": 0.004904380708460294
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.28056291143581047,
+                "replica_se": 0.03809935605446579
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.3274311074778292,
+                "replica_se": 0.036644408911734726
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.03522857410599196,
+                "replica_se": 0.004904381570865797
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.280562939414641,
+                "replica_se": 0.03809936262880677
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.32743113545665975,
+                "replica_se": 0.03664442427861114
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.2490234375
+        },
+        {
+          "max_kept_edges": 4,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.05315978017809048,
+                "replica_se": 0.004131784791921621
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.14247499430143454,
+                "replica_se": 0.03226914450848515
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.18934319034345332,
+                "replica_se": 0.02481380036663434
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.0776171764414919,
+                "replica_se": 0.0040289313770022
+              },
+              "K_lower_over_V_squared": {
+                "estimate": -0.04587104217001336,
+                "replica_se": 0.03158214298450459
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.0009971538720054103,
+                "replica_se": 0.019556013334142898
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.03852609632704355,
+                "replica_se": 0.004769886475973605
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.25516877096666996,
+                "replica_se": 0.037081707398457335
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.30203696700868876,
+                "replica_se": 0.03424616789935366
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.03771409399422679,
+                "replica_se": 0.004776390477392772
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.2614219885759567,
+                "replica_se": 0.037129128284510704
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.3082901846179755,
+                "replica_se": 0.03469648024808338
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.03680067335873606,
+                "replica_se": 0.004765475661435554
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.2684562269909164,
+                "replica_se": 0.03704339930924161
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.3153244230329352,
+                "replica_se": 0.034927832689157674
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.035334418718230245,
+                "replica_se": 0.004915754055590232
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.2797478316663657,
+                "replica_se": 0.03818645568707207
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.32661602770838444,
+                "replica_se": 0.036606356989199264
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.035124405782874436,
+                "replica_se": 0.00490586505359451
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.28136513808590435,
+                "replica_se": 0.038110419351465
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.32823333412792316,
+                "replica_se": 0.03668664198476996
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.03512440103210812,
+                "replica_se": 0.004905865384075401
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.2813651746714835,
+                "replica_se": 0.03811042186219154
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.3282333707135022,
+                "replica_se": 0.03668664606264014
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.4990234375
+        },
+        {
+          "max_kept_edges": 5,
+          "scope": {
+            "odds": {
+              "F_upper": {
+                "estimate": 0.036981219822256765,
+                "replica_se": 0.004783999476555291
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.26706584142260686,
+                "replica_se": 0.03718521219258646
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.3139340374646256,
+                "replica_se": 0.03500204109982756
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omissions_arbitrary": {
+              "F_upper": {
+                "estimate": 0.05781185400891992,
+                "replica_se": 0.004061213302568509
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.10664944451793466,
+                "replica_se": 0.03175001329042125
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.15351764055995343,
+                "replica_se": 0.02227148842659433
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_signs_only": {
+              "F_upper": {
+                "estimate": 0.036003501601814196,
+                "replica_se": 0.004896033474079442
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.2745952345609043,
+                "replica_se": 0.038037640419864314
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.32146343060292304,
+                "replica_se": 0.0359768997988756
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_integer_caps": {
+              "F_upper": {
+                "estimate": 0.03580712191585393,
+                "replica_se": 0.004873911887665934
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.27610755153429656,
+                "replica_se": 0.0378682700689006
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.32297574757631536,
+                "replica_se": 0.036006958840597195
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_dyadic_caps": {
+              "F_upper": {
+                "estimate": 0.035552949472736364,
+                "replica_se": 0.004859474765396717
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.2780649296511608,
+                "replica_se": 0.03775741097487261
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.32493312569317956,
+                "replica_se": 0.0361262679133643
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_quarter_bands": {
+              "F_upper": {
+                "estimate": 0.035126152185376194,
+                "replica_se": 0.004909449733661725
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.28135168906681224,
+                "replica_se": 0.03813779023790215
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.32821988510883104,
+                "replica_se": 0.03667655084537744
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "omission_sixteenth_bands": {
+              "F_upper": {
+                "estimate": 0.035072393596110925,
+                "replica_se": 0.004906738375456036
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.28176568314473305,
+                "replica_se": 0.038116952579709845
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.3286338791867518,
+                "replica_se": 0.03670106172333607
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            },
+            "adaptive_all_rules": {
+              "F_upper": {
+                "estimate": 0.03507184832259037,
+                "replica_se": 0.004906800360698519
+              },
+              "K_lower_over_V_squared": {
+                "estimate": 0.28176988228781774,
+                "replica_se": 0.03811742438801286
+              },
+              "paired_K_lower_over_V_squared": {
+                "estimate": 0.32863807832983655,
+                "replica_se": 0.036700557983742874
+              },
+              "simultaneous_raw_K_lower_if_stationary": -1.0
+            }
+          },
+          "fraction_some_exact_size_subgraph_is_sign_upper_without_an_increase": 0.6396484375
+        }
+      ]
+    }
+  ]
+}
