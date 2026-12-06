@@ -94,3 +94,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact checkerboard transport of the original metric score](work/checkerboard-metric-score.md)
 
 [Local checkerboard sweeps with fixed original Ward probes](work/checkerboard-buffered-sweeps.md)
+
+[Exact exterior Ward transport and the local diffusive variance test](work/checkerboard-exterior-filter.md)
