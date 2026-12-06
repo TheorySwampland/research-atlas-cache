@@ -88,3 +88,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Five-frame compact Yukawa null](work/compact-yukawa-five-frame-null.md). Single-mass repair passes; finite exterior rotations detect every normalized three-coefficient Wick tensor for a genuine mass mixture.
 
 [Split FK survivor merge](work/split-fk-survivor-merge.md). Two independent original-weight subgraph samples lower-bound the retained deletion response; one- and two-attachment decorations explain transparency without a multiport estimate.
+
+[Two-crossing upper budget for genuine deletion records](work/two-crossing-deletion-budget.md)
