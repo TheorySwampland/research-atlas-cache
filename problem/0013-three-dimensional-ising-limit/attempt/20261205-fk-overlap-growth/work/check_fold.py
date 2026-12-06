@@ -167,6 +167,73 @@ def free_root_law(sites, u):
     return {k: Q(w, total) for k, w in law.items()}
 
 
+@cache
+def mirror_point(sites, x):
+    if x not in sites:
+        return Q(0)
+    labels = sorted(sites) + [i + 4 for i in sorted(sites)]
+    numerator = denominator = Q(0)
+    for signs in product((-1, 1), repeat=len(labels)):
+        s = dict(zip(labels, signs))
+        aligned = sum(s[i + k] == s[j + k] for k in (0, 4)
+                      for i, j in HALF if i in sites and j in sites)
+        weight = 2**aligned * prod(1 / SEAM[i] for i in sites if s[i] == s[i + 4])
+        numerator += weight * s[x] * s[x + 4]
+        denominator += weight
+    return numerator / denominator
+
+
+def check_surviving_root(table):
+    full = frozenset(range(4))
+    law = remaining_law(table)
+    native = {sites: folded_table((Q(1),) * 4, sites) for sites in law}
+    residual = {}
+    strict_external = False
+    for a, b in combinations_with_replacement(sorted(full), 2):
+        joint = defaultdict(Counter)
+        for sites, probability in law.items():
+            if a not in sites or b not in sites:
+                continue
+            colors = native[sites]
+            vacuum_mass = sum(w for _, _, w in colors[0])
+            for groups, _, weight in colors[parity((a, b))]:
+                root = next(frozenset(g) for g in groups if a in g)
+                assert b in root
+                joint[root][sites - root] += probability * weight / vacuum_mass
+        roots = {root: sum(row.values()) for root, row in joint.items()}
+        for root, row in joint.items():
+            if root not in residual:
+                residual[root] = remaining_law(folded_table(SEAM, full - root))
+            assert {u: w / roots[root] for u, w in row.items()} == residual[root]
+        # Left side from independent single-copy spin sums in each surviving set.
+        mean = Q(0)
+        mixed = Counter()
+        for sites, probability in law.items():
+            if a not in sites or b not in sites:
+                continue
+            numerator = denominator = 0
+            for signs in product((-1, 1), repeat=len(sites)):
+                s = dict(zip(sorted(sites), signs))
+                weight = 2**sum(s[i] == s[j] for i, j in HALF if i in sites and j in sites)
+                denominator += weight
+                numerator += weight * s[a] * s[b]
+            mass = probability * Q(numerator, denominator)
+            mean += mass
+            for x in full - sites:
+                mixed[x] += mass
+        assert mean == sum(roots.values())
+        for x in full:
+            p = mirror_point(full, x)
+            loss = Q(0)
+            for root, mass in roots.items():
+                delta = p - mirror_point(full - root, x)
+                assert delta >= 0
+                strict_external |= (x not in root and a != b and delta > 0)
+                loss += mass * delta
+            assert mean * p - mixed[x] == loss
+    assert strict_external
+
+
 def check_one_step(table):
     old = remaining_law(table)
     u = 1
@@ -303,12 +370,14 @@ def main():
         check_moments(table, rows, k)
     check_fixed_source(table)
     check_ghost(table, rows)
+    check_surviving_root(table)
     check_one_step(table)
     steps = ((1, Q(1, 2)), (0, Q(1, 2)), (1, Q(2, 3)), (2, Q(1, 2)))
     check_reveal(steps)
     check_reveal(steps[::-1])
     check_magnetic_cut()
-    print("Verified moments through order six, two terminal reveal orders, and magnetic survival in every subdomain.")
+    print("Verified moments through order six, all 40 paired-root covariance identities and conditional laws,"
+          " two terminal reveal orders, and magnetic survival in every subdomain.")
 
 
 if __name__ == "__main__":
