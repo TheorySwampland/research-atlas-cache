@@ -303,6 +303,47 @@ def check_symmetric_field(pairs):
         assert predicted == observed
 
 
+def check_successive_roots():
+    full = frozenset(range(4))
+    scale = half_moment(full, 2)
+    neutral = (Q(1),) * 4
+    base = folded_table(neutral, full)
+    vacuum = sum(w for _, _, w in base[0])
+
+    @cache
+    def weighted_roots(sites):
+        tab = folded_table(neutral, sites)
+        denominator = sum(w for _, _, w in tab[0])
+        result = Counter()
+        for a, b in product(sorted(sites.intersection(WINDOW)), repeat=2):
+            for groups, _, weight in tab[parity((a, b))]:
+                root = next(frozenset(group) for group in groups if a in group)
+                result[root] += weight / denominator
+        v = half_moment(sites, 2)
+        assert sum(result.values()) == v
+        assert 3*v*v - half_moment(sites, 4) == 2*sum(
+            w * (v - half_moment(sites - root, 2)) for root, w in result.items())
+        return result
+
+    reports = {(): Q(1)}
+    for k in (1, 2, 3):
+        updated = {}
+        for prefix, mass in reports.items():
+            sites = full.difference(*prefix)
+            for root, weight in weighted_roots(sites).items():
+                updated[prefix + (root,)] = mass * weight / scale
+        reports = updated
+        for prefix, mass in reports.items():
+            assert reports[prefix[::-1]] == mass
+        paired = Q(0)
+        for marks in product(WINDOW, repeat=2*k):
+            for groups, _, weight in base[parity(marks)]:
+                chosen = [next(g for g in groups if a in g) for a in marks[::2]]
+                if len(set(chosen)) == k and all(b in g for b, g in zip(marks[1::2], chosen)):
+                    paired += weight
+        assert paired / (vacuum * scale**k) == sum(reports.values())
+
+
 def check_one_step(table):
     old = remaining_law(table)
     u = 1
@@ -438,6 +479,7 @@ def main():
     pairs = check_surviving_root(table)
     check_reflected_cumulant(table, pairs)
     check_symmetric_field(pairs)
+    check_successive_roots()
     check_one_step(table)
     steps = ((1, Q(1, 2)), (0, Q(1, 2)), (1, Q(2, 3)), (2, Q(1, 2)))
     check_reveal(steps)
@@ -445,7 +487,7 @@ def main():
     check_magnetic_cut()
     print("Verified moments through order six, all 40 paired-root covariance identities and conditional laws,"
           " 16 smoothed reflected cumulants, three complete tilted symmetric-field laws,"
-          " two terminal reveal orders, and magnetic survival in every subdomain.")
+          " three successive pairing masses, two terminal reveal orders, and magnetic survival in every subdomain.")
 
 
 if __name__ == "__main__":
