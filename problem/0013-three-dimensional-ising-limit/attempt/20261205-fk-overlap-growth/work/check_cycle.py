@@ -161,6 +161,64 @@ def check_mirror_face(spins, full_z):
             value += probability * T**(changed.bit_count() - mask.bit_count()) * (odd[changed] / h)**2
         assert value == direct
 
+    # The hidden face site is uniform. Even-set cardinalities make all
+    # square-root likelihood amplitudes rational on this ladder.
+    amplitudes = {}
+    for mask in odd:
+        sources = [mask ^ (1 << u) for u in range(3)]
+        amplitudes[mask] = [T**(s.bit_count() // 2) * even[s] for s in sources]
+    posterior_mean = Fraction(0)
+    for values in amplitudes.values():
+        total = sum(v**2 for v in values)
+        probability = total / (3 * denominator)
+        posterior_mean += probability * sum(values)**2 / total
+    affinities = []
+    for u, v in product(range(3), repeat=2):
+        affinity = sum(a[u] * a[v] for a in amplitudes.values()) / denominator
+        native_corr = Fraction(sum(w * s[u] * s[v + 3] for s, w in spins), full_z)
+        assert T * native_corr <= affinity <= native_corr / T
+        if u != v:
+            same_face = Fraction(sum(w * s[u] * s[v] for s, w in spins), full_z)
+            assert affinity == 2 * T / (1 + T)**2 * (same_face + native_corr)
+        else:
+            assert affinity == 1
+        affinities.append(affinity)
+    assert posterior_mean == sum(affinities) / 3
+
+    # Reveal the FK graph as well as the face source. The remaining candidate
+    # sites are exactly the open seams joining the same pair of child clusters.
+    weighted_counts = full_weight = 0
+    projected = Counter()
+    for mask in range(1 << len(EDGES)):
+        inside = [e for i, e in enumerate(INTERNAL) if mask & (1 << i)]
+        occupied = [e for i, e in enumerate(EDGES) if mask & (1 << i)]
+        labels = partition(inside)
+        submask = mask
+        projected_counts = Counter()
+        while True:
+            degrees = Counter(vertex for i, edge in enumerate(EDGES)
+                              if submask & (1 << i) for vertex in edge)
+            if all(d % 2 == 0 for d in degrees.values()):
+                face_mask = sum(1 << u for i, (u, _) in enumerate(SEAM, len(INTERNAL))
+                                if submask & (1 << i))
+                projected_counts[face_mask] += 1
+            if submask == 0:
+                break
+            submask = (submask - 1) & mask
+        assert len(set(projected_counts.values())) == 1
+        count = sum(1 for u, v in product(range(3), repeat=2)
+                    if (1 << u) ^ (1 << v) in projected_counts)
+        bundles = Counter((labels[u], labels[v]) for u, v in SEAM if (u, v) in occupied)
+        assert count == 3 + sum(n * (n - 1) for n in bundles.values())
+        weight = 2**len(set(partition(occupied)))
+        for face_mask in projected_counts:
+            projected[face_mask] += Fraction(weight, len(projected_counts))
+        weighted_counts += count * weight
+        full_weight += weight
+    for mask, h in even.items():
+        assert projected[mask] / full_weight == T**mask.bit_count() * h**2 / denominator
+    assert Fraction(weighted_counts, 3 * full_weight) <= posterior_mean
+
 
 def main():
     rows = [weights(mask) for mask in range(1 << len(EDGES))]
