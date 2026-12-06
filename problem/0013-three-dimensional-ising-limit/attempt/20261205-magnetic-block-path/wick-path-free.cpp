@@ -19,7 +19,7 @@ constexpr std::array contrast_masks{4, 2, 1, 6, 5, 3};
 
 class FreeChain {
 public:
-    FreeChain(int side, double beta, std::uint64_t seed)
+    FreeChain(int side, double beta, std::uint64_t seed, bool periodic=false, double gate_unit=0.)
         : side_(side), volume_(side * side * side),
           cutoff_(static_cast<std::uint64_t>(-std::expm1(-2 * beta) * 0x1p53)),
           rng_(seed), face_rng_(seed ^ 0xaf82d1e3b75c4906ULL),
@@ -34,6 +34,9 @@ public:
                     if (x + 1 < side) edges_.emplace_back(i, site(x + 1, y, z));
                     if (y + 1 < side) edges_.emplace_back(i, site(x, y + 1, z));
                     if (z + 1 < side) edges_.emplace_back(i, site(x, y, z + 1));
+                    if (periodic && x+1==side) edges_.emplace_back(i,site(0,y,z));
+                    if (periodic && y+1==side) edges_.emplace_back(i,site(x,0,z));
+                    if (periodic && z+1==side) edges_.emplace_back(i,site(x,y,0));
                     block_[i] = ((x / 2) * half + y / 2) * half + z / 2;
                     for (int k = 0; k < 4; ++k) {
                         const int c = corners[k];
@@ -44,8 +47,9 @@ public:
                 }
             }
         }
-        const auto count = static_cast<std::size_t>(3 * side * side * (side - 1));
-        if (edges_.size() != count) throw std::runtime_error("incorrect free edge count");
+        const auto count = static_cast<std::size_t>(3 * side * side * (periodic ? side : side-1));
+        if (edges_.size() != count) throw std::runtime_error("incorrect edge count");
+        if (gate_unit>0) prepare_hierarchy(gate_unit);
         for (int k = 0; k < 4; ++k) {
             auto& mark = marks_[k];
             double total = 0;
@@ -77,8 +81,15 @@ public:
 
     void sweep() {
         std::fill(cluster_.begin(), cluster_.end(), -1);
-        for (const auto [a, b] : edges_) {
-            if (spin_[a] == spin_[b] && (rng_() >> 11) < cutoff_) join(a, b);
+        std::size_t first=0;
+        for (int level=0;level<(hierarchy_ ? 3 : 1);++level) {
+            const auto last=hierarchy_ ? level_end_[level] : edges_.size();
+            for (std::size_t j=first; j<last; ++j) {
+                const auto [a,b]=edges_[j];
+                if (spin_[a]==spin_[b] && (rng_() >> 11)<cutoff_) join(a,b);
+            }
+            if (hierarchy_) update_hierarchy(level);
+            first=last;
         }
         for (int i = 0; i < volume_; ++i) {
             if (cluster_[i] < 0) color_[i] = rng_() >> 63 ? 1 : -1;
@@ -294,7 +305,178 @@ public:
         out.write(reinterpret_cast<const char*>(&mean), sizeof(mean));
     }
 
+    // Keep the original FK connectivity. Emit a sparse histogram of component
+    // size and contact flags; independent cluster signs are integrated downstream.
+    void write_contact_histogram(std::ostream& out) {
+        if (contact_sites_.empty()) {
+            const int middle = side_ / 2;
+            const int width = side_ / 8;
+            for (int x=0; x<side_; ++x) for (int y=0; y<side_; ++y)
+                for (int z=0; z<side_; ++z) {
+                    const int center=(x==middle)+(y==middle)+(z==middle);
+                    const int grid=(x>0 && x%width==0)+(y>0 && y%width==0)+(z>0 && z%width==0);
+                    unsigned flags=0;
+                    if (center==3) flags|=1;
+                    if (x==middle && y==middle) flags|=2;
+                    if (center>=2) flags|=4;
+                    if (x==middle) flags|=8;
+                    if (grid>=2) flags|=16;
+                    if (grid>=1) flags|=32;
+                    if (x==middle && y>=side_/4 && y<3*side_/4 && z>=side_/4 && z<3*side_/4) flags|=64;
+                    if (flags) contact_sites_.emplace_back(site(x,y,z),flags);
+                }
+            contact_flags_.resize(volume_);
+        }
+        std::fill(contact_flags_.begin(),contact_flags_.end(),0);
+        for (const auto [i,mask] : contact_sites_) contact_flags_[root(i)] |= mask;
+        emit_contact_histogram(out);
+    }
+
+    void write_hierarchy_histogram(std::ostream& out) {
+        locate_hierarchy();
+        const std::uint32_t middle=std::count_if(nodes_[1].begin(),nodes_[1].end(),
+                                                  [](const Node& b){return b.active;});
+        const std::uint32_t top=nodes_[2].front().active;
+        out.write(reinterpret_cast<const char*>(&middle),sizeof(middle));
+        out.write(reinterpret_cast<const char*>(&top),sizeof(top));
+        emit_contact_histogram(out);
+    }
+
+    void write_hierarchy_windows(std::ostream& out) {
+        locate_hierarchy();
+        if (window_mass_.empty()) window_mass_.resize(volume_);
+        std::vector<int> touched;
+        for (int i=0;i<4;++i) for (const auto [x,w] : marks_[i]) {
+            const int id=root(x);
+            auto& m=window_mass_[id];
+            if (!(m[0]+m[1]+m[2]+m[3])) touched.push_back(id);
+            m[i]+=w;
+            m[4+i]+=w*w;
+        }
+        // Ten pair masses, the sum and the maximum of the four-window
+        // products. Inactive components supply independent site spins.
+        std::array<std::array<double,12>,4> report{};
+        for (const int id : touched) {
+            auto& m=window_mass_[id];
+            const double prod=m[0]*m[1]*m[2]*m[3];
+            for (int g=0;g<4;++g) {
+                const bool kept=g==3 || ((contact_flags_[id]>>g)&1u);
+                auto& a=report[g];
+                int k=0;
+                for (int i=0;i<4;++i) for (int j=i;j<4;++j)
+                    a[k++]+=kept ? m[i]*m[j] : (i==j ? m[4+i] : 0.);
+                if (kept) {
+                    a[10]+=prod;
+                    a[11]=std::max(a[11],prod);
+                }
+            }
+            m.fill(0.);
+        }
+        for (const auto& row : report) out.write(reinterpret_cast<const char*>(row.data()),sizeof(row));
+    }
+
 private:
+    std::vector<std::array<double,8>> window_mass_;
+    void locate_hierarchy() {
+        std::fill(contact_flags_.begin(),contact_flags_.end(),0);
+        for (int level=0;level<3;++level) for (const auto& b : nodes_[level]) {
+            const unsigned bits=4u | (b.active ? 2u : 0u) | (level==0 ? 1u : 0u);
+            for (const int x : b.line) contact_flags_[root(x)] |= bits;
+        }
+    }
+
+    struct Node {
+        std::vector<int> line;
+        std::vector<int> children;
+        bool active=false;
+        bool supplied=false;
+    };
+    bool hierarchy_=false;
+    std::array<std::vector<Node>,3> nodes_;
+    std::array<std::size_t,3> level_end_{};
+    std::array<double,3> gate_threshold_{};
+
+    void prepare_hierarchy(double unit) {
+        hierarchy_=true;
+        contact_flags_.resize(volume_);
+        std::array<std::vector<std::pair<int,int>>,3> stages;
+        auto cell=[&](int site_id,int b) {
+            const int n=side_/b;
+            return ((site_id/(side_*side_)/b)*n+((site_id/side_)%side_)/b)*n+(site_id%side_)/b;
+        };
+        for (const auto [a,b] : edges_) {
+            const int j=cell(a,side_/4)==cell(b,side_/4) ? 0 : (cell(a,side_/2)==cell(b,side_/2) ? 1 : 2);
+            stages[j].emplace_back(a,b);
+        }
+        edges_.clear();
+        for (int level=0;level<3;++level) {
+            edges_.insert(edges_.end(),stages[level].begin(),stages[level].end());
+            level_end_[level]=edges_.size();
+            const int n=4>>level, width=side_/n;
+            gate_threshold_[level]=.5*unit*std::pow(1./n,2.25);
+            nodes_[level].resize(n*n*n);
+            for (int x=0;x<n;++x) for (int y=0;y<n;++y) for (int z=0;z<n;++z) {
+                auto& node=nodes_[level][(x*n+y)*n+z];
+                const int i=x*width, j=y*width, k=z*width, c=width/2;
+                for (int u=0;u<width;++u) {
+                    node.line.push_back(site(i+c,j+c,k+u));
+                    if (level>0 && u!=c) {
+                        node.line.push_back(site(i+u,j+c,k+c));
+                        node.line.push_back(site(i+c,j+u,k+c));
+                    }
+                }
+                if (level>0) for (int dx=0;dx<2;++dx) for (int dy=0;dy<2;++dy)
+                    for (int dz=0;dz<2;++dz)
+                        node.children.push_back(((2*x+dx)*(2*n)+2*y+dy)*(2*n)+2*z+dz);
+            }
+        }
+    }
+
+    void update_hierarchy(int level) {
+        for (auto& b : nodes_[level]) {
+            int votes=0;
+            for (const int child : b.children) votes+=nodes_[level-1][child].supplied;
+            b.active=(level==0 || votes>=4);
+            if (level==2) continue;
+            int largest=0;
+            auto inspect=[&](const Node& reached) {
+                for (const int i : reached.line) largest=std::max(largest,-cluster_[root(i)]);
+            };
+            if (b.active) inspect(b);
+            for (const int child : b.children) inspect(nodes_[level-1][child]);
+            b.supplied=largest>=gate_threshold_[level];
+        }
+    }
+
+    void emit_contact_histogram(std::ostream& out) {
+        // Most components are small. Count them without hashing or sorting sites.
+        constexpr int small=192;
+        std::array<std::array<int,128>,small> histogram{};
+        std::vector<std::uint32_t> large;
+        for (int i=0; i<volume_; ++i) if (cluster_[i]<0) {
+            const int size=-cluster_[i], mask=contact_flags_[i];
+            if (size<small) ++histogram[size][mask];
+            else large.push_back((static_cast<std::uint32_t>(size)<<7)|mask);
+        }
+        std::sort(large.begin(),large.end());
+        std::vector<std::uint32_t> packed;
+        for (int n=1; n<small; ++n) for (int mask=0; mask<128; ++mask)
+            if (histogram[n][mask]) {
+                packed.push_back((static_cast<std::uint32_t>(n)<<7)|mask);
+                packed.push_back(histogram[n][mask]);
+            }
+        for (std::size_t i=0; i<large.size();) {
+            std::size_t j=i+1;
+            while (j<large.size() && large[j]==large[i]) ++j;
+            packed.push_back(large[i]);
+            packed.push_back(static_cast<std::uint32_t>(j-i));
+            i=j;
+        }
+        const auto pairs=static_cast<std::uint32_t>(packed.size()/2);
+        out.write(reinterpret_cast<const char*>(&pairs),sizeof(pairs));
+        out.write(reinterpret_cast<const char*>(packed.data()),packed.size()*sizeof(packed[0]));
+    }
+
     int side_;
     int volume_;
     std::uint64_t cutoff_;
@@ -312,6 +494,8 @@ private:
     std::vector<int> block_;
     std::vector<std::uint8_t> tile_;
     std::vector<int> tree_leaf_;
+    std::vector<std::pair<int,unsigned>> contact_sites_;
+    std::vector<std::uint8_t> contact_flags_;
     std::vector<std::array<int,3>> tree_edges_;
     std::vector<std::int8_t> block_sums_;
     std::vector<int> cluster_type_;
@@ -370,30 +554,39 @@ private:
 int main(int argc, char** argv) {
     static_assert(std::endian::native == std::endian::little && sizeof(double) == 8);
     try {
-        if (argc != 7 && argc != 8) throw std::runtime_error("expected side beta seed burn kept output [orbit|tile-orbit|face-report|tree-report|total-orbit|small-cell]");
+        if (argc<7 || argc>9) throw std::runtime_error("expected side beta seed burn kept output [mode [hierarchy-unit]]");
+        const std::string_view mode=argc>=8 ? std::string_view(argv[7]) : std::string_view{};
+        const bool windows=mode=="window-free" || mode=="window-torus";
+        const bool hierarchy = argc==9 && (mode=="hierarchy-free" || mode=="hierarchy-torus" || windows);
+        const double unit=hierarchy ? std::stod(argv[8]) : 0.;
+        if (argc==9 && (!hierarchy || !std::isfinite(unit) || unit<=0)) throw std::runtime_error("invalid hierarchy mode or unit");
         const bool orbit = argc == 8 && std::string_view(argv[7]) == "orbit";
         const bool tiles = argc == 8 && std::string_view(argv[7]) == "tile-orbit";
         const bool faces = argc == 8 && std::string_view(argv[7]) == "face-report";
         const bool tree = argc == 8 && std::string_view(argv[7]) == "tree-report";
         const bool total = argc == 8 && std::string_view(argv[7]) == "total-orbit";
         const bool small = argc == 8 && std::string_view(argv[7]) == "small-cell";
-        if (argc == 8 && !orbit && !tiles && !faces && !tree && !total && !small) throw std::runtime_error("unknown output mode");
+        const bool contacts = argc == 8 && std::string_view(argv[7]) == "contact-histogram";
+        if (argc == 8 && !orbit && !tiles && !faces && !tree && !total && !small && !contacts) throw std::runtime_error("unknown output mode");
         const int side = std::stoi(argv[1]);
         const double beta = std::stod(argv[2]);
         const auto seed = std::stoull(argv[3]);
         const int burn = std::stoi(argv[4]);
         const int kept = std::stoi(argv[5]);
-        if (side < 8 || side > ((tree || total) ? 128 : 64) || (side & (side - 1)) || !std::isfinite(beta)
+        if (side < 8 || side > ((tree || total || contacts || hierarchy) ? 128 : 64) || (side & (side - 1)) || !std::isfinite(beta)
             || beta < 0 || burn < 0 || kept < 1) {
             throw std::invalid_argument("invalid free-box parameters");
         }
         std::ofstream output(argv[6], std::ios::binary);
         output.exceptions(std::ios::failbit | std::ios::badbit);
-        FreeChain chain(side, beta, seed);
+        FreeChain chain(side, beta, seed, hierarchy && (mode=="hierarchy-torus" || mode=="window-torus"),unit);
         for (int i = 0; i < burn; ++i) chain.sweep();
         for (int i = 0; i < kept; ++i) {
             chain.sweep();
-            if (small) chain.write_small_cell(output);
+            if (windows) chain.write_hierarchy_windows(output);
+            else if (hierarchy) chain.write_hierarchy_histogram(output);
+            else if (contacts) chain.write_contact_histogram(output);
+            else if (small) chain.write_small_cell(output);
             else if (total) chain.write_total_orbit(output);
             else if (tree) chain.write_tree_report(output);
             else if (faces) chain.write_face_report(output);
