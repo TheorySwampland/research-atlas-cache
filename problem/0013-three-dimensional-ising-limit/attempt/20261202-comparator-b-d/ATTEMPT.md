@@ -96,3 +96,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Local checkerboard sweeps with fixed original Ward probes](work/checkerboard-buffered-sweeps.md)
 
 [Exact exterior Ward transport and the local diffusive variance test](work/checkerboard-exterior-filter.md)
+
+[Area-order variance of the native diagonal strain sheet](work/diagonal-shear-area-variance.md)
