@@ -1,0 +1,459 @@
+{
+  "fit_rule": {
+    "relative_slope_floor": 0.05,
+    "absolute_slope_floor": 1e-12,
+    "maximum_amplitude_factor": 16,
+    "monotonicity_grid_points": 17,
+    "minimum_importance_ess_fraction": 0.5
+  },
+  "basis": "N and H, where H is half the oriented face-diagonal sum",
+  "size": {
+    "8": {
+      "fine_coupling": 0.21938080111160888,
+      "pilot_sha256": "1e7d4cabcb8e6e95c11b4517275729d6d5c807b0aaecec443e97212104f106ba",
+      "training_chains": [
+        {
+          "replica": 0,
+          "seed": 11467128835329051214,
+          "draws": 4096,
+          "file_sha256": "0168d97c156960786cda31ad47fa30b309e3f3457a84e1cb40e641b530ef3ebd"
+        },
+        {
+          "replica": 1,
+          "seed": 5926228488258181241,
+          "draws": 4096,
+          "file_sha256": "2719a8f11e56395bec82b7640b850212da47e501a10e10f2a76ae0817b68ce2d"
+        },
+        {
+          "replica": 2,
+          "seed": 3064008593391741995,
+          "draws": 4096,
+          "file_sha256": "1d004a38427b910edebf8d05dd2aada57b478cf390f722e159d50fb46a766a93"
+        },
+        {
+          "replica": 3,
+          "seed": 113701862054355058,
+          "draws": 4096,
+          "file_sha256": "b975c4e2a42b948586d90bfe8afa5044f7fb59f27e92aedf30f5cc06b2ba7a33"
+        }
+      ],
+      "stage": [
+        {
+          "side": 4,
+          "input_C": 0.12164865966635321,
+          "mixed_target_C": 0.1340509970509168,
+          "chosen_profile": "nearest",
+          "strength_nn_half_face": [
+            0.004831246259477213,
+            0.0
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.002231687704201034,
+              "C": 0.1340509970509168,
+              "F": 0.026584412547058872,
+              "K": 0.027324596883975844,
+              "importance_ess": 16159.50208406965,
+              "minimum_signed_slope": 5.293486410736263
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.004831246259477213,
+              "minimum_signed_slope": 2.4452982040576554,
+              "C": 0.13405099705091691,
+              "F": 0.02655194619713534,
+              "K": 0.02735706323389946,
+              "importance_ess": 16119.00630126989
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.004154907276530107,
+              "minimum_signed_slope": 2.848188206678607,
+              "C": 0.13405099705091664,
+              "F": 0.026612452370120856,
+              "K": 0.027296557060913728,
+              "importance_ess": 16168.226573832055
+            }
+          }
+        },
+        {
+          "side": 2,
+          "input_C": 0.13405099705091691,
+          "mixed_target_C": 0.1401143916474103,
+          "chosen_profile": "nearest",
+          "strength_nn_half_face": [
+            0.007422635483525864,
+            0.0
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.003198792164828258,
+              "C": 0.1401143916474103,
+              "F": 0.029015370262330177,
+              "K": 0.02988075797784146,
+              "importance_ess": 15987.963189448861,
+              "minimum_signed_slope": 1.8455198411293725
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.007422635483525864,
+              "minimum_signed_slope": 0.7880558742466646,
+              "C": 0.14011439164740916,
+              "F": 0.028826904062863812,
+              "K": 0.03006922417730687,
+              "importance_ess": 15949.680672032802
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.005631468806686305,
+              "minimum_signed_slope": 1.0574639668827082,
+              "C": 0.14011439164741057,
+              "F": 0.029165044222086513,
+              "K": 0.02973108401808536,
+              "importance_ess": 15999.248140546417
+            }
+          }
+        }
+      ]
+    },
+    "16": {
+      "fine_coupling": 0.22090697125513203,
+      "pilot_sha256": "9c7e45be0c88c4c98f4f01708b0e7c33c38a6e3f96ea456b63d9a3a5f29fef97",
+      "training_chains": [
+        {
+          "replica": 0,
+          "seed": 15846909381579939379,
+          "draws": 4096,
+          "file_sha256": "490883e5a2796da15a5640da637f2fd20f3a81645becdac29df61f5ec09213a3"
+        },
+        {
+          "replica": 1,
+          "seed": 12153127918656533569,
+          "draws": 4096,
+          "file_sha256": "efea5a764d6d6bcda552cac8abdab549c467f251d5975c05a3b51e6d1b13b0a1"
+        },
+        {
+          "replica": 2,
+          "seed": 4705591039109883356,
+          "draws": 4096,
+          "file_sha256": "03ac2d82b7d1566cd3deb5ba1f05d7dccc88d55b29ebc3d7d4ffe9bc023b778d"
+        },
+        {
+          "replica": 3,
+          "seed": 9129793571428005669,
+          "draws": 4096,
+          "file_sha256": "75b6c9fd05060d828b4c346abc362beefed8b106419f102524e48ef4bc4ee2ea"
+        }
+      ],
+      "stage": [
+        {
+          "side": 8,
+          "input_C": 0.061196804534974114,
+          "mixed_target_C": 0.06533715072561692,
+          "chosen_profile": "nearest",
+          "strength_nn_half_face": [
+            0.001234426021659267,
+            0.0
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.0005612745011036853,
+              "C": 0.06533715072561692,
+              "F": 0.00585429855953975,
+              "K": 0.0069525312352862025,
+              "importance_ess": 16252.916793380455,
+              "minimum_signed_slope": 7.1586132334388495
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.001234426021659267,
+              "minimum_signed_slope": 3.2562701700161982,
+              "C": 0.06533715072561612,
+              "F": 0.005851280039495854,
+              "K": 0.006955549755329784,
+              "importance_ess": 16226.849637555248
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.0010296749616941863,
+              "minimum_signed_slope": 3.902343063422651,
+              "C": 0.06533715072561677,
+              "F": 0.005856782856914386,
+              "K": 0.006950046937911505,
+              "importance_ess": 16259.696002034521
+            }
+          }
+        },
+        {
+          "side": 4,
+          "input_C": 0.06533715072561612,
+          "mixed_target_C": 0.06796404909462536,
+          "chosen_profile": "half_face",
+          "strength_nn_half_face": [
+            0.0,
+            0.0036536598748627097
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.0019276396866728784,
+              "C": 0.06796404909462536,
+              "F": 0.00627827309458736,
+              "K": 0.0075790628134225786,
+              "importance_ess": 16021.755681259763,
+              "minimum_signed_slope": 1.3214647623262206
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.0040871297463924506,
+              "minimum_signed_slope": 0.6225616390548737,
+              "C": 0.06796404909462515,
+              "F": 0.006278704335786329,
+              "K": 0.007578631572223526,
+              "importance_ess": 15981.78329101993
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.0036536598748627097,
+              "minimum_signed_slope": 0.6989031232713467,
+              "C": 0.06796404909462495,
+              "F": 0.006277958861621573,
+              "K": 0.007579377046388197,
+              "importance_ess": 16031.582161541535
+            }
+          }
+        },
+        {
+          "side": 2,
+          "input_C": 0.06796404909462495,
+          "mixed_target_C": 0.06854826563381507,
+          "chosen_profile": "nearest",
+          "strength_nn_half_face": [
+            0.003410341130939923,
+            0.0
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.0014677431480229364,
+              "C": 0.06854826563381507,
+              "F": 0.00639672451997969,
+              "K": 0.007699869644232524,
+              "importance_ess": 16000.10927086309,
+              "minimum_signed_slope": 0.3922861662601423
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.003410341130939923,
+              "minimum_signed_slope": 0.16818005386262364,
+              "C": 0.06854826563381482,
+              "F": 0.006385547076886958,
+              "K": 0.007711047087325155,
+              "importance_ess": 15991.317764670608
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.002581415873652143,
+              "minimum_signed_slope": 0.22410611239751868,
+              "C": 0.06854826563381504,
+              "F": 0.006405460687182979,
+              "K": 0.0076911334770292245,
+              "importance_ess": 16001.777475915871
+            }
+          }
+        }
+      ]
+    },
+    "32": {
+      "fine_coupling": 0.22141455763733559,
+      "pilot_sha256": "f47e30433c090db00c8db755856407b4b0fb22599a8b5d26c0488bdfb79f7adc",
+      "training_chains": [
+        {
+          "replica": 0,
+          "seed": 14404405351425996539,
+          "draws": 4096,
+          "file_sha256": "d0407beaefcdc726ec57a603113c0ca193538fac44f4b468ac0b76366d25472d"
+        },
+        {
+          "replica": 1,
+          "seed": 17419137046898378150,
+          "draws": 4096,
+          "file_sha256": "ba5b12e073d19f6807240959e6fbd09789c80a1954a6cf7617bbe11b832d3186"
+        },
+        {
+          "replica": 2,
+          "seed": 3881656759573090450,
+          "draws": 4096,
+          "file_sha256": "d446ef4e209dae73a443d9fa3e05774ed9f515b292221b2937ff1e203f97355a"
+        },
+        {
+          "replica": 3,
+          "seed": 17426500623790659177,
+          "draws": 4096,
+          "file_sha256": "0d7a73c432381aaafcdcda825b72e889fbbdf2095addc19d03027092926e8c4b"
+        }
+      ],
+      "stage": [
+        {
+          "side": 16,
+          "input_C": 0.03118956745873816,
+          "mixed_target_C": 0.033030894010866244,
+          "chosen_profile": "nearest",
+          "strength_nn_half_face": [
+            0.0003252848918929745,
+            0.0
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.00014845024520344826,
+              "C": 0.033030894010866244,
+              "F": 0.0015931190518297252,
+              "K": 0.0016800008256415133,
+              "importance_ess": 16291.201415767562,
+              "minimum_signed_slope": 12.060023930806047
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.0003252848918929745,
+              "minimum_signed_slope": 5.5066138483616465,
+              "C": 0.033030894010866105,
+              "F": 0.0015925713570585575,
+              "K": 0.0016805485204126533,
+              "importance_ess": 16277.742079684842
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.00027314155996394204,
+              "minimum_signed_slope": 6.5534100824444,
+              "C": 0.03303089401086616,
+              "F": 0.0015935563496921681,
+              "K": 0.0016795635277790536,
+              "importance_ess": 16294.173796063305
+            }
+          }
+        },
+        {
+          "side": 8,
+          "input_C": 0.033030894010866105,
+          "mixed_target_C": 0.034551138718609035,
+          "chosen_profile": "half_face",
+          "strength_nn_half_face": [
+            0.0,
+            0.0013232966157888932
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.0007025381753791469,
+              "C": 0.034551138718609035,
+              "F": 0.0017161253756877734,
+              "K": 0.00186521818456992,
+              "importance_ess": 16061.434163957567,
+              "minimum_signed_slope": 2.107892524497537
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.0014989798464613143,
+              "minimum_signed_slope": 0.9881989738755752,
+              "C": 0.03455113871860882,
+              "F": 0.0017165349176102962,
+              "K": 0.0018648086426473521,
+              "importance_ess": 16019.50960548471
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.0013232966157888932,
+              "minimum_signed_slope": 1.1196935506219619,
+              "C": 0.034551138718608994,
+              "F": 0.001715696534299072,
+              "K": 0.0018656470259586127,
+              "importance_ess": 16069.411250572686
+            }
+          }
+        },
+        {
+          "side": 4,
+          "input_C": 0.034551138718608994,
+          "mixed_target_C": 0.03517811858463335,
+          "chosen_profile": "nearest",
+          "strength_nn_half_face": [
+            0.0035181175613654666,
+            0.0
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.0016875396674045679,
+              "C": 0.03517811858463335,
+              "F": 0.0017668757687846575,
+              "K": 0.0019456243126789216,
+              "importance_ess": 15942.128314874086,
+              "minimum_signed_slope": 0.3624086974187185
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.0035181175613654666,
+              "minimum_signed_slope": 0.17425421465619817,
+              "C": 0.03517811858463344,
+              "F": 0.0017665180895421967,
+              "K": 0.001945981991921401,
+              "importance_ess": 15914.052462203328
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.0032505298406294296,
+              "minimum_signed_slope": 0.18815448276252028,
+              "C": 0.03517811858463331,
+              "F": 0.0017671242932768086,
+              "K": 0.0019453757881867614,
+              "importance_ess": 15945.224574582471
+            }
+          }
+        },
+        {
+          "side": 2,
+          "input_C": 0.03517811858463344,
+          "mixed_target_C": 0.03525106911544222,
+          "chosen_profile": "nearest",
+          "strength_nn_half_face": [
+            0.001600902559694211,
+            0.0
+          ],
+          "fallback": null,
+          "candidate": {
+            "mixed": {
+              "amplitude": 0.0007096923950059974,
+              "C": 0.03525106911544222,
+              "F": 0.0017734887792122157,
+              "K": 0.001954424842132837,
+              "importance_ess": 15905.123921288035,
+              "minimum_signed_slope": 0.10204616253792514
+            },
+            "nearest": {
+              "status": "matched",
+              "amplitude": 0.001600902559694211,
+              "minimum_signed_slope": 0.04518542353177836,
+              "C": 0.03525106911544216,
+              "F": 0.001772771429463741,
+              "K": 0.001955142191881299,
+              "importance_ess": 15902.371703912679
+            },
+            "half_face": {
+              "status": "matched",
+              "amplitude": 0.0012766301854775165,
+              "minimum_signed_slope": 0.056860739006146785,
+              "C": 0.0352510691154421,
+              "F": 0.001774067211589483,
+              "K": 0.001953846409755546,
+              "importance_ess": 15906.002978230328
+            }
+          }
+        }
+      ]
+    }
+  }
+}

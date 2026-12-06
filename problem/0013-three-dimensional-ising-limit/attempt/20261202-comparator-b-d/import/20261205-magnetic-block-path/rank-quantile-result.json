@@ -1,0 +1,231 @@
+{
+  "format": "rank-quantile-threshold/1",
+  "threshold": "five proposals per parent from its already frozen median-threshold descendants and exact interface law; freeze max(1, median D)",
+  "bit": "2 raised to 1[D >= frozen threshold], with at most two expected attempts at each parent invocation",
+  "one_sidedness": "D - 1[D>=m] is nondecreasing for every fixed integer m>=1",
+  "controls": "same native amplitude draws for all-zero, every parent threshold one, and recursive median thresholds",
+  "matched_roots": "two independent complete root proposals per amplitude on identical frozen median descendants; each is coupled to the exact median and saturated root rejection draws",
+  "root_probabilities": "pooled outer-r no-source and globally X-weighted root indicator probabilities; root gain uses exact rejection-normalized samples conditional on each amplitude r",
+  "raw_covariance": "two independent proposals give unbiased conditional covariance averaged over r; its sensitivity column omits 1+P_r(I) and only divides by native V squared",
+  "uncertainty": "whole-replica jackknife plus disjoint native audit uncertainty for normalized estimates",
+  "exact_toy": {
+    "proposal_D_masses": [
+      "1/4",
+      "1/2",
+      "1/4"
+    ],
+    "X": "1[D==2]",
+    "bare_X": "1/4",
+    "1": {
+      "endpoint": "2/7",
+      "root_gain": "1/28"
+    },
+    "2": {
+      "endpoint": "2/5",
+      "root_gain": "3/20"
+    }
+  },
+  "cases": [
+    {
+      "L": 8,
+      "boundary": "torus",
+      "draws": {
+        "replicas": 12,
+        "burn": 512,
+        "kept": 768
+      },
+      "independent_native_audit": "raw/native-sign/periodic/L8/audit-pairs",
+      "mean_exact_local_CFTP_proposals": 4862.177517361111,
+      "largest_CFTP_horizon": 8,
+      "frozen_root_threshold_quantiles": [
+        5.0,
+        12.0,
+        18.0,
+        36.0,
+        104.0
+      ],
+      "estimates": {
+        "native_V": {
+          "value": 0.3603519423934792,
+          "se": 0.0006406194178812615
+        },
+        "independent_native_K_over_V_squared": {
+          "value": 0.29356080235881427,
+          "se": 0.0033257131180445534
+        },
+        "native_witness_over_V_squared": {
+          "value": 0.29816432199980714,
+          "se": 0.0061786223336012976
+        },
+        "fixed_zero_K_over_V_squared": {
+          "value": 0.01296279160960557,
+          "se": 0.0007540755379221625
+        },
+        "saturated_one_K_over_V_squared": {
+          "value": 0.011921381671047563,
+          "se": 0.0006380613537774147
+        },
+        "median_threshold_K_over_V_squared": {
+          "value": 0.014885304840783077,
+          "se": 0.000655718206571575
+        },
+        "root_unweighted_on_median_children_K_over_V_squared": {
+          "value": 0.01346500422594283,
+          "se": 0.0006368467164590446
+        },
+        "root_saturated_on_median_children_K_over_V_squared": {
+          "value": 0.01346500422594283,
+          "se": 0.0006368467164590446
+        },
+        "paired_saturated_one_minus_zero": {
+          "value": -0.0010414099385580079,
+          "se": 0.0009856416180218047
+        },
+        "paired_median_minus_zero": {
+          "value": 0.0019225132311775064,
+          "se": 0.0006606489408020344
+        },
+        "paired_median_minus_saturated_one": {
+          "value": 0.002963923169735514,
+          "se": 0.0010374514349747255
+        },
+        "paired_median_root_gain_over_unweighted_root": {
+          "value": 0.0014203006148402475,
+          "se": 0.00037790970165909265
+        },
+        "paired_median_root_gain_over_saturated_root": {
+          "value": 0.0014203006148402475,
+          "se": 0.00037790970165909265
+        },
+        "median_root_gain_relative_to_base": {
+          "value": 0.10548088890338221,
+          "se": 0.030015375015335837
+        },
+        "root_indicator_unsourced_before": {
+          "value": 0.5334201388888888,
+          "se": 0.004752734787594371
+        },
+        "root_indicator_source_weighted_before": {
+          "value": 0.6599497102198958,
+          "se": 0.02011498691501838
+        },
+        "root_indicator_source_enrichment_before": {
+          "value": 0.12652957133100695,
+          "se": 0.018018210867458275
+        },
+        "root_indicator_unsourced_after": {
+          "value": 0.6762695312499999,
+          "se": 0.00344603712313693
+        },
+        "root_indicator_source_weighted_after": {
+          "value": 0.7859901007970022,
+          "se": 0.017363617285932904
+        },
+        "root_indicator_source_enrichment_after": {
+          "value": 0.10972056954700227,
+          "se": 0.015716906267403748
+        },
+        "root_indicator_unscaled_conditional_covariance": {
+          "value": 4.68128692907875e-05,
+          "se": 1.2028828448637816e-05
+        },
+        "root_indicator_covariance_over_V_squared_without_root_denominator": {
+          "value": 0.0014420207763440075,
+          "se": 0.0003705708097814864
+        },
+        "expected_root_acceptance_from_proposal_indicator": {
+          "value": 0.7667100694444444,
+          "se": 0.0023763673937972213
+        },
+        "actual_first_root_acceptance": {
+          "value": 0.7628580729166666,
+          "se": 0.002973880394232198
+        },
+        "old_root_saturates_frequency_on_same_children": {
+          "value": 0.9999457465277778,
+          "se": 5.425347222217288e-05
+        },
+        "old_root_first_acceptance": {
+          "value": 0.9999457465277778,
+          "se": 5.425347222217288e-05
+        },
+        "paired_median_root_D_gain": {
+          "value": 1.1533745659722285,
+          "se": 0.0287187650304499
+        },
+        "child_threshold": {
+          "value": 1.4425862630208333,
+          "se": 0.007338319983548532
+        },
+        "root_threshold": {
+          "value": 21.4267578125,
+          "se": 0.18198746128498794
+        },
+        "child_probe_rank": {
+          "value": 1.271516927083334,
+          "se": 0.008868941674182212
+        },
+        "root_probe_rank": {
+          "value": 21.565668402777774,
+          "se": 0.18004801851673444
+        },
+        "zero_child_rank": {
+          "value": 1.2699924045138886,
+          "se": 0.010603317795539835
+        },
+        "one_child_rank": {
+          "value": 1.468655056423611,
+          "se": 0.007668722017857871
+        },
+        "median_child_rank": {
+          "value": 1.5363701714409723,
+          "se": 0.009785725664021756
+        },
+        "zero_root_rank": {
+          "value": 21.166775173611107,
+          "se": 0.20255868819707476
+        },
+        "one_root_rank": {
+          "value": 21.4599609375,
+          "se": 0.16572242635485765
+        },
+        "base_root_rank": {
+          "value": 21.526095920138886,
+          "se": 0.19230354751771067
+        },
+        "old_root_rank": {
+          "value": 21.526746961805554,
+          "se": 0.19192535705084307
+        },
+        "median_root_rank": {
+          "value": 22.679470486111114,
+          "se": 0.18401996064491216
+        },
+        "zero_child_acceptance": {
+          "value": 1.0,
+          "se": 0.0
+        },
+        "zero_root_acceptance": {
+          "value": 1.0,
+          "se": 0.0
+        },
+        "one_child_acceptance": {
+          "value": 0.8059907078436731,
+          "se": 0.0015140386503416344
+        },
+        "one_root_acceptance": {
+          "value": 1.0,
+          "se": 0.0
+        },
+        "median_child_acceptance": {
+          "value": 0.7585238373420097,
+          "se": 0.0008892186689775278
+        },
+        "median_root_acceptance": {
+          "value": 0.7520809531581525,
+          "se": 0.0025638495287891878
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "format": "rank-cap/1",
+  "beta": "0.221654626",
+  "amplitudes": "four independently seeded original replicas, frozen before calibration or sampling the modified conditional geometry",
+  "full_geometry": "All original eligible colored edges are assigned to their smallest dyadic parent. Child draws retain their full row-generating edge sets. Merge on a common original site/color basis with the corner fourth coordinate eliminated, then evaluate the unchanged four windows.",
+  "feedback": "At each nonleaf parent, generate two independent proposals from the already frozen child laws and its exact crossing law. Set k=1 iff at least one has D>0. Complete this for every parent using an independent calibration RNG before generating the reported adaptive draw.",
+  "production": "For each recursive candidate independently draw every full child conditional model and the complete crossing-group FK law. Accept with probability 2^(min(D,k)-k). A rejection restarts independent child and interface draws. Each interface component is sampled by exact monotone coupling from the past; the run aborts in case of a noncoalesced proposal.",
+  "one_sidedness": "D=sum_j rank(W_j)-rank(sum_j W_j) increases when an edge is added. Conditional on the independently frozen caps, the model is the original conditional color-edge law tilted by the decreasing factor product_parents 2^(-max(D-k,0)). Positive association of the native rank law bounds its increasing four-source span witness from above.",
+  "normalization": "four times the four-source indicator mass, in units of native V squared from an independent audit. The whole-replica jackknife estimates the finite-chain sampling error.",
+  "tail_rule": "Widths 2 have singleton-site children with zero ranks, hence D=0 and k=0, equivalent to any fixed cap there.",
+  "magnetic_bit_landing": {
+    "functional": "Color-zero face parity at x=1 in child (0,0,0), applied only to rows contributed by that child. These toy edges use axis states of that color.",
+    "same_face_square": {
+      "cycle": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "D": 1,
+      "restored_face_bit": 0
+    },
+    "cycle_through_two_faces": {
+      "cycle": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ]
+      ],
+      "D": 1,
+      "restored_face_bit": 1
+    },
+    "implementation": "Retain the row interval contributed by the selected child. Add one column containing the fixed face-coordinate functional of each row of that child, and zero for other groups. The rank increment is dim ell(N); the deleted dim(N intersect ker ell) increases as the group spans grow."
+  },
+  "exact_toy": {
+    "fixture": "two independent corner-to-corner interfaces; each has four candidate colors and rank redundancy iff all four open",
+    "witness": "both interfaces are fully open",
+    "proposal_D_distribution": [
+      "389376/390625",
+      "1248/390625",
+      "1/390625"
+    ],
+    "cap_one_acceptance": "195937/390625",
+    "feedback_probability_k_one": "974221249/152587890625",
+    "witness_probability": {
+      "zero": "1/390625",
+      "feedback": "30087282711915937/11678755283355712890625",
+      "one": "1/195937",
+      "native": "1/97969"
+    }
+  },
+  "size": [
+    {
+      "boundary": "torus",
+      "L": 4,
+      "kept_per_chain": 1024,
+      "burn": 512,
+      "replicas": 8,
+      "independent_native_audit": "raw/native-sign/periodic/L4/audit-pairs",
+      "independent_native_audit_replicas": 12,
+      "nonempty_exact_interface_draws": 666142,
+      "largest_interface_CFTP_horizon": 8,
+      "witness_over_native_V_squared": {
+        "reference_native_V": {
+          "value": 1.0,
+          "replica_se": 0.0
+        },
+        "independent_native_K_over_V_squared": {
+          "value": 0.1376469638198614,
+          "replica_se": 0.0014436828196539575
+        },
+        "original": {
+          "value": 0.13775634765625,
+          "replica_se": 0.004920541232258966
+        },
+        "fixed_zero": {
+          "value": 0.02850341796875,
+          "replica_se": 0.0011440619693814634
+        },
+        "fixed_one": {
+          "value": 0.029439290364583336,
+          "replica_se": 0.0017732237328318054
+        },
+        "feedback": {
+          "value": 0.029073079427083332,
+          "replica_se": 0.0014524999388510391
+        },
+        "paired_fixed_one_minus_zero": {
+          "value": 0.0009358723958333356,
+          "replica_se": 0.0021692607253324396
+        },
+        "paired_feedback_minus_zero": {
+          "value": 0.0005696614583333322,
+          "replica_se": 0.002047022505557093
+        },
+        "paired_fixed_one_minus_feedback": {
+          "value": 0.00036621093750000347,
+          "replica_se": 0.0024666105829832196
+        }
+      },
+      "layer": [
+        {
+          "j": 1,
+          "parent_side": 2,
+          "parents": 8,
+          "chosen_cap_one_fraction": {
+            "value": 0.0,
+            "replica_se": 0.0
+          },
+          "calibration_D_positive_frequency": null,
+          "calibration_mean_D": null,
+          "model": {
+            "fixed_zero": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 0.0,
+                "replica_se": 0.0
+              },
+              "production_proposals_including_discarded_parents": 65536,
+              "production_accepted_calls": 65536,
+              "production_acceptance_fraction": 1.0
+            },
+            "fixed_one": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 0.0,
+                "replica_se": 0.0
+              },
+              "production_proposals_including_discarded_parents": 66720,
+              "production_accepted_calls": 66720,
+              "production_acceptance_fraction": 1.0
+            },
+            "feedback": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 0.0,
+                "replica_se": 0.0
+              },
+              "production_proposals_including_discarded_parents": 66440,
+              "production_accepted_calls": 66440,
+              "production_acceptance_fraction": 1.0
+            }
+          }
+        },
+        {
+          "j": 2,
+          "parent_side": 4,
+          "parents": 1,
+          "chosen_cap_one_fraction": {
+            "value": 0.997802734375,
+            "replica_se": 0.0004425424644409012
+          },
+          "calibration_D_positive_frequency": {
+            "value": 0.9691162109375,
+            "replica_se": 0.0008394117289731263
+          },
+          "calibration_mean_D": {
+            "value": 7.12982177734375,
+            "replica_se": 0.0678622131183295
+          },
+          "model": {
+            "fixed_zero": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 7.07568359375,
+                "replica_se": 0.07960161127128779
+              },
+              "production_proposals_including_discarded_parents": 8192,
+              "production_accepted_calls": 8192,
+              "production_acceptance_fraction": 1.0
+            },
+            "fixed_one": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 7.1614990234375,
+                "replica_se": 0.08333581824230854
+              },
+              "production_proposals_including_discarded_parents": 8340,
+              "production_accepted_calls": 8192,
+              "production_acceptance_fraction": 0.9822541966426859
+            },
+            "feedback": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 7.2166748046875,
+                "replica_se": 0.07229965469192717
+              },
+              "production_proposals_including_discarded_parents": 8305,
+              "production_accepted_calls": 8192,
+              "production_acceptance_fraction": 0.9863937387116195
+            }
+          }
+        }
+      ],
+      "positive_witness_samples": {
+        "original": 1256,
+        "fixed_zero": 381,
+        "fixed_one": 400,
+        "feedback": 369
+      },
+      "mean_open_edge_fraction": {
+        "original": 0.38154423383609637,
+        "fixed_zero": 0.3287324094091052,
+        "fixed_one": 0.32912735608938243,
+        "feedback": 0.3299572051452178
+      },
+      "raw": [
+        "raw/rank-cap/torus/L4/replica-00-1024-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L4/replica-01-1024-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L4/replica-02-1024-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L4/replica-03-1024-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L4/replica-04-1024-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L4/replica-05-1024-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L4/replica-06-1024-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L4/replica-07-1024-512-a824ca388887cd.npz"
+      ]
+    },
+    {
+      "boundary": "torus",
+      "L": 8,
+      "kept_per_chain": 512,
+      "burn": 512,
+      "replicas": 8,
+      "independent_native_audit": "raw/native-sign/periodic/L8/audit-pairs",
+      "independent_native_audit_replicas": 12,
+      "nonempty_exact_interface_draws": 9318193,
+      "largest_interface_CFTP_horizon": 8,
+      "witness_over_native_V_squared": {
+        "reference_native_V": {
+          "value": 0.3603519423934792,
+          "replica_se": 0.0006406194178812615
+        },
+        "independent_native_K_over_V_squared": {
+          "value": 0.29356080235881427,
+          "replica_se": 0.0033257131180445534
+        },
+        "original": {
+          "value": 0.3051063068582983,
+          "replica_se": 0.01765162370762787
+        },
+        "fixed_zero": {
+          "value": 0.011146019225414147,
+          "replica_se": 0.0007062595281239417
+        },
+        "fixed_one": {
+          "value": 0.011448503493940677,
+          "replica_se": 0.0005800646348705405
+        },
+        "feedback": {
+          "value": 0.012630477693273797,
+          "replica_se": 0.0004437137888184544
+        },
+        "paired_fixed_one_minus_zero": {
+          "value": 0.00030248426852652957,
+          "replica_se": 0.0006053225118429955
+        },
+        "paired_feedback_minus_zero": {
+          "value": 0.0014844584678596496,
+          "replica_se": 0.0008664460419548273
+        },
+        "paired_fixed_one_minus_feedback": {
+          "value": -0.00118197419933312,
+          "replica_se": 0.0007985286931017453
+        }
+      },
+      "layer": [
+        {
+          "j": 1,
+          "parent_side": 2,
+          "parents": 64,
+          "chosen_cap_one_fraction": {
+            "value": 0.0,
+            "replica_se": 0.0
+          },
+          "calibration_D_positive_frequency": null,
+          "calibration_mean_D": null,
+          "model": {
+            "fixed_zero": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 0.0,
+                "replica_se": 0.0
+              },
+              "production_proposals_including_discarded_parents": 262144,
+              "production_accepted_calls": 262144,
+              "production_acceptance_fraction": 1.0
+            },
+            "fixed_one": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 0.0,
+                "replica_se": 0.0
+              },
+              "production_proposals_including_discarded_parents": 324280,
+              "production_accepted_calls": 324280,
+              "production_acceptance_fraction": 1.0
+            },
+            "feedback": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 0.0,
+                "replica_se": 0.0
+              },
+              "production_proposals_including_discarded_parents": 309384,
+              "production_accepted_calls": 309384,
+              "production_acceptance_fraction": 1.0
+            }
+          }
+        },
+        {
+          "j": 2,
+          "parent_side": 4,
+          "parents": 8,
+          "chosen_cap_one_fraction": {
+            "value": 0.8331298828125,
+            "replica_se": 0.00132200353036858
+          },
+          "calibration_D_positive_frequency": {
+            "value": 0.6356201171875,
+            "replica_se": 0.002450978722558401
+          },
+          "calibration_mean_D": {
+            "value": 1.299530029296875,
+            "replica_se": 0.011655814473165476
+          },
+          "model": {
+            "fixed_zero": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 1.293121337890625,
+                "replica_se": 0.011137578178435355
+              },
+              "production_proposals_including_discarded_parents": 32768,
+              "production_accepted_calls": 32768,
+              "production_acceptance_fraction": 1.0
+            },
+            "fixed_one": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 1.496368408203125,
+                "replica_se": 0.007812832075963326
+              },
+              "production_proposals_including_discarded_parents": 40535,
+              "production_accepted_calls": 32768,
+              "production_acceptance_fraction": 0.8083878130011102
+            },
+            "feedback": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 1.464599609375,
+                "replica_se": 0.010543168642845314
+              },
+              "production_proposals_including_discarded_parents": 38673,
+              "production_accepted_calls": 32768,
+              "production_acceptance_fraction": 0.8473094924107258
+            }
+          }
+        },
+        {
+          "j": 3,
+          "parent_side": 8,
+          "parents": 1,
+          "chosen_cap_one_fraction": {
+            "value": 1.0,
+            "replica_se": 0.0
+          },
+          "calibration_D_positive_frequency": {
+            "value": 1.0,
+            "replica_se": 0.0
+          },
+          "calibration_mean_D": {
+            "value": 22.011962890625,
+            "replica_se": 0.27068105720527774
+          },
+          "model": {
+            "fixed_zero": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 21.5849609375,
+                "replica_se": 0.282132173028947
+              },
+              "production_proposals_including_discarded_parents": 4096,
+              "production_accepted_calls": 4096,
+              "production_acceptance_fraction": 1.0
+            },
+            "fixed_one": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 22.0048828125,
+                "replica_se": 0.27524291370100695
+              },
+              "production_proposals_including_discarded_parents": 4096,
+              "production_accepted_calls": 4096,
+              "production_acceptance_fraction": 1.0
+            },
+            "feedback": {
+              "mean_D_on_final_configuration_per_parent": {
+                "value": 21.966064453125,
+                "replica_se": 0.26076542162463384
+              },
+              "production_proposals_including_discarded_parents": 4096,
+              "production_accepted_calls": 4096,
+              "production_acceptance_fraction": 1.0
+            }
+          }
+        }
+      ],
+      "positive_witness_samples": {
+        "original": 3693,
+        "fixed_zero": 2663,
+        "fixed_one": 2767,
+        "feedback": 2724
+      },
+      "mean_open_edge_fraction": {
+        "original": 0.362118120652742,
+        "fixed_zero": 0.32177858036061235,
+        "fixed_one": 0.32346500895517655,
+        "feedback": 0.3230957051652331
+      },
+      "raw": [
+        "raw/rank-cap/torus/L8/replica-00-512-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L8/replica-01-512-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L8/replica-02-512-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L8/replica-03-512-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L8/replica-04-512-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L8/replica-05-512-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L8/replica-06-512-512-a824ca388887cd.npz",
+        "raw/rank-cap/torus/L8/replica-07-512-512-a824ca388887cd.npz"
+      ]
+    }
+  ]
+}

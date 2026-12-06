@@ -1,0 +1,727 @@
+{
+  "reference": "independent binary leaves with one quadratic-quartic potential for every dyadic block",
+  "calibration": "replicas 0\u20133 determine d^2 = native block second moment; a sets the reference scaled second moment to 1 at each stage",
+  "comparison": "replicas 4\u20137 estimate native window quantities, with delete-one-replica jackknife standard errors",
+  "validation": {
+    "direct_L4_enumeration": [
+      {
+        "levels": [
+          {
+            "d": 4.0,
+            "a": 0.6,
+            "u": 0.15
+          },
+          {
+            "d": 16.0,
+            "a": 0.8,
+            "u": 0.07
+          }
+        ],
+        "max_abs_error": 2.42861286636753e-17
+      },
+      {
+        "levels": [
+          {
+            "d": 4.0,
+            "a": -0.8,
+            "u": 0.07
+          },
+          {
+            "d": 16.0,
+            "a": -0.6,
+            "u": 0.2
+          }
+        ],
+        "max_abs_error": 1.2576745200831851e-17
+      },
+      {
+        "levels": [
+          {
+            "d": 4.0,
+            "a": 0.0,
+            "u": 0.0
+          },
+          {
+            "d": 64.0,
+            "a": 90.0,
+            "u": 0.0
+          }
+        ],
+        "max_abs_error": 2.1094237467877974e-15
+      }
+    ],
+    "strong_L8_tail_tilt": {
+      "aligned_log_probability_before": -354.89135644669204,
+      "aligned_log_probability_after": -6.525060390507434,
+      "max_abs_error": 4.7628567756419216e-14
+    }
+  },
+  "size": [
+    {
+      "L": 8,
+      "beta": 0.221654626,
+      "native_kept_per_replica": 4096,
+      "native_training_block_second_moment": [
+        24.717281341552734,
+        873.3565979003906,
+        44008.071533203125
+      ],
+      "native_validation": {
+        "V": {
+          "estimate": 0.35917737683122375,
+          "se": 0.0015736479810560626
+        },
+        "C": {
+          "estimate": 0.15402639778014163,
+          "se": 0.0020713185051897424
+        },
+        "F": {
+          "estimate": 0.03253518477933352,
+          "se": 0.0020437175000443284
+        },
+        "pair": {
+          "estimate": 0.07116855731465566,
+          "se": 0.0019160272724701236
+        },
+        "K": {
+          "estimate": 0.03863337253532213,
+          "se": 0.00034220508079697447
+        }
+      },
+      "native_validation_K_over_V_squared": 0.2994640358356321,
+      "design": [
+        {
+          "u": 0.05,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 1.676877469369856,
+              "d": 4.971647749142404,
+              "u": 0.05,
+              "second_moment_scaled": 0.9999999999999314,
+              "min_log_probability": -2.477187679385289,
+              "aligned_edge_log_probability": -2.477187679385289,
+              "probability_sum_error": 2.220446049250313e-16
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 2.4293693256665847,
+              "d": 29.55260729445696,
+              "u": 0.05,
+              "second_moment_scaled": 0.9999999999999251,
+              "min_log_probability": -10.661732307837722,
+              "aligned_edge_log_probability": -10.661732307837722,
+              "probability_sum_error": 6.661338147750939e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 3.9028137177560893,
+              "d": 209.78100851412438,
+              "u": 0.05,
+              "second_moment_scaled": 1.0000000000000986,
+              "min_log_probability": -65.40623437397076,
+              "aligned_edge_log_probability": -65.40623437397076,
+              "probability_sum_error": 4.440892098500626e-16
+            }
+          ],
+          "C": 0.15101513371598468,
+          "F": 0.033089763675129474,
+          "K": 0.03532694815864072,
+          "C_over_native_C": 0.9804496884459036,
+          "C_over_native_V": 0.42044723152746394,
+          "F_over_native_V_squared": 0.25649311785922096,
+          "K_over_native_V_squared": 0.2738345056381056,
+          "pair_over_native_pair": 0.9613334092369078,
+          "K_over_C_squared": 1.5490490793158882,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.2351116500686713,
+            "w4_sum_absolute_terms": 0.05837583425583981
+          }
+        },
+        {
+          "u": 0.15,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 1.9339682612232991,
+              "d": 4.971647749142404,
+              "u": 0.15,
+              "second_moment_scaled": 1.0000000000001126,
+              "min_log_probability": -2.564048438678949,
+              "aligned_edge_log_probability": -2.564048438678949,
+              "probability_sum_error": 0.0
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 2.723562810881731,
+              "d": 29.55260729445696,
+              "u": 0.15,
+              "second_moment_scaled": 0.9999999999998765,
+              "min_log_probability": -12.285517740380243,
+              "aligned_edge_log_probability": -12.285517740380243,
+              "probability_sum_error": 2.220446049250313e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 4.242465916532012,
+              "d": 209.78100851412438,
+              "u": 0.15,
+              "second_moment_scaled": 1.0000000000000142,
+              "min_log_probability": -80.062881744717,
+              "aligned_edge_log_probability": -80.062881744717,
+              "probability_sum_error": 1.1102230246251565e-15
+            }
+          ],
+          "C": 0.15192898603519553,
+          "F": 0.03140420665126878,
+          "K": 0.03784304374177913,
+          "C_over_native_C": 0.9863827773993653,
+          "C_over_native_V": 0.4229915240641296,
+          "F_over_native_V_squared": 0.24342763390399752,
+          "K_over_native_V_squared": 0.2933378543862879,
+          "pair_over_native_pair": 0.9730034302492163,
+          "K_over_C_squared": 1.6394749333864551,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.23381275431235057,
+            "w4_sum_absolute_terms": 0.056780418189873394
+          }
+        },
+        {
+          "u": 0.3,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 2.3154372486018246,
+              "d": 4.971647749142404,
+              "u": 0.3,
+              "second_moment_scaled": 0.9999999999999651,
+              "min_log_probability": -2.7092753767167057,
+              "aligned_edge_log_probability": -2.7092753767167057,
+              "probability_sum_error": 2.220446049250313e-16
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 3.1386924700748295,
+              "d": 29.55260729445696,
+              "u": 0.3,
+              "second_moment_scaled": 0.9999999999999115,
+              "min_log_probability": -14.954138900120402,
+              "aligned_edge_log_probability": -14.954138900120402,
+              "probability_sum_error": 1.1102230246251565e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 4.699937248559536,
+              "d": 209.78100851412438,
+              "u": 0.3,
+              "second_moment_scaled": 1.0000000000000964,
+              "min_log_probability": -104.19774420916141,
+              "aligned_edge_log_probability": -104.19774420916141,
+              "probability_sum_error": 4.440892098500626e-16
+            }
+          ],
+          "C": 0.15304988426501548,
+          "F": 0.0297376555810622,
+          "K": 0.04053514563954169,
+          "C_over_native_C": 0.9936600898988754,
+          "C_over_native_V": 0.42611226134360103,
+          "F_over_native_V_squared": 0.230509473343359,
+          "K_over_native_V_squared": 0.314205504458713,
+          "pair_over_native_pair": 0.9874135976918658,
+          "K_over_C_squared": 1.730476582780231,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.23209177647976836,
+            "w4_sum_absolute_terms": 0.05511311668398464
+          }
+        }
+      ]
+    },
+    {
+      "L": 16,
+      "beta": 0.221654626,
+      "native_kept_per_replica": 4096,
+      "native_training_block_second_moment": [
+        23.228124618530273,
+        712.1401901245117,
+        27579.677490234375,
+        1429335.46484375
+      ],
+      "native_validation": {
+        "V": {
+          "estimate": 0.17663105849761318,
+          "se": 0.0018784781353455647
+        },
+        "C": {
+          "estimate": 0.07644482781729682,
+          "se": 0.003057735862252448
+        },
+        "F": {
+          "estimate": 0.007802250767346393,
+          "se": 0.0007620536268979563
+        },
+        "pair": {
+          "estimate": 0.017521668517609425,
+          "se": 0.0013973513420949546
+        },
+        "K": {
+          "estimate": 0.009719417750263032,
+          "se": 0.0006413025809797649
+        }
+      },
+      "native_validation_K_over_V_squared": 0.31153446950672137,
+      "design": [
+        {
+          "u": 0.05,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 1.5164923259580974,
+              "d": 4.819556475292127,
+              "u": 0.05,
+              "second_moment_scaled": 1.0000000000001739,
+              "min_log_probability": -2.6126514235810725,
+              "aligned_edge_log_probability": -2.6126514235810725,
+              "probability_sum_error": 0.0
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 1.9744488012767079,
+              "d": 26.6859549224777,
+              "u": 0.05,
+              "second_moment_scaled": 1.0000000000000817,
+              "min_log_probability": -12.175877684040495,
+              "aligned_edge_log_probability": -12.175877684040495,
+              "probability_sum_error": 6.661338147750939e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 2.6417556146477637,
+              "d": 166.07130242830752,
+              "u": 0.05,
+              "second_moment_scaled": 0.9999999999998286,
+              "min_log_probability": -77.98938655941419,
+              "aligned_edge_log_probability": -77.98938655941419,
+              "probability_sum_error": 4.440892098500626e-16
+            },
+            {
+              "j": 4,
+              "side": 16,
+              "a": 4.015459912043809,
+              "d": 1195.5481859146246,
+              "u": 0.05,
+              "second_moment_scaled": 0.9999999999999956,
+              "min_log_probability": -585.279582446827,
+              "aligned_edge_log_probability": -585.279582446827,
+              "probability_sum_error": 4.440892098500626e-16
+            }
+          ],
+          "C": 0.07685935040724126,
+          "F": 0.008565459008339653,
+          "K": 0.00915662022672964,
+          "C_over_native_C": 1.005422506685935,
+          "C_over_native_V": 0.43514063189673896,
+          "F_over_native_V_squared": 0.27454687068805605,
+          "K_over_native_V_squared": 0.2934952378944237,
+          "pair_over_native_pair": 1.0114378786049087,
+          "K_over_C_squared": 1.5500359927197624,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.11773557995110573,
+            "w4_sum_absolute_terms": 0.014705178852120825
+          }
+        },
+        {
+          "u": 0.15,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 1.7844278883544575,
+              "d": 4.819556475292127,
+              "u": 0.15,
+              "second_moment_scaled": 0.9999999999998476,
+              "min_log_probability": -2.721381682170672,
+              "aligned_edge_log_probability": -2.721381682170672,
+              "probability_sum_error": 1.1102230246251565e-16
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 2.287541067840607,
+              "d": 26.6859549224777,
+              "u": 0.15,
+              "second_moment_scaled": 0.9999999999998537,
+              "min_log_probability": -14.671994008789746,
+              "aligned_edge_log_probability": -14.671994008789746,
+              "probability_sum_error": 4.440892098500626e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 2.988920676906673,
+              "d": 166.07130242830752,
+              "u": 0.15,
+              "second_moment_scaled": 0.9999999999998236,
+              "min_log_probability": -103.8345022420507,
+              "aligned_edge_log_probability": -103.8345022420507,
+              "probability_sum_error": 8.881784197001252e-16
+            },
+            {
+              "j": 4,
+              "side": 16,
+              "a": 4.418417408540279,
+              "d": 1195.5481859146246,
+              "u": 0.15,
+              "second_moment_scaled": 0.9999999999999618,
+              "min_log_probability": -801.2674178466702,
+              "aligned_edge_log_probability": -801.2674178466702,
+              "probability_sum_error": 4.440892098500626e-16
+            }
+          ],
+          "C": 0.0775457137794173,
+          "F": 0.008076979965266764,
+          "K": 0.009963033211411166,
+          "C_over_native_C": 1.0144010522824591,
+          "C_over_native_V": 0.43902649080521233,
+          "F_over_native_V_squared": 0.25888975382580937,
+          "K_over_native_V_squared": 0.3193430250604083,
+          "pair_over_native_pair": 1.029583065023035,
+          "K_over_C_squared": 1.6568224946129215,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.11674150186749424,
+            "w4_sum_absolute_terms": 0.014152405900519497
+          }
+        },
+        {
+          "u": 0.3,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 2.1798079795021295,
+              "d": 4.819556475292127,
+              "u": 0.3,
+              "second_moment_scaled": 1.0000000000001392,
+              "min_log_probability": -2.906176215289433,
+              "aligned_edge_log_probability": -2.906176215289433,
+              "probability_sum_error": 1.1102230246251565e-16
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 2.7196894907441447,
+              "d": 26.6859549224777,
+              "u": 0.3,
+              "second_moment_scaled": 0.99999999999995,
+              "min_log_probability": -18.79006625361521,
+              "aligned_edge_log_probability": -18.79006625361521,
+              "probability_sum_error": 4.440892098500626e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 3.4408299182742894,
+              "d": 166.07130242830752,
+              "u": 0.3,
+              "second_moment_scaled": 1.0000000000000646,
+              "min_log_probability": -146.21403013823456,
+              "aligned_edge_log_probability": -146.21403013823456,
+              "probability_sum_error": 0.0
+            },
+            {
+              "j": 4,
+              "side": 16,
+              "a": 4.910648215932383,
+              "d": 1195.5481859146246,
+              "u": 0.3,
+              "second_moment_scaled": 1.0000000000001061,
+              "min_log_probability": -1155.4039014431453,
+              "aligned_edge_log_probability": -1155.4039014431453,
+              "probability_sum_error": 4.440892098500626e-16
+            }
+          ],
+          "C": 0.07822621272043612,
+          "F": 0.007666144858677548,
+          "K": 0.010691876211071216,
+          "C_over_native_C": 1.0233028833212472,
+          "C_over_native_V": 0.4428791481283751,
+          "F_over_native_V_squared": 0.2457213418617753,
+          "K_over_native_V_squared": 0.34270447767897033,
+          "pair_over_native_pair": 1.0477324720130847,
+          "K_over_C_squared": 1.747226921210447,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.11561440672875695,
+            "w4_sum_absolute_terms": 0.013663212324222514
+          }
+        }
+      ]
+    },
+    {
+      "L": 32,
+      "beta": 0.221654626,
+      "native_kept_per_replica": 4096,
+      "native_training_block_second_moment": [
+        22.651473701000214,
+        650.739550113678,
+        21978.979221343994,
+        884968.4107971191,
+        46487072.201416016
+      ],
+      "native_validation": {
+        "V": {
+          "estimate": 0.08778929480176817,
+          "se": 0.0012232941364528325
+        },
+        "C": {
+          "estimate": 0.038055335824737184,
+          "se": 0.0015755411327006842
+        },
+        "F": {
+          "estimate": 0.002034875419605623,
+          "se": 0.00016133556627779733
+        },
+        "pair": {
+          "estimate": 0.004343219854860311,
+          "se": 0.0003576720409187088
+        },
+        "K": {
+          "estimate": 0.0023083444352546877,
+          "se": 0.00020139283380895808
+        }
+      },
+      "native_validation_K_over_V_squared": 0.29951425086597566,
+      "design": [
+        {
+          "u": 0.05,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 1.4560515630618056,
+              "d": 4.759356437691992,
+              "u": 0.05,
+              "second_moment_scaled": 1.0000000000000182,
+              "min_log_probability": -2.668914443997738,
+              "aligned_edge_log_probability": -2.668914443997738,
+              "probability_sum_error": 0.0
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 1.798290413256609,
+              "d": 25.50959721582601,
+              "u": 0.05,
+              "second_moment_scaled": 1.0000000000000766,
+              "min_log_probability": -12.92632426900484,
+              "aligned_edge_log_probability": -12.92632426900484,
+              "probability_sum_error": 6.661338147750939e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 2.1772957924010825,
+              "d": 148.25309177667762,
+              "u": 0.05,
+              "second_moment_scaled": 0.9999999999998758,
+              "min_log_probability": -85.57809124598569,
+              "aligned_edge_log_probability": -85.57809124598569,
+              "probability_sum_error": 8.881784197001252e-16
+            },
+            {
+              "j": 4,
+              "side": 16,
+              "a": 2.7684509932697097,
+              "d": 940.7275964896104,
+              "u": 0.05,
+              "second_moment_scaled": 1.0000000000000244,
+              "min_log_probability": -651.319660921919,
+              "aligned_edge_log_probability": -651.319660921919,
+              "probability_sum_error": 2.4424906541753444e-15
+            },
+            {
+              "j": 5,
+              "side": 32,
+              "a": 4.109093294692684,
+              "d": 6818.142870416842,
+              "u": 0.05,
+              "second_moment_scaled": 0.9999999999998563,
+              "min_log_probability": -5143.963280267242,
+              "aligned_edge_log_probability": -5143.963280267242,
+              "probability_sum_error": 5.551115123125783e-15
+            }
+          ],
+          "C": 0.03918383931875272,
+          "F": 0.002203134923708206,
+          "K": 0.002402984867565288,
+          "C_over_native_C": 1.0296542776343591,
+          "C_over_native_V": 0.44633960675081663,
+          "F_over_native_V_squared": 0.2858630177338877,
+          "K_over_native_V_squared": 0.31179411592953327,
+          "pair_over_native_pair": 1.0605311140579226,
+          "K_over_C_squared": 1.5650818757153386,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.05936242862150683,
+            "w4_sum_absolute_terms": 0.0037337355600509554
+          }
+        },
+        {
+          "u": 0.15,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 1.7283947317557704,
+              "d": 4.759356437691992,
+              "u": 0.15,
+              "second_moment_scaled": 1.0000000000000209,
+              "min_log_probability": -2.787923663900206,
+              "aligned_edge_log_probability": -2.787923663900206,
+              "probability_sum_error": 3.3306690738754696e-16
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 2.1190896632020326,
+              "d": 25.50959721582601,
+              "u": 0.15,
+              "second_moment_scaled": 0.9999999999999909,
+              "min_log_probability": -15.94415181698375,
+              "aligned_edge_log_probability": -15.94415181698375,
+              "probability_sum_error": 2.220446049250313e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 2.529045925353671,
+              "d": 148.25309177667762,
+              "u": 0.15,
+              "second_moment_scaled": 0.9999999999999449,
+              "min_log_probability": -119.89410663366482,
+              "aligned_edge_log_probability": -119.89410663366482,
+              "probability_sum_error": 8.881784197001252e-16
+            },
+            {
+              "j": 4,
+              "side": 16,
+              "a": 3.1447092391769047,
+              "d": 940.7275964896104,
+              "u": 0.15,
+              "second_moment_scaled": 1.0000000000000258,
+              "min_log_probability": -954.8145750525109,
+              "aligned_edge_log_probability": -954.8145750525109,
+              "probability_sum_error": 2.220446049250313e-16
+            },
+            {
+              "j": 5,
+              "side": 32,
+              "a": 4.540561123674024,
+              "d": 6818.142870416842,
+              "u": 0.15,
+              "second_moment_scaled": 1.000000000000056,
+              "min_log_probability": -7615.5039229534395,
+              "aligned_edge_log_probability": -7615.5039229534395,
+              "probability_sum_error": 8.881784197001252e-16
+            }
+          ],
+          "C": 0.03957707725174044,
+          "F": 0.0020766499798513366,
+          "K": 0.0026223851515193553,
+          "C_over_native_C": 1.0399875968513745,
+          "C_over_native_V": 0.45081894485093094,
+          "F_over_native_V_squared": 0.26945123679404054,
+          "K_over_native_V_squared": 0.3402619263154796,
+          "pair_over_native_pair": 1.0819243069429707,
+          "K_over_C_squared": 1.6742065625423923,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.058770853765486096,
+            "w4_sum_absolute_terms": 0.003579082341276924
+          }
+        },
+        {
+          "u": 0.3,
+          "levels": [
+            {
+              "j": 1,
+              "side": 2,
+              "a": 2.129214204216737,
+              "d": 4.759356437691992,
+              "u": 0.3,
+              "second_moment_scaled": 1.000000000000048,
+              "min_log_probability": -2.991604996719575,
+              "aligned_edge_log_probability": -2.991604996719575,
+              "probability_sum_error": 1.1102230246251565e-16
+            },
+            {
+              "j": 2,
+              "side": 4,
+              "a": 2.557502349495678,
+              "d": 25.50959721582601,
+              "u": 0.3,
+              "second_moment_scaled": 0.9999999999999989,
+              "min_log_probability": -20.923230802339127,
+              "aligned_edge_log_probability": -20.923230802339127,
+              "probability_sum_error": 4.440892098500626e-16
+            },
+            {
+              "j": 3,
+              "side": 8,
+              "a": 2.982139559571465,
+              "d": 148.25309177667762,
+              "u": 0.3,
+              "second_moment_scaled": 0.9999999999998799,
+              "min_log_probability": -175.83837679686147,
+              "aligned_edge_log_probability": -175.83837679686147,
+              "probability_sum_error": 0.0
+            },
+            {
+              "j": 4,
+              "side": 16,
+              "a": 3.605392149573504,
+              "d": 940.7275964896104,
+              "u": 0.3,
+              "second_moment_scaled": 0.9999999999999851,
+              "min_log_probability": -1447.7309968403047,
+              "aligned_edge_log_probability": -1447.7309968403047,
+              "probability_sum_error": 1.1102230246251565e-15
+            },
+            {
+              "j": 5,
+              "side": 32,
+              "a": 5.037106161832298,
+              "d": 6818.142870416842,
+              "u": 0.3,
+              "second_moment_scaled": 1.0000000000000955,
+              "min_log_probability": -11627.607392317524,
+              "aligned_edge_log_probability": -11627.607392317524,
+              "probability_sum_error": 1.3322676295501878e-15
+            }
+          ],
+          "C": 0.03992195346044774,
+          "F": 0.0019776782576213323,
+          "K": 0.0028036088466731326,
+          "C_over_native_C": 1.0490500896985173,
+          "C_over_native_V": 0.4547473988781109,
+          "F_over_native_V_squared": 0.25660937455377025,
+          "K_over_native_V_squared": 0.36377621580545283,
+          "pair_over_native_pair": 1.1008623242832,
+          "K_over_C_squared": 1.7591134681004506,
+          "rounding": {
+            "w2_sum_absolute_terms": 0.058163379439690764,
+            "w4_sum_absolute_terms": 0.0034538040263487257
+          }
+        }
+      ]
+    }
+  ]
+}

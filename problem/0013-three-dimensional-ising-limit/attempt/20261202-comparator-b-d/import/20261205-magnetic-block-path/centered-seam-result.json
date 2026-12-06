@@ -1,0 +1,572 @@
+{
+  "format": "centered-seam/1",
+  "sampling": "independent exact ancestral draws, using binary conditional sums of eight child blocks and uniform masks at fixed leaf-block count",
+  "normalization": "native held-out window V is treated as a fixed physical unit; errors come from independent reference replicas",
+  "centered_score": "beta times the sum over all original cross-octant edges of (spin_even\u2212mean_even)(spin_odd\u2212mean_odd)",
+  "ordinary_score": "beta times the original top seam spin products, including both parallel periodic faces; lower-level hierarchical potentials are kept",
+  "decomposition": "the ordinary score additionally contains beta times the seam sum of mean_even*spin_odd + mean_odd*spin_even \u2212 mean_even*mean_odd",
+  "quadratic_response": "at t=0 the exact centered slope vanishes; C and F centered second derivatives use covariance with the exact conditional variance of the odd spins weighted by the even seam field",
+  "importance_gate": {
+    "ess_minimum": 1000,
+    "ess_fraction_minimum": 0.02,
+    "maximum_largest_weight_fraction": 0.01
+  },
+  "exact_L4_check": {
+    "seam_edges": 96,
+    "odd_child_positive_counts": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "centered_conditional_mean": -1.0269562977782698e-16,
+    "enumerated_conditional_variance": 2.8144914377295924,
+    "covariance_formula_variance": 2.814491437729593,
+    "absolute_variance_error": 4.440892098500626e-16
+  },
+  "size": [
+    {
+      "L": 8,
+      "beta": 0.221654626,
+      "levels": [
+        {
+          "j": 1,
+          "side": 2,
+          "a": 1.9339682612232991,
+          "d": 4.971647749142404,
+          "u": 0.15,
+          "second_moment_scaled": 1.0000000000001126,
+          "min_log_probability": -2.564048438678949,
+          "aligned_edge_log_probability": -2.564048438678949,
+          "probability_sum_error": 0.0
+        },
+        {
+          "j": 2,
+          "side": 4,
+          "a": 2.723562810881731,
+          "d": 29.55260729445696,
+          "u": 0.15,
+          "second_moment_scaled": 0.9999999999998765,
+          "min_log_probability": -12.285517740380243,
+          "aligned_edge_log_probability": -12.285517740380243,
+          "probability_sum_error": 2.220446049250313e-16
+        },
+        {
+          "j": 3,
+          "side": 8,
+          "a": 4.242465916532012,
+          "d": 209.78100851412438,
+          "u": 0.15,
+          "second_moment_scaled": 1.0000000000000142,
+          "min_log_probability": -80.062881744717,
+          "aligned_edge_log_probability": -80.062881744717,
+          "probability_sum_error": 1.1102230246251565e-15
+        }
+      ],
+      "draws_per_replica": 8192,
+      "raw_prefix": "L8-5ad3737e7e63",
+      "replicas": 8,
+      "native_V": {
+        "estimate": 0.35917737683122375,
+        "se": 0.0015736479810560626
+      },
+      "seam_edges": 384,
+      "exact_H": {
+        "C": 0.15192898603519553,
+        "F": 0.03140420665126878,
+        "K": 0.03784304374177913,
+        "root_mean_square": 0.16787747014314175
+      },
+      "exact_H_K_over_native_V_squared": 0.2933378543862879,
+      "exact_centered_first_derivative": {
+        "C": 0.0,
+        "F": 0.0,
+        "K": 0.0
+      },
+      "baseline": {
+        "C": {
+          "value": 0.15097924650505112,
+          "replica_se": 0.0005586896648902636
+        },
+        "F": {
+          "value": 0.030340933265427472,
+          "replica_se": 0.00032793544522575927
+        },
+        "K": {
+          "value": 0.0380432653602715,
+          "replica_se": 0.0005278463361116064
+        },
+        "root_mean_square": {
+          "value": 0.16816207533702254,
+          "replica_se": 0.00034575347539592474
+        },
+        "centered_score_mean": {
+          "value": 0.0046555723982086685,
+          "replica_se": 0.010176670184563134
+        },
+        "centered_score_variance_direct": {
+          "value": 11.523876884451361,
+          "replica_se": 0.05694315028384628
+        },
+        "centered_score_variance_conditional": {
+          "value": 11.403430640713204,
+          "replica_se": 0.010843817721485776
+        },
+        "ordinary_score_variance": {
+          "value": 141.1803056139537,
+          "replica_se": 0.4915023190438749
+        },
+        "ordinary_score_mean": {
+          "value": 12.982712165646545,
+          "replica_se": 0.040689480047413684
+        },
+        "centered_C_prime_direct": {
+          "value": -0.002833238880694029,
+          "replica_se": 0.002006581144961034
+        },
+        "centered_F_prime_direct": {
+          "value": -0.004111458481690061,
+          "replica_se": 0.0010849472463323336
+        },
+        "centered_K_prime_direct": {
+          "value": 0.0015448968534340674,
+          "replica_se": 0.0015657240251009657
+        },
+        "centered_C_second_conditional": {
+          "value": -0.2685102817473509,
+          "replica_se": 0.0016308867296153794
+        },
+        "centered_F_second_conditional": {
+          "value": -0.08948291626220528,
+          "replica_se": 0.002485452730670612
+        },
+        "centered_K_second_conditional": {
+          "value": -0.15375396384023887,
+          "replica_se": 0.001272235552537832
+        },
+        "ordinary_C_prime_direct": {
+          "value": 1.3099754461976891,
+          "replica_se": 0.007623736259190809
+        },
+        "ordinary_F_prime_direct": {
+          "value": 0.42630742275257366,
+          "replica_se": 0.008355676911606368
+        },
+        "ordinary_K_prime_direct": {
+          "value": 0.7603672120896978,
+          "replica_se": 0.0039678264525322745
+        },
+        "ordinary_C_prime_conditional": {
+          "value": 1.3128356586063528,
+          "replica_se": 0.0064041430753601645
+        },
+        "ordinary_F_prime_conditional": {
+          "value": 0.4312231107416904,
+          "replica_se": 0.008443885431119055
+        },
+        "ordinary_K_prime_conditional": {
+          "value": 0.7580425203864076,
+          "replica_se": 0.0027241964833332557
+        },
+        "ordinary_C_second_direct": {
+          "value": 5.214544409757366,
+          "replica_se": 0.1064571371305392
+        },
+        "ordinary_F_second_direct": {
+          "value": 3.953058203592793,
+          "replica_se": 0.05947086545146367
+        },
+        "ordinary_K_second_direct": {
+          "value": 11.066883729365976,
+          "replica_se": 0.12280339958159922
+        }
+      },
+      "K_derivatives_in_fixed_native_units": {
+        "centered_K_prime_direct": {
+          "value": 0.011975165933446436,
+          "replica_se": 0.012136606379183046
+        },
+        "centered_K_second_conditional": {
+          "value": -1.191813696700343,
+          "replica_se": 0.009861649866270928
+        },
+        "ordinary_K_prime_direct": {
+          "value": 5.893936229390342,
+          "replica_se": 0.030756344709080584
+        },
+        "ordinary_K_prime_conditional": {
+          "value": 5.875916535176372,
+          "replica_se": 0.02111642913292997
+        },
+        "ordinary_K_second_direct": {
+          "value": 85.78421836430523,
+          "replica_se": 0.9519024418439848
+        }
+      },
+      "importance": {
+        "centered_residual": [
+          {
+            "t": 0.25,
+            "ess": 28425.84276388827,
+            "ess_fraction": 0.4337439386579631,
+            "largest_weight_fraction": 0.0005789734098411329,
+            "smallest_replica_ess": 3268.275248990746,
+            "largest_replica_weight_fraction": 0.12644018878834692,
+            "overlap_pass": true,
+            "estimate": {
+              "C": {
+                "value": 0.14168607988782694,
+                "replica_se": 0.000932168051828741
+              },
+              "F": {
+                "value": 0.02702402236621295,
+                "replica_se": 0.000599641240379149
+              },
+              "K": {
+                "value": 0.03320081333572609,
+                "replica_se": 0.0008426602324206012
+              },
+              "paired_change_K_over_native_V_squared": {
+                "value": -0.03753594706972441,
+                "replica_se": 0.0038402734584980724
+              }
+            }
+          },
+          {
+            "t": 0.5,
+            "ess": 1703.806561717454,
+            "ess_fraction": 0.02599802492855002,
+            "largest_weight_fraction": 0.009528632702499101,
+            "smallest_replica_ess": 125.98832989876762,
+            "largest_replica_weight_fraction": 0.1380170393815004,
+            "overlap_pass": true,
+            "estimate": {
+              "C": {
+                "value": 0.11701219200108443,
+                "replica_se": 0.003941588820423706
+              },
+              "F": {
+                "value": 0.02135048468116369,
+                "replica_se": 0.00297580856002181
+              },
+              "K": {
+                "value": 0.019725074549532248,
+                "replica_se": 0.0025055762997441616
+              },
+              "paired_change_K_over_native_V_squared": {
+                "value": -0.14199224632474675,
+                "replica_se": 0.018887646929610258
+              }
+            }
+          },
+          {
+            "t": 1.0,
+            "ess": 18.776453673051236,
+            "ess_fraction": 0.00028650594593889215,
+            "largest_weight_fraction": 0.15469684617110488,
+            "smallest_replica_ess": 1.7999589207191038,
+            "largest_replica_weight_fraction": 0.257605648568177,
+            "overlap_pass": false
+          }
+        ],
+        "ordinary_seam_bonds": [
+          {
+            "t": 0.25,
+            "ess": 1401.3906806311973,
+            "ess_fraction": 0.021383524789904743,
+            "largest_weight_fraction": 0.004932712611687096,
+            "smallest_replica_ess": 151.3166630999086,
+            "largest_replica_weight_fraction": 0.13686091299000003,
+            "overlap_pass": true,
+            "estimate": {
+              "C": {
+                "value": 0.3941684235925962,
+                "replica_se": 0.003051108795460122
+              },
+              "F": {
+                "value": 0.15294012484007474,
+                "replica_se": 0.0033138514983329474
+              },
+              "K": {
+                "value": 0.3131661136323423,
+                "replica_se": 0.004465649095033142
+              },
+              "paired_change_K_over_native_V_squared": {
+                "value": 2.132596589097178,
+                "replica_se": 0.03616850186273721
+              }
+            }
+          },
+          {
+            "t": 0.5,
+            "ess": 109.77526745619542,
+            "ess_fraction": 0.001675037650393607,
+            "largest_weight_fraction": 0.034098152752834496,
+            "smallest_replica_ess": 6.562668840495409,
+            "largest_replica_weight_fraction": 0.15927399506339754,
+            "overlap_pass": false
+          },
+          {
+            "t": 1.0,
+            "ess": 20.82289866904491,
+            "ess_fraction": 0.0003177322184607683,
+            "largest_weight_fraction": 0.12763394938940456,
+            "smallest_replica_ess": 1.8286341817316116,
+            "largest_replica_weight_fraction": 0.18728647068748822,
+            "overlap_pass": false
+          }
+        ]
+      }
+    },
+    {
+      "L": 16,
+      "beta": 0.221654626,
+      "levels": [
+        {
+          "j": 1,
+          "side": 2,
+          "a": 1.7844278883544575,
+          "d": 4.819556475292127,
+          "u": 0.15,
+          "second_moment_scaled": 0.9999999999998476,
+          "min_log_probability": -2.721381682170672,
+          "aligned_edge_log_probability": -2.721381682170672,
+          "probability_sum_error": 1.1102230246251565e-16
+        },
+        {
+          "j": 2,
+          "side": 4,
+          "a": 2.287541067840607,
+          "d": 26.6859549224777,
+          "u": 0.15,
+          "second_moment_scaled": 0.9999999999998537,
+          "min_log_probability": -14.671994008789746,
+          "aligned_edge_log_probability": -14.671994008789746,
+          "probability_sum_error": 4.440892098500626e-16
+        },
+        {
+          "j": 3,
+          "side": 8,
+          "a": 2.988920676906673,
+          "d": 166.07130242830752,
+          "u": 0.15,
+          "second_moment_scaled": 0.9999999999998236,
+          "min_log_probability": -103.8345022420507,
+          "aligned_edge_log_probability": -103.8345022420507,
+          "probability_sum_error": 8.881784197001252e-16
+        },
+        {
+          "j": 4,
+          "side": 16,
+          "a": 4.418417408540279,
+          "d": 1195.5481859146246,
+          "u": 0.15,
+          "second_moment_scaled": 0.9999999999999618,
+          "min_log_probability": -801.2674178466702,
+          "aligned_edge_log_probability": -801.2674178466702,
+          "probability_sum_error": 4.440892098500626e-16
+        }
+      ],
+      "draws_per_replica": 8192,
+      "raw_prefix": "L16-4ce0c4cadba7",
+      "replicas": 8,
+      "native_V": {
+        "estimate": 0.17663105849761318,
+        "se": 0.0018784781353455647
+      },
+      "seam_edges": 1536,
+      "exact_H": {
+        "C": 0.0775457137794173,
+        "F": 0.008076979965266764,
+        "K": 0.009963033211411166,
+        "root_mean_square": 0.08519503264687629
+      },
+      "exact_H_K_over_native_V_squared": 0.3193430250604083,
+      "exact_centered_first_derivative": {
+        "C": 0.0,
+        "F": 0.0,
+        "K": 0.0
+      },
+      "baseline": {
+        "C": {
+          "value": 0.07765132300557745,
+          "replica_se": 0.0003710251965012063
+        },
+        "F": {
+          "value": 0.008202601529098465,
+          "replica_se": 0.00011438194484432968
+        },
+        "K": {
+          "value": 0.009886582364451101,
+          "replica_se": 0.0001237827301583152
+        },
+        "root_mean_square": {
+          "value": 0.08509144183699391,
+          "replica_se": 0.00016635936704761597
+        },
+        "centered_score_mean": {
+          "value": -0.033187652856827184,
+          "replica_se": 0.015601511854995802
+        },
+        "centered_score_variance_direct": {
+          "value": 73.52358870342076,
+          "replica_se": 0.4401191922992974
+        },
+        "centered_score_variance_conditional": {
+          "value": 73.65103909814903,
+          "replica_se": 0.03455470856271494
+        },
+        "ordinary_score_variance": {
+          "value": 585.1141879065347,
+          "replica_se": 2.0050969402305188
+        },
+        "ordinary_score_mean": {
+          "value": 26.37000084438696,
+          "replica_se": 0.07797093621462868
+        },
+        "centered_C_prime_direct": {
+          "value": -0.002295475049359492,
+          "replica_se": 0.004401514429868966
+        },
+        "centered_F_prime_direct": {
+          "value": -0.001058808699730591,
+          "replica_se": 0.0011745211112637677
+        },
+        "centered_K_prime_direct": {
+          "value": -1.0671347323755551e-05,
+          "replica_se": 0.0011410021841909244
+        },
+        "centered_C_second_conditional": {
+          "value": -0.48811945887680247,
+          "replica_se": 0.004612080168294893
+        },
+        "centered_F_second_conditional": {
+          "value": -0.0836787828493712,
+          "replica_se": 0.0015362904885697997
+        },
+        "centered_K_second_conditional": {
+          "value": -0.14373994774993037,
+          "replica_se": 0.0018101322802783495
+        },
+        "ordinary_C_prime_direct": {
+          "value": 1.2905110573871879,
+          "replica_se": 0.008324723965436107
+        },
+        "ordinary_F_prime_direct": {
+          "value": 0.2107015654663194,
+          "replica_se": 0.0031825828679513846
+        },
+        "ordinary_K_prime_direct": {
+          "value": 0.39055778029033156,
+          "replica_se": 0.0038318356886576158
+        },
+        "ordinary_C_prime_conditional": {
+          "value": 1.2914892595043967,
+          "replica_se": 0.006377027526712965
+        },
+        "ordinary_F_prime_conditional": {
+          "value": 0.2116878111086319,
+          "replica_se": 0.003168217314494626
+        },
+        "ordinary_K_prime_conditional": {
+          "value": 0.3900272867794278,
+          "replica_se": 0.0030140593793731773
+        },
+        "ordinary_C_second_direct": {
+          "value": 8.672286654300297,
+          "replica_se": 0.21550675038220898
+        },
+        "ordinary_F_second_direct": {
+          "value": 3.5911858890245316,
+          "replica_se": 0.06738552591653743
+        },
+        "ordinary_K_second_direct": {
+          "value": 10.44181403954724,
+          "replica_se": 0.1344652012616604
+        }
+      },
+      "K_derivatives_in_fixed_native_units": {
+        "centered_K_prime_direct": {
+          "value": -0.00034204646953653035,
+          "replica_se": 0.03657230497663405
+        },
+        "centered_K_second_conditional": {
+          "value": -4.607266558532948,
+          "replica_se": 0.05801979235415068
+        },
+        "ordinary_K_prime_direct": {
+          "value": 12.51846705438485,
+          "replica_se": 0.12282102993984047
+        },
+        "ordinary_K_prime_conditional": {
+          "value": 12.501463256550181,
+          "replica_se": 0.09660901650094929
+        },
+        "ordinary_K_second_direct": {
+          "value": 334.6892870625044,
+          "replica_se": 4.3099850442206
+        }
+      },
+      "importance": {
+        "centered_residual": [
+          {
+            "t": 0.25,
+            "ess": 719.1169407262676,
+            "ess_fraction": 0.010972853709812432,
+            "largest_weight_fraction": 0.01591978530208236,
+            "smallest_replica_ess": 44.221856532444185,
+            "largest_replica_weight_fraction": 0.14688129586342857,
+            "overlap_pass": false
+          },
+          {
+            "t": 0.5,
+            "ess": 10.664350931726348,
+            "ess_fraction": 0.0001627250813556877,
+            "largest_weight_fraction": 0.1822526839689885,
+            "smallest_replica_ess": 2.017416156463361,
+            "largest_replica_weight_fraction": 0.27394602899519993,
+            "overlap_pass": false
+          },
+          {
+            "t": 1.0,
+            "ess": 3.4549382557758674,
+            "ess_fraction": 5.2718174068845634e-05,
+            "largest_weight_fraction": 0.3542275158019748,
+            "smallest_replica_ess": 1.0669538987565075,
+            "largest_replica_weight_fraction": 0.39087690109564444,
+            "overlap_pass": false
+          }
+        ],
+        "ordinary_seam_bonds": [
+          {
+            "t": 0.25,
+            "ess": 2.201321229552096,
+            "ess_fraction": 3.3589496300538575e-05,
+            "largest_weight_fraction": 0.6617322897329271,
+            "smallest_replica_ess": 1.0541684368583306,
+            "largest_replica_weight_fraction": 0.6794261039543392,
+            "overlap_pass": false
+          },
+          {
+            "t": 0.5,
+            "ess": 1.0748351605334725,
+            "ess_fraction": 1.6400682991538582e-05,
+            "largest_weight_fraction": 0.9639357239162286,
+            "smallest_replica_ess": 1.0000451080449406,
+            "largest_replica_weight_fraction": 0.9639574643371935,
+            "overlap_pass": false
+          },
+          {
+            "t": 1.0,
+            "ess": 1.0025897023522994,
+            "ess_fraction": 1.5298304784428396e-05,
+            "largest_weight_fraction": 0.998706821600093,
+            "smallest_replica_ess": 1.0000000001583123,
+            "largest_replica_weight_fraction": 0.9987068216791468,
+            "overlap_pass": false
+          }
+        ]
+      }
+    }
+  ]
+}

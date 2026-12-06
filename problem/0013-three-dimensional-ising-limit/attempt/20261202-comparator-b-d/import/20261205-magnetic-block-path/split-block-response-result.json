@@ -1,0 +1,1962 @@
+{
+  "finite_sum": [
+    {
+      "case": "marginal_w_power_0.0",
+      "variance": [
+        1.0,
+        0.3535533905932738,
+        0.125,
+        0.04419417382415922,
+        0.015625,
+        0.005524271728019903
+      ],
+      "path": {
+        "0.0": [
+          {
+            "side": 2,
+            "variance": 0.3535533905932738,
+            "parent_quadratic": 1.3159532658125954,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.0000000000000002,
+            "r": 0.6343060162487673,
+            "pressure": 1.5512876193047838,
+            "fourth_deficit": 1.1167826497977296
+          },
+          {
+            "side": 4,
+            "variance": 0.125,
+            "parent_quadratic": 1.1033060007393942,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 0.9999999999999998,
+            "r": 0.7312301635923629,
+            "pressure": 1.6832320082276206,
+            "fourth_deficit": 0.7042518247636056
+          },
+          {
+            "side": 8,
+            "variance": 0.04419417382415922,
+            "parent_quadratic": 1.0275141052389927,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.0000000000000002,
+            "r": 0.7934402231056659,
+            "pressure": 1.7634328010400426,
+            "fourth_deficit": 0.48699841277770206
+          },
+          {
+            "side": 16,
+            "variance": 0.015625,
+            "parent_quadratic": 0.9912219648540486,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 0.9999999999999998,
+            "r": 0.8351745343396878,
+            "pressure": 1.8151772577695864,
+            "fourth_deficit": 0.3602414468486135
+          },
+          {
+            "side": 32,
+            "variance": 0.005524271728019903,
+            "parent_quadratic": 0.9708632198583018,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.0000000000000002,
+            "r": 0.86444868379909,
+            "pressure": 1.8504205569769523,
+            "fourth_deficit": 0.28004918403551615
+          }
+        ],
+        "0.4": [
+          {
+            "side": 2,
+            "variance": 0.3535533905932738,
+            "parent_quadratic": 1.3159532658125954,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.9856000000000007,
+            "r": 0.6343060162487674,
+            "pressure": 1.5512876193047838,
+            "fourth_deficit": 1.1167826497977293
+          },
+          {
+            "side": 4,
+            "variance": 0.125,
+            "parent_quadratic": 0.9013797283791973,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.9855999999999998,
+            "r": 0.7387760902789376,
+            "pressure": 1.6937332619711918,
+            "fourth_deficit": 0.6713753220314898
+          },
+          {
+            "side": 8,
+            "variance": 0.04419417382415922,
+            "parent_quadratic": 0.7180740176615927,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.9856000000000007,
+            "r": 0.8042517533921741,
+            "pressure": 1.77743900712727,
+            "fourth_deficit": 0.449567176161481
+          },
+          {
+            "side": 16,
+            "variance": 0.015625,
+            "parent_quadratic": 0.6211148338320527,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.9855999999999998,
+            "r": 0.8438488903948015,
+            "pressure": 1.8258828807921512,
+            "fourth_deficit": 0.3345675922612137
+          },
+          {
+            "side": 32,
+            "variance": 0.005524271728019903,
+            "parent_quadratic": 0.5661431310268199,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.9856000000000007,
+            "r": 0.8680303853524194,
+            "pressure": 1.8546582306805943,
+            "fourth_deficit": 0.27075461393530675
+          }
+        ]
+      }
+    },
+    {
+      "case": "marginal_w_power_0.25",
+      "variance": [
+        1.0,
+        0.4204482076268573,
+        0.16450925161906155,
+        0.06250000000000001,
+        0.02336482470658157,
+        0.008645952497658763
+      ],
+      "path": {
+        "0.0": [
+          {
+            "side": 2,
+            "variance": 0.4204482076268573,
+            "parent_quadratic": 1.8027084150312476,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.4142135623730954,
+            "r": 0.6016257627655545,
+            "pressure": 1.5036840478129745,
+            "fourth_deficit": 1.2898243887716272
+          },
+          {
+            "side": 4,
+            "variance": 0.16450925161906155,
+            "parent_quadratic": 1.3504650105197697,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.2247448713915887,
+            "r": 0.6904042729831856,
+            "pressure": 1.6279316170415434,
+            "fourth_deficit": 0.8727482136967568
+          },
+          {
+            "side": 8,
+            "variance": 0.06250000000000001,
+            "parent_quadratic": 1.1890544342352314,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.1547005383792521,
+            "r": 0.7529031807033515,
+            "pressure": 1.711139152408407,
+            "fourth_deficit": 0.627983968191244
+          },
+          {
+            "side": 16,
+            "variance": 0.02336482470658157,
+            "parent_quadratic": 1.1098070290139503,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.1180339887498945,
+            "r": 0.7974661353641651,
+            "pressure": 1.7682383050173085,
+            "fourth_deficit": 0.47600098840821836
+          },
+          {
+            "side": 32,
+            "variance": 0.008645952497658763,
+            "parent_quadratic": 1.0639965958722541,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.0954451150103326,
+            "r": 0.8300884296232799,
+            "pressure": 1.8088028287342839,
+            "fourth_deficit": 0.37600154978992784
+          }
+        ],
+        "0.4": [
+          {
+            "side": 2,
+            "variance": 0.4204482076268573,
+            "parent_quadratic": 1.8027084150312476,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 2.8080624494480184,
+            "r": 0.6016257627655546,
+            "pressure": 1.5036840478129747,
+            "fourth_deficit": 1.2898243887716263
+          },
+          {
+            "side": 4,
+            "variance": 0.16450925161906155,
+            "parent_quadratic": 1.1629736366649013,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 2.4318534166351387,
+            "r": 0.697444249709313,
+            "pressure": 1.6379785662982798,
+            "fourth_deficit": 0.8390756092912381
+          },
+          {
+            "side": 8,
+            "variance": 0.06250000000000001,
+            "parent_quadratic": 0.8955126723742524,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 2.2927733890058435,
+            "r": 0.7653175964032811,
+            "pressure": 1.7277728029351946,
+            "fourth_deficit": 0.5797028225231822
+          },
+          {
+            "side": 16,
+            "variance": 0.02336482470658157,
+            "parent_quadratic": 0.752667592568514,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 2.2199682880617906,
+            "r": 0.8106582305483973,
+            "pressure": 1.785108573094318,
+            "fourth_deficit": 0.4320113132071608
+          },
+          {
+            "side": 32,
+            "variance": 0.008645952497658763,
+            "parent_quadratic": 0.6685326521767365,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 2.1751158203645167,
+            "r": 0.8404418618999177,
+            "pressure": 1.8215886940939248,
+            "fourth_deficit": 0.3452177084862864
+          }
+        ]
+      }
+    },
+    {
+      "case": "free_32_training",
+      "variance": [
+        1.0,
+        0.3286825427785516,
+        0.12445040617603809,
+        0.046664201028761454,
+        0.015623467957993853,
+        0.00445532014168748
+      ],
+      "native_r_in_frozen_units": 0.9002604554164374,
+      "delete_chain_se": 0.029385225691203897,
+      "native_variance_ratio_to_frozen": 1.0518264903899073,
+      "path": {
+        "0.0": [
+          {
+            "side": 2,
+            "variance": 0.3286825427785516,
+            "parent_quadratic": 1.1469107105491503,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 0.8642577114189951,
+            "r": 0.6488365133624099,
+            "pressure": 1.5722094298792864,
+            "fourth_deficit": 1.0433479416388365
+          },
+          {
+            "side": 4,
+            "variance": 0.12445040617603809,
+            "parent_quadratic": 1.2209504894047996,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.1469100213232872,
+            "r": 0.7272874659974331,
+            "pressure": 1.6776847250877216,
+            "fourth_deficit": 0.7220077232198046
+          },
+          {
+            "side": 8,
+            "variance": 0.046664201028761454,
+            "parent_quadratic": 1.1336007394443186,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.1247733530680828,
+            "r": 0.7797666122866147,
+            "pressure": 1.7458237074335132,
+            "fourth_deficit": 0.5339396790778332
+          },
+          {
+            "side": 16,
+            "variance": 0.015623467957993853,
+            "parent_quadratic": 0.9132337308078604,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 0.8967620072116764,
+            "r": 0.8351187861530618,
+            "pressure": 1.815228462403847,
+            "fourth_deficit": 0.35957954178619067
+          },
+          {
+            "side": 32,
+            "variance": 0.00445532014168748,
+            "parent_quadratic": 0.6732991701983337,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 0.6505683591438984,
+            "r": 0.8958365455398563,
+            "pressure": 1.88747369404481,
+            "fourth_deficit": 0.20006689009243317
+          }
+        ],
+        "0.4": [
+          {
+            "side": 2,
+            "variance": 0.3286825427785516,
+            "parent_quadratic": 1.1469107105491503,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.7160701117935568,
+            "r": 0.6488365133624101,
+            "pressure": 1.5722094298792864,
+            "fourth_deficit": 1.0433479416388356
+          },
+          {
+            "side": 4,
+            "variance": 0.12445040617603809,
+            "parent_quadratic": 0.9877065024606964,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 2.2773045383395196,
+            "r": 0.7343738303692793,
+            "pressure": 1.6875819534890297,
+            "fourth_deficit": 0.6907254704346522
+          },
+          {
+            "side": 8,
+            "variance": 0.046664201028761454,
+            "parent_quadratic": 0.8086082963750414,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 2.2333499698519854,
+            "r": 0.7908199075379817,
+            "pressure": 1.7603189749109105,
+            "fourth_deficit": 0.4940186696356985
+          },
+          {
+            "side": 16,
+            "variance": 0.015623467957993853,
+            "parent_quadratic": 0.5742765287616294,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.7806106415195049,
+            "r": 0.8452712154212089,
+            "pressure": 1.8277785008038707,
+            "fourth_deficit": 0.3294336320683344
+          },
+          {
+            "side": 32,
+            "variance": 0.00445532014168748,
+            "parent_quadratic": 0.34600455796817187,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.291768533916125,
+            "r": 0.8994161197232405,
+            "pressure": 1.8915718311265044,
+            "fourth_deficit": 0.19176353380163214
+          }
+        ]
+      }
+    },
+    {
+      "case": "periodic_32_training",
+      "variance": [
+        1.0,
+        0.35392927657812834,
+        0.15887196047697216,
+        0.08384315193688963,
+        0.05274822776300425,
+        0.043294459768958404
+      ],
+      "native_r_in_frozen_units": 0.5715679992915178,
+      "delete_chain_se": 0.008708794164946496,
+      "native_variance_ratio_to_frozen": 0.9740452343719777,
+      "path": {
+        "0.0": [
+          {
+            "side": 2,
+            "variance": 0.35392927657812834,
+            "parent_quadratic": 1.31855681419961,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.0021274625529382,
+            "r": 0.634097619266453,
+            "pressure": 1.5509864052826536,
+            "fourth_deficit": 1.1178519327491814
+          },
+          {
+            "side": 4,
+            "variance": 0.15887196047697216,
+            "parent_quadratic": 1.6258097766415176,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 1.6119498259590397,
+            "r": 0.685184419476011,
+            "pressure": 1.6201665460298984,
+            "fourth_deficit": 0.9005503726457547
+          },
+          {
+            "side": 8,
+            "variance": 0.08384315193688963,
+            "parent_quadratic": 1.9743188020075877,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 2.2280794365295926,
+            "r": 0.6879750958159141,
+            "pressure": 1.6231182353984503,
+            "fourth_deficit": 0.8958370919642098
+          },
+          {
+            "side": 16,
+            "variance": 0.05274822776300425,
+            "parent_quadratic": 2.533984042062457,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 3.166434724551348,
+            "r": 0.6588839521910766,
+            "pressure": 1.5823794986006954,
+            "fourth_deficit": 1.030776509670217
+          },
+          {
+            "side": 32,
+            "variance": 0.043294459768958404,
+            "parent_quadratic": 3.8161669938690466,
+            "asymmetry": 0.0,
+            "linear_fourth_gain": 5.38938105237232,
+            "r": 0.5987938956002774,
+            "pressure": 1.4967541612292683,
+            "fourth_deficit": 1.3312052550071232
+          }
+        ],
+        "0.4": [
+          {
+            "side": 2,
+            "variance": 0.35392927657812834,
+            "parent_quadratic": 1.31855681419961,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 1.9898242896451144,
+            "r": 0.6340976192664531,
+            "pressure": 1.5509864052826539,
+            "fourth_deficit": 1.1178519327491805
+          },
+          {
+            "side": 4,
+            "variance": 0.15887196047697216,
+            "parent_quadratic": 1.363724839505494,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 3.2006875744242698,
+            "r": 0.6918269188825845,
+            "pressure": 1.6296845115547556,
+            "fourth_deficit": 0.8682824333149419
+          },
+          {
+            "side": 8,
+            "variance": 0.08384315193688963,
+            "parent_quadratic": 1.5610688809754265,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 4.42407452917316,
+            "r": 0.6996068238805726,
+            "pressure": 1.6394010818658327,
+            "fourth_deficit": 0.8426932590603871
+          },
+          {
+            "side": 16,
+            "variance": 0.05274822776300425,
+            "parent_quadratic": 2.0037320553091718,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 6.287272789069157,
+            "r": 0.6735117520854488,
+            "pressure": 1.603033389946673,
+            "fourth_deficit": 0.9611120810999312
+          },
+          {
+            "side": 32,
+            "variance": 0.043294459768958404,
+            "parent_quadratic": 3.1201365512358734,
+            "asymmetry": 0.4,
+            "linear_fourth_gain": 10.70115501759048,
+            "r": 0.6135764914186546,
+            "pressure": 1.5181878168189957,
+            "fourth_deficit": 1.2528314741243518
+          }
+        ]
+      }
+    }
+  ],
+  "interpolated": [
+    {
+      "spacing": 0.05,
+      "cutoff": 14.0,
+      "asymmetry": 0.0,
+      "levels": [
+        {
+          "side": 2,
+          "variance": 0.3535533905932738,
+          "parent_quadratic": 1.3159532658125954,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.6343060162487673,
+          "pressure": 1.5512876193047838,
+          "fourth_deficit": 1.1167826497977296
+        },
+        {
+          "side": 4,
+          "variance": 0.125,
+          "parent_quadratic": 1.1033060007393942,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.7312301635923629,
+          "pressure": 1.6832320082276206,
+          "fourth_deficit": 0.7042518247636056
+        },
+        {
+          "side": 8,
+          "variance": 0.04419417382415922,
+          "parent_quadratic": 1.0275297471192744,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.7934368305368289,
+          "pressure": 1.7634284759217427,
+          "fourth_deficit": 0.48700967365078496
+        },
+        {
+          "side": 16,
+          "variance": 0.015625,
+          "parent_quadratic": 0.9912266667661243,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.8351716035973914,
+          "pressure": 1.815173704719835,
+          "fourth_deficit": 0.36024958043149713
+        },
+        {
+          "side": 32,
+          "variance": 0.005524271728019903,
+          "parent_quadratic": 0.9708664985002997,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.8644462674576234,
+          "pressure": 1.8504177150273478,
+          "fourth_deficit": 0.28005518716227495
+        },
+        {
+          "side": 64,
+          "variance": 0.001953125,
+          "parent_quadratic": 0.9582079664255616,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.8857966319375538,
+          "pressure": 1.8755398508848984,
+          "fourth_deficit": 0.22600806406847695
+        },
+        {
+          "side": 128,
+          "variance": 0.0006905339660024879,
+          "parent_quadratic": 0.9497424884541488,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.901889095847632,
+          "pressure": 1.8941328816688463,
+          "fourth_deficit": 0.18772060143949965
+        },
+        {
+          "side": 256,
+          "variance": 0.000244140625,
+          "parent_quadratic": 0.9437642293947874,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9143590284073341,
+          "pressure": 1.908328388206321,
+          "fourth_deficit": 0.1594935365329473
+        },
+        {
+          "side": 512,
+          "variance": 8.631674575031098e-05,
+          "parent_quadratic": 0.939360501807414,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9242502718116999,
+          "pressure": 1.9194511877545222,
+          "fourth_deficit": 0.1379978652428635
+        },
+        {
+          "side": 1024,
+          "variance": 3.0517578125e-05,
+          "parent_quadratic": 0.9360058284553361,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9322533602822433,
+          "pressure": 1.9283587190821692,
+          "fourth_deficit": 0.12118501360519218
+        },
+        {
+          "side": 2048,
+          "variance": 1.0789593218788873e-05,
+          "parent_quadratic": 0.9333795440061294,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9388397494222409,
+          "pressure": 1.93562576718762,
+          "fourth_deficit": 0.1077379214714389
+        },
+        {
+          "side": 4096,
+          "variance": 3.814697265625e-06,
+          "parent_quadratic": 0.9312764779542704,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9443403768823381,
+          "pressure": 1.941649575365651,
+          "fourth_deficit": 0.09677779459263203
+        },
+        {
+          "side": 8192,
+          "variance": 1.3486991523486091e-06,
+          "parent_quadratic": 0.9295600935147377,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9489932881366735,
+          "pressure": 1.9467120886342348,
+          "fourth_deficit": 0.08769932315186058
+        },
+        {
+          "side": 16384,
+          "variance": 4.76837158203125e-07,
+          "parent_quadratic": 0.9281364652640605,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9529734460217398,
+          "pressure": 1.9510181437739904,
+          "fourth_deficit": 0.08007395996745625
+        },
+        {
+          "side": 32768,
+          "variance": 1.6858739404357614e-07,
+          "parent_quadratic": 0.9269391238536855,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9564119341055681,
+          "pressure": 1.9547196527591133,
+          "fourth_deficit": 0.07359095374321489
+        },
+        {
+          "side": 65536,
+          "variance": 5.960464477539063e-08,
+          "parent_quadratic": 0.9259198642253068,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9594086523726361,
+          "pressure": 1.9579313535841787,
+          "fourth_deficit": 0.06802018651278363
+        },
+        {
+          "side": 131072,
+          "variance": 2.1073424255447017e-08,
+          "parent_quadratic": 0.9250429722392255,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9620409088455372,
+          "pressure": 1.9607413301859649,
+          "fourth_deficit": 0.06318805729621113
+        },
+        {
+          "side": 262144,
+          "variance": 7.450580596923828e-09,
+          "parent_quadratic": 0.9242814861129318,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9643693577071486,
+          "pressure": 1.9632181990569264,
+          "fourth_deficit": 0.05896142051975417
+        },
+        {
+          "side": 524288,
+          "variance": 2.634178031930877e-09,
+          "parent_quadratic": 0.9236147097037701,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9664421825429352,
+          "pressure": 1.9654161195973123,
+          "fourth_deficit": 0.05523663836453885
+        },
+        {
+          "side": 1048576,
+          "variance": 9.313225746154785e-10,
+          "parent_quadratic": 0.9230265186861288,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9682980948794011,
+          "pressure": 1.9673783521106731,
+          "fourth_deficit": 0.0519319620959684
+        },
+        {
+          "side": 2097152,
+          "variance": 3.2927225399135965e-10,
+          "parent_quadratic": 0.9225041820541264,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.969968517761366,
+          "pressure": 1.9691398269916491,
+          "fourth_deficit": 0.04898212991735651
+        },
+        {
+          "side": 4194304,
+          "variance": 1.1641532182693481e-10,
+          "parent_quadratic": 0.9220375264274026,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9714791990215134,
+          "pressure": 1.970729028401772,
+          "fourth_deficit": 0.04633447088749865
+        },
+        {
+          "side": 8388608,
+          "variance": 4.1159031748919956e-11,
+          "parent_quadratic": 0.9216183331534467,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9728514190976136,
+          "pressure": 1.9721693947097285,
+          "fourth_deficit": 0.04394605136110563
+        },
+        {
+          "side": 16777216,
+          "variance": 1.4551915228366852e-11,
+          "parent_quadratic": 0.9212398965319153,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9741029063963921,
+          "pressure": 1.973480373069079,
+          "fourth_deficit": 0.04178155531913941
+        }
+      ]
+    },
+    {
+      "spacing": 0.05,
+      "cutoff": 14.0,
+      "asymmetry": 0.4,
+      "levels": [
+        {
+          "side": 2,
+          "variance": 0.3535533905932738,
+          "parent_quadratic": 1.3159532658125954,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.6343060162487674,
+          "pressure": 1.5512876193047838,
+          "fourth_deficit": 1.1167826497977293
+        },
+        {
+          "side": 4,
+          "variance": 0.125,
+          "parent_quadratic": 0.9013797283791973,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.7387760902789376,
+          "pressure": 1.6937332619711918,
+          "fourth_deficit": 0.6713753220314898
+        },
+        {
+          "side": 8,
+          "variance": 0.04419417382415922,
+          "parent_quadratic": 0.718087696014436,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8042482211643307,
+          "pressure": 1.777434547347542,
+          "fourth_deficit": 0.4495785031656707
+        },
+        {
+          "side": 16,
+          "variance": 0.015625,
+          "parent_quadratic": 0.6211223979062197,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8438462779033168,
+          "pressure": 1.8258797426064612,
+          "fourth_deficit": 0.3345746230662936
+        },
+        {
+          "side": 32,
+          "variance": 0.005524271728019903,
+          "parent_quadratic": 0.5661485439643457,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8680285281015678,
+          "pressure": 1.8546560513999601,
+          "fourth_deficit": 0.2707591943184724
+        },
+        {
+          "side": 64,
+          "variance": 0.001953125,
+          "parent_quadratic": 0.5333576483460547,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8832148155684929,
+          "pressure": 1.8724153349949626,
+          "fourth_deficit": 0.23300750334957243
+        },
+        {
+          "side": 128,
+          "variance": 0.0006905339660024879,
+          "parent_quadratic": 0.5129336590146067,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8930320901187747,
+          "pressure": 1.883767627408723,
+          "fourth_deficit": 0.20952062681866757
+        },
+        {
+          "side": 256,
+          "variance": 0.000244140625,
+          "parent_quadratic": 0.4997634544661196,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8995348205468856,
+          "pressure": 1.8912313376844292,
+          "fourth_deficit": 0.19435205127791022
+        },
+        {
+          "side": 512,
+          "variance": 8.631674575031098e-05,
+          "parent_quadratic": 0.49104331209173324,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9039240810843825,
+          "pressure": 1.89624395728102,
+          "fourth_deficit": 0.18428648486283628
+        },
+        {
+          "side": 1024,
+          "variance": 3.0517578125e-05,
+          "parent_quadratic": 0.4851554661993305,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9069288131835804,
+          "pressure": 1.8996635968517803,
+          "fourth_deficit": 0.17747584118530346
+        },
+        {
+          "side": 2048,
+          "variance": 1.0789593218788873e-05,
+          "parent_quadratic": 0.48112285413299105,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.909007086803445,
+          "pressure": 1.9020231997029278,
+          "fourth_deficit": 0.1728029860454079
+        },
+        {
+          "side": 4096,
+          "variance": 3.814697265625e-06,
+          "parent_quadratic": 0.4783322919549846,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9104553486919067,
+          "pressure": 1.9036647669191615,
+          "fourth_deficit": 0.16956492290743475
+        },
+        {
+          "side": 8192,
+          "variance": 1.3486991523486091e-06,
+          "parent_quadratic": 0.47638688562415155,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9114700264989072,
+          "pressure": 1.9048135326937068,
+          "fourth_deficit": 0.16730519830597945
+        },
+        {
+          "side": 16384,
+          "variance": 4.76837158203125e-07,
+          "parent_quadratic": 0.4750234712016663,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9121836733727459,
+          "pressure": 1.9056208215066754,
+          "fourth_deficit": 0.1657202789183807
+        },
+        {
+          "side": 32768,
+          "variance": 1.6858739404357614e-07,
+          "parent_quadratic": 0.4740643217598972,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9126869823365736,
+          "pressure": 1.9061898418040681,
+          "fourth_deficit": 0.16460467633525067
+        },
+        {
+          "side": 65536,
+          "variance": 5.960464477539063e-08,
+          "parent_quadratic": 0.47338774987929355,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9130426455088417,
+          "pressure": 1.9065917746508285,
+          "fourth_deficit": 0.16381742439484093
+        },
+        {
+          "side": 131072,
+          "variance": 2.1073424255447017e-08,
+          "parent_quadratic": 0.47290958910821246,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9132943265949351,
+          "pressure": 1.9068761152242057,
+          "fourth_deficit": 0.16326087875214101
+        },
+        {
+          "side": 262144,
+          "variance": 7.450580596923828e-09,
+          "parent_quadratic": 0.47257119250912183,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.913472603261673,
+          "pressure": 1.9070774845323064,
+          "fourth_deficit": 0.16286692622249177
+        },
+        {
+          "side": 524288,
+          "variance": 2.634178031930877e-09,
+          "parent_quadratic": 0.47233147544352505,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9135989738091665,
+          "pressure": 1.9072202034113204,
+          "fourth_deficit": 0.16258781202120653
+        },
+        {
+          "side": 1048576,
+          "variance": 9.313225746154785e-10,
+          "parent_quadratic": 0.4721615450537229,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.913688596126369,
+          "pressure": 1.9073214099149673,
+          "fourth_deficit": 0.1623899326782956
+        },
+        {
+          "side": 2097152,
+          "variance": 3.2927225399135965e-10,
+          "parent_quadratic": 0.4720410260047174,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9137521796801799,
+          "pressure": 1.907393208616694,
+          "fourth_deficit": 0.1622495808156743
+        },
+        {
+          "side": 4194304,
+          "variance": 1.1641532182693481e-10,
+          "parent_quadratic": 0.47195552104085436,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9137973033416036,
+          "pressure": 1.9074441687314505,
+          "fourth_deficit": 0.16214999961684207
+        },
+        {
+          "side": 8388608,
+          "variance": 4.1159031748919956e-11,
+          "parent_quadratic": 0.4718948426291263,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9138293424404332,
+          "pressure": 1.9074803934775044,
+          "fourth_deficit": 0.16207932931370728
+        },
+        {
+          "side": 16777216,
+          "variance": 1.4551915228366852e-11,
+          "parent_quadratic": 0.4718517747742226,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9138521424847234,
+          "pressure": 1.9075063756553057,
+          "fourth_deficit": 0.16202916811444634
+        }
+      ]
+    },
+    {
+      "spacing": 0.025,
+      "cutoff": 14.0,
+      "asymmetry": 0.0,
+      "levels": [
+        {
+          "side": 2,
+          "variance": 0.3535533905932738,
+          "parent_quadratic": 1.3159532658125954,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.6343060162487673,
+          "pressure": 1.5512876193047838,
+          "fourth_deficit": 1.1167826497977296
+        },
+        {
+          "side": 4,
+          "variance": 0.125,
+          "parent_quadratic": 1.1033060007393942,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.7312301635923629,
+          "pressure": 1.6832320082276206,
+          "fourth_deficit": 0.7042518247636056
+        },
+        {
+          "side": 8,
+          "variance": 0.04419417382415922,
+          "parent_quadratic": 1.0275296621880443,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.7934367055705962,
+          "pressure": 1.7634282968438342,
+          "fourth_deficit": 0.48701024159017337
+        },
+        {
+          "side": 16,
+          "variance": 0.015625,
+          "parent_quadratic": 0.9912245936982345,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.8351719595114884,
+          "pressure": 1.8151741064206135,
+          "fourth_deficit": 0.3602488955293257
+        },
+        {
+          "side": 32,
+          "variance": 0.005524271728019903,
+          "parent_quadratic": 0.9708648940304556,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.8644467648218565,
+          "pressure": 1.850418273024213,
+          "fourth_deficit": 0.2800542309886547
+        },
+        {
+          "side": 64,
+          "variance": 0.001953125,
+          "parent_quadratic": 0.9582066959808344,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.8857971445761297,
+          "pressure": 1.8755404147648016,
+          "fourth_deficit": 0.22600715966921703
+        },
+        {
+          "side": 128,
+          "variance": 0.0006905339660024879,
+          "parent_quadratic": 0.949741459867937,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9018895762376626,
+          "pressure": 1.8941333984442683,
+          "fourth_deficit": 0.18771984174220835
+        },
+        {
+          "side": 256,
+          "variance": 0.000244140625,
+          "parent_quadratic": 0.9437633798727347,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9143594600317456,
+          "pressure": 1.9083288417067203,
+          "fourth_deficit": 0.1594929375254348
+        },
+        {
+          "side": 512,
+          "variance": 8.631674575031098e-05,
+          "parent_quadratic": 0.9393597881946789,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9242506508381664,
+          "pressure": 1.919451576063933,
+          "fourth_deficit": 0.13799741777467744
+        },
+        {
+          "side": 1024,
+          "variance": 3.0517578125e-05,
+          "parent_quadratic": 0.936005220486436,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.932253688029999,
+          "pressure": 1.9283590456205317,
+          "fourth_deficit": 0.12118470161329586
+        },
+        {
+          "side": 2048,
+          "variance": 1.0789593218788873e-05,
+          "parent_quadratic": 0.9333790199598297,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9388400291365725,
+          "pressure": 1.93562603706809,
+          "fourth_deficit": 0.10773772841994145
+        },
+        {
+          "side": 4096,
+          "variance": 3.814697265625e-06,
+          "parent_quadratic": 0.9312760218858784,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9443406123322318,
+          "pressure": 1.941649793904924,
+          "fourth_deficit": 0.09677770558936327
+        },
+        {
+          "side": 8192,
+          "variance": 1.3486991523486091e-06,
+          "parent_quadratic": 0.9295596934737205,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9489934830170393,
+          "pressure": 1.9467122607758212,
+          "fourth_deficit": 0.08769932544570258
+        },
+        {
+          "side": 16384,
+          "variance": 4.76837158203125e-07,
+          "parent_quadratic": 0.9281361121218197,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9529736037186511,
+          "pressure": 1.95101827390332,
+          "fourth_deficit": 0.0800740428603417
+        },
+        {
+          "side": 32768,
+          "variance": 1.6858739404357614e-07,
+          "parent_quadratic": 0.9269388105136613,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9564120576223358,
+          "pressure": 1.9547197446766074,
+          "fourth_deficit": 0.0735911083425842
+        },
+        {
+          "side": 65536,
+          "variance": 5.960464477539063e-08,
+          "parent_quadratic": 0.9259195850888773,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9594087443327246,
+          "pressure": 1.9579314105531962,
+          "fourth_deficit": 0.06802040542569499
+        },
+        {
+          "side": 131072,
+          "variance": 2.1073424255447017e-08,
+          "parent_quadratic": 0.9250427228246281,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9620409715223647,
+          "pressure": 1.9607413549957249,
+          "fourth_deficit": 0.06318833436878268
+        },
+        {
+          "side": 262144,
+          "variance": 7.450580596923828e-09,
+          "parent_quadratic": 0.9242812627883268,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9643693930646675,
+          "pressure": 1.9632181940898468,
+          "fourth_deficit": 0.05896175061048492
+        },
+        {
+          "side": 524288,
+          "variance": 2.634178031930877e-09,
+          "parent_quadratic": 0.9236145094932908,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9664421922781251,
+          "pressure": 1.9654160868934731,
+          "fourth_deficit": 0.05523701715052054
+        },
+        {
+          "side": 1048576,
+          "variance": 9.313225746154785e-10,
+          "parent_quadratic": 0.9230263391236804,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9682980804587864,
+          "pressure": 1.9673782934182782,
+          "fourth_deficit": 0.05193238593362848
+        },
+        {
+          "side": 2097152,
+          "variance": 3.2927225399135965e-10,
+          "parent_quadratic": 0.922504021080158,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9699684804565648,
+          "pressure": 1.9691397438168732,
+          "fourth_deficit": 0.048982595709552434
+        },
+        {
+          "side": 4194304,
+          "variance": 1.1641532182693481e-10,
+          "parent_quadratic": 0.9220373823040973,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9714791399369453,
+          "pressure": 1.9707289220444073,
+          "fourth_deficit": 0.046334975995377725
+        },
+        {
+          "side": 8388608,
+          "variance": 4.1159031748919956e-11,
+          "parent_quadratic": 0.9216182044053767,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9728513391963178,
+          "pressure": 1.9721692662975974,
+          "fourth_deficit": 0.04394659351887675
+        },
+        {
+          "side": 16777216,
+          "variance": 1.4551915228366852e-11,
+          "parent_quadratic": 0.9212397818955651,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9741028065200218,
+          "pressure": 1.9734802235828157,
+          "fourth_deficit": 0.0417821325768406
+        }
+      ]
+    },
+    {
+      "spacing": 0.025,
+      "cutoff": 14.0,
+      "asymmetry": 0.4,
+      "levels": [
+        {
+          "side": 2,
+          "variance": 0.3535533905932738,
+          "parent_quadratic": 1.3159532658125954,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.6343060162487674,
+          "pressure": 1.5512876193047838,
+          "fourth_deficit": 1.1167826497977293
+        },
+        {
+          "side": 4,
+          "variance": 0.125,
+          "parent_quadratic": 0.9013797283791973,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.7387760902789376,
+          "pressure": 1.6937332619711918,
+          "fourth_deficit": 0.6713753220314898
+        },
+        {
+          "side": 8,
+          "variance": 0.04419417382415922,
+          "parent_quadratic": 0.7180876343588807,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8042481141734458,
+          "pressure": 1.7774343940408714,
+          "fourth_deficit": 0.44957898464577717
+        },
+        {
+          "side": 16,
+          "variance": 0.015625,
+          "parent_quadratic": 0.6211206160064648,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8438466509899887,
+          "pressure": 1.8258801777639047,
+          "fourth_deficit": 0.33457378438875285
+        },
+        {
+          "side": 32,
+          "variance": 0.005524271728019903,
+          "parent_quadratic": 0.5661466551916874,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8680289529651409,
+          "pressure": 1.8546565406357352,
+          "fourth_deficit": 0.27075828109239364
+        },
+        {
+          "side": 64,
+          "variance": 0.001953125,
+          "parent_quadratic": 0.5333559635776055,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8832151858861351,
+          "pressure": 1.8724157537350874,
+          "fourth_deficit": 0.23300677365157174
+        },
+        {
+          "side": 128,
+          "variance": 0.0006905339660024879,
+          "parent_quadratic": 0.5129321992444602,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8930323888957478,
+          "pressure": 1.8837679592127201,
+          "fourth_deficit": 0.2095200964154591
+        },
+        {
+          "side": 256,
+          "variance": 0.000244140625,
+          "parent_quadratic": 0.49976218136930584,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8995350548087363,
+          "pressure": 1.8912315929550236,
+          "fourth_deficit": 0.19435168720538698
+        },
+        {
+          "side": 512,
+          "variance": 8.631674575031098e-05,
+          "parent_quadratic": 0.49104218284128365,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9039242626582941,
+          "pressure": 1.8962441509244203,
+          "fourth_deficit": 0.1842862505509122
+        },
+        {
+          "side": 1024,
+          "variance": 3.0517578125e-05,
+          "parent_quadratic": 0.48515444524718987,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9069289532797541,
+          "pressure": 1.8996637424264642,
+          "fourth_deficit": 0.1774757060064216
+        },
+        {
+          "side": 2048,
+          "variance": 1.0789593218788873e-05,
+          "parent_quadratic": 0.48112191416180394,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9090071947610888,
+          "pressure": 1.9020233082663967,
+          "fourth_deficit": 0.17280292612012893
+        },
+        {
+          "side": 4096,
+          "variance": 3.814697265625e-06,
+          "parent_quadratic": 0.47833141246019295,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9104554319454454,
+          "pressure": 1.9036648471562265,
+          "fourth_deficit": 0.16956491999996093
+        },
+        {
+          "side": 8192,
+          "variance": 1.3486991523486091e-06,
+          "parent_quadratic": 0.47638605130271117,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9114700908513239,
+          "pressure": 1.9048135913098543,
+          "fourth_deficit": 0.16730523856940316
+        },
+        {
+          "side": 16384,
+          "variance": 4.76837158203125e-07,
+          "parent_quadratic": 0.4750226706344165,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9121837232971695,
+          "pressure": 1.9056208635738177,
+          "fourth_deficit": 0.16572035184333744
+        },
+        {
+          "side": 32768,
+          "variance": 1.6858739404357614e-07,
+          "parent_quadratic": 0.4740635464136176,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9126870211897423,
+          "pressure": 1.9061898707993574,
+          "fourth_deficit": 0.1646047739422558
+        },
+        {
+          "side": 65536,
+          "variance": 5.960464477539063e-08,
+          "parent_quadratic": 0.4733869933688766,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9130426754507065,
+          "pressure": 1.9065917912773465,
+          "fourth_deficit": 0.16381754062803555
+        },
+        {
+          "side": 131072,
+          "variance": 2.1073424255447017e-08,
+          "parent_quadratic": 0.47290884665426347,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9132943473067713,
+          "pressure": 1.9068761107181453,
+          "fourth_deficit": 0.16326100901149054
+        },
+        {
+          "side": 262144,
+          "variance": 7.450580596923828e-09,
+          "parent_quadratic": 0.4725704605316423,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.913472605119835,
+          "pressure": 1.907077407954227,
+          "fourth_deficit": 0.1628670670257919
+        },
+        {
+          "side": 524288,
+          "variance": 2.634178031930877e-09,
+          "parent_quadratic": 0.4723307512649626,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9135989048464972,
+          "pressure": 1.9072198053970641,
+          "fourth_deficit": 0.16258796073179216
+        },
+        {
+          "side": 1048576,
+          "variance": 9.313225746154785e-10,
+          "parent_quadratic": 0.47216082667159753,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9136882043975134,
+          "pressure": 1.907319498852841,
+          "fourth_deficit": 0.16239008730520776
+        },
+        {
+          "side": 2097152,
+          "variance": 3.2927225399135965e-10,
+          "parent_quadratic": 0.47204031191381546,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9137502629731582,
+          "pressure": 1.9073841118317505,
+          "fourth_deficit": 0.1622497398643863
+        },
+        {
+          "side": 4194304,
+          "variance": 1.1641532182693481e-10,
+          "parent_quadratic": 0.4719548099021722,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9137881393516113,
+          "pressure": 1.9074008975093797,
+          "fourth_deficit": 0.16215016196151932
+        },
+        {
+          "side": 8388608,
+          "variance": 4.1159031748919956e-11,
+          "parent_quadratic": 0.471894128496956,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9137857005430895,
+          "pressure": 1.9072745459930855,
+          "fourth_deficit": 0.1620794941275996
+        },
+        {
+          "side": 16777216,
+          "variance": 1.4551915228366852e-11,
+          "parent_quadratic": 0.47185094125643445,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9136443360060521,
+          "pressure": 1.9065268071568022,
+          "fourth_deficit": 0.16202933519996865
+        }
+      ]
+    },
+    {
+      "spacing": 0.025,
+      "cutoff": 20.0,
+      "asymmetry": 0.0,
+      "levels": [
+        {
+          "side": 2,
+          "variance": 0.3535533905932738,
+          "parent_quadratic": 1.3159532658125954,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.6343060162487673,
+          "pressure": 1.5512876193047838,
+          "fourth_deficit": 1.1167826497977296
+        },
+        {
+          "side": 4,
+          "variance": 0.125,
+          "parent_quadratic": 1.1033060007393942,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.7312301635923629,
+          "pressure": 1.6832320082276206,
+          "fourth_deficit": 0.7042518247636056
+        },
+        {
+          "side": 8,
+          "variance": 0.04419417382415922,
+          "parent_quadratic": 1.0275296621880443,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.7934367055705962,
+          "pressure": 1.7634282968438342,
+          "fourth_deficit": 0.48701024159017337
+        },
+        {
+          "side": 16,
+          "variance": 0.015625,
+          "parent_quadratic": 0.9912245936982345,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.8351719595114884,
+          "pressure": 1.8151741064206135,
+          "fourth_deficit": 0.3602488955293257
+        },
+        {
+          "side": 32,
+          "variance": 0.005524271728019903,
+          "parent_quadratic": 0.9708648940304556,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.8644467648218565,
+          "pressure": 1.850418273024213,
+          "fourth_deficit": 0.2800542309886547
+        },
+        {
+          "side": 64,
+          "variance": 0.001953125,
+          "parent_quadratic": 0.9582066959808344,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.8857971445761302,
+          "pressure": 1.8755404147648043,
+          "fourth_deficit": 0.2260071596692077
+        },
+        {
+          "side": 128,
+          "variance": 0.0006905339660024879,
+          "parent_quadratic": 0.949741459867937,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9018895762376657,
+          "pressure": 1.8941333984442736,
+          "fourth_deficit": 0.18771984174218836
+        },
+        {
+          "side": 256,
+          "variance": 0.000244140625,
+          "parent_quadratic": 0.9437633798727347,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9143594600317525,
+          "pressure": 1.9083288417067363,
+          "fourth_deficit": 0.15949293752538285
+        },
+        {
+          "side": 512,
+          "variance": 8.631674575031098e-05,
+          "parent_quadratic": 0.9393597881946789,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9242506508381847,
+          "pressure": 1.9194515760639757,
+          "fourth_deficit": 0.13799741777454155
+        },
+        {
+          "side": 1024,
+          "variance": 3.0517578125e-05,
+          "parent_quadratic": 0.9360052204863223,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9322536880298857,
+          "pressure": 1.9283590456202733,
+          "fourth_deficit": 0.12118470161411121
+        },
+        {
+          "side": 2048,
+          "variance": 1.0789593218788873e-05,
+          "parent_quadratic": 0.9333790199600571,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9388400291365964,
+          "pressure": 1.935626037068146,
+          "fourth_deficit": 0.10773772841976292
+        },
+        {
+          "side": 4096,
+          "variance": 3.814697265625e-06,
+          "parent_quadratic": 0.9312760218858784,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9443406123323003,
+          "pressure": 1.9416497939050794,
+          "fourth_deficit": 0.09677770558887522
+        },
+        {
+          "side": 8192,
+          "variance": 1.3486991523486091e-06,
+          "parent_quadratic": 0.9295596934734931,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9489934830168761,
+          "pressure": 1.9467122607754659,
+          "fourth_deficit": 0.08769932544681414
+        },
+        {
+          "side": 16384,
+          "variance": 4.76837158203125e-07,
+          "parent_quadratic": 0.928136112122047,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9529736037185673,
+          "pressure": 1.9510182739031388,
+          "fourth_deficit": 0.08007404286089903
+        },
+        {
+          "side": 32768,
+          "variance": 1.6858739404357614e-07,
+          "parent_quadratic": 0.926938810513775,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9564120576222902,
+          "pressure": 1.9547197446765106,
+          "fourth_deficit": 0.07359110834288352
+        },
+        {
+          "side": 65536,
+          "variance": 5.960464477539063e-08,
+          "parent_quadratic": 0.9259195850888773,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9594087443326011,
+          "pressure": 1.9579314105529315,
+          "fourth_deficit": 0.06802040542651344
+        },
+        {
+          "side": 131072,
+          "variance": 2.1073424255447017e-08,
+          "parent_quadratic": 0.9250427228248554,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9620409715224032,
+          "pressure": 1.9607413549958057,
+          "fourth_deficit": 0.06318833436853044
+        },
+        {
+          "side": 262144,
+          "variance": 7.450580596923828e-09,
+          "parent_quadratic": 0.9242812627883268,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9643693930647718,
+          "pressure": 1.9632181940900697,
+          "fourth_deficit": 0.058961750609797026
+        },
+        {
+          "side": 524288,
+          "variance": 2.634178031930877e-09,
+          "parent_quadratic": 0.9236145094931771,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9664421922782228,
+          "pressure": 1.9654160868936827,
+          "fourth_deficit": 0.05523701714986995
+        },
+        {
+          "side": 1048576,
+          "variance": 9.313225746154785e-10,
+          "parent_quadratic": 0.9230263391236804,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9682980804590614,
+          "pressure": 1.9673782934188635,
+          "fourth_deficit": 0.05193238593182059
+        },
+        {
+          "side": 2097152,
+          "variance": 3.2927225399135965e-10,
+          "parent_quadratic": 0.9225040210797033,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9699684804565448,
+          "pressure": 1.969139743816834,
+          "fourth_deficit": 0.048982595709671006
+        },
+        {
+          "side": 4194304,
+          "variance": 1.1641532182693481e-10,
+          "parent_quadratic": 0.9220373823040973,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9714791399368936,
+          "pressure": 1.9707289220443007,
+          "fourth_deficit": 0.0463349759956988
+        },
+        {
+          "side": 8388608,
+          "variance": 4.1159031748919956e-11,
+          "parent_quadratic": 0.9216182044053767,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 1.0000000000000002,
+          "r": 0.9728513391961762,
+          "pressure": 1.9721692662973007,
+          "fourth_deficit": 0.04394659351978669
+        },
+        {
+          "side": 16777216,
+          "variance": 1.4551915228366852e-11,
+          "parent_quadratic": 0.9212397818957925,
+          "asymmetry": 0.0,
+          "linear_fourth_gain": 0.9999999999999998,
+          "r": 0.9741028065200324,
+          "pressure": 1.9734802235828397,
+          "fourth_deficit": 0.04178213257676111
+        }
+      ]
+    },
+    {
+      "spacing": 0.025,
+      "cutoff": 20.0,
+      "asymmetry": 0.4,
+      "levels": [
+        {
+          "side": 2,
+          "variance": 0.3535533905932738,
+          "parent_quadratic": 1.3159532658125954,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.6343060162487674,
+          "pressure": 1.5512876193047838,
+          "fourth_deficit": 1.1167826497977293
+        },
+        {
+          "side": 4,
+          "variance": 0.125,
+          "parent_quadratic": 0.9013797283791973,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.7387760902789376,
+          "pressure": 1.6937332619711918,
+          "fourth_deficit": 0.6713753220314898
+        },
+        {
+          "side": 8,
+          "variance": 0.04419417382415922,
+          "parent_quadratic": 0.7180876343588807,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8042481141734458,
+          "pressure": 1.7774343940408714,
+          "fourth_deficit": 0.44957898464577717
+        },
+        {
+          "side": 16,
+          "variance": 0.015625,
+          "parent_quadratic": 0.6211206160064648,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8438466509899887,
+          "pressure": 1.8258801777639047,
+          "fourth_deficit": 0.33457378438875285
+        },
+        {
+          "side": 32,
+          "variance": 0.005524271728019903,
+          "parent_quadratic": 0.5661466551916874,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8680289529651409,
+          "pressure": 1.8546565406357352,
+          "fourth_deficit": 0.27075828109239364
+        },
+        {
+          "side": 64,
+          "variance": 0.001953125,
+          "parent_quadratic": 0.5333559635776055,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8832151858861337,
+          "pressure": 1.8724157537350865,
+          "fourth_deficit": 0.23300677365157796
+        },
+        {
+          "side": 128,
+          "variance": 0.0006905339660024879,
+          "parent_quadratic": 0.5129321992444602,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.8930323888957473,
+          "pressure": 1.883767959212714,
+          "fourth_deficit": 0.20952009641547686
+        },
+        {
+          "side": 256,
+          "variance": 0.000244140625,
+          "parent_quadratic": 0.4997621813695332,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.8995350548090151,
+          "pressure": 1.891231592955688,
+          "fourth_deficit": 0.19435168720324913
+        },
+        {
+          "side": 512,
+          "variance": 8.631674575031098e-05,
+          "parent_quadratic": 0.4910421828406015,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9039242626581578,
+          "pressure": 1.8962441509240855,
+          "fourth_deficit": 0.18428625055198466
+        },
+        {
+          "side": 1024,
+          "variance": 3.0517578125e-05,
+          "parent_quadratic": 0.48515444524741724,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.906928953279684,
+          "pressure": 1.8996637424262866,
+          "fourth_deficit": 0.17747570600693052
+        },
+        {
+          "side": 2048,
+          "variance": 1.0789593218788873e-05,
+          "parent_quadratic": 0.4811219141620313,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9090071947611931,
+          "pressure": 1.9020233082665894,
+          "fourth_deficit": 0.17280292611920478
+        },
+        {
+          "side": 4096,
+          "variance": 3.814697265625e-06,
+          "parent_quadratic": 0.4783314124599656,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9104554319453767,
+          "pressure": 1.9036648471558295,
+          "fourth_deficit": 0.16956491999978862
+        },
+        {
+          "side": 8192,
+          "variance": 1.3486991523486091e-06,
+          "parent_quadratic": 0.4763860513025975,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9114700908507857,
+          "pressure": 1.9048135913075015,
+          "fourth_deficit": 0.16730523857004842
+        },
+        {
+          "side": 16384,
+          "variance": 4.76837158203125e-07,
+          "parent_quadratic": 0.4750226706346439,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9121837232950827,
+          "pressure": 1.9056208635637528,
+          "fourth_deficit": 0.16572035184276057
+        },
+        {
+          "side": 32768,
+          "variance": 1.6858739404357614e-07,
+          "parent_quadratic": 0.4740635464133902,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9126870211793304,
+          "pressure": 1.9061898707503664,
+          "fourth_deficit": 0.16460477394299433
+        },
+        {
+          "side": 65536,
+          "variance": 5.960464477539063e-08,
+          "parent_quadratic": 0.47338699336910395,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9130426754016272,
+          "pressure": 1.9065917910454129,
+          "fourth_deficit": 0.16381754062771225
+        },
+        {
+          "side": 131072,
+          "variance": 2.1073424255447017e-08,
+          "parent_quadratic": 0.47290884665426347,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9132943470730317,
+          "pressure": 1.9068761096143545,
+          "fourth_deficit": 0.16326100901064278
+        },
+        {
+          "side": 262144,
+          "variance": 7.450580596923828e-09,
+          "parent_quadratic": 0.47257046053141494,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9134726040068128,
+          "pressure": 1.9070774027013826,
+          "fourth_deficit": 0.16286706702582876
+        },
+        {
+          "side": 524288,
+          "variance": 2.634178031930877e-09,
+          "parent_quadratic": 0.4723307512649626,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9135988995499946,
+          "pressure": 1.907219780406753,
+          "fourth_deficit": 0.16258796073184012
+        },
+        {
+          "side": 1048576,
+          "variance": 9.313225746154785e-10,
+          "parent_quadratic": 0.47216082667159753,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9136881791960907,
+          "pressure": 1.9073193799665962,
+          "fourth_deficit": 0.1623900873047064
+        },
+        {
+          "side": 2097152,
+          "variance": 3.2927225399135965e-10,
+          "parent_quadratic": 0.47204031191222384,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9137501430689706,
+          "pressure": 1.9073835462658133,
+          "fourth_deficit": 0.16224973986493385
+        },
+        {
+          "side": 4194304,
+          "variance": 1.1641532182693481e-10,
+          "parent_quadratic": 0.47195480987056726,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9137875688699569,
+          "pressure": 1.9073982069824105,
+          "fourth_deficit": 0.16215016196157617
+        },
+        {
+          "side": 8388608,
+          "variance": 4.1159031748919956e-11,
+          "parent_quadratic": 0.4718941277785689,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9856000000000007,
+          "r": 0.9137829856860096,
+          "pressure": 1.9072617450247016,
+          "fourth_deficit": 0.16207949412918765
+        },
+        {
+          "side": 16777216,
+          "variance": 1.4551915228366852e-11,
+          "parent_quadratic": 0.4718509249989893,
+          "asymmetry": 0.4,
+          "linear_fourth_gain": 1.9855999999999998,
+          "r": 0.9136314004141269,
+          "pressure": 1.9064658651265773,
+          "fourth_deficit": 0.1620293352601605
+        }
+      ]
+    }
+  ]
+}

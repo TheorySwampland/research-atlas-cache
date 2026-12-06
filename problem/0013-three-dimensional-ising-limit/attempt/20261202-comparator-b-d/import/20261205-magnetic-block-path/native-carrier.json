@@ -1,0 +1,66 @@
+{
+  "target": "original smooth tetrahedral magnetization windows, pooled over four symmetric corners",
+  "moment": "zero-mean squared correlation E[MX]^2/(E[M^2]E[X^2])",
+  "own_octant": "uniform magnetization over the final dyadic cell containing the marked window",
+  "eight_sign": "crossfit 1-MSE/E[M^2] of the empirical conditional mean for all eight corner signs, pooled by translation and global sign flip, fitting replicas 0\u20133 or 4\u20137 and scoring the other partition",
+  "uncertainty": "delete-one-replica jackknife with conditional means refit on each deletion",
+  "size": [
+    {
+      "L": 8,
+      "J": 0.221654626,
+      "replicas": 8,
+      "kept_per_replica": 4096,
+      "native_mark_second_moment": 0.3580815419500697,
+      "central_spin_r2": {
+        "estimate": 0.6998744904275513,
+        "se": 0.001655866443645499
+      },
+      "own_octant_r2": {
+        "estimate": 0.667951959427725,
+        "se": 0.0016854782311792511
+      },
+      "eight_sign_crossfit_r2": {
+        "estimate": 0.7740572852190987,
+        "se": 0.0018332994399565448
+      }
+    },
+    {
+      "L": 16,
+      "J": 0.221654626,
+      "replicas": 8,
+      "kept_per_replica": 4096,
+      "native_mark_second_moment": 0.17614306453079154,
+      "central_spin_r2": {
+        "estimate": 0.29477972171712863,
+        "se": 0.004603233835661245
+      },
+      "own_octant_r2": {
+        "estimate": 0.7059467621619789,
+        "se": 0.0028489686215578064
+      },
+      "eight_sign_crossfit_r2": {
+        "estimate": 0.4029162978336004,
+        "se": 0.006193637676546978
+      }
+    },
+    {
+      "L": 32,
+      "J": 0.221654626,
+      "replicas": 8,
+      "kept_per_replica": 4096,
+      "native_mark_second_moment": 0.08864437974164287,
+      "central_spin_r2": {
+        "estimate": 0.14007709252105252,
+        "se": 0.0017011227565246344
+      },
+      "own_octant_r2": {
+        "estimate": 0.7101739857438414,
+        "se": 0.003295084366637489
+      },
+      "eight_sign_crossfit_r2": {
+        "estimate": 0.2221477296306755,
+        "se": 0.002854929667021972
+      }
+    }
+  ]
+}

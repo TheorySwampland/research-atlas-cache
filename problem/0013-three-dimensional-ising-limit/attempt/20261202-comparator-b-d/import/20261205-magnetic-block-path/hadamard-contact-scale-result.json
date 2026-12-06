@@ -1,0 +1,399 @@
+{
+  "format": "native-hadamard-dyadic-contact/1",
+  "scale": "minimal dyadic cell width whose internal corner-row span witnesses tuple, using whole-graph FK labels",
+  "deduplication": "exact across all same-scale cells and all smaller scales",
+  "expectation": "four times positive amplitude mass divided by independently estimated native V squared",
+  "uncertainty": "stratified delete-one-replica jackknife",
+  "cases": [
+    {
+      "boundary": "free",
+      "L": 16,
+      "source_assignment": "fixed T,U,V,W on marks 1,2,3,4",
+      "draws": {
+        "replicates": 8,
+        "burn": 768,
+        "kept": 256
+      },
+      "levels": [
+        {
+          "width": 1,
+          "increment_over_V_squared": {
+            "value": 9.759487077974233e-06,
+            "se": 6.552614264232606e-06
+          },
+          "cumulative_over_V_squared": {
+            "value": 9.759487077974233e-06,
+            "se": 6.552614264232606e-06
+          },
+          "fraction_of_full_span": {
+            "value": 0.013813773831829614,
+            "se": 0.008598549526218899
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.00439453125,
+            "se": 0.0024965862399795318
+          }
+        },
+        {
+          "width": 2,
+          "increment_over_V_squared": {
+            "value": 0.0,
+            "se": 0.0
+          },
+          "cumulative_over_V_squared": {
+            "value": 9.759487077974233e-06,
+            "se": 6.552614264232606e-06
+          },
+          "fraction_of_full_span": {
+            "value": 0.013813773831829614,
+            "se": 0.008598549526218899
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.0,
+            "se": 0.0
+          }
+        },
+        {
+          "width": 4,
+          "increment_over_V_squared": {
+            "value": 4.3534774477174535e-08,
+            "se": 4.353486995385783e-08
+          },
+          "cumulative_over_V_squared": {
+            "value": 9.803021852451407e-06,
+            "se": 6.545061826116505e-06
+          },
+          "fraction_of_full_span": {
+            "value": 0.013875393825138955,
+            "se": 0.00862046311626805
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.00048828125,
+            "se": 0.00048828125
+          }
+        },
+        {
+          "width": 8,
+          "increment_over_V_squared": {
+            "value": 4.564344763495321e-06,
+            "se": 4.5604255000288925e-06
+          },
+          "cumulative_over_V_squared": {
+            "value": 1.4367366615946727e-05,
+            "se": 1.0726193587253063e-05
+          },
+          "fraction_of_full_span": {
+            "value": 0.020335858985825205,
+            "se": 0.013426515675719392
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.0009765625,
+            "se": 0.0006393102253007589
+          }
+        },
+        {
+          "width": 16,
+          "increment_over_V_squared": {
+            "value": 0.0006921366775929198,
+            "se": 0.0004593213072685833
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.0007065040442088665,
+            "se": 0.00046756596814337447
+          },
+          "fraction_of_full_span": {
+            "value": 1.0,
+            "se": 0.0
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.0380859375,
+            "se": 0.007109482313750508
+          }
+        }
+      ]
+    },
+    {
+      "boundary": "free",
+      "L": 8,
+      "source_assignment": "average over all 24",
+      "draws": {
+        "replicates": 12,
+        "burn": 1024,
+        "kept": 2048
+      },
+      "levels": [
+        {
+          "width": 1,
+          "increment_over_V_squared": {
+            "value": 0.0008246369631230494,
+            "se": 0.0001772196665882837
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.0008246369631230494,
+            "se": 0.0001772196665882837
+          },
+          "fraction_of_full_span": {
+            "value": 0.5717245576988227,
+            "se": 0.06817594664259977
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.11494954427083333,
+            "se": 0.00204391614837012
+          }
+        },
+        {
+          "width": 2,
+          "increment_over_V_squared": {
+            "value": 1.2585928425158141e-05,
+            "se": 7.910818399691143e-06
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.0008372228915482075,
+            "se": 0.00017802055521236646
+          },
+          "fraction_of_full_span": {
+            "value": 0.5804504391277259,
+            "se": 0.06760068226009386
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.003946940104166667,
+            "se": 0.0002718524210859539
+          }
+        },
+        {
+          "width": 4,
+          "increment_over_V_squared": {
+            "value": 9.286377256378006e-05,
+            "se": 3.475189013198695e-05
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.0009300866641119876,
+            "se": 0.00020493674941641013
+          },
+          "fraction_of_full_span": {
+            "value": 0.6448333150713416,
+            "se": 0.0808994972572634
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.015625,
+            "se": 0.0009174365549087244
+          }
+        },
+        {
+          "width": 8,
+          "increment_over_V_squared": {
+            "value": 0.0005122809096060157,
+            "se": 9.707635414389698e-05
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.0014423675737180032,
+            "se": 0.00019906794181522865
+          },
+          "fraction_of_full_span": {
+            "value": 1.0,
+            "se": 0.0
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.18562825520833334,
+            "se": 0.007195802834325285
+          }
+        }
+      ]
+    },
+    {
+      "boundary": "torus",
+      "L": 16,
+      "source_assignment": "fixed T,U,V,W on marks 1,2,3,4",
+      "draws": {
+        "replicates": 8,
+        "burn": 768,
+        "kept": 256
+      },
+      "levels": [
+        {
+          "width": 1,
+          "increment_over_V_squared": {
+            "value": 0.07242358126712635,
+            "se": 0.009282725383097344
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.07242358126712635,
+            "se": 0.009282725383097344
+          },
+          "fraction_of_full_span": {
+            "value": 0.25513572552119357,
+            "se": 0.017942294420357763
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.6171875,
+            "se": 0.04157646952400308
+          }
+        },
+        {
+          "width": 2,
+          "increment_over_V_squared": {
+            "value": 0.001190028451777817,
+            "se": 0.0005346640796245695
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.07361360971890417,
+            "se": 0.009107749635381008
+          },
+          "fraction_of_full_span": {
+            "value": 0.25932798952033675,
+            "se": 0.01779852430743021
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.01611328125,
+            "se": 0.0028049622297548964
+          }
+        },
+        {
+          "width": 4,
+          "increment_over_V_squared": {
+            "value": 0.015580921072960625,
+            "se": 0.005052432187191434
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.08919453079186479,
+            "se": 0.010511493033648624
+          },
+          "fraction_of_full_span": {
+            "value": 0.3142168742273218,
+            "se": 0.014031000795387655
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.13916015625,
+            "se": 0.018231553939930433
+          }
+        },
+        {
+          "width": 8,
+          "increment_over_V_squared": {
+            "value": 0.02299338857923762,
+            "se": 0.0041523136238437765
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.11218791937110241,
+            "se": 0.012569658912162968
+          },
+          "fraction_of_full_span": {
+            "value": 0.3952185973500271,
+            "se": 0.020304372054987155
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.560546875,
+            "se": 0.0639352844561851
+          }
+        },
+        {
+          "width": 16,
+          "increment_over_V_squared": {
+            "value": 0.17167503678362195,
+            "se": 0.020273585323866795
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.28386295615472434,
+            "se": 0.03070702879189158
+          },
+          "fraction_of_full_span": {
+            "value": 1.0,
+            "se": 0.0
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 36.6259765625,
+            "se": 5.0967479044770245
+          }
+        }
+      ]
+    },
+    {
+      "boundary": "torus",
+      "L": 8,
+      "source_assignment": "average over all 24",
+      "draws": {
+        "replicates": 12,
+        "burn": 1024,
+        "kept": 2048
+      },
+      "levels": [
+        {
+          "width": 1,
+          "increment_over_V_squared": {
+            "value": 0.14879209726552953,
+            "se": 0.0034247983457791017
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.14879209726552953,
+            "se": 0.0034247983457791017
+          },
+          "fraction_of_full_span": {
+            "value": 0.511826382483836,
+            "se": 0.0034179937041335933
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 4.6378173828125,
+            "se": 0.03404382563380263
+          }
+        },
+        {
+          "width": 2,
+          "increment_over_V_squared": {
+            "value": 0.002924648088067697,
+            "se": 0.00019679757495407967
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.15171674535359722,
+            "se": 0.0035197590003694873
+          },
+          "fraction_of_full_span": {
+            "value": 0.5218868096064043,
+            "se": 0.003466654683920158
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 0.213623046875,
+            "se": 0.006166226136189668
+          }
+        },
+        {
+          "width": 4,
+          "increment_over_V_squared": {
+            "value": 0.019031730078176823,
+            "se": 0.0005432184706927239
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.17074847543177404,
+            "se": 0.003876462123615342
+          },
+          "fraction_of_full_span": {
+            "value": 0.5873536034572813,
+            "se": 0.003718260153907185
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 1.8125813802083333,
+            "se": 0.03195995583295888
+          }
+        },
+        {
+          "width": 8,
+          "increment_over_V_squared": {
+            "value": 0.11995966771524032,
+            "se": 0.0020938928479461807
+          },
+          "cumulative_over_V_squared": {
+            "value": 0.2907081431470144,
+            "se": 0.005601691105557917
+          },
+          "fraction_of_full_span": {
+            "value": 1.0,
+            "se": 0.0
+          },
+          "mean_new_positive_weight_tuples": {
+            "value": 74.70137532552083,
+            "se": 1.6242568226849154
+          }
+        }
+      ]
+    }
+  ]
+}
