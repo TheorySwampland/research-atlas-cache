@@ -78,3 +78,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Four buffered probes and the pinned covariance](work/four-buffered-pinned-covariance.md). Reflection removes both conditional means; the signed test reduces to one native pinned covariance plus a controlled correction.
 
 [Averaged pinned-covariance stability](work/pinned-covariance-stability.md). Uniform conditional concentration and native mean influence control one pin, but the absolute error does not close after summing a layer.
+
+[Pinned plaquette has both signs](work/pinned-plaquette-sign-obstruction.md). Explicit free induced nearest-neighbor examples and exact balanced weighted variants separate this sign question from generic ferromagnetism.
