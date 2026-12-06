@@ -51,3 +51,23 @@ A finite mixture with weights \(p_j\) has affinity bounded above by \(e^{-cR^2}\
 ## What to compare next on the actual effective action
 
 This is an exact closed-collar geometric reference for comparisons with the physical bond strain. In particular, any proposed local even score can be tested against the whole signed Ward family above, with no freedom to calibrate the inner/outer amplitude separately. Because the original nearest-neighbor law factors across a full separating collar conditional on its spins, the unmodified mixed two-probe response of any collar score equals its pairing with the product of the actual inner and outer conditional means. The unknown is whether a score on the inherited coarse collar, or the actual physical strain direction, can reproduce that pairing without the exponentially rare microscopic weights. The [macroscopic transport bound](macroscopic-metric-source-transport.md) assumes polynomial score norm and does not apply to the raw rewire. Projecting to a noisy record that includes the sources themselves would not establish collar locality.
+
+## A concrete polynomial-size even direction to test
+
+The rewire also specifies a different candidate that does not weight rare configurations: use its **signed bond increments**, not its signed densities. Put \(L_\pm=\log\rho_\pm\), and use
+\[
+ T_a^{\rm lin} = \frac{L_+-L_- -\mathbb E_P(L_+-L_-)}{2a}.
+\]
+This is a sum of centered finite-range even operators (range bounded in lattice units for fixed collar width). The range is bounded because the matching has bounded displacement. Its coefficients have size at most \(C/a\) on a graph of bounded degree. The two-spin covariance bound from [iterated metric-source transport](iterated-metric-source-transport.md) applies to these bonds. It gives
+\[
+ \|T_a^{\rm lin}\|_2^2\le C R^5 B_{CR}\le C R^6,
+\]
+so the [finite-precision transport](macroscopic-metric-source-transport.md) does apply to this even direction all the way to the fixed macroscopic collar. No exponentially large score is needed for the test.
+
+There is an exact check of whether this direction already has the correct normalization. For a product \(Q\) of fixed buffered sources and \(t\in[0,1]\), let \(P_{t,\pm}\) have bond vector \((1-t)J+tJ^{\pi^{\pm1}}\), and \(F_\pm(t)=\mathbb E_{P_{t,\pm}}Q\). These are ordinary ferromagnetic zero-field graphs throughout, with deletion and addition on the collar only. The linear candidate gives \((F_+'(0)-F_-'(0))/(2a)\). Its error from the exact translated-source response is
+\[
+ {\cal E}_a(Q)=\frac{1}{2a}\int_0^1(1-t)
+       \left[\kappa_{3,P_{t,+}}(Q,L_+,L_+)
+                    -\kappa_{3,P_{t,-}}(Q,L_-,L_-)\right]dt .
+\]
+This is Taylor's formula with the third joint cumulant obtained by differentiating twice in \(t\); the two pressures' normalization is included. In particular the required test is the **signed difference** along the two actual collar paths, not control of their total free energies or separate bounds on two absolute curvatures. The formula gives a target for one-sided upper and lower estimates for each separated source product, with same-side tests calibrated to zero and all inside/outside tests fixed by the same \(1/(2a)\). A nonvanishing limit of \({\cal E}_a\) would identify what the linear local direction misses. The Hellinger obstruction for raw densities does not decide this signed curvature.
