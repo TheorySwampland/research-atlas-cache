@@ -64,3 +64,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact transverse conservation defect](work/flat-shear-conservation-defect.md). Moving the flat cut measures a single native three-site operator; it vanishes identically in two dimensions.
 
 [Exact Wick-free cut drift](work/flat-shear-wick-free-drift.md). A classical original-law identity absorbs the microscopic quadratic terms; the remaining two-probe drift uses signed native four- and six-point cumulants.
+
+[Compact native flux and its magnetic contact](work/compact-shear-source-contact.md). Exact divergence and positive two-point Ward contact for arbitrary closed regions; signed higher contact and bulk terms remain.
