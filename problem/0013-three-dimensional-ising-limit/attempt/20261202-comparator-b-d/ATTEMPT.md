@@ -58,3 +58,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Area-optimal cubical collar: the native Wick part vanishes off Coulomb](work/area-optimal-closed-collar.md). Exact closed Ward reference with area-order rewiring; matching the signed connected response remains open.
 
 [Closed-rewire Gaussian normalization](work/closed-rewire-gaussian-normalization.md). The signed form matches the buffered free-field Ward response, and yields the leading original Ising Wick coefficient.
+
+[Native planar transfer current](work/flat-shear-transfer-current.md). Exact hopping-current formula and a zero-total-momentum obstruction; only buffered low-transfer-energy matrix elements remain relevant.
