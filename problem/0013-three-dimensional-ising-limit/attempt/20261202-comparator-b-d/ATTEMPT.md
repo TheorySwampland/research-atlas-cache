@@ -70,3 +70,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Trace-free compact Ward flux](work/compact-trace-free-ward-flux.md). Exact scalar-trace removal on discrete solenoidal strain; full replacement error and Wick term are both O(χ_R/R²).
 
 [Symmetric compact shear and rotation contact](work/compact-symmetric-shear.md). Exact plaquette switching test with identical original weights; the same tensor gives the rigid rotation contact.
+
+[Native plaquette sign test](work/reflected-plaquette-conditional-variance.md). After linear plane subtraction the signed connected response is conditional covariance variance up to explicit nonlinear prediction error.
