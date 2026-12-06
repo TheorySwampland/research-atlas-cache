@@ -19,11 +19,22 @@ constexpr std::array<std::array<int, 2>, 6> pairs{{
 }};
 using PairValues = std::array<double, pairs.size()>;
 using Connectivity = std::array<std::array<Sum, 4>, 4>;
+using ForcedMass = std::array<Sum, pairs.size() / 2>;
+using Adjacency = std::array<unsigned, cube_sites>;
 
 struct Edge {
     int x;
     int y;
     double p;
+};
+
+struct PairOverlap {
+    Sum mean_m;
+    Sum mean_mass_squared_overlap;
+    Sum tilted_information;
+    Sum tilted_overlap;
+    Sum direct_group_k;
+    double max_overlap_error = 0;
 };
 
 struct Stage {
@@ -36,6 +47,19 @@ struct Stage {
     Sum scalar_k;
     double min_gap = std::numeric_limits<double>::infinity();
     double variance_error = 0;
+    Sum forced_bound;
+    int tree_branches = 0;
+    Sum tree_mass;
+    Sum tree_old_bound;
+    Sum tree_forced_bound;
+    Sum tree_mixed_k;
+    PairOverlap pair_overlap;
+};
+
+struct Bounds {
+    double old_bound = 0;
+    double forced_bound = 0;
+    bool tree = false;
 };
 
 struct Observation {
@@ -61,6 +85,8 @@ struct Moves {
 struct ProtectedProbe {
     const Probe cube{true};
     const bool use_certified;
+    const bool use_forced;
+    const bool use_pair_overlap;
     std::array<int, cube_sites> position{};
     std::array<Stage, chain_stage + 1> stages{};
     std::array<Moves, chain_stage + 1> moves{};
@@ -69,7 +95,8 @@ struct ProtectedProbe {
     double original_mixed_k = 0;
     double original_scalar_k = 0;
 
-    explicit ProtectedProbe(bool use_certified) : use_certified(use_certified) {
+    ProtectedProbe(bool use_certified, bool use_forced, bool use_pair_overlap)
+        : use_certified(use_certified), use_forced(use_forced), use_pair_overlap(use_pair_overlap) {
         for (int i = 0; i < cube_sites; ++i) position[order[i]] = i;
     }
 
@@ -126,8 +153,65 @@ struct ProtectedProbe {
         return v;
     }
 
+    static unsigned bit(int v) { return 1U << v; }
+
+    static Adjacency quotient_graph(const std::vector<Edge>& edges,
+                                    const std::array<int, cube_sites>& root) {
+        Adjacency graph{};
+        for (const Edge& edge : edges) {
+            const int x = find(root, edge.x);
+            const int y = find(root, edge.y);
+            if (x == y) continue;
+            graph[x] |= bit(y);
+            graph[y] |= bit(x);
+        }
+        return graph;
+    }
+
+    static unsigned reachable(const Adjacency& graph, int source, unsigned blocked) {
+        unsigned seen = 0;
+        for (unsigned frontier = bit(source) & ~blocked; frontier != 0;) {
+            seen |= frontier;
+            unsigned neighbors = 0;
+            for (int v = 0; v < cube_sites; ++v) {
+                if (frontier & bit(v)) neighbors |= graph[v];
+            }
+            frontier = neighbors & ~(seen | blocked);
+        }
+        return seen;
+    }
+
+    static bool disjoint_paths(const Adjacency& graph, int a, int b, int s, int t,
+                               unsigned first_path) {
+        if (a == b) return reachable(graph, s, first_path) & bit(t);
+        // The first route may never use either endpoint of the second route.
+        const unsigned choices = graph[a] & ~(first_path | bit(s) | bit(t));
+        for (int v = 0; v < cube_sites; ++v) {
+            if (choices & bit(v) && disjoint_paths(graph, v, b, s, t, first_path | bit(v))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    void record_forced(const std::vector<Edge>& edges, double mass,
+                       const std::array<int, cube_sites>& root, ForcedMass& forced) const {
+        const Adjacency graph = quotient_graph(edges, root);
+        std::array<int, 4> source{};
+        for (size_t i = 0; i < source.size(); ++i) source[i] = find(root, cube.probes[i]);
+        for (size_t i = 0; i < pairs.size(); i += 2) {
+            const auto [first, second] = pairs[i];
+            const auto [third, fourth] = pairs[i + 1];
+            const int a = source[first], b = source[second], s = source[third], t = source[fourth];
+            // Sharing a vertex across pairs forces a meeting. Within one pair a
+            // merged source is a valid length-zero route and still occupies its vertex.
+            const bool shared = (bit(a) | bit(b)) & (bit(s) | bit(t));
+            if (shared || !disjoint_paths(graph, a, b, s, t, bit(a))) forced[i / 2].add(mass);
+        }
+    }
+
     void enumerate(const std::vector<Edge>& edges, size_t i, double mass,
-                   const std::array<int, cube_sites>& root, Connectivity& pi) const {
+                   const std::array<int, cube_sites>& root, Connectivity& pi, ForcedMass* forced) const {
         if (i == edges.size()) {
             for (const auto& pair : pairs) {
                 const int a = pair[0];
@@ -136,22 +220,24 @@ struct ProtectedProbe {
                     pi[a][b].add(mass);
                 }
             }
+            if (forced) record_forced(edges, mass, root, *forced);
             return;
         }
         const auto& edge = edges[i];
         const int x = find(root, edge.x);
         const int y = find(root, edge.y);
         if (x == y) {
-            enumerate(edges, i + 1, mass, root, pi);
+            enumerate(edges, i + 1, mass, root, pi, forced);
             return;
         }
-        enumerate(edges, i + 1, mass * (1 - edge.p), root, pi);
+        enumerate(edges, i + 1, mass * (1 - edge.p), root, pi, forced);
         auto open = root;
         open[x] = y;
-        enumerate(edges, i + 1, mass * edge.p, open, pi);
+        enumerate(edges, i + 1, mass * edge.p, open, pi, forced);
     }
 
-    Connectivity connectivity(const State& state, int depth) const {
+    Connectivity connectivity(const State& state, int depth,
+                              ForcedMass* forced = nullptr, bool* tree = nullptr) const {
         std::vector<Edge> edges;
         for (int i = depth; i < cube_sites; ++i) {
             for (int j = i + 1; j < cube_sites; ++j) {
@@ -161,23 +247,83 @@ struct ProtectedProbe {
             }
         }
         const std::array<int, cube_sites> root{0, 1, 2, 3, 4, 5, 6, 7};
+        if (tree && edges.size() == size_t(cube_sites - depth - 1)) {
+            unsigned live = 0;
+            for (int i = depth; i < cube_sites; ++i) live |= bit(order[i]);
+            *tree = reachable(quotient_graph(edges, root), order[depth], 0) == live;
+        }
         Connectivity pi{};
-        enumerate(edges, 0, 1, root, pi);
+        enumerate(edges, 0, 1, root, pi, forced);
         return pi;
     }
 
-    double twice_j(const State& state, int depth, const PairValues& raw_pair) const {
-        const Connectivity pi = connectivity(state, depth);
-        double best = 0;
+    Bounds bounds(const State& state, int depth, const PairValues& raw_pair) const {
+        Bounds result;
+        ForcedMass forced{};
+        const Connectivity pi = connectivity(state, depth, use_forced ? &forced : nullptr,
+                                              use_forced ? &result.tree : nullptr);
         for (size_t i = 0; i < pairs.size(); i += 2) {
+            const double product = raw_pair[i] * raw_pair[i + 1];
+            result.forced_bound = std::max(result.forced_bound, product * double(forced[i / 2].value));
             for (int s : pairs[i]) {
                 for (int t : pairs[i + 1]) {
                     const double probability = pi[std::min(s, t)][std::max(s, t)].value;
-                    best = std::max(best, raw_pair[i] * raw_pair[i + 1] * probability);
+                    result.old_bound = std::max(result.old_bound, product * probability);
                 }
             }
         }
-        return 2 * best / (raw_variance * raw_variance);
+        result.old_bound = 2 * result.old_bound / (raw_variance * raw_variance);
+        result.forced_bound = 2 * result.forced_bound / (raw_variance * raw_variance);
+        return result;
+    }
+
+    void record_pair_overlap(const State& state, int depth, const Observation& observation,
+                             PairOverlap& totals) const {
+        const auto& g = observation.pair;
+        const double cross_sum = g[2] + g[3] + g[4] + g[5];
+        if (!(cross_sum > 0)) throw std::runtime_error("source pair has no cross mass");
+        const double m = cross_sum / raw_variance;
+        const std::array<std::array<double, 2>, 2> p{{
+            {g[2] / cross_sum, g[4] / cross_sum}, {g[5] / cross_sum, g[3] / cross_sum}
+        }};
+        const std::array<double, 2> first{p[0][0] + p[0][1], p[1][0] + p[1][1]};
+        const std::array<double, 2> second{p[0][0] + p[1][0], p[0][1] + p[1][1]};
+        Sum information;
+        Sum overlap;
+        for (int s = 0; s < 2; ++s) {
+            for (int t = 0; t < 2; ++t) {
+                if (p[s][t] > 0) information.add(p[s][t] * std::log(p[s][t] / (first[s] * second[t])));
+                for (int u = 0; u < 2; ++u) {
+                    for (int v = 0; v < 2; ++v) {
+                        overlap.add(std::min(p[s][t] * p[u][v], p[s][v] * p[u][t]));
+                    }
+                }
+            }
+        }
+
+        // Compute the fourth cumulant directly from spin sums, independently of P.
+        Sum f2, g2, fg, f2g2;
+        for (int c = 0; c < int(state.law.size()); ++c) {
+            const int f = spin(c, cube.probes[0], depth) + spin(c, cube.probes[1], depth);
+            const int h = spin(c, cube.probes[2], depth) + spin(c, cube.probes[3], depth);
+            const double weight = state.law[c];
+            f2.add(weight * f * f);
+            g2.add(weight * h * h);
+            fg.add(weight * f * h);
+            f2g2.add(weight * f * f * h * h);
+        }
+        if (std::abs(fg.value / raw_variance - m) > 1e-12) {
+            throw std::runtime_error("pair mass disagrees with direct spin sum");
+        }
+        const double group_k = (f2.value * g2.value + 2 * fg.value * fg.value - f2g2.value)
+                             / (raw_variance * raw_variance);
+        const double m2_overlap = m * m * overlap.value;
+        totals.mean_m.add(state.mass * m);
+        totals.mean_mass_squared_overlap.add(state.mass * m2_overlap);
+        totals.tilted_information.add(state.mass * m * information.value);
+        totals.tilted_overlap.add(state.mass * m * overlap.value);
+        totals.direct_group_k.add(state.mass * group_k);
+        totals.max_overlap_error = std::max(totals.max_overlap_error, std::abs(2 * m2_overlap - group_k));
     }
 
     void record(const State& state, int depth, int stage_number, const Observation& observation) {
@@ -186,7 +332,8 @@ struct ProtectedProbe {
         stage.mass.add(state.mass);
         const double variance2 = raw_variance * raw_variance;
         const double branch_k = observation.mixed_k / variance2;
-        const double bridge = twice_j(state, depth, observation.pair);
+        const Bounds lower = bounds(state, depth, observation.pair);
+        const double bridge = lower.old_bound;
         const double gap = branch_k - bridge;
         if (gap < -1e-11 || (stage_number == chain_stage && std::abs(gap) > 1e-11)) {
             throw std::runtime_error("branch bridge bound failed");
@@ -194,6 +341,20 @@ struct ProtectedProbe {
         stage.bound.add(state.mass * bridge);
         stage.mixed_k.add(state.mass * branch_k);
         stage.scalar_k.add(state.mass * observation.scalar.k() / variance2);
+        if (use_pair_overlap) record_pair_overlap(state, depth, observation, stage.pair_overlap);
+        if (use_forced) {
+            if (lower.forced_bound + 1e-11 < bridge || lower.forced_bound > branch_k + 1e-11) {
+                throw std::runtime_error("forced-overlap bound outside the expected interval");
+            }
+            stage.forced_bound.add(state.mass * lower.forced_bound);
+            if (lower.tree) {
+                ++stage.tree_branches;
+                stage.tree_mass.add(state.mass);
+                stage.tree_old_bound.add(state.mass * bridge);
+                stage.tree_forced_bound.add(state.mass * lower.forced_bound);
+                stage.tree_mixed_k.add(state.mass * branch_k);
+            }
+        }
         stage.min_gap = std::min(stage.min_gap, gap);
         stage.variance_error = std::max(stage.variance_error,
                                         std::abs(observation.scalar.variance / raw_variance - 1));
@@ -474,6 +635,14 @@ struct ProtectedProbe {
                       << "\tdegenerate\tdegenerate_accepted\tcalibration_fallback\thard_fallback"
                       << "\tsquare_fallback\tmin_square_margin\tmin_connectivity_gain";
         }
+        if (use_forced) {
+            std::cout << "\tE_forced_bound\tforced_certificate_fraction\tE_forced_over_E_k\ttree_branches"
+                      << "\ttree_mass\tE_2J_times_tree\tE_forced_times_tree\tE_k_times_tree";
+        }
+        if (use_pair_overlap) {
+            std::cout << "\tE_m\tE_m2_O\tE_tilt_I_nats\tE_tilt_O\t2E_m2_O\tE_group_K"
+                      << "\tmax_branch_abs_2m2O_minus_K";
+        }
         std::cout << '\n';
         for (size_t i = 0; i < stages.size(); ++i) {
             const Stage& s = stages[i];
@@ -502,6 +671,21 @@ struct ProtectedProbe {
                           << (m.accepted ? m.min_square_margin : 0) << '\t'
                           << (m.accepted ? m.min_connectivity_gain : 0);
             }
+            if (use_forced) {
+                const double forced_fraction = 24 * (s.forced_bound.value + s.budget.value) / original_scalar_k;
+                std::cout << '\t' << s.forced_bound.value << '\t' << forced_fraction
+                          << '\t' << s.forced_bound.value / s.mixed_k.value << '\t' << s.tree_branches
+                          << '\t' << s.tree_mass.value << '\t' << s.tree_old_bound.value
+                          << '\t' << s.tree_forced_bound.value << '\t' << s.tree_mixed_k.value;
+            }
+            if (use_pair_overlap) {
+                const PairOverlap& p = s.pair_overlap;
+                std::cout << '\t' << p.mean_m.value << '\t' << p.mean_mass_squared_overlap.value
+                          << '\t' << p.tilted_information.value / p.mean_m.value
+                          << '\t' << p.tilted_overlap.value / p.mean_m.value
+                          << '\t' << 2 * p.mean_mass_squared_overlap.value << '\t' << p.direct_group_k.value
+                          << '\t' << p.max_overlap_error;
+            }
             std::cout << '\n';
         }
     }
@@ -511,11 +695,17 @@ struct ProtectedProbe {
 
 int main(int argc, char** argv) {
     try {
-        const bool use_certified = argc == 2 && std::string(argv[1]) == "--certified";
-        if (argc > 1 && !use_certified) {
-            throw std::runtime_error("usage: seam-window-squared-bond [--certified]");
+        bool use_certified = false;
+        bool use_forced = false;
+        bool use_pair_overlap = false;
+        for (int i = 1; i < argc; ++i) {
+            const std::string argument = argv[i];
+            if (argument == "--certified" && !use_certified) use_certified = true;
+            else if (argument == "--forced" && !use_forced) use_forced = true;
+            else if (argument == "--pair-overlap" && !use_pair_overlap) use_pair_overlap = true;
+            else throw std::runtime_error("usage: seam-window-squared-bond [--certified] [--forced] [--pair-overlap]");
         }
-        ProtectedProbe(use_certified).run();
+        ProtectedProbe(use_certified, use_forced, use_pair_overlap).run();
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;
