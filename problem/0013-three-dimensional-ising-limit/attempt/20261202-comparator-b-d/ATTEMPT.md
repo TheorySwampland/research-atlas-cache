@@ -68,3 +68,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Compact native flux and its magnetic contact](work/compact-shear-source-contact.md). Exact divergence and positive two-point Ward contact for arbitrary closed regions; signed higher contact and bulk terms remain.
 
 [Trace-free compact Ward flux](work/compact-trace-free-ward-flux.md). Exact scalar-trace removal on discrete solenoidal strain; full replacement error and Wick term are both O(χ_R/R²).
+
+[Symmetric compact shear and rotation contact](work/compact-symmetric-shear.md). Exact plaquette switching test with identical original weights; the same tensor gives the rigid rotation contact.
