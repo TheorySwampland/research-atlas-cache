@@ -72,3 +72,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Symmetric compact shear and rotation contact](work/compact-symmetric-shear.md). Exact plaquette switching test with identical original weights; the same tensor gives the rigid rotation contact.
 
 [Native plaquette sign test](work/reflected-plaquette-conditional-variance.md). After linear plane subtraction the signed connected response is conditional covariance variance up to explicit nonlinear prediction error.
+
+[Reflected plaquette variance ceiling](work/reflected-plaquette-variance-ceiling.md). A single bounded-weight layer cannot pay the sub-Coulomb signal from conditional variance alone; strict magnetic buffers leave a signed boundary response.
