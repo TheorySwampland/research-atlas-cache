@@ -6,7 +6,7 @@
 namespace {
 
 struct LegReading {
-    double variance, fourth, repeated;
+    double variance, fourth, repeated, q1, q2, corr;
 };
 
 // Changing only the coefficients in the magnetic observable gives the first
@@ -31,7 +31,7 @@ LegReading read_legs(Quotient& graph, int hubs, int i, int j) {
         return 2*std::pow(weight,4)+8*std::pow(weight,3)*leg+12*weight*weight*leg*leg;
     };
     const double both=12*a*a*b*b*corr*corr;
-    return {base[0],base[1],repeat(a,ui)+repeat(b,uj)-both};
+    return {base[0],base[1],repeat(a,ui)+repeat(b,uj)-both,a+ui,b+uj,corr};
 }
 
 void verify_legs() {
@@ -61,6 +61,14 @@ void verify_legs() {
             }
             return sum/z;
         };
+        for(int i : {0,1}) {
+            double qi=0;
+            for(int j=0;j<4;j++)qi+=g.m[j]*moment({i,j});
+            if(std::abs(qi-(i==0?actual.q1:actual.q2))>1e-11)
+                throw std::runtime_error("pin leg enumeration");
+        }
+        if(std::abs(actual.corr-moment({0,1}))>1e-11)
+            throw std::runtime_error("pin correlation enumeration");
         double exact=0;
         for(int a=0;a<4;a++)for(int b=0;b<4;b++)
         for(int c=0;c<4;c++)for(int d=0;d<4;d++){
@@ -75,7 +83,7 @@ void verify_legs() {
 }
 
 void measure_legs(Quotient graph, std::vector<int> spin, int budget,
-                  std::mt19937_64& reveal, std::mt19937_64& local, std::ostream& out) {
+                  std::mt19937_64& reveal, std::mt19937_64& local, std::ostream& out, bool pins) {
     int previous=0;
     for(int stage : {8,32,128,512}) {
         if(stage>budget)break;
@@ -85,18 +93,21 @@ void measure_legs(Quotient graph, std::vector<int> spin, int budget,
         previous=stage;
     }
     LegReading forest{}, two{};
+    double a=0,b=0;
     if(graph.m.size()>=2) {
         std::vector<int> order(graph.m.size());
         std::iota(order.begin(),order.end(),0);
         std::partial_sort(order.begin(),order.begin()+2,order.end(),[&](int a,int b){
             return std::pair(graph.m[a],a)>std::pair(graph.m[b],b);
         });
+        a=graph.m[order[0]]; b=graph.m[order[1]];
         forest=read_legs(graph,0,order[0],order[1]);
         two=read_legs(graph,2,order[0],order[1]);
     } else {
         const auto m=graph.evaluate(0);
         // With at most one seam spin the two graphs, and their repeated terms, coincide.
-        forest=two={m[0],m[1],graph.m.empty()?0.:2*std::pow(graph.m[0],4)};
+        a=graph.m.empty()?0.:graph.m[0];
+        forest=two={m[0],m[1],2*std::pow(a,4),a,0.,0.};
     }
     const double gain=two.repeated-forest.repeated;
     const double tol=1e-8*(1+std::abs(two.fourth)+std::abs(forest.fourth));
@@ -105,7 +116,11 @@ void measure_legs(Quotient graph, std::vector<int> spin, int budget,
     double avg=0;
     for(int i=0;i<16;i++)avg+=graph.step(spin,local);
     out<<forest.variance<<','<<forest.fourth<<','<<two.variance<<','<<two.fourth<<','
-       <<forest.repeated<<','<<two.repeated<<','<<avg/16<<'\n';
+       <<forest.repeated<<','<<two.repeated<<','<<avg/16;
+    if(pins)
+        out<<','<<a<<','<<b<<','<<forest.q1<<','<<forest.q2
+           <<','<<two.q1<<','<<two.q2<<','<<two.corr;
+    out<<'\n';
 }
 
 } // namespace
@@ -115,7 +130,8 @@ int main(int argc,char** argv) {
     try {
         verify_legs();
         if(argc==2 && std::string(argv[1])=="--verify")return 0;
-        if(argc!=8)throw std::invalid_argument("expected side seed burn kept stride start output");
+        const bool pins=argc==9 && std::string(argv[8])=="--pins";
+        if(argc!=8 && !pins)throw std::invalid_argument("expected side seed burn kept stride start output [--pins]");
         const int side=std::stoi(argv[1]),burn=std::stoi(argv[3]),kept=std::stoi(argv[4]),stride=std::stoi(argv[5]);
         const auto seed=std::stoull(argv[2]);
         const std::string start=argv[6];
@@ -130,7 +146,9 @@ int main(int argc,char** argv) {
         const auto partial=reserve_output(target);
         std::ofstream out(partial);
         out.exceptions(std::ios::failbit|std::ios::badbit);
-        out<<std::setprecision(16)<<"v0,k0,v2,k2,f0,f2,t16\n";
+        out<<std::setprecision(16)<<"v0,k0,v2,k2,f0,f2,t16";
+        if(pins)out<<",a,b,q0_1,q0_2,q2_1,q2_2,c";
+        out<<'\n';
         metal_fk::GPU gpu(device,side,beta,seed,true);
         std::mt19937_64 init(seed^0xcafaa74813a647d9ULL);
         auto* signs=static_cast<uint8_t*>(gpu.spin.contents);
@@ -141,7 +159,7 @@ int main(int argc,char** argv) {
         for(int j=0;j<kept;j++)@autoreleasepool{
             gpu.sweeps(stride);
             reader.observe_spins(signs,[&](const auto& parts,const auto& seam,double s2,double s4,const auto& outer){
-                measure_legs(Quotient(parts,seam,s2,s4,unit),outer,budget,reveal,local,out);
+                measure_legs(Quotient(parts,seam,s2,s4,unit),outer,budget,reveal,local,out,pins);
             });
             out.flush();
         }

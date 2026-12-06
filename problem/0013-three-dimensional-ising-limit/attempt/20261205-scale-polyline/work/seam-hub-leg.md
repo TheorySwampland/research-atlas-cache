@@ -40,3 +40,32 @@ clang++ -std=c++20 -O3 -fobjc-arc -framework Metal -framework Foundation script/
 output/raw/seam-hub-leg/sample --verify
 python3 script/seam-hub-leg.py --collect --side 256 --chains 4 --kept 64
 ~~~
+
+## 只看两枚根
+
+写 \(F=\sum w_x\sigma_x\)，\(q_i=\langle F\sigma_i\rangle\)，\(k=-\kappa_4(F)\)。在任意确定的零场铁磁图中有 \(k\ge2q_i^4\)。一种证明是对两份独立副本只揭一站 \(i\) 的同号或异号。这个二元选择为公平抛币，贡献恰为 \(2q_i^4\)，其余逐站贡献均非负。对同一份接缝报告先选点，再在该报告的两枢纽图使用此式；传回原盒时要扣 \(3\operatorname{Var}(v_Q)\)。在原格上直接使用固定单站，磁腿至多为 \(C\chi_L/U\)。归一后够大的磁腿来自真实收缩点。[已用的双副本单钉支付](overlap-allocation.md)
+
+两枚根能给较强的式子。置 \(K_{ij}=-\kappa(F,F,\sigma_i,\sigma_j)\)。由 Ding–Song–Sun 的外场协方差比较，非负磁权的 \(\operatorname{Var}_h F\) 在零场最大，其负 Hessian \(K\) 半正定。又 \(K_{ii}=2q_i^2\)，\(K_{12}=2q_1q_2-B\)，其中 \(B=\operatorname{Cov}(F^2,\sigma_1\sigma_2)\)。设 \(F=a\sigma_1+b\sigma_2+R\)，\(c=\langle\sigma_1\sigma_2\rangle\)，\(u=\langle R\sigma_1\rangle,v=\langle R\sigma_2\rangle\)。展开并由 GKS 留下含根的项，得
+\[
+ B\ge B_0=2ab(1-c^2)+2a(v-cu)+2b(u-cv).
+\]
+钉 \(i\) 为正后，GHS 给出每个三点累积量非正。用 \(n_i=-\kappa(F,F,F,\sigma_i)=2q_i^3-\kappa_3(F\mid\sigma_i=+)\)，在额外项只取另一根 \(j\) 至少出现两次的三元组，得
+\[
+ n_i\ge N_i=2q_i^3+6w_j^2c(q_j-cq_i)-4w_j^3c(1-c^2).
+\]
+当 \(q_1q_2>0\)，取 \(x_i=N_i/(2q_i)\)，\(c_*=1-B_0/(2q_1q_2)\)。对 \(K\) 作 Cauchy–Schwarz，并只用非负系数，得到
+\[
+ k\ge 2\sup_{s,t\ge0,\ s+t>0}
+     \frac{(s x_1+t x_2)^2}{s^2+t^2+2c_*st}.
+\]
+退化情形保留单根项。计算只需根的质量、两条磁腿及根间二点。原条件图逐报告支配两枢纽图的负四阶，然后支付原报告的方差费用。[Ding–Song–Sun](https://arxiv.org/abs/2107.09243) · [GHS 不等式](https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf)
+
+| 边长 | 单根付费后 | 两根付费后 | 先前的森林加磁腿 |
+| ---: | ---: | ---: | ---: |
+| 64 | \(-0.0425\pm0.0267\) | \(0.0229\pm0.0265\) | \(0.0221\pm0.0281\) |
+| 128 | \(0.0308\pm0.0360\) | \(0.0935\pm0.0371\) | \(0.1084\pm0.0378\) |
+| 256 | \(0.1492\pm0.0271\) | \(0.2068\pm0.0286\) | \(0.2238\pm0.0300\) |
+
+原七列按相同种子逐行重现，这张表是同批配对比较。\(256^3\) 用此前十二条独立链估完整两枢纽值、从本批估省略量时，两根结果为 \(0.1846\pm0.0442\)。\(128^3\) 的两根结果在前后半段分别为 0.176、0.016。对固定图的根不等式提供条件四阶。报告混合确实需要额外信息，例如令两个被观察量是相关标准高斯，给定两者绝对值后，符号也是两点零场铁磁 Ising（相关系数 \(r>0\) 时其耦合为 \(r|Z_1Z_2|/(1-r^2)\)），但线性和仍然是高斯。这说明无界尺度的证明还须利用原立方格的报告分布。[计算](../script/seam-pin-endpoint.py) · [256 结果](../output/seam-pin-endpoint-256-4-64.json)
+
+另一项试验在同一类两枢纽模型上用凸函数测绝对磁化。按原单位，无补偿的 \(E|F|-\sqrt{2/\pi}\) 在 \(64^3,128^3,256^3\) 依次估为 \(-0.00741,-0.01172,-0.00399\)。把绝对值换成高斯平滑值，再用 FK 簇合并时的二次、四次质量修正，在固定外部平滑度 0.525 时三档差额分别估为 \(+0.00104\pm0.00093,+0.00022\pm0.00096,+0.00038\pm0.00081\)。这个检验的符号尚未分清。[采样与小图验证](../script/seam-hub-convex.mm) · [平滑修正的配对结果](../output/seam-hub-convex-fourth-256-4-64.json)

@@ -62,7 +62,7 @@ public:
 struct Charge {int eligible=0,queried=0,open=0,kept_open=0;};
 struct Readout {double t2=0,s4=0,sign_loss=0,lost_sites=0;std::vector<Charge> layers;};
 
-Readout solve(const Layout& layout,NativeGrid& native,const Forest& leaves,int h,bool verify_marks) {
+Readout solve(const Layout& layout,NativeGrid& native,const Forest& leaves,int h,bool verify_marks,Forest* terminal=nullptr) {
     const int n=layout.n,l=layout.l;
     Forest edited=leaves;
     Readout out;
@@ -117,10 +117,12 @@ Readout solve(const Layout& layout,NativeGrid& native,const Forest& leaves,int h
             throw std::logic_error("full-lattice protected cluster split");
     }
     if(out.sign_loss<0)throw std::logic_error("negative coupling loss");
+    if(terminal)*terminal=std::move(edited);
     return out;
 }
 }
 
+#ifndef SEAM_GRID_FLOW_LIBRARY
 int main(int argc,char** argv) {
     try {
         if(argc!=7)throw std::invalid_argument("side seed burn kept stride output");
@@ -150,3 +152,4 @@ int main(int argc,char** argv) {
         }
     } catch(const std::exception& e){std::cerr<<e.what()<<'\n';return 1;}
 }
+#endif
