@@ -10,7 +10,7 @@ from time import monotonic
 
 
 HERE = Path(__file__).resolve().parent
-FK_INCLUDE = HERE.parents[4] / "Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work"
+FK_INCLUDE = HERE.parents[5] / "Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work"
 MEETING = (768, 64, 32, 12)
 SPIN = (768, 1536)
 REPLICATES = {"pilot": 5, "holdout": 12}

@@ -18,10 +18,16 @@ from scipy.stats import t
 
 HERE = Path(__file__).resolve().parent
 PREVIOUS = HERE.parent / "critical-quartic-family"
-FK_INCLUDE = HERE.parents[4] / "Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work"
+FK_INCLUDE = HERE.parents[5] / "Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work"
 DESIGN = {4: 384, 16: 1536}
 REPLICATES, BLOCKS, SWEEPS, SHIFTS = 6, 64, 24, 16
 HEADER = ["block1", "block2", "w1", "w2", "b0", "b1", "V1", "V2", "bridges"]
+
+
+def source_digest(path):
+    # meeting.cpp included ../20261205-critical-quartic-family/ before the reorganization; hash it as it was.
+    data = path.read_bytes().replace(b'"../critical-quartic-family/', b'"../20261205-critical-quartic-family/')
+    return hashlib.sha256(data).hexdigest()
 
 
 def build(args):
@@ -29,7 +35,7 @@ def build(args):
         HERE / "meeting-bank.cpp", HERE / "meeting.cpp", PREVIOUS / "running-seam.cpp",
         PREVIOUS / "four-window-mc.cpp", args.fk_include / "fk.hpp",
     ]
-    fingerprint = {path.name: hashlib.sha256(path.read_bytes()).hexdigest() for path in sources}
+    fingerprint = {path.name: source_digest(path) for path in sources}
     manifest = args.raw / "build.json"
     if manifest.exists():
         if json.loads(manifest.read_text()) != fingerprint:

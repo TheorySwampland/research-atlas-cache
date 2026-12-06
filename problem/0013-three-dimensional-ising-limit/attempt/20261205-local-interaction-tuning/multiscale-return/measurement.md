@@ -68,13 +68,13 @@
 
 ~~~sh
 WORK_DIR=$(mktemp -d /tmp/ising-multiscale.XXXXXXXX)
-FK_INCLUDE=../../../../../Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work
+FK_INCLUDE=../../../../../../Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work
 for sampler in core clock median; do
     clang++ -std=c++17 -O3 -DNDEBUG -I "$FK_INCLUDE" "$sampler.cpp" -o "$WORK_DIR/$sampler"
 done
 uv run check.py
 uv run core-study.py "$WORK_DIR/core" "$WORK_DIR/fixed"
-uv run core-study.py "$WORK_DIR/core" "$WORK_DIR/matched" --scales 16 --shared-original "$WORK_DIR/fixed" --running-reference ../20261205-critical-quartic-family/running-estimate.json
+uv run core-study.py "$WORK_DIR/core" "$WORK_DIR/matched" --scales 16 --shared-original "$WORK_DIR/fixed" --running-reference ../critical-quartic-family/running-estimate.json
 uv run clock-study.py --binary "$WORK_DIR/clock" --scratch "$WORK_DIR/clock-study" --f-pilot "$WORK_DIR"/fixed/chains/R8-pilot-original-c*.bin --output "$WORK_DIR/clock-summary.json"
 uv run clock-active.py --summary "$WORK_DIR/clock-summary.json" --chains "$WORK_DIR/clock-study" --output "$WORK_DIR/clock-active.json"
 uv run clock-confirm.py --binary "$WORK_DIR/clock" --scratch "$WORK_DIR/clock-confirm" --profile-dir "$WORK_DIR/fixed/chains" --summary "$WORK_DIR/clock-summary.json" --one-mark "$WORK_DIR/clock-active.json" --output "$WORK_DIR/clock-confirm.json"

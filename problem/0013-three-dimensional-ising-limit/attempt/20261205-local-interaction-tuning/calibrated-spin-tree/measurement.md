@@ -63,7 +63,7 @@ uv run check.py
 
 ~~~sh
 WORK_DIR=$(mktemp -d /tmp/ising-reverse.XXXXXXXX)
-FK_INCLUDE=../../../../../Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work
+FK_INCLUDE=../../../../../../Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work
 clang++ -std=c++17 -O3 -DNDEBUG wired-room.cpp -o "$WORK_DIR/wired-room"
 clang++ -std=c++17 -O3 -DNDEBUG -I "$FK_INCLUDE" ordinary.cpp -o "$WORK_DIR/ordinary"
 clang++ -std=c++17 -O3 -DNDEBUG -I "$FK_INCLUDE" contact-supply.cpp -o "$WORK_DIR/supply"

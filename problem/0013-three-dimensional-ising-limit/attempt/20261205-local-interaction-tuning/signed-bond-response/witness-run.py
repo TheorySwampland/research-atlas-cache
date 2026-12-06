@@ -10,7 +10,7 @@ from time import monotonic
 
 
 HERE = Path(__file__).resolve().parent
-FK_INCLUDE = HERE / "../../../../../Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work"
+FK_INCLUDE = HERE / "../../../../../../Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work"
 STAGES = {"pilot": (5, 1801000000), "validation": (12, 1802000000)}
 CORRIDOR_SEED_OFFSET = 50_000_000
 BETA = "0.221654626"
