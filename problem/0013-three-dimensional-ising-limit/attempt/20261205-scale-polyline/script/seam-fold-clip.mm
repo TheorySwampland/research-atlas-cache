@@ -4,7 +4,31 @@
 #undef main
 
 namespace {
-struct Reading {double x,y,s2,d2;};
+constexpr std::array<double,3> rates{0.5,1.,2.};
+struct Reading {
+    double x,y,s2,d2;
+    std::array<std::array<double,3>,2> collision{};
+};
+
+// log P(Poisson(lambda * mass) <= 1), cached for the abundant small components.
+struct MarkTable {
+    double unit;
+    std::vector<std::array<double,3>> cached;
+    explicit MarkTable(double scale):unit(scale) {
+        if(unit>0)for(int size=0;size<=4096;++size)cached.push_back(make(size));
+    }
+    std::array<double,3> make(int size) const {
+        std::array<double,3> logs{};
+        for(size_t k=0;k<rates.size();++k){
+            double t=2.*size*rates[k]/unit;
+            logs[k]=std::log1p(t)-t;
+        }
+        return logs;
+    }
+    std::array<double,3> get(int size) const {
+        return size<int(cached.size())?cached[size]:make(size);
+    }
+};
 struct Fold {
     std::vector<int> site,mirror;
     std::vector<Edge> edges;
@@ -31,18 +55,43 @@ struct Fold {
         }
         return {sum,diff};
     }
-    Reading read(const uint8_t* signs,std::mt19937_64& rng){
+    Reading read(const uint8_t* signs,std::mt19937_64& rng,const MarkTable& marks){
         const double p=-std::expm1(-4*beta);auto [sum,diff]=prepare(signs);
         Set ds(site.size());
         for(auto [u,v]:edges)if(agree[u]==agree[v] && sigma[u]==sigma[v] &&
             std::generate_canonical<double,53>(rng)<p)ds.link(u,v);
-        double x=0.,y=0.;
+        Reading result{0.,0.,double(sum)*sum,double(diff)*diff};
         for(size_t v=0;v<site.size();++v)if(ds.a[v]<0){
-            double mass=-2.*ds.a[v];(agree[v]?x:y)+=mass*mass;
+            const int size=-ds.a[v];
+            double mass=2.*size;(agree[v]?result.x:result.y)+=mass*mass;
+            if(marks.unit>0){
+                const auto value=marks.get(size);
+                auto& logs=result.collision[agree[v]?0:1];
+                for(size_t k=0;k<rates.size();++k)logs[k]+=value[k];
+            }
         }
-        return {x,y,double(sum)*sum,double(diff)*diff};
+        if(marks.unit>0)
+            for(auto& color:result.collision)for(double& logp:color)logp=-std::expm1(logp);
+        return result;
     }
 };
+void verify_marks(){
+    MarkTable marks(7.);
+    for(size_t k=0;k<rates.size();++k){
+        const double la=rates[k]*2./marks.unit;
+        const auto collision=[&](std::initializer_list<int> sizes){
+            double log_no=0;
+            for(int size:sizes)log_no+=marks.get(size)[k];
+            return -std::expm1(log_no);
+        };
+        for(int a=1;a<=5;++a)for(int b=1;b<=5;++b){
+            const double gain=collision({a+b,2})-collision({a,b,2});
+            const double exact=la*la*a*b*(1+2*la)*std::exp(-la*(a+b+2));
+            if(std::abs(gain-exact)>1.e-12 || gain>la*la*a*b+1.e-12)
+                throw std::runtime_error("Poisson cluster merger probability failed");
+        }
+    }
+}
 void verify_fold(){
     Fold fold(2,0);const double p=-std::expm1(-4*beta);
     double z=0.,es=0.,ed=0.,ex=0.,ey=0.,esd=0.,exy=0.,exclip=0.,eyclip=0.,exyclip=0.;
@@ -69,13 +118,19 @@ void verify_fold(){
 }
 int main(int argc,char** argv){
  @autoreleasepool{try{
-    if(argc==2 && std::string(argv[1])=="--verify"){verify_fold();return 0;}
-    if(argc!=7)throw std::runtime_error("expected side seed kept ordered|random axes output");
+    if(argc==2 && std::string(argv[1])=="--verify"){verify_fold();verify_marks();return 0;}
+    const bool marked=argc==9 && std::string(argv[7])=="--marks";
+    if(argc!=7 && !marked)throw std::runtime_error("expected side seed kept ordered|random axes output [--marks native_sd]");
+    const double sd=marked?std::stod(argv[8]):0.;
+    if(marked && !(std::isfinite(sd) && sd>0))throw std::runtime_error("invalid magnetic scale");
+    MarkTable marks(sd);
     const int l=std::stoi(argv[1]),kept=std::stoi(argv[3]),axes=std::stoi(argv[5]);auto seed=std::stoull(argv[2]);
     if((l!=32&&l!=64&&l!=128&&l!=256)||kept<1||axes<1||axes>3)throw std::runtime_error("invalid parameters");
     auto device=MTLCreateSystemDefaultDevice();if(!device)throw std::runtime_error("no Metal device");
     const bool ordered=std::string(argv[4])=="ordered";std::filesystem::path target=argv[6];auto partial=reserve_output(target);
-    std::ofstream out(partial);out.exceptions(std::ios::failbit|std::ios::badbit);out<<"report,axis,x,y,s2,d2\n"<<std::setprecision(16);
+    std::ofstream out(partial);out.exceptions(std::ios::failbit|std::ios::badbit);out<<"report,axis,x,y,s2,d2";
+    if(marked)out<<",plus_half,plus_one,plus_two,minus_half,minus_one,minus_two";
+    out<<'\n'<<std::setprecision(16);
     std::vector<Fold> folds;for(int i=0;i<axes;++i)folds.emplace_back(l,i);
     metal_fk::GPU gpu(device,l,beta,seed,true);
     std::mt19937_64 initial(seed^0x9873c82ULL),rng(seed^0x831106ac549cf2ULL);
@@ -86,8 +141,10 @@ int main(int argc,char** argv){
     for(int r=0;r<kept;++r)@autoreleasepool{
         gpu.sweeps(8);
         for(int a=0;a<axes;++a){
-            auto m=folds[a].read(signs,rng);
-            out<<r<<','<<a<<','<<m.x/variance_unit<<','<<m.y/variance_unit<<','<<m.s2/variance_unit<<','<<m.d2/variance_unit<<'\n';
+            auto m=folds[a].read(signs,rng,marks);
+            out<<r<<','<<a<<','<<m.x/variance_unit<<','<<m.y/variance_unit<<','<<m.s2/variance_unit<<','<<m.d2/variance_unit;
+            if(marked)for(const auto& color:m.collision)for(double probability:color)out<<','<<probability;
+            out<<'\n';
         }
         out.flush();
     }
