@@ -50,3 +50,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [逐层舍入仍能把原格混合响应输运到宏观块](work/macroscopic-metric-source-transport.md)
 
 [Uniform comparison of genuine deletion laws at small original fourth defect](work/gaussian-deletion-comparison.md)
+
+[Exact closed-collar Ward data and microscopic rewire obstruction](work/closed-collar-rewire-ward.md)
