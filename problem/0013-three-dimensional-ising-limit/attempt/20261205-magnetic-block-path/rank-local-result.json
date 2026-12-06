@@ -1,0 +1,543 @@
+{
+  "format": "rank-local/1",
+  "beta": "0.221654626",
+  "comparison": "All variants share four native spin replicas at each retained amplitude. Zero root, scalar root, and both quotient variants inherit the same scalar cap-one descendants and the same original root crossing law. They share the root proposal/coin queue for paired differences.",
+  "fixed_subspace": "A lifted root edge uses independent coordinates for the child groups and for the root crossing group. At each site the local fourth corner coordinate is eliminated. For each unit plaquette meeting more than one child, and each color nonzero at every corner, add its four-edge lifted tuple to Lloc. Periodic plaquettes are included. Some available plaquette tuples are zero or dependent.",
+  "residual": "Drem=rank(Wop+Lloc)-rank(Lloc)-rank(Wsum). Every quotient rank checks 0 <= Drem <= D. The unit threshold restores 2^(Drem>0). The adaptive threshold m=max(1,median of five independent no-source Drem proposals) is frozen at fixed amplitude and restores 2^(Drem>=m). Production accepts with probability 2^(I-1).",
+  "one_sidedness": "The discarded exponent is dim(N intersect Lloc)+Drem-1[Drem>=m] for each frozen positive integer m. Both terms increase with added edges, so the conditional modified law is the original law tilted by a decreasing factor. Native positive association bounds the increasing four-window span witness from above.",
+  "marked_comparison": "The first held-out root proposal is used twice. Its unmarked statistics use unit weight. The marked statistics use its nonnegative original four-window witness as a weight. This describes the geometry contributing to the source signal and plays no role in calibration.",
+  "normalization": "Four times the original four-window indicator mass in units of native variance squared, with the variance from an independent pair audit. All quoted errors use whole-replica jackknife; numerical values have finite-chain and sampling error.",
+  "validation": "On the periodic four-cube with a single available color, removing the final edge of a seam square gives no overlap, closing it gives D=1 and Drem=0, and a winding loop gives D=Drem=1. Every generated plaquette is checked to sum to zero in the common site basis.",
+  "size": [
+    {
+      "L": 4,
+      "boundary": "torus",
+      "replicas": 8,
+      "kept_per_chain": 1024,
+      "burn": 512,
+      "source_digest": "9b355eb335fd6f",
+      "audit_replicas": 12,
+      "audit_input": "raw/native-sign/periodic/L4/audit-pairs",
+      "root": {
+        "eligible_cross_child_plaquettes": {
+          "value": 114.826171875,
+          "replica_se": 0.3173485236457196
+        },
+        "dim_Lloc": {
+          "value": 57.169189453125,
+          "replica_se": 0.08938648123455994
+        },
+        "first_D_min": 0,
+        "first_Drem_min": 0,
+        "training_median_threshold": {
+          "value": 2.1947021484375,
+          "replica_se": 0.010902594317102821
+        },
+        "training_median_threshold_histogram": {
+          "1": 2245,
+          "2": 2466,
+          "3": 3143,
+          "4": 318,
+          "5": 19,
+          "6": 1
+        },
+        "training_D_mean": {
+          "value": 7.1421630859375,
+          "replica_se": 0.07074702043628316
+        },
+        "training_Drem_mean": {
+          "value": 2.216943359375,
+          "replica_se": 0.007961466048789676
+        },
+        "scalar_switch_at_same_amplitude": {
+          "value": 0.0511474609375,
+          "replica_se": 0.0019699462232103215
+        },
+        "quotient_positive_switch_at_same_amplitude": {
+          "value": 0.1766357421875,
+          "replica_se": 0.0034400073728450705
+        },
+        "quotient_median_switch_at_same_amplitude": {
+          "value": 0.3450927734375,
+          "replica_se": 0.00623651821557957
+        },
+        "median_changed_accepted_graph_index_vs_positive": {
+          "value": 0.1109619140625,
+          "replica_se": 0.003087817097360058
+        },
+        "scalar": {
+          "first_attempt_acceptance": {
+            "value": 0.9876708984375,
+            "replica_se": 0.0009029431826171608
+          },
+          "accepted_mean_D": {
+            "value": 7.1719970703125,
+            "replica_se": 0.06323691603043793
+          },
+          "accepted_mean_Drem": {
+            "value": 2.2347412109375,
+            "replica_se": 0.016308612023988638
+          },
+          "accepted_active": {
+            "value": 0.983642578125,
+            "replica_se": 0.001530232349921896
+          }
+        },
+        "positive": {
+          "first_attempt_acceptance": {
+            "value": 0.9456787109375,
+            "replica_se": 0.001917375638797353
+          },
+          "accepted_mean_D": {
+            "value": 7.2503662109375,
+            "replica_se": 0.06202570582620989
+          },
+          "accepted_mean_Drem": {
+            "value": 2.30908203125,
+            "replica_se": 0.013174548401593789
+          },
+          "accepted_active": {
+            "value": 0.9359130859375,
+            "replica_se": 0.0010591716405594458
+          }
+        },
+        "median": {
+          "first_attempt_acceptance": {
+            "value": 0.841064453125,
+            "replica_se": 0.0021660417906283814
+          },
+          "accepted_mean_D": {
+            "value": 7.4407958984375,
+            "replica_se": 0.06859288717534738
+          },
+          "accepted_mean_Drem": {
+            "value": 2.433837890625,
+            "replica_se": 0.015934468042388815
+          },
+          "accepted_active": {
+            "value": 0.792724609375,
+            "replica_se": 0.003205860843693635
+          }
+        }
+      },
+      "marked_versus_unmarked_first_proposal": {
+        "unmarked_D": {
+          "value": 7.1324462890625,
+          "replica_se": 0.062057272417471214
+        },
+        "unmarked_Drem": {
+          "value": 2.215576171875,
+          "replica_se": 0.014699212132314822
+        },
+        "unmarked_D_minus_Drem": {
+          "value": 4.9168701171875,
+          "replica_se": 0.05592424967955723
+        },
+        "unmarked_local_space_rank": {
+          "value": 57.169189453125,
+          "replica_se": 0.08938648123455824
+        },
+        "unmarked_D_positive": {
+          "value": 0.9716796875,
+          "replica_se": 0.0018082423823682656
+        },
+        "unmarked_Drem_positive": {
+          "value": 0.887939453125,
+          "replica_se": 0.00197695768983937
+        },
+        "unmarked_Drem_at_least_training_median": {
+          "value": 0.6837158203125,
+          "replica_se": 0.002651644649304071
+        },
+        "marked_D": {
+          "value": 5.856560163154318,
+          "replica_se": 0.09323315010985772
+        },
+        "marked_Drem": {
+          "value": 2.4609109449354185,
+          "replica_se": 0.09555612390245781
+        },
+        "marked_D_minus_Drem": {
+          "value": 3.3956492182188986,
+          "replica_se": 0.0934157521213406
+        },
+        "marked_local_space_rank": {
+          "value": 64.21685927940177,
+          "replica_se": 1.3381747447933354
+        },
+        "marked_D_positive": {
+          "value": 1.0,
+          "replica_se": 1.798766884999431e-16
+        },
+        "marked_Drem_positive": {
+          "value": 0.9388171312032633,
+          "replica_se": 0.013823295288176217
+        },
+        "marked_Drem_at_least_training_median": {
+          "value": 0.7199184228416045,
+          "replica_se": 0.033382172501855094
+        },
+        "marked_minus_unmarked_D": {
+          "value": -1.2758861259081824,
+          "replica_se": 0.10553191631256119
+        },
+        "marked_minus_unmarked_Drem": {
+          "value": 0.2453347730604185,
+          "replica_se": 0.09156459964834712
+        },
+        "marked_minus_unmarked_D_minus_Drem": {
+          "value": -1.5212208989686014,
+          "replica_se": 0.1281294462095098
+        },
+        "marked_minus_unmarked_local_space_rank": {
+          "value": 7.047669826276774,
+          "replica_se": 1.3237835142980725
+        },
+        "marked_minus_unmarked_D_positive": {
+          "value": 0.0283203125,
+          "replica_se": 0.0018082423823682656
+        },
+        "marked_minus_unmarked_Drem_positive": {
+          "value": 0.050877678078263266,
+          "replica_se": 0.012238755204792858
+        },
+        "marked_minus_unmarked_Drem_at_least_training_median": {
+          "value": 0.036202602529104455,
+          "replica_se": 0.03263766053832949
+        }
+      },
+      "witness_over_native_V_squared": {
+        "native_V": {
+          "value": 1.0,
+          "replica_se": 0.0
+        },
+        "independent_native_K_over_V_squared": {
+          "value": 0.1376469638198614,
+          "replica_se": 0.0014436828196539575
+        },
+        "native": {
+          "value": 0.14418538411458334,
+          "replica_se": 0.0057507029667064995
+        },
+        "zero_root": {
+          "value": 0.02992757161458333,
+          "replica_se": 0.0024480698488304185
+        },
+        "scalar_root": {
+          "value": 0.030293782552083332,
+          "replica_se": 0.0023182521445381356
+        },
+        "plaquette_quotient_positive": {
+          "value": 0.03033447265625,
+          "replica_se": 0.002322431520593126
+        },
+        "plaquette_quotient_median": {
+          "value": 0.03169759114583333,
+          "replica_se": 0.0025005148554271997
+        },
+        "scalar_minus_zero_root": {
+          "value": 0.00036621093750000347,
+          "replica_se": 0.00022759453997455825
+        },
+        "quotient_positive_minus_zero_root": {
+          "value": 0.0004069010416666713,
+          "replica_se": 0.0004582962087152853
+        },
+        "quotient_median_minus_zero_root": {
+          "value": 0.00177001953125,
+          "replica_se": 0.0008504343021244883
+        },
+        "quotient_median_minus_positive": {
+          "value": 0.0013631184895833287,
+          "replica_se": 0.0004901547290955932
+        }
+      },
+      "positive_witness_draws": {
+        "native": 1305,
+        "zero_root": 406,
+        "scalar_root": 412,
+        "plaquette_quotient_positive": 416,
+        "plaquette_quotient_median": 429
+      },
+      "largest_exact_interface_horizon": 8,
+      "nonempty_exact_interface_draws": 933199,
+      "raw": [
+        "raw/rank-local/L4/replica-00-1024-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L4/replica-01-1024-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L4/replica-02-1024-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L4/replica-03-1024-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L4/replica-04-1024-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L4/replica-05-1024-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L4/replica-06-1024-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L4/replica-07-1024-512-9b355eb335fd6f.npz"
+      ]
+    },
+    {
+      "L": 8,
+      "boundary": "torus",
+      "replicas": 8,
+      "kept_per_chain": 1536,
+      "burn": 512,
+      "source_digest": "9b355eb335fd6f",
+      "audit_replicas": 12,
+      "audit_input": "raw/native-sign/periodic/L8/audit-pairs",
+      "root": {
+        "eligible_cross_child_plaquettes": {
+          "value": 494.60758463541663,
+          "replica_se": 0.8217253313481
+        },
+        "dim_Lloc": {
+          "value": 331.21077473958337,
+          "replica_se": 0.351894919854329
+        },
+        "first_D_min": 2,
+        "first_Drem_min": 0,
+        "training_median_threshold": {
+          "value": 2.4934895833333335,
+          "replica_se": 0.016938258244656154
+        },
+        "training_median_threshold_histogram": {
+          "1": 4832,
+          "2": 2535,
+          "3": 1764,
+          "4": 1429,
+          "5": 1004,
+          "6": 460,
+          "7": 180,
+          "8": 69,
+          "9": 12,
+          "10": 3
+        },
+        "training_D_mean": {
+          "value": 21.757845052083333,
+          "replica_se": 0.17525148508645752
+        },
+        "training_Drem_mean": {
+          "value": 2.499641927083333,
+          "replica_se": 0.015419593837533626
+        },
+        "scalar_switch_at_same_amplitude": {
+          "value": 0.0,
+          "replica_se": 0.0
+        },
+        "quotient_positive_switch_at_same_amplitude": {
+          "value": 0.236083984375,
+          "replica_se": 0.003647613090985511
+        },
+        "quotient_median_switch_at_same_amplitude": {
+          "value": 0.4117024739583333,
+          "replica_se": 0.0049596165358607915
+        },
+        "median_changed_accepted_graph_index_vs_positive": {
+          "value": 0.11458333333333334,
+          "replica_se": 0.001795641236635772
+        },
+        "scalar": {
+          "first_attempt_acceptance": {
+            "value": 1.0,
+            "replica_se": 0.0
+          },
+          "accepted_mean_D": {
+            "value": 21.815348307291668,
+            "replica_se": 0.16210601038604547
+          },
+          "accepted_mean_Drem": {
+            "value": 2.51123046875,
+            "replica_se": 0.014280446155965406
+          },
+          "accepted_active": {
+            "value": 1.0,
+            "replica_se": 0.0
+          }
+        },
+        "positive": {
+          "first_attempt_acceptance": {
+            "value": 0.9087727864583333,
+            "replica_se": 0.003223519257867573
+          },
+          "accepted_mean_D": {
+            "value": 22.022623697916664,
+            "replica_se": 0.1652086493209009
+          },
+          "accepted_mean_Drem": {
+            "value": 2.644368489583333,
+            "replica_se": 0.010274553451879312
+          },
+          "accepted_active": {
+            "value": 0.8873697916666666,
+            "replica_se": 0.0029089460887338995
+          }
+        },
+        "median": {
+          "first_attempt_acceptance": {
+            "value": 0.7994791666666667,
+            "replica_se": 0.002805636742745229
+          },
+          "accepted_mean_D": {
+            "value": 22.299723307291664,
+            "replica_se": 0.17559199026150699
+          },
+          "accepted_mean_Drem": {
+            "value": 2.803955078125,
+            "replica_se": 0.012650182526598283
+          },
+          "accepted_active": {
+            "value": 0.7344563802083333,
+            "replica_se": 0.0031857296503079173
+          }
+        }
+      },
+      "marked_versus_unmarked_first_proposal": {
+        "unmarked_D": {
+          "value": 21.815348307291668,
+          "replica_se": 0.1621060103860452
+        },
+        "unmarked_Drem": {
+          "value": 2.51123046875,
+          "replica_se": 0.014280446155965427
+        },
+        "unmarked_D_minus_Drem": {
+          "value": 19.304117838541668,
+          "replica_se": 0.15182753885155484
+        },
+        "unmarked_local_space_rank": {
+          "value": 331.2107747395833,
+          "replica_se": 0.35189491985433025
+        },
+        "unmarked_D_positive": {
+          "value": 1.0,
+          "replica_se": 0.0
+        },
+        "unmarked_Drem_positive": {
+          "value": 0.8173014322916666,
+          "replica_se": 0.003324088719452346
+        },
+        "unmarked_Drem_at_least_training_median": {
+          "value": 0.60107421875,
+          "replica_se": 0.0041646134903693165
+        },
+        "marked_D": {
+          "value": 20.8298810555845,
+          "replica_se": 0.17848862791147788
+        },
+        "marked_Drem": {
+          "value": 2.7035256688317015,
+          "replica_se": 0.09833352462001149
+        },
+        "marked_D_minus_Drem": {
+          "value": 18.1263553867528,
+          "replica_se": 0.15935978193893552
+        },
+        "marked_local_space_rank": {
+          "value": 342.9184112622604,
+          "replica_se": 0.8851363677574481
+        },
+        "marked_D_positive": {
+          "value": 0.9999999999999997,
+          "replica_se": 5.192592726319031e-16
+        },
+        "marked_Drem_positive": {
+          "value": 0.856651691181063,
+          "replica_se": 0.01176811003779716
+        },
+        "marked_Drem_at_least_training_median": {
+          "value": 0.7259593045177891,
+          "replica_se": 0.017394415173627147
+        },
+        "marked_minus_unmarked_D": {
+          "value": -0.985467251707167,
+          "replica_se": 0.2551850086010356
+        },
+        "marked_minus_unmarked_Drem": {
+          "value": 0.19229520008170153,
+          "replica_se": 0.09417385290376128
+        },
+        "marked_minus_unmarked_D_minus_Drem": {
+          "value": -1.177762451788869,
+          "replica_se": 0.2140926051137854
+        },
+        "marked_minus_unmarked_local_space_rank": {
+          "value": 11.707636522677092,
+          "replica_se": 0.8361537829664607
+        },
+        "marked_minus_unmarked_D_positive": {
+          "value": -3.3306690738754696e-16,
+          "replica_se": 2.044325800678625e-16
+        },
+        "marked_minus_unmarked_Drem_positive": {
+          "value": 0.03935025888939636,
+          "replica_se": 0.011693419789143743
+        },
+        "marked_minus_unmarked_Drem_at_least_training_median": {
+          "value": 0.12488508576778912,
+          "replica_se": 0.017159486957985214
+        }
+      },
+      "witness_over_native_V_squared": {
+        "native_V": {
+          "value": 0.3603519423934792,
+          "replica_se": 0.0006406194178812615
+        },
+        "independent_native_K_over_V_squared": {
+          "value": 0.29356080235881427,
+          "replica_se": 0.0033257131180445534
+        },
+        "native": {
+          "value": 0.29574540328061644,
+          "replica_se": 0.008369970012911551
+        },
+        "zero_root": {
+          "value": 0.013260962586866357,
+          "replica_se": 0.000626545753682119
+        },
+        "scalar_root": {
+          "value": 0.013260962586866357,
+          "replica_se": 0.000626545753682119
+        },
+        "plaquette_quotient_positive": {
+          "value": 0.013532517890971598,
+          "replica_se": 0.0005511139644664188
+        },
+        "plaquette_quotient_median": {
+          "value": 0.013717546192369524,
+          "replica_se": 0.0006319424971379719
+        },
+        "scalar_minus_zero_root": {
+          "value": 0.0,
+          "replica_se": 0.0
+        },
+        "quotient_positive_minus_zero_root": {
+          "value": 0.0002715553041052407,
+          "replica_se": 0.00024810230107165403
+        },
+        "quotient_median_minus_zero_root": {
+          "value": 0.0004565836055031667,
+          "replica_se": 0.00039628984943177045
+        },
+        "quotient_median_minus_positive": {
+          "value": 0.000185028301397926,
+          "replica_se": 0.00030380147606229324
+        }
+      },
+      "positive_witness_draws": {
+        "native": 11074,
+        "zero_root": 8242,
+        "scalar_root": 8242,
+        "plaquette_quotient_positive": 8326,
+        "plaquette_quotient_median": 8362
+      },
+      "largest_exact_interface_horizon": 8,
+      "nonempty_exact_interface_draws": 33944681,
+      "raw": [
+        "raw/rank-local/L8/replica-00-1536-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L8/replica-01-1536-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L8/replica-02-1536-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L8/replica-03-1536-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L8/replica-04-1536-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L8/replica-05-1536-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L8/replica-06-1536-512-9b355eb335fd6f.npz",
+        "raw/rank-local/L8/replica-07-1536-512-9b355eb335fd6f.npz"
+      ]
+    }
+  ]
+}

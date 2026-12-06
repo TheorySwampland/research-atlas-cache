@@ -1,0 +1,510 @@
+{
+  "format": "rank-cap-face/1",
+  "beta": "0.221654626",
+  "comparison": "All models share four independently seeded native spin chains at every retained amplitude. All root-only variants inherit the same scalar cap-one child model, and the unchanged crossing group is independently sampled by its complete exact FK law. The all-zero comparison also turns off descendant caps. Root-only variants share a production proposal/coin queue for paired error estimates.",
+  "fixed_face": "Candidate zero is frozen before any data. On the high face of its marked child, ell is parity of the chosen free sign coordinate over sites, restricted to generators supplied by that child. At corners the fourth sign is eliminated, so the functional on a color-three edge follows the free-coordinate substitution.",
+  "feedback": "For each fixed native amplitude, draw four independent no-source proposals from the inherited children and original interface. Choose the face maximizing h times (4-h), where h is the number of hits ell(N) nonzero. Independently break ties uniformly. A separate production stream then generates the reported draws. The first two production proposals are always recorded regardless of acceptance for the same-amplitude switch diagnostic.",
+  "one_sidedness": "If N is the kernel of summed group rows, I=dim ell(N) is the augmented rank increment. The face rejection probability accepts with probability 2^(I-1). D-I=dim(N intersect ker ell) increases as group spans grow. Descendant penalties are also increasing; conditioning on the independently frozen face, the modified law is the original tilted by a decreasing factor. Native positive association therefore provides a one-sided comparison of conditional expectations of the increasing four-window witness.",
+  "normalization": "Four times the original four-window indicator mass divided by the square of the original variance from an independent pair audit. Errors are whole-replica jackknife estimates with a separate variance contribution from that audit. The numerical results have finite-chain and sampling error.",
+  "validation": "1024 deterministic randomized small GF(2) matrices compared bundled face-subspace diagnostics against every individually augmented rank. Every production and calibration augmented rank calculation also checks full ordinary rank against the underlying tree.",
+  "size": [
+    {
+      "L": 4,
+      "boundary": "torus",
+      "replicas": 8,
+      "kept_per_chain": 1024,
+      "burn": 512,
+      "source_digest": "b9bd47f89e9295",
+      "audit_replicas": 12,
+      "audit_input": "raw/native-sign/periodic/L4/audit-pairs",
+      "root": {
+        "first_heldout_D_positive": {
+          "value": 0.970947265625,
+          "replica_se": 0.0013276273933227037
+        },
+        "first_heldout_D_mean": {
+          "value": 7.1243896484375,
+          "replica_se": 0.0641702994407601
+        },
+        "first_heldout_D_min": 0,
+        "training_D_positive": {
+          "value": 0.967864990234375,
+          "replica_se": 0.0012405418298110846
+        },
+        "scalar_first_attempt_acceptance": {
+          "value": 0.984619140625,
+          "replica_se": 0.0010233956997154862
+        },
+        "fixed_face_first_attempt_acceptance": {
+          "value": 0.59375,
+          "replica_se": 0.005582536544284835
+        },
+        "feedback_face_first_attempt_acceptance": {
+          "value": 0.6571044921875,
+          "replica_se": 0.004912152017951619
+        },
+        "fixed_face_final_I_one": {
+          "value": 0.28271484375,
+          "replica_se": 0.0024829062124103914
+        },
+        "feedback_face_final_I_one": {
+          "value": 0.4337158203125,
+          "replica_se": 0.007641556990827337
+        },
+        "feedback_face_training_I_one": {
+          "value": 0.38214111328125,
+          "replica_se": 0.002373654457636888
+        },
+        "feedback_face_first_heldout_I_one": {
+          "value": 0.316162109375,
+          "replica_se": 0.006392436270167821
+        },
+        "feedback_face_heldout_I_switch_same_amplitude": {
+          "value": 0.3197021484375,
+          "replica_se": 0.0037819288741038405
+        },
+        "feedback_face_changed_accepted_graph_index_vs_fixed": {
+          "value": 0.17236328125,
+          "replica_se": 0.005154283817497535
+        },
+        "fixed_face_changed_accepted_graph_index_vs_scalar": {
+          "value": 0.3968505859375,
+          "replica_se": 0.005908397684868398
+        },
+        "feedback_face_changed_accepted_graph_index_vs_scalar": {
+          "value": 0.332763671875,
+          "replica_se": 0.0051732470948283905
+        },
+        "candidate": [
+          {
+            "index": 0,
+            "child": 0,
+            "axis": "x",
+            "local_face": "high",
+            "free_corner_coordinate": 0,
+            "chosen_frequency": {
+              "value": 0.243408203125,
+              "replica_se": 0.005504970880364338
+            },
+            "training_I_one": {
+              "value": 0.199920654296875,
+              "replica_se": 0.0026789745810792912
+            },
+            "first_heldout_I_one": {
+              "value": 0.1949462890625,
+              "replica_se": 0.004216288095500621
+            },
+            "heldout_I_switch_same_amplitude": {
+              "value": 0.224853515625,
+              "replica_se": 0.004605511762093918
+            }
+          },
+          {
+            "index": 1,
+            "child": 3,
+            "axis": "y",
+            "local_face": "high",
+            "free_corner_coordinate": 1,
+            "chosen_frequency": {
+              "value": 0.2587890625,
+              "replica_se": 0.007855975572154623
+            },
+            "training_I_one": {
+              "value": 0.20513916015625,
+              "replica_se": 0.0036483506186226694
+            },
+            "first_heldout_I_one": {
+              "value": 0.20654296875,
+              "replica_se": 0.0029700988917471774
+            },
+            "heldout_I_switch_same_amplitude": {
+              "value": 0.22607421875,
+              "replica_se": 0.0032702868777151344
+            }
+          },
+          {
+            "index": 2,
+            "child": 5,
+            "axis": "z",
+            "local_face": "high",
+            "free_corner_coordinate": 2,
+            "chosen_frequency": {
+              "value": 0.260986328125,
+              "replica_se": 0.007628871354829764
+            },
+            "training_I_one": {
+              "value": 0.203033447265625,
+              "replica_se": 0.003013126548221622
+            },
+            "first_heldout_I_one": {
+              "value": 0.209716796875,
+              "replica_se": 0.0041215681191733725
+            },
+            "heldout_I_switch_same_amplitude": {
+              "value": 0.2266845703125,
+              "replica_se": 0.005565541900604331
+            }
+          },
+          {
+            "index": 3,
+            "child": 6,
+            "axis": "x",
+            "local_face": "high",
+            "free_corner_coordinate": 0,
+            "chosen_frequency": {
+              "value": 0.23681640625,
+              "replica_se": 0.005922971460757192
+            },
+            "training_I_one": {
+              "value": 0.196380615234375,
+              "replica_se": 0.002447909820879453
+            },
+            "first_heldout_I_one": {
+              "value": 0.201171875,
+              "replica_se": 0.004606436099637013
+            },
+            "heldout_I_switch_same_amplitude": {
+              "value": 0.21142578125,
+              "replica_se": 0.0032910508125238414
+            }
+          }
+        ]
+      },
+      "witness_over_native_V_squared": {
+        "native_V": {
+          "value": 1.0,
+          "replica_se": 0.0
+        },
+        "independent_native_K_over_V_squared": {
+          "value": 0.1376469638198614,
+          "replica_se": 0.0014436828196539575
+        },
+        "native": {
+          "value": 0.13051350911458331,
+          "replica_se": 0.004428890671444841
+        },
+        "zero_everywhere": {
+          "value": 0.031107584635416664,
+          "replica_se": 0.0008204236175176968
+        },
+        "zero_root": {
+          "value": 0.028991699218750003,
+          "replica_se": 0.0021733321054292435
+        },
+        "scalar_root": {
+          "value": 0.029541015625000003,
+          "replica_se": 0.0023097811065410003
+        },
+        "fixed_face_root": {
+          "value": 0.029418945312500003,
+          "replica_se": 0.002286055577717597
+        },
+        "feedback_face_root": {
+          "value": 0.029439290364583336,
+          "replica_se": 0.0025383837751061663
+        },
+        "scalar_minus_zero_root": {
+          "value": 0.00054931640625,
+          "replica_se": 0.000501602356579671
+        },
+        "fixed_minus_zero_root": {
+          "value": 0.00042724609375,
+          "replica_se": 0.001602690620982582
+        },
+        "feedback_minus_zero_root": {
+          "value": 0.0004475911458333322,
+          "replica_se": 0.001958868875295095
+        },
+        "fixed_minus_scalar": {
+          "value": -0.0001220703125,
+          "replica_se": 0.0016719764188646486
+        },
+        "feedback_minus_scalar": {
+          "value": -0.00010172526041666782,
+          "replica_se": 0.002101288916153606
+        },
+        "feedback_minus_fixed": {
+          "value": 2.0345052083332177e-05,
+          "replica_se": 0.0008017602740575328
+        }
+      },
+      "positive_witness_draws": {
+        "native": 1214,
+        "zero_everywhere": 429,
+        "zero_root": 391,
+        "scalar_root": 395,
+        "fixed_face_root": 388,
+        "feedback_face_root": 393
+      },
+      "mean_open_edge_fraction": {
+        "native": 0.38132447751205106,
+        "zero_everywhere": 0.3295107770883286,
+        "zero_root": 0.3294815786956233,
+        "scalar_root": 0.32979699817471625,
+        "fixed_face_root": 0.3297405223361941,
+        "feedback_face_root": 0.33055308287003293
+      },
+      "largest_exact_interface_horizon": 8,
+      "nonempty_exact_interface_draws": 973207,
+      "raw": [
+        "raw/rank-cap-face/L4/replica-00-1024-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L4/replica-01-1024-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L4/replica-02-1024-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L4/replica-03-1024-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L4/replica-04-1024-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L4/replica-05-1024-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L4/replica-06-1024-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L4/replica-07-1024-512-b9bd47f89e9295.npz"
+      ]
+    },
+    {
+      "L": 8,
+      "boundary": "torus",
+      "replicas": 8,
+      "kept_per_chain": 2048,
+      "burn": 512,
+      "source_digest": "b9bd47f89e9295",
+      "audit_replicas": 12,
+      "audit_input": "raw/native-sign/periodic/L8/audit-pairs",
+      "root": {
+        "first_heldout_D_positive": {
+          "value": 1.0,
+          "replica_se": 0.0
+        },
+        "first_heldout_D_mean": {
+          "value": 21.83056640625,
+          "replica_se": 0.15998182202005704
+        },
+        "first_heldout_D_min": 1,
+        "training_D_positive": {
+          "value": 1.0,
+          "replica_se": 0.0
+        },
+        "scalar_first_attempt_acceptance": {
+          "value": 1.0,
+          "replica_se": 0.0
+        },
+        "fixed_face_first_attempt_acceptance": {
+          "value": 0.65570068359375,
+          "replica_se": 0.006280523085945931
+        },
+        "feedback_face_first_attempt_acceptance": {
+          "value": 0.687744140625,
+          "replica_se": 0.004938300786949737
+        },
+        "fixed_face_final_I_one": {
+          "value": 0.42230224609375,
+          "replica_se": 0.004993545504440607
+        },
+        "feedback_face_final_I_one": {
+          "value": 0.5,
+          "replica_se": 0.006289710186674114
+        },
+        "feedback_face_training_I_one": {
+          "value": 0.4394683837890625,
+          "replica_se": 0.0021793223205515615
+        },
+        "feedback_face_first_heldout_I_one": {
+          "value": 0.3704833984375,
+          "replica_se": 0.0033788190557945993
+        },
+        "feedback_face_heldout_I_switch_same_amplitude": {
+          "value": 0.3651123046875,
+          "replica_se": 0.005560184529546396
+        },
+        "feedback_face_changed_accepted_graph_index_vs_fixed": {
+          "value": 0.2064208984375,
+          "replica_se": 0.003915775129967148
+        },
+        "fixed_face_changed_accepted_graph_index_vs_scalar": {
+          "value": 0.34429931640625,
+          "replica_se": 0.006280523085945931
+        },
+        "feedback_face_changed_accepted_graph_index_vs_scalar": {
+          "value": 0.312255859375,
+          "replica_se": 0.004938300786949737
+        },
+        "candidate": [
+          {
+            "index": 0,
+            "child": 0,
+            "axis": "x",
+            "local_face": "high",
+            "free_corner_coordinate": 0,
+            "chosen_frequency": {
+              "value": 0.24407958984375,
+              "replica_se": 0.003574373955077911
+            },
+            "training_I_one": {
+              "value": 0.3105926513671875,
+              "replica_se": 0.002658653604298007
+            },
+            "first_heldout_I_one": {
+              "value": 0.30926513671875,
+              "replica_se": 0.003585671650980994
+            },
+            "heldout_I_switch_same_amplitude": {
+              "value": 0.3060302734375,
+              "replica_se": 0.004247475571574567
+            }
+          },
+          {
+            "index": 1,
+            "child": 3,
+            "axis": "y",
+            "local_face": "high",
+            "free_corner_coordinate": 1,
+            "chosen_frequency": {
+              "value": 0.25201416015625,
+              "replica_se": 0.004510647299137222
+            },
+            "training_I_one": {
+              "value": 0.308685302734375,
+              "replica_se": 0.002437233765353584
+            },
+            "first_heldout_I_one": {
+              "value": 0.314697265625,
+              "replica_se": 0.0035463474234213744
+            },
+            "heldout_I_switch_same_amplitude": {
+              "value": 0.30206298828125,
+              "replica_se": 0.002409701891654945
+            }
+          },
+          {
+            "index": 2,
+            "child": 5,
+            "axis": "z",
+            "local_face": "high",
+            "free_corner_coordinate": 2,
+            "chosen_frequency": {
+              "value": 0.24871826171875,
+              "replica_se": 0.004730407430042788
+            },
+            "training_I_one": {
+              "value": 0.3118743896484375,
+              "replica_se": 0.0018658109556951735
+            },
+            "first_heldout_I_one": {
+              "value": 0.3143310546875,
+              "replica_se": 0.003198881095875013
+            },
+            "heldout_I_switch_same_amplitude": {
+              "value": 0.30816650390625,
+              "replica_se": 0.002561295807904942
+            }
+          },
+          {
+            "index": 3,
+            "child": 6,
+            "axis": "x",
+            "local_face": "high",
+            "free_corner_coordinate": 0,
+            "chosen_frequency": {
+              "value": 0.25518798828125,
+              "replica_se": 0.003411656994098333
+            },
+            "training_I_one": {
+              "value": 0.31268310546875,
+              "replica_se": 0.003640538217526467
+            },
+            "first_heldout_I_one": {
+              "value": 0.31256103515625,
+              "replica_se": 0.004351144387527469
+            },
+            "heldout_I_switch_same_amplitude": {
+              "value": 0.29876708984375,
+              "replica_se": 0.004324644939328992
+            }
+          }
+        ]
+      },
+      "witness_over_native_V_squared": {
+        "native_V": {
+          "value": 0.3603519423934792,
+          "replica_se": 0.0006406194178812615
+        },
+        "independent_native_K_over_V_squared": {
+          "value": 0.29356080235881427,
+          "replica_se": 0.0033257131180445534
+        },
+        "native": {
+          "value": 0.2938489789757549,
+          "replica_se": 0.008836006729288868
+        },
+        "zero_everywhere": {
+          "value": 0.01242781757096739,
+          "replica_se": 0.0006999902641486654
+        },
+        "zero_root": {
+          "value": 0.013245567298471338,
+          "replica_se": 0.0003691610270945023
+        },
+        "scalar_root": {
+          "value": 0.013245567298471338,
+          "replica_se": 0.0003691610270945023
+        },
+        "fixed_face_root": {
+          "value": 0.013792256616754745,
+          "replica_se": 0.00038446799475423026
+        },
+        "feedback_face_root": {
+          "value": 0.013732906156012966,
+          "replica_se": 0.0005847710802774228
+        },
+        "scalar_minus_zero_root": {
+          "value": 0.0,
+          "replica_se": 0.0
+        },
+        "fixed_minus_zero_root": {
+          "value": 0.0005466893182834078,
+          "replica_se": 0.00045431847944275627
+        },
+        "feedback_minus_zero_root": {
+          "value": 0.00048733885754162834,
+          "replica_se": 0.000639491050567603
+        },
+        "fixed_minus_scalar": {
+          "value": 0.0005466893182834078,
+          "replica_se": 0.00045431847944275627
+        },
+        "feedback_minus_scalar": {
+          "value": 0.00048733885754162834,
+          "replica_se": 0.000639491050567603
+        },
+        "feedback_minus_fixed": {
+          "value": -5.935046074177948e-05,
+          "replica_se": 0.0002489317380199889
+        }
+      },
+      "positive_witness_draws": {
+        "native": 14770,
+        "zero_everywhere": 10755,
+        "zero_root": 10867,
+        "scalar_root": 10867,
+        "fixed_face_root": 10965,
+        "feedback_face_root": 10976
+      },
+      "mean_open_edge_fraction": {
+        "native": 0.3616924020266452,
+        "zero_everywhere": 0.3216723495663263,
+        "zero_root": 0.3231857220379649,
+        "scalar_root": 0.3231857220379649,
+        "fixed_face_root": 0.3235519437502228,
+        "feedback_face_root": 0.32354815390075026
+      },
+      "largest_exact_interface_horizon": 16,
+      "nonempty_exact_interface_draws": 45913964,
+      "raw": [
+        "raw/rank-cap-face/L8/replica-00-2048-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L8/replica-01-2048-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L8/replica-02-2048-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L8/replica-03-2048-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L8/replica-04-2048-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L8/replica-05-2048-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L8/replica-06-2048-512-b9bd47f89e9295.npz",
+        "raw/rank-cap-face/L8/replica-07-2048-512-b9bd47f89e9295.npz"
+      ]
+    }
+  ]
+}
