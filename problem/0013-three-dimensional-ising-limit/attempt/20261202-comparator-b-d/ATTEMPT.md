@@ -62,3 +62,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Native planar transfer current](work/flat-shear-transfer-current.md). Exact hopping-current formula and a zero-total-momentum obstruction; only buffered low-transfer-energy matrix elements remain relevant.
 
 [Exact transverse conservation defect](work/flat-shear-conservation-defect.md). Moving the flat cut measures a single native three-site operator; it vanishes identically in two dimensions.
+
+[Exact Wick-free cut drift](work/flat-shear-wick-free-drift.md). A classical original-law identity absorbs the microscopic quadratic terms; the remaining two-probe drift uses signed native four- and six-point cumulants.
