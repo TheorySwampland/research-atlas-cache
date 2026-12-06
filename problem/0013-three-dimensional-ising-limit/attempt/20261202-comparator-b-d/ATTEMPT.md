@@ -46,3 +46,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Buffered magnetic Ward calibration for finitely many Gaussian masses](work/finite-mass-buffered-ward.md)
 
 [逐层有效作用输运原格 Ward 响应](work/iterated-metric-source-transport.md)
+
+[逐层舍入仍能把原格混合响应输运到宏观块](work/macroscopic-metric-source-transport.md)
