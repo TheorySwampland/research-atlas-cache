@@ -16,7 +16,7 @@ Lebowitz 不等式给 \(0\le\operatorname{Var}_A X\le2C^2\)。右边的 \(C\) �
  C\ge c\,\operatorname{Var}_\infty M,\qquad
  \operatorname{Var}_A X\le(2-\epsilon)C^2,\quad c,\epsilon>0,         \tag{2}
 \]
-即能直接取得非高斯体场子列。这里实际使用两个固定形状、相距固定比例的平滑体窗，随尺度平移放缩即可。未归一的负四点增域，故无限格同一对窗也有该缺口。以题面平滑探针归一时，固定几何非负体窗的方差可比，紧性与四矩一致可积保留这项固定缺口。式 (2) 也可用于平方泡图缓慢增长的情形。[Camia–Jiang–Newman 的 Ursell 增键单调性](https://arxiv.org/abs/2207.12247) · [原场子列与共同矩](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
+即能直接取得非高斯体场子列。这里实际使用两个固定形状、相距固定比例的平滑体窗，随尺度平移放缩即可。未归一的负四点增域，故无限格同一对窗也有该缺口。以题面平滑探针归一时，固定几何非负体窗的方差可比，紧性与四矩一致可积保留这项固定缺口。式 (2) 也可用于平方泡图缓慢增长的情形。[Camia–Jiang–Newman 的 Ursell 增键单调性](https://arxiv.org/abs/2207.12247) · [作者对证明的勘误](https://arxiv.org/abs/2611.09151) · [原场子列与共同矩](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
 
 一枚普通单盒 FK 图即可表示 \(X\) 的两部分。对每枚内簇 \(K\)，令 \(m_K=\sum_{x\in K}a_x\)，\(\mathcal O_A\) 为在 \(A\) 中取奇数的内簇集合。在各簇上独立赋等概率自旋号，得到
 \[

@@ -2,6 +2,7 @@
 
 from collections import Counter, defaultdict
 from fractions import Fraction as Q
+from functools import cache
 from itertools import combinations_with_replacement, product
 from math import comb, factorial, prod
 
@@ -28,14 +29,16 @@ def parity(sites):
     return mask
 
 
-def folded_table(seam=SEAM):
+def folded_table(seam=SEAM, sites=frozenset(range(4))):
     tab = defaultdict(list)
     for states in product(range(3), repeat=len(HALF)):
+        if any(s and (i not in sites or j not in sites) for s, (i, j) in zip(states, HALF)):
+            continue
         # With exp(2 beta)=2, the sums of weights for n=0, positive even,
         # and odd at coupling 2 beta are 1, cosh(2 beta)-1, sinh(2 beta).
         weight = prod((1, Q(1, 4), Q(3, 4))[s] for s in states)
         boundary = parity(i for s, ends in zip(states, HALF) if s == 2 for i in ends)
-        groups = components(states)
+        groups = [g for g in components(states) if g[0] in sites]
         attenuations = [prod(seam[i] for i in group) for group in groups]
         uncharged = weight * prod(1 + a for a in attenuations)
         tab[boundary].append((groups, attenuations, uncharged))
@@ -157,14 +160,9 @@ def check_ghost(table, rows):
 
 def free_root_law(sites, u):
     law = Counter()
-    for states in product(range(3), repeat=len(HALF)):
-        if any(s and (i not in sites or j not in sites) for s, (i, j) in zip(states, HALF)):
-            continue
-        if parity(i for s, ends in zip(states, HALF) if s == 2 for i in ends):
-            continue
-        groups = [g for g in components(states) if g[0] in sites]
+    for groups, _, w in folded_table((Q(1),) * 4, sites)[0]:
         root = next(frozenset(g) for g in groups if u in g)
-        law[root] += 2**len(groups) * prod((1, Q(1, 4), Q(3, 4))[s] for s in states)
+        law[root] += w
     total = sum(law.values())
     return {k: Q(w, total) for k, w in law.items()}
 
@@ -189,6 +187,115 @@ def check_one_step(table):
     assert predicted == remaining_law(folded_table(new))
 
 
+def seam_strength(steps):
+    seam = [Q(1)] * 4
+    for u, decay in steps:
+        seam[u] *= decay
+    return tuple(seam)
+
+
+@cache
+def physical_budget(sites, seam):
+    z = variance = cross = Q(0)
+    labels = sorted(sites) + [i + 4 for i in sorted(sites)]
+    for signs in product((-1, 1), repeat=len(labels)):
+        s = dict(zip(labels, signs))
+        aligned = sum(s[i + k] == s[j + k] for k in (0, 4) for i, j in HALF if i in sites and j in sites)
+        weight = 2**aligned * prod(1 / seam[i] for i in sites if s[i] == s[i + 4])
+        left = sum(s[i] for i in WINDOW if i in sites)
+        right = sum(s[i + 4] for i in WINDOW if i in sites)
+        z += weight
+        variance += weight * left**2
+        cross += weight * left * right
+    return variance / z, cross / z
+
+
+def check_reveal(steps):
+    # Compare every conditional mean with a separate spin enumeration.
+    full = frozenset(range(4))
+    current = Counter({full: Q(1)})
+    flag_variance = shape_variance = Q(0)
+    for i, (u, decay) in enumerate(steps):
+        future = seam_strength(steps[i + 1:])
+        before = seam_strength(steps[i:])
+        t = (1 - decay) / (1 + decay)
+        after = Counter()
+        for sites, probability in current.items():
+            if u not in sites:
+                after[sites] += probability
+                continue
+            vacuum = folded_table(future, sites)[0]
+            mass = sum(w for _, _, w in vacuum)
+            p = Q(0)
+            roots = Counter()
+            for groups, factors, weight in vacuum:
+                group, a = next((g, a) for g, a in zip(groups, factors) if u in g)
+                h = (1 - a) / (1 + a)
+                p += weight * h / mass
+                roots[frozenset(group)] += weight * (1 + h) / mass
+            b0, b1 = (1 - t) / (1 + t*p), t * (1 + p) / (1 + t*p)
+            assert b0 + b1 == 1 and sum(roots.values()) == 1 + p
+            v0, c0 = physical_budget(sites, before)
+            vc, cc = physical_budget(sites, future)
+            assert vc <= v0 and cc <= c0
+            closed = vc - cc
+            after[sites] += probability * b0
+            first = second = Q(0)
+            for root, w in roots.items():
+                chance = w / (1 + p)
+                vo, co = physical_budget(sites - root, future)
+                assert vo <= vc and co <= cc
+                after[sites - root] += probability * b1 * chance
+                first += chance * (vo - co)
+                second += chance * (vo - co)**2
+            assert v0 - c0 == b0 * closed + b1 * first and first <= closed
+            flag_variance += probability * b0 * b1 * (closed - first)**2
+            shape_variance += probability * b1 * (second - first**2)
+        current = after
+    expected = remaining_law(folded_table(seam_strength(steps)))
+    assert current == expected
+    mean = sum(p * half_moment(s, 2) for s, p in expected.items())
+    total = sum(p * (half_moment(s, 2) - mean)**2 for s, p in expected.items())
+    assert flag_variance > 0 and shape_variance > 0
+    assert flag_variance + shape_variance == total
+
+
+def single_current(sites):
+    # Here beta = log(2), so all integrated weights are rational.
+    table = defaultdict(list)
+    for states in product(range(3), repeat=len(HALF)):
+        if any(s and (x not in sites or y not in sites) for s, (x, y) in zip(states, HALF)):
+            continue
+        weight = prod((Q(1), Q(1, 4), Q(3, 4))[s] for s in states)
+        mask = sum(1 << i for i, s in enumerate(states) if s)
+        boundary = parity(x for s, ends in zip(states, HALF) if s == 2 for x in ends)
+        table[boundary].append((mask, weight))
+    return table
+
+
+def check_magnetic_cut():
+    # Sum both currents, before and after restricting the physical source graph.
+    full = single_current(range(4))
+    groups = {mask: components([(mask >> i) & 1 for i in range(4)]) for mask in range(16)}
+    restored = False
+    for site_mask in range(16):
+        sites = {x for x in range(4) if site_mask & (1 << x)}
+        edges = sum(1 << i for i, (x, y) in enumerate(HALF) if x in sites and y in sites)
+        inside = single_current(sites)
+        for a, b in combinations_with_replacement(sorted(sites), 2):
+            source = parity((a, b))
+            weight = Q(0)
+            for outer, w in full[source]:
+                restricted = outer & edges
+                bare = any(a in g and b in g for g in groups[restricted])
+                for vacuum, v in inside[0]:
+                    if any(a in g and b in g for g in groups[restricted | vacuum]):
+                        weight += w * v
+                        restored |= not bare
+            assert weight == sum(w for _, w in full[0]) * sum(w for _, w in inside[source])
+    assert restored  # A genuine bypass occurs on this graph.
+
+
 def main():
     table = folded_table()
     rows = spin_rows()
@@ -197,7 +304,11 @@ def main():
     check_fixed_source(table)
     check_ghost(table, rows)
     check_one_step(table)
-    print("Verified source allocations, sign counts and domain moments through order six, and the one-bond domain law.")
+    steps = ((1, Q(1, 2)), (0, Q(1, 2)), (1, Q(2, 3)), (2, Q(1, 2)))
+    check_reveal(steps)
+    check_reveal(steps[::-1])
+    check_magnetic_cut()
+    print("Verified moments through order six, two terminal reveal orders, and magnetic survival in every subdomain.")
 
 
 if __name__ == "__main__":
