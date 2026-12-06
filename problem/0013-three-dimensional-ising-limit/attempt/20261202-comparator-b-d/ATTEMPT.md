@@ -66,3 +66,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact Wick-free cut drift](work/flat-shear-wick-free-drift.md). A classical original-law identity absorbs the microscopic quadratic terms; the remaining two-probe drift uses signed native four- and six-point cumulants.
 
 [Compact native flux and its magnetic contact](work/compact-shear-source-contact.md). Exact divergence and positive two-point Ward contact for arbitrary closed regions; signed higher contact and bulk terms remain.
+
+[Trace-free compact Ward flux](work/compact-trace-free-ward-flux.md). Exact scalar-trace removal on discrete solenoidal strain; full replacement error and Wick term are both O(χ_R/R²).
