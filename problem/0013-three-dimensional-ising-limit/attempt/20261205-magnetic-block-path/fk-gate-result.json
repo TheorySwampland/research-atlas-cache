@@ -1,0 +1,1020 @@
+{
+  "format": "native-fk-gate/1",
+  "beta": 0.221654626,
+  "independent_sprinkling": 0.04756523373513545,
+  "native_windows": "four original smooth product windows at tetrahedral corners",
+  "conditioning": "two independent unmodified SW geometries; exact window mass selects sources in a common cluster",
+  "bound": "factor 2 from switching, averaged over all three complementary pairings, divided by native V squared",
+  "events": "mandatory vertex intersection, then greedy mutually edge-disjoint physical paths of lengths 1, 2, and 3",
+  "uncertainty": "paired delete-one-replica jackknife, including shared variance normalization and audit",
+  "cases": [
+    {
+      "L": 8,
+      "boundary": "torus",
+      "settings": {
+        "replicas": 12,
+        "burn": 1024,
+        "bins": 8,
+        "batch_size": 512
+      },
+      "estimates": {
+        "V": {
+          "value": 0.360666392658111,
+          "se": 0.0009468437016327033
+        },
+        "C_over_V": {
+          "value": 0.4299474418363444,
+          "se": 0.0027842723582834506
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.2943103793150642,
+          "se": 0.004822243941524946
+        },
+        "audit_F_over_V_squared": {
+          "value": 0.26025402890978616,
+          "se": 0.0029122145069946327
+        },
+        "paired_FK_mass_ratio": {
+          "value": 1.000534763439395,
+          "se": 0.004691517578522691
+        },
+        "weight_ess_fraction": {
+          "value": 0.16025787553593238,
+          "se": 0.0026127708519474535
+        },
+        "positive_FK_mass_fraction": {
+          "value": 0.8168199327256943,
+          "se": 0.00261300366505962
+        },
+        "mean_mandatory_points_including_endpoints": {
+          "value": 7.952387019310524,
+          "se": 0.0472179545499537
+        },
+        "fraction_both_gate_sets_have_interior_point": {
+          "value": 0.7737773464675719,
+          "se": 0.0030523491169115787
+        },
+        "probability_overlap": {
+          "value": 0.03231014814184823,
+          "se": 0.0010292672841428975
+        },
+        "mean_intersection_points_given_overlap": {
+          "value": 1.4325844915432737,
+          "se": 0.02498588553526659
+        },
+        "mean_nearest_neighbor_intersection_components_given_overlap": {
+          "value": 1.097327880291025,
+          "se": 0.009150522570287863
+        },
+        "fraction_multiple_intersections_given_overlap": {
+          "value": 0.31246876299538384,
+          "se": 0.014722073900612672
+        },
+        "fraction_neighboring_intersections_given_overlap": {
+          "value": 0.259427611335388,
+          "se": 0.014050367364928247
+        },
+        "mean_direct_edges_given_disjoint": {
+          "value": 0.13031457641385982,
+          "se": 0.003380098173804612
+        },
+        "fraction_multiple_direct_edges_given_disjoint": {
+          "value": 0.029599339617138138,
+          "se": 0.0012560125766604637
+        },
+        "mean_edge_disjoint_length_two_paths_given_disjoint": {
+          "value": 0.5982494835096059,
+          "se": 0.011876986340333621
+        },
+        "mean_edge_disjoint_length_three_paths_given_disjoint": {
+          "value": 1.440793002163061,
+          "se": 0.02050462185957487
+        },
+        "lower_fraction_of_audit_K": {
+          "value": 0.049691735760490116,
+          "se": 0.0014002550418443114
+        },
+        "C01_over_V": {
+          "value": 0.43166233042009833,
+          "se": 0.0024628803572627647
+        },
+        "C02_over_V": {
+          "value": 0.43071272087252627,
+          "se": 0.003757062156393969
+        },
+        "C03_over_V": {
+          "value": 0.43133528720596837,
+          "se": 0.0028296197234821316
+        },
+        "C12_over_V": {
+          "value": 0.42934280222378013,
+          "se": 0.00376619280182334
+        },
+        "C13_over_V": {
+          "value": 0.42897996251459153,
+          "se": 0.002816239683993689
+        },
+        "C23_over_V": {
+          "value": 0.4276515477811019,
+          "se": 0.003458561838073113
+        },
+        "bound_0_over_V_squared": {
+          "value": 0.011951641176228349,
+          "se": 0.00041405911725157866
+        },
+        "bound_1_over_V_squared": {
+          "value": 0.014108128799568692,
+          "se": 0.0004321909369871372
+        },
+        "bound_2_over_V_squared": {
+          "value": 0.014570948538963532,
+          "se": 0.0004354516230965156
+        },
+        "bound_3_over_V_squared": {
+          "value": 0.014624793600493787,
+          "se": 0.00043555926075619015
+        },
+        "increment_overlap_over_V_squared": {
+          "value": 0.011951641176228349,
+          "se": 0.0004140591172515781
+        },
+        "increment_length_one_over_V_squared": {
+          "value": 0.0021564876233403432,
+          "se": 4.5787134929702516e-05
+        },
+        "increment_length_two_over_V_squared": {
+          "value": 0.00046281973939483936,
+          "se": 6.819133355928746e-06
+        },
+        "increment_length_three_over_V_squared": {
+          "value": 5.3845061530255294e-05,
+          "se": 4.423083113458239e-07
+        },
+        "bound_3_pairing_01|23_over_V_squared": {
+          "value": 0.01490931575167911,
+          "se": 0.0007092910277425488
+        },
+        "bound_3_pairing_02|13_over_V_squared": {
+          "value": 0.014103916994361717,
+          "se": 0.0006935327145274697
+        },
+        "bound_3_pairing_03|12_over_V_squared": {
+          "value": 0.014861148055440535,
+          "se": 0.0006557358162657189
+        },
+        "pairing_01|23_conditional_probability": {
+          "value": 0.040141330852239136,
+          "se": 0.0019876318680390496
+        },
+        "pairing_02|13_conditional_probability": {
+          "value": 0.03814242099772557,
+          "se": 0.0017915540415956446
+        },
+        "pairing_03|12_conditional_probability": {
+          "value": 0.04032651743762768,
+          "se": 0.0015231524308389143
+        }
+      }
+    },
+    {
+      "L": 8,
+      "boundary": "free",
+      "settings": {
+        "replicas": 12,
+        "burn": 1024,
+        "bins": 8,
+        "batch_size": 512
+      },
+      "estimates": {
+        "V": {
+          "value": 0.2782804950388905,
+          "se": 0.0003142457693773612
+        },
+        "C_over_V": {
+          "value": 0.04725268678933628,
+          "se": 0.0005038301092247106
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.0012491275096019687,
+          "se": 0.00023735091676079303
+        },
+        "audit_F_over_V_squared": {
+          "value": 0.005334385033059425,
+          "se": 0.00022376370525642697
+        },
+        "paired_FK_mass_ratio": {
+          "value": 0.986345861085215,
+          "se": 0.05494130908344368
+        },
+        "weight_ess_fraction": {
+          "value": 0.003184844344867244,
+          "se": 0.0002402000553047015
+        },
+        "positive_FK_mass_fraction": {
+          "value": 0.09242078993055557,
+          "se": 0.0013157420355734762
+        },
+        "mean_mandatory_points_including_endpoints": {
+          "value": 11.664416474070896,
+          "se": 0.15996295048672832
+        },
+        "fraction_both_gate_sets_have_interior_point": {
+          "value": 0.9722732122341508,
+          "se": 0.006884890440530345
+        },
+        "probability_overlap": {
+          "value": 0.06849674355553859,
+          "se": 0.010248371477313044
+        },
+        "mean_intersection_points_given_overlap": {
+          "value": 1.591635158468407,
+          "se": 0.12176833390912631
+        },
+        "mean_nearest_neighbor_intersection_components_given_overlap": {
+          "value": 1.0489304601824405,
+          "se": 0.020344665091655074
+        },
+        "fraction_multiple_intersections_given_overlap": {
+          "value": 0.4089923176638727,
+          "se": 0.07802705055791927
+        },
+        "fraction_neighboring_intersections_given_overlap": {
+          "value": 0.3998316132495902,
+          "se": 0.07836753703639145
+        },
+        "mean_direct_edges_given_disjoint": {
+          "value": 0.2785189042337164,
+          "se": 0.023498010824417076
+        },
+        "fraction_multiple_direct_edges_given_disjoint": {
+          "value": 0.07313404523702138,
+          "se": 0.008652370375439023
+        },
+        "mean_edge_disjoint_length_two_paths_given_disjoint": {
+          "value": 1.0863722188254012,
+          "se": 0.08451801719963255
+        },
+        "mean_edge_disjoint_length_three_paths_given_disjoint": {
+          "value": 2.0859245596670535,
+          "se": 0.09593102658400772
+        },
+        "lower_fraction_of_audit_K": {
+          "value": 0.2866476404693295,
+          "se": 0.06287168504816995
+        },
+        "C01_over_V": {
+          "value": 0.05348235447467259,
+          "se": 0.0008695110766556101
+        },
+        "C02_over_V": {
+          "value": 0.05423173831460812,
+          "se": 0.0008027203262463629
+        },
+        "C03_over_V": {
+          "value": 0.052603556891355166,
+          "se": 0.0006539144174161791
+        },
+        "C12_over_V": {
+          "value": 0.04116305026427614,
+          "se": 0.000663955804360273
+        },
+        "C13_over_V": {
+          "value": 0.041023345308110505,
+          "se": 0.000986026261408696
+        },
+        "C23_over_V": {
+          "value": 0.04101207548299516,
+          "se": 0.0006500264053964208
+        },
+        "bound_0_over_V_squared": {
+          "value": 0.0002965278984761102,
+          "se": 4.645442994866006e-05
+        },
+        "bound_1_over_V_squared": {
+          "value": 0.0003478588741798093,
+          "se": 4.9458857864034204e-05
+        },
+        "bound_2_over_V_squared": {
+          "value": 0.00035719182416967465,
+          "se": 4.965485370345516e-05
+        },
+        "bound_3_over_V_squared": {
+          "value": 0.0003580594532727341,
+          "se": 4.966763948629328e-05
+        },
+        "increment_overlap_over_V_squared": {
+          "value": 0.0002965278984761102,
+          "se": 4.64544299486601e-05
+        },
+        "increment_length_one_over_V_squared": {
+          "value": 5.133097570369915e-05,
+          "se": 5.795779572813482e-06
+        },
+        "increment_length_two_over_V_squared": {
+          "value": 9.332949989865275e-06,
+          "se": 6.755840901455277e-07
+        },
+        "increment_length_three_over_V_squared": {
+          "value": 8.676291030594807e-07,
+          "se": 3.9226803610252746e-08
+        },
+        "bound_3_pairing_01|23_over_V_squared": {
+          "value": 0.0003977955362713786,
+          "se": 0.00012212599154432974
+        },
+        "bound_3_pairing_02|13_over_V_squared": {
+          "value": 0.00024025539583159557,
+          "se": 4.95870469338253e-05
+        },
+        "bound_3_pairing_03|12_over_V_squared": {
+          "value": 0.0004361274277152281,
+          "se": 8.941038314541742e-05
+        },
+        "pairing_01|23_conditional_probability": {
+          "value": 0.08767213156571009,
+          "se": 0.024488272710834733
+        },
+        "pairing_02|13_conditional_probability": {
+          "value": 0.056838256663325995,
+          "se": 0.010892953428083878
+        },
+        "pairing_03|12_conditional_probability": {
+          "value": 0.10327601660989459,
+          "se": 0.018683485601497213
+        }
+      }
+    },
+    {
+      "L": 16,
+      "boundary": "torus",
+      "settings": {
+        "replicas": 12,
+        "burn": 1024,
+        "bins": 8,
+        "batch_size": 512
+      },
+      "estimates": {
+        "V": {
+          "value": 0.17799482745632245,
+          "se": 0.0005341607434874717
+        },
+        "C_over_V": {
+          "value": 0.4386933657511036,
+          "se": 0.0028950362593265803
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.3039592167272293,
+          "se": 0.004863470500871409
+        },
+        "audit_F_over_V_squared": {
+          "value": 0.2733963907348655,
+          "se": 0.0032679670706393794
+        },
+        "paired_FK_mass_ratio": {
+          "value": 0.9936666042255173,
+          "se": 0.005594826200969468
+        },
+        "weight_ess_fraction": {
+          "value": 0.14072245495791444,
+          "se": 0.0019921096905056996
+        },
+        "positive_FK_mass_fraction": {
+          "value": 0.821682400173611,
+          "se": 0.001451003787334189
+        },
+        "mean_mandatory_points_including_endpoints": {
+          "value": 13.694063471587594,
+          "se": 0.08101475192099562
+        },
+        "fraction_both_gate_sets_have_interior_point": {
+          "value": 0.8653947082558523,
+          "se": 0.0026813460853089173
+        },
+        "probability_overlap": {
+          "value": 0.009273484697317674,
+          "se": 0.0005514628090737999
+        },
+        "mean_intersection_points_given_overlap": {
+          "value": 1.5059577787633862,
+          "se": 0.04340145481206672
+        },
+        "mean_nearest_neighbor_intersection_components_given_overlap": {
+          "value": 1.1158106150886413,
+          "se": 0.021751708634414293
+        },
+        "fraction_multiple_intersections_given_overlap": {
+          "value": 0.36979116290978165,
+          "se": 0.025125473408798896
+        },
+        "fraction_neighboring_intersections_given_overlap": {
+          "value": 0.2938673228126803,
+          "se": 0.025148495609586527
+        },
+        "mean_direct_edges_given_disjoint": {
+          "value": 0.0315265156432541,
+          "se": 0.0018780119975068117
+        },
+        "fraction_multiple_direct_edges_given_disjoint": {
+          "value": 0.0073561035283812295,
+          "se": 0.0003530944219978603
+        },
+        "mean_edge_disjoint_length_two_paths_given_disjoint": {
+          "value": 0.1313233720599718,
+          "se": 0.00561690138484729
+        },
+        "mean_edge_disjoint_length_three_paths_given_disjoint": {
+          "value": 0.2615933410403967,
+          "se": 0.006875831764848669
+        },
+        "lower_fraction_of_audit_K": {
+          "value": 0.013861611199558276,
+          "se": 0.0007510179272622397
+        },
+        "C01_over_V": {
+          "value": 0.4388478489172806,
+          "se": 0.004363755287217842
+        },
+        "C02_over_V": {
+          "value": 0.43573722417578675,
+          "se": 0.003462698941066273
+        },
+        "C03_over_V": {
+          "value": 0.4374493678771907,
+          "se": 0.0034016389081695164
+        },
+        "C12_over_V": {
+          "value": 0.4408986899619584,
+          "se": 0.003665443068041321
+        },
+        "C13_over_V": {
+          "value": 0.44046390642167177,
+          "se": 0.0037190956164420475
+        },
+        "C23_over_V": {
+          "value": 0.43876315715273395,
+          "se": 0.0030653949633493204
+        },
+        "bound_0_over_V_squared": {
+          "value": 0.0035467435708587854,
+          "se": 0.00019772298610424977
+        },
+        "bound_1_over_V_squared": {
+          "value": 0.004096284839843172,
+          "se": 0.0001996713871195966
+        },
+        "bound_2_over_V_squared": {
+          "value": 0.004203081214512871,
+          "se": 0.00019981583456111726
+        },
+        "bound_3_over_V_squared": {
+          "value": 0.004213364482795123,
+          "se": 0.0001998520208720839
+        },
+        "increment_overlap_over_V_squared": {
+          "value": 0.0035467435708587854,
+          "se": 0.00019772298610424972
+        },
+        "increment_length_one_over_V_squared": {
+          "value": 0.0005495412689843868,
+          "se": 2.8081698524040582e-05
+        },
+        "increment_length_two_over_V_squared": {
+          "value": 0.00010679637466969959,
+          "se": 3.888671468161197e-06
+        },
+        "increment_length_three_over_V_squared": {
+          "value": 1.02832682822516e-05,
+          "se": 2.3166939615167103e-07
+        },
+        "bound_3_pairing_01|23_over_V_squared": {
+          "value": 0.004212439738596976,
+          "se": 0.0004284910790999568
+        },
+        "bound_3_pairing_02|13_over_V_squared": {
+          "value": 0.004243750399173484,
+          "se": 0.0003241804647151933
+        },
+        "bound_3_pairing_03|12_over_V_squared": {
+          "value": 0.004183903310614908,
+          "se": 0.0003385233142330137
+        },
+        "pairing_01|23_conditional_probability": {
+          "value": 0.01105558488046672,
+          "se": 0.0011352637707783872
+        },
+        "pairing_02|13_conditional_probability": {
+          "value": 0.011156578928675902,
+          "se": 0.0009225727320764281
+        },
+        "pairing_03|12_conditional_probability": {
+          "value": 0.010839760367844632,
+          "se": 0.0007919976841560455
+        }
+      }
+    },
+    {
+      "L": 16,
+      "boundary": "free",
+      "settings": {
+        "replicas": 12,
+        "burn": 1024,
+        "bins": 8,
+        "batch_size": 512
+      },
+      "estimates": {
+        "V": {
+          "value": 0.12947803709258343,
+          "se": 0.00026676903699017436
+        },
+        "C_over_V": {
+          "value": 0.04168245713609721,
+          "se": 0.0004236740895852076
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.0013677404580364496,
+          "se": 0.0001392738691467825
+        },
+        "audit_F_over_V_squared": {
+          "value": 0.0038134662520532933,
+          "se": 0.0001432353720374462
+        },
+        "paired_FK_mass_ratio": {
+          "value": 0.9193583474062497,
+          "se": 0.053793624761815595
+        },
+        "weight_ess_fraction": {
+          "value": 0.0024003408433558022,
+          "se": 0.00016940517803421917
+        },
+        "positive_FK_mass_fraction": {
+          "value": 0.08433024088541667,
+          "se": 0.0008265337464532361
+        },
+        "mean_mandatory_points_including_endpoints": {
+          "value": 22.85827123297907,
+          "se": 0.3462292326120713
+        },
+        "fraction_both_gate_sets_have_interior_point": {
+          "value": 0.9879857438644745,
+          "se": 0.00800263620065562
+        },
+        "probability_overlap": {
+          "value": 0.031480365572559836,
+          "se": 0.010485196028839796
+        },
+        "mean_intersection_points_given_overlap": {
+          "value": 1.679790995495022,
+          "se": 0.1782353742699845
+        },
+        "mean_nearest_neighbor_intersection_components_given_overlap": {
+          "value": 1.211963314343021,
+          "se": 0.04663688468514571
+        },
+        "fraction_multiple_intersections_given_overlap": {
+          "value": 0.3507578052442929,
+          "se": 0.09316014430745521
+        },
+        "fraction_neighboring_intersections_given_overlap": {
+          "value": 0.3406159109284026,
+          "se": 0.0968149214623956
+        },
+        "mean_direct_edges_given_disjoint": {
+          "value": 0.10265237396527202,
+          "se": 0.019885963335214276
+        },
+        "fraction_multiple_direct_edges_given_disjoint": {
+          "value": 0.022710202876477844,
+          "se": 0.004947473871830124
+        },
+        "mean_edge_disjoint_length_two_paths_given_disjoint": {
+          "value": 0.35672556536441546,
+          "se": 0.029681789069124796
+        },
+        "mean_edge_disjoint_length_three_paths_given_disjoint": {
+          "value": 0.80230823785462,
+          "se": 0.08152533380583298
+        },
+        "lower_fraction_of_audit_K": {
+          "value": 0.08549940320406274,
+          "se": 0.02722545787592519
+        },
+        "C01_over_V": {
+          "value": 0.04402039366140683,
+          "se": 0.0005503000740960522
+        },
+        "C02_over_V": {
+          "value": 0.04511485047290444,
+          "se": 0.0010569623283210726
+        },
+        "C03_over_V": {
+          "value": 0.04558639955526479,
+          "se": 0.0006827475792456178
+        },
+        "C12_over_V": {
+          "value": 0.03824688030455717,
+          "se": 0.0006556743712200446
+        },
+        "C13_over_V": {
+          "value": 0.038870998066652,
+          "se": 0.0009330389837633921
+        },
+        "C23_over_V": {
+          "value": 0.038255220755798014,
+          "se": 0.0006498302244109057
+        },
+        "bound_0_over_V_squared": {
+          "value": 9.996874750993064e-05,
+          "se": 3.2611724062684874e-05
+        },
+        "bound_1_over_V_squared": {
+          "value": 0.00011438988803867029,
+          "se": 3.194935513199829e-05
+        },
+        "bound_2_over_V_squared": {
+          "value": 0.00011668809277033931,
+          "se": 3.195258351680578e-05
+        },
+        "bound_3_over_V_squared": {
+          "value": 0.00011694099290016786,
+          "se": 3.1944528070982285e-05
+        },
+        "increment_overlap_over_V_squared": {
+          "value": 9.996874750993062e-05,
+          "se": 3.261172406268487e-05
+        },
+        "increment_length_one_over_V_squared": {
+          "value": 1.4421140528739646e-05,
+          "se": 3.3520030136366457e-06
+        },
+        "increment_length_two_over_V_squared": {
+          "value": 2.2982047316690334e-06,
+          "se": 2.9372407919561515e-07
+        },
+        "increment_length_three_over_V_squared": {
+          "value": 2.5290012982854644e-07,
+          "se": 3.7649178406976606e-08
+        },
+        "bound_3_pairing_01|23_over_V_squared": {
+          "value": 8.446773848690058e-05,
+          "se": 2.184733092473626e-05
+        },
+        "bound_3_pairing_02|13_over_V_squared": {
+          "value": 9.22182917428477e-05,
+          "se": 2.5227710406765746e-05
+        },
+        "bound_3_pairing_03|12_over_V_squared": {
+          "value": 0.00017413694847075536,
+          "se": 8.350396399717906e-05
+        },
+        "pairing_01|23_conditional_probability": {
+          "value": 0.02674948151167992,
+          "se": 0.006122790599891254
+        },
+        "pairing_02|13_conditional_probability": {
+          "value": 0.03011556179281317,
+          "se": 0.007939261550433214
+        },
+        "pairing_03|12_conditional_probability": {
+          "value": 0.05265882507660068,
+          "se": 0.024188263952837474
+        }
+      }
+    },
+    {
+      "L": 32,
+      "boundary": "torus",
+      "settings": {
+        "replicas": 8,
+        "burn": 1024,
+        "bins": 8,
+        "batch_size": 256
+      },
+      "estimates": {
+        "V": {
+          "value": 0.08913940580074357,
+          "se": 0.0005600152530030356
+        },
+        "C_over_V": {
+          "value": 0.43990105837344473,
+          "se": 0.004257464164017457
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.305395882652448,
+          "se": 0.007863141215138288
+        },
+        "audit_F_over_V_squared": {
+          "value": 0.2751429408217825,
+          "se": 0.005310802947104413
+        },
+        "paired_FK_mass_ratio": {
+          "value": 0.9749717594587197,
+          "se": 0.022966313112449007
+        },
+        "weight_ess_fraction": {
+          "value": 0.1261182595334416,
+          "se": 0.004379012093988074
+        },
+        "positive_FK_mass_fraction": {
+          "value": 0.9552815755208334,
+          "se": 0.0017448011017132763
+        },
+        "mean_mandatory_points_including_endpoints": {
+          "value": 23.781795621258688,
+          "se": 0.3548966697522959
+        },
+        "fraction_both_gate_sets_have_interior_point": {
+          "value": 0.9218947023067003,
+          "se": 0.004445485417083834
+        },
+        "probability_overlap": {
+          "value": 0.0030746658535202114,
+          "se": 0.0005026653781945702
+        },
+        "mean_intersection_points_given_overlap": {
+          "value": 1.7155500655899436,
+          "se": 0.07923395200676765
+        },
+        "mean_nearest_neighbor_intersection_components_given_overlap": {
+          "value": 1.2581407521020052,
+          "se": 0.0610984062236939
+        },
+        "fraction_multiple_intersections_given_overlap": {
+          "value": 0.4730185519988502,
+          "se": 0.05335130369478486
+        },
+        "fraction_neighboring_intersections_given_overlap": {
+          "value": 0.33051834790663714,
+          "se": 0.04076016075511164
+        },
+        "mean_direct_edges_given_disjoint": {
+          "value": 0.009258431938605649,
+          "se": 0.0018898139474691313
+        },
+        "fraction_multiple_direct_edges_given_disjoint": {
+          "value": 0.0025072418355520853,
+          "se": 0.00041194559076773816
+        },
+        "mean_edge_disjoint_length_two_paths_given_disjoint": {
+          "value": 0.03586030679134106,
+          "se": 0.005256785861380548
+        },
+        "mean_edge_disjoint_length_three_paths_given_disjoint": {
+          "value": 0.06768492346138325,
+          "se": 0.010033123161514933
+        },
+        "lower_fraction_of_audit_K": {
+          "value": 0.004419498449392279,
+          "se": 0.0006290477095181991
+        },
+        "C01_over_V": {
+          "value": 0.45015603622315903,
+          "se": 0.0049257044531214236
+        },
+        "C02_over_V": {
+          "value": 0.43385453823502557,
+          "se": 0.005777955101986291
+        },
+        "C03_over_V": {
+          "value": 0.44415546937338385,
+          "se": 0.0067263601841753345
+        },
+        "C12_over_V": {
+          "value": 0.4329685920385047,
+          "se": 0.005799393500205797
+        },
+        "C13_over_V": {
+          "value": 0.4454936495400382,
+          "se": 0.004578935043551506
+        },
+        "C23_over_V": {
+          "value": 0.43277806483055686,
+          "se": 0.006636191601766841
+        },
+        "bound_0_over_V_squared": {
+          "value": 0.0011599197747396623,
+          "se": 0.00016948456891737612
+        },
+        "bound_1_over_V_squared": {
+          "value": 0.0013182996474522394,
+          "se": 0.00017292444340747995
+        },
+        "bound_2_over_V_squared": {
+          "value": 0.0013470627123327499,
+          "se": 0.00017410084475856123
+        },
+        "bound_3_over_V_squared": {
+          "value": 0.00134969662983328,
+          "se": 0.00017419091596487178
+        },
+        "increment_overlap_over_V_squared": {
+          "value": 0.0011599197747396623,
+          "se": 0.00016948456891737604
+        },
+        "increment_length_one_over_V_squared": {
+          "value": 0.00015837987271257692,
+          "se": 2.985426993647707e-05
+        },
+        "increment_length_two_over_V_squared": {
+          "value": 2.8763064880510702e-05,
+          "se": 3.5300709872571276e-06
+        },
+        "increment_length_three_over_V_squared": {
+          "value": 2.6339175005300235e-06,
+          "se": 3.495755216183572e-07
+        },
+        "bound_3_pairing_01|23_over_V_squared": {
+          "value": 0.0014589786148915779,
+          "se": 0.00019938812753155833
+        },
+        "bound_3_pairing_02|13_over_V_squared": {
+          "value": 0.0011442839001079403,
+          "se": 0.00021867768803995313
+        },
+        "bound_3_pairing_03|12_over_V_squared": {
+          "value": 0.001445827374500322,
+          "se": 0.0003632518202205268
+        },
+        "pairing_01|23_conditional_probability": {
+          "value": 0.003907100853214971,
+          "se": 0.0005836131352783605
+        },
+        "pairing_02|13_conditional_probability": {
+          "value": 0.0030765633433038463,
+          "se": 0.0006148017791090546
+        },
+        "pairing_03|12_conditional_probability": {
+          "value": 0.0037417980753175796,
+          "se": 0.0010234195250489523
+        }
+      }
+    },
+    {
+      "L": 32,
+      "boundary": "free",
+      "settings": {
+        "replicas": 8,
+        "burn": 1024,
+        "bins": 8,
+        "batch_size": 256
+      },
+      "estimates": {
+        "V": {
+          "value": 0.06331163568778875,
+          "se": 0.00022146887363146264
+        },
+        "C_over_V": {
+          "value": 0.03634061349945666,
+          "se": 0.001003984569282326
+        },
+        "audit_K_over_V_squared": {
+          "value": 0.0007579407810999859,
+          "se": 0.00018384088266289267
+        },
+        "audit_F_over_V_squared": {
+          "value": 0.0031847369129499397,
+          "se": 0.0003525914497401673
+        },
+        "paired_FK_mass_ratio": {
+          "value": 1.1100224544749056,
+          "se": 0.1455328445178082
+        },
+        "weight_ess_fraction": {
+          "value": 0.0014804139583635349,
+          "se": 0.00028843368677138964
+        },
+        "positive_FK_mass_fraction": {
+          "value": 0.2119140625,
+          "se": 0.003569084488132253
+        },
+        "mean_mandatory_points_including_endpoints": {
+          "value": 39.39026234545038,
+          "se": 0.7568116508225503
+        },
+        "fraction_both_gate_sets_have_interior_point": {
+          "value": 0.9865371370250989,
+          "se": 0.009326854709503314
+        },
+        "probability_overlap": {
+          "value": 0.010737349193056097,
+          "se": 0.009509918432433111
+        },
+        "mean_intersection_points_given_overlap": {
+          "value": 1.0300549325957928,
+          "se": 0.12751607349349242
+        },
+        "mean_nearest_neighbor_intersection_components_given_overlap": {
+          "value": 1.004374757507214,
+          "se": 0.030025458327501683
+        },
+        "fraction_multiple_intersections_given_overlap": {
+          "value": 0.023536723544592457,
+          "se": 0.08304622381895566
+        },
+        "fraction_neighboring_intersections_given_overlap": {
+          "value": 0.021323450335846938,
+          "se": 0.06796062112505838
+        },
+        "mean_direct_edges_given_disjoint": {
+          "value": 0.02852786351327252,
+          "se": 0.015389847010852139
+        },
+        "fraction_multiple_direct_edges_given_disjoint": {
+          "value": 0.009922763879323305,
+          "se": 0.0059234553017987485
+        },
+        "mean_edge_disjoint_length_two_paths_given_disjoint": {
+          "value": 0.11164591289152315,
+          "se": 0.05734576456732947
+        },
+        "mean_edge_disjoint_length_three_paths_given_disjoint": {
+          "value": 0.1705117625888161,
+          "se": 0.08519060779513457
+        },
+        "lower_fraction_of_audit_K": {
+          "value": 0.04719581702329515,
+          "se": 0.0405932200556658
+        },
+        "C01_over_V": {
+          "value": 0.038105831888621544,
+          "se": 0.0019602408320744894
+        },
+        "C02_over_V": {
+          "value": 0.04003373420771305,
+          "se": 0.0018413498876372722
+        },
+        "C03_over_V": {
+          "value": 0.03796241942708471,
+          "se": 0.0011727294792690398
+        },
+        "C12_over_V": {
+          "value": 0.034959873946356156,
+          "se": 0.0014138041408214605
+        },
+        "C13_over_V": {
+          "value": 0.032739348282917385,
+          "se": 0.001434387389223245
+        },
+        "C23_over_V": {
+          "value": 0.03424247324404712,
+          "se": 0.0009664813110886857
+        },
+        "bound_0_over_V_squared": {
+          "value": 3.132772501971916e-05,
+          "se": 2.7209145401415663e-05
+        },
+        "bound_1_over_V_squared": {
+          "value": 3.506246500758167e-05,
+          "se": 2.7617076044544698e-05
+        },
+        "bound_2_over_V_squared": {
+          "value": 3.572173265638128e-05,
+          "se": 2.7611451442329005e-05
+        },
+        "bound_3_over_V_squared": {
+          "value": 3.577163441928834e-05,
+          "se": 2.7608340532591363e-05
+        },
+        "increment_overlap_over_V_squared": {
+          "value": 3.132772501971916e-05,
+          "se": 2.7209145401415663e-05
+        },
+        "increment_length_one_over_V_squared": {
+          "value": 3.7347399878625094e-06,
+          "se": 1.704986627474259e-06
+        },
+        "increment_length_two_over_V_squared": {
+          "value": 6.592676487996113e-07,
+          "se": 2.6742865673640245e-07
+        },
+        "increment_length_three_over_V_squared": {
+          "value": 4.990176290704895e-08,
+          "se": 1.9276476689029237e-08
+        },
+        "bound_3_pairing_01|23_over_V_squared": {
+          "value": 1.0024680479418772e-05,
+          "se": 4.308266060169149e-06
+        },
+        "bound_3_pairing_02|13_over_V_squared": {
+          "value": 3.8021730994646706e-06,
+          "se": 2.4049485664117404e-06
+        },
+        "bound_3_pairing_03|12_over_V_squared": {
+          "value": 9.348804967898157e-05,
+          "se": 8.458469695934603e-05
+        },
+        "pairing_01|23_conditional_probability": {
+          "value": 0.004508312357503282,
+          "se": 0.0023707560996653085
+        },
+        "pairing_02|13_conditional_probability": {
+          "value": 0.0014406798807739222,
+          "se": 0.0010585581713002923
+        },
+        "pairing_03|12_conditional_probability": {
+          "value": 0.024031865919585307,
+          "se": 0.022988890826400352
+        }
+      }
+    }
+  ]
+}
