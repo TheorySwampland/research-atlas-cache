@@ -153,6 +153,19 @@ def check_mirror_face(spins, full_z):
     direct = Fraction(sum(w * (s[0] + s[1]) * (s[3] + s[4]) for s, w in spins),
                       4 * full_z)
     assert numerator / denominator == direct
+    native_v = Fraction(sum(w * (s[0] + s[1])**2 for s, w in spins), 4 * full_z)
+    fourth = Fraction(sum(w * (s[0] + s[1])**2 * (s[3] + s[4])**2 for s, w in spins),
+                      16 * full_z)
+    first = second = Fraction(0)
+    for mask, h in even.items():
+        sites = [u for u in range(3) if mask & (1 << u)]
+        x = Fraction(sum(w * (s[0] + s[1])**2 * prod(s[u] for u in sites)
+                         for s, w in half), 4 * half_z) / h
+        probability = T**mask.bit_count() * h**2 / denominator
+        first += probability * x
+        second += probability * x**2
+    assert first == native_v and second == fourth
+    assert 0 <= second - first**2 <= 2 * direct**2
     for u in range(3):
         value = Fraction(0)
         for mask, h in even.items():
@@ -207,7 +220,7 @@ def check_mirror_face(spins, full_z):
             submask = (submask - 1) & mask
         assert len(set(projected_counts.values())) == 1
         count = sum(1 for u, v in product(range(3), repeat=2)
-                    if (1 << u) ^ (1 << v) in projected_counts)
+                    if ((1 << u) ^ (1 << v)) in projected_counts)
         bundles = Counter((labels[u], labels[v]) for u, v in SEAM if (u, v) in occupied)
         assert count == 3 + sum(n * (n - 1) for n in bundles.values())
         weight = 2**len(set(partition(occupied)))
