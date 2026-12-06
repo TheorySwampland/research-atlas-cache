@@ -1,0 +1,9 @@
+raw/
+__pycache__/
+*.json
+*.csv
+*.tsv
+*.txt
+*.gz
+*.zip
+*.png
