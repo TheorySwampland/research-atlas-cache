@@ -191,7 +191,7 @@ def run(input_path, output_path):
     subprocess.run([str(binary), "--self-test"], check=True)
 
     result = {
-        "input": os.path.relpath(input_path, HERE),
+        "input": os.path.relpath(input_path, HERE.parent / "output"),
         "input_sha256": digest,
         "beta": document["beta"],
         "weight_convention": "exp(beta * fine_energy + t * O), O=sum_B(V_B-beta*E_B)",

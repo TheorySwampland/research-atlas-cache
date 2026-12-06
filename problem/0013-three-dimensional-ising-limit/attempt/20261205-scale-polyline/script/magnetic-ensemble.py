@@ -101,9 +101,9 @@ def write_archive(path, records, meta):
 def comparable(meta):
     # Samples saved before the reorganization name the coupling source under 20261205-periodic-block-flow/.
     source = meta["coupling_source"]
-    for marker in ("raw/lift/", "lift-result.json"):
-        if marker in source:
-            return {**meta, "coupling_source": source[source.index(marker):]}
+    for prefix in ("20261205-periodic-block-flow/", "output/"):
+        if source.startswith(prefix):
+            return {**meta, "coupling_source": source[len(prefix):]}
     return meta
 
 
