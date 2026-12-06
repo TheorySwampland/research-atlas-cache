@@ -60,3 +60,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Closed-rewire Gaussian normalization](work/closed-rewire-gaussian-normalization.md). The signed form matches the buffered free-field Ward response, and yields the leading original Ising Wick coefficient.
 
 [Native planar transfer current](work/flat-shear-transfer-current.md). Exact hopping-current formula and a zero-total-momentum obstruction; only buffered low-transfer-energy matrix elements remain relevant.
+
+[Exact transverse conservation defect](work/flat-shear-conservation-defect.md). Moving the flat cut measures a single native three-site operator; it vanishes identically in two dimensions.
