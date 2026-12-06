@@ -141,7 +141,7 @@ def case(binary, digest, side, kept, burn, replicas, workers):
 
     return {
         "L": side, "boundary": "torus", "replicas": replicas, "kept_per_chain": kept, "burn": burn,
-        "source_digest": digest, "audit_replicas": len(audit), "audit_input": str(audit_source.relative_to(HERE)),
+        "source_digest": digest, "audit_replicas": len(audit), "audit_input": str(audit_source.relative_to(HERE.parent / "output")),
         "root": {
             "eligible_cross_child_plaquettes": per_replica(lambda r: r[:, 6]),
             "dim_Lloc": per_replica(lambda r: r[:, 5]),
@@ -164,7 +164,7 @@ def case(binary, digest, side, kept, burn, replicas, workers):
         "positive_witness_draws": dict(zip(MODELS, map(int, (data[:, :len(MODELS)] > 0).sum(axis=0)))),
         "largest_exact_interface_horizon": int(data[:, 21].max()),
         "nonempty_exact_interface_draws": int(data[:, 22].sum()),
-        "raw": [str(path.relative_to(HERE)) for path in paths],
+        "raw": [str(path.relative_to(HERE.parent / "output")) for path in paths],
     }
 
 

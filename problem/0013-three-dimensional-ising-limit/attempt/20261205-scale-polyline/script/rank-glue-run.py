@@ -221,7 +221,7 @@ def run_case(binary, digest, side, boundary, kept, burn, replicas, workers):
     samples, path = zip(*draws)
     result = _summarize(samples, audit)
     return {"L": side, "boundary": boundary, "replicas": replicas, "kept_per_chain": kept, "burn": burn,
-            "native_audit_source": str(source.relative_to(HERE)), "raw": [str(p.relative_to(HERE)) for p in path],
+            "native_audit_source": str(source.relative_to(HERE.parent / "output")), "raw": [str(p.relative_to(HERE.parent / "output")) for p in path],
             **result}
 
 

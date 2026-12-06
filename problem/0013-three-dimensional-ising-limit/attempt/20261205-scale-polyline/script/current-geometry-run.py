@@ -177,7 +177,7 @@ def baseline(boundary, side, confirm=False):
             raise ValueError(f"wrong independent baseline file {path}")
         matrices.append(pooled_covariance(boundary, c))
         fourth.append(f)
-        paths.append(str(path.relative_to(HERE)))
+        paths.append(str(path.relative_to(HERE.parent / "output")))
         kept.append(meta["kept"])
     return np.array(matrices), np.array(fourth), paths, kept
 

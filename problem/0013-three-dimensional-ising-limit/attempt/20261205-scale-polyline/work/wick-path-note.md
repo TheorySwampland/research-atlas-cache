@@ -50,7 +50,7 @@ B_j=\frac{\lambda_j}{2}\left(Y^2+\frac13\sum_{k=1}^3D_{j,k}^2\right).
 
 ## 复现
 
-周期数据使用现存原格采样，按需用 <code>magnetic-ensemble.py</code> 重建。自由盒采样复现命令如下。
+周期数据使用现存原格采样，按需用 <code>script/magnetic-ensemble.py</code> 重建。自由盒采样复现命令如下。
 
 ~~~sh
 uv run script/wick-path-sample.py

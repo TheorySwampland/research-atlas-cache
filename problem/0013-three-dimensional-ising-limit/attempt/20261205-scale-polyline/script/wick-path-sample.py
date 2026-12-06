@@ -133,7 +133,7 @@ def main():
             else:
                 files = workers.map(lambda pair: replica(binary, *pair), pairs)
             for file in files:
-                print(file.relative_to(HERE), flush=True)
+                print(file.relative_to(HERE.parent / "output"), flush=True)
 
 
 if __name__ == "__main__":

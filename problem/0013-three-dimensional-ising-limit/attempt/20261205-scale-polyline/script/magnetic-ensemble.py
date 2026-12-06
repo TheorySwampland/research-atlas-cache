@@ -98,13 +98,22 @@ def write_archive(path, records, meta):
             np.lib.format.write_array(entry, np.array(json.dumps(meta)))
 
 
+def comparable(meta):
+    # Samples saved before the reorganization name the coupling source under 20261205-periodic-block-flow/.
+    source = meta["coupling_source"]
+    for marker in ("raw/lift/", "lift-result.json"):
+        if marker in source:
+            return {**meta, "coupling_source": source[source.index(marker):]}
+    return meta
+
+
 def run_replica(binary, kind, side, replica):
     meta = settings(kind, side, replica)
     destination = OUTPUT / kind / f"L{side}" / f"replica-{replica:02d}.npz"
     destination.parent.mkdir(parents=True, exist_ok=True)
     if destination.exists():
         with np.load(destination, allow_pickle=False) as saved:
-            if json.loads(saved["metadata"].item()) != json.loads(json.dumps(meta)):
+            if comparable(json.loads(saved["metadata"].item())) != comparable(json.loads(json.dumps(meta))):
                 raise ValueError(f"metadata mismatch in {destination}")
             if saved["block"].shape != (KEPT, side // 2, side // 2, side // 2):
                 raise ValueError(f"block shape mismatch in {destination}")
@@ -165,7 +174,7 @@ def sample(sides):
                 for replica in range(REPLICAS) for kind in KINDS
             ]
             for task in as_completed(pending):
-                print(task.result().relative_to(HERE), flush=True)
+                print(task.result().relative_to(HERE.parent / "output"), flush=True)
 
 
 if __name__ == "__main__":

@@ -105,7 +105,7 @@ def load_raw(side, frozen):
     ess = np.zeros_like(FIELDS)
     for i, replica in enumerate(PATH["HOLDOUT"]):
         carrier, raw_file = HUB["raw_native"]("free",side,replica)
-        if str(raw_file.relative_to(HERE)) != holdout[i].source or not np.array_equal(mark[i],carrier[:,0,:4]):
+        if str(raw_file.relative_to(HERE.parent/"output")) != holdout[i].source or not np.array_equal(mark[i],carrier[:,0,:4]):
             raise ValueError("prefix carrier and root sample do not refer to identical native configurations")
         y = carrier[:,0,4]/sd
         root_y.append(y)
@@ -184,7 +184,7 @@ def make_panel(side,raw,panel):
         variance.append(float(np.mean(np.sum(group[:,:,:4]**2,axis=1))))
         moments.append(np.array([[orbit_moment(group,h,unit) for h in row] for row in FIELDS]))
         original.append(orbit_moment(group,0.,unit))
-        files.append(str(source.relative_to(HERE)))
+        files.append(str(source.relative_to(HERE.parent/"output")))
         counts.append(len(group))
     orbit=np.stack(moments)
     variance=np.array(variance)

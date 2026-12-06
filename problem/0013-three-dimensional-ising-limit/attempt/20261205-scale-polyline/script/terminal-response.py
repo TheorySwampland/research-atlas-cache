@@ -72,7 +72,7 @@ def panel(case):
     samples = []
     for i, draw in zip(path["HOLDOUT"], draws):
         columns, filename = hub["raw_native"](bc, side, i)
-        assert draw.source == str(filename.relative_to(HERE))
+        assert draw.source == str(filename.relative_to(HERE.parent / "output"))
         np.testing.assert_array_equal(draw.marks, columns[:, 0, :4])
         samples.append(columns[:, 0, :])
     if bc == "free":

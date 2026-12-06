@@ -102,7 +102,7 @@ def get_replica(boundary, side, replica):
         raise ArithmeticError(f"cached features or native marks have wrong shape in {source}")
     if not np.isfinite(marks).all() or np.any(np.abs(marks) > 1+1e-12):
         raise ValueError(f"invalid original normalized windows in {source}")
-    return marks.astype(LONG), features, str(source.relative_to(HERE))
+    return marks.astype(LONG), features, str(source.relative_to(HERE.parent / "output"))
 
 
 def ess(weights):

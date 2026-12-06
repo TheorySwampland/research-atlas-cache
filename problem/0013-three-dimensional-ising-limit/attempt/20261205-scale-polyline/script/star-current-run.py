@@ -119,7 +119,7 @@ def replica(boundary, side, k):
         squares, uniform = saved["squares"], saved["uniform"]
         levels = range(squares.shape[1]-1)
         return Replica(marks, squares, uniform, tuple(saved[f"axis{j}"] for j in levels),
-                       tuple(saved[f"face{j}"] for j in levels), str(source.relative_to(HERE)))
+                       tuple(saved[f"face{j}"] for j in levels), str(source.relative_to(HERE.parent / "output")))
 
 
 def _select(sample, j, family):

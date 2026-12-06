@@ -210,7 +210,7 @@ def summarize(samples, boundary, draws):
     thresholds = raw[:, INDEX["root_threshold"]]
     return {
         "L": 8, "boundary": boundary, "draws": asdict(draws),
-        "independent_native_audit": str(path.relative_to(HERE)),
+        "independent_native_audit": str(path.relative_to(HERE.parent / "output")),
         "mean_exact_local_CFTP_proposals": float(raw[:, INDEX["interface_count"]].mean()),
         "largest_CFTP_horizon": int(raw[:, INDEX["past_horizon"]].max()),
         "frozen_root_threshold_quantiles": np.quantile(thresholds, [0, .1, .5, .9, 1]).tolist(),

@@ -279,7 +279,7 @@ def main():
                     group,path = raw_native(boundary,side,i,orbit=boundary=="free",
                                             confirmation=boundary=="free" and side in (8,16))
                     panel.append(native_moments(group/scale,transforms,helpers["pool_moment"]))
-                    sources.append(str(path.relative_to(HERE)))
+                    sources.append(str(path.relative_to(HERE.parent / "output")))
                     lengths.append(len(group))
                 data = {"L": side, "boundary": boundary, **norm, "independent_native_files": sources,
                         "independent_native_kept_each": lengths, "small_octant_side": side//2,

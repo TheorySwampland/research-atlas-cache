@@ -72,7 +72,7 @@ O_j=-\beta_*e_j+\sum_{B:\,|B|=8^j}V_j(s_B).
 
 ## 复现
 
-用 C++20 与 NumPy。以下命令按固定种子重建训练、验证和响应积分，均最多使用两个并发副本。原始链分箱矩、参数表、各读数及精确终点核对在 <code>raw/path/</code> 中。
+用 C++20 与 NumPy。以下命令按固定种子重建训练、验证和响应积分，均最多使用两个并发副本。原始链分箱矩、参数表、各读数及精确终点核对在 <code>output/raw/path/</code> 中。
 
 ~~~sh
 uv run script/path-run.py --side 4 8 16 --refine

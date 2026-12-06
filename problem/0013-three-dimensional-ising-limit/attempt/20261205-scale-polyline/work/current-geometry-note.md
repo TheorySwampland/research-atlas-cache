@@ -48,6 +48,6 @@ uv run script/current-geometry-run.py --side 16 --boundary free --replicas 24 --
 uv run script/current-geometry-run.py --side 32 --boundary free --replicas 16
 ~~~
 
-原始链的几何分箱和按是否连通各取前四个有效源样本的旁路文件在 <code>raw/current-geometry/</code>。快照内路径使用线性站点号，FK 边、奇偶边使用原图正方向建边顺序编号。取样路径和森林的精确算法用于有限图测量。
+原始链的几何分箱和按是否连通各取前四个有效源样本的旁路文件在 <code>output/raw/current-geometry/</code>。快照内路径使用线性站点号，FK 边、奇偶边使用原图正方向建边顺序编号。取样路径和森林的精确算法用于有限图测量。
 
 [驱动程序](../script/current-geometry-run.py) · [C++ 采样器](../script/current-geometry-sampler.cpp) · [数据](../output/current-geometry-result.json)

@@ -65,6 +65,6 @@ OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 uv run script/interior-window-ru
 uv run script/interior-window-run.py --reanalyze
 ~~~
 
-原始链分箱保存在 <code>raw/interior-window/</code>。
+原始链分箱保存在 <code>output/raw/interior-window/</code>。
 
 [程序](../script/interior-window-run.py) · [采样器](../script/interior-window-sampler.cpp) · [结果](../output/interior-window-result.json)

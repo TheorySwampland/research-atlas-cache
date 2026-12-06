@@ -52,6 +52,6 @@ uv run script/anchor-thermal-run.py --diagnose-slabs
 uv run script/anchor-thermal-run.py --summarize
 ~~~
 
-每步最多两个并行链。整链分箱矩和训练轨迹位于 <code>raw/anchor-thermal/</code>。
+每步最多两个并行链。整链分箱矩和训练轨迹位于 <code>output/raw/anchor-thermal/</code>。
 
 [程序](../script/anchor-thermal-run.py) · [采样器](../script/anchor-thermal-sampler.cpp) · [结果](../output/anchor-thermal-result.json)

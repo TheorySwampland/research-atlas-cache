@@ -187,7 +187,7 @@ def main():
         "total_width_four_two_extrema_sweeps": int(data[:, INDEX["width_four_sweeps"]].sum()),
         "total_width_four_rank_queries": int(data[:, INDEX["width_four_queries"]].sum()),
         "total_interface_draws": int(data[:, INDEX["interface_calls"]].sum()),
-        "observed_replica_wall_seconds": list(seconds), "raw": [str(p.relative_to(HERE)) for p in paths],
+        "observed_replica_wall_seconds": list(seconds), "raw": [str(p.relative_to(HERE.parent / "output")) for p in paths],
         "estimates": estimates(rows, old if matched else None, audit),
     }
     PILOT["BASE"]["save"](options.output, report)

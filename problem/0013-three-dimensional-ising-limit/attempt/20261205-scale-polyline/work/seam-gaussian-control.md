@@ -17,4 +17,4 @@
 
 取协方差收敛的子列。高斯各个非空面分量标准化为方差一，任一分档端点的概率为零，允许不同分量完全相等。固定 17 档的任一合并方式都有正的最小高斯母档质量，合并方式数目有限。条件化的分母因此有下界。共同的有界权重、有限层数和条件高斯叶矩使根读数连续。总体差在无界子列上的固定下界足以给出非高斯子列。这份有限格试验量到了该差，尚未给出无界尺度的下界。
 
-在本目录执行 \(\texttt{uv run seam-gaussian-control.py --order 11}\) 即重算四个尺寸。\(\texttt{uv run seam-gaussian-control.py --sides 128 --order 15 --no-errors}\) 核查积分精度。
+在本尝试根目录执行 \(\texttt{uv run script/seam-gaussian-control.py --order 11}\) 即重算四个尺寸。\(\texttt{uv run script/seam-gaussian-control.py --sides 128 --order 15 --no-errors}\) 核查积分精度。

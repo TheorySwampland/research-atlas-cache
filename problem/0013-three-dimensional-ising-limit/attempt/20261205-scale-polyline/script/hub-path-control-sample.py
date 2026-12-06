@@ -61,7 +61,7 @@ def main():
                         "-o",str(binary)],check=True)
     with ThreadPoolExecutor(2) as executor:
         for path in executor.map(lambda i: sample(binary,args.side,i),range(4,8)):
-            print(path.relative_to(HERE),flush=True)
+            print(path.relative_to(HERE.parent / "output"),flush=True)
 
 
 if __name__ == "__main__":

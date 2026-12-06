@@ -205,12 +205,12 @@ def case(binary, digest, side, boundary, kept, burn, replicas, workers):
     rows, names = zip(*draws)
     raw = np.concatenate(rows)
     return {"boundary": boundary, "L": side, "kept_per_chain": kept, "burn": burn, "replicas": replicas,
-            "independent_native_audit": str(source.relative_to(HERE)), "independent_native_audit_replicas": len(audit),
+            "independent_native_audit": str(source.relative_to(HERE.parent / "output")), "independent_native_audit_replicas": len(audit),
             "nonempty_exact_interface_draws": int(raw[:, 46].sum()), "largest_interface_CFTP_horizon": int(raw[:, 45].max()),
             "witness_over_native_V_squared": _normalized(rows, audit), "layer": _layer_report(rows, side),
             "positive_witness_samples": {name: int((raw[:, k] > 0).sum()) for k, name in enumerate(MODELS)},
             "mean_open_edge_fraction": {name: float(raw[:, 5+k].sum()/raw[:, 4].sum()) for k, name in enumerate(MODELS)},
-            "raw": [str(path.relative_to(HERE)) for path in names]}
+            "raw": [str(path.relative_to(HERE.parent / "output")) for path in names]}
 
 
 def main():
