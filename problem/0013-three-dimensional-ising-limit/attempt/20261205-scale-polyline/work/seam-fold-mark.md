@@ -111,3 +111,26 @@ output/raw/seam-fold-cavity/star --verify
 python3 script/seam-fold-mark.py --sides 32 64 128 256 --collect
 python3 script/seam-fold-cavity.py 16 32 64
 ~~~
+
+## 单站加回时整域重权付了多少
+
+固定删点域和归属，记 \(R=\operatorname{Cov}(T,W)/EW\)，\(G=1+2\sum_j t_jm_j+2\sum_{j<k}t_jt_km_jm_k\)。上文的完整插点增益是 \(R+E^W G\)。积分掉星边后，一条旧边若连接两个尚未合并、分别有 \(i,j\) 个端口的簇，其热浴开率变为 \(p r/[p r+2(1-p)]\)，其中 \(p=1-e^{-4\beta}\)、\(r=1+t_it_j\)。该核随其余开边增加，并支配普通旧键核。三条链共用更新随机数：普通链从删点平衡态起步，两条倾斜链分别从同一状态、全开状态起步。用两条倾斜链的旧簇平方和各减普通链读数，就夹住 \(R\) 的条件均值。所有已采报告在第 16 扫末两条倾斜链均已合流，表列第 17 至 32 扫的平均。两域的比值为删点权重下 \(R\) 与 \(E G\) 的外层均值之比。[耦合与精确小图核验](../script/seam-fold-tilt.cpp)
+
+每份原构形均匀选一个半盒内点，以 \(w=[\cosh(\beta h_1)\cosh(\beta h_2)]^{-1}\) 校正其镜像对。记 \(d_\pm\) 为相应域下界链的平方和差加该链的 \(G\)，再按上述 16 扫平均。由 \(T+G\) 单调、条件 Cauchy–Schwarz 及前述逐站鞅，\(H_L\ge16\epsilon(1-\epsilon)N(E[w\sqrt{d_+d_-}]/U^2)^2\)，\(N\) 为内点数。此处保留未另行归一的 \(w\)：给定 \(x\)，原余标签边际相对于删点边际的密度至少为 \(E[w\mid x]\)。右端分子的平方由不同原链的均值乘积估计。每档八条原链，预热 512 步、间隔 6 步，± 为删整链的一倍标准误。
+
+| 边长 | 每链报告 | 同号域重权 / 直接项 | 异号域重权 / 直接项 | 合并支付对 \(H_L\) 的下界估计 |
+| ---: | ---: | ---: | ---: | ---: |
+| 8 | 256 | \(0.404\pm0.013\) | \(0.243\pm0.015\) | \((9.40\pm0.37)\times10^{-4}\) |
+| 16 | 192 | \(0.598\pm0.033\) | \(0.460\pm0.023\) | \((3.05\pm0.21)\times10^{-4}\) |
+| 32 | 96 | \(0.870\pm0.177\) | \(1.011\pm0.197\) | \((5.89\pm0.58)\times10^{-5}\) |
+
+整域重权在 \(32^3\) 已与直接加星同量级，两域在同一站共同支付的下界仍明显衰减。实际合流检验约束了本批的热浴截断误差，有限原链及逐站几何均值的不等式仍限制这项下界的分辨力。[8](../output/seam-fold-tilt-8-8-256.json) · [16](../output/seam-fold-tilt-16-8-192.json) · [32](../output/seam-fold-tilt-32-8-96.json)
+
+~~~sh
+mkdir -p output/raw/seam-fold-tilt
+clang++ -std=c++20 -O3 script/seam-fold-tilt.cpp -o output/raw/seam-fold-tilt/sample
+output/raw/seam-fold-tilt/sample --verify
+python3 script/seam-fold-tilt.py 8 --chains 8 --kept 256
+python3 script/seam-fold-tilt.py 16 --chains 8 --kept 192
+python3 script/seam-fold-tilt.py 32 --chains 8 --kept 96
+~~~
