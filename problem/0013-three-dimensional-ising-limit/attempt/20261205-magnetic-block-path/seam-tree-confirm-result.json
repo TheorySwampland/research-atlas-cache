@@ -1,0 +1,206 @@
+{
+  "beta": 0.221654626,
+  "boundary": "free",
+  "depth": 9,
+  "leaf_count": 512,
+  "rule": "Seventeen equally spaced levels from -4 to +4 surface SD, saturating in the tails. At each of the 511 joins refit one interaction on the two child labels, evaluated on the actually inherited conditional first and second moments. Match the local native zero-field variance. No parent magnetic fourth or finite-field value enters the rule.",
+  "comparison": "Four training chains fit bins, variance and transitions. Four new independent FK chains measure the native response. Each central r is at twice inverse own SD. Paired fit and native differences have independent-group one-chain jackknife SE. The common physical-field native check uses the frozen training SD. Rules were selected in earlier finite 16,32,64 pilots. Size 128 was excluded from selection.",
+  "records": [
+    {
+      "L": 16,
+      "fit": {
+        "D": 0.1309024767292266,
+        "r": 0.8331958780060353,
+        "variance": 0.9999999999756726,
+        "max_moment_error": 9.738567507966422e-09,
+        "capped": 0.0,
+        "max_abs_parameter": 0.24160265246321394,
+        "variance_total_spins": 187039.04077148438
+      },
+      "fit_se": {
+        "D": 0.0041765635320881005,
+        "r": 0.005124942034936595,
+        "variance": 4.4496327618621485e-09,
+        "max_moment_error": 3.155885842931741e-10,
+        "capped": 0.0,
+        "max_abs_parameter": 0.011136603649981766,
+        "variance_total_spins": 1468.013125769095
+      },
+      "native": {
+        "variance_total_spins": 184162.8159790039,
+        "D": 0.115894175218614,
+        "r": 0.8520325711719431,
+        "normalized_source_strength": 2.0
+      },
+      "native_se": {
+        "variance_total_spins": 1223.8372241821612,
+        "D": 0.003147454009645811,
+        "r": 0.0041878266512862476,
+        "normalized_source_strength": 0.0
+      },
+      "fit_minus_native": {
+        "r": [
+          -0.018836693165907747,
+          0.006618377665461788
+        ],
+        "D": [
+          0.01500830151061261,
+          0.0052297370565262385
+        ]
+      },
+      "native_at_frozen_physical_field": {
+        "variance_total_spins": 184162.8159790039,
+        "D": 0.11283255194486386,
+        "r": 0.8536462009097274,
+        "normalized_source_strength": 1.984562752061403
+      }
+    },
+    {
+      "L": 32,
+      "fit": {
+        "D": 0.11886166508494966,
+        "r": 0.8482359130942247,
+        "variance": 1.0000000000018663,
+        "max_moment_error": 9.560719327339484e-09,
+        "capped": 0.0,
+        "max_abs_parameter": 0.1986300305962997,
+        "variance_total_spins": 4929880.439941406
+      },
+      "fit_se": {
+        "D": 0.00423543268007044,
+        "r": 0.005322042446752704,
+        "variance": 4.9971135133706705e-09,
+        "max_moment_error": 4.551032920929712e-08,
+        "capped": 0.0,
+        "max_abs_parameter": 0.013446095023145423,
+        "variance_total_spins": 87983.37673936137
+      },
+      "native": {
+        "variance_total_spins": 4980401.467163086,
+        "D": 0.11327928420238154,
+        "r": 0.8551358706150046,
+        "normalized_source_strength": 1.9999999999999998
+      },
+      "native_se": {
+        "variance_total_spins": 28214.229297674363,
+        "D": 0.0018398465051026487,
+        "r": 0.002337849738051497,
+        "normalized_source_strength": 0.0
+      },
+      "fit_minus_native": {
+        "r": [
+          -0.006899957520779876,
+          0.005812888886151615
+        ],
+        "D": [
+          0.005582380882568128,
+          0.004617783575455556
+        ]
+      },
+      "native_at_frozen_physical_field": {
+        "variance_total_spins": 4980401.467163086,
+        "D": 0.11530267247291204,
+        "r": 0.8540727437579578,
+        "normalized_source_strength": 2.010221800092959
+      }
+    },
+    {
+      "L": 64,
+      "fit": {
+        "D": 0.11241721808834781,
+        "r": 0.8562098024743187,
+        "variance": 1.0000000000743836,
+        "max_moment_error": 9.748705842582694e-09,
+        "capped": 0.0,
+        "max_abs_parameter": 0.19560787327811868,
+        "variance_total_spins": 137655158.55273438
+      },
+      "fit_se": {
+        "D": 0.0027437879678294972,
+        "r": 0.0034659409872842724,
+        "variance": 8.15913491481465e-10,
+        "max_moment_error": 2.0346214101517561e-10,
+        "capped": 0.0,
+        "max_abs_parameter": 0.0160359187741779,
+        "variance_total_spins": 2860444.1497732834
+      },
+      "native": {
+        "variance_total_spins": 142937747.22583008,
+        "D": 0.1039034126525713,
+        "r": 0.8667740764530695,
+        "normalized_source_strength": 2.0
+      },
+      "native_se": {
+        "variance_total_spins": 924558.145836185,
+        "D": 0.0010224154671397852,
+        "r": 0.0012518166672281195,
+        "normalized_source_strength": 0.0
+      },
+      "fit_minus_native": {
+        "r": [
+          -0.010564273978750816,
+          0.003685076918557765
+        ],
+        "D": [
+          0.008513805435776511,
+          0.0029280891038102968
+        ]
+      },
+      "native_at_frozen_physical_field": {
+        "variance_total_spins": 142937747.22583008,
+        "D": 0.1110056012797842,
+        "r": 0.8630278332676825,
+        "normalized_source_strength": 2.0380142519442463
+      }
+    },
+    {
+      "L": 128,
+      "fit": {
+        "D": 0.09961735047827713,
+        "r": 0.8720964034136377,
+        "variance": 1.0000000058638934,
+        "max_moment_error": 9.689977265026073e-09,
+        "capped": 0.0,
+        "max_abs_parameter": 0.20087625326938444,
+        "variance_total_spins": 4210416486.8442383
+      },
+      "fit_se": {
+        "D": 0.004309365350475337,
+        "r": 0.0053209791540156925,
+        "variance": 4.978041989236546e-09,
+        "max_moment_error": 2.922284780708746e-10,
+        "capped": 0.0,
+        "max_abs_parameter": 0.02332656925807577,
+        "variance_total_spins": 133327363.57952428
+      },
+      "native": {
+        "variance_total_spins": 4219123350.111084,
+        "D": 0.11134800034596881,
+        "r": 0.8575414132046063,
+        "normalized_source_strength": 2.0
+      },
+      "native_se": {
+        "variance_total_spins": 79941602.33093253,
+        "D": 0.007261357683524036,
+        "r": 0.009085223222430704,
+        "normalized_source_strength": 1.9229626863835638e-16
+      },
+      "fit_minus_native": {
+        "r": [
+          0.014554990209031393,
+          0.010528727376034755
+        ],
+        "D": [
+          -0.011730649867691678,
+          0.008443811054965108
+        ]
+      },
+      "native_at_frozen_physical_field": {
+        "variance_total_spins": 4219123350.111084,
+        "D": 0.11175133063285814,
+        "r": 0.8573272588703194,
+        "normalized_source_strength": 2.002066865982892
+      }
+    }
+  ]
+}
