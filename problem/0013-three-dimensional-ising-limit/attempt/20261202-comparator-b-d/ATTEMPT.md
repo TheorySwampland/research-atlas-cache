@@ -42,3 +42,7 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Mass-resolved vacuum stress benchmark](work/mass-resolved-stress-norm.md)
 
 [Trace-free signed test of the actual Ward exterior](work/tracefree-ward-precision-test.md)
+
+[Buffered magnetic Ward calibration for finitely many Gaussian masses](work/finite-mass-buffered-ward.md)
+
+[逐层有效作用输运原格 Ward 响应](work/iterated-metric-source-transport.md)
