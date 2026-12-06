@@ -116,7 +116,8 @@ struct Quotient {
     }
     // Query genuine FK bonds between selected child atoms, keeping all other
     // couplings for the next report. Parallel physical bonds form one trial.
-    std::pair<Quotient,std::vector<int>> reveal(std::vector<int> spin,int budget,std::mt19937_64& rng,bool uniform=false) const {
+    std::pair<Quotient,std::vector<int>> reveal(std::vector<int> spin,int budget,std::mt19937_64& rng,bool uniform=false,
+                                                std::vector<int>* contraction_map=nullptr) const {
         std::vector<int> order(edges.size());
         std::iota(order.begin(),order.end(),0);
         const int count=std::min(budget,int(order.size()));
@@ -135,6 +136,10 @@ struct Quotient {
             int root=groups.find(i);
             if(remap[root]<0){remap[root]=int(q.m.size());q.m.push_back(0);sign.push_back(spin[i]);}
             q.m[remap[root]]+=m[i];
+        }
+        if(contraction_map){
+            contraction_map->resize(m.size());
+            for(int i=0;i<int(m.size());i++)(*contraction_map)[i]=remap[groups.find(i)];
         }
         std::vector<Link> rest;
         for(int k=0;k<int(edges.size());k++)if(!queried[k]){
