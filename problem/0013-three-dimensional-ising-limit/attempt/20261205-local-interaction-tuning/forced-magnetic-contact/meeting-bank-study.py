@@ -26,7 +26,9 @@ HEADER = ["block1", "block2", "w1", "w2", "b0", "b1", "V1", "V2", "bridges"]
 
 def source_digest(path):
     # meeting.cpp included ../20261205-critical-quartic-family/ before the reorganization; hash it as it was.
-    data = path.read_bytes().replace(b'"../critical-quartic-family/', b'"../20261205-critical-quartic-family/')
+    data = path.read_bytes()
+    if path.name == "meeting.cpp":
+        data = data.replace(b'#include "../critical-quartic-family/', b'#include "../20261205-critical-quartic-family/', 1)
     return hashlib.sha256(data).hexdigest()
 
 
