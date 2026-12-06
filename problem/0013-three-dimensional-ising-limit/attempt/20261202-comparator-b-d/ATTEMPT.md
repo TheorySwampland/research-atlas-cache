@@ -92,3 +92,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Two-crossing upper budget for genuine deletion records](work/two-crossing-deletion-budget.md)
 
 [Exact checkerboard transport of the original metric score](work/checkerboard-metric-score.md)
+
+[Local checkerboard sweeps with fixed original Ward probes](work/checkerboard-buffered-sweeps.md)
