@@ -132,6 +132,33 @@ public:
 
     using WindowObserver = std::function<void(Forest&,Forest&)>;
     void sweep(std::ostream* out = nullptr,bool audit_only=false,const WindowObserver& windows={}) {
+        run([this](int a,int b){return draw(a,b);},out,audit_only,windows,true);
+    }
+
+    // Replay the x/y/z positive-neighbor open bits from an external native FK sweep.
+    void read_mask(const std::uint8_t* mask, std::ostream& out) {
+        auto open=[&](int a,int b){
+            const int direction=b-a==area_ ? 0 : (b-a==side_ ? 1 : 2);
+            return (mask[a]>>direction)&1u;
+        };
+        run(open,&out,false,{},false);
+    }
+
+    // Check the mask bridge against an ordinary CPU transition on its exact realization.
+    void capture(std::vector<std::uint8_t>& mask, std::ostream& out) {
+        mask.assign(volume_,0);
+        auto open=[&](int a,int b){
+            if(!draw(a,b))return false;
+            const int direction=b-a==area_ ? 0 : (b-a==side_ ? 1 : 2);
+            mask[a]|=std::uint8_t(1u<<direction);
+            return true;
+        };
+        run(open,&out,false,{},true);
+    }
+
+private:
+    template<class Open>
+    void run(Open open,std::ostream* out,bool audit_only,const WindowObserver& windows,bool recolor) {
         const bool measure=out || static_cast<bool>(windows);
         native_.reset();
         for (int x = 0; x < side_; ++x) {
@@ -139,9 +166,9 @@ public:
                 const int start = x * area_ + y * side_;
                 for (int z = 0; z < side_; ++z) {
                     const int a = start + z;
-                    if (internal_step_[x] && draw(a, a + area_)) native_.join(a, a + area_);
-                    if (internal_step_[y] && draw(a, a + side_)) native_.join(a, a + side_);
-                    if (internal_step_[z] && draw(a, a + 1)) native_.join(a, a + 1);
+                    if (internal_step_[x] && open(a, a + area_)) native_.join(a, a + area_);
+                    if (internal_step_[y] && open(a, a + side_)) native_.join(a, a + side_);
+                    if (internal_step_[z] && open(a, a + 1)) native_.join(a, a + 1);
                 }
             }
         }
@@ -160,7 +187,7 @@ public:
                 const auto first = rank_pairs(edited_.front(), edges, jlevel==0 && !leave_first_arm_uncut_ ? 1 : 0);
                 if (jlevel==0) {
                     // The two arms have the same input leaf components at this parent.
-                    join_group(edges, first, first, level, counters, native_open,audit);
+                    join_group(edges, first, first, level, counters, native_open,audit,open);
                 } else {
                     // Each arm's root sees that arm's completed lower-level graph.
                     if(!audit.leaf.empty() && level) for(int j=0;j<2;j++){
@@ -171,11 +198,11 @@ public:
                         std::fill(audit.marked[j].begin(),audit.marked[j].end(),0);
                     }
                     const auto second = rank_pairs(edited_.back(), edges, 1);
-                    join_group(edges, first, second, level, counters, native_open,audit);
+                    join_group(edges, first, second, level, counters, native_open,audit,open);
                 }
             } else {
                 for (const auto& [a, b] : edges)
-                    if (draw(a, b)) native_.join(a, b);
+                    if (open(a, b)) native_.join(a, b);
             }
         }
 
@@ -210,6 +237,7 @@ public:
             for (const auto& forest : edited_) forest.write(*out);
             *out << '\n';
         }
+        if(!recolor)return;
         for (int i = 0; i < volume_; ++i)
             if (native_.is_root(i)) next_color_[i] = static_cast<std::uint8_t>(rng_() >> 63);
         for (int i = 0; i < volume_; ++i) spin_[i] = next_color_[native_.root(i)];
@@ -274,8 +302,9 @@ private:
         return match;
     }
 
+    template<class Open>
     void join_group(const std::vector<Bond>& edges, const Matching& small, const Matching& large, int level,
-                    std::array<Counters, budgets.size()>& counters, std::array<int, 2>& native_open,Audit& audit) {
+                    std::array<Counters, budgets.size()>& counters, std::array<int, 2>& native_open,Audit& audit,Open& open) {
         const std::array choices{&small, &large};
         std::array<std::vector<PairKey>, budgets.size()> selected;
         for (std::size_t arm = 0; arm < budgets.size(); ++arm) {
@@ -305,7 +334,7 @@ private:
         }
         for (std::size_t j = 0; j < edges.size(); ++j) {
             const auto [a, b] = edges[j];
-            if (!draw(a, b)) continue;
+            if (!open(a, b)) continue;
             ++native_open[level];
             native_.join(a, b);
             for (std::size_t arm = 0; arm < budgets.size(); ++arm) {
