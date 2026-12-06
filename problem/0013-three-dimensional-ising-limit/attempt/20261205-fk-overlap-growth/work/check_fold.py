@@ -168,19 +168,37 @@ def free_root_law(sites, u):
 
 
 @cache
-def mirror_point(sites, x):
-    if x not in sites:
-        return Q(0)
+def double_spin_rows(sites, seam):
     labels = sorted(sites) + [i + 4 for i in sorted(sites)]
-    numerator = denominator = Q(0)
+    rows = []
     for signs in product((-1, 1), repeat=len(labels)):
         s = dict(zip(labels, signs))
         aligned = sum(s[i + k] == s[j + k] for k in (0, 4)
                       for i, j in HALF if i in sites and j in sites)
-        weight = 2**aligned * prod(1 / SEAM[i] for i in sites if s[i] == s[i + 4])
-        numerator += weight * s[x] * s[x + 4]
+        weight = 2**aligned * prod(1 / seam[i] for i in sites if s[i] == s[i + 4])
+        rows.append((s, weight))
+    return rows
+
+
+@cache
+def cross_pair(sites, a, b):
+    if a not in sites or b not in sites:
+        return Q(0)
+    rows = double_spin_rows(sites, SEAM)
+    return Q(sum(w * s[a] * s[b+4] for s, w in rows), sum(w for _, w in rows))
+
+
+@cache
+def single_pair(sites, a, b):
+    if a not in sites or b not in sites:
+        return Q(0)
+    numerator = denominator = 0
+    for signs in product((-1, 1), repeat=len(sites)):
+        s = dict(zip(sorted(sites), signs))
+        weight = 2**sum(s[i] == s[j] for i, j in HALF if i in sites and j in sites)
         denominator += weight
-    return numerator / denominator
+        numerator += weight * s[a] * s[b]
+    return Q(numerator, denominator)
 
 
 def check_surviving_root(table):
@@ -188,6 +206,7 @@ def check_surviving_root(table):
     law = remaining_law(table)
     native = {sites: folded_table((Q(1),) * 4, sites) for sites in law}
     residual = {}
+    pairs = {}
     strict_external = False
     for a, b in combinations_with_replacement(sorted(full), 2):
         joint = defaultdict(Counter)
@@ -201,6 +220,7 @@ def check_surviving_root(table):
                 assert b in root
                 joint[root][sites - root] += probability * weight / vacuum_mass
         roots = {root: sum(row.values()) for root, row in joint.items()}
+        pairs[a, b] = roots
         for root, row in joint.items():
             if root not in residual:
                 residual[root] = remaining_law(folded_table(SEAM, full - root))
@@ -211,27 +231,76 @@ def check_surviving_root(table):
         for sites, probability in law.items():
             if a not in sites or b not in sites:
                 continue
-            numerator = denominator = 0
-            for signs in product((-1, 1), repeat=len(sites)):
-                s = dict(zip(sorted(sites), signs))
-                weight = 2**sum(s[i] == s[j] for i, j in HALF if i in sites and j in sites)
-                denominator += weight
-                numerator += weight * s[a] * s[b]
-            mass = probability * Q(numerator, denominator)
+            mass = probability * single_pair(sites, a, b)
             mean += mass
             for x in full - sites:
                 mixed[x] += mass
         assert mean == sum(roots.values())
         for x in full:
-            p = mirror_point(full, x)
+            p = cross_pair(full, x, x)
             loss = Q(0)
             for root, mass in roots.items():
-                delta = p - mirror_point(full - root, x)
+                delta = p - cross_pair(full - root, x, x)
                 assert delta >= 0
                 strict_external |= (x not in root and a != b and delta > 0)
                 loss += mass * delta
             assert mean * p - mixed[x] == loss
     assert strict_external
+    return pairs
+
+
+def check_reflected_cumulant(table, pairs):
+    full = frozenset(range(4))
+    law = remaining_law(table)
+    rows = double_spin_rows(full, SEAM)
+    z = sum(w for _, w in rows)
+    profiles = ((2, 0, 0, 0), (0, 1, 0, 2), (1, 2, 3, 1), (0, 0, 1, 0))
+    for f, g in product(profiles, repeat=2):
+        fourth = d2 = lr = dl = dr = Q(0)
+        for spin, weight in rows:
+            d = sum(f[i] * (spin[i] - spin[i+4]) for i in full)
+            left = sum(g[i] * spin[i] for i in full)
+            right = sum(g[i] * spin[i+4] for i in full)
+            fourth += weight * d*d * left * right / z
+            d2 += weight * d*d / z
+            lr += weight * left * right / z
+            dl += weight * d * left / z
+            dr += weight * d * right / z
+        loss = Q(0)
+        for (a, b), records in pairs.items():
+            factor = f[a] * f[b] * (1 if a == b else 2)
+            for root, mass in records.items():
+                residual_cross = sum(g[i] * g[j] * cross_pair(full - root, i, j)
+                                     for i in full for j in full)
+                loss += factor * mass * (lr - residual_cross)
+        v = {sites: sum(f[i] * g[j] * single_pair(sites, i, j) for i in full for j in full)
+             for sites in law}
+        mean = sum(p * v[sites] for sites, p in law.items())
+        variance = sum(p * (v[sites] - mean)**2 for sites, p in law.items())
+        assert loss > 0 and variance > 0
+        assert -(fourth - d2 * lr - 2 * dl * dr) / 2 == loss + variance
+
+
+def check_symmetric_field(pairs):
+    full = frozenset(range(4))
+    rows = double_spin_rows(full, SEAM)
+    z = sum(w for _, w in rows)
+    for f in ((1, 0, 0, 0), (1, 0, 2, 0), (1, 2, 3, 1)):
+        observed = Counter()
+        for spin, weight in rows:
+            symmetric = tuple(spin[i] + spin[i+4] for i in range(4))
+            difference = sum(f[i] * (spin[i] - spin[i+4]) for i in full)
+            observed[symmetric] += weight * difference**2 / (2*z)
+        predicted = Counter()
+        for (a, b), records in pairs.items():
+            factor = f[a] * f[b] * (1 if a == b else 2)
+            for root, mass in records.items():
+                residual = double_spin_rows(full - root, SEAM)
+                zi = sum(w for _, w in residual)
+                for spin, weight in residual:
+                    symmetric = tuple(spin.get(i, 0) + spin.get(i+4, 0) for i in range(4))
+                    predicted[symmetric] += factor * mass * weight / zi
+        assert predicted == observed
 
 
 def check_one_step(table):
@@ -264,11 +333,7 @@ def seam_strength(steps):
 @cache
 def physical_budget(sites, seam):
     z = variance = cross = Q(0)
-    labels = sorted(sites) + [i + 4 for i in sorted(sites)]
-    for signs in product((-1, 1), repeat=len(labels)):
-        s = dict(zip(labels, signs))
-        aligned = sum(s[i + k] == s[j + k] for k in (0, 4) for i, j in HALF if i in sites and j in sites)
-        weight = 2**aligned * prod(1 / seam[i] for i in sites if s[i] == s[i + 4])
+    for s, weight in double_spin_rows(sites, seam):
         left = sum(s[i] for i in WINDOW if i in sites)
         right = sum(s[i + 4] for i in WINDOW if i in sites)
         z += weight
@@ -370,13 +435,16 @@ def main():
         check_moments(table, rows, k)
     check_fixed_source(table)
     check_ghost(table, rows)
-    check_surviving_root(table)
+    pairs = check_surviving_root(table)
+    check_reflected_cumulant(table, pairs)
+    check_symmetric_field(pairs)
     check_one_step(table)
     steps = ((1, Q(1, 2)), (0, Q(1, 2)), (1, Q(2, 3)), (2, Q(1, 2)))
     check_reveal(steps)
     check_reveal(steps[::-1])
     check_magnetic_cut()
     print("Verified moments through order six, all 40 paired-root covariance identities and conditional laws,"
+          " 16 smoothed reflected cumulants, three complete tilted symmetric-field laws,"
           " two terminal reveal orders, and magnetic survival in every subdomain.")
 
 
