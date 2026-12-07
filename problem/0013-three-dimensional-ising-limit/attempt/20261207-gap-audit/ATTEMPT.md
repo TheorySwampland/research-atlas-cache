@@ -1,6 +1,25 @@
 # 原三维临界 Ising 磁窗的非高斯判据
 
-**目标与状态**　在零场三维最近邻临界 Ising 无限自由态中，固定非零非负光滑体窗 \(F_W\)，目标是证明其归一负四阶 \(d_W=-\kappa_4(F_W)/\langle F_W^2\rangle^2\) 在无界宽度列上有正常数下界。该问题仍开放。现在可以用完全独立的原双源电流刻画首次四端接通所需的样本数，也能沿连续删去真实磁根的整条路径追踪窗方差。一个已具正缺口的宽度，可将缺口传到同宽的每组宏观分离四点。[独立源流](work/independent-pair-collision.md) · [连续删根](work/successive-root-variance.md) · [同宽四点](work/diameter-transfer.md) · [Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+**目标与状态**　在零场三维最近邻临界 Ising 无限自由态中，固定非零非负光滑体窗 \(F_W\)，目标是证明其归一负四阶 \(d_W=-\kappa_4(F_W)/\langle F_W^2\rangle^2\) 在无界宽度列上有正常数下界。该问题仍开放。已得到均匀实场的临界磁化下界，并在同宽二点有统一下界时把体窗四阶传到指定格点的损失降到对数幂。若一个场子极限非高斯，每个固定偶阶 \(2n\ge4\) 上，任意预先选定的 \(2n\) 枚正测试都能检出它。[Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+
+## 均匀实场的临界等温线
+
+写 \(m(h)\) 为精确临界的每站磁化，\(h\) 为均匀无量纲外场。对每个充分小的 \(h>0\)，有
+\[
+             m(h)^3/h\ \ge\ c\,[1+\log B_{\lfloor h^{-1/3}\rfloor}]
+                        \ \ge\ c'\log\log(1/h).
+\]
+自由立方中总磁矩的 Lee–Yang 乘积将原零场四阶上盖变成一个实场下界。按实际零场磁化率首次越过 \(h^2\chi_R^3=b(1+\log B_R)\) 的门槛选二幂宽，同一自由立方的均匀场每站磁化率还至少为 \(c\chi_R\)。该推导适用于所有二点尺度分支。[等温线、压强与选尺证明](work/bulk-critical-isotherm.md)
+
+## 指定四个格点及所有偶阶的正测试
+
+原宽的二点在所需固定倍径内一致至少为 \(\eta h_W\)，其中 \(h_W=\chi_W/W^3\)、\(\eta>0\) 固定时，每组宏观分离四点的 \(-U_4/h_W^2\) 及三种配对各自的接通率都至少为 \(c_\eta d_W/\log^6(C_\eta/d_W)\)。若剩余分支 \(p_*=3/2\) 上 \(d_W\to0\)，每段固定幂次区间内至少 \(3/4\) 的二幂宽（渐近下比例）对全部这些构形同时达到 \(d_W^{1+\epsilon}\)，其中 \(\epsilon>0\) 任意固定。沿违反此界的宽度列，整场趋于高斯白噪声，实际磁化率在随后一段增长倍率的宽度内几乎不变。[全部访问矩、三次换端与精确核验](work/magnetic-port-moment.md)
+
+对每个 \(n\ge2\)，任意非高斯子列极限的带号截断 \(2n\) 点测度与 Lebesgue 测度相互绝对连续。因此一组任意指定的 \(2n\) 枚非零非负光滑测试都给严格带号的混合累积量。在原自由图上，两枚端口各重复 \(k\) 次时另有显式下界 \((-1)^k\kappa_{2k+2}(A,B,C^k,D^k)\ge k![-\kappa_4(A,B,C,D)]^k/\langle AB\rangle^{k-1}\)。[原根分解、消除重合接触项与沿反射方向的解析延拓](work/even-magnetic-port.md)
+
+## 白噪声宽度的四阶上界
+
+令 \(e_R=-tF'(t)/F(t)\)，其中 \(F\) 是同格 Stieltjes 参照传播子，\(t=R^{-2}\)。在 \(p_*=3/2\) 分支，每个充分大的原宽都满足 \(d_R\le C_f e_R^{3/2}\)。若对数尺度分布只含白噪声与 Coulomb 两端，则在每个可移动的 \(\chi_R/R^{3/2}\) 阈值以上，两端占全部宽度的份额分别等于该阈值以上总份额的 \(1/4,3/4\)，误差为 \(o(1)\) 且对阈值一致。[原二点的均方半径与按磁化率分配端点谱](work/white-width-gap.md)
 
 ## 原双源电流的首次接通
 

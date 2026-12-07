@@ -1,0 +1,4 @@
+Six-point deletion identities: 105 (15 fully separated red-pair choices)
+Repeated-port bounds: 15 (through order 12)
+Designated-pair cancellations and special-block bounds: 64 (orders 4, 6, 8)
+Six distinct sites, kappa_6 = 3932197414816260/775111564317490387
