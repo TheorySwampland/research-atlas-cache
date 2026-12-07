@@ -2,8 +2,12 @@
 
 - **目标。** 对精确临界三维最近邻 Ising 自由态，在两个相隔固定宏观距离的磁源下，证明接触已归一化的通量满足平移 Ward 恒等式。
 - **状态。** 部分推进。固定平移接触保持原有归一化。四次、六次体项的带符号总余项是否为 $o(1)$ 仍开放。一般分离两源的已知界为 $o(\chi_R)$，无散度相对平移及单方向双翼检验为 $O(1+\chi_R/R)$。
-- **本次推进。** 取切向、法向均分离的两枚固定正磁窗，在上窗邻域作单位平移。把原剪切的切面逐层移过上窗，得到显式穿源项 $\mathcal H_R$ 和按原两点函数作 Wick 排序的四次漂移。穿源项同固定接触同号，但有严格差额 $\alpha\mathcal C_R-r\mathcal H_R\ge c_\beta\mathcal C_R$，其中 $c_\beta>0$ 可由临界耦合显式给出。该界不需临界指数，在接触有正下界的尺度上是阶一的。[穿源恒等式与紧支估计 (1)–(8)](work/source-crossing-drift.md) · [系数下界的星腔证明](work/star-crossing-bound.md)
-- **精确缺口。** 完整平面上，若原剪切匹配已固定的接触，真实半空间四次漂移 $\mathcal V_R^+$ 必须满足 $-(r\gamma k/4)\mathcal V_R^+=\alpha\mathcal C_R-r\mathcal H_R+o(1)$。因此它必须以负号贡献阶一幅度；其中六点全连通项和 $(3+1)(1+1)$ 分裂项须一起求和。在固定紧支位移上，须由同一漂移与 (7) 中两项显式侧面、对角响应共同补足这个差额。实际带符号幅度尚未确定。[紧支式 (7) 与平面式 (8)](work/source-crossing-drift.md)
+- **已证的局部贡献。** 在上磁端与四次漂移中心重合、或位于其四个横向邻点的五种放置上，真实 Wick 四次漂移的合计满足 $\mathcal V_{5,R}\le-2(1+\tanh(4\beta_c)/4)\varepsilon_\beta\mathcal C_R+O(R^{-1})$，其中 $\varepsilon_\beta>0$。其绝对值有一致上界，故在原接触 $\mathcal C_R\ge c_0>0$ 的尺度上确为负的阶一贡献。这是六点全连通与 $(3+1)(1+1)$ 分裂按原系数相加后的结论。沿平移方向的另两个邻点合计为 $-2\lambda_O\mathcal C_R+o(1)$，系数可用单源临界电流的局部记录表示。[五种重合与两个纵向邻点 (1)–(3)](work/magnetic-source-neighborhood.md)
+- **扣除五种放置后的差额。** 令 $\mathcal V_{\rm rest,R}=\mathcal V_R^+-\mathcal V_{5,R}$。对完整平面，原自旋矩满足 $\alpha\mathcal D_R^{\rm flat}-(r\gamma k/4)\mathcal V_{\rm rest,R}\ge \mathcal C_R/350-O(R^{-1})$。因此，若平面 Ward 余项为 $o(1)$，这五种放置以外仍须有负的阶一总贡献。证明把五种读数与穿源项置于同一条件星腔，用原格红外不等式限制 $\tanh\beta_c$ 和横邻二点，再用有理数逐格验证严格余量。[扣除近邻后的差额](work/source-exterior-deficit.md) · [可重放核验](work/verify_source_exterior.py)
+- **整个最近邻星以外。** 再扣除两个纵向邻点，令 $\mathcal V_{7,R}$ 为上磁端位于漂移中心或其六个最近邻时的合计。采用 Qiu 定理 1.1 给出的三维临界耦合区间，得到 $\alpha\mathcal D_R^{\rm flat}-(r\gamma k/4)(\mathcal V_R^+-\mathcal V_{7,R})\ge(3/1000)\mathcal C_R-o(1)$。因此即使计入七种放置，完整平面若匹配接触，整个近邻星以外也须贡献负的阶一幅度。这里的 $o(1)$ 来自纵向磁腿比值的定性极限。上一条五种放置的界独立于该临界区间。[七种放置后的缺额与外部输入](work/full-source-star.md) · [七点星有理数核验](work/verify_full_source_star.py)
+- **完整余项的精确缺口。** 在原格有源与无源高温图中，记 $\mathcal W_R$ 为锚点有一条轴向奇键和三条横向奇键时的朝向差。整个四次、六次带符号余项精确等于 $(1-r+r\bar\ell_R)\mathcal C_R+r d_0\mathcal W_R+\mathcal L_R^{(q)}$，其中 $0<\ell_-\le\bar\ell_R\le\ell_+<1$，$r\in(0,1)$、$d_0>0$ 均已固定。$\mathcal L_R^{(q)}$ 只含沿平移方向的差分，在完整平面检验为零。完整平面内，两端皆四度的轴向奇键串逐串消去；截去超过随位置对数增长的长串，绝对 Ward 误差可达任意指定的 $O_N(R^{-N})$。余下短串的有向计数须以 $o(1)$ 精度补足磁端份额。紧支位移中的同类型短串留下的权也已求出。[原四次漂移的奇键展开与长串截断](work/quartic-odd-edge.md) · [整个余项、磁端系数与短串的权 (1)–(6)](work/four-odd-bond-balance.md)
+
+此前把切面逐层移过上磁窗，得到显式穿源项 $\mathcal H_R$。若完整平面的剪切匹配原接触，则整个半空间四次漂移须满足 $-(r\gamma k/4)\mathcal V_R^+=\alpha\mathcal C_R-r\mathcal H_R+o(1)$，其中右侧主项至少为 $c_\beta\mathcal C_R$。在固定紧支检验中，切面侧边与对角响应保留其原系数。[穿源恒等式与紧支估计 (1)–(8)](work/source-crossing-drift.md) · [严格差额的星腔证明](work/star-crossing-bound.md)
 
 在此前的切面估计中，将原紧支通量的全部非对角剪切写成折叠两色电流中的桥边和，磁端分布保留原两点函数的权。删去断开后两侧分量均含至少 $d$ 个切面顶点的桥，在全部紧支切片求和后，误差至多 $C R e^{-2\beta_c d}$。取 $d=\lceil(1+\epsilon)\log R/(2\beta_c)\rceil$，任意尺度均达到 $O(R^{-\epsilon})$。两道过键中点的反射还固定了两枚正磁窗之间面元响应的符号；扣掉交叉配对，该区域的四点全连通差在正向权下至少为 $-C\chi_R/R^2$。[双臂配对](work/cut-current-pairing.md) · [原磁源权下的桥边和](work/cut-magnetic-bridge.md) · [紧支推导 (1)–(8)](work/compact-shear-bridge.md)
 
@@ -28,6 +32,8 @@
 [反射三点组与四次分裂项](work/reflected-split.md) 给出点态比较、符号、选尺度及非零接触检验。[完整带符号余项](work/folded-bulk.md) 保留四次的六点全连通项以及六次的八点全连通、\(5|1\)、\(3|3\) 分裂和通量修正。反射后原八点响应与其分裂项可合并为最高六阶的条件累积量。首次估计给出完整读数的 \(O(\chi_R)\) 上界；大块含纵向差的分裂项中，单点腿作二阶位置展开的误差为 \(O(\chi_R/R^3)=o(1)\)。式 (8) 记录原始分拆。
 
 ## 起点与区别
+
+- Ising cache 的双镜随机电流推导在两枚远离插入的磁窗上，给出了中点剪切正响应的定量下界。该下界尚未达到其 Ward 归一化。这里通过单份原电流的星键奇偶，直接计算指定 Ward 得分的四次、六次余项，得到原接触所要求的数值。[双镜电流推导](https://github.com/ACACIA0047/ising-model-cache/blob/b04c71a3abfa2d942ca2bc38f8ca3f8bb04514ef/research/critical-3d-ising-stress-renormalization/work/folded-current-switch.md)
 
 - Ising cache 的最近两项推导分别考察了法向面片的无源转移和切向行电流的横向耦合。本次在原三维耦合下将切向剪切实际移过磁源，并同时比较穿源系数和原通量系数。[法向面片运动](https://github.com/ACACIA0047/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-reconstruction/work/local-face-motion.md) · [横向耦合与漂移](https://github.com/ACACIA0047/ising-model-cache/blob/51699a138d09e91f6fd84085df6762a297e4b123/research/critical-3d-ising-stress-renormalization/work/transverse-fold-drift.md)
 
