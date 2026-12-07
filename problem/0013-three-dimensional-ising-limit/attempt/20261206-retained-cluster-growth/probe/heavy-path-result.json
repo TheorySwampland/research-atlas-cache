@@ -1,0 +1,1680 @@
+{
+  "format": "retained-fk-heavy-path/1",
+  "beta": 0.221654626,
+  "normalization": "Per site pools parents in one host layer. Scaled values also divide by parent width^1.5.",
+  "chain_se": "Delete one complete chain and recompute ratios. Different sizes use independent deletions.",
+  "panels": [
+    {
+      "side": 32,
+      "samples": 128,
+      "levels": [
+        {
+          "width": 16,
+          "minimum_heavy_mass": 5,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.25116392828654577,
+            "retained_hh_score_largest": 0.25116392828654577
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.3939343834123606,
+              "chain_se": 0.007774159006976141
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 10.987854957580566,
+              "chain_se": 0.26353244813686605
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.17168523371219635,
+              "chain_se": 0.004117694502138532
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.41936367375920136,
+              "chain_se": 0.00715989842523668
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 11.697144031524658,
+              "chain_se": 0.2566244167544358
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.18276787549257278,
+              "chain_se": 0.00400975651178806
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.6811739343444347,
+              "chain_se": 0.009908716768164554
+            },
+            "actual_one_internal_per_site": {
+              "mean": 18.99971342086792,
+              "chain_se": 0.40039365874936245
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.29687052220106125,
+              "chain_se": 0.006256150917958788
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.8397659315511715,
+              "chain_se": 0.007121735588879187
+            },
+            "actual_two_internal_per_site": {
+              "mean": 23.423256874084473,
+              "chain_se": 0.48169471926671437
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.3659883886575699,
+              "chain_se": 0.007526479988542412
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 27.89260196685791,
+              "chain_se": 0.5234220894973475
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.43582190573215485,
+              "chain_se": 0.008178470148396054
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.02542929034684077,
+              "chain_se": 0.0009602513003828515
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.43290737016070074,
+              "chain_se": 0.006520860443166897
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 10.531495571136475,
+              "chain_se": 0.3549339367025766
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.16455461829900742,
+              "chain_se": 0.00554584276097776
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.45427400764692083,
+              "chain_se": 0.006366830088984279
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 11.051289558410645,
+              "chain_se": 0.38427357880068186
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.17267639935016632,
+              "chain_se": 0.006004274668760654
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.7099860986814466,
+              "chain_se": 0.005826580262394265
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 17.272090911865234,
+              "chain_se": 0.678366928422099
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.2698764204978943,
+              "chain_se": 0.010599483256595297
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.8557416844057674,
+              "chain_se": 0.005504876379104154
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 20.81794023513794,
+              "chain_se": 0.8352202865367644
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.3252803161740303,
+              "chain_se": 0.013050316977136944
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 24.327364921569824,
+              "chain_se": 1.1315686782589645
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.3801150768995285,
+              "chain_se": 0.01768076059779632
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.02136663748622011,
+              "chain_se": 0.0005265384559617512
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.16497260543907083,
+              "chain_se": 0.004238626839069555
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.042364689445328625,
+              "chain_se": 0.0012862562041008735
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.25679832922912244,
+              "chain_se": 0.0025472364531411093
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.16497260543907083,
+              "chain_se": 0.004238626839069555
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.042364689445328625,
+              "chain_se": 0.0012862562041008735
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.25679832922912244,
+              "chain_se": 0.0025472364531411093
+            }
+          }
+        },
+        {
+          "width": 32,
+          "minimum_heavy_mass": 6,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.25235294164693123,
+            "retained_hh_score_largest": 0.25235294164693123
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.4133645895585609,
+              "chain_se": 0.011209046560656246
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 30.871475219726562,
+              "chain_se": 1.1490236113878063
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.17054241775860243,
+              "chain_se": 0.0063475186512169796
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.4291747939869132,
+              "chain_se": 0.010827203237490996
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 32.05223512649536,
+              "chain_se": 1.1802229031842884
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.17706525632914474,
+              "chain_se": 0.006519872016822537
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.6827976126769002,
+              "chain_se": 0.01776041194952224
+            },
+            "actual_one_internal_per_site": {
+              "mean": 50.993650913238525,
+              "chain_se": 2.3820483758280457
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.28170278404851984,
+              "chain_se": 0.013159082497362598
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.8354875274492093,
+              "chain_se": 0.013585804524724389
+            },
+            "actual_two_internal_per_site": {
+              "mean": 62.397053718566895,
+              "chain_se": 3.0122736903947103
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.3446982797692182,
+              "chain_se": 0.016640618384905707
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 74.68340539932251,
+              "chain_se": 3.121227740521529
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.41257142499972627,
+              "chain_se": 0.017242510163674483
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.0158102044283523,
+              "chain_se": 0.0012226924233214019
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.41080258737199843,
+              "chain_se": 0.013082847228289835
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 29.191757202148438,
+              "chain_se": 0.95927224288451
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.16126319900304997,
+              "chain_se": 0.005299280530841133
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.42739147688174073,
+              "chain_se": 0.0126493323253246
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 30.37056875228882,
+              "chain_se": 1.1670984334914023
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.1677752743221538,
+              "chain_se": 0.00644736887995287
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.676638134779947,
+              "chain_se": 0.007915743322981103
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 48.082112312316895,
+              "chain_se": 2.46138824477573
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.2656186536704099,
+              "chain_se": 0.013597377492295087
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.8284601928004193,
+              "chain_se": 0.006908892716775852
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 58.87063407897949,
+              "chain_se": 3.396614244525349
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.32521737945311135,
+              "chain_se": 0.018763820042021047
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 71.06030511856079,
+              "chain_se": 4.400171692202202
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.3925564345509333,
+              "chain_se": 0.0243077440776661
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.01658888950974231,
+              "chain_se": 0.0027579417379758613
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.16685047878191359,
+              "chain_se": 0.007024236800539004
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.042757161612541984,
+              "chain_se": 0.003004172461145352
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.2562603471364855,
+              "chain_se": 0.01236376109592396
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.16685047878191359,
+              "chain_se": 0.007024236800539004
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.042757161612541984,
+              "chain_se": 0.003004172461145352
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.2562603471364855,
+              "chain_se": 0.01236376109592396
+            }
+          }
+        }
+      ],
+      "chains": [
+        {
+          "side": 32,
+          "replica": 0,
+          "burn": 640,
+          "kept": 32,
+          "seed": 4111835334321548011,
+          "shadow_seed": 11787506435153553964
+        },
+        {
+          "side": 32,
+          "replica": 1,
+          "burn": 640,
+          "kept": 32,
+          "seed": 2043817333587049643,
+          "shadow_seed": 12946783409422513784
+        },
+        {
+          "side": 32,
+          "replica": 2,
+          "burn": 640,
+          "kept": 32,
+          "seed": 3829918676675257935,
+          "shadow_seed": 13198841662449192836
+        },
+        {
+          "side": 32,
+          "replica": 3,
+          "burn": 640,
+          "kept": 32,
+          "seed": 18077564045182851134,
+          "shadow_seed": 5617105445047398141
+        }
+      ]
+    },
+    {
+      "side": 64,
+      "samples": 128,
+      "levels": [
+        {
+          "width": 16,
+          "minimum_heavy_mass": 5,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.41014572715385544,
+            "retained_hh_score_largest": 0.41014572715385544
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.38772043369619885,
+              "chain_se": 0.006024588834269385
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 11.756521582603455,
+              "chain_se": 0.1615578597032145
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.18369564972817898,
+              "chain_se": 0.0025243415578627268
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.4127061718639693,
+              "chain_se": 0.0066930486488307435
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 12.514143168926239,
+              "chain_se": 0.15334548586737673
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.19553348701447248,
+              "chain_se": 0.0023960232166777614
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.670762486343902,
+              "chain_se": 0.00727443310268355
+            },
+            "actual_one_internal_per_site": {
+              "mean": 20.33896839618683,
+              "chain_se": 0.33916777675054155
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.3177963811904192,
+              "chain_se": 0.005299496511727212
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.8302003883256726,
+              "chain_se": 0.005084297703238324
+            },
+            "actual_two_internal_per_site": {
+              "mean": 25.173470199108124,
+              "chain_se": 0.5345711400499535
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.39333547186106443,
+              "chain_se": 0.008352674063280524
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 30.322161436080933,
+              "chain_se": 0.803123569431059
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.47378377243876457,
+              "chain_se": 0.012548805772360297
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.024985738167770444,
+              "chain_se": 0.0009469537153067423
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.4168748375454845,
+              "chain_se": 0.0051440626357885395
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 11.250736653804779,
+              "chain_se": 0.15827772429706796
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.17579276021569967,
+              "chain_se": 0.002473089442141687
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.4376616809751496,
+              "chain_se": 0.005556483500087154
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 11.811737895011902,
+              "chain_se": 0.16734381163103013
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.18455840460956097,
+              "chain_se": 0.0026147470567348457
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.6928131063181503,
+              "chain_se": 0.005959169611285822
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 18.697837114334106,
+              "chain_se": 0.3055227829450068
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.2921537049114704,
+              "chain_se": 0.004773793483515731
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.8450499080501811,
+              "chain_se": 0.004057489404724193
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 22.806447207927704,
+              "chain_se": 0.4300725549591795
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.3563507376238704,
+              "chain_se": 0.00671988367123718
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 26.98828434944153,
+              "chain_se": 0.6232714143838353
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.4216919429600239,
+              "chain_se": 0.009738615849747426
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.020786843429665126,
+              "chain_se": 0.0005187173438758834
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.17533456064715272,
+              "chain_se": 0.002093902172788367
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.045207334794989874,
+              "chain_se": 0.0007941937596104239
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.2578347054233429,
+              "chain_se": 0.002679239016528124
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.17533456064715272,
+              "chain_se": 0.002093902172788367
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.045207334794989874,
+              "chain_se": 0.0007941937596104239
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.2578347054233429,
+              "chain_se": 0.002679239016528124
+            }
+          }
+        },
+        {
+          "width": 32,
+          "minimum_heavy_mass": 6,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.4708207373424684,
+            "retained_hh_score_largest": 0.4708207373424684
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.35652201557843805,
+              "chain_se": 0.011591740794647514
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 37.19405263662338,
+              "chain_se": 1.7808347651931484
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.20547005343098265,
+              "chain_se": 0.00983781514563148
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.36989344254705186,
+              "chain_se": 0.012253988005666976
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 38.589022755622864,
+              "chain_se": 1.842236098036795
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.21317624742080404,
+              "chain_se": 0.010177012792722366
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.610698194778986,
+              "chain_se": 0.012946968702848383
+            },
+            "actual_one_internal_per_site": {
+              "mean": 63.71090650558472,
+              "chain_se": 3.5198441112157672
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.3519563595753209,
+              "chain_se": 0.01944457531062658
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.7710566460794671,
+              "chain_se": 0.011129170924526754
+            },
+            "actual_two_internal_per_site": {
+              "mean": 80.4402539730072,
+              "chain_se": 4.760097859523006
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.4443738208178243,
+              "chain_se": 0.026296074027970965
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 104.32470089197159,
+              "chain_se": 7.4861664503783825
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.5763179956716513,
+              "chain_se": 0.041355617673076404
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.013371426968613839,
+              "chain_se": 0.0007101312153331285
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.3856873919845961,
+              "chain_se": 0.015195611874652272
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 35.83582901954651,
+              "chain_se": 1.3166681791257147
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.19796685710283596,
+              "chain_se": 0.0072736327971276325
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.3957137870893571,
+              "chain_se": 0.01540104973794315
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 36.76742333173752,
+              "chain_se": 1.3228601344791011
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.2031132372236569,
+              "chain_se": 0.0073078388410274964
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.6353597374037279,
+              "chain_se": 0.017782757090586555
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 59.03393107652664,
+              "chain_se": 2.622282976410013
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.3261194764399316,
+              "chain_se": 0.014486203709449688
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.7890478874539355,
+              "chain_se": 0.015426624771678764
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 73.31374001502991,
+              "chain_se": 3.772472501787104
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.40500502124043114,
+              "chain_se": 0.020840163186355013
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 92.91418325901031,
+              "chain_se": 6.42312229979881
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.5132831957098107,
+              "chain_se": 0.035483072926392675
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.010026395104761021,
+              "chain_se": 0.0005999904155438564
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.19789271963140448,
+              "chain_se": 0.0073682055298324965
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.05202279571615877,
+              "chain_se": 0.002250412152172261
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.2628838282330779,
+              "chain_se": 0.00492182935096279
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.19789271963140448,
+              "chain_se": 0.0073682055298324965
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.05202279571615877,
+              "chain_se": 0.002250412152172261
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.2628838282330779,
+              "chain_se": 0.00492182935096279
+            }
+          }
+        },
+        {
+          "width": 64,
+          "minimum_heavy_mass": 9,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.3751850694951273,
+            "retained_hh_score_largest": 0.3751850694951273
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.4061803577766885,
+              "chain_se": 0.01885103126026773
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 92.90040320158005,
+              "chain_se": 9.62262737099631
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.18144610000308603,
+              "chain_se": 0.01879419408397717
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.4183503532681575,
+              "chain_se": 0.01831663325831696
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 95.68388956785202,
+              "chain_se": 10.14844967891286
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.18688259681221098,
+              "chain_se": 0.01982119077912668
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.6472868119398393,
+              "chain_se": 0.021594671582885173
+            },
+            "actual_one_internal_per_site": {
+              "mean": 148.04557794332504,
+              "chain_se": 18.099093675589707
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.2891515194205567,
+              "chain_se": 0.035349792335136146
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.7776479919889433,
+              "chain_se": 0.022323695345597017
+            },
+            "actual_two_internal_per_site": {
+              "mean": 177.8614121079445,
+              "chain_se": 23.44611215651244
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.3473855705233291,
+              "chain_se": 0.04579318780568836
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 228.71712386608124,
+              "chain_se": 31.58418975112118
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.4467131325509399,
+              "chain_se": 0.061687870607658554
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.012169995491469032,
+              "chain_se": 0.0007160343739667671
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.4007414720104069,
+              "chain_se": 0.015547942003598646
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 90.11219185590744,
+              "chain_se": 10.688132312577602
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.17600037471856922,
+              "chain_se": 0.02087525842300313
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.4126511524813178,
+              "chain_se": 0.015011737751512782
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 92.79024612903595,
+              "chain_se": 11.10378764963892
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.18123094947077334,
+              "chain_se": 0.021687085253201014
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.6425702273567726,
+              "chain_se": 0.019409164146744564
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 144.4906895160675,
+              "chain_se": 17.86726940003093
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.28220837796106935,
+              "chain_se": 0.03489701054693541
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.7818860102357903,
+              "chain_se": 0.018726587561627206
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 175.8177455663681,
+              "chain_se": 23.198744958239896
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.3433940343093127,
+              "chain_se": 0.0453100487465623
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 224.8636543750763,
+              "chain_se": 33.9698260435496
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.4391868249513209,
+              "chain_se": 0.06634731649130782
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.011909680470910922,
+              "chain_se": 0.0008139409205037832
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.1751004158136692,
+              "chain_se": 0.019171679169189226
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.04422130719136118,
+              "chain_se": 0.006665717665582642
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.25254827057874435,
+              "chain_se": 0.014499371113027612
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.1751004158136692,
+              "chain_se": 0.019171679169189226
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.04422130719136118,
+              "chain_se": 0.006665717665582642
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.25254827057874435,
+              "chain_se": 0.014499371113027612
+            }
+          }
+        }
+      ],
+      "chains": [
+        {
+          "side": 64,
+          "replica": 0,
+          "burn": 640,
+          "kept": 32,
+          "seed": 2778797769096422575,
+          "shadow_seed": 17860854048903073352
+        },
+        {
+          "side": 64,
+          "replica": 1,
+          "burn": 640,
+          "kept": 32,
+          "seed": 1939153926951747072,
+          "shadow_seed": 15443939111934758110
+        },
+        {
+          "side": 64,
+          "replica": 2,
+          "burn": 640,
+          "kept": 32,
+          "seed": 17570589008434295768,
+          "shadow_seed": 12258014427086850755
+        },
+        {
+          "side": 64,
+          "replica": 3,
+          "burn": 640,
+          "kept": 32,
+          "seed": 7152621634251284791,
+          "shadow_seed": 2678176349393866263
+        }
+      ]
+    },
+    {
+      "side": 128,
+      "samples": 128,
+      "levels": [
+        {
+          "width": 16,
+          "minimum_heavy_mass": 5,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.5980673647538488,
+            "retained_hh_score_largest": 0.5980673647538488
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.37426008921461934,
+              "chain_se": 0.0008652765591730934
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 12.913790553808212,
+              "chain_se": 0.05058863772728588
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.20177797740325332,
+              "chain_se": 0.0007904474644888419
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.3988876717677948,
+              "chain_se": 0.0008388886338024845
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 13.763561747968197,
+              "chain_se": 0.05573502495312139
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.21505565231200308,
+              "chain_se": 0.0008708597648925217
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.6587428413090574,
+              "chain_se": 0.0011616627580062495
+            },
+            "actual_one_internal_per_site": {
+              "mean": 22.729827001690865,
+              "chain_se": 0.09268295209659491
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.35515354690141976,
+              "chain_se": 0.0014481711265092955
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.8224458215737126,
+              "chain_se": 0.0012718647566501231
+            },
+            "actual_two_internal_per_site": {
+              "mean": 28.37837479263544,
+              "chain_se": 0.12166328444667546
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.44341210613492876,
+              "chain_se": 0.001900988819479304
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 34.50485618412495,
+              "chain_se": 0.1917431602122192
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.5391383778769523,
+              "chain_se": 0.002995986878315925
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.02462758255317548,
+              "chain_se": 0.0001598279715467559
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.4100239855495822,
+              "chain_se": 0.0010732939132930975
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 12.150275006890297,
+              "chain_se": 0.04807860885440403
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.1898480469826609,
+              "chain_se": 0.000751228263350063
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.4315974453129623,
+              "chain_se": 0.0009986275641073192
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 12.78956314176321,
+              "chain_se": 0.051260486958944196
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.19983692409005016,
+              "chain_se": 0.0008009451087335031
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.6893593618314029,
+              "chain_se": 0.0010400410412357204
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 20.427843540906906,
+              "chain_se": 0.09047778543059819
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.3191850553266704,
+              "chain_se": 0.0014137153973530967
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.8427080031963401,
+              "chain_se": 0.0008929828117250246
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 24.972036637365818,
+              "chain_se": 0.12128517840067482
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.3901880724588409,
+              "chain_se": 0.001895080912510544
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 29.633083514869213,
+              "chain_se": 0.1402565769902144
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.46301692991983145,
+              "chain_se": 0.0021915090154721
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.02157345976338011,
+              "chain_se": 0.00013729381992471677
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.1898090805974468,
+              "chain_se": 0.0008285569583624233
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.04978289587826787,
+              "chain_se": 0.0002477915603424803
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.26227878941076077,
+              "chain_se": 0.00016392606172557957
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.1898090805974468,
+              "chain_se": 0.0008285569583624233
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.04978289587826787,
+              "chain_se": 0.0002477915603424803
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.26227878941076077,
+              "chain_se": 0.00016392606172557957
+            }
+          }
+        },
+        {
+          "width": 32,
+          "minimum_heavy_mass": 6,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.5945713884274281,
+            "retained_hh_score_largest": 0.5945713884274281
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.33860711056370274,
+              "chain_se": 0.0021808997896581145
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 43.054358437657356,
+              "chain_se": 0.48099781550618287
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.23784397508518565,
+              "chain_se": 0.0026571626334401396
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.3507224208687931,
+              "chain_se": 0.002134882849044801
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 44.59483675658703,
+              "chain_se": 0.46885285457779996
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.24635399591007648,
+              "chain_se": 0.0025900705691455413
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.5866025825805702,
+              "chain_se": 0.0031562583615470765
+            },
+            "actual_one_internal_per_site": {
+              "mean": 74.5873227789998,
+              "chain_se": 0.861090366503211
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.41204063849672345,
+              "chain_se": 0.004756897166944031
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.7495023174093092,
+              "chain_se": 0.003699433401095583
+            },
+            "actual_two_internal_per_site": {
+              "mean": 95.30024744570255,
+              "chain_se": 1.2570959958042989
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.5264644626375955,
+              "chain_se": 0.006944539869028729
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 127.15137129276991,
+              "chain_se": 1.9437665032508855
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.7024187256116102,
+              "chain_se": 0.010737894339780918
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.01211531030509041,
+              "chain_se": 0.0004666653049600008
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.37048903985920323,
+              "chain_se": 0.0007716076975216282
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 41.32075538486242,
+              "chain_se": 0.43124763096790797
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.2282670807530216,
+              "chain_se": 0.0023823290955315747
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.3805548246675589,
+              "chain_se": 0.0009549379687283759
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 42.44339542835951,
+              "chain_se": 0.4401472988903363
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.23446884940605559,
+              "chain_se": 0.00243149327942421
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.6174427887959393,
+              "chain_se": 0.0025039980078560863
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 68.86358217149973,
+              "chain_se": 0.8042551921026616
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.38042114008019134,
+              "chain_se": 0.004442924219845915
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.7726363045007003,
+              "chain_se": 0.0030148853868810594
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 86.17236221581697,
+              "chain_se": 1.078345353676046
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.47603954432552814,
+              "chain_se": 0.005957072750354185
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 111.53030437976122,
+              "chain_se": 1.284235171443786
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.6161237073025692,
+              "chain_se": 0.007094464049735672
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.01006578480835568,
+              "chain_se": 0.00022439712789783809
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.22823745424391007,
+              "chain_se": 0.002049901892198739
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.06040225743229245,
+              "chain_se": 0.0009408670897151632
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.26464656132968645,
+              "chain_se": 0.0021244792989721416
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.22823745424391007,
+              "chain_se": 0.002049901892198739
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.06040225743229245,
+              "chain_se": 0.0009408670897151632
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.26464656132968645,
+              "chain_se": 0.0021244792989721416
+            }
+          }
+        },
+        {
+          "width": 64,
+          "minimum_heavy_mass": 9,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.4023809880222393,
+            "retained_hh_score_largest": 0.4023809880222393
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.32648959362037033,
+              "chain_se": 0.008244521629527468
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 131.1054299324751,
+              "chain_se": 3.8375645055535577
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.2560652928368654,
+              "chain_se": 0.007495243174909292
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.3360737275173747,
+              "chain_se": 0.007975213324558103
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 134.95404262840748,
+              "chain_se": 4.118078349129541
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.26358211450860836,
+              "chain_se": 0.008043121775643635
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.552878368274741,
+              "chain_se": 0.009418997584520916
+            },
+            "actual_one_internal_per_site": {
+              "mean": 222.01429261267185,
+              "chain_se": 8.175720607117535
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.4336216652591247,
+              "chain_se": 0.015968204310776436
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.7070726224713303,
+              "chain_se": 0.009373380428500047
+            },
+            "actual_two_internal_per_site": {
+              "mean": 283.93266423791647,
+              "chain_se": 11.817456899223094
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.5545559848396806,
+              "chain_se": 0.023080970506295106
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 401.56082305312157,
+              "chain_se": 20.103248142181226
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.7842984825256281,
+              "chain_se": 0.039264156527697706
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.009584133897004351,
+              "chain_se": 0.0002975682478129406
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.33839941023695935,
+              "chain_se": 0.006141934291593845
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 126.50104162096977,
+              "chain_se": 3.5349518259509933
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.2470723469159566,
+              "chain_se": 0.006904202785060534
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.34697266672647115,
+              "chain_se": 0.005704290209311146
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 129.70591090619564,
+              "chain_se": 3.8333710073413267
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.25333185723866336,
+              "chain_se": 0.007487052748713529
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.5596022980823344,
+              "chain_se": 0.009352749535367721
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 209.19148042052984,
+              "chain_se": 6.348495756437549
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.40857711019634735,
+              "chain_se": 0.012399405774292088
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.7101294051197969,
+              "chain_se": 0.011211370503126993
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 265.4617789387703,
+              "chain_se": 7.992625972827746
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.5184800369897857,
+              "chain_se": 0.015610597603179191
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 373.8216964751482,
+              "chain_se": 15.564570601232933
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.7301205009280238,
+              "chain_se": 0.030399551955533073
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.008573256489511783,
+              "chain_se": 0.0005562996237812854
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.2472466468890246,
+              "chain_se": 0.006924973842660851
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.0670999145960105,
+              "chain_se": 0.0026441418957013057
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.27138857266738975,
+              "chain_se": 0.0069796558852952655
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.2472466468890246,
+              "chain_se": 0.006924973842660851
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.0670999145960105,
+              "chain_se": 0.0026441418957013057
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.27138857266738975,
+              "chain_se": 0.0069796558852952655
+            }
+          }
+        },
+        {
+          "width": 128,
+          "minimum_heavy_mass": 12,
+          "observed_maximum_score_scaled": {
+            "candidate_hh_score_largest": 0.36404298984971006,
+            "retained_hh_score_largest": 0.36404298984971006
+          },
+          "metrics": {
+            "actual_direct_hh_share_of_full_heavy": {
+              "mean": 0.317740287212087,
+              "chain_se": 0.008322464015365143
+            },
+            "actual_direct_hh_per_site": {
+              "mean": 376.21924732625484,
+              "chain_se": 40.65543860444265
+            },
+            "actual_direct_hh_per_site_scaled": {
+              "mean": 0.2597921689426696,
+              "chain_se": 0.028073961259096444
+            },
+            "actual_zero_internal_share_of_full_heavy": {
+              "mean": 0.3246688094033042,
+              "chain_se": 0.007662127635391512
+            },
+            "actual_zero_internal_per_site": {
+              "mean": 384.42293917387724,
+              "chain_se": 40.53942764838113
+            },
+            "actual_zero_internal_per_site_scaled": {
+              "mean": 0.26545709681007057,
+              "chain_se": 0.027993851753507534
+            },
+            "actual_one_internal_share_of_full_heavy": {
+              "mean": 0.5292067475054388,
+              "chain_se": 0.0066704128346817
+            },
+            "actual_one_internal_per_site": {
+              "mean": 626.6053510978818,
+              "chain_se": 58.31813261498593
+            },
+            "actual_one_internal_per_site_scaled": {
+              "mean": 0.4326922782120016,
+              "chain_se": 0.04027065140448525
+            },
+            "actual_two_internal_share_of_full_heavy": {
+              "mean": 0.669519395786187,
+              "chain_se": 0.005452280762706099
+            },
+            "actual_two_internal_per_site": {
+              "mean": 792.742038987577,
+              "chain_se": 65.12445094097075
+            },
+            "actual_two_internal_per_site_scaled": {
+              "mean": 0.5474153041989903,
+              "chain_se": 0.044970645392003
+            },
+            "actual_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "actual_heavy_per_site": {
+              "mean": 1184.0464129596949,
+              "chain_se": 99.79854960102567
+            },
+            "actual_heavy_per_site_scaled": {
+              "mean": 0.8176242654720776,
+              "chain_se": 0.06891428825729225
+            },
+            "actual_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.00692852219121722,
+              "chain_se": 0.0007176491454322852
+            },
+            "shadow_direct_hh_share_of_full_heavy": {
+              "mean": 0.3480278967943495,
+              "chain_se": 0.012239158195968002
+            },
+            "shadow_direct_hh_per_site": {
+              "mean": 373.8569898828864,
+              "chain_se": 36.952216441401944
+            },
+            "shadow_direct_hh_per_site_scaled": {
+              "mean": 0.2581609499415815,
+              "chain_se": 0.0255167605718636
+            },
+            "shadow_zero_internal_share_of_full_heavy": {
+              "mean": 0.35504410481761906,
+              "chain_se": 0.010994337042610998
+            },
+            "shadow_zero_internal_per_site": {
+              "mean": 381.3939098715782,
+              "chain_se": 36.32552420659989
+            },
+            "shadow_zero_internal_per_site_scaled": {
+              "mean": 0.2633654491928163,
+              "chain_se": 0.02508400829750278
+            },
+            "shadow_one_internal_share_of_full_heavy": {
+              "mean": 0.5713832495772374,
+              "chain_se": 0.01597159762135225
+            },
+            "shadow_one_internal_per_site": {
+              "mean": 613.7887902781367,
+              "chain_se": 53.53526729826312
+            },
+            "shadow_one_internal_per_site_scaled": {
+              "mean": 0.42384200763863095,
+              "chain_se": 0.03696792044847292
+            },
+            "shadow_two_internal_share_of_full_heavy": {
+              "mean": 0.7143539584014598,
+              "chain_se": 0.013230757842683521
+            },
+            "shadow_two_internal_per_site": {
+              "mean": 767.3701535388827,
+              "chain_se": 61.238469075409725
+            },
+            "shadow_two_internal_per_site_scaled": {
+              "mean": 0.5298951555151427,
+              "chain_se": 0.04228724292256338
+            },
+            "shadow_heavy_share_of_full_heavy": {
+              "mean": 1.0,
+              "chain_se": 0.0
+            },
+            "shadow_heavy_per_site": {
+              "mean": 1074.2155825048685,
+              "chain_se": 75.59656498291176
+            },
+            "shadow_heavy_per_site_scaled": {
+              "mean": 0.7417823465287595,
+              "chain_se": 0.05220199583381479
+            },
+            "shadow_via_light_relay_only_share_of_full_heavy": {
+              "mean": 0.007016208023269527,
+              "chain_se": 0.001386945130220574
+            },
+            "candidate_hh_score_total_per_site_scaled": {
+              "mean": 0.2600956793263202,
+              "chain_se": 0.026090687086713762
+            },
+            "candidate_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.07398983235033914,
+              "chain_se": 0.009931109320686006
+            },
+            "candidate_hh_score_largest_share_of_total": {
+              "mean": 0.284471593461229,
+              "chain_se": 0.010940865424248682
+            },
+            "retained_hh_score_total_per_site_scaled": {
+              "mean": 0.2600956793263202,
+              "chain_se": 0.026090687086713762
+            },
+            "retained_hh_score_mean_parent_largest_scaled": {
+              "mean": 0.07398983235033914,
+              "chain_se": 0.009931109320686006
+            },
+            "retained_hh_score_largest_share_of_total": {
+              "mean": 0.284471593461229,
+              "chain_se": 0.010940865424248682
+            }
+          }
+        }
+      ],
+      "chains": [
+        {
+          "side": 128,
+          "replica": 0,
+          "burn": 512,
+          "kept": 32,
+          "seed": 1622262767133418274,
+          "shadow_seed": 312801171898277929
+        },
+        {
+          "side": 128,
+          "replica": 1,
+          "burn": 512,
+          "kept": 32,
+          "seed": 5112482850083228602,
+          "shadow_seed": 8681941391082814526
+        },
+        {
+          "side": 128,
+          "replica": 2,
+          "burn": 512,
+          "kept": 32,
+          "seed": 6735060704156373835,
+          "shadow_seed": 9152457453180066631
+        },
+        {
+          "side": 128,
+          "replica": 3,
+          "burn": 512,
+          "kept": 32,
+          "seed": 18183692235942496255,
+          "shadow_seed": 4433579197549809772
+        }
+      ]
+    }
+  ],
+  "root_size_comparisons": [
+    {
+      "from": 32,
+      "to": 64,
+      "root_gain_per_site_ratio": {
+        "actual_direct_hh": {
+          "mean": 3.009263488069972,
+          "chain_se": 0.33129402439937733
+        },
+        "actual_zero_internal": {
+          "mean": 2.985248585324297,
+          "chain_se": 0.33522912479152056
+        },
+        "actual_one_internal": {
+          "mean": 2.9032158963321204,
+          "chain_se": 0.37991221454594437
+        },
+        "actual_two_internal": {
+          "mean": 2.8504777310506246,
+          "chain_se": 0.39997102986306265
+        },
+        "actual_heavy": {
+          "mean": 3.062489218898902,
+          "chain_se": 0.4420012358462092
+        },
+        "shadow_direct_hh": {
+          "mean": 3.086905362767111,
+          "chain_se": 0.38012625825649843
+        },
+        "shadow_zero_internal": {
+          "mean": 3.055268634771385,
+          "chain_se": 0.38427056494568995
+        },
+        "shadow_one_internal": {
+          "mean": 3.0050819851159956,
+          "chain_se": 0.40295129095616655
+        },
+        "shadow_two_internal": {
+          "mean": 2.9865101390023256,
+          "chain_se": 0.43077250164806224
+        },
+        "shadow_heavy": {
+          "mean": 3.164405978835889,
+          "chain_se": 0.5182446157279758
+        }
+      }
+    },
+    {
+      "from": 64,
+      "to": 128,
+      "root_gain_per_site_ratio": {
+        "actual_direct_hh": {
+          "mean": 4.049705215056118,
+          "chain_se": 0.6001027011836612
+        },
+        "actual_zero_internal": {
+          "mean": 4.017634953074024,
+          "chain_se": 0.5944363789617975
+        },
+        "actual_one_internal": {
+          "mean": 4.2325164979784775,
+          "chain_se": 0.6409577167883374
+        },
+        "actual_two_internal": {
+          "mean": 4.457077168073196,
+          "chain_se": 0.6823911203055052
+        },
+        "actual_heavy": {
+          "mean": 5.176903211029268,
+          "chain_se": 0.8404317306133372
+        },
+        "shadow_direct_hh": {
+          "mean": 4.148794765537352,
+          "chain_se": 0.631684986625114
+        },
+        "shadow_zero_internal": {
+          "mean": 4.110280183341731,
+          "chain_se": 0.6189253210360769
+        },
+        "shadow_one_internal": {
+          "mean": 4.247946994604678,
+          "chain_se": 0.6329459159249476
+        },
+        "shadow_two_internal": {
+          "mean": 4.364577369974375,
+          "chain_se": 0.6630441807515044
+        },
+        "shadow_heavy": {
+          "mean": 4.777186359842125,
+          "chain_se": 0.7746448612810151
+        }
+      }
+    }
+  ]
+}

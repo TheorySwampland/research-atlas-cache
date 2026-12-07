@@ -1,0 +1,5319 @@
+{
+  "format": "retained-fk-heavy-only/1",
+  "beta": 0.221654626,
+  "geodesics": "Use selected heavy-only bundles before seam draws. Measured at the root of each host.",
+  "normalization": "Divide layer totals by number of parents times parent width^4.5.",
+  "chain_se": "Delete one complete chain and recompute all ratios.",
+  "panels": [
+    {
+      "side": 32,
+      "samples": 128,
+      "levels": [
+        {
+          "width": 16,
+          "minimum_heavy_mass": 5,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.8678964088331202,
+              "chain_se": 0.010135884475619144
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 24.207889080047607,
+              "chain_se": 0.7327153303610696
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.37824826687574387,
+              "chain_se": 0.011448677036891713
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.43582190573215485,
+              "chain_se": 0.008178470148396054
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.883360818305913,
+              "chain_se": 0.009426046785958599
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 21.489840984344482,
+              "chain_se": 0.7850015106008807
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.33577876538038254,
+              "chain_se": 0.012265648603138762
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.3801150768995285,
+              "chain_se": 0.01768076059779632
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.16497260543907083,
+              "chain_se": 0.0042386268390695704
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.023358890235946644,
+              "chain_se": 0.000494071055878395
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.06289667647489144,
+              "chain_se": 0.001220479926958322
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.1298920403415245,
+              "chain_se": 0.0031613116118295575
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.14159254000855168,
+              "chain_se": 0.000849476905576683
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.38125527755043553,
+              "chain_se": 0.0034748268099353097
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7873552096472004,
+              "chain_se": 0.001598367115664859
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.012292555107290885,
+                  "chain_se": 0.000724435810073446
+                },
+                "trace_scaled": {
+                  "mean": 0.0017868715302838622,
+                  "chain_se": 9.107841208056624e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004783786918710335,
+                  "chain_se": 0.00022659860737944443
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009705886060521845,
+                  "chain_se": 0.0005485245043430377
+                },
+                "trace_over_direct": {
+                  "mean": 0.1453620923142369,
+                  "chain_se": 0.002153544840437727
+                },
+                "collision_over_direct": {
+                  "mean": 0.38916131568716783,
+                  "chain_se": 0.004683583538837457
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7895743379474581,
+                  "chain_se": 0.0020195928100669998
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01306519815195829,
+                  "chain_se": 0.0008657246504359243
+                },
+                "trace_scaled": {
+                  "mean": 0.0018854162084040067,
+                  "chain_se": 8.91812235438029e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005105252152926027,
+                  "chain_se": 0.00024040380344947547
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.010328612246110676,
+                  "chain_se": 0.0006316480261293341
+                },
+                "trace_over_direct": {
+                  "mean": 0.14430827504299346,
+                  "chain_se": 0.003429175365230278
+                },
+                "collision_over_direct": {
+                  "mean": 0.3907519881097878,
+                  "chain_se": 0.009596974783845785
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7905438651584907,
+                  "chain_se": 0.004635554615787536
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.012432897105299568,
+                  "chain_se": 0.0007658257996469189
+                },
+                "trace_scaled": {
+                  "mean": 0.0018262169375245895,
+                  "chain_se": 7.96117686005895e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0049922138943257754,
+                  "chain_se": 0.00017296525517990015
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009880866389770794,
+                  "chain_se": 0.0005476479523380508
+                },
+                "trace_over_direct": {
+                  "mean": 0.1468858723801517,
+                  "chain_se": 0.0027489600589138932
+                },
+                "collision_over_direct": {
+                  "mean": 0.4015326316983534,
+                  "chain_se": 0.011621703018046093
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7947356361180725,
+                  "chain_se": 0.005110839111676488
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.013552348615488367,
+                  "chain_se": 0.0008943280788733366
+                },
+                "trace_scaled": {
+                  "mean": 0.0019459002617046362,
+                  "chain_se": 9.972314937597862e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005257766949535665,
+                  "chain_se": 0.0003423967891732023
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01070798214744769,
+                  "chain_se": 0.0007010374768561465
+                },
+                "trace_over_direct": {
+                  "mean": 0.14358398805360975,
+                  "chain_se": 0.00219279532299512
+                },
+                "collision_over_direct": {
+                  "mean": 0.38795983624025143,
+                  "chain_se": 0.006181549601806062
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7901200338965617,
+                  "chain_se": 0.0018080261716155992
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.0143094956737042,
+                  "chain_se": 0.0005648806915332617
+                },
+                "trace_scaled": {
+                  "mean": 0.002024753634809929,
+                  "chain_se": 5.389199639634376e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005468829560182366,
+                  "chain_se": 0.000187968652791523
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011302691666237277,
+                  "chain_se": 0.00039609374503203105
+                },
+                "trace_over_direct": {
+                  "mean": 0.14149720444241168,
+                  "chain_se": 0.0020887004641474386
+                },
+                "collision_over_direct": {
+                  "mean": 0.382181852169126,
+                  "chain_se": 0.00927473733058247
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7898735164375942,
+                  "chain_se": 0.004406097748665715
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015187051339424183,
+                  "chain_se": 0.0010712822557047837
+                },
+                "trace_scaled": {
+                  "mean": 0.0020601086362337434,
+                  "chain_se": 0.00011184146434327386
+                },
+                "collision_scaled": {
+                  "mean": 0.005487298311645711,
+                  "chain_se": 0.00027708038357200995
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011834507506905362,
+                  "chain_se": 0.0008013848970748578
+                },
+                "trace_over_direct": {
+                  "mean": 0.13564902035235052,
+                  "chain_se": 0.0025888135975748673
+                },
+                "collision_over_direct": {
+                  "mean": 0.3613142662790104,
+                  "chain_se": 0.009366192769169182
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7792498518908719,
+                  "chain_se": 0.003702610468355047
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015648521557959084,
+                  "chain_se": 0.0015219441107883435
+                },
+                "trace_scaled": {
+                  "mean": 0.0021282954655256568,
+                  "chain_se": 0.0001627430638430451
+                },
+                "collision_scaled": {
+                  "mean": 0.00562333279637336,
+                  "chain_se": 0.00044283051666820617
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012176152744754847,
+                  "chain_se": 0.0011444906924693594
+                },
+                "trace_over_direct": {
+                  "mean": 0.13600616886667943,
+                  "chain_se": 0.0032141191214763287
+                },
+                "collision_over_direct": {
+                  "mean": 0.3593523372508788,
+                  "chain_se": 0.007443251854691841
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7781024360452675,
+                  "chain_se": 0.0035547951548086745
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.013126652716617582,
+                  "chain_se": 0.0006690918062619985
+                },
+                "trace_scaled": {
+                  "mean": 0.0018897181611465313,
+                  "chain_se": 8.065312744398369e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005120453137333064,
+                  "chain_se": 0.0002682301307884429
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.010389788797038634,
+                  "chain_se": 0.0005215152874552505
+                },
+                "trace_over_direct": {
+                  "mean": 0.1439603988878488,
+                  "chain_se": 0.0023861816092352094
+                },
+                "collision_over_direct": {
+                  "mean": 0.3900806433959258,
+                  "chain_se": 0.01105657990393073
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7915032888685904,
+                  "chain_se": 0.003889878417850858
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014225650616008481,
+                  "chain_se": 0.0005184482301687
+                },
+                "trace_scaled": {
+                  "mean": 0.0020013887067812657,
+                  "chain_se": 5.398534930145851e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005347434847715184,
+                  "chain_se": 0.00011973998023639802
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011184535853724349,
+                  "chain_se": 0.00036514129080008343
+                },
+                "trace_over_direct": {
+                  "mean": 0.1406887291699019,
+                  "chain_se": 0.002195661689147437
+                },
+                "collision_over_direct": {
+                  "mean": 0.375900898458562,
+                  "chain_se": 0.007959419179787602
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7862231510970831,
+                  "chain_se": 0.0043305266068613
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.013671392153412487,
+                  "chain_se": 0.0007272692502410484
+                },
+                "trace_scaled": {
+                  "mean": 0.0019325364824350965,
+                  "chain_se": 6.855367706358004e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005185717088084506,
+                  "chain_se": 0.00016171585900536512
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.010759338168620377,
+                  "chain_se": 0.0005165372157898423
+                },
+                "trace_over_direct": {
+                  "mean": 0.14135623210491555,
+                  "chain_se": 0.003032061457428293
+                },
+                "collision_over_direct": {
+                  "mean": 0.37931156021957213,
+                  "chain_se": 0.009289399489687595
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7869965288015501,
+                  "chain_se": 0.004449252215663845
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.011611230511703373,
+                  "chain_se": 0.001053902919820902
+                },
+                "trace_scaled": {
+                  "mean": 0.0016994348166977356,
+                  "chain_se": 0.00010391499981233018
+                },
+                "collision_scaled": {
+                  "mean": 0.004651327016701458,
+                  "chain_se": 0.00030221617485983864
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009243988513059454,
+                  "chain_se": 0.000775881619755761
+                },
+                "trace_over_direct": {
+                  "mean": 0.1463613021018586,
+                  "chain_se": 0.004290244121307534
+                },
+                "collision_over_direct": {
+                  "mean": 0.40058863804428135,
+                  "chain_se": 0.014291431930388591
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7961247951922158,
+                  "chain_se": 0.006062950166393346
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01584961189020433,
+                  "chain_se": 0.0014067253022105103
+                },
+                "trace_scaled": {
+                  "mean": 0.0021782493943995917,
+                  "chain_se": 0.00014914881152327034
+                },
+                "collision_scaled": {
+                  "mean": 0.005873263801357991,
+                  "chain_se": 0.000399298397920716
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012377690247333175,
+                  "chain_se": 0.001044887802744357
+                },
+                "trace_over_direct": {
+                  "mean": 0.13743234910034824,
+                  "chain_se": 0.0027921577161327507
+                },
+                "collision_over_direct": {
+                  "mean": 0.37056199495887304,
+                  "chain_se": 0.008959842023460576
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7809459520572276,
+                  "chain_se": 0.003613206493489481
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 32,
+          "minimum_heavy_mass": 6,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.9037374992460372,
+              "chain_se": 0.016609600661592425
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 67.49419403076172,
+              "chain_se": 3.6848459514476555
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.3728562678896266,
+              "chain_se": 0.02035609031169091
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.41257142499972627,
+              "chain_se": 0.017242510163674483
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.8982673163532748,
+              "chain_se": 0.008167771999714128
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 63.83114957809448,
+              "chain_se": 4.213368334586166
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.35262061498127684,
+              "chain_se": 0.023275791570488664
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.3925564345509333,
+              "chain_se": 0.0243077440776661
+            },
+            "heavy_best_path_scaled": {
+              "mean": 0.329885519453683,
+              "chain_se": 0.01887464564030395
+            },
+            "heavy_best_path_per_site": {
+              "mean": 59.71565768216218,
+              "chain_se": 3.416675820736523
+            },
+            "heavy_best_path_over_shadow_heavy_only": {
+              "mean": 0.9355253364049603,
+              "chain_se": 0.05267581740994971
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.16685047878191364,
+              "chain_se": 0.007024236800539003
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.014398512237167366,
+              "chain_se": 0.0005507394470852277
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.051355076569778016,
+              "chain_se": 0.001984629395206511
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.12571784008751993,
+              "chain_se": 0.005129693695671253
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.08629590003147265,
+              "chain_se": 0.0011530591012497717
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.30779100512443264,
+              "chain_se": 0.0020793933967482876
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7534760523632826,
+              "chain_se": 0.001467842490129136
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.012667326886716684,
+                  "chain_se": 0.001067129306749046
+                },
+                "trace_scaled": {
+                  "mean": 0.0011243641254698963,
+                  "chain_se": 8.744105503492762e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004044317164970757,
+                  "chain_se": 0.00026471548822460533
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009590094801329286,
+                  "chain_se": 0.0007237938907647334
+                },
+                "trace_over_direct": {
+                  "mean": 0.0887609623975944,
+                  "chain_se": 0.0017188422260665853
+                },
+                "collision_over_direct": {
+                  "mean": 0.31927155595958784,
+                  "chain_se": 0.011504881983205682
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7570732868183682,
+                  "chain_se": 0.007758874183398161
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014165763477940319,
+                  "chain_se": 0.003110810481892831
+                },
+                "trace_scaled": {
+                  "mean": 0.001184463537961623,
+                  "chain_se": 0.00018168235594999223
+                },
+                "collision_scaled": {
+                  "mean": 0.004208176311244126,
+                  "chain_se": 0.0007960767131942199
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.010645141503151812,
+                  "chain_se": 0.0023094082752400237
+                },
+                "trace_over_direct": {
+                  "mean": 0.08361452171682328,
+                  "chain_se": 0.008911604106406814
+                },
+                "collision_over_direct": {
+                  "mean": 0.2970666789543199,
+                  "chain_se": 0.01457987790301779
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7514696627350156,
+                  "chain_se": 0.0021159086218446375
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014869345334334106,
+                  "chain_se": 0.006092320583693929
+                },
+                "trace_scaled": {
+                  "mean": 0.0012716402312882202,
+                  "chain_se": 0.00036741454035398664
+                },
+                "collision_scaled": {
+                  "mean": 0.004101783414964604,
+                  "chain_se": 0.001343100307547587
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.010895015417744413,
+                  "chain_se": 0.004300324604244859
+                },
+                "trace_over_direct": {
+                  "mean": 0.0855209293143482,
+                  "chain_se": 0.01553914287858733
+                },
+                "collision_over_direct": {
+                  "mean": 0.2758550106098732,
+                  "chain_se": 0.031667459092764035
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7327165502429515,
+                  "chain_se": 0.01507597947543215
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.013087192714864375,
+                  "chain_se": 0.002508460143958885
+                },
+                "trace_scaled": {
+                  "mean": 0.0010928197014964192,
+                  "chain_se": 0.00013745788463264894
+                },
+                "collision_scaled": {
+                  "mean": 0.004080945758934532,
+                  "chain_se": 0.0005671176130321755
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.00999526020529946,
+                  "chain_se": 0.001927713605644659
+                },
+                "trace_over_direct": {
+                  "mean": 0.08350298840294447,
+                  "chain_se": 0.006503684932537235
+                },
+                "collision_over_direct": {
+                  "mean": 0.3118274367809539,
+                  "chain_se": 0.020880964651527095
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7637436402955149,
+                  "chain_se": 0.0073991654091717695
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01806526886620844,
+                  "chain_se": 0.006121792765886299
+                },
+                "trace_scaled": {
+                  "mean": 0.0014313666705349558,
+                  "chain_se": 0.0003910606314978787
+                },
+                "collision_scaled": {
+                  "mean": 0.005280258004548455,
+                  "chain_se": 0.0017218164620739665
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.013447097600542012,
+                  "chain_se": 0.004508023535529128
+                },
+                "trace_over_direct": {
+                  "mean": 0.07923306766899908,
+                  "chain_se": 0.00622871401357458
+                },
+                "collision_over_direct": {
+                  "mean": 0.292287817228412,
+                  "chain_se": 0.017247986497047205
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7443618857893204,
+                  "chain_se": 0.010433419879145346
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.011937396776430059,
+                  "chain_se": 0.001278458167391854
+                },
+                "trace_scaled": {
+                  "mean": 0.0011066991254043694,
+                  "chain_se": 8.602265158360364e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.003632491320107839,
+                  "chain_se": 0.0002584797513383294
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.008998292499272134,
+                  "chain_se": 0.0009389985362465198
+                },
+                "trace_over_direct": {
+                  "mean": 0.09270858178975044,
+                  "chain_se": 0.003341543286375442
+                },
+                "collision_over_direct": {
+                  "mean": 0.304295097845793,
+                  "chain_se": 0.01728314077820961
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.753790182884674,
+                  "chain_se": 0.0047394107162084115
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014334039326443363,
+                  "chain_se": 0.0020692446485529267
+                },
+                "trace_scaled": {
+                  "mean": 0.0012385742998228875,
+                  "chain_se": 0.0001335252351532745
+                },
+                "collision_scaled": {
+                  "mean": 0.004603970129404468,
+                  "chain_se": 0.0005144349275058872
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01088419724881612,
+                  "chain_se": 0.001502478915299184
+                },
+                "trace_over_direct": {
+                  "mean": 0.08640790440263213,
+                  "chain_se": 0.00421881246227359
+                },
+                "collision_over_direct": {
+                  "mean": 0.32119139794119905,
+                  "chain_se": 0.01856590629647808
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7593251979389374,
+                  "chain_se": 0.007371283819049345
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.013017088349769328,
+                  "chain_se": 0.0027602035487573795
+                },
+                "trace_scaled": {
+                  "mean": 0.0011406495778028488,
+                  "chain_se": 0.00019679199891461718
+                },
+                "collision_scaled": {
+                  "mean": 0.004136422816256849,
+                  "chain_se": 0.0009128494272760586
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009817449162470411,
+                  "chain_se": 0.002077490274129305
+                },
+                "trace_over_direct": {
+                  "mean": 0.0876270904178861,
+                  "chain_se": 0.004805434045088047
+                },
+                "collision_over_direct": {
+                  "mean": 0.3177686672404086,
+                  "chain_se": 0.025598931548875752
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7541970138540531,
+                  "chain_se": 0.012176407421290072
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.009397724188853183,
+                  "chain_se": 0.0008938894990708187
+                },
+                "trace_scaled": {
+                  "mean": 0.0009396287706417165,
+                  "chain_se": 8.133289583654191e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0030847101837656065,
+                  "chain_se": 0.0002266320951035457
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.007185922531250839,
+                  "chain_se": 0.0006114839812313965
+                },
+                "trace_over_direct": {
+                  "mean": 0.09998471457123927,
+                  "chain_se": 0.002217410372972201
+                },
+                "collision_over_direct": {
+                  "mean": 0.32824012726660345,
+                  "chain_se": 0.008772551953916652
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7646449700847996,
+                  "chain_se": 0.007604592807821202
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015864939077244657,
+                  "chain_se": 0.0036395341735459747
+                },
+                "trace_scaled": {
+                  "mean": 0.0013230773176702829,
+                  "chain_se": 0.0002801041102258574
+                },
+                "collision_scaled": {
+                  "mean": 0.005033702414155328,
+                  "chain_se": 0.0008518747993057775
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012094454390310403,
+                  "chain_se": 0.002725481598558866
+                },
+                "trace_over_direct": {
+                  "mean": 0.08339630623403996,
+                  "chain_se": 0.003345013476239214
+                },
+                "collision_over_direct": {
+                  "mean": 0.3172846986456601,
+                  "chain_se": 0.02805127485523953
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7623385335061058,
+                  "chain_se": 0.0065717542785154
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.019486837255898695,
+                  "chain_se": 0.00463672604337405
+                },
+                "trace_scaled": {
+                  "mean": 0.0015595077109194434,
+                  "chain_se": 0.00031272098516690915
+                },
+                "collision_scaled": {
+                  "mean": 0.005658303156203579,
+                  "chain_se": 0.0013569153219362353
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014488584388989477,
+                  "chain_se": 0.00345747011204075
+                },
+                "trace_over_direct": {
+                  "mean": 0.08002877483093764,
+                  "chain_se": 0.0039279421589684445
+                },
+                "collision_over_direct": {
+                  "mean": 0.2903653929008312,
+                  "chain_se": 0.015929259227997775
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7435062036351621,
+                  "chain_se": 0.0058508555010527334
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.009957556527210408,
+                  "chain_se": 0.00178479223094818
+                },
+                "trace_scaled": {
+                  "mean": 0.0009857211681547026,
+                  "chain_se": 0.00011157372918104211
+                },
+                "collision_scaled": {
+                  "mean": 0.0034899958952218763,
+                  "chain_se": 0.0005512853176187288
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.0076763303383435635,
+                  "chain_se": 0.0013412560714698327
+                },
+                "trace_over_direct": {
+                  "mean": 0.09899227440598327,
+                  "chain_se": 0.00795479543769839
+                },
+                "collision_over_direct": {
+                  "mean": 0.3504871788259476,
+                  "chain_se": 0.029280216499185843
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7709050224688078,
+                  "chain_se": 0.013220210422616988
+                }
+              }
+            }
+          ],
+          "best_path_thresholds": [
+            {
+              "name": "half",
+              "probability": 0.5,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.10669257775971894,
+                  "chain_se": 0.007979690872478417
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.10669257775971894,
+                  "chain_se": 0.007979690872478417
+                },
+                "lower_over_integrated": {
+                  "mean": 0.3234230406245489,
+                  "chain_se": 0.005896017605609671
+                }
+              }
+            },
+            {
+              "name": "exp_minus_1",
+              "probability": 0.36787944117144233,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.1620712094067425,
+                  "chain_se": 0.01166861359843524
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.11924533189306447,
+                  "chain_se": 0.008585286099675713
+                },
+                "lower_over_integrated": {
+                  "mean": 0.36147489010898187,
+                  "chain_se": 0.0057175983185368965
+                }
+              }
+            },
+            {
+              "name": "quarter",
+              "probability": 0.25,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.1947371981020958,
+                  "chain_se": 0.014968108159565015
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.0973685990510479,
+                  "chain_se": 0.007484054079782507
+                },
+                "lower_over_integrated": {
+                  "mean": 0.29515875450458734,
+                  "chain_se": 0.006278492198552219
+                }
+              }
+            },
+            {
+              "name": "exp_minus_2",
+              "probability": 0.1353352832366127,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.3351960067204559,
+                  "chain_se": 0.019388544886893733
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.09072769301858888,
+                  "chain_se": 0.005247908427627092
+                },
+                "lower_over_integrated": {
+                  "mean": 0.27502781319059183,
+                  "chain_se": 0.0025700395016311603
+                }
+              }
+            },
+            {
+              "name": "eighth",
+              "probability": 0.125,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.3523725965828584,
+                  "chain_se": 0.01938419960365265
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.0880931491457146,
+                  "chain_se": 0.0048460499009131625
+                },
+                "lower_over_integrated": {
+                  "mean": 0.2670415763977878,
+                  "chain_se": 0.0018667806108257385
+                }
+              }
+            },
+            {
+              "name": "sixteenth",
+              "probability": 0.0625,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.4675704465676572,
+                  "chain_se": 0.022236696443216474
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.05844630582095715,
+                  "chain_se": 0.0027795870554020593
+                },
+                "lower_over_integrated": {
+                  "mean": 0.17717148032974878,
+                  "chain_se": 0.002366845582210009
+                }
+              }
+            },
+            {
+              "name": "thirty_second",
+              "probability": 0.03125,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.5968840966652115,
+                  "chain_se": 0.02669953939809471
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.03730525604157572,
+                  "chain_se": 0.0016687212123809195
+                },
+                "lower_over_integrated": {
+                  "mean": 0.1130854609906983,
+                  "chain_se": 0.002017185685579968
+                }
+              }
+            },
+            {
+              "name": "sixty_fourth",
+              "probability": 0.015625,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.7190980245203195,
+                  "chain_se": 0.028416818469143172
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.022471813266259983,
+                  "chain_se": 0.0008880255771607241
+                },
+                "lower_over_integrated": {
+                  "mean": 0.0681200354094812,
+                  "chain_se": 0.0016012321834480382
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "chains": [
+        {
+          "side": 32,
+          "replica": 0,
+          "burn": 640,
+          "kept": 32,
+          "seed": 4111835334321548011,
+          "shadow_seed": 11787506435153553964
+        },
+        {
+          "side": 32,
+          "replica": 1,
+          "burn": 640,
+          "kept": 32,
+          "seed": 2043817333587049643,
+          "shadow_seed": 12946783409422513784
+        },
+        {
+          "side": 32,
+          "replica": 2,
+          "burn": 640,
+          "kept": 32,
+          "seed": 3829918676675257935,
+          "shadow_seed": 13198841662449192836
+        },
+        {
+          "side": 32,
+          "replica": 3,
+          "burn": 640,
+          "kept": 32,
+          "seed": 18077564045182851134,
+          "shadow_seed": 5617105445047398141
+        }
+      ]
+    },
+    {
+      "side": 64,
+      "samples": 128,
+      "levels": [
+        {
+          "width": 16,
+          "minimum_heavy_mass": 5,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.8680258661472762,
+              "chain_se": 0.0030716126082150795
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 26.32042044401169,
+              "chain_se": 0.7642753470296985
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.41125656943768263,
+              "chain_se": 0.011941802297339038
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.47378377243876457,
+              "chain_se": 0.012548805772360297
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.874624054974427,
+              "chain_se": 0.002472042715664706
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 23.604602694511414,
+              "chain_se": 0.4906539163420983
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.36882191710174084,
+              "chain_se": 0.007666467442845286
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.4216919429600239,
+              "chain_se": 0.009738615849747426
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.1753345606471527,
+              "chain_se": 0.0020939021727883664
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.024435143434051204,
+              "chain_se": 0.0002102941460881641
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.06585600864790236,
+              "chain_se": 0.0006159322268330851
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.1377111168690509,
+              "chain_se": 0.0016156309915829259
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.139362960410441,
+              "chain_se": 0.00048476900574630325
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.37560198288820257,
+              "chain_se": 0.0011724861595804887
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7854191230796986,
+              "chain_se": 0.00027496379085802894
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014403096162284756,
+                  "chain_se": 0.0003430557014516962
+                },
+                "trace_scaled": {
+                  "mean": 0.002008637258480632,
+                  "chain_se": 2.250886745937349e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005378449306141745,
+                  "chain_se": 8.47400182239203e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011283636355897096,
+                  "chain_se": 0.0002464410074176291
+                },
+                "trace_over_direct": {
+                  "mean": 0.1394587133105694,
+                  "chain_se": 0.0018294350607457879
+                },
+                "collision_over_direct": {
+                  "mean": 0.3734231338554477,
+                  "chain_se": 0.0031601794452972504
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7834174144753595,
+                  "chain_se": 0.0016162185572250627
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014561947653528608,
+                  "chain_se": 0.0002835569670191021
+                },
+                "trace_scaled": {
+                  "mean": 0.002034500868335327,
+                  "chain_se": 2.1754949902145883e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005521827136923474,
+                  "chain_se": 5.9271207989972686e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01145212044771298,
+                  "chain_se": 0.00020267037188333886
+                },
+                "trace_over_direct": {
+                  "mean": 0.13971351338035698,
+                  "chain_se": 0.0012567643848455758
+                },
+                "collision_over_direct": {
+                  "mean": 0.3791956452738272,
+                  "chain_se": 0.003679775523478149
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7864415337970216,
+                  "chain_se": 0.0016989160678649877
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014585052691861732,
+                  "chain_se": 0.0005298656528312193
+                },
+                "trace_scaled": {
+                  "mean": 0.0020470187119032476,
+                  "chain_se": 5.847385641344078e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005532632196670925,
+                  "chain_se": 0.000157712038758035
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01148425406976799,
+                  "chain_se": 0.00040569948767318746
+                },
+                "trace_over_direct": {
+                  "mean": 0.14035045022809256,
+                  "chain_se": 0.0013627341171492111
+                },
+                "collision_over_direct": {
+                  "mean": 0.37933577022714915,
+                  "chain_se": 0.004213528897455049
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7873988742033172,
+                  "chain_se": 0.001184441591877522
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014075095615958197,
+                  "chain_se": 0.0006200560124369147
+                },
+                "trace_scaled": {
+                  "mean": 0.001987063846810926,
+                  "chain_se": 7.406902272874593e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005367993319195089,
+                  "chain_se": 0.00022073953504445347
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011081400794404544,
+                  "chain_se": 0.0004852060692787565
+                },
+                "trace_over_direct": {
+                  "mean": 0.14117586842948432,
+                  "chain_se": 0.0011264187568618108
+                },
+                "collision_over_direct": {
+                  "mean": 0.38138236965928063,
+                  "chain_se": 0.002196063060626478
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7873055428369926,
+                  "chain_se": 0.001221211467393656
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014772294855644793,
+                  "chain_se": 0.00014700636497656512
+                },
+                "trace_scaled": {
+                  "mean": 0.002040338025477183,
+                  "chain_se": 1.4334999889296886e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005577432280872263,
+                  "chain_se": 3.2794346068973444e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011623498246179335,
+                  "chain_se": 0.00011180125405623201
+                },
+                "trace_over_direct": {
+                  "mean": 0.13811923234781145,
+                  "chain_se": 0.00044751255330122613
+                },
+                "collision_over_direct": {
+                  "mean": 0.3775603137748779,
+                  "chain_se": 0.0017359736968264525
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7868444517093944,
+                  "chain_se": 0.0005353425360374952
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014314119837953124,
+                  "chain_se": 0.00021776801058579463
+                },
+                "trace_scaled": {
+                  "mean": 0.00200122575700792,
+                  "chain_se": 2.5588533781239857e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0053682425068874535,
+                  "chain_se": 5.909808416978357e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011260187071335631,
+                  "chain_se": 0.0001515853757716979
+                },
+                "trace_over_direct": {
+                  "mean": 0.13980781072558698,
+                  "chain_se": 0.0007149796651705647
+                },
+                "collision_over_direct": {
+                  "mean": 0.3750312675637831,
+                  "chain_se": 0.004846400741493717
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7866489311819123,
+                  "chain_se": 0.0015050509967022667
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014982265122430087,
+                  "chain_se": 0.0002182479530159276
+                },
+                "trace_scaled": {
+                  "mean": 0.00207730417881793,
+                  "chain_se": 2.7141560027605775e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005588913704582607,
+                  "chain_se": 8.311932883710876e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011762749519205744,
+                  "chain_se": 0.0001768612691986869
+                },
+                "trace_over_direct": {
+                  "mean": 0.13865087567486567,
+                  "chain_se": 0.0006391440550189605
+                },
+                "collision_over_direct": {
+                  "mean": 0.37303529599241925,
+                  "chain_se": 0.00256768709362447
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7851115584382247,
+                  "chain_se": 0.0009172738740827204
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014597601283631113,
+                  "chain_se": 0.00035687157861657195
+                },
+                "trace_scaled": {
+                  "mean": 0.0020309872132708152,
+                  "chain_se": 3.3443506771672e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005477971204748055,
+                  "chain_se": 0.0001221808198338861
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011461227230077517,
+                  "chain_se": 0.00027021183297651986
+                },
+                "trace_over_direct": {
+                  "mean": 0.13913157194862175,
+                  "chain_se": 0.0011540697464842988
+                },
+                "collision_over_direct": {
+                  "mean": 0.37526516160505957,
+                  "chain_se": 0.0017269164466141803
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7851445595331789,
+                  "chain_se": 0.0010864116004248097
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014771258273450215,
+                  "chain_se": 0.00020388265295240678
+                },
+                "trace_scaled": {
+                  "mean": 0.0020472409301926335,
+                  "chain_se": 2.305646048336553e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005483793349297666,
+                  "chain_se": 6.434481798259044e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011574599055279123,
+                  "chain_se": 0.00015041993755186646
+                },
+                "trace_over_direct": {
+                  "mean": 0.13859624497070328,
+                  "chain_se": 0.0006152907242828342
+                },
+                "collision_over_direct": {
+                  "mean": 0.3712475435592517,
+                  "chain_se": 0.0009933686147979843
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7835892407408006,
+                  "chain_se": 0.001032027520457034
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015334906804749585,
+                  "chain_se": 0.0005812067882992643
+                },
+                "trace_scaled": {
+                  "mean": 0.0021141945325357805,
+                  "chain_se": 6.242414994307084e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005647373883589175,
+                  "chain_se": 0.00017293518696827207
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011994678418439073,
+                  "chain_se": 0.0004497860921086037
+                },
+                "trace_over_direct": {
+                  "mean": 0.13786810441397426,
+                  "chain_se": 0.001232296119563438
+                },
+                "collision_over_direct": {
+                  "mean": 0.3682692014691637,
+                  "chain_se": 0.0031383569805869985
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7821813703311217,
+                  "chain_se": 0.000575705849395387
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014518869215600019,
+                  "chain_se": 0.00027116970108798214
+                },
+                "trace_scaled": {
+                  "mean": 0.0020365241767511784,
+                  "chain_se": 2.5805812192530784e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005512647040717208,
+                  "chain_se": 6.62613788415262e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011424015856750675,
+                  "chain_se": 0.00019592649175695926
+                },
+                "trace_over_direct": {
+                  "mean": 0.14026740970729348,
+                  "chain_se": 0.0008470398438755128
+                },
+                "collision_over_direct": {
+                  "mean": 0.37968845637055954,
+                  "chain_se": 0.0033309419734429413
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7868392288068804,
+                  "chain_se": 0.0014337041710138219
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014418053130060454,
+                  "chain_se": 0.00023705594451903467
+                },
+                "trace_scaled": {
+                  "mean": 0.0020101079344676314,
+                  "chain_se": 1.9215270104243898e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0053987327182767044,
+                  "chain_se": 5.8445002410662226e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011308749804001202,
+                  "chain_se": 0.000172772533135215
+                },
+                "trace_over_direct": {
+                  "mean": 0.13941604433935134,
+                  "chain_se": 0.001037081600702245
+                },
+                "collision_over_direct": {
+                  "mean": 0.37444255958668865,
+                  "chain_se": 0.002934875024441016
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7843465204343983,
+                  "chain_se": 0.0010900294781259914
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 32,
+          "minimum_heavy_mass": 6,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.9083467213538561,
+              "chain_se": 0.007985804727992783
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 94.76300001144409,
+              "chain_se": 6.766656855802308
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.5234965618255703,
+              "chain_se": 0.03738085116172068
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.5763179956716513,
+              "chain_se": 0.041355617673076404
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.9101526146225677,
+              "chain_se": 0.008535628983384048
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 84.56608682870865,
+              "chain_se": 5.2116286235021345
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.4671660426171114,
+              "chain_se": 0.028790452661752126
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.5132831957098107,
+              "chain_se": 0.035483072926392675
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.19789271963140448,
+              "chain_se": 0.007368205529832503
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.01641477479319703,
+              "chain_se": 0.0004910126090390829
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.0587633265837936,
+              "chain_se": 0.0019044905937559307
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.14867141155748953,
+              "chain_se": 0.005512598240060081
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.0829478458013576,
+              "chain_se": 0.0006217898138638363
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.29694536864845933,
+              "chain_se": 0.0018429940313589995
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7512727695814445,
+              "chain_se": 0.0006783785621794112
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01753313050841047,
+                  "chain_se": 0.0018549448903868227
+                },
+                "trace_scaled": {
+                  "mean": 0.0014633099872453648,
+                  "chain_se": 0.0001348752824236756
+                },
+                "collision_scaled": {
+                  "mean": 0.00529084793555059,
+                  "chain_se": 0.00047528669659644416
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.013247867088771731,
+                  "chain_se": 0.001411849946376573
+                },
+                "trace_over_direct": {
+                  "mean": 0.08345970997839941,
+                  "chain_se": 0.0012710860922348123
+                },
+                "collision_over_direct": {
+                  "mean": 0.30176287874048624,
+                  "chain_se": 0.008465849634287372
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7555905137657453,
+                  "chain_se": 0.003665728428630361
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.016091409164197462,
+                  "chain_se": 0.0014063858785201362
+                },
+                "trace_scaled": {
+                  "mean": 0.0013430472872047712,
+                  "chain_se": 8.131115058834584e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004799927412728798,
+                  "chain_se": 0.0003335263468967787
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012086829451109667,
+                  "chain_se": 0.0010084068505761723
+                },
+                "trace_over_direct": {
+                  "mean": 0.08346362170648053,
+                  "chain_se": 0.0028751707358987
+                },
+                "collision_over_direct": {
+                  "mean": 0.2982913033749948,
+                  "chain_se": 0.005609782710322699
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7511355486505324,
+                  "chain_se": 0.0032885934550708233
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.017944392299651682,
+                  "chain_se": 0.0016060110615428414
+                },
+                "trace_scaled": {
+                  "mean": 0.0014203020174116143,
+                  "chain_se": 7.633515039251397e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.00534956774358631,
+                  "chain_se": 0.00041528946716578295
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.013405773426062159,
+                  "chain_se": 0.0011609490503368236
+                },
+                "trace_over_direct": {
+                  "mean": 0.07915018762932327,
+                  "chain_se": 0.0029125949646655993
+                },
+                "collision_over_direct": {
+                  "mean": 0.2981191925730553,
+                  "chain_se": 0.003938388013135098
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7470731358410156,
+                  "chain_se": 0.0028658203960168186
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.016463142957168962,
+                  "chain_se": 0.001059098520558242
+                },
+                "trace_scaled": {
+                  "mean": 0.0013699658732068314,
+                  "chain_se": 8.093814031187622e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.00493229912968599,
+                  "chain_se": 0.000153781959916358
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01237629180930144,
+                  "chain_se": 0.0007428522353807617
+                },
+                "trace_over_direct": {
+                  "mean": 0.0832141151158669,
+                  "chain_se": 0.0006749532148859058
+                },
+                "collision_over_direct": {
+                  "mean": 0.29959644659091017,
+                  "chain_se": 0.01014121126183044
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7517575375188077,
+                  "chain_se": 0.0033027250933563095
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01683270647663975,
+                  "chain_se": 0.002423730835583325
+                },
+                "trace_scaled": {
+                  "mean": 0.0014015478863431653,
+                  "chain_se": 0.0001522650697310628
+                },
+                "collision_scaled": {
+                  "mean": 0.004986419642895708,
+                  "chain_se": 0.0006792649844439265
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012720696454856828,
+                  "chain_se": 0.001883658759873051
+                },
+                "trace_over_direct": {
+                  "mean": 0.08326337112146631,
+                  "chain_se": 0.0030941168571404403
+                },
+                "collision_over_direct": {
+                  "mean": 0.29623398054352146,
+                  "chain_se": 0.0038535718630525184
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7557130799203606,
+                  "chain_se": 0.0038658727358823874
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01781213974498515,
+                  "chain_se": 0.0013814929752371875
+                },
+                "trace_scaled": {
+                  "mean": 0.001463546365027295,
+                  "chain_se": 8.831451312336804e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005043721469916244,
+                  "chain_se": 0.0002987115365391967
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.013294619043664411,
+                  "chain_se": 0.0010009767600508003
+                },
+                "trace_over_direct": {
+                  "mean": 0.08216566824540794,
+                  "chain_se": 0.001809575700978745
+                },
+                "collision_over_direct": {
+                  "mean": 0.2831620199553094,
+                  "chain_se": 0.005886162774221864
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7463796733015972,
+                  "chain_se": 0.002201347713198737
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.016223343129916773,
+                  "chain_se": 0.0018788629728563864
+                },
+                "trace_scaled": {
+                  "mean": 0.0013531509765520062,
+                  "chain_se": 0.00012110239001156778
+                },
+                "collision_scaled": {
+                  "mean": 0.004746762443780076,
+                  "chain_se": 0.00043338754007585137
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01219480182120483,
+                  "chain_se": 0.0013521010145725314
+                },
+                "trace_over_direct": {
+                  "mean": 0.0834076531400435,
+                  "chain_se": 0.002410918903770523
+                },
+                "collision_over_direct": {
+                  "mean": 0.2925884267976046,
+                  "chain_se": 0.008420026306936145
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7516824198039008,
+                  "chain_se": 0.004422300890854374
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.017244750795525447,
+                  "chain_se": 0.001138745049360841
+                },
+                "trace_scaled": {
+                  "mean": 0.001426237920633515,
+                  "chain_se": 9.1434508003352e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005080380480018955,
+                  "chain_se": 0.00023883715682128314
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.013037846194346192,
+                  "chain_se": 0.0008801835583268541
+                },
+                "trace_over_direct": {
+                  "mean": 0.08270562663066061,
+                  "chain_se": 0.0008756845138171678
+                },
+                "collision_over_direct": {
+                  "mean": 0.29460445907616006,
+                  "chain_se": 0.006865540204315489
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7560472371528365,
+                  "chain_se": 0.0035343430377129566
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.017075678450252596,
+                  "chain_se": 0.0012586924059540718
+                },
+                "trace_scaled": {
+                  "mean": 0.001405100961691365,
+                  "chain_se": 7.161036625469651e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005034831727216739,
+                  "chain_se": 0.00030512228797788656
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012768449095160495,
+                  "chain_se": 0.0009208827964923822
+                },
+                "trace_over_direct": {
+                  "mean": 0.08228668429104671,
+                  "chain_se": 0.0020718831825879275
+                },
+                "collision_over_direct": {
+                  "mean": 0.2948539785335592,
+                  "chain_se": 0.008269045483112124
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7477564731825701,
+                  "chain_se": 0.0028923747588860205
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014460455841731284,
+                  "chain_se": 0.0009127978642772831
+                },
+                "trace_scaled": {
+                  "mean": 0.0012332489505317511,
+                  "chain_se": 6.427886415486255e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004380419837538688,
+                  "chain_se": 0.00028771343238076334
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.010856460978526192,
+                  "chain_se": 0.0006926772434102256
+                },
+                "trace_over_direct": {
+                  "mean": 0.08528423751156795,
+                  "chain_se": 0.0013505417609194037
+                },
+                "collision_over_direct": {
+                  "mean": 0.30292404924727745,
+                  "chain_se": 0.0049894587958380305
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7507689313082123,
+                  "chain_se": 0.0021200730031708534
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015187928738575926,
+                  "chain_se": 0.0015792551726619439
+                },
+                "trace_scaled": {
+                  "mean": 0.0012803579950904874,
+                  "chain_se": 9.85128699659419e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004557136287078315,
+                  "chain_se": 0.0004449422153009487
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011443630060914967,
+                  "chain_se": 0.001222340959194067
+                },
+                "trace_over_direct": {
+                  "mean": 0.08430102729139737,
+                  "chain_se": 0.002310671821707119
+                },
+                "collision_over_direct": {
+                  "mean": 0.30004988603242605,
+                  "chain_se": 0.00337191454435422
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7534687749652929,
+                  "chain_se": 0.0035984797188324943
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01502364152434896,
+                  "chain_se": 0.002222944751182703
+                },
+                "trace_scaled": {
+                  "mean": 0.0012549585722588634,
+                  "chain_se": 0.00012241765285944247
+                },
+                "collision_scaled": {
+                  "mean": 0.004561012473797194,
+                  "chain_se": 0.000527404275448877
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01123814613357062,
+                  "chain_se": 0.001588812468261592
+                },
+                "trace_over_direct": {
+                  "mean": 0.08353224950322063,
+                  "chain_se": 0.0046480364806029
+                },
+                "collision_over_direct": {
+                  "mean": 0.303589011119915,
+                  "chain_se": 0.010920592289130419
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7480307697276223,
+                  "chain_se": 0.005687831152313925
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 64,
+          "minimum_heavy_mass": 9,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.8918281530824244,
+              "chain_se": 0.02171485986329146
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 203.9763701558113,
+              "chain_se": 25.58837488620069
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.39839134796056896,
+              "chain_se": 0.04997729469961072
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.4467131325509399,
+              "chain_se": 0.061687870607658554
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.8817278460523406,
+              "chain_se": 0.024433974247152514
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 198.268545627594,
+              "chain_se": 30.17841551576472
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.3872432531788945,
+              "chain_se": 0.05894221780422797
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.4391868249513209,
+              "chain_se": 0.06634731649130782
+            },
+            "heavy_best_path_scaled": {
+              "mean": 0.3496852036467783,
+              "chain_se": 0.049172320233105624
+            },
+            "heavy_best_path_per_site": {
+              "mean": 179.0388242671505,
+              "chain_se": 25.17622795935008
+            },
+            "heavy_best_path_over_shadow_heavy_only": {
+              "mean": 0.9030117394588524,
+              "chain_se": 0.051958069803795796
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.17510041581366925,
+              "chain_se": 0.019171679169189222
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.009197567126142335,
+              "chain_se": 0.0008536736147889572
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.044295709880771736,
+              "chain_se": 0.004437453397204803
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.12711194676307433,
+              "chain_se": 0.014073762399441301
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.05252738597679746,
+              "chain_se": 0.0011917111076356424
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.2529731849860849,
+              "chain_se": 0.003022177075854239
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7259374352276742,
+              "chain_se": 0.003509760613666187
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014199833968557011,
+                  "chain_se": 0.0021714482913959
+                },
+                "trace_scaled": {
+                  "mean": 0.0007161196250192955,
+                  "chain_se": 7.895187233233085e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.003439396068086016,
+                  "chain_se": 0.0004022306019383339
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.010137723360242747,
+                  "chain_se": 0.001528079379077087
+                },
+                "trace_over_direct": {
+                  "mean": 0.05043154917198427,
+                  "chain_se": 0.002702582213230676
+                },
+                "collision_over_direct": {
+                  "mean": 0.24221382276031836,
+                  "chain_se": 0.009205017084667056
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7139325278514467,
+                  "chain_se": 0.008417906670585125
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.012785643477643023,
+                  "chain_se": 0.0032320028770403174
+                },
+                "trace_scaled": {
+                  "mean": 0.0007373248501803512,
+                  "chain_se": 0.00015074557259577785
+                },
+                "collision_scaled": {
+                  "mean": 0.0031482738574093484,
+                  "chain_se": 0.000631412330888169
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009323067792665621,
+                  "chain_se": 0.0023147111537545535
+                },
+                "trace_over_direct": {
+                  "mean": 0.0576681847471844,
+                  "chain_se": 0.003497226633089258
+                },
+                "collision_over_direct": {
+                  "mean": 0.24623507318301344,
+                  "chain_se": 0.015417832005911491
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7291825248348226,
+                  "chain_se": 0.006188150013438663
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01784592135779778,
+                  "chain_se": 0.003675114610797173
+                },
+                "trace_scaled": {
+                  "mean": 0.0009094638975312075,
+                  "chain_se": 9.852192155493279e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0043925915612883296,
+                  "chain_se": 0.0010231430794266172
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012969356780941056,
+                  "chain_se": 0.002562617806265748
+                },
+                "trace_over_direct": {
+                  "mean": 0.050962002986403215,
+                  "chain_se": 0.007752363546031032
+                },
+                "collision_over_direct": {
+                  "mean": 0.24613980265966964,
+                  "chain_se": 0.008746995930842777
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7267406664478039,
+                  "chain_se": 0.013798481618202095
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01662175635375472,
+                  "chain_se": 0.005424646186319641
+                },
+                "trace_scaled": {
+                  "mean": 0.0008482526475675218,
+                  "chain_se": 0.00022341484400013634
+                },
+                "collision_scaled": {
+                  "mean": 0.004331386533197374,
+                  "chain_se": 0.0013029201876102107
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012189440851842554,
+                  "chain_se": 0.003920716186694382
+                },
+                "trace_over_direct": {
+                  "mean": 0.05103267245136272,
+                  "chain_se": 0.005357796423470096
+                },
+                "collision_over_direct": {
+                  "mean": 0.26058537022286143,
+                  "chain_se": 0.02304505589803165
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7333425296592714,
+                  "chain_se": 0.004126615827600421
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.011188162602878438,
+                  "chain_se": 0.0015529513872431584
+                },
+                "trace_scaled": {
+                  "mean": 0.0006042425717793061,
+                  "chain_se": 3.8204610508081964e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0031897182017057942,
+                  "chain_se": 0.0005216280572089616
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.008171343140245629,
+                  "chain_se": 0.0011677907903456075
+                },
+                "trace_over_direct": {
+                  "mean": 0.0540073105144047,
+                  "chain_se": 0.004192360766065001
+                },
+                "collision_over_direct": {
+                  "mean": 0.2850975906343333,
+                  "chain_se": 0.01565339405706335
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7303561299818206,
+                  "chain_se": 0.008558266688370786
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.013593140488096392,
+                  "chain_se": 0.0058090274934667775
+                },
+                "trace_scaled": {
+                  "mean": 0.000745774784343932,
+                  "chain_se": 0.0002900681649184748
+                },
+                "collision_scaled": {
+                  "mean": 0.003471853818432671,
+                  "chain_se": 0.001365672161714019
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009970147492308273,
+                  "chain_se": 0.004420079665107537
+                },
+                "trace_over_direct": {
+                  "mean": 0.054864053306666855,
+                  "chain_se": 0.003251537717598829
+                },
+                "collision_over_direct": {
+                  "mean": 0.25541219275067434,
+                  "chain_se": 0.013005071300470916
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7334690243979455,
+                  "chain_se": 0.019521814272752763
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01812225848942218,
+                  "chain_se": 0.006344632509943828
+                },
+                "trace_scaled": {
+                  "mean": 0.0009441678098440374,
+                  "chain_se": 0.00030035112423787994
+                },
+                "collision_scaled": {
+                  "mean": 0.004410868000706665,
+                  "chain_se": 0.0013511058243916509
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.013281939548850822,
+                  "chain_se": 0.0048201793345559185
+                },
+                "trace_over_direct": {
+                  "mean": 0.052099897504228894,
+                  "chain_se": 0.002271805250764135
+                },
+                "collision_over_direct": {
+                  "mean": 0.24339504942395862,
+                  "chain_se": 0.015852085177648245
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7329075212454004,
+                  "chain_se": 0.013229069077429094
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.013156259231502012,
+                  "chain_se": 0.004305858125878508
+                },
+                "trace_scaled": {
+                  "mean": 0.0007141164799054232,
+                  "chain_se": 0.00019677252722447738
+                },
+                "collision_scaled": {
+                  "mean": 0.0033000439651113826,
+                  "chain_se": 0.0010034275187544334
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009565888119810453,
+                  "chain_se": 0.0031004684417738826
+                },
+                "trace_over_direct": {
+                  "mean": 0.054279599340480204,
+                  "chain_se": 0.0036408343361376224
+                },
+                "collision_over_direct": {
+                  "mean": 0.25083451967939263,
+                  "chain_se": 0.007522322632434652
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7270978742122538,
+                  "chain_se": 0.003747703095126184
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.012113173360503951,
+                  "chain_se": 0.0030091013558648833
+                },
+                "trace_scaled": {
+                  "mean": 0.0006212818502173681,
+                  "chain_se": 0.00012839592917515693
+                },
+                "collision_scaled": {
+                  "mean": 0.0029216775419386954,
+                  "chain_se": 0.0006377884515164456
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.008685666727435927,
+                  "chain_se": 0.002178147642164022
+                },
+                "trace_over_direct": {
+                  "mean": 0.051289767902035585,
+                  "chain_se": 0.0034964221828920838
+                },
+                "collision_over_direct": {
+                  "mean": 0.2411983594212461,
+                  "chain_se": 0.009988551086377025
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7170430463544999,
+                  "chain_se": 0.013137368447252957
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.019732486705048888,
+                  "chain_se": 0.0028660792929311634
+                },
+                "trace_scaled": {
+                  "mean": 0.0009800934602281139,
+                  "chain_se": 0.0001057156918129352
+                },
+                "collision_scaled": {
+                  "mean": 0.0046367520724401,
+                  "chain_se": 0.0005997831029230003
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014123680380957375,
+                  "chain_se": 0.001966139631728796
+                },
+                "trace_over_direct": {
+                  "mean": 0.04966902929560016,
+                  "chain_se": 0.002885224216446771
+                },
+                "collision_over_direct": {
+                  "mean": 0.23498062569345146,
+                  "chain_se": 0.0124657780945672
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7157577548167608,
+                  "chain_se": 0.005633910171866895
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.011828098630845024,
+                  "chain_se": 0.002761669642068955
+                },
+                "trace_scaled": {
+                  "mean": 0.0006708918967654228,
+                  "chain_se": 0.00010909779173172683
+                },
+                "collision_scaled": {
+                  "mean": 0.0034837290094868346,
+                  "chain_se": 0.0008094168291006988
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.008760432549178632,
+                  "chain_se": 0.0020579749442154022
+                },
+                "trace_over_direct": {
+                  "mean": 0.056720181130032805,
+                  "chain_se": 0.005283613119815712
+                },
+                "collision_over_direct": {
+                  "mean": 0.2945299255792518,
+                  "chain_se": 0.005762980739378511
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7406458825371469,
+                  "chain_se": 0.00374061088586319
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01391368114761983,
+                  "chain_se": 0.005022871193772858
+                },
+                "trace_scaled": {
+                  "mean": 0.0007058372527603549,
+                  "chain_se": 0.00018143815092896227
+                },
+                "collision_scaled": {
+                  "mean": 0.003569419250968527,
+                  "chain_se": 0.001236858730786449
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.009933260018595238,
+                  "chain_se": 0.003544705818822458
+                },
+                "trace_over_direct": {
+                  "mean": 0.05072972747266817,
+                  "chain_se": 0.00813385272737843
+                },
+                "collision_over_direct": {
+                  "mean": 0.25654025078612186,
+                  "chain_se": 0.005307928313451494
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7139203430929916,
+                  "chain_se": 0.0042686627732757805
+                }
+              }
+            }
+          ],
+          "best_path_thresholds": [
+            {
+              "name": "half",
+              "probability": 0.5,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.12549349380424246,
+                  "chain_se": 0.016447371521252287
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.12549349380424246,
+                  "chain_se": 0.016447371521252287
+                },
+                "lower_over_integrated": {
+                  "mean": 0.35887561868647183,
+                  "chain_se": 0.006365796564700209
+                }
+              }
+            },
+            {
+              "name": "exp_minus_1",
+              "probability": 0.36787944117144233,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.17114020651206374,
+                  "chain_se": 0.023993853260463043
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.1259179270672465,
+                  "chain_se": 0.017653690658017467
+                },
+                "lower_over_integrated": {
+                  "mean": 0.36008937682830267,
+                  "chain_se": 0.0037144435126770623
+                }
+              }
+            },
+            {
+              "name": "quarter",
+              "probability": 0.25,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.20048126234905794,
+                  "chain_se": 0.029391946639604965
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.10024063117452897,
+                  "chain_se": 0.014695973319802482
+                },
+                "lower_over_integrated": {
+                  "mean": 0.2866596302306899,
+                  "chain_se": 0.006077895502359531
+                }
+              }
+            },
+            {
+              "name": "exp_minus_2",
+              "probability": 0.1353352832366127,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.32887578080408275,
+                  "chain_se": 0.04466152030121154
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.08901699388956538,
+                  "chain_se": 0.012088558999484373
+                },
+                "lower_over_integrated": {
+                  "mean": 0.2545632270431512,
+                  "chain_se": 0.0016752515613987651
+                }
+              }
+            },
+            {
+              "name": "eighth",
+              "probability": 0.125,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.34323829057393596,
+                  "chain_se": 0.04655790016195242
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.08580957264348399,
+                  "chain_se": 0.011639475040488106
+                },
+                "lower_over_integrated": {
+                  "mean": 0.24539091659755036,
+                  "chain_se": 0.0014859599206837784
+                }
+              }
+            },
+            {
+              "name": "sixteenth",
+              "probability": 0.0625,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.4496677500428632,
+                  "chain_se": 0.06352478605908445
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.0562084687553579,
+                  "chain_se": 0.007940598257385556
+                },
+                "lower_over_integrated": {
+                  "mean": 0.16074019766685588,
+                  "chain_se": 0.0016704689232604967
+                }
+              }
+            },
+            {
+              "name": "thirty_second",
+              "probability": 0.03125,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.5638997786445543,
+                  "chain_se": 0.08037425017029907
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.035243736165284645,
+                  "chain_se": 0.005023390635643692
+                },
+                "lower_over_integrated": {
+                  "mean": 0.10078703873580197,
+                  "chain_se": 0.0015401342359519133
+                }
+              }
+            },
+            {
+              "name": "sixty_fourth",
+              "probability": 0.015625,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.6759797526756302,
+                  "chain_se": 0.09831410766176789
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.021124367271113442,
+                  "chain_se": 0.0030723158644302465
+                },
+                "lower_over_integrated": {
+                  "mean": 0.060409668612834554,
+                  "chain_se": 0.0003625131123245671
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "chains": [
+        {
+          "side": 64,
+          "replica": 0,
+          "burn": 640,
+          "kept": 32,
+          "seed": 2778797769096422575,
+          "shadow_seed": 17860854048903073352
+        },
+        {
+          "side": 64,
+          "replica": 1,
+          "burn": 640,
+          "kept": 32,
+          "seed": 1939153926951747072,
+          "shadow_seed": 15443939111934758110
+        },
+        {
+          "side": 64,
+          "replica": 2,
+          "burn": 640,
+          "kept": 32,
+          "seed": 17570589008434295768,
+          "shadow_seed": 12258014427086850755
+        },
+        {
+          "side": 64,
+          "replica": 3,
+          "burn": 640,
+          "kept": 32,
+          "seed": 7152621634251284791,
+          "shadow_seed": 2678176349393866263
+        }
+      ]
+    },
+    {
+      "side": 128,
+      "samples": 128,
+      "levels": [
+        {
+          "width": 16,
+          "minimum_heavy_mass": 5,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.8704769294598947,
+              "chain_se": 0.0007927193130541827
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 30.035681262612343,
+              "chain_se": 0.14695702634116936
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.46930751972831786,
+              "chain_se": 0.0022962035365807713
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.5391383778769523,
+              "chain_se": 0.002995986878315925
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.8772489151653465,
+              "chain_se": 0.0005907709945305596
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 25.99559036642313,
+              "chain_se": 0.12120678261274292
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.4061810994753614,
+              "chain_se": 0.0018938559783241082
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.46301692991983145,
+              "chain_se": 0.0021915090154721
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.18980908059744678,
+              "chain_se": 0.0008285569583624056
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.026061108120253598,
+              "chain_se": 9.101009373021376e-05
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.0705826803246168,
+              "chain_se": 0.000273028685817935
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.14877469709054483,
+              "chain_se": 0.0006385964009515559
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.13730169303925369,
+              "chain_se": 0.00012834474077978651
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.37186145205724286,
+              "chain_se": 0.00023633550731783117
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7838123266930048,
+              "chain_se": 0.00011886056902153273
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015895126430324716,
+                  "chain_se": 0.0001587611760765879
+                },
+                "trace_scaled": {
+                  "mean": 0.0021775632495812146,
+                  "chain_se": 1.590430329952061e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005899773582668013,
+                  "chain_se": 3.361220551827736e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012452540632777355,
+                  "chain_se": 0.00011556629428820287
+                },
+                "trace_over_direct": {
+                  "mean": 0.13699565455653503,
+                  "chain_se": 0.0003964967607103544
+                },
+                "collision_over_direct": {
+                  "mean": 0.3711687106440643,
+                  "chain_se": 0.001679014210900823
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7834187848308273,
+                  "chain_se": 0.0006971651308419305
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01559693422487152,
+                  "chain_se": 0.00020068618893944717
+                },
+                "trace_scaled": {
+                  "mean": 0.0021491527309240276,
+                  "chain_se": 2.249557639973462e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005803216026114851,
+                  "chain_se": 5.7737049409974484e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012222368820544414,
+                  "chain_se": 0.00014837098425382755
+                },
+                "trace_over_direct": {
+                  "mean": 0.13779328039332878,
+                  "chain_se": 0.0003975208931265646
+                },
+                "collision_over_direct": {
+                  "mean": 0.3720741488324546,
+                  "chain_se": 0.0013246122615137531
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7836391847478664,
+                  "chain_se": 0.0006343768827530553
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01604188308985937,
+                  "chain_se": 9.750276112894582e-05
+                },
+                "trace_scaled": {
+                  "mean": 0.0021968135835266577,
+                  "chain_se": 1.1784080521531047e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005943915902887017,
+                  "chain_se": 2.085326052287874e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01256666638104812,
+                  "chain_se": 6.983965465774049e-05
+                },
+                "trace_over_direct": {
+                  "mean": 0.1369423758558208,
+                  "chain_se": 0.00016758919626909627
+                },
+                "collision_over_direct": {
+                  "mean": 0.3705248236501843,
+                  "chain_se": 0.0012682581029276221
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7833660369331544,
+                  "chain_se": 0.00043716174052474486
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01556427876637087,
+                  "chain_se": 0.00014684367852872232
+                },
+                "trace_scaled": {
+                  "mean": 0.0021399425847167205,
+                  "chain_se": 1.4254754538505074e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0058094658758862435,
+                  "chain_se": 3.849390438372784e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012202830343417383,
+                  "chain_se": 0.00010899119998748031
+                },
+                "trace_over_direct": {
+                  "mean": 0.13749063588737634,
+                  "chain_se": 0.00042956193608527924
+                },
+                "collision_over_direct": {
+                  "mean": 0.3732563495610558,
+                  "chain_se": 0.0011251984580706222
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7840279994074356,
+                  "chain_se": 0.0004061413257024297
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01598509786622619,
+                  "chain_se": 0.00014876730843190383
+                },
+                "trace_scaled": {
+                  "mean": 0.0021932498662248605,
+                  "chain_se": 1.3092760778148006e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005954695084949297,
+                  "chain_se": 4.019297522842021e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012537076943276812,
+                  "chain_se": 0.00010797884506725313
+                },
+                "trace_over_direct": {
+                  "mean": 0.13720590793872,
+                  "chain_se": 0.0004762277445639494
+                },
+                "collision_over_direct": {
+                  "mean": 0.3725153974521833,
+                  "chain_se": 0.001213699204863878
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7842977908671761,
+                  "chain_se": 0.0006326643665402509
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015927404170802104,
+                  "chain_se": 0.00020486588808486448
+                },
+                "trace_scaled": {
+                  "mean": 0.0021841925684537794,
+                  "chain_se": 1.7339342065608868e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005916944865092406,
+                  "chain_se": 5.9500949466996334e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012480980095965205,
+                  "chain_se": 0.0001567194844740773
+                },
+                "trace_over_direct": {
+                  "mean": 0.1371342464240225,
+                  "chain_se": 0.0006877209806654399
+                },
+                "collision_over_direct": {
+                  "mean": 0.37149461404007483,
+                  "chain_se": 0.0011147153643362333
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7836167125616844,
+                  "chain_se": 0.0002696693778086063
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015492580938282787,
+                  "chain_se": 0.00010663607195720521
+                },
+                "trace_scaled": {
+                  "mean": 0.002140569616656445,
+                  "chain_se": 9.478618317662741e-06
+                },
+                "collision_scaled": {
+                  "mean": 0.005768648027089349,
+                  "chain_se": 4.16956077934773e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012150371970333567,
+                  "chain_se": 7.787681707889658e-05
+                },
+                "trace_over_direct": {
+                  "mean": 0.13816739929800925,
+                  "chain_se": 0.0003403653270349763
+                },
+                "collision_over_direct": {
+                  "mean": 0.37234906501826237,
+                  "chain_se": 0.0013715978338751194
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7842703561618654,
+                  "chain_se": 0.0004398687095537523
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01578304473378964,
+                  "chain_se": 0.0001656855253482138
+                },
+                "trace_scaled": {
+                  "mean": 0.0021674356817915734,
+                  "chain_se": 2.0268678951668995e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0058807500602553586,
+                  "chain_se": 6.069479022744144e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012374333184275105,
+                  "chain_se": 0.00013124246004977445
+                },
+                "trace_over_direct": {
+                  "mean": 0.1373268414522927,
+                  "chain_se": 0.0003463449630730786
+                },
+                "collision_over_direct": {
+                  "mean": 0.37259921386811795,
+                  "chain_se": 0.0012941368218394329
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7840269981484064,
+                  "chain_se": 0.000591417938537984
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.016121319216065202,
+                  "chain_se": 0.00030557397769850143
+                },
+                "trace_scaled": {
+                  "mean": 0.0022015346262612774,
+                  "chain_se": 3.427281145771974e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0059682014215136385,
+                  "chain_se": 9.35277644306424e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012626917421186445,
+                  "chain_se": 0.00023277592654838652
+                },
+                "trace_over_direct": {
+                  "mean": 0.13656045121092858,
+                  "chain_se": 0.0004874330380710709
+                },
+                "collision_over_direct": {
+                  "mean": 0.3702055236004639,
+                  "chain_se": 0.0014476311838459415
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7832434338626258,
+                  "chain_se": 0.0006242081651602979
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015712526362278625,
+                  "chain_se": 8.899936401969186e-05
+                },
+                "trace_scaled": {
+                  "mean": 0.0021579912336574044,
+                  "chain_se": 4.5172526693545435e-06
+                },
+                "collision_scaled": {
+                  "mean": 0.005856358416410053,
+                  "chain_se": 1.9017582206526216e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012320499742245087,
+                  "chain_se": 6.048799916144997e-05
+                },
+                "trace_over_direct": {
+                  "mean": 0.13734209151993132,
+                  "chain_se": 0.0005015205756821627
+                },
+                "collision_over_direct": {
+                  "mean": 0.37271908293942657,
+                  "chain_se": 0.0009203719177230377
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.78411959083952,
+                  "chain_se": 0.0006005888865917764
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015772634327848534,
+                  "chain_se": 8.827195360508453e-05
+                },
+                "trace_scaled": {
+                  "mean": 0.002166861970098722,
+                  "chain_se": 1.0849106673833155e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005878066116951033,
+                  "chain_se": 3.8326749631521454e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.012367907702085106,
+                  "chain_se": 6.777247916818166e-05
+                },
+                "trace_over_direct": {
+                  "mean": 0.13738110736979806,
+                  "chain_se": 0.00032989048667054864
+                },
+                "collision_over_direct": {
+                  "mean": 0.37267497583283105,
+                  "chain_se": 0.001462394570417261
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7841370975201041,
+                  "chain_se": 0.00037940268863847365
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015916250470727217,
+                  "chain_se": 0.00019452568626367783
+                },
+                "trace_scaled": {
+                  "mean": 0.0021858004083609166,
+                  "chain_se": 2.0523623206000504e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005902644944799536,
+                  "chain_se": 6.34614626644436e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01247220385339022,
+                  "chain_se": 0.00014908788207742215
+                },
+                "trace_over_direct": {
+                  "mean": 0.13733136534769844,
+                  "chain_se": 0.00042709938931746993
+                },
+                "collision_over_direct": {
+                  "mean": 0.3708565001320843,
+                  "chain_se": 0.00105140805452411
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.783614449667577,
+                  "chain_se": 0.0003205159322334793
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 32,
+          "minimum_heavy_mass": 6,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.9002961752682613,
+              "chain_se": 0.0030733441364307937
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 114.47389325499535,
+              "chain_se": 2.096120005312261
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.632384892104939,
+              "chain_se": 0.011579536483883417
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.7024187256116102,
+              "chain_se": 0.010737894339780918
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.9068849473502352,
+              "chain_se": 0.0032712619500808024
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 101.14515421539545,
+              "chain_se": 1.2447272162076837
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.5587533158583221,
+              "chain_se": 0.006876211369593026
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.6161237073025692,
+              "chain_se": 0.007094464049735672
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.22823745424391015,
+              "chain_se": 0.0020499018921987014
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.018552248710501696,
+              "chain_se": 0.00013232866519285788
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.06705644150694848,
+              "chain_se": 0.0005011081925601503
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.17141393046628547,
+              "chain_se": 0.0015294166265224464
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.08128485647528952,
+              "chain_se": 0.00023401124033923008
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.29380121562032224,
+              "chain_se": 0.00047056756666163295
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7510333088586802,
+              "chain_se": 0.00021968950880357164
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01901190419490951,
+                  "chain_se": 0.0008161158455846897
+                },
+                "trace_scaled": {
+                  "mean": 0.0015328493102633725,
+                  "chain_se": 4.861528763532352e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005549216016201949,
+                  "chain_se": 0.00021703341585289224
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014267435441451724,
+                  "chain_se": 0.0006125666089124338
+                },
+                "trace_over_direct": {
+                  "mean": 0.08062576449726679,
+                  "chain_se": 0.0010288631819177349
+                },
+                "collision_over_direct": {
+                  "mean": 0.29188112665157273,
+                  "chain_se": 0.002123497805138054
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7504474720250206,
+                  "chain_se": 0.0011939422060185205
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01923542152010664,
+                  "chain_se": 0.00025886407279652237
+                },
+                "trace_scaled": {
+                  "mean": 0.0015747367055538415,
+                  "chain_se": 7.974777152240244e-06
+                },
+                "collision_scaled": {
+                  "mean": 0.0056051056280827195,
+                  "chain_se": 7.17400949249458e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01445378167230588,
+                  "chain_se": 0.0001810382876305383
+                },
+                "trace_over_direct": {
+                  "mean": 0.0818665036223813,
+                  "chain_se": 0.0008721301316646079
+                },
+                "collision_over_direct": {
+                  "mean": 0.29139499866034885,
+                  "chain_se": 0.0007190336944534117
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7514148653928614,
+                  "chain_se": 0.0008033865998331579
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.019351932322529453,
+                  "chain_se": 0.0005784759600633831
+                },
+                "trace_scaled": {
+                  "mean": 0.0015576456639844164,
+                  "chain_se": 3.7240549002258154e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0056258393619597015,
+                  "chain_se": 0.0001435055188645997
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014512741696986487,
+                  "chain_se": 0.0004168136661671145
+                },
+                "trace_over_direct": {
+                  "mean": 0.08049044601975021,
+                  "chain_se": 0.0005906751545715955
+                },
+                "collision_over_direct": {
+                  "mean": 0.2907120213215152,
+                  "chain_se": 0.0021872803104205315
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7499376008095483,
+                  "chain_se": 0.001195166721633516
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.018354394686224927,
+                  "chain_se": 0.000685685451232577
+                },
+                "trace_scaled": {
+                  "mean": 0.0014907711032250302,
+                  "chain_se": 4.244620509864231e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005444720136205001,
+                  "chain_se": 0.0001955257280603969
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.013768536600727615,
+                  "chain_se": 0.0005105064123944725
+                },
+                "trace_over_direct": {
+                  "mean": 0.08122148012562147,
+                  "chain_se": 0.0008799259900383444
+                },
+                "collision_over_direct": {
+                  "mean": 0.2966439498160783,
+                  "chain_se": 0.0022973458842145316
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7501493149790974,
+                  "chain_se": 0.0010759279013978084
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.018818612836742552,
+                  "chain_se": 0.00028308953898646834
+                },
+                "trace_scaled": {
+                  "mean": 0.0015458563893037754,
+                  "chain_se": 1.9400110003091394e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.00554361387271812,
+                  "chain_se": 7.954263077035781e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014167095653539913,
+                  "chain_se": 0.00021719785857609924
+                },
+                "trace_over_direct": {
+                  "mean": 0.08214507640465166,
+                  "chain_se": 0.00035397799275662994
+                },
+                "collision_over_direct": {
+                  "mean": 0.29458142960964934,
+                  "chain_se": 0.0009278023747594516
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7528235888821333,
+                  "chain_se": 0.00038112588823256043
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.018976466718790067,
+                  "chain_se": 0.0005324331480762259
+                },
+                "trace_scaled": {
+                  "mean": 0.0015483536808971556,
+                  "chain_se": 4.0281020970201307e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005605463969717434,
+                  "chain_se": 0.0001103965151726211
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014282051479164296,
+                  "chain_se": 0.00042058927438819345
+                },
+                "trace_over_direct": {
+                  "mean": 0.08159336002017759,
+                  "chain_se": 0.00018369470944112808
+                },
+                "collision_over_direct": {
+                  "mean": 0.2953902880227451,
+                  "chain_se": 0.0037790838876872257
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7526191092793124,
+                  "chain_se": 0.0011066539718775706
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.018878837026134132,
+                  "chain_se": 0.0006586559056603264
+                },
+                "trace_scaled": {
+                  "mean": 0.001541031948841333,
+                  "chain_se": 3.1946523449218326e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005514075933897036,
+                  "chain_se": 0.00016848750778888496
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014174261489722133,
+                  "chain_se": 0.0004971160956807285
+                },
+                "trace_over_direct": {
+                  "mean": 0.08162748302281912,
+                  "chain_se": 0.0012618802929325772
+                },
+                "collision_over_direct": {
+                  "mean": 0.29207709808945614,
+                  "chain_se": 0.0016156510001607985
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7508016235375401,
+                  "chain_se": 0.0010466832061557301
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01926174269555059,
+                  "chain_se": 0.0002890824607790904
+                },
+                "trace_scaled": {
+                  "mean": 0.0015518480852189437,
+                  "chain_se": 2.0933997324351123e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0056705895682438836,
+                  "chain_se": 4.3292937725928596e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014437250508306892,
+                  "chain_se": 0.00020552029725434307
+                },
+                "trace_over_direct": {
+                  "mean": 0.08056633866142424,
+                  "chain_se": 0.0002687220692203665
+                },
+                "collision_over_direct": {
+                  "mean": 0.29439649661366174,
+                  "chain_se": 0.0027040619869761282
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7495298185891485,
+                  "chain_se": 0.0007468624644453086
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01882219198518685,
+                  "chain_se": 0.0007851926955471317
+                },
+                "trace_scaled": {
+                  "mean": 0.0015394457356266637,
+                  "chain_se": 5.053697342812791e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005502397299629746,
+                  "chain_se": 0.00017665967811974774
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014140296615188805,
+                  "chain_se": 0.000576510537092791
+                },
+                "trace_over_direct": {
+                  "mean": 0.08178886586845009,
+                  "chain_se": 0.00083783093035005
+                },
+                "collision_over_direct": {
+                  "mean": 0.2923356272191973,
+                  "chain_se": 0.003552879352196399
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7512566350570263,
+                  "chain_se": 0.0014216285683258066
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.0195076272458638,
+                  "chain_se": 0.0006886266299555435
+                },
+                "trace_scaled": {
+                  "mean": 0.001569048931932519,
+                  "chain_se": 4.843579599014341e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005752180290060422,
+                  "chain_se": 0.00019040420631081463
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014663115626773051,
+                  "chain_se": 0.000500745922105092
+                },
+                "trace_over_direct": {
+                  "mean": 0.08043258732377123,
+                  "chain_se": 0.0005302526362148087
+                },
+                "collision_over_direct": {
+                  "mean": 0.2948682696036268,
+                  "chain_se": 0.001381613739684312
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7516606423716687,
+                  "chain_se": 0.0012731119106466546
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.019179982008958627,
+                  "chain_se": 0.00012090600598215799
+                },
+                "trace_scaled": {
+                  "mean": 0.001559355433273895,
+                  "chain_se": 1.232121189269097e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0056804126928418205,
+                  "chain_se": 7.512662135077372e-05
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014397055538678812,
+                  "chain_se": 0.00010574092943422334
+                },
+                "trace_over_direct": {
+                  "mean": 0.08130119374176409,
+                  "chain_se": 0.00016781767618812178
+                },
+                "collision_over_direct": {
+                  "mean": 0.29616360902677596,
+                  "chain_se": 0.0029367019537723704
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7506292514744907,
+                  "chain_se": 0.0009183433097684286
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.018838341002912987,
+                  "chain_se": 0.0004341518104339466
+                },
+                "trace_scaled": {
+                  "mean": 0.0015413057223807494,
+                  "chain_se": 2.2872327220692322e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005562826737390648,
+                  "chain_se": 0.00010485690413429692
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014150308143439866,
+                  "chain_se": 0.00031277819149953486
+                },
+                "trace_over_direct": {
+                  "mean": 0.08181748712067671,
+                  "chain_se": 0.0007155669358523584
+                },
+                "collision_over_direct": {
+                  "mean": 0.2952928146130524,
+                  "chain_se": 0.0019850732127111885
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7511440705554588,
+                  "chain_se": 0.0007341227728045963
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 64,
+          "minimum_heavy_mass": 9,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.8904006840157482,
+              "chain_se": 0.011185033799187335
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 357.5500315204263,
+              "chain_se": 20.161229337852504
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.6983399053133326,
+              "chain_se": 0.03937740105049317
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.7842984825256281,
+              "chain_se": 0.039264156527697706
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.8842581277479832,
+              "chain_se": 0.007984917069856925
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 330.5548734366894,
+              "chain_se": 14.539845117748685
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.6456149871810339,
+              "chain_se": 0.0283981349956029
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.7301205009280238,
+              "chain_se": 0.030399551955533073
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.24724664688902465,
+              "chain_se": 0.006924973842660847
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.012337359394782121,
+              "chain_se": 0.0002396412588762294
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.060116840595786696,
+              "chain_se": 0.0016694560530542614
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.17969801003657787,
+              "chain_se": 0.005132425749388686
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.04989899580041496,
+              "chain_se": 0.00043647197893377596
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.24314522098562502,
+              "chain_se": 0.0010548916094467392
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7267965503177658,
+              "chain_se": 0.0007286021434227773
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01935666939782168,
+                  "chain_se": 0.0004882128871096038
+                },
+                "trace_scaled": {
+                  "mean": 0.0009771979455859131,
+                  "chain_se": 1.7705258576510204e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004721588987950737,
+                  "chain_se": 0.00010430958408913186
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01402018163994213,
+                  "chain_se": 0.00039639592586578
+                },
+                "trace_over_direct": {
+                  "mean": 0.05048378548511466,
+                  "chain_se": 0.0007950667450793231
+                },
+                "collision_over_direct": {
+                  "mean": 0.24392569253066262,
+                  "chain_se": 0.0019348011516539866
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.724307542366762,
+                  "chain_se": 0.004738394852256947
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.020739030807814068,
+                  "chain_se": 0.0018483031004314038
+                },
+                "trace_scaled": {
+                  "mean": 0.0010109173325662762,
+                  "chain_se": 7.24979749990165e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005044685528407363,
+                  "chain_se": 0.00040322336757137034
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014959753235060148,
+                  "chain_se": 0.0013235501991657821
+                },
+                "trace_over_direct": {
+                  "mean": 0.04874467577266832,
+                  "chain_se": 0.00112703692752772
+                },
+                "collision_over_direct": {
+                  "mean": 0.24324596337966878,
+                  "chain_se": 0.0046441228438994136
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7213332857109022,
+                  "chain_se": 0.003469084279696294
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.021417680240056188,
+                  "chain_se": 0.002878206367252167
+                },
+                "trace_scaled": {
+                  "mean": 0.0010934849384644416,
+                  "chain_se": 0.00013452466826589606
+                },
+                "collision_scaled": {
+                  "mean": 0.0050819943576165955,
+                  "chain_se": 0.0005819998265845866
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.015547340984494043,
+                  "chain_se": 0.0020972997418102356
+                },
+                "trace_over_direct": {
+                  "mean": 0.0510552462362083,
+                  "chain_se": 0.0007202556876959703
+                },
+                "collision_over_direct": {
+                  "mean": 0.2372803357159124,
+                  "chain_se": 0.006592664592747444
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7259115277767941,
+                  "chain_se": 0.0013722410403163338
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.021566101194226292,
+                  "chain_se": 0.0022418312855940954
+                },
+                "trace_scaled": {
+                  "mean": 0.0010574493591878147,
+                  "chain_se": 9.459227073876721e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005275378457468862,
+                  "chain_se": 0.000532872850715686
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.015664366954116715,
+                  "chain_se": 0.0016340192759428276
+                },
+                "trace_over_direct": {
+                  "mean": 0.04903294061658751,
+                  "chain_se": 0.0017366110679526237
+                },
+                "collision_over_direct": {
+                  "mean": 0.2446143792963929,
+                  "chain_se": 0.0022351684338882236
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7263420871970313,
+                  "chain_se": 0.0032126929941958568
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.020530347754752723,
+                  "chain_se": 0.0021549581401684313
+                },
+                "trace_scaled": {
+                  "mean": 0.0010509856159987383,
+                  "chain_se": 9.877758121579135e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0049277357676322745,
+                  "chain_se": 0.0005239949241620989
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01504688099149102,
+                  "chain_se": 0.0016373787551565147
+                },
+                "trace_over_direct": {
+                  "mean": 0.05119180778393965,
+                  "chain_se": 0.0007481619077454595
+                },
+                "collision_over_direct": {
+                  "mean": 0.24002203111691162,
+                  "chain_se": 0.000537039990414719
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.732909211828022,
+                  "chain_se": 0.004693647960018514
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.021788143907671934,
+                  "chain_se": 0.0010409572668491516
+                },
+                "trace_scaled": {
+                  "mean": 0.001081732519298077,
+                  "chain_se": 4.1730488440615145e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.005371721753269787,
+                  "chain_se": 0.00023333966772558988
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.015942603994031822,
+                  "chain_se": 0.000751268072846956
+                },
+                "trace_over_direct": {
+                  "mean": 0.04964775906942595,
+                  "chain_se": 0.00047121215484198834
+                },
+                "collision_over_direct": {
+                  "mean": 0.24654333916797397,
+                  "chain_se": 0.003435771221690025
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7317100557802995,
+                  "chain_se": 0.0018341337032368957
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.018041070400696357,
+                  "chain_se": 0.0009268769239919125
+                },
+                "trace_scaled": {
+                  "mean": 0.0009448694456544332,
+                  "chain_se": 3.892156292635831e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.00453333394766035,
+                  "chain_se": 0.0001544443840606088
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.013076412460767654,
+                  "chain_se": 0.0006520681726853099
+                },
+                "trace_over_direct": {
+                  "mean": 0.05237324752183012,
+                  "chain_se": 0.0005909122082682613
+                },
+                "collision_over_direct": {
+                  "mean": 0.2512785465038355,
+                  "chain_se": 0.006893766578313803
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7248135598574531,
+                  "chain_se": 0.0029019915169943367
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.0222438651775619,
+                  "chain_se": 0.00318791492412996
+                },
+                "trace_scaled": {
+                  "mean": 0.0010858454079856344,
+                  "chain_se": 0.000126913948474277
+                },
+                "collision_scaled": {
+                  "mean": 0.0051806608637038655,
+                  "chain_se": 0.000665581957124291
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.016037505180613927,
+                  "chain_se": 0.002284550056482002
+                },
+                "trace_over_direct": {
+                  "mean": 0.04881550033314181,
+                  "chain_se": 0.0015090795767531847
+                },
+                "collision_over_direct": {
+                  "mean": 0.23290290704197236,
+                  "chain_se": 0.00444006807071529
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7209855415232184,
+                  "chain_se": 0.003439130012085836
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01934624097191396,
+                  "chain_se": 0.001046887921993579
+                },
+                "trace_scaled": {
+                  "mean": 0.0009547501262510176,
+                  "chain_se": 4.401416818748605e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004711068893986754,
+                  "chain_se": 0.00019413556965229307
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.0140191349508577,
+                  "chain_se": 0.000728803369823228
+                },
+                "trace_over_direct": {
+                  "mean": 0.04935067890641302,
+                  "chain_se": 0.0005007671896565488
+                },
+                "collision_over_direct": {
+                  "mean": 0.24351339884714976,
+                  "chain_se": 0.003262009714000457
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7246438711897613,
+                  "chain_se": 0.0020340130221747554
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01946881351323354,
+                  "chain_se": 0.0020060291892137062
+                },
+                "trace_scaled": {
+                  "mean": 0.0009547919329419715,
+                  "chain_se": 9.933176629101345e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004769340927147816,
+                  "chain_se": 0.00040123908056528037
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014120854739694547,
+                  "chain_se": 0.001464523653760948
+                },
+                "trace_over_direct": {
+                  "mean": 0.049042122278944764,
+                  "chain_se": 0.000579260255762681
+                },
+                "collision_over_direct": {
+                  "mean": 0.2449733736422074,
+                  "chain_se": 0.004840370572406424
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7253063844951916,
+                  "chain_se": 0.001556253956861541
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.02335099563218442,
+                  "chain_se": 0.004131815741896709
+                },
+                "trace_scaled": {
+                  "mean": 0.0011335283524554621,
+                  "chain_se": 0.00016653422825540823
+                },
+                "collision_scaled": {
+                  "mean": 0.005655962210158466,
+                  "chain_se": 0.0009432726744526575
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.017179084713471515,
+                  "chain_se": 0.003164269956155538
+                },
+                "trace_over_direct": {
+                  "mean": 0.04854304160346519,
+                  "chain_se": 0.001779956190843448
+                },
+                "collision_over_direct": {
+                  "mean": 0.24221503439291966,
+                  "chain_se": 0.002555250634361326
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7356896033072685,
+                  "chain_se": 0.006164833765219683
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.019397687891091572,
+                  "chain_se": 0.0023760149773687663
+                },
+                "trace_scaled": {
+                  "mean": 0.000991806418392341,
+                  "chain_se": 0.00011075190210241058
+                },
+                "collision_scaled": {
+                  "mean": 0.004843368900783822,
+                  "chain_se": 0.0005502234589800047
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.014083890192036642,
+                  "chain_se": 0.0017699678366569953
+                },
+                "trace_over_direct": {
+                  "mean": 0.0511301359193345,
+                  "chain_se": 0.000983418948125828
+                },
+                "collision_over_direct": {
+                  "mean": 0.24968794878940956,
+                  "chain_se": 0.004923361478451534
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7260602537328532,
+                  "chain_se": 0.0036447919418250057
+                }
+              }
+            }
+          ]
+        },
+        {
+          "width": 128,
+          "minimum_heavy_mass": 12,
+          "metrics": {
+            "actual_heavy_only_over_full": {
+              "mean": 0.869015113096658,
+              "chain_se": 0.007937507411322422
+            },
+            "actual_heavy_only_per_site": {
+              "mean": 1028.9542274698615,
+              "chain_se": 89.37153567266921
+            },
+            "actual_heavy_only_scaled": {
+              "mean": 0.7105278435297894,
+              "chain_se": 0.06171408097578107
+            },
+            "actual_full_heavy_scaled": {
+              "mean": 0.8176242654720776,
+              "chain_se": 0.06891428825729225
+            },
+            "shadow_heavy_only_over_full": {
+              "mean": 0.881191751199715,
+              "chain_se": 0.025057423171989134
+            },
+            "shadow_heavy_only_per_site": {
+              "mean": 946.589910313487,
+              "chain_se": 85.11497433244703
+            },
+            "shadow_heavy_only_scaled": {
+              "mean": 0.6536524849467115,
+              "chain_se": 0.05877478079198458
+            },
+            "shadow_full_heavy_scaled": {
+              "mean": 0.7417823465287595,
+              "chain_se": 0.05220199583381479
+            },
+            "heavy_best_path_scaled": {
+              "mean": 0.5987665833067966,
+              "chain_se": 0.05027097960969365
+            },
+            "heavy_best_path_per_site": {
+              "mean": 867.1066345556699,
+              "chain_se": 72.80015478559751
+            },
+            "heavy_best_path_over_shadow_heavy_only": {
+              "mean": 0.9160319850319403,
+              "chain_se": 0.044461538861222505
+            },
+            "all_faces_direct_scaled": {
+              "mean": 0.26009567932632033,
+              "chain_se": 0.026090687086713776
+            },
+            "all_faces_trace_scaled": {
+              "mean": 0.008368030267366154,
+              "chain_se": 0.0007147034309240087
+            },
+            "all_faces_collision_scaled": {
+              "mean": 0.05486984792307442,
+              "chain_se": 0.00540616408516825
+            },
+            "all_faces_sharp_collision_scaled": {
+              "mean": 0.186447259210968,
+              "chain_se": 0.019625608743832727
+            },
+            "all_faces_trace_over_direct": {
+              "mean": 0.03217289225657411,
+              "chain_se": 0.0007356164411783719
+            },
+            "all_faces_collision_over_direct": {
+              "mean": 0.21096024380410336,
+              "chain_se": 0.0012003554871953992
+            },
+            "all_faces_sharp_collision_over_direct": {
+              "mean": 0.7168410474710277,
+              "chain_se": 0.003827216764495516
+            }
+          },
+          "faces": [
+            {
+              "patch": 0,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.031154515548588533,
+                  "chain_se": 0.006916251204556823
+                },
+                "trace_scaled": {
+                  "mean": 0.0009988964375670204,
+                  "chain_se": 0.00023155427526528095
+                },
+                "collision_scaled": {
+                  "mean": 0.006498140700846668,
+                  "chain_se": 0.0014402091618577323
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.02242674734730896,
+                  "chain_se": 0.005313013625043755
+                },
+                "trace_over_direct": {
+                  "mean": 0.03206265351836857,
+                  "chain_se": 0.002391517226987004
+                },
+                "collision_over_direct": {
+                  "mean": 0.20857781244302062,
+                  "chain_se": 0.004808008829205922
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.719855435156173,
+                  "chain_se": 0.013929296967908008
+                }
+              }
+            },
+            {
+              "patch": 1,
+              "normal": "x",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.023838621047219802,
+                  "chain_se": 0.0133038845851999
+                },
+                "trace_scaled": {
+                  "mean": 0.0007241571904511372,
+                  "chain_se": 0.0003202044514252455
+                },
+                "collision_scaled": {
+                  "mean": 0.004888326014054501,
+                  "chain_se": 0.002633467955076477
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01691865359234195,
+                  "chain_se": 0.009511935272201264
+                },
+                "trace_over_direct": {
+                  "mean": 0.030377478169425935,
+                  "chain_se": 0.007181892695138445
+                },
+                "collision_over_direct": {
+                  "mean": 0.20505909315692594,
+                  "chain_se": 0.009040497768173984
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7097161181776954,
+                  "chain_se": 0.005806703212156323
+                }
+              }
+            },
+            {
+              "patch": 2,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.024860954069434733,
+                  "chain_se": 0.010004109125932996
+                },
+                "trace_scaled": {
+                  "mean": 0.0008390718815483799,
+                  "chain_se": 0.0002948588600999616
+                },
+                "collision_scaled": {
+                  "mean": 0.0051540079190648186,
+                  "chain_se": 0.001967466511100055
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.017762370181821203,
+                  "chain_se": 0.007326129572158
+                },
+                "trace_over_direct": {
+                  "mean": 0.03375059055275661,
+                  "chain_se": 0.002835285128066782
+                },
+                "collision_over_direct": {
+                  "mean": 0.20731335992456565,
+                  "chain_se": 0.00784991003134288
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.714468565132789,
+                  "chain_se": 0.013119215519024667
+                }
+              }
+            },
+            {
+              "patch": 3,
+              "normal": "x",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.012773422722846855,
+                  "chain_se": 0.0038657576391959835
+                },
+                "trace_scaled": {
+                  "mean": 0.000457917813706522,
+                  "chain_se": 0.00012987325148344195
+                },
+                "collision_scaled": {
+                  "mean": 0.0027401668828495518,
+                  "chain_se": 0.0007749562705565024
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.008956654290441029,
+                  "chain_se": 0.0027647230843150265
+                },
+                "trace_over_direct": {
+                  "mean": 0.0358492648088346,
+                  "chain_se": 0.003577332166453782
+                },
+                "collision_over_direct": {
+                  "mean": 0.2145209582666064,
+                  "chain_se": 0.004736181739626393
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7011945415711437,
+                  "chain_se": 0.01395184438489211
+                }
+              }
+            },
+            {
+              "patch": 4,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.030881489806800107,
+                  "chain_se": 0.007678434937838671
+                },
+                "trace_scaled": {
+                  "mean": 0.0008450284711276596,
+                  "chain_se": 0.00016091050300120525
+                },
+                "collision_scaled": {
+                  "mean": 0.006602394082273986,
+                  "chain_se": 0.0017917995369592383
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.022512130654560203,
+                  "chain_se": 0.00607565867407037
+                },
+                "trace_over_direct": {
+                  "mean": 0.0273635914722477,
+                  "chain_se": 0.0035342593210078294
+                },
+                "collision_over_direct": {
+                  "mean": 0.21379778383684514,
+                  "chain_se": 0.005555224433608084
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7289846051922996,
+                  "chain_se": 0.018392808416177568
+                }
+              }
+            },
+            {
+              "patch": 5,
+              "normal": "y",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.02163518698348679,
+                  "chain_se": 0.0024410216618875836
+                },
+                "trace_scaled": {
+                  "mean": 0.0006784428414523759,
+                  "chain_se": 3.2929424922333996e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.004510202071494988,
+                  "chain_se": 0.0004954479109627135
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.015620450498337188,
+                  "chain_se": 0.0016735016571652564
+                },
+                "trace_over_direct": {
+                  "mean": 0.03135830727833332,
+                  "chain_se": 0.004012985033145712
+                },
+                "collision_over_direct": {
+                  "mean": 0.20846605462376788,
+                  "chain_se": 0.004473795236008593
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7219928586824607,
+                  "chain_se": 0.007878416759310712
+                }
+              }
+            },
+            {
+              "patch": 6,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.02196985473741957,
+                  "chain_se": 0.011062782251394693
+                },
+                "trace_scaled": {
+                  "mean": 0.0006941731690530959,
+                  "chain_se": 0.0002914804013008101
+                },
+                "collision_scaled": {
+                  "mean": 0.004787485530556537,
+                  "chain_se": 0.00237587930985249
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.015468250972398748,
+                  "chain_se": 0.00795658433062348
+                },
+                "trace_over_direct": {
+                  "mean": 0.031596620794709394,
+                  "chain_se": 0.004569745999231854
+                },
+                "collision_over_direct": {
+                  "mean": 0.21791156963829988,
+                  "chain_se": 0.004424386638865992
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7040670572142137,
+                  "chain_se": 0.013965091523768732
+                }
+              }
+            },
+            {
+              "patch": 7,
+              "normal": "y",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.015324191143743154,
+                  "chain_se": 0.0017168253838280702
+                },
+                "trace_scaled": {
+                  "mean": 0.000555797590901304,
+                  "chain_se": 4.8649689229821024e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.003311225882409924,
+                  "chain_se": 0.0004311521810482755
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011062793625922381,
+                  "chain_se": 0.0013497697117506905
+                },
+                "trace_over_direct": {
+                  "mean": 0.03626929380401493,
+                  "chain_se": 0.0023348487587339897
+                },
+                "collision_over_direct": {
+                  "mean": 0.21607834640994367,
+                  "chain_se": 0.006319572254821168
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7219169691993372,
+                  "chain_se": 0.007660841147346759
+                }
+              }
+            },
+            {
+              "patch": 8,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.02693766953665148,
+                  "chain_se": 0.0021073996599083322
+                },
+                "trace_scaled": {
+                  "mean": 0.0008489124383917961,
+                  "chain_se": 6.439267680277267e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0056282881094253685,
+                  "chain_se": 0.0004045071909561574
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01951335888026469,
+                  "chain_se": 0.001360690517622316
+                },
+                "trace_over_direct": {
+                  "mean": 0.03151395250568217,
+                  "chain_se": 0.0006554605524222149
+                },
+                "collision_over_direct": {
+                  "mean": 0.20893745473295308,
+                  "chain_se": 0.005329756043587436
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7243892740504055,
+                  "chain_se": 0.012981606446622674
+                }
+              }
+            },
+            {
+              "patch": 9,
+              "normal": "z",
+              "other_axes_child_bits": [
+                0,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.01935184120255971,
+                  "chain_se": 0.005737492893836246
+                },
+                "trace_scaled": {
+                  "mean": 0.0006319186760151512,
+                  "chain_se": 0.000165368849404987
+                },
+                "collision_scaled": {
+                  "mean": 0.004076398516811864,
+                  "chain_se": 0.0011937771514636214
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.01417873370306368,
+                  "chain_se": 0.004385559016721255
+                },
+                "trace_over_direct": {
+                  "mean": 0.03265418878755402,
+                  "chain_se": 0.003693363186358332
+                },
+                "collision_over_direct": {
+                  "mean": 0.21064654645226577,
+                  "chain_se": 0.0015734151858754872
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7326813792368361,
+                  "chain_se": 0.010863947798451479
+                }
+              }
+            },
+            {
+              "patch": 10,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                0
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.016931338019886843,
+                  "chain_se": 0.00270986532932328
+                },
+                "trace_scaled": {
+                  "mean": 0.0005600464581752261,
+                  "chain_se": 8.876349162044173e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.00352207331325095,
+                  "chain_se": 0.0004749090690557245
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.011810774378865286,
+                  "chain_se": 0.0019702941344224762
+                },
+                "trace_over_direct": {
+                  "mean": 0.03307750737227139,
+                  "chain_se": 0.0010503820584684886
+                },
+                "collision_over_direct": {
+                  "mean": 0.20802096733962017,
+                  "chain_se": 0.007019788146219799
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.6975688728789682,
+                  "chain_se": 0.013342893403263415
+                }
+              }
+            },
+            {
+              "patch": 11,
+              "normal": "z",
+              "other_axes_child_bits": [
+                1,
+                1
+              ],
+              "metrics": {
+                "direct_scaled": {
+                  "mean": 0.014436594507682728,
+                  "chain_se": 0.0019773905853136633
+                },
+                "trace_scaled": {
+                  "mean": 0.0005336672989764862,
+                  "chain_se": 4.349038713480717e-05
+                },
+                "collision_scaled": {
+                  "mean": 0.0031511389000352633,
+                  "chain_se": 0.0005015970957548062
+                },
+                "sharp_collision_scaled": {
+                  "mean": 0.010216341085642691,
+                  "chain_se": 0.0013279237516690891
+                },
+                "trace_over_direct": {
+                  "mean": 0.03696628721493038,
+                  "chain_se": 0.0026362513710758624
+                },
+                "collision_over_direct": {
+                  "mean": 0.2182743927841376,
+                  "chain_se": 0.005741008882138679
+                },
+                "sharp_collision_over_direct": {
+                  "mean": 0.7076697402705228,
+                  "chain_se": 0.016607988110837444
+                }
+              }
+            }
+          ],
+          "best_path_thresholds": [
+            {
+              "name": "half",
+              "probability": 0.5,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.23974397746573614,
+                  "chain_se": 0.019968417369819767
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.23974397746573614,
+                  "chain_se": 0.019968417369819767
+                },
+                "lower_over_integrated": {
+                  "mean": 0.4003963884251969,
+                  "chain_se": 0.008314684647788298
+                }
+              }
+            },
+            {
+              "name": "exp_minus_1",
+              "probability": 0.36787944117144233,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.3049677851678174,
+                  "chain_se": 0.02674840617595985
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.22438275676565828,
+                  "chain_se": 0.019680377432477726
+                },
+                "lower_over_integrated": {
+                  "mean": 0.3747416155498592,
+                  "chain_se": 0.0023229583875186183
+                }
+              }
+            },
+            {
+              "name": "quarter",
+              "probability": 0.25,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.34849073060550495,
+                  "chain_se": 0.032501006677618016
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.17424536530275248,
+                  "chain_se": 0.016250503338809008
+                },
+                "lower_over_integrated": {
+                  "mean": 0.2910071639944417,
+                  "chain_se": 0.0028097259682908367
+                }
+              }
+            },
+            {
+              "name": "exp_minus_2",
+              "probability": 0.1353352832366127,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.5129847170561788,
+                  "chain_se": 0.040949937609129315
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.13884986395770316,
+                  "chain_se": 0.011083942809706253
+                },
+                "lower_over_integrated": {
+                  "mean": 0.23189314138220563,
+                  "chain_se": 0.003962606837527173
+                }
+              }
+            },
+            {
+              "name": "eighth",
+              "probability": 0.125,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.5279603031315832,
+                  "chain_se": 0.04153125347660084
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.1319900757828958,
+                  "chain_se": 0.01038281336915021
+                },
+                "lower_over_integrated": {
+                  "mean": 0.22043660996236092,
+                  "chain_se": 0.0036230709955732553
+                }
+              }
+            },
+            {
+              "name": "sixteenth",
+              "probability": 0.0625,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.6576544612439563,
+                  "chain_se": 0.05194523274564792
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.08220680765549454,
+                  "chain_se": 0.00649315409320599
+                },
+                "lower_over_integrated": {
+                  "mean": 0.13729357974770837,
+                  "chain_se": 0.0035654277255253914
+                }
+              }
+            },
+            {
+              "name": "thirty_second",
+              "probability": 0.03125,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.7857692164995755,
+                  "chain_se": 0.06069234064026926
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.04911057603122347,
+                  "chain_se": 0.0037932712900168287
+                },
+                "lower_over_integrated": {
+                  "mean": 0.0820195672243455,
+                  "chain_se": 0.002908003455722393
+                }
+              }
+            },
+            {
+              "name": "sixty_fourth",
+              "probability": 0.015625,
+              "metrics": {
+                "pair_mass_ab_scaled": {
+                  "mean": 0.9124815068683654,
+                  "chain_se": 0.07376273539324323
+                },
+                "probability_times_twice_mass_scaled": {
+                  "mean": 0.028515047089636418,
+                  "chain_se": 0.002305085481038851
+                },
+                "lower_over_integrated": {
+                  "mean": 0.04762297677361506,
+                  "chain_se": 0.0022521872858028385
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "chains": [
+        {
+          "side": 128,
+          "replica": 0,
+          "burn": 512,
+          "kept": 32,
+          "seed": 1622262767133418274,
+          "shadow_seed": 312801171898277929
+        },
+        {
+          "side": 128,
+          "replica": 1,
+          "burn": 512,
+          "kept": 32,
+          "seed": 5112482850083228602,
+          "shadow_seed": 8681941391082814526
+        },
+        {
+          "side": 128,
+          "replica": 2,
+          "burn": 512,
+          "kept": 32,
+          "seed": 6735060704156373835,
+          "shadow_seed": 9152457453180066631
+        },
+        {
+          "side": 128,
+          "replica": 3,
+          "burn": 512,
+          "kept": 32,
+          "seed": 18183692235942496255,
+          "shadow_seed": 4433579197549809772
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "format": "retained-fk-root-validation-256/1",
+  "side": 256,
+  "threshold": 0.5,
+  "geodesics": "Selected heavy-heavy contact bundles on the reached children, root only.",
+  "samples": 384,
+  "chain_se": "Paired deletion of one entire chain, recomputing all fractions.",
+  "pooled": {
+    "integrated_best_path_scaled": {
+      "mean": 0.7645019659973596,
+      "chain_se": 0.16138500137943315
+    },
+    "half_probability_lower_scaled": {
+      "mean": 0.32462028826338,
+      "chain_se": 0.06975210860770446
+    },
+    "half_probability_lower_over_integrated": {
+      "mean": 0.42461668210347175,
+      "chain_se": 0.00550012468966942
+    },
+    "actual_heavy_only_scaled": {
+      "mean": 0.8922152125714243,
+      "chain_se": 0.19131347997588152
+    },
+    "integrated_best_path_over_actual_heavy_only": {
+      "mean": 0.8568582503699007,
+      "chain_se": 0.025437303557348186
+    },
+    "half_probability_lower_over_actual_heavy_only": {
+      "mean": 0.3638363073050531,
+      "chain_se": 0.015342781851380062
+    },
+    "shadow_heavy_only_scaled": {
+      "mean": 0.8392583671004559,
+      "chain_se": 0.18358974096345831
+    },
+    "integrated_best_path_over_shadow_heavy_only": {
+      "mean": 0.9109256409782708,
+      "chain_se": 0.00805658883472664
+    },
+    "half_probability_lower_over_shadow_heavy_only": {
+      "mean": 0.38679422331517166,
+      "chain_se": 0.0058588031737382565
+    },
+    "actual_heavy_scaled": {
+      "mean": 0.9991282043066197,
+      "chain_se": 0.21915278477195865
+    },
+    "integrated_best_path_over_actual_heavy": {
+      "mean": 0.765169037068584,
+      "chain_se": 0.013520905403013154
+    },
+    "half_probability_lower_over_actual_heavy": {
+      "mean": 0.3249035377683705,
+      "chain_se": 0.009197619089529286
+    },
+    "shadow_heavy_scaled": {
+      "mean": 0.9260425553845835,
+      "chain_se": 0.19529503874269205
+    },
+    "integrated_best_path_over_shadow_heavy": {
+      "mean": 0.8255581361267611,
+      "chain_se": 0.003552823893693489
+    },
+    "half_probability_lower_over_shadow_heavy": {
+      "mean": 0.35054575664567156,
+      "chain_se": 0.003464946848464327
+    }
+  },
+  "chains": [
+    {
+      "side": 256,
+      "replica": 0,
+      "burn": 384,
+      "kept": 96,
+      "seed": 13074981701041032033,
+      "shadow_seed": 16979545541198146046,
+      "root": {
+        "integrated_best_path_scaled": 1.2242799387263108,
+        "half_probability_lower_scaled": 0.5247379310474874,
+        "half_probability_lower_over_integrated": 0.42860943355275644,
+        "actual_heavy_only_scaled": 1.4158182798710186,
+        "integrated_best_path_over_actual_heavy_only": 0.8647154483962751,
+        "half_probability_lower_over_actual_heavy_only": 0.37062519852144526,
+        "shadow_heavy_only_scaled": 1.3603877349360118,
+        "integrated_best_path_over_shadow_heavy_only": 0.8999492624680984,
+        "half_probability_lower_over_shadow_heavy_only": 0.38572674361267256,
+        "actual_heavy_scaled": 1.6121621510868256,
+        "integrated_best_path_over_actual_heavy": 0.7594024818787444,
+        "half_probability_lower_over_actual_heavy": 0.325487067596606,
+        "shadow_heavy_scaled": 1.485760419167491,
+        "integrated_best_path_over_shadow_heavy": 0.8240089875407407,
+        "half_probability_lower_over_shadow_heavy": 0.3531780253922172
+      }
+    },
+    {
+      "side": 256,
+      "replica": 1,
+      "burn": 384,
+      "kept": 96,
+      "seed": 5330684938239484040,
+      "shadow_seed": 3043714178100703864,
+      "root": {
+        "integrated_best_path_scaled": 0.7195462866198291,
+        "half_probability_lower_scaled": 0.2942702061958092,
+        "half_probability_lower_over_integrated": 0.4089663329070674,
+        "actual_heavy_only_scaled": 0.9174531070805946,
+        "integrated_best_path_over_actual_heavy_only": 0.7842867183800598,
+        "half_probability_lower_over_actual_heavy_only": 0.320746863163611,
+        "shadow_heavy_only_scaled": 0.7954733406095329,
+        "integrated_best_path_over_shadow_heavy_only": 0.9045511016981104,
+        "half_probability_lower_over_shadow_heavy_only": 0.36993094698852397,
+        "actual_heavy_scaled": 0.9860711522969723,
+        "integrated_best_path_over_actual_heavy": 0.72971031040073,
+        "half_probability_lower_over_actual_heavy": 0.2984269497290645,
+        "shadow_heavy_scaled": 0.8596386750383923,
+        "integrated_best_path_over_shadow_heavy": 0.8370334042819717,
+        "half_probability_lower_over_shadow_heavy": 0.3423184818699168
+      }
+    },
+    {
+      "side": 256,
+      "replica": 2,
+      "burn": 384,
+      "kept": 96,
+      "seed": 6483980901980497472,
+      "shadow_seed": 13534635240973791305,
+      "root": {
+        "integrated_best_path_scaled": 0.6379791967227646,
+        "half_probability_lower_scaled": 0.27850227303270003,
+        "half_probability_lower_over_integrated": 0.4365381731306262,
+        "actual_heavy_only_scaled": 0.7008605109067503,
+        "integrated_best_path_over_actual_heavy_only": 0.910279844269394,
+        "half_probability_lower_over_actual_heavy_only": 0.3973719002549922,
+        "shadow_heavy_only_scaled": 0.692891556976671,
+        "integrated_best_path_over_shadow_heavy_only": 0.9207489834433712,
+        "half_probability_lower_over_shadow_heavy_only": 0.40194207914425045,
+        "actual_heavy_scaled": 0.8000557448476684,
+        "integrated_best_path_over_actual_heavy": 0.7974184309422547,
+        "half_probability_lower_over_actual_heavy": 0.34810358506422223,
+        "shadow_heavy_scaled": 0.7750645070139702,
+        "integrated_best_path_over_shadow_heavy": 0.8231304503681335,
+        "half_probability_lower_over_shadow_heavy": 0.3593278630518945
+      }
+    },
+    {
+      "side": 256,
+      "replica": 3,
+      "burn": 384,
+      "kept": 96,
+      "seed": 13704976556819905422,
+      "shadow_seed": 14210151566670275849,
+      "root": {
+        "integrated_best_path_scaled": 0.47620244192053435,
+        "half_probability_lower_scaled": 0.2009707427775235,
+        "half_probability_lower_over_integrated": 0.42202795510036517,
+        "actual_heavy_only_scaled": 0.5347289524273341,
+        "integrated_best_path_over_actual_heavy_only": 0.8905492020936475,
+        "half_probability_lower_over_actual_heavy_only": 0.37583665867584387,
+        "shadow_heavy_only_scaled": 0.5082808358796077,
+        "integrated_best_path_over_shadow_heavy_only": 0.9368884449409549,
+        "half_probability_lower_over_shadow_heavy_only": 0.39539311457559223,
+        "actual_heavy_scaled": 0.5982237689950125,
+        "integrated_best_path_over_actual_heavy": 0.7960272837713082,
+        "half_probability_lower_over_actual_heavy": 0.33594576677410326,
+        "shadow_heavy_scaled": 0.5837066203184804,
+        "integrated_best_path_over_shadow_heavy": 0.8158249801256495,
+        "half_probability_lower_over_shadow_heavy": 0.3443009480822239
+      }
+    }
+  ]
+}
