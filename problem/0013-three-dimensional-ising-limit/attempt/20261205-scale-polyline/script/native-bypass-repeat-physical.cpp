@@ -18,8 +18,8 @@ enum Model { native, full, stopped_far, full_far };
 
 class CoupledSW {
 public:
-    CoupledSW(const Graph& graph,int side)
-        : g(graph),side(side),area(side*side),deleted(g.n),near(g.n),colors(g.n),allowed(g.edges.size()),
+    CoupledSW(const Graph& graph,int side,int margin,unsigned active = (1u<<models)-1)
+        : g(graph),side(side),area(side*side),margin(margin),active(active),deleted(g.n),near(g.n),colors(g.n),allowed(g.edges.size()),
           clusters{Components(g.n),Components(g.n),Components(g.n),Components(g.n)} {
         for (auto& state : spin) state.resize(g.n);
         for (auto& totals : mass) totals.resize(g.n);
@@ -50,7 +50,7 @@ public:
         for (std::size_t j=0; j<g.edges.size(); ++j) {
             const auto [a,b] = g.edges[j];
             const unsigned removed = deleted[a]|deleted[b];
-            allowed[j] = ((1u<<models)-1)&~removed;
+            allowed[j] = active&~removed;
             for (unsigned bits=removed; bits; bits&=bits-1) ++edges[std::countr_zero(bits)-1];
         }
         return {vertices,edges};
@@ -75,7 +75,8 @@ public:
 
 private:
     const Graph& g;
-    int side,area;
+    int side,area,margin;
+    unsigned active;
     Rng rng;
     const Word cutoff = static_cast<Word>(-std::expm1(-2*beta)*0x1p53);
     std::vector<std::uint8_t> deleted,near,colors,allowed;
@@ -86,7 +87,7 @@ private:
     std::vector<int> touched;
 
     void exclude(int v) {
-        const int m = side/16,x = v/area,y = (v/side)%side,z = v%side;
+        const int m = margin,x = v/area,y = (v/side)%side,z = v%side;
         for (int i=-m; i<=m; ++i) for (int j=-m; j<=m; ++j) for (int k=-m; k<=m; ++k) {
             const int u = ((x+i+side)%side*side+(y+j+side)%side)*side+(z+k+side)%side;
             near[u] = 1;
@@ -119,7 +120,7 @@ private:
     }
 
     Variances sweep(bool measure) {
-        for (auto& c : clusters) c.reset();
+        for (unsigned bits=active; bits; bits&=bits-1) clusters[std::countr_zero(bits)].reset();
         for (std::size_t e=0; e<g.edges.size(); ++e) {
             if ((rng()>>11)>=cutoff) continue;
             const auto [a,b] = g.edges[e];
@@ -130,7 +131,8 @@ private:
         }
         random_spins();
         Variances out{};
-        for (int m=0; m<models; ++m) {
+        for (unsigned bits=active; bits; bits&=bits-1) {
+            const int m = std::countr_zero(bits);
             if (measure) out[m] = variance(m);
             for (int v=0; v<g.n; ++v) spin[m][v] = colors[clusters[m].root(v)];
         }
@@ -144,7 +146,7 @@ void measure(const Graph& graph,int side,const std::vector<Record>& a,const std:
     plan >> reports >> warm >> kept;
     if (reports<1 || warm<1 || kept<2 || kept%2) throw std::invalid_argument("bad conditional SW plan");
     Bottleneck paths(graph,side);
-    CoupledSW sw(graph,side);
+    CoupledSW sw(graph,side,side/16);
     for (int replicate=0; replicate<reports; ++replicate) {
         int shift,i,trial,key;
         Word hot,cold;
