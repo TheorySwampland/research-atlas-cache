@@ -132,3 +132,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Eliminate singly attached native Ward terms by a local flux correction](work/native-ward-multipole.md)
 
 [Right-angle orbit obstruction in the split Ward response](work/native-ward-split-orbit.md)
+
+[One derivative gain for the split Ward sector by half-space conditioning](work/native-ward-split-reflection.md)
