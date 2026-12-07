@@ -101,6 +101,7 @@ Credit collect(const Marks& first,const Marks& second,const vector<char>& near){
     }
     return c;
 }
+#ifndef TWO_EDGE_ROUTE_NO_MAIN
 int main(int argc,char**argv){
     if(argc!=5)return 1;
     int w=std::stoi(argv[1]),chain=std::stoi(argv[2]),warm=std::stoi(argv[3]),steps=std::stoi(argv[4]);
@@ -149,3 +150,4 @@ int main(int argc,char**argv){
     for(double v:sums)std::cout<<' '<<v;
     std::cout<<'\n';
 }
+#endif
