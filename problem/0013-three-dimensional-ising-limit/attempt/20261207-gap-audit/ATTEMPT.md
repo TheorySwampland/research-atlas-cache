@@ -1,6 +1,26 @@
 # 原三维临界 Ising 磁窗的非高斯判据
 
-**目标与状态**　在零场三维最近邻临界 Ising 无限自由态中，固定非零非负光滑体窗 \(F_W\)，目标是证明其归一负四阶 \(d_W=-\kappa_4(F_W)/\langle F_W^2\rangle^2\) 在无界宽度列上有正常数下界。该问题仍开放。已得到均匀实场的临界磁化下界，并在同宽二点有统一下界时把体窗四阶传到指定格点的损失降到对数幂。若一个场子极限非高斯，每个固定偶阶 \(2n\ge4\) 上，任意预先选定的 \(2n\) 枚正测试都能检出它。[Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+**目标与状态**　在零场三维最近邻临界 Ising 无限自由态中，固定非零非负光滑体窗 \(F_W\)，目标是证明其归一负四阶 \(d_W=-\kappa_4(F_W)/\langle F_W^2\rangle^2\) 在无界宽度列上有正常数下界。该问题仍开放。现在有逐半径的接线单臂下界、适用于任意符号外场的四阶判据，以及只在一个固定正半径薄壳上测原格二点的质量谱检验。[Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+
+## 接线单臂与原窗四阶
+
+记 \(w(r)\) 为半径 \(r\) 的立方外邻层全正时中心的磁化，\(B_r=\sum_{Q_r}g^2\)，\(\chi_r=\sum_{Q_r}g\)。每个充分大的半径都满足
+\[
+                  w(r)^2\chi_r\ge c(1+\log B_r).
+\]
+若更宽的 \(R\) 满足 \(\chi_R\ge K\chi_r\)（\(K\) 为固定窗常数），则同一 \(R\) 的原窗四阶 \(d_R\ge c(1+\log B_r)/(R^3 w(r)^4)\)。在剩余平方边际分支，可在正下密度的二幂宽上取固定比例 \(r=\lfloor\epsilon R\rfloor\)。[用实际磁化率增量选外场与半径](work/wired-arm-isotherm.md)
+
+## 任意实场下的响应
+
+给定各站外场幅度，全部取同号时逐对截断二点最小。设正窗系数 \(f\) 已按方差一归一，允许任意背景 \(|u_x|\le t f_x\) 与任意两枚系数绝对值由 \(f\) 支配的带号探针。它们的协方差与零场值的差至多为 \(t^2 d_R/2\)。当 \(d_R\to0\) 时，直至 \(o(d_R^{-1/2})\) 的剂量均得到居中高斯涨落与相应的中偏差率。[逐根比较、精确上确界与相反磁化的概率](work/signed-field-covariance.md)
+
+## 非高斯子极限的质量谱
+
+若一个原磁场子极限非高斯，其非接触二点函数的 Källén–Lehmann 质量测度 \(\rho(dm)\) 对每个 \(a>0\) 都满足 \(\int e^{am}\rho(dm)=\infty\)。证明结合原场的 Euclidean 重构、Baumann 定理和四阶无对角接触质量。在任何给定正半径薄壳内，这一条件都给出原宽二点和的有限阶检验；允许二点另有白噪声接触项。[质量谱的高质量尾及原格检验](work/magnetic-mass-tail.md)
+
+## 两组原电流全未接通的概率
+
+在 \(d_W\to0\) 时，各抽 \(r\) 份红流和 \(b\) 份蓝流，\(r\sqrt{d_W}\to s>0,\ b\sqrt{d_W}\to t>0\)。全部跨组配对均未接通的概率趋于 \(e^{-st/2}\)，当且仅当同尺度的接通配对过程可由 Poisson 过程逼近。若空事件概率保持正偏差，一份真实红流以一致正概率分别接通任意预先给定数目的蓝流。在四阶前缀记录宽上，这种偏差还迫使每组预先指定的分离正窗在每个固定偶阶 \(2n\ge6\) 上保有 \(c d_W^{B}\) 的归一累积量，指数依赖几何与阶数。[全空概率与多次接通](work/collision-void.md) · [在同一原宽向预设高阶测试传递](work/weak-gap-even-port.md)
 
 ## 均匀实场的临界等温线
 
