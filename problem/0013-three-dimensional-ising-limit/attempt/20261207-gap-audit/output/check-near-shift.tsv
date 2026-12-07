@@ -1,0 +1,8 @@
+# exact slice multiplicities (29 radii); exact 9 disjoint-path Bernoulli sums
+# log2_length restricted_count_over_leading_term (transverse tail truncated at n*rho^h<1e-7)
+10 0.996407394
+20 0.967166722
+40 0.988600903
+80 0.982363984
+160 0.991438184
+320 0.997249281
