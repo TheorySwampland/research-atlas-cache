@@ -1,0 +1,2927 @@
+{
+  "format": "retained-fk-exterior/1",
+  "factor_per_axis": 4,
+  "normalization": "4 times the three aligned axis patch estimates divided by (2 * child_side)^4.5",
+  "chain_se": "Delete an original chain and all ordered pairs containing it. Different host sizes use independent deletions.",
+  "panels": [
+    {
+      "child_side": 32,
+      "parent_side": 64,
+      "minimum_heavy_mass": 9,
+      "samples_per_chain": 32,
+      "ordered_pairs_per_sample": 12,
+      "root": {
+        "p75": {
+          "site_all_any_scaled": {
+            "mean": 0.0858695701851199,
+            "chain_se": 0.01065956792514095
+          },
+          "site_heavy_three_scaled": {
+            "mean": 0.03194009504901866,
+            "chain_se": 0.005404550668259112
+          },
+          "site_heavy_star_scaled": {
+            "mean": 0.02205239748582244,
+            "chain_se": 0.00416230230521794
+          },
+          "site_heavy_fixed_star_scaled": {
+            "mean": 0.012072577451666195,
+            "chain_se": 0.002792131859569208
+          },
+          "tile1_exact_scaled": {
+            "mean": 0.07531381507093707,
+            "chain_se": 0.010206222574332647
+          },
+          "tile1_aggregate_first_scaled": {
+            "mean": 0.04899035111712881,
+            "chain_se": 0.006433381445335495
+          },
+          "tile1_framewise_scaled": {
+            "mean": 0.07226644499284586,
+            "chain_se": 0.01010848323252938
+          },
+          "tile1_aggregate_first_share_of_exact": {
+            "mean": 0.6504829302696385,
+            "chain_se": 0.015859693075355227
+          },
+          "tile2_exact_scaled": {
+            "mean": 0.1011472902415941,
+            "chain_se": 0.011069625337931772
+          },
+          "tile2_aggregate_first_scaled": {
+            "mean": 0.07052059069682592,
+            "chain_se": 0.007889510954749863
+          },
+          "tile2_framewise_scaled": {
+            "mean": 0.09639232821684962,
+            "chain_se": 0.010819725098071881
+          },
+          "tile2_aggregate_first_share_of_exact": {
+            "mean": 0.6972069200112513,
+            "chain_se": 0.002900110687590559
+          },
+          "tile4_exact_scaled": {
+            "mean": 0.14570304658263922,
+            "chain_se": 0.01518412214435531
+          },
+          "tile4_aggregate_first_scaled": {
+            "mean": 0.11032545764121102,
+            "chain_se": 0.010667596383848559
+          },
+          "tile4_framewise_scaled": {
+            "mean": 0.13893198937044204,
+            "chain_se": 0.014735135730969934
+          },
+          "tile4_aggregate_first_share_of_exact": {
+            "mean": 0.7571938969624572,
+            "chain_se": 0.01256993669835765
+          },
+          "tile8_exact_scaled": {
+            "mean": 0.21917922096326947,
+            "chain_se": 0.018033624868712492
+          },
+          "tile8_aggregate_first_scaled": {
+            "mean": 0.184511998536562,
+            "chain_se": 0.015184989676538177
+          },
+          "tile8_framewise_scaled": {
+            "mean": 0.21013836953194875,
+            "chain_se": 0.01738860062425
+          },
+          "tile8_aggregate_first_share_of_exact": {
+            "mean": 0.8418316194648896,
+            "chain_se": 0.006068126142906465
+          },
+          "site_heavy_share_of_all": {
+            "mean": 0.8770722260350616,
+            "chain_se": 0.010122538451878455
+          }
+        },
+        "native": {
+          "site_all_any_scaled": {
+            "mean": 0.08907054015435278,
+            "chain_se": 0.011046401615178185
+          },
+          "site_heavy_three_scaled": {
+            "mean": 0.033284193370491266,
+            "chain_se": 0.005285365054287259
+          },
+          "site_heavy_star_scaled": {
+            "mean": 0.02326942514628172,
+            "chain_se": 0.004304439786054819
+          },
+          "site_heavy_fixed_star_scaled": {
+            "mean": 0.012850752177958686,
+            "chain_se": 0.00315844289776219
+          },
+          "tile1_exact_scaled": {
+            "mean": 0.07813541156550248,
+            "chain_se": 0.010612371004647155
+          },
+          "tile1_aggregate_first_scaled": {
+            "mean": 0.05078865899285727,
+            "chain_se": 0.0061967089530226135
+          },
+          "tile1_framewise_scaled": {
+            "mean": 0.07512561333245149,
+            "chain_se": 0.010535259607152448
+          },
+          "tile1_aggregate_first_share_of_exact": {
+            "mean": 0.6500082097894899,
+            "chain_se": 0.017547965253621428
+          },
+          "tile2_exact_scaled": {
+            "mean": 0.10476164915598929,
+            "chain_se": 0.011303112969255943
+          },
+          "tile2_aggregate_first_scaled": {
+            "mean": 0.07308012929370565,
+            "chain_se": 0.0075248205797154395
+          },
+          "tile2_framewise_scaled": {
+            "mean": 0.09996034639555881,
+            "chain_se": 0.011175009195847005
+          },
+          "tile2_aggregate_first_share_of_exact": {
+            "mean": 0.6975847543683653,
+            "chain_se": 0.010653785209764522
+          },
+          "tile4_exact_scaled": {
+            "mean": 0.15051095467060804,
+            "chain_se": 0.015510178517689181
+          },
+          "tile4_aggregate_first_scaled": {
+            "mean": 0.11397822455035009,
+            "chain_se": 0.010603304689184634
+          },
+          "tile4_framewise_scaled": {
+            "mean": 0.1435761863520047,
+            "chain_se": 0.0150351616531511
+          },
+          "tile4_aggregate_first_share_of_exact": {
+            "mean": 0.7572752747452203,
+            "chain_se": 0.010785511831303553
+          },
+          "tile8_exact_scaled": {
+            "mean": 0.22656895251323778,
+            "chain_se": 0.018109230279484623
+          },
+          "tile8_aggregate_first_scaled": {
+            "mean": 0.1902702930359708,
+            "chain_se": 0.015262088466469847
+          },
+          "tile8_framewise_scaled": {
+            "mean": 0.21712540220637083,
+            "chain_se": 0.017610833464513424
+          },
+          "tile8_aggregate_first_share_of_exact": {
+            "mean": 0.8397897899309652,
+            "chain_se": 0.004984125340701027
+          },
+          "site_heavy_share_of_all": {
+            "mean": 0.8772306918774656,
+            "chain_se": 0.01049700397162729
+          }
+        }
+      },
+      "axes": {
+        "x": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.02950344211421907,
+              "chain_se": 0.0020934968089773636
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.011419108525539437,
+              "chain_se": 0.0005483129396463354
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.008093145675957203,
+              "chain_se": 0.00043329571149504565
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0044992705807089806,
+              "chain_se": 0.0005527729087796734
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.025912668633585174,
+              "chain_se": 0.0019569205321264796
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.01659966398432706,
+              "chain_se": 0.000999145235498332
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.024840772606472845,
+              "chain_se": 0.00185894908412058
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6406003263906361,
+              "chain_se": 0.04167781757848462
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.034972297648588814,
+              "chain_se": 0.002667068816711746
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.02475347977630109,
+              "chain_se": 0.001842700424207675
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.03338067376342568,
+              "chain_se": 0.0026070034021262777
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.707802501998319,
+              "chain_se": 0.0106225014292412
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.04941978367666403,
+              "chain_se": 0.005072179317042772
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.036738133857417976,
+              "chain_se": 0.002221567153113183
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.04717434416194289,
+              "chain_se": 0.004768650427681025
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7433892082122909,
+              "chain_se": 0.038337587484051326
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.07411871881534655,
+              "chain_se": 0.005625078494592753
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.06159660243905649,
+              "chain_se": 0.003623566158640426
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.07097378034634784,
+              "chain_se": 0.0053340127849556065
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.831053253801018,
+              "chain_se": 0.023686262116358287
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.8782930660520002,
+              "chain_se": 0.004436937260349083
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.03080691024661064,
+              "chain_se": 0.0023746332021656186
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.012019464746117592,
+              "chain_se": 0.0005913326540914687
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.008495372642452518,
+              "chain_se": 0.0004587633433539427
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.004711399630953868,
+              "chain_se": 0.0006669646288475995
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.027100291335955262,
+              "chain_se": 0.0022360665742653684
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.017372306923756492,
+              "chain_se": 0.0012657784915497947
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.02612121489968936,
+              "chain_se": 0.0022088012380535194
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6410376445181538,
+              "chain_se": 0.03390808630566344
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.03640079700077573,
+              "chain_se": 0.002784113156532623
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.02591926543661914,
+              "chain_se": 0.0021559236747586003
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.03488394012296704,
+              "chain_se": 0.0028046052736925443
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.712052140948089,
+              "chain_se": 0.01246686034700082
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.051281071888903774,
+              "chain_se": 0.005330831017662807
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.03848970316637245,
+              "chain_se": 0.002698944074172075
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.0489821310972482,
+              "chain_se": 0.005082534111328742
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7505635461317429,
+              "chain_se": 0.03183096099314955
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.07654527861935397,
+              "chain_se": 0.0060068866835894805
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.06383869145566744,
+              "chain_se": 0.00391097563960849
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.07331205405716798,
+              "chain_se": 0.005799961686883646
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.8339990735826552,
+              "chain_se": 0.01995925390311718
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.8796822245079517,
+              "chain_se": 0.005390553362100672
+            }
+          }
+        },
+        "y": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.023518952075392008,
+              "chain_se": 0.0037189479874896124
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.007311709535618623,
+              "chain_se": 0.0009410819285865792
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.004830175622676809,
+              "chain_se": 0.000746143471335396
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0026533943600952625,
+              "chain_se": 0.0005002021443479295
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.02016888977959752,
+              "chain_se": 0.0035876792469436685
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.01364953925826766,
+              "chain_se": 0.002600305237358921
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.01924513719841339,
+              "chain_se": 0.0036088794824907624
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6767620532130273,
+              "chain_se": 0.013830662911281188
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.02889712705897788,
+              "chain_se": 0.0036734570585804215
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.020491884073921864,
+              "chain_se": 0.0028231980613937966
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.027336360324570805,
+              "chain_se": 0.003542439829473608
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.7091322273006153,
+              "chain_se": 0.02326398492265469
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.04286696179769933,
+              "chain_se": 0.005146982976541937
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.033427460049673785,
+              "chain_se": 0.004313921214320813
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.04072642618325063,
+              "chain_se": 0.0049227984840753865
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7797954099809294,
+              "chain_se": 0.00882974023003395
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.0652680789741377,
+              "chain_se": 0.007526637730777653
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.056038549924960164,
+              "chain_se": 0.006725910293616945
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.0627550570285597,
+              "chain_se": 0.007236113467048843
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.8585904596206254,
+              "chain_se": 0.00671314139628088
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.8575590321773021,
+              "chain_se": 0.017630624947135024
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.02428055997006595,
+              "chain_se": 0.003733492377723696
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.007564054646839698,
+              "chain_se": 0.0008572908417733331
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.0050709727220237255,
+              "chain_se": 0.0007393799545978264
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0028221824516852694,
+              "chain_se": 0.0004730623933552563
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.02079180589256187,
+              "chain_se": 0.003614684803300562
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.01407388718926603,
+              "chain_se": 0.0026435927962724756
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.019821337274670375,
+              "chain_se": 0.0036210211369920187
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6768958532024806,
+              "chain_se": 0.015531296295786723
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.029923113140588004,
+              "chain_se": 0.0036148497442623725
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.02122601986335723,
+              "chain_se": 0.002641326481909737
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.02826383745323817,
+              "chain_se": 0.0034954767914270215
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.7093519903370632,
+              "chain_se": 0.02168929808239075
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.044188899686560035,
+              "chain_se": 0.005123186361868659
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.03442520527950384,
+              "chain_se": 0.004271589364558913
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.041948075781516006,
+              "chain_se": 0.004903547337626031
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7790464465892595,
+              "chain_se": 0.008167719760441809
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.0677140241023153,
+              "chain_se": 0.007403575442028813
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.05770827854826048,
+              "chain_se": 0.006803432329422442
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.06497939784341054,
+              "chain_se": 0.007141682340664649
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.8522352542667346,
+              "chain_se": 0.0071561988282460385
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.856314925116836,
+              "chain_se": 0.017838324975057104
+            }
+          }
+        },
+        "z": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.03284717599550883,
+              "chain_se": 0.005763589043832071
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.0132092769878606,
+              "chain_se": 0.004602414914874448
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.009129076187188426,
+              "chain_se": 0.003536785680111117
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.004919912510861953,
+              "chain_se": 0.0019419662062747304
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.02923225665775438,
+              "chain_se": 0.005549210238562757
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.018741147874534073,
+              "chain_se": 0.0033475804676401464
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.028180535187959658,
+              "chain_se": 0.0054568598047648525
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6411119091472074,
+              "chain_se": 0.026790346100233047
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.03727786553402741,
+              "chain_se": 0.00650463162756904
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.025275226846602942,
+              "chain_se": 0.004800731255543452
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.035675294128853154,
+              "chain_se": 0.006330138804599566
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6780223729154126,
+              "chain_se": 0.015867120625242096
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.053416301108275846,
+              "chain_se": 0.007945727271817993
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.040159863734119235,
+              "chain_se": 0.005275888416414518
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.05103121902524854,
+              "chain_se": 0.0077106709835805904
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7518278671657634,
+              "chain_se": 0.017913649339925463
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.07979242317378521,
+              "chain_se": 0.009214987056890033
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.06687684617254532,
+              "chain_se": 0.007048910991829286
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.07640953215704119,
+              "chain_se": 0.008680968509180102
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.838135295463954,
+              "chain_se": 0.009210939658141253
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.8899473325119727,
+              "chain_se": 0.012116640829604891
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.03398306993767619,
+              "chain_se": 0.005935288918899944
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.013700673977533976,
+              "chain_se": 0.0045580145165406444
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.009703079781805474,
+              "chain_se": 0.0037236986009023007
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.005317170095319549,
+              "chain_se": 0.002194924605459866
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.03024331433698535,
+              "chain_se": 0.005728279922193869
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.019342464879834726,
+              "chain_se": 0.002861713083564253
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.02918306115809176,
+              "chain_se": 0.005622690110162811
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.639561678469225,
+              "chain_se": 0.03815196567191207
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.03843773901462555,
+              "chain_se": 0.006690539331180921
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.025934843993729296,
+              "chain_se": 0.004526720278657921
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.03681256881935356,
+              "chain_se": 0.006536447992206814
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6747234530069809,
+              "chain_se": 0.027152535145486427
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.05504098309514423,
+              "chain_se": 0.007956413398110547
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.04106331610447389,
+              "chain_se": 0.004824492114997229
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.05264597947324047,
+              "chain_se": 0.007720336720769157
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7460498304234783,
+              "chain_se": 0.02354745170627316
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.08230964979156852,
+              "chain_se": 0.009107407834677663
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.06872332303204283,
+              "chain_se": 0.006921231416424251
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.07883395030579246,
+              "chain_se": 0.008618877636420049
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.8349364042499253,
+              "chain_se": 0.009907644135624486
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.889952390777248,
+              "chain_se": 0.012358641897777658
+            }
+          }
+        }
+      },
+      "omit_original_chain": [
+        {
+          "p75": {
+            "site_all_any_scaled": 0.077433325505505,
+            "site_heavy_three_scaled": 0.027058197806278862,
+            "site_heavy_star_scaled": 0.018923236057162285,
+            "site_heavy_fixed_star_scaled": 0.00944348828246196,
+            "tile1_exact_scaled": 0.06730380235239863,
+            "tile1_aggregate_first_scaled": 0.047028844083535117,
+            "tile1_framewise_scaled": 0.06446213280914498,
+            "tile1_aggregate_first_share_of_exact": 0.6987546385164829,
+            "tile2_exact_scaled": 0.09213865486284097,
+            "tile2_aggregate_first_scaled": 0.06699668021662869,
+            "tile2_framewise_scaled": 0.0878469614695538,
+            "tile2_aggregate_first_share_of_exact": 0.7271289158319165,
+            "tile4_exact_scaled": 0.13526391455282766,
+            "tile4_aggregate_first_scaled": 0.10571583610915453,
+            "tile4_framewise_scaled": 0.1290373851629443,
+            "tile4_aggregate_first_share_of_exact": 0.7815523930284225,
+            "tile8_exact_scaled": 0.2060692086815834,
+            "tile8_aggregate_first_scaled": 0.1755857495176905,
+            "tile8_framewise_scaled": 0.1978218923467739,
+            "tile8_aggregate_first_share_of_exact": 0.8520717415332257,
+            "site_heavy_share_of_all": 0.8691839322800851
+          },
+          "native": {
+            "site_all_any_scaled": 0.08047443923229972,
+            "site_heavy_three_scaled": 0.028482200888295967,
+            "site_heavy_star_scaled": 0.019855922864129145,
+            "site_heavy_fixed_star_scaled": 0.00980783315996329,
+            "tile1_exact_scaled": 0.0699698549384872,
+            "tile1_aggregate_first_scaled": 0.04941026277362093,
+            "tile1_framewise_scaled": 0.06710737439227267,
+            "tile1_aggregate_first_share_of_exact": 0.7061650023007637,
+            "tile2_exact_scaled": 0.09569969633594155,
+            "tile2_aggregate_first_scaled": 0.07067301659638056,
+            "tile2_framewise_scaled": 0.09123411540543824,
+            "tile2_aggregate_first_share_of_exact": 0.7384873651875756,
+            "tile4_exact_scaled": 0.14008384477347136,
+            "tile4_aggregate_first_scaled": 0.10958387366638302,
+            "tile4_framewise_scaled": 0.13363270333021585,
+            "tile4_aggregate_first_share_of_exact": 0.7822734580392933,
+            "tile8_exact_scaled": 0.21365526085719466,
+            "tile8_aggregate_first_scaled": 0.18129455749507475,
+            "tile8_framewise_scaled": 0.20484739491207388,
+            "tile8_aggregate_first_share_of_exact": 0.8485377648446976,
+            "site_heavy_share_of_all": 0.8694668220863311
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.08950311892355481,
+            "site_heavy_three_scaled": 0.03270007375006874,
+            "site_heavy_star_scaled": 0.020908182331671316,
+            "site_heavy_fixed_star_scaled": 0.013403244782239199,
+            "tile1_exact_scaled": 0.07870333486547072,
+            "tile1_aggregate_first_scaled": 0.05325568398068315,
+            "tile1_framewise_scaled": 0.07566053025048426,
+            "tile1_aggregate_first_share_of_exact": 0.6766636264106752,
+            "tile2_exact_scaled": 0.10573695491378506,
+            "tile2_aggregate_first_scaled": 0.07653677484342003,
+            "tile2_framewise_scaled": 0.10092363161010587,
+            "tile2_aggregate_first_share_of_exact": 0.7238412994380816,
+            "tile4_exact_scaled": 0.15555950347334146,
+            "tile4_aggregate_first_scaled": 0.11866665133830337,
+            "tile4_framewise_scaled": 0.1484818009954072,
+            "tile4_aggregate_first_share_of_exact": 0.7628376839004215,
+            "tile8_exact_scaled": 0.2309619669492046,
+            "tile8_aggregate_first_scaled": 0.19531004728948398,
+            "tile8_framewise_scaled": 0.22143157789863244,
+            "tile8_aggregate_first_share_of_exact": 0.8456372703668499,
+            "site_heavy_share_of_all": 0.8793362266257084
+          },
+          "native": {
+            "site_all_any_scaled": 0.09280751831829548,
+            "site_heavy_three_scaled": 0.034174522695442036,
+            "site_heavy_star_scaled": 0.02225917934750517,
+            "site_heavy_fixed_star_scaled": 0.014546875841915607,
+            "tile1_exact_scaled": 0.08159843413159251,
+            "tile1_aggregate_first_scaled": 0.05572336636532817,
+            "tile1_framewise_scaled": 0.07858273548653527,
+            "tile1_aggregate_first_share_of_exact": 0.6828974962370475,
+            "tile2_exact_scaled": 0.10927586567898591,
+            "tile2_aggregate_first_scaled": 0.0795849730910019,
+            "tile2_framewise_scaled": 0.10443159792247836,
+            "tile2_aggregate_first_share_of_exact": 0.7282941443337049,
+            "tile4_exact_scaled": 0.16059990941236416,
+            "tile4_aggregate_first_scaled": 0.1229424263869647,
+            "tile4_framewise_scaled": 0.15331124782059985,
+            "tile4_aggregate_first_share_of_exact": 0.7655198987148352,
+            "tile8_exact_scaled": 0.23871834063902497,
+            "tile8_aggregate_first_scaled": 0.20140224963821665,
+            "tile8_framewise_scaled": 0.22883035208854163,
+            "tile8_aggregate_first_share_of_exact": 0.8436815080864047,
+            "site_heavy_share_of_all": 0.8792222398592757
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.08299853699281812,
+            "site_heavy_three_scaled": 0.03226324496790767,
+            "site_heavy_star_scaled": 0.022991603550811607,
+            "site_heavy_fixed_star_scaled": 0.012062648000816504,
+            "tile1_exact_scaled": 0.07249738229438663,
+            "tile1_aggregate_first_scaled": 0.05070574154266362,
+            "tile1_framewise_scaled": 0.06927108939770692,
+            "tile1_aggregate_first_share_of_exact": 0.6994147917888299,
+            "tile2_exact_scaled": 0.09828735965614517,
+            "tile2_aggregate_first_scaled": 0.07101588920644734,
+            "tile2_framewise_scaled": 0.09318034437346323,
+            "tile2_aggregate_first_share_of_exact": 0.7225332886639126,
+            "tile4_exact_scaled": 0.13888400048017502,
+            "tile4_aggregate_first_scaled": 0.10781893057866315,
+            "tile4_framewise_scaled": 0.13202139790150771,
+            "tile4_aggregate_first_share_of_exact": 0.7763236240739894,
+            "tile8_exact_scaled": 0.21203167115648586,
+            "tile8_aggregate_first_scaled": 0.17926179487126426,
+            "tile8_framewise_scaled": 0.20279521122519886,
+            "tile8_aggregate_first_share_of_exact": 0.8454482007028259,
+            "site_heavy_share_of_all": 0.8734778337196455
+          },
+          "native": {
+            "site_all_any_scaled": 0.085886108999451,
+            "site_heavy_three_scaled": 0.03354526745776335,
+            "site_heavy_star_scaled": 0.024421369656920433,
+            "site_heavy_fixed_star_scaled": 0.01316505732635657,
+            "tile1_exact_scaled": 0.07498952156553665,
+            "tile1_aggregate_first_scaled": 0.05278723424932101,
+            "tile1_framewise_scaled": 0.0718679777872549,
+            "tile1_aggregate_first_share_of_exact": 0.7039281375223593,
+            "tile2_exact_scaled": 0.10167319234460592,
+            "tile2_aggregate_first_scaled": 0.07353005102225517,
+            "tile2_framewise_scaled": 0.09655086261221885,
+            "tile2_aggregate_first_share_of_exact": 0.7231999834630566,
+            "tile4_exact_scaled": 0.1432575872167945,
+            "tile4_aggregate_first_scaled": 0.11153354030400688,
+            "tile4_framewise_scaled": 0.136340706453648,
+            "tile4_aggregate_first_share_of_exact": 0.7785524136688202,
+            "tile8_exact_scaled": 0.21912180616830784,
+            "tile8_aggregate_first_scaled": 0.18513911508243192,
+            "tile8_framewise_scaled": 0.20948720920886524,
+            "tile8_aggregate_first_share_of_exact": 0.8449141521781097,
+            "site_heavy_share_of_all": 0.8731274758996941
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.09354329931860168,
+            "site_heavy_three_scaled": 0.03573886367181937,
+            "site_heavy_star_scaled": 0.025386568003644545,
+            "site_heavy_fixed_star_scaled": 0.01338092874114712,
+            "tile1_exact_scaled": 0.08275074077149232,
+            "tile1_aggregate_first_scaled": 0.057218349472336505,
+            "tile1_framewise_scaled": 0.07967202751404744,
+            "tile1_aggregate_first_share_of_exact": 0.6914542267402669,
+            "tile2_exact_scaled": 0.10842619153360525,
+            "tile2_aggregate_first_scaled": 0.07855064733448477,
+            "tile2_framewise_scaled": 0.10361837541427567,
+            "tile2_aggregate_first_share_of_exact": 0.7244619240374135,
+            "tile4_exact_scaled": 0.1531047678242127,
+            "tile4_aggregate_first_scaled": 0.11930691080888646,
+            "tile4_framewise_scaled": 0.14618737342190913,
+            "tile4_aggregate_first_share_of_exact": 0.7792501337768183,
+            "tile8_exact_scaled": 0.227654037065804,
+            "tile8_aggregate_first_scaled": 0.19418150104030046,
+            "tile8_framewise_scaled": 0.2185047966571896,
+            "tile8_aggregate_first_share_of_exact": 0.8529675271437063,
+            "site_heavy_share_of_all": 0.8846249958497755
+          },
+          "native": {
+            "site_all_any_scaled": 0.09711409406736493,
+            "site_heavy_three_scaled": 0.0369347824404637,
+            "site_heavy_star_scaled": 0.026541228716572125,
+            "site_heavy_fixed_star_scaled": 0.013883242383599281,
+            "tile1_exact_scaled": 0.08598383562639356,
+            "tile1_aggregate_first_scaled": 0.05909411430217376,
+            "tile1_framewise_scaled": 0.08294436566374315,
+            "tile1_aggregate_first_share_of_exact": 0.6872700417662487,
+            "tile2_exact_scaled": 0.11239784226442376,
+            "tile2_aggregate_first_scaled": 0.08133706536701933,
+            "tile2_framewise_scaled": 0.10762480964209958,
+            "tile2_aggregate_first_share_of_exact": 0.7236532635178904,
+            "tile4_exact_scaled": 0.15810247727980214,
+            "tile4_aggregate_first_scaled": 0.12249844120518667,
+            "tile4_framewise_scaled": 0.15102008780355508,
+            "tile4_aggregate_first_share_of_exact": 0.7748040594480682,
+            "tile8_exact_scaled": 0.23478040238842368,
+            "tile8_aggregate_first_scaled": 0.19978019460218005,
+            "tile8_framewise_scaled": 0.22533665261600302,
+            "tile8_aggregate_first_share_of_exact": 0.8509236400049318,
+            "site_heavy_share_of_all": 0.8853898751992613
+          }
+        }
+      ],
+      "references": {
+        "tile1_exact_scaled": {
+          "interior_mixed": {
+            "mean": 0.14268057401447246,
+            "chain_se": 0.017301838617357304
+          },
+          "exterior_over_interior": {
+            "mean": 0.5278491174509699,
+            "chain_se": 0.09435100474997467
+          }
+        },
+        "site_heavy_three_scaled": {
+          "interior_mixed": {
+            "mean": 0.08076205715769902,
+            "chain_se": 0.012563942877919877
+          },
+          "exterior_over_interior": {
+            "mean": 0.3954839212014032,
+            "chain_se": 0.09051376821951697
+          }
+        },
+        "site_heavy_star_scaled": {
+          "interior_mixed": {
+            "mean": 0.057081467433211706,
+            "chain_se": 0.007735357001881623
+          },
+          "exterior_over_interior": {
+            "mean": 0.38633200016493785,
+            "chain_se": 0.08954697627237605
+          }
+        },
+        "hhalf": {
+          "root_reference": {
+            "mean": 0.12549349380424246,
+            "chain_se": 0.016447371521252287
+          },
+          "p75_exterior_over_hhalf": {
+            "site_heavy_three_scaled": {
+              "mean": 0.25451594406035166,
+              "chain_se": 0.054019337862777406
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.17572542462019597,
+              "chain_se": 0.04008722535623486
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.09620082353032765,
+              "chain_se": 0.025435160505954436
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.6001411928846226,
+              "chain_se": 0.11192298440654248
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.39038160172310565,
+              "chain_se": 0.0716223884800884
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.8059962885356746,
+              "chain_se": 0.1358118212676479
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.5619461898704575,
+              "chain_se": 0.09558319371934294
+            },
+            "tile4_exact_scaled": {
+              "mean": 1.161040641755673,
+              "chain_se": 0.19175072479701522
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.87913288806277,
+              "chain_se": 0.14111371154525207
+            },
+            "tile8_exact_scaled": {
+              "mean": 1.74653852019745,
+              "chain_se": 0.2659403320605078
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 1.4702913509156308,
+              "chain_se": 0.22389297384834334
+            }
+          }
+        }
+      }
+    },
+    {
+      "child_side": 64,
+      "parent_side": 128,
+      "minimum_heavy_mass": 12,
+      "samples_per_chain": 32,
+      "ordered_pairs_per_sample": 12,
+      "root": {
+        "p75": {
+          "site_all_any_scaled": {
+            "mean": 0.05022619719383854,
+            "chain_se": 0.0038369321094438463
+          },
+          "site_heavy_three_scaled": {
+            "mean": 0.02250416528390067,
+            "chain_se": 0.002613312551300406
+          },
+          "site_heavy_star_scaled": {
+            "mean": 0.014629548899734144,
+            "chain_se": 0.0017417307906580813
+          },
+          "site_heavy_fixed_star_scaled": {
+            "mean": 0.009244627563107548,
+            "chain_se": 0.001477896080917146
+          },
+          "tile1_exact_scaled": {
+            "mean": 0.04590371223907692,
+            "chain_se": 0.0035937648594247685
+          },
+          "tile1_aggregate_first_scaled": {
+            "mean": 0.029544131550262937,
+            "chain_se": 0.0033824667674970032
+          },
+          "tile1_framewise_scaled": {
+            "mean": 0.043894532178981635,
+            "chain_se": 0.003530105900966644
+          },
+          "tile1_aggregate_first_share_of_exact": {
+            "mean": 0.6436109436289251,
+            "chain_se": 0.03270573504225396
+          },
+          "tile2_exact_scaled": {
+            "mean": 0.06110061272195379,
+            "chain_se": 0.004354035346643847
+          },
+          "tile2_aggregate_first_scaled": {
+            "mean": 0.04111772258300086,
+            "chain_se": 0.0037676163804721483
+          },
+          "tile2_framewise_scaled": {
+            "mean": 0.05829283184477048,
+            "chain_se": 0.004329742108135263
+          },
+          "tile2_aggregate_first_share_of_exact": {
+            "mean": 0.6729510679395696,
+            "chain_se": 0.017010186491040892
+          },
+          "tile4_exact_scaled": {
+            "mean": 0.0871942250949322,
+            "chain_se": 0.008028689578169889
+          },
+          "tile4_aggregate_first_scaled": {
+            "mean": 0.06379051473505533,
+            "chain_se": 0.007507446867186963
+          },
+          "tile4_framewise_scaled": {
+            "mean": 0.08294887060890754,
+            "chain_se": 0.007695429993537763
+          },
+          "tile4_aggregate_first_share_of_exact": {
+            "mean": 0.7315910505036749,
+            "chain_se": 0.0199049784155117
+          },
+          "tile8_exact_scaled": {
+            "mean": 0.13315140591743035,
+            "chain_se": 0.011543017779536868
+          },
+          "tile8_aggregate_first_scaled": {
+            "mean": 0.10579196093774208,
+            "chain_se": 0.010177513851143129
+          },
+          "tile8_framewise_scaled": {
+            "mean": 0.1266953962533814,
+            "chain_se": 0.011155125775465033
+          },
+          "tile8_aggregate_first_share_of_exact": {
+            "mean": 0.7945237994959334,
+            "chain_se": 0.013970486430303668
+          },
+          "site_heavy_share_of_all": {
+            "mean": 0.9139396331743013,
+            "chain_se": 0.0022249776251395685
+          }
+        },
+        "native": {
+          "site_all_any_scaled": {
+            "mean": 0.0527581669161223,
+            "chain_se": 0.004525197741684444
+          },
+          "site_heavy_three_scaled": {
+            "mean": 0.023499549833565326,
+            "chain_se": 0.00281014967028349
+          },
+          "site_heavy_star_scaled": {
+            "mean": 0.015269648334060434,
+            "chain_se": 0.0019381692626676448
+          },
+          "site_heavy_fixed_star_scaled": {
+            "mean": 0.009754217339685525,
+            "chain_se": 0.001580835345875892
+          },
+          "tile1_exact_scaled": {
+            "mean": 0.04824324442787286,
+            "chain_se": 0.0042582997704822614
+          },
+          "tile1_aggregate_first_scaled": {
+            "mean": 0.03100814963328451,
+            "chain_se": 0.003457329186915255
+          },
+          "tile1_framewise_scaled": {
+            "mean": 0.04616234753849023,
+            "chain_se": 0.004208916941461016
+          },
+          "tile1_aggregate_first_share_of_exact": {
+            "mean": 0.642745943002319,
+            "chain_se": 0.024997060982801918
+          },
+          "tile2_exact_scaled": {
+            "mean": 0.06421280495051655,
+            "chain_se": 0.005308040671618542
+          },
+          "tile2_aggregate_first_scaled": {
+            "mean": 0.04339084435712436,
+            "chain_se": 0.003944069832963451
+          },
+          "tile2_framewise_scaled": {
+            "mean": 0.061267264598504526,
+            "chain_se": 0.00523249988295537
+          },
+          "tile2_aggregate_first_share_of_exact": {
+            "mean": 0.6757350716973363,
+            "chain_se": 0.006109402210196031
+          },
+          "tile4_exact_scaled": {
+            "mean": 0.09192682221258607,
+            "chain_se": 0.009066953388691349
+          },
+          "tile4_aggregate_first_scaled": {
+            "mean": 0.06737386609215383,
+            "chain_se": 0.007664956773966176
+          },
+          "tile4_framewise_scaled": {
+            "mean": 0.08750148221695063,
+            "chain_se": 0.008678074591772732
+          },
+          "tile4_aggregate_first_share_of_exact": {
+            "mean": 0.732907594002846,
+            "chain_se": 0.013632467565230606
+          },
+          "tile8_exact_scaled": {
+            "mean": 0.14061703389345873,
+            "chain_se": 0.013106238030689086
+          },
+          "tile8_aggregate_first_scaled": {
+            "mean": 0.11141637556892058,
+            "chain_se": 0.010724383185289326
+          },
+          "tile8_framewise_scaled": {
+            "mean": 0.13370947720475987,
+            "chain_se": 0.012692368579554148
+          },
+          "tile8_aggregate_first_share_of_exact": {
+            "mean": 0.7923391105898123,
+            "chain_se": 0.01580835672403143
+          },
+          "site_heavy_share_of_all": {
+            "mean": 0.914422301756096,
+            "chain_se": 0.003006366587122407
+          }
+        }
+      },
+      "axes": {
+        "x": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.016574068929325808,
+              "chain_se": 0.004563393964144115
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.007598479236261343,
+              "chain_se": 0.002970861464988372
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.004786993038069848,
+              "chain_se": 0.002176504128000728
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.002715335938940971,
+              "chain_se": 0.0011175226269123982
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.015096724510179776,
+              "chain_se": 0.004419027392879508
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.009741759855394076,
+              "chain_se": 0.0033652959975680485
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.014330385256157636,
+              "chain_se": 0.004324050316536898
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6452896354321874,
+              "chain_se": 0.039379642731471834
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.020164896001849945,
+              "chain_se": 0.004934303261189933
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.013437107678048926,
+              "chain_se": 0.003957236844897582
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.0191703461802333,
+              "chain_se": 0.004903097242480346
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6663613676369169,
+              "chain_se": 0.036412696486283064
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.028473443575554872,
+              "chain_se": 0.006326834885063267
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.020673241384465434,
+              "chain_se": 0.005478961520480104
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.026921237987416746,
+              "chain_se": 0.006158049283207822
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7260534304397906,
+              "chain_se": 0.031857967427663496
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.04386961629609566,
+              "chain_se": 0.007999491913233701
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.03445339110998508,
+              "chain_se": 0.006499793056335043
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.04181719851812179,
+              "chain_se": 0.007842931334370324
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.785358843292445,
+              "chain_se": 0.014266869935887312
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9108641079359788,
+              "chain_se": 0.018043190540647347
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.017521920079396205,
+              "chain_se": 0.0048583518970467645
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.007902972034750277,
+              "chain_se": 0.0030968143849084404
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.005021213927509591,
+              "chain_se": 0.0022679567487951732
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0028963862020501374,
+              "chain_se": 0.001216957854874061
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.015985136400196897,
+              "chain_se": 0.004698640285754515
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.010173465516024015,
+              "chain_se": 0.003361203841593211
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.015204354617924411,
+              "chain_se": 0.004605692782130204
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6364328249272057,
+              "chain_se": 0.01772146994198817
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.021016122274155044,
+              "chain_se": 0.005189074836990468
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.014023970541778992,
+              "chain_se": 0.0036881963647495265
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.019983077971100837,
+              "chain_se": 0.0051371718311771465
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6672958197918949,
+              "chain_se": 0.011511626926030423
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.029722025581752513,
+              "chain_se": 0.006848505251857426
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.021639372566721517,
+              "chain_se": 0.005210991082276985
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.02812854385026651,
+              "chain_se": 0.006653549760962904
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.728058473242374,
+              "chain_se": 0.007274990484183928
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.04613277930431848,
+              "chain_se": 0.00897403518035103
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.036168073452017245,
+              "chain_se": 0.0064558026325465525
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.04391742735452203,
+              "chain_se": 0.008741245318517357
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7839994467584909,
+              "chain_se": 0.02402827594024875
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9122936486277898,
+              "chain_se": 0.018027695613361094
+            }
+          }
+        },
+        "y": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.015996852730174545,
+              "chain_se": 0.0009393806568392273
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.0073062547103658095,
+              "chain_se": 0.0005731751677578364
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.005053119108981934,
+              "chain_se": 0.0007838490424970926
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0032773855253712208,
+              "chain_se": 0.000291754120096534
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.014591943734291827,
+              "chain_se": 0.0009370754634212662
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.00937814771988835,
+              "chain_se": 0.0007187971889044657
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.013932671421247619,
+              "chain_se": 0.0009122400895472039
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6426935225804918,
+              "chain_se": 0.02733403323848217
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.01963325928701808,
+              "chain_se": 0.0016879441474928925
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.01354832739481764,
+              "chain_se": 0.0013362181747254512
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.018765036232625328,
+              "chain_se": 0.0015971626148267165
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6900702118153188,
+              "chain_se": 0.016072394983684433
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.027952491611598174,
+              "chain_se": 0.0024806103666984774
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.020976995831738905,
+              "chain_se": 0.0018949510126271749
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.02665485827857415,
+              "chain_se": 0.002227338987090116
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7504517351517614,
+              "chain_se": 0.010182188857211241
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.04290357106357436,
+              "chain_se": 0.003918217119432071
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.034825338760564574,
+              "chain_se": 0.0033275054188682974
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.040777721444733774,
+              "chain_se": 0.0037435055483661947
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.8117118901119096,
+              "chain_se": 0.007423339261041678
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9121759123760221,
+              "chain_se": 0.008753235192359569
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.016629781564896553,
+              "chain_se": 0.0008627434018729448
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.007605934570617345,
+              "chain_se": 0.000530640818699891
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.0052295570738437195,
+              "chain_se": 0.0007733296060383919
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0034496383884359866,
+              "chain_se": 0.00032292989523065454
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.015161491258105857,
+              "chain_se": 0.0008740909954215057
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.0097827828458556,
+              "chain_se": 0.0007794857944347133
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.01447374856833724,
+              "chain_se": 0.0008714978710160907
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6452388277192315,
+              "chain_se": 0.025381503137383403
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.020626690072324323,
+              "chain_se": 0.001593510783537057
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.014185990211602603,
+              "chain_se": 0.001283942111616533
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.019700449757693934,
+              "chain_se": 0.0015035491384521552
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6877492298503349,
+              "chain_se": 0.017051293553198673
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.02973447920375564,
+              "chain_se": 0.0026934680257861584
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.022331743448572177,
+              "chain_se": 0.002009937588101629
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.02837746948368565,
+              "chain_se": 0.0024621963235071436
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7510386610622576,
+              "chain_se": 0.005692599188962907
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.045590276577665546,
+              "chain_se": 0.0037917029343248853
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.03676587322154141,
+              "chain_se": 0.0034822138563255583
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.04330301843719345,
+              "chain_se": 0.003645587990556878
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.8064411094086854,
+              "chain_se": 0.011253836275665731
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9117071802139556,
+              "chain_se": 0.008815121271975411
+            }
+          }
+        },
+        "z": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.017655275534338186,
+              "chain_se": 0.0006229832440199092
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.007599431337273517,
+              "chain_se": 0.0012322507500488848
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.004789436752682361,
+              "chain_se": 0.0008071319402608662
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0032519060987953575,
+              "chain_se": 0.0007428789575181229
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.016215043994605317,
+              "chain_se": 0.0005682244880411024
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.010424223974980489,
+              "chain_se": 0.0005316817391424303
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.015631475501576383,
+              "chain_se": 0.000606373155724902
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6428736165284897,
+              "chain_se": 0.04618451008024303
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.02130245743308577,
+              "chain_se": 0.0011083898417738516
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.01413228751013429,
+              "chain_se": 0.001022944456230487
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.02035744943191187,
+              "chain_se": 0.0011422203703318468
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6634111371669648,
+              "chain_se": 0.038336293361076794
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.03076828990777915,
+              "chain_se": 0.0029084985805014276
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.022140277518850955,
+              "chain_se": 0.002875254828076863
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.029372774342916675,
+              "chain_se": 0.00278602973763983
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7195810227091375,
+              "chain_se": 0.041559788433720886
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.04637821855776034,
+              "chain_se": 0.003926271541558485
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.0365132310671924,
+              "chain_se": 0.0031478919281199454
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.0441004762905258,
+              "chain_se": 0.003823950062110883
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7872926602758169,
+              "chain_se": 0.021631835808891157
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9184248619098735,
+              "chain_se": 0.004127020039394046
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.018606465271829544,
+              "chain_se": 0.0009032516059887198
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.007990643228197704,
+              "chain_se": 0.0013452595382764693
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.005018877332707124,
+              "chain_se": 0.0008684856203535875
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.003408192749199402,
+              "chain_se": 0.0007807219652782389
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.017096616769570104,
+              "chain_se": 0.0008189397610611227
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.011051901271404914,
+              "chain_se": 0.0005423842796508646
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.016484244352228603,
+              "chain_se": 0.0008531545474865119
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.646437913440041,
+              "chain_se": 0.043733494419024
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.02256999260403718,
+              "chain_se": 0.0016813626380340412
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.01518088360374276,
+              "chain_se": 0.0014494395025743392
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.021583736869709703,
+              "chain_se": 0.0016780593132618678
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6726135834456276,
+              "chain_se": 0.026803829103950693
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.03247031742707791,
+              "chain_se": 0.0033948361843579838
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.02340275007686015,
+              "chain_se": 0.0032133186941100235
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.030995468882998565,
+              "chain_se": 0.0032310111388563403
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7207428793826308,
+              "chain_se": 0.03914962992038406
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.0488939780114747,
+              "chain_se": 0.0047873742650330585
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.03848242889536191,
+              "chain_se": 0.003933392710097328
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.0464890314130445,
+              "chain_se": 0.004657495519918742
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7870586616276272,
+              "chain_se": 0.0218160420992915
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.91885355546035,
+              "chain_se": 0.0036909188089182783
+            }
+          }
+        }
+      },
+      "omit_original_chain": [
+        {
+          "p75": {
+            "site_all_any_scaled": 0.051988482852706734,
+            "site_heavy_three_scaled": 0.02411890657703579,
+            "site_heavy_star_scaled": 0.015555810199747819,
+            "site_heavy_fixed_star_scaled": 0.009499181737944232,
+            "tile1_exact_scaled": 0.047492372840780714,
+            "tile1_aggregate_first_scaled": 0.0324722435643162,
+            "tile1_framewise_scaled": 0.04529250210802563,
+            "tile1_aggregate_first_share_of_exact": 0.6837359689982253,
+            "tile2_exact_scaled": 0.06307282217460196,
+            "tile2_aggregate_first_scaled": 0.0446671317135732,
+            "tile2_framewise_scaled": 0.06004788258326299,
+            "tile2_aggregate_first_share_of_exact": 0.7081834960535454,
+            "tile4_exact_scaled": 0.09091633337526421,
+            "tile4_aggregate_first_scaled": 0.06859742235289451,
+            "tile4_framewise_scaled": 0.08632333801829203,
+            "tile4_aggregate_first_share_of_exact": 0.7545115361147852,
+            "tile8_exact_scaled": 0.1406234743181201,
+            "tile8_aggregate_first_scaled": 0.1146939684390685,
+            "tile8_framewise_scaled": 0.13382112050415207,
+            "tile8_aggregate_first_share_of_exact": 0.8156104021410141,
+            "site_heavy_share_of_all": 0.9135171914005578
+          },
+          "native": {
+            "site_all_any_scaled": 0.054332691588998616,
+            "site_heavy_three_scaled": 0.02507708711433115,
+            "site_heavy_star_scaled": 0.01626161608728397,
+            "site_heavy_fixed_star_scaled": 0.010089088209811501,
+            "tile1_exact_scaled": 0.049626155087458344,
+            "tile1_aggregate_first_scaled": 0.03415285171996071,
+            "tile1_framewise_scaled": 0.047331869127938686,
+            "tile1_aggregate_first_share_of_exact": 0.6882026556313225,
+            "tile2_exact_scaled": 0.06649499323068685,
+            "tile2_aggregate_first_scaled": 0.0473502258295632,
+            "tile2_framewise_scaled": 0.06324954732515528,
+            "tile2_aggregate_first_share_of_exact": 0.7120870839898289,
+            "tile4_exact_scaled": 0.0959639856078824,
+            "tile4_aggregate_first_scaled": 0.07243459184999063,
+            "tile4_framewise_scaled": 0.09113880634917644,
+            "tile4_aggregate_first_share_of_exact": 0.7548101654089794,
+            "tile8_exact_scaled": 0.1485990114270837,
+            "tile8_aggregate_first_scaled": 0.12080595957025923,
+            "tile8_framewise_scaled": 0.14136198135867398,
+            "tile8_aggregate_first_share_of_exact": 0.8129661052929528,
+            "site_heavy_share_of_all": 0.9133756056640261
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.04681957811562911,
+            "site_heavy_three_scaled": 0.02048042201386659,
+            "site_heavy_star_scaled": 0.013288893432950791,
+            "site_heavy_fixed_star_scaled": 0.008511367774784314,
+            "tile1_exact_scaled": 0.04270702113571911,
+            "tile1_aggregate_first_scaled": 0.027937425680771823,
+            "tile1_framewise_scaled": 0.04071300426583826,
+            "tile1_aggregate_first_share_of_exact": 0.6541647002723316,
+            "tile2_exact_scaled": 0.05708004805416849,
+            "tile2_aggregate_first_scaled": 0.039309707394680045,
+            "tile2_framewise_scaled": 0.05425461089389431,
+            "tile2_aggregate_first_share_of_exact": 0.6886768447947952,
+            "tile4_exact_scaled": 0.07927036318462856,
+            "tile4_aggregate_first_scaled": 0.058309673437796854,
+            "tile4_framewise_scaled": 0.07531716869845616,
+            "tile4_aggregate_first_share_of_exact": 0.7355797437434193,
+            "tile8_exact_scaled": 0.12275351409736018,
+            "tile8_aggregate_first_scaled": 0.098553023530543,
+            "tile8_framewise_scaled": 0.11657092555997456,
+            "tile8_aggregate_first_share_of_exact": 0.8028529712996818,
+            "site_heavy_share_of_all": 0.9121615968056498
+          },
+          "native": {
+            "site_all_any_scaled": 0.04863841859245602,
+            "site_heavy_three_scaled": 0.021264692965040986,
+            "site_heavy_star_scaled": 0.013677237369402552,
+            "site_heavy_fixed_star_scaled": 0.008758780991379413,
+            "tile1_exact_scaled": 0.044369761169031526,
+            "tile1_aggregate_first_scaled": 0.029517988923325886,
+            "tile1_framewise_scaled": 0.04232042976183483,
+            "tile1_aggregate_first_share_of_exact": 0.6652726574496048,
+            "tile2_exact_scaled": 0.05923544686654437,
+            "tile2_aggregate_first_scaled": 0.04169435782227831,
+            "tile2_framewise_scaled": 0.056324875246536996,
+            "tile2_aggregate_first_share_of_exact": 0.7038751292990904,
+            "tile4_exact_scaled": 0.08292703266550426,
+            "tile4_aggregate_first_scaled": 0.06205150504033915,
+            "tile4_framewise_scaled": 0.07886117571222821,
+            "tile4_aggregate_first_share_of_exact": 0.7482663137198101,
+            "tile8_exact_scaled": 0.12848254514849233,
+            "tile8_aggregate_first_scaled": 0.10382782295645678,
+            "tile8_framewise_scaled": 0.12190228893932734,
+            "tile8_aggregate_first_share_of_exact": 0.8081083919723016,
+            "site_heavy_share_of_all": 0.9122369199707785
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.05238379957502628,
+            "site_heavy_three_scaled": 0.023785537298145434,
+            "site_heavy_star_scaled": 0.01564410480160979,
+            "site_heavy_fixed_star_scaled": 0.010531641691723648,
+            "tile1_exact_scaled": 0.047969598505822504,
+            "tile1_aggregate_first_scaled": 0.0326601100867988,
+            "tile1_framewise_scaled": 0.04600050862273389,
+            "tile1_aggregate_first_share_of_exact": 0.6808501864537088,
+            "tile2_exact_scaled": 0.06337467068708676,
+            "tile2_aggregate_first_scaled": 0.04449180255184746,
+            "tile2_framewise_scaled": 0.060659506943264184,
+            "tile2_aggregate_first_share_of_exact": 0.7020439249542819,
+            "tile4_exact_scaled": 0.08978368696695428,
+            "tile4_aggregate_first_scaled": 0.06830733807407008,
+            "tile4_framewise_scaled": 0.0854432723372401,
+            "tile4_aggregate_first_share_of_exact": 0.7607989867826572,
+            "tile8_exact_scaled": 0.1367853577907794,
+            "tile8_aggregate_first_scaled": 0.10984838012904204,
+            "tile8_framewise_scaled": 0.13021203020672847,
+            "tile8_aggregate_first_share_of_exact": 0.8030711905367901,
+            "site_heavy_share_of_all": 0.9157334690302186
+          },
+          "native": {
+            "site_all_any_scaled": 0.05554944321340428,
+            "site_heavy_three_scaled": 0.025017749722881455,
+            "site_heavy_star_scaled": 0.016378766737518022,
+            "site_heavy_fixed_star_scaled": 0.011087208524858285,
+            "tile1_exact_scaled": 0.05093069903634187,
+            "tile1_aggregate_first_scaled": 0.03435916213869416,
+            "tile1_framewise_scaled": 0.04889872635590953,
+            "tile1_aggregate_first_share_of_exact": 0.6746257716623326,
+            "tile2_exact_scaled": 0.06696620172654033,
+            "tile2_aggregate_first_scaled": 0.04718555262178405,
+            "tile2_framewise_scaled": 0.06411984000000676,
+            "tile2_aggregate_first_share_of_exact": 0.7046174249880336,
+            "tile4_exact_scaled": 0.09445357207786503,
+            "tile4_aggregate_first_scaled": 0.07160348836787482,
+            "tile4_framewise_scaled": 0.08992541102298378,
+            "tile4_aggregate_first_share_of_exact": 0.7580813175477027,
+            "tile8_exact_scaled": 0.14486720799962646,
+            "tile8_aggregate_first_scaled": 0.11531261446158335,
+            "tile8_framewise_scaled": 0.13781089258157808,
+            "tile8_aggregate_first_share_of_exact": 0.7959883817315004,
+            "site_heavy_share_of_all": 0.9168534568507091
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.04971292823199205,
+            "site_heavy_three_scaled": 0.021631795246554866,
+            "site_heavy_star_scaled": 0.014029387164628171,
+            "site_heavy_fixed_star_scaled": 0.008436319047978001,
+            "tile1_exact_scaled": 0.04544585647398536,
+            "tile1_aggregate_first_scaled": 0.032150835478971546,
+            "tile1_framewise_scaled": 0.04357211371932877,
+            "tile1_aggregate_first_share_of_exact": 0.7074536156530729,
+            "tile2_exact_scaled": 0.06087490997195795,
+            "tile2_aggregate_first_scaled": 0.04355100963107252,
+            "tile2_framewise_scaled": 0.058209326958660504,
+            "tile2_aggregate_first_share_of_exact": 0.7154180540247913,
+            "tile4_exact_scaled": 0.08880651685288173,
+            "tile4_aggregate_first_scaled": 0.06802081377817433,
+            "tile4_framewise_scaled": 0.08471170338164209,
+            "tile4_aggregate_first_share_of_exact": 0.7659439440785487,
+            "tile8_exact_scaled": 0.13244327746346174,
+            "tile8_aggregate_first_scaled": 0.10880042398464049,
+            "tile8_framewise_scaled": 0.1261775087426704,
+            "tile8_aggregate_first_share_of_exact": 0.8214869494954637,
+            "site_heavy_share_of_all": 0.9141657530593686
+          },
+          "native": {
+            "site_all_any_scaled": 0.05251211426963029,
+            "site_heavy_three_scaled": 0.022638669532007716,
+            "site_heavy_star_scaled": 0.014760973142037193,
+            "site_heavy_fixed_star_scaled": 0.009081791632692907,
+            "tile1_exact_scaled": 0.0480463624186597,
+            "tile1_aggregate_first_scaled": 0.03380233286752499,
+            "tile1_framewise_scaled": 0.04609836490827784,
+            "tile1_aggregate_first_share_of_exact": 0.7035357343597197,
+            "tile2_exact_scaled": 0.06415457797829464,
+            "tile2_aggregate_first_scaled": 0.04556434222635423,
+            "tile2_framewise_scaled": 0.06137479582231897,
+            "tile2_aggregate_first_share_of_exact": 0.7102274484880872,
+            "tile4_exact_scaled": 0.09436269849909254,
+            "tile4_aggregate_first_scaled": 0.07265557652063984,
+            "tile4_framewise_scaled": 0.09008053578341461,
+            "tile4_aggregate_first_share_of_exact": 0.7699607755636465,
+            "tile8_exact_scaled": 0.1405193709986324,
+            "tile8_aggregate_first_scaled": 0.11539341118055135,
+            "tile8_framewise_scaled": 0.13376274593946058,
+            "tile8_aggregate_first_share_of_exact": 0.8211921983459093,
+            "site_heavy_share_of_all": 0.9149576833254017
+          }
+        }
+      ],
+      "references": {
+        "tile1_exact_scaled": {
+          "interior_mixed": {
+            "mean": 0.16957405121414165,
+            "chain_se": 0.015015351231027528
+          },
+          "exterior_over_interior": {
+            "mean": 0.27070009774731835,
+            "chain_se": 0.03160636699702235
+          }
+        },
+        "site_heavy_three_scaled": {
+          "interior_mixed": {
+            "mean": 0.11036058379275641,
+            "chain_se": 0.012451455468055822
+          },
+          "exterior_over_interior": {
+            "mean": 0.20391488075272166,
+            "chain_se": 0.03265434747262306
+          }
+        },
+        "site_heavy_star_scaled": {
+          "interior_mixed": {
+            "mean": 0.07899225389399982,
+            "chain_se": 0.008819750014260183
+          },
+          "exterior_over_interior": {
+            "mean": 0.18520232274123516,
+            "chain_se": 0.030324863998196498
+          }
+        },
+        "hhalf": {
+          "root_reference": {
+            "mean": 0.23974397746573614,
+            "chain_se": 0.019968417369819767
+          },
+          "p75_exterior_over_hhalf": {
+            "site_heavy_three_scaled": {
+              "mean": 0.09386748948518188,
+              "chain_se": 0.01327616467782588
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.06102154913078047,
+              "chain_se": 0.008777982653535799
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.03856041624415269,
+              "chain_se": 0.00690604782101809
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.19146972000845114,
+              "chain_se": 0.021533255896445974
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.12323200717100534,
+              "chain_se": 0.017264081764248825
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.254857758546557,
+              "chain_se": 0.027445145288079193
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.17150680078659053,
+              "chain_se": 0.020945452563090973
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.3636972491098087,
+              "chain_se": 0.04453936307456263
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.26607765254154164,
+              "chain_se": 0.037975017011220205
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.5553899927953776,
+              "chain_se": 0.06579447044962243
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.4412705672778025,
+              "chain_se": 0.055420770786877384
+            }
+          }
+        }
+      }
+    },
+    {
+      "child_side": 128,
+      "parent_side": 256,
+      "minimum_heavy_mass": 17,
+      "samples_per_chain": 32,
+      "ordered_pairs_per_sample": 12,
+      "root": {
+        "p75": {
+          "site_all_any_scaled": {
+            "mean": 0.055459940612612016,
+            "chain_se": 0.014595232581265945
+          },
+          "site_heavy_three_scaled": {
+            "mean": 0.024110639923795436,
+            "chain_se": 0.006554886137452585
+          },
+          "site_heavy_star_scaled": {
+            "mean": 0.014487898065908666,
+            "chain_se": 0.0037506827757022585
+          },
+          "site_heavy_fixed_star_scaled": {
+            "mean": 0.006940699464545711,
+            "chain_se": 0.001260413687185513
+          },
+          "tile1_exact_scaled": {
+            "mean": 0.05304657453446755,
+            "chain_se": 0.014403152036364922
+          },
+          "tile1_aggregate_first_scaled": {
+            "mean": 0.0352555477389184,
+            "chain_se": 0.007982700674000691
+          },
+          "tile1_framewise_scaled": {
+            "mean": 0.05092872715762389,
+            "chain_se": 0.01384730809572963
+          },
+          "tile1_aggregate_first_share_of_exact": {
+            "mean": 0.664614973696572,
+            "chain_se": 0.04821421668923994
+          },
+          "tile2_exact_scaled": {
+            "mean": 0.06927970336012852,
+            "chain_se": 0.018226635489845405
+          },
+          "tile2_aggregate_first_scaled": {
+            "mean": 0.04827461273132947,
+            "chain_se": 0.012182345319810302
+          },
+          "tile2_framewise_scaled": {
+            "mean": 0.06644557207077535,
+            "chain_se": 0.017763534165195587
+          },
+          "tile2_aggregate_first_share_of_exact": {
+            "mean": 0.6968074398412077,
+            "chain_se": 0.028681485948530896
+          },
+          "tile4_exact_scaled": {
+            "mean": 0.0944285047644371,
+            "chain_se": 0.02401807106946467
+          },
+          "tile4_aggregate_first_scaled": {
+            "mean": 0.07129611714128845,
+            "chain_se": 0.019886919785573665
+          },
+          "tile4_framewise_scaled": {
+            "mean": 0.09064095327658522,
+            "chain_se": 0.023485218767384592
+          },
+          "tile4_aggregate_first_share_of_exact": {
+            "mean": 0.7550274921661093,
+            "chain_se": 0.01658262755336092
+          },
+          "tile8_exact_scaled": {
+            "mean": 0.13566549577247616,
+            "chain_se": 0.02975511786194988
+          },
+          "tile8_aggregate_first_scaled": {
+            "mean": 0.10516545553089603,
+            "chain_se": 0.023912375119126018
+          },
+          "tile8_framewise_scaled": {
+            "mean": 0.1295808701747998,
+            "chain_se": 0.028333140750322627
+          },
+          "tile8_aggregate_first_share_of_exact": {
+            "mean": 0.7751820382337187,
+            "chain_se": 0.011208108668973555
+          },
+          "site_heavy_share_of_all": {
+            "mean": 0.9564845174465325,
+            "chain_se": 0.007158355006402073
+          }
+        },
+        "native": {
+          "site_all_any_scaled": {
+            "mean": 0.06463617092928567,
+            "chain_se": 0.02022803069497784
+          },
+          "site_heavy_three_scaled": {
+            "mean": 0.027784227124660294,
+            "chain_se": 0.008297246648854638
+          },
+          "site_heavy_star_scaled": {
+            "mean": 0.017045008334965434,
+            "chain_se": 0.0051276580338913596
+          },
+          "site_heavy_fixed_star_scaled": {
+            "mean": 0.008134776524608847,
+            "chain_se": 0.001978687338882841
+          },
+          "tile1_exact_scaled": {
+            "mean": 0.062034670625507715,
+            "chain_se": 0.020007624810683095
+          },
+          "tile1_aggregate_first_scaled": {
+            "mean": 0.044467109760406257,
+            "chain_se": 0.015336101000668241
+          },
+          "tile1_framewise_scaled": {
+            "mean": 0.059701822483119435,
+            "chain_se": 0.01941309968090854
+          },
+          "tile1_aggregate_first_share_of_exact": {
+            "mean": 0.7168106046511684,
+            "chain_se": 0.03623611674822858
+          },
+          "tile2_exact_scaled": {
+            "mean": 0.07774227601976236,
+            "chain_se": 0.021620458869208638
+          },
+          "tile2_aggregate_first_scaled": {
+            "mean": 0.055503672271738885,
+            "chain_se": 0.016823614855560522
+          },
+          "tile2_framewise_scaled": {
+            "mean": 0.0746273646390451,
+            "chain_se": 0.02105556588665693
+          },
+          "tile2_aggregate_first_share_of_exact": {
+            "mean": 0.7139445243104235,
+            "chain_se": 0.019169191366342552
+          },
+          "tile4_exact_scaled": {
+            "mean": 0.1053020289646156,
+            "chain_se": 0.028166059379027622
+          },
+          "tile4_aggregate_first_scaled": {
+            "mean": 0.08038618979709031,
+            "chain_se": 0.02468231821006312
+          },
+          "tile4_framewise_scaled": {
+            "mean": 0.10110100492728664,
+            "chain_se": 0.027590130411731886
+          },
+          "tile4_aggregate_first_share_of_exact": {
+            "mean": 0.7633869032485813,
+            "chain_se": 0.029074967786738504
+          },
+          "tile8_exact_scaled": {
+            "mean": 0.15096439465863415,
+            "chain_se": 0.034753051312303634
+          },
+          "tile8_aggregate_first_scaled": {
+            "mean": 0.11729539934684333,
+            "chain_se": 0.028886560498346606
+          },
+          "tile8_framewise_scaled": {
+            "mean": 0.14422149785373248,
+            "chain_se": 0.03309398074168056
+          },
+          "tile8_aggregate_first_share_of_exact": {
+            "mean": 0.7769739322445911,
+            "chain_se": 0.011009888011947869
+          },
+          "site_heavy_share_of_all": {
+            "mean": 0.9597516333907822,
+            "chain_se": 0.008207157372798963
+          }
+        }
+      },
+      "axes": {
+        "x": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.013893632466382162,
+              "chain_se": 0.00165034516238011
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.005883183891304118,
+              "chain_se": 0.0007492292294550702
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.0035222381761741417,
+              "chain_se": 0.0005005526347914756
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0017929873203380944,
+              "chain_se": 0.000325772881197998
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.013151298928126682,
+              "chain_se": 0.001658987051555749
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.009172874783891245,
+              "chain_se": 0.00124996544569316
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.012685614424252416,
+              "chain_se": 0.0016404950500692264
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6974881214412378,
+              "chain_se": 0.0374705830245916
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.016943316668857733,
+              "chain_se": 0.001050716466707775
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.01200662697933526,
+              "chain_se": 0.0013999193797351343
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.016265481896020693,
+              "chain_se": 0.0010716801374486315
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.708634986525617,
+              "chain_se": 0.04436988739042454
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.026110765569228533,
+              "chain_se": 0.0041932656180526055
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.02006406924462404,
+              "chain_se": 0.0037505341395190307
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.02502490457993387,
+              "chain_se": 0.004229171836609418
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7684213314782885,
+              "chain_se": 0.03426754034435136
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.037615620653468795,
+              "chain_se": 0.00505655722459682
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.029740851739686734,
+              "chain_se": 0.004199011306598438
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.03600675750613493,
+              "chain_se": 0.0048761959445993205
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7906516288451598,
+              "chain_se": 0.017335357540956976
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9465702335187236,
+              "chain_se": 0.007990066318193073
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.015874514509808552,
+              "chain_se": 0.0023136086399318813
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.007043046636075208,
+              "chain_se": 0.0015250159053706578
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.0044277472049240405,
+              "chain_se": 0.0014494059961513656
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0024989910472565193,
+              "chain_se": 0.0010543146731633053
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.015070784894002523,
+              "chain_se": 0.0022965645674410014
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.010451546594425385,
+              "chain_se": 0.0015150745403672114
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.014546327291697,
+              "chain_se": 0.002271689016447454
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6934971647418721,
+              "chain_se": 0.04331690514291218
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.019470790169937875,
+              "chain_se": 0.001413882414525705
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.013716727326422928,
+              "chain_se": 0.0008387677885083292
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.01872462528503488,
+              "chain_se": 0.0014437090443988553
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.7044771787228753,
+              "chain_se": 0.03879819169355996
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.02947232419910506,
+              "chain_se": 0.005237552288626068
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.0229775921290718,
+              "chain_se": 0.0048134458252748185
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.028272764714437838,
+              "chain_se": 0.005256945566320279
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7796328505971553,
+              "chain_se": 0.036598109587375784
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.04208774429116602,
+              "chain_se": 0.0064524053812248395
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.033506880013274426,
+              "chain_se": 0.005555926635406612
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.040330823330840135,
+              "chain_se": 0.006309506792630254
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7961196442715353,
+              "chain_se": 0.020608639561382182
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9493698144085339,
+              "chain_se": 0.008119387376939412
+            }
+          }
+        },
+        "y": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.020658882186883904,
+              "chain_se": 0.0077488443984970136
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.009192676384373044,
+              "chain_se": 0.003673703782410064
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.004735988553420611,
+              "chain_se": 0.0015342743709539344
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.002659535792493746,
+              "chain_se": 0.0010034329844613563
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.01985088511340412,
+              "chain_se": 0.007682856663927598
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.01329716119995253,
+              "chain_se": 0.004790586744888828
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.01896489358233128,
+              "chain_se": 0.007250944880876722
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6698523075413775,
+              "chain_se": 0.04433469818062083
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.02683874260825784,
+              "chain_se": 0.009960487221237626
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.01914426425223069,
+              "chain_se": 0.007116164873354759
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.025730240419532376,
+              "chain_se": 0.009662051716673193
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.7133070476386741,
+              "chain_se": 0.03227238863017348
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.03462118861383108,
+              "chain_se": 0.012244035982480056
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.02620664718962496,
+              "chain_se": 0.010089841671792218
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.03329871584879021,
+              "chain_se": 0.011962675693943886
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.756953999527199,
+              "chain_se": 0.021767938057127956
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.04853698433665461,
+              "chain_se": 0.01633534322244497
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.03721862686474829,
+              "chain_se": 0.012011265803415744
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.04628688928592304,
+              "chain_se": 0.015598038139497209
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7668096272030066,
+              "chain_se": 0.030654425465803256
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9608886353980579,
+              "chain_se": 0.009899399289509715
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.02529252546613255,
+              "chain_se": 0.0113118862151824
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.0103487265904126,
+              "chain_se": 0.004004704524350146
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.005417717083219031,
+              "chain_se": 0.0017210631806656384
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.0029497192766333074,
+              "chain_se": 0.0011778462219426168
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.024427197707003263,
+              "chain_se": 0.011241859731513914
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.017489440490427804,
+              "chain_se": 0.00818740179037978
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.02343124625238236,
+              "chain_se": 0.010852156991701582
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.7159822710819421,
+              "chain_se": 0.04884251434831162
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.029816420936034167,
+              "chain_se": 0.010887811321742467
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.021245200215611857,
+              "chain_se": 0.007751969386350623
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.028576506100643877,
+              "chain_se": 0.010520759974861994
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.7125335485835024,
+              "chain_se": 0.03746040040488939
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.03834135701163177,
+              "chain_se": 0.013330207055534856
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.029381854039880292,
+              "chain_se": 0.011544926328100369
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.03684422250785851,
+              "chain_se": 0.013012368206002111
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.76632274728739,
+              "chain_se": 0.0352571605063364
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.0535840981263694,
+              "chain_se": 0.017571719362630446
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.04163099110529475,
+              "chain_se": 0.013817489902615877
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.051071304952271725,
+              "chain_se": 0.016662152123816467
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7769280917468242,
+              "chain_se": 0.009893975219011013
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9657872140807771,
+              "chain_se": 0.011212455251695277
+            }
+          }
+        },
+        "z": {
+          "p75": {
+            "site_all_any_scaled": {
+              "mean": 0.02090742595934595,
+              "chain_se": 0.006578921727827438
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.009034779648118274,
+              "chain_se": 0.0029520030116566183
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.006229671336313913,
+              "chain_se": 0.002223549457298492
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.00248817635171387,
+              "chain_se": 0.0006913264041604551
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.02004439049293675,
+              "chain_se": 0.0064919129487963625
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.012785511755074606,
+              "chain_se": 0.003732329938315246
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.019278219151040197,
+              "chain_se": 0.006304506722790337
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.6378598421129328,
+              "chain_se": 0.07708681317013744
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.02549764408301295,
+              "chain_se": 0.008109439532457748
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.017123721499763545,
+              "chain_se": 0.005604599064296277
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.02444984975522224,
+              "chain_se": 0.007884091161366773
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.6715805367748354,
+              "chain_se": 0.055831434563758026
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.03369655058137747,
+              "chain_se": 0.00850063437694959
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.025025400707039423,
+              "chain_se": 0.007432694487254053
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.03231733284786111,
+              "chain_se": 0.008235762984367036
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7426695099429497,
+              "chain_se": 0.03342660215422318
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.04951289078235277,
+              "chain_se": 0.009007062248309786
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.038205976926461,
+              "chain_se": 0.008117095136604077
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.047287223382741786,
+              "chain_se": 0.008458067993261683
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7716369681262533,
+              "chain_se": 0.028396649241859428
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9587211037797118,
+              "chain_se": 0.008333005067227488
+            }
+          },
+          "native": {
+            "site_all_any_scaled": {
+              "mean": 0.023469130953344575,
+              "chain_se": 0.008026461286098704
+            },
+            "site_heavy_three_scaled": {
+              "mean": 0.010392453898172485,
+              "chain_se": 0.0033455131064412213
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.007199544046822362,
+              "chain_se": 0.0026141343566034874
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.002686066200719021,
+              "chain_se": 0.0007709229871762003
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.022536688024501927,
+              "chain_se": 0.00792594693471053
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.016526122675553076,
+              "chain_se": 0.007359144350002606
+            },
+            "tile1_framewise_scaled": {
+              "mean": 0.02172424893904007,
+              "chain_se": 0.0077262303883134835
+            },
+            "tile1_aggregate_first_share_of_exact": {
+              "mean": 0.7332986398705011,
+              "chain_se": 0.07193048013675853
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.028455064913790313,
+              "chain_se": 0.009640247108339611
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.02054174472970409,
+              "chain_se": 0.009034847445774607
+            },
+            "tile2_framewise_scaled": {
+              "mean": 0.02732623325336625,
+              "chain_se": 0.009400436601636102
+            },
+            "tile2_aggregate_first_share_of_exact": {
+              "mean": 0.7219011726713316,
+              "chain_se": 0.06348635404632055
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.03748834775387877,
+              "chain_se": 0.010255105717565627
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.028026743628138097,
+              "chain_se": 0.009431946211254625
+            },
+            "tile4_framewise_scaled": {
+              "mean": 0.03598401770499034,
+              "chain_se": 0.009989134724067438
+            },
+            "tile4_aggregate_first_share_of_exact": {
+              "mean": 0.7476121330324109,
+              "chain_se": 0.043075341291808567
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.05529255224109875,
+              "chain_se": 0.01151201729028756
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.04215752822827421,
+              "chain_se": 0.010007609023380925
+            },
+            "tile8_framewise_scaled": {
+              "mean": 0.05281936957062054,
+              "chain_se": 0.010850682646022245
+            },
+            "tile8_aggregate_first_share_of_exact": {
+              "mean": 0.7624449680754415,
+              "chain_se": 0.031109742855545002
+            },
+            "site_heavy_share_of_all": {
+              "mean": 0.9602693883000485,
+              "chain_se": 0.008948603037346264
+            }
+          }
+        }
+      },
+      "omit_original_chain": [
+        {
+          "p75": {
+            "site_all_any_scaled": 0.0486479692717694,
+            "site_heavy_three_scaled": 0.019346658399930067,
+            "site_heavy_star_scaled": 0.011753207970590058,
+            "site_heavy_fixed_star_scaled": 0.006354177098122212,
+            "tile1_exact_scaled": 0.0464129556773211,
+            "tile1_aggregate_first_scaled": 0.03435914681226562,
+            "tile1_framewise_scaled": 0.04476151805360926,
+            "tile1_aggregate_first_share_of_exact": 0.7402921514230267,
+            "tile2_exact_scaled": 0.06010418359771089,
+            "tile2_aggregate_first_scaled": 0.04539701006692816,
+            "tile2_framewise_scaled": 0.05769098334636871,
+            "tile2_aggregate_first_share_of_exact": 0.7553053273425901,
+            "tile4_exact_scaled": 0.07997026975954213,
+            "tile4_aggregate_first_scaled": 0.06164272278983438,
+            "tile4_framewise_scaled": 0.07659692575369016,
+            "tile4_aggregate_first_share_of_exact": 0.7708204933556463,
+            "tile8_exact_scaled": 0.11733000852442879,
+            "tile8_aggregate_first_scaled": 0.0941464651300391,
+            "tile8_framewise_scaled": 0.1126137071706522,
+            "tile8_aggregate_first_share_of_exact": 0.8024073833629464,
+            "site_heavy_share_of_all": 0.9540574123050747
+          },
+          "native": {
+            "site_all_any_scaled": 0.05348641299254571,
+            "site_heavy_three_scaled": 0.02170429031078432,
+            "site_heavy_star_scaled": 0.013215516469851233,
+            "site_heavy_fixed_star_scaled": 0.0068928122997628325,
+            "tile1_exact_scaled": 0.051094917982178835,
+            "tile1_aggregate_first_scaled": 0.037594538897226235,
+            "tile1_framewise_scaled": 0.04926517427044683,
+            "tile1_aggregate_first_share_of_exact": 0.735778437110686,
+            "tile2_exact_scaled": 0.06607017806375855,
+            "tile2_aggregate_first_scaled": 0.04935239042521459,
+            "tile2_framewise_scaled": 0.06339197889463646,
+            "tile2_aggregate_first_share_of_exact": 0.7469692359174348,
+            "tile4_exact_scaled": 0.08754694936336212,
+            "tile4_aggregate_first_scaled": 0.06681552426847963,
+            "tile4_framewise_scaled": 0.08377587155291122,
+            "tile4_aggregate_first_share_of_exact": 0.7631964877629595,
+            "tile8_exact_scaled": 0.12915043090288236,
+            "tile8_aggregate_first_scaled": 0.10286060350081627,
+            "tile8_framewise_scaled": 0.12384863728761791,
+            "tile8_aggregate_first_share_of_exact": 0.7964402656787469,
+            "site_heavy_share_of_all": 0.9552878034520622
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.05274070467991502,
+            "site_heavy_three_scaled": 0.024200855253487436,
+            "site_heavy_star_scaled": 0.01494654388049336,
+            "site_heavy_fixed_star_scaled": 0.006209324789476037,
+            "tile1_exact_scaled": 0.05026716987746719,
+            "tile1_aggregate_first_scaled": 0.03830295359646923,
+            "tile1_framewise_scaled": 0.04781388122829629,
+            "tile1_aggregate_first_share_of_exact": 0.761987469949824,
+            "tile2_exact_scaled": 0.06179710147777465,
+            "tile2_aggregate_first_scaled": 0.04636497705610319,
+            "tile2_framewise_scaled": 0.05868893092165365,
+            "tile2_aggregate_first_share_of_exact": 0.750277536443653,
+            "tile4_exact_scaled": 0.08682034858945067,
+            "tile4_aggregate_first_scaled": 0.06821937501412176,
+            "tile4_framewise_scaled": 0.08284349833192667,
+            "tile4_aggregate_first_share_of_exact": 0.785753295425157,
+            "tile8_exact_scaled": 0.13174764434916142,
+            "tile8_aggregate_first_scaled": 0.10449818058199245,
+            "tile8_framewise_scaled": 0.125030840332584,
+            "tile8_aggregate_first_share_of_exact": 0.7931692524615344,
+            "site_heavy_share_of_all": 0.9531000805268002
+          },
+          "native": {
+            "site_all_any_scaled": 0.05958738529504141,
+            "site_heavy_three_scaled": 0.028035930772906188,
+            "site_heavy_star_scaled": 0.017834907618331876,
+            "site_heavy_fixed_star_scaled": 0.007876031887159721,
+            "tile1_exact_scaled": 0.056918207529937107,
+            "tile1_aggregate_first_scaled": 0.04425798731553896,
+            "tile1_framewise_scaled": 0.054214137093421134,
+            "tile1_aggregate_first_share_of_exact": 0.7775716986916834,
+            "tile2_exact_scaled": 0.06992903465743439,
+            "tile2_aggregate_first_scaled": 0.052437579008824745,
+            "tile2_framewise_scaled": 0.06650065072197672,
+            "tile2_aggregate_first_share_of_exact": 0.7498684811781531,
+            "tile4_exact_scaled": 0.09752569518332166,
+            "tile4_aggregate_first_scaled": 0.07720842266562773,
+            "tile4_framewise_scaled": 0.09307890560797957,
+            "tile4_aggregate_first_share_of_exact": 0.7916726204360502,
+            "tile8_exact_scaled": 0.1470079770739782,
+            "tile8_aggregate_first_scaled": 0.11779866972383725,
+            "tile8_framewise_scaled": 0.13962849824805218,
+            "tile8_aggregate_first_share_of_exact": 0.8013080110922003,
+            "site_heavy_share_of_all": 0.9552056571724348
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.05061282875158213,
+            "site_heavy_three_scaled": 0.02300782785156722,
+            "site_heavy_star_scaled": 0.013567066921799171,
+            "site_heavy_fixed_star_scaled": 0.00716903997939274,
+            "tile1_exact_scaled": 0.048251282351884583,
+            "tile1_aggregate_first_scaled": 0.036627353326221135,
+            "tile1_framewise_scaled": 0.04649096301790355,
+            "tile1_aggregate_first_share_of_exact": 0.7590959564371154,
+            "tile2_exact_scaled": 0.06855279967930983,
+            "tile2_aggregate_first_scaled": 0.05303426648899734,
+            "tile2_framewise_scaled": 0.06611033335090466,
+            "tile2_aggregate_first_share_of_exact": 0.7736265584643045,
+            "tile4_exact_scaled": 0.09408695696887055,
+            "tile4_aggregate_first_scaled": 0.07492801135641179,
+            "tile4_framewise_scaled": 0.0906335852685678,
+            "tile4_aggregate_first_share_of_exact": 0.7963698026837274,
+            "tile8_exact_scaled": 0.12974305674591352,
+            "tile8_aggregate_first_scaled": 0.10528167771364569,
+            "tile8_framewise_scaled": 0.12405644424745801,
+            "tile8_aggregate_first_share_of_exact": 0.8114629048691787,
+            "site_heavy_share_of_all": 0.953340952127207
+          },
+          "native": {
+            "site_all_any_scaled": 0.06123412636134162,
+            "site_heavy_three_scaled": 0.026352123205773143,
+            "site_heavy_star_scaled": 0.01581265466059752,
+            "site_heavy_fixed_star_scaled": 0.007770504565693651,
+            "tile1_exact_scaled": 0.05868335291658392,
+            "tile1_aggregate_first_scaled": 0.04644535034527235,
+            "tile1_framewise_scaled": 0.05678601302253333,
+            "tile1_aggregate_first_share_of_exact": 0.7914569982272927,
+            "tile2_exact_scaled": 0.07661905516094217,
+            "tile2_aggregate_first_scaled": 0.059411112625001414,
+            "tile2_framewise_scaled": 0.07402753457446828,
+            "tile2_aggregate_first_share_of_exact": 0.7754091002584852,
+            "tile4_exact_scaled": 0.10472366491497571,
+            "tile4_aggregate_first_scaled": 0.08420643465034225,
+            "tile4_framewise_scaled": 0.10094500121663483,
+            "tile4_aggregate_first_share_of_exact": 0.8040821978366472,
+            "tile8_exact_scaled": 0.1440151762296106,
+            "tile8_aggregate_first_scaled": 0.11705657972624309,
+            "tile8_framewise_scaled": 0.1378300285890362,
+            "tile8_aggregate_first_share_of_exact": 0.812807252616307,
+            "site_heavy_share_of_all": 0.9583439236202109
+          }
+        },
+        {
+          "p75": {
+            "site_all_any_scaled": 0.06983825974718152,
+            "site_heavy_three_scaled": 0.029887218190197018,
+            "site_heavy_star_scaled": 0.017684773490752072,
+            "site_heavy_fixed_star_scaled": 0.008030255991191854,
+            "tile1_exact_scaled": 0.06725489023119735,
+            "tile1_aggregate_first_scaled": 0.04657078063597026,
+            "tile1_framewise_scaled": 0.06464854633068645,
+            "tile1_aggregate_first_share_of_exact": 0.6924519611269486,
+            "tile2_exact_scaled": 0.08666472868571873,
+            "tile2_aggregate_first_scaled": 0.06302111857960953,
+            "tile2_framewise_scaled": 0.08329204066417413,
+            "tile2_aggregate_first_share_of_exact": 0.7271830136127182,
+            "tile4_exact_scaled": 0.116836443739885,
+            "tile4_aggregate_first_scaled": 0.09245888138729683,
+            "tile4_framewise_scaled": 0.11248980375215628,
+            "tile4_aggregate_first_share_of_exact": 0.7913530952135076,
+            "tile8_exact_scaled": 0.16384127347040095,
+            "tile8_aggregate_first_scaled": 0.13153342883785243,
+            "tile8_framewise_scaled": 0.15662248894850492,
+            "tile8_aggregate_first_share_of_exact": 0.8028100981625661,
+            "site_heavy_share_of_all": 0.9630092512995582
+          },
+          "native": {
+            "site_all_any_scaled": 0.08423675906821396,
+            "site_heavy_three_scaled": 0.03504456420917752,
+            "site_heavy_star_scaled": 0.021316954591081107,
+            "site_heavy_fixed_star_scaled": 0.009999757345819186,
+            "tile1_exact_scaled": 0.08144220407333098,
+            "tile1_aggregate_first_scaled": 0.061777779859323874,
+            "tile1_framewise_scaled": 0.07854196554607647,
+            "tile1_aggregate_first_share_of_exact": 0.7585474946588975,
+            "tile2_exact_scaled": 0.09835083619691432,
+            "tile2_aggregate_first_scaled": 0.07452695804914772,
+            "tile2_framewise_scaled": 0.09458929436509858,
+            "tile2_aggregate_first_share_of_exact": 0.7577663894990447,
+            "tile4_exact_scaled": 0.1314118063968029,
+            "tile4_aggregate_first_scaled": 0.10572239729155639,
+            "tile4_framewise_scaled": 0.12660424133162107,
+            "tile4_aggregate_first_share_of_exact": 0.8045121682014144,
+            "tile8_exact_scaled": 0.1836839944280655,
+            "tile8_aggregate_first_scaled": 0.14855040903630454,
+            "tile8_framewise_scaled": 0.17557882729022334,
+            "tile8_aggregate_first_share_of_exact": 0.8087281066531903,
+            "site_heavy_share_of_all": 0.966824993912456
+          }
+        }
+      ],
+      "references": {
+        "hhalf": {
+          "root_reference": {
+            "mean": 0.32462028826338,
+            "chain_se": 0.0697521086077045
+          },
+          "p75_exterior_over_hhalf": {
+            "site_heavy_three_scaled": {
+              "mean": 0.07427336120234518,
+              "chain_se": 0.0272782808261866
+            },
+            "site_heavy_star_scaled": {
+              "mean": 0.04463029141959833,
+              "chain_se": 0.01596713813916966
+            },
+            "site_heavy_fixed_star_scaled": {
+              "mean": 0.021380978686441152,
+              "chain_se": 0.006553620930520962
+            },
+            "tile1_exact_scaled": {
+              "mean": 0.16341114974128887,
+              "chain_se": 0.05997372161258658
+            },
+            "tile1_aggregate_first_scaled": {
+              "mean": 0.10860549698703328,
+              "chain_se": 0.03638567299810521
+            },
+            "tile2_exact_scaled": {
+              "mean": 0.2134176632358806,
+              "chain_se": 0.07700497900177802
+            },
+            "tile2_aggregate_first_scaled": {
+              "mean": 0.148711015536287,
+              "chain_se": 0.052505258731075505
+            },
+            "tile4_exact_scaled": {
+              "mean": 0.2908891039115298,
+              "chain_se": 0.10311990284538243
+            },
+            "tile4_aggregate_first_scaled": {
+              "mean": 0.21962927062476909,
+              "chain_se": 0.08181858143512456
+            },
+            "tile8_exact_scaled": {
+              "mean": 0.41792056959300167,
+              "chain_se": 0.1380271057313146
+            },
+            "tile8_aggregate_first_scaled": {
+              "mean": 0.3239645189568997,
+              "chain_se": 0.10874581821982195
+            }
+          }
+        }
+      }
+    }
+  ]
+}
