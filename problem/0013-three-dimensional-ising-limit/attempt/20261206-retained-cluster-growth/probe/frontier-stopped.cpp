@@ -24,6 +24,7 @@ double log_cosh_offset(double x) { return std::log1p(std::exp(-2 * x)) - std::lo
 #include "frontier-stopped-cycle.hpp"
 #include "frontier-stopped-face.hpp"
 #include "frontier-stopped-face-hist.hpp"
+#include "frontier-stopped-face-dyadic.hpp"
 
 
 double log_sinh_sq(double x) { return 2 * (x - std::log(2.) + std::log(-std::expm1(-2 * x))); }
@@ -62,7 +63,8 @@ class StoppedRecord : public BridgeRecord {
     std::vector<int> dense, bare_mass, seam_root;
     std::array<int, 64> source{};
     bool feedback, diagonal_windows, plane_response, cut_response, tree_response, outlet_response, bypass_response;
-    bool cycle_response, face_response, face_hist_response;
+    bool cycle_response, face_response, face_maximum, face_hist_response, face_dyadic_response;
+    bool face_thick_response;
     FaceHistogram face_histogram;
 
     static std::pair<int, int> pair(int a, int b) { return {std::min(a, b), std::max(a, b)}; }
@@ -73,8 +75,10 @@ class StoppedRecord : public BridgeRecord {
           diagonal_windows(mode == "--diagonal"), plane_response(mode == "--plane"),
           cut_response(mode == "--cut"), tree_response(mode == "--tree"),
           outlet_response(mode == "--outlet"), bypass_response(mode == "--bypass"),
-          cycle_response(mode == "--cycle"), face_response(mode == "--face"),
-          face_hist_response(mode == "--face-hist") {
+          cycle_response(mode == "--cycle"), face_response(mode == "--face" || mode == "--face-maximum"),
+          face_maximum(mode == "--face-maximum"),
+          face_hist_response(mode == "--face-hist"), face_dyadic_response(mode == "--face-dyadic"),
+          face_thick_response(mode == "--face-thick") {
         const std::array<int, 3> strides{area, L, 1};
         for (int d = 0; d < 3; ++d)
             for (int plane = 1; plane < 4; ++plane)
@@ -102,7 +106,8 @@ class StoppedRecord : public BridgeRecord {
                 dense[root] = static_cast<int>(bare_mass.size());
                 bare_mass.push_back(f.mass(root));
                 if (diagonal_windows || plane_response || cut_response || tree_response || outlet_response ||
-                    bypass_response || cycle_response || face_response || face_hist_response)
+                    bypass_response || cycle_response || face_response || face_hist_response || face_dyadic_response ||
+                    face_thick_response)
                     seam_root.push_back(root);
             }
             return dense[root];
@@ -212,7 +217,8 @@ class StoppedRecord : public BridgeRecord {
             else if (cycle_response)
                 cycle_report = cycle_prices(known, root, remaining, seam_root, bare_mass, choice, L);
             else
-                face_report = face_volume_read(known, f, remaining, seam_root, leaf_root, dense, bare_mass, L);
+                face_report = face_window_read(known, f, remaining, seam_root, leaf_root, dense, bare_mass, L,
+                                               face_maximum);
         }
         // The root arms survive this reveal, including those that happen to be open.
         Forest passive = known;
@@ -347,6 +353,15 @@ class StoppedRecord : public BridgeRecord {
             face_report.write(std::cout);
         if (face_hist_response)
             face_histogram.write(std::cout, f, seam_root, dense, bare_mass, L, root_open);
+        if (face_dyadic_response)
+            for (const auto &level : face_dyadic_read(f, seam_root, dense, bare_mass, L))
+                level.write(std::cout);
+        if (face_thick_response) {
+            std::vector<FaceThickLevel> levels;
+            face_dyadic_read(f, seam_root, dense, bare_mass, L, &levels);
+            for (const auto &level : levels)
+                level.write(std::cout);
+        }
         std::cout << std::endl;
     }
 };
@@ -358,7 +373,8 @@ int main(int argc, char **argv) {
     const std::string mode = argc == 6 ? argv[5] : "";
     if (!mode.empty() && mode != "--feedback" && mode != "--diagonal" && mode != "--plane" &&
         mode != "--cut" && mode != "--tree" && mode != "--outlet" && mode != "--bypass" && mode != "--cycle" &&
-        mode != "--face" && mode != "--face-hist")
+        mode != "--face" && mode != "--face-maximum" && mode != "--face-hist" && mode != "--face-dyadic" &&
+        mode != "--face-thick")
         return 1;
     const int L = std::stoi(argv[1]), burn = std::stoi(argv[3]), frames = std::stoi(argv[4]);
     Chain chain(L, std::stoull(argv[2]), true, true);

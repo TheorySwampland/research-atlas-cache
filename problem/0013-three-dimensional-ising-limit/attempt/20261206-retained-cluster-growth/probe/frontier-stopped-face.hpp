@@ -7,9 +7,10 @@ struct FaceRead {
     void write(std::ostream &out) const { out << ',' << known << ',' << tree << ',' << native; }
 };
 
-FaceRead face_volume_read(Forest &known, Forest &native, const std::vector<ReportEdge> &remaining,
+FaceRead face_window_read(Forest &known, Forest &native, const std::vector<ReportEdge> &remaining,
                          const std::vector<int> &seam_root, const std::vector<int> &leaf_root,
-                         const std::vector<int> &dense, const std::vector<int> &bare_mass, int L) {
+                         const std::vector<int> &dense, const std::vector<int> &bare_mass, int L,
+                         bool maximum) {
     constexpr int directions = 6;
     const int n = static_cast<int>(bare_mass.size()), s = L / 4, area = L * L;
     using Counts = std::array<int, directions>;
@@ -76,9 +77,15 @@ FaceRead face_volume_read(Forest &known, Forest &native, const std::vector<Repor
     std::vector<double> transfer(n);
     for (int v = 0; v < n; ++v)
         for (int face = 0; face < directions; ++face) {
-            answer.known += static_cast<std::int64_t>(source[v][face]) * target[v][face];
-            answer.native += static_cast<std::int64_t>(native_source[v][face]) * native_target[v][face];
-            down[v][face] = target[v][face];
+            if (maximum) {
+                answer.known = std::max<std::int64_t>(answer.known, source[v][face]);
+                answer.native = std::max<std::int64_t>(answer.native, native_source[v][face]);
+                down[v][face] = source[v][face];
+            } else {
+                answer.known += static_cast<std::int64_t>(source[v][face]) * target[v][face];
+                answer.native += static_cast<std::int64_t>(native_source[v][face]) * native_target[v][face];
+                down[v][face] = target[v][face];
+            }
         }
     for (auto it = order.rbegin(); it != order.rend(); ++it) {
         const int v = *it, p = parent[v];
@@ -92,7 +99,10 @@ FaceRead face_volume_read(Forest &known, Forest &native, const std::vector<Repor
         Totals total{};
         for (int face = 0; face < directions; ++face) {
             total[face] = down[v][face] + outside[v][face];
-            answer.tree += source[v][face] * total[face];
+            if (maximum)
+                answer.tree = std::max(answer.tree, total[face]);
+            else
+                answer.tree += source[v][face] * total[face];
         }
         for (const auto &[w, k] : forest[v]) {
             if (parent[w] != v)

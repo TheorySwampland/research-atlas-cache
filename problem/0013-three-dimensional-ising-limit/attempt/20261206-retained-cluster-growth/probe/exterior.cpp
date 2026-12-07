@@ -213,17 +213,19 @@ void analyze(int argc, char** argv) {
 }
 
 #include "exterior-charge.inc"
+#include "free-face-ball.inc"
 
 }  // namespace
 
 int main(int argc, char** argv) {
     try {
-        if (argc < 2) throw std::invalid_argument("expected capture or analyze");
+        if (argc < 2) throw std::invalid_argument("expected capture, analyze, charge or ball");
         const std::string mode(argv[1]);
         if (mode == "capture") capture(argc, argv);
         else if (mode == "analyze") analyze(argc, argv);
         else if (mode == "charge") charge_exteriors(argc, argv);
-        else throw std::invalid_argument("expected capture or analyze");
+        else if (mode == "ball") analyze_free_face_ball(argc, argv);
+        else throw std::invalid_argument("expected capture, analyze, charge or ball");
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;
