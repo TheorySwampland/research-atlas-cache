@@ -1,0 +1,8 @@
+case	split component reports	dimer port two-point
+uniform	9	41/4433
+nonuniform	9	5197124/1133658293
+case	boundary tanh scale	quadratic coefficient	relative error / scale^2
+uniform	1/4	820/88209	0.005100602
+uniform	1/16	820/88209	0.005101463
+nonuniform	1/4	1299281/283052880	0.001275650
+nonuniform	1/16	1299281/283052880	0.001275616
