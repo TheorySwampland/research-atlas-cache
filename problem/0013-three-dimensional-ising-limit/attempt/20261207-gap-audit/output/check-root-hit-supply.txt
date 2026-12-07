@@ -1,0 +1,5 @@
+4 single-edge thermal bounds verified by independent spin and current sums
+lambda=0: 16 voids, 80 size-coefficients, 169 paired reports, row-price=54714484067601/97683236211289, Q(C)=55525570931289/97683236211289
+lambda=1/2: 16 voids, 80 size-coefficients, 169 paired reports, row-price=31739125091106461/56265544057702464, Q(C)=55525570931289/97683236211289
+lambda=1: 16 voids, 80 size-coefficients, 169 paired reports, row-price=499491644941601/879149125901601, Q(C)=55525570931289/97683236211289
+13 fixed-first-root full deficit identities, without enumerating any integer cutoff
