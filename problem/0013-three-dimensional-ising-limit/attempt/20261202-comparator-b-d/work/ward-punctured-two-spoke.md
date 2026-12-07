@@ -38,3 +38,21 @@ Let \(E_0\) mean that every incident edge at \(x\) has zero multiplicity in **bo
 On \(E_0\), disjointness is the original full-host event and \(D\) reads the exterior support. The swapped pairing has the identical identity. In the unsigned upper bound use \(D\le c^4\) and drop only \(E_0\); there is no division by a conditional disjointness probability and no change of either magnetic weight. After free exhaustion the two full-host products times \(\mathbb P(L)\) are the ordinary separated four-point switching readouts. Thus the [fixed-displacement avoidance input, equation (2)](https://github.com/ACACIA0047/ising-model-cache/blob/44f72c23089c2549d3640db83075ee4fb706f925/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md) applies, with its two near roots here a fixed diagonal displacement apart. It is the unconditional avoidance conclusion from that reference, not the conditional intermediate infinite-arm argument, that is used.
 
 For two fixed macroscopic source windows and an anchor buffered from both, the bound after integrating original magnetic weights is \(O((\chi_R/R^3)\epsilon(c_0R))\), where \(\epsilon\to0\) is the envelope for that fixed set of displacements. This follows by separately summing the two full-host two-point legs, whose normalized product is \(O(\chi_R/R^3)\). Summing the bound over a compact \(O(R^3)\) set of anchors still gives \(O(\chi_R\epsilon(c_0R))\) before any extra normalization. To estimate the signed combination one must retain \(E_0,D\) in the exact expression. In particular this bound does not replace that combination with the avoidance envelope.
+
+## Sharper relative cutoff conditional on both color parities
+
+After the last transfer one can condition on the two **individual** parity sets \(\omega_1,\omega_2\) of the independent full-host currents. Multiplicities are independent across edges and colors conditional on those sets. Only edges outside \(\omega_1\cup\omega_2\) are optional in their occupied union, and each such edge is open with the exact probability
+\[
+ p_2=1-\operatorname{sech}^2\beta_c=\tanh^2\beta_c<0.062 .
+\]
+The bound uses the same [once-per-bond infrared coupling bracket](ward-bridge-even-exploration.md). A doubly odd edge is forced open here even though it is even in the total parity.
+
+On these fixed parity sets, \(E_0\cap L\) is a decreasing event of the optional occupation variables. Here \(L\) tests whether the two *prescribed source components* are distinct; each paired source is already internally joined by its own odd support. For an increasing event \(A\) in the optional variables, with definition allowed to depend on the parity sets, Harris gives
+\[
+ \mathbb E[\mathbf1_{E_0\cap L}\mathbf1_A D\mid\omega_1,\omega_2]
+ \le c^4\mathbb P(E_0\cap L\mid\omega_1,\omega_2)\,
+          \mathbb P(A\mid\omega_1,\omega_2).
+\]
+Use \(D\) only on \(E_0\cap L\), where it lies between \(1\) and \(c^4\). Thus a uniform upper bound on the last factor controls the cutoff *relative to the same weighted turn probability* after averaging, without dividing by an avoidance error. For example, starting at any of the six leaves, a specified self-avoiding path of length \(h\) with at least \(0.60h\) jointly even edges costs at most \(p_2^{0.60h}\). The union bound is \(C(5p_2^{0.60})^h\), with base strictly below one. The same comparison gives an exponential joint-even exploration size tail by the \(\operatorname{Bin}(6,p_2)\) domination in the preceding cutoff note. These comparisons can be put into both summands of (1) with no reweighting or change of signs in the retained configurations.
+
+This refinement excludes long paths supported primarily by the random even multiplicities in the independent pair representation, even within the rare disjoint sector. It does not exclude long paths with many forced doubly odd edges, and comparing the remaining directions still requires a signed estimate.
