@@ -1,6 +1,5 @@
 // Four ordinary FK samples with exact planted-arm magnetic importance weights.
-#define ROOT_FRAGMENT_NO_MAIN
-#include "root_fragment_probe.cpp"
+#include "planted_arm_sample.hpp"
 #include <climits>
 using std::array;
 
@@ -51,54 +50,26 @@ struct Pool {
     }
 };
 
+#ifndef PLANTED_CURRENT_NO_MAIN
 int main(int argc,char** argv){
     if(argc!=5)return 1;
     int w=std::stoi(argv[1]),id=std::stoi(argv[2]),burn=std::stoi(argv[3]),steps=std::stoi(argv[4]);
     if(w<8||w%8||w>64||id<0||burn<0||steps<1)return 2;
-    const double beta=.221654626;
-    std::mt19937_64 gen(0xc532ce2ff1ULL+Bits(w)*162531+Bits(id)*143645);
-    auto uniform=[&](){return std::generate_canonical<double,53>(gen);};
-    vector<Sample> s; s.reserve(4);
-    for(int i=0;i<4;++i)s.emplace_back(w,2*w-1,1,false,beta,gen(),(i+id)%2==0);
-    int n=s[0].size;Pool pool(s[0]);Components merged(n);
-    auto pair=windows(w,2*w);vector<Site> f;for(auto& h:pair)for(auto v:h)f.push_back({v.v,.5*v.weight});
-    vector<int> domain;
-    for(int z=w-w/8;z<w+w/8;++z) for(int y=w/2-w/8;y<w/2+w/8;++y)
-        for(int x=w/2-w/8;x<w/2+w/8;++x)domain.push_back((z*w+y)*w+x);
-    vector<vector<double>> mass(4,vector<double>(n));
-    vector<unsigned char> occupied;
-    vector<double> weights(domain.size());
+    PlantedArms arms(w,id);
+    Pool pool(arms.layers[0]);
+    const auto& domain=arms.domain;
     array<double,8> sums{};int nonzero=0;
-    const double odd_one=beta/std::sinh(beta), odd_three=beta*beta*beta/(6*std::sinh(beta));
-    const double even_two=beta*beta/(2*(std::cosh(beta)-1));
     for(int k=-burn;k<steps;++k){
-        for(auto& chain:s)chain.sweep();if(k<0)continue;
-        double var=0;
-        for(int i=0;i<4;++i){
-            std::fill(mass[i].begin(),mass[i].end(),0.);
-            for(auto a:f){int r=s[i].fk.root(a.v);var+=a.weight*(2*mass[i][r]+a.weight)/4;mass[i][r]+=a.weight;}
-        }
-        sums[0]+=var;
-        double weight=0;
-        for(size_t j=0;j<domain.size();++j){
-            double h=1;for(int i=0;i<4;++i)h*=mass[i][s[i].fk.root(domain[j])];
-            weights[j]=h;weight+=h;
-        }
-        sums[1]+=weight;sums[2]+=weight*weight;if(weight==0)continue;
+        arms.sweep();
+        if(k<0) continue;
+        bool present=arms.draw();
+        double weight=arms.weight;
+        sums[0]+=arms.variance;sums[1]+=weight;sums[2]+=weight*weight;
+        if(!present) continue;
         ++nonzero;
-        double draw=weight*uniform();int x=-1;
-        for(size_t j=0;j<domain.size();++j)if(weights[j]>0){x=domain[j];draw-=weights[j];if(draw<=0)break;}
-        array<int,4> endpoint{};std::fill(pool.cap.begin(),pool.cap.end(),0);merged.reset();
-        for(int i=0;i<4;++i){
-            int r=s[i].fk.root(x);draw=mass[i][r]*uniform();
-            for(auto a:f)if(s[i].fk.root(a.v)==r){endpoint[i]=a.v;draw-=a.weight;if(draw<=0)break;}
-            s[i].add_current(merged,x,endpoint[i],&occupied);
-            for(int e=0;e<int(occupied.size());++e)if(occupied[e]){
-                double u=uniform();
-                int units=s[i].odd[e]?(u<odd_one?1:(u<odd_one+odd_three?3:4)):(u<even_two?2:4);
-                pool.cap[e]=std::min(4,pool.cap[e]+units);
-            }
-        }
+        int x=arms.x;
+        const auto& endpoint=arms.endpoint;
+        pool.cap=arms.cap;
         std::fill(pool.total_distance.begin(),pool.total_distance.end(),0);
         for(int b:endpoint)pool.distances_from(b);
         // Geodesic ties are resolved uniformly, both before and after the true four-fan filter.
@@ -124,3 +95,4 @@ int main(int argc,char** argv){
     for(double v:sums)std::cout<<' '<<v;
     std::cout<<'\n';
 }
+#endif
