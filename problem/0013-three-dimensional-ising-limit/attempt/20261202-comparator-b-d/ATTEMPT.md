@@ -124,3 +124,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Fixed-target magnetic averaging with controlled wall subtraction](work/fixed-target-averaged-ward-test.md)
 
 [Local spin stress and translation contacts on a Gaussian Coulomb tangent](work/coulomb-lattice-stress-contact.md)
+
+[Exact signed two-wall transfer check on small transverse tori](experiment/flat-ward-transfer/README.md)
