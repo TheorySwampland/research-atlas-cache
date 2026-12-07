@@ -33,7 +33,7 @@ def seed(L, group, label):
     return int.from_bytes(sha256(f"{FORMAT}:L{L}:group{group}:{label}".encode()).digest()[:8], "big")
 
 
-def build(archive):
+def build(archive, *, red_distance=False, product_gates=False, reweight=False):
     sources = [SCRIPT / name for name in (
         "native-root-overlap-four.cpp","native-root-overlap-gate.cpp","native-root-overlap.cpp",
         "native-ordered-core.cpp","native-bypass-wide-root-fk.cpp","native-bypass-repeat-soft-seam.cpp",
@@ -53,8 +53,24 @@ def build(archive):
                 raise ValueError("missing ordered source sampler namespace")
             body = prefix + body
         includes[f"{path.stem}-lib.inc"] = body
-    digest = sha256(b"".join(p.read_bytes() for p in sources)+b"".join(includes.values())).hexdigest()[:16]
-    folder = OUTPUT/"raw/native-root-overlap-four"/digest
+    if sum((red_distance, product_gates, reweight))>1:
+        raise ValueError("select one four-window observer")
+    suffix, flags, headers = "", [], []
+    if red_distance:
+        suffix = "-red-distance"
+        flags.append("-DNATIVE_ROOT_OVERLAP_FOUR_RED_DISTANCE")
+        headers.extend((SCRIPT/"native-star-window-mass.hpp", SCRIPT/"native-star-red-distance.hpp"))
+    if product_gates:
+        suffix = "-product-gate"
+        flags.append("-DNATIVE_ROOT_OVERLAP_FOUR_PRODUCT_GATES")
+        headers.append(SCRIPT/"native-root-overlap-four-product-gate.hpp")
+    if reweight:
+        suffix = "-reweight"
+        flags.append("-DNATIVE_ROOT_OVERLAP_FOUR_REWEIGHT")
+        headers.append(SCRIPT/"native-root-overlap-four-reweight.hpp")
+    digest = sha256(b"".join(p.read_bytes() for p in [*sources, *headers])+b"".join(includes.values())+
+                    " ".join(flags).encode()).hexdigest()[:16]
+    folder = OUTPUT/"raw"/f"native-root-overlap-four{suffix}"/digest
     folder.mkdir(parents=True,exist_ok=True)
     binary = folder/"native-root-overlap-four"
     if not binary.is_file():
@@ -62,7 +78,7 @@ def build(archive):
             (folder/name).write_bytes(body)
         pending = binary.with_suffix(".pending")
         subprocess.run(["c++","-std=c++20","-O3","-Wall","-Wextra","-Wpedantic","-Wno-unused-function",
-                        "-I",str(folder),"-I",str(SCRIPT),str(sources[0]),"-o",str(pending)],check=True)
+                        *flags,"-I",str(folder),"-I",str(SCRIPT),str(sources[0]),"-o",str(pending)],check=True)
         pending.replace(binary)
     return binary,digest
 

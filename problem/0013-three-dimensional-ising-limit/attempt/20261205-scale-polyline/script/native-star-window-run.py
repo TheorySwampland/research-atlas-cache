@@ -36,7 +36,7 @@ UNCOLORED_COLUMNS = tuple(f"{name}_{i}{j}" for name in ("uncolored", "uncolored_
 BRIDGE_COLUMNS = tuple(f"{name}_{i}{j}" for name in ("bridge", "bridge_far") for i, j in PAIRS)
 
 
-def build(weak_seam, *, large=False, uncolored=False, bridge=False):
+def build(weak_seam, *, large=False, uncolored=False, bridge=False, red_distance=False):
     source = SCRIPT / ("native-star-window-L128.cpp" if large else "native-star-window.cpp")
     archive = (OUTPUT / weak_seam["cases"][0]["raw"][0]["cross_sources"]).parent
     includes = {p.name: p.read_bytes() for p in sorted(archive.glob("*.inc"))}
@@ -56,16 +56,21 @@ def build(weak_seam, *, large=False, uncolored=False, bridge=False):
         includes["native-star-window-lib.inc"] = observer
         includes["native-root-overlap-L128-stream.inc"] = stream + b"\n} // namespace native_root_overlap_L128\n"
     headers = ("native-bypass-repeat-soft-seam.cpp", "native-bypass-repeat-calibration-clean.hpp",
-               "native-bypass-repeat-calibration.hpp", "native-bypass-repeat.cpp")
+               "native-bypass-repeat-calibration.hpp", "native-bypass-repeat.cpp", "native-star-window-mass.hpp")
     if bridge and large:
         raise ValueError("the bridge replay uses the smaller-box archived snapshots")
     flags = ["-DNATIVE_STAR_UNCOLORED"] if uncolored or bridge else []
     if bridge:
         flags.append("-DNATIVE_STAR_BRIDGE")
+    if red_distance:
+        if uncolored or bridge:
+            raise ValueError("red distance uses its own window observer")
+        flags.append("-DNATIVE_STAR_RED_DISTANCE")
+        headers += ("native-star-red-distance.hpp",)
     digest = sha256(source.read_bytes() + b"".join(includes.values()) +
                     b"".join((SCRIPT / name).read_bytes() for name in headers) +
                     " ".join(flags).encode()).hexdigest()[:16]
-    suffix = "-bridge" if bridge else "-uncolored" if uncolored else ""
+    suffix = "-red-distance" if red_distance else "-bridge" if bridge else "-uncolored" if uncolored else ""
     folder = OUTPUT / "raw" / (source.stem + suffix) / digest
     folder.mkdir(parents=True, exist_ok=True)
     binary = folder / source.stem

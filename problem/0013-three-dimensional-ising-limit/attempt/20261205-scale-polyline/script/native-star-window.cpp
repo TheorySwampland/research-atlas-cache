@@ -1,5 +1,9 @@
 // Partition the original wide-window same-site score on the archived FK replay.
 #include "native-root-overlap-lib.inc"
+#include "native-star-window-mass.hpp"
+#ifdef NATIVE_STAR_RED_DISTANCE
+#include "native-star-red-distance.hpp"
+#endif
 
 #include <bit>
 #include <numeric>
@@ -8,9 +12,6 @@
 namespace native_star_window {
 
 using namespace native_root_overlap;
-constexpr int window_count=4, pair_count=10;
-using Mass=std::array<double,window_count>;
-using Partition=std::array<double,pair_count>;
 #ifdef NATIVE_STAR_UNCOLORED
 constexpr bool measure_uncolored=true;
 #else
@@ -25,15 +26,6 @@ constexpr int score_count=uncolored_score_count+2*pair_count;
 constexpr int score_count=uncolored_score_count;
 #endif
 using Scores=std::array<double,score_count>;
-
-void add(Partition& score,const Mass& a,const Mass& b,double coefficient) {
-    int k=0;
-    for (int i=0; i<window_count; ++i) {
-        score[k++]+=coefficient*a[i]*b[i];
-        for (int j=i+1; j<window_count; ++j)
-            score[k++]+=coefficient*(a[i]*b[j]+a[j]*b[i]);
-    }
-}
 
 #ifdef NATIVE_STAR_BRIDGE
 class BridgeScores {
@@ -373,8 +365,16 @@ private:
     }
 };
 
+#ifdef NATIVE_STAR_RED_DISTANCE
+using ReplayObserver=RedDistanceScores;
+constexpr int replay_score_count=RedDistanceScores::size;
+#else
+using ReplayObserver=WindowScores;
+constexpr int replay_score_count=score_count;
+#endif
+
 void replay_windows(const std::array<std::vector<Snapshot>,3>& snapshots,PairTest& pairs,Overlap& overlap,
-                    WindowScores& scores,int repeats,std::ostream& out) {
+                    ReplayObserver& scores,int repeats,std::ostream& out) {
     const int kept=snapshots[0].size();
     for (int shift : native_bypass_repeat_soft_seam::shifts) for (int i=0; i<kept; ++i) {
         const std::array<const Snapshot*,3> x{
@@ -394,7 +394,7 @@ void replay_windows(const std::array<std::vector<Snapshot>,3>& snapshots,PairTes
                 write(out,scores.finish(repeats));
             } else {
                 write(out,Readout{});
-                write(out,std::array<double,2*score_count>{});
+                write(out,std::array<double,2*replay_score_count>{});
             }
         }
     }
@@ -416,7 +416,7 @@ int main(int argc,char** argv) {
         const Bonds bonds(graph,L,seam);
         PairTest pairs(graph);
         Overlap overlap(graph,std::stoull(argv[11]));
-        WindowScores scores(graph,bonds,seam);
+        ReplayObserver scores(graph,bonds,seam);
         std::array<std::vector<Snapshot>,3> snapshots;
         for (int j=0; j<3; ++j)
             snapshots[j]=archive(graph,bonds,pairs,std::stoull(argv[5+j]),std::stoull(argv[8+j]),burn,kept);

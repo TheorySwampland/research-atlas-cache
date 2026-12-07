@@ -5,8 +5,8 @@
 namespace native_star_window_L128 {
 
 using namespace native_root_overlap_L128;
-using native_star_window::WindowScores;
-using native_star_window::score_count;
+using native_star_window::ReplayObserver;
+using native_star_window::replay_score_count;
 
 void replay(const Graph& g,const Bonds& bonds,const std::array<Word,3>& sw,const std::array<Word,3>& wide,
             Word recolor,int burn,int kept,int repeats,std::ostream& scores,std::ostream& diagnostics) {
@@ -23,7 +23,7 @@ void replay(const Graph& g,const Bonds& bonds,const std::array<Word,3>& sw,const
         }
     }
     Overlap overlap(g,recolor);
-    WindowScores observer(g,bonds,std::pow(double(side),-.75));
+    ReplayObserver observer(g,bonds,std::pow(double(side),-.75));
     constexpr int history=2*shift_step;
     for (int now=0; now<history+kept; ++now) {
         for (int j=0; j<3; ++j) stream[j]->retain(frame,now);
@@ -43,7 +43,7 @@ void replay(const Graph& g,const Bonds& bonds,const std::array<Word,3>& sw,const
                     write(scores,observer.finish(repeats));
                 } else {
                     write(scores,Readout{});
-                    write(scores,std::array<double,2*score_count>{});
+                    write(scores,std::array<double,2*replay_score_count>{});
                 }
             }
         }
