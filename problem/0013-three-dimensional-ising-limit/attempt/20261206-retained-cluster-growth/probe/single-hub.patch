@@ -1,0 +1,134 @@
+--- physical-rank.cpp
++++ single-hub.cpp
+@@ -1,3 +1,6 @@
++#include <bit>
++#include <map>
++
+ #define REGION_RANK_ENTRY region_rank_cli
+ #include "region-rank.cpp"
+ #undef REGION_RANK_ENTRY
+@@ -62,10 +65,19 @@
+         std::fill(left.parent.begin(), left.parent.end(), -1);
+         std::fill(right.parent.begin(), right.parent.end(), -1);
+         glued.reset();
++        Forest gates(n);
++        std::vector<long double> external_at(n, 0);
++        for (int i = 0; i < n; ++i)
++            if (!inside[peeled.original_site[i]]) external_at[i] = peeled.remaining_mass[i];
++        std::vector<std::pair<int, int>> open_arms;
+         for (const auto& link : links) {
+             if (spin[link.a] != spin[link.b] || uniform() >= link.p) continue;
+             (link.inside ? left : right).join(link.a, link.b);
+             glued.join(link.a, link.b);
++            if (link.inside) {
++                if (link.a >= model.seeds && link.b >= model.seeds) gates.join(link.a, link.b);
++                else open_arms.emplace_back(std::max(link.a, link.b), std::min(link.a, link.b));
++            }
+         }
+         for (std::size_t f = 0; f < model.stars.size(); ++f) {
+             const auto& star = model.stars[f];
+@@ -84,25 +96,58 @@
+                         glued.join(first, site);
+                     }
+                 }
+-                if (first >= 0) glued.mass[glued.root(first)] += star.mass / star.copies;
++                if (first >= 0) {
++                    glued.mass[glued.root(first)] += star.mass / star.copies;
++                    external_at[first] += star.mass / star.copies;
++                }
+             }
+         }
+         std::fill(contains_seed.begin(), contains_seed.end(), 0);
+         std::fill(h_mass.begin(), h_mass.end(), 0.);
+         for (int i = 0; i < model.seeds; ++i) contains_seed[glued.root(i)] = 1;
+         for (int i : h_sites) h_mass[glued.root(i)] += peeled.remaining_mass[i];
++        // H gates can reach K only at an original seed. A peeled tree contains no seed.
++        std::vector<long long> component_mass(n, 0);
++        std::vector<long long> gate_only_mass(n, 0);
++        std::vector<long long> seed_trees(model.seeds, 0);
++        for (int i : h_sites) {
++            component_mass[left.root(i)] += std::llround(peeled.remaining_mass[i]);
++            gate_only_mass[gates.root(i)] += std::llround(peeled.remaining_mass[i]);
++        }
++        std::map<int, std::uint64_t> arms_by_root;
++        for (const auto& [gate, port] : open_arms)
++            arms_by_root[gates.root(gate)] |= std::uint64_t{1} << port;
+         for (int i : attachments) {
+             const int root = glued.root(i);
+             if (!contains_seed[root]) continue;
+             const int v = peeled.original_site[i];
+-            glued.mass[root] += pendant_star_mass(v);
++            const double at_root = pendant_star_mass(v);
++            glued.mass[root] += at_root;
++            if (inside[v] && !peeled.stars[v].empty())
++                throw std::logic_error("compressed star attached to an H gate");
++            external_at[i] += at_root;
+             visit.clear();
+             for (const auto& arm : peeled.children[v])
+                 if (pendant_uniform() < arm.probability) visit.push_back(arm.child);
+             for (std::size_t a = 0; a < visit.size(); ++a) {
+                 const int w = visit[a];
+-                glued.mass[root] += peeled.raw_mass[w] + pendant_star_mass(w);
+-                if (inside[w]) h_mass[root] += peeled.raw_mass[w];
++                const double star_mass = pendant_star_mass(w);
++                glued.mass[root] += peeled.raw_mass[w] + star_mass;
++                if (inside[w] && !peeled.stars[w].empty())
++                    throw std::logic_error("compressed star attached to a peeled H gate");
++                if (!inside[w]) {
++                    if (inside[v]) throw std::logic_error("peeled K subtree rooted in an H gate");
++                    external_at[i] += peeled.raw_mass[w] + star_mass;
++                }
++                if (inside[w]) {
++                    if (i >= model.seeds && !inside[v])
++                        throw std::logic_error("peeled H subtree rooted in a K gate");
++                    h_mass[root] += peeled.raw_mass[w];
++                    component_mass[left.root(i)] += std::llround(peeled.raw_mass[w]);
++                    // A bridge tree off a seed has just that one available port.
++                    if (inside[v]) gate_only_mass[gates.root(i)] += std::llround(peeled.raw_mass[w]);
++                    else seed_trees.at(i) += std::llround(peeled.raw_mass[w]);
++                }
+                 for (const auto& arm : peeled.children[w])
+                     if (pendant_uniform() < arm.probability) visit.push_back(arm.child);
+             }
+@@ -118,6 +163,41 @@
+                   << glued.mass[glued.root(anchor)];
+         for (int label : h) std::cout << ' ' << label;
+         for (int label : k) std::cout << ' ' << label;
++        // Emit one H gate weight per canonical seed label; match every seeded full component.
++        std::vector<long long> check(n, 0);
++        for (int i = 0; i < model.seeds; ++i) {
++            const auto value = h[i] == i ? component_mass[left.root(i)] : 0;
++            check[glued.root(i)] += value;
++            std::cout << ' ' << value;
++        }
++        for (int i = 0; i < model.seeds; ++i)
++            if (check[glued.root(i)] != h_mass[glued.root(i)])
++                throw std::logic_error("H weights do not reconstruct the seeded full component");
++        std::vector<long double> k_mass(n, 0), reconstructed(n, 0);
++        for (int i = 0; i < n; ++i) k_mass[right.root(i)] += external_at[i];
++        for (int i = 0; i < model.seeds; ++i) {
++            const auto value = k[i] == i ? k_mass[right.root(i)] : 0;
++            reconstructed[glued.root(i)] += value;
++            std::cout << ' ' << static_cast<double>(value);
++        }
++        int checked = 0;
++        long double max_error = 0;
++        for (int i = 0; i < n; ++i) {
++            if (!contains_seed[i]) continue;
++            ++checked;
++            max_error = std::max(max_error, std::abs(reconstructed[i]+check[i]-glued.mass[i]));
++        }
++        if (max_error > 1e-6L) throw std::logic_error("full physical component mass does not close");
++        std::cout << ' ' << checked << ' ' << static_cast<double>(max_error);
++        // Whole trees hanging directly from a seed expose just that seed.
++        // Group all one-seed pure components to avoid sending many pendant rows.
++        for (const auto& [root, mask] : arms_by_root)
++            if (!(mask & (mask-1))) seed_trees[std::countr_zero(mask)] += gate_only_mass[root];
++        for (int i = 0; i < model.seeds; ++i)
++            if (seed_trees[i]) std::cout << ' ' << seed_trees[i] << ' ' << (std::uint64_t{1} << i);
++        // A strict gate component with two open seed arms survives pendant pruning at their path.
++        for (const auto& [root, mask] : arms_by_root)
++            if (mask & (mask-1)) std::cout << ' ' << gate_only_mass[root] << ' ' << mask;
+         std::cout << '\n';
+     }
+ }

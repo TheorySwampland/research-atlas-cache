@@ -1,0 +1,1220 @@
+{
+  "fields": [
+    "multi_sum",
+    "multi_max",
+    "leader_multi_sum",
+    "leader_multi_max",
+    "gain",
+    "seed_only_gain",
+    "baseline",
+    "one_winner",
+    "multi_event",
+    "leader_multi_event",
+    "pure_multi_sum",
+    "pure_multi_max",
+    "pure_leader_sum",
+    "pure_leader_max",
+    "pure_multi_gain",
+    "pure_multi_event",
+    "pure_leader_event",
+    "physical_k_baseline",
+    "physical_pure_multi_winner",
+    "physical_pure_multi_gain",
+    "physical_leader_sum",
+    "physical_leader_max",
+    "physical_leader_event",
+    "R0",
+    "R1",
+    "R2",
+    "Y",
+    "Y_minus_R0",
+    "Y_minus_R1",
+    "Y_minus_R2",
+    "R1_minus_R0",
+    "R2_minus_R1"
+  ],
+  "draws_per_geometry": 128,
+  "geometries": 48,
+  "sizes": {
+    "64": {
+      "multi_sum": {
+        "per_L9over4": {
+          "mean": 0.11506586976286498,
+          "chain_se": 0.011616668903090915,
+          "conditional_se": 0.0016257641050298167
+        },
+        "per_H": {
+          "mean": 0.08086082968014008,
+          "chain_se": 0.012776646364140332,
+          "conditional_se": 0.0011560854697839722
+        }
+      },
+      "multi_max": {
+        "per_L9over4": {
+          "mean": 0.08123514237220099,
+          "chain_se": 0.006229948513265732,
+          "conditional_se": 0.001082876936281323
+        },
+        "per_H": {
+          "mean": 0.05739003004788312,
+          "chain_se": 0.008087246125057006,
+          "conditional_se": 0.0007832929000739602
+        }
+      },
+      "leader_multi_sum": {
+        "per_L9over4": {
+          "mean": 0.03591303458819323,
+          "chain_se": 0.005118120269065123,
+          "conditional_se": 0.0010822093520982522
+        },
+        "per_H": {
+          "mean": 0.02619378592075216,
+          "chain_se": 0.005363740050537609,
+          "conditional_se": 0.0007948812733999589
+        }
+      },
+      "leader_multi_max": {
+        "per_L9over4": {
+          "mean": 0.0336036401708873,
+          "chain_se": 0.005021233712019876,
+          "conditional_se": 0.0010021140923712768
+        },
+        "per_H": {
+          "mean": 0.024607479245164054,
+          "chain_se": 0.0052551617357841285,
+          "conditional_se": 0.0007416751922949921
+        }
+      },
+      "gain": {
+        "per_L9over4": {
+          "mean": 0.11022184816981091,
+          "chain_se": 0.015847568078567718,
+          "conditional_se": 0.0016215277277236747
+        },
+        "per_H": {
+          "mean": 0.07965260844179943,
+          "chain_se": 0.016841715228699827,
+          "conditional_se": 0.0012088707864328016
+        }
+      },
+      "seed_only_gain": {
+        "per_L9over4": {
+          "mean": 0.04244739768762521,
+          "chain_se": 0.010122878651996873,
+          "conditional_se": 0.0010532049542955745
+        },
+        "per_H": {
+          "mean": 0.031657592625574174,
+          "chain_se": 0.009438666464010537,
+          "conditional_se": 0.000797425979949692
+        }
+      },
+      "baseline": {
+        "per_L9over4": {
+          "mean": 0.22057843981431116,
+          "chain_se": 0.013407745902022794,
+          "conditional_se": 0.0011024939061328157
+        },
+        "per_H": {
+          "mean": 0.15840728244140184,
+          "chain_se": 0.012133017829827978,
+          "conditional_se": 0.0008176945341708287
+        }
+      },
+      "one_winner": {
+        "per_L9over4": {
+          "mean": 0.3308002879841221,
+          "chain_se": 0.021430648671865764,
+          "conditional_se": 0.0018503659680690172
+        },
+        "per_H": {
+          "mean": 0.23805989088320123,
+          "chain_se": 0.02694268143575699,
+          "conditional_se": 0.0013875529316432216
+        }
+      },
+      "multi_event": {
+        "probability": {
+          "mean": 0.87060546875,
+          "chain_se": 0.041234958873420054,
+          "conditional_se": 0.005922631857060946
+        }
+      },
+      "leader_multi_event": {
+        "probability": {
+          "mean": 0.39404296875,
+          "chain_se": 0.049219621923080395,
+          "conditional_se": 0.009318734078763935
+        }
+      },
+      "pure_multi_sum": {
+        "per_L9over4": {
+          "mean": 0.0813334709697769,
+          "chain_se": 0.008676096399129828,
+          "conditional_se": 0.0012259727663409285
+        },
+        "per_H": {
+          "mean": 0.05797827816263022,
+          "chain_se": 0.010075987054029642,
+          "conditional_se": 0.0008929660692252127
+        }
+      },
+      "pure_multi_max": {
+        "per_L9over4": {
+          "mean": 0.0541090934958015,
+          "chain_se": 0.004801303212490955,
+          "conditional_se": 0.0007523217883092959
+        },
+        "per_H": {
+          "mean": 0.03861432823973769,
+          "chain_se": 0.005760841089096047,
+          "conditional_se": 0.0005640445295345361
+        }
+      },
+      "pure_leader_sum": {
+        "per_L9over4": {
+          "mean": 0.02506485724997421,
+          "chain_se": 0.00560998543679911,
+          "conditional_se": 0.0007931847320742112
+        },
+        "per_H": {
+          "mean": 0.018771354963890974,
+          "chain_se": 0.005042863827975313,
+          "conditional_se": 0.0006103629574879964
+        }
+      },
+      "pure_leader_max": {
+        "per_L9over4": {
+          "mean": 0.022442943950960005,
+          "chain_se": 0.005292124742894859,
+          "conditional_se": 0.0007131712079889661
+        },
+        "per_H": {
+          "mean": 0.016862739556020807,
+          "chain_se": 0.004659094672930753,
+          "conditional_se": 0.0005555464173232169
+        }
+      },
+      "pure_multi_gain": {
+        "per_L9over4": {
+          "mean": 0.07114598762881466,
+          "chain_se": 0.014371320047629536,
+          "conditional_se": 0.001494563051213065
+        },
+        "per_H": {
+          "mean": 0.05227181708078392,
+          "chain_se": 0.013640533186906985,
+          "conditional_se": 0.0011177806803704998
+        }
+      },
+      "pure_multi_event": {
+        "probability": {
+          "mean": 0.87060546875,
+          "chain_se": 0.041234958873420054,
+          "conditional_se": 0.005922631857060946
+        }
+      },
+      "pure_leader_event": {
+        "probability": {
+          "mean": 0.39404296875,
+          "chain_se": 0.049219621923080395,
+          "conditional_se": 0.009318734078763935
+        }
+      },
+      "physical_k_baseline": {
+        "per_L9over4": {
+          "mean": 0.3524060458250763,
+          "chain_se": 0.030612229534580898,
+          "conditional_se": 0.0018292377357471705
+        },
+        "per_H": {
+          "mean": 0.2513453112167354,
+          "chain_se": 0.021850280076805572,
+          "conditional_se": 0.001348455045297061
+        }
+      },
+      "physical_pure_multi_winner": {
+        "per_L9over4": {
+          "mean": 0.4451644172821485,
+          "chain_se": 0.035428658353694756,
+          "conditional_se": 0.002603317292390583
+        },
+        "per_H": {
+          "mean": 0.3205315071768392,
+          "chain_se": 0.03629880520809128,
+          "conditional_se": 0.001967557334675029
+        }
+      },
+      "physical_pure_multi_gain": {
+        "per_L9over4": {
+          "mean": 0.09275837145707226,
+          "chain_se": 0.022104812523889385,
+          "conditional_se": 0.0020490214419000338
+        },
+        "per_H": {
+          "mean": 0.06918619596010375,
+          "chain_se": 0.020701254165146763,
+          "conditional_se": 0.0015632156188026295
+        }
+      },
+      "physical_leader_sum": {
+        "per_L9over4": {
+          "mean": 0.02507615260537513,
+          "chain_se": 0.004556587294360472,
+          "conditional_se": 0.0007964499645609317
+        },
+        "per_H": {
+          "mean": 0.018357382967954604,
+          "chain_se": 0.004436537433889391,
+          "conditional_se": 0.0006079269447135528
+        }
+      },
+      "physical_leader_max": {
+        "per_L9over4": {
+          "mean": 0.022497018357599482,
+          "chain_se": 0.004401081065911903,
+          "conditional_se": 0.0007190280199393277
+        },
+        "per_H": {
+          "mean": 0.016521365502673486,
+          "chain_se": 0.0041424272265355505,
+          "conditional_se": 0.000553719313663297
+        }
+      },
+      "physical_leader_event": {
+        "probability": {
+          "mean": 0.41455078125,
+          "chain_se": 0.02460698514768252,
+          "conditional_se": 0.009432267820509137
+        }
+      },
+      "R0": {
+        "per_L9over4": {
+          "mean": 0.42635355134626424,
+          "chain_se": 0.03452549361700249,
+          "conditional_se": 0.002288392680008771
+        },
+        "per_H": {
+          "mean": 0.302920585250653,
+          "chain_se": 0.025709365900133067,
+          "conditional_se": 0.001656245093574595
+        }
+      },
+      "R1": {
+        "per_L9over4": {
+          "mean": 0.5063801674658508,
+          "chain_se": 0.04005257452160102,
+          "conditional_se": 0.0028654365100361286
+        },
+        "per_H": {
+          "mean": 0.3624827013331564,
+          "chain_se": 0.03952015606033606,
+          "conditional_se": 0.0021379015005673144
+        }
+      },
+      "R2": {
+        "per_L9over4": {
+          "mean": 0.5180225275811552,
+          "chain_se": 0.04079796866813738,
+          "conditional_se": 0.003030760937155415
+        },
+        "per_H": {
+          "mean": 0.37062393749757716,
+          "chain_se": 0.040584158560803454,
+          "conditional_se": 0.002250903758004144
+        }
+      },
+      "Y": {
+        "per_L9over4": {
+          "mean": 0.5196729507844833,
+          "chain_se": 0.040774319457850636,
+          "conditional_se": 0.0030807800094929754
+        },
+        "per_H": {
+          "mean": 0.3717399741024086,
+          "chain_se": 0.04061128562182993,
+          "conditional_se": 0.0022840060618538865
+        }
+      },
+      "Y_minus_R0": {
+        "per_L9over4": {
+          "mean": 0.09331939943821897,
+          "chain_se": 0.02040721466319748,
+          "conditional_se": 0.0022405212275686415
+        },
+        "per_H": {
+          "mean": 0.06881938885175563,
+          "chain_se": 0.019594203697289,
+          "conditional_se": 0.0016537190477033
+        }
+      },
+      "Y_minus_R1": {
+        "per_L9over4": {
+          "mean": 0.013292783318632394,
+          "chain_se": 0.0011420079239310872,
+          "conditional_se": 0.0008282616031795136
+        },
+        "per_H": {
+          "mean": 0.009257272769252225,
+          "chain_se": 0.0012503560771146424,
+          "conditional_se": 0.0005878803852023937
+        }
+      },
+      "Y_minus_R2": {
+        "per_L9over4": {
+          "mean": 0.0016504232033280751,
+          "chain_se": 0.000206405089006523,
+          "conditional_se": 0.00026686684794344456
+        },
+        "per_H": {
+          "mean": 0.0011160366048315101,
+          "chain_se": 9.296119938823438e-05,
+          "conditional_se": 0.00019426510077050495
+        }
+      },
+      "R1_minus_R0": {
+        "per_L9over4": {
+          "mean": 0.08002661611958657,
+          "chain_se": 0.019642844107232854,
+          "conditional_se": 0.0018638648821281655
+        },
+        "per_H": {
+          "mean": 0.0595621160825034,
+          "chain_se": 0.01838068999018925,
+          "conditional_se": 0.0014052408438931243
+        }
+      },
+      "R2_minus_R1": {
+        "per_L9over4": {
+          "mean": 0.011642360115304317,
+          "chain_se": 0.0010780421521558556,
+          "conditional_se": 0.000694415795203738
+        },
+        "per_H": {
+          "mean": 0.008141236164420715,
+          "chain_se": 0.001191865563440877,
+          "conditional_se": 0.0004929394874397265
+        }
+      },
+      "R1_minus_single_hub": {
+        "mean": 0.06121575018370232,
+        "chain_se": 0.005880670520889888,
+        "conditional_se": 0.000873982050017733
+      },
+      "fourfold_comparison": {
+        "native_child_per_s9over4": 0.5621242523193359,
+        "native_chain_se": 0.002667507094040287,
+        "difference": -0.11695983503718743,
+        "independent_chain_se": 0.03552893787941853,
+        "R0": {
+          "difference": -0.1357707009730717,
+          "independent_chain_se": 0.03462838869474632
+        },
+        "R1": {
+          "difference": -0.05574408485348514,
+          "independent_chain_se": 0.04014130441210348
+        },
+        "R2": {
+          "difference": -0.04410172473818075,
+          "independent_chain_se": 0.04088508091643057
+        },
+        "Y": {
+          "difference": -0.04245130153485266,
+          "independent_chain_se": 0.0408614821237264
+        }
+      }
+    },
+    "128": {
+      "multi_sum": {
+        "per_L9over4": {
+          "mean": 0.261121715003901,
+          "chain_se": 0.0766849747671349,
+          "conditional_se": 0.0019242950312623609
+        },
+        "per_H": {
+          "mean": 0.1143287307520215,
+          "chain_se": 0.03507919435887132,
+          "conditional_se": 0.0008069772833723906
+        }
+      },
+      "multi_max": {
+        "per_L9over4": {
+          "mean": 0.1806733802937183,
+          "chain_se": 0.056439433446266535,
+          "conditional_se": 0.0015072662550844763
+        },
+        "per_H": {
+          "mean": 0.07659166405971714,
+          "chain_se": 0.02114045669775057,
+          "conditional_se": 0.0005716945926659132
+        }
+      },
+      "leader_multi_sum": {
+        "per_L9over4": {
+          "mean": 0.10097263200019997,
+          "chain_se": 0.045071406299039274,
+          "conditional_se": 0.0020361211454303493
+        },
+        "per_H": {
+          "mean": 0.04268548268448906,
+          "chain_se": 0.017158485070330475,
+          "conditional_se": 0.000917100846051183
+        }
+      },
+      "leader_multi_max": {
+        "per_L9over4": {
+          "mean": 0.08596334726557721,
+          "chain_se": 0.035879354283319016,
+          "conditional_se": 0.0018488653489707211
+        },
+        "per_H": {
+          "mean": 0.036374018109007825,
+          "chain_se": 0.013725379780724696,
+          "conditional_se": 0.0008048565228143717
+        }
+      },
+      "gain": {
+        "per_L9over4": {
+          "mean": 0.24572491691201326,
+          "chain_se": 0.08730255893294525,
+          "conditional_se": 0.0028650452244281853
+        },
+        "per_H": {
+          "mean": 0.10524410591600689,
+          "chain_se": 0.03417115591994873,
+          "conditional_se": 0.0014098838052413688
+        }
+      },
+      "seed_only_gain": {
+        "per_L9over4": {
+          "mean": 0.08482022007483601,
+          "chain_se": 0.031413066392698634,
+          "conditional_se": 0.0018297780029756002
+        },
+        "per_H": {
+          "mean": 0.03868607393408162,
+          "chain_se": 0.01641144575977541,
+          "conditional_se": 0.000996629149340206
+        }
+      },
+      "baseline": {
+        "per_L9over4": {
+          "mean": 0.32147822285959105,
+          "chain_se": 0.07505545892388288,
+          "conditional_se": 0.0013846667990006316
+        },
+        "per_H": {
+          "mean": 0.15657102323476343,
+          "chain_se": 0.06739851206255093,
+          "conditional_se": 0.0007989808698418087
+        }
+      },
+      "one_winner": {
+        "per_L9over4": {
+          "mean": 0.5672031397716043,
+          "chain_se": 0.12680645219271375,
+          "conditional_se": 0.0031328459580629207
+        },
+        "per_H": {
+          "mean": 0.2618151291507703,
+          "chain_se": 0.09229042578973568,
+          "conditional_se": 0.0015918879753814852
+        }
+      },
+      "multi_event": {
+        "probability": {
+          "mean": 0.939453125,
+          "chain_se": 0.03563226636877762,
+          "conditional_se": 0.004832572491134956
+        }
+      },
+      "leader_multi_event": {
+        "probability": {
+          "mean": 0.47705078125,
+          "chain_se": 0.13233863217165076,
+          "conditional_se": 0.008190817194264715
+        }
+      },
+      "pure_multi_sum": {
+        "per_L9over4": {
+          "mean": 0.15811957305594526,
+          "chain_se": 0.053119070778104155,
+          "conditional_se": 0.0014736825102545626
+        },
+        "per_H": {
+          "mean": 0.07021998293882457,
+          "chain_se": 0.02447952509734926,
+          "conditional_se": 0.0006199275155161416
+        }
+      },
+      "pure_multi_max": {
+        "per_L9over4": {
+          "mean": 0.08229130025003979,
+          "chain_se": 0.02126329807427555,
+          "conditional_se": 0.0008472911871679107
+        },
+        "per_H": {
+          "mean": 0.03555823452816192,
+          "chain_se": 0.00897091722733878,
+          "conditional_se": 0.0003475918387106449
+        }
+      },
+      "pure_leader_sum": {
+        "per_L9over4": {
+          "mean": 0.04273528244028121,
+          "chain_se": 0.01990131725579487,
+          "conditional_se": 0.0010756469086990149
+        },
+        "per_H": {
+          "mean": 0.01773528017295549,
+          "chain_se": 0.007062837693808168,
+          "conditional_se": 0.00046743788076317676
+        }
+      },
+      "pure_leader_max": {
+        "per_L9over4": {
+          "mean": 0.030827469047430698,
+          "chain_se": 0.012306887657991034,
+          "conditional_se": 0.0007874574174401981
+        },
+        "per_H": {
+          "mean": 0.013146133379297941,
+          "chain_se": 0.0048350262486011415,
+          "conditional_se": 0.0003526532356107198
+        }
+      },
+      "pure_multi_gain": {
+        "per_L9over4": {
+          "mean": 0.10574859059189895,
+          "chain_se": 0.03536175705333161,
+          "conditional_se": 0.0016105266336191176
+        },
+        "per_H": {
+          "mean": 0.045429447121218214,
+          "chain_se": 0.014099204949300798,
+          "conditional_se": 0.0008147114293494346
+        }
+      },
+      "pure_multi_event": {
+        "probability": {
+          "mean": 0.939453125,
+          "chain_se": 0.03563226636877762,
+          "conditional_se": 0.004832572491134956
+        }
+      },
+      "pure_leader_event": {
+        "probability": {
+          "mean": 0.47705078125,
+          "chain_se": 0.13233863217165076,
+          "conditional_se": 0.008190817194264715
+        }
+      },
+      "physical_k_baseline": {
+        "per_L9over4": {
+          "mean": 0.4666938946911282,
+          "chain_se": 0.11208303064362173,
+          "conditional_se": 0.0021567974609215473
+        },
+        "per_H": {
+          "mean": 0.22824697494415525,
+          "chain_se": 0.10005470649032781,
+          "conditional_se": 0.0012414882589781976
+        }
+      },
+      "physical_pure_multi_winner": {
+        "per_L9over4": {
+          "mean": 0.5851687346734087,
+          "chain_se": 0.131062423167669,
+          "conditional_se": 0.0029787139324568487
+        },
+        "per_H": {
+          "mean": 0.2798535488730754,
+          "chain_se": 0.11324067307546509,
+          "conditional_se": 0.0016650333973353636
+        }
+      },
+      "physical_pure_multi_gain": {
+        "per_L9over4": {
+          "mean": 0.11847483998228048,
+          "chain_se": 0.04271152638101638,
+          "conditional_se": 0.0021651404040796394
+        },
+        "per_H": {
+          "mean": 0.051606573928920194,
+          "chain_se": 0.017997702416753126,
+          "conditional_se": 0.0011455910830871865
+        }
+      },
+      "physical_leader_sum": {
+        "per_L9over4": {
+          "mean": 0.04164621183890973,
+          "chain_se": 0.021150849278434407,
+          "conditional_se": 0.0011063811098627125
+        },
+        "per_H": {
+          "mean": 0.01719657705016753,
+          "chain_se": 0.00738966513790162,
+          "conditional_se": 0.0004744196812774533
+        }
+      },
+      "physical_leader_max": {
+        "per_L9over4": {
+          "mean": 0.029943257059863032,
+          "chain_se": 0.013131607534245393,
+          "conditional_se": 0.0008242820296122048
+        },
+        "per_H": {
+          "mean": 0.01270793759138982,
+          "chain_se": 0.004991750529981235,
+          "conditional_se": 0.00036280457070381563
+        }
+      },
+      "physical_leader_event": {
+        "probability": {
+          "mean": 0.45361328125,
+          "chain_se": 0.11602991360785947,
+          "conditional_se": 0.008583201089476048
+        }
+      },
+      "R0": {
+        "per_L9over4": {
+          "mean": 0.5923919461875009,
+          "chain_se": 0.12295975600086961,
+          "conditional_se": 0.0026951973063204537
+        },
+        "per_H": {
+          "mean": 0.28068746221493074,
+          "chain_se": 0.10780259954053598,
+          "conditional_se": 0.0014671292545492074
+        }
+      },
+      "R1": {
+        "per_L9over4": {
+          "mean": 0.7178124522171532,
+          "chain_se": 0.15324053916676403,
+          "conditional_se": 0.0036983220870472878
+        },
+        "per_H": {
+          "mean": 0.3357756848243446,
+          "chain_se": 0.12412962580534044,
+          "conditional_se": 0.0019507293885110155
+        }
+      },
+      "R2": {
+        "per_L9over4": {
+          "mean": 0.7745433611030094,
+          "chain_se": 0.17663086498900285,
+          "conditional_se": 0.004374925419272471
+        },
+        "per_H": {
+          "mean": 0.3618895243980048,
+          "chain_se": 0.13587758319858675,
+          "conditional_se": 0.0023588031660840406
+        }
+      },
+      "Y": {
+        "per_L9over4": {
+          "mean": 0.8081359139826593,
+          "chain_se": 0.1924258179643205,
+          "conditional_se": 0.005119680336981723
+        },
+        "per_H": {
+          "mean": 0.3777660379497326,
+          "chain_se": 0.14427659445214724,
+          "conditional_se": 0.0027714358758880765
+        }
+      },
+      "Y_minus_R0": {
+        "per_L9over4": {
+          "mean": 0.21574396779515836,
+          "chain_se": 0.08428748037303001,
+          "conditional_se": 0.00421102008545852
+        },
+        "per_H": {
+          "mean": 0.09707857573480187,
+          "chain_se": 0.040894418909685176,
+          "conditional_se": 0.002281788762143951
+        }
+      },
+      "Y_minus_R1": {
+        "per_L9over4": {
+          "mean": 0.0903234617655061,
+          "chain_se": 0.04211901634000723,
+          "conditional_se": 0.003111561864229534
+        },
+        "per_H": {
+          "mean": 0.04199035312538802,
+          "chain_se": 0.021532089112269684,
+          "conditional_se": 0.0016673619885889418
+        }
+      },
+      "Y_minus_R2": {
+        "per_L9over4": {
+          "mean": 0.03359255287964982,
+          "chain_se": 0.016372647347871836,
+          "conditional_se": 0.001884773194797974
+        },
+        "per_H": {
+          "mean": 0.015876513551727808,
+          "chain_se": 0.008744679597739119,
+          "conditional_se": 0.0010254693389305804
+        }
+      },
+      "R1_minus_R0": {
+        "per_L9over4": {
+          "mean": 0.12542050602965224,
+          "chain_se": 0.04310390489688894,
+          "conditional_se": 0.002287486912060481
+        },
+        "per_H": {
+          "mean": 0.05508822260941386,
+          "chain_se": 0.019478199399840357,
+          "conditional_se": 0.0011846338111491412
+        }
+      },
+      "R2_minus_R1": {
+        "per_L9over4": {
+          "mean": 0.056730908885856274,
+          "chain_se": 0.02588976459828648,
+          "conditional_se": 0.001964308541148136
+        },
+        "per_H": {
+          "mean": 0.02611383957366021,
+          "chain_se": 0.012817493677346813,
+          "conditional_se": 0.0010615233314293525
+        }
+      },
+      "R1_minus_single_hub": {
+        "mean": 0.1326437175437444,
+        "chain_se": 0.04027300377785482,
+        "conditional_se": 0.0014388653966552576
+      },
+      "fourfold_comparison": {
+        "native_child_per_s9over4": 0.6192155773433599,
+        "native_chain_se": 0.013493022510167561,
+        "difference": -0.03404684266995117,
+        "independent_chain_se": 0.13175515330734136,
+        "R0": {
+          "difference": -0.02682363115585895,
+          "independent_chain_se": 0.123697870847696
+        },
+        "R1": {
+          "difference": 0.09859687487379332,
+          "independent_chain_se": 0.15383343102388514
+        },
+        "R2": {
+          "difference": 0.1553277837596495,
+          "independent_chain_se": 0.17714548857711065
+        },
+        "Y": {
+          "difference": 0.1889203366392994,
+          "independent_chain_se": 0.1928983076019531
+        }
+      }
+    },
+    "256": {
+      "multi_sum": {
+        "per_L9over4": {
+          "mean": 0.2997976988554001,
+          "chain_se": 0.051217808289257004,
+          "conditional_se": 0.0024435109266184776
+        },
+        "per_H": {
+          "mean": 0.07967435346586926,
+          "chain_se": 0.012615292544329606,
+          "conditional_se": 0.000644550896348818
+        }
+      },
+      "multi_max": {
+        "per_L9over4": {
+          "mean": 0.15772372856736183,
+          "chain_se": 0.02058490305396977,
+          "conditional_se": 0.0014422916989671292
+        },
+        "per_H": {
+          "mean": 0.042211335352905,
+          "chain_se": 0.00488390500771663,
+          "conditional_se": 0.0003858903104732778
+        }
+      },
+      "leader_multi_sum": {
+        "per_L9over4": {
+          "mean": 0.09359063021838665,
+          "chain_se": 0.02297295804274015,
+          "conditional_se": 0.002258432861322926
+        },
+        "per_H": {
+          "mean": 0.024879097096290284,
+          "chain_se": 0.005928408533522248,
+          "conditional_se": 0.0006051014262617776
+        }
+      },
+      "leader_multi_max": {
+        "per_L9over4": {
+          "mean": 0.0790513176470995,
+          "chain_se": 0.018256038768180084,
+          "conditional_se": 0.0019444581202786543
+        },
+        "per_H": {
+          "mean": 0.021109303285686897,
+          "chain_se": 0.004753258698404545,
+          "conditional_se": 0.0005238199435817056
+        }
+      },
+      "gain": {
+        "per_L9over4": {
+          "mean": 0.2378472313284874,
+          "chain_se": 0.0358773925633006,
+          "conditional_se": 0.002538902464564051
+        },
+        "per_H": {
+          "mean": 0.06412999030476235,
+          "chain_se": 0.009079862962677794,
+          "conditional_se": 0.0006778606946235288
+        }
+      },
+      "seed_only_gain": {
+        "per_L9over4": {
+          "mean": 0.09513469971716404,
+          "chain_se": 0.02094731159765225,
+          "conditional_se": 0.0015597837473731951
+        },
+        "per_H": {
+          "mean": 0.0256194505937708,
+          "chain_se": 0.005414865596856426,
+          "conditional_se": 0.0004156928482485846
+        }
+      },
+      "baseline": {
+        "per_L9over4": {
+          "mean": 0.26262183487415314,
+          "chain_se": 0.02702630971969743,
+          "conditional_se": 0.0013607030073318656
+        },
+        "per_H": {
+          "mean": 0.06970217849621743,
+          "chain_se": 0.005760578071907761,
+          "conditional_se": 0.0003400051817959241
+        }
+      },
+      "one_winner": {
+        "per_L9over4": {
+          "mean": 0.5004690662026405,
+          "chain_se": 0.046375969955724544,
+          "conditional_se": 0.002761256825439919
+        },
+        "per_H": {
+          "mean": 0.13383216880097978,
+          "chain_se": 0.010122863603606204,
+          "conditional_se": 0.0007302003882808956
+        }
+      },
+      "multi_event": {
+        "probability": {
+          "mean": 0.95263671875,
+          "chain_se": 0.035555235609628366,
+          "conditional_se": 0.0041542900676276185
+        }
+      },
+      "leader_multi_event": {
+        "probability": {
+          "mean": 0.53955078125,
+          "chain_se": 0.08570923979605491,
+          "conditional_se": 0.00933282532040657
+        }
+      },
+      "pure_multi_sum": {
+        "per_L9over4": {
+          "mean": 0.18293358758091927,
+          "chain_se": 0.028693534577058328,
+          "conditional_se": 0.0015089118449005824
+        },
+        "per_H": {
+          "mean": 0.04877055212499065,
+          "chain_se": 0.007035480903500599,
+          "conditional_se": 0.0003998938974137899
+        }
+      },
+      "pure_multi_max": {
+        "per_L9over4": {
+          "mean": 0.08870254643261433,
+          "chain_se": 0.009057224549481133,
+          "conditional_se": 0.0007678433058702634
+        },
+        "per_H": {
+          "mean": 0.023671491725815737,
+          "chain_se": 0.002084304354991684,
+          "conditional_se": 0.00019946489994814842
+        }
+      },
+      "pure_leader_sum": {
+        "per_L9over4": {
+          "mean": 0.050292909145355225,
+          "chain_se": 0.006616019042635228,
+          "conditional_se": 0.0012604998274725245
+        },
+        "per_H": {
+          "mean": 0.013487277459873437,
+          "chain_se": 0.001772970174439424,
+          "conditional_se": 0.0003384287115123015
+        }
+      },
+      "pure_leader_max": {
+        "per_L9over4": {
+          "mean": 0.03935854882001877,
+          "chain_se": 0.003934555805295083,
+          "conditional_se": 0.0009539856832295942
+        },
+        "per_H": {
+          "mean": 0.01062129074692795,
+          "chain_se": 0.0012163719869520877,
+          "conditional_se": 0.00025764622791438094
+        }
+      },
+      "pure_multi_gain": {
+        "per_L9over4": {
+          "mean": 0.13607780076563358,
+          "chain_se": 0.021245124462363936,
+          "conditional_se": 0.0016309029272589225
+        },
+        "per_H": {
+          "mean": 0.03675171931682863,
+          "chain_se": 0.005867732921848377,
+          "conditional_se": 0.0004368300715256737
+        }
+      },
+      "pure_multi_event": {
+        "probability": {
+          "mean": 0.95263671875,
+          "chain_se": 0.035555235609628366,
+          "conditional_se": 0.0041542900676276185
+        }
+      },
+      "pure_leader_event": {
+        "probability": {
+          "mean": 0.53955078125,
+          "chain_se": 0.08570923979605491,
+          "conditional_se": 0.00933282532040657
+        }
+      },
+      "physical_k_baseline": {
+        "per_L9over4": {
+          "mean": 0.3610495481341037,
+          "chain_se": 0.038283681014912196,
+          "conditional_se": 0.0017820965899574767
+        },
+        "per_H": {
+          "mean": 0.09594534303587743,
+          "chain_se": 0.00816195467490744,
+          "conditional_se": 0.0004460684581950182
+        }
+      },
+      "physical_pure_multi_winner": {
+        "per_L9over4": {
+          "mean": 0.5096134588191334,
+          "chain_se": 0.046558091940402654,
+          "conditional_se": 0.0025007575887235913
+        },
+        "per_H": {
+          "mean": 0.13607637890355087,
+          "chain_se": 0.010884150535134487,
+          "conditional_se": 0.000654468988601711
+        }
+      },
+      "physical_pure_multi_gain": {
+        "per_L9over4": {
+          "mean": 0.14856391068502967,
+          "chain_se": 0.030566223623168597,
+          "conditional_se": 0.002012220812449427
+        },
+        "per_H": {
+          "mean": 0.04013103586767343,
+          "chain_se": 0.008384553774016652,
+          "conditional_se": 0.0005384287202926692
+        }
+      },
+      "physical_leader_sum": {
+        "per_L9over4": {
+          "mean": 0.03863934054970741,
+          "chain_se": 0.008024377390980985,
+          "conditional_se": 0.001059495592056358
+        },
+        "per_H": {
+          "mean": 0.010465857352398258,
+          "chain_se": 0.002385333319819319,
+          "conditional_se": 0.00028320543479516246
+        }
+      },
+      "physical_leader_max": {
+        "per_L9over4": {
+          "mean": 0.033413710072636604,
+          "chain_se": 0.007656329549608906,
+          "conditional_se": 0.0008797195031240446
+        },
+        "per_H": {
+          "mean": 0.00911814071501718,
+          "chain_se": 0.0023630033945485733,
+          "conditional_se": 0.0002368565865878845
+        }
+      },
+      "physical_leader_event": {
+        "probability": {
+          "mean": 0.47607421875,
+          "chain_se": 0.0974880550273016,
+          "conditional_se": 0.00927633192265129
+        }
+      },
+      "R0": {
+        "per_L9over4": {
+          "mean": 0.5083683328126067,
+          "chain_se": 0.04939411134314639,
+          "conditional_se": 0.0026251889834455087
+        },
+        "per_H": {
+          "mean": 0.13530804172977445,
+          "chain_se": 0.009959038674036339,
+          "conditional_se": 0.0006638568562698541
+        }
+      },
+      "R1": {
+        "per_L9over4": {
+          "mean": 0.6416113445175,
+          "chain_se": 0.06887936836491819,
+          "conditional_se": 0.003378666397175329
+        },
+        "per_H": {
+          "mean": 0.17098829440323543,
+          "chain_se": 0.015098775831230229,
+          "conditional_se": 0.0008784349026335029
+        }
+      },
+      "R2": {
+        "per_L9over4": {
+          "mean": 0.6870171348677585,
+          "chain_se": 0.08119540636791728,
+          "conditional_se": 0.003998081669101347
+        },
+        "per_H": {
+          "mean": 0.18305802941651977,
+          "chain_se": 0.018033867410665108,
+          "conditional_se": 0.001045056556203694
+        }
+      },
+      "Y": {
+        "per_L9over4": {
+          "mean": 0.70056999259603,
+          "chain_se": 0.08572451390593794,
+          "conditional_se": 0.004396297343885715
+        },
+        "per_H": {
+          "mean": 0.18668729004468212,
+          "chain_se": 0.01912561918235694,
+          "conditional_se": 0.0011533795288698595
+        }
+      },
+      "Y_minus_R0": {
+        "per_L9over4": {
+          "mean": 0.19220165978342327,
+          "chain_se": 0.049020416749897926,
+          "conditional_se": 0.003397627770392738
+        },
+        "per_H": {
+          "mean": 0.051379248314907686,
+          "chain_se": 0.012453682882474271,
+          "conditional_se": 0.0008925672445628395
+        }
+      },
+      "Y_minus_R1": {
+        "per_L9over4": {
+          "mean": 0.05895864807853006,
+          "chain_se": 0.022860625693413062,
+          "conditional_se": 0.00195605183912187
+        },
+        "per_H": {
+          "mean": 0.01569899564144668,
+          "chain_se": 0.005973374961904832,
+          "conditional_se": 0.0005198364217299364
+        }
+      },
+      "Y_minus_R2": {
+        "per_L9over4": {
+          "mean": 0.013552857728271556,
+          "chain_se": 0.0055362945789345875,
+          "conditional_se": 0.0008882058165925258
+        },
+        "per_H": {
+          "mean": 0.003629260628162356,
+          "chain_se": 0.001469023245720976,
+          "conditional_se": 0.00023700058081164578
+        }
+      },
+      "R1_minus_R0": {
+        "per_L9over4": {
+          "mean": 0.13324301170489322,
+          "chain_se": 0.028630337399734192,
+          "conditional_se": 0.002122281097776346
+        },
+        "per_H": {
+          "mean": 0.035680252673461005,
+          "chain_se": 0.007355546810296976,
+          "conditional_se": 0.0005563776067245587
+        }
+      },
+      "R2_minus_R1": {
+        "per_L9over4": {
+          "mean": 0.045405790350258504,
+          "chain_se": 0.01744320959175895,
+          "conditional_se": 0.0013650903455253312
+        },
+        "per_H": {
+          "mean": 0.012069735013284327,
+          "chain_se": 0.0045431012548026554,
+          "conditional_se": 0.0003625514214407775
+        }
+      },
+      "R1_minus_single_hub": {
+        "mean": 0.13199788569836657,
+        "chain_se": 0.025915050399799522,
+        "conditional_se": 0.001393419172592628
+      },
+      "fourfold_comparison": {
+        "native_child_per_s9over4": 0.674687024916907,
+        "native_chain_se": 0.009717233496104764,
+        "difference": -0.16507356609777357,
+        "independent_chain_se": 0.04756133463170275,
+        "R0": {
+          "difference": -0.16631869210430028,
+          "independent_chain_se": 0.05034086672075644
+        },
+        "R1": {
+          "difference": -0.033075680399407004,
+          "independent_chain_se": 0.06956142618698896
+        },
+        "R2": {
+          "difference": 0.012330109950851487,
+          "independent_chain_se": 0.08177480444531214
+        },
+        "Y": {
+          "difference": 0.025882967679123015,
+          "independent_chain_se": 0.08627350063157961
+        }
+      }
+    }
+  },
+  "consecutive_16_64_256": {
+    "R2": {
+      "mean": 0.9383860314954149,
+      "chain_se": 0.13250880821740724
+    },
+    "Y": {
+      "mean": 0.9599463516299157,
+      "chain_se": 0.13881826157222713
+    },
+    "Y_minus_R2": {
+      "mean": 0.02156032013450082,
+      "chain_se": 0.008019190303660884
+    }
+  },
+  "checked_components": 281295,
+  "max_closure_error": 2.3283064365386963e-10
+}
