@@ -1,0 +1,6 @@
+common joined reports 2 all root and independent-return Palm identities verified
+strip crossings 1 joint rank 3 upper bound per last site 3/4
+strip crossings 2 joint rank 6 upper bound per last site 9/16
+strip crossings 4 joint rank 12 upper bound per last site 81/256
+strip crossings 10 joint rank 30 upper bound per last site 59049/1048576
+strip crossings 100 joint rank 300 upper bound per last site 515377520732011331036461129765621272702107522001/1606938044258990275541962092341162602522202993782792835301376

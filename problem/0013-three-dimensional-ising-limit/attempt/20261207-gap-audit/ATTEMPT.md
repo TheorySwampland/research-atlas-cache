@@ -1,6 +1,34 @@
 # 原三维临界 Ising 磁窗的非高斯判据
 
-**目标与状态**　在精确临界点证明一枚固定光滑体窗沿无界尺度列保留正常数归一负四阶。本轮得到同一宽度上的必要条件。设 \(\chi_W\) 为半径 \(W\) 的盒磁化率，\(B_W\) 为该盒内二点函数的平方和。若 \(\chi_W^2/(W^3\log B_W)\to0\)，在这列宽度上，按固定参考窗方差归一的原格磁化场，其所有子列极限均为高斯。原模型是否在另一列宽度上保有正常数四阶仍待证明。[全格估计及场极限](work/window-bubble-bound.md) · [原五盒选尺](work/planted-scale.md) · [Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+**目标与状态**　在三维立方格、零场、各向同性最近邻 Ising 的精确临界无限自由态，目标是让一枚固定光滑体窗沿无界尺度列保留正常数的归一负四阶。本轮给出一段尺度内许多原窗的正向下界，并得到指定外环内泡图增量的无条件下界。正向估计仍允许四阶缓慢趋零。[平均折叠出口](work/averaged-exit.md) · [原格选尺](work/bubble-density.md) · [Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+
+## 从一段泡图增量读出许多宽度的原四阶
+
+令 \(g(x)=\langle\sigma_0\sigma_x\rangle\)，\(B_R=\sum_{|x|_\infty\le R}g(x)^2\)。取非零非负紧支撑光滑窗 \(f\)，令 \(F_s=\sum_x f(x/s)\sigma_x\)、\(d_s=-\kappa_4(F_s)/\operatorname{Var}(F_s)^2\)。固定 \(0<\theta<1/2\)，记
+\[
+ m_R=1+\frac{B_R-B_{R^\theta}}{\log R}.
+\]
+在任何满足 \(\log m_R=o(\log R)\) 的截止序列上，每个充分大的 \(R\) 都在 \([R^\theta,R]\) 内含有至少 \(c_\theta\log R/[1+\log(2+m_R)]\) 个不同的二幂宽度 \(s\)，每个都满足
+\[
+ d_s\ge c_{\theta,f}(2+m_R)^{-32}.
+\]
+若 \(m_R=(\log R)^{o(1)}\)，对任意固定 \(\varepsilon>0\)，所有入选宽度上的 \((\log s)^\varepsilon d_s\) 一致趋于无穷。选尺只以**本环带**实测的二点平方质量定阈值。证明先留下正比例的二幂指数，移到附近有足够磁跳谱的宽度，再平均折叠域与出口半径。平均所得的正核对每个实际删域仍给出协方差上界。对其中的长跳和短跳分别计费，便能在同一宽度比较两球的谱参照与原磁传输，差额由这枚固定原窗的四阶支付。[选尺计数和早期尺度的费用](work/bubble-density.md) · [同窗正向不等式](work/averaged-exit.md)
+
+与上一轮的同宽四阶上界结合，所有充分大 \(R\) 都满足
+\[
+ B_R-B_{R^\theta}\ge c_\theta\log R\,(\log\log R)^{1/33}.
+\]
+该段中还存在一点 \(s\)，使 \(s^{3/2}g(se_1)\ge c_\theta(\log\log R)^{1/66}\)。在边际分支 \(\liminf_{s\to\infty}[-\log g(se_1)]/\log s=3/2\) 上，所列结论推广到每个固定 \(0<\theta<1\)。仓内已有对全泡图和轴向振幅历史最大值的约束，这里控制的是指定环带的增量及其内部的多枚原窗。证明沿用仓内的[原格二点谱近似](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)与[真实电流的删域估计](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/stopped-shell-contact.md)。
+
+## 哪些站点耗去四阶回传权
+
+在四臂植入律中，将四端按一对配对重新分色成两份真源与两份真空。给定两份真源的和与两份真空的和，逐站求再次被两组共同访问的概率 \(h_y\)，令 \(\mu_D=\sum_{y\in D}h_y\)。若 \(C\) 为真源接通，\(u=-U_4\)，\(T\) 为候选盒 \(D\) 的四臂权，则 \(u/T\ge2E_\star[1_C/\mu_D]\)。在一族具有完整 Gibbs 权的树上，三个配对的候选数乘再命中概率都依概率发散，而 \(\mu_D\to1\)；按强度回传收回极限四阶。宽 64 的分离五盒有限链中，条件于真源接通，重新分色后候选数均值为 \(12.81\pm0.77\)，原候选数乘再命中概率的均值为 \(16.02\pm0.90\)。新候选站数按原权累加，\(99.57\%\pm0.15\%\) 落在四端的中位站或中位块内。该有限宽度的费用主要留在这些块中。[原权公式、树例和数值定义](work/origin-intensity.md) · [逐宽统计](output/origin-intensity-summary.tsv)
+
+若进一步只保留实际接通的四端分量 \(K\) 及其内部总重数，两组外部真空都可以重新抽取。相应强度为 \(\lambda_D\)，对任意非空候选区有精确恒等式 \(u=2T E_\star[1_C/\lambda_D]\)。对于 \(y\notin K\)，首次进入边界的费用可以用 \(H\setminus K\) 的二点函数和整图删键响应逐出口站计算；在一个五站七键的非均匀耦合图上，59 项有理数比较给出相同结果。[条件分解和边界磁通公式](work/annealed-core-return.md) · [有限图核验](work/check_core_flux.py)
+
+## 三枚首访能否聚在一起
+
+在已选定的分离五盒宽度列，沿同一条真臂到达植入点 \(X\)。另三臂两两组成三个对侧根，记真臂首次碰到它们的位置为 \(z_2,z_3,z_4\)。在每份报告上把四条源一起移至首碰站，至少两种配对可以按整数单位反向还原。设 \(u_5/T_5\) 为四个分离外窗的负四阶与五盒植入总权的比。则三枚首访到 \(X\) 的中位距离小于等于 \(r\) 的原概率至多为 \(3(2r+1)^3u_5/T_5\)。在边际分支上还可约束它们彼此的距离：对每个 \(0<\nu<1/12\)，三站直径小于等于 \((1+\log B_W)^\nu\) 的概率沿这列宽度趋零。它排除了三次都发生在同一小区域的几何解释，保留了三处远隔时发生接通的可能。[换源证明和同链首访测量](work/prefix-escape.md)
 
 ## 同一宽度必须有多少磁化率
 
