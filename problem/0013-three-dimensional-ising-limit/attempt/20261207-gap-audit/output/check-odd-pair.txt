@@ -1,0 +1,4 @@
+512 exact ordered-quartet/total-odd sectors, including 228 two-plus-two sectors
+window weighted masses (common colour normalization omitted): 5996761660579212/7984925229121 5503080310650936/7984925229121 195788756664/4750104241
+two physical odd root sets on rungs, orientation 0 [0, 5, 6] [2, 3, 8]
+two physical odd root sets on rungs, orientation 1 [0, 1, 2] [6, 7, 8]

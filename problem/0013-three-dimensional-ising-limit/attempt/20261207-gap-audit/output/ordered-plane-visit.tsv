@@ -1,0 +1,17 @@
+width	7
+vertices	14
+parities_per_pair	64
+neighbor_priorities	24
+distinct_complete_traces	64
+distinct_anchor_profiles	64
+ordered_visit_magnetic_inequalities	1053
+magnetic_g_a_b	974868578125/71083168269901
+global_factorial_1	9
+global_factorial_2	2973612461415/1090356886088
+global_factorial_3	1433123928077/4361427544352
+radial_factorial_1	1553790286089/1090356886088
+radial_factorial_2	3672630831831/4361427544352
+radial_factorial_3	3268327539033/17445710177408
+probability_of_a_good_anchor_pair	13438448789133/17445710177408
+expected_distinct_good_translations	1408174256367665/279131362838528
+radius_collision_first_moment_identity	exact
