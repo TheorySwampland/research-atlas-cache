@@ -1,0 +1,114 @@
+{
+  "side": 256,
+  "frames_per_chain": 32,
+  "inner_graphs": 256,
+  "rule": {
+    "width_cap": 20,
+    "message_table_mib_cap": 160,
+    "layout_order": [
+      0,
+      1,
+      2
+    ],
+    "warm": "maximum exact fixed-seed response",
+    "fallback": "mean of the two shadow-wise maxima",
+    "timeout": null
+  },
+  "counts": {
+    "exact": 181,
+    "width": 75
+  },
+  "counts_by_chain": [
+    {
+      "exact": 46,
+      "width": 18
+    },
+    {
+      "exact": 34,
+      "width": 30
+    },
+    {
+      "exact": 46,
+      "width": 18
+    },
+    {
+      "exact": 55,
+      "width": 9
+    }
+  ],
+  "raw_chain_means": {
+    "shadow_baseline": [
+      232004.34032080424,
+      294460.16723895166,
+      195748.59245178217,
+      126736.00412440498
+    ],
+    "hybrid": [
+      234805.6489408671,
+      297439.67443859426,
+      199061.7214596751,
+      127955.44691562583
+    ],
+    "gain": [
+      2801.308620062876,
+      2979.507199642597,
+      3313.129007892927,
+      1219.4427912208455
+    ]
+  },
+  "free_denominator_chain_means": [
+    481335.125,
+    516223.125,
+    503407.0,
+    500035.5625
+  ],
+  "per_L9over4": {
+    "shadow_baseline": {
+      "mean": 0.8096209565505439,
+      "se": 0.13366728999743463
+    },
+    "hybrid": {
+      "mean": 0.8194565694377539,
+      "se": 0.13495625207413325
+    },
+    "gain": {
+      "mean": 0.009835612887210125,
+      "se": 0.001774677171199119
+    }
+  },
+  "per_64_free_grandchildren": {
+    "shadow_baseline": {
+      "mean": 0.4242622485871395,
+      "se": 0.07030970650778248
+    },
+    "hybrid": {
+      "mean": 0.42941636324536087,
+      "se": 0.07098903240066147
+    },
+    "gain": {
+      "mean": 0.005154114658221432,
+      "se": 0.0009329187659807441
+    }
+  },
+  "target": 0.3535533905932738,
+  "excess_over_target": {
+    "mean": 0.07586297265208708,
+    "se": 0.07098903240066147
+  },
+  "accepted_width_range": [
+    11,
+    20
+  ],
+  "accepted_max_table_bytes_bound": 123557856,
+  "accepted_layout_count": {
+    "0": 113,
+    "1": 56,
+    "2": 12
+  },
+  "fallback_width_range": [
+    21,
+    25
+  ],
+  "max_old_vector_check_error": 1.0419171303510666e-08,
+  "seconds": 189.82040637498721
+}

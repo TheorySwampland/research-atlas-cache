@@ -1,0 +1,627 @@
+{
+  "variant": "fused-all",
+  "sizes": {
+    "64": {
+      "graphs": 512,
+      "raw_chain_means": [
+        {
+          "response": 4379.9947133498235,
+          "aligned": 34642.48998704554,
+          "connected_aligned": 11395.288049268349,
+          "disconnected": 23247.20193777719,
+          "thermal": 7015.293335918525,
+          "bridge": 3226.067920120161,
+          "cycle": 3649.455964017581,
+          "star_local": 139.76945178078367,
+          "star_aligned": 1186.100840616827,
+          "connected_star_aligned": 785.7166557106168,
+          "total_deficit": 30262.495273695717,
+          "components": 30.515625,
+          "connected_seeds": 15.9453125,
+          "connected_bridges": 8.453125,
+          "connected_cycles": 1.78125,
+          "largest_block": 5.796875,
+          "width": 2.546875
+        },
+        {
+          "response": 6449.375976772836,
+          "aligned": 36980.780281723506,
+          "connected_aligned": 16764.20515568885,
+          "disconnected": 20216.575126034655,
+          "thermal": 10314.829178916014,
+          "bridge": 3656.633565443033,
+          "cycle": 6420.343281070873,
+          "star_local": 237.85233240210837,
+          "star_aligned": 1640.2812780659483,
+          "connected_star_aligned": 1349.439430276584,
+          "total_deficit": 30531.40430495067,
+          "components": 28.1171875,
+          "connected_seeds": 22.140625,
+          "connected_bridges": 10.6796875,
+          "connected_cycles": 2.53125,
+          "largest_block": 7.765625,
+          "width": 3.046875
+        },
+        {
+          "response": 5204.002549734641,
+          "aligned": 35695.006087296686,
+          "connected_aligned": 13941.896687327577,
+          "disconnected": 21753.109399969107,
+          "thermal": 8737.894137592935,
+          "bridge": 3748.958994812506,
+          "cycle": 4770.016980401115,
+          "star_local": 218.91816237931533,
+          "star_aligned": 1562.3852884934188,
+          "connected_star_aligned": 1120.4212092602504,
+          "total_deficit": 30491.003537562043,
+          "components": 28.6875,
+          "connected_seeds": 19.28125,
+          "connected_bridges": 10.171875,
+          "connected_cycles": 2.3203125,
+          "largest_block": 6.328125,
+          "width": 2.7890625
+        },
+        {
+          "response": 6330.961230504736,
+          "aligned": 35752.080940059386,
+          "connected_aligned": 14594.87780738649,
+          "disconnected": 21157.20313267289,
+          "thermal": 8263.916576881757,
+          "bridge": 3497.2997199524098,
+          "cycle": 4549.0097430293645,
+          "star_local": 217.60711389998133,
+          "star_aligned": 1653.252448533849,
+          "connected_star_aligned": 1195.5340629945779,
+          "total_deficit": 29421.11970955465,
+          "components": 29.8515625,
+          "connected_seeds": 19.765625,
+          "connected_bridges": 9.171875,
+          "connected_cycles": 2.4140625,
+          "largest_block": 7.2109375,
+          "width": 2.7890625
+        }
+      ],
+      "per_L9over4": {
+        "response": {
+          "mean": 0.4826041430882889,
+          "se": 0.04243774562553702
+        },
+        "aligned": {
+          "mean": 3.087341913783945,
+          "se": 0.0412697988958224
+        },
+        "connected_aligned": {
+          "mean": 1.2234593310060233,
+          "se": 0.09540965996155426
+        },
+        "disconnected": {
+          "mean": 1.8638825827779217,
+          "se": 0.054855193582496194
+        },
+        "thermal": {
+          "mean": 0.7408551879177344,
+          "se": 0.05887463802205889
+        },
+        "bridge": {
+          "mean": 0.3048914663319961,
+          "se": 0.009885781420932003
+        },
+        "cycle": {
+          "mean": 0.4183950903804189,
+          "se": 0.049861434361219106
+        },
+        "star_local": {
+          "mean": 0.01756863120531945,
+          "se": 0.0018776604706627143
+        },
+        "star_aligned": {
+          "mean": 0.13038187292591358,
+          "se": 0.009493152799922163
+        },
+        "connected_star_aligned": {
+          "mean": 0.09605136185392464,
+          "se": 0.010270264311934764
+        },
+        "total_deficit": {
+          "mean": 2.6047377706956563,
+          "se": 0.022326747350765463
+        }
+      },
+      "fraction_of_all_deficit": {
+        "disconnected": {
+          "mean": 0.7155739835876562,
+          "se": 0.02188881958211809
+        },
+        "bridge": {
+          "mean": 0.1170526529626695,
+          "se": 0.0036114241236312374
+        },
+        "cycle": {
+          "mean": 0.16062848824458698,
+          "se": 0.018732788639056714
+        },
+        "star_local": {
+          "mean": 0.0067448752050872805,
+          "se": 0.0007231080688658722
+        }
+      },
+      "fraction_of_thermal_deficit": {
+        "bridge": {
+          "mean": 0.41153989511625266,
+          "se": 0.024525554012044013
+        },
+        "cycle": {
+          "mean": 0.564746116655227,
+          "se": 0.02457420086692002
+        },
+        "star_local": {
+          "mean": 0.023713988228520437,
+          "se": 0.0012014231438139786
+        }
+      },
+      "aligned_mass_ratios": {
+        "connected_over_total": {
+          "mean": 0.3962824219577651,
+          "se": 0.02565584619368231
+        },
+        "response_over_connected": {
+          "mean": 0.39445867210923496,
+          "se": 0.01387696764692448
+        },
+        "response_over_total": {
+          "mean": 0.15631703794569154,
+          "se": 0.011967420413223568
+        },
+        "star_aligned_over_total": {
+          "mean": 0.04223110901445749,
+          "se": 0.0026148300683585474
+        }
+      },
+      "mean_graph_statistics": {
+        "components": {
+          "mean": 29.29296875,
+          "se": 0.544362719018092
+        },
+        "connected_seeds": {
+          "mean": 19.283203125,
+          "se": 1.2760325321207902
+        },
+        "connected_bridges": {
+          "mean": 9.619140625,
+          "se": 0.4991587873971638
+        },
+        "connected_cycles": {
+          "mean": 2.26171875,
+          "se": 0.16586620113720427
+        },
+        "largest_block": {
+          "mean": 6.775390625,
+          "se": 0.4404358225505816
+        },
+        "width": {
+          "mean": 2.79296875,
+          "se": 0.1020869870732185
+        }
+      },
+      "largest_block_size": 25,
+      "maximum_exact_width": 8,
+      "max_response_check_residual": 1.5370460459962487e-10,
+      "max_budget_check_residual": 1.4870238373987377e-10
+    },
+    "128": {
+      "graphs": 512,
+      "raw_chain_means": [
+        {
+          "response": 35271.1075833847,
+          "aligned": 203172.69328060138,
+          "connected_aligned": 66674.24763703534,
+          "disconnected": 136498.44564356602,
+          "thermal": 31403.140053650644,
+          "bridge": 18539.193552847155,
+          "cycle": 12354.404260193063,
+          "star_local": 509.5422406104263,
+          "star_aligned": 8712.956412503703,
+          "connected_star_aligned": 5546.200185682253,
+          "total_deficit": 167901.58569721668,
+          "components": 31.0546875,
+          "connected_seeds": 15.390625,
+          "connected_bridges": 7.7578125,
+          "connected_cycles": 2.15625,
+          "largest_block": 5.1796875,
+          "width": 2.5546875
+        },
+        {
+          "response": 37700.53589050357,
+          "aligned": 197686.20768441644,
+          "connected_aligned": 66903.96028818151,
+          "disconnected": 130782.24739623492,
+          "thermal": 29203.42439767794,
+          "bridge": 14710.414404224544,
+          "cycle": 13695.983299372192,
+          "star_local": 797.0266940812003,
+          "star_aligned": 7802.099418518474,
+          "connected_star_aligned": 5470.206341959976,
+          "total_deficit": 159985.67179391286,
+          "components": 35.03125,
+          "connected_seeds": 15.046875,
+          "connected_bridges": 7.203125,
+          "connected_cycles": 1.65625,
+          "largest_block": 6.4296875,
+          "width": 2.6328125
+        },
+        {
+          "response": 30484.447905526322,
+          "aligned": 194792.6419563755,
+          "connected_aligned": 53069.13771054554,
+          "disconnected": 141723.50424582997,
+          "thermal": 22584.689805019218,
+          "bridge": 12009.666967613854,
+          "cycle": 9926.524179759148,
+          "star_local": 648.4986576462178,
+          "star_aligned": 6390.327886295055,
+          "connected_star_aligned": 4352.376993608318,
+          "total_deficit": 164308.19405084918,
+          "components": 35.125,
+          "connected_seeds": 12.375,
+          "connected_bridges": 6.1640625,
+          "connected_cycles": 1.546875,
+          "largest_block": 5.0234375,
+          "width": 2.53125
+        },
+        {
+          "response": 32540.0720597198,
+          "aligned": 196642.39344374408,
+          "connected_aligned": 58428.40179526513,
+          "disconnected": 138213.99164847896,
+          "thermal": 25888.329735545325,
+          "bridge": 14632.42949543923,
+          "cycle": 10595.37142813956,
+          "star_local": 660.528811966536,
+          "star_aligned": 8758.824727367291,
+          "connected_star_aligned": 6284.677295700264,
+          "total_deficit": 164102.32138402428,
+          "components": 36.171875,
+          "connected_seeds": 12.8671875,
+          "connected_bridges": 6.6328125,
+          "connected_cycles": 1.6015625,
+          "largest_block": 4.921875,
+          "width": 2.5546875
+        }
+      ],
+      "per_L9over4": {
+        "response": {
+          "mean": 0.6169418532367384,
+          "se": 0.028595410571410147
+        },
+        "aligned": {
+          "mean": 3.594213814922083,
+          "se": 0.032697756001388724
+        },
+        "connected_aligned": {
+          "mean": 1.1117775823958884,
+          "se": 0.0611500734900881
+        },
+        "disconnected": {
+          "mean": 2.4824362325261946,
+          "se": 0.04142679991901538
+        },
+        "thermal": {
+          "mean": 0.4948357291591501,
+          "se": 0.035014976156937244
+        },
+        "bridge": {
+          "mean": 0.2716966286699383,
+          "se": 0.02439252902448926
+        },
+        "cycle": {
+          "mean": 0.21127353860729067,
+          "se": 0.015507945510093976
+        },
+        "star_local": {
+          "mean": 0.011865561881921017,
+          "se": 0.0010657961675877752
+        },
+        "star_aligned": {
+          "mean": 0.1436435774740146,
+          "se": 0.010057104498246462
+        },
+        "connected_star_aligned": {
+          "mean": 0.09823016993694511,
+          "se": 0.007231371666510114
+        },
+        "total_deficit": {
+          "mean": 2.9772719616853447,
+          "se": 0.02936252556640675
+        }
+      },
+      "fraction_of_all_deficit": {
+        "disconnected": {
+          "mean": 0.8337955902157362,
+          "se": 0.011590591517328054
+        },
+        "bridge": {
+          "mean": 0.09125690637819295,
+          "se": 0.007780885633882908
+        },
+        "cycle": {
+          "mean": 0.07096212281786143,
+          "se": 0.005481012947590583
+        },
+        "star_local": {
+          "mean": 0.003985380588209442,
+          "se": 0.000397159030817294
+        }
+      },
+      "fraction_of_thermal_deficit": {
+        "bridge": {
+          "mean": 0.5490642907528505,
+          "se": 0.02119768017639855
+        },
+        "cycle": {
+          "mean": 0.4269569195544901,
+          "se": 0.018594996671772165
+        },
+        "star_local": {
+          "mean": 0.023978789692659385,
+          "se": 0.003127075752561283
+        }
+      },
+      "aligned_mass_ratios": {
+        "connected_over_total": {
+          "mean": 0.30932427497221393,
+          "se": 0.014917128031205007
+        },
+        "response_over_connected": {
+          "mean": 0.5549148166013785,
+          "se": 0.010009690190126026
+        },
+        "response_over_total": {
+          "mean": 0.17164862331656047,
+          "se": 0.007202029151632951
+        },
+        "star_aligned_over_total": {
+          "mean": 0.039965228801261105,
+          "se": 0.002564895975705722
+        }
+      },
+      "mean_graph_statistics": {
+        "components": {
+          "mean": 34.345703125,
+          "se": 1.1270524129428003
+        },
+        "connected_seeds": {
+          "mean": 13.919921875,
+          "se": 0.7598258732538765
+        },
+        "connected_bridges": {
+          "mean": 6.939453125,
+          "se": 0.3457472606007033
+        },
+        "connected_cycles": {
+          "mean": 1.740234375,
+          "se": 0.14045761884660188
+        },
+        "largest_block": {
+          "mean": 5.388671875,
+          "se": 0.3510322245036398
+        },
+        "width": {
+          "mean": 2.568359375,
+          "se": 0.02218323572578221
+        }
+      },
+      "largest_block_size": 23,
+      "maximum_exact_width": 5,
+      "max_response_check_residual": 1.025910023599863e-09,
+      "max_budget_check_residual": 1.0363692126702517e-09
+    },
+    "256": {
+      "graphs": 512,
+      "raw_chain_means": [
+        {
+          "response": 232004.34032080424,
+          "aligned": 1155920.484471318,
+          "connected_aligned": 373595.0437402015,
+          "disconnected": 782325.4407311166,
+          "thermal": 141590.7034193973,
+          "bridge": 88611.07586669608,
+          "cycle": 51324.64221842486,
+          "star_local": 1654.985334276353,
+          "star_aligned": 34320.61152527253,
+          "connected_star_aligned": 23002.749408888194,
+          "total_deficit": 923916.1441505138,
+          "components": 35.9375,
+          "connected_seeds": 14.578125,
+          "connected_bridges": 7.890625,
+          "connected_cycles": 1.796875,
+          "largest_block": 4.8828125,
+          "width": 2.3515625
+        },
+        {
+          "response": 294460.16723895166,
+          "aligned": 1165768.9269144621,
+          "connected_aligned": 489615.35284955107,
+          "disconnected": 676153.5740649111,
+          "thermal": 195155.18561059938,
+          "bridge": 117386.06138257835,
+          "cycle": 72650.9830784362,
+          "star_local": 5118.141149584795,
+          "star_aligned": 55895.595669341645,
+          "connected_star_aligned": 46564.2021845718,
+          "total_deficit": 871308.7596755105,
+          "components": 33.8984375,
+          "connected_seeds": 19.0234375,
+          "connected_bridges": 8.8671875,
+          "connected_cycles": 2.6875,
+          "largest_block": 6.1875,
+          "width": 2.7890625
+        },
+        {
+          "response": 195748.59245178217,
+          "aligned": 1100800.1423028784,
+          "connected_aligned": 309531.62175869534,
+          "disconnected": 791268.5205441831,
+          "thermal": 113783.02930691317,
+          "bridge": 76982.41266905487,
+          "cycle": 35217.50264912482,
+          "star_local": 1583.1139887334723,
+          "star_aligned": 28501.62599569334,
+          "connected_star_aligned": 19483.139474902673,
+          "total_deficit": 905051.5498510962,
+          "components": 37.0390625,
+          "connected_seeds": 12.3671875,
+          "connected_bridges": 6.7109375,
+          "connected_cycles": 1.53125,
+          "largest_block": 4.421875,
+          "width": 2.2421875
+        },
+        {
+          "response": 126736.00412440498,
+          "aligned": 990803.9987110201,
+          "connected_aligned": 191365.7573370937,
+          "disconnected": 799438.2413739264,
+          "thermal": 64629.753212688716,
+          "bridge": 48951.45464464498,
+          "cycle": 15048.192035749646,
+          "star_local": 630.106532294095,
+          "star_aligned": 20766.08954659167,
+          "connected_star_aligned": 11398.342847499503,
+          "total_deficit": 864067.9945866151,
+          "components": 43.3359375,
+          "connected_seeds": 7.875,
+          "connected_bridges": 4.6953125,
+          "connected_cycles": 0.890625,
+          "largest_block": 3.3828125,
+          "width": 2.125
+        }
+      ],
+      "per_L9over4": {
+        "response": {
+          "mean": 0.8096209565505439,
+          "se": 0.13366728999743463
+        },
+        "aligned": {
+          "mean": 4.208844711684875,
+          "se": 0.15311499637651668
+        },
+        "connected_aligned": {
+          "mean": 1.300914550481359,
+          "se": 0.2375386147484941
+        },
+        "disconnected": {
+          "mean": 2.9079301612035153,
+          "se": 0.11034441319542841
+        },
+        "thermal": {
+          "mean": 0.4912935939308153,
+          "se": 0.10394578920654637
+        },
+        "bridge": {
+          "mean": 0.31655407387063433,
+          "se": 0.05405349970727502
+        },
+        "cycle": {
+          "mean": 0.1661694717233043,
+          "se": 0.046578575986352136
+        },
+        "star_local": {
+          "mean": 0.008570048336876598,
+          "se": 0.003758496713113314
+        },
+        "star_aligned": {
+          "mean": 0.1330222346657745,
+          "se": 0.028755117279411907
+        },
+        "connected_star_aligned": {
+          "mean": 0.09579509154878824,
+          "se": 0.028808634410022876
+        },
+        "total_deficit": {
+          "mean": 3.3992237551343303,
+          "se": 0.05388011531571738
+        }
+      },
+      "fraction_of_all_deficit": {
+        "disconnected": {
+          "mean": 0.8554688866277942,
+          "se": 0.03011183484199094
+        },
+        "bridge": {
+          "mean": 0.09312540058373556,
+          "se": 0.015632659058303734
+        },
+        "cycle": {
+          "mean": 0.04888453473305926,
+          "se": 0.013498171014132155
+        },
+        "star_local": {
+          "mean": 0.002521178055411044,
+          "se": 0.0011090013936275484
+        }
+      },
+      "fraction_of_thermal_deficit": {
+        "bridge": {
+          "mean": 0.6443277050244054,
+          "se": 0.028235144233160543
+        },
+        "cycle": {
+          "mean": 0.33822845194009293,
+          "se": 0.024482907782065088
+        },
+        "star_local": {
+          "mean": 0.01744384303550159,
+          "se": 0.005151011859576647
+        }
+      },
+      "aligned_mass_ratios": {
+        "connected_over_total": {
+          "mean": 0.3090906506646999,
+          "se": 0.046003214944991905
+        },
+        "response_over_connected": {
+          "mean": 0.6223475294752997,
+          "se": 0.011839647518167302
+        },
+        "response_over_total": {
+          "mean": 0.19236180282508888,
+          "se": 0.025209421030917573
+        },
+        "star_aligned_over_total": {
+          "mean": 0.03160540332991363,
+          "se": 0.005998090488625827
+        }
+      },
+      "mean_graph_statistics": {
+        "components": {
+          "mean": 37.552734375,
+          "se": 2.0345385413936063
+        },
+        "connected_seeds": {
+          "mean": 13.4609375,
+          "se": 2.319994629601587
+        },
+        "connected_bridges": {
+          "mean": 7.041015625,
+          "se": 0.8975900384904378
+        },
+        "connected_cycles": {
+          "mean": 1.7265625,
+          "se": 0.37252328821218245
+        },
+        "largest_block": {
+          "mean": 4.71875,
+          "se": 0.5814498284416217
+        },
+        "width": {
+          "mean": 2.376953125,
+          "se": 0.14494854595099346
+        }
+      },
+      "largest_block_size": 17,
+      "maximum_exact_width": 6,
+      "max_response_check_residual": 9.19681042432785e-09,
+      "max_budget_check_residual": 9.15315467864275e-09
+    }
+  },
+  "seconds": 2.301212041871622
+}
