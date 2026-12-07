@@ -1,6 +1,24 @@
 # 原三维临界 Ising 磁窗的非高斯判据
 
-**目标与状态**　在零场三维最近邻临界 Ising 无限自由态中，固定非零非负光滑体窗 \(F_W\)，目标是证明其归一负四阶 \(d_W=-\kappa_4(F_W)/\langle F_W^2\rangle^2\) 在无界宽度列上有正常数下界。该问题仍开放。现在有逐半径的接线单臂下界、适用于任意符号外场的四阶判据，以及只在一个固定正半径薄壳上测原格二点的质量谱检验。[Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+**目标与状态**　在零场三维最近邻临界 Ising 无限自由态中，固定非零非负光滑体窗 \(F_W\)，目标是证明其归一负四阶 \(d_W=-\kappa_4(F_W)/\langle F_W^2\rangle^2\) 在无界宽度列上有正常数下界。该问题仍开放。现把磁化率首次增长的半径与无限自由态的 FK 单臂、一次簇更新后的平方磁化关联起来；在原格的四个指定端点及均匀场压强上也有同宽缺口判据。[Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+
+## 无限自由态的单臂与簇更新
+
+记 \(\pi(r)\) 为原无限自由 FK 的单臂概率，\(J_r=\sum_{k=0}^r(k+2)g(ke_1)\)。取 \(S\) 为磁化率首次达到 \(K\chi_r\) 的二幂宽。反射下界给 \(S\le C\sqrt{\chi_r J_r}\)，环带三阶矩给 \(\pi(r)\ge c\chi_r^{-1/4}J_r^{-3/4}\)。结合磁腿的两访递推，每个大半径都满足
+\[
+                  \pi(r)\ge c r^{-5/4}(\log r)^{5/4}.
+\]
+若采用 Lorentzian 单元的伸缩对数红外估计，对数因子还可提高为 \(\exp[c(\log r)^{1/3}/(\log\log r)^{2/3}]\)。在剩余平方边际分支，每个固定幂宽区间中还存在 \(r\) 使 \(r^{3/4}\pi(r)\ge c_\xi(\log\log r)^\xi\)，任意固定 \(0<\xi<1/60\) 均可。对同一个 \(S\) 的方差一磁窗 \(F\)，一次平衡 Swendsen–Wang 更新给 \(d_S+3\operatorname{Cov}(F_0^2,F_1^2)\ge c\chi_S/[S^3\pi(r)^2]\)。[每个半径的估计、平方质量所落的长簇及尺度平均](work/free-arm-at-susceptibility-growth.md)
+
+## 四个指定格站读到的缺口
+
+当六个距离都在 \([\rho W,MW]\) 内时，\(-U_4/h_W^2\le C d_W\log^{18}(C/d_W)\) 对每个充分大的 \(W\) 一致成立，其中 \(h_W=\chi_W/W^3\)。若有三个独立格反射方向分别把四个投影分开宏观距离，对数指数降至九。结合固定二点平台上的下界，指定四点的归一负累积量和三个原电流配对的接通率在 \(d_W\to0\) 时都有同一个衰减指数一。另给出以包络窗六阶控制四个光滑端口实场读数的证明。[格上求积、投影重合及已有线性下界的比较](work/prescribed-quartic-upper.md) · [六阶控制的实场读数](work/sixth-controlled-quartic-port.md)
+
+## 压强和实场下的磁根
+
+在 \(p_*=3/2\) 分支，记 \(K_R=R^3[p(b_R)-p(0)]\)，其中 \(b_R\) 为原窗总磁化的标准差倒数。若一列固定幂宽区间中 \(K_R\le K\) 的对数比例至少为 \(1/4+\eta\)，同一列区间中至少 \(\eta/2\) 比例的宽度具有正常数四阶缺口。若所有 \(d_R\to0\)，有界压强处的常返协方差为白噪声，归一压强曲线为二次函数。[压强、均匀磁化及有限宽下界](work/pressure-scale-response.md)
+
+对任意空间符号的确定外场，若在方差一的磁窗单位下，剂量 \(t\) 将某个磁根事件的零场概率 \(v\) 改变至少 \(\epsilon v\)，则同窗 \(d\ge c\epsilon^2/[t^4\log^2(C/v)]\)。反转一个指定端口的外场，可在两份磁化率记录的密度差中读到两条蓝流接通同一条红流的概率波动。自由方环的整数流与独立自旋求和核验了 2,080 个有号场事件。[磁根似然、逐事件证明与核验](work/field-root-likelihood.md)
 
 ## 接线单臂与原窗四阶
 

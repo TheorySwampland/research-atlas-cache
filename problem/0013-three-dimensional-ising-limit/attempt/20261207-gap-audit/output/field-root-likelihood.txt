@@ -1,0 +1,3 @@
+Signed-field relative-event certificates: 2080, all rational; worst squared ratio < 2731/100000.
+Polarization: 9 fixed-red supports; Taylor contrast coefficient 90349903872000000/1556600182295141281.
+At h=log(65/64) the exact squared-contrast / leading term lies in (968/1000,1031/1000).
