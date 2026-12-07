@@ -1,0 +1,9 @@
+Triangle: exp(J) = 2, 3/2, 4/3; window = 1, 2, 3
+Distinct root sets: 7
+Field identity: exact through t^10
+Root loss moment upper bounds: m = 1,...,5
+Successive-root identities: 7 nonempty induced domains
+d = 3225482/1940449
+E[Delta^2] = 7807145161/10812181828
+(d-E[d_D])/6 = 8399787727/32436545484
+kappa_6/12 = 2272944515/2316896106
