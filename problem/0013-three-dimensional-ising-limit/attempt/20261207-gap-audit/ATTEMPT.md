@@ -1,6 +1,38 @@
 # 原三维临界 Ising 磁窗的非高斯判据
 
-**目标与状态**　在三维立方格、零场、各向同性最近邻 Ising 的精确临界无限自由态，目标是让一枚固定光滑体窗沿无界尺度列保留正常数的归一负四阶。本轮给出一段尺度内许多原窗的正向下界，并得到指定外环内泡图增量的无条件下界。正向估计仍允许四阶缓慢趋零。[平均折叠出口](work/averaged-exit.md) · [原格选尺](work/bubble-density.md) · [Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+**目标与状态**　在零场、各向同性最近邻三维立方格的精确临界无限自由态，目标是使一枚固定非负光滑体窗沿无界尺度列保持正常数的归一负四阶。本轮把上轮附近频带上的四阶下界送回每个指定窗宽。代价只涉及截止以前、按距离加权的二点平方和。由此得到逐宽的泡图增长及整段尺度上的四阶负矩界；正常数非高斯子列仍待证明。[指定窗宽的定理](work/window-transfer.md) · [原格选尺与谱反例](work/past-bubble.md) · [Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+
+## 每个指定宽度的四阶
+
+记 \(g(x)=\langle\sigma_0\sigma_x\rangle\)，\(B_R=\sum_{|x|_\infty\le R}g(x)^2\)，\(d_R=-\kappa_4(F_R)/\operatorname{Var}(F_R)^2\)。固定 \(0<\epsilon<1\)，在半径 \(R\) 以内按距离给泡图加权：
+\[
+ L_\epsilon(R)=1+\sum_{|x|_\infty\le R}
+               \left(\frac{1+|x|_\infty}{R}\right)^\epsilon g(x)^2.
+\]
+对每个充分大整数 \(R\)，
+\[
+ d_R\ge c_{\epsilon,f} L_\epsilon(R)^{-C_\epsilon},
+ \qquad L_\epsilon(R)\ge c_\epsilon(\log\log R)^{(1-\epsilon)/1400}.
+\]
+距离约 \(2^{-k}R\) 的旧壳只占约 \(2^{-\epsilon k}\) 倍权。证明在邻近尺度找到占固定份额的真实磁谱，在那里比较删域磁传输与格上 Markov 参照。对不同宽度的原四阶，用固定对的四点 Hölder 不等式覆盖大窗、用核的正号在大窗里装入小窗，再把下界转回 \(R\)。此法沿用仓内的[同格二点谱近似](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)和[实际电流删域估计](work/averaged-exit.md)。一族格上正质量谱同时满足轴向折叠式用到的二点下界与滑动红外界，而 \(L_1(R)\) 沿子列有界；这定位了 \(\epsilon=1\) 时两点论证的限制。[证明及谱例](work/past-bubble.md)
+
+令 \(\alpha=1/C_\epsilon>0\)。从固定起始宽度开始，每个截止上有
+\[
+ \sum_{2^j\le R} d_{2^j}^{-\alpha}\le C_{\epsilon,f}(1+B_R).
+\]
+例如，若一列截止满足 \(B_R=(\log R)^{1+o(1)}\)，则任取 \(0<\theta<1\) 与 \(\eta>0\)，在 \([R^\theta,R]\) 内，除了 \(o(\log R)\) 个二幂宽度，其余全有 \(d_s>(\log s)^{-\eta}\)。在平方边际分支，只需假定本环带上的 \(1+(B_R-B_{R^\theta})/\log R=(\log R)^{o(1)}\)，也得相同的密度结论。逐宽估计及负矩不等式本身无此增长假设。[例外宽度数、局部版本及四阶历史不等式](work/window-transfer.md)
+
+## 真根相遇与真空接力
+
+固定四端配对，给两份带源电流各加一份独立真空。仅保留两份本色源分量 \(A,B\)，以 \(c(A,B)\) 计原两份带源电流并图接通的条件概率，以 \(m_D(A,B)\) 计两组增广根在候选盒 \(D\) 内的共同访问数的条件均值。按原植入磁权，四阶恰为 \(u=2T E_\star[c/m_D]\)。分母逐站分成两份删域访问概率的乘积，分子在两根不交时也可用外围的真实真空支付。在同一临界耦合的一族有限树上，仅算本色根直接相遇会丢掉渐近全部的指定配对接通权；沿唯一路径加入两色真空接力后逐报告取等。[接力公式、树上的准确价格和有理数核验](work/vacuum-relay.md)
+
+在真实分色后的报告上选取候选盒内站数最多的一枚中位块。只数两份本色根都访问的站，原四阶仍能逐站分摊。若原四阶与植入权之比趋零，而真植入点落在这枚块的两根交集中的概率有正下界，则条件于命中，同一枚块内真正重访的距离壳数必须依概率发散。在宽 64 的同链测量中，条件于这次命中，重访壳数均值为 \(2.36\pm0.06\)，至多两个壳的比例为 \(0.524\pm0.033\)。误差为整链组删一标准误，三种有限宽度仍容许壳数继续增长。[本色交集判据及固定耦合方环](work/source-pair-energy.md) · [逐宽数据](output/source-pair-energy-summary.tsv)
+
+## 首次蓝访发生在红臂走到哪里
+
+沿已有的分离五盒正磁子列，从一个外端依次读第一条原磁臂的奇边。若 \(X\) 为真植入点、\(Z_j\) 为对两条对侧臂的首次访问站，则每一配对、每一格位移 \(v\) 都有 \(\Pr_5(Z_j-X=v)\le C_f e_W^{1/3}g(v)^2\)，其中 \(e_W\) 是全宿主负四阶除以同窗四臂总权。在平方边际分支，给定四外端及早访记录后，任意选择一张仿射平面，真起点落入其 \((1+\log B_W)^K\) 邻域的概率都趋零，对每个固定 \(K>0\) 成立。该估计保留迁根前后的准确磁权。[逐站迁根和接触次序](work/first-contact-bubble.md)
+
+更进一步，写 \(b_W=1+\log B_W\)。在边际分支的同一批五盒宽度，任取固定 \(c>0\)，删去以真实植入点为心、半径 \(R=\lfloor \exp[c\sqrt{\log b_W}]\rfloor\) 的立方。四个外端仍以趋于一的原磁概率在剩余四色正整数支撑中同属一个分量。每个端的本色迹都能先在核心外碰到预定两色的根，再仅用这两色在外部接到它们的一枚外端。结合三条独立磁臂的共同访问尾界，这还迫使真起点附近出现物理直径至少 \(R/2\) 的中位块，概率趋于一。由此排除了中位区始终由起点附近的小割点或小块承担磁权的情形。重新分成两份带源电流后能否保持足够接通权仍待估计。[盒外四端重接及大中位块](work/exterior-reconnection.md)
 
 ## 从一段泡图增量读出许多宽度的原四阶
 
