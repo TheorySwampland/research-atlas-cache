@@ -165,7 +165,10 @@ private:
         for (const auto& [a,b] : red_out) if (eps[a]==eps[b]) joined.join(a,b);
         for (const auto& [a,b] : blue_out) if (eps[a]==eps[b]) joined.join(a,b);
         const double one_site=one_site_mass();
-        observer.observe(joined,eps);
+        const auto host_spin=[this](int v) { return color[host_root[v]]&1; };
+        if constexpr (requires { observer.observe(joined,eps,host_spin); })
+            observer.observe(joined,eps,host_spin);
+        else observer.observe(joined,eps);
         // On incident bonds, K=J and the unmodified third-role bond is already
         // the desired toss. Build the components before the cross-sign joins.
         for (const auto& [a,b] : incident) if (eps[a]==eps[b]) joined.join(a,b);
