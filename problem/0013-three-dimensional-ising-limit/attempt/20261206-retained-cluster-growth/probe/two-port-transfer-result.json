@@ -1,0 +1,121 @@
+{
+  "beta": 0.2027325540540822,
+  "target_rate": 0.3535533905932738,
+  "inner_shadows": 2,
+  "outer_shadows": 2,
+  "single_layer_checks": 32,
+  "sizes": {
+    "64": {
+      "score": {
+        "mean": 0.28623723056473926,
+        "se": 0.016059978744896276
+      },
+      "offered_native_seeds": {
+        "mean": 1.8635798894483662,
+        "se": 0.019922266132771742
+      },
+      "native_root": {
+        "mean": 0.5960575903804677,
+        "se": 0.05757003150493078
+      },
+      "inner_score": {
+        "mean": 0.603665208766601,
+        "se": 0.01839699920665875
+      },
+      "native_parent": {
+        "mean": 0.6930858000251535,
+        "se": 0.0239527769468204
+      },
+      "chain_means": [
+        {
+          "score": 2965.561625328562,
+          "inner_score": 1375.4172366232078,
+          "offered_native_seeds": 21300.03125,
+          "native_root": 5313,
+          "native_parent": 1542.68359375
+        },
+        {
+          "score": 3666.039897360343,
+          "inner_score": 1588.6860747410701,
+          "offered_native_seeds": 22269.75,
+          "native_root": 8482.03125,
+          "native_parent": 1806.3203125
+        },
+        {
+          "score": 3024.8368434957747,
+          "inner_score": 1438.529949645031,
+          "offered_native_seeds": 21487.78125,
+          "native_root": 6515.65625,
+          "native_parent": 1649.76171875
+        },
+        {
+          "score": 3608.0668269438775,
+          "inner_score": 1478.2639583276607,
+          "offered_native_seeds": 21302.5,
+          "native_root": 7311.1875,
+          "native_parent": 1753.265625
+        }
+      ]
+    },
+    "128": {
+      "score": {
+        "mean": 0.3517681868748306,
+        "se": 0.01570135915575409
+      },
+      "offered_native_seeds": {
+        "mean": 2.1634857268473437,
+        "se": 0.02327848662553143
+      },
+      "native_root": {
+        "mean": 0.7985414815306195,
+        "se": 0.03286294937086839
+      },
+      "inner_score": {
+        "mean": 0.7067752074524118,
+        "se": 0.02373458428206485
+      },
+      "native_parent": {
+        "mean": 0.8071455292876413,
+        "se": 0.023319259821791453
+      },
+      "native_free_grandchild_mass": {
+        "mean": 1508.09716796875,
+        "se": 32.86220466582148
+      },
+      "score_over_64_free_grandchildren": {
+        "mean": 0.20084900917064819,
+        "se": 0.00998411835857658
+      },
+      "chain_means": [
+        {
+          "score": 20365.211285676494,
+          "inner_score": 8967.172948296342,
+          "offered_native_seeds": 122995.03125,
+          "native_root": 48303.0625,
+          "native_parent": 10035.66015625
+        },
+        {
+          "score": 21297.467302581073,
+          "inner_score": 8156.348791226218,
+          "offered_native_seeds": 118708.3125,
+          "native_root": 45710.21875,
+          "native_parent": 9409.76953125
+        },
+        {
+          "score": 17632.179367817185,
+          "inner_score": 7915.24119193684,
+          "offered_native_seeds": 117670.25,
+          "native_root": 40981.84375,
+          "native_parent": 9231.4140625
+        },
+        {
+          "score": 18247.49645533876,
+          "inner_score": 7713.8716267017835,
+          "offered_native_seeds": 117536.4375,
+          "native_root": 41032.125,
+          "native_parent": 8727.046875
+        }
+      ]
+    }
+  }
+}
