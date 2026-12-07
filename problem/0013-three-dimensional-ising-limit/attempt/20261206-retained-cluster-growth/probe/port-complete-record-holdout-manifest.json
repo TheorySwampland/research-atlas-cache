@@ -1,0 +1,80 @@
+{
+  "directory": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/port-complete-verified-r91t3lgu",
+  "gzip_bytes": 188630624,
+  "chains": [
+    {
+      "side": 256,
+      "chain": 0,
+      "samples": 32,
+      "file": "free-256-0.jsonl.gz",
+      "gzip_bytes": 47162541,
+      "sha256": "b9afe5be10f07eb7989460351bf47cc02961bba0cddc9463715563466e274563",
+      "two_port": {
+        "file": "free-256-0.jsonl.gz",
+        "gzip_bytes": 118174,
+        "sha256": "3a30eddf2b10264a932c0139a1e7be0c1660777f62ada6154276a89791c68cec"
+      },
+      "cap32": {
+        "file": "free-256-0.jsonl.gz",
+        "gzip_bytes": 68169,
+        "sha256": "7a6835c2e2b5dd1399a19ee0e7014fc193d4dbda5677d72ca1178282b8b5ecc2"
+      }
+    },
+    {
+      "side": 256,
+      "chain": 1,
+      "samples": 32,
+      "file": "free-256-1.jsonl.gz",
+      "gzip_bytes": 47049339,
+      "sha256": "6d18460832773f3d217e60c1b956133f4aa4544ff7d203826db46ed911cca35d",
+      "two_port": {
+        "file": "free-256-1.jsonl.gz",
+        "gzip_bytes": 115916,
+        "sha256": "b41e8316939f6ec4fc8255b66a6c4c3f959da6e613f60e3f715109780e9e1c81"
+      },
+      "cap32": {
+        "file": "free-256-1.jsonl.gz",
+        "gzip_bytes": 68695,
+        "sha256": "5e1fab44301891337a79df50f2e0601b20cf201322b1eccb644376588d532f9c"
+      }
+    },
+    {
+      "side": 256,
+      "chain": 2,
+      "samples": 32,
+      "file": "free-256-2.jsonl.gz",
+      "gzip_bytes": 47190085,
+      "sha256": "335ead3fe980b79929875facacf84951d6178b03462467cfd84930835e86c572",
+      "two_port": {
+        "file": "free-256-2.jsonl.gz",
+        "gzip_bytes": 117775,
+        "sha256": "22c12cd3212500e872502d8af78c8aed41141c90757e1b90ec10e2675fe31cbd"
+      },
+      "cap32": {
+        "file": "free-256-2.jsonl.gz",
+        "gzip_bytes": 65538,
+        "sha256": "fb006d097fe879aa7497349dfcb72dfd8a831489b745bd7f4cceca4ff51e631f"
+      }
+    },
+    {
+      "side": 256,
+      "chain": 3,
+      "samples": 32,
+      "file": "free-256-3.jsonl.gz",
+      "gzip_bytes": 47228659,
+      "sha256": "c3e506914e50302d41dc194b6d90c49b7209b477814975966415d6bcd89ffb2c",
+      "two_port": {
+        "file": "free-256-3.jsonl.gz",
+        "gzip_bytes": 105891,
+        "sha256": "bf22f8b89cc36e06e59f8cb181feb48c1d7b94d1ff1f1172ea6b5da2667ec732"
+      },
+      "cap32": {
+        "file": "free-256-3.jsonl.gz",
+        "gzip_bytes": 64769,
+        "sha256": "3195eb9d0fc632fa4588cafd0a3f4a1c5d1f34561123341ffb65913fb1adec21"
+      }
+    }
+  ],
+  "two_port_directory": "data/two-port",
+  "cap32_directory": "data/port-reserve"
+}

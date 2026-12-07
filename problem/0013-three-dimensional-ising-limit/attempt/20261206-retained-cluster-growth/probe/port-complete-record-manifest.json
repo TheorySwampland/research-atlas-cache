@@ -1,0 +1,70 @@
+{
+  "directory": "/var/folders/zg/lpzdr3617ml95cty5xbfsk1w0000gn/T/port-complete-verified-8z3j1jd8",
+  "gzip_bytes": 56969113,
+  "chains": [
+    {
+      "side": 64,
+      "chain": 0,
+      "samples": 32,
+      "file": "free-64-0.jsonl.gz",
+      "gzip_bytes": 2861082,
+      "sha256": "5adf3ce916c4473ede4bfd012427c85b5caaa302fbf636da2891bd64eb042fb6"
+    },
+    {
+      "side": 64,
+      "chain": 1,
+      "samples": 32,
+      "file": "free-64-1.jsonl.gz",
+      "gzip_bytes": 2843243,
+      "sha256": "37a7e3273eff64c3be6ba6025f21dbbcd26a49a8b9bcbe1ee21506a40c418926"
+    },
+    {
+      "side": 64,
+      "chain": 2,
+      "samples": 32,
+      "file": "free-64-2.jsonl.gz",
+      "gzip_bytes": 2860075,
+      "sha256": "e91d8c5861cf7f989d17393c72838e8f12baa3505e4ae7a681f53639429202cb"
+    },
+    {
+      "side": 64,
+      "chain": 3,
+      "samples": 32,
+      "file": "free-64-3.jsonl.gz",
+      "gzip_bytes": 2852339,
+      "sha256": "29e15ea02ba4a4243d46e96f91dad064e1224d59fb5b1c909e7e7b991d4b0394"
+    },
+    {
+      "side": 128,
+      "chain": 0,
+      "samples": 32,
+      "file": "free-128-0.jsonl.gz",
+      "gzip_bytes": 11388632,
+      "sha256": "b48144f221370388a3b4604caba2ab67abdb046222570a2c5db8129a66da0918"
+    },
+    {
+      "side": 128,
+      "chain": 1,
+      "samples": 32,
+      "file": "free-128-1.jsonl.gz",
+      "gzip_bytes": 11372491,
+      "sha256": "7d23e48e60d20bd6e6e07c954d642cc3c2b085987c0ec9bffd8abcb4647f5151"
+    },
+    {
+      "side": 128,
+      "chain": 2,
+      "samples": 32,
+      "file": "free-128-2.jsonl.gz",
+      "gzip_bytes": 11384332,
+      "sha256": "e09875faeb4b50d6ad97ddbdd6b1022ddc6729d5a77398b755fcba55b6ab2094"
+    },
+    {
+      "side": 128,
+      "chain": 3,
+      "samples": 32,
+      "file": "free-128-3.jsonl.gz",
+      "gzip_bytes": 11406919,
+      "sha256": "340a569ea27b49a71f7a70772ef1f2f0da74e73b575de8fd259e9428b00e0cca"
+    }
+  ]
+}

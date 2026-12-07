@@ -1,0 +1,1185 @@
+{
+  "beta": 0.2027325540540822,
+  "target": 0.3535533905932738,
+  "kept": 32,
+  "max_exact_two_parent_blocks": 28,
+  "sizes": {
+    "64": {
+      "chain_means": {
+        "no-fusion32": [
+          {
+            "path": 3256.418771097938,
+            "path_old_anchors": 3206.989360173514,
+            "local_exact": 3318.363192914127,
+            "local_exact_old_anchors": 3267.0105267750123,
+            "block_exact": 3339.7840066400904,
+            "block_exact_old_anchors": 3287.4326267429724,
+            "min_fill_width": 1.765625,
+            "reported_gates": 256,
+            "gate_bundles": 79.046875,
+            "opened_bundles": 0,
+            "components": 256,
+            "components_with_seed": 62.859375,
+            "total_seed_magnetic_weight": 31492.612451182118
+          },
+          {
+            "path": 4146.005895848851,
+            "path_old_anchors": 4116.128301399617,
+            "local_exact": 4227.587567935644,
+            "local_exact_old_anchors": 4199.710061415297,
+            "block_exact": 4335.816356576964,
+            "block_exact_old_anchors": 4305.846349671718,
+            "min_fill_width": 2.0625,
+            "reported_gates": 256,
+            "gate_bundles": 81.671875,
+            "opened_bundles": 0,
+            "components": 256,
+            "components_with_seed": 68.21875,
+            "total_seed_magnetic_weight": 33291.924323716004
+          },
+          {
+            "path": 3496.2326492853176,
+            "path_old_anchors": 3487.6944458422695,
+            "local_exact": 3544.905019630911,
+            "local_exact_old_anchors": 3536.359228829688,
+            "block_exact": 3609.9629356288215,
+            "block_exact_old_anchors": 3602.131472165281,
+            "min_fill_width": 1.8125,
+            "reported_gates": 256,
+            "gate_bundles": 82.5,
+            "opened_bundles": 0,
+            "components": 256,
+            "components_with_seed": 66.15625,
+            "total_seed_magnetic_weight": 32099.749120809316
+          },
+          {
+            "path": 4328.247019316701,
+            "path_old_anchors": 4291.531791884207,
+            "local_exact": 4460.85182533968,
+            "local_exact_old_anchors": 4428.361672424516,
+            "block_exact": 4555.488923947215,
+            "block_exact_old_anchors": 4521.187328234297,
+            "min_fill_width": 1.890625,
+            "reported_gates": 256,
+            "gate_bundles": 81.859375,
+            "opened_bundles": 0,
+            "components": 256,
+            "components_with_seed": 65.671875,
+            "total_seed_magnetic_weight": 32281.08629114382
+          }
+        ],
+        "fused32": [
+          {
+            "path": 3462.0517064128653,
+            "path_old_anchors": 3422.0001934908646,
+            "local_exact": 3520.5926356440295,
+            "local_exact_old_anchors": 3479.7365685266227,
+            "block_exact": 3546.5786102514708,
+            "block_exact_old_anchors": 3505.327817824486,
+            "min_fill_width": 1.828125,
+            "reported_gates": 256,
+            "gate_bundles": 79.046875,
+            "opened_bundles": 35.484375,
+            "components": 220.515625,
+            "components_with_seed": 59.296875,
+            "total_seed_magnetic_weight": 32362.034699378477
+          },
+          {
+            "path": 4617.8402307591095,
+            "path_old_anchors": 4578.6909253694275,
+            "local_exact": 4727.588636957736,
+            "local_exact_old_anchors": 4689.911226466087,
+            "block_exact": 4823.61270605578,
+            "block_exact_old_anchors": 4782.339439772532,
+            "min_fill_width": 2.0234375,
+            "reported_gates": 256,
+            "gate_bundles": 81.671875,
+            "opened_bundles": 38.0625,
+            "components": 217.9609375,
+            "components_with_seed": 63.609375,
+            "total_seed_magnetic_weight": 34437.50573728949
+          },
+          {
+            "path": 3788.179736317645,
+            "path_old_anchors": 3767.2733120735834,
+            "local_exact": 3832.203878066888,
+            "local_exact_old_anchors": 3814.219559554389,
+            "block_exact": 3898.4173405860624,
+            "block_exact_old_anchors": 3877.5189396870996,
+            "min_fill_width": 1.8203125,
+            "reported_gates": 256,
+            "gate_bundles": 82.5,
+            "opened_bundles": 38.96875,
+            "components": 217.0625,
+            "components_with_seed": 62.109375,
+            "total_seed_magnetic_weight": 33192.236289999346
+          },
+          {
+            "path": 4705.662645757172,
+            "path_old_anchors": 4643.595866309512,
+            "local_exact": 4841.691153525016,
+            "local_exact_old_anchors": 4785.292341671883,
+            "block_exact": 4951.861482172739,
+            "block_exact_old_anchors": 4894.312999385275,
+            "min_fill_width": 1.90625,
+            "reported_gates": 256,
+            "gate_bundles": 81.859375,
+            "opened_bundles": 37.9609375,
+            "components": 218.109375,
+            "components_with_seed": 61.5546875,
+            "total_seed_magnetic_weight": 33332.45254104568
+          }
+        ],
+        "fused-all": [
+          {
+            "path": 3978.384663601345,
+            "path_old_anchors": 3898.253603060351,
+            "local_exact": 4030.9677175941724,
+            "local_exact_old_anchors": 3952.1459793329923,
+            "block_exact": 4075.48838921918,
+            "block_exact_old_anchors": 3996.175815518707,
+            "min_fill_width": 1.9296875,
+            "reported_gates": 11632.015625,
+            "gate_bundles": 9591.875,
+            "opened_bundles": 2216.0234375,
+            "components": 9418.0703125,
+            "components_with_seed": 630.1875,
+            "total_seed_magnetic_weight": 34599.27838759856
+          },
+          {
+            "path": 5402.512353610861,
+            "path_old_anchors": 5333.775838351073,
+            "local_exact": 5528.0490202797155,
+            "local_exact_old_anchors": 5461.829155286654,
+            "block_exact": 5658.619957093741,
+            "block_exact_old_anchors": 5587.35675175036,
+            "min_fill_width": 2.140625,
+            "reported_gates": 11544.765625,
+            "gate_bundles": 9479.28125,
+            "opened_bundles": 2196.9765625,
+            "components": 9349.9609375,
+            "components_with_seed": 701.78125,
+            "total_seed_magnetic_weight": 36935.61691631884
+          },
+          {
+            "path": 4492.763923261059,
+            "path_old_anchors": 4435.825535550181,
+            "local_exact": 4546.052547637967,
+            "local_exact_old_anchors": 4494.78524241249,
+            "block_exact": 4657.509535017948,
+            "block_exact_old_anchors": 4606.239081994965,
+            "min_fill_width": 1.9765625,
+            "reported_gates": 11619.234375,
+            "gate_bundles": 9558.375,
+            "opened_bundles": 2212.53125,
+            "components": 9409.0703125,
+            "components_with_seed": 662.6328125,
+            "total_seed_magnetic_weight": 35636.673059999586
+          },
+          {
+            "path": 5399.374619159353,
+            "path_old_anchors": 5301.962110568808,
+            "local_exact": 5553.138630720563,
+            "local_exact_old_anchors": 5461.392571238959,
+            "block_exact": 5697.5416604926695,
+            "block_exact_old_anchors": 5607.088615321876,
+            "min_fill_width": 2.015625,
+            "reported_gates": 11600.390625,
+            "gate_bundles": 9526.34375,
+            "opened_bundles": 2206.4765625,
+            "components": 9396.4296875,
+            "components_with_seed": 667.2890625,
+            "total_seed_magnetic_weight": 35693.607238613535
+          }
+        ]
+      },
+      "modes": {
+        "no-fusion32": {
+          "path": {
+            "normalized": {
+              "mean": 0.32858420752396855,
+              "se": 0.02209578296722886
+            }
+          },
+          "path_old_anchors": {
+            "normalized": {
+              "mean": 0.32589629464740105,
+              "se": 0.022124055746961642
+            }
+          },
+          "local_exact": {
+            "normalized": {
+              "mean": 0.33559319784869335,
+              "se": 0.02344998935897289
+            }
+          },
+          "local_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.3329979529012955,
+              "se": 0.023570418534858646
+            }
+          },
+          "block_exact": {
+            "normalized": {
+              "mean": 0.34183701928305743,
+              "se": 0.024955325897199773
+            }
+          },
+          "block_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.33915139359029495,
+              "se": 0.025056036129143387
+            }
+          },
+          "min_fill_width": {
+            "mean": 1.8828125,
+            "se": 0.0652082501330672
+          },
+          "reported_gates": {
+            "mean": 256.0,
+            "se": 0.0
+          },
+          "gate_bundles": {
+            "mean": 81.26953125,
+            "se": 0.7617988739910722
+          },
+          "opened_bundles": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "components": {
+            "mean": 256.0,
+            "se": 0.0
+          },
+          "components_with_seed": {
+            "mean": 65.7265625,
+            "se": 1.1037581545801134
+          },
+          "total_seed_magnetic_weight": {
+            "mean": 32291.343046712813,
+            "se": 373.7141164049598
+          },
+          "frame_width_range": [
+            1.0,
+            3.0
+          ]
+        },
+        "fused32": {
+          "path": {
+            "normalized": {
+              "mean": 0.35764770284190717,
+              "se": 0.026506992196168692
+            }
+          },
+          "path_old_anchors": {
+            "normalized": {
+              "mean": 0.35414811938576385,
+              "se": 0.02607421641958947
+            }
+          },
+          "local_exact": {
+            "normalized": {
+              "mean": 0.3651646394791117,
+              "se": 0.02822680772123044
+            }
+          },
+          "local_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.36186482348622395,
+              "se": 0.027858033920904204
+            }
+          },
+          "block_exact": {
+            "normalized": {
+              "mean": 0.3716037356736467,
+              "se": 0.02977512090616212
+            }
+          },
+          "block_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.36813011369663656,
+              "se": 0.029386999330290514
+            }
+          },
+          "min_fill_width": {
+            "mean": 1.89453125,
+            "se": 0.04714548695372831
+          },
+          "reported_gates": {
+            "mean": 256.0,
+            "se": 0.0
+          },
+          "gate_bundles": {
+            "mean": 81.26953125,
+            "se": 0.7617988739910722
+          },
+          "opened_bundles": {
+            "mean": 37.619140625,
+            "se": 0.746774306485882
+          },
+          "components": {
+            "mean": 218.412109375,
+            "se": 0.7383217237031918
+          },
+          "components_with_seed": {
+            "mean": 61.642578125,
+            "se": 0.8942518839145747
+          },
+          "total_seed_magnetic_weight": {
+            "mean": 33331.05731692824,
+            "se": 426.4686550039786
+          },
+          "frame_width_range": [
+            1.0,
+            3.0
+          ]
+        },
+        "fused-all": {
+          "path": {
+            "normalized": {
+              "mean": 0.4158964275593777,
+              "se": 0.030419594592612304
+            }
+          },
+          "path_old_anchors": {
+            "normalized": {
+              "mean": 0.4093532196185668,
+              "se": 0.030204758292522383
+            }
+          },
+          "local_exact": {
+            "normalized": {
+              "mean": 0.424208133653046,
+              "se": 0.032494982954712134
+            }
+          },
+          "local_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.41799214179513816,
+              "se": 0.03229900316089791
+            }
+          },
+          "block_exact": {
+            "normalized": {
+              "mean": 0.433507719127254,
+              "se": 0.0342593282205387
+            }
+          },
+          "block_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.42720013852817396,
+              "se": 0.034037145266376904
+            }
+          },
+          "min_fill_width": {
+            "mean": 2.015625,
+            "se": 0.04521811290152447
+          },
+          "reported_gates": {
+            "mean": 11599.1015625,
+            "se": 19.241278187676265
+          },
+          "gate_bundles": {
+            "mean": 9538.96875,
+            "se": 23.97509490661624
+          },
+          "opened_bundles": {
+            "mean": 2208.001953125,
+            "se": 4.17077927124075
+          },
+          "components": {
+            "mean": 9393.3828125,
+            "se": 15.139113217868424
+          },
+          "components_with_seed": {
+            "mean": 665.47265625,
+            "se": 14.647867523633245
+          },
+          "total_seed_magnetic_weight": {
+            "mean": 35716.293900632634,
+            "se": 477.9580208063565
+          },
+          "frame_width_range": [
+            1.0,
+            3.0
+          ]
+        }
+      },
+      "paired": {
+        "fused32_minus_no-fusion32": {
+          "path": {
+            "mean": 0.0290634953179386,
+            "se": 0.004927144607088481
+          },
+          "path_old_anchors": {
+            "mean": 0.028251824738362782,
+            "se": 0.004580714590302395
+          },
+          "local_exact": {
+            "mean": 0.029571441630418336,
+            "se": 0.005515692515890765
+          },
+          "local_exact_old_anchors": {
+            "mean": 0.028866870584928435,
+            "se": 0.005153943236546943
+          },
+          "block_exact": {
+            "mean": 0.02976671639058924,
+            "se": 0.0053050277302753735
+          },
+          "block_exact_old_anchors": {
+            "mean": 0.028978720106341616,
+            "se": 0.004904314830832321
+          }
+        },
+        "fused-all_minus_fused32": {
+          "path": {
+            "mean": 0.0582487247174706,
+            "se": 0.004884620649914586
+          },
+          "path_old_anchors": {
+            "mean": 0.05520510023280295,
+            "se": 0.005058268813533406
+          },
+          "local_exact": {
+            "mean": 0.0590434941739343,
+            "se": 0.00530648740920324
+          },
+          "local_exact_old_anchors": {
+            "mean": 0.0561273183089142,
+            "se": 0.0054601530811381385
+          },
+          "block_exact": {
+            "mean": 0.06190398345360734,
+            "se": 0.005676478949455414
+          },
+          "block_exact_old_anchors": {
+            "mean": 0.059070024831537386,
+            "se": 0.0058319908822875716
+          }
+        },
+        "fused32_minus_previous32": {
+          "path": {
+            "mean": -0.03469980201941409,
+            "se": 0.004880790102484661
+          },
+          "path_old_anchors": {
+            "mean": -0.038199385475557394,
+            "se": 0.004738467296483195
+          },
+          "local_exact": {
+            "mean": -0.027182865382209532,
+            "se": 0.004759595414784001
+          },
+          "local_exact_old_anchors": {
+            "mean": -0.03048268137509729,
+            "se": 0.004340426886509844
+          },
+          "block_exact": {
+            "mean": -0.02074376918767459,
+            "se": 0.004485372945782363
+          },
+          "block_exact_old_anchors": {
+            "mean": -0.024217391164684677,
+            "se": 0.003991849632455331
+          }
+        },
+        "fused-all_minus_previous32": {
+          "path": {
+            "mean": 0.02354892269805651,
+            "se": 0.00143328583226399
+          },
+          "path_old_anchors": {
+            "mean": 0.017005714757245553,
+            "se": 0.001004594219637859
+          },
+          "local_exact": {
+            "mean": 0.03186062879172477,
+            "se": 0.0033680534567005252
+          },
+          "local_exact_old_anchors": {
+            "mean": 0.02564463693381691,
+            "se": 0.002924867361450851
+          },
+          "block_exact": {
+            "mean": 0.041160214265932756,
+            "se": 0.00498944867227306
+          },
+          "block_exact_old_anchors": {
+            "mean": 0.034852633666852706,
+            "se": 0.004696624964559941
+          }
+        }
+      },
+      "old_top32": {
+        "score_normalized": {
+          "mean": 0.39234750486132125,
+          "se": 0.0296906922983615
+        },
+        "chain_means": [
+          3725.812246639997,
+          5149.57275632876,
+          4229.021194850389,
+          5077.349912230114
+        ],
+        "gates_per_parent": {
+          "mean": 32.0,
+          "se": 0.0
+        },
+        "change_vs_0_normalized": {
+          "mean": 0.10611027429658196,
+          "se": 0.014590346175994695
+        },
+        "change_vs_8_normalized": {
+          "mean": 0.04423893923030464,
+          "se": 0.0075700923353713
+        }
+      },
+      "resources": [
+        {
+          "seconds": 7.63745866692625,
+          "python_peak_bytes": 51445760
+        },
+        {
+          "seconds": 7.70736224995926,
+          "python_peak_bytes": 48365568
+        },
+        {
+          "seconds": 7.647701625013724,
+          "python_peak_bytes": 50102272
+        },
+        {
+          "seconds": 7.764167875051498,
+          "python_peak_bytes": 48037888
+        }
+      ]
+    },
+    "128": {
+      "chain_means": {
+        "no-fusion32": [
+          {
+            "path": 23608.128702497143,
+            "path_old_anchors": 23518.147556603424,
+            "local_exact": 23765.750709583466,
+            "local_exact_old_anchors": 23680.069642440245,
+            "block_exact": 24145.041643028515,
+            "block_exact_old_anchors": 24043.836715497593,
+            "min_fill_width": 1.765625,
+            "reported_gates": 256,
+            "gate_bundles": 66.625,
+            "opened_bundles": 0,
+            "components": 256,
+            "components_with_seed": 57.8125,
+            "total_seed_magnetic_weight": 184343.73662569094
+          },
+          {
+            "path": 24856.90654498634,
+            "path_old_anchors": 24611.71852735534,
+            "local_exact": 25036.025862138104,
+            "local_exact_old_anchors": 24791.615313678736,
+            "block_exact": 25349.607500747432,
+            "block_exact_old_anchors": 25106.926348960682,
+            "min_fill_width": 1.765625,
+            "reported_gates": 256,
+            "gate_bundles": 68.25,
+            "opened_bundles": 0,
+            "components": 256,
+            "components_with_seed": 57.5625,
+            "total_seed_magnetic_weight": 176355.54244762668
+          },
+          {
+            "path": 20365.868866267214,
+            "path_old_anchors": 20317.69032058131,
+            "local_exact": 20659.085197405955,
+            "local_exact_old_anchors": 20609.582786392453,
+            "block_exact": 20852.410284930207,
+            "block_exact_old_anchors": 20790.19756169522,
+            "min_fill_width": 1.703125,
+            "reported_gates": 256,
+            "gate_bundles": 64.0625,
+            "opened_bundles": 0,
+            "components": 256,
+            "components_with_seed": 56.921875,
+            "total_seed_magnetic_weight": 175131.19803990168
+          },
+          {
+            "path": 20477.95407785868,
+            "path_old_anchors": 20128.83530174056,
+            "local_exact": 20603.336280085994,
+            "local_exact_old_anchors": 20261.684231391293,
+            "block_exact": 20881.31492625699,
+            "block_exact_old_anchors": 20548.507456209023,
+            "min_fill_width": 1.640625,
+            "reported_gates": 256,
+            "gate_bundles": 66.609375,
+            "opened_bundles": 0,
+            "components": 256,
+            "components_with_seed": 54.34375,
+            "total_seed_magnetic_weight": 176009.57633810063
+          }
+        ],
+        "fused32": [
+          {
+            "path": 25460.071045952103,
+            "path_old_anchors": 25348.56290475223,
+            "local_exact": 25633.870593246465,
+            "local_exact_old_anchors": 25536.686380279796,
+            "block_exact": 26013.708605892498,
+            "block_exact_old_anchors": 25882.458579541788,
+            "min_fill_width": 1.7890625,
+            "reported_gates": 256,
+            "gate_bundles": 66.625,
+            "opened_bundles": 38.28125,
+            "components": 217.765625,
+            "components_with_seed": 54.515625,
+            "total_seed_magnetic_weight": 189257.4859525268
+          },
+          {
+            "path": 27216.690289541686,
+            "path_old_anchors": 27017.090917155278,
+            "local_exact": 27401.225326086216,
+            "local_exact_old_anchors": 27203.22724567096,
+            "block_exact": 27692.980142021835,
+            "block_exact_old_anchors": 27495.251347446694,
+            "min_fill_width": 1.7890625,
+            "reported_gates": 256,
+            "gate_bundles": 68.25,
+            "opened_bundles": 39.5546875,
+            "components": 216.4453125,
+            "components_with_seed": 53.9453125,
+            "total_seed_magnetic_weight": 182451.85868267808
+          },
+          {
+            "path": 21895.233506044093,
+            "path_old_anchors": 21617.71293959964,
+            "local_exact": 22234.386181987655,
+            "local_exact_old_anchors": 21968.350522589375,
+            "block_exact": 22479.833900255817,
+            "block_exact_old_anchors": 22226.769523140738,
+            "min_fill_width": 1.71875,
+            "reported_gates": 256,
+            "gate_bundles": 64.0625,
+            "opened_bundles": 36.90625,
+            "components": 219.1875,
+            "components_with_seed": 53.328125,
+            "total_seed_magnetic_weight": 180751.16665731717
+          },
+          {
+            "path": 23523.531819624888,
+            "path_old_anchors": 22947.180876268503,
+            "local_exact": 23641.11709930003,
+            "local_exact_old_anchors": 23067.502661116312,
+            "block_exact": 23967.397932193802,
+            "block_exact_old_anchors": 23398.090580748907,
+            "min_fill_width": 1.625,
+            "reported_gates": 256,
+            "gate_bundles": 66.609375,
+            "opened_bundles": 38.8359375,
+            "components": 217.1875,
+            "components_with_seed": 51.2578125,
+            "total_seed_magnetic_weight": 182462.7765785936
+          }
+        ],
+        "fused-all": [
+          {
+            "path": 30194.927640929487,
+            "path_old_anchors": 29958.281772662645,
+            "local_exact": 30460.56468586658,
+            "local_exact_old_anchors": 30235.470394778054,
+            "block_exact": 31018.28734205146,
+            "block_exact_old_anchors": 30773.733219334423,
+            "min_fill_width": 1.859375,
+            "reported_gates": 46328.890625,
+            "gate_bundles": 38845.765625,
+            "opened_bundles": 9103.703125,
+            "components": 37233.6328125,
+            "components_with_seed": 1342.765625,
+            "total_seed_magnetic_weight": 203039.68087565858
+          },
+          {
+            "path": 32737.03198806169,
+            "path_old_anchors": 32278.84627436485,
+            "local_exact": 32937.12838251398,
+            "local_exact_old_anchors": 32485.366059612847,
+            "block_exact": 33635.16308590832,
+            "block_exact_old_anchors": 33176.03456584144,
+            "min_fill_width": 1.9921875,
+            "reported_gates": 46273.71875,
+            "gate_bundles": 38820.09375,
+            "opened_bundles": 9097.921875,
+            "components": 37184.921875,
+            "components_with_seed": 1329.6484375,
+            "total_seed_magnetic_weight": 197559.28754283144
+          },
+          {
+            "path": 25646.961909655613,
+            "path_old_anchors": 25143.089786231852,
+            "local_exact": 26035.120439832917,
+            "local_exact_old_anchors": 25534.09668231832,
+            "block_exact": 26537.029793396807,
+            "block_exact_old_anchors": 26091.999586794635,
+            "min_fill_width": 1.828125,
+            "reported_gates": 46313.484375,
+            "gate_bundles": 38876.84375,
+            "opened_bundles": 9091.7890625,
+            "components": 37230.2890625,
+            "components_with_seed": 1299.8828125,
+            "total_seed_magnetic_weight": 194706.66846604078
+          },
+          {
+            "path": 28768.922377148698,
+            "path_old_anchors": 27904.008103003667,
+            "local_exact": 28895.47619881587,
+            "local_exact_old_anchors": 28023.348166243275,
+            "block_exact": 29431.014465280896,
+            "block_exact_old_anchors": 28620.595871143294,
+            "min_fill_width": 1.8046875,
+            "reported_gates": 46425.78125,
+            "gate_bundles": 38973.625,
+            "opened_bundles": 9124.515625,
+            "components": 37310.0546875,
+            "components_with_seed": 1250.5234375,
+            "total_seed_magnetic_weight": 196533.40097023826
+          }
+        ]
+      },
+      "modes": {
+        "no-fusion32": {
+          "path": {
+            "normalized": {
+              "mean": 0.4051465209740865,
+              "se": 0.020494063083773884
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.2313264255915658,
+              "se": 0.012749181940109214
+            }
+          },
+          "path_old_anchors": {
+            "normalized": {
+              "mean": 0.40182371230459957,
+              "se": 0.020539193104038532
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.22942920221028384,
+              "se": 0.012756444682930098
+            }
+          },
+          "local_exact": {
+            "normalized": {
+              "mean": 0.4085730938993031,
+              "se": 0.020300413498270928
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.2332828952285589,
+              "se": 0.012664966979353758
+            }
+          },
+          "local_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.4053011862286054,
+              "se": 0.02036859156491272
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.2314147347800664,
+              "se": 0.012684231730560026
+            }
+          },
+          "block_exact": {
+            "normalized": {
+              "mean": 0.41385433911534864,
+              "se": 0.020811050314788755
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.23629832672125217,
+              "se": 0.012958514657581546
+            }
+          },
+          "block_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.41050231657545905,
+              "se": 0.020855474104063305
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.23438442310240656,
+              "se": 0.012965156861441465
+            }
+          },
+          "min_fill_width": {
+            "mean": 1.71875,
+            "se": 0.029919597117385604
+          },
+          "reported_gates": {
+            "mean": 256.0,
+            "se": 0.0
+          },
+          "gate_bundles": {
+            "mean": 66.38671875,
+            "se": 0.8650704968487961
+          },
+          "opened_bundles": {
+            "mean": 0.0,
+            "se": 0.0
+          },
+          "components": {
+            "mean": 256.0,
+            "se": 0.0
+          },
+          "components_with_seed": {
+            "mean": 56.66015625,
+            "se": 0.7945834852544202
+          },
+          "total_seed_magnetic_weight": {
+            "mean": 177960.01336282998,
+            "se": 2143.4522452730803
+          },
+          "frame_width_range": [
+            1.0,
+            3.0
+          ]
+        },
+        "fused32": {
+          "path": {
+            "normalized": {
+              "mean": 0.4450069360938793,
+              "se": 0.02097800639543622
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.2540855185984324,
+              "se": 0.013205044925427453
+            }
+          },
+          "path_old_anchors": {
+            "normalized": {
+              "mean": 0.4397220493772621,
+              "se": 0.02190613215785579
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.2510680079189082,
+              "se": 0.01366086303847889
+            }
+          },
+          "local_exact": {
+            "normalized": {
+              "mean": 0.4487044842474373,
+              "se": 0.020533813188232435
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.25619670690571145,
+              "se": 0.012995291703324011
+            }
+          },
+          "local_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.44355635667759075,
+              "se": 0.02149019744310972
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.25325728156803673,
+              "se": 0.013463405823027604
+            }
+          },
+          "block_exact": {
+            "normalized": {
+              "mean": 0.45434476833185683,
+              "se": 0.020749937956687402
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.2594171387470926,
+              "se": 0.013137019440451488
+            }
+          },
+          "block_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.44912170671186613,
+              "se": 0.021606288173159665
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.25643492833024883,
+              "se": 0.01355247841853002
+            }
+          },
+          "min_fill_width": {
+            "mean": 1.73046875,
+            "se": 0.03886669676197734
+          },
+          "reported_gates": {
+            "mean": 256.0,
+            "se": 0.0
+          },
+          "gate_bundles": {
+            "mean": 66.38671875,
+            "se": 0.8650704968487961
+          },
+          "opened_bundles": {
+            "mean": 38.39453125,
+            "se": 0.5604028106829528
+          },
+          "components": {
+            "mean": 217.646484375,
+            "se": 0.5804024591325011
+          },
+          "components_with_seed": {
+            "mean": 53.26171875,
+            "se": 0.7106119046085246
+          },
+          "total_seed_magnetic_weight": {
+            "mean": 183730.8219677789,
+            "se": 1885.6043850523095
+          },
+          "frame_width_range": [
+            1.0,
+            3.0
+          ]
+        },
+        "fused-all": {
+          "path": {
+            "normalized": {
+              "mean": 0.5323444019885741,
+              "se": 0.02683059982091505
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.3039525735025945,
+              "se": 0.016700679090885646
+            }
+          },
+          "path_old_anchors": {
+            "normalized": {
+              "mean": 0.5229828709830674,
+              "se": 0.027528536499482302
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.29860742207352176,
+              "se": 0.017021730199830064
+            }
+          },
+          "local_exact": {
+            "normalized": {
+              "mean": 0.5367921601322272,
+              "se": 0.02623339211227745
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.30649210905332147,
+              "se": 0.01641108109070002
+            }
+          },
+          "local_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.5274923684912071,
+              "se": 0.027027150183859424
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.30118220893646697,
+              "se": 0.016779784755825235
+            }
+          },
+          "block_exact": {
+            "normalized": {
+              "mean": 0.5471952045578469,
+              "se": 0.026950656899145265
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.31243193318525025,
+              "se": 0.016838041848195696
+            }
+          },
+          "block_exact_old_anchors": {
+            "normalized": {
+              "mean": 0.5383076730794841,
+              "se": 0.027426556072429966
+            },
+            "over_64_free_grandchildren": {
+              "mean": 0.30735742116851333,
+              "se": 0.01704260733185034
+            }
+          },
+          "min_fill_width": {
+            "mean": 1.87109375,
+            "se": 0.04188986443267034
+          },
+          "reported_gates": {
+            "mean": 46335.46875,
+            "se": 32.26968989225277
+          },
+          "gate_bundles": {
+            "mean": 38879.08203125,
+            "se": 33.581968243462995
+          },
+          "opened_bundles": {
+            "mean": 9104.482421875,
+            "se": 7.106913761664558
+          },
+          "components": {
+            "mean": 37239.724609375,
+            "se": 25.941920897204753
+          },
+          "components_with_seed": {
+            "mean": 1305.705078125,
+            "se": 20.464768163661915
+          },
+          "total_seed_magnetic_weight": {
+            "mean": 197959.75946369226,
+            "se": 1793.1136537226946
+          },
+          "frame_width_range": [
+            1.0,
+            3.0
+          ]
+        }
+      },
+      "paired": {
+        "fused32_minus_no-fusion32": {
+          "path": {
+            "mean": 0.0398604151197928,
+            "se": 0.005998627492606398
+          },
+          "path_old_anchors": {
+            "mean": 0.03789833707266258,
+            "se": 0.006021461995493235
+          },
+          "local_exact": {
+            "mean": 0.040131390348134184,
+            "se": 0.005807201214893624
+          },
+          "local_exact_old_anchors": {
+            "mean": 0.03825517044898538,
+            "se": 0.005747000409623113
+          },
+          "block_exact": {
+            "mean": 0.040490429216508195,
+            "se": 0.005831628169514788
+          },
+          "block_exact_old_anchors": {
+            "mean": 0.03861939013640706,
+            "se": 0.005618050056170691
+          }
+        },
+        "fused-all_minus_fused32": {
+          "path": {
+            "mean": 0.08733746589469484,
+            "se": 0.0070662103451278125
+          },
+          "path_old_anchors": {
+            "mean": 0.08326082160580522,
+            "se": 0.006869150543506941
+          },
+          "local_exact": {
+            "mean": 0.08808767588478986,
+            "se": 0.006900583922546808
+          },
+          "local_exact_old_anchors": {
+            "mean": 0.08393601181361629,
+            "se": 0.006766790992685873
+          },
+          "block_exact": {
+            "mean": 0.09285043622599008,
+            "se": 0.007290205609280567
+          },
+          "block_exact_old_anchors": {
+            "mean": 0.089185966367618,
+            "se": 0.006995700399691796
+          }
+        },
+        "fused32_minus_previous32": {
+          "path": {
+            "mean": -0.02516512161301163,
+            "se": 0.0023146587306233156
+          },
+          "path_old_anchors": {
+            "mean": -0.03045000832962876,
+            "se": 0.003514658797503715
+          },
+          "local_exact": {
+            "mean": -0.021467573459453625,
+            "se": 0.00271333737078078
+          },
+          "local_exact_old_anchors": {
+            "mean": -0.02661570102930014,
+            "se": 0.0039340211785100125
+          },
+          "block_exact": {
+            "mean": -0.015827289375034095,
+            "se": 0.0023802080245153784
+          },
+          "block_exact_old_anchors": {
+            "mean": -0.021050350995024777,
+            "se": 0.003736697515161196
+          }
+        },
+        "fused-all_minus_previous32": {
+          "path": {
+            "mean": 0.06217234428168321,
+            "se": 0.007850081204056308
+          },
+          "path_old_anchors": {
+            "mean": 0.05281081327617647,
+            "se": 0.007884033487876706
+          },
+          "local_exact": {
+            "mean": 0.06662010242533624,
+            "se": 0.007099276005322696
+          },
+          "local_exact_old_anchors": {
+            "mean": 0.05732031078431615,
+            "se": 0.007338647660604283
+          },
+          "block_exact": {
+            "mean": 0.07702314685095599,
+            "se": 0.00783134710891694
+          },
+          "block_exact_old_anchors": {
+            "mean": 0.06813561537259322,
+            "se": 0.00783254501253512
+          }
+        }
+      },
+      "old_top32": {
+        "score_normalized": {
+          "mean": 0.47017205770689086,
+          "se": 0.019918855679908205
+        },
+        "chain_means": [
+          27008.794683129025,
+          28260.285407270276,
+          23240.821255759914,
+          25132.92280162028
+        ],
+        "score_over_64_free_grandchildren": {
+          "mean": 0.2684540429000082,
+          "se": 0.012800240416506585
+        },
+        "gates_per_parent": {
+          "mean": 32.0,
+          "se": 0.0
+        },
+        "change_vs_0_normalized": {
+          "mean": 0.11840387083206032,
+          "se": 0.005679021425529465
+        },
+        "change_vs_8_normalized": {
+          "mean": 0.050929264397576154,
+          "se": 0.004750298152279599
+        }
+      },
+      "resources": [
+        {
+          "seconds": 19.523900708882138,
+          "python_peak_bytes": 140148736
+        },
+        {
+          "seconds": 19.481570875039324,
+          "python_peak_bytes": 123666432
+        },
+        {
+          "seconds": 19.201598291052505,
+          "python_peak_bytes": 136495104
+        },
+        {
+          "seconds": 19.337592874886468,
+          "python_peak_bytes": 123797504
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 20.54214462498203
+}
