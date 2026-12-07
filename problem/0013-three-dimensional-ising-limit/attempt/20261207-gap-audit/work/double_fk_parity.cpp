@@ -111,6 +111,7 @@ struct QuotientMandatory {
     }
 };
 
+#ifndef DOUBLE_FK_PARITY_NO_MAIN
 int main(int argc,char**argv){
     if(argc!=5&&argc!=6)return 1;
     bool quotient=argc==6&&std::string(argv[5])=="quotient";if(argc==6&&!quotient)return 1;
@@ -177,3 +178,4 @@ int main(int argc,char**argv){
     if(quotient)std::cout<<'\t'<<quotient_any<<'\t'<<quotient_internal<<'\t'<<old_internal;
     std::cout<<'\n';
 }
+#endif
