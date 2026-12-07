@@ -146,3 +146,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact six-spoke integration for centered shear](work/ward-star-conditional-shear.md)
 
 [Bridge-relative cutoff of even exterior exploration](work/ward-bridge-even-exploration.md)
+
+[Two-bridge turn as two independent punctured currents](work/ward-punctured-two-spoke.md)
