@@ -1,0 +1,18 @@
+four distinct cube endpoints and four candidate sites
+physical fourth deficit	48274/455625	0.105951165981
+physical first hit, both enumerations	3418129/102515625	0.033342517299
+one-visit mass, both enumerations	933907/21870000	0.042702652035
+true second moment	11516737/182250000	0.063191972565
+ordered second-moment upper	12360547849/132860250000	0.093034205859
+ordered four-point certificate	67090944973/3422920942800	0.019600495043
+four-arm joint certificate	872182284649/37488677129840	0.023265219032
+reciprocal past/future certificate	119325625503836073817081427653397544032318989208756980346593/5096025936593890623511162560768639483742693062323859350886000	0.023415427431
+one-visit identities	336
+two-visit identities and bounds	1680
+weighted sums for a=0,b=7,D=cube minus endpoints	exact	decimal
+exact ordered two-visit	73681/486000	0.151606995885
+one deleted-domain bound	65072214452453/277170560370000	0.234773182136
+full product bound	27346234/61509375	0.444586439059
+one deleted-domain bound / full product bound	976083216786795/1848394086703648	0.528070947537
+exact ordered two-visit / full product bound	149204025/437539744	0.341006793202
+native one-visit / undepleted one-visit sum	709/988	0.717611336032
