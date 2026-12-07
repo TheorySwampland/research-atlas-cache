@@ -151,13 +151,14 @@ int fill(const Graph& graph, int site) {
     return holes;
 }
 
-Layout make_layout(Graph graph, int seeds, int mode) {
+Layout make_layout(Graph graph, int seeds, int mode, bool keep_seeds_to_end = false) {
     const int n = static_cast<int>(graph.size());
     using Priority = std::tuple<int, int, int>;
     std::priority_queue<Priority, std::vector<Priority>, std::greater<>> ready;
     const auto key = [&](int v) -> Priority {
         const int degree = static_cast<int>(graph[v].size());
-        return {v >= seeds && degree <= 2 ? 0 : 1, degree, mode == 2 ? n - 1 - v : v};
+        const bool prefer_gate = v >= seeds && (degree <= 2 || keep_seeds_to_end);
+        return {prefer_gate ? 0 : 1, degree, mode == 2 ? n - 1 - v : v};
     };
     auto actual = [&](const Priority& item) {
         return mode == 2 ? n - 1 - std::get<2>(item) : std::get<2>(item);
