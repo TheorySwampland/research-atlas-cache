@@ -108,3 +108,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Unconditional buffer power for the compact exterior variance](work/critical-exterior-variance-power.md)
 
 [Sharp volume variance and its unpredictable part for the compact score](work/compact-shear-volume-variance.md)
+
+[Inverse-form cost of removing both wall marginals in the original cylinder](work/plaquette-one-wall-inverse-cost.md)
