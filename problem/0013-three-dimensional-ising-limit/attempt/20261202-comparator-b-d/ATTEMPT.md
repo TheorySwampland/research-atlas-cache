@@ -138,3 +138,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Reflection derivative bound for fully connected Ward terms](work/native-ward-connected-reflection.md)
 
 [Exact supported-cut indicators for the signed flat Ward drift](work/flat-ward-current-cut-indicators.md)
+
+[Exponential connection-sensitive row tail](work/flat-ward-connected-row-tail.md)
