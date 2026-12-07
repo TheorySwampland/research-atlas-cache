@@ -1,5 +1,6 @@
 #include "seed-bridge-observer.hpp"
 #include <iomanip>
+#include <tuple>
 #include <unordered_set>
 
 namespace {
@@ -13,6 +14,8 @@ struct Bundle {
 };
 
 #include "frontier-stopped-diagonal.hpp"
+#include "frontier-stopped-cut.hpp"
+#include "frontier-stopped-tree.hpp"
 
 double log_cosh_offset(double x) { return std::log1p(std::exp(-2 * x)) - std::log(2.); }
 #include "frontier-stopped-plane.hpp"
@@ -53,14 +56,15 @@ class StoppedRecord : public BridgeRecord {
     std::vector<std::pair<int, int>> seam;
     std::vector<int> dense, bare_mass, seam_root;
     std::array<int, 64> source{};
-    bool feedback, diagonal_windows, plane_response;
+    bool feedback, diagonal_windows, plane_response, cut_response, tree_response;
 
     static std::pair<int, int> pair(int a, int b) { return {std::min(a, b), std::max(a, b)}; }
 
   public:
     StoppedRecord(int side, const std::string &mode)
         : BridgeRecord(side), dense(volume, -1), feedback(mode == "--feedback"),
-          diagonal_windows(mode == "--diagonal"), plane_response(mode == "--plane") {
+          diagonal_windows(mode == "--diagonal"), plane_response(mode == "--plane"),
+          cut_response(mode == "--cut"), tree_response(mode == "--tree") {
         const std::array<int, 3> strides{area, L, 1};
         for (int d = 0; d < 3; ++d)
             for (int plane = 1; plane < 4; ++plane)
@@ -85,7 +89,7 @@ class StoppedRecord : public BridgeRecord {
             if (dense[root] < 0) {
                 dense[root] = static_cast<int>(bare_mass.size());
                 bare_mass.push_back(f.mass(root));
-                if (diagonal_windows || plane_response)
+                if (diagonal_windows || plane_response || cut_response || tree_response)
                     seam_root.push_back(root);
             }
             return dense[root];
@@ -170,6 +174,14 @@ class StoppedRecord : public BridgeRecord {
         }
 
         const int root = known.root(source[choice]);
+        std::array<TreeMass, 3> tree_report{};
+        if (tree_response) {
+            std::vector<ReportEdge> remaining;
+            for (const auto &e : edges)
+                if (!e.queried)
+                    remaining.push_back({e.a, e.b, e.count});
+            tree_report = tree_prices(known, root, remaining, seam_root, bare_mass, choice, L);
+        }
         // The root arms survive this reveal, including those that happen to be open.
         Forest passive = known;
         std::vector<int> outlet(n, 0);
@@ -288,6 +300,11 @@ class StoppedRecord : public BridgeRecord {
         if (plane_response)
             write_plane(std::cout, f, known, passive, root, edges, seam_root, bare_mass, outlet,
                         final_count, final_open, choice, L);
+        if (cut_response)
+            write_cut_prices(std::cout, known, root, edges, seam_root, bare_mass, outlet, choice, L);
+        if (tree_response)
+            for (const auto &row : tree_report)
+                row.write(std::cout);
         std::cout << std::endl;
     }
 };
@@ -297,7 +314,8 @@ int main(int argc, char **argv) {
     if (argc < 5 || argc > 6)
         return 1;
     const std::string mode = argc == 6 ? argv[5] : "";
-    if (!mode.empty() && mode != "--feedback" && mode != "--diagonal" && mode != "--plane")
+    if (!mode.empty() && mode != "--feedback" && mode != "--diagonal" && mode != "--plane" &&
+        mode != "--cut" && mode != "--tree")
         return 1;
     const int L = std::stoi(argv[1]), burn = std::stoi(argv[3]), frames = std::stoi(argv[4]);
     Chain chain(L, std::stoull(argv[2]), true, true);
