@@ -39,37 +39,32 @@ void combine_report_edges(std::vector<ReportEdge> &edges) {
     edges.resize(next);
 }
 
-TreeMass price_tree(std::vector<ReportEdge> edges, const std::vector<int> &mass, const std::vector<int> &arms) {
-    const int n = static_cast<int>(mass.size());
-    const double auxiliary = std::atanh(.2);
-    combine_report_edges(edges);
-    std::vector<double> fields(n);
-    for (int i = 0; i < n; ++i)
-        fields[i] = auxiliary * arms[i];
-    std::vector<double> one = fields;
-    for (const auto &e : edges) {
-        const double J = beta * e.count;
-        one[e.a] += tree_message(J, fields[e.b]);
-        one[e.b] += tree_message(J, fields[e.a]);
-    }
+using ReportForest = std::vector<std::vector<std::pair<int, int>>>;
 
+ReportForest kruskal_report_forest(std::vector<ReportEdge> &edges, int n) {
     std::sort(edges.begin(), edges.end(), [](const auto &a, const auto &b) {
         return std::tuple{-a.count, a.a, a.b} < std::tuple{-b.count, b.a, b.b};
     });
-    TreeMass answer;
-    answer.edges = static_cast<int>(edges.size());
     Forest forest(n);
     forest.reset();
-    std::vector<std::vector<std::pair<int, int>>> tree(n);
+    ReportForest tree(n);
     for (const auto &e : edges) {
         if (forest.root(e.a) == forest.root(e.b))
             continue;
         forest.join(e.a, e.b);
-        ++answer.tree_edges;
         tree[e.a].emplace_back(e.b, e.count);
         tree[e.b].emplace_back(e.a, e.count);
     }
 
+    return tree;
+}
+
+struct ReportHierarchy {
+    std::vector<int> parent, order, count;
+};
+
+ReportHierarchy orient_report_forest(const ReportForest &tree) {
+    const int n = static_cast<int>(tree.size());
     std::vector<int> parent(n, -2), order, count(n);
     order.reserve(n);
     for (int r = 0; r < n; ++r) {
@@ -91,6 +86,30 @@ TreeMass price_tree(std::vector<ReportEdge> edges, const std::vector<int> &mass,
             }
         }
     }
+
+    return {std::move(parent), std::move(order), std::move(count)};
+}
+
+TreeMass price_tree(std::vector<ReportEdge> edges, const std::vector<int> &mass, const std::vector<int> &arms) {
+    const int n = static_cast<int>(mass.size());
+    const double auxiliary = std::atanh(.2);
+    combine_report_edges(edges);
+    std::vector<double> fields(n);
+    for (int i = 0; i < n; ++i)
+        fields[i] = auxiliary * arms[i];
+    std::vector<double> one = fields;
+    for (const auto &e : edges) {
+        const double J = beta * e.count;
+        one[e.a] += tree_message(J, fields[e.b]);
+        one[e.b] += tree_message(J, fields[e.a]);
+    }
+
+    TreeMass answer;
+    answer.edges = static_cast<int>(edges.size());
+    const auto tree = kruskal_report_forest(edges, n);
+    const auto form = orient_report_forest(tree);
+    const auto &parent = form.parent, &order = form.order, &count = form.count;
+    answer.tree_edges = n - static_cast<int>(std::count(parent.begin(), parent.end(), -1));
 
     std::vector<double> down = fields, toward_parent(n), from_parent(n);
     for (auto it = order.rbegin(); it != order.rend(); ++it) {

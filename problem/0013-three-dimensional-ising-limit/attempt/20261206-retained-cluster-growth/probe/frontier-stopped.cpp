@@ -16,9 +16,14 @@ struct Bundle {
 #include "frontier-stopped-diagonal.hpp"
 #include "frontier-stopped-cut.hpp"
 #include "frontier-stopped-tree.hpp"
+#include "frontier-stopped-outlet.hpp"
 
 double log_cosh_offset(double x) { return std::log1p(std::exp(-2 * x)) - std::log(2.); }
 #include "frontier-stopped-plane.hpp"
+#include "frontier-stopped-bypass.hpp"
+#include "frontier-stopped-cycle.hpp"
+#include "frontier-stopped-face.hpp"
+#include "frontier-stopped-face-hist.hpp"
 
 
 double log_sinh_sq(double x) { return 2 * (x - std::log(2.) + std::log(-std::expm1(-2 * x))); }
@@ -56,7 +61,9 @@ class StoppedRecord : public BridgeRecord {
     std::vector<std::pair<int, int>> seam;
     std::vector<int> dense, bare_mass, seam_root;
     std::array<int, 64> source{};
-    bool feedback, diagonal_windows, plane_response, cut_response, tree_response;
+    bool feedback, diagonal_windows, plane_response, cut_response, tree_response, outlet_response, bypass_response;
+    bool cycle_response, face_response, face_hist_response;
+    FaceHistogram face_histogram;
 
     static std::pair<int, int> pair(int a, int b) { return {std::min(a, b), std::max(a, b)}; }
 
@@ -64,7 +71,10 @@ class StoppedRecord : public BridgeRecord {
     StoppedRecord(int side, const std::string &mode)
         : BridgeRecord(side), dense(volume, -1), feedback(mode == "--feedback"),
           diagonal_windows(mode == "--diagonal"), plane_response(mode == "--plane"),
-          cut_response(mode == "--cut"), tree_response(mode == "--tree") {
+          cut_response(mode == "--cut"), tree_response(mode == "--tree"),
+          outlet_response(mode == "--outlet"), bypass_response(mode == "--bypass"),
+          cycle_response(mode == "--cycle"), face_response(mode == "--face"),
+          face_hist_response(mode == "--face-hist") {
         const std::array<int, 3> strides{area, L, 1};
         for (int d = 0; d < 3; ++d)
             for (int plane = 1; plane < 4; ++plane)
@@ -81,6 +91,8 @@ class StoppedRecord : public BridgeRecord {
 
     void prepare(Forest &f) {
         freeze(f);
+        if (face_hist_response)
+            face_histogram.clear();
         std::fill(dense.begin(), dense.end(), -1);
         bare_mass.clear();
         seam_root.clear();
@@ -89,7 +101,8 @@ class StoppedRecord : public BridgeRecord {
             if (dense[root] < 0) {
                 dense[root] = static_cast<int>(bare_mass.size());
                 bare_mass.push_back(f.mass(root));
-                if (diagonal_windows || plane_response || cut_response || tree_response)
+                if (diagonal_windows || plane_response || cut_response || tree_response || outlet_response ||
+                    bypass_response || cycle_response || face_response || face_hist_response)
                     seam_root.push_back(root);
             }
             return dense[root];
@@ -100,6 +113,12 @@ class StoppedRecord : public BridgeRecord {
             vertex(a);
             vertex(b);
         }
+    }
+
+    void add(int a, int b, bool outer) {
+        BridgeRecord::add(a, b, outer);
+        if (face_hist_response && outer)
+            face_histogram.opened(a, b, L);
     }
 
     void finish(Forest &f, int frame) {
@@ -175,12 +194,25 @@ class StoppedRecord : public BridgeRecord {
 
         const int root = known.root(source[choice]);
         std::array<TreeMass, 3> tree_report{};
-        if (tree_response) {
+        OutletRead outlet_report;
+        BypassPlan bypass_plan;
+        CycleRead cycle_report;
+        FaceRead face_report;
+        if (tree_response || outlet_response || bypass_response || cycle_response || face_response) {
             std::vector<ReportEdge> remaining;
             for (const auto &e : edges)
                 if (!e.queried)
                     remaining.push_back({e.a, e.b, e.count});
-            tree_report = tree_prices(known, root, remaining, seam_root, bare_mass, choice, L);
+            if (tree_response)
+                tree_report = tree_prices(known, root, remaining, seam_root, bare_mass, choice, L);
+            else if (outlet_response)
+                outlet_report = outlet_prices(known, root, remaining, seam_root, bare_mass, choice, L);
+            else if (bypass_response)
+                bypass_plan = plan_bypasses(known, root, remaining, seam_root, bare_mass, choice, L);
+            else if (cycle_response)
+                cycle_report = cycle_prices(known, root, remaining, seam_root, bare_mass, choice, L);
+            else
+                face_report = face_volume_read(known, f, remaining, seam_root, leaf_root, dense, bare_mass, L);
         }
         // The root arms survive this reveal, including those that happen to be open.
         Forest passive = known;
@@ -305,6 +337,16 @@ class StoppedRecord : public BridgeRecord {
         if (tree_response)
             for (const auto &row : tree_report)
                 row.write(std::cout);
+        if (outlet_response)
+            outlet_report.write(std::cout);
+        if (bypass_response)
+            write_bypass(std::cout, bypass_plan, known, passive, root, edges, outlet, final_count);
+        if (cycle_response)
+            cycle_report.write(std::cout);
+        if (face_response)
+            face_report.write(std::cout);
+        if (face_hist_response)
+            face_histogram.write(std::cout, f, seam_root, dense, bare_mass, L, root_open);
         std::cout << std::endl;
     }
 };
@@ -315,7 +357,8 @@ int main(int argc, char **argv) {
         return 1;
     const std::string mode = argc == 6 ? argv[5] : "";
     if (!mode.empty() && mode != "--feedback" && mode != "--diagonal" && mode != "--plane" &&
-        mode != "--cut" && mode != "--tree")
+        mode != "--cut" && mode != "--tree" && mode != "--outlet" && mode != "--bypass" && mode != "--cycle" &&
+        mode != "--face" && mode != "--face-hist")
         return 1;
     const int L = std::stoi(argv[1]), burn = std::stoi(argv[3]), frames = std::stoi(argv[4]);
     Chain chain(L, std::stoull(argv[2]), true, true);
