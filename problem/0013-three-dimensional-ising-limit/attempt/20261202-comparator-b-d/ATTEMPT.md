@@ -114,3 +114,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Native signed two-wall series with a finite-lag error bound](work/two-wall-covariance-series.md)
 
 [Conditional Coulomb endpoint from the outer susceptibility envelope](work/low-susceptibility-coulomb-endpoint.md)
+
+[Original FK gate thinning: exact comparison and a hard-deletion stress test](work/original-fk-gate-thinning.md)
