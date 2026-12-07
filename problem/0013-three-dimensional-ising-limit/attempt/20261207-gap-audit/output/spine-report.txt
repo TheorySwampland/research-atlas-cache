@@ -1,0 +1,3 @@
+16 paired trace reports, 0 strict bare-connection bounds
+64 planted bare-overlap tail inequalities; single-trace flux checked at all exterior sites
+P(C)=132917841/388917841, u/T=2336175230913515765882241/2999107455834124921966723

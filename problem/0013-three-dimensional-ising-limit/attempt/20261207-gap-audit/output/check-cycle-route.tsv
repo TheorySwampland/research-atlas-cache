@@ -1,0 +1,10 @@
+paired_rung_cycle_reports	64
+single_rung	1/4	second_moment	1/2	exact_union	37/64
+labelled_unit_zero_one_rank_checks	640
+overlapping_family_union_checks	15
+spliced_kept_units	4	joint	9/16
+spliced_kept_units	8	joint	49/64
+tree	3	1	same_source_reconnection	5929741/34328125	u_over_T	28561/1250
+tree	7	2	same_source_reconnection	6364290927201661/382986553955078125	u_over_T	815730721/1562500
+tree	25	1	same_source_reconnection	276671466278649187427653539734883725756104017182071324501/626735109576054642313524184960016327750054188072681427001953125	u_over_T	2197/625
+tree_per_bond_true_connection	181/325

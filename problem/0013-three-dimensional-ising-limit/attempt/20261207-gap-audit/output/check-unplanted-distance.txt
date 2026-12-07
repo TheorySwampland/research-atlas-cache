@@ -1,0 +1,2 @@
+4-site plaquette, 256 labelled magnetic support weights verified exactly
+four-spin switching Q(C)=55525570931289/97683236211289, direct source intersection=499491644941601/879149125901601
