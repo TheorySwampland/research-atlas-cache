@@ -22,6 +22,7 @@ def component(support, root):
     return sites
 
 
+@cache
 def current_weights():
     # The same integer denominator works for every state, even on a removed bond.
     edge_weights = []
@@ -161,8 +162,35 @@ def test_stopping():
     return reports
 
 
+def check_local_screen():
+    sectors = current_weights()
+    screen = (1 << 1) | (1 << 4)
+    checks = strict = 0
+    for x, b in product((0, 3), (2, 5)):
+        original = sectors[source(x, b)]
+        for allowed in range(FULL + 1):
+            vacuum = [(s, w) for s, w in sectors[0].items() if not s & ~allowed]
+            connected = reached_screen = 0
+            for s, w in original.items():
+                for v, z in vacuum:
+                    sites = component((s & allowed) | v, x)
+                    if sites & screen:
+                        reached_screen += w*z
+                    if sites & (1 << b):
+                        connected += w*z
+            mass = sum(original.values())*sum(w for _, w in vacuum)
+            assert Q(connected, mass) == leg(allowed, x, b)/leg(FULL, x, b)
+            assert connected <= reached_screen
+            strict += connected < reached_screen
+            checks += 1
+    assert strict
+    return checks
+
+
 if __name__ == "__main__":
     identities, signed = check_bridges()
     reports = test_stopping()
+    screens = check_local_screen()
     print(f"{identities} parity/bridge checks ({signed} with a signed signal), "
-          f"{reports} stopped reports with three unrevealed partner labels.")
+          f"{reports} stopped reports with three unrevealed partner labels, "
+          f"{screens} mixed-current cut/screen checks.")
