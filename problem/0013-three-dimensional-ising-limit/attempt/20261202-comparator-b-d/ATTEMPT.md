@@ -154,3 +154,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Opposite centered bridge sums at identical magnetic endpoints](work/ward-induced-path-sign.md)
 
 [Exact reflection cancellation conditioned on the exterior parity and wiring](work/ward-reflection-boundary-record.md)
+
+[Relative price of a neutral exterior wire in the original conditional cut law](work/ward-neutral-wire-price.md)
