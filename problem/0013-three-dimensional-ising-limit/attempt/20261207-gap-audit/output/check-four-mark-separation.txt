@@ -1,0 +1,3 @@
+330 exact quartic Holder checks using direct spin sums
+256 exact fixed-label identities, with unscreened and all-distinct magnetic currents: 55525570931289/97683236211289 296637086736/97683236211289
+covered-pair upper bound verified after retaining all repeated marks
