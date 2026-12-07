@@ -150,3 +150,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Two-bridge turn as two independent punctured currents](work/ward-punctured-two-spoke.md)
 
 [Long doubly odd runs cut off under the original paired turn weights](work/ward-double-odd-run-cutoff.md)
+
+[Opposite centered bridge sums at identical magnetic endpoints](work/ward-induced-path-sign.md)
