@@ -110,3 +110,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Sharp volume variance and its unpredictable part for the compact score](work/compact-shear-volume-variance.md)
 
 [Inverse-form cost of removing both wall marginals in the original cylinder](work/plaquette-one-wall-inverse-cost.md)
+
+[Native signed two-wall series with a finite-lag error bound](work/two-wall-covariance-series.md)
