@@ -106,3 +106,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Buffered variance bound for the entire compact trace-free representative](work/compact-exterior-variance-loss.md)
 
 [Unconditional buffer power for the compact exterior variance](work/critical-exterior-variance-power.md)
+
+[Sharp volume variance and its unpredictable part for the compact score](work/compact-shear-volume-variance.md)
