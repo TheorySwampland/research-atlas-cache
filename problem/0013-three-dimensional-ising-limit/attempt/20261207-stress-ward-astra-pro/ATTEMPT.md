@@ -2,6 +2,9 @@
 
 - **目标。** 对精确临界三维最近邻 Ising 自由态，在两个相隔固定宏观距离的磁源下，证明接触已归一化的通量满足平移 Ward 恒等式。
 - **状态。** 部分推进。固定平移接触保持原有归一化。四次、六次体项的带符号总余项是否为 $o(1)$ 仍开放。一般分离两源的已知界为 $o(\chi_R)$，无散度相对平移及单方向双翼检验为 $O(1+\chi_R/R)$。
+- **上磁端右侧一段细管内，原体项已到绝对 \(o(1)\)。** 取距上端 \(\tau R\) 至 \(2\tau R\) 的纵段，\(\tau>0\) 固定，横截面格宽 \(b_R\to\infty,\ b_R/R\to0\)。沿原接触有正下界的尺度，可以选 \(b_R\) 使管内原 Wick 四次的分裂项为 \(-\Theta(M_R)\)、六点全连通项为 \(+\Theta(M_R)\)，其中 \(M_R\to\infty\)，而合计的绝对值为 \(o(1)\)。原得分的两个四次族各自在本族内抵消，六次体项的完整读数也为 \(o(1)\)。证明用同侧定号、沿每条纵线望远镜求和及 Ising cache 的相邻根避让率 \(\epsilon(l)\to0\)。若横截面占固定宏观面积，同一估计只剩 \(O(\chi_R\epsilon(cR))\)。[原六点项和分裂项的定量抵消](work/charged-ray-cancellation.md)
+- **上端立方环内的全部原分裂项。** 对 \(1\le k<L=o(\sqrt R)\)，将上、下端接到含轴向差的块的两种放置一并求一阶矩，得完全由有限局部单磁腿核、上磁端奇偶记录和一份远窗四点读数确定的表达式，绝对误差 \(O(\chi_L/R+(L+1)^2\chi_L/R^2)=o(1)\)。在 \(k=\lfloor\log(2+L)\rfloor\) 的增长环上，两个方向分别承担相反的 \(\Theta(\chi_L)\)。仅取经过上端的整张横向格层时，所有分裂同为负，幅度与平面磁质量 \(T_R\ge\chi_R/(2R+1)\) 可比；十二个横槽重合读数的六点抵消份额可逐项求出。[完整分裂式与环外缺口](work/source-annulus-split.md) · [穿源层与重合槽](work/source-plane-split.md) · [两种放置的符号及双线性面系数](work/source-surface-response.md)
+- **无界纵线和完整切面。** 在锚点固定时镜射上磁端，可使位于两端之间的锚也由同侧的键能协方差上盖。于是对增长的纵线束，删去上端一个物理长度趋零的内段，所有剩余锚的完整读数逐个取绝对值后仍为 \(o(1)\)，同样使用固定近根输入。另对原平面切口，单磁转移谱矩给几乎每个切向动量上的交叉配对系数上界 \(r_1=\langle e^{-2\beta_c\sigma_0\sigma_{e_3}}\rangle<1\)。对法向分离、切向仅错开充分小的固定距离 \(\alpha>0\) 的镜像正窗，若平面匹配，切面四点全连通项必须补入至少 \(c\alpha\) 的正读数。[纵线束的绝对尾 (6)](work/source-dipole-coefficient.md) · [切面磁谱的严格系数](work/flat-magnetic-estimate.md)
 - **上磁端两侧的实际带符号和。** 在整个四次、六次余项的原四奇键表示中，给定任意固定内半径 $k$，可以选一个固定外半径 $L(k)$，使上磁端周围立方环的左右两半在非零接触尺度上分别为负、正的 $\Theta(R)$，而合计只有 $O_{k,L}(1)$。右半环的线性系数是原单源临界电流的局部期望，左半环系数与它相反。把取样延至经过上磁端的整条平移轴时，去掉前 $k$ 格后的两条无界射线也有严格正负的同幅线性项。证明用原两源权、分源桥和镜像格差，不假设 Ward 已成立。[半环估计 (1)–(4) 与整条射线 (7)–(10)](work/magnetic-source-annulus.md)
 - **全环在 Ward 单位下留下的量。** 对 $1\le k<L=o(R)$，环内四奇键计数及同一区域完整 Wick 四次漂移的绝对值之和至多为 $C\chi_L$。后者同时保留六点全连通项和 $(3+1)(1+1)$ 分裂项。原格散度先把两种读数各收回内外两个立方边界，再将远磁窗的格差换成中点导数，绝对误差仅为 $O(\chi_L/R^2)=o(1)$。边界核与远窗梯度的带符号配对仍须按原系数与环外贡献合计。固定半径下的 $O(1)$ 恰在接触尺度，不能当作消失。[两层边界与磁窗导数 (1)–(4)](work/source-annulus-flux.md)
 - **已证的局部贡献。** 在上磁端与四次漂移中心重合、或位于其四个横向邻点的五种放置上，真实 Wick 四次漂移的合计满足 $\mathcal V_{5,R}\le-2(1+\tanh(4\beta_c)/4)\varepsilon_\beta\mathcal C_R+O(R^{-1})$，其中 $\varepsilon_\beta>0$。其绝对值有一致上界，故在原接触 $\mathcal C_R\ge c_0>0$ 的尺度上确为负的阶一贡献。这是六点全连通与 $(3+1)(1+1)$ 分裂按原系数相加后的结论。沿平移方向的另两个邻点合计为 $-2\lambda_O\mathcal C_R+o(1)$，系数可用单源临界电流的局部记录表示。[五种重合与两个纵向邻点 (1)–(3)](work/magnetic-source-neighborhood.md)
@@ -38,6 +41,8 @@
 [反射三点组与四次分裂项](work/reflected-split.md) 给出点态比较、符号、选尺度及非零接触检验。[完整带符号余项](work/folded-bulk.md) 保留四次的六点全连通项以及六次的八点全连通、\(5|1\)、\(3|3\) 分裂和通量修正。反射后原八点响应与其分裂项可合并为最高六阶的条件累积量。首次估计给出完整读数的 \(O(\chi_R)\) 上界；大块含纵向差的分裂项中，单点腿作二阶位置展开的误差为 \(O(\chi_R/R^3)=o(1)\)。式 (8) 记录原始分拆。
 
 ## 起点与区别
+
+- Ising cache 的上半格棋盘匹配给出了另一条精确平移路径，面磁源构造则选取一列局部张量实现外部磁矩检验。本次沿指定的条件得分保留原四、六次系数，在体磁窗和锚点之间直接估计六点与分裂的合计。[棋盘匹配](https://github.com/ACACIA0047/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/matching-translation.md) · [面磁源构造](https://github.com/ACACIA0047/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/surface-source.md)
 
 - Ising cache 的双镜随机电流推导在两枚远离插入的磁窗上，给出了中点剪切正响应的定量下界。该下界尚未达到其 Ward 归一化。这里通过单份原电流的星键奇偶，直接计算指定 Ward 得分的四次、六次余项，得到原接触所要求的数值。[双镜电流推导](https://github.com/ACACIA0047/ising-model-cache/blob/b04c71a3abfa2d942ca2bc38f8ca3f8bb04514ef/research/critical-3d-ising-stress-renormalization/work/folded-current-switch.md)
 
