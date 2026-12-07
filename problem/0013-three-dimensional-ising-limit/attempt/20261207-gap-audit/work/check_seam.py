@@ -95,8 +95,58 @@ def check(h, law):
     assert fourth_rate == dd
     return len(counts)
 
+
+def check_square_loss(law):
+    """Check the one-boundary-root estimate and the low-dose square-loss rate."""
+    half_states = []
+    for spin in product((-1, 1), repeat=len(vertices)):
+        weight = prod(a ** (spin[i] * spin[j]) for i, j, a in edges)
+        y = sum(weight_i * spin[i] for i, weight_i in enumerate(window))
+        half_states.append((spin, y, weight))
+    half_z = sum(w for _, _, w in half_states)
+    half_v = sum(w * y**2 for _, y, w in half_states) / half_z
+    port_i, port_j = sorted(ports)
+    port_pair = sum(w * x[port_i] * x[port_j] for x, _, w in half_states) / half_z
+    spectral_radius = 1 + port_pair
+    full_z0, full_v0, *_ = physical(Q(1))
+    assert full_v0 == 2 * half_v
+
+    component_mass = defaultdict(Q)
+    for partition, probability in law.items():
+        for component in partition:
+            component_mass[component] += probability
+    deleted_base = {c: physical(Q(1), c)[:2] for c in component_mass}
+    initial_loss = {c: 1 - v / full_v0 for c, (_, v) in deleted_base.items()}
+    s_sum = mean_square = Q(0)
+    for z in ports:
+        g = sum(w * x[z] * y for x, y, w in half_states) / half_z
+        k = 3 * g * half_v - sum(w * x[z] * y**3 for x, y, w in half_states) / half_z
+        first = sum(p * initial_loss[c] for c, p in component_mass.items() if z in c)
+        second = sum(p * initial_loss[c]**2 for c, p in component_mass.items() if z in c)
+        assert first == g**2 / half_v
+        assert 8 * half_v**3 * second >= k**2
+        s_sum += first
+        mean_square += second
+    m = mean_square / s_sum
+    for h in (Q(1001, 1000), Q(201, 200), Q(101, 100)):
+        assert (h - 1) * spectral_radius <= m / 20  # log(h) <= h - 1
+        full_z, full_v, *_ = physical(h)
+        rate = Q(0)
+        for c, p in component_mass.items():
+            n_ports = len(ports.intersection(c))
+            if not n_ports:
+                continue
+            sub_z, sub_v, *_ = physical(h, c)
+            relative_z = (sub_z / deleted_base[c][0]) / (full_z / full_z0)
+            loss = (full_v - sub_v) / full_v0
+            rate += p * n_ports * h**(-n_ports) * relative_z * loss**2
+        assert rate >= s_sum * m / 2
+    print("two boundary-root square losses and three low-dose rates passed with exact fractions")
+
+
 if __name__ == "__main__":
     law = vacuum_partitions()
+    check_square_loss(law)
     for seam_exp in (Q(1), Q(6, 5), Q(3, 2), Q(2)):
         cluster_count = check(seam_exp, law)
         print(f"exp(s)={seam_exp}: {cluster_count} exact cluster intensities and two exact derivatives")
