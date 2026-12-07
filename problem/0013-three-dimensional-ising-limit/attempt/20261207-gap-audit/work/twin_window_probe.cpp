@@ -102,6 +102,7 @@ struct Chain {
     }
 };
 
+#ifndef TWIN_WINDOW_GEOMETRY_ONLY
 struct Probe {
     Components swap_graph;
     std::vector<std::array<double,2>> mass;
@@ -172,3 +173,4 @@ int main(int argc, char **argv) {
         }
     }
 }
+#endif
