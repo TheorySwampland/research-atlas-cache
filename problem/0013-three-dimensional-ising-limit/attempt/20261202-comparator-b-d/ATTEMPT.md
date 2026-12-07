@@ -134,3 +134,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Right-angle orbit obstruction in the split Ward response](work/native-ward-split-orbit.md)
 
 [One derivative gain for the split Ward sector by half-space conditioning](work/native-ward-split-reflection.md)
+
+[Reflection derivative bound for fully connected Ward terms](work/native-ward-connected-reflection.md)
