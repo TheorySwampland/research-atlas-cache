@@ -120,6 +120,7 @@ struct Fragment {
     }
 };
 
+#ifndef ROOT_FRAGMENT_NO_MAIN
 int main(int argc,char** argv) {
     if(argc!=6 && argc!=7)return 1;
     double reference=argc==7?std::atof(argv[6]):0;
@@ -195,3 +196,4 @@ int main(int argc,char** argv) {
         std::cout<<'\n';
     }
 }
+#endif

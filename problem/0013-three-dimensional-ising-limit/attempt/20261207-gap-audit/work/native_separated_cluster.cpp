@@ -23,7 +23,8 @@ struct PairProbe {
     explicit PairProbe(const Geometry& graph, Bits seed)
         : g(graph), rng{seed}, blue(g.volume), fk(g.volume), blue_label(g.volume),
           fk_label(g.volume), blue_mass(g.volume), fk_mass(g.volume) {}
-    Row observe(const Chain& a, const Chain& b) {
+    template<class Reporter>
+    Row observe(const Chain& a, const Chain& b, Reporter report) {
         blue.reset();
         fk.reset();
         for (auto [u,v] : g.edges) if (b.spin[u]==b.spin[v]) {
@@ -79,9 +80,13 @@ struct PairProbe {
         }
         row[5]=total;
         row[6]=fk_square_mass;
+        report(*this,marked_blue,marked_fk,contacts);
         for (int k:marked_blue) blue_mass[k]=0;
         for (int c:marked_fk) fk_mass[c]=0;
         return row;
+    }
+    Row observe(const Chain& a, const Chain& b) {
+        return observe(a,b,[](const auto&,const auto&,const auto&,const auto&){});
     }
 };
 
