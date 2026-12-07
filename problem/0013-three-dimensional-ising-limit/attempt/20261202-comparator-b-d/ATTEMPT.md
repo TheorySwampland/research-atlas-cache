@@ -100,3 +100,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Area-order variance of the native diagonal strain sheet](work/diagonal-shear-area-variance.md)
 
 [Two-wall null subtraction and a fixed smooth magnetic benchmark](work/two-wall-null-magnetic-test.md)
+
+[Vanishing area variance density in the exterior of the critical diagonal sheet](work/diagonal-sheet-exterior-variance-loss.md)
