@@ -140,3 +140,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact supported-cut indicators for the signed flat Ward drift](work/flat-ward-current-cut-indicators.md)
 
 [Exponential connection-sensitive row tail](work/flat-ward-connected-row-tail.md)
+
+[Centered off-diagonal response under the original bridge law](work/centered-ward-bridge-weights.md)
