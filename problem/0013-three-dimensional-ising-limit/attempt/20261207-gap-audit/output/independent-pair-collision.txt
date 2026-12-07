@@ -1,0 +1,6 @@
+Fixed-red cases: 63, all exact (ordered marks, zero/odd/positive-even edges)
+Three-current configurations: 250047
+P(C12) = 1612741/1940449
+P(C12 and C13) = 1927484641/2703045457
+kappa_6/12 = 2272944515/2316896106
+Var(Z_3) = 2089839813876/3765342321601
