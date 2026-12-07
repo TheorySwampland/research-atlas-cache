@@ -1,0 +1,1440 @@
+{
+  "cap_pointwise_relative_error": 0.00304024908739986,
+  "blend_coefficients": [
+    0.4,
+    0.24,
+    0.36
+  ],
+  "sizes": {
+    "64": {
+      "levels": {
+        "native_0": {
+          "mean_near": {
+            "mean": 436.10761608095623,
+            "chain_se": 58.30333854636953
+          },
+          "near_share_of_inf": {
+            "mean": 0.868253802844811,
+            "chain_se": 0.04246498416056091
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.868253802844811,
+            "chain_se": 0.04246498416056091
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.7613503662319897,
+            "chain_se": 0.07030259676203385
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 0.9816752716686955,
+            "chain_se": 0.09108515234086595
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1215543717288914,
+            "chain_se": 0.0098450165774411
+          }
+        },
+        "native_1": {
+          "mean_near": {
+            "mean": 478.82755684167955,
+            "chain_se": 61.56464315717797
+          },
+          "near_share_of_inf": {
+            "mean": 0.9533056332992409,
+            "chain_se": 0.017486625763794242
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.9533056332992409,
+            "chain_se": 0.017486625763794242
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.9154162036340308,
+            "chain_se": 0.030426826283025853
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.6455733242474088,
+            "chain_se": 0.08157861389785
+          },
+          "with_m0_raw": {
+            "mean": 0.9882351136429514,
+            "chain_se": 0.09141869478144353
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1281142137031472,
+            "chain_se": 0.01119460841409821
+          }
+        },
+        "native_2": {
+          "mean_near": {
+            "mean": 488.0626476456545,
+            "chain_se": 62.58293148991853
+          },
+          "near_share_of_inf": {
+            "mean": 0.9716919269902915,
+            "chain_se": 0.014580533121833283
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.9716919269902915,
+            "chain_se": 0.014580533121833283
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.9487217741208331,
+            "chain_se": 0.025526856225945124
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.7851317637930502,
+            "chain_se": 0.0672179072622023
+          },
+          "with_m0_raw": {
+            "mean": 0.9896532040057471,
+            "chain_se": 0.0916722288142535
+          },
+          "with_m0_calibrated": {
+            "mean": 1.129532304065943,
+            "chain_se": 0.011396197894141374
+          }
+        },
+        "native_inf": {
+          "mean_near": {
+            "mean": 502.28126228996746,
+            "chain_se": 63.734148564623304
+          },
+          "near_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "near_share_of_native_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 0.9918365372103026,
+            "chain_se": 0.09240572858777754
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1317156372704986,
+            "chain_se": 0.011925195455861693
+          }
+        },
+        "certified_0": {
+          "mean_near": {
+            "mean": 410.87386162687335,
+            "chain_se": 50.40124294338141
+          },
+          "near_share_of_inf": {
+            "mean": 0.8668922968268584,
+            "chain_se": 0.04009482743984818
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8180155073944914,
+            "chain_se": 0.031583540566521115
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.7465982626728297,
+            "chain_se": 0.06595888239206316
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 0.9778005134483339,
+            "chain_se": 0.09102989644200214
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1176796135085298,
+            "chain_se": 0.009246256551189484
+          }
+        },
+        "certified_1": {
+          "mean_near": {
+            "mean": 451.0340952458936,
+            "chain_se": 53.87403626072421
+          },
+          "near_share_of_inf": {
+            "mean": 0.9516253509696694,
+            "chain_se": 0.017615526851549806
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8979711749340774,
+            "chain_se": 0.008361697191985554
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.9079075078702781,
+            "chain_se": 0.031068467468847217
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.6365751351940413,
+            "chain_se": 0.07889785625844978
+          },
+          "with_m0_raw": {
+            "mean": 0.9839673007026878,
+            "chain_se": 0.09141336840888355
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1238464007628837,
+            "chain_se": 0.010549877615398304
+          }
+        },
+        "certified_2": {
+          "mean_near": {
+            "mean": 459.84772590074203,
+            "chain_se": 54.91940420500372
+          },
+          "near_share_of_inf": {
+            "mean": 0.9702210058295634,
+            "chain_se": 0.014997197138399565
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.9155183767043882,
+            "chain_se": 0.007727503132284967
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.9433086990553154,
+            "chain_se": 0.026817323228019618
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.7762789571111356,
+            "chain_se": 0.06695274121463379
+          },
+          "with_m0_raw": {
+            "mean": 0.9853206739350875,
+            "chain_se": 0.0916663616643797
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1251997739952835,
+            "chain_se": 0.010735604925917136
+          }
+        },
+        "certified_inf": {
+          "mean_near": {
+            "mean": 473.96183254923517,
+            "chain_se": 56.7628123971292
+          },
+          "near_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.9436183830318092,
+            "chain_se": 0.014909202833685145
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 0.987487959459674,
+            "chain_se": 0.09240503751979227
+          },
+          "with_m0_calibrated": {
+            "mean": 1.12736705951987,
+            "chain_se": 0.011355999716143022
+          }
+        },
+        "certified_independent_two": {
+          "mean_near": {
+            "mean": 438.1429088340309,
+            "chain_se": 52.44908651470891
+          },
+          "near_share_of_inf": {
+            "mean": 0.9244265650621067,
+            "chain_se": 0.024915308770815426
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8723059005555548,
+            "chain_se": 0.01639443251344715
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.8561282386179122,
+            "chain_se": 0.042008609193205426
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.43223845700657876,
+            "chain_se": 0.04197254478774565
+          },
+          "with_m0_raw": {
+            "mean": 0.9819878001646102,
+            "chain_se": 0.09134533962668316
+          },
+          "with_m0_calibrated": {
+            "mean": 1.121866900224806,
+            "chain_se": 0.010063691294261634
+          }
+        }
+      },
+      "mean_direct_near": {
+        "mean": 224.9975926517472,
+        "chain_se": 23.920855021237806
+      },
+      "mean_realized_near": {
+        "mean": 510.3359375,
+        "chain_se": 86.02070534024395
+      },
+      "realized_near_share": {
+        "mean": 0.8934892627547532,
+        "chain_se": 0.023273490574206884
+      },
+      "mean_known_near": {
+        "mean": 5600.046875,
+        "chain_se": 488.71011241287937
+      },
+      "mean_nontrivial_open_crossings": {
+        "mean": 722.953125,
+        "chain_se": 5.7701399440532555
+      },
+      "mean_saturated_near": {
+        "cap_mass_0": {
+          "mean": 0,
+          "chain_se": 0.0
+        },
+        "cap_mass_1": {
+          "mean": 0,
+          "chain_se": 0.0
+        },
+        "cap_mass_2": {
+          "mean": 0,
+          "chain_se": 0.0
+        }
+      },
+      "mean_max_cap_loss": {
+        "0": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "1": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "2": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        }
+      },
+      "plane_gain_frames": {
+        "native": 113,
+        "certified": 113
+      },
+      "stage_gain": {
+        "native": {
+          "1": {
+            "mean": 42.719940760723304,
+            "chain_se": 15.093863486980284
+          },
+          "2": {
+            "mean": 51.95503156469826,
+            "chain_se": 16.366903367259873
+          },
+          "inf": {
+            "mean": 66.17364620901121,
+            "chain_se": 22.28577846384797
+          }
+        },
+        "certified": {
+          "1": {
+            "mean": 40.16023361902025,
+            "chain_se": 13.385680009468084
+          },
+          "2": {
+            "mean": 48.97386427386871,
+            "chain_se": 14.462427207961296
+          },
+          "inf": {
+            "mean": 63.08797092236186,
+            "chain_se": 20.594533501213856
+          }
+        }
+      },
+      "chain_means": {
+        "0": {
+          "m0": 4641.15625,
+          "selected": 5009.3125,
+          "known_near": 4299.875,
+          "realized_near": 311.5625,
+          "near_partition": 68495.75,
+          "open_crossings": 729.4375,
+          "outlet_groups": 68.78125,
+          "direct_near": 166.55296464224364,
+          "native_0": 302.7295544438816,
+          "native_1": 321.7632434188364,
+          "native_2": 325.8915355409985,
+          "native_inf": 327.55238043381064,
+          "certified_0": 287.552761232071,
+          "certified_1": 305.92830601998696,
+          "certified_2": 310.04458467821206,
+          "certified_inf": 311.7054295710242,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 300.0599484217816
+        },
+        "1": {
+          "m0": 7319.875,
+          "selected": 7822.09375,
+          "known_near": 6588.46875,
+          "realized_near": 421.5625,
+          "near_partition": 71995.65625,
+          "open_crossings": 706.25,
+          "outlet_groups": 106.15625,
+          "direct_near": 225.96050987273253,
+          "native_0": 400.04833896781884,
+          "native_1": 446.065700098652,
+          "native_2": 459.0850252041539,
+          "native_inf": 490.5813571105921,
+          "certified_0": 391.99313055031297,
+          "certified_1": 437.08676556257143,
+          "certified_2": 449.82161629981584,
+          "certified_inf": 481.18115381994375,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 423.633857823076
+        },
+        "2": {
+          "m0": 5579.65625,
+          "selected": 6288.59375,
+          "known_near": 5482.03125,
+          "realized_near": 659.65625,
+          "near_partition": 71976.46875,
+          "open_crossings": 731.6875,
+          "outlet_groups": 90.03125,
+          "direct_near": 223.75751769825203,
+          "native_0": 460.217429855298,
+          "native_1": 544.3898480964482,
+          "native_2": 555.428964617973,
+          "native_inf": 576.7929278595093,
+          "certified_0": 432.9433219620782,
+          "certified_1": 508.99939306398994,
+          "certified_2": 518.7922202264435,
+          "certified_inf": 539.9327503671942,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 482.10238240170855
+        },
+        "3": {
+          "m0": 6286.90625,
+          "selected": 6992.28125,
+          "known_near": 6029.8125,
+          "realized_near": 648.5625,
+          "near_partition": 73783.1875,
+          "open_crossings": 724.4375,
+          "outlet_groups": 101.34375,
+          "direct_near": 283.7193783937606,
+          "native_0": 581.4351410568265,
+          "native_1": 603.0914357527816,
+          "native_2": 611.8450652194927,
+          "native_inf": 614.1983837559578,
+          "certified_0": 531.0062327630311,
+          "certified_1": 552.1219163370259,
+          "certified_2": 560.7324823984967,
+          "certified_inf": 563.0279964387786,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 546.7754466895575
+        }
+      }
+    },
+    "128": {
+      "levels": {
+        "native_0": {
+          "mean_near": {
+            "mean": 4053.792878330286,
+            "chain_se": 324.2270502759683
+          },
+          "near_share_of_inf": {
+            "mean": 0.8561488199164538,
+            "chain_se": 0.02250670533284457
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8561488199164538,
+            "chain_se": 0.02250670533284457
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.7851002830311422,
+            "chain_se": 0.020046281777264984
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 1.1578428995662833,
+            "chain_se": 0.057163482460291765
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1874181308602418,
+            "chain_se": 0.06615878846918441
+          }
+        },
+        "native_1": {
+          "mean_near": {
+            "mean": 4400.130184795246,
+            "chain_se": 336.60585908353715
+          },
+          "near_share_of_inf": {
+            "mean": 0.9292942136557488,
+            "chain_se": 0.01137836224103473
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.9292942136557488,
+            "chain_se": 0.01137836224103473
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.8943724099822099,
+            "chain_se": 0.010991759255747942
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.5084796224599164,
+            "chain_se": 0.04999955920335611
+          },
+          "with_m0_raw": {
+            "mean": 1.167992173398764,
+            "chain_se": 0.05689632365497101
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1975674046927225,
+            "chain_se": 0.06550506983409857
+          }
+        },
+        "native_2": {
+          "mean_near": {
+            "mean": 4580.157197622956,
+            "chain_se": 366.57527088795615
+          },
+          "near_share_of_inf": {
+            "mean": 0.967315375370605,
+            "chain_se": 0.002832998066614045
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.967315375370605,
+            "chain_se": 0.002832998066614045
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.9511723395107987,
+            "chain_se": 0.0021403911767792242
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.7727886235593454,
+            "chain_se": 0.024447565845377602
+          },
+          "with_m0_raw": {
+            "mean": 1.1732677917521013,
+            "chain_se": 0.05767231021659042
+          },
+          "with_m0_calibrated": {
+            "mean": 1.2028430230460598,
+            "chain_se": 0.0660132620923528
+          }
+        },
+        "native_inf": {
+          "mean_near": {
+            "mean": 4734.9161547940585,
+            "chain_se": 385.6407849651647
+          },
+          "near_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "near_share_of_native_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 1.1778029400166377,
+            "chain_se": 0.058045021447964265
+          },
+          "with_m0_calibrated": {
+            "mean": 1.207378171310596,
+            "chain_se": 0.06641357667986857
+          }
+        },
+        "certified_0": {
+          "mean_near": {
+            "mean": 3722.748004048845,
+            "chain_se": 259.86223009666793
+          },
+          "near_share_of_inf": {
+            "mean": 0.8604373392630819,
+            "chain_se": 0.024706052056236938
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.7862331416955709,
+            "chain_se": 0.040074760161360384
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.7813129805988995,
+            "chain_se": 0.024197972993214106
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 1.1481417642360603,
+            "chain_se": 0.0546753087433097
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1777169955300189,
+            "chain_se": 0.06380685590455346
+          }
+        },
+        "certified_1": {
+          "mean_near": {
+            "mean": 4025.4979721523478,
+            "chain_se": 258.1771924178113
+          },
+          "near_share_of_inf": {
+            "mean": 0.9304118249746167,
+            "chain_se": 0.012912895639155254
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.850173021137147,
+            "chain_se": 0.037524103288223906
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.8909591541067721,
+            "chain_se": 0.0149351789463639
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.5013840044468626,
+            "chain_se": 0.060799425966720694
+          },
+          "with_m0_raw": {
+            "mean": 1.1570137288546571,
+            "chain_se": 0.05405091721117134
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1865889601486157,
+            "chain_se": 0.06281467275872568
+          }
+        },
+        "certified_2": {
+          "mean_near": {
+            "mean": 4186.020041973579,
+            "chain_se": 271.414066696449
+          },
+          "near_share_of_inf": {
+            "mean": 0.9675132303073884,
+            "chain_se": 0.00406703127006768
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8840747977628438,
+            "chain_se": 0.031091179234817298
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.9490950172737148,
+            "chain_se": 0.004521425623623013
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.7672244888347997,
+            "chain_se": 0.029203765639383664
+          },
+          "with_m0_raw": {
+            "mean": 1.161717762790248,
+            "chain_se": 0.05462112549583809
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1912929940842063,
+            "chain_se": 0.06315653573707634
+          }
+        },
+        "certified_inf": {
+          "mean_near": {
+            "mean": 4326.57653750496,
+            "chain_se": 283.3407330518831
+          },
+          "near_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.9137599053627045,
+            "chain_se": 0.028454160483524216
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 1.1658367136957755,
+            "chain_se": 0.05495289840768482
+          },
+          "with_m0_calibrated": {
+            "mean": 1.195411944989734,
+            "chain_se": 0.06347198771721493
+          }
+        },
+        "certified_independent_two": {
+          "mean_near": {
+            "mean": 3962.18593004659,
+            "chain_se": 259.75689044103393
+          },
+          "near_share_of_inf": {
+            "mean": 0.9157785366098006,
+            "chain_se": 0.013730515925148925
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8368017089457674,
+            "chain_se": 0.03536243273460972
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.8680295954437224,
+            "chain_se": 0.012970111143935611
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.39653297704777457,
+            "chain_se": 0.0243911888565538
+          },
+          "with_m0_raw": {
+            "mean": 1.155158395224031,
+            "chain_se": 0.05449020758646968
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1847336265179895,
+            "chain_se": 0.06332185641318026
+          }
+        }
+      },
+      "mean_direct_near": {
+        "mean": 1565.4225599631359,
+        "chain_se": 204.03946430111046
+      },
+      "mean_realized_near": {
+        "mean": 5157.9140625,
+        "chain_se": 462.70598460149097
+      },
+      "realized_near_share": {
+        "mean": 0.8111681475948024,
+        "chain_se": 0.05898679950207175
+      },
+      "mean_known_near": {
+        "mean": 32881.5546875,
+        "chain_se": 1419.553004292068
+      },
+      "mean_nontrivial_open_crossings": {
+        "mean": 3094.1953125,
+        "chain_se": 20.0871002758859
+      },
+      "mean_saturated_near": {
+        "cap_mass_0": {
+          "mean": 0,
+          "chain_se": 0.0
+        },
+        "cap_mass_1": {
+          "mean": 0,
+          "chain_se": 0.0
+        },
+        "cap_mass_2": {
+          "mean": 0,
+          "chain_se": 0.0
+        }
+      },
+      "mean_max_cap_loss": {
+        "0": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "1": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "2": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        }
+      },
+      "plane_gain_frames": {
+        "native": 125,
+        "certified": 125
+      },
+      "stage_gain": {
+        "native": {
+          "1": {
+            "mean": 346.33730646496065,
+            "chain_se": 74.3166343819058
+          },
+          "2": {
+            "mean": 526.3643192926708,
+            "chain_se": 112.44935022103483
+          },
+          "inf": {
+            "mean": 681.1232764637732,
+            "chain_se": 130.10605660032505
+          }
+        },
+        "certified": {
+          "1": {
+            "mean": 302.74996810350297,
+            "chain_se": 70.77393054529867
+          },
+          "2": {
+            "mean": 463.27203792473404,
+            "chain_se": 99.52397036920986
+          },
+          "inf": {
+            "mean": 603.8285334561143,
+            "chain_se": 114.92516698041845
+          }
+        }
+      },
+      "chain_means": {
+        "0": {
+          "m0": 39150.1875,
+          "selected": 46247.875,
+          "known_near": 35775.53125,
+          "realized_near": 5426.96875,
+          "near_partition": 424246.78125,
+          "open_crossings": 3110.6875,
+          "outlet_groups": 349.15625,
+          "direct_near": 1525.0367094192425,
+          "native_0": 4657.311684240211,
+          "native_1": 5040.082589275209,
+          "native_2": 5341.70940313396,
+          "native_inf": 5556.649628069231,
+          "certified_0": 3942.5734462312666,
+          "certified_1": 4236.81651732783,
+          "certified_2": 4498.255221423395,
+          "certified_inf": 4695.25289929838,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 4213.2372223636075
+        },
+        "1": {
+          "m0": 37297.375,
+          "selected": 43026.84375,
+          "known_near": 34617.53125,
+          "realized_near": 3791.96875,
+          "near_partition": 392341.40625,
+          "open_crossings": 3034.0625,
+          "outlet_groups": 344,
+          "direct_near": 1137.6073404476201,
+          "native_0": 3138.539869178221,
+          "native_1": 3460.4315217487456,
+          "native_2": 3604.2789121659084,
+          "native_inf": 3725.03769635114,
+          "certified_0": 2959.490277268308,
+          "certified_1": 3254.6175805590046,
+          "certified_2": 3383.5186009326408,
+          "certified_inf": 3496.7245718137574,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 3182.971026577235
+        },
+        "2": {
+          "m0": 33983.09375,
+          "selected": 40041.78125,
+          "known_near": 31585.0625,
+          "realized_near": 5827.5625,
+          "near_partition": 402943.78125,
+          "open_crossings": 3115.09375,
+          "outlet_groups": 317.0625,
+          "direct_near": 2119.9308320496716,
+          "native_0": 4283.707380255167,
+          "native_1": 4444.776213626664,
+          "native_2": 4518.11455403133,
+          "native_inf": 4639.481245553133,
+          "certified_0": 4120.550698123083,
+          "certified_1": 4258.381579044394,
+          "certified_2": 4325.542393436855,
+          "certified_inf": 4429.75625777432,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 4227.427119857155
+        },
+        "3": {
+          "m0": 31396.6875,
+          "selected": 37945.34375,
+          "known_near": 29548.09375,
+          "realized_near": 5585.15625,
+          "near_partition": 440184.0625,
+          "open_crossings": 3116.9375,
+          "outlet_groups": 343,
+          "direct_near": 1479.115357936009,
+          "native_0": 4135.6125796475435,
+          "native_1": 4655.230414530367,
+          "native_2": 4856.525921160627,
+          "native_inf": 5018.496049202732,
+          "certified_0": 3868.3775945727225,
+          "certified_1": 4352.176211678163,
+          "certified_2": 4536.763952101426,
+          "certified_inf": 4684.57242113338,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 4225.108351388361
+        }
+      }
+    },
+    "256": {
+      "levels": {
+        "native_0": {
+          "mean_near": {
+            "mean": 28078.453920231415,
+            "chain_se": 6185.195054001677
+          },
+          "near_share_of_inf": {
+            "mean": 0.8240995920274552,
+            "chain_se": 0.008868966886964251
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8240995920274552,
+            "chain_se": 0.008868966886964251
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.7422649123790112,
+            "chain_se": 0.019260466979539526
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 1.3198876454823663,
+            "chain_se": 0.22990390663205149
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1697052436117992,
+            "chain_se": 0.16502902158719301
+          }
+        },
+        "native_1": {
+          "mean_near": {
+            "mean": 31128.186350645385,
+            "chain_se": 6795.894981097907
+          },
+          "near_share_of_inf": {
+            "mean": 0.9136089096998984,
+            "chain_se": 0.019123858492179086
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.9136089096998984,
+            "chain_se": 0.019123858492179086
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.8734169210588482,
+            "chain_se": 0.03400476819521707
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.5088636160890211,
+            "chain_se": 0.09351063621413637
+          },
+          "with_m0_raw": {
+            "mean": 1.3371309087044814,
+            "chain_se": 0.23341245098146318
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1869485068339143,
+            "chain_se": 0.16840372430309336
+          }
+        },
+        "native_2": {
+          "mean_near": {
+            "mean": 32476.155509946027,
+            "chain_se": 6921.554853872114
+          },
+          "near_share_of_inf": {
+            "mean": 0.953171659037918,
+            "chain_se": 0.010447269134381525
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.953171659037918,
+            "chain_se": 0.010447269134381525
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.9313855681170929,
+            "chain_se": 0.019386980034940438
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.7337792362062568,
+            "chain_se": 0.05369990953011353
+          },
+          "with_m0_raw": {
+            "mean": 1.3447523599496187,
+            "chain_se": 0.23411308761408697
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1945699580790516,
+            "chain_se": 0.16763449910098535
+          }
+        },
+        "native_inf": {
+          "mean_near": {
+            "mean": 34071.67554973862,
+            "chain_se": 7198.1592122700795
+          },
+          "near_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "near_share_of_native_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 1.3537734700469952,
+            "chain_se": 0.2355934876908565
+          },
+          "with_m0_calibrated": {
+            "mean": 1.2035910681764281,
+            "chain_se": 0.16641377542221836
+          }
+        },
+        "certified_0": {
+          "mean_near": {
+            "mean": 25569.467850275716,
+            "chain_se": 5448.800959091081
+          },
+          "near_share_of_inf": {
+            "mean": 0.8407268725052394,
+            "chain_se": 0.008905187334574153
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.7504611216712491,
+            "chain_se": 0.021233271379076987
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.752794528601769,
+            "chain_se": 0.020290031981570648
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 1.3057017756685367,
+            "chain_se": 0.22575078292328993
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1555193737979697,
+            "chain_se": 0.1666081723089031
+          }
+        },
+        "certified_1": {
+          "mean_near": {
+            "mean": 28135.49293490467,
+            "chain_se": 6014.247748272686
+          },
+          "near_share_of_inf": {
+            "mean": 0.9250980552299839,
+            "chain_se": 0.01811191651555586
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.825773680951846,
+            "chain_se": 0.0377085278959392
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.8837457965649277,
+            "chain_se": 0.03677822489096671
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.5297264143163126,
+            "chain_se": 0.10695422233407646
+          },
+          "with_m0_raw": {
+            "mean": 1.3202101454938862,
+            "chain_se": 0.2287389242446985
+          },
+          "with_m0_calibrated": {
+            "mean": 1.170027743623319,
+            "chain_se": 0.17020599150918403
+          }
+        },
+        "certified_2": {
+          "mean_near": {
+            "mean": 29233.32226214184,
+            "chain_se": 6114.446204112888
+          },
+          "near_share_of_inf": {
+            "mean": 0.961194802422268,
+            "chain_se": 0.009650385585919205
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8579948532166068,
+            "chain_se": 0.03269895365916802
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.9397710253399757,
+            "chain_se": 0.020042778144730662
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.7563606730896361,
+            "chain_se": 0.05905592822635513
+          },
+          "with_m0_raw": {
+            "mean": 1.3264172998900305,
+            "chain_se": 0.22941854463626377
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1762348980194635,
+            "chain_se": 0.16966897426777697
+          }
+        },
+        "certified_inf": {
+          "mean_near": {
+            "mean": 30413.525113194675,
+            "chain_se": 6296.926736132424
+          },
+          "near_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8926336795147133,
+            "chain_se": 0.026147008449431505
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "with_m0_raw": {
+            "mean": 1.3330901962442303,
+            "chain_se": 0.23053846208492484
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1829077943736632,
+            "chain_se": 0.16894459016722504
+          }
+        },
+        "certified_independent_two": {
+          "mean_near": {
+            "mean": 27504.30145885847,
+            "chain_se": 5820.945109078042
+          },
+          "near_share_of_inf": {
+            "mean": 0.9043444111293084,
+            "chain_se": 0.009638653454632643
+          },
+          "near_share_of_native_inf": {
+            "mean": 0.8072482792549212,
+            "chain_se": 0.02916763875527867
+          },
+          "excess_over_direct_share_of_inf": {
+            "mean": 0.8515343717386815,
+            "chain_se": 0.024125314725484463
+          },
+          "plane_gain_share_of_inf": {
+            "mean": 0.39942418174818417,
+            "chain_se": 0.04676538280798271
+          },
+          "with_m0_raw": {
+            "mean": 1.3166413731463584,
+            "chain_se": 0.2277852107147829
+          },
+          "with_m0_calibrated": {
+            "mean": 1.1664589712757913,
+            "chain_se": 0.16856867570771705
+          }
+        }
+      },
+      "mean_direct_near": {
+        "mean": 10818.257923029956,
+        "chain_se": 2988.514379049107
+      },
+      "mean_realized_near": {
+        "mean": 36556.0078125,
+        "chain_se": 7313.215034422926
+      },
+      "realized_near_share": {
+        "mean": 0.8643370493496648,
+        "chain_se": 0.01789408420048918
+      },
+      "mean_known_near": {
+        "mean": 191579.65625,
+        "chain_se": 28790.858558117194
+      },
+      "mean_nontrivial_open_crossings": {
+        "mean": 12776.65625,
+        "chain_se": 77.9421913266629
+      },
+      "mean_saturated_near": {
+        "cap_mass_0": {
+          "mean": 0,
+          "chain_se": 0.0
+        },
+        "cap_mass_1": {
+          "mean": 0,
+          "chain_se": 0.0
+        },
+        "cap_mass_2": {
+          "mean": 0,
+          "chain_se": 0.0
+        }
+      },
+      "mean_max_cap_loss": {
+        "0": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "1": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "2": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        }
+      },
+      "plane_gain_frames": {
+        "native": 128,
+        "certified": 128
+      },
+      "stage_gain": {
+        "native": {
+          "1": {
+            "mean": 3049.732430413969,
+            "chain_se": 760.4471220140324
+          },
+          "2": {
+            "mean": 4397.701589714611,
+            "chain_se": 766.1871317501143
+          },
+          "inf": {
+            "mean": 5993.221629507199,
+            "chain_se": 1024.8858453383682
+          }
+        },
+        "certified": {
+          "1": {
+            "mean": 2566.0250846289514,
+            "chain_se": 726.8232379267632
+          },
+          "2": {
+            "mean": 3663.8544118661234,
+            "chain_se": 724.7829727471766
+          },
+          "inf": {
+            "mean": 4844.057262918958,
+            "chain_se": 874.1578597781668
+          }
+        }
+      },
+      "chain_means": {
+        "0": {
+          "m0": 220829.5625,
+          "selected": 264157.875,
+          "known_near": 209699.625,
+          "realized_near": 37972.875,
+          "near_partition": 2385605.40625,
+          "open_crossings": 12709,
+          "outlet_groups": 1016.875,
+          "direct_near": 7936.132556180841,
+          "native_0": 29876.65377317662,
+          "native_1": 34403.989417573925,
+          "native_2": 35148.74014570727,
+          "native_inf": 35789.610917043145,
+          "certified_0": 28837.933242961928,
+          "certified_1": 33103.33727627571,
+          "certified_2": 33768.47399948763,
+          "certified_inf": 34350.96092158231,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 31636.62488330649
+        },
+        "1": {
+          "m0": 289659.3125,
+          "selected": 355556.125,
+          "known_near": 257476.125,
+          "realized_near": 55222.625,
+          "near_partition": 2645696.65625,
+          "open_crossings": 12628.59375,
+          "outlet_groups": 1679.46875,
+          "direct_near": 19316.797562713826,
+          "native_0": 43553.12428908737,
+          "native_1": 47745.17468630016,
+          "native_2": 49471.834146138506,
+          "native_inf": 52110.318836936814,
+          "certified_0": 38615.61033202574,
+          "certified_1": 41894.623359924866,
+          "certified_2": 43342.825209479444,
+          "certified_inf": 45177.37011420618,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 41104.37081460487
+        },
+        "2": {
+          "m0": 185777.4375,
+          "selected": 224696.84375,
+          "known_near": 179125.65625,
+          "realized_near": 33210.3125,
+          "near_partition": 2183653.78125,
+          "open_crossings": 12776.96875,
+          "outlet_groups": 1008.28125,
+          "direct_near": 10341.438897356375,
+          "native_0": 25238.77159373905,
+          "native_1": 27076.428091784317,
+          "native_2": 29179.56806634175,
+          "native_inf": 31202.55161172833,
+          "certified_0": 22011.36318988199,
+          "certified_1": 23500.174982255117,
+          "certified_2": 25163.621869178143,
+          "certified_inf": 26871.15312204001,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 23503.491144598156
+        },
+        "3": {
+          "m0": 125188.40625,
+          "selected": 146218.65625,
+          "known_near": 120017.21875,
+          "realized_near": 19818.21875,
+          "near_partition": 2406159.03125,
+          "open_crossings": 12992.0625,
+          "outlet_groups": 633.96875,
+          "direct_near": 5678.6626758687835,
+          "native_0": 13645.266024922626,
+          "native_1": 15287.153206923136,
+          "native_2": 16104.47968159658,
+          "native_inf": 17184.220833246174,
+          "certified_0": 12812.964636233206,
+          "certified_1": 14043.836121162973,
+          "certified_2": 14658.367970422141,
+          "certified_inf": 15254.616294950203,
+          "cap_mass_0": 0,
+          "cap_mass_1": 0,
+          "cap_mass_2": 0,
+          "certified_independent_two": 13772.718992924367
+        }
+      }
+    }
+  },
+  "aligned_16_64_256_with_m0": {
+    "native_0": {
+      "raw": {
+        "mean": 1.2957010629510568,
+        "chain_se": 0.247420508520102
+      },
+      "calibrated": {
+        "mean": 1.3118880296070212,
+        "chain_se": 0.18479312079539253
+      }
+    },
+    "native_1": {
+      "raw": {
+        "mean": 1.321399715519076,
+        "chain_se": 0.2525390445315289
+      },
+      "calibrated": {
+        "mean": 1.3390134814930659,
+        "chain_se": 0.18964798666958704
+      }
+    },
+    "native_2": {
+      "raw": {
+        "mean": 1.3308384816184298,
+        "chain_se": 0.2538360089439916
+      },
+      "calibrated": {
+        "mean": 1.3493053571169882,
+        "chain_se": 0.18899313049131622
+      }
+    },
+    "native_inf": {
+      "raw": {
+        "mean": 1.342721990698587,
+        "chain_se": 0.25629354110104047
+      },
+      "calibrated": {
+        "mean": 1.3621228327343666,
+        "chain_se": 0.18789521090351885
+      }
+    },
+    "certified_0": {
+      "raw": {
+        "mean": 1.2767158666590965,
+        "chain_se": 0.24245218124967907
+      },
+      "calibrated": {
+        "mean": 1.291500447108133,
+        "chain_se": 0.18586998225373833
+      }
+    },
+    "certified_1": {
+      "raw": {
+        "mean": 1.2990436132219219,
+        "chain_se": 0.24693683995799515
+      },
+      "calibrated": {
+        "mean": 1.3149314684637852,
+        "chain_se": 0.19090579505785502
+      }
+    },
+    "certified_2": {
+      "raw": {
+        "mean": 1.306946387846804,
+        "chain_se": 0.24815005292753411
+      },
+      "calibrated": {
+        "mean": 1.3234992414168656,
+        "chain_se": 0.19050812740502712
+      }
+    },
+    "certified_inf": {
+      "raw": {
+        "mean": 1.3164105176649115,
+        "chain_se": 0.2501916525841487
+      },
+      "calibrated": {
+        "mean": 1.3335712818261716,
+        "chain_se": 0.1899881618118752
+      }
+    },
+    "certified_independent_two": {
+      "raw": {
+        "mean": 1.2929257656217041,
+        "chain_se": 0.24556729767530106
+      },
+      "calibrated": {
+        "mean": 1.3086117103445882,
+        "chain_se": 0.18873375032561646
+      }
+    }
+  }
+}

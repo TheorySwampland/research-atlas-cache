@@ -94,6 +94,25 @@ def old_balls():
         }
 
 
+def verify_original(rows):
+    keys = ("L", "chain", "sample")
+    with gzip.open(HERE / "frontier-stopped-rows.csv.gz", "rt") as stream:
+        old = {tuple(int(r[k]) for k in keys): r for r in csv.DictReader(stream)}
+    for row in rows:
+        identity = tuple(row[k] for k in keys)
+        expected = old.pop(identity)
+        for key, saved in expected.items():
+            current = row[key]
+            if isinstance(current, int):
+                same = current == int(saved)
+            else:
+                same = math.isclose(current, float(saved), rel_tol=1e-13, abs_tol=1e-10)
+            if not same:
+                raise ValueError(f"previous stop row differs at {identity} for {key}")
+    if old:
+        raise ValueError("previous stop rows missing")
+
+
 def read_prefix(directory, size, chain, balls, parse_extra=None):
     filename = f"free-{size}-{chain}"
     with (

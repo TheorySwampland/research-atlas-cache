@@ -1,0 +1,2867 @@
+{
+  "64": {
+    "center": {
+      "weight": 0,
+      "nonzero_frames": 0,
+      "nonzero_pairs": 0,
+      "heaviest_chain": null,
+      "heaviest_frame": null,
+      "connection_probability": {
+        "mean": 0.0,
+        "chain_se": 0.0
+      },
+      "shares": {
+        "root": {
+          "mean": null,
+          "chain_se": null
+        },
+        "seeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "unseeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "other_seeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "known_root_product": {
+          "mean": null,
+          "chain_se": null
+        },
+        "heaviest_cluster": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_0": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": null,
+          "chain_se": null
+        },
+        "1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "1": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "2": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "3": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        }
+      }
+    },
+    "full": {
+      "weight": 24442,
+      "nonzero_frames": 1,
+      "nonzero_pairs": 1,
+      "heaviest_chain": {
+        "chain": 1,
+        "weight": 24442,
+        "share": 1.0
+      },
+      "heaviest_frame": {
+        "chain": 1,
+        "sample": 23,
+        "weight": 24442,
+        "share": 1.0
+      },
+      "connection_probability": {
+        "mean": 2.8454232960939407e-06,
+        "chain_se": 2.8454232960939407e-06
+      },
+      "shares": {
+        "root": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "seeded": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "unseeded": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "other_seeded": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "known_root_product": {
+          "mean": 0.963996399639964,
+          "chain_se": null
+        },
+        "heaviest_cluster": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "distance_0": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "distance_1": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": 0.0,
+          "chain_se": null
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "1": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "2": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "3": {
+          "mean": 1.0,
+          "chain_se": null
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "1": {
+          "total": 24442,
+          "root": 24442,
+          "seeded": 24442,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 23562,
+          "heaviest_cluster": 24442,
+          "distance_0": 24442,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "2": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "3": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        }
+      }
+    },
+    "distant": {
+      "weight": 7977922,
+      "nonzero_frames": 46,
+      "nonzero_pairs": 270,
+      "heaviest_chain": {
+        "chain": 1,
+        "weight": 6108384,
+        "share": 0.7656610330359209
+      },
+      "heaviest_frame": {
+        "chain": 1,
+        "sample": 23,
+        "weight": 4435540,
+        "share": 0.5559768571314686
+      },
+      "connection_probability": {
+        "mean": 3.316972704072084e-05,
+        "chain_se": 2.3053867947800086e-05
+      },
+      "shares": {
+        "root": {
+          "mean": 0.940796738799903,
+          "chain_se": 0.032996824715922975
+        },
+        "seeded": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "unseeded": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "other_seeded": {
+          "mean": 0.05920326120009697,
+          "chain_se": 0.032996824715922995
+        },
+        "known_root_product": {
+          "mean": 0.8534524403723175,
+          "chain_se": 0.04090755796031244
+        },
+        "heaviest_cluster": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "distance_0": {
+          "mean": 0.940796738799903,
+          "chain_se": 0.032996824715922975
+        },
+        "distance_1": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "distance_2": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "distance_3": {
+          "mean": 0.0006167019431877123,
+          "chain_se": 0.0016990415969277723
+        },
+        "distance_over_3": {
+          "mean": 0.058586559256909254,
+          "chain_se": 0.034488178704174505
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": 0.940796738799903,
+          "chain_se": 0.032996824715922975
+        },
+        "1": {
+          "mean": 0.940796738799903,
+          "chain_se": 0.032996824715922975
+        },
+        "2": {
+          "mean": 0.940796738799903,
+          "chain_se": 0.032996824715922975
+        },
+        "3": {
+          "mean": 0.9414134407430907,
+          "chain_se": 0.034488178704174505
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "distance_2": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "distance_3": {
+          "mean": 0.010416688720970362,
+          "chain_se": 0.09444712747698164
+        },
+        "distance_over_3": {
+          "mean": 0.9895833112790297,
+          "chain_se": 0.09444712747698168
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 726360,
+          "root": 726360,
+          "seeded": 726360,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 655593,
+          "heaviest_cluster": 726360,
+          "distance_0": 726360,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "1": {
+          "total": 6108384,
+          "root": 5673185,
+          "seeded": 6108384,
+          "unseeded": 0,
+          "other_seeded": 435199,
+          "known_root_product": 5304572,
+          "heaviest_cluster": 6108384,
+          "distance_0": 5673185,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 435199
+        },
+        "2": {
+          "total": 82892,
+          "root": 53711,
+          "seeded": 82892,
+          "unseeded": 0,
+          "other_seeded": 29181,
+          "known_root_product": 11131,
+          "heaviest_cluster": 82892,
+          "distance_0": 53711,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 4920,
+          "distance_over_3": 24261
+        },
+        "3": {
+          "total": 1060286,
+          "root": 1052347,
+          "seeded": 1060286,
+          "unseeded": 0,
+          "other_seeded": 7939,
+          "known_root_product": 837481,
+          "heaviest_cluster": 1060286,
+          "distance_0": 1052347,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 7939
+        }
+      }
+    },
+    "by_leaf_distance": {
+      "7": {
+        "weight": 7245468,
+        "nonzero_frames": 46,
+        "nonzero_pairs": 239,
+        "heaviest_chain": {
+          "chain": 1,
+          "weight": 5447454,
+          "share": 0.751842945134807
+        },
+        "heaviest_frame": {
+          "chain": 1,
+          "sample": 23,
+          "weight": 3909874,
+          "share": 0.5396302902724848
+        },
+        "connection_probability": {
+          "mean": 4.016588042889323e-05,
+          "chain_se": 2.7215044813010974e-05
+        },
+        "shares": {
+          "root": {
+            "mean": 0.9363556639819539,
+            "chain_se": 0.03630406001424347
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "other_seeded": {
+            "mean": 0.06364433601804603,
+            "chain_se": 0.036304060014243515
+          },
+          "known_root_product": {
+            "mean": 0.8485320754987807,
+            "chain_se": 0.039689763231452325
+          },
+          "heaviest_cluster": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "distance_0": {
+            "mean": 0.9363556639819539,
+            "chain_se": 0.03630406001424347
+          },
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_2": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_3": {
+            "mean": 0.0006790451631281789,
+            "chain_se": 0.001753893844948859
+          },
+          "distance_over_3": {
+            "mean": 0.06296529085491787,
+            "chain_se": 0.03781910363834634
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 0.9363556639819539,
+            "chain_se": 0.03630406001424347
+          },
+          "1": {
+            "mean": 0.9363556639819539,
+            "chain_se": 0.03630406001424347
+          },
+          "2": {
+            "mean": 0.9363556639819539,
+            "chain_se": 0.03630406001424347
+          },
+          "3": {
+            "mean": 0.9370347091450821,
+            "chain_se": 0.03781910363834636
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_2": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_3": {
+            "mean": 0.010669373044219346,
+            "chain_se": 0.0943334774622425
+          },
+          "distance_over_3": {
+            "mean": 0.9893306269557807,
+            "chain_se": 0.09433347746224255
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 703824,
+            "root": 703824,
+            "seeded": 703824,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 634298,
+            "heaviest_cluster": 703824,
+            "distance_0": 703824,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "1": {
+            "total": 5447454,
+            "root": 5023441,
+            "seeded": 5447454,
+            "unseeded": 0,
+            "other_seeded": 424013,
+            "known_root_product": 4706566,
+            "heaviest_cluster": 5447454,
+            "distance_0": 5023441,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 424013
+          },
+          "2": {
+            "total": 82736,
+            "root": 53555,
+            "seeded": 82736,
+            "unseeded": 0,
+            "other_seeded": 29181,
+            "known_root_product": 11131,
+            "heaviest_cluster": 82736,
+            "distance_0": 53555,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 4920,
+            "distance_over_3": 24261
+          },
+          "3": {
+            "total": 1011454,
+            "root": 1003515,
+            "seeded": 1011454,
+            "unseeded": 0,
+            "other_seeded": 7939,
+            "known_root_product": 796017,
+            "heaviest_cluster": 1011454,
+            "distance_0": 1003515,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 7939
+          }
+        }
+      },
+      "8": {
+        "weight": 708012,
+        "nonzero_frames": 16,
+        "nonzero_pairs": 30,
+        "heaviest_chain": {
+          "chain": 1,
+          "weight": 636488,
+          "share": 0.8989791133483613
+        },
+        "heaviest_frame": {
+          "chain": 1,
+          "sample": 23,
+          "weight": 501224,
+          "share": 0.7079315039858082
+        },
+        "connection_probability": {
+          "mean": 1.3737240806221962e-05,
+          "chain_se": 1.1911949912687422e-05
+        },
+        "shares": {
+          "root": {
+            "mean": 0.9842008327542471,
+            "chain_se": 0.012293580097572275
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "other_seeded": {
+            "mean": 0.015799167245752897,
+            "chain_se": 0.012293580097572294
+          },
+          "known_root_product": {
+            "mean": 0.8999889832375723,
+            "chain_se": 0.01782846241438983
+          },
+          "heaviest_cluster": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "distance_0": {
+            "mean": 0.9842008327542471,
+            "chain_se": 0.012293580097572275
+          },
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_2": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_over_3": {
+            "mean": 0.015799167245752897,
+            "chain_se": 0.012293580097572294
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 0.9842008327542471,
+            "chain_se": 0.012293580097572275
+          },
+          "1": {
+            "mean": 0.9842008327542471,
+            "chain_se": 0.012293580097572275
+          },
+          "2": {
+            "mean": 0.9842008327542471,
+            "chain_se": 0.012293580097572275
+          },
+          "3": {
+            "mean": 0.9842008327542471,
+            "chain_se": 0.012293580097572275
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_2": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_over_3": {
+            "mean": 1.0,
+            "chain_se": null
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 22536,
+            "root": 22536,
+            "seeded": 22536,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 21295,
+            "heaviest_cluster": 22536,
+            "distance_0": 22536,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "1": {
+            "total": 636488,
+            "root": 625302,
+            "seeded": 636488,
+            "unseeded": 0,
+            "other_seeded": 11186,
+            "known_root_product": 574444,
+            "heaviest_cluster": 636488,
+            "distance_0": 625302,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 11186
+          },
+          "2": {
+            "total": 156,
+            "root": 156,
+            "seeded": 156,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 0,
+            "heaviest_cluster": 156,
+            "distance_0": 156,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "3": {
+            "total": 48832,
+            "root": 48832,
+            "seeded": 48832,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 41464,
+            "heaviest_cluster": 48832,
+            "distance_0": 48832,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          }
+        }
+      },
+      "9": {
+        "weight": 24442,
+        "nonzero_frames": 1,
+        "nonzero_pairs": 1,
+        "heaviest_chain": {
+          "chain": 1,
+          "weight": 24442,
+          "share": 1.0
+        },
+        "heaviest_frame": {
+          "chain": 1,
+          "sample": 23,
+          "weight": 24442,
+          "share": 1.0
+        },
+        "connection_probability": {
+          "mean": 2.8454232960939407e-06,
+          "chain_se": 2.8454232960939407e-06
+        },
+        "shares": {
+          "root": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "other_seeded": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "known_root_product": {
+            "mean": 0.963996399639964,
+            "chain_se": null
+          },
+          "heaviest_cluster": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "distance_0": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_2": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_over_3": {
+            "mean": 0.0,
+            "chain_se": null
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "1": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "2": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "3": {
+            "mean": 1.0,
+            "chain_se": null
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_2": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_3": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_over_3": {
+            "mean": null,
+            "chain_se": null
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 0,
+            "root": 0,
+            "seeded": 0,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 0,
+            "heaviest_cluster": 0,
+            "distance_0": 0,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "1": {
+            "total": 24442,
+            "root": 24442,
+            "seeded": 24442,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 23562,
+            "heaviest_cluster": 24442,
+            "distance_0": 24442,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "2": {
+            "total": 0,
+            "root": 0,
+            "seeded": 0,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 0,
+            "heaviest_cluster": 0,
+            "distance_0": 0,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "3": {
+            "total": 0,
+            "root": 0,
+            "seeded": 0,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 0,
+            "heaviest_cluster": 0,
+            "distance_0": 0,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          }
+        }
+      }
+    }
+  },
+  "128": {
+    "center": {
+      "weight": 0,
+      "nonzero_frames": 0,
+      "nonzero_pairs": 0,
+      "heaviest_chain": null,
+      "heaviest_frame": null,
+      "connection_probability": {
+        "mean": 0.0,
+        "chain_se": 0.0
+      },
+      "shares": {
+        "root": {
+          "mean": null,
+          "chain_se": null
+        },
+        "seeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "unseeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "other_seeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "known_root_product": {
+          "mean": null,
+          "chain_se": null
+        },
+        "heaviest_cluster": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_0": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": null,
+          "chain_se": null
+        },
+        "1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "1": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "2": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "3": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        }
+      }
+    },
+    "full": {
+      "weight": 3495705,
+      "nonzero_frames": 8,
+      "nonzero_pairs": 10,
+      "heaviest_chain": {
+        "chain": 1,
+        "weight": 2124624,
+        "share": 0.607781263007033
+      },
+      "heaviest_frame": {
+        "chain": 1,
+        "sample": 5,
+        "weight": 1600449,
+        "share": 0.4578329693152025
+      },
+      "connection_probability": {
+        "mean": 6.358650352922268e-06,
+        "chain_se": 3.503346875073336e-06
+      },
+      "shares": {
+        "root": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "seeded": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "unseeded": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "other_seeded": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "known_root_product": {
+          "mean": 0.7885362180161083,
+          "chain_se": 0.1729612463913523
+        },
+        "heaviest_cluster": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "distance_0": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "distance_1": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "distance_2": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "distance_3": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "distance_over_3": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "1": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "2": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "3": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 231290,
+          "root": 231290,
+          "seeded": 231290,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 218918,
+          "heaviest_cluster": 231290,
+          "distance_0": 231290,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "1": {
+          "total": 2124624,
+          "root": 2124624,
+          "seeded": 2124624,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 1427856,
+          "heaviest_cluster": 2124624,
+          "distance_0": 2124624,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "2": {
+          "total": 1126658,
+          "root": 1126658,
+          "seeded": 1126658,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 1109716,
+          "heaviest_cluster": 1126658,
+          "distance_0": 1126658,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "3": {
+          "total": 13133,
+          "root": 13133,
+          "seeded": 13133,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 13133,
+          "distance_0": 13133,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        }
+      }
+    },
+    "distant": {
+      "weight": 1126309656,
+      "nonzero_frames": 64,
+      "nonzero_pairs": 693,
+      "heaviest_chain": {
+        "chain": 0,
+        "weight": 385371488,
+        "share": 0.3421541189379628
+      },
+      "heaviest_frame": {
+        "chain": 0,
+        "sample": 5,
+        "weight": 198001372,
+        "share": 0.17579656797331053
+      },
+      "connection_probability": {
+        "mean": 7.316947604912067e-05,
+        "chain_se": 1.5880201366632706e-05
+      },
+      "shares": {
+        "root": {
+          "mean": 0.9491583263137717,
+          "chain_se": 0.03589711296279596
+        },
+        "seeded": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "unseeded": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "other_seeded": {
+          "mean": 0.05084167368622826,
+          "chain_se": 0.03589711296279597
+        },
+        "known_root_product": {
+          "mean": 0.665507133856979,
+          "chain_se": 0.11611875461296159
+        },
+        "heaviest_cluster": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "distance_0": {
+          "mean": 0.9491583263137717,
+          "chain_se": 0.03589711296279596
+        },
+        "distance_1": {
+          "mean": 2.5120977920480512e-05,
+          "chain_se": 2.5093545441218357e-05
+        },
+        "distance_2": {
+          "mean": 0.03674205115755485,
+          "chain_se": 0.025733747444538265
+        },
+        "distance_3": {
+          "mean": 1.6346303968826135e-05,
+          "chain_se": 1.6888101446715454e-05
+        },
+        "distance_over_3": {
+          "mean": 0.014058155246784105,
+          "chain_se": 0.011236005104362262
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": 0.9491583263137717,
+          "chain_se": 0.03589711296279596
+        },
+        "1": {
+          "mean": 0.9491834472916922,
+          "chain_se": 0.03589264738829014
+        },
+        "2": {
+          "mean": 0.985925498449247,
+          "chain_se": 0.01124024832416388
+        },
+        "3": {
+          "mean": 0.9859418447532159,
+          "chain_se": 0.011236005104362222
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": 0.0004941021036308874,
+          "chain_se": 0.0009002341436060748
+        },
+        "distance_2": {
+          "mean": 0.7226758777515885,
+          "chain_se": 0.08864314359126492
+        },
+        "distance_3": {
+          "mean": 0.00032151388386047455,
+          "chain_se": 0.0005558440779641502
+        },
+        "distance_over_3": {
+          "mean": 0.27650850626092016,
+          "chain_se": 0.08955592067137498
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 385371488,
+          "root": 368205115,
+          "seeded": 385371488,
+          "unseeded": 0,
+          "other_seeded": 17166373,
+          "known_root_product": 263018507,
+          "heaviest_cluster": 385371488,
+          "distance_0": 368205115,
+          "distance_1": 28294,
+          "distance_2": 15427765,
+          "distance_3": 0,
+          "distance_over_3": 1710314
+        },
+        "1": {
+          "total": 250093037,
+          "root": 247594605,
+          "seeded": 250093037,
+          "unseeded": 0,
+          "other_seeded": 2498432,
+          "known_root_product": 112136616,
+          "heaviest_cluster": 250093037,
+          "distance_0": 247594605,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 17776,
+          "distance_over_3": 2480656
+        },
+        "2": {
+          "total": 368785355,
+          "root": 368780508,
+          "seeded": 368785355,
+          "unseeded": 0,
+          "other_seeded": 4847,
+          "known_root_product": 331009879,
+          "heaviest_cluster": 368785355,
+          "distance_0": 368780508,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 4847
+        },
+        "3": {
+          "total": 122059776,
+          "root": 84465960,
+          "seeded": 122059776,
+          "unseeded": 0,
+          "other_seeded": 37593816,
+          "known_root_product": 43402109,
+          "heaviest_cluster": 122059776,
+          "distance_0": 84465960,
+          "distance_1": 0,
+          "distance_2": 25955162,
+          "distance_3": 635,
+          "distance_over_3": 11638019
+        }
+      }
+    },
+    "by_leaf_distance": {
+      "7": {
+        "weight": 996688321,
+        "nonzero_frames": 64,
+        "nonzero_pairs": 583,
+        "heaviest_chain": {
+          "chain": 0,
+          "weight": 350745858,
+          "share": 0.3519112751798764
+        },
+        "heaviest_frame": {
+          "chain": 0,
+          "sample": 5,
+          "weight": 171254543,
+          "share": 0.17182356750019548
+        },
+        "connection_probability": {
+          "mean": 8.633169021604339e-05,
+          "chain_se": 1.9167822373417504e-05
+        },
+        "shares": {
+          "root": {
+            "mean": 0.9435847608371846,
+            "chain_se": 0.04013428818654758
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "other_seeded": {
+            "mean": 0.056415239162815475,
+            "chain_se": 0.04013428818654763
+          },
+          "known_root_product": {
+            "mean": 0.6562269339564178,
+            "chain_se": 0.11851042976032695
+          },
+          "heaviest_cluster": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "distance_0": {
+            "mean": 0.9435847608371846,
+            "chain_se": 0.04013428818654758
+          },
+          "distance_1": {
+            "mean": 2.8388011983136302e-05,
+            "chain_se": 2.821922908956825e-05
+          },
+          "distance_2": {
+            "mean": 0.04048259034430885,
+            "chain_se": 0.028449802595601797
+          },
+          "distance_3": {
+            "mean": 1.84721739104235e-05,
+            "chain_se": 1.9234538133458888e-05
+          },
+          "distance_over_3": {
+            "mean": 0.015885788632613064,
+            "chain_se": 0.012760315762796485
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 0.9435847608371846,
+            "chain_se": 0.04013428818654758
+          },
+          "1": {
+            "mean": 0.9436131488491677,
+            "chain_se": 0.04013080778689741
+          },
+          "2": {
+            "mean": 0.9840957391934765,
+            "chain_se": 0.01276558246914508
+          },
+          "3": {
+            "mean": 0.984114211367387,
+            "chain_se": 0.012760315762796494
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": 0.0005031975828589142,
+            "chain_se": 0.0009536682810116551
+          },
+          "distance_2": {
+            "mean": 0.7175825352344126,
+            "chain_se": 0.08203978903703404
+          },
+          "distance_3": {
+            "mean": 0.00032743234247598323,
+            "chain_se": 0.000587670988635099
+          },
+          "distance_over_3": {
+            "mean": 0.2815868348402525,
+            "chain_se": 0.08297867374158728
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 350745858,
+            "root": 334613887,
+            "seeded": 350745858,
+            "unseeded": 0,
+            "other_seeded": 16131971,
+            "known_root_product": 238694268,
+            "heaviest_cluster": 350745858,
+            "distance_0": 334613887,
+            "distance_1": 28294,
+            "distance_2": 14393363,
+            "distance_3": 0,
+            "distance_over_3": 1710314
+          },
+          "1": {
+            "total": 209264237,
+            "root": 206766461,
+            "seeded": 209264237,
+            "unseeded": 0,
+            "other_seeded": 2497776,
+            "known_root_product": 89720249,
+            "heaviest_cluster": 209264237,
+            "distance_0": 206766461,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 17776,
+            "distance_over_3": 2480000
+          },
+          "2": {
+            "total": 325380589,
+            "root": 325375742,
+            "seeded": 325380589,
+            "unseeded": 0,
+            "other_seeded": 4847,
+            "known_root_product": 290656603,
+            "heaviest_cluster": 325380589,
+            "distance_0": 325375742,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 4847
+          },
+          "3": {
+            "total": 111297637,
+            "root": 73703821,
+            "seeded": 111297637,
+            "unseeded": 0,
+            "other_seeded": 37593816,
+            "known_root_product": 34982601,
+            "heaviest_cluster": 111297637,
+            "distance_0": 73703821,
+            "distance_1": 0,
+            "distance_2": 25955162,
+            "distance_3": 635,
+            "distance_over_3": 11638019
+          }
+        }
+      },
+      "8": {
+        "weight": 126125630,
+        "nonzero_frames": 30,
+        "nonzero_pairs": 100,
+        "heaviest_chain": {
+          "chain": 2,
+          "weight": 42278108,
+          "share": 0.33520631770085113
+        },
+        "heaviest_frame": {
+          "chain": 0,
+          "sample": 5,
+          "weight": 26526639,
+          "share": 0.21031917937694344
+        },
+        "connection_probability": {
+          "mean": 3.823686408092423e-05,
+          "chain_se": 8.62499097728574e-06
+        },
+        "shares": {
+          "root": {
+            "mean": 0.9917934364331817,
+            "chain_se": 0.00857570699184965
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "other_seeded": {
+            "mean": 0.008206563566818259,
+            "chain_se": 0.008575706991849612
+          },
+          "known_root_product": {
+            "mean": 0.7354326000195203,
+            "chain_se": 0.11274329285229356
+          },
+          "heaviest_cluster": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "distance_0": {
+            "mean": 0.9917934364331817,
+            "chain_se": 0.00857570699184965
+          },
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_2": {
+            "mean": 0.008201362403501968,
+            "chain_se": 0.008577773608634383
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_over_3": {
+            "mean": 5.201163316290274e-06,
+            "chain_se": 5.335916876064595e-06
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 0.9917934364331817,
+            "chain_se": 0.00857570699184965
+          },
+          "1": {
+            "mean": 0.9917934364331817,
+            "chain_se": 0.00857570699184965
+          },
+          "2": {
+            "mean": 0.9999947988366837,
+            "chain_se": 5.33591687604073e-06
+          },
+          "3": {
+            "mean": 0.9999947988366837,
+            "chain_se": 5.33591687604073e-06
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_2": {
+            "mean": 0.9993662190911041,
+            "chain_se": 0.7496832434948832
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_over_3": {
+            "mean": 0.0006337809088959266,
+            "chain_se": 0.7496832434948832
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 34394340,
+            "root": 33359938,
+            "seeded": 34394340,
+            "unseeded": 0,
+            "other_seeded": 1034402,
+            "known_root_product": 24105321,
+            "heaviest_cluster": 34394340,
+            "distance_0": 33359938,
+            "distance_1": 0,
+            "distance_2": 1034402,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "1": {
+            "total": 38704176,
+            "root": 38703520,
+            "seeded": 38704176,
+            "unseeded": 0,
+            "other_seeded": 656,
+            "known_root_product": 20988511,
+            "heaviest_cluster": 38704176,
+            "distance_0": 38703520,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 656
+          },
+          "2": {
+            "total": 42278108,
+            "root": 42278108,
+            "seeded": 42278108,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 39243560,
+            "heaviest_cluster": 42278108,
+            "distance_0": 42278108,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "3": {
+            "total": 10749006,
+            "root": 10749006,
+            "seeded": 10749006,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 8419508,
+            "heaviest_cluster": 10749006,
+            "distance_0": 10749006,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          }
+        }
+      },
+      "9": {
+        "weight": 3495705,
+        "nonzero_frames": 8,
+        "nonzero_pairs": 10,
+        "heaviest_chain": {
+          "chain": 1,
+          "weight": 2124624,
+          "share": 0.607781263007033
+        },
+        "heaviest_frame": {
+          "chain": 1,
+          "sample": 5,
+          "weight": 1600449,
+          "share": 0.4578329693152025
+        },
+        "connection_probability": {
+          "mean": 6.358650352922268e-06,
+          "chain_se": 3.503346875073336e-06
+        },
+        "shares": {
+          "root": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "other_seeded": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "known_root_product": {
+            "mean": 0.7885362180161083,
+            "chain_se": 0.1729612463913523
+          },
+          "heaviest_cluster": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "distance_0": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_2": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_over_3": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "1": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "2": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "3": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_2": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_3": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_over_3": {
+            "mean": null,
+            "chain_se": null
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 231290,
+            "root": 231290,
+            "seeded": 231290,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 218918,
+            "heaviest_cluster": 231290,
+            "distance_0": 231290,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "1": {
+            "total": 2124624,
+            "root": 2124624,
+            "seeded": 2124624,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 1427856,
+            "heaviest_cluster": 2124624,
+            "distance_0": 2124624,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "2": {
+            "total": 1126658,
+            "root": 1126658,
+            "seeded": 1126658,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 1109716,
+            "heaviest_cluster": 1126658,
+            "distance_0": 1126658,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "3": {
+            "total": 13133,
+            "root": 13133,
+            "seeded": 13133,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 0,
+            "heaviest_cluster": 13133,
+            "distance_0": 13133,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          }
+        }
+      }
+    }
+  },
+  "256": {
+    "center": {
+      "weight": 0,
+      "nonzero_frames": 0,
+      "nonzero_pairs": 0,
+      "heaviest_chain": null,
+      "heaviest_frame": null,
+      "connection_probability": {
+        "mean": 0.0,
+        "chain_se": 0.0
+      },
+      "shares": {
+        "root": {
+          "mean": null,
+          "chain_se": null
+        },
+        "seeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "unseeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "other_seeded": {
+          "mean": null,
+          "chain_se": null
+        },
+        "known_root_product": {
+          "mean": null,
+          "chain_se": null
+        },
+        "heaviest_cluster": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_0": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": null,
+          "chain_se": null
+        },
+        "1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "1": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "2": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "3": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        }
+      }
+    },
+    "full": {
+      "weight": 36923695,
+      "nonzero_frames": 4,
+      "nonzero_pairs": 4,
+      "heaviest_chain": {
+        "chain": 1,
+        "weight": 36923695,
+        "share": 1.0
+      },
+      "heaviest_frame": {
+        "chain": 1,
+        "sample": 20,
+        "weight": 32093487,
+        "share": 0.8691840564710547
+      },
+      "connection_probability": {
+        "mean": 1.0494345303868613e-06,
+        "chain_se": 1.0494345303868613e-06
+      },
+      "shares": {
+        "root": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "seeded": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "unseeded": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "other_seeded": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "known_root_product": {
+          "mean": 0.11974530176354235,
+          "chain_se": null
+        },
+        "heaviest_cluster": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "distance_0": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "distance_1": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": 0.0,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": 0.0,
+          "chain_se": null
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "1": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "2": {
+          "mean": 1.0,
+          "chain_se": null
+        },
+        "3": {
+          "mean": 1.0,
+          "chain_se": null
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_2": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_3": {
+          "mean": null,
+          "chain_se": null
+        },
+        "distance_over_3": {
+          "mean": null,
+          "chain_se": null
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "1": {
+          "total": 36923695,
+          "root": 36923695,
+          "seeded": 36923695,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 4421439,
+          "heaviest_cluster": 36923695,
+          "distance_0": 36923695,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "2": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        },
+        "3": {
+          "total": 0,
+          "root": 0,
+          "seeded": 0,
+          "unseeded": 0,
+          "other_seeded": 0,
+          "known_root_product": 0,
+          "heaviest_cluster": 0,
+          "distance_0": 0,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 0
+        }
+      }
+    },
+    "distant": {
+      "weight": 23843119428,
+      "nonzero_frames": 74,
+      "nonzero_pairs": 629,
+      "heaviest_chain": {
+        "chain": 1,
+        "weight": 16112155207,
+        "share": 0.6757570147502933
+      },
+      "heaviest_frame": {
+        "chain": 1,
+        "sample": 3,
+        "weight": 4575665974,
+        "share": 0.19190718680151383
+      },
+      "connection_probability": {
+        "mean": 2.4202221867751306e-05,
+        "chain_se": 1.4065656511578696e-05
+      },
+      "shares": {
+        "root": {
+          "mean": 0.8735763647830351,
+          "chain_se": 0.1954818349834857
+        },
+        "seeded": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "unseeded": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "other_seeded": {
+          "mean": 0.12642363521696487,
+          "chain_se": 0.1954818349834857
+        },
+        "known_root_product": {
+          "mean": 0.4726318078483602,
+          "chain_se": 0.2538926209110638
+        },
+        "heaviest_cluster": {
+          "mean": 0.9999668264044733,
+          "chain_se": 6.406099622959957e-05
+        },
+        "distance_0": {
+          "mean": 0.8735763647830351,
+          "chain_se": 0.1954818349834857
+        },
+        "distance_1": {
+          "mean": 0.09960050286923387,
+          "chain_se": 0.19233597543768863
+        },
+        "distance_2": {
+          "mean": 0.002491193494180404,
+          "chain_se": 0.0021241682046951376
+        },
+        "distance_3": {
+          "mean": 0.00023865149093359647,
+          "chain_se": 0.000395565131880283
+        },
+        "distance_over_3": {
+          "mean": 0.02409328736261699,
+          "chain_se": 0.01106777386030509
+        }
+      },
+      "distance_at_most": {
+        "0": {
+          "mean": 0.8735763647830351,
+          "chain_se": 0.1954818349834857
+        },
+        "1": {
+          "mean": 0.973176867652269,
+          "chain_se": 0.01007580163777693
+        },
+        "2": {
+          "mean": 0.9756680611464494,
+          "chain_se": 0.0114396896818017
+        },
+        "3": {
+          "mean": 0.975906712637383,
+          "chain_se": 0.011067773860305054
+        }
+      },
+      "nonroot_distance_shares": {
+        "distance_1": {
+          "mean": 0.7878313473449973,
+          "chain_se": 0.6404333125368242
+        },
+        "distance_2": {
+          "mean": 0.01970512467787439,
+          "chain_se": 0.061658724615347146
+        },
+        "distance_3": {
+          "mean": 0.001887712614211964,
+          "chain_se": 0.005833811479215017
+        },
+        "distance_over_3": {
+          "mean": 0.19057581536291637,
+          "chain_se": 0.5740785636002633
+        }
+      },
+      "chain_weights": {
+        "0": {
+          "total": 4138298310,
+          "root": 1758437991,
+          "seeded": 4138298310,
+          "unseeded": 0,
+          "other_seeded": 2379860319,
+          "known_root_product": 845106931,
+          "heaviest_cluster": 4137507348,
+          "distance_0": 1758437991,
+          "distance_1": 2374744815,
+          "distance_2": 0,
+          "distance_3": 6403,
+          "distance_over_3": 5109101
+        },
+        "1": {
+          "total": 16112155207,
+          "root": 15737579763,
+          "seeded": 16112155207,
+          "unseeded": 0,
+          "other_seeded": 374575444,
+          "known_root_product": 9910928614,
+          "heaviest_cluster": 16112155207,
+          "distance_0": 15737579763,
+          "distance_1": 0,
+          "distance_2": 59397824,
+          "distance_3": 568846,
+          "distance_over_3": 314608774
+        },
+        "2": {
+          "total": 3011719641,
+          "root": 2773386731,
+          "seeded": 3011719641,
+          "unseeded": 0,
+          "other_seeded": 238332910,
+          "known_root_product": 275751007,
+          "heaviest_cluster": 3011719641,
+          "distance_0": 2773386731,
+          "distance_1": 41870,
+          "distance_2": 0,
+          "distance_3": 5114947,
+          "distance_over_3": 233176093
+        },
+        "3": {
+          "total": 580946270,
+          "root": 559381110,
+          "seeded": 580946270,
+          "unseeded": 0,
+          "other_seeded": 21565160,
+          "known_root_product": 237230088,
+          "heaviest_cluster": 580946270,
+          "distance_0": 559381110,
+          "distance_1": 0,
+          "distance_2": 0,
+          "distance_3": 0,
+          "distance_over_3": 21565160
+        }
+      }
+    },
+    "by_leaf_distance": {
+      "7": {
+        "weight": 21139047522,
+        "nonzero_frames": 74,
+        "nonzero_pairs": 549,
+        "heaviest_chain": {
+          "chain": 1,
+          "weight": 14262767317,
+          "share": 0.6747119188864275
+        },
+        "heaviest_frame": {
+          "chain": 1,
+          "sample": 3,
+          "weight": 4232970163,
+          "share": 0.2002441291924165
+        },
+        "connection_probability": {
+          "mean": 2.860989839551361e-05,
+          "chain_se": 1.6561700379162238e-05
+        },
+        "shares": {
+          "root": {
+            "mean": 0.879785622159405,
+            "chain_se": 0.1798860214004705
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "other_seeded": {
+            "mean": 0.12021437784059494,
+            "chain_se": 0.17988602140047052
+          },
+          "known_root_product": {
+            "mean": 0.4810292990929395,
+            "chain_se": 0.24896551169853362
+          },
+          "heaviest_cluster": {
+            "mean": 0.9999625828931423,
+            "chain_se": 7.198028862376169e-05
+          },
+          "distance_0": {
+            "mean": 0.879785622159405,
+            "chain_se": 0.1798860214004705
+          },
+          "distance_1": {
+            "mean": 0.09161323484345776,
+            "chain_se": 0.17623775410714218
+          },
+          "distance_2": {
+            "mean": 0.002802050846347494,
+            "chain_se": 0.002387663696271474
+          },
+          "distance_3": {
+            "mean": 0.0002691793939191467,
+            "chain_se": 0.00044446571328368635
+          },
+          "distance_over_3": {
+            "mean": 0.025529912756870523,
+            "chain_se": 0.011972897441724537
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 0.879785622159405,
+            "chain_se": 0.1798860214004705
+          },
+          "1": {
+            "mean": 0.9713988570028629,
+            "chain_se": 0.010798125958058215
+          },
+          "2": {
+            "mean": 0.9742009078492103,
+            "chain_se": 0.01239466860547162
+          },
+          "3": {
+            "mean": 0.9744700872431294,
+            "chain_se": 0.01197289744172451
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": 0.762082177598902,
+            "chain_se": 0.6264247545170952
+          },
+          "distance_2": {
+            "mean": 0.02330878299817874,
+            "chain_se": 0.06422811917043945
+          },
+          "distance_3": {
+            "mean": 0.002239161394455498,
+            "chain_se": 0.00607463713318539
+          },
+          "distance_over_3": {
+            "mean": 0.21236987800846382,
+            "chain_se": 0.5577256673663809
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 3573019843,
+            "root": 1631329684,
+            "seeded": 3573019843,
+            "unseeded": 0,
+            "other_seeded": 1941690159,
+            "known_root_product": 792745713,
+            "heaviest_cluster": 3572228881,
+            "distance_0": 1631329684,
+            "distance_1": 1936574655,
+            "distance_2": 0,
+            "distance_3": 6403,
+            "distance_over_3": 5109101
+          },
+          "1": {
+            "total": 14262767317,
+            "root": 13911306798,
+            "seeded": 14262767317,
+            "unseeded": 0,
+            "other_seeded": 351460519,
+            "known_root_product": 8862778281,
+            "heaviest_cluster": 14262767317,
+            "distance_0": 13911306798,
+            "distance_1": 0,
+            "distance_2": 59232686,
+            "distance_3": 568846,
+            "distance_over_3": 291658987
+          },
+          "2": {
+            "total": 2741058437,
+            "root": 2514556829,
+            "seeded": 2741058437,
+            "unseeded": 0,
+            "other_seeded": 226501608,
+            "known_root_product": 275751007,
+            "heaviest_cluster": 2741058437,
+            "distance_0": 2514556829,
+            "distance_1": 41870,
+            "distance_2": 0,
+            "distance_3": 5114947,
+            "distance_over_3": 221344791
+          },
+          "3": {
+            "total": 562201925,
+            "root": 540636765,
+            "seeded": 562201925,
+            "unseeded": 0,
+            "other_seeded": 21565160,
+            "known_root_product": 237226212,
+            "heaviest_cluster": 562201925,
+            "distance_0": 540636765,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 21565160
+          }
+        }
+      },
+      "8": {
+        "weight": 2667148211,
+        "nonzero_frames": 27,
+        "nonzero_pairs": 76,
+        "heaviest_chain": {
+          "chain": 1,
+          "weight": 1812464195,
+          "share": 0.6795513603349581
+        },
+        "heaviest_frame": {
+          "chain": 1,
+          "sample": 20,
+          "weight": 828258702,
+          "share": 0.3105409360394933
+        },
+        "connection_probability": {
+          "mean": 1.2634151910143979e-05,
+          "chain_se": 7.539058753539393e-06
+        },
+        "shares": {
+          "root": {
+            "mean": 0.8226133871943272,
+            "chain_se": 0.321112878464046
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "other_seeded": {
+            "mean": 0.17738661280567283,
+            "chain_se": 0.32111287846404596
+          },
+          "known_root_product": {
+            "mean": 0.410961034515978,
+            "chain_se": 0.30030840888552707
+          },
+          "heaviest_cluster": {
+            "mean": 1.0,
+            "chain_se": 0.0
+          },
+          "distance_0": {
+            "mean": 0.8226133871943272,
+            "chain_se": 0.321112878464046
+          },
+          "distance_1": {
+            "mean": 0.16428414371307692,
+            "chain_se": 0.32208879494404064
+          },
+          "distance_2": {
+            "mean": 6.191556934066459e-05,
+            "chain_se": 5.3399947944355554e-05
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_over_3": {
+            "mean": 0.013040553523255255,
+            "chain_se": 0.004306910923105371
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 0.8226133871943272,
+            "chain_se": 0.321112878464046
+          },
+          "1": {
+            "mean": 0.9868975309074041,
+            "chain_se": 0.004306093802977127
+          },
+          "2": {
+            "mean": 0.9869594464767447,
+            "chain_se": 0.004306910923105389
+          },
+          "3": {
+            "mean": 0.9869594464767447,
+            "chain_se": 0.004306910923105389
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": 0.926136088370154,
+            "chain_se": 0.7130289999737136
+          },
+          "distance_2": {
+            "mean": 0.00034904307806188925,
+            "chain_se": 0.003376627043974446
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          },
+          "distance_over_3": {
+            "mean": 0.07351486855178406,
+            "chain_se": 0.7096557337142181
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 565278467,
+            "root": 127108307,
+            "seeded": 565278467,
+            "unseeded": 0,
+            "other_seeded": 438170160,
+            "known_root_product": 52361218,
+            "heaviest_cluster": 565278467,
+            "distance_0": 127108307,
+            "distance_1": 438170160,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "1": {
+            "total": 1812464195,
+            "root": 1789349270,
+            "seeded": 1812464195,
+            "unseeded": 0,
+            "other_seeded": 23114925,
+            "known_root_product": 1043728894,
+            "heaviest_cluster": 1812464195,
+            "distance_0": 1789349270,
+            "distance_1": 0,
+            "distance_2": 165138,
+            "distance_3": 0,
+            "distance_over_3": 22949787
+          },
+          "2": {
+            "total": 270661204,
+            "root": 258829902,
+            "seeded": 270661204,
+            "unseeded": 0,
+            "other_seeded": 11831302,
+            "known_root_product": 0,
+            "heaviest_cluster": 270661204,
+            "distance_0": 258829902,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 11831302
+          },
+          "3": {
+            "total": 18744345,
+            "root": 18744345,
+            "seeded": 18744345,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 3876,
+            "heaviest_cluster": 18744345,
+            "distance_0": 18744345,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          }
+        }
+      },
+      "9": {
+        "weight": 36923695,
+        "nonzero_frames": 4,
+        "nonzero_pairs": 4,
+        "heaviest_chain": {
+          "chain": 1,
+          "weight": 36923695,
+          "share": 1.0
+        },
+        "heaviest_frame": {
+          "chain": 1,
+          "sample": 20,
+          "weight": 32093487,
+          "share": 0.8691840564710547
+        },
+        "connection_probability": {
+          "mean": 1.0494345303868613e-06,
+          "chain_se": 1.0494345303868613e-06
+        },
+        "shares": {
+          "root": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "seeded": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "unseeded": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "other_seeded": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "known_root_product": {
+            "mean": 0.11974530176354235,
+            "chain_se": null
+          },
+          "heaviest_cluster": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "distance_0": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "distance_1": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_2": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_3": {
+            "mean": 0.0,
+            "chain_se": null
+          },
+          "distance_over_3": {
+            "mean": 0.0,
+            "chain_se": null
+          }
+        },
+        "distance_at_most": {
+          "0": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "1": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "2": {
+            "mean": 1.0,
+            "chain_se": null
+          },
+          "3": {
+            "mean": 1.0,
+            "chain_se": null
+          }
+        },
+        "nonroot_distance_shares": {
+          "distance_1": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_2": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_3": {
+            "mean": null,
+            "chain_se": null
+          },
+          "distance_over_3": {
+            "mean": null,
+            "chain_se": null
+          }
+        },
+        "chain_weights": {
+          "0": {
+            "total": 0,
+            "root": 0,
+            "seeded": 0,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 0,
+            "heaviest_cluster": 0,
+            "distance_0": 0,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "1": {
+            "total": 36923695,
+            "root": 36923695,
+            "seeded": 36923695,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 4421439,
+            "heaviest_cluster": 36923695,
+            "distance_0": 36923695,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "2": {
+            "total": 0,
+            "root": 0,
+            "seeded": 0,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 0,
+            "heaviest_cluster": 0,
+            "distance_0": 0,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          },
+          "3": {
+            "total": 0,
+            "root": 0,
+            "seeded": 0,
+            "unseeded": 0,
+            "other_seeded": 0,
+            "known_root_product": 0,
+            "heaviest_cluster": 0,
+            "distance_0": 0,
+            "distance_1": 0,
+            "distance_2": 0,
+            "distance_3": 0,
+            "distance_over_3": 0
+          }
+        }
+      }
+    }
+  }
+}

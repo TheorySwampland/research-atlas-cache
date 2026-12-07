@@ -1,5 +1,6 @@
 #include "seed-bridge-observer.hpp"
 #include <iomanip>
+#include <unordered_set>
 
 namespace {
 
@@ -11,7 +12,11 @@ struct Bundle {
     int other(int v) const { return a == v ? b : a; }
 };
 
+#include "frontier-stopped-diagonal.hpp"
+
 double log_cosh_offset(double x) { return std::log1p(std::exp(-2 * x)) - std::log(2.); }
+#include "frontier-stopped-plane.hpp"
+
 
 double log_sinh_sq(double x) { return 2 * (x - std::log(2.) + std::log(-std::expm1(-2 * x))); }
 
@@ -46,15 +51,16 @@ struct FeedbackGroup {
 
 class StoppedRecord : public BridgeRecord {
     std::vector<std::pair<int, int>> seam;
-    std::vector<int> dense, bare_mass;
+    std::vector<int> dense, bare_mass, seam_root;
     std::array<int, 64> source{};
-    bool feedback;
+    bool feedback, diagonal_windows, plane_response;
 
     static std::pair<int, int> pair(int a, int b) { return {std::min(a, b), std::max(a, b)}; }
 
   public:
-    StoppedRecord(int side, bool record_feedback)
-        : BridgeRecord(side), dense(volume, -1), feedback(record_feedback) {
+    StoppedRecord(int side, const std::string &mode)
+        : BridgeRecord(side), dense(volume, -1), feedback(mode == "--feedback"),
+          diagonal_windows(mode == "--diagonal"), plane_response(mode == "--plane") {
         const std::array<int, 3> strides{area, L, 1};
         for (int d = 0; d < 3; ++d)
             for (int plane = 1; plane < 4; ++plane)
@@ -73,11 +79,14 @@ class StoppedRecord : public BridgeRecord {
         freeze(f);
         std::fill(dense.begin(), dense.end(), -1);
         bare_mass.clear();
+        seam_root.clear();
         auto vertex = [&](int site) {
             const int root = leaf_root[site];
             if (dense[root] < 0) {
                 dense[root] = static_cast<int>(bare_mass.size());
                 bare_mass.push_back(f.mass(root));
+                if (diagonal_windows || plane_response)
+                    seam_root.push_back(root);
             }
             return dense[root];
         };
@@ -274,19 +283,27 @@ class StoppedRecord : public BridgeRecord {
                               << group.weighted_gain << ',' << group.projection_gain;
             }
         }
+        if (diagonal_windows)
+            write_diagonal(std::cout, f, known, root, edges, seam_root, leaf_root, dense, source, L);
+        if (plane_response)
+            write_plane(std::cout, f, known, passive, root, edges, seam_root, bare_mass, outlet,
+                        final_count, final_open, choice, L);
         std::cout << std::endl;
     }
 };
 } // namespace
 
 int main(int argc, char **argv) {
-    if (argc != 5 && (argc != 6 || std::string(argv[5]) != "--feedback"))
+    if (argc < 5 || argc > 6)
+        return 1;
+    const std::string mode = argc == 6 ? argv[5] : "";
+    if (!mode.empty() && mode != "--feedback" && mode != "--diagonal" && mode != "--plane")
         return 1;
     const int L = std::stoi(argv[1]), burn = std::stoi(argv[3]), frames = std::stoi(argv[4]);
     Chain chain(L, std::stoull(argv[2]), true, true);
     for (int i = 0; i < burn; ++i)
         chain.sweep();
-    StoppedRecord report(L, argc == 6);
+    StoppedRecord report(L, mode);
     int frame = 0;
     chain.bridge_freeze = [&](Forest &f) { report.prepare(f); };
     chain.bridge_open = [&](int a, int b, bool outer) { report.add(a, b, outer); };

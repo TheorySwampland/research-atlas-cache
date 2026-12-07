@@ -68,24 +68,6 @@ def parse_feedback(row, cols):
     )
 
 
-def verify_original(rows):
-    with gzip.open(HERE / "frontier-stopped-rows.csv.gz", "rt") as stream:
-        old = {tuple(int(r[k]) for k in IDENTITY): r for r in csv.DictReader(stream)}
-    for row in rows:
-        identity = tuple(row[k] for k in IDENTITY)
-        expected = old.pop(identity)
-        for key, saved in expected.items():
-            current = row[key]
-            if isinstance(current, int):
-                same = current == int(saved)
-            else:
-                same = math.isclose(current, float(saved), rel_tol=1e-13, abs_tol=1e-10)
-            if not same:
-                raise ValueError(f"previous stop row differs at {identity} for {key}")
-    if old:
-        raise ValueError("previous stop rows missing")
-
-
 def feedback_summary(rows, base):
     def diagnostic(r):
         return {
@@ -195,7 +177,7 @@ def main():
         with TemporaryDirectory(prefix="frontier-stopped-feedback-") as temp:
             directory = Path(temp)
             rows = collect(directory, args.jobs, STOPPED["build"](directory))
-    verify_original(rows)
+    STOPPED["verify_original"](rows)
     result = STOPPED["summarize"](rows, STOPPED["METRICS"] + METRICS)
     result["feedback"] = feedback_summary(rows, result)
     with gzip.open(HERE / "frontier-stopped-feedback-rows.csv.gz", "wt", newline="") as stream:
