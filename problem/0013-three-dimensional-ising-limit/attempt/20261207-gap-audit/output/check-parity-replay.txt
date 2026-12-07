@@ -1,0 +1,5 @@
+168 monotone four-edge events satisfy h(b^2) <= h(b)^2 exactly
+48 coloured replay-union and thinning identities for K=1,2,4
+256 mixed-site single-vacuum voids and joint complete-four-terminal void exact
+native magnetic Q(C)= 55525570931289/97683236211289 odd= 108016805534829/195366472422578 union path lower= 156883939135904086329/276029479239648215929
+quenched entropy moment bound at low=b^2: 0.5665021516608634 <= 0.5684247685159314

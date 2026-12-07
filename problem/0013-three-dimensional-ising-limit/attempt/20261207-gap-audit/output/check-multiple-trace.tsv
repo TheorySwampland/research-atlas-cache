@@ -1,0 +1,12 @@
+pattern	r	h	N	nlabels	alpha	nmatches	distinct_translations_over_pairs	max_congestion
+pattern	0	1	11	64	193/5929	193	33	11
+pattern	12	1	11	64	193/5929	193	33	11
+pattern	24	2	6	34	13/294	78	184	6
+relay	length	success_probability_at_rho=2/9
+relay	0	1
+relay	1	32/81
+relay	2	92/729
+relay	3	80/2187
+relay	4	592/59049
+relay	5	1408/531441
+relay	6	1088/1594323
