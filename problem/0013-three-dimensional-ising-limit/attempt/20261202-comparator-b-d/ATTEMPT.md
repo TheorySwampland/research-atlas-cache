@@ -148,3 +148,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Bridge-relative cutoff of even exterior exploration](work/ward-bridge-even-exploration.md)
 
 [Two-bridge turn as two independent punctured currents](work/ward-punctured-two-spoke.md)
+
+[Long doubly odd runs cut off under the original paired turn weights](work/ward-double-odd-run-cutoff.md)
