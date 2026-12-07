@@ -142,3 +142,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exponential connection-sensitive row tail](work/flat-ward-connected-row-tail.md)
 
 [Centered off-diagonal response under the original bridge law](work/centered-ward-bridge-weights.md)
+
+[Exact six-spoke integration for centered shear](work/ward-star-conditional-shear.md)
