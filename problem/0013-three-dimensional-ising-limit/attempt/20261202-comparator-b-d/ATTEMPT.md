@@ -104,3 +104,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Vanishing area variance density in the exterior of the critical diagonal sheet](work/diagonal-sheet-exterior-variance-loss.md)
 
 [Buffered variance bound for the entire compact trace-free representative](work/compact-exterior-variance-loss.md)
+
+[Unconditional buffer power for the compact exterior variance](work/critical-exterior-variance-power.md)
