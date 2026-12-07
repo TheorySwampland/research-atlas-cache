@@ -116,3 +116,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Conditional Coulomb endpoint from the outer susceptibility envelope](work/low-susceptibility-coulomb-endpoint.md)
 
 [Original FK gate thinning: exact comparison and a hard-deletion stress test](work/original-fk-gate-thinning.md)
+
+[Free-sided column: higher-width check and one-law cap-mass criterion](work/free-sided-column-check.md)
