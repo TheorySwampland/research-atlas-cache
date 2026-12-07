@@ -98,3 +98,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact exterior Ward transport and the local diffusive variance test](work/checkerboard-exterior-filter.md)
 
 [Area-order variance of the native diagonal strain sheet](work/diagonal-shear-area-variance.md)
+
+[Two-wall null subtraction and a fixed smooth magnetic benchmark](work/two-wall-null-magnetic-test.md)
