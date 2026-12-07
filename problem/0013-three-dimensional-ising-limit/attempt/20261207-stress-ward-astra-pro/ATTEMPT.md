@@ -1,9 +1,11 @@
 # 两磁源的平移 Ward 恒等式
 
 - **目标。** 对精确临界三维最近邻 Ising 自由态，在两个相隔固定宏观距离的磁源下，证明接触已归一化的通量满足平移 Ward 恒等式。
-- **路线。** 用单点条件期望归并原四次、六次体项，保留归一化接触。双反射控制无迹通量的分裂项，再把全连通项的局部自旋分为介观平均与涨落。
-- **状态。** 部分推进。一般分离两源的完整 Ward 余项为 \(o(\chi_R)\)。无散度相对平移及单方向双翼检验的完整余项为 \(O(1+\chi_R/R)\)。其绝对误差 \(o(1)\) 仍未闭合。
-- **结论。** 在紧支无迹通量的六点全连通项中，只保留至少两个局部自旋减去其介观平均的项，绝对误差可达 \(O((\log R)^{-3})\)。此结论沿全部尺度成立。沿 \(\delta_R=\chi_R/R^2\to0\) 的尺度，四点与六点通量共用同一半径后，完整余项为 \(\mathcal C_R+H_4+H_6+O(\sqrt{\delta_R})\)，两个 \(H\) 均只含至少两枚局部涨落。
+- **状态。** 部分推进。固定平移接触保持原有归一化。四次、六次体项的带符号总余项是否为 $o(1)$ 仍开放。一般分离两源的已知界为 $o(\chi_R)$，无散度相对平移及单方向双翼检验为 $O(1+\chi_R/R)$。
+- **本次推导。** 将原紧支通量的全部非对角剪切写成折叠两色电流中的桥边和，磁端分布保留原两点函数的权。删去断开后两侧分量均含至少 $d$ 个切面顶点的桥，在全部紧支切片求和后，误差至多 $C R e^{-2\beta_c d}$。取 $d=\lceil(1+\epsilon)\log R/(2\beta_c)\rceil$，任意尺度均达到 $O(R^{-\epsilon})$。两道过键中点的反射还固定了两枚正磁窗之间面元响应的符号；扣掉交叉配对，该区域的四点全连通差在正向权下至少为 $-C\chi_R/R^2$。[双臂配对](work/cut-current-pairing.md) · [原磁源权下的桥边和](work/cut-magnetic-bridge.md) · [紧支推导 (1)–(8)](work/compact-shear-bridge.md)
+- **精确缺口。** 在完整平面检验，设 $K_{f,g}=\langle F_fF_g\rangle$，$S_{<d}$ 为保留桥的带符号和，$r=-2B/\sinh(2\beta_c)$ 已固定。非零接触要求 $r R K_{f,g}\mathbb E S_{<d}=\mathcal C_{\rm flat}+o(1)$。几何衰减只支付已删的桥，两端保留桥的朝向偏差尚未定量。在紧支检验，还须与无迹对角的双线性及四次响应合并，满足 $r\mathcal B_{R,d}[v]-\mathcal T_{\rm diag}[v]=\mathcal C_R[v]+o(1)$。局部符号给到的只是一个区域的单边界。[平面公式 (2)–(4)](work/cut-magnetic-bridge.md) · [紧支公式 (5)–(7)](work/compact-shear-bridge.md)
+
+原四次体项同时保留六点全连通项和 $(3+1)(1+1)$ 分裂项；两端磁源均参与计算。在紧支无迹通量的六点全连通项中，只保留至少两个局部自旋减去其介观平均的项，绝对误差可达 $O((\log R)^{-3})$。此结论沿全部尺度成立。沿 $\delta_R=\chi_R/R^2\to0$ 的尺度，四点与六点通量共用同一半径后，完整余项为 $\mathcal C_R+H_4+H_6+O(\sqrt{\delta_R})$，两个 $H$ 均只含至少两枚局部涨落。
 
 [介观六点分解 (1)–(7)](work/mesoscopic-six-point.md) 证明上述绝对界。六点项的配对上界必须留下一条连接两个局部自旋的二点线；平滑其中一端给 \(\chi_{Cb}/b^3\)，无迹和反演再给 \(b^{-2}\)。四点项没有这条剩余二点线。对已固定的非零接触，尚缺 \(H_4+H_6=-\mathcal C_R+o(1)\)。
 
@@ -20,6 +22,8 @@
 [反射三点组与四次分裂项](work/reflected-split.md) 给出点态比较、符号、选尺度及非零接触检验。[完整带符号余项](work/folded-bulk.md) 保留四次的六点全连通项以及六次的八点全连通、\(5|1\)、\(3|3\) 分裂和通量修正。反射后原八点响应与其分裂项可合并为最高六阶的条件累积量。首次估计给出完整读数的 \(O(\chi_R)\) 上界；大块含纵向差的分裂项中，单点腿作二阶位置展开的误差为 \(O(\chi_R/R^3)=o(1)\)。式 (8) 记录原始分拆。
 
 ## 起点与区别
+
+- 12 月 7 日的 Ising cache 将有限面片的法向平移交换子、需要高斯磁场子列的应力构造，以及复制模型的收缩窗口应力分别推进到不同的检验。这里保留指定的最近邻原态、固定磁窗和原系数，直接测切向剪切的全连通响应。[有限面片](https://github.com/ACACIA0047/ising-model-cache/blob/16e622a18a8b2f77b9c67ce6bcc70c9558242bb7/research/critical-3d-ising-stress-reconstruction/STATUS.md) · [固定磁窗与高斯子列](https://github.com/ACACIA0047/ising-model-cache/blob/16e622a18a8b2f77b9c67ce6bcc70c9558242bb7/research/critical-3d-ising-stress-renormalization/STATUS.md) · [收缩窗口](https://github.com/ACACIA0047/ising-model-cache/blob/16e622a18a8b2f77b9c67ce6bcc70c9558242bb7/research/critical-3d-ising-stress-scale-path/STATUS.md)
 
 - Ising cache 的区域平移构造已在磁场矩收敛子列上给出闭区域的 Ward 响应，并指出从闭通量缩到单个有限面片的困难。本次检验的是给定有界程 Wick 通量的具体系数能否恢复同一接触。两镜的四色正权分解也已有原格先例；这里用它把三局部槽的一条外磁腿换端到原二点的双反射差。[区域平移](https://github.com/ACACIA0047/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-stress-reconstruction/STATUS.md) · [四色分解](https://github.com/ACACIA0047/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-yang-mills-transfer/work/shear-magnetic-return.md)
 - 指定 Ward attempt 给出一自旋条件方差归一化的接触、消去单独附着局部槽的有界程修正，以及直角删除形状不能由局部散度逐系数消去的障碍。本次固定其四次与六次标准修正，估计该形状在原临界态中的实际响应。[状态](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/ATTEMPT.md) · [接触](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md) · [通量修正](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-multipole.md) · [直角形状](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/native-ward-split-orbit.md)
