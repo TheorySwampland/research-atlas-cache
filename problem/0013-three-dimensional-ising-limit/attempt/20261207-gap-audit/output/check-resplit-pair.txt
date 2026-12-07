@@ -1,0 +1,39 @@
+D [6, 7] planted 16 joined_per_sector 12 q=1/other reports {False: 8, True: 16}
+base p support [Fraction(2, 3), Fraction(3, 4)]
+L=1: recovered=0.722222222, 2T-normalized=1.083333333
+L=2: recovered=0.921296296, 2T-normalized=1.381944444
+L=4: recovered=0.993280607, 2T-normalized=1.489920910
+L=8: recovered=0.999939022, 2T-normalized=1.499908533
+L=32: recovered=1.000000000, 2T-normalized=1.500000000
+infinite coverage 1
+vacuum sum L 1 coverage 0.722222222
+vacuum sum L 2 coverage 0.921296296
+vacuum sum L 4 coverage 0.993280607
+vacuum sum L 8 coverage 0.999939022
+vacuum sum L 32 coverage 1.000000000
+D [6] planted 8 joined_per_sector 12 q=1/other reports {False: 8, True: 16}
+base p support [Fraction(1, 3), Fraction(7, 12)]
+L=1: recovered=0.500000000, 2T-normalized=1.500000000
+L=2: recovered=0.736111111, 2T-normalized=2.208333333
+L=4: recovered=0.914062500, 2T-normalized=2.742187500
+L=8: recovered=0.986388207, 2T-normalized=2.959164620
+L=32: recovered=0.999999227, 2T-normalized=2.999997682
+infinite coverage 1
+vacuum sum L 1 coverage 0.500000000
+vacuum sum L 2 coverage 0.736111111
+vacuum sum L 4 coverage 0.914062500
+vacuum sum L 8 coverage 0.986388207
+vacuum sum L 32 coverage 0.999999227
+one even neck, vacuum erased False p law [(Fraction(0, 1), Fraction(1, 20)), (Fraction(1, 2), Fraction(3, 5)), (Fraction(3, 4), Fraction(1, 5)), (Fraction(1, 1), Fraction(3, 20))]
+one even neck, vacuum erased True p law [(Fraction(1, 2), Fraction(3, 5)), (Fraction(3, 4), Fraction(2, 5))]
+four necks, L 1 fixed/erased 0.129600000 0.129600000
+four necks, L 2 fixed/erased 0.230246851 0.239424609
+four necks, L 4 fixed/erased 0.377369626 0.413143281
+four necks, L 8 fixed/erased 0.551946417 0.638313772
+four necks, L 32 fixed/erased 0.788002497 0.965974652
+tree: k, log10(1/r), log10(1+relative_variance)
+10 5.5532961 4.262265
+100 8.7290235 4.4872216
+10000 21.921706 3.137681
+1000000 55.064829 1.5405943
+10000000000 347.43558 0.27242372
