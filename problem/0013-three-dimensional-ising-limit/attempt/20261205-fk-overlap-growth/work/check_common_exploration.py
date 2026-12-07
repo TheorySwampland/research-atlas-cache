@@ -256,6 +256,21 @@ def wick(allowed, sites):
                for j in range(1, len(sites)))
 
 
+@cache
+def wick_slope(allowed, sites, e):
+    if not sites:
+        return Q(0)
+    u, v = EDGES[e]
+    result = Q(0)
+    for j in range(1, len(sites)):
+        a, b = sites[0], sites[j]
+        other = sites[1:j] + sites[j+1:]
+        four = ht(allowed, source(a, b) ^ source(u, v))/ht(allowed)
+        slope = four - leg(allowed, a, b)*leg(allowed, u, v)
+        result += slope*wick(allowed, other) + leg(allowed, a, b)*wick_slope(allowed, other, e)
+    return result
+
+
 def check_unpaired(policy):
     charged_moves = terminal_meetings = 0
 
@@ -287,6 +302,13 @@ def check_unpaired(policy):
                     u, v = (value for index, value in enumerate(sites) if index not in (i, j))
                     charge += leg(allowed, x, b)*(leg(allowed, u, v) - leg(rest, u, v))
                 assert 1 - even - odd == charge/w
+            thermal = Q(0)
+            for j, b in enumerate(sites):
+                if i != j:
+                    other = tuple(v for l, v in enumerate(sites) if l not in (i, j))
+                    thermal += leg(allowed, sites[i], b)*wick_slope(allowed, other, e)
+            assert thermal >= 0
+            assert wick_slope(allowed, sites, e) + leg(allowed, sites[i], y)*w == wick(allowed, after) + thermal
             result = even*survival(rest, sites) + odd*survival(rest, after)
             charged_moves += 0 < even + odd < 1
         elif duplicates:
