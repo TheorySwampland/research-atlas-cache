@@ -339,6 +339,19 @@ def contact_reading(kept, trace_sites, c, d):
     return both, restored
 
 
+@cache
+def split_reading(allowed, tip, e, target, c, d):
+    x, y = EDGES[e]
+    rest = allowed ^ (1 << e)
+    total = Q(0)
+    for opened, w in fk(rest).items():
+        left, right = component(opened, x), component(opened, y)
+        if left != right and (left | right) & (1 << target):
+            if {component(opened, c), component(opened, d)} == {left, right}:
+                total += w
+    return total*T[e]/((1+T[e]*leg(rest, x, y))*leg(allowed, tip, target))
+
+
 def check_four_windows():
     tests = 0
     for a, b, c, d in product(range(6), repeat=4):
@@ -350,19 +363,145 @@ def check_four_windows():
         all_together = sum(w for net, w in fk(FULL).items()
                            if all(component(net, a) == component(net, x) for x in tail))
         for policy in (0, 1):
-            value = supplied = transmitted = Q(0)
+            value = supplied = transmitted = split = Q(0)
             for i, q in enumerate(tail):
                 u, v = sorted(tail[:i]+tail[i+1:])
                 for eta, w in PARITIES[source(a, q)].items():
                     steps, kept, terminal = trace(FULL, a, eta, policy)
                     value += w*sum(shell_response(h, e, u, v) for h, _, e in steps)/ht(FULL)
+                    split += w*sum(split_reading(h, x, e, q, u, v) for h, x, e in steps)/ht(FULL)
                     trace_sites = (1 << terminal) | sum(1 << x for x in {x for _, x, _ in steps})
                     both, restored = contact_reading(kept, trace_sites, u, v)
                     supplied += w*both/ht(FULL)
                     transmitted += w*restored/ht(FULL)
             assert value == wick-fourth
-            assert supplied == 2*all_together and transmitted <= value
+            assert supplied == split == 2*all_together and transmitted <= value
             tests += 1
+    return tests
+
+
+def transfer_block(labels, odds, a, b, b_sign):
+    kinds = sorted(set(labels) - {a, b})
+    matrix = [[Q(0), Q(0)], [Q(0), Q(0)]]
+    for values in product((0, 1), repeat=len(kinds)):
+        signs = dict(zip(kinds, values))
+        signs[a], signs[b] = 1, b_sign
+        w = prod((v for s, t, v in zip(labels, labels[1:], odds) if signs[s] == signs[t]), start=Q(1))
+        matrix[signs[labels[0]]][signs[labels[-1]]] += w
+    return matrix
+
+
+def transfer_leg(labels, odds, a, b, block_length):
+    partitions = []
+    for b_sign in (1, 0):
+        vector = [Q(1), Q(1)]
+        for start in range(0, len(odds), block_length):
+            end = min(len(odds), start+block_length)
+            table = transfer_block(labels[start:end+1], odds[start:end], a, b, b_sign)
+            vector = [sum(vector[i]*table[i][j] for i in (0, 1)) for j in (0, 1)]
+        partitions.append(sum(vector))
+    return (partitions[0]-partitions[1])/sum(partitions)
+
+
+def check_unfolding():
+    cases = 0
+    strict = False
+    for start, target, policy in ((0, 4, 0), (2, 3, 1), (4, 4, 0), (5, 0, 1)):
+        for eta in sector(FULL, start, target):
+            steps, kept, _ = trace(FULL, start, eta, policy)
+            walk = [start]
+            odds = []
+            for _, x, e in steps:
+                assert x == walk[-1]
+                u, v = EDGES[e]
+                y = v if u == x else u
+                walk.append(y)
+                if eta & (1 << e):
+                    odds.append(EXP_J[e]**2)
+                else:
+                    walk.append(x)
+                    odds.extend((EXP_J[e], EXP_J[e]))
+            for opened in sorted(set((0, kept, kept & 0b1010101))):
+                labels = [component(opened, x) for x in walk]
+                for a, b in combinations_with_replacement(sorted(set(labels)), 2):
+                    if a == b:
+                        continue
+                    marked = [i for i, k in enumerate(labels) if k in (a, b)]
+                    base = Q(0)
+                    for i, j in zip(marked, marked[1:]):
+                        if labels[i] != labels[j]:
+                            u = prod((v-1)/(v+1) for v in odds[i:j])
+                            base = (base+u)/(1+base*u)
+                    size = 1
+                    value = base
+                    while size < 2*len(odds):
+                        nxt = transfer_leg(labels, odds, a, b, size)
+                        assert nxt >= value
+                        value = nxt
+                        size *= 2
+                    original = quotient_leg(opened, FULL ^ kept, sites(a)[0], sites(b)[0])
+                    assert value == original
+                    strict |= value > base
+                    cases += 1
+    assert strict
+    return cases
+
+
+def partial_gluing(opened, left, right, shared, a, b):
+    names = {}
+    tied = {component(opened, s) for s in shared}
+
+    def label(side, v):
+        part = component(opened, v)
+        key = (None if part in tied else side, part)
+        if key not in names:
+            names[key] = len(names)
+        return names[key]
+
+    ends = label(0, a), label(1, b)
+    bonds = []
+    for side, subgraph in enumerate((left, right)):
+        for e, (x, y) in enumerate(EDGES):
+            if subgraph & (1 << e):
+                j = EXP_J[e]
+                bonds.append((label(side, x), label(side, y), j.numerator**2, j.denominator**2))
+    total = moment_sum = 0
+    for spins in product((-1, 1), repeat=len(names)):
+        w = prod(same if spins[x] == spins[y] else other for x, y, same, other in bonds)
+        total += w
+        moment_sum += w*spins[ends[0]]*spins[ends[1]]
+    return Q(moment_sum, total)
+
+
+def check_spatial_merges():
+    tests = 0
+    strict = False
+    for opened in (0, 1 << 5, (1 << 3) | (1 << 5)):
+        groups = tuple(sites(p)[0] for p in parts(opened))
+        for initial in (0b0010101, 0b0110101, 0b1011010, 0b1110000):
+            left = initial & ~opened
+            right = FULL & ~(left | opened)
+            for a, b, c, d in combinations_with_replacement(groups, 4):
+                if len({a, b, c, d}) < 4:
+                    continue
+                h, k = (quotient_leg(opened, net, a, b) for net in (left, right))
+                x, y = (quotient_leg(opened, left, end, c) for end in (a, b))
+                u, v = (quotient_leg(opened, right, end, c) for end in (a, b))
+                level = (h+k)/(1+h*k)
+                added = (h+k+x*v+y*u)/(1+h*k+x*u+y*v)
+                assert level == partial_gluing(opened, left, right, (a, b), a, b)
+                assert added == partial_gluing(opened, left, right, (a, b, c), a, b)
+                full = quotient_leg(opened, left | right, a, b)
+                assert level <= added <= full
+                p = quotient_leg(opened, left, a, d)
+                q = quotient_leg(opened, right, b, d)
+                rho = quotient_leg(opened, left, c, d)*quotient_leg(opened, right, c, d)
+                relays = (x*v+p*q)/(1+rho)
+                assert relays == partial_gluing(opened, left, right, (c, d), a, b)
+                assert relays <= full
+                strict |= level < added
+                tests += 1
+    assert strict
     return tests
 
 
@@ -421,6 +560,8 @@ if __name__ == "__main__":
         check_batch(f, policy, loss)
     families = check_trees()
     four_windows = check_four_windows()
+    unfolded = check_unfolding()
+    merges = check_spatial_merges()
     square = sum(1 << i for i in (0, 2, 4, 5))
     pairs = [check_coupled_support(h, c, d) for h, c, d in
              ((square, 0, 4), (square | (1 << 1), 2, 3), (square, 1, 1))]
@@ -428,4 +569,5 @@ if __name__ == "__main__":
     print(f"Verified six window/order laws through the eighth moment, {single.cache_info().misses} single-bond"
           f" decompositions, {families} simultaneous target trees, six batch-distance bounds and"
           f" {sum(n for n, _ in pairs)} joint current-support/FK outcomes, and {four_windows} ordered"
-          f" four-window shell, contact and restoration checks.")
+          f" four-window shell, contact and restoration checks, {unfolded} transfer hierarchies and"
+          f" {merges} spatial merge and two-relay identities.")
