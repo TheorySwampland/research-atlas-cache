@@ -1,6 +1,25 @@
 # 原三维临界 Ising 磁窗的非高斯判据
 
-**目标与状态**　在零场三维最近邻临界 Ising 无限自由态上，目标是证明某个固定非负光滑体磁窗的归一负四阶 \(d_W=-\kappa_4(F_W)/\langle F_W^2\rangle^2\) 沿无界宽度列有正常数下界。在剩余平方边际 \(p_*=3/2\)，已有同一批物理宽度上的两个原磁估计：接通时四端可宏观分离，尚未接通时两枚载标总奇分量有定量的次线性近遇。给定这两块后，传输的距离幂由 \(12+\epsilon\) 改为 \(6+\epsilon\)。固定窗的正常数四阶子列仍开放。[同宽原磁几何](work/joint-marked-width.md) · [载标块之间的传输](work/weighted-last-exit.md) · [Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+**目标与状态**　在零场三维最近邻临界 Ising 无限自由态中，取固定非零非负光滑体磁窗，记其归一负四阶为 \(d_W=-\kappa_4(F_W)/\langle F_W^2\rangle^2\)。现已证明，若该窗沿任一指定宽度列保持正缺口，则同一列上每组宏观分离的指定四点也都有一致正缺口。任一非高斯磁场子极限的负截断四点测度与 Lebesgue 测度相互绝对连续，在远离重合对角的紧集上密度有正下界。是否存在这样的非高斯子极限仍开放。[同宽估计与场极限证明](work/pointwise-magnetic-transfer.md) · [Scale Path 定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
+
+## 在同一宽度把体窗缺口移到四个指定格点
+
+写 \(h_W=\chi_W/W^3\)。对六个点对距离均在 \([\rho W,MW]\) 的所有构形及每个大宽度，
+\[
+ \frac{-U_4(a_1,a_2,a_3,a_4)}{h_W^2}\ge
+ \exp[-C_{\rho,M,f}(1+d_W^{-1/3})\log(4/d_W)] .
+\]
+三个指定配对的原双流接通率也各有同型下界。在一条已经收敛的磁场列上，可预先选定四个互不相交的球，各取一枚非零非负光滑测试。只要这四枚测试的混合四阶在极限恰为零，即可判定该场极限为高斯。证明先按原四阶份额给出一段二点下界，以真实根的两访估计延拓到目标距离，再用移槽式逐次替换四个磁端。近对的总权另外受 \(O((r/W)^3)\) 控制，消去场极限的对角四阶接触项。[逐站守恒与有理数核验](work/four-point-port.md) · [同宽延拓与对角估计](work/pointwise-magnetic-transfer.md)
+
+此前的固定四源式已在一条子列给出 \(-U_4\ge c h_W^2/\log W\)，在剩余分支 \(p_*=3/2\) 也足以推出所有大宽度的 \(-U_4=W^{-3+o(1)}\)。同宽移槽另保留所选原宽实际具有的体窗四阶份额。[既有固定四源式](../20261205-four-source-bubble/four-point.md)
+
+## 实际有源分量的访问和混色
+
+有限自由宿主上的单磁对加真空，可用双层 Ising 的删根压力控制整枚载标分量大小的指数矩。只计它在指定盒中的访问时，独立高斯乘积的矩给出局部尾界，并能保留删根磁权。两份独立多源电流各放 \(2p,2q\) 个同窗标记，其载标分量的混色概率夹在两组 Lee–Yang 指标相交概率与其 \(3/2\) 倍之间；当 \(p,q\gg d_W^{-1/2}\) 时，混色率趋一。[整根指数矩](work/root-overlap-pressure.md) · [局部访问](work/local-visit-tail.md) · [多源混色与精确枚举](work/mixed-source.md)
+
+## 白噪声接触项与界面预测
+
+在含白噪声接触项的谱极限上，闭零测集的任意 \(o(R)\) 邻域内，原自旋的最优线性组合对固定体窗的解释方差趋零。在非纯的低磁化率子列上，条件于整张平面仍可解释正份额方差。对未来尺度 \(wR\) 取半厚度 \(cR/w\)，在先 \(R\) 后 \(w\) 的极限中，有效界面谱为 \((2|k|)^{-1}+b/(2ac)\)，其中 \(a,b\) 分别是该原宽子极限的无质量系数与接触系数。[薄集与原场条件预测](work/magnetic-thin-set.md) · [层厚度的双极限](work/magnetic-layer-crossover.md)
 
 ## 同一批宽度上的成功与未接通样本
 

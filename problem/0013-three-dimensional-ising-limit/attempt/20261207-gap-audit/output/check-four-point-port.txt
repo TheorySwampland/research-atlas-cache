@@ -1,0 +1,3 @@
+1024 local balance identities; deletion weights, all pairings, and repeated marks included
+256 two-visit bounds for the same integer current plus vacuum
+64 mixed-window and single-site transfers verified with rational lower enclosures
