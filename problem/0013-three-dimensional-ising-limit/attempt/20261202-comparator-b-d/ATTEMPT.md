@@ -200,3 +200,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Sharp transport cost of a spherical Ward collar](work/closed-collar-displacement.md)
 
 [Area-exponential variance of the signed Ward likelihood](work/closed-collar-signed-variance.md)
+
+[Fold the inverse Ward paths and differentiate the remaining second-order probe](work/closed-collar-folded-curvature.md)
