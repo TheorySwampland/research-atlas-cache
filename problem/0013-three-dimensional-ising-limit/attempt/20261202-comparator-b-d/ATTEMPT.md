@@ -182,3 +182,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Same-side companion: exact optional-bridge imbalance](work/ward-same-side-companion-bridge.md)
 
 [Shielded detours under the original magnetic-bridge weight](work/ward-shielded-appendage-detour.md)
+
+[Complete bridge-companion response as a two-pin magnetization contrast](work/ward-companion-two-pin.md)
