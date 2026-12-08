@@ -184,3 +184,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Shielded detours under the original magnetic-bridge weight](work/ward-shielded-appendage-detour.md)
 
 [Complete bridge-companion response as a two-pin magnetization contrast](work/ward-companion-two-pin.md)
+
+[Annealed companion contrast in the original one-edge cavity](work/ward-companion-overlap.md)
