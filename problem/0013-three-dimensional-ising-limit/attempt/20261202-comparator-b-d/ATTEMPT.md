@@ -180,3 +180,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Many-port marked reflection and two-sided path bound](work/ward-marked-port-reflection.md)
 
 [Same-side companion: exact optional-bridge imbalance](work/ward-same-side-companion-bridge.md)
+
+[Shielded detours under the original magnetic-bridge weight](work/ward-shielded-appendage-detour.md)
