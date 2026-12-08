@@ -176,3 +176,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Opposite-side Ward companion as a conditional pair, with exact single-port cancellation](work/ward-companion-complement.md)
 
 [Two-port cancellation and contrast attenuation for the opposite-side Ward companion](work/ward-two-port-contrast.md)
+
+[Many-port marked reflection and two-sided path bound](work/ward-marked-port-reflection.md)
