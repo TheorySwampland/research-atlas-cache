@@ -61,6 +61,14 @@ struct FaceThickLevel {
     }
 };
 
+int face_thick_minimum(int r) {
+    const std::int64_t side = r, bound = side * side * side * side * side;
+    int c = r;
+    while (std::int64_t(c) * c * c * c < bound)
+        ++c;
+    return c;
+}
+
 void face_occupancy_routes(const std::vector<std::vector<FaceBranch>> &branches,
                            const std::vector<double> &root_weight, std::vector<FaceLevel> &result) {
     std::array<double, 17> logs{};
@@ -145,13 +153,8 @@ std::vector<FaceLevel> face_dyadic_read(Forest &native, const std::vector<int> &
     if (thick) {
         thick->assign(levels + 1, {});
         source_mass.resize(n);
-        for (int k = 0; k <= levels; ++k) {
-            const std::int64_t r = 1 << k, bound = r*r*r*r*r;
-            int c = static_cast<int>(r);
-            while (std::int64_t(c)*c*c*c < bound)
-                ++c;
-            minimum[k] = c;
-        }
+        for (int k = 0; k <= levels; ++k)
+            minimum[k] = face_thick_minimum(1 << k);
     } else {
         logs.resize(area + 1);
         for (int c = 1; c <= area; ++c)

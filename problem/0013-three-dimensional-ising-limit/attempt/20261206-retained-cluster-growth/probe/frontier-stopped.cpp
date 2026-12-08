@@ -25,6 +25,7 @@ double log_cosh_offset(double x) { return std::log1p(std::exp(-2 * x)) - std::lo
 #include "frontier-stopped-face.hpp"
 #include "frontier-stopped-face-hist.hpp"
 #include "frontier-stopped-face-dyadic.hpp"
+#include "frontier-stopped-face-stages.hpp"
 
 
 double log_sinh_sq(double x) { return 2 * (x - std::log(2.) + std::log(-std::expm1(-2 * x))); }
@@ -64,7 +65,7 @@ class StoppedRecord : public BridgeRecord {
     std::array<int, 64> source{};
     bool feedback, diagonal_windows, plane_response, cut_response, tree_response, outlet_response, bypass_response;
     bool cycle_response, face_response, face_maximum, face_hist_response, face_dyadic_response;
-    bool face_thick_response;
+    bool face_thick_response, face_stages_response;
     FaceHistogram face_histogram;
 
     static std::pair<int, int> pair(int a, int b) { return {std::min(a, b), std::max(a, b)}; }
@@ -78,7 +79,7 @@ class StoppedRecord : public BridgeRecord {
           cycle_response(mode == "--cycle"), face_response(mode == "--face" || mode == "--face-maximum"),
           face_maximum(mode == "--face-maximum"),
           face_hist_response(mode == "--face-hist"), face_dyadic_response(mode == "--face-dyadic"),
-          face_thick_response(mode == "--face-thick") {
+          face_thick_response(mode == "--face-thick"), face_stages_response(mode == "--face-stages") {
         const std::array<int, 3> strides{area, L, 1};
         for (int d = 0; d < 3; ++d)
             for (int plane = 1; plane < 4; ++plane)
@@ -107,7 +108,7 @@ class StoppedRecord : public BridgeRecord {
                 bare_mass.push_back(f.mass(root));
                 if (diagonal_windows || plane_response || cut_response || tree_response || outlet_response ||
                     bypass_response || cycle_response || face_response || face_hist_response || face_dyadic_response ||
-                    face_thick_response)
+                    face_thick_response || face_stages_response)
                     seam_root.push_back(root);
             }
             return dense[root];
@@ -362,6 +363,8 @@ class StoppedRecord : public BridgeRecord {
             for (const auto &level : levels)
                 level.write(std::cout);
         }
+        if (face_stages_response)
+            write_face_stages(std::cout, known, f, edges, adjacency, seam_root, leaf_root, dense, source, L);
         std::cout << std::endl;
     }
 };
@@ -374,7 +377,7 @@ int main(int argc, char **argv) {
     if (!mode.empty() && mode != "--feedback" && mode != "--diagonal" && mode != "--plane" &&
         mode != "--cut" && mode != "--tree" && mode != "--outlet" && mode != "--bypass" && mode != "--cycle" &&
         mode != "--face" && mode != "--face-maximum" && mode != "--face-hist" && mode != "--face-dyadic" &&
-        mode != "--face-thick")
+        mode != "--face-thick" && mode != "--face-stages")
         return 1;
     const int L = std::stoi(argv[1]), burn = std::stoi(argv[3]), frames = std::stoi(argv[4]);
     Chain chain(L, std::stoull(argv[2]), true, true);
