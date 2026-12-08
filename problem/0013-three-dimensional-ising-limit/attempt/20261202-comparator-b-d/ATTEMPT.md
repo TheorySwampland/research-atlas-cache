@@ -192,3 +192,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Finite-depth rank obstruction for nonlinear separator contact](work/nonlinear-separator-contact-rank.md)
 
 [Buffered Ward comparison on a logarithmic lattice depth grid](work/ward-logarithmic-depth-grid.md)
+
+[Exact odd cut cancellation and the first even Ward defect](work/ward-reflected-cut-curvature.md)
