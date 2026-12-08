@@ -172,3 +172,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Native logarithmic cutoff for consecutive magnetic bridges via local plaquette detours](work/ward-magnetic-bridge-run.md)
 
 [Positive density of native odd-path edges protected from every two-edge Ward query](work/ward-two-cut-detour-density.md)
+
+[Opposite-side Ward companion as a conditional pair, with exact single-port cancellation](work/ward-companion-complement.md)
