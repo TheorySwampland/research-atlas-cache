@@ -162,3 +162,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Neutral-wire loss controlled by first collisions on the forced quotient](work/ward-neutral-wire-collision.md)
 
 [Localize neutral-wire comparison to changed-port clusters](work/ward-neutral-wire-local-coupling.md)
+
+[Two-port neutral-piece replacement: the forced-bridge error pays both internal transmission and exterior return](work/ward-neutral-two-port-transmission.md)
