@@ -1,0 +1,5164 @@
+{
+  "original_frames": 384,
+  "pair_windows": 1728,
+  "scales": {
+    "64": {
+      "8": {
+        "union_max_square": {
+          "mean": 822.1822916666666,
+          "chain_se": 338.08534370133685
+        },
+        "union_square": {
+          "mean": 2010.6770833333333,
+          "chain_se": 411.3042149389702
+        },
+        "union_within": {
+          "mean": 1182.9479166666667,
+          "chain_se": 92.11482834789688
+        },
+        "parent_max_square": {
+          "mean": 979.5208333333334,
+          "chain_se": 422.6862240988802
+        },
+        "parent_square": {
+          "mean": 2187.4895833333335,
+          "chain_se": 497.19700159839806
+        },
+        "parent_within": {
+          "mean": 1214.4375,
+          "chain_se": 97.932424485586
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.8393719293021672,
+          "chain_se": 0.03526623440794991
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9191710436716364,
+          "chain_se": 0.02533360724750091
+        },
+        "free_B": {
+          "mean": 242.34375,
+          "chain_se": 15.654160289680183
+        },
+        "free_child_H": {
+          "mean": 889.53125,
+          "chain_se": 23.12725918018605
+        },
+        "union_free_M2": {
+          "mean": 561.875,
+          "chain_se": 230.33556780396057
+        },
+        "union_free_oracle": {
+          "mean": 808.953125,
+          "chain_se": 339.5467515683975
+        },
+        "union_free_Y1_2": {
+          "mean": 170.859375,
+          "chain_se": 55.776383570402885
+        },
+        "union_free_K2_over_B": {
+          "mean": 3.392628411777348,
+          "chain_se": 1.2323159657720504
+        },
+        "union_free_M2_over_B": {
+          "mean": 2.3185041908446165,
+          "chain_se": 0.8332503554727189
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.7050290135396519,
+          "chain_se": 0.1914394319307343
+        },
+        "union_free_oracle_over_B": {
+          "mean": 3.338039974210187,
+          "chain_se": 1.2424314466918636
+        },
+        "union_free_linear": {
+          "mean": 1.246444110688773,
+          "chain_se": 0.1835188738624712
+        },
+        "union_free_linear_square": {
+          "mean": 1.553622921070726,
+          "chain_se": 0.4417982996900171
+        },
+        "union_free_weighted": {
+          "mean": 1.0351092917398417,
+          "chain_se": 0.2064783677866489
+        },
+        "union_free_weighted_square": {
+          "mean": 1.0714512458461567,
+          "chain_se": 0.40403853635617576
+        },
+        "union_free_H_gain": {
+          "mean": 1121.1458333333333,
+          "chain_se": 388.6840051499097
+        },
+        "union_free_M2_gain": {
+          "mean": 319.53125,
+          "chain_se": 214.71161201629366
+        },
+        "union_free_oracle_gain": {
+          "mean": 566.609375,
+          "chain_se": 324.5325475670176
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 376.51080477823376,
+          "chain_se": 127.83046884000056
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 259.65951286052956,
+          "chain_se": 111.26017848944278
+        },
+        "parent_free_M2": {
+          "mean": 654.71875,
+          "chain_se": 275.63077959501595
+        },
+        "parent_free_oracle": {
+          "mean": 965.1770833333334,
+          "chain_se": 424.6071357461654
+        },
+        "parent_free_Y1_2": {
+          "mean": 184.76041666666666,
+          "chain_se": 63.29837474052289
+        },
+        "parent_free_K2_over_B": {
+          "mean": 4.041865463142059,
+          "chain_se": 1.5552933812382357
+        },
+        "parent_free_M2_over_B": {
+          "mean": 2.701611863313991,
+          "chain_se": 1.005209183727995
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.7623898560068773,
+          "chain_se": 0.2200388640651516
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 3.9826778422523104,
+          "chain_se": 1.5678068262336335
+        },
+        "parent_free_linear": {
+          "mean": 1.335911144938118,
+          "chain_se": 0.20213926363182996
+        },
+        "parent_free_linear_square": {
+          "mean": 1.7846585871698735,
+          "chain_se": 0.5161832053210103
+        },
+        "parent_free_weighted": {
+          "mean": 1.123140034709473,
+          "chain_se": 0.2464597816387388
+        },
+        "parent_free_weighted_square": {
+          "mean": 1.2614435375671964,
+          "chain_se": 0.5148201198775099
+        },
+        "parent_free_H_gain": {
+          "mean": 1297.9583333333335,
+          "chain_se": 474.4881102797782
+        },
+        "parent_free_M2_gain": {
+          "mean": 412.375,
+          "chain_se": 260.036501156268
+        },
+        "parent_free_oracle_gain": {
+          "mean": 722.8333333333334,
+          "chain_se": 409.51949461698916
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 432.500854484449,
+          "chain_se": 148.61758271120823
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 305.70295730730027,
+          "chain_se": 139.7397469607848
+        },
+        "halo_B": {
+          "mean": 449.5260416666667,
+          "chain_se": 61.36376087796884
+        },
+        "halo_child_H": {
+          "mean": 1152.3854166666667,
+          "chain_se": 74.07200404912884
+        },
+        "union_halo_M2": {
+          "mean": 722.5052083333334,
+          "chain_se": 304.3822794143647
+        },
+        "union_halo_oracle": {
+          "mean": 821.1302083333334,
+          "chain_se": 338.5899497219821
+        },
+        "union_halo_Y1_2": {
+          "mean": 504.7708333333333,
+          "chain_se": 198.86663694638318
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.8289981346093684,
+          "chain_se": 0.561150388257244
+        },
+        "union_halo_M2_over_B": {
+          "mean": 1.6072599613018341,
+          "chain_se": 0.5057489337447921
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 1.12289564240114,
+          "chain_se": 0.3190259810553681
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.8266577066122884,
+          "chain_se": 0.562633533411245
+        },
+        "union_halo_linear": {
+          "mean": 1.1386738527962865,
+          "chain_se": 0.1677040100350215
+        },
+        "union_halo_linear_square": {
+          "mean": 1.2965781430419392,
+          "chain_se": 0.3655025198494584
+        },
+        "union_halo_weighted": {
+          "mean": 0.9435346621166274,
+          "chain_se": 0.16460098976086018
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.8902576586155382,
+          "chain_se": 0.2929969334995746
+        },
+        "union_halo_H_gain": {
+          "mean": 858.2916666666665,
+          "chain_se": 338.4852469012376
+        },
+        "union_halo_M2_gain": {
+          "mean": 272.9791666666667,
+          "chain_se": 244.5703586271452
+        },
+        "union_halo_oracle_gain": {
+          "mean": 371.6041666666667,
+          "chain_se": 280.0342005596333
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 582.8456403531601,
+          "chain_se": 228.94699243756386
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 400.19400134087755,
+          "chain_se": 174.4548290486089
+        },
+        "parent_halo_M2": {
+          "mean": 890.4895833333334,
+          "chain_se": 416.92781262948915
+        },
+        "parent_halo_oracle": {
+          "mean": 978.65625,
+          "chain_se": 422.7934797243162
+        },
+        "parent_halo_Y1_2": {
+          "mean": 546.4427083333334,
+          "chain_se": 229.13767897867515
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 2.179007982945,
+          "chain_se": 0.7162041219778483
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.9809521602613864,
+          "chain_se": 0.7281666042990326
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 1.2155974463845023,
+          "chain_se": 0.37942153074268364
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 2.1770846609275973,
+          "chain_se": 0.7166993446787507
+        },
+        "parent_halo_linear": {
+          "mean": 1.2413635807684602,
+          "chain_se": 0.21445971265500802
+        },
+        "parent_halo_linear_square": {
+          "mean": 1.5409835396582934,
+          "chain_se": 0.5009766221072902
+        },
+        "parent_halo_weighted": {
+          "mean": 1.030711217214517,
+          "chain_se": 0.2040064112060082
+        },
+        "parent_halo_weighted_square": {
+          "mean": 1.062365613291831,
+          "chain_se": 0.3904522082903193
+        },
+        "parent_halo_H_gain": {
+          "mean": 1035.1041666666667,
+          "chain_se": 424.1301300161308
+        },
+        "parent_halo_M2_gain": {
+          "mean": 440.9635416666667,
+          "chain_se": 356.3538597006741
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 529.1302083333333,
+          "chain_se": 363.37183514434884
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 692.7122308560815,
+          "chain_se": 299.0740978456826
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 477.56100894585757,
+          "chain_se": 224.85493237509763
+        },
+        "B_halo_over_free": {
+          "mean": 1.8549108102299592,
+          "chain_se": 0.14165071347620517
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -1.5636302771679795,
+          "chain_se": 0.6731136510941292
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -0.7112442295427823,
+          "chain_se": 0.3335690291774673
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.4178666288614882,
+          "chain_se": 0.14117646762310995
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -1.5113822675978985,
+          "chain_se": 0.6820768773096976
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.2570447780287868,
+          "chain_se": 0.09553869372653384
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.1811935872306185,
+          "chain_se": 0.11361136445383706
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -1.8628574801970594,
+          "chain_se": 0.8405597114942187
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -0.7206597030526047,
+          "chain_se": 0.29502245823235845
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.45320759037762504,
+          "chain_se": 0.17016052874250892
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -1.805593181324713,
+          "chain_se": 0.8528269581862058
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.2436750475115801,
+          "chain_se": 0.07881468818422144
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.1990779242753653,
+          "chain_se": 0.12976518877094362
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.3831076724693747,
+          "chain_se": 0.19253362982661912
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.2310356660991475,
+          "chain_se": 0.10097812632457172
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.1899922917210397,
+          "chain_se": 0.12496130699293224
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.6446378680421234,
+          "chain_se": 0.33729439260683586
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.3736921989595523,
+          "chain_se": 0.2501071809186252
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.2444053966163542,
+          "chain_se": 0.15465546313425524
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.17210795467629292,
+          "chain_se": 0.10483523472749877
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.3504269543153089,
+          "chain_se": 0.16213408277215818
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.2850041809904302,
+          "chain_se": 0.12748502717515914,
+          "denominator_min": 739.7708333333333,
+          "denominator_max": 1319.0
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.5053841865650841,
+          "chain_se": 0.1496062657995315,
+          "denominator_min": 739.7708333333333,
+          "denominator_max": 1319.0
+        },
+        "union_halo_M2_net_capture": {
+          "mean": 0.31804941987475127,
+          "chain_se": 0.22512988499111505,
+          "denominator_min": 527.9166666666665,
+          "denominator_max": 1037.8541666666667
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.4329579105781835,
+          "chain_se": 0.21156858312186813,
+          "denominator_min": 527.9166666666665,
+          "denominator_max": 1037.8541666666667
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.3177105068858142,
+          "chain_se": 0.12044975659068573,
+          "denominator_min": 831.0416666666667,
+          "denominator_max": 1532.9583333333335
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.5569002600237553,
+          "chain_se": 0.15216895719439819,
+          "denominator_min": 831.0416666666667,
+          "denominator_max": 1532.9583333333335
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.42600885579148634,
+          "chain_se": 0.24892586954259652,
+          "denominator_min": 619.1875,
+          "denominator_max": 1251.8125000000002
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.5111854684512427,
+          "chain_se": 0.2012887092147982,
+          "denominator_min": 619.1875,
+          "denominator_max": 1251.8125000000002
+        }
+      },
+      "16": {
+        "union_max_square": {
+          "mean": 7922.135416666667,
+          "chain_se": 2991.1001558921635
+        },
+        "union_square": {
+          "mean": 22995.989583333332,
+          "chain_se": 3301.5660629121803
+        },
+        "union_within": {
+          "mean": 15083.25,
+          "chain_se": 896.9164385026345
+        },
+        "parent_max_square": {
+          "mean": 9030.208333333334,
+          "chain_se": 3216.9111192650785
+        },
+        "parent_square": {
+          "mean": 24396.75,
+          "chain_se": 3518.0978035863295
+        },
+        "parent_within": {
+          "mean": 15466.947916666666,
+          "chain_se": 900.8560492216676
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.8772926519783135,
+          "chain_se": 0.036203568215930786
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9425841385976956,
+          "chain_se": 0.00833476001353579
+        },
+        "free_B": {
+          "mean": 2649.203125,
+          "chain_se": 192.65807417526497
+        },
+        "free_child_H": {
+          "mean": 10457.0,
+          "chain_se": 284.71014705932345
+        },
+        "union_free_M2": {
+          "mean": 5832.197916666667,
+          "chain_se": 2394.6126805417193
+        },
+        "union_free_oracle": {
+          "mean": 7686.125,
+          "chain_se": 3000.535961401573
+        },
+        "union_free_Y1_2": {
+          "mean": 1645.7760416666667,
+          "chain_se": 387.7303006619838
+        },
+        "union_free_K2_over_B": {
+          "mean": 2.9903842940192313,
+          "chain_se": 0.9591532992698901
+        },
+        "union_free_M2_over_B": {
+          "mean": 2.2014914075970173,
+          "chain_se": 0.7825399844854747
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.6212343727575312,
+          "chain_se": 0.10770318150200657
+        },
+        "union_free_oracle_over_B": {
+          "mean": 2.901296970197406,
+          "chain_se": 0.967179694023048
+        },
+        "union_free_linear": {
+          "mean": 1.2618160787922796,
+          "chain_se": 0.18193659048536462
+        },
+        "union_free_linear_square": {
+          "mean": 1.5921798166987244,
+          "chain_se": 0.44778748395158624
+        },
+        "union_free_weighted": {
+          "mean": 0.983840143399813,
+          "chain_se": 0.1423885659243734
+        },
+        "union_free_weighted_square": {
+          "mean": 0.9679414277649645,
+          "chain_se": 0.27198943505662515
+        },
+        "union_free_H_gain": {
+          "mean": 12538.989583333332,
+          "chain_se": 3021.814673378795
+        },
+        "union_free_M2_gain": {
+          "mean": 3182.994791666667,
+          "chain_se": 2212.710086118737
+        },
+        "union_free_oracle_gain": {
+          "mean": 5036.921875,
+          "chain_se": 2817.653390614018
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 4218.007745960188,
+          "chain_se": 1433.4805895175652
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 2564.273455251906,
+          "chain_se": 872.7334337169115
+        },
+        "parent_free_M2": {
+          "mean": 6491.916666666667,
+          "chain_se": 2706.8731462668266
+        },
+        "parent_free_oracle": {
+          "mean": 8776.010416666666,
+          "chain_se": 3249.8354769304688
+        },
+        "parent_free_Y1_2": {
+          "mean": 1687.859375,
+          "chain_se": 408.98651065981716
+        },
+        "parent_free_K2_over_B": {
+          "mean": 3.408650793182699,
+          "chain_se": 1.0135955014880462
+        },
+        "parent_free_M2_over_B": {
+          "mean": 2.4505167630989666,
+          "chain_se": 0.8824979243418056
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.6371196527257607,
+          "chain_se": 0.11448203825465446
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 3.3126981973746035,
+          "chain_se": 1.031412561270768
+        },
+        "parent_free_linear": {
+          "mean": 1.3112670572280998,
+          "chain_se": 0.19129311559403497
+        },
+        "parent_free_linear_square": {
+          "mean": 1.7194212953716408,
+          "chain_se": 0.4895109433225801
+        },
+        "parent_free_weighted": {
+          "mean": 1.0297226279877827,
+          "chain_se": 0.15414366999309795
+        },
+        "parent_free_weighted_square": {
+          "mean": 1.0603286905900655,
+          "chain_se": 0.308393206118671
+        },
+        "parent_free_H_gain": {
+          "mean": 13939.75,
+          "chain_se": 3239.087441815853
+        },
+        "parent_free_M2_gain": {
+          "mean": 3842.713541666667,
+          "chain_se": 2520.469460927229
+        },
+        "parent_free_oracle_gain": {
+          "mean": 6126.807291666666,
+          "chain_se": 3066.225099121038
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 4555.096268890099,
+          "chain_se": 1568.5152423757454
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 2809.02608063836,
+          "chain_se": 985.196917188949
+        },
+        "halo_B": {
+          "mean": 5470.776041666667,
+          "chain_se": 661.0942904674581
+        },
+        "halo_child_H": {
+          "mean": 14748.885416666666,
+          "chain_se": 794.4376768071413
+        },
+        "union_halo_M2": {
+          "mean": 7009.3125,
+          "chain_se": 2808.9424737435934
+        },
+        "union_halo_oracle": {
+          "mean": 7908.046875,
+          "chain_se": 2991.4768284227503
+        },
+        "union_halo_Y1_2": {
+          "mean": 4709.786458333333,
+          "chain_se": 1578.4774617489315
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.448082567505943,
+          "chain_se": 0.4034434520943111
+        },
+        "union_halo_M2_over_B": {
+          "mean": 1.2812281926029307,
+          "chain_se": 0.3855970971167257
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 0.8608991525996559,
+          "chain_se": 0.19643584296066863
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.445507331093528,
+          "chain_se": 0.40385767236140263
+        },
+        "union_halo_linear": {
+          "mean": 1.0399910852195335,
+          "chain_se": 0.1406408756526535
+        },
+        "union_halo_linear_square": {
+          "mean": 1.0815814573361031,
+          "chain_se": 0.2824631054573409
+        },
+        "union_halo_weighted": {
+          "mean": 0.8371257413375691,
+          "chain_se": 0.11157275162234266
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.7007795068099747,
+          "chain_se": 0.1803587679649237
+        },
+        "union_halo_H_gain": {
+          "mean": 8247.104166666666,
+          "chain_se": 2523.6656895020374
+        },
+        "union_halo_M2_gain": {
+          "mean": 1538.536458333333,
+          "chain_se": 2174.839303603981
+        },
+        "union_halo_oracle_gain": {
+          "mean": 2437.270833333333,
+          "chain_se": 2360.850183658631
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 5917.0899239052715,
+          "chain_se": 2175.926784954898
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 3833.8077363469924,
+          "chain_se": 1395.9417829176086
+        },
+        "parent_halo_M2": {
+          "mean": 8055.046875,
+          "chain_se": 3045.1270946986497
+        },
+        "parent_halo_oracle": {
+          "mean": 9015.895833333334,
+          "chain_se": 3218.1607839288345
+        },
+        "parent_halo_Y1_2": {
+          "mean": 4889.927083333333,
+          "chain_se": 1636.202244625954
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 1.6506265773918043,
+          "chain_se": 0.415391615852688
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.472377376381512,
+          "chain_se": 0.40089413076390173
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 0.8938269536333681,
+          "chain_se": 0.20243157391355202
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 1.6480104037647005,
+          "chain_se": 0.41591295644450504
+        },
+        "parent_halo_linear": {
+          "mean": 1.1027471246400609,
+          "chain_se": 0.1380962482374602
+        },
+        "parent_halo_linear_square": {
+          "mean": 1.2160512209019219,
+          "chain_se": 0.29496354192393104
+        },
+        "parent_halo_weighted": {
+          "mean": 0.8852167749462038,
+          "chain_se": 0.12062671976188805
+        },
+        "parent_halo_weighted_square": {
+          "mean": 0.783608738646158,
+          "chain_se": 0.20631337530842866
+        },
+        "parent_halo_H_gain": {
+          "mean": 9647.864583333334,
+          "chain_se": 2730.2814182280467
+        },
+        "parent_halo_M2_gain": {
+          "mean": 2584.270833333333,
+          "chain_se": 2393.903425987717
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 3545.119791666667,
+          "chain_se": 2572.31388536732
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 6652.743884749733,
+          "chain_se": 2349.8271738025373
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 4286.947913426038,
+          "chain_se": 1597.9238104100355
+        },
+        "B_halo_over_free": {
+          "mean": 2.0650647698698705,
+          "chain_se": 0.12623790758534034
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -1.5423017265132883,
+          "chain_se": 0.564148351402614
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -0.9202632149940866,
+          "chain_se": 0.399360795997039
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.23966477984212464,
+          "chain_se": 0.09279147797024893
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -1.4557896391038778,
+          "chain_se": 0.5745443798510586
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.5105983593626213,
+          "chain_se": 0.1707879202674074
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.2671619209549898,
+          "chain_se": 0.09402645361161138
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -1.7580242157908945,
+          "chain_se": 0.6072380937483701
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -0.9781393867174546,
+          "chain_se": 0.483052396174982
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.2567073009076074,
+          "chain_se": 0.09233499599792723
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -1.664687793609903,
+          "chain_se": 0.6262052072844092
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.5033700744697189,
+          "chain_se": 0.199558009494072
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.2767199519439075,
+          "chain_se": 0.10393290381964887
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.24902535550194926,
+          "chain_se": 0.1485008844389127
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.12724147867291635,
+          "chain_se": 0.056679886054364664
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.09238726282510101,
+          "chain_se": 0.04130375474907666
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.4114012271771976,
+          "chain_se": 0.11279305769880082
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.19114918377858126,
+          "chain_se": 0.06777959593171559
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.13446976356581875,
+          "chain_se": 0.039941260977562676
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.08282923183618329,
+          "chain_se": 0.030669657594350905
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.2025030726711725,
+          "chain_se": 0.043367561554776876
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.2538477897690787,
+          "chain_se": 0.1332779411707105,
+          "denominator_min": 9663.041666666668,
+          "denominator_max": 14267.625000000002
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.4017007783222831,
+          "chain_se": 0.1464902652779366,
+          "denominator_min": 9663.041666666668,
+          "denominator_max": 14267.625000000002
+        },
+        "union_halo_M2_net_capture": {
+          "mean": 0.18655475027850682,
+          "chain_se": 0.25453284179414787,
+          "denominator_min": 5814.145833333334,
+          "denominator_max": 9566.000000000002
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.29553050186807994,
+          "chain_se": 0.2425884160403714,
+          "denominator_min": 5814.145833333334,
+          "denominator_max": 9566.000000000002
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.2756658865235508,
+          "chain_se": 0.13387691715159059,
+          "denominator_min": 10900.416666666668,
+          "denominator_max": 15955.500000000002
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.4395206005607465,
+          "chain_se": 0.13232711481546647,
+          "denominator_min": 10900.416666666668,
+          "denominator_max": 15955.500000000002
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.26785936006996364,
+          "chain_se": 0.2054551152497507,
+          "denominator_min": 7051.520833333334,
+          "denominator_max": 11253.875000000002
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.3674512386700425,
+          "chain_se": 0.19438735856358308,
+          "denominator_min": 7051.520833333334,
+          "denominator_max": 11253.875000000002
+        }
+      }
+    },
+    "128": {
+      "8": {
+        "union_max_square": {
+          "mean": 385.1145833333333,
+          "chain_se": 61.93426113083871
+        },
+        "union_square": {
+          "mean": 1512.03125,
+          "chain_se": 101.47161478349922
+        },
+        "union_within": {
+          "mean": 1091.1666666666667,
+          "chain_se": 35.37841377815474
+        },
+        "parent_max_square": {
+          "mean": 522.5625,
+          "chain_se": 96.42763134049031
+        },
+        "parent_square": {
+          "mean": 1659.375,
+          "chain_se": 119.35297026222968
+        },
+        "parent_within": {
+          "mean": 1124.9270833333333,
+          "chain_se": 37.207387014375335
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.7369732488139377,
+          "chain_se": 0.13599081855984457
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9112052730696798,
+          "chain_se": 0.033473041490876966
+        },
+        "free_B": {
+          "mean": 226.515625,
+          "chain_se": 13.668535306384324
+        },
+        "free_child_H": {
+          "mean": 866.9270833333334,
+          "chain_se": 14.844824522511718
+        },
+        "union_free_M2": {
+          "mean": 307.2239583333333,
+          "chain_se": 55.596946197001614
+        },
+        "union_free_oracle": {
+          "mean": 373.4895833333333,
+          "chain_se": 62.800927883023746
+        },
+        "union_free_Y1_2": {
+          "mean": 121.91145833333333,
+          "chain_se": 12.708242614088766
+        },
+        "union_free_K2_over_B": {
+          "mean": 1.7001678508197098,
+          "chain_se": 0.17147771042728466
+        },
+        "union_free_M2_over_B": {
+          "mean": 1.3563036030443079,
+          "chain_se": 0.1687257446029883
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.5382033064312156,
+          "chain_se": 0.024080434826632285
+        },
+        "union_free_oracle_over_B": {
+          "mean": 1.6488468878618563,
+          "chain_se": 0.17819003702103425
+        },
+        "union_free_linear": {
+          "mean": 1.0464100478014513,
+          "chain_se": 0.06658632959744404
+        },
+        "union_free_linear_square": {
+          "mean": 1.0949739881398357,
+          "chain_se": 0.13866303317304043
+        },
+        "union_free_weighted": {
+          "mean": 0.7916952634125426,
+          "chain_se": 0.04275250625275496
+        },
+        "union_free_weighted_square": {
+          "mean": 0.6267813901098552,
+          "chain_se": 0.06761080253865377
+        },
+        "union_free_H_gain": {
+          "mean": 645.1041666666666,
+          "chain_se": 87.82509918511354
+        },
+        "union_free_M2_gain": {
+          "mean": 80.70833333333331,
+          "chain_se": 42.29603130700229
+        },
+        "union_free_oracle_gain": {
+          "mean": 146.97395833333331,
+          "chain_se": 49.20748465654344
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 248.02871728223747,
+          "chain_se": 45.93951593521835
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 141.9757783191027,
+          "chain_se": 23.431651220842255
+        },
+        "parent_free_M2": {
+          "mean": 432.0364583333333,
+          "chain_se": 113.50403129599715
+        },
+        "parent_free_oracle": {
+          "mean": 508.2395833333333,
+          "chain_se": 97.21642371721242
+        },
+        "parent_free_Y1_2": {
+          "mean": 138.13541666666666,
+          "chain_se": 12.864300772875309
+        },
+        "parent_free_K2_over_B": {
+          "mean": 2.306960060702214,
+          "chain_se": 0.3808077142753693
+        },
+        "parent_free_M2_over_B": {
+          "mean": 1.907314156952013,
+          "chain_se": 0.4626828185089126
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.6098273205950656,
+          "chain_se": 0.04481518853218768
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 2.2437285875238553,
+          "chain_se": 0.3845441151458774
+        },
+        "parent_free_linear": {
+          "mean": 1.163698989775358,
+          "chain_se": 0.08938237473605988
+        },
+        "parent_free_linear_square": {
+          "mean": 1.3541953388041887,
+          "chain_se": 0.2110366793707528
+        },
+        "parent_free_weighted": {
+          "mean": 0.8805834533452244,
+          "chain_se": 0.05973921832528417
+        },
+        "parent_free_weighted_square": {
+          "mean": 0.775427218305401,
+          "chain_se": 0.10513218701124316
+        },
+        "parent_free_H_gain": {
+          "mean": 792.4479166666666,
+          "chain_se": 107.9770799970416
+        },
+        "parent_free_M2_gain": {
+          "mean": 205.52083333333331,
+          "chain_se": 108.86802368937927
+        },
+        "parent_free_oracle_gain": {
+          "mean": 281.7239583333333,
+          "chain_se": 91.7757830378665
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 306.7464035413176,
+          "chain_se": 62.05145933244548
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 175.64638099645933,
+          "chain_se": 29.372533077857284
+        },
+        "halo_B": {
+          "mean": 379.796875,
+          "chain_se": 27.710177237362462
+        },
+        "halo_child_H": {
+          "mean": 1076.78125,
+          "chain_se": 33.0940352521542
+        },
+        "union_halo_M2": {
+          "mean": 341.375,
+          "chain_se": 57.05839679250768
+        },
+        "union_halo_oracle": {
+          "mean": 382.8802083333333,
+          "chain_se": 61.34049636366358
+        },
+        "union_halo_Y1_2": {
+          "mean": 260.7083333333333,
+          "chain_se": 30.9347063132576
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.0140014536278987,
+          "chain_se": 0.09062797491497124
+        },
+        "union_halo_M2_over_B": {
+          "mean": 0.8988357263339779,
+          "chain_se": 0.09155783250411353
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 0.6864414914770779,
+          "chain_se": 0.044934147302431365
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.0081183746794475,
+          "chain_se": 0.0899226439526033
+        },
+        "union_halo_linear": {
+          "mean": 0.8954098931751897,
+          "chain_se": 0.04107824926155402
+        },
+        "union_halo_linear_square": {
+          "mean": 0.8017588767960047,
+          "chain_se": 0.07302124882920033
+        },
+        "union_halo_weighted": {
+          "mean": 0.7036965373015457,
+          "chain_se": 0.022143713305764593
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.49518881661018566,
+          "chain_se": 0.03113815384880977
+        },
+        "union_halo_H_gain": {
+          "mean": 435.25,
+          "chain_se": 68.69204470103047
+        },
+        "union_halo_M2_gain": {
+          "mean": -38.421875,
+          "chain_se": 31.883468799399676
+        },
+        "union_halo_oracle_gain": {
+          "mean": 3.0833333333333144,
+          "chain_se": 34.46181036593866
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 304.5055159106326,
+          "chain_se": 48.415895501264956
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 188.0711650834966,
+          "chain_se": 25.332294907385215
+        },
+        "parent_halo_M2": {
+          "mean": 455.9479166666667,
+          "chain_se": 110.72618298151643
+        },
+        "parent_halo_oracle": {
+          "mean": 520.3489583333334,
+          "chain_se": 96.99052293762287
+        },
+        "parent_halo_Y1_2": {
+          "mean": 294.5364583333333,
+          "chain_se": 35.17068106591945
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 1.3758999465174642,
+          "chain_se": 0.2125840203722302
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.200504655723317,
+          "chain_se": 0.2608409911069321
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 0.7755104839483824,
+          "chain_se": 0.06608798160341896
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 1.3700717214519824,
+          "chain_se": 0.21412158849154808
+        },
+        "parent_halo_linear": {
+          "mean": 0.9836266376077949,
+          "chain_se": 0.06280556952109799
+        },
+        "parent_halo_linear_square": {
+          "mean": 0.9675213622116162,
+          "chain_se": 0.1257444169735004
+        },
+        "parent_halo_weighted": {
+          "mean": 0.7848623986030747,
+          "chain_se": 0.040093397405092296
+        },
+        "parent_halo_weighted_square": {
+          "mean": 0.6160089847409718,
+          "chain_se": 0.06332038189355552
+        },
+        "parent_halo_H_gain": {
+          "mean": 582.59375,
+          "chain_se": 91.45194014765823
+        },
+        "parent_halo_M2_gain": {
+          "mean": 76.15104166666669,
+          "chain_se": 101.29839579299556
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 140.55208333333337,
+          "chain_se": 84.50310587394854
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 367.46158986371495,
+          "chain_se": 65.25967853783007
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 233.95828737654375,
+          "chain_se": 32.58696058155134
+        },
+        "B_halo_over_free": {
+          "mean": 1.6766917293233083,
+          "chain_se": 0.0320199002740015
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -0.686166397191811,
+          "chain_se": 0.08329353723428613
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -0.45746787671032996,
+          "chain_se": 0.07813072644406455
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.14823818504586228,
+          "chain_se": 0.03610081164472632
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -0.6407285131824088,
+          "chain_se": 0.08995411618184601
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.29321511134383105,
+          "chain_se": 0.068093033520868
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.13159257349966957,
+          "chain_se": 0.04318128240866661
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -0.9310601141847499,
+          "chain_se": 0.1700731918350921
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -0.7068095012286959,
+          "chain_se": 0.20518841012059635
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.1656831633533168,
+          "chain_se": 0.036029103049779014
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -0.8736568660718729,
+          "chain_se": 0.1721078735499671
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.3866739765925725,
+          "chain_se": 0.09978233944119198
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.1594182335644292,
+          "chain_se": 0.04878401452939751
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.551010553907705,
+          "chain_se": 0.45153940948327786
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.25922135066435303,
+          "chain_se": 0.12520295290804964
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.14864582819554573,
+          "chain_se": 0.08181956027025197
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.594881699661999,
+          "chain_se": 0.4079859707611589
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.3016689293893391,
+          "chain_se": 0.27085031075952964
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.16576248541561156,
+          "chain_se": 0.10305711856640642
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.12082016813078611,
+          "chain_se": 0.0705097278607282
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.3619533467725349,
+          "chain_se": 0.2384503590760232
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.12510899402551265,
+          "chain_se": 0.05331989135106012,
+          "denominator_min": 594.4374999999999,
+          "denominator_max": 714.3750000000001
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.22782980784756982,
+          "chain_se": 0.04668581470939207,
+          "denominator_min": 594.4374999999999,
+          "denominator_max": 714.3750000000001
+        },
+        "union_halo_M2_net_capture": {
+          "mean": -0.0882754164273406,
+          "chain_se": 0.08694378589571103,
+          "denominator_min": 397.4791666666665,
+          "denominator_max": 490.3333333333335
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.007084051311506754,
+          "chain_se": 0.07757090596332987,
+          "denominator_min": 397.4791666666665,
+          "denominator_max": 490.3333333333335
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.25934932632270785,
+          "chain_se": 0.10669207386320863,
+          "denominator_min": 710.1249999999999,
+          "denominator_max": 872.5625
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.3555110088728229,
+          "chain_se": 0.07671760105556352,
+          "denominator_min": 710.1249999999999,
+          "denominator_max": 872.5625
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.130710364926961,
+          "chain_se": 0.15342602919152123,
+          "denominator_min": 513.1666666666665,
+          "denominator_max": 655.2916666666667
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.24125230202578277,
+          "chain_se": 0.11295136318934301,
+          "denominator_min": 513.1666666666665,
+          "denominator_max": 655.2916666666667
+        }
+      },
+      "16": {
+        "union_max_square": {
+          "mean": 7305.34375,
+          "chain_se": 2626.573543285579
+        },
+        "union_square": {
+          "mean": 22600.479166666668,
+          "chain_se": 3661.644153950005
+        },
+        "union_within": {
+          "mean": 15430.760416666666,
+          "chain_se": 1464.0155565446314
+        },
+        "parent_max_square": {
+          "mean": 7836.921875,
+          "chain_se": 2998.428004873037
+        },
+        "parent_square": {
+          "mean": 23482.760416666668,
+          "chain_se": 4133.750303688189
+        },
+        "parent_within": {
+          "mean": 15723.697916666666,
+          "chain_se": 1552.1990804505597
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.9321700364660073,
+          "chain_se": 0.03151798813580799
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9624285546356037,
+          "chain_se": 0.014993096658013521
+        },
+        "free_B": {
+          "mean": 2920.390625,
+          "chain_se": 375.53169175673025
+        },
+        "free_child_H": {
+          "mean": 10780.260416666666,
+          "chain_se": 515.5385738806116
+        },
+        "union_free_M2": {
+          "mean": 5226.833333333333,
+          "chain_se": 2071.1916060042713
+        },
+        "union_free_oracle": {
+          "mean": 6977.578125,
+          "chain_se": 2544.211607139684
+        },
+        "union_free_Y1_2": {
+          "mean": 1725.9791666666667,
+          "chain_se": 369.3807694399252
+        },
+        "union_free_K2_over_B": {
+          "mean": 2.5014954121077553,
+          "chain_se": 0.5963102283694166
+        },
+        "union_free_M2_over_B": {
+          "mean": 1.789771987551608,
+          "chain_se": 0.4895589925620059
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.5910096929812828,
+          "chain_se": 0.05201466847520955
+        },
+        "union_free_oracle_over_B": {
+          "mean": 2.3892619245071027,
+          "chain_se": 0.5763255106438764
+        },
+        "union_free_linear": {
+          "mean": 1.146551252662845,
+          "chain_se": 0.10182920446873879
+        },
+        "union_free_linear_square": {
+          "mean": 1.314579774982739,
+          "chain_se": 0.23515517268470199
+        },
+        "union_free_weighted": {
+          "mean": 0.9108762377249785,
+          "chain_se": 0.08219330678828005
+        },
+        "union_free_weighted_square": {
+          "mean": 0.8296955204520116,
+          "chain_se": 0.15112292029502458
+        },
+        "union_free_H_gain": {
+          "mean": 11820.218750000002,
+          "chain_se": 3147.0056858518465
+        },
+        "union_free_M2_gain": {
+          "mean": 2306.442708333333,
+          "chain_se": 1729.2682929551975
+        },
+        "union_free_oracle_gain": {
+          "mean": 4057.1875,
+          "chain_se": 2169.680355427168
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 3839.0864506742005,
+          "chain_se": 1156.3278073793936
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 2423.0350195325505,
+          "chain_se": 752.0065118610063
+        },
+        "parent_free_M2": {
+          "mean": 5625.614583333333,
+          "chain_se": 2451.8444649765606
+        },
+        "parent_free_oracle": {
+          "mean": 7435.4375,
+          "chain_se": 2906.105752328612
+        },
+        "parent_free_Y1_2": {
+          "mean": 1725.9791666666667,
+          "chain_se": 369.3807694399252
+        },
+        "parent_free_K2_over_B": {
+          "mean": 2.683518364944758,
+          "chain_se": 0.7074170882376413
+        },
+        "parent_free_M2_over_B": {
+          "mean": 1.9263226416272081,
+          "chain_se": 0.6027645585561827
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.5910096929812828,
+          "chain_se": 0.05201466847520955
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 2.54604210695273,
+          "chain_se": 0.6847927620811016
+        },
+        "parent_free_linear": {
+          "mean": 1.180280738659361,
+          "chain_se": 0.12048830868794022
+        },
+        "parent_free_linear_square": {
+          "mean": 1.3930626220502869,
+          "chain_se": 0.28673002935939945
+        },
+        "parent_free_weighted": {
+          "mean": 0.9355628995961822,
+          "chain_se": 0.09466129367702793
+        },
+        "parent_free_weighted_square": {
+          "mean": 0.8752779391008161,
+          "chain_se": 0.17857933782047877
+        },
+        "parent_free_H_gain": {
+          "mean": 12702.500000000002,
+          "chain_se": 3618.4540924102116
+        },
+        "parent_free_M2_gain": {
+          "mean": 2705.223958333333,
+          "chain_se": 2105.9009828249023
+        },
+        "parent_free_oracle_gain": {
+          "mean": 4515.046875,
+          "chain_se": 2534.090173366875
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 4068.287021473576,
+          "chain_se": 1347.3449030374468
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 2556.153487619344,
+          "chain_se": 851.684348700108
+        },
+        "halo_B": {
+          "mean": 5709.083333333333,
+          "chain_se": 1122.4246849298374
+        },
+        "halo_child_H": {
+          "mean": 15125.0,
+          "chain_se": 1372.5249748695378
+        },
+        "union_halo_M2": {
+          "mean": 6455.947916666667,
+          "chain_se": 2616.5541207467654
+        },
+        "union_halo_oracle": {
+          "mean": 7220.453125,
+          "chain_se": 2610.0798310329965
+        },
+        "union_halo_Y1_2": {
+          "mean": 4720.265625,
+          "chain_se": 1770.68019729255
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.2796001255309521,
+          "chain_se": 0.23086486209874632
+        },
+        "union_halo_M2_over_B": {
+          "mean": 1.1308204031587092,
+          "chain_se": 0.24095372629363102
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 0.8267992161613803,
+          "chain_se": 0.15298146361429615
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.2647307288093537,
+          "chain_se": 0.229867473875425
+        },
+        "union_halo_linear": {
+          "mean": 0.9753008205640235,
+          "chain_se": 0.08914300709596765
+        },
+        "union_halo_linear_square": {
+          "mean": 0.9512116905928575,
+          "chain_se": 0.1739069739538079
+        },
+        "union_halo_weighted": {
+          "mean": 0.7870421407604087,
+          "chain_se": 0.07362530120320758
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.619435331332727,
+          "chain_se": 0.1144078205122809
+        },
+        "union_halo_H_gain": {
+          "mean": 7475.479166666668,
+          "chain_se": 2327.348846713117
+        },
+        "union_halo_M2_gain": {
+          "mean": 746.8645833333339,
+          "chain_se": 1547.7107397756622
+        },
+        "union_halo_oracle_gain": {
+          "mean": 1511.369791666667,
+          "chain_se": 1522.6293459815295
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 5430.546809235506,
+          "chain_se": 2041.1362431697185
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 3536.4079261894826,
+          "chain_se": 1324.1564792216996
+        },
+        "parent_halo_M2": {
+          "mean": 6929.828125,
+          "chain_se": 3034.0786522142544
+        },
+        "parent_halo_oracle": {
+          "mean": 7738.796875,
+          "chain_se": 2973.6154828689073
+        },
+        "parent_halo_Y1_2": {
+          "mean": 4727.432291666667,
+          "chain_se": 1782.3142614895346
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 1.3727110671590594,
+          "chain_se": 0.2757081087030762
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.213825008393058,
+          "chain_se": 0.2964054186463952
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 0.8280545256827571,
+          "chain_se": 0.1547804069271383
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 1.355523544351837,
+          "chain_se": 0.2727979607833986
+        },
+        "parent_halo_linear": {
+          "mean": 1.0075781938625432,
+          "chain_se": 0.10804979424670265
+        },
+        "parent_halo_linear_square": {
+          "mean": 1.0152138167473048,
+          "chain_se": 0.21607803176404802
+        },
+        "parent_halo_weighted": {
+          "mean": 0.8119587477615774,
+          "chain_se": 0.0865450716150718
+        },
+        "parent_halo_weighted_square": {
+          "mean": 0.6592770080665489,
+          "chain_se": 0.138303987738841
+        },
+        "parent_halo_H_gain": {
+          "mean": 8357.760416666668,
+          "chain_se": 2786.8649147491697
+        },
+        "parent_halo_M2_gain": {
+          "mean": 1220.744791666667,
+          "chain_se": 1936.3395732968
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 2029.713541666667,
+          "chain_se": 1867.3463495235092
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 5795.940280961759,
+          "chain_se": 2349.9996585816302
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 3763.8673788025994,
+          "chain_se": 1503.6948710733334
+        },
+        "B_halo_over_free": {
+          "mean": 1.9549040064917114,
+          "chain_se": 0.1579831501883256
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -1.2218952865768031,
+          "chain_se": 0.37820648623058767
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -0.6589515843928988,
+          "chain_se": 0.30242451036172946
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.2357895231800975,
+          "chain_se": 0.11116971337665273
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -1.124531195697749,
+          "chain_se": 0.3570090174162683
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.36336808438988155,
+          "chain_se": 0.12054302927153641
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.21026018911928457,
+          "chain_se": 0.06521817056955642
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -1.3108072977856984,
+          "chain_se": 0.4416795225141925
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -0.7124976332341502,
+          "chain_se": 0.3517460603082015
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.23704483270147425,
+          "chain_se": 0.11287323911357336
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -1.1905185626008932,
+          "chain_se": 0.42012405187750923
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.37784880530298204,
+          "chain_se": 0.12939787066088002
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.2160009310342672,
+          "chain_se": 0.06714211184785238
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.13655065407560008,
+          "chain_se": 0.12405202656677258
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.07848284706754782,
+          "chain_se": 0.058933996102845256
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.045582418648804524,
+          "chain_se": 0.02917708410400868
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.15678018244562741,
+          "chain_se": 0.12191524157549202
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.08300460523434872,
+          "chain_se": 0.06740471751087132
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.06400212615444734,
+          "chain_se": 0.046599432300680005
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.039841676733821885,
+          "chain_se": 0.024760390985544615
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.09079281554248331,
+          "chain_se": 0.055531150262136
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.19512690561106008,
+          "chain_se": 0.09855526805342185,
+          "denominator_min": 9127.187500000002,
+          "denominator_max": 14087.541666666668
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.3432413211472926,
+          "chain_se": 0.09857910897813386,
+          "denominator_min": 9127.187500000002,
+          "denominator_max": 14087.541666666668
+        },
+        "union_halo_M2_net_capture": {
+          "mean": 0.09990859002906732,
+          "chain_se": 0.17634522843871478,
+          "denominator_min": 5436.458333333334,
+          "denominator_max": 9171.020833333334
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.20217697862177175,
+          "chain_se": 0.16135395055200102,
+          "denominator_min": 5436.458333333334,
+          "denominator_max": 9171.020833333334
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.21296783769599154,
+          "chain_se": 0.10946476135316142,
+          "denominator_min": 9622.979166666666,
+          "denominator_max": 15269.270833333332
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.35544553237551657,
+          "chain_se": 0.10556563247105842,
+          "denominator_min": 9622.979166666666,
+          "denominator_max": 15269.270833333332
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.14606123301073728,
+          "chain_se": 0.19012227839902454,
+          "denominator_min": 5932.249999999998,
+          "denominator_max": 10352.749999999998
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.2428537599162455,
+          "chain_se": 0.16453747110601913,
+          "denominator_min": 5932.249999999998,
+          "denominator_max": 10352.749999999998
+        }
+      },
+      "32": {
+        "union_max_square": {
+          "mean": 107392.91145833333,
+          "chain_se": 40958.07890204856
+        },
+        "union_square": {
+          "mean": 321010.4895833333,
+          "chain_se": 57942.87315304179
+        },
+        "union_within": {
+          "mean": 216645.17708333334,
+          "chain_se": 24278.582630631656
+        },
+        "parent_max_square": {
+          "mean": 117826.60416666667,
+          "chain_se": 46968.267860471366
+        },
+        "parent_square": {
+          "mean": 336215.46875,
+          "chain_se": 64500.64978929446
+        },
+        "parent_within": {
+          "mean": 220981.73958333334,
+          "chain_se": 25583.935851785875
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.911448753173139,
+          "chain_se": 0.023783315885244398
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9547760868255212,
+          "chain_se": 0.014263438057333842
+        },
+        "free_B": {
+          "mean": 39537.447916666664,
+          "chain_se": 6499.072598491438
+        },
+        "free_child_H": {
+          "mean": 140403.0,
+          "chain_se": 8943.926337833309
+        },
+        "union_free_M2": {
+          "mean": 83843.921875,
+          "chain_se": 35550.14080643251
+        },
+        "union_free_oracle": {
+          "mean": 105117.98958333333,
+          "chain_se": 40184.37589788361
+        },
+        "union_free_Y1_2": {
+          "mean": 23111.166666666668,
+          "chain_se": 7200.603062806543
+        },
+        "union_free_K2_over_B": {
+          "mean": 2.71623276455997,
+          "chain_se": 0.6706138453220325
+        },
+        "union_free_M2_over_B": {
+          "mean": 2.120620482427656,
+          "chain_se": 0.6077107956333728
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.5845386559946465,
+          "chain_se": 0.09294095959659937
+        },
+        "union_free_oracle_over_B": {
+          "mean": 2.6586943549035134,
+          "chain_se": 0.6543182316724043
+        },
+        "union_free_linear": {
+          "mean": 1.2554544201193545,
+          "chain_se": 0.1763779694506918
+        },
+        "union_free_linear_square": {
+          "mean": 1.5761658009972246,
+          "chain_se": 0.4238981922101903
+        },
+        "union_free_weighted": {
+          "mean": 0.9781675563076894,
+          "chain_se": 0.14014447846099828
+        },
+        "union_free_weighted_square": {
+          "mean": 0.9568117682129567,
+          "chain_se": 0.26074673180581714
+        },
+        "union_free_H_gain": {
+          "mean": 180607.4895833333,
+          "chain_se": 49184.408487149616
+        },
+        "union_free_M2_gain": {
+          "mean": 44306.473958333336,
+          "chain_se": 29061.69938236522
+        },
+        "union_free_oracle_gain": {
+          "mean": 65580.54166666666,
+          "chain_se": 33755.19704430471
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 62317.57326495896,
+          "chain_se": 25670.424038450758
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 37829.89545177351,
+          "chain_se": 15537.321546270798
+        },
+        "parent_free_M2": {
+          "mean": 90096.734375,
+          "chain_se": 40159.16550754776
+        },
+        "parent_free_oracle": {
+          "mean": 115425.41666666667,
+          "chain_se": 45973.82686809201
+        },
+        "parent_free_Y1_2": {
+          "mean": 23660.005208333332,
+          "chain_se": 7704.895920469249
+        },
+        "parent_free_K2_over_B": {
+          "mean": 2.9801266995029767,
+          "chain_se": 0.7871917772449719
+        },
+        "parent_free_M2_over_B": {
+          "mean": 2.278769600023185,
+          "chain_se": 0.7029708017167955
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.5984201422965306,
+          "chain_se": 0.10406652673925447
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 2.9193947194049947,
+          "chain_se": 0.7653109243061019
+        },
+        "parent_free_linear": {
+          "mean": 1.294538710066286,
+          "chain_se": 0.19518797267348661
+        },
+        "parent_free_linear_square": {
+          "mean": 1.6758304718600836,
+          "chain_se": 0.4849062280326131
+        },
+        "parent_free_weighted": {
+          "mean": 1.0128093337853044,
+          "chain_se": 0.15397707686023998
+        },
+        "parent_free_weighted_square": {
+          "mean": 1.0257827466026321,
+          "chain_se": 0.2969431783511698
+        },
+        "parent_free_H_gain": {
+          "mean": 195812.46875,
+          "chain_se": 55664.49172016682
+        },
+        "parent_free_M2_gain": {
+          "mean": 50559.286458333336,
+          "chain_se": 33666.97179815886
+        },
+        "parent_free_oracle_gain": {
+          "mean": 75887.96875,
+          "chain_se": 39521.044266272205
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 66258.05999833098,
+          "chain_se": 28674.957926885458
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 40556.831917616844,
+          "chain_se": 17368.29441171672
+        },
+        "halo_B": {
+          "mean": 85550.29166666667,
+          "chain_se": 18656.57738902178
+        },
+        "halo_child_H": {
+          "mean": 212984.65625,
+          "chain_se": 22929.46131023446
+        },
+        "union_halo_M2": {
+          "mean": 94975.14583333333,
+          "chain_se": 34032.66657922945
+        },
+        "union_halo_oracle": {
+          "mean": 107203.109375,
+          "chain_se": 41006.907113192414
+        },
+        "union_halo_Y1_2": {
+          "mean": 73974.84375,
+          "chain_se": 28317.718298507494
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.2553190569679529,
+          "chain_se": 0.24210883684433712
+        },
+        "union_halo_M2_over_B": {
+          "mean": 1.1101674112741675,
+          "chain_se": 0.1934135921375809
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 0.8646942319990142,
+          "chain_se": 0.16895241705721448
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.2531004545571878,
+          "chain_se": 0.2433898757855756
+        },
+        "union_halo_linear": {
+          "mean": 0.9783922079190613,
+          "chain_se": 0.07746316104958871
+        },
+        "union_halo_linear_square": {
+          "mean": 0.9572513125167358,
+          "chain_se": 0.150640430074476
+        },
+        "union_halo_weighted": {
+          "mean": 0.8116343410032093,
+          "chain_se": 0.08732157765407493
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.6587503034957138,
+          "chain_se": 0.136197298505579
+        },
+        "union_halo_H_gain": {
+          "mean": 108025.83333333331,
+          "chain_se": 35085.07192312581
+        },
+        "union_halo_M2_gain": {
+          "mean": 9424.854166666657,
+          "chain_se": 16575.897891939094
+        },
+        "union_halo_oracle_gain": {
+          "mean": 21652.81770833333,
+          "chain_se": 22574.582682704426
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 81893.12898410624,
+          "chain_se": 27731.196349474118
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 56356.280599563506,
+          "chain_se": 22151.800762214512
+        },
+        "parent_halo_M2": {
+          "mean": 101514.72395833333,
+          "chain_se": 37089.13016761228
+        },
+        "parent_halo_oracle": {
+          "mean": 117588.79166666667,
+          "chain_se": 47128.52558944213
+        },
+        "parent_halo_Y1_2": {
+          "mean": 75995.390625,
+          "chain_se": 30126.48875275553
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 1.3772788130958058,
+          "chain_se": 0.29434761636273044
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.1866087418365512,
+          "chain_se": 0.21809476468463257
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 0.8883124667897586,
+          "chain_se": 0.18833608193568552
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 1.3744990154426708,
+          "chain_se": 0.2972906195573078
+        },
+        "parent_halo_linear": {
+          "mean": 1.0072605312920901,
+          "chain_se": 0.08333269072977469
+        },
+        "parent_halo_linear_square": {
+          "mean": 1.0145737778988237,
+          "chain_se": 0.1670844485137357
+        },
+        "parent_halo_weighted": {
+          "mean": 0.8427876482988963,
+          "chain_se": 0.09953782955648834
+        },
+        "parent_halo_weighted_square": {
+          "mean": 0.7102910201251841,
+          "chain_se": 0.1610149741109325
+        },
+        "parent_halo_H_gain": {
+          "mean": 123230.8125,
+          "chain_se": 41686.79565710108
+        },
+        "parent_halo_M2_gain": {
+          "mean": 15964.432291666657,
+          "chain_se": 19774.94387371908
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 32038.5,
+          "chain_se": 28815.964403505037
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 86797.08261659626,
+          "chain_se": 29840.372034927008
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 60765.603939923705,
+          "chain_se": 24892.966115625593
+        },
+        "B_halo_over_free": {
+          "mean": 2.1637788014790833,
+          "chain_se": 0.17635476883588816
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -1.4609137075920173,
+          "chain_se": 0.4373713620102922
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -1.0104530711534887,
+          "chain_se": 0.43504135182985676
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.2801555760043677,
+          "chain_se": 0.08072366014128853
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -1.4055939003463256,
+          "chain_se": 0.4172438923831951
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.6189144884804888,
+          "chain_se": 0.3039114368829232
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.2980614647172428,
+          "chain_se": 0.12468467714501727
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -1.602847886407171,
+          "chain_se": 0.5029540885709494
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -1.0921608581866338,
+          "chain_se": 0.503873270484632
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.289892324493228,
+          "chain_se": 0.0895696670692179
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -1.544895703962324,
+          "chain_se": 0.4754291152567127
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.6612566939612599,
+          "chain_se": 0.3488934032393105
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.31549172647744805,
+          "chain_se": 0.1360433335982129
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.15814911759552874,
+          "chain_se": 0.10942276776749037
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.09966467086285902,
+          "chain_se": 0.07179280308467734
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.06897097838967547,
+          "chain_se": 0.04079145624472963
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.2607003645014814,
+          "chain_se": 0.11784326223565184
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.07644133056238367,
+          "chain_se": 0.025862976179258975
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.05732246538208796,
+          "chain_se": 0.017246230848194172
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.05154071662947024,
+          "chain_se": 0.026455191197414036
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.12139856088548306,
+          "chain_se": 0.05598067112621249
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.2453191396466982,
+          "chain_se": 0.11565573973744973,
+          "denominator_min": 131958.72916666666,
+          "denominator_max": 203634.16666666666
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.36311086443847296,
+          "chain_se": 0.10975596773241729,
+          "denominator_min": 131958.72916666666,
+          "denominator_max": 203634.16666666666
+        },
+        "union_halo_M2_net_capture": {
+          "mean": 0.08724629911055219,
+          "chain_se": 0.15553995678685253,
+          "denominator_min": 73603.79166666666,
+          "denominator_max": 125852.24999999997
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.20044110783686,
+          "chain_se": 0.18498304652310926,
+          "denominator_min": 73603.79166666666,
+          "denominator_max": 125852.24999999997
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.25820258935034407,
+          "chain_se": 0.12109648250577239,
+          "denominator_min": 140878.87499999997,
+          "denominator_max": 222280.79166666666
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.38755432294196024,
+          "chain_se": 0.11454995916364272,
+          "denominator_min": 140878.87499999997,
+          "denominator_max": 222280.79166666666
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.12954903053703923,
+          "chain_se": 0.14579828829325883,
+          "denominator_min": 82523.93749999997,
+          "denominator_max": 144498.87499999997
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.259987736427527,
+          "chain_se": 0.18829162269653135,
+          "denominator_min": 82523.93749999997,
+          "denominator_max": 144498.87499999997
+        }
+      }
+    },
+    "256": {
+      "8": {
+        "union_max_square": {
+          "mean": 704.8645833333334,
+          "chain_se": 143.341592051012
+        },
+        "union_square": {
+          "mean": 1846.6979166666667,
+          "chain_se": 139.1795867100159
+        },
+        "union_within": {
+          "mean": 1184.9583333333333,
+          "chain_se": 22.86300060960935
+        },
+        "parent_max_square": {
+          "mean": 827.4635416666666,
+          "chain_se": 144.08429003004994
+        },
+        "parent_square": {
+          "mean": 2004.8958333333333,
+          "chain_se": 176.92831204803454
+        },
+        "parent_within": {
+          "mean": 1224.375,
+          "chain_se": 36.039240043550734
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.8518376313155792,
+          "chain_se": 0.09651007352080912
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9210941964981556,
+          "chain_se": 0.037126874536754416
+        },
+        "free_B": {
+          "mean": 247.60416666666666,
+          "chain_se": 12.343413761243282
+        },
+        "free_child_H": {
+          "mean": 895.7916666666666,
+          "chain_se": 11.892229824903847
+        },
+        "union_free_M2": {
+          "mean": 569.9427083333334,
+          "chain_se": 116.72236196162686
+        },
+        "union_free_oracle": {
+          "mean": 694.2604166666666,
+          "chain_se": 147.30405140795656
+        },
+        "union_free_Y1_2": {
+          "mean": 159.03125,
+          "chain_se": 10.27204818711116
+        },
+        "union_free_K2_over_B": {
+          "mean": 2.846739587715608,
+          "chain_se": 0.7181736080209846
+        },
+        "union_free_M2_over_B": {
+          "mean": 2.3018300378628527,
+          "chain_se": 0.5713959513087876
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.6422801851072781,
+          "chain_se": 0.05436858452969183
+        },
+        "union_free_oracle_over_B": {
+          "mean": 2.8039124947412706,
+          "chain_se": 0.7277002470970536
+        },
+        "union_free_linear": {
+          "mean": 1.2896187170676428,
+          "chain_se": 0.13303052031990253
+        },
+        "union_free_linear_square": {
+          "mean": 1.6631164354111927,
+          "chain_se": 0.3507760697599429
+        },
+        "union_free_weighted": {
+          "mean": 0.9771039030084218,
+          "chain_se": 0.09600391090716626
+        },
+        "union_free_weighted_square": {
+          "mean": 0.9547320372742912,
+          "chain_se": 0.19231130848210992
+        },
+        "union_free_H_gain": {
+          "mean": 950.9062500000001,
+          "chain_se": 144.2317685528948
+        },
+        "union_free_M2_gain": {
+          "mean": 322.33854166666674,
+          "chain_se": 125.19442854277116
+        },
+        "union_free_oracle_gain": {
+          "mean": 446.65625,
+          "chain_se": 156.75323700389063
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 411.7945590596255,
+          "chain_se": 71.97651013400353
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 236.3956304792698,
+          "chain_se": 38.487846104058455
+        },
+        "parent_free_M2": {
+          "mean": 670.5104166666666,
+          "chain_se": 155.2530402614283
+        },
+        "parent_free_oracle": {
+          "mean": 811.953125,
+          "chain_se": 150.24087024440746
+        },
+        "parent_free_Y1_2": {
+          "mean": 173.75,
+          "chain_se": 20.25531614246615
+        },
+        "parent_free_K2_over_B": {
+          "mean": 3.3418805216659653,
+          "chain_se": 0.6947298241452956
+        },
+        "parent_free_M2_over_B": {
+          "mean": 2.7079932688262516,
+          "chain_se": 0.6870752849847531
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.7017248632730333,
+          "chain_se": 0.0769944912016271
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 3.27923853596971,
+          "chain_se": 0.7101769900297773
+        },
+        "parent_free_linear": {
+          "mean": 1.3885072883762122,
+          "chain_se": 0.16278993238476097
+        },
+        "parent_free_linear_square": {
+          "mean": 1.9279524898738616,
+          "chain_se": 0.44469755439742586
+        },
+        "parent_free_weighted": {
+          "mean": 1.0559879373692593,
+          "chain_se": 0.11591716206854545
+        },
+        "parent_free_weighted_square": {
+          "mean": 1.1151105238693828,
+          "chain_se": 0.24179641072049884
+        },
+        "parent_free_H_gain": {
+          "mean": 1109.1041666666665,
+          "chain_se": 177.09224916280687
+        },
+        "parent_free_M2_gain": {
+          "mean": 422.90625,
+          "chain_se": 158.6733733824706
+        },
+        "parent_free_oracle_gain": {
+          "mean": 564.3489583333334,
+          "chain_se": 155.74554113676697
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 477.3690696281426,
+          "chain_se": 102.58827014417714
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 276.10601200390863,
+          "chain_se": 55.273794491370204
+        },
+        "halo_B": {
+          "mean": 451.0260416666667,
+          "chain_se": 17.487311713455014
+        },
+        "halo_child_H": {
+          "mean": 1157.2291666666667,
+          "chain_se": 22.038555230928086
+        },
+        "union_halo_M2": {
+          "mean": 655.6822916666666,
+          "chain_se": 156.37279159486752
+        },
+        "union_halo_oracle": {
+          "mean": 703.453125,
+          "chain_se": 143.24262275806518
+        },
+        "union_halo_Y1_2": {
+          "mean": 435.2135416666667,
+          "chain_se": 48.26855702219828
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.5628024065498805,
+          "chain_se": 0.3286989559553859
+        },
+        "union_halo_M2_over_B": {
+          "mean": 1.4537570585586104,
+          "chain_se": 0.35566186502006697
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 0.9649410487661235,
+          "chain_se": 0.10764998777502863
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.5596729678857235,
+          "chain_se": 0.3281207942919528
+        },
+        "union_halo_linear": {
+          "mean": 1.0894746175598733,
+          "chain_se": 0.12069124334349383
+        },
+        "union_halo_linear_square": {
+          "mean": 1.186954942307232,
+          "chain_se": 0.2710550108636152
+        },
+        "union_halo_weighted": {
+          "mean": 0.878594079634692,
+          "chain_se": 0.08001320656157061
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.7719275567691316,
+          "chain_se": 0.14460716290230116
+        },
+        "union_halo_H_gain": {
+          "mean": 689.46875,
+          "chain_se": 132.2688197955367
+        },
+        "union_halo_M2_gain": {
+          "mean": 204.65624999999994,
+          "chain_se": 158.37922118075625
+        },
+        "union_halo_oracle_gain": {
+          "mean": 252.42708333333331,
+          "chain_se": 145.43219644570053
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 535.3475892655176,
+          "chain_se": 120.080373486875
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 348.1594303830026,
+          "chain_se": 62.6234661485447
+        },
+        "parent_halo_M2": {
+          "mean": 749.4947916666666,
+          "chain_se": 149.52892908987755
+        },
+        "parent_halo_oracle": {
+          "mean": 823.8541666666666,
+          "chain_se": 144.65520022842247
+        },
+        "parent_halo_Y1_2": {
+          "mean": 466.0625,
+          "chain_se": 47.24456400608434
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 1.8346247560539046,
+          "chain_se": 0.30058501871080817
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.6617550261556404,
+          "chain_se": 0.3251953486755797
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 1.0333383373557976,
+          "chain_se": 0.07638469509306012
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 1.8266221693592155,
+          "chain_se": 0.30115060061683124
+        },
+        "parent_halo_linear": {
+          "mean": 1.157446747123603,
+          "chain_se": 0.09946272077067565
+        },
+        "parent_halo_linear_square": {
+          "mean": 1.3396829724270096,
+          "chain_se": 0.2354049459669769
+        },
+        "parent_halo_weighted": {
+          "mean": 0.9452048245479818,
+          "chain_se": 0.06608309943910257
+        },
+        "parent_halo_weighted_square": {
+          "mean": 0.8934121603487811,
+          "chain_se": 0.12599993877632854
+        },
+        "parent_halo_H_gain": {
+          "mean": 847.6666666666665,
+          "chain_se": 161.39700179216464
+        },
+        "parent_halo_M2_gain": {
+          "mean": 298.46874999999994,
+          "chain_se": 146.1435504469478
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 372.82812499999994,
+          "chain_se": 137.85031044285938
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 604.2319081419884,
+          "chain_se": 108.85720075337211
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 402.9521502589761,
+          "chain_se": 61.604751587535034
+        },
+        "B_halo_over_free": {
+          "mean": 1.8215607909129157,
+          "chain_se": 0.07645158023316248
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -1.2839371811657276,
+          "chain_se": 0.391803401537034
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -0.8480729793042423,
+          "chain_se": 0.2595970398166916
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.3226608636588454,
+          "chain_se": 0.05464255926370196
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -1.244239526855547,
+          "chain_se": 0.4033341137444033
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.4761614931039606,
+          "chain_se": 0.14668304968513737
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.18280448050515963,
+          "chain_se": 0.08280884011939088
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -1.5072557656120606,
+          "chain_se": 0.3942548644153785
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -1.0462382426706112,
+          "chain_se": 0.4140063058483358
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.3316134740827643,
+          "chain_se": 0.031114108587385565
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -1.4526163666104943,
+          "chain_se": 0.4094331780420359
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.588269517446852,
+          "chain_se": 0.27217867010998553
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.22169836352060168,
+          "chain_se": 0.12929327041072824
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.4061632309633989,
+          "chain_se": 0.3292751494548767
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.2648360544626689,
+          "chain_se": 0.20070658385635182
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.16037848659509157,
+          "chain_se": 0.11818891519410327
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.47532604122843924,
+          "chain_se": 0.32826162450250385
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.20799796759703004,
+          "chain_se": 0.13994881210809024
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.15272803011977754,
+          "chain_se": 0.08737447171323436
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.12148460357964952,
+          "chain_se": 0.07958735819878658
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.266949201473492,
+          "chain_se": 0.17756846048434782
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.33898035864909576,
+          "chain_se": 0.07582776658342508,
+          "denominator_min": 872.7291666666666,
+          "denominator_max": 1090.9791666666665
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.4697163889710473,
+          "chain_se": 0.08955798058939124,
+          "denominator_min": 872.7291666666666,
+          "denominator_max": 1090.9791666666665
+        },
+        "union_halo_M2_net_capture": {
+          "mean": 0.29683179984589575,
+          "chain_se": 0.15919688741535448,
+          "denominator_min": 626.3125,
+          "denominator_max": 820.0208333333333
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.36611823716931813,
+          "chain_se": 0.12905232831822397,
+          "denominator_min": 626.3125,
+          "denominator_max": 820.0208333333333
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.38130435599301243,
+          "chain_se": 0.08964758033023024,
+          "denominator_min": 965.5416666666666,
+          "denominator_max": 1244.0
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.5088331423633939,
+          "chain_se": 0.06308523835396035,
+          "denominator_min": 965.5416666666666,
+          "denominator_max": 1244.0
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.3521062721195438,
+          "chain_se": 0.10484991302923798,
+          "denominator_min": 719.125,
+          "denominator_max": 973.0416666666667
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.43982869642154937,
+          "chain_se": 0.08038086780632966,
+          "denominator_min": 719.125,
+          "denominator_max": 973.0416666666667
+        }
+      },
+      "16": {
+        "union_max_square": {
+          "mean": 10674.072916666666,
+          "chain_se": 2325.490620452769
+        },
+        "union_square": {
+          "mean": 26664.708333333332,
+          "chain_se": 2535.2398783715544
+        },
+        "union_within": {
+          "mean": 16557.520833333332,
+          "chain_se": 915.0569480086791
+        },
+        "parent_max_square": {
+          "mean": 12194.760416666666,
+          "chain_se": 2572.351408291815
+        },
+        "parent_square": {
+          "mean": 28640.614583333332,
+          "chain_se": 2924.39472954314
+        },
+        "parent_within": {
+          "mean": 16994.875,
+          "chain_se": 987.7569355220311
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.8752999281624536,
+          "chain_se": 0.030025931528686704
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9310103404292928,
+          "chain_se": 0.015353768822466647
+        },
+        "free_B": {
+          "mean": 2772.2760416666665,
+          "chain_se": 215.2691131978882
+        },
+        "free_child_H": {
+          "mean": 10707.90625,
+          "chain_se": 300.9821861293244
+        },
+        "union_free_M2": {
+          "mean": 7604.989583333333,
+          "chain_se": 2251.22645635217
+        },
+        "union_free_oracle": {
+          "mean": 10453.979166666666,
+          "chain_se": 2182.5336619877453
+        },
+        "union_free_Y1_2": {
+          "mean": 1838.5,
+          "chain_se": 333.0955992243912
+        },
+        "union_free_K2_over_B": {
+          "mean": 3.850292235058062,
+          "chain_se": 0.6710619613658402
+        },
+        "union_free_M2_over_B": {
+          "mean": 2.743229559045384,
+          "chain_se": 0.7044873843825548
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.6631734980094951,
+          "chain_se": 0.07908222200888242
+        },
+        "union_free_oracle_over_B": {
+          "mean": 3.7709012412709924,
+          "chain_se": 0.6149508038124378
+        },
+        "union_free_linear": {
+          "mean": 1.3763644914973985,
+          "chain_se": 0.14082579756073407
+        },
+        "union_free_linear_square": {
+          "mean": 1.8943792134548922,
+          "chain_se": 0.3823032818739289
+        },
+        "union_free_weighted": {
+          "mean": 1.0944500646214492,
+          "chain_se": 0.09771827305044148
+        },
+        "union_free_weighted_square": {
+          "mean": 1.1978209439498944,
+          "chain_se": 0.20905967335035636
+        },
+        "union_free_H_gain": {
+          "mean": 15956.802083333332,
+          "chain_se": 2283.5234514210947
+        },
+        "union_free_M2_gain": {
+          "mean": 4832.713541666666,
+          "chain_se": 2104.6390457991156
+        },
+        "union_free_oracle_gain": {
+          "mean": 7681.703125,
+          "chain_se": 2019.3705951371476
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 5251.742107292342,
+          "chain_se": 1300.835918776379
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 3320.6903051188433,
+          "chain_se": 779.0439615995174
+        },
+        "parent_free_M2": {
+          "mean": 8838.192708333334,
+          "chain_se": 2695.106772779687
+        },
+        "parent_free_oracle": {
+          "mean": 11960.671875,
+          "chain_se": 2399.9020991215125
+        },
+        "parent_free_Y1_2": {
+          "mean": 1963.75,
+          "chain_se": 319.0318823560357
+        },
+        "parent_free_K2_over_B": {
+          "mean": 4.398826175093044,
+          "chain_se": 0.7438595998655315
+        },
+        "parent_free_M2_over_B": {
+          "mean": 3.1880637337326245,
+          "chain_se": 0.8524698446840234
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.7083529816242295,
+          "chain_se": 0.07308906841366923
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 4.314387057866487,
+          "chain_se": 0.6748556256227176
+        },
+        "parent_free_linear": {
+          "mean": 1.4742960502062536,
+          "chain_se": 0.17943973805716631
+        },
+        "parent_free_linear_square": {
+          "mean": 2.1735488436537604,
+          "chain_se": 0.5198948844452489
+        },
+        "parent_free_weighted": {
+          "mean": 1.1752174295943802,
+          "chain_se": 0.10657881775774176
+        },
+        "parent_free_weighted_square": {
+          "mean": 1.381136006822422,
+          "chain_se": 0.2430610008581004
+        },
+        "parent_free_H_gain": {
+          "mean": 17932.708333333332,
+          "chain_se": 2669.4918376395085
+        },
+        "parent_free_M2_gain": {
+          "mean": 6065.916666666668,
+          "chain_se": 2549.804079898274
+        },
+        "parent_free_oracle_gain": {
+          "mean": 9188.395833333334,
+          "chain_se": 2239.052224839764
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 6025.677384653607,
+          "chain_se": 1712.6213577160538
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 3828.8902619969704,
+          "chain_se": 899.6157337402419
+        },
+        "halo_B": {
+          "mean": 6551.5,
+          "chain_se": 802.0853031293451
+        },
+        "halo_child_H": {
+          "mean": 16133.239583333334,
+          "chain_se": 887.4789131517791
+        },
+        "union_halo_M2": {
+          "mean": 9918.182291666666,
+          "chain_se": 2266.192798301209
+        },
+        "union_halo_oracle": {
+          "mean": 10666.354166666666,
+          "chain_se": 2331.058972952875
+        },
+        "union_halo_Y1_2": {
+          "mean": 6645.520833333333,
+          "chain_se": 1701.9087241023772
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.629256340787097,
+          "chain_se": 0.27788920159061264
+        },
+        "union_halo_M2_over_B": {
+          "mean": 1.5138796140832886,
+          "chain_se": 0.2602484565666722
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 1.0143510392022184,
+          "chain_se": 0.19525058906086243
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.6280781754814417,
+          "chain_se": 0.2781665814315611
+        },
+        "union_halo_linear": {
+          "mean": 1.135540112519961,
+          "chain_se": 0.08739969936333448
+        },
+        "union_halo_linear_square": {
+          "mean": 1.2894513471418454,
+          "chain_se": 0.19849144639385283
+        },
+        "union_halo_weighted": {
+          "mean": 0.9096627459982448,
+          "chain_se": 0.0890268373134536
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.8274863114570673,
+          "chain_se": 0.16071486473036858
+        },
+        "union_halo_H_gain": {
+          "mean": 10531.468749999998,
+          "chain_se": 1873.1858351086166
+        },
+        "union_halo_M2_gain": {
+          "mean": 3366.682291666666,
+          "chain_se": 1763.046699180949
+        },
+        "union_halo_oracle_gain": {
+          "mean": 4114.854166666666,
+          "chain_se": 1866.7272542512264
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 8447.8405007998,
+          "chain_se": 1817.7488897110866
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 5421.2765695109765,
+          "chain_se": 1387.752601145734
+        },
+        "parent_halo_M2": {
+          "mean": 11212.979166666666,
+          "chain_se": 2491.5952597962855
+        },
+        "parent_halo_oracle": {
+          "mean": 12155.140625,
+          "chain_se": 2558.5094569607168
+        },
+        "parent_halo_Y1_2": {
+          "mean": 7051.651041666667,
+          "chain_se": 1768.5197815382378
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 1.8613692157012387,
+          "chain_se": 0.3068621768926269
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.7115132666819302,
+          "chain_se": 0.2857830595312885
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 1.0763414548831056,
+          "chain_se": 0.20231382304421025
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 1.8553217774555446,
+          "chain_se": 0.3014344196411629
+        },
+        "parent_halo_linear": {
+          "mean": 1.199947909108006,
+          "chain_se": 0.0928888814181185
+        },
+        "parent_halo_linear_square": {
+          "mean": 1.4398749845726757,
+          "chain_se": 0.22180729850107753
+        },
+        "parent_halo_weighted": {
+          "mean": 0.9722718589926025,
+          "chain_se": 0.0904955291218201
+        },
+        "parent_halo_weighted_square": {
+          "mean": 0.9453125677889311,
+          "chain_se": 0.17289600168020577
+        },
+        "parent_halo_H_gain": {
+          "mean": 12507.374999999998,
+          "chain_se": 2244.6224979276876
+        },
+        "parent_halo_M2_gain": {
+          "mean": 4661.479166666666,
+          "chain_se": 1978.4818533025907
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 5603.640625,
+          "chain_se": 2081.609989844631
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 9433.340961427884,
+          "chain_se": 2065.440336419379
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 6193.215287869182,
+          "chain_se": 1553.964729286078
+        },
+        "B_halo_over_free": {
+          "mean": 2.363220653907646,
+          "chain_se": 0.10747742456834472
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -2.221035894270965,
+          "chain_se": 0.408776920606822
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -1.2293499449620955,
+          "chain_se": 0.4496452064434278
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.35117754119272326,
+          "chain_se": 0.1320216963085013
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -2.1428230657895506,
+          "chain_se": 0.3551182225249382
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.6049278663130468,
+          "chain_se": 0.19192004634497897
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.37033463249282705,
+          "chain_se": 0.08434846062578252
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -2.537456959391805,
+          "chain_se": 0.45490972548985736
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -1.4765504670506944,
+          "chain_se": 0.575160391695875
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.36798847325887607,
+          "chain_se": 0.13790302969166812
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -2.4590652804109423,
+          "chain_se": 0.3933013033017875
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.7336738590810847,
+          "chain_se": 0.30501505486083585
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.43582343903349097,
+          "chain_se": 0.09770850837196668
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.4448341746872404,
+          "chain_se": 0.15449413228199574
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.2791696301988682,
+          "chain_se": 0.13804896821313833
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.18331506287252775,
+          "chain_se": 0.053889894690121606
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.5434858165954943,
+          "chain_se": 0.15645103430006377
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.19763365259864152,
+          "chain_se": 0.04959234427402737
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.15042363743083031,
+          "chain_se": 0.03082084863170608
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.11782625633186383,
+          "chain_se": 0.03269812617371533
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.22724360197410287,
+          "chain_se": 0.06250680423280298
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.3028622850887128,
+          "chain_se": 0.09833216466631771,
+          "denominator_min": 13681.916666666666,
+          "denominator_max": 16889.458333333336
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.48140617931355034,
+          "chain_se": 0.06461688531020741,
+          "denominator_min": 13681.916666666666,
+          "denominator_max": 16889.458333333336
+        },
+        "union_halo_M2_net_capture": {
+          "mean": 0.31967832517821093,
+          "chain_se": 0.123675332572934,
+          "denominator_min": 8725.916666666666,
+          "denominator_max": 11591.375000000002
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.3907198762439158,
+          "chain_se": 0.11905193814318916,
+          "denominator_min": 8725.916666666666,
+          "denominator_max": 11591.375000000002
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.33825993006261845,
+          "chain_se": 0.10691931202070866,
+          "denominator_min": 15278.374999999998,
+          "denominator_max": 19075.666666666664
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.5123819371028266,
+          "chain_se": 0.055720090999720584,
+          "denominator_min": 15278.374999999998,
+          "denominator_max": 19075.666666666664
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.37269844125299406,
+          "chain_se": 0.10847075610673068,
+          "denominator_min": 10322.374999999998,
+          "denominator_max": 13503.020833333334
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.44802691412066886,
+          "chain_se": 0.09835118733265773,
+          "denominator_min": 10322.374999999998,
+          "denominator_max": 13503.020833333334
+        }
+      },
+      "32": {
+        "union_max_square": {
+          "mean": 155335.8125,
+          "chain_se": 28002.355172497653
+        },
+        "union_square": {
+          "mean": 383548.90625,
+          "chain_se": 38618.69844736557
+        },
+        "union_within": {
+          "mean": 232081.9375,
+          "chain_se": 14853.613680201783
+        },
+        "parent_max_square": {
+          "mean": 169815.44270833334,
+          "chain_se": 33309.52344944976
+        },
+        "parent_square": {
+          "mean": 407808.0729166667,
+          "chain_se": 46117.47222847122
+        },
+        "parent_within": {
+          "mean": 238741.76041666666,
+          "chain_se": 17020.789089296977
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.9147331362954849,
+          "chain_se": 0.024476817875713697
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9405132750483243,
+          "chain_se": 0.0165839677968866
+        },
+        "free_B": {
+          "mean": 39832.338541666664,
+          "chain_se": 2897.040564716003
+        },
+        "free_child_H": {
+          "mean": 141017.76041666666,
+          "chain_se": 4218.48329207096
+        },
+        "union_free_M2": {
+          "mean": 120960.96875,
+          "chain_se": 21186.78417735912
+        },
+        "union_free_oracle": {
+          "mean": 152371.609375,
+          "chain_se": 26490.498947725206
+        },
+        "union_free_Y1_2": {
+          "mean": 29108.177083333332,
+          "chain_se": 2465.5316182939723
+        },
+        "union_free_K2_over_B": {
+          "mean": 3.8997412200017028,
+          "chain_se": 0.5271945162203325
+        },
+        "union_free_M2_over_B": {
+          "mean": 3.0367528791579392,
+          "chain_se": 0.39515115445655496
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.7307674655577826,
+          "chain_se": 0.015901567922449372
+        },
+        "union_free_oracle_over_B": {
+          "mean": 3.8253242203093727,
+          "chain_se": 0.5002394227582554
+        },
+        "union_free_linear": {
+          "mean": 1.4781823791183901,
+          "chain_se": 0.08674574060947812
+        },
+        "union_free_linear_square": {
+          "mean": 2.185023145936104,
+          "chain_se": 0.260198112879602
+        },
+        "union_free_weighted": {
+          "mean": 1.1708983424060562,
+          "chain_se": 0.06611536676919884
+        },
+        "union_free_weighted_square": {
+          "mean": 1.37100292824925,
+          "chain_se": 0.15737586615085006
+        },
+        "union_free_H_gain": {
+          "mean": 242531.14583333334,
+          "chain_se": 35735.998590038245
+        },
+        "union_free_M2_gain": {
+          "mean": 81128.63020833334,
+          "chain_se": 19095.37930580166
+        },
+        "union_free_oracle_gain": {
+          "mean": 112539.27083333334,
+          "chain_se": 24492.69975704668
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 87034.58167030441,
+          "chain_se": 15136.389960895214
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 54610.252779640454,
+          "chain_se": 9013.251384000605
+        },
+        "parent_free_M2": {
+          "mean": 130150.65625,
+          "chain_se": 26862.646127940454
+        },
+        "parent_free_oracle": {
+          "mean": 166310.078125,
+          "chain_se": 31800.43825586458
+        },
+        "parent_free_Y1_2": {
+          "mean": 29541.911458333332,
+          "chain_se": 2455.5662117582524
+        },
+        "parent_free_K2_over_B": {
+          "mean": 4.263255659235214,
+          "chain_se": 0.6562993381356257
+        },
+        "parent_free_M2_over_B": {
+          "mean": 3.2674620927379334,
+          "chain_se": 0.5282163127279134
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.7416564665775518,
+          "chain_se": 0.008212220715605229
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 4.1752526769431615,
+          "chain_se": 0.627688146831548
+        },
+        "parent_free_linear": {
+          "mean": 1.5265884544764718,
+          "chain_se": 0.10571460612390743
+        },
+        "parent_free_linear_square": {
+          "mean": 2.330472309340863,
+          "chain_se": 0.32589564791468206
+        },
+        "parent_free_weighted": {
+          "mean": 1.224315184985756,
+          "chain_se": 0.0756717121267578
+        },
+        "parent_free_weighted_square": {
+          "mean": 1.498947672186706,
+          "chain_se": 0.18693595973318425
+        },
+        "parent_free_H_gain": {
+          "mean": 266790.3125,
+          "chain_se": 43036.93615918077
+        },
+        "parent_free_M2_gain": {
+          "mean": 90318.31770833334,
+          "chain_se": 24819.968758224924
+        },
+        "parent_free_oracle_gain": {
+          "mean": 126477.73958333334,
+          "chain_se": 29885.603541807646
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 92828.16198764497,
+          "chain_se": 18260.50829716409
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 59706.59113478406,
+          "chain_se": 10899.286634127902
+        },
+        "halo_B": {
+          "mean": 94696.375,
+          "chain_se": 10315.901959047418
+        },
+        "halo_child_H": {
+          "mean": 225829.10416666666,
+          "chain_se": 13151.504391158098
+        },
+        "union_halo_M2": {
+          "mean": 141933.57291666666,
+          "chain_se": 23881.885553159715
+        },
+        "union_halo_oracle": {
+          "mean": 154977.29166666666,
+          "chain_se": 28165.429490502
+        },
+        "union_halo_Y1_2": {
+          "mean": 97616.8125,
+          "chain_se": 17175.883868443925
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.6403564814387035,
+          "chain_se": 0.13705064717267978
+        },
+        "union_halo_M2_over_B": {
+          "mean": 1.4988279426394797,
+          "chain_se": 0.0969439840101865
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 1.0308400136752858,
+          "chain_se": 0.07257275700298668
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.6365704776625996,
+          "chain_se": 0.13956077088496543
+        },
+        "union_halo_linear": {
+          "mean": 1.1230543059686773,
+          "chain_se": 0.05231668033088667
+        },
+        "union_halo_linear_square": {
+          "mean": 1.2612509741547875,
+          "chain_se": 0.11847076585259092
+        },
+        "union_halo_weighted": {
+          "mean": 0.9130847114774959,
+          "chain_se": 0.04368952360195779
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.833723690333942,
+          "chain_se": 0.08010674085827783
+        },
+        "union_halo_H_gain": {
+          "mean": 157719.80208333334,
+          "chain_se": 27077.15254015123
+        },
+        "union_halo_M2_gain": {
+          "mean": 47237.19791666666,
+          "chain_se": 13992.036936381674
+        },
+        "union_halo_oracle_gain": {
+          "mean": 60280.91666666666,
+          "chain_se": 18738.92867560316
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 119435.89521767707,
+          "chain_se": 22883.035315367437
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 78950.61122624685,
+          "chain_se": 15869.050155244053
+        },
+        "parent_halo_M2": {
+          "mean": 153610.58333333334,
+          "chain_se": 28198.55998305012
+        },
+        "parent_halo_oracle": {
+          "mean": 169425.05208333334,
+          "chain_se": 33446.60992681983
+        },
+        "parent_halo_Y1_2": {
+          "mean": 99097.72916666667,
+          "chain_se": 18091.843768788855
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 1.7932623366874745,
+          "chain_se": 0.1826732669128618
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.6221379470263075,
+          "chain_se": 0.12622547862125996
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 1.046478591885557,
+          "chain_se": 0.08301850308452133
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 1.7891397857978548,
+          "chain_se": 0.18445129529359983
+        },
+        "parent_halo_linear": {
+          "mean": 1.1658118034128002,
+          "chain_se": 0.05581341973968896
+        },
+        "parent_halo_linear_square": {
+          "mean": 1.3591171609766055,
+          "chain_se": 0.13106853149323097
+        },
+        "parent_halo_weighted": {
+          "mean": 0.9561745838145147,
+          "chain_se": 0.054787983656744615
+        },
+        "parent_halo_weighted_square": {
+          "mean": 0.9142698347328604,
+          "chain_se": 0.10455621032998719
+        },
+        "parent_halo_H_gain": {
+          "mean": 181978.96875000003,
+          "chain_se": 34003.8630838133
+        },
+        "parent_halo_M2_gain": {
+          "mean": 58914.20833333334,
+          "chain_se": 18097.05054658118
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 74728.67708333334,
+          "chain_se": 24064.632344412526
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 128703.468344776,
+          "chain_se": 25788.00371837859
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 86578.03912105097,
+          "chain_se": 19115.467410556885
+        },
+        "B_halo_over_free": {
+          "mean": 2.377374225742301,
+          "chain_se": 0.12848612320921346
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -2.259384738562999,
+          "chain_se": 0.391531969677312
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -1.5379249365184595,
+          "chain_se": 0.33071365888159765
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.30007254811750317,
+          "chain_se": 0.07330505493701676
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -2.188753742646773,
+          "chain_se": 0.3626555526841735
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.9237721717813163,
+          "chain_se": 0.1581653385845299
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.537279237915308,
+          "chain_se": 0.08698059800235129
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -2.4699933225477393,
+          "chain_se": 0.4740002464638294
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -1.6453241457116259,
+          "chain_se": 0.41946324703287347
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.30482212530800523,
+          "chain_se": 0.07719877621159701
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -2.3861128911453067,
+          "chain_se": 0.4435300260052331
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.9713551483642575,
+          "chain_se": 0.2068462219213292
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.5846778374538457,
+          "chain_se": 0.08970971030568259
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.2307092135799942,
+          "chain_se": 0.13412091083953137
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.14544916340475922,
+          "chain_se": 0.08349354923473341
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.12794474393745614,
+          "chain_se": 0.05924671888860197
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.3499284566337888,
+          "chain_se": 0.13678589194141563
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.12331000438682782,
+          "chain_se": 0.042469600906928244
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.09786618682181802,
+          "chain_se": 0.03179673654755283
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.08054614439891838,
+          "chain_se": 0.030209068145842444
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.15256930813525527,
+          "chain_se": 0.053876093066234705
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.3345080893819909,
+          "chain_se": 0.04140653076696173,
+          "denominator_min": 214790.4375,
+          "denominator_max": 272703.7083333334
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.46401987030016334,
+          "chain_se": 0.03396205245532481,
+          "denominator_min": 214790.4375,
+          "denominator_max": 272703.7083333334
+        },
+        "union_halo_M2_net_capture": {
+          "mean": 0.29950074304371915,
+          "chain_se": 0.044254036665403465,
+          "denominator_min": 136769.9375,
+          "denominator_max": 180875.62500000003
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.38220258883419367,
+          "chain_se": 0.0538512537513282,
+          "denominator_min": 136769.9375,
+          "denominator_max": 180875.62500000003
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.338536721449859,
+          "chain_se": 0.04634690071271838,
+          "denominator_min": 231978.4375,
+          "denominator_max": 300704.9375
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.47407170971897017,
+          "chain_se": 0.03600255053074178,
+          "denominator_min": 231978.4375,
+          "denominator_max": 300704.9375
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.3237418518085395,
+          "chain_se": 0.04403245930537612,
+          "denominator_min": 153957.9375,
+          "denominator_max": 208876.85416666666
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.4106445794073846,
+          "chain_se": 0.05635440115163061,
+          "denominator_min": 153957.9375,
+          "denominator_max": 208876.85416666666
+        }
+      },
+      "64": {
+        "union_max_square": {
+          "mean": 2023397.8072916667,
+          "chain_se": 663056.5938049031
+        },
+        "union_square": {
+          "mean": 5202971.822916667,
+          "chain_se": 939446.3140585138
+        },
+        "union_within": {
+          "mean": 3305981.8125,
+          "chain_se": 363781.6204388047
+        },
+        "parent_max_square": {
+          "mean": 2325328.40625,
+          "chain_se": 736010.7847977271
+        },
+        "parent_square": {
+          "mean": 5591471.302083333,
+          "chain_se": 1064959.2116700278
+        },
+        "parent_within": {
+          "mean": 3399422.6041666665,
+          "chain_se": 398384.45843926916
+        },
+        "union_K2_over_parent_K2": {
+          "mean": 0.8701557172970465,
+          "chain_se": 0.051442359124457715
+        },
+        "union_H_over_parent_H": {
+          "mean": 0.9305192751285489,
+          "chain_se": 0.02428126150620043
+        },
+        "free_B": {
+          "mean": 574037.9947916666,
+          "chain_se": 119992.47463215575
+        },
+        "free_child_H": {
+          "mean": 1958697.9166666667,
+          "chain_se": 143047.24885883916
+        },
+        "union_free_M2": {
+          "mean": 1475136.828125,
+          "chain_se": 471645.4834205718
+        },
+        "union_free_oracle": {
+          "mean": 2001565.7395833333,
+          "chain_se": 653046.0376760821
+        },
+        "union_free_Y1_2": {
+          "mean": 390939.3177083333,
+          "chain_se": 160857.11331235257
+        },
+        "union_free_K2_over_B": {
+          "mean": 3.524849967511315,
+          "chain_se": 0.536481476430517
+        },
+        "union_free_M2_over_B": {
+          "mean": 2.569754687858886,
+          "chain_se": 0.3056996447128958
+        },
+        "union_free_Y1_2_over_B": {
+          "mean": 0.6810338710248882,
+          "chain_se": 0.14603018715193478
+        },
+        "union_free_oracle_over_B": {
+          "mean": 3.4868175238291563,
+          "chain_se": 0.5263564149752771
+        },
+        "union_free_linear": {
+          "mean": 1.3783122201274334,
+          "chain_se": 0.08432860322433637
+        },
+        "union_free_linear_square": {
+          "mean": 1.8997445761526144,
+          "chain_se": 0.23036479315613567
+        },
+        "union_free_weighted": {
+          "mean": 1.095887845035008,
+          "chain_se": 0.09572502867661561
+        },
+        "union_free_weighted_square": {
+          "mean": 1.2009701688954737,
+          "chain_se": 0.2115158471104109
+        },
+        "union_free_H_gain": {
+          "mean": 3244273.90625,
+          "chain_se": 804878.4300877865
+        },
+        "union_free_M2_gain": {
+          "mean": 901098.8333333334,
+          "chain_se": 353273.3199260384
+        },
+        "union_free_oracle_gain": {
+          "mean": 1427527.7447916665,
+          "chain_se": 541463.9835769634
+        },
+        "union_free_linear_certificate_mass": {
+          "mean": 1090525.5671109913,
+          "chain_se": 349112.73406505934
+        },
+        "union_free_weighted_certificate_mass": {
+          "mean": 689402.507557367,
+          "chain_se": 269140.1633329185
+        },
+        "parent_free_M2": {
+          "mean": 1697576.2708333333,
+          "chain_se": 498068.832047222
+        },
+        "parent_free_oracle": {
+          "mean": 2302014.5989583335,
+          "chain_se": 724123.9148440151
+        },
+        "parent_free_Y1_2": {
+          "mean": 410825.0260416667,
+          "chain_se": 152301.4154378016
+        },
+        "parent_free_K2_over_B": {
+          "mean": 4.050826647971137,
+          "chain_se": 0.7380491764817717
+        },
+        "parent_free_M2_over_B": {
+          "mean": 2.957254199609954,
+          "chain_se": 0.3744785549387786
+        },
+        "parent_free_Y1_2_over_B": {
+          "mean": 0.715675669152816,
+          "chain_se": 0.12327815353157535
+        },
+        "parent_free_oracle_over_B": {
+          "mean": 4.0102129473046375,
+          "chain_se": 0.7256357858928996
+        },
+        "parent_free_linear": {
+          "mean": 1.4641661309889897,
+          "chain_se": 0.05924735760241698
+        },
+        "parent_free_linear_square": {
+          "mean": 2.1437824591352674,
+          "chain_se": 0.17315260173838715
+        },
+        "parent_free_weighted": {
+          "mean": 1.168157387246522,
+          "chain_se": 0.08112624028930066
+        },
+        "parent_free_weighted_square": {
+          "mean": 1.364591681378621,
+          "chain_se": 0.19080380830264043
+        },
+        "parent_free_H_gain": {
+          "mean": 3632773.385416666,
+          "chain_se": 936843.9602765002
+        },
+        "parent_free_M2_gain": {
+          "mean": 1123538.2760416665,
+          "chain_se": 386847.5613713801
+        },
+        "parent_free_oracle_gain": {
+          "mean": 1727976.604166667,
+          "chain_se": 622197.4678549517
+        },
+        "parent_free_linear_certificate_mass": {
+          "mean": 1230612.5841115569,
+          "chain_se": 345698.3513889391
+        },
+        "parent_free_weighted_certificate_mass": {
+          "mean": 783327.4724879725,
+          "chain_se": 276724.5010192911
+        },
+        "halo_B": {
+          "mean": 1393670.3958333333,
+          "chain_se": 275060.4341614773
+        },
+        "halo_child_H": {
+          "mean": 3235728.6770833335,
+          "chain_se": 338076.2357036094
+        },
+        "union_halo_M2": {
+          "mean": 1851661.8333333333,
+          "chain_se": 647115.0796755418
+        },
+        "union_halo_oracle": {
+          "mean": 2020126.1354166667,
+          "chain_se": 664568.4770610748
+        },
+        "union_halo_Y1_2": {
+          "mean": 1361006.0104166667,
+          "chain_se": 469059.4838666142
+        },
+        "union_halo_K2_over_B": {
+          "mean": 1.451848165348876,
+          "chain_se": 0.19196984687633004
+        },
+        "union_halo_M2_over_B": {
+          "mean": 1.3286224912786124,
+          "chain_se": 0.20755088252063386
+        },
+        "union_halo_Y1_2_over_B": {
+          "mean": 0.976562331011462,
+          "chain_se": 0.1564829881966437
+        },
+        "union_halo_oracle_over_B": {
+          "mean": 1.449500643377554,
+          "chain_se": 0.19348193114439227
+        },
+        "union_halo_linear": {
+          "mean": 1.069232975123395,
+          "chain_se": 0.07951408265479286
+        },
+        "union_halo_linear_square": {
+          "mean": 1.1432591550912268,
+          "chain_se": 0.16818625010432164
+        },
+        "union_halo_weighted": {
+          "mean": 0.8766746688736969,
+          "chain_se": 0.06851787013097115
+        },
+        "union_halo_weighted_square": {
+          "mean": 0.7685584750448061,
+          "chain_se": 0.12003075440981752
+        },
+        "union_halo_H_gain": {
+          "mean": 1967243.1458333335,
+          "chain_se": 602733.065438229
+        },
+        "union_halo_M2_gain": {
+          "mean": 457991.4375,
+          "chain_se": 372873.6229239086
+        },
+        "union_halo_oracle_gain": {
+          "mean": 626455.7395833335,
+          "chain_se": 389737.5049415026
+        },
+        "union_halo_linear_certificate_mass": {
+          "mean": 1593326.4392160722,
+          "chain_se": 546221.3934174259
+        },
+        "union_halo_weighted_certificate_mass": {
+          "mean": 1071117.1941367579,
+          "chain_se": 377331.27038933977
+        },
+        "parent_halo_M2": {
+          "mean": 2070680.1614583333,
+          "chain_se": 707759.8478209489
+        },
+        "parent_halo_oracle": {
+          "mean": 2321393.203125,
+          "chain_se": 738066.9531650003
+        },
+        "parent_halo_Y1_2": {
+          "mean": 1426560.421875,
+          "chain_se": 461979.23034005257
+        },
+        "parent_halo_K2_over_B": {
+          "mean": 1.6684923588834575,
+          "chain_se": 0.23424098355201237
+        },
+        "parent_halo_M2_over_B": {
+          "mean": 1.4857746621073828,
+          "chain_se": 0.24107406510923912
+        },
+        "parent_halo_Y1_2_over_B": {
+          "mean": 1.0235995728545273,
+          "chain_se": 0.14179294930117
+        },
+        "parent_halo_oracle_over_B": {
+          "mean": 1.6656687334862579,
+          "chain_se": 0.23504126083660495
+        },
+        "parent_halo_linear": {
+          "mean": 1.1244879901645972,
+          "chain_se": 0.08776435219493801
+        },
+        "parent_halo_linear_square": {
+          "mean": 1.2644732400244152,
+          "chain_se": 0.19317351065613017
+        },
+        "parent_halo_weighted": {
+          "mean": 0.932337155500063,
+          "chain_se": 0.06598657319389742
+        },
+        "parent_halo_weighted_square": {
+          "mean": 0.8692525715259487,
+          "chain_se": 0.1216084841582981
+        },
+        "parent_halo_H_gain": {
+          "mean": 2355742.6249999995,
+          "chain_se": 736292.5610981632
+        },
+        "parent_halo_M2_gain": {
+          "mean": 677009.765625,
+          "chain_se": 438968.50356910535
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 927722.8072916667,
+          "chain_se": 471854.5078514653
+        },
+        "parent_halo_linear_certificate_mass": {
+          "mean": 1762258.9209454842,
+          "chain_se": 599066.2124232799
+        },
+        "parent_halo_weighted_certificate_mass": {
+          "mean": 1211451.5754377118,
+          "chain_se": 404023.26036173047
+        },
+        "B_halo_over_free": {
+          "mean": 2.427836499462257,
+          "chain_se": 0.17762696709228395
+        },
+        "union_halo_minus_free_K2_over_B": {
+          "mean": -2.0730018021624392,
+          "chain_se": 0.3791003143174003
+        },
+        "union_halo_minus_free_M2_over_B": {
+          "mean": -1.2411321965802735,
+          "chain_se": 0.21175131604462044
+        },
+        "union_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.29552845998657373,
+          "chain_se": 0.041591719825023805
+        },
+        "union_halo_minus_free_oracle_over_B": {
+          "mean": -2.0373168804516024,
+          "chain_se": 0.36957967493468674
+        },
+        "union_halo_minus_free_linear_square": {
+          "mean": -0.7564854210613876,
+          "chain_se": 0.20228164304345078
+        },
+        "union_halo_minus_free_weighted_square": {
+          "mean": -0.4324116938506676,
+          "chain_se": 0.1034269125376087
+        },
+        "parent_halo_minus_free_K2_over_B": {
+          "mean": -2.3823342890876793,
+          "chain_se": 0.5293819714208086
+        },
+        "parent_halo_minus_free_M2_over_B": {
+          "mean": -1.4714795375025713,
+          "chain_se": 0.2425672014588039
+        },
+        "parent_halo_minus_free_Y1_2_over_B": {
+          "mean": 0.3079239037017113,
+          "chain_se": 0.037647948151042505
+        },
+        "parent_halo_minus_free_oracle_over_B": {
+          "mean": -2.34454421381838,
+          "chain_se": 0.5176129795871864
+        },
+        "parent_halo_minus_free_linear_square": {
+          "mean": -0.8793092191108522,
+          "chain_se": 0.16144221245605975
+        },
+        "parent_halo_minus_free_weighted_square": {
+          "mean": -0.49533910985267227,
+          "chain_se": 0.08808379250422066
+        },
+        "free_parent_minus_union_M2_over_B": {
+          "mean": 0.3874995117510682,
+          "chain_se": 0.2400059284714029
+        },
+        "free_parent_minus_union_linear_square": {
+          "mean": 0.24403788298265305,
+          "chain_se": 0.12436228814236715
+        },
+        "free_parent_minus_union_weighted_square": {
+          "mean": 0.16362151248314727,
+          "chain_se": 0.0555764356983495
+        },
+        "free_parent_minus_union_oracle_over_B": {
+          "mean": 0.5233954234754812,
+          "chain_se": 0.29161473763543033
+        },
+        "halo_parent_minus_union_M2_over_B": {
+          "mean": 0.15715217082877042,
+          "chain_se": 0.0633013658487779
+        },
+        "halo_parent_minus_union_linear_square": {
+          "mean": 0.12121408493318842,
+          "chain_se": 0.04148247642949696
+        },
+        "halo_parent_minus_union_weighted_square": {
+          "mean": 0.10069409648114258,
+          "chain_se": 0.034783793457953245
+        },
+        "halo_parent_minus_union_oracle_over_B": {
+          "mean": 0.21616809010870397,
+          "chain_se": 0.10292426888015803
+        },
+        "union_free_M2_net_capture": {
+          "mean": 0.277750541221995,
+          "chain_se": 0.07331392507281828,
+          "denominator_min": 2588908.416666666,
+          "denominator_max": 3884477.0
+        },
+        "union_free_oracle_net_capture": {
+          "mean": 0.4400145567368944,
+          "chain_se": 0.06203122340685737,
+          "denominator_min": 2588908.416666666,
+          "denominator_max": 3884477.0
+        },
+        "union_halo_M2_net_capture": {
+          "mean": 0.23280876005085413,
+          "chain_se": 0.1276731578270307,
+          "denominator_min": 1466641.7499999995,
+          "denominator_max": 2441673.2499999995
+        },
+        "union_halo_oracle_net_capture": {
+          "mean": 0.31844347299426673,
+          "chain_se": 0.10841511437476245,
+          "denominator_min": 1466641.7499999995,
+          "denominator_max": 2441673.2499999995
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.30927838233785143,
+          "chain_se": 0.07560288804147901,
+          "denominator_min": 2832647.125,
+          "denominator_max": 4301516.979166667
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.47566319746324454,
+          "chain_se": 0.05530748448390488,
+          "denominator_min": 2832647.125,
+          "denominator_max": 4301516.979166667
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.2873869829582933,
+          "chain_se": 0.1172723219548975,
+          "denominator_min": 1710380.4583333335,
+          "denominator_max": 2858713.2291666665
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.39381331281538745,
+          "chain_se": 0.09140428251683738,
+          "denominator_min": 1710380.4583333335,
+          "denominator_max": 2858713.2291666665
+        }
+      }
+    }
+  },
+  "matched_scale_step": {
+    "16_to_32": {
+      "L": 128,
+      "w": 32,
+      "previous_L": 64,
+      "previous_w": 16,
+      "H_gain": {
+        "mean": 141041.46875,
+        "chain_se": 70373.73516589514
+      },
+      "reference_8K2": {
+        "mean": 72241.66666666667,
+        "chain_se": 25735.288954120628
+      },
+      "reference_8H": {
+        "mean": 195174.0,
+        "chain_se": 28144.782428690636
+      },
+      "parent_K2_over_reference": {
+        "mean": 1.631006171415388,
+        "chain_se": 0.977710264322957
+      },
+      "free_B_over_reference": {
+        "mean": 0.547294238089745,
+        "chain_se": 0.26102178997704406
+      },
+      "union_free_M2_over_reference": {
+        "mean": 1.1606033712077517,
+        "chain_se": 0.715653613997472
+      },
+      "union_free_oracle_over_reference": {
+        "mean": 1.4550881012804244,
+        "chain_se": 0.8566262938589806
+      },
+      "union_free_Y1_2_over_reference": {
+        "mean": 0.3199146383665936,
+        "chain_se": 0.17449738761500758
+      },
+      "union_free_linear_certificate_mass_over_reference": {
+        "mean": 0.8626264611598887,
+        "chain_se": 0.524806747842349
+      },
+      "union_free_weighted_certificate_mass_over_reference": {
+        "mean": 0.5236575676794119,
+        "chain_se": 0.3181540493606488
+      },
+      "parent_free_M2_over_reference": {
+        "mean": 1.247157472026762,
+        "chain_se": 0.7879056846052634
+      },
+      "parent_free_oracle_over_reference": {
+        "mean": 1.5977679086399814,
+        "chain_se": 0.9574424790494067
+      },
+      "parent_free_Y1_2_over_reference": {
+        "mean": 0.3275118958357365,
+        "chain_se": 0.18131617656574026
+      },
+      "parent_free_linear_certificate_mass_over_reference": {
+        "mean": 0.9171723612642424,
+        "chain_se": 0.5711115025712712
+      },
+      "parent_free_weighted_certificate_mass_over_reference": {
+        "mean": 0.5614049867474935,
+        "chain_se": 0.347816562952892
+      },
+      "parent_free_M2_gain": {
+        "mean": 17855.06770833333,
+        "chain_se": 47697.62752815592
+      },
+      "parent_free_M2_net_capture": {
+        "mean": 0.12659445386223211,
+        "chain_se": 0.37038211752454936,
+        "denominator_min": 77507.83333333331,
+        "denominator_max": 171895.1458333333
+      },
+      "parent_free_oracle_gain": {
+        "mean": 43183.75,
+        "chain_se": 52686.790132341346
+      },
+      "parent_free_oracle_net_capture": {
+        "mean": 0.30617768222865305,
+        "chain_se": 0.30649509047471907,
+        "denominator_min": 77507.83333333331,
+        "denominator_max": 171895.1458333333
+      },
+      "halo_B_over_reference": {
+        "mean": 1.1842236705502365,
+        "chain_se": 0.5897400976145721
+      },
+      "union_halo_M2_over_reference": {
+        "mean": 1.3146865267043486,
+        "chain_se": 0.753907774931958
+      },
+      "union_halo_oracle_over_reference": {
+        "mean": 1.4839512198638827,
+        "chain_se": 0.8738469855321161
+      },
+      "union_halo_Y1_2_over_reference": {
+        "mean": 1.0239913773214904,
+        "chain_se": 0.6031829816053134
+      },
+      "union_halo_linear_certificate_mass_over_reference": {
+        "mean": 1.1335996629476004,
+        "chain_se": 0.6363438576120953
+      },
+      "union_halo_weighted_certificate_mass_over_reference": {
+        "mean": 0.7801077023817765,
+        "chain_se": 0.46476698257311516
+      },
+      "parent_halo_M2_over_reference": {
+        "mean": 1.4052101597646787,
+        "chain_se": 0.8120234813470392
+      },
+      "parent_halo_oracle_over_reference": {
+        "mean": 1.6277142692352058,
+        "chain_se": 0.9780882353155507
+      },
+      "parent_halo_Y1_2_over_reference": {
+        "mean": 1.0519606500173029,
+        "chain_se": 0.6290658435863334
+      },
+      "parent_halo_linear_certificate_mass_over_reference": {
+        "mean": 1.2014822833073655,
+        "chain_se": 0.6782133643697404
+      },
+      "parent_halo_weighted_certificate_mass_over_reference": {
+        "mean": 0.8411434390115173,
+        "chain_se": 0.5104439154677392
+      },
+      "parent_halo_M2_gain": {
+        "mean": 29273.057291666657,
+        "chain_se": 45143.20185966178
+      },
+      "parent_halo_M2_net_capture": {
+        "mean": 0.20754929419768012,
+        "chain_se": 0.28938399869739106,
+        "denominator_min": 77507.83333333331,
+        "denominator_max": 171895.1458333333
+      },
+      "parent_halo_oracle_gain": {
+        "mean": 45347.125,
+        "chain_se": 53697.327883115235
+      },
+      "parent_halo_oracle_net_capture": {
+        "mean": 0.32151625618972435,
+        "chain_se": 0.3085500598433222,
+        "denominator_min": 77507.83333333331,
+        "denominator_max": 171895.1458333333
+      }
+    },
+    "32_to_64": {
+      "L": 256,
+      "w": 64,
+      "previous_L": 128,
+      "previous_w": 32,
+      "H_gain": {
+        "mean": 2901747.552083333,
+        "chain_se": 1183384.758735841
+      },
+      "reference_8K2": {
+        "mean": 942612.8333333334,
+        "chain_se": 375746.1428837709
+      },
+      "reference_8H": {
+        "mean": 2689723.75,
+        "chain_se": 516005.1983143557
+      },
+      "parent_K2_over_reference": {
+        "mean": 2.466896613349737,
+        "chain_se": 1.5927287030907011
+      },
+      "free_B_over_reference": {
+        "mean": 0.608985974402357,
+        "chain_se": 0.3655752535196425
+      },
+      "union_free_M2_over_reference": {
+        "mean": 1.5649445625607685,
+        "chain_se": 1.0128646888894013
+      },
+      "union_free_oracle_over_reference": {
+        "mean": 2.1234229673123126,
+        "chain_se": 1.3812340912040213
+      },
+      "union_free_Y1_2_over_reference": {
+        "mean": 0.4147400755471007,
+        "chain_se": 0.28912155498837544
+      },
+      "union_free_linear_certificate_mass_over_reference": {
+        "mean": 1.1569178018238926,
+        "chain_se": 0.7490114612572274
+      },
+      "union_free_weighted_certificate_mass_over_reference": {
+        "mean": 0.7313739885329734,
+        "chain_se": 0.5009120350988259
+      },
+      "parent_free_M2_over_reference": {
+        "mean": 1.8009263303049305,
+        "chain_se": 1.1429159444379768
+      },
+      "parent_free_oracle_over_reference": {
+        "mean": 2.4421634392752627,
+        "chain_se": 1.5744211325265707
+      },
+      "parent_free_Y1_2_over_reference": {
+        "mean": 0.43583644473508654,
+        "chain_se": 0.2936973333279794
+      },
+      "parent_free_linear_certificate_mass_over_reference": {
+        "mean": 1.305533449783172,
+        "chain_se": 0.8211183970298366
+      },
+      "parent_free_weighted_certificate_mass_over_reference": {
+        "mean": 0.8310171947457103,
+        "chain_se": 0.5521518421616394
+      },
+      "parent_free_M2_gain": {
+        "mean": 754963.4374999999,
+        "chain_se": 623905.2214470682
+      },
+      "parent_free_M2_net_capture": {
+        "mean": 0.2601754370251705,
+        "chain_se": 0.14661112326612466,
+        "denominator_min": 1994417.666666667,
+        "denominator_max": 3691721.25
+      },
+      "parent_free_oracle_gain": {
+        "mean": 1359401.765625,
+        "chain_se": 815806.7221720188
+      },
+      "parent_free_oracle_net_capture": {
+        "mean": 0.46847692337984626,
+        "chain_se": 0.10354160401771702,
+        "denominator_min": 1994417.666666667,
+        "denominator_max": 3691721.25
+      },
+      "halo_B_over_reference": {
+        "mean": 1.4785183763146303,
+        "chain_se": 0.8816980175732858
+      },
+      "union_halo_M2_over_reference": {
+        "mean": 1.9643927685403533,
+        "chain_se": 1.301256215582798
+      },
+      "union_halo_oracle_over_reference": {
+        "mean": 2.1431133377135927,
+        "chain_se": 1.396960186387269
+      },
+      "union_halo_Y1_2_over_reference": {
+        "mean": 1.4438653520170972,
+        "chain_se": 0.9527820567859479
+      },
+      "union_halo_linear_certificate_mass_over_reference": {
+        "mean": 1.6903296696923167,
+        "chain_se": 1.113812936591782
+      },
+      "union_halo_weighted_certificate_mass_over_reference": {
+        "mean": 1.136327828626095,
+        "chain_se": 0.7544116856801679
+      },
+      "parent_halo_M2_over_reference": {
+        "mean": 2.196745140988426,
+        "chain_se": 1.446344747164205
+      },
+      "parent_halo_oracle_over_reference": {
+        "mean": 2.4627218313121486,
+        "chain_se": 1.5917534101809951
+      },
+      "parent_halo_Y1_2_over_reference": {
+        "mean": 1.513410778453225,
+        "chain_se": 0.982599615465801
+      },
+      "parent_halo_linear_certificate_mass_over_reference": {
+        "mean": 1.8695469217341982,
+        "chain_se": 1.229116167975832
+      },
+      "parent_halo_weighted_certificate_mass_over_reference": {
+        "mean": 1.2852059006598626,
+        "chain_se": 0.8406976252137295
+      },
+      "parent_halo_M2_gain": {
+        "mean": 1128067.328125,
+        "chain_se": 801317.144506196
+      },
+      "parent_halo_M2_net_capture": {
+        "mean": 0.3887544687735137,
+        "chain_se": 0.13515622907798702,
+        "denominator_min": 1994417.666666667,
+        "denominator_max": 3691721.25
+      },
+      "parent_halo_oracle_gain": {
+        "mean": 1378780.3697916665,
+        "chain_se": 828207.6981327195
+      },
+      "parent_halo_oracle_net_capture": {
+        "mean": 0.47515517633563953,
+        "chain_se": 0.10435259996585565,
+        "denominator_min": 1994417.666666667,
+        "denominator_max": 3691721.25
+      }
+    }
+  },
+  "fixed_host_scale_step": {
+    "64": {
+      "8_to_16": {
+        "L": 64,
+        "w": 16,
+        "previous_L": 64,
+        "previous_w": 8,
+        "H_gain": {
+          "mean": 6896.833333333332,
+          "chain_se": 1536.7131436306843
+        },
+        "reference_8K2": {
+          "mean": 7836.166666666667,
+          "chain_se": 3381.4897927910415
+        },
+        "reference_8H": {
+          "mean": 17499.916666666668,
+          "chain_se": 3977.5760127871845
+        },
+        "parent_K2_over_reference": {
+          "mean": 1.1523757364357574,
+          "chain_se": 0.2537993809218871
+        },
+        "free_B_over_reference": {
+          "mean": 0.338073861581981,
+          "chain_se": 0.18097009291849533
+        },
+        "union_free_M2_over_reference": {
+          "mean": 0.7442667014058745,
+          "chain_se": 0.12391731759414826
+        },
+        "union_free_oracle_over_reference": {
+          "mean": 0.9808526703107386,
+          "chain_se": 0.18633809055710734
+        },
+        "union_free_Y1_2_over_reference": {
+          "mean": 0.2100231033455984,
+          "chain_se": 0.07032544504572048
+        },
+        "union_free_linear_certificate_mass_over_reference": {
+          "mean": 0.5382743789642284,
+          "chain_se": 0.1298418576384265
+        },
+        "union_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.3272356962696777,
+          "chain_se": 0.07532183209126656
+        },
+        "parent_free_M2_over_reference": {
+          "mean": 0.8284556649722441,
+          "chain_se": 0.14915926512787747
+        },
+        "parent_free_oracle_over_reference": {
+          "mean": 1.1199366718420996,
+          "chain_se": 0.24418640910507403
+        },
+        "parent_free_Y1_2_over_reference": {
+          "mean": 0.2153935012867686,
+          "chain_se": 0.0702380626246455
+        },
+        "parent_free_linear_certificate_mass_over_reference": {
+          "mean": 0.5812913970125826,
+          "chain_se": 0.14218926751286656
+        },
+        "parent_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.35846941497394896,
+          "chain_se": 0.0833199801356219
+        },
+        "parent_free_M2_gain": {
+          "mean": -1344.25,
+          "chain_se": 1571.0191360431613
+        },
+        "parent_free_M2_net_capture": {
+          "mean": -0.1949082912447742,
+          "chain_se": 0.2788087457050488,
+          "denominator_min": 5820.604166666664,
+          "denominator_max": 8006.083333333336
+        },
+        "parent_free_oracle_gain": {
+          "mean": 939.8437499999991,
+          "chain_se": 1762.7652635877866
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.13627177931901102,
+          "chain_se": 0.22349534912167554,
+          "denominator_min": 5820.604166666664,
+          "denominator_max": 8006.083333333336
+        },
+        "halo_B_over_reference": {
+          "mean": 0.698144421166812,
+          "chain_se": 0.34575226409586446
+        },
+        "union_halo_M2_over_reference": {
+          "mean": 0.8944823149073738,
+          "chain_se": 0.1700091829463644
+        },
+        "union_halo_oracle_over_reference": {
+          "mean": 1.0091728789586745,
+          "chain_se": 0.19018707920818093
+        },
+        "union_halo_Y1_2_over_reference": {
+          "mean": 0.6010319405746857,
+          "chain_se": 0.1666156641856774
+        },
+        "union_halo_linear_certificate_mass_over_reference": {
+          "mean": 0.7551000604766708,
+          "chain_se": 0.17549424988659137
+        },
+        "union_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.48924530314741377,
+          "chain_se": 0.11416729031136158
+        },
+        "parent_halo_M2_over_reference": {
+          "mean": 1.02793205117298,
+          "chain_se": 0.2252355060927629
+        },
+        "parent_halo_oracle_over_reference": {
+          "mean": 1.150549269413191,
+          "chain_se": 0.25293265445391694
+        },
+        "parent_halo_Y1_2_over_reference": {
+          "mean": 0.6240203011676627,
+          "chain_se": 0.17179803284586445
+        },
+        "parent_halo_linear_certificate_mass_over_reference": {
+          "mean": 0.8489793757257672,
+          "chain_se": 0.21455625774396445
+        },
+        "parent_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.5470720692633777,
+          "chain_se": 0.13197866596230878
+        },
+        "parent_halo_M2_gain": {
+          "mean": 218.88020833333303,
+          "chain_se": 1777.411405420208
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.031736334308015715,
+          "chain_se": 0.2530294796707965,
+          "denominator_min": 5820.604166666664,
+          "denominator_max": 8006.083333333336
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 1179.729166666667,
+          "chain_se": 1692.4354871286666
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.1710537444721008,
+          "chain_se": 0.20507372518931782,
+          "denominator_min": 5820.604166666664,
+          "denominator_max": 8006.083333333336
+        }
+      }
+    },
+    "128": {
+      "8_to_16": {
+        "L": 128,
+        "w": 16,
+        "previous_L": 128,
+        "previous_w": 8,
+        "H_gain": {
+          "mean": 10207.760416666668,
+          "chain_se": 3425.2200127498654
+        },
+        "reference_8K2": {
+          "mean": 4180.5,
+          "chain_se": 771.4210507239225
+        },
+        "reference_8H": {
+          "mean": 13275.0,
+          "chain_se": 954.8237620978374
+        },
+        "parent_K2_over_reference": {
+          "mean": 1.8746374536538692,
+          "chain_se": 0.5734895444321558
+        },
+        "free_B_over_reference": {
+          "mean": 0.6985744827173783,
+          "chain_se": 0.10887421501317383
+        },
+        "union_free_M2_over_reference": {
+          "mean": 1.2502890403859186,
+          "chain_se": 0.3077533404774517
+        },
+        "union_free_oracle_over_reference": {
+          "mean": 1.669077412988877,
+          "chain_se": 0.4806506120639833
+        },
+        "union_free_Y1_2_over_reference": {
+          "mean": 0.41286429055535623,
+          "chain_se": 0.05954182453034359
+        },
+        "union_free_linear_certificate_mass_over_reference": {
+          "mean": 0.9183318862992944,
+          "chain_se": 0.15245631629261347
+        },
+        "union_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.5796041190126899,
+          "chain_se": 0.11292729642274531
+        },
+        "parent_free_M2_over_reference": {
+          "mean": 1.3456798429215004,
+          "chain_se": 0.3903496818146992
+        },
+        "parent_free_oracle_over_reference": {
+          "mean": 1.7786000478411674,
+          "chain_se": 0.5424948964012859
+        },
+        "parent_free_Y1_2_over_reference": {
+          "mean": 0.41286429055535623,
+          "chain_se": 0.05954182453034359
+        },
+        "parent_free_linear_certificate_mass_over_reference": {
+          "mean": 0.9731580005916938,
+          "chain_se": 0.19211205118330066
+        },
+        "parent_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.6114468335412855,
+          "chain_se": 0.13265644332954224
+        },
+        "parent_free_M2_gain": {
+          "mean": 1445.114583333333,
+          "chain_se": 1857.6162814710137
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.14157019016373362,
+          "chain_se": 0.1507679674483541,
+          "denominator_min": 7060.958333333332,
+          "denominator_max": 12448.145833333332
+        },
+        "parent_free_oracle_gain": {
+          "mean": 3254.9375,
+          "chain_se": 2480.780225883405
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.31886891611263896,
+          "chain_se": 0.16938758288437142,
+          "denominator_min": 7060.958333333332,
+          "denominator_max": 12448.145833333332
+        },
+        "halo_B_over_reference": {
+          "mean": 1.3656460550970777,
+          "chain_se": 0.21162551992456205
+        },
+        "union_halo_M2_over_reference": {
+          "mean": 1.544300422596978,
+          "chain_se": 0.4363514733121982
+        },
+        "union_halo_oracle_over_reference": {
+          "mean": 1.7271745305585455,
+          "chain_se": 0.5001506009529288
+        },
+        "union_halo_Y1_2_over_reference": {
+          "mean": 1.1291150879081449,
+          "chain_se": 0.32149258932488084
+        },
+        "union_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.2990184928203579,
+          "chain_se": 0.34580493330912637
+        },
+        "union_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.8459294166222898,
+          "chain_se": 0.23745741020992187
+        },
+        "parent_halo_M2_over_reference": {
+          "mean": 1.6576553342901568,
+          "chain_se": 0.5225296125948888
+        },
+        "parent_halo_oracle_over_reference": {
+          "mean": 1.8511653809352948,
+          "chain_se": 0.5644659962547522
+        },
+        "parent_halo_Y1_2_over_reference": {
+          "mean": 1.130829396403939,
+          "chain_se": 0.32358950676323495
+        },
+        "parent_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.3864227439210044,
+          "chain_se": 0.411374362431237
+        },
+        "parent_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.9003390452822867,
+          "chain_se": 0.2720887777345022
+        },
+        "parent_halo_M2_gain": {
+          "mean": 2749.328125,
+          "chain_se": 2515.3431725382457
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.26933705463061697,
+          "chain_se": 0.18071746009477552,
+          "denominator_min": 7060.958333333332,
+          "denominator_max": 12448.145833333332
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 3558.296875,
+          "chain_se": 2563.03616969117
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.3485874207225915,
+          "chain_se": 0.1692398891254041,
+          "denominator_min": 7060.958333333332,
+          "denominator_max": 12448.145833333332
+        }
+      },
+      "16_to_32": {
+        "L": 128,
+        "w": 32,
+        "previous_L": 128,
+        "previous_w": 16,
+        "H_gain": {
+          "mean": 148353.38541666666,
+          "chain_se": 36068.095438402495
+        },
+        "reference_8K2": {
+          "mean": 62695.375,
+          "chain_se": 23987.424038984296
+        },
+        "reference_8H": {
+          "mean": 187862.08333333334,
+          "chain_se": 33070.00242950551
+        },
+        "parent_K2_over_reference": {
+          "mean": 1.8793508160158015,
+          "chain_se": 0.29489175042103405
+        },
+        "free_B_over_reference": {
+          "mean": 0.6306278240885658,
+          "chain_se": 0.15583174287400012
+        },
+        "union_free_M2_over_reference": {
+          "mean": 1.3373222805509977,
+          "chain_se": 0.1947252722697407
+        },
+        "union_free_oracle_over_reference": {
+          "mean": 1.6766466359493555,
+          "chain_se": 0.24548307074384945
+        },
+        "union_free_Y1_2_over_reference": {
+          "mean": 0.3686263407255586,
+          "chain_se": 0.032229927968719985
+        },
+        "union_free_linear_certificate_mass_over_reference": {
+          "mean": 0.9939740094856911,
+          "chain_se": 0.1106848831616876
+        },
+        "union_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.60339212345047,
+          "chain_se": 0.08628526842481149
+        },
+        "parent_free_M2_over_reference": {
+          "mean": 1.4370555144617925,
+          "chain_se": 0.22177749424971113
+        },
+        "parent_free_oracle_over_reference": {
+          "mean": 1.8410515395540208,
+          "chain_se": 0.27189412690134473
+        },
+        "parent_free_Y1_2_over_reference": {
+          "mean": 0.37738039222723097,
+          "chain_se": 0.02784876895494689
+        },
+        "parent_free_linear_certificate_mass_over_reference": {
+          "mean": 1.056825324010439,
+          "chain_se": 0.1200165735701882
+        },
+        "parent_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.6468871414776105,
+          "chain_se": 0.09347856125907365
+        },
+        "parent_free_M2_gain": {
+          "mean": 27401.359375,
+          "chain_se": 18090.51826819322
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.1847032967804563,
+          "chain_se": 0.09552405830493677,
+          "denominator_min": 112902.16666666666,
+          "denominator_max": 166211.10416666666
+        },
+        "parent_free_oracle_gain": {
+          "mean": 52730.04166666667,
+          "chain_se": 24751.592280302273
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.3554353782933136,
+          "chain_se": 0.09998612385976959,
+          "denominator_min": 112902.16666666666,
+          "denominator_max": 166211.10416666666
+        },
+        "halo_B_over_reference": {
+          "mean": 1.364539117385719,
+          "chain_se": 0.2904975181985256
+        },
+        "union_halo_M2_over_reference": {
+          "mean": 1.514866859530441,
+          "chain_se": 0.21810252938306993
+        },
+        "union_halo_oracle_over_reference": {
+          "mean": 1.7099045882571082,
+          "chain_se": 0.26438603356018825
+        },
+        "union_halo_Y1_2_over_reference": {
+          "mean": 1.179909104140457,
+          "chain_se": 0.19282026684218584
+        },
+        "union_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.3062068610979078,
+          "chain_se": 0.19965105321314158
+        },
+        "union_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.8988905577096158,
+          "chain_se": 0.15674164882899314
+        },
+        "parent_halo_M2_over_reference": {
+          "mean": 1.619174045267826,
+          "chain_se": 0.23278636469902803
+        },
+        "parent_halo_oracle_over_reference": {
+          "mean": 1.875557673379682,
+          "chain_se": 0.2944197029947156
+        },
+        "parent_halo_Y1_2_over_reference": {
+          "mean": 1.212137109396028,
+          "chain_se": 0.19252775610968187
+        },
+        "parent_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.3844256074167554,
+          "chain_se": 0.20942928748067222
+        },
+        "parent_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.9692198816886206,
+          "chain_se": 0.1704935270055974
+        },
+        "parent_halo_M2_gain": {
+          "mean": 38819.34895833333,
+          "chain_se": 18054.439838600934
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.2616681031531903,
+          "chain_se": 0.07477445544748762,
+          "denominator_min": 112902.16666666666,
+          "denominator_max": 166211.10416666666
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 54893.41666666667,
+          "chain_se": 26110.17956351253
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.3700179575443629,
+          "chain_se": 0.10625815617071652,
+          "denominator_min": 112902.16666666666,
+          "denominator_max": 166211.10416666666
+        }
+      }
+    },
+    "256": {
+      "8_to_16": {
+        "L": 256,
+        "w": 16,
+        "previous_L": 256,
+        "previous_w": 8,
+        "H_gain": {
+          "mean": 12601.447916666666,
+          "chain_se": 1929.4719330505154
+        },
+        "reference_8K2": {
+          "mean": 6619.708333333333,
+          "chain_se": 1152.6743202403995
+        },
+        "reference_8H": {
+          "mean": 16039.166666666666,
+          "chain_se": 1415.4264963842763
+        },
+        "parent_K2_over_reference": {
+          "mean": 1.8421899882295922,
+          "chain_se": 0.21767740054050172
+        },
+        "free_B_over_reference": {
+          "mean": 0.418791267238612,
+          "chain_se": 0.0681273504069727
+        },
+        "union_free_M2_over_reference": {
+          "mean": 1.1488405833590352,
+          "chain_se": 0.21907847412468345
+        },
+        "union_free_oracle_over_reference": {
+          "mean": 1.5792205094635337,
+          "chain_se": 0.19478253421019787
+        },
+        "union_free_Y1_2_over_reference": {
+          "mean": 0.2777312696304596,
+          "chain_se": 0.04866130386355358
+        },
+        "union_free_linear_certificate_mass_over_reference": {
+          "mean": 0.7933494714332593,
+          "chain_se": 0.12928762027196186
+        },
+        "union_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.5016369510417267,
+          "chain_se": 0.09012597545724187
+        },
+        "parent_free_M2_over_reference": {
+          "mean": 1.3351332510873466,
+          "chain_se": 0.25955474154250924
+        },
+        "parent_free_oracle_over_reference": {
+          "mean": 1.8068276233217728,
+          "chain_se": 0.21087745487090864
+        },
+        "parent_free_Y1_2_over_reference": {
+          "mean": 0.2966520428266603,
+          "chain_se": 0.044349813928434866
+        },
+        "parent_free_linear_certificate_mass_over_reference": {
+          "mean": 0.910263274638778,
+          "chain_se": 0.17654335960308976
+        },
+        "parent_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.5784076985260383,
+          "chain_se": 0.10104674394293454
+        },
+        "parent_free_M2_gain": {
+          "mean": 2218.484375000001,
+          "chain_se": 1801.2141473749796
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.17604995788347744,
+          "chain_se": 0.1286054846467769,
+          "denominator_min": 10887.145833333332,
+          "denominator_max": 13728.395833333334
+        },
+        "parent_free_oracle_gain": {
+          "mean": 5340.963541666667,
+          "chain_se": 1600.1950750068484
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.4238372905229972,
+          "chain_se": 0.06715961730196289,
+          "denominator_min": 10887.145833333332,
+          "denominator_max": 13728.395833333334
+        },
+        "halo_B_over_reference": {
+          "mean": 0.9896961724144443,
+          "chain_se": 0.1794249002971306
+        },
+        "union_halo_M2_over_reference": {
+          "mean": 1.498280859554487,
+          "chain_se": 0.22559594942382033
+        },
+        "union_halo_oracle_over_reference": {
+          "mean": 1.611302738665475,
+          "chain_se": 0.20264689794551585
+        },
+        "union_halo_Y1_2_over_reference": {
+          "mean": 1.0038993409830494,
+          "chain_se": 0.1840993568481383
+        },
+        "union_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.2761650627809333,
+          "chain_se": 0.19398967475154555
+        },
+        "union_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.8189600351744062,
+          "chain_se": 0.14747315467582464
+        },
+        "parent_halo_M2_over_reference": {
+          "mean": 1.6938781290716485,
+          "chain_se": 0.23531766658996972
+        },
+        "parent_halo_oracle_over_reference": {
+          "mean": 1.8362048617449158,
+          "chain_se": 0.22102475098342134
+        },
+        "parent_halo_Y1_2_over_reference": {
+          "mean": 1.065251018108804,
+          "chain_se": 0.18499842506611117
+        },
+        "parent_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.425038760986884,
+          "chain_se": 0.21998514258037838
+        },
+        "parent_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.935572230075975,
+          "chain_se": 0.1658532193142421
+        },
+        "parent_halo_M2_gain": {
+          "mean": 4593.270833333333,
+          "chain_se": 1717.6252250999744
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.3645034176793507,
+          "chain_se": 0.08936172509229783,
+          "denominator_min": 10887.145833333332,
+          "denominator_max": 13728.395833333334
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 5535.432291666667,
+          "chain_se": 1725.5620357651844
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.43926954491836673,
+          "chain_se": 0.0770326771164661,
+          "denominator_min": 10887.145833333332,
+          "denominator_max": 13728.395833333334
+        }
+      },
+      "16_to_32": {
+        "L": 256,
+        "w": 32,
+        "previous_L": 256,
+        "previous_w": 16,
+        "H_gain": {
+          "mean": 178683.15625000003,
+          "chain_se": 44808.88300423884
+        },
+        "reference_8K2": {
+          "mean": 97558.08333333333,
+          "chain_se": 20578.81126633452
+        },
+        "reference_8H": {
+          "mean": 229124.91666666666,
+          "chain_se": 23395.15783634512
+        },
+        "parent_K2_over_reference": {
+          "mean": 1.7406598910734377,
+          "chain_se": 0.4638929398954708
+        },
+        "free_B_over_reference": {
+          "mean": 0.4082935742553368,
+          "chain_se": 0.07601077589694008
+        },
+        "union_free_M2_over_reference": {
+          "mean": 1.23988668716158,
+          "chain_se": 0.32129005764354124
+        },
+        "union_free_oracle_over_reference": {
+          "mean": 1.561855298595623,
+          "chain_se": 0.38553954925151795
+        },
+        "union_free_Y1_2_over_reference": {
+          "mean": 0.2983676604621008,
+          "chain_se": 0.04934415957158745
+        },
+        "union_free_linear_certificate_mass_over_reference": {
+          "mean": 0.8921309100848922,
+          "chain_se": 0.1742514866907751
+        },
+        "union_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.5597716858894193,
+          "chain_se": 0.11161383165211679
+        },
+        "parent_free_M2_over_reference": {
+          "mean": 1.3340837765877935,
+          "chain_se": 0.37046220527614243
+        },
+        "parent_free_oracle_over_reference": {
+          "mean": 1.7047288388882862,
+          "chain_se": 0.4535410216543596
+        },
+        "parent_free_Y1_2_over_reference": {
+          "mean": 0.30281356960853234,
+          "chain_se": 0.05418776653313605
+        },
+        "parent_free_linear_certificate_mass_over_reference": {
+          "mean": 0.9515168688838698,
+          "chain_se": 0.19967102821245475
+        },
+        "parent_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.6120107026988271,
+          "chain_se": 0.12319485794027621
+        },
+        "parent_free_M2_gain": {
+          "mean": 32592.57291666667,
+          "chain_se": 30896.465986999872
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.18240428253385896,
+          "chain_se": 0.15646926880430703,
+          "denominator_min": 136317.25,
+          "denominator_max": 205190.6458333333
+        },
+        "parent_free_oracle_gain": {
+          "mean": 68751.99479166667,
+          "chain_se": 34282.12826287925
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.38477042959479657,
+          "chain_se": 0.11224922622801418,
+          "denominator_min": 136317.25,
+          "denominator_max": 205190.6458333333
+        },
+        "halo_B_over_reference": {
+          "mean": 0.9706666199708379,
+          "chain_se": 0.20115345913273316
+        },
+        "union_halo_M2_over_reference": {
+          "mean": 1.4548622529997086,
+          "chain_se": 0.3117381344983234
+        },
+        "union_halo_oracle_over_reference": {
+          "mean": 1.5885643338968154,
+          "chain_se": 0.389853976211341
+        },
+        "union_halo_Y1_2_over_reference": {
+          "mean": 1.000601991804882,
+          "chain_se": 0.22999371455743425
+        },
+        "union_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.2242542200177542,
+          "chain_se": 0.23224720496899737
+        },
+        "union_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.8092677564860611,
+          "chain_se": 0.18710127780422556
+        },
+        "parent_halo_M2_over_reference": {
+          "mean": 1.57455515816646,
+          "chain_se": 0.3567942164341081
+        },
+        "parent_halo_oracle_over_reference": {
+          "mean": 1.7366582685357528,
+          "chain_se": 0.4623485496469804
+        },
+        "parent_halo_Y1_2_over_reference": {
+          "mean": 1.0157818376573957,
+          "chain_se": 0.24479389096829868
+        },
+        "parent_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.319249660789523,
+          "chain_se": 0.2643848963456515
+        },
+        "parent_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.8874512102214421,
+          "chain_se": 0.21427501836918336
+        },
+        "parent_halo_M2_gain": {
+          "mean": 56052.500000000015,
+          "chain_se": 27803.757194687074
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.3136977271745501,
+          "chain_se": 0.09282194446687317,
+          "denominator_min": 136317.25,
+          "denominator_max": 205190.6458333333
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 71866.96875000001,
+          "chain_se": 35391.72083346436
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.4022033764024694,
+          "chain_se": 0.11412544205688314,
+          "denominator_min": 136317.25,
+          "denominator_max": 205190.6458333333
+        }
+      },
+      "32_to_64": {
+        "L": 256,
+        "w": 64,
+        "previous_L": 256,
+        "previous_w": 32,
+        "H_gain": {
+          "mean": 2329006.7187499995,
+          "chain_se": 941243.2369178223
+        },
+        "reference_8K2": {
+          "mean": 1358523.5416666667,
+          "chain_se": 266476.1875955981
+        },
+        "reference_8H": {
+          "mean": 3262464.5833333335,
+          "chain_se": 368939.77782776975
+        },
+        "parent_K2_over_reference": {
+          "mean": 1.7116585284913324,
+          "chain_se": 0.531930425530959
+        },
+        "free_B_over_reference": {
+          "mean": 0.4225454894122954,
+          "chain_se": 0.11300784532767458
+        },
+        "union_free_M2_over_reference": {
+          "mean": 1.0858382522508734,
+          "chain_se": 0.3837013111695025
+        },
+        "union_free_oracle_over_reference": {
+          "mean": 1.473339017097759,
+          "chain_se": 0.5077746739685118
+        },
+        "union_free_Y1_2_over_reference": {
+          "mean": 0.2877677903385615,
+          "chain_se": 0.13130060796794582
+        },
+        "union_free_linear_certificate_mass_over_reference": {
+          "mean": 0.8027285016887602,
+          "chain_se": 0.30606408710698196
+        },
+        "union_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.5074645277855051,
+          "chain_se": 0.2246223765099212
+        },
+        "parent_free_M2_over_reference": {
+          "mean": 1.2495744230907542,
+          "chain_se": 0.3671944288682887
+        },
+        "parent_free_oracle_over_reference": {
+          "mean": 1.6944973924663618,
+          "chain_se": 0.5213091883671157
+        },
+        "parent_free_Y1_2_over_reference": {
+          "mean": 0.30240552588264863,
+          "chain_se": 0.12431227566950181
+        },
+        "parent_free_linear_certificate_mass_over_reference": {
+          "mean": 0.9058456083888058,
+          "chain_se": 0.29217336374889585
+        },
+        "parent_free_weighted_certificate_mass_over_reference": {
+          "mean": 0.5766020598560765,
+          "chain_se": 0.22934627073297809
+        },
+        "parent_free_M2_gain": {
+          "mean": 339052.7291666665,
+          "chain_se": 490934.80504271435
+        },
+        "parent_free_M2_net_capture": {
+          "mean": 0.14557825292519525,
+          "chain_se": 0.17260735945393693,
+          "denominator_min": 1711259.416666667,
+          "denominator_max": 3200272.1666666665
+        },
+        "parent_free_oracle_gain": {
+          "mean": 943491.0572916667,
+          "chain_se": 661802.3972172
+        },
+        "parent_free_oracle_net_capture": {
+          "mean": 0.4051044806766584,
+          "chain_se": 0.1147807526976759,
+          "denominator_min": 1711259.416666667,
+          "denominator_max": 3200272.1666666665
+        },
+        "halo_B_over_reference": {
+          "mean": 1.0258713618783135,
+          "chain_se": 0.2485626229023156
+        },
+        "union_halo_M2_over_reference": {
+          "mean": 1.362995764550148,
+          "chain_se": 0.49470996166497294
+        },
+        "union_halo_oracle_over_reference": {
+          "mean": 1.487001199065223,
+          "chain_se": 0.517747288186082
+        },
+        "union_halo_Y1_2_over_reference": {
+          "mean": 1.0018273284737889,
+          "chain_se": 0.3824794868745297
+        },
+        "union_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.172836826413287,
+          "chain_se": 0.42264191491645414
+        },
+        "union_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.788442129477335,
+          "chain_se": 0.3031602936972969
+        },
+        "parent_halo_M2_over_reference": {
+          "mean": 1.524213676060392,
+          "chain_se": 0.5164557070158257
+        },
+        "parent_halo_oracle_over_reference": {
+          "mean": 1.7087618520596732,
+          "chain_se": 0.5344934699684523
+        },
+        "parent_halo_Y1_2_over_reference": {
+          "mean": 1.0500814878223341,
+          "chain_se": 0.37610620336543915
+        },
+        "parent_halo_linear_certificate_mass_over_reference": {
+          "mean": 1.2971868848025305,
+          "chain_se": 0.44821384324050584
+        },
+        "parent_halo_weighted_certificate_mass_over_reference": {
+          "mean": 0.8917413193675512,
+          "chain_se": 0.31392892218479407
+        },
+        "parent_halo_M2_gain": {
+          "mean": 712156.6197916665,
+          "chain_se": 656968.5487043011
+        },
+        "parent_halo_M2_net_capture": {
+          "mean": 0.30577697095433365,
+          "chain_se": 0.15163837832398785,
+          "denominator_min": 1711259.416666667,
+          "denominator_max": 3200272.1666666665
+        },
+        "parent_halo_oracle_gain": {
+          "mean": 962869.6614583333,
+          "chain_se": 678101.728645693
+        },
+        "parent_halo_oracle_net_capture": {
+          "mean": 0.41342502522925945,
+          "chain_se": 0.11728824140704612,
+          "denominator_min": 1711259.416666667,
+          "denominator_max": 3200272.1666666665
+        }
+      }
+    }
+  }
+}

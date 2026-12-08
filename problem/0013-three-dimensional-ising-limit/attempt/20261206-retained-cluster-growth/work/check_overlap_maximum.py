@@ -41,6 +41,17 @@ def check(n, edges, children):
     sites = range(n)
     pairs = list(product(sites, repeat=2))
     single = sum(p * max(Counter(labels).values()) for labels, p in law.items())
+    selected_pairs = defaultdict(Fraction)
+    max_square = Fraction()
+    raw_four = Fraction()
+    for labels, weight in law.items():
+        masses = Counter(labels)
+        leader = min(masses, key=lambda label: (-masses[label], label))
+        max_square += weight * masses[leader]**2
+        raw_four += weight * sum(mass**4 for mass in masses.values())
+        for x, y in pairs:
+            if labels[x] == labels[y] == leader:
+                selected_pairs[x, y] += weight
     two = {
         (x, y): sum(p for labels, p in law.items() if labels[x] == labels[y])
         for x, y in pairs
@@ -93,7 +104,57 @@ def check(n, edges, children):
     deficit = (3 * magnetic_var**2 - magnetic_four) / magnetic_var**2
     bound = magnetic_var**2 / (9 * n**2 * s)
     assert deficit >= bound >= single**4 / (9 * n**2 * s)
+    registered = sum(p**2 for p in selected_pairs.values())
+    assert moments["K2"] >= registered >= max_square**2 / n**2
+    assert bound >= max_square**2 / (9 * n**2 * s)
+    # Clear the square root from (6-2 sqrt(3)) E a_max^2 >= d E M^2.
+    remainder = 6 * max_square - deficit * magnetic_var
+    assert remainder >= 0 and remainder**2 >= 12 * max_square**2
+    magnetic_h2 = sum(p * sum(m**2 for m in Counter(labels).values())**2 for labels, p in law.items())
+    assert deficit * magnetic_var**2 == 2 * raw_four - 3 * (magnetic_h2 - magnetic_var**2)
     return len(law), deficit, bound
+
+
+def partitions(n):
+    if n == 0:
+        yield ()
+        return
+    for prefix in partitions(n - 1):
+        for last in range(max(prefix, default=-1) + 2):
+            yield (*prefix, last)
+
+
+def check_candidate_loss():
+    child = (0, 0, 1, 1, 2, 2)
+    count = misses = 0
+    for parent in partitions(len(child)):
+        mass = Counter(parent)
+        largest = max(mass.values())
+        within = sum(m**2 for m in Counter(zip(child, parent)).values())
+        for tags in product((0, 1), repeat=len(child)):
+            sub = [Counter() for _ in range(3)]
+            for i, label, tag in zip(child, parent, tags):
+                sub[i][label, tag] += 1
+            child_square = sum(m**2 for piece in sub for m in piece.values())
+            assert largest**2 - max(max(p.values()) for p in sub)**2 <= (
+                2 * (sum(m**2 for m in mass.values()) - child_square))
+            for k in (1, 2):
+                selected = set()
+                tail = 0
+                for piece in sub:
+                    # The counter was filled in physical site order, so a stable
+                    # mass ranking breaks ties at the first site in this child.
+                    ranked = sorted(piece, key=piece.__getitem__, reverse=True)
+                    selected.update(key[0] for key in ranked[:k])
+                    if len(ranked) > k:
+                        tail += piece[ranked[k]]**2
+                completed = max(mass[label] for label in selected)
+                assert (k + 1) * tail <= child_square
+                assert largest**2 - completed**2 <= 3 * (2 * (within - child_square) + tail)
+                misses += completed < largest
+                count += 1
+    assert misses > 0
+    print(f"{count} candidate selections, including {misses} missed maxima")
 
 
 if __name__ == "__main__":
@@ -107,3 +168,4 @@ if __name__ == "__main__":
         count, deficit, bound = check(*args)
         print(f"{count} FK partitions, magnetic deficit {float(deficit):.6f}, "
               f"finite bound {float(bound):.6f}")
+    check_candidate_loss()
