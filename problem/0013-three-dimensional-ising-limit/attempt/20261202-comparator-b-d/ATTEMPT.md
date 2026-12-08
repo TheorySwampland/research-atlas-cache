@@ -194,3 +194,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Buffered Ward comparison on a logarithmic lattice depth grid](work/ward-logarithmic-depth-grid.md)
 
 [Exact odd cut cancellation and the first even Ward defect](work/ward-reflected-cut-curvature.md)
+
+[Common energy test for arbitrary thin-collar rewire mixtures](work/closed-collar-mixture-energy.md)
