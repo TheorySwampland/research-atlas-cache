@@ -186,3 +186,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Complete bridge-companion response as a two-pin magnetization contrast](work/ward-companion-two-pin.md)
 
 [Annealed companion contrast in the original one-edge cavity](work/ward-companion-overlap.md)
+
+[Recombine companion sectors and match the planar diagonal bilinear](work/ward-companion-recombination.md)
