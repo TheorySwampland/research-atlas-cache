@@ -1,0 +1,5792 @@
+{
+  "original_frames": 384,
+  "pair_windows": 1728,
+  "scales": {
+    "64": {
+      "8": {
+        "B": {
+          "mean": 449.5260416666667,
+          "chain_se": 61.36376087796884
+        },
+        "child_H": {
+          "mean": 1152.3854166666667,
+          "chain_se": 74.07200404912884
+        },
+        "union_C": {
+          "mean": 858.2916666666665,
+          "chain_se": 338.4852469012376
+        },
+        "union_K2": {
+          "mean": 822.1822916666666,
+          "chain_se": 338.08534370133685
+        },
+        "union_H": {
+          "mean": 2010.6770833333333,
+          "chain_se": 411.3042149389702
+        },
+        "union_old_gain_over_C": {
+          "mean": 0.06436598864022522,
+          "chain_se": 0.19076236215347225
+        },
+        "union_z1_gain_over_C": {
+          "mean": 0.3064893926889656,
+          "chain_se": 0.1557960639844043
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.8678079628560736,
+          "chain_se": 0.06594140981691983
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.12646851788921795,
+          "chain_se": 0.06477724853203994
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.4060634011359775,
+          "chain_se": 0.19237543140964689
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.9718883398770749,
+          "chain_se": 0.03157794780361273
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.02689450944220598,
+          "chain_se": 0.030150240148133455
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.43206587698431975,
+          "chain_se": 0.2107880866170497
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 0.9990675961105437,
+          "chain_se": 0.0014242150599561689
+        },
+        "union_z4_missing_over_C": {
+          "mean": 0.00089203359386378,
+          "chain_se": 0.00135317162939636
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.4329579105781835,
+          "chain_se": 0.21156858312186813
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.6564881790378175,
+          "chain_se": 0.08813027493835167
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.5554759939802905,
+          "chain_se": 0.04585450653222636
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.02555949317928055,
+          "chain_se": 0.01212940540850067
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.24908976163891455,
+          "chain_se": 0.11479678224225147
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.223530268459634,
+          "chain_se": 0.12498036626158539
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": 0.3063862323413758,
+          "chain_se": 0.15572137632106323
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.1010121850575271,
+          "chain_se": 0.05270585203795691
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.9625253567742624,
+          "chain_se": 0.013797154014341022
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.8461325149744879,
+          "chain_se": 0.06605222442778255
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.5021398002853067,
+          "chain_se": 0.024431277759961723
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.2144033890327136,
+          "chain_se": 0.030370706628327984
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.7335735554808884,
+          "chain_se": 0.24398602257398364
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.6297836842044283,
+          "chain_se": 0.17754892554982873
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.3842055439584447,
+          "chain_se": 0.023814033428418195
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.32984610903441924,
+          "chain_se": 0.01852966748723851
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.5852436589514161,
+          "chain_se": 0.05164408060487148
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.22190397592116126,
+          "chain_se": 0.045770965535586884
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.18452352055925048,
+          "chain_se": 0.02689771784140173
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.33801671226798785,
+          "chain_se": 0.02934344183840364
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.050378659158211575,
+          "chain_se": 0.02129476357985528
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.041106364386620714,
+          "chain_se": 0.015258234132016154
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.07673962878059602,
+          "chain_se": 0.023928234496564563
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.13511578231953014,
+          "chain_se": 0.13594367609673355
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.3570197582406914,
+          "chain_se": 0.18111402228223863
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.40739841739890303,
+          "chain_se": 0.2011772019240405
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.08075634739550468,
+          "chain_se": 0.11458957131619286
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.26527986795475517,
+          "chain_se": 0.14143413968648372
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.30638623234137585,
+          "chain_se": 0.15572137632106323
+        },
+        "union_fixed_gain_over_C": {
+          "mean": 0.31804941987475127,
+          "chain_se": 0.22512988499111505
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.5441526287683869,
+          "chain_se": 0.10923255950625142
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.47189183940968016,
+          "chain_se": 0.07505165756507692
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.017986310015049276,
+          "chain_se": 0.008973829712074614
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.24408951890868494,
+          "chain_se": 0.11559041989739259
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.22610320889363567,
+          "chain_se": 0.1243599459473622
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": 0.22780232050099522,
+          "chain_se": 0.17678438655883758
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.07226078935870679,
+          "chain_se": 0.041666559462134975
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.968003799818645,
+          "chain_se": 0.012796888874614077
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.8672049246141492,
+          "chain_se": 0.06357590850514179
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.4446428571428572,
+          "chain_se": 0.022844819595837663
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.144801026957638,
+          "chain_se": 0.01434747237749058
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.6188694110695293,
+          "chain_se": 0.2179841757834544
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.5421914284721175,
+          "chain_se": 0.1672197568835753
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.32412981212680236,
+          "chain_se": 0.041517749977580606
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.2839700956357105,
+          "chain_se": 0.03134483833976113
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.5956597377107682,
+          "chain_se": 0.06401765131698682
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.17928054759939807,
+          "chain_se": 0.050136915200383464
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.1535632797708627,
+          "chain_se": 0.035053771097186416
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.32946739227406546,
+          "chain_se": 0.0344405522439079
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.04074226904218652,
+          "chain_se": 0.022219069231278202
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.03435846400310695,
+          "chain_se": 0.017088061881045547
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.07487287001516638,
+          "chain_se": 0.03133350945860338
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.08004029321811743,
+          "chain_se": 0.14573833723221594
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.2593208408175155,
+          "chain_se": 0.1953790172245823
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.300063109859702,
+          "chain_se": 0.21686234971060947
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": 0.03988057672702558,
+          "chain_se": 0.12652315280421353
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.19344385649788828,
+          "chain_se": 0.1601958106140642
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.22780232050099522,
+          "chain_se": 0.17678438655883755
+        },
+        "parent_C": {
+          "mean": 1035.1041666666667,
+          "chain_se": 424.1301300161308
+        },
+        "parent_K2": {
+          "mean": 979.5208333333334,
+          "chain_se": 422.6862240988802
+        },
+        "parent_H": {
+          "mean": 2187.4895833333335,
+          "chain_se": 497.19700159839806
+        },
+        "parent_old_gain_over_C": {
+          "mean": 0.09362986816946765,
+          "chain_se": 0.18317332653578086
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.3046341954312166,
+          "chain_se": 0.138848600865375
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.7815350555076582,
+          "chain_se": 0.06732038743396822
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.20655127302002618,
+          "chain_se": 0.06802972561056614
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.4644611049612558,
+          "chain_se": 0.17248238244059605
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9505806218134984,
+          "chain_se": 0.03669744538568415
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.04672436348998695,
+          "chain_se": 0.035070307512690586
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.5085035725067928,
+          "chain_se": 0.19881676614557595
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.9971634149716342,
+          "chain_se": 0.0031605420007140782
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.0026818959444499984,
+          "chain_se": 0.003001166983999452
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.5111854684512427,
+          "chain_se": 0.2012887092147982
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.6694173291737948,
+          "chain_se": 0.094067124771391
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.5047901781221698,
+          "chain_se": 0.03767640219036645
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.04303109590419643,
+          "chain_se": 0.004244345367616317
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.2012629566267485,
+          "chain_se": 0.10634466746512121
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.15823186072255208,
+          "chain_se": 0.10765861928237058
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.30352722149542116,
+          "chain_se": 0.14088511258141076
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.16462715105162512,
+          "chain_se": 0.06393782422516049
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9396011074071982,
+          "chain_se": 0.008296622535736022
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.7540739627179797,
+          "chain_se": 0.069110598483349
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.49930843706777317,
+          "chain_se": 0.03355123861502902
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.21500457456541627,
+          "chain_se": 0.03628018553376255
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.8608835695002838,
+          "chain_se": 0.2871910393319922
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.6703124818964419,
+          "chain_se": 0.18564941073487076
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.37386535171580954,
+          "chain_se": 0.016611334562381237
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.29110395491597063,
+          "chain_se": 0.01613305410020714
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.5584936861094407,
+          "chain_se": 0.06766197551818408
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.2375163530240515,
+          "chain_se": 0.05284300557887846
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.17355338633390358,
+          "chain_se": 0.027618839255164243
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.35481058328322307,
+          "chain_se": 0.03495098620359328
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.05803562443393378,
+          "chain_se": 0.028084467617531063
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.040132836872295456,
+          "chain_se": 0.01582190317709833
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.08669573060733614,
+          "chain_se": 0.03367540131412544
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.17260239508906106,
+          "chain_se": 0.11967794779132074
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.41011874811311255,
+          "chain_se": 0.17217479067604585
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.46815437254704634,
+          "chain_se": 0.19971997747111472
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.08984099828922211,
+          "chain_se": 0.09782003303213274
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.2633943846231257,
+          "chain_se": 0.12535901837573563
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.3035272214954211,
+          "chain_se": 0.14088511258141073
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.42600885579148634,
+          "chain_se": 0.24892586954259652
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.5860621918083928,
+          "chain_se": 0.13453713016576105
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.4394988427090671,
+          "chain_se": 0.06831355930295009
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.03653517158096005,
+          "chain_se": 0.010887785457010248
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.19658850759786656,
+          "chain_se": 0.10526563814516278
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.1600533360169065,
+          "chain_se": 0.11577339614824704
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": 0.2429103351112005,
+          "chain_se": 0.16639004950790215
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.14656334909932572,
+          "chain_se": 0.0768114658803303
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.9413181395724733,
+          "chain_se": 0.0077419361266173395
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.7499184367326613,
+          "chain_se": 0.09800865446601563
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.4434931506849315,
+          "chain_se": 0.03846381697551572
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.14562143388737284,
+          "chain_se": 0.02214901236392307
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.7541276112572269,
+          "chain_se": 0.29140235733241615
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.5872157017228794,
+          "chain_se": 0.1858702019553925
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.32750327060481027,
+          "chain_se": 0.0404210474911316
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.2550166046090369,
+          "chain_se": 0.021410924658692432
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.5588199941617872,
+          "chain_se": 0.08141724764595737
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.20545436248364696,
+          "chain_se": 0.0657661754389858
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.14823387340243532,
+          "chain_se": 0.03751864832164572
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.35056750862853514,
+          "chain_se": 0.041967518901036824
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.05310455871993559,
+          "chain_se": 0.030714042843206932
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.03624836469759485,
+          "chain_se": 0.01763438558295495
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.0906124972096777,
+          "chain_se": 0.04091046912596261
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.13091476300694374,
+          "chain_se": 0.1430533630527283
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.3363691254905906,
+          "chain_se": 0.20867224513816623
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.3894736842105262,
+          "chain_se": 0.23878293970988546
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": 0.05842809701117036,
+          "chain_se": 0.11232859014166856
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.20666197041360568,
+          "chain_se": 0.14903019526029543
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.24291033511120053,
+          "chain_se": 0.16639004950790212
+        }
+      },
+      "16": {
+        "B": {
+          "mean": 5470.776041666667,
+          "chain_se": 661.0942904674581
+        },
+        "child_H": {
+          "mean": 14748.885416666666,
+          "chain_se": 794.4376768071413
+        },
+        "union_C": {
+          "mean": 8247.104166666666,
+          "chain_se": 2523.6656895020374
+        },
+        "union_K2": {
+          "mean": 7922.135416666667,
+          "chain_se": 2991.1001558921635
+        },
+        "union_H": {
+          "mean": 22995.989583333332,
+          "chain_se": 3301.5660629121803
+        },
+        "union_old_gain_over_C": {
+          "mean": -0.09227355056446589,
+          "chain_se": 0.16944425228834217
+        },
+        "union_z1_gain_over_C": {
+          "mean": 0.1682061380130904,
+          "chain_se": 0.19887402763011605
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.8672166075562536,
+          "chain_se": 0.041223477741338846
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.12732436385498955,
+          "chain_se": 0.049710213484147295
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.2775639681605412,
+          "chain_se": 0.23722340775015038
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.9812631516552562,
+          "chain_se": 0.004373608558833115
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.01796653370753876,
+          "chain_se": 0.0055280149406944125
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.29553050186807994,
+          "chain_se": 0.2425884160403714
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "union_z4_missing_over_C": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.29553050186807994,
+          "chain_se": 0.2425884160403714
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.5919097865159741,
+          "chain_se": 0.12061591507994014
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.4918443595100301,
+          "chain_se": 0.08342609852457085
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.02890345348493537,
+          "chain_se": 0.009857253561852504
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.3252827381328295,
+          "chain_se": 0.11637207588920735
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.29637928464789415,
+          "chain_se": 0.12245300456223775
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": 0.1665616213772005,
+          "chain_se": 0.19932647717526836
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.10006542700594401,
+          "chain_se": 0.04129010010438658
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.9534425949341978,
+          "chain_se": 0.011656603932675638
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.8309448005667609,
+          "chain_se": 0.04178037836854051
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.5694249649368864,
+          "chain_se": 0.02165334800028641
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.20489450265537532,
+          "chain_se": 0.022010550034380433
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.5696384863131658,
+          "chain_se": 0.1633269177020241
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.48085994807637933,
+          "chain_se": 0.1212846813448952
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.37787379913656566,
+          "chain_se": 0.04078892349831167
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.3189819153692837,
+          "chain_se": 0.02117784864933212
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.6383976202873067,
+          "chain_se": 0.09456290703481532
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.17699520791388898,
+          "chain_se": 0.06596929140032039
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.14363248716089738,
+          "chain_se": 0.05257304672227641
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.29902395930247444,
+          "chain_se": 0.06200146587558803
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.037040779465519466,
+          "chain_se": 0.023976636722741734
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.029229956979848988,
+          "chain_se": 0.019180476250535625
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.06257842041021877,
+          "chain_se": 0.03270219457930512
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.05259106100373618,
+          "chain_se": 0.15140123937827005
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.22958626891762515,
+          "chain_se": 0.21386335803861453
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.26662704838314466,
+          "chain_se": 0.23666327069180348
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": -0.006300822763545772,
+          "chain_se": 0.13282549853964518
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.13733166439735164,
+          "chain_se": 0.1813911763925216
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.16656162137720062,
+          "chain_se": 0.19932647717526827
+        },
+        "union_fixed_gain_over_C": {
+          "mean": 0.18655475027850682,
+          "chain_se": 0.25453284179414787
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.4785922331323369,
+          "chain_se": 0.13851210883834666
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.403466115631497,
+          "chain_se": 0.1016938630711745
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.022517373522524323,
+          "chain_se": 0.011320035033789361
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.31455485637635433,
+          "chain_se": 0.1094033572583227
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.29203748285383,
+          "chain_se": 0.11643378823168189
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": 0.08891125925514252,
+          "chain_se": 0.2108208456865107
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.07512611750083993,
+          "chain_se": 0.040099368476727175
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.9550649733641344,
+          "chain_se": 0.01632685681542098
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.8430268769529601,
+          "chain_se": 0.04974261453181464
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.5309882747068677,
+          "chain_se": 0.039286838668673406
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.1436476827299977,
+          "chain_se": 0.027477532358051098
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.47592653769222637,
+          "chain_se": 0.16166434830092338
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.4065674716700194,
+          "chain_se": 0.12247018838253651
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.3157093020024706,
+          "chain_se": 0.05283638417455672
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.269699465216326,
+          "chain_se": 0.032435774696009834
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.6596624018241702,
+          "chain_se": 0.1273440855939327
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.13586460904206274,
+          "chain_se": 0.06992873022917515
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.1119559643410187,
+          "chain_se": 0.05756479968948137
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.28388385693775864,
+          "chain_se": 0.08677786546868949
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.027018322087803547,
+          "chain_se": 0.022676350868724784
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.02181068607415229,
+          "chain_se": 0.018081190818310746
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.056453741238071106,
+          "chain_se": 0.040700339090661126
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.0011544456261162563,
+          "chain_se": 0.1576333634394872
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.13701905466817899,
+          "chain_se": 0.22540022147820005
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.1640373767559825,
+          "chain_se": 0.24751732069131252
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.04485539116002836,
+          "chain_se": 0.13831940932202264
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.06710057318099034,
+          "chain_se": 0.19332530497097575
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.08891125925514264,
+          "chain_se": 0.21082084568651072
+        },
+        "parent_C": {
+          "mean": 9647.864583333334,
+          "chain_se": 2730.2814182280467
+        },
+        "parent_K2": {
+          "mean": 9030.208333333334,
+          "chain_se": 3216.9111192650785
+        },
+        "parent_H": {
+          "mean": 24396.75,
+          "chain_se": 3518.0978035863295
+        },
+        "parent_old_gain_over_C": {
+          "mean": -0.06020492444895519,
+          "chain_se": 0.1398383540407571
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.17747342622233975,
+          "chain_se": 0.17291755411571622
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.7967057026594232,
+          "chain_se": 0.027927092714990994
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.18997781244770276,
+          "chain_se": 0.0385673739844734
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.32212277112271165,
+          "chain_se": 0.19723008069756096
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9514942358750631,
+          "chain_se": 0.010262220531478353
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.045328467547330865,
+          "chain_se": 0.008088193634124746
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.36684229562889026,
+          "chain_se": 0.19532168105849687
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.9993483731280169,
+          "chain_se": 0.0014322278431320886
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.0006089430411522411,
+          "chain_se": 0.0012546309843420955
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.3674512386700425,
+          "chain_se": 0.19438735856358308
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.5964834619059701,
+          "chain_se": 0.10381871515691764
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.45055954739552684,
+          "chain_se": 0.0832593675335739
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.04858804031548432,
+          "chain_se": 0.007136659194270043
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.27762026355141195,
+          "chain_se": 0.09349378010994217
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.22903222323592762,
+          "chain_se": 0.09142030772831927
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.17293928384411483,
+          "chain_se": 0.1751878166954132
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.1459239145104433,
+          "chain_se": 0.03230419738671904
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9246780548386342,
+          "chain_se": 0.02027690734281476
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.7553596640480759,
+          "chain_se": 0.03597196504968858
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.5783132530120482,
+          "chain_se": 0.010114939816286694
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.2151383232692038,
+          "chain_se": 0.018304064972391343
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.6562102230697389,
+          "chain_se": 0.16497611378718227
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.5013742527768283,
+          "chain_se": 0.12263663998932994
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.3721009074762874,
+          "chain_se": 0.03506495975361586
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.28430190186731735,
+          "chain_se": 0.021894443439525492
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.6238243492741555,
+          "chain_se": 0.07811232416655937
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.1848379660870551,
+          "chain_se": 0.05687429802681933
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.1374570149914435,
+          "chain_se": 0.04783992630616032
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.30987944828584874,
+          "chain_se": 0.049799698836206115
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.039544588342627626,
+          "chain_se": 0.02193000372594344
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.02880063053676601,
+          "chain_se": 0.018118351142868364
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.06629620243999565,
+          "chain_se": 0.028756028953566715
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.09448064392487539,
+          "chain_se": 0.12403354082646528
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.2793186100119305,
+          "chain_se": 0.17711314200090497
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.31886319835455806,
+          "chain_se": 0.19669575171117093
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.006681638315905382,
+          "chain_se": 0.11460872162704347
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.1441386533073489,
+          "chain_se": 0.15863906398212538
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.17293928384411486,
+          "chain_se": 0.17518781669541314
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.26785936006996364,
+          "chain_se": 0.2054551152497507
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.49296314491008913,
+          "chain_se": 0.1230728110704107
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.37536587867565685,
+          "chain_se": 0.09512643283658015
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.03957373987119343,
+          "chain_se": 0.011072006606765522
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.26467752471131883,
+          "chain_se": 0.08237746512609012
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.22510378484012541,
+          "chain_se": 0.08240923404718516
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": 0.11068835396433796,
+          "chain_se": 0.1772226191231323
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.11759726623443227,
+          "chain_se": 0.04084146827026902
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.9256882649782152,
+          "chain_se": 0.02753071182977953
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.7614481580445924,
+          "chain_se": 0.0501173468405146
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.5353697749196141,
+          "chain_se": 0.032051347697977815
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.15054246165357277,
+          "chain_se": 0.026647576426935216
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.5574182517143648,
+          "chain_se": 0.16679696798763105
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.4297474554664986,
+          "chain_se": 0.12057021535101602
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.3160813867490107,
+          "chain_se": 0.04745896267656739
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.2436862647714574,
+          "chain_se": 0.02876212607342287
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.6411866485610407,
+          "chain_se": 0.10559591035651934
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.14604699874216553,
+          "chain_se": 0.06300270000575942
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.10903967307100555,
+          "chain_se": 0.052447773573197645
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.2962635244644969,
+          "chain_se": 0.07247786011599365
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.03083475941891286,
+          "chain_se": 0.020578223895173223
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.022639940833193872,
+          "chain_se": 0.017151723410873322
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.0625498269744623,
+          "chain_se": 0.03356787683377643
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.051403862037691844,
+          "chain_se": 0.12405609668307199
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.19745086077985735,
+          "chain_se": 0.18533810601837206
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.2282856201987702,
+          "chain_se": 0.2047869771653247
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.020991259939861444,
+          "chain_se": 0.11018556561719911
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.08804841313114412,
+          "chain_se": 0.1606011344883548
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.110688353964338,
+          "chain_se": 0.17722261912313236
+        }
+      }
+    },
+    "128": {
+      "8": {
+        "B": {
+          "mean": 379.796875,
+          "chain_se": 27.710177237362462
+        },
+        "child_H": {
+          "mean": 1076.78125,
+          "chain_se": 33.0940352521542
+        },
+        "union_C": {
+          "mean": 435.25,
+          "chain_se": 68.69204470103047
+        },
+        "union_K2": {
+          "mean": 385.1145833333333,
+          "chain_se": 61.93426113083871
+        },
+        "union_H": {
+          "mean": 1512.03125,
+          "chain_se": 101.47161478349922
+        },
+        "union_old_gain_over_C": {
+          "mean": -0.273609515604059,
+          "chain_se": 0.05394500425852449
+        },
+        "union_z1_gain_over_C": {
+          "mean": -0.048750717978173465,
+          "chain_se": 0.07762470424795666
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.9365282331016284,
+          "chain_se": 0.006147060825351049
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.05583476928968022,
+          "chain_se": 0.005249125186372051
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.0038052843193566916,
+          "chain_se": 0.07823293767403158
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.996272768081836,
+          "chain_se": 0.002942531614536056
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.0032787669921500616,
+          "chain_se": 0.0026997557778209226
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.007084051311506754,
+          "chain_se": 0.07757090596332987
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "union_z4_missing_over_C": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.007084051311506754,
+          "chain_se": 0.07757090596332987
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.4754930116791116,
+          "chain_se": 0.029209512757127798
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.4348075818495118,
+          "chain_se": 0.030797513912074533
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.017494734826727934,
+          "chain_se": 0.0018512731730827852
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.4859036951943328,
+          "chain_se": 0.047574032950577314
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.4684089603676048,
+          "chain_se": 0.04924457351305831
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": -0.05109611334482094,
+          "chain_se": 0.07685223944619576
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.04068542982959987,
+          "chain_se": 0.004099385336203187
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.964512840429147,
+          "chain_se": 0.002433662245108878
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.9144352728004832,
+          "chain_se": 0.011570629397509587
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.4937611408199643,
+          "chain_se": 0.04509672834077646
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.19245852187028656,
+          "chain_se": 0.045182980226324256
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.3908887700388092,
+          "chain_se": 0.0505720978999293
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.3595946298048573,
+          "chain_se": 0.04786598246834293
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.34108749760673945,
+          "chain_se": 0.015097985282428682
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.31378039440934324,
+          "chain_se": 0.015047434310093158
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.7173344070867728,
+          "chain_se": 0.023970436739518867
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.11975875933371626,
+          "chain_se": 0.013947995297068947
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.10812751292360712,
+          "chain_se": 0.013993985825331772
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.25186229112140124,
+          "chain_se": 0.016264223007328
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.014646754738655945,
+          "chain_se": 0.005194124105442701
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.012899674516561363,
+          "chain_se": 0.004786281224843219
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.03080330179182605,
+          "chain_se": 0.009926020846962374
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": -0.14481619758759334,
+          "chain_se": 0.06085125440970064
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": -0.02505743825387708,
+          "chain_se": 0.0735882259108806
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": -0.010410683515221137,
+          "chain_se": 0.07596668447800918
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": -0.17212330078498952,
+          "chain_se": 0.06150162007855051
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": -0.0639957878613824,
+          "chain_se": 0.07415679568195295
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": -0.051096113344821004,
+          "chain_se": 0.07685223944619572
+        },
+        "union_fixed_gain_over_C": {
+          "mean": -0.0882754164273406,
+          "chain_se": 0.08694378589571103
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.36805954432318594,
+          "chain_se": 0.04971224613623508
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.3428585104346161,
+          "chain_se": 0.04956168551050491
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.01000382921692514,
+          "chain_se": 0.002987315182113319
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.4663387899674517,
+          "chain_se": 0.04478496870267775
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.45633496075052654,
+          "chain_se": 0.047532263346908084
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": -0.12348027953283558,
+          "chain_se": 0.08438464290744127
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.025201033888569854,
+          "chain_se": 0.0015178462121820664
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.9735392796100526,
+          "chain_se": 0.0053247766393794155
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.9315300084530852,
+          "chain_se": 0.010736573981618345
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.4479830148619957,
+          "chain_se": 0.05608527028588316
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.1287732819524727,
+          "chain_se": 0.028134532031962207
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.3095678885369098,
+          "chain_se": 0.048975608620396925
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.2904238833806448,
+          "chain_se": 0.048395223934064785
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.27012732146276086,
+          "chain_se": 0.02841474560771533
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.2534223626268428,
+          "chain_se": 0.02921752418865927
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.7339228818518759,
+          "chain_se": 0.023999359258367655
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.08809592188397472,
+          "chain_se": 0.017351596581815454
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.08082040972621099,
+          "chain_se": 0.016411532368660317
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.2393523636127186,
+          "chain_se": 0.016123497341998097
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.009836300976450316,
+          "chain_se": 0.004232399409951038
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.00861573808156232,
+          "chain_se": 0.004362088311769546
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.02672475453540542,
+          "chain_se": 0.008597379415431384
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": -0.1962114685046908,
+          "chain_se": 0.06547834473391569
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": -0.10811554662071604,
+          "chain_se": 0.08003605754388067
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": -0.09827924564426573,
+          "chain_se": 0.08403873171125724
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.21291642734060887,
+          "chain_se": 0.06616007441419279
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": -0.1320960176143979,
+          "chain_se": 0.08011189221264384
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": -0.12348027953283558,
+          "chain_se": 0.08438464290744126
+        },
+        "parent_C": {
+          "mean": 582.59375,
+          "chain_se": 91.45194014765823
+        },
+        "parent_K2": {
+          "mean": 522.5625,
+          "chain_se": 96.42763134049031
+        },
+        "parent_H": {
+          "mean": 1659.375,
+          "chain_se": 119.35297026222968
+        },
+        "parent_old_gain_over_C": {
+          "mean": -0.14634626043734023,
+          "chain_se": 0.056877292866533556
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.05841334549160543,
+          "chain_se": 0.06687432157720098
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.7952896193459917,
+          "chain_se": 0.0695877832197881
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.18283895653417734,
+          "chain_se": 0.07191050632516885
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.21664968084535752,
+          "chain_se": 0.108477814918384
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9724543825757954,
+          "chain_se": 0.005554387179832277
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.024602621180425246,
+          "chain_se": 0.006232217707233096
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.23915142412701818,
+          "chain_se": 0.1098133893316675
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.997647812465593,
+          "chain_se": 0.003845000328068631
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.00210087789876457,
+          "chain_se": 0.0035391437121487287
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.24125230202578277,
+          "chain_se": 0.11295136318934301
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.542151656564573,
+          "chain_se": 0.07696909823547196
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.4096622503531263,
+          "chain_se": 0.03006175350563091
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.054309928659550505,
+          "chain_se": 0.011933610580724362
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.3552092831983408,
+          "chain_se": 0.0412696293243036
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.30089935453879024,
+          "chain_se": 0.04124860941451347
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.0544529671547855,
+          "chain_se": 0.06787205480678653
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.13248940621144664,
+          "chain_se": 0.06590196371600741
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9089464770155428,
+          "chain_se": 0.024069772297970533
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.7556229800145109,
+          "chain_se": 0.09115767121021803
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.5090909090909091,
+          "chain_se": 0.03815778017922859
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.2019064124783362,
+          "chain_se": 0.036664711505269273
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.5369372334444125,
+          "chain_se": 0.08333035345403605
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.4214149559111916,
+          "chain_se": 0.05131517179670364
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.35003307765202313,
+          "chain_se": 0.01884245445293331
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.27472330991077976,
+          "chain_se": 0.01674689550344918
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.645636831343579,
+          "chain_se": 0.06160159446470216
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.16399363478696205,
+          "chain_se": 0.03981354289952996
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.11711276797368092,
+          "chain_se": 0.01685944516195941
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.30248664336125586,
+          "chain_se": 0.03136880715973073
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.0281249441255878,
+          "chain_se": 0.020272536136055404
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.01782617246866563,
+          "chain_se": 0.009003631441021431
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.051876525295165225,
+          "chain_se": 0.030602018003698078
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": -0.005176205546317653,
+          "chain_se": 0.0561216827224466
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.15881742924064438,
+          "chain_se": 0.09432161071124624
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.1869423733662322,
+          "chain_se": 0.11342208964127672
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": -0.08048597328756102,
+          "chain_se": 0.044081898558854436
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.03662679468611989,
+          "chain_se": 0.06079091389688611
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.0544529671547855,
+          "chain_se": 0.06787205480678649
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.130710364926961,
+          "chain_se": 0.15342602919152123
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.4314935006883728,
+          "chain_se": 0.10509419434297723
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.3334406122047596,
+          "chain_se": 0.039458225585333545
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.039076328917019794,
+          "chain_se": 0.013785071544938519
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.3398594646784316,
+          "chain_se": 0.04185723566928422
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.3007831357614118,
+          "chain_se": 0.04967804044442909
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": -0.006418852473671945,
+          "chain_se": 0.07963196791824695
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.09805288848361315,
+          "chain_se": 0.08215996908964661
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.916959553166024,
+          "chain_se": 0.020732593369283233
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.772759292255418,
+          "chain_se": 0.14486686810040839
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.46184738955823296,
+          "chain_se": 0.05842595460997679
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.13977167540882446,
+          "chain_se": 0.03057129464216601
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.42783286021859274,
+          "chain_se": 0.10103896127662312
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.34777361802498596,
+          "chain_se": 0.055076864909259886
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.2789071858964044,
+          "chain_se": 0.03506171372841917
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.22671601494752278,
+          "chain_se": 0.017964474792578202
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.6463763311647951,
+          "chain_se": 0.08121934373582733
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.12887768420676213,
+          "chain_se": 0.04986751221699353
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.09190223318850685,
+          "chain_se": 0.020594428139183336
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.2986781585381013,
+          "chain_se": 0.04400112824300289
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.023708630585206242,
+          "chain_se": 0.021147243964310218
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.014822364068729997,
+          "chain_se": 0.009441663462568589
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.054945510297103546,
+          "chain_se": 0.03748224656548631
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": -0.0609522787820272,
+          "chain_se": 0.07563778340611271
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.06792540542473496,
+          "chain_se": 0.12370700438547672
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.0916340360099412,
+          "chain_se": 0.14371075514088422
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.11314344973090881,
+          "chain_se": 0.051754624863830895
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": -0.021241216542401974,
+          "chain_se": 0.07173113123424822
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": -0.006418852473671993,
+          "chain_se": 0.07963196791824693
+        }
+      },
+      "16": {
+        "B": {
+          "mean": 5709.083333333333,
+          "chain_se": 1122.4246849298374
+        },
+        "child_H": {
+          "mean": 15125.0,
+          "chain_se": 1372.5249748695378
+        },
+        "union_C": {
+          "mean": 7475.479166666668,
+          "chain_se": 2327.348846713117
+        },
+        "union_K2": {
+          "mean": 7305.34375,
+          "chain_se": 2626.573543285579
+        },
+        "union_H": {
+          "mean": 22600.479166666668,
+          "chain_se": 3661.644153950005
+        },
+        "union_old_gain_over_C": {
+          "mean": -0.13227482630712073,
+          "chain_se": 0.14422512048445393
+        },
+        "union_z1_gain_over_C": {
+          "mean": 0.09568575592980381,
+          "chain_se": 0.1395457030206914
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.8897475126719742,
+          "chain_se": 0.04751759096432682
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.10649122269196792,
+          "chain_se": 0.044571497978516714
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.19148856121263128,
+          "chain_se": 0.1577710096903553
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.9889340682248848,
+          "chain_se": 0.004624369753013869
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.010688417409140479,
+          "chain_se": 0.004577057477952701
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.20217697862177175,
+          "chain_se": 0.16135395055200102
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "union_z4_missing_over_C": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.20217697862177175,
+          "chain_se": 0.16135395055200102
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.5601132034457099,
+          "chain_se": 0.0819790541395029
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.47499045490394975,
+          "chain_se": 0.07699397192431667
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.022628844862230123,
+          "chain_se": 0.00990620453584317
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.3805650696861683,
+          "chain_se": 0.07956965678744948
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.35793622482393816,
+          "chain_se": 0.0866022773842602
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": 0.09442538521778146,
+          "chain_se": 0.1398933524822979
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.0851227485417601,
+          "chain_se": 0.03465802072898615
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.9611683335226356,
+          "chain_se": 0.015816571387735436
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.8480258133211266,
+          "chain_se": 0.05755845102270587
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.546875,
+          "chain_se": 0.019607057796924218
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.17631304865347416,
+          "chain_se": 0.016410728547794934
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.48411340115897183,
+          "chain_se": 0.10026843142416939
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.41759476857055283,
+          "chain_se": 0.08107923017076658
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.3697212831953358,
+          "chain_se": 0.035306547882060384
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.3189204705383991,
+          "chain_se": 0.04344734867127647
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.6600831419807296,
+          "chain_se": 0.04934376224923381
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.15927630057159098,
+          "chain_se": 0.040285915952895844
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.13101584903977725,
+          "chain_se": 0.037297078149090175
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.28436448130798114,
+          "chain_se": 0.036400685138734123
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.031115619678783128,
+          "chain_se": 0.011497051209269069
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.025054135325773427,
+          "chain_se": 0.009806216846376859
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.05555237671128935,
+          "chain_se": 0.01461617959591306
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": -0.010843786490832525,
+          "chain_se": 0.10545837862858191
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.1484325140807585,
+          "chain_se": 0.1456888737428715
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.17954813375954168,
+          "chain_se": 0.1563808402147781
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": -0.0616445991477692,
+          "chain_se": 0.09475781233529265
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.06937124989200805,
+          "chain_se": 0.1319479523246205
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.09442538521778146,
+          "chain_se": 0.1398933524822978
+        },
+        "union_fixed_gain_over_C": {
+          "mean": 0.09990859002906732,
+          "chain_se": 0.17634522843871478
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.4571891991316052,
+          "chain_se": 0.10690657091534378
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.39374844979279466,
+          "chain_se": 0.09134039727663051
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.015981417021762815,
+          "chain_se": 0.008374735183833302
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.37326202612430076,
+          "chain_se": 0.08018357825118282
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.35728060910253795,
+          "chain_se": 0.08627240568342225
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": 0.020486423668494014,
+          "chain_se": 0.15238139925487543
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.06344074933881055,
+          "chain_se": 0.033284088576293204
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.9662248320665314,
+          "chain_se": 0.014998115488501676
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.8612374276135323,
+          "chain_se": 0.05914958536140049
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.5099818511796734,
+          "chain_se": 0.02105641072209529
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.12442832360826368,
+          "chain_se": 0.006992409349198187
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.403189726897196,
+          "chain_se": 0.10457524605002892
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.35280766030740485,
+          "chain_se": 0.08604204793517219
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.3079192247988562,
+          "chain_se": 0.04987783601152603
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.2694420368816937,
+          "chain_se": 0.04657018967030807
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.673505028954587,
+          "chain_se": 0.052502995426234156
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.12517034861198975,
+          "chain_se": 0.04558313835844635
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.10447490824166789,
+          "chain_se": 0.040380829961103364
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.27378238341968913,
+          "chain_se": 0.03803504476664311
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.024099625720759257,
+          "chain_se": 0.014610371114037297
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.019831504669433116,
+          "chain_se": 0.01188462975851084
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.05271258762572386,
+          "chain_se": 0.019507792236879012
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": -0.06534280132544457,
+          "chain_se": 0.11484048739210463
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.059827547286545185,
+          "chain_se": 0.1586620528381293
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.08392717300730444,
+          "chain_se": 0.17060093197548268
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.10381998924260707,
+          "chain_se": 0.10402656613534063
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.0006549189990607777,
+          "chain_se": 0.14356692634842555
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.020486423668493892,
+          "chain_se": 0.1523813992548755
+        },
+        "parent_C": {
+          "mean": 8357.760416666668,
+          "chain_se": 2786.8649147491697
+        },
+        "parent_K2": {
+          "mean": 7836.921875,
+          "chain_se": 2998.428004873037
+        },
+        "parent_H": {
+          "mean": 23482.760416666668,
+          "chain_se": 4133.750303688189
+        },
+        "parent_old_gain_over_C": {
+          "mean": -0.11745383843608413,
+          "chain_se": 0.1350844496683386
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.10139777776392954,
+          "chain_se": 0.13621070269785304
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.8472301021167024,
+          "chain_se": 0.0372609270322559
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.14145598215231597,
+          "chain_se": 0.03562325267174236
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.2211243293097109,
+          "chain_se": 0.15336810667322853
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9765326086298136,
+          "chain_se": 0.011624746707577363
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.02172943060653459,
+          "chain_se": 0.011962667692026011
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.24148215543189025,
+          "chain_se": 0.1643375820942886
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.9985186920070612,
+          "chain_se": 0.0015129468891572624
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.0013716044843552699,
+          "chain_se": 0.0014224784976846335
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.2428537599162455,
+          "chain_se": 0.16453747110601913
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.550512560058329,
+          "chain_se": 0.08447895662945525
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.4411905103166343,
+          "chain_se": 0.06594094718312443
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.034497005652182035,
+          "chain_se": 0.007932216042159951
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.3421558057942655,
+          "chain_se": 0.08475090622599063
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.30765880014208347,
+          "chain_se": 0.08912080011866057
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.09903470452236886,
+          "chain_se": 0.13767056319977014
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.1093220497416947,
+          "chain_se": 0.029927263690676432
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9410317237970556,
+          "chain_se": 0.015776764158820532
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.8014177011145548,
+          "chain_se": 0.038401190815718154
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.5599393019726859,
+          "chain_se": 0.018412142757840574
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.1891871957515858,
+          "chain_se": 0.0074299380573883455
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.5261772175918493,
+          "chain_se": 0.12288043186950294
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.4279893882555577,
+          "chain_se": 0.0937452648021367
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.3594251849266836,
+          "chain_se": 0.03874818746580373
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.29235428649770356,
+          "chain_se": 0.03860498892162523
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.6528918884041467,
+          "chain_se": 0.04542358881517466
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.16058927269441448,
+          "chain_se": 0.04146612565352094
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.12486399242221237,
+          "chain_se": 0.03210302241945594
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.29170864453555684,
+          "chain_se": 0.035781738601633965
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.030498102437230865,
+          "chain_se": 0.010198439349908113
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.023972231396718363,
+          "chain_se": 0.008344598003132838
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.05539946706029644,
+          "chain_se": 0.012757018463982537
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.017269379132418116,
+          "chain_se": 0.11305035444661457
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.17785865182683258,
+          "chain_se": 0.1540858773783527
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.2083567542640634,
+          "chain_se": 0.16231062848308236
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": -0.04980151929656193,
+          "chain_se": 0.10021451503347749
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.07506247312565047,
+          "chain_se": 0.13223954894453374
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.09903470452236882,
+          "chain_se": 0.1376705631997702
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.14606123301073728,
+          "chain_se": 0.19012227839902454
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.45037733144719533,
+          "chain_se": 0.11386416763393638
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.3661168200711663,
+          "chain_se": 0.08167756474948978
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.028379313138363168,
+          "chain_se": 0.009152890034704944
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.33269541157482124,
+          "chain_se": 0.0805948077922701
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.30431609843645807,
+          "chain_se": 0.08968506020112035
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": 0.03342140849634508,
+          "chain_se": 0.1484510992925708
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.08426051137602898,
+          "chain_se": 0.03525925608881141
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.9407228840386538,
+          "chain_se": 0.012706591804763138
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.8129112957233547,
+          "chain_se": 0.03600782811066316
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.5221238938053097,
+          "chain_se": 0.026018780208515543
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.1314822057098162,
+          "chain_se": 0.011991079192931874
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.44232692055058465,
+          "chain_se": 0.13259943297833443
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.36538447503247745,
+          "chain_se": 0.09700240509665088
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.30214807844505787,
+          "chain_se": 0.05359873759010027
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.24958964036667514,
+          "chain_se": 0.040419061329523914
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.6708776338146658,
+          "chain_se": 0.05480342529857301
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.12578005720731103,
+          "chain_se": 0.0498789932719874
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.09866578591503654,
+          "chain_se": 0.03731819078603464
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.2792770604220745,
+          "chain_se": 0.0425939843722727
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.02244919579482641,
+          "chain_se": 0.013388532458396562
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.017861393789454658,
+          "chain_se": 0.010459299168660341
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.049845305763259705,
+          "chain_se": 0.01782005869338553
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": -0.03054733312976336,
+          "chain_se": 0.12282058928042043
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.09523272407754765,
+          "chain_se": 0.1709050518638082
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.11768191987237407,
+          "chain_se": 0.1814494618296006
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.0831057712081461,
+          "chain_se": 0.10441745305340279
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.015560014706890425,
+          "chain_se": 0.14098691527966709
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.03342140849634508,
+          "chain_se": 0.1484510992925709
+        }
+      },
+      "32": {
+        "B": {
+          "mean": 85550.29166666667,
+          "chain_se": 18656.57738902178
+        },
+        "child_H": {
+          "mean": 212984.65625,
+          "chain_se": 22929.46131023446
+        },
+        "union_C": {
+          "mean": 108025.83333333331,
+          "chain_se": 35085.07192312581
+        },
+        "union_K2": {
+          "mean": 107392.91145833333,
+          "chain_se": 40958.07890204856
+        },
+        "union_H": {
+          "mean": 321010.4895833333,
+          "chain_se": 57942.87315304179
+        },
+        "union_old_gain_over_C": {
+          "mean": -0.10715444222446797,
+          "chain_se": 0.1624143032844842
+        },
+        "union_z1_gain_over_C": {
+          "mean": 0.11117127654650501,
+          "chain_se": 0.16597577993711196
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.9100450726393245,
+          "chain_se": 0.016099604947292748
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.089269831290355,
+          "chain_se": 0.02045167770821484
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.1917495140051376,
+          "chain_se": 0.17866981639377458
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.9912417030425646,
+          "chain_se": 0.006552367815142702
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.008691593831722397,
+          "chain_se": 0.006954546269495581
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.2003656050636036,
+          "chain_se": 0.1849308364841483
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 0.9999239177851506,
+          "chain_se": 0.00012101833330900579
+        },
+        "union_z4_missing_over_C": {
+          "mean": 7.550277325639702e-05,
+          "chain_se": 0.00012145421756908003
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.20044110783686,
+          "chain_se": 0.18498304652310926
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.5757932130431765,
+          "chain_se": 0.10184590212520601
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.5081175606143593,
+          "chain_se": 0.08831206674394355
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.022923095170136777,
+          "chain_se": 0.007341116687827864
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.3982752003764532,
+          "chain_se": 0.07756672777357433
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.3753521052063164,
+          "chain_se": 0.08373356767666094
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": 0.10984236023790607,
+          "chain_se": 0.16538525339248256
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.06767565242881726,
+          "chain_se": 0.014806262797709717
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.961712926713916,
+          "chain_se": 0.008646344255279102
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.882465352324772,
+          "chain_se": 0.010257375558462706
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.5792426367461431,
+          "chain_se": 0.028242172143132162
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.1743631499360242,
+          "chain_se": 0.009997125182569089
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.4920296638380835,
+          "chain_se": 0.10961203584673718
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.44110457445352563,
+          "chain_se": 0.1014890123605808
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.3896593986006434,
+          "chain_se": 0.04316763982402443
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.3493296356581374,
+          "chain_se": 0.04236216517979507
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.6767349627850239,
+          "chain_se": 0.05373347572664825
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.16172906172134754,
+          "chain_se": 0.04574491420782143
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.13975148691285266,
+          "chain_se": 0.03674420754410017
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.2808804585704974,
+          "chain_se": 0.03489688594362521
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.024404752721185523,
+          "chain_se": 0.016331591268049565
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.019036438043369262,
+          "chain_se": 0.013212166165931592
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.042384578644478574,
+          "chain_se": 0.023831295692181998
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": -0.008615801775809777,
+          "chain_se": 0.12019821319654747
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.15311325994553782,
+          "chain_se": 0.16590183341291
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.17751801266672335,
+          "chain_se": 0.17913692427051198
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": -0.04894556471831582,
+          "chain_se": 0.11858053198671974
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.09080592219453686,
+          "chain_se": 0.15530610252724075
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.10984236023790614,
+          "chain_se": 0.1653852533924826
+        },
+        "union_fixed_gain_over_C": {
+          "mean": 0.08724629911055219,
+          "chain_se": 0.15553995678685253
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.45895435891106307,
+          "chain_se": 0.07088713434660142
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.41333197691910123,
+          "chain_se": 0.0635456008332576
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.01319437480232352,
+          "chain_se": 0.006818971021222426
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.38490243460283424,
+          "chain_se": 0.08609025647025183
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.37170805980051075,
+          "chain_se": 0.09039179626172258
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": 0.02842954231626695,
+          "chain_se": 0.14375370039958776
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.04562238199196183,
+          "chain_se": 0.00785562473283149
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.9720546220709911,
+          "chain_se": 0.01238769629041058
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.9005949478283469,
+          "chain_se": 0.006189233380175542
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.5627009646302251,
+          "chain_se": 0.012525517750174648
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.13379381443298968,
+          "chain_se": 0.007834628154533164
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.3993915372390606,
+          "chain_se": 0.08136520136006813
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.36569498350629037,
+          "chain_se": 0.07850937872613174
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.3162952920211987,
+          "chain_se": 0.0395955546174562
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.28960954555623275,
+          "chain_se": 0.03862750908413145
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.6891650245389453,
+          "chain_se": 0.04651785965365936
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.12374721324374574,
+          "chain_se": 0.029057601819498475
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.10915020326927974,
+          "chain_se": 0.02346567261275318
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.26962858254000305,
+          "chain_se": 0.02424294138075911
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.018911853646118602,
+          "chain_se": 0.012805246613575584
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.014572228093588727,
+          "chain_se": 0.010041560002072117
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.0412063929210516,
+          "chain_se": 0.026782277126745496
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": -0.06860714258163558,
+          "chain_se": 0.11446278201270542
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.05514007066211018,
+          "chain_se": 0.14311953463939547
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.07405192430822878,
+          "chain_se": 0.1511541986780207
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.09529288904660152,
+          "chain_se": 0.11511605623433849
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.013857314222678198,
+          "chain_se": 0.13812212448244607
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.02842954231626695,
+          "chain_se": 0.14375370039958782
+        },
+        "parent_C": {
+          "mean": 123230.8125,
+          "chain_se": 41686.79565710108
+        },
+        "parent_K2": {
+          "mean": 117826.60416666667,
+          "chain_se": 46968.267860471366
+        },
+        "parent_H": {
+          "mean": 336215.46875,
+          "chain_se": 64500.64978929446
+        },
+        "parent_old_gain_over_C": {
+          "mean": -0.07753662292591532,
+          "chain_se": 0.1574411622149046
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.12168666724484999,
+          "chain_se": 0.16229210357660218
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.8550631154258963,
+          "chain_se": 0.018879351894373907
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.138301069182677,
+          "chain_se": 0.0271346127910461
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.23392223502002252,
+          "chain_se": 0.18037741992555253
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9726838513166114,
+          "chain_se": 0.007005806650633318
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.026065501407504486,
+          "chain_se": 0.008525886894057316
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.25914438336326523,
+          "chain_se": 0.18806148222436098
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.9991161820624201,
+          "chain_se": 0.0003037072155621903
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.0008433530642617732,
+          "chain_se": 0.0003429686568543765
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.259987736427527,
+          "chain_se": 0.18829162269653135
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.5723155176794764,
+          "chain_se": 0.10450703687172458
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.46801538914357693,
+          "chain_se": 0.08502635795327834
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.038628182311681726,
+          "chain_se": 0.007040400438756683
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.3509559635636312,
+          "chain_se": 0.0776201191990113
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.3123277812519495,
+          "chain_se": 0.08388159141623627
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.11705942557994577,
+          "chain_se": 0.1626284776760189
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.10430012853589954,
+          "chain_se": 0.020190119540064503
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9367729263559952,
+          "chain_se": 0.005249860206276428
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.8177576436179868,
+          "chain_se": 0.007926708099996412
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.5872801082543978,
+          "chain_se": 0.03256957285791426
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.1801623706888279,
+          "chain_se": 0.013769265068619517
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.5472339126059866,
+          "chain_se": 0.12902518322816486
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.4534788747554435,
+          "chain_se": 0.11190456187307041
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.3799051542675931,
+          "chain_se": 0.039362508403004454
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.3148177733551826,
+          "chain_se": 0.03689463397905763
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.6638036931236203,
+          "chain_se": 0.06327037282410934
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.16555231130471798,
+          "chain_se": 0.04964767394061126
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.13344927430385967,
+          "chain_se": 0.03759729328026338
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.2892675564275632,
+          "chain_se": 0.04113427221526262
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.026858052107165433,
+          "chain_se": 0.017310723039547782
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.019748341484534693,
+          "chain_se": 0.012742897990154324
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.04692875044881659,
+          "chain_se": 0.025491164577768913
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.028949190703961895,
+          "chain_se": 0.11666849536027525
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.1945015020086799,
+          "chain_se": 0.1659263621383009
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.2213595541158453,
+          "chain_se": 0.1820744941894568
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": -0.03613819020844859,
+          "chain_se": 0.11420544358458784
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.09731108409541109,
+          "chain_se": 0.15155281515804758
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.11705942557994577,
+          "chain_se": 0.16262847767601893
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.12954903053703923,
+          "chain_se": 0.14579828829325883
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.4437340566372824,
+          "chain_se": 0.06381885788123069
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.37977210448076854,
+          "chain_se": 0.06152383592776578
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.02107664157993494,
+          "chain_se": 0.005637603746039615
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.33526166768017807,
+          "chain_se": 0.08511689475854198
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.3141850261002432,
+          "chain_se": 0.08668480251376516
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": 0.044510436800590414,
+          "chain_se": 0.14265731135284782
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.06396195215651385,
+          "chain_se": 0.0035436546741325044
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.9546554292730902,
+          "chain_se": 0.011599176042583278
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.855855210570872,
+          "chain_se": 0.017536363038653222
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.5625990491283677,
+          "chain_se": 0.013469528835170835
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.13495994618724394,
+          "chain_se": 0.0067806742834190135
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.4342797633166066,
+          "chain_se": 0.08755414673013338
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.3771663061737077,
+          "chain_se": 0.08877956907364512
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.3014892108795166,
+          "chain_se": 0.03036452045603806
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.2618394445788467,
+          "chain_se": 0.03364622770647642
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.6794367174885569,
+          "chain_se": 0.05273325042424414
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.12270478551512161,
+          "chain_se": 0.029951568185341216
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.10334570341325956,
+          "chain_se": 0.025198284187573323
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.2765277617972494,
+          "chain_se": 0.03030566207159534
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.019540060242644267,
+          "chain_se": 0.012760787983381615
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.014586956488662282,
+          "chain_se": 0.009249413981022608
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.044035520714193734,
+          "chain_se": 0.02747516113447667
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": -0.033772456800661536,
+          "chain_se": 0.10487123664844923
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.08893232871446005,
+          "chain_se": 0.13450202622813034
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.10847238895710432,
+          "chain_se": 0.1440974284884343
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.07342222310133138,
+          "chain_se": 0.11154103001001422
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.02992348031192819,
+          "chain_se": 0.13637617682767061
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.04451043680059047,
+          "chain_se": 0.14265731135284784
+        }
+      }
+    },
+    "256": {
+      "8": {
+        "B": {
+          "mean": 451.0260416666667,
+          "chain_se": 17.487311713455014
+        },
+        "child_H": {
+          "mean": 1157.2291666666667,
+          "chain_se": 22.038555230928086
+        },
+        "union_C": {
+          "mean": 689.46875,
+          "chain_se": 132.2688197955367
+        },
+        "union_K2": {
+          "mean": 704.8645833333334,
+          "chain_se": 143.341592051012
+        },
+        "union_H": {
+          "mean": 1846.6979166666667,
+          "chain_se": 139.1795867100159
+        },
+        "union_old_gain_over_C": {
+          "mean": -0.02293432443457372,
+          "chain_se": 0.06873037324136612
+        },
+        "union_z1_gain_over_C": {
+          "mean": 0.21846530390246105,
+          "chain_se": 0.07451892611704401
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.8552823497182795,
+          "chain_se": 0.054252312299646575
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.14765293326685708,
+          "chain_se": 0.05754388524449797
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.3490383598483132,
+          "chain_se": 0.12011933731347962
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.9832596640086478,
+          "chain_se": 0.012205859440231035
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.017079877321004945,
+          "chain_se": 0.012577364528674436
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.36611823716931813,
+          "chain_se": 0.12905232831822397
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "union_z4_missing_over_C": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.36611823716931813,
+          "chain_se": 0.12905232831822397
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.6399250630769464,
+          "chain_se": 0.056862169638263904
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.5227756878031092,
+          "chain_se": 0.020012728451233423
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.031659339165118074,
+          "chain_se": 0.00968336663538017
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.3054661650727462,
+          "chain_se": 0.06437874475413774
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.27380682590762817,
+          "chain_se": 0.07351135863547904
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": 0.21730952273036297,
+          "chain_se": 0.07501046703618164
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.11714937527383709,
+          "chain_se": 0.04746242868749566
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.9528587336760289,
+          "chain_se": 0.010731863795337238
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.8169326659741241,
+          "chain_se": 0.05702765742989378
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.4921630094043888,
+          "chain_se": 0.024255778951368896
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.19018253576714358,
+          "chain_se": 0.02088876784899033
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.623947711814497,
+          "chain_se": 0.1319646214459009
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.518355139323533,
+          "chain_se": 0.0684814212011334
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.4081644986327033,
+          "chain_se": 0.015784892516224294
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.33908957681790025,
+          "chain_se": 0.024512143865629527
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.6378317121541222,
+          "chain_se": 0.04923538755677096
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.1862696218404871,
+          "chain_se": 0.035179454818400756
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.14722990224961852,
+          "chain_se": 0.01965220815861925
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.2910803664179809,
+          "chain_se": 0.028112451185990928
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.04549094260375591,
+          "chain_se": 0.021134896635448645
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.03645620873559051,
+          "chain_se": 0.016984721859256837
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.07108792142789687,
+          "chain_se": 0.028836002957192002
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.10269833355995713,
+          "chain_se": 0.07354281493686439
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.2889679554004442,
+          "chain_se": 0.10755021633962604
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.3344588980042001,
+          "chain_se": 0.12036653066407135
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.033623411745154014,
+          "chain_se": 0.04774275838136987
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.18085331399477253,
+          "chain_se": 0.06701932931619199
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.21730952273036305,
+          "chain_se": 0.07501046703618168
+        },
+        "union_fixed_gain_over_C": {
+          "mean": 0.29683179984589575,
+          "chain_se": 0.15919688741535448
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.5699285379745879,
+          "chain_se": 0.08693713288551311
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.4585051896840865,
+          "chain_se": 0.048246877949327666
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.027859614135279275,
+          "chain_se": 0.010200544016318713
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.3009563522639713,
+          "chain_se": 0.06508039511693067
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.27309673812869206,
+          "chain_se": 0.07471615224813581
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": 0.15754883742011505,
+          "chain_se": 0.10586176587458916
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.11142334829050139,
+          "chain_se": 0.04681862562318951
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.9533955063563071,
+          "chain_se": 0.011365874804099552
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.8044959308644595,
+          "chain_se": 0.053014797816970605
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.43478260869565216,
+          "chain_se": 0.021012539210623266
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.1386034255599473,
+          "chain_se": 0.017298843286226176
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.5524440800489624,
+          "chain_se": 0.1501811661413136
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.45285633451505247,
+          "chain_se": 0.08957699499112916
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.3613893547266162,
+          "chain_se": 0.03651071384065638
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.29624257807188503,
+          "chain_se": 0.027366167945173468
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.6340959096572383,
+          "chain_se": 0.05115629704552654
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.1664324887821239,
+          "chain_se": 0.04428063043580129
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.12887337775159016,
+          "chain_se": 0.02909484825272588
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.29202343397926994,
+          "chain_se": 0.03206946709446252
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.0421066944658478,
+          "chain_se": 0.020528592707890005
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.03338923386061128,
+          "chain_se": 0.01636874934715295
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.07388065636349178,
+          "chain_se": 0.031225679009259367
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.06043300246264484,
+          "chain_se": 0.09428762604029792
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.2268654912447687,
+          "chain_se": 0.13808139217451854
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.26897218571061654,
+          "chain_se": 0.15000651591435182
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.004713774192086299,
+          "chain_se": 0.06954338588031134
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.12415960355950387,
+          "chain_se": 0.09859628389263335
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.15754883742011513,
+          "chain_se": 0.10586176587458919
+        },
+        "parent_C": {
+          "mean": 847.6666666666665,
+          "chain_se": 161.39700179216464
+        },
+        "parent_K2": {
+          "mean": 827.4635416666666,
+          "chain_se": 144.08429003004994
+        },
+        "parent_H": {
+          "mean": 2004.8958333333333,
+          "chain_se": 176.92831204803454
+        },
+        "parent_old_gain_over_C": {
+          "mean": 0.01773864530082578,
+          "chain_se": 0.04075321938680162
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.2329740955564294,
+          "chain_se": 0.03652135108393316
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.7871665191553926,
+          "chain_se": 0.05570643086251659
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.20685460086511998,
+          "chain_se": 0.050265024901042454
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.3981087790011798,
+          "chain_se": 0.06113354090520601
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9570742192438995,
+          "chain_se": 0.03127929621270647
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.04171991742036956,
+          "chain_se": 0.029405008275347522
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.4371067636649627,
+          "chain_se": 0.07798832823597399
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.9971993930964724,
+          "chain_se": 0.003925779739079294
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.0027219327565866642,
+          "chain_se": 0.00374047162731629
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.43982869642154937,
+          "chain_se": 0.08038086780632966
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.6274331498230438,
+          "chain_se": 0.03162562310088088
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.4692169681478569,
+          "chain_se": 0.023192712671950288
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.05616520841525758,
+          "chain_se": 0.013058968948708073
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.2437696618167519,
+          "chain_se": 0.03760885479327263
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.18760445340149431,
+          "chain_se": 0.049040866447376395
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.22544730633110505,
+          "chain_se": 0.03021511886144983
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.1582161816751868,
+          "chain_se": 0.0480599400679456
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9178388775537719,
+          "chain_se": 0.014589012417526104
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.7478357945865487,
+          "chain_se": 0.06502494508073077
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.5051698670605613,
+          "chain_se": 0.011748731333197591
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.195168619947381,
+          "chain_se": 0.01562405315184905
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.7264916798503412,
+          "chain_se": 0.11583077122758041
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.5532293266510387,
+          "chain_se": 0.04304730296288594
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.3865513173417225,
+          "chain_se": 0.009742423941245623
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.29436197404640196,
+          "chain_se": 0.03158793767814387
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.616083669552274,
+          "chain_se": 0.04462071404700905
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.19422188360204484,
+          "chain_se": 0.02422794279070395
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.1407048761305545,
+          "chain_se": 0.012218988791583644
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.30954992361627953,
+          "chain_se": 0.023732002240522326
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.04665994887927646,
+          "chain_se": 0.017669872739234843
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.03415011797090052,
+          "chain_se": 0.01111201780913965
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.0743664068314466,
+          "chain_se": 0.025070153375843972
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.14278165552497057,
+          "chain_se": 0.031167089679669868
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.3370035391270155,
+          "chain_se": 0.05427213111119891
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.38366348800629196,
+          "chain_se": 0.06882186839608839
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.05059231222965005,
+          "chain_se": 0.015939976560564447
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.19129718836020454,
+          "chain_se": 0.02787281125780602
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.2254473063311051,
+          "chain_se": 0.03021511886144981
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.3521062721195438,
+          "chain_se": 0.10484991302923798
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.550162209988203,
+          "chain_se": 0.057560823581109116
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.41091968147856867,
+          "chain_se": 0.03252679232526263
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.04213773102634684,
+          "chain_se": 0.0057448822018007235
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.24019366889500593,
+          "chain_se": 0.043839484107025935
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.19805593786865908,
+          "chain_se": 0.04939059412517747
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": 0.17072601258356268,
+          "chain_se": 0.06117670156118504
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.1392425285096343,
+          "chain_se": 0.0480009696558173
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.9288574451752111,
+          "chain_se": 0.004728035681864088
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.7469064105427742,
+          "chain_se": 0.06609318207580868
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.45035460992907805,
+          "chain_se": 0.02016873739283483
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.1465407199387286,
+          "chain_se": 0.014657755568358249
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.6369966627019411,
+          "chain_se": 0.13087739653076738
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.4869683707287781,
+          "chain_se": 0.06586854922332955
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.3389328548957924,
+          "chain_se": 0.021404847059322205
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.25910587888320885,
+          "chain_se": 0.02512128930042251
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.616059861514407,
+          "chain_se": 0.04868712517416122
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.16855092410538736,
+          "chain_se": 0.03137655799206142
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.12112907982697603,
+          "chain_se": 0.01890961585476512
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.30636587000223364,
+          "chain_se": 0.025399776889871453
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.04267843098702321,
+          "chain_se": 0.018626482172363294
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.030684722768383806,
+          "chain_se": 0.012077262664251872
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.07757426848335941,
+          "chain_se": 0.029169830068880218
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.09873918600078647,
+          "chain_se": 0.054362360406922466
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.2672901101061739,
+          "chain_se": 0.08553097501504571
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.30996854109319705,
+          "chain_se": 0.09951287058069504
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": 0.018912209988202915,
+          "chain_se": 0.03698176661626126
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.14004128981517897,
+          "chain_se": 0.055264650021091107
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.1707260125835628,
+          "chain_se": 0.061176701561184973
+        }
+      },
+      "16": {
+        "B": {
+          "mean": 6551.5,
+          "chain_se": 802.0853031293451
+        },
+        "child_H": {
+          "mean": 16133.239583333334,
+          "chain_se": 887.4789131517791
+        },
+        "union_C": {
+          "mean": 10531.468749999998,
+          "chain_se": 1873.1858351086166
+        },
+        "union_K2": {
+          "mean": 10674.072916666666,
+          "chain_se": 2325.490620452769
+        },
+        "union_H": {
+          "mean": 26664.708333333332,
+          "chain_se": 2535.2398783715544
+        },
+        "union_old_gain_over_C": {
+          "mean": 0.008927608823159927,
+          "chain_se": 0.12154980745752292
+        },
+        "union_z1_gain_over_C": {
+          "mean": 0.25319948843792567,
+          "chain_se": 0.09930518395422575
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.8642186782815904,
+          "chain_se": 0.02513822449112382
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.13752038780599016,
+          "chain_se": 0.02483188144875227
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.3750930989564016,
+          "chain_se": 0.11987292267405432
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.9845708370362414,
+          "chain_se": 0.0029198077233587986
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.01562677728751425,
+          "chain_se": 0.0019482870572982538
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.3907198762439158,
+          "chain_se": 0.11905193814318916
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 1.0,
+          "chain_se": 0.0
+        },
+        "union_z4_missing_over_C": {
+          "mean": 0.0,
+          "chain_se": 0.0
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.3907198762439158,
+          "chain_se": 0.11905193814318916
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.6400420960593302,
+          "chain_se": 0.06081648913068951
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.5298139207790937,
+          "chain_se": 0.04885575935646473
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.028397530812910913,
+          "chain_se": 0.004825665632312385
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.27771975062832527,
+          "chain_se": 0.05632501391372065
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.24932221981541436,
+          "chain_se": 0.06112016346361026
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": 0.2520941701507684,
+          "chain_se": 0.09946049693612576
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.1102281752802365,
+          "chain_se": 0.020627426938027778
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.9575166856193305,
+          "chain_se": 0.0038587896513056744
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.8277798039239928,
+          "chain_se": 0.023820157391816914
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.5693904020752271,
+          "chain_se": 0.031787407779610345
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.19452584325706093,
+          "chain_se": 0.023671078762415712
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.6460527487343865,
+          "chain_se": 0.1373923744614918
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.5506611081431734,
+          "chain_se": 0.10580368954514707
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.40190164200347966,
+          "chain_se": 0.03281342977568771
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.34255965009628886,
+          "chain_se": 0.025286839184328887
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.6279300134755894,
+          "chain_se": 0.01561330560573812
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.1990324632228213,
+          "chain_se": 0.02630650217227317
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.15772075950944642,
+          "chain_se": 0.022667378658939086
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.3109677698517685,
+          "chain_se": 0.013318549733311189
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.03910799083302919,
+          "chain_se": 0.004806369086740329
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.029533511173358423,
+          "chain_se": 0.0021666864389844223
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.06110221667264208,
+          "chain_se": 0.006120572145400762
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.12418189137515441,
+          "chain_se": 0.08535856313910106
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.32321435459797576,
+          "chain_se": 0.11111568276112853
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.36232234543100494,
+          "chain_se": 0.11439084821932059
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.06483989946796359,
+          "chain_se": 0.07532328293324235
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.22256065897741,
+          "chain_se": 0.09743973912399191
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.2520941701507684,
+          "chain_se": 0.09946049693612578
+        },
+        "union_fixed_gain_over_C": {
+          "mean": 0.31967832517821093,
+          "chain_se": 0.123675332572934
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.5666598418826119,
+          "chain_se": 0.07193856032740623
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.47135618350162867,
+          "chain_se": 0.06379363931355128
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.02330317570060365,
+          "chain_se": 0.0028977626559226186
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.27028469240500447,
+          "chain_se": 0.05726247858703993
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.24698151670440086,
+          "chain_se": 0.060130132189937145
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": 0.20107149109662414,
+          "chain_se": 0.1086435393820479
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.0953036583809832,
+          "chain_se": 0.015899046750905196
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.9605006161300327,
+          "chain_se": 0.0027312652362292663
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.8318150478700658,
+          "chain_se": 0.022743313972457074
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.547584187408492,
+          "chain_se": 0.013411262266094237
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.15566560239786278,
+          "chain_se": 0.0010241785121226886
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.5742864229565748,
+          "chain_se": 0.13037516202022564
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.4930152763998067,
+          "chain_se": 0.10506185512143422
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.35725667419371115,
+          "chain_se": 0.04279319061126048
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.3066988717346129,
+          "chain_se": 0.03638758935250105
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.6304605475602412,
+          "chain_se": 0.008807631279757033
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.17523869434957337,
+          "chain_se": 0.027727355879484314
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.13879830389279751,
+          "chain_se": 0.02620312208212928
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.3092484792417591,
+          "chain_se": 0.01070146309768229
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.034164473339327275,
+          "chain_se": 0.0030099023953643607
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.025859007874218243,
+          "chain_se": 0.0014910189043332257
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.06029097319799966,
+          "chain_se": 0.006259664016730942
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.08697198178870669,
+          "chain_se": 0.09209267224455453
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.26221067613828003,
+          "chain_se": 0.118572305760314
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.2963751494776073,
+          "chain_se": 0.12090972230375824
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": 0.03641417932960842,
+          "chain_se": 0.0836838482006536
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.17521248322240596,
+          "chain_se": 0.10735368574223308
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.20107149109662417,
+          "chain_se": 0.10864353938204788
+        },
+        "parent_C": {
+          "mean": 12507.374999999998,
+          "chain_se": 2244.6224979276876
+        },
+        "parent_K2": {
+          "mean": 12194.760416666666,
+          "chain_se": 2572.351408291815
+        },
+        "parent_H": {
+          "mean": 28640.614583333332,
+          "chain_se": 2924.39472954314
+        },
+        "parent_old_gain_over_C": {
+          "mean": 0.03998849012416011,
+          "chain_se": 0.10410205248571076
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.26211035489061457,
+          "chain_se": 0.08951543570633322
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.808695909266784,
+          "chain_se": 0.027947501671844295
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.1859165592300543,
+          "chain_se": 0.02215358319839801
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.41689195041592136,
+          "chain_se": 0.0960896577789648
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9679628003755271,
+          "chain_se": 0.0038286523532553053
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.031134963704747488,
+          "chain_se": 0.00347103140554912
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.44689175053385183,
+          "chain_se": 0.09718210478609057
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.9988319413896812,
+          "chain_se": 0.0012383625220875837
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.0011351635868170628,
+          "chain_se": 0.0012184355833427022
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.44802691412066886,
+          "chain_se": 0.09835118733265773
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.6330873118193601,
+          "chain_se": 0.053365341983998366
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.4887408095890092,
+          "chain_se": 0.048014204829977265
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.043987797199652214,
+          "chain_se": 0.0010694237907676147
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.22904819489834333,
+          "chain_se": 0.04576182184985448
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.18506039769869112,
+          "chain_se": 0.04571140188598716
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.25969261469066585,
+          "chain_se": 0.08924900643860734
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.14434650223035084,
+          "chain_se": 0.02176996679635201
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9350326180748477,
+          "chain_se": 0.005697113299904638
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.7719959008252285,
+          "chain_se": 0.0308647018256646
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.5723114956736712,
+          "chain_se": 0.02672303519687597
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.19338822959554375,
+          "chain_se": 0.020876360793255316
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.7402853036200362,
+          "chain_se": 0.15358382965127867
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.5858105014118904,
+          "chain_se": 0.11723848004639015
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.38776954929924684,
+          "chain_se": 0.03181526285964197
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.3068539561658622,
+          "chain_se": 0.028816054934066804
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.6125056403118846,
+          "chain_se": 0.01700551390566658
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.2044893512827432,
+          "chain_se": 0.020287886779154385
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.15239925110851266,
+          "chain_se": 0.018068129486933687
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.3230033953690902,
+          "chain_se": 0.010679306832314859
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.04082841123736996,
+          "chain_se": 0.005742973450899087
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.02948760231463437,
+          "chain_se": 0.002806390396243573
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.06449096431902525,
+          "chain_se": 0.006364984804933938
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.1587213544009035,
+          "chain_se": 0.07470898690941118
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.3632107056836467,
+          "chain_se": 0.09404327907976191
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.4040391169210167,
+          "chain_se": 0.09844111155126156
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.07780576126751886,
+          "chain_se": 0.06862790869019018
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.2302050123760315,
+          "chain_se": 0.08664189020710573
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.25969261469066585,
+          "chain_se": 0.08924900643860727
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.37269844125299406,
+          "chain_se": 0.10847075610673068
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.5588369528644767,
+          "chain_se": 0.06768880398027301
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.4358020434610247,
+          "chain_se": 0.06195536817637753
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.036815778690572565,
+          "chain_se": 0.0012124533625825838
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.22295429030205513,
+          "chain_se": 0.04720647904139346
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.18613851161148257,
+          "chain_se": 0.046850706408332145
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": 0.21284775315896953,
+          "chain_se": 0.09784123881706219
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.12303490940345198,
+          "chain_se": 0.016892031807291662
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.9381925461930496,
+          "chain_se": 0.006990254338144775
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.7798375558867362,
+          "chain_se": 0.029708230478668936
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.5504201680672269,
+          "chain_se": 0.018490663275328736
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.15682423013559751,
+          "chain_se": 0.0023019166806530662
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.6546719580757587,
+          "chain_se": 0.14629450945348907
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.5240768653489023,
+          "chain_se": 0.11579143554163217
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.3429243413052966,
+          "chain_se": 0.04282523357077667
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.27451720151777126,
+          "chain_se": 0.03859029969183921
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.613639344262295,
+          "chain_se": 0.01330718394339194
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.17908933729099832,
+          "chain_se": 0.02255319316433132
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.13423496803552573,
+          "chain_se": 0.02143033366050525
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.320467958271237,
+          "chain_se": 0.006938915111236983
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.03682327426818178,
+          "chain_se": 0.004770753819017373
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.02704987390772778,
+          "chain_se": 0.0025245224870794267
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.06589269746646796,
+          "chain_se": 0.006803641336762885
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.11997005100324143,
+          "chain_se": 0.08230031787419738
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.2990593882942398,
+          "chain_se": 0.10447574295914062
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.3358826625624215,
+          "chain_se": 0.10836750445037632
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": 0.051562911215716094,
+          "chain_se": 0.07570409753467373
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.18579787925124183,
+          "chain_se": 0.09564477210129971
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.21284775315896964,
+          "chain_se": 0.09784123881706216
+        }
+      },
+      "32": {
+        "B": {
+          "mean": 94696.375,
+          "chain_se": 10315.901959047418
+        },
+        "child_H": {
+          "mean": 225829.10416666666,
+          "chain_se": 13151.504391158098
+        },
+        "union_C": {
+          "mean": 157719.80208333334,
+          "chain_se": 27077.15254015123
+        },
+        "union_K2": {
+          "mean": 155335.8125,
+          "chain_se": 28002.355172497653
+        },
+        "union_H": {
+          "mean": 383548.90625,
+          "chain_se": 38618.69844736557
+        },
+        "union_old_gain_over_C": {
+          "mean": 0.018516619101873768,
+          "chain_se": 0.043267749113126475
+        },
+        "union_z1_gain_over_C": {
+          "mean": 0.2528812138562447,
+          "chain_se": 0.04916006404503481
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.8683901270481832,
+          "chain_se": 0.037617355015237684
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.12932137497794902,
+          "chain_se": 0.03217385143100158
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.3601806103796547,
+          "chain_se": 0.053619652877125494
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.9775883160301712,
+          "chain_se": 0.008217327215684873
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.02202197845453895,
+          "chain_se": 0.006856155020563715
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.38144082124542994,
+          "chain_se": 0.05438282903840226
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 0.9992247520133999,
+          "chain_se": 0.0005953019108905983
+        },
+        "union_z4_missing_over_C": {
+          "mean": 0.0007617675887637323,
+          "chain_se": 0.0005512583190991666
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.38220258883419367,
+          "chain_se": 0.0538512537513282
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.6315270600202719,
+          "chain_se": 0.024029003236568713
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.5319209613620568,
+          "chain_se": 0.04211573978546298
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.030663985399740742,
+          "chain_se": 0.00631445940614716
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.27998845658581895,
+          "chain_se": 0.03381809254765115
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.2493244711860782,
+          "chain_se": 0.03964602582174769
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": 0.2519325047762378,
+          "chain_se": 0.04938977738277094
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.09960609865821517,
+          "chain_se": 0.026857077139744022
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.9536931439773679,
+          "chain_se": 0.008778942453294058
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.8422773860948765,
+          "chain_se": 0.0459808572674337
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.6041412911084044,
+          "chain_se": 0.025292245805472357
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.19200434689542753,
+          "chain_se": 0.016073647546507006
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.66565510031403,
+          "chain_se": 0.057589813854634235
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.5631134463524431,
+          "chain_se": 0.05177797845413272
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.3996652555187367,
+          "chain_se": 0.029383639599517515
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.3380983324792563,
+          "chain_se": 0.0403835091162758
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.632855313445963,
+          "chain_se": 0.030408911357480035
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.19259425057662583,
+          "chain_se": 0.011015121611306761
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.16080316748431966,
+          "chain_se": 0.004966631758614069
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.3049659512142576,
+          "chain_se": 0.02386770504024645
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.03926755392490942,
+          "chain_se": 0.0066274559903033
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.033019461398480866,
+          "chain_se": 0.005497808805980106
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.06217873533977932,
+          "chain_se": 0.009794216201093872
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.11967679893291773,
+          "chain_se": 0.04061219344337125
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.31227104950954354,
+          "chain_se": 0.04312119064696437
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.3515386034344529,
+          "chain_se": 0.04872327526079978
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.058109875893437336,
+          "chain_se": 0.04247729249869135
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.21891304337775705,
+          "chain_se": 0.045639735049689795
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.2519325047762379,
+          "chain_se": 0.04938977738277088
+        },
+        "union_fixed_gain_over_C": {
+          "mean": 0.29950074304371915,
+          "chain_se": 0.044254036665403465
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.5463014875866689,
+          "chain_se": 0.03452229545916826
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.466957257599695,
+          "chain_se": 0.05172856412284133
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.023920684499759957,
+          "chain_se": 0.004276505902097434
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.2707214290427096,
+          "chain_se": 0.030155666758160064
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.24680074454294967,
+          "chain_se": 0.03195827318291859
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": 0.1962358285569854,
+          "chain_se": 0.0564876244389572
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.07934422998697387,
+          "chain_se": 0.021208917396053135
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.9580502378358338,
+          "chain_se": 0.007674995160409686
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.8547610947620087,
+          "chain_se": 0.04701947689992554
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.5763195435092725,
+          "chain_se": 0.017039652262130174
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.14297406962366996,
+          "chain_se": 0.008586680442943691
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.5837251557939784,
+          "chain_se": 0.051647711799427586
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.5013528984962026,
+          "chain_se": 0.062407891991718534
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.35047378654960426,
+          "chain_se": 0.036749341203597026
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.3010167490461889,
+          "chain_se": 0.04551584761206254
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.6415391400412447,
+          "chain_se": 0.029384286394631757
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.1618820190156581,
+          "chain_se": 0.0032091190834095786
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.1374682726176914,
+          "chain_se": 0.00668833357987749
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.29632359181518075,
+          "chain_se": 0.021639689251369804
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.0339456820214065,
+          "chain_se": 0.006119089411508369
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.02847223593581471,
+          "chain_se": 0.005317423858846802
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.06213726814357454,
+          "chain_se": 0.012241465215849219
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.07975235750689462,
+          "chain_se": 0.041879688927445494
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.24163437652255274,
+          "chain_se": 0.04037010925475218
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.2755800585439592,
+          "chain_se": 0.04314126377276799
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": 0.03029532000347927,
+          "chain_se": 0.04908166558518927
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.16776359262117072,
+          "chain_se": 0.05426329650256242
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.19623582855698546,
+          "chain_se": 0.056487624438957156
+        },
+        "parent_C": {
+          "mean": 181978.96875000003,
+          "chain_se": 34003.8630838133
+        },
+        "parent_K2": {
+          "mean": 169815.44270833334,
+          "chain_se": 33309.52344944976
+        },
+        "parent_H": {
+          "mean": 407808.0729166667,
+          "chain_se": 46117.47222847122
+        },
+        "parent_old_gain_over_C": {
+          "mean": 0.024186059504014364,
+          "chain_se": 0.04270224111812733
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.2346756702253998,
+          "chain_se": 0.037889079520249544
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.810992292867944,
+          "chain_se": 0.0489730187133452
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.17596890918198477,
+          "chain_se": 0.043136316848278365
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.3742528397712625,
+          "chain_se": 0.04782134029502401
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9609117354926788,
+          "chain_se": 0.01999300287864207
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.03639173963612209,
+          "chain_se": 0.017747989655692926
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.4077215939731131,
+          "chain_se": 0.05476826527973376
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.99686042962089,
+          "chain_se": 0.0022990396626667515
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.002922985434271508,
+          "chain_se": 0.002088948790927765
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.4106445794073846,
+          "chain_se": 0.05635440115163061
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.6087644857770594,
+          "chain_se": 0.018394602576344756
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.4763719548407064,
+          "chain_se": 0.035152817355476505
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.04661776678520714,
+          "chain_se": 0.011612775681465752
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.24473767315488204,
+          "chain_se": 0.03269654131460602
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.1981199063696749,
+          "chain_se": 0.042763910404710365
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.2316342816858244,
+          "chain_se": 0.039547162175952014
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.13239253093635303,
+          "chain_se": 0.03353624869911859
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9288693482270057,
+          "chain_se": 0.01645318977411155
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.782522578058475,
+          "chain_se": 0.05494713563168808
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.6072684642438453,
+          "chain_se": 0.030801311154096653
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.19412062022076207,
+          "chain_se": 0.02002662098502725
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.7318693561395565,
+          "chain_se": 0.06761381460934071
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.5751282718055469,
+          "chain_se": 0.05054361610252992
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.38084277252505305,
+          "chain_se": 0.01899044207439329
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.29927943253057915,
+          "chain_se": 0.03584645320707612
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.6255995239914909,
+          "chain_se": 0.0306724041080183
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.1905774825971476,
+          "chain_se": 0.015639692908216117
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.14739266173214496,
+          "chain_se": 0.005808482934249439
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.31305617697767696,
+          "chain_se": 0.02347389582074143
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.03734423065485875,
+          "chain_se": 0.006510578106926726
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.029699860577982306,
+          "chain_se": 0.004816991810639046
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.06134429903083223,
+          "chain_se": 0.009322242649945309
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.136105099370171,
+          "chain_se": 0.03303300592491461
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.32668258196731864,
+          "chain_se": 0.04177444640299308
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.36402681262217734,
+          "chain_se": 0.048072195210404546
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.05454175937569708,
+          "chain_se": 0.0340256576100211
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.20193442110784202,
+          "chain_se": 0.03641211522846099
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.2316342816858243,
+          "chain_se": 0.039547162175952014
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.3237418518085395,
+          "chain_se": 0.04403245930537612
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.5195761231795271,
+          "chain_se": 0.024631933536780354
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.4157911219250896,
+          "chain_se": 0.04322649104752239
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.037736589410143025,
+          "chain_se": 0.009362034631770343
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.23357086078113076,
+          "chain_se": 0.030517070258652627
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.19583427137098772,
+          "chain_se": 0.03653754254189291
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": 0.18222026114395884,
+          "chain_se": 0.046263379489341686
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.10378500125443753,
+          "chain_se": 0.0229720543319044
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.932288303213483,
+          "chain_se": 0.015616537914542558
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.8002506338833875,
+          "chain_se": 0.051116523862677295
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.5865384615384616,
+          "chain_se": 0.018731359105650203
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.145738866571266,
+          "chain_se": 0.011502258691069654
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.6414122680690435,
+          "chain_se": 0.058500624978544434
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.5135839853074277,
+          "chain_se": 0.06008457822874275
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.33377162802867383,
+          "chain_se": 0.0305683755460606
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.26725363925696305,
+          "chain_se": 0.03975853116835103
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.6423921599517902,
+          "chain_se": 0.029849288983006848
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.15482781578297078,
+          "chain_se": 0.004266676150277535
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.12351810800481121,
+          "chain_se": 0.0055251600819586095
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.29798870439909286,
+          "chain_se": 0.02293335664532688
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.030976679367882537,
+          "chain_se": 0.004841289484250276
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.025019374663315313,
+          "chain_se": 0.004037496153859766
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.05961913564911698,
+          "chain_se": 0.01033392950111304
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.10020076724754305,
+          "chain_se": 0.03919723323669058
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.2550285830305138,
+          "chain_se": 0.0364554695247757
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.28600526239839635,
+          "chain_se": 0.039030715003461634
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": 0.03368277847583232,
+          "chain_se": 0.04196235656158754
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.1572008864806435,
+          "chain_se": 0.04471132360352641
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.18222026114395884,
+          "chain_se": 0.0462633794893417
+        }
+      },
+      "64": {
+        "B": {
+          "mean": 1393670.3958333333,
+          "chain_se": 275060.4341614773
+        },
+        "child_H": {
+          "mean": 3235728.6770833335,
+          "chain_se": 338076.2357036094
+        },
+        "union_C": {
+          "mean": 1967243.1458333335,
+          "chain_se": 602733.065438229
+        },
+        "union_K2": {
+          "mean": 2023397.8072916667,
+          "chain_se": 663056.5938049031
+        },
+        "union_H": {
+          "mean": 5202971.822916667,
+          "chain_se": 939446.3140585138
+        },
+        "union_old_gain_over_C": {
+          "mean": -0.01660414244464414,
+          "chain_se": 0.11310209524883899
+        },
+        "union_z1_gain_over_C": {
+          "mean": 0.21276132342605386,
+          "chain_se": 0.09838963455523596
+        },
+        "union_z1_square_over_Y2": {
+          "mean": 0.8970844044190743,
+          "chain_se": 0.030641269862777393
+        },
+        "union_z1_missing_over_C": {
+          "mean": 0.1056821495682129,
+          "chain_se": 0.02639789891541494
+        },
+        "union_z2_gain_over_C": {
+          "mean": 0.3081579127372526,
+          "chain_se": 0.10721485095772344
+        },
+        "union_z2_square_over_Y2": {
+          "mean": 0.9899836957891279,
+          "chain_se": 0.007776008141158328
+        },
+        "union_z2_missing_over_C": {
+          "mean": 0.010285560257014109,
+          "chain_se": 0.007607596948585283
+        },
+        "union_z4_gain_over_C": {
+          "mean": 0.31817065042300996,
+          "chain_se": 0.1086775239759581
+        },
+        "union_z4_square_over_Y2": {
+          "mean": 0.9997343193952477,
+          "chain_se": 0.00046923695217103504
+        },
+        "union_z4_missing_over_C": {
+          "mean": 0.00027282257125676063,
+          "chain_se": 0.000485919407738778
+        },
+        "union_oracle_gain_over_C": {
+          "mean": 0.31844347299426673,
+          "chain_se": 0.10841511437476245
+        },
+        "union_oracle_cross_over_C": {
+          "mean": 0.6143341076367328,
+          "chain_se": 0.05176692377862997
+        },
+        "union_oracle_one_cross_over_C": {
+          "mean": 0.5346838004720036,
+          "chain_se": 0.048977782047887816
+        },
+        "union_oracle_reassembly_over_C": {
+          "mean": 0.02785483558098134,
+          "chain_se": 0.005362442247250915
+        },
+        "union_oracle_loss_over_C": {
+          "mean": 0.32374547022344746,
+          "chain_se": 0.06144777526016751
+        },
+        "union_oracle_within_net_over_C": {
+          "mean": -0.2958906346424661,
+          "chain_se": 0.058966586569552726
+        },
+        "union_oracle_one_gain_over_C": {
+          "mean": 0.21093833024855604,
+          "chain_se": 0.10049797849914943
+        },
+        "union_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.07965030716472925,
+          "chain_se": 0.025044223565597008
+        },
+        "union_oracle_cross_share_before_loss": {
+          "mean": 0.9566251710261259,
+          "chain_se": 0.010803935550030161
+        },
+        "union_oracle_one_cross_over_cross": {
+          "mean": 0.8703469233197322,
+          "chain_se": 0.039614540943436825
+        },
+        "union_oracle_nonwinner_child_share": {
+          "mean": 0.6014319809069213,
+          "chain_se": 0.02717741720784997
+        },
+        "union_oracle_nonwinner_mass_share": {
+          "mean": 0.1733140693415338,
+          "chain_se": 0.026463730612100063
+        },
+        "union_oracle_face_over_B": {
+          "mean": 0.5698750148345544,
+          "chain_se": 0.08062077669699869
+        },
+        "union_oracle_one_face_over_B": {
+          "mean": 0.5022776114013926,
+          "chain_se": 0.062450154358123317
+        },
+        "union_oracle_face_over_C": {
+          "mean": 0.4037212884346157,
+          "chain_se": 0.01839176865044506
+        },
+        "union_oracle_one_face_over_C": {
+          "mean": 0.35583269865884964,
+          "chain_se": 0.02459715575349674
+        },
+        "union_oracle_face_cross_share": {
+          "mean": 0.6571689304174914,
+          "chain_se": 0.035683428282162664
+        },
+        "union_oracle_edge_over_C": {
+          "mean": 0.17897720362074795,
+          "chain_se": 0.03351178100887379
+        },
+        "union_oracle_one_edge_over_C": {
+          "mean": 0.15176358103759646,
+          "chain_se": 0.028553982908863393
+        },
+        "union_oracle_edge_cross_share": {
+          "mean": 0.2913352870952438,
+          "chain_se": 0.03258424163211848
+        },
+        "union_oracle_corner_over_C": {
+          "mean": 0.031635615581369146,
+          "chain_se": 0.005955528183695352
+        },
+        "union_oracle_one_corner_over_C": {
+          "mean": 0.02708752077555741,
+          "chain_se": 0.0047494117653528
+        },
+        "union_oracle_corner_cross_share": {
+          "mean": 0.05149578248726485,
+          "chain_se": 0.007035055048556303
+        },
+        "union_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.07997581821116823,
+          "chain_se": 0.07373542959378507
+        },
+        "union_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.25895302183191615,
+          "chain_se": 0.10712350742646527
+        },
+        "union_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.29058863741328533,
+          "chain_se": 0.1113889971871056
+        },
+        "union_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.032087228435402175,
+          "chain_se": 0.06981079560435932
+        },
+        "union_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.18385080947299862,
+          "chain_se": 0.09834259934683251
+        },
+        "union_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.210938330248556,
+          "chain_se": 0.10049797849914945
+        },
+        "union_fixed_gain_over_C": {
+          "mean": 0.23280876005085413,
+          "chain_se": 0.1276731578270307
+        },
+        "union_fixed_cross_over_C": {
+          "mean": 0.5256130483192791,
+          "chain_se": 0.06594495748415005
+        },
+        "union_fixed_one_cross_over_C": {
+          "mean": 0.45177220880519225,
+          "chain_se": 0.05390208445630943
+        },
+        "union_fixed_reassembly_over_C": {
+          "mean": 0.02536184282253451,
+          "chain_se": 0.005507140382915617
+        },
+        "union_fixed_loss_over_C": {
+          "mean": 0.31816613109095954,
+          "chain_se": 0.06456366576751194
+        },
+        "union_fixed_within_net_over_C": {
+          "mean": -0.29280428826842503,
+          "chain_se": 0.0625851375387292
+        },
+        "union_fixed_one_gain_over_C": {
+          "mean": 0.13360607771423272,
+          "chain_se": 0.11457283631990324
+        },
+        "union_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.0738408395140869,
+          "chain_se": 0.023172951044032095
+        },
+        "union_fixed_cross_share_before_loss": {
+          "mean": 0.9539691495378748,
+          "chain_se": 0.013968208194642376
+        },
+        "union_fixed_one_cross_over_cross": {
+          "mean": 0.8595148279704942,
+          "chain_se": 0.03665459476037826
+        },
+        "union_fixed_nonwinner_child_share": {
+          "mean": 0.5989085948158254,
+          "chain_se": 0.036089267075802296
+        },
+        "union_fixed_nonwinner_mass_share": {
+          "mean": 0.14159563957473564,
+          "chain_se": 0.020520703959381933
+        },
+        "union_fixed_face_over_B": {
+          "mean": 0.4910465887745248,
+          "chain_se": 0.09483045826084167
+        },
+        "union_fixed_one_face_over_B": {
+          "mean": 0.4275630824893601,
+          "chain_se": 0.0752710272189175
+        },
+        "union_fixed_face_over_C": {
+          "mean": 0.34787621204805524,
+          "chain_se": 0.027117709550389012
+        },
+        "union_fixed_one_face_over_C": {
+          "mean": 0.30290206458655533,
+          "chain_se": 0.022689308487534237
+        },
+        "union_fixed_face_cross_share": {
+          "mean": 0.661848508442547,
+          "chain_se": 0.036188920023633234
+        },
+        "union_fixed_edge_over_C": {
+          "mean": 0.14921415355039305,
+          "chain_se": 0.03445034374179169
+        },
+        "union_fixed_one_edge_over_C": {
+          "mean": 0.12463507121763068,
+          "chain_se": 0.02913965777903255
+        },
+        "union_fixed_edge_cross_share": {
+          "mean": 0.28388593857691713,
+          "chain_se": 0.031694798935472404
+        },
+        "union_fixed_corner_over_C": {
+          "mean": 0.028522682720830847,
+          "chain_se": 0.007658883543500432
+        },
+        "union_fixed_one_corner_over_C": {
+          "mean": 0.02423507300100624,
+          "chain_se": 0.006076862717283552
+        },
+        "union_fixed_corner_cross_share": {
+          "mean": 0.05426555298053595,
+          "chain_se": 0.010575741169151852
+        },
+        "union_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.02971008095709572,
+          "chain_se": 0.09067859662749139
+        },
+        "union_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.17892423450748876,
+          "chain_se": 0.12479315757871291
+        },
+        "union_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.20744691722831962,
+          "chain_se": 0.12996403287012687
+        },
+        "union_fixed_one_face_minus_loss_over_C": {
+          "mean": -0.01526406650440422,
+          "chain_se": 0.08362949912849318
+        },
+        "union_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.10937100471322647,
+          "chain_se": 0.1119400143977862
+        },
+        "union_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.13360607771423272,
+          "chain_se": 0.11457283631990321
+        },
+        "parent_C": {
+          "mean": 2355742.6249999995,
+          "chain_se": 736292.5610981632
+        },
+        "parent_K2": {
+          "mean": 2325328.40625,
+          "chain_se": 736010.7847977271
+        },
+        "parent_H": {
+          "mean": 5591471.302083333,
+          "chain_se": 1064959.2116700278
+        },
+        "parent_old_gain_over_C": {
+          "mean": 0.013961638123208282,
+          "chain_se": 0.08551397422687852
+        },
+        "parent_z1_gain_over_C": {
+          "mean": 0.23028986940300136,
+          "chain_se": 0.0741112388433675
+        },
+        "parent_z1_square_over_Y2": {
+          "mean": 0.8340569166331834,
+          "chain_se": 0.05372825184204423
+        },
+        "parent_z1_missing_over_C": {
+          "mean": 0.1635234434123861,
+          "chain_se": 0.04355837210598959
+        },
+        "parent_z2_gain_over_C": {
+          "mean": 0.36876856091540705,
+          "chain_se": 0.08400356817626084
+        },
+        "parent_z2_square_over_Y2": {
+          "mean": 0.9745846634237101,
+          "chain_se": 0.015887200805469844
+        },
+        "parent_z2_missing_over_C": {
+          "mean": 0.025044751899980372,
+          "chain_se": 0.01428179719354658
+        },
+        "parent_z4_gain_over_C": {
+          "mean": 0.39211518853493893,
+          "chain_se": 0.09103307103370431
+        },
+        "parent_z4_square_over_Y2": {
+          "mean": 0.998276748745273,
+          "chain_se": 0.0009157661811691727
+        },
+        "parent_z4_missing_over_C": {
+          "mean": 0.0016981242804485065,
+          "chain_se": 0.0008388603824995601
+        },
+        "parent_oracle_gain_over_C": {
+          "mean": 0.39381331281538745,
+          "chain_se": 0.09140428251683738
+        },
+        "parent_oracle_cross_over_C": {
+          "mean": 0.61602608929601,
+          "chain_se": 0.0407035482325662
+        },
+        "parent_oracle_one_cross_over_C": {
+          "mean": 0.4942103934564301,
+          "chain_se": 0.04481905129693536
+        },
+        "parent_oracle_reassembly_over_C": {
+          "mean": 0.04685662153988491,
+          "chain_se": 0.010314304367011284
+        },
+        "parent_oracle_loss_over_C": {
+          "mean": 0.2690693980205075,
+          "chain_se": 0.0541076630042157
+        },
+        "parent_oracle_within_net_over_C": {
+          "mean": -0.22221277648062257,
+          "chain_se": 0.05505359337398374
+        },
+        "parent_oracle_one_gain_over_C": {
+          "mean": 0.22514099543592273,
+          "chain_se": 0.07757820525899757
+        },
+        "parent_oracle_cross_removed_by_cap_over_C": {
+          "mean": 0.12181569583957991,
+          "chain_se": 0.03763656579362715
+        },
+        "parent_oracle_cross_share_before_loss": {
+          "mean": 0.9293138578304467,
+          "chain_se": 0.016593130569717274
+        },
+        "parent_oracle_one_cross_over_cross": {
+          "mean": 0.8022556220325182,
+          "chain_se": 0.059710234878359573
+        },
+        "parent_oracle_nonwinner_child_share": {
+          "mean": 0.6051743532058493,
+          "chain_se": 0.016150759693456303
+        },
+        "parent_oracle_nonwinner_mass_share": {
+          "mean": 0.18190238780231696,
+          "chain_se": 0.027139968835904194
+        },
+        "parent_oracle_face_over_B": {
+          "mean": 0.6632208395639458,
+          "chain_se": 0.10821245815059717
+        },
+        "parent_oracle_one_face_over_B": {
+          "mean": 0.5382157178214918,
+          "chain_se": 0.06740684478676
+        },
+        "parent_oracle_face_over_C": {
+          "mean": 0.3923651252012304,
+          "chain_se": 0.014952031755339193
+        },
+        "parent_oracle_one_face_over_C": {
+          "mean": 0.31841140222183656,
+          "chain_se": 0.02796154969527839
+        },
+        "parent_oracle_face_cross_share": {
+          "mean": 0.6369293963663493,
+          "chain_se": 0.03013252583554885
+        },
+        "parent_oracle_edge_over_C": {
+          "mean": 0.18706556405611874,
+          "chain_se": 0.028704815830183066
+        },
+        "parent_oracle_one_edge_over_C": {
+          "mean": 0.145692716183996,
+          "chain_se": 0.021377157797676256
+        },
+        "parent_oracle_edge_cross_share": {
+          "mean": 0.3036650026785324,
+          "chain_se": 0.028724453568668446
+        },
+        "parent_oracle_corner_over_C": {
+          "mean": 0.03659540003866085,
+          "chain_se": 0.004098052208851141
+        },
+        "parent_oracle_one_corner_over_C": {
+          "mean": 0.030106275050597552,
+          "chain_se": 0.003495133301083536
+        },
+        "parent_oracle_corner_cross_share": {
+          "mean": 0.059405600955118314,
+          "chain_se": 0.005625951560408326
+        },
+        "parent_oracle_cross_face_minus_loss_over_C": {
+          "mean": 0.12329572718072292,
+          "chain_se": 0.0622217933447084
+        },
+        "parent_oracle_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.31036129123684164,
+          "chain_se": 0.09040654346641278
+        },
+        "parent_oracle_cross_all_minus_loss_over_C": {
+          "mean": 0.3469566912755025,
+          "chain_se": 0.09255282845752838
+        },
+        "parent_oracle_one_face_minus_loss_over_C": {
+          "mean": 0.049342004201329094,
+          "chain_se": 0.05693769987577445
+        },
+        "parent_oracle_one_face_edge_minus_loss_over_C": {
+          "mean": 0.19503472038532513,
+          "chain_se": 0.07768597175423736
+        },
+        "parent_oracle_one_all_minus_loss_over_C": {
+          "mean": 0.22514099543592273,
+          "chain_se": 0.07757820525899749
+        },
+        "parent_fixed_gain_over_C": {
+          "mean": 0.2873869829582933,
+          "chain_se": 0.1172723219548975
+        },
+        "parent_fixed_cross_over_C": {
+          "mean": 0.5116161264292048,
+          "chain_se": 0.06377695543072455
+        },
+        "parent_fixed_one_cross_over_C": {
+          "mean": 0.41102336041485016,
+          "chain_se": 0.05596256138631133
+        },
+        "parent_fixed_reassembly_over_C": {
+          "mean": 0.03626860332064785,
+          "chain_se": 0.003833738449814946
+        },
+        "parent_fixed_loss_over_C": {
+          "mean": 0.2604977467915594,
+          "chain_se": 0.06027486481889994
+        },
+        "parent_fixed_within_net_over_C": {
+          "mean": -0.22422914347091158,
+          "chain_se": 0.06059030355199548
+        },
+        "parent_fixed_one_gain_over_C": {
+          "mean": 0.15052561362329078,
+          "chain_se": 0.10041566087465241
+        },
+        "parent_fixed_cross_removed_by_cap_over_C": {
+          "mean": 0.10059276601435473,
+          "chain_se": 0.029489911458318443
+        },
+        "parent_fixed_cross_share_before_loss": {
+          "mean": 0.9338024928396763,
+          "chain_se": 0.012621614580304367
+        },
+        "parent_fixed_one_cross_over_cross": {
+          "mean": 0.8033823391838015,
+          "chain_se": 0.05389967351665272
+        },
+        "parent_fixed_nonwinner_child_share": {
+          "mean": 0.6012987012987013,
+          "chain_se": 0.03147367101633729
+        },
+        "parent_fixed_nonwinner_mass_share": {
+          "mean": 0.14424329730424093,
+          "chain_se": 0.021343845771671317
+        },
+        "parent_fixed_face_over_B": {
+          "mean": 0.559733314514122,
+          "chain_se": 0.11170195481924174
+        },
+        "parent_fixed_one_face_over_B": {
+          "mean": 0.4562733919376771,
+          "chain_se": 0.07847603416502824
+        },
+        "parent_fixed_face_over_C": {
+          "mean": 0.33114133170638715,
+          "chain_se": 0.027346401454875793
+        },
+        "parent_fixed_one_face_over_C": {
+          "mean": 0.2699338679878071,
+          "chain_se": 0.025284711529088632
+        },
+        "parent_fixed_face_cross_share": {
+          "mean": 0.6472456879292857,
+          "chain_se": 0.03535492666011693
+        },
+        "parent_fixed_edge_over_C": {
+          "mean": 0.15061147649777745,
+          "chain_se": 0.03271628462692839
+        },
+        "parent_fixed_one_edge_over_C": {
+          "mean": 0.1167470181863918,
+          "chain_se": 0.026845637862146516
+        },
+        "parent_fixed_edge_cross_share": {
+          "mean": 0.2943837551583089,
+          "chain_se": 0.029797146459916928
+        },
+        "parent_fixed_corner_over_C": {
+          "mean": 0.02986331822504026,
+          "chain_se": 0.007405324975302294
+        },
+        "parent_fixed_one_corner_over_C": {
+          "mean": 0.02434247424065126,
+          "chain_se": 0.006445757496928683
+        },
+        "parent_fixed_corner_cross_share": {
+          "mean": 0.05837055691240532,
+          "chain_se": 0.009868544161819358
+        },
+        "parent_fixed_cross_face_minus_loss_over_C": {
+          "mean": 0.07064358491482772,
+          "chain_se": 0.08138718460596153
+        },
+        "parent_fixed_cross_face_edge_minus_loss_over_C": {
+          "mean": 0.22125506141260518,
+          "chain_se": 0.11298645698864827
+        },
+        "parent_fixed_cross_all_minus_loss_over_C": {
+          "mean": 0.2511183796376455,
+          "chain_se": 0.11820451820264868
+        },
+        "parent_fixed_one_face_minus_loss_over_C": {
+          "mean": 0.009436121196247673,
+          "chain_se": 0.07247396059810678
+        },
+        "parent_fixed_one_face_edge_minus_loss_over_C": {
+          "mean": 0.12618313938263945,
+          "chain_se": 0.09682203146981723
+        },
+        "parent_fixed_one_all_minus_loss_over_C": {
+          "mean": 0.1505256136232907,
+          "chain_se": 0.10041566087465237
+        }
+      }
+    }
+  },
+  "pooled_matched_per_volume": {
+    "B": {
+      "mean": 3.087619013256497,
+      "chain_se": 0.4015505718422964
+    },
+    "child_H": {
+      "mean": 7.481301108996074,
+      "chain_se": 0.4933434365430413
+    },
+    "union_C": {
+      "mean": 4.2715256743960905,
+      "chain_se": 0.8700295061044316
+    },
+    "union_K2": {
+      "mean": 4.310045580069224,
+      "chain_se": 0.9714410843758298
+    },
+    "union_H": {
+      "mean": 11.752826783392164,
+      "chain_se": 1.3588982715650462
+    },
+    "union_old_gain_over_C": {
+      "mean": -0.05178851000338335,
+      "chain_se": 0.07895397052213526
+    },
+    "union_z1_gain_over_C": {
+      "mean": 0.1796255948141425,
+      "chain_se": 0.0726903054700943
+    },
+    "union_z1_square_over_Y2": {
+      "mean": 0.8959019850991007,
+      "chain_se": 0.01913881811386547
+    },
+    "union_z1_missing_over_C": {
+      "mean": 0.10486037540645936,
+      "chain_se": 0.01749193780509883
+    },
+    "union_z2_gain_over_C": {
+      "mean": 0.27340362422466047,
+      "chain_se": 0.07959946752001487
+    },
+    "union_z2_square_over_Y2": {
+      "mean": 0.9889982253625293,
+      "chain_se": 0.004886548593947521
+    },
+    "union_z2_missing_over_C": {
+      "mean": 0.011082345995941417,
+      "chain_se": 0.004786694122949777
+    },
+    "union_z4_gain_over_C": {
+      "mean": 0.28430677672837545,
+      "chain_se": 0.0812540377153447
+    },
+    "union_z4_square_over_Y2": {
+      "mean": 0.999822109288169,
+      "chain_se": 0.000252599843729658
+    },
+    "union_z4_missing_over_C": {
+      "mean": 0.0001791934922263942,
+      "chain_se": 0.0002555242858568503
+    },
+    "union_oracle_gain_over_C": {
+      "mean": 0.28448597022060185,
+      "chain_se": 0.08116712529172221
+    },
+    "union_oracle_cross_over_C": {
+      "mean": 0.6008956945839365,
+      "chain_se": 0.04046448518470828
+    },
+    "union_oracle_one_cross_over_C": {
+      "mean": 0.5211183288851767,
+      "chain_se": 0.03635398226949647
+    },
+    "union_oracle_reassembly_over_C": {
+      "mean": 0.026750853725761334,
+      "chain_se": 0.0036146250991798247
+    },
+    "union_oracle_loss_over_C": {
+      "mean": 0.3431605780890963,
+      "chain_se": 0.04265669559606163
+    },
+    "union_oracle_within_net_over_C": {
+      "mean": -0.3164097243633349,
+      "chain_se": 0.04240502971829079
+    },
+    "union_oracle_one_gain_over_C": {
+      "mean": 0.1779577507960805,
+      "chain_se": 0.07369115974064244
+    },
+    "union_oracle_cross_removed_by_cap_over_C": {
+      "mean": 0.07977736569875987,
+      "chain_se": 0.015767554180501284
+    },
+    "union_oracle_cross_share_before_loss": {
+      "mean": 0.9573791112246159,
+      "chain_se": 0.0065928908168399886
+    },
+    "union_oracle_one_cross_over_cross": {
+      "mean": 0.8672359172851153,
+      "chain_se": 0.02403251561979575
+    },
+    "union_oracle_nonwinner_child_share": {
+      "mean": 0.5710123816460307,
+      "chain_se": 0.019125055952142735
+    },
+    "union_oracle_nonwinner_mass_share": {
+      "mean": 0.19199470067502372,
+      "chain_se": 0.013930036394434873
+    },
+    "union_oracle_face_over_B": {
+      "mean": 0.547899764499141,
+      "chain_se": 0.05760976926093465
+    },
+    "union_oracle_one_face_over_B": {
+      "mean": 0.48194737507937857,
+      "chain_se": 0.04674125400434076
+    },
+    "union_oracle_face_over_C": {
+      "mean": 0.39604250546041225,
+      "chain_se": 0.015340453193446452
+    },
+    "union_oracle_one_face_over_C": {
+      "mean": 0.3483696440369713,
+      "chain_se": 0.017509400963048823
+    },
+    "union_oracle_face_cross_share": {
+      "mean": 0.6590869414277202,
+      "chain_se": 0.02566104063287078
+    },
+    "union_oracle_edge_over_C": {
+      "mean": 0.17422851958013258,
+      "chain_se": 0.023270332290404813
+    },
+    "union_oracle_one_edge_over_C": {
+      "mean": 0.14739576703593257,
+      "chain_se": 0.019635384447210243
+    },
+    "union_oracle_edge_cross_share": {
+      "mean": 0.28994802450826235,
+      "chain_se": 0.020757486901432014
+    },
+    "union_oracle_corner_over_C": {
+      "mean": 0.0306246695433918,
+      "chain_se": 0.006255166934243828
+    },
+    "union_oracle_one_corner_over_C": {
+      "mean": 0.025352917812272835,
+      "chain_se": 0.004963708183599989
+    },
+    "union_oracle_corner_cross_share": {
+      "mean": 0.05096503406401753,
+      "chain_se": 0.008080773114779257
+    },
+    "union_oracle_cross_face_minus_loss_over_C": {
+      "mean": 0.05288192737131598,
+      "chain_se": 0.05409597129849477
+    },
+    "union_oracle_cross_face_edge_minus_loss_over_C": {
+      "mean": 0.22711044695144855,
+      "chain_se": 0.0770392124107226
+    },
+    "union_oracle_cross_all_minus_loss_over_C": {
+      "mean": 0.2577351164948403,
+      "chain_se": 0.08158873272389765
+    },
+    "union_oracle_one_face_minus_loss_over_C": {
+      "mean": 0.00520906594787502,
+      "chain_se": 0.05142307421069821
+    },
+    "union_oracle_one_face_edge_minus_loss_over_C": {
+      "mean": 0.1526048329838076,
+      "chain_se": 0.07069513814685913
+    },
+    "union_oracle_one_all_minus_loss_over_C": {
+      "mean": 0.17795775079608045,
+      "chain_se": 0.07369115974064243
+    },
+    "union_fixed_gain_over_C": {
+      "mean": 0.18809373542490807,
+      "chain_se": 0.09039720136568814
+    },
+    "union_fixed_cross_over_C": {
+      "mean": 0.501076379598101,
+      "chain_se": 0.04710653572131177
+    },
+    "union_fixed_one_cross_over_C": {
+      "mean": 0.43429309410768524,
+      "chain_se": 0.03826858520386866
+    },
+    "union_fixed_reassembly_over_C": {
+      "mean": 0.02178470274634462,
+      "chain_se": 0.003799904210954957
+    },
+    "union_fixed_loss_over_C": {
+      "mean": 0.33476734691953747,
+      "chain_se": 0.04399547193274671
+    },
+    "union_fixed_within_net_over_C": {
+      "mean": -0.3129826441731928,
+      "chain_se": 0.04427338768018089
+    },
+    "union_fixed_one_gain_over_C": {
+      "mean": 0.0995257471881478,
+      "chain_se": 0.07983296573873708
+    },
+    "union_fixed_cross_removed_by_cap_over_C": {
+      "mean": 0.06678328549041573,
+      "chain_se": 0.01535113165999086
+    },
+    "union_fixed_cross_share_before_loss": {
+      "mean": 0.9583355818936368,
+      "chain_se": 0.008031350572803485
+    },
+    "union_fixed_one_cross_over_cross": {
+      "mean": 0.8667203480156445,
+      "chain_se": 0.024306328491344523
+    },
+    "union_fixed_nonwinner_child_share": {
+      "mean": 0.5357150989366305,
+      "chain_se": 0.033600461672870285
+    },
+    "union_fixed_nonwinner_mass_share": {
+      "mean": 0.14067515079494194,
+      "chain_se": 0.016032610804613042
+    },
+    "union_fixed_face_over_B": {
+      "mean": 0.4630328986081654,
+      "chain_se": 0.06244095372971078
+    },
+    "union_fixed_one_face_over_B": {
+      "mean": 0.40709779606767577,
+      "chain_se": 0.050490870062804734
+    },
+    "union_fixed_face_over_C": {
+      "mean": 0.3346975508248505,
+      "chain_se": 0.020808484262887363
+    },
+    "union_fixed_one_face_over_C": {
+      "mean": 0.2942655601785845,
+      "chain_se": 0.017396936803177703
+    },
+    "union_fixed_face_cross_share": {
+      "mean": 0.6679571507507533,
+      "chain_se": 0.02805977211171229
+    },
+    "union_fixed_edge_over_C": {
+      "mean": 0.1405650027741998,
+      "chain_se": 0.023447208226119263
+    },
+    "union_fixed_one_edge_over_C": {
+      "mean": 0.1186592557355143,
+      "chain_se": 0.019625274275534073
+    },
+    "union_fixed_edge_cross_share": {
+      "mean": 0.280526100405976,
+      "chain_se": 0.02140612502101269
+    },
+    "union_fixed_corner_over_C": {
+      "mean": 0.025813825999050702,
+      "chain_se": 0.006472795228850807
+    },
+    "union_fixed_one_corner_over_C": {
+      "mean": 0.021368278193586467,
+      "chain_se": 0.005108563106843996
+    },
+    "union_fixed_corner_cross_share": {
+      "mean": 0.05151674884327062,
+      "chain_se": 0.010029407968375448
+    },
+    "union_fixed_cross_face_minus_loss_over_C": {
+      "mean": -6.979609468701056e-05,
+      "chain_se": 0.06264675915793913
+    },
+    "union_fixed_cross_face_edge_minus_loss_over_C": {
+      "mean": 0.14049520667951282,
+      "chain_se": 0.08562336746919828
+    },
+    "union_fixed_cross_all_minus_loss_over_C": {
+      "mean": 0.16630903267856353,
+      "chain_se": 0.09021929233147885
+    },
+    "union_fixed_one_face_minus_loss_over_C": {
+      "mean": -0.04050178674095294,
+      "chain_se": 0.05804742864394242
+    },
+    "union_fixed_one_face_edge_minus_loss_over_C": {
+      "mean": 0.07815746899456134,
+      "chain_se": 0.0768565250613184
+    },
+    "union_fixed_one_all_minus_loss_over_C": {
+      "mean": 0.0995257471881478,
+      "chain_se": 0.07983296573873716
+    },
+    "parent_C": {
+      "mean": 5.034195529090032,
+      "chain_se": 1.0515461319079147
+    },
+    "parent_K2": {
+      "mean": 4.890282405747308,
+      "chain_se": 1.0829116878541198
+    },
+    "parent_H": {
+      "mean": 12.515496638086105,
+      "chain_se": 1.5317463539886789
+    },
+    "parent_old_gain_over_C": {
+      "mean": -0.020389604955874364,
+      "chain_se": 0.06316818195769808
+    },
+    "parent_z1_gain_over_C": {
+      "mean": 0.19500912855210864,
+      "chain_se": 0.05945359847664653
+    },
+    "parent_z1_square_over_Y2": {
+      "mean": 0.8335902604177878,
+      "chain_se": 0.03210042688344195
+    },
+    "parent_z1_missing_over_C": {
+      "mean": 0.16136868881894406,
+      "chain_se": 0.026578690850825818
+    },
+    "parent_z2_gain_over_C": {
+      "mean": 0.32791539087651445,
+      "chain_se": 0.0662904827633122
+    },
+    "parent_z2_square_over_Y2": {
+      "mean": 0.9706484261878818,
+      "chain_se": 0.009160796989509576
+    },
+    "parent_z2_missing_over_C": {
+      "mean": 0.028462426494538267,
+      "chain_se": 0.008155139988489539
+    },
+    "parent_z4_gain_over_C": {
+      "mean": 0.35506241160882157,
+      "chain_se": 0.06996062857792107
+    },
+    "parent_z4_square_over_Y2": {
+      "mean": 0.998643501834588,
+      "chain_se": 0.0006084710586389288
+    },
+    "parent_z4_missing_over_C": {
+      "mean": 0.001315405762231128,
+      "chain_se": 0.0005597353919516072
+    },
+    "parent_oracle_gain_over_C": {
+      "mean": 0.3563778173710527,
+      "chain_se": 0.07009486216438697
+    },
+    "parent_oracle_cross_over_C": {
+      "mean": 0.6020937733007014,
+      "chain_se": 0.03459566480656142
+    },
+    "parent_oracle_one_cross_over_C": {
+      "mean": 0.48087966576682684,
+      "chain_se": 0.03393828228795441
+    },
+    "parent_oracle_reassembly_over_C": {
+      "mean": 0.04507768820188763,
+      "chain_se": 0.0064848988103496175
+    },
+    "parent_oracle_loss_over_C": {
+      "mean": 0.2907936441315363,
+      "chain_se": 0.037570913223092056
+    },
+    "parent_oracle_within_net_over_C": {
+      "mean": -0.24571595592964868,
+      "chain_se": 0.038620819997806345
+    },
+    "parent_oracle_one_gain_over_C": {
+      "mean": 0.19008602163529054,
+      "chain_se": 0.06111230742526432
+    },
+    "parent_oracle_cross_removed_by_cap_over_C": {
+      "mean": 0.12121410753387446,
+      "chain_se": 0.0225045533723022
+    },
+    "parent_oracle_cross_share_before_loss": {
+      "mean": 0.9303466069142987,
+      "chain_se": 0.010630532702284942
+    },
+    "parent_oracle_one_cross_over_cross": {
+      "mean": 0.7986790215926433,
+      "chain_se": 0.03550897726504858
+    },
+    "parent_oracle_nonwinner_child_share": {
+      "mean": 0.5797212913622296,
+      "chain_se": 0.009521792347519273
+    },
+    "parent_oracle_nonwinner_mass_share": {
+      "mean": 0.20082542656852168,
+      "chain_se": 0.011995610677137853
+    },
+    "parent_oracle_face_over_B": {
+      "mean": 0.6295183984483034,
+      "chain_se": 0.07209853777906472
+    },
+    "parent_oracle_one_face_over_B": {
+      "mean": 0.5090198883836521,
+      "chain_se": 0.05040568958583749
+    },
+    "parent_oracle_face_over_C": {
+      "mean": 0.3861020027950923,
+      "chain_se": 0.013040077765123443
+    },
+    "parent_oracle_one_face_over_C": {
+      "mean": 0.3121967504871932,
+      "chain_se": 0.018661050954782665
+    },
+    "parent_oracle_face_cross_share": {
+      "mean": 0.6412655634660798,
+      "chain_se": 0.022524473232165394
+    },
+    "parent_oracle_edge_over_C": {
+      "mean": 0.18136111198492902,
+      "chain_se": 0.02075182981074029
+    },
+    "parent_oracle_one_edge_over_C": {
+      "mean": 0.14135950817103665,
+      "chain_se": 0.016247295907914128
+    },
+    "parent_oracle_edge_cross_share": {
+      "mean": 0.3012173851104628,
+      "chain_se": 0.01881806114650661
+    },
+    "parent_oracle_corner_over_C": {
+      "mean": 0.034630658520679924,
+      "chain_se": 0.00524612974867019
+    },
+    "parent_oracle_one_corner_over_C": {
+      "mean": 0.02732340710859699,
+      "chain_se": 0.0038955315702299182
+    },
+    "parent_oracle_corner_cross_share": {
+      "mean": 0.05751705142345737,
+      "chain_se": 0.006637150331959562
+    },
+    "parent_oracle_cross_face_minus_loss_over_C": {
+      "mean": 0.09530835866355605,
+      "chain_se": 0.046382249829019936
+    },
+    "parent_oracle_cross_face_edge_minus_loss_over_C": {
+      "mean": 0.2766694706484851,
+      "chain_se": 0.06654169973080938
+    },
+    "parent_oracle_cross_all_minus_loss_over_C": {
+      "mean": 0.31130012916916505,
+      "chain_se": 0.0700954249613499
+    },
+    "parent_oracle_one_face_minus_loss_over_C": {
+      "mean": 0.021403106355656912,
+      "chain_se": 0.04370017260966295
+    },
+    "parent_oracle_one_face_edge_minus_loss_over_C": {
+      "mean": 0.16276261452669358,
+      "chain_se": 0.05920819696890162
+    },
+    "parent_oracle_one_all_minus_loss_over_C": {
+      "mean": 0.19008602163529056,
+      "chain_se": 0.06111230742526432
+    },
+    "parent_fixed_gain_over_C": {
+      "mean": 0.2450380659265283,
+      "chain_se": 0.08120099833951433
+    },
+    "parent_fixed_cross_over_C": {
+      "mean": 0.4918035995965745,
+      "chain_se": 0.0442725228921727
+    },
+    "parent_fixed_one_cross_over_C": {
+      "mean": 0.39768023617688253,
+      "chain_se": 0.039179673080581505
+    },
+    "parent_fixed_reassembly_over_C": {
+      "mean": 0.03300111903880537,
+      "chain_se": 0.0035680601776777923
+    },
+    "parent_fixed_loss_over_C": {
+      "mean": 0.27976665270885165,
+      "chain_se": 0.04062006711897002
+    },
+    "parent_fixed_within_net_over_C": {
+      "mean": -0.2467655336700463,
+      "chain_se": 0.041243256736835966
+    },
+    "parent_fixed_one_gain_over_C": {
+      "mean": 0.11791358346803084,
+      "chain_se": 0.07125306191231885
+    },
+    "parent_fixed_cross_removed_by_cap_over_C": {
+      "mean": 0.09412336341969195,
+      "chain_se": 0.018906933854810976
+    },
+    "parent_fixed_cross_share_before_loss": {
+      "mean": 0.9371173355212652,
+      "chain_se": 0.00879485249809328
+    },
+    "parent_fixed_one_cross_over_cross": {
+      "mean": 0.8086159525938786,
+      "chain_se": 0.03496140087425667
+    },
+    "parent_fixed_nonwinner_child_share": {
+      "mean": 0.5394950247665804,
+      "chain_se": 0.0274091654582894
+    },
+    "parent_fixed_nonwinner_mass_share": {
+      "mean": 0.14543349588348783,
+      "chain_se": 0.01586208816013118
+    },
+    "parent_fixed_face_over_B": {
+      "mean": 0.5240397185109029,
+      "chain_se": 0.07109471479103606
+    },
+    "parent_fixed_one_face_over_B": {
+      "mean": 0.43015176736322824,
+      "chain_se": 0.05318800724001184
+    },
+    "parent_fixed_face_over_C": {
+      "mean": 0.32140885057524143,
+      "chain_se": 0.01944851600076269
+    },
+    "parent_fixed_one_face_over_C": {
+      "mean": 0.26382463053370137,
+      "chain_se": 0.018015857585870605
+    },
+    "parent_fixed_face_cross_share": {
+      "mean": 0.6535309030655579,
+      "chain_se": 0.02658422116466565
+    },
+    "parent_fixed_edge_over_C": {
+      "mean": 0.14295052438841668,
+      "chain_se": 0.02212456536196392
+    },
+    "parent_fixed_one_edge_over_C": {
+      "mean": 0.11220789109481683,
+      "chain_se": 0.01848359996363453
+    },
+    "parent_fixed_edge_cross_share": {
+      "mean": 0.290665876593174,
+      "chain_se": 0.020084746326550218
+    },
+    "parent_fixed_corner_over_C": {
+      "mean": 0.027444224632916438,
+      "chain_se": 0.006083529057833403
+    },
+    "parent_fixed_one_corner_over_C": {
+      "mean": 0.02164771454836432,
+      "chain_se": 0.0050668329056288664
+    },
+    "parent_fixed_corner_cross_share": {
+      "mean": 0.0558032203412681,
+      "chain_se": 0.009275144844587706
+    },
+    "parent_fixed_cross_face_minus_loss_over_C": {
+      "mean": 0.04164219786638975,
+      "chain_se": 0.05545835970013527
+    },
+    "parent_fixed_cross_face_edge_minus_loss_over_C": {
+      "mean": 0.18459272225480644,
+      "chain_se": 0.07670563673448336
+    },
+    "parent_fixed_cross_all_minus_loss_over_C": {
+      "mean": 0.21203694688772293,
+      "chain_se": 0.08112774014252722
+    },
+    "parent_fixed_one_face_minus_loss_over_C": {
+      "mean": -0.015942022175150294,
+      "chain_se": 0.051147297198000395
+    },
+    "parent_fixed_one_face_edge_minus_loss_over_C": {
+      "mean": 0.09626586891966653,
+      "chain_se": 0.06790991613905703
+    },
+    "parent_fixed_one_all_minus_loss_over_C": {
+      "mean": 0.11791358346803088,
+      "chain_se": 0.07125306191231878
+    }
+  }
+}

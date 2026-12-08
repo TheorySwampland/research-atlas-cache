@@ -283,6 +283,7 @@ void analyze(int L, int frames, double beta, const char *destination, char **pat
 }
 }
 
+#ifndef OVERLAP_COLLAR_NO_MAIN
 int main(int argc, char **argv) {
     try {
         if (argc != 13)
@@ -297,3 +298,4 @@ int main(int argc, char **argv) {
         return 1;
     }
 }
+#endif
