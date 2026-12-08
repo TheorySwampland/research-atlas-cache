@@ -190,3 +190,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Recombine companion sectors and match the planar diagonal bilinear](work/ward-companion-recombination.md)
 
 [Finite-depth rank obstruction for nonlinear separator contact](work/nonlinear-separator-contact-rank.md)
+
+[Buffered Ward comparison on a logarithmic lattice depth grid](work/ward-logarithmic-depth-grid.md)
