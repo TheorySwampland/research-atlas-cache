@@ -198,3 +198,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Common energy test for arbitrary thin-collar rewire mixtures](work/closed-collar-mixture-energy.md)
 
 [Sharp transport cost of a spherical Ward collar](work/closed-collar-displacement.md)
+
+[Area-exponential variance of the signed Ward likelihood](work/closed-collar-signed-variance.md)
