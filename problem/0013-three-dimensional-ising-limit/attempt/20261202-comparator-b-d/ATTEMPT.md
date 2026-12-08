@@ -170,3 +170,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Query-deleted Ward return: contract forced sides first, then count the open alternating path](work/ward-query-deleted-return.md)
 
 [Native logarithmic cutoff for consecutive magnetic bridges via local plaquette detours](work/ward-magnetic-bridge-run.md)
+
+[Positive density of native odd-path edges protected from every two-edge Ward query](work/ward-two-cut-detour-density.md)
