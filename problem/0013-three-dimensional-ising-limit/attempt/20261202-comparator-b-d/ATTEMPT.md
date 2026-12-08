@@ -160,3 +160,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Joint neutral wiring price and the quotient-cycle cut test](work/ward-neutral-wire-batch.md)
 
 [Neutral-wire loss controlled by first collisions on the forced quotient](work/ward-neutral-wire-collision.md)
+
+[Localize neutral-wire comparison to changed-port clusters](work/ward-neutral-wire-local-coupling.md)
