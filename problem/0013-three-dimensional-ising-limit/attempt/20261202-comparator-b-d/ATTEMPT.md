@@ -166,3 +166,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Two-port neutral-piece replacement: the forced-bridge error pays both internal transmission and exterior return](work/ward-neutral-two-port-transmission.md)
 
 [Multiport neutral pieces: disjoint exterior returns and a quadratic loss after pair matching](work/ward-multiport-return-matching.md)
+
+[Query-deleted Ward return: contract forced sides first, then count the open alternating path](work/ward-query-deleted-return.md)
