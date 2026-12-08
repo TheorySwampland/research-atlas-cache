@@ -168,3 +168,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Multiport neutral pieces: disjoint exterior returns and a quadratic loss after pair matching](work/ward-multiport-return-matching.md)
 
 [Query-deleted Ward return: contract forced sides first, then count the open alternating path](work/ward-query-deleted-return.md)
+
+[Native logarithmic cutoff for consecutive magnetic bridges via local plaquette detours](work/ward-magnetic-bridge-run.md)
