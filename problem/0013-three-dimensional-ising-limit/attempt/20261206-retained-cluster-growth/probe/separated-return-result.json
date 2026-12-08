@@ -1,0 +1,6470 @@
+{
+  "sizes": {
+    "64": {
+      "inner": {
+        "2": {
+          "sites_per_frame": 3072,
+          "available_pairs_per_site": 30.796875,
+          "distinct_site_share": {
+            "mean": 0.6743723551432291,
+            "chain_se": 0.0021879780873860226
+          },
+          "events": {
+            "all": {
+              "total": 10246,
+              "by_chain": {
+                "0": 2656,
+                "1": 2596,
+                "2": 2426,
+                "3": 2568
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.026056925455729168,
+                "chain_se": 0.0004959475946381657
+              },
+              "scaled_probability": {
+                "mean": 0.006768719347201082,
+                "chain_se": 0.0001288306283382756
+              }
+            },
+            "parallel": {
+              "total": 9510,
+              "by_chain": {
+                "0": 2490,
+                "1": 2384,
+                "2": 2218,
+                "3": 2418
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0241851806640625,
+                "chain_se": 0.0005856863708159236
+              },
+              "scaled_probability": {
+                "mean": 0.006282502536783359,
+                "chain_se": 0.00015214176654376144
+              }
+            },
+            "crossed": {
+              "total": 736,
+              "by_chain": {
+                "0": 166,
+                "1": 212,
+                "2": 208,
+                "3": 150
+              },
+              "positive_frames": 108,
+              "per_site": {
+                "mean": 0.0018717447916666667,
+                "chain_se": 0.00015649387965514233
+              },
+              "scaled_probability": {
+                "mean": 0.00048621681041772363,
+                "chain_se": 4.0651885531929395e-05
+              }
+            },
+            "same_leaf": {
+              "total": 7734,
+              "by_chain": {
+                "0": 2030,
+                "1": 1916,
+                "2": 1766,
+                "3": 2022
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0196685791015625,
+                "chain_se": 0.0006264368402663096
+              },
+              "scaled_probability": {
+                "mean": 0.005109240233384069,
+                "chain_se": 0.00016272737809048767
+              }
+            },
+            "leaf_2to4": {
+              "total": 4846,
+              "by_chain": {
+                "0": 1270,
+                "1": 1198,
+                "2": 1240,
+                "3": 1138
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.012324015299479166,
+                "chain_se": 0.0002909858142168743
+              },
+              "scaled_probability": {
+                "mean": 0.003201367749027566,
+                "chain_se": 7.558840024304394e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 2888,
+              "by_chain": {
+                "0": 760,
+                "1": 718,
+                "2": 526,
+                "3": 884
+              },
+              "positive_frames": 110,
+              "per_site": {
+                "mean": 0.007344563802083333,
+                "chain_se": 0.0007551002425087746
+              },
+              "scaled_probability": {
+                "mean": 0.0019078724843565025,
+                "chain_se": 0.00019614983468518141
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.9281670895959399,
+              "chain_se": 0.006739061556948516
+            },
+            "crossed": {
+              "mean": 0.07183291040406012,
+              "chain_se": 0.0067390615569484945
+            },
+            "same_leaf": {
+              "mean": 0.7548311536209252,
+              "chain_se": 0.013176088080152418
+            },
+            "leaf_2to4": {
+              "mean": 0.47296505953542844,
+              "chain_se": 0.013914013727181986
+            },
+            "leaf_5to16": {
+              "mean": 0.2818660940854968,
+              "chain_se": 0.025216348626107294
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "4": {
+          "sites_per_frame": 3072,
+          "available_pairs_per_site": 93.1875,
+          "distinct_site_share": {
+            "mean": 0.6743723551432291,
+            "chain_se": 0.0021879780873860226
+          },
+          "events": {
+            "all": {
+              "total": 1194,
+              "by_chain": {
+                "0": 222,
+                "1": 320,
+                "2": 250,
+                "3": 402
+              },
+              "positive_frames": 110,
+              "per_site": {
+                "mean": 0.0030364990234375,
+                "chain_se": 0.000408793393590542
+              },
+              "scaled_probability": {
+                "mean": 0.002085429242119383,
+                "chain_se": 0.00028075414824729386
+              }
+            },
+            "parallel": {
+              "total": 1012,
+              "by_chain": {
+                "0": 190,
+                "1": 278,
+                "2": 194,
+                "3": 350
+              },
+              "positive_frames": 103,
+              "per_site": {
+                "mean": 0.0025736490885416665,
+                "chain_se": 0.0003882921281736716
+              },
+              "scaled_probability": {
+                "mean": 0.0017675497429018555,
+                "chain_se": 0.00026667413765918164
+              }
+            },
+            "crossed": {
+              "total": 182,
+              "by_chain": {
+                "0": 32,
+                "1": 42,
+                "2": 56,
+                "3": 52
+              },
+              "positive_frames": 42,
+              "per_site": {
+                "mean": 0.0004628499348958333,
+                "chain_se": 5.470196467048369e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00031787949921752737,
+                "chain_se": 3.7568619599312744e-05
+              }
+            },
+            "same_leaf": {
+              "total": 566,
+              "by_chain": {
+                "0": 104,
+                "1": 160,
+                "2": 90,
+                "3": 212
+              },
+              "positive_frames": 72,
+              "per_site": {
+                "mean": 0.0014394124348958333,
+                "chain_se": 0.0002842700829532321
+              },
+              "scaled_probability": {
+                "mean": 0.0009885703107534094,
+                "chain_se": 0.00019523310861442638
+              }
+            },
+            "leaf_2to4": {
+              "total": 154,
+              "by_chain": {
+                "0": 34,
+                "1": 38,
+                "2": 44,
+                "3": 38
+              },
+              "positive_frames": 45,
+              "per_site": {
+                "mean": 0.0003916422526041667,
+                "chain_se": 2.097119967456902e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0002689749608763693,
+                "chain_se": 1.440275551090453e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 412,
+              "by_chain": {
+                "0": 70,
+                "1": 122,
+                "2": 46,
+                "3": 174
+              },
+              "positive_frames": 41,
+              "per_site": {
+                "mean": 0.0010477701822916667,
+                "chain_se": 0.0002898128686908854
+              },
+              "scaled_probability": {
+                "mean": 0.0007195953498770401,
+                "chain_se": 0.00019903982397013185
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.847571189279732,
+              "chain_se": 0.02047030402066744
+            },
+            "crossed": {
+              "mean": 0.152428810720268,
+              "chain_se": 0.02047030402066741
+            },
+            "same_leaf": {
+              "mean": 0.474036850921273,
+              "chain_se": 0.03602263012835337
+            },
+            "leaf_2to4": {
+              "mean": 0.12897822445561138,
+              "chain_se": 0.019417237592071607
+            },
+            "leaf_5to16": {
+              "mean": 0.34505862646566166,
+              "chain_se": 0.054831027737841535
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "6": {
+          "sites_per_frame": 3072,
+          "available_pairs_per_site": 134.296875,
+          "distinct_site_share": {
+            "mean": 0.6743723551432291,
+            "chain_se": 0.0021879780873860226
+          },
+          "events": {
+            "all": {
+              "total": 222,
+              "by_chain": {
+                "0": 36,
+                "1": 60,
+                "2": 12,
+                "3": 114
+              },
+              "positive_frames": 41,
+              "per_site": {
+                "mean": 0.0005645751953125,
+                "chain_se": 0.00022199659060460604
+              },
+              "scaled_probability": {
+                "mean": 0.0009080497382198953,
+                "chain_se": 0.0003570542022708638
+              }
+            },
+            "parallel": {
+              "total": 192,
+              "by_chain": {
+                "0": 30,
+                "1": 54,
+                "2": 8,
+                "3": 100
+              },
+              "positive_frames": 32,
+              "per_site": {
+                "mean": 0.00048828125,
+                "chain_se": 0.00020054759497912928
+              },
+              "scaled_probability": {
+                "mean": 0.0007853403141361257,
+                "chain_se": 0.0003225561318198352
+              }
+            },
+            "crossed": {
+              "total": 30,
+              "by_chain": {
+                "0": 6,
+                "1": 6,
+                "2": 4,
+                "3": 14
+              },
+              "positive_frames": 12,
+              "per_site": {
+                "mean": 7.62939453125e-05,
+                "chain_se": 2.2556109442223563e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00012270942408376963,
+                "chain_se": 3.627872680969152e-05
+              }
+            },
+            "same_leaf": {
+              "total": 88,
+              "by_chain": {
+                "0": 14,
+                "1": 20,
+                "2": 4,
+                "3": 50
+              },
+              "positive_frames": 15,
+              "per_site": {
+                "mean": 0.00022379557291666666,
+                "chain_se": 0.00010070287004202947
+              },
+              "scaled_probability": {
+                "mean": 0.0003599476439790576,
+                "chain_se": 0.00016196817631890814
+              }
+            },
+            "leaf_2to4": {
+              "total": 16,
+              "by_chain": {
+                "0": 6,
+                "1": 4,
+                "2": 2,
+                "3": 4
+              },
+              "positive_frames": 5,
+              "per_site": {
+                "mean": 4.0690104166666664e-05,
+                "chain_se": 8.305832732419088e-06
+              },
+              "scaled_probability": {
+                "mean": 6.544502617801048e-05,
+                "chain_se": 1.3358910028267772e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 72,
+              "by_chain": {
+                "0": 8,
+                "1": 16,
+                "2": 2,
+                "3": 46
+              },
+              "positive_frames": 10,
+              "per_site": {
+                "mean": 0.00018310546875,
+                "chain_se": 9.93233135028538e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0002945026178010471,
+                "chain_se": 0.00015974932936165803
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.8648648648648649,
+              "chain_se": 0.019086228984551718
+            },
+            "crossed": {
+              "mean": 0.13513513513513514,
+              "chain_se": 0.019086228984551718
+            },
+            "same_leaf": {
+              "mean": 0.3963963963963964,
+              "chain_se": 0.043125934730835404
+            },
+            "leaf_2to4": {
+              "mean": 0.07207207207207207,
+              "chain_se": 0.036919737556429015
+            },
+            "leaf_5to16": {
+              "mean": 0.32432432432432434,
+              "chain_se": 0.07566734329425412
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "8": {
+          "sites_per_frame": 3072,
+          "available_pairs_per_site": 123.75,
+          "distinct_site_share": {
+            "mean": 0.6743723551432291,
+            "chain_se": 0.0021879780873860226
+          },
+          "events": {
+            "all": {
+              "total": 38,
+              "by_chain": {
+                "0": 10,
+                "1": 12,
+                "2": 0,
+                "3": 16
+              },
+              "positive_frames": 13,
+              "per_site": {
+                "mean": 9.663899739583333e-05,
+                "chain_se": 3.462147667212954e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0003998316498316498,
+                "chain_se": 0.0001432419883323663
+              }
+            },
+            "parallel": {
+              "total": 34,
+              "by_chain": {
+                "0": 10,
+                "1": 10,
+                "2": 0,
+                "3": 14
+              },
+              "positive_frames": 11,
+              "per_site": {
+                "mean": 8.646647135416667e-05,
+                "chain_se": 3.0375964469348342e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00035774410774410775,
+                "chain_se": 0.00012567671764287958
+              }
+            },
+            "crossed": {
+              "total": 4,
+              "by_chain": {
+                "0": 0,
+                "1": 2,
+                "2": 0,
+                "3": 2
+              },
+              "positive_frames": 2,
+              "per_site": {
+                "mean": 1.0172526041666666e-05,
+                "chain_se": 5.8731106484947285e-06
+              },
+              "scaled_probability": {
+                "mean": 4.208754208754209e-05,
+                "chain_se": 2.429925375377213e-05
+              }
+            },
+            "same_leaf": {
+              "total": 6,
+              "by_chain": {
+                "0": 2,
+                "1": 0,
+                "2": 0,
+                "3": 4
+              },
+              "positive_frames": 3,
+              "per_site": {
+                "mean": 1.52587890625e-05,
+                "chain_se": 9.739452186648947e-06
+              },
+              "scaled_probability": {
+                "mean": 6.313131313131313e-05,
+                "chain_se": 4.029575369344858e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            },
+            "leaf_5to16": {
+              "total": 6,
+              "by_chain": {
+                "0": 2,
+                "1": 0,
+                "2": 0,
+                "3": 4
+              },
+              "positive_frames": 3,
+              "per_site": {
+                "mean": 1.52587890625e-05,
+                "chain_se": 9.739452186648947e-06
+              },
+              "scaled_probability": {
+                "mean": 6.313131313131313e-05,
+                "chain_se": 4.029575369344858e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.8947368421052632,
+              "chain_se": 0.04256763046804429
+            },
+            "crossed": {
+              "mean": 0.10526315789473684,
+              "chain_se": 0.04256763046804423
+            },
+            "same_leaf": {
+              "mean": 0.15789473684210525,
+              "chain_se": 0.08661541276276893
+            },
+            "leaf_2to4": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            },
+            "leaf_5to16": {
+              "mean": 0.15789473684210525,
+              "chain_se": 0.08661541276276893
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        }
+      },
+      "full": {
+        "2": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 37.5966796875,
+          "distinct_site_share": {
+            "mean": 0.6782519022623698,
+            "chain_se": 0.0012406609579078778
+          },
+          "events": {
+            "all": {
+              "total": 46558,
+              "by_chain": {
+                "0": 11806,
+                "1": 11304,
+                "2": 11126,
+                "3": 12322
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.029600779215494793,
+                "chain_se": 0.0006846689889631677
+              },
+              "scaled_probability": {
+                "mean": 0.006298594335783614,
+                "chain_se": 0.00014568711804426827
+              }
+            },
+            "parallel": {
+              "total": 43380,
+              "by_chain": {
+                "0": 10992,
+                "1": 10548,
+                "2": 10342,
+                "3": 11498
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.02758026123046875,
+                "chain_se": 0.0006522012688431142
+              },
+              "scaled_probability": {
+                "mean": 0.005868658926205876,
+                "chain_se": 0.00013877848241156357
+              }
+            },
+            "crossed": {
+              "total": 3178,
+              "by_chain": {
+                "0": 814,
+                "1": 756,
+                "2": 784,
+                "3": 824
+              },
+              "positive_frames": 127,
+              "per_site": {
+                "mean": 0.0020205179850260415,
+                "chain_se": 3.9144128264207046e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00042993540957773793,
+                "chain_se": 8.329273454904912e-06
+              }
+            },
+            "same_leaf": {
+              "total": 31116,
+              "by_chain": {
+                "0": 8056,
+                "1": 7444,
+                "2": 7368,
+                "3": 8248
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.01978302001953125,
+                "chain_se": 0.000558059484679446
+              },
+              "scaled_probability": {
+                "mean": 0.004209524922725265,
+                "chain_se": 0.00011874654662443207
+              }
+            },
+            "leaf_2to4": {
+              "total": 19678,
+              "by_chain": {
+                "0": 5056,
+                "1": 4862,
+                "2": 4848,
+                "3": 4912
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.012510935465494791,
+                "chain_se": 0.00012087011181204789
+              },
+              "scaled_probability": {
+                "mean": 0.0026621362459630987,
+                "chain_se": 2.571931624105297e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 11438,
+              "by_chain": {
+                "0": 3000,
+                "1": 2582,
+                "2": 2520,
+                "3": 3336
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.007272084554036458,
+                "chain_se": 0.0004864516019568164
+              },
+              "scaled_probability": {
+                "mean": 0.001547388676762167,
+                "chain_se": 0.00010350948136913261
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.9317410541689936,
+              "chain_se": 0.0008572042947079617
+            },
+            "crossed": {
+              "mean": 0.06825894583100649,
+              "chain_se": 0.0008572042947079399
+            },
+            "same_leaf": {
+              "mean": 0.6683276773057262,
+              "chain_se": 0.0052261503954453776
+            },
+            "leaf_2to4": {
+              "mean": 0.42265561235448257,
+              "chain_se": 0.00870030150600205
+            },
+            "leaf_5to16": {
+              "mean": 0.2456720649512436,
+              "chain_se": 0.01083163573225456
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "4": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 153.10546875,
+          "distinct_site_share": {
+            "mean": 0.6782519022623698,
+            "chain_se": 0.0012406609579078778
+          },
+          "events": {
+            "all": {
+              "total": 5610,
+              "by_chain": {
+                "0": 1152,
+                "1": 1542,
+                "2": 1412,
+                "3": 1504
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.003566741943359375,
+                "chain_se": 0.00022340388652513488
+              },
+              "scaled_probability": {
+                "mean": 0.0014909427222860058,
+                "chain_se": 9.338561747232592e-05
+              }
+            },
+            "parallel": {
+              "total": 4542,
+              "by_chain": {
+                "0": 910,
+                "1": 1294,
+                "2": 1106,
+                "3": 1232
+              },
+              "positive_frames": 127,
+              "per_site": {
+                "mean": 0.002887725830078125,
+                "chain_se": 0.00021548569227229918
+              },
+              "scaled_probability": {
+                "mean": 0.0012071054981502743,
+                "chain_se": 9.007571328458603e-05
+              }
+            },
+            "crossed": {
+              "total": 1068,
+              "by_chain": {
+                "0": 242,
+                "1": 248,
+                "2": 306,
+                "3": 272
+              },
+              "positive_frames": 116,
+              "per_site": {
+                "mean": 0.00067901611328125,
+                "chain_se": 3.694111899397262e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0002838372241357316,
+                "chain_se": 1.544184956237397e-05
+              }
+            },
+            "same_leaf": {
+              "total": 1882,
+              "by_chain": {
+                "0": 354,
+                "1": 560,
+                "2": 422,
+                "3": 546
+              },
+              "positive_frames": 118,
+              "per_site": {
+                "mean": 0.0011965433756510417,
+                "chain_se": 0.00012638067242537837
+              },
+              "scaled_probability": {
+                "mean": 0.0005001700897223285,
+                "chain_se": 5.2828701033738956e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 590,
+              "by_chain": {
+                "0": 112,
+                "1": 158,
+                "2": 190,
+                "3": 130
+              },
+              "positive_frames": 95,
+              "per_site": {
+                "mean": 0.0003751118977864583,
+                "chain_se": 4.332663227691862e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00015680146277161202,
+                "chain_se": 1.8111073943743682e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 1292,
+              "by_chain": {
+                "0": 242,
+                "1": 402,
+                "2": 232,
+                "3": 416
+              },
+              "positive_frames": 100,
+              "per_site": {
+                "mean": 0.0008214314778645834,
+                "chain_se": 0.00012658733532841377
+              },
+              "scaled_probability": {
+                "mean": 0.0003433686269507165,
+                "chain_se": 5.291508871082357e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.8096256684491978,
+              "chain_se": 0.013467682991730087
+            },
+            "crossed": {
+              "mean": 0.19037433155080213,
+              "chain_se": 0.013467682991730071
+            },
+            "same_leaf": {
+              "mean": 0.3354723707664884,
+              "chain_se": 0.017673436479518263
+            },
+            "leaf_2to4": {
+              "mean": 0.1051693404634581,
+              "chain_se": 0.010609543146548437
+            },
+            "leaf_5to16": {
+              "mean": 0.23030303030303031,
+              "chain_se": 0.02655343440074715
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "6": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 327.4716796875,
+          "distinct_site_share": {
+            "mean": 0.6782519022623698,
+            "chain_se": 0.0012406609579078778
+          },
+          "events": {
+            "all": {
+              "total": 1568,
+              "by_chain": {
+                "0": 244,
+                "1": 480,
+                "2": 430,
+                "3": 414
+              },
+              "positive_frames": 114,
+              "per_site": {
+                "mean": 0.0009969075520833333,
+                "chain_se": 0.0001304538055392153
+              },
+              "scaled_probability": {
+                "mean": 0.0006575592474301511,
+                "chain_se": 8.60472026874515e-05
+              }
+            },
+            "parallel": {
+              "total": 1196,
+              "by_chain": {
+                "0": 172,
+                "1": 396,
+                "2": 346,
+                "3": 282
+              },
+              "positive_frames": 105,
+              "per_site": {
+                "mean": 0.0007603963216145834,
+                "chain_se": 0.0001229238691437815
+              },
+              "scaled_probability": {
+                "mean": 0.0005015566708714673,
+                "chain_se": 8.108046399735832e-05
+              }
+            },
+            "crossed": {
+              "total": 372,
+              "by_chain": {
+                "0": 72,
+                "1": 84,
+                "2": 84,
+                "3": 132
+              },
+              "positive_frames": 60,
+              "per_site": {
+                "mean": 0.00023651123046875,
+                "chain_se": 3.3834164163335346e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0001560025765586838,
+                "chain_se": 2.2316981628012817e-05
+              }
+            },
+            "same_leaf": {
+              "total": 294,
+              "by_chain": {
+                "0": 46,
+                "1": 88,
+                "2": 42,
+                "3": 118
+              },
+              "positive_frames": 43,
+              "per_site": {
+                "mean": 0.000186920166015625,
+                "chain_se": 4.6075619842512605e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00012329235889315334,
+                "chain_se": 3.0391433834767163e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 72,
+              "by_chain": {
+                "0": 16,
+                "1": 16,
+                "2": 22,
+                "3": 18
+              },
+              "positive_frames": 24,
+              "per_site": {
+                "mean": 4.57763671875e-05,
+                "chain_se": 3.5965310729296257e-06
+              },
+              "scaled_probability": {
+                "mean": 3.0194047075874285e-05,
+                "chain_se": 2.3722683820907287e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 222,
+              "by_chain": {
+                "0": 30,
+                "1": 72,
+                "2": 20,
+                "3": 100
+              },
+              "positive_frames": 27,
+              "per_site": {
+                "mean": 0.000141143798828125,
+                "chain_se": 4.736760226446826e-05
+              },
+              "scaled_probability": {
+                "mean": 9.309831181727905e-05,
+                "chain_se": 3.1243624178093135e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.7627551020408163,
+              "chain_se": 0.0384615690620009
+            },
+            "crossed": {
+              "mean": 0.2372448979591837,
+              "chain_se": 0.038461569062000954
+            },
+            "same_leaf": {
+              "mean": 0.1875,
+              "chain_se": 0.04224405822277426
+            },
+            "leaf_2to4": {
+              "mean": 0.04591836734693878,
+              "chain_se": 0.00602941285041718
+            },
+            "leaf_5to16": {
+              "mean": 0.14158163265306123,
+              "chain_se": 0.04417685870767601
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "8": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 543.046875,
+          "distinct_site_share": {
+            "mean": 0.6782519022623698,
+            "chain_se": 0.0012406609579078778
+          },
+          "events": {
+            "all": {
+              "total": 676,
+              "by_chain": {
+                "0": 100,
+                "1": 238,
+                "2": 192,
+                "3": 146
+              },
+              "positive_frames": 76,
+              "per_site": {
+                "mean": 0.0004297892252604167,
+                "chain_se": 7.551287923411949e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00040521747470387954,
+                "chain_se": 7.119568484372399e-05
+              }
+            },
+            "parallel": {
+              "total": 504,
+              "by_chain": {
+                "0": 56,
+                "1": 210,
+                "2": 146,
+                "3": 92
+              },
+              "positive_frames": 64,
+              "per_site": {
+                "mean": 0.0003204345703125,
+                "chain_se": 8.533712634054829e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00030211480362537764,
+                "chain_se": 8.045826372973923e-05
+              }
+            },
+            "crossed": {
+              "total": 172,
+              "by_chain": {
+                "0": 44,
+                "1": 28,
+                "2": 46,
+                "3": 54
+              },
+              "positive_frames": 31,
+              "per_site": {
+                "mean": 0.00010935465494791667,
+                "chain_se": 1.3851703761094998e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0001031026710785019,
+                "chain_se": 1.3059779279055122e-05
+              }
+            },
+            "same_leaf": {
+              "total": 54,
+              "by_chain": {
+                "0": 2,
+                "1": 12,
+                "2": 4,
+                "3": 36
+              },
+              "positive_frames": 12,
+              "per_site": {
+                "mean": 3.4332275390625e-05,
+                "chain_se": 1.984892014222564e-05
+              },
+              "scaled_probability": {
+                "mean": 3.2369443245576176e-05,
+                "chain_se": 1.871412502432599e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 10,
+              "by_chain": {
+                "0": 0,
+                "1": 2,
+                "2": 4,
+                "3": 4
+              },
+              "positive_frames": 5,
+              "per_site": {
+                "mean": 6.357828776041667e-06,
+                "chain_se": 2.4348630466622372e-06
+              },
+              "scaled_probability": {
+                "mean": 5.994341341773366e-06,
+                "chain_se": 2.295657957503328e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 44,
+              "by_chain": {
+                "0": 2,
+                "1": 10,
+                "2": 0,
+                "3": 32
+              },
+              "positive_frames": 7,
+              "per_site": {
+                "mean": 2.7974446614583332e-05,
+                "chain_se": 1.8630354966766287e-05
+              },
+              "scaled_probability": {
+                "mean": 2.637510190380281e-05,
+                "chain_se": 1.756522720618609e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.7455621301775148,
+              "chain_se": 0.07521333542234404
+            },
+            "crossed": {
+              "mean": 0.25443786982248523,
+              "chain_se": 0.07521333542234401
+            },
+            "same_leaf": {
+              "mean": 0.07988165680473373,
+              "chain_se": 0.047574825427369107
+            },
+            "leaf_2to4": {
+              "mean": 0.014792899408284023,
+              "chain_se": 0.005227831276791155
+            },
+            "leaf_5to16": {
+              "mean": 0.0650887573964497,
+              "chain_se": 0.04486156651038076
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        }
+      }
+    },
+    "128": {
+      "inner": {
+        "2": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 35.26171875,
+          "distinct_site_share": {
+            "mean": 0.6708469390869141,
+            "chain_se": 0.0011964915186975132
+          },
+          "events": {
+            "all": {
+              "total": 46474,
+              "by_chain": {
+                "0": 10968,
+                "1": 12430,
+                "2": 11286,
+                "3": 11790
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.029547373453776043,
+                "chain_se": 0.0008114313323141389
+              },
+              "scaled_probability": {
+                "mean": 0.006703558306561796,
+                "chain_se": 0.0001840934273379144
+              }
+            },
+            "parallel": {
+              "total": 42686,
+              "by_chain": {
+                "0": 10098,
+                "1": 11416,
+                "2": 10378,
+                "3": 10794
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.027139027913411457,
+                "chain_se": 0.0007283645116299831
+              },
+              "scaled_probability": {
+                "mean": 0.0061571650788375615,
+                "chain_se": 0.00016524764814647235
+              }
+            },
+            "crossed": {
+              "total": 3788,
+              "by_chain": {
+                "0": 870,
+                "1": 1014,
+                "2": 908,
+                "3": 996
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0024083455403645835,
+                "chain_se": 8.791293343833213e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005463932277242347,
+                "chain_se": 1.9945240687017215e-05
+              }
+            },
+            "same_leaf": {
+              "total": 35698,
+              "by_chain": {
+                "0": 8382,
+                "1": 9674,
+                "2": 8706,
+                "3": 8936
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.022696177164713543,
+                "chain_se": 0.0006979845929609393
+              },
+              "scaled_probability": {
+                "mean": 0.005149193622835198,
+                "chain_se": 0.00015835520620183932
+              }
+            },
+            "leaf_2to4": {
+              "total": 22046,
+              "by_chain": {
+                "0": 5512,
+                "1": 5706,
+                "2": 5210,
+                "3": 5618
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.014016469319661459,
+                "chain_se": 0.0002747631657354094
+              },
+              "scaled_probability": {
+                "mean": 0.003179985506443632,
+                "chain_se": 6.23368742025167e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 13652,
+              "by_chain": {
+                "0": 2870,
+                "1": 3968,
+                "2": 3496,
+                "3": 3318
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.008679707845052084,
+                "chain_se": 0.0005774962087523675
+              },
+              "scaled_probability": {
+                "mean": 0.001969208116391566,
+                "chain_se": 0.00013101941237674184
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.918492060076602,
+              "chain_se": 0.0010921919604832619
+            },
+            "crossed": {
+              "mean": 0.08150793992339803,
+              "chain_se": 0.0010921919604832493
+            },
+            "same_leaf": {
+              "mean": 0.7681284158884537,
+              "chain_se": 0.004607398680716582
+            },
+            "leaf_2to4": {
+              "mean": 0.4743727675689633,
+              "chain_se": 0.009654422500346779
+            },
+            "leaf_5to16": {
+              "mean": 0.29375564831949047,
+              "chain_se": 0.013094859862804679
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "4": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 131.671875,
+          "distinct_site_share": {
+            "mean": 0.6708469390869141,
+            "chain_se": 0.0011964915186975132
+          },
+          "events": {
+            "all": {
+              "total": 5704,
+              "by_chain": {
+                "0": 1188,
+                "1": 1612,
+                "2": 1422,
+                "3": 1482
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0036265055338541665,
+                "chain_se": 0.00022555153654624143
+              },
+              "scaled_probability": {
+                "mean": 0.0017626873936948697,
+                "chain_se": 0.00010963084059492168
+              }
+            },
+            "parallel": {
+              "total": 4234,
+              "by_chain": {
+                "0": 866,
+                "1": 1170,
+                "2": 1136,
+                "3": 1062
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0026919047037760415,
+                "chain_se": 0.0001729625477102077
+              },
+              "scaled_probability": {
+                "mean": 0.0013084183774376013,
+                "chain_se": 8.406960904485705e-05
+              }
+            },
+            "crossed": {
+              "total": 1470,
+              "by_chain": {
+                "0": 322,
+                "1": 442,
+                "2": 286,
+                "3": 420
+              },
+              "positive_frames": 113,
+              "per_site": {
+                "mean": 0.000934600830078125,
+                "chain_se": 9.577346831080389e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0004542690162572683,
+                "chain_se": 4.6551338103839206e-05
+              }
+            },
+            "same_leaf": {
+              "total": 2344,
+              "by_chain": {
+                "0": 500,
+                "1": 658,
+                "2": 654,
+                "3": 532
+              },
+              "positive_frames": 126,
+              "per_site": {
+                "mean": 0.0014902750651041667,
+                "chain_se": 0.00010413391207598833
+              },
+              "scaled_probability": {
+                "mean": 0.0007243582136782564,
+                "chain_se": 5.061498799848681e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 800,
+              "by_chain": {
+                "0": 224,
+                "1": 244,
+                "2": 166,
+                "3": 166
+              },
+              "positive_frames": 114,
+              "per_site": {
+                "mean": 0.0005086263020833334,
+                "chain_se": 5.098962823426162e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0002472212333372889,
+                "chain_se": 2.4783851577967915e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 1544,
+              "by_chain": {
+                "0": 276,
+                "1": 414,
+                "2": 488,
+                "3": 366
+              },
+              "positive_frames": 110,
+              "per_site": {
+                "mean": 0.0009816487630208333,
+                "chain_se": 0.00011299062037924735
+              },
+              "scaled_probability": {
+                "mean": 0.00047713698034096755,
+                "chain_se": 5.491985060797401e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.7422861150070126,
+              "chain_se": 0.019148442122257463
+            },
+            "crossed": {
+              "mean": 0.25771388499298736,
+              "chain_se": 0.019148442122257463
+            },
+            "same_leaf": {
+              "mean": 0.4109396914446003,
+              "chain_se": 0.02130511348304345
+            },
+            "leaf_2to4": {
+              "mean": 0.1402524544179523,
+              "chain_se": 0.0159630897061899
+            },
+            "leaf_5to16": {
+              "mean": 0.270687237026648,
+              "chain_se": 0.024195296802532202
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "6": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 255.01171875,
+          "distinct_site_share": {
+            "mean": 0.6708469390869141,
+            "chain_se": 0.0011964915186975132
+          },
+          "events": {
+            "all": {
+              "total": 1614,
+              "by_chain": {
+                "0": 332,
+                "1": 380,
+                "2": 464,
+                "3": 438
+              },
+              "positive_frames": 115,
+              "per_site": {
+                "mean": 0.001026153564453125,
+                "chain_se": 7.528055885628105e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0008691724874775975,
+                "chain_se": 6.376413128252236e-05
+              }
+            },
+            "parallel": {
+              "total": 1048,
+              "by_chain": {
+                "0": 204,
+                "1": 254,
+                "2": 338,
+                "3": 252
+              },
+              "positive_frames": 105,
+              "per_site": {
+                "mean": 0.0006663004557291666,
+                "chain_se": 7.081300866176045e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005643697440374983,
+                "chain_se": 5.9980027372527386e-05
+              }
+            },
+            "crossed": {
+              "total": 566,
+              "by_chain": {
+                "0": 128,
+                "1": 126,
+                "2": 126,
+                "3": 186
+              },
+              "positive_frames": 73,
+              "per_site": {
+                "mean": 0.0003598531087239583,
+                "chain_se": 3.7742162271260135e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00030480274344009926,
+                "chain_se": 3.196836243664661e-05
+              }
+            },
+            "same_leaf": {
+              "total": 428,
+              "by_chain": {
+                "0": 100,
+                "1": 84,
+                "2": 174,
+                "3": 70
+              },
+              "positive_frames": 60,
+              "per_site": {
+                "mean": 0.0002721150716145833,
+                "chain_se": 5.889605608683861e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0002304868801985203,
+                "chain_se": 4.988613141825326e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 110,
+              "by_chain": {
+                "0": 28,
+                "1": 34,
+                "2": 18,
+                "3": 30
+              },
+              "positive_frames": 35,
+              "per_site": {
+                "mean": 6.993611653645833e-05,
+                "chain_se": 8.65536916803238e-06
+              },
+              "scaled_probability": {
+                "mean": 5.9237282294012224e-05,
+                "chain_se": 7.3312699097087874e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 318,
+              "by_chain": {
+                "0": 72,
+                "1": 50,
+                "2": 156,
+                "3": 40
+              },
+              "positive_frames": 33,
+              "per_site": {
+                "mean": 0.000202178955078125,
+                "chain_se": 6.704018172911127e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00017124959790450808,
+                "chain_se": 5.678436788892877e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6493184634448576,
+              "chain_se": 0.03769151126328299
+            },
+            "crossed": {
+              "mean": 0.3506815365551425,
+              "chain_se": 0.037691511263282976
+            },
+            "same_leaf": {
+              "mean": 0.265179677819083,
+              "chain_se": 0.05320844545138157
+            },
+            "leaf_2to4": {
+              "mean": 0.06815365551425032,
+              "chain_se": 0.012271570145421
+            },
+            "leaf_5to16": {
+              "mean": 0.1970260223048327,
+              "chain_se": 0.06205980236893909
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "8": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 376.6875,
+          "distinct_site_share": {
+            "mean": 0.6708469390869141,
+            "chain_se": 0.0011964915186975132
+          },
+          "events": {
+            "all": {
+              "total": 568,
+              "by_chain": {
+                "0": 134,
+                "1": 138,
+                "2": 126,
+                "3": 170
+              },
+              "positive_frames": 72,
+              "per_site": {
+                "mean": 0.0003611246744791667,
+                "chain_se": 2.4568984555035816e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0004908467452021459,
+                "chain_se": 3.339457797824018e-05
+              }
+            },
+            "parallel": {
+              "total": 352,
+              "by_chain": {
+                "0": 96,
+                "1": 110,
+                "2": 74,
+                "3": 72
+              },
+              "positive_frames": 55,
+              "per_site": {
+                "mean": 0.00022379557291666666,
+                "chain_se": 2.3215508249289877e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0003041867153365411,
+                "chain_se": 3.155491016727771e-05
+              }
+            },
+            "crossed": {
+              "total": 216,
+              "by_chain": {
+                "0": 38,
+                "1": 28,
+                "2": 52,
+                "3": 98
+              },
+              "positive_frames": 35,
+              "per_site": {
+                "mean": 0.0001373291015625,
+                "chain_se": 3.9343266418024e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00018666002986560479,
+                "chain_se": 5.3476030943496356e-05
+              }
+            },
+            "same_leaf": {
+              "total": 74,
+              "by_chain": {
+                "0": 24,
+                "1": 10,
+                "2": 30,
+                "3": 10
+              },
+              "positive_frames": 15,
+              "per_site": {
+                "mean": 4.7047932942708336e-05,
+                "chain_se": 1.2863151470178828e-05
+              },
+              "scaled_probability": {
+                "mean": 6.39483435650683e-05,
+                "chain_se": 1.74838123185175e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 24,
+              "by_chain": {
+                "0": 8,
+                "1": 4,
+                "2": 2,
+                "3": 10
+              },
+              "positive_frames": 7,
+              "per_site": {
+                "mean": 1.52587890625e-05,
+                "chain_se": 4.643101649857977e-06
+              },
+              "scaled_probability": {
+                "mean": 2.074000331840053e-05,
+                "chain_se": 6.310982033455539e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 50,
+              "by_chain": {
+                "0": 16,
+                "1": 6,
+                "2": 28,
+                "3": 0
+              },
+              "positive_frames": 8,
+              "per_site": {
+                "mean": 3.1789143880208336e-05,
+                "chain_se": 1.5590730588912557e-05
+              },
+              "scaled_probability": {
+                "mean": 4.320834024666777e-05,
+                "chain_se": 2.1191183836796366e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6197183098591549,
+              "chain_se": 0.09177457562891522
+            },
+            "crossed": {
+              "mean": 0.38028169014084506,
+              "chain_se": 0.09177457562891518
+            },
+            "same_leaf": {
+              "mean": 0.13028169014084506,
+              "chain_se": 0.042822942392793426
+            },
+            "leaf_2to4": {
+              "mean": 0.04225352112676056,
+              "chain_se": 0.010735994944345203
+            },
+            "leaf_5to16": {
+              "mean": 0.0880281690140845,
+              "chain_se": 0.04877117132401007
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "12": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 528.796875,
+          "distinct_site_share": {
+            "mean": 0.6708469390869141,
+            "chain_se": 0.0011964915186975132
+          },
+          "events": {
+            "all": {
+              "total": 202,
+              "by_chain": {
+                "0": 66,
+                "1": 52,
+                "2": 42,
+                "3": 42
+              },
+              "positive_frames": 25,
+              "per_site": {
+                "mean": 0.00012842814127604166,
+                "chain_se": 1.4442210758972869e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0004196768903466005,
+                "chain_se": 4.71941900025508e-05
+              }
+            },
+            "parallel": {
+              "total": 150,
+              "by_chain": {
+                "0": 50,
+                "1": 42,
+                "2": 22,
+                "3": 36
+              },
+              "positive_frames": 19,
+              "per_site": {
+                "mean": 9.5367431640625e-05,
+                "chain_se": 1.5027447086958001e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00031164125520787163,
+                "chain_se": 4.910662258785744e-05
+              }
+            },
+            "crossed": {
+              "total": 52,
+              "by_chain": {
+                "0": 16,
+                "1": 10,
+                "2": 20,
+                "3": 6
+              },
+              "positive_frames": 11,
+              "per_site": {
+                "mean": 3.3060709635416664e-05,
+                "chain_se": 7.906917193170179e-06
+              },
+              "scaled_probability": {
+                "mean": 0.00010803563513872883,
+                "chain_se": 2.5838187696926285e-05
+              }
+            },
+            "same_leaf": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            },
+            "leaf_2to4": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            },
+            "leaf_5to16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.7425742574257426,
+              "chain_se": 0.05976960930049869
+            },
+            "crossed": {
+              "mean": 0.25742574257425743,
+              "chain_se": 0.059769609300498655
+            },
+            "same_leaf": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            },
+            "leaf_2to4": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            },
+            "leaf_5to16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "16": {
+          "sites_per_frame": 12288,
+          "available_pairs_per_site": 471.75,
+          "distinct_site_share": {
+            "mean": 0.6708469390869141,
+            "chain_se": 0.0011964915186975132
+          },
+          "events": {
+            "all": {
+              "total": 90,
+              "by_chain": {
+                "0": 30,
+                "1": 24,
+                "2": 22,
+                "3": 14
+              },
+              "positive_frames": 12,
+              "per_site": {
+                "mean": 5.7220458984375e-05,
+                "chain_se": 8.402602980549711e-06
+              },
+              "scaled_probability": {
+                "mean": 0.0004968203497615262,
+                "chain_se": 7.295614585761868e-05
+              }
+            },
+            "parallel": {
+              "total": 56,
+              "by_chain": {
+                "0": 16,
+                "1": 18,
+                "2": 10,
+                "3": 12
+              },
+              "positive_frames": 8,
+              "per_site": {
+                "mean": 3.5603841145833336e-05,
+                "chain_se": 4.643101649857974e-06
+              },
+              "scaled_probability": {
+                "mean": 0.00030913266207383856,
+                "chain_se": 4.031403149511027e-05
+              }
+            },
+            "crossed": {
+              "total": 34,
+              "by_chain": {
+                "0": 14,
+                "1": 6,
+                "2": 12,
+                "3": 2
+              },
+              "positive_frames": 7,
+              "per_site": {
+                "mean": 2.1616617838541668e-05,
+                "chain_se": 7.003238102323024e-06
+              },
+              "scaled_probability": {
+                "mean": 0.00018768768768768769,
+                "chain_se": 6.0806069458643596e-05
+              }
+            },
+            "same_leaf": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            },
+            "leaf_2to4": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            },
+            "leaf_5to16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6222222222222222,
+              "chain_se": 0.08183747502892624
+            },
+            "crossed": {
+              "mean": 0.37777777777777777,
+              "chain_se": 0.08183747502892626
+            },
+            "same_leaf": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            },
+            "leaf_2to4": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            },
+            "leaf_5to16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        }
+      },
+      "full": {
+        "2": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 38.789794921875,
+          "distinct_site_share": {
+            "mean": 0.6747512817382812,
+            "chain_se": 0.000231645959504431
+          },
+          "events": {
+            "all": {
+              "total": 199528,
+              "by_chain": {
+                "0": 49670,
+                "1": 51550,
+                "2": 49548,
+                "3": 48760
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.03171412150065104,
+                "chain_se": 0.00037602709891115994
+              },
+              "scaled_probability": {
+                "mean": 0.006540714446059889,
+                "chain_se": 7.755175806801806e-05
+              }
+            },
+            "parallel": {
+              "total": 183546,
+              "by_chain": {
+                "0": 45964,
+                "1": 47282,
+                "2": 45510,
+                "3": 44790
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.029173851013183594,
+                "chain_se": 0.0003332805843620919
+              },
+              "scaled_probability": {
+                "mean": 0.006016809539094806,
+                "chain_se": 6.873572495721397e-05
+              }
+            },
+            "crossed": {
+              "total": 15982,
+              "by_chain": {
+                "0": 3706,
+                "1": 4268,
+                "2": 4038,
+                "3": 3970
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0025402704874674478,
+                "chain_se": 7.353377103040263e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005239049069650833,
+                "chain_se": 1.5165591089822308e-05
+              }
+            },
+            "same_leaf": {
+              "total": 146292,
+              "by_chain": {
+                "0": 36592,
+                "1": 37510,
+                "2": 36452,
+                "3": 35738
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.023252487182617188,
+                "chain_se": 0.00023144272443862687
+              },
+              "scaled_probability": {
+                "mean": 0.004795588577758476,
+                "chain_se": 4.773270390416187e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 90028,
+              "by_chain": {
+                "0": 22344,
+                "1": 23098,
+                "2": 22198,
+                "3": 22388
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.014309565226236979,
+                "chain_se": 0.00012788194812999896
+              },
+              "scaled_probability": {
+                "mean": 0.0029512020375580352,
+                "chain_se": 2.63743489002839e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 56264,
+              "by_chain": {
+                "0": 14248,
+                "1": 14412,
+                "2": 14254,
+                "3": 13350
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.008942921956380209,
+                "chain_se": 0.00015364825953751967
+              },
+              "scaled_probability": {
+                "mean": 0.001844386540200441,
+                "chain_se": 3.168838811279634e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.9199009662804218,
+              "chain_se": 0.0018540798972666638
+            },
+            "crossed": {
+              "mean": 0.0800990337195782,
+              "chain_se": 0.0018540798972666761
+            },
+            "same_leaf": {
+              "mean": 0.7331903291768573,
+              "chain_se": 0.0020817405787727345
+            },
+            "leaf_2to4": {
+              "mean": 0.451204843430496,
+              "chain_se": 0.002613302725150212
+            },
+            "leaf_5to16": {
+              "mean": 0.2819854857463614,
+              "chain_se": 0.0032257991326408186
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "4": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 164.3701171875,
+          "distinct_site_share": {
+            "mean": 0.6747512817382812,
+            "chain_se": 0.000231645959504431
+          },
+          "events": {
+            "all": {
+              "total": 25036,
+              "by_chain": {
+                "0": 6076,
+                "1": 6274,
+                "2": 6500,
+                "3": 6186
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0039793650309244795,
+                "chain_se": 5.7198084471614616e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0015494261751279842,
+                "chain_se": 2.227094236361435e-05
+              }
+            },
+            "parallel": {
+              "total": 18852,
+              "by_chain": {
+                "0": 4582,
+                "1": 4620,
+                "2": 5050,
+                "3": 4600
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0029964447021484375,
+                "chain_se": 7.158982958114444e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0011667112259751062,
+                "chain_se": 2.78745867654688e-05
+              }
+            },
+            "crossed": {
+              "total": 6184,
+              "by_chain": {
+                "0": 1494,
+                "1": 1654,
+                "2": 1450,
+                "3": 1586
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0009829203287760417,
+                "chain_se": 2.912598087329352e-05
+              },
+              "scaled_probability": {
+                "mean": 0.000382714949152878,
+                "chain_se": 1.134064273839031e-05
+              }
+            },
+            "same_leaf": {
+              "total": 9016,
+              "by_chain": {
+                "0": 2220,
+                "1": 2184,
+                "2": 2376,
+                "3": 2236
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0014330546061197917,
+                "chain_se": 2.6763363113211463e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005579815623483746,
+                "chain_se": 1.0420721652778667e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 3018,
+              "by_chain": {
+                "0": 762,
+                "1": 804,
+                "2": 730,
+                "3": 722
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.00047969818115234375,
+                "chain_se": 1.1841900566117075e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00018677776787570923,
+                "chain_se": 4.610823726352668e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 5998,
+              "by_chain": {
+                "0": 1458,
+                "1": 1380,
+                "2": 1646,
+                "3": 1514
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0009533564249674479,
+                "chain_se": 3.562417660610249e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00037120379447266535,
+                "chain_se": 1.3870813879081106e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.752995686211855,
+              "chain_se": 0.009120274282846461
+            },
+            "crossed": {
+              "mean": 0.24700431378814508,
+              "chain_se": 0.009120274282846457
+            },
+            "same_leaf": {
+              "mean": 0.36012142514778717,
+              "chain_se": 0.004133779280725094
+            },
+            "leaf_2to4": {
+              "mean": 0.12054641316504235,
+              "chain_se": 0.0037569058020390732
+            },
+            "leaf_5to16": {
+              "mean": 0.23957501198274483,
+              "chain_se": 0.0071869555749797896
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "6": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 366.727294921875,
+          "distinct_site_share": {
+            "mean": 0.6747512817382812,
+            "chain_se": 0.000231645959504431
+          },
+          "events": {
+            "all": {
+              "total": 7554,
+              "by_chain": {
+                "0": 1792,
+                "1": 1778,
+                "2": 2124,
+                "3": 1860
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0012006759643554688,
+                "chain_se": 5.1191051129269037e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0007071903615901579,
+                "chain_se": 3.0151197353002304e-05
+              }
+            },
+            "parallel": {
+              "total": 5254,
+              "by_chain": {
+                "0": 1286,
+                "1": 1208,
+                "2": 1562,
+                "3": 1198
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0008351008097330729,
+                "chain_se": 5.4128427413680296e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0004918689647596888,
+                "chain_se": 3.188129294779021e-05
+              }
+            },
+            "crossed": {
+              "total": 2300,
+              "by_chain": {
+                "0": 506,
+                "1": 570,
+                "2": 562,
+                "3": 662
+              },
+              "positive_frames": 122,
+              "per_site": {
+                "mean": 0.0003655751546223958,
+                "chain_se": 2.053949370522119e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00021532139683046905,
+                "chain_se": 1.209762867875134e-05
+              }
+            },
+            "same_leaf": {
+              "total": 1608,
+              "by_chain": {
+                "0": 336,
+                "1": 348,
+                "2": 558,
+                "3": 366
+              },
+              "positive_frames": 113,
+              "per_site": {
+                "mean": 0.000255584716796875,
+                "chain_se": 3.3292204441289384e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00015053774178408445,
+                "chain_se": 1.9608892653737297e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 444,
+              "by_chain": {
+                "0": 94,
+                "1": 110,
+                "2": 114,
+                "3": 126
+              },
+              "positive_frames": 87,
+              "per_site": {
+                "mean": 7.05718994140625e-05,
+                "chain_se": 4.201301490274849e-06
+              },
+              "scaled_probability": {
+                "mean": 4.156639138814272e-05,
+                "chain_se": 2.474539349716777e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 1164,
+              "by_chain": {
+                "0": 242,
+                "1": 238,
+                "2": 444,
+                "3": 240
+              },
+              "positive_frames": 89,
+              "per_site": {
+                "mean": 0.0001850128173828125,
+                "chain_se": 3.242908193521891e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00010897135039594172,
+                "chain_se": 1.9100519091439626e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6955255493778131,
+              "chain_se": 0.02116766590322821
+            },
+            "crossed": {
+              "mean": 0.3044744506221869,
+              "chain_se": 0.021167665903228258
+            },
+            "same_leaf": {
+              "mean": 0.21286735504368545,
+              "chain_se": 0.019317856086713037
+            },
+            "leaf_2to4": {
+              "mean": 0.05877680698967434,
+              "chain_se": 0.0036053610968385416
+            },
+            "leaf_5to16": {
+              "mean": 0.15409054805401112,
+              "chain_se": 0.021257853799133083
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "8": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 636.19921875,
+          "distinct_site_share": {
+            "mean": 0.6747512817382812,
+            "chain_se": 0.000231645959504431
+          },
+          "events": {
+            "all": {
+              "total": 2906,
+              "by_chain": {
+                "0": 804,
+                "1": 704,
+                "2": 726,
+                "3": 672
+              },
+              "positive_frames": 127,
+              "per_site": {
+                "mean": 0.00046189626057942707,
+                "chain_se": 1.787273762622911e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0003717245769042634,
+                "chain_se": 1.4383610345527953e-05
+              }
+            },
+            "parallel": {
+              "total": 1938,
+              "by_chain": {
+                "0": 580,
+                "1": 496,
+                "2": 476,
+                "3": 386
+              },
+              "positive_frames": 127,
+              "per_site": {
+                "mean": 0.00030803680419921875,
+                "chain_se": 2.5316482473643112e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00024790166209238214,
+                "chain_se": 2.037418255868499e-05
+              }
+            },
+            "crossed": {
+              "total": 968,
+              "by_chain": {
+                "0": 224,
+                "1": 208,
+                "2": 250,
+                "3": 286
+              },
+              "positive_frames": 94,
+              "per_site": {
+                "mean": 0.00015385945638020834,
+                "chain_se": 1.082699226756186e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00012382291481188127,
+                "chain_se": 8.713339906143462e-06
+              }
+            },
+            "same_leaf": {
+              "total": 472,
+              "by_chain": {
+                "0": 110,
+                "1": 106,
+                "2": 146,
+                "3": 110
+              },
+              "positive_frames": 54,
+              "per_site": {
+                "mean": 7.502237955729167e-05,
+                "chain_se": 5.964172057880947e-06
+              },
+              "scaled_probability": {
+                "mean": 6.03764625942231e-05,
+                "chain_se": 4.7998425707514235e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 120,
+              "by_chain": {
+                "0": 32,
+                "1": 22,
+                "2": 22,
+                "3": 44
+              },
+              "positive_frames": 33,
+              "per_site": {
+                "mean": 1.9073486328125e-05,
+                "chain_se": 3.3239549300634856e-06
+              },
+              "scaled_probability": {
+                "mean": 1.5349948117175365e-05,
+                "chain_se": 2.6750503207726616e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 352,
+              "by_chain": {
+                "0": 78,
+                "1": 84,
+                "2": 124,
+                "3": 66
+              },
+              "positive_frames": 33,
+              "per_site": {
+                "mean": 5.5948893229166664e-05,
+                "chain_se": 7.991666851028785e-06
+              },
+              "scaled_probability": {
+                "mean": 4.5026514477047734e-05,
+                "chain_se": 6.431528532471554e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6668960770818995,
+              "chain_se": 0.03202009428361077
+            },
+            "crossed": {
+              "mean": 0.3331039229181005,
+              "chain_se": 0.03202009428361084
+            },
+            "same_leaf": {
+              "mean": 0.1624225739848589,
+              "chain_se": 0.014396367972724167
+            },
+            "leaf_2to4": {
+              "mean": 0.04129387474191328,
+              "chain_se": 0.007596450852175617
+            },
+            "leaf_5to16": {
+              "mean": 0.12112869924294563,
+              "chain_se": 0.017461367090814237
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "12": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 1339.5966796875,
+          "distinct_site_share": {
+            "mean": 0.6747512817382812,
+            "chain_se": 0.000231645959504431
+          },
+          "events": {
+            "all": {
+              "total": 780,
+              "by_chain": {
+                "0": 274,
+                "1": 208,
+                "2": 144,
+                "3": 154
+              },
+              "positive_frames": 85,
+              "per_site": {
+                "mean": 0.0001239776611328125,
+                "chain_se": 1.8977879278309256e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0001599238051914821,
+                "chain_se": 2.4480334932278648e-05
+              }
+            },
+            "parallel": {
+              "total": 480,
+              "by_chain": {
+                "0": 188,
+                "1": 126,
+                "2": 76,
+                "3": 90
+              },
+              "positive_frames": 65,
+              "per_site": {
+                "mean": 7.62939453125e-05,
+                "chain_se": 1.5890332822295716e-05
+              },
+              "scaled_probability": {
+                "mean": 9.841464934860437e-05,
+                "chain_se": 2.0497583737914682e-05
+              }
+            },
+            "crossed": {
+              "total": 300,
+              "by_chain": {
+                "0": 86,
+                "1": 82,
+                "2": 68,
+                "3": 64
+              },
+              "positive_frames": 52,
+              "per_site": {
+                "mean": 4.76837158203125e-05,
+                "chain_se": 3.3842127953998373e-06
+              },
+              "scaled_probability": {
+                "mean": 6.150915584287773e-05,
+                "chain_se": 4.365433118134573e-06
+              }
+            },
+            "same_leaf": {
+              "total": 56,
+              "by_chain": {
+                "0": 26,
+                "1": 6,
+                "2": 12,
+                "3": 12
+              },
+              "positive_frames": 10,
+              "per_site": {
+                "mean": 8.900960286458334e-06,
+                "chain_se": 2.697398304697218e-06
+              },
+              "scaled_probability": {
+                "mean": 1.148170909067051e-05,
+                "chain_se": 3.47948329612472e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 4,
+              "by_chain": {
+                "0": 2,
+                "1": 0,
+                "2": 2,
+                "3": 0
+              },
+              "positive_frames": 2,
+              "per_site": {
+                "mean": 6.357828776041666e-07,
+                "chain_se": 3.6706941553092053e-07
+              },
+              "scaled_probability": {
+                "mean": 8.201220779050364e-07,
+                "chain_se": 4.73497702446828e-07
+              }
+            },
+            "leaf_5to16": {
+              "total": 52,
+              "by_chain": {
+                "0": 24,
+                "1": 6,
+                "2": 10,
+                "3": 12
+              },
+              "positive_frames": 8,
+              "per_site": {
+                "mean": 8.265177408854166e-06,
+                "chain_se": 2.4623764967647655e-06
+              },
+              "scaled_probability": {
+                "mean": 1.0661587012765473e-05,
+                "chain_se": 3.176319149583228e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6153846153846154,
+              "chain_se": 0.03792554929281339
+            },
+            "crossed": {
+              "mean": 0.38461538461538464,
+              "chain_se": 0.037925549292813415
+            },
+            "same_leaf": {
+              "mean": 0.07179487179487179,
+              "chain_se": 0.017517797682995512
+            },
+            "leaf_2to4": {
+              "mean": 0.005128205128205128,
+              "chain_se": 0.0027908833829349044
+            },
+            "leaf_5to16": {
+              "mean": 0.06666666666666667,
+              "chain_se": 0.01562094221282939
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "16": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 2204.296875,
+          "distinct_site_share": {
+            "mean": 0.6747512817382812,
+            "chain_se": 0.000231645959504431
+          },
+          "events": {
+            "all": {
+              "total": 290,
+              "by_chain": {
+                "0": 100,
+                "1": 84,
+                "2": 58,
+                "3": 48
+              },
+              "positive_frames": 42,
+              "per_site": {
+                "mean": 4.6094258626302086e-05,
+                "chain_se": 7.565103848182481e-06
+              },
+              "scaled_probability": {
+                "mean": 8.565184003780495e-05,
+                "chain_se": 1.4057392048044998e-05
+              }
+            },
+            "parallel": {
+              "total": 152,
+              "by_chain": {
+                "0": 62,
+                "1": 40,
+                "2": 30,
+                "3": 20
+              },
+              "positive_frames": 24,
+              "per_site": {
+                "mean": 2.4159749348958332e-05,
+                "chain_se": 5.710260003538123e-06
+              },
+              "scaled_probability": {
+                "mean": 4.489337822671156e-05,
+                "chain_se": 1.0610741792433087e-05
+              }
+            },
+            "crossed": {
+              "total": 138,
+              "by_chain": {
+                "0": 38,
+                "1": 44,
+                "2": 28,
+                "3": 28
+              },
+              "positive_frames": 26,
+              "per_site": {
+                "mean": 2.193450927734375e-05,
+                "chain_se": 2.509799381325405e-06
+              },
+              "scaled_probability": {
+                "mean": 4.075846181109339e-05,
+                "chain_se": 4.663681368195406e-06
+              }
+            },
+            "same_leaf": {
+              "total": 2,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 2,
+                "3": 0
+              },
+              "positive_frames": 1,
+              "per_site": {
+                "mean": 3.178914388020833e-07,
+                "chain_se": 3.178914388020833e-07
+              },
+              "scaled_probability": {
+                "mean": 5.9070234508831e-07,
+                "chain_se": 5.907023450883101e-07
+              }
+            },
+            "leaf_2to4": {
+              "total": 2,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 2,
+                "3": 0
+              },
+              "positive_frames": 1,
+              "per_site": {
+                "mean": 3.178914388020833e-07,
+                "chain_se": 3.178914388020833e-07
+              },
+              "scaled_probability": {
+                "mean": 5.9070234508831e-07,
+                "chain_se": 5.907023450883101e-07
+              }
+            },
+            "leaf_5to16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.5241379310344828,
+              "chain_se": 0.05027241541393627
+            },
+            "crossed": {
+              "mean": 0.47586206896551725,
+              "chain_se": 0.05027241541393625
+            },
+            "same_leaf": {
+              "mean": 0.006896551724137931,
+              "chain_se": 0.007261645004063705
+            },
+            "leaf_2to4": {
+              "mean": 0.006896551724137931,
+              "chain_se": 0.007261645004063705
+            },
+            "leaf_5to16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        }
+      }
+    },
+    "256": {
+      "inner": {
+        "2": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 37.5966796875,
+          "distinct_site_share": {
+            "mean": 0.669304370880127,
+            "chain_se": 0.0007950986371568035
+          },
+          "events": {
+            "all": {
+              "total": 198498,
+              "by_chain": {
+                "0": 49152,
+                "1": 51436,
+                "2": 49726,
+                "3": 48184
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.03155040740966797,
+                "chain_se": 0.0004339395130539538
+              },
+              "scaled_probability": {
+                "mean": 0.0067134454791033535,
+                "chain_se": 9.23357097830591e-05
+              }
+            },
+            "parallel": {
+              "total": 181856,
+              "by_chain": {
+                "0": 44980,
+                "1": 47072,
+                "2": 45412,
+                "3": 44392
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.028905232747395832,
+                "chain_se": 0.0003657735756032751
+              },
+              "scaled_probability": {
+                "mean": 0.006150592656086305,
+                "chain_se": 7.783103798389642e-05
+              }
+            },
+            "crossed": {
+              "total": 16642,
+              "by_chain": {
+                "0": 4172,
+                "1": 4364,
+                "2": 4314,
+                "3": 3792
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0026451746622721353,
+                "chain_se": 8.226348276106923e-05
+              },
+              "scaled_probability": {
+                "mean": 0.000562852823017048,
+                "chain_se": 1.7504414420599986e-05
+              }
+            },
+            "same_leaf": {
+              "total": 154634,
+              "by_chain": {
+                "0": 38386,
+                "1": 39530,
+                "2": 38582,
+                "3": 38136
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.024578412373860676,
+                "chain_se": 0.00019359449425419422
+              },
+              "scaled_probability": {
+                "mean": 0.005229911274751725,
+                "chain_se": 4.119395560742761e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 93898,
+              "by_chain": {
+                "0": 23662,
+                "1": 23586,
+                "2": 23356,
+                "3": 23294
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.01492468516031901,
+                "chain_se": 5.63337953132697e-05
+              },
+              "scaled_probability": {
+                "mean": 0.003175745365680494,
+                "chain_se": 1.1986972420226849e-05
+              }
+            },
+            "leaf_5to16": {
+              "total": 60736,
+              "by_chain": {
+                "0": 14724,
+                "1": 15944,
+                "2": 15226,
+                "3": 14842
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.009653727213541666,
+                "chain_se": 0.00017488151603737114
+              },
+              "scaled_probability": {
+                "mean": 0.002054165909071231,
+                "chain_se": 3.721211925967286e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.9161603643361645,
+              "chain_se": 0.0017116290294925448
+            },
+            "crossed": {
+              "mean": 0.0838396356638354,
+              "chain_se": 0.0017116290294925908
+            },
+            "same_leaf": {
+              "mean": 0.7790204435309172,
+              "chain_se": 0.00481289379061234
+            },
+            "leaf_2to4": {
+              "mean": 0.47304254954709873,
+              "chain_se": 0.005849446832620093
+            },
+            "leaf_5to16": {
+              "mean": 0.30597789398381847,
+              "chain_se": 0.0022673671324192086
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "4": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 153.10546875,
+          "distinct_site_share": {
+            "mean": 0.669304370880127,
+            "chain_se": 0.0007950986371568035
+          },
+          "events": {
+            "all": {
+              "total": 27196,
+              "by_chain": {
+                "0": 6896,
+                "1": 7430,
+                "2": 6978,
+                "3": 5892
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0043226877848307295,
+                "chain_se": 0.0002062018771926533
+              },
+              "scaled_probability": {
+                "mean": 0.0018069375345494748,
+                "chain_se": 8.619496251880162e-05
+              }
+            },
+            "parallel": {
+              "total": 19570,
+              "by_chain": {
+                "0": 5086,
+                "1": 5262,
+                "2": 4960,
+                "3": 4262
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0031105677286783853,
+                "chain_se": 0.00013930018324528795
+              },
+              "scaled_probability": {
+                "mean": 0.0013002561976442574,
+                "chain_se": 5.822921807094781e-05
+              }
+            },
+            "crossed": {
+              "total": 7626,
+              "by_chain": {
+                "0": 1810,
+                "1": 2168,
+                "2": 2018,
+                "3": 1630
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0012121200561523438,
+                "chain_se": 7.490802210084349e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005066813369052175,
+                "chain_se": 3.131248970787654e-05
+              }
+            },
+            "same_leaf": {
+              "total": 10984,
+              "by_chain": {
+                "0": 3048,
+                "1": 2810,
+                "2": 2672,
+                "3": 2454
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0017458597819010417,
+                "chain_se": 7.916284068365045e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0007297912148658417,
+                "chain_se": 3.3091057067506786e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 3564,
+              "by_chain": {
+                "0": 946,
+                "1": 818,
+                "2": 952,
+                "3": 848
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0005664825439453125,
+                "chain_se": 2.1657095516324257e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00023679678530424798,
+                "chain_se": 9.052936674051731e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 7420,
+              "by_chain": {
+                "0": 2102,
+                "1": 1992,
+                "2": 1720,
+                "3": 1606
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0011793772379557292,
+                "chain_se": 7.341480077398755e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0004929944295615937,
+                "chain_se": 3.0688304525603087e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.7195911163406383,
+              "chain_se": 0.007019839096826509
+            },
+            "crossed": {
+              "mean": 0.2804088836593617,
+              "chain_se": 0.007019839096826577
+            },
+            "same_leaf": {
+              "mean": 0.4038829239594058,
+              "chain_se": 0.015620387185057172
+            },
+            "leaf_2to4": {
+              "mean": 0.13104868362994557,
+              "chain_se": 0.007864887412919453
+            },
+            "leaf_5to16": {
+              "mean": 0.2728342403294602,
+              "chain_se": 0.012365308160199574
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "6": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 327.4716796875,
+          "distinct_site_share": {
+            "mean": 0.669304370880127,
+            "chain_se": 0.0007950986371568035
+          },
+          "events": {
+            "all": {
+              "total": 8318,
+              "by_chain": {
+                "0": 2114,
+                "1": 2460,
+                "2": 2142,
+                "3": 1602
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0013221104939778645,
+                "chain_se": 0.00011282280213287248
+              },
+              "scaled_probability": {
+                "mean": 0.0008720627901983414,
+                "chain_se": 7.441781006515138e-05
+              }
+            },
+            "parallel": {
+              "total": 5352,
+              "by_chain": {
+                "0": 1440,
+                "1": 1550,
+                "2": 1338,
+                "3": 1024
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.000850677490234375,
+                "chain_se": 7.201112372140636e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005611060414933305,
+                "chain_se": 4.7498466855720307e-05
+              }
+            },
+            "crossed": {
+              "total": 2966,
+              "by_chain": {
+                "0": 674,
+                "1": 910,
+                "2": 804,
+                "3": 578
+              },
+              "positive_frames": 125,
+              "per_site": {
+                "mean": 0.00047143300374348957,
+                "chain_se": 4.628096144910077e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0003109567487050109,
+                "chain_se": 3.0526876957865245e-05
+              }
+            },
+            "same_leaf": {
+              "total": 2044,
+              "by_chain": {
+                "0": 650,
+                "1": 546,
+                "2": 496,
+                "3": 352
+              },
+              "positive_frames": 120,
+              "per_site": {
+                "mean": 0.0003248850504557292,
+                "chain_se": 3.9386052243593415e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00021429386188571888,
+                "chain_se": 2.597900158186081e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 614,
+              "by_chain": {
+                "0": 190,
+                "1": 142,
+                "2": 186,
+                "3": 96
+              },
+              "positive_frames": 99,
+              "per_site": {
+                "mean": 9.759267171223958e-05,
+                "chain_se": 1.4010083177418315e-05
+              },
+              "scaled_probability": {
+                "mean": 6.43720309187042e-05,
+                "chain_se": 9.241037176742064e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 1430,
+              "by_chain": {
+                "0": 460,
+                "1": 404,
+                "2": 310,
+                "3": 256
+              },
+              "positive_frames": 93,
+              "per_site": {
+                "mean": 0.0002272923787434896,
+                "chain_se": 2.9150835603057885e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00014992183096701467,
+                "chain_se": 1.922786268500899e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6434238999759557,
+              "chain_se": 0.013423277647753178
+            },
+            "crossed": {
+              "mean": 0.3565761000240442,
+              "chain_se": 0.013423277647753137
+            },
+            "same_leaf": {
+              "mean": 0.2457321471507574,
+              "chain_se": 0.021301233416296726
+            },
+            "leaf_2to4": {
+              "mean": 0.07381582111084395,
+              "chain_se": 0.008957564903401202
+            },
+            "leaf_5to16": {
+              "mean": 0.17191632603991344,
+              "chain_se": 0.016201979196400713
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "8": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 543.046875,
+          "distinct_site_share": {
+            "mean": 0.669304370880127,
+            "chain_se": 0.0007950986371568035
+          },
+          "events": {
+            "all": {
+              "total": 3518,
+              "by_chain": {
+                "0": 742,
+                "1": 1092,
+                "2": 980,
+                "3": 704
+              },
+              "positive_frames": 127,
+              "per_site": {
+                "mean": 0.0005591710408528646,
+                "chain_se": 5.94615631785504e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005272023210089675,
+                "chain_se": 5.606204869039672e-05
+              }
+            },
+            "parallel": {
+              "total": 2222,
+              "by_chain": {
+                "0": 480,
+                "1": 646,
+                "2": 652,
+                "3": 444
+              },
+              "positive_frames": 121,
+              "per_site": {
+                "mean": 0.00035317738850911457,
+                "chain_se": 3.464627803091539e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0003329856615355105,
+                "chain_se": 3.266549384310273e-05
+              }
+            },
+            "crossed": {
+              "total": 1296,
+              "by_chain": {
+                "0": 262,
+                "1": 446,
+                "2": 328,
+                "3": 260
+              },
+              "positive_frames": 109,
+              "per_site": {
+                "mean": 0.00020599365234375,
+                "chain_se": 2.7737432248173014e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00019421665947345706,
+                "chain_se": 2.6151638035049155e-05
+              }
+            },
+            "same_leaf": {
+              "total": 566,
+              "by_chain": {
+                "0": 148,
+                "1": 164,
+                "2": 166,
+                "3": 88
+              },
+              "positive_frames": 67,
+              "per_site": {
+                "mean": 8.996327718098958e-05,
+                "chain_se": 1.1623703828673193e-05
+              },
+              "scaled_probability": {
+                "mean": 8.481992998609313e-05,
+                "chain_se": 1.0959157734368091e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 192,
+              "by_chain": {
+                "0": 62,
+                "1": 58,
+                "2": 50,
+                "3": 22
+              },
+              "positive_frames": 44,
+              "per_site": {
+                "mean": 3.0517578125e-05,
+                "chain_se": 5.733807567371234e-06
+              },
+              "scaled_probability": {
+                "mean": 2.8772838440512156e-05,
+                "chain_se": 5.405996442745523e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 374,
+              "by_chain": {
+                "0": 86,
+                "1": 106,
+                "2": 116,
+                "3": 66
+              },
+              "positive_frames": 37,
+              "per_site": {
+                "mean": 5.9445699055989586e-05,
+                "chain_se": 7.0487842006948605e-06
+              },
+              "scaled_probability": {
+                "mean": 5.604709154558097e-05,
+                "chain_se": 6.645793718554718e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6316088686753838,
+              "chain_se": 0.019566293621670228
+            },
+            "crossed": {
+              "mean": 0.36839113132461626,
+              "chain_se": 0.01956629362167018
+            },
+            "same_leaf": {
+              "mean": 0.16088686753837408,
+              "chain_se": 0.012871183660196028
+            },
+            "leaf_2to4": {
+              "mean": 0.054576463899943146,
+              "chain_se": 0.008502041878970662
+            },
+            "leaf_5to16": {
+              "mean": 0.10631040363843093,
+              "chain_se": 0.006447231390230627
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "12": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 1034.26171875,
+          "distinct_site_share": {
+            "mean": 0.669304370880127,
+            "chain_se": 0.0007950986371568035
+          },
+          "events": {
+            "all": {
+              "total": 1284,
+              "by_chain": {
+                "0": 198,
+                "1": 560,
+                "2": 280,
+                "3": 246
+              },
+              "positive_frames": 97,
+              "per_site": {
+                "mean": 0.0002040863037109375,
+                "chain_se": 5.176719985925848e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00034097861925966213,
+                "chain_se": 8.649041121323881e-05
+              }
+            },
+            "parallel": {
+              "total": 734,
+              "by_chain": {
+                "0": 108,
+                "1": 282,
+                "2": 184,
+                "3": 160
+              },
+              "positive_frames": 79,
+              "per_site": {
+                "mean": 0.00011666615804036458,
+                "chain_se": 2.3182838453690083e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0001949207994833271,
+                "chain_se": 3.873288948216373e-05
+              }
+            },
+            "crossed": {
+              "total": 550,
+              "by_chain": {
+                "0": 90,
+                "1": 278,
+                "2": 96,
+                "3": 86
+              },
+              "positive_frames": 65,
+              "per_site": {
+                "mean": 8.742014567057292e-05,
+                "chain_se": 2.9804476907345894e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00014605781977633503,
+                "chain_se": 4.9796038238888654e-05
+              }
+            },
+            "same_leaf": {
+              "total": 120,
+              "by_chain": {
+                "0": 24,
+                "1": 46,
+                "2": 12,
+                "3": 38
+              },
+              "positive_frames": 20,
+              "per_site": {
+                "mean": 1.9073486328125e-05,
+                "chain_se": 4.7859996332110165e-06
+              },
+              "scaled_probability": {
+                "mean": 3.1867160678473095e-05,
+                "chain_se": 7.99624235941357e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 62,
+              "by_chain": {
+                "0": 24,
+                "1": 8,
+                "2": 12,
+                "3": 18
+              },
+              "positive_frames": 15,
+              "per_site": {
+                "mean": 9.854634602864584e-06,
+                "chain_se": 2.225240071614583e-06
+              },
+              "scaled_probability": {
+                "mean": 1.6464699683877765e-05,
+                "chain_se": 3.717835412488528e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 58,
+              "by_chain": {
+                "0": 0,
+                "1": 38,
+                "2": 0,
+                "3": 20
+              },
+              "positive_frames": 5,
+              "per_site": {
+                "mean": 9.218851725260416e-06,
+                "chain_se": 5.812576358329975e-06
+              },
+              "scaled_probability": {
+                "mean": 1.540246099459533e-05,
+                "chain_se": 9.711402602557358e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.5716510903426791,
+              "chain_se": 0.05237000635649236
+            },
+            "crossed": {
+              "mean": 0.42834890965732086,
+              "chain_se": 0.0523700063564924
+            },
+            "same_leaf": {
+              "mean": 0.09345794392523364,
+              "chain_se": 0.019512258074674944
+            },
+            "leaf_2to4": {
+              "mean": 0.048286604361370715,
+              "chain_se": 0.025791183487603557
+            },
+            "leaf_5to16": {
+              "mean": 0.045171339563862926,
+              "chain_se": 0.021226983030024748
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        },
+        "16": {
+          "sites_per_frame": 49152,
+          "available_pairs_per_site": 1513.6875,
+          "distinct_site_share": {
+            "mean": 0.669304370880127,
+            "chain_se": 0.0007950986371568035
+          },
+          "events": {
+            "all": {
+              "total": 716,
+              "by_chain": {
+                "0": 116,
+                "1": 404,
+                "2": 130,
+                "3": 66
+              },
+              "positive_frames": 61,
+              "per_site": {
+                "mean": 0.00011380513509114583,
+                "chain_se": 4.8476794133125485e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0003079538103692693,
+                "chain_se": 0.0001311769759407288
+              }
+            },
+            "parallel": {
+              "total": 350,
+              "by_chain": {
+                "0": 48,
+                "1": 174,
+                "2": 78,
+                "3": 50
+              },
+              "positive_frames": 45,
+              "per_site": {
+                "mean": 5.5631001790364586e-05,
+                "chain_se": 1.884160552055034e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0001505360804877713,
+                "chain_se": 5.098490686629453e-05
+              }
+            },
+            "crossed": {
+              "total": 366,
+              "by_chain": {
+                "0": 68,
+                "1": 230,
+                "2": 52,
+                "3": 16
+              },
+              "positive_frames": 35,
+              "per_site": {
+                "mean": 5.817413330078125e-05,
+                "chain_se": 3.015503733753542e-05
+              },
+              "scaled_probability": {
+                "mean": 0.000157417729881498,
+                "chain_se": 8.159876654497385e-05
+              }
+            },
+            "same_leaf": {
+              "total": 62,
+              "by_chain": {
+                "0": 10,
+                "1": 30,
+                "2": 4,
+                "3": 18
+              },
+              "positive_frames": 8,
+              "per_site": {
+                "mean": 9.854634602864584e-06,
+                "chain_se": 3.5730394363588475e-06
+              },
+              "scaled_probability": {
+                "mean": 2.666639140069092e-05,
+                "chain_se": 9.668554131104232e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 28,
+              "by_chain": {
+                "0": 10,
+                "1": 6,
+                "2": 4,
+                "3": 8
+              },
+              "positive_frames": 6,
+              "per_site": {
+                "mean": 4.450480143229167e-06,
+                "chain_se": 8.207921655882552e-07
+              },
+              "scaled_probability": {
+                "mean": 1.2042886439021704e-05,
+                "chain_se": 2.2210427913618198e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 34,
+              "by_chain": {
+                "0": 0,
+                "1": 24,
+                "2": 0,
+                "3": 10
+              },
+              "positive_frames": 2,
+              "per_site": {
+                "mean": 5.404154459635417e-06,
+                "chain_se": 3.610552689743216e-06
+              },
+              "scaled_probability": {
+                "mean": 1.4623504961669213e-05,
+                "chain_se": 9.77006404372647e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.4888268156424581,
+              "chain_se": 0.07179136571077605
+            },
+            "crossed": {
+              "mean": 0.5111731843575419,
+              "chain_se": 0.07179136571077605
+            },
+            "same_leaf": {
+              "mean": 0.08659217877094973,
+              "chain_se": 0.02360562361765447
+            },
+            "leaf_2to4": {
+              "mean": 0.03910614525139665,
+              "chain_se": 0.02845670828106542
+            },
+            "leaf_5to16": {
+              "mean": 0.04748603351955307,
+              "chain_se": 0.020034937322250066
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        }
+      },
+      "full": {
+        "2": {
+          "sites_per_frame": 196608,
+          "available_pairs_per_site": 39.39276123046875,
+          "distinct_site_share": {
+            "mean": 0.6720530986785889,
+            "chain_se": 0.0002203874776757423
+          },
+          "events": {
+            "all": {
+              "total": 817738,
+              "by_chain": {
+                "0": 203768,
+                "1": 207148,
+                "2": 205594,
+                "3": 201228
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.03249398867289225,
+                "chain_se": 0.00020227046040582604
+              },
+              "scaled_probability": {
+                "mean": 0.0065989765952754655,
+                "chain_se": 4.107769124838629e-05
+              }
+            },
+            "parallel": {
+              "total": 750108,
+              "by_chain": {
+                "0": 186956,
+                "1": 190278,
+                "2": 188242,
+                "3": 184632
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.02980661392211914,
+                "chain_se": 0.00018799036887030477
+              },
+              "scaled_probability": {
+                "mean": 0.00605321647756236,
+                "chain_se": 3.817764746582975e-05
+              }
+            },
+            "crossed": {
+              "total": 67630,
+              "by_chain": {
+                "0": 16812,
+                "1": 16870,
+                "2": 17352,
+                "3": 16596
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.002687374750773112,
+                "chain_se": 2.5345862389899213e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005457601177131058,
+                "chain_se": 5.1473136887485285e-06
+              }
+            },
+            "same_leaf": {
+              "total": 624154,
+              "by_chain": {
+                "0": 156064,
+                "1": 157638,
+                "2": 155830,
+                "3": 154622
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.02480165163675944,
+                "chain_se": 9.850569325760705e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0050367937381503155,
+                "chain_se": 2.0004831381338577e-05
+              }
+            },
+            "leaf_2to4": {
+              "total": 377668,
+              "by_chain": {
+                "0": 94600,
+                "1": 94890,
+                "2": 94280,
+                "3": 93898
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.01500717798868815,
+                "chain_se": 3.3884031412661375e-05
+              },
+              "scaled_probability": {
+                "mean": 0.003047702678345013,
+                "chain_se": 6.8812706404450285e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 246240,
+              "by_chain": {
+                "0": 61336,
+                "1": 62748,
+                "2": 61432,
+                "3": 60724
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.009784698486328125,
+                "chain_se": 6.769669672345165e-05
+              },
+              "scaled_probability": {
+                "mean": 0.001987105890665018,
+                "chain_se": 1.3748048039057491e-05
+              }
+            },
+            "leaf_over16": {
+              "total": 246,
+              "by_chain": {
+                "0": 128,
+                "1": 0,
+                "2": 118,
+                "3": 0
+              },
+              "positive_frames": 2,
+              "per_site": {
+                "mean": 9.775161743164062e-06,
+                "chain_se": 5.6530105217328574e-06
+              },
+              "scaled_probability": {
+                "mean": 1.985169140284253e-06,
+                "chain_se": 1.1480303172777798e-06
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.9172962489208035,
+              "chain_se": 0.0006234668286519794
+            },
+            "crossed": {
+              "mean": 0.08270375107919652,
+              "chain_se": 0.0006234668286520394
+            },
+            "same_leaf": {
+              "mean": 0.7632689198740917,
+              "chain_se": 0.0023464254188438074
+            },
+            "leaf_2to4": {
+              "mean": 0.46184474733961245,
+              "chain_se": 0.002105901750328122
+            },
+            "leaf_5to16": {
+              "mean": 0.30112334268433166,
+              "chain_se": 0.0008755755872549098
+            },
+            "leaf_over16": {
+              "mean": 0.0003008298501476023,
+              "chain_se": 0.00017379689817191855
+            }
+          }
+        },
+        "4": {
+          "sites_per_frame": 196608,
+          "available_pairs_per_site": 170.139404296875,
+          "distinct_site_share": {
+            "mean": 0.6720530986785889,
+            "chain_se": 0.0002203874776757423
+          },
+          "events": {
+            "all": {
+              "total": 111098,
+              "by_chain": {
+                "0": 27790,
+                "1": 29206,
+                "2": 28220,
+                "3": 25882
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0044146378835042315,
+                "chain_se": 0.00011078280045488218
+              },
+              "scaled_probability": {
+                "mean": 0.001660619570827193,
+                "chain_se": 4.1672293719454856e-05
+              }
+            },
+            "parallel": {
+              "total": 81812,
+              "by_chain": {
+                "0": 20718,
+                "1": 21266,
+                "2": 20650,
+                "3": 19178
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0032509167989095054,
+                "chain_se": 7.101791266962931e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0012228717738259403,
+                "chain_se": 2.671424899857695e-05
+              }
+            },
+            "crossed": {
+              "total": 29286,
+              "by_chain": {
+                "0": 7072,
+                "1": 7940,
+                "2": 7570,
+                "3": 6704
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0011637210845947266,
+                "chain_se": 4.323428264141839e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0004377477970012527,
+                "chain_se": 1.6263099665158488e-05
+              }
+            },
+            "same_leaf": {
+              "total": 44706,
+              "by_chain": {
+                "0": 11614,
+                "1": 11116,
+                "2": 11136,
+                "3": 10840
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0017764568328857422,
+                "chain_se": 2.5544436517059324e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0006682357786224818,
+                "chain_se": 9.608849542221085e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 14830,
+              "by_chain": {
+                "0": 3746,
+                "1": 3726,
+                "2": 3824,
+                "3": 3534
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0005892912546793619,
+                "chain_se": 9.78721523354318e-06
+              },
+              "scaled_probability": {
+                "mean": 0.00022166905106633128,
+                "chain_se": 3.6815796877588413e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 29596,
+              "by_chain": {
+                "0": 7696,
+                "1": 7390,
+                "2": 7204,
+                "3": 7306
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0011760393778483074,
+                "chain_se": 1.685649142256152e-05
+              },
+              "scaled_probability": {
+                "mean": 0.000442381472377555,
+                "chain_se": 6.340773646776866e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 280,
+              "by_chain": {
+                "0": 172,
+                "1": 0,
+                "2": 108,
+                "3": 0
+              },
+              "positive_frames": 2,
+              "per_site": {
+                "mean": 1.1126200358072916e-05,
+                "chain_se": 6.750984376778698e-06
+              },
+              "scaled_probability": {
+                "mean": 4.185255178595601e-06,
+                "chain_se": 2.53946463430619e-06
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.7363948945975625,
+              "chain_se": 0.004096379540944684
+            },
+            "crossed": {
+              "mean": 0.2636051054024375,
+              "chain_se": 0.0040963795409446994
+            },
+            "same_leaf": {
+              "mean": 0.4024014833750382,
+              "chain_se": 0.009451578615639583
+            },
+            "leaf_2to4": {
+              "mean": 0.1334857513186556,
+              "chain_se": 0.0021155802137412254
+            },
+            "leaf_5to16": {
+              "mean": 0.26639543466129,
+              "chain_se": 0.00738268529570728
+            },
+            "leaf_over16": {
+              "mean": 0.002520297395092621,
+              "chain_se": 0.0015222795347385124
+            }
+          }
+        },
+        "6": {
+          "sites_per_frame": 196608,
+          "available_pairs_per_site": 387.11151123046875,
+          "distinct_site_share": {
+            "mean": 0.6720530986785889,
+            "chain_se": 0.0002203874776757423
+          },
+          "events": {
+            "all": {
+              "total": 35900,
+              "by_chain": {
+                "0": 8692,
+                "1": 9972,
+                "2": 8974,
+                "3": 8262
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0014265378316243489,
+                "chain_se": 5.771991483715428e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0007959778066310494,
+                "chain_se": 3.220648635633755e-05
+              }
+            },
+            "parallel": {
+              "total": 24058,
+              "by_chain": {
+                "0": 5922,
+                "1": 6666,
+                "2": 5950,
+                "3": 5520
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0009559790293375651,
+                "chain_se": 3.7883887806468766e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0005334159908615539,
+                "chain_se": 2.1138404642597973e-05
+              }
+            },
+            "crossed": {
+              "total": 11842,
+              "by_chain": {
+                "0": 2770,
+                "1": 3306,
+                "2": 3024,
+                "3": 2742
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.00047055880228678387,
+                "chain_se": 2.0897735648551244e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0002625618157694955,
+                "chain_se": 1.1660492569025407e-05
+              }
+            },
+            "same_leaf": {
+              "total": 8768,
+              "by_chain": {
+                "0": 2196,
+                "1": 2264,
+                "2": 2164,
+                "3": 2144
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0003484090169270833,
+                "chain_se": 4.177178985686221e-06
+              },
+              "scaled_probability": {
+                "mean": 0.00019440483032147747,
+                "chain_se": 2.330777139745264e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 2648,
+              "by_chain": {
+                "0": 630,
+                "1": 682,
+                "2": 746,
+                "3": 590
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.00010522206624348958,
+                "chain_se": 5.36348585969872e-06
+              },
+              "scaled_probability": {
+                "mean": 5.8711677770446206e-05,
+                "chain_se": 2.9927111751662647e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 5982,
+              "by_chain": {
+                "0": 1442,
+                "1": 1582,
+                "2": 1404,
+                "3": 1554
+              },
+              "positive_frames": 127,
+              "per_site": {
+                "mean": 0.0002377033233642578,
+                "chain_se": 6.82711492169664e-06
+              },
+              "scaled_probability": {
+                "mean": 0.00013263340499350802,
+                "chain_se": 3.809385100430491e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 138,
+              "by_chain": {
+                "0": 124,
+                "1": 0,
+                "2": 14,
+                "3": 0
+              },
+              "positive_frames": 2,
+              "per_site": {
+                "mean": 5.4836273193359375e-06,
+                "chain_se": 4.770799301399029e-06
+              },
+              "scaled_probability": {
+                "mean": 3.059747557523254e-06,
+                "chain_se": 2.6620046658562973e-06
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6701392757660167,
+              "chain_se": 0.003789236991438987
+            },
+            "crossed": {
+              "mean": 0.32986072423398327,
+              "chain_se": 0.003789236991439
+            },
+            "same_leaf": {
+              "mean": 0.24423398328690807,
+              "chain_se": 0.007390573021263258
+            },
+            "leaf_2to4": {
+              "mean": 0.07376044568245126,
+              "chain_se": 0.0033173312554345574
+            },
+            "leaf_5to16": {
+              "mean": 0.16662952646239554,
+              "chain_se": 0.006826180474555727
+            },
+            "leaf_over16": {
+              "mean": 0.003844011142061281,
+              "chain_se": 0.003373057532228855
+            }
+          }
+        },
+        "8": {
+          "sites_per_frame": 196608,
+          "available_pairs_per_site": 685.2685546875,
+          "distinct_site_share": {
+            "mean": 0.6720530986785889,
+            "chain_se": 0.0002203874776757423
+          },
+          "events": {
+            "all": {
+              "total": 16078,
+              "by_chain": {
+                "0": 3500,
+                "1": 4630,
+                "2": 4098,
+                "3": 3850
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0006388823191324869,
+                "chain_se": 3.776655876226463e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0004773424158430892,
+                "chain_se": 2.8217372523531893e-05
+              }
+            },
+            "parallel": {
+              "total": 10474,
+              "by_chain": {
+                "0": 2344,
+                "1": 2984,
+                "2": 2762,
+                "3": 2384
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.0004161993662516276,
+                "chain_se": 2.4474673277079043e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00031096432787290184,
+                "chain_se": 1.8286309261015086e-05
+              }
+            },
+            "crossed": {
+              "total": 5604,
+              "by_chain": {
+                "0": 1156,
+                "1": 1646,
+                "2": 1336,
+                "3": 1466
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.00022268295288085938,
+                "chain_se": 1.6447874256001994e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00016637808797018733,
+                "chain_se": 1.2289067638472555e-05
+              }
+            },
+            "same_leaf": {
+              "total": 2604,
+              "by_chain": {
+                "0": 552,
+                "1": 658,
+                "2": 740,
+                "3": 654
+              },
+              "positive_frames": 120,
+              "per_site": {
+                "mean": 0.00010347366333007812,
+                "chain_se": 6.118205944208391e-06
+              },
+              "scaled_probability": {
+                "mean": 7.731058905681082e-05,
+                "chain_se": 4.571231850647529e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 788,
+              "by_chain": {
+                "0": 188,
+                "1": 190,
+                "2": 236,
+                "3": 174
+              },
+              "positive_frames": 110,
+              "per_site": {
+                "mean": 3.131230672200521e-05,
+                "chain_se": 2.1423304472134627e-06
+              },
+              "scaled_probability": {
+                "mean": 2.3395063047913565e-05,
+                "chain_se": 1.600647193673574e-06
+              }
+            },
+            "leaf_5to16": {
+              "total": 1752,
+              "by_chain": {
+                "0": 300,
+                "1": 468,
+                "2": 504,
+                "3": 480
+              },
+              "positive_frames": 99,
+              "per_site": {
+                "mean": 6.961822509765625e-05,
+                "chain_se": 7.407620873598131e-06
+              },
+              "scaled_probability": {
+                "mean": 5.2015419365411886e-05,
+                "chain_se": 5.534621224538469e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 64,
+              "by_chain": {
+                "0": 64,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 1,
+              "per_site": {
+                "mean": 2.5431315104166665e-06,
+                "chain_se": 2.5431315104166665e-06
+              },
+              "scaled_probability": {
+                "mean": 1.9001066434853656e-06,
+                "chain_se": 1.9001066434853656e-06
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6514491852220425,
+              "chain_se": 0.012128805743835146
+            },
+            "crossed": {
+              "mean": 0.34855081477795746,
+              "chain_se": 0.01212880574383518
+            },
+            "same_leaf": {
+              "mean": 0.1619604428411494,
+              "chain_se": 0.009186658529246336
+            },
+            "leaf_2to4": {
+              "mean": 0.04901107102873492,
+              "chain_se": 0.004076718411081018
+            },
+            "leaf_5to16": {
+              "mean": 0.10896877721109591,
+              "chain_se": 0.008638537068440172
+            },
+            "leaf_over16": {
+              "mean": 0.003980594601318572,
+              "chain_se": 0.004047853200686728
+            }
+          }
+        },
+        "12": {
+          "sites_per_frame": 196608,
+          "available_pairs_per_site": 1505.414794921875,
+          "distinct_site_share": {
+            "mean": 0.6720530986785889,
+            "chain_se": 0.0002203874776757423
+          },
+          "events": {
+            "all": {
+              "total": 5456,
+              "by_chain": {
+                "0": 1050,
+                "1": 1894,
+                "2": 1292,
+                "3": 1220
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.00021680196126302084,
+                "chain_se": 2.9215185993331255e-05
+              },
+              "scaled_probability": {
+                "mean": 0.0002488575177593774,
+                "chain_se": 3.353483808367668e-05
+              }
+            },
+            "parallel": {
+              "total": 3362,
+              "by_chain": {
+                "0": 682,
+                "1": 1120,
+                "2": 850,
+                "3": 710
+              },
+              "positive_frames": 128,
+              "per_site": {
+                "mean": 0.00013359387715657553,
+                "chain_se": 1.591859432695152e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00015334658627328204,
+                "chain_se": 1.82722603031145e-05
+              }
+            },
+            "crossed": {
+              "total": 2094,
+              "by_chain": {
+                "0": 368,
+                "1": 774,
+                "2": 442,
+                "3": 510
+              },
+              "positive_frames": 121,
+              "per_site": {
+                "mean": 8.320808410644531e-05,
+                "chain_se": 1.4049324137289726e-05
+              },
+              "scaled_probability": {
+                "mean": 9.551093148609535e-05,
+                "chain_se": 1.6126606561281028e-05
+              }
+            },
+            "same_leaf": {
+              "total": 466,
+              "by_chain": {
+                "0": 90,
+                "1": 120,
+                "2": 148,
+                "3": 108
+              },
+              "positive_frames": 55,
+              "per_site": {
+                "mean": 1.8517176310221355e-05,
+                "chain_se": 1.9352906007585393e-06
+              },
+              "scaled_probability": {
+                "mean": 2.1255059251442425e-05,
+                "chain_se": 2.221435692934256e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 176,
+              "by_chain": {
+                "0": 44,
+                "1": 34,
+                "2": 50,
+                "3": 48
+              },
+              "positive_frames": 39,
+              "per_site": {
+                "mean": 6.993611653645833e-06,
+                "chain_se": 5.656919612901114e-07
+              },
+              "scaled_probability": {
+                "mean": 8.027661863205723e-06,
+                "chain_se": 6.493331355628414e-07
+              }
+            },
+            "leaf_5to16": {
+              "total": 276,
+              "by_chain": {
+                "0": 32,
+                "1": 86,
+                "2": 98,
+                "3": 60
+              },
+              "positive_frames": 28,
+              "per_site": {
+                "mean": 1.0967254638671875e-05,
+                "chain_se": 2.3306017396633113e-06
+              },
+              "scaled_probability": {
+                "mean": 1.2588833376390792e-05,
+                "chain_se": 2.6751961118777254e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 14,
+              "by_chain": {
+                "0": 14,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 1,
+              "per_site": {
+                "mean": 5.563100179036459e-07,
+                "chain_se": 5.563100179036459e-07
+              },
+              "scaled_probability": {
+                "mean": 6.385640118459098e-07,
+                "chain_se": 6.385640118459098e-07
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.6162023460410557,
+              "chain_se": 0.01938740051680542
+            },
+            "crossed": {
+              "mean": 0.3837976539589443,
+              "chain_se": 0.019387400516805382
+            },
+            "same_leaf": {
+              "mean": 0.08541055718475073,
+              "chain_se": 0.012825443505389703
+            },
+            "leaf_2to4": {
+              "mean": 0.03225806451612903,
+              "chain_se": 0.007292725695837349
+            },
+            "leaf_5to16": {
+              "mean": 0.050586510263929615,
+              "chain_se": 0.008314186695142785
+            },
+            "leaf_over16": {
+              "mean": 0.002565982404692082,
+              "chain_se": 0.00268300945947806
+            }
+          }
+        },
+        "16": {
+          "sites_per_frame": 196608,
+          "available_pairs_per_site": 2592.01171875,
+          "distinct_site_share": {
+            "mean": 0.6720530986785889,
+            "chain_se": 0.0002203874776757423
+          },
+          "events": {
+            "all": {
+              "total": 2596,
+              "by_chain": {
+                "0": 522,
+                "1": 1046,
+                "2": 568,
+                "3": 460
+              },
+              "positive_frames": 114,
+              "per_site": {
+                "mean": 0.00010315577189127605,
+                "chain_se": 2.1325793235484988e-05
+              },
+              "scaled_probability": {
+                "mean": 0.00016301085315711082,
+                "chain_se": 3.3699866578794383e-05
+              }
+            },
+            "parallel": {
+              "total": 1534,
+              "by_chain": {
+                "0": 318,
+                "1": 606,
+                "2": 322,
+                "3": 288
+              },
+              "positive_frames": 100,
+              "per_site": {
+                "mean": 6.095568339029948e-05,
+                "chain_se": 1.1849987020772754e-05
+              },
+              "scaled_probability": {
+                "mean": 9.632459504738366e-05,
+                "chain_se": 1.8725820753809125e-05
+              }
+            },
+            "crossed": {
+              "total": 1062,
+              "by_chain": {
+                "0": 204,
+                "1": 440,
+                "2": 246,
+                "3": 172
+              },
+              "positive_frames": 90,
+              "per_site": {
+                "mean": 4.220008850097656e-05,
+                "chain_se": 9.553836585780082e-06
+              },
+              "scaled_probability": {
+                "mean": 6.668625810972715e-05,
+                "chain_se": 1.5097352520546052e-05
+              }
+            },
+            "same_leaf": {
+              "total": 154,
+              "by_chain": {
+                "0": 22,
+                "1": 64,
+                "2": 34,
+                "3": 34
+              },
+              "positive_frames": 19,
+              "per_site": {
+                "mean": 6.1194101969401044e-06,
+                "chain_se": 1.4238733345007035e-06
+              },
+              "scaled_probability": {
+                "mean": 9.67013535677776e-06,
+                "chain_se": 2.2500612693709037e-06
+              }
+            },
+            "leaf_2to4": {
+              "total": 60,
+              "by_chain": {
+                "0": 14,
+                "1": 20,
+                "2": 12,
+                "3": 14
+              },
+              "positive_frames": 12,
+              "per_site": {
+                "mean": 2.384185791015625e-06,
+                "chain_se": 2.753020616481902e-07
+              },
+              "scaled_probability": {
+                "mean": 3.767585203939387e-06,
+                "chain_se": 4.350432663378512e-07
+              }
+            },
+            "leaf_5to16": {
+              "total": 94,
+              "by_chain": {
+                "0": 8,
+                "1": 44,
+                "2": 22,
+                "3": 20
+              },
+              "positive_frames": 8,
+              "per_site": {
+                "mean": 3.735224405924479e-06,
+                "chain_se": 1.1920928955078125e-06
+              },
+              "scaled_probability": {
+                "mean": 5.902550152838373e-06,
+                "chain_se": 1.883792601969693e-06
+              }
+            },
+            "leaf_over16": {
+              "total": 0,
+              "by_chain": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0
+              },
+              "positive_frames": 0,
+              "per_site": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              },
+              "scaled_probability": {
+                "mean": 0.0,
+                "chain_se": 0.0
+              }
+            }
+          },
+          "shares": {
+            "parallel": {
+              "mean": 0.5909090909090909,
+              "chain_se": 0.01172369466068444
+            },
+            "crossed": {
+              "mean": 0.4090909090909091,
+              "chain_se": 0.01172369466068444
+            },
+            "same_leaf": {
+              "mean": 0.059322033898305086,
+              "chain_se": 0.004755578612760916
+            },
+            "leaf_2to4": {
+              "mean": 0.023112480739599383,
+              "chain_se": 0.0028443591222183547
+            },
+            "leaf_5to16": {
+              "mean": 0.0362095531587057,
+              "chain_se": 0.005870974121643206
+            },
+            "leaf_over16": {
+              "mean": 0.0,
+              "chain_se": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "square_root_contrasts": {
+    "16_4_to_32_6": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.002010345458984375,
+            "chain_se": 0.00041566717597735063
+          },
+          "parallel": {
+            "mean": -0.0019073486328125,
+            "chain_se": 0.0003946964137123235
+          },
+          "crossed": {
+            "mean": -0.000102996826171875,
+            "chain_se": 6.645882749282428e-05
+          },
+          "same_leaf": {
+            "mean": -0.00116729736328125,
+            "chain_se": 0.0002903071226904732
+          },
+          "leaf_2to4": {
+            "mean": -0.00032170613606770837,
+            "chain_se": 2.268714682866864e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0008455912272135417,
+            "chain_se": 0.00029746577084618095
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0012162567546417855,
+            "chain_se": 0.00028790407464341006
+          },
+          "parallel": {
+            "mean": -0.001203179998864357,
+            "chain_se": 0.0002733362386875865
+          },
+          "crossed": {
+            "mean": -1.3076755777428103e-05,
+            "chain_se": 4.9329275034999896e-05
+          },
+          "same_leaf": {
+            "mean": -0.000758083430554889,
+            "chain_se": 0.00020150581333334194
+          },
+          "leaf_2to4": {
+            "mean": -0.00020973767858235707,
+            "chain_se": 1.6161277325629068e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.000548345751972532,
+            "chain_se": 0.00020698143869102436
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.0023660659790039062,
+            "chain_se": 0.0002291938485872925
+          },
+          "parallel": {
+            "mean": -0.0020526250203450522,
+            "chain_se": 0.00022218004012140716
+          },
+          "crossed": {
+            "mean": -0.0003134409586588542,
+            "chain_se": 4.226721039048668e-05
+          },
+          "same_leaf": {
+            "mean": -0.0009409586588541667,
+            "chain_se": 0.00013069217742180057
+          },
+          "leaf_2to4": {
+            "mean": -0.0003045399983723958,
+            "chain_se": 4.352985181081498e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0006364186604817709,
+            "chain_se": 0.0001306751652790591
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0007837523606958479,
+            "chain_se": 9.813240164444809e-05
+          },
+          "parallel": {
+            "mean": -0.0007152365333905855,
+            "chain_se": 9.555130016776206e-05
+          },
+          "crossed": {
+            "mean": -6.851582730526258e-05,
+            "chain_se": 1.961640480709796e-05
+          },
+          "same_leaf": {
+            "mean": -0.0003496323479382441,
+            "chain_se": 5.6350513076794315e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0001152350713834693,
+            "chain_se": 1.827934201192833e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.00023439727655477475,
+            "chain_se": 5.6256879071245834e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      }
+    },
+    "32_6_to_64_8": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.0004669825236002604,
+            "chain_se": 9.593143404197988e-05
+          },
+          "parallel": {
+            "mean": -0.00031312306722005207,
+            "chain_se": 7.883429949664074e-05
+          },
+          "crossed": {
+            "mean": -0.00015385945638020832,
+            "chain_se": 4.6838402626820225e-05
+          },
+          "same_leaf": {
+            "mean": -0.00018215179443359375,
+            "chain_se": 6.00321240110722e-05
+          },
+          "leaf_2to4": {
+            "mean": -3.941853841145833e-05,
+            "chain_se": 1.0382290915523857e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0001427332560221354,
+            "chain_se": 6.740972722819928e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.00034197016646863004,
+            "chain_se": 8.490475688428275e-05
+          },
+          "parallel": {
+            "mean": -0.00023138408250198778,
+            "chain_se": 6.829815642916665e-05
+          },
+          "crossed": {
+            "mean": -0.00011058608396664221,
+            "chain_se": 4.1302353066103e-05
+          },
+          "same_leaf": {
+            "mean": -0.00014566695021242716,
+            "chain_se": 5.107572071078387e-05
+          },
+          "leaf_2to4": {
+            "mean": -3.0464443853500068e-05,
+            "chain_se": 9.10891409707978e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0001152025063589271,
+            "chain_se": 5.71719425128689e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.0005617936452229818,
+            "chain_se": 6.361475203490952e-05
+          },
+          "parallel": {
+            "mean": -0.00041890144348144526,
+            "chain_se": 5.940451402290758e-05
+          },
+          "crossed": {
+            "mean": -0.00014289220174153644,
+            "chain_se": 2.6313558657241216e-05
+          },
+          "same_leaf": {
+            "mean": -0.00015211105346679688,
+            "chain_se": 3.3849716698022084e-05
+          },
+          "leaf_2to4": {
+            "mean": -3.925959269205729e-05,
+            "chain_se": 4.715984940311354e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.00011539459228515625,
+            "chain_se": 3.326436835666819e-05
+          },
+          "leaf_over16": {
+            "mean": 2.5431315104166665e-06,
+            "chain_se": 2.5431315104166665e-06
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0002298479457470687,
+            "chain_se": 4.129545754621767e-05
+          },
+          "parallel": {
+            "mean": -0.00018090463688678698,
+            "chain_se": 3.6753312046838766e-05
+          },
+          "crossed": {
+            "mean": -4.894330886028172e-05,
+            "chain_se": 1.724452965644179e-05
+          },
+          "same_leaf": {
+            "mean": -7.322715272727363e-05,
+            "chain_se": 2.013466741066678e-05
+          },
+          "leaf_2to4": {
+            "mean": -1.8171328340229157e-05,
+            "chain_se": 2.947103057565483e-06
+          },
+          "leaf_5to16": {
+            "mean": -5.695593103052984e-05,
+            "chain_se": 1.9886222910888867e-05
+          },
+          "leaf_over16": {
+            "mean": 1.9001066434853656e-06,
+            "chain_se": 1.9001066434853656e-06
+          }
+        }
+      }
+    },
+    "16_4_to_64_8": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.0024773279825846353,
+            "chain_se": 0.0004130952869967273
+          },
+          "parallel": {
+            "mean": -0.002220471700032552,
+            "chain_se": 0.0003898347616401524
+          },
+          "crossed": {
+            "mean": -0.0002568562825520833,
+            "chain_se": 6.133245540929235e-05
+          },
+          "same_leaf": {
+            "mean": -0.0013494491577148438,
+            "chain_se": 0.00028450762828601656
+          },
+          "leaf_2to4": {
+            "mean": -0.0003611246744791667,
+            "chain_se": 2.174092373866132e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0009883244832356772,
+            "chain_se": 0.0002898985757425317
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0015582269211104154,
+            "chain_se": 0.00028629677794454457
+          },
+          "parallel": {
+            "mean": -0.001434564081366345,
+            "chain_se": 0.0002686673225092362
+          },
+          "crossed": {
+            "mean": -0.0001236628397440703,
+            "chain_se": 4.5774549156863306e-05
+          },
+          "same_leaf": {
+            "mean": -0.0009037503807673163,
+            "chain_se": 0.00019554045575660077
+          },
+          "leaf_2to4": {
+            "mean": -0.00024020212243585715,
+            "chain_se": 1.5383893000338638e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0006635482583314591,
+            "chain_se": 0.00019915074215330118
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.002927859624226888,
+            "chain_se": 0.00022657362925830298
+          },
+          "parallel": {
+            "mean": -0.0024715264638264975,
+            "chain_se": 0.00021687114424489898
+          },
+          "crossed": {
+            "mean": -0.0004563331604003906,
+            "chain_se": 4.043734462187269e-05
+          },
+          "same_leaf": {
+            "mean": -0.0010930697123209636,
+            "chain_se": 0.00012652867977919685
+          },
+          "leaf_2to4": {
+            "mean": -0.0003437995910644531,
+            "chain_se": 4.337956482267179e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0007518132527669271,
+            "chain_se": 0.00012680388918544745
+          },
+          "leaf_over16": {
+            "mean": 2.5431315104166665e-06,
+            "chain_se": 2.5431315104166665e-06
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0010136003064429165,
+            "chain_se": 9.755559267832547e-05
+          },
+          "parallel": {
+            "mean": -0.0008961411702773724,
+            "chain_se": 9.191312871465336e-05
+          },
+          "crossed": {
+            "mean": -0.0001174591361655443,
+            "chain_se": 1.973504247094347e-05
+          },
+          "same_leaf": {
+            "mean": -0.00042285950066551766,
+            "chain_se": 5.302610501955187e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.00013340639972369845,
+            "chain_se": 1.8181668538238353e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0002913532075853046,
+            "chain_se": 5.320374653512138e-05
+          },
+          "leaf_over16": {
+            "mean": 1.9001066434853656e-06,
+            "chain_se": 1.9001066434853656e-06
+          }
+        }
+      }
+    }
+  },
+  "fixed_parent_contrasts": {
+    "64_2_to_64_4": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.02722771962483724,
+            "chain_se": 0.00026011077261387823
+          },
+          "parallel": {
+            "mean": -0.025794665018717446,
+            "chain_se": 0.00027235530288929584
+          },
+          "crossed": {
+            "mean": -0.0014330546061197915,
+            "chain_se": 2.9167586136603412e-05
+          },
+          "same_leaf": {
+            "mean": -0.022832552591959633,
+            "chain_se": 0.0001867408606070954
+          },
+          "leaf_2to4": {
+            "mean": -0.014358202616373697,
+            "chain_se": 5.882366122895215e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.008474349975585938,
+            "chain_se": 0.00017679985183905331
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.004906507944553879,
+            "chain_se": 3.797973231493447e-05
+          },
+          "parallel": {
+            "mean": -0.004850336458442048,
+            "chain_se": 4.9193222214878065e-05
+          },
+          "crossed": {
+            "mean": -5.617148611183052e-05,
+            "chain_se": 1.6171638742215297e-05
+          },
+          "same_leaf": {
+            "mean": -0.004500120059885883,
+            "chain_se": 4.4751507833038194e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.002938948580376246,
+            "chain_se": 1.44716242530436e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0015611714795096374,
+            "chain_se": 4.367061059569501e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.02807935078938802,
+            "chain_se": 9.564342123451644e-05
+          },
+          "parallel": {
+            "mean": -0.026555697123209637,
+            "chain_se": 0.0001243732396066291
+          },
+          "crossed": {
+            "mean": -0.0015236536661783853,
+            "chain_se": 3.512736359148956e-05
+          },
+          "same_leaf": {
+            "mean": -0.0230251948038737,
+            "chain_se": 9.313333069218096e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.014417886734008789,
+            "chain_se": 2.941866575238029e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.008608659108479818,
+            "chain_se": 6.899031580980493e-05
+          },
+          "leaf_over16": {
+            "mean": 1.3510386149088536e-06,
+            "chain_se": 1.917805968150909e-06
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.004938357024448272,
+            "chain_se": 7.730561544350098e-06
+          },
+          "parallel": {
+            "mean": -0.004830344703736419,
+            "chain_se": 1.6366340404579174e-05
+          },
+          "crossed": {
+            "mean": -0.00010801232071185312,
+            "chain_se": 1.3906049919725404e-05
+          },
+          "same_leaf": {
+            "mean": -0.004368557959527833,
+            "chain_se": 1.9079469590285658e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.002826033627278682,
+            "chain_se": 5.656377289457114e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0015447244182874632,
+            "chain_se": 1.4866600253959455e-05
+          },
+          "leaf_over16": {
+            "mean": 2.2000860383113476e-06,
+            "chain_se": 1.457725590497522e-06
+          }
+        }
+      }
+    },
+    "64_4_to_64_6": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.003000577290852865,
+            "chain_se": 9.442660054921643e-05
+          },
+          "parallel": {
+            "mean": -0.0022598902384440103,
+            "chain_se": 6.815714028445973e-05
+          },
+          "crossed": {
+            "mean": -0.0007406870524088542,
+            "chain_se": 2.882137796184064e-05
+          },
+          "same_leaf": {
+            "mean": -0.0014209747314453125,
+            "chain_se": 4.045264841035976e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.00046888987223307293,
+            "chain_se": 1.3167256287817965e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0009520848592122396,
+            "chain_se": 4.438467313193954e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0009348747443511334,
+            "chain_se": 1.3890434864554482e-05
+          },
+          "parallel": {
+            "mean": -0.0007391501561509269,
+            "chain_se": 1.2147747486399774e-05
+          },
+          "crossed": {
+            "mean": -0.00019572458820020663,
+            "chain_se": 1.9222692841972094e-06
+          },
+          "same_leaf": {
+            "mean": -0.0005154973529801228,
+            "chain_se": 8.095182012333734e-06
+          },
+          "leaf_2to4": {
+            "mean": -0.0001724247543855438,
+            "chain_se": 5.631663970224404e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.00034307259859457905,
+            "chain_se": 1.1588446938132203e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.002988100051879883,
+            "chain_se": 6.271939479581794e-05
+          },
+          "parallel": {
+            "mean": -0.0022949377695719404,
+            "chain_se": 4.183854215258015e-05
+          },
+          "crossed": {
+            "mean": -0.0006931622823079426,
+            "chain_se": 2.3905175514242828e-05
+          },
+          "same_leaf": {
+            "mean": -0.001428047815958659,
+            "chain_se": 2.46608010113404e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0004840691884358724,
+            "chain_se": 5.863603598773491e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0009383360544840496,
+            "chain_se": 1.867386734431185e-05
+          },
+          "leaf_over16": {
+            "mean": -5.642573038736979e-06,
+            "chain_se": 3.5833359774257328e-06
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0008646417641961435,
+            "chain_se": 1.8007501551404306e-05
+          },
+          "parallel": {
+            "mean": -0.0006894557829643864,
+            "chain_se": 1.2963971838321248e-05
+          },
+          "crossed": {
+            "mean": -0.0001751859812317572,
+            "chain_se": 6.033956033357432e-06
+          },
+          "same_leaf": {
+            "mean": -0.0004738309483010043,
+            "chain_se": 9.208081832232179e-06
+          },
+          "leaf_2to4": {
+            "mean": -0.00016295737329588507,
+            "chain_se": 1.8930227874978304e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.00030974806738404695,
+            "chain_se": 7.647678551223925e-06
+          },
+          "leaf_over16": {
+            "mean": -1.1255076210723469e-06,
+            "chain_se": 1.3737043311151596e-06
+          }
+        }
+      }
+    },
+    "64_6_to_64_8": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.0007629394531249999,
+            "chain_se": 7.119065035625247e-05
+          },
+          "parallel": {
+            "mean": -0.0004975001017252605,
+            "chain_se": 5.703974077915678e-05
+          },
+          "crossed": {
+            "mean": -0.00026543935139973957,
+            "chain_se": 2.286094056748073e-05
+          },
+          "same_leaf": {
+            "mean": -0.00023492177327473962,
+            "chain_se": 3.2001948677936345e-05
+          },
+          "leaf_2to4": {
+            "mean": -6.707509358723958e-05,
+            "chain_se": 9.86829788097281e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0001678466796875,
+            "chain_se": 2.8214245674375105e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0003448604691893739,
+            "chain_se": 4.144820848982785e-05
+          },
+          "parallel": {
+            "mean": -0.00022812037995781999,
+            "chain_se": 3.70825203495783e-05
+          },
+          "crossed": {
+            "mean": -0.00011674008923155384,
+            "chain_se": 1.1415411269461536e-05
+          },
+          "same_leaf": {
+            "mean": -0.00012947393189962576,
+            "chain_se": 1.9574673102712317e-05
+          },
+          "leaf_2to4": {
+            "mean": -3.5599192478192045e-05,
+            "chain_se": 5.7159220629651e-06
+          },
+          "leaf_5to16": {
+            "mean": -9.38747394214337e-05,
+            "chain_se": 1.8696683036076004e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.0007876555124918619,
+            "chain_se": 3.267185227250289e-05
+          },
+          "parallel": {
+            "mean": -0.0005397796630859375,
+            "chain_se": 2.1802424673236998e-05
+          },
+          "crossed": {
+            "mean": -0.0002478758494059245,
+            "chain_se": 1.5214780972170296e-05
+          },
+          "same_leaf": {
+            "mean": -0.0002449353535970052,
+            "chain_se": 8.0947961533225e-06
+          },
+          "leaf_2to4": {
+            "mean": -7.390975952148438e-05,
+            "chain_se": 3.4592762720119474e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.00016808509826660156,
+            "chain_se": 8.634303474621129e-06
+          },
+          "leaf_over16": {
+            "mean": -2.940495808919271e-06,
+            "chain_se": 2.260440612368249e-06
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0003186353907879602,
+            "chain_se": 1.7174008659775705e-05
+          },
+          "parallel": {
+            "mean": -0.00022245166298865207,
+            "chain_se": 1.1460501201695474e-05
+          },
+          "crossed": {
+            "mean": -9.618372779930816e-05,
+            "chain_se": 9.415249624156959e-06
+          },
+          "same_leaf": {
+            "mean": -0.00011709424126466665,
+            "chain_se": 5.546738212403777e-06
+          },
+          "leaf_2to4": {
+            "mean": -3.531661472253264e-05,
+            "chain_se": 1.612767222550383e-06
+          },
+          "leaf_5to16": {
+            "mean": -8.061798562809614e-05,
+            "chain_se": 5.823742971160113e-06
+          },
+          "leaf_over16": {
+            "mean": -1.1596409140378883e-06,
+            "chain_se": 8.01129737997045e-07
+          }
+        }
+      }
+    },
+    "64_8_to_64_12": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.0003550847371419271,
+            "chain_se": 3.2332856851885975e-05
+          },
+          "parallel": {
+            "mean": -0.00023651123046875,
+            "chain_se": 2.3946883971872156e-05
+          },
+          "crossed": {
+            "mean": -0.00011857350667317708,
+            "chain_se": 9.675256291422075e-06
+          },
+          "same_leaf": {
+            "mean": -7.088979085286458e-05,
+            "chain_se": 1.396191358947611e-05
+          },
+          "leaf_2to4": {
+            "mean": -2.0662943522135414e-05,
+            "chain_se": 6.301952235412282e-06
+          },
+          "leaf_5to16": {
+            "mean": -5.022684733072917e-05,
+            "chain_se": 9.408727383263107e-06
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.00018622370174930538,
+            "chain_se": 4.979357848073622e-05
+          },
+          "parallel": {
+            "mean": -0.0001380648620521834,
+            "chain_se": 2.7076475270383653e-05
+          },
+          "crossed": {
+            "mean": -4.8158839697122024e-05,
+            "chain_se": 2.6453469559378605e-05
+          },
+          "same_leaf": {
+            "mean": -5.295276930762003e-05,
+            "chain_se": 1.556273790926727e-05
+          },
+          "leaf_2to4": {
+            "mean": -1.2308138756634392e-05,
+            "chain_se": 6.783698177395291e-06
+          },
+          "leaf_5to16": {
+            "mean": -4.064463055098564e-05,
+            "chain_se": 1.2101123554076919e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.0004220803578694661,
+            "chain_se": 1.2312822938928177e-05
+          },
+          "parallel": {
+            "mean": -0.0002826054890950521,
+            "chain_se": 1.022125203889161e-05
+          },
+          "crossed": {
+            "mean": -0.00013947486877441406,
+            "chain_se": 5.520361260354445e-06
+          },
+          "same_leaf": {
+            "mean": -8.495648701985677e-05,
+            "chain_se": 4.28146586191059e-06
+          },
+          "leaf_2to4": {
+            "mean": -2.431869506835938e-05,
+            "chain_se": 2.0042292615443076e-06
+          },
+          "leaf_5to16": {
+            "mean": -5.8650970458984375e-05,
+            "chain_se": 5.49455833989576e-06
+          },
+          "leaf_over16": {
+            "mean": -1.9868214925130206e-06,
+            "chain_se": 1.986821492513021e-06
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.00022848489808371177,
+            "chain_se": 9.77657525591167e-06
+          },
+          "parallel": {
+            "mean": -0.0001576177415996198,
+            "chain_se": 5.178411741432124e-06
+          },
+          "crossed": {
+            "mean": -7.086715648409197e-05,
+            "chain_se": 5.994023203716948e-06
+          },
+          "same_leaf": {
+            "mean": -5.605552980536839e-05,
+            "chain_se": 2.4973876601161906e-06
+          },
+          "leaf_2to4": {
+            "mean": -1.536740118470784e-05,
+            "chain_se": 1.4893439406531658e-06
+          },
+          "leaf_5to16": {
+            "mean": -3.942658598902109e-05,
+            "chain_se": 3.4585985166199264e-06
+          },
+          "leaf_over16": {
+            "mean": -1.261542631639456e-06,
+            "chain_se": 1.2615426316394557e-06
+          }
+        }
+      }
+    },
+    "64_12_to_64_16": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -9.028116861979167e-05,
+            "chain_se": 1.3366569545509754e-05
+          },
+          "parallel": {
+            "mean": -6.103515624999999e-05,
+            "chain_se": 7.647034773368292e-06
+          },
+          "crossed": {
+            "mean": -2.924601236979167e-05,
+            "chain_se": 6.250966900190825e-06
+          },
+          "same_leaf": {
+            "mean": -9.218851725260416e-06,
+            "chain_se": 1.5894571940104174e-06
+          },
+          "leaf_2to4": {
+            "mean": -5.404154459635417e-06,
+            "chain_se": 1.5894571940104163e-06
+          },
+          "leaf_5to16": {
+            "mean": -3.814697265624999e-06,
+            "chain_se": 2.262767845160445e-06
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -3.3024808890392806e-05,
+            "chain_se": 5.2494674978500964e-05
+          },
+          "parallel": {
+            "mean": -4.438471899555579e-05,
+            "chain_se": 1.81461835980371e-05
+          },
+          "crossed": {
+            "mean": 1.1359910105162956e-05,
+            "chain_se": 3.4460341760773326e-05
+          },
+          "same_leaf": {
+            "mean": -5.200769277782176e-06,
+            "chain_se": 2.750776090243556e-06
+          },
+          "leaf_2to4": {
+            "mean": -4.4218132448560606e-06,
+            "chain_se": 2.1782069745323745e-06
+          },
+          "leaf_5to16": {
+            "mean": -7.789560329261173e-07,
+            "chain_se": 1.1088683532004764e-06
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.0001136461893717448,
+            "chain_se": 1.0737564711991066e-05
+          },
+          "parallel": {
+            "mean": -7.263819376627606e-05,
+            "chain_se": 6.183921386196318e-06
+          },
+          "crossed": {
+            "mean": -4.100799560546875e-05,
+            "chain_se": 7.233922196215405e-06
+          },
+          "same_leaf": {
+            "mean": -1.239776611328125e-05,
+            "chain_se": 1.9979167127571954e-06
+          },
+          "leaf_2to4": {
+            "mean": -4.609425862630208e-06,
+            "chain_se": 8.360403822824426e-07
+          },
+          "leaf_5to16": {
+            "mean": -7.232030232747396e-06,
+            "chain_se": 1.738137637490617e-06
+          },
+          "leaf_over16": {
+            "mean": -5.563100179036459e-07,
+            "chain_se": 5.563100179036459e-07
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -8.58466646022666e-05,
+            "chain_se": 9.81116959266693e-06
+          },
+          "parallel": {
+            "mean": -5.702199122589838e-05,
+            "chain_se": 6.288409222431325e-06
+          },
+          "crossed": {
+            "mean": -2.882467337636821e-05,
+            "chain_se": 7.702068527050945e-06
+          },
+          "same_leaf": {
+            "mean": -1.1584923894664665e-05,
+            "chain_se": 2.60131640141921e-06
+          },
+          "leaf_2to4": {
+            "mean": -4.260076659266335e-06,
+            "chain_se": 1.0774058837357287e-06
+          },
+          "leaf_5to16": {
+            "mean": -6.6862832235524184e-06,
+            "chain_se": 1.937816263661626e-06
+          },
+          "leaf_over16": {
+            "mean": -6.385640118459098e-07,
+            "chain_se": 6.385640118459098e-07
+          }
+        }
+      }
+    },
+    "64_4_to_64_8": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.0037635167439778647,
+            "chain_se": 0.0001611960377139769
+          },
+          "parallel": {
+            "mean": -0.0027573903401692705,
+            "chain_se": 0.00011900127770931654
+          },
+          "crossed": {
+            "mean": -0.0010061264038085938,
+            "chain_se": 5.104871987122764e-05
+          },
+          "same_leaf": {
+            "mean": -0.0016558965047200522,
+            "chain_se": 7.240368620471065e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0005359649658203125,
+            "chain_se": 2.0388054436340393e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0011199315388997397,
+            "chain_se": 7.205671733062675e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0012797352135405073,
+            "chain_se": 5.1598145636369856e-05
+          },
+          "parallel": {
+            "mean": -0.0009672705361087469,
+            "chain_se": 4.379683157053855e-05
+          },
+          "crossed": {
+            "mean": -0.00031246467743176046,
+            "chain_se": 1.3294934697590055e-05
+          },
+          "same_leaf": {
+            "mean": -0.0006449712848797486,
+            "chain_se": 2.7533934708581506e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.00020802394686373583,
+            "chain_se": 8.786045649278911e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0004369473380160128,
+            "chain_se": 2.9807629403244975e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.0037757555643717446,
+            "chain_se": 9.249498319327708e-05
+          },
+          "parallel": {
+            "mean": -0.002834717432657878,
+            "chain_se": 5.761680017491036e-05
+          },
+          "crossed": {
+            "mean": -0.0009410381317138672,
+            "chain_se": 3.8487927298133055e-05
+          },
+          "same_leaf": {
+            "mean": -0.001672983169555664,
+            "chain_se": 2.9892044643080232e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0005579789479573567,
+            "chain_se": 8.151684282912594e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0011064211527506511,
+            "chain_se": 2.415295137166856e-05
+          },
+          "leaf_over16": {
+            "mean": -8.58306884765625e-06,
+            "chain_se": 4.955437109667427e-06
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0011832771549841036,
+            "chain_se": 3.297161623250733e-05
+          },
+          "parallel": {
+            "mean": -0.0009119074459530385,
+            "chain_se": 1.9879638910547505e-05
+          },
+          "crossed": {
+            "mean": -0.00027136970903106534,
+            "chain_se": 1.5180965969786826e-05
+          },
+          "same_leaf": {
+            "mean": -0.000590925189565671,
+            "chain_se": 1.3055398081375948e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0001982739880184177,
+            "chain_se": 2.565206310897654e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0003903660530121431,
+            "chain_se": 1.181153529375629e-05
+          },
+          "leaf_over16": {
+            "mean": -2.2851485351102353e-06,
+            "chain_se": 1.5277653730555362e-06
+          }
+        }
+      }
+    },
+    "64_4_to_64_16": {
+      "inner": {
+        "per_site": {
+          "all": {
+            "mean": -0.004208882649739584,
+            "chain_se": 0.0001714705360081298
+          },
+          "parallel": {
+            "mean": -0.0030549367268880205,
+            "chain_se": 0.00012873046425041003
+          },
+          "crossed": {
+            "mean": -0.0011539459228515625,
+            "chain_se": 5.308564943502045e-05
+          },
+          "same_leaf": {
+            "mean": -0.0017360051472981772,
+            "chain_se": 7.950315957494504e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0005620320638020834,
+            "chain_se": 2.1653984535123645e-05
+          },
+          "leaf_5to16": {
+            "mean": -0.0011739730834960938,
+            "chain_se": 7.313691148140066e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.0014989837241802056,
+            "chain_se": 8.450849519375715e-05
+          },
+          "parallel": {
+            "mean": -0.001149720117156486,
+            "chain_se": 4.882662739367922e-05
+          },
+          "crossed": {
+            "mean": -0.00034926360702371953,
+            "chain_se": 5.8744121084644636e-05
+          },
+          "same_leaf": {
+            "mean": -0.0007031248234651508,
+            "chain_se": 3.5144501987168455e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0002247538988652263,
+            "chain_se": 9.272229617099427e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0004783709245999245,
+            "chain_se": 3.124764256331212e-05
+          },
+          "leaf_over16": {
+            "mean": 0.0,
+            "chain_se": 0.0
+          }
+        }
+      },
+      "full": {
+        "per_site": {
+          "all": {
+            "mean": -0.004311482111612955,
+            "chain_se": 9.480961164856859e-05
+          },
+          "parallel": {
+            "mean": -0.003189961115519206,
+            "chain_se": 6.351141260254537e-05
+          },
+          "crossed": {
+            "mean": -0.00112152099609375,
+            "chain_se": 3.49102119783844e-05
+          },
+          "same_leaf": {
+            "mean": -0.001770337422688802,
+            "chain_se": 2.6159008163867008e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0005869070688883463,
+            "chain_se": 9.817284213793757e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0011723041534423828,
+            "chain_se": 1.7410361542569192e-05
+          },
+          "leaf_over16": {
+            "mean": -1.1126200358072916e-05,
+            "chain_se": 6.750984376778698e-06
+          }
+        },
+        "scaled_probability": {
+          "all": {
+            "mean": -0.001497608717670082,
+            "chain_se": 2.549207840217749e-05
+          },
+          "parallel": {
+            "mean": -0.0011265471787785567,
+            "chain_se": 1.950791367439962e-05
+          },
+          "crossed": {
+            "mean": -0.00037106153889152554,
+            "chain_se": 7.176287263411429e-06
+          },
+          "same_leaf": {
+            "mean": -0.000658565643265704,
+            "chain_se": 1.0727338604496283e-05
+          },
+          "leaf_2to4": {
+            "mean": -0.0002179014658623919,
+            "chain_se": 3.7481523619092207e-06
+          },
+          "leaf_5to16": {
+            "mean": -0.0004364789222247166,
+            "chain_se": 7.3614673465943855e-06
+          },
+          "leaf_over16": {
+            "mean": -4.185255178595601e-06,
+            "chain_se": 2.53946463430619e-06
+          }
+        }
+      }
+    }
+  }
+}
