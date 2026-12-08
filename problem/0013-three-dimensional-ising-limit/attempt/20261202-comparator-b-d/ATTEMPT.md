@@ -188,3 +188,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Annealed companion contrast in the original one-edge cavity](work/ward-companion-overlap.md)
 
 [Recombine companion sectors and match the planar diagonal bilinear](work/ward-companion-recombination.md)
+
+[Finite-depth rank obstruction for nonlinear separator contact](work/nonlinear-separator-contact-rank.md)
