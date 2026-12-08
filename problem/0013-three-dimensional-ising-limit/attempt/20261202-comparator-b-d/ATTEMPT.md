@@ -164,3 +164,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Localize neutral-wire comparison to changed-port clusters](work/ward-neutral-wire-local-coupling.md)
 
 [Two-port neutral-piece replacement: the forced-bridge error pays both internal transmission and exterior return](work/ward-neutral-two-port-transmission.md)
+
+[Multiport neutral pieces: disjoint exterior returns and a quadratic loss after pair matching](work/ward-multiport-return-matching.md)
