@@ -242,3 +242,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Control long two-slice shear strings by frustrated plaquette toggles](work/flat-shear-string-moment.md)
 
 [Reduce diagonal shear-string variance to a reflection-positive line pressure](work/flat-shear-line-pressure.md)
+
+[Certify positive critical line pressure and compute the finite stencil diagonal rate](work/flat-shear-positive-line-pressure.md)
