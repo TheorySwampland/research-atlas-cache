@@ -246,3 +246,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Certify positive critical line pressure and compute the finite stencil diagonal rate](work/flat-shear-positive-line-pressure.md)
 
 [Rule out signed variance cancellation by conditioning on rung signs and isolating endpoint pairs](work/flat-shear-endpoint-variance.md)
+
+[Test the projected signed Ward likelihood against retained microscopic neighborhoods](work/closed-collar-retained-spin-projection.md)
