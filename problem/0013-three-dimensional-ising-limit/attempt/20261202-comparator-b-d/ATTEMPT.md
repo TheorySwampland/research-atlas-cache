@@ -248,3 +248,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Rule out signed variance cancellation by conditioning on rung signs and isolating endpoint pairs](work/flat-shear-endpoint-variance.md)
 
 [Test the projected signed Ward likelihood against retained microscopic neighborhoods](work/closed-collar-retained-spin-projection.md)
+
+[Construct a native heat-bath filter that preserves buffered Ward pairings exactly](work/closed-collar-local-heat-bath-filter.md)
