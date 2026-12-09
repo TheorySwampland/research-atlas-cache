@@ -238,3 +238,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Give the signed native cross-wall precision arbitrarily many buffered depth modes](work/closed-collar-precision-depth-rank.md)
 
 [Realize a higher-order local flat shear score and isolate its momentum wrapping](work/flat-shear-range-improvement.md)
+
+[Control long two-slice shear strings by frustrated plaquette toggles](work/flat-shear-string-moment.md)
