@@ -240,3 +240,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Realize a higher-order local flat shear score and isolate its momentum wrapping](work/flat-shear-range-improvement.md)
 
 [Control long two-slice shear strings by frustrated plaquette toggles](work/flat-shear-string-moment.md)
+
+[Reduce diagonal shear-string variance to a reflection-positive line pressure](work/flat-shear-line-pressure.md)
