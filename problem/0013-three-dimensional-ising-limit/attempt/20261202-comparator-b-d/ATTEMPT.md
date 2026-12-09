@@ -232,3 +232,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Prove the reflected cross-precision excess is positive at every seam strength](work/closed-collar-reflected-seam-score.md)
 
 [Reduce strip localization to a nonlinear magnetic prediction residual](work/closed-collar-strip-prediction.md)
+
+[Test the full-strength thin-strip truncation against the original signed cross-wall tail](work/closed-collar-native-precision-tail.md)
