@@ -218,3 +218,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Use frequency bands to control a single collar’s signed endpoint cost](work/closed-collar-precision-frequency.md)
 
 [Use monotone deletion branches and a collar-port transport budget](work/closed-collar-monotone-precision-path.md)
+
+[Condition on two spins to remove the antisymmetric pin mode](work/closed-collar-two-pin-transport.md)
