@@ -220,3 +220,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Use monotone deletion branches and a collar-port transport budget](work/closed-collar-monotone-precision-path.md)
 
 [Condition on two spins to remove the antisymmetric pin mode](work/closed-collar-two-pin-transport.md)
+
+[Couple the two-pin disagreement domains and isolate signed cluster mergers](work/closed-collar-replica-disagreement.md)
