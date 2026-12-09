@@ -226,3 +226,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Bound the symmetric cap pin term by squared plus magnetization](work/closed-collar-cap-pin-screening.md)
 
 [Cancel same-side blocks and both pin-mean modes on complete periodic caps](work/closed-collar-periodic-pin-cancellation.md)
+
+[Compute the positive cubic connected precision coefficient on a weak reflected seam](work/closed-collar-weak-seam-cubic.md)
