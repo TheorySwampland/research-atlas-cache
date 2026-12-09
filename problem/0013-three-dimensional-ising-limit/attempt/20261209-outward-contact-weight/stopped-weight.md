@@ -1,6 +1,6 @@
 # 选中的共同站留下的两条磁腿
 
-在 [ATTEMPT.md](ATTEMPT.md) 的自由盒 $\Lambda$ 上，每条近邻键的强度为 $\beta_c$。对边图 $D$，令 $w_D(n)=\prod_{e\in D}\beta_c^{n_e}/n_e!$，$\partial n$ 是入射整数和为奇数的站集。写 $Z_D^S=\sum_{\partial n=S} w_D(n)$，$Z_D=Z_D^\varnothing$，$G_D(a,b)=Z_D^{ab}/Z_D$，其中 $ab=\{a\}\triangle\{b\}$，$\triangle$ 为对称差。零场下这正是自旋二点。原律 $P$ 的两组独立电流标为 $i=1,2$，$y_1=x,\ y_2=z$；每组两色的奇源分别为 $0y_i,\varnothing$。$K_i$ 为两色整数和的正支撑中含 $0$ 的分量，$T=K_1\cap K_2$，$N_E=|T\cap E|$。本文按有无正整数判边，正偶数也能带来访问。
+在有限自由盒 $\Lambda$ 上，每条近邻键的强度为 $\beta_c$。对边图 $D$，令 $w_D(n)=\prod_{e\in D}\beta_c^{n_e}/n_e!$，$\partial n$ 是入射整数和为奇数的站集。写 $Z_D^S=\sum_{\partial n=S} w_D(n)$，$Z_D=Z_D^\varnothing$，$G_D(a,b)=Z_D^{ab}/Z_D$，其中 $ab=\{a\}\triangle\{b\}$，$\triangle$ 为对称差。零场下这正是自旋二点。原律 $P$ 的两组独立电流标为 $i=1,2$，$y_1=x,\ y_2=z$，每组两色的奇源分别为 $0y_i,\varnothing$。$K_i$ 为两色整数和的正支撑中含 $0$ 的分量，$T=K_1\cap K_2$，$N_E=|T\cap E|$。本文按有无正整数判边，正偶数也能带来访问。
 
 ## 先算给定记录的权
 
@@ -15,7 +15,7 @@ w_{D_i}(\alpha_i)w_{D_i}(\ell_i)
 \mathbf1_{\{P_i\subset C_u(\alpha_i+\ell_i)\}} .                  \tag{1}
 $$
 
-这里 $C_u(m)$ 表示由 $m$ 的正边从 $u$ 可达的站。两色原奇源都留在 $D_i$，故未命中分量在原流和双真空分解中的已揭因子相同。在 (1) 中先忽略末项而将两流求和，得到 $c_i(Z_{D_i}/Z_\Lambda)^2G_{D_i}(0,u)G_{D_i}(u,y_i)$；末项负责恢复这份记录中已知的命中。这个删簇计算也说明只保存访问位时该如何积分未保存的边。[旧稿的避靶分解 (13)–(14)](../20261209-conditional-current-intersection/target-avoidance.md)
+这里 $C_u(m)$ 表示由 $m$ 的正边从 $u$ 可达的站。两色原奇源都留在 $D_i$，故未命中分量在原流和双真空分解中的已揭因子相同。在 (1) 中先忽略末项而将两流求和，得到 $c_i(Z_{D_i}/Z_\Lambda)^2G_{D_i}(0,u)G_{D_i}(u,y_i)$。末项负责恢复这份记录中已知的命中。这个删簇计算也说明只保存访问位时该如何积分未保存的边。[旧稿的避靶分解 (13)–(14)](../20261209-conditional-current-intersection/target-avoidance.md)
 
 为把两条外续写在实际未查的边上，进一步记录 $\alpha_i$ 全部，以及 $\ell_i$ 在 $I_i=E(D_i[Q_{2R}])$ 内的整数 $k_i$。这是在原样本的上述可逆着色上加读的记录。置 $F_i=E(D_i)\setminus I_i$，保留 $D_i$ 的顶点集。余流 $n$ 的奇源集为 $L_i=uy_i\triangle\partial k_i$。对任意一枚指定的外壳站 $w$，两条未归一外续分别为
 
@@ -23,14 +23,16 @@ $$
 \begin{aligned}
 W_i(h;w)
   &=\frac{c_i\,w_{D_i}(\alpha_i)w_{I_i}(k_i)}{Z_\Lambda^2}
-    \sum_{\substack{n\ \mathrm{on}\ F_i\\ \partial n=L_i}}
+    \sum_{\substack{n\in\mathbb Z_{\ge0}^{F_i}\\ \partial n=L_i}}
        w_{F_i}(n)\,
        \mathbf1_{\{P_i\cup\{w\}\subset C_u(\alpha_i+k_i+n)\}},
-       \qquad i=1,2.                                                \tag{2}
-\end{aligned}
+       \qquad i=1,2.
+\end{aligned}                                                       \tag{2}
 $$
 
 令 $W_i(h;*)$ 略去对 $w$ 的要求。给定排列，整份记录 $h$ 的磁权是 $W_1(h;*)W_2(h;*)$，外壳指定点也共访的磁权是 $W_1(h;w)W_2(h;w)$。相除给条件概率。若要求外站落在通向 $y_i$ 的那一色上，可在和中再乘 $\mathbf1_{\{w\in C_u(k_i+n)\}}$。对“至少一个外站”应在两份电流的乘积和中只读一次共同命中，逐 $w$ 相加给的是站数。式 (2) 保留了与已揭正边的实际连接，也允许切口有多枚奇站。记录若已把某枚外站删去，该组对它的读数为零。
+
+若仅揭两流的内边，记 $j_i=\alpha_i|_{I_i}$。在 (2) 中对 $\alpha_i$ 的余部 $m$ 以 $w_{F_i}(m)$ 求和，前因子相应改用 $w_{I_i}(j_i)$。两份余流的奇源依次为 $0u\triangle\partial j_i$、$uy_i\triangle\partial k_i$，连接指标在 $j_i+k_i+m+n$ 上读取。这给出保留两份未查外流的同一报告核。
 
 ## 同一输出怎样计一次
 
@@ -44,14 +46,14 @@ $$
 两次一访换源给 $p(u)=P(u\in T)$。以 $Q_u$ 表示在完整 $\Lambda$ 中每组奇源为 $(0u,uy_i)$ 的独立四流律，仍从 $u$ 读总流的根。在这项逐固定站的换源中，$0,u,y_i$ 必属同组的同一分量。对任意依两份总流的非负读数 $f$，有
 
 $$
- P[\,\mathbf1_{\{U=u\}} f\,]
+ E_P[\,\mathbf1_{\{U=u\}} f\,]
     =p(u)\,E_{Q_u}\!\left[\frac{f}{N_A}\right],\qquad
  P(N_A>0,\ N_B>0)
     =\sum_{u\in A}p(u)\,
       E_{Q_u}\!\left[\frac{\mathbf1_{\{N_B>0\}}}{N_A}\right].       \tag{3}
 $$
 
-左边的 $U$ 为实际赢家。右边每个可换源输出有 $N_A$ 个候选原像标签，分给每站的逆重数使总份额为一。若 $f$ 读取固定 $u$ 换色后的整数，第一式仍适用，只须在左边对该原样本执行同一可逆换色。给定具体排列和两列访问位时，(2) 已经执行了选择；(3) 是对报告积分后重新按 $u$ 归项的式子，二者只收费一次。
+左边的 $U$ 为实际赢家。右边每个原总流输出有 $N_A$ 个候选标签，分给每站的逆重数使总份额为一。赢家 $u$ 的未归一磁测度因此是 $G_\Lambda(0,u)^2G_\Lambda(u,x)G_\Lambda(u,z)\,dQ_u/N_A$。若 $f$ 读取固定 $u$ 换色后的整数，第一式仍适用，只须在左边对该原样本执行同一可逆换色。给定具体排列和两列访问位时，(2) 已经执行了选择。(3) 是对报告积分后重新按 $u$ 归项的式子，二者只收费一次。
 
 也可预先给各站正数 $a_v$，按独立速率 $a_v$ 的指数时钟从小到大排序。给定原构形，实际选择概率为
 
@@ -59,4 +61,6 @@ $$
  \frac{a_u\mathbf1_{\{u\in T\}}}{\sum_{v\in A\cap T}a_v}.           \tag{4}
 $$
 
-若先排一块指定面片，再排其余内壳，则分母只取第一个有共同点的区块。(1)–(2) 对每个固定排列照旧成立。本文始终选增广分量上的站；事先筛两条原有源奇路会把 (3) 的 $p(u)$ 乘上给定 $u\in T$ 时两条指定奇路都过 $u$ 的条件概率，按配置的选点分母也须改成通过筛选的站数。已知真空支枝可单独带来访问。[原骨架及重启回路的伙伴](../20261205-scale-polyline/work/seam-stopped-fusion.md) · [事后选盒的费用](../20261205-scale-polyline/work/seam-stopped-selection.md) · [按未查连通性计算逆像](../20261207-gap-audit/work/stopped-arm.md) · [完整格重抽的损失](../20261205-scale-polyline/work/seam-fresh-return.md)
+若先排一块指定面片，再排其余内壳，则分母只取第一个有共同点的区块。(1)–(2) 对每个固定排列照旧成立。本文始终选增广分量上的站。例如原有源流可以沿一路绕开 $u$，真空流沿从 $0$ 接到 $u$ 的枝逐边带两个单位，这在有限盒内有正权。若指定两条原有源奇路 $\gamma_1,\gamma_2$，普通均匀赢家通过本色筛选的条件概率恰为 $E[|A\cap\gamma_1\cap\gamma_2|/N_A\mid N_A>0]$。在逐站一访权中，$p(u)$ 则须乘给定 $u\in T$ 时两条指定奇路都过 $u$ 的条件概率。若改在通过筛选的站中重选，选点分母也须改成它们的实际站数。[原骨架及重启回路的伙伴](../20261205-scale-polyline/work/seam-stopped-fusion.md) · [事后选盒的费用](../20261205-scale-polyline/work/seam-stopped-selection.md) · [按未查连通性计算逆像](../20261207-gap-audit/work/stopped-arm.md) · [完整格重抽的损失](../20261205-scale-polyline/work/seam-fresh-return.md)
+
+一个有限图可直接核对逆重数。取边 $01,13,32,20,14,04,25$，两远端为 $4,5$，内站为 $1,2$，外站为 $3$。令 $\beta=\log 2$，则每边零、正偶、奇数三类的总权为 $1,1/4,3/4$。按奇源穷举这三类，内外站均命中的原概率和 (3) 的带逆重数和都等于 $25463241/64242325$。去掉 $1/N_A$ 得 $226868688/321211625$，多计的恰是两枚内站都可领取的输出。
