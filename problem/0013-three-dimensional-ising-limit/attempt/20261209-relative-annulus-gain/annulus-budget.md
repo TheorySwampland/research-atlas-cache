@@ -65,4 +65,14 @@ $$
 
 事实上把第一式中的绝对上界 $N=\lceil\exp(C_0h^2/\log(2+h))\rceil$ 代入 (B5)，下界严格超过 $\log[2+(1+\eta)A(R)]$。这也迫使 $N>n$。第二式的上界来自第一次越线前的值及 $g$ 单调。出口是同一种二幂记录，因而 (B6) 可以无界续用。从 $n=0$ 起反复取首次出口，若到指标 $N$ 已完成 $k$ 次，则 $M_N\le(1+\eta)A(1)[2^p(1+\eta)]^k$。由 (B5) 得 $k\ge c_\eta\sqrt{\log N\,\log\log N}-C_\eta$。这是已知峰高换算出的真实相对收益次数，其等待上界仍随入口峰高增长。[前缀峰原稿](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [同题的二幂取整及前缀版本 (CB9)](../20261208-fast-decaying-interaction/clean-bulk-bound.md)
 
+如果把窗口压到一次倍尺，仍能在无界的指定类型入口上证明一个趋零的严格增益。令 $\phi(n)=\sqrt{\log n\,\log\log n}$。由 (B5)，存在 $c_1>0$ 使无穷多个 $n$ 满足 $\log M_{n+1}-\log M_n\ge c_1[\phi(n+1)-\phi(n)]$，否则逐项相加会违反 (B5)。在每个这样的 $n$，$2^{n+1}$ 是新的严格记录，且
+
+$$
+A(2^n)\ge 2^{-p}M_n,\qquad
+\log\frac{A(2^{n+1})}{A(2^n)}
+\ge c_2\,\frac{\sqrt{\log\log n}}{n\sqrt{\log n}}. \tag{B7}
+$$
+
+入口条件的第一式来自 $A(2^n)\ge2^{-p}A(2^{n+1})$。已选出口符合这个入口振幅条件。证明没有限制从这个出口到下一个满足 (B7) 的指标要等多久。
+
 若能把等待统一到 $n'-n\le L$ 并保持可再用的入口，从任一固定起点迭代即得 $p_*\le p-\log(1+\eta)/(L\log 2)$。允许各块涨落时，所需的弱版本是在同一条无界轨道上，对数净收益与总二幂步数之比有严格正的上极限。恒等式 $\sum_{i=n}^{m-1}\log[2^p g(2^{i+1})/g(2^i)]=\log[A(2^m)/A(2^n)]$ 说明一次跨很多步的成功应按所用的全部步数结算。
