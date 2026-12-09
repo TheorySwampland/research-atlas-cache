@@ -234,3 +234,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Reduce strip localization to a nonlinear magnetic prediction residual](work/closed-collar-strip-prediction.md)
 
 [Test the full-strength thin-strip truncation against the original signed cross-wall tail](work/closed-collar-native-precision-tail.md)
+
+[Give the signed native cross-wall precision arbitrarily many buffered depth modes](work/closed-collar-precision-depth-rank.md)
