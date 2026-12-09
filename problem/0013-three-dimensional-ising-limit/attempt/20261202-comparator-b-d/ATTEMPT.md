@@ -222,3 +222,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Condition on two spins to remove the antisymmetric pin mode](work/closed-collar-two-pin-transport.md)
 
 [Couple the two-pin disagreement domains and isolate signed cluster mergers](work/closed-collar-replica-disagreement.md)
+
+[Bound the symmetric cap pin term by squared plus magnetization](work/closed-collar-cap-pin-screening.md)
