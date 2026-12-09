@@ -1,0 +1,123 @@
+{
+  "beta_exact_decimal": "0.221654626",
+  "boundary": "free",
+  "parent_side": 4,
+  "child_side": 2,
+  "arithmetic": "python-flint Arb real ball arithmetic at 100-bit working precision. All input decimals are enclosed by Arb, every noninteger operation uses Arb, and reported decimal endpoints are checked by Arb strict inequalities. Only integer geometry, proposing fixed rational g, the calibration bracket center, and proposing output endpoints use non-Arb arithmetic.",
+  "parent_variance_outward_decimal": [
+    "0.081073463386",
+    "0.081073463389"
+  ],
+  "child_variance_outward_decimal": [
+    "0.264325094102",
+    "0.264325094105"
+  ],
+  "variance_ratio_outward_decimal": [
+    "0.306718753517",
+    "0.306718753520"
+  ],
+  "H_quadratic_calibration": {
+    "center_exact_decimal": "0.588188205147",
+    "radius_exact_decimal": "0.0000000001",
+    "a_outward_decimal": [
+      "0.588188205045",
+      "0.588188205249"
+    ],
+    "V_minus_one_at_left_outward_decimal": [
+      "-0.000000000156576",
+      "-0.000000000156573"
+    ],
+    "V_minus_one_at_right_outward_decimal": [
+      "0.000000000156395",
+      "0.000000000156398"
+    ]
+  },
+  "D_H_outward_decimal": [
+    "0.151657549820",
+    "0.151657552411"
+  ],
+  "report": "total face magnetization (17 values from -16 through 16 by 2)",
+  "fields": [
+    {
+      "field": 1,
+      "fixed_g_exact_decimals": [
+        "0.295176681606",
+        "0.344253033573",
+        "0.402225157375",
+        "0.470700487991",
+        "0.551601066713",
+        "0.647155869272",
+        "0.759909696659",
+        "0.892710427766",
+        "1.048746369932",
+        "1.231572995997",
+        "1.445115843699",
+        "1.693716879613",
+        "1.982164615781",
+        "2.315886882260",
+        "2.700918310985",
+        "3.144035279089",
+        "3.652123769451"
+      ],
+      "C_outward_decimal": [
+        "1.618849910695",
+        "1.618849910698"
+      ],
+      "epsilon_outward_decimal": [
+        "0.000207796159",
+        "0.000207796162"
+      ],
+      "upper_Z_outward_decimal": [
+        "1.619057706855",
+        "1.619057706858"
+      ]
+    },
+    {
+      "field": 2,
+      "fixed_g_exact_decimals": [
+        "0.094961634524",
+        "0.129582867797",
+        "0.177372955697",
+        "0.243411518240",
+        "0.334744431583",
+        "0.461081040827",
+        "0.635678785580",
+        "0.876483926130",
+        "1.207647002074",
+        "1.661487816621",
+        "2.280869907693",
+        "3.122403662280",
+        "4.260377518335",
+        "5.792531967249",
+        "7.846254241771",
+        "10.587549748632",
+        "14.225849614172"
+      ],
+      "C_outward_decimal": [
+        "5.844115271333",
+        "5.844115271336"
+      ],
+      "epsilon_outward_decimal": [
+        "0.001887744197",
+        "0.001887744200"
+      ],
+      "upper_Z_outward_decimal": [
+        "5.846003015532",
+        "5.846003015535"
+      ]
+    }
+  ],
+  "S_lower_ball_outward_decimal": [
+    "-0.010284502070",
+    "-0.010284499478"
+  ],
+  "S_upper_ball_outward_decimal": [
+    "-0.009448129481",
+    "-0.009448126890"
+  ],
+  "S_certified_interval": [
+    "-0.010284502070",
+    "-0.009448126890"
+  ],
+  "original_nonzero_field_Z_used": false
+}
