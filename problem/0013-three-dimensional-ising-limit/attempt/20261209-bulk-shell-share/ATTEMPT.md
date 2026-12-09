@@ -2,7 +2,7 @@
 
 * **目标**　在三维最近邻零场 Ising 精确临界无限自由态中，记 $Q_r=[-r,r]^3\cap\mathbb Z^3$，$B_r=\sum_{x\in Q_r}\langle\sigma_0\sigma_x\rangle^2$。寻找无界半径列使 $(B_{2R}-B_R)/B_{2R}$ 有固定正下界。仓内反泡图估计可把这个下界送入同一磁窗的四阶累积量。[原反泡图下界 (2) 及其壳推论](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 * **路线**　首轮在自由盒内加单质量尾并调至体相阈值。本轮保留两个子盒内全部临界键，先独立抽自由 FK 簇，再沿整张面对所有接触束按实际重数开缝，读两枚深窗之间的原站数。
-* **状态**　已在独立输入上分出直接束与任意多中继，并算出两排面站的传递率。正在估计无界尺度的窗质量与整面恢复对内簇分布的影响。
+* **状态**　已在独立输入上算出两排面站的中继率，并在无界半径列得到 $T_R\gtrsim\sqrt R/[\sqrt{B_R}(\log R)^2]$。正在核算整面恢复对内簇分布的影响及下一次接合。[独立子盒的远窗下界 (F8)–(F13)](face-window.md)
 * **一句话结论**　整面方案在全高斯反设下保住内泡的 $1-o(1)$，没有直接接触的两簇也能经一条长 $d$ 的双排通道以至少 $c\rho^d$ 的概率接通，其中 $\rho>\tanh\beta_c$。[整面几何和全中继 (F1)–(F7)](face.md)
 
 这里 $S$ 表示 $Q_{2R}\setminus Q_R$ 上的平方和，$I$ 表示 $Q_R$ 上的平方和，内盒包括值为一的自相关。若 $S/I\ge c>0$，则所求份额至少为 $c/(1+c)$。此前沿单轴消元时需要偿还原格距的换算项，此处两个模型的格点标签完全相同。历史内泡在弱化后可以占据接近全部的平方质量，故须单独核算 $I$ 的变化。[快衰减作用的研究顺序](../../../../../research-discussion/zoo/ising/fast-decaying-interaction.zh.md) · [前次补偿 (13)–(17)](../20261208-fast-decaying-interaction/compensation.md) · [多尺度历史泡 (1)–(3)](../20261205-local-interaction-tuning/multiscale-return/bubble.md)
