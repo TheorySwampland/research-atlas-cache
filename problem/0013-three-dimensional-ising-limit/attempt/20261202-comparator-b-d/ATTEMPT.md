@@ -228,3 +228,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Cancel same-side blocks and both pin-mean modes on complete periodic caps](work/closed-collar-periodic-pin-cancellation.md)
 
 [Compute the positive cubic connected precision coefficient on a weak reflected seam](work/closed-collar-weak-seam-cubic.md)
+
+[Prove the reflected cross-precision excess is positive at every seam strength](work/closed-collar-reflected-seam-score.md)
