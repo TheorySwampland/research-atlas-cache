@@ -26,10 +26,10 @@ The denominators are at least one, and the function \(q/(1+q)\) is 1-Lipschitz o
 The [symmetric pin term](closed-collar-two-pin-transport.md) multiplies this coefficient by \((v_u+v_{v(e)})(w_u+w_{v(e)})\), where the original covariance images have magnitude at most \(M_R=C\chi_R/A_R\) and lattice gradient \(O(M_R/R)\). Paired outer endpoints are a bounded distance apart, so the mismatch of the weights adds at most \(O(M_R^2/R)\) per pair. Including the Ward factor \(R\) and counting \(O(R)\) inner sites per depth of the cap square gives the uniform bound on its signed scalar contribution
 \[
  \big|S^{\mathrm{sym}}_{\mathrm{cap}}\big|
- \le C_{f,g}\frac{\chi_R}{R^2}
-        \left(1+\sum_{\ell=1}^{\lceil cR\rceil} m_\ell^2\right),
+ \le C_{f,g}\left[\frac{\chi_R}{R}+\frac{\chi_R}{R^2}
+        \left(1+\sum_{\ell=1}^{\lceil cR\rceil} m_\ell^2\right)\right],
  \qquad A_R^2=R^3\chi_R.
 \]
 The \(O(R)\) pairs without a comparison window in the last few rows are included in the constant term; no translation-invariance hypothesis is used for the intermediate couplings. This holds for the actual paths after free exhaustion and for either of the horizontal caps.
 
-For a bulk cap subwindow with a buffer of width \(c'R\) from all nonflat geometry, the same proof gives \(C_{f,g}(\chi_R/R^2+\chi_R m_{\lfloor c'R\rfloor-O(1)}^2/R)\). These are finite-volume critical-magnetization criteria, not substitutions of a physical exponent. In particular cap screening at the Ward scale follows along any sequence on which the displayed bound vanishes; critical absence of spontaneous magnetization alone only yields \(o(\chi_R/R)\). The folded diagonal portions and the signed pin-conditional covariance are separate from this estimate.
+The first term \(\chi_R/R\) is the cost of shifting a single weight per pair: there are \(O(R^2)\) pairs and the Ward factor is \(R\). On a bulk cap subwindow the coefficient-mismatch cost separately is \(O(\chi_R m_{\lfloor c'R\rfloor-O(1)}^2/R)\); critical absence of spontaneous magnetization makes that cost \(o(\chi_R/R)\) without an exponent. Eliminating the weight-shift cost requires extra cancellation, as in the [complete periodic cap](closed-collar-periodic-pin-cancellation.md), whose degree balance is not automatic for a clipped patch. The folded diagonal portions and the signed pin-conditional covariance are separate from this estimate.
