@@ -208,3 +208,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Original-law split-sector bound for the folded second-order term](work/closed-collar-folded-endpoint-split.md)
 
 [Closed-cap test of the folded connected sector](work/closed-collar-folded-connected-test.md)
+
+[Exact two-point Ward transport through the connected precision derivative](work/closed-collar-precision-transport.md)
