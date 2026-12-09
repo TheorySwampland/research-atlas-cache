@@ -65,7 +65,7 @@ $$
 
 事实上把第一式中的绝对上界 $N=\lceil\exp(C_0h^2/\log(2+h))\rceil$ 代入 (B5)，下界严格超过 $\log[2+(1+\eta)A(R)]$。这也迫使 $N>n$。第二式的上界来自第一次越线前的值及 $g$ 单调。出口是同一种二幂记录，因而 (B6) 可以无界续用。从 $n=0$ 起反复取首次出口，若到指标 $N$ 已完成 $k$ 次，则 $M_N\le(1+\eta)A(1)[2^p(1+\eta)]^k$。由 (B5) 得 $k\ge c_\eta\sqrt{\log N\,\log\log N}-C_\eta$。这是已知峰高换算出的真实相对收益次数，其等待上界仍随入口峰高增长。[前缀峰原稿](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [同题的二幂取整及前缀版本 (CB9)](../20261208-fast-decaying-interaction/clean-bulk-bound.md)
 
-如果把窗口压到一次倍尺，仍能在无界的指定类型入口上证明一个趋零的严格增益。令 $\phi(n)=\sqrt{\log n\,\log\log n}$。由 (B5)，存在 $c_1>0$ 使无穷多个 $n$ 满足 $\log M_{n+1}-\log M_n\ge c_1[\phi(n+1)-\phi(n)]$，否则逐项相加会违反 (B5)。在每个这样的 $n$，$2^{n+1}$ 是新的严格记录，且
+如果把窗口压到一次倍尺，仍能给无界的指定类型入口证明一个趋零的正下界。令 $\phi(n)=\sqrt{\log n\,\log\log n}$。由 (B5)，存在 $c_1>0$ 使无穷多个 $n$ 满足 $\log M_{n+1}-\log M_n\ge c_1[\phi(n+1)-\phi(n)]$，否则逐项相加会违反 (B5)。在每个这样的 $n$，$2^{n+1}$ 是新的严格记录，且
 
 $$
 A(2^n)\ge 2^{-p}M_n,\qquad
