@@ -214,3 +214,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Signed endpoint-cost bound for common original precision probes](work/closed-collar-common-precision-probe.md)
 
 [Average translated collars to reduce the signed endpoint cost](work/closed-collar-translated-precision-average.md)
+
+[Use frequency bands to control a single collar’s signed endpoint cost](work/closed-collar-precision-frequency.md)
