@@ -204,3 +204,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Fold the inverse Ward paths and differentiate the remaining second-order probe](work/closed-collar-folded-curvature.md)
 
 [Axial bond-count lower bound at minimal fixed-range width](work/closed-collar-axial-bond-cost.md)
+
+[Original-law split-sector bound for the folded second-order term](work/closed-collar-folded-endpoint-split.md)
