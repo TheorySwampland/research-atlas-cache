@@ -1,0 +1,96 @@
+{
+  "beta": 0.221654626,
+  "boundary": "free",
+  "arithmetic": "float64 positive tensor-product sums (no interval rounding); validation pressures not used in certificate bounds.",
+  "method": "The variance of the real parent is frozen using the zero-field half weights and their first two total-spin moments. H uses the true isolated child's law and this variance. C(h)=2<f,Pg>-<g,Pg> uses only applying P to the projected g. eps=E_pi[(f-g)^2]. Exact Z is computed separately for validation.",
+  "rows": [
+    {
+      "child_side": 1,
+      "parent_side": 2,
+      "rho": 0.26432509410398725,
+      "parent_variance": 0.26432509410398725,
+      "D_H": 0.2418928571607981,
+      "reports": [
+        {
+          "report": "total face magnetization",
+          "report_values": 5,
+          "fields": [
+            {
+              "field": 1,
+              "C": 1.601478554895408,
+              "epsilon": 1.1034852177544571e-32,
+              "upper_Z": 1.601478554895408,
+              "C_alternative_abs_difference": 0.0,
+              "validation_exact_Z_minus_C": 0.0
+            },
+            {
+              "field": 2,
+              "C": 5.191317337703026,
+              "epsilon": 0.0,
+              "upper_Z": 5.191317337703026,
+              "C_alternative_abs_difference": 0.0,
+              "validation_exact_Z_minus_C": -8.881784197001252e-16
+            }
+          ],
+          "S_lower": 0.005171147061531878,
+          "S_upper": 0.005171147061531878,
+          "S_upper_negative": false
+        }
+      ],
+      "validation_only": {
+        "Z_exact": {
+          "1": 1.601478554895408,
+          "2": 5.191317337703025
+        },
+        "D_I_exact": 0.23672171009926646,
+        "S_exact": 0.005171147061531656,
+        "variance_difference_from_full_cube_sum": -5.551115123125783e-17,
+        "D_I_difference_from_full_cube_sum": -6.661338147750939e-16
+      }
+    },
+    {
+      "child_side": 2,
+      "parent_side": 4,
+      "rho": 0.30671875351873856,
+      "parent_variance": 0.08107346338729826,
+      "D_H": 0.15165755111526757,
+      "reports": [
+        {
+          "report": "total face magnetization",
+          "report_values": 17,
+          "fields": [
+            {
+              "field": 1,
+              "C": 1.6188499106962468,
+              "epsilon": 0.00020779616024356814,
+              "upper_Z": 1.6190577068564904,
+              "C_alternative_abs_difference": 4.440892098500626e-16,
+              "validation_exact_Z_minus_C": 4.4182157046046555e-05
+            },
+            {
+              "field": 2,
+              "C": 5.844115271334561,
+              "epsilon": 0.0018877441988032753,
+              "upper_Z": 5.846003015533364,
+              "C_alternative_abs_difference": 1.7763568394002505e-15,
+              "validation_exact_Z_minus_C": 0.0003337139724237659
+            }
+          ],
+          "S_lower": -0.010284500773908523,
+          "S_upper": -0.009448128185276072,
+          "S_upper_negative": true
+        }
+      ],
+      "validation_only": {
+        "Z_exact": {
+          "1": 1.6188940928532929,
+          "2": 5.844448985306985
+        },
+        "D_I_exact": 0.16148071021593324,
+        "S_exact": -0.009823159100665668,
+        "variance_difference_from_full_cube_sum": 1.942890293094024e-16,
+        "D_I_difference_from_full_cube_sum": -3.1086244689504383e-15
+      }
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "beta": 0.221654626,
+  "boundary": "free",
+  "fields": [
+    1,
+    2
+  ],
+  "method": "Same zero-field chains as 20261205 split-block-seam. Compute both costs together. Paired delete-chain jackknife matches earlier methodology; stratified jackknife treats different box sizes as independent and preserves within-size common-input covariance. Errors exclude missed histogram tails and temperature systematic error.",
+  "rows": [
+    {
+      "child_side": 8,
+      "chain_count": 8,
+      "samples_per_chain_child": [
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "samples_per_chain_parent": [
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "metrics": {
+        "rho": {
+          "value": 0.38917451275234627,
+          "paired_se": 0.005408390848842635,
+          "stratified_se": 0.00619365987217261
+        },
+        "epsilon": {
+          "value": 0.4,
+          "paired_se": 1.4686870114880517e-16,
+          "stratified_se": 2.0770370905276122e-16
+        },
+        "D_native": {
+          "value": 0.10850262486012108,
+          "paired_se": 0.0064067732770412495,
+          "stratified_se": 0.0064067732770412495
+        },
+        "D_uniform": {
+          "value": 0.12217437390265484,
+          "paired_se": 0.0038169901749757038,
+          "stratified_se": 0.003712223193962225
+        },
+        "D_split": {
+          "value": 0.11983102778801769,
+          "paired_se": 0.005649419106907347,
+          "stratified_se": 0.0059454043013149
+        },
+        "split_minus_uniform": {
+          "value": -0.002343346114637157,
+          "paired_se": 0.002864287891672554,
+          "stratified_se": 0.002864206220407015
+        },
+        "uniform_minus_native": {
+          "value": 0.013671749042533765,
+          "paired_se": 0.007863211251192808,
+          "stratified_se": 0.007056505299098785
+        },
+        "S_total": {
+          "value": 0.011328402927896608,
+          "paired_se": 0.009468915793485303,
+          "stratified_se": 0.008449828516546746
+        },
+        "child_d": {
+          "value": 0.3875351589517484,
+          "paired_se": 0.017695598718950514,
+          "stratified_se": 0.017695598718950514
+        },
+        "linear_extra": {
+          "value": 0.4627970397040424,
+          "paired_se": 0.020248673526590447,
+          "stratified_se": 0.017615749785686256
+        },
+        "split_over_half_linear_extra": {
+          "value": -0.010126884632346487,
+          "paired_se": 0.012265954333885632,
+          "stratified_se": 0.012312861373627715
+        },
+        "uniform_over_half_linear_extra": {
+          "value": 0.05908313091750464,
+          "paired_se": 0.03314174019881545,
+          "stratified_se": 0.029908982811394424
+        },
+        "S_over_half_linear_extra": {
+          "value": 0.048956246285158156,
+          "paired_se": 0.040158530793076505,
+          "stratified_se": 0.03568584306356763
+        },
+        "native_minus_split_F1": {
+          "value": 0.0013321986823253695,
+          "paired_se": 0.0011644365126978386,
+          "stratified_se": 0.0010742198389952283
+        },
+        "native_minus_split_F2": {
+          "value": 0.016657197657198086,
+          "paired_se": 0.014073083097215448,
+          "stratified_se": 0.012692731767960944
+        }
+      },
+      "cost_covariance_order": [
+        "split_minus_uniform",
+        "uniform_minus_native",
+        "S_total"
+      ],
+      "cost_covariance_paired": [
+        [
+          8.204145126382005e-06,
+          9.813064998424116e-06,
+          1.801721012480612e-05
+        ],
+        [
+          9.813064998424116e-06,
+          6.183009118088517e-05,
+          7.164315617930929e-05
+        ],
+        [
+          1.801721012480612e-05,
+          7.164315617930929e-05,
+          8.966036630411541e-05
+        ]
+      ],
+      "cost_covariance_stratified": [
+        [
+          8.203677273018237e-06,
+          6.700828824909559e-06,
+          1.4904506097927797e-05
+        ],
+        [
+          6.700828824909559e-06,
+          4.979426703620923e-05,
+          5.649509586111879e-05
+        ],
+        [
+          1.4904506097927797e-05,
+          5.649509586111879e-05,
+          7.139960195904657e-05
+        ]
+      ],
+      "field_covariance_order": [
+        "native_minus_split_F1",
+        "native_minus_split_F2"
+      ],
+      "field_covariance_stratified": [
+        [
+          1.153948262490934e-06,
+          1.3521126246776665e-05
+        ],
+        [
+          1.3521126246776665e-05,
+          0.00016110543973340495
+        ]
+      ]
+    },
+    {
+      "child_side": 16,
+      "chain_count": 8,
+      "samples_per_chain_child": [
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "samples_per_chain_parent": [
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "metrics": {
+        "rho": {
+          "value": 0.42056996712364675,
+          "paired_se": 0.009116513196040513,
+          "stratified_se": 0.007473773999615176
+        },
+        "epsilon": {
+          "value": 0.4,
+          "paired_se": 1.4686870114880517e-16,
+          "stratified_se": 2.0770370905276122e-16
+        },
+        "D_native": {
+          "value": 0.10702210334760132,
+          "paired_se": 0.009454702081469552,
+          "stratified_se": 0.009454702081469552
+        },
+        "D_uniform": {
+          "value": 0.11172385696393139,
+          "paired_se": 0.004742332034506122,
+          "stratified_se": 0.005389464654298948
+        },
+        "D_split": {
+          "value": 0.11669957621981997,
+          "paired_se": 0.005388283993528416,
+          "stratified_se": 0.0053046840853070995
+        },
+        "split_minus_uniform": {
+          "value": 0.004975719255888578,
+          "paired_se": 0.0033963217813919016,
+          "stratified_se": 0.0033647355150861137
+        },
+        "uniform_minus_native": {
+          "value": 0.004701753616330073,
+          "paired_se": 0.012787300773236353,
+          "stratified_se": 0.011081475557970696
+        },
+        "S_total": {
+          "value": 0.009677472872218651,
+          "paired_se": 0.012410530008860136,
+          "stratified_se": 0.011045842889891152
+        },
+        "child_d": {
+          "value": 0.29496052352843893,
+          "paired_se": 0.02387761303654215,
+          "stratified_se": 0.02387761303654215
+        },
+        "linear_extra": {
+          "value": 0.4113685541506482,
+          "paired_se": 0.027480746200920277,
+          "stratified_se": 0.0337335255055925
+        },
+        "split_over_half_linear_extra": {
+          "value": 0.02419105303837302,
+          "paired_se": 0.0168621180748783,
+          "stratified_se": 0.017232520331274793
+        },
+        "uniform_over_half_linear_extra": {
+          "value": 0.022859081322041126,
+          "paired_se": 0.06115387653533894,
+          "stratified_se": 0.05325372422500846
+        },
+        "S_over_half_linear_extra": {
+          "value": 0.04705013436041415,
+          "paired_se": 0.058335058915871596,
+          "stratified_se": 0.052647804452684396
+        },
+        "native_minus_split_F1": {
+          "value": 0.0010750572204782927,
+          "paired_se": 0.0013348073017539024,
+          "stratified_se": 0.001223489579106538
+        },
+        "native_minus_split_F2": {
+          "value": 0.013977701754131822,
+          "paired_se": 0.01771051833873206,
+          "stratified_se": 0.015873195370230523
+        }
+      },
+      "cost_covariance_order": [
+        "split_minus_uniform",
+        "uniform_minus_native",
+        "S_total"
+      ],
+      "cost_covariance_paired": [
+        [
+          1.153500164275706e-05,
+          -1.0514403803575065e-05,
+          1.0205978391819985e-06
+        ],
+        [
+          -1.0514403803575065e-05,
+          0.00016351506106521106,
+          0.00015300065726163596
+        ],
+        [
+          1.0205978391819985e-06,
+          0.00015300065726163596,
+          0.00015402125510081797
+        ]
+      ],
+      "cost_covariance_stratified": [
+        [
+          1.1321445086481816e-05,
+          -6.054950240112421e-06,
+          5.266494846369397e-06
+        ],
+        [
+          -6.054950240112421e-06,
+          0.00012279910054190197,
+          0.00011674415030178956
+        ],
+        [
+          5.266494846369397e-06,
+          0.00011674415030178956,
+          0.00012201064514815893
+        ]
+      ],
+      "field_covariance_order": [
+        "native_minus_split_F1",
+        "native_minus_split_F2"
+      ],
+      "field_covariance_stratified": [
+        [
+          1.4969267501822936e-06,
+          1.923731426453319e-05
+        ],
+        [
+          1.923731426453319e-05,
+          0.00025195833126150774
+        ]
+      ]
+    }
+  ],
+  "small_exact": [
+    {
+      "child_side": 1,
+      "rho": 0.2643250941039873,
+      "epsilon": 0.4,
+      "D_native": 0.23672171009926712,
+      "D_uniform": 0.241892857160799,
+      "D_split": 0.24189285716079767,
+      "split_minus_uniform": -1.3322676295501878e-15,
+      "uniform_minus_native": 0.005171147061531878,
+      "S_total": 0.0051711470615305455,
+      "child_d": 2.0,
+      "linear_extra": 1.10178655513135,
+      "split_over_half_linear_extra": -2.418376995699246e-15,
+      "uniform_over_half_linear_extra": 0.009386840014426202,
+      "S_over_half_linear_extra": 0.009386840014423784,
+      "native_minus_split_F1": 0.001190552557435609,
+      "native_minus_split_F2": 0.009933357291272982
+    },
+    {
+      "child_side": 2,
+      "rho": 0.30671875351873784,
+      "epsilon": 0.4,
+      "D_native": 0.16148071021593635,
+      "D_uniform": 0.15516953956437618,
+      "D_split": 0.1516575511152678,
+      "split_minus_uniform": -0.003511988449108383,
+      "uniform_minus_native": -0.006311170651560172,
+      "S_total": -0.009823159100668555,
+      "child_d": 0.7886994406353125,
+      "linear_extra": 0.5850363835841347,
+      "split_over_half_linear_extra": -0.012006051410316501,
+      "uniform_over_half_linear_extra": -0.02157530994190742,
+      "S_over_half_linear_extra": -0.03358136135222392,
+      "native_minus_split_F1": -0.0015737902839521034,
+      "native_minus_split_F2": -0.01611832023647697
+    }
+  ],
+  "small_exact_method": "Exact finite configuration sum by positive polynomial layer transfer (float64); 2^3 result independently brute-force checked."
+}
