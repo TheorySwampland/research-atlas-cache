@@ -89,6 +89,52 @@ def totals(exterior):
     return tuple(score / partition_function**2 for score in results)
 
 
+def verify_recross(exterior):
+    """Check the three-crossing gain on a 2x2x2 free cube for every half report."""
+    face = ((0, 1), (0, 2), (1, 3), (2, 3))
+    halves = face + tuple((u + 4, v + 4) for u, v in face)
+    seam = tuple((site, site + 4) for site in range(4))
+    cube = halves + seam
+    host = cube + exterior
+    size = 10 if exterior else 8
+    reports = defaultdict(lambda: [0, 0, Fraction()])
+    nonempty_closed_direct = 0
+    total = 0
+    for mask in range(1 << len(host)):
+        opened = {edge for i, edge in enumerate(host) if mask & (1 << i)}
+        weight = 2 ** len(set(components(size, opened)))
+        total += weight
+        report = frozenset(opened.intersection(halves))
+        labels = components(8, report)
+        left, right = labels[0], labels[4]
+        direct = {(u, v) for u, v in seam if labels[u] == left and labels[v] == right}
+        # Work on P for the path test, on H for the FK weight.
+        adjacency = defaultdict(set)
+        for u, v in opened.intersection(seam):
+            adjacency[labels[u]].add(labels[v])
+            adjacency[labels[v]].add(labels[u])
+        one = right in adjacency[left]
+        bank = adjacency[left]
+        for _ in range(2):
+            bank = {z for site in bank for z in adjacency[site]}
+        three = right in bank
+        bypass = any(
+            v != right and u != left and right in adjacency[u]
+            for v in adjacency[left]
+            for u in adjacency[v]
+        )
+        raw = reports[report]
+        raw[0] += weight * one
+        raw[1] += weight * three
+        raw[2] += weight * Fraction(bypass, 2 ** len(direct))
+        if direct and bypass and not one:
+            nonempty_closed_direct += weight
+    assert nonempty_closed_direct
+    for one, three, predicted in reports.values():
+        assert three - one == predicted
+    return tuple(Fraction(sum(r[i] for r in reports.values()), total) for i in range(3))
+
+
 if __name__ == "__main__":
     isolated = totals(())
     ambient = totals(EXTERIOR)
@@ -96,3 +142,9 @@ if __name__ == "__main__":
     assert ambient[0] < ambient[1] < ambient[2] <= 4 * ambient[0]
     print("Isolated parent (lower, true, upper):", *isolated)
     print("Larger free host (lower, true, upper):", *ambient)
+    print("Cube (one, up to three, extra):", *verify_recross(()))
+    # A square on the exterior face provides a path from 0 to 4 outside P.
+    print(
+        "Extended cube (one, up to three, extra):",
+        *verify_recross(((0, 8), (8, 9), (9, 4))),
+    )
