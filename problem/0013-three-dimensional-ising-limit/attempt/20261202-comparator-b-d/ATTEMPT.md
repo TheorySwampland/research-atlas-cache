@@ -230,3 +230,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Compute the positive cubic connected precision coefficient on a weak reflected seam](work/closed-collar-weak-seam-cubic.md)
 
 [Prove the reflected cross-precision excess is positive at every seam strength](work/closed-collar-reflected-seam-score.md)
+
+[Reduce strip localization to a nonlinear magnetic prediction residual](work/closed-collar-strip-prediction.md)
