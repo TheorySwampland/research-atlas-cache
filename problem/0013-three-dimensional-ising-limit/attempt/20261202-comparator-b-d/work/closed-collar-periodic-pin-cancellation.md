@@ -1,0 +1,20 @@
+# Exact same-side cancellation on the periodic double cap
+
+The symmetric two-pin term on a **whole** planar collar admits a sharper cancellation than matching individual shifted edges on a finite patch. A toroidal slab gives a closed pair of flat caps without any fold. For that geometry the two-pin conditional covariance alone carries the path-integrated Ward signal, up to a two-gradient error. At every path time the signed precision insertion also vanishes on each same-side block. These are exact flat identities, not a claim that a Euclidean cut-out inherits the cancellation at its rim.
+
+## Geometry and signed block identity
+
+Use a periodic three-dimensional nearest-neighbor host of linear size proportional to \(R\). Choose a slab \(U\) between two planes normal to \(e_3\) with both slab widths greater than two. Translate every site of \(U\) one step in \(e_1\) and fix \(L=U^c\). This permutation \(P\) preserves all bonds off the two caps. Its inverse gives the opposite rewire; the common-deletion path has separate \(U,L\) at time zero. Let \(J_t\) be the same reference path with *unshifted* cap crossings, of strength \(t\beta_c\), and all other bonds unchanged. Then the two actual paths have precisions and bare couplings \(K_{t,\pm}=P^{\pm1} K_t P^{\mp1}\) and \(J_{t,\pm}=P^{\pm1}J_t P^{\mp1}\).
+
+In the tangential Fourier transform the two same-side blocks of \(K_{t,+}-K_{t,-}\) vanish exactly: the two slab blocks commute with every tangential translation and both traces see the same conjugation on each diagonal block. Across \(U,L\) the difference is \(2i\sin(k_1)K_t^{UL}(k)\), with the sign determined by the Fourier convention, and the reverse block is its adjoint. This holds also for \(J\) and for \(\partial_t(K+J)\), hence for the summed signed \(K_{t,\pm}U_{t,\pm}K_{t,\pm}\) in the [precision identity](closed-collar-precision-transport.md). No individual sign or size of an inverse-covariance coefficient is required. At \(t=0\), \(K_t^{UL}=0\) because the slab and complement are independent. The cross-block derivative is the only sector that can carry the mixed signal at nonzero tangential momentum.
+
+## Two gradients for the pin-mean terms, over each complete cap
+
+At any time the two bond correlations on a given cap coincide: use the translations along the cap and the two slab conjugations. Thus \(\alpha_t=q_t/(1+q_t)\) and \(\gamma_t=q_t/(1-q_t)\) are constant on it for both branches. The cap weights \(D_\pm\) are also constant. The two shifted cap graphs each match the full inner face bijectively with the full corresponding outer face, so they have equal degree **separately on each cap**. For original images \(v,w\) use the algebraic identity
+\[
+ (v_x+v_y)(w_x+w_y)
+ =2(v_xw_x+v_yw_y)-(v_x-v_y)(w_x-w_y).
+\]
+The first term cancels in the signed sum by equality of the whole-face degrees; the second term and the antisymmetric mode each have two original gradients. For example, uniformly at fixed \(t\) the absolute sum of the two signed pin-mean contributions is bounded by \(C_{f,g}\chi_R/R^2\) in Ward units, where \(\chi_R\) may here be taken as the periodic covariance row sum, \(A_R^2=R^3\chi_R\). This follows from \(O(R^2)\) cap edges and original first differences \(O(\chi_R/(R A_R))\), by moving the differences onto the test functions. Thus the two-pin conditional covariance difference, not the explicit pin means, carries the flat periodic two-point signal in any regime with \(\chi_R/R^2\to0\); this statement about the integral remains distinct from a local stress construction.
+
+For a finite square cap patch the matching need not preserve the degree at its rim. A single bounded endpoint shift in the weights costs \(O(M_R^2/R)\) per pair, which is \(O(\chi_R/R)\), not \(O(\chi_R/R^2)\), after multiplying by the area and Ward factor. Whole-cap cancellation cannot be inferred from local edge pairing or from the magnetization comparison alone. In Euclidean space one must recover degree balance across the adjoining folds or estimate the signed rim contribution independently.
