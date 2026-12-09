@@ -30,9 +30,9 @@ $$
  \le\beta_c .                                                       \tag{3}
 $$
 
-下端由有限盒的 Lebowitz 微分上界沿正尾积分得到，磁化率上界为 $\chi_{\rm nn}(s)/(1-s\lambda\chi_{\rm nn}(s))$，再耗尽自由盒。上端在无限格只留最近邻项即可。也有 $b_*\ge1/(6+\lambda)$，因为总键强小于一时高温路径的行和可求和。固定 $\lambda,m$ 的核指数可和；射线在临界以下的有限磁化率是通常的锐性结论。式 (3) 给出的 $d$ 区间为 $[\beta_c-\beta_c/(1+\lambda K_\infty(0,e_1))+\delta,\ \beta_c-s+\delta]$。旧稿针对另一条硬化射线的 $O(g^{-2})$ 温差没有进入这里。[前次磁化率夹逼 (10)–(15)](../20261208-fast-decaying-interaction/compensation.md) · [Duminil-Copin 与 Tassion 的锐性定理](https://arxiv.org/abs/1502.03050)
+下端由有限盒的 Lebowitz 微分上界沿正尾积分得到，磁化率上界为 $\chi_{\rm nn}(s)/(1-s\lambda\chi_{\rm nn}(s))$，再耗尽自由盒。上端在全格只留最近邻项即可。也有 $b_*\ge1/(6+\lambda)$，因为总键强小于一时高温路径的行和可求和。固定 $\lambda,m$ 时核指数可和，临界以下的有限磁化率由相变锐性保证。式 (3) 给出的 $d$ 区间为 $[\beta_c-\beta_c/(1+\lambda K_\infty(0,e_1))+\delta,\ \beta_c-s+\delta]$，可用于随 $R$ 改变的尾长。[前次磁化率夹逼 (10)–(15)](../20261208-fast-decaying-interaction/compensation.md) · [Duminil-Copin 与 Tassion 的锐性定理](https://arxiv.org/abs/1502.03050)
 
-记 $P,H,F$ 依次为同一 $D$ 上 $(\beta_c,0),(\kappa,0),(\kappa,a)$ 的原自旋二点矩阵。带下标的 $I_F,S_F$ 等总在同一批原格位置求和。$H$ 是只削弱局键的中间模型，与高斯精度矩阵 $H_{m,D}$ 的两个下标相区别。
+记 $P,H,F$ 依次为同一 $D$ 上 $(\beta_c,0),(\kappa,0),(\kappa,a)$ 的原自旋二点矩阵。带下标的 $I_F,S_F$ 等总在同一批原格位置求和。$H_{m,D}$ 专指高斯精度矩阵。以下 GKS 指铁磁自旋积的非负协方差不等式，MMS 指比较不同位移二点的空间反射不等式，FKG 指单调函数的正相关性。$X\asymp Y$ 表示两者之比在所述参数范围内有正常数上下界，$X\gtrsim Y$ 只要求下界。
 
 ## 调后模型自身的壳下界
 

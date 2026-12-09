@@ -35,7 +35,7 @@ $$
         \exp\!\left[-\sum_i W(tv_i+\xi_i)\right],                  \tag{16}
 $$
 
-其中 $\gamma_{C_\perp}$ 是正交补上的中心高斯。主模的二次项恰好抵消。函数 $s\mapsto W(\sqrt s)$ 单调且凸，$\xi\perp v$，故 $\sum_i W(tv_i+\xi_i)\ge N W(|t|/\sqrt N)\ge c\min(t^4/N,t^2)$。反向在 $|t|\le2N^{1/4}$ 用 $W(u)\le C u^4$、$\sum v_i^4\le C/N$ 和 $\mathbb E_\gamma\sum\xi_i^4\le C N/R^4$。当 $M^3/R=o(1)$ 时，Jensen 给 (16) 的高斯平均权至少为正常数。因此归一化积分 $\asymp N^{1/4}$，在 $N^{1/4}\le |t|\le2N^{1/4}$ 也有固定概率；$\mathbb E t^2\asymp\sqrt N$，每个固定 $k$ 有 $\mathbb E|t|^k\le C_k N^{k/4}$。积分 $t$ 后，$\xi$ 的边缘密度至多为 $C\,d\gamma_{C_\perp}$。
+其中 $\gamma_{C_\perp}$ 是正交补上的中心高斯。主模的二次项恰好抵消。函数 $s\mapsto W(\sqrt s)$ 单调且凸，$\xi\perp v$，故 $\sum_i W(tv_i+\xi_i)\ge N W(|t|/\sqrt N)\ge c\min(t^4/N,t^2)$。反向在 $|t|\le2N^{1/4}$ 用 $W(u)\le C u^4$、$\sum v_i^4\le C/N$ 和 $\mathbb E_\gamma\sum\xi_i^4\le C N/R^4$。当 $M^3/R=o(1)$ 时，Jensen 给 (16) 的高斯平均权至少为正常数。因此归一化积分 $\asymp N^{1/4}$，$N^{1/4}\le |t|\le2N^{1/4}$ 的概率亦有固定下界。由此 $\mathbb E t^2\asymp\sqrt N$，每个固定 $k$ 有 $\mathbb E|t|^k\le C_k N^{k/4}$。积分 $t$ 后，$\xi$ 的边缘密度至多为 $C\,d\gamma_{C_\perp}$。
 
 利用 $\tanh$ 的 Lipschitz 常数一及三阶余项，
 

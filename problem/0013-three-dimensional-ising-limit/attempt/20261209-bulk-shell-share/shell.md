@@ -19,7 +19,7 @@ $$
  \le \frac{a\nu_m\,\chi_*^2}{1-a\chi_*}.                            \tag{6}
 $$
 
-确实 $H\le P$，Lebowitz 积分比较逐元给 $F-H\le\sum_{j\ge1}(HaK^\circ)^j H$。第一个尾因子满足 $\|g_H K^\circ\|_2\le\chi_*\nu_m$，随后 $\|H\|_{2\to2}\le\chi_*$、$\|K^\circ\|_{2\to2}\le1$。对级数求和即得 (6)，也可处处把 $\chi_*$ 换为 $\chi_*(H)$。若先在 $P$ 上单独加尾，同式把 $H$ 换为 $P$。从 $P$ 同时降温和加尾的总改变量还含 $g_P-g_H$。[原矩阵微分比较 (11)–(12)](../20261208-fast-decaying-interaction/compensation.md)
+确实 $H\le P$，Lebowitz 积分比较逐元给 $F-H\le\sum_{j\ge1}(HaK^\circ)^j H$。第一个尾因子满足 $\|g_H K^\circ\|_2\le\chi_*\nu_m$，随后 $\|H\|_{2\to2}\le\chi_*$、$\|K^\circ\|_{2\to2}\le1$。对级数求和即得 (6)，也可处处把 $\chi_*$ 换为 $\chi_*(H)$。若先在 $P$ 上单独加尾，同式把 $H$ 换为 $P$。从 $P$ 同时降低近邻逆温和加尾的总改变量还含 $g_H-g_P$。[原矩阵微分比较 (11)–(12)](../20261208-fast-decaying-interaction/compensation.md)
 
 以 $G_c,q,u_r$ 分别记原无限临界二点、轴向二点 $q(r)=G_c(0,re_1)$、盒磁化率 $u_r=\sum_{Q_r}G_c(0,x)$。在所有原场子列高斯的反设下，仓内反泡图给
 
@@ -81,7 +81,7 @@ $$
  \le C\min(1,m^{3/2})(1+m^2 L^2)\|g_H\|_1.                        \tag{11}
 $$
 
-特别地，$mR\asymp1,\ L=MR$ 且 $M$ 固定，所有真临界或高温侧补偿均有 $D_{\rm tail}\le C_M R^{-3/2}\|g_H\|_1$；(7) 使它为 $o(\sqrt{B_R})$。从 $g_H\le g_P$ 立即得到可从下方传回的有限盒界
+特别地，$mR\asymp1,\ L=MR$ 且 $M$ 固定时，所有真临界或高温侧补偿均有 $D_{\rm tail}\le C_M R^{-3/2}\|g_H\|_1$，由 (7) 这就是 $o(\sqrt{B_R})$。从 $g_H\le g_P$ 得到可从下方传回的有限盒界
 
 $$
  \sqrt{S_P/I_P}\ \ge\
@@ -107,11 +107,11 @@ $$
  0\le B_R-I_P\le 2b_h u_R .                                        \tag{14}
 $$
 
-六面各用一次逐对的出面损失；平方差用 $2G_c$ 乘一次损失。若 $L=MR,\ M>2$ 固定，MMS 给 $b_h\le C_M u_{2L}/R^3$。在 (7) 下 $I_P/B_R\to1$。另一种对有限热预算的保证来自 $|\partial_\kappa\|g\|_2|\le6\chi_*\|g\|_2$（全盒行向量）。积分后舍去 $Q_R$ 外至多 $B_L-B_R$ 的平方和，得 $I_H\ge e^{-12d\chi_*} I_P-(B_L-B_R)$。因此 $d\chi_*=O(1)$ 已能保内盒固定比例。[六面反射 QB6–QB10](../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [前次平均平方泡的热损失](../20261205-local-interaction-tuning/multiscale-return/bubble.md)
+六面各用一次逐对的出面损失，平方差用 $2G_c$ 乘一次损失。具体地，关于外层面 $T$ 的反射 $\vartheta_T$ 贡献至多 $2G_c(0,\vartheta_T x)$。因一枚源固定在盒心，对 $x\in Q_s$ 可将 $b_h$ 改紧为 $12q(2(L+1)-s)$。在内盒该量至多 $12q(R)\le C u_R/R^3$，故全高斯反设下 $I_P/B_R\to1$ 对全部 $L\ge2R$ 一致。另一种对有限热预算的保证来自 $|\partial_\kappa\|g\|_2|\le6\chi_*\|g\|_2$（全盒行向量）。积分后舍去 $Q_R$ 外至多 $B_L-B_R$ 的平方和，得 $I_H\ge e^{-12d\chi_*} I_P-(B_L-B_R)$。因此在固定 $M$ 的反设下，$d\chi_*=O(1)$ 已能保内盒固定比例。[六面反射 QB6–QB10](../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [前次平均平方泡的热损失](../20261205-local-interaction-tuning/multiscale-return/bubble.md)
 
 还有两种情形可直接排除调后正份额，取固定 $M>2$、$mR\asymp1$。
 
-* 若 $aR^{3/2}\to\infty$，(8) 使 $S_F=o(1)$，而 $I_F\ge1$。若仅有 $\liminf aR^{3/2}>0$，则 $S_F=O(1)$。在 $d\to0$ 的子列，任意固定小盒的 $H$ 趋近原临界相应的自由盒；依次扩大这些小盒，原三维临界泡发散，故 $I_H\to\infty$。在 $d$ 远离零的子列，$H$ 的无限磁化率有界，MMS 给 $\sqrt{S_H}\le C R^{-3/2}\chi_{\rm nn}(\kappa)$，(11) 也至多是这个量级，故 $S_F=o(1)$。[三维临界泡发散，定理 1.8](https://arxiv.org/html/2404.05700v2#S1.SS2.SSSx3)
+* 若 $aR^{3/2}\to\infty$，(8) 使 $S_F=o(1)$，而 $I_F\ge1$。若仅有 $\liminf aR^{3/2}>0$，则 $S_F=O(1)$。在 $d\to0$ 的子列，可以先把 $H$ 限制在任意固定小盒内取参数极限，再扩大这些小盒。原三维临界泡发散，故 $I_H\to\infty$。在 $d$ 远离零的子列，$H$ 的无限磁化率有界，MMS 给 $\sqrt{S_H}\le C R^{-3/2}\chi_{\rm nn}(\kappa)$，(11) 也至多是这个量级，故 $S_F=o(1)$。[三维临界泡发散，定理 1.8](https://arxiv.org/html/2404.05700v2#S1.SS2.SSSx3)
 * 若只用全高斯反设，仓内热估计给 $\chi_{\rm nn}(\beta_c-d)=d^{-1+o(1)}$ 于 $d\downarrow0$。故对固定 $\epsilon>0$，$d\ge R^{-3/2+\epsilon}$ 时，上一个磁化率估计仍使 $S_F=o(1)$。$d\le R^{-3/2-\epsilon}$ 时，由 (7)、$u_{2L}=R^{3/2+o(1)}$ 和 (14) 则有 $I_H/B_R\to1$。两者之间的温差不能用这些幂界直接结算。[原高温磁化率 (2)](../20261205-thermal-variance-window/ATTEMPT.md)
 
-在附加尾形 $q(r)\asymp r^{-3/2}(\log r)^\alpha,\ \alpha\ge0$ 下，真阈值还可覆盖全部尾强。仅余 $a<R^{-3/2}$。若 $d>0$，阈值必须有 $a\chi_{\rm nn}(\kappa)\ge1$，否则沿同一射线略升逆温仍可用 (3) 的有限行和界。仓内给 $\chi_{\rm nn}(\beta_c-d)\le C d^{-1}(\log(1/d))^{2\alpha+1}$，故 $d\le C R^{-3/2}(\log R)^{2\alpha+1}$（$d<R^{-2}$ 时直接成立）。在 (14) 取 $s=\lfloor R/(\log R)^K\rfloor$，$K$ 固定且充分大。此时 $B_s/B_R\to1$、$B_{2L}/B_R\to1$、$d u_s=o(1)$，得到 $S_F/I_F\to0$。一般尾形下尚余 $aR^{3/2}\to0,\ d=R^{-3/2+o(1)}$ 且 $I_F/B_R\to0$ 的候选列；这些是有正调后份额的必要条件。[对数幂热界及历史泡 (6)–(7)](../20261205-thermal-variance-window/ATTEMPT.md)
+在附加尾形 $q(r)\asymp r^{-3/2}(\log r)^\alpha,\ \alpha\ge0$ 下，真阈值还可覆盖全部尾强。仅余 $a<R^{-3/2}$。若 $d>0$，阈值必须有 $a\chi_{\rm nn}(\kappa)\ge1$，否则沿同一射线略升逆温仍可用 (3) 的有限行和界。仓内给 $\chi_{\rm nn}(\beta_c-d)\le C d^{-1}(\log(1/d))^{2\alpha+1}$，故 $d\le C R^{-3/2}(\log R)^{2\alpha+1}$（$d<R^{-2}$ 时直接成立）。在 (14) 取 $s=\lfloor R/(\log R)^K\rfloor$，$K$ 固定且充分大。此时 $B_s/B_R\to1$、$B_{2L}/B_R\to1$、$d u_s=o(1)$，得到 $S_F/I_F\to0$。一般尾形下，调后份额若沿一列有固定正下界，必要条件为 $aR^{3/2}\to0,\ d=R^{-3/2+o(1)}$ 且 $I_F/B_R\to0$。[对数幂热界及历史泡 (6)–(7)](../20261205-thermal-variance-window/ATTEMPT.md)
