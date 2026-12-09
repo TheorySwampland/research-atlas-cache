@@ -244,3 +244,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Reduce diagonal shear-string variance to a reflection-positive line pressure](work/flat-shear-line-pressure.md)
 
 [Certify positive critical line pressure and compute the finite stencil diagonal rate](work/flat-shear-positive-line-pressure.md)
+
+[Rule out signed variance cancellation by conditioning on rung signs and isolating endpoint pairs](work/flat-shear-endpoint-variance.md)
