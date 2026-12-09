@@ -216,3 +216,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Average translated collars to reduce the signed endpoint cost](work/closed-collar-translated-precision-average.md)
 
 [Use frequency bands to control a single collar’s signed endpoint cost](work/closed-collar-precision-frequency.md)
+
+[Use monotone deletion branches and a collar-port transport budget](work/closed-collar-monotone-precision-path.md)
