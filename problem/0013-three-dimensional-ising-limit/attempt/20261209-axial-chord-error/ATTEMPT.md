@@ -1,9 +1,9 @@
 # 原格轴向三距离的单侧弦差
 
 * **目标**　在三维最近邻、单位耦合、零场、精确临界的无限自由 Ising 态中，估计 $q(n)=\langle\sigma_0\sigma_{ne_1}\rangle$ 的加权弦差负部。
-* **路线**　在原轴转移谱和带源 FK 图上直接比较 $n,2n,3n$，并从较短轴距构造 $q(3n)$ 的下界。
-* **状态**　已得到能按题设权重求和的短区间重建误差。原模型的弦差负部可和性仍待证明。
-* **结论**　单靠已发表的原格估计，就能在每个充分大 $n$ 用 $[n,2n]$ 内 $O(\log n)$ 个轴两点下估 $q(3n)$，并使对数误差在整个目标级数中绝对可和。[短区间下界](short-interval.md)
+* **路线**　在 $n,2n,3n$ 上比较原两点的转移方差，在同一长连接的两端测量轴向与横向的键协方差，再把结果代回旧稿的部分和。
+* **状态**　已得到真实两点的严格三距离估计。原模型的弦差负部可和性仍待证明。
+* **结论**　仅用已发表的输入，可在正比例的整段格距上严格改进轴向对数凸性。接用仓内原格谱估计后，全尺度下界在库仑值 $4/3$ 以上补回一笔二次余量，仍缺控制一次项的估计。用仓内标记泡的振幅记录，旧稿用于排除 $p_*=3/2$ 的条件还能从部分和有界放宽为式 (A)。
 
 取 $\theta=\log 2/\log 3$，所有对数均为自然对数。记
 
@@ -12,4 +12,45 @@ c_n=(1-\theta)\log q(n)+\theta\log q(3n)-\log q(2n),\qquad
 P(N)=\sum_{n=2}^{N}\frac{\log n}{n}(-c_n)_+ .
 $$
 
-旧稿式 (5) 正是 $\sup_N P(N)<\infty$。它先由不带 $\log n$ 的带号和选择协方差，再用负部的一阶矩控制纯幂振幅的上端。结合仓内的 $\limsup n^{3/2}q(n)=\infty$，得 $p_*=\liminf[-\log q(n)]/\log n<3/2$。此后非高斯子列使用分离四窗的四点下界。这些蕴含保留原稿的证明状态。[旧稿式 (1)–(5)](https://github.com/ACACIA0047/ising-model-cache/blob/d372d229/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md) · [严格幂分支及其非高斯子列](../20261205-four-source-bubble/four-point.md)
+旧稿式 (5) 正是 $\sup_N P(N)<\infty$。它先由不带 $\log n$ 的带号和选择协方差，再用负部的一阶矩控制纯幂振幅的上端。结合仓内的 $\limsup n^{3/2}q(n)=\infty$，得 $p_*=\liminf[-\log q(n)]/\log n<3/2$。此后非高斯子列使用分离四窗的四点下界。这些蕴含保留原稿的证明状态。[旧稿式 (1)–(5)](https://github.com/ACACIA0047/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md) · [严格幂分支及其非高斯子列](../20261205-four-source-bubble/four-point.md)
+
+## 同一部分和的新端点判据
+
+$$
+\boxed{\quad P(N)=o\!\left(\sqrt{\log\log N\,\log\log\log N}\right)
+  \quad\Longrightarrow\quad p_*<3/2 .\quad} \tag{A}
+$$
+
+证明给出 $P$ 的一个尾部积分对 $\log(n^{p_*}q(n))$ 的上盖。若 $p_*=3/2$，实际轴振幅的标记宽环下界就迫使 $P(N)/\sqrt{\log\log N\,\log\log\log N}$ 有严格正的上极限。本步使用仓内尚待独立复核的标记电流估计。式 (A) 的前件还使不带 $\log n$ 的负部可和，因此保留旧稿的协方差唯一性和严格幂分支的非高斯子列。三维原模型是否满足前件仍待判定。[部分和与振幅的比较 (2)–(6)](endpoint-cost.md)
+
+## 原格的三距离估计
+
+写 $x_n=2q(2n)/q(n)$、$J_n=q(n)q(3n)/q(2n)^2$、$\alpha=2-\log3/\log2$。精确有
+
+$$
+(-c_n)_+=\theta\left[\log\frac{(4/3)x_n^{-\alpha}}{J_n}\right]_+ .
+$$
+
+| 输入 | 同一组 $n,2n,3n$ 的结论 |
+| --- | --- |
+| 正转移、临界多项式下界及已发表的正则环定理 | 每个充分大的 $J$，在 $J\le j\le3J$ 至少 $\gamma J$ 个指标上，所有 $3\cdot2^j/4\le n\le2^j$ 同时有 $J_n\ge1+\eta$ 和 $x_n/2\le1-\delta$，常数一致。[证明 (1)–(5)](regular-scale.md) |
+| 再用 Qiu 的旋转预印本 | 在 $n^3q(n)\ge\zeta\chi_n$ 的尺度上，$\liminf J_n\ge4/3$、$\limsup x_n\le1$。这覆盖上述正则环，尚无可和的趋近速度。这里 $\chi_n=\sum_{\lVert y\rVert_\infty\le n}G(y)$。[原轴点的极限比较 (6)](regular-scale.md#公开的旋转预印本给出的库仑系数) |
+| 仓内逐点 Yukawa 展开与全尺度壳比较 | 所有充分大的 $n$ 有 $J_n\ge(4/3)[1+a(1-x_n)_+^2]-Cn^{-1/2}$。剩余格点误差的绝对值乘 $(\log n)/n$ 可和。[平方余量 (1)](three-radius.md) |
+| 再用仓内反泡四点下界、库仑场刚性及精细的格差估计 | 置 $b_n=n^3q(n)^2/\sum_{\lVert y\rVert_\infty\le n}G(y)^2$。每个充分大 $n$ 有 $1-x_n\ge c b_n$ 且 $J_n\ge(4/3)[1+c'(1-x_n)^2]$，已可吸收格点误差。[逐宽估计 (5)–(6)](three-radius.md#由原四点约束入口的质量损失) |
+
+当 $x_n=1-\delta_n$ 且 $\delta_n\downarrow0$，使 $c_n\ge0$ 所需的因子为 $1+\alpha\delta_n+O(\delta_n^2)$。要证题设级数，可以允许上述阈值被违反，但这些违反的**正部**必须按原权重计费。先前的 $n,2n,4n$ 下界以及不按符号求和的尺度平均都不能直接支付这笔费用。[三距离阈值 (4) 及与旧 (Y4a) 的比较](three-radius.md)
+
+## 可直接估计的原模型观测
+
+* **相邻轴点。** 令 $A_j=\log[q(j-1)q(j+1)/q(j)^2]/\log[j^2/(j^2-1)]$。$-c_n$ 恰是 $A_j$ 的外段均值减内段均值，再乘同一正权。两段在 $(1+1/\theta)n$ 分开，$3n$ 之后的整条尾部可由格距 $3n-1,3n$ 的斜率精确收回。原格上 $\sum_{j\ge2}(\log j)(A_{j+1}-A_j)_+<\infty$ 已足够。[离散恒等式 (1)–(5)](scale-comparison.md)
+* **条件键协方差。** 给定 $0\leftrightarrow je_1$，在两端各放一条同向的轴键或横键。轴键协方差非正，横键协方差非负。接用仓内格差与壳比较后，二者各为 $j^{-2}$ 量级。$-c_n$ 与两方向之和在 $n<j<3n$ 上的三角加权和之差为 $O(1/n)$，故只需控制这项带号和的正部。两种大小在一列真实半径上的主系数已经匹配。[精确 Edwards–Sokal 恒等式、等价判据及子列](bond-response.md)
+* **原谱。** 对原轴转移能量谱取 $B(m)=\int(m-E)_+^3\,d\nu(E)$、$s(m)=mB'(m)/B(m)$。$P(\infty)$ 受 $(-s')_+$ 的正核积分上盖，低能处的精确权为 $\tfrac12\log2\,\log(3/2)\log(1/m)(1+o(1))$。该步只用原格正谱与已发表的多项式界，尚缺低能斜率的向下变差估计。[正核界 (S1) 与定号时的双向判定 (S6)](spectrum.md)
+* **有限截面。** 用 $[n,2n]$ 内至多 $m+2$ 个真实两点得到 $0\le q(3n)-L_{n,m}\le4e^{-m/2}q(n)$。只用公开的输入取 $m=\lceil8\log(2+n)\rceil$ 即可。即使采用横向自由、半宽 $n^2(1+\log n)^4$ 向上取整的有限转移矩阵，也能将从 $N$ 起的加权总误差控制为 $O((\log N)^{-2})$。该归约保留精确 $\beta_c$。[短区间与自由横截面](short-interval.md)
+
+## 证明边界与核验
+
+单靠固定领先幂和正有限振幅也不能推出可和性。对一个立方格正谱高斯场取符号，可以让次领先振荡在归一化后趋于零，而相同的 $P(N)$ 按 $\log\log N$ 或 $\log\log\log N$ 发散。这检验了估计所需的精度。该自旋场和原题的最近邻 Ising Gibbs 律是不同模型。[对照核及明确系数 (2)](comparison-kernel.md)
+
+外部文献中，Duminil-Copin–Panis 的反射电流式 (1.13) 把 $q(n)$ 与内盒历史相连，给出了端点比较所需的幂界。Qiu 定理 A 使用盒磁化率单位，原文 §7 将径向齐次性列为开放问题。Panis 的 FK 初生无穷簇定理控制给定长连接后的固定局部观测。Pei 于 2026 年 12 月 8 日公布的一臂上界及边密度混合估计控制临界边界影响。所查结果中，尚未找到能直接控制上述两端条件键协方差的带号和或 $P(\infty)$ 的定理。[反射电流定理 1.3](https://arxiv.org/html/2404.05700v2#S1.SS1) · [旋转定理及开放问题](https://arxiv.org/html/2611.35889v1#S7) · [FK 初生无穷簇](https://arxiv.org/abs/2406.15243) · [一臂及边混合定理](https://arxiv.org/html/2612.12311v1#S1.SS2)
+
+在本目录运行 `uv run python check.py`。一块 $6\times2$ 自由条带、$\tanh\beta=1/5$ 的自旋枚举、带源奇边枚举与条件 FK 枚举给出完全相同的移源矩。两组平行键的归一协方差分别约为 $-0.02877817$ 与 $+0.69279952$。另以精确有理数核验短距多项式，并用两种符号核验离散曲率恒等式。条带数据只用于检验公式。[核验脚本](check.py)
