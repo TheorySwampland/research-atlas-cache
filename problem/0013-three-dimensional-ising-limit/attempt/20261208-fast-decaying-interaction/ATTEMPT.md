@@ -55,4 +55,4 @@ $$
 
 独立终端为 `t11q`（`ising-wide-tail`，无父终端）。理论由 `gpt-6.2-astra`、`model_reasoning_effort=xhigh` 主持。首轮完成两步消元。Owner 明确“可计算”要求逐尺度的原磁观测量和累计误差后，主会话证明了背侧固定轨迹的预算并整合核验。三个理论协作者分别核算均匀正尾的热漂移、补偿递推、分隔面原源。本阶段在同一终端切到 Astra max，主会话推导式 (29) 的磁增量、两翼响应和右半体磁路。协作者分别推导远源振幅、清洁子图下界和右转移谱，并交叉核查关键估计。全程为解析推导，无数值实验或 Sol 数值终端。
 
-任务起点为 Owner 指定的[快衰减长程相互作用讨论](../../../../../research-discussion/zoo/ising-fast-decaying-interaction.zh.md)及[受控近似重整化讨论](../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)。
+任务起点为 Owner 指定的[快衰减长程相互作用讨论](input/fast-decaying-interaction.zh.md)及[受控近似重整化讨论](../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)。
