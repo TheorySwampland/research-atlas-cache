@@ -274,3 +274,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Uniform local contact lower bound for the reflected precision excess](work/closed-collar-reflected-contact-lower.md)
 
 [Optimal single-port subtraction in the reflected precision bound](work/closed-collar-optimal-contact.md)
+
+[Exact counterexample to monotonic reflected precision along the seam ray](work/closed-collar-nonmonotone-precision.md)
