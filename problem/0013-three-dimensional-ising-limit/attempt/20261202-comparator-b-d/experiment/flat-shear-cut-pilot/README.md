@@ -38,3 +38,25 @@ Reproduce from this directory:
 c++ -std=c++17 -O3 main.cpp -o /tmp/ising-cut-pilot
 ```
 Run `/tmp/ising-cut-pilot 4 4 0.22165 1` for the \(k_y=2\pi/4\) case. The final optional argument is the integer transverse Fourier index. See [raw output](result.txt).
+
+
+## Fixed physical geometry across three widths
+
+`scale.cpp` keeps the physical square width equal to one, so \(a=1/N\), and keeps the mode indices \((1,0)\), \((1,1)\) at every \(N\). The centered buffer is \(j=N\) layers on each side, and the offset is \(\lfloor N/2\rfloor\); thus the individual centered physical buffers are fixed and the asymmetric displacement is rounded only to the lattice. Both the native and exact shifts carry the same factor \(1/a\), which cancels from their ratio. All results below use the same trial coupling, \(0.22165\). For \(N=4\) the offset responses are compared at \((2,6)\), not at the earlier \(j=5\) placements.
+
+| \(N\) | Centered ratio, \((1,0)\) | Centered ratio, \((1,1)\) | Absolute difference between modes | Larger absolute cut drift |
+| --- | ---: | ---: | ---: | ---: |
+| 3 | \(-0.94909926\) | \(-0.94632047\) | \(0.00277879\) | \(0.00001373\) |
+| 4 | \(-0.95122799\) | \(-0.94868847\) | \(0.00253952\) | \(0.00005862\) |
+| 5 | \(-0.95217824\) | \(-0.95015534\) | \(0.00202290\) | \(0.00002761\) |
+
+The wavelength mismatch decreases on these three jointly scaled cylinders, but does not disappear at these sizes. The cut drift is smaller and nonmonotone; the \(N=3\) physical offset is \(1/3\), not \(1/2\). These points do not determine a power or distinguish a zero limit from a small nonzero limit. Each step is double precision and uses a trial temperature, not an estimate with certified critical-coupling error.
+
+The reduction to \(2^{N^2-1}\) states fixes one bit and uses the global spin-flip symmetry, retaining the even sign for the Perron vector, shear source and Poisson solve, and the odd sign for the magnetic states. In the latter sector the last factor of \(K\) maps a reduced vector \(a_s\) to \(a_s-e^{-2\beta}a_{\bar s}\), where \(\bar s\) complements the retained bits. The exact local [flip identity](../../work/flat-shear-transfer-current.md) gives \(D B D=D K J D\); applying the sparse \(J\) before a single \(K\) avoids one product transfer per bond. The \(N=3,4\) centered and displaced ratios agree with the full-spin direct-bond calculation to within \(10^{-11}\) when run at the same buffers and modes. Odd magnetic propagation is divided by \(0.6\) each step and the identical factor is removed from all compared pairings; the Poisson kernel itself remains the actual transfer. On the Mac, \(N=5\) used 14.44 s elapsed, 87.42 CPU-seconds including system time, and about 1.9 GB peak resident memory. The exponential state count still rules out interpreting this as a route to macroscopic simulation.
+
+```sh
+c++ -std=c++17 -O3 scale.cpp -o /tmp/ising-scaled-cut
+/tmp/ising-scaled-cut 5 0.22165
+```
+
+[Raw scaled data](scale-result.txt).
