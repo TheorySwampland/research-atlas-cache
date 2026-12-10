@@ -272,3 +272,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Obstruction to an absolute inverse-transport budget on the disconnected double cap](work/closed-collar-deletion-port-obstruction.md)
 
 [Uniform local contact lower bound for the reflected precision excess](work/closed-collar-reflected-contact-lower.md)
+
+[Optimal single-port subtraction in the reflected precision bound](work/closed-collar-optimal-contact.md)
