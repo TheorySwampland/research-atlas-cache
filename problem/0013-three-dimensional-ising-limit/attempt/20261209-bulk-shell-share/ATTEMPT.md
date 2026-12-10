@@ -5,7 +5,7 @@
 * **状态**　已在无界半径列得到独立接合的远窗质量 $T_R\gtrsim\sqrt R/[\sqrt{B_R}(\log R)^2]$，也已把首步生成的分区和原磁源传入第三盒。尚未在一般情形达到 $R^{3/2}\sqrt{B_R}$，原外壳的正常数份额仍开放。[远窗下界 (F8)–(F13)](face-window.md) · [两次实际接合 (F25)–(F30)](face-step.md)
 * **一句话结论**　独立接合在全高斯反设下保住原内泡的 $1-o(1)$，而要靠中继比直接束多挣一个固定幂，主贡献必须来自两端簇的整张面迹相隔至少 $c\log R$ 的样本。[内泡与全中继](face.md) · [面迹间距与长程面核 (F16)–(F16a)](face-contact.md)
 
-这里 $S$ 表示 $Q_{2R}\setminus Q_R$ 上的平方和，$I$ 表示 $Q_R$ 上的平方和，内盒包括值为一的自相关。若 $S/I\ge c>0$，则所求份额至少为 $c/(1+c)$。此前沿单轴消元时需要偿还原格距的换算项，此处两个模型的格点标签完全相同。历史内泡在弱化后可以占据接近全部的平方质量，故须单独核算 $I$ 的变化。[快衰减作用的研究顺序](../../../../../research-discussion/zoo/ising/fast-decaying-interaction.zh.md) · [前次补偿 (13)–(17)](../20261208-fast-decaying-interaction/compensation.md) · [多尺度历史泡 (1)–(3)](../20261205-local-interaction-tuning/multiscale-return/bubble.md)
+这里 $S$ 表示 $Q_{2R}\setminus Q_R$ 上的平方和，$I$ 表示 $Q_R$ 上的平方和，内盒包括值为一的自相关。若 $S/I\ge c>0$，则所求份额至少为 $c/(1+c)$。此前沿单轴消元时需要偿还原格距的换算项，此处两个模型的格点标签完全相同。历史内泡在弱化后可以占据接近全部的平方质量，故须单独核算 $I$ 的变化。[快衰减作用的研究顺序](input/fast-decaying-interaction.zh.md) · [前次补偿 (13)–(17)](../20261208-fast-decaying-interaction/compensation.md) · [多尺度历史泡 (1)–(3)](../20261205-local-interaction-tuning/multiscale-return/bubble.md)
 
 ## 整面接合
 

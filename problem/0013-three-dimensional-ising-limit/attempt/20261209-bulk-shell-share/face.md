@@ -1,6 +1,6 @@
 # 独立自由盒的整面传递
 
-令 $R\in16\mathbb N$，$D_-=Q_{R/2}$、$D_+=(R+1)e_1+D_-$、$D=D_-\cup D_+$。$U=Q_{R/16}$，$V=(5R/4)e_1+Q_{R/16}$。两侧端面共用地址集 $P=[-R/2,R/2]^2\cap\mathbb Z^2$，$N=|P|=(R+1)^2$，同址两站为 $i^-,i^+$。两盒内部全部最近邻键均取 $\beta=\beta_c$，$t=\tanh\beta$，$p=1-e^{-2\beta}$。自由 FK 随机簇的簇权是二，零场自旋二点就是同簇概率。$G_\pm$ 始终是在尚未接面的各自自由盒中计算的二点。[指定的几何与两窗](../../../../../research-discussion/zoo/ising/full-face-shell.zh.md)
+令 $R\in16\mathbb N$，$D_-=Q_{R/2}$、$D_+=(R+1)e_1+D_-$、$D=D_-\cup D_+$。$U=Q_{R/16}$，$V=(5R/4)e_1+Q_{R/16}$。两侧端面共用地址集 $P=[-R/2,R/2]^2\cap\mathbb Z^2$，$N=|P|=(R+1)^2$，同址两站为 $i^-,i^+$。两盒内部全部最近邻键均取 $\beta=\beta_c$，$t=\tanh\beta$，$p=1-e^{-2\beta}$。自由 FK 随机簇的簇权是二，零场自旋二点就是同簇概率。$G_\pm$ 始终是在尚未接面的各自自由盒中计算的二点。[指定的几何与两窗](input/full-face-shell.zh.md)
 
 按 $\nu=\phi_{D_-}^{\rm f}\otimes\phi_{D_+}^{\rm f}$ 独立抽取内边。给定分区 $\pi$，收缩每枚子簇，同一左簇 $A$ 和右簇 $B$ 有 $n_{AB}$ 对同址面站，就在商图 $\Gamma_\pi$ 上给予 $n_{AB}k$ 的耦合。$k=\beta$ 是本次规定的真实原键强。若 $u_A=|A\cap U|,\ v_B=|B\cap V|$，记
 
