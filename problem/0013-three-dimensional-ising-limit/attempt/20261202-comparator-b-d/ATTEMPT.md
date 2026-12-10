@@ -282,3 +282,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Matched rim deletions lose no Ward factor](work/closed-collar-matched-rim-defect.md)
 
 [Common preimage trim at the cubical cap corners](work/closed-collar-cap-corner-trim.md). Both paths can isolate the actual rim, with vanishing endpoint and Wick error off Coulomb.
+
+[Local reflection of the trim correction](work/closed-collar-corner-reflection.md). Straight rim lines retain only the reflection-odd response; the finite tips are negligible off Coulomb.
