@@ -296,3 +296,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Nonlinear concentration on sparse asymmetric caps](work/closed-collar-sparse-cap-concentration.md). An extended reflected mask can have growing total asymmetry and still carry vanishing Ward response.
 
 [Signed cluster links at the actual asymmetric endpoints](work/closed-collar-signed-cluster-link.md). Both endpoints share an exact uncolored law; a native conditional bond probability changes only through a same-species bypass using at least two auxiliary links.
+
+[Exact elimination of odd cluster signs](work/closed-collar-odd-cluster-elimination.md). Two-contact odd clusters generate explicit signed even exchanges; one-contact clusters change geometry weight only.
