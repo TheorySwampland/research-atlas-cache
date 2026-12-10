@@ -266,3 +266,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Cancel transverse band dispersion with local shear counterterms](work/flat-shear-harmonic-repair.md)
 
 [Control the first absolute lattice moment of the original precision](work/closed-collar-original-precision-moment.md)
+
+[Localize the endpoint magnetic transport error to displacement jumps](work/closed-collar-endpoint-jump-transport.md)
