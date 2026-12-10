@@ -290,3 +290,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact doubly odd plaquette score on each cap](work/closed-collar-cap-double-parity.md). Full-cap relabeling removes patch boundaries; a bond-plane fold pays one of the two necessary gradients.
 
 [Odd magnetic monotonicity along a compensated cap path](work/closed-collar-compensated-cap-fold.md). In-plane to diagonal transfer preserves the original odd-window bound; the even mass is controlled in the weak-path range.
+
+[Nonlinear endpoint comparison at bounded cap asymmetry](work/closed-collar-bounded-asymmetric-cap.md). All odd orders retain one magnetic window gradient; bounded total asymmetry has vanishing Ward response.
