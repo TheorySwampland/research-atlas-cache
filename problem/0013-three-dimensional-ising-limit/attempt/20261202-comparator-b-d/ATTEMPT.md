@@ -260,3 +260,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Read the original signed shear at two cut positions and transverse wavelengths](experiment/flat-shear-cut-pilot/README.md)
 
 [Identify the first transverse shear harmonic from the one-row transfer spectrum](work/flat-shear-row-perturbation.md)
+
+[Prove the sign of the four-site transverse shear harmonic](work/flat-shear-four-site-harmonic.md)
