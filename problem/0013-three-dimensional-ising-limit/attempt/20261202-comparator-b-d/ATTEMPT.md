@@ -270,3 +270,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Localize the endpoint magnetic transport error to displacement jumps](work/closed-collar-endpoint-jump-transport.md)
 
 [Obstruction to an absolute inverse-transport budget on the disconnected double cap](work/closed-collar-deletion-port-obstruction.md)
+
+[Uniform local contact lower bound for the reflected precision excess](work/closed-collar-reflected-contact-lower.md)
