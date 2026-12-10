@@ -280,3 +280,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Uniform weak-seam transmission and the two-crossing bound](work/closed-collar-weak-seam-transmission.md)
 
 [Matched rim deletions lose no Ward factor](work/closed-collar-matched-rim-defect.md)
+
+[Common preimage trim at the cubical cap corners](work/closed-collar-cap-corner-trim.md). Both paths can isolate the actual rim, with vanishing endpoint and Wick error off Coulomb.
