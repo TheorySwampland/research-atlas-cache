@@ -20,6 +20,8 @@ $$
 
 ## 同一宽度能得到多少
 
+已有正解分支包括 $\limsup_R J_R/B_R>0$，也包括轴向下衰减指数 $p_*=\liminf_{r\to\infty}[-\log q(r)]/\log r<3/2$。在这些条件下，原窗反泡下界给四阶缺口的正子列，原半径判据给固定比例的正概率。下面比较的是仍容许宏观概率趋零的情形和不预定分支时的统一保证。[反泡下界及已闭合分支 (2)–(4)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+
 | 两点输入 | 对原根的已有保证 | 证明所用的量 |
 | --- | --- | --- |
 | 无预定包络 | 在一列无界宽度，固定小 $\epsilon$ 处至少 $c/[\log R\,(\log\log R)^2]$。下段给出已有式的直接合成。 | 确定四端的逆对数下界、加权一访及占站尾 |
