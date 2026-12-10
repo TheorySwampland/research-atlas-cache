@@ -5,7 +5,7 @@
 * **状态**　已在旧好宽度证明同宽的几何下界。接用仓内全尺度磁化率比较后，估计对每个大二幂宽度成立。无条件严格改善 $c/\log R$ 仍开放。[两种尺度量词与端点算例](work/parent-shell.md)
 * **一句话结论**　各层站对若扣清更换损失后确实归在同一对母簇上，其期望净额就由该母盒两个指定远窗的全部真实新站对期望在固定因子内上盖。[同一母盒的交付式 (F1)–(F1a)](work/four-site.md)
 
-起点取自[旧远窗估计](../20261206-retained-cluster-growth/work/overlap-window.md)、[重叠子盒式 (1)–(6)](../20261206-retained-cluster-growth/work/overlap-collar.md)、[原缝删枝比较](../20261206-retained-cluster-growth/work/locality-review.md)和[讨论稿的 Lacia 补记](../../../../../research-discussion/zoo/ising/model-tuning-and-rg-gain.zh.md#原格的直接收益与组合)。
+起点取自[旧远窗估计](../20261206-retained-cluster-growth/work/overlap-window.md)、[重叠子盒式 (1)–(6)](../20261206-retained-cluster-growth/work/overlap-collar.md)、[原缝删枝比较](../20261206-retained-cluster-growth/work/locality-review.md)和[讨论稿的 Lacia 补记](input/model-tuning-and-rg-gain.zh.md#原格的直接收益与组合)。
 
 ## 接续轮的单层结果
 
