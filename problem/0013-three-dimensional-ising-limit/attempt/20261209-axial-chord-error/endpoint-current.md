@@ -46,7 +46,7 @@ $$
 
 铁磁单调性和整体翻号将左端上盖为全正钉住 $D$ 后的磁化。对有限非负场，用 GHS 的三阶累积量符号逐个加场，得到 $m_y(\sum_{z\in D} h\delta_z)\le\sum_{z\in D}m_y(h\delta_z)$。单站精确值是 $m_y(h\delta_z)=\tanh(h)G(y-z)$。取 $h\to\infty$ 并对 $y$ 按 $f_R$ 求和即证。两色给定各自的 $D$ 后仍独立，因而在 (C3) 可对两个条件磁化分别用 (C4)。[Griffiths–Hurst–Sherman，正场原不等式](https://doi.org/10.1063/1.1665211)
 
-设 $c_\beta=\tanh(6\beta_c)$、$p_0=(1+c_\beta^2)/2$。沿路奇指标的顶点全属同一格子子晶格。在两份原自旋中给定这些站外的所有自旋，它们的成对重叠号在各站条件独立，任一指定号的条件率最多是 $p_0$。路初站仍在已知部分中，故 (C3) 的重叠号事件概率至多 $p_0^{\lceil k/2\rceil}$。两组电流在给定共站后独立，一条共同支撑格路的概率遂至多 $C(k+1)^4(2\beta_c)^{2k}p_0^{2\lceil k/2\rceil}$。利用 Qiu 预印本的 $\beta_c<0.2293910295<23/100$，得 $c_\beta<8/9$ 及
+设 $c_\beta=\tanh(6\beta_c)$、$p_0=(1+c_\beta^2)/2$。沿路奇指标的顶点全属同一格子子晶格。在两份原自旋中给定这些站外的所有自旋，它们的成对重叠号在各站条件独立，任一指定号的条件率最多是 $p_0$。路初站仍在已知部分中，故 (C3) 的重叠号事件概率至多 $p_0^{\lceil k/2\rceil}$。两组电流在给定共站后独立，一条共同支撑格路的概率遂至多 $C(k+1)^4(2\beta_c)^{2k}p_0^{2\lceil k/2\rceil}$。利用 Qiu 预印本定理 1.1 的有理上界 $\beta_c<23/100$，得 $c_\beta<8/9$ 及
 
 $$
  \rho=5(2\beta_c)^2p_0
@@ -133,3 +133,12 @@ $$
 MMS 和壳求和给 $\sum_{j\le n}J_{2^j}\asymp B_{2^n}$。具体地，每枚倍径壳平方增量 $\lesssim J_{2^j}$，反向以壳内 Cauchy–Schwarz 将 $\sqrt{J_{2^j}}$ 上盖为过去平方增量平方根与 $2^{-3k/2}$ 的卷积，再用 $\ell^2$ Young 不等式。这使 (C8) 在所有幂宽上的期望和至少为 $c B_{2^n}$。特别，每个尺度发生率趋零的一批报告，仍须提供超过 $\log R$ 的累计物理分量数。如果另有 $E(N)\le C\log\log N$ 的端点上盖，同一累计下界进一步至少为 $c(\log R)^{284/195}(\log\log R)^{-10}$。[倍径磁量与立方泡的双侧比较 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md) · [带号假设下的实际振幅和平方泡](signed-block.md)
 
 取 $A_\sigma(R)=R^{3/2}q(R)$。在原格壳比较 $u_R\asymp R^3q(R)$ 下，(C1) 中单个峰或谷的当下单位是 $J_R\asymp A_\sigma(R)^2$，(C7) 所用的 $B_t-B_s$ 则含该段的全部历史。二者尚无矛盾。全高斯容许一次稀有的真实接触报告含有远大于 $J_R$ 枚相互分开的微小公共键分量，其余报告贡献很少。要由这条线在 $p_*=3/2$ 取得非高斯子列，仍需在某列真实标站样本压低 (C1) 的超额分量概率，或从原模型排除 (C8) 要求的稀有总量。仅控制通过一枚共站的共同键路长度已由 (C6) 实现。在 $q(r)\asymp r^{-3/2}\ell(r)$ 的正慢变包络上，十二月五日的原四点上盖反而给 $d_R\to0$。因此这项缺失的估计必须也足以排除真实原格进入该分支。[真实有序壳访问与慢变端点 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
+
+对这枚固定体窗，实际事件 $\mathcal H$ 还给缺口的双侧读数。上引去偏证明在冻结第一枚本色根后，将两有源电流并图避免四端同通的概率写成 $rE_J\vartheta_J$，将 $\mathcal H$ 的避免概率写成 $rE_J\vartheta_J^2$，其中 $0\le r,\vartheta_J\le1$。由 $\vartheta_J^2\le\vartheta_J$ 及 Jensen 的 $rE_J\vartheta_J^2\ge(rE_J\vartheta_J)^2$，再对整根平均，得 $d_R/2\le\Pr(\mathcal H)\le d_R-d_R^2/4$。真正需要截尾的量也可仅限这些报告。对任意固定 $L>0$，
+
+$$
+ d_R\ \ge\ L^{-1}E[Y_R\mathbf1_{\mathcal H,\,Y_R\le L}]
+       \ \ge\ L^{-1}\{c-E[Y_R\mathbf1_{\mathcal H,\,Y_R>L}]\}_+ .     \tag{C9}
+$$
+
+这里 $c$ 是 (C8a) 推导中 $E[Y_R\mathbf1_{\mathcal H}]$ 的统一下盖。故只须在振幅记录的一列上把正常数的普通分量均值留在 $\mathcal H$ 内一个固定的 $Y_R$ 截断以下，即可直接取得非高斯子列。其它报告的尾部任意。$d_R/2$ 读的是两份有源电流的整个并图，包括各自脱离源的分量。仅数两条本色源分量直接碰站会漏计。[补真空前后的两种避免概率](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [有限图精确枚举](check_contact.py)

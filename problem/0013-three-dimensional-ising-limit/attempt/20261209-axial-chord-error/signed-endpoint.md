@@ -42,7 +42,7 @@ $$
    = C_{3/2}+K V_{3/2}(T)+O((1+T)^2e^{-T}). \tag{3}
 $$
 
-这里使用 $(V-tV')/t^2=-(V/t)'$，并未要求绝对收敛。若 $\limsup F(t)/\log t=L<\infty$，用上界 $F(t)\le(L+\epsilon)\log t$ 及 $T\int_T^\infty(\log s)\,ds/s^2=\log T+1$ 即得 $\limsup K V_{3/2}(T)/\log T\le L$；$L=-\infty$ 时可用任意负常数。单调性给 $V_{3/2}(\log(r/3))\ge\log(r^{3/2}q(r))-O(1)$。于是每当 $p_*=3/2$，
+这里使用 $(V-tV')/t^2=-(V/t)'$，并未要求绝对收敛。若 $\limsup F(t)/\log t=L<\infty$，用上界 $F(t)\le(L+\epsilon)\log t$ 及 $T\int_T^\infty(\log s)\,ds/s^2=\log T+1$ 即得 $\limsup K V_{3/2}(T)/\log T\le L$。$L=-\infty$ 时可用任意负常数。单调性给 $V_{3/2}(\log(r/3))\ge\log(r^{3/2}q(r))-O(1)$。于是每当 $p_*=3/2$，
 
 $$
 \limsup_{N\to\infty}\frac{E(N)}{\log\log N}

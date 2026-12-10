@@ -246,7 +246,8 @@ def check():
     assert m == sum(Fwin[x] ** 4 / V**2 for x in range(4))
     assert EN2 == sum(value**2 for value in Pxy.values())
     assert 2 * F(ordinary_bare, norm2) <= d
-    assert END / m >= F(2, 3) and prob_D <= d
+    assert END / m >= F(2, 3)
+    assert d / 2 <= prob_D <= d - d**2 / 4
     marked_probs = [F(marked_D_by_site[x], norm2) / Pxy[x, x] ** 2 for x in range(4)]
     assert all(value >= F(2, 3) for value in marked_probs)
     assert weighted_second == sum(
