@@ -106,3 +106,26 @@ $$
 检验 $w\le T^{89/390}L^{-5}$。在右端全部换上此上界时，两括号的非恒定项都随 $T$ 的正幂增长，故可吸收常数一。第一项 $X_T(AI)^{30/11}$ 的 $T$ 幂为零，$L$ 幂为 $5+(30/11)(27/2-65/4)=-5/2$。第二项 $X_T A^2 I^4$ 的 $T$ 幂是 $19(89/390)/2-9/4<0$。两者都趋零，违反 (B8)。故每张良段中心有 $W(r_0)>T^{89/390}L^{-5}$。由 (B4) 达到指定原截止，证得 (B2)。
 
 在 (B1) 的前件下，取严格介于该上极限与 $89/390$ 之间的 $b$。若 $p_*=3/2$，(B3) 给 $W(R)\le C(\log R)^b$，与 (B2) 冲突。$p_*>3/2$ 已由临界反射预算排除。更精细地，只要 $E(N)/K\le(89/390)\log\log N-b_1\log\log\log N+O(1)$ 于全尾成立且 $b_1>5$，也有同一结论，因为 $T\int_T^\infty\log\log s\,ds/s^2=\log\log T+O(1/\log T)$。原临界态的 $E(N)$ 是否满足其中之一仍待证明。若要接用旧稿的 $1/4$，还需要固定端点在半径 $O(\sqrt l)$ 内保有至少常倍历史平方泡的磁势。这里 (B4) 的左端 $l e^{-O(T/L^2)}$ 远大于 $\sqrt l$，(B5) 只估各壳上荷的总和。两项在空间位置和量词上皆有差距。
+
+## 原截止上的有限区间检验
+
+(B2) 也对相隔许多尺度的正、负贡献给出一个有限区间结论。假设 $p_*=3/2$ 且 $g=\limsup E(N)/(K\log\log N)<\infty$，置 $a=89/390$、$F(t)=E(\lfloor e^t\rfloor)$。对于每个固定 $\lambda>1$，
+
+$$
+ \liminf_{T\to\infty}
+ \frac{\lambda T}{(\lambda-1)K\log T}
+       \int_T^{\lambda T} F(s)\,\frac{ds}{s^2}
+       \ \ge\ \frac{\lambda a-g}{\lambda-1}.                         \tag{B9}
+$$
+
+证明只需 $U(T)=T\int_T^\infty F(s)ds/s^2$。端点恒等式给 $U(T)=C+KH(T)+o(1)$，把 (B2) 在三角平均的全段中代入即得 $U(T)\ge K[a\log T-5\log\log T]-O(1)$。从 $g$ 的定义积分得 $\limsup U(T)/(K\log T)\le g$。左侧积分在除以 $K\log T$ 前恰为 $[\lambda U(T)-U(\lambda T)]/(\lambda-1)$，所以两个截止间所有负贡献都已保留。[整数带号端点等式 (3)](signed-endpoint.md)
+
+特别地，取 $\lambda>g/a$ 以及 $0<h<(\lambda a-g)/(\lambda-1)$。每个充分大的 $N$ 在 $N\le n\le N^\lambda$ 都有一批 $E(n)\ge h K\log\log N$ 的整数，其 $1/n$ 权重之和至少为 $c\log N$。因为 $F(s)/(K\log T)$ 在这些区间的一致上盖为 $g+o(1)$，(B9) 迫使超阈值集合占正的 $ds/T$ 份额，取整只损失两个端格。因而即使 $g$ 较大，只要有同样宽的幂窗违背这项带号平均的下界，也能排除端点。
+
+同一假设还迫使实际立方平方泡在每个大截止满足
+
+$$
+ \mathcal B_R\ge c(\log R)^{284/195}(\log\log R)^{-10}.               \tag{B10}
+$$
+
+在 $\sqrt R\le j\le R$ 的各层用 MMS 给出的 $G(z)\ge q(3j)$，再对 $c j^2 q(3j)^2$ 求和，(B2) 给指数 $1+2a=284/195$。因此在端点，若 $\liminf\log\mathcal B_R/\log\log R<284/195$，必有 $\limsup E(N)/\log\log N=+\infty$。这也给一个容许任意有限 $g$ 的排端点条件，只需再有一列实际平方泡低于该幂次。若实际 $\mathcal B_R=(\log R)^{1+o(1)}$，MMS 及下指数的定义已给 $p_*=3/2$。此时上面的无界正向偏离与按泡平均的 $\limsup\mathcal M(\log R)/\log\log R\le0$ 同时成立。[原轴与立方平方泡、带号平均 (3)、(5)、(7)](signed-bubble.md)

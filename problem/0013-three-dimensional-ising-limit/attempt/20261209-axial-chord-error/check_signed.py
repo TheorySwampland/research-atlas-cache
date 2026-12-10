@@ -118,10 +118,36 @@ def block_check():
     assert 5 + Fraction(30, 11) * (a_log + i_log) == -Fraction(5, 2)
 
 
+def bubble_check():
+    # A nonconstant positive bubble density with known integral and derivative.
+    def history(t):
+        return (t - 1) / 5 + 2 * log((1 + t) / 2)
+
+    def density(t):
+        return 0.2 + 2 / (1 + t)
+
+    def signed_density(t):
+        z = density(t)
+        twice_w = log(z) + history(t)
+        twice_derivative = z - 2 / ((1 + t) ** 2 * z)
+        return (twice_w - t * twice_derivative) * z
+
+    def entropy(t):
+        x = t * density(t)
+        return (x - 1 - log(x)) * density(t)
+
+    for end in (3, 8):
+        left = integral(signed_density, 1, end) + end * density(end)
+        left += integral(entropy, 1, end)
+        right = integral(lambda t: (history(t) - log(t)) * density(t), 1, end)
+        assert isclose(left - right, density(1), abs_tol=1e-8)
+
+
 if __name__ == "__main__":
     cutoff_check()
     excess = moment_check()
     block_check()
+    bubble_check()
     print(
-        f"Signed cutoff, extremal moments and block exponents passed. Marginal gap {excess:.8f}."
+        f"Signed cutoff, moments, block exponents and bubble identity passed. Marginal gap {excess:.8f}."
     )

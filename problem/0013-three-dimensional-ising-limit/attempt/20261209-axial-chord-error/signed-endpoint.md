@@ -72,7 +72,7 @@ $$
  E(N)=\sum_{j=1}^{N-1}\log(1+1/j)S_j-(\log N)S_N . \tag{6}
 $$
 
-旧稿用 $S_N$ 的普通收敛判断协方差唯一性。此处的 $E(N)$ 衡量末值与其历史对数平均的差。结论 (1) 使用 (2) 的有号边界项即可。[同尺度旧稿式 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)
+旧稿从 $n=1$ 起算 $S_N$，增加的常数 $c_1$ 在 (6) 的两项中精确相消。旧稿用 $S_N$ 的普通收敛判断协方差唯一性。此处的 $E(N)$ 衡量末值与其历史对数平均的差。结论 (1) 使用 (2) 的有号边界项即可。[同尺度旧稿式 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)
 
 另有一份旧稿取 $n,n^2,n^3$。两种观测在原尺度有如下有限区间关系。把 (2) 分别在 $[T,2T]$ 和 $[T,3T]$ 积分，得
 
