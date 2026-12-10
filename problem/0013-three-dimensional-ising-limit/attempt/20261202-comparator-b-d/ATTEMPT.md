@@ -254,3 +254,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Bound the native collar slow modes by local plus-boundary magnetization](work/closed-collar-slow-mode-magnetization.md)
 
 [Accumulate inverse variance and square-sum block errors for the exact planar shift](work/two-wall-shift-inverse-information.md)
+
+[Control the two-null Gram matrix for finitely many original magnetic wall tests](work/two-wall-finite-magnetic-gram.md)
