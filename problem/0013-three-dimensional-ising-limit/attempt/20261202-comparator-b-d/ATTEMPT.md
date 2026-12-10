@@ -268,3 +268,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Control the first absolute lattice moment of the original precision](work/closed-collar-original-precision-moment.md)
 
 [Localize the endpoint magnetic transport error to displacement jumps](work/closed-collar-endpoint-jump-transport.md)
+
+[Obstruction to an absolute inverse-transport budget on the disconnected double cap](work/closed-collar-deletion-port-obstruction.md)
