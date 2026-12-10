@@ -31,7 +31,7 @@ $$
  \frac{J_R+[B_{cR}-B_{Cs}]_+}{B_{CR}}\asymp a(s,R).
 $$
 
-具体地，离顶端不超过 $m_R$ 的对数距离内，各完整壳磁量均与 $J_R$ 可比。截取这一段和 $[Cs,cR]$ 的交集即得下界，两头缺少的固定数目壳用 $J_R$ 补齐。较长区间上界用全泡。由[逐锚一访 (2)](annulus.md) 得 $E_{\nu_{x,R}}N_s\ge c a(s,R)u_s$。旧截断可给 $c a/\log^2(e/a)$；原四阶 $d_R\asymp1/m_R$ 与半径判据在 $s=\epsilon R$ 给 $C_\epsilon/\sqrt{m_R}$ 的上界。以下直接对同一根证明 (5) 两侧，因而在该处收紧为 $c_\epsilon/m_R$ 至 $C_\epsilon/m_R$。对照的固定对数幂旧稿已在其自身假设下得到 $1/\log R$。[原有四阶量级 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/a7b4938842094601c8eeaad788f5cbfa78248a3c/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md) · [固定对数幂原根 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/f2ad6bc3c4da78e52912d03c46b9c3ae177b2025/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md)
+具体地，离顶端不超过 $m_R$ 的对数距离内，各完整壳磁量均与 $J_R$ 可比。截取这一段和 $[Cs,cR]$ 的交集即得下界，两头缺少的固定数目壳用 $J_R$ 补齐。较长区间上界用全泡。由[逐锚一访 (2)](annulus.md) 得 $E_{\nu_{x,R}}N_s\ge c a(s,R)u_s$。旧截断可给 $c a/\log^2(e/a)$。原四阶 $d_R\asymp1/m_R$ 与半径判据在 $s=\epsilon R$ 给 $C_\epsilon/\sqrt{m_R}$ 的上界。以下直接对同一根证明 (5) 两侧，因而在该处收紧为 $c_\epsilon/m_R$ 至 $C_\epsilon/m_R$。对照的固定对数幂旧稿已在其自身假设下得到 $1/\log R$。[原有四阶量级 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/a7b4938842094601c8eeaad788f5cbfa78248a3c/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md) · [固定对数幂原根 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/f2ad6bc3c4da78e52912d03c46b9c3ae177b2025/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md)
 
 ## 一壳的平衡荷
 

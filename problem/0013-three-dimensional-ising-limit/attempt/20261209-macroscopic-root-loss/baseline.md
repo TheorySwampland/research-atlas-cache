@@ -31,4 +31,4 @@ $$
 
 第一行的合成也有逐宽版本。仓内平面估计给 $q(r)\asymp h_r$，固定倍径的腿可比。在距 $x$ 为 $s=\lceil\epsilon R\rceil$ 至 $2s$ 的盒内向八分壳选 $z$。对 $x,z$ 与两枚宏观磁端应用首碰下界，试探盒有 $\asymp R^3$ 个地址，到四端的磁腿各为 $\asymp h_R$，两访分母至多 $CR^3 h_R^4 B_{CR}$。原损失一访遂给 $E_{\nu_{x,R}}N_s\gtrsim b_R u_R$，其中 $b_R=J_R/B_{CR}$，$N_s$ 数实际壳站。在 $C u_R\log^2(e/b_R)$ 以上用原占站尾 $C\exp[-c\sqrt{N_s/u_R}]$ 积分，低于该截点的报告仍付一半均值。因此每个大 $R$ 上同一概率至少为 $c b_R/\log^2(e/b_R)$。在旧四端共同尺度上 $b_R\gtrsim1/\log R$。仅靠这两项估计不能去除截断损失，例如抽象非负读数以概率 $b/\log^2(e/b)$ 取 $\log^2(e/b)$，其均值为 $b$，也符合这种尾界。[各宽度两点比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/bb9bf9c09da9fc045506d6fb0bea69e034fb2f23/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md) · [首碰下界与共同尺度](../20261205-four-source-bubble/four-point.md)
 
-全尾对数幂与伸缩指数两行是对实际两点函数的条件命题。仓内原稿已排除若干对数幂参数。所有比较依赖所引仓内推导；公开的临界二点下界提供泡图增长输入。[临界折叠与平方泡下界](https://arxiv.org/html/2404.05700v2#S1.SS2)
+全尾对数幂与伸缩指数两行是对实际两点函数的条件命题。仓内原稿已排除若干对数幂参数。所有比较依赖所引仓内推导。公开的临界二点下界提供泡图增长输入。[临界折叠与平方泡下界](https://arxiv.org/html/2404.05700v2#S1.SS2)
