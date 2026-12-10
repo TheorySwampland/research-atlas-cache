@@ -46,4 +46,4 @@ $$
  \inf_{x\in Q_R}\nu_{x,R}(N_{s_R}\ge c u_{s_R})\ge c.             \tag{3}
 $$
 
-若 $\limsup_{R\to\infty}\log B_R/\log\log R=\infty$，可在一列上取 $\log s_R/\log R\to1$ 且保留 (3) 的**同一常数**。否则若有固定 $\delta>0$ 使 $s_R\le R^{1-\delta}$ 于全尾，则 $2s_R\le c_0R$，最大性给 $B_{cR}<2 B_{2Cs_R}\le 2 B_{(cR)^{1-\delta/2}}$。迭代到固定半径，只需 $O_\delta(\log\log R)$ 步，故 $B_R\le C(\log R)^{K_\delta}$，矛盾。在一般宽度 (3) 的半径用实际 $B$ 确定；固定 $\epsilon R$ 处，(2) 的一般保证仍是[基线](baseline.md)的 $b_R/\log^2(e/b_R)$。在[伸缩指数振幅](profile.md)中可以把这一截断的费用全部除去。
+若 $\limsup_{R\to\infty}\log B_R/\log\log R=\infty$，可在一列上取 $\log s_R/\log R\to1$ 且保留 (3) 的**同一常数**。否则若有固定 $\delta>0$ 使 $s_R\le R^{1-\delta}$ 于全尾，则 $2s_R\le c_0R$，最大性给 $B_{cR}<2 B_{2Cs_R}\le 2 B_{(cR)^{1-\delta/2}}$。迭代到固定半径，只需 $O_\delta(\log\log R)$ 步，故 $B_R\le C(\log R)^{K_\delta}$，矛盾。(3) 也是旧泡差平方估计结合全尺度壳比较的显式选尺推论，因为这里的泡份额有固定正下界。改用 (2) 的一次泡增量，收益出现在该份额趋零的区间。固定 $\epsilon R$ 处，(2) 的一般保证仍是[基线](baseline.md)的 $b_R/\log^2(e/b_R)$。在[伸缩指数振幅](profile.md)中可以把这一截断的费用全部除去。

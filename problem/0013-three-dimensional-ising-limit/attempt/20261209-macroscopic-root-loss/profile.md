@@ -19,7 +19,7 @@ $$
  \end{aligned}                                                       \tag{5}
 $$
 
-其中 $N_s=|C_x\cap\{s\le |z-x|_\infty<2s\}|$。所有量也可按 $F_x/V_R$ 混合。在固定 $0<\epsilon\le c_0$ 处，原概率为 $\asymp_\epsilon 1/m_R$。在 $s=\lfloor R e^{-\lambda m_R}\rfloor$ 处，概率为 $\asymp\min(1,\lambda+1/m_R)$，只要 $s$ 在上述区间内。例如 $\gamma=1/2$ 时，固定比例处是 $1/\sqrt{\log R}$，而在 $R e^{-\sqrt{\log R}}$ 的厚壳以固定正概率有 $cu_s$ 个真站。所有结论以 (4) 为前提。
+其中 $N_s=|C_x\cap\{s\le |z-x|_\infty<2s\}|$。所有量也可按 $F_x/V_R$ 混合。在固定 $0<\epsilon\le c_0$ 处，原磁损加权概率为 $\asymp_\epsilon 1/m_R$。在 $s=\lfloor R e^{-\lambda m_R}\rfloor$ 处，概率为 $\asymp\min(1,\lambda+1/m_R)$，只要 $s$ 在上述区间内。例如 $\gamma=1/2$ 时，固定比例处是 $1/\sqrt{\log R}$，而在 $R e^{-\sqrt{\log R}}$ 的厚壳以固定正概率有 $cu_s$ 个真站。后一半径已经有固定泡份额，旧矩估计在该处也能给正常数。式 (5) 的改进在于同一原律在份额趋零时的尖锐上下界。所有结论以 (4) 为前提。
 
 ## 一阶供应与原有界限
 
