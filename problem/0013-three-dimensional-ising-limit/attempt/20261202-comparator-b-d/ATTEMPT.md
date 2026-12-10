@@ -264,3 +264,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Prove the sign of the four-site transverse shear harmonic](work/flat-shear-four-site-harmonic.md)
 
 [Cancel transverse band dispersion with local shear counterterms](work/flat-shear-harmonic-repair.md)
+
+[Control the first absolute lattice moment of the original precision](work/closed-collar-original-precision-moment.md)
