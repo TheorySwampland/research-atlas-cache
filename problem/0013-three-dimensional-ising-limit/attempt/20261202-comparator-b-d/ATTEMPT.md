@@ -258,3 +258,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Control the two-null Gram matrix for finitely many original magnetic wall tests](work/two-wall-finite-magnetic-gram.md)
 
 [Read the original signed shear at two cut positions and transverse wavelengths](experiment/flat-shear-cut-pilot/README.md)
+
+[Identify the first transverse shear harmonic from the one-row transfer spectrum](work/flat-shear-row-perturbation.md)
