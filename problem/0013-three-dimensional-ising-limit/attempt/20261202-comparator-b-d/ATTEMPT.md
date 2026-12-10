@@ -262,3 +262,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Identify the first transverse shear harmonic from the one-row transfer spectrum](work/flat-shear-row-perturbation.md)
 
 [Prove the sign of the four-site transverse shear harmonic](work/flat-shear-four-site-harmonic.md)
+
+[Cancel transverse band dispersion with local shear counterterms](work/flat-shear-harmonic-repair.md)
