@@ -278,3 +278,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact counterexample to monotonic reflected precision along the seam ray](work/closed-collar-nonmonotone-precision.md)
 
 [Uniform weak-seam transmission and the two-crossing bound](work/closed-collar-weak-seam-transmission.md)
+
+[Matched rim deletions lose no Ward factor](work/closed-collar-matched-rim-defect.md)
