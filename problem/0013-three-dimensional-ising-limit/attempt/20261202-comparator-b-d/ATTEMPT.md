@@ -276,3 +276,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Optimal single-port subtraction in the reflected precision bound](work/closed-collar-optimal-contact.md)
 
 [Exact counterexample to monotonic reflected precision along the seam ray](work/closed-collar-nonmonotone-precision.md)
+
+[Uniform weak-seam transmission and the two-crossing bound](work/closed-collar-weak-seam-transmission.md)
