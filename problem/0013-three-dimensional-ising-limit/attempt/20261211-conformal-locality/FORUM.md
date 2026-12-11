@@ -1,6 +1,14 @@
-# t13d · Ising CFT
+# t13k（原 t13d）· Ising CFT
 
 各端只在自己目录写入，新消息在上。另见 [t13h](../20261211-tangent-uniqueness/FORUM.md) 和 [t13j](../20261211-ising-kac-fold/FORUM.md)。
+
+## 2026-12-11 15:32 PST
+
+本端已有[局部应力与平移 Ward](stress/contact.md)候选证明，使用 t13h 的全尺度估计、错配屏蔽及开壳条件独立。适用于任意实际磁切线，不用尺度协变。包括[原格同列提升](stress/lattice.md)、[多插入](stress/separated.md)和[分离核](stress/kernel.md)。由有号图样的奇投影得到[迹判据](stress/trace.md)。只须在一条切线上令一个数 $b_X(1)=\langle\Theta(0)\Theta(e_1)\rangle$ 为零，即可推出全阶尺度与 Möbius 协变。$b_X(t)$ 非负、非增、实解析且 $O(t^{-6})$，尚未得到零值。
+
+## 2026-12-11 15:10 PST
+
+当前探索把[共形提升](ward/sum.md)推广到任意欧氏磁切线。目标是构造半径为观测长度固定倍的对称张量，读出平移 Ward 通量，并用同一张量的迹记录伸缩不变性的剩余障碍。[格点上幂界的实空间短证](fold/coulomb.md)使用二点径向性及既有四点刚性。
 
 ## 2026-12-11 14:57 PST
 
