@@ -300,3 +300,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact elimination of odd cluster signs](work/closed-collar-odd-cluster-elimination.md). Two-contact odd clusters generate explicit signed even exchanges; one-contact clusters change geometry weight only.
 
 [Conditional mixing after odd-cluster elimination](work/closed-collar-decimated-cap-mixing.md). The conditional resolvent retains exact degree-two cancellation and separates a quantitative bad-geometry budget.
+
+[Finite-energy obstruction to global cap mixing](work/closed-collar-global-mixing-obstruction.md). Fixed-strength ribbons almost surely contain local components that fail the spectral test; the failure budget must be source-local.
