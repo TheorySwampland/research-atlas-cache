@@ -1,0 +1,14 @@
+{
+  "avoidance_comparison": 136,
+  "conditional_encounter": 30,
+  "cumulant_bound": 15,
+  "endpoint_gram": 2080,
+  "exterior_ratio": 104,
+  "folded_covariance": 36,
+  "plane_reach": 36,
+  "precision_comparison": 128,
+  "removal": 136,
+  "restricted_source": 136,
+  "weighted_double_visit": 288,
+  "weighted_single_visit": 48
+}
