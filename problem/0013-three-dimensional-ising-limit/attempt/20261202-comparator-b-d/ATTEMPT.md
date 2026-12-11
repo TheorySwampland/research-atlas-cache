@@ -304,3 +304,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Finite-energy obstruction to global cap mixing](work/closed-collar-global-mixing-obstruction.md). Fixed-strength ribbons almost surely contain local components that fail the spectral test; the failure budget must be source-local.
 
 [Exact source transfer through cap articulations](work/closed-collar-articulation-transfer.md). Transfer both magnetic windows without dropping signs and discard paths with a logarithmic cumulative loss at Ward scale.
+
+[Signed transfer through nested cap separators](work/closed-collar-separator-transfer.md). Repeated bounded cuts discard source pairs even inside one biconnected block.
