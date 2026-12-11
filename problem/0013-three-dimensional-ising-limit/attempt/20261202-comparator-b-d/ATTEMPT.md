@@ -324,3 +324,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Wired odd depth envelope](work/closed-collar-native-odd-depth-envelope.md). The tilted label law can be left untouched; conditional odd transport is bounded by a native FK problem with only the cap contacts wired, giving a quantitative rejection test for thin depth routes.
 
 [Free native transfer for the actual cap field](work/closed-collar-free-odd-field-transfer.md). Finite signed cap fields admit a free-kernel bound on the same tilted labels and even spins; a two-spin calculation rules out upgrading the pointwise bound to covariance matrix order.
+
+[Native detour compensation for a cap dipole](work/closed-collar-dipole-detour-compensation.md). A short odd detour pays the exact even coupling subtraction at small fixed contrast; the signed response of a paired terminal sum then sees the terminal-field variance imbalance.
