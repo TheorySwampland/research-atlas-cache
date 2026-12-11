@@ -302,3 +302,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Conditional mixing after odd-cluster elimination](work/closed-collar-decimated-cap-mixing.md). The conditional resolvent retains exact degree-two cancellation and separates a quantitative bad-geometry budget.
 
 [Finite-energy obstruction to global cap mixing](work/closed-collar-global-mixing-obstruction.md). Fixed-strength ribbons almost surely contain local components that fail the spectral test; the failure budget must be source-local.
+
+[Exact source transfer through cap articulations](work/closed-collar-articulation-transfer.md). Transfer both magnetic windows without dropping signs and discard paths with a logarithmic cumulative loss at Ward scale.
