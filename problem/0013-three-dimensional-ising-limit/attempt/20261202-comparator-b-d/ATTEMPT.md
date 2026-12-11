@@ -328,3 +328,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Native detour compensation for a cap dipole](work/closed-collar-dipole-detour-compensation.md). A short odd detour pays the exact even coupling subtraction at small fixed contrast; the signed response of a paired terminal sum then sees the terminal-field variance imbalance.
 
 [Exterior affinity after dipole elimination](work/closed-collar-dipole-exterior-affinity.md). One retained exterior spin detects a reversed dipole after the entire patch is summed; separated patches give exponential separation of the retained laws even on a route with ferromagnetic conditional midpoints.
+
+[Signed charge of a disagreement component](work/closed-collar-disagreement-cluster-charge.md). Two replicas of the same conditional field give an exact free FK law within their disagreement set; the magnetic response sees only weighted endpoint charges of cap runs, with equal-sign joined runs canceling identically.
