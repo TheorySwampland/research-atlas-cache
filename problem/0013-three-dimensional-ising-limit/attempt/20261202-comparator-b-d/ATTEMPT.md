@@ -310,3 +310,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Source-weighted truncation on occupied signed components](work/closed-collar-component-truncation.md). Physical window moments give a logarithmic exceptional-event cost for any adaptive whole-component selection.
 
 [Signed cut gates in the full endpoint law](work/closed-collar-signed-cut-gates.md). Combine cancellation in each cut energy with a whole-window probability and no sum over source pairs.
+
+[Signed phase transfer around a closed cap](work/closed-collar-strip-phase-transfer.md). The phase of each strip is exact; two cap routes can cancel and the estimate uses physical window moments.
