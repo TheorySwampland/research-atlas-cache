@@ -7,6 +7,8 @@
 
 ## 模型和范围
 
+[模型说明](model.md)给出格边距离球、欧氏球、立方盒三种均匀核的判定，区分同核唯一性、跨核同律和纯幂振幅。
+
 $R$ 表观测半径，$m$ 是固定的核跨度。允许任意有限支撑的非负二体核，正键位移生成 $\mathbb Z^3$，坐标置换和独立变号保持核不变，不要求径向非增。所有常数可依赖核。这里不取 Kac 双重极限，不要求以纯幂代替实际标准差。原[题面](../../problem.md)针对最近邻，此目录只研究有限程推广。
 
 起点为 [Kac 迁移讨论](../../../../../research-discussion/zoo/ising/discussion/kac-result-transfer.zh.md) 与 [模型讨论](../../../../../research-discussion/zoo/ising/discussion/ising-kac.zh.md)。前者给出 $r^{-2}$ 轴下界、弱 MMS、反泡与非零场子列，也给出反射正性的反例。最近邻输入主要来自 [t13d 的原证明](../20261211-critical-magnetic-path/ATTEMPT.md)（版本 b70dac2）和 [t13h 的全尺度手稿](../20261211-tangent-uniqueness/ATTEMPT.md)，用到的有限图步骤在各处注明。
