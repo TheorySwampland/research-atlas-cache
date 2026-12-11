@@ -314,3 +314,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Signed phase transfer around a closed cap](work/closed-collar-strip-phase-transfer.md). The phase of each strip is exact; two cap routes can cancel and the estimate uses physical window moments.
 
 [Native bypasses of fixed cap strips](work/closed-collar-native-strip-bypass.md). Under the actual endpoint every thin coordinate strip has bypasses; a source-local clean interval can tolerate arbitrary chords elsewhere.
+
+[Finite-strength signed shortcuts and paired contact cancellation](work/closed-collar-signed-native-shortcut.md). The actual tilted law has nonvanishing logarithmic shortcuts; paired source weights, not path length, decide their mixed contribution.
