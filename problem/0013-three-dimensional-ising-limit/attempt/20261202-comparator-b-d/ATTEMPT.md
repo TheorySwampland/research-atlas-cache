@@ -322,3 +322,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Paired cap contacts after one-site elimination](work/closed-collar-star-conditional-cancellation.md). Flipping one local contrast changes a buffered response by an exact signed covariance; the effect vanishes at zero exterior odd field even with unmatched magnetic masses.
 
 [Wired odd depth envelope](work/closed-collar-native-odd-depth-envelope.md). The tilted label law can be left untouched; conditional odd transport is bounded by a native FK problem with only the cap contacts wired, giving a quantitative rejection test for thin depth routes.
+
+[Free native transfer for the actual cap field](work/closed-collar-free-odd-field-transfer.md). Finite signed cap fields admit a free-kernel bound on the same tilted labels and even spins; a two-spin calculation rules out upgrading the pointwise bound to covariance matrix order.
