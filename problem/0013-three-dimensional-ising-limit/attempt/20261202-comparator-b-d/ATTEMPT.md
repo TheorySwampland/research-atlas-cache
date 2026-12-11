@@ -316,3 +316,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Native bypasses of fixed cap strips](work/closed-collar-native-strip-bypass.md). Under the actual endpoint every thin coordinate strip has bypasses; a source-local clean interval can tolerate arbitrary chords elsewhere.
 
 [Finite-strength signed shortcuts and paired contact cancellation](work/closed-collar-signed-native-shortcut.md). The actual tilted law has nonvanishing logarithmic shortcuts; paired source weights, not path length, decide their mixed contribution.
+
+[Local obstruction to absolute paired mass matching](work/closed-collar-absolute-mass-obstruction.md). The same external magnetic mass can be attached to either opposite contact at bounded cost; the gain must come from signed averaging.
