@@ -340,3 +340,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Two-port dipole transfer from zero-field correlations](work/closed-collar-zero-field-two-port-dipole.md). In a native patch with two retained ports and no other interior fields, two free two-point differences control the finite-strength reversal, and the even midpoint has an exact ferromagnetic compensation test.
 
 [Three-port obstruction to two-point matching](work/closed-collar-three-port-hidden-dipole.md). A bounded ferromagnetic patch can match every port two-point response exactly and still transmit a cubic port term detected by a downstream magnetic spin.
+
+[Exterior pairing budget for cubic ports](work/closed-collar-cubic-exterior-pairing.md). In a zero-field ferromagnetic exterior, an isolated cubic insertion has matching lower and upper budgets up to the three pairing choices; each term needs a magnetic route and a second port-to-port connection.
