@@ -338,3 +338,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Exact removal of balanced cap branches](work/closed-collar-balanced-cap-branch.md). Opposite tip fields on paths of equal transmission into a shared root have no conditional magnetic response at any contrast; keep the scalar partition factor in the outer law.
 
 [Two-port dipole transfer from zero-field correlations](work/closed-collar-zero-field-two-port-dipole.md). In a native patch with two retained ports and no other interior fields, two free two-point differences control the finite-strength reversal, and the even midpoint has an exact ferromagnetic compensation test.
+
+[Three-port obstruction to two-point matching](work/closed-collar-three-port-hidden-dipole.md). A bounded ferromagnetic patch can match every port two-point response exactly and still transmit a cubic port term detected by a downstream magnetic spin.
