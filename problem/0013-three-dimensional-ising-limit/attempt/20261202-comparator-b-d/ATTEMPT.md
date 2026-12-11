@@ -332,3 +332,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Signed charge of a disagreement component](work/closed-collar-disagreement-cluster-charge.md). Two replicas of the same conditional field give an exact free FK law within their disagreement set; the magnetic response sees only weighted endpoint charges of cap runs, with equal-sign joined runs canceling identically.
 
 [Logarithmic localization of signed cap charge](work/closed-collar-charge-run-cutoff.md). A uniform two-replica finite-energy cutoff discards long component runs even conditional on the actual labels and even spins, at arbitrarily high polynomial Ward precision; short runs can still carry macroscopic window mass.
+
+[Conditional imbalance of a short pendant run](work/closed-collar-conditional-pendant-imbalance.md). Even after exact replica averaging on the actual conditional law, one orientation retains a constant fraction of the proximal response; a tangential gradient cannot be obtained before averaging over orientations.
