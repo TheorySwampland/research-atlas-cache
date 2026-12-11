@@ -342,3 +342,5 @@ This is a subproblem attempt under Atlas #13. Neither an arbitrary B witness nor
 [Three-port obstruction to two-point matching](work/closed-collar-three-port-hidden-dipole.md). A bounded ferromagnetic patch can match every port two-point response exactly and still transmit a cubic port term detected by a downstream magnetic spin.
 
 [Exterior pairing budget for cubic ports](work/closed-collar-cubic-exterior-pairing.md). In a zero-field ferromagnetic exterior, an isolated cubic insertion has matching lower and upper budgets up to the three pairing choices; each term needs a magnetic route and a second port-to-port connection.
+
+[Collective cubic transmission on the FK incidence graph](work/closed-collar-cubic-incidence-forest.md). On an incidence forest cubic corrections to a weak unary readout are quadratic; three cyclic triples already produce a one-cluster mean without any unary field.
