@@ -374,3 +374,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [任意圈 (1)](contact/count.md) 从 $D_oJ(v)$ 的正级数按权抽次数，$F(v)\le1-d$。任意 $n$ 枚圈中标的次数，允许任意细分、任意绝对值至多一的实权，方差至多 $C_d n^{2-2\xi}$。内外两份在任意小实倾斜下的联合指数矩与边际乘积双向可比，故方差不能沿一列在加倍圈数时以四倍增长。[平均次数 (1)](contact/elastic.md) 推出任一段外任意两种改动在段内的平均出现次数测度之差，取总变差超过 $\epsilon$ 的圈至多 $C_\epsilon$ 枚，同一对改动共用。
 * [伸缩 (3)–(6)](contact/shift.md) 在共同轨道的同源案中，$W=bZ(\ell\,\cdot)$。对任意常数 $a>0$，$\sigma$ 与 $a\ell_*\sigma$ 逐圈在当地单位计总变差，任意充分长段上的平均有正下盖。降低 $b$ 后还可计单侧。所余问题包括同源的微胞变化和伸缩后的持续差异。
+
+## 2026-12-12 13:34 PST 两点比不再付常数
+
+* [任意穿源 (1)–(2)](contact/mix.md) 实际切线上 $F(v)\le1-d$，$R/r\to\infty$，任意两内标 $x,y$ 在 $Q_r$、外标 $z,w$ 在 $Q_R^c$，则 $\Gamma_{xz}\Gamma_{yw}/(\Gamma_{xw}\Gamma_{yz})=1+o_d(1)$。源可占满所有圈，标可在源上，$w$ 可换为磁荷方向，标可为非负窗。无速率。
+* [命中 (2)](contact/transit.md) 重权双流分量的 $T_i=(\mathbf1_{i\in K}+\Delta_i^2)/E(\mathbf1_{i\in K}+\Delta_i^2)$ 含删图磁化差。相隔大倍率时 $E T_iT_j=K_{ij}+o(1)$、$E T_iT_jT_k\le K_{ij}K_{jk}+o(1)$，$K_{ij}=\Gamma_{xz}\Gamma_{ij}/(\Gamma_{xj}\Gamma_{iz})$。稀选使 $K$ 近常数，后半圈体标的平均在前一圈的 $T_i$ 加权下集中到 $K$。由[前半圈 (1)](contact/active.md) 的 $\int\Delta\,dv$ 集中去掉权，得 $K$ 趋一。若有长的稀薄段则直接用[空带 (4)](contact/route.md)。下一步接穿源伸缩和反向定价。
