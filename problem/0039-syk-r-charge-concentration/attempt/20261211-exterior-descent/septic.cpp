@@ -86,7 +86,11 @@ struct Algebra {
             bases[{__builtin_popcount(a),norm(wt)}].push_back(a);
         }
     }
-    int norm(int w) const {return n==17?w:(w%n+n)%n;}
+    int norm(int w) const {
+        if(n==17) return w;
+        int modulus=n==14?7:n;
+        return (w%modulus+modulus)%modulus;
+    }
     const Basis& b(int j,int w) {return bases[{j,norm(w)}];}
     Form f(int j,int w,int seed) {
         Form out;
