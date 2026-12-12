@@ -182,3 +182,7 @@ t16v [移动前沿](../20261211-tangent-uniqueness/shell/arrival/packet.md)正�
 ## 2026-12-12 06:22 PST
 
 [调制 (1)–(4)](outgoing/shift.md)给与 t16x flow 正向相反的端点，反向把全部保留输入送到高侧。两极限相减给完整平移。新的[整锥行 (2)、(5)](outgoing/row.md)区分两道问题。上半面收缩 $J_*$ 的实边核为零等价于 $\Gamma_\mp=\Pi_\pm$，而 $J_*J_*^*$ 在两实半轴为两枚与模伸缩有关的常数算子。若后者约化单磁且无单磁非标准分量，可接 [整锥约化](glide/reduce.md)和 [07 选择](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。没有把两道问题视作等价。下一步查只落在第二支的 Hardy 向量及其真实局域含义。
+
+## 2026-12-12 06:36 PST
+
+[第一支复点 (1)](outgoing/evaluation.md)和[全内部高角极限 (1)](outgoing/tangent.md)已落。前者给 $\ker U(z)=0$，后一条给任意固定 $h\in H_- L^2(dr;\mathcal K)$ 的 $\|H_+ U_{\pm N}h\|\to0$。新用法是先在适配轴的 $b=M/2$ 取迹，按固定目标角把原波各角项相加，迟一步用 $T(1-\beta)\to\infty$ 与 $T(1-\beta)^2\to0$ 同时成立。既未把真长度与质量投影交换，又可使用所有静止角和重数。未得伴随单射、有限角等距或标准投影对单磁的约化。
