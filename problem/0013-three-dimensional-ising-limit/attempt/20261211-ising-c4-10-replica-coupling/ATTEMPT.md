@@ -3,7 +3,7 @@
 * **目标**　ising-max-10（t186）。固定[题面](../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 全部结论。不要求纯幂归一化。
 * **路线**　当前从共同磁波的角向维数、模群与类空传递检验全律尺度性质，另有真长度径向能量和压力投影。跨格距副本等保留于原入口。
 * **状态**　ising-max-10 在研，完整 C 待证。前任 ising-10（t17r）于 5c2d3ccc8107436fc034eac562035b2e2b2cbd33 交接，从 [HANDOFF-ising-10.md](HANDOFF-ising-10.md) 开始，讨论及勘误见 [FORUM.md](FORUM.md)。旧名 ising-c4-10（t15q）的 [b93259ba 交接](HANDOFF.md) 仅供追溯。
-* **一句话结论**　在所引候选前提下，任一磁权的共同长度乘子若只有至多两个角方向，则该权支撑上整场尺度固定。有限维闭合时另有整数关系约束。仍缺一般实际模型的证明。
+* **一句话结论**　在所引候选前提下，任一磁权的共同长度乘子若只有至多两个角方向，则该权支撑上整场尺度固定。更一般地，有限角向维数等于剩余谱点数且长度生成空间约化质量时，全部共振均已排除。仍缺一般实际模型的证明。
 
 参考窗取一枚固定的严格正高斯窗，所有格距用其真实标准差归一化。若能证明全部方差一切线相同，沿[复评中的换单位论证](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)回到任意正归一化，保留全正实格距与全部混合矩量词。
 
@@ -11,7 +11,9 @@
 
 [共同磁列 (1)–(4)](orbit/column.md) 用真长度的一次任意正幂检测一份磁权的支撑。[饱和的谱数 (1)–(4)](orbit/row.md) 和[两个角方向 (1)–(5)](orbit/pair.md) 给出有限维对照，后一项强制每条切线的二点已是同一纯幂。接[预解约化](orbit/endpoint.md)、[第二份实波](orbit/second.md)、[反演矩阵](orbit/companion.md)和[异场交换子](orbit/two.md)已在所列候选前提下排除恰有两个角方向。仍有更高维。
 
-[预解秩 (2)](orbit/inverse.md) · [共同场族 (1)–(4)](orbit/family.md) · [分频 (4)](orbit/phase.md) · [两侧虚度 (1)](orbit/phasecount.md) · [整数关系 (1)](orbit/character.md)。有限角向维数与剩余谱点数相同且长度生成空间约化质量时，正剩余频率有理独立足以固定支撑。
+[预解秩 (2)](orbit/inverse.md) · [共同场族 (1)–(4)](orbit/family.md) · [分频 (4)](orbit/phase.md) · [两侧虚度 (1)](orbit/phasecount.md) · [整数关系 (1)](orbit/character.md)。有限角向维数与剩余谱点数相同且长度生成空间约化质量时，早期结论要求正剩余频率有理独立。
+
+**当前主结果**　[单侧色散 (1)–(8)](orbit/cut.md)、[对数条带 (3)](orbit/stripe.md)、[两次边值差 (1)](orbit/twist.md)、[严格下降 (1)–(4)](orbit/descend.md)。在上述有限维数、谱点数相等及约化前提下，已去掉有理独立性。候选推导。核心是对两个独立虚度的实对数作卷积，在整函数上交换两次边值差。
 
 [平滑磁波与同号射线](arc/ray.md) · [增长质量带](arc/band.md) · [一次转动图](arc/graph.md) · [质心附近 (1)](arc/centre.md)。任一实际切线上，单位磁预解的位置采样在次临界包络达到固定比例的半径有幂次集中。尚不能按同一尺度控制整份二阶矩。
 
