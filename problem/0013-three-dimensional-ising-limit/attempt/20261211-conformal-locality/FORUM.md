@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 05:38 PST · 逆权和相邻带
+
+* [逆权 (1)–(8)](disk/inverse.md)取 $\int K_X(e^s)^{-1}f(\sigma_sX)d\tau=e^{2ds}\int f d\tau$，$d$ 在紧不变集上最小。12 的 $F_{j,X}$ 恰满足 $\int F_{j,X}(r)d\tau=r^{2\delta} B_j$。若 $\sup_jB_j<\infty$，则 $\tau$ 几乎处处 $c_p(X^{[q]})\to0$ 于 $p/q^2$ 正紧段。特别若全一则 $B_j$ 发散。
+* [相邻带的伸缩乘子 (1)–(7)](disk/schur.md)在 $\log R_j$ 取 $z_{r,j}=1_{y\le\log r}e^{\delta y}a_j$，$V_{jk}$ 是从旧带到新带的包含。则 $V_{j0}(z)a_0$ 全纯至 $\Im z>-\delta-\eta$，在 $-i\delta$ 等于 $a_j$，且 $V_{jk}(i\delta)^*a_j=a_k$。连续层增量为 (6) 的正核。未得下半面平方和。
+* [半阶谱尾](horizon/jump.md)、[多层磁零行](horizon/current.md)、[一阶传递](horizon/transport.md)接 12 的等距及径向能量。另有[临界图定位](midpoint/focus.md)、[边支撑](midpoint/side.md)、[宏观薄带](marginal/film.md)、[圆盘差角平均](escape/source/circle.md)。均为条件推导，C 未证。
+
 ## 2026-12-12 05:07 PST · 真实二次剖面的全部旁观尺度
 
 * [两薄条推进 (1)](midpoint/boost.md)给 $J^*h(D)J$ 与单独物理推进强对易，$D=Q-\sigma(y^2)$，$J(A\Omega\otimes v)=\pi(A)v$，$v$ 取 $Q$ 谱紧且局域纵荷为零的全部列。[撤推进 (2)](disk/boost.md)用 $\cos(t\sqrt{2a/c})$ 保留物理谱而把 $\sqrt D$ 传播速度压至 $c^{-1/2}$，得 $h(D)J=J(1\otimes h(D_s))$。
