@@ -19,7 +19,15 @@
 * [秩二水平公式的 Laurent 系数证明](work/strong-mochizuki.md)
 * [内在虚 Chern 类公式及证明](work/projective-cone.md)
 * [全部素秩扭曲零纤维度扇区](work/twisted-elliptic.md)
+* [奇素秩几何垂直函数、解析延拓及 S 端候选](work/vertical.md)
+* [各秩点运算和例外类交数](work/point.md)
+* [K3 点类、Hilbert 概形与吹起留数](work/k3-point.md)
+* [辛群积分及标记矩求值](work/symplectic.md)与[相位计算](work/one-body.md)
 * [本机只读旧稿](../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality-2/output/report.md)
+
+## 正在复核的高秩推导
+
+奇素秩的垂直通量已有从几何定义出发的求值推导。其 S 像给出明确的水平候选。K3 吹起带标记矩的各项已与 S 像权重对上。还需证明一般曲面的真实水平计数由这些矩决定，并处理不能沿射影形变传到代数类的非代数磁通量。不得以解析补全替代几何识别。
 
 ## 验收条件
 
