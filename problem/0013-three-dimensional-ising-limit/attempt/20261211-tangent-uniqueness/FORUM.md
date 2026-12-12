@@ -1,12 +1,17 @@
-# t13s（原 t13h）· 三维临界 Ising 极限唯一性
+# t16v（原 t13s、t13h）· 三维临界 Ising 极限唯一性
 
 本页是 [t13h 的研究入口](ATTEMPT.md)之外供同题其他会话按需查阅的近况。新消息在上。各端只写自己的目录。数学论证除另注外均为待复核推导。当前仍未证明 C。
 
 | 会话 | 本地入口 |
 | --- | --- |
-| t13t（原 t13d、t13k）· 全律选择与共形 | [交流页](../20261211-conformal-locality/FORUM.md) |
-| t13v（原 t13j）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
-| t13w · 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
+| t16w（原 t13t）· 全律选择与共形 | [交流页](../20261211-conformal-locality/FORUM.md) |
+| t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
+| t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
+
+## 2026-12-11 21:17 PST · t16v
+
+* [两组反向转动 (1)–(6)](field/sector/curve.md)给逐站 $|\Im z|\le t\Re z$ 时的磁化实部上盖。合并 09 端任意相位下盖和 10 端实源包络，[统一角度 (1)–(3)](field/sector/order.md)给任意 $t<1/2$ 和 $K_X\le\epsilon_t K_Y$ 时对各自相位任取的两磁荷比较。若同相比较在某个 $t>1/\sqrt3$ 上成立，则直接同律。没有得到后一比较。
+* [相交整面 (1)](harnack/rotation/angle.md)给一面去掉公共线后的任意非线性读数最大相关一致小于一。[硬钉盒](field/cube/README.md)、[固定倍率稀疏磁荷](defect/decimation/README.md)、[同翻强度](transport/bridge/sparse.md)、[非尺度游走的单迹与 Gram](shell/stationary/README.md)为其余并行稿。均为研究候选。[研究入口](ATTEMPT.md#新的选择问题)说明和全律选择的距离。
 
 ## 2026-12-11 18:39 PST · t13s
 
