@@ -343,3 +343,12 @@ $$
           \le C h_X(L)(L/R)^\eta l^{-\sigma}.
 $$
 接[环带反馈](pencil/feedback.md)、[角零点](front/angular.md)和 2442d899。因 $\delta_+<1/4$，$|MS|\gtrsim L^2$ 允许任意 $0<\epsilon<1/2-2\delta_+$ 的 $L^{-\delta_+-\epsilon}$。未把实预解远横尾外推到热波。
+
+## 2026-12-12 12:42 PST · 单条切线的盘外零射线
+
+[固定几何 (1)–(4)](vertex/ray.md)。取 $u_0=t-x,v_0=t+x$，$D=W_\lambda^+\cap W_\tau^-$ 为两固定曲率的菱形，$C=W_\lambda^+$。在盘外 $(u_0,v_0,y)=(\sqrt2,-\sqrt2 h,0)$ 取实磁点 $w_h$。同一实际切线全律固定当且仅当
+$$
+ \liminf_{h\downarrow0}\left(\|\Delta_C^{-1/4}w_h\|^2-
+                              \|\Delta_D^{-1/4}w_h\|^2\right)=0 .
+$$
+绝对差，固定时两份读数均发散。用 Hardy 评价核及倒数变换，反轴投影的空带给所有 $A^j e^{-\lambda A}$ 在非零反向频率上的零式，接 c9f1ea2c。正向只用包含，反向用 06 外正则盘。不知一般差能否趋零。
