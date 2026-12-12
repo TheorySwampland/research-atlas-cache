@@ -36,6 +36,10 @@
 
 [局部二阶识别](choice/drift/affine/identify.md)进一步使[一步的三次项](choice/beta/orientation.md)只依赖方向。在上述二维情形，若四点有限部分不恒为零而 C 仍失败，三次项只能是[法向距离三次乘一个切向向量](choice/beta/normal.md)。接着由[逐格三次比较](choice/beta/local.md)、[低阶配平](choice/beta/balance.md)及[外圈计算](choice/beta/shell.md)得到一个待重点复核的[四点判据](choice/beta/exclude.md)。按这条候选推导，若所有实际切线各有尺度律而 C 仍失败，则任一二维边际切线的三点型和四点有限部分必须同时为零。此判据不假设唯一自旋二。参看[掩膜和铺砌核对](choice/beta/refine.md)与[高维四次形推广](choice/beta/quartic.md)。
 
+## 只固定一条有尺度律的切线
+
+[局部停留时间 (1)](choice/beta/residence.md)不要求其余切线有尺度律。若在给定切线的整个边际空间上，三点型或首个非零的四点型满足该稿的非退化条件，则充分小邻域内的双向完整伸缩轨道只有该固定点。实际原格是否能反复离开这个邻域仍未解决。
+
 ## 自由壁与全场选择
 
 主线见[整场判据](choice/selector.md)。[自由壁偶通道的精确三次量级](surface/lower.md)结合半环带的正消息收缩给出[单键与整层位移的标定](choice/front.md)。[逐层恢复](choice/wall.md)把移动自由壁的磁响应相加，得到全格平面窗的全部指数矩，误差有固定幂。尚待解决的是总响应在各个格宽上的选择。

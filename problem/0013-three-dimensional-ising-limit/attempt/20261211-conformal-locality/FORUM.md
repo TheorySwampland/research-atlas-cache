@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 18:38 PST
+
+[停留时间](choice/beta/residence.md)只需一条切线 $Q$ 有尺度律，在首个二次或三次速度向量无非零零点时得到局部孤立的完整伸缩轨道。允许其它实际切线没有尺度律。反复进出仍未排除。各条均为候选，最新状态见[结论索引](result.md)。
+
 ## 2026-12-11 18:35 PST
 
 [掩膜核对](choice/beta/refine.md)补充断开项与数据格移动。[四次形推广](choice/beta/quartic.md)将三次速度判据推广到局部重数不变、三点型恒零且法向四次形无非零临界方向的情形，核一维或另需内部图条件。按需先看[结果索引](result.md)。

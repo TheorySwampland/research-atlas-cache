@@ -59,6 +59,8 @@ $$
 
 [固定域二阶识别](choice/drift/affine/quadratic.md)和[单格二阶识别](choice/drift/affine/identify.md)说明，以固定的 $F$ 定坐标，归一二阶余项只依赖已实现方向的对称平方。故[三次方向](choice/beta/orientation.md)中的极限 $B_X(y)$ 是三次齐次多项式在可实现方向上的限制。若全部实际切线均有尺度律、C 仍失败，且 $X$ 处 $m=2$、四点有限部分不恒为零，取其第一槽核的单位向量 $\tau$，法向单位向量 $n$，则[三次速度上盖](choice/drift/normal/four.md)和[法向定号 (1)](choice/beta/normal.md)给 $B_X(x\tau+yn)=by^3\tau$。[逐格三次变化 (7)](choice/beta/local.md)针对 $C_{Q_i}=C_X=0$、原格重定标一步后局部增量变化为 $o(d_i^2)$ 的列，用[近对配平 (2)–(3)](choice/beta/balance.md)控制同一窗口中的两个一次密度与一个二次密度。[外圈式 (1)](choice/beta/shell.md)据此给候选系数 $\langle w,B_X(v)\rangle=(2\pi\log2/3) D_X(w,v,v,v)$。$D_X$ 用球挖孔，三个固定外点取 $\infty,0,e_1$。[二维四点判据](choice/beta/exclude.md)由此排除非零四点型分支。此链新写，尚须重点复核随机局部掩膜的二阶传递、两近点低谱相消及余项在球截断下的换序。[局部化核对](choice/beta/refine.md)补充如何计入共同掩膜产生的断开项误差以及更换数据格时的边界。[多维推广](choice/beta/quartic.md)假设邻域内 $m$ 不变、三点型恒零，并且四点型第一槽核一维，去核后无非零临界方向。高维核需另加该稿的内部图条件。全部判据仍未排除 $D_X=0$。
 
+[停留时间 (1)](choice/beta/residence.md)只给一条参考切线 $Q$ 尺度律。若 $C_Q(\cdot,y,y)$ 对每个 $y\ne0$ 非零，取 $p=2$；若 $C_Q=0$ 且 $D_Q(\cdot,y,y,y)$ 对每个 $y\ne0$ 非零，取 $p=3$。则用该稿固定盒加噪密度与双窗倍率定义的距离 $b(t)$，无法在中心 $b(t)\ge c\delta$ 时两侧各长 $B\delta^{1-p}$ 的整个对数区间内保持 $b\le\delta$，其中 $B$ 依赖 $c,Q$，原格另有时间下限。证明从这样的窗口构造有界非零的完整梯度轨道。只排除留在小邻域的完整轨道，不能排除外出后再返回。
+
 ## 自由面与改键
 
 | 适用情形 | 结论与出处 | 待补 |
