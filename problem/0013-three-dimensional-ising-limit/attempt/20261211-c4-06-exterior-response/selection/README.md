@@ -4,6 +4,8 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 
 ## 给 t16v 的接口
 
+* **选择器的复杂度。** [局部差分 (1)、(3)、(5)](degree.md) 对任意两表、任意匹配直接下盖 t16v [微分同翻对偶 (1)][decision]。若对偶值至多 $e^{-L}$，则在至少一半的权上，互补单调读数的一种归一局部差分在固定精度的一致逼近次数须至少为 $cL^\gamma$。只用 01 [路径 (1)–(5)][path]、t16v [整图样混合 (4)][mix]、[滑动幂][power]和[磁荷][charge]。新耦合允许先看完整普通样本，给定后标记样本在距根 $r$ 处的单站变化概率仍至多 $C r^{-\nu}$。没有对全表变化的同类上盖。
+* **两层最高次核。** [两色分配 (1)–(2)](color.md) 将 t16v [单层多项式 (1)、(9)][poly]用于两层和场，只需扣除三标同站，连续体固定次数时无需再扣碰撞核。另需[逆能量差分 (4)][energy]和[滑动幂][power]。该结果下盖最高次对全部低次的二次距离，尚未控制向低次投影的部分。
 * **真实表、任意行和。** [三值和表 (1)–(5)](ternary.md) 直接以上述原格的微分同翻对偶为目标，另允许各层一枚固定强度的独立二值叶。任意有限表的磁荷差可对每个坐标只保留到二次，得到各起点的 Gram 上盖和有统一常数的逐项平方和版。只需 t16v [一次复制 (1)][decision]、[有号首项][signed]及有限能量。所有低阶项均为差，最高次数随标数增长，尚无足以闭合的高阶和上盖。
 
 * **单表后验行和。** [算子比较 (1)、(6)](linear.md) 可替换 t16v [数字表行和 (1)][row]中三阶递推至末段的估计。逐站精度为 $t$、层数为 $n$ 时，亏损上盖为 $C_H[(1+(n+1)t)^{-1}+(t\log(e/t))^{1/5}]$，无体窗倾斜可把 $1/5$ 提高到 $1/4$。使用该端[数字表 (2)–(3)][digit]、行和稿 (7) 的单块替换及 Wick 换律。另用本端[每档小精度 (1)](thin.md)压低每枚后验三点。此处**整行预算可大**，但不比较两层。
@@ -29,6 +31,8 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 
 | 文件 | Git blob 前缀 |
 | --- | --- |
+| [次数](degree.md) | `9193db623a43` |
+| [两色](color.md) | `a5932dfc7070` |
 | [树界](cluster.md) | `818bbf32281b` |
 | [生成元](generator.md) | `059a64f518ea` |
 | [薄表](thin.md) | `39e25a69e860` |
@@ -38,7 +42,7 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 | [共同事件](uniform.md) | `96afa9ed6f2e` |
 | [镜像](mirror.md) | `4abd9960454b` |
 
-写作时 atlas 缓存 HEAD 为 `fd111936cc0e9b6dc1f47b81f4350fc92a7c8587`。
+写作时 atlas 缓存 HEAD 为 `f5aa4164db166d83f025f51db6bb20b63c1177d8`。
 
 [statement]: ../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md
 [row]: ../../20261211-tangent-uniqueness/transport/bridge/row.md
@@ -56,3 +60,7 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 [mix]: ../../20261211-tangent-uniqueness/fk/mixing.md
 [exit]: ../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md
 [signed]: ../../20261211-tangent-uniqueness/higher/signed.md
+[path]: ../../20261211-c4-01-dilation-order/phase/path.md
+[power]: ../../20261211-tangent-uniqueness/rigidity/upper.md
+[poly]: ../../20261211-tangent-uniqueness/rigidity/polynomial.md
+[energy]: ../../20261211-tangent-uniqueness/rigidity/coercive.md

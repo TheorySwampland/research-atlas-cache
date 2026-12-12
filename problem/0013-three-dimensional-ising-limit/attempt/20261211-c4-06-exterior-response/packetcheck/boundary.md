@@ -51,7 +51,7 @@ $$
 在 $f=e_p=e^{-p r}$、$p>0$ 上，(2) 就是[谱密度稿 (1)](center.md#两种偏振)。确实 $(P-I)e_p=c(p\lambda)$，且
 $$
          \mathcal M e_p(\zeta)=p^{-\zeta}\Gamma(\zeta),\qquad
-         \mathcal M[h_j(p\,\cdot\,)](\zeta)
+         \mathcal M\big(h_j(p\,\cdot\,)\big)(\zeta)
                               =p^{-\zeta}\Gamma(\zeta)H_j(\zeta).
 $$
 这些指数在乘子图范数

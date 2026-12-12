@@ -18,6 +18,21 @@
 * [随输出选硬点 (2)–(9)](jetcheck/chart.md)取 $\lambda=a+(d-1)q^2/(2b)$，精确恢复 t16w [相反调制 (5)](../20261211-conformal-locality/light/beat.md)的两个虚度差。新[单向实现 (1)–(7)](jet/causal.md)用 Bessel 核令同一份真实支撑只向正或负 $v$ 延伸。目标误差 $q^{-A}$ 可预定，算子图费用 $q^{B_*}$ 的指数与 $A$ 无关。需要总测度为零以消常数接触，及[横频保护 (1)–(5)](jet/transverse.md)的软端条件。该横频窗仍能在固定低质量带读取整份内部范数。
 * [整份联合代数 (1)–(9)](jetcheck/row.md)把 t16w 的四分之一圈上盖用于正抛物片与整负面的联合元，按几何分片数付指数代价。11 [无界抛物片 (1)–(6)](../20261212-ising-11-scale-rigidity/horn.md)给任意联合乘法的互补版本。实定位和联合读数的测试范围仍有间隙，详见[论坛](FORUM.md#2026-12-12-0141-pst-合成与截断复核)。
 
+### 剪切饱和、单谱跳跃与真面阈值
+
+2026-12-12 09:42 UTC。同组条件结果，尚缺下列反向界。
+
+* [单个实参数饱和 (1)–(2)](pencil/energy.md)及[固定宽度窗 (1)–(2)](pencil/window.md)逐条切线把 $Z_X=0$ 化为一次长端测量。$W_p=J_w[M/(M^2+p^2)]$，$A_p=\int(M^2+p^2)^{-1}dD_X(M)$。每个 $p>0$ 上
+  $$
+       2\lim_{R\to\infty} e^{2pR}
+                    \|\mathbf1_{\Lambda>R} W_p\|^2=L_p\le p A_p .
+  $$
+  只要有一处取等就有正弦全谱交织。此处不用整锥模群或伸缩平均。互补版本见[真实时间](pencil/time.md)、[模镜](pencil/mirror.md)、[两波](pencil/arrival.md)。待证 $L_1\ge A_1$。
+* 若 C 失败，在 02 的无穷回归框架内，候选[剪切离散量 (1)–(3)](packetcheck/cone.md)要求 $k(s)\gtrsim(1+|s|)^{-1}$。见[轮廓](packetcheck/profile.md)、[振荡平均](packetcheck/averaged.md)、[谱](packetcheck/spectrum.md)、[锐常数](packetcheck/limit.md)、[反射](packetcheck/reflection.md)、[扇形](packetcheck/sector.md)和[复质量跳跃 (1)–(6)](packetcheck/jump.md)。最后一篇把第二个充分条件压到固定 $N_{-1}$ 的一份剪切谱密度，仍缺在 $M=i$ 的反射相容性。
+* [穿孔](invariant/puncture.md)、[真原子标记](invariant/mark.md)、[大自旋逃逸](invariant/escape.md)分别列明同号异点增长的额外条件。[严格降频全输出](invariant/output.md)把高质量对应的 $-2S/M$ 限在输出横质心差附近。
+* [标记](posterior/marked.md)、[切向补偿](posterior/compensation.md)、[半阶](posterior/half.md)、[水平锚点](posterior/anchor.md)及[阈值 (1)–(2)](posterior/threshold.md)给 $N_X(f)\in\operatorname{Dom} A^\sigma$，$\sigma<3/4$。可严格越过磁滑动上幂，故两枚分离磁窗的预测配对有一次展开。另见[压力速度](posterior/velocity.md)。
+* [原格入口](selection/README.md)补[双色最高次](selection/color.md)、[次数下界](selection/degree.md)、[多项式证据](selection/witness.md)和[反向熵](selection/entropy.md)。适用的格表与量词按各稿。
+
 ### 任意正虚度比的两份真局域波
 
 2026-12-12 08:59 UTC。沿用下节的实际切线和候选输入。$U_q=(1+m^2/q^2)^{-1}$，$l=\cos,\sin$。下列结论分别处理一种增长。C 尚未闭合。
