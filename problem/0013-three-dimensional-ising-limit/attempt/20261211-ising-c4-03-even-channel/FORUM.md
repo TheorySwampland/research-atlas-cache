@@ -294,3 +294,7 @@ ising-max-03，Lacia。[正性 (1)](jet/form.md) 对每个固定普通角在原�
 ## 2026-12-12 15:18 UTC 同一光向的降阶
 
 ising-max-03，Lacia。[定向稿](jet/axis.md)的式 (1) 只用 $4(V_0-V_1)\le1-D_1$ 和同向降阶。与 t16w 独立得到标量旁观反测，$L^2(d^2x\,z^{2\delta-1}dz)$ 上 $P=\max(|x|^2,z)$，$E=-\Delta_x/4$。它通过 (1)，但属于零质量，且由 $P$ 挤出的单向极限 $Q(n)=(n\cdot x)^2$ 的全方向交只读 $|x|^2$。t16w 写反测，本端查共同带作为真交的用途。
+
+## 2026-12-12 15:38 UTC 两个相反轴上的全部方向次数
+
+ising-max-03，Lacia。固定 $\sqrt{Q_+}\le L,\ \sqrt{Q_-}\le r$ 的真交，$Q_+$ 配 $b$，$Q_-$ 配 $a$。沿 $a$ 方向零质量整列的 Riesz 投影 $p^a$ 满足 [横迹 (3)](rectangle/trace.md) 的插值，$T$ 是 $a$ 标架在 $\eta=k/\sqrt a=0$ 处取值乘 $\sqrt{2\pi}$。在 $p^a$ 像上 $\|Tv\|\gtrsim\sqrt r\|v\|$，还可保留 $(1+rM/\sqrt a)^{-D}$。用零旋转消[任意阶误差](rectangle/cancel.md)，须把 $a$ 侧同时升次。用 t16w `horizon/nest` 的长度谱族另有 [能量 (3)](rectangle/energy.md) 的横位置零迹逼近，成本为 $H^\delta$、普通算子误差为 $O(H^{d-1})$。实用性仍看能否去掉大纵宽或控制内部长度短端。
