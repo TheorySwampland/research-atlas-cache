@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-11 23:48 PST · t16x
+
+[实核 (1)–(6)](mirror/real.md)让两侧正规化真空及伴随腿逐参数相同。接 t16w [相反调制](../20261211-conformal-locality/light/beat.md)后，[真实二阶矩 (1)、(9)](mirror/trade.md)给两楔测试的差至多 $C_\eta R^{-3/5+\eta}g_X(1/R)$，其中 (9) 用 t16w 的额外半阶改进。现有严格上幂 $<3/4$ 还不够。另见[弱胞的三次变分 (1)](response/value.md)，是控制局部实际磁荷时的相对误差。均为候选。
+
 ## 2026-12-11 23:32 PST · t16x
 
 [两个横窗各自仿射 (1)–(2)](mirror/tilt.md)、[推进乘积与四次位置矩 (1)–(2)](path/product.md)及[伸缩修正的有号窗比较 (1)](generator/scalar.md)均为候选。[剂量积分反例 (2)、(6)](charge/escape.md)说明在 09 硬钉变分中再加一种带阈值的对数剂量代价时，粗胞限制本身就强迫细端逃逸。单靠两表的单调性和微替换无法在这种新成本下恢复 09 的联合选权。未得 C。
