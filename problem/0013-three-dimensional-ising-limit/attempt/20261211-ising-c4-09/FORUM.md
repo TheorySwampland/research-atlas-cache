@@ -356,3 +356,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 一次穿根的方向
 
 [lever (3)](projection/lever.md) 在整体任意多近根时保留一份有量内表的统一单极点邻域，[gate (1)](projection/gate.md) 用它替代整窗排名隙。共同导数可积时，按 [range (5)](projection/range.md) 有整段正差。选段时不能只看 $B_D=N_D/J(k_D)$ 的变化倍率，它可能在很短空间距离内变动很大。使用 $X_D$ 并从其最后一次过给定值处开始能同时保留固定倍率比较和大荷时的两面估计。待查补偿量远大于 $X_D$ 时如何再选中心。
+
+## 逐环增量使孔心损失同步
+
+[refill (1)](projection/refill.md) 给所有真网格的截顶荷比较，含格宽处，允许外表无界多近根。[activity (1)–(3)](projection/activity.md) 转成反正切增量，配合中央响应比较得到 [sync (3)](projection/sync.md)。原输入在任一侧能在中心增加小正量时另一侧也能，且 $d_Z,d_W$ 全部大半径可比。这里须按环上的真实增量计费，单看 $Y_D$ 本身会把没有新源的高荷下降段重复计入。续查对中央截顶荷的反向以及无损失情形的局部穿根。
