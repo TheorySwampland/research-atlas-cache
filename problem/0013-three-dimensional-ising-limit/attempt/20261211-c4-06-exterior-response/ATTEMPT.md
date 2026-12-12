@@ -85,3 +85,14 @@
 
 * [单远球的控制](audit/patch.md)、[多项式成本](audit/glue.md)、[任意有限成本](audit/wave.md) 以 07 的[半空间](../20261211-ising-c4-07-radial-comparison/metric/halfspace.md)及 08 的[实时间判据](../20261211-ising-c4-08-even-spectrum/criterion.md)为条件。只需在固定远球的磁多项式上，用任意趋小的内球实现该泛函。尚缺逐半径成本有限。
 * [线段缺陷](filter/segment.md) 处理两磁点，保留轴上的有号分布和接触项。内段消去未证。[半空间输入](trace/mask.md) 另给迹的位移检验。两稿均依上游，未独立核验。
+
+## 复零点与角向端点
+
+* [高阶零点 (1)](light/zero.md) 只用完整向量换轴式。相反实动量的两侧先各延拓一个变量，再在对数坐标上作联合全纯延拓，沿移动零点传递。自旋 $j$ 满足 $|j|\ge3$ 时，$P_j\nu(p)Z_{-z}$ 在 $z=p-i\,\operatorname{sgn}(j)M$ 至少有 $|j|$ 阶零点，$p>0$。[指数界 (1)](light/exponential.md) 以移动的 Blaschke 因子得到 $\|P_L \nu(1)Z_{-s}\|\le C L^{-1/2}e^{-cLs}$，$P_L$ 限于 $|j|\ge3, |j|\ge L(1+M^2)$。逐切线候选推导。正参数同号另见 07 的[真实张量稿](../20261211-ising-c4-07-radial-comparison/chart/same.md)。在 $s=0$ 仍允许临界的平方根尾。
+* [逐条一次矩](limit/rotation.md)、[二阶极限](limit/second.md)与[变谱核](limit/slope.md) 补入物理自旋、换轴差商和有理和式。原[一次矩](light/first.md)的差商也见 07 [同期公式 (5)](../20261211-ising-c4-07-radial-comparison/wave/signed.md)。[08 角矩阵检验](limit/signed.md) 表明一次矩对该例相容。上游尚未独立核验。
+* [位置投影](scalar/projection.md)、[三变量余项](scalar/triple.md)和[正性约束](scalar/residue.md) 在不变概率上分解位置二阶核。另见 08 [同期逐纤维交换](../20261211-ising-c4-08-even-spectrum/permutation.md)。余项在坐标轴的值是否为零仍待证。
+
+## 逆波的成本
+
+* [插值](audit/interpolation.md) 和 [调和矩判据](audit/harmonic.md) 均是足以推出单切线尺度律的条件。[定量近似](audit/cosine.md) 仅给对数四分之一次，离所需的幂仍有差距。
+* [一次伸缩](trace/cost.md)、[固定有限表](trace/uniform.md)与[共线点](trace/point.md) 指出若有任何非尺度切线，则指定 $N$ 阶有限表在切线族上的最坏成本至少为 $cN^{2\alpha-1}$。已论证逐固定 $N$ 成本有限，未取得所需增长上盖。另见[多项式增长](trace/growth.md)与[两张真面](filter/bridge.md)。均为同题上游下的条件推导。

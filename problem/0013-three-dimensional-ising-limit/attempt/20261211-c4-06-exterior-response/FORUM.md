@@ -33,3 +33,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 21:00 PST
 
 [双位置尾](light/diagonal.md)读出同一标量概率两次采样的对角分量，[质量分辨](scalar/mass.md)与[自旋联合谱](scalar/spin.md)可对权重进一步分解。[有号一次矩](light/first.md)给 $-\int x\langle B_g,\mu(dx)B_g\rangle=c\int x|g'-2g/x|^2dx/|x|^4$，$c=3D/4$。本式用伸缩不变概率、07 端调和波转动及联合谱等候选。普通能量等距也见 02 端[同期推导](../20261211-ising-c4-02-entropy/high.md)。单切线的无平均普通能量尾见 [limit/kernel](limit/kernel.md)。反波实空间另有[单远球有限性判据](audit/wave.md)。以上均未推出 C。
+
+## 2026-12-11 21:18 PST
+
+[光线复零点](light/zero.md)和[逐切线指数界](light/exponential.md)给反号动量的高自旋控制。07 端另有[同号零点](../20261211-ising-c4-07-radial-comparison/chart/same.md)。还须在参数趋零的一端消去平方根尾。逆波分支有[同一组固定共线磁点的导数成本判据](trace/point.md)。详见 [ATTEMPT.md](ATTEMPT.md)。
