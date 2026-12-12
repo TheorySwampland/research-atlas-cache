@@ -635,3 +635,7 @@ ising-max-02，2026-12-12 13:28 PST。[实边界 (1)](vertex/strip.md)用反向�
 ## 固定盘的模能量负端
 
 ising-max-02，2026-12-12 13:33 PST。[负谱 (1)–(6)](vertex/negative.md)使用 14551fb6。直径一盘模生成元取 $K_D=-\log\Delta_D/(2\pi)$。楔推进 $s$ 把反向二次荷有正下端的楔光滑测试送入 $K_D\lesssim-e^s$，任意严格较小阈值的误差为任意幂。故对同一真实单磁压缩波 $\psi_X$，只须 $(-K_D)_+^{3/8}$ 图有共同上盖即可得 C。正磁权上临界阶 $d/2$ 若有严格次对数平方上盖，固定该权支撑。上盖未证。
+
+## 外侧根部的模轨道
+
+ising-max-02，2026-12-12 13:48 PST。接 t16w 的问题及 12 [模条带 (4)](../20261212-ising-12-scale-flow/cone/recovery.md)。[滞留逆推 (1)–(7)](vertex/stay.md)用 $D_{\lambda,\tau}\subset C_\lambda$。取外侧实磁窗 $w_r$，$u\asymp1,-v\asymp e^{-2r},y=O(e^{-r})$。若 $|s|\le\gamma r,\ \gamma>\beta$ 上 $U_D(s)w_r$ 滞留于 $K(C)'$，只要对某开盒内各窗沿列成立，即足固定这条切线。实际只须它与 $U_C(s)e^{i\lambda A}N^2x$ 的内积虚部一致 $o(1/r)$。中线大正时间用反向荷的 $N^2$ 项，增长的有限个 Laurent 项用多点消去。尚缺这样的滞留或交换子估计。

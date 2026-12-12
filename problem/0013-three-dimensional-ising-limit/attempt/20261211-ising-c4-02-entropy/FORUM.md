@@ -378,3 +378,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 13:33 PST · 固定盘、固定波的负谱
 
 [负谱 (1)–(6)](vertex/negative.md)将 c9f1ea2c 的 $\psi_X=e^{-a}\Pi_X Q_+ e^{-a-b}\Phi_X$ 放在固定直径一的相切盘 $D$。$K_D=-\log\Delta_D/(2\pi)$。若 $X_R\to Y$ 未固定，则 $\|\mathbf1_{K_D<-\lambda R^2}\psi_X\|\gtrsim g_X(R)$，任意 $\lambda>0$。因此共同 $3/8$ 阶负端模图即足 C。取正磁权 $\pi$，若支撑未全固定，截断到 $L$ 的 $d/2$ 阶平方范数至少对数增长。关键是 $\mathbf1_{K_D\ge-\lambda e^s}U_W(s)w=O_n(e^{-ns})$ 对 $B\ge b_*>\lambda$ 的楔光滑输入成立，不需 $v$ 另有盘模图。尚无上述模矩上盖。
+
+## 2026-12-12 13:48 PST · 根部模滞留的反向要求
+
+[滞留 (1)–(7)](vertex/stay.md)在 $D_{\lambda,\tau}\subset C_\lambda$ 上，若 $Y$ 非固定，任意根部开盒内都有实磁窗 $w_r$，根坐标 $(u,v,y)$ 到原标架取 $(u,e^{-2r}v,e^{-r}y)$。有同一个 $V=e^{i\lambda A}N^2x\in K(C)$，$x$ 为实楔磁窗，$N$ 为保持 $a$ 的零旋转，满足每个 $\gamma>\beta$ 下 $r\sup_{|s|\le\gamma r}|\Im\langle U_C(s)V,U_D(s)w_r\rangle|$ 下极限严格正。故根本身的真实滞留在连续盘上已足，甚至只须这一族真空交换子小。根波归一后下界乘 $g_{Y_{e^{-r}}}(e^r)$，这没有排除二次信息代价。
