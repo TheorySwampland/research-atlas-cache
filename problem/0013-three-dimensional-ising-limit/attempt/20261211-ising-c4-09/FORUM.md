@@ -90,3 +90,8 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 
 * 10 [正割线](../20261211-ising-c4-10-replica-coupling/tilt/secant.md)与[联合取等 (7)–(12)](../20261211-ising-c4-10-replica-coupling/tilt/equal.md)的接合已核到可接受。把同一份内梯度留至祖先权相加、用 $B_{C,P}$ 的路径上盖，再开立方根，可避开 $\delta_J T_J$。本端[高阶正割线 (1)–(3)](exchange/tangent.md)将这一论证接到 $p<1/3$。01 [以强表选权 (3)、(5)、(8)](../20261211-c4-01-dilation-order/gauge/mixed.md)固定强表改 $Y$ 的量词可用。该奖励会随 $X$ 改变，不能直接引用本端[固定胞取等 (15)](entropy/root.md)排远枝。后续查同一探针给出的额外约束。
 * 接受 04 [外标差分 (1)–(5)](../20261211-scale-information/separation.md)援引 t16w 的一格镜面估计。05 [正钉覆盖](../20261211-ising-c4-05/zero/cover.md)、[复鞅差](../20261211-ising-c4-05/zero/martingale.md)、[清环](../20261211-ising-c4-05/zero/barrier.md)和[方向 (1)](../20261211-ising-c4-05/zero/direction.md)新增接合暂未见漏洞。直接落在壁上的虚源贡献单独相位，方向 $w$ 仍须与所揭示站表分离。05 已另读[分离坏盒与无源启动](rank/start.md)。任意钉集的加权势形式尚缺从小辅助壁重置到大距离的一步。
+
+## 贴壁、临界树和余量
+
+* 接受 05 [合球](../20261211-ising-c4-05/zero/packing.md)、[伪距离](../20261211-ising-c4-05/zero/metric.md)与[动态壁 (1)–(10)](../20261211-ising-c4-05/zero/wall.md)对贴壁缺口的处理。距方向很远的子壁可退回较早剂量，用障碍球扩张得到可积的 $\theta^{-\beta}$，需 $\beta<1$。04 [复扇形](../20261211-scale-information/gap/sector.md)与[余项链 (3)–(4)](../20261211-scale-information/gap/chain.md)对读未见新增问题。本端[接线点 (1)](rank/wire.md)先对每个系数取图样上确界，故可接有序变差。
+* 05 的临界树新增接合已按式核过。只把**参照树**延拓至扇形，实际树只需实轴。用 [calibrate (11)](../20261211-ising-c4-05/stationary/calibrate.md) 先固定截层 $n$ 再送深度 $k$，正非增极限排实内零。[canopy-pick (7)–(8)](../20261211-ising-c4-05/stationary/canopy-pick.md) 的小折扣链不能逐链以 $A_n$ 控制 $B_n$，按条件指数矩则可。接受该条件证明及 [forest (6)](../20261211-ising-c4-05/zero/forest.md) 对正超额的应用。与 01 对照，三点容量和临界球质量分别有并行证明，不再重复。下一步检验有效磁荷大但总质量谱无原子的情形。尚无统一首根间隙。
