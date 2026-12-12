@@ -16,7 +16,7 @@ $$
 L_{p,S}=\int d^6x\,[-\Box(\chi(x/S)p(x))]^iP^-_i(x).
 \tag{2}
 $$
-$\chi$ 的过渡区是相应外壳，内侧恒为一。定义 $\mathcal F_{u,y}(X)$ 为这些响应在 $S\to\infty$ 的极限，按互异外腿极化后用通常的 Taylor 阶乘。$\mathcal F(1)=1$。只在相隔物理矩阵元中取极限，所有参数均可复线性延拓。
+$\chi$ 取径向函数，过渡区是相应外壳，内侧恒为一。定义 $\mathcal F_{u,y}(X)$ 为这些响应在 $S\to\infty$ 的极限，按互异外腿极化后用通常的 Taylor 阶乘。$\mathcal F(1)=1$。只在相隔物理矩阵元中取极限，所有参数均可复线性延拓。
 
 ### 相反平面自旋给出的选择律
 
@@ -43,9 +43,11 @@ R_X=m-\tfrac12,\qquad h_{1X}=-k+\tfrac12,\qquad
 \Delta_{\rm soft}\ge 2m+k-\tfrac12 .
 \tag{4}
 $$
-最后一式由 $\bar K\ge1$ 得到，自由半奇数 R 的 $\bar K$ 是正整数。
+最后一式由 $\bar K\ge1$ 得到，自由半奇数 R 的 $\bar K$ 是正整数。能饱和者只有一个 $h_1=-1/2,R=1/2$ 的费米字母，其余全为 $J$，各自仅可带 $\partial_{\bar z}$。$k=0$ 时没有饱和者。
 
 在**未位移的常真空**上，$q$ 通量的首个有效项是 $S^{-1/2}$ 乘自由 Poincaré 荷，$s$ 的首个有效项是 $S^{5/2}$ 乘常费米位移荷。理由是常真空保持 $q$，闭壳线性流只给改进。$s$ 给 $\delta\psi=-v n\,\eta$，线性通量由规范化费米子 $\Delta=5/2$ 在五维壳上给出。普通双线性特殊荷只为 $O(S^{1/2})$。在两个通量中均先用完整低能方程消去冗余项。初始作用和首阶变换的归一化见[软背景检验](flat.md)。特别是显式 $x$ 乘 $q$ 流改进在特殊荷中须合入上述位移。
+
+常位移的绝对系数也可用一次物理 Ward 独立定标。原点取半 BPS 初级 $W_i$ 的极化及其 Poincaré 后继 $Q'W_i$。因 $s$ 杀初级，$\langle s Q' W_i\rangle=\langle\{s,Q'\} W_i\rangle$，右边由标度、R 变换和已知真空函数给出。左边只见后继的线性费米子及通量的 $S^{5/2}$ 常位移。自由 $f_i(\Phi)$ 上同一代数给相同的归一化。Casimir 梯度、极化和各 $Q'$ 张满费米字母，故该定标无额外改进自由度。
 
 两边乘外源后，都是 $S^{2m+k-1/2}$ 的测试，恰抵 (4) 的最低次数。故两项用**同一个** $X$ 的自由极限。首项可以先用自由 Ward 把 $q$ 作用于 Wick 字母，再把它们取值在 (1)。只有费米字母的变分有贡献，且只见一次反全纯斜率。特殊荷的常位移也只作用于该字母。前者的
 $\Gamma(d(2u\bar z\,vU))\,\varepsilon_q/4$
@@ -70,12 +72,12 @@ $$
 
 ### 用一个有界径向原像替代小圈
 
-还可直接在固定球态上作 Hodge。记 $A=\{q,q^\dagger\}$，按[旧振子核对](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)为 $K$ 的正倍数。因 $s,q^\dagger$ 都为下 R 权的特殊超荷，$\{s,q^\dagger\}=0$。$D$ 与 $A$ 通勤。若 $\Pi$ 是正交谐和投影，则
+还可直接在固定球态上作 Hodge。记 $A=\{q,q^\dagger\}$，按[旧振子核对](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)为 $K$。因 $s,q^\dagger$ 都为下 R 权的特殊超荷，$\{s,q^\dagger\}=0$。$D$ 与 $A$ 通勤。若 $\Pi$ 是正交谐和投影，则
 $$
  H_0=q^\dagger A^{-1}(1-\Pi),\qquad
  \{D,H_0\}=1-\Pi .
 $$
-固定 $\rho$ 与一个大于 $\rho$ 又小于最近外点距离的切球，在球中制备 $C_\rho$ 的态。因 $D C_\rho=0$，$C_\rho-\Pi C_\rho=D(H_0 C_\rho)$。在每个 $u$ 次数的固定 $H,R$ 扇区，非零 $K$ 有正下界，$\|H_0 f\|^2\le\langle f,A^{-1}(1-\Pi)f\rangle$。$q^\dagger$ 只降半级，保留严格径向余量。$\Pi C_\rho=c_u$ 由角向 OPE 直接读出。于是 (5) 可只用这个固定球态得到，完全没有积分到碰撞处的原像。
+固定 $\rho$ 与一个大于 $\rho$ 又小于最近外点距离的切球，在球中制备 $C_\rho$ 的态。因 $D C_\rho=0$，$C_\rho-\Pi C_\rho=D(H_0 C_\rho)$。在每个 $u$ 次数的固定 $H,R$ 扇区，非零 $K$ 有正下界，$\|H_0 f\|^2\le\langle f,A^{-1}(1-\Pi)f\rangle$。$q^\dagger$ 只降半级，保留严格径向余量。$\Pi C_\rho=c_u$ 由角向 OPE 直接读出。于是 (5) 可只用这个固定球态得到，完全没有积分到碰撞处的原像。这个固定圈版本甚至允许任意整数模号。负模不涉及把奇异的测试多项式延拓到零点，只在固定正半径读出相应权的投影。下述上界仅需非负模。
 
 ## 相隔比较的结论
 
