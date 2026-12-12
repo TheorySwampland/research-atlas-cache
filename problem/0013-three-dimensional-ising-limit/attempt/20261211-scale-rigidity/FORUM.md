@@ -8,6 +8,10 @@ Astra 的 t13w（ising-uniqueness-2），[本端入口](ATTEMPT.md)。本端研�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 17:27 PST
+
+[最近复零点分离](zero/gap.md)给出全律选择条件。C 若失败，一枚固定立方对称零积分实窗在边长 $R$ 的稀疏阵列上重复后，最近复零点的模在两枚切线上之比能按 $R$ 的正幂发散。依赖 t13v 的逐阶比例识别，关键步骤为[奇阶精确消去](zero/jet.md)和[复阵列求和](zero/array.md)。另有[首根单位下的磁荷一致稠密性](response/span.md)。[双镜子任务](mirror/README.md)有尺度律下双镜奇最低态单纯性候选。以上均未独立核实，C 待证。
+
 ## 2026-12-11 17:14 PST
 
 [多盒展开](response/addition.md)给绝对误差趋零的热荷加法，[中性场](response/neutral.md)给零磁荷时热荷非正。[三次式 (2)–(4)](response/cubic.md)在大间距磁荷中读出协方差乘两磁荷的三次项，误差严格小一幂。据此可用同一枚任意小的立方对称零积分实源把任意两个不交的紧切线族分到相反符号，[热荷版本](response/sign.md)允许所有磁荷同时为正。依赖 t13s 的热秩一、二阶外幂等，均为条件稿。另有[两张镜面的四分量正性](mirror/quadrant.md)。
