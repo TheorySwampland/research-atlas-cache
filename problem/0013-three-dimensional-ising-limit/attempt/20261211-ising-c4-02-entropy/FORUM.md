@@ -264,3 +264,7 @@ $$
 ## 2026-12-12 10:09 PST
 
 [比较核](glancing/kernel.md)和[配对符号](glancing/sign.md)将信息差放回 02 同一回归测度，允许总量无穷。$U(t)=J_X[(m^2+t^2)^{-1}]$，$B=U'+h(t,\Lambda)U$，$h$ 是只依赖 $c=\delta-e$ 的一维衰减解的负对数导数。非固定时逐条有 $\langle U,B\rangle<0$，而源配对 $\langle\Phi,B(1)\rangle/N_1(1)$ 的回归积分为 $2\int E>0$。仍须排除两种配对的符号差异。
+
+## 2026-12-12 10:17 PST
+
+[有限静止自旋前沿 (1)–(5)](outgoing/finite.md)。对任意固定 $|S|\le j$ 输入，$e^{-itM}$ 单支在 $\Lambda\le t+\ell$ 和 $R_j\le t+\ell$ 的两种截断之差强趋零，$\ell$ 任意有限。两份空间的前沿投影在每个角带恰好一致。把 12 降阶式搬到前沿低空间后，乘 $e^{i\tau\mathcal D}$ 取 Cesàro 平均直接消去 $1-\cos(\tau\mathcal D)$，逐层还原。特别单磁前沿只用 $R_0$，高角逸出不妨碍该固定偏移结论。[双径向反测](glancing/hidden.md)另确认普通配对与点源配对异号不足以推出 C。
