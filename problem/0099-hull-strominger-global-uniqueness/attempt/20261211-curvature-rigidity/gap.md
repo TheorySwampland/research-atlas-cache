@@ -21,7 +21,7 @@ Use \(D_c=i\partial\bar\partial\), \(f=\|\Omega\|_\omega\), \(M=\|R_\omega\|_{L^
  \|\omega_*-\omega_0\|_{C^2}+\|h_*-h_0\|_{C^2}\le Ca .
 \tag{2}
 \]
-Only existence and this rate are needed from the local implicit function theorem. See [Wu `4](https://arxiv.org/abs/2607.15804) and the [fixed-normalization realization](../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/local-boundary.md). The curvature conventions and class are [fixed here](source.md). In particular \(H_0\omega=H_0\omega_*=\omega_0\).
+Only existence and this rate are needed from the local implicit function theorem. See [our local verification with the determinant-fixed target](local.md), following [Wu, Section 4](https://arxiv.org/abs/2607.15804). The curvature conventions and class are [fixed here](source.md). In particular \(H_0\omega=H_0\omega_*=\omega_0\).
 
 For any two metrics \(k,\hat k\) on the same holomorphic bundle let \(P_k=\operatorname{Tr}R_k^2\) using their Chern curvatures (write \(F\) for the gauge bundle), and \(A_{k,\hat k}=\nabla_k^{1,0}-\nabla_{\hat k}^{1,0}\). In a holomorphic frame the Bianchi identity and \(\bar\partial A_{k,\hat k}=R_k-R_{\hat k}\) give the global formula
 \[
@@ -54,13 +54,13 @@ Both estimates on the last line use [comparison](comparison.md), with \(b=0\). F
 
 ## Removing the gauge metric from the hypotheses
 
-Put \(B=h_*^{-1}h=e^s\). The endomorphism \(s\) is \(h_*\)-Hermitian and tracefree by pointwise determinant normalization. Set \(L=\|s\|_\infty\) in the \(h_*\)-norm. We show
+Put \(B=h_*^{-1}h=e^s\). In this section \(s\) denotes the relative logarithm, with the determinant trivialization understood. This endomorphism is \(h_*\)-Hermitian and tracefree by pointwise determinant normalization. Set \(L=\|s\|_\infty\) in the \(h_*\)-norm. We show
 \[
  L\le C,\qquad \|s\|_{W^{1,2}}+\|A_{h,h_*}\|_2\le C\|v\|_2 .
 \tag{6}
 \]
 
-Let \(d\mu=f\,dV_g\) and \(\mathcal D\) be the Chern connection of \(h_*\). Since \(\Lambda_*F_{h_*}=0\), the fixed tensor \(g^{i\bar j}(F_{h_*})_{i\bar j}\) is bounded by \(C|v|\). Subtract the two gauge curvatures, contract with \(g\), test against \(s\), and integrate by parts using \(\partial_{\bar j}(f\det(g)g^{i\bar j})=0\). This gives
+Let \(d\mu=f\,dV_g\) and \(\mathcal D\) be the Chern connection of \(h_*\). Since \(\Lambda_*F_{h_*}=0\), the contraction \(g^{i\bar j}(F_{h_*})_{i\bar j}\) is bounded by \(C|v|\). Subtract the two gauge curvatures, contract with \(g\), test against \(s\), and integrate by parts using \(\partial_{\bar j}(f\det(g)g^{i\bar j})=0\). This gives
 \[
  \int_X g^{i\bar j}\operatorname{Tr}\big((\mathcal D_{\bar j}s) B^{-1}\mathcal D_i B\big)d\mu
  =-\int_X\operatorname{Tr}(s\,g^{i\bar j}(F_{h_*})_{i\bar j})d\mu

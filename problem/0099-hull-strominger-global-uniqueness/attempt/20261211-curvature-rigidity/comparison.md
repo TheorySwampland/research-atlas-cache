@@ -67,7 +67,7 @@ By (2) and the preceding bound, the right hand side is at most \(C(xy+bx^2+y^2+b
 
 ## Derivative estimate
 
-Use matrices for metrics on column vectors. In a holomorphic frame write \(W=g_*^{-1}g\), \(A_i=W^{-1}\nabla^*_iW\), \(R_g=\bar\partial(g^{-1}\partial g)\), and \(S_g=g^{i\bar j}(R_g)_{i\bar j}\) with \(dz^i\wedge d\bar z^j\) coefficients. Put \(d\mu=f_gdV_g\). Balance gives \(\partial_{\bar j}(f_g\det(g)\,g^{i\bar j})=0\). As \((R_g-R_*)_{i\bar j}=-\partial_{\bar j}A_i\), integration by parts yields the real nonnegative expression
+Use matrices for metrics on column vectors. Thus \(G_{pq}=g_{q\bar p}\), \(g^{i\bar j}=(G^{-1})_{ij}\), and matrix products use \(g\) for \(G\). In a holomorphic frame write \(W=g_*^{-1}g\), \(A_i=W^{-1}\nabla^*_iW\), \(R_g=\bar\partial(g^{-1}\partial g)\), and \(S_g=g^{i\bar j}(R_g)_{i\bar j}\) with \(dz^i\wedge d\bar z^j\) coefficients. Put \(d\mu=f_gdV_g\). Balance gives \(\partial_{\bar j}(f_g\det(g)\,g^{i\bar j})=0\). As \((R_g-R_*)_{i\bar j}=-\partial_{\bar j}A_i\), integration by parts yields the real nonnegative expression
 \[
 \begin{split}
 I&=\int_X\operatorname{tr}\big((W-I_d)(S_g-g^{i\bar j}(R_*)_{i\bar j})\big)d\mu\\
