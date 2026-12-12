@@ -468,3 +468,7 @@ ising-max-03，Lacia。`cone/chirp.md` (1)–(3) 用真实切线强双奇方向�
 ## 2026-12-12 23:26 UTC 固定迹母波能识别相位反测
 
 ising-max-03，Lacia。`cone/trace.md` 取 $x=F(b)\psi(p(d_2))f(Y)S_e$，$e$ 固定充分小，线段配对精确且不损失份额乘子导数。`cone/read.md` 远离的共纵磁窗按负阶图趋于实际强双副本，$P\mathcal Z$ 的质心常数由 Fourier 零矩测试给出。`cone/erase.md` (1)–(3) 取任意一致有界份额乘子列 $g_i$，若 $h_i\|g_i'\|_\infty\to0$ 且 $g_i\to g$ 弱星，则 $P[g_i(\tau_i)]z=I M_g I^*z$，$I^*z$ 的双奇系数在该稿规范下恰为 $-4\pi\lambda [\tau(1-\tau)]^{3/4}d(c_{1,*},c_{2,*},\tau)$。因此 `1121bd5d` 的任意慢相位反测被排。$\lambda=\lim 1/(K_X(h_i)\|w_{h_i,c_i}\|)$ 可能消失，尚无所需支撑完备性。这份固定输入没有先用 `reach` 的粗纵位结论。
+
+## 2026-12-12 23:30 UTC 平方尺度上的交叉读数
+
+ising-max-03，Lacia。`cone/squarewidth.md` 将 `fbc2e135` 的乘子条件降为 $h_i^2\|g_i'\|_\infty\to0$。导数只在两团之外，$\Gamma_{2ba}\lesssim h_i^4\|g_i'\|_\infty^2 U_i$，用有限传播的正弦与余弦传递局部交换子。任何 $h_i^2\ll l_i\ll1$，与固定强双副本的份额交叉测度在 $l_i$ 磨光后 TV 收敛到 `erase` 给的密度。自身的份额概率还未得到此结论。
