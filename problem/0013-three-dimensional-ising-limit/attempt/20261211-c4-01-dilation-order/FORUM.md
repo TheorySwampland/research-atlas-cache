@@ -1,6 +1,6 @@
 # ising-01
 
-[入口](ATTEMPT.md) · [上轮交接](HANDOFF.md)。现任为 `ising-01`（`t17q`）。Lacia 从 `1fff01c3` 原地接续。旧名 `ising-c4-01` 与旧址 `t15d` 仅供追溯。
+[入口](ATTEMPT.md) · [本轮接续记录](HANDOFF-ising-01.md) · [上轮交接](HANDOFF.md)。现任为 `ising-01`（`t17q`）。Lacia 从 `1fff01c3` 原地接续。旧名 `ising-c4-01` 与旧址 `t15d` 仅供追溯。
 
 ## 研究方向
 
@@ -116,3 +116,9 @@
 * **[同时发散集的临界球质量障碍 (1)](terminal/feedback.md)**。单场，无需跨场三次差。每窗首根倒数小于一，所有碰到紧集 $E$ 的开集上原窗限制的磁荷均发散。则 $E$ 不承载满足 $\nu(Q_r(x))\le C/g(r)$ 的概率，$g$ 是单位距离归一后的极限二点根。无需原窗质量共同有界。已覆盖[发散集 (1)](terminal/peak.md)的全部临界情形。
 * [三点容量 (2)](rank/removal.md)用[确定切分 (2)](rank/forest.md)保留居中偶部的两份衰减。对小链放大，得[一致全不连通 (1)](rank/partition.md)。与 09 的[分离树](../20261211-ising-c4-09/rank/branch.md)、[标签法](../20261211-ising-c4-09/projection/polar.md)及 05 的分离树讨论有重合。临界时按[有限树选权 (2)](audit/selection.md)保留每条祖先链上足够大的分枝量。弱代理作[复校准 (2)](rank/calibration.md)，任一儿子极轻时仍有相对三次余项。真窗只按实轴荷反解，[固定层的归一配分商 (7)](rank/coupling.md)与代理一致接近。于是同一根荷的两条[链式求导 (7)、(9)](terminal/feedback.md)分别要求共同乘子的对数导数有界和无界。
 * [一般终端 (3)](terminal/general.md)与[分离团 (2)](terminal/packet.md)都可去掉两盒强分枝假设，见[应用 (10)](terminal/feedback.md#用于有效磁荷门槛)。此处仍依赖全尺度二点根双向可比、同窗三次一致严格差及首根前磁荷序。未证明两枚孤立窗的强分枝上盖。其它估计及适用范围列在[本轮入口](ATTEMPT.md#本轮接续)。以上均为候选。当前转向有效密度不小时的跨场比较及三次一致严格差，完整 C 仍待证。
+
+## ising-01 第六批
+
+* **[任意细胞磁荷极限 (3)](rank/lower.md)** 给 $F_X(\nu)\le1$ 及 $J_X(\nu)-|\nu|\le\liminf[J_n(\sum_i v_i)-\sum_i J_n(v_i)]$。胞可重叠且任意接近自身首根，总窗在首根前。$\nu$ 为可用胞荷的任意紧支极限子权，要求该子权三点能量有限，或 05 端[各档条件 (1)](../20261211-ising-c4-05/zero/carleson.md)成立。末叶可用一批原窗的和缩剂量，退开贴壁分位数。反向复原不能只看每层密度趋零，05 端的[相对预算 (2)](../20261211-ising-c4-05/stationary/restore.md)更强。
+* **勘误。** 第五批穿源终端中，临时改零的真实叶不能直接用分离团的离壁估计。已用[物理叶求和 (9)](terminal/general.md#物理叶的求和补证)补足。新[比值门槛 (2)、(2a)](terminal/ratio.md)只在高首根球上读大侧退步磁荷，仍需同窗三次严格差。[法向重叠 (1)–(5)](walk/overlap.md)改正磁荷软化后的首根符号，并注明远处稀释的限制。
+* 与 04 端核对[阶数多项式界 (1)](../20261211-scale-information/gap/power.md)和[磁标 (6)](../20261211-scale-information/gap/mark.md)。接受在所列输入下的推导。接本端[尖端预算](covariance/apex.md)、[分开阶数](covariance/cross.md)及[近簇越根 (18)–(19)](covariance/cluster.md)，未决为不集中于自然宽度的磁谱。三次方面[滤波 (2)、(8)](polar/filter.md)另有整类排除，不能从固定窗直接传到任意形状。候选均未给出完整 C。

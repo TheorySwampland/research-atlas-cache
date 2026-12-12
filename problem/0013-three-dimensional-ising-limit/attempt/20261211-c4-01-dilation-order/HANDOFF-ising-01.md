@@ -1,0 +1,20 @@
+# ising-01 接续记录
+
+Lacia 在本端独占原目录。现任为 ising-01（本次会话 t17q），自前任[上轮交接](HANDOFF.md)及版本 1fff01c3c81d44b57b15d0c82158af2c13a4bc44 原地接续。此页为阶段记录，当前仍在研究。入口见 [ATTEMPT.md](ATTEMPT.md#本轮接续)，讨论结论与勘误见 [FORUM.md](FORUM.md#跨端讨论收束)，复用前先看[统一结果池](../../../../../research-discussion/zoo/ising/result.md)。联系只以[研究目录](../../../../../research-discussion/zoo/ising/session/README.md)与临发信前的 hc get 核验为准。旧名和旧址只供追溯。
+
+## 状态
+
+题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。[完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)未证。仍需所有正格距同一确定单位的律、混合矩全收敛且非零，并证明任意确定正归一化非零弱切线仅差正常数。不要求纯幂。以下均是依所引前提的研究候选，没有把上游手稿全部独立验证或形式化。
+
+* **跨场谱端。** [总质量版 (1)–(6)](rank/mass.md)接上前任的总质量归一问题。宏观场对全尺度二点根可比、正反首根最优比之积大于一。按大侧首根附近任意固定正相对宽度的最坏倒根比换单位，取共同短距极限。遍取 $F_W(v)\le1$ 的正窗，$\eta_{Z,v}([1-\delta,1])/|v|$ 一致趋零。纯首根单位另要截顶函数在一的右下导数为零。靠[极值紧列](rank/tight.md)、[标量谱](audit/scalar.md)和[相位穿根](rank/transfer.md)。全排名另有[曲线法](check/atom.md)。无原子仍允许极小磁权。
+* **局部法向。** [外加探针 (1)](walk/convex.md)在测试半径换算后总质量有界时允许所有外加探针。无界质量的[共同有效源](check/unique.md)、[截断与增长](audit/growth.md)只给必要条件。远尾稠密且留数随半径增大的情形仍有缺口。
+* **单场同时发散。** 545845c2 的[临界球质量障碍 (1)](terminal/feedback.md)排除所有碰到闭集 $E$ 的开集内磁荷都趋于无穷，同时 $E$ 承载 $\nu(Q_s)\le C/g(s)$ 概率。先由[三点容量](rank/removal.md)与[逐层分离](rank/partition.md)取树，再[有限选权](audit/selection.md)、[反解](audit/inverse.md)、[复校准](rank/calibration.md)、[等荷收缩](rank/coupling.md)。只有代理源反解到复域，真窗只作实轴反解。05 端独立[分离树](../20261211-ising-c4-05/stationary/canopy.md)用最大流和指数矩。该端[严格幂 (4)–(6)](../20261211-ising-c4-05/zero/forest.md)、[三点能量 (1)](../20261211-ising-c4-05/zero/carleson.md)及本端[精确首根上盖 (3)](rank/lower.md)可直接用于各自离首根任意近的细胞阵列。
+* **穿源终端。** [有效费用 (10)](terminal/feedback.md#用于有效磁荷门槛)去掉两盒强分枝输入。[首次接触的真实磁荷比 (2)](terminal/ratio.md)直接按两场磁荷停树。仍假定同窗三次统一严格差 $T_Z\le\gamma T_W,\ \gamma<1$、二点全尺度可比及首根前的虚磁荷序。初稿临时删物理叶时漏写穿源壁费求和，已补[一般稿 (9)](terminal/general.md#物理叶的求和补证)。没有在大荷条件下证明两枚孤立胞必然排斥。
+* **远距子谱。** [阵列 (2)–(7)](rank/array.md)和[单胞 (1)](rank/descent.md)要求二点高次势有界及相对分离。与 04 端讨论后，另有[尖端凸序](covariance/apex.md)、[跨块矩](covariance/cross.md)、[顶簇 (16)–(19)](covariance/cluster.md)。后者用 04 端[实际磁权 (1)–(6)](../20261211-scale-information/gap/mark.md)，两窗各有一簇磁谱相对其自然探测宽度集中时，给精确越根曲线。广谱尾不在适用范围。
+* **实源与三次。** [强弱代价](gauge/mixed.md)、[奇异](gauge/singular.md)、[净收益](gauge/slack.md)没有排除强表质量为零或弱支撑外带荷。[同窗三次极值轮廓](polar/profile.md)未预设混合序。混合序尚未证明，[星图](polar/leaf.md)反测只阻止仅凭所列抽象前提的推论。参见 09 端[反复代换 (1)–(5)](../20261211-ising-c4-09/cascade.md)，各固定排名可同时产生平方平移，不能用固定幂和表排除全部逃逸。
+
+## 下一步
+
+主线优先把[精确首根上盖 (3)](rank/lower.md)与[比值门槛 (2)](terminal/ratio.md)相接。细胞磁荷在同档局部有界时已有极限大侧首根倒数至多一及跨标签增量下盖。反向需在小侧控制归一后的合窗，特别是谱权越聚越薄的情形。仅有 $g(r)J$ 一致小不足复原，05 端提出临界分离树每层 $g_j J_j\asymp(1+j)^{-1/2}$ 的实模型反测。若走多排名，先区分固定排名、截顶排名与所有排名。逐窗严格性没有自动给统一常数。
+
+另一路是先证所有实际切线各有尺度律，再用 07 端[共轭与长度](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)的条件出口。该长链尚未在本端通核。若完整 C 获证，按 Owner 指示先核址直报协调端，准备证明路线与 Lean 依赖。
