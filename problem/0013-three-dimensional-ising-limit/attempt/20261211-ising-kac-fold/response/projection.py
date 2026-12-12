@@ -1,8 +1,8 @@
 """projection.md (3)–(4).  Bits from least to most significant are d,a,b,j,J."""
 
 
-def all_spaces():
-    even = tuple(x for x in range(32) if x.bit_count() % 2 == 0)
+def all_spaces(width, even_only):
+    even = tuple(x for x in range(1 << width) if not even_only or x.bit_count() % 2 == 0)
     spaces = {frozenset({0})}
     while spaces:
         yield from spaces
@@ -31,8 +31,8 @@ def polynomial():
         yield 1, ((x,), (d,), (j,), (y, J))
 
 
-def weight(space, rows):
-    assert sorted(x for row in rows for x in row) == list(range(5))
+def weight(space, rows, width=5):
+    assert sorted(x for row in rows for x in row) == list(range(width))
     r = sum(1 << x for i, row in enumerate(rows) if i & 1 for x in row)
     s = sum(1 << x for i, row in enumerate(rows) if i & 2 for x in row)
     return sum(
@@ -59,7 +59,7 @@ def main():
     }
     p = 24
     checked = set()
-    for space in all_spaces():
+    for space in all_spaces(5, True):
         if p in space or all((w & p) in (0, p) for w in space):
             value = sum(c * weight(space, rows) for c, rows in polynomial())
             assert value == 8 * (space in positive), (space, value)
@@ -68,5 +68,24 @@ def main():
     print("27 spaces checked, four positive, all other contributions zero.")
 
 
+def check_loss():
+    """loss.md (1)–(2), arbitrary binary subspaces of dimension at most four."""
+    d, a, b, c = range(4)
+    positive = [0] * 5
+    checked = set()
+    for space in all_spaces(4, False):
+        value = -weight(space, ((d, a, b, c),), 4)
+        value += weight(space, ((d,), (a, b, c)), 4)
+        for x, y, z in ((a, b, c), (b, c, a), (c, a, b)):
+            value += weight(space, ((d, x), (y, z)), 4)
+            value -= weight(space, ((d,), (x,), (y, z)), 4)
+        assert value in (0, 4)
+        checked.add(space)
+        positive[len(space).bit_length() - 1] += value == 4
+    assert len(checked) == 67 and positive == [0, 4, 12, 4, 0]
+    print("67 spaces checked for loss.md, 20 positive, all others zero.")
+
+
 if __name__ == "__main__":
     main()
+    check_loss()
