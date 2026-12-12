@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 21:18 PST
+
+[倒磁响应 (2)–(6)](quotient/curvature.md)以远标补切向，把首根曲率扩到完整二阶型，极点常数项严格正。另有[几何变量的有界解析性](lacunary/clock.md)和[核估计](lacunary/kernel.md)。尚未给足以排除不同切线的估计。
+
 ## 2026-12-11 21:11 PST
 
 [三类零点分离](quotient/collision.md)补足热根碰撞对解析延拓的影响。热磁相消时可取远处三枚等边布置窗，热插入对磁零面有二维严格二阶方向，令插值路径避开碰撞。并行分支有[平面磁速度](traceprobe/README.md)、[平行面反射范数的幂分离](lacunary/README.md)、[固定折线的二元树](mirror/split.md)。各自核验范围及缺口见入口。
