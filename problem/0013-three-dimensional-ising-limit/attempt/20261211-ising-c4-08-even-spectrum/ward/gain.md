@@ -37,9 +37,9 @@ $y=0$ 用极限。确实 $yF$ 是括号内的条件 $y$ 系数减去全局 $y$ �
 
 对 $x>0$，将三半阶变换作用在 $\sigma_0(1-\cos(\lambda x))/\lambda$ 上，结果为 $x^2 A(M/x)/M^2$。这是用核 $\sin(M\lambda)/(M\lambda)-\cos(M\lambda)$ 作一次分部积分，见上述半阶角稿。另有
 $$
-     \mathcal H[\sigma_0\sin(\lambda x)/(\lambda x)](M)
+     \mathcal H[\sigma_0\sin(\lambda x)/(\lambda x)]\!(M)
                    =\frac{\pi}{2M}\mathbf1_{\{M>x\}},\qquad
-     \mathcal H[\sigma_0](M)=\frac{\pi}{2M} .
+     \mathcal H[\sigma_0]\!(M)=\frac{\pi}{2M} .
 $$
 在正质量开轴上第一式可先用指数阻尼；正弦乘积除以 $M x\lambda^2$ 的积分为 $\pi/(2\max(M,x))$，余弦乘正弦除以 $x\lambda$ 的积分为 $\pi\mathbf1_{\{x>M\}}/(2x)$。常数公式也可在测试上取 $x\downarrow0$。在 (4) 中扣去条件常数 $-i\sigma_0$ 后，虚部给 $i x B(M/x)/M^2$。实部给 $y A(M/x)/M^2$，再扣全局 $y/M^2$ 不改投影。得 (3)。用正质量紧支光滑波配对，长度侧测试在零端 $O(\lambda^2)$、大端迅降，括号内的函数一致有界。故逐 $y$ 的分布计算与 $\Pi$ 相容，右端的局部二次可积也由下文 (6) 的 $m=2.53$ 可见。这里 $TF$ 无需预设普通长度平方可积。
 

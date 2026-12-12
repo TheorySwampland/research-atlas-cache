@@ -60,3 +60,5 @@
 * [真长度余波二阶域](ward/trace.md)、[角梯度与三半阶变换](ward/lift.md)和[三阶矩提升](ward/gain.md)。在 $Cd=0$ 及 $C:\operatorname{Dom}\sqrt A\to\mathcal N$ 图有界等前提下，由 $2.53$ 阶矩有限推出三阶矩有限，不用联合谱。这两个前提和起始矩仍待证。02 端[慢权窗验证](../20261211-ising-c4-02-entropy/balance/fraction.md)可相互核对。
 * [位置误差 (1)–(5)](position.md)及[反射 (1)–(5)](reflection.md)从 06 的等距空间和 07 的同一总动量反演给出全输出微分反射、位置误差负 Sobolev 界及零总动量的自旋图估计。均为条件推导，尚缺 $1/y$ 端点。
 * [质量缩窗](selection/angular/window.md)、[孤立原子](selection/angular/atom.md)、[剪切波](selection/angular/shear.md)及[有限点障碍](selection/angular/compact.md)限制固定的稀疏原子权重。另有[升频尾](selection/angular/normal.md)和[光滑密度](selection/angular/density.md)的局部约束。候选，仍容许连续变化的原子权重或粗糙弥散测度。
+
+本轮收束与后续优先级见 [HANDOFF.md](HANDOFF.md)。
