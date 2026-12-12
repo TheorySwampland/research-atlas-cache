@@ -1,0 +1,35 @@
+\section{An interval following a running maximum}\label{sec:record}
+
+Suppose $B_R/J_R$ is unbounded. Since \eqref{eq:MMS} and \eqref{eq:regular} give
+\begin{equation}\label{eq:dyad}
+ B_{2^j}-B_{2^{j-1}}\asymp J_{2^j}\quad(j\ge1),\qquad
+ J_{2^{j+1}}\asymp J_{2^j},\qquad B_1\asymp J_1,
+\end{equation}
+we can work on dyadic radii. Fix $0<\delta<1/4$ and call $m\ge0$ a record if $2^{-\delta m} B_{2^m}$ is at least all its previous values. At a record $r=2^m$ we have
+\[
+ B_r\le C\delta^{-1}J_r,\qquad
+ B_{2^j}\le 2^{-\delta(m-j)}B_r\quad(0\le j\le m).
+\]
+The first bound compares the previous dyadic value with the present one using \eqref{eq:dyad}.
+
+Every record satisfies $a_r^+\le K_\delta\sqrt{q(r)}$. Indeed, for $u\le r$, \eqref{eq:regular} gives $u/J_u\le C r/J_r$. Thus, for $s=2^{-\ell}r\ge 1$, summing only over dyadic $u$ yields
+\[
+ T_s=\sum_{u\le s}u B_u/J_u
+ \le C(r/J_r)\sum_{u\le s}B_u
+ \le C\delta^{-1}(r/J_r)2^{-\delta\ell}B_r
+ \le C'\delta^{-2}2^{-\delta\ell}r.
+\]
+Fix $\ell$ large in terms of $\delta$ so that $\lceil C T_s\rceil\le r$ with the constant of Lemma~\ref{lem:wired}. That lemma, monotonicity and fixed-ratio comparison prove the assertion. Enlarge $K_\delta$ to include the finitely many $m<\ell$.
+
+For this fixed $\delta$, intervals $(m,m+M]$ containing no further record after a record $m$ can be arbitrarily long. Otherwise \eqref{eq:dyad} would bound $B/J$ uniformly. If records terminate, one can use the last one for every $M$. Choose $n$ minimizing $2^{-2\delta(j-m)} J_{2^j}$ over $m\le j\le m+M$. The value at $m+M$ is at most $C2^{-\delta M}B_r\le C_\delta 2^{-\delta M}J_r$. Hence $n-m$ can be arbitrarily large, again by \eqref{eq:dyad}. Put $R=2^n$. With $\delta_R=2\delta$ the pair satisfies
+\begin{equation}\label{eq:record}
+ a_r^+\le K_\delta\sqrt{q(r)},\qquad
+ \frac{J_R}{J_s}\le(R/s)^{\delta_R}
+       \quad(r\le s\le R,\ s\text{ dyadic}).
+\end{equation}
+For real $s$ we infer, with an absolute $c>0$,
+\begin{equation}\label{eq:past}
+           \chi_s/\chi_R\ge c(s/R)^{3/2+\delta_R/2}
+                               \qquad(r\le s\le R).
+\end{equation}
+We will select a sequence of these pairs with $\delta_R\to0$ and $R/r\to\infty$. No lower comparison of this form is required before the starting radius $r$.

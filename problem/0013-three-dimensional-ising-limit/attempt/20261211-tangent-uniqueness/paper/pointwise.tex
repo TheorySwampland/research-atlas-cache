@@ -1,0 +1,77 @@
+\section{The fourth cumulant at four prescribed sites}\label{sec:pointwise}
+
+\begin{lemma}\label{lem:pointwise}
+For every $R\ge 1$ and every $z_1,z_2,z_3,z_4\in Q_R$, allowing repetitions,
+\begin{equation}\label{eq:pointwise}
+ -\kappa_4(\sigma_{z_1},\sigma_{z_2},\sigma_{z_3},\sigma_{z_4})
+             \ge c\,q(R)^2 .
+\end{equation}
+Consequently, for any four nonzero nonnegative Schwartz functions $f_1,f_2,f_3,f_4$ and all sufficiently large $R$,
+\begin{equation}\label{eq:mixedpointwise}
+ -\kappa_4\bigl(M_R(f_1),M_R(f_2),M_R(f_3),M_R(f_4)\bigr)
+             \ge c_{f_1,f_2,f_3,f_4}\,(R^3\chi_R)^2 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We keep the endpoints fixed in the switching argument of Theorem~\ref{thm:finite}.
+The three pairings may have different weights, so we sum their contributions before applying the second moment bound.
+
+Work first in a connected finite free box containing the sites and a finite test set $E$.
+Write $g$ for its two-point function, $g_i(x)=g(z_i,x)$ and $U$ for the negative joint fourth cumulant in this box.
+For $j=2,3,4$, write $k,l$ for the other two indices in $\{2,3,4\}$ and set
+\[
+ V_j=g(z_1,z_j)g(z_k,z_l).
+\]
+Under $\Prob_j$, sample two independent trials with fixed endpoint pairs $(z_1,z_j)$ and $(z_k,z_l)$.
+Each trial has a current with the prescribed sources and an independent sourceless current.
+Write $K_1,K_2$ for their respective complete source components, and $S_1$ for the source component in the first current of the first trial alone.
+At coincident endpoints keep the specified site as root.
+Put
+\[
+ F_j=\{S_1\cap K_2\ne\varnothing\},\qquad
+ N_j=|E\cap K_1\cap K_2|.
+\]
+If $p_j$ is the probability that all four labels are connected in the sum of the two first currents, switching gives $2V_jp_j=U$.
+The comparison \eqref{eq:avoidpair} gives $\Prob_j(F_j)\le 2p_j$ here as well.
+Indeed, after revealing $S_1$ and its internal current, use $G_{D}(z_k,z_l)/g(z_k,z_l)$ for the ratio $r$ in that comparison, where $D$ is the complement of $S_1$.
+Both conditional avoidance probabilities vanish if the ratio is zero.
+Thus $V_j\Prob_j(F_j)\le U$.
+
+By \eqref{eq:visit}, for each $x$ we have
+\[
+ V_j\Prob_j(x\in K_1\cap K_2)=\prod_{i=1}^{4}g_i(x).
+\]
+Conditionally on this visit, the four arms used in the proof of \eqref{eq:hit} are independent currents from $x$ to the four fixed sites.
+Their joint input law is the same for all three choices of $j$.
+For each choice, the injection in that proof bounds the conditional probability of $F_j$ from below by the probability that the arm to $z_j$ is eligible for the switch.
+Indeed the inspection from $z_1$ stops on the union of the two other paths, whose vertices belong to $K_2$ after recoloring.
+Unless the path to $z_j$ was strictly first among the three paths hit by the walk, none of its edges was inspected.
+Hence at least two choices are eligible on every input, also for ties and paths of length zero.
+Summing the three conditional bounds and then summing over $x$ gives
+\begin{equation}\label{eq:pointvisit}
+ 2\sum_{x\in E}\prod_{i=1}^{4}g_i(x)
+   \le \sum_{j=2}^{4} V_j\E_j[N_j\one_{F_j}]
+   \le \sqrt{U}\sum_{j=2}^{4}\sqrt{V_j\E_j N_j^2}.
+\end{equation}
+The last step uses Cauchy--Schwarz and the bound on $V_j\Prob_j(F_j)$.
+
+By independence and the two-visit estimate \eqref{eq:two} with no marks,
+\[
+ V_j\E_j N_j^2
+ \le \sum_{x,y\in E}g(x,y)^2
+ \bigl[g_1(x)g_j(y)+g_1(y)g_j(x)\bigr]
+ \bigl[g_k(x)g_l(y)+g_k(y)g_l(x)\bigr].
+\]
+Substitute this in \eqref{eq:pointvisit} and take the free limit at fixed $E$.
+Choose $E=Q_{4R}\setminus Q_{3R}$.
+On $E$ all four legs $G(z_i,x)$ are comparable to $q(R)$ by \eqref{eq:MMS} and \eqref{eq:regular}, since $2R<\norm{z_i-x}_{\infty}\le 5R$.
+The left side of \eqref{eq:pointvisit} is at least $cR^3q(R)^4$, while the last display in the limit is at most $C R^3 q(R)^4 B_{8R}$.
+Since $B_{8R}\le C R^3q(R)^2$ by \eqref{eq:main}, this proves \eqref{eq:pointwise}.
+
+Finally, for each $i$ choose a cube of positive side length on which $f_i$ is bounded below by a positive constant.
+The four cubes lie in a common fixed box $[-L,L]^3$ with $L\ge1$.
+Expand the joint cumulant by absolute summation.
+Every term in its negative is nonnegative by switching, so we may restrict each label to its own dilated cube.
+Equation \eqref{eq:pointwise} at radius $LR$ gives a lower bound of order $R^{12}q(LR)^2\asymp_{L}(R^3\chi_R)^2$.
+\end{proof}

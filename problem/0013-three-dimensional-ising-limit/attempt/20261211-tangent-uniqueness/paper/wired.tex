@@ -1,0 +1,22 @@
+\section{Depth of a prescribed magnetization level}\label{sec:wired}
+Write $p(n)$ for the magnetization at distance $n$ from a coordinate plane fixed to plus. It decreases weakly in $n$, by imposing a nearer positive plane, and tends to zero by continuity at criticality \cite{ADS}. Since the six faces of a cube can be pinned by fields tending to infinity, subadditivity of magnetization for nonnegative fields by GHS \cite{GHS} gives $a_n^+\le6p(n)$. Define
+\[
+ d(A)=\min\{n\ge1:p(n)\le A\},\qquad T_R=\sum_{j=0}^{\log_2 R}2^j w_{2^j}
+\]
+for dyadic $R$.
+
+\begin{lemma}\label{lem:wired}
+For absolute constants $C,C'$ one has
+\[
+                 a_{\lceil C T_R\rceil}^+\le C'\sqrt{q(R)} .
+\]
+\end{lemma}
+\begin{proof}
+For a large dyadic $r$, put $A=\sqrt{q(r)}$, $A'=\sqrt{q(r/2)}\le C A$. By \eqref{eq:magnetization} one can take $h=c b_r/w_r$ with fixed $c>0$ so small that $m(h)\le A/4$. Here $w_r\ge c_1$ follows by summing $G^2$ on a fixed fraction of the cube. Set $n=d(A')$ and $k=d(A)-n$. We claim
+\begin{equation}\label{eq:depth}
+                          (k-1)h A\le C/r^2 .
+\end{equation}
+Suppose $k>1$. Work on a torus of lengths $2N,N,N$. Give the planes at first coordinates $0,N$ a common positive field $H$. On the layers at distances $n+1,\ldots,n+k-1$ from the nearer plane put the body field $h$. Choose $N>4(n+k)$. The four layers at $\pm n,N\pm n$ separate the two sources. First send $N$ to infinity at fixed $r,n,k,H$, then send $H$ to infinity. Magnetizations due to the plane sources alone at the separating layers converge to $p(n)\le A'$. These local limits follow by the uniform boundary comparison of Section~\ref{sec:scale}. The field $h$ adds at most the homogeneous magnetization by GHS. Thus for large $N$ the magnetization on the separating set is bounded by $C A$, with an absolute constant allowing slack in the limits.
+
+By \eqref{eq:patch} and its proof the interaction of the two sources is bounded above by $C N^2/r^2$, using $O(N^2/r^2)$ patches. Conversely, the increment on adding the body field to the plane sources is at least its pairing with the initial magnetization. In the stated limits each of its sites has initial magnetization at least $A$. The pressure of the body source alone is bounded by its total field mass times the homogeneous magnetization, whose limit is at most $A/4$. Divide the interaction by $N^2$ to obtain \eqref{eq:depth}. Since $1/(r^2 h A)\asymp r w_r$, summing over levels gives $d(\sqrt{q(R)})\le C T_R$. The finite initial levels are absorbed in the constant.
+\end{proof}

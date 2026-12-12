@@ -1,0 +1,86 @@
+\section{A box hit with little surrounding mass}\label{sec:hit}
+
+Fix an integer $r\ge 1$ with $a_r^+\le K\sqrt{q(r)}$. The constants denoted by $C_K$ may be large. We need a gain whose exponent is independent of $K$.
+
+\subsection{One and two wired boxes}
+
+Take $W=Q_r(o)$. Fix a small absolute $\epsilon>0$ and use Lemma~\ref{lem:shell} to choose $16r\le s\le C_{K,\epsilon}r$ such that
+\begin{equation}\label{eq:goodshell}
+                \max_{i\in F}m_W(i)\le\epsilon\sqrt{q(s)},
+                \qquad F=\partial Q_s(o).
+\end{equation}
+Here and below $\partial$ takes the inner vertex boundary. Let $T$ be a finite subgraph with $Q_{Lr}(o)$ intact, where $L$ is sufficiently large in terms of $K,\epsilon$. Wire all vertices of $W$ into a single free vertex $a$, and write $Q$ for the resulting zero-field two-point function. Then $Q(a,i)=m_W^T(i)\le m_W(i)$ for $i\notin W$, with the superscript denoting pinning in $T$. Before and after wiring, the correlations within $F$ are at least $c q(s)$ by \eqref{eq:interior}, \eqref{eq:localratio} and Griffiths monotonicity. The constant $c>0$ is absolute. For $y$ outside $Q_s(o)$, conditioning on the common sign and using GHS gives
+\[
+                Q(i,y)\le G_T(i,y)+m_W^T(i)m_W^T(y)
+                \qquad(i\in F).
+\]
+By \eqref{eq:split} applied between $a$ and $y$,
+\[
+ m_W^T(y)\le \frac{2\epsilon}{c\sqrt{q(s)}}\max_{i\in F}G_T(i,y)
+                       +\frac{2\epsilon^2}{c}m_W^T(y).
+\]
+Fix $\epsilon$ so small that $4\epsilon^2/c<1/2$. Absorbing the last term and then, separately, exhausting the full lattice gives
+\begin{align}
+ m_W^T(y)&\le\frac{C_K}{\sqrt{q(r)}}\max_{i\in F}G_T(i,y)
+                               &&(y\notin Q_s(o)),\label{eq:onewired}\\
+ m_W(y)&\le C_K q(\norm{y-o}_\infty)/\sqrt{q(r)}
+                               &&(\norm{y-o}_\infty\ge 2Lr).\label{eq:onefull}
+\end{align}
+
+Take a second box $W'=Q_r(o')$ with its own intact neighborhood $Q_{Lr}(o')$, at distance $\norm{o-o'}_\infty\ge 4Lr$. In the graph obtained by wiring $W,W'$ separately to $a,b$, write $Q$ for the two-point function and $g=Q(a,b)$. Let $m_1,m_2$ be the magnetizations from pinning only $W$ or only $W'$ in the original $T$. Then
+\begin{equation}\label{eq:twofields}
+             Q(a,i)\le m_1(i)+g m_2(i),\qquad Q(b,i)\le m_2(i)+g m_1(i)
+\end{equation}
+outside the two boxes. Indeed, let $u_{++},u_{+-}$ denote the magnetizations at $i$ with the two signs fixed. Then $Q(a,i)=(u_{++}+u_{+-})/2+g(u_{++}-u_{+-})/2$. On deleting the two boxes, their plus signs induce two nonnegative fields on the complement. By \eqref{eq:opposite} the half-sum is bounded above by the magnetization with the first field alone. This is at most $m_1(i)$ by restoring the second box with its original couplings. Interchanging the fields and using spin-flip symmetry bounds the half-difference by $m_2(i)$. This also proves the second inequality.
+
+Write $a_0=\max_F m_1$ and $b_0=\max_F m_2$. We have $a_0\le\epsilon\sqrt{q(s)}$ by \eqref{eq:goodshell}. Let $F'$ be the translate of $F$ at $o'$. Applying \eqref{eq:onewired} at $W'$ yields
+\[
+ b_0\le \frac{C_K}{\sqrt{q(r)}}\max_{i\in F,\,j\in F'}G_T(i,j)
+     \le \frac{C'_K q(\norm{o-o'}_\infty)}{\sqrt{q(r)}} .
+\]
+Enlarge $L=L(K)$, keeping the one-box constants unchanged, so that $b_0\le\epsilon\sqrt{q(s)}$ by \eqref{eq:localratio}. By \eqref{eq:split} and \eqref{eq:twofields},
+\[
+                 g\le 2(a_0+b_0)(b_0+g a_0)/(c q(s)).
+\]
+The coefficient of $g$ on the right is at most $4\epsilon^2/c$. Absorb it and apply \eqref{eq:localpair} to the maximum over $F,F'$, with $L$ chosen large enough at the outset. This proves
+\begin{equation}\label{eq:twowired}
+                         g\le C_K G_T(o,o')/q(r).
+\end{equation}
+No intact path between the two neighborhoods is assumed.
+
+\subsection{Wiring as a bound on hitting}
+
+In a symmetric finite graph $T$ as above with $o'=\theta o$, the probability that the attached set of the folded current hits $W$ is at most $g$. To see this, increase couplings along a spanning tree in $W$ and its reflection simultaneously. On the event of avoidance, disclose the entire record attached to the plane. Neither the internal weight nor the empty outgoing edges of a fixed such record involve the increased edges. The remaining factor is the ratio of the partition function on the complement of the disclosed vertices to the original one. It decreases weakly with these couplings by Griffiths monotonicity. Hence the hitting probability increases weakly. As the tree couplings tend to infinity every tree edge is occupied with probability tending to one. Indeed, given all edge parities, the conditional probability of zero at coupling $J$ is bounded by $1/\cosh J$. The hit now agrees up to vanishing probability with attachment of $o$, whose probability is given by \eqref{eq:pin}. The limiting two-point function is $g$.
+
+Even if the neighborhoods have holes, we can wire the surviving vertices of the two boxes, using extra reflected pairs of edges within the two open halves if needed. Reflected switching still holds since these edges stay on their respective sides. The same proof uses any surviving vertex and its reflection, with the empty case immediate. After wiring, restore all missing vertices and couplings and complete the wiring by monotonicity. Thus the full-lattice bound $C_K q(d)/q(r)$ applies whenever $d=o_1\ge 2Lr$. Likewise, for two ordinary sourceless currents on any free subgraph, the probability that the component of $w$ hits $W$ is at most $m_W(w)^2$. In this case reveal the component of $w$ on avoidance, use the square of the exterior ratio, and use the ordinary switching identity for two-site connectivity after wiring.
+
+\subsection{Keeping the avoidance event}
+
+In a large symmetric free box $\Gamma$ take a fixed finite set $P$ in the positive half, with $\norm{w-o}_\infty\ge C_K r$ for all $w\in P$ and $d\ge 2Lr$. Keep only records where $P$ avoids $A$. Reveal the union $U$ of the folded components meeting $P$ as in Lemma~\ref{lem:compare}. The undisclosed current on $T=\Gamma\setminus(U\cup\theta U)$ is sourceless. If $U$ misses $Q_{Lr}(o)$, apply \eqref{eq:twowired} to this very graph. In averaging $G_T(o,\theta o)$ we may drop the intactness condition. By \eqref{eq:pin} the resulting integral against the record weights equals $\Prob(o\in A,\, A\cap P=\varnothing)$.
+
+The mass of the other records is bounded by the probability that the ordinary double sourceless components of $P$ in $H_\Gamma$ hit $Q_{Lr}(o)$, by $h_U\le w_U$ in \eqref{eq:ratio}. Cover this neighborhood by $O_K(1)$ boxes of radius $r$. For each $w\in P$ apply the ordinary wiring bound and \eqref{eq:onefull}, taking $C_K$ in the distance assumption sufficiently large. For each exceptional record use the full-lattice bound on the subsequent folded hit. This gives, after exhaustion,
+\begin{align}
+ \Prob(A\cap W\ne\varnothing,\,A\cap P=\varnothing)
+ &\le \frac{C_K}{q(r)}\Prob(o\in A,\,A\cap P=\varnothing)\notag\\
+ &\quad + C_K\frac{q(d)}{q(r)}
+                      \sum_{w\in P}\frac{q(\norm{w-o}_\infty)^2}{q(r)} .
+ \label{eq:holehit}
+\end{align}
+The limit only involves attachment indicators on fixed finite sets.
+
+\begin{lemma}\label{lem:boxhit}
+Use the depth interval, radii and weights of Section~\ref{sec:annulus}, with $c_0 R\le d\le C_0 R$. For some $\alpha,c>0$ independent of $K$, whenever $r_k\ge\max(r_{\min},L_K r)$ for a sufficiently large $L_K$, one has
+\begin{equation}\label{eq:boxhit}
+ \Prob\left(A\cap Q_r(o)\ne\varnothing,\ \sum_{j=1}^k Y_j(A,o)<\alpha k\right)
+            \le C_K\,\frac{q(R)}{q(r)}\,e^{-ck}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Use independent Poisson marks at each site with mean $\sum_{j=1}^{m} W_j^o(w)$, where $m=\lfloor k/2\rfloor$, and let $P$ consist of the marked sites. Enlarge $L_K$ to meet the distance assumptions above. Averaging \eqref{eq:holehit} multiplies the hit indicator on the left by $\exp(-\sum_{j\le m} Y_j(A,o))$. The first term is at most $C_K q(R)e^{-c_1 m}/q(r)$, by \eqref{eq:pin} and \eqref{eq:tail}, splitting at the threshold there. The expected sum in the second term is at most
+\[
+                    C\sum_{j\le m} q(r_j)/q(r)
+              \le C r/r_m\le C D^{m-k}.
+\]
+Here the total mean number of marks on shell $j$ is at most $C/q(r_j)$. On the event of interest the exponential weight is at least $e^{-\alpha k}$. Taking $\alpha$ sufficiently small proves the assertion, using the full-lattice bound for bounded $k$. Both decay rates are independent of $K$.
+\end{proof}

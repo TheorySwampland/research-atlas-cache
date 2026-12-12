@@ -1,0 +1,18 @@
+\section{Consequences for correlations and one-arm probabilities}\label{sec:consequence}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:power}]
+We have proved $B_R\le C J_R$. By \eqref{eq:dyad}, $B_{R/2}\le(1-c)B_R$ at dyadic $R\ge2$ with an absolute $c>0$. Iterating, using $B_R\asymp J_R$ and comparing fixed ratios yields
+\[
+             J_r/J_R\le C(r/R)^{2\epsilon}
+             \qquad(1\le r\le R)
+\]
+for some $\epsilon>0$. This gives the two relative power bounds by \eqref{eq:regular}. Since $w_r$ is bounded, $T_R\le C R$ at all dyadic radii. Applying Lemma~\ref{lem:wired} a fixed number of dyadic steps earlier gives $a_R^+\le C\sqrt{q(R)}$, first at large dyadic radii and then everywhere by monotonicity.
+
+For completeness, in the free FK representation an edge between equal spins is independently retained with probability $1-e^{-2\beta_c}$ and all other edges are closed. Equivalently the bond weights are multiplied by two per connected component, and components receive independent fair signs. These identities follow by expanding the edge weight as a positive combination of $1$ and the equality indicator. Conditioning on outside bonds induces a partition of the boundary, dominated by identifying the entire boundary, since the single-edge conditional opening probability increases when its endpoints are already connected. Hence $a_R\le a_R^+$. To obtain a lower bound let $V$ be a cube of volume comparable to $R^3$ at distance comparable to $R$, entirely outside $Q_R$. Let $Y$ be the number of sites in $V$ in the cluster of the origin. In a large free box, then in the limit, independent signs and the pairing bound give
+\[
+ \E Y=\sum_{x\in V}G(0,x)\asymp R^3 q(R),\qquad
+ \E Y^3\le \E\left[\sigma_0\left(\sum_{x\in V}\sigma_x\right)^3\right]
+          \le C R^9 q(R)^2 .
+\]
+Indeed, the four-spin expectation includes the probability of a single common cluster. The upper bound follows by switching the first site to any one of the other three in the union with a sourceless current. H\"older's inequality yields $a_R\ge\Prob(Y>0)\ge(\E Y)^{3/2}/(\E Y^3)^{1/2}\ge c\sqrt{q(R)}$. One may apply the inequality before exhaustion since the arm event is local.
+\end{proof}

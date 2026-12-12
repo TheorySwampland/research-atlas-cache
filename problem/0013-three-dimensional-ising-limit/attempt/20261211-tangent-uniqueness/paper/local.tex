@@ -1,0 +1,145 @@
+\section{An interior Harnack inequality for spin correlations}\label{sec:local}
+
+Let $T$ be a finite subgraph of $\Z^{3}$ with free boundary, zero field and nearest-neighbor couplings between zero and $\beta_{c}$.
+We say that a box is intact in $T$ if all its vertices and all its internal edges are present, with the original critical couplings.
+The estimates below are uniform in the graph outside the intact boxes.
+
+\subsection{A lower bound inside a free box}
+
+There are absolute constants $c>0$ and $L_{0}\ge 8$ such that, whenever $Q_{L_{0}r}(o)$ is intact and $r\ge 1$ is an integer,
+\begin{equation}\label{eq:interior}
+ G_{T}(z,w)\ge c q(\norm{z-w}_{\infty})
+       \qquad \bigl(z,w\in Q_{6r}(o)\bigr).
+\end{equation}
+We give the comparison with all six faces.
+By \eqref{eq:regular} and \eqref{eq:uppergrowth},
+\begin{equation}\label{eq:localratio}
+ c(s/t)^{2}\le q(t)/q(s)\le C s/t \qquad (1\le s\le t).
+\end{equation}
+In particular \eqref{eq:MMS} gives $G(z,w)\asymp q(\norm{z-w}_{\infty})$.
+We can assume $z\ne w$.
+
+Fix one of the six planes just outside $Q_{L_{0}r}(o)$, denote the reflection in that plane by $\vartheta$, and exhaust the lattice by free boxes $\Gamma$ symmetric about it.
+Write $H_{\Gamma}$ for the open half containing $z,w$.
+Let $K$ be the component containing $z,w$ in a pair of currents with sources $zw$ and $\varnothing$.
+Set $g=G_{\Gamma}(z,w)$ and $g'=G_{\Gamma}(z,\vartheta w)$.
+We claim
+\begin{equation}\label{eq:localface}
+       g\Prob_{\Gamma}^{zw,0}(K\not\subset H_{\Gamma})\le 2g'.
+\end{equation}
+For a possible vertex set $S\subset H_{\Gamma}$ of the component $K$, let $m(S)$ be the internal weight of the two currents on $S$ with these sources and with connected union on $S$.
+Use the exterior factors $h_{S},v_{S},w_{S}$ of \eqref{eq:ratio}.
+The three sums against $m(S)$ are
+\begin{align*}
+ \sum_{S}m(S)h_{S}&=g-g',\\
+ \sum_{S}m(S)v_{S}&=g\Prob_{\Gamma}^{zw,0}(K\subset H_{\Gamma}),\\
+ \sum_{S}m(S)w_{S}&=G_{H_{\Gamma}}(z,w).
+\end{align*}
+For the first sum, start with sources $zw$ on the given side of one current and fold.
+The weight of histories whose folded source component reaches the plane is $g'$ after normalization, by the reflected switch of Lemma~\ref{lem:fold}.
+On the remaining histories the component lies in the open half, and its removal leaves the exterior factor $h_{S}$.
+The other two identities follow by recording the component in ordinary pairs on $\Gamma$ and $H_{\Gamma}$.
+By $h_{S}\le\sqrt{v_{S}w_{S}}$, Cauchy--Schwarz and $G_{H_{\Gamma}}(z,w)\le g$, we get
+\[
+ (g-g')^{2}\le g^{2}\Prob_{\Gamma}^{zw,0}(K\subset H_{\Gamma}),
+\]
+which proves \eqref{eq:localface}.
+
+For each plane retain only the event of hitting the finite set of vertices in that plane adjacent to $Q_{L_{0}r}(o)$.
+The joint law of membership of finitely many sites in $K$ has the same limit along all free exhaustions, by \eqref{eq:remove} and inclusion-exclusion.
+Thus the bounds obtained with the six different symmetric exhaustions can be added.
+The limiting unnormalized weight of $K$ leaving $Q_{L_{0}r}(o)$ is at most $12q((L_{0}-6)r)$, by \eqref{eq:MMS}.
+For every component contained in the box, the exterior factor $(Z_{\Gamma\setminus S}/Z_{\Gamma})^{2}$ only increases when the host is shrunk to the box, by Griffiths monotonicity as in \eqref{eq:ratio}.
+Consequently
+\[
+ G_{T}(z,w)\ge G_{Q_{L_{0}r}(o)}(z,w)
+              \ge G(z,w)-12q((L_{0}-6)r).
+\]
+Here we have used Griffiths monotonicity once more in the first step.
+Since $G(z,w)\ge q(36r)$, we can take $L_{0}$ to be a fixed integer large enough that the loss is at most $G(z,w)/2$ by \eqref{eq:localratio}.
+This proves \eqref{eq:interior}.
+
+\subsection{Comparison with a distant endpoint}
+
+\begin{lemma}\label{lem:harnack}
+There are absolute constants $L_{0},C$ such that if $Q_{L_{0}r}(o)$ is intact, $r\ge1$ is an integer and $y\in T\setminus Q_{L_{0}r}(o)$, then
+\begin{equation}\label{eq:localharnack}
+ \max_{z\in Q_{r}(o)}G_{T}(y,z)\le C\min_{z\in Q_{r}(o)}G_{T}(y,z).
+\end{equation}
+In particular, if both $Q_{L_{0}r}(o)$ and $Q_{L_{0}r}(o')$ are intact and $\norm{o-o'}_{\infty}\ge 4L_{0}r$, then
+\begin{equation}\label{eq:localpair}
+ \max_{z\in Q_{r}(o),\,w\in Q_{r}(o')} G_{T}(z,w)\le C^{2}G_{T}(o,o').
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Use the constant $L_{0}$ from \eqref{eq:interior} and write $g=G_{T}$.
+For any nonnegative weights $b$ and any vertices $a,c$ we will use
+\begin{equation}\label{eq:localvisit}
+ \left(\sum_{i}b_{i}g(a,i)g(i,c)\right)^{2}
+ \le 2g(a,c)\sum_{i,j}b_{i}b_{j}g(a,i)g(i,j)g(j,c).
+\end{equation}
+Indeed apply Cauchy--Schwarz to $\sum_{i\in K}b_{i}$ for the complete $ac$ component of an ordinary pair with sources $ac$ and $\varnothing$.
+The first moment follows from \eqref{eq:visit}.
+For the second moment, delete the component of $j$ in an ordinary sourceless pair, leaving $D$.
+By component disclosure and \eqref{eq:visit} the unnormalized weight of visiting both $i,j$ is
+\[
+ g(a,i)g(i,c)-\E^{0,0}_{T}\bigl[G_{D}(a,i)G_{D}(i,c)\bigr].
+\]
+Bounding each factor loss against the other original factor and using \eqref{eq:remove} and \eqref{eq:visit} bounds this by
+$g(a,j)g(j,i)g(i,c)+g(a,i)g(i,j)g(j,c)$.
+The two orders contribute equally after summation, giving \eqref{eq:localvisit}.
+If $g(a,c)=0$ the left side vanishes as well.
+
+Put $f(z)=g(y,z)$ and $M_{0}=\max_{Q_{r}(o)} f$.
+Assume $M_{0}>0$.
+For $z\in Q_{2r}(o)$ put $d(z)=2r+1-\norm{z-o}_{\infty}$ and select a maximizer of $d(z)^{2}f(z)$.
+Write $d=d(z)$, $M=f(z)$ and $s=\max\{1,\lfloor d/4\rfloor\}$.
+Comparison with a maximizer in $Q_{r}(o)$ gives
+\begin{equation}\label{eq:localmax}
+                  M\ge c M_{0}(r/s)^{2}.
+\end{equation}
+Our first goal is to propagate the value at this site to the annulus
+$V=\{u:5r\le\norm{u-o}_{\infty}\le 6r\}$.
+We claim
+\begin{equation}\label{eq:localpropagate}
+             f(u)\ge c M q(r)/q(s) \qquad (u\in V).
+\end{equation}
+If $d<4$, this follows from $s=1$, the Griffiths inequality $f(u)\ge M g(z,u)$ and \eqref{eq:interior}.
+
+For $d\ge4$ let $F=\{i:\norm{i-z}_{\infty}=s\}$.
+It separates $y$ from $z$.
+For $i\in F$, $d(i)\ge 3d/4$, so $\max_{F} f\le C M$.
+By \eqref{eq:interior}, \eqref{eq:localratio} and the full-lattice upper bound, we have
+\[
+ g(i,j)\ge c q(s),\qquad g(z,i)\le q(s),\qquad
+ c q(r)\le g(i,u)\le C q(r)
+ \qquad (i,j\in F,\ u\in V).
+\]
+Apply \eqref{eq:positiveprojection} to $\delta_{y}$ and $\lambda\delta_{z}$ with $\lambda=\epsilon M/q(s)$.
+Let $b$ be a maximizing nonnegative weight on $F$, which exists by strict positive definiteness.
+Write $h=\sum_{i}b_{i}$, $P=\sum_{i}b_{i}f(i)$ and $E=\pair{b}{gb}$.
+Since $E\ge c q(s)h^{2}$, the projection inequality gives
+\[
+ 2\lambda M+E\le 2P+2\epsilon M h
+       \le 2P+\tfrac{1}{2}E+C_{1}\epsilon^{2} M^{2}/q(s).
+\]
+Fix $\epsilon>0$ with $C_{1}\epsilon\le1$.
+It follows that $P\ge\epsilon M^{2}/(2q(s))$ and $E\le 4P$.
+For this same weight, \eqref{eq:localvisit} with endpoints $y,u$ yields
+\[
+       c q(r)^{2}P^{2}\le C f(u) M q(r) E.
+\]
+Here the bound on $\max_{F}f$ controls the first factor in the sum on the right of \eqref{eq:localvisit}.
+Using both estimates on $P,E$ proves \eqref{eq:localpropagate}.
+
+By \eqref{eq:localratio}, \eqref{eq:localmax} and \eqref{eq:localpropagate}, we have $f(u)\ge c M_{0}$ throughout $V$.
+Fix $x\in Q_{r}(o)$ and put $S=\sum_{u\in V}f(u)\ge c r^{3}M_{0}$.
+We have $g(u,x)\asymp q(r)$ there and $\sup_{u\in V}\sum_{w\in V}g(u,w)\le \chi_{12r}\le C r^{3}q(r)$.
+Using \eqref{eq:localvisit} again, now with $b=\one_{V}$ and endpoints $y,x$, gives
+\[
+        c q(r)^{2} S^{2}\le C f(x)q(r)S\cdot r^{3}q(r).
+\]
+Cancellation gives \eqref{eq:localharnack}.
+Apply it first with $w$ fixed and then with $o$ fixed to obtain \eqref{eq:localpair}.
+\end{proof}

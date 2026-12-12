@@ -1,0 +1,57 @@
+\section{Positive compensation at a separator}\label{sec:barrier}
+
+On a finite ferromagnet write $P_J(h)=\log Z_J(h)-\log Z_J(0)$, where the field $h$ is real and $J$ is the list of couplings. Write $m_i(h)=\partial_i P_J(h)$. For two nonnegative fields $H,b$, Theorem~1.1 of \cite{DSS} with background $b$ and increment $H$ gives, by spin-flip symmetry,
+\begin{equation}\label{eq:opposite}
+ m_i(H-b)+m_i(H+b)\le 2m_i(H).
+\end{equation}
+
+\begin{lemma}\label{lem:barrier}
+Let $F$ separate the supports of nonnegative fields $u,v$, and be disjoint from both. With $H=u+v$, let $b^*$ minimize $P_J(H-b)$ over nonnegative $b$ supported on $F$. Then
+\begin{equation}\label{eq:barrier}
+ 0\le P_J(H)-P_J(u)-P_J(v)
+   \le P_J(H)-P_J(H-b^*)\le\sum_{i\in F} b_i^*m_i(H).
+\end{equation}
+At each site with $b_i^*>0$, one has $m_i(b^*)\le 2m_i(H)$.
+\end{lemma}
+
+\begin{proof}
+Allow each coupling to vary in its entire interval from zero to its given value. For the resulting list $0\le K\le J$ put
+\[
+ V(K)=\min_{b\ge0,\ \supp b\subseteq F}P_K(H-b).
+\]
+The objective is strictly convex in $b$ and uniformly coercive, since all spin configurations have probability bounded below by a positive constant for the fixed finite graph at zero field on this compact parameter set. The unique optimizer $b(K)$ is continuous. At $H-b(K)$ the magnetizations $m_i$ obey $m_i\le0$ on $F$, with equality wherever $b_i(K)>0$. By \eqref{eq:opposite} and monotonicity this proves the last assertion at $K=J$.
+
+Bounding a difference quotient by using the minimizer at each endpoint gives, also for one-sided derivatives,
+\[
+ \partial_{K_{ij}}V
+ =\langle\sigma_i\sigma_j\rangle_{K,H-b(K)}
+   -\langle\sigma_i\sigma_j\rangle_{K,0}\le m_i m_j
+\]
+by Corollary~1.3 of \cite{DSS}. Fix $\epsilon>0$ and maximize $V(K)-\epsilon\sum_e K_e$ on the coupling box. At a maximum, each positive edge has $m_i m_j\ge\epsilon$, by considering a decrease of its coupling. Hence on every component containing an edge all magnetizations have one strict sign. If that component meets $F$, the sign must be negative. But the pressure increment on that component lies between zero and
+$\sum_i(H_i-b_i(K))m_i\le 0$, by convexity, spin-flip symmetry and the optimality conditions. Isolated sites of $F$ also contribute zero. Each remaining component meets at most one source and has no compensation. Consequently at this maximum $V(K)\le P_K(u)+P_K(v)\le P_J(u)+P_J(v)$ by Griffiths monotonicity. Compare with $K=J$ in the maximization and send $\epsilon$ to zero. This gives the middle inequality of \eqref{eq:barrier}. The others follow from positive association and convexity.
+\end{proof}
+
+\paragraph{A surface estimate.}
+Suppose $F$ can be partitioned into $N$ pieces, each with zero-field two-point function bounded below by $q_0>0$ on every internal pair. Write $M=\max_F m_i(H)$. If $2M<\sqrt{q_0}\log(3/2)$, restrict $b^*$ to one piece, obtaining $p$ of total mass $s$. Then
+\[
+ 2Ms\ \ge\ P_J(p)\ \ge\ \log(1+q_0s^2/2).
+\]
+The upper bound uses monotonicity and the last assertion of the lemma. The lower bound uses spin-flip symmetry. If $s\sqrt{q_0}\ge1$, first apply the lower bound at mass $1/\sqrt{q_0}$ and then use convexity. This would give $2M\ge\sqrt{q_0}\log(3/2)$. Thus $s\le C M/q_0$ and the interaction is at most $C N M^2/q_0$.
+
+In a large free box or a periodic box tending to the full critical lattice, let $F$ be contained in a box of radius $C_0r$, with $M\le K\sqrt{q(r)}$. For fixed $r$ the finitely many local correlations converge. Partition into boxes of diameter at most $\theta r$ for small fixed $\theta$. By \eqref{eq:MMS} and \eqref{eq:regular}, we may take $q_0\ge c q(r)/\theta$ when $r$ is sufficiently large. Thus
+\begin{equation}\label{eq:patch}
+             P_J(H)-P_J(u)-P_J(v)\le C_{K,C_0} M^2/q(r).
+\end{equation}
+For the finitely many smaller radii, use singletons if $2M<\log(3/2)$. Otherwise, cutting all edges incident to $F$ makes the interaction vanish and changes each pressure increment by at most twice the sum of the cut couplings, bounded here by $C_{K,C_0}M^2/q(r)$. For flat sheets of large area the argument counts patches of side $\theta r$ separately, even if the sheet size tends to infinity. The same lower bound within each patch holds uniformly on a torus by translation invariance.
+
+\paragraph{Linear version.}
+Let $Q$ be the zero-field covariance. Apply \eqref{eq:barrier} with $tu,tv$ and send $t\downarrow0$. Since $\tanh b_i^*\le m_i(b^*)$, the optimizer is $O(t)$ for the fixed graph. Taylor expansion gives
+\begin{equation}\label{eq:positiveprojection}
+ 2\pair{u}{Qv}\le
+ \max_{b\ge0,\ \supp b\subseteq F}
+       \left\{2\pair{b}{Q(u+v)}-\pair{b}{Qb}\right\}.
+\end{equation}
+For two vertices $a,b$ separated by $F$, put $A_*=\max_{i\in F}Q(a,i)$ and $B_*=\max_{i\in F}Q(b,i)$. If $Q\ge q_0$ on $F\times F$, insert $\lambda\delta_a,\delta_b$ on the left. The maximum on the right is at most $(\lambda A_*+B_*)^2/q_0$. Optimizing in $\lambda>0$ gives
+\begin{equation}\label{eq:split}
+                        Q(a,b)\le 2 A_* B_*/q_0 .
+\end{equation}

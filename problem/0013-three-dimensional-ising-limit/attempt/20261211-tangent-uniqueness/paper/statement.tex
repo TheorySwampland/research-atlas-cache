@@ -1,0 +1,66 @@
+\section{Statement and proof strategy}\label{sec:statement}
+
+Take the zero-field, unit-coupling, nearest-neighbor ferromagnetic Ising model on $\Z^{3}$ at $\beta=\beta_{c}$. Expectations are in the infinite-volume free state. Write $G(x,y)=\E[\sigma_x\sigma_y]=G(y-x)$, $q(r)=G(re_1)$ for integer $r\ge 0$, and
+\begin{equation}\label{eq:scale}
+ Q_r=[-r,r]^3\cap\Z^3,\qquad
+ \chi_r=\sum_{x\in Q_r}G(x),\qquad
+ B_r=\sum_{x\in Q_r}G(x)^2,\qquad J_r=r^3 q(r)^2 .
+\end{equation}
+Write $Q_r(o)=o+Q_r$ and $f_R(x)=f(x/R)$. Radii used as arguments of $q$ are rounded down. Lattice boxes use the maximum norm. The notation $|\,\cdot\,|$ denotes the Euclidean norm. Constants in comparisons are independent of scale. No existence of a critical exponent is assumed.
+
+Let $a_r^+$ be the central magnetization when all spins on the inner vertex boundary of $Q_r$ are fixed to plus. Let $a_r$ be the infinite-volume free FK--Ising probability that the origin connects to that boundary. Set
+\[
+                w_r=B_r/J_r,\qquad b_r=(r^3\chi_r)^{-1/2}.
+\]
+\begin{theorem}\label{thm:power}
+There are constants $C<\infty$ and $\epsilon>0$ such that for all $1\le r\le R$,
+\begin{align}
+ B_R &\le C J_R, &
+ \chi_r/\chi_R &\le C(r/R)^{3/2+\epsilon},\label{eq:main}\\
+ q(R)/q(r)&\ge C^{-1}(r/R)^{3/2-\epsilon},&
+ a_R&\asymp a_R^+\asymp\sqrt{q(R)}.\label{eq:arms}
+\end{align}
+\end{theorem}
+
+\begin{theorem}\label{thm:field}
+Fix a nonzero nonnegative real Schwartz function $\psi$. For large real $R$ put
+\begin{equation}\label{eq:field}
+ M_R(f)=\sum_{x\in\Z^3} f(x/R)\sigma_x,\qquad
+ X_R(f)=M_R(f)/\sqrt{\Var M_R(\psi)}.
+\end{equation}
+For every four nonzero nonnegative real Schwartz functions $f_i$,
+\[
+ \liminf_{R\to\infty} -\kappa_4\bigl(X_R(f_1),X_R(f_2),X_R(f_3),X_R(f_4)\bigr)>0.
+\]
+Every sequence $R\to\infty$ admits a subsequence converging in law on the strong dual $\Sc'(\R^3)$ and in all joint Schwartz moments. Each limit has variance one at $\psi$ and strictly negative joint fourth cumulant at every such quadruple, including tests with pairwise separated compact supports.
+\end{theorem}
+Here $\kappa_4$ is the joint fourth cumulant, with $\kappa_4(Y)=\E Y^4-3(\E Y^2)^2$ for centered $Y$. To see the significance of the two radii in \eqref{eq:main}, an absolute lower bound on $J_R$ still permits long intervals on which many past shells contribute as much as the current shell to $B_R$. The proof below rules out such intervals. It does not give a limit for $q(2R)/q(R)$.
+\newpage
+\paragraph{The key comparison.}
+Write $\Pi=\{x_1=0\}$, $H=\{x_1>0\}$ and let $\theta$ reflect the first coordinate. Use the same notation on the lattice and in the continuum. For a function $v$ on $H$, extended by zero, write $v_\pm=v\pm\theta v$. The reflected switching of Duminil-Copin and Panis \cite{DCP} gives a random set $A\subset H$ with
+\begin{equation}\label{eq:overview}
+ \E G_{H\setminus A}(x,y)=G(x,y)-G(x,\theta y).
+\end{equation}
+The subscript denotes the covariance on a free induced graph, with zeros at deleted sites. Consequently the mean variance of an even source after deleting $\Pi\cup A\cup\theta A$ is the original variance of the corresponding odd source. The estimate that drives the proof is
+\begin{equation}\label{eq:targetcap}
+ q(R)\,\E\capG(A\cap RK)\longrightarrow 0
+ \qquad(K\Subset H)
+\end{equation}
+on a sequence selected under the hypothesis that $B_R/J_R$ is unbounded. Capacity refers to the original two-point kernel. It is defined in Section~\ref{sec:capacity}.
+
+\paragraph{Why this is decisive.}
+The correlation inequality of Ding, Song and Sun \cite{DSS} gives a lower bound on the variance after deletion by testing the original inverse covariance on potentials vanishing on the deleted set. A compactly supported even potential away from $\Pi$ can be corrected to vanish on $A\cup\theta A$ at negligible cost by \eqref{eq:targetcap}. In the scaling limit, duality and \eqref{eq:overview} would give
+\[
+                  \cE(v_-)\le \cE(v_+)
+\]
+for the inverse-covariance energy. At the selected scales the transfer spectrum forces $\cE(v_-)>\cE(v_+)$ for a positive product test. This argument only uses spectral representations along lattice axes.
+
+\paragraph{How the past is cut off.}
+A finite-graph fourth cumulant estimate is used twice. Its first use, on the random graph left after deleting the component of an external field, gives an upper bound on magnetization involving $w_r$. A comparison of pressures on opposite sides of a separator then controls the wired arm at radii where $B_r r^{-\delta}$ sets a running maximum. At these radii the probability of hitting a box of radius $r$ and seeing little mass in $k$ surrounding annuli is at most
+\[
+                     C_\delta\,\frac{q(R)}{q(r)} e^{-ck}.
+\]
+The rate $c$ is independent of $\delta$. In the capacity estimate, all sites in one such box together can support charge at most $C/q(r)$. The resulting last term is proportional to $(J_R/J_r)e^{-ck}$. Long intervals between successive maxima would make this term arbitrarily small. We give the order of choices in Section~\ref{sec:capacity}. After the energy contradiction a fixed-endpoint version of the fourth cumulant estimate gives Theorem~\ref{thm:field}.
+
+\paragraph{Provenance and scope.}
+This draft incorporates the lattice, switching, capacity, spectral and field arguments of the earlier local manuscript \emph{A non-Gaussian subsequential field for the critical three-dimensional Ising model} (revision \texttt{b70dac2}). All those arguments are included below. The earlier subsequence conclusion is not an assumption. The additional argument concerns the uniformity in the starting radius. The conclusions stated here are research claims pending independent verification.

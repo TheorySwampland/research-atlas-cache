@@ -1,0 +1,17 @@
+If there is no such $i$, then $\sum_{j\le N}\widetilde Y_j(A,x)<\alpha N$. Cover $RK_0\cap\Z^3$ by deterministic boxes $Q_r(o)$ whose centers form a maximal subset of these sites with mutual maximum-norm distances strictly greater than $r$. There are $O((R/r)^3)$ boxes by disjointness at half the radius. In each box the total charge is at most $C/q(r)$ by \eqref{eq:weakmax} at $o$. A box containing a site of this last type with positive charge must be hit by $A$. Also $\sum_{j\le N}Y_j(A,o)<\alpha N$, since $|x-o|\le\sqrt{3}r\le r_N/4$ gives the weight comparison of \eqref{eq:nest} for every $j\le N$. The joint probability is at most $C_\delta q(R)e^{-cN}/q(r)$ by Lemma~\ref{lem:boxhit}.
+
+Take expectations, apply \eqref{eq:pin} and Lemma~\ref{lem:tail} to the first two parts and multiply by $q(R)$. The third part contributes at most $C_\delta (R/r)^3 q(R)^2 e^{-cN}/q(r)^2$. Together with \eqref{eq:record} this proves
+\begin{align}
+ q(R)\E\capG(S)
+ &\le C\left(\frac{D^{n\delta_R}}{n}
+        +\sum_{i=n+1}^N D^{i\delta_R}e^{-c(i-1)}\right)
+            + C_\delta\,\frac{J_R}{J_r}\,e^{-cN}\notag\\
+ &\le C\left(\frac{D^{n\delta_R}}{n}
+        +\sum_{i=n+1}^N D^{i\delta_R}e^{-c(i-1)}\right)
+            + C'_\delta\,D^{N\delta_R} e^{-cN}.
+ \label{eq:capend}
+\end{align}
+Here $R/r< L_\delta D^{N+1}$. In particular the last term has no factor depending on the absolute size of $J_r$.
+
+For clarity, exhaust $H$ by $K_p=[1/p,p]\times[-p,p]^2$, $p\ge2$. For $K_0=K_p$, first choose the depth interval, $D,\alpha,c$ and the constant $C$ in \eqref{eq:capend}. Next choose $\delta<1/p$ with $2\delta\log D<c/2$ so small that for $n=\lfloor\delta^{-1/2}\rfloor$ the first parenthesis times $C$, even with the sum extended to infinity, is at most $1/p$. Now the constants $K_\delta,L_\delta,C'_\delta$ are fixed. Choose a pair from \eqref{eq:record} with $R/r$ so large that $N>n$, the last term is at most $1/p$, $R/r\ge p$ and $R$ exceeds all previously chosen radii. By monotonicity of capacity this sequence works simultaneously for every compact subset of $H$.
+\end{proof}

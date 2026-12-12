@@ -1,0 +1,53 @@
+\section{The field of a pinned set on distant shells}\label{sec:shell}
+
+For a nonempty finite set $W$, let $m_W(x)$ be the magnetization at $x$ when all spins in $W$ are fixed to $+1$. Equivalently, identify $W$ to a single free vertex $A$ and take the zero-field correlation of $x$ with $A$. This follows by conditioning on the sign at $A$ and using spin-flip symmetry.
+
+\begin{lemma}\label{lem:shell}
+Suppose $r\ge 1$ is an integer and $a_r^+\le K\sqrt{q(r)}$. For every nonempty $W\subset Q_r(0)$,
+\begin{equation}\label{eq:shellbudget}
+ \sum_{s=2^j r,\ j\ge 4}
+      \frac{1}{q(s)}\max_{|x|_\infty=s}m_W(x)^2\le C_K .
+\end{equation}
+In particular, for any $\epsilon>0$, at most $C_K/\epsilon^2$ of these shells can have a point on the inner boundary of $Q_s(0)$ with $m_W(x)>\epsilon\sqrt{q(s)}$.
+\end{lemma}
+
+\begin{proof}
+The assumption on the wired arm enters only at the initial radius. Put $E_s=Q_s(0)\setminus Q_{s/2}(0)$ for the radii in \eqref{eq:shellbudget}. Choose finitely supported coefficients $0\le t_s\le 1$ and a nonnegative field $H$ supported on $W$. Consider the test field
+\begin{equation*}
+             f=\sum_s \frac{t_s}{s^3\sqrt{q(s)}}\,\one_{E_s}.
+\end{equation*}
+Write $P(h)=\log\E \exp(\sum_x h_x\sigma_x)$ and $m_x(h)=\partial_{h_x}P(h)$. We claim that
+\begin{equation}\label{eq:shellpressure}
+                    P(H+f)-P(H)-P(f)\le C_K .
+\end{equation}
+Indeed, $F=\{z:|z|_\infty=3r\}$ separates the two sources. At every $z\in F$, GHS gives
+\begin{equation*}
+ m_z(H+f)\le m_z(H)+m_z(f)
+ \le a_r^++\sum_x G(z,x)f_x
+ \le a_r^++C\sum_s\sqrt{q(s)}
+ \le C_K\sqrt{q(r)} .
+\end{equation*}
+For the first source we used the all-plus upper bound on the inner boundary of $Q_r(z)$. For the second we used the two-point comparison at distances comparable to $s$ and $q(s)/q(r)\le Cr/s$. These estimates hold on sufficiently large free boxes as well. Apply \eqref{eq:barrier} and the patch estimate \eqref{eq:patch} there and pass to the free limit. This gives \eqref{eq:shellpressure} independently of the strengths on $W$, the number of shells and the largest radius.
+
+Define
+\begin{equation*}
+                  D_s(H)=\frac{1}{s^3\sqrt{q(s)}}\sum_{x\in E_s}m_x(H).
+\end{equation*}
+By convexity, \eqref{eq:shellpressure} and the GHS bound $P(f)\le\pair{f}{Gf}/2$ imply
+\begin{equation}\label{eq:shelltest}
+                  \sum_s t_s D_s(H)\le C_K+C\sum_s t_s^2 .
+\end{equation}
+To bound the quadratic form here, use $\chi_{4s}\le C s^3 q(s)$ for pairs of equal or adjacent shells with larger radius $s$. For $s\ge 4u$ the two shells contribute at most $C t_s t_u\sqrt{q(s)/q(u)}\le C t_s t_u\sqrt{u/s}$, with summable coefficients in the difference of dyadic indices. Testing \eqref{eq:shelltest} on a single shell gives $D_s(H)\le C'_K$. On any finite family of shells we can now set $t_s=c_K D_s(H)$ with $c_K>0$ small enough that $t_s\le 1$ and the quadratic term can be absorbed. Let the fields on $W$ tend to infinity and increase the family of shells. We obtain
+\begin{equation*}
+           \sum_s D_s(W)^2\le C''_K,\qquad
+           D_s(W)=\frac{1}{s^3\sqrt{q(s)}}\sum_{x\in E_s}m_W(x).
+\end{equation*}
+
+It remains to compare the boundary maximum with the shell average. Consider a reflection $\theta$ in a lattice site plane normal to a coordinate vector or a signed sum of two distinct coordinate vectors. If $W$ lies strictly on the inner side, then $m_W(x)\le m_W(\theta x)$ for each point $x$ on the outer side. To see this, take a symmetric free exhaustion with the field $H$ and condition on whether the spins in each mirror pair agree. Represent each pair by its inner spin. The representatives of disagreeing pairs have doubled ferromagnetic couplings among themselves, no coupling to the other representatives or to the plane, and nonnegative fields. Indeed, no nearest-neighbor edge crosses the plane without touching it. Hence the conditional mean of the inner spin minus its mirror is nonnegative. Pass to the infinite volume and then pin $W$.
+
+Given $|x|_\infty=s$, choose signed coordinates so that $x_1=s$ and $x_2,x_3\ge 0$. For integers $1\le l_i\le \lfloor s/16\rfloor$, subtract successively from the current point
+\begin{equation*}
+            l_2(e_1+e_2),\qquad l_3(e_1+e_3),\qquad 2l_1 e_1 .
+\end{equation*}
+Each step is an allowed reflection. With $x'$ the point just before the step, the first two planes are $z_1+z_i=x'_1+x'_i-l_i$ and the last is $z_1=x'_1-l_1$. All have $W$ strictly on the inner side. The resulting points are distinct, all belong to $E_s$, and number at least $c s^3$. Thus $m_W(x)\le C\sqrt{q(s)}D_s(W)$, proving \eqref{eq:shellbudget}.
+\end{proof}
