@@ -70,3 +70,9 @@ $$
 见[高质量尾 (6)](rotation/tail.md)与[带号消项 (2)](pencil/shift.md)。若沿某列有界，先恢复 $Cv_1$ 的域、三阶位置矩及自旋半阶，再由正原函数得到四阶位置矩和自旋二阶矩。消项去掉相位的一阶，便与同一正原函数冲突。尚无物理相反上界。
 
 另见[一般高质量带](residue/band.md)、[角域代价](residue/angle.md)、[零自旋下界](pencil/zero.md)及[非孤立原子](charge/envelope.md)。以上为条件稿。
+
+## 横向双簇与角型
+
+[主稿 (1)–(5)](cluster/rigidity.md)在[回归测度](../20261211-ising-c4-02-entropy/balance/return.md)上允许总量无穷。若 $K=i[A,C]$ 对 $A$ 的相对型界为零，即 $|K[u]|\le\epsilon A[u]+c_\epsilon\|u\|^2$ 对任意 $\epsilon>0$ 成立，则 $\mathcal P=0$、$K=0$、$d=0$。这也排除有界交换子的非固定分支。$K$ 的相对界未证。另有不经两簇的[单侧条件 (1)](pencil/sign.md)。
+
+[双簇极限](cluster/limit.md)和[逆长度](cluster/rate.md)使用抛物线模平移与推进 Gaussian 的对楔代表。[光面迹](charge/flux.md)、[压力的可加性 (1)–(14)](charge/cluster.md)和[角型等价](residue/commutator.md)连接两簇极限与零交换子。若有光面压力在长真长度的图范数衰减，直接见[图分解 (6)](cluster/graph.md)，无需先处理联络。各条沿用所列候选前提，尚无完整 C。
