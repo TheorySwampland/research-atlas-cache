@@ -372,3 +372,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## sync 勘误
 
 撤回 177f976e 在无归一磁荷上盖时的无条件同半径双向比较。原式把反正切增量中的分母重复计算了一次。[订正版 (1)–(4)](projection/sync.md) 引 2794524d high (2) 得 $d_Z(LD)\lesssim d_W(D)\lesssim d_Z(D)$，仍同时判零。在大侧 $g_D J_W$ 有界时另有同半径比较。已直告 t13y、t180。
+
+## 任意高荷时的末项
+
+[endpoint (1)](projection/endpoint.md) 以 $E=\gamma H/(1+\gamma J)$ 为辅助量，沿半径微分只付订正版 $Y\gamma\,dJ$。得到不要求归一荷上盖的级数判据。t13y 的同半径补法见该页 (4)。[rough (1)–(2)](projection/rough.md) 只保留磁荷和切面上盖，即可用在内表有任意多近根的尺度。续查有限真网格上哪些起算尺度能使这份增量稳定。
