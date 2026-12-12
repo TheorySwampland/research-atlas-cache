@@ -16,3 +16,5 @@
 [单站逆矩](clock/tail.md)、[空间连续模](limit/space.md)、[固定物理时间闭环稳定性](limit/transport.md)、[取等识别](limit/test.md)给出一个连续的两场比较量 $J_{\mu,\nu}(T)$。任取一个 $T>0$，达到最大值 $1/2$ 当且仅当两场同律。仍需对实际网格选择极限。
 
 [差场磁标](variation/mark.md)与[伸缩判据](variation/dilation.md)给出新的单切线判据。对同一切线的独立两份取相反伸缩，伸缩导数若对一枚指定正标记的梯度二次范数有界，就必恒零。[有限表线性化](variation/linear.md)提供一种估计思路，尚缺实际伸缩的范数上界。
+
+[无标记梯度判据](comparison/cubic.md)直接处理任意两条切线的比较，允许它们的短距行为完全不同。[分离三窗](comparison/power.md)得到与两条切线距离无关的幂次。仍需证明相反方向的估计。
