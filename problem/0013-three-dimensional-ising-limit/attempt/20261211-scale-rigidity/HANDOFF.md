@@ -50,6 +50,10 @@
 
 [正高度的同一虚移 (1)–(4)](sphere/branch.md)可以替换两类平均判据中的分母，只测同一份虚移首态的范数及其与一枚正高度磁点的配对。特征线积分得到除以 $\sqrt{\mathcal D}$ 后的正幂误差，即使零幅度也适用。后续优先检查这个角度比较。
 
+### 只给真空波时的投影
+
+[真空张量 (1)–(3)](mirror/vacuum.md)直接接 02 和 t16x 的有限静止自旋核。用[相邻片](mirror/tile.md)和[扭率 (1)–(3)](mirror/twist.md)得磁偶球间角阶至少 $j$ 的衰减 $q<j+1$。在真空张量里取空间最高频，再用 08 的真菱形递推，不需要另造双带点算子。各项按候选引用。另有[盘缩小的共同限谱 (1)–(5)](traceprobe/band.md)供抛物截锥方向。
+
 ### 首态的频率
 
 用 [07 首态趋面 (1)–(2)](../20261211-ising-c4-07-radial-comparison/exterior/record.md)及 t16v 的[统一谱隙 (3)](../20261211-tangent-uniqueness/harnack/rotation/count.md)。$A=D^*D$ 为物理生成元，$B_r=rA+r^{-1}D^*|y|^2D$ 用最大型域，$B=B_1$，$v$ 为其递增单位非真空首态，首谱为 $\lambda$。在去常数、去 $v$ 后令 $H=B-\lambda$，取 $a=\langle v,Av\rangle$，$k=(A-a)v$。以下 $\lambda$ 是首谱，不是磁指数。
