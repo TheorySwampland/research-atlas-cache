@@ -2,7 +2,7 @@
 
 本次推导，待独立复核。设 $L$ 是秩 $24n$ 的正定偶幺模格，$V=V_L$，$G\cong C_2^2$ 忠实作用于 $V$ 且保持格的 Heisenberg 空间。允许在格上作用不忠实，允许移动和不动方向上的任意提升相位。设 $X$ 是 $V^G$ 的同共形全纯横截扩张，沿用[子群特征标定理](orbifold-character.md)的定义和假设。
 
-**结论。** $2\mid D_X=\dim X_n$。结合[逐素数归约](orbifold-local.md)中的三进结论，得到 $6\mid D_X$，故覆盖全部偶 $n$。这里不假定任何非单位元在格上无不动向量。下文还给出奇 $n$ 时模四问题的两个必要条件。
+**结论。** $2\mid D_X=\dim X_n$。结合[逐素数归约](orbifold-local.md)中的三进结论，得到 $6\mid D_X$，故覆盖全部偶 $n$。这里不假定任何非单位元在格上无不动向量。下文的混合迹估计和三个尖点的同余也用于[模四论证](klein.md)。
 
 记 $F(g,h)$ 为该定理的同一套相容特征标，$\mathrm{CT}$ 指常数项。$g$ 在 Heisenberg 空间上的限制记为 $\bar g$。这是格等距，因为它置换格 VOA 中 Heisenberg 最高线，并输送它们的电荷。所有非平凡扭模的最低权为正，可由[移位格扭模公式，第 2.2 节](https://www.mathematik.tu-darmstadt.de/media/algebra/homepages/scheithauer/publications/Geometric_classification.pdf)看出。非平凡格等距有正振子平移，非平凡纯相位的动量陪集不含零。可解群情形的不动代数正则性和正性条件亦见[格群扩张证明](free-lattice.md)。
 
@@ -68,7 +68,7 @@ $J$ 交换的两个中心块合迹为零。对被保持的块写成 $T\otimes U$
 \[
  (\operatorname{Tr}A)^2=\operatorname{Tr}(\operatorname{Ad}A)\in\{0,2^{b_g}\}.
 \]
-因 $A$ 为对合，迹是整数。故 $b_g$ 奇时只有零迹，偶时可整除 $2^{b_g/2}$。再乘 $\operatorname{Tr}B_0$ 并求和即得 (4)。
+因 $A$ 为对合，迹是整数。故 $b_g$ 奇时只有零迹，偶时迹被 $2^{b_g/2}$ 整除。再乘 $\operatorname{Tr}B_0$ 并求和即得 (4)。
 
 下面将 (4) 应用于 $F(g,h)$，这一步还须核对标号。由[子群特征标定理式 (5)](orbifold-character.md#同时构造子群扩张)和[循环标号](https://arxiv.org/html/1507.08142v3#S5)，$V(g)_{\mathbb Z}$ 限制到 $V^G$ 后正是 $M^G_{g,\chi}$ 中 $\chi(g)=1$ 的两项，各一次。确切地说，循环子群模型的非平凡磁荷、平凡电荷是唯一的非电且整权的简单模。$J$ 在两项上分别是标量，且符号相反。否则 $J$ 在整个 $V(g)_{\mathbb Z}$ 上为标量，遂由 $V^{\langle g\rangle}$ 的简单性及在此非零模上的忠实性迫使 $h$ 逐点固定 $V^{\langle g\rangle}$，与电模分解矛盾。于是
 \[
@@ -105,7 +105,7 @@ $J$ 交换的两个中心块合迹为零。对被保持的块写成 $T\otimes U$
 \[
  24\mid D,\qquad 8\mid u_g,\quad 8\mid t_g\qquad(g\ne1).\tag{7}
 \]
-第一项由幺模格的整电流迹得到。为核实后两项，用[临界扭迹同余](critical-sign.md) $u_g\equiv t_g\bmod24$。若 $4\mid D_g$，其中 $D_g$ 是相应二阶循环 orbifold 的临界维数，则 $2D_g=D+t_g+2u_g$ 给出 $8\mid u_g$。否则，$K_g$ 上的符号核格指数至多二，且由 (2) 的同样论证该核格的配对均为四的倍数。记 $r_g=\operatorname{rk}K_g$，遂有 $2r_g\le a_g+2\le r_g+2$。于是 $r_g\le2$，$d_g\ge12n-2$，由 (4) 的第一项仍有 $8\mid u_g$。这也重新证明了这里需要的循环情形。
+第一项由幺模格的整电流迹得到。为核实后两项，用[临界扭迹同余](critical-sign.md) $u_g\equiv t_g\bmod24$。若 $4\mid D_g$，其中 $D_g$ 是相应二阶循环 orbifold 的临界维数，则 $2D_g=D+t_g+2u_g$ 给出 $8\mid u_g$。否则，$K_g$ 上的符号核格指数至多二，且由 (2) 的同样论证该核格的配对均为四的倍数。记 $r_g=\operatorname{rk}K_g$，遂有 $2r_g\le a_g+2\le r_g+2$。于是 $r_g\le2$，$d_g\ge12n-2$，由 (4) 的第一项仍有 $8\mid u_g$。代回 $2D_g\equiv3u_g\bmod24$ 得 $12\mid D_g$。这也重新证明了这里需要的循环情形。
 
 由[相容平均](orbifold-character.md)，
 \[
