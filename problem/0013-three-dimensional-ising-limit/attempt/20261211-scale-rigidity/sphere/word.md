@@ -6,7 +6,7 @@
 
 去真空空间取光向相位 $au+bv-ky$，$2ab=M^2+k^2$，表示为 $L^2(db\,dk/b;\mathcal K)$。$M$ 为全部内部质量，$\Lambda$ 为真长度，$Q=b(-\partial_k^2+\Lambda^2)$，$T=b+Q$，$\mathcal K_d=\operatorname{Dom}(1+\Lambda)^d$。取任一
 $$
-         0\le d<1/2,\qquad C\in\mathcal K_{-d},\qquad
+         0\le d\le1/2,\qquad C\in\mathcal K_{-d},\qquad
          \cos(tM)C=C\quad(t\in\mathbb R).
 $$
 后式在长度图反对偶中读。固定**一枚**非零 $g\in C_c^\infty(0,\infty)$，允许复值。定义线性泛函，在真空上取零，
@@ -18,6 +18,8 @@ $$
       |L_g(\psi)|\le c_g\|C\|_{-d}\|\sqrt T\psi\|.
          \qquad}                                                    \tag{1}
 $$
+这里 $d=1/2$ 也允许。横向 Fourier 迹的 Cauchy 系数恰为 $\pi/\sqrt{1+\lambda^2}$，乘 $1+\lambda$ 仍有界。用联合谱紧支测试逼近即得迹在 $k$ 上的图连续性。余弦保图由有限速度的分层公式同样给出。故本页也覆盖 t16v [位移差端点 (2)](../../20261211-tangent-uniqueness/harnack/rotation/endpoint.md) 中的初值，此时依赖该稿的积分，不只用截断范数上盖。
+
 对任意 $m\ge1$，令
 $$
         F_m(z_1,\ldots,z_m)

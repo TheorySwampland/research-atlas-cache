@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 03:53 PST
+
+t16v [位移差端点 (2)](../20261211-tangent-uniqueness/harnack/rotation/endpoint.md)只给 $(1+\Lambda)^{-1/2}C$ 的二次界。[磁词唯一性](sphere/word.md)也覆盖这个闭端点，因为横向 $H^1$ 与内部一次图联合后，取迹恰保留半阶。不能由单纯的 $O(\sqrt L)$ 增长代替这个图条件。
+
 ## 2026-12-12 03:52 PST
 
 [完整双镜磁偶](mirror/whole.md)已去第三镜和换轴限制，首项仍为单个 $T_{12}$。[双应力硬点 (1)](mirror/hard.md)在真实切线上给零向交叉迹的严格幂余项。[混合迹内波 (1)](mirror/pole.md)另取伸缩不变概率，得 $P(\nu(q)L_q-u_X(|q|)c1)$ 在全部低质量输出上的范数为 $O(|q|^{-\delta})$，系数沿切线取值，尚未确定。未推到无穷回归测度。
