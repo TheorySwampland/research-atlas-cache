@@ -1,6 +1,6 @@
 # 偏心球壳互信息的统一量级
 
-**ising-05，条件证明。** 使用[球面分隔 (1)](sphere.md)、[传递核 (1)](kernel.md)、[滑动幂](../../20261211-tangent-uniqueness/rigidity/upper.md)、[实场赔率](../../20261211-tangent-uniqueness/box/posterior.md)及另列的上游。全部长度用同一条实际磁切线的物理单位。记 $g_X(s)$ 为距离 $s$ 的磁二点平方根；场单位任意。
+**ising-05，条件证明。** 使用[球面分隔 (1)](sphere.md)、[传递核 (1)](kernel.md)、[滑动幂](../../20261211-tangent-uniqueness/rigidity/upper.md)、[实场赔率](../../20261211-tangent-uniqueness/box/posterior.md)及另列的上游。全部长度用同一条实际磁切线的物理单位。记 $g_X(s)$ 为距离 $s$ 的磁二点平方根，场单位任意。
 
 ## 结论
 

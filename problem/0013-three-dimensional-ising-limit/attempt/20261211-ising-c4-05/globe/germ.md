@@ -45,7 +45,7 @@ $$
                      |E[(Z_R-Z_R')F_R]|
                               \le C_F\epsilon^{\alpha-1/2}.
 $$
-固定 $\epsilon$ 先抽 $Z_R'$ 的联合极限，按[紧集定位 (1)](local.md)，$E[Z'\mid X]$ 可测于 $\mathcal G_K$，由 (4) 即可测于 $\mathcal T$。取 $\epsilon\downarrow0$；对所有离球面正距的有界磁柱测试，$E[Z'\mid X]$ 与之配对趋于 $E[Z\mid X]$ 的配对。这类测试在整个 $L^2(X)$ 稠密，因为光滑窗可按二点行和切去球面邻带再作有界连续柱逼近。各投影范数至多一，故 $E[Z\mid X]$ 在闭子空间 $L^2(\mathcal T)$ 中，证 (1)。
+固定 $\epsilon$ 先抽 $Z_R'$ 的联合极限，按[紧集定位 (1)](local.md)，$E[Z'\mid X]$ 可测于 $\mathcal G_K$，由 (4) 即可测于 $\mathcal T$。取 $\epsilon\downarrow0$，对所有离球面正距的有界磁柱测试，$E[Z'\mid X]$ 与之配对趋于 $E[Z\mid X]$ 的配对。这类测试在整个 $L^2(X)$ 稠密，因为光滑窗可按二点行和切去球面邻带再作有界连续柱逼近。各投影范数至多一，故 $E[Z\mid X]$ 在闭子空间 $L^2(\mathcal T)$ 中，证 (1)。
 
 ## 交资料与预测
 

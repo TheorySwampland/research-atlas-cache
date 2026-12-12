@@ -58,7 +58,7 @@ $$
        0\le E I=-\partial_\tau K\big(\sqrt{r^2+\tau^2}\big)
                                             \big|_{\tau=2t}\le C t, \tag{5}
 $$
-$\partial_t$ 在首式同时移动两点。为证，正高度预测 $u_{yz},u_y,u_z$ 的 $A$ 作用为负的共同高度导数，由半群和点壳微分。它们有界且在型域，故乘积和 $\Gamma$ 同样如此。对 $u_y,u_z$ 分别以 $\Gamma u_z,\Gamma u_y$ 测试，梯度乘法律给 (5) 首式；不需假定 $I$ 属于二次空间。后式由 $B_y,B_z\ge0$ 及镜像两点得出。由 (3)–(5)，
+$\partial_t$ 在首式同时移动两点。为证，正高度预测 $u_{yz},u_y,u_z$ 的 $A$ 作用为负的共同高度导数，由半群和点壳微分。它们有界且在型域，故乘积和 $\Gamma$ 同样如此。对 $u_y,u_z$ 分别以 $\Gamma u_z,\Gamma u_y$ 测试，梯度乘法律给 (5) 首式。不需假定 $I$ 属于二次空间。后式由 $B_y,B_z\ge0$ 及镜像两点得出。由 (3)–(5)，
 $$
        \|D\Gamma\|_{\mathscr E}^2
             \le C_\delta t^{5-\delta-4\beta}

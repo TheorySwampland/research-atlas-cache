@@ -2,6 +2,8 @@
 
 **ising-05，条件证明。** 采用[指数反侧尾 (1)–(3)](filter.md)、07 [角频尾 (1)–(4)](../../20261211-ising-c4-07-radial-comparison/massless/angle.md)、[窄角 (1)–(3)](../../20261211-ising-c4-07-radial-comparison/massless/ray.md)、[固定角消去 (1)–(2)](../../20261211-ising-c4-07-radial-comparison/massless/vanish.md)及其候选输入。另用 t16x [实时间网的楔循环与协变](../../20261211-ising-kac-fold/modular/wedge.md)。以下任取一条实际磁切线 $X$，目标为 $X_\delta=\sigma_{\log\delta}X$。$\delta\downarrow0$，记 $W_\delta$ 为源到目标的换元，$N$ 为目标上保持 $d$ 的零旋转生成元，约定同[指数尾稿](filter.md)。
 
+同一对数门槛已有 t16w [一次对数 (1)–(2)](../../20261211-conformal-locality/horizon/threshold.md) 的有限阶卷积证明。本端另用高斯角窗直接估零旋转生成元。两条路线与更强的运动相位消去见[对照](comparison.md)。
+
 ## 结论
 
 取 07 窄角稿的任一紧带源 $\psi$，即源 $b$ 在正紧带且横动量、质量有界，$g$ 为任意 Schwartz 剖面。设
@@ -90,6 +92,14 @@ $$
 取 $l>8C_m+2$，$C_*>2/c_1$，由 $R=C_*L_\delta$ 起倍增到输入上界，平方和趋零。对每个频率在待测带内至少有一枚窗为一，故给 (6) 对选定楔的光滑局域源成立。对一般源，用指数尾稿 (3) 前的上盖，对**整段**投影只支付一次图逼近费用，传到固定紧带的 $\psi$。$(C_*,c_1)$ 只取决于窗，$c_C$ 仅影响何时达到严格类空，不影响最后的对数常数。合 (4)、(6) 即证 (2)。
 
 ## 去除法向与横频截断
+
+先给与 t16w [一次对数 (1)](../../20261211-conformal-locality/horizon/threshold.md)相同的局部形式。对 $A>0$ 与离零紧段 $J$，取 $\widehat g$ 光滑支在 $J$，$\widehat h$ 取固定光滑紧支、在 $[-A-1,A+1]$ 上恒一。源 $a$ 有界，$W_\delta\psi$ 的法向动量在 $[0,1]$ 内于充分小的 $\delta$ 成立。故在输出 $a\le A$ 上，由两侧平移谱差，$A_0W_\delta\psi$ 与 $H_{n,g}W_\delta\psi$ 完全相同。$N,a$ 强交换，(2) 给
+$$
+ \lim_{\delta\downarrow0}
+ \|\mathbf1_{\{|N|\ge C(A,J)L_\delta\}}
+                  \mathbf1_{\{a\le A\}}Z_\delta(g)\|=0 .             \tag{9}
+$$
+可以略增常数以包含端点。指数尾稿 (2) 中的指数只用 $\widehat h,\widehat g$ 的支撑余量，故常数不须依赖窗的导数。此处两份上盖均不需要普通角消去。
 
 对 $g$ 的 Fourier 先以离零紧段逼近，归一误差由[窄角稿 (1)](../../20261211-ising-c4-07-radial-comparison/massless/ray.md)的 $L^2$ 窗界控制。再取 $h$ 为一次积分一的 Schwartz 函数，$\widehat h$ 光滑紧支。用 $h_\eta(u)=\eta^{-1}h(u/\eta)$。由该稿的法向半阶上盖，令 $Z_\delta=Z_\delta(g)$，有
 $$

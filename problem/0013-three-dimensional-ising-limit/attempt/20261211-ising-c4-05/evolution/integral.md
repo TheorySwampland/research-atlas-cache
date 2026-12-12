@@ -4,7 +4,7 @@
 
 ## 结论
 
-任一实际切线 $X$，$U=(-d,d)\times I$、$V=(-d,d)\times J$，$I,J$ 是固定有界开区间且相隔正距。给定两带外的全部记录 $o$，记联合表为 $\rho_o$，边际乘积为 $\rho_o^0$，商为 $r_o$。令 $C_d=C(X_{[d]})$ 为[首胞单位](unit.md)。固定正磁参考 $H$；$k,c_F$ 为该参考下的双点核，$\mathcal M_H^I,\mathcal M_H^J$ 是[弧长能量](variation.md#结论)。位置 $y,z$ 均在两带中心线上。则
+任一实际切线 $X$，$U=(-d,d)\times I$、$V=(-d,d)\times J$，$I,J$ 是固定有界开区间且相隔正距。给定两带外的全部记录 $o$，记联合表为 $\rho_o$，边际乘积为 $\rho_o^0$，商为 $r_o$。令 $C_d=C(X_{[d]})$ 为[首胞单位](unit.md)。固定正磁参考 $H$。$k,c_F$ 为该参考下的双点核，$\mathcal M_H^I,\mathcal M_H^J$ 是[弧长能量](variation.md#结论)。位置 $y,z$ 均在两带中心线上。则
 $$
  \boxed{\begin{aligned}
      \frac{I_o(U:V)}{2d^4 C_d^2}

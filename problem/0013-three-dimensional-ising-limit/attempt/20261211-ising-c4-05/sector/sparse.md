@@ -16,7 +16,7 @@ $$
                           h(y)D B_\delta^*\psi\right\|^2 .
  \end{aligned}}                                                     \tag{1}
 $$
-$\psi,h$ 取法同该稿。特别可按每个源和尺度，删去能量最大的 $\lfloor C_0/\delta\rfloor$ 个网格方片。若有原子，支撑这份下盖所需的片数与 $\delta^{-1}$ 的比必须无界。还可删去有限条移动曲线
+$\psi,h$ 取法同该稿。特别可按每个源和尺度，删去能量最大的 $\lfloor C_0/\delta\rfloor$ 个网格方片。若左端为正，要使删片后的量趋零，所用片数与 $\delta^{-1}$ 的比必须趋于无穷。还可删去有限条移动曲线
 $$
               |x-X_{\delta,l}(y)|\le L_0\delta,\qquad
                   \sup_{\delta,l}\operatorname{Lip}X_{\delta,l}<\infty .
@@ -54,7 +54,13 @@ $$
 
 ## 只把被删的部分移至对偶
 
-写 $G_{\delta,z,j}(v)=\delta^{-1/2} A_j(0,\sqrt2 v,z/\delta)W_\delta\psi$。在[零时条带 (5)](plane.md)中使用 $\psi_z$ 时，还需在此定义最外乘一份目标横移酉才能等于原来的数据。以下一律带该酉，所有范数不变。取 $K_0$ 充分大，令 $\Pi_\delta$ 为 $\ell$ 的 Fourier 变量满足 $|\nu|\le K_0\log(1/\delta)$ 的投影。则
+写
+$$
+     G_{\delta,z,j}(v)=\delta^{-1/2} A_j(0,\sqrt2 v,0)W_\delta\psi_z
+       =\delta^{-1/2} U_{\rm target}(-z e/\delta)
+                              A_j(0,\sqrt2 v,z/\delta)W_\delta\psi .
+$$
+此处 $e$ 为横向单位向量，最外横移酉须留在配对中，取范数时可去掉。取 $K_0$ 充分大，令 $\Pi_\delta$ 为 $\ell$ 的 Fourier 变量满足 $|\nu|\le K_0\log(1/\delta)$ 的投影。则
 $$
  \begin{gathered}
        \|(1-\Pi_\delta)Y_{\delta,z}\|=o(1),\qquad
@@ -89,7 +95,7 @@ $$
 
 在剩下的配对中以
 $\|Z_{\delta,z,j}\|_{L^2(dv)}\le\|\mathcal T_j\|\,\|Y_{\delta,z}\|_{L^2(d\ell)}$
-作 Cauchy，平方后吸收一份 $\int h^2\|Y\|^2$。用[同窗比较 (2)](atom.md)的下盖及 $z=\delta y$，得到其 (5) 的结论，右侧探测器坐标 $(x,y)$ 还限于 $(\delta x,\delta y)\notin\mathcal D_\delta^T$，纵端按这里的 $R,K_1$ 变动。系数和 (3) 的收敛速度、$D,C_0,R,T$ 无关。吸收时若左边在所取子列趋零，原子下盖也为零。
+作 Cauchy，平方后吸收一份 $\int h^2\|Y\|^2$。用[同窗比较 (2)](atom.md)的下盖及 $z=\delta y$，得到其 (5) 的结论，右侧探测器坐标 $(x,y)$ 还限于 $(\delta x,\delta y)\notin\mathcal D_\delta^T$，纵端按这里的 $R,K_1$ 变动。所得主项系数不依赖 (3) 的收敛速度及 $D,C_0,R,T$。吸收时若左边在所取子列趋零，原子下盖也为零。
 
 ## 缓变位置权
 

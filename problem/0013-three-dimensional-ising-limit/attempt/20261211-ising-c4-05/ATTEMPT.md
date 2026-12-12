@@ -126,3 +126,4 @@
 * [单磁预解与径向频率](speed/README.md)把一次额外点源转到两列小长度行列式。按 t16x 的固定倍窗及[对数纵带算子](sector/operator.md)，任一非零磁质量窗都在径向发生频率逃逸。仍缺径向项与角项的总和比较。
 * [真实面梯度远尾](energy/tube.md)、[四次角矩](energy/quartic.md)与[实窗红外原函数](energy/primitive.md)给单磁标架的独立约束。[大推进型图](regression/strong.md)允许两条磁线插入。[单份循环性](audit/single.md)只要求本条切线的一枚内部磁窗进入正壁位移空间。
 * [极限端点](zero/README.md#极限端点)给分离盒配分商的磁荷检验、临界树精确谱端及带源协方差的标记式。小球归一磁荷趋零不足以复原端点。还需处理跨切线接触和簇内重数。最新[接续记录](RESUME.md)。
+* [单格键](difference/README.md#原格固定站表)、[连续窄锥](globe/narrow.md)和[长零线窗](action/null.md)给三种不同几何上的判别或估计。另有[径向移动频率](evolution/drift.md)与[单片小能量](sector/diffuse.md)。均保留原文所列依赖。
