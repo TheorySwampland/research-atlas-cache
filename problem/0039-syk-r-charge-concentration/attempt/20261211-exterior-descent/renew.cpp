@@ -8,7 +8,7 @@ int main() {
     Form C=e.f(5,0,2),P=e.f(3,0,41),R=e.f(3,0,97);
     map<int,Layer> A,J;
     map<int,Mat> kernel;
-    Test pair{"pair"},four{"four"},gram{"gram"},corner{"corner"};
+    Test pair{"pair"},four{"four"},gram{"gram"},corner{"corner"},together{"together"};
     for(int i=0;i<7;++i) {
         A.emplace(i,Layer(e,C,5,i));
         J.emplace(i,Layer(e,C,6,i));
@@ -56,6 +56,24 @@ int main() {
         Mat u=J.at(i).pairing(ww,J.at(e.norm(-i)));
         Mat f=kernel.at(e.norm(-i)).trans()*u*kernel.at(i);
         corner.check(f,-1,i);
+        int width=e.b(2,i).size()+2*a.dim();
+        for(int h=0;h<3;++h) width+=kernel.at(e.norm(i-h)).cols();
+        int top=e.b(7,i).size();
+        Mat aug(top+b.dim(),width);
+        aug.put(0,0,e.act(C,e.b(2,i),e.b(7,i)));
+        int pos=e.b(2,i).size();
+        for(int h=0;h<3;++h) {
+            int w=e.norm(i-h);
+            Mat action=e.act({{1<<h,1}},J.at(w).rep,e.b(7,i))*J.at(w).cycles*kernel.at(w);
+            aug.put(0,pos,action);
+            pos+=action.cols();
+        }
+        aug.put(0,pos,e.act(O,a.rep,e.b(7,i))*a.cycles);
+        aug.put(top,pos,prod);
+        pos+=a.dim();
+        aug.put(0,pos,e.act(L,a.rep,e.b(7,i))*a.cycles);
+        aug.put(top,pos,a.pairing(LL,b));
+        together.check(aug,-1,i);
     }
-    return pair.report()+four.report()+gram.report()+corner.report()?1:0;
+    return pair.report()+four.report()+gram.report()+corner.report()+together.report()?1:0;
 }

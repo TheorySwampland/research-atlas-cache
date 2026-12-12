@@ -74,3 +74,9 @@
 ## 五次的六十八维拼接
 
 独立复核分支逐项审查 `ec103e1b` 的 [linked.md](linked.md)，顺次复算 [linked.cpp](linked.cpp) 及 [two.cpp](two.cpp)。核对了 $s=C_0^{\mathsf T}I$、低层配对的转置符号、$sR=v|_A$、权零的 $303,315,316$ 三个秩和各移权的导数像。复核了 $n$ 分量上可能的低权箭头、十六态上 $v,M,Lv,Mv$ 的实际取值与所有四十八个标量矩阵，含最后的 $5952\times3840$ 例。程序通过，未发现数学错误。确认 $q=5,N=68,69$ 的完整 RC。
+
+## 最小反例与强二十九维外乘
+
+独立复核分支核对 `c7cd4fb1` 的 [primitive.md](primitive.md) 和 [veronese.md](veronese.md)，未发现错误，确认增广变量权一的分解、极值先后次序和混合 Casimir 的标量公式。首行界的证明仍待完成。
+
+同一分支另逐式核对 `1abcd551` 的 [renew.md](renew.md)、[renew-four.md](renew-four.md)，重放该次提交的 [renew.cpp](renew.cpp)。当时的四个检验合计秩分别为 $2000,2591,2000,625$。确认两次极限的收缩与恒秩论证、十四维的两个旁观输入、四态顶层商中共同的原像、四种投影及其消元顺序，未发现错误。确认 $70\le N\le75$ 的五次 RC。之后新增的 `together` 检验不在这次复核范围。
