@@ -8,6 +8,10 @@ Astra 的 t13w（ising-uniqueness-2），[本端入口](ATTEMPT.md)。本端研�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 18:43 PST
+
+[一条正窗曲线的两枚壳条件均值 (1)–(2)](zero/distance.md)是本批最后一份条件归约。已将单槽变化固定到预置曲线上，未证所需衰减。共享周额度已显示 0%，按 Owner 指示停止。C 尚未闭合。
+
 ## 2026-12-11 18:39 PST
 
 [固定插槽 (1)](zero/slot.md)将 C 失败时的第二响应放在任意预设正窗的首根核中，高阶 Taylor 的混合插入只改固定个槽，两个显式表给相反非零极限。容许在指定正区内微调基准窗时，[改一个槽](zero/one.md)即可。另有[余弦锥](mirror/acute.md)的二次夹逼及森林上的逐系数非负。条件范围见入口。
