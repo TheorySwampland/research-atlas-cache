@@ -138,3 +138,5 @@
 **单方格和图律**　[首次非正斜率 (1)–(4)](turn/face.md)、[一份无源图的转角 (1)–(3)](turn/bend.md)、[两边割 (1)–(4)](turn/circuit.md)、[条件梯度](turn/gradient.md)均指向同一待证符号。[整格响应 (1)](turn/tail.md)、[四颜色开边 (1)–(4)](turn/code.md)、[两端条件图全变差极限 (1)](turn/ends.md)不以 C 为前提，仍沿用所列候选输入。
 
 **精度**　[单格插入 (1)](turn/insert.md)、[严格正性 (1)](turn/strict.md)及[两放法的差 (1)–(3)](turn/bias.md)。两种非负连接权必有同一严格正主项，实际量级的次项符号尚缺。
+
+**剪切峰与相邻格**　[双镜线性系统](turn/pin.md)、[最大点 (1)](turn/peak.md)及[二点反测](turn/peak-test.md)。[行和 (1)–(4)](turn/row.md)和[三方向的一个相邻差 (1)–(4)](turn/adjacent.md)只用原格基本方格，已能给每个实际极限的迹谱正积分。未证上极限为零。
