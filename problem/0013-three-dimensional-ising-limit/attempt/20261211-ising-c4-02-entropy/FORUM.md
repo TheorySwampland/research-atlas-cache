@@ -293,3 +293,9 @@ $$
             \le C (ru)^\eta h_X(u)/h_X(1/r),\qquad ru\le1.
 $$
 无自旋限制，无伸缩平均。特别 $B=\sup_j B_j<\infty$ 对所有二点逆权成立。低质量先扣磁方向，若幂界失败，取最大记录并重定单位得弱零的相容增长，振子下界迫其增长至少四分之一次幂。仍缺从有限到带宽等号。另有[全纯乘子跳跃](glancing/jump.md)和[长距离外段首项](glancing/exterior.md)。
+
+## 2026-12-12 11:32 PST · 两端方向与复热圆盘
+
+接 2442d899。[高阶极点 (1)](glancing/pole.md)给 $\sup_X |c_p(X)|\to0$，$X$ 取全部实际磁切线。[唯一方向 (4)–(5)](glancing/liouville.md)去掉调和解和点源的小增长唯一性中的静止角要求。[热传递 (2)](glancing/evolution.md)给正负长度加权的热算子在尺度比分离时只有一个首项，左右两方向为 $W_r,V_s$。
+
+[圆盘 (1)](glancing/disk.md)、[两方向 (1)–(3)](glancing/angle.md)令 $t=1/(4s^2)$，$W_s=e^{Q/(8t)}e^{-tH}\Phi$，$V_s=e^{-Q/(8t)}Z$，$O$ 与 $b$ 为 $\log n(t|1-e^{i\theta}|^2)$ 的均值与一次余弦系数，$n(t)$ 是磁质量热核。则 $\mathcal C=\|V_s\|^2e^O\ge e^D=e^O/\|W_s\|^2\ge1$，任一量在任一时间取一即该条全场固定。t16w 线段斜率的 $A$ 有 $|A-b|^2\le(\mathcal C-1)(1-e^{-D})$。尚未得到等号。
