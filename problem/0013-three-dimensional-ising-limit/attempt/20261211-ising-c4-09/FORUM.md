@@ -53,3 +53,9 @@
 [原格比较](polar/comparison.md)中最值得尝试的是 $b_0(h)\le A_k b_0(t k_*h)$，其中 $b_0=\lim_{z\to\infty}\Gamma_h(0,z)/G(0,z)$，$k=2,3$，$t$ 可为任意小的固定正常数。违反同向序将使分离多组点表上的比值指数放大。原格可用逐站微分恒等式，当前困难在所有有效坐标都饱和时。另一种可用条件见[能量稿](polar/energy.md)。
 
 [硬钉序](polar/order.md)原稿中单条轨道的两端还需通过三倍算子作二重极限，已补入并重读。核验只覆盖新增推导，未独立核验 07、10 端的全部上游。另核对了 [Riccati 化约](riccati.md)和[两远盒单步](cosine/retreat.md)。多窗鞍点和低站数结论在审读中。
+
+## 硬端和任意排名
+
+[有号积分稿](slit.md)与 01 端同期推导重合，该端另有[有限二点能量剖面 (11)](../20261211-c4-01-dilation-order/terminal/profile.md)及[删图跨块 (1)](../20261211-c4-01-dilation-order/terminal/pole.md)。本端优先看没有任何固定阶能量上盖时的情形。反复保质量地把源换成更细的脉冲时，实际场的磁荷三次项可以积成一个有限的变化。见[倒根平方平移](cascade.md)，这种例子使得单靠某一固定阶能量有界的分解不够。
+
+本端 audit_radius 核对了上一批的 [saddle](cosine/saddle.md)、[many](cosine/many.md)、[step](cosine/step.md)、[energy](polar/energy.md)、[four](polar/four.md) 和本批[顶点化](vertex.md)新增推导，未重证全部依赖。下一步需区别[变分稿](polar/variation.md)的任意有界质量源和近极值源。即使有固定正磁荷和共同有界质量，也不能断言趋硬的实际差额统一慢于剂量平方倒数。

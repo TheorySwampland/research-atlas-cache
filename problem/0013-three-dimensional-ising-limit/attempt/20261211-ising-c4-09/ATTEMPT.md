@@ -61,3 +61,11 @@
 * [逆核源荷 (1)–(4)](riccati.md) 与 [双背景 (1)–(4)](polar/inverse.md) 分别化简 06 端逆二点符号问题与其带场加强。前稿新增步骤已独立重读，后者见[四站余项与五站双背景](polar/four.md)的低阶进展，一般图待证。[任意实方向径向增强](outward.md)有两站反例，不能直接推广实场模序。
 * [两远盒单步](cosine/retreat.md)、[格层差分](cosine/layer.md) 在所引候选上游前提下给任意阶重复正窗的单步严格序，新增步骤已独立重读。多窗与斜率的延伸见[余弦入口](cosine/ATTEMPT.md)，未得紧邻布局的全尺度序。
 * [双层空表](bias/empty.md)、[热方向](deform/thermal.md)、[体积项](deform/volume.md)、[前缀曲率](coefficient/primitive.md) 及[稀疏单步](coefficient/decrement.md) 是不同的实场或首根谱读数。各自前提、失效版本和待证项见[双层](bias/ATTEMPT.md)、[改键](deform/ATTEMPT.md)、[幂和](coefficient/ATTEMPT.md)，留作候选。
+
+## 第九批
+
+* **[反复微观替换 (1)–(6)](cascade.md)** 共同短距极限的三次损失为 $A$ 时，固定总质量、原窗为弱极限的正源列可使所有固定排名的倒根平方平移 $2LA$。同一列的有效实剂量为 $s/\sqrt{1+2LAs^2}$。给所有固定次倒根和失控的明确构造、五次项给出的对数改正与硬端二次速度障碍。无需回返，新增步骤已独立重读。
+* [实场顶点化 (2)、(5)](vertex.md) 给原格正场远端梯度比较的极值条件。剂量比充分小时，固定正缺口的内点极大排除，剩余顶点可含任意硬钉。本端已独立重读。另有[临界点表](polar/skeleton.md)、[变分值二次增量 (1)](polar/variation.md)、[相对屏蔽乘法](cosine/buffer.md)和[总损失的弱场主项](cosine/weak.md)。新增步骤已经本端另读，真实强场界仍待证。
+* [有号计数与正实源 (1)–(4)](slit.md) 以负半轴上的调和延拓证明 01 端[实轴稿](../20261211-c4-01-dilation-order/rank/real.md)同式，并写成实点一处的 Hankel 矩阵条件。更强的单窗式已见 01 端[交错根](../20261211-c4-01-dilation-order/audit/transfer.md)。
+* [六站逆二点 (1)–(4)](cosine/six.md) 给整图至多六站时 $-(G^{-1})_{ij}\ge J_{ij}$。已重跑 [six.py](cosine/six.py) 核准整数上界和系数非负。含任意隐藏站的六可见站问题未证。
+* [二分盒](coefficient/dyadic.md)、[全实数阶](coefficient/tree.md)、[正窗方差](coefficient/variance.md)、[极值](coefficient/maximum.md) 涉及形状随尺度变化时的谱控制。实场的[一次积分核](deform/kernel.md)、[转移核](deform/markov.md)、[磁荷平方](deform/dual.md)、[幂次代换](deform/cascade.md)和[双层标记](bias/mark.md)见各自前提，均留作候选。
