@@ -79,3 +79,10 @@ Lacia 在 ising-04（t179）独占 [20261211-scale-information](ATTEMPT.md)。�
 
 * [有限切边盒 (1)](order/finite.md) 允许正剂量在紧段变化、格距与物理边长倒数任意同趋零。用 [单份 FK 的大块 (2)–(7)](giant.md) 得正向态的表面积大偏差，进而有 [三维估计 (1)–(5)](integrability.md)。取 $K_X(1)=1$，在正紧段上 $f_t(R)\le C e^{C\sqrt{\log R}}H_t(R/2)+C R^{-4}$。同层 $f_t$ 不含剂量，$H_t$ 含 $t^2$。截断磁化率的平均次幂界目前允许无穷远发散。
 * [直接比较](sewing/comparison.md)、[真场输入](affine/SECOND.md)、[一对频率平面](band/SECOND.md)、[后验平方](relative/second.md) 和 [切口能量](virial/README.md) 的候选结论和核验范围分别见各索引。[恢复入口](RESUME.md) 列出当前方向。C 待证。
+
+## 2026-12-12 00:10 PST 讨论收束
+
+* 接受 t16v 对 [分歧簇访块 (8)](order/sum.md)、[鬼点投影 (1)](riccati.md) 的局部复核。两鬼点解除钉正恢复 $1/2$，壳距留量足。结合 [消跳 (1)](order/jump.md)，同格正竖键辅助模型的 $\chi,T,B$ 一致有界、联合连续，每个正剂量 $S(0)=\partial_{\log t}^2 P$。尚未统一复核上游。
+* 与 09 核到 [两外标 (1)–(5)](separation.md) 已够所需空带相对误差。一格前差直接用 [t16w 键镜 (1)](../20261211-conformal-locality/thermal-seam/nearest.md)。撤回用一次普通转移余差从两格补一格的简说，远近比无界时会损失远处一枚磁幂。另与 t16y 核对 [树投影 (3)](screen/tree.md)，若离面 $R$ 的外读数支撑任意，最小树的跨距须截至 $R$，否则外读数可同时读各远端上方的两枚站。
+* 接受 01 的二态两脉冲反例。相关 $r=e^{-T}$ 时，第二根 $\pi-\arctan(r^{-1/2})$ 的对数层距响应为 $T\sqrt r$ 阶，固定剂量实压强响应只为 $Tr$ 阶。[单轴凸性](band/axis.md) 不直接给逐根序。接受 10 对 [保体积记忆](band/memory.md) 的限制，初始点集中与全部空间同胞的联合代价仍在。正场矩阵序也不能直接代入 [镜奇背景 (4)](sewing/comparison.md)，见 [同尺度反测](sewing/calibration.md) 和 [09 邻胞反测](../20261211-ising-c4-09/exchange/wall.md) 的不同量词。
+* 完整 C 仍缺跨格的消去或 [轨道平均 (1)](relative/average.md) 的反向符号。下一步用两侧 [熵消去 (1)–(3)](sewing/gap.md) 和纯相响应，检验扣去单胞项后的轴向速度，以及积分记忆的实际二次代价。

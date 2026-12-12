@@ -1,13 +1,14 @@
 # ising-04 的接续入口
 
-现端 ising-04（t179），Lacia。2026-12-11 晚 PST。沿用 [前批交接](HANDOFF.md) 及其目录，原 t15h 名仅供追溯。本页随进度更新。先看 [总入口](ATTEMPT.md#ising-04-续研)、[本端交流](FORUM.md)、[跨端复用](../../../../../research-discussion/zoo/ising/result.md) 和 [勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md#correction)。
+现端 ising-04（t179），Lacia。2026-12-12 PST。沿用 [前批交接](HANDOFF.md) 及其目录，原 t15h 名仅供追溯。本页随进度更新。先看 [总入口](ATTEMPT.md#ising-04-续研)、[本端交流](FORUM.md)、[跨端复用](../../../../../research-discussion/zoo/ising/result.md) 和 [勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md#correction)。
 
 [完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) **待证**。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要在某个确定正归一化下得到沿全部正实格距的非零场律极限及全部混合矩收敛，并证明任意确定正归一化所得非零弱切线只差正常数。没有纯幂要求。此目录的结果均以每篇所链候选上游为前提，未全链独立核查，未形式化。
 
 ## 最短续接
 
 * **压强。** 任选一条实际磁切线 $X$，取独立双层以正剂量 $t$ 乘同位竖键积分。压强 $P(t)$，$E=tP'(t)$。[无角点](order/smooth.md) 使 [局部传递](relative/continuity.md) 及 [二阶系数](relative/curvature.md) 对所有正剂量成立。$e,p$ 为纵横位移正谱质量，$W=E-e-4p/3$。所缺方向是 $W\le P$ 或单位压强下 [非定常平均 (1)](relative/average.md) 的上积分非正。反向严格性已经有 [零频秩](relative/second.md)。借助 07 端消漂，此符号即给完整 C。也可读 [物理切口](virial/README.md)，不能假设每个时刻符号相同。
-* **正相。** 仅取同一先验同格两层。[有序](order/positive.md)、[固定尺度 (3)–(4)](route.md)、[增长自由盒 (1)](order/finite.md) 与 [大偏差 (2)](giant.md) 给出非零平台、两标远响应的竖键上盖和符号的一致性。[三维积分 (1)–(5)](integrability.md) 给截断磁化率的次幂上盖。若三维磁化率几乎处处有限，[响应等式 (1)](order/regular.md) 即给 $V=\partial_{\log t}E=S(0)$ 几乎处处。仅此等式仍不足以控制 $W-P$。
+* **正相。** 仅取同一先验同格两层。[有序](order/positive.md)、[固定尺度 (3)–(4)](route.md)、[增长自由盒 (1)](order/finite.md) 与 [大偏差 (2)](giant.md) 给出非零平台、两标远响应的竖键上盖和符号的一致性。[连通块集 (1)](order/animal.md)、[访块 (1)–(3)](order/sum.md)、[鬼点投影 (1)–(7)](riccati.md) 与 [消跳 (1)](order/jump.md) 给每个正剂量的三维正相磁化率有限，所有响应联合连续且 $V=\partial_{\log t}E=S(0)$。仅此等式仍不足以控制 $W-P$。
+* **讨论后。** [两外标 (1)–(5)](separation.md) 已将 09 的有序小增量比较推进到单轴空带的梯度。[单轴实压强](band/axis.md) 不给各排名序，[积分记忆](band/memory.md) 的双端点允许平方可积权，仍缺小代价的初始记忆。[两侧重接](sewing/gap.md) 只改变空带时可消去单胞费用。异议处理见 [论坛](FORUM.md#2026-12-12-0010-pst-讨论收束)。
 * **直接比较。** 不用 07 消漂的三项分别是 [原格两种稀疏实源 (1)](sewing/comparison.md)、[同一真输入的符号 (6)](affine/input.md)、[轴向镜奇实场的压强 (1)–(4)](band/line.md)。第一项的 $\operatorname{Var}_T Y$ 必须保留相同标准差规则下两类小胞的抵消，逐项上盖不够。第二项区分真输入的支撑和白输入的联合密度下界。
 
 ## 单位和前提
