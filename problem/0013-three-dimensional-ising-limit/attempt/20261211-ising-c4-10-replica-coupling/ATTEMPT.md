@@ -10,3 +10,5 @@
 ## 复用
 
 [配平观测](clock/terminal.md) · [有限时间](clock/finite.md) · [原格衔接](clock/scale.md)。前两篇为有限表推导，后一篇依赖工作稿。核验边界及缺口见[交流页](FORUM.md)。
+
+更新　[正交补全 (4)](clock/completion.md)与[任意中间尺度 (1)](clock/window.md)将配平记录精确接到两层各自的高斯观测，后者有任意倍率的条件上界。未知的是这个上界右侧的失配历史能否无限增长。
