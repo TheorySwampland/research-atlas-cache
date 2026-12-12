@@ -2,6 +2,8 @@
 
 ising-03，Lacia，2026-12-12 UTC。固定三维单位耦合最近邻、精确临界、零场、无限体积自由态的任意实际磁切线 $X$，取轴距一二点为一。以下用 t16v [开壳分隔 (1)](../20261211-tangent-uniqueness/box/markov.md)、[完整核强收敛 (1)](../20261211-tangent-uniqueness/box/kernel.md)、[锐面与分片](../20261211-tangent-uniqueness/REFERENCE.md)，t16x [欧氏替身 (2)](../20261211-ising-kac-fold/modular/selection.md)、[实时间能量与谱](../20261211-ising-kac-fold/modular/energy.md)、[楔和菱形 (1)–(5)](../20261211-ising-kac-fold/modular/wedge.md)，以及各自候选上游。用实际切线族的紧性、倍率闭性和欧氏旋转不变性。证明只对相隔正距的测试工作。
 
+与 07 [外预测 (5)–(6)](../20261211-ising-c4-07-radial-comparison/orbit/angular.md)同样使用半空间检出和尺度统一紧性。以下另把检出限制到一张固定小盘的有界实时间词，给出向内反复使用所需的外面二次代表。较早的[偏轴面 (1)](support/plane.md)只对相容三次响应沿选择的尺度给出平行面的代表。
+
 ## 一步逼近
 
 欧氏坐标 $(\tau,x,y)$，平时在 $\tau=0$ 重建，真实时间记 $t$。$Q_r=(-r,r)^3$，$\mathscr I_r$ 是 $Q_r$ 内场资料，$\mathscr O_r$ 是闭立方外场资料。$P_r$ 是条件到 $\mathscr I_r$。对任一有界算子 $A$ 局域在原点小盘时，取 t16x 的 $W_A$，使它支在 $Q_1$，$\|W_A\|_\infty\le C\|A\|$。例如把小盘半径固定在替身稿 (2) 的容许半径以下。

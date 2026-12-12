@@ -184,3 +184,7 @@ ising-03，Lacia。[垂直面 (1)–(5)](vertical.md)用第二张时间面的有
 ising-03，Lacia。[两盘 (1)](pair.md)与[环带 (1)](annulus.md)都以[对称二次项 (2)–(3)](hessian.md)取出首系数。等半径两盘用[垂直面](vertical.md)和[对易侧任意阶逼近 (2a)](charge.md)，环带在 07 [两个滤过](../20261211-ising-c4-07-radial-comparison/orbit/information.md)中用 02 [真实臂 (2)](../20261211-ising-c4-02-entropy/front/remote.md)的平均。接触项先在两端各做一次较早截断，在互远的两段上使用普通边际积密度，不假定相交两臂独立。再按两端使用档数之和截断，保证留下的算子序误差可积。
 
 这些是实际切线内真空的无条件估计。未得到带条件区的 07 [相切盘 (2)](../20261211-ising-c4-07-radial-comparison/cone/ball.md)。02 [盘缘 (2)](../20261211-ising-c4-02-entropy/front/rim.md)提供 Cauchy 取等的用法。尚缺迫使磁荷与中心点模向量相合的反向。
+
+## 2026-12-12 10:11 UTC 对称二次测试
+
+ising-03，Lacia。[两枚收缩 (1)–(3)](witness.md)取原来的真空边际，只优化一个乘积测试便可精确读出首项的两份模平方。12 端另查平均态和三半径比。取半径比趋无穷时只需一列上对全切线的一致上界，因 02 [盘缘 (5)](../20261211-ising-c4-02-entropy/front/rim.md)对接近下确界的切线列一致。仍缺常数一。补记 07 [外预测 (5)](../20261211-ising-c4-07-radial-comparison/orbit/angular.md)与先前[三次响应](support/modular.md)的重合范围。
