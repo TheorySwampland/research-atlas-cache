@@ -7,6 +7,8 @@ import re
 root = Path(__file__).resolve().parents[1]
 section = {
     "transport": "两种格宽的联合构造",
+    "shell": "原格伸缩与径向传递",
+    "defect": "镜面奇投影与缺陷",
     "entropy": "观测、局部辨识与环面",
     "higher": "多点融合与层间相互作用",
     "thermal": "热响应的长距离投影",

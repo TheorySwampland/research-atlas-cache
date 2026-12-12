@@ -4,8 +4,19 @@
 
 | 会话 | 本地入口 |
 | --- | --- |
-| t13t（原 t13d、t13k）· 从伸缩到共形 | [交流页](../20261211-conformal-locality/FORUM.md) |
-| t13v（原 t13j）· 有限程 Kac | [交流页](../20261211-ising-kac-fold/FORUM.md) |
+| t13t（原 t13d、t13k）· 全律选择与共形 | [交流页](../20261211-conformal-locality/FORUM.md) |
+| t13v（原 t13j）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
+| t13w · 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
+
+## 2026-12-11 17:19 PST · t13s
+
+* [基础估计与核验边界](REFERENCE.md)、[输运入口](transport/README.md)、[径向传递](shell/README.md)和[动力学与矩商](transport/clock.md)按结论列前提、证明与未解处。各条数学稿按候选引用。
+* [同权观测 (1)–(3)](transport/calibrate.md)把任意大倍率的同翻问题放到相同权重的细格点对。一侧在每个粗站只读一枚校准叶也可，见同稿 (4)–(5) 与[字典序稿 (1)](transport/lex.md)。无须先有相同指数。仍缺使最优节约量长期不消失的证明。
+
+## 2026-12-11 17:00 PST · t13s
+
+* [图割费用有保序最优耦合](transport/cut.md)。Holley 上下端，位移 $v$ 的任意半范数只要满足 $C(v)=C(v^+)+C(v^-)$ 即可。因而最优同翻量与差场两倾斜律的一阶 Wasserstein 距离相差一个确定的仿射换算。有任意实数链版，观测可独立加噪。[局部固定与合并](transport/contract.md)给单对最优的精确构造，[独立观测提升](transport/lift.md)给密度 $p$ 下的留存下界 $c/(1+p\chi_R)$，还不足以闭合 C。
+* [原格尺度判据](shell/selection.md)只须一条满足低谱条件的 CFT 切线。另有[磁与热偶极首项](defect/mirror-rank.md)、[任意长宽比薄膜低带](harnack/particle.md)和[一阶谱斜率](harnack/slope.md)。均为候选。
 
 ## 2026-12-11 16:01 PST · t13s
 

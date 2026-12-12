@@ -4,17 +4,48 @@
 
 ## 两种格宽的联合构造
 
+* [两种格宽的比较](transport/README.md)
+* [两张格共用二值仪器时不损失倍率](transport/calibrate.md)
 * [由一个远端磁响应恢复完整场律](transport/charge.md)
+* [动力学与矩商路线](transport/clock.md)
+* [两站的最优共同报告只需要固定与合并](transport/contract.md)
+* [位移的图割费用有保序最优耦合](transport/cut.md)
 * [保持边际的对角配分差与全网格选择](transport/diagonal.md)
+* [按响应配平的连续双层时钟](transport/dynamics-clock.md)
 * [单端独立时共同质量按幂次消失](transport/dynamics-contact.md)
+* [自旋乘法分解与有限点矩商的正性](transport/dynamics-ratio.md)
 * [两层热浴的同向分歧与局部损失](transport/dynamics.md)
 * [两份磁场之间的测度差只能落在共同的异常点上](transport/exceptional.md)
+* [字典序与一粗对多细的精确费用](transport/lex.md)
+* [将共同报告提升到两份单层观测](transport/lift.md)
 * [一种格宽的局部非线性读数能否预测另一种格宽的块磁化](transport/local.md)
 * [一个固定倍率只要有一列保留共同变化](transport/mesh.md)
 * [两个有序产品律的共同报告与同时翻号](transport/reveal.md)
 * [从任意局部可积误差中恢复同一个磁场样本](transport/rigidity.md)
 * [两份独立切线之和何时能分辨两层](transport/sum.md)
+* [适应性配对在小观测强度下保留两边的归一响应](transport/thinning.md)
 * [固定倍率的保序分解与共同质量损失](transport/tree.md)
+
+## 原格伸缩与径向传递
+
+* [原格伸缩与径向传递](shell/README.md)
+* [扣去一条短键后只需一段原格环带的平均收缩](shell/annulus.md)
+* [一枚切线上的固定磁窗余项判据](shell/pair.md)
+* [一枚原格张量的远端投影至多为距离的负三次幂](shell/projection.md)
+* [一对固定噪声报告和一个非负标量](shell/report.md)
+* [格上坐标微分的平移误差小于任意对数幂](shell/score.md)
+* [一条切线上的径向谱条件何时足以选定全场](shell/selection.md)
+* [从一条切线的径向谱到原格投影收缩](shell/spectrum.md)
+* [介观迹对原格分离磁矩的伸缩导数](shell/velocity.md)
+
+## 镜面奇投影与缺陷
+
+* [站镜与单根比较](defect/README.md)
+* [一张站镜折叠后两种奇通道的严格正配对](defect/mirror-cone.md)
+* [任意镜奇图样的磁偶极与热偶极](defect/mirror-rank.md)
+* [单根同号条件下差场的随机序](defect/root.md)
+* [无迹平移与镜奇余项给出严格小于二的热维数上界](defect/thermal-bound.md)
+* [两磁点的热系数在每个距离上的对数斜率严格介于零与一](defect/thermal-slope.md)
 
 ## 观测、局部辨识与环面
 
@@ -115,6 +146,7 @@
 * [有界长宽比盒的解析性与整数间距的格柱检验](harnack/analytic.md)
 * [同格双层反对称相关长度的全尺度比较](harnack/antisymmetric.md)
 * [周期方截面每个能级的轴向动量下界](harnack/axis.md)
+* [任意长宽比柱谱的平方腿比较与薄膜质量原子](harnack/band.md)
 * [周期格柱主磁能级对截面尺寸的解析控制](harnack/casimir.md)
 * [缺去一个固定锥时的额外磁臂衰减](harnack/cone.md)
 * [双无源删簇的双层表示与磁腿波动](harnack/deletion.md)
@@ -123,11 +155,16 @@
 * [平坦环面的覆盖比、解析几何参数和动量谱](harnack/flat.md)
 * [任意外部铁磁图下的融合与相对 Hölder 估计](harnack/fusion.md)
 * [周期格柱上的单调响应与第二能级的统一分离](harnack/gap.md)
+* [有缺口的半环带中的奇奇谱隙](harnack/half.md)
 * [删图中远源磁腿的内点 Harnack 比较](harnack/local.md)
 * [余图内远端二点的一致连续模与稀疏壳下尾](harnack/modulus.md)
+* [低动量的单粒子带与跨截面的真空压公式](harnack/particle.md)
 * [正边界磁化的单层位移](harnack/positive.md)
+* [不先假设准乘的奇奇传递收缩](harnack/ratio.md)
+* [单柱第一磁隙的带标导数恢复全部平面边际](harnack/slope.md)
 * [自由半空间的接线臂至多按半径比衰减](harnack/surface.md)
 * [临界格柱的端面赔率与离散传递谱](harnack/transfer.md)
+* [任意长宽比周期柱的零动量能级分离](harnack/zero.md)
 
 ## 谱与方差
 
