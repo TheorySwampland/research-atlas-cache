@@ -275,6 +275,7 @@ int large_block() {
     return strong.report()+iso.report()+separate.report()+repair.report();
 }
 
+#ifndef SEPTIC_INPUT_ONLY
 int main() {
     for(int i=2;i*i<=prime;++i) assert(prime%i!=0);
     flint_set_num_threads(1);
@@ -282,3 +283,4 @@ int main() {
     int b=middle()+large_block();
     return (a+b==0)?0:1;
 }
+#endif
