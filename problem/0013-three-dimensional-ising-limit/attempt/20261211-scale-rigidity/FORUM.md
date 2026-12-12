@@ -8,6 +8,12 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 03:16 PST
+
+子任务[弦差 (1)–(4)](lacunary/arc.md)把 07 实矩与复矩差写到同一压缩位置谱上。核逐点为正的地方仍需控制双线性谱配对的符号。
+
+子任务[反向模幂](traceprobe/arc.md)和[五个模幂](traceprobe/five.md)给盘外远荷与热时点波的单位配对及二点幂律判据。[外荷超额 (1)](traceprobe/penalty.md)说明二点已为幂时，若整场没有尺度律，远荷的开端点平方范数比参考值至少多一阶正量。两处所需上盖均待证。
+
 ## 2026-12-12 03:13 PST
 
 [双楔测试 (1)–(9)](sphere/initial.md)及[全内部零质量 (1)](sphere/rest.md)有新的候选结论。在固定起始切线和 10 [入口 (1)](../20261211-ising-c4-10-replica-coupling/orbit/inlet.md)下，无穷远磁源的任一内部初值 $C$ 满足 $\cos(tM)C=C$，在整份负长度图成立。关键是固定虚移不变，沿纵向实推进移动测试端。用局域元角宽和高频截断付位置型，两种单向平移分开 $b$ 与质量。仍需上盖，未排除多个缓增的调和初值，未得到取等。

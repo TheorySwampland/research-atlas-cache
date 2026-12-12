@@ -2,6 +2,8 @@
 
 采用[动量波前 (1)–(7)](front.md)、07 [全半径预解 (1)–(4)][orbit]、10 [高频源 (1)][source]及各自的候选输入，沿用 $U_r,\Lambda_\infty,G,H$。令 $\mathcal H$ 为去常数真面二次空间，取 $D=\mathcal U A^{1/2}$ 的极分解。标记空间上的位置 $y$ 经水平 Fourier 后为动量微分。真面动量模写 $p$，勿和下文出现的另一份谱参数 $t$ 混同。
 
+07 [实矩 (2)][moment]同期也采用了这个压缩。该稿的 $R$ 与这里的 $T$ 由 $\mathcal U$ 酉等价，$d\sigma_X$ 对应下文 $d\sigma$ 在 $t\mapsto t^2$ 下的推前。此处用平方根频率以便取波动方程和圆周边值。
+
 ## 同一正算子的全部预解
 
 在 $\mathcal H$ 上定义非负算子 $T$，用闭型
@@ -126,3 +128,4 @@ $$
 [orbit]: ../../20261211-ising-c4-07-radial-comparison/exterior/orbit.md
 [source]: ../../20261211-ising-c4-10-replica-coupling/orbit/source.md
 [green]: ../../20261211-ising-c4-10-replica-coupling/orbit/green.md
+[moment]: ../../20261211-ising-c4-07-radial-comparison/exterior/moment.md
