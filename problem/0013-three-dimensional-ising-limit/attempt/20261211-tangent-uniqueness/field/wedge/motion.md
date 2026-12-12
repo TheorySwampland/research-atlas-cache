@@ -1,6 +1,6 @@
 # 平面复源的临界角全强度速度
 
-承接[有界首根稿](planar.md)，去掉该稿 (2) 中 $F(\Re z)\le M$ 的限制。本稿使用 10 端新写的[三标权 (1)–(3)](../../../20261211-ising-c4-10-replica-coupling/tilt/triple.md)与[三标投影 (2)、(5)](../../../20261211-ising-c4-10-replica-coupling/tilt/probe.md)，另用该端的[实速度 (3)–(6)](../../../20261211-ising-c4-10-replica-coupling/tilt/speed.md)、[端点上盖 (1)](../../../20261211-ising-c4-10-replica-coupling/tilt/marginal.md)、[双包 (1)–(4)](../../../20261211-ising-c4-10-replica-coupling/tilt/packet.md)及本文明示的候选输入。与该端[强弱切割](../../../20261211-ising-c4-10-replica-coupling/tilt/cutoff.md)同时推进，下文给所需切割及第三标记的证明。
+承接[有界首根稿](planar.md)，去掉该稿 (2) 中 $F(\Re z)\le M$ 的限制。本稿使用 10 端新写的[三标权 (1)–(3)](../../../20261211-ising-c4-10-replica-coupling/tilt/triple.md)与[三标投影 (2)、(5)](../../../20261211-ising-c4-10-replica-coupling/tilt/probe.md)，另用该端的[实速度 (3)–(6)](../../../20261211-ising-c4-10-replica-coupling/tilt/speed.md)、[端点上盖 (1)](../../../20261211-ising-c4-10-replica-coupling/tilt/marginal.md)、[双包 (1)–(4)](../../../20261211-ising-c4-10-replica-coupling/tilt/packet.md)及本文明示的候选输入。与该端[强弱切割](../../../20261211-ising-c4-10-replica-coupling/tilt/cutoff.md)同时推进，下文给所需切割及第三标记的证明。同一结论亦见该端[闭临界角 (1)–(2)](../../../20261211-ising-c4-10-replica-coupling/tilt/critical.md)，两稿共用三标权等候选输入。
 
 ## 结论
 

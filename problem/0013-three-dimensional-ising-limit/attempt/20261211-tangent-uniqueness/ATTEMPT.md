@@ -24,6 +24,8 @@
 
 [硬钉下的对数积分核 (1)–(2)](field/poisson/face.md)给两档强度之间整块核的幂误差及流失的总质量。平面[临界角形变 (1)](field/wedge/motion.md)已覆盖任意剂量，使用 10 端的三标稿，与其最终界相同。另见[独立高斯总精度 (1)–(14)](defect/decimation/gaussian.md)、[整胞正交补全 (1)–(7)](transport/bridge/project.md)与[稀疏孔正交求和](shell/stationary/sparse.md)。跨格选择量仍未确定。
 
+[反向转动谱](field/sector/split.md)提供另一种全律判据。两枚实际切线若不同，[固定一对窗](field/sector/resonance.md)可把第一根比与另一场的全部根比错开。以 $k_R$ 为两条二点核在 $R$ 处的和，[双极点](field/sector/pole.md)与[定量延拓](field/sector/rate.md)要求远隔两窗的谱差两种符号均付 $c k_R\log R$。[带标矩阵的酉块](field/sector/scatter.md)和[临界形状 (1)、(5)](field/sector/profile.md)则将下盖提升到 $c\sqrt{k_R}$。仍缺跨尺度上盖。
+
 ## 正源的共同极值
 
 **只需一个方向的版本。** [强度积分与高阶接触 (1)–(5)](field/touch.md)以一枚紧支正窗在一段强度的归一磁荷平均定标。C 等价于任意两枚非负紧支源的磁荷能在同一格距列上同时逼近各自上极限。由 t13w 的远端严格 Rayleigh 界读出一维律，短点平方及高阶收缩排除两枚不同场全体非负源有序的情形。此版无需尺度律和反演。**待证**的是原格上的上极限同时逼近。

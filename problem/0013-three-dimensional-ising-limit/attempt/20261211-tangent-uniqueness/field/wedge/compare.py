@@ -1,34 +1,32 @@
-import numpy as np
-rng=np.random.default_rng(3827)
-def model(s,A,J):
- S=np.diag(s)
- I=np.eye(len(s))
- E=S@S
- B=np.sqrt(I-E)
- T=S@A@B+B@J@S
- R=T.T@T
- H=I-R/4
- X=4*E-T.T@(I-E)@T
- Y=H@(4*E@(I-E)-R)@H
- return X,Y
-def reflection(t):
- c=(1-t*t)/(1+t*t)
- s=2*t/(1+t*t)
- return np.array([[c,s],[s,-c]])
-if __name__=='__main__':
- for it in range(20000):
-  n=2
-  s=rng.random(n)**3
-  A=reflection(rng.standard_cauchy())
-  J=reflection(rng.standard_cauchy())
-  X,Y=model(s,A,J)
-  V=np.linalg.eigh(X)
-  if V[0][0]>=0:continue
-  w=np.sqrt(-V[0][0]/V[0][1])
-  h=V[1][:,0,None]+np.linspace(-.999,.999,101)[None,:]*w*V[1][:,1,None]
-  q=(h*(Y@h)).sum(axis=0)
-  if q.max()>1e-10:
-    x=h[:,np.argmax(q)]
-    print(s,A,J,x,x@X@x,x@Y@x,flush=True)
-    break
- else:print('pass')
+"""用精确有理数检查 unit.md 的四维对合反例。"""
+
+from fractions import Fraction as Q
+
+
+def check():
+    sine = Q(11, 61), Q(3, 5)
+    cosine = Q(60, 61), Q(4, 5)
+    first = ((Q(-15, 17), Q(8, 17)), (Q(8, 17), Q(15, 17)))
+    second = ((Q(-12, 13), Q(-5, 13)), (Q(-5, 13), Q(12, 13)))
+    index = range(2)
+    for i in index:
+        assert sine[i] ** 2 + cosine[i] ** 2 == 1
+        for j in index:
+            for reflection in (first, second):
+                assert reflection[i][j] == reflection[j][i]
+                assert sum(reflection[i][k] * reflection[k][j] for k in index) == (i == j)
+
+    # T_0 为 ΘJ 左下块取反。
+    t = [[sine[i] * first[i][j] * cosine[j] + cosine[i] * second[i][j] * sine[j]
+          for j in index] for i in index]
+    r = [int(i == 0) - sum(t[k][i] * t[k][0] for k in index) / 4 for i in index]
+    tr = [sum(t[i][j] * r[j] for j in index) for i in index]
+    target = 4 * sine[0] ** 2 - sum((cosine[i] * t[i][0]) ** 2 for i in index)
+    slack = sum(4 * (sine[i] * cosine[i] * r[i]) ** 2 - tr[i] ** 2 for i in index)
+    assert target == Q(-2778984364188, 3700450888478825)
+    assert Q(491, 100000) < slack < Q(492, 100000)
+    print(f"目标差值  {target}\n约束余量  {slack}")
+
+
+if __name__ == "__main__":
+    check()

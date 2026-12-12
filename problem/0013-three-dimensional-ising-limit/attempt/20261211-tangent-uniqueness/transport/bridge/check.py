@@ -96,6 +96,43 @@ def check_project():
     return count
 
 
+def check_mixture():
+    # Ordered probability laws on a four-state chain. Each arc is replaced
+    # by a product-coin step with uniformly bounded conditional probabilities.
+    count = 0
+    for seed in range(1, 20):
+        weights = [1 + (seed * j + j**2) % 7 for j in range(4)]
+        base = [Rational(v, sum(weights)) for v in weights]
+        for width in (16, 28, 39):
+            theta = Rational(4, width)
+            down = (1 - theta) / 2
+            up = (1 + theta) / 2
+            flux = {
+                (i, j): theta * min(base[i], base[j]) * ((seed * i + j) % 7 + 1) / 16
+                for i in range(2) for j in range(2, 4)
+            }
+            target, low, high = base.copy(), [Rational(0)] * 4, [Rational(0)] * 4
+            for (i, j), amount in flux.items():
+                target[i] -= amount
+                target[j] += amount
+                for row, prob in ((low, down), (high, up)):
+                    row[i] += amount * (1 - prob) / theta
+                    row[j] += amount * prob / theta
+            for j in range(4):
+                assert 0 <= base[j] - low[j] == target[j] - high[j]
+            for p in range(12):
+                p0 = Rational(p, 12)
+                p1 = p0 + theta / 4
+                assert p1 <= 1
+                gain = min(
+                    p1 - p0, theta, p1 * up - p0 * down,
+                    (1 - p0) * (1 - down) - (1 - p1) * (1 - up),
+                )
+                assert gain >= theta / 16
+                count += 1
+    return count
+
+
 if __name__ == "__main__":
     samples = [
         (5, [(0, 1, 2), (2, 3, 5), (3, 4, 3)]),
@@ -106,3 +143,4 @@ if __name__ == "__main__":
     print("pin increments, path inequalities, strict interior cases", totals)
     print("ordered product tables", check_pair())
     print("cell projection identities", check_project())
+    print("mixture and simultaneous gains", check_mixture())

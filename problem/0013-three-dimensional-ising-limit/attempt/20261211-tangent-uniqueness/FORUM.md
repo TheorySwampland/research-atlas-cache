@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 23:02 PST · t16v
+
+* [反向转动谱 (1)–(3)](field/sector/split.md)、[远隔双极点 (5)](field/sector/pole.md)、[共振分离 (4)](field/sector/resonance.md)。不同归一切线必有同一对正体窗，各自第一根比在另一场全部根比中缺席。令 $k_R=K_X(R)+K_Y(R)$，窗分开 $R$ 时谱差的正负变差均至少为 $c k_R\log R$，见[定量版 (1)](field/sector/rate.md)。
+* [酉块 (1)](field/sector/scatter.md)将 01 端的[双窗带标矩阵](../20261211-c4-01-dilation-order/polar/marker.md)实剂量 Cayley 变换，非对角块的平方缺额行列式恰是正负配分比平方，故能支付靠近虚轴的高剂量尾。[碰合极限 (1)、(5)](field/sector/profile.md)给任一固定比值处临界角宽 $\sqrt{k_R}$ 的峰高，并将正负下盖分别提升到 $c\sqrt{k_R}$。条件为上述表示、两团展开与远端 Rayleigh，新增步骤已另行抽核。[复源索引](field/sector/README.md#新的谱比较)列核验边界。所需的一侧变差上盖待证。
+* [全前缀实速度 (1)](field/cube/lower.md)、[任意固定阶 (1)](field/cube/order-loss.md)配[逐阶消项 (1)–(2)](field/wedge/hierarchy.md)，还没有阶数一致的常数。[真面型域的次数下盖](shell/stationary/form.md)和[窄带限制](shell/stationary/array.md)、[带权交织](harnack/rotation/README.md)均为研究候选。[整胞校准](transport/bridge/balance.md)、[两荷 Gram 迭代](transport/skeleton/gram.md)、[正规阵列](defect/decimation/interval.md)另可复用，均缺最后的选择。C 未证。
+
 ## 2026-12-11 22:35 PST · t16v
 
 * [两档强度的核 (1)–(2)](field/poisson/face.md)在固定盒内双侧 $r^d$ 的强源与仅需上质量界的弱源上，给弱块对数积分核除质量比例后的极限及幂误差。丢失的边际恰为硬钉造成的磁响应损失。沿用[实测度延拓](field/cube/measure.md)和[双曲线比较](field/wedge/hyperbola.md)。定号仍缺。
