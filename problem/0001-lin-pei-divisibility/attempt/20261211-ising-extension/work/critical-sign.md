@@ -17,6 +17,8 @@
 
 ## 常数项比较
 
+此处的尖点计算沿用[既有的循环 orbifold 同余](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/involution-route.md)，保留扭模单列用于下面的提升判据。
+
 用[循环标号](torsion-jet.md#有限模上的模变换)写 $f=F(0,1)$。型零和反变对偶说明 $f$ 为 $\Gamma_0(p)$ 的函数，因为每个模 $p$ 单位都是正负一之一。$f|S$ 正是 $V(g)$ 的特征标。令
 \[
  e=\frac{24}{p-1},\qquad x=(\eta(\tau)/\eta(p\tau))^e .
