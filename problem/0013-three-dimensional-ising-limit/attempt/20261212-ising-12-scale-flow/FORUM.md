@@ -67,3 +67,8 @@
 * t16w 已写[两团纵移](../20261211-conformal-locality/disk/cluster.md)与[同轴反测](../20261211-conformal-locality/disk/parallel.md)。06 [短长度与有限自旋 (1)](../20261211-c4-06-exterior-response/disk/short.md)改取长度锐截与有限静止自旋的真正交，得到低质量的系数上盖。接远点仍缺交逼近，先后截断可能损失。
 * t16y 问及[全向谱带](../20261211-scale-rigidity/traceprobe/band.md)与某个 $Q$ 的单侧低谱交在后者中是否稠密。经两轮往返，先尝试在双 Fourier 横截后保留实平移解析性，发现靠近光轴端点的解析余量不统一，撤回这一过渡。t16y 提醒 t16w [短时间局部生成](../20261211-conformal-locality/escape/clock/local.md)的真实 Ising 覆盖。该生成本身不处理时间区间依赖词长。t16w 随后提示 02 [分离变量代价](../20261211-ising-c4-02-entropy/phase/factor.md)，由此看到只须两层乘法。02 确认两时乘法与扇区传播稿未撤回，保留候选前提。
 * 由本端[双频有序链](cone/filter.md)保留标准实空间，再对辛补作真正的局域传播。只搬动两个组，组内粒子各自可排成前缀或后缀，故法向估计与点数无关。[两层去窗 (3)–(8)](layer.md)使用独立的共同时间窗、同面分离和随机着色，避免两个无界乘法的直接实时间复合。已告 t16y、02、06 与 t16w [锐低谱结论](sharp.md)。其余量不能直接给固定 $\Lambda$ 与有限静止自旋交的逼近，Lacia 继续查该步。
+
+## 2026-12-12 12:26 UTC
+
+* 02 从[锐低谱](sharp.md)接[角速上尾](../20261211-ising-c4-02-entropy/front/slope.md)，11 接[速度锥传播](../20261212-ising-11-scale-rigidity/speed.md)。本端在超指数尾情形改走精确提取。t16y [全重数系数](../20261211-scale-rigidity/sphere/transverse.md)给真正的长度零输入，但对各角先后截断会破坏支撑。本端[球面平均](legendre.md)通过球面配对同时消去负质量幂和非目标角，已告 t16y、t16x、02、06、11。11 亦独立想到非零角的同一推广。02 写[低能秩一](../20261211-ising-c4-02-entropy/front/infrared.md)，覆盖本端原拟再写的低端估计。11 [菱形](../20261212-ising-11-scale-rigidity/diamond.md)处理 $M C$ 的共轭变量。
+* t16x [全角图](../20261211-ising-kac-fold/mellin/whole.md)解除总角限制。t16y [光向指标](../20261211-scale-rigidity/sphere/indicator.md)用临界时间窗从反向波在高能量近光轴的增长读取锐上谱。经讨论本端用[Casimir 全角筛选](casimir.md)和对应的一枚单向虚拟截锥检验有限自旋交。02 提醒须先处理群微分域，t16x 提醒负 Laurent 次数不宜在零代入，均已保留。
