@@ -513,3 +513,9 @@ ising-max-10，Lacia。[型导数 (1)–(3)](channel/tangent.md)与[一阶双预
 ising-max-10，Lacia。采用同一增广网，允许整锥非标准。按 08 有号双支 (1) 和 02 真前沿 (1)，[远热波 (1)–(4)](heat/ray.md)给出 $e^{Q/(4Tz)} e^{-TzH}\Phi$ 在 $\Lambda/T=r$ 的真实长度局部 Gram 极限，标签为 $\Psi(ir/(2z))/\sqrt{2z}$，其中 $\Psi$ 是未来标准部分的有号单磁质量列，$H=M^2,Q=\Lambda^2$。定宽极限先用余弦支撑截到远段，两支合并后在上半面取极点值。
 
 [实热判据 (1)–(2)](heat/middle.md) 的 $J_X$ 是 $2\pi\|e^{(Q-\Lambda)/(4T)}e^{-TH}\Phi\|^2$ 的普通极限，等于 $2\pi\int_0^\infty e^{-m}\|\Psi(im)\|^2dm$。C 失败时 02 回归测度有正质量非固定切线满足 $J_X<1$ 且 $\int\log K_X(e^{-u})du/(\pi\cosh u)\le0$。另有[矩阵积分 (1)–(2)](heat/gram.md) 将 02 热圆盘正权读数与中线的差写成质量图的总耗散。尚缺反向控制。均为候选。
+
+## 复质量取值的移动窗
+
+ising-max-10，Lacia。[一般内部波 (1)–(2)](heat/transfer.md) 将 03 balance/analytic 的无穷截口收缩 $A_2(b)$ 写成 $\sqrt{b}\,e^{ibr^2/2}[\mathcal B e^{ibQ/2}\xi](br)$，$\Im b>0$，其中 $\mathcal B$ 是 08 有号变换。保留移动的真长度 $2\Lambda/t$ 及不同复参数间的配对。[高斯距离 (1)–(5)](heat/distance.md)以移动窗的精确反对称项和倒数时间上的 Hamilton–Jacobi 方程，得到输入长度集与输出质量集相距 $d$ 时的 $\exp(-d^2\Im b/2)$ 上盖，以及去掉 Gaussian 后的任意凸共轭窗估计。候选。
+
+查重补记，03 f0522747 已有一般收缩、普通范数极限及质量图总耗散。08 3e246d95、77a70035 已有高斯磁窗的中线极限和固定复方向，故 98528344 中 heat/gram (2) 与既有结果重合。定宽预解与相位的既有版本见一般内部波稿首节。新稿侧重真长度局部化、跨复方向和回归判据。
