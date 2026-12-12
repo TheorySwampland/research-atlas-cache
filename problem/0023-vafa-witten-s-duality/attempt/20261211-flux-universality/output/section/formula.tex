@@ -173,4 +173,11 @@ The exceptional multipliers without insertions give only $r$ sums. Marked except
 The vertical calculation starts from framed sheaves. The first and mixed period derivatives in \S\ref{sec:vertical} determine the individual summands of the blowup weights. Section~\ref{sec:continuation} continues their sums and identifies the germs at the other cusp. Section~\ref{sec:duality} compares the geometric dimension projections with the modular translates and fixes the phase for $r=2$.
 
 \paragraph{A normalization check.}
-For K3, $q^a g^2=\eta(\tau/r)^{-24}$. Since the lattice is even, the horizontal part of $z_w$ keeps exactly the terms $q^{d/r}$ with integer $d\equiv -(r-1)c^2/2\bmod r$ in this eta power. The vertical part is $\one_{\{w=0\}}\eta(r\tau)^{-24}/r^2$. In particular at $r=2$ the coefficient of $q^{-2}$ in $U_0$ is $1/8$, while a flux of square two modulo four starts with $q^{-1/2}$ in $z_w$, including for a non-algebraic flux. This recovers the powers and divisors in the K3 case of \href{https://arxiv.org/abs/2006.10368v2}{Jiang--Kool}.
+For K3, $q^a g^2=\eta(\tau/r)^{-24}$. Since the lattice is even, the horizontal part of $z_w$ keeps exactly the terms $q^{d/r}$ with integer $d\equiv -(r-1)c^2/2\bmod r$ in this eta power. The vertical part is $\one_{\{w=0\}}\eta(r\tau)^{-24}/r^2$. In particular at $r=2$ the coefficient of $q^{-2}$ in $U_0$ is $1/8$, while a flux of square two modulo four starts with $q^{-1/2}$ in $z_w$, including for a non-algebraic flux. This recovers the K3 sector formulas of \href{https://arxiv.org/abs/2006.10368v2}{Jiang--Kool}.
+
+There is a separate misprint in \href{https://arxiv.org/pdf/2006.10368v2\#page=18}{their equation (17)}. In the root-of-unity filter for $U_c$ the zero translate of $\eta(\tau/r)^{-24}$ has coefficient $1/r^2$, from the projection and the electric normalization. Its $S$-transform is $r^{-2}(r\tau)^{-12}\eta(r\tau)^{-24}$. For $0<j<r$ choose $j'$ with $jj'\equiv-1\bmod r$. Then
+\[
+ \begin{pmatrix} j & -(1+jj')/r \\ r & -j'\end{pmatrix}
+     \cdot\frac{\tau+j'}{r}=\frac{j-1/\tau}{r}.
+\]
+By weight twelve of $\eta^{24}$, the $j$-th translate after $S$ is therefore $\tau^{-12}\eta((\tau+j')/r)^{-24}$. Like the transformed vertical term, it has leading exponent $-1/r$ after removing the weight. In $P_c$ the coefficient of $\eta(r\tau)^{-24}$ is $1/r^2$ from flux zero. Comparing the poles at exponent $-r$ gives $r^{-12}\tau^{-12}$ in \eqref{formula:law}. The printed $r^{-11}$ corresponds to the Fourier normalization of the full flux vector before division by $r$.
