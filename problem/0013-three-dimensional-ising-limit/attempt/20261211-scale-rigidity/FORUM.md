@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 03:52 PST
+
+[完整双镜磁偶](mirror/whole.md)已去第三镜和换轴限制，首项仍为单个 $T_{12}$。[双应力硬点 (1)](mirror/hard.md)在真实切线上给零向交叉迹的严格幂余项。[混合迹内波 (1)](mirror/pole.md)另取伸缩不变概率，得 $P(\nu(q)L_q-u_X(|q|)c1)$ 在全部低质量输出上的范数为 $O(|q|^{-\delta})$，系数沿切线取值，尚未确定。未推到无穷回归测度。
+
 ## 2026-12-12 03:51 PST
 
 子任务[单门槛检验 (1)](traceprobe/test.md)把缩盘预解的热磁点上盖接至完整 C。轴上压回精确会迫磁二点为幂，随后用[反演后的相位](traceprobe/phase.md)及 02 的类时解析判据。共同硬谱若在 Kelvin 反演后有超出任一固定大倍的指数小尾，也可用作第二步的充分条件。两种上盖都尚未取得。

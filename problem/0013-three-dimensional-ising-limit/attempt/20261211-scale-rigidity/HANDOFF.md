@@ -56,9 +56,15 @@
 
 [磁偶应力首项 (1)–(4)](mirror/stress.md)已将双镜奇、第三镜及换轴均偶的三次幂推进到端点，并给首项以外的严格余幂。旧的有向零响应障碍已在该字符下排除。上游为[次指数路径](mirror/frame.md)、[真实格检验](mirror/passage.md)、[任意低于端点的幂](mirror/twist.md)。结论对一般实际切线，非共形假设。仍未给标量迹的消失。
 
+后续[完整双镜](mirror/whole.md)已去第三镜和换轴要求。[应力正性](mirror/positive.md)给四颜色同号和两磁外响应 $f_X(r)\asymp rK_X(r)$。[全输出硬点](mirror/hard.md)在真实切线上可用，[混合迹内波](mirror/pole.md)另取不变概率。标量迹仍待消去。
+
 ### 只给真空波时的投影
 
 [真空张量 (1)–(3)](mirror/vacuum.md)直接接 02 和 t16x 的有限静止自旋核。用[相邻片](mirror/tile.md)和[扭率 (1)–(3)](mirror/twist.md)得磁偶球间角阶至少 $j$ 的衰减 $q<j+1$。在真空张量里取空间最高频，再用 08 的真菱形递推，不需要另造双带点算子。各项按候选引用。另有[盘缩小的共同限谱 (1)–(5)](traceprobe/band.md)供抛物截锥方向。
+
+### 共同谱带
+
+[缩盘判据](traceprobe/test.md)用同一门槛的热磁点决定二点幂和反演约束。真实盘的弱极限夹在[小区间图](traceprobe/tiny.md)和[全向联合硬谱](traceprobe/band.md)之间。共同硬谱的物理能量传播、Hankel 上下界见[平方根传播](traceprobe/tube.md)、[径向磁波](traceprobe/radon.md)及 02 [全角 Hankel](../20261211-ising-c4-02-entropy/front/hankel.md)。未控制内部质量在反演后的支撑。
 
 ### 首态的频率
 
