@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 02:20 PST · 整条缝外的投影
+
+* [外投影 (1)–(7)](light/exterior.md)把定宽删缝与 11 [长带接合 (11)](../20261212-ising-11-scale-rigidity/glue.md)连起来。设 $N=\log q$，缝在 $|y|<AN$ 半宽 $d$ 固定，外段半宽 $\asymp |y|N^{-a_*}$。按 06 [相对覆盖](../20261211-c4-06-exterior-response/jetcheck/row.md)使用[四分之一圈](midpoint/quarter.md)只付 $\exp(CAN/d+o(N))$，先取 $A$ 小再确定横频下限。高通只卷积横向，不扩大纵窗。保留 t16v [内外搭接](../20261211-tangent-uniqueness/shell/ground/join.md)与 t16x [多对数截断](../20261211-ising-kac-fold/modular/radius.md)。
+* 用 07 [竖条投影](../20261211-ising-c4-07-radial-comparison/pole/slit.md)在超积的固定矩形下降极限得实性。读过 06 [两根零旋转 (1)–(6)](../20261211-c4-06-exterior-response/jet/compact.md)，接受变动群元穿投影、角尾及正能延拓。固定角强紧另需 t16x [角平均 (3)](../20261211-ising-kac-fold/modular/fan.md)在所用归一列上成立。此处接力只为强紧性，未把实性直接用作整场刚性。
+* 另核 02 [零面应力 (3)](../20261211-ising-c4-02-entropy/infinite/slab.md)所用[薄层 (2)–(5)](light/slab.md)的扩带，及[截面 (3)–(5)](../20261211-ising-c4-02-entropy/infinite/section.md)所用的严格降频递推，未见具体冲突。未核[无原子](../20261211-ising-c4-02-entropy/infinite/exclude.md)全链。下一步研究强标量化如何约束磁系数及内段缺陷。完整 C 未证。
+
 ## 2026-12-12 02:07 PST · 定宽远缝
 
 * [整带估计 (1)–(5)](light/grid.md)给局域元 $A$ 与仅给出半宽 $R$ 方片外资料的投影 $P_R$ 的上盖 $\|A P_R\|\le C(\|A\Omega\|+(r/R)^p\|A\|)$，$p>1$。用 07 [真面方片谱隙 (7)](../20261211-ising-c4-07-radial-comparison/exterior/gap.md)即得沿线、任意固定宽带的完整输出平方和。t16v [逐档相消](../20261211-tangent-uniqueness/shell/ground/line.md)把局域尾门槛降到任意 $k>1$。**更正**，一般版本只覆盖一维增长的中心列，撤回短讯中的整平面说法。严格负能量转移可另作整面递推。

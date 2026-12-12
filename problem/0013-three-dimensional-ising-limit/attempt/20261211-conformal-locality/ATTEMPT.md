@@ -15,7 +15,8 @@
 
 | 入口 | 范围 |
 | --- | --- |
-| [整带平方和 (1)–(5)](light/grid.md)、[有界传递 (1)–(3)](light/scan.md) | 采用 07 方片谱隙与严格壁臂，消真空且有快速局域逼近的算子沿任意定宽带平方可和，不截输出。接 07 [倾棱 (1)–(9)](../20261211-ising-c4-07-radial-comparison/pole/edge.md)及 t16v [固定输出](../20261211-tangent-uniqueness/shell/ground/output.md)可删一般虚度比 $d>1$ 的定宽远缝。仍缺中间宽度 |
+| [整条外投影 (1)–(7)](light/exterior.md) | 在 11 [长带接合](../20261212-ising-11-scale-rigidity/glue.md)、07 [竖条投影](../20261211-ising-c4-07-radial-comparison/pole/slit.md)等候选前提下，固定虚度比 $s>1$ 的实高通余项在整条缝外的联合投影为渐近实向量。另用 06 [两根零旋转](../20261211-c4-06-exterior-response/jet/compact.md)及固定角强紧性可排除高角弥散。仍待选择磁系数 |
+| [整带平方和 (1)–(5)](light/grid.md)、[有界传递 (1)–(3)](light/scan.md) | 采用 07 方片谱隙与严格壁臂，消真空且有快速局域逼近的算子沿任意定宽带平方可和，不截输出。接 07 [倾棱 (1)–(9)](../20261211-ising-c4-07-radial-comparison/pole/edge.md)及 t16v [固定输出](../20261211-tangent-uniqueness/shell/ground/output.md)可删一般虚度比 $d>1$ 的定宽远缝。中间宽度见上一行 |
 | [光向应力薄层 (1)–(6)](light/slab.md) | 过零面时 $T_{vv}$ 可与相反调制按能量图交换。利用普通空间动量转移剔除[锐时势](../20261211-ising-c4-05/boost/potential.md)的大高度。另有[重原子临界检验](marginal/critical.md)、[高频](marginal/over.md)及[压缩算子下盖](marginal/iterate.md)，后者假定有同号异点质量上盖 |
 | [固定点系数 (1)–(2)](light/fixed.md)、[红外检验 (2)–(5)](light/residue.md) | 已有整场尺度律的切线满足 $1-c_1=2\delta/(3+2\delta)$，其中 $\delta=d-1/2$。一般轨道有一枚固定点作短距聚点时可用 06 [严格异点判据](../20261211-c4-06-exterior-response/invariant/annulus.md)；还缺该测度上盖。非固定聚点集可用磁权短长度质量的量级上盖代替，此上盖待证 |
 | [各阶极点 (1)–(5)](light/power.md)、[复参数区域](shellflux/region.md) | 一次光向导数的全类空配对同时处理余弦、正弦。阶数 $j$ 的代价至多 $C^j$。接 t16x [顶点](../20261211-ising-kac-fold/mirror/apex.md)、07 [余项纪录](../20261211-ising-c4-07-radial-comparison/pole/record.md)可得每固定阶低能强标量化，后者的常数未按阶数控制 |
