@@ -32,3 +32,7 @@
 ## 第十六批
 
 优先看 [外窗 (1)–(5)](zero/aperture.md)和[正倒根 (1)–(2)](zero/surplus.md)。在 09 [盒列 (1)](../20261211-ising-c4-09/projection/column.md)的假设下，$v\ge0$ 支在 $Q_{R/8}$，$F(v)<1$，$J(v)g_R\le N^{\epsilon_0}$。若 $N$ 个分离尺度位置都有 $q_i\gtrsim g_s$，$s\asymp R/N$，则存在 $u=\tau v$、$\tau\in(0,1]$ 及放大盒列上一张非负子窗 $f$，以 $m=|f|$ 计有 $K_f\gtrsim N^\eta m$，$G_{ff}\lesssim m$。仍有 $J(u)g_R\gtrsim1$。按 01 [扣单标](../20261211-c4-01-dilation-order/rank/subtract.md)，$K_f$ 以任意标强的扣项为极小，取真实 $1/J$ 后 $H(u+zf)$ 的正倒根中有超过 $M(zf)$ 同排名及 $1/g_l$ 严格幂的项。归一和取限次序见两稿。须再排除该情形。09 接续端和 01 仍各在推进，发前查现址。
+
+## 第十七批
+
+[剩余谱](zero/residue.md)与[近层](zero/collar.md)把上一批同一份探针的异常转到磁分子第一根开始的窄层。$F(v)<1$，$J(z)=J(zv)$，$U_a(z)=q_f(zv)-(D_fJ(zv)-m)/(J(z)+az)$，$m=|f|$。01 [水平 (1)–(6)](../20261211-c4-01-dilation-order/rank/level.md)给任意 $a\ge0$ 的谱。先看[负支 (1)–(6)](zero/negative.md)用原模型在所有 $J(\rho)<0$ 区间上的两份精确积分，还缺 $D_f J(\rho v)$ 的有限预算。留意所有导数均沿 $f$ 在当前剂量加角，不再乘 $\rho$。下一步 $s=z^2,\ L=J(z)/z,\ Q=q_f(zv)/z,\ R=(D_fJ(zv)-m)/s$，接 01 实水平 $c$ 下 $Q-R/(L-c)$ 的分式。$c=L(s_0)$、$s_0<0$ 时多出一枚实场极点，尝试以实场耗散控制其余谱。以上是两场比较尚需的原格步骤，未由此得到同窗接触或 C。
