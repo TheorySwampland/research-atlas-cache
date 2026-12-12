@@ -16,11 +16,10 @@ $$
 \tag{1}
 $$
 先证 $R\ge T$。若 $|\lambda| T\ge1$，以 $|\lambda|^{-1}$ 为长度缩放，[单坐标界](cross.md)给 $C\sqrt{RT}/|\lambda|$，一阶微分的特征项还多一个 $|\lambda|$，椭圆远端由 $C/|\lambda|$ 控制。缩放参数离正壳时也可直接用 Fourier 乘子范数。若 $|\lambda| T\le1$，九维标量基本解的绝对值至多
-$C(|y-y'|^{-7}+|\lambda|^3 |y-y'|^{-4})$
-，一阶微分再乘 $C(|y-y'|^{-1}+|\lambda|)$。这由三维 $e^{i\lambda r}/r$ 连用三次 $r^{-1}\partial_r$ 得到。$R\asymp T$ 用截断核 $L^1$ 界，$R\gg T$ 时对离开 $2T$ 的输出壳用 Hilbert–Schmidt 界，逐壳得到
+$C(|y-y'|^{-7}+|\lambda|^3 |y-y'|^{-4})$，一阶微分再乘 $C(|y-y'|^{-1}+|\lambda|)$。这由三维 $e^{i\lambda r}/r$ 连用三次 $r^{-1}\partial_r$ 得到。$R\asymp T$ 用截断核 $L^1$ 界，$R\gg T$ 时对离开 $2T$ 的输出壳用 Hilbert–Schmidt 界，逐壳得到
 $C(r^{-5/2}+|\lambda|^3 r^{1/2})T^{9/2}$，平方求和得 (1)。$R<T$ 用伴随及 $T^{1/2}R^{3/2}\le R^{1/2}T^{3/2}$。
 
-由于 $t_0>3/2$，(1) 支付 $L^2_{t_0}\to L^2_{-s'}$ 的连续边界和一致球内 $\sqrt R$ 界，$s'>1/2$。有限球内的连续性来自核的局部可积主控。对固定 $T$ 的输入，$R^{-1/2}$ 乘输出球范数在 $R\to\infty$、$\lambda\to0$ 时趋零，由上述远端估计即见，故[平均增长 (4)](mean.md)在端点也成立。按 $dE$ 归一化的原子球壳迹在 $E\downarrow E_*$ 时连续趋零。由缩放及[自由球壳限制](cross.md)，$|p|=\lambda>0$ 处在 $T\ge1/\lambda$ 的输入球限制范数至多 $C\lambda^{-1/2}\sqrt T$，在 $T\le1/\lambda$ 则由 Fourier 点值界至多 $C\lambda^{7/2}T^{9/2}$。乘 $T^{-t_0}$ 二进求和得 $O(\lambda^{t_0-1})$。在 $E\le E_*$ 将此通道置零。因此[乘积 (8)](pair.md)的 $\sqrt{\operatorname{Im}z}$ 预解式界及谱迹连续性均适用。壳上超荷取 $\zeta$ 的两分支，原子迹为零时乘积自然为零。
+由于 $t_0>3/2$，(1) 支付 $L^2_{t_0}\to L^2_{-s'}$ 的连续边界和一致球内 $\sqrt R$ 界，$s'>1/2$。有限球内的连续性来自核的局部可积主控。对固定 $T$ 的输入，$R^{-1/2}$ 乘输出球范数在 $R\to\infty$、$\lambda\to0$ 时趋零，由上述远端估计即见，故[平均增长 (4)](mean.md)在端点也成立。按 $dE$ 归一化的原子球壳迹在 $E\downarrow E_*$ 时连续趋零。由缩放及[自由球壳限制](cross.md)，$|p|=\lambda>0$ 处在 $T\ge1/\lambda$ 的输入球限制范数至多 $C\lambda^{-1/2}\sqrt T$，在 $T\le1/\lambda$ 则由 Fourier 点值界至多 $C\lambda^{7/2}T^{9/2}$。乘 $T^{-t_0}$ 二进求和得 $O(\lambda^{t_0-1})$。在 $E\le E_*$ 将此通道置零。因此在混合输入空间 $P'L^2_{s_1}\oplus P L^2_{t_0}$ 上，[乘积 (8)](pair.md)的 $\sqrt{\operatorname{Im}z}$ 预解式界及谱迹连续性均适用。壳上超荷取 $\zeta$ 的两分支，原子迹为零时乘积自然为零。[上半平面重建误差 (5)](stationary.md)中逼近慢输入时也用同一混合范数。先作紧支撑逼近再分别投到 $P',P$，因 $P$ 有全部子矩，逼近列仍有一次位置矩，足以作截断位置交换子。这里不声称整份 $L^2_{s_1}$ 空间在新原子上有一致的 $\sqrt{\operatorname{Im}z}$ 估计。
 
 ## 将强源移到正确的分量上
 
