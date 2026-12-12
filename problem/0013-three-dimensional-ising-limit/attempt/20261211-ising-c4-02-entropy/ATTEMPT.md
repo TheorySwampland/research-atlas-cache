@@ -704,3 +704,12 @@ ising-max-02，2026-12-12 15:37 PST。[倾斜能量 (1)–(4)](vertex/timelike.m
 ## 窄横动量与高频磁窗的真空内积
 
 ising-max-02，2026-12-12 15:44 PST。[欧氏集中 (1)–(3)](vertex/narrow.md)、[实时间 (1)](vertex/stripgram.md)、[长横窗 (1)–(4)](vertex/oscillator.md)。任意中心、半宽 $\varepsilon$ 的两条横动量窄带及普通能量 $\le E$，有界欧氏局部读数在双面之间的算子压缩减去真空项后至多 $C(E\varepsilon)^{\alpha/(1+2\alpha)}$，幂严格大于四分之一。按开壳条件均值分层，横线上每层的平方根方差尺度形成公比 $2^{1/2-\alpha}$ 的级数；只在坏事件上向外移动条件面。实时间二点的窄带误差用复时间去缝后作几乎解析延拓。再按横动量拼接，严格升 $a$ 的长横窗在每个固定能带上有算子范数的标量交换关系。搬回去，$m(\operatorname{ad}_a/q^2,\operatorname{ad}_b)\phi(e^{iqy}f)/h_X(q)$ 的任意固定字长，在 $a=o(q^2),b$ 有界的两端给真空二点配对之和加 $o(1)$。误差是绝对量，不说明支撑边界的相对精度。
+
+## 有界代数平方根界与绝对交换子
+
+ising-max-02，2026-12-12 15:51 PST。[多盒代表 (1)–(4)](vertex/surrogate.md) 用 t16x 的半壳条件分解给任意多枚同刻分离菱形的有界算子精确局部代表，乘积按逐盒代表相乘，保单位。对半径 $r$、中心在同一直线且间距至少 $C_0r$、中心化翻号偶的局域收缩 $B_j$，[集中 (1)–(5)](vertex/concentration.md) 给普通能量 $H\le E$ 上
+$$
+                  \|P_E\sum_j t_j B_jP_E\|
+                         \lesssim\sqrt{1+rE}\,\|t\|_2 .
+$$
+先在时间和横线的二维排列对各层壳差条件浓缩，再对正算子 $T_d\exp(\sum t_j B_j)T_d$ 迭代，取对数后去边面。两个任意中心横动量宽 $\varepsilon$ 的能带夹一枚偶元，范数只付 $O(\sqrt{(1+rE)r\varepsilon})$。无翻号假设则幂为 $\alpha/2$。[磁场应用 (1)–(5)](vertex/central.md) 给两枚紧转移窗 $m_i(\operatorname{ad}_a/q^2,\operatorname{ad}_b)\phi(e^{iq\sigma_i y}f_i)$，在整个 $a\le Cq^2,b\le C$ 上，交换子减真空值的普通算子范数为 $O_\epsilon(q^{2\beta-3/2+\epsilon})$，可取严格幂小量。这里不除 $h_X(q)$，也不需 $\Delta a$ 或 $\Delta b$ 有符号。由此两枚严格降纵频的裸磁窗在能带间对易。均按上游候选使用，尚未完成 C。

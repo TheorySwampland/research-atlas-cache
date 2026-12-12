@@ -430,3 +430,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 15:44 PST · 窄带与长窗的标量交换关系
 
 [narrow (1)](vertex/narrow.md) 对两条任意中心宽 $\varepsilon$、能量 $\le E$ 的横动量窗，欧氏局部算子减真空项的压缩 $\lesssim(E\varepsilon)^{\alpha/(1+2\alpha)}$。壳条件分解，先在一条线上逐层条件浓缩，再只对原平均的坏事件移面。[stripgram (1)](vertex/stripgram.md) 实时间两磁乘积同一双带间 $o(1)$。据此 [oscillator (1)–(4)](vertex/oscillator.md) 得 $L^{-1/2}\int e^{isx}f(x/L)A(x)dx$，$A$ 为紧转移且 $\Delta a>c$ 的时空磁场，固定能带上与伴随的交换子按算子范数等于本切线真空内积加 $o(1)$。换单位得 gate 的高频正磁窗除 $h_X(q)$ 后在低输入的任意固定阶 Wick 配对公式，须用紧 $\Delta b$ 窗。
+
+## 2026-12-12 15:51 PST · 增广局域代数的平方根界
+
+[surrogate (1)](vertex/surrogate.md) 对同时刻分离有界元的乘积给精确保单位的逐盒欧氏代表。把指数矩沿欧氏时间复制，使用 t16v 偶图样及二维壳差，[concentration (1)–(5)](vertex/concentration.md) 得任意一排间距 $C_0 r$、半径 $r$、中心化翻号偶局域收缩，$\|P_E\sum w_j B_jP_E\|\lesssim \sqrt{1+rE}\|w\|_2$。任意两个窄横动量能带半宽 $\varepsilon$ 之间取一枚，余项 $O(((1+rE)r\varepsilon)^{1/2})$。一般元换幂 $\alpha/2$。[central (3)–(5)](vertex/central.md) 对法向 $q^2$、纵向固定的紧转移磁窗，横调制至 $O(q)$，在 $a\le Cq^2,b\le C$ 上交换子减真空项是 $O_\epsilon(q^{2\beta-3/2+\epsilon})$，原磁规范，无转移符号前提。
