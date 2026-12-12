@@ -28,3 +28,13 @@
 * [Hexagon works](https://hexagonmath.org/api/v1/works?q=motivic+coaction) 搜索 `motivic coaction`、`cosmic Galois`、`Schnetz`、`Feynman periods`、`graph hypersurface` 的总数各为零。`coaction` 单独检索命中一篇量子置换论文。检索无命中不证明尚未解决。
 * [Portner，2607.25595v1](https://arxiv.org/html/2607.25595v1#S1.SS3) 式 (4) 允许多项式分子、任意分母幂和一般图。定理 1.8 把单值多重 zeta 数表为此类数值周期的线性组合。例 1.10 显示文中典范不变微分形式与物理积分形式的区别。[Tapušković，2303.17534](https://arxiv.org/abs/2303.17534) 的边细分脱离本题图类。[Borinsky–Schnetz，2105.05015v3](https://arxiv.org/abs/2105.05015v3) 处理图函数，保留从解析关系到双标架等式的缺口。
 * [Brown–Doryn，1301.3056](https://arxiv.org/pdf/1301.3056#page=4) 定理 5 得到八圈模图绝对补空间上同调中的 $(13,11)$ 分量。紧接该定理的说明明确区分相对对象。使用前还需验证相对提升在单纯形最小商中的非零性，并处理跨图线性组合。
+
+## 系数空间的约定
+
+2026-12-12 04:04 UTC，收到 paper-8 对 [Brown v3 §7.3](https://arxiv.org/abs/1512.06409v3) 定义 7.5 与式 (7.4) 的提示后复核。本文的“完整常数群稳定”直接检验式 (7.2) 翻转后的全部矩阵系数。记 $B=\mathcal{FP}^{\rm dR}_{0,0}$ 为定义中有效图实现的矩阵系数张成，$A$ 为它在 $\mathcal O(G_{\rm dR}^{\mathcal H})$ 内生成的最小 Hopf 子代数，即图实现生成的刚性张量子范畴所给坐标环。若 $P=\mathcal{FP}^{\mathfrak m}_{0,0}$，则
+\[
+ (B\otimes P)\cap(A\otimes V)=B\otimes V
+\]
+在 $A\otimes P$ 中成立，因在域上可取线性补空间。原始余作用已落在 $B\otimes P$ 中，故以 $A$ 或全实现群检验同一个 $V$ 的闭性完全等价。所有正面结论同时给出 $B\otimes V$ 的包含。
+
+字面有效系数与刚性化之间确有区别。由[四面体的权与标架](weight-seven.md)，$\mathbb Q(-3)$ 出现为子商，其群状系数 $(\mathbb L^{\rm dR})^3$ 在 $B$ 中。在复数上取权过滤的张量分裂（可由混合 Hodge 结构的 Deligne 分裂经比较输运），使权 $k$ 按 $t^k$ 作用。图对象有效，故 $B$ 在该一参数群上的限制只含非负次幂，逆群状系数却限制为 $t^{-6}$。因此不能假设字面 $B$ 关于 Hopf 代数的对极映射封闭。常数情形下乘法可由[直和公式](toric.md)的图分支在一点相接实现，额外尺度取紧支撑一次的单位。这个术语问题没有消除原题中的任何数学要求。
