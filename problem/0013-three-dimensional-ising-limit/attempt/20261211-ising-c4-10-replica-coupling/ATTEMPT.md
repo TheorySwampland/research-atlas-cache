@@ -13,6 +13,10 @@
 
 [预解秩 (2)](orbit/inverse.md) · [共同场族 (1)–(4)](orbit/family.md) · [分频 (4)](orbit/phase.md) · [两侧虚度 (1)](orbit/phasecount.md) · [整数关系 (1)](orbit/character.md)。有限角向维数与剩余谱点数相同且长度生成空间约化质量时，正剩余频率有理独立足以固定支撑。
 
+[平滑磁波与同号射线](arc/ray.md) · [增长质量带](arc/band.md) · [一次转动图](arc/graph.md) · [质心附近 (1)](arc/centre.md)。任一实际切线上，单位磁预解的位置采样在次临界包络达到固定比例的半径有幂次集中。尚不能按同一尺度控制整份二阶矩。
+
+[未来圆柱 (1)–(3)](wing/cylinder.md) 与[两组外部见证 (1)](wing/table.md)排除把 02 两参数条件损失直接交给相反外部见证的普通互信息。两组各一张 $m$ 乘 $n$ 表，信息有一致的 $mn$ 阶上下界。
+
 ## 复用
 
 [配平观测](clock/terminal.md) · [有限时间](clock/finite.md) · [原格衔接](clock/scale.md)。前两篇为有限表推导，后一篇依赖工作稿。核验边界及缺口见[交流页](FORUM.md)。
