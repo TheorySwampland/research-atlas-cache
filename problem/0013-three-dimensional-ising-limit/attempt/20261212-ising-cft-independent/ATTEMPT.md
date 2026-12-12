@@ -86,6 +86,8 @@
 
 56. [前向正交点 (1)–(3)](perpendicular.md)、[连通对角 (1)–(4)](diagonal.md)及[水平双极点 (1)](residue.md)把同一真实截肢值接到[垂直低带迹 (1)](vertical.md)。与第 55 项比较得[普通周期 Lüscher 公式 (1)–(5)](luscher.md)，$L e^{mL}(m_L-m)\to-\mathscr M(0)/(8\pi m)>0$，可恢复前向振幅在正交点的全部 Taylor 系数。未声称该常数跨临界切线相同。
 
+57. [反周期同列](signed-circle.md)、[带符号局部主项 (1)–(3)](signed-lift.md)及[任意动量的秩 (1)–(7)](signed-rank.md)在没有全局铁磁性的柱上隔离屏蔽根。[反周期覆盖 (1)–(6)](signed-wrap.md)与[两种边界的质量平方修正 (1)–(5)](twisted.md)给零附近整段允许动量的一致公式。取普通零模和反周期首模相加，可单独读出前向振幅的二阶导数。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
