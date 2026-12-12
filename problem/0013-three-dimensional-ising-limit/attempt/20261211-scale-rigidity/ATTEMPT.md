@@ -249,5 +249,6 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [短标量质量零点](traceprobe/germ.md) | 真实短长度与零自旋交的质量解析假设 | 单磁投影约化每根光荷 |
 | [联合速度](sphere/velocity.md) | 02 五速度、反向图和逐轴上端 | 时间能量和推进的逐谱点联合限制 |
 | [磁端点](lacunary/vanish.md)、[精确支撑](traceprobe/recover.md)、[长度循环](traceprobe/divide.md) | 负图取值或短标量质量偶解析 | 权重导数的消失和完整 C 的条件链 |
+| [两管](mirror/borel.md)、[欧氏磁点](mirror/euclidean.md) | 两端共同反幂展开 | 由一片欧氏磁点得到完整 C 的条件链 |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。

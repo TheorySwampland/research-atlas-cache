@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:48 PST
+
+[两管解析](mirror/borel.md)及[普通欧氏磁点](mirror/euclidean.md)子任务候选。每个固定奇点数只需一片分离开集，在一列缩小的内尺度上，外端向正负无穷的归一磁矩共用一个收敛反幂展开。其半径和内点沿时间方向的变化范围须沿列一致，可依点数。此条件已接到 C，实际共同反幂未证。
+
 ## 2026-12-12 04:39 PST
 
 [单磁端点](lacunary/vanish.md)子任务候选。纯权重导子作用于预解正则的磁点，在某个负质量图有严格幂消失，可与严格降纵动量的磁场输出配对。另有[真长度偶 Fourier 带](traceprobe/recover.md)与[去虚零点](traceprobe/divide.md)，从短标量[质量偶解析 (1)](traceprobe/germ.md)到完整 C 的条件链。所缺为实际偶解析或足以恢复预解秩一的替代条件。
