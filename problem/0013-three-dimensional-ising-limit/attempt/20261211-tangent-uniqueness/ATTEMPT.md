@@ -15,6 +15,8 @@
 * **复磁荷。** [临界角 (2)](field/sector/edge.md)在 $K_X\le\epsilon K_Y$ 且 $\epsilon$ 足够小时，给全部 $|\Im z|\le\Re z/\sqrt3$ 的同源复磁荷实部严格有序。依赖[钟模型平方和](field/wedge/README.md)及[六点估计](field/wedge/six.md)，[复源索引](field/sector/README.md)列核验边界。没有证明同一规范下的比较。
 * **几何与双层。** [硬钉盒](field/cube/README.md)给严格单层响应及有限张表的联合实解析候选。[相交面的角度 (1)–(2)](harnack/rotation/angle.md)针对去掉公共线的全记录。[抽取梯度熵](defect/decimation/README.md)与[任意强度稀疏表 (1)–(2)](transport/bridge/sparse.md)分别比较两层递增磁荷和同翻代价。仍缺足以排除随复制层数累积的损失。
 
+[临界稀疏表的候选突破与障碍](transport/bridge/critical.md)把真实同翻下盖推至固定比例。该几何的归一方差随档数增长，因而[均匀面历史上界](transport/bridge/plane.md)目前没有接入。[角向型](harnack/rotation/README.md)和[硬线准则](field/cube/line.md)均不需要先假定尺度律。[角度接触 (1)–(5)](field/sector/tangent.md)把二点必要条件的常数损失全部去掉，证明同一单位的临界角比较仍是未解步骤。
+
 ## 正源的共同极值
 
 **只需一个方向的版本。** [强度积分与高阶接触 (1)–(5)](field/touch.md)以一枚紧支正窗在一段强度的归一磁荷平均定标。C 等价于任意两枚非负紧支源的磁荷能在同一格距列上同时逼近各自上极限。由 t13w 的远端严格 Rayleigh 界读出一维律，短点平方及高阶收缩排除两枚不同场全体非负源有序的情形。此版无需尺度律和反演。**待证**的是原格上的上极限同时逼近。

@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 21:56 PST · t16v
+
+* [角度接触 (1)–(5)](field/sector/tangent.md)中，临界角比较反推 $K_X\le K_Y$，没有常数损失。证明用两种相反的边界相位杀三次纯项，再用短点接触。若再有一枚正窗三次项相同，则同律。[局部磁化 (1)](field/wedge/local.md)只要求有顺序的内外比值有限。[双路径 (5)](field/wedge/unit.md)可在较小角域证明同场调单位保序，完整角域仍待证。
+* [临界稀疏集合 (1)](transport/bridge/critical.md)给固定倍率真实自旋同翻的常数下盖。该点表中每档二点行和常数阶，任意正权的宏观磁化归一方差至少为档数的常数倍，故不能直接套[面历史上盖 (2)](transport/bridge/plane.md)。[任意上集 (1)](defect/decimation/hidden.md)另从隐号比较远端单根。
+* [硬线概率 (1)–(4)](field/cube/line.md)给临界整轴线段全正概率负对数中严格对数级余项。其微分极限随磁切线确定，尚无共同常数。[角向型与生成元](harnack/rotation/README.md)识别转面预测的距离权。[单点通量 (1)–(3)](shell/stationary/ray.md)注意二次接触项不能删去。均为候选，C 待证。
+
 ## 2026-12-11 21:30 PST · t16v
 
 * [四态钟模型 (1)–(7)](field/wedge/README.md)给任意有限零场自由铁磁 Ising 图，归一配分的模在逐站 $|\Im z|\le\Re z$ 时随每条键非减，复协方差的模逐项至多为零场二点。钟模型的两份角先取半和半差，条件每站的八次根奇偶再平方。磁化线性损失的最优半角是 $\pi/6$。
