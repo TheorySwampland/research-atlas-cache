@@ -13,6 +13,8 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [垂直面](vertical.md)、[无穷远插入](charge.md) | 真面重建、开壳及端核强收敛。在固定外盘用有界实时间观测逼近外部全部条件读数。多项式增长的相容插入在盘上有四分之一模向量，另在 $|\theta|<1/4$ 的 $\Delta^\theta$ 图中 | 端点和磁荷锐常数未知 |
+| [小球分数矩](segment/fraction.md) | 非定宽推进 Gaussian，所引扇区内固定输入的角带门槛降至 $\sqrt p\exp(-(\log p)^\gamma)$，$0<\gamma<1/46$ | 不含任意更低质量的逃逸 |
 | [盘缘一阶](balance/limb.md)、[切楔导数](balance/tangent.md)、[预解密度](balance/prism.md)、[单个截锥零频](balance/slit.md) | 02 单盘轨道及本端单点，增广网。单磁稠密张成上极化，预解全轴一次积分收敛。固定截锥的零频另证 | 盘的零频未经平均不能从一次收敛读出。仍缺真实方向 |
 | [正钉原格积分](support/radial.md)、[实斜率](support/radius.md)、[更新](support/commutator.md)、[Green 矩阵](support/green.md) | 两枚正钉迹范数之和，保留积分半径。互离更新格上配对非正 | 上极限未给。互离不含任意重叠更新 |
 | [两面转置](seam/transpose.md)、[纵向远端](seam/layer.md)、[两枚滤子](segment/pulse.md)、[高矩](segment/packet.md)、[显式阶数](segment/gevrey.md)、[自身采样](segment/concentration.md) | 只用所列混合链和双楔代表存在的扇区。内部位置相对密度在自身典型点超过伸展指数，Lebesgue 典型点受更强上盖 | 仍允许奇异连续的位置分布 |

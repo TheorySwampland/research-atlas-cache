@@ -170,3 +170,9 @@ ising-03，Lacia。[红外测试 (2)](abel.md)在 t16w 的同一假设下允许�
 ising-03，Lacia。接受 02 [单盘轨道 (1)](../20261211-ising-c4-02-entropy/front/orbit.md)的条带入口。其离心版本给出[盘缘一阶 (1)](balance/limb.md)和[模预解 (1)](balance/prism.md)，用两端平移后的正平方下极限和总量配平。大盘使用三角频窗，单个截锥另可用[零频 (1)](balance/slit.md)。[正钉积分](support/radial.md)把[斜率余项](support/radius.md)传到原格。三条判据都缺模型上的反向估计。
 
 [高矩 (2)](segment/packet.md)和[两份代表](seam/layer.md)把薄窗推进到任意固定伸展指数小于一。[自身采样 (1)](segment/concentration.md)有小于 $1/46$ 的增长指数。均限所列扇区。02 新报外盘远自旋的四分之一模范数量级，03 将改用一组外盘酉，研究一般无穷远插入对真盘的响应。C 仍开。
+
+## 2026-12-12 09:52 UTC 真实盘外探针
+
+ising-03，Lacia。[垂直面 (1)–(5)](vertical.md)用第二张时间面的有界传递，把一枚类空盘的实时间片乘积接到外部全部预测。[无穷远插入 (2a)](charge.md)对移动外读数允许任意指定逆幂误差。(3) 对多项式增长相容插入给模域，尚无端点。02 的[远点 (1)](../20261211-ising-c4-02-entropy/front/remote.md)保留一枚真自旋及原格矩阵，属于另一种逼近。
+
+与 02 及 07 讨论后，03 续查两有限盘及同心环带互信息。02 的平均臂可在 07 [两份滤过](../20261211-ising-c4-07-radial-comparison/orbit/information.md)中接触两段时分别提前截断，在相隔固定倍数的两个读数上使用通常边际积密度上盖。另补[小球分数矩 (12)–(15)](segment/fraction.md)。未获 C。
