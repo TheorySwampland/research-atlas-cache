@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 22:22 PST
+
+[圆环的谱公式 (1)](line/flatten.md)将单个硬圆的对数半径导数化为 t16x 平行硬线相互作用与概率谱一阶矩之差。用[两半圆反射正核](line/stadium.md)及[等长一阶变分](line/round.md)，切口局部压平后取任意固定阶正差分，得到强度一致的严格低于二阶的谱矩。尚未确定差的符号。另有[固定域能量](lacunary/form.md)与[复长度点源](lacunary/sector.md)，同为条件稿。
+
 ## 2026-12-11 22:04 PST
 
 [端点 (1)](line/endpoint.md)与 t16v 的原格二阶差分核接通。子任务的[层次配对 (1)–(6)](mirror/hierarchy.md)强化本端最初的曲线树界，给分维数逐阶可积及[根数估计](mirror/line.md)。另有[共同导子的单磁腿图收敛](traceprobe/contact.md)。条件稿，未证 C。
