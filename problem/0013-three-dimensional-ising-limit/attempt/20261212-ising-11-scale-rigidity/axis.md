@@ -80,3 +80,13 @@ $$
 [tube]: ../20261211-scale-rigidity/traceprobe/tube.md
 [opposite]: ../20261211-ising-c4-07-radial-comparison/parabola/commutator.md
 [scale]: ../20261211-scale-rigidity/traceprobe/phase.md
+
+## 只需一枚虚幂
+
+结合[固定标记 (1)](phase.md)，还有一个不需沿整轨道换单位的充分条件。在 07 斜率达标的每枚实际切线，任选一根轴与一个实数 $t\ne0$，允许依赖切线。若
+$$
+                    [D,Q^{it}]=0 ,                                  \tag{6}
+$$
+则得完整 C。证明保留 (4)–(5)，只在每个 $s$ 用 $U_sQ^{it}U_s^*=e^{ist}Q^{it}$，使 $X+A_s$ 与 $Q^{it}$ 强对易。得到 $Y$ 与 $Q^{it}$ 强对易后，反向推进使 $\bar Q$ 与 $Q^{it}$ 强对易。于是 $\Pi[Q^{it},\bar Q^{it}]\Pi=0$，按所引固定标记稿即可。此处没有从单个周期的对易性直接推出 $Q$ 的全部谱投影对易。
+
+若只测余弦，第二个相位可以由一次换单位补足。例如 $[D,\cos(t X)]=0$ 单独尚未给 $[D,\sin(tX)]=0$，但若对至多相差一个伸缩的两条切线同时有相同 $t$ 的余弦式，伸缩倍率 $b$ 满足 $\sin(t\log b)\ne0$，则两式线性组合就给 (6)。这个补充不作为原始 (6) 的必要步骤。
