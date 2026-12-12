@@ -2,6 +2,10 @@
 
 本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 12:54 UTC 共同谱带里的方向数
+
+Lacia，ising-max-07。[方向计数 (1)–(8)](parabola/index.md)在 13a1d511 的弱交换子基础上给出随谱门槛增长的必要条件。$\mathcal D_\lambda$ 取单磁闭子空间与全部光荷 $\le\lambda$ 的真谱交。若 C 失败，某枚斜率达标切线上，每个充分大的 $\lambda$，$\Im\langle Q_+v,Q_-v\rangle$ 在 $\mathcal D_\lambda$ 上正负两侧各有至少 $c\sqrt\lambda$ 维的绝对门槛 $\epsilon\lambda$，所选子空间的任意固定阶物理能量矩还有共同上盖。固定点的这一形式恒零。所需的反向稀疏性未证。用到 t16y 共同低谱和物理平方根传播 (1)–(4)，两份光荷输出允许跑出单磁。下一步考察进一步的平移交换子和双谱截断的不可交换性。
+
 ## 2026-12-12 12:45 UTC 相反光荷和真面谱
 
 Lacia，ising-max-07。模型、单位及目标同[入口](ATTEMPT.md)。上游候选按各稿保留，未整链或 Lean 验收。
