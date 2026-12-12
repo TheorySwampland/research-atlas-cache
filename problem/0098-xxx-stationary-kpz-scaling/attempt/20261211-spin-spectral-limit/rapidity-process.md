@@ -233,5 +233,106 @@ $\int\min\{4,h^2p^2\}\,dp/p^2\le C|h|$
 
 尚待证明 (18) 或其他足以匹配微观时间的条件。即使 (18) 成立，仍须验证是否存在 $a>0$ 使 (19) 的乘子等于 $\widehat f_{\rm KPZ}(p)$。上述宏观快度极限单独没有作出这个识别。
 
+## 正标签的相位导数
+
+将固定正标签的时间频率也放到上述同一过程上。以下 $P_N$ 沿用 (18) 的概率，$P$ 为 $w_*(p_0)d\mathfrak m$ 的归一化。设 $b=b_N(\xi)$，$\xi_N=b/\sqrt N$，$\xi>0$。用圆周上的切向导数，免去主幅角的分支，
+\[
+ d_{\xi,y}^{(N)}=-i(Z_{\xi,y}^{(N)})^{-1}\partial_y Z_{\xi,y}^{(N)},
+ \qquad
+ V_h=(Z_{\xi,y}^{(N)})^{-1}Z_{\xi,y+h}^{(N)},\qquad
+ D_h=\frac{V_h-1}{|h|},\qquad
+ L_h=\frac{\operatorname{Im}V_h}{h}.
+ \tag{20}
+\]
+固定 $N$ 时导数在 $\mu_0$ 上按 $L^2$ 存在，理由同 [时钟比较](clock-comparison.md) 式 (4)–(5)，允许共同快度平移。$d_{\xi,y}^{(N)}$ 为实数。在极限过程里以相同的 $Z$ 比值定义 $L_h$。
+
+**正标签结论。** 对每个固定 $\xi>0$，$L_h$ 在 $h\to0$ 时于 $L^r(P)$ 收敛到实变量 $d_{\xi,y}$，$1\le r<2$，且 $\partial_y Z_{\xi,y}=i Z_{\xi,y}d_{\xi,y}$ 在这些空间成立。前述有限维联合收敛允许加入任意有限个 $d_{\xi,y}^{(N)}$，极限为对应的 $d_{\xi,y}$。在 $P_N$ 和 $P$ 下分别有
+\[
+ \boxed{\displaystyle
+ P_N\{|d_{\xi,y}^{(N)}|>R\}+P\{|d_{\xi,y}|>R\}
+ \le C R^{-2}\log(eR),\qquad 0<\xi\le1,\quad R\ge2.}
+ \tag{21}
+\]
+同一尾界适用于 $L_h$，$0<|h|\le\xi$。常数与 $N\ge1$、$y$ 无关。对任意有界正标签区间，常数可依赖其上界。这里特别区分两种范数。先在物理算子代数的归一迹下使用 Schatten 估计，再通过收缩半群获得标量联合谱的概率估计。
+
+令 $r_N=e^{-1/N}$，取实物理包
+\[
+ X_N=\frac1{\sqrt N}\sum_{j\ge0}r_N^j T^j q .
+\]
+独立的物理站点给 $\|X_N\|_4\le C$，直接展开四次方仅有两两配对或四个指标相同。它的谱测度为
+\[
+ d\mu_{X_N}=\frac{|1-T|^2}{|1-r_N T|^2}d\rho_N\asymp dP_N .
+\]
+这是因为 $|1-r_NT|^2=(1-r_N)^2+r_N|1-T|^2$，以及 (10) 中 $w_*$ 的质量有正的统一上下界。其相对 $\rho_N$ 的密度有统一上界。故由 (15) 证明中的二体差商公式，对 $0<|h|\le\xi_N$，
+\[
+ \mathbb E_{P_N}|D_h|^2\le C\log(e+\xi_N/|h|),\qquad
+ \mathbb E_{P_N}(-\operatorname{Re}D_h)
+ \le C |h|\log(e+\xi_N/|h|).
+ \tag{22}
+\]
+
+再引入同号的 $h'$，$0<|h'|\le|h|\le\xi_N$。由 [旧单元的一致快度估计][uniform] 式 (16)，在物理迹空间中，
+\[
+ \|\partial_\lambda B_{b,\lambda}^z-\partial_\lambda B_{b,\lambda'}^z\|_{4/3}
+ \le C\left(\frac{|\lambda-\lambda'|}{b}\right)^{1/9},
+ \qquad |\lambda-\lambda'|\le b .
+ \tag{23}
+\]
+其输入是 (8) 的同标签导数矩阵及两站归一化自旋。具体地，将两站总自旋平方除以 $b^2$ 得 $A$，归一化两自旋的叉积记作 $C_0$。导数矩阵的正则化为 $4\int_0^\infty e^{-u(A+\epsilon I)} C_0^z e^{-u(A+\epsilon I)}du$。按相邻总自旋 $j-1,j$，导数矩阵块范数至多 $Cb/j$，正则化的相对差为 $\epsilon b^2/(j^2+\epsilon b^2)$。固定方向的块源和靶各正交，按归一迹权 $O(j/b^2)$ 求和给 $L^{4/3}$ 差至多 $C\epsilon^{1/4}$，并给未正则化导数的一致 $L^{4/3}$ 界。因此第一站归一化自旋的 $L^{4/3}$ 差至多 $C|\lambda-\lambda'|/b$，第二站由切口矩形恒等式至多多一个常数因子。归一化自旋的算子范数有界，用 Duhamel 估计两正则化矩阵之差至多 $C\epsilon^{-2}|\lambda-\lambda'|/b$。取 $\epsilon=(|\lambda-\lambda'|/b)^{4/9}$ 得 (23)。
+
+用 $Z_{\xi,y}^{(N)}$ 表示相应的保迹变换，$Q_h=Q_{(b,\sqrt N(y+h))}$。矩形恒等式给出
+\[
+ D_h X_N=(Z_{\xi,y}^{(N)})^{-1}
+        \frac{T-I}{I-r_N T}\,
+        \frac{Q_h-Q_0}{\sqrt N\,|h|}.
+\]
+中间的变换是平移的绝对和至多二的线性组合。末项按快度积分 (23)，得
+\[
+ \|(D_h-D_{h'})X_N\|_{4/3}
+ \le C (|h|/\xi_N)^{1/9}.
+\]
+对 $t\ge0$，$e^{tD_h}$ 是 $V_h$ 非负整数幂的 Poisson 凸组合，所以在各迹 $L^r$ 上收缩。因两半群对易，Duhamel 公式给出差作用于 $X_N$ 的 $L^{4/3}$ 范数至多 $Ct(|h|/\xi_N)^{1/9}$，$L^4$ 范数至多 $2\|X_N\|_4$。两界相乘控制 $L^2$ 范数平方，再换回标量谱，
+\[
+ \mathbb E_{P_N}|e^{tD_h}-e^{tD_{h'}}|^2
+ \le Ct(|h|/\xi_N)^{1/9}.
+\]
+由 $|1-e^{-s}|^2\le s$（$s\ge0$）及 (22)，去掉两项的实部。令 $h'\to0$，实切向差商 $L_{h'}$ 在 $P_N$ 概率下趋于 $d_{\xi,y}^{(N)}$。对 $0\le t\le1/R$ 平均，利用 $1-\operatorname{sinc}x\asymp\min(1,x^2)$，对任意 $R>0$ 有
+\[
+ \boxed{\displaystyle
+ \mathbb E_{P_N}
+ \min\{1,|L_h-d_{\xi,y}^{(N)}|^2/R^2\}
+ \le\frac C R\left[(|h|/\xi_N)^{1/9}+
+                 |h|\log(e+\xi_N/|h|)\right].}
+ \tag{24}
+\]
+负步长时取两指数的共轭即可。取 $|h|=\xi_N R^{-9}$，由 (22) 和 (24) 得到 (21) 的微观导数尾界。对更小的步长用 (24) 与此尾界，对较大的步长用 (22)，即得全部 $L_h$ 尾界。
+
+在 (24) 对两个各自固定的步长比较差商，先消去微观导数，再由有限维收敛传到 $P$。因此 $L_h$ 于 $P$ 概率下为 Cauchy 族。由尾界和一致可积性，极限也在 $L^r(P)$ 成立，$r<2$。由 (22)，实部 $L^1(P)$ 趋零且 $L^2(P)$ 范数至多为对数的平方根，故实部也在 $L^r(P)$ 趋零。这给出所言的导数。用 (24) 和有界 Lipschitz 测试先换成固定差商，再取极限，即得导数的有限维联合收敛。其余局部化亦成立。对 $w(p_0)$ 直接由相对 $w_*$ 的有界性并截去零点和无穷远得到。对 $\mu_{A_N}$ 用其相对 $\rho_N$ 的有界性，先将 $p_0^{(N)}$ 限制在离零的紧集，余量由已经证明的 Cauchy 边缘收敛控制。对其他锚点同样先利用未加导数时的紧性和零点无原子，再在这个紧集内换权。
+
+另有路径正则性。对固定 $\xi$ 和 $1<r<2$，$y\mapsto Z_{\xi,y}$ 的导数在 $L^r(P)$ 连续，因为 (24) 和尾界给出对 $y$ 一致的差商逼近，固定步长的差商由 (15) 证明中的正标签增量界给出连续性。故在有界区间上可按 $L^r(P)$ 积分恢复 $Z_{\xi,y}$。用 Fubini 后有样本路径局部绝对连续的版本，路径导数局部属于 $L^r$。取可数个 $r\uparrow2$，这些版本可按有理数处的值及连续性一致选取。该结论限于固定正标签。
+
+## 比较不同时钟的充分条件
+
+记 $M_{N,b}=N^{3/2}\omega_b$，$\omega_b$ 用 [时钟比较](clock-comparison.md) 式 (1)。因为 $v_b/N\to V_\xi$，对每个固定 $\xi>0$，刚证明的联合收敛给出
+\[
+ M_{N,b_N(\xi)}=-\frac N{2v_{b_N(\xi)}}d_{\xi,0}^{(N)}
+ \quad\Longrightarrow\quad M_\xi=-\frac{d_{\xi,0}}{2V_\xi}.
+ \tag{25}
+\]
+下面的条件可取代 (18)，避免先论证 $p_y$ 可微。设某个 $\eta>0$ 使得
+\[
+ \left\|\min\{1,|M_{N,b}-M_{N,c}|\}\right\|_{L^2(P_N)}
+ \le C(b/\sqrt N)^\eta,\qquad 1\le b\le c\le2b,\quad b\le\sqrt N .
+ \tag{26}
+\]
+只需整数偏移标签。也可仅在每个 $|p_0^{(N)}|\le K$ 上以常数 $C_K$ 要求此式。
+
+**条件推论。** 若 (26) 成立，则 $M_\xi$ 在 $\xi\downarrow0$ 时于 $P$ 概率收敛至实变量 $\Omega$，且 $N^{3/2}\omega$ 的联合极限即为 $\Omega$。从而有 (19) 及其中单一对称概率律的结论。
+
+确实，截断差的 $L^2$ 范数满足三角不等式。从一依次倍增到 $b_N(\xi)$，最后一步允许不足一倍，几何级数给与 $M_{N,1}$ 比较的误差上极限至多 $C'\xi^\eta$。有 $K$ 截断时用 (10) 一致控制其外的概率。再对两个固定的正标签用 (25) 取极限，得到 $M_\xi$ 在所述概率下为 Cauchy 族，且可用固定正标签逼近微观时间做联合弱收敛。按 (13) 及差商定义，$d_{\xi,0}\circ\mathcal D_c=c\,d_{c\xi,0}$，于是 $M_\xi\circ\mathcal D_c=c^3 M_{c\xi}$。依概率极限在相互绝对连续的有限局部化下保持，故得到与 (18) 相同的膨胀律及 (19)。这里没有推出 (18) 本身。
+
+(26) 目前是充分条件。仅比较 $b\le N^\kappa$，$\kappa<1/2$ 固定，仍会留下从这个上界到固定正标签的区间。即使补全比较，判定 (19) 中的函数也仍需另证。
+
+[uniform]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/uniform-rapidity-discretization.md
 [classical]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/orientation-refactorization.md
 [secant]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/stationary-tangent-schatten-bound.md
