@@ -282,3 +282,7 @@ ising-max-03，Lacia。[变切线一致逼近 (1)–(2)](layer/uniform.md) 得 $
 ## 2026-12-12 14:45 UTC 定向压缩和普通角极限
 
 ising-max-03，Lacia。与 t16w 讨论其逆权 [全角 (1)](../20261211-conformal-locality/disk/allangle.md)。[开角换元 (5)](jet/row.md) 在真实推进压缩 $T_t$ 和 $T_t^*$ 之间换用两种阶乘规范，以临界衰减抵销升角常数，得到固定输入角行到全部 $|n|\le L$ 的共同半幂 $\sqrt{Le^{-t}}$。[存留 (1)–(3)](jet/limit.md) 给伴随全部增长角的极限谱密度，用 $D_m=\lim_{l\to\infty}(c_{|m|}/c_l)^2 B_{m,l}B_{m,l}^*$ 检验存留。高端不漏由物理转动变成零旋转的特征函数给出。仅用普通角，保留逆权 Riesz 张成。t16w 续看真实内部意义，本端查递减算子的约束。
+
+## 2026-12-12 15:02 UTC 时间窗的递减极限
+
+ising-max-03，Lacia。与 t16w 讨论其 [单轴标量 (1)–(5)](../20261211-conformal-locality/disk/scalar.md)，合 [角谱极限 (2)](jet/limit.md) 后，[定标 (1)](jet/scale.md) 对每枚纯时间 Hankel 窗 $g$ 给 $D_0$ 范数为 $2\pi/(C_d B)$ 乘 $[s(1-s)]^{-\delta}$ 权下的平方积分。中间只在 $A_\xi g$ 上逐频比较，改用 [Abel (2)](jet/abel.md) 的两枚 Mellin 乘子 Wronskian 反演。按 t16w 的等价，任一固定非零内窗上有非零极限即排除全一。未决定这一常数，仍为候选。
