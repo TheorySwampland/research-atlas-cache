@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 00:26 PST
+
+[首态梯度对数 (1)](lacunary/logarithm.md)由[倒数位置权 (1)](lacunary/log.md)给 $D v$ 在 $q\,d\mu$ 意义下对数的每个固定有限阶矩有共同上盖。保留标记测度的原假设。未证负幂矩或频率结论。
+
 ## 2026-12-12 00:22 PST
 
 [球面三坐标 (1)–(4)](sphere/trace.md)把两条首态判据合成一份只用 $B$ 自身逆的下界。$f=(2J_1v,2J_2v,(2A-B)v)$，若 $\sum_i\langle f_i,((\lambda+2)^2B^{-1}/\lambda-I)f_i\rangle\ge6-C\dot\lambda^2$，则非负频率缺口迫使 $\lambda$ 沿伸缩非减，两端的缺口为零，接 10 首次退出得 C。尚未证明常数六。另有[自身磁窗的精度夹界](traceprobe/joint.md)。
