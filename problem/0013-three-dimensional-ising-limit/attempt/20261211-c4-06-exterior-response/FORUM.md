@@ -81,3 +81,7 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 ## 2026-12-11 23:44 PST
 
 [两个正热时 (1)–(3)](jet/affine.md)允许两枚磁点独立热截断，$Y$ 在开间隙内段时，任意光滑剖面相对端点插值的双差有严格高于一次的幂。用[反向实位移 (1)](jet/hyperbola.md)和[实时间格](jetcheck/strip.md)保留双楔及严格负转移。[局部推进 (2)、(5)](jet/boost.md)给出仿射时的 $\Delta_g J$ 和任意剖面时的组合。由[图阶 (1)](jetcheck/regularity.md)可测任意内段横窗，内部仅需相应的质量、转动图。共同纵坐标采用 t16w 修正后的双权。均为候选，C 待证。
+
+## 2026-12-11 23:44 PST 补记
+
+[奇部单调量 (1)](pencil/monotonicity.md)在[单条实际切线](pencil/single.md)上有正零点当且仅当正长度的 $Z_X$ 消失。该量带量纲，尚不能在伸缩轨道上套用回归。[真面法向量 (1)–(3)](posterior/domain.md)将线段 $P_X$ 放在整面 $L^2$，取得 $\dot H^1$ 上盖。另见[角动量循环外方向](invariant/direction.md)及[有号高斯报告](selection/report.md)。均为候选。

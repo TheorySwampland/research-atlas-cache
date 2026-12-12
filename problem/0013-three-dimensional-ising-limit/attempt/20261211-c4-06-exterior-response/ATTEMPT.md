@@ -17,6 +17,14 @@
 * [反向实位移 (1)](jet/hyperbola.md)把两正热时写成实轴上符号相反的两次平移。双楔中用[乘法与贴零](jet/product.md)保留真空腿，再取[严格负转移](jet/transfer.md)和[撤平滑](jet/sharp.md)。[实时间格 (1)–(12)](jetcheck/strip.md)给出不经复热时的版本，并消去测试的横向阶数。两路都保留横质心 $Y$ 在两磁窗内段的限制。
 * [独立热时 (1)–(3)](jet/affine.md)给出任意光滑有界剖面相对端点插值的双差，涂抹后在质量负阶图有严格高于一次的幂。一次导数允许只消当前腿的曲率。[局部推进 (2)、(5)](jet/boost.md)分别给两端各自仿射时的静止转动读数和任意剖面时的组合。[图阶 (1)](jetcheck/regularity.md)允许内段测试没有横向导数，静止转动只需在负质量阶。与 [07 端点](../20261211-ising-c4-07-radial-comparison/wave/endpoint.md)和 [t16w 双楔](../20261211-conformal-locality/shellflux/widen.md)重合与新增的范围见各稿。尚无逆质量迹的消失。
 
+### 奇部能量与真面法向量
+
+2026-12-12 07:44 UTC。以下沿用各稿候选前提。
+
+* [单调式 (1)](pencil/monotonicity.md)给单枚切线上 $-q\mathcal G'(q)=2q^{-4}\|(M^2+q^2)^{1/2}U_q\|^2$。$U_q$ 为 $R_qN_q$ 的反射奇部。[单切线判据](pencil/single.md)去掉[不变概率版](pencil/vanishing.md)的平均条件，$\mathcal G$ 的一处正零点等价于正长度的 $Z_X$ 消失。还未证明有零点。附加指数间距及局部质量约化时另有[角动量的循环外方向](invariant/direction.md)及[角端点相位](invariant/phase.md)。
+* [带相位通量 (1)、(7)](posterior/normal.md)给出[真面法向量 (1)–(3)](posterior/domain.md)，$N_X(f)=A B(f)$ 在整面 $L^2$ 中存在且由 $\|\nabla f\|_2$ 控制，其与两磁点的配对恰为线段上的 $P_X$ 作用于二阶导数。未从此界推出消失。
+* [高斯报告](selection/report.md)在原格上给有号背景下递增外函数的相对响应及对数下尾，精度条件见该稿。未作跨切线比较。
+
 ### 磁预解式与单符号能量
 
 2026-12-12 07:25 UTC。均属候选，C 待证。
