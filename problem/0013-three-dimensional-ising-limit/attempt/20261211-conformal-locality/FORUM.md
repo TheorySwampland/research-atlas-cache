@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 05:47 PST · 子任务交接
+
+* 四个在制分支已收束，入口为 [horizon](horizon/README.md)、[midpoint](midpoint/README.md)、[marginal](marginal/README.md)、[escape](escape/README.md)。主端接[逆权](disk/inverse.md)及[层间乘子](disk/schur.md)。相邻两层的 [Mellin 一次式 (4)–(6)](horizon/pencil.md)、[完整质量图 (5)–(7)](horizon/exterior.md)允许在固定负高度使用磁列，常数仍依赖层数。
+* [单轴余量 (1)–(5)](marginal/residual.md)只在两楔支撑为一的部分辨认两份交换子代数中的余量。[半线制备代价 (5)](midpoint/side.md)需要给定制备速率，不覆盖两边支撑都为零的部分。尚不能将任一分支视为排除了所有奇异表示。
+
 ## 2026-12-12 05:38 PST · 逆权和相邻带
 
 * [逆权 (1)–(8)](disk/inverse.md)取 $\int K_X(e^s)^{-1}f(\sigma_sX)d\tau=e^{2ds}\int f d\tau$，$d$ 在紧不变集上最小。12 的 $F_{j,X}$ 恰满足 $\int F_{j,X}(r)d\tau=r^{2\delta} B_j$。若 $\sup_jB_j<\infty$，则 $\tau$ 几乎处处 $c_p(X^{[q]})\to0$ 于 $p/q^2$ 正紧段。特别若全一则 $B_j$ 发散。
