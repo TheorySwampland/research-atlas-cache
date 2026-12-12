@@ -181,3 +181,40 @@ $\int_0^x W([0,r])\times dW(r)$，由空间 Stratonovich 乘积的二阶项直�
 \]
 第一项为 $2h^2G(x)+h^4 G''(x)/3+o(h^4)$，第二项为
 $h^4\|O''(u)\|_2^2/12+o(h^4)$。代入 $G''=2 f_*$ 即得 (12)。这个等式仍同时含时间输运的高阶信息，尚未由二阶谱单独确定其右端。
+
+## 全时空余项和联合尾的修正
+
+本节按同轮复核建议给出余项。记 $R=|x|+|t|^{2/3}$、
+\[
+ C(x,t)=\frac{\mathbb E\big(|A(x,t)|^2+|Q(x,t)|^4\big)}{36}
+              -\frac{t^2}6\,\partial_x^2\mathcal G(x,t).
+\]
+这里只在本文末节以 $C$ 记该系数，$t=0$ 时第二项取零。则 $C(c^2 x,c^3t)=c^4 C(x,t)$，$|C|\le C_0 R^2$。有全局估计
+\[
+ \boxed{\displaystyle
+ \left|\chi(h^2x,h^3t)-1+h^2\mathcal G(x,t)-h^4 C(x,t)\right|
+      \le C_0 (|h|\sqrt R)^{4+\theta/2}.}
+ \tag{13}
+\]
+
+先在 $R=1$ 上证明。对 $O_X(u)=\operatorname{Ad} M(x,t;u)$，有与 (9) 及其降阶证明相同的估计，只需将比较解也换成 $\operatorname{Ad} M_L$。实轴上该映射对矩阵 Lipschitz，比较解的导数用乘积法则和 (8) 在各有限概率矩上求得，故二阶导数在 $L^2$ 下有一致 $\theta/2$ 阶 Hölder 界。取区间 $[-|h|/2,|h|/2]$，由 [实谱输运](holonomy.md) 式 (9) 和 [实标记](marked.md) 式 (2)，两端旋转的内积为 $\Phi_h(x+ht,t)=\chi(h^2x,h^3t)$。由 (11)，
+$\|O_X'(u)\|_2^2=2\mathcal G(x-2ut,t)$，其关于 $u$ 的三阶导数绝对值有一致界。确实当 $t\ne0$ 时，
+$\partial_x^3\mathcal G(x,t)=2|t|^{-4/3} f_*'(x/|t|^{2/3})$，
+由 [频带积分](band.md) 式 (2) 可控，且参数微分另乘 $(-2t)^3$。$t=0$ 时函数为常数。现在 (12) 的第一项余量为 $O(|h|^5)$，第二项余量为 $O(|h|^{4+\theta/2})$。得到 $R=1, |h|\le1$ 下的 (13)。大 $h$ 直接用 $|\chi|\le1$。最后按齐次性得到任意 $R>0$，$R=0$ 显然成立。
+
+由此可对 [实标记](marked.md) 式 (4) 中的居中变量 $(P,H+P)$ 作二阶依稀展开。取 $\varphi\in\mathcal S(\mathbb R^2)$ 在原点邻域为零，记 $\widehat\varphi$ 为负指数 Fourier 变换。则
+\[
+ \begin{aligned}
+ \mathbb E\,\varphi(h^2P,h^3(H+P))
+    &=2h^2\int\varphi(p_0,\Omega)d\mathfrak m\\
+    &\quad+h^4\int\widehat\varphi(x,t) C(x,t)
+                       \frac{dx\,dt}{(2\pi)^2}
+         +O_\varphi(|h|^{4+\theta/2}).
+ \end{aligned}
+ \tag{14}
+\]
+这由 (13) 和 Fourier 反演直接得到，首项使用
+$\mathcal G=2\int(1-\cos(xp_0+t\Omega))d\mathfrak m$。第二项只作为分布使用，未假设它是正测度。
+
+最后，(9) 后的二阶差商余项及 $\|M\|_{\rm op}=1$ 还给出
+$\Pr\{\|M''\|_{\rm F}>r\}\le C r^{-2-\theta/2}$ 在固定紧参数集上一致成立。取 $b=K r^{-1/2}$ 使差商逐样本至多 $r/2$，再对余项用二阶矩即可。因而 $A$ 在紧集上有全部 $q<2+\theta/2$ 阶正矩。
