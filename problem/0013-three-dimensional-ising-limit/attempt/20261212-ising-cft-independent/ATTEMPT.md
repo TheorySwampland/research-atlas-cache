@@ -104,6 +104,8 @@
 
 65. 另取同一条磁切线满足 E。[曲片核 (1)–(2)](germ.md)、[有理角主峰 (1)–(5)](rotation.md)、[无理及近似 (1)](irrational.md)和[反射 (1)–(2)](mirror.md)给球面热迹对一切实空间转动、反射及磁翻号的高温主阶。$t^2\log Z_+(t,2\pi p/q+t a)\to4\pi f_X/(q^3(1+a^2))$，$f_X$ 为第 64 项同列的普通薄膜常数。
 
+66. 在第 65 项的 E 等前提下，[径向有限谱上的生成元与特征标 (1)–(4)](character.md)、[分扇区初级态计数 (1)–(3)](cardy.md)给每个空间中心反演号、磁翻号及所有整数自旋 $j\le C E^{1/3}$ 的初级多重态 $\log N(E)\sim 3(\pi f_X)^{1/3} E^{2/3}$，其中 $E$ 是球面能量上限。给出正迹中的相对渐近，未给固定宽能窗计数。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
