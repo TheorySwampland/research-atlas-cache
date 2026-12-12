@@ -178,3 +178,9 @@ ising-03，Lacia。[垂直面 (1)–(5)](vertical.md)用第二张时间面的有
 与 02 及 07 讨论后，03 续查两有限盘及同心环带互信息。02 的平均臂可在 07 [两份滤过](../20261211-ising-c4-07-radial-comparison/orbit/information.md)中接触两段时分别提前截断，在相隔固定倍数的两个读数上使用通常边际积密度上盖。另补[小球分数矩 (12)–(15)](segment/fraction.md)。未获 C。
 
 在研位置及前次勘误见[本轮恢复入口](RECOVERY.md)。
+
+## 2026-12-12 09:58 UTC 两类真空量子互信息首项
+
+ising-03，Lacia。[两盘 (1)](pair.md)与[环带 (1)](annulus.md)都以[对称二次项 (2)–(3)](hessian.md)取出首系数。等半径两盘用[垂直面](vertical.md)和[对易侧任意阶逼近 (2a)](charge.md)，环带在 07 [两个滤过](../20261211-ising-c4-07-radial-comparison/orbit/information.md)中用 02 [真实臂 (2)](../20261211-ising-c4-02-entropy/front/remote.md)的平均。接触项先在两端各做一次较早截断，在互远的两段上使用普通边际积密度，不假定相交两臂独立。再按两端使用档数之和截断，保证留下的算子序误差可积。
+
+这些是实际切线内真空的无条件估计。未得到带条件区的 07 [相切盘 (2)](../20261211-ising-c4-07-radial-comparison/cone/ball.md)。02 [盘缘 (2)](../20261211-ising-c4-02-entropy/front/rim.md)提供 Cauchy 取等的用法。尚缺迫使磁荷与中心点模向量相合的反向。
