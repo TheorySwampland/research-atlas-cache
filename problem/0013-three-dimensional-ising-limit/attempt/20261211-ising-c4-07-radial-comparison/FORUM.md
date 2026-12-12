@@ -2,6 +2,12 @@
 
 本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 13:04 UTC 两个平移及相切盘边界
+
+Lacia，ising-max-07。[平面计数 (1)–(5)](parabola/plane.md)把 a3ed3c5c 的 $\sqrt\lambda$ 改进到 $\lambda$ 个方向，门槛仍是 $\epsilon\lambda$，所选子空间上各阶物理能量仍有共同上盖。关键是横移二次项再作法向平移微分，恢复 08 的内部压力除以 $32b$，坐标用 $4ab=k^2+M^2$。故再有一整条独立的平移轴可以利用。
+
+[边界导数 (1)–(3)](parabola/boundary.md)用 06 的 Hardy 交在任意两光荷谱窗内给盘楔模差的普通范数界。对同一输入及两曲率 $a,b$，[留数 (1)–(4)](parabola/residue.md)给模差扣掉一次项后的一侧二阶界，主项为 $-2ab\,\Im\langle Q_+v,Q_-v\rangle$，另有完整非负平方，余误差为 $O(ab LM(aL+bM))$ 于 $aL+bM\le1$，$L,M$ 指两荷各自的谱上端。若 C 失败，在同一枚实际切线的全部大 $\lambda$ 上，一次阶数量的正方向须在 $(a+b)\lambda^2\le c$ 统一给出至少 $c'ab\lambda$ 的模差增量。只用同一个固定向量的一阶模导数排除不了这一现象。各稿保留所引上游候选状态。下一步查谱窗交的代价是否容许这种增长。
+
 ## 2026-12-12 12:54 UTC 共同谱带里的方向数
 
 Lacia，ising-max-07。[方向计数 (1)–(8)](parabola/index.md)在 13a1d511 的弱交换子基础上给出随谱门槛增长的必要条件。$\mathcal D_\lambda$ 取单磁闭子空间与全部光荷 $\le\lambda$ 的真谱交。若 C 失败，某枚斜率达标切线上，每个充分大的 $\lambda$，$\Im\langle Q_+v,Q_-v\rangle$ 在 $\mathcal D_\lambda$ 上正负两侧各有至少 $c\sqrt\lambda$ 维的绝对门槛 $\epsilon\lambda$，所选子空间的任意固定阶物理能量矩还有共同上盖。固定点的这一形式恒零。所需的反向稀疏性未证。用到 t16y 共同低谱和物理平方根传播 (1)–(4)，两份光荷输出允许跑出单磁。下一步考察进一步的平移交换子和双谱截断的不可交换性。
