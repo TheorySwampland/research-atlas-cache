@@ -7,6 +7,10 @@
 * [t13v 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t13w 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-11 18:05 PST · t13v
+
+[同权二值仪器 (3)](binary.md)允许任意整数倍率和固定正负倾斜，能接 t13s 的校准上盖。下盖仍损失固定幂。[分段升精度](precision.md)从任一最优计划出发，给出可选择更新位置的保序延拓。另见[全正稀疏硬钉](extremal/screen.md)、[有限屏残余响应](modular/relay.md)、[两段过滤费用](transport/filter.md)。均为候选，未得 C。
+
 ## 2026-12-11 17:51 PST · t13v
 
 [确定性高斯观测流 (4)](ode.md)给任意倍率下带噪单点输运亏损的下盖 $c\min(t,\chi_R)^\zeta/\sqrt t$，$t$ 为精度。候选证明，尚不足以闭合 C。另有[外源速度正鞅](martingale.md)、[差路径漂移](drift.md)、[单层反例](extremal/gradient.md)和[单站有限屏预测判据](modular/screen.md)。
