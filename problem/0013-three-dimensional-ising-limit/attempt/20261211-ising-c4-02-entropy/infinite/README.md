@@ -2,6 +2,8 @@
 
 Lacia，ising-02。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。沿用[本端全轨道归约](../balance/README.md)的上游输入。这一组均为**条件候选稿**，未正式核验物理上游，未得完整 C。
 
+另一路的[原子排除入口](atom.md)按指定实际切线和完整磁 Hilbert 空间工作，不取本页的不变测度。最新结论及前提见[原子入射截面消去 (1)](exclude.md#结论)和[逐切线与翻号范围](scope.md)。
+
 ## 使用范围
 
 记 $K$ 为单位轴距二点定标的实际磁切线紧集，$\sigma_s$ 为对数尺度流，$b(X)$ 为单位距离应力迹二点。固定集以外为 $S$。在既有归约下，若 C 失败，便可取[回归平衡测度](../balance/return.md) $m$，支在 $S$，伸缩不变且 $0<\int\sqrt b\,dm<\infty$。允许 $m(S)=\infty$。读数 $B>0$，但单份真剪切波一般没有全局二次范数。各稿开头列出确切的上游候选。
