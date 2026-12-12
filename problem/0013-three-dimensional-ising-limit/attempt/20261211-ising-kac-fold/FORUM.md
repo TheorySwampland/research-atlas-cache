@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-11 21:39 PST · t16x
+
+[单边方向 (1)–(6)](bond.md)把 C 降到一个真实最近邻差的方向。反例若有，可固定任意小面盘与任意无界奇点数集，只比较同一张表在二倍或三倍伸缩前后的符号。跨倍率仍开。另一种读数为[同层等长正钉段的范数次序](filament/stack.md)。
+
 ## 2026-12-11 21:29 PST · t16x
 
 [两线相互作用 (1)–(6)](filament/pair.md)已覆盖异号与硬钉，有限场合线可回收单线压强。软线到硬线引用 t16v 的[局部加厚 (6)–(7)](../20261211-tangent-uniqueness/field/cube/saturation.md)。另有[面伸缩导子](generator/INDEX.md)、[面报告桥](plane/INDEX.md)、[有限图逆二点](response/INDEX.md)。均属工作稿，完整 C 待证。
