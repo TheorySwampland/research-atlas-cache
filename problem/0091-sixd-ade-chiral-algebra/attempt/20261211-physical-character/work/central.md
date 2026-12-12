@@ -6,7 +6,7 @@
 
 取闭 Ricci 平坦 Calabi–Yau 三维复流形 $Y$，Euler 数非零。例如光滑五次三维簇满足 $c(TY)=(1+H)^5/(1+5H)$，故 $\int c_3=-40\int H^3=-200$，由 Calabi–Yau 定理可取 Ricci 平坦度量。按需要整体放大。取零 R 连接及零辅助场；[Córdova–Jafferis (2.2)](https://arxiv.org/html/1305.2886#S2.SS1) 的平行旋量解具有零特殊超荷参数。
 
-[Bastianelli–Frolov–Tseytlin PDF (2.29) 及附录 A](https://arxiv.org/pdf/hep-th/0001041#page=12) 给出自由张量系数和曲率恒等式。平直 $(2,0)$ 超流三点 Ward 使三个 B 型系数同比例，见 [Córdova–Dumitrescu–Intriligator `1、`3](https://arxiv.org/html/1912.13475#S3)。这只用系数比例，不用该文 `4 对一般 $(1,0)$ 异常多重态线性的假设。在上述 PDF 的曲率约定中，略去全散度，
+[Bastianelli–Frolov–Tseytlin PDF (2.29) 及附录 A](https://arxiv.org/pdf/hep-th/0001041#page=12) 给出自由张量系数和曲率恒等式。平直 $(2,0)$ 超流三点 Ward 使三个 B 型系数同比例，见 [Córdova–Dumitrescu–Intriligator §1、§3](https://arxiv.org/html/1912.13475#S3)。这只用系数比例，不用该文 §4 对一般 $(1,0)$ 异常多重态线性的假设。在上述 PDF 的曲率约定中，略去全散度，
 $$
 (4\pi)^3 7!\,\langle T^\mu{}_\mu\rangle
 =-\tfrac{245}{8}a E_6+c(-1680 I_1-420 I_2+140 I_3).
@@ -36,7 +36,7 @@ $$
 
 ## 局域 Ward 论证
 
-导数权重取 $\partial,H$ 为一，曲率二，标量零，费米子 $1/2$。把局域泛函记为 $\Gamma_2,\Gamma_4,\Gamma_6,\ldots$，变换相对修正记为 $\delta_2,\delta_4,\ldots$。纯引力源下不存在相关奇数级的混入。具体地，对无费米子的项，张量指标数的奇偶等于导数级，成标量要求偶数；同手征两个费米子用奇阶 Clifford 乘积，计入两个半阶后仍须偶数。高次费米项在这个一阶探针上不起作用。此处用通常的局域有效作用 Noether 展开，平直版本及其允许的壳上闭合见 [Córdova–Dumitrescu–Yin `2 (2.16)–(2.17)](https://arxiv.org/html/1505.03850#S2)。刚性 Ward 在此背景上允许纯源异常，它对单个动力学 $\zeta$ 的系数为零。
+导数权重取 $\partial,H$ 为一，曲率二，标量零，费米子 $1/2$。把局域泛函记为 $\Gamma_2,\Gamma_4,\Gamma_6,\ldots$，变换相对修正记为 $\delta_2,\delta_4,\ldots$。纯引力源下不存在相关奇数级的混入。具体地，对无费米子的项，张量指标数的奇偶等于导数级，成标量要求偶数；同手征两个费米子用奇阶 Clifford 乘积，计入两个半阶后仍须偶数。高次费米项在这个一阶探针上不起作用。此处用通常的局域有效作用 Noether 展开，平直版本及其允许的壳上闭合见 [Córdova–Dumitrescu–Yin §2 (2.16)–(2.17)](https://arxiv.org/html/1505.03850#S2)。刚性 Ward 在此背景上允许纯源异常，它对单个动力学 $\zeta$ 的系数为零。
 
 1. 测试构型连同一阶费米子满足自由方程。故任何 $\delta_j\Gamma_2$ 在此为零。四阶恒等式给 $\delta_0\Gamma_4=0$。唯一可能的无场导数四阶势为 $f(\phi)\,\mathrm{Riem}^2$，其余纯曲率平方含 Ricci 张量或为散度。由测试位移和 $\int_Y\mathrm{Riem}^2>0$ 得 $\partial f=0$。即便留有纯背景系数，也与张量支位移无关。
 2. 六阶可能的交叉项为 $\delta_2\Gamma_4$。可从场的变分或方程逐项看它消失。在常标量、零 $H$、平行费米子上，$\delta_2\phi$ 的线性费米项中一个 Riemann 张量的 Clifford 缩并只剩迹与全反对称部分，均为零。$\delta_2\psi$ 的纯玻色项须从 $\nabla\mathrm{Riem}$ 给出奇 Clifford 收缩；迹、散度及全反对称项由 Ricci 平坦性和 Bianchi 恒等式消失。$\delta_2 B$ 即使保留，也无对应源。三形式可能的线性源来自 $\nabla\mathrm{Riem}$，同样为零，$B\wedge p_1(T)$ 已排除。等价地，平行旋量双线性只给出 $1,J,*J,\mathrm{vol}$ 等平行形式，$\mathrm{Riem}$ 对 Kähler 形式的曲率收缩为 Ricci 形式。四阶费米方程的一阶项为三次导数、$\mathrm{Riem}\nabla\psi$ 或 $\nabla\mathrm{Riem}$ 的奇 Clifford 缩并，均为零。因而自对偶场改写或加自由方程项在这里不提供遗漏的抵消。
@@ -46,7 +46,7 @@ $$
 $$
 \Delta c=\tfrac74\,\Delta a.
 $$
-由 [Córdova–Dumitrescu–Yin (4.16)](https://arxiv.org/html/1505.03850#S4) 的 $\Delta a=16h^\vee d/7$ 得 $c=l+4h^\vee d$。[BRvR `3](https://arxiv.org/html/1404.1079v2#S3) 的平直应力张量归一化于是给同一平面中心荷。
+由 [Córdova–Dumitrescu–Yin (4.16)](https://arxiv.org/html/1505.03850#S4) 的 $\Delta a=16h^\vee d/7$ 得 $c=l+4h^\vee d$。[BRvR §3](https://arxiv.org/html/1404.1079v2#S3) 的平直应力张量归一化于是给同一平面中心荷。
 
 ## 条件
 

@@ -4,8 +4,8 @@
 
 ## 文献实际使用的输入
 
-* [Witten `5.1.5、`5.2.4 (5.21)–(5.23)](https://arxiv.org/html/1101.3216#S5.SS2.SSS4) 将单帽与 D4 终止在单 D6 上联系，得平直主 Nahm 极点。半 BPS 方程本身容许别的嵌入。A 型有直接的膜图像。[Gaiotto–Witten](https://arxiv.org/pdf/0807.3720#page=151) 的正交群对偶边界说明了 $D_n$ 的 $(2n-1,1)$。一般群 Neumann 对偶的讨论见 [0804.2902 `3.8](https://arxiv.org/pdf/0804.2902#page=67)。
-* [Chacaltana–Distler–Tachikawa `1、`3](https://arxiv.org/html/1203.2930#S3) 在未扭 ADE 字典中明确把主极点与无穿孔等同。`1 的讨论涉及对纯极点边界的限定和逆向提升的假设。这里不引用其借助 W 代数的计算。[Assel–Schäfer-Nameki–Wong `3.2–`3.4](https://arxiv.org/pdf/1604.03606#page=21) 给出 A 型两帽、变半径 Nahm 方程、坐标变换及细圆柱极限；其主嵌入选择援引了先前物理字典。故[变半径方程](layer.md)本身有先例。
+* [Witten §5.1.5、§5.2.4 (5.21)–(5.23)](https://arxiv.org/html/1101.3216#S5.SS2.SSS4) 将单帽与 D4 终止在单 D6 上联系，得平直主 Nahm 极点。半 BPS 方程本身容许别的嵌入。A 型有直接的膜图像。[Gaiotto–Witten](https://arxiv.org/pdf/0807.3720#page=151) 的正交群对偶边界说明了 $D_n$ 的 $(2n-1,1)$。一般群 Neumann 对偶的讨论见 [0804.2902 §3.8](https://arxiv.org/pdf/0804.2902#page=67)。
+* [Chacaltana–Distler–Tachikawa §1、§3](https://arxiv.org/html/1203.2930#S3) 在未扭 ADE 字典中明确把主极点与无穿孔等同。§1 的讨论涉及对纯极点边界的限定和逆向提升的假设。这里不引用其借助 W 代数的计算。[Assel–Schäfer-Nameki–Wong §3.2–§3.4](https://arxiv.org/pdf/1604.03606#page=21) 给出 A 型两帽、变半径 Nahm 方程、坐标变换及细圆柱极限；其主嵌入选择援引了先前物理字典。故[变半径方程](layer.md)本身有先例。
 * 这些来源直接支持常用的无缺陷边界处方。仅由“无连续风味”推断主嵌入不成立，非主 distinguished 轨道也可能没有连续中心化子。以下给出更强的约束。
 
 ## 端点模型的范围
@@ -82,7 +82,7 @@ $$
 A_{\rm sc}=48(a-c),\qquad B_{\rm sc}=4a-2c,\qquad
 \mathcal C_{\rm sc}=c .
 $$
-见 [Shapere–Tachikawa (2.12)](https://arxiv.org/pdf/0804.1957#page=6)。若 $r_4$ 混入保超荷的普通风味，$\operatorname{Tr}F_{\rm flavor}=\operatorname{Tr}F_{\rm flavor} I_{\rm sc}^2=0$，参见 [Kuzenko–Theisen `3.3 (3.34)](https://arxiv.org/pdf/hep-th/9907107#page=18) 的两个超流多重态与一个风味流多重态的消失。任何非平凡幺正局域 SCFT 有 $c>0$，因为应力张量两点函数非退化。在上述端点模型下异常匹配变成
+见 [Shapere–Tachikawa (2.12)](https://arxiv.org/pdf/0804.1957#page=6)。若 $r_4$ 混入保超荷的普通风味，$\operatorname{Tr}F_{\rm flavor}=\operatorname{Tr}F_{\rm flavor} I_{\rm sc}^2=0$，参见 [Kuzenko–Theisen §3.3 (3.34)](https://arxiv.org/pdf/hep-th/9907107#page=18) 的两个超流多重态与一个风味流多重态的消失。任何非平凡幺正局域 SCFT 有 $c>0$，因为应力张量两点函数非退化。在上述端点模型下异常匹配变成
 $$
 0=(\mathcal C_\rho-\mathcal C_*)+\tfrac16\dim H+\sum_b c_b,
 \tag{2}
@@ -115,4 +115,4 @@ I_8(e)=I_8(0)+e I_{6,*}
 $$
 四次与三次均消失。对闭二球的等变积分是 $(I_8(f)-I_8(-f))/f=2I_{6,*}$，故 $\operatorname{Tr}r_4 F^2=0$。此处仅做闭合背景的特征类积分，未使用场论指标的因子分解。
 
-中段轻伴随场不带 $F$，且 $\operatorname{Spin}(5)_R$ 没有一次不变式可给 $r_4F^2$ 的体接触项。额外四维 $\mathcal N=2$ SCFT 中若 $F$ 是未破的普通风味对称，$k_F=-2\operatorname{Tr}r_{\rm sc}F^2$ 由反射正性严格为正，见 [Shapere–Tachikawa (2.15)](https://arxiv.org/pdf/0804.1957#page=7)。混入 $r_4$ 的其它风味不影响此式，因为对称三风味异常为零，见 [Kuzenko–Theisen `3.3.2](https://arxiv.org/pdf/hep-th/9907107#page=18)。两端方向相反不改变平方项符号。因此在通常的连续异常匹配中，任一这种独立因子都须为 $F$ 中性。该计算不能排除中性扇区；也没有把单帽奇次 $f$ 项从双帽积分中倒推出来。
+中段轻伴随场不带 $F$，且 $\operatorname{Spin}(5)_R$ 没有一次不变式可给 $r_4F^2$ 的体接触项。额外四维 $\mathcal N=2$ SCFT 中若 $F$ 是未破的普通风味对称，$k_F=-2\operatorname{Tr}r_{\rm sc}F^2$ 由反射正性严格为正，见 [Shapere–Tachikawa (2.15)](https://arxiv.org/pdf/0804.1957#page=7)。混入 $r_4$ 的其它风味不影响此式，因为对称三风味异常为零，见 [Kuzenko–Theisen §3.3.2](https://arxiv.org/pdf/hep-th/9907107#page=18)。两端方向相反不改变平方项符号。因此在通常的连续异常匹配中，任一这种独立因子都须为 $F$ 中性。该计算不能排除中性扇区；也没有把单帽奇次 $f$ 项从双帽积分中倒推出来。

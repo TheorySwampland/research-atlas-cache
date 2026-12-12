@@ -4,7 +4,7 @@
 
 ## 作用量与真空
 
-外区经 Weyl 变换为半径一的 global $\mathrm{AdS}_5$ 乘半径 $1/k$ 的圆。用共转标架，平坦 $r$ 连接为 $d\theta_3/k$，使半数 Poincaré 旋量及其特殊共形伙伴是零圆模。它们在 AdS 上形成 $\mathfrak{su}(2,2|2)$。五维耦合 $g_5^2$ 正比于 $1/k$。六维源约化及非阿贝尔完备见 [Córdova–Jafferis `3](https://arxiv.org/html/1305.2886#S3)，AdS 作用与 Killing 旋量见 [Bonetti–Rastelli (36)–(44)](https://arxiv.org/html/1612.06514#S3.SS2)。后一文用欧氏非紧 R 记法，这里把其负号的内部标量旋回实紧三重态，内积取紧实形上的正内积。三重态记 $X_a$，两实带荷标量记 $Z$。可通过 $X\mapsto-X$ 约定定向。设
+外区经 Weyl 变换为半径一的 global $\mathrm{AdS}_5$ 乘半径 $1/k$ 的圆。用共转标架，平坦 $r$ 连接为 $d\theta_3/k$，使半数 Poincaré 旋量及其特殊共形伙伴是零圆模。它们在 AdS 上形成 $\mathfrak{su}(2,2|2)$。五维耦合 $g_5^2$ 正比于 $1/k$。六维源约化及非阿贝尔完备见 [Córdova–Jafferis §3](https://arxiv.org/html/1305.2886#S3)，AdS 作用与 Killing 旋量见 [Bonetti–Rastelli (36)–(44)](https://arxiv.org/html/1612.06514#S3.SS2)。后一文用欧氏非紧 R 记法，这里把其负号的内部标量旋回实紧三重态，内积取紧实形上的正内积。三重态记 $X_a$，两实带荷标量记 $Z$。可通过 $X\mapsto-X$ 约定定向。设
 $$
 B_a(X)=\tfrac12\varepsilon_{abc}[X_b,X_c],\quad
 W(X)=\tfrac13\langle B(X),X\rangle-\|X\|^2,\qquad W_X=B-2X.
@@ -14,7 +14,7 @@ $$
 V(X)=\|B\|^2-\tfrac43\langle B,X\rangle-4\|X\|^2
 =\|W_X\|^2+8W .
 $$
-其余标量有 $-3\|Z\|^2$ 和正的交换子平方。令 $[t_a,t_b]=\varepsilon_{abc}t_c$ 为主嵌入，则 $X_*=2t$ 满足 $W_X=0$，$Z_*=0$，联络平坦。这个系数也可将常数三重态代入 Bonetti–Rastelli (42),(44) 核对。这里与 [Bullimore–Mouland `4.2–`4.5](https://arxiv.org/html/2612.04212v1#S4) 直接沿用平直端极点常数的做法有一处需分清。平直半空间的 $t/y$ 和 AdS 作用量中的 $2t$ 涉及变半径的约化，不能在同一场归一化下直接等同。
+其余标量有 $-3\|Z\|^2$ 和正的交换子平方。令 $[t_a,t_b]=\varepsilon_{abc}t_c$ 为主嵌入，则 $X_*=2t$ 满足 $W_X=0$，$Z_*=0$，联络平坦。这个系数也可将常数三重态代入 Bonetti–Rastelli (42),(44) 核对。这里与 [Bullimore–Mouland §4.2–§4.5](https://arxiv.org/html/2612.04212v1#S4) 直接沿用平直端极点常数的做法有一处需分清。平直半空间的 $t/y$ 和 AdS 作用量中的 $2t$ 涉及变半径的约化，不能在同一场归一化下直接等同。
 
 ## 非线性静态能量的控制
 
