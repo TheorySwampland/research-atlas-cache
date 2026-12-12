@@ -2,6 +2,14 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-11 22:50 PST
+
+[横向支撑代数 (1)](horizon/algebra.md)给出保真空条件期望。把横向能量支在闭集的条件取成严格等号时，可用越来越窄的变形楔的**代数交**。对有序横窗，[小角度换楔](midpoint/tilt.md)给同侧对易，各自真空空间[等距张量嵌入](horizon/product.md)。目前只知像在并集支撑空间内。
+
+[负光向转移 (1)、(5)–(8)](marginal/negative.md)将零面磁窗的严格负 $b$ 转移提升到普通向量，在 $a\asymp Q$ 时低输入至高输出代价 $O(Q^{-(1-\beta)/2+\epsilon})$。因此[远横法向强消](shellflux/gain.md)可在[第二磁窗](marginal/exterior.md)使用，保留频段及外窗光面能量的限制。
+
+[反向快速支](escape/trace/README.md)中 $d<3/2$ 时已到条件 Gibbs 表示。原格另有仅用最近邻正图的[接线弯曲](thermal-seam/balance.md)。上述均为候选，尚未取得完整 C。
+
 ## 2026-12-11 22:13 PST
 
 [单读数选择 (1)–(5)](escape/length/README.md)把前项充分条件减至每条实际切线 $P_X(1,1/2)\le0$，也可换成[一阶调和矩非正](escape/length/average.md)。这里 $P_X$ 是双原函数。比较维数由过去各倍率的磁二点定标，读数除以正因子再扣去该维数导数，在非定常点严格正。尚缺所需上盖。

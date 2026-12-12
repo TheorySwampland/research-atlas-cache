@@ -15,6 +15,9 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [横向支撑代数](horizon/algebra.md)、[真空积](horizon/product.md)、[有序窗](midpoint/tilt.md) | 光面能量支在闭集的投影精确来自一份保真空条件期望。沿横轴有序的窗给相互对易的代数和真空张量嵌入。未证明张量像全满或近似支撑的定量版本 |
+| [负光向转移](marginal/negative.md)、[外磁窗](marginal/exterior.md) | 在 $b$ 负转移离零时，磁窗将有界 $b$ 上的 $E^{1/2}$ 输入送入 $E^s,\ s<(1-\beta)/2$。用 07 的探测器估计。另见[法向两侧](shellflux/normal.md)、[伴随](shellflux/adjoint.md)、[实外窗](shellflux/outside.md) |
+| [短距端的局部作用](escape/trace/README.md) | 短距有协变极限且点迹首项能量 $d<2$ 时给真面局部等价，$d<3/2$ 时进一步给体场局部等价和有限个本征场生成的条件指数密度。首项限制仍缺 |
 | [单个读数](escape/length/README.md) | 每条切线的线段双原函数只要在单位中点非正，或[一阶调和矩](escape/length/average.md)非正，即得完整 C。两种符号均待证 |
 | [二点分布邻域](midpoint/tube.md) | 若有线段内段缺陷，正长度上的接触波在各个二点剖面区间的 $\epsilon$ 邻域谱质量至少为 $c\epsilon^{4\beta-2}$。与上面同为逐切线判据 |
 | [零面点共轭](shellflux/point.md)、[严格幂增益](shellflux/gain.md) | 磁点在零面上按位移剖面逐点平移。法向一阶热正规化时有强二次 Taylor 式，尚缺二阶横权项的识别 |
