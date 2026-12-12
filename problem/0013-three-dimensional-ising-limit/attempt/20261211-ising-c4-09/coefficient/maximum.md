@@ -1,6 +1,6 @@
 # 带方差差的三次倒根和极值
 
-沿用 [二分盒估计 (1)](dyadic.md#结论)、[方差间隙 (1)](variance.md#陈述) 与 [T13t 的分离核 (1)](../../20261211-conformal-locality/stress/kernel.md) 的候选前提。以下 $X,Y$ 是两枚二点双向可比的实际磁切线，已选定它们的正单位。记
+沿用 [二分盒估计 (1)](dyadic.md#结论)、[方差间隙 (1)](variance.md#陈述) 与 [t13t 的分离核 (1)](../../20261211-conformal-locality/stress/kernel.md) 的候选前提。以下 $X,Y$ 是两枚二点双向可比的实际磁切线，已选定它们的正单位。记
 $$
        r_+=\inf_{\mu\ge0,\ \mu\ne0} \frac{V_X(\mu)}{V_Y(\mu)},\quad
        c<r_+,\qquad D=V_X-cV_Y .

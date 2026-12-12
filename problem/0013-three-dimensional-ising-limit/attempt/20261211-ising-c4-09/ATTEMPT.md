@@ -69,3 +69,12 @@
 * [有号计数与正实源 (1)–(4)](slit.md) 以负半轴上的调和延拓证明 01 端[实轴稿](../20261211-c4-01-dilation-order/rank/real.md)同式，并写成实点一处的 Hankel 矩阵条件。更强的单窗式已见 01 端[交错根](../20261211-c4-01-dilation-order/audit/transfer.md)。
 * [六站逆二点 (1)–(4)](cosine/six.md) 给整图至多六站时 $-(G^{-1})_{ij}\ge J_{ij}$。已重跑 [six.py](cosine/six.py) 核准整数上界和系数非负。含任意隐藏站的六可见站问题未证。
 * [二分盒](coefficient/dyadic.md)、[全实数阶](coefficient/tree.md)、[正窗方差](coefficient/variance.md)、[极值](coefficient/maximum.md) 涉及形状随尺度变化时的谱控制。实场的[一次积分核](deform/kernel.md)、[转移核](deform/markov.md)、[磁荷平方](deform/dual.md)、[幂次代换](deform/cascade.md)和[双层标记](bias/mark.md)见各自前提，均留作候选。
+
+## 第十批
+
+* **[差表的分层读数 (1)–(4)](search.md)** 依[原站法向 (1)–(7)](bias/station.md)、[两环互换](bias/cycle.md)、[真实差表 (1)–(3)](bias/observable.md)与 07 端选择等候选输入。若 C 失败，固定四枚任意小的面窗便可使实格有号读数随询问层数指数增长，测试本身在任意固定宽度复管中连同各固定阶的逐输入导数绝对和一致趋零。另给以对数层数的分组询问达到随圈数线性增长的版本。分层读数新增推导本端已独立核对。真实格上界待证。另见[负惯性指数](bias/index.md)、[正实源](bias/positive.md)与[一枚硬接站](bias/anchor.md)。
+* [连续价格 (1)–(4)](price.md) 证明存在一枚连续价格，其条件均值鞅的总变差期望对所有有限三点能量概率均无穷大。也给出关于有界路径变差的反例。本端已独立核对。[变分紧性](audit/compact.md) 给近极值列的一种紧性条件。[逐位置导数](polar/contact.md)、[正硬钉](polar/deletion.md)、[活跃点](polar/active.md)、[路径](polar/path.md)及[外置磁针](polar/probe.md) 各有额外条件，未排除强场极值。
+* **[弱环带最差比 (2)](cosine/worst.md) 与[尺度选择 (2)](cosine/selection.md)** 给原格的远端梯度对数损失比的最佳常数，该常数在两个倍率上等于一即可得 C。参见[伸长](cosine/stretch.md)、[相对传递](cosine/relative.md)、[磁荷分配](cosine/packet.md)、[相邻环](cosine/ledger.md)和[局部弱表](cosine/dilation.md)，这些页的新增步骤本端已独立核对，其余上游沿用候选状态。下一步的输入见[逐站外部损失](cosine/exterior.md)。
+* [全盘根数 (1)–(2)](coefficient/count.md) 和[单门槛 (1)](coefficient/single.md) 把 01 端固定阶幂和的严格序推广到有界根数。一对实际切线的全排名最坏比定为一且反向严格大于一时，在直接共同短距极限上若排名比趋一，固定倍率内根数必趋无穷。依赖所列可比条件。未排除根数无界的逼近。
+* [分数幂 (1)–(6)](deform/fraction.md)、[正阶连续性 (1)](deform/continuity.md) 和[弥散实源](deform/diffuse.md) 给磁荷谱矩的最佳比及正实源的三次比较。沿用 01 端[弥散虚源](../20261211-c4-01-dilation-order/terminal/diffuse.md)的分割。根数稿和谱矩稿尚待独立审读。
+* **复用订正**　[六站](cosine/six.md) 属于 t16x [删行列式](../20261211-ising-kac-fold/response/minor.md) 的已有范围，本端计算只作交叉核验。[全实数阶](coefficient/tree.md) 与 01 端[全阶幂和](../20261211-c4-01-dilation-order/terminal/power.md) 的结论重合。

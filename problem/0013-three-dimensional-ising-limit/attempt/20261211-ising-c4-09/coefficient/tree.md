@@ -4,6 +4,8 @@
 
 ## 定理
 
+与 [01 端全阶幂和 (1)](../../20261211-c4-01-dilation-order/terminal/power.md) 结论重合。该稿用正子窗计数，本页从双流系数与树尺度积分直接推导。受限匹配与 [t13s 层状切割的应用](../../20261211-tangent-uniqueness/entropy/tetrahedron.md) 及 [t13w 孤立近对稿](../../20261211-scale-rigidity/line/matching.md) 有关，本页自含地给出 (3) 所需的递推。
+
 有
 $$
  \boxed{\quad

@@ -26,7 +26,7 @@ $$
 
 ## 二次上盖
 
-先取有限自由图与有限远站。以 $P$ 表零场归一实压，$D$ 为 $0z,\varnothing$ 双流删去完整根分量后的余图。由[双流删图及 Bernstein 性][delete]，
+先取有限自由图与有限远站。以 $P$ 表零场归一实压，$D$ 为 $0z,\varnothing$ 双流删去完整根分量后的余图。同 [t13v 上盖 (1)](../../20261211-ising-kac-fold/weak.md)，由[双流删图及 Bernstein 性][delete]，
 $$
     \frac{\operatorname{Cov}_{h}(\sigma_0,\sigma_z)}{G(0,z)}
              = E_D e^{-2 A_D(1)},\qquad
