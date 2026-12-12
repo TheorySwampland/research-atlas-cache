@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 09:08 PST · 反轴读出质量相关的角速率
+
+* [反轴截断 (1)–(5)](marginal/drift.md)在 $\mathcal T$ 内用 $2a_0b-k^2\ge0$ 消去截断漂移。$i[b,F_R]\to k$，$i[M_0^2,F_R]\to0$，**总质量**的极限为 $2kA$。此前口头按总质量也为零的版本撤回。
+* [角标签 (1)–(5)](marginal/label.md)接 03 [相位 (4)](../20261211-ising-c4-03-even-channel/cone/phase.md)。在两楔支撑且所有固定低 $J$ 带消失时，$\log\lvert J\rvert-f(M^2)$ 的一致分隔移动点阵没有正谱量挤向零宽。若有图质量必在 $2bA f'(M^2)=1$。包含 $\log\lvert S\rvert$ 在每个正紧质量段、以及 $f(s)=\log(q^2+s)$ 在每个 $q\ne0$。
+* [联合薄集 (1)–(5)](marginal/oblique.md)对 $k$ 离零有界，$\ell=\log(2\lvert J\rvert/(k^2+M^2))$ 给随 $k$ 选择的薄集消失。利用反轴的可见横窗有正份额，先在 $\ell$ 方向加宽 $\epsilon\gg L^{-1/2}$，其中 $\lvert J\rvert$ 在 $L$ 以下的质量可忽略。仍缺去掉固定 $k$ 的例外集与处理分散高角的步骤。单读角速率另有 03 [根号频率](../20261211-ising-c4-03-even-channel/cone/root.md)。
+
 ## 2026-12-12 08:35 PST · 单轴分解中的两份热流
 
 03 [径向族 (1)–(5)](../20261211-ising-c4-03-even-channel/cone/radial.md)接[两份余量 (1)](marginal/residual.md)。在两楔支撑上，左右[正代表 (1)–(3)](marginal/positive.md)分项满足 $a_0,Q_0,A,D,b$ 热不等式，也可取局域、远端两振子的任意非负热参数。先用原网正剖面锥，再过强极限。$\ker A\cap\ker D$ 对取正代表封闭。全一试腿与全局真空不相交仍须排除。
