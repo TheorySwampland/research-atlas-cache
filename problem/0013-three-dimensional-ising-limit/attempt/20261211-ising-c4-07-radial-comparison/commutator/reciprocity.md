@@ -39,8 +39,7 @@ $$
           &=\langle Y_v(r),Y_v(s)\rangle-k(r,s) .
  \end{aligned}}                                                      \tag{2}
 $$
-第二式的内积是 $(pq/(rs))\langle Z_p,(m(e^{i(s-r)x})-
- m(e^{-irx})m(e^{isx}))Z_q\rangle$。因此其两槽的同一份条件位置律是必需的。
+第二式的内积是 $(pq/(rs))\langle Z_p,(m(e^{i(s-r)x})-m(e^{-irx})m(e^{isx}))Z_q\rangle$。因此其两槽的同一份条件位置律是必需的。
 
 **第一式。** 在 (1) 作差，真实剪切之外的项由[向量式](../global/vector.md)相消，剩
 $$

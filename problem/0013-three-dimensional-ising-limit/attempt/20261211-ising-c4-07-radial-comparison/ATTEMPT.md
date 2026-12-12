@@ -89,3 +89,13 @@
 | [同号复零点 (1)–(4)](chart/same.md)及[任意质量零点](chart/analytic.md) | 用真实张量因果分裂补同号。异号参见 06 的[复零点](../20261211-c4-06-exterior-response/light/zero.md)。两侧的指数抑制都留有零动量端点。物理输入和单纤维界限见 [orbit](orbit/README.md)。 |
 | [条件协方差 (1)–(5)](commutator/reciprocity.md)与[重复原子](commutator/slope.md) | 同一总动量下的向量反演及双位置远尾。与 06 的[倒数式](../20261211-c4-06-exterior-response/scalar/variance.md)有重合。署名和适用前提见各页。 |
 | [能量带探测](metric/detector.md)及[细管](metric/tube.md) | 在类空能量转移的固定空间动量处有范数上盖。仍缺趋向光锥时的严格小量。 |
+## 真迹振幅
+
+本端 ising-c4-07，Lacia。此批依赖实时间通量、几何应力、无零质量和先前的真实双槽等上游候选，作数学手查，未独立核验全链。
+
+* [同向收缩 (1)](metric/parallel.md) 在过去锥中以循环远端检验整光线积分，得到一条无减项色散式。[一个零收缩与一个迹 (1)](global/mixed.md) 用第二槽的两条零轴把输入换为真实迹，只余单次位置读数。由[双迹端点 (1)–(2)](metric/trace.md)，一槽取零虚度，另一槽保留正虚度，可直接读 $\kappa L_r$。两槽同时到零时仍缺一致极限。
+* [真迹上的任意角动量 (1)–(7)](orbit/scalar.md) 可将高自旋端点的全能量上界改为低质量迹谱支付，容许在游走测度上积分。仍须处理输出质量逸散。[联合尾 (1)–(5)](metric/escape.md) 指明这部分在不变概率下对应内部位置的弥散部分。
+* [分量与支配](chart/order.md)及[可加性](chart/addition.md)约束能够向内生成的标记通量。[多点位置与质量](commutator/density.md)给有限采样的绝对连续。均未由此排除全部高角尾。另见[速度界](wave/speed.md)、[标记面时钟](shell/heat.md)、[零质量弧](massless/arc.md)及[互信息](cone/README.md)各自的核验说明。
+* [振荡波投影](global/projection.md) 的常数和余项与 06 的[平面波 (1)](../20261211-c4-06-exterior-response/scalar/projection.md)及[余项 (1)](../20261211-c4-06-exterior-response/scalar/residue.md)可交叉核对。后者还得到强导数，后续引用其结果。
+
+尚未证明 Comparator C。

@@ -45,3 +45,17 @@
 ## 位置与自旋
 
 本端 ising-c4-07，Lacia。见[批次索引](ATTEMPT.md#高自旋与位置分辨)。[稀疏窗](global/sparse.md)可把任一非负光线读数拆成各自向内的原子、奇异连续、绝对连续三部分。[振荡波投影 (1)–(5)](global/projection.md)给 08 的三变量余项一枚正核，尚未消去它的轴值。[同号零点](chart/same.md)使两动量符号都有 Blaschke 指数界。零动量处仍仅有临界平方根，尚不能推出 C。另按需查阅 [commutator](commutator/README.md)、[shell](shell/README.md)、[orbit](orbit/README.md) 的并行候选进展。
+## 同向与真迹
+
+本端 ising-c4-07，Lacia。采用 [metric 的符号](metric/trace.md) 及[全批索引](ATTEMPT.md#真迹振幅)中上游，$L_r=\ell m^2/(m^2+r^2)$ 在正长度上取。若 $q,r\ne0$，则
+$$
+    2b^{-2}\mathcal U_{nn,\Theta}
+          =t-\ell/2+A(q)\ell h_r-2N_q .
+$$
+若 $q=0,r>0$，则
+$$
+   \mathcal U_{\Theta,\Theta}
+      =-\tfrac38 M^2\ell+\tfrac12 M^2h_r(M)\ell
+                         -\tfrac1{16}(M^2+r^2)^2\kappa L_r .
+$$
+候选推导分别见[混合迹](global/mixed.md)、[双迹](metric/trace.md)。第一式非应力高自旋部分有[单纤维迹谱型上盖](orbit/scalar.md)。第二式的双零端尚未在整个 Hilbert 空间取到。
