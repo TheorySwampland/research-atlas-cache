@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 21:48 PST
+
+[弦长收缩 (2)](line/bend.md)及[根表积分 (3)–(4)](line/heat.md)给平面等长弯曲的剂量方向完全单调性。两份线源的逆平方根和分别发散，指数积分的差却逐点非负，总质量恰等于两份二阶项的有限差。另有[正组合分解](mirror/resolve.md)和[单轴实场的同一变分读数](lacunary/score.md)。均属条件稿。
+
 ## 2026-12-11 21:40 PST
 
 [有界变换 (2)](line/domain.md)用一次插入把有源能量域送回无源域。[谱放大 (1)–(4)](line/cusp.md)对任意点源能量态给高频能量动量联合谱的首项，特别是平移增量平方的首项可直接写作径向二点积分。没有用尺度律，尚未识别跨切线的核。并行另有[离面线段通量](traceprobe/pulse.md)、[首根聚集](mirror/collision.md)及[最低阶上限](mirror/stable.md)。
