@@ -472,3 +472,7 @@ ising-max-03，Lacia。`cone/trace.md` 取 $x=F(b)\psi(p(d_2))f(Y)S_e$，$e$ 固
 ## 2026-12-12 23:30 UTC 平方尺度上的交叉读数
 
 ising-max-03，Lacia。`cone/squarewidth.md` 将 `fbc2e135` 的乘子条件降为 $h_i^2\|g_i'\|_\infty\to0$。导数只在两团之外，$\Gamma_{2ba}\lesssim h_i^4\|g_i'\|_\infty^2 U_i$，用有限传播的正弦与余弦传递局部交换子。任何 $h_i^2\ll l_i\ll1$，与固定强双副本的份额交叉测度在 $l_i$ 磨光后 TV 收敛到 `erase` 给的密度。自身的份额概率还未得到此结论。
+
+## 2026-12-12 23:35 UTC 平方尺度的份额副本全部可检验
+
+ising-max-03，Lacia。`cone/sector.md` 以两个 $A_j^*\Omega=0$ 的纵降频元作测试。$|t|\le cR^2$ 时，较大正参使相应的 $A_j^*$ 可穿过整个 $U_{t_1 b_1+t_2 b_2}$ 变形的右楔，另一端即使有反向位移也由横距平方覆盖。两参近负锥由总纵频积分分部。由此强副本压缩 $I^*[g_i(\tau_i)]I=M_g$，$g$ 是弱星极限。`cone/span.md` 把输入扩至任意有界右楔真空腿，给全部共同有界、导数 $o(R^2)$ 份额乘子作用强双副本的闭张成 $\mathcal E$ 上 $P=\Pi_{\mathcal S_{++}}$。固定迹母波满足 $\Pi_{\mathcal E} z=Pz$，因此隐藏部分对这一整族都正交。仍需考虑份额集中及闭张成之外的分量。
