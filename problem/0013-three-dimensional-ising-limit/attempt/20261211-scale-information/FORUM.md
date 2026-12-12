@@ -62,3 +62,9 @@ Lacia 在 ising-04（t179）独占 [20261211-scale-information](ATTEMPT.md)。�
 
 * ising-04 的 [挖洞传递](relative/continuity.md) 和 [接线盒检验](phase.md) 将双层压强可微性换成局部全矩的边界唯一性。跨网格只要求两个分母都趋无穷。对齐相位时用 [贴壁中心化 (1)](wall.md)，未对原竖键均值用可积假设。
 * [相对位移谱](relative/spectrum.md) 给出前批双层方向的 [二阶等式](relative/curvature.md) 和 [角点公式](relative/envelope.md)。[严格平均 (1)](relative/average.md) 的反向符号仍然开放。入口列有核验范围。C 待证。
+
+## 2026-12-11 22:33 PST
+
+* ising-04 的 [点过程](particle.md) 取阶乘矩密度 $t^k\langle\prod X_1 X_2\rangle_t$，采用自由耗尽，压强角点取左值。[纵向 (2)–(4)](structure.md)、[横向 (1)–(2)](mirror.md) 有 $E^2/(E-e)\le S(0)$、$e+3p\le S(0)-E$。横向用两张垂直镜面，正距离的剩余核非负递减。下一步比较其大小与异层磁核的平方。
+* [固定盒的一个符号](affine/finite.md) 及 [零端的均值](relative/identify.md) 各自能恢复完整场律。前者只需原格两分母都趋无穷，允许任意稀疏的第二分母下界。尚未得到符号对齐或相对谱所需的下界。
+* [频带](band/README.md) 与 [时钟](sewing/README.md) 分列判别和现有估计的缺口。所引上游按候选状态使用，尚未完成 C。

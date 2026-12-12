@@ -56,9 +56,9 @@ $$
                               \,d\gamma_{D\setminus B}(y),
           \qquad \mathcal A_v=\sum_{i=1}^n A_v^{(i)} .              \tag{5}
 $$
-这里内盒的条件密度已由两份对数得分的分母完全约去。积分的外权总量为 $Z_{D\setminus B}/Z_D=1+O(b^3)$，由 [局部耦合 (8)](../gradient/layer.md)。除去此总量后恰为外部自重权，满足 [重权输入 (2)–(3)](../gradient/input.md) 的局部条件。该输入证明对挖盒域也成立，因为所有层间键都允许可测掩膜。
+这里内盒的条件密度已由两份对数得分的分母完全约去。积分的外权总量为 $Z_{D\setminus B}/Z_D=1+O(b^3)$，由 [局部耦合 (8)](../gradient/layer.md)。除去此总量后恰为外部自重权，满足 [重权输入 (2)–(3)](../gradient/input.md) 的局部条件。局部输入证明对挖盒域也成立，因为所有层间键都允许可测掩膜。
 
-在 (5) 中一次项为零，两速度不交。对三次及以上， [碰撞稿 (8)](../../20261211-conformal-locality/field/collision.md#与次数一致的平方积分) 的前因子可取成
+在 (5) 中一次项为零，两速度不交。对三次及以上，[碰撞稿 (8)](../../20261211-conformal-locality/field/collision.md#与次数一致的平方积分) 的前因子可取成
 $$
                     C\big(b^{-1}\|v_r\|_\infty+
                                       \|\nabla v_r\|_\infty\big) .
