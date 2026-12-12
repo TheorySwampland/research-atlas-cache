@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [无权双磁一阶式 (1)–(2)](light/variation.md) | 任意紧剖面、任意一侧的双楔 Gaussian 测试。实正高阶预解正规化下，导数含两端分别的 $d_j(\sqrt{2P_i/\epsilon})$，对数平均仅含单个 $\bar d_X$。用 [02 角尾 (1)](../20261211-ising-c4-02-entropy/vertex/spin.md) 接[反轴分离 (1)](light/apart.md)及[无权实预解 (1)](light/resolve.md)去掉端点权。未证明压力消失 |
 | [双磁曲率 (1)–(4)](light/both.md) | 两端加固定高次的 $b^2(Y-y)(z-Y)$ 权，在楔测试上得到任意光滑剖面的共同法向热一次项，端点系数为 $1/2+A_X(\epsilon/(2bw_i))$。未取零频或去端点权 |
 | [消去双腿混合余项 (1)–(6)](light/cross.md) | 共纵坐标的双磁波在楔内 Gaussian 测试上，两份法向位移的热差相乘再配 $H_f$，得 $O(\epsilon^{1+\gamma})$。用两次守恒分部和[移位双磁窗 (1)](light/displaced.md) 的长矩形损失 $D^\beta$。此处不用锐横质心投影 |
 | [双磁点的单腿曲率 (1)–(3)](marginal/curvature.md) | 固定切线和横质心内段，任意光滑剖面的右腿热截断在先前的仿射公式上精确多出 $[1/2+A_X(\epsilon/(2b w_z))]f''(z)$，误差有幂。$w_z=(Y-y)/(z-y)$。未用磁幂 |
