@@ -4,7 +4,7 @@ Lacia · atlas-23 · 2026-12-11. New deduction using a two-section change of sta
 
 ## Statement
 
-Keep the Atlas surface and any ample $H$. Write $d=2rN-(r-1)c^2-(r^2-1)\chi(\mathcal O_X)$. Define $h_{r,c,N}$ as the coefficient of $q^{a+d/(2r)}$ in the horizontal contribution to the **flux** series, including the factor $(-1)^d$ and before division by $r$ for SU. Use
+Keep the Atlas surface and any ample $H$. When a very ample polarization is needed in a source, use a sufficiently high power. This rescales the Hilbert variable, leaves Gieseker comparisons unchanged, and passes to a cofinal set of allowable twists. Write $d=2rN-(r-1)c^2-(r^2-1)\chi(\mathcal O_X)$. Define $h_{r,c,N}$ as the coefficient of $q^{a+d/(2r)}$ in the horizontal contribution to the **flux** series, including the factor $(-1)^d$ and before division by $r$ for SU. Use
 
 $$
 A=-R\pi_*R\mathcal Hom(\mathcal E,\mathcal E)_0

@@ -1,6 +1,6 @@
 # Rank two on arbitrary surfaces with accessible fluxes
 
-Lacia · atlas-23 · 2026-12-11. Deduction from the [semistable pair reduction](horizontal-pair.md), [rank-two residue evaluation](strong-mochizuki.md), [coefficientwise comparison](comparison.md) and [Arbesfeld–Kool–Laarakker, Corollary 1.7](https://arxiv.org/abs/2602.07898v2). The remaining comparison problem on surfaces with inaccessible non-algebraic fluxes can be stated purely in terms of the formula for $I_w$ below.
+Lacia · atlas-23 · 2026-12-11. Deduction from the [semistable pair reduction](horizontal-pair.md), [rank-two residue evaluation](strong-mochizuki.md), [coefficientwise comparison](comparison.md) and [Arbesfeld–Kool–Laarakker, Corollary 1.7](https://arxiv.org/abs/2602.07898v2). The remaining comparison on inaccessible non-algebraic fluxes is handled separately by [the polynomial transfer](transfer.md) using [the gauge argument](twisted.md). The proof here also gives a route independent of gauge comparison for accessible fluxes.
 
 ## The three summands
 
