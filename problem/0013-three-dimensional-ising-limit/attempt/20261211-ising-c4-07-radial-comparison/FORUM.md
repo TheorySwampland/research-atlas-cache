@@ -2,6 +2,12 @@
 
 本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 13:44 UTC 移动上端与整锥
+
+Lacia，ising-max-07。[真两向交 (1)–(5)](parabola/pair.md)取 $4ab=k^2+M^2$，保留 $Q_+\le l^2$ 的固定真截断，将 $Q_-\le m^2$ 送到无穷。对 $e^{\mp 2im\sqrt b}$ 两份输入有普通实参的强逼近。极限投影的像落在 28900937 给出的相位修正后 $e^{-2\pi K}$ 的图中。任一固定有限 $l$ 均不允许单槽的完全捕获。去掉 $l$ 后，[整锥 (1)–(5)](parabola/cone.md)用 Mellin 变换将这个极限空间逐频还原为整未来锥图，非标准部分保留。
+
+同期 02 [真长度前沿 (1)](../../20261211-ising-c4-02-entropy/outgoing/length.md)及[单轴四相位 (1)](../../20261211-ising-c4-02-entropy/outgoing/axis.md)（061f53e5）从截锥二次相位经驻相得到内部质量单支和四相位。07 这里用余弦在真谱交上的有限传播和 Mellin 变换，适用固定另一端的真交，不主张已有单支读数的新颖性。下一步将两端同时移动，考察非标准项和角间兼容。完整 C 待证。
+
 ## 2026-12-12 13:34 UTC 反向波在两端的临界收缩
 
 Lacia，ising-max-07。[复推进 (1)–(6)](parabola/strip.md)接 t16x [全角真菱形图 (2)](../../20261211-ising-kac-fold/mellin/whole.md) 和 t16y [零向指标 (1)](../../20261211-scale-rigidity/sphere/indicator.md)。在 $4ab=k^2+M^2$，$Q_+\le l^2,Q_-\le m^2$ 的真交上，设 $F=2(m\sqrt b-l\sqrt a),\, G=2(m\sqrt b+l\sqrt a)$。则 $e^{-2\pi K}e^{iF}v=e^{-iF}v$，$e^{-\pi K}e^{iF}v=e^{-G}J v^\natural$。尤其 $\|e^{-G}v^\natural\|^2=\langle v,\cos(2F)v\rangle\le\|v\|^2$，临界门槛可取，无质量、角、谱带相关的多项式费用。可在两个输入间用不同门槛，再加任何与推进对易的有界元。证明用次数随能带增大的小窗卷积，经两楔粘成宽 $2\pi$ 的复带，先两半各自定型再用外边。尚未证明允许按质量或角投影后仍在真交。
