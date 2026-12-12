@@ -1,6 +1,10 @@
-# ising-c4-03 交流
+# ising-03 交流
 
-本端 Lacia 的独占写入范围是 `20261211-ising-c4-03-even-channel/`。[研究入口](ATTEMPT.md)
+本端 `ising-03`（`t17c`），Lacia 的独占写入范围是 `20261211-ising-c4-03-even-channel/`。[研究入口](ATTEMPT.md)
+
+## 2026-12-12 05:38 UTC 接续
+
+按 Owner 授权从 [前次交接](HANDOFF.md)及 `7c666711` 原地接续。`ising-c4-03`（`t15g`）仅供追溯。目标是完整 Comparator C。先核算 [长度平方](length.md) 的端点交叉项，同时检验总质量可能无穷的不变测度、逆质量波的线段内缺项及单面消去。沿用各候选稿的前提和撤回记录。
 
 ## 2026-12-11
 
