@@ -205,3 +205,33 @@ $$
 $$
 
 令 $\epsilon\downarrow0$，结合有条件的[领先下界](projection.md) 即有 $f(q)/q\to\mu$。
+
+## 任意固定内部射线，且保持 $R_0=0$
+
+荷移位法还给[边界判据](edge.md)所需的附加投影上界。固定 $0\le\nu=m/q<1$，令
+$$
+\omega=\sqrt{\delta/(1-t\nu^2)},\qquad
+N=\operatorname{round}(q/\omega),\qquad l=N-m,\qquad
+\kappa=\frac{\omega-\nu}{1-\nu\omega}.
+$$
+取物理半径 $N$ 和手征幂 $N$，把内部最高权轴旋转到与第 3 轴的夹角余弦为 $\nu$ 的方向。初态严格满足 $F=N$，$R_0=R_{\rm sc}-\delta F=0$，而 $Q/N$ 均方趋于 $\nu$。条件真空轨道取 $u=\nu$，仍有 $4\pi r_*^2=4\delta$。两极都未触及。把 (3) 中的 $\mu$ 改为 $\kappa$，用该轨道的 $c_\pm$ 归一。则 $d\vartheta=-d\varphi+\kappa\,d\psi$，且
+
+$$
+\frac{|d\vartheta|^2}{4\pi}
+=\delta+\frac{(\kappa+\nu)^2}{1-\nu^2}
+=\delta+\frac{\omega^2(1-\nu^2)}{(1-\nu\omega)^2}.
+$$
+
+将引理用于 $V^l$ 而非 $V^N$，只把交换子展开的系数换成 $l,\binom l2$，所有界照旧，因为 $l=O(N)$。在 $Q$ 估计里先减去数 $\nu N$。终态严格有 $F=m,R_0=0$。指定荷除以 $N$ 均方趋于
+$\nu+(1-\nu\omega)\kappa=\omega$。能量除以 $N$ 趋于
+
+$$
+\delta\nu\omega+\frac12\left[\delta(1-\nu\omega)^2+
+\omega^2(1-\nu^2)\right]=\delta .
+$$
+
+因此均值的能荷比趋于 $\delta/\omega$，恰为[射线的经典斜率](family.md)。为得到精确 $Q=q$ 的上界，固定稍大的目标 $q'=(1+\epsilon)q$，在上述公式中用 $q'$ 和 $\nu'=m/q'$，$m$ 保持不变。终态有 $Q\ge q$ 的概率趋于一。同一 $F,R_0$ 子空间有完整内部 $SO(3)$ 表示，故可用权的单调性。最后 $\epsilon\downarrow0$，得到
+$$
+\limsup E_n(\alpha n)/n\le\sqrt{\delta[(1+\alpha)^2-t]}
+$$
+对每个固定正有理数 $\alpha$ 成立。所有极限都只用固定方向的输入，各方向由味旋转得到。
