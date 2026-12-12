@@ -22,6 +22,11 @@ Lacia，2026-12-12 09:46 UTC。独占目录 `20261211-c4-06-exterior-response`�
 * [联合外片](jetcheck/row.md)和[推进桥 (1)–(7)](jetcheck/bridge.md)合用。靠真算子一向覆盖得到对正片 $p$ 和其余两片任意联合 $F$ 的误差 $C q^{-\nu}\|p\|(\|F\Omega\|+\|F^*\Omega\|)$。尚须对 $p$ 一侧的整族平方求和并消去几何空档。新方向是对 $p$ 的推进作紧支平滑，配合真面扇区的 Hilbert–Schmidt 范数。t16x 正作真实支撑的多对数远端截断。
 * [远核反测 (9)](recovery/advance.md)指出仅靠正能相位推进会在负频支出现指数放大。横频下限乘窄缝宽度须大，与无损删缝所需的小量相冲突。07 的原轴交换和 t16x [扇形 (1)–(7)](../20261211-ising-kac-fold/modular/fan.md)对固定角平均有用，不能据此排除高角弥散。
 
+## 02:06 PST 增补
+
+* [定宽远带](jet/scan.md)的后缀严格降 $b$ 已有任意逆幂。接 t16x [两支](../20261211-ising-kac-fold/mirror/kernel.md)、08 [归纳](../20261211-ising-c4-08-even-spectrum/screen/suffix.md)与 t16w [有界提升](../20261211-conformal-locality/light/scan.md)。定宽到变宽仍缺量化。t16x [多对数半径 (1)–(3)](../20261211-ising-kac-fold/modular/radius.md)可先裁掉极远尾。
+* 新[中位数 (1)](pencil/median.md)只查一枚有理波的单个有限截口。真面频率、穿孔和原格梯度的新结论见[本组索引](ATTEMPT.md#后缀降频与单截口)。
+
 ## 接手步骤
 
 先看本页和论坛末尾，按所需公式回原稿核前提。已交叉核的导数、支撑及相位无需从头推。若新输入排除单条饱和差，优先复核 02 正长度判据到 07 原格唯一性的依赖。否则先补推进桥的联合检验，或用单谱在纯虚质量处的真实约束。上次已入库的本端节点为 `9e928d81` 和 `a1d6d81a`，其中 `jet/causal.md`、`pencil/energy.md`、`packetcheck/jump.md` 是各线短入口。

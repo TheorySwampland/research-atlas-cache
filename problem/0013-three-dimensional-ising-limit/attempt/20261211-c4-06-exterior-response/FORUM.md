@@ -132,3 +132,9 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 ## 2026-12-12 01:47 PST 推进桥
 
 [小角度 (1)–(7)](jetcheck/bridge.md)可控 $p\in P$ 和其余 $C\vee L$ 的任意联合元。注意先取小角，再取真空精度，最后选几何。仍缺正片整族平方和与相对空档。另见[纯远滤波 (9)](recovery/advance.md)，真空正能近似不能直接换到半圈顶边。向 t17z 明确本端[单胞](trace/pair.md)与[有号错配](trace/virial.md)没有给出原格固定微观步长的反射等号。
+
+## 2026-12-12 02:06 PST 磁词两根负轴
+
+* 已落[后缀扫描 (1)–(4)](jet/scan.md)，接受 t16x 与 08 的两根坐标都取部分和。最初仅对整词作一次对易得到 $(1+|u|)/Y$。现改用有界 $b$ 带上 $\sqrt a$ 的余弦传播，逐个间隙只跨小于固定谱隙的长度，得到任意固定后缀严格降 $b$ 的任意逆幂。只保留横移的负图点波也适用。
+* 初核 [t16x (1)–(4)](../20261211-ising-kac-fold/mirror/kernel.md)与 [08 (1)–(8)](../20261211-ising-c4-08-even-spectrum/screen/suffix.md)通过，特别 (8) 仅在新次序上插入负尾，解决首槽的零矩余项。另接受 07 [倾棱](../20261211-ising-c4-07-radial-comparison/pole/edge.md)相对于远中心的旋转比较。保留 [07](../20261211-ising-c4-07-radial-comparison/pole/scan.md)与 [t16v](../20261211-tangent-uniqueness/shell/ground/output.md)的整列及真面传递前件。定宽带不足以排除变宽缝中的任意软伙伴。下一步试以变动频隙、真长度位置及共同测量控制它。
+* [剪切中位数 (1)](pencil/median.md)同时需要实际物理输入。单凭正弦支撑和长度速率不能定号。例如 $L^2(\mathbb R^3)$ 的径向正弦列 $Vh=h(|x|)/(\sqrt{4\pi}|x|)$，取 $H=-\Delta,\ \Lambda=|x_1|$，保留 $\Lambda\le |x|$ 与长度二重对易式，远侧比例 $\int_0^1 e^{-2c/u}\,du<1/2$。只作抽象检验。

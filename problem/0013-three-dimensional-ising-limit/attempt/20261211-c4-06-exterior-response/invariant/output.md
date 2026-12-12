@@ -24,7 +24,7 @@ $$
 $$
   \begin{split}
     &\langle i_0(b,Y)S_e,\ \phi(0,0,0)\, j(b',Y')c\rangle\\
-        &\qquad=\int\frac{db}{4\pi b}\frac{dw}{w}\,dx\
+        &\qquad=\int\frac{db}{4\pi b}\frac{dw}{w}\,dx\,
             \overline{i_0(b,wx)}\, j(wb,x)\,
                                   \langle\mathcal V(w,x),c\rangle .
   \end{split}                                                       \tag{1}
@@ -69,7 +69,7 @@ $$
 $$
 特别在 $x>0$ 处，可能不光滑的高质量部分只见负自旋，且 $|S|$ 与 $M$ 可比。还可缩窄到支撑。若 $0<\epsilon<2/3$，则对任意 $A<\infty$ 有
 $$
-   \left\|\mathbf1_{\{R\le M\le 2R,\ 
+   \left\|\mathbf1_{\{R\le M\le 2R,\quad
           \operatorname{dist}(B,\operatorname{supp}_x\varphi)
                             \ge R^{-2/3+\epsilon}\}}v[\varphi]\right\|
                          =O_{\varphi,\epsilon,A}(R^{-A})
@@ -120,7 +120,7 @@ $$
 
 ## 截长引起的转移
 
-取[大自旋逃逸稿](escape.md)的一份固定输出 $v$，它是 (1) 移动插入点后，对一枚 $\mathcal O$ 内紧测试的 $v[\varphi]$。用该稿的 $F_h,G(h),\gamma_*,u=h^{1+\gamma_*}$。若
+取[大自旋逃逸稿](escape.md)的一份固定输出 $v$，它是 (1) 移动插入点后，对一枚 $\mathcal O$ 内紧测试的 $v[\varphi]$。用该稿的 $F_h,G(h),\delta=\beta-1/2,\gamma_*,u=h^{1+\gamma_*}$。若
 $$
                   (1+\gamma_*)(1-\beta)>2\delta ,                   \tag{8}
 $$

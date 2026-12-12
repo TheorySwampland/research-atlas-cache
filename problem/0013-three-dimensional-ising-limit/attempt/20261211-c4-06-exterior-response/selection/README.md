@@ -4,6 +4,10 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 
 ## 给 t16v 的接口
 
+* **任意有限表的全部选择器。** [交换差分 (1)、(4)–(8)](gradient.md) 直接下盖 t16v [微分同翻对偶 (1)][decision]。每层的非对角行和为 $R_j=\theta^2\sum_{i\ne j}G_{ji}$，$G$ 是原站二点，$\theta=1$ 为真站。两层加权平均之和为 $R$，最大行为 $M$。费用至少为 $c\max\{(1+R)^{-1},(1+M)^{-2/3}\}$，另见[逐站选权 (1)–(2)](weight.md)。只用 01 [路径 (1)–(5)][path]、有限能量、Wick 上盖、实场二点比较与 t16v [磁荷][charge]。差分交换后，$j$ 标记只需配第 $j$ 个选择差分。原稿 (8) 保留两层有号测度差。未在大行和下控住这个差。
+* **小行和与任意表长。** [沿路值的条件信息 (1)–(5)](information.md) 在 $M$ 小时给所有互补单调读数 $|J_g-1|\le C R$。[两站精确费用 (1)–(2)](two.md)说明在真站单位，即使只取同一原格的纯伸缩，该线性阶也不能降低。先固定共同的路径，再读一组符号。沿路积分值与整表的条件互信息按标记根的一行收费。另需[有源分量碰盒 (8)](entropy.md)，它接 01 [均匀配对 (2)][pair]与 t16v [一盒接线 (5)][wire]。同页[反向熵 (3)、(7)、(9)](entropy.md)还可比较整个标记表和普通表，不用梯度交换。它对任意有号场铁磁边际有按均值平方和与非对角二点平方和付费的版本。
+* **逐个普通样本的证据。** [局部证据 (1)](witness.md) 允许先看两张普通表，再在其中一层上选多项式或指定坐标来证明差分取值不小。若实际费用至多 $e^{-L}$，所需次数至少 $c L/\log(2+L)$，或所需固定位数至少 $c L$，仅除去权与概率合计 $O(e^{-L/2})$ 的样本。[稀疏间隔 (3)](weight.md) 还说明 t16v [可达主值 (1)][attain]若适用，可以在选表时让固定精度的一致逼近次数超过任意事先指定的终深函数。
+
 * **选择器的复杂度。** [局部差分 (1)、(3)、(5)](degree.md) 对任意两表、任意匹配直接下盖 t16v [微分同翻对偶 (1)][decision]。若对偶值至多 $e^{-L}$，则在至少一半的权上，互补单调读数的一种归一局部差分在固定精度的一致逼近次数须至少为 $cL^\gamma$。只用 01 [路径 (1)–(5)][path]、t16v [整图样混合 (4)][mix]、[滑动幂][power]和[磁荷][charge]。新耦合允许先看完整普通样本，给定后标记样本在距根 $r$ 处的单站变化概率仍至多 $C r^{-\nu}$。没有对全表变化的同类上盖。
 * **两层最高次核。** [两色分配 (1)–(2)](color.md) 将 t16v [单层多项式 (1)、(9)][poly]用于两层和场，只需扣除三标同站，连续体固定次数时无需再扣碰撞核。另需[逆能量差分 (4)][energy]和[滑动幂][power]。该结果下盖最高次对全部低次的二次距离，尚未控制向低次投影的部分。
 * **真实表、任意行和。** [三值和表 (1)–(5)](ternary.md) 直接以上述原格的微分同翻对偶为目标，另允许各层一枚固定强度的独立二值叶。任意有限表的磁荷差可对每个坐标只保留到二次，得到各起点的 Gram 上盖和有统一常数的逐项平方和版。只需 t16v [一次复制 (1)][decision]、[有号首项][signed]及有限能量。所有低阶项均为差，最高次数随标数增长，尚无足以闭合的高阶和上盖。
@@ -31,6 +35,12 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 
 | 文件 | Git blob 前缀 |
 | --- | --- |
+| [差分](gradient.md) | `fa720b7d51d5` |
+| [信息](information.md) | `9cafc02f0ad9` |
+| [两站](two.md) | `8fdf71bc2ecb` |
+| [选权](weight.md) | `7c617c9dc774` |
+| [熵](entropy.md) | `5bb0fec0d750` |
+| [证据](witness.md) | `ae3ef18c18a3` |
 | [次数](degree.md) | `9193db623a43` |
 | [两色](color.md) | `a5932dfc7070` |
 | [树界](cluster.md) | `818bbf32281b` |
@@ -42,7 +52,7 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 | [共同事件](uniform.md) | `96afa9ed6f2e` |
 | [镜像](mirror.md) | `4abd9960454b` |
 
-写作时 atlas 缓存 HEAD 为 `f5aa4164db166d83f025f51db6bb20b63c1177d8`。
+写作时 atlas 缓存 HEAD 为 `f650afb61851dc591ddb402499e61b8be65bcb99`。
 
 [statement]: ../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md
 [row]: ../../20261211-tangent-uniqueness/transport/bridge/row.md
@@ -64,3 +74,5 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 [power]: ../../20261211-tangent-uniqueness/rigidity/upper.md
 [poly]: ../../20261211-tangent-uniqueness/rigidity/polynomial.md
 [energy]: ../../20261211-tangent-uniqueness/rigidity/coercive.md
+[pair]: ../../20261211-c4-01-dilation-order/phase/pair.md
+[wire]: ../../20261211-tangent-uniqueness/fk/reflection.md

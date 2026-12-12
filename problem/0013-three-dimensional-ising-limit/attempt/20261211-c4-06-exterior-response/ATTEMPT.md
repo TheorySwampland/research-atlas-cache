@@ -12,6 +12,16 @@
 
 2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
 
+### 后缀降频与单截口
+
+2026-12-12 10:06 UTC，候选结果。现优先试在变宽远带排除软光向动量。
+
+* [光面有限传播 (1)–(4)](jet/scan.md)给定长磁词对负图点波的远横区扫描。任意一个后缀总 $b$ 转移在 $(-\infty,-\delta]$ 即有任意逆幂。初始 $a$ 不需上截断。结合 t16x [两支相消 (1)–(4)](../20261211-ising-kac-fold/mirror/kernel.md)、08 [全后缀 (1)–(8)](../20261211-ising-c4-08-even-spectrum/screen/suffix.md)可在任意多对数长的定宽缝上扫两根负轴。另有 07 [倾棱 (2) 与 (9)](../20261211-ising-c4-07-radial-comparison/pole/edge.md)。不能直接放开缝宽。
+* [单截口 (1)](pencil/median.md)把饱和前提换成每枚实际切线上 $W_1$ 的真长度中位数至少 $(\log 2)/2$ 的精确不等式，零端等号算内侧。还缺物理下界。另给一次矩的单调关系。
+* [穿孔增益](invariant/gain.md)和[无预设幂](invariant/envelope.md)加深了[转移自旋](invariant/escape.md)与[全输出](invariant/output.md)的约束。若线段内段有缺陷且穿孔量在临界上盖内，[同号分裂](invariant/split.md)迫使每个小尺度都出现该侧严格异点，[倍率平均](invariant/mean.md)及[全阶差分](invariant/orbit.md)控制短距聚点集的高阶磁极点系数。没有除去穿孔临界条件。
+* 真面[边界](posterior/boundary.md)、[二次势](posterior/potential.md)、[频条](posterior/strip.md)及[脉冲](posterior/pulse.md)给两磁矩阵的[全热时极限 (1)–(9)](posterior/matrix.md)。[原函数 (1)](posterior/primitive.md)允许 $-1\le a\le1$，归一迹范数余项 $O_\epsilon(R^{\beta-1+\epsilon})$。尚存同一主项。
+* 原格选择另见[本组接口](selection/README.md)，含[逐坐标梯度](selection/gradient.md)、[条件信息](selection/information.md)、[两站精确式](selection/two.md)和[逐站选权](selection/weight.md)。任意有限表的最大非对角行和小可取线性损失，线性阶一般不能降低。大行和时两层之差仍未控住。
+
 ### 不等虚度的单向实现和联合测量
 
 2026-12-12 09:41 UTC。主攻固定虚度比的强紧性。下列均为条件工作稿，各自的支撑与图上盖要分开使用。
