@@ -370,3 +370,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 13:15 PST · 固定盘的两距离
 
 [角点 (1)–(4)](vertex/corner.md)在固定切线上、直径一的同一开盘，用 $p_{\epsilon,s}=(0,\epsilon\sqrt2 s,0)$ 及 $\eta_s=e^{-s(a+b)}\Phi$。模核扣 $K(\sqrt2(s+t))+2\epsilon\langle\eta_s,S\eta_t\rangle+2\langle S\eta_s,S\eta_t\rangle$，$S=A+B$，余项乘 $\epsilon$ 记为 $R_\epsilon$。则 $[R_\epsilon(h,h)+R_\epsilon(2h,2h)-2R_\epsilon(h,2h)]/h$ 下极限零等价该条切线全场固定。非固定时在任意固定有限组正距离比上给一致严格正定下盖。还可用任意非零正紧支实有号测度，指数权 $r e^{-ra}$ 的 Laplace 唯一性使抵消不可能。暂缺上界。
+
+## 2026-12-12 13:28 PST · 实模时间和两荷的一阶近似
+
+[实边界 (1)–(4)](vertex/strip.md)在固定直径盘 $D$ 上给 $w$ 为 $K_W$ 光滑且反向荷 $B$ 远零时，$\langle w,U_W(-s)U_D(s+\tau)v\rangle=O_n(e^{-ns})$ 对全部实 $\tau$ 一致，$v$ 只需相应盘模图。用 12 条带的 $\exp(-b_*e^s\sin u)$ 和实边导数恢复。故 [真实误差 (1)–(3)](vertex/window.md) 在 $X=Y_c$ 的直径 $1/c$ 上，$E=(K_W-K_{D_c}-c(A+B))\eta_X$ 在每一移动反向磁频带 $n\in I/c$ 有严格正的 $c g_X(1/c)$ 阶下盖，若 $Y$ 未固定。对实相对酉减两侧再加一，在 $t=-(1-\theta)\log(1/c)$ 该下盖为 $c^\theta g_X(1/c)$，任意 $0<\theta<1$。取 $\theta<1-\beta$ 后只须真误差有共同 $O(c)$ 上界。时间和移动测试均与 1abc3073 的定性强极限区分。
