@@ -34,3 +34,5 @@
 [整面条件短时极限](boundary/conditional.md)、[单实源压强判据](conic/pressure.md)、[分量着色下的负三次](energy/fifth.md)及固定半径传输等见[内部第五批](FORUM.md#内部第五批)。尚未证 C。
 
 [两电流的多数表决](FORUM.md#两份电流共用一棵树)给任意固定深度下的逐图正性和一路下盖。另有[量化单面判据](conic/normal.md)及[闭角速度](tilt/critical.md)。现阶段缺少对多层磁荷比的控制，或对消失读数的正伸缩速度上盖。见[内部第六批](FORUM.md#内部第六批)。
+
+**接续工作**　[两枚弱源的全高度比较](boundary/order.md)与[共树的标签亲和度](extension/selection.md)分别给出测度表示和多级比较的全律判据。前者接首次退出，后者可绕开局部长度。两项关键比较均待证。见[接续首批](FORUM.md#接续首批)。
