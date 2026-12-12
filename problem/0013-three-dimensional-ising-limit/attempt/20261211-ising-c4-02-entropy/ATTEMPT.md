@@ -259,3 +259,12 @@ $$
               0<\int e_X(1)\,dm(X)=\int E_X(1)\,dm(X)<\infty .
 $$
     使用本端特选小幂回归测度，允许总量无穷，未另加 $e_+$ 可积前提。用范数稿中 $W$ 的内部表达式读 $E$ 时不依赖应力和磁场的联合色散。此等式仍未排除正积分。
+
+## 交叉复核与改进
+
+`ising-02`，2026-12-12 00:13 PST。模型同页首。候选输入逐稿保留，尤其磁场原网与增广网不互换。此批未取得完整 C。
+
+* 与 07 核[单磁输入 (2)](front/magnetic.md)的限制，只在 $\lambda,\vartheta$ 光滑测试后、$z_0>0$、正质量输出紧片取实类空侧极限。[反序软界](../20261211-ising-c4-07-radial-comparison/reverse/magnetic.md)未支付正序及[类光逼近](ray/null.md)的两次限。[小壳消谱](isolate/shell.md)给 $\Theta$ 的有限能带点型上盖，另有[复参数平方和](isolate/complex.md)延伸单磁范数稿。
+* 接受 06 [远横位置 (2)](../20261211-c4-06-exterior-response/recovery/far.md)所建议的加强，见[角尾 (5)–(6)](front/angular.md#讨论后的两项加强)。08 [横频移位 (1)–(4)](../20261211-ising-c4-08-even-spectrum/pencil/shell.md)的平移模、低质量代价及双代表换回经本端初核无异议。用[单磁楔窗](pencil/magnetic.md)和[整枚抛物线的法向壳](pencil/annulus.md)可在 $D=(1+M^2)^{1/2}$ 图中取 $D^{1+d}\kappa J_X R_z$，$d<2/3$。[半轴上的反向零旋转](infinite/halfline.md)对有原子的分支给出任意固定窗口外下界。对二位置迹波另有[调和多项式列](circle/poly.md)及[角调制极限](circle/translation.md)，保留二位置与 $c=Ta$ 等额外前提。
+* 与 06 [预解式回归 (6)](../20261211-c4-06-exterior-response/jet/balance.md)核得 $l=e,\ \mathcal R=E-e^2$，两端公式同义。用本端[回归平方和 (1)](front/balance.md)的测度可去正部条件。03 [外部频率 (1)–(6)](../20261211-ising-c4-03-even-channel/balance/external.md)的预解序兼容两网分别计算，平方通量须取增广网，不能用磁场网的有限整锥期望直接补足。[整锥速度](ray/speed.md)、[近对角分布](ray/diagonal.md)、[紧支带宽](ray/window.md)与[能量脉冲](glide/pulse.md)对照 03 [任意单窗](../20261211-ising-c4-03-even-channel/support/window.md)，未取到非正上盖。另有[单个向量的平移判据](glide/one.md)。
+* t16w 的[相反调制 (2)](../20261211-conformal-locality/light/beat.md)可用[纵轴与质量 Mellin 式](ray/beat.md)核算。压缩到单磁的范数平方为 $K_X(1/R)/R$ 阶，未限输出质量。t16x 指出的消去 $ib$ 问题仅能在另有统一图上盖且测试有共同类空半轴时用纵向平均解决。t16w 的有质量矢量场警告适用，换轴旋回在一阶自旋有 $(k-iM)/(k+iM)$ 的非局域横尾，故不能从同侧真空配对推出跨面局域性。
