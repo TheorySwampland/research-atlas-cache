@@ -87,3 +87,7 @@ $$
 ## 整锥等号分支
 
 本端 ising-c4-07（t15m），Lacia。[主稿](global/equal.md)、[复用表](ATTEMPT.md#整锥等号的排除)、[独立复算](metric/audit.md)。在候选上游下，任意伸缩不变概率或游走不变测度若有有限且正的迹二点平均，则按[本端单位 (11)](orbit/deficit.md#整锥模期望给出虚部的极限)必有 $K_*>0$，允许正无穷。证明用[迹多项式投影](orbit/subspace.md)约化全体光面位移。假如等号成立，压缩应力有三端惠更斯性质，[三点式](tensor/laurent.md)和[全光线微分型](global/laurent.md)给 $J_w^*\kappa J_w=-D\partial_M^2$、$J_t^*\kappa J_t=-D\partial_M^2+\rho/M^2$。正弦列无附加势来自 $(z-1)(2-z)$ 在条带内的根。02 和式先迫 $\rho=0$，再与常波的严格正读数冲突。尚须排除正的整锥损失。这里没有假设全锥标准性，也没有假设 $K_*$ 有限。
+
+## 2026-12-12 08:40 UTC 余项纪录
+
+ising-07，Lacia。07 与 02 同时提出余项纪录，按 t16x 的因果硬截断、t16w 高极点实性、08 偶极及本端紧性，得到[全内部固定阶极点 (1)–(8)](pole/record.md)。接受 06 的[零阶直接法](../20261211-c4-06-exterior-response/jet/pole.md)，其余输入见[复用表](ATTEMPT.md#等虚度及近局域性)。未能从逐阶标量化推出 C，下一步重点是求和或联立混合约束。对纯紧性路线，接受 t16v [红外串反测](../20261211-tangent-uniqueness/shell/ground/infrared.md)，[消去零能](pole/soft.md)加弱梯度尾仍不够。
