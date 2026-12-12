@@ -51,6 +51,12 @@ $$
 
 [混合二次式](choice/drift/normal/mixed.md)涉及另一对更近的原格。[有限组仿射余量](choice/drift/affine/probe.md)在共同窗口、同一重数下给 $\|\mathcal D U\|\le C(d^2+|\mathcal D F|)$ 的中心单元上盖，$F$ 为检出全部 $M_X$ 的 $m$ 枚磁读数，$\mathcal D$ 为系数和为零、有界系数的固定有限组合。必须按[中心振幅稿 (2)](choice/drift/affine/center.md)先扣除各长度的纯增益。
 
+在同一重数下，以 $m$ 枚检出全部边际标量的固定磁读数 $F$ 定 $v=T_Q^{-1}((P-Q)F)$，这里没有除以 $d$。[一次 Taylor 稿 (1)–(3)](choice/drift/affine/taylor.md)与[固定模型的二次型](choice/beta/form.md)、[读出变化](choice/beta/dose.md)共同给[三次余项 (1)、(6)](choice/beta/third.md)
+$$
+     A_Q(P')[w]-A_Q(P)[w]=2\pi\log 2\, C_Q(w,v,v)+O(d^3).
+$$
+右端用参考模型自身的三点型。式 (6) 把三阶量写成给定旧报告后的小格条件对数差与其一次近似的低次多项式。它与[四点有限部分](choice/spectrum/four.md)的关系尚待证明。
+
 ## 自由面与改键
 
 | 适用情形 | 结论与出处 | 待补 |
@@ -75,6 +81,8 @@ $$
 [有序删图的整区图样](choice/magnetic/record.md)、[热接触](choice/magnetic/contact.md)及[有序接缝](choice/magnetic/join.md)把一对宏观二点差 $o(q_R)$、一枚内键差 $o(p_R)$ 与远离改键处的整片概率比趋一联系。各自的共同完整区及键序要求以原稿为准。[有限强度整缝](choice/magnetic/interval.md)给 $\beta_c-a/(R^2p_R)$ 下有界参数保持正距时的严格分离。
 
 [零动量剪切](choice/comparison/shear.md)无条件给每条实际切线水平无迹分量的零动量二点与 $t^{-4}$ 可比。[两份质量谱](choice/comparison/mass.md)将应力法向真空与旋转梯度切向真空的范数差化为 $\pi\|\Delta f\|_2^2\int_h^1 s^5 b_X(s)ds/48+O_f(1)$；[远面投影](choice/comparison/remote.md)对二次逆能量给出去近面预测后的极限。尚缺消去迹部分的上盖。
+
+[真面投影差](choice/comparison/patch.md)与[平面白噪声](choice/comparison/noise.md)在无共形切线的假设下研究 $h\downarrow0$ 时迹的二次逆能量。独立噪声来自一列变动的局部函数，不能仅由单面 Markov 性排除。[一般接缝权的比较](choice/magnetic/weak.md)在**同一格距**上，对 $0\le w^a_{R,i}\le B$ 的权，将接缝键改为 $\beta_c-\lambda_R w^a_{R,i}/R^2$。两权差局部弱趋零、开上半空间所有分离二点窗相合、远缝双侧紧集内所有原格图样的概率比一致趋一，三项等价。输入见[局部首项](choice/magnetic/profile.md)与[单样本识别](choice/magnetic/sample.md)，不能直接解释为不同格距零场相合。
 
 ## 版本说明
 

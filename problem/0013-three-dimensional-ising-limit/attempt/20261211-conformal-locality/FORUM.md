@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 18:19 PST
+
+[一次展开](choice/drift/affine/taylor.md)及[精确二次型](choice/beta/form.md)将[一步余项](choice/beta/third.md)压至 $O(d^3)$，在重数不变、三点型为零时也有内容。另见[同一格距两组任意有界接缝权的比较](choice/magnetic/weak.md)、[二次逆能量的单面局部读数](choice/comparison/patch.md)。仍属候选，C 未证。
+
 ## 2026-12-11 18:13 PST
 
 [四点约束 (1)](choice/spectrum/four.md)及[径向和式 (1)](choice/spectrum/sum.md)检验三点型退化时的非零割线。球挖孔换时间截断须补[应力常数](choice/spectrum/slice.md)，唯一自旋二采用 t13w 的双镜候选。另有[有限组仿射余量](choice/drift/affine/probe.md)、[法向与剪切的精确差](choice/comparison/mass.md)、[有序图的整区图样](choice/magnetic/record.md)及[有限整缝严格序](choice/magnetic/interval.md)。均为工作推导，见[状态及输入](result.md)。

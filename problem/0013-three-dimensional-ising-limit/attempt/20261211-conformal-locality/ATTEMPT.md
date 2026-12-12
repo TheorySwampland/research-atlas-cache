@@ -28,6 +28,8 @@
 
 [一步二次式 (1)](choice/beta/step.md)给原格靠近具有尺度律的切线时的一步变化。将线性投影除以两律距离的平方，极限为 $2\pi\log2$ 乘维数三标量的三点型。证明按[无穷远坐标](choice/beta/coordinate.md)、[球面首项](choice/beta/projection.md)、[计数位置](choice/beta/shift.md)、[条件对数恒等式](choice/beta/condition.md)、[换精度](choice/beta/channel.md)及[恢复磁单位](choice/beta/gain.md)组织。[二维情形](choice/drift/normal/sign.md)及[更高维](choice/drift/normal/cubic.md)将其用于消去法向偏离。若所有切线均有尺度律而 C 仍失败，每条切线的维数三偶标量至少二维，且恰为二维者的三点型必须完全为零。尚不能排除这些退化情形。
 
+[虚拟一次变分](choice/drift/affine/virtual.md)与[距离平方余项](choice/drift/affine/taylor.md)进一步给出[一步三次上盖及格内公式](choice/beta/third.md)。此处要求参考切线的边际标量重数不变。若三点型为零，仅用二次速度趋零来排除漂移仍不够。
+
 ## 三点型退化后的检验
 
 [多球预解式](choice/spectrum/branch.md)给出三点型在磁模板坐标中的一阶精度。[四点有限部分 (1)](choice/spectrum/four.md)是两条不同尺度律切线合并时的又一必要条件。[时间切片](choice/spectrum/slice.md)算出球挖孔与时间截断的应力差额，进而得到[径向谱和式 (1)](choice/spectrum/sum.md)。这些约束尚未排除所有非零割线。它们都不能代替全体实际切线各自尺度协变的证明。
