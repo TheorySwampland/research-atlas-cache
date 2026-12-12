@@ -14,11 +14,11 @@ These are closed algebraic cones by projectivizing $B$. The unrestricted set, de
 
 For an integer $c\ge1$ define
 $$
-d_c=\min(c^2-1,\,2mc-1),\qquad L=2(c+d_c)+1,
+d_c=\min(c^2-1,\,2mc-1),\qquad L=c+d_c+1,
 $$
 using $c^2-1$ alone for $m=\infty$. Then
 $$
-\boxed{\qquad n\ge 4L+9c+8
+\boxed{\qquad n\ge 2L+5c+8
 \quad\Longrightarrow\quad
 \operatorname{codim}_{X}\mathcal E_m>c .\qquad}
 \tag{1}
@@ -40,32 +40,25 @@ All dot products used on complex coefficients below are bilinear. Put $W(w)=\sum
 
 ## Independent energy shifts without changing the separating sites
 
-Take $a=2c+1$ disjoint pairs $(p_j,q_j)$ outside $B_0$, leaving at least one extra site outside this union and $B_0$. For $t\in\mathcal K$, let $t^j$ flip both sites of the pair. This word cannot lie in $\mathcal K$ since its coordinates on $B_0$ are unchanged. We claim that at a generic $H_0\in Y$ the matrix
+Take $a=2c+1$ distinct sites $p_j$, one common site $q$ and one extra site $h$, all distinct and outside $B_0$. For $t\in\mathcal K$, let $t^j$ flip both sites of the pair $(p_j,q)$. This word cannot lie in $\mathcal K$ since its coordinates on $B_0$ are unchanged. We claim that at a generic $H_0\in Y$ the matrix
 $$
 \left(\frac1{\ell_{t^j}(H_0)}\right)_{t\in\mathcal K,\,1\le j\le a}
 \tag{3}
 $$
 has independent rows on every subset of $c+1$ words, when such subsets exist.
 
-For a given $j$ vary a diagonal in $\mathcal D_0$ by
+For a given $j$ abbreviate $p=p_j$ and vary a diagonal in $\mathcal D_0$ by
 $$
-W(w^{(p_j)})W(z_p)+W(w^{(q_j)})W(z_q),
-\qquad z_p\perp w^{(p_j)},\quad z_q\perp w^{(q_j)}.
+W(w)W(z),\qquad w=w^{(p)}+a_0 w^{(h)},\quad z\cdot w=0,
 \tag{4}
 $$
-It is zero on every $t\in\mathcal K$ and every $t^{j'}$ with $j'\ne j$. On $t^j$ its value is
-$-2t_{p_j}(z_p\cdot t^j)-2t_{q_j}(z_q\cdot t^j)$. These linear forms in $(z_p,z_q)$ are nonzero and pairwise nonproportional as $t$ varies.
+where $a_0$ is a fixed real number large enough that $w\cdot w\ne2$. This variation is zero on every $t\in\mathcal K$ and every $t^{j'}$ with $j'\ne j$. On $t^j$ its value is $-2t_p(z\cdot t^j)$. These linear forms in $z$ are nonzero by testing $e_q$, and pairwise nonproportional as $t$ varies.
 
-For details abbreviate the two sites by $p,q$. Testing $z_p=e_q$ shows nonvanishing and forces the proportionality factor between rows for $s,t$ to be $\lambda=s_p s_q/(t_p t_q)$ if they are proportional. We would have
-$$
-s_p s^j-\lambda t_p t^j\in\mathbb C w^{(p)},\qquad
-s_q s^j-\lambda t_q t^j\in\mathbb C w^{(q)} .
-$$
-If $\lambda=1$, the $p$-coordinate in the first vector is zero, so that vector vanishes and $s=\pm t$. Parity forces $s=t$. If $\lambda=-1$, compare both identities at a site outside $B_0\cup\{p,q\}$. They force $s_p/t_p=s_q/t_q$, a contradiction.
+Indeed proportionality would give $s_p s^j-\lambda t_p t^j=\beta w$ for some scalars. The $p$-coordinate gives $\beta=\lambda-1$, and pairing with $w$ gives $2(\lambda-1)=\beta(w\cdot w)$. Hence $\lambda=1$, the two words agree up to simultaneous sign, and parity forces $s=t$.
 
 Hence for any fixed nonzero vector of coefficients $\mu$ on a subset of $c+1$ words, the linear combination of their reciprocal denominators is a nonzero rational function of the parameters in (4), for every starting diagonal. Each selected term with nonzero coefficient has a pole not shared by the other terms. The $a$ sets of parameters are independent. In the product of $\mathcal D_0$ with all parameter spaces, on the open set of nonzero denominators, vanishing of the combination in every column costs at least $a$ dimensions for fixed $[\mu]$. Allowing $[\mu]$ to vary costs at most $c$ dimensions. This rank-failure condition is the inverse image of the corresponding condition on $\mathcal D_0$ by the surjective linear addition map, so its codimension there is at least $a-c=c+1$. There are only finitely many subsets, and $Y$ has codimension at most $c$ even in $\mathcal D_0$. This proves (3) on a nonempty open part of $Y$.
 
-At such a point choose quartic involutions $U_j$ that flip exactly $p_j,q_j$, by using one Majorana at each and both at one additional site. The family
+At such a point choose quartic involutions $U_j$ that flip exactly $p_j,q$, by using one Majorana at each and both at one additional site. The family
 $$
 H(x)=H_0+\sum_j x_j U_j
 \tag{5}
@@ -102,7 +95,7 @@ Normalize $\mu_\nu$ and extract a limit $\mu_0\ne0$ in the common coordinate lab
 
 ## Markers built from linear relations
 
-Choose a site $f$ where $s_f=t_f=\tau$. There is such a site since the number of changes is even and $n$ is odd. Among the sites outside $B_0$, $f$, and the active pairs of (5), at least $2(b+L)$ belong to one of the two classes $t_i=s_i$ or $t_i=-s_i$, by (1). Choose $b+L$ disjoint reserved pairs from that class. For each pair $\ell=(p,q)$ write $V_\ell=t_p Z_p-t_q Z_q$. The columns of their values on $\mathcal K$ have rank at most $b$. Select a column basis $\mathcal B$ of at most $b$ reference pairs, and $L$ distinct nonbasis pairs. Use these latter pairs as indices $a'$ for the markers
+Choose a site $f$ where $s_f=t_f=\tau$. There is such a site since the number of changes is even and $n$ is odd. Outside $B_0$, $f$, and the $2c+2$ active sites of (5), there are at least $2(b+L)+2$ sites by (1). Choose $b+L$ disjoint reserved pairs, pairing separately within the two classes $t_i=s_i$ and $t_i=-s_i$. Each class loses at most one site. The extra site $h$ from (4) need not be excluded here. For each pair $\ell=(p,q)$ write $V_\ell=t_p Z_p-t_q Z_q$. The columns of their values on $\mathcal K$ have rank at most $b$. Select a column basis $\mathcal B$ of at most $b$ reference pairs, and $L$ distinct nonbasis pairs. Use these latter pairs as indices $a'$ for the markers
 $$
 W_{a'}=V_{a'}-\sum_{\ell\in\mathcal B} c_{a'\ell}V_\ell ,
 $$
@@ -149,7 +142,9 @@ Consequently for each of the finitely many groups there is a value of its parame
 
 ## Dimension contradiction and application
 
-For those $\nu$, rank at most $R$ in (7) forces the vanishing of the selected scalar evaluations in at least $L-R$ different blocks. The parameter spaces are independent and each chosen function is a nonzero rational function of one group's variables, regular at the chart origin. This condition has codimension at least $L-R=R+1$ in (8), by a finite union over the possible vanishing blocks. The dimension inequality applied to the fixed-functional germ through $H_\nu$ instead gives a component in the slice of codimension at most $R$. This contradiction proves (1).
+Fix such a $\nu$ and write $C$ for the chosen branch of codimension at most $R$. Crucially, the equations (6) with $\mu=\mu_\nu$ hold on the **entire** slice (8) near zero. The kernel and complementary splitting is unchanged, so $DS_\nu(H_\nu(T))[A]$ is the fixed kernel block of $A$. Its pairing with $\mu_\nu$ is zero at the origin and hence throughout this slice.
+
+Take a component of the inverse image of $C$ by (8) through the origin. At a generic point of this component let $j_0$ be the number of nonzero selected block evaluations. It is at most $R$ by (7). The $L-j_0$ identically vanishing evaluations cost at least $L-j_0$ dimensions in the parameter space because each is a nonzero rational function in its own group's independent variables, regular at the chart origin. On the other hand $j_0$ of the defining equations (6) have independent differentials there by the diagonal Hessian minor. They cut out a smooth local ambient space of codimension $j_0$ containing both the chosen branch and the whole local slice. In that space the branch has codimension at most $R-j_0$. The graph dimension inequality for (8) at the same generic point thus bounds the codimension of our inverse-image component by $R-j_0$. The argument also works when the parametrization has a kernel. This contradicts $L=R+1$, proving (1).
 
 For [the weighted correlation theorem](contact.md), the estimate with $m=\lfloor\sqrt c\rfloor+1$ already suffices with $c=r^2$. More directly the weighted contact formula there holds whenever (1) holds with $c=r^2$ and **$m=r$**, hence for $r$ up to a small fixed constant times $n^{1/3}$. At multiplicity exactly $r$ every witness already has rank at most $r$. At any larger exact multiplicity $k$ outside $\mathcal E_r$, the image of the compression has complex dimension at least $r(2k-r)$. Otherwise its annihilator meets the rank-at-most-$r$ cone in a nonzero point by the affine dimension theorem, since that cone in $k$-by-$k$ matrices has dimension $r(2k-r)$ by the rank chart. The real Hermitian compression then has the same real rank as that complex dimension. At fixed $k$, the exact multiplicity locus is locally contained in the vanishing set of this many real Schur entries or their linear combinations with independent differentials. Hence its real codimension is greater than $r^2$. This proves the bad-set estimate used in [the contact argument](contact.md), and the remaining construction there needs only $r<\binom n2$. The contact limit still takes the interval width to zero **at each fixed size**, with no uniformity of its coefficients or weight removal along the growing-size sequence.
 
