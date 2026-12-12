@@ -72,6 +72,8 @@
 
 49. [实际锐面及整份密度 (1)](two-plane.md)把升温的片投影与平滑结论扩大到第 43 项的实参数域。[任意输出历史 (1)](history.md)给条件密度的几乎全部质量指数。[输入足迹 (1)–(3)](footprint.md)还保留实际读取的空间块数和改变历史时的指数控制。
 
+50. [按支撑展开 (1)–(6)](lift.md)、[实际面主项 (1)](coordinate.md)及[物理纤维 (1)–(4)](fiber.md)给出没有多余慢带的独立传播表示。[传递差 (1)–(3)](couple.md)、[双份演化 (1)–(4)](double.md)消去可分离的两枚支撑。[二维阈值对数 (1)](logarithm.md)和[阈值空段 (1)](opening.md)将第 45 项推进到 $[m,2m)$ 整段的总重数有限，且 $2m$ 右邻开区间的质量谱纯绝对连续。未判阈值点。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
