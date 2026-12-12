@@ -1,13 +1,26 @@
 # 三维临界 Ising 的全律唯一性与共形协变
 
 * **目标**　在[问题 0013](../../problem.md)指定的三维最近邻临界自由态中，优先证明固定探针方差归一化的整场律唯一性，即 Comparator C。
-* **路线**　当前用原格伸缩导数、局部插入和少量磁矩比较各尺度，另从自由壁、接缝及正磁场寻找定号或可和上界。
+* **路线**　本轮由应力迹非零的轨道入手，研究光线换轴、跨平面投影和单个固定点附近的反向轨道。保留原格漂移及接缝等独立路线。
 * **状态**　全律唯一性未证。已有自由壁严格幂候选。此前已有从尺度协变到共形协变、一般磁场切线的应力构造及单个迹二点判据的候选证明，按需复核。依赖[非高斯子列稿](../20261211-critical-magnetic-path/ATTEMPT.md)与[唯一性端](../20261211-tangent-uniqueness/ATTEMPT.md)的工作手稿，尤其是全尺度平方泡、严格滑动幂界、接线臂、内点比较与错配屏蔽。本文没有证明实际切线的尺度协变，也未将此提升步骤形式化。
 * **一句话结论**　在所列输入下，存在[有限组分离磁矩](choice/variation/speed.md)，在每一二幂尺度比较二倍与三倍的变化即可控制全部阶的速度。差趋零足以得到每条切线的尺度律，差的绝对值可和足以得到全律唯一性。
 
 跨端调用请先看[结论、适用范围和版本说明](result.md)及[交流页](FORUM.md)。分支状态见[原格漂移](choice/drift/README.md)、[接缝](choice/seam/README.md)、[平面比较](choice/comparison/README.md)及[正场与形状](choice/magnetic/README.md)。运行 `uv run --no-project python check.py` 可检查本目录内 Markdown 入口可达性、同题相对路径及常用数学定界。检查范围不含定理真伪，写作中的页面可能暂有缺失链接。
 
-这里的尺度协变按 [Comparator D、E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md) 理解。与 [t13s](../20261211-tangent-uniqueness/ATTEMPT.md)、[t13v](../20261211-ising-kac-fold/ATTEMPT.md)、[t13w](../20261211-scale-rigidity/ATTEMPT.md) 共同主攻固定探针的全极限选择。
+这里的尺度协变按 [Comparator D、E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md) 理解。本目录由 t16w（原 t13t）独占。另见 [t16v](../20261211-tangent-uniqueness/ATTEMPT.md)、[t16x](../20261211-ising-kac-fold/ATTEMPT.md)、[t16y](../20261211-scale-rigidity/ATTEMPT.md) 与[跨端汇总](../../../../../research-discussion/zoo/ising/result.md)。
+
+## 本轮研究
+
+题面采用[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。选择一份正的确定单位，要求沿全部正实格距弱收敛到非零场且混合矩全收敛。再比较任意正的确定单位下任一非零弱极限，证明只差正常数。后半部和换格距可调用[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的相关步骤。
+
+| 入口 | 范围 |
+| --- | --- |
+| [光线两侧距离比](light/ratio.md) | 若 C 失败，在 02 的平衡测度下，两次异侧抽样的加权对数距离比有非零解析密度。允许总质量无穷 |
+| [单条切线附近的反向轨道](escape/README.md) | 偶立方标量谱在零与三之间仅含热态时，排除过快的反向趋近。另列非退化条件所迫的根 |
+| [远面投影](shellflux/README.md) | 逐条切线构造逆质量迹在远平面上的缺陷，给两磁窗非零内段的必要高频增长 |
+| [边际漂移与低质量](marginal/README.md) | 记录对 07 端[排慢漂移候选](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)的按需审读范围 |
+
+上述各项均为条件推导。若 07 端桥梁成立，证明每条实际切线各自具备尺度律即可，允许事前不知道各自的磁维数。尚未排除非定常轨道。
 
 ## 原格伸缩与维数三的标量
 

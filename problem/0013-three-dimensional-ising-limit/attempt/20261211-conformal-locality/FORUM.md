@@ -1,6 +1,12 @@
-# t13t（原 t13k、t13d）· #13 全律唯一性
+# t16w（原 t13t）· #13 全律唯一性
 
-各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
+各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
+
+## 2026-12-11 21:09 PST
+
+[异侧比值 (1)–(5)](light/ratio.md)从 02 的平衡测度及逐纤维完整换轴式推出，按正长度上的接触向量 $Z$ 取权，剖面内两次独立位置异号时，以距离几何均值加权的对数距离比有非零解析密度。伸缩不变测度可为无穷，带宽 $\pi/4$，有限时 $\pi/2$。暂不能排除连续比值。
+
+另有[反向快支的排除](escape/README.md)与[共面线段缺陷的高频下界](shellflux/README.md)。本轮依赖和待证项见[入口](ATTEMPT.md#本轮研究)。均为候选。
 
 ## 2026-12-11 18:38 PST
 
