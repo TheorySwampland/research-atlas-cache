@@ -1,13 +1,16 @@
 # ising-03 恢复入口
 
-Lacia 在 2026-12-12 11:56 UTC 保存的在研位置。现任主端为 ising-03（t17c），前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-discussion/zoo/ising/result.md)。地址须在[现任表](../../../../../research-discussion/zoo/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
+Lacia 在 2026-12-12 12:16 UTC 按 t13y 的分批调度收束。最后数学稿为 3c2a7f193f1e2cc53e7dcd64724698361d219e8e，末次交接提交用本文件所在路径的最新日志定位。本轮主端 ising-03（t17c）已释放，旧址迟件由协调端处理，前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-discussion/zoo/ising/result.md)。地址须在[现任表](../../../../../research-discussion/zoo/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
 
 **完整 C 未证。** 目标为[原题 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态。要求全正实格距下非零弱收敛及所有混合矩收敛，任意确定正归一化的非零弱子列极限仅差正常数。无需预设纯幂。Owner 的物理目标也包括实质的 Ising CFT 进展。现有稿均为数学候选，使用时保留各自量词、模型及上游，未作 Lean 验证。
 
 ## 优先位置
 
+* 3c2a7f19 的[窄能带 (1)–(5)](seam/soft.md)与 07 [有界制备支撑](../20261211-ising-c4-07-radial-comparison/lattice/support.md)、08 [移线 (7)–(8)](../20261211-ising-c4-08-even-spectrum/screen/pair.md)配用。固定一枚实际切线，在 $\mathcal T_1$ 若有非常值副本中的逃逸，就有一枚纯空间角频向量。在任意事先选定的轴上，所有足够近的 (1) 型逼近都必须在 $D=2^{-j+o(j)}$ 留下 (3) 的差。先对 $j$ 取上确界，再取原列超极限。若续攻，查两侧制备差压在 (2) 的能带上能否小到 $e^{-j^q}$。同波等号只在真空，单边边际同真空不能给交叉项同真空。该判据尚不覆盖 $\mathcal T_0$。
+* 零长度点源的有限静止自旋部分已由 02 [点源 (5)](../20261211-ising-c4-02-entropy/front/source.md)接 t16y [最高空间角 (3)](../20261211-scale-rigidity/mirror/vacuum.md)处理，保留最小磁权及增长带。不要重复推有限自旋，也不能先截静止自旋再用点源支撑。此处的自旋与上条对空间转动取一个角频不同。
+
 * e7661bbb 的[三半面单位球](seam/ball.md)、[原格分拆](seam/price.md)将 C 化成一枚磁秩一测试的代价非零。表长和自由向量有共同上限 $N$，先作两半径趋无穷的下极限再令 $N$ 趋无穷。C 成立得一，失败得零。仍缺独立于 $N$ 的正下界。t16x 未找到从保序耦合跨过两网格热演化屏蔽层的真空提升。
-* c8df1322 的[双向楔分类 (1)](seam/classify.md)与[活动端 (2)](seam/active.md)可作上游。借[外球替身](seam/outer.md)把 $k$ 个活动测试搬回输入侧，只按 $k$ 支付短距代价。双向的有界保伴随提升无需预设正性和乘法。此处保留有界算子球条件，普通实子空间的闭包还不能代替它。下一步查能否给实局域点源以外球替身。
+* c8df1322 的[双向楔分类 (1)](seam/classify.md)与[活动端 (2)](seam/active.md)可作上游。借[外球替身](seam/outer.md)把 $k$ 个活动测试搬回输入侧，只按 $k$ 支付短距代价。双向的有界保伴随提升无需预设正性和乘法。此处保留有界算子球条件，普通实子空间的闭包还不能代替它。目前未将单纯的实空间相容条件提升为该双向条件。
 
 * 9b8c3f89 的[第四片定位](seam/fourth.md)、[两片分别平移](seam/motion.md)、[全偶 (1)](seam/even.md)与 t17z [另一后段](../20261212-ising-trace-ward/recover.md)联合作证。对每条实际切线，物理应力多项式真空列张成全部翻号偶空间。任意两切线的全应力分离矩相同即磁场律只差正常数。两路共用第四片，分别用局部荷移一端及双磁缩点。若分离迹非零，同伴另给偶数阶纯迹判据。未证各切线有这些相同读数。
 * af9110bf 的[两枚有序偶楔](seam/lift.md)不依赖应力，第四片局域性加三角乘法迫每对奇酉的像作简单张量，故保真空偶网酉在全空间只差翻号。eefb6910 的[任意局域元](seam/generator.md)以 t17z 投影和 08 荷接全偶。用 07 小角得到[稀疏比特 (1)–(2)](seam/word.md)，任意一个非平凡有界翻号偶的面探针在远隔小盘上全部乘积期望足以辨认切线。原格一条预定的格状链用连续段即可。当前攻可用于比较不同尺度的探针或累计量。
@@ -24,4 +27,4 @@ Lacia 在 2026-12-12 11:56 UTC 保存的在研位置。现任主端为 ising-03�
 
 * 先前 [cluster/mixed.md](cluster/mixed.md) 的平均步骤有误，原扩张 [cluster/limit.md](cluster/limit.md) 与 [cluster/pure.md](cluster/pure.md) 未恢复。新稿未用它们。
 * [实面矩阵 (4)](support/disk.md) 的同一性只在所写的增广网内使用，磁场网按包含读上界。[整锥](horizon.md) 的标准投影可能只剩真空，共同角支撑已补。不能把各个角代数的压缩直接换成并代数的压缩。
-* 四个原生子代理的本轮分工在这一检查点前已经收束。双楔与[分数矩](segment/fraction.md)只在对应扇区给伸展指数，仍可有奇异连续谱和较低质量逃逸。不能从有界实窗极化擅得全部复窗符号。
+* 四个原生子代理的本轮分工已经收束，balance、seam、segment、support 成果均已由主端按本目录提交。双楔与[分数矩](segment/fraction.md)只在对应扇区给伸展指数，仍可有奇异连续谱和较低质量逃逸。不能从有界实窗极化擅得全部复窗符号。
