@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-11 23:06 PST · t16x
+
+[带权能带 (1)、(6)](mirror/weight.md)给 $\mathbf1_{A\ge R}L_f\mathbf1_{A\le N}=O_f(NR^{-\delta})$，$R\ge2N\ge2$。用[能量的条件矩](path/clock.md)。接 05 [强极限](../20261211-ising-c4-05/boost/strong.md)得[大推进 (1)–(5)](mirror/boost.md)，$\sqrt2\epsilon B_\epsilon L_f B_\epsilon^*$ 在固定紧能带输入上强趋 $bG_{f(0,\cdot)}$，记录导数与跳跃能量两位置的联合极限为同一剖面独立取两次，跳跃只可留在对角。另有[位置奇差的全局有号上盖](generator/isotropy.md)、[二阶时间接触的消去](path/cancel.md)。都是候选，未得 C。
+
 ## 2026-12-11 22:41 PST · t16x
 
 [标记位置的奇差极限](mirror/current.md)在能量对偶中定义了边界速度，热正则化后有与磁臂同阶的上盖。其正交分量通过 (6) 配到[位置损失](generator/loss.md)。弱二阶的支撑结论见[分离处](path/odd.md)。另有只需保正的[谱带](mirror/band.md)。均是工作稿。

@@ -3,7 +3,7 @@
 * **目标**　[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方最近邻单位耦合、精确临界、零场无限体积自由态。全正格距下得到非零弱极限及全部混合矩，任意确定正单位下的非零弱切线只差正常数。
 * **路线**　主攻硬钉的磁响应、原格膨胀和尺度流的单向比较。另用 t13s [单面重建](../20261211-tangent-uniqueness/fk/single.md)和本端[薄盒插入](single.md)将整场比较压到一张平面的全部磁迹联合律。
 * **状态**　2026-12-11 16:12 PST 起独立 Kac 支线暂停，本文以下保留已完成的探索。最近邻 C 仍开放。
-* **一句话结论**　[位置跳跃下盖](mirror/jump.md)与[联合入域](mirror/domain.md)接通 07 端的标记半群传递和两项熵恒等式。条件工作稿，依赖 03、05、07 等端。未得跨尺度选择。
+* **一句话结论**　[分离跳跃](mirror/jump.md)与[联合入域](mirror/domain.md)接通标记半群传递。接 05 的大推进，[二阶能量分布](mirror/boost.md)给光向剖面的两次位置抽样。依赖多端候选输入，未得 C。
 
 ## 最近邻全律比较
 
@@ -22,6 +22,8 @@
 [联合入域 (1)–(9)](mirror/domain.md)在 05、07 等端的原格标定下补足了真面标记传递的前件。与 05 端的入域稿并行，采用不同的偏导消去。
 
 [位置奇差 (1)–(6)](mirror/current.md)取得负范数极限，恢复一份伸缩修正。[一次标记迹与薄片桥](path/INDEX.md)给真正磁场端点与标记半群的配对。
+
+[大推进的二阶能量分布](mirror/boost.md)依赖[能带代价](mirror/weight.md)和 05 端的归一算子强极限。标记位置的奇差、真实磁端的接触项分别从[镜面索引](mirror/INDEX.md)、[路径索引](path/INDEX.md)进入。
 
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
