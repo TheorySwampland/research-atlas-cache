@@ -19,7 +19,7 @@ $$
 \tag{1}
 $$
 
-where $\kappa=16\pi\rho_4(0)/\sqrt7>0.9719$ is the [calibration constant](calibration.md). In particular a failure of the Gaussian density limit in this range requires a positive contribution from the exact translates of $\pm f$ in a stationary remainder. Merely having a nonzero fourth moment in that remainder does not suffice. Proving $\lambda=0$ is open.
+where $\kappa=16\pi\rho_4(0)/\sqrt7>0.9719$ is the [calibration constant](calibration.md). In particular a failure of the Gaussian density limit in this range requires a positive contribution from the exact translates of $\pm f$ in a stationary remainder. Merely having a nonzero fourth moment in that remainder does not suffice. In the later [equality proof](equality.md), $w=m\pi d$ in this whole range, so the stronger bound $\lambda I_2\le D_2-m I_2$ below yields $\lambda=0$.
 
 ## Translating nonzero paths
 

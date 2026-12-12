@@ -46,7 +46,7 @@ $$
 \tag{2}
 $$
 
-In particular $|y(t)|\le1$ and $\sigma$ is finite on sets $|y(t)|\ge b$ for any $b>0$. Equality $|y(t_*)|=1$ at a single time forces $y(t)=\pm f(t-t_*)$ for all $t$. The following consequences will be proved in [the return criterion](return.md). Any departure of $m$ from $\pi\rho_*$ requires positive stationary weight on such exact translates. Excluding that weight is an open step.
+In particular $|y(t)|\le1$ and $\sigma$ is finite on sets $|y(t)|\ge b$ for any $b>0$. Equality $|y(t_*)|=1$ at a single time forces $y(t)=\pm f(t-t_*)$ for all $t$. The following consequences will be proved in [the return criterion](return.md). Any departure of $m$ from $\pi\rho_*$ requires positive stationary weight on such exact translates. The later [equality proof](equality.md) excludes this weight, since the total fourth-degree remainder then vanishes.
 
 ## A commutator bound on relevant matrix arguments
 
