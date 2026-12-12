@@ -43,3 +43,7 @@
 ## 单侧读数
 
 最新的一组是[正周期竖键与单层次序](ATTEMPT.md#正周期竖键和单层次序)。只看原格可直达 [signal (5)](shear/signal.md#不使用辅助双层的原格版本)，两枚正平台内试验的次序若相反便记录其差的正部乘积。已证若 C 不成立则有固定两枚扰动在任意小的每个固定步长上给严格异号。仍须将这种异号的渐近量压到零。只需 [bias](shear/bias.md)、[touch](shear/touch.md) 以及 t16v 的中心化平方和白噪声取迹。双层版用 [pattern](shear/pattern.md) 的精确极限和 [signal (1)](shear/signal.md) 的周期稀释。
+
+## 同尺度的相反速度
+
+主端最新入口是 [count (1)–(4)](shear/count.md)。同一时刻的瞬时符号已能检出任何非尺度切线。先看 [velocity (2)](shear/velocity.md)、[direction (2)](shear/direction.md)、[remove (3)](shear/remove.md)。若要得到 C，只需对任意两枚固定小窗把相反增量速度同时越过门槛的总对数长度压成有限。不能只用有符号积分的有界性。
