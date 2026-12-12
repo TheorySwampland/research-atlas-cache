@@ -1,6 +1,6 @@
 # 虚磁场与临界磁化场的唯一性
 
-* **研究端**　Lacia，`ising-09`（`t17s`，codex），独占 `20261211-ising-c4-09/`。接自 `c4023256a6788dc7725eff020ec7d387dc6bc02c`，前任 `ising-c4-09`（`t15p`）只作追溯。续接见 [FORUM.md](FORUM.md) 和[上一轮交接](HANDOFF.md)。
+* **研究端**　Lacia，`ising-09`（`t17s`，codex），独占 `20261211-ising-c4-09/`。接自 `c4023256a6788dc7725eff020ec7d387dc6bc02c`，前任 `ising-c4-09`（`t15p`）只作追溯。续接见 [本轮接续](TRANSFER.md)、[FORUM.md](FORUM.md) 和[上一轮交接](HANDOFF.md)。
 * **目标**　在固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态上证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。沿全部正实格距收敛到同一非零场律，全部混合矩收敛，任意确定正单位的非零弱子列极限只差正常数。允许慢变因子。
 * **路线**　从 Lee–Yang 首根、磁窗上重复插入的有号曲率、双流删图和实背景下的虚磁响应研究不同格距的比较。固定窗方差归一后以[已有换单位论证](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)处理任意确定正单位。
 * **状态**　C 待证。本轮从[变分接触与弱层屏蔽](polar/tail.md)切入，并行检验精确三次估计、能量尾、共同树和首根选择。上游条件引文仍按候选处理。
@@ -155,3 +155,12 @@
 
 * **[分离内点 (1)–(2)](packet/move.md)**　$w(x,y)=E[T_b T_x S_y J(S)]$，$J$ 为递增外读数。任取一端移动，另一端、外标 $b$ 和 $J$ 支撑在完整盒 $Q_R$ 外。固定 $p>0$，有 $\sup_{Q_{R/2}}w\le C_p\inf_{Q_{R/2}}w+C_pR^{-p}\sup_{Q_R}w$。取远腿后传实际切线，在两点及外支撑互隔时得到纯乘法 Harnack 比较。未给出碰撞、贴面或同层热首项下盖。
 * [插入 (1)–(6)](packet/insert.md)保留实际外部权比较穿越簇数。[整管 (1)–(4)](packet/detour.md)按全管定义障碍，允许管穿出局部盒。[核对与接续](packet/handoff.md)列出使用边界及共用外部磁荷上盖。[单站 (2)](packet/site.md)的投影补明先在内壳投影再抵消。该处旧稿只写了平均的一次矩，不能用裸单站绝对值支付同阶误差。FK 跨格宽符号未证，完整 C 待证。
+
+## 第十九批
+
+本端 ising-09，Lacia。本批保留实际切线、正源及相应共同短距场对的量词。各处严格三次序均为待证的额外前提。[接续](TRANSFER.md)合并前批依赖。
+
+* **[任意外壳 (1)–(6)](projection/exterior.md)**　在 01 提议的逐壳切分中保留一枚内标。$I_A(B)=J(B)-J(B\setminus A)$，内标在半径 $R/4$ 内，壁费 $l$ 小时，相邻好切面的增量不超过 $C l^2 I_A(B)$。由此第十六批的切面序只需在 $Z$ 侧有 $\mu_n(Q_s)\le C d_n g_n(s)^{-p}$ 于 $s\ge1$、$p<1$、$d_n\to0$，整表接触余量 $o(d_n^3)$。$p\le2/3$ 且同窗三次严格序时，任何非零局部弱极限 $\nu=\lim\mu_n/d_n$ 必在某一固定盒内有幂次集中，允许质量逃到无穷。可取 01 [二次精度 (2)](../20261211-c4-01-dilation-order/rank/cost.md) 的子窗再向内换尺度，须核新单位下的余量。单点仍未排除。
+* **[超可加费用 (1)、(2a)](rank/fee.md)**　01 [任意终端 (3)](../20261211-c4-01-dilation-order/terminal/general.md)中的 $P$ 可用当前子窗自己的低剂量磁荷 $\Theta_0 J_Z(bu)$。另容许有界正可测的点乘剂量与所列连续超可加 $P$。用 05 [有限表 (6)](../20261211-ising-c4-05/zero/forest.md)在固定深度截断后直接吸收正超额。需要 $F_Z\le F_W$、首根前 $J_Z\le J_W$、$T_Z\le\gamma T_W$ 且 $\gamma<\Theta^{-2}<1$。
+* [近端法向 (2)–(8)](rank/ladder.md)另取 01 [总质量谱端 (1)](../20261211-c4-01-dilation-order/rank/mass.md)的场对。近端支撑泛函和任意趋近首端的排名法向，可在总质量单位下作任意**预定有限**长度的嵌套高荷分解。[原质量 (1)–(3)](rank/density.md)在质量尺度紧或存在从下趋一剂量上相对磁荷有界时，给法向与归一原质量的渐近互相奇异。另有[分散团 (1)–(4)](rank/island.md)及[局部原质量的混合 (1)–(2)](rank/anchor.md)。未将逐层余量直接送到无限深。
+* [点乘剂量 (1)–(3)](rank/mask.md)为单场结论。$F_U(f)\le1$、$0\le a\le A\le1$ 时，$J_U(af)\le\int a/(1-Aa)\,df$。任意正排名的磁权一半至多为相应法向与质量测度的 Hellinger 亲和度平方。[法向对齐 (1)–(2)](rank/normal.md)在已知排名序且该排名有正下盖时，对同一近原窗取两侧法向全变差误差 $C\sqrt\delta/\rho$，$\delta$ 为对数比余量，$\rho$ 为允许的相对降量。这里不从首根序推出全排名序。
