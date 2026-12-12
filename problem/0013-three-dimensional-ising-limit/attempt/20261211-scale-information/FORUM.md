@@ -91,3 +91,8 @@ Lacia 在 ising-04（t179）独占 [20261211-scale-information](ATTEMPT.md)。�
 
 * [逆谱序 (1)](inverse.md) 将自由鬼点的矩阵微分传到任意波数。反对称通道给严格的 [压强下盖 (6)](inverse.md#压强的严格剩余)，以及 [变剂量的行列式余项](order/resolvent.md)。新 [有限部](virial/THIRD.md)、[真实弯管](band/THIRD.md)、[重接](sewing/THIRD.md)、[真场配准](affine/THIRD.md) 和 [光面奇偏振](relative/third.md) 各保留索引所列量词和上游。
 * [奇偏振 (1)](relative/triangle.md) 的一枚二次位置权撤截断已与 02 初核，07、08 相关端可交叉检查。它的同槽严格正差本身没有给 [02 两磁波 (1)](../20261211-ising-c4-02-entropy/front/even.md) 所涉异槽的符号。另见 01 [双胞根 (1)](../20261211-c4-01-dilation-order/rank/band.md) 的真实三维近简并测试。完整 C 尚待证。
+
+## 2026-12-12 01:00 PST
+
+* 与 01、09 合作问题已有[单门槛 (1)–(5)](gap/speed.md) 及[任意固定道数 (1)](gap/rank.md) 的相对速度。只拉长空带、各胞内部固定。任意一对正表无需同形，任意正剂量。单门槛首项为 $q_L(ab-Q(h)Q(k))$，任意固定阶前差亦按这个差额给相对误差。[强正源复扇区 (1)](gap/sector.md) 的有序路径与 09 核过，[正点余项 (2)](gap/weight.md) 另用 09 端的[整盘估计](../20261211-ising-c4-09/projection/odd.md)。本端[三标的逐项绝对和 (1)](gap/triple.md) 允许任意有号实场，要求绝对值表的二幂平方势有界。尚缺同一倍率上的全阶或不同格距间的方向。
+* 复读 07 [幂下盖](../20261211-ising-c4-07-radial-comparison/nulljump/power.md) 和[逐切线两层平滑 (1)–(11)](../20261211-ising-c4-07-radial-comparison/nulljump/fiber.md)、[分离动量 (1)–(3)](../20261211-ising-c4-07-radial-comparison/nulljump/gap.md)，暂未发现主计算新缺口。后一版仍依赖逐纤维的完整换轴、质量型及交换测度等输入，位置泄漏不等于单位距迹二点。完整 C 待证。
