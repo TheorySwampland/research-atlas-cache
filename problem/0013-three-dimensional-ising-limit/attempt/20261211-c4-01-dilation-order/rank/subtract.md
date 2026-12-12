@@ -71,5 +71,32 @@ $$
 $$
 逐点 $K_{ij}\ge0$ 来自[三阶 (4)](../covariance/incidence.md)。故单独的逐点上盖不能无损代进 (2)，还要处理这份方差。反过来任意整窗 $K_f$ 的上盖都同时覆盖两项。
 
+## 真实磁分子的负谱
+
+与 05 端讨论后的加强。05 提出用半正定性控制真实扣除量，本端给出总位移的证明。设 $V=G(f,f)$，$e=F(f)$，$c_1$ 为原 $C$ 最大正谱（无则零）。令 $b$ 为 $C_\lambda$ 负谱的最大绝对值（无则零），$P_\lambda=\sum_j c_j(\lambda)^2$，$\lambda\ge0$。有
+$$
+ \begin{split}
+    b&\le e+c_1(\lambda)+\lambda h-c_1,\\
+    K_f&\le\|C_\lambda\|_{\rm HS}^2\le P_\lambda+b^2+V/2 .         \tag{6}
+ \end{split}
+$$
+事实上由[位移 (1)](schur.md)，$C$ 的负谱逐枚不超过真空负谱的绝对值，其平方和至多 $V/2$，故交错立即给次行。首行先在有限秩中看实数轴上的向左位移，总共为 $\lambda h$，非负半轴至少用去 $c_1-c_1(\lambda)$，$-e$ 左侧至少用去 $(b-e)_+$。按 $C$ 的谱截断并保留核上的 $u$ 分量，算子范数传极限即可。于是 $\lambda=\lambda_*$ 时 $\lambda h=d/h\le c_1$，有 $K_f\le 3P_{\lambda_*}+3V/2$。
+
+设 $J>0$，取标为一站 $y$ 除以常数，或原格远端，$I=D_f J(0)$，分别为按同一常数除过的 $G(y,f)$ 或 $|f|$。则
+$$
+   |h-I|\le J\sqrt{\Gamma-V}.
+$$
+确实原图的虚协方差减真空协方差为半正定，见 09 [实场管 (4)][tube]。在 $y$ 的对角差恰为 $q_y^2$，作 Cauchy 后可送远。现在取 $\lambda=1/J$，写 $P=P_{1/J}$。由正谱交错与负谱的上盖有 $\Gamma\le c_1^2+P+V/2$，所以 $\sqrt{\Gamma-V}-c_1\le\sqrt P$。由 (6) 得
+$$
+ \boxed{\quad
+    b\le e+2\sqrt P+I/J,\qquad
+     K_f\le -D_f^2\log H(v)\le C_0\big(P+V+(I/J)^2\big).
+ \quad}                                                            \tag{7}
+$$
+更精确地，若 $P\le V/2$ 则首式中的 $2\sqrt P$ 可换成 $c_1(1/J)$。还可反过来从过大的单枚负谱下估正谱。这里没有要求 $q_f$ 或 $J$ 有统一上盖。
+
+例如在 09 [盒列 (2)、(4)](../../20261211-ising-c4-09/projection/column.md)的稀疏体盒上，记 $m=\mu(B)$，$f=\mu\mathbf1_B$，$B$ 是任意子集，$J\gtrsim 1/g_R$。则 $V\le C m$ 由真空行和，且 $g_R^2 m^2\lesssim V$ 由全体距离上盖和二点下盖。若 $\sum f_i f_j K_{ij}\ge A m$ 且 $A$ 足够大，则 (5)、(7) 迫使 $P\gtrsim A m$。这是真实 $H(v+t f)$ 的**正**倒根平方和，不能把异常藏到负谱，尚未断言每一份 $A$ 都由一枚根承担。
+
 [real]: ../../20261211-tangent-uniqueness/field/positive-field.md
 [leg]: ../../20261211-tangent-uniqueness/transport/charge.md
+[tube]: ../../20261211-ising-c4-09/tube.md
