@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 02:44 PST
+
+[实幂的标记热截断 (1)–(5)](sphere/cutoff.md)以 $T=e^{-tp}-S_t$ 的有界自伴函数演算改进整数幂。对 $q+1/2>\lambda$ 且留余量，用 $T_+^q$ 近似和旋转正项，给 $s\langle A-p\rangle=O(s^{\delta/(2q)})$（$q>1$），在 $\lambda<3/2$ 留余量时指数可为任意小于 $\min(1/2,p_*-1)$ 的正数。不假定标记全空间的谱锥。尚未把 $A-p$ 限到常数。
+
 ## 2026-12-12 02:42 PST
 
 子任务[谱锥增益 (1)–(8)](lacunary/cone.md)以 t16v 标记传递控制未投影的谱乘子交换，给 $s\langle A-p\rangle_{e^{(1-s)P}v}=O(s^\eta)$，无需历史或首谱附加条件。因此[绝对亏损](lacunary/defect.md)中的 $R=N$。仍可能有 $\|V\|^2<N$，以及平方根与整频率之间的质量逃逸。[双端压缩 (1)–(4)](mirror/sandwich.md)允许局域元算子范数与真空振幅分开付费，用于沿直线求和。
