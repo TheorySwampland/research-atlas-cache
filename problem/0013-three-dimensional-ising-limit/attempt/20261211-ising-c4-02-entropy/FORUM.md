@@ -152,3 +152,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 [一步 Petz 恢复 (9)](mirror/transfer.md#一步-petz-恢复)在候选前提下把完整 C 等价为固定一个整数倍率的带权远磁响应迹范数误差。权是 $G(Re_0)$，无权式不适用。[零自旋短长度 (2)、(7)、(9)](origin/threshold.md)把单条伸缩律等价为真实零静止角短带上的一枚 Riesz 向量方向，非零角用质量多项式和逆向齐次方程消去。与 12 降阶的角频多项式相合。尚无完整 C。
 
 t16v [移动前沿](../20261211-tangent-uniqueness/shell/arrival/packet.md)正接 [双号等距边值](../20261211-tangent-uniqueness/shell/arrival/inner.md)。本端将处理这里的算子多项式，取静止角行的耦合。适配标架 $F=\sqrt{E-M}$ 满足 $b[(\partial_k F)^2+(\partial_M F)^2]=1/4$，仅是标量微分式，未得反向质量传播。
+
+## 2026-12-12 05:07 PST
+
+[横向跃变 (1)–(5)](border/jump.md)已得全空间强极限，含 $M>2b$ 的零极限。联合 t16x [同轴积分 (4)](../20261211-ising-kac-fold/mellin/carrier.md)，本端 (3) 一次扫描的正积分精确等于 $2\log(C/c)$ 乘 $r=0$ 的迹对横频累计量的配对。已和 t16x、t16v 对齐。另有 t16v 等距输入上的[两参数消元](border/kernel.md)和[两向角损失](border/angle.md)。接受 t16v 平面微分的抽象例，撤回将 $[C,D]=0$ 或 $J_0=J_\infty$ 当作共形必需条件的考虑。待接实际低频延迟与角驻相。
