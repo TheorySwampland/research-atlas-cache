@@ -120,3 +120,4 @@
 * [跨端讨论与边界](FORUM.md#2026-12-12-0813-utc-讨论收束)列出这轮接受与放弃的判断。新入口含[真面小片](evolution/spot.md)、[单轴角平均](sector/angular.md)、[两次极限与压力](energy/phase.md)、[应力片反测](difference/stress.md)及[单格键判据](stationary/bond.md)。
 * [正钉覆盖](zero/cover.md)、[复鞅差](zero/martingale.md)、[清环相位 (1)–(2)](zero/barrier.md)按真实磁荷控制清洁环中任意站集全正相位。允许逼近首根。另有[背景压壁方向式 (1)](zero/direction.md)，需要辅助壁相位小。
 * [真迹单高度检验](difference/README.md#真迹)用三点一次、三次、五次配对辨认双层法向流，恢复单层零动量迹。例外高度至多离散，未有一般符号。另有[等厚票带 (1)](stationary/ballot.md)的原格严格次序判据。
+* [磁荷与任意壁](zero/README.md)去掉清洁环的限制。对首根前的非负虚源，均分磁荷的壁距加权积分小，即得任意壁全正相位、每个方向导数及全部图样的奇偶上盖。格上允许壁与源相交。切线上只传固定壁表的上盖。

@@ -38,7 +38,7 @@ $$
 复协方差的删图公式为
 $$
   \Gamma^{G'}_{jk}(z)=G'_{jk}
-       E_K\left(\frac{Z_{G'-K}(z)}{Z_{G'}(z)}\right)^2 ,
+       E_K\left[\left(\frac{Z_{G'-K}(z)}{Z_{G'}(z)}\right)^2\right] ,
 $$
 其中 $G'_{jk}$ 表余图的零场二点。故每一项均在 $|\arg|\le4B$ 的扇形内。对下文所需的复到实比较，还要核对模的下盖。记
 $$

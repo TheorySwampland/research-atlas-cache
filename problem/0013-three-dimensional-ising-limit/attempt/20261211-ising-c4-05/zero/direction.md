@@ -16,7 +16,17 @@ $$
 $$
                  \exp\!\left(\mathrm i\sum_{j\in T} v_j\sigma_j\right).
 $$
-余图全正作用的相位加上 $\sum_{j\in T}v_j$ 恰为 $\Phi_T(v)\le\Phi_P(v)\le B$。两项各自非负，余图上原有扇形证明保持。沿图样向上改变，新增相位的实值提升也非减。可把图样各坐标从 $-1$ 连续增到 $1$，相应邻场与直接相位同时线性变化，因此 $\Delta U_T\ge0$ 及 $|\Delta L_T|\le C B\Delta U_T$ 仍成立。新增相位不依赖 $w$ 方向，$\Delta X_T,\Delta Y_T$ 的比较及整份复鞅差均未变。
+准确地，记 $a(\xi)=\sum_{j\in T}v_j\xi_j$，在余图取 $A^*(h)=Z_{G'}(h+\mathrm i v)/(Z_{G'}(h) Z_{G'}(\mathrm i v))$，则
+$$
+             A_T(\xi)=\frac{e^{\mathrm i a(\xi)} A^*(h(\xi))}
+                    {E[e^{\mathrm i a(\sigma_T)} A^*(h(\sigma_T))]} .
+$$
+分母为全图与余图的正特征函数之比，真实平均取原无场边际。余图全正作用的相位加上 $\sum_{j\in T}v_j$ 恰为 $\Phi_T(v)\le\Phi_P(v)\le B$。两项各自非负，余图上原有扇形证明保持。沿图样向上改变，新增相位的实值提升也非减。可把图样各坐标从 $-1$ 连续增到 $1$，相应邻场与直接相位同时线性变化，记 $\theta=\arg A_T$、$\omega=\log|A_T|$，则 $\theta'\ge0$ 且 $|\omega'|\le\tan(4B)\theta'$。由
+$$
+ U_T'\ge L_T(1-\tan B\tan(4B))\theta',\qquad
+     |L_T'|\le L_T(\tan B+\tan(4B))\theta'
+$$
+直接得 $\Delta U_T\ge0$ 及 $|\Delta L_T|\le C B\Delta U_T$。这也给出未压壁时同一递增性的直接证明。新增相位不依赖 $w$ 方向，$\Delta X_T,\Delta Y_T$ 的比较及整份复鞅差均未变。
 
 ## 格上小盒
 
