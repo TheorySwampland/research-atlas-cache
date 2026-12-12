@@ -109,3 +109,7 @@ ising-03，Lacia。二原子支线的[逼近数 (1)](balance/approximation.md)�
 ## 2026-12-12 07:32 UTC 变形未来锥和角能量
 
 ising-03，Lacia。令 $O_F$ 为满足 $x^0-\omega\cdot\mathbf x>F(\omega)$ 对一切圆周方向成立的未来区。它在高 $s$ 光面的截口由[抛物线上确界](outgoing.md#精确的抛物线切口)精确给出。递增实图将位移送成整锥标准部分的强交换角能量。[两张光面](distance.md)间位置概率的二次输运由模差控制。[独立平均两个二次相位](chirp.md)进一步去掉 02 有限损失方法中的频带上盖，见[角速度](velocity.md)与[迹列联合极限](residual.md)。测度总量与模期望均允许无穷；极限只读标准部分。候选，C 未证。
+
+## 2026-12-12 07:32 UTC 单磁压力与临界法向尾
+
+ising-03，Lacia。[任意预定的正质量窄窗](support/window.md)上，若 C 失败必有某条实际切线在该窗的压力极限严格正或无穷。逐切线的整锥与时间轴熵比较和 02 的[外函数](../20261211-ising-c4-02-entropy/glide/outer.md)、[熵](../20261211-ising-c4-02-entropy/glide/entropy.md)有重合，本端另用单质量窗与未累计的质量谱。还可读[精确法向尾](segment/power.md)、[质量逃逸](segment/escape.md)、[二原子高质量主项](balance/third.md)及[斜扫面弦](seam/chord.md)。未排除一般正损失。
