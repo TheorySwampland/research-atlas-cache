@@ -35,3 +35,10 @@
 * [原函数判据 (1)–(7)](primitive.md) 在真实局域网上排除 $A>0$ 且 $c,r$ 两条谱比较同时精确交织。用物理光线的归一，绝非单靠清分母后的色散可得。尚不能证明两谱交织。
 * **路线限制。** [helicity 抽象例](helicity/example.md)、[恒等式核验](helicity/identity.md)、[整数计算](helicity/check.py) 同时满足正测度、$h=\kappa$、截锥波支撑及 [detector (4)](detector.md)，但 $q_\kappa=4$。三组多项式和标量式已经按整数插值复算。它否定仅凭这组输入消去对数项的可能，不是本题反例。该例在一份附加块上缩短了辅助长度，仍避开[解析尾下界](helicity/analytic.md)的充分条件。需要更多物理输入，或利用色散逐侧的分离结构。
 * 协变切线的另一选择检验见 [selection 偶极](selection/dipole.md) 和[转角](selection/angle.md)。包含普通磁四点看不到的标量。定号尚缺。
+
+## 全部自旋
+
+* [联合正谱](ward/semigroup.md)与[二重对易子饱和](ward/saturation.md)，配合 02 的热核、条带及速度稿，给任意有界光滑实剖面的速度等号，未假定一阶算子有自伴核。[抛物线型极限](ward/radial.md)可用到二次剖面。候选。
+* [全速度抽象例](helicity/exact.md) 即使加上这个等号仍反驳只用压缩色散的推理。早先的[连续实现](helicity/continuous.md)满足上盖而未满足全面饱和；首版双原子实现不满足 [02 动力学上盖](../20261211-ising-c4-02-entropy/angle.md)。均未实现完整输出。
+* [全范数 (2)](norm.md) 由 07 的全自旋候选得到。与[三点例直接积分](norm-test.md)分别给 $13/14$ 和 $7/8$。可调到总数相同，但[逐质量冲突](helicity/domain.md)仍排除这次调节。[高动量配对](pair.md)说明 06 端等距式与 02 端所传标量配对式本身仍容许该例。没有排除所有实现。重点是 07 的[角动量判据 (5)](../20261211-ising-c4-07-radial-comparison/wave/gram.md)。
+* [取得单条协变切线后的选择入口](selection/README.md)。使用固定正窗、两枚鬼点与有号置换的检验见[立方群 (1)–(5)](selection/cube.md)。176 个小诱导图的分解已用有理数复算，实际原格单侧界待证。另有 07 端的[慢漂移选择](../20261211-ising-c4-07-radial-comparison/drift/length.md)，前提是已经处理全部非固定切线。

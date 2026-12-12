@@ -37,3 +37,7 @@
 [helicity 反例](helicity/example.md) 满足本端 [detector (4)](detector.md) 和谱测度条件，含 $h=\kappa$ 及零位置无原子，但对数系数 $q_\kappa=4$。已用[整数核验](helicity/identity.md)检查。这是抽象内部谱模型。未实现局域场，也未核验清分母前的逐侧减项。不要把仅有多项式总歧义的公式当成足够消项。
 
 [ward 索引](ward/INDEX.md) 现有增广网上的 $h=\kappa$ 候选证明。[primitive (2)](primitive.md) 从真实光线通量给额外限制，排除两份完全精确交织。本端继续查真空变化式对其他谱块的制约。
+
+## 全部剖面与全部输出
+
+[二阶速度饱和](ward/saturation.md)用两个交换正生成元的[向内包含](ward/semigroup.md)。[全速度例](helicity/exact.md)仍满足这个等号及应力三偏振的压缩色散。[高动量检验](pair.md)还验证了 06 的能量等距式。加入 07 的任意输出要求，[全范数 (2)](norm.md) 与[角分布 (6)](norm-test.md)给同一比值 $13/14$ 与 $7/8$ 矛盾。调整一组权重能匹配总数，[逐质量版本](helicity/domain.md)仍排除改例。候选，尚缺从全向量式消去任意余项。
