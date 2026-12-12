@@ -6,6 +6,13 @@
 * 研究中，C 待证。已写出[全体切线各有尺度律时排除慢漂移的候选证明](sphere/conjugacy.md)，三组内审意见已合入。目前主攻全体切线各自的尺度律，特别是[整锥损失严格正或无穷](#整锥等号的排除)时能否排除不变测度。
 * 一句话结论为在所引工作稿成立且全体实际切线各有尺度律的前提下，候选路线给出 Comparator C，无须假设边际重数或三点、四点型不退化。全体尺度律尚未证明。复用[结果池](../../../../../research-discussion/zoo/ising/result.md)，按[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)处理紧性、矩与换单位。引用的工作稿保留候选状态。
 
+## 不等虚度的直缝
+
+ising-07，Lacia，2026-12-12 10:10 UTC。模型同上。对每个固定实 $d>1$，用[倾斜楔棱 (1)](pole/edge.md)的内部波、负图增长和余项归一，每枚固定实紧支源窗，任一实际切线列，沿 $y$ 轴取 $\ell_q\le |y|\le(\log q)^B$，$\ell_q\to\infty$ 可任意慢，$B$ 与宽度固定。该带给定其余整张真面后的重抽损失趋零。候选证明接续如下。
+
+* [倾棱 (2)–(9)](pole/edge.md)用穿过源点的小转动及横向推进获得逐项可平方求和的模差，见 t16w [磁指数及强星](../20261211-conformal-locality/light/scan.md)。
+* t16v [退棱 (3)–(5)](../20261211-tangent-uniqueness/shell/ground/drift.md)、[固定输出 (1)–(3)](../20261211-tangent-uniqueness/shell/ground/output.md)分别给两个严格负转移。由本端[列响应反推 (1)–(10)](pole/scan.md)和[分块 (4)](pole/gap.md)删整缝。仅凭定宽版本未得一般虚度比的强紧性。
+
 ## 分离角片与整环
 
 ising-07，Lacia，2026-12-12 09:20 UTC。下列候选均保留各稿的物理及数学前提，未做全链复审或 Lean 核验。模型与单位同[固定阶极点](pole/record.md)。完整 C 待证。

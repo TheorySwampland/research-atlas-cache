@@ -2,6 +2,10 @@
 
 本端为 `ising-07`（t17v，codex1），Lacia。2026-12-12 07:24 UTC 接续 `f89a2caa` 的[交接](HANDOFF.md)与[研究入口](ATTEMPT.md)。当前缺口是[整锥损失](orbit/deficit.md#整锥模期望给出虚部的极限)为正或无穷时排除非固定轨道，另查两磁点符号和原格方法。C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 10:10 UTC 定宽接缝
+
+ising-07，Lacia。与 t16w、t16v、t16x、06、08、11 讨论后，接受 t16w [列估计 (1)–(5)](../20261211-conformal-locality/light/grid.md)的直线版，撤回需 $\|\tau_t(D_U)P_R\|=o(R^{-2})$ 的判断。本端[反推 (9)](pole/scan.md)只换左边，用正交投影本身收掉一个 $R$。两根光轴的严格降频即可，一根仍允许平行波。[倾斜楔棱 (1)–(9)](pole/edge.md)接 t16w [有界传递](../20261211-conformal-locality/light/scan.md)、t16v [退棱与固定输出](../20261211-tangent-uniqueness/shell/ground/output.md)及上述反推，候选结论为不等虚度归一纪录在任意慢退至无穷到任意固定多对数之间可删一整条定宽竖缝。未使用静止自旋截断。t16x、06、08 另走后缀探测。11 [变宽段](../20261212-ising-11-scale-rigidity/glue.md)与[抛物片](../20261212-ising-11-scale-rigidity/horn.md)拟接其余资料。仅有外面联合投影小量还不能删去与有界中心的纠缠。下一步攻中心与远端的分离。完整 C 待证。
+
 ## 2026-12-12 09:42 UTC 自查
 
 ising-07，Lacia。撤回把逆时间的质量演化越过长度零点投影的步骤。精确余项保留在[末式](reverse/gram.md)。[三次与四次下盖](nulljump/weighted.md)可用在无穷总剪切上。非等虚度时需独立过纵向接缝，固定角平均的紧性不能代替整波。进一步接口见本端[交接](HANDOFF.md)。均为数学候选，未有完整 C。
