@@ -78,7 +78,7 @@ $\|\mathbf1_{a\asymp A}H^{(*)}P\|\le C q^C A^{-1/2}$，见本端[两岸差 (2)][
 
 ## 截断宽度的导数
 
-把 $\psi(qu)$ 改为 $\psi(u/r)$，$c/q\le r\le C/q$，$0<c<C<\infty$ 固定。(2)–(4) 一致保持。更可对任一固定整数 $j\ge1$，用 $(r\partial_r)^j\widetilde T_s^\sigma$ 代替 (2) 的 $D_s$，仍成立。确实空间窗改为 $[(-x\partial_x)^j\psi](u/r)$，在零的邻域恒零，频率卷积核的零次矩也消失。按 $qr$ 在紧段的一致 Schwartz 半范数用 (3) 的 Taylor 估计即可。故 07 [四分之一圈](../../20261211-ising-c4-07-radial-comparison/pole/diamond.md)所用的一阶宽度导数在两负图上可取任意预定负幂。
+把 $\psi(qu)$ 改为 $\psi(u/r)$，$c/q\le r\le C/q$，$0<c<C<\infty$ 固定。(2)–(4) 一致保持。更可对任一固定整数 $j\ge1$，用 $(r\partial_r)^j\widetilde T_s^\sigma$ 代替 (2) 的 $D_s$，仍成立。确实空间窗改为 $\big((-x\partial_x)^j\psi\big)(u/r)$，在零的邻域恒零，频率卷积核的零次矩也消失。按 $qr$ 在紧段的一致 Schwartz 半范数用 (3) 的 Taylor 估计即可。故 07 [四分之一圈](../../20261211-ising-c4-07-radial-comparison/pole/diamond.md)所用的一阶宽度导数在两负图上可取任意预定负幂。
 
 ## 倾楔与两岸
 
