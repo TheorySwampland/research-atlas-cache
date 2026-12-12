@@ -80,9 +80,11 @@ $\xi$ 为面磁迹，$V$ 为[单腿磁速度 (1)–(6)](traceprobe/velocity.md)�
 
 ## 其他可复用部分
 
-[真面双端压缩 (1)–(4)](mirror/sandwich.md)对光线局域元分别支付真空和算子范数。[光向原函数及降阶](mirror/lower.md)以真实局域低量纲张量为输入，给秩至少四的降阶。三阶仍有缺口。
+[真面双端压缩 (1)–(4)](mirror/sandwich.md)对光线局域元分别支付真空和算子范数。[光向原函数及降阶](mirror/lower.md)以真实局域低量纲张量为输入，给秩至少四的降阶。[真面观测](mirror/observe.md)及[三阶光线 (4)](mirror/third.md)进一步将三阶降至二阶。仍需在应用时证明具体角阶真的给出相应局域张量，二阶尚未识别。
 
-* [双镜磁秩 (1)](mirror/rank.md)用于 06 [同虚度 (2)–(3)](../20261211-c4-06-exterior-response/jet/hard.md)。两镜情形有幂次余量，[三镜全奇 (1)](sphere/octant.md)说明按相同反射字符逐个磁单项式换号仍不能得到自配对非负锥。一般 $j\ge3$ 的目标 $(r/R)^j g(R)/g(r)$ 仍缺。[无质量界](mirror/massless.md)的较弱余量不能顶替。
+[盘外磁点的模带](traceprobe/thermal.md)给任意 $0<p<1/2$ 内紧段负模幂的远荷强极限，含对数模矩。未得闭端控制。
+
+* [双镜磁秩 (1)](mirror/rank.md)用于 06 [同虚度 (2)–(3)](../20261211-c4-06-exterior-response/jet/hard.md)。两镜情形有幂次余量，[三镜全奇 (1)](sphere/octant.md)说明按相同反射字符逐个磁单项式换号仍不能得到自配对非负锥。对未建立真菱形点型条件的一般 $j\ge3$，目标 $(r/R)^j g(R)/g(r)$ 仍缺。[无质量界](mirror/massless.md)的较弱余量不能顶替。
 * [镜面分支](mirror/README.md)并收录虚源屏障、逆二点及有限图。单由两个 Pick 商控制热留数的猜想已撤回，见 [01 反测](../20261211-c4-01-dilation-order/polar/obstruction.md)。[热磁间距 (1)–(3)](quotient/crowd.md)结合 05 清环，给固定单位盒中首根磁留数消失但热留数保正所迫使的双重根拥挤，尚未排除此机制。圈数判据不能直接用于三维大盒。
 * [多盒响应 (1)–(4)](response/addition.md)的关键是第二奇模态误差 $O(P/d)$ 再多一正幂。已按调用顺核 05 [双层障碍 (10)–(13)](../20261211-ising-c4-05/difference/obstruction.md)的外壳误差，$\Gamma(s)P(sN,RN)\asymp\Gamma(R)$ 只需逐固定尺度后传极限。该障碍不推出实际应力迹为零。
 * [线源索引](line/README.md)和[二、三倍判据](line/select.md)给独立的硬钉路线。有限读数存在，伸缩方向仍缺。[两条件均值距离](zero/distance.md)保留原格上的判据。
