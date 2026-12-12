@@ -1,10 +1,13 @@
 # ising-03 恢复入口
 
-Lacia 在 2026-12-12 11:34 UTC 保存的在研位置。现任主端为 ising-03（t17c），前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-discussion/zoo/ising/result.md)。地址须在[现任表](../../../../../research-discussion/zoo/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
+Lacia 在 2026-12-12 11:56 UTC 保存的在研位置。现任主端为 ising-03（t17c），前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-discussion/zoo/ising/result.md)。地址须在[现任表](../../../../../research-discussion/zoo/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
 
 **完整 C 未证。** 目标为[原题 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态。要求全正实格距下非零弱收敛及所有混合矩收敛，任意确定正归一化的非零弱子列极限仅差正常数。无需预设纯幂。Owner 的物理目标也包括实质的 Ising CFT 进展。现有稿均为数学候选，使用时保留各自量词、模型及上游，未作 Lean 验证。
 
 ## 优先位置
+
+* e7661bbb 的[三半面单位球](seam/ball.md)、[原格分拆](seam/price.md)将 C 化成一枚磁秩一测试的代价非零。表长和自由向量有共同上限 $N$，先作两半径趋无穷的下极限再令 $N$ 趋无穷。C 成立得一，失败得零。仍缺独立于 $N$ 的正下界。t16x 未找到从保序耦合跨过两网格热演化屏蔽层的真空提升。
+* c8df1322 的[双向楔分类 (1)](seam/classify.md)与[活动端 (2)](seam/active.md)可作上游。借[外球替身](seam/outer.md)把 $k$ 个活动测试搬回输入侧，只按 $k$ 支付短距代价。双向的有界保伴随提升无需预设正性和乘法。此处保留有界算子球条件，普通实子空间的闭包还不能代替它。下一步查能否给实局域点源以外球替身。
 
 * 9b8c3f89 的[第四片定位](seam/fourth.md)、[两片分别平移](seam/motion.md)、[全偶 (1)](seam/even.md)与 t17z [另一后段](../20261212-ising-trace-ward/recover.md)联合作证。对每条实际切线，物理应力多项式真空列张成全部翻号偶空间。任意两切线的全应力分离矩相同即磁场律只差正常数。两路共用第四片，分别用局部荷移一端及双磁缩点。若分离迹非零，同伴另给偶数阶纯迹判据。未证各切线有这些相同读数。
 * af9110bf 的[两枚有序偶楔](seam/lift.md)不依赖应力，第四片局域性加三角乘法迫每对奇酉的像作简单张量，故保真空偶网酉在全空间只差翻号。eefb6910 的[任意局域元](seam/generator.md)以 t17z 投影和 08 荷接全偶。用 07 小角得到[稀疏比特 (1)–(2)](seam/word.md)，任意一个非平凡有界翻号偶的面探针在远隔小盘上全部乘积期望足以辨认切线。原格一条预定的格状链用连续段即可。当前攻可用于比较不同尺度的探针或累计量。
