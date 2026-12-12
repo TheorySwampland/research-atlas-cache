@@ -50,7 +50,14 @@ This includes the radial derivative at $q=0$, with its horizontal normalization.
 $$
  \frac1L\sum_p\frac{1}{p^2+cQ^2}\le C/Q
 $$
-in square, uniformly on the shifted mesh; the unitary rotations on the legs do not change this estimate. For the increments insert $|e^{ipr}-1|^2$ in this sum. Splitting at $1/|r|$ gives $C\min(1/Q,|r|)$. Multiplying the two leg bounds proves (4), including any contraction scalar. These identities can first be tested against finite modes. The divided-difference products converge in CAR norm, even when individual infinitesimal mass generators are only defined on the occupation domain. The Cartan connection uses the same divided difference at zero and the planar trace just noted.
+in square, uniformly on the shifted mesh; the unitary rotations on the legs do not change this estimate. For the increments insert $|e^{ipr}-1|^2$ in this sum. Splitting at $1/|r|$ gives $C\min(1/Q,|r|)$. Multiplying the two leg bounds proves (4), including any contraction scalar. In these conventions the coefficient of the differentiated connection before the outer unitary rotations, up to a common sign, is the quadratic with Fourier terms
+$$
+ \frac1{2L}\sum_{p,p'} e^{i(p-p')x}
+ c_{p'}^\dagger(T^a_{\rm adj}\otimes\sigma_2)c_p
+           \frac{k_s(p')-k_s(p)}{p'-p},
+ \quad k_s(p)=\partial_s\big(\tfrac12\arctan(s f_Q(p))\big).
+$$
+The root shift is implicit in the matrix, and the diagonal derivative is supplied by the rotor. Establish this first for each fixed transfer. A generator truncated at angular label $R$ has difference quotients missing an $\ell^1$ tail and a boundary term $O_{n,L}(1/R)$, so the fixed-transfer quadratics converge in CAR norm. The mass rotations themselves converge strongly with adjoints by the angle-square tail, also on fixed number-form tests by the bounded Hilbert–Schmidt change. Conjugate these fixed-transfer formulas and then sum using the full resolvent factorization. This proves the pointwise estimates without requiring pointwise convergence at a moving hard boundary. The Cartan connection uses the same divided difference at zero and the planar trace just noted.
 
 Parseval gives $\|B u\|_{L^2_x}\le C\sqrt L |t|\|u\|/Q$. Averaging the squared increment in (4) over $0<r<1/P$ gives for the shell $[P,2P)$ an additional factor $\min(1,Q/P)$ in the squared estimate, since the averaged $|e^{iqr}-1|^2$ there is bounded below. Pairing shell by shell with (2) gives
 $$
@@ -89,7 +96,12 @@ $$
  d(p)=\frac{|p|+t^2\operatorname{sgn}(p) f_Q(p)}
                 {\sqrt{1+t^2 f_Q(p)^2}}-|p| .
 $$
-Its total variation is $O(t^2/Q)$ and it is zero at zero. The difference between its shifted mesh sum and its line integral, with the same symmetric large cutoff, is bounded by its total variation per color. The remaining line integral uses $\sqrt{p^2+t^2}-|p|-d(p)$. Its absolute integral is $O_Q(t^2(1+|\log t|))$, by splitting below $t$, from $t$ to $2Q$, and above $2Q$ where the leading $t^2/(2|p|)$ cancels. This proves the required scalar estimate by the Majorana half sum with infinite-line subtraction. Zero modes are retained in the bilinear, rather than differentiating their separate minimum eigenvalues. This calculation is equivalently the difference of the periodic Fourier sums (5) of [regulator](regulator.md) and the corresponding normal-ordering changes. For (8) the angles differ by $O_{Q,R}(|t|(1+|p|)^{-3})$ at infinity. The off-diagonal linear term is $t p(f_Q-f_R)=t(\eta_R-\eta_Q)$, and the remaining change is trace class of norm $O_{Q,R}(t^2 L)$. There is no change of line scalar for (8).
+Its total variation is $O(t^2/Q)$ and it is zero at zero. The difference between its shifted mesh sum and its line integral, with the same symmetric large cutoff, is bounded by its total variation per color. The remaining line integral uses $\sqrt{p^2+t^2}-|p|-d(p)$. Its absolute integral is $O_Q(t^2(1+|\log t|))$, by splitting below $t$, from $t$ to $2Q$, and above $2Q$ where the leading $t^2/(2|p|)$ cancels. In fact, writing $\Delta=\sqrt{p^2+t^2}-|p|$, the scalar per weight is
+$$
+ -\tfrac12\big(\sum-L\int dp/(2\pi)\big)d
+       +\tfrac L{4\pi}\int(\Delta-d)\,dp ,
+$$
+since the change of the vacuum term is $-\tfrac12(\sum-L\int dp/(2\pi))\Delta$ and changing back to the reference polarization adds $\tfrac12\sum(\Delta-d)$. The differences of sums and integrals use the common symmetric cutoff. This proves the required scalar estimate by the Majorana half sum with infinite-line subtraction. Zero modes are retained in the bilinear, rather than differentiating their separate minimum eigenvalues. This calculation is equivalently the difference of the periodic Fourier sums (5) of [regulator](regulator.md) and the corresponding normal-ordering changes. For (8) the angles differ by $O_{Q,R}(|t|(1+|p|)^{-3})$ at infinity. The off-diagonal linear term is $t p(f_Q-f_R)=t(\eta_R-\eta_Q)$, and the remaining change is trace class of norm $O_{Q,R}(t^2 L)$. There is no change of line scalar for (8).
 
 At each fixed $L$ the first rotation takes the massless free form domain onto the mass-$t$ domain. Indeed its residual angle from the exact high-momentum diagonalization is $O_{Q,t}(|p|^{-3})$, with energy-weighted Hilbert–Schmidt tail. The low part is finite-dimensional. The bounded radial derivative and soft-column differences in (4)–(5) preserve the other form conditions in both directions. In (8) the domain is unchanged. Thus (7)–(8) hold on the common reference form domain by approximation. No change has been made in the physical Hamiltonian.
 

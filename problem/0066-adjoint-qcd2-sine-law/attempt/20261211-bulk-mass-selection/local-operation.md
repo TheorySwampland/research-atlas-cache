@@ -116,6 +116,14 @@ $$
 $$
 Finally $|1-\prod_{j\in S}\zeta^j|\le\sum_{j\in S}|1-\zeta^j|$. A convex combination with $J$ coefficient $\zeta^k$ uses only $p(S)=k$, so (9) gives (1). The empty subset and singletons realize equality. The derivation identifies local operations only. It needs no mass coefficient, no transfer of the categorical vacuum count to the physical vacuum, and no ansatz for the charged joining.
 
+## Descent of the extremizers to the line
+
+For use in [the upper trial](comparison.md) the operations must act consistently on nested intervals of the graded net. The bosonic hypergroup operations in the cited interval theorem extend to compatible covariant operations on the stabilized local net. Alternatively their actions on the charged summands, by the same scalars in every interval, agree by transporting the charged fields with subnet unitaries. Fix on a test interval a self-adjoint odd spectator unitary $c$ and embed the graded field factor as
+$$
+ y_0+y_1\longmapsto y_0\widehat\otimes1+i y_1\widehat\otimes c .
+$$
+The two parities are indicated by subscripts. This is a normal star homomorphism by the graded product rule. The charged spanning fields in [localization](localization.md) tensored with the indicated spectator operator are of types $(a,1)$ or $(a,s)$, respectively. In the latter case one may choose $c$ to be a normalized real smeared Majorana, whose adjoint action on the even spectator is the localized fermion automorphism. Any other such choice differs by an even spectator unitary. The scalar operation preserves the displayed image by the charged spanning property and normality. Pulling back therefore defines a normal UCP map on $F(I)$ independent of $c$. The same choice on a smaller interval tests consistency on a larger one. The resulting operation on the inductive algebra preserves parity and translations, fixes $B$ and commutes with anchor color by the current multiplicative domain. In particular each singleton gives the required $P_j$ with both coefficients simultaneously attained. For $N=2$ the grading itself has the required two negative coefficients.
+
 [es]: https://arxiv.org/html/2503.13641v2
 [ew]: https://arxiv.org/html/2504.07201v1
 [gui]: https://arxiv.org/html/2505.03235v3

@@ -1,38 +1,36 @@
 # Charged lower bound from the thermodynamic joining
 
-**Scope.** Under the explicitly listed earlier analytic inputs we obtain
+For the corrected flux convention and the tangent response of [the mass comparison](response.md), we derive
 $$
  \boxed{\ \beta_k=r_k\beta_0,\quad
  \alpha_{N,k}=\frac{2(-\beta_0)}{g}\tan\!\frac{\pi}{2N}\sin\!\frac{\pi k}{N}
  \quad(N\ge3).\ } \tag{1}
 $$
-This includes the possibility $\beta_0=0$. The local multiplier theorem and localization argument are given separately. This derivation is new, subject to review, and does not certify the inherited continuum or tangent-state construction.
+Here $r_j=1-2\tan\theta\sin(\pi j/N)$ and $\theta=\pi/(2N)$. At $g=1$ the displayed normalization is literal, and at other $g$ use the dimensionful responses $\beta_k(g)=g\beta_k(1)$. This part allows $\beta_0=0$. The proof of strictness is separate.
 
-## Analytic input
+## Input to this step
 
-Write $\mathcal T_k$ for the translation-averaged physical zero-excess-density class at $m=0$ and $\beta_k$ for the minimum of its centered mass density. The following precise inputs are taken from the earlier units as hypotheses for (1). The [version record](source.md) distinguishes them from independently reviewed facts.
+The following are the interfaces to the other parts of the argument. Each is needed for the stated deduction. The new derivations aim to replace the earlier conditional physical assumptions.
 
-1. The spectral and tangent results of [bulk response][bulk], [mass tangent][mt] and [tangent mass source][source] give the ordered limits, $\alpha_{N,k}=(\beta_k-\beta_0)/g$, and a common scalar convention in which minus the centered response is a limit of the positive-weight band pairing (the pairing itself may be signed). One may use a real even smooth multiplier $\eta_Q$ with $\eta_Q^2=1-\chi(p/Q)$ by choosing the cutoff accordingly. At each fixed $Q$ the mass density is minus the sum over colors of the reflected diagonals on the common packet with Fourier transform $\eta_Q$, with the usual Parseval normalization. This follows by integrating translates of the square-root filter and using translation invariance. See [tangent cone][cone] (14)–(16). Truncating the real-space Schwartz packet to compact support converges in $L^2$ and hence in CAR norm. Band removal is **after** the thermodynamic limit, with the uniform error of [tangent mass source][source] (3)–(4).
-2. For any charged tangent family its two moduli are neutral tangent families, with even, color-averaged, locally normal chiral marginals $\varphi_R,\varphi_P$. The support projections $p_i=s(\varphi_i)$ reduce the current algebra by [the finite-slope result][support]. With $M_i=p_i F^{**}p_i$, the reflected joining is
+1. [Regulator](regulator.md), [arc](arc.md) and [response](response.md) give the ordered limits, $\alpha_{N,k}=(\beta_k-\beta_0)/g$ and the mass sign. At each fixed $Q$ the multiplier is $\eta_Q=Q^2/(p^2+Q^2)$, and each of the two legs of the common real packet has transform $\sqrt{\eta_Q}$. Its compact approximants converge in $L^2$ and hence in CAR norm. The band removal in (9)–(10) of [response](response.md) is after the thermodynamic limit.
+2. For any charged tangent sequence write $\varphi_R,\varphi_P$ for its two even, color-averaged, locally normal chiral marginals. By (11) of [comparison](comparison.md) each minimizes the canonical energy. [Mixing](mixing.md) and [support](support.md) give reduction of $p_i=s(\varphi_i)$ by the actual current groups. With $M_i=p_i F^{**}p_i$ its reflected joining is
     $$
     \chi_Z(x,y)=q_{\varphi_R}(p_R x p_R,\mathcal J(p_P y p_P)),
-    \quad q_\varphi(x,y)=\langle h_\varphi^{1/4} x h_\varphi^{1/4},h_\varphi^{1/4} y h_\varphi^{1/4}\rangle.
+    \quad q_\varphi(x,y)=\langle h_\varphi^{1/4} x h_\varphi^{1/4},h_\varphi^{1/4} y h_\varphi^{1/4}\rangle .
     \tag{2}
     $$
-    Here $\mathcal J:M_P\to M_R$ is a normal unital completely positive map with $\varphi_R\mathcal J=\varphi_P$ and $\mathcal J(p_P b)=p_R b$ for all currents. See [polar canonicality][pol], [bounded currents][fixed] (15)–(19). The pairing is conjugate linear in the first variable. In the finite Hilbert–Schmidt notation its equal-parity diagonal is $\operatorname{Tr}Z^* x^*\alpha^{|x|}(Z)x$, with $\alpha$ the Clifford grading. This follows from [chiral reflection][ref] (2)–(8) with adjointed field labels. For an odd amplitude apply the grading on one leg of the ordinary joining. On an ensemble first separate homogeneous parities and then average. The simultaneous translation and parity invariance of the joining make $\mathcal J$ covariant, by nondegeneracy of $q$ on the faithful corner. The same holds for common color rotations. We need this identity on bounded fields, not a presupposed local form for $\mathcal J$.
-3. The calibrated finite transport comparison [polar finite transport][transport] (5), (9), (10), (13)–(14) holds for the original family and both moduli. Its winding consequence is derived below.
-4. For each neutral lift $\varphi$, also $\varphi E$ is a neutral lift by [the physical cup and neutralization argument][cup] (7), independently of the zero-response assumption in that note. The equal-time invariant Wilson–CAR algebra is represented in the joint physical GNS space by [anchored coefficients][anchor] (27). Its image lies in the dynamical double commutant by the strong-star time-filter limit in [equal-time extension][joint] (6)–(7). We do not need a norm inclusion. Spatially invariant parity-even normal states in the GNS folium of a neutral tangent state remain tangent by [tangent closure][closure] (3). For a neutral lift its full canonical pairing can be realized by an ordinary neutral tangent family by [canonical realization][canon] (8c). These statements concern fixed proper intervals before extension.
-5. The opposite inequality $\beta_k\le r_k\beta_0$ is the old physical antisymmetric cup trial, with the actual sector shift, [character][char] and [endpoint descent][end]. In particular $\beta_0\le0$ is finite.
+    By (3) of [comparison](comparison.md) and (13) of [support](support.md), $\mathcal J:M_P\to M_R$ is a normal unital completely positive map with $\varphi_R\mathcal J=\varphi_P$ and $\mathcal J(p_P b)=p_R b$ for all currents. The pairing is conjugate linear in the first variable. Simultaneous translation, parity and color invariance of the joining give covariance of $\mathcal J$ by nondegeneracy in the faithful corner.
+3. Equations (12)–(15) of [comparison](comparison.md) give the broad winding and the trial $\beta_k\le r_k\beta_0$. The polar inequality of [response](response.md) gives $\beta_0\le0$ and a comparison independent of the trial's character. We use (16) of [comparison](comparison.md) for the normalized central part below.
 
 ## A winding eigenoperator for the joining
 
-Take one generating chiral winding $u$ in a fixed interval. Replacing it by its adjoint only changes the charge orientation. There are compact current unitaries $x_s$ on increasing intervals for which $u_s=x_su$ obeys
+Take one generating chiral winding $u$ in a fixed interval. There are compact current unitaries $x_s$ on increasing intervals for which $u_s=x_su$ satisfies
 $$
- \chi_Z(u_s,u_s)\longrightarrow \zeta^{\pm k},\qquad
- \chi_R(u_s,u_s),\ \chi_P(u_s,u_s)\longrightarrow1.
+ \chi_Z(u_s,u_s)\longrightarrow \zeta^{\pm k},
+ \qquad q_{\varphi_i}(u_s,u_s)\longrightarrow1 .
  \tag{3}
 $$
-Here the two latter pairings are those of the **actual** modulus ensembles. To derive (3), set $b=W_{1,I}$ in [polar finite transport][transport] (14). The left side is the calibrated center expectation. The right side is the paired action for the product of a periodic loop, a fixed coroot loop and the Weyl transform of the localized vector winding. Its chiral factor differs from $u$ by a periodic current loop, also after taking adjoints, since $u$ normalizes the current algebra. In (2) the vector action is $Z\mapsto u_s^*\alpha^{|u|}(Z)u_s$, up to the common scalar of the lift. This is the Klein correction for odd windings. More explicitly, the localized chiral factor implements the orthogonal winding with the grading twist on exterior fields when odd. The simultaneous $\alpha^{|u|}$ cancels the twist on each chirality, so this paired action implements the same vector CAR automorphism. Uniqueness up to phase follows on the full two-chirality Clifford representation. The scalar is common to the three families. On a positive modulus the displayed expression pairs to a nonnegative real number by positive congruence. Since its vector expectation tends to one, this fixes the phase in the limit. This argument retains the radial pullback until the finite-transport estimate is used. Concretely the loop product in [polar finite transport][transport] (14) is $e^{-ia f_s}d_I (w e^{iaF}w^{-1})=e^{ia\theta(x/s)}$ in its notation. The winding has been broadened, with no removal of its topological class. The current convention may replace $\zeta^k$ by its conjugate, which is immaterial in (1).
+This is the calibrated winding of (13) in [comparison](comparison.md), with its possible inverse orientation. The two canonical limits follow by the contraction inequality and their common upper bound one.
 
 For $i=P,R$, write $v_i=p_i u p_i$, $u_{s,i}=p_i u_s p_i=x_{s,i}v_i$. These are contractions initially. The contraction bound for the symmetric realization in (2), or Cauchy–Schwarz in the two canonical norms, gives
 $$
@@ -83,14 +81,12 @@ When $e=0$ all primary diagonals of (2) vanish and the claimed lower bound follo
 $$
  \sigma(x)=\varphi_R(\lambda(x)),\qquad t=\sigma(1)=\varphi_R(e)>0 .
 $$
-This is even and invariant under translations and anchor color. Indeed (1)–(2) of [localization](localization.md) and simultaneous color covariance give invariance of $a,e$ and covariance of the normalized fields. The current identification gives $\sigma|_B\le\varphi_R|_B$. The local order bound passes to the inductive algebra and yields
+This is even and invariant under translations and anchor color. Indeed (1)–(2) of [localization](localization.md) and simultaneous color covariance give invariance of $a,e$ and covariance of the normalized fields. The current identification gives $\sigma|_B\le\varphi_R|_B$. More precisely, by the central restriction argument (16) of [comparison](comparison.md),
 $$
- \sigma\le D_N\,\varphi_R E,\qquad D_N=[F(I):B(I)].
+ e_{\rm ch}(\sigma/t)=e_* .
  \tag{5}
 $$
-The constant is independent of the interval. We now verify realizability rather than identifying this functional with one of the original moduli.
-
-Let $\omega_*$ have neutral lift $\varphi_R E$. Restrict to the invariant anchored algebra in its physical GNS representation and take the cyclic subspace of its vacuum vector. On that subspace (5) gives a bounded positive commutant Radon–Nikodym operator representing $\sigma$ restricted to the invariant algebra. It is invariant under spatial translations by uniqueness. Applying its square root to the cyclic vector and dividing by $\sqrt t$ gives a translation-invariant vector state normal in the **full** physical GNS representation. It retains sector zero, and parity averaging if necessary leaves the invariant tests unchanged. By input 4 it is an actual neutral tangent state. The same strong-star time filters as in [equal-time extension][joint] identify its equal-time values with the canonical extension of that tangent state. Taking the anchored lift recovers $\sigma/t$ on all tests by color and parity averaging. The canonical pairing of this lift is therefore an admissible neutral response.
+Consequently its full canonical pairing is realized by a physical tangent sequence. The sector of that trial need not be known. By the two finite moduli in (12)–(13) of [response](response.md) its mass response is bounded below by $\beta_0$ even before choosing a neutral competitor.
 
 For a real compact packet $y=\psi(f)$, (2) and the central coefficient bound give
 $$
@@ -107,11 +103,11 @@ $$
        \ \ge\ r_k\,t\,\beta_0
        \ \ge\ r_k\,\beta_0 .
 $$
-Taking the infimum and using input 5 proves (1). The result selects the entire profile for $N\ge3$ **conditional on the analytic inputs**, without assuming a finite list of physical phases or exchanging a finite-circle derivative with the bulk derivative. At $N=2$, $r_1=-1$ and the last positivity comparison does not apply.
+Taking the infimum and using input 3 proves (1). The result selects the entire profile for $N\ge3$ given the preceding lemmas, without assuming a finite list of physical phases or exchanging a finite-circle derivative with the bulk derivative. At $N=2$, $r_1=-1$ and the last positivity comparison does not apply.
 
 ## Rank two
 
-There is a shorter conditional argument for the sole required coefficient than extracting an exact second profile. For three Majoranas the $SU(2)_2$ net is the even CAR net. The generating winding is odd, representing its unique nontrivial Neveu–Schwarz simple current. These assertions also follow by the two summands $1$ and spin one of the three-fermion NS branching. For any odd $y$ on an interval containing $u$, one has $yu^*\in B$. The support reduction and (4) thus give
+A sign suffices for the sole required coefficient. For three Majoranas the $SU(2)_2$ net is the even CAR net. The generating winding is odd, representing its unique nontrivial Neveu–Schwarz simple current. These assertions also follow by the two summands $1$ and spin one of the three-fermion NS branching. For any odd $y$ on an interval containing $u$, one has $yu^*\in B$. The support reduction and (4) thus give
 $$
  \mathcal J(p_P y p_P)=\mathcal J((p_P yu^*)v_P)
        =-(p_R yu^*)v_R=-p_R y p_R .
@@ -122,20 +118,4 @@ $$
 $$
 Since $\sin(\pi/2)=1$, this proves precisely the required shape and strict positivity. It does not need the further [earlier rank-two analysis][n2].
 
-[bulk]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/bulk-response.md
-[joint]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/reflection-ground-extension.md
-[mt]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/mass-tangent.md
-[source]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/tangent-mass-source.md
-[cone]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/tangent-cone.md
-[pol]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/polar-current-canonicality.md
-[fixed]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/current-fixed-algebra.md
-[support]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/current-jensen-support.md
-[transport]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/polar-finite-transport.md
-[ref]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/chiral-reflection-pairing.md
-[cup]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/tangent-support-induction.md
-[anchor]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/anchored-coefficient-algebra.md
-[closure]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/universal-tangent-support.md
-[canon]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/canonical-primary-realization.md
-[char]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/antisymmetric-cup.md
-[end]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/endpoint-descent.md
 [n2]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/output/n2-result.md
