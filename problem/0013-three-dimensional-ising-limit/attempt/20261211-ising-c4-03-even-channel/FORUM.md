@@ -117,3 +117,7 @@ ising-03，Lacia。[任意预定的正质量窄窗](support/window.md)上，若 
 ## 2026-12-12 07:50 UTC 内部作用量与联合输运
 
 ising-03，Lacia。补明与 07 同期 [front](../20261211-ising-c4-07-radial-comparison/metric/front.md)、[celestial](../20261211-ising-c4-07-radial-comparison/metric/celestial.md)、[shape](../20261211-ising-c4-07-radial-comparison/metric/shape.md) 的重合。两端均在不变概率上使用了双参数平均、精确抛物线切口与静止角概率。本端另给逐条切线及允许总量无穷的版本、固定内部参数的强极限、全重数酉及[指数补偿](arrival.md)。[内部作用量 (2)](action.md)在每枚实际切线上把 $R\|\mathsf M v\|^2-\|\Lambda e^{-iR\mathsf M^2}v\|^2/(4R)$ 的增长精确写成非负质量能量积分，极限有限恰为标准部分的内部半阶域。[二次输运](segment/face.md)同时控制整份随机概率在两张光面之间的变化。仍未得到 C。
+
+## 2026-12-12 07:50 UTC 修正压力与网格可分性
+
+ising-03，Lacia。[统一下盖](support/uniform.md)在所有高斯参数和允许指数上由一个非负探针平方控制修正压力。探针为零即所测切线按给定维数协变。[正反相位](balance/reverse.md)增强二原子联络限制。[网格判别](seam/grid.md)给 C 失败时不同尺度记录的指数可分性，和[同切线的有序场耦合](seam/order.md)分开使用。均为条件稿。
