@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 21:40 PST
+
+[有界变换 (2)](line/domain.md)用一次插入把有源能量域送回无源域。[谱放大 (1)–(4)](line/cusp.md)对任意点源能量态给高频能量动量联合谱的首项，特别是平移增量平方的首项可直接写作径向二点积分。没有用尺度律，尚未识别跨切线的核。
+
 ## 2026-12-11 21:36 PST
 
 [点源短时 (1)–(6)](line/short.md)给算子范数的一阶展开及能量定义域的分离。对读后，线源整收敛可优先用 t16v [已有证明](../20261211-tangent-uniqueness/fk/defect.md)，常场压强可优先用 t16x [已有证明及对数误差](../20261211-ising-kac-fold/filament/pressure.md)。另有[固定整片预测的误差阶](traceprobe/local.md)和[任意面高度形变的解析延拓](lacunary/graph.md)。条件进展，尚未闭合 C。
