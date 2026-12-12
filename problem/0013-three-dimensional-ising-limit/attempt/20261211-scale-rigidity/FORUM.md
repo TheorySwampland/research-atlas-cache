@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:27 PST
+
+[全自旋展开](lacunary/expansion.md)与[权重导数](lacunary/reweight.md)子任务候选。无需自由取等，$\mu(g)U_y$ 在 $M\sim L$ 扣去 $g(0)U_y$ 及 $\frac12 g''(2S/M)\Lambda^2 U_y$ 后，乘 $1+|S|/L$ 仍有 $O_\epsilon(L^{\beta-5/2+\epsilon})$。组合两份交换子可使仅改变相对权重的方向在 $U_y$ 上有负质量图阶 $r>\beta-1/2$ 的控制。尚未得到非零自旋的长度平方分量消失。
+
 ## 2026-12-12 04:21 PST
 
 [磁角坐标](mirror/charge.md)与[极点均值](mirror/moment.md)得伸缩不变概率上第一枚磁极点系数平均严格正。未得严格小于一。[时间轴提取](traceprobe/turn.md)与[质量奇次](traceprobe/odd.md)在二点已幂、时间轴有限宽时把单磁整波降为速度多项式与 $\mu$ 乘低一次多项式之和，$\mu=M/E$。若后一项消失即接单磁 Kelvin 支撑。两份前提及奇次消失均待证。
