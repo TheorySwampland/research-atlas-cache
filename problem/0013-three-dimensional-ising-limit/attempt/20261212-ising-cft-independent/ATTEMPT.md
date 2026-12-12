@@ -134,6 +134,10 @@
 
 80. [时间零面读数 (1)–(3)](packet-frame.md)、[末段分解 (1)–(5)](last-step.md)给[真实有限柱偶热迹 (1)](trace-pair.md)和[相对迹 (1)–(6)](relative.md)。$p_t^+(2L)-p_t^+(L)-p_t^-(L)$ 由无限面的双粒子相对迹给出，误差 $O((1+\log L)^b e^{-2mL}/L^2)$。迹在减去两项自由配对后才取。
 
+81. [相对预解式 (1)–(4)](trace-resolvent.md)的离壳界保留中心动量和能量的比。[双极点分子 (1)–(4)](trace-shell.md)等于实际弹性散射前向角核乘明确因子。仅需在一段固定的正弹性区间识别物理边缘。
+
+82. [阈值反演 (1)–(5)](hankel.md)与[压力到相移 (1)–(4)](virial.md)给 $\mathcal D_t(L)\sim2m e^{-2mL}/(\pi L\log(mL))$ 及全部固定阶逆对数项。由实际压力恢复同一场的无量纲零次谐波散射常数 $R_0(0)$。仍属同列欧氏性与第 79–81 项的候选前提之下，未假定临界尺度律。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
