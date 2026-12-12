@@ -43,6 +43,8 @@
 
 32. [正相偏差 (1)](droplet.md)给偏低的面积阶和偏高的体积阶上盖。[带权和](tail.md)后由[任意根连通集 (1)](animal.md)和[正相磁化率 (1)–(6)](susceptibility.md)去掉全部空间权，保留降温参数积分。正相极限截断磁化率几乎处处有限。
 
+33. [四副本加键界 (1)–(6)](four.md)在任意有限图的非负场上，用两项截断二点乘积上盖截断二点的单键导数。此项单独不依赖临界输入。近邻温度单位的定量问题见文末。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
