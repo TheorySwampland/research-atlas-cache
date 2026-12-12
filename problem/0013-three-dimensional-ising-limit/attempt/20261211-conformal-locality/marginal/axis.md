@@ -13,12 +13,12 @@ $$
 $$
 上标为 $a$ 时沿 $u$ 方向移动，上标为 $b$ 时沿 $v$ 方向移动。同一行的两算子非负且强对易，第一行和为 $a$，第二行和为 $b$。不同两行不交换使用。采用 $b$ 标架时 $H_f^{(b)}=bG_f$，$G_f=\int f(Y+x)\,\mu(dx)$，$Y=i\partial_k$。所谓 $a_z$ 的下标 $z$ 只标明整枚右窗，不依赖窗内坐标。
 
-记 $\Psi_\eta$ 为 $\eta(y,z)$ 涂抹的两磁点 $(0,0,y),(0,0,z)$ 作用真空并扣去真空分量的波，$\eta\in C_c^\infty(I\times J)$。它在 $b$ 标架中为不依赖 $b$ 的 $\zeta_\eta$，换轴后则为不依赖 $a$ 的同一系数。以下也写 $\Psi_{y,z}$，按 $\eta$ 测试。设 $\Pi_R=\mathbf1_{b\le R}$。先给两个公式。
+记 $\Psi_\eta$ 为 $\eta(y,z)$ 涂抹的两磁点 $(0,0,y),(0,0,z)$ 作用真空并扣去真空分量的波，$\eta\in C_c^\infty(I\times J)$。它在 $b$ 标架中为不依赖 $b$ 的 $\zeta_\eta$，换轴后则为不依赖 $a$ 的同一系数。以下也写 $\Psi_{y,z}$，按 $\eta$ 测试。设 $\Pi_R=\mathbf1_{b\le R}$。再以 $\mathcal B_r$ 表 $(1+a)^r(1+b)^r$ 的图空间，负指数仍取完备化。先给两个公式。
 
-* 对每个 $\delta<r\le 1/2$，有 $\Psi_\eta\in\mathcal E_{-r}$，且
+* 对每个 $\delta<r\le 1/2$，有 $\Psi_\eta\in\mathcal B_{-r}$。在 $b\le R$ 上此图与 $\mathcal E_{-r}$ 等价。全空间的普通能量图结论只对 $2\delta<r\le1/2$ 使用。成立
 $$
                 e^{-\epsilon a_z}\Psi_\eta\to\Psi_\eta
-                  \quad\text{于 }\mathcal E_{-r},\qquad
+                  \quad\text{于 }\mathcal B_{-r},\qquad
                            \epsilon\downarrow0 .                    \tag{1}
 $$
 * 取 $\rho\in C_c^\infty(\mathbb R)$，在 $[0,R]$ 邻域恒一。任取 $q\in\mathcal S(\mathbb R)$，包括在正半轴等于 $e^{-\epsilon p}$ 的光滑延拓。若 $\Pi_R\xi=\xi,\ \xi\in\mathcal E_{1/2}$，则有
@@ -45,23 +45,38 @@ $$
 $$
         \|\mathbf1_{D_*\le t}\zeta_\eta\|\le C t^{2\alpha}\|\eta\|_1 .
 $$
-因此在全空间按 $E^{-2r}$ 积分可行。事实上先对 $db/b$ 积分，所得权
+对 $db/b$ 先积两种图权。按 $D_*\ge1$ 及 $0<D_*<1$ 分开，直接分段积分给
 $$
-    \int_0^\infty(1+b+D_*^2/(2b))^{-2r}\frac{db}b
-       \le C_r\begin{cases}
-                    D_*^{-2r},&D_*\ge1,\\
-                    1+|\log D_*|,&0<D_*<1 .
-               \end{cases}
+ \begin{aligned}
+   \int_0^\infty(1+b+D_*^2/(2b))^{-2r}\frac{db}b
+       &\le C_r\begin{cases}D_*^{-2r},&D_*\ge1,\\
+                              1+|\log D_*|,&0<D_*<1 ,\end{cases}\\
+   \int_0^\infty(1+b)^{-2r}(1+D_*^2/(2b))^{-2r}\frac{db}b
+       &\le C_r (1+D_*)^{-4r}(1+|\log D_*|).
+ \end{aligned}
 $$
-两端分别按二幂段相加即得 $\Psi_\eta\in\mathcal E_{-r}$。
+两端按二幂段相加即得 $\Psi_\eta\in\mathcal E_{-r}$ 当 $r>2\delta$，及 $\Psi_\eta\in\mathcal B_{-r}$ 当 $r>\delta$。**纠正**　初稿在第一行求和时误用 $r>\delta$。t15m 指出高带平方代价为 $T^{4\delta}$ 后，这里保留全空间的两种不同图权。下游只在 $b$ 有上界时使用较低指数。
 
-由[共用图域](../shellflux/line.md#共用图域)，任一上述光面位移群在 $\mathcal E_{\pm r}$ 上强连续，图界随实参数至多线性。强连续性在正半阶还可直接用点共轭稿的图界 $\|K_*V_g\xi\|\le\|K_*\xi\|+b\|g'\|_\infty\|\xi\|$，结合 Hilbert 空间强收敛、图弱收敛和范数上极限。对负阶用稠密逼近。因此 $q(a_z)$ 由 Fourier 积分保持这些图空间。在 $q(\epsilon p)$ 中取 $q(p)=e^{-p}$ 于 $p\ge0$，由群强连续即得 (1)。另有
+由[共用图域](../shellflux/line.md#共用图域)，任一上述光面位移群在 $\mathcal E_{\pm r}$ 上强连续，图界随实参数至多线性。强连续性在正半阶还可直接用点共轭稿的图界 $\|K_*V_g\xi\|\le\|K_*\xi\|+b\|g'\|_\infty\|\xi\|$，结合 Hilbert 空间强收敛、图弱收敛和范数上极限。对负阶用稠密逼近。因此 (2) 可取 $r=1/2$ 的普通能量图，$q(a_z)$ 由 Fourier 积分保持此图。
+
+对 (1) 还需 $S=e^{-\epsilon a_z}$ 一致保持 $\mathcal B_{\pm r}$，$0<\epsilon\le1$。取 $a$ 标架，$a_z=a W$，其中 $W=G_{1-\chi}^{(a)}$。按[乘子公式 (3)–(4)](../midpoint/arc.md#乘子的图估计)有 $\mathcal G(W)\le C W$，因为 $1-\chi$ 非负、二阶导数有界，故 $|\chi'|^2\le C(1-\chi)$。于是
 $$
-      \|(e^{-\epsilon a_z}-1)\Psi_\eta\|_{\mathcal E_{-r}}
+             \mathcal G(S)\le C(\epsilon a)^2 e^{-2\epsilon a W}W
+                               \le C'\epsilon a .
+$$
+在固定 $a>0$ 的纤维，对 $S$ 和 $(2-S^2)^{1/2}$ 分别用该稿 (3) 后相加，恒等算子项直接相消。用 $D_*^2=2ab$ 并除以 $2a$，即得
+$$
+             \|\sqrt b\,S u\|^2\le 2\|\sqrt b\,u\|^2+
+                                                  C\epsilon\|u\|^2 .
+$$
+这在每个纤维对 $a$ 一致，乘 $(1+a)^{1/2}$ 积分、插值及对偶给出所需的图界。群图与此处的谱定义在普通向量及共同负阶图上相容，可在紧能带上逼近。又有
+$$
+      \|(e^{-\epsilon a_z}-1)\Psi_\eta\|_{\mathcal B_{-r}}
              \le C_{\eta,r,r'}\epsilon^{r-r'},\qquad \delta<r'<r .
                                                                     \tag{3}
 $$
-确实 $\|(e^{-\epsilon a_z}-1)E^{-r}\|\le C\epsilon^r$，由 $a_z\le a$、与 $a$ 强对易及 $\| (1+a)^r E^{-r}\|\le1$。取伴随再将 $\mathcal E_0\to\mathcal E_{-r}$ 及 $\mathcal E_{-r}\to\mathcal E_{-r}$ 两界插值即得。
+确实 $\|(S-1)(1+a)^{-r}\|\le C\epsilon^r$，因 $a_z\le a$ 且与 $a$ 强对易。由此得 $\mathcal B_0\to\mathcal B_{-r}$ 的相同上盖，与 $\mathcal B_{-r}\to\mathcal B_{-r}$ 的一致界插值即得 (3) 和 (1)。特别
+$\|\Pi_R(S-1)\Psi_\eta\|_{\mathcal E_{-r}}\le C_{\eta,r,r',R}\epsilon^{r-r'}$。
 
 ## 单磁波与 $P$ 截断
 

@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-11 23:19 PST
+
+[零长度排除 (1)](midpoint/exclude.md)给另一条候选推导。若有单点概率层，[窄窗](horizon/diagonal.md)和[高斯化](horizon/weyl.md)给两侧 Weyl 表示，[窄窗零旋转](midpoint/rotation.md)及[完整识别](midpoint/identity.md)把它们粘在一起。有限光段真空波可放进普通菱形，缩小矩形与 07 的统一近零质量排除冲突。另有[单枚原子](horizon/erasure.md)与[双波](horizon/bisolution.md)。这些结论不直接排除任意小宽度下有足够质量的二点邻域。
+
+[反演 (1)–(7)](light/wave.md)在所列方程与初值下由单条线段的磁质量型得到全部余弦时间，关键是改用两个正变量的对数后可将非特征面推到任意高度。负转移接口见[标量方程](marginal/transport.md)，按候选使用。另见[同频调和输入](shellflux/packet.md)、[撤截断](light/remove.md)及[反向零旋转](shellflux/turn.md)。[一般光滑剖面](shellflux/widen.md)用光向、法向动量矩形估计去掉了端点斜率限制。感谢 07 端指出[单腿的全图阈值](marginal/axis.md)，普通能量图应取 $r>2\beta-1$。有界 $b$ 上仍可取 $r>\beta-1/2$。双磁软输出及双代表证明没有使用有误的较低全图阈值。
+
 ## 2026-12-11 23:06 PST
 
 [双磁软输出 (1)](light/vertex.md)中，$B_\eta$ 是 $u=v=0$ 上两分离横磁窗的乘积。对紧局域 Poincaré 光滑、翻号偶且中心化的有界 $C$，$\|\mathbf1_{0<b\le\epsilon,\ a\le D/\epsilon}B_\eta C\Omega\|\le C_0(1+D)^m\epsilon^\nu$。可用纵推 Gaussian 及其固定虚移。切成单腿纵频时任一腿可放最后，故两份转移分别至多 $\epsilon$。先用[负频窗](marginal/negative.md)压低一腿，再用[软输出](light/soft.md)及第二次纵推对中间动量求和。需扣掉输入与输出的真空方向。
