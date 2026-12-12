@@ -61,6 +61,9 @@
 * [定点 Hilbert 概形](work/punctual.md)与[曲线投影](work/projection.md)　用 Frobenius 厚化估计通用有限代数的行列式次数，并对任意长度中心给联合局部正性界。若光滑秩一的 $k\to\infty$，某整曲线的次数 $q/k\to\infty$ 且正规化 gonality 为固定的 $r$，其几何亏格满足 $\limsup(g+r-1)k/q\le2r^{1/3}$。这些为本次推导，尚待独立复核。
 * [椭圆叶](work/leaf.md)和[覆盖曲线属界](work/moving.md)　对收缩终点的任意 ample 有理 Cartier 类 $D$，设 $d=D^3$，$l=\min_P D^2P$ 对全部 Weil 素除子取最小。证明很一般点 $\varepsilon(D;x)\gtrsim\min\{d^{1/3},l^2/d\}$，不需要 $\mathbf Q$-factorial 假设。用椭圆曲线判别式张量、横向与沿叶两层 jet，以及在曲线族参数域上对小极点求导。已作同端独立纸面交叉复核。
 
+* [一般收缩的面积条件](work/area.md)　设 $Z$ 不纤维化，$\Lambda=l/d^{2/3}$ 大于某绝对常数，则 $\widehat c_2(T_Z)D$、$c_2(X)\pi^*D$ 和 ADE 秩加权总次数都为 $O(d^{1/3})$。横截上用 Hodge 指标替代 Weil 拉回的正交等式。允许非 $\mathbf Q$-factorial。
+* [沿极点的首项](work/pole.md)　在同一面积条件且收缩为小收缩或同构时，Euler 数和收缩曲线条数为 $O(c_2(X)\pi^*D/d^{1/3})$。若 $Z$ 同时为终点，得到光滑来源的全体 Betti 数界。另给任意约化一维子概形的齐次属界。这两节已作同端独立纸面复核。
+
 ## 缺口
 
 只需为每个变形类的某个代表提供整 nef-big 线丛的统一立方上界即可推出目标。本次很一般点论证覆盖了秩一原始完整系所有非双有理情形。二重情形另有更小的单独上界。光滑秩一只剩生成元本身给出嵌入时的次数界。若采用 OpenAI 数值半丰沛性论文，任意秩的剩余充分条件是给出秩一可达 Gorenstein canonical 终点上原始 ample Cartier 类的统一立方上界。这里包含非 $\mathbf Q$-factorial 及有正维奇异集的终点，不能只处理光滑或单连通对象。
