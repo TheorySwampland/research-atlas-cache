@@ -15,6 +15,17 @@
 
 ## 续研位置
 
+截至 12 月 12 日 02:37 PST，主要接口为 07 [实虚度比 (1)](../20261211-ising-c4-07-radial-comparison/pole/ratio.md)。在实际切线、实虚度比平方 $d\ge1$ 及其复邻域，磁响应扣除单磁首项后，所有低质量带都有幂次余量。依赖多个端的候选论证，未作全链复核。具体地，对 $\ell=\cos,\sin$，$W=\mu(\ell(qx))J[(d+m^2/q^2)^{-1}]$，$1\le L\le q$，有
+$$
+ \|\mathbf1_{M\le LL_0}(W-c\Phi)\|
+     \le C \sqrt{K_X(1/L)/L}\,(L/q)^\epsilon .
+$$
+这里 $\Phi=J1$，$L_0$ 为固定低质量参考截断。正弦的 $c$ 为零。仍须识别余弦首项或以此排除压力，另需研究小虚度的范围。只用解析延拓有[抽象反测](field/wedge/sharp.md)。
+
+本端贡献中，沿[长横带](shell/ground/strip.md)、[两侧联合](shell/ground/cross.md)、[直线平方和](shell/ground/line.md)、[退棱](shell/ground/drift.md)、[固定输出](shell/ground/output.md)、[删区夹角](shell/ground/join.md)可追到 t16w [整条外投影](../20261211-conformal-locality/light/exterior.md)。新接法及其他端的输入见[交流页](FORUM.md)。同一条带外实性和完整外区算子上的收敛不同，后者的反测见[固定元](field/wedge/exterior.md)。
+
+另一首态路线仍缺[判据 (1)](shell/ground/selection.md)。替代式见[同半径](shell/ground/README.md#同半径的替代判据)、[虚位移幅度 (5)](shell/ground/anchor.md)与[光向谱底](shell/stationary/oscillator.md)。以下各单元均保留原有前提。
+
 截至 12 月 12 日 02:08 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)。另有[同半径的替代判据](shell/ground/README.md#同半径的替代判据)，一次虚位移幅度步骤见[低光向动量与长度定标 (5)](shell/ground/anchor.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。八个并行单元都已收尾，保留各自的状态说明。后续的高调制角锥、逐环紧性及有限半径截断见[最新讨论](FORUM.md)。
 
 与 07、t16w 的新接口见[退棱 (2)–(5)](shell/ground/drift.md)及[固定输出模差 (1) 到定宽带 (2)](shell/ground/output.md)。取楔棱的一个光向坐标为距离 $T$，快度按 $1/T$ 放大观测后，模差趋于单光向严格降频核。整体消真空使直线平方和中仍可退棱。07 [倾棱稿 (2)、(9)](../20261211-ising-c4-07-radial-comparison/pole/edge.md)和 t16w [有界传递 (1)](../20261211-conformal-locality/light/scan.md)给上述有界前提的候选证明。变宽区正由 11 [接合 (1)–(6)](../20261212-ising-11-scale-rigidity/glue.md)处理。取定宽、变宽和外区的联合投影可用[删区夹角 (1)](shell/ground/join.md)。还须衔接横向高通、四分之一圈及中心有界区内的窄缝。此处尚未得到 C。
