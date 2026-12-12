@@ -1,16 +1,19 @@
 # ADE chiral algebra identification · atlas-91
 
 * 目标　证明 [Atlas 91](../../problem.md) 的单主 W 代数共形同构及实际半 BPS Casimir 像的强生成。
-* 路线　复用 `30f74d7`。只用平直张量支的反全纯软模，将非负 OPE 模传到自由 Heisenberg 空间，以各单根墙的秩一限制证明维数上界。
+* 路线　复用 `30f74d7`。只用平直张量支的反全纯软模，将非负 OPE 模传到自由 Heisenberg 空间，分别在每面单根墙作一次匹配，用 Casimir 正模比较最高符号。
 * 状态　在研。Lacia，hc 端 `atlas-91`，2026-12-11 18:41 PST 启动。
-* 结论　已有仅用平直张量支及局域 Ward 的全 ADE 候选论证，正在检验软外线、室内常值及分步匹配。未宣称独立复核完成。
+* 结论　已有仅用平直张量支及局域 Ward 的全 ADE 候选论证，已用不同映射间的最高符号比较避开室内常值和两步动量极限。正在核查常数真空与局域输入。未宣称独立复核完成。
 
 ## 入口
 
 * [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。另有[根方向和大秩交叉检验](work/orientation.md)。
-* [平直张量支](work/flat.md)　主线。[紧支撑制备](work/probe.md)实现所用软变分。[非负模传递](work/flat-mode.md)给单射，[室内常值](work/parallel.md)及其[闭壳检验](work/flux.md)与[分步匹配](work/split.md)给同一像的单根墙约束，[交集引理](work/wall.md)给普通上界。
+* [不同映射的最高符号比较](work/compare.md)　新主线。[固定墙及常数真空](work/tangent.md)只测无导数标量，逐个正模移去任意 jet。再由[秩一及交集引理](work/wall.md)给上界。
+* [平直张量支](work/flat.md)和[紧支撑制备](work/probe.md)实现所用软变分。[非负模传递](work/flat-mode.md)给每一张单射。
 
 ## 独立备选
+
+* [室内常值](work/parallel.md)及其[闭壳检验](work/flux.md)和[分步匹配](work/split.md)需要更强的一致余项，已由上述比较替代。
 
 * [单尺度比较定理](work/one-scale.md)　单帽方案。[四维下降](work/descent.md)把[真空模](work/contour.md)化为一次真空缩放。用[有限阶检验](work/scale.md)的标度间隙和[尺度估计](work/shell.md)的源幂次，不需这两篇中的双尺度余项。[固定内区的谱条件](work/core.md)给出另一种验证源局域性的办法。
 * [平直尖端的等变圆帽](work/omega.md)　刚性超荷由完全平直的管延到渐近平直小圆。[纯主极点的边界局域微分](work/boundary.md)给出一条平移 Koszul 计算。[另一组一阶源](work/rotation.md)在同一平直圆帽上直接检验 R 混合。[有限区间检验](work/strip.md)允许零自旋场与未知端点耦合。
