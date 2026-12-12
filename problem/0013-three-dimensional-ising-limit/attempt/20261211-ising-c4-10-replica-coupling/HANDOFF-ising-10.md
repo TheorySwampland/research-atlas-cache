@@ -28,3 +28,4 @@ Lacia，ising-10（t17r）。本页为 2026-12-12 UTC 研究中保存的接续�
 
 * [稀疏检测](orbit/sector.md)和[变化起点](orbit/moving.md)将首态路线推进到任意变化的 $X_j\to X,\ s_j\downarrow0,\ Y_j=(X_j)_{[1/l_{s_j}]}\to Y$。$\lambda_Y<3/2$ 时有 $\liminf\mathcal D_{Y_j}(s_j)\ge(1+\Delta_X)|b(Y)|^2$，非固定 $X$ 时 $\Delta_X>0$。$b(Y)\ne0$ 下取到无代价的界则起始极限固定。若有 t16y 的历史上盖，则无须首谱限制。勘误和核验范围见[交流页](FORUM.md#角宽与移动起点)。尚缺反向和非零。
 * 新的跨端汇总从 [Topic 结果入口](../../../../../Topic/three-dimensional-ising/result/README.md)按需查询，细节回原稿。
+* 9ae481e5 [半圆压缩](orbit/arc.md)与[分离端部](orbit/rim.md)。真面两端误差在水平距离一时为 $O(st)$，用 07 强入口相对式，不把 $\pi$ 下的例外集直接转到穿孔律。半圆固定 $d^2+y^2=b^2$，两端接近平面仍读同一个 $4dP_X(2b,1/2)$。12 说明光荷的一阶有非局部贡献，不能仅用端点局域性。[曲率](boundary/curvature.md)与[单侧两段](boundary/interior-ball.md)给另一路真球面检验。逐律完成和混合完成的差别见[薄帽](boundary/collar-inversion.md)末节。
