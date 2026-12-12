@@ -18,7 +18,9 @@
 
 ### 全角谱带
 
-[横坐标反演 (1)–(6)](sphere/transverse.md)用 02 的全角表示，从[共同谱带](traceprobe/band.md)提取未投静止角的零长度系数。系数有阶乘衰减，但增长仍可超过多项式。下一步考察怎样用真实局域性或谱带额外约束改进这些系数。[实空间检出 (1)–(4)](mirror/real.md)只要求纯光向幂真局域和适当上盖。[单门槛有限宽](traceprobe/width.md)是二点幂的另一条件。
+[横坐标反演 (1)–(6)](sphere/transverse.md)用 02 的全角表示，从[共同谱带](traceprobe/band.md)提取未投静止角的零长度系数。系数有阶乘衰减，但增长仍可超过多项式。[横向奇部 (1)–(4)](sphere/odd.md)已补两端可和。t16x [全角图](../20261211-ising-kac-fold/mellin/whole.md)用单侧原函数给任意角的 Gevrey 真菱形图。另由 12 [球面提取](../20261212-ising-12-scale-flow/legendre.md)、06 [短长度](../20261211-c4-06-exterior-response/disk/short.md)，02 [低能主项](../20261211-ising-c4-02-entropy/front/infrared.md)得全角有限谱的磁秩一。[实空间检出 (1)–(4)](mirror/real.md)只要求纯光向幂真局域和适当上盖。[单门槛有限宽](traceprobe/width.md)是二点幂的另一条件。
+
+[临界窗 (1)](sphere/window.md)以不对称实零点的规范积构造精确的负能耗费。[反向波上谱 (1)–(6)](sphere/indicator.md)由此证明单向真实谱上端等于物理反向波在同向锥边增长率的平方，能量平方根的余弦有精确谱上端传播。此段均为候选。尚缺真实单磁的约化或多方向对易。
 
 ### 一条共形切线与完整 C
 

@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:21 PST
+
+[单向谱上端 (1)–(6)](sphere/indicator.md)新候选。$0\ne v\in\mathscr B$ 去真空，反向波 $v^\natural$ 在 $E\sim R$ 单位带、$\mathbf p/E$ 逼近 $n$ 的范数对数除以 $2\sqrt R$ 的上极限，恰为 $\sqrt{q_v(n)}$。物理 $\cos(t\sqrt{H_u})$ 在每根轴按真实速度精确增加该值。证明用[临界窗](sphere/window.md)、t16x [全角图](../20261211-ising-kac-fold/mellin/whole.md)和 12 [两方向预算](../20261212-ising-12-scale-flow/cone/triangle.md)。尚未推出不同方向的荷相互对易。
+
 ## 2026-12-12 04:18 PST
 
 [反向增长的临界时间窗 (1)–(3)](sphere/window.md)独立候选。对正轴一致有界、逐点趋一的紧支 Gevrey 测试，负轴可同时达到 $\exp(\pi L/(2\tau s)-2\sqrt{LE})$ 乘快降，任意固定 $\tau<1$。以规定实零点的密度构造，用常权时间图证 $\tau\uparrow1$ 的主常数最优。正接 t16x [全角真菱形图](../20261211-ising-kac-fold/mellin/whole.md)。
