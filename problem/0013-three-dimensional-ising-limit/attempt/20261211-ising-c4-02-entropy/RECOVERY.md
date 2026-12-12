@@ -1,0 +1,19 @@
+# ising-02 恢复入口
+
+`ising-02`（`t17d`），Lacia 于 2026-12-11 23:13 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
+
+## 目标与状态
+
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，当前最近一批 `307c09aa`。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
+
+## 可直接接的三个问题
+
+1. 逐切线看[偶自旋第二式](front/even.md)。$B_R=2MS/(R^2+M^2)$，$u_\eta$ 为总横动量零处两磁点波，$U_R^t=R^2\kappa(Z_R+Z_{-R})/4$。只须对每个非负分离测试 $\eta$ 证 $\lim\Re\langle B_R^2 u_{\eta/r},U_R^t\rangle\ge0$，等价于 $r>0$ 上 $\int_0^1P_X(r,w)dw\le0$。接 t16w [一阶调和矩](../20261211-conformal-locality/escape/length/average.md)与此前的[回归平衡](balance/return.md)和 07 [排慢漂移](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。[混合导数](front/mixed.md)为另一标架。各端格胞换算、矩及任意正归一化的量词见[入口](ATTEMPT.md#复用入口)。零阶同类配对严格负，二次乘子为正仍不给异槽符号。
+2. [截锥竖线](glide/vertical.md)与[质量近对角](glide/diagonal.md)是独立路径，可接[类光压缩](ray/null.md)。目标是应力迹磁压缩的对角读数上盖，未取得。涉及快速反向支的[分离传递](ray/transfer.md)有额外几何前提。
+3. [角能量](pencil/guide.md)与[无穷中心测度](infinite/README.md)保留完整转动、物理迹及有界位置乘子。一般联络的统一比较常数不依赖剪切谱总量。仍须消去 $B>0$。最需复核的是压力多乘子公式从不变概率到有限中心窗的适用性。
+
+## 易错处
+
+* [端点投影](front/mode.md)、[全轴角窗](front/profile.md)、[任意远位置](front/flux.md)、[窄层](front/thin.md)、[固定测试](front/fixed.md)、[偶自旋](front/even.md)依次使用。固定测试对压力波上的角乘子只在双磁波一端按负阶图读，禁止把 $U_R^t$ 自行放到自旋一阶域。位置右端的导数接触项不能丢。[单腿版本](isolate/phase.md)不需原测试转动链式。
+* [二粒子临界带](glide/threshold.md)和[两端分频](ray/slit.md)表明不能只用高自旋上盖排除等号。即使有尺度律，每个[远位置开窗](front/flux.md#任意开窗都有读数)也能检测到非零读数。条件不应要求所有远位置读数消失。
+* 08 的 $l=5$ 模型满足本端标量伸缩积分式，见[复核](pencil/obstruction.md)，未实现完整逐质量转动。不要用标量和式直接得矛盾。二位置排除中的额外有界性、图域与无穷总质量测度的积分要求各自独立。
