@@ -1,10 +1,10 @@
 # ising-02 恢复入口
 
-`ising-02`（`t17d`），Lacia 于 2026-12-11 23:13 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
+`ising-02`（`t17d`），Lacia 于 2026-12-11 23:55 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
 
 ## 目标与状态
 
-固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，当前最近一批 `307c09aa`。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，当前最近一批 `05d85f59`。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
 
 ## 可直接接的三个问题
 
@@ -17,3 +17,9 @@
 * [端点投影](front/mode.md)、[全轴角窗](front/profile.md)、[任意远位置](front/flux.md)、[窄层](front/thin.md)、[固定测试](front/fixed.md)、[偶自旋](front/even.md)依次使用。固定测试对压力波上的角乘子只在双磁波一端按负阶图读，禁止把 $U_R^t$ 自行放到自旋一阶域。位置右端的导数接触项不能丢。[单腿版本](isolate/phase.md)不需原测试转动链式。
 * [二粒子临界带](glide/threshold.md)和[两端分频](ray/slit.md)表明不能只用高自旋上盖排除等号。即使有尺度律，每个[远位置开窗](front/flux.md#任意开窗都有读数)也能检测到非零读数。条件不应要求所有远位置读数消失。
 * 08 的 $l=5$ 模型满足本端标量伸缩积分式，见[复核](pencil/obstruction.md)，未实现完整逐质量转动。不要用标量和式直接得矛盾。二位置排除中的额外有界性、图域与无穷总质量测度的积分要求各自独立。
+
+## 后续优先入口
+
+1. [新零向迹公式](front/magnetic.md)与[原格回归平方和](front/balance.md)，本端 `05d85f59`。单位取 $K_X(1)=1$，$H=M^2$，$L=H+z$，$J$ 是磁质量嵌入，$U_z=J[(m^2+z)^{-1}]$。全部范数和 $z$ 导数见[范数稿 (1)–(5)](front/variance.md)。$W=L^{1/2}\kappa U_z/4+(2H/L-\delta)L^{-1/2}U_z$，只用位置和磁质量，不需要应力与单磁共同分裂就能算。若 C 失败，选定回归测度有 $\int\|W\|^2/N=\int e>0$ 且有限。这里 $z=1$，$N=\int(m^2+1)^{-3}d\rho_X$，$e=j_X(1,1)/(8N)$。[角尾](front/angular.md)适用于真实应力与单磁共同分裂，不能无条件把质量平方分母换成一次。
+2. [整锥模群保持单磁](glide/reduce.md)与[有限模余项](ray/gap.md)，`cd562b77`。这是磁场自身的网，不能与增广网的投影直接交换。有限性、锥真空分离性及单磁空间的不变性尚未同时取得。[有限竖线](glide/finite.md)及[相对熵](ray/entropy.md)是逐切线的另一读数，见 `11b7f114`。
+3. [近全质量原子](infinite/ultraviolet.md)和[双大原子](infinite/pair.md)检验真实原子与很近但不同的位置。另有[同频撤截断](isolate/low.md)、[一般二次响应](isolate/quadratic.md)、[单磁热系数](isolate/magnet.md)。双磁的二阶系数尚未等同于单磁。二位置联络与转动列分别见[谱缺口](circle/gap.md)及[临界阶乘](pencil/factorial.md)。都保留额外前提。
