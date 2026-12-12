@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:31 PST
+
+[短标量的质量零点 (1)–(3)](traceprobe/germ.md)子任务新候选。无需预设二点幂。若每枚静止自旋零且支在 $\Lambda\le r$ 的内波，其单磁质量分量在半径 $r^{-2}$ 上有 $e^{C/r}$ 的偶全纯界，则单磁投影约化每根光荷。结合 12 [有限自旋稠密](../20261212-ising-12-scale-flow/finite.md)可对照区别。后者未给质量偶解析，条件待证。
+
 ## 2026-12-12 04:27 PST
 
 [全自旋展开](lacunary/expansion.md)与[权重导数](lacunary/reweight.md)子任务候选。无需自由取等，$\mu(g)U_y$ 在 $M\sim L$ 扣去 $g(0)U_y$ 及 $\frac12 g''(2S/M)\Lambda^2 U_y$ 后，乘 $1+|S|/L$ 仍有 $O_\epsilon(L^{\beta-5/2+\epsilon})$。组合两份交换子可使仅改变相对权重的方向在 $U_y$ 上有负质量图阶 $r>\beta-1/2$ 的控制。尚未得到非零自旋的长度平方分量消失。

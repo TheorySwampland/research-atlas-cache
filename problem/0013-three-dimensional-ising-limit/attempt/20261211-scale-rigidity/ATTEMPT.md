@@ -246,5 +246,6 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [反向波的光锥边界](sphere/indicator.md) | 任一实际切线，去真空共同有限谱带 | 单向上谱的精确增长公式和传播取等 |
 | [磁角极点](mirror/moment.md)、[质量奇次](traceprobe/odd.md) | 伸缩不变平均或二点幂与有限宽 | 正下盖或单磁 Kelvin 支撑的剩余障碍 |
 | [全自旋展开](lacunary/expansion.md)、[权重导数](lacunary/reweight.md) | 实际切线，光滑紧横窗 | 含 $2S/M$ 的二阶展开，纯权重方向负图 |
+| [短标量质量零点](traceprobe/germ.md) | 真实短长度与零自旋交的质量解析假设 | 单磁投影约化每根光荷 |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。
