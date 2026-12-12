@@ -69,11 +69,11 @@ When the two labels are compared, the indicator simply specifies the momentum fo
 
 ## Constructing the centered vectors
 
-We give the domain argument since weak convergence of a family of finite-volume states alone would not transfer a second stress moment. Let $X(f)$ denote either density. On bounded local vectors $A\Omega$ preserving the block form domain, the functional $\omega(A^*X(f))$ is defined as a form. It is the limit of $\omega(A^*Y_s(X(f)))$ by spectral calculus and Cauchy–Schwarz on the two form vectors. Such test vectors are dense, using smooth CAR packets, smooth electric flows with compact color averaging, and finite products of their local evolutions. The latter preserve the block form domain, by chart covariance and the smooth current bounds. A general test vector in this set only needs a finite first moment after applying its bounded operator to the chosen local density.
+We give the domain argument since weak convergence of a family of finite-volume states alone would not transfer a second stress moment. Let $X(f)$ denote either density. On bounded local vectors $A\Omega$ preserving the block form domain, the functional $\omega(A^*X(f))$ is defined as a form. Here the absolute spectral first moment is controlled. If $H_+$ is a positive block shift, the graph estimate gives $X^2\le C_f^2H_+^2$ as forms, hence $|X|\le C_f H_+$ by operator monotonicity. The functional is the limit of $\omega(A^*Y_s(X(f)))$ by spectral calculus and Cauchy–Schwarz on the two form vectors. Such test vectors are dense, using smooth CAR packets, smooth electric flows with compact color averaging, and finite products of their local evolutions. The latter preserve the block form domain, by chart covariance and the smooth current bounds. A general test vector in this set only needs a finite first moment after applying its bounded operator to the chosen local density.
 
 For any real compact smooth $\theta,b$ take the spatial convolution of $Y_s(X(b))\Omega$ with $\theta'$. Estimate (4) bounds its norm by
 $$
- \sup_p |p|^{1/2}|\widehat\theta(p)|\,
+ \sqrt{2\pi}\sup_p |p|^{1/2}|\widehat\theta(p)|\,
        \|\mathsf H^{1/2}Y_s(X(b))\Omega\| .
 $$
 The weak limit is the form functional for $X(b*\theta')$ (choose convolution orientation consistently) and has no $\mathsf P=0$ part. The estimate is uniform for $b$ in bounded sets of fixed compact test functions. Every compact test $f$ of integral zero has such a vector representation by a convergent sum. One explicit construction takes a primitive $F$ of $f$, a smooth compact unit integral approximate identity $b_n$ of width $2^{-n}$ whose moments through order six vanish except for order zero, and telescopes $F*b_n$. For the difference use
@@ -106,7 +106,7 @@ $$
  B(\eta) U(t,y) B(-\eta)=
  U(t\cosh\eta+y\sinh\eta,\ y\cosh\eta+t\sinh\eta). \tag{8}
 $$
-There is no projective phase on the invariant vector.
+There is no projective phase on the invariant vector. In particular $\ker\mathsf P=\ker\mathsf H$. The cone gives one inclusion, and any positive-energy vector at $p=0$ would be orthogonal to every nontrivial boost of itself by (8), contradicting strong continuity.
 
 ## Nonzero-momentum stress spectrum
 
@@ -126,7 +126,7 @@ $$
 $$
 The notation denotes the outer product and a common positive measure $d\rho$. To see this, the spacetime vector distribution for $h$ has boost derivative $(x\partial_t+t\partial_x)h-2j$ from (8)–(9). On $p\ne0$ divide its Fourier distribution by $p^2$. The derivative of this weight under the rapidity vector field $p\partial_E+E\partial_p$ cancels $2E/p$ from $2j$. The divided distribution thus transforms as a scalar on each open half of a mass orbit. Taking inner products and using spectral orthogonality gives a positive invariant measure there. In rapidity coordinates the invariant density is constant times $dp/E$, and reflection identifies the two signs, including the null rays. This local argument is sufficient even on a massive orbit split by $p=0$. Neither centered vector has a component there. The distributional calculation can first use Fourier tests supported away from $p=0$, by approximating their spatial primitives in Schwartz topology with compact tests.
 
-The energy norm bound (6) and (10) give $\int d\rho\le C$ in these Fourier units (the same coefficient as in the free theory). Also (7) for momentum gives $\int\sqrt s\,d\rho(s)<\infty$. For equality of total weight, compare the scaled $(H+P)/2$ stress with bounded right chiral packets as in [the null calculation](null-current.md). The upper bound suffices: (31) there implies a limiting norm **at most** the free right stress norm. The adjoint norm vanishes on a creating-frequency profile. Its matrix elements against the isometric free right singlet space are therefore given by the equal-time commutator. They are exactly the free ones by the local estimate below. The free stress is itself a singlet in the closure of those tests. Projection onto that space already uses up the full upper bound. This gives equality, with no assumption that (6) is continuous under an unbounded thermodynamic limit.
+The energy norm bound (6) and (10) give $\int d\rho\le C$ in these Fourier units (the same coefficient as in the free theory). In fact the energy norm bound for $j$ gives $\int (p^2+s)\,d\rho(s)\le Cp^2+2a$ at almost every $p\ne0$, hence $\int s\,d\rho\le2a$ by taking $p\to0$. In particular $\int\sqrt s\,d\rho(s)<\infty$. For equality of total weight, compare the scaled $(H+P)/2$ stress with bounded right chiral packets as in [the null calculation](null-current.md). The upper bound suffices: (31) there implies a limiting norm **at most** the free right stress norm. The adjoint norm vanishes on a creating-frequency profile. Its matrix elements against the isometric free right singlet space are therefore given by the equal-time commutator. They are exactly the free ones by the local estimate below. The free stress is itself a singlet in the closure of those tests. Projection onto that space already uses up the full upper bound. This gives equality, with no assumption that (6) is continuous under an unbounded thermodynamic limit.
 
 ## Packet interface
 

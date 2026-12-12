@@ -107,7 +107,20 @@ $$
        \ \ge\ r_k\,t\,\beta_0
        \ \ge\ r_k\,\beta_0 .
 $$
-Taking the infimum and using input 5 proves (1). The result selects the entire profile for $N\ge3$ **conditional on the analytic inputs**, without assuming a finite list of physical phases or exchanging a finite-circle derivative with the bulk derivative. At $N=2$, $r_1=-1$ and the last positivity comparison does not apply. That case has a separate [earlier conditional result][n2].
+Taking the infimum and using input 5 proves (1). The result selects the entire profile for $N\ge3$ **conditional on the analytic inputs**, without assuming a finite list of physical phases or exchanging a finite-circle derivative with the bulk derivative. At $N=2$, $r_1=-1$ and the last positivity comparison does not apply.
+
+## Rank two
+
+There is a shorter conditional argument for the sole required coefficient than extracting an exact second profile. For three Majoranas the $SU(2)_2$ net is the even CAR net. The generating winding is odd, representing its unique nontrivial Neveu–Schwarz simple current. These assertions also follow by the two summands $1$ and spin one of the three-fermion NS branching. For any odd $y$ on an interval containing $u$, one has $yu^*\in B$. The support reduction and (4) thus give
+$$
+ \mathcal J(p_P y p_P)=\mathcal J((p_P yu^*)v_P)
+       =-(p_R yu^*)v_R=-p_R y p_R .
+$$
+Every real one-leg diagonal in (2) is nonpositive. Band removal gives $\beta_1\ge0$. The finite polar bound or the antisymmetric trial gives $\beta_1\le-\beta_0$. Thus if $A=-\beta_0>0$ then
+$$
+ A/g\le c_2=(\beta_1-\beta_0)/g\le2A/g .
+$$
+Since $\sin(\pi/2)=1$, this proves precisely the required shape and strict positivity. It does not need the further [earlier rank-two analysis][n2].
 
 [bulk]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/bulk-response.md
 [joint]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/reflection-ground-extension.md
