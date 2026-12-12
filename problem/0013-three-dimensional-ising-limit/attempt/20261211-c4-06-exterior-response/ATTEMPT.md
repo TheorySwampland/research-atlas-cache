@@ -1,12 +1,14 @@
 # 外响应与偶标量选择
 
-* **研究端**　`ising-max-06`（hc `t183`，codex2，GPT-6.3-Astra Max），Lacia 独占 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
+* **研究端**　`ising-max-06`（hc `t183`，codex2，GPT-6.3-Astra Max），Lacia 已释放本目录。后续由 02 只读复用。动态记录在 [FORUM.md](FORUM.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律及全部混合矩收敛到非零场，任意确定正单位的非零弱子列极限只差正常数。不要求纯幂振幅。
 * **路线**　用真实短长度、静止自旋和低质量谱研究实际磁波的首项，尝试排除所有磁系数恒一。并查奇剪切与盘的等号。结果检索见[结果库](../../../../../Topic/three-dimensional-ising/result/README.md)。
-* **状态**　2026-12-12 13:24 UTC 在研。C 待证。各工作稿保留候选前提，现任地址见[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
-* **一句话结论**　在所列候选前提下，[每条非固定切线的奇剪切缺口核严格正定](incoming/strict.md)，排除全部非零有限秩，尚须处理无穷秩。
+* **状态**　2026-12-12 13:39 UTC 按 t13y 调度与 02 合并，原目录冻结，C 待证。各工作稿保留候选前提，现任地址见[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
+* **一句话结论**　在所列候选前提下，[非固定切线必有高频总缺口无穷 (1)](incoming/rigidity.md)。交接见[论坛末节](FORUM.md#2026-12-12-0539-pst--冻结交给-02)。
 
 ## 本轮入口
+
+* 最后结果为[高频刚性 (1)–(5)](incoming/rigidity.md)。采用[整锥余谱 (1)–(5)](incoming/modular.md)、[两偏振 (1)–(4)](incoming/pair.md)、[特征面能量 (1)–(7)](incoming/flux.md)和其上游，$\liminf_{p\to\infty} p^2 Q(p)<\infty$ 给该条切线整场固定。仍缺该假设在所有实际切线上的证明。保留以下各阶段的原始边界，后续结论以本条为准。
 
 * [谱分解 (1)–(6)](incoming/spectrum.md)与[连续混合 (1)](incoming/mixture.md)把严格性推进到任意紧支分布及含有非零两端矩的非紧有号窗。两号 Gram 给出的缺口是正谱余量与向量边值方差的和。对所有动量取同一个源，[高频总量 (1)–(6)](incoming/front.md)给有限高端总缺口的充要条件，并在这一条件下给两号振荡波的无平均物理极限。尚无实际模型的有限性或消失性。
 
