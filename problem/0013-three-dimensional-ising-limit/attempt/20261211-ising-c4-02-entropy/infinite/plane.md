@@ -61,6 +61,8 @@ $$
 
 ## 应力的整面估计
 
+对严格下降转移的应力，07 已有[Buchholz 型单槽整面界 (1)–(3)](../../20261211-ising-c4-07-radial-comparison/metric/detector.md#能带版)，也允许普通 Schwartz 测试。本页的方法重在 (1) 的条件投影、两侧模卷积及 (6) 的双槽乘积。没有解决[该端的窄管小量](../../20261211-ising-c4-07-radial-comparison/metric/tube.md#与入射小质量窗的关系)。
+
 对[两类探测器](rectangle.md#结论)皆有
 $$
  \begin{aligned}
