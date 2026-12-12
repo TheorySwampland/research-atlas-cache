@@ -1,0 +1,149 @@
+\section{The marked blowup operator}\label{sec:operator}
+
+\subsection{Statement}
+
+Let $p:Y\to X$ blow up $x$ with exceptional curve $C$. In this section the first class upstairs is $p^*c-k C$, $0\le k<r$. On an ordinary stable base with $(cH,r)=1$ take the chamber near $p^*H$. For an arbitrary ordinary semistable base take $k=1$ and the chamber with polarization $rN'p^*H-C$, $N'$ sufficiently large at each charge. For minimal twisted rank use any polarization and all $k$. The stable cases allow all integral $k$ by tensoring with an exceptional line. The semistable assertion at $k=1$ in this section only concerns the displayed lift.
+
+Let $\widehat U$ be the centered universal sheaf upstairs and let $\nu_i=c_i(U)$ for the derived restriction of the centered sheaf at $x$ downstairs. Thus $\nu_1=0$. Use the exceptional marks
+\begin{equation}\label{operator:mark}
+ p_i(C)=i!\int_Y C\,\ch_{i+1}(\widehat U),\qquad
+ \exp\!\left(\sum_{i=1}^{r-1} t_i p_i(C)\right).
+\end{equation}
+For a base insertion $P$ define the horizontal functional
+\[
+ \mathcal J_{X,c}(P)=\sum_N u^{\vd(c,N)} J_{X,c,N}(c(T_N)P)
+\]
+and extend it linearly to formal variables. In a proper integral this depends in each degree on only finitely many terms of a power series in the point classes.
+
+\begin{theorem}\label{operator:theorem}
+There is one common series
+\[
+ O_k(\mathbf t)\in\bC[[q,\nu_2,\ldots,\nu_r]][[t_1,\ldots,t_{r-1}]]
+\]
+such that the horizontal series upstairs with insertion \eqref{operator:mark} equals
+\begin{equation}\label{operator:identity}
+           u^{\delta_k}\mathcal J_{X,c}(O_k(\mathbf t)).
+\end{equation}
+For stable bases the series $O_k$ is periodic modulo $r$. It satisfies
+$O_k(0)=u^{-\delta_k}D_k$. Several disjoint centers give the product of the operators. Additional point insertions away from the centers may be carried through the comparison.
+\end{theorem}
+
+\subsection{Boundedness at the pullback ray}
+
+Write $L=p^*H$. We give details at the nef endpoint since no coprime degree is assumed there. For a fixed character, $L$-slope semistability implies $\Delta\ge0$. Indeed an individual $L$-stable sheaf is stable for $L-tC$ at sufficiently small $t>0$. There is a discrete slope gap at $L$, and the slopes of subsheaves at a fixed ample $L-t_0 C$ are bounded above. Interpolate. Apply ordinary Bogomolov to these stable sheaves and induct on rank using saturated equal-slope subobjects in \eqref{hecke:delta}. The Hodge index theorem applies since $L^2>0$.
+
+For an equal-slope decomposition at \emph{any} $L-tC$, $0\le t\le t_0$, the inequality $-D^2\le s(r-s)\Delta$ in \eqref{hecke:delta} leaves finitely many possible $D$. Indeed the perpendicular hyperplanes to this compact segment of the positive cone are uniformly negative definite. The same identity bounds the other numerical data of the factors. Repeating at $L$ bounds the characters of the stable pieces. For each fixed character the stable sheaves at $L$ all stay stable on a common small interval. The first loss of stability would be a semistable wall in the finite list, with $DL\ne0$. For an individual sheaf, existence of such a first wall if stability is lost follows by interpolation as above. On a segment bounded away from both endpoints, a zero of a slope difference gives lower as well as upper bounds on the two endpoint degrees, which have bounded denominators. Conversely a sheaf stable at sufficiently small $t$ must be $L$-semistable, since a strict destabilizer at $L$ persists on an interval, requiring a positive wall.
+
+Ordinary ample boundedness now applies to the stable pieces. Taking extensions gives boundedness of $L$-semistable sheaves and of their saturated equal-slope subobjects. For a coprime base degree there are no equal slopes at $L$. In the other ordinary case $k=1$, near-ray stability is precisely $L$-semistability and
+\begin{equation}\label{operator:nef}
+ \frac{c_1(A)C}{s}>\frac{c_1(\widehat E)C}{r}=\frac{k}{r}
+\end{equation}
+for every proper lower-rank saturated equal-$L$-slope subsheaf $A$ of rank $s$. Equality is excluded by the exceptional degree. By the slope gap and the finite wall list this is uniform for the character. For $m$ sufficiently large, \eqref{operator:nef} is equivalent to
+\begin{equation}\label{operator:chi}
+ \frac{\chi(A(-mC))}{s}<\frac{\chi(\widehat E(-mC))}{r}.
+\end{equation}
+The quadratic terms cancel and the linear difference is $-m$ times the difference in \eqref{operator:nef}. Boundedness excludes equality in \eqref{operator:chi} for all such pairs and allows uniform relative Serre generation and vanishing for the same $m$.
+
+\subsection{The relative Grassmannian}
+
+Fix an upper charge and take $m\gg0$. Put
+\[
+ j=rm+k,\quad d_j=j(j+r),\quad
+ A_m=(d_j+\delta_k)/(2r)=rm(m+1)/2+k(m+1).
+\]
+For $\widehat E$ as above set $E'=\widehat E(-mC)$ and $F=p_*E'$. The sheaf $F$ is torsion-free and slope semistable. Indeed slopes at $L$ can be tested away from $C$ by extending and saturating, and are the slopes on the complement of $x$ downstairs. For a saturated $G\subset F$ of equal slope take the saturation of the image of $p^*G$ in $E'$ and denote it by $A(-mC)$. Its pushforward contains $G$, agrees away from $x$ and therefore equals $G$ by saturation. Its higher pushforward vanishes by the uniform choice of $m$. Thus \eqref{operator:chi} proves Gieseker stability of $F$, including in the case where strictly semistable sheaves of that character could exist downstairs.
+
+By adjunction there is an exact sequence
+\begin{equation}\label{operator:sequence}
+ 0\longrightarrow S\otimes V\longrightarrow p^*F
+       \longrightarrow E'\longrightarrow0,\qquad
+ S=\cO_C(C),\quad \dim V=j .
+\end{equation}
+The following proof also works for a twisted category after a splitting on the completed neighborhood of $x$. In that case $S$ is interpreted in the prescribed weight. The usual pullback of $F$ is derived since a length-one resolution stays injective on the left by generic injectivity. Thus $Rp_*p^*F=F$. The kernel $J$ of the adjunction surjection has zero derived pushforward and is supported on $C$. Every such sheaf is a direct sum of copies of $S$. Indeed for the ideal $I$ of $C$ one has $H^1(J/IJ)=0$. If $b\ge1$ were maximal with $I^bJ\ne0$, this sheaf would be a quotient of $(J/IJ)(b)$, globally generated by the vanishing on $\bP^1$, contradicting $H^0(J)=0$. Thus $IJ=0$ and the two vanishings give the assertion. First Chern classes give the multiplicity.
+
+Conversely any $j$-dimensional subspace $V\subset\Hom(S,p^*F)$ gives an injective evaluation. Its image has zero pushforward as a subsheaf over $x$ in the torsion-free $F$ after pushforward. In the exact sequence from $S\otimes V$ onto the image the kernel thus has both direct images zero. The preceding classification and linear independence make it zero. The cokernel satisfies $Rp_*E'=F$. The characters give
+\[
+                 \Delta(\widehat E)=\Delta(F)-d_j .
+\]
+Start with any semistable $F$ downstairs of this character. Torsion $T$ in $\widehat E=E'(mC)$ would be supported on $C$, and $p_*T(-mC)=0$ excludes point subsheaves. For positive generic length $b$ along $C$, Riemann--Roch and $\chi(T(-mC))\le0$ give $\ch_2(T)\le-b(m+1/2)$. The torsion-free quotient is $L$-semistable by the complement test, so
+\begin{equation}\label{operator:torsion}
+ 0\le\Delta(\widehat E/T)
+       \le\Delta(\widehat E)-b^2-(2rm+r+2k)b .
+\end{equation}
+This is impossible for large $m$, uniformly in $F$. For each equal-slope $A$, the pushforward of $A(-mC)$ is a subsheaf of $F$. Its reduced Euler characteristic gives \eqref{operator:chi} first weakly, then strictly by the choice of $m$. Thus $\widehat E$ is stable, and $F$ is stable by the forward implication. This construction over the whole semistable base has no support over strictly semistable $F$.
+
+At minimal twisted rank the same argument uses boundedness at fixed upper character by projectivity, and omits \eqref{operator:nef}--\eqref{operator:chi}. There are no smaller positive ranks. Use the twisted Bogomolov inequality, for instance \href{https://arxiv.org/abs/math/0411337}{Lieblich, Proposition 3.2.3.13}, in \eqref{operator:torsion}. For the framed plane compactified by a line at infinity, the trivial restriction there implies semistability for the line class. Restrict saturated subsheaves to the line, using torsion-freeness of the quotient. Again omit the two tests since the framing is retained. This comparison is uniform for all framed base charges $0\le N\le A_m+B_0$ with $B_0$ fixed and $m$ sufficiently large. Indeed the upper dimensions are $\delta_k+2r(N-A_m)$. Negative ones are impossible by \eqref{operator:torsion} and Bogomolov, and the others form a fixed finite list. For the ordinary geometry of the large-twist construction compare \href{https://arxiv.org/abs/2107.08155v1}{Kuhn--Tanaka, Propositions 3.25 and 3.34}.
+
+The relative problem in \eqref{operator:sequence} has a common derived presentation. On derived families the fiber of $Lp^*Rp_*E'\to E'$ has classical fibers $S^{\oplus j}$. Since $R\operatorname{Hom}(S,S)=\bC$, taking relative Hom from $S$ gives a bundle of rank $j$ by the fiber criterion, and evaluation is an equivalence by derived Nakayama. Conversely take the cofiber in \eqref{operator:sequence}. The determinant of $S\otimes V$ is canonically $\cO(jC)$ with its trivialization off $C$. The framing at infinity is unaffected. These constructions are inverse and compatible with determinant fixing. The pullback identifies the rigidified Picard tangent in obstruction degree since $Rp_*\cO_Y=\cO_X$.
+
+Write $U=Li_x^*F=[A\to B]$. Regular-immersion duality cancels the normal line against $S$, giving
+\[
+ \RHp(S,Lp^*F)=U[-1].
+\]
+Thus the classical-base presentation is the derived zero locus of $V\to B$ on the Grassmannian $g:\operatorname{Gr}(j,A)\to M_F$ with universal subbundle $V$. Its relative tangent is $-V^\vee U-\End V$. If a mark contributes a class $Z$, the total-Chern operation on the base is multiplication by
+\begin{equation}\label{operator:push}
+ R_j(U;Z)=g_*\left(e(V^\vee B)\,
+                   c(-V^\vee U-\End V)\, Z\right).
+\end{equation}
+The statement follows by the cotangent triangles and the virtual pullback rule. On an oriented pair base take the auxiliary twist after $m$. On the support of the relative problem $F$ is stable, so the auxiliary line is free and its normalized tangent Euler class pushes to one. Both gerbes have the same order. The framed version uses $-R\operatorname{Hom}(F,F(-\ell_\infty))$ and ordinary proper relative pushforward in localization.
+
+For later use, if $h_i$ are the roots of $V^\vee$, the push of a symmetric polynomial $Z(h)$ times $e(V^\vee B)$ is
+\begin{equation}\label{operator:res}
+ \frac{1}{j!}\left[\prod_{i=1}^j x_i^{-1}\right]\!
+ Z(x)\prod_i\bigl(x_i^r c_{1/x_i}(U)\bigr)
+       \prod_{i\ne l}(x_i-x_l).
+\end{equation}
+Indeed take the complete flag of $V$ and insert the Euler of its relative tangent divided by $j!$. At the $i$-th line step the reciprocal Chern polynomial of the available quotient of $A$ contributes the previously chosen factors $\prod_{l<i}(x_i-x_l)$ with the corresponding degree shifts. The relative flag Euler contributes the other ordered differences. The numerator $e(V^\vee B)$ combines with the reciprocal for $A$ to give the indicated rank-$r$ series. Equivalently, on $s_\lambda(h)$ this gives
+$\det(c_{r+j+\lambda_i-i+l}(U))_{1\le i,l\le j}$
+by the alternant formula. The formula is degreewise, and resolutions may be stabilized.
+
+\subsection{Framed determination}
+
+On the exceptional line the centered upper character follows by multiplying the character of $p^*F-S\otimes V$ by $\exp(jC/r)$ after centering the base sheaf. Here tensoring $V$ by the common base scalar is understood. Derived self-restriction of $S$ multiplies its restriction as a line on $C$ by $1-\cO_C(-C)$. Consequently every mark \eqref{operator:mark} is a polynomial of its specified degree in $U,V$ and the two plane weights by projective bundle integration. In the framed test leave the common framing weight uncentered and only apply the upper exceptional correction. The specialization to zero plane weights and first point Chern class gives the ordinary rule. In the nonequivariant centered convention one has in particular
+\[
+ -\int_Y C\,\ch(\widehat U)
+     =\frac{j}{r}\ch(U)-\ch(V).
+\]
+For $i=1$ the negative of $p_1(C)$ is therefore $\sum h_i$.
+
+Take the exponential mark in \eqref{operator:push}. The series is universal in all $c_i(U)$ and the plane weights by \eqref{operator:res}, of filtration at least $d_j$. Apply \eqref{hecke:substitution} in a fixed order until only indices at most $r$ remain. Collect the terms that first reach this condition after exactly $s$ steps in $P_{j,s}$. By Lemma~\ref{hecke:rule} the integral of \eqref{operator:push} against the base total Chern series at charge $N$ is a sum of $\mathcal I_{N-s}(P_{j,s})$. Truncate when further terms vanish by charge or dimension. At a proper upper dimension $v'$ the range needed is
+\begin{equation}\label{operator:range}
+             0\le s\le A_m+\left\lfloor
+                       \frac{v'-\delta_k}{2r}\right\rfloor .
+\end{equation}
+This uses only the difference of dimensions, even when the integer label $N$ is negative. Further marks away from the center pass unchanged by pullback and projection since every correction is supported at the center or on its exceptional curve.
+
+For precision we derive the triangular uniqueness that makes these series independent of $m$. Keep both plane weights and all $r$ framing weights independent. For each $a\ge0$ define $\Omega_{\delta_k+2ra}$ inductively as the marked framed integral at upper dimension $\delta_k+2ra$ minus the contributions of the already determined operators on the positive-charge base spaces. Interpret the difference as the evaluation of an operator at framed charge zero, the point with point bundle of arbitrary framing weights. A priori this definition gives symmetric rational expressions in those weights. Set the operators below $\delta_k$ equal to zero. We claim that, through any fixed finite $B_0$ and for $m$ sufficiently large,
+\begin{equation}\label{operator:determine}
+             P_{j,s}=\Omega_{2rs-d_j},\qquad 0\le s\le A_m+B_0.
+\end{equation}
+Indeed compare successively the framed base charges $N=0,\ldots,A_m+B_0$ with the above uniform Grassmannian calculation. At each $N$ the upper dimension is $2rN-d_j$. The previously determined terms cancel and the only new term is $P_{j,N}$ evaluated on the trivial framed sheaf. Its point Chern classes are the elementary symmetric functions of the independent framing weights. Their algebraic independence gives \eqref{operator:determine}, and in particular proves the claimed regularity as completed series before setting any plane weight to zero. The argument works coefficientwise in marks and in homogeneous degree, since the fixed tangent Euler denominators at a given charge have a fixed degree. This is also the mechanism of \href{https://arxiv.org/abs/2205.12953v2}{Kuhn--Leigh--Tanaka, Theorem 3.2 and Remark 3.3}, hereafter KLT.
+
+Now set the plane weights and $\nu_1$ to zero in $\sum_{a\ge0}q^a\Omega_{\delta_k+2ra}$. This defines $O_k$ and proves \eqref{operator:identity} by \eqref{operator:range}. The unmarked framed series has multiplier $D_k$ by KLT, Situation B, Theorem 1.4. Indeed replace every weight $w$ in their localized $\chi_{-y}$ by $\epsilon w$ and put $y=e^{-\epsilon}$. Each tangent weight contributes
+\[
+       \frac{1-e^{-\epsilon(1+w)}}{1-e^{-\epsilon w}}
+                    \ \longrightarrow\ \frac{1+w}{w}.
+\]
+The fixed sums are finite at each charge. The multiplier specializes to $D_k$ and is independent of all weights. Thus the same induction at charge zero gives constant unmarked operators equal to its coefficients. Multiplication at disjoint centers follows from the projection assertion above and equality in cohomology of the restrictions at different points of the connected surface. This proves Theorem~\ref{operator:theorem}.
+
+\subsection{The first two terms used by the reconstruction}
+
+At $q=0$ the operator is the integral on the Grassmannian of rank-$k_0$ quotients $W'$ of a rank-$r$ bundle $V_0$ with Chern classes $\nu_i$, with its relative total tangent Chern class and marks
+\begin{equation}\label{operator:leading}
+                p_i(W')-\frac{k_0}{r}p_i(V_0).
+\end{equation}
+On the right the $p_i$ are power sums of roots. Indeed at the minimum framed charge the upper sheaf is the kernel of the quotient of the trivial framed bundle along $C$ onto $W'$. The fixed points are the choices of $k_0$ framing lines, with no boxes, and tangent $\Hom(\ker(V_0\to W'),W')$ at zero surface weights, by KLT Theorems 4.4--4.5. Restriction of the elementary sequence, using $C^2=-1$ and the correcting factor $\exp(k_0 C/r)$, gives \eqref{operator:leading}. Thus at $\nu=0$ one integrates on the ordinary Grassmannian, with $p_i(W')$ as marks. In the zero residue the constant operator is one with every positive marking coefficient zero.
+
+We record one positive coefficient. Use $P_i$ here for power-sum variables and put
+\[
+ H_r=[t^r]\exp\!\left(\sum_{i=1}^{r-1}P_i t^i/i\right).
+\]
+This is the complete symmetric polynomial with $P_r$ suppressed. For $k=0$ the coefficient of $q$ in the operator for $H_r^2$, evaluated at $\nu=0$, is $(-1)^{r+1}/r$. To prove this note that the preceding operator for the same insertion is zero even equivariantly, since the pullback sheaf has zero exceptional slants. In the one-instanton integral the insertion has degree $2r$, so its degree-zero output uses just the constant term of the total Chern class. By the regularity proved in \eqref{operator:determine} this output is constant. Send the plane weights to zero at generic distinct framing weights $a_i$ with sum zero.
+
+There are two kinds of fixed points. A single box at zero edge has tangent denominator vanishing to order two. Each mark vanishes to at least first order because a skyscraper correction includes the equivariant restriction of the exceptional divisor. Every monomial of $H_r$ has at least two factors, so these terms vanish. At the remaining points one has edge degrees $1,-1$ at an ordered pair $i,j$ and no boxes. Write $f(z)=\prod_l(z-a_l)$. The tangent denominator at zero surface weights is
+\[
+           (-1)^r(a_i-a_j)^2 f'(a_i)f'(a_j).
+\]
+Indeed the two opposite edge multiplicities are three and one, with every other index contributing one factor with each of $i,j$. The marks are $a_j^b-a_i^b$ in degree $b$, up to interchanging the ordered indices. Choose the distinct $r$-th roots of unity for the $a_i$. The omitted $r$-th difference vanishes, giving $H_r=(a_j-a_i)a_j^{r-1}$ by the complete-symmetric generating series. The sum is
+$(-1)^r r^{-2}\sum_{i\ne j}a_i/a_j=(-1)^{r+1}/r$.
+This includes $-1/2$ at $r=2$.

@@ -1,0 +1,161 @@
+\section{Statement and flux formula}\label{sec:formula}
+
+\subsection{Geometric convention}
+Let $X$ be a smooth complex projective surface, $H$ an ample line bundle and $r$ a prime. We assume
+\[
+ H_1(X,\bZ)=0,\qquad p_g(X)>0 .
+\]
+Put $h=\chi(\cO_X)$, $K=K_X$, $e=e(X)=12h-K^2$ and
+\[
+ L=H^2(X,\bZ),\quad A=L/rL,\quad
+ \zeta=\exp(2\pi\ii/r),\quad
+ a=-\frac{h}{2r}+\frac{rK^2}{24}.
+\]
+The lattice $L$ is torsion-free and unimodular. Write $cd$ for the intersection of two classes, also for its reduction in $\bZ/r\bZ$. The integer $h$ equals $1+p_g$. A class in $A$ is algebraic if it lifts to a line class. The Kummer sequence identifies these classes with the kernel of the map to the Brauer group, using $\zeta$ to identify $\mu_r$ with $\bZ/r\bZ$. Put
+\begin{equation}\label{formula:dimension}
+ v=\vd(c,N)=2rN-(r-1)c^2-(r^2-1)h,\qquad
+ a+\frac{v}{2r}=N-\frac{r-1}{2r}c^2-\frac{re}{24}.
+\end{equation}
+
+We use the counts of the revised question. For precision, an algebraic lift $c$ specifies the unique determinant line. The semistability of a trace-free Higgs pair $(E,\phi:E\to EK)$ is Gieseker semistability tested on invariant subsheaves, with $E$ torsion-free. At rank $r$ and Chern classes $c,N$, take the pairs with a nonzero section of $E(\nu H)$ lying in no proper invariant subsheaf of equal reduced Hilbert polynomial. Use the fixed determinant and trace-free symmetric obstruction theory on this pair space $P_\nu$, the action scaling the Higgs field, and $\chi_\nu=\chi(E(\nu H))$. In the notation of \href{https://arxiv.org/abs/1702.08488}{Tanaka--Thomas} and \href{https://arxiv.org/abs/2309.03673v3}{Liu, Sections 1.4 and 4.6}, put
+\[
+ \VW(c,N)=\frac{(-1)^{\chi_\nu-1}}{\chi_\nu}
+          \int_{[P_\nu^{\bC^*}]^{\vt}}\frac{1}{e(N^{\vt})}
+ \qquad(\nu\gg0).
+\]
+The twist is chosen separately at each charge. For $w$ algebraic choose \emph{any} algebraic lift $c$ and put
+\[
+ z_w=q^a\sum_N(-1)^v\VW(c,N)\,u^v,\qquad
+ U_c=\frac{1}{r}q^a\sum_N(-1)^v\VW(c,N)\,u^v .
+\]
+
+For $w$ non-algebraic choose a degree-$r$ Brauer--Severi variety $\pi:Y\to X$ of this flux and any lift $c\in L$. Use $G$ given by the nonsplit extension of $T_{Y/X}$ by $\cO_Y$. The sheaves $\cF$ used on $Y$ satisfy $\pi^*\pi_*(\cF\otimes G^\vee)\simeq\cF\otimes G^\vee$ by adjunction. Take the torsion-free sheaves with
+\[
+ e^{c/r}\frac{\ch(R\pi_*(\cF\otimes G^\vee))}
+                   {\sqrt{\ch(R\pi_*(G\otimes G^\vee))}}
+           =(r,c,c^2/2-N),
+\]
+where the root has rank $r$. The moduli $M_N$ have the trace-free endomorphism theory. Since the Brauer image has order $r$, there is no nonzero torsion-free twisted subobject of smaller positive rank. These moduli are projective and all such objects are stable. Set
+\[
+ z_w=q^a\sum_N u^v \int_{[M_N]^{\vt}}c_v(T^{\vt}_{M_N}).
+\]
+Negative-dimensional terms in this integral are zero. We use the existence and independence results of \href{https://arxiv.org/abs/2006.10368v2}{Jiang--Kool, Sections 2--3} and the dictionary of \href{https://arxiv.org/abs/2308.02288v2}{van Bree--Gholampour--Jiang--Kool, Sections 2--4}. The power $q^a$ in this last display is essential. It is missing in the non-algebraic display of Section 5.2 of the latter preprint.
+
+For $c$ algebraic let $P_c=\sum_{w\in A}\zeta^{cw}z_w$. This notation for a Fourier sum is distinguished from a pair space by the index. The two functions $U_c,P_c$ are the specified $\mathrm{SU}(r)$ and $\mathrm{PSU}(r)$ series.
+
+\begin{theorem}[Prime-rank transformation]\label{formula:main}
+For every surface, polarization and prime as above, $z_w$ is independent of the algebraic lifts and the polarization. Each series is absolutely convergent for sufficiently large $\operatorname{Im}\tau$ and has single-valued meromorphic continuation to $\bbH$. For every $c\in A$ one has
+\begin{equation}\label{formula:law}
+ \frac{z_c(-1/\tau)}{r}
+  =(-1)^{(r-1)h}
+     \exp\!\left(-\frac{e}{2}\operatorname{Log}(r\tau/\ii)\right)
+     \sum_{w\in A}\zeta^{cw}z_w(\tau).
+\end{equation}
+The logarithm is real on the positive real axis of the right half-plane. In particular for an algebraic lift the left side is $U_c(-1/\tau)$ and the sum on the right is $P_c(\tau)$.
+\end{theorem}
+
+\subsection{Projection and exceptional factor}
+Write $\Pi_w$ for the projection on powers of $u$ in the residue
+\[
+ -(r-1)c^2-(r^2-1)h\pmod{2r},\qquad c\bmod r=w.
+\]
+This is independent of the lift by direct expansion. For any $k\in\bZ$ write $k_0\in\{0,\ldots,r-1\}$ for its residue and $\delta_k=k_0(r-k_0)$. Define
+\begin{align}
+ g(u)&=\prod_{m\ge1}(1-u^{2m})^{-12},\qquad
+ \eta(\tau)=q^{1/24}\prod_{m\ge1}(1-q^m),\nonumber\\
+ \Theta_k(\tau)&=\sum_{\substack{d_i\in\bZ\\\sum_i d_i=k}}
+             q^{\frac12\sum_i(d_i-k/r)^2},\qquad
+ D_k(u)=\frac{\Theta_k(\tau)}{\prod_{m\ge1}(1-q^m)^r},\qquad
+ B_k(\tau)=\frac{\Theta_k(\tau)}{\eta(\tau)^r}.
+ \label{formula:blowup}
+\end{align}
+The sum uses $r$ coordinates. It is the $k$-th coset theta of $A_{r-1}$. The series $D_k$ is even in $k$ and periodic modulo $r$, with exponents in $\delta_k+2r\bZ_{\ge0}$. Indeed its numerator exponent in $u$ is $r\sum d_i^2-k^2$. The minimum occurs when all entries differ by at most one. A point blowup changes $a$ by $-r/24$, giving $B_k=q^{-r/24}D_k$.
+
+\subsection{Universal germs for odd primes}
+Let $[r-1]=\{1,\ldots,r-1\}$. Put $\|I\|=\sum_{i\in I}i$ for $I\subseteq[r-1]$. For $|z|<1$ write
+\[
+ \theta_z(w)=\prod_{n\ge0}(1-wz^n)(1-z^{n+1}/w),
+ \qquad D=w\partial_w .
+\]
+In this subsection $D$ differentiates the indicated multiplicative argument. At the first cusp put $Q=q^r$, $T=rD\log\theta_Q$ and choose
+\begin{equation}\label{formula:first}
+ T(P_i)-T(P_i')=i,\qquad P_i'=q^iP_i,\qquad P_i(0)=-\frac{i}{r-i}.
+\end{equation}
+A prime on the point signifies a second point. Define
+\begin{align}
+ E_i&=(-1)^i q^{-i(r-i)/2}P_i^i
+       \left(\frac{\theta_Q(P_i')}{\theta_Q(P_i)}\right)^r,\nonumber\\
+ X_{ij}&=q^{ij/r}\,
+       \frac{\theta_Q(P_i/P_j')\theta_Q(P_i'/P_j)}
+            {\theta_Q(P_i/P_j)\theta_Q(P_i'/P_j')}\qquad(i\ne j),\nonumber\\
+ R_I&=\left(\prod_{i\in I}E_i^{-1}
+              \prod_{\substack{i\in I\\j\notin I}}X_{ij}\right)^{1/2},
+ &J_I&=B_0\,\frac{R_I}{\sum_{\|A'\|\equiv0\bmod r}R_{A'}} .
+ \label{formula:vertical}
+\end{align}
+Choose the root with positive leading coefficient.
+
+For the second cusp put $p=u^2$, $\omega_i=\zeta^{-i}$. Take
+\begin{equation}\label{formula:second}
+ (D\log\theta_p)(w_i)=(D\log\theta_p)(w_i'),\quad
+ w_i'=\omega_i w_i,\quad
+ w_i=\ii u\,e^{\pi\ii i/r}(1+O(u)).
+\end{equation}
+Here $\ii$ in roman type denotes the imaginary unit and $i$ is the index. Define
+\begin{align}
+ E_i^*&=\left(\frac{\theta_p(w_i')}{\theta_p(w_i)}\right)^r,
+ &X_{ij}^*&=\frac{\theta_p(w_i/w_j')\theta_p(w_i'/w_j)}
+                 {\theta_p(w_i/w_j)\theta_p(w_i'/w_j')},\nonumber\\
+ R_I^*&=\left(\prod_{i\in I}(E_i^*)^{-1}
+              \prod_{\substack{i\in I\\j\notin I}}X_{ij}^*\right)^{1/2},
+ &\mathcal P_I&=
+    \left(\sum_{l\bmod r}D_l\right)
+      \frac{R_I^*}{\sum_{\|A'\|\equiv0\bmod r}R_{A'}^*}.
+ \label{formula:horizontal}
+\end{align}
+The roots here are positive at $u=0$, where $E_i^*=1$ and
+\[
+ X_{ij}^*=\beta_{ij}^2,\qquad
+ \beta_{ij}=\frac{\sin((i+j)\pi/(2r))}{\sin(|i-j|\pi/(2r))}.
+\]
+Indeed the scaled first-order equation at the second cusp uses
+$(D\log\theta_p)(uz)=u(-z+1/z)+O(u^2)$, with simple roots $z^2=-1/\omega_i$. The first cusp uses the simple equation $-rP_i/(1-P_i)=i$. Thus both definitions give convergent germs.
+
+\subsection{The explicit formula}
+At $r=2$ put $\mathcal P_{\varnothing}=D_0+D_1$, $\mathcal P_{\{1\}}=D_0-D_1$, $J_\varnothing=B_0$ and $J_{\{1\}}=B_1$. This replaces the odd-prime torus definitions at two. Let $\SW(a')$ denote the Seiberg--Witten invariant of a basic divisor class $a'$, in the convention $\SW(0)=1$. The following definitions first use a minimal surface. Put $n=h-2$.
+
+On a minimal surface of general type define
+\begin{align}
+ \mathsf F_w&=r^{2-h+K^2}g^h
+   \sum_{I\subseteq[r-1]}(-1)^{h|I|}\zeta^{(wK)\|I\|}
+                  \mathcal P_I^{-K^2},\label{formula:general-h}\\
+ \mathsf V_w&=(-1)^{(r-1)h}r^{-h}\eta(r\tau)^{-12h}
+   \sum_{I\subseteq[r-1]}(-1)^{h|I|}
+          \one_{\{w=\|I\|K\}}J_I^{-K^2}.\label{formula:general-v}
+\end{align}
+For minimal Kodaira dimension zero or one put
+\begin{align}
+ \mathsf F_w&=r^{2-h}g^h
+       \prod_{j=1}^{r-1}\sum_{a'}\SW(a')\zeta^{jwa'},\label{formula:fiber-h}\\
+ \mathsf V_w&=(-1)^{(r-1)h}r^{-h}\eta(r\tau)^{-12h}
+       \sum_{a_1,\ldots,a_{r-1}}
+       \one_{\{w=\sum_j j a_j\}}\prod_j\SW(a_j).\label{formula:fiber-v}
+\end{align}
+All indicators use congruence modulo $r$. On K3 only the zero basic class occurs. For a genus-one fibration with general fiber $f$ and multiple fibers $m_\alpha f_\alpha$ the product formula becomes
+\begin{equation}\label{formula:multiple}
+ \mathsf F_w=g^h \left(\frac1r\prod_{j=1}^{r-1}(1-\zeta^{jwf})\right)^n
+      \prod_\alpha\prod_{j=1}^{r-1}
+        \sum_{l=0}^{m_\alpha-1}\zeta^{jlwf_\alpha}.
+\end{equation}
+Here $f_\alpha$ is obtained by dividing the fiber divisor by the common multiplicity. The pairing $wf_\alpha$ is computed directly, including if $r\mid m_\alpha$. A zeroth power is one.
+
+On any sequence of point blowups take the projection of $w$ to the minimal surface and the exceptional coefficients $k_j$ in the total pullback basis. Multiply the minimal $\mathsf F$ by $\prod_j D_{k_j}$ and the minimal $\mathsf V$ by $\prod_j B_{k_j}$. Use the \emph{actual} surface in $a$ and $\Pi_w$.
+\begin{theorem}[Sector evaluation]\label{formula:sector}
+With the preceding conventions, every specified geometric flux equals
+\begin{equation}\label{formula:answer}
+             z_w=\mathsf V_w+q^a\Pi_w\mathsf F_w .
+\end{equation}
+In particular a flux with nonzero Brauer image has $\mathsf V_w=0$.
+\end{theorem}
+
+The evaluation will be proved first as a statement about coefficients. In \S\ref{sec:operator} the exceptional factors become operators at points of a sheaf. Their K3 values are computed in \S\S\ref{sec:k3}--\ref{sec:haar}. The universal formulas to which we apply these operators have two different origins. For ordinary sheaves we use Mochizuki's formula in \S\ref{sec:ordinary}. For a nonzero Brauer class the key step is to move \emph{one-dimensional} unframed sheaves through a path of gerbes, as in \S\S\ref{sec:transport}--\ref{sec:brauer}. A second set of exceptional coefficients then removes all dependence on the auxiliary source. Section~\ref{sec:reconstruction} gives the common reconstruction. The vertical calculation and the distinction between a cusp identity and the actual meromorphic transformation occupy \S\S\ref{sec:vertical}--\ref{sec:duality}.

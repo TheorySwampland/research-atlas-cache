@@ -1,0 +1,82 @@
+\section{Surface classes and the horizontal pair}\label{sec:surface}
+
+\subsection{Basic divisors and the prime-rank split}
+
+We use the divisor convention for the Seiberg--Witten invariants as in \href{https://arxiv.org/abs/math/0408131v1}{D\"urr--Kabanov--Okonek, Theorem 4.12 and Proposition 5.8} and \href{https://arxiv.org/abs/1303.5340v3}{Kool, Section 2.3 and Proposition B.2}. The orientation is the complex homology orientation. In particular a basic $b$ and $K-b$ are effective, $b^2=bK$, and $\SW(K-b)=(-1)^h\SW(b)$. Under a blowup a basic $b$ gives $b$ and $b+C$ with the same coefficient, where $C$ denotes the exceptional curve and pullbacks are suppressed.
+
+The classification of projective surfaces and $H_1=0$, $p_g>0$ leave precisely the minimal types in \S\ref{sec:formula}. In general type $K$ is big and nef. The effective classes $b,K-b$ are orthogonal with nonnegative squares by the preceding identities. The Hodge index theorem with $K$ shows that one vanishes numerically, hence is zero by effectivity. In dimension zero of the Kodaira classification the surface is K3. A genus-one fibration in Kodaira dimension one has rational base by irregularity zero. With the notation of \eqref{formula:multiple} its canonical class and basic polynomial are
+\begin{equation}\label{surface:fiber}
+ K=(h-2)f+\sum_\alpha(m_\alpha-1)f_\alpha,\qquad
+ \sum_b\SW(b)Z^b=(1-Z^f)^{h-2}
+               \prod_\alpha\sum_{l=0}^{m_\alpha-1}Z^{l f_\alpha}.
+\end{equation}
+This is the elliptic divisor formula in the cited references. It uses no section of the fibration. All pairings among these basic classes vanish. Thus \eqref{formula:fiber-h} gives \eqref{formula:multiple}.
+
+We use the fixed-locus and vertical theorems in the form given by \href{https://arxiv.org/abs/2602.07898v2}{Arbesfeld--Kool--Laarakker, introduction, Theorem 1.1 and Remark 1.2}, abbreviated AKL. The cosection vanishing of Thomas for $p_g>0$ leaves at prime rank just the single sheaf weight, called horizontal, and the $r$ successive rank-one weights, called vertical. This applies to the Joyce--Song pair prescription as well. The vertical formula of Laarakker holds in the presence of strict semistability. We use the cohomological limit, with the rank factor removed from the $\mathrm{SU}(r)$ convention, as appropriate for $z_w$. In particular the height factor is
+\[
+       \left(\frac{(-1)^{r-1}}{r}\right)^h \eta(r\tau)^{-12h}
+\]
+by AKL (6). This gives \eqref{formula:fiber-v} on the isotropic minimal surfaces. The general-type weights in odd rank are evaluated in \S\ref{sec:vertical}. Rank two uses AKL Corollary 1.7. On a blowup the sum over the independent choices of exceptional entries of the tuple is $B_k$ for the exceptional residue $k$, by AKL Theorem 1.6. This splits off because the exceptional line is orthogonal to the preceding surface and has square $-1$.
+
+\subsection{Surface integration with a section line}
+
+For the algebraic sector work first on the oriented stack, where an isomorphism from the determinant to a fixed line is part of the object. Let $\pi$ be the projection forgetting the surface, and let $\cE$ denote the oriented universal sheaf. Define
+\[
+ \mathcal A=-\RHp(\cE,\cE)_0,\qquad \rk\mathcal A=v.
+\]
+For $L_0=\cO_X(-mH)$ with $m$ sufficiently large put
+\[
+ V_{L_0}=\pi_*(\cE\otimes L_0^\vee),\qquad
+ d_{L_0}=\rk V_{L_0}=\chi(E\otimes L_0^\vee)>0.
+\]
+Choose $m$ so that all higher direct images vanish throughout the bounded semistable family and so that the prescription of \S\ref{sec:formula} applies. Let $\mathcal B_{L_0}$ be the stack of oriented sheaves with a section line $\ell\subset V_{L_0}$ and small positive Bradlow parameter. The stability condition is precisely semistability of the sheaf together with the exclusion of a proper equal-polynomial subsheaf containing the section line. This follows by considering the first distinct reduced coefficient and then the perturbation of the constant term. Write
+\[
+ R_{L_0}=\ell^\vee V_{L_0}-\cO,\qquad
+ J_{X,c,N}(P)=\frac{r}{d_{L_0}}
+       \int_{[\mathcal B_{L_0}]^{\vt}}P\,e(R_{L_0}).
+\]
+Here $R_{L_0}$ is the relative tangent of the open of the projective bundle. For all the sheaf polynomials used below, this is $r$ times \href{https://archive.mpim-bonn.mpg.de/id/eprint/3313/1/preprint_2006_86.pdf}{Mochizuki, MPIM 2006-86, Definition 7.20 and Lemma 7.21}. The numbering used for Mochizuki below refers to that preprint unless specified otherwise. On the stable locus it gives the coarse degree, since the projective Euler integral is $d_{L_0}$ and the oriented gerbe has degree $1/r$.
+
+\begin{lemma}\label{surface:horizontal}
+The horizontal contribution to the coefficient of $q^a u^v$ of $z_w$ is $J_{X,c,N}(c(\mathcal A))$. In particular it vanishes if $v<0$. This holds for arbitrary $H$, including on walls.
+\end{lemma}
+\begin{proof}
+The open and closed single-weight part of the fixed pair space is the scheme of zero-Higgs pairs. The stack $\mathcal B_{L_0}$ maps to it as a $\mu_r$-gerbe. Indeed in a local family replace $\cE$ by $\cE\otimes\ell^\vee$ to make the section actual. Conversely normalizing its determinant requires an $r$-th root of a line on the base. Since $H^1(\cO_X)=0$ the surface determinant is fixed by the Chern class.
+
+The oriented virtual tangent on this gerbe is $\mathcal A+R_{L_0}$, by the trace-free obstruction triangle and Mochizuki, Section 6.4.1. On the fixed locus the symmetric pair theory gives this fixed tangent class and its negative dual times the Higgs character as moving class. Indeed the weight-zero terms are the trace-free surface endomorphisms shifted by one and the section complex minus the scalar. The normal and dual section terms have nonzero weight, as in \href{https://arxiv.org/abs/2309.03673v3}{Liu, Section 4}. The inertia action on the oriented fixed theory is trivial, including on the section term after tensoring by $\ell^\vee$. Its descent to the fixed scheme follows by taking weight zero locally on the finite diagonalizable gerbe. The descended virtual class agrees with the fixed class by equality of the virtual tangent K-classes and \href{https://arxiv.org/abs/math/0509076}{Siebert, Theorem 4.6} on the projective pair scheme. Flat pullback gives the oriented class.
+
+Put $D'=v+d_{L_0}-1$. The reciprocal moving Euler integral is $(-1)^{D'}$ times the virtual Euler number of that component. Multiplying by $(-1)^{v+d_{L_0}-1}/d_{L_0}$ and converting the degree gives
+\begin{equation}\label{surface:sum}
+ \frac{r}{d_{L_0}}\sum_{j=0}^{d_{L_0}-1}
+    \int_{[\mathcal B_{L_0}]^{\vt}}
+       c_{v+j}(\mathcal A)c_{d_{L_0}-1-j}(R_{L_0}).
+\end{equation}
+A Chern class above the rank of a \emph{virtual} bundle cannot simply be discarded here.
+
+Write $L_2=L_0$ and introduce one further sufficiently negative line $L_1$. Write $d_i=d_{L_i}$, $R_i=R_{L_i}$. On the oriented stack with both section lines use small positive parameters $\delta_1,\delta_2$. For $i<d_2-1$ integrate the class
+\[
+                  \frac{e(R_1)}{d_1}\,P\,c_i(R_2)
+\]
+with $P$ a sheaf polynomial of complementary degree. Vary the ratio from $\delta_1\ll\delta_2$ to $\delta_2\ll\delta_1$. Each transition is zero by Mochizuki, Proposition 7.16. More explicitly his hypotheses require the first and second vanishing conditions of Section 6.4.1, which follow by uniform Serre vanishing for our two choices. The required insertion is $e(R_1)/d_1$ times a polynomial in the oriented sheaf slants and $c_1(\ell_2^\vee)$. This includes the displayed insertion by the projective Euler sequence and Riemann--Roch. The classes of $\mathcal A$ are such polynomials by diagonal K\"unneth decomposition. The vanishing uses $p_g>0$ and does not require distinct reduced Hilbert polynomials for the factors.
+
+At either end, a proper equal-polynomial subsheaf is destabilizing exactly when it contains the dominant section line, uniformly by the rank bound. The other line is free, and the virtual class is a smooth pullback, by Mochizuki, Proposition 6.45. At the first end integrating over the first line gives one for its normalized Euler factor. At the other end the second line is free and the degree of $c_i(R_2)$ is too small to survive that push. Thus
+\[
+           \int_{[\mathcal B_{L_2}]^{\vt}}P\,c_i(R_2)=0
+                  \qquad (i<d_2-1).
+\]
+This kills every term of \eqref{surface:sum} except $j=0$, with negative-index Chern classes interpreted as zero. The remaining term is exactly the asserted integral.
+\end{proof}
+
+\subsection{Twisted convention}
+
+For a non-algebraic flux use the gerbe of lifts of the projective bundle to $\mathrm{SL}_r$, choosing the band for which the determinant-one twisted reference bundle $R$ represents $G$. The weight-one sheaf $E$ corresponds locally to a sheaf on $Y$ with an extra relative line factor. In particular $R\pi_*(\cF\otimes G^\vee)=E\otimes R^\vee$ and the trace-free endomorphism complexes agree. On the surface
+\[
+  \frac{\ch(R^\vee)}{\sqrt{\ch(\End R)}}=1
+\]
+since $c_1(R)=0$ and the surface has dimension two. This equality remains valid in the family formula, where $R$ comes from $X$. Thus the centered character in the question is that of $E$. Its determinant is trivial since its first class is zero.
+
+It will be useful to restore an ordinary smooth character. Because $H^3(X,\bZ)=0$ we can divide weight-one objects by a smooth weight-one line $\tau_0$. In the topological projective splitting $Y=\bP(V^\vee)$ use the convention $w(Y)=c_1(V)\bmod r$, $G=\pi^*V(1)$, as in \href{https://arxiv.org/abs/2308.02288v2}{van Bree et al., Section 2, (6), and Section 4.2}. Thus $R/\tau_0=V$, $\tau_0^r=(\det V)^{-1}$, and $-r c_1(\tau_0)=c$. This restores the factor $e^{c/r}$ in the given character. Changing the choice changes $c$ by $r$ times an integral class. All centerings remove the scalar from the parameter space as well. In particular if the full realized first class is $c+r\psi$, the centered character is obtained by multiplication by $e^{-c/r-\psi}$.
+
+One may change the determinant in the same twisted category by an ordinary line $L_0$. To see the equivalence with the determinant-one convention take the product with the $r$-th root gerbe of $L_0$ and tensor by its inverse universal root. The diagonal band acts trivially after this tensor, and descent to the contracted gerbe changes the flux to $w+c_1(L_0)$ modulo $r$. The inverse tensor recovers the original object. This preserves the centered character, discriminant and trace-free deformation theory. A point blowup preserves nonzero Brauer image by restriction to the function field. These observations justify the use of arbitrary algebraic determinant differences and of exceptional coefficients below.
+
+In both stable settings we compute using actual universal objects on oriented gerbes, and take coarse degrees. For a non-algebraic flux we will also write $J$ for this stable integral. In particular the horizontal coefficient always takes the form $J(c(T^{\vt}))$, with $T^{\vt}$ the sheaf tangent class and the top degree selected by integration.

@@ -1,0 +1,46 @@
+\section{An elliptic test in every height}\label{sec:test}
+
+We use two tests of height $h$ with the same underlying sectioned surface. The first supplies a normalized unmarked value at fiber degree one. The second allows one non-algebraic determinant with a prescribed pairing to be compared with the ordinary calculation. Only this family requires a period variation.
+
+\subsection{The surface and the ordinary count}
+
+For $h\ge2$ take a Weierstrass fibration $\pi:S_h\to\bP^1$ with fundamental line bundle $\cO(h)$, section $\sigma$, fiber $f$, and only irreducible nodal singular fibers. In homogeneous coordinates $[s_0:s_1]$ the two coefficients $s_0^{4h},s_1^{6h}$ give an example. The discriminant has $12h$ simple zeros and the total surface is smooth. We may vary in the connected open of such coefficients. One has
+\[
+ \sigma^2=-h,\qquad \sigma f=1,\qquad f^2=0,\qquad
+ K=(h-2)f,\qquad \chi(\cO_{S_h})=h,\qquad e(S_h)=12h .
+\]
+Indeed use the canonical bundle formula and $R^1\pi_*\cO_{S_h}=\cO(-h)$. Irregularity is zero. If $T$ were a nontrivial torsion line it would have no section and $\chi(T)=h$. Hence $K\otimes T^{-1}$ has a section. Its divisor is vertical by fiber degree zero, hence is a sum of whole fibers, all linearly equivalent. This would make $T$ trivial. By the exponential sequence and universal coefficients this proves $H_1(S_h,\bZ)=0$. The surface at $h=2$ is K3.
+
+Use $c_p=\sigma+(p+h-1)f$ with $p\in\bZ$. Take $H=r\sigma+a f$, $a$ sufficiently large and prime to $r$. Ampleness follows since the fibers are irreducible and $\sigma^2=-h$. The determinant pairs with it as $a$ modulo $r$. We can take the same polarization for any finite list of charges and $p$'s by increasing $a$.
+
+\begin{lemma}\label{test:ordinary}
+At any compatible dimension $v$ for $c_p$, in this fiber chamber the unmarked coarse virtual Euler number is $[u^v]g(u)^h$.
+\end{lemma}
+\begin{proof}
+At a fixed charge stability for sufficiently large $a$ is equivalent to stability on the generic fiber. This is the usual fiber chamber assertion, for instance \href{https://doi.org/10.1112/mod.2025.10011}{Kuhn, Theorem 2.24}. For the direction needed to test obstructions, an unstable generic restriction would give a saturated subsheaf of rank $s$ with $D=r c_1(A)-sc_p$ and $Df\ge1$. One obtains a wall on increasing $a$ because the subsheaf eventually destabilizes. At an equal-slope wall for $\sigma+\beta f$ one has $-D^2\le s(r-s)\Delta$ by \eqref{hecke:delta}. Projection to the plane spanned by $\sigma+\beta f,f$ gives $D^2\le-(\sigma+\beta f)^2(Df)^2$, impossible for sufficiently large $\beta$. The first wall is attained by local finiteness along compact ample subsegments, or by the two-endpoint slope bounds of \S\ref{sec:operator}. Fiber degree one precludes slope equality on the generic fiber. A trace-free map to the canonical twist vanishes there by stability and hence everywhere. The moduli are smooth of expected dimension.
+
+For completeness the nonnegative dimensions in each allowed residue are nonempty. Set $V_1=\cO(\sigma)$ and take extensions
+\[
+       0\to\cO\to V_{b+1}\to V_b(-hf)\to0
+\]
+with nonzero generic extension class. Inductively $\pi_*V_b^\vee=0$ and $R^1\pi_*V_b^\vee=\cO(-h)$, starting with the section sequence. The extension group is therefore $H^0(\cO_{\bP^1})$. The dual sequence with connecting map an isomorphism proves the next step. The restrictions are stable of degree one. Indeed a destabilizing proper subbundle would have positive degree and its image in the preceding stable bundle of degree one must be the whole bundle. The ranks and degrees then force a splitting, contrary to the chosen class. This argument remains valid after extension of the generic field.
+
+The resulting $V_r$ has first class $\sigma-\binom{r}{2}h f$ and dimension zero by Riemann--Roch. On a general smooth fiber elementary modifications by quotients onto the earlier factors of ranks $b=1,\ldots,r-1$ and degree one change $c_1$ by $-bf$, $c_2$ by $1-b$ and the dimension by $2r-2b$. Point defects add $2r$ each. Tensor by a multiple of $f$ to arrange the required determinant, which is possible by the dimension congruence. These sheaves are stable in the fiber chamber.
+
+Now \href{https://arxiv.org/abs/math/0106118v1}{Yoshioka, Theorems 0.2 and 6.15} give the Hodge polynomial of the Hilbert scheme of length $v/2$, with trivial Picard variety factor. The hypotheses used here are the smooth sectioned elliptic surface with irreducible fibers, determinant of fiber degree prime to the rank, and fiber-suitable polarization. Negative dimensions are empty. The Hilbert-scheme Euler product with $e(S_h)=12h$ proves the formula.
+\end{proof}
+
+\subsection{The comparison needed on this family}
+
+\begin{lemma}\label{test:comparison}
+On a general sectioned nodal $S_h$ as above, take a non-algebraic flux with $wf=1$ modulo $r$ and $wH$ prime to $r$. Each twisted integral of the total tangent Chern class times a polynomial in centered point Chern classes equals an ordinary stable integral on a member of this sectioned family. The transported flux has an algebraic lift there, with the same pairings modulo $r$ against $\sigma,f,H$, and the same dimension after shifting the second Chern number.
+\end{lemma}
+\begin{proof}
+Use the smooth projective family over a connected open of Weierstrass coefficients with simple discriminant. The section and fiber classes are global. A sufficiently large multiple of the relative polarization prime to $r$ makes it relatively very ample without losing coprimality. Mark the class locally, or take a connected component of the finite \'etale space of marked fluxes. For $h\ge3$ the surjectivity requirement of \href{https://arxiv.org/abs/2308.02288v2}{van Bree--Gholampour--Jiang--Kool, Example 5.2, Proposition 5.3 and Theorem 5.4} is satisfied in this family.
+
+At $h=2$ there exists a nonzero Kodaira--Spencer direction in the same family. Fix the nonzero coefficient of degree eight and vary the coefficient of degree twelve at a general pair. The derivative of the rational $j$-function is multiplication of the variation by a nonzero rational function in an affine trivialization. Its image therefore has dimension thirteen. If the underlying deformation were trivial to first order, the fiber line bundle would remain fixed since $H^1(\cO)=0$, and its complete pencil could vary only by base projectivity, giving at most three directions. Thus some deformation direction is nonzero. Contraction with a nowhere vanishing holomorphic two-form identifies $H^1(T_{S_2})$ with $H^1(\Omega^1_{S_2})$. Nondegeneracy of the intersection form on $H^{1,1}$ gives a class whose contraction with this direction is nonzero in the one-dimensional $H^2(\cO)$. This verifies the same surjectivity.
+
+Apply the cited comparison with coprime degree, which provides an algebraic specialization, using the relative Azumaya and untwisting construction in Sections 4.2--4.3 of that paper. For lifts differing after transport by $r\gamma$, the change of $(r-1)c^2/(2r)$ is integral, so one can retain $\kappa$ and hence $v$. The comparison includes the centered point insertions. Indeed divide the character of the relative universal Azumaya module by the square root of the character of the Azumaya algebra, then remove the scalar first character. At a marked point the square root is the constant $r$. These classes are unchanged by a base-line twist, commute with restriction to the fibers and under a Morita splitting become the ordinary centered classes. Use the point class as a parallel slant, or a local section through the point. The relative obstruction theory and virtual pullback preserve these integrals. Newton identities give the result for all point polynomials.
+\end{proof}
+
+For \eqref{brauer:test} the degree with $r\sigma+a f$ is $a$ modulo $r$. The lemma will be applied after the ordinary marked computation has been proved. In particular it asks for no ordinary comparison of the auxiliary source, and for no deformation at all of the original non-algebraic target surface.

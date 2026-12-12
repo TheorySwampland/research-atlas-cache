@@ -1,0 +1,665 @@
+\section{Reconstruction from exceptional moments}\label{sec:reconstruction}
+
+The exceptional divisor has two roles in the calculation. In the universal expression its markings give a finite sum of exponentials, up to a common Gaussian factor. In a geometric integral the same markings act by power series in point classes. We first compare the relations among the moments of these two expressions. This determines the algebra of point insertions needed to divide by a moment that vanishes at the origin. We then compare the resulting integrals with those on a single family of elliptic surfaces. In the Brauer case we must also recover the dependence on the auxiliary source, even though changing the source leaves every geometric moment unchanged.
+
+\subsection{The coefficient to be determined}
+
+Write $h=\chi(\mathcal{O}_{X})$, $n=h-2$, $K=K_{X}$ and let $c$ be the target lift of the flux $w$. In this section
+\[
+ m=r-1,\qquad q=u^{2r},\qquad
+ y=cK,\qquad p=\frac{c^{2}-y}{2},\qquad
+ v=2rN-(r-1)c^{2}-(r^{2}-1)h .
+\]
+A dimension is called compatible if it is of this form for an integer $N$. Write $M(v)$ for the moduli at that $N$, and $\operatorname{pr}_{b}$ for the projection retaining the powers of $u$ congruent to $b$ modulo $2r$. Thus $\operatorname{pr}_{v}=\Pi_{w}$ for compatible $v$. At a point of the surface let $\nu_{i}$ be the $i$-th Chern class of the derived restriction of the determinant-normalized universal sheaf, so $\nu_{1}=0$. We use coarse integrals, including the factor $r$ when passing from the oriented moduli gerbe.
+
+\begin{theorem}\label{reconstruction:theorem}
+Suppose $r$ is prime. In the ordinary sheaf case suppose $\gcd(r,cH)=1$ on the given polarized surface. In the twisted case suppose the Brauer image of $w$ is nonzero, with no restriction on $wH$. For the sheaf moduli $M(v)$ in either case and any polynomial $Z$ in $\nu_{2},\ldots,\nu_{r}$,
+\begin{equation}\label{reconstruction:answer}
+ \int_{[M(v)]^{\mathrm{vir}}} c(T^{\mathrm{vir}})\, Z(\nu)
+ =
+ [u^{v}]\,\mathsf{F}_{w}(u)\,
+       Z\bigl{(}f_{2}(u^{2}),\ldots,f_{r}(u^{2})\bigr{)}
+\end{equation}
+at each compatible $v$. Here $\mathsf{F}_{w}$ is the unprojected horizontal expression of Section~\ref{sec:formula} and the $f_{i}$ are the K3 point values of Section~\ref{sec:k3}. In particular the formula includes negative virtual dimensions, when both sides vanish.
+\end{theorem}
+
+We give the explicit evaluations at the end of the proof. In the ordinary case the coprimality in the theorem is required only on $X$, even when $X$ has exceptional curves. The distinction between a fixed compatible residue and the full series in \eqref{reconstruction:answer} will enter twice, inverting a denominator and changing $p$ by one.
+
+\subsection{The two descriptions of an exceptional marking}
+
+In the Brauer calculation set
+\[
+ z=\xi K,\qquad p_{s}=\frac{\xi^{2}-z}{2},\qquad b=c\xi ,
+\]
+where $\xi$ is the source lift and $c-\xi$ is algebraic. Both half-differences are integral by Wu's formula. In the ordinary calculation omit every factor involving the source. All universal parameters in what follows are local to the calculation in use. In particular no agreement of the coefficient operations of Sections~\ref{sec:ordinary} and~\ref{sec:brauer} is needed.
+
+Recall the part of the two formulas used here. For each ordered tuple of basic classes $a_{1},\ldots,a_{m}$, before the common linear coefficient operation, the factor apart from the Seiberg--Witten numbers has the form
+\begin{equation}\label{reconstruction:monomial}
+ \begin{aligned}
+ &W^{t} A^{h} B^{K^{2}} C^{p} D^{y}
+       C_{s}^{p_{s}} D_{s}^{z} C_{b}^{b}\\
+ &\hspace{12mm}{}\cdot
+       \prod_{i=1}^{m} E_{i}^{a_{i}K} F_{i}^{ca_{i}} (F_{i}^{s})^{\xi a_{i}}
+       \prod_{1\le i<j\le m} E_{ij}^{a_{i}a_{j}} .
+ \end{aligned}
+\end{equation}
+The factor $W^{t}$ occurs only in the Brauer calculation. The single letter $D$ here denotes the factor paired with $y$, distinct from the theta multipliers $D_{k}$. Point polynomials are represented by a common linear insertion rule. A fixed polynomial may be carried through a comparison by using its same insertion on the two sides. We will use multiplication of point classes on the geometric side. We do not need the linear insertion rule before coefficient extraction to preserve products.
+
+Put $[m]=\{1,\ldots,m\}$ and, for $J\subseteq[m]$, set
+\begin{equation}\label{reconstruction:cube}
+ \begin{aligned}
+ P_{J}&= B^{-1}\prod_{i\in J} E_{i}^{-1}
+                    \prod_{\substack{i<j\\i,j\in J}} E_{ij}^{-1},\\
+ Y_{J}&= D\prod_{i\in J} F_{i},\qquad
+ Z_{J}=D_{s}\prod_{i\in J} F_{i}^{s},\qquad
+ \epsilon_{J}=(-1)^{|J|}.
+ \end{aligned}
+\end{equation}
+The subscripted $Z_{J}$ are source weights. In the ordinary formula we take $Z_{J}=1$.
+
+For a blowup with exceptional curve $e$, use target lift $c-ke$ and source lift $\xi-le$, suppressing pullbacks. Let $k_{0}\in\{0,\ldots,r-1\}$ represent $k$ modulo $r$ and put
+\[
+ \delta_{k}=k_{0}(r-k_{0}),\qquad
+ \tau(k)=\frac{k(k+1)}{2}.
+\]
+Write $\mathbf{a}=(a'_{1},\ldots,a'_{m})$ for the unscaled marking variables $\mathbf{t}$ of Section~\ref{sec:operator}, reserving $t$ for the auxiliary source exponent. The marks multiply the classes
+\[
+ p_{i}(e)=i!\int_{\widehat{X}} e\,\operatorname{ch}_{i+1}(\widehat{U}),
+ \qquad 1\le i\le m ,
+\]
+in the exponential, with $\widehat{U}$ centered. The marking is normalized by dividing the upper series by $u^{\delta_{k}}$. With these conventions the factor of Sections~\ref{sec:ordinary} and~\ref{sec:brauer} is
+\begin{equation}\label{reconstruction:marked}
+ \begin{aligned}
+ N_{k,l}(\mathbf{a})={}&
+  u^{-\delta_{k}} C^{-\tau(k)} C_{s}^{-\tau(l)} C_{b}^{-kl}\\
+ &{}\cdot\exp\!\left((k\mathbf{b}+l\mathbf{b}_{s})\cdot\mathbf{a}
+               +\frac{1}{2}\mathbf{a}^{T}Q\mathbf{a}\right)
+  \sum_{J\subseteq[m]} P_{J}Y_{J}^{k}Z_{J}^{l}
+                    \exp(L_{J}\cdot\mathbf{a}),\\
+ L_{J}={}& L_{\varnothing}+\sum_{i\in J}\ell_{i},\qquad Q=Q^{T}.
+ \end{aligned}
+\end{equation}
+In particular $N_{k}=N_{k,0}$ has the same parametric form in both calculations. The subset $J$ describes the classes gaining $e$. The changes in $p,p_{s},b$ are $-\tau(k),-\tau(l),-kl$ respectively. This accounts for the three powers in the first line. Disjoint centers multiply. In a test of the coefficient at $u^{v}$, a product of normalized factors uses the upper dimension $v+\sum\delta_{k}$.
+
+The corresponding geometric operator of Theorem~\ref{operator:theorem} is
+\[
+ O_{k}(\mathbf{a})\in
+ \mathbb{C}[[q,\nu_{2},\ldots,\nu_{r}]][[\mathbf{a}]].
+\]
+It is independent of $l$, periodic in $k$ modulo $r$, and $u^{\delta_{k}}O_{k}(0)=D_{k}$. It acts in the integral on the base, with products for disjoint centers and any further point insertions away from those centers.
+
+For a polynomial $P$ in $x_{1},\ldots,x_{m}$ and a marking series $F$ define the moment
+\[
+ \langle P\rangle_{F}
+   =\left.P(\partial_{\mathbf{a}})F(\mathbf{a})\right|_{\mathbf{a}=0}.
+\]
+At $q=0$ the operator is the Grassmann bundle integral for the tautological rank-$k_{0}$ quotient $U'$ of a rank-$r$ bundle $V$ with Chern classes $\nu_{i}$, as in \eqref{operator:leading}. It includes the total Chern class of the relative tangent and substitutes
+\begin{equation}\label{reconstruction:center}
+ x_{i}=p_{i}(U')-\frac{k_{0}}{r}p_{i}(V),
+\end{equation}
+where $p_{i}$ denotes the power sum of Chern roots. At $q=0$ and $\nu=0$ write this functional as
+\begin{equation}\label{reconstruction:grassmann}
+ d_{k_{0}}(P)=
+ \int_{\operatorname{Gr}(k_{0},r)} c(T)\,
+                 P\bigl{(}p_{1}(U'),\ldots,p_{m}(U')\bigr{)}.
+\end{equation}
+In particular $d_{0}(P)=P(0)$.
+
+\subsection{Relations among moments inside the integral}
+
+Set $M=2^{m}$. In \eqref{reconstruction:marked} regard the parameters as indeterminates in a rational function field, keeping the indicated affine form of the $L_{J}$ and the multiplicative forms of $Y_{J},Z_{J}$. We can even allow the $P_{J}$ to be independent. The parameter $u$ is invertible. Let $\mathcal{A}_{0}$ be the complex subalgebra generated by the moments of $N_{k}$, for $k\ge0$. When the source is allowed we also use the algebra generated by these moments and those for
+\begin{equation}\label{reconstruction:sourcerows}
+ (k,l)=(0,-1),\ (0,-2),\ (1,-1).
+\end{equation}
+For the local argument we need just $\mathcal{A}_{0}$. No unrecorded power of $u$ is included as a scalar generator.
+
+Fix the polarized surface and lift as in Theorem~\ref{reconstruction:theorem}. In the twisted case first take a minimal surface. Put $\mathcal{V}=\mathbb{C}[[u,\nu_{2},\ldots,\nu_{r}]]$ and define
+\begin{equation}\label{reconstruction:functional}
+ \begin{aligned}
+ \mathcal{J}(F)&=
+ \sum_{\substack{v\ge0\\v\ \mathrm{compatible}}}
+       u^{v}\int_{[M(v)]^{\mathrm{vir}}} c(T^{\mathrm{vir}})F(\nu),\\
+ I&=\{F\in\mathcal{V}\mid \mathcal{J}(FG)=0
+                         \text{ for every }G\in\mathcal{V}\}.
+ \end{aligned}
+\end{equation}
+Define the first line on point polynomials and extend by $\mathbb{C}[[u]]$-linearity and continuity. Cohomological degree makes this well-defined and $I$ a closed ideal. Moreover $I$ is saturated with respect to $u$, since the values of $\mathcal{J}$ have no $u$-torsion.
+
+\begin{lemma}\label{reconstruction:morphism}
+There is an algebra map
+\[
+ \mathcal{A}_{0}\longrightarrow\mathcal{V}/I,\qquad
+ \langle P\rangle_{N_{k}}\longmapsto\langle P\rangle_{O_{k}} .
+\]
+For the twisted integrals the map extends to the indicated extra rows, with $\langle P\rangle_{N_{k,l}}$ sent to $\langle P\rangle_{O_{k}}$.
+\end{lemma}
+
+\begin{proof}
+Take a polynomial identity between the formal moments. Multiply the identity by the sum in \eqref{reconstruction:monomial} for the given surface and by the insertion for an arbitrary point polynomial $G$. For each monomial realize the factors by its own disjoint centers. The congruence
+\begin{equation}\label{reconstruction:congruence}
+ \delta_{k}\equiv k(r-k)\equiv (r-1)k^{2}\pmod{2r}
+\end{equation}
+shows that a compatible degree on the base gives a compatible degree on every upper surface after the indicated shifts. Extracting that coefficient and using the geometric blowup operator gives the vanishing of the integral against $G$ of the polynomial in the images. Incompatible coefficients vanish because the image operators have only $q$ powers.
+
+For this argument at any one coefficient, twist up the original determinant by $rLH$ for $L$ sufficiently large. In the ordinary case choose the new polarizations successively in the pullback slope chambers, keeping coprimality by choosing the residue of the large multiplier in $aH-e$. Only finitely many charges have to be considered at each step. In the twisted case use the same auxiliary exponent $t$ and fixed minimal source throughout, as in Section~\ref{sec:brauer}. All the indices in the given relation are bounded. Both operations apply to the finite list after increasing $L$, and the twist preserves the centered insertions. This proves the assertion for all point polynomials $G$ and hence for all $G$ by continuity.
+\end{proof}
+
+The congruence is also reflected by the parametrization. For $\omega^{2r}=1$ the substitutions
+\[
+ u\longmapsto\omega u,\qquad C\longmapsto\omega^{2}C,\qquad
+ Y_{J}\longmapsto\omega^{r+1}Y_{J}
+\]
+fix every moment in \eqref{reconstruction:marked}, with all source parameters fixed. Thus a relation with Laurent polynomial scalars in $u$ can first be split by character and a common power removed. The remaining scalars lie in $\mathbb{C}[q,q^{-1}]$ and just shift compatible degrees. We will keep explicit powers that change the determinant residue outside the moment algebra.
+
+The scalar values \eqref{reconstruction:grassmann} define a complex point of $\mathcal{A}_{0}$. Indeed on a sectioned K3 surface with a fiber-degree-one determinant one can take a nonzero unmarked coefficient by Section~\ref{sec:k3}. For this example $I$ is proper, and reducing the map of Lemma~\ref{reconstruction:morphism} modulo the maximal ideal gives the asserted point. Let $\mathcal{A}$ denote the localization there. For every proper $I$ the same scalar values occur, so the map extends to $\mathcal{A}$. We retain the full quotient $\mathcal{V}/I$, which may have nilpotents.
+
+\subsection{A rank condition at the scalar point}
+
+For row labels $(k,Z)$ and column labels $P$, where $Z,P\in\mathbb{C}[x_{1},\ldots,x_{m}]$, form the matrix
+\begin{equation}\label{reconstruction:matrix}
+ \left\langle ZP\right\rangle_{
+ N_{k}(\mathbf{a})
+ \exp(-k\mathbf{b}\cdot\mathbf{a}-\mathbf{a}^{T}Q\mathbf{a}/2)} .
+\end{equation}
+It has rank at most $M$. Indeed for each row the entry is a weighted sum of the $M$ values $P(L_{J})$. We will treat the entries of $\mathbf{b}$ and $Q$ as unknowns in its minor equations.
+
+Use the grading $\deg(x_{i})=i$. Denote by $h_{a}$ the complete symmetric polynomials in power sums, with the higher power sums set to zero, so that
+\[
+ \sum_{a\ge0} h_{a} s^{a}=
+ \exp\!\left(\sum_{i=1}^{m} \frac{x_{i}s^{i}}{i}\right).
+\]
+Use the same convention for the Schur polynomials $s_{\lambda}$. For ordinary Grassmannians in \eqref{reconstruction:grassmann} the convention is exact. On a full flag space each Chern root $z'$ of $U'$ satisfies $(z')^{r}=0$ by the characteristic polynomial of the trivial bundle, and the pullback is injective.
+
+\begin{lemma}\label{reconstruction:basis}
+At the scalar point with $\mathbf{b}=0$, $Q=0$, a basis of the column space of \eqref{reconstruction:matrix} is given by the $s_{\lambda}$ for
+\[
+ \mathcal{S}=\{\lambda\mid \lambda_{1}+\operatorname{length}(\lambda)\le r\},
+\]
+including the empty partition. There is an $M$ by $M$ minor on these columns with determinant one.
+\end{lemma}
+
+\begin{proof}
+A polynomial gives a zero column precisely when it restricts to zero on all the ordinary Grassmannians. Indeed $c(T)$ is a unit, the Schur polynomials span each ring, and the Poincaré pairing is perfect. In the $k$-th ring the Schur basis consists of the partitions in the $k$ by $r-k$ rectangle, with all other Schur polynomials zero. This gives the stated union of rectangles. There are $\binom{r-1}{k}$ partitions of length exactly $k$ in that union, by subtracting a column of height $k$, so the total is $M$.
+
+For a partition $\lambda$ of length $k$ take the row $(k,s_{\lambda^{\vee}})$, where $\lambda^{\vee}$ is the complement in the rectangle rotated by $180$ degrees. For the empty partition take $(0,1)$. With rows and columns ordered by size, a larger column size gives zero. At equal sizes the ordinary Poincaré pairing of complementary Schur classes gives the identity matrix since only the degree-zero part of $c(T)$ contributes.
+\end{proof}
+
+A consequence used below is the following elementary observation about infinitesimal rank. Work over $\mathbb{C}[\varepsilon]/(\varepsilon^{2})$ at this matrix and suppose all minors of size $M+1$ vanish. If $P$ lies in the common kernel, there is a unique correction $\dot{P}$ in the span of the basis of Lemma~\ref{reconstruction:basis} for which the column $P+\varepsilon\dot{P}$ vanishes. Solve first in the rows of the invertible minor. The bordered minors then give vanishing in every row.
+
+\begin{lemma}\label{reconstruction:gaussian}
+All entries of $\mathbf{b}$ and $Q$ in \eqref{reconstruction:marked} belong to $\mathcal{A}$, and their residues at its scalar point are zero.
+\end{lemma}
+
+\begin{proof}
+First we prove finiteness over $\mathcal{A}$. For a direction $a\in\mathbb{C}^{m}$ put $Q[a]=a^{T}Qa$ and let $X_{a}=\sum_{i}a_{i}x_{i}$. Use the determinant of size $M+1$ of
+\[
+ \left[
+ \left.\left(\frac{d}{ds}\right)^{i+j}
+   \bigl{(}N_{0}(sa)\exp(-Q[a]s^{2}/2)\bigr{)}\right|_{s=0}
+ \right]_{0\le i,j\le M}.
+\]
+It vanishes by \eqref{reconstruction:matrix}. As a polynomial in $Q[a]$ its degree is $M(M+1)/2$ and its leading coefficient is a nonzero constant times $N_{0}(0)^{M+1}$. For example substitute $Q[a]=-T^{2}$ and divide row $i$ and column $j$ by $T^{i}$ and $T^{j}$. The leading matrix at infinity is $N_{0}(0)$ times the Gram matrix of $1,s,\ldots,s^{M}$ for the standard real Gaussian, which is positive definite before multiplication by the scalar. The leading coefficient is a unit of $\mathcal{A}$, and at the scalar point $N_{0}(sa)=1$ so the only root is zero. Taking the coordinate directions and their pairwise sums gives integrality and vanishing in the reduced special fiber for every entry of $Q$.
+
+Next use the rows $(ri,1)$ and columns $X_{a}^{j}$, $0\le i,j\le M$, of \eqref{reconstruction:matrix}. As a polynomial in $\mathbf{b}\cdot a$ the determinant has leading coefficient
+\[
+ \det[(-ri)^{j}]_{0\le i,j\le M}\prod_{i=0}^{M} N_{ri}(0),
+\]
+a unit. After specialization with $Q=0$ only the leading monomial remains, since $d_{0}$ is evaluation at zero. It follows that the subalgebra $\mathcal{B}=\mathcal{A}[\mathbf{b},Q]$ of the parameter field is finite over $\mathcal{A}$ and its special fiber has just one reduced point. The fiber is nonempty by finiteness and the inclusion of $\mathcal{A}$.
+
+We now compute the tangent space of that fiber. Hold the moments fixed and vary $\mathbf{b},Q$ by $\dot{\mathbf{b}},\dot{Q}$. Put $\partial_{i}=\partial/\partial x_{i}$. For every kernel polynomial $P$ the observation after Lemma~\ref{reconstruction:basis} gives a correction $\dot{P}$ satisfying
+\begin{equation}\label{reconstruction:tangent}
+ \begin{aligned}
+ &d_{k_{0}}\!\left(
+ Z\left[\dot{P}-k\dot{\mathbf{b}}\cdot\partial P
+      -\frac{1}{2}\sum_{i,j}\dot{Q}_{ij}\partial_{i}\partial_{j}P\right]\right)\\
+ &\hspace{24mm}=\sum_{i,j}\dot{Q}_{ij}
+               d_{k_{0}}(\partial_{i}P\,\partial_{j}Z).
+ \end{aligned}
+\end{equation}
+This is the product rule, since terms retaining $P$ itself vanish. In particular the terms with one derivative of each factor have coefficient one by symmetry of $\dot{Q}$.
+
+For $r\ge3$ take $P=h_{r}$. Write $z'$ for the hyperplane class on $\operatorname{Gr}(1,r)$. Comparing $k=1$ and $1+r$ gives $\dot{\mathbf{b}}=0$ since the derivatives of $P$ there are the independent classes $(z')^{r-i}/i$ and $d_{1}$ gives a perfect pairing. For $2\le j\le m$ take $Z=(x_{j}-x_{1}^{j})Z'$ at $k=1$. The left side vanishes for every $Z'$, whence
+\begin{equation}\label{reconstruction:quadratic}
+ \sum_{i=1}^{m}\frac{(z')^{r-i}}{i}
+ \left(\dot{Q}_{ij}-j(z')^{j-1}\dot{Q}_{i1}\right)=0
+                  \quad\bmod (z')^{r}.
+\end{equation}
+With the same $Z$ instead take
+\[
+ P=s_{(r-1,1)}=h_{r-1}h_{1}-h_{r}.
+\]
+This too lies in the kernel, and its derivatives on the projective space are zero except for $\partial_{1}P=(z')^{r-1}$. Thus $\dot{Q}_{1j}=0$ for $j\ge2$. By symmetry and \eqref{reconstruction:quadratic} the only possible remaining entry is $\dot{Q}_{11}$.
+
+Return to $P=h_{r}$. Compare coefficients of the one-row Schur class $h_{r-2}$ on $\operatorname{Gr}(1,r)$ and $\operatorname{Gr}(2,r)$. It fits both rectangles, hence its coefficient in the restriction of any common polynomial is the same. At $k=1$ the functional
+\[
+ Z\longmapsto d_{1}\bigl{(}(z')^{r-1}\partial_{1}Z\bigr{)}
+\]
+is the coefficient of $x_{1}$ in $Z$. For the $d_{1}$ pairing its representing class is $(z')^{r-2}/c(T)$, with coefficient one on $h_{r-2}$. At $k=2$ the corresponding functional is zero since $\partial_{1}h_{r}=h_{r-1}$ is zero in this rectangle. The bracket on the left of \eqref{reconstruction:tangent} is a common polynomial, so $\dot{Q}_{11}=0$.
+
+At $r=2$ write $x=x_{1}$. The two functionals are $d_{0}(Z)=Z(0)$ and $d_{1}(Z)=2Z(0)+Z'(0)$. Take $P=h_{2}=x^{2}/2$ and $\dot{P}=A'+B'x$. Then \eqref{reconstruction:tangent} becomes
+\[
+ d_{k_{0}}\bigl{(}Z(A'+B'x-k\dot{b}x-\dot{Q}/2)\bigr{)}
+     =\dot{Q}\,d_{k_{0}}(xZ').
+\]
+Taking $Z=1$ at $k=1,3$ gives $\dot{b}=0$, and at $k=0$ gives $A'=\dot{Q}/2$. Taking $k=1$, $Z=x$ gives $A'-\dot{Q}/2=\dot{Q}$ and hence $\dot{Q}=0$.
+
+The special fiber is a finite local $\mathbb{C}$-algebra with zero tangent space. Its maximal ideal is equal to its square and therefore zero by Nakayama's lemma. The image of $\mathcal{A}$ now spans that fiber. Applying Nakayama's lemma to the finite $\mathcal{A}$-module $\mathcal{B}/\mathcal{A}$ gives $\mathcal{B}=\mathcal{A}$. In particular we have rational expressions in finitely many moments with denominators nonzero already at the scalar point.
+\end{proof}
+
+\subsection{The point parameter}
+
+We next allow the geometric moments to vary. The one-instanton input from Section~\ref{sec:operator} is
+\begin{equation}\label{reconstruction:instanton}
+ [q]\left.\langle h_{r}^{2}\rangle_{O_{0}}\right|_{\nu=0}=\frac{(-1)^{r+1}}{r}\ne0 ,
+\end{equation}
+with the truncated $h_{r}$ just defined, denoted by $H_{r}$ in that section. In particular this uses the square of $x_{1}^{2}/2$ in rank two.
+
+\begin{lemma}\label{reconstruction:point}
+For every proper $I$ of \eqref{reconstruction:functional}, put $\rho=f_{2}^{\langle-1\rangle}(\nu_{2})$ in $\mathcal{V}/I$, where the inverse is for composition. Then
+\begin{equation}\label{reconstruction:pointrelations}
+ \rho^{r}=q,\qquad \nu_{i}=f_{i}(\rho)\quad(2\le i\le r).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In the equations given by the minors of size $M+1$ in \eqref{reconstruction:matrix}, put $O_{k}$ in place of $N_{k}$. Regard $q,\nu_{2},\ldots,\nu_{r},\mathbf{b},Q$ as independent variables for the moment. The origin is a solution. We show that an infinitesimal solution at the origin with $\dot{\nu}_{2}=0$ vanishes.
+
+For the kernel polynomial $P=h_{r}$ take the row $(0,h_{r})$. At $q=0$ all the marks in this row are evaluated at zero, even when the point classes vary, by \eqref{reconstruction:center}. The column correction contributes zero. The polynomial $h_{r}$ has neither a constant nor a linear monomial in the $x_{i}$, so $h_{r}^{2}$ and its first and second derivatives vanish at zero. Thus the equation for this row reduces to \eqref{reconstruction:instanton} times $\dot{q}$, forcing $\dot{q}=0$.
+
+It remains to differentiate the Grassmann bundle integral at $q=0$. In \eqref{reconstruction:tangent} the bracket on the left gains a term $\Delta_{k_{0}}P$, the first variation of the class of $P$ under \eqref{reconstruction:center} in the Grassmann bundle with $\nu_{i}=\varepsilon\dot{\nu}_{i}$. Use the Schur basis in the rectangle to identify its cohomology module over the dual numbers. This formula for the derivative follows because $P$ restricts to zero in the original ring. The variations of the other factors and of the integration functional therefore make no contribution. The new term is periodic in $k$ and its product with a $Z$ restricting to zero is zero. Consequently the comparisons at $k=1,1+r$ and the tests with $Z=(x_{j}-x_{1}^{j})Z'$ give exactly the previous conclusions about $\dot{\mathbf{b}}$ and all $\dot{Q}_{ij}$ except possibly $\dot{Q}_{11}$. In rank two there are no remaining $\nu$ variables to vary and the preceding two-column calculation finishes the argument.
+
+Suppose $r\ge3$. For $2\le d\le r$ we compute the difference of the coefficients of $h_{r-d}$ in $\Delta_{1}h_{r}$ and $\Delta_{2}h_{r}$. Both rectangles contain the indicated row, including the empty partition for $d=r$. We claim that the difference is
+\begin{equation}\label{reconstruction:rowdifference}
+ \frac{(-1)^{d-1}}{r}\dot{\nu}_{d}.
+\end{equation}
+Here are the three contributions, using $k=1,2$ and writing $U'$ as in \eqref{reconstruction:center}.
+First the full complete symmetric class of degree $r$ on $U'$ varies by
+\[
+ \sum_{d=2}^{r}(-1)^{d-1}\dot{\nu}_{d}\,h_{r-d}(U').
+\]
+Indeed if $H_{V}(s)=1/c_{-s}(V)$ with $c_{s}$ the Chern polynomial, then $H_{U'}(s)=H_{V}(s)c_{-s}(\ker(V\to U'))$. The kernel has rank less than $r$, and the coefficient of $s^{r-d}$ in its last factor at the origin is $h_{r-d}(U')$. This first contribution is the same in both rows.
+
+Second, truncation at $x_{r-1}$ subtracts $p_{r}(U')/r$. Each root of $U'$ satisfies the characteristic polynomial of $V$ on a flag space, so the variation of $p_{r}(U')$ is
+\[
+ \sum_{d=2}^{r}(-1)^{d-1}\dot{\nu}_{d}\,p_{r-d}(U'),\qquad p_{0}(U')=k .
+\]
+For $d<r$ the coefficient of the one-row Schur class in $p_{r-d}$ is one, as seen by specialization to one variable. For $d=r$ the two values of $p_{0}$ give the difference in \eqref{reconstruction:rowdifference}.
+
+Finally the centering of $x_{d}$ in \eqref{reconstruction:center} for $2\le d<r$ contributes
+\[
+ -\frac{k}{r}(-1)^{d-1}\dot{\nu}_{d}\,h_{r-d}(U')
+\]
+by $\partial_{d}h_{r}=h_{r-d}/d$ and Newton's identities for $V$. There is no centering term for $d=r$. This proves \eqref{reconstruction:rowdifference}.
+
+After elimination of the other entries of $\dot{Q}$ the representing classes on the right of \eqref{reconstruction:tangent} start in degree $r-2$, as computed in Lemma~\ref{reconstruction:gaussian}. The common polynomial on the left has the same one-row coefficients on both rectangles. Thus \eqref{reconstruction:rowdifference} forces $\dot{\nu}_{d}=0$ for $d>2$. With $\dot{\nu}_{2}=0$ as assumed, comparison in degree $r-2$ forces $\dot{Q}_{11}=0$ as well.
+
+The vanishing just proved uses only finitely many minors, since the tangent space has finite dimension. Choose a square system among them with invertible Jacobian in
+\[
+ q,\quad \nu_{3},\ldots,\nu_{r},\quad \mathbf{b},\quad
+                (Q_{ij})_{1\le i\le j\le m}.
+\]
+By the formal implicit function theorem the solution through the origin is unique in these variables as a series in $\nu_{2}$. This uniqueness holds after substitution into every complete local $\mathbb{C}$-algebra with the variables in its maximal ideal. In $\mathcal{V}/I$ we have such a solution by Lemmas~\ref{reconstruction:morphism} and~\ref{reconstruction:gaussian}, with $q=u^{2r}$.
+
+To identify the series, use the combined K3 point evaluation of Section~\ref{sec:k3}. On a sectioned K3 the determinants $\sigma+(p+1)f$, with $p$ running through the residues modulo $r$, give all even dimension residues exactly once. The sum of their point functionals is
+\begin{equation}\label{reconstruction:k3}
+ g^{2}\,F\bigl{(}f_{2}(u^{2}),\ldots,f_{r}(u^{2})\bigr{)},
+ \qquad
+ g=\prod_{j\ge1}(1-u^{2j})^{-12},\qquad
+ f_{2}(s)=rs+O(s^{2}).
+\end{equation}
+Here a power of $u$ in the coefficients of $F$ stays external to the substitution. Every annihilator identity used above holds for this sum, since it holds for each of the summands. In particular the differences between the variables and the universal series in $\nu_{2}$ vanish under this substitution. As $g$ is a unit and $f_{2}$ is invertible for composition, the series for $q$ and $\nu_{i}$ are exactly $(f_{2}^{\langle-1\rangle}(\nu_{2}))^{r}$ and $f_{i}(f_{2}^{\langle-1\rangle}(\nu_{2}))$. This gives \eqref{reconstruction:pointrelations}.
+\end{proof}
+
+\begin{definition}\label{reconstruction:calibration}
+The calibration of a polynomial in point classes and normalized geometric moments with scalars in $\mathbb{C}[[q]]$ is its image in $\mathbb{C}[[\rho]]$ under $q=\rho^{r}$ and $\nu_{i}=f_{i}(\rho)$. For a polynomial in the universal moments use their geometric images in Lemma~\ref{reconstruction:morphism}. A star will denote the calibrated value, often written in the extension with $\rho=u^{2}$.
+\end{definition}
+
+This definition gives a substitution into a scalar series for the combined K3 integrals. On a fixed surface with a fixed determinant the conclusion of Lemma~\ref{reconstruction:point} is only $\rho^{r}=u^{2r}$. The possible difference between $\rho$ and $u^{2}$ is essential to the dimension projection.
+
+\begin{lemma}\label{reconstruction:inverse}
+If a polynomial $\mathcal{D}$ in the normalized moments has nonzero calibration, its reciprocal in the point calculation is represented by one polynomial $B_{\mathcal{D}}(\nu_{2},q)$ of degree less than $r$ in $\nu_{2}$ with coefficients in $\mathbb{C}((q))$. More precisely, for any point insertion $G$,
+\[
+ \mathcal{J}\bigl{(}G B_{\mathcal{D}}\mathcal{D}(O)\bigr{)}=\mathcal{J}(G),
+\]
+where $\mathcal{D}(O)$ denotes geometric substitution. If the order of $\mathcal{D}^{*}$ in $\rho$ is bounded by $B'$ then the coefficients of $B_{\mathcal{D}}$ have pole order $O_{r}(1+B')$ in $q$.
+\end{lemma}
+
+\begin{proof}
+The $r$ series $1,f_{2}(\rho),\ldots,f_{2}(\rho)^{r-1}$ have distinct initial valuations modulo $r$, hence are linearly independent over $\mathbb{C}((\rho^{r}))$. They form a basis of $\mathbb{C}((\rho))$ over this field. Expand $(\mathcal{D}^{*})^{-1}$ in this basis and replace $f_{2}(\rho)$ by $\nu_{2}$. Equivalently first split in the basis $1,\rho,\ldots,\rho^{r-1}$, in which the bound follows by grouping exponents modulo $r$, and then apply a fixed change of basis. Lemma~\ref{reconstruction:point} gives the asserted identity after allowing Laurent coefficients in $q$ if $I$ is proper. If $I=\mathcal{V}$ both integrals are zero. In either case the same polynomial works in all the integrals.
+\end{proof}
+
+\subsection{Separating the marked summands}
+
+We can now use denominators that are nonzero as calibrated series, even when their constant terms vanish. By Theorem~\ref{haar:theorem}, with our sign for $k$ and the unscaled marks, the calibration of $N_{k}$ is
+\begin{equation}\label{reconstruction:haar}
+ N_{k}^{*}(\mathbf{a})=
+ u^{-\delta_{k}}\exp\!\left(\frac{1}{2}\mathbf{a}^{T}Q_{*}\mathbf{a}\right)
+ \sum_{J\subseteq[m]}P_{J}^{*}(Y_{J}^{*})^{k}
+                            \exp(L_{J}^{*}\cdot\mathbf{a}) .
+\end{equation}
+The $m$ edge vectors of the affine cube $L_{J}^{*}$ are independent over $\mathbb{C}((u))$. With $\zeta=\exp(2\pi\mathrm{i}/r)$ and $\|J\|=\sum_{i\in J} i$,
+\[
+ Y_{J}^{*}=\zeta^{\|J\|},\qquad P_{J}^{*}=\mathcal{P}_{J}/r.
+\]
+This includes $P_{\varnothing}^{*}=(D_{0}+D_{1})/2$ and $P_{\{1\}}^{*}=(D_{0}-D_{1})/2$ at $r=2$. All $P_{J}^{*}$ are units. Formula \eqref{reconstruction:haar} is itself an instance of \eqref{reconstruction:marked} for $l=0$, with $C=1$ and $\mathbf{b}=0$. Consequently the rational expressions in Lemma~\ref{reconstruction:gaussian} specialize to $\mathbf{b}=0$ and $Q=Q_{*}$. Indeed their cleared identities hold in the parameter field and their denominators are units at the scalar point.
+
+Introduce the normalized weights
+\begin{equation}\label{reconstruction:weights}
+ \Lambda_{J}=\frac{Y_{J}}{C u^{r-1}},\qquad
+ \gamma=\frac{u^{2}}{C}.
+\end{equation}
+In particular $Y_{J}=u^{r+1}\Lambda_{J}/\gamma$. After removal of the two exponentials in \eqref{reconstruction:matrix}, the measures on the points $L_{J}$ in rows $k=0,1,2$ have respective weights
+\begin{equation}\label{reconstruction:threerows}
+ P_{J},\qquad P_{J}\Lambda_{J},\qquad P_{J}\Lambda_{J}^{2}\gamma .
+\end{equation}
+Here $\delta_{k}=k(r-k)$ for all three indices, including $k=2$ at $r=2$.
+
+\begin{lemma}\label{reconstruction:recovery}
+Using finitely many moments of $N_{k}$ one recovers the points $L_{J}$ with their weights $P_{J},\Lambda_{J}$ up to permutation, and the scalar $\gamma$. Using also the rows \eqref{reconstruction:sourcerows} one recovers $Z_{J}$ at the same points and the scalars $C_{s},C_{b}$. All recoveries are rational after adjoining the ordered roots of a separable polynomial, with denominators nonzero at calibration. Their calibrated values satisfy
+\begin{equation}\label{reconstruction:values}
+ \Lambda_{J}^{*}=u^{1-r}\zeta^{\|J\|},\qquad
+ \gamma^{*}=u^{2},\qquad
+ Z_{J}^{*}=C_{s}^{*}=C_{b}^{*}=1 .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Use the rational expressions for $\mathbf{b},Q$ to form the moments of the three measures. Take a complex linear functional $\lambda$ separating the $L_{J}^{*}$. Such choices avoid a finite union of proper subspaces. Write $a_{J}=\lambda(L_{J})$ and let $m_{d}$ be the $d$-th moment of the projected first measure. Its Hankel matrix has determinant
+\[
+ \det[m_{i+j}]_{0\le i,j<M}
+       =\prod_{J}P_{J}\prod_{I<J}(a_{I}-a_{J})^{2}
+\]
+for any ordering of the vertices. This is nonzero at calibration. Solving
+\[
+ m_{d+M}+\sum_{i=0}^{M-1} c'_{i}m_{d+i}=0,\qquad 0\le d<M,
+\]
+recovers the monic polynomial with roots $a_{J}$. Its coefficients are rational in the original moments. In the field with ordered roots, Vandermonde inversion of moments in degrees $0$ through $M-1$ gives the weights of each projected measure in that order. For the first measure use also the moments of $x_{i}\lambda(\mathbf{x})^{d}$ to recover $P_{J}(L_{J})_{i}$. The divisions in \eqref{reconstruction:threerows} now recover $\Lambda_{J}$ and $\gamma$. In particular $\gamma$ is the ratio of the product of the third and first weights to the square of the second at any point. This gives the first two calibrations in \eqref{reconstruction:values}.
+
+For the source calculation start with $(0,-1)$, removing only the quadratic exponential. Its points are $L_{J}-\mathbf{b}_{s}$. The Hankel determinant for the projected measure is again nonzero at calibration, since its geometric image is the same as for $(0,0)$. The coefficient of degree $M-1$ in its monic recurrence polynomial minus the corresponding coefficient for $(0,0)$ is $M\lambda(\mathbf{b}_{s})$. Use $m$ independent separating forms. This recovers $\mathbf{b}_{s}$ rationally with calibration zero, without matching the two lists of roots.
+
+Remove the full exponential prefactor from each source row, keeping the scalar powers in \eqref{reconstruction:marked}. The weights on the original vertices are now
+\begin{equation}\label{reconstruction:sourceweights}
+ \begin{array}{c|c}
+  (k,l) & \text{weight at }L_{J}\\ \hline
+  (0,-1)& P_{J}Z_{J}^{-1}\\
+  (0,-2)& P_{J}Z_{J}^{-2}C_{s}^{-1}\\
+  (1,-1)& P_{J}\Lambda_{J}Z_{J}^{-1}C_{b}.
+ \end{array}
+\end{equation}
+Indeed $\tau(-1)=0$ and $\tau(-2)=1$. Apply the same Vandermonde inverse on the original ordered roots. Division recovers the displayed source parameters. At calibration the first two measures coincide with row $(0,0)$ and the last with row $(1,0)$. Thus all source factors have value one. In particular no difference between source weights is used as a denominator.
+\end{proof}
+
+\begin{lemma}\label{reconstruction:descent}
+A rational expression in the recovered data invariant under permutations of the cube axes and reversal of any axes is rational in the moments, provided its denominator is generically nonzero. If the expression is presented by a quotient whose denominator is nonzero at every valid calibrated labeling, it can be written as a quotient of moment polynomials with denominator nonzero at calibration.
+\end{lemma}
+
+\begin{proof}
+A labeling of the ordered roots by subsets is valid when the attached points satisfy
+\[
+ L_{J}=L_{\varnothing}+
+        \sum_{i\in J}(L_{\{i\}}-L_{\varnothing}) .
+\]
+For the generic parameters and at calibration, the affine edge matrix is invertible. Any two valid labelings differ by an affine automorphism of the vertices of the standard cube. Its coefficients are real since it takes an affine basis of real vertices to real vertices. It therefore preserves the convex hull and sends the edges at any vertex to the edges at its image. Such automorphisms are precisely permutations and reversals of axes.
+
+For each labeling take one linear combination of the coordinates of the failures of the displayed equations. Use the same generic complex coefficients in subset order for every labeling. Since there are finitely many labelings, the resulting test is nonzero at calibration for every invalid labeling and vanishes for every valid one. For a labeling $\sigma'$ let $A_{\sigma'}$ be the product of the tests over the labelings outside its orbit under the cube automorphisms. This product is zero for an invalid labeling and has the same nonzero value for all valid labelings at calibration. These statements hold also at the generic point. An empty product is one.
+
+Clear the denominators of the proposed quotient first, keeping its numerator and denominator as separate polynomials in vertex data. To make both invariant on valid labelings one can multiply the denominator over its cube orbit and adjust the numerator correspondingly. Form the two sums over all labelings, weighting each term by $A_{\sigma'}$. Their ratio is the desired expression. The denominator sum is nonzero at calibration since each nonzero summand there is the same. Both sums are symmetric rational functions of the ordered roots. In making them polynomial in the roots we can clear powers of the discriminant and symmetric products of the nonzero weights from Lemma~\ref{reconstruction:recovery}. The symmetric polynomial theorem and the recurrence express the sums rationally in the initial moments, with the claimed nonvanishing of the denominators. If only generic rationality is required, use a generic separating projection and make the same argument at the generic point.
+
+Every identity so obtained becomes a polynomial identity in the universal parameters after clearing denominators, allowing the original invertible parameters and their inverses. In particular these identities apply before the coefficient operation even if an actual universal integrand has coincident vertices.
+\end{proof}
+
+The symmetric expressions which descend to the moments have calibrated values in $\mathbb{C}((\rho))$ by Definition~\ref{reconstruction:calibration}. At rank two the individual values $\Lambda_{J}^{*}=\pm u^{-1}$ belong to the larger field $\mathbb{C}((u))$. The involution $u\mapsto-u$ interchanges them and also interchanges the two amplitudes in \eqref{reconstruction:haar}. There is no need to choose a square root of the point parameter in an integral.
+
+\subsection{Point insertions on the ordinary elliptic test}
+
+Let $S_{h}$ be the sectioned nodal surface of height $h$ from Section~\ref{sec:test}, with section $\sigma$ and fiber $f$. Thus $\sigma^{2}=-h$, $\sigma f=1$ and $K=nf$. In the ordinary calculation take
+\[
+ c_{p}=\sigma+(p+h-1)f,\qquad c_{p}^{2}=2p+n,\qquad c_{p}K=n .
+\]
+Write $\mathcal{J}_{p}$ for the functional \eqref{reconstruction:functional} with this determinant in the fiber chamber. As necessary we choose the polarization coefficientwise. A common choice for any finite list of the relevant charges and values of $p$ is $r\sigma+a f$, with $a$ sufficiently large and prime to $r$. It pairs with $c_{p}$ as $a$ modulo $r$, also at rank two. The slope chamber and coprimality ensure that tensoring by a multiple of $f$ preserves stability and the centered classes. Thus $\mathcal{J}_{p}$ depends only on $p$ modulo $r$. The same convention may be used when applying Lemmas~\ref{reconstruction:morphism}--\ref{reconstruction:inverse} to this functional. At any fixed coefficient of an identity only finitely many charges are involved, for which one polarization in the indicated chamber suffices.
+
+Set
+\[
+ v_{p}=-(r-1)(2p+n)-(r^{2}-1)h\pmod{2r}.
+\]
+The classes $v_{p}$ are even, and $v_{p+1}-v_{p}\equiv2\bmod 2r$. For $r=2$ evenness follows from $n=h-2$. Hence $p$ modulo $r$ labels the even residues bijectively.
+
+\begin{lemma}\label{reconstruction:ellipticpoint}
+For each point polynomial $Z$ on $S_{h}$,
+\begin{equation}\label{reconstruction:ordinarytest}
+ \mathcal{J}_{p}(Z)=
+ \operatorname{pr}_{v_{p}}\!\left(
+   g^{h}Z(f_{2}(u^{2}),\ldots,f_{r}(u^{2}))\right).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Section~\ref{sec:test} gives $\mathcal{J}_{p}(1)=\operatorname{pr}_{v_{p}}g^{h}$. For the point insertions the key identity is
+\begin{equation}\label{reconstruction:pshift}
+ \mathcal{J}_{p+1}(Z)=u^{2}\mathcal{J}_{p}(\rho^{-1}Z),
+\end{equation}
+with $\rho^{-1}$ represented as in Lemma~\ref{reconstruction:inverse}. To prove it, the divisor polynomial $(1-X^{f})^{n}$ in Section~\ref{sec:surface} gives, before the ordinary coefficient operation,
+\begin{equation}\label{reconstruction:ordinarybase}
+ A^{2} C^{p} G^{n},\qquad G=A\sum_{J}\epsilon_{J}Y_{J}.
+\end{equation}
+Indeed all basic pairings are zero and the independent slot sums are $\prod_{i=1}^{m}(1-F_{i})^{n}$. In particular multiplication by $C$ increases $p$ by one while keeping the rest of this integrand fixed.
+
+By Lemmas~\ref{reconstruction:recovery} and~\ref{reconstruction:descent}, write $\gamma^{-1}=\mathcal{N}'/\mathcal{D}'$ with moment polynomials and $(\mathcal{D}')^{*}\ne0$. Use the polynomial identity
+\[
+ C\,\mathcal{D}'=u^{2}\mathcal{N}'
+\]
+multiplied by \eqref{reconstruction:ordinarybase} and by the common insertion for $Z B_{\mathcal{D}'}$. For a fixed final coefficient, truncate the scalar Laurent series of $B_{\mathcal{D}'}$ above the necessary degree \emph{before} applying the identity. Indeed the actual normalized operators have nonnegative $q$ powers and the base integral has no negative degrees, so the omitted terms give zero on both geometric sides. This requires only a finite polynomial insertion in the universal comparison.
+
+Take a sufficiently large positive representative of $p$ in its residue class, increasing $p+1$ by the same amount. The ordinary chamber inequalities hold for both surfaces with all the finitely many extra centers and charges used here. In fact the determinant square tends to infinity, the canonical pairing is fixed, and the polarization can first be taken sufficiently close to the fiber ray and then successively close to the pullback rays on the blowups. Since $\sigma f=1$, the strict slope inequalities against all basic classes follow on the base, and persist for a sufficiently large pullback multiplier at each step. These choices retain coprimality. Thus the two terms are computed by $\mathcal{J}_{p+1}$ and $u^{2}\mathcal{J}_{p}$ with their respective moment products. The residue shift is exactly the displayed power of $u$. On the first side Lemma~\ref{reconstruction:inverse} removes the denominator. On the second side $\mathcal{N}' B_{\mathcal{D}'}$ represents $(\gamma^{*})^{-1}=\rho^{-1}$ by \eqref{reconstruction:pointrelations}. This proves \eqref{reconstruction:pshift}.
+
+The same identity holds for insertion of any element of $\mathbb{C}((\rho))$ represented in the point basis, by $\mathbb{C}((q))$-linearity. Iterating gives
+\[
+ \mathcal{J}_{p}(\rho^{j})=u^{2j}\mathcal{J}_{p-j}(1)
+              =u^{2j}\operatorname{pr}_{v_{p}-2j}g^{h},
+ \qquad 0\le j<r.
+\]
+These powers form a basis over $\mathbb{C}((q))$, proving \eqref{reconstruction:ordinarytest}. If some point integral functional is identically zero, the polynomial representatives still make sense and all operations above hold in its zero quotient.
+\end{proof}
+
+\subsection{Comparison of the minimal integrands}
+
+For this step work on a minimal surface. In the ordinary case this can be the minimal model of the given polarized surface, with the component of the determinant on that model. At this stage we are only computing the sum of its basic tuples in \eqref{reconstruction:monomial}. No stability on the minimal model is required.
+
+In each of the two calculations choose a test with the same $h,p$. For ordinary sheaves use $c_{p}$ above. In the Brauer case use the lifts
+\begin{equation}\label{reconstruction:brauertest}
+ \begin{aligned}
+ &\xi_{0}\perp\sigma,f,\qquad p_{s,0}=\xi_{0}^{2}/2,\qquad
+ c_{0}=\xi_{0}+\sigma+(p+h-1-p_{s,0})f,\\
+ & c_{0}f=1,\qquad c_{0}K=n,\qquad c_{0}^{2}=2p+n,\qquad
+ \xi_{0}K=0,\qquad b_{0}=c_{0}\xi_{0}=\xi_{0}^{2}.
+ \end{aligned}
+\end{equation}
+Here $\xi_{0}$ is fixed with sufficiently negative square and non-algebraic residue modulo $r$. Such choices exist also at $h=2$. The plane spanned by $\sigma,f$ is unimodular and splits integrally. The Néron--Severi lattice has rank less than $b_{2}$ since $p_{g}>0$, so its image modulo $r$ cannot contain the entire complementary summand as well as the plane. In the complement, of signature $(2h-2,10h-2)$, choose an integral negative vector and add a large multiple of $r$ times this vector to a lift outside that image. The complement is even by Wu's formula since $K=nf$. This gives the stated choice. The difference $c_{0}-\xi_{0}$ is algebraic and has fiber degree one, and $b_{0}$ is bounded independently of $p$.
+
+Remove the common factor $W^{t} A^{2} C^{p}$ from \eqref{reconstruction:monomial}, with $W^{t}$ omitted for ordinary sheaves. Write $T$ for the remaining sum with the basic weights, and $T_{0}$ for the corresponding test sum. The same basic calculation as in \eqref{reconstruction:ordinarybase} gives
+\[
+ T_{0}=C_{s}^{p_{s,0}} C_{b}^{b_{0}}G^{n}.
+\]
+As throughout, the two source factors are omitted in the ordinary calculation. Define
+\[
+ S_{\Lambda}=\sum_{J}\epsilon_{J}\Lambda_{J},
+ \qquad S_{\Lambda}^{*}= r u^{1-r},
+\]
+where the evaluation follows from $\prod_{i=1}^{r-1}(1-\zeta^{i})=r$.
+
+\begin{lemma}\label{reconstruction:comparison}
+For the minimal integrands the identity to be used after clearing denominators is
+\begin{equation}\label{reconstruction:transfer}
+ \begin{aligned}
+ T &= T_{0}\, u^{(r+1)(y-n)}\,\mathcal{R},\\
+ \mathcal{R} &=
+ C_{s}^{p_{s}-p_{s,0}} C_{b}^{b-b_{0}}\,
+        \gamma^{n-y}\frac{\mathcal{H}}{S_{\Lambda}^{n}} .
+ \end{aligned}
+\end{equation}
+For a minimal surface of general type,
+\begin{equation}\label{reconstruction:general}
+ \mathcal{H}=\sum_{J} \epsilon_{J}^{h}
+                        P_{J}^{-K^{2}}\Lambda_{J}^{y}Z_{J}^{z}.
+\end{equation}
+For K3 take $\mathcal{H}=1$. For a minimal genus-one fibration with general fiber $f$ and multiple fibers $m_{\alpha}f_{\alpha}$ put
+\[
+ d=cf,\quad d_{s}=\xi f,\quad
+ d_{\alpha}=cf_{\alpha},\quad d_{s,\alpha}=\xi f_{\alpha},\qquad
+ V_{J}(a,b')=\Lambda_{J}^{a}Z_{J}^{b'} .
+\]
+In the ordinary calculation put $d_{s}=d_{s,\alpha}=0$. Then
+\begin{equation}\label{reconstruction:multiple}
+ \begin{aligned}
+ \mathcal{H}={}&
+   \left(\sum_{J}\epsilon_{J}V_{J}(d,d_{s})\right)^{n}\\
+ &{}\cdot\prod_{\alpha}
+  \left[
+    V_{\varnothing}(d_{\alpha},d_{s,\alpha})^{m_{\alpha}-1}
+    \prod_{i=1}^{m}\sum_{a=0}^{m_{\alpha}-1}
+    \left(\frac{V_{\{i\}}(d_{\alpha},d_{s,\alpha})}
+               {V_{\varnothing}(d_{\alpha},d_{s,\alpha})}\right)^{a}
+  \right].
+ \end{aligned}
+\end{equation}
+In every case $\mathcal{R}$ is a quotient of polynomials in the normalized moments with denominator nonzero at calibration.
+\end{lemma}
+
+\begin{proof}
+Use the basic divisors of Section~\ref{sec:surface}. In general type the choices $0,K$ have weights $1,(-1)^{h}$. For a tuple having $K$ exactly in $J$, the factors involving $B,E_{i},E_{ij}$ give $P_{J}^{-K^{2}}$. The factors involving $D,D_{s},F_{i},F_{i}^{s}$ give $Y_{J}^{y}Z_{J}^{z}$. For K3 only the zero tuple occurs.
+
+In the genus-one case all intersections among the basic divisors and $K$ vanish. Evaluate the polynomial
+\[
+ (1-X^{f})^{n}
+       \prod_{\alpha}\sum_{a=0}^{m_{\alpha}-1} X^{a f_{\alpha}}
+\]
+independently in each slot, sending $X^{a'}$ to $F_{i}^{c a'}(F_{i}^{s})^{\xi a'}$. The prefactor $D^{y}D_{s}^{z}$ distributes over the resulting products because
+\[
+ y=nd+\sum_{\alpha}(m_{\alpha}-1)d_{\alpha},\qquad
+ z=nd_{s}+\sum_{\alpha}(m_{\alpha}-1)d_{s,\alpha}.
+\]
+This gives the expression in \eqref{reconstruction:multiple} with $Y_{J}$ in place of $\Lambda_{J}$. In particular one uses the integral pairings with $f_{\alpha}$ even when $r$ divides $m_{\alpha}$.
+
+In each case the total degree in the $Y_{J}$ is $y$, and the test has degree $n$. The substitution $Y_{J}=u^{r+1}\Lambda_{J}/\gamma$ gives \eqref{reconstruction:transfer}, including $n=0$ with a zeroth power interpreted as one. The identity follows by multiplication, without dividing by the integrand $T_{0}$.
+
+To check the descent to moments, first permute the axes, which merely reindexes the expressions. Reversing one axis changes the sign of $S_{\Lambda}$. In \eqref{reconstruction:general} the numerator gains $(-1)^{h}=(-1)^{n}$. In \eqref{reconstruction:multiple} the first line gains the same sign. For each multiple fiber the reversed coordinate ratio is inverted and $V_{\varnothing}$ is multiplied by the original ratio. The geometric sum with its prefactor is therefore unchanged. This uses the multiplicative cube form of both $\Lambda_{J}$ and $Z_{J}$. Thus $\mathcal{R}$ is invariant under all the relabelings in Lemma~\ref{reconstruction:descent}. Its denominators are nonzero at calibration by \eqref{reconstruction:values} and the evaluation of $S_{\Lambda}$. No fiber sum in the numerator is inverted.
+\end{proof}
+
+\subsection{Bounds and the order of coefficient extraction}
+
+We detail the estimates used in applying \eqref{reconstruction:transfer}. They are needed because the cleared denominator can have positive order at the cusp and the number of blowups used to realize it can grow with the twist.
+
+In the ordinary calculation, twist the determinant on the given surface by $rLH$ with $L$ large. Write the resulting class as
+\[
+ c_{\min}-\sum_{j=1}^{a} k_{j}e_{j},
+\]
+where $e_{j}$ are total transforms of the old exceptional curves. In \eqref{reconstruction:transfer} the letters $p,y$ refer to $c_{\min}$ and the minimal canonical class. Each $k_{j}$ is $O(1+L)$ and the number $a$ is fixed. In the twisted calculation first use only a minimal surface, with the fixed lift $\xi$ and target $c=\xi+rLH$ as in Section~\ref{sec:brauer}. Thus $a=0$ at this step. In both settings $p$ has positive quadratic growth. Write
+\[
+ s=(r+1)(y-n),\qquad
+ E_{\mathrm{old}}=\prod_{j=1}^{a}u^{\delta_{k_{j}}}N_{k_{j}}(0).
+\]
+The old factors are unnormalized. They account for the actual basic tuples on an ordinary blowup by the blowup rule in Section~\ref{sec:surface}, even for infinitely near centers, since the total transforms have intersection matrix $-\mathrm{Id}$.
+
+\begin{lemma}\label{reconstruction:bound}
+Write $\mathcal{R}=\mathcal{N}/\mathcal{D}$ in \eqref{reconstruction:transfer}. One can take moment polynomials $\mathcal{N},\mathcal{D}$ in a fixed finite list of moments depending only on $r$, of degrees $O(1+L)$, such that $\mathcal{D}^{*}\ne0$ has order $O(1+L)$ in $\rho$.
+\end{lemma}
+
+\begin{proof}
+The recovery of the Gaussian and of the vertex data, the affine tests and the symmetric descent each require a fixed list for the given rank. All exponents in \eqref{reconstruction:transfer}--\eqref{reconstruction:multiple} are bounded in absolute value by $O(1+L)$. Indeed $y,b,d,d_{\alpha}$ are at most linear and the minimal source quantities $p_{s},z,d_{s},d_{s,\alpha}$ are fixed. The possibly quadratic number $p$ is in the removed common factor.
+
+Here are details controlling the denominator under the symmetric descent. Before taking the sums over labelings in Lemma~\ref{reconstruction:descent}, multiply numerator and denominator by $S_{\Lambda}^{n}$ and sufficiently high powers of the symmetric product $\prod_{J}P_{J}\Lambda_{J}Z_{J}$. Clear negative powers of the recovered scalars $\gamma,C_{s},C_{b}$ as well. This gives polynomials of degree $O(1+L)$ in the vertex data, with both numerator and denominator invariant separately on valid labelings. The denominator on a valid labeling is a product of fixed nonzero factors to powers $O(1+L)$, including $S_{\Lambda}^{2n}$. This procedure also removes the need to divide by a coordinate expression at any invalid labeling.
+
+Use common symmetric powers of the discriminant and products of the weights to clear the denominators in the reconstruction of these data. The degrees in the ordered roots are still $O(1+L)$. Rewriting a symmetric polynomial by elementary symmetric functions preserves its weighted degree. Substituting the recurrence coefficients and clearing their fixed denominators again costs at most linear degree. At calibration the denominator sum over labelings is the number of valid labelings times a common nonzero term, since the products $A_{\sigma'}$ in Lemma~\ref{reconstruction:descent} agree on those labelings. All the clearing factors have fixed nonzero calibrated values and occur to at most linear powers. Their orders in $u$ thus give a linear bound for the order of the resulting denominator. Since it descends to a polynomial in moments, its calibrated series belongs to $\mathbb{C}[[\rho]]$, as required.
+\end{proof}
+
+\begin{lemma}\label{reconstruction:application}
+In either calculation suppose the chosen test has the point evaluation \eqref{reconstruction:ordinarytest} with dimension class $v_{p}$. For each fixed compatible degree $v$ on the actual surface and point polynomial $Z$,
+\begin{equation}\label{reconstruction:transferred}
+ \begin{aligned}
+ [u^{v}]\mathcal{J}(Z)
+   =[u^{v}]\, u^{s}g^{h}\mathcal{R}^{*}
+        Z\bigl{(}f_{2}(u^{2}),\ldots,f_{r}(u^{2})\bigr{)}
+             \prod_{j=1}^{a}D_{k_{j}}(u).
+ \end{aligned}
+\end{equation}
+The right side uses the data at any sufficiently large twist as above.
+\end{lemma}
+
+\begin{proof}
+Use the cleared identity
+\begin{equation}\label{reconstruction:cleared}
+ E_{\mathrm{old}}\,T\mathcal{D}
+   =u^{s}E_{\mathrm{old}}\,T_{0}\mathcal{N}.
+\end{equation}
+Restore the common factor $W^{t}A^{2}C^{p}$ and use the insertion for the product $Z B_{\mathcal{D}}(\nu_{2},q)$ on both sides. By Lemmas~\ref{reconstruction:inverse} and~\ref{reconstruction:bound} its scalar coefficients have poles of order $O(1+L)$ in $q$. For the coefficient at $v$, first keep just the terms of $B_{\mathcal{D}}$ with $q$-exponent $j'$ satisfying
+\[
+ 2rj'\le v+|s| .
+\]
+All omitted terms give zero in the two geometric evaluations since the normalized operators and point integrals have no negative exponents and the old factors have nonnegative degree. This gives a finite identity on which to apply the original linear operation. In particular there is no exchange of an infinite Laurent expansion with a bare residue.
+
+We check the geometric range for this finite identity. Each monomial on either side has $O(1+L)$ auxiliary centers with bounded indices and marking orders. After the scalar shifts and the normalizations, the upper degrees needed are of size $O(1+L)$ in absolute value. The point polynomial has bounded degree since $B_{\mathcal{D}}$ has degree less than $r$ in $\nu_{2}$. A negative upper dimension contributes zero by the grading of the respective coefficient operation. In both formulas an insertion of degree $d'$ on the upper surface has remaining equivariant degree $d'-v'$ when the upper virtual dimension is $v'$. A constant term requires equality. This excludes $v'<0$ without having to introduce a negative-index insertion.
+
+For ordinary sheaves the numerical inequality of Section~\ref{sec:ordinary} at an upper charge $(c',N')$ can be written
+\begin{equation}\label{reconstruction:ordinaryrange}
+ N'<2h+\frac{(c')^{2}-c'K'}{2}
+ \quad\Longleftrightarrow\quad
+ v'<(c')^{2}-r c'K'+(4r-r^{2}+1)h ,
+\end{equation}
+where $K'$ is the upper canonical class. On the actual side the initial twist gives positive quadratic growth of the square on the given surface. On the test side the minimal square $2p+n$ differs from $c_{\min}^{2}=2p+y$ by $n-y=O(1+L)$. Subtracting the same $\sum_{j}k_{j}^{2}$ leaves the same positive quadratic leading term as on the actual side. All auxiliary centers cost only $O(1+L)$ in square, and the canonical pairings are at most linear. Thus \eqref{reconstruction:ordinaryrange} holds throughout. For the strict slope conditions the large twist on the given surface suffices for its fixed list of basic classes. On the test start with $r\sigma+a'f$, $a'$ sufficiently large and prime to $r$. All basic classes on the test base are multiples of $f$ and the determinant has fiber degree one. Take successive large pullback approximations, including the old exceptional coefficients on the test, choosing the large multipliers in residues keeping the determinant degrees coprime. This preserves the strict inequalities and gives the required slope chambers for the finite charge lists. In this argument the given ordinary surface itself is never required to be in a pullback chamber for its old exceptional curves.
+
+For the twisted calculation Section~\ref{sec:brauer} gives exactly this range on the minimal surface and on \eqref{reconstruction:brauertest}, with the same choice
+\[
+ t=\left\lfloor\left(1-\frac{1}{2r}\right)p\right\rfloor
+\]
+in every term. The common $p$ here is taken before the additional blowups. The exceptional source indices needed are zero and those in \eqref{reconstruction:sourcerows}. In particular the factor $W^{t}$ is common to the whole finite identity. No comparison between the ordinary and the Brauer coefficient operations is involved.
+
+We may now compute the two sides of \eqref{reconstruction:cleared}. On the actual side the factors $\mathcal{D}$ represent new blowups of the given surface. The operators for them and the point insertion $B_{\mathcal{D}}$ act as one inside the integral by Lemma~\ref{reconstruction:inverse}. The result is $[u^{v}]\mathcal{J}(Z)$. This only uses the geometric blowup formula at the new centers. On the test side all old factors are actual unmarked blowups of the test, and so give $D_{k_{j}}$. The new centers and $B_{\mathcal{D}}$ give the calibrated quotient $\mathcal{R}^{*}$ by the test point evaluation. More precisely we obtain
+\[
+ [u^{v}]\,u^{s}\prod_{j=1}^{a}D_{k_{j}}\,
+  \operatorname{pr}_{v_{p}}\!\left(
+     g^{h}\mathcal{R}^{*} Z(f_{2}(u^{2}),\ldots,f_{r}(u^{2}))\right).
+\]
+For this assertion expand the normalized operators in $q$ and point degree. The test formula applies coefficientwise, since each $q$ shift is a multiple of $2r$ in dimension. The product inside the projection is therefore formed before selecting the test residue.
+
+Finally $s\equiv-(r-1)(y-n)\bmod 2r$ and the old theta factors have respective degrees $\delta_{k_{j}}$ modulo $2r$. By \eqref{reconstruction:congruence} the actual compatible residue is precisely $v_{p}+s+\sum_{j}\delta_{k_{j}}$. Thus the displayed projection can be removed when taking the indicated coefficient, giving \eqref{reconstruction:transferred}.
+\end{proof}
+
+\subsection{Evaluation and the Brauer test}
+
+\begin{proof}[Proof of Theorem~\ref{reconstruction:theorem}]
+First evaluate the right hand side of \eqref{reconstruction:transferred} whenever its test hypothesis holds. All source factors specialize to one by \eqref{reconstruction:values}. The common powers of $u$ cancel, since
+\[
+ s+2(n-y)+(1-r)(y-n)=0.
+\]
+In general type the remaining unprojected minimal expression is
+\begin{equation}\label{reconstruction:evaluatedgeneral}
+ g^{h} r^{-n}\sum_{J}\epsilon_{J}^{h}
+       (\mathcal{P}_{J}/r)^{-K^{2}}\zeta^{y\|J\|}
+  = r^{2-h+K^{2}}g^{h}
+       \sum_{J}(-1)^{h|J|}\mathcal{P}_{J}^{-K^{2}}\zeta^{y\|J\|}.
+\end{equation}
+At rank two, writing $D_{\pm}=D_{0}\pm D_{1}$, this is
+\[
+ 2^{2-h+K^{2}}g^{h}
+   \left(D_{+}^{-K^{2}}+(-1)^{h+y}D_{-}^{-K^{2}}\right).
+\]
+For a genus-one fibration, the sum $\sum_{J}\epsilon_{J}\zeta^{d\|J\|}$ is $\prod_{i=1}^{r-1}(1-\zeta^{id})$. In each geometric sum in \eqref{reconstruction:multiple} the ratio specializes to $\zeta^{i d_{\alpha}}$. Thus the minimal expression is
+\begin{equation}\label{reconstruction:evaluatedfiber}
+ g^{h}\left(\frac{1}{r}\prod_{i=1}^{r-1}(1-\zeta^{id})\right)^{n}
+     \prod_{\alpha}\prod_{i=1}^{r-1}
+               \sum_{a=0}^{m_{\alpha}-1}\zeta^{i d_{\alpha} a}.
+\end{equation}
+For K3 the result is $g^{2}$. Restoring the old theta factors gives exactly $\mathsf{F}_{w}$ in Section~\ref{sec:formula}. All these expressions are unchanged by the original twist, since it preserves the residues entering the phases and the theta indices. The common point evaluation in \eqref{reconstruction:transferred} remains unchanged as well.
+
+This proves the ordinary assertion, because Lemma~\ref{reconstruction:ellipticpoint} supplies its test hypothesis. We next use this proved assertion on an algebraic specialization of the Brauer test.
+
+For the lifts \eqref{reconstruction:brauertest} choose the polarization $r\sigma+a'f$ with $a'$ sufficiently large and prime to $r$. Its pairing with $c_{0}$ is $a'$ modulo $r$. The comparison of Section~\ref{sec:test} applies on this sectioned family in every height $h\ge2$. It gives, for each required coefficient, an algebraic specialization with an integral algebraic lift $\widetilde{c}$ of the transported target flux. It preserves the normalized discriminant and the point insertions. To see the latter compatibility directly in the comparison, divide the character of the relative universal Azumaya module by the square root of the character of the Azumaya algebra, then remove the scalar first character. At a fixed point the square root is the constant $r$, and a scalar twist of the universal module cancels under centering. Derived restriction along a local section, or slant against the parallel point class, is therefore compatible with the relative virtual pullback. On the split fiber Morita equivalence gives the ordinary centered restriction. Newton's identities then give all the classes used in $Z$.
+
+The section and the fiber classes are parallel. Thus $\widetilde{c}f\equiv1\bmod r$ and the polarization degree is prime to $r$. Also $(r-1)(\widetilde{c}^{2}-c_{0}^{2})$ is divisible by $2r$ after parallel transport, since the lifts differ by $r$ times an integral class. The dimension class is consequently $v_{p}$. The ordinary result just proved on that specialization has unprojected factor $g^{h}$, because the fibration has no multiple fibers and
+\[
+ \prod_{i=1}^{r-1}(1-\zeta^{i\widetilde{c}f})=r .
+\]
+For $h=2$ the same assertion is the K3 formula. We obtain \eqref{reconstruction:ordinarytest} for the non-algebraic test with target $c_{0}$, at every coefficient with point insertions. This argument makes no assumption that the source remains fixed during deformation of the test. The source has disappeared in the geometric point functional.
+
+Lemma~\ref{reconstruction:application} now proves the twisted assertion on the minimal surface by the evaluations above. For a twisted class on a blowup, the flux on the minimal model still has nonzero Brauer image, since the integral exceptional summands are algebraic. Apply the unmarked operator of Section~\ref{sec:operator} successively, keeping the point insertions away from the centers. Each step multiplies by $D_{k}$ with the required dimension shift \eqref{reconstruction:congruence}. This proves the twisted assertion on the given surface. Finally the amplitudes in \eqref{reconstruction:evaluatedgeneral} are units, all the theta multipliers have nonnegative order, and the calibrated point values are power series. The negative compatible degrees therefore also give the required zero.
+\end{proof}

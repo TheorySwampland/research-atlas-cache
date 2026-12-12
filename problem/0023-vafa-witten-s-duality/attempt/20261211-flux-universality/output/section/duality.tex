@@ -1,0 +1,126 @@
+\section{Proof of the two theorems}\label{sec:duality}
+
+\subsection{Identification of the geometric series}
+
+\begin{proof}[Proof of Theorem~\ref{formula:sector}]
+For a non-algebraic flux the definition is precisely the stable sheaf integral of Theorem~\ref{reconstruction:theorem}, with the common factor $q^a$. The vertical expression vanishes because every tuple in its support is algebraic. This gives \eqref{formula:answer} individually at all such fluxes.
+
+For an algebraic flux the horizontal coefficient is the sheaf integral of Lemma~\ref{surface:horizontal}. At coprime degree it is therefore \eqref{reconstruction:answer} with point polynomial one. For arbitrary $H,c$ blow up one further point with determinant $p^*c-C$ and take polarization $rN'p^*H-C$ in the chamber of Theorem~\ref{operator:theorem}. Its determinant degree is $-1$ modulo $r$. At every charge we may take $N'$ sufficiently large. By the already proved coprime result the horizontal series upstairs, before its vacuum factor, is the proposed base series $\Pi_w\mathsf F_w$ times $D_1$. Indeed $\delta_1=r-1$ is exactly the change of dimension residue, and every power of $D_1$ has this residue modulo $2r$. By Theorem~\ref{operator:theorem} the same series is the actual horizontal series downstairs times $D_1$. Cancel this nonzero Laurent series. This does not require a single polarization in a chamber for infinitely many charges.
+
+The only remaining contribution is vertical, as in \S\ref{sec:surface}. In odd rank it is the series of Theorem~\ref{vertical:theorem}, including the height formula on the other minimal types. In rank two AKL Theorem 1.1, Remark 1.2 and Corollary 1.7 give
+\begin{equation}\label{duality:vertical2}
+       \mathsf V_w=(-1)^h2^{-h}\eta(2\tau)^{-12h}
+      \sum_{b\equiv w}\SW(b) B_0^{bK-K^2}B_1^{-bK}.
+\end{equation}
+This is the stated vertical expression on each minimal surface. Each blowup multiplies it by $B_k$ by the basic-class rule, as it does in odd rank. This finishes the coefficient identity at every prime. In particular changing a lift by $r$ times a line class changes neither the phases nor the projection in the answer.
+\end{proof}
+
+\subsection{Odd primes}
+
+Put $b=\rk L=e-2$, and define matrices on functions on $A$ by
+\[
+ \rho(S)_{vw}=r^{-b/2}\zeta^{-vw},\qquad
+ \rho(T)_{vw}=\one_{\{v=w\}}\zeta^{v^2/2}.
+\]
+Here $v,w$ are flux indices. We first work on a minimal surface and put $k=K^2$. The positive and negative dimensions of $L$ are
+\[
+                  b_+=2h-1,\qquad b_-=10h-1-k .
+\]
+These follow from $b_1=0$, the Hodge decomposition and Noether's formula. Unimodularity gives determinant $(-1)^{b_-}$. Over the odd finite field the form is therefore equivalent to $b_+$ positive and $b_-$ negative unit squares by the classification by dimension and determinant. The matrices $\rho$ factor as $b_+$ copies of $\overline{\rho_-}$ and $b_-$ of $\rho_-$. Hence for $g=\left(\begin{smallmatrix}a&b'\\ c&d\end{smallmatrix}\right)\in\Gamma_0(r)$,
+\begin{equation}\label{duality:rep}
+         (\rho(g)f)(v)=\lambda_g^{8h-k}\zeta^{a b' v^2/2}f(av).
+\end{equation}
+
+The transformation of the eta part is
+$\eta(rg\tau)^{-12}=W_g^{12}\eta(r\tau)^{-12}$.
+Indeed $\eta^{12}$ has weight six and sign character on $\mathrm{SL}_2(\mathbb F_2)$, as is checked on the generators. The matrices on $\tau$ and $r\tau$ have the same reduction modulo two because $r$ is odd. A nonzero term in \eqref{formula:general-v} has $v^2=k\|I\|^2$ modulo $r$. Thus \eqref{continuation:J}, \eqref{duality:rep}, $\lambda_g^8=1$ and $e=12h-k$ give
+\begin{equation}\label{duality:triang}
+               \mathsf V(g\tau)=W_g^e\,\rho(g)\mathsf V(\tau)
+                          \qquad(g\in\Gamma_0(r)).
+\end{equation}
+For the minimal isotropic types this also follows directly from \eqref{formula:fiber-v}. Every output flux there is isotropic, and multiplication of the slot index by $a$ permutes the ordered basic sum. The sign under $v\mapsto-v$ is even in all cases, by the reversal $i\mapsto r-i$ of indices. For the general-type formula this uses $E_{r-i}=E_i$ and $X_{r-i,r-j}=X_{ij}$ on the first cusp, which follow from $P_{r-i}=1/P_i$ and the quasiperiods.
+
+The slash operations
+\[
+             F|g=W_g^{-e}\rho(g)^{-1}F(g\tau)
+\]
+give a right action. In fact for a word representing the identity the transformation of $B$ gives $W_g\lambda_g=1$, and the eta law gives $W_g^{12}=1$. Now \eqref{duality:rep} and $\lambda_g^8=1$ imply $W_g^e\rho(g)=1$. Representatives of $\Gamma_0(r)\backslash\mathrm{SL}_2(\bZ)$ are $1,ST^j$ for $0\le j<r$, as seen from the projective bottom row modulo $r$. Consequently the meromorphic vector
+\begin{equation}\label{duality:induction}
+             \mathsf V+\sum_{j=0}^{r-1}(\mathsf V|S)|T^j
+\end{equation}
+is invariant under both generators in this slash convention. It remains to match its coefficients with the already computed horizontal integral.
+
+Write $\Psi=r(\mathsf V|S)$. In the general-type case substitute Lemma~\ref{continuation:other} into the Fourier sum. The pairing with $\|I\|K$ gives $\zeta^{(vK)\|I\|}$. The paired switches do not change that exponent or the parity. Using $\eta(-r/\tau)=(\tau/(r\ii))^{1/2}\eta(\tau/r)$, the power of $r$ is
+\[
+                   1-b/2-h+6h+k/2=2-h+k
+\]
+and the powers of $\tau/\ii$ cancel. The vacuum power is $q^{-h/(2r)+rk/24}$. Hence
+\begin{equation}\label{duality:matching}
+                         \Psi_v=q^a\mathsf F_v .
+\end{equation}
+For the isotropic types the Fourier transform simply replaces the tuple indicator by its product of characters, giving the same identity with \eqref{formula:fiber-h}. In particular the factors at the second cusp are convergent germs, including all inverse powers used in the horizontal answer.
+
+Since $(\mathsf V|S)|T^r=\mathsf V|S$ by \eqref{duality:triang}, the $r$ translates in \eqref{duality:induction} project $\Psi_v$ to precisely the powers of $q$ in
+\[
+                -\frac{re}{24}-\frac{r-1}{2r}v^2+\bZ .
+\]
+Indeed a unit translation in this slash operator multiplies a term of exponent $\alpha$ by $\exp(2\pi\ii(\alpha+re/24))\zeta^{-v^2/2}$. The result agrees with $q^a\Pi_v\mathsf F_v$ by \eqref{formula:dimension}. Therefore \eqref{duality:induction} is exactly the vector of Theorem~\ref{formula:sector} on a high half-plane. This gives its meromorphic continuation. Its $S$ law has the positive Fourier sign as well, since the vector is even. Dividing by $r$ gives \eqref{formula:law} because $1+b/2=e/2$.
+
+\subsection{The prime two}
+
+For clarity we give a direct calculation on the full lattice, even when it is odd. Put $b=e-2$, $G=L/2L$, $B_\pm=B_0\pm B_1$, and use the vector \eqref{duality:vertical2}. Define
+\begin{align}
+ A_w&=2^{1+K^2-h}\eta(\tau/2)^{-12h}
+          \sum_\beta(-1)^{\beta w}\SW(\beta)
+                   B_+^{\beta K-K^2} B_-^{-\beta K},\nonumber\\
+ D_{ww}&=\exp\!\left(2\pi\ii(-e/12-w^2/4)\right),\qquad
+ C=D^{-1}A(\tau+1).
+ \label{duality:rank2}
+\end{align}
+The square here is taken modulo four. The symbol $A_w$ in this subsection denotes an analytic summand, and $D$ the diagonal phase matrix. By \eqref{formula:general-h}--\eqref{formula:fiber-h} the horizontal part is the projection of $2A_w$ onto the exponent class of $D_{ww}$. This remains true after blowup because the two basic choices produce $(B_++(-1)^kB_-)/2=B_k$. Under $\tau\mapsto\tau+2$ the eta power gives $(-1)^h$ and $B_\pm$ interchange with common phase $e^{-\pi\ii/3}$. Complementing $\beta$ and using $\SW(K-\beta)=(-1)^h\SW(\beta)$ and $wK\equiv w^2\bmod2$ gives $A(\tau+2)=D^2 A(\tau)$. Thus the projection is $A+C$, so $z=\mathsf V+A+C$.
+
+Let $F=2^{-b/2}((-1)^{vw})_{v,w\in G}$ and $R=(-1)^h F$. On functions use
+\[
+    \mathcal S f(\tau)=(\tau/\ii)^{e/2}f(-1/\tau),\qquad
+    \mathcal T f(\tau)=f(\tau+1).
+\]
+Then $\mathcal S^2=R^2=1$. Poisson summation gives
+$B_0(-1/\tau)=(2\tau/\ii)^{-1/2}B_+$ and
+$B_1(-1/\tau)=(2\tau/\ii)^{-1/2}B_-$.
+With the eta transformation this gives
+\[
+          A=R\mathcal S\mathsf V,\qquad
+          \mathcal T\mathsf V=D\mathsf V.
+\]
+Indeed the power of two in the first identity is $-h+6h+K^2/2-b/2=1+K^2-h$, and the second uses $\beta^2=\beta K$ for each nonzero vertical term.
+
+To transform $C$ keep the branch of the weight. One has
+\[
+ \mathcal S\mathcal T\mathcal S
+        =e^{-\pi\ii e/4}\mathcal T^{-1}\mathcal S\mathcal T^{-1}.
+\]
+The fractional linear argument on both sides is $\tau/(1-\tau)$. The weight ratio is constant and its phase before taking the power $e/2$ has argument $-\pi/2$ at $\tau=\ii$. The preceding identities and $\mathcal T^2 A=D^2 A$ now give
+\begin{equation}\label{duality:C}
+ \mathcal S C=e^{-\pi\ii e/4}D^{-1} R D^{-1} R D^{-1} C .
+\end{equation}
+Write $D'=\operatorname{diag}(\ii^{w^2})$, so $D^{-1}=e^{\pi\ii e/6}D'$. Completing the square on $G$ gives
+\[
+ D' F D' F D'=\gamma F,\qquad
+ \gamma=2^{-b/2}\sum_{w\in G}\ii^{w^2}=e^{\pi\ii\sigma(X)/4}.
+\]
+For the last equality apply Milgram's formula to the even lattice $L(2)$, with discriminant group $G$ and signature $\sigma(X)$, the signature of the original intersection form. Thus the scalar multiplying $F$ in \eqref{duality:C} is $e^{\pi\ii(e+\sigma(X))/4}=(-1)^h$ since $e+\sigma(X)=4h$. This gives $\mathcal S C=RC$. It follows that $\mathcal S z=Rz$, precisely the claimed rank-two formula.
+
+\subsection{Blowups and the analytic conclusions}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{formula:main}]
+The root-lattice Poisson formula and the eta law give, at any prime,
+\[
+ B_k(-1/\tau)=(r\tau/\ii)^{-1/2}
+                   \sum_{l\bmod r}\zeta^{-kl}B_l(\tau).
+\]
+The sign agrees with the negative exceptional pairing, and either sign gives the same sum by $B_l=B_{-l}$. The exceptional exponent $\delta_k$ in \eqref{formula:blowup} gives exactly the shifted projection. Both horizontal and vertical geometric series acquire this $B_k$ multiplier, so the full transformation persists under every successive point blowup with the Euler number increased by one each time. The square root used here is positive on the imaginary axis. All the powers therefore use the specified logarithm.
+
+At every prime the factors at the cusp are convergent Laurent series in a common fractional power of $q$ after their explicit powers are extracted. For odd primes this follows from the simple-root and theta constructions, the nonzero leading terms, and Theorem~\ref{vertical:theorem}. At two the factors are finite combinations of normally convergent theta and eta products and inverses with nonzero leading terms. Finite products, residue projections and finite sums preserve absolute convergence on some common high half-plane. In odd rank \eqref{duality:induction} supplies a single-valued meromorphic continuation of the vector. At two the functions in \eqref{duality:rank2} and \eqref{duality:vertical2} do so directly. The transformation just proved is an equality of those continued functions.
+
+All terms of the flux formula depend on $c$ only through $w$ and the dimension residue, which is determined by $w$. Neither the polarization nor the choice of algebraic representatives occurs. The result applies to each geometric flux with its common vacuum power. The stated $\mathrm{SU}(r)$ and $\mathrm{PSU}(r)$ conclusions now follow by division by $r$ and finite Fourier summation.
+\end{proof}

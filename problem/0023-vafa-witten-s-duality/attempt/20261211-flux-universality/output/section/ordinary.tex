@@ -1,0 +1,95 @@
+\section{The ordinary universal expression}\label{sec:ordinary}
+
+\subsection{A Hilbert-scheme principle}
+
+The following version of universality is useful because the Brauer calculation will contain classes of Hodge types other than $(1,1)$. All such classes in this paper are even. Use a finite product of Hilbert schemes of points on a surface. Allow several copies of the surface as integration variables. On the products use the universal ideals, pullbacks of surface classes, the surface tangent bundle, diagonals, and indices along the surface projections. For topological classes use the cohomological index, namely pushforward of the character times the Todd class. For tautological bundles and Ext classes this follows from Riemann--Roch. Formal line characters of non-algebraic classes are allowed in this polynomial operation.
+
+\begin{lemma}\label{ordinary:egl}
+At fixed lengths, integrals of polynomials in the resulting classes are universal polynomials in the degree-four characteristic numbers of the surface with the specified input classes. Suppose a length series of such integrals, divided by its nonzero empty term, has constant coefficient one and is multiplicative on disjoint unions with arbitrary independent inputs. The logarithm of that normalized series has coefficients linear in the characteristic numbers.
+\end{lemma}
+\begin{proof}
+We give the reduction, following the approach of \href{https://arxiv.org/abs/math/9904095}{Ellingsrud--G\"ottsche--Lehn}. Replace each surface pushforward by its own surface variable and use projection formula. To lower a positive length $n$ use the point-quotient construction on $X^{[n-1]}\times X$. The quotient of a length-one presentation $[A\to B]$ of the universal ideal is the zero scheme of $A^\vee\otimes\cO(1)$ in the space of line quotients of $B$. The zero-section class has relative virtual dimension zero. The kernel gives a map to $X^{[n]}$. The push of this class is $n$ times the fundamental cycle, as can be checked over distinct points by the $n$ choices and regularity there. It determines the top cycle by irreducibility for a connected smooth surface. On a disjoint union one can work componentwise.
+
+After pullback the ideal is the lower ideal minus a line on the moving graph. The graph character is expressed by the diagonal and the inverse Todd class. Push the quotient-line powers by the projective formula in \eqref{hecke:push}. This lowers the length by one. After all lengths have been eliminated, identify the two surface variables on each diagonal. A repeated identification uses the self-intersection $c_2(T_X)$. This leaves products of degree-four numbers. The argument applies to arbitrary cohomology inputs, since only the ideal, graph, diagonal and tangent operations have required geometric resolutions.
+
+For the last assertion use the additivity of the logarithm. The semigroup of numerical inputs is Zariski dense in its linear span, since it contains the nonnegative integral combinations of a spanning list. Thus the additive polynomial on that semigroup extends to a linear form. This proof is coefficientwise with any extra formal or equivariant parameters. One allows all input classes first and imposes the relations among them after taking the logarithm.
+\end{proof}
+
+Divisor marks will enter via exponentials of slants. Scale each inserted class by an independent integer. A monomial of logarithmic marking degree $d$ has that same multidegree in the scaling variables. Thus in the linear characteristic-number formula each divisor mark can pair with only one other divisor, one of the line classes or $K$. Each point mark can contribute only its own integral. In particular two orthogonal exceptional curves have no mixed marking term. Products of arbitrary point polynomials may be recovered by differentiating the exponentials of the character slants and using Newton identities. The resulting pre-extraction multiplier for each fixed point polynomial is common to all surfaces and basic tuples.
+
+\subsection{The chamber formula}
+
+For this section suppose $c$ is algebraic and $(r,cH)=1$. Put
+\[
+ p=(c^2-cK)/2,\qquad y=cK,\qquad
+ a_r=c-\sum_{i<r}a_i ,
+\]
+where $a_1,\ldots,a_{r-1}$ are ordered basic divisors. Consider the total tangent Chern insertion together with point insertions and the exponential marks of \eqref{operator:mark}. At any coefficient retain its homogeneous component of degree $v$. The insertions are invariant under a common line twist of the universal sheaf after centering, and are polynomials in sheaf slants by Riemann--Roch and diagonal decomposition.
+
+We apply the chamber form of Mochizuki's theorem in \href{https://arxiv.org/pdf/2108.13413v2\#page=45}{G\"ottsche--Kool--Laarakker, Theorem A.4 and its proof}, with the explicit residue in \href{https://arxiv.org/pdf/2007.12730\#page=31}{G\"ottsche--Kool, Theorem 6.1 and Remark 6.2}. There are no strictly semistable sheaves. The remaining conditions are satisfied for the whole ordered basic sum if
+\begin{equation}\label{ordinary:bounds}
+  cH>r\max(KH,\max_b bH),\qquad
+  N<2h+p .
+\end{equation}
+Indeed after the first $i-1$ choices the slope comparison uses
+$\sum_{j<i} a_jH+(r-i+1)a_iH<cH$.
+The first inequality also gives the strict reduced Hilbert comparison with $K$. The second is the stated Euler characteristic inequality and is equivalent to
+\begin{equation}\label{ordinary:boundv}
+ v<c^2-rcK+(4r-r^2+1)h .
+\end{equation}
+For a finite calculation tensor by $\cO(LH)$ with $L\gg0$. The determinant becomes $c+rLH$, the dimension stays fixed and the right side of \eqref{ordinary:boundv} grows quadratically. Gieseker stability is unchanged since the Hilbert argument is translated. For extra blowups, take successive sufficiently close pullback chambers with coprime pairing. This is possible at each step by choosing the residue of the multiplier of the old polarization. For any finite list of coefficients these conditions persist as explained below.
+
+Here are the exact features of the residue used in the argument. Use parameters $t_i$ for $1\le i<r$ and put
+\[
+ T_i=-t_i+\sum_{j<i}\frac{t_j}{r-j}\quad(i<r),\qquad
+ T_r=\sum_{j<r}\frac{t_j}{r-j}.
+\]
+On $\prod X^{[n_i]}$ put $E_i=I_i(a_i)e^{T_i}$, $E=\bigoplus_i E_i$ and $\chi(a)=h+(a^2-aK)/2$. Let $\mathcal P(E)$ denote the marked insertion, with the trace-free tangent evaluated on the sum. Multiplying by $\prod_{i<r}t_i$ converts residues to constant terms and gives the integrand
+\begin{equation}\label{ordinary:res}
+\begin{aligned}
+ &u^{v}\mathcal P(E)
+ \prod_{i<r}t_i^{\,\sum_{j\ge i}(\chi(a_j)-n_j)}
+                  e(\cO(a_i)^{[n_i]})\\[-1pt]
+ &\qquad{}\cdot\prod_{i<j}
+ \frac{e(\cO(a_j)^{[n_j]}e^{T_j-T_i})}{(T_j-T_i)^{\chi(a_j)}}
+ \prod_{i\ne j}e(\RHp(E_i,E_j)).
+\end{aligned}
+\end{equation}
+Here
+\[
+ v=c^2-r\sum_i a_i^2-(r^2-1)h+2r\sum_i n_i .
+\]
+Integrate, sum over lengths and basic tuples with $\prod_{i<r}\SW(a_i)$, and take the common linear operation $r(-1)^{r-1}$ times the prescribed iterated constant terms, in the order of the cited theorem. Equivalently use the iterated Laurent field with $t_{r-1}$ expanded first. The factor $r$ converts oriented to coarse degrees. At fixed $u^v$ the lengths have a fixed sum, since $N=\sum_i n_i+\sum_{i<j}a_i a_j$.
+
+It is harmless to leave the total Chern insertion untruncated. Indeed giving all equivariant first Chern classes degree one, the cross Ext degrees sum to
+\[
+ \sum_{i\ne j}\left(\chi(a_j-a_i)-n_i-n_j\right).
+\]
+The section, tautological and normalization factors together contribute $\sum_{i<r}\chi(a_i)=(r-1)h$. Subtract the Hilbert dimension $2\sum n_i$. The result before insertion is $-v$. Thus the constant terms select precisely degree $v$. In particular negative required dimensions give zero even in a shifted coefficient comparison. We have not used a chamber theorem for a negative-index insertion.
+
+\subsection{The monomial and the exceptional choices}
+
+Remove the empty Hilbert-scheme contribution of \eqref{ordinary:res}. All remaining Euler ratios are evaluated by expanding in Chern classes, since their scalar weights are nonzero. The normalized series is multiplicative for disjoint unions, with the exponentials included. The indices add and the tautological bundles split. The length weight is a product of separate length weights. Lemma~\ref{ordinary:egl} applies also to $c(-\RHp(E,E)+R\Gamma(\cO_X))$ by expanding in homogeneous degrees. The empty term itself has only powers of the line indices, scalar weights, the unmarked constant character factors and the explicit $u$ power. All exponents are linear in the numerical data. After substituting $a_r$ and $a_i^2=a_iK$ for $i<r$, the expression before the common extraction and summation has form
+\begin{equation}\label{ordinary:monomial}
+       A^h B^{K^2} C^p D^y
+       \prod_{i<r} E_i^{a_i K} F_i^{c a_i}
+       \prod_{i<j<r} E_{ij}^{a_i a_j}.
+\end{equation}
+The letters on this line are universal scalar series, now unrelated to the earlier sheaves. Their empty powers are integral in these coordinates, since $\chi(a+b)=\chi(a)+\chi(b)-h+ab$ and $c^2=2p+y$. They are units in the Laurent field in $u$ over the coefficient field. For positive lengths exponentiate the linear logarithm. A point polynomial gives the common linear insertion described after Lemma~\ref{ordinary:egl}.
+
+For a new exceptional class $e'$ change $c$ to $c-ke'$. Each basic class may be left unchanged or increased by $e'$ with unchanged Seiberg--Witten number. Write $J$ for the subset increased. Then $K^2$ decreases by one, $y$ increases by $k$, $p$ decreases by $k(k+1)/2$, and $ca_i$ increases by $k$ for $i\in J$. A self or mutual basic intersection decreases by one precisely when both entries acquire the exceptional class. Therefore the unmarked multiplier in \eqref{ordinary:monomial} is
+\[
+ C^{-k(k+1)/2}\sum_J P_J Y_J^k,\quad
+ P_J=B^{-1}\prod_{i\in J}E_i^{-1}
+            \prod_{\substack{i<j\\ i,j\in J}} E_{ij}^{-1},
+ \qquad Y_J=D\prod_{i\in J}F_i .
+\]
+The logarithmic marking rule of Lemma~\ref{ordinary:egl} multiplies each summand by
+\[
+ \exp\!\left((k\mathbf b+L_J)\cdot\mathbf a+
+                 \tfrac12\mathbf a^{\mathsf T}Q\mathbf a\right),
+      \qquad L_J=L_\varnothing+\sum_{i\in J}\ell_i .
+\]
+Here $\mathbf a$ denotes the unscaled marking variables for \eqref{operator:mark}, separate from the equivariant residue variables. The linear term pairs the marked divisor with $K,c$ and the basic classes, explaining the affine form, and the quadratic term is common. Take out $u^{\delta_k}$ to normalize, as in \eqref{operator:identity}. At several disjoint centers these factors multiply. This proves the ordinary form of \eqref{reconstruction:marked} below. The same calculation with total pullbacks holds for the unmarked factors of any preexisting exceptional curves.
+
+In the later use of these identities the number of extra centers and the absolute values of the upper dimensions are $O(1+L)$ and the added indices are bounded for fixed $r$. Their cost on the right of \eqref{ordinary:boundv} is therefore only linear in $L$. A sufficiently positive target twist supplies the indicated inequalities for every coefficient that is used. The test determinants on sectioned elliptic surfaces are dealt with in \S\S\ref{sec:test}--\ref{sec:reconstruction}.

@@ -1,0 +1,229 @@
+\section{The horizontal expression for a nonzero Brauer class}\label{sec:brauer}
+
+\subsection{Two determinants}
+
+Fix a non-algebraic flux on a minimal surface. Use the weight convention of \S\ref{sec:surface} throughout. For now let $F$ be a fixed twisted locally free source of the same rank $r$ as a variable torsion-free target $E$. In the smooth realization assume
+\[
+ c_1(F)=\xi,\qquad c_2(F)=0,\qquad
+ c_1(E)=c=\xi+D,\qquad c_2(E)=N .
+\]
+Here $D$ is an algebraic class of positive degree with $H^0(rK-D)=0$. We will allow point blowups as well. Put
+\begin{align}
+ \kappa&=N-(r-1)c^2/(2r),\qquad
+ \kappa_F=-(r-1)\xi^2/(2r),\nonumber\\
+ M&=\chi(F,E)=r^2h+\frac{D^2-rKD}{2}-r(\kappa+\kappa_F).
+ \label{brauer:M}
+\end{align}
+This is Riemann--Roch for the untwisted Hom complex. Assume $M>0$.
+
+\begin{lemma}\label{brauer:source}
+For any non-algebraic flux a lift $\xi$ with sufficiently negative square admits a source of the stated kind. Its class equals that of $\cO^{r-1}\oplus L_\xi$ in rational topological K-theory, where $L_\xi$ is a topological line of first class $\xi$. At any number of disjoint blowups one may change the source to a locally free one of first class $\xi-\sum l_i e_i$ and second Chern class zero, for any integers $l_i$.
+\end{lemma}
+\begin{proof}
+Begin in a fixed smooth realization with the determinant-one reference $R$ of the twisted problem. Take a smooth curve $C_0\in|rH_0|$ with $H_0$ sufficiently ample. Take a line quotient of $R(H_0)|_{C_0}$ of large degree in a fixed splitting of the gerbe on $C_0$. This is possible in steps of one in the degree. The Brauer group of the curve is zero and the sufficiently positive Hom bundle is globally generated. Its rank is at least two, so a general section is nowhere zero. The elementary kernel on the surface is locally free by the local form of a surjection onto a line on a smooth divisor. Its determinant is that of $R$. The second Chern number in the fixed realization increases by one at each degree step by Riemann--Roch. This realizes every sufficiently large charge in that convention.
+
+Changing the smooth lift from $\xi_*$ to $\xi_*+r\gamma$ changes the second Chern number by $(r-1)\gamma\xi_*+\binom{r}{2}\gamma^2$. Thus the charge needed in the old realization to obtain zero in the new one is an integer tending to positive infinity as the new square tends to negative infinity. Such lifts exist by adding multiples of $r$ times a negative integral vector. The topological character now agrees with the stated sum of lines.
+
+On each disjoint ball about a center trivialize the gerbe and the original bundle. In the pulled-back ball change one line to $\cO(-l_i e_i)$ with the canonical gluing off the exceptional curve. GAGA for the corresponding Azumaya module algebraizes the resulting bundle. The changes of $c_1^2$ and $\ch_2$ are respectively $-l_i^2$ and $-l_i^2/2$, so $c_2$ stays zero. This construction requires no bound on a large-discriminant threshold as the number of centers grows.
+\end{proof}
+
+\subsection{From a pair of equal ranks to dimension one}
+
+By minimality of the twisted rank a nonzero map $F\to E$ is generically an isomorphism and injective. Its cokernel $G$ has pure dimension one by the depth lemma at closed points. A nonzero map $E\to FK$ would likewise have nonzero determinant, extending over the punctures by reflexive extension. This contradicts $H^0(rK-D)=0$, so $R\operatorname{Hom}(F,E)$ has amplitude $[0,1]$ by duality. No vanishing of its first cohomology is needed.
+
+Let $\mathcal Q$ parametrize the nonzero maps, up to isomorphism of the target. It is the projective map problem over the moduli of $E$. On the oriented gerbe choose a line of maps. Its tautological dual produces the actual universal target $E_{\mathrm{pair}}=\cE\otimes\cO(1)$, which descends to $\mathcal Q$. The map has full rank, so it removes every automorphism. As in Lemma~\ref{surface:horizontal} the oriented version is a $\mu_r$-gerbe of determinant normalizations. For $x_0\in X$ let
+\[
+ \psi=\frac1r c_1(E_{\mathrm{pair}}|_{x_0}),\qquad
+ F_\Omega=\int_X\Omega\,\ch_2(E_{\mathrm{pair}}),
+ \qquad \Omega\in H^{2,0}(X),\quad \Omega\xi=1 .
+\]
+Such a form exists since the integral class $\xi$ is not of type $(1,1)$. Also $\Omega c=1$. The first class is the hyperplane on the oriented projectivization and the second is that hyperplane plus a pullback from its base. The latter statement uses the \emph{smooth realized} character before centering. For a polynomial $\mathcal P$ of degree $v$ in the centered class and the sheaf tangent, and any $0\le t\le M-1$, this gives
+\begin{equation}\label{brauer:projective}
+ \int_{[M_N]^{\vt}}\mathcal P
+       =\int_{[\mathcal Q]^{\vt}}
+                    \mathcal P\,F_\Omega^t\psi^{M-1-t}.
+\end{equation}
+Indeed on a presentation $[V^0\to V^1]$ of the relative Hom complex multiply by $e(V^1(1))$ before pushing over the projective bundle of sublines of $V^0$. The monic term of degree $M-1$ pushes to one. All lower powers push to zero. Both gerbe degrees cancel.
+
+For a pure one-dimensional sheaf set $G^{\mathrm D}=\mathcal Ext^1(G,\cO_X)=\RH(G,\cO_X)[1]$. This duality is involutive since such sheaves have projective dimension one at closed points. The cokernel construction identifies $\mathcal Q$ with pairs
+\begin{equation}\label{brauer:dual}
+              A=F^\vee\longrightarrow T=G^{\mathrm D}
+\end{equation}
+having pure target and finite-length cokernel. In fact the cokernel in \eqref{brauer:dual} is $\mathcal Ext^1(E_{\mathrm{pair}},\cO_X)$. Conversely this map gives an extension $0\to F\to E\to T^{\mathrm D}\to0$. At every codimension-one point the middle term is free by surjectivity of the dual map and duality over a discrete valuation ring. There is no point subsheaf since the outer terms have none. Thus $E$ is torsion-free and is stable by the index assumption.
+
+These are inverse constructions of triangles in derived families. Use perfect duality and fiber or cofiber, with the sheaf and purity conditions imposed on classical geometric fibers. For flat families of the pure sheaves the length-one resolutions dualize to resolutions of flat families by the fiber criterion. The determinant identity is
+$\det T=\det E_{\mathrm{pair}}\otimes(\det F)^{-1}$.
+It follows by additivity, since the shift in the dual of $G$ cancels inversion. Thus the determinant conditions after rigidifying the Picard target agree. In the weight categories one can compute the determinant of these rank-zero sheaves by descent, or use a common multiple via a generator and remove the scalar factor in the trace. The local identification of oriented map lines with actual sections by the inverse tautological line is valid on derived families as well, since the determinant roots form an \'etale gerbe in characteristic zero.
+
+In particular the common virtual tangent class is
+\begin{equation}\label{brauer:triangle}
+\begin{aligned}
+ &-\RHp(E_{\mathrm{pair}},E_{\mathrm{pair}})
+           +\RHp(F,E_{\mathrm{pair}})+H^2(\cO_X)\\
+ &\hspace{18mm}=-\RHp(T,T)+\RHp(A,T)+H^2(\cO_X).
+\end{aligned}
+\end{equation}
+Here the one copy of $H^2$ removes the obstruction trace. On the sheaf side the trace-free tangent includes one $H^0(\cO_X)$, canceled by the projective tangent subtraction. On the right the trace is surjective. If a canonical section annihilated $T$, then at each component its order times $r$ would bound the multiplicity in $D$ from above, since $T$ needs at most $r$ generators there. This would give a nonzero section of $rK-D$. Equivalently, once the classical isomorphism is constructed, equality of the perfect tangent K-classes on these projective schemes gives equality of the classes by Siebert's formula.
+
+Let $\sigma:\mathcal Q\to|D|$ be the total support. One has
+\begin{equation}\label{brauer:hyperplane}
+                 \sigma^*c_1(\cO_{|D|}(1))=r\psi .
+\end{equation}
+Indeed the determinant of the map has parameter line $\det(E_{\mathrm{pair}}|_{x_0})\det(F|_{x_0})^{-1}$. In families resolve $E_{\mathrm{pair}}$ locally by $[P^{-1}\to P^0]$ and lift the map from $F$ locally to $P^0$. The square resolution $[P^{-1}\oplus F\to P^0]$ of $G$ and its transpose for $T$ give the same determinant equation, including on nonreduced bases. We shall reserve enough powers in $\psi^{M-1-t}$ to impose the compact support needed in Theorem~\ref{wall:split}.
+
+\subsection{Single-source factors}
+
+Apply Theorem~\ref{wall:split} at the large cut to \eqref{brauer:dual} with the decomposition of Lemma~\ref{brauer:source} dualized. Change all the signs of the source weights in that theorem, so the weights on the original $F$ side are $\lambda_i$. Write $\alpha_i=0$ for $i<r$ and $\alpha_r=\xi$. Each ordinary single-source pair is equivalent to a section of a rank-one torsion-free sheaf, by the same duality, or to the trivial isomorphism for the empty target. In the common smooth convention the data are
+\begin{equation}\label{brauer:slots}
+  F_i=L_{\alpha_i},\quad
+  E_i=L_{\alpha_i}\,I_{Z_i}(a_i)e^{x_i},\quad
+  \sum_i a_i=D,\quad n_i=\operatorname{length}Z_i .
+\end{equation}
+The $a_i$ are algebraic and effective. The $x_i$ are the hyperplanes of the section parameter spaces. Accordingly put $E^{\mathrm{eq}}=\sum_i E_i e^{\lambda_i}$ and $F^{\mathrm{eq}}=\sum_i F_i e^{\lambda_i}$. With $G_i=E_i-F_i$ the realized slot on the dual side is $-G_i^\vee$ in K-theory. Substitution and interchange of the two indices in \eqref{wall:cross} show that the moving class without flags is
+\begin{equation}\label{brauer:moving}
+       \sum_{i\ne j}\big(-\RHp(E_i,E_j)+\RHp(F_i,E_j)\big)
+                                      e^{\lambda_j-\lambda_i}.
+\end{equation}
+This follows also by expanding the two sides of \eqref{brauer:triangle}. The cross-terms between different slots are topological indices.
+
+Lift $\psi$ trivially by \eqref{brauer:hyperplane}. Its restriction is $\sum_i x_i/r$. Lift $F_\Omega$ by $\int\Omega\,\ch_2(E^{\mathrm{eq}})-\lambda_r$. On these products it is
+\begin{equation}\label{brauer:selection}
+ x_r-\sum_i\Omega_{[n_i]},\qquad
+ \Omega_{[n]}=\int_X \Omega\,\ch_2(\cO_{\mathcal Z_n}),
+\end{equation}
+where $\mathcal Z_n$ is the universal point family. Indeed $\Omega a_i=0$ and $\Omega\alpha_i=\one_{\{i=r\}}$. Center the remaining universal insertion by the full first character of $E^{\mathrm{eq}}$. At top homogeneous degree the weight polynomial of Theorem~\ref{wall:split} is constant, so this is a valid way to compute \eqref{brauer:projective}. Higher and lower homogeneous degrees can be discarded by common weight scaling as detailed below.
+
+There is some $j$ for which $H^0(K-a_j)=0$. Otherwise multiply the sections to contradict $H^0(rK-D)=0$. On this factor the trace is surjective everywhere, by the one-generator version of the order argument above. Hence there is a global joint reduction on this projective product. Its virtual class is the exterior product of the class reduced on $j$ with the ordinary classes on the other slots. Indeed the latter theory has the same virtual tangent class as the one reduced by the total trace, and Siebert's theorem applies. On the open carrying the support cut both restrict to the required classes. This allows us to restore the ordinary hyperplane product on the compact product of the slots. All mixed insertions are retained in this comparison.
+
+\subsection{Rank-one incidence and the choice of the reduced slot}
+
+In a family a rank-one torsion-free sheaf maps to its determinant by the maximal minors of a local resolution. Fiberwise injectivity gives a flat length-$n$ cokernel. Dividing by the determinant gives a family of ideals. Thus the section problem with algebraic divisor $a$ is the incidence $Z\subset C$ in $X^{[n]}\times |a|$, cut by the universal section of $\cO(a)^{[n]}(1)$. Before trace reduction its tangent K-class is
+\begin{equation}\label{brauer:incidence}
+ T_{X^{[n]}}-R\Gamma(\cO_X)
+       + R\Gamma(\cO_X(a))e^x-\cO(a)^{[n]}(1),
+\end{equation}
+by the ordinary rank-one Hilbert tangent and \eqref{brauer:triangle}. The middle terms give the effective-divisor tangent $R\pi_*\cO_C(C)$. On $|a|$ the obstruction bundle $\mathcal B=R^1\pi_*\cO_C(C)$ fits into
+\[
+ 0\to H^1(\cO_X(a))\otimes\cO(1)
+   \to\mathcal B\to H^2(\cO_X)\otimes\cO
+   \to H^2(\cO_X(a))\otimes\cO(1)\to0 .
+\]
+The last map is onto by duality and multiplication by a nonzero section. Thus the ordinary push to the product is
+\begin{equation}\label{brauer:unreduced}
+                e(\mathcal B)e(\cO(a)^{[n]}(1)).
+\end{equation}
+For instance add the obstruction bundle to the section zero-locus theory and compare \eqref{brauer:incidence} by Siebert. If $H^0(K-a)=0$, the ordinary push is zero by the nonzero trivial quotient. The reduced push in that case is $x^{h^1(a)} e(\cO(a)^{[n]}(1))$, by the same tangent comparison. Its integration over the projective factor is equivalently
+\begin{equation}\label{brauer:rankone}
+ [x^{-1}]\ \frac{1}{e(R\Gamma(I_Z(a))e^x)}
+       =[x^{-1}]\ \frac{e(\cO(a)^{[n]}(1))}{x^{\chi(a)}}
+\end{equation}
+acting on the other insertions. Here $\chi(a)=\chi(\cO_X(a))$. Mixed denominators are expanded at $x=0$ with the weight differences invertible. If the residual $a$ is ineffective and $H^0(K-a)=0$, then $\chi(a)\le0$ and this formula gives zero by degree. It can therefore be used uniformly.
+
+Suppose now that $a$ and $K-a$ are both effective. The addition map $|a|\times|K-a|\to|K|$ has finite fibers, by the finite number of subdivisors of a given divisor. Thus $h^0(a)+h^0(K-a)\le p_g+1$, and Riemann--Roch implies $a(a-K)/2\le0$. If the inequality is strict, $e(\mathcal B)$ has degree greater than $\dim |a|$. In case of equality $h^1(a)=0$, and its integral is the usual effective-divisor invariant
+\[
+             (-1)^{h^0(a)-1}\binom{p_g-1}{h^0(a)-1}=\SW(a)
+\]
+by the displayed exact sequence and the divisor convention of \S\ref{sec:surface}. It fills the projective degree. Thus in every ordinary slot only basic classes contribute. Put $x_i=0$ and retain $\SW(a_i)e(\cO(a_i)^{[n_i]})$. In particular exactly one slot must be reduced.
+
+The class $\Omega_{[n]}$ in \eqref{brauer:selection} is pulled back by Hilbert--Chow from the sum of the two-forms on the symmetric product. The universal zero-cycle gives this identity over distinct points. The difference in degree two is supported on the exceptional divisor and is of type $(1,1)$, while both classes are of type $(2,0)$, by the algebraic correspondence and the invariant sum on the finite cover of the symmetric product. This proves the identity on the Hilbert scheme. Since $\Omega^2=0$ on $X$, taking the finite ordered-points cover, whose pullback is injective in rational cohomology, gives
+\begin{equation}\label{brauer:nilpotence}
+                \left(\sum_i\Omega_{[n_i]}\right)^{1+\sum_i n_i}=0 .
+\end{equation}
+For $t>\sum n_i$, any distribution with slot $r$ ordinary now vanishes by \eqref{brauer:selection}. Thus only the last slot is reduced. The first $r-1$ slots are ordinary basic classes and the last realized line class is $c-\sum_{i<r}a_i$. This is the role of the holomorphic two-form.
+
+\subsection{Uniform support and size estimates}
+
+We check that the hypotheses in this computation can all be imposed before choosing a surviving slot. On the minimal surface fix the source lift $\xi$ as in Lemma~\ref{brauer:source} and use $c=\xi+rLH$ with $L\to\infty$. This changes only the lift of the target flux. Write $p=(c^2-cK)/2$ on this minimal base. It grows quadratically in $L$. On the sectioned elliptic test of the same height $h$, with section $\sigma$ and fiber $f$, use a non-algebraic lift $\xi_0\perp\sigma,f$ with sufficiently negative square, and take
+\begin{equation}\label{brauer:test}
+       c_0=\xi_0+\sigma+(p+h-1-\xi_0^2/2)f .
+\end{equation}
+The choice is justified in \S\ref{sec:reconstruction}. Here $c_0K=h-2$, $(c_0^2-c_0K)/2=p$ and $c_0\xi_0=\xi_0^2$. The test uses the very same $p$.
+
+On both surfaces allow $O(1+L)$ additional disjoint point blowups with target coefficients $-k_j$ and source coefficients $-l_j$, all bounded independently of $L$. Use pullbacks of $\Omega$. The difference $D=c-\xi$ has positive degree against the nef pullback of $H$ on the actual surface, with $H^0(rK-D)=0$ for large $L$. On the test use $Df=1$, $Kf=0$. Choose an auxiliary ample polarization sufficiently close to the indicated nef direction, and the flag curve after making that choice. The actual target is stable at every polarization by minimal rank.
+
+Uniformly for compatible $|v|=O(1+L)$ one has on the resulting surfaces
+\begin{equation}\label{brauer:size}
+ \frac{c^2}{2}=p+O(1+L),\quad \frac{D^2}{2}=p+O(1+L),\quad
+ M=p+O(1+L).
+\end{equation}
+Indeed the canonical pairings, $c\xi$, $\xi^2$ and the change in $K^2$ are at most linear. The same therefore holds for $\kappa,\kappa_F$ in \eqref{brauer:M}. In a distribution surviving the ordinary-factor test of \eqref{brauer:unreduced}, all but one of the $a_i$ are basic. Their minimal parts belong to fixed finite sets, and their exceptional coordinates are zero or one. Writing $\beta_i=\alpha_i+a_i$, Chern character additivity gives
+\begin{equation}\label{brauer:length}
+          \sum_i n_i=N-\sum_{i<j}\beta_i\beta_j
+                          =\frac{r-1}{r}p+O(1+L).
+\end{equation}
+Only one $\beta_i$ has the large variable part $D$. On the actual base its mutual products with the fixed classes grow at most linearly. On the test the large multiple of $f$ pairs trivially with $\xi_0$ and all minimal basic divisors. Each exceptional correction costs a bounded amount. Thus \eqref{brauer:length} holds before determining the reduced index.
+
+Choose the same integer
+\begin{equation}\label{brauer:exponent}
+                 t=\left\lfloor(1-1/(2r))p\right\rfloor
+\end{equation}
+everywhere in the comparison. This exceeds \eqref{brauer:length} and $M-1-t=p/(2r)+O(1+L)$ grows quadratically. On the actual base the bad divisors downstairs whose components all have $H$-degree at most $HK_X$ have dimension $O(1+L)$ by Lemma~\ref{transport:slice}. The downstairs divisor and the prescribed class upstairs determine all exceptional multiplicities by proper transform. Thus a general linear cut of codimension $M-1-t$ avoids that image also upstairs. A component of higher downstairs degree cannot belong to any canonical divisor upstairs. On the test, every support has a horizontal component while the canonical divisors are vertical. This proves the support condition for all the intervening walls on products. The retained power of $\psi$ realizes the cut by \eqref{brauer:hyperplane}. These bounds also give $H^0(K-a_r)=0$ for the residual class for every ordered basic tuple in the first $r-1$ positions. We can consequently sum over all of them, including the ineffective residual cases covered by \eqref{brauer:rankone}.
+
+\subsection{One common operation on the surviving tuples}
+
+We show that the answer has exactly the dependence on the source and target recorded in \eqref{reconstruction:monomial}. The distinction between a common linear extraction and an evaluation of each individual residue is important here.
+
+Use $x=x_r$ and $\lambda_i=\epsilon b_i$ for fixed distinct generic $b_i$. Set
+\[
+ s_i=\lambda_i\ (i<r),\qquad s_r=\lambda_r+x,\qquad
+ \beta_i=a_i\ (i<r),\quad \beta_r=c-\sum_{i<r}a_i .
+\]
+On the product of Hilbert schemes use
+\[
+   \cE_i=I_i L_{\beta_i} e^{s_i},\quad
+   \cF_i=L_{\alpha_i}e^{\lambda_i},\quad
+   \cE=\sum_i\cE_i,\qquad
+   \cT=-\RHp(\cE,\cE)+R\Gamma(\cO_X).
+\]
+Take as $\mathcal P$ the total Chern class of $\cT$ times the marks of
+$\ch(\cE)\exp(-c/r-\sum_i s_i/r)$.
+The lengths in the following generating function run independently through the nonnegative integers. For each choice use
+\[
+ v=c^2-r\sum_i\beta_i^2-(r^2-1)h+2r\sum_i n_i,\qquad
+ M=\sum_{i,j}\chi(\beta_j-\alpha_i)-r\sum_i n_i ,
+\]
+where $\chi(a)=h+(a^2-aK)/2$ also for a topological line. Introduce an exponential variable $s$. The integrand is
+\begin{equation}\label{brauer:integrand}
+\begin{aligned}
+ &u^v(x/r)^M\,\mathcal P\,
+       \exp\!\left(-s\sum_i\Omega_{[n_i]}\right)
+       \prod_{i<r}e(\cO(a_i)^{[n_i]})\\
+ &\qquad{}\cdot\frac{1}{e(\RHp(\cF_r,\cE_r))}
+       \prod_{i\ne j}\frac{e(\RHp(\cE_i,\cE_j))}
+                           {e(\RHp(\cF_i,\cE_j))}.
+\end{aligned}
+\end{equation}
+Integrate and sum with the Seiberg--Witten weights of the ordinary factors. Work coefficientwise in $u$ and the markings, expanding at $x=0$ with $\epsilon$ invertible, then at $\epsilon=0$. The mixed weights are invertible over this iterated field. Inverse total Chern factors are expanded with constant term one in the ordinary grading. The common operation on the resulting sum $Z$ is
+\begin{equation}\label{brauer:extract}
+        [\epsilon^0][x^{-1}]\,
+        \frac{r}{x}\,r^t
+        \left.(1+x^{-1}\partial_s)^t Z\right|_{s=0}.
+\end{equation}
+Indeed with $S=\sum\Omega_{[n_i]}$, the powers in \eqref{brauer:integrand} and \eqref{brauer:extract} give
+$(x/r)^{M-1-t}(x-S)^t$.
+These are precisely the lifts in \eqref{brauer:projective}. The first denominator is the one in \eqref{brauer:rankone} and the remaining Euler factors come from \eqref{brauer:moving}.
+
+To see that the common weight constant term selects the correct degree, put $n_*=\sum_i n_i$ and $n_-=\sum_{i<r}n_i$. The cross Euler numerator has degree $h-v-rh+2n_*$ and the total denominator has degree $M-(r-1)h+n_-$. With an insertion of degree $d'$ in $\mathcal P$ the result after the Hilbert integrations thus has degree
+\[
+ (M-1)+d'+n_-+(h-v-rh+2n_*)
+            -(M-(r-1)h+n_-)-2n_*=d'-v-1 .
+\]
+After taking $[x^{-1}]$ the degree in $\epsilon$ is $d'-v$. This gives degree $v$ exactly as required in Theorem~\ref{wall:split}, and gives zero for $v<0$. There are only finitely many lengths at fixed coefficient. We need this assertion only in the range \eqref{brauer:size}.
+
+Normalize the Hilbert series of \eqref{brauer:integrand} by its empty term. It is multiplicative for disjoint unions with independent inputs. The length weight is $(u^{2r}(x/r)^{-r})^{\sum n_i}$. The Euler factors after division by their empty parts have the polynomial expansions used in Lemma~\ref{ordinary:egl}. Apply that lemma, temporarily allowing arbitrary cohomology inputs. The logarithm is linear in their degree-four numbers. In particular the $s$ dependence is exactly $sV$ for a universal series $V$ of positive length order. Indeed
+\[
+ \Omega^2=\Omega K=\Omega a_i=\Omega e_j=0,\qquad
+ \Omega c=\Omega\xi=1 .
+\]
+Here $a_i$ are the algebraic support classes, and $e_j$ the exceptional divisors. No quadratic term in $s$ or mixed term with the exceptional or point markings survives. Consequently $r^t(1+x^{-1}\partial_s)^t$ followed by $s=0$ contributes a common factor $W^t$ with
+\[
+                       W=r(1+V/x).
+\]
+The remaining linear operation is just $[\epsilon^0][x^{-1}]\,r/x$. It is independent of charge and of all surface data.
+
+Finally put $y=cK$, $p=(c^2-y)/2$, $z=\xi K$, $p_s=(\xi^2-z)/2$, $b=c\xi$ on each surface, retaining the \emph{minimal} value of $p$ only in \eqref{brauer:exponent}. Substitution of the $\beta_i$ and $a_i^2=a_iK$ for $i<r$ expresses every exponent in the empty term as an integral linear form in
+\[
+ h,\ K^2,\ p,\ y,\ p_s,\ z,\ b,\quad
+        a_iK,\ ca_i,\ \xi a_i,\ a_i a_j\ (i<j<r).
+\]
+For positive lengths use the linear logarithm. This proves \eqref{reconstruction:monomial}, with the same rule for point polynomial insertions as in \S\ref{sec:ordinary}. On a blowup with target $c-ke'$ and source $\xi-le'$, $z$ increases by $l$, $p_s$ decreases by $l(l+1)/2$, and $b$ decreases by $kl$. For a basic choice gaining $e'$ the source pairing increases by $l$. The logarithm for the exceptional marks now has one further linear term proportional to $l$ from pairing with $\xi$. This gives exactly \eqref{reconstruction:marked} with separate source and target weights. The proof has imposed no relation between the ordinary residue and \eqref{brauer:extract}.

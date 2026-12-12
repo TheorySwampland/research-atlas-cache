@@ -1,0 +1,977 @@
+\section{The odd-prime vertical series}\label{sec:vertical}
+
+Let $r$ be an odd prime and write $h=\chi(\mathcal{O}_X)$, $K=K_X$, $k=K^2$.
+We compute the vertical contribution $\mathsf{V}_c$ to the flux series, including its prescribed power of $q$ and sign, before division by $r$ in the $\mathrm{SU}(r)$ normalization.
+Use the functions of Section~\ref{sec:formula}, with $Q=q^r$ and
+\[
+ \theta_Q(w)=\prod_{n\geq 0}(1-Q^n w)(1-Q^{n+1}/w),
+ \qquad D=w\partial_w,\qquad T(w)=rD\log\theta_Q(w).
+\]
+An index $i$ in the range $1\leq i<r$ denotes an integer, and we write $\mathrm{i}$ for the imaginary unit.
+Write $[r-1]=\{1,\ldots,r-1\}$ and $\|I\|=\sum_{i\in I}i$.
+
+Our geometric input is \href{https://arxiv.org/abs/2602.07898v2}{Arbesfeld--Kool--Laarakker, version 2}, abbreviated AKL.
+Denote their universal functions by $\mathsf{A},\mathsf{B},\mathsf{C}_{ij}$, with refinement variable $y$, and use their equation (12) to set
+\[
+ \mathsf{C}_I=\mathsf{B}\prod_{\substack{i\leq j\\ i,j\in I}}\mathsf{C}_{ij}.
+\]
+The blowup equations of AKL give sums of $\mathsf{C}_I^{-1}$.
+To recover the individual terms we first retain each assignment of line bundles on the exceptional curve separately.
+Its contribution is controlled by first derivatives and distinct mixed derivatives in the consecutive differences of the framing parameters.
+We compute these derivatives by varying periods of a polynomial in one variable with theta function coefficients.
+
+\begin{theorem}\label{vertical:theorem}
+The cohomological specialization exists coefficientwise and satisfies
+\begin{equation}\label{vertical:individual}
+ \left.\mathsf{C}_I^{-1}\right|_{y=1}=J_I
+ \qquad (I\subseteq[r-1]).
+\end{equation}
+For a minimal surface of general type under the hypotheses of the problem,
+\begin{equation}\label{vertical:general}
+ \mathsf{V}_c(\tau)=r^{-h}\eta(r\tau)^{-12h}
+ \sum_{I\subseteq[r-1]}(-1)^{h|I|}
+ \mathbf{1}_{c\equiv\|I\|K\bmod r}\,J_I(\tau)^{-k}.
+\end{equation}
+These are convergent germs at the cusp, with the indicated fractional powers.
+For a point blowup with exceptional determinant coefficient $l$, the vertical series is multiplied by $B_l(\tau)=\Theta_l(\tau)/\eta(\tau)^r$.
+The statements include strictly semistable charges.
+\end{theorem}
+
+\subsection{The geometric normalization}
+
+By \href{https://arxiv.org/pdf/2602.07898v2}{AKL, Theorem 1.1, Remark 1.2 and (4)}, the refined vertical summand in our normalization is
+\begin{equation}\label{vertical:AKL}
+ \big((y^{1/2}-y^{-1/2})\mathsf{A}\big)^h\mathsf{B}^{k}
+ \sum_{\substack{\beta_1,\ldots,\beta_{r-1}\\
+                  c\equiv\sum_i i\beta_i\bmod r}}
+ \prod_i\operatorname{SW}(\beta_i)
+ \prod_{i\leq j}\mathsf{C}_{ij}^{\beta_i\cdot\beta_j}.
+\end{equation}
+Here $\operatorname{SW}$ uses the divisor convention, and the sum runs over basic classes.
+The assumption $H_1(X,\mathbb{Z})=0$ removes the Picard torsion factor.
+An algebraic lift can be used for $c$ in this formula.
+For a nonalgebraic flux the vertical part is zero and the congruence has no solution.
+
+To specify the specialization in \eqref{vertical:AKL}, the vertical pair integral for twist $\nu$ is divided by
+\[
+ (-1)^{\chi_\nu-1}[\chi_\nu]_y,\qquad
+ [n]_y=\frac{y^{n/2}-y^{-n/2}}{y^{1/2}-y^{-1/2}}.
+\]
+This is the prescription of \href{https://arxiv.org/pdf/1906.01264}{Laarakker, Theorems A and B and Remark 1.4}, valid for $p_g>0$ with arbitrary polarization.
+It agrees with the one-term pair formula in \href{https://arxiv.org/pdf/2309.03673v3}{Liu, Section 1.4, (6) and (8)}, where the sign is included in the quantum integer.
+On each proper fixed component, the specialization of the twisted virtual structure sheaf contribution at $y=1$ is its cohomological localization integral by \href{https://arxiv.org/pdf/1810.00078v4}{Thomas, Proposition 2.22}.
+Indeed the ambient pair theory is symmetric of virtual dimension zero, and the virtual Riemann--Roch proof there applies to each fixed component.
+The leading term of the inverse moving exterior class gives the inverse equivariant Euler class, and the Todd class and the square root twist have constant term one.
+Terms of higher total degree give positive powers of the equivariant parameter after integration.
+Since $[\chi_\nu]_1=\chi_\nu$, this yields exactly the factor $(-1)^{\chi_\nu-1}/\chi_\nu$ multiplying the pair integral.
+In particular the sign and the $q$ shift already in the flux series require no further correction.
+
+The first factor of \eqref{vertical:AKL} is explicit.
+With the square roots in \href{https://arxiv.org/pdf/2602.07898v2}{AKL, (6)} given by their product expansions,
+\[
+ \lim_{y\to 1}(y^{1/2}-y^{-1/2})\mathsf{A}
+ =\frac{(-1)^{r-1}}{r\,\eta(r\tau)^{12}}
+ =\frac{1}{r\,\eta(r\tau)^{12}}.
+\]
+In fact the first factor of $\phi_{-2,1}(q^r,y^r)^{1/2}$ is $y^{r/2}-y^{-r/2}$ and its remaining product tends to one.
+We next determine the remaining universal factors.
+
+\subsection{The local series and its poles}
+
+Use $x,z$ for the two additive torus parameters in this subsection and $a=(a_0,\ldots,a_{r-1})$ for the framing.
+Here $a$ is local notation, independent of the global shift in the flux series.
+In the framed series of \href{https://arxiv.org/pdf/2602.07898v2}{AKL, (7), (38) and (39)}, substitute
+\begin{equation}\label{vertical:scaling}
+ t_1=e^{-\epsilon x},\qquad t_2=e^{-\epsilon z},
+ \qquad e_j=e^{\epsilon a_j},\qquad y=e^{-\epsilon m}.
+\end{equation}
+For an $r$-tuple of partitions $\boldsymbol{\lambda}$, let $w$ run with multiplicities through the additive tangent weights, written $e^{-\epsilon w}$.
+For generic parameters the limit $\epsilon\to0$ of the local series is
+\begin{equation}\label{vertical:local}
+ Z(x,z;a,m)=\sum_{\boldsymbol{\lambda}}q^{|\boldsymbol{\lambda}|}
+ W_{\boldsymbol{\lambda}},\qquad
+ W_{\boldsymbol{\lambda}}=\prod_w\frac{w-m}{w}.
+\end{equation}
+Indeed a weight contributes $(1-ye^{\epsilon w})/(1-e^{\epsilon w})$, and the symmetrizing monomial tends to one.
+All limits of the local series will be taken coefficientwise in $q$.
+
+We specify the character convention used below.
+Write $\mathcal{W}=\sum_j e_j$ and $\mathcal{V}=\sum_b e^{\epsilon v_b}$, where $b$ runs over the boxes, and a box of color $j$ at position $(l,d)$ with indices starting at one has
+\[
+ e^{\epsilon v_b}=e_j t_1^{1-l}t_2^{1-d}.
+\]
+With $*$ denoting duality, the tangent character is
+\begin{equation}\label{vertical:tangent}
+ \mathcal{W}^*\mathcal{V}+t_1t_2\mathcal{V}^*\mathcal{W}
+ -(1-t_1)(1-t_2)\mathcal{V}^*\mathcal{V}.
+\end{equation}
+For example, in the normalized Ext formula put $A=(1-t_1^{-1})(1-t_2^{-1})$.
+The restriction of the framed sum of ideals at the origin has character $\mathcal{W}-A\mathcal{V}$ by the Koszul resolution of the origin.
+Subtract its endomorphism character from $\mathcal{W}^*\mathcal{W}$ and divide by $A$.
+This gives \eqref{vertical:tangent}, since $A^*=t_1t_2A$.
+
+Allow also a finite list of formal sources multiplying each summand of \eqref{vertical:local} by
+\[
+ \exp\left(\sum_{d\geq 0}s_d\sum_{b} v_b^d\right).
+\]
+Denote the resulting series by $Z_{\mathbf{s}}$.
+A homogeneous expansion in $x,z$ means the Laurent expansion after $(x,z)\mapsto(\delta x,\delta z)$ at $\delta=0$, with $a,m$ fixed.
+Write $O_{\mathrm{hom}}(0)$ for terms of nonnegative degree.
+Only finitely many negative degrees occur at each fixed degree in $q$ and the sources.
+
+\begin{lemma}\label{vertical:poles}
+For pairwise distinct $a_j$ one has
+\begin{equation}\label{vertical:free}
+ \log Z(x,z;a,m)=\frac{F(a,m;q)+(x+z)H(a,m;q)}{xz}
+       +O_{\mathrm{hom}}(0),\qquad H=-\frac{1}{2}\partial_m F.
+\end{equation}
+The coefficients of $F$ are translation invariant in $a$, homogeneous of degree two in $(a,m)$ and holomorphic for pairwise distinct $a_j$.
+For every monomial in the sources the corresponding coefficient of $\log Z_{\mathbf{s}}(s,-s;a,m)$ has pole order at most two at $s=0$.
+\end{lemma}
+
+\begin{proof}
+We first establish a compact regularity property, keeping $a,m$ generic.
+On a smooth projective toric surface $S$ use the products $\prod_j S^{[n_j]}$ of Hilbert schemes with universal ideals $\mathcal{I}_j$.
+Denote the projection from their product with $S$ by $\pi$.
+Consider the class
+\[
+ \mathcal{T}=\sum_{i,j}
+ \left(R\pi_*\mathcal{O}-R\pi_*R\mathcal{H}om(\mathcal{I}_i,\mathcal{I}_j)\right)
+ e_j/e_i .
+\]
+Its diagonal part is the tangent bundle of the product, by the trace-free deformation complex of the ideals.
+The trace-free groups in degrees zero and two vanish by simplicity and Serre duality for rank-one ideals.
+Let $\mathcal{T}_{\mathrm{off}}$ be the sum over $i\ne j$.
+Integrate the Euler class of $\mathcal{T}$ with all roots shifted by $-m$, divided by the ordinary Euler class of $\mathcal{T}_{\mathrm{off}}$, with the additive convention of \eqref{vertical:scaling}.
+Equivalently, if a character is assigned its usual exponent $\epsilon^{-1}\log(e^{-\epsilon w})=-w$, use the shift $+m$ in the numerator.
+Both conventions give the same localized ratios.
+Insert the source exponential using $d!$ times the $d$-th Chern character of the sum of tautological bundles with characters $e_j$, in the convention giving $v_b$.
+This integral is regular at the origin of the surface torus parameters.
+Indeed the off-diagonal Euler denominators have nonzero framing shifts, and any Euler denominators in a virtual presentation of the numerator also have generic mass shifts.
+One may expand these inverses in the completed equivariant cohomology over the field of the framing and mass parameters before the proper pushforward.
+
+At a torus fixed point of the product, the normalized Ext difference splits over the vertices of $S$.
+This follows by expanding the ideals as $\mathcal{O}-\mathcal{O}_{Z_j}$, since every remaining term involves a point scheme and terms supported at disjoint vertices have zero Ext.
+The character at each vertex is \eqref{vertical:tangent} in the two weights of that chart.
+The tautological characters split in the same way.
+Equivariant localization divides by the diagonal Euler class.
+Consequently the generating series over all $(n_j)$ with weight $q^{\sum_j n_j}$ is the product of the $Z_{\mathbf{s}}$ over the vertices, regular as asserted.
+
+The constant term in $q$ is one, so the logarithm of the product is regular as well.
+Compare the surface and its blowup at a vertex with weights $x,z$, using trivial framing lines throughout.
+All vertices except the one being replaced cancel in the difference.
+Thus a coefficient $L$ of negative homogeneous degree in the local logarithm satisfies
+\begin{equation}\label{vertical:cocycle}
+ L(x,z-x)+L(x-z,z)-L(x,z)=0 .
+\end{equation}
+One can take $S=\mathbb{P}^2$ with independent weights at the chosen vertex, so this is a rational function identity.
+Transposition of the partitions gives symmetry in $x,z$.
+For each color the two hook weights at a box of arm $A_b$ and leg $L_b$, up to exchanging axes, are
+\[
+ -L_b x+(A_b+1)z,\qquad (L_b+1)x-A_b z .
+\]
+These follow by summing the diagonal part of \eqref{vertical:tangent} along rows and columns.
+The off-diagonal weights have nonzero constant term under radial scaling.
+Hence any pole away from the axes has $z/x$ positive rational.
+If $p$ were the largest such pole, the first term of \eqref{vertical:cocycle} would have a pole at $z/x=p+1$, where the second sees a negative ratio and the last is regular.
+There are therefore only axis poles.
+
+Write $L=x^{-N}f(z/x)$ with $N>0$ and $f$ a Laurent polynomial.
+For $t$ near infinity,
+\[
+ f(t-1)-f(t)=-(1-t)^{-N}f(t/(1-t))=O(t^{-N}).
+\]
+It follows that $f$ has no positive powers.
+A first strictly negative power $t^{-d}$ must have $d\geq N-1$.
+Symmetry says $f(t)=t^{-N}f(1/t)$.
+For $N\geq3$ this leaves only a multiple of $1+t^{-N}$, which by substitution is possible only for odd $N$.
+For $N=2$ the same substitution excludes the endpoint pair and leaves $t^{-1}$.
+For $N=1$ only a multiple of $1+t^{-1}$ occurs.
+Every odd endpoint pair vanishes on $(x,z)=(s,-s)$.
+This proves the source assertion.
+
+For zero sources, \href{https://arxiv.org/pdf/2602.07898v2}{AKL, Theorem 3.1(2)} gives invariance under $a\mapsto-a$ by \eqref{vertical:scaling}.
+The weights in \eqref{vertical:tangent} are paired as $w,x+z-w$, so the mass reflection $m\mapsto x+z-m$ also leaves the product unchanged.
+Combining these symmetries with simultaneous negation of the additive parameters gives
+\[
+ Z(x,z;a,m)=Z(-x,-z;a,m-x-z).
+\]
+A highest pole of odd order in a coefficient of $\log Z$ is impossible, by comparison of the leading homogeneous parts.
+The classification just proved gives the two possible terms in \eqref{vertical:free}.
+Comparison of degree $-1$ gives $H=-\partial_m F-H$.
+Finally \eqref{vertical:tangent} shows directly that only differences of framings occur, and the ratios in \eqref{vertical:local} are homogeneous of degree zero.
+The coefficients are polynomial in $m$ and can have framing poles only at coincidences after the radial expansion.
+This proves all statements, including their validity under framing differentiation away from coincidences.
+\end{proof}
+
+\subsection{A separate exceptional contribution for each subset}
+
+Take gap coordinates $d_i=a_i-a_{i-1}$, $1\leq i<r$, together with the mean of the $a_j$.
+All gap derivatives hold the mean fixed.
+Write $F_i=\partial_{d_i}F$ and $F_{ij}=\partial_{d_i}\partial_{d_j}F$.
+Unless another framing is specified, evaluate these derivatives at
+\[
+ a_j=j\quad(0\leq j<r),\qquad m=1 .
+\]
+The vector $e^{(i)}=\partial_{d_i}a$ has components $i/r-\mathbf{1}_{j<i}$, indexed by $0\leq j<r$.
+Define
+\[
+ g_{ij}=e^{(i)}\cdot e^{(j)}
+       =\frac{\min(i,j)(r-\max(i,j))}{r},\qquad
+ b_i=\sum_{j=1}^{r-1}g_{ij}=\frac{i(r-i)}{2}.
+\]
+For $i<j$ put $\gamma_{ij}=\gamma_{ji}=j(r-i)/(r(j-i))$, and put $\gamma_i=i^i(r-i)^{r-i}/r^r$.
+We shall identify the exponentials of
+\begin{equation}\label{vertical:logs}
+ \begin{aligned}
+ L_i&=F_i-b_i\log q+\log\gamma_i,\\
+ L_{ij}&=F_{ij}-g_{ij}\log q+\log\gamma_{ij}\qquad(i\ne j).
+ \end{aligned}
+\end{equation}
+Here $\log q=2\pi\mathrm{i}\tau$ and logs of positive constants are real.
+
+\begin{lemma}\label{vertical:ratio}
+The ratio of the two exceptional weights specializes coefficientwise according to
+\begin{equation}\label{vertical:cut}
+ \left.\frac{\mathsf{C}_I^{-1}}{\mathsf{C}_{\varnothing}^{-1}}\right|_{y=1}
+ =
+ \exp\left(-\frac{1}{2}\sum_{i\in I}L_i
+      +\frac{1}{2}\sum_{\substack{i\in I\\ j\notin I}}L_{ij}\right).
+\end{equation}
+Its leading power is $q^{\kappa_I}$ with
+$\kappa_I=\frac{1}{2}\sum_{i,j\in I}g_{ij}$, and its leading coefficient is positive.
+\end{lemma}
+
+\begin{proof}
+Blow up one vertex of a smooth projective toric surface.
+Write $C$ for the exceptional curve and $\epsilon_i=\mathbf{1}_{i\in I}$.
+Use the divisors $\epsilon_i C$ on the blown-up surface.
+They satisfy $(\epsilon_i C)^2=(\epsilon_i C)K_{\mathrm{bl}}=-\epsilon_i$.
+Apply \href{https://arxiv.org/pdf/2602.07898v2}{AKL, Proposition 1.3} on this same surface first to these divisors and then to the zero tuple.
+Division cancels the common factors $\mathsf{A}^{\chi}\mathsf{B}^{K_{\mathrm{bl}}^2}$ and gives exactly the ratio on the left of \eqref{vertical:cut} before specialization.
+The quadratic form in AKL, (8), gives the monomial $q^{\kappa_I}$.
+The ratio of their constants $\Upsilon$ in (26) is
+\begin{equation}\label{vertical:edge}
+ \prod_{i\in I}\binom{r}{i}_{\!y}
+ \prod_{\substack{i<j\\i,j\in I}}
+ \frac{[r]_y[j-i]_y}{[j]_y[r-i]_y}.
+\end{equation}
+The quantum binomial uses the factorials of the unsigned integers $[n]_y$ above.
+This factor is regular at $y=1$, with strictly positive value there.
+
+Choose the lines $\mathcal{O}(\ell_j C)$ with $\ell_{i-1}-\ell_i=\epsilon_i$.
+With their natural linearizations they are trivial off the exceptional vertex charts.
+The restrictions of $\mathcal{O}(C)$ at the two new vertices have characters $t_1,t_2$, respectively, since they are the normal lines to $C$.
+On each chart the framing character in \href{https://arxiv.org/pdf/2602.07898v2}{AKL, (45)} is the line character times $y^{-j}$.
+Consequently the two new framings in additive variables are $a-\ell x$ and $a-\ell z$ at $a_j=j$.
+All other factors cancel.
+After taking the cohomological limit in the two charts, the quotient of these local factors becomes
+\begin{equation}\label{vertical:twocharts}
+ \frac{Z(x,z-x;a-\ell x,1)\,Z(x-z,z;a-\ell z,1)}
+      {Z(x,z-x;a,1)\,Z(x-z,z;a,1)} .
+\end{equation}
+The value needed is its limit at $x=z=0$ along a generic ray.
+
+We justify this order of the two specializations.
+Before taking $\epsilon\to0$ in \eqref{vertical:scaling}, use the rational localization expressions for the framed series, as in AKL immediately after (45).
+For $y$ generic the complete products for the two choices of divisors are regular at $t_1=t_2=1$ by \href{https://arxiv.org/pdf/2602.07898v2}{AKL, Lemma 2.4 and Proposition 1.3}.
+The denominator product has constant term one in $q$.
+Their quotient, after cancellation of the other vertices, has the same regularity.
+Fix a bound on the $q$-degree and substitute $(x,z)=\delta(x_0,z_0)$ with a generic fixed pair.
+Every factor $(1-ye^{\epsilon w})/(1-e^{\epsilon w})$ can be written as the quotient of two functions holomorphic at $(\epsilon,\delta)=(0,0)$ by canceling $\epsilon$.
+For different colors the resulting denominator is a unit since its value there is a nonzero framing difference up to sign.
+For equal colors it is $\delta$ times a unit by the generic choice of ray.
+These assertions also hold after the framing shifts, which are linear in $\delta$.
+Hence every coefficient of the quotient to the prescribed order lies in the ring of holomorphic germs in $(\epsilon,\delta)$ with only a finite pole in $\delta$ allowed.
+Formal division in $q$ causes no new denominator because the constant term is one.
+Its negative Laurent coefficients in $\delta$ vanish for generic nonzero $\epsilon$ by the compact regularity just cited.
+They vanish identically by holomorphicity.
+Thus the value at the joint origin is independent of the order of specialization and is indeed the radial limit of \eqref{vertical:twocharts}.
+
+Write $\partial_I=\sum_{i\in I}\partial_{d_i}$.
+The shifts increase the indicated gaps by $x,z$, respectively, and their mean shifts are immaterial.
+The degree-zero term in the logarithm of \eqref{vertical:twocharts} is
+\begin{equation}\label{vertical:derivative}
+ -\frac{1}{2}\partial_I^2F+\partial_I H .
+\end{equation}
+In fact Taylor expansion of the $F$ term in \eqref{vertical:free} gives zero in first order, since the two multipliers are $1/(z-x)$ and $1/(x-z)$.
+In second order their replacements sum to $x/(z-x)+z/(x-z)=-1$.
+For the first variation of $H$ the multiplier is $z/(z-x)+x/(x-z)=1$.
+The remaining homogeneous terms contribute zero to this limit since the term of degree zero cancels before variation.
+
+Euler homogeneity of $F$ in $(d,m)$ gives $\sum_j d_j F_{ij}+m F_{im}=F_i$.
+Thus at the indicated framing $2\partial_{d_i}H=-F_i+\sum_j F_{ij}$.
+In \eqref{vertical:derivative} all diagonal second derivatives cancel, leaving
+\[
+ -\frac{1}{2}\sum_{i\in I}F_i+
+ \frac{1}{2}\sum_{\substack{i\in I\\j\notin I}} F_{ij}.
+\]
+Finally $\sum_j g_{ij}=b_i$ gives the power $\kappa_I$ in \eqref{vertical:cut}.
+Splitting the product at $j=i$ and canceling factorials gives
+\[
+ \gamma_i^{-1}\prod_{j\ne i}\gamma_{ij}=\binom{r}{i}^{2}.
+\]
+Consequently the constant factor in \eqref{vertical:cut} equals \eqref{vertical:edge} at $y=1$.
+This proves the lemma.
+\end{proof}
+
+\subsection{A rational function of the boxes}
+
+Set the two surface weights to $(s,-s)$ and $m=1$.
+Initially assume $a_i-a_j\notin\mathbb{Z}$ for $i\ne j$.
+We now reserve $x$ for a spectral variable.
+For a quantity depending on the tuple of partitions write
+\[
+ \langle A\rangle_s=
+ Z(s,-s;a,1)^{-1}
+ \sum_{\boldsymbol{\lambda}} q^{|\boldsymbol{\lambda}|}
+ W_{\boldsymbol{\lambda}} A_{\boldsymbol{\lambda}} .
+\]
+Define
+\[
+ Y_0(x)=\prod_{j=0}^{r-1}(x-a_j),\qquad
+ Y_{\boldsymbol{\lambda}}(x)
+ =Y_0(x)\prod_{b\in\boldsymbol{\lambda}}
+ \frac{(x-v_b)^2-s^2}{(x-v_b)^2},
+ \qquad v_b=a_j+(l-d)s .
+\]
+The latter formula for $v_b$ uses the position $(l,d)$ and color $j$ of $b$.
+
+\begin{lemma}\label{vertical:corner}
+For generic $s$ the rational function at each $q$-degree of
+\begin{equation}\label{vertical:finiteWard}
+ \left\langle
+ Y_{\boldsymbol{\lambda}}(x)
+ +q(1-s^2)
+ \frac{Y_{\boldsymbol{\lambda}}(x-1)Y_{\boldsymbol{\lambda}}(x+1)}
+      {Y_{\boldsymbol{\lambda}}(x)}
+ \right\rangle_s
+\end{equation}
+has poles only at corner coordinates translated by $1$ or $-1$.
+\end{lemma}
+
+\begin{proof}
+For the character calculation write $e^v$ for a formal weight and set
+\[
+ U=(1-e^s)(1-e^{-s}),\quad
+ W=\sum_j e^{a_j},\quad V=\sum_b e^{v_b},\quad \mathcal{E}=W-UV .
+\]
+For a partition with row lengths $\lambda_l$, telescoping the geometric sum in each row gives
+\[
+ 1-U\sum_{(l,d)\in\lambda}e^{(l-d)s}
+ =1-(1-e^s)\sum_{l\geq1} e^{(l-1)s}(1-e^{-\lambda_l s}).
+\]
+Terms from adjacent rows of equal length cancel.
+The result is the sum of addable corner weights minus the sum of removable corner weights, including the new last row.
+Multiplying by each $e^{a_j}$ and summing gives the corresponding description of $\mathcal{E}$.
+Replacing each character $e^v$ by the linear factor $x-v$, with character addition becoming multiplication, takes $\mathcal{E}$ to $Y_{\boldsymbol{\lambda}}(x)$.
+Thus $Y_{\boldsymbol{\lambda}}$ has simple zeros at addable corners and simple poles at removable ones for generic parameters.
+
+At an addable corner of coordinate $v$, the change of \eqref{vertical:tangent} when $V$ is replaced by $V+e^v$ is
+\[
+ e^{-v}\mathcal{E}+e^v\mathcal{E}^*-U .
+\]
+The corner $v$ cancels the two constant terms in $U$.
+The remaining pair of weights $\pm s$ contributes $(s^2-1)/s^2$.
+Each other corner of coordinate $v'$ gives a factor $1-1/(v-v')^2$ or its inverse according to its sign.
+Since $(v-1-v)(v+1-v)=-1$, the ratio is
+\begin{equation}\label{vertical:box}
+ \frac{W_{\boldsymbol{\lambda}+\Box}}{W_{\boldsymbol{\lambda}}}
+ =\frac{1-s^2}{s^2}
+  \frac{Y_{\boldsymbol{\lambda}}(v-1)Y_{\boldsymbol{\lambda}}(v+1)}
+       {Y_{\boldsymbol{\lambda}}'(v)^2}.
+\end{equation}
+The residue of $Y_{\boldsymbol{\lambda}+\Box}$ at $v$ is $-s^2Y_{\boldsymbol{\lambda}}'(v)$ by its product formula.
+Using \eqref{vertical:box}, the first summand of \eqref{vertical:finiteWard} for $\boldsymbol{\lambda}+\Box$ cancels the residue of the second for $\boldsymbol{\lambda}$, including their powers of $q$.
+Every removable corner is obtained this way.
+The translated numerator factors are regular at these coordinates by genericity.
+\end{proof}
+
+\begin{lemma}\label{vertical:profile}
+There is a series $Y(x)\in\mathbb{C}(x)[[q]]$ with constant coefficient $Y_0(x)$, whose only possible finite poles at each degree are the $a_j$.
+For any fixed finite list of shifts $t_\alpha$ and integer exponents $n_\alpha$,
+\begin{equation}\label{vertical:factor}
+ \lim_{s\to0}\left\langle\prod_\alpha
+       Y_{\boldsymbol{\lambda}}(x+t_\alpha)^{n_\alpha}
+       \right\rangle_s
+ =\prod_\alpha Y(x+t_\alpha)^{n_\alpha}.
+\end{equation}
+It satisfies
+\begin{equation}\label{vertical:Ward}
+ Y(x)+q\frac{Y(x-1)Y(x+1)}{Y(x)}
+ \quad\text{is regular at every }a_j.
+\end{equation}
+If $e_1(a),e_2(a)$ are the first two elementary symmetric polynomials, then
+\begin{align}
+ \frac{1}{2\pi\mathrm{i}}\oint_{a_j} x\,d\log Y(x)&=a_j,
+   \label{vertical:periodY}\\
+ Y(x)&=x^r\left(1-\frac{e_1(a)}{x}
+ +\frac{e_2(a)+q\partial_q F(a,1;q)}{x^2}
+ +O(x^{-3})\right).
+ \label{vertical:inftyY}
+\end{align}
+The period is on a small positively oriented circle around $a_j$ and the second expansion is at infinity.
+\end{lemma}
+
+\begin{proof}
+Expand
+\[
+ A_{\boldsymbol{\lambda}}(x)=
+ \log\frac{Y_{\boldsymbol{\lambda}}(x)}{Y_0(x)}
+ =-\sum_{d\geq1}\frac{s^{2d}}{d}
+       \sum_{b\in\boldsymbol{\lambda}}(x-v_b)^{-2d}
+\]
+at $x=\infty$.
+Each Laurent coefficient, also after a fixed shift, is $s^2$ times a finite linear combination of box power sums with coefficients polynomial in $s$.
+Joint cumulants of box power sums are derivatives of $\log Z_{\mathbf{s}}$ at zero sources.
+By Lemma~\ref{vertical:poles}, a joint cumulant of $l$ such logarithms $A_{\boldsymbol{\lambda}}$ is $O(s^{2l-2})$ at every Laurent coefficient and $q$-degree.
+In the formal identity
+\[
+ \log\langle\exp A\rangle_s
+ =\sum_{l\geq1}\frac{1}{l!}
+ \left.\frac{d^l}{dt^l}\log\langle\exp(tA)\rangle_s\right|_{t=0},
+ \qquad A=\sum_\alpha n_\alpha A_{\boldsymbol{\lambda}}(x+t_\alpha),
+\]
+each Laurent degree receives only finitely many terms.
+The limit retains precisely the first cumulant, which is linear in the shifted logarithms.
+This proves \eqref{vertical:factor} at infinity with $Y(x)=\lim_{s\to0}\langle Y_{\boldsymbol{\lambda}}(x)\rangle_s$.
+
+At fixed $q$-degree all averages of the rational products are finite sums of rational functions with finite $s$-pole order.
+Their $x$ denominators can be taken to be products of monic linear factors with roots regular at $s=0$.
+It follows that the Laurent expansions at infinity commute with extraction of any $s$ coefficient, by expanding the inverse factors in $x^{-1}$.
+A nonzero polar coefficient in $s$ would therefore have a nonzero Laurent expansion at infinity.
+This proves the existence of the limit and the claimed factorization as rational functions, with the stated pole set for $Y$.
+In \eqref{vertical:finiteWard}, after cancellation we can use denominators containing only the shifted corner factors.
+Their limiting roots lie among $a_i\pm1$, disjoint from every $a_j$.
+Taking the limit gives \eqref{vertical:Ward}.
+
+For the first cumulant, expand $A_{\boldsymbol{\lambda}}$ instead in powers of $s$ at fixed $x$.
+Each term at a positive order of $s$ is a sum of multiples of $(x-a_j)^{-d}$ with $d\geq2$.
+At any fixed $q$-degree only finitely many orders matter for the constant term of the average, by the finite pole order of the weights.
+Thus $\log(Y/Y_0)$ has no residues, since its Laurent expansion at infinity is that of this first cumulant.
+Integration by parts gives \eqref{vertical:periodY}.
+The coefficient of $x^{-2}$ in $A_{\boldsymbol{\lambda}}$ is $-s^2|\boldsymbol{\lambda}|$.
+Its limiting average is
+\[
+ \lim_{s\to0}(-s^2)q\partial_q\log Z(s,-s;a,1)=q\partial_q F(a,1;q)
+\]
+by \eqref{vertical:free}.
+There is no $x^{-1}$ correction, proving \eqref{vertical:inftyY}.
+\end{proof}
+
+\subsection{The polynomial curve and its period map}
+
+For a nome $q$ use the notation
+\[
+ \vartheta_q(z)=\left(\prod_{n\geq1}(1-q^n)\right)\theta_q(z)
+ =\sum_{\ell\in\mathbb{Z}}(-z)^\ell q^{\ell(\ell-1)/2},
+ \qquad D_z=z\partial_z .
+\]
+The second equality is Jacobi's triple product.
+
+\begin{lemma}\label{vertical:curve}
+Under the genericity assumption on $a$ there is a formal monic polynomial
+\[
+ P(x)=x^r-e_1(a)x^{r-1}+p_2 x^{r-2}+\cdots,\qquad P(x)|_{q=0}=Y_0(x),
+\]
+with
+\begin{equation}\label{vertical:hamilton}
+ p_2=e_2(a)+q\partial_q F(a,1;q)+C(r,q,e_1(a)),
+\end{equation}
+where $C$ depends on $a$ only through $e_1(a)$.
+The equation
+\begin{equation}\label{vertical:G}
+ G(x,z)=\sum_{\ell\in\mathbb{Z}}(-z)^\ell
+             q^{\ell(\ell-1)/2}P(x-\ell)=0
+\end{equation}
+holds formally at $z=Y(x)/Y(x-1)$.
+\end{lemma}
+
+\begin{proof}
+Consider the product
+\begin{equation}\label{vertical:product}
+ \begin{aligned}
+ \mathcal{G}(x,z)={}&Y(x)
+  \prod_{n\geq1}\left(1-zq^{n-1}\frac{Y(x-n)}{Y(x-n+1)}\right)\\
+ &{}\cdot\prod_{n\geq1}\left(1-z^{-1}q^n\frac{Y(x+n)}{Y(x+n-1)}\right).
+ \end{aligned}
+\end{equation}
+The coefficients at fixed $q$-degree are Laurent polynomials in $z$ with rational coefficients in $x$.
+The lowest possible $q$-degree of the $z^\ell$ coefficient is at least $\ell(\ell-1)/2$ by the distinct indices in each product.
+Thus monomial shifts of $z$ by powers of $q$ are legitimate as Laurent series in $q$.
+At $x=a_j$, the two factors with $n=1$ multiplied by $Y(x)$ give the expression in \eqref{vertical:Ward} minus
+$zY(x-1)+qz^{-1}Y(x+1)$.
+All other factors are regular there, since no nontrivial integral translate of an $a_i$ is $a_j$.
+So every Laurent coefficient of $\mathcal{G}$ is regular at each $a_j$.
+
+Extracting one end factor gives $\mathcal{G}(x,qz)=-z^{-1}\mathcal{G}(x+1,z)$.
+If $\mathcal{G}_\ell(x)$ denotes the $z^\ell$ coefficient, this implies
+\[
+ \mathcal{G}_\ell(x)=(-1)^\ell q^{\ell(\ell-1)/2}\mathcal{G}_0(x-\ell).
+\]
+Regularity at every $a_j$ for all $\ell$ excludes poles of $\mathcal{G}_0$ at all translates $a_j+\mathbb{Z}$.
+These were the only possible finite poles by \eqref{vertical:product}.
+At infinity each coefficient grows at most as $x^r$.
+Thus $P(x)=(\prod_{n\geq1}(1-q^n))\mathcal{G}_0(x)$ is a polynomial, and $G=(\prod_{n\geq1}(1-q^n))\mathcal{G}$.
+The first positive-$z$ factor of \eqref{vertical:product} gives the stated solution of its equation, since $Y(x)/Y(x-1)$ is a unit over $\mathbb{C}(x)[[q]]$.
+
+The leading coefficient of $G$ in $x$ is $\vartheta_q(z)$.
+Its next coefficient is $-e_1(a)\vartheta_q(z)-rD_z\vartheta_q(z)$.
+Indeed the two types of ratios of translates of $Y$ in \eqref{vertical:product} start with $1-r/x$ and $1+r/x$ respectively.
+Taking the $z$-constant terms gives the leading two coefficients of $P$.
+In any ratio of translates the coefficient $e_2(a)+q\partial_q F$ in \eqref{vertical:inftyY} cancels through order $x^{-2}$.
+Thus its only contribution to $[x^{r-2}]G$ is from the prefactor $Y(x)$, multiplied by $\vartheta_q(z)$.
+This gives \eqref{vertical:hamilton}.
+At $q=0$ the product is $Y_0(x)-zY_0(x-1)$.
+\end{proof}
+
+\begin{lemma}\label{vertical:analytic}
+In a neighborhood of any ordered tuple of distinct $a_j$ there is a holomorphic choice of the coefficients of $P$ in \eqref{vertical:G}, for $q$ sufficiently small, uniquely determined near $P|_{q=0}=Y_0$ by the periods
+\begin{equation}\label{vertical:periods}
+ \mathcal{A}_j(P,q)=\frac{1}{2\pi\mathrm{i}}\oint_{|z|=\rho}x_j(z)\frac{dz}{z}
+ =a_j\qquad(0\leq j<r).
+\end{equation}
+Here $x_j(z)$ is the root of \eqref{vertical:G} near the $j$-th specified root of $Y_0$ on a sufficiently small fixed circle.
+At generic framing the Taylor expansion is the polynomial of Lemma~\ref{vertical:curve}.
+In particular \eqref{vertical:hamilton} and its gap derivatives hold for this solution also at $a_j=j$.
+\end{lemma}
+
+\begin{proof}
+First let the coefficients of a monic polynomial $P$ vary independently.
+On compact annuli $0<\rho_1\leq |z|\leq \rho_2$ the series defining $G$ converges normally for $|q|$ bounded away from one inside the unit disk, locally uniformly in $x$ and the polynomial coefficients.
+This follows from the quadratic $q$ exponent, which dominates the exponential bound in $|\ell|$ and the polynomial growth of $P(x-\ell)$.
+At $q=0$ the equation is $P(x)-zP(x-1)=0$.
+Choose disjoint disks about the ordered simple roots at the center of the polynomial neighborhood.
+For $P$ in a smaller neighborhood and $|z|\leq 2\rho$ sufficiently small, at $q=0$ there is one simple root in each disk by Rouché's theorem.
+For $q$ small the same holds on $\rho/2\leq|z|\leq2\rho$ by uniform convergence.
+The root in each disk is holomorphic in the parameters and in $z$ on this annulus.
+At $q=0$ it extends to $z=0$, so the periods there give the ordered roots of $P$.
+Their Jacobian in the polynomial coefficients is invertible since the roots are simple.
+The holomorphic inverse function theorem therefore gives the claimed period solution.
+The answer is independent as a germ of decreasing the fixed radius $\rho$, by the same argument on the intervening compact annulus.
+
+We compare the Taylor expansion with the formal series for generic $a$ without assuming convergence of $Y$.
+Let $z_0(x)=Y_0(x)/Y_0(x-1)$.
+It is a holomorphic local coordinate vanishing at $a_j$.
+Choose the period circle small enough that its inverse image in this coordinate is a simple loop $\Gamma_j$ enclosing only $a_j$ and no zero of $Y_0(x-1)$.
+For a fixed $N$, truncate the formal polynomial and $Y(x)/Y(x-1)$ through $q^N$, denoting these truncations by $P^{[N]}$ and $z^{[N]}(x)$.
+For $q$ small, $z^{[N]}(\Gamma_j)$ lies on the annulus above with winding number one.
+Using the holomorphic root for $P^{[N]}$ there, we have
+\[
+ x_j(z^{[N]}(x))=x+O(q^{N+1}) \qquad(x\in\Gamma_j).
+\]
+Indeed substitution solves \eqref{vertical:G} through that order by Lemma~\ref{vertical:curve}, and the $x$ derivative at order zero is nonvanishing uniformly on the loop.
+Integrating on this image loop, the period agrees through $q^N$ with
+\[
+ \frac{1}{2\pi\mathrm{i}}\oint_{\Gamma_j}
+ x\,d\log\frac{Y(x)}{Y(x-1)}=a_j .
+\]
+The denominator has a regular logarithmic derivative inside the loop coefficientwise, and the numerator gives \eqref{vertical:periodY}.
+As this holds for every $N$, uniqueness of the formal inverse of the period map proves the comparison.
+
+The coefficient of $x^{r-1}$ in $P$ is $-e_1(a)$ throughout the neighborhood.
+This also follows by summing the roots in \eqref{vertical:G}, since $D_z\log\vartheta_q$ has zero constant term on $|q|<|z|<1$ by the product expansion.
+Now the Taylor coefficients of $p_2$ for the period solution are holomorphic in $a$.
+On the right of \eqref{vertical:hamilton} the coefficients of $F$ are holomorphic at distinct framings by Lemma~\ref{vertical:poles}, and the remaining correction is polynomial in $e_1(a)$ coefficientwise by its construction.
+Equality extends from generic tuples throughout the neighborhood and can be differentiated there.
+In particular $q\partial_q F_i$ and $q\partial_q F_{ij}$ are Taylor series of holomorphic functions vanishing at $q=0$, since the correction depending on $e_1(a)$ drops out.
+Integration against $dq/q$ with zero constant term then gives convergent germs for $F_i$ and $F_{ij}$.
+\end{proof}
+
+\subsection{The arithmetic framing}
+
+At $a_j=j$ the period solution is
+\begin{equation}\label{vertical:arithmetic}
+ G(x,z)=\vartheta_q(z)\prod_{j=0}^{r-1}
+             \big(x-j-T(q^j z)\big).
+\end{equation}
+To prove this, the product and its leading coefficient are considered first for $0<|q|<1$.
+The elementary identities
+\begin{equation}\label{vertical:identities}
+ T(Qw)=T(w)-r,\qquad T(1/w)=r-T(w),\qquad T(Q/w)=-T(w)
+\end{equation}
+follow from $\theta_Q(Qw)=-w^{-1}\theta_Q(w)$ and $\theta_Q(Q/w)=\theta_Q(w)$.
+At each zero $q^n$ of $\vartheta_q$ exactly one factor of the product has a simple pole.
+The right side of \eqref{vertical:arithmetic} is therefore holomorphic for $z\in\mathbb{C}^*$ and satisfies the functional equation $G(x,qz)=-z^{-1}G(x+1,z)$.
+Its Laurent coefficients in $z$ consequently have the form in \eqref{vertical:G} with $P$ given by the constant coefficient.
+This coefficient is holomorphic at $q=0$ by expanding on $|z|=\rho$.
+In fact $T(z)$ tends to $-rz/(1-z)$ and $T(q^jz)$ tends to zero for $0<j<r$ there.
+Thus $P|_{q=0}=\prod_{j=0}^{r-1}(x-j)$.
+For $q$ small the roots are labeled as in \eqref{vertical:periods}, choosing $\rho$ sufficiently small.
+All $T(q^jz)$ have mean zero there because $|Q|<|q^jz|<1$.
+The periods are exactly $j$, proving \eqref{vertical:arithmetic} by Lemma~\ref{vertical:analytic}.
+
+Use $w$ for the coordinate on the initial sheet, where $z=w$ and $x=T(w)$.
+The $j$-th sheet is obtained by using $w=q^jz$ and adding $j$ to $x$.
+Continuation under a full shift $w\mapsto Qw$ adds $-r$ to $x$.
+The crossing with the $i$-th shifted sheet is governed by the elliptic function
+\begin{equation}\label{vertical:crossing}
+ D_i(w)=T(w)-T(q^i w)-i
+ \quad\text{on }\mathbb{C}^*/Q^{\mathbb{Z}} .
+\end{equation}
+It has precisely two simple poles, at $1$ and $q^{-i}$.
+Near $q=0$ and $w$ bounded away from $0,1,\infty$, its limiting equation is $-rw/(1-w)=i$.
+The simple solution $-i/(r-i)$ extends holomorphically to the point $P_i$ of Section~\ref{sec:formula}.
+Write $P_i'=q^iP_i$.
+By \eqref{vertical:identities} the second zero is $Q/(q^iP_i)$, and $P_{r-i}=1/P_i$.
+In particular the second zero is $P_{r-i}'$.
+These give all crossings, with pairs on the parametrizing torus
+\[
+ (P_i,P_i')\qquad(1\leq i<r).
+\]
+Indeed the point $P_i$ on the initial sheet is paired with $q^iP_i$ on the shifted sheet.
+The second zero describes the reversed crossing with complementary label.
+The $P_i$ have distinct nonzero limits, and the $P_i'$ have distinct orders $1,\ldots,r-1$ in $q$.
+Hence all $2(r-1)$ points are distinct modulo $Q^{\mathbb{Z}}$ for small positive $q$, with simple transverse crossings and no triple coincidences.
+We will carry out the period calculations for such $q$, which suffices for equality of the cusp germs.
+
+\subsection{Variation of the first period}
+
+Let $x$ be the initial root of the period family at fixed $w$, evaluated after differentiation at $a_j=j$.
+Write
+\[
+ v_i(w)=\partial_{d_i}x,\qquad
+ v_{ij}(w)=\partial_{d_i}\partial_{d_j}x .
+\]
+These derivatives are defined first at simple roots.
+For example $v_i=-(\partial_{d_i}G)/G_x$ evaluated at $(T(w),w)$.
+Implicit differentiation gives meromorphic expressions in $w$ also for the second derivatives.
+The shift under $w\mapsto Qw$ is independent of the framing by \eqref{vertical:G}, so the derivatives are elliptic.
+For another sheet at $z$, use their values at $w=q^j z$.
+At a zero of $\vartheta_q$ where $T(w)$ is finite, the single infinite factor in \eqref{vertical:arithmetic} cancels that zero, and the initial root is simple.
+Thus the only points requiring analysis are $w=1$ modulo $Q^{\mathbb{Z}}$ and the crossings.
+
+\begin{lemma}\label{vertical:poleatone}
+With $\xi=\log w$ near $w=1$,
+\begin{equation}\label{vertical:firstjet}
+ \begin{aligned}
+ v_i(w)&=-\frac{2}{r^2}\big(\partial_{d_i}p_2\big)\xi+O(\xi^2),\\
+ v_{ij}(w)&=-\frac{2}{r^2}\big(\partial_{d_i}\partial_{d_j}p_2\big)\xi
+             +O(\xi^2).
+ \end{aligned}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Use the reciprocal variable $b=1/x$ and $\widehat{G}(b,w)=b^rG(1/b,w)$.
+Throughout the period family,
+\[
+ \widehat{G}(b,w)=\vartheta_q(w)-
+     \big(e_1(a)\vartheta_q(w)+rD\vartheta_q(w)\big)b+O(b^2).
+\]
+As $\vartheta_q$ has a simple zero at $1$, the zero in $b$ near zero is holomorphic in $\xi$ and the framing, with $b=\xi/r+O(\xi^2)$.
+For any gap variation $\delta$ the coefficient $e_1(a)$ is fixed.
+From \eqref{vertical:G} one obtains
+\[
+ \delta\widehat{G}
+ =(\delta p_2)b^2\left(\vartheta_q-(r-2)bD\vartheta_q+O(b^2)\right)
+       +O(b^3\vartheta_q)+O(b^4).
+\]
+Here the variation on the left holds $b$ fixed.
+Along the root, the parenthesis is $(2/r)D\vartheta_q(1)\xi+O(\xi^2)$, while
+$\widehat{G}_b=-rD\vartheta_q(1)+O(\xi)$.
+The variation of $x$ along the family is $\delta\widehat{G}/(b^2\widehat{G}_b)$.
+This proves the first formula, with holomorphic remainder uniformly in nearby framings.
+Differentiating again proves the second.
+\end{proof}
+
+\begin{lemma}\label{vertical:firstvariation}
+The first variations are
+\begin{equation}\label{vertical:vi}
+ v_i(w)=D\log\theta_Q(w/P_i)-D\log\theta_Q(w/P_i')+\frac{i}{r}.
+\end{equation}
+The residues of $v_{ij}(w)\,dw/w$ all vanish.
+\end{lemma}
+
+\begin{proof}
+Residues here and below refer to the logarithmic differential $dw/w$.
+The periods on $|w|=q^j\rho$ are $i/r-\mathbf{1}_{j<i}$ for $v_i$ and zero for $v_{il}$ for every $l$, by gap differentiation in \eqref{vertical:periods}.
+Near a crossing, a small circle in the $x$ plane separates the two coinciding roots from the others.
+Their sum and product are holomorphic in the base variable and in the framing, for example by the contour integrals of $x^m G_x/G$ for $m=1,2$.
+Consequently the singular parts of the two branches of each variation cancel in their sum.
+The identification of the local parameters at $P_j$ and $P_j'$ is multiplication by $q^j$, which preserves $dw/w$.
+Furthermore each first derivative has at most a simple pole by transversality and its formula with denominator $G_x$.
+
+Take $0<\rho<\min_j|P_j(0)|/2$ sufficiently small for the periods, and then take $q>0$ sufficiently small.
+For $1\leq j<r$ the only crossing point in
+$q^j\rho<|w|<q^{j-1}\rho$ is $P_j'$.
+Indeed $P_l'=q^lP_l$ with the $|P_l|$ bounded above and bounded away from $\rho$ on the larger side, and the translates $QP_l$ are inside the innermost circle.
+Subtracting the two periods gives residues $-\mathbf{1}_{i=j}$ for $v_i$ at $P_j'$ and zero for every second derivative.
+The opposite residues hold at $P_j$ by the local sum of the two roots.
+Lemma~\ref{vertical:poleatone} excludes any remaining poles.
+
+The difference of the two logarithmic derivatives in \eqref{vertical:vi} is elliptic with exactly these principal parts.
+On $|w|=\rho$ their respective means are $0$ and $1$, using the product expansion and the quasiperiod of $\theta_Q$.
+The constant $i/r$ therefore gives the required outer period.
+The remaining difference is a holomorphic elliptic function of mean zero.
+\end{proof}
+
+Put $p(w)=DT(w)$ and let a dot denote $q\partial_q$, with $Q=q^r$ throughout.
+For a function of $w$ a dotted function denotes this partial derivative at fixed $w$, unless the argument itself is indicated as moving.
+The series for $\vartheta_Q$ gives
+\[
+ \dot{\vartheta}_Q=\frac{r}{2}(D^2-D)\vartheta_Q,\qquad
+ \frac{\dot{\vartheta}_Q}{\vartheta_Q}
+  =\frac{p}{2}+\frac{T^2}{2r}-\frac{T}{2}.
+\]
+In particular
+\begin{equation}\label{vertical:heat}
+ \dot{T}=(T-r/2)p+(r/2)Dp.
+\end{equation}
+In differences of two logarithmic nome derivatives one may use $\vartheta_Q$ in place of $\theta_Q$, since their ratio is independent of the argument.
+
+\begin{lemma}\label{vertical:firstfactor}
+At the arithmetic framing, $\exp L_i=E_i$.
+\end{lemma}
+
+\begin{proof}
+At fixed mean, $e_2(a)=(e_1(a)^2-\sum_j a_j^2)/2$ gives $\partial_{d_i}e_2(a)=-b_i$ at this framing.
+Thus \eqref{vertical:hamilton} and \eqref{vertical:logs} give $\dot{L}_i=\partial_{d_i}p_2$.
+Since $p(1/w)=p(w)$ by \eqref{vertical:identities}, taking $D$ at $w=1$ in \eqref{vertical:vi} and using \eqref{vertical:firstjet} proves
+\begin{equation}\label{vertical:delta}
+ \dot{L}_i=\frac{r}{2}\big(p(P_i')-p(P_i)\big).
+\end{equation}
+In the derivative of
+\[
+ E_i=(-1)^i q^{-b_i}P_i^i
+           \left(\frac{\theta_Q(P_i')}{\theta_Q(P_i)}\right)^r
+\]
+the coefficient of $\dot{P}_i/P_i$ in $\dot{E}_i/E_i$ is $i+T(P_i')-T(P_i)=0$.
+The heat identity above gives the right side of \eqref{vertical:delta} plus
+\[
+ -b_i+iT(P_i')+\frac{T(P_i')^2-T(P_i)^2}{2}
+              -\frac{r}{2}\big(T(P_i')-T(P_i)\big)=0.
+\]
+Finally $\theta_Q(P_i')\to1$ and $\theta_Q(P_i)\to 1-P_i(0)$, so
+$\lim_{q\to 0} q^{b_i}E_i=\gamma_i$.
+This is the constant in \eqref{vertical:logs} because $F$ has zero constant coefficient.
+Equality of logarithmic derivatives and leading terms proves the identity of germs.
+\end{proof}
+
+\subsection{Variation in two distinct gaps}
+
+Fix $i\ne j$ and set
+\begin{equation}\label{vertical:M}
+ M=\log\frac{\theta_Q(P_i/P_j)\theta_Q(P_i'/P_j')}
+                   {\theta_Q(P_i/P_j')\theta_Q(P_i'/P_j)}.
+\end{equation}
+Only derivatives of this logarithm and its exponential will occur.
+At fixed $q$ regard $P_i,P_j$ as independent arguments, retaining $P_l'=q^lP_l$, and write $M_l=\partial_{\log P_l} M$ for $l=i,j$.
+The ratio depends only on $P_i/P_j$, so $M_i+M_j=0$.
+Using \eqref{vertical:vi} gives
+\[
+ M_i=v_j(P_i)-v_j(P_i'),\qquad
+ M_j=v_i(P_j)-v_i(P_j').
+\]
+The second equality follows also from symmetry of \eqref{vertical:M} under interchange of the indices, using $\theta_Q(1/w)=-w^{-1}\theta_Q(w)$.
+
+\begin{lemma}\label{vertical:mixedvariation}
+For $i\ne j$ the mixed variation satisfies
+\begin{equation}\label{vertical:vij}
+ v_{ij}(w)=
+ -\sum_{l\in\{i,j\}}\frac{M_l}{(DD_l)(P_l)}
+       \big(K_0(w/P_l)-K_0(w/P_l')\big),\qquad
+ K_0=-D^2\log\theta_Q=-p/r .
+\end{equation}
+Consequently
+\begin{equation}\label{vertical:mixed}
+ \dot{L}_{ij}=\partial_{d_i}\partial_{d_j}p_2
+ =\frac{r}{2}\sum_{l\in\{i,j\}}M_l\,
+                 \frac{(D^2D_l)(P_l)}{(DD_l)(P_l)}.
+\end{equation}
+Here $D$ differentiates the argument of the crossing function $D_l$ of \eqref{vertical:crossing}.
+\end{lemma}
+
+\begin{proof}
+At the crossing with label $l$ factor off the monic quadratic from the two roots near the crossing.
+As in the proof of Lemma~\ref{vertical:firstvariation}, its coefficients vary holomorphically.
+Write its two roots as $c_0\pm\sqrt{\Delta}$ with $c_0,\Delta$ holomorphic.
+On the arithmetic locus the plus sign is chosen for $T(w)$, so $2\sqrt{\Delta}=D_l(w)$ there.
+Write subscripts on $c_0,\Delta$ for gap derivatives at fixed $w$.
+Off the crossing, the mixed derivative of the plus root evaluated on this locus is
+\[
+ (c_0)_{ij}+\frac{\Delta_{ij}}{D_l}
+            -\frac{2\Delta_i\Delta_j}{D_l^3}.
+\]
+For $l=i$, the simple pole of $v_i$ at $P_i$ has residue one.
+Since $v_i=(c_0)_i+\Delta_i/D_i$, this gives
+$\Delta_i(P_i)=(DD_i)(P_i)$.
+Also
+\[
+ \frac{2\Delta_j(w)}{D_i(w)}=v_j(w)-v_j(q^i w),
+\]
+regular with value $M_i$ at $P_i$.
+As $D_i$ has a simple zero, the coefficient of $1/(\log(w/P_i))^2$ in the mixed derivative is $-M_i/(DD_i)(P_i)$.
+Interchanging $i,j$ gives the coefficient at $P_j$.
+For $l\notin\{i,j\}$ both $\Delta_i$ and $\Delta_j$ vanish at $P_l$, so at most a simple pole occurs.
+At each paired point the principal part is opposite in the corresponding logarithmic variable.
+All residues vanish by Lemma~\ref{vertical:firstvariation}.
+
+The elliptic function $K_0$ has principal part $1/(\log w)^2$ at $1$.
+Its translates have mean zero on every circle avoiding the poles, since they are logarithmic-coordinate derivatives of single-valued meromorphic functions.
+The prescribed principal parts and a zero period therefore give \eqref{vertical:vij}.
+Differentiating that formula at $w=1$ uses $(Dp)(1/w)=-(Dp)(w)$ and
+\[
+ (D^2D_l)(P_l)=(Dp)(P_l)-(Dp)(P_l').
+\]
+Equation \eqref{vertical:firstjet} now gives the last equality of \eqref{vertical:mixed}.
+The first follows from \eqref{vertical:hamilton} since
+$\partial_{d_i}\partial_{d_j}e_2(a)=-g_{ij}$ at fixed mean.
+\end{proof}
+
+\begin{lemma}\label{vertical:secondfactor}
+At the arithmetic framing, $\exp L_{ij}=X_{ij}$ for $i\ne j$.
+\end{lemma}
+
+\begin{proof}
+Differentiate $D_l(P_l)=0$ in $q$.
+By \eqref{vertical:heat} and $T(P_l')+l=T(P_l)$,
+\[
+ 0=(DD_l)(P_l)
+       \left(\frac{\dot{P}_l}{P_l}+T(P_l)-\frac{r}{2}\right)
+      +\frac{r}{2}(D^2D_l)(P_l).
+\]
+Thus
+\begin{equation}\label{vertical:motion}
+ \frac{\dot{P}_l}{P_l}
+ =-T(P_l)+\frac{r}{2}-\frac{r}{2}\frac{(D^2D_l)(P_l)}{(DD_l)(P_l)}.
+\end{equation}
+We next compute the partial nome derivative of $M$ with $P_i,P_j$ held fixed, including the explicit powers of $q$ in $P_i',P_j'$.
+Use local logarithms and put
+\[
+ \begin{aligned}
+ t&=\log q,\qquad U_m=\log P_i+mi\,t,\qquad V_n=\log P_j+nj\,t,\\
+ f(x)&=\frac{d}{dx}\log\theta_Q(e^x)-\frac{1}{2},\qquad
+ \sum{}^{\pm} A_{mn}=\sum_{m,n=0}^1(-1)^{m+n} A_{mn}.
+ \end{aligned}
+\]
+Here $mi$ and $nj$ are products of integer indices.
+Writing $x=U_m-V_n$ inside each summand, the heat identity gives
+\begin{equation}\label{vertical:explicit}
+ \left.\partial_t M\right|_{P_i,P_j}
+ =\sum{}^{\pm}\left(\frac{r}{2}(f'(x)+f(x)^2)+(mi-nj)f(x)\right).
+\end{equation}
+Indeed the omitted common term and the terms linear in $mi-nj$ alone vanish under the alternating sum.
+We have $M_i=\sum{}^{\pm}f(x)$ and
+\[
+ r\big(f(U_m)-f(V_n)\big)=T(P_i)-T(P_j)-mi+nj .
+\]
+Subtracting $(T(P_i)-T(P_j))M_i$ from \eqref{vertical:explicit} leaves
+\begin{equation}\label{vertical:addition}
+ \frac{r}{2}\sum{}^{\pm}
+ \left(f'(x)+\big(f(U_m)-f(V_n)-f(x)\big)^2
+              -\big(f(U_m)-f(V_n)\big)^2\right).
+\end{equation}
+
+For completeness, the elementary addition identity needed here is that
+\[
+ \big(f(U)-f(V)-f(U-V)\big)^2+f'(U)+f'(V)+f'(U-V)
+\]
+is independent of $U,V$.
+Indeed $f$ is odd by \eqref{vertical:identities}, has periods up to additive constants for the lattice generated by $2\pi\mathrm{i}$ and $\log Q$, and satisfies $f(x)=1/x+O(x)$ at zero.
+For generic $V$ the displayed expression is elliptic in $U$.
+At $U=0$ the unsquared difference is $1/U+O(U)$, and at $U=V$ it is $-1/(U-V)+O(U-V)$.
+The double poles cancel against the indicated derivatives, with no simple poles.
+These are the only possible poles, proving constancy in $U$, and symmetry gives constancy also in $V$.
+It follows that \eqref{vertical:addition} reduces to
+\[
+ r\sum{}^{\pm} f(U_m) f(V_n)
+ =r\big(f(U_0)-f(U_1)\big)\big(f(V_0)-f(V_1)\big)
+ =\frac{ij}{r}.
+\]
+For the total derivative now add $\sum_{l\in\{i,j\}}M_l\dot{P}_l/P_l$ to \eqref{vertical:explicit}.
+By \eqref{vertical:motion}, the $T(P_l)$ terms cancel the subtracted term, and $M_i+M_j=0$.
+Equation \eqref{vertical:mixed} gives
+\[
+ \dot{M}=\frac{ij}{r}-\dot{L}_{ij}.
+\]
+Since $X_{ij}=q^{ij/r}\exp(-M)$, the logarithmic derivatives agree.
+
+Suppose $i<j$ and write $A=P_i/P_j$.
+The four arguments in the numerator and denominator of $\exp M$ are $A,q^{i-j}A,q^{-j}A,q^iA$, respectively.
+For $0<d<r$ we have $\theta_Q(q^d A)\to1$ and
+$\theta_Q(q^{-d} A)\sim-q^{-d}A$ by the product formula.
+Thus
+\[
+ \exp M\sim q^i\left(1-\frac{P_i(0)}{P_j(0)}\right)
+       =q^i\frac{r(j-i)}{j(r-i)}.
+\]
+This gives $X_{ij}\sim q^{-g_{ij}}\gamma_{ij}$, precisely the leading term of $\exp L_{ij}$.
+The identity follows for both orders of the labels.
+\end{proof}
+
+\subsection{Normalization by the blowup identity}
+
+\begin{proof}[Proof of Theorem~\ref{vertical:theorem}]
+By Lemmas~\ref{vertical:ratio}, \ref{vertical:firstfactor} and \ref{vertical:secondfactor},
+\[
+ \left.\frac{\mathsf{C}_I^{-1}}{\mathsf{C}_{\varnothing}^{-1}}\right|_{y=1}
+ =\left(\prod_{i\in I}E_i^{-1}
+          \prod_{\substack{i\in I\\j\notin I}}X_{ij}\right)^{1/2}=R_I .
+\]
+The positive leading term in Lemma~\ref{vertical:ratio} fixes each square root.
+
+To determine the common factor, use the residue-class identity in
+\href{https://arxiv.org/pdf/2602.07898v2}{AKL, Section 4.3, p.~29, proof of Theorem 1.6}, before the finite Fourier transform.
+In their refined notation it is
+\[
+ \sum_{\|I\|\equiv l\bmod r}\mathsf{C}_I^{-1}
+   =\frac{\Theta_{A_{r-1},l}(q,y)}{\eta(\tau)^r}.
+\]
+The eta function here includes $q^{1/24}$.
+The theta coefficients are finite Laurent sums in the refinement variable with fixed rational powers and have a regular limit.
+At $y=1$ this theta function is exactly $\Theta_l$ of Section~\ref{sec:formula}.
+Indeed realize $A_{r-1}$ by integer vectors of sum zero in $\mathbb{R}^r$.
+The coset is obtained by subtracting $l$ times the first fundamental weight, represented by $(1,0,\ldots,0)-(1,\ldots,1)/r$.
+Negating the coset gives the same theta function and gives vectors $(d_j-l/r)_j$ with the $d_j$ integral and $\sum_j d_j=l$.
+
+For $l=0$ divide the identity by $\mathsf{C}_{\varnothing}^{-1}$.
+The sum of ratios on the left starts with one since $\kappa_I>0$ for $I\ne\varnothing$ by the independent step vectors.
+It remains a unit upon specialization.
+Therefore the identity determines $\mathsf{C}_{\varnothing}^{-1}$ with a regular specialization, and all $\mathsf{C}_I^{-1}$ specialize by the ratios just proved.
+In particular
+\begin{equation}\label{vertical:blowup}
+ \sum_{\|I\|\equiv l\bmod r} J_I(\tau)
+     =\frac{\Theta_l(\tau)}{\eta(\tau)^r}=B_l(\tau),
+ \qquad
+ J_I=\frac{B_0 R_I}{\displaystyle\sum_{\|A'\|\equiv0\bmod r}R_{A'}} .
+\end{equation}
+This proves \eqref{vertical:individual}.
+It also supplies all factors needed in \eqref{vertical:AKL}, since the specializations of $\mathsf{B}$, $\mathsf{C}_{ii}$ and $\mathsf{C}_{ij}$ for $i<j$ are respectively
+\[
+ J_{\varnothing}^{-1},\qquad
+ R_{\{i\}}^{-1},\qquad
+ \frac{R_{\{i\}}R_{\{j\}}}{R_{\{i,j\}}}.
+\]
+The leading coefficients of the units after removing their initial powers are nonzero.
+The implicit functions $P_i$ and the theta products in the formulas above are holomorphic near the cusp after the explicit monomials have been removed.
+For arguments involving negative powers of $q$, this follows also from the inversion formula for $\theta_Q$.
+The normalized square roots, quotients and their inverses are therefore convergent there.
+This yields absolute convergence for sufficiently small $|q|$ with the prescribed powers.
+
+It remains to evaluate the basic-class sum.
+In the divisor convention a basic $\beta$ satisfies $\beta^2=\beta K$, both $\beta$ and $K-\beta$ are effective, and
+$\operatorname{SW}(K-\beta)=(-1)^h\operatorname{SW}(\beta)$.
+These are the basic-class properties used in \href{https://arxiv.org/pdf/2602.07898v2}{AKL, Section 1.1 and (25)}, with $\operatorname{SW}(0)=1$.
+On a minimal surface of general type $K$ is big and nef.
+The two effective classes are orthogonal and have nonnegative squares because their squares equal their intersections with $K$.
+If $\beta^2>0$, the Hodge index theorem forces $K-\beta$ to be numerically zero.
+If $\beta^2=0$, then $\beta K=0$ and the same theorem applied to $K$ forces $\beta$ to be numerically zero.
+An effective numerically trivial divisor is zero by intersection with an ample divisor.
+Hence the two basic classes are $0,K$.
+Writing $I$ for the indices where $\beta_i=K$ gives the factor $\mathsf{C}_I^k$ in \eqref{vertical:AKL} and the sign $(-1)^{h|I|}$.
+The height factor computed above now proves \eqref{vertical:general}.
+
+For a minimal surface of Kodaira dimension zero or one, $K$ is nef with $K^2=0$.
+Effectivity yields $0\leq\beta K\leq K^2=0$.
+If $K$ is numerically nonzero, the intersection form on $K^\perp$ is negative semidefinite with radical spanned by $K$.
+Thus every basic class, having square zero, is numerically proportional to $K$.
+If $K$ is numerically zero, effectivity of both classes implies they are zero.
+In either case all the pairings in \eqref{vertical:AKL} vanish, giving the stated basic-class formula of Section~\ref{sec:formula} in these dimensions.
+
+Finally, for a point blowup $\pi$ with exceptional curve $C$, the basic classes above $\beta$ are $\pi^*\beta$ and $\pi^*\beta+C$, both with the original invariant, by the Seiberg--Witten blowup formula as recalled in \href{https://arxiv.org/pdf/2108.13413v2}{Göttsche--Kool--Laarakker, Section 4.4}.
+If $I$ records the indices with the added $C$, then $K^2$ decreases by one and the pairings $\beta_i\cdot\beta_j$ decrease by one exactly when both indices are in $I$.
+For exceptional determinant coefficient $l$ the additional condition is $\|I\|\equiv l\bmod r$.
+Thus the new multiplier is the sum of $\mathsf{C}_I^{-1}|_{y=1}$ under this condition, equal to $B_l$ by \eqref{vertical:blowup}.
+This applies at every successive blowup.
+\end{proof}

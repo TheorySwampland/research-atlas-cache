@@ -1,0 +1,118 @@
+\section{A point modification across semistability}\label{sec:hecke}
+
+\subsection{The two projective operations}
+
+We need a Hecke relation for the stable integrals and for the particular semistable integral of Lemma~\ref{surface:horizontal}. Let $x$ be a fixed smooth point, $W=T_xX$, and take a triangle
+\begin{equation}\label{hecke:triangle}
+ E\longrightarrow F\longrightarrow i_{x*}L'
+                    \longrightarrow E[1],
+ \qquad c_2(E)=N,\quad c_2(F)=N-1.
+\end{equation}
+Here $L'$ is a line with $\ell=c_1(L')$. We use derived restriction $U_E=Li_x^*E$ and similarly $U_F$. In the twisted case fix a splitting at the marked point. Write $c_t(U)=\sum_{i\ge0}c_i(U)t^i$ and $z=-\ell-c_1(K_X|_x)$. The canonical summand in $z$ is needed in an equivariant test. It is zero on the ordinary fixed point.
+
+\begin{lemma}\label{hecke:rule}
+For a common polynomial insertion in \eqref{hecke:triangle}, one may integrate on the $E$ side over nonsplit extensions or on the $F$ side over nonzero quotients, using $J$ on the indicated base. The two results agree. The relative virtual pushes are
+\begin{align}
+ (p_E)_*z^j&=c_{r+1+j}(U_E),\qquad j\ge0,\nonumber\\
+ (p_F)_*\ell^b&=[t^{b-r+1}]\,c_t(U_F^\vee)^{-1},\qquad b\ge0.
+ \label{hecke:push}
+\end{align}
+The statements hold for the ordinary semistable case, minimal twisted rank, and equivariant framed sheaves on the plane with $x$ the origin. In the last case use the framing integral in place of $J$.
+\end{lemma}
+
+We prove the common geometry first and then the semistable assertion. Every nonzero quotient map at the point is surjective and its kernel is torsion-free. Every nonsplit extension with torsion-free $E$ has torsion-free middle term, since a torsion subsheaf would split the extension. Slope semistability is simultaneous in these two descriptions, by taking intersections with $E$ inside $F$. The same is true of slope stability. Thus in the coprime case, or at minimal twisted rank, the two stability conditions for the required projections agree. In the framed case nothing changes at the framing divisor.
+
+The determinant of the point quotient has its canonical trivialization off the point, which extends uniquely on the universal surface with line parameter. This gives compatible orientations after base change. The open of sheaves has tangent $R\operatorname{Hom}(E,E)_0[1]$ with determinant fixed, by the derived determinant construction of \href{https://arxiv.org/abs/1102.1150}{Sch\"urg--To\"en--Vezzosi}. On a gerbe take the weight-zero endomorphism complex. The two presentations of the correspondence are equivalent as derived stacks because the missing arrow and vertex are recovered by fiber or cofiber. Regular-immersion duality gives
+\[
+ R\operatorname{Hom}(i_{x*}L',E)[1]
+      =(L')^\vee U_E\,\det W[-1].
+\]
+On the classical bases use resolutions $U_E=[A_E\to B_E]$ and $U_F=[A_F\to B_F]$ in degrees $-1,0$. These exist because a torsion-free surface sheaf has homological dimension at most one. One obtains a global resolution on a bounded chart by a large-twist evaluation whose kernel is fiberwise locally free and flat.
+
+Over $E$ use the projective space of sublines of $A_E$, with the induced section of $B_E(1)$. Its tautological subline is $L'\otimes K_X|_x$. Over $F$ use line quotients of $B_F$ and the induced section of $A_F^\vee\otimes L'$. Both are derived zero loci. The pullbacks of the base virtual classes by these presentations give the same absolute class by the cotangent triangles and the composition rule for \href{https://arxiv.org/abs/0805.2065}{virtual pullbacks}. On the classical bases the zero-section operation is multiplication by the top Chern class before projective pushforward. The projective bundle theorem gives \eqref{hecke:push}. The relative virtual dimensions are $-r-1$ and $r-1$, differing by $2r$ as required. All finite gerbe factors agree on the two sides. In the framed case the relative morphisms are proper and the same operations apply in localized equivariant cohomology. This proves the lemma in the stable and framed cases.
+
+\subsection{A master for the remaining equality}
+
+A modification at a point may change Gieseker stability. We compare the two integrals using a master with two section lines, one point quotient and a complete flag. Work on the bounded open of slope-semistable $F$ with the given data. For a sufficiently large $b$ put
+\[
+ V=H^0(F(bH)),\quad V_E=H^0(E(bH))\subset V,\quad
+ m=\dim V,\qquad \dim V_E=m-1.
+\]
+Take $b$ large enough for uniform vanishing and generation of both sheaves and of all equal-slope saturated subobjects and quotients. For the latter, if $A\subset F$ is saturated of rank $s$ and equal slope, write
+$\Delta(F)=c_1(F)^2-2r\ch_2(F)$ and $D=r c_1(A)-s c_1(F)$. The identity
+\begin{equation}\label{hecke:delta}
+ \Delta(F)=\frac{r}{s}\Delta(A)+\frac{r}{r-s}\Delta(F/A)
+                -\frac{D^2}{s(r-s)}
+\end{equation}
+and the Bogomolov inequality and Hodge index theorem give finitely many possible characters for the two slope-semistable factors. Apply ordinary boundedness to those characters, also on the $E$ side.
+
+Add lines $l_F\subset V$, $l_E\subset V_E$ and a complete flag $V_\bullet$ of $V$. Use parameters $0<a<1$ and small positive $\delta_F,\delta_E,\eta_i$ for $1\le i<m$, with $\epsilon_0=\delta_F+\delta_E+\sum i\eta_i$ very small. For a lower-rank equal-slope subsheaf $F'$ of rank $s$ let $W'=H^0(F'(bH))$. Put $\epsilon=1$ if $F'$ maps nontrivially to the point quotient and zero otherwise. Use the secondary test
+\begin{equation}\label{hecke:test}
+ \frac{\chi(F')-a\epsilon+
+  \delta_F\one_{\{l_F\subset W'\}}+\delta_E\one_{\{l_E\subset W'\}}
+       +\sum_i\eta_i\dim(W'\cap V_i)}{s}
+ \ \le\ \frac{\chi(F)-a+\epsilon_0}{r}.
+\end{equation}
+Saturation at points increases the integer Euler characteristic by at least one if it changes the sheaf. It can lose at most $a$ in the quotient term, while the other terms cannot decrease. A divisorial change strictly increases the slope. Thus saturated tests suffice. A proper full-rank subsheaf always gives a strict inequality.
+
+Near $a=0$ take $a,\delta_E,\sum i\eta_i$ sufficiently small compared with $\delta_F$. The test says exactly that $(F,l_F)$ is a stable section pair as in \S\ref{sec:surface}. The quotient, $l_E$ and flag are free. Near $a=1$ take $1-a,\delta_F,\sum i\eta_i$ sufficiently small compared with $\delta_E$. Now the test is precisely the section-pair condition for $(E,l_E)$, with extension, $l_F$ and flag free. Indeed $\chi(F')-\epsilon=\chi(F'\cap E)$ and $l_E$ lies in $F'$ exactly when it lies in $F'\cap E$. Conversely use any destabilizer of $E$ inside $F$ and saturate there. Both endpoint descriptions follow uniformly from the integer gaps of the reduced Euler characteristics and the strict separation by the dominant line at equality.
+
+\subsection{Projectivity and the boundary of the Quot presentation}
+
+We give details of properness. Start with the projective Quot scheme of $V\otimes\cO(-bH)\twoheadrightarrow F$ of the given polynomial. The point quotient is a line quotient of $V$ annihilating the evaluated kernel at $x$. Add the two lines and the full flag by projective incidence, including vanishing of the point quotient on $l_E$. Fix the determinant component. At large $t\gg b$ use the Quot Pl\"ucker line at $t$ together with the point, section and flag Pl\"ucker lines in positive ratios
+\[
+ \Gamma a,\quad\Gamma\delta_F,\quad\Gamma\delta_E,\quad \Gamma\eta_i,\qquad
+ \Gamma=\frac{P_F(t)}{m-a+\epsilon_0}.
+\]
+Here $P_F$ is the unreduced polynomial. Clear denominators. For the action of $\mathrm{SL}(V)$, the Hilbert--Mumford test on $0\ne W'\subsetneq V$ is
+\begin{equation}\label{hecke:hm}
+ \frac{P_{F_{W'}}(t)}{\Gamma}
+ \ \ge\ \dim W'-a\epsilon(W')+\delta_F\one_{\{l_F\subset W'\}}
+ +\delta_E\one_{\{l_E\subset W'\}}+\sum_i\eta_i\dim(W'\cap V_i).
+\end{equation}
+Here $F_{W'}$ is generated by the subspace, and $\epsilon(W')$ is the rank of its image in the point quotient. Use the image dimensions for quotient Grassmannians and intersection dimensions for subspace Grassmannians. General weights give positive sums of the two-step tests. For fixed $b$ the finite-type incidence with the Grassmannians of $W'$ ensures a uniform $t$ for which the image dimensions are the displayed Hilbert values.
+
+At fixed $b$ the left side tends to $\rk(F_{W'})(m-a+\epsilon_0)/r$. In applying this observation first allow an arbitrarily small uniform error, on a compact parameter path inside $0<a<1$. A subspace generating rank zero is excluded by $\dim W'-a\epsilon(W')\ge1-a$. In particular $V$ injects into $H^0((F/\mathrm{tors})(bH))$.
+
+Let $G$ be the last slope Harder--Narasimhan quotient of $F/\mathrm{tors}$, of rank $s$. Applying \eqref{hecke:hm} to the kernel of $V\to H^0(G(bH))$ gives an image of dimension at least $sm/r-O(1)$ independently of $b$, also when that kernel is zero. We claim that $\mu(G)=\mu(F)$, using $\mu=c_1H/\rk$. Certainly $\mu(G)\le\mu(F)$. To check the strict gap, first replace $H$ by a sufficiently large multiple so that a general $D\in |H|$ restricts every individual slope-semistable sheaf of rank at most $r$ to a semistable bundle by \href{https://www.e-periodica.ch/cntmng?pid=com-001\%3A1984\%3A59\%3A\%3A39}{Flenner's restriction theorem}. The bound on the multiple is independent of the second Chern number, and the general curve can be chosen separately for each sheaf. For a strict gap use $\mu(G)\le\mu(F)-1/r^2$. Sum restriction bounds for $G(iH)|_D$ up to $i=b$, starting at a fixed negative twist since negative slope excludes sections. On low twists a semistable curve bundle of bounded upper slope has uniformly bounded sections by subtracting points until the slope is negative. On all larger twists use the upper bound
+\[
+ s(iH^2+\mu(F)-1/r^2+1-g(D)).
+\]
+This follows by curve Riemann--Roch when the actual slope exceeds $2g(D)-2$. For lower actual slope the uniform low-slope bound is dominated by the displayed bound once the starting twist is large. Summing and using adjunction gives at most $sP_F(b)/r-sb/r^2+O(1)$, a contradiction.
+
+Thus only punctual torsion can remain and $G=F/\mathrm{tors}$ is slope semistable. On all sufficiently large twists the dimensions of the restriction spaces on the curve are now $P_F(i)-P_F(i-1)$. Since $h^0(G(bH))\ge m$, the sum up to $b$ of the deficiencies of the restriction maps on these twists is uniformly bounded. The initial dimension is bounded as above. There must be a surjective restriction at a twist bounded independently of $b$ beyond the uniform curve regularity threshold. It stays surjective by multiplying with a basepoint-free pencil in $H|_D$ lifted from $X$. The pencil sequence and vanishing of $H^1(G((i-1)H)|_D)$ give the required surjective multiplication. The long exact restriction sequences then identify successive $H^1$ on the surface until they vanish by Serre vanishing. Also $H^2=0$ by slope duality. Hence
+\[
+ h^0(G(bH))=P_F(b)-\operatorname{length}(\mathrm{tors})\ge m .
+\]
+This proves that $F$ is torsion-free and that the frame is the full section space.
+
+On the bounded open now obtained, the same upper bound applied to slope filtration factors gives strict inequality for any saturated subsheaf of lower slope. All the factors have slope at most $\mu(F)$ with at least one strict gap. For equal slope use the full space of sections and uniform vanishing to obtain \eqref{hecke:test} in the limit. A smaller subspace loses at least one dimension, more than any gain from losing the point quotient. The same strict gap works at full generated rank. Only finitely many numerical comparisons remain at fixed $b$. At the finitely many generic chamber representatives required, take $t$ sufficiently large for the signs of all comparisons to agree. One may use the actual finite-$t$ walls between them. The boundary exclusion was uniform along the path.
+
+\subsection{Fixed obstruction at a mixed wall}
+
+Take a generic path through adjacent rational ample linearizations in the actual Pl\"ucker weights. The preceding ratios are an invertible fractional-linear reparametrization on the region used. At a polystable point a noncentral stabilizing torus splits the sheaf into weight sheaves, each of positive rank since it generates a nonzero block of sections. A complete flag makes the stabilizer a subgroup of a Borel group. Its reductive identity component at a closed orbit is a torus. For a direct sum of at least three blocks two independent equalities are required in the flag weights. Indeed the coefficients of the Pl\"ucker flag test for a block $W'$ are, up to scale,
+\[
+  \dim(W'\cap V_i)-i\dim(W')/m .
+\]
+Taking successive differences gives the membership vector of that block minus its average. The vectors for two disjoint blocks are independent if the complement of their union is nonempty. Thus a path avoiding intersections of independent walls has only two blocks at a strict wall and stabilizer dimension at most one modulo scalars.
+
+Pass to central-trivial powers and use the projective master of the two dual linearizations in line convention. A mixed semistable point has semistable base at some intermediate parameter, by expanding an invariant section into bihomogeneous parts. If its base has positive-dimensional stabilizer it is already polystable there, since strict specialization would increase the stabilizer dimension past one. The character on the ratio of the two dual coordinates is nonzero along the extra torus by wall transversality. Consequently the master semistables have finite stabilizers and are stable. Their quotient is proper Deligne--Mumford. Use $\mathrm{PGL}(V)$ and then the $\mu_r$-gerbe of determinant normalizations, equivalently actual oriented sheaves with the projective data. This is the same degree convention at both ends.
+
+Use the derived stack of oriented sheaves with the derived point quotient, smooth auxiliary lines and flag, and projective master coordinate. The linearizations extend by determinants and tautological lines. The sheaf tangent has amplitude $[-1,1]$, the relative terms amplitude $[0,1]$, and finite stabilizers remove degree $-1$. The pure fixed theories are the endpoint theories by the two presentations of the common triangle. At a mixed fixed point after a finite torus cover the two positive-rank blocks give a surjection from the fixed obstruction to
+\[
+ \ker\left(H^2(\cO_X)\oplus H^2(\cO_X)
+                          \xrightarrow{\ \mathrm{sum}\ }H^2(\cO_X)\right).
+\]
+In fact the relative tangent has no degree two, the scalar maps split the block traces in characteristic zero, and fixed weights are exact. Order the blocks by the weights of the lifted torus. After clearing the finite stabilizers the lift fixing a master object is unique since two lifts differ by a map from a connected torus to a finite stabilizer. Thus the block traces agree on overlaps. The constant quotient has positive rank. The mixed virtual classes vanish by \href{https://arxiv.org/abs/1007.3085}{Kiem--Li cosection localization}.
+
+Apply virtual localization, for instance \href{https://arxiv.org/abs/2207.01652v3}{Aranha--Khan--Latyntsev--Park--Ravi, Theorem 3.2}. At the pure sections the moving directions are the ordinary opposite master normal lines. The inverse-linear coefficient in the external equivariant variable of the proper master integral is zero. This identifies the two endpoint integrals of any common polynomial insertion with trivial external weight. Include both relative section Euler classes divided by $m,m-1$, and the flag tangent Euler class divided by $m!$. The free flag and the free line on each side push to one. The remaining normalized section is exactly the definition of $J$, with the same factor $r$ at the two ends. The point projection on the unframed vertex imposes no additional Gieseker condition there. This proves Lemma~\ref{hecke:rule}.
+
+\subsection{Reduction to the first point classes}\label{hecke:reduction}
+
+For $\mathcal I_N(P)=J_{X,c,N}(c(T_N)P(U_E))$, where $T_N=\mathcal A$, each factor $c_{r+1+j}(U_E)$ may now be removed by \eqref{hecke:push}. Replace it by $(-\ell-c_1(K_X|_x))^j$ and in the remaining factors use
+\begin{align}
+ U_E&=U_F-L'\lambda_{-1}(W^\vee),\nonumber\\
+ T_N&=T_{N-1}+U_F^\vee L'+U_F(L')^\vee\det W-\lambda_{-1}(W).
+ \label{hecke:substitution}
+\end{align}
+Here $\lambda_{-1}(W)=\sum_i(-1)^i\bigwedge^i W$. These formulas follow from self-intersection and bilinearity of the endomorphism complex. The trace subtraction is unchanged. The same identities hold for framed tangent complexes using the divisor linearization at infinity, trivial near $x$. Keep $c(T_{N-1})$ in the lower functional and push the remaining powers of $\ell$ by \eqref{hecke:push}. Each such step lowers charge by one and decreases the Chern filtration by at most $2r$, since the removed degree is $r+1+j$, the substitute has degree $j$ and the quotient push costs $r-1$. Thus a fixed number of steps on completed series has finite dependence in every degree. On a proper base stop once the next virtual dimension is negative. On a framed base stop at charge zero. The only remaining point variables are $c_i(U)$ with $i\le r$. This is an identity of integrals, without a rank truncation of the higher Chern classes of a derived point restriction.

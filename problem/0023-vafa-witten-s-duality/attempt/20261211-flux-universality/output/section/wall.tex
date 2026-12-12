@@ -1,0 +1,150 @@
+\section{A wall formula and separation of the source}\label{sec:wall}
+
+\subsection{The cut parameter}
+
+Keep the setting and numerical convention of Theorem~\ref{transport:main}. The gerbe at any moduli problem involving a map is torsion. Take $H$ very ample, $B\in|aH|$ smooth irreducible with $HB$ greater than the total support degree, and a fixed locally free source $A$ of the same weight as a pure one-dimensional target $T$. Write $D=[T]$, $d=HD$, $\chi=\chi_\tau(T)$, $m=ad$ and use the flag of $V_T$ from \eqref{transport:realization}. Here $\tau$ denotes a smooth trivialization in the sense of that equation. A flag may use an ordered subset $I$ of an original list of positions with their inherited weights. For a saturated subobject $U$ write $I_U$ for the jump positions of its induced flag. Quotients have the complementary positions. Put
+\[
+ \theta_J=\sum_{i\in J}\theta_i,\qquad
+ \omega(U)=\chi_\tau(U)+\theta_{I_U},\qquad
+ \mu(U)=\omega(U)/d_U .
+\]
+The numerator and degree are additive on induced filtrations. Choose the strictly decreasing positive weights sufficiently small in total, and generic so that
+\begin{equation}\label{wall:separate}
+       (l+\theta_J)/d_J\ne(l'+\theta_{J'})/d_{J'}
+\end{equation}
+for distinct nonempty position sets of admissible sizes $ad_J,ad_{J'}$ and integers $l,l'$. There are only finitely many conditions since the denominators are bounded and the weights small. A common rational choice works for all subsets.
+
+For a real number $b$ off these wall values use the following test for a map $s:A\to T$.
+\begin{enumerate}[label=(\roman*)]
+ \item Every nonzero saturated subobject, including $T$, has slope less than $b$.
+ \item Every nonzero pure quotient killing $s$ has slope greater than $b$.
+\end{enumerate}
+Allow the empty target as a separate object, stable at every cut. For nonempty $T$ these conditions force a nonzero map. They are the two forms of the pair inequality with parameter
+$\delta=bd-\omega(T)>0$.
+Indeed a subobject containing $s$ receives the addition of $\delta$ to the numerator. Its bound is exactly the complementary quotient test. Saturation at points gains an integer, larger than any possible loss in flag weights. Thus only saturated subobjects are used and restriction to $B$ is exact in the pure filtrations. Use weak inequalities at a wall.
+
+Immediately below $b_*=\omega(T)/d$ there are no objects for the given nonempty type. Immediately above $b_*$ the unframed flag is stable and one may choose any nonzero map up to a common scalar. This follows from the strict gap in \eqref{wall:separate} for proper subsets. For large $b$ the condition is exactly that $s$ have finite-length cokernel, with free flag. We detail uniformity of this assertion. The image of $A$ is a quotient of its restriction to the Fitting divisor of $T$. These restrictions are bounded as the divisor varies. Any such pure quotient has a uniform lower Euler bound at bounded degree. Apply the generator in the proof of Lemma~\ref{transport:quotient}, twist uniformly so the restrictions are generated, and use the surjection of a bounded sum of structure sheaves on the divisors. The first cohomology of a quotient is bounded by that of this sum, since the kernel has dimension at most one. The numerical index differs from the twisted index at the chosen twist by a bounded amount. Saturating the image preserves the lower bound. Thus if the image has smaller cycle than $T$, the quotient killing the map has a uniform upper slope bound, which excludes it at large cut. If the map is generically surjective then all pure quotients of $T$ receive a generically surjective map and have the analogous lower bound. This bounds the maximal subsheaf slope at fixed character, proving the assertion.
+
+\subsection{Projective realization of the variation}
+
+For the weight of interest choose $G$ of rank $g$ so that the modified polynomial is $g(dn+\chi_\tau)$, as in Lemma~\ref{transport:quotient}. One may present the gerbe by a finite band and add generators in the other weights, which contribute zero on this subcategory. Fix a bounded interval and the finitely many discrete types needed at a step. Around a possible unperturbed wall $b_0=l/d'$ include the unperturbed birth value $\chi/d$ among the possibilities. Smallness of the weights ensures that perturbed semistability in this interval implies unflagged semistability at $b_0$ by the gaps among rational slopes. For $\delta_0=b_0d-\chi>0$ use the unflagged GIT theorem of \href{https://arxiv.org/abs/2006.16530v5}{Y. Lin, Theorems 4.4 and 4.10}, with constant stability parameter $g\delta_0$. Only the projective good quotient and its framed presentation are needed. For $\delta_0=0$ use the semistable sheaf quotient and the closed projective incidence of lines of maps over it. Indeed $R\operatorname{Hom}_\pi(A,T)$ has amplitude $[0,1]$ and its kernel presentation gives this incidence. A negative $\delta_0$ contributes no nonempty objects in a sufficiently small interval.
+
+Let $W=H^0(G^\vee\otimes T(nH))$ be the frame at a uniformly large $n$, $w=\dim W$, and let $\ell$ be the tautological line of maps, with the same scalar character. Put $\Delta_i=\theta_i-\theta_{i+1}$ in the inherited order, taking the last difference with zero. Over the chart take the flag with subspaces $F_i$ and the rational linearization
+\begin{equation}\label{wall:line}
+ \mathcal L_b=(\det W)^{c_b}\,\ell^{\theta_I-c_b w}
+                   \prod_i(\det F_i)^{-\Delta_i},
+  \qquad c_b=\frac{b-b_0}{g(n+b_0)} .
+\end{equation}
+Use common positive powers clearing denominators. The scalar character cancels. If $\delta_0=0$ the exponent of $\ell$ is $-\delta$ and gives relative ampleness on the projective map direction above birth. The flag line is relatively ample. When $\delta_0>0$ the line of maps is already part of the unflagged presentation. Apply relative Hilbert--Mumford over the affine preimages of affine opens of the projective good quotient, as in \href{https://arxiv.org/abs/1404.7267}{Gulbrandsen--Halle--Hulek, Proposition 2.6 and Theorem 3.3}. These quotients glue with a relatively ample descent.
+
+A one-parameter subgroup having a limit on the unflagged semistable chart gives a filtration with associated graded the limiting pair, by the Rees construction on the quotient frame and map line. Exactly one summand receives the map. All unframed blocks have ordinary slope $b_0$, by testing complementary summands at the limit. At $\delta_0=0$ this holds for all blocks. The limiting frame is full on each block. Conversely the equality filtrations with semistable graded pieces give such limits. Semistability of the pieces follows by composing subobject tests and pulling back quotient tests at equality. For a higher-weight unframed subobject $U$, with weight jump one, the weight on \eqref{wall:line} is
+\[
+             c_b g(n+b_0)d_U-\theta_{I_U}
+                 =bd_U-\omega(U).
+\]
+For an unframed quotient with lower weight it is the negative of this expression for the quotient, by central triviality. All filtrations give positive sums of the two-step tests. This proves the two cut conditions. Outside these small intervals the integer gaps give unchanged charts.
+
+At a strict wall $b_w$ above birth the polystable object has a stable framed remainder $T'$ and one unframed stable block $U$ of slope $b_w$. There cannot be two such unframed blocks by \eqref{wall:separate}. The remaining positions have no wall at $b_w$. To verify semistability of the indicated direct sum, intersect any subobject with one summand and project to the other. Its flag weight is at most the sum for intersection and projection by the dimension inequality at each step. A point saturation gains an integer if it changes a term, dominating the flag error. Apply the same argument with the extra map weight when the subobject contains the section. This proves both bounds and the direct-sum description of the closed orbit.
+
+There are no off-diagonal stabilizers. For a flag-preserving morphism its saturated image has slope at least that of the corresponding pure quotient of the domain, by the same flag inequalities. Thus a nonzero morphism from $U$ to $T'$ would give a subobject of slope at least $b_w$. One from $T'$ to $U$ killing $s$ would give an image of slope strictly above $b_w$. Both contradict stability. Stable factors have just their scalar automorphisms before fixing the actual map or a flag line. Indeed the stabilizer modulo these scalars is finite by stability, and the invertible locus among endomorphisms preserving the data up to scalar is connected.
+
+For adjacent choices of \eqref{wall:line} use the projective master of their dual lines in line convention. Invariant sections on an affine chart decompose into bihomogeneous terms. Consequently a mixed point is semistable exactly when its base is semistable at an intermediate rational weight, endpoints allowed. A positive-dimensional stabilizer at the base requires polystability there, since a distinct closed specialization would have stabilizer dimension above one. At the strict wall the scalar on $U$ has nonzero weight on the ratio of the dual coordinates by \eqref{wall:line}. Thus master stabilizers are finite and all semistable orbits closed. The quotient is proper Deligne--Mumford. For instance, the quotient stack has affine diagonal and is \'etale locally on its good quotient an affine quotient by the finite stabilizer, by \href{https://arxiv.org/abs/1504.06467}{Alper--Hall--Rydh, Theorem 4.12}. This gives properness over the projective good quotient, also for the master of \S\ref{sec:hecke}.
+
+\subsection{The obstruction theory and a signed residue}
+
+Use the actual framed target, replacing the line of maps by its section after tensoring the target by $\ell^\vee$. Its derived tangent class with flag is
+\begin{equation}\label{wall:tangent}
+ -\RHp(T,T)+\RHp(A,T)+\operatorname{Fl}(V_T),
+ \qquad
+ \operatorname{Fl}(V)=\sum_{i<j}\Hom(\operatorname{gr}_i V,\operatorname{gr}_j V).
+\end{equation}
+Indeed take the derived stack of sheaves, its derived map space and the smooth flag. The relative map tangent has amplitude $[0,1]$ since $A$ is locally free and $T$ has dimension one. The master coordinate is smooth and the linearizations extend using determinants of the high-twist bundles, the flag and map lines. The sheaf stack tangent has amplitude $[-1,1]$ and finite stabilizers remove degree $-1$. This provides the perfect theory at these constant stability parameters. The unframed factor rigidified by its first flag line has class $-\RHp(U,U)+1+\operatorname{Fl}(V_U)$.
+
+Use any number of spectator factors and, when specified, a single reduction by the sum of the traces, as in Theorem~\ref{transport:main}. We work on an open of the total support system where some irreducible component lies in no canonical divisor. The dual of the sum of the traces is injective there because the canonical form would have to vanish on that component. The pair obstruction surjects to the sheaf obstruction by the relative amplitude. Thus the derived fiber of the single rigidified determinant map is quasi-smooth on this open. Use a compactly supported class pulled back from the good open of the total support. On every master and every fixed stack, the support morphism is proper over that open. In the application a general linear slice missing the bad locus represents the required hyperplane product by its Thom class. Virtual localization on the open can be paired with that class in Borel--Moore homology. This gives a proper integral and allows arbitrary further cohomological insertions of the universal objects. In the ordinary, unreduced version no support restriction is needed.
+
+Normalize $U$ by its first flag line and shuffle its positions $J$ into the flag of $T'$. Let $\operatorname{Fl}_{\mathrm{mix}}$ consist of the terms with one position in each block. For the moving line of first Chern class $z$ put
+\begin{equation}\label{wall:normal}
+ \begin{aligned}
+ \mathcal N_z={}&-\RHp(T',U)e^z-\RHp(U,T')e^{-z}
+                     +\RHp(A,U)e^z\\
+          &+\operatorname{Fl}_{\mathrm{mix}}(V_{T'},V_U e^z).
+ \end{aligned}
+\end{equation}
+\begin{lemma}\label{wall:jump}
+For a common polynomial insertion $P$, the integral at the larger cut minus that at the smaller cut is
+\begin{equation}\label{wall:residue}
+ \sum_{U,T',J}[z^{-1}]\int_{T'\ \mathrm{framed},\,U\ \mathrm{unframed}}
+             \frac{P(T'\oplus U e^z)}{e(\mathcal N_z)} .
+\end{equation}
+The sum is over discrete decompositions and position assignments at the given wall. Expand at infinity. The same formula holds at birth with $T'=0$.
+\end{lemma}
+\begin{proof}
+Scale the second coordinate of the master, corresponding to the larger cut. The weight on its ratio to the first under scalar action on $U$ is $-m_w$ with $m_w>0$, by \eqref{wall:line}. Reparametrize the external torus by a common $N$-th power clearing all $m_w$. The lift has weight $N/m_w$ on $U$ and zero on $T'$. On the derived fixed problem equivariant perfect complexes split into their weight complexes by linear reductivity. Only the two classical weights can occur by the fiber criterion. The map factors through weight zero, and the flag splits according to the positions. The remaining mixed coordinate is an $m_w$-th root of a line ratio, so that the fixed problem is precisely the root gerbe over this product. The root twist does not change the surface determinant of $U$, of rank zero. The single derived determinant fiber therefore restricts to the fixed product reduction. This identifies the virtual class and leaves precisely \eqref{wall:normal} moving.
+
+Apply \href{https://arxiv.org/abs/2207.01652v3}{virtual localization} on this quasi-smooth derived Deligne--Mumford master. The pure sections have normal weights $Nt,-Nt$ in increasing order of the cut, where $t$ is the external parameter. In a mixed term write $z=Nt/m_w+\eta$ with $\eta$ an ordinary base class. The inverse-linear coefficient at infinity is unchanged by translation. The factor $m_w/N$ from scaling cancels the gerbe degree $1/m_w$ down to $1/N$. The proper integral of the common insertion has no $t^{-1}$ coefficient, yielding \eqref{wall:residue} with the displayed sign. At birth use the derived projectivization of $R\operatorname{Hom}_\pi(A,U)$ directly. On $[V^0\to V^1]$ this means the zero locus of $V^1(1)$ on the space of sublines of $V^0$, with target $U\otimes\cO(1)$. The projective formula is exactly the positive residue in \eqref{wall:residue}.
+\end{proof}
+
+At a finite final cut the recursion has finite length and branching. Each remainder has strictly smaller support degree, the subcycle classes have bounded degree, and $\chi_\tau(U)=b_w d_U-\theta_J$ lies in a finite range between birth and the final cut. Effective cycles of bounded degree have bounded classes, for instance by the projective Chow varieties.
+
+\subsection{Separating a topological source}
+
+Suppose in the smooth realization that $[A]=\sum_{i=1}^r[A_i]$ in rational topological K-theory, where $A_i$ are topological lines. For each index $i$ realize $A_i$ by a \emph{trivial holomorphic source} on a neutral gerbe, with smooth trivialization of class $A_i^{-1}$. Its target $T_i$ in the common topological convention is therefore $T_i^{\mathrm{ord}}\otimes A_i$. The slope calculation uses \eqref{transport:realization} on every subobject, including the induced twist on the flag curve. Different indices may be in different such realizations.
+
+Introduce independent variables $\lambda_i$ of complex degree one. Each insertion may have a polynomial lift in these variables reducing to the required class at zero. Lift the support cut trivially. Use topological Riemann--Roch for mixed indices throughout, as justified by \eqref{transport:index}. In particular a mixed index between two different gerbes only uses the specified realized characters.
+
+\begin{theorem}[Source separation]\label{wall:split}
+There is a polynomial in the weights specializing at zero to the original integral. It is given by the following rational expression.
+\begin{enumerate}
+ \item Distribute the target character and flag positions among the $r$ ordered slots. Use the product of the actual single-source pairs at the same cut $b$, allowing empty slots. Each receives $ad_i$ positions. Keep the same spectators and joint trace convention.
+ \item Substitute $T=\bigoplus T_i e^{\lambda_i}$ and the ordered shuffle of the weighted flags in the insertion. Divide by the Euler class of
+ \begin{equation}\label{wall:cross}
+   \sum_{i\ne j}
+     \big(-\RHp(T_i,T_j)+\RHp(A_i,T_j)\big)e^{\lambda_j-\lambda_i}
+       +\operatorname{Fl}_{\mathrm{cross}},
+ \end{equation}
+ where the last term contains precisely the flag directions between different slots. Integrate and sum over all distributions.
+\end{enumerate}
+At top homogeneous degree the polynomial is constant. At a sufficiently large cut the assertion holds without flags by omitting their terms on both sides.
+\end{theorem}
+
+\begin{proof}
+For nonempty targets start with zero below birth. Define a polynomial lift by adding the wall residues, including birth, replacing the term $\RHp(A,U)e^z$ of \eqref{wall:normal} by
+\[
+                \sum_i\RHp(A_i,U)e^{z-\lambda_i}.
+\]
+Use the ordinary integral on the empty target. At each step take the inverse-linear coefficient at infinity in the formal Chern algebra before any cohomological truncation on the remainder. The expansion has bounded upper degree in $z$, so only finitely many terms are used, all polynomial in $\lambda$. Integrate the framed remainder recursively, retaining $U$ as an unframed spectator. The last step uses only unframed flag theories. At zero weights this is the actual wall calculation by the topological equality of the source characters, including when mixed Hom classes are carried into later steps. Grading gives the polynomial degree equal to insertion degree minus virtual dimension.
+
+We identify this polynomial with the asserted rational expression by induction on the framed support degree, allowing arbitrary unframed spectators. It is immediate for degree zero. Below total birth every product vanishes since adding the strict upper bounds of the nonempty slots gives the strict bound for their sum. Follow both sides to the desired cut. At any change of a given distribution only one slot can cross a wall by \eqref{wall:separate}. Its unframed positions $J$ have the same wall value among the total data.
+
+On the unsplit side at such a wall apply induction to the smaller framed remainder of \eqref{wall:residue} with $U$ among its spectators. We may apply it coefficientwise to the expansion at infinity and then reassemble the rational expression. After the distribution of the remainder the additional denominator beyond \eqref{wall:cross} for that remainder is the Euler class of
+\begin{align*}
+ &\sum_l\big(-\RHp(T_l,U)+\RHp(A_l,U)\big)e^{z-\lambda_l}\\
+ &\hspace{15mm}{}-\sum_l\RHp(U,T_l)e^{\lambda_l-z}
+             +\operatorname{Fl}_{U,\mathrm{rest}} .
+\end{align*}
+Here $T_l$ are the slots of the remainder and the new flag terms have one position in $J$. After passing to the finite-dimensional cohomology the possible finite poles in $z$ are only the $\lambda_i$. The inverse-linear coefficient at infinity is the sum of those at the finite poles.
+
+At $\lambda_i$ use Theorem~\ref{transport:main} to move the unframed $U$ to the realization of slot $i$. This step moves no framed object. The sum of traces, the support cut, all the realized classes and the flags are preserved. Write $z=\lambda_i+z'$. The internal terms of the last display are now exactly \eqref{wall:normal} at cut $b_w$ for slot $i$. The external terms, combined with \eqref{wall:cross} for the remainder, are \eqref{wall:cross} for the enlarged slot $T_i\oplus U e^{z'}$. This includes every ordered cross direction of the flag. The external terms have invertible leading weight differences and are expanded at $z'=0$. This is the ordinary graded application of the single-slot wall rule to an insertion with inverse Euler factors. In detail the internal factor is Laurent polynomial in $z'$ in finite cohomology. Thus only a finite Taylor jet of the external terms enters. Their homogeneous components of too high degree cannot contribute by the degree of the push. The finite-pole coefficient is exactly the change of the split integral in this slot, including when the remainder of that slot is empty.
+
+Every change on the split side occurs in this way with a unique remainder assignment, slot and subset $J$. The order on the positions fixes the shuffle. The remainder obeys the cut, so the corresponding wall lies at or above total birth. This proves equality of the jumps and hence of the two expressions.
+
+For a bounded interval the upper slope bound on each slot and the fixed sum of their Euler characteristics give a finite set of assignments. For large positive cuts the lower bound on the Euler characteristic of the saturated image, and the strict lower bound on quotients killing the map, give a lower bound independent of the cut. Thus a sufficiently large \emph{finite} common cut puts all surviving slots in the finite-cokernel chamber. Insert $e(\operatorname{Fl}(V_T))/m!$ on the original side. It integrates to one over the free flag. In the split expression its cross terms cancel those in \eqref{wall:cross}. The internal Euler integrals give $\prod_i m_i!$, and the number of shuffles is $m!/\prod_i m_i!$. This proves the unflagged assertion.
+\end{proof}
+
+In particular the formula requires no equivariant action on a twisted bundle with only a topological splitting. The weights were introduced in a polynomial recursion and the equality with the rational expression was proved by its residues.
+
+\subsection{A check on the wall sign and the shuffle}
+
+Here is a direct test in which the summand carrying the trace changes between fixed points. Blow up a smooth quartic K3 containing a line $C$ at a point lying on no line of the surface. Such a point exists since lines have negative normal degree and are isolated in their projective parameter space. Let $E$ be exceptional. The pullback of the hyperplane class minus $E$ is ample since projection from the point is finite on this resolution. Denote this ample class by $H$. We have $HC=HE=1$ and $H^2=3$. The cut construction also works with this ample $H$ by taking the large Quot twist through sufficiently divisible multiples. Equivalently replace $H$ by a very ample multiple just to construct the charts and rescale the cut. The restriction flag may still use a smooth general curve $B\in|H|$ with $HB>H(C+E)$.
+
+Take $D=C+E,\ \chi=2$. The curves are disjoint and both have negative self-intersection, so the only support divisor in the system is $C+E$. In the large chamber a map from a trivial bundle onto a generic generator on each component forces both line degrees nonnegative and hence zero. Near the first wall above birth the upper bounds on the component Euler characteristics also force them both to be one. The two targets have no cross Ext. Neither has a first self Ext. The second self Ext on $C$ maps isomorphically by trace to $H^2(\cO_X)$, since the canonical section is nonvanishing on $C$. On $E$ the second self Ext vanishes. The maps have no first obstruction. Thus one total reduction leaves the ordinary fundamental classes.
+
+For source $\cO_X$ and two flag positions let $\theta_1>\theta_2>0$. Between birth at $1+(\theta_1+\theta_2)/2$ and the wall at $1+\theta_1$ the first flag line avoids both axes. Normalize it by the two component scalars. The nonzero map is then a point of $\bP^1$, with $V_T=\cO(1)^{\oplus2}$. Above the wall both map components are nonzero. Normalize them separately, leaving the flag free on $\bP^1$ and $V_T$ trivial. The change of $\int c_1(V_T)$ is $-2$. At the wall the first position belongs to $U$, which can be either component. The moving map and flag have weights $z$ and $-z$ and the inserted first class is $z$. Each fixed point gives $[z^{-1}]\,z/(-z^2)=-1$ as in \eqref{wall:residue}.
+
+For source $\cO_X^{\oplus r}$ at large cut forget the flag. The space is $\bP^{r-1}\times\bP^{r-1}$ with $\int c_2(V_T)^{r-1}=1$. Each component may be assigned to any slot, independently, including the same slot. The sum of Theorem~\ref{wall:split} is
+\[
+         \left(\sum_{i=1}^r
+           \frac{\lambda_i^{r-1}}{\prod_{j\ne i}(\lambda_i-\lambda_j)}
+         \right)^2=1
+\]
+by the leading coefficient in Lagrange interpolation. This checks both the empty-slot and the equal-slot multiplicity.

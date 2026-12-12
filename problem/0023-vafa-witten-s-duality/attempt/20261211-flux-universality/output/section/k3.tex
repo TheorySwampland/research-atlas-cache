@@ -1,0 +1,106 @@
+\section{Point evaluation on a K3 surface}\label{sec:k3}
+
+\subsection{Combining the dimension residues}
+
+Use a sectioned elliptic K3 surface $S$ with section $\sigma$ and fiber $f$. For each of the $r$ choices $p\bmod r$ take a determinant $\sigma+(p+1)f$. Its square is $2p$. With ample polarization of coprime degree all charges are primitive. The compatible virtual dimensions run once through the even integers as the second Chern number and $p\bmod r$ vary. Choose a representative in each residue and a suitable polarization. At dimension $2n\ge0$ the moduli $M$ are smooth and nonempty by the primitive K3 moduli theorem, also used in \href{https://arxiv.org/abs/2006.10368v2}{Jiang--Kool, Section 3}. Let $U$ denote the centered restriction of the universal sheaf at a point and $I$ the derived restriction of the universal ideal on $S^{[n]}$ at a point.
+
+\begin{lemma}\label{k3:markman}
+For any polynomial $Z$ in the Chern classes of the point restriction one has
+\[
+ \int_M c(T_M)Z(U)=\int_{S^{[n]}} c(T)Z(I^{\oplus r}).
+\]
+\end{lemma}
+\begin{proof}
+For $n>1$ take an isometry of the complex Mukai spaces sending the pair consisting of the Mukai vector and the point vector to $((1,0,1-n),r\,\mathrm{pt})$. The two Gram matrices agree and have determinant $-r^2$. Use the Markman operator in \href{https://arxiv.org/abs/2201.03833}{Oberdieck, Theorem 2.4 and Corollary 2.8}. It preserves products, integrals and tangent Chern classes and carries the canonical universal vector to the corresponding vector under this isometry. Pair with the point and remove the degree-two component by the exponential of its negative divided by the rank. This cancels the exponential from the base in the canonical vector. The result on the Hilbert scheme is $r\,\ch(I)$. At $n=1$ the normalized isometry in equation (2.7) of the same source sends the point vector to the rank. Dividing by the square root of the Todd class of the moduli K3 gives the same statement. At $n=0$ both moduli are points. This proves the assertion by Newton identities.
+\end{proof}
+
+Products at any finite number of points are included, since all points give the same cohomological restriction. Set $p=u^2$ for the rest of this section and form
+\begin{equation}\label{k3:functional}
+ \mathbb E(Z)=g(u)^{-2}\sum_{n\ge0}p^n\int_{S^{[n]}} c(T)Z(I).
+\end{equation}
+The Hilbert-scheme Euler product gives $\mathbb E(1)=1$.
+
+\subsection{A scalar equation}
+
+\begin{lemma}\label{k3:scalar}
+The functional \eqref{k3:functional} is multiplicative. With $C(t)=c_t(I)$, put $Y(x)=x\mathbb E(C(1/x))$. Then $Y=x+O(p/x)$ is determined by
+\begin{equation}\label{k3:equation}
+ \left[Y(x)+p\frac{Y(x-1)Y(x+1)}{Y(x)}\right]_{x^{<0}}=0 .
+\end{equation}
+Shifted functions are Taylor-expanded at $x=0$, coefficientwise in $p$.
+\end{lemma}
+\begin{proof}
+Apply \eqref{hecke:push} at rank one. The self-intersection of the point modification has zero ordinary K-class upon restriction to the point. Thus the other point insertions are unchanged. The tangent correction in \eqref{hecke:substitution} has total Chern class $c(I^\vee L')c(I(L')^\vee)$, with $I$ now at the lower charge. Write $Y_C(x)=x C(1/x)$. Replacing a factor $c_{2+j}(I)$ by $(-\ell)^j$ and taking the quotient push gives
+\begin{equation}\label{k3:rec}
+ \mathbb E(c_{2+j}(I)Z)
+ =-p\,\mathbb E\left(Z\,[x^{-1-j}]
+             \frac{Y_C(x-1)Y_C(x+1)}{Y_C(x)}\right).
+\end{equation}
+In fact at $x=-\ell$ the tangent factor is
+$-Y_C(x-1)Y_C(x+1)$ and the quotient push is the constant term after multiplying by $1/C(1/x)$. These statements follow by expanding in Chern roots before the Taylor expansions. The minus sign is the rank-one dual sign.
+
+Since $c_1(I)=0$, the recursion determines every polynomial value inductively in $p$. Alternatively solve \eqref{k3:equation} at each $p$ order for all negative coefficients of $Y$, with constant $x$ coefficient zero. The coefficient at $p^n$ has no powers below $x^{1-2n}$ by induction on the reciprocal series. Thus substitution of these numbers for the Chern classes defines a continuous multiplicative solution of \eqref{k3:rec}. Uniqueness gives the lemma.
+\end{proof}
+
+For $2\le i\le r$ let $f_i(p)=\mathbb E(c_i(I^{\oplus r}))$. The combined K3 point functional for the first $r$ Chern classes is therefore
+\[
+               g^2\, Z(f_2(u^2),\ldots,f_r(u^2)).
+\]
+In particular $f_2(p)=r p+O(p^2)$ by $S^{[1]}=S$ and the unit integral of the ideal point class. For a single determinant one must apply its dimension projection after multiplication.
+
+\subsection{Uniformization}
+
+\begin{lemma}\label{k3:inverse}
+For $|p|<|w|<1$ put
+\[
+ x(w)=-w\partial_w\log\theta_p(w)
+     =\sum_{l\ge1}\frac{w^l-p^l/w^l}{1-p^l}.
+\]
+The inverse on the outer sheet, expanded at $p=0$ near a fixed small circle about $x=0$, is
+\begin{equation}\label{k3:ratio}
+           w(x)=Y(x)/Y(x+1),\qquad
+           w(x)\big|_{p=0}=x/(1+x).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Begin with the inverse of the displayed theta function itself. Each coefficient of $\log(w(x)(1+x)/x)$ is rational with possible finite poles only at $0,-1$, by recursive inversion of the initial rational map. Here one first writes $x(w)$ as $w/(1-w)$ plus a series whose positive $p$ coefficients are Laurent polynomials in $w$. The logarithm is $O(x^{-2})$ at infinity since the principal part at $w=1$ is fixed. It is odd under $x\mapsto-1-x$ because $x(1/w)=-1-x(w)$.
+
+We show its polar part at $0$ is even in $x$. For small real $u>0$, $p=u^2$, on $w=u e^{\ii\alpha}$ one has
+\[
+       x(w)=2\ii\sum_{l\ge1}u^l\sin(l\alpha)/(1-u^{2l}).
+\]
+It traverses a segment on the imaginary axis twice. There are precisely two simple critical points by the leading sine and the analytic expansion with derivatives. Their values are $\pm2c$ with $c=\ii u(1+O(u^2))$, since $x(p/w)=-x(w)$. The map from $u<|w|<u^{-1}$ is biholomorphic onto the sphere slit along this segment and its translate by $-1$. Indeed there is one simple pole at $1$, and both boundary curves have winding zero about any point off the slits. The argument principle gives one preimage. The oppositely traversed boundary arcs map to opposite banks by conformality, with a simple fold at the two endpoints of each slit. An interior preimage of any slit point would contradict uniqueness at nearby points.
+
+The other inverse branch near the first slit is $p/w(-x)$. The two branches have regular sum and nonvanishing regular product across the whole small disk. To see this directly, on the annulus $p/\epsilon<|w|<\epsilon$ for fixed small $\epsilon$ their total count over a sufficiently small disk is two by the boundary degrees. The symmetric functions are holomorphic across the branch points. Thus the negative powers of the Laurent expansion of $\log(w(x)/w(-x))$ vanish in each positive $p$-degree. One can choose the logarithm of the product divided by $p$ on the fixed circle at $p=0$ and extend across its interior for small positive $p$. This proves the asserted parity.
+
+Let $L(x)$ be the polar part at $0$. By partial fractions, reflection and vanishing at infinity,
+\[
+   w(x)=\frac{x}{1+x}\exp\big(L(x)-L(x+1)\big).
+\]
+Set $\widetilde Y(x)=x\exp L(x)$, an odd series. The sum of the two inverse branches equals
+\[
+ \frac{\widetilde Y(x)+p\,\widetilde Y(x-1)\widetilde Y(x+1)/\widetilde Y(x)}
+      {\widetilde Y(x+1)}.
+\]
+The denominator is a unit at $x=0$. Regularity proves \eqref{k3:equation} and uniqueness proves \eqref{k3:ratio}. This argument uses only the elementary theta expansion for the inverse, without assuming convergence of a moduli series.
+\end{proof}
+
+\subsection{Residue of the exceptional integral}
+
+Here use the exceptional coefficient $+k$ and $j=rm-k$, $m$ sufficiently large coefficientwise. In the notation of \eqref{operator:sequence}, the upper tangent is the lower tangent minus $V^\vee U+\End V$, and $\mu_2(C)=-\int C\,\ch_2(\widehat U)=\sum h_i$ where $h_i$ are the roots of $V^\vee$. The K3 case can also be checked on smooth moduli. Since $K_Y=C$, a trace-free map $\widehat E\to\widehat E(C)$ would restrict off the center to a trace-free endomorphism extending across the point on the stable base double dual. This vanishes by simplicity. Hence the upper spaces are smooth of expected dimension. The zero locus of \S\ref{sec:operator} is then regular over the smooth base Grassmannian.
+
+\begin{lemma}
+The combined marked series with insertion $\exp(t\mu_2(C))$, divided by $g^2$, is the coefficientwise stable value as $m$ increases of
+\begin{equation}\label{k3:grass}
+ \frac{u^{-j(j+r)}}{j!}
+ \underset{x_1,\ldots,x_j=0}{\operatorname{Res}}
+ \left(\prod_{a=1}^j e^{t x_a}w(x_a)^r\,dx_a\right)
+ \prod_{a\ne b}\frac{x_a-x_b}{1+x_a-x_b}.
+\end{equation}
+Further marks of the form \eqref{operator:mark} can be included by the substitution from the exceptional slant there.
+\end{lemma}
+\begin{proof}
+In \eqref{operator:res} the projective numerator at $x=x_a$ is $x^r c_{1/x}(U)$. The relative tangent contributes the denominator $(1+x)^r c_{1/(1+x)}(U)$ and the ordered endomorphism factors. Apply Lemmas~\ref{k3:markman} and~\ref{k3:scalar} to their quotient and then \eqref{k3:ratio}. This gives $w(x)^r$, proving the displayed formula.
+
+For each fixed $j$ take the sum over lower dimensions and shift by $-j(j+r)$. Negative upper dimensions vanish by the filtration of \eqref{operator:push}. For any finite set of upper coefficients choose the lower determinant residues accordingly and $m$ sufficiently large for all the geometric identifications. The dimension difference guarantees the correct lower residue. Division by the unit $g^2$ uses only finitely many such coefficients in each degree. A rescaling $t\mapsto t/u$ is allowed at any fixed order of differentiation. The same reasoning applies to other fixed mark orders.
+\end{proof}

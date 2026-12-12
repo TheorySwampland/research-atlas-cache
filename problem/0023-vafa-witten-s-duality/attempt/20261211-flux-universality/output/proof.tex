@@ -1,0 +1,137 @@
+\documentclass[11pt,a4paper,oneside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,mathtools,amssymb,amsthm}
+\IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{
+    \newtheorem{theorem}{Theorem}[section]
+    \newtheorem{lemma}[theorem]{Lemma}
+    \theoremstyle{definition}
+    \newtheorem{definition}[theorem]{Definition}
+    \theoremstyle{remark}
+    \newtheorem{remark}[theorem]{Remark}
+}
+\usepackage[a4paper,left=27mm,right=27mm,top=24mm,bottom=24mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
+\usepackage{microtype,graphicx,xcolor,booktabs,tabularx,enumitem,fancyhdr}
+\definecolor{ink}{HTML}{17324D}
+\definecolor{deep}{HTML}{00695C}
+\definecolor{quiet}{HTML}{486077}
+\usepackage[unicode,linktoc=all,colorlinks,linkcolor=ink,citecolor=deep,urlcolor=deep]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Prime-rank Vafa-Witten duality on projective surfaces},pdfauthor={Lacia},pdfsubject={Proposed proof of the corrected Atlas problem 23}}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection\quad #1}{}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}\nouppercase{\leftmark}}
+\fancyhead[R]{\footnotesize\sffamily\color{quiet}PRIME RANK}
+\fancyfoot[L]{\footnotesize\sffamily\color{quiet}ATLAS 23\quad/\quad REVIEW DRAFT}
+\fancyfoot[R]{\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlist{topsep=.5em,parsep=0pt,itemsep=.35em}
+\numberwithin{equation}{section}
+\allowdisplaybreaks[2]
+\widowpenalty=7000
+\clubpenalty=7000
+\newcommand{\VW}{\mathsf{VW}}
+\newcommand{\SW}{\mathrm{SW}}
+\newcommand{\vt}{\mathrm{vir}}
+\newcommand{\cO}{\mathcal{O}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\cU}{\mathcal{U}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\bbH}{\mathbb{H}}
+\newcommand{\bZ}{\mathbb{Z}}
+\newcommand{\bQ}{\mathbb{Q}}
+\newcommand{\bC}{\mathbb{C}}
+\newcommand{\bP}{\mathbb{P}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\ch}{\operatorname{ch}}
+\newcommand{\vd}{\operatorname{vd}}
+\newcommand{\rk}{\operatorname{rk}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\Ext}{\operatorname{Ext}}
+\newcommand{\End}{\operatorname{End}}
+\newcommand{\Pic}{\operatorname{Pic}}
+\newcommand{\RH}{R\mathcal{H}om}
+\newcommand{\RHp}{R\mathcal{H}om_{\pi}}
+\newcommand{\ct}{\operatorname{CT}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\sect}[1]{\clearpage\input{section/#1.tex}}
+\begin{document}
+
+\thispagestyle{empty}
+\pdfbookmark[0]{Prime-rank Vafa-Witten duality}{opening}
+\noindent{\sffamily\color{deep}\bfseries THEORETICAL PHYSICS RESEARCH ATLAS\quad / \quad 23}\hfill
+{\sffamily\small\color{quiet}REVIEW DRAFT}
+\par\vspace{10mm}
+\noindent{\fontsize{27}{33}\selectfont\sffamily\bfseries\color{ink}
+Vafa--Witten duality in prime rank\\on projective surfaces\par}
+\vspace{5mm}
+\noindent{\large Lacia}\quad{\sffamily\color{quiet}atlas-23\qquad 11 December 2026}\par
+\vspace{5mm}
+\noindent\textcolor{ink}{\rule{\linewidth}{0.7pt}}
+\vspace{3mm}
+
+\noindent\textbf{Abstract.}
+We give a proposed proof of the corrected prime-rank Vafa--Witten transformation for smooth complex projective surfaces with vanishing integral first homology and positive geometric genus. The argument computes the series in each flux sector, for every polarization and every algebraic lift allowed in the question. The horizontal calculation reconstructs the surface coefficients from marked exceptional divisors. A comparison of one-dimensional sheaf theories supplies the same reconstruction for Brauer classes on surfaces with no suitable variation of Hodge structure. The vertical calculation uses the periods of a polynomial curve and fixes the individual subset weights from the exceptional sums. A finite modular induction then gives the prescribed Fourier transform, absolute convergence at the cusp and single-valued meromorphic continuation.
+
+\begin{equation*}
+ \VW^{\mathrm{SU}(r)}_{X,c}(-1/\tau)
+  =(-1)^{(r-1)\chi(\cO_X)}
+     \left(\frac{r\tau}{\ii}\right)^{-e(X)/2}
+      \VW^{\mathrm{PSU}(r)}_{X,c}(\tau).
+\end{equation*}
+
+\noindent{\small\textbf{Scope of review.}
+The proposition used here is the \href{https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/23-vafa-witten-s-duality.md}{15 November 2026 revision}, including the common vacuum power in every sector. The new arguments are presented for independent mathematical review. This manuscript carries no claim of external certification or machine verification.}
+
+\vspace{4mm}
+\noindent\textbf{Convention.}
+Throughout the paper, $\tau\in\bbH$, $q=\exp(2\pi\ii\tau)$ and $u=\exp(\pi\ii\tau/r)$. All fractional powers initially have these lifts to the upper half-plane. Complex codimension is used for the grading of even cohomology. At a singular moduli space all Chern classes of the tangent theory are virtual.
+
+\vfill
+\noindent\textcolor{deep}{\rule{17mm}{1pt}}
+\par\medskip
+\noindent\begin{minipage}{.94\linewidth}
+\small
+\textbf{Guide to the main assertions.}
+Theorem~\ref{formula:main} gives the transformation.
+Theorem~\ref{formula:sector} specifies each summand of its Fourier transform.
+Theorem~\ref{wall:split} is the comparison for a source that splits only in the topological realization.
+Theorems~\ref{reconstruction:theorem} and~\ref{vertical:theorem} give the two geometric calculations.
+\end{minipage}
+\vspace{8mm}
+
+\clearpage
+\markboth{Reading guide}{}
+\tableofcontents
+\bigskip
+\noindent\textbf{Dependency of the proof.}
+The two geometric evaluations can be read separately. The marked K3 calculation determines the horizontal amplitudes as convergent germs. The other-cusp calculation for the vertical series gives precisely those germs, before the projection to the dimension class. The last section compares the projections and handles the phase at the prime two.
+\par\medskip
+\IfFileExists{../tmp/pdfs/dependency.pdf}{\noindent\includegraphics[width=\linewidth]{../tmp/pdfs/dependency.pdf}}{}
+\sect{formula}
+\sect{surface}
+\sect{hecke}
+\sect{operator}
+\sect{k3}
+\sect{haar}
+\sect{ordinary}
+\sect{transport}
+\sect{wall}
+\sect{brauer}
+\sect{test}
+\sect{reconstruction}
+\sect{vertical}
+\sect{continuation}
+\sect{duality}
+\input{section/reference.tex}
+\end{document}

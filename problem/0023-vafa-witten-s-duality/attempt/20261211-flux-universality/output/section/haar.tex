@@ -1,0 +1,488 @@
+\section{Evaluation of the marked K3 amplitude}\label{sec:haar}
+
+The unmarked blowup factors give only $r$ sums of amplitudes. The exceptional insertions separate the $2^{r-1}$ summands. We compute the marked integral by changing the Grassmannian residue of Section~\ref{sec:k3} into an integral over a compact symplectic group. The ratios of the resulting amplitudes will be evaluated on the torus of Section~\ref{sec:formula}.
+
+Let $p=u^{2}$, $q=u^{2r}$, $\mathrm{i}=\sqrt{-1}$ and $\zeta=\exp(2\pi\mathrm{i}/r)$. Write $A=\{1,\ldots,r-1\}$ and $\|J\|=\sum_{i\in J}i$ for $J\subseteq A$. Denote the exceptional divisor by $e$. We use two conventions for its coefficient and the marks. Let $M_{k}(\lambda)$ denote the normalized K3 series of \eqref{k3:grass}, with exceptional coefficient $+k$ and insertion
+\begin{equation}\label{haar:mark}
+ \exp\left(\sum_{\ell\in A}\lambda_{\ell}
+ \frac{(-1)^{\ell+1}\ell!}{u^{\ell}}\mu_{\ell+1}(e)\right),
+ \qquad
+ \mu_{\ell+1}(e)=-\int_{\widehat{S}} e\,\operatorname{ch}_{\ell+1}(\widehat{U}).
+\end{equation}
+In particular $M_{k}(0)=D_{k}$ by Section~\ref{sec:operator}. For exceptional coefficient $-k$, the unscaled marks are $p_{\ell}(e)=\ell!\int_{\widehat{S}}e\,\operatorname{ch}_{\ell+1}(\widehat{U})$. Put $\delta_{k}=k_{0}(r-k_{0})$, where $0\leq k_{0}<r$ and $k_{0}\equiv k\bmod r$. With the minimum degree removed, the series for $\exp(\sum_{\ell\in A}t_{\ell}p_{\ell}(e))$ is
+\begin{equation}\label{haar:convert}
+ N_{k}^{*}(t)=u^{-\delta_{k}}M_{-k}\bigl{(}((-u)^{\ell}t_{\ell})_{\ell\in A}\bigr{)}.
+\end{equation}
+
+\begin{theorem}\label{haar:theorem}
+For each prime $r$ the marked series has the form
+\begin{equation}\label{haar:calibration}
+ N_{k}^{*}(t)=u^{-\delta_{k}}
+ \exp\left(\frac{1}{2}t^{\mathsf{T}}Q_{*}t\right)
+ \sum_{J\subseteq A}P_{J}^{*}(Y_{J}^{*})^{k}\exp(L_{J}^{*}\cdot t),
+ \qquad Y_{J}^{*}=\zeta^{\|J\|}.
+\end{equation}
+For odd $r$ one has $P_{J}^{*}=\mathcal{P}_{J}(u)/r$ in the notation of Section~\ref{sec:formula}. For $r=2$ one has
+\[
+ P_{\varnothing}^{*}=\frac{D_{+}}{2},\qquad
+ P_{\{1\}}^{*}=\frac{D_{-}}{2},\qquad D_{\pm}=D_{0}\pm D_{1}.
+\]
+All amplitudes are units in $\mathbb{C}[[u]]$. The symmetric matrix $Q_{*}$ vanishes at $u=0$, and the linear exponents form an affine cube
+\[
+ L_{J}^{*}=L_{\varnothing}^{*}+\sum_{i\in J}l_{i}^{*}
+\]
+whose edge vectors $l_{i}^{*}$ are linearly independent over $\mathbb{C}((u))$. There is no additional term linear in $k$ in the marked exponent.
+\end{theorem}
+
+\subsection{A coordinate at the cut}
+
+Write $\theta(w)=\theta_{p}(w)=(w;p)_{\infty}(p/w;p)_{\infty}$ and $x(w)=-w\partial_{w}\log\theta(w)$. Recall from Section~\ref{sec:k3} that for small real $u>0$ the inverse $w(x)$ maps the sphere cut along the segment with endpoints $\pm 2c$ and its translate by $-1$ to $u<|w|<u^{-1}$, with $c=\mathrm{i}u(1+O(u^{2}))$. We use
+\[
+ s(z)=z+z^{-1},\qquad X(z)=c\,s(z),\qquad
+ W(z)=w(X(z)),\qquad V(z)=W(1/z),
+\]
+where $W$ is first taken for $|z|>1$ near the unit circle. From the theta product,
+\begin{equation}\label{haar:period}
+ \theta(pw)=-w^{-1}\theta(w),\qquad
+ x(pw)=x(w)+1,\qquad x(p/w)=-x(w).
+\end{equation}
+
+The function $W(z)/(\mathrm{i}u)$ extends analytically in $(z,u)$ to any fixed closed annulus about $|z|=1$ for sufficiently small $|u|$, and equals $z$ at $u=0$. Indeed $x(\mathrm{i}u Z)/(\mathrm{i}u)$ has initial term $Z+Z^{-1}$. Its two simple critical points near $Z=\pm1$ vary analytically, and their critical values are opposite by \eqref{haar:period}. After subtracting the matching critical value on each side of $x(\mathrm{i}u Z)=X(z)$, both sides divided by $\mathrm{i}u$ have a double zero times a unit. Taking analytic square roots and choosing the branch that gives $Z=z$ at $u=0$ gives the inverse across each critical point. Elsewhere the implicit function theorem applies directly. These local choices agree by uniqueness. In particular
+\begin{equation}\label{haar:reflection}
+ W(-z)=p/V(z),\qquad V(-z)=p/W(z).
+\end{equation}
+For real positive $u$, $W$ maps the unit circle to $|w|=u$ with degree one, by the description of the cut and the leading term $\mathrm{i}u z$.
+
+For $i\in A$, put $\xi_{i}=\exp(\pi\mathrm{i}i/r)$ and $\omega_{i}=\zeta^{-i}$. There are unique analytic germs $z_{i}$ with
+\begin{equation}\label{haar:node}
+ z_{i}(0)=\xi_{i},\qquad V(z_{i})=\omega_{i}W(z_{i}),\qquad
+ w_{i}=W(z_{i}),\quad w_{i}'=V(z_{i}),\quad x_{i}=X(z_{i}).
+\end{equation}
+Indeed $W/V$ starts at $z^{2}$ and the prescribed roots are simple. For real positive $u$ the ratio has modulus one on the circle and its argument has angular derivative $2+O(u)$. Hence $|z_{i}|=1$. The points satisfy $x(w_{i})=x(w_{i}')$ and $w_{i}=\mathrm{i}u\xi_{i}(1+O(u))$. Also $z_{r-i}=-1/z_{i}$ by \eqref{haar:reflection}, so $w_{r-i}=p/w_{i}$. This identifies the branches used in Section~\ref{sec:formula}.
+
+Define the symmetric function $v$ by
+\begin{equation}\label{haar:v}
+ \exp(v(z))=
+ \frac{W(z)^{r}-V(z)^{r}}
+ {(\mathrm{i}u)^{r}(z-z^{-1})\prod_{i\in A}(s(z)-s(z_{i}))},
+ \qquad v|_{u=0}=0.
+\end{equation}
+The quotient starts with one by factoring $z^{r}-z^{-r}$. The zeros at $\pm1,z_{i},z_{i}^{-1}$ cancel all its apparent poles, since the limiting zeros are simple. Both $v$ and
+\[
+ h(z)=\log\left(\frac{W(z)}{\mathrm{i}u z}\right)
+\]
+have Laurent polynomial coefficients at every order in $u$. In the recursion for $W/(\mathrm{i}u)$ the only possible denominator at each new order is $1-z^{-2}$, and regularity at $\pm1$ removes it. Division in \eqref{haar:v} works the same way at the limiting zeros of the denominator. The logarithms preserve the assertion because their arguments start with one.
+
+\subsection{The symplectic integral}
+
+Let $j=rm-k$ in \eqref{k3:grass}. The calculation up to the Gaussian formula works for any finite list of marks. We take the first $r-1$ to obtain a square matrix of edge vectors. Define
+\[
+ f(z)=\sum_{\ell\in A}\lambda_{\ell}(X(z)/u)^{\ell},\qquad
+ K(z,y)=\log\bigl{(}1-(X(z)-X(y))^{2}\bigr{)}.
+\]
+The marked exponent becomes $\sum_{a=1}^{j}f(y_{a})+j\Lambda(\lambda)$ after setting the residue variables equal to $X(y_{a})$. Here $\Lambda$ is linear in $\lambda$ and independent of $j$ and of the residue variables. In fact the slant of the normalized character with $-e$ is
+\[
+ \frac{j}{r}\operatorname{ch}(U|_{x})-\operatorname{ch}(V_{\mathrm{taut}}),
+\]
+where $V_{\mathrm{taut}}$ is the Grassmannian subbundle and $x$ here is the center of the blowup. The first summand gives $j\Lambda$ by multiplicativity on K3. Its coefficient of $\lambda_{\ell}$ is regular at $u=0$ since the degree $\ell$ point class has zero integral in dimension below $\ell$. The second summand gives the indicated powers of the roots of $V_{\mathrm{taut}}^{\vee}$ by \eqref{haar:mark}.
+
+For a holomorphic test function $\varphi$ near zero, the one-variable residue is
+\[
+ \operatorname{Res}_{x=0}\varphi(x)w(x)^{r}\,dx
+ =\frac{c}{2}\operatorname{CT}_{z}
+ \left(\varphi(X(z))(z-z^{-1})(W(z)^{r}-V(z)^{r})\right).
+\]
+On the left the residue is taken coefficientwise on a fixed small circle. For small real positive $u$ deform it to the ellipse $X(|z|=R)$ for fixed $R>1$. The differential is $c(z-z^{-1})\,dz/z$. Averaging the constant term with its image under $z\mapsto 1/z$ proves the identity. The denominators $1+x_{a}-x_{b}$ in \eqref{k3:grass} are regular throughout this deformation if the initial circle has radius less than $1/2$. Thus the change of variables applies to all $j$ contours.
+
+Let $G\in\mathrm{USp}(2j)$ have eigenvalues $y_{a}^{\pm1}$, and put $s_{a}=s(y_{a})$. For class functions the Weyl formula for Haar probability has measure
+\[
+ \frac{1}{2^{j}j!}
+ \prod_{a=1}^{j}\bigl{(}-(y_{a}-y_{a}^{-1})^{2}\bigr{)}
+ \prod_{a<b}(s_{a}-s_{b})^{2}
+ \prod_{a=1}^{j}\frac{dy_{a}}{2\pi\mathrm{i}y_{a}}.
+\]
+The ordered differences in the residue contribute $(-c^{2})^{j(j-1)/2}\prod_{a<b}(s_{a}-s_{b})^{2}$. The paired denominators contribute $\exp(-\sum_{a<b}K(y_{a},y_{b}))$, and $K(y_{a},y_{a})=0$.
+For each $i$ the remaining factors of \eqref{haar:v} give
+\[
+ \prod_{a=1}^{j}(s_{a}-s(z_{i}))=(-1/z_{i})^{j}\det(1-z_{i}G).
+\]
+Consequently the expression whose stable value is $M_{k}(\lambda)$ equals
+\begin{equation}\label{haar:weyl}
+\begin{aligned}
+ &\exp(j\Lambda)
+ \left(\frac{c}{\mathrm{i}u}\right)^{j^{2}}
+ \left(\mathrm{i}^{r-1}\prod_{i\in A}(-1/z_{i})\right)^{j}\\
+ &\quad{}\times\int_{\mathrm{USp}(2j)}
+ \prod_{i\in A}\det(1-z_{i}G)
+ \exp\left(\sum_{a=1}^{j}(v+f)(y_{a})
+ -\frac{1}{2}\sum_{a,b=1}^{j}K(y_{a},y_{b})\right)dG .
+\end{aligned}
+\end{equation}
+In particular the scalar from the residue and the Weyl signs is
+\[
+ u^{-j(j+r)}(-1)^{j}c^{j}(\mathrm{i}u)^{rj}(-c^{2})^{j(j-1)/2}
+ =\left(\frac{c}{\mathrm{i}u}\right)^{j^{2}}\mathrm{i}^{(r-1)j}.
+\]
+This accounts for every power of $u$ in the prefactor, including the sign needed in rank two.
+
+\subsection{Stabilization of the trace integral}
+
+Write $T_{0}=j$ and $T_{n}=\operatorname{Tr}(G^{n})$ for $n>0$. A symmetric Laurent series $a(z)=a(1/z)$ satisfies
+\[
+ \sum_{b=1}^{j}a(y_{b})=\sum_{n\geq 0}a_{n}T_{n},
+ \qquad a_{n}=[z^{n}]a(z).
+\]
+Likewise $K_{nm}=[z^{n}y^{m}]K(z,y)$ pairs with $T_{n}T_{m}$ for $n,m\geq 0$. In matrix expressions from now on the indices are strictly positive. We use $v,f$ also for the columns of their positive Laurent coefficients. For a sign vector $\varepsilon\in\{\pm1\}^{A}$ set
+\begin{equation}\label{haar:mean}
+\begin{aligned}
+ Z_{i}&=z_{i}^{\varepsilon_{i}},&
+ m_{\varepsilon,n}&=-\mathbf{1}_{2\mid n}-\sum_{i\in A}Z_{i}^{n},\\
+ B_{nm}&=n\delta_{nm},&
+ \kappa_{\varepsilon}&=\prod_{1\leq i\leq l<r}(1-Z_{i}Z_{l})^{-1}.
+\end{aligned}
+\end{equation}
+Every denominator is nonzero at $u=0$ since the $\xi_{i}$ are distinct and lie in the open upper semicircle.
+
+\begin{lemma}\label{haar:moment}
+Give $T_{n}$ weight $n$ for $n>0$. For every polynomial $P$ of weighted degree at most $d$ and every $j>d$,
+\begin{equation}\label{haar:ratio}
+\begin{aligned}
+ &\int_{\mathrm{USp}(2j)}\prod_{i\in A}\det(1-z_{i}G)\,P(T)\,dG\\
+ &\qquad=\sum_{\varepsilon}\kappa_{\varepsilon}
+ \left(\prod_{i\in A}z_{i}^{j(1-\varepsilon_{i})}\right)
+ \mathbb{E}_{m_{\varepsilon},B}[P(T)] .
+\end{aligned}
+\end{equation}
+The expectation denotes Gaussian polynomial moments with mean $m_{\varepsilon}$ and covariance $B$, extended algebraically to complex means.
+\end{lemma}
+
+\begin{proof}
+Use \href{https://arxiv.org/pdf/math-ph/0502043}{Bump and Gamburd, Theorem 4} with numerator parameters $-z_{i}$ and $d$ reciprocal factors $\det(1-b_{a}G)^{-1}$, initially for $|b_{a}|<1$. Put $\sigma_{n}=\sum_{a}b_{a}^{n}/n$. The product of the reciprocal factors on the integral side is $\exp(\sum_{n>0}\sigma_{n}T_{n})$. On the sum side the power of $-z_{i}$ has even exponent $j(1-\varepsilon_{i})$. After taking out the prefactor in \eqref{haar:ratio}, the remaining factor is
+\[
+ \frac{\prod_{i,a}(1-Z_{i}b_{a})}{\prod_{a<b}(1-b_{a}b_{b})}
+ =\exp\left(\sum_{n>0}m_{\varepsilon,n}\sigma_{n}
+             +\frac{1}{2}\sum_{n>0}n\sigma_{n}^{2}\right).
+\]
+Indeed the off-diagonal sum in the denominator contributes $\frac{1}{2}\sum_{n>0}n\sigma_{n}^{2}-\sum_{n>0}\sigma_{2n}$ to the logarithm. The first $d$ power sums in $d$ variables are algebraically independent. Comparing the coefficients of all their monomials through weight $d$ gives the claim.
+\end{proof}
+
+At fixed degrees in $u$ and the marks, the exponential in \eqref{haar:weyl} has bounded weighted trace degree independently of $j$. Indeed $v=O(u)$ and $K=O(u^{2})$ have finite Laurent support at each order, and the degree in the marks bounds the number of factors of $f$. Terms involving $T_{0}$ are polynomial in $j$. We may therefore apply Lemma~\ref{haar:moment} for all sufficiently large $j$ at each coefficient.
+
+To extract the phase let $I(\varepsilon)=\{i\in A:\varepsilon_{i}=-1\}$. Since $\prod_{i\in A}\xi_{i}=\mathrm{i}^{r-1}$, the constant in $u$ of the scalar powers in \eqref{haar:weyl} and \eqref{haar:ratio} together is
+\begin{equation}\label{haar:phase}
+ (-1)^{(r-1)j}\zeta^{j\|I(\varepsilon)\|}
+ =(-1)^{(r-1)j}\zeta^{-k\|I(\varepsilon)\|},
+ \qquad j=rm-k.
+\end{equation}
+For odd $r$ label the term by $J=I(\varepsilon)$. For $r=2$ the first factor is $(-1)^{k}$, and the second contributes a further $(-1)^{k}$ precisely for the negative sign. Thus in rank two label the negative sign by $J=\varnothing$ and the positive sign by $J=\{1\}$. In both cases \eqref{haar:phase} is $\zeta^{-k\|J\|}$.
+
+After this phase has been extracted, every coefficient on the progression $j=rm-k$ is a polynomial in $j$. For example, powers with exponents $j$ or $j^{2}$ of a series with constant one have this property by the binomial expansion. The factor $\exp(j\Lambda)$ has the same property because $\Lambda$ is linear in the marks. Section~\ref{sec:k3} gives coefficientwise stabilization of the whole expression. Rescaling a mark by a fixed power of $u$ merely shifts the coefficient at a fixed marking degree. The polynomial for the sum is constant on an infinite tail, so its value at $j=0$ gives that constant. This argument retains \eqref{haar:phase} and sets $T_{0}=0$. It also removes $j\Lambda$ and all other terms divisible by $j$. It uses no stabilization of individual sign summands.
+
+Set
+\[
+\begin{aligned}
+ S&=(1+BK)^{-1},\qquad H=KS,\qquad l=S^{\mathsf{T}}v,\\
+ C_{0}&=\det(1+BK)^{-1/2}
+          \exp\left(\frac{1}{2}v^{\mathsf{T}}SBv\right).
+\end{aligned}
+\]
+The matrix $H$ is symmetric, as is $SB$. Completing the square in the surviving Gaussian moments gives
+\begin{equation}\label{haar:gaussian}
+\begin{aligned}
+ M_{k}(\lambda)
+ &=\exp\left(\frac{1}{2}f^{\mathsf{T}}SBf\right)
+   \sum_{\varepsilon}\zeta^{-k\|J\|}P_{\varepsilon}
+   \exp\left(f^{\mathsf{T}}S(m_{\varepsilon}+Bv)\right),\\
+ P_{\varepsilon}
+ &=\kappa_{\varepsilon}C_{0}
+   \exp\left(m_{\varepsilon}^{\mathsf{T}}l
+   -\frac{1}{2}m_{\varepsilon}^{\mathsf{T}}Hm_{\varepsilon}\right).
+\end{aligned}
+\end{equation}
+To verify this, first truncate to a finite number of traces. The Gaussian precision matrix changes from $B^{-1}$ to $B^{-1}+K$, whose inverse is $SB$. At zero mark the new linear coefficient in the Gaussian integral is $B^{-1}m_{\varepsilon}+v$. Subtracting the original normalization $\frac{1}{2}m_{\varepsilon}^{\mathsf{T}}B^{-1}m_{\varepsilon}$ in the exponent gives the second line of \eqref{haar:gaussian}. The terms containing $m_{\varepsilon}^{\mathsf{T}}B^{-1}m_{\varepsilon}$ cancel before the truncation is removed. The remaining expressions stabilize at each order since $K_{nm}=O(u^{n+m})$ by its defining logarithm and $f,v$ have finite support at each order. The determinant uses the square root with constant one. In particular $P_{\varepsilon}(0)=\kappa_{\varepsilon}(0)\neq 0$.
+
+\begin{lemma}\label{haar:edge}
+The exponents in \eqref{haar:gaussian}, after \eqref{haar:convert}, have the linear and quadratic parts asserted in Theorem~\ref{haar:theorem}.
+\end{lemma}
+
+\begin{proof}
+For each $i\in A$ write
+\[
+ \alpha_{i,n}=z_{i}^{n}-z_{i}^{-n},\qquad d_{i}=S\alpha_{i}.
+\]
+Changing the $i$th sign from positive to negative adds $\alpha_{i}$ to the mean independently of the remaining signs. Thus the corresponding increment of the linear exponent is $f^{\mathsf{T}}d_{i}$. In rank two the edge from $\varnothing$ to $\{1\}$ has the opposite orientation. At $u=0$ one has $S=1$, and the coefficient of $\lambda_{\ell}$ in $f$ is the positive Laurent part of $\mathrm{i}^{\ell}(z+z^{-1})^{\ell}$. Its highest harmonic is $\mathrm{i}^{\ell}z^{\ell}$, with all other positive harmonics of smaller order. The edge matrix at $u=0$ is consequently an invertible triangular row transformation of
+\[
+ \left(2\mathrm{i}\sin(\pi n i/r)\right)_{1\leq n,i<r},
+\]
+up to the rank-two orientation. The real sine matrix has orthogonal rows of squared norm $r/2$, by summing the corresponding roots of unity. This proves independence in the scaled variables at the origin. The diagonal change in \eqref{haar:convert} is invertible over $\mathbb{C}((u))$, and gives every entry $(Q_{*})_{\ell n}$ a factor $u^{\ell+n}$. All $k$-dependence in \eqref{haar:gaussian} is in the retained phase.
+\end{proof}
+
+In rank two the two unmarked equations are $D_{0}=P_{-}+P_{+}$ and $D_{1}=P_{-}-P_{+}$, with subscripts here denoting the actual signs. Hence the amplitudes in the order $\varnothing,\{1\}$ are $D_{+}/2,D_{-}/2$. At $u=0$ the first means in this order are $\mathrm{i},-\mathrm{i}$. The first scaled mark has harmonic $\mathrm{i}z$, so the slopes for $\mu_{2}(e)/u$ are $-1,+1$. Reversing both $k$ and the first mark in \eqref{haar:convert} preserves the characters and gives slopes $+1,-1$ for $p_{1}(e)/u$. In particular the first derivative of $N_{1}^{*}$ at zero marking has constant term $+1$.
+
+\subsection{Ratio of two amplitudes}
+
+Assume henceforth that $r$ is odd. Write $P_{J}$ for $P_{\varepsilon}$ with negative set $J$. Define the central mean and a rational function by
+\[
+ m_{*,n}=-\mathbf{1}_{2\mid n}
+ -\frac{1}{2}\sum_{i\in A}(z_{i}^{n}+z_{i}^{-n}),\qquad
+ R_{i}(z)=\frac{1-z_{i}/z}{1-z_{i}^{-1}/z}.
+\]
+For $i\notin J$ write $B_{i}(J)=P_{J\cup\{i\}}/P_{J}$ and $J^{\circ}=A\setminus(J\cup\{i\})$. There are two ratios to evaluate. For $i,l\notin J$ distinct, \eqref{haar:gaussian} gives
+\begin{equation}\label{haar:mixed-algebra}
+ \frac{B_{i}(J\cup\{l\})}{B_{i}(J)}
+ =\frac{R_{i}(z_{l})}{R_{i}(z_{l}^{-1})}
+ \exp(-\alpha_{l}^{\mathsf{T}}H\alpha_{i}).
+\end{equation}
+Only the pair $(i,l)$ in $\kappa_{\varepsilon}$ survives this mixed ratio, and the second difference of the quadratic exponent gives the displayed bilinear term. The other ratio is
+\begin{equation}\label{haar:opposite-algebra}
+ B_{i}(J)B_{i}(J^{\circ})
+ =z_{i}^{2r}\exp\left(2d_{i}^{\mathsf{T}}(v-Km_{*})\right).
+\end{equation}
+Indeed each change of sign contributes the diagonal factor $-z_{i}^{2}$ in $\kappa_{\varepsilon}$ and the factor $(1-z_{i}Z_{l})/(1-z_{i}^{-1}Z_{l})$ for every $l\ne i$. Pairing the latter with the factor for $Z_{l}^{-1}$ gives $z_{i}^{2}$. The midpoints of the two changes of mean sum to $2m_{*}$, which gives the exponent in \eqref{haar:opposite-algebra} since $H\alpha_{i}=Kd_{i}$.
+
+\subsection{An exterior logarithm}
+
+Fix $i$ and abbreviate $d=d_{i}$. We will evaluate the two ratios using a single function on the complement of the first cut. In the contour arguments $\oint$ includes the factor $1/(2\pi\mathrm{i})$. If $Z(x)$ is the inverse of $X(z)$ with $Z(x)\sim x/c$ at infinity, put
+\[
+ F_{a}(x)=-\sum_{n>0}\frac{a_{n}}{n}Z(x)^{-n},\qquad F=F_{d}.
+\]
+For the sequences used below this defines a holomorphic function near infinity vanishing there. For $n>0$ one has
+\begin{equation}\label{haar:shift}
+ (Ka)_{n}=[z^{n}]\bigl{(}F_{a}(X(z)+1)+F_{a}(X(z)-1)\bigr{)}.
+\end{equation}
+Indeed for $D$ near $1$ or $-1$ the factorization
+\[
+ D-X(y)=c Z(D)(1-y/Z(D))(1-y^{-1}/Z(D))
+\]
+gives $[y^{m}]\log(D-X(y))=-Z(D)^{-m}/m$ for $m>0$. Apply this to the two linear factors in the definition of $K$.
+
+To justify the contour operations, fix $1<\rho<R$ and use the preceding local coordinates on a fixed annulus containing $(4R)^{-1}\leq |z|\leq 4R$. Cauchy's estimate gives
+\[
+ |K_{nm}|\leq C|u|^{2}(4R)^{-n-m}\qquad(n,m>0).
+\]
+On sequences with norm $\sup_{n>0}|a_{n}|\rho^{-n}$ the operator $BK$ therefore has norm $O(|u|^{2})$. For sufficiently small $|u|$, $\alpha_{i}$ and $m_{*}$ belong to this space and the inverse $S$ is given by a convergent Neumann series. In particular $d-\alpha_{i}=-BKd$ decays exponentially. The same Cauchy estimates apply to the Laurent coefficients of $v$ and $h$. These estimates justify the analytic pairings used in the amplitude ratios and identify their Taylor series with the coefficientwise operations above. We prove the identities for small real positive $u$ and then take germs.
+
+\begin{lemma}\label{haar:exterior}
+On $u<|w|<u^{-1}$ let
+\[
+ g_{i}(w)=\log\left(
+ \frac{\theta(w_{i}/w)}{\theta(w_{i}'/w)}
+ \frac{\theta(w_{i}')}{\theta(w_{i})}\right),\qquad g_{i}(1)=0.
+\]
+Then
+\begin{equation}\label{haar:decomposition}
+ g_{i}(w)=F(x(w))-F(x(w)+1).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+The product logarithms are single-valued since both $|w_{i}/w|$ and $|w_{i}'/w|$ lie between $p$ and $1$. On the cut sphere $g_{i}(w(x))$ is holomorphic and vanishes at infinity. By the Cauchy formula around the two cuts it has a unique decomposition
+\[
+ g_{i}(w(x))=A_{0}(x)-A_{1}(x+1),
+\]
+where each $A_{a}$ is holomorphic off the first cut in its own argument and vanishes at infinity. One obtains the functions first outside two small enclosing contours, then moves those contours arbitrarily close to the cuts. On $|z|=R$ the exterior inverse for $X(z)$ is $W(z)$, and the exterior inverse for $X(z)-1$ is $V(z)/p$ by \eqref{haar:period}. Both values lie in the middle annulus, as is also seen from their leading moduli $uR$ and $1/(uR)$.
+
+To compare the two Cauchy integrals write
+\begin{equation}\label{haar:removable}
+ \frac{\theta(w_{i}/W(z))}{\theta(w_{i}'/W(z))}
+ =R_{i}(z)\eta(z).
+\end{equation}
+Here $\eta=1+O(u)$ is holomorphic and nonvanishing on the fixed annulus. Indeed the limiting quotient is $(1-\xi_{i}/z)/(1-\xi_{i}^{-1}/z)$, and its simple zero and pole move to exactly $z_{i}$ and $z_{i}^{-1}$ by \eqref{haar:node}. The other factors of the theta products are units there. Since $R_{i}(1/z)=z_{i}^{2}/R_{i}(z)$, the quasiperiod in \eqref{haar:period} gives
+\[
+ g_{i}(W(z))+g_{i}(V(z)/p)
+ =\text{constant}+\log\eta(z)+\log\eta(1/z)
+\]
+on the contour, up to a constant logarithm period. The right side is invariant under inversion and extends as a holomorphic function of $X$ across the ellipse $X(|z|=R)$. Indeed the annulus $R^{-1}\leq|z|\leq R$ covers the filled ellipse, and at $z=\pm1$ the invariant Taylor series has only even powers of a local square-root parameter. On the left the Cauchy decomposition gives $A_{0}(X)-A_{1}(X)$ plus $A_{0}(X-1)-A_{1}(X+1)$, the latter already regular throughout the ellipse. Therefore $A_{0}-A_{1}$ extends to the sphere and vanishes at infinity. Thus $A_{0}=A_{1}$.
+
+Expand $A_{0}(X(z))=-\sum_{n>0}a_{n}z^{-n}/n$ for $|z|>1$. The coefficients satisfy $\sup_{n}|a_{n}|\rho^{-n}<\infty$ by a Cauchy estimate on a circle of radius strictly between $1$ and $\rho$. For the difference
+\[
+ U(z)=g_{i}(W(z))-g_{i}(V(z)/p)
+\]
+the same factorization \eqref{haar:removable} gives, modulo a constant period,
+\[
+ U(z)=2\log R_{i}(z)-\log(\omega_{i}z_{i}^{2})
+           +\log\eta(z)-\log\eta(1/z).
+\]
+On $|z|=R$ the Laurent expansion of $\log R_{i}(z)$ at infinity is $-\sum_{n>0}\alpha_{i,n}z^{-n}/n$. The sum of the coefficients at $z^{n}$ and $z^{-n}$ in $U$ is thus $-2\alpha_{i,n}/n$. On the other hand the Cauchy decomposition gives
+\[
+ U(z)=2F_{a}(X(z))-F_{a}(X(z)+1)-F_{a}(X(z)-1).
+\]
+By \eqref{haar:shift} and inversion symmetry of the shifted terms, the same sum of coefficients is $-2a_{n}/n-2(Ka)_{n}$. Hence $(1+BK)a=\alpha_{i}$. Uniqueness in the weighted sequence space gives $a=d$ and proves \eqref{haar:decomposition}.
+\end{proof}
+
+Since $d=\alpha_{i}-BKd$, the exterior expansion reads
+\begin{equation}\label{haar:boundary}
+ F(X(z))=\log R_{i}(z)+\sum_{n>0}(Kd)_{n}z^{-n}\qquad(|z|>1).
+\end{equation}
+The correction extends across the unit circle. For $l\neq i$ continue \eqref{haar:decomposition} from the exterior to $z_{l}$ and $z_{l}^{-1}$ using $w=W(z)$. Neither is a zero or pole of $R_{i}$. The shifted terms $F(x_{l}+1)$ cancel and the difference of the corrections in \eqref{haar:boundary} is $-\alpha_{l}^{\mathsf{T}}Kd$. Exponentiating removes the choice of logarithm lifts. By \eqref{haar:mixed-algebra} this proves
+\begin{equation}\label{haar:mixed}
+\begin{aligned}
+ \frac{B_{i}(J\cup\{l\})}{B_{i}(J)}
+ &=\exp(g_{i}(w_{l})-g_{i}(w_{l}'))\\
+ &=\frac{\theta(w_{i}/w_{l})\theta(w_{i}'/w_{l}')}
+         {\theta(w_{i}/w_{l}')\theta(w_{i}'/w_{l})}
+ =(X_{il}^{*})^{-1}.
+\end{aligned}
+\end{equation}
+
+\subsection{The symmetric contribution}
+
+For a Laurent series $a$ let $a_{+}(z)=\sum_{n>0}a_{n}z^{n}$, also viewed as a column. Define
+\[
+ \sigma(z)=\frac{h(z)-h(1/z)}{2},\qquad
+ b(z)=z\exp(\sigma(z)),\qquad b(z)^{2}=W(z)/V(z).
+\]
+Put
+\[
+ \Delta_{-}(z)=(1-z^{-2})\prod_{l\in A}(1-z_{l}/z)(1-z_{l}^{-1}/z),
+ \qquad
+ \mathcal{R}(z)=\frac{b(z)^{r}-b(z)^{-r}}{z^{r}\Delta_{-}(z)}.
+\]
+Since $z^{r}\Delta_{-}(z)=(z-z^{-1})\prod_{l\in A}(s(z)-s(z_{l}))$, the factorization of \eqref{haar:v} becomes
+\begin{equation}\label{haar:split}
+ v(z)=\frac{r}{2}\bigl{(}h(z)+h(1/z)\bigr{)}+\log\mathcal{R}(z).
+\end{equation}
+In particular $\mathcal{R}$ is a symmetric analytic unit starting at one.
+
+For any function $a$ holomorphic in an annular neighborhood of $|z|=R$, use its Laurent coefficients there. Then
+\[
+ d^{\mathsf{T}}a_{+}=\oint_{|z|=R}a(z)\,dF(X(z)).
+\]
+Here $dF$ denotes the ordinary differential, since $dF(X(z))=\sum_{n>0}d_{n}z^{-n}\,dz/z$. Applying this identity to the first part of \eqref{haar:split} and integrating by parts gives
+\begin{equation}\label{haar:symmetric}
+\begin{aligned}
+ \sum_{n>0}d_{n}(h_{n}+h_{-n})
+ &=-\oint_{|z|=R}F(X(z))\,d\log(W(z)V(z))\\
+ &=-\oint_{|w|=1}g_{i}(w)\frac{dw}{w}
+ =\log\left(\frac{\theta(w_{i})}{\theta(w_{i}')}\right).
+\end{aligned}
+\end{equation}
+Indeed $w=W(z)$ gives a positively oriented contour of winding one for $F(x(w))$, while $w=V(z)/p$ gives winding minus one for $F(x(w)+1)$. Both contours deform to the unit circle within $u<|w|<u^{-1}$, where the two functions are holomorphic, including at $w=1$ by decay at infinity. This yields the second line by \eqref{haar:decomposition}. On the unit circle the product logarithms of $\theta(w_{i}/w)$ and $\theta(w_{i}'/w)$ have zero constant term. The remaining logarithm is taken with value zero at $u=0$.
+
+\subsection{Cancellation of the phase}
+
+\begin{lemma}\label{haar:cancellation}
+The remaining term in \eqref{haar:split} satisfies
+\begin{equation}\label{haar:antisymmetric}
+ d^{\mathsf{T}}\bigl{(}(\log\mathcal{R})_{+}-Km_{*}\bigr{)}
+ =r\sigma(z_{i}).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+On $|z|=R$ put
+\[
+ \mathcal{H}(z)=\log(1-b(z)^{-2r}),\qquad
+ \mu=m_{*}+rB\sigma_{+},\qquad G_{0}(x)=F_{\mu}(x).
+\]
+Use the power series logarithm, since $|b^{-2r}|<1$ near this contour for small $u$. For real positive $u$ the sequence $m_{*}$ is bounded and $B\sigma_{+}$ decays exponentially. Thus $G_{0}$ is holomorphic on the complement of the first cut. The identities
+\[
+ \mathcal{H}=\log\mathcal{R}+\log\Delta_{-}-r\sigma,\qquad
+ \log\Delta_{-}(z)=\sum_{n>0}\frac{2m_{*,n}}{n}z^{-n}
+\]
+follow by factorization, with the logarithm of $\Delta_{-}$ taken from infinity. Since $\sigma(1/z)=-\sigma(z)$, one has $\sigma(z_{i})=\alpha_{i}^{\mathsf{T}}\sigma_{+}$. Substituting $\alpha_{i}=(1+BK)d$ shows that the left side of \eqref{haar:antisymmetric} minus its right side is
+\[
+ \mathcal{D}=d^{\mathsf{T}}(\mathcal{H}_{+}-K\mu).
+\]
+The choice of $\mu$ gives
+\[
+\begin{aligned}
+ 2G_{0}(X(z))&=-\log\Delta_{-}(z)-2r\sigma_{+}(1/z),\\
+ \mathcal{H}(z)+2G_{0}(X(z))
+ &=\log\mathcal{R}(z)-r\bigl{(}\sigma_{+}(z)+\sigma_{+}(1/z)\bigr{)}.
+\end{aligned}
+\]
+The latter expression is invariant under inversion and holomorphic on the annulus. It descends to a holomorphic function throughout the filled ellipse in $X$, including the endpoints of the cut.
+
+Integrate around $x=X(z)$ with $|z|=R$, using the exterior coordinate $z$ in $\mathcal{H}$ and $U$. By \eqref{haar:shift},
+\begin{equation}\label{haar:transfer}
+\begin{aligned}
+ \mathcal{D}
+ &=\oint \bigl{(}\mathcal{H}-G_{0}(x+1)-G_{0}(x-1)\bigr{)}\,dF(x)\\
+ &=\oint\left(\mathcal{H}\,dF(x)+G_{0}(x)\,d(F(x+1)+F(x-1))\right)\\
+ &=\frac{1}{2}\oint\mathcal{H}\,d(2F(x)-F(x+1)-F(x-1))
+ =\frac{1}{2}\oint\mathcal{H}\,dU .
+\end{aligned}
+\end{equation}
+For the second line, $G_{0}(x+1)\,dF(x)$ has cuts only near $0$ and $-1$, with zero residue at infinity. The integral around the first cut equals minus the integral around the second. Translating the latter by $1$ gives $-\oint G_{0}(x)\,dF(x-1)$. The other sign interchanges the shifts. For the third line use the regularity of $\mathcal{H}+2G_{0}$ against the two shifted differentials and then \eqref{haar:decomposition}.
+
+It remains to compute the sum of $dU$ over a double cover. Set $y=V(z)/W(z)=b(z)^{-2}$. This equals $z^{-2}+O(u)$ near $|z|=R$, with the same estimate for the derivative of the correction. By a small deformation of the contour we can take $|y|=\delta=R^{-2}$. Indeed the radial derivative of $\log|y|$ with respect to $\log|z|$ is $-2+O(u)$ there, so this level curve is a smooth radial graph. The map to the $y$ circle has degree $-2$ and no ramification. Its two preimages are $z,-z$ by \eqref{haar:reflection}. The deformation stays away from the marked points, and $\mathcal{H}=\log(1-y^{r})$ on the new contour.
+
+We claim that the sum of the two pullbacks of $dU$ by the inverse branches on the $y$ circle is
+\begin{equation}\label{haar:trace}
+ d\log\left(
+ \frac{\varphi_{i}(y w_{i})\,\varphi_{i}(w_{i}'/y)}
+      {\varphi_{i}(y w_{i}')\,\varphi_{i}(w_{i}/y)}\right),
+ \qquad \varphi_{i}(t)=\theta(t)(x_{i}-x(t)).
+\end{equation}
+To see this, use \eqref{haar:period} to write $\exp(U(z))$ as a constant independent of $z$ times
+\[
+ \frac{\theta(w_{i}/W)\theta(w_{i}'/V)}
+      {\theta(w_{i}'/W)\theta(w_{i}/V)}.
+\]
+At the other preimage replace $(W,V)$ by $(p/V,p/W)$. For fixed $y$, the function $x(t)-x(yt)$ is meromorphic on $\mathbb{C}^{\times}/p^{\mathbb{Z}}$ with exactly two simple poles, at $1,1/y$. It vanishes at $W$ and $p/V$ by $yW=V$ and \eqref{haar:period}. These are distinct modulo $p^{\mathbb{Z}}$ for small $u$ since their leading terms are $\mathrm{i}uz$ and $-\mathrm{i}uz$. They account for all zeros. Comparison of divisors gives
+\begin{equation}\label{haar:divisor}
+ \theta(t/W)\theta(tV/p)
+ =C_{y}\,t\,\theta(t)\theta(yt)\bigl{(}x(t)-x(yt)\bigr{)} .
+\end{equation}
+Indeed under $t\mapsto pt$ both sides acquire the factor $p/(yt^{2})$, so their quotient is a holomorphic unit on the compact torus. Interchanging $W,V$ gives the corresponding identity with $1/y$. In the product of the two preimage expressions use \eqref{haar:divisor} at $t=w_{i},w_{i}'$ and its version with $1/y$. The constants $C_{y},C_{1/y}$ and the factors $t\theta(t)$ cancel. Since $x(w_{i})=x(w_{i}')=x_{i}$, taking the logarithmic derivative gives \eqref{haar:trace}. This step uses the differential, so the logarithm periods of $U$ do not enter the trace.
+
+All four factors in \eqref{haar:trace} are nonzero on the circle for small $u$. In fact $x(\mathrm{i}u Z)/(\mathrm{i}u)=Z+Z^{-1}+O(u)$ uniformly on the compact annuli in question. The two limiting solutions for $x(\mathrm{i}u Z)=x_{i}$ are $\xi_{i},\xi_{i}^{-1}$, both of modulus one, whereas the scaled arguments in \eqref{haar:trace} have limiting moduli $\delta$ and $\delta^{-1}$. The theta factors tend to one.
+
+By the orientation of the cover, the last integral of \eqref{haar:transfer} is $-1/2$ times the integral of \eqref{haar:trace} against $\log(1-y^{r})$ on the positively oriented circle. The integrals with arguments $yw_{i}$ and $yw_{i}'$ agree by rotation through $\omega_{i}$, since $w_{i}'=\omega_{i}w_{i}$ and $\omega_{i}^{r}=1$. The inverse rotation gives equality for the arguments $w_{i}'/y$ and $w_{i}/y$. The logarithm is invariant under these rotations by its power series. The terms therefore cancel in pairs, proving $\mathcal{D}=0$.
+\end{proof}
+
+\subsection{Choice of branch and normalization}
+
+Combining \eqref{haar:split}, \eqref{haar:symmetric} and Lemma~\ref{haar:cancellation} in \eqref{haar:opposite-algebra} yields
+\begin{equation}\label{haar:opposite}
+\begin{aligned}
+ B_{i}(J)B_{i}(J^{\circ})
+ &=z_{i}^{2r}\exp(2r\sigma(z_{i}))
+   \left(\frac{\theta(w_{i})}{\theta(w_{i}')}\right)^{r}\\
+ &=\left(\frac{\theta(w_{i})}{\theta(w_{i}')}\right)^{r}
+ =(E_{i}^{*})^{-1}.
+\end{aligned}
+\end{equation}
+The cancellation in the second line uses $z_{i}^{2r}\exp(2r\sigma(z_{i}))=b(z_{i})^{2r}=\omega_{i}^{-r}=1$. This fixes the multiplicative phase before any square roots are taken.
+
+\begin{proof}[Proof of Theorem~\ref{haar:theorem}]
+The Gaussian form, the characters and the edge statement follow from \eqref{haar:gaussian}, \eqref{haar:convert} and Lemma~\ref{haar:edge}. The rank-two amplitudes were computed immediately after that lemma. For odd $r$, applying \eqref{haar:mixed} successively gives
+\[
+ B_{i}(J)=B_{i}(\varnothing)\prod_{l\in J}(X_{il}^{*})^{-1}.
+\]
+Taking $J=\varnothing$ in \eqref{haar:opposite} then gives
+\[
+ B_{i}(\varnothing)^{2}=(E_{i}^{*})^{-1}\prod_{l\ne i}X_{il}^{*}.
+\]
+We determine the branch directly from \eqref{haar:mean}. The weight $P_{\varnothing}(0)$ is positive because the factors $1-\xi_{i}\xi_{l}$ pair with their conjugates under $(i,l)\mapsto(r-l,r-i)$, with fixed factors equal to $2$. For a singleton,
+\[
+\begin{aligned}
+ B_{i}(\varnothing)\big{|}_{u=0}
+ &=-\xi_{i}^{2}\prod_{l\ne i}
+ \frac{1-\xi_{i}\xi_{l}}{1-\xi_{i}^{-1}\xi_{l}}\\
+ &=-\xi_{i}^{r}(-1)^{i-1}\prod_{l\ne i}\beta_{il}
+ =\prod_{l\ne i}\beta_{il}>0 .
+\end{aligned}
+\]
+Indeed each quotient contributes $\xi_{i}$ times $\sin((i+l)\pi/(2r))/\sin((l-i)\pi/(2r))$, and $\xi_{i}^{r}=(-1)^{i}$. The mixed ratios also have positive initial values by $X_{il}^{*}(0)=\beta_{il}^{2}$. Multiplying along the edges of $J$ now gives
+\[
+\begin{aligned}
+ \frac{P_{J}}{P_{\varnothing}}
+ &=\prod_{i\in J}B_{i}(\varnothing)
+   \prod_{\substack{i,l\in J\\i<l}}(X_{il}^{*})^{-1}\\
+ &=\left(\prod_{i\in J}(E_{i}^{*})^{-1}
+          \prod_{\substack{i\in J\\l\notin J}}X_{il}^{*}\right)^{1/2}
+ =R_{J}^{*},
+\end{aligned}
+\]
+where the square root is positive at zero. The pairs internal to $J$ cancel since $X_{il}^{*}=X_{li}^{*}$ by $\theta(1/w)=-w^{-1}\theta(w)$.
+
+Finally the unmarked evaluation in Section~\ref{sec:operator} and \eqref{haar:gaussian} give
+\[
+ \sum_{k=0}^{r-1}D_{k}
+ =rP_{\varnothing}
+ \sum_{\substack{J\subseteq A\\\|J\|\equiv 0\bmod r}}R_{J}^{*}.
+\]
+The last sum has positive constant term. Solving for $P_{\varnothing}$ and using the definition in Section~\ref{sec:formula} gives $P_{J}=\mathcal{P}_{J}(u)/r$. The change $k\mapsto-k$ in \eqref{haar:convert} turns $\zeta^{-k\|J\|}$ into $(Y_{J}^{*})^{k}$ without changing these amplitudes. This proves \eqref{haar:calibration}.
+\end{proof}

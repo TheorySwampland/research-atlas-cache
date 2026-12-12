@@ -1,0 +1,360 @@
+\section{Transport of unframed flags}\label{sec:transport}
+
+The wall calculation in Section~\ref{sec:wall} produces factors parametrizing pure sheaves of dimension one with flags and no framing map. We will move such a factor between two gerbes on the same surface, keeping its support, its numerical stability test and its universal classes in a specified topological realization. The comparison of virtual cycles will be in rational Borel--Moore homology. We construct the comparison using tensor operations on neighborhoods of supports and the algebraic obstruction theories at the two ends. A gerbe at an intermediate parameter can have infinite order.
+
+\subsection{The transport statement}
+
+Let $X$ be a smooth connected complex projective surface with $H_{1}(X,\mathbb{Z})=0$, let $K=K_{X}$, and fix an integral ample divisor $H$. In particular $H^{1}(X,\mathcal{O}_{X})=0$ and $H^{3}(X,\mathbb{Z})=0$. Fix a nonzero effective divisor class $D$ and put $d=HD$. Choose a smooth irreducible ample curve $B$ with $HB>d$. When several factors are considered, take $HB$ larger than their total support degree. We can take $B\in |aH|$ for $a$ sufficiently large.
+
+An analytic $\mathcal{O}_{X}^{*}$-gerbe $\alpha$ is equipped with a smooth trivialization $\tau$ and with a holomorphic trivialization $\tau_{B}$ on $B$ smoothly identified with $\tau|_{B}$. A trivialization means a twisted line of weight one. For a weight-one sheaf $T$, division by $\tau$ means tensoring by its inverse after passing to topological complexes. Write $[T]$ for the support cycle. For $T$ pure of dimension one with cycle class $D$, set
+\begin{equation}\label{transport:realization}
+\begin{aligned}
+\operatorname{ch}_{\tau}(T)&=\operatorname{ch}(T/\tau)=(0,D,s),
+&\chi_{\tau}(T)&=s-\tfrac{1}{2}KD,\\
+V_{T}&=H^{0}(B,T|_{B}/\tau_{B}),
+&\mu_{\tau}(T)&=\chi_{\tau}(T)/d .
+\end{aligned}
+\end{equation}
+Here $\chi_{\tau}$ is the integral topological index. The inequality $HB>d$ excludes $B$ as a component of $[T]$. Purity makes a local equation of $B$ a nonzerodivisor on $T$. Thus the restriction is underived, has length $m=BD$, and is exact on short exact sequences of such pure sheaves. In flat families, the fiberwise flatness criterion gives flat restriction and finite pushforward gives a bundle of rank $m$ commuting with base change.
+
+\begin{definition}\label{transport:stability}
+An unframed flag consists of $T$ and a complete flag $0=F_{0}\subset F_{1}\subset\cdots\subset F_{m}=V_{T}$. Choose strictly decreasing positive rational weights $\theta_{1},\ldots,\theta_{m}$. Set $\delta_{i}=\theta_{i}-\theta_{i+1}$ for $i<m$ and $\delta_{m}=\theta_{m}$. In the small weight chamber we require $\mu_{\tau}$-semistability of $T$ and, for every nonzero proper saturated $U\subset T$ of the same slope, the inequality
+\begin{equation}\label{transport:flag-test}
+\sum_{i=1}^{m}\delta_{i}
+\left(\dim(F_{i}\cap V_{U})-i\frac{d_{U}}{d}\right)<0,
+\qquad d_{U}=H[U].
+\end{equation}
+We use generic weights, so that equality is excluded. On a factor obtained by selecting positions in a flag, use the complete flag of the surviving positions with their inherited weights in the same order.
+\end{definition}
+
+Indeed one can add $\sum_{i}\delta_{i}\dim(F_{i}\cap V_{U})$ to the numerator of the slope, scaling the weights down simultaneously. Unequal unperturbed slopes differ by at least $1/d^{2}$ and the perturbations are uniformly bounded by a constant times the largest weight. Saturating a subsheaf at points increases its index by the length added. If this is positive, it dominates the entire flag weight, chosen less than one. Thus it suffices to test saturations and to use exact restriction only for pure quotients. For a same-slope test the coefficient of $\theta_{i}$ in \eqref{transport:flag-test} is $\dim(F_{i}\cap V_{U})-\dim(F_{i-1}\cap V_{U})-d_{U}/d$. The dimension increment is zero or one, whereas $0<d_{U}/d<1$. Thus the linear form is nonzero. Finitely many jump patterns, denominators and subsequences suffice, so rational generic choices exist simultaneously. For $B\in |aH|$ the last term of \eqref{transport:flag-test} vanishes, and shifting all weights on a factor by a common constant has no effect.
+
+\begin{theorem}\label{transport:main}
+Fix $D,\chi_{\tau},H,B$ and the small generic weights. Let $(\alpha_{i},\tau_{i},\tau_{B,i})$, $i=0,1$, be two choices of the above data with torsion gerbe classes. Let $M_{i}$ denote the scalar-rigidified moduli space of stable unframed flags. Normalize the universal sheaf and flag by trivializing the first flag line. The spaces are projective and there is a homeomorphism
+\[
+ h:M_{0}^{\mathrm{an}}\longrightarrow M_{1}^{\mathrm{an}}
+\]
+over the determinant support system $|D|$. It identifies the normalized universal classes in topological $K$-theory in the realizations \eqref{transport:realization}, the flag bundles, and the rational Chern characters of the virtual tangent complexes. For $v=D^{2}+1+m(m-1)/2$ it satisfies
+\begin{equation}\label{transport:ordinary}
+ h_{*}[M_{0}]^{\mathrm{vir}}=[M_{1}]^{\mathrm{vir}}
+ \quad\text{in } H^{\mathrm{BM}}_{2v}(M_{1}^{\mathrm{an}},\mathbb{Q}).
+\end{equation}
+Let $M_{i}^{\circ}$ be the open where no nonzero canonical section annihilates $T$. There the trace to $H^{2}(X,\mathcal{O}_{X})$ is surjective. The homeomorphism identifies these opens and satisfies
+\begin{equation}\label{transport:reduced}
+ h_{*}[M_{0}^{\circ}]^{\mathrm{red}}=[M_{1}^{\circ}]^{\mathrm{red}}
+ \quad\text{in } H^{\mathrm{BM}}_{2(v+p_{g}(X))}((M_{1}^{\circ})^{\mathrm{an}},\mathbb{Q}).
+\end{equation}
+The same comparison holds on any finite ordered product with independent choices of gerbes. One may keep additional stable framed factors fixed. On the open where no nonzero canonical section kills all targets, use one reduction by the sum of the traces. The increase in dimension is then $p_{g}(X)$ in total. All comparisons admit arbitrary topological descendent insertions in the transported convention, paired with compactly supported classes on the opens.
+\end{theorem}
+
+We give the proof in stages. The distinction between the determinant support and the annihilator of a sheaf will enter both the local trivialization and the choice of compact support.
+
+\subsection{The algebraic quotient at an endpoint}
+
+\begin{lemma}\label{transport:quotient}
+At a torsion endpoint the slope in \eqref{transport:realization} is realized by a modified Hilbert polynomial for all subcycles at once. The stable flag quotient is projective and carries the first-line normalized universal family and the determinant support map.
+\end{lemma}
+
+\begin{proof}
+Kummer comparison and GAGA give an algebraic representative at the endpoint. A locally free weight-one generator $G$ exists by the Azumaya realization of the torsion class, see \href{https://arxiv.org/abs/2308.02288v2}{de Jong, as in van Bree--Gholampour--Jiang--Kool, Theorem~2.15}. Write $g=\operatorname{rk}(G)$. Riemann--Roch on $X$ gives
+\begin{equation}\label{transport:generator}
+ g^{-1}\chi(G^{\vee}\otimes T(nH))
+ =dn+\chi_{\tau}(T)-g^{-1}c_{1}(G/\tau)D .
+\end{equation}
+Project $c_{1}(G/\tau)/g$ orthogonally to $\operatorname{NS}(X)_{\mathbb{Q}}$. The projection is rational by the Hodge index theorem. If it is $\gamma$, choose $N>0$ with $N\gamma$ integral, and tensor $G$ by the direct sum of a line of first Chern class $-N\gamma$ and $N-1$ trivial lines. With $g$ now denoting the new rank, the last term of \eqref{transport:generator} vanishes on every algebraic cycle. This argument also applies to the neutral gerbe with a nontrivial smooth choice of $\tau$.
+
+Use the semistable Quot chart $R^{\mathrm{ss}}$ with frame space $W=H^{0}(G^{\vee}\otimes T(nH))$ for a uniformly large $n$. The unflagged good quotient is projective by \href{https://arxiv.org/abs/math/0411538}{Yoshioka, Theorem~2.1}, in the equivalent Brauer--Severi description. The prescribed cycle class selects an open and closed part. The chosen splitting on $B$ is algebraic by GAGA. The bundle $V$ of flag spaces on $R^{\mathrm{ss}}$ has a relative complete flag variety. Use the convention that a central scalar acts with the same weight on $W$ and on $V$. On the flag variety take the rational linearization
+\begin{equation}\label{transport:linearization}
+ \bigotimes_{i=1}^{m}(\det F_{i})^{-\delta_{i}}
+ \ \otimes\
+ (\det W)^{(\sum_{i=1}^{m}i\delta_{i})/\dim W}.
+\end{equation}
+After clearing denominators it is central-trivial and relatively ample. The last determinant of the flag just contributes a line from the base. Over each affine open of the unflagged quotient its inverse image in $R^{\mathrm{ss}}$ is affine. Apply \href{https://arxiv.org/abs/1404.7267}{Gulbrandsen--Halle--Hulek, Proposition~2.6 and Theorem~3.3} with group $\mathrm{PGL}(W)$ over this affine scheme.
+
+For the relative numerical criterion it suffices to consider one-parameter subgroups having a limit in the chart. By the Rees construction this limit is the associated graded for the image filtration of the framed quotient. Each nonzero graded piece is a direct summand of a pure semistable limit, hence semistable of the same reduced polynomial. The limit frame identifies the section spaces of the pieces and excludes a nonzero frame block mapping to zero. Conversely any filtration with such graded pieces gives a limit by a basis adapted to its sections. We choose $n$ large for all these semistable polynomials, of which there are finitely many by the degree bound and fixed reduced polynomial. Generation and exactness on sections then hold. The frame dimension for $U$ is $(\dim W)d_{U}/d$. Restriction to $B$ is exact on the filtration and the flag limit is its associated graded. Giving the higher of two weights to $U$ yields on \eqref{transport:linearization}, per unit jump, the negative of the expression in \eqref{transport:flag-test}. A general filtration gives the sum of the two-step weights times the positive jumps. This proves the test. The relative quotients glue with a relatively ample descended power of the linearization, giving projectivity over the unflagged quotient.
+
+The stabilizer modulo scalars is finite by generic stability. The automorphisms preserving the flag form the invertible open in a vector space of endomorphisms and hence are connected. Thus only scalars remain. Twisting the sheaf and the flag by $F_{1}^{-1}$ before descent kills this scalar character, and the normalized first line has its canonical trivialization. Equivalently the moduli problem with a trivialization of the first line has no residual automorphisms.
+
+Finally a pure sheaf of dimension one has locally a length-one resolution by bundles of equal rank on the smooth surface. Such resolutions exist relatively for flat families, by lifting generators and using the fiberwise criterion for local freeness of the kernel. The determinant equations define the zeroth Fitting divisor and commute with base change. Tensoring with a line preserves these equations up to units, so they descend for twisted sheaves. Since $H^{1}(X,\mathcal{O}_{X})=0$, the resulting relative divisors of class $D$ give a morphism $\sigma:M\to |D|$.
+\end{proof}
+
+\subsection{Tensor operations on neighborhoods of supports}
+
+Write $\mathbf{e}(u)=\exp(2\pi\mathrm{i}u)$ and use additive \v{C}ech cochains on sufficiently fine covers. Since $H^{3}(X,\mathbb{Z})=0$, every analytic gerbe class lifts through the exponential sequence to $H^{2}(X,\mathcal{O}_{X})$. We may join the prescribed triples by a path on a complex disk $\Delta$ containing $[0,1]$, of the form
+\begin{equation}\label{transport:exponential}
+ \alpha_{t}=\mathbf{e}(\eta_{t}),\qquad
+ \partial b_{t}=\eta_{t},\qquad
+ \tau_{t}=\mathbf{e}(b_{t}),\qquad
+ b_{t}|_{B}=b_{B,t},\qquad \tau_{B,t}=\mathbf{e}(b_{B,t}).
+\end{equation}
+Here $\eta_{t}$ is a holomorphic two-cocycle, $b_{t}$ is a smooth one-cochain, and $b_{B,t}$ is holomorphic on $B$. All three additive data are affine linear in $t$. In fact, for given endpoints choose local frames using the smooth identification over $B$ and take smooth logarithms of the trivializing cochains. Their coboundaries are holomorphic since the exponentials are holomorphic. Their restrictions to $B$ are logarithms of the holomorphic trivializations there. Refining the covers and interpolating gives \eqref{transport:exponential}. Alternatively, for a chosen additive gerbe cocycle, primitives on $B$ exist since $H^{2}(B,\mathcal{O}_{B})=0$, and a smooth primitive on $X$ can be adjusted to agree with one on $B$ by fineness. Integral changes of the lift will be tracked below.
+
+\begin{lemma}\label{transport:charts}
+There is a finite open cover $\{W_{i}\}$ of $|D|$ on which the analytic family of stable flags for \eqref{transport:exponential} is a product with $\Delta$. In ordinary sheaf coordinates the transition maps are tensor by holomorphic families of smoothly trivial lines, with specified trivializations on $B$. The resulting family $\mathcal{M}$ is proper over $\Delta$ and has a normalized universal twisted sheaf.
+\end{lemma}
+
+\begin{proof}
+Choose finitely many $x_{i}\in X\setminus B$ such that no member of $|D|$ passes through all of them, by imposing successive independent evaluation conditions. Set
+\[
+ U_{i}=X\setminus\{x_{i}\},\qquad
+ W_{i}=\{C\in |D|\mid x_{i}\notin C\}.
+\]
+In this proof open subsets of $X$ carry the analytic topology. The connected surface $U_{i}$ is noncompact. Top-degree vanishing gives
+\[
+ H^{2}(U_{i},\mathcal{O}_{U_{i}}(-B))=0
+\]
+by \href{https://people.math.harvard.edu/~siu/siu_reprints/siu_n_dimensional_sheaf_cohomology_tams1969.pdf}{Siu, Main Theorem}, already the locally free case of Malgrange. Thus we can choose holomorphic one-cochains $b_{i,t}$ on $U_{i}$ such that
+\begin{equation}\label{transport:local-primitive}
+ \partial b_{i,t}=\eta_{t}|_{U_{i}},\qquad
+ b_{i,t}|_{B}=b_{B,t}.
+\end{equation}
+Indeed extend the cochain on $B$ on a Stein refinement, subtract its coboundary, and solve for the remaining cocycle in $\mathcal{O}_{U_{i}}(-B)$. Do this at both ends and interpolate. The difference $b_{i,t}-b_{t}|_{U_{i}}$ is an additive smooth cocycle. Its exponential defines a smoothly trivial line. The identification on $B$ in \eqref{transport:local-primitive} is part of the construction.
+
+For supports in $W_{i}$, tensor an ordinary sheaf on $U_{i}$ by $\mathbf{e}(b_{i,t})$ and extend by zero. The incidence divisor over $W_{i}$ is closed in $X\times W_{i}$ and misses $\{x_{i}\}\times W_{i}$. All the sheaves in a family, including their subquotients, vanish off that closed set after pullback to the parameter base. Extension by zero is therefore coherent and preserves flatness, including over infinitesimal bases. Restriction and inverse tensor give the inverse equivalence. The smooth difference line is trivial on a neighborhood of the entire support. By excision in topological $K$-theory with support, the realized class is the ordinary class, for the sheaf and for each subobject. In particular the same ordinary index is used throughout this chart. By \eqref{transport:local-primitive} the flag spaces and all intersection tests are preserved.
+
+These operations on analytic families give analytic morphisms in the ordinary and torsion endpoint charts, including their nonreduced structures. To spell this out, choose local frames of the high-twist section bundles in the Quot presentation. Cohomology and base change give holomorphic Grassmannian coordinates for the quotient and holomorphic flag coordinates. The defining relations of the algebraic chart hold over every Artinian neighborhood by GAGA on the projective surface over that base, using the ordinary module description via $G$ for twisted sheaves. Krull intersection gives the relations in the analytic local rings. Applying inverse tensor gives the inverse morphism. The argument works also with auxiliary holomorphic parameters in the tensor line.
+
+On overlaps the ordinary coordinates satisfy
+\begin{equation}\label{transport:transition}
+ T_{i}=L_{ij}(t)\otimes T_{j},\qquad
+ L_{ij}(t)=\mathbf{e}(b_{j,t}-b_{i,t})
+ \quad\text{on }U_{i}\cap U_{j}.
+\end{equation}
+The cochains on intersections are read on common refinements. The lines in \eqref{transport:transition} are rigidified on $B$, and addition of the cocycles supplies the compatible composition isomorphisms on triple overlaps. This glues the ordinary product charts to an analytic space $\mathcal{M}$ over $|D|\times\Delta$. It is Hausdorff, since points with the same image lie in a Hausdorff chart over a neighborhood of the image. The map is proper locally on its target by projectivity of the ordinary flag moduli, hence proper. Composition with projection to $\Delta$ remains proper. The universal twisted objects glue with their first-line trivializations, since isomorphisms preserving these data are unique.
+\end{proof}
+
+\begin{lemma}\label{transport:trivialization}
+Over the real interval there is a homeomorphism $M_{0}^{\mathrm{an}}\times[0,1]\simeq\mathcal{M}|_{[0,1]}$ over $|D|\times[0,1]$. Locally on the support system its endpoint map $h$ is obtained from a holomorphic family of tensor equivalences by inserting continuous parameters depending only on the support.
+\end{lemma}
+
+\begin{proof}
+Choose a continuous partition of unity $\rho_{j}$ on $|D|$ with $\operatorname{supp}(\rho_{j})\subset W_{j}$. Write
+\[
+ a_{ij}=(b_{j,1}-b_{i,1})-(b_{j,0}-b_{i,0}).
+\]
+For an object of support $C\in W_{i}$, put in ordinary coordinates
+\begin{equation}\label{transport:partition}
+ P_{i}(t,C)=\bigotimes_{j}\mathbf{e}\bigl(t\rho_{j}(C)a_{ij}\bigr),
+ \qquad T_{i}(t)=T_{i}(0)\otimes P_{i}(t,C).
+\end{equation}
+Omit a factor when its coefficient is zero. Locally at a given support, discard the finitely many indices whose closed partition supports miss it. Shrink the support neighborhood inside all the remaining $W_{j}$. There is then a fixed open subset of $X$ containing every support in the neighborhood on which all the lines are defined. Before inserting the values $t\rho_{j}(C)$, arbitrary independent coefficients $\lambda_{j}\in\mathbb{C}$ give a holomorphic family of isomorphisms, with inverses obtained using $-\lambda_{j}$. The maps preserve $C$, so the continuous substitutions give jointly continuous maps and inverses. Compatibility follows from
+\[
+ P_{i}(t,C)P_{k}(t,C)^{-1}
+ =\mathbf{e}(t a_{ik})=L_{ik}(t)L_{ik}(0)^{-1}.
+\]
+This proves the assertion. Tensoring preserves the annihilator ideal and the rigidified flag.
+\end{proof}
+
+\subsection{The realized universal sheaf and the index}
+
+Let $\mathcal{T}$ be the normalized universal sheaf on $X\times\mathcal{M}$. It is locally perfect by flatness and the surface resolutions. Apply derived extension of scalars to the sheaf of continuous complex-valued functions and divide by the continuous twisted line in \eqref{transport:exponential}. This gives an ordinary perfect complex of continuous modules. Lemma~\ref{transport:trivialization} pulls it back to a single topological $K$-class on the compact space $X\times M_{0}^{\mathrm{an}}\times[0,1]$.
+
+For clarity, a perfect complex of continuous modules on this compact space has a bounded presentation by finite-rank topological bundles. Use a finite partition of unity and local generators to surject a finite free module onto the top cohomology. The map lifts to the complex with the appropriate shift since sheaves of continuous modules are fine. Taking its cone lowers the top degree while retaining the lower Tor bound until the bottom degree is reached. At the last step a perfect complex of Tor amplitude in one degree is a shifted locally free module. The construction yields the alternating bundle class, independent of presentation since bounded acyclic bundle complexes split locally. Derived restriction to either endpoint gives the realization there by base change. The flag bundles themselves are transported by \eqref{transport:local-primitive} and \eqref{transport:partition}.
+
+We record the index formula used with these classes. For $p:X\times M\to M$ with $M$ projective, possibly singular, and an ordinary algebraic perfect complex $Q$, in rational cohomology one has
+\begin{equation}\label{transport:index}
+ \operatorname{ch}(Rp_{*}Q)
+ =p_{*}\bigl(\operatorname{ch}(Q)\operatorname{td}(X)\bigr).
+\end{equation}
+Indeed resolve $Q$ by a bounded bundle complex. For each bundle $E$ take $L=\mathcal{O}_{X}(nH)$ sufficiently positive that $E\otimes L^{j}$ for $1\leq j\leq 3$ have vanishing higher direct images and locally free direct image commuting with base change. Three sections of $L$ with no common zero give $(1-[L])^{3}=0$ by the Koszul complex. Thus $[E]$ is an integral combination of these positive twists. For them the index bundles of the fiberwise Dolbeault complexes are the actual direct images. Indeed analytic frames supplied by base change are continuous frames for the kernels in degree zero, and higher cohomology vanishes. The family is continuous over the underlying compact Hausdorff space. Local holomorphic presentations are smooth in the surface variables, with all fiber derivatives continuous in the parameter. To obtain identifications over a parameter neighborhood, embed the bundles into a trivial bundle using a partition of unity smooth along $X$. The associated orthogonal projections identify nearby image bundles with a fixed one since they are uniformly close on the compact fiber. Apply \href{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/as4.pdf}{Atiyah--Singer IV, Theorems~3.1 and 5.1} to these families and use additivity. This proves \eqref{transport:index} and it restricts to opens.
+
+In particular \eqref{transport:index} applies to the ordinary endomorphism complex of the twisted universal sheaf. Its character uses the realized universal class and its dual, since the two trivializing lines cancel. For mixed expressions in transported classes we can always use the topological index on $X$. If an actual mixed Hom complex is given at an endpoint, its expression in the chosen realizations must include the relative line twist whenever the trivializations differ. Products, contractions and slants against fixed classes on $X$ commute with the comparison.
+
+\subsection{The ordinary and reduced obstruction theories}
+
+At a torsion endpoint start with the derived stack of weight-one perfect complexes. Its tangent at $T$ is $R\operatorname{Hom}(T,T)[1]$. One may use the category of perfect modules over the Azumaya algebra of $G$. This is a smooth proper category by the local matrix description of the diagonal and properness of $X$. See \href{https://arxiv.org/abs/math/0503269}{To\"en--Vaqui\'e, Theorem~3.6 and Corollary~3.17} and the gerbe description in \href{https://arxiv.org/abs/1711.00846}{Reinecke, Theorem~3.2 and Remark~3.3}. Over pure one-dimensional sheaves the pushforward from $B$ defining $V_{T}$ has amplitude zero. Taking the flag and trivializing its first line are smooth relative operations. On the stable locus this kills the infinitesimal stabilizer, and $\operatorname{Ext}^{j}(T,T)=0$ for $j>2$. Thus the enhancement is quasi-smooth and gives a perfect obstruction theory on its truncation by \href{https://arxiv.org/abs/1102.1150}{Sch\"urg--To\"en--Vezzosi, Corollary~1.3}. Its obstruction sheaf and virtual tangent class are
+\begin{equation}\label{transport:ordinary-theory}
+\begin{aligned}
+ \operatorname{Ob}_{M}&=\mathcal{E}xt^{2}_{p}(\mathcal{T},\mathcal{T}),\\
+ [T^{\mathrm{vir}}_{M}]&=-[Rp_{*}R\mathcal{H}om(\mathcal{T},\mathcal{T})]
+      +[\mathcal{O}_{M}]+[T_{\mathrm{flag}}].
+\end{aligned}
+\end{equation}
+Here $T_{\mathrm{flag}}$ is the relative flag tangent, and the extra line is the first-line rigidification. The dimension is $v$ since $\chi(T,T)=-D^{2}$. Formula~\eqref{transport:index} proves the claimed comparison of virtual tangent characters.
+
+The trace on the obstruction sheaf is dual on fibers to
+\begin{equation}\label{transport:annihilator}
+ H^{0}(X,K_{X})\longrightarrow\operatorname{Hom}(T,T\otimes K_{X}),
+ \qquad \omega\longmapsto \omega\operatorname{id}_{T}.
+\end{equation}
+This gives the stated surjective open. Tensoring with a line on a neighborhood of the support preserves the evaluation trace. Indeed if $j$ is the neighborhood inclusion, the cone of $\mathcal{O}\to Rj_{*}\mathcal{O}$ is supported off the neighborhood. Derived Hom from the perfect endomorphism complex to this cone vanishes, since the complex is exact there. Thus the trace map to $\mathcal{O}$ is determined by restriction, where the two line factors cancel. This works in families as well.
+
+For the reduction use the derived determinant of the ordinary complex $G^{\vee}\otimes\mathcal{T}$, rigidified by dividing by its determinant line pulled back from a fixed point of $X$. The component of the rigidified derived Picard space has truncation a point and tangent $H^{2}(X,\mathcal{O}_{X})[-1]$. At each complex point the differential in obstruction degree is $g$ times the trace. Indeed the differential of determinant is trace by \href{https://arxiv.org/abs/1102.1150}{Sch\"urg--To\"en--Vezzosi, Proposition~3.2}. For the determinant on square-zero extensions see also \href{https://arxiv.org/abs/2104.12736v2}{Lieblich--Olsson, Proposition~8.6 and Remark~8.5}, which identify the induced map with the trace for perfect complexes, including the shifted coefficient modules. Tensor by $G^{\vee}$ multiplies the trace by $g$. On $M^{\circ}$ the derived fiber over the point is quasi-smooth, with unchanged truncation and virtual dimension $v+p_{g}(X)$.
+
+Write the ordinary virtual tangent complex as $[A\xrightarrow{d}E]$ in degrees $0,1$, with $q:E\to\operatorname{Ob}_{M}$ the quotient. A global two-term presentation exists by projectivity and the Tor amplitude. The map to the Picard tangent factors through the top cohomology in degree one. On $M^{\circ}$ take the algebraic kernel in $E$ of this actual differential. It is a vector bundle by fiberwise surjectivity and Nakayama's lemma, and the reduced presentation keeps $A$ and replaces $E$ by that kernel. Its underlying topological bundle is
+\begin{equation}\label{transport:kernel}
+ E^{\circ}=\ker\bigl(E\xrightarrow{q}\operatorname{Ob}_{M}
+ \xrightarrow{\operatorname{tr}}H^{2}(X,\mathcal{O}_{X})\otimes\mathcal{O}_{M}\bigr).
+\end{equation}
+For this equality on the reduced base it suffices to compare the maps on complex points up to the fixed factor $g$. We retain the actual algebraic kernel over nilpotents. The maps of obstruction theories are compatible with the identity on the truncation. Thus the same intrinsic cone stack maps to the reduced bundle stack and then by closed inclusion to the ordinary bundle stack. Pulling back along the two presentations, with identical translations by $A$, gives the same cone scheme upon inclusion in $E$. In particular its scheme multiplicities in the reduced Gysin calculation are the ordinary ones.
+
+\subsection{The lifting class on the first infinitesimal neighborhood}
+
+Let $[A_{i}\xrightarrow{d_{i}} E_{i}]$ be ordinary tangent presentations on $M_{i}$, with $q_{i}:E_{i}\to\operatorname{Ob}_{i}$ as above. Denote by $C_{i}\subset E_{i}$ the preimage of the intrinsic normal cone in the bundle presentation. It is invariant as a scheme under translations from $d_{i}(A_{i})$, has pure dimension $\operatorname{rk}(E_{i})+v$ and gives $[M_{i}]^{\mathrm{vir}}=0_{E_{i}}^{!}[C_{i}]$. We use \href{https://arxiv.org/abs/alg-geom/9601010}{Behrend--Fantechi, Theorems~3.11 and 4.5 and Proposition~5.3}. Analytification gives the corresponding analytic cone with its multiplicities, by flatness and the local associated graded description of the normal cone.
+
+Fix a support neighborhood as in Lemma~\ref{transport:trivialization} and keep the tensor parameters $\lambda_{j}$ independent on a complex vector space $\Lambda$. Between the two endpoint charts times $\Lambda$ we have an analytic isomorphism $\Psi$ over $\Lambda$ preserving supports. It includes the tensor trivializations at the two endpoints. After identifying the germs by $\Psi$, tensor induces an analytic isomorphism
+\[
+ \beta:\operatorname{Ob}_{0}\longrightarrow\operatorname{Ob}_{1}
+\]
+of the obstruction sheaves relative to $\Lambda$. Indeed the relative endomorphism complexes can be calculated on the fixed open containing the supports, where they are canonically identified.
+
+\begin{lemma}\label{transport:thickening}
+The isomorphism $\beta$ identifies the lifting classes over the first infinitesimal neighborhood of any local smooth embedding over $\Lambda$. In particular the two classes agree in $\operatorname{Ob}_{1}\otimes I/I^{2}$ after applying $\beta$, where $I$ is the embedding ideal.
+\end{lemma}
+
+\begin{proof}
+We compare the relative derived deformation functors at a complex point, over the same parameter germ in $\Lambda$. We need equality of obstruction elements, including the coefficients in the conormal module. A comparison of their vanishing loci would not suffice.
+
+Let $S$ be a local derived Artinian $\mathbb{C}$-algebra with residue field $\mathbb{C}$ and a test point of the parameter germ. Use the two endpoint Azumaya algebras to present the twisted complexes as modules on
+\[
+ X_{S}=X\times\operatorname{Spec}(S).
+\]
+The whole derived space $X_{S}$ is proper and locally almost of finite presentation over $\mathbb{C}$. By \href{https://arxiv.org/abs/1506.09042v3}{Porta, Theorems~7.1, 7.2 and Proposition~8.2}, the algebraic and analytic derived Artinian test rings correspond, analytification gives an equivalence on coherent complexes on $X_{S}$, and proper pushforward is compatible with analytification. This equivalence restricts to perfect complexes. Indeed finite Tor amplitude can be checked on the residue-field fibers at points, which agree under analytification. For the finite locally free Azumaya algebras the module structures transport as well. Tensor powers of the algebra preserve coherent complexes, and the equivalence carries the action maps and their coherences. The construction is natural in $S$ by compatibility of analytification with pullback of perfect complexes.
+
+The underlying topological space of the test base is a point. Each perfect deformation vanishes off the support of the special fiber by derived Nakayama. Restrict to the fixed analytic neighborhood of this support, tensor by the chosen line over the parameter germ, and glue to zero off the support. In the module descriptions this is the Morita bimodule obtained from the two generators and the line. The operation and its inverse give perfect complexes on the whole proper analytic $X_{S}^{\mathrm{an}}$, where the preceding equivalence algebraizes them. They commute with changes of test ring. The rigidification along $B$ preserves the flag and first-line trivialization, including their deformations. Thus we have an equivalence of relative derived deformation functors inducing $\Psi$ on classical test rings. Its map on relative endomorphism complexes is the tensor identification defining $\beta$. Throughout, the endomorphism complexes and lifting obstructions are those on the ambient surface. We use no properness of the punctured neighborhood.
+
+Consider a relative square-zero extension $S'\to S$ with ideal $J_{S}$. It is the homotopy pullback of the zero and classifying derivations from $S$ to $S\oplus J_{S}[1]$. The cotangent obstruction is the difference between the two induced lifts over this split extension. For the underlying perfect complex $T_{S}$ it is the class in
+\[
+ \operatorname{Ext}^{1}_{X_{S}}
+ \bigl(T_{S},T_{S}\otimes^{\mathbf{L}}_{S}J_{S}[1]\bigr)
+ =
+ \operatorname{Ext}^{2}_{X_{S}}
+ \bigl(T_{S},T_{S}\otimes^{\mathbf{L}}_{S}J_{S}\bigr)
+\]
+in the twisted category. This is the construction of \href{https://arxiv.org/abs/2104.12736v2}{Lieblich--Olsson, \S\S9.6--9.9 and Proposition~9.12}, which also identifies the class with the corresponding Yoneda two-extension. On the finite-band gerbe one takes the weight-one summand, an exact operation in characteristic zero. The functor equivalence acts on both lifts over the same split extension, and acts on the space of differences by the map on tangent complexes. Hence it carries the obstruction element to the obstruction element. For ordinary Artinian $S$ and $J_{S}$, the flag and trivialization lift smoothly and contribute no additional obstruction. The endomorphism pushforward is perfect of top degree two, so its degree-two cohomology with derived coefficients $J_{S}$ is exactly the pullback of $\operatorname{Ob}_{i}$ tensored with $J_{S}$.
+
+Finally let $R$ be the ambient analytic local ring with maximal ideal $\mathfrak{m}$. Apply the comparison to the square-zero extensions
+\[
+ R/(I^{2}+\mathfrak{m}^{n})\longrightarrow R/(I+\mathfrak{m}^{n}),
+ \qquad
+ J_{n}=I/\bigl(I^{2}+(I\cap\mathfrak{m}^{n})\bigr).
+\]
+The maps are over the parameter germ, and the obstruction elements are the images of those of the first neighborhood by functoriality. Artin--Rees makes this system of quotients of $I/I^{2}$ cofinal with the adic quotients. Equality after every such change of coefficients implies equality in the finite module $\operatorname{Ob}_{1}\otimes I/I^{2}$ by Krull intersection.
+\end{proof}
+
+\begin{remark}[The ambient obstruction group]
+The use of the whole surface over each Artin test in Lemma~\ref{transport:thickening} is important. For instance let $R=\mathbb{C}[[u,v]]$, $T=R/(u)$ and $R_n=R/(u^n)$ for $n\ge2$. Over $R$ the sheaf has a length-one free resolution, so $\operatorname{Ext}^{2}_R(T,T)=0$. Over $R_n$ the free resolution with alternating maps $u$ and $u^{n-1}$ is periodic. Both maps act by zero on $T$, giving $\operatorname{Ext}^{2}_{R_n}(T,T)=T$ at \emph{every} finite order. Algebraization of a line only on such a thickening would leave the actual surface obstruction comparison unproved.
+\end{remark}
+
+\begin{lemma}\label{transport:cone}
+In the analytic comparison over $\Lambda$, the inverse images of the two cones in $E_{0}\oplus E_{1}$ via addition in the identified obstruction quotient agree, including their multiplicities.
+\end{lemma}
+
+\begin{proof}
+Work on the common germ $M$ of the two products. Embed the $M_{0}$ germ in a smooth germ of dimension equal to its embedding dimension, and take the product with $\Lambda$. Write $P$ for this relative ambient space and $I$ for the ideal of $M$. Cancel contractible summands of both presentations at the point. Their degree-zero tangent bundles can now be identified with $T_{P/\Lambda}|_{M}$. Indeed in a chain representative of the cotangent theory the map of degree-zero bundles to $\Omega_{P/\Lambda}|_{M}$ is invertible at the point, by minimality of the embedding, cancellation of the differentials there and the isomorphism on $h^{0}$. Shrink the germ. The maps in degree minus one are surjections
+\[
+ E_{i}^{\vee}\longrightarrow I/I^{2},
+ \qquad \phi_{i}\in E_{i}\otimes I/I^{2},
+\]
+by the isomorphism on $h^{0}$ and surjectivity on $h^{-1}$. Here $E_{i}$ denotes the canceled presentation. The embedded cone is the ordinary normal cone $C_{M/P}$ under these maps. The image of $\phi_{i}$ in $\operatorname{Ob}_{i}\otimes I/I^{2}$ is the obstruction to extending the identity over the first neighborhood, with the same sign for both theories. Indeed the class of this extension is represented by the projection
+\[
+ [I/I^{2}\longrightarrow\Omega_{P/\Lambda}|_{M}]
+ \longrightarrow (I/I^{2})[1].
+\]
+
+Locally lift $\beta q_{0}$ through $q_{1}$ to $L:E_{0}\to E_{1}$. It is invertible near the point since both canceled differentials vanish there. Lemma~\ref{transport:thickening} implies
+\begin{equation}\label{transport:translation}
+ \phi_{1}-L\phi_{0}
+ \in\operatorname{im}\bigl(
+ T_{P/\Lambda}|_{M}\otimes I/I^{2}
+ \xrightarrow{d_{1}\otimes 1} E_{1}\otimes I/I^{2}\bigr).
+\end{equation}
+On the normal sheaf $\operatorname{Spec}_{M}\operatorname{Sym}(I/I^{2})$, the maps on the left differ by a translation from the tangent action. That translation may depend linearly on the normal vector. Invariance of the closed cone scheme under the action still gives $L(C_{0})\subset C_{1}$ scheme-theoretically. Apply the same argument to $L^{-1}$ for equality. The two projections from the sum with formulas $e_{1}+Le_{0}$ and $e_{0}+L^{-1}e_{1}$ thus give the same inverse image. Restoring a contractible summand multiplies the cone by a free bundle factor. Changing a local lift adds a map through the tangent action, since the source is locally free. Both operations preserve the comparison with all scheme multiplicities.
+\end{proof}
+
+\subsection{A comparison of Borel--Moore cycles}
+
+It remains to pass from holomorphic parameters to \eqref{transport:partition}. This step takes place on the cones, before inverse Thom isomorphism. Suppress analytification in the notation. On $M_{0}$ form the topological complex bundle
+\[
+ E_{\Sigma}=E_{0}\oplus h^{*}E_{1}.
+\]
+The identification $\beta$ of obstruction fibers at the substituted parameters is global. Indeed the tensor in \eqref{transport:partition} is compatible with the chart transitions and conjugation by an isomorphism of the tensor lines gives the same identification of endomorphisms. Although the obstruction sheaves need not be bundles, continuous linear lifts
+\[
+ L_{01}:E_{0}\longrightarrow h^{*}E_{1},\qquad
+ L_{10}:h^{*}E_{1}\longrightarrow E_{0}
+\]
+of the induced maps on cokernel fibers exist. Take local holomorphic lifts before substitution and average the continuous restrictions by a partition of unity. All lifts have the same quotient maps. By Lemma~\ref{transport:cone} and invariance under tangent translations, the closed set
+\begin{equation}\label{transport:sum-cone}
+\begin{aligned}
+ C_{\Sigma}
+ &=\{(e_{0},e_{1})\mid e_{1}+L_{01}e_{0}\in h^{*}C_{1}\}\\
+ &=\{(e_{0},e_{1})\mid e_{0}+L_{10}e_{1}\in C_{0}\}
+\end{aligned}
+\end{equation}
+has two descriptions. Each is a complex-linear shear followed by projection and exhibits $C_{\Sigma}$ as a vector bundle over the respective cone.
+
+\begin{lemma}\label{transport:bm}
+The two classes on $C_{\Sigma}$ obtained by oriented bundle pullback of the top cycles $[C_{i}]$ agree in Borel--Moore homology. The same holds on the trace-surjective open using the bundles \eqref{transport:kernel}.
+\end{lemma}
+
+\begin{proof}
+First work over a support neighborhood $W$ small enough for a fixed open of $X$ as in Lemma~\ref{transport:trivialization}. In the local endpoint coordinates consider
+\[
+ h_{s}(x)=\Psi_{s\rho(\sigma(x))}(x),\qquad 0\leq s\leq 1 .
+\]
+Here $\rho$ is the vector of the retained partition functions and $\Psi_{\lambda}$ is the holomorphic tensor isomorphism at parameter $\lambda$. The map $h_{0}$ uses the constant tensor in these charts, and $h_{1}=h$ over $W$. Each $h_{s}$ preserves the support, so it has an inverse continuous jointly in the parameter. Choose continuous linear lifts over the interval by the preceding local lifting and partition argument.
+
+The two presentations of \eqref{transport:sum-cone} over the interval have bases $(C_{0}|_{W})\times[0,1]$ and $(C_{1}|_{W})\times[0,1]$. In the first, the extra vector space at a cone point above $x$ is $(E_{1})_{h_{s}(x)}$. In the second, above $y$, it is $(E_{0})_{h_{s}^{-1}(y)}$. These are complex vector bundles on paracompact bases, so each is isomorphic to the pullback of its value at $s=0$. The identifications preserve complex orientations. With these choices the transition between the two presentations becomes a homotopy of homeomorphisms between fixed spaces. It is proper, because the joint inverse is continuous and the interval is compact. It follows that the induced maps on Borel--Moore homology agree at the two ends. At $s=0$ Lemma~\ref{transport:cone} gives equality with the analytic orientations and all multiplicities. Any change in continuous lifts leaves that calculation unchanged. Indeed the straight-line interpolation between lifts induces a proper isotopy of the shears on the cone, by tangent translation invariance. This also permits restriction of our globally averaged lifts at $s=1$.
+
+These local comparisons give global equality in the \emph{top} degree of $C_{\Sigma}$. To see this, invert the Thom isomorphism for one bundle presentation. A top Borel--Moore class of an analytic cone is detected on the disjoint smooth dense parts of its top-dimensional reduced components. The discarded intersections, singular parts and lower dimensional components have real dimension at least two less, so the assertion follows from the sequence for closed supports. Thus zero restrictions on a cover imply global vanishing in the required degree.
+
+On the trace-surjective open each lift carries the kernel bundle to the corresponding kernel bundle, since the quotient maps intertwine the trace pointwise. The same homotopy applies there. At $s=0$ the cones inside the two algebraic kernels have the ordinary multiplicities, and the kernel presentations induce the same complex orientations under the tensor comparison. More explicitly, in the canceled presentations the isomorphism $L$ of Lemma~\ref{transport:cone} preserves the kernels over the reduced base by equality on complex points. It identifies the reduced supports of the cones in these kernels analytically. The multiplicity of each component is the one already matched by $L$ in the ordinary presentation, by the closed inclusion of cones. Restoring canceled variables and taking the two sum presentations only add smooth bundle factors. This proves the assertion for the reduced calculation as well.
+\end{proof}
+
+Push the common class of Lemma~\ref{transport:bm} into $E_{\Sigma}$. The ambient shears are properly isotopic to the identity. For either description, inverse Thom isomorphism for $E_{\Sigma}$ after bundle pullback of the cone cycle is just inverse Thom for the corresponding $E_{i}$. This is the homological image of the algebraic zero-section Gysin operation, since the cycle map respects the flat vector bundle pullback that it inverts. We obtain \eqref{transport:ordinary} and, by the same argument for the kernels, \eqref{transport:reduced}. In particular we have used proper homotopy on the total spaces of cone presentations, without an assumption of differentiability of the support-dependent parameters.
+
+\subsection{One trace reduction on a product}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{transport:main}]
+Index the factors by $a$ and write $D_{\mathrm{tot}}=\sum_{a}D_{a}$. At either endpoint put
+\[
+ P=\prod_{a}M_{a},\qquad
+ \sigma_{\mathrm{tot}}:P\longrightarrow\prod_{a}|D_{a}|
+ \longrightarrow |D_{\mathrm{tot}}|,
+\]
+where the last map adds divisors. The ordinary obstruction sheaf is $\bigoplus_{a}\operatorname{Ob}_{a}$ with pullbacks understood. Use the single map
+\[
+ \operatorname{tr}_{\Sigma}:\bigoplus_{a}\operatorname{Ob}_{a}
+ \longrightarrow H^{2}(X,\mathcal{O}_{X})\otimes\mathcal{O}_{P},
+ \qquad (u_{a})\longmapsto\sum_{a}\operatorname{tr}_{a}(u_{a}).
+\]
+By \eqref{transport:annihilator} its surjective open $P^{\circ}$ is characterized by the absence of a common nonzero annihilating canonical section. An irreducible component of the total cycle contained in no canonical divisor suffices, regardless of which factor contains it.
+
+To realize this map choose endpoint generators $G_{a}$ of ranks $g_{a}$ and a positive common multiple $l$ of those ranks. Rigidify, as before, the line
+\[
+ \bigotimes_{a}
+ \det(G_{a}^{\vee}\otimes\mathcal{T}_{a})^{\otimes l/g_{a}} .
+\]
+Its derived determinant map to one rigidified Picard component has obstruction differential $l\operatorname{tr}_{\Sigma}$ at every complex point. The derived fiber on $P^{\circ}$ gives the reduced theory of dimension $\sum_{a}v_{a}+p_{g}(X)$ with the same truncation. Again take the kernel of the actual differential on the algebraic base. Topologically this is the single kernel in $\bigoplus_{a} E_{a}$ of the sum of the traces. The ordinary product cone is the exterior product of the individual cones, by the associated graded description for a product embedding over a field. Its multiplicities are retained in the kernel.
+
+Take $\prod_{a} h_{a}$ over the product of support systems and use direct sums of the lifts in \eqref{transport:sum-cone}. The local tensor operations have independent parameters. In Lemma~\ref{transport:bm} use the functions $s\rho_{aj}(\sigma_{a})$ simultaneously. Each summand of the trace is preserved, including where its individual rank jumps. Thus the same proof identifies the product virtual classes with a single reduction on $P^{\circ}$.
+
+We specify the fixed framed factors allowed here. They are the projective stable pair spaces used in Section~\ref{sec:wall}, with locally free source $A$, pure one-dimensional target $T$, a map $A\to T$ and possibly a flag. Their gerbe, stability and universal objects stay fixed. The empty target contributes a point. For the ordinary derived theory of maps the tangent relative to the target sheaf is $R\operatorname{Hom}(A,T)$ of amplitude $[0,1]$, since $A$ is locally free and $T$ has dimension one. Hence the pair obstruction sheaf surjects onto $\mathcal{E}xt^{2}_{p}(T,T)$, also after a smooth flag construction. Compose this surjection with the target trace and use the target in the determinant formula. The common annihilator criterion is unchanged by the surjections. On such factors take the identity on the space, the ordinary theory and its cone presentation throughout the product argument. This covers transport of one unframed factor in the presence of fixed framed factors.
+
+The normalized topological classes have been transported factor by factor. The additional term of the reduced virtual tangent class is one trivial copy of $H^{2}(X,\mathcal{O}_{X})$. Formula~\eqref{transport:index} and naturality of cap products now give the assertions about insertions, including products of classes from several factors and compactly supported classes on the indicated opens.
+\end{proof}
+
+\subsection{Support for integration and the integral period}
+
+\begin{lemma}\label{transport:slice}
+Put $R=HK$. There is a constant $A_{R}$ depending on $X,H$ such that a general linear slice of $|D|$ of codimension $k>dA_{R}$ misses every divisor whose components all have $H$-degree at most $R$. If $D=cH+D_{0}$ with $D_{0}$ fixed and $c$ large, one may take $k=\lceil\dim |D|/2\rceil$. The same assertion applies to a total support system.
+\end{lemma}
+
+\begin{proof}
+For $R<1$ the bad locus is empty. Otherwise there are finitely many classes of integral curves $C$ with $1\leq HC\leq R$. Indeed choose $a$ such that $aH-K$ is ample. Adjunction and nonnegative arithmetic genus give $C^{2}\geq -2-KC\geq -2-aR$. With the bounded $H$ coordinate, this bounds the negative definite orthogonal coordinates by the Hodge index theorem. The integral lattice gives finiteness. As $H^{1}(X,\mathcal{O}_{X})=0$, the curves belong to finitely many complete linear systems. Take $A_{R}$ to be the maximum of their dimensions, or zero for the empty list. The bad locus is the finite union of images under addition of at most $d$ such systems with total class $D$, allowing repetition. Indeed each effective summand of degree at most $R$ itself has only components of degree at most $R$. These images are closed by properness and have dimension at most $dA_{R}$. The final choice of $k$ follows from quadratic growth of $\dim|cH+D_{0}|$ and linear growth of $d$.
+\end{proof}
+
+A canonical section annihilating a pure target vanishes generically along each of its support components. Thus over the complement of the bad locus in Lemma~\ref{transport:slice} the sum of traces is surjective. Use the Thom class of the linear slice supported on that slice in this complement. Its pullback has compact support by properness of the total support map and extends by zero to the trace-surjective open. Pairing with this class agrees with refined Gysin intersection with the slice followed by the cycle map. The construction uses the entire inverse image of the slice. It does not require a preassigned factor to carry the large component. The weaker condition $H^{0}(K-D)=0$ alone need not ensure surjectivity. For instance, if $C$ is an effective subdivisor of a canonical divisor, $\mathcal{O}_{C}^{\oplus n}$ has cycle $nC$ and is annihilated by the same canonical section for every $n$.
+
+\begin{remark}\label{transport:period}
+Start \eqref{transport:exponential} at zero and take $\eta_{t}=t\lambda$ for an integral two-cocycle $\lambda$. At $t=1$ the holomorphic gerbe is neutral. Its smooth trivializing line has first Chern class $\lambda$ and its holomorphic flag line $L_{B}$ has degree $\lambda B$. For the terminal ordinary sheaf $E$ the convention is
+\[
+\begin{aligned}
+ \operatorname{ch}(E)&=e^{\lambda}\operatorname{ch}_{\tau}(E),
+ &\chi(E)&=\chi_{\tau}(E)+\lambda D,\\
+ \chi_{\tau}(U)&=\chi(U)-\lambda[U],
+ &V_{E}&=H^{0}(B,E|_{B}\otimes L_{B}^{-1}).
+\end{aligned}
+\]
+The first formula also holds on the product with moduli for the normalized universal sheaf, pulling $\lambda$ back from $X$. If $\lambda B=0$, an integral primitive on $B$ allows $L_{B}=\mathcal{O}_{B}$. More generally any holomorphic line of the prescribed degree can be obtained by changing the primitive by an additive holomorphic one-cocycle on $B$, since $H^{1}(B,\mathcal{O}_{B})$ maps onto $\operatorname{Pic}^{0}(B)$. Thus a change of topological realization carries both the subobject index in the slope test and the line in the flag construction.
+\end{remark}
