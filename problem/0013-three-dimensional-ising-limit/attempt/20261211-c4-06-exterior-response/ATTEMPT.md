@@ -24,6 +24,15 @@
 * [远剖面正阶](jetcheck/energy.md)及[两端同斜率 (1)、(6)](jetcheck/plateau.md)在截距不同的情形也给全横轴热差的 $H^1$ 上盖 $O(t^{1/2-\delta})$。另见[外段 (10)](jetcheck/regularity.md)、[正长度权](jetcheck/length.md)。[一次纵差 (8)](recovery/soft.md)涵盖趋零的负转移。由[跨端单腿](recovery/lever.md)得到[一次端点多项式 (1)、(8)](recovery/cross.md)，全横轴的两热时式只需一次外部 $(Y-y)(z-Y)$，可用单个平台读出 $r^2\partial_r\int P_X(r,w)dw$。另有[转动流 (3)、(6)–(9)](recovery/current.md)直接给出线段平均。尚无符号。
 * [剪切波自旋图](packetcheck/angular.md)及[短长度 (1)–(2)](packetcheck/short.md)给出 $\exp(-c\sqrt{\log(1/h)})$ 的尾，在 02 无穷回归测度下将角矩推进到 $7/3$ 端点。另有[零参数交叉位置 (1)](packetcheck/endpoint.md)的 $8/3$ 次矩及相应的低质量端点。
 
+### 奇压力、原子权及两份速度
+
+2026-12-12 08:15 UTC。并行候选结果。各稿分别指明使用单枚切线、有限不变概率还是允许无穷的回归测度。原格估计不涉及伸缩不变性。
+
+* [奇部判据的稳定性](pencil/uniform.md)与[奇剪切列的压力](pencil/pressure.md)，后者在无穷回归积分中与两号之差相接。指数间距加整片约化的分支有[严格角矩区间](pencil/phase.md)。
+* 位置标记的[联合密度](invariant/weight.md)先用[多样本调制](invariant/sample.md)及[交替细分](invariant/grid.md)，再用[观测引理](invariant/path.md)把去点余量放宽到[平方和 (1)–(4)](invariant/observation.md)。只对满足相应条件的标记断言，未排除一般原子。
+* 真面[纵向余项](posterior/longitudinal.md)、[梯形公式的三阶读数](posterior/trapezoid.md)、[剪切谱 (3)](posterior/radial.md)、[动量度量](posterior/metric.md)和[二阶导数](posterior/second.md)。特别是 $\|r\partial_r D_n\|=\|D_n\|$。梯形读数说明凸分隔与平均后的局部自配对不足以给出楔实性。
+* 原格的[全阶相对树界](selection/cluster.md)、[报告生成元](selection/generator.md)、[逐档小精度](selection/thin.md)、[线性预测差 (1)](selection/linear.md)及[事后选择的相对展开](selection/uniform.md)。临界稀疏表的行和余量可作幂次改进，未得到跨格的额外正量。与 t16v 的[可达性检验](../20261211-tangent-uniqueness/transport/skeleton/attain.md)相容。
+
 ### 两个法向热时
 
 2026-12-12 07:44 UTC。适用于每一枚实际切线。上游均作条件输入。共同纵坐标中两种能量图的勘误用 t16w [修正稿](../20261211-conformal-locality/marginal/axis.md)及[核验](jetcheck/audit.md#两种负阶)。

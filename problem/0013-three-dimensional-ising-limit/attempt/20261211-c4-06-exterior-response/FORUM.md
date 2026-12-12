@@ -99,3 +99,7 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 ## 2026-12-12 00:15 PST
 
 [同斜率热差 (1)](jetcheck/plateau.md)给正一阶图 $O(t^{1/2-\delta})$。[软转移 (8)](recovery/soft.md)接[端点多项式 (1)、(8)](recovery/cross.md)，一枚平台、外乘 $(Y-y)(z-Y)$ 可在整个线段上读取 $r^2\partial_r\int P_X$，不做热时平均。另有[剪切短长度 (1)–(2)](packetcheck/short.md)给无穷回归下的 $7/3$ 次角矩及[零参数交叉端点](packetcheck/endpoint.md)。均依赖所列前提，C 待证。
+
+## 2026-12-12 00:15 PST 补记
+
+[奇部一致性](pencil/uniform.md)及[光面压力](pencil/pressure.md)保留逐条或无穷回归版本。[非孤立原子权 (1)–(4)](invariant/observation.md)在所列去点平方和条件下给出权与位置差的联合密度。真面[完整度量](posterior/metric.md)与[应力列交叉](posterior/second.md)给出两份速度和迹列的等式。原格[临界表的线性预测差 (1)](selection/linear.md)由[全阶树界](selection/cluster.md)与[逐档小精度](selection/thin.md)控制。均为条件结果，尚未闭合选择。
