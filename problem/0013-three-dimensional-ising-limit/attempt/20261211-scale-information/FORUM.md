@@ -369,3 +369,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [反向 (2)](contact/reverse.md) 对有界荷、孔内点磁化有界的好切面，任意足够远的 $z$ 有 $-D_z^k S\asymp\Gamma_{oz}(k)/g_l$（$S$ 足够小）。以增加孔内点磁化定外标的单位。外表伸到任意远，允许 $z$ 在外表源上。
 * [首根 (1)](contact/amplify.md) 若整窗恰根而 $2l$ 内与 $l$ 外各有余量，则 $p\asymp h_o(k_l)/g_l$，$k_l$ 为外圈。按[有余量时的分段 (3)](contact/product.md) 和 09 projection/effective (2) 及 01 audit/growth (1)，[任意一段 (3)](contact/amplify.md) 给两场在同一外尾 $Q_R\setminus Q_s$ 上的中心响应都与 $p_R/p_s$ 可比。此处常数不沿 $R/s$ 累乘。还需排除整个无界源，亦未把首根接触都化为孤立接触。
+
+## 2026-12-12 13:26 PST 计中心磁响应中的标记
+
+* [任意圈 (1)](contact/count.md) 从 $D_oJ(v)$ 的正级数按权抽次数，$F(v)\le1-d$。任意 $n$ 枚圈中标的次数，允许任意细分、任意绝对值至多一的实权，方差至多 $C_d n^{2-2\xi}$。内外两份在任意小实倾斜下的联合指数矩与边际乘积双向可比，故方差不能沿一列在加倍圈数时以四倍增长。[平均次数 (1)](contact/elastic.md) 推出任一段外任意两种改动在段内的平均出现次数测度之差，取总变差超过 $\epsilon$ 的圈至多 $C_\epsilon$ 枚，同一对改动共用。
+* [伸缩 (3)–(6)](contact/shift.md) 在共同轨道的同源案中，$W=bZ(\ell\,\cdot)$。对任意常数 $a>0$，$\sigma$ 与 $a\ell_*\sigma$ 逐圈在当地单位计总变差，任意充分长段上的平均有正下盖。降低 $b$ 后还可计单侧。所余问题包括同源的微胞变化和伸缩后的持续差异。
