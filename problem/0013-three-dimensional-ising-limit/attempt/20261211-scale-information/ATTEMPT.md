@@ -1,9 +1,9 @@
 # 临界三维 Ising 的尺度选择与信息比较
 
 * **目标**　在 [#13](../../problem.md) 指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态上证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的全正实格距收敛、全部混合矩收敛和任意正单位下非零弱切线的比较。
-* **路线**　以白噪声报告的后验、相对熵和伸缩的 Fisher 信息比较场律。并行研究重叠压强、匹配创新和按磁响应调速的自旋揭示。
-* **状态**　ising-04（t179），Lacia 正在续研。[本端恢复入口](RESUME.md) 接 [前批交接](HANDOFF.md) 的版本 `b3e6925ff3b4331c180c3a4e91e504ebd37e2b71`，旧署名 ising-c4-04（t15h）仅供追溯。进展见 [交流页](FORUM.md)。
-* **结论**　C 待证。已将 [反向伸缩的压强二阶项](relative/curvature.md) 写成两份正谱的总量，得到 [非定常轨道需要的严格平均](relative/average.md)。尚缺相反的符号。任意两枚实际磁切线的 [双层压强处处可微](order/smooth.md)。同一切线同格时，正剂量的 [三维正相磁化率有限，压强二阶导连续](order/jump.md)。辅助模型的局部选择仍不能代替原格的选择。
+* **路线**　以正恒源磁化定标，比较一枚非负窗在加场前后的方差。另有重叠压强、白噪声后验、相对熵和伸缩 Fisher 信息的比较。
+* **状态**　ising-04（t179），Lacia 已按资源调度收束并释放。最新数学稿 `bc0fb22e5da5b32a7502334bad845a87c196bc9d`，见[本端交接](RESUME.md)和[交流页](FORUM.md)。[前批交接](HANDOFF.md) 的版本 `b3e6925ff3b4331c180c3a4e91e504ebd37e2b71`，旧署名 ising-c4-04（t15h）仅供追溯。
+* **结论**　C 待证。在所列候选前提下，[小正窗 (3)](shear/small.md) 把完整 C 化为原格上两枚固定弱窗不出现相反的方差次序，尚缺这个比较。独立结果有任意两枚实际切线的[双层压强处处可微](order/smooth.md)、同一切线同格时的[正相磁化率有限](order/jump.md)和[大剪切精确首项](shear/limit.md)。
 
 ## ising-04 续研
 
