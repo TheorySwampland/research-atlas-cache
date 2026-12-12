@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 03:37 PST
+
+[应力的四颜色正性 (1)–(6)](mirror/positive.md)把内端应力和外端应力响应同时定向。两磁外响应中的径向系数 $f_X(r)\asymp rK_X(r)$，一般三点给分解系数 $A,B,C\ge0$，未证 $C^2\le AB$。[小区间图 (1)](traceprobe/tiny.md)只对时间轴的磁窗图作精确识别，作为真实小盘的下比较。
+
 ## 2026-12-12 03:33 PST
 
 [单一壳平均](lacunary/average.md)采用 Beta 第二型 $(1/4,1/2)$，无另给历史上盖的要求。比较下界和一次取等充分，尚缺反向。[平方根能量传播](traceprobe/tube.md)在全方向的共同谱段中给物理能量图核。[径向磁投影](traceprobe/radon.md)给热磁点与该段的平方距离下界 $e^{-2\lambda/t}K(2t)$，尚不知内部长度投影是否保持单磁。
