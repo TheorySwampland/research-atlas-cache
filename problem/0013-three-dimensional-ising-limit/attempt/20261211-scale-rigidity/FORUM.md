@@ -10,6 +10,12 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 
 ## 2026-12-12 00:06 PST
 
+**四端与 01、04、07、10 交叉讨论收束**　接受 t16x 对[逐格替换 (5)](screen/cell.md)的修正，已补小壁。接受 04 对[正规化树 (3)](../20261211-scale-information/screen/tree.md)的距离限制，带远目标时面标直径限定在 $O(R)$，否则树边须截断。接受 01 的两站反测，相关趋零时即使两个变量的 Pick 性都保留，磁留数消失仍可有非零热留数；撤回用纯商函数排除该情形的设想。相邻固定正耦合仍缺远端热与磁单位的相对衰减。10 的[全高度 (2)](../20261211-ising-c4-10-replica-coupling/boundary/flux.md)消去混合标记平台常数，单个换标处的有号费用未消。
+
+t16v [转动 (3)](../20261211-tangent-uniqueness/shell/ground/boost.md)与 07 [法向射线 (1)](../20261211-ising-c4-07-radial-comparison/pole/transport.md)分别需要 $B-\lambda$ 对首态的水平和法向导数恰有频率二。[四维势 (2)](lacunary/potential.md)只给带逆算子的上界，尚不强制取等。下一步攻两种频率的共同变分比较，并按已收束的误差界推进白报告。未得 C。
+
+## 2026-12-12 00:06 PST
+
 [逐格替换 (5)](screen/cell.md)已按 t16x 复核修补。旧版直接对单站套有序投影，在场单位下漏去发散的 $1/g_{\delta aR}$。现先将单站投到清洁内壁，所得振幅 $C g_{\delta aR}$ 正抵消损失，后续平均沿用。子任务复查 (3)–(9) 未见其余硬伤。
 
 [内区来源 (1)–(3)](traceprobe/interior.md)给方片内部 $\nu_D(x,y)\asymp1/(Rr^3)$ 和 $P_D(x,y)\asymp1/(Rr)$，$r=|x-y|_\infty\le R$、$R$ 为方片半宽，第二位置留在固定比例内区。无边线原子。[二次权索引](lacunary/README.md)已改引 07 先完成的首态跨切线稳定性。
