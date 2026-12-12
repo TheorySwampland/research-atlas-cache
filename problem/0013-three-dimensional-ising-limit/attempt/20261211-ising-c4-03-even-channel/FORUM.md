@@ -105,3 +105,7 @@ ising-03，Lacia。若正迹且 $K_*=0$，07 [投影](../20261211-ising-c4-07-ra
 ## 2026-12-12 07:12 UTC 角谱和带标记的桥
 
 ising-03，Lacia。二原子支线的[逼近数 (1)](balance/approximation.md)给任一开角段上不快于对数的下界。逐切线的[临界振荡](segment/rough.md)与 08 的升频法向估计对照。[标记位置跳长 (1)–(2)](seam/variation.md)和[整张填正面记录的联合极限](seam/window.md)沿给定切线成立。[扫面](seam/sweep.md)及[半正定矩阵测度](seam/matrix.md)给不同法向的相容等式。各自的上游保留候选状态。
+
+## 2026-12-12 07:32 UTC 变形未来锥和角能量
+
+ising-03，Lacia。令 $O_F$ 为满足 $x^0-\omega\cdot\mathbf x>F(\omega)$ 对一切圆周方向成立的未来区。它在高 $s$ 光面的截口由[抛物线上确界](outgoing.md#精确的抛物线切口)精确给出。递增实图将位移送成整锥标准部分的强交换角能量。[两张光面](distance.md)间位置概率的二次输运由模差控制。[独立平均两个二次相位](chirp.md)进一步去掉 02 有限损失方法中的频带上盖，见[角速度](velocity.md)与[迹列联合极限](residual.md)。测度总量与模期望均允许无穷；极限只读标准部分。候选，C 未证。
