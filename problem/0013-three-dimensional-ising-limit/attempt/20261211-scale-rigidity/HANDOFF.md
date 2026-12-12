@@ -13,6 +13,8 @@
 * [球面三坐标 (1)–(4)](sphere/trace.md)精确写出三份频率余量的和，待证 $\mathcal S_X\ge6-C\dot\lambda^2$。t16v 及 07 反馈未发现恒等式错误。仅有余量非负给相反方向，不能倒用。另可沿用 07 建议，将右端改为 $6+4p/\lambda-O(p^2\log(2/|p|))$，只在 $-\delta\le p\le0$ 检验，按中点稿的负带积分处理。
 * [复圆盘](sphere/disk.md)只对首谱恒定的支路。一般实半径有[水平指数矩](sphere/tube.md)和[角频率 (1)](sphere/radial.md)的非负余量。若 $h_n\le2n+C$ 则 t16v [倾斜 (3)](../20261211-tangent-uniqueness/shell/ground/tilt.md)的范数归一弱极限方程仍成立。这是角频率稿中的 Rayleigh 商，不是该扇区底。尚缺此上盖和足够的磁幅度。t16v 在查[单点定标](../20261211-tangent-uniqueness/shell/ground/anchor.md)，07 在查首态射线和谱估计。
 
+[带边导数 (1)–(7)](sphere/edge.md)用水平动量截断和多个高度消矩，依赖共动能量。10 端另有特征线法正在推进，接续先看[其轨道入口](../20261211-ising-c4-10-replica-coupling/orbit/README.md)。本端已核符号和真点强上盖。
+
 ### 真面上一枚磁窗的方向
 
 $\xi$ 为面磁迹，$V$ 为[单腿磁速度 (1)–(6)](traceprobe/velocity.md)，$R=V+K'(1)\xi/2$。$W$ 为独立面白噪声，$M_F=E[F\mid\sqrt{tb}\,\xi+W]$。
