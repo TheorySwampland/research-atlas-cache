@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [盘外角谱 (1)–(5)](disk/outer.md)、[磁权临界量 (1)–(2)](disk/weight.md) | 采用 12 [同向公共倍数](../20261212-ising-12-scale-flow/cone/multiple.md)，外点复角边界值给出 $e^{-u\kappa/2}$ 的实际热波密度。半径 $\sqrt w$ 的外圆周各角频放大 $w^j$，取 Cesàro 型增长率后对磁权平均，与[短长度阈值](light/residue.md)等价。后者尚无上盖 |
 | [切楔的半轴表示 (1)–(6)](disk/shift.md)、[盘心 Bessel 公式 (1)–(7)](disk/center.md)、[两侧插值 (1)–(5)](disk/pair.md) | 采用 06 [两个截锥的实空间交](../20261211-c4-06-exterior-response/disk/intersection.md)，外正则盘的四分之一模范数平方由 $Q_\pm$、单磁热波、时间反射和一枚标量 Bessel 变换给出。单位盘式 (7) 等价于完整 C，尚缺下盖 |
 | [长度平方的全质量谱 (1)–(7)](light/mellin.md) | 磁权直积分中由同一长度乘子读出 $\kappa J R_1$ 及其乘 $M$ 后的全平方范数密度和磁投影。若磁投影有越过 $-\delta$ 的低质量负图，则 03 [抛物线乘子](../20261211-ising-c4-03-even-channel/support/parabola.md)在 $i(1+\delta)$ 另有一零点。这份负图及第二零点的排除待证 |
 | [整条外投影 (1)–(7)](light/exterior.md) | 在 11 [长带接合](../20261212-ising-11-scale-rigidity/glue.md)、07 [竖条投影](../20261211-ising-c4-07-radial-comparison/pole/slit.md)等候选前提下，固定虚度比 $s>1$ 的实高通余项在整条缝外的联合投影为渐近实向量。另用 06 [两根零旋转](../20261211-c4-06-exterior-response/jet/compact.md)及固定角强紧性可排除高角弥散。仍待选择磁系数 |

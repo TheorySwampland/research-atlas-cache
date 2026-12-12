@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 03:27 PST · 外圆周和短长度
+
+* [外点角频 (1)–(5)](disk/outer.md)使用 12 [共向投影 (1)–(2)](../20261212-ising-12-scale-flow/cone/multiple.md)。半径 $R$ 盘外点距圆心 $\sqrt w R$，各角频 $j\ge0$ 的负四分之一次模幂平方加权 $w^j$，在 $u=j/R^2$ 得到 $2\sqrt{\pi}\|e^{-u\kappa/2}u_{u/(w-1)}\|^2du/\sqrt{u(w^2-1)}$。权的精确 Laplace 参数是 $e^{-2tu}$。
+* [对磁权平均 (1)–(2)](disk/weight.md)有 $\int N_X^-(t,w)d\pi(X)=[2t(w^2-1)]^{-d}R_\pi(w)$。$R_\pi\ge1$，一次等号即支撑全固定，若沿某列 $w\to\infty$ 有界则排除全一系数。对数短带和集合上盖尚缺。无权实点上盖看不到放大后的高角尾。
+* 本端并行稿新增[窄窗的两倍率](horizon/center.md)、[振子转移](horizon/transfer.md)、[长度端商](marginal/quotient.md)、[角图延拓](midpoint/lower.md)、[真实推进交换](escape/trace/exchange.md)。均为所列前提下的候选推导。实际 C 尚待证。
+
 ## 2026-12-12 03:14 PST · 两侧独立的最小范数
 
 * [两侧插值 (1)–(5)](disk/pair.md)允许复向量和两侧不同的曲率。最小原像满足 $E_A h=E_A e^s\eta$，$E_B\mathcal B h=-E_B e^s\eta$。用 12 [双端整环](../20261212-ising-12-scale-flow/dilation.md)可分开两侧的各阶系数。近共向极限已另有 12 [角谱 (1)–(4)](../20261212-ising-12-scale-flow/limit.md)，后者单独未消掉角带损失。
