@@ -27,7 +27,7 @@ $$
 | [第 11 节](../output/section/test.tex) | Yoshioka 的纤维度一 Hodge 多项式，van Bree 等定理 5.4 的互素与周期条件 | 取 $y^2=x^3+s_0^{4h}x+s_1^{6h}$。第二截面 $(0,s_1^{3h})$ 的法丛是 $\mathcal O(-h)$。变动常数项经法丛序列和除子序列满射到 $H^2(\mathcal O)$，含 $h=2$。此处的互素只用于测试族。 |
 | [第 8 节](../output/section/transport.tex)、[第 9 节](../output/section/wall.tex)及[第 10 节](../output/section/brauer.tex) | 最小扭曲秩、扭曲层的模空间、导出行列式、虚定位及 GAGA | 将非零等秩映射的余核对偶成曲线稳定对。只运输无框因子，乘积只去一次总迹。通过带旗换壁及同一变量的有限极点分解证明源分离，源只在拓扑实现中分裂。用全纯二形式插入选定唯一约化因子，得到含两个行列式的普适式。 |
 | [第 7 节](../output/section/ordinary.tex) | Göttsche–Kool–Laarakker 定理 A.4 及其证明，Göttsche–Kool 定理 6.1、注 6.2 | 普通层仅在互素且满足腔室不等式时用留数。按指定系数先沿 $H$ 大扭转，再以 Hilbert 概形普适多项式化为可比较的单项式。 |
-| [第 5 节](../output/section/k3.tex)及[第 6 节](../output/section/haar.tex) | Markman 算子、Hilbert 概形 Euler 乘积、Bump–Gamburd 的辛群积分恒等式 | 由点修改递推得到 K3 点代入及外支反演。将带标记 Grassmann 留数转为辛群积分，逐个标记次数稳定。以两个割口上的相位抵消确定 $P_J^*=\mathcal P_J/r$ 和 $Y_J^*=\zeta^{\|J\|}$。 |
+| [第 5 节](../output/section/k3.tex)及[第 6 节](../output/section/haar.tex) | Markman 算子、Hilbert 概形 Euler 乘积、Bump–Gamburd 的辛群积分恒等式 | 由点修改递推得到 K3 点代入及外支反演。将带标记 Grassmann 留数转为辛群积分，逐个标记次数稳定。以两个割口上的相位抵消确定 $P_J^*=\mathcal P_J/r$ 和 $Y_J^*=\zeta^{\lVert J\rVert}$。 |
 | [第 2 节](../output/section/surface.tex)、[第 3 节](../output/section/hecke.tex)及[第 4 节](../output/section/operator.tex) | Tanaka–Thomas、Liu、Mochizuki 命题 6.45 与 7.16，Kuhn–Leigh–Tanaka 定理 1.4 与 4.5 | 双截面交换消掉超过虚秩的项。点修改两端通过全旗和两条截面线比较。正秩分块的迹商使混合固定虚类消失。大扭转 Grassmann 比较与带标架逐荷确定共同算子。最后用一个例外系数把任意代数代表降至互素计算。 |
 
 ## 复核要点
@@ -57,7 +57,7 @@ $$
 * 第 2 节定向 $\mu_r$-gerbe 下降先核对惯性作用，再在同一射影概形上用 Siebert。第 3 节给出扭曲层的权零求值解消及点商行列式的导出拉回。第 4 节用带标架固定点分类排除所有低于 $\delta_k$ 的项，包括虚维非负的情形。
 * 在几何积分的商里只得 $\rho^r=q$。先按维数余类投影，不把单一行列式的 $\rho$ 指定为 $u^2$。第 12.3 节的字符替换说明哪些标量只能平移 $q$ 的整数幂。引理 12.7 用 $1,\nu_2,\ldots,\nu_2^{r-1}$ 展开倒数，极点阶至多线性增长。引理 12.13 在取系数前先截断 Laurent 标量，所需总次数为 $O(1+L)$，两侧腔室上界为二次增长。
 * 秩二的两个标记泛函为 $d_0(Z)=Z(0)$、$d_1(Z)=2Z(0)+Z'(0)$。一次瞬子检验系数为 $-1/2$。标记恢复与取幂零商的论证仍成立，两个标定振幅为 $(D_0+D_1)/2,(D_0-D_1)/2$。故这一秩也由几何扭曲推导直接处理。第 15.3 节另算格上的相位，允许奇格。
-* 主稿保持 $q^a$ 在所有通量中一致。第 1.5 节直接还原 K3 的 eta 表达式。秩二时 $U_0$ 的 $q^{-2}$ 系数为 $1/8$，平方模四为二的非代数通量首项为 $q^{-1/2}$。旧题面漏项的反例不适用于此处。
+* 主稿保持 $q^a$ 在所有通量中一致。第 1.5 节直接还原 K3 的 eta 表达式。秩二时 $U_0$ 的 $q^{-2}$ 系数为 $1/8$，平方模四为二的非代数通量首项为 $q^{-1/2}$。旧题面漏项的反例不适用于此处。另以两边的 $q^{-r}$ 极项直接检验 Jiang–Kool v2 式 (17) 的幂次。$b_2=22$ 对应通量 Fourier 因子 $r^{-11}$，SU 再除以 $r$，总因子为 $r^{-12}\tau^{-12}$。
 
 ## 审读范围与文件
 
@@ -65,4 +65,4 @@ $$
 
 同端不同审查轮次分别检查了半稳定 Hecke 与吹起、K3 与辛群积分、形式矩与截断、曲线无框虚类、换壁与源分离、两个行列式的指数、奇素秩垂直周期。早期垂直查错还包含小素秩的辅助分拆检查，正文只用一般证明。外侧两份报告在读取时的 SHA-256 分别是 `8e2dbaf4ddc80f711f71b39fa13d20d1fb8d99553645e71bf840c296c6de07bc`（cycle）和 `45ecc0dcc2afc811333ff203bd39995e98e80b05c5d82b8b7bcc5562b5ee41a5`（update）。
 
-审阅版 `d777f7640a88b6c2ebcf5a1d718d8a5ae6326508` 的 PDF 共 100 页，SHA-256 为 `9bf7dd3a5308258aef391ec1b3f68d804e65ec5651a230ae5495dd357004b5d3`。在 `output/` 运行 `uv run build.py` 需要 TeX Live、pdfLaTeX 和 latexmk。脚本将中间产物置于 `tmp/pdfs/`，在日志与 PDF 检查通过后写入 `output/pdf/proof.pdf`。本机默认环境和空的 `TEXMFHOME` 均可合编，目录页码相同。所交版本字体均已嵌入，585 个内部跳转有目标，128 个外部链接标注使用 HTTPS。这些是文档检查。编译日期、对象编号、字体或宏包版本变化可以改变文件摘要。
+审阅版 `6b1ef36a2323e100eb27f96ac4b9448af7b1e676` 的 PDF 共 100 页，SHA-256 为 `62b0e92ead7d783a14708fdf00bb6abc32b2e5d00ab9db5dca32cc70d2f4ab0b`。在 `output/` 运行 `uv run build.py` 需要 TeX Live、pdfLaTeX 和 latexmk。脚本将中间产物置于 `tmp/pdfs/`，在日志与 PDF 检查通过后写入 `output/pdf/proof.pdf`。本机默认环境和空的 `TEXMFHOME` 均可合编，目录页码相同。所交版本字体均已嵌入，586 个内部跳转有目标，129 个外部链接标注使用 HTTPS。这些是文档检查。编译日期、对象编号、字体或宏包版本变化可以改变文件摘要。
