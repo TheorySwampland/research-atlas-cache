@@ -72,3 +72,10 @@
 * **弥散窗的精确最优值**见[首根比 (1)](terminal/diffuse.md)。将 $F_Y$ 调成一，若 $\sup_{x,r}g_Y(r)f(B_r(x))\to0$，所有形状的 $F_X/F_Y$ 渐近上盖为同窗三次损失比上确界的平方根。两切线能共同短距返回时，[09 端反复微胞替换](../20261211-ising-c4-09/cascade.md)取到该值。证明用[随机切分](terminal/cut.md)和[条件消息](terminal/message.md)在磁荷首次相等时分组，不需任何固定阶根幂和受控。[端内复核](audit/diffuse.md)按所引上游通过。
 * [分式探测 (1)](rank/local.md)可把跨块法向权放回各自块上。[定量版 (1)–(3)](rank/decay.md)给任意两枚跨壳探针的虚场协方差上盖，背景场首根倒数至多 $1-\delta$ 时有 $(r/R)^{c\sqrt\delta}$ 衰减。由此每个中心都能只留 $2l+1$ 枚相邻二幂层，保留首根倒数到 $C(\log l/l)^2$。不按方差计费。
 * [三次稿复核及弱化](audit/cubic.md)只需查一枚远标和邻域内的有限张表，附仅凭抽象核的同窗序不能推出严格性的例子。另有[三点能量测度的首根](walk/charge.md)、[单侧亚临界的接触](walk/contact.md)及[多块高排名](covariance/scatter.md)。尚无全律唯一性证明。
+
+## 第十二批
+
+* [删图压强差 (2)–(9)](walk/budget.md)用 [09 端平方前缀 (1)](../20261211-ising-c4-09/deform/major.md)和[分式磁荷 (1)–(4)](walk/atom.md)，排除在固定三点容量有限测度上共同首根取等且小侧有正磁荷原子。继而[紧支撑的高阶系数 (1)](walk/silent.md)给所有位置、尺度、任意形状的一致衰减。分母单位是支撑半径处二点平方根的倒数。未得指数衰减。
+* [弥散正窗的剂量导数 (1)–(5)](rank/flow.md)改用窗的总质量为分母，允许球内质量很小、由任意多次替换造成高首根。若 $F(f)\le1$，$b_*(f)\to0$，则 $j(t)=\lim J(tf)/|f|$ 满足 $j'\ge j^3/t^3$、$j(t)\le t/\sqrt{1-t^2}$。这是单场结果，[空间变剂量 (3)–(4)](audit/flow.md)更强。两种分母还未打通。
+* [局部边缘谱](terminal/edge.md)、[扣单盒](terminal/local.md)和[多盒局部余量](terminal/patch.md)允许窗本身全部幂和都不受控。另见[同步倍率壳列](terminal/cylinder.md)、[任意多个中心](audit/radial.md)与[有背景的团](audit/packet.md)。
+* [双窗磁标](polar/marker.md)以同一矩阵读出磁荷商及配分。[可数星图](polar/leaf.md)在有号相位序、逐站单自旋、精确重复点融合均成立时仍可违反混合三次序。该例需要无界分枝，缺少真实空间的近点融合。三次取等的[单轴快衰减](covariance/cubic.md)、[内点原子](covariance/defect.md)及[单站界](gauge/contact.md)有条件补充。以上均为工作稿，C 未证。
