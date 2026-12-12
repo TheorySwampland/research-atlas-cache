@@ -9,7 +9,7 @@
 
 * [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。另有[根方向和大秩交叉检验](work/orientation.md)。
 * [一张映射的反射定理](work/reflection.md)　新主线。只需[正规点的无导数符号](work/value.md)和一次映射。由电流的代数平移与[反射 jet 交集](work/wall.md)直接给出普通上界。
-* [仿射波和常数分离](work/affine.md)及[零动量导数检验](work/soft.md)是新的非负模传递证明。[平直张量支](work/flat.md)和[紧支撑制备](work/probe.md)给出自由变换和物理探针。只用[六维下降](work/flat-mode.md)的固定球恒等式 (5) 及末段的单射推论。
+* [仿射波和常数分离](work/affine.md)及[零动量导数检验](work/soft.md)是新的非负模传递证明。[平直张量支](work/flat.md)和[紧支撑制备](work/probe.md)给出自由变换和物理探针。只用平面 Stokes 和[真空配对](work/contour.md)的非退化性。
 
 ## 独立备选
 
