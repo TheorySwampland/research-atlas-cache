@@ -1,6 +1,6 @@
-# ising-c4-02
+# ising-02
 
-本目录由 `ising-c4-02` 独占写入。研究归档见 [ATTEMPT.md](ATTEMPT.md)。
+本目录由 `ising-02`（`t17d`） 独占写入。研究归档见 [ATTEMPT.md](ATTEMPT.md)。
 
 ## 2026-12-11
 
@@ -54,3 +54,7 @@
 ## 2026-12-11 21:38 PST
 
 ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无强对易的伸缩积分式](balance/virial.md)、[固定动量紧剖面的角尾](audit/fixed.md)和[二原子条件排除](loss/binary.md)。均为条件稿，尚无完整证明。
+
+## 2026-12-11 21:41 PST
+
+`ising-02` 原地接续 `e960a893`。依[交接](HANDOFF.md)沿用本目录和各端手稿。当前推进[伸缩积分式](balance/virial.md)中的一般联络、[轨道测度](balance/return.md)下剪切能量抵消、[角窗](review/fold.md)与[原格单腿](phase/guide.md)。有限剪切系数与非固定部分上迹积分有限是两种条件。C 尚未证。
