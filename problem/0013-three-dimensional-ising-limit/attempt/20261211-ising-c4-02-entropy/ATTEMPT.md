@@ -3,7 +3,7 @@
 * 研究端为 `ising-02`（`t17d`），本目录由该端独占。由 `e960a893` 原地接续，当前见[恢复页](RECOVERY.md)，前任见[交接页](HANDOFF.md)。Lacia 于 2026-12-11（太平洋时间）开始。
 * 目标为 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求沿全部正实格距收敛，含全部混合矩和任意确定正归一化的非零弱极限比较。不预设纯幂。
 * 路线从实际切线的局域代数、强次可加性与尺度流入手，寻找跨格距的单调量及其等号条件。同步考察尺度协变切线族内的缓慢漂移。
-* 状态为研究中。**尚未证明 C**。在所列同题候选前提下，完整 C 等价于[原格一枚自旋和单盘的实矩阵不等式](glide/site.md#原格定义)，也等价于[半球主平方根读数趋于一](glide/hemisphere.md#有限记录与结论)。现有[原格中心自旋判据](front/center.md)，仍缺下盖。
+* 状态为研究中。**尚未证明 C**。在所列同题候选前提下，完整 C 等价于[原格一枚自旋和单盘的实矩阵不等式](glide/site.md#原格定义)，也等价于[半球主平方根读数趋于一](glide/hemisphere.md#有限记录与结论)。现有[中心与无穷远夹角判据](front/rim.md)，仍缺取等。
 
 ## 复用入口
 
@@ -307,3 +307,13 @@ $$
 $$
     [半壳条件分解](glide/area.md)和 t16w [单镜差](../20261211-conformal-locality/fold/vector.md)给去面窗的原格误差 (5)。12 同期另有[全正阶周长界](../20261212-ising-12-scale-flow/area.md)。[带宽](glide/bandwidth.md)保留原假设。[盘外单磁](isolate/exterior.md)说明仅用线性磁测试缺少跨质量配对。真实原格反向界未获。
 * [单枚热能](ray/half.md)、[弦](ray/chord.md)及[Stieltjes 余量](ray/stieltjes.md)保留各自的图极限和非退化要求。[联合角阶](pencil/joint.md)给 $D^w|MS|^s$ 的两条限制 $w+2s<5/3,\ w+4s<2$。类空转移见[纵向读数](circle/longitudinal.md)、[类空采样](circle/spacelike.md)、[矩形](infinite/rectangle.md)、[双线性](infinite/bilinear.md)及[平面](infinite/plane.md)，未排除全部位置原子。
+
+## 盘缘、无穷远与切楔一阶
+
+`ising-02`，2026-12-12 01:59 PST。批次 `af1a5f83`、`f650afb6`、`42959f62`。模型和完整量词同页首。各页上游全按候选输入使用，未证明完整 C。
+
+* [原格远点 (1)–(5)](front/remote.md)用 t16w [真实面分歧臂 (1)](../20261211-conformal-locality/choice/comparison/arm.md)，在给定面环或两孔之外的整个面后，内外端图样对数赔率的真平均分别至多 $C p(R,s)$ 和 $C p(R,L)p(h,L)$，$p(r,t)=(r/t)g_t/g_r$。由鞅差的迹范数估计，远端一枚原格自旋的四分之一模范数统一为 $G(y)/g_R$ 阶，除以该量后在 Hilbert–Schmidt 范数有幂余。[两枚实矩阵 (1)–(6)](front/dual.md)给极限的半径夹逼，另用固定点的真面反演。03 将此平均臂与 07 的双滤过并用，得[两环互信息首项](../20261211-ising-c4-03-even-channel/annulus.md)。保留其余上游和严格分离条件。
+* [盘缘 (1)–(6)](front/rim.md)给圆心与距缘 $h$ 磁点的交叉配对 $1+O_\eta(h^{1-\beta-\eta})$，用 12 [模条带 (4)](../20261212-ising-12-scale-flow/cone/recovery.md)和高阶消矩窗。原格 $X_R=\rho^{1/4}M\rho^{1/4}/g_R$，$Z_R=g_R\rho^{-1/4}(\ell(W_{ab}))_{ab}\rho^{-1/4}$，上标负幂在零谱取零，$\ell$ 为无穷远磁荷。内积恒一，平方范数记为 $\Gamma_R,\Xi_R$。**完整 C 等价于 $\Gamma_R\Xi_R\to1$，亦等价于 $\limsup\Xi_R\le1$**。仍缺上盖。另一判据是连续盘中心所在行在中心取最大值。
+* [一阶奇导数与反例](glide/tangent.md)、[实单位球的正热时紧性](glide/compact.md)、[分质量严格差 (1)–(4)](glide/shellgap.md)、[跨方向词](glide/sector.md)和[指定两楔 (1)](glide/angle.md)均用增广盘或其比较图。分质量实网即使纯幂，中心配对也可严格小于一。实际模型和该比较图有共同正差，一切单楔线性和增加一对预定夹角 $\theta\in(0,\pi)$ 的有限乘积测试即有严格增益，尚未下盖到一。
+* [截锥](isolate/cap.md)、[两侧相加下盖](isolate/tangent.md)及[等式 (1)](isolate/derivative.md)确定以楔为极限的大盘四分之一模范数一阶。对固定内点的[混合 (1)–(4)](isolate/mixed.md)，相对于反演距离的二点，一阶差为 $-4cL P_X(r,w)$，$c$ 是直径倒数。[对易侧和实模时间](isolate/opposite.md)保留两光方向。12 核了边端推进并另有[压力严格性](../20261212-ising-12-scale-flow/pressure.md)及[光动量分解](../20261212-ising-12-scale-flow/cone/fiber.md)。[负抛物线 (7)–(9)](pencil/drift.md)说明多点单磁实窗仍可能漏掉内部长度，见[接续](pencil/recovery.md)。
+* [临界残数](ray/residue.md)和[加权半轴](ray/extension.md)把单磁 Stieltjes 余项变成两份平方。辅助方向取零足以得到固定点，未证明取零。[类空对角 (1)–(8)](circle/trace.md)与[角空间](infinite/range.md)、[实能量带](infinite/slab.md)、[移动远荷 (1)–(8)](infinite/shift.md)把位置原子问题送到一条挪去旁观动量的零壳。这里上游有严格的能带和移窗顺序，尚不排除零壳。
