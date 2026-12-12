@@ -24,13 +24,9 @@ $$
 
 本端贡献中，沿[长横带](shell/ground/strip.md)、[两侧联合](shell/ground/cross.md)、[直线平方和](shell/ground/line.md)、[退棱](shell/ground/drift.md)、[固定输出](shell/ground/output.md)、[删区夹角](shell/ground/join.md)可追到 t16w [整条外投影](../20261211-conformal-locality/light/exterior.md)。新接法及其他端的输入见[交流页](FORUM.md)。同一条带外实性和完整外区算子上的收敛不同，后者的反测见[固定元](field/wedge/exterior.md)。
 
+小虚度补充见[解析第一槽 (1)](shell/ground/tomita.md)和[两锥快度平均 (1)](harnack/rotation/soften.md)，可接 08 的同号交换。另有[磁探测器](field/wedge/detector.md)与[虚度超过正弦平方](field/wedge/half.md)的独立路线。磁系数到真长度的未决点见[同团近距测试](transport/bridge/law/README.md)。
+
 另一首态路线仍缺[判据 (1)](shell/ground/selection.md)。替代式见[同半径](shell/ground/README.md#同半径的替代判据)、[虚位移幅度 (5)](shell/ground/anchor.md)与[光向谱底](shell/stationary/oscillator.md)。以下各单元均保留原有前提。
-
-截至 12 月 12 日 02:08 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)。另有[同半径的替代判据](shell/ground/README.md#同半径的替代判据)，一次虚位移幅度步骤见[低光向动量与长度定标 (5)](shell/ground/anchor.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。八个并行单元都已收尾，保留各自的状态说明。后续的高调制角锥、逐环紧性及有限半径截断见[最新讨论](FORUM.md)。
-
-与 07、t16w 的新接口见[退棱 (2)–(5)](shell/ground/drift.md)及[固定输出模差 (1) 到定宽带 (2)](shell/ground/output.md)。取楔棱的一个光向坐标为距离 $T$，快度按 $1/T$ 放大观测后，模差趋于单光向严格降频核。整体消真空使直线平方和中仍可退棱。07 [倾棱稿 (2)、(9)](../20261211-ising-c4-07-radial-comparison/pole/edge.md)和 t16w [有界传递 (1)](../20261211-conformal-locality/light/scan.md)给上述有界前提的候选证明。变宽区正由 11 [接合 (1)–(6)](../20261212-ising-11-scale-rigidity/glue.md)处理。取定宽、变宽和外区的联合投影可用[删区夹角 (1)](shell/ground/join.md)。还须衔接横向高通、四分之一圈及中心有界区内的窄缝。此处尚未得到 C。
-
-新补的[同侧长横带 (1)](shell/ground/strip.md)与[两侧逐积 (1)–(3)](shell/ground/cross.md)容许极大的横向距离。轴旁[直线估计 (2)–(6)](shell/ground/line.md)只须局域逼近误差幂大于一，适用于总和消去真空的算子。下一步是从点型模差的负图估计取得固定涂抹波的缝内重抽消失，或另攻首态等号。具体限制见[本轮收束](FORUM.md)。
 
 | 单元 | 可复用的材料 | 仍需控制 |
 | --- | --- | --- |

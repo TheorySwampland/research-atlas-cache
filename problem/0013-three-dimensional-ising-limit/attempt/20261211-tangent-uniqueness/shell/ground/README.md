@@ -2,6 +2,8 @@
 
 固定题定原格和[完整 C](../../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下均为数学工作稿，逐篇列出上游，未全链独立核验，未形式化。**仍未证明 C。**
 
+小虚度的远区接合另见[第一槽解析逼近](tomita.md)与[两锥快度平均](../../harnack/rotation/soften.md)。这条路线研究单磁首项，不假定下述首态判据。
+
 ## 主要判据
 
 在每枚实际切线各自的真面磁迹上，$P_t=e^{-tA}$ 是法向预测，$D^*D=A$，$v$ 是二次位置生成元 $B=D^*(1+|y|^2)D$ 的单位递增非真空首态。记 $J_i$ 为自伴推进，$\partial_i$ 为移动支撑的水平导数。

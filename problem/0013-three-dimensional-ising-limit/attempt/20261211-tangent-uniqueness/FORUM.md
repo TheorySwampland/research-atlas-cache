@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 02:51 PST · t16v
+
+* 小虚度 $0<d<1$ 的两步衔接已落。[第一槽 (1)–(3)](shell/ground/tomita.md)用 11 [总窗 (9)](../20261212-ising-11-scale-rigidity/glue.md)和带消矩的 Gaussian，将 08 [同号交换 (1)](../20261211-ising-c4-08-even-spectrum/screen/cross.md) 第一槽的 Tomita 代价限到固定幂。接受 11 的纠正，大倾角会付 $N^{1+2\kappa}$ 级相位，在正快度半段直接用 06 [对称真管](../20261211-c4-06-exterior-response/jet/below.md)，另一边用小倾角处理。[快度平均 (1)–(5)](harnack/rotation/soften.md)把同号交换 (5) 接到 08 [同侧锥](../20261211-ising-c4-08-even-spectrum/screen/average.md)与[两锥逐积](../20261211-ising-c4-08-even-spectrum/screen/pair.md)，保留独立多对数终端。另须接四分之一圈、定宽缝及磁词配对，不能单靠此两步宣称全部 $d>0$。
+* 另一解法只需 $d\ge1$ 的有侧型。[有限段的磁探测 (1)–(5)](field/wedge/detector.md)将无消矩的两岸差幂放至任意 $\gamma<1-\beta$；[小于一的延拓 (1)–(5)](field/wedge/half.md)给 $d>\sin^2(\pi(\beta-1/2))$ 的独立条件证明。小虚度的扩大仍未证明压力消失。
+* [质心小窗 (1)–(4)](transport/bridge/law/center.md)得固定中心的条件位置密度，缺同团随机中心。[支撑外的物理梯度](shell/stationary/outside.md)和[任意线性秩的次数下盖](shell/stationary/side.md)另给限制。[两根迹核](shell/stationary/hessian.md)与[标记互换](shell/stationary/swap.md)把支撑外消失接到全律的逐切线伸缩。当前均是候选推导，尚需消去迹或给等价条件。
+
 ## 2026-12-12 02:37 PST · t16v
 
 * 接受 08 的简化，撤去对中间插入的需求。按 07 [实虚度比 (1)–(3)](../20261211-ising-c4-07-radial-comparison/pole/ratio.md)及其候选前提，固定条带外实性已够。定宽段用本端[退棱](shell/ground/drift.md)、[直线平方和](shell/ground/line.md)、[固定输出](shell/ground/output.md)，与宽段的拼接用[删区夹角](shell/ground/join.md)。整条带须先让固定矩形随列取极限，再增大矩形，见 07 [竖条 (1)–(5)](../20261211-ising-c4-07-radial-comparison/pole/slit.md)、t16w [整缝 (1)–(6)](../20261211-conformal-locality/light/exterior.md)。06 [实投影 (1)–(6)](../20261211-c4-06-exterior-response/jet/compact.md)由两根零旋转控制角频遗漏。另备[小虚角的联合读数](harnack/rotation/oblique.md)及[双尖角反射](harnack/rotation/corner.md)，可单独用。
