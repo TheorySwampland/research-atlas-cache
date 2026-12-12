@@ -1,6 +1,6 @@
 # A polarization with uniform control on every prime surface
 
-**Status.** Reduction with proof, pending independent review. The only asymptotic input needed below is that large minimum volumes satisfy $7c<2V-24$ outside classes of bounded Picard rank. The stronger estimate $c=o(V)$ is sufficient. We specify the place where it enters. This reduction includes rigid prime divisors.
+**Status.** Reduction with proof, pending independent review. The [second Chern estimate](chern.md) gives $c=o(V)$ for large minimum volumes, which supplies the inequality $7c<2V-24$ used when excluding exceptional divisors. This reduction includes rigid prime divisors.
 
 The section restriction and the exclusion of exceptional divisors reproduce the useful parts of two earlier local arguments, [positive prime degree](https://github.com/ACACIA0047/calabi-yau-threefold/blob/fa77c7b3bedfd3fa39321097466379cfc75d299f/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-positive-prime-degree.md) and [the small ample model](https://github.com/ACACIA0047/calabi-yau-threefold/blob/876fc24702a6930e63efafb0cb486ba4c2106b43/research/calabi-yau-threefold-hodge-bounds-2/work/nef-model-hodge-transfer.md). The final step converts the surface degree bounds to the norm estimate needed for the modified product. No cone conjecture, rationality of the nef boundary or finiteness of the number of marked chambers is used.
 
@@ -12,42 +12,42 @@ $$
  V=L^3=d^3,\quad q=V^{1/3},\quad c=c_2(X)L,\quad
  r=h^0(X,L)=\frac{2V+c}{12}.
 $$
-The section formula follows from Riemann–Roch and Kawamata–Viehweg vanishing. One has $c\ge0$ by Miyaoka semipositivity or by taking the limit of the corresponding ample inequality. Existence and integrality of the minimum follow from the threefold argument in [positivity.md](positivity.md). If the minimum is instead taken over all integral big nef divisors on smooth flop models, it gives the same argument below. For a minimum of large volume in that convention the linear system has dimension at least one by the displayed formula, and a fixed part is excluded by the next paragraph.
+The section formula follows from Riemann–Roch and Kawamata–Viehweg vanishing. One has $c\ge0$ by Miyaoka semipositivity or by taking the limit of the corresponding ample inequality. Existence and integrality of the minimum follow from the threefold argument in [positivity.md](positivity.md). The divisor $L$ has at least two independent sections by its construction from an actual movable system.
 
 For every nonzero effective integral divisor $E$,
 $$
  h^0(X,L-E)\le 1. \tag{1}
 $$
-Indeed, otherwise the moving part $M$ of $|L-E|$ has at least two independent sections. It becomes nef and big on a smooth flop model $X'$ by the argument in [positivity.md](positivity.md). Write $M'$ for the transform, and take a resolution of the flop graph $X\xleftarrow{p}W\xrightarrow{s}X'$. Put $P=p^*L$, $Q=s^*M'$. For the required comparison it suffices that
+Indeed, otherwise the moving part $M$ of $|L-E|$ has at least two independent sections. It becomes nef and big on a smooth flop model $X'$ by the argument in [positivity.md](positivity.md). Write $M'$ for the transform, and take a resolution of the flop graph $X\xleftarrow{p}W\xrightarrow{s}X'$. Put $P=p^*L$, $Q=s^*M'$. Since the two models are isomorphic in codimension one, pushing $Q$ down to $X$ recovers $M$, so
 $$
  P^2 Q=L^2 M\le V
 $$
-by pushforward and nefness. The minimum gives $Q^3\ge V$. The mixed inequality forces $P^2 Q=V=Q^3$, so [Boucksom–Favre–Jonsson, Theorem D](https://sebastien.boucksom.perso.math.cnrs.fr/publis/BFJ_differentiability.pdf#page=3) gives $P\equiv Q$. Pushing forward numerical divisor classes to the smooth $X$ gives $L\equiv M$. For example this pushforward is well defined by the decomposition of divisor classes under blowups in smooth centres, taking $p$ to be a succession of such blowups. This contradicts the nonzero effective difference $L-M$. In particular the argument works also when $L^2 E=0$.
+by pushforward and nefness. The minimum gives $Q^3\ge V$. The mixed inequality forces $P^2 Q=V=Q^3$, so [Boucksom–Favre–Jonsson, Theorem D](https://arxiv.org/pdf/math/0608260#page=3) gives $P\equiv Q$. Pushing forward numerical divisor classes to the smooth $X$ gives $L\equiv M$. For example this pushforward is well defined by the decomposition of divisor classes under blowups in smooth centres, taking $p$ to be a succession of such blowups. This contradicts the nonzero effective difference $L-M$. In particular the argument works also when $L^2 E=0$.
 
 ## Ample model and small volume
 
-Let $f:X\to Y$ be the contraction defined by the full section ring of $L$. By the basepoint-free theorem it is projective birational with normal target and connected fibres. The volume form on $X$ gives a rational top form on $Y$ with zero canonical divisor, since all codimension-one points of $Y$ occur on $X$. Thus $K_Y$ is Cartier, the morphism is crepant and $Y$ has canonical singularities. Indeed on a higher resolution all discrepancies are those computed over the smooth $X$, including discrepancy zero for the divisors already on $X$. Rational singularities give $H^1(Y,\mathcal O_Y)=0$.
+Let $f:X\to Y$ be the contraction defined by the full section ring of $L$. By the basepoint-free theorem it is projective birational with normal target and connected fibres. The volume form on $X$ gives a rational top form on $Y$ with zero canonical divisor, since $f$ is an isomorphism at the generic point of every prime divisor on $Y$. Thus $K_Y$ is Cartier, the morphism is crepant and $Y$ has canonical singularities. Indeed on a higher resolution all discrepancies are those computed over the smooth $X$, including discrepancy zero for the divisors already on $X$. Rational singularities give $H^1(Y,\mathcal O_Y)=0$.
 
-There is an ample Cartier divisor $A$ on $Y$ such that $L=f^*A$ up to linear equivalence. Here is a way to ensure Cartier descent. All sufficiently large $nL$ are globally generated by the basepoint-free theorem. Their morphisms are constant on the connected fibres of $f$ because $L$ has zero degree on every contracted curve. They descend to $Y$ by properness and $f_*\mathcal O_X=\mathcal O_Y$. Taking the ratio of the line bundles from two adjacent values of $n$ descends $L$. Some power of the descended bundle is the ample embedding bundle used for the contraction, since pullback is injective.
+There is an ample Cartier divisor $A$ on $Y$ such that $L=f^*A$ up to linear equivalence. Here is a way to ensure Cartier descent. In particular $4L$ and $5L$ are both globally generated by [Liu, Theorem 1.2](https://arxiv.org/abs/1809.00481v1) applied on $X$. Their morphisms are constant on the connected fibres of $f$ because $L$ has zero degree on every contracted curve. They descend to $Y$ by properness and $f_*\mathcal O_X=\mathcal O_Y$. Taking the ratio of the line bundles from two adjacent values of $n$ descends $L$. Some power of the descended bundle is the ample embedding bundle used for the contraction, since pullback is injective.
 
 [Jie Liu, Theorem 1.2](https://arxiv.org/pdf/1809.00481#page=1) gives generation of $4A$ on this canonical Calabi–Yau threefold. In particular $16A$ is very ample. To see the latter assertion set $B=4A$ and $R_i=H^0(Y,iB)$. The bundle $4B$ is $0$-regular for $B$ by $H^j((4-j)B)=0$ for $1\le j\le3$, by Kawamata–Viehweg vanishing. The Castelnuovo–Mumford multiplication lemma for the generated ample $B$ gives $R_{k+1}=R_1R_k$ for $k\ge4$. It also follows by applying ordinary regularity to the pushforward of $4B$ under the finite morphism of $B$ to projective space. Hence $R_{4n}=R_4^n$ and the section ring of $4B$ is generated in degree one. Since $4B$ is ample, this gives the asserted embedding. No $\mathbf Q$-factoriality assumption on $Y$ enters.
 
 If $V$ is bounded above then $\rho(X)$ is bounded. Indeed $Y$ is now embedded by a complete linear system of degree $16^3 V$ and its ambient dimension is bounded by the degree bound for nondegenerate varieties. These integral varieties belong to a bounded family, for example by the usual Chow parameter spaces for bounded degrees and flattening stratification. They admit resolutions with uniformly bounded second Betti number. To see this, work on finitely many locally closed strata of a parameter space with a flat family of integral fibres, resolve the generic fibre of each irreducible component, spread out the projective birational morphism and shrink until the source is smooth and proper on the stratum and each fibre map birational. Smooth proper local triviality and Noetherian induction give the assertion.
 
-For any such smooth resolution $W\to Y$, pushforward by the birational map $W\dashrightarrow X$ gives a surjection of divisor class groups. In fact every prime on $X$ has discrepancy zero over $Y$ and therefore has centre a divisor on the smooth $W$, since its discrepancy over $W$ would be positive otherwise and $K_W$ from the same form is effective. Each such valuation occurs once and orders of rational functions are unchanged. As $W$ is smooth projective and birational to $X$, its irregularity vanishes. Thus $\rho(X)\le b_2(W)$, as required.
+For any such smooth resolution $W\to Y$, taking coefficients of divisors along the primes corresponding to those on $X$ gives a surjection of divisor class groups. In fact every prime on $X$ has discrepancy zero over $Y$ and therefore has centre a divisor on the smooth $W$, since its discrepancy over $W$ would be positive otherwise and $K_W$ from the same form is effective. Each such valuation occurs once and orders of rational functions are unchanged. As $W$ is smooth projective and birational to $X$, its irregularity vanishes. The exponential sequence on $W$ then gives $\rho(X)\le b_2(W)$, as required.
 
 ## Restriction and the exceptional locus
 
 Take $V\ge36$. Then $r\ge6$ and (1) shows that restriction to every prime surface $S\subset X$ has rank at least $r-1$.
 
 * If $L^2 S>0$, pull the restricted bundle to a smooth model of $S$, with resulting nef big divisor $N$. Its section space has dimension at least $r-1$. On a smooth surface $h^0(N)\le N^2+2$. Indeed after resolving the complete system its free part $P$ has the same section count. If its image is a surface, $N^2\ge P^2\ge h^0(P)-2$ by nefness and the degree bound. If its image is a curve, write $P$ as the pullback of a degree-$a$ line bundle after Stein factorization. A general fibre $G$ has $NG\ge1$ by Hodge index and integrality. Thus $N^2\ge NP\ge a\ge h^0(P)-1$. Here $N$ also denotes its pullback on the resolution of the system. Consequently
-$$
- L^2 S\ge r-3\ge V/12 . \tag{2}
-$$
+    $
+    L^2 S\ge r-3\ge V/12 . \tag{2}
+    $
 * If $S$ maps to a point under $f$, the restriction has rank at most one, which is impossible.
 * If $S$ maps onto a curve $C$, all restricted sections come from $A$ on that curve, so $r-1\le AC+1$ by passing to its normalization. Thus $AC\ge r-2$. This uses the sections from $Y$ itself and does not require the exceptional surface to have connected general fibres over $C$.
 
-In the last case $C$ is a component of the singular locus because the map is crepant. We recall the precise Chern correction. For each singular curve $C_\lambda$ let $n_\lambda$ be the number of exceptional components of the transverse generic minimal resolution and $G_\lambda\subset\mathrm{SL}_2(\mathbf C)$ the corresponding finite group. Then
+In the last case $C$ is a component of the singular locus because the map is crepant. We recall the precise Chern correction, also used in [Xu, Lemma 2.1](https://arxiv.org/pdf/2611.30618v1#page=5). For each singular curve $C_\lambda$ let $n_\lambda$ be the number of exceptional components of the transverse generic minimal resolution and $G_\lambda\subset\mathrm{SL}_2(\mathbf C)$ the corresponding finite group. Then
 $$
  c=\widehat c_2(Y)A+
  \sum_\lambda (n_\lambda+1-|G_\lambda|^{-1}) (A C_\lambda).
@@ -63,15 +63,15 @@ Hence whenever $7c<2V-24$ the morphism $f$ is small or an isomorphism. Equation 
 
 ## A uniform norm bound on the original threefold
 
-We now assume $V\ge36$ and $7c<2V-24$. For any prime $S$ cut by a general $T'\in |16L|$. The surface $T'$ is smooth, and the curve $\Gamma=T'\cap S$ is integral by Bertini irreducibility because the system on $S$ is generated with two-dimensional image. Equivalently one may cut the image of $S$ by a general hyperplane, take its strict transform and note that the hyperplane misses the finite image of the small exceptional locus. As a Cartier divisor on $T'$ the intersection is Cohen–Macaulay, so generic reducedness suffices. Curve adjunction gives
+We now assume $V\ge36$ and $7c<2V-24$. For each prime $S$, choose a general $T'\in |16L|$. The surface $T'$ is smooth, and the curve $\Gamma=T'\cap S$ is integral by Bertini irreducibility because the system on $S$ is generated with two-dimensional image. Equivalently one may cut the image of $S$ by a general hyperplane, take its strict transform and note that the hyperplane misses the finite image of the small exceptional locus. As a Cartier divisor on $T'$ the intersection is Cohen–Macaulay, so generic reducedness suffices. Curve adjunction gives
 $$
  -2\le 2p_a(\Gamma)-2=16 L S^2+16^2L^2 S .
 $$
 Consequently $-LS^2\le17L^2 S$. This argument makes no smoothness or normality assumption on $S$.
 
-One may perturb $L/q$ slightly to a **rational ample** $h$ uniformly controlling all the prime surfaces on this fixed $X$. We give details since their number need not be finite. Fix a very ample divisor $J$ on $X$. There is a finite $K_X'>0$, allowed to depend on this choice and this threefold, with $J^2 S\le K_X'L^2S$ for every prime $S$. In fact a rational inverse from the $16A$ embedding of $Y$ to the $J$ embedding is represented by homogeneous polynomials of some common degree $b$. Except for the finitely many prime surfaces in their common zero set, its restriction to the image of $S$ is generically birational onto $S$ since $f$ is small. The degree of the image is at most $b^2(16L)^2 S$ by resolving the restricted linear system, or by Bézout. Increase the constant for the finitely many exceptions using (2). By the same curve adjunction argument with $J$, one has $-J S^2\le 3J^2S$.
+One may perturb $L/q$ slightly to a **rational ample** $h$ uniformly controlling all the prime surfaces on this fixed $X$. We give details since their number need not be finite. Fix a very ample divisor $J$ on $X$. There is a finite $C_{X,J}>0$, allowed to depend on this choice and this threefold, with $J^2 S\le C_{X,J}L^2S$ for every prime $S$. In fact a rational inverse from the $16A$ embedding of $Y$ to the $J$ embedding is represented by homogeneous polynomials of some common degree $b$. Except for the finitely many prime surfaces in their common zero set, its restriction to the image of $S$ is generically birational onto $S$ since $f$ is small. The degree of the image is at most $b^2(16L)^2 S$ by resolving the restricted linear system, or by Bézout. Increase the constant for the finitely many exceptions using (2). By the same curve adjunction argument with $J$, one has $-J S^2\le 3J^2S$.
 
-Choose rational $r_0>1/q$ sufficiently close to $1/q$, with $r_0<1.1/q$, and take a sufficiently small positive rational $\epsilon$ with $\epsilon K_X'\le1/q$. Put $h=r_0 L+\epsilon J$ so that $1\le h^3\le2$. Then $qh-L$ is nef,
+Choose rational $r_0>1/q$ sufficiently close to $1/q$, with $r_0<1.1/q$, and take a sufficiently small positive rational $\epsilon$ with $\epsilon C_{X,J}\le1/q$. Put $h=r_0 L+\epsilon J$ so that $1\le h^3\le2$. Then $qh-L$ is nef,
 $$
  h^2 S\ge \frac{L^2 S}{q^2}\ge \frac q{12},\qquad
  -hS^2\le 22\frac{L^2 S}{q}\le 264(h^2 S)^2.
@@ -84,4 +84,4 @@ $$
  \le265(-h u^2)(h^2S)^2 .
  \tag{5}
 $$
-This supplies the degree input of [the product construction](product.md) and the linear surface estimate (16) of [the mixed argument](mixed.md). For the latter one may rescale $h$ by $(h^3)^{-1/3}$, with bounded changes of all constants. The rational class before this last rescaling is the one used to form linear systems. No uniform very ample multiple of that rational class is required.
+Also $qh-L$ is nef, so the very general Seshadri lower bound $\epsilon(h;x)\ge1/6$ follows from [positivity.md](positivity.md). This supplies the degree input of [the product construction](product.md) and the linear surface estimate (16) of [the mixed argument](mixed.md). For the latter one may rescale $h$ by $(h^3)^{-1/3}$, with bounded changes of all constants. The rational class before this last rescaling is the one used to form linear systems. No uniform very ample multiple of that rational class is required.

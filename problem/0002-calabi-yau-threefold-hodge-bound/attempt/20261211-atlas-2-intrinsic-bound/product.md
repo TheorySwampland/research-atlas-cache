@@ -1,13 +1,15 @@
 # Clearing divisorial base conditions on two modified factors
 
-**Status.** Proposed geometric lemma for the Picard-number argument, pending independent review. It assumes the lower bound for degrees of prime divisors stated below. The construction leaves possible three-dimensional centres dominating one factor, described in the last section.
+**Status.** Paper proof for the Picard-number argument, pending independent review. Starting from [the polarization](selector.md) and [the diagonal system](diagonal.md), we construct the two factor systems used in [the multiplicity estimate](multiplicity.md) and [the adjoint construction](adjoint.md).
 
 ## Input
 
-Let $X$ be a smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$. Fix a rational ample class $h$ with $1\le h^3\le2$, a big nef Cartier divisor $L$, and $q=(L^3)^{1/3}$. Suppose that
+Let $X$ be a smooth connected complex projective threefold with $K_X\simeq\mathcal O_X$. In this note $X_1,X_2$ denote the original copies of $X$ and $U_i$ their modifications. Fix a rational ample class $h$ with $1\le h^3\le2$, a big nef Cartier divisor $L$, and $q=(L^3)^{1/3}$. Suppose that
 
 * $\ell L$ is generated and its morphism is immersive at the generic point of every prime divisor, with $\ell$ a fixed positive integer.
 * $h^2 S\ge c q$ for every prime divisor $S$ and $Cqh-L$ is nef, with $c,C>0$ fixed.
+
+These are the conclusions of [selector.md, (2)–(4)](selector.md#restriction-and-the-exceptional-locus) with $\ell=16$, $c=1/12$ and $C=1$ for sufficiently large $q$. The letter $c$ here is a degree constant.
 
 Write $P=\operatorname{Bl}_\Delta(X\times X)$ and let $E$ be its exceptional divisor. Given fixed positive rational $a_1,a_2,\tau$, suppose that in some sufficiently divisible degree $m$ a linear system
 $$
@@ -49,7 +51,7 @@ There are three relevant properties.
 
 ## Passing to the product model
 
-Choose principalizations $\rho_i:U_i\to X$ of the two base ideals, smooth and projective, isomorphic outside their zero loci. Their exceptional sets $R_i$ have image of dimension at most one. Put $h_i=\rho_i^*h$, write $mB_i$ for the effective exceptional fixed divisors, and write
+Choose principalizations $\rho_i:U_i\to X$ of the two base ideals, smooth and projective, isomorphic outside their zero loci. For the subsequent adjoint argument choose the principalizations in [the proof of the multiplicity estimate](multiplicity.md#principalization-and-covering-curves). Their exceptional sets $R_i$ have image of dimension at most one. Put $h_i=\rho_i^*h$, write $mB_i$ for the effective exceptional fixed divisors, and write
 $$
  M_i=a'_i h_i-B_i
 $$
@@ -59,61 +61,18 @@ For **every** $y'\in U_2$,
 $$
  \dim\{x'\in U_1\setminus R_1:(x',y')\in Z_0\}\le1. \tag{1}
 $$
-In fact, on the second factor perform $P_2$, divide by the fixed section and evaluate at $y'$. For some $P_2,s$ this gives a nonzero section of $ma_1 h$ on the original first $X$. Otherwise generation of $mM_2$ by the minimal tensor factor in property 3 would fail. The first-factor operators remain unrestricted, so property 1 proves (1). The argument interchanges the factors without any change.
+In fact, on the second factor perform $P_2$, divide by the fixed section and evaluate at $y'$. For some $P_2,s$ this gives a nonzero section of $ma_1 h$ on the original first $X$. Otherwise the evaluation functional after division would vanish on every contraction of $(1\otimes P_2)s$, hence on $W'_2$, contradicting generation of $mM_2$. The first-factor operators remain unrestricted, so property 1 proves (1). In particular, before making the modification on the first factor, the system on the original first $X$ evaluated at $y'$ has base of dimension at most one. The argument interchanges the factors without any change.
 
 The following conclusions refer to images on $U$.
 
 * Every component of dimension at least four of $Z_0$ is a product $G_1\times G_2$ of exceptional prime divisors of the two $\rho_i$. In fact a component meeting both complements of $R_i$ generically would have to dominate both factors by (1), hence is impossible by property 2 off the diagonal. If it lies in $R_2$ and is generically outside $R_1$, (1) gives dimension at most three. The remaining case lies in $R_1\times R_2$.
 * Away from the diagonal, a component dominant over $X_1$ and not over $X_2$ has dimension exactly three. If it is generically outside $R_2$, its second image must have dimension at least two by (1). If it lies in $R_2$, its second image on $U_2$ must again be a surface. Its second image on the original $X_2$ can then be a curve or a point.
 
-## Ample class and support
+## Adjoint input
 
-Take a smooth common resolution $\nu:Y\to U$ principalizing $Z_0$ and dominating $P$, with simple normal crossings for the exceptional support. Use the ordinary blowup of the diagonal where both $\rho_i$ are isomorphisms, followed there by a resolution supported on the remaining base after division by the diagonal power. More precisely, one can first resolve the closure of the ordinary diagonal in $U$ by embedded resolution preserving its smooth open over $X\setminus(\rho_1 R_1\cup\rho_2 R_2)$, blow up that smooth strict transform, then principalize the remaining diagonal ideal and the remaining base ideal. Use log principalization with the preceding exceptional boundary. Extra centres needed only over the bad part of the diagonal map to the locus
+For [the adjoint construction](adjoint.md), start with the diagonal system of order $1/4$ after [simultaneous differentiation](mixed.md#removing-a-codimension-two-centre-in-the-first-blowup). In degree $m$ take the span of products of ten of its sections. Keeping denominator $m$ multiplies the two factor coefficients by ten and gives $\tau=5/2$. The base support on $P$ after subtraction of the indicated diagonal power is unchanged. For large $q$ we may and do choose $\kappa_1+\kappa_2<1/4$, whence
 $$
- \{(x',y'):\rho_1 x'=\rho_2 y'\in \rho_1 R_1\cup\rho_2 R_2\}.
+ t=2+s,\qquad 1/4<s<1/2.
 $$
-Within this set any four-dimensional irreducible subvariety is a product of two exceptional surfaces over the same point. Indeed a threefold birational morphism has fibres of dimension at most one over the generic point of any curve. At the good part of the diagonal the remaining base misses the generic point of $E|_S$ for every $S$. One may start with log resolutions of the two factor ideals with simple normal crossings exceptional support, so the product boundary requires no extra centres off the indicated loci.
 
-Let $F$ be the divisor above the generic point of $\Delta$. The base divisor of the transformed $V'$ divided by $m$ is $t F+Z_1$, with $Z_1\ge0$ exceptional for $\nu$ and with no component over the generic point of the diagonal other than the displayed $F$. Here the last statement concerns the actual base resolution chosen over the good open. In particular
-$$
- M_0=M_1+M_2-tF-Z_1
-$$
-is semiample on $Y$. Choose effective exceptional divisors $N_i$ and $N$ with $-N_i$ relatively ample for $\rho_i$ and $-N$ relatively ample for $\nu$. For a sequence of blowups these can be chosen inductively by adding successively smaller positive multiples of the next exceptional divisor to the previous pullback. Zero is allowed for an identity map. Choose sufficiently small positive rational $\epsilon_i$ and $u$ so that
-$$
- J_i=h_i-\epsilon_i N_i,\qquad J_1+J_2-uN
-$$
-are ample on the respective spaces $U_i$ and $Y$. Put
-$$
- D_i=M_i+h_i+J_i,\qquad A_i=M_i+D_i+J_i=2M_i+h_i+2J_i.
-$$
-Both are ample on $U_i$, with $D_i\ge h_i$ and $A_i\le 2D_i$ in the nef order. On $Y$ define
-$$
- \begin{split}
- D&=M_0+D_1+D_2+(J_1+J_2-uN)\\
-  &= A_1+A_2-\tau' F-Z,\qquad
- \tau'=t+u\,\operatorname{ord}_F N,\qquad
- Z=Z_1+u(N-\operatorname{ord}_F(N)F).
- \end{split}\tag{2}
-$$
-We can take $\tau'\in[\tau/2,2\tau]$. In smooth representatives $D\ge D_1+D_2\ge h_1+h_2$, by choosing the positive and semipositive summands separately on their indicated spaces. Volume monotonicity gives
-$$
- \int_Y D^6 \le 20 A_1^3 A_2^3
- \le 20(2a'_1+3)^3(2a'_2+3)^3 (h^3)^2 .
-$$
-All lower and upper comparisons used here are independent of the number of blowups and of the sizes of the small corrections.
-
-The centre of any $\nu$-exceptional divisor other than $F$ either has dimension at most three or is a product of two exceptional surfaces on $U$. At a general first coordinate, the ordinary exceptional plane of the diagonal is unchanged. Its normal bundle in the threefold fibre is $\mathcal O_{\mathbf P^2}(-1)$, and the restriction of $D$ to this plane is $\tau'$ times the hyperplane class. This follows because no further centre dominates the diagonal and all $\rho_i$ are isomorphisms near this coordinate.
-
-## A useful vanishing and the remaining centre
-
-Let $e_j$ be a basis of the primitive real divisor classes on $X$ orthonormal for $-h(-)(-)$, of size $r>0$. Use subscripts on these classes to indicate pullback from the original copies and put $Q=r^{-1}\sum_j e_{j,1}e_{j,2}$. For every $L_2\in H^{1,1}(U_2)$ one has
-$$
- \int_Y Q\,h_1\,D^2\,\nu^*L_2=0. \tag{3}
-$$
-In fact $(\tau' F+Z)$ is exceptional for $\nu$. The only terms in $\nu_*D^2-(A_1+A_2)^2$ can be supported in dimension four, hence on products of two exceptional surfaces. There $h_1 e_{j,1}$ restricts to zero since the first original image has dimension at most one. In the remaining product integral the only possible term by bidegree uses $A_1 A_2$, and $h_1 e_{j,1} A_1=0$ as an intersection number on $U_1$ by primitivity and the exceptional nature of $B_1,N_1$. This proves (3), and similarly with the two sides interchanged. The same pushforward calculation allows arbitrary total pullbacks from the two factors to be tested by the product expression. For a test from $U_1$ the result need not vanish.
-
-Equation (3) does not apply to every exceptional prime of $\nu$ dominating $X_1$. For instance, $W\subset U_1\times G_2$ with $\dim W=3$, where $G_2\subset U_2$ is exceptional over a curve $C\subset X_2$, could dominate both $U_1$ and $G_2$. Its generic fibre over $U_1$ is finite. Its image on the original product can be a graph or a multivalued correspondence over $X_1$. The fibre over a general $c\in C$ maps to a surface cycle $S_c$ on $X_1$. If $W$ pushes forward to the original product with this multiplicity included, then
-$$
- \int_W Q h_1 = \frac1r \sum_j (h e_j S_c)(e_j C).
-$$
-This follows by factoring the second projection through the normalization of $C$ on a resolution of $W$. A point as second original image instead gives zero. In particular, (1) excludes divisorial fibres over $G_2$ outside $R_1$ but does not by itself make the displayed trace vanish. The case of a centre dominant over $X_1$ with second image a nonexceptional surface is also allowed by (1). Any application requiring all remaining centres to be proper on both sides needs an additional argument.
+Let $\mathcal V$ denote $V'$ on $U$ after division by $m(B_1+B_2)$. Its class is $m(M_1+M_2)$ and its base is $Z_0$. At the generic point of the diagonal and over the generic point of every prime in that diagonal, the factor modifications are isomorphisms, so property 2 gives precisely the required order and initial-symbol conditions there. Equation (1) gives the fibre dimension condition. [The multiplicity estimate](multiplicity.md) supplies the remaining condition at the possible three-dimensional components dominant on one side.
