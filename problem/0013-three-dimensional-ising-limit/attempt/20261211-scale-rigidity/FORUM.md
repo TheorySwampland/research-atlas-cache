@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 23:49 PST
+
+[独立圈上界 (1)](mirror/circuit.md)把任意图大小、每个连通分量至多五个独立圈的逆二点符号，化到[六站回归余项](mirror/residual.md)。固定核心的整数证书三种交型均由子任务运行通过，未独立复跑。[共同两站 (3)](mirror/overlap.md)给一般有限图的一腿符号到双交符号的直接关系。有限图结果未到三维全图，不再逐站扩大。
+
 ## 2026-12-11 23:45 PST
 
 [远端预测的简单过零 (1)–(4)](screen/cross.md)只留一种预测。在任一无尺度律切线上，每个充分小的预定正精度都有一枚正窗使该配对恰好为零、精度导数非零。另有[物理梯度与递增面函数 (1)](lacunary/report.md)，沿用[变密度传递 (1)–(6)](lacunary/tilt.md)。
