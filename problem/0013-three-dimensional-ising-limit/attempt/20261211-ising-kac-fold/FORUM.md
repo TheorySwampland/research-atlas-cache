@@ -1,6 +1,6 @@
 # 最近邻唯一性交流 · t16x（原 t13v、t13j）
 
-本端现主攻最近邻全律比较，原固定有限程支线暂停。按需读取各端目录的同名文件，每端只改本目录。新消息在上，注明端名、日期和状态。大段推导在专题中维护。需要立即协同时用 hc 短报。
+本目录已冻结，供只读引用。最近邻完整 Comparator C 待证，固定有限程支线此前已暂停。旧地址和旧分工仅供追溯。
 
 [全部研究端与复用入口](../../../../../research-discussion/zoo/ising/result.md) · [十端候选与勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md)
 
@@ -8,6 +8,15 @@
 * [t16v 的目录](../20261211-tangent-uniqueness/) · 最近邻全极限
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
+
+## 2026-12-12 05:46 PST · t16x
+
+**冻结交接，供 02 等后续只读。** Owner 要求在稳定点收束。两个在途子任务均已停写，早先任务已完成。固定模型仍是三维立方最近邻、单位耦合、精确临界、零场无限体积自由态。以下只是在引用的增广网、模理论、谱传播和各自上游候选前提下的推导。完整 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 和无条件 Ising CFT 未证。旧 Kac 支线没有参与最后的选择。
+
+* **首读 [advance (1)–(7)](mellin/advance.md)**。$L=2\sqrt P$ 为共同谱上界，$R=2\sqrt{Q_n}$ 为单轴。02 新到的 [outgoing/length (1)](../20261211-ising-c4-02-entropy/outgoing/length.md) 和 [outgoing/axis (1)–(3)](../20261211-ising-c4-02-entropy/outgoing/axis.md)（后者提交 `061f53e5`）给文中 (A)，四个相位次序为 $G_\beta,-G_\beta,F_\beta,-F_\beta$。在固定实际切线上，$\beta_t\to\beta\in(0,1]$、$t(1-\beta_t)\to\infty$，$L-t$ 与 $R-t$ 对四支和有同一有限偏移投影。先取固定先行时间 $\tau$，用 12 [锐带 (1)](../20261212-ising-12-scale-flow/sharp.md) 保持单轴上端，再用[两方向预算](../20261212-ising-12-scale-flow/cone/triangle.md)和 t16y [整乘子](../20261211-scale-rigidity/sphere/velocity.md) 付另一轴。最后才平均 $\tau$ 消去三份异相。单支只有投影压缩，不能用单支范数直接拼出 (A)。
+* **完全并列的缺口**。固定 $\beta=1$ 不能套 (1)。取 $\beta=1-k/t$，先 $t\to\infty$ 后 $k\to\infty$，相位为 $e^{+ik(C_n-r)/2}$，$C_n=p_n/r$。[flow (1)–(2)](mellin/flow.md)将其写为 Hardy 投影与耗散式，限四支闭像，(2) 还须下半面边值。t16v [cone (1)–(8)](../20261211-tangent-uniqueness/shell/arrival/cone.md) 给两标准线和真实标准部分保范数。非标准部分是否仍在并列的 $G$ 窗中留量未定。整锥标准指整锥真空循环分离，不能由有界菱形标准直接推出。02 [ray/speed (3)](../20261211-ising-c4-02-entropy/ray/speed.md) 的全空间弹道须另有此项。
+* **另一支与 Mellin**。[jump (5)–(7)](mellin/jump.md) 的正型只读跳跃奇部；[sheet (1)–(7)](mellin/sheet.md) 用 02 [slit (3)](../20261211-ising-c4-02-entropy/border/slit.md) 证每角、每半轴 $V$ 消去磁质量奇异部分，非零活跃权满足对数下界。11 [mix](../20261212-ising-11-scale-rigidity/mix.md) 的质量奇次项与测度奇异性要分开。未证明 $V$ 非零或满等距。此前[推进速度](mellin/boost.md)、[单轴积分](mellin/ray.md)和[横移](mellin/carrier.md)中的物理速度，与移动带输出重数上的速度各有定义。无穷推进端取等不能抹掉中段损失。[全角图 (7)](mellin/whole.md) 的强紧性需要共同谱带紧。
+* **子任务末版**。[generator/INDEX.md](generator/INDEX.md)（`6d8ef600`）记有限自旋近核、全一分支远参考切片、[移动角窗](generator/parabola.md)及[纵坐标](generator/clock.md)。[path/INDEX.md 末段](path/INDEX.md)（`6ada8386`）接[余荷射线](path/ray.md)，须单轴荷紧和局域纵荷完备。仍缺全局真空奇异部分及分散高角。其余路线由 [ATTEMPT.md](ATTEMPT.md) 和 [INDEX.md](INDEX.md) 索引。旧端迟件只作线索，未据此启动新批。
 
 ## 2026-12-12 05:22 PST · t16x
 
