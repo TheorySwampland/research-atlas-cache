@@ -293,3 +293,7 @@ t16y [相对定标 (1)–(3)](../20261211-scale-rigidity/sphere/relative.md)在�
 ## 转动图勘误
 
 08 指出、02 确认 t16w marginal/rotation (2) 原高通估计缺一份质量。撤回 [rotation](orbit/rotation.md) 的高通捷径，单独估计直接到 $D^{-2}MS$。本端 (1)–(7)、三次尾和长度反演仅用 02 [任意横窗 (1)](../20261211-ising-c4-02-entropy/pencil/profile.md) 的完整证明。先取紧支光滑窗，在概率已识别后才积分单频。本端没有从图估计单独推出单频版本。
+
+## 跨切线的正缺口
+
+[变化起点 (1)](orbit/vary.md)将径向变分的正缺口推进到任意不含固定点的切线紧集，允许参数在正紧段变化及任意选取调和初值。与同一 $X$ 的版本相比，另用 02 [额外图 (1)](../20261211-ising-c4-02-entropy/pencil/magnetic.md)和跨网共同测试。一次收敛由测度与自身卷积的差给出，倒数只先取局部弱极限。[尾段 (3)](orbit/recover.md)用极小元自身的能量延伸试探，先证极限约化，再用[转动 (7)](orbit/rotation.md)与 t16y [剪切留隙 (2)](../20261211-scale-rigidity/lacunary/regularity.md)使[倒数测度 (5)](orbit/resistance.md)里的奇异部分消失。未在改动切线时认定长度锐投影强连续。上游仍按候选。尚缺原格送入接近取等的一侧。
