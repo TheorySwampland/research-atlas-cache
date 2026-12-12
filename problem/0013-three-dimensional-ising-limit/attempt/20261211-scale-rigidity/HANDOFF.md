@@ -14,6 +14,8 @@
 
 [长度投影和 02 磁压力 (1)–(5)](sphere/project.md)在单条切线上不经虚移即可使用。$V_X(d)$ 一项控制预解窗下磁指数、压力和全重数平方项，若为零就锁整场。10 [更换起始切线 (1)–(3)](../20261211-ising-c4-10-replica-coupling/orbit/moving.md)又给变化起点的带边下盖，需该稿的图核一致性。此处保留其候选状态。
 
+[实预解尾 (1)–(4)](sphere/weight.md)再由 03 的单向积分保留平方阶，得 $\Delta_X\ge c_J E_X(1)$。若 C 失败，02 [原格平衡 (1)](../20261211-ising-c4-02-entropy/front/balance.md)的回归测度可直接检测严格代价。下一步可尝试只在该测度下平均检测，留意其总质量可能无限。
+
 ### 首态的频率
 
 用 [07 首态趋面 (1)–(2)](../20261211-ising-c4-07-radial-comparison/exterior/record.md)及 t16v 的[统一谱隙 (3)](../20261211-tangent-uniqueness/harnack/rotation/count.md)。$A=D^*D$ 为物理生成元，$B_r=rA+r^{-1}D^*|y|^2D$ 用最大型域，$B=B_1$，$v$ 为其递增单位非真空首态，首谱为 $\lambda$。在去常数、去 $v$ 后令 $H=B-\lambda$，取 $a=\langle v,Av\rangle$，$k=(A-a)v$。以下 $\lambda$ 是首谱，不是磁指数。
