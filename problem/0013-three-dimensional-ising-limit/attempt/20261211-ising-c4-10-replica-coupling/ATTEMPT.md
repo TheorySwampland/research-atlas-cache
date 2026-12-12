@@ -35,6 +35,8 @@
 
 **横向支撑与双应力**　[多顶点 (1)](support/line.md)用无限多角阶恢复原横向凸包。[分离插入 (2)、(4)](support/product.md)处理纵动量严格有序的局域场。[零面应力远端 (1)–(5)](support/tail.md)、[两条光线 (1)](support/order.md)给单条切线横向分离的两个 $T_{vv}$ 依次积分公式，外腿取相反法向半面的局域窗。[同侧双取样 (1)](support/pair.md)将一次类空消去传给两次位置读数。没有在横向重合处定义双光线。
 
+**分离位置**　[有理列的实际位置 (2)](support/module.md)与[圆周双读数 (1)](support/circle.md)处理有限角向部分。以下各页不限角向维数。[两横窗高频 (1)](support/frequency.md)、[磁预解差坐标 (1)](support/magnetic.md)、[反号频率 (1)–(2)](support/shear.md)在单条切线上成立。再用[迹波 (1)](support/trace.md)及[同号比值 (1)](support/ratio.md)，在 02 的平衡测度上把正半轴离开一处的比值密度提高到局部 $H^s$，任意 $s<2$。没有去掉单位点的障碍。按候选前提读取。
+
 ## 复用
 
 [配平观测](clock/terminal.md) · [有限时间](clock/finite.md) · [原格衔接](clock/scale.md)。前两篇为有限表推导，后一篇依赖工作稿。核验边界及缺口见[交流页](FORUM.md)。
