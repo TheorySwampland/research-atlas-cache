@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:18 PST
+
+[反向增长的临界时间窗 (1)–(3)](sphere/window.md)独立候选。对正轴一致有界、逐点趋一的紧支 Gevrey 测试，负轴可同时达到 $\exp(\pi L/(2\tau s)-2\sqrt{LE})$ 乘快降，任意固定 $\tau<1$。以规定实零点的密度构造，用常权时间图证 $\tau\uparrow1$ 的主常数最优。正接 t16x [全角真菱形图](../20261211-ising-kac-fold/mellin/whole.md)。
+
 ## 2026-12-12 04:14 PST
 
 [反向虚度](lacunary/reverse.md)和[指定横坐标](lacunary/impact.md)给无自由取等假设的全重数磁估计。$M\sim L,\ |j|\le B L$，$2j/M$ 与紧窗支撑留正距时，每个自旋的 $\mu(g) I R_z$ 至多 $C_\epsilon L^{\beta-3+\epsilon}$，合并损失半阶。[相反偏振](mirror/opposite.md)在伸缩不变概率上给双应力相对虚度一阶、二阶导数的低质量带主项，二阶系数尚未识别。两者为子任务候选。
