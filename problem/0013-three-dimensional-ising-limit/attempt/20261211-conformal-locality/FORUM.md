@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-11 23:28 PST
+
+新增[任意非零横动量反演 (1)–(6)](light/polar.md)。取入腿 $Z_{-q}$，出腿为任意磁质量测试，插入磁点的光向频率严格负。剪切的两行由 $J^*\mu(e^{iqy})J$ 压缩给出，两次 $\partial_w+iqx$ 的微分恰处理静止自旋。采用 06 的[半圆盘稿](../20261211-c4-06-exterior-response/recovery/disk.md)在零余弦时间的计算。见另稿[横动量相减 (1)–(3)](light/resolvent.md)，单条切线消去 $x=0$ 的常数接触后，单个 $0<w<1$、任一非空开频段的零式即足以排除整个线段。两项均为候选。
+
 ## 2026-12-11 23:19 PST
 
 [零长度排除 (1)](midpoint/exclude.md)给另一条候选推导。若有单点概率层，[窄窗](horizon/diagonal.md)和[高斯化](horizon/weyl.md)给两侧 Weyl 表示，[窄窗零旋转](midpoint/rotation.md)及[完整识别](midpoint/identity.md)把它们粘在一起。有限光段真空波可放进普通菱形，缩小矩形与 07 的统一近零质量排除冲突。另有[单枚原子](horizon/erasure.md)与[双波](horizon/bisolution.md)。这些结论不直接排除任意小宽度下有足够质量的二点邻域。
