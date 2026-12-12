@@ -359,7 +359,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 
 ## 逐环增量使孔心损失同步
 
-[refill (1)](projection/refill.md) 给所有真网格的截顶荷比较，含格宽处，允许外表无界多近根。[activity (1)–(3)](projection/activity.md) 转成反正切增量，配合中央响应比较得到 [sync (3)](projection/sync.md)。原输入在任一侧能在中心增加小正量时另一侧也能，且 $d_Z,d_W$ 全部大半径可比。这里须按环上的真实增量计费，单看 $Y_D$ 本身会把没有新源的高荷下降段重复计入。续查对中央截顶荷的反向以及无损失情形的局部穿根。
+[refill (1)](projection/refill.md) 给所有真网格的截顶荷比较，含格宽处，允许外表无界多近根。[activity (1)–(3)](projection/activity.md) 转成反正切增量，配合中央响应比较得到 [sync (3)](projection/sync.md)。原输入在任一侧能在中心增加小正量时另一侧也能，且 $d_Z(LD)\lesssim d_W(D)\lesssim d_Z(D)$，见下文勘误。这里须按环上的真实增量计费，单看 $Y_D$ 本身会把没有新源的高荷下降段重复计入。续查对中央截顶荷的反向以及无损失情形的局部穿根。
 
 ## 去掉本地磁荷的截顶
 
@@ -368,3 +368,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 中心增量与两项级数
 
 [series (2)](projection/series.md) 给中央各圈归一磁荷有上盖时的双向级数。[delay (3)](projection/delay.md) 给固定平台时全部大半径的局部穿根差，中心可被任意小量推过首根即可。两条式子都不需一阶读数可积，但不该把只按常数倍比较的级数再相减。
+
+## sync 勘误
+
+撤回 177f976e 在无归一磁荷上盖时的无条件同半径双向比较。原式把反正切增量中的分母重复计算了一次。[订正版 (1)–(4)](projection/sync.md) 引 2794524d high (2) 得 $d_Z(LD)\lesssim d_W(D)\lesssim d_Z(D)$，仍同时判零。在大侧 $g_D J_W$ 有界时另有同半径比较。已直告 t13y、t180。
