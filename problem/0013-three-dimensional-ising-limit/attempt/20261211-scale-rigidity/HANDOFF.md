@@ -10,6 +10,8 @@
 
 [带边余量 (1)–(4)](sphere/stability.md)定量给出取等时的两份误差。固定尺度二点幂误差或任一高斯磁窗的长度微分误差，都能给锐上盖失效量的平方型下界。保留非零带边系数前提。
 
+最新的[跨尺度平均 (1)–(5)](sphere/detect.md)只用开管内的数据。非固定 $X$ 的统一正代价 $\Delta_X$ 不依赖输运历史的上盖常数，故允许稀疏坏尺度，且可用任意小的正次幂做平均。下一步重点是验证平均上盖或排除 $\Delta_X>0$。10 [两份角宽 (1)–(6)](../20261211-ising-c4-10-replica-coupling/orbit/sector.md)处理了末端首谱小于 $3/2$ 时仅用检测点范数的情形。在 (4) 后，若改算 $\widehat{D\psi}$ 的角上盖，右侧的 $u$ 应换为 $\sigma^{-1}$，水平截断导数付 $\sigma^2$，乘积仍至多 $u$。已向 10 反馈。
+
 ### 首态的频率
 
 用 [07 首态趋面 (1)–(2)](../20261211-ising-c4-07-radial-comparison/exterior/record.md)及 t16v 的[统一谱隙 (3)](../20261211-tangent-uniqueness/harnack/rotation/count.md)。$A=D^*D$ 为物理生成元，$B_r=rA+r^{-1}D^*|y|^2D$ 用最大型域，$B=B_1$，$v$ 为其递增单位非真空首态，首谱为 $\lambda$。在去常数、去 $v$ 后令 $H=B-\lambda$，取 $a=\langle v,Av\rangle$，$k=(A-a)v$。以下 $\lambda$ 是首谱，不是磁指数。
