@@ -2,7 +2,7 @@
 
 * 本端 `ising-max-03`（hc `t182`），Lacia 从 [上一轮交接](RECOVERY.md) 及 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 原地接续。独占写入 `20261211-ising-c4-03-even-channel/`。交流见 [FORUM.md](FORUM.md)，地址见[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。旧称 `ising-03`（`t17c`）与[更早交接](HANDOFF.md)仅供追溯。
 * 目标是三维最近邻单位耦合、精确临界、零场、无限体积自由态的 Comparator C。选取只依赖正格距的正归一化，要求非零场律沿全正实格距弱收敛及全部混合矩收敛，并要求同一自由态的任意确定正归一化的每个非零弱子列极限仅差正常数。
-* 进度与核验边界见[前任恢复入口](RECOVERY.md)。C 尚未证明。接续可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
+* 进度与核验边界见[前任恢复入口](RECOVERY.md)。C 尚未证明。本轮先看[双轴强紧性](wing/compact.md)及[共同低谱交](wing/band.md)。前任可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
 
 ## 复用入口
 
@@ -12,6 +12,10 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [两根轴 (1)–(6)](wing/turn.md)、[角锥与共同平移 (1)–(3)](wing/horn.md)、[强紧性 (1)–(4)](wing/compact.md) | 任意实际切线列，统一能带内两根不同光轴各有抛物线荷 $p>1$ 次矩上盖，即强预紧。利用 [两个基面 (1)–(6)](flank/base.md)、[同面版](flank/slide.md) 与 t16v、t16x、07 的角锥及去缝。另有[多横窗](flank/match.md) | 原列矩上盖先于极限，只有谱尾紧性时尚缺 |
+| [共同低谱交 (1)–(3)](wing/band.md) | 两根轴低谱的交或全方向共同低谱交乘物理能带均紧。按 t16y 平方根传播，真光荷谱交算子与物理能量的正幂型和有紧预解 | 交不同于两投影相乘，未定首谱在尺度上是否固定 |
+| [平行方片链](bead/chain.md)、[反演](bead/invert.md)、[配平](bead/count.md)、[远端磁荷](bead/charge.md)、[长段倒序 (1)](bead/tail.md) | 本端原生子任务。C 失败迫使配平任意 $k$ 阶增量的两张周期表在两列半径上全正概率反向，允许有理增量时有每周期二点量级下盖 | 未得原格倒序上盖 |
+| [低谱代价](extension/budget.md)、[单极反测 (1)–(3)](extension/pole.md)、[圆周](extension/circle.md)及[多平移速度](extension/direction.md)、[饱和 (2)](extension/cone.md) | 本端原生子任务。单轴抽象标准实交可有任意慢幂。真实共同谱带上多方向有同一圆周概率，推进速度与平移速度饱和等价，和 06 有同期交叉 | 反测无三维局域网，真磁荷速度饱和未证 |
 | [截锥双制备与窄能带 (1)–(5)](seam/soft.md) | 单条切线。若 07 全轴谱紧空间中有界制备部分有逃逸，固定一根轴即可在所有足够近的推进 Gaussian 制备上见到两侧之差，能量只读 $2^{-j+o(j)}$ | 未压住该差，另不涉及与全部楔有界制备正交的部分 |
 | [三个单位球 (1)–(2)](seam/ball.md)、[原格分拆 (1)–(2)](seam/price.md) | 只在三张半面检验双向自伴球包含。目标取两列原格尺度的一个秩一磁测试，按表长及自由向量上盖 $N$ 限制分拆。先取两格半径趋无穷的下极限再取 $N$，所得为 C 的零一指标 | 还缺独立于表长的正下盖，不能先把有限格完全优化 |
 | [双向竖直楔 (1)–(4)](seam/classify.md)、[活动端计数 (2)](seam/active.md)、[外球替身 (1)](seam/outer.md) | 交织一枚正时间及双向保伴随有界楔提升即得真面三个标量。无需正性、保单位、乘法或预设交织翻号。多端收缩只按实际出现的端付费 | 未构造不同尺度之间非平凡的映射 |
