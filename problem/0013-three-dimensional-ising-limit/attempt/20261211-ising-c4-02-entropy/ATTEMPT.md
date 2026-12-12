@@ -3,7 +3,7 @@
 * 研究端为 `ising-02`（`t17d`），本目录由该端独占。由 `e960a893` 原地接续，当前见[恢复页](RECOVERY.md)，前任见[交接页](HANDOFF.md)。Lacia 于 2026-12-11（太平洋时间）开始。
 * 目标为 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求沿全部正实格距收敛，含全部混合矩和任意确定正归一化的非零弱极限比较。不预设纯幂。
 * 路线从实际切线的局域代数、强次可加性与尺度流入手，寻找跨格距的单调量及其等号条件。同步考察尺度协变切线族内的缓慢漂移。
-* 状态为研究中。**尚未证明 C**。在所列同题候选前提下，完整 C 等价于[原格一枚自旋和单盘的实矩阵不等式](glide/site.md#原格定义)，也等价于[半球主平方根读数趋于一](glide/hemisphere.md#有限记录与结论)。反向上盖未证。
+* 状态为研究中。**尚未证明 C**。在所列同题候选前提下，完整 C 等价于[原格一枚自旋和单盘的实矩阵不等式](glide/site.md#原格定义)，也等价于[半球主平方根读数趋于一](glide/hemisphere.md#有限记录与结论)。现有[原格中心自旋判据](front/center.md)，仍缺下盖。
 
 ## 复用入口
 
@@ -294,3 +294,16 @@ $$
 * [窄带](isolate/strip.md)、[磁壳](isolate/improve.md)、[归一化 Ward](isolate/ward.md)、[近端壳](isolate/collar.md)及[复参数](isolate/sector.md)将迹余项与磁压力送到闭右半面的无穷回归。新增[条带 Poisson 权 (1)–(9)](isolate/poisson.md)。若 C 失败，每个 $0<T\le\pi/2$ 的压力 $D_X(1,T)$ 在一份只依赖磁二点的权下都严格正且可积。[小角相关](isolate/correlation.md)是独立计算。没有取得零或非正的上盖。
 * [天球形状](ray/shape.md)和[熵分解](ray/readout.md)区别有限整锥期望与普通标准部分。[逐切线同步极限](ray/joint.md)、[径向速度](ray/velocity.md)只需同一增广网的有限压力开带，仍有非零参考减项。[单枚 Gaussian 图检验](ray/graph.md)改以区间上一致可积及非单磁的一次平均作充分条件。
 * [局部壳](circle/shell.md)、[负图](circle/third.md)、[样本权重密度](circle/density.md)保留原测试族和严格的阶数。密度在权重的内紧段上读取，不能无损传给任意谱权。[实时间应力探测器 (1)–(6)](infinite/detector.md)从 t16w 的有界条带卷积推到实应力窗，对横动量宽 $h$ 仍给 $\sqrt h$。这尚未排除整份位置概率上的移动原子。
+
+## 盘中心的平方根配对
+
+`ising-02`，2026-12-12 01:37 PST。批次 `cf9884c6`、`c29e9950`。模型及量词同页首，在前述候选上游下。尚无完整 C。
+
+* [上半圆轨道 (1)–(5)](front/orbit.md)给单盘等号原理。令 $\phi$ 为单位热时磁点除以其范数，$\Delta$ 为单位增广盘模算子。$\langle\phi,-(\log\Delta)/(2\pi)\,\phi\rangle$ 是有界二点函数量的伸缩导数加两项非负平方，取等恰在整场固定点。用[盘谱尾](glide/edgeweight.md)，另有[双正钉平方根](glide/affinity.md)。
+* [连续中心 (1)–(5)](front/middle.md)用 $\Delta^{1/4}$ 取磁点值，平方范数 $\gamma(X)\le B(X)=\exp(\int_0^\pi\log K_X(2\sin\theta)d\theta/\pi)$。仅固定点取等，且 $\log B$ 为有界量的全导数。由[原格中心一枚自旋 (1)–(6)](front/center.md)，对零层半径 $R$ 的盘密度矩阵 $\rho$、中心自旋对角矩阵 $M$，有
+$$
+      \text{完整 C}\quad\Longleftrightarrow\quad
+        \liminf_{R\to\infty}\frac{\operatorname{tr}(\sqrt\rho M\sqrt\rho M)}{G(Re_0)}\ge1.
+$$
+    [半壳条件分解](glide/area.md)和 t16w [单镜差](../20261211-conformal-locality/fold/vector.md)给去面窗的原格误差 (5)。12 同期另有[全正阶周长界](../20261212-ising-12-scale-flow/area.md)。[带宽](glide/bandwidth.md)保留原假设。[盘外单磁](isolate/exterior.md)说明仅用线性磁测试缺少跨质量配对。真实原格反向界未获。
+* [单枚热能](ray/half.md)、[弦](ray/chord.md)及[Stieltjes 余量](ray/stieltjes.md)保留各自的图极限和非退化要求。[联合角阶](pencil/joint.md)给 $D^w|MS|^s$ 的两条限制 $w+2s<5/3,\ w+4s<2$。类空转移见[纵向读数](circle/longitudinal.md)、[类空采样](circle/spacelike.md)、[矩形](infinite/rectangle.md)、[双线性](infinite/bilinear.md)及[平面](infinite/plane.md)，未排除全部位置原子。

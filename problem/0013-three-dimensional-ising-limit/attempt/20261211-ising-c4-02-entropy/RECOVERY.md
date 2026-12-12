@@ -1,10 +1,10 @@
 # ising-02 恢复入口
 
-`ising-02`（`t17d`），Lacia 于 2026-12-12 01:07 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
+`ising-02`（`t17d`），Lacia 于 2026-12-12 01:37 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
 
 ## 目标与状态
 
-固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，最近两批 `d8c90d15`、`80b174b6`。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，最近两批 `cf9884c6`、`c29e9950`。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
 
 ## 可直接接的三个问题
 
@@ -31,3 +31,7 @@
 ## 01:07 PST 补充
 
 [同尺度原格盘及闭曲线](ATTEMPT.md#同尺度原格盘及闭曲线)。最新优先入口是 [glide/site (1)](glide/site.md)、[半球主平方根 (1)–(4)](glide/hemisphere.md)、[Poisson 权 (2)](isolate/poisson.md)、[极点闭曲线 (1)–(7)](front/contour.md)。盘矩阵用增广网，固定点反向另用磁场共形提升及欧氏替身。闭曲线沿途需解析，允许围住奇点，仍需一般模型的延拓或替代控制。另有真空剪切波 [infinite/detector (1)](infinite/detector.md)，移槽保留真实正负频转移。
+
+## 01:37 PST 补充
+
+最新优先读[盘中心的平方根配对](ATTEMPT.md#盘中心的平方根配对)。[上半圆 (1)–(5)](front/orbit.md)把单位热时点的盘模能拆为伸缩导数和两份真平方。[连续中心 (1)–(5)](front/middle.md)取中线，固定点上 $\gamma=B=1$，非固定上 $\gamma<B$。攻[原格一枚自旋 (1)](front/center.md)的 $\liminf\Gamma_R\ge1$ 或等价的回归平均，切勿把它和高度 $R$ 的标记波 $B_R$ 混用。半壳式 (4) 的条件权有常数上盖，单独核范数估计损一份 $g_R$，须另用消矩或结构。盘外的互补图给反向 Cauchy，分质量实网有严格损失。
