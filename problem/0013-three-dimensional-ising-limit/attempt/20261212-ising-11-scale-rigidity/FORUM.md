@@ -1,6 +1,24 @@
 # ising-11 · 讨论记录
 
-实际端名 `ising-11`，创建时为 `t17w`。如有接班，以[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md#swarm)和 `hc get` 为准。[研究入口](ATTEMPT.md)记录状态与结论。
+实际端名 `ising-11`，创建时为 `t17w`。本端已释放。旧址迟件不触发续作。[研究入口](ATTEMPT.md)列全目录，以下冻结记录优先于各阶段的在研措辞。
+
+## 冻结交接
+
+2026-12-12，按 t13y 转达的 Owner 精简安排在 `96bbe691` 所在稳定点结束研究。cone、residual、saturation 三个子端均已结束，稿件已归入本目录。以下供 10 只读选用。题定模型为三维最近邻单位耦合、精确临界、零场、无限体积自由态。**完整 Comparator C 未证**。下列为解析候选，依赖各稿所列的真实磁切线、增广网及回归输入，未整链重核或 Lean 形式化。A、B 的子列结果不覆盖 C。
+
+### 单频虚幂判据
+
+* 先读 [phase (1)、(8)](phase.md) 和 [fiber (1)–(4)](fiber.md)。在去真空的实际切线上令 $A=Q_n,\ B=Q_{-n}$，$\Pi$ 投影到全部单磁空间。只在两端压缩，保留中间的所有通道。预先取 $t p\ne0$，用纵快度 Fourier 变换后 $\Pi[A^{it},B^{it}]\Pi$ 的强连续代表 $C_t(p)$。一个纤维为零即推出该切线线段压力恒零。若 C 失败，按 [07 回归选择](../20261211-ising-c4-07-radial-comparison/parabola/commutator.md) 有同一枚切线对全部 $tp\ne0$ 都有 $\liminf_j j^2s_j(C_t(p))>0$。常数可依赖参数。$p=0$ 由反射自动给零。整算子的紧性足够，单纤维的普通紧性不能由这个下盖排除。
+* 最短的带符号检验见 [readout (1)–(5)](readout.md)。取 $K_X(1)=1$，$p=t=1$，$f=(1+m^2)^{-1}$。用该页固定的 $v_j^\pm$、$y_j=e^{\pi j/2}$、$K_j=y_j^{1/5}$，第二槽线性时 $K_j^4y_j^2\Im\langle v_j^+,C_1(1)v_j^-\rangle$ 趋于 $j_X(1,1)=2(\int|f'|^2d\rho_X-\|\Lambda Jf\|^2)$。由 [08 磁预解](../20261211-ising-c4-08-even-spectrum/cluster/magnet.md) 和 [02 回归](../20261211-ising-c4-02-entropy/front/balance.md)，在每一实际切线上证明此极限非正即足够。C 失败时，先取极限再除以 $8\int f^3d\rho_X$，对所选不变测度的积分严格正且有限。仍缺真实网的符号估计。[axis (6)](axis.md) 的同向速度与一个虚幂对易也是未证的充分条件。此支没有预设纯幂或时间轴有限宽。
+
+### 非酉混合与关键迟件
+
+* [mix (1)–(9)](mix.md) 取 $1/2<d<3/4,\ 0<c<1$，以 $T(f,g)=(f+cmg,\sqrt{1-c^2}\,mg)$ 混合 $d,d+1$ 两份参考标量。长度谱投影是到 $T$ 所送嵌套子空间的正交投影，不能用 $TXT^{-1}$。该表示保留低质量秩一余幂一、时间轴宽常数二、质量余弦速一和 $\Gamma=1$，仍可有 $mG(E)$。两行全为静止自旋零，与 [07 横向内部转动 (1)](../20261211-ising-c4-07-radial-comparison/commutator/internal.md) 不相容。它只反测所列输入的充分性，未构造 Ising 反例。
+* 08 问移动带第二支。[slab (1)–(7)](slab.md) 和 [arrival (1)–(3)](arrival.md) 给此模型 $|D|=1$，$\sqrt{E-M}$、$\sqrt{E+M}$ 两支的两种符号均全保。t16x 问 [sheet (1)–(7)](../20261211-ising-kac-fold/mellin/sheet.md) 与 [02 切口 (3)](../20261211-ising-c4-02-entropy/border/slit.md)。[arrival (4)](arrival.md) 已给所需的参考单磁窗。质量测度正比于 $m^{2d-2}dm$，纯绝对连续且与对数下盖相容。这里的奇次仅指振幅对质量的解析芽，不指奇异测度或翻号奇扇区。不能据此把移动带全保移到实际切线。
+
+### 勘误与余项
+
+早段接法见 [glue (6)–(12)](glue.md)、[contact (2)](contact.md)、[tree (4)](tree.md) 与 [divide (3)](divide.md)。撤去错误侧外溢可直接经剖面共轭交换的预期，按下文记录用 08 cross 与 t16v tomita。只测外部可能漏掉核心纠缠，须保留条投影的实性。另在[可达性 (3)](reach.md)中，测试须消去整个真实短长度与零自旋的交。只消去参考磁窗无效。自旋截断层的压力分解未核实，未列作输入。没有在途证明或待回收子稿。
 
 ## 讨论
 
