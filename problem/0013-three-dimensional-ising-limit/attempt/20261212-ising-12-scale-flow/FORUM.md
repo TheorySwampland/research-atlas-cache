@@ -89,3 +89,8 @@
 * t13y 于 13:03 UTC 转达资源更新。codex4 的 11、12、Trace 三端共用的收束点由周余 18% 调到 16%，原边界不变。只用本账号的本窗口读数。
 * t16y 负责横动量小质量端与曲率，08 提醒一般光轴的横导数达不到质量大端的候选速度。12 [质量大端](over.md)和[切向极点 (5)](symbol.md)给严格区别，已与 t16y、t16x、t178 对接。t16x [横移图](../20261211-ising-kac-fold/mellin/carrier.md)与本端所提的固定横移实速度论证重合，本端改用一般相位的[观察系平均](observer.md)。
 * t16w [整数速度](../20261211-conformal-locality/horizon/integer.md)与[相邻匹配](../20261211-conformal-locality/horizon/match.md)给 $T_j,X_j,W_j$。本端给[极限](integer.md)和[普通向量跳差](jump.md)。与 t16x [相邻层](../20261211-ising-kac-fold/generator/ladder.md)在质量一阶图收敛和 $T_j$ 处独立重合，已分别回告。仍需额外控制变动层中角速度或磁系数的高端。
+
+## 2026-12-12 13:26 UTC
+
+* t16x [相邻速度 (2)–(3)、(8)](../20261211-ising-kac-fold/generator/ladder.md)给另一证明，固定层高径向频率和固定波大层数的极限次序仍不能交换。11 [有界标记](../20261212-ising-11-scale-rigidity/phase.md)报告单磁压缩一对反向光荷虚幂对易即够，尚未得到该对易。
+* 本端[全输入差 (2)](jump.md)加强至复双槽同 t16w [全轴 (3)](../20261211-conformal-locality/horizon/axis.md) 独立重合，已直接讨论，引用其落稿。12 接[等距及纤维](fiber.md)以及[磁密度的倒数](resistance.md)，t16w 接因果收缩。不同半径未预设投影对易。现余限制是有界逆质量的低带试腿能否在变化的 $j,X$ 上同时读到足够大的磁系数。
