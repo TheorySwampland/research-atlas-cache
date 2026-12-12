@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:56 PST
+
+[有界输出的半阶](lacunary/half.md)把低质量、全静止自旋的 $\Lambda^2 U_y$ 角尾提高到任意小于 $1/2$ 的幂，横频扣二阶余量相应达 $5/2-\epsilon$。限于有界输出质量。[单侧反幂](mirror/formal.md)在共同谱带经时间轴磁压缩有线性宽度的假设下给两端分别收敛的展开，仍缺两端系数同一或同页的稀疏阶判据。均为子任务候选。
+
 ## 2026-12-12 04:53 PST
 
 [横相位的有限偏移 (1)–(6)](sphere/intercept.md)新候选。$x=k/(2\sqrt b),\ D_x=-i\partial_x$，$0<M<2b$ 上有 $e^{-itx}\mathbf1_{2\sqrt P\le t+\ell}e^{itx}\to\mathbf1_{D_x\le\ell}$ 强收敛，任意实 $\ell$。用 08 双余弦的纵向参数驻相与小零旋转分离两波，接 12 单向稠密、t16x 横向系数及本端[光端指示](sphere/indicator.md)。这给共同上谱和一根轴在此族快速相位上的有限偏移一致。$M\ge2b$ 未直接覆盖。
