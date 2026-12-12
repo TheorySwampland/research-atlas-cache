@@ -158,3 +158,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 逐站时段与谱带
 
 2026-12-12 13:11 UTC。01 [实际行和 (1)](../20261211-c4-01-dilation-order/rank/mixed.md)及[矩阵正谱 (1)](../20261211-c4-01-dilation-order/rank/pencil.md)接成本端[各站计时 (1)、(2)](projection/clock.md)及[分带 (3)](projection/band.md)。一次允许各站的起止时刻都不同。05 [多片 (1)](../20261211-ising-c4-05/zero/many.md)与[删去若干排名](../20261211-ising-c4-05/zero/weight.md)另外要求大量有效根，单带也可容纳很多排名。下一步查当 $h_i\ll q_i$ 且 $T$ 有界时，真命中是否要求更大的时段磁权。若只有 (3) 的分带下盖，依次取大幂的 $b$ 时总费可收敛。
+
+## 去掉逐站例外
+
+已与 01、05 对齐[加角 (1)、(3)、(6)](projection/lift.md)和[翻倍 (1)–(2)](projection/growth.md)。把正方向逐格拆开，在单站作正的分式移角。局部二阶导数只在切线上使用，由 t13s 整张核传回原格的固定比例平均。01 的[树和](../20261211-c4-01-dilation-order/rank/tree.md)也可作真实命中尾的输入，本批只需其[原混合式](../20261211-c4-01-dilation-order/rank/mixed.md)。下一步查 $\Gamma_{oy}$ 的增长指数与近根极限，尤其是远标增长能否逼近线性。仅有正指数时，$D_oJ\le1+Jq_o$ 允许 $q_o$ 远大于 $g_R$。
