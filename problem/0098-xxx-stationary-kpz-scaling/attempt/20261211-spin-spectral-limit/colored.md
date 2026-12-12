@@ -166,3 +166,78 @@ $-(u^2/2)\tau(J_u([0,s]))$，仍由乘积法则。故第二行的旋转导数向
 第一等号用 (1)。第二等号用白噪声的高斯分部积分，将 $T_s$ 作用于各测试的导数 $-g_j'$ 移到各个槽，$G$ 两个导数的收缩因 $\langle g_i,g_j'\rangle$ 反对称消失。取 $G=|W(g)|^2$，$F=W(g)\cdot W(g')$，$g$ 非零，则右端为 $2\mathbb E F^2>0$。
 
 (2) 确定零时的一阶型。即使在旋转不变量上，目前亦未证明这组测试对时间生成元是图范数稠密的，不能将该型按有限矩阵直接作幂或指数来恢复 $\mathcal F$。
+
+## 混合一阶型的消去公式
+
+可以将 (2) 的高斯积分完全化为空间导数。记 $\partial_{\rm sp}G=\left.\frac d{ds}T_s G\right|_{0}$。它把 $dG_W$ 的方向取为 $-W(g_j')$。有
+\[
+ \boxed{\begin{aligned}
+ \left.\frac d{dt}\langle B_u F,\mathcal T_t G\rangle\right|_0
+       &=-u\,\langle B_u F,\partial_{\rm sp}G\rangle,\\
+ \left.\frac d{dt}\langle B_u F,\mathcal T_t B_v G\rangle\right|_0
+       &=-(u+v)\langle B_u F,\partial_{\rm sp} B_v G\rangle .
+ \end{aligned}}
+ \tag{11}
+\]
+第一行的假设与 (2) 相同，第二行再要求 $G$ 旋转不变。第二行由第一行和 (2) 后的 Galilei 换元即得。
+
+为证第一行，令 $H=B_u F$，$h$ 为确定性的三维实光滑紧支函数。以 $\partial_h H$ 表示将 $dW$ 换成 $dW+\epsilon h\,dr$ 后在 $\epsilon=0$ 取导数。由布朗矩阵乘积法则，
+\[
+ \partial_h W_u(f)=\int_0^\infty f(r) O_r h(r)\,dr
+   +u\int_0^\infty f(r)
+          \left(\int_0^r O_s h(s)\,ds\right)\times dW_u(r),
+ \qquad O_s=O_s(u).
+ \tag{12}
+\]
+这里第二项的外积分为 Itô 积分，内积分有限变差。公式亦可通过将带扰动的空间矩阵右乘无扰动矩阵的逆得到，所得相对矩阵仅解带系数 $\epsilon u\tau(O_r h(r))$ 的常微分方程。所以有限阶矩下取导数合法。
+
+令 $\mathcal R_r^a H$ 表示仅将 $r$ 之后的原始输入增量绕 $e_a$ 作共同微小转动所得的角导数，旋转的正方向为 $Y\mapsto e_a\times Y$。由空间输运对共同旋转的协变性，
+\[
+ \mathcal R_r^a W_u(f)=(O_r e_a)\times\int_r^\infty f(s)dW_u(s).
+ \tag{13}
+\]
+事实上从 $r$ 重新锚定的布朗矩阵随输入作共轭转动，外侧已有的 $O_r$ 保持不动。尾部转动不改变白噪声分布，因此 $\mathcal R_r^a$ 对所用可微变量满足反对称分部积分。
+
+将 (1) 的 $V_u$ 与 $J(g_j')$ 条件于 $W$ 收缩。对第 $a$ 分量，
+\[
+ \mathbb E\big[dF_{W_u}(V_u)\,J^a(g_j')\mid W\big]
+  =u\,\partial_{e_a g_j'}H
+       -\frac{u^2}2\int_0^\infty g_j'(r)\mathcal R_r^a H\,dr .
+ \tag{14}
+\]
+为核验交叉项，先用 (12) 对 $u\,\partial_{e_a g_j'}$ 计算，该项系数为 $u^2$，而 (1) 的实际系数为 $u^2/2$。两者的差按 (13) 正是所减积分。条件收缩可先对步进 Itô 和使用独立的 $J$，再用平方等距和矩界取极限。
+
+写 $G_{ja}$ 为 $G$ 关于第 $j$ 个输入第 $a$ 个坐标的导数，类似地用两个下标对写二阶导数。将 (14) 取共轭、乘 $G_{ja}$ 并求和取期望。第一个导数用高斯分部积分，
+\[
+ \sum_{j,a}\mathbb E\overline{\partial_{e_a g_j'}H}\,G_{ja}
+   =\mathbb E\bar H\left[
+        \sum_{j,a} W^a(g_j')G_{ja}
+       -\sum_{j,k,a}\langle g_j',g_k\rangle G_{ja,ka}\right]
+   =-\langle H,\partial_{\rm sp}G\rangle .
+\]
+分部积分可只沿 $W(e_a g_j')$ 的正交坐标用一维高斯平移密度，(12) 的矩界保证可微。第二项和由于两个下标交换而消失。
+
+还需消去 (14) 中的转动项。对 $\mathcal R_r^a$ 分部积分后，只需以下恒等式，
+\[
+ \begin{aligned}
+ \sum_{j,a}\int_0^\infty g_j'(r)\,\mathcal R_r^a G_{ja}\,dr
+ &=\sum_{j,k,a,b,c} G_{ja,kb}\,\varepsilon_{bac}
+          \int_0^\infty g_j(s)g_k(s)dW^c(s)=0 .
+ \end{aligned}
+\]
+第一步用 $\int_0^s g_j'(r)\,dr=g_j(s)$，后一步由 $(j,a),(k,b)$ 的交换对称性。于是 (2) 即为 (11)。
+
+特别在旋转不变量上写 $B_u=e^{iuK}$、$T_x=e^{ixP_{\rm sp}}$、$\mathcal T_t=e^{itH_{\rm ph}}$，记 $q(Y,Z)$ 为对 $H_{\rm ph}$ 的一次谱矩配对。它在 (7) 的极限测试上存在，(11) 给出
+\[
+ q(B_uF,B_vG)=-(u+v)\langle B_u F,P_{\rm sp} B_v G\rangle.
+ \tag{15}
+\]
+即使两个底层柱函数取值不同，该式也只需要静态内积。比如当 $\varphi,\psi$ 为实轴上的光滑紧支复函数时，按 $u,v$ 作 Fourier 叠加，
+\[
+ q(\varphi(K)F,\psi(K)G)=
+ i\langle F,(\bar\varphi\psi'-\bar\varphi'\psi)(K)P_{\rm sp}G\rangle .
+ \tag{16}
+\]
+所需的谱绝对矩一致性可由 $B_u^{-1}\mathcal T_t B_u=T_{-2ut}\mathcal T_t$ 与 $\partial_{\rm sp}F\in L^2$ 得到，其增长至多是 $u$ 的多项式，故可用 Fourier 反演。
+
+特别要区分 (16) 的形式导数与一个有指定定义域的自伴微分算子。未规范变换的柱函数在 $L^2$ 里已经稠密，而在它们之间 $q$ 恒为零。在 $u\ne0$ 时 (15) 可非零，因此该型在普通 $L^2$ 稠密集上的值不能直接按 $L^2$ 连续延拓。
