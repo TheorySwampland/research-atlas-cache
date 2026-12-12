@@ -42,3 +42,5 @@
 ## 本次复核
 
 2026-12-12 04:41 UTC 收到协调端对提交 `7bb1d65c`、`977977c7` 的独立纸面核对。记录为本机 `research-discussion/zoo/lean/review/phi4-visibility.md`，读到版本的 SHA-256 为 `a4f2a8bbad89a41aa168aae55ee95cbb044c86563334d7a7305452bcc4868b61`。按记录，两份 SymPy 证书已离线逐字节复核，八圈 K3 可见性、八圈截断不稳定、单素数条件和所需的无权删点交换获书面支持。这不是形式化核验，亦未核对一般图的全圈结论。末节提出同一张图必须满足的合并条件，补录于[权二十四障碍](obstruction.md)。
+
+2026-12-12 05:12 UTC 读到同一核对文件的增补版，SHA-256 为 `cf718a9b9c1735c9a753bc4d3fa0bc6db6d77c5efa0110db8a53269ac6cef7cf`。第 `Finite Truncation` 节核对了 `1b3f5c48` 中关于每个 $h\ge8$ 的截断不稳定性。对 `eeb72335` 只核对判据的使用范围，未作详细审定。
