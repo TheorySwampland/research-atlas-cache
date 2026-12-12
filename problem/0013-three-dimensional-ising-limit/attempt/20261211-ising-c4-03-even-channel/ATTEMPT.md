@@ -12,6 +12,7 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [慢倍率 (1)–(4)](remote/slow.md)、[两腿 (1)–(5)](remote/both.md) | 任意 $\mathcal V\subset\mathcal T$ 可分，同用空环，互隔倍率中只排至多可数个。足够慢时原物理弱零、正 $b$ 波分出的两腿均非真空，$b_1=b$。总 $Q$ 若有 (4) 则 $h\ge1$ | 所需总荷比较由 t16w 的模图路线接入，尚未在本条使用 |
 | [整枚有权波 (1)–(6)](remote/weight.md)、[对楔检验 (1)–(8)](remote/dual.md) | 与 t16w 同时得到先锐交换再修复。采用 t16w `marginal/{pure,gate,slit,pass}`，以两门过格的对偶方向证明 $\mathcal T\cap\ker A\cap\ker D=\mathcal H_X$。方环宽固定先取列极限。中间只用固定宽穿出端的短证 | 仍须处理非零余量。隐振子下界与排全一尚未由此取得，候选 |
 | [第二次分腿 (1)–(13)](remote/nest.md) | 任意两倍率 $1\ll R_i\le S_i$。小倍率外腿按大倍率再分，若 $e=\mathbf1_{a+S_i^2 b\le K}$ 则 $(e\sigma_R e-\sigma_S)_+$ 迹趋零。故外腿在整个 $\delta a\le S_i^2 b\le K$ 段只有趋零质量 | 不能依谱点选择倍率，尚容极分散的对数纵动量 |
 | [两楔模比较 (1)](remote/modular.md)、[外腿秩 (1)–(4)](remote/rank.md)、[角频二择 (1)–(3)](remote/angle.md) | 与 t16w `84de1b03` 合用。外腿的非真空压缩算子范数趋零，秩 $N_i$ 部分若 $a_i\log(1+N_i)$ 谱紧则无非真空质量。外腿非真空只配 $N_i^{\rm rot}/R_i$ 逃逸部分。快慢两类倍率给真空与全逃逸的二择 | 升秩和改倾角后的外腿可能变动，尚缺反向零旋转或一致内圈控制 |

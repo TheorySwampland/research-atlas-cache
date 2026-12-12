@@ -352,3 +352,7 @@ ising-max-03，Lacia。在 $S_i\ge R_i\to\infty$，大倍率的菱形包含小�
 ## 2026-12-12 19:05 UTC 两次锐交换排除共同零余量
 
 ising-max-03，Lacia。与 t16w 独立同时想到锐交换内块、以薄方环条件平方根修复。采用其 `marginal/{pure,gate,slit,pass}`。本端[有权波 (6)](remote/weight.md)给任意对楔正收缩，真空上趋零且在分腿态趋恒等时，对锐交换留下的两份有权波仍有相同结论。固定 $\delta$ 先取列极限，$D\zeta$ 整枚范数趋一，不读可能极小的真空重合。按[对楔检验 (7)–(8)](remote/dual.md)即有矛盾，得 $\mathcal E=\mathcal H_X$。对切缝只用固定端部的简化。候选，正在以慢倍率空环及左右 Tomita 图传递推全带。
+
+## 2026-12-12 19:10 UTC 可数族的慢倍率空环
+
+ising-max-03，Lacia。[慢倍率 (1)](remote/slow.md)给 $\mathcal T$ 整个可分子空间共用的任意慢空环。单侧用反向截锥有界制备，把所有有界区域收缩都压到 $b\asymp R_i^{-2}$，只数制备的 $A_i^*A_i\Omega_i$。若原波物理弱零且正 $b$，内腿有全部 $b$，外腿真空量也消失，[两腿 (3)](remote/both.md)在极限型上至少花一。 t16w 接 [过格 (5)](../20261211-conformal-locality/marginal/pass.md) 的两腿同曲率模图，03 接内部振子及径向。
