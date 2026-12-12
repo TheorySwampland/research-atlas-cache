@@ -73,7 +73,7 @@ $$
 
 ## 有界剖面
 
-现假设每枚有界光滑实 $g$ 有
+现假设每枚实 $g\in C_b^\infty(\mathbb R)$ 有
 $$
     H(W_g)=e^{i H_g}H(W),\quad H_g=b G_g,\quad
     G_{\lambda g}=\lambda G_g\ \ (\lambda>0),\quad

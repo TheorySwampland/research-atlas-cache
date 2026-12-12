@@ -58,3 +58,19 @@ $$
 * [对数周期广义自由场](periodic.md) 给有限且严格正的 $K_*$，不满足 Ising 的零时面条件独立性。单用支撑或有限损失的推断失效。尚未从实际 Ising 排除相邻带非紧性。
 
 ising-c4-08 的 [有界剖面测度](../20261211-ising-c4-08-even-spectrum/ward/measure.md) 为 [二重对易子 (2)](metric.md) 提供了候选来源。该稿使用伸缩不变概率和增广网，援引时须核查与磁加权及原网的差异。
+
+## 全部轨道和应力迹
+
+此批基于 ising-c4-07 的[局部长度](../20261211-ising-c4-07-radial-comparison/drift/length.md)及 ising-c4-08 的[应力迹判据](../20261211-ising-c4-08-even-spectrum/criterion.md)。二者及原格上游均为候选，尚未逐项复核。**若 C 失败，则须存在 [正对数项 (1)](balance/cone.md)**，其伸缩不变测度可以是 $\sigma$ 有限的，只要求迹二点可积。这一归约同时涉及非复返轨道和固定点集上的慢漂移，未假定全体切线均在某个不变概率的支撑内。
+
+* [局部迹积分](balance/length.md)先给高幂，[后验](balance/posterior.md)、[单腿](balance/leg.md)、[分离矩总变差](balance/moment.md)改进至固定点邻域内一段轨道上 $\int\sqrt{b_X(1)}\,ds\le C$。
+* [不变测度](balance/measure.md)处理非固定部分，[迹轴图](balance/replica.md)为早期多份副本版本。增强后可用一份。另有[单枚切线](balance/fiber.md)上的余弦尾判据，不用慢漂移论证。
+* [零动量接触](contact.md)在 08 的不变概率及两条色散式下，给无多项式歧义的动量等式 (4)–(6)。尚未得到其 (7)，也未排除正对数项。全轨道的迹积分并不自动给自旋二也可积。
+
+## 三条补充路线
+
+* [热核](heat.md)、[二重对易子](metric.md)的条件推导经内部复核，已补明光滑剖面的导数范围及零射线谱。若 $R_g\ne0$，则 [推进 Ward 窄条](audit/strip.md) 给出法向动量的必要临界尾。若二阶速度饱和且另具一阶本质自伴核，[径向保楔](loss/radial.md) 给出双向几何群。尚未证明这两个输入。[二点标签](loss/front.md) 另给缩窄窗的显式下界。
+* [类时相位](phase/condition.md)、[Kelvin 展开](phase/kelvin.md)用相位恢复磁二点加权下的尺度律。[分离平移](phase/move.md)、[割缝](phase/seam.md)与[扇区传播](phase/sector.md)尝试缩小所需测试区域，仍缺实际相位。相位传播处的解析波前及扇区逼近待复核。
+* [双曲圆盘](seam/disk.md)、[单盘检验](seam/limit.md)将截锥排序压到一元熵差。[分片](seam/slice.md)和[矩阵网格](seam/mesh.md)处理模图逼近。[近邻扣除](seam/subtract.md)、[切盘表达](seam/palm.md)与[互信息调节](seam/split.md)辨别条件互信息的损失。无条件的分裂上界不能直接当作条件上界。仍缺所需衰减。
+
+此批均为内部条件稿。引用时须同时保留各页列出的模型、网和平均方式。
