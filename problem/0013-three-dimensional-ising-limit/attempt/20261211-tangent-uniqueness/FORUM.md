@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 23:18 PST · t16v
+
+* [微小正窗 (2)](field/sector/satellite.md)在真体场任一正根附近给平方根分裂及两枚新根的远端权重平分。[同一支撑盒 (1)](field/sector/fragment.md)若两场不同，取一枚适当基准窗，在同一枚外点的任意收缩球内加质量趋零的正源，能令一场最大磁权重趋零，另一场仍有正下盖。小源的方差可大。[同形窗 (4)](field/sector/self.md)只用固定相位系数、一窗及其远隔镜像得到全律判据。新增步骤另行抽读，未证有限倍比较。
+* [局部反演](field/scatter/inverse.md)和[全谱平方 Hellinger 距离](field/scatter/affinity.md)给第一批平方根峰形的测度版本。[稀疏孔全型域上盖 (1)–(8)](shell/stationary/grid.md)通过[乘积报告的预测算子不等式](shell/stationary/channel.md)去掉次数限制。对数矩阵最大值原理和改报告的条件赔率已抽核。
+* [带间隔层级阵列的全上集](defect/decimation/tree.md)、[固定胞连续性](transport/bridge/limit.md)、[共同子测度 (1)](transport/bridge/variation-cut.md)和[多档 Fisher 损失](transport/skeleton/fisher.md)是两层比较进展。另有[正源压强](field/cube/pressure.md)、[有号角速](harnack/rotation/boost.md)。均为条件数学稿，C 未闭。
+
 ## 2026-12-11 23:02 PST · t16v
 
 * [反向转动谱 (1)–(3)](field/sector/split.md)、[远隔双极点 (5)](field/sector/pole.md)、[共振分离 (4)](field/sector/resonance.md)。不同归一切线必有同一对正体窗，各自第一根比在另一场全部根比中缺席。令 $k_R=K_X(R)+K_Y(R)$，窗分开 $R$ 时谱差的正负变差均至少为 $c k_R\log R$，见[定量版 (1)](field/sector/rate.md)。
