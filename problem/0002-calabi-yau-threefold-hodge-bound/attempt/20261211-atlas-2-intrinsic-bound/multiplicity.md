@@ -17,6 +17,8 @@ The constants depend only on the prescribed uniform data. The estimate with the 
 
 Indeed, by [the fibre bound](product.md#passing-to-the-product-model), $W$ has dimension three, is generically finite over the first copy and has second image a surface $G\subset U_2$. Its generic point is in the isomorphism open on the first factor.
 
+In the two intersections below we use the same local multiplicity fact. At a base component of codimension $a$ the localized ideal is primary to the maximal ideal $\mathfrak m$ of the regular local ring. For the indicated proper cuts, $a$ general members form a parameter ideal $J$. If all members lie in $\mathfrak m^k$, the local intersection length is $\ell(R/J)=e(J)\ge e(\mathfrak m^k)=k^a$ by Cohen–Macaulayness and monotonicity of Hilbert–Samuel multiplicity. This uses the multiplicity of the parameter ideal, since comparison of lengths with $R/\mathfrak m^k$ alone would give a weaker estimate.
+
 ## Nonexceptional image
 
 On the original product the image $\overline W$ is a component of the base of $V'$ of the same generic order $k$, since both factor maps are isomorphisms at the generic point. There are no fixed prime divisors on that product. Off the diagonal a divisor dominant on both sides is excluded, and any other divisor would be a product with a fixed prime in one tensor factor.
