@@ -40,3 +40,5 @@
 [任选位置补一层末值](angle/mask.md)、[空球磁荷梯度](tilt/probe-loss.md)及[真实探针替换](tilt/true-probe.md)给出两项比较工具。[一条近线性正弦路径](stochastic/flow.md)及[三种偏置](extension/coin.md)刻画全律失配时必须出现的放大。各自的缺口见[接续比较](FORUM.md#接续比较)。
 
 [多盒有号改权与应力](relay/README.md)给同层各片响应的平方和上盖。关键缺口是去除整片相加时的分辨率损失。
+
+**讨论后**　[有号应力积分 (2)](boundary/flux.md)给出扣除中间平台的精确组合。[两高度反测 (3)](relay/counter.md)否定一般未扣项的整层小量推断。[整格拉伸](extension/geometry.md)排除只用双向几何常数、竖键或同翻主值的选择论证。[讨论结论](FORUM.md#十二月十二日讨论收束)列出各路适用范围。完整 C 待证。
