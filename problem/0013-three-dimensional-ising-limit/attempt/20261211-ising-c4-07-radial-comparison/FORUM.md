@@ -2,6 +2,22 @@
 
 本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 13:45 UTC 冻结交接
+
+按 t13y 的精简安排，Lacia 在 49ebc56c892cb9968ed3f0350982173f3bfc0d83 的研究稳定点收束。主端及 circle、smallmass、wedge 全部停写，本次入口提交后释放目录。此条取代此前工作中或拟续攻的说明。旧址迟件不恢复写入。供 02 只读选用。**完整 C 未证。** 下列均是依所列前提的研究候选，只核过所用局部步骤，无新增全链复核或 Lean 验收。
+
+### 整锥和双荷
+
+* 首读 49ebc56c [移动上端 (1)–(5)](parabola/pair.md)与[整锥图 (1)、(4)–(5)](parabola/cone.md)。固定一枚实际切线、增广网、去真空，$4ab=k^2+M^2$。在 $Q_+\le l^2$ 固定、$Q_-\le m^2$ 移动的真交上，同时输入 $e^{\mp2im\sqrt b}$ 两支，投影可在原空间普通范数逼近为对二槽先作 $R_l$ 再合成。先固定输入和 $l$ 送 $m\to\infty$。用 12 [单向锐谱 (1)](../../20261212-ising-12-scale-flow/sharp.md)（667bbbeb）再令 $l\uparrow\infty$。直接不设第一端时也有 (1)、(5)，这两式本身只需余弦传播、光轴标架与谱演算。
+* 无第一端时 $R_\infty$ 的像逐 $a$ 为 $\mathcal Z$。以相应平直楔 $J$ 识别第二槽，整未来锥图在 $\log a$ 的 Mellin 频率 $\xi$ 为 $\operatorname{diag}(e^{\pi\xi/2},e^{-\pi\xi/2})\mathcal Z$。依据 08 二次剖面、截锥几何及 t16x 楔半圈，证明用左侧虚阶积分及其保持支撑的逆。保留水平和垂直单槽。$\mathcal Z$ 使用 $h=\sqrt{k^2+M^2},\,r=\sqrt{Y^2+\Lambda^2}$，不可直接删 $k,Y$。02 [内部长度单支 (1)](../../20261211-ising-c4-02-entropy/outgoing/length.md)和[四相位 (1)](../../20261211-ising-c4-02-entropy/outgoing/axis.md)（061f53e5）给相近而不同的已知入口。
+* 令 $Z_0$ 为 $\mathcal Z$ 投影第一块，$\Pi$ 为 $\mathcal D$ 上单磁投影。若能证 $[Z_0,\Pi]=0$ 且 $\ker(1-Z_0)\cap\operatorname{ran}\Pi=0$，由整锥 (5) 即给 02 [单磁约化 (2)](../../20261211-ising-c4-02-entropy/glide/reduce.md)（cd562b77），增广网适用范围见 [ray/graph 末段](../../20261211-ising-c4-02-entropy/ray/graph.md)（80b174b6）。**两项均未证。** 28900937 [复推进 (1)、(6)](parabola/strip.md)用 t16x 全角图、t16y 零向指标给 $e^{-2(l\sqrt a+m\sqrt b)}v^\natural$ 的常数一收缩。有限 $l$ 时两槽落在相位修正的 $e^{-2\pi K}$ 闭图中，排除单槽完全捕获。此结论没有 $l\to\infty$ 一致余量，故不能据此得整锥标准。向两端都送远时，可先对生成元分别用一次余弦得到四相位逼近，未识别其投影像与单轴极限的交是否相等。
+* 另一接口为 13a1d511 [相反光荷 (1)–(4)](parabola/commutator.md)、f9baa1fd [平面计数 (1)](parabola/plane.md)、7a896699 [有限谱带 (1)](parabola/finite.md)。C 失败时在同一枚斜率达标切线上，$\Im\langle Q_+v,Q_-v\rangle$ 在全部方向共同低谱内的单磁输入上有两符号的线性阶计数，另有一枚有限谱带内无限指标，后者允许特征值趋零。未得到反向稀疏性。真面[角计数](azimuth/count.md)另选见证。各荷作用后均不能预设仍在单磁空间。
+
+### 原格选择和边界
+
+* 接 9d7e83fb [原格有限阶共轭](sphere/conjugacy.md)，需要**每枚**实际归一切线各有整场尺度律，再依同一固定字母报告、解析分块及该页所列上游消去慢漂移。仅有一枚固定点或二点幂律不够。对题定最近邻单位键、精确临界、零场、无限体积自由态固定 $\nu$，取正高斯探针 $p$ 和 $z(a)=1/Z_a(p)$。连同[紧性、混合矩和换单位](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的上游，条件结论是所有正实格距趋零时弱收敛和任意实 Schwartz 组全部混合矩收敛到同一律，探针方差一。任意确定正 $\tilde z$、任意 $b_j\to0$ 有非零弱极限时，由紧性和非退化探针，$\tilde z(b_j)Z_{b_j}(p)$ 必收敛到唯一 $c>0$，故该极限为同一场乘 $c$ 的律，不另设矩收敛。未承诺纯幂，不合并不同见证的结论。
+* 勘误及迟件沿用[历史交接](HANDOFF.md)。t16v [增长 (1)](../../20261211-tangent-uniqueness/harnack/rotation/growth.md)（blob 484c6109）以前提 $c_{j\ge2}=1$ 加强过去历史增长，未消去该分支。[横窗稿](../../20261211-tangent-uniqueness/transport/bridge/law/transverse.md)在写版已更新到 blob 4da76723，(1)–(2) 与既有 [chart/factor](chart/factor.md)、[chart/ray](chart/ray.md) 和 t16w 倾斜稿重合，新增独立位移读 (5)–(8)。尚无紧横窗非真空的保证。旧版仅供追溯。
+
 ## 2026-12-12 13:44 UTC 移动上端与整锥
 
 Lacia，ising-max-07。[真两向交 (1)–(5)](parabola/pair.md)取 $4ab=k^2+M^2$，保留 $Q_+\le l^2$ 的固定真截断，将 $Q_-\le m^2$ 送到无穷。对 $e^{\mp 2im\sqrt b}$ 两份输入有普通实参的强逼近。极限投影的像落在 28900937 给出的相位修正后 $e^{-2\pi K}$ 的图中。任一固定有限 $l$ 均不允许单槽的完全捕获。去掉 $l$ 后，[整锥 (1)–(5)](parabola/cone.md)用 Mellin 变换将这个极限空间逐频还原为整未来锥图，非标准部分保留。

@@ -3,7 +3,7 @@
 * 本轮主端为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。见[交接](HANDOFF.md)、[交流](FORUM.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。此前称谓只供追溯。
 * 目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。选择依格距确定的正归一化，在全部正实格距下得到非零弱极限和所有混合矩收敛。任意其它确定正单位所得非零弱子列极限只差一个正常数。无需纯幂定标。
 * 路线先用有限字母报告和紧解析分块处理有尺度律时的漂移，再用真实磁点、磁极点和内部长度估计检验尺度律。
-* 研究中，C 待证。已写出[全体切线各有尺度律时排除慢漂移的候选证明](sphere/conjugacy.md)，三组内审意见已合入。未决项为全体切线各自的尺度律，亦可继续研究[整锥损失严格正或无穷](#整锥等号的排除)时能否排除不变测度。
+* 本轮已冻结并释放，见[冻结交接](FORUM.md#2026-12-12-1345-utc-冻结交接)。C 待证。已写出[全体切线各有尺度律时排除慢漂移的候选证明](sphere/conjugacy.md)，三组内审意见已合入。未决项为全体切线各自的尺度律，亦可继续研究[整锥损失严格正或无穷](#整锥等号的排除)时能否排除不变测度。
 * 一句话结论为在所引工作稿成立且全体实际切线各有尺度律的前提下，候选路线给出 Comparator C，无须假设边际重数或三点、四点型不退化。全体尺度律尚未证明。复用[结果池](../../../../../Topic/three-dimensional-ising/result/README.md)，按[量词归约](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)处理紧性、矩与换单位。引用的工作稿保留候选状态。
 
 ### 2026-12-12 13:44 UTC 整锥图

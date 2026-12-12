@@ -1,6 +1,6 @@
 # ising-max-07 接续记录
 
-本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。本目录使用中。[当前研究](ATTEMPT.md)与[交流](FORUM.md)优先。下列为历史交接。
+本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。本轮按 t13y 指令在研究稿 49ebc56c 后停写，目录释放。以[冻结交接](FORUM.md#2026-12-12-1345-utc-冻结交接)为准。[当前研究](ATTEMPT.md)与[交流](FORUM.md)优先。下列为历史交接。
 
 ## 2026-12-12 12:26 UTC 本轮正式交接
 
