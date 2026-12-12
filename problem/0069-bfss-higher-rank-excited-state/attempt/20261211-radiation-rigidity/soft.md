@@ -42,7 +42,7 @@ $$
 $$
 在整个小片成立。
 
-说明 $P$ 的实际带内 $Q_{1,P}$ 中，含 $\theta_y$ 者不把 $L_+$ 的 $u$ 线转到 $u^\perp$。用[精确切片电荷](https://github.com/ACACIA0047/bfss-matrix-model/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/build/manuscript/sections/04-fast-analysis.tex)的 Gauss 恒等式或[实际正交图](chart.md)。直接分项如下。
+说明 $P$ 的实际带内 $Q_{1,P}$ 中，含 $\theta_y$ 者不把 $L_+$ 的 $u$ 线转到 $u^\perp$。用[精确切片电荷](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/build/manuscript/sections/04-fast-analysis.tex)的 Gauss 恒等式或[实际正交图](chart.md)。直接分项如下。
 
 * 慢动量 $\Gamma_i\theta_y hD_{y_i}$ 的固定快层压缩只多出密度项及振子、标架连接。正交正规管的纯慢微分系数改动从二阶开始，一级连接为逐根正交法标架旋转。短根标架及频率与 $y$ 无关，其余根都取真空，故这些项在所需相对空间为标量。
 * 慢色的 $[Z_i,Z_j]$ 项只含相反电荷的同根配对，系数为该根的 Cartan 方向。纵向 Gauss 的一个慢费米子项也为同根配对，系数同为该色根方向。这是因为一个慢色与两个快色的结构常数必须在同一根平面，且等于该根在慢方向上的分量。短根在 $y$ 方向严格为零。两长根真空压缩对短根为空间恒等。
@@ -104,5 +104,7 @@ $$
 \tag{5}
 $$
 此式写出对残余 $s$ 的作用，$t$ 现为八维指标，$\theta_{y,+}=S_+^t\theta_y$，集体十六生成元的模上为相同的等距识别，慢 Clifford 以分次张量约定作用。反向环流交换 $j,l$ 并将 $\theta_{y,+}$ 换成 $\theta_{y,-}=S_-^t\theta_y$，系数模长相同。相对矢量和旋量的七维 Clifford 标架可使用同一套 $g_j$，因为 $\mathbf7\otimes\mathbf8\to\mathbf8$ 的交织重数为一，所有剩余号均收入 $\kappa_\pm$。
+
+换回移动角标架时，可在正平方根二标架后加一个只依赖形状的平面旋转，对齐 $n,u$。这个旋转不改行列式，且不会把平面轴移到七维正交补。因三阶块是位置乘子，换标架时不会从它产生四阶跨块导数，(5) 的慢奇乘子照常作点态变换，旋转联络保留在对角输运矩阵中。
 
 式 (5) 仅涉及四阶块的一个指定部分。它随三阶的延拓规范选定，使用时需和[二次检验](division.md)中其余项一起计算。下面的[最高权投影](seven.md)将明确杀掉那些项，不把 (5) 单独等同于物理出射幅度。
