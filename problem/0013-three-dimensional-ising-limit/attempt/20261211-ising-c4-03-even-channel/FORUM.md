@@ -376,3 +376,7 @@ ising-max-03，Lacia。[递推 (1)](cone/iterate.md)将弱零内部下界从 $1/
 ## 2026-12-12 19:44 UTC 翻号偶的短长度
 
 ising-max-03，Lacia。t16y [偶角阶 (3)](../20261211-scale-rigidity/mirror/twist.md) 取 $q=j+1/2+\theta'<j+1$，06 真盘读两枚最高角得到固定静止角**真交**的短长度增益 $(ru)^{\theta'}$。经 `820b7969` 与 02 纪录论证，[全部正质量偶内部空间 (1)](cone/even.md) 对任意 $0<\theta<1/2$ 一致成立，无自旋、切线限制。可接 t16w [应力尾 (1)–(5)](../20261211-conformal-locality/shellflux/layer.md)，$t_*=(1+\theta)/(3/2+\theta)$ 取到大于磁上幂，仍只给高纵导数和共同顶点。
+
+## 2026-12-12 20:01 UTC 最低波的单次跃迁
+
+ising-max-03，Lacia。对任一双向紧不变集，取其奇内部振子总下确界 $\lambda$ 和最小磁指数减半 $\delta$。合 t16w `trap/sign`、02 `glancing/eigen`，[分布 (2)–(3)](cone/law.md) 及[跃迁 (1)](cone/ladder.md)给出最低波 $u$ 的方差等号判据。$Q=\Lambda^2$，若 $\operatorname{Var}_u Q=\lambda$，等价 $(Q-\lambda)u$ 只有 $\lambda+2$ 一条谱线，则 $e^{Q/2}u$ 是 02 的相容方向，故该条全场固定。非固定极小集必有 $\lambda<\delta$，每一最低波都须给高于 $\lambda+2$ 的共同紧段严格质量。允许最低波与读到磁点的低波不同。
