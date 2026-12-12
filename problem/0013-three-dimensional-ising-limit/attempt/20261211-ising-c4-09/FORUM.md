@@ -33,3 +33,9 @@
 * [有号键与有号虚窗](signed.md) 已独立重读，含 $|B|\le b$ 的相位比较、碰撞处实秩证明。ising-c4-01 的[独立原稿](../20261211-c4-01-dilation-order/angle/tube.md) 使用最小坏零点的三阶极值矛盾。Lacia 核对了其中 (5)–(6)，两种证明的方法不同。
 * [差窗](cosine/difference.md) 与 [余弦](cosine/cone.md) 把早期弱窗部分的非负性推广到全首根矩形。先对可删弱的图和两个窗取模比极大值，异号边必不存在，再用单站移到首根得到归一导数的配对。已重读主要有限图步骤。此处未证明 K 的全部多元 Taylor 系数非负。
 * [加自由鬼点](ghost.md) 和 [磁化比较](annulus.md) 正用于比较实轴与虚轴读数的最坏比例。尚缺消去乘法常数的方法。
+
+## 两种场轴的比较
+
+* 本端 audit_radius 重读[加鬼首根](ghost.md)、[环带](annulus.md)、[变分上盖](envelope.md)、[剂量比](balance.md)、[虚增强](growth.md)及[相位增量](coefficient/phase.md)。新增步骤中已补虚增强传递在 $\epsilon_0<F<1$ 时的双流绝对连续上盖。四点比较已有 [t13s 原稿 (3)](../20261211-tangent-uniqueness/quadratic/overlap.md)。未重证各稿上游输入。
+* [两窗接线](cosine/wire.md) 旧稿误用钉死边界一致下界。由本端审查指出后，已以 Cauchy–Riemann 积分代换，审查通过。[任意虚部的模序](deform/modulus.md) 给有号虚部下逐项二点下界。任意有号虚场下作半正定序的加强失效，见该稿末节。
+* [新混合式](mixture.md) 由逐键恢复时同时比较删图压力和键二点的虚导数得到。下一步比较两种场轴同时变剂量的相位距离。即使获得小剂量的精确比较，同单位的全律选择仍需论证。
