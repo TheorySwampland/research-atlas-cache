@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 21:26 PST
+
+新方向为[线源的整收敛 (1)](line/entire.md)。[配对稿 (3)](line/matching.md)用 c4-09 的三阶删图微分避免孤立近对，高阶连通核沿曲线可积。单条格轴用固定的轴磁化率扣除得到[凸线能量](line/energy.md)。另有[镜端多点插入](mirror/product.md)、[真实面实时等距](lacunary/isometry.md)、[单窗速度](traceprobe/linear.md)。均为条件稿，未证 C。
+
 ## 2026-12-11 21:18 PST
 
 [倒磁响应 (2)–(6)](quotient/curvature.md)以远标补切向，把首根曲率扩到完整二阶型，极点常数项严格正。另有[几何变量的有界解析性](lacunary/clock.md)和[核估计](lacunary/kernel.md)。尚未给足以排除不同切线的估计。
