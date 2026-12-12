@@ -28,7 +28,7 @@ $$
 \end{aligned}
 $$
 
-取任意 $1$ 周期的热乘子 $T(p)$，本节只需 $\pi\cot(\pi p)$ 及其导数的多项式。令
+取 $1$ 周期的热乘子 $T(p)$，限定为 $\pi\cot(\pi p)$ 及其导数的多项式。令
 
 $$
 F(p)=\frac{\pi}{\sin\pi p}T(p)\exp\Big(\sum_j t_j h_j(p)\Big),\qquad
