@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-11 23:42 PST
+
+[相反横调制 (1)–(9)](light/beat.md)处理 t16x [实核 (6)](../20261211-ising-kac-fold/mirror/real.md)中的类空差。用相反频率 $K$ 和参数平移 $F(z-K^2/R^2)$，纵窗消去固定个数的矩，非真空两侧差至多 $C R^{1+\beta+\eta}/K^2$，只用两槽的固定高阶能量图。余下真空波读 $R^2(1-\mu(\cos Kx))JF(N^2/R^2)/K^2$，迄今未得一般的弱极限。
+
+[剪切振幅 (1)–(4)](light/formfactor.md)的奇横分量可以恢复全部 $A_q=J^*\mu(e^{iqx})J$。另见[剪切质量 Stieltjes 反演](midpoint/stieltjes.md)、[零纵频](midpoint/endpoint.md)、[压缩强消失](marginal/strong.md)与[热压缩的质量图](marginal/inverse.md)。[窄角响应](horizon/logarithm.md)若有原子，角频须逃过所有定长区间，仍留在略大于对数的区间。均为候选，C 未得。
+
 ## 2026-12-11 23:28 PST
 
 新增[任意非零横动量反演 (1)–(6)](light/polar.md)。取入腿 $Z_{-q}$，出腿为任意磁质量测试，插入磁点的光向频率严格负。剪切的两行由 $J^*\mu(e^{iqy})J$ 压缩给出，两次 $\partial_w+iqx$ 的微分恰处理静止自旋。采用 06 的[半圆盘稿](../20261211-c4-06-exterior-response/recovery/disk.md)在零余弦时间的计算。见另稿[横动量相减 (1)–(3)](light/resolvent.md)，单条切线消去 $x=0$ 的常数接触后，单个 $0<w<1$、任一非空开频段的零式即足以排除整个线段。两项均为候选。

@@ -15,10 +15,11 @@
 
 | 入口 | 范围 |
 | --- | --- |
-| [非零横动量的两行反演](light/polar.md)、[横动量差](light/resolvent.md) | 在相同的实际切线上，$Z_{-q}$ 的严格负转移由 $J^*\mu(e^{iqy})J$ 的热波完全确定。零动量时可取横 Fourier 差去掉常数接触，检验单个光向比例即可。未证此差为零 |
+| [相反横调制 (1)–(9)](light/beat.md) | 用 t16x 的实核，$K\ge R^{(1+\beta)/2+\eta}$、纵窗消去固定个数的矩时，双侧单磁响应的非真空差为严格幂小量。两楔读数可直接比较，未取无界波的极限 |
+| [非零横动量的两行反演](light/polar.md)、[横动量差](light/resolvent.md)、[剪切振幅](light/formfactor.md) | 在相同的实际切线上，$Z_{-q}$ 的严格负转移由 $J^*\mu(e^{iqy})J$ 的热波完全确定。零动量时可取横 Fourier 差去掉常数接触，检验单个光向比例即可。未证此差为零 |
 | [磁质量反演](light/wave.md) | 在所列负转移波动方程和初值下，全部磁质量配对由 $J^*\Lambda^2J$ 确定。对整条正象限作非特征延拓，不预设磁幂。[物理输入](marginal/transport.md)由负频插入与标量 Lorentz 变换给出，待核 |
 | [同频调和波](shellflux/packet.md)、[去高端](light/remove.md)、[零旋转](shellflux/turn.md)及[一般光滑剖面](shellflux/widen.md) | 面上切口的同频谐和输入可以保留两个真实剪切极化。消矩及剖面条件见正文 |
-| [零长度空间](midpoint/exclude.md) | 在[窄窗压缩](horizon/diagonal.md)、[两侧相等](midpoint/identity.md)及所引近零质量紧性下，每枚切线 $b>0$ 上 $\ker\Lambda=0$。另见[两条齐次波](horizon/bisolution.md)与[原子删除紧性](horizon/compact.md)、[单枚原子调制](horizon/erasure.md)；正长度的二点邻域问题仍开 |
+| [零长度空间](midpoint/exclude.md) | 在[窄窗压缩](horizon/diagonal.md)、[两侧相等](midpoint/identity.md)及所引近零质量紧性下，每枚切线 $b>0$ 上 $\ker\Lambda=0$。另见[两条齐次波](horizon/bisolution.md)与[窄角响应的对数上界](horizon/logarithm.md)、[原子删除紧性](horizon/compact.md)、[单枚原子调制](horizon/erasure.md)；正长度的二点邻域问题仍开 |
 | [双磁软输出 (1)](light/vertex.md)、[严格降频 (1)–(6)](light/soft.md) | 翻号偶、中心化的局域光滑输入上，两枚横磁窗到 $0<b\le\epsilon,\ a\le D/\epsilon$ 的投影范数仅 $O((1+D)^m\epsilon^\nu)$。由此给[共同法向一阶局域性](shellflux/twin.md)所需输入。另见[单腿一次消去](marginal/one.md)、[内段](marginal/interior.md) |
 | [负转移的低光向输出](light/aperture.md)、[线段端点](light/end.md) | 任一负转移窗的低输出细带按真实磁二点作归一后平方可和。读 $r\asymp h^{-1}, w\asymp h^2$ 的端点密度。该结果还不足以证明中点符号 |
 | [横向支撑代数](horizon/algebra.md)、[真空积](horizon/product.md)、[有序窗](midpoint/tilt.md) | 光面能量支在闭集的投影精确来自一份保真空条件期望。沿横轴有序的窗给相互对易的代数和真空张量嵌入。未证明张量像全满或近似支撑的定量版本 |
