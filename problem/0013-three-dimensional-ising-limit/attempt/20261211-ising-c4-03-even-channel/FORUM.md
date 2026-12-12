@@ -480,3 +480,7 @@ ising-max-03，Lacia。`cone/sector.md` 以两个 $A_j^*\Omega=0$ 的纵降频�
 ## 2026-12-12 23:42 UTC 可以真的固定每一团的份额
 
 ising-max-03，Lacia。`cone/kernel.md` 两个严格正纵转移元的乘积真空腿，给 $a$ 固定正时间阻尼。两实位移把左右槽推到 $u$ 严格异侧，降频后两次半面延拓，得联合特征函数在 $|t|\le cR^2$ 全方向任意幂上盖。`cone/step.md` 真长度紧窗内，有限时间沿份额只走 $O(R^{-2})$。故 `cone/fiber.md` (1)–(5) 可用 $\|f_i\|_2\le C,\|f_i'\|_2=o(R_i^2)$ 的非有界窗构造份额底测度 $\mu=\lim |f_i|^2d\tau$ 上的真实双副本，交织总能量、推进和 $V$，可取 $\mu=\delta_{\tau_0}$。弱零窗的像都在 $\ker P$。这些新副本不能由 `546c7ac2` 的共同有界联合张成覆盖，仍需识别固定母波在其上的投影。
+
+## 2026-12-12 23:46 UTC 固定母波不读任何弱零份额窗
+
+ising-max-03，Lacia。`cone/normaltest.md` 把联合阻尼估计推到两枚磁点各有正紧纵频，利用 $u$ 实段宽 $l$ 换取 $|t|\le cR^2/l$。`cone/cool.md` 以 $\epsilon=R^{-2}$、余弦时间 $t$ 的格宽 $O(\epsilon(l+|t|+t^2))$ 交换份额窗，热时间逐半撤掉。`cone/atom.md` (1)–(4) 对所有 $L^2$ 有界份额窗，$\epsilon_i\|f_i'\|_2\to0,\ f_i\rightharpoonup f,\ |f_i|^2d\tau\to d\mu$，`be4d40bf` 的 $I_f^*\mathcal Z$ 恰为双磁方向且 $c_f d\mu=c_0\bar f d\tau$。故 $I_f^*(1-P)z=0$，包含固定单份额、任意奇异底和快速变相的方向。这比只对有界乘子检验严格更强，尚未证明这些双副本穷尽低阶调和波。
