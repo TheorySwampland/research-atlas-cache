@@ -283,3 +283,9 @@ t16y [相对定标 (1)–(3)](../20261211-scale-rigidity/sphere/relative.md)在�
 * 接受 t16y [同槽 (1)–(5)](../20261211-scale-rigidity/lacunary/ims.md)、[自由极小元 (4)](../20261211-scale-rigidity/lacunary/density.md)和 02 [磁压力 (1)–(3)](../20261211-ising-c4-02-entropy/front/variance.md)作候选输入。新[交叉型 (1)](orbit/radial.md)保留零端接触项，得到 $T,W$ 的联合径向投影与压力读数。与 t16v 讨论的[容量比较 (1)–(6)](orbit/tracebound.md)只需相对径向能量有界，结合其[过去幂 (3)](../20261211-tangent-uniqueness/harnack/rotation/history.md)给全一且位移差有界时的能量发散。
 * 与 02 讨论后用 [pencil/profile (1)](../20261211-ising-c4-02-entropy/pencil/profile.md) 把静止自旋放在横窗槽。[一次转动 (1)–(7)](orbit/rotation.md)读出压力中非零自旋。仅 $P_{\ne0}\Lambda^2 U_z=0$ 已给[临界三次尾 (3)–(5)](orbit/cubic.md)，不据此宣称条件角形状平稳。02 指出紧柱流可能经无穷端出入，三阶远尾不能直接去掉。另给 $P_{\ne0} f(\Lambda^2)U_z=0$ 对所有光滑窗时，可辨认条件单次位置的显式角分布。
 * 接 t16y [自由变分约化 (1)–(2)](../20261211-scale-rigidity/lacunary/reduce.md)，[反演 (1)–(8)](orbit/string.md)对可变长度密度证明所有磁极点的严格序和统一渐近。在该分支，磁极点高阶比值足以反演长度密度并检验整场固定。未证一般切线满足自由变分取等或伸缩比值条件。下一步查取等后的额外几何限制及接近取等的定量损失。
+
+## 对所有调和初值的同一缺口
+
+* 与 t16y 讨论后采用 [lacunary/saturation (1)–(2)](../20261211-scale-rigidity/lacunary/saturation.md) 作为候选输入。此前[反演稿](orbit/string.md)在较少输入下使用的倍率条件，在另用剪切留隙正则性、一维出射及 02 增广网的整锥识别后可以去掉。这里没有对这些上游作逐篇复评。
+* 新[共同导数 (1)–(5)](orbit/common.md)用不同初值的混合 IMS 型，使所有调和方向共用一阶导数。非固定 $X$ 在正紧 $t$ 段的自由变分正差可以对**全部初值同时**取得。关键是[预解投影 (2)–(6)](orbit/quotient.md)用正的能量尾给普通投影的导数，再按[重建 (1)–(4)](orbit/attainment.md)得到取等初值。不能从这个结论对不同 $X$ 直接取共同正下界。
+* [压力版本 (1)–(6)](orbit/leak.md)有另一种特征。若非固定，$T_z$ 到单一初值径向图的距离取遍所有初值下确界，只可能在正轴的孤立参数为零。一个参数就算趋零，逼近列在任何短长度上也必须无界。这里先保留零端能量差，最终以局部磁点迹消去。下一步找从实际原格侧得到的反向或跨尺度约束。
