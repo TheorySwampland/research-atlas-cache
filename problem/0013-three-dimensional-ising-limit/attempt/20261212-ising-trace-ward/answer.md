@@ -176,6 +176,15 @@ $$
 $$
 [横面稿 (1)–(9)](area.md)给 $0\le S_D(n)\le C n^{-4}$，而 $S_D(n)=o(n^{-4})$ 恰好检测全体切线无迹。若 $S_D(n)=O(n^{-4}(\log n)^{-p})$，在 $p>2$ 可得完整 C，$p>4$ 还给 Atlas #13。也可只用一条轴上的[二阶行列式 (1)–(6)](minimum.md)，将这里的四次幂换为十六次幂即可。带对数幂的两项推论不需要 07 的排漂移，需保留上述单元、峰列、角阶和强核等候选。**目前没有证明所需对数增益，连六次主项能否消失也尚未解决。**
 
+还有一个只测一份固定有界函数的判据。令 $\xi$ 为零层自旋，$f=\sum_{t\ge2}tE[D(0,t)\mid\xi]$。由[面函数](density.md)和[面压强](surface.md)，
+$$
+  \lim_{\lambda\to0}\frac2{\lambda^2}\lim_{R\to\infty}
+       \frac1{R^2}\log E\exp\!\left(\lambda
+               \sum_{x\in [0,R)^2\cap\mathbb Z^2}\tau_x f\right)
+       =\sum_{s,t\ge2} st S_D(s+t) \in [0,+\infty].
+$$
+右边有限已够全距真迹小量。在包括 07 的上述候选下，它与完整 C 等价。Lacia 没有证明该和有限。将 $D$ 换成水平剪切 $P_1-P_2$，同一模型的右侧必发散。
+
 [C]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
 [D]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#d-尺度协变的量子场论
 [ab]: ../../../../../research-task/task/research-swarm/ising/result.md#lean
