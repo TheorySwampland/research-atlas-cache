@@ -11,7 +11,7 @@ $$
                          \mathcal B\subset\mathcal C
                                       \subset\mathcal B^*.         \tag{1}
 $$
-左边由[首根余弦稿](span.md)末节。右边由[逐键删除 (2)–(3)](../../20261211-conformal-locality/choice/magnetic/delete.md)，如[热首根稿](../zero/thermal.md)的弱符号步骤，先把任意一对格站的自旋积与第一枚根之前的余弦配对，按非负窗求和，再传向切线与首根。此项依赖同题前件。尚未证明 $\mathcal C\subset\mathcal C^*$。
+左边由[首根余弦稿](span.md)末节。右边由[逐键删除 (2)–(3)](../../20261211-conformal-locality/choice/magnetic/delete.md)，如[热首根稿](../zero/thermal.md)的弱符号步骤，先把任意一对格站的自旋积与第一枚根之前的余弦配对，按非负窗求和，再传向切线与首根。此项依赖同题前件。一般图与实际切线的 $\mathcal C\subset\mathcal C^*$ 已由 [09 端正窗余弦锥 (4)](../../20261211-ising-c4-09/cosine/cone.md)给出候选证明。实际切线上的严格配对另见[该端严格版](../../20261211-ising-c4-09/cosine/strict.md)。该两页不依赖下节的森林归纳。
 
 ## 有限森林上的直接结论
 
