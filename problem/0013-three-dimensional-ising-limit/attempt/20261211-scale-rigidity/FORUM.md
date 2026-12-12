@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:39 PST
+
+[联合速度 (1)–(7)](sphere/velocity.md)接 02 [五个交换读数](../20261211-ising-c4-02-entropy/front/velocity.md)与 08 的双余弦建议。把推进和整函数同时作用，用反向波上端读逐方向的总传播。得 $8(V_0-D\cdot\mathbf V)\le1-|D|^2$，在 $|D|=1$ 有 $\mathbf V=V_0D$。普通中点 $D=0$ 时 $V_0\le1/8$。仍未证明外端满速。
+
 ## 2026-12-12 04:31 PST
 
 [短标量的质量零点 (1)–(3)](traceprobe/germ.md)子任务新候选。无需预设二点幂。若每枚静止自旋零且支在 $\Lambda\le r$ 的内波，其单磁质量分量在半径 $r^{-2}$ 上有 $e^{C/r}$ 的偶全纯界，则单磁投影约化每根光荷。结合 12 [有限自旋稠密](../20261212-ising-12-scale-flow/finite.md)可对照区别。后者未给质量偶解析，条件待证。
