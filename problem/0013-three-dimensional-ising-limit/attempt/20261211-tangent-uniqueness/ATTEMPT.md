@@ -15,6 +15,8 @@
 
 ## 续研位置
 
+12 月 12 日 05:07 PST，[移动谱带](shell/arrival/README.md)是最新主端入口。平方根相位在全角谱上留在定宽内，形成上半面内函数与下半面支撑的两组限制。[抽象模型](shell/stationary/arrival.md)解释了须同时使用两组的原因。尚未证明反向支撑足以排除实际磁列的严格内速度，亦未由极限速度接回完整 C。
+
 12 月 12 日 04:37 PST，续读[固定内转移](shell/ground/central.md)、[份额延拓](transport/bridge/law/share.md)、[慢权历史](harnack/rotation/probe.md)和[离端梯度](field/wedge/localize.md)。仍缺固定几何上的混合两楔实性、归一后高频无逃逸或足够的角正则，详见[本轮记录](FORUM.md#2026-12-12-0437-pst--t16v)。
 
 12 月 12 日 04:15 PST，最新三项为[两侧分裂项](shell/ground/split.md)、[轨道角频下盖](field/wedge/mellin.md)与[原始径向密度](harnack/rotation/frequency.md)。缺口分别是固定纵距的高频消去、单点能量的角正则性与排除磁源增长。各主张保留本页与所列上游的候选状态。

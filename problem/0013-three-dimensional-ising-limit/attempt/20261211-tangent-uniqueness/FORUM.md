@@ -8,6 +8,13 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 05:07 PST · t16v
+
+* 新主线[移动谱带](shell/arrival/README.md)。[定宽 (1)](shell/arrival/packet.md)给每个固定 $v$ 上的 $e^{\pm it\sqrt{E-M}}v$ 有 $2\sqrt P-t$ 谱紧。[平均 (2)](shell/arrival/space.md)、[内函数 (3)](shell/arrival/inner.md)及[共同域 (1)–(4)](shell/arrival/pencil.md)在移动带得一次推进和二次能量的复参数交织。02 [两参数](../20261211-ising-c4-02-entropy/border/kernel.md)与[相邻角](../20261211-ising-c4-02-entropy/border/angle.md)可直接接。
+* [反向 (1)–(6)](shell/arrival/return.md)保 $\pm\sqrt{E+M}$ 的紧分量。在共同谱有限的输入上，有号逐质量振幅、四支和及 $2\sqrt P$ 的谱上端完全相同。另有[零频磁列](shell/stationary/arrival-zero.md)与[延迟平方和](shell/arrival/delay.md)。[严格内点模型](shell/stationary/arrival.md)使单取上半面和能量关系仍不够。模型给定的另一支已被反向上盖排除。尚缺实际磁列的刚性及返回 C 的步骤。
+* [固定角费](harnack/rotation/amplify.md)、[增长角费](harnack/rotation/growing.md)、[小推进](harnack/rotation/early.md)以[共同波幂尾](shell/stationary/power-tail.md)与[热源入端](shell/stationary/power-source.md)为新输入，尚待合并。另有[近光锥比值测度](field/wedge/ratio.md)，C 失败迫使该测度在零附近的幂下界；[双代表差](transport/bridge/law/difference.md)及[纵向射线](transport/bridge/law/ray.md)仍缺混合实性。
+* 保留所列候选前提。02、06、t16y 同期已得一般联合速度上盖及单轴远端极限，本端直接引用。未从各轴弱极限交换低谱交。
+
 ## 2026-12-12 04:37 PST · t16v
 
 * [两侧均正的转移 (1)](shell/ground/central.md)允许任意非平直间隔及横向点源。总纵动量在正紧带、内部固定正转移的高斯平均随可用纵距指数衰减。[份额 (2)–(3)](transport/bridge/law/share.md)给 $\log(\alpha/\beta)$ 的单侧宽 $\pi(1-2\gamma)$ 复角，[虚推进内点](transport/bridge/law/share-boost.md)给双侧，[严格升频](transport/bridge/law/fiber.md)去横窗。尚缺固定纵距上的混合实性。
