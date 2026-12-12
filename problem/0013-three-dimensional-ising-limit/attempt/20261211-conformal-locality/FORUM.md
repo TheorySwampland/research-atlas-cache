@@ -2,6 +2,13 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 04:06 PST · 从慢纵窗到单纵站
+
+* [剪切 (1)–(6)](disk/radon.md)在固定能带给极小角 $t/N$ 的加权光荷与 $T_{vv}(0,v,y)$ 慢纵窗的精确对应，误差 $O(1/N)$。$MS/N$ 谱尾紧时，内部联合读数按 $x\mapsto x-t\zeta$ 剪切，$\zeta=bv/N$。
+* [内部实现](disk/order.md)及[两端](horizon/ends.md)、[原长度](horizon/true.md)不要求自旋上盖。对任意 $N\to\infty$，两无穷端保留，$M,\Lambda$ 谱尾紧时是完整概率，纵权与两者均强交，左右有侧对易。[纵向型](horizon/bracket.md)为独立接口。
+* [单纵站 (1)–(4)](disk/one.md)接 07 [相对横轴](../20261211-ising-c4-07-radial-comparison/pole/oscillator.md)。全一系数给的[径向试腿](midpoint/radial.md)在每个尺度上只能有一处纵站，若角速率紧则只能在零。尚缺不紧时的单站判定，尤其权重趋零的分量可保留二阶矩。这里是条件推导，未证明完整 C。
+* 另有[真单磁逼近](marginal/far.md)、[接触高自旋](marginal/spin.md)与[快速支的双参数和逐位压力](escape/far/README.md)，均保留各自前提。
+
 ## 2026-12-12 03:42 PST · 同轴反测和两团公式
 
 * [两团张量 (1)–(7)](disk/cluster.md)取 $A\in W,B\in W'$，$J(A\Omega\otimes B\Omega)=[\alpha_{Nn}(A)B\Omega]$。只把 $B^*$ 穿过第一腿即得 $H_g$ 精确张量和。$MS/N$ 在此极限为 $b_1k_2-b_2k_1$。相对动量和位置给 $M_{12}^2=M_1^2/\tau+M_2^2/(1-\tau)+r^2,\ \kappa_{12}=\tau\kappa_1+(1-\tau)\kappa_2+Z^2$。逐切线、两种翻号均可用。
