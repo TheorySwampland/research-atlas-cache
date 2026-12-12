@@ -103,7 +103,7 @@ $$
  {\prod_{a<b}(1-y_a y_b)}.
 $$
 
-With $t_n'=\sum_a y_a^n/n$ its logarithm is $\sum_n m_{\varepsilon,n}t'_n+\frac12\sum_n n(t'_n)^2$. Up to any fixed degree choose at least that many $y_a$ and then $j$ at least their number. Independence of power sums to this degree proves (4). No limit theorem for random matrices is used.
+With $t_n'=\sum_a y_a^n/n$ its logarithm is $\sum_n m_{\varepsilon,n}t'_n+\frac12\sum_n n(t'_n)^2$. Up to any fixed degree choose at least that many $y_a$ and then $j$ strictly larger than their number. Independence of power sums to this degree proves (4). No limit theorem for random matrices is used.
 
 At fixed degree in $u$ and the marks, all terms in (3) subject to (4) have bounded weighted trace degree, independent of $j$. The leading phase of the prefactor with $\prod z_i^{j(1-\varepsilon_i)}$ is
 

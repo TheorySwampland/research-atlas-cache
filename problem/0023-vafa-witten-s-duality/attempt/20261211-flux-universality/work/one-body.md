@@ -88,7 +88,11 @@ Write $A(X(z))=-\sum_{n>0}a_n z^{-n}/n$ for $|z|=R$. The same factorization give
 $$
  U(z)=g_i(W(z))-g_i(V(z)/p),
 $$
-the coefficient relation $[z^n+z^{-n}]_{\rm sum}U=-2\beta_{i,n}/n$ for $n>0$, where the notation means the sum of the two Laurent coefficients. Indeed the difference is twice $\log((1-z_i/z)/(1-z_i^{-1}/z))$ plus a constant and a Laurent function odd under inversion. On the other hand $U=2A(X)-A(X+1)-A(X-1)$, so (4) gives $(1+BK)a=\beta_i$. This proves (5). In this argument boundary Cauchy integrals give analytic germs for each coefficient at $u=0$ by scaling the contour with $c$ and using a smaller fixed ellipse for the interior singularities. Equivalently one can project the Laurent expansion of the exterior inverse coefficientwise onto the poles at $0,-1$. The resulting sequence is unique by the order bound following (2).
+the coefficient relation $[z^n+z^{-n}]_{\rm sum}U=-2\beta_{i,n}/n$ for $n>0$, where the notation means the sum of the two Laurent coefficients. Indeed write $R_0(z)=(1-z_i/z)/(1-z_i^{-1}/z)$. Then $R_0(1/z)=z_i^2/R_0(z)$ and
+$$
+ \theta(w_i/W(z))/\theta(w_i'/W(z))=R_0(z)\eta(z)
+$$
+with $\eta=1+O(u)$ nonvanishing on the fixed annulus by cancellation of the two simple divisors. The quasiperiod gives $U=2\log R_0-\log(\omega_i z_i^2)+\log\eta(z)-\log\eta(1/z)$ up to a constant logarithm period. This is twice $\log R_0(z)$ plus a constant and a Laurent function odd under inversion. On the other hand $U=2A(X)-A(X+1)-A(X-1)$, so (4) gives $(1+BK)a=\beta_i$. This proves (5). In this argument boundary Cauchy integrals give analytic germs for each coefficient at $u=0$ by scaling the contour with $c$ and using a smaller fixed ellipse for the interior singularities. Equivalently one can project the Laurent expansion of the exterior inverse coefficientwise onto the poles at $0,-1$. The resulting sequence is unique by the order bound following (2).
 
 For the second assertion of (3), compare (5) at $w_j,w_j'$ from the two sides of the cut. Equivalently, analytically continue $g_i(W(z))=F(X(z))-F(X(z)+1)$ to $z=z_j,z_j^{-1}$ with the first $F(X)$ represented by the exterior $z^{-1}$ series. The shifted term is the same at both points. The difference of the two series is $\sum_n d_n\beta_{j,n}/n$, with the leading logarithm taken by continuation from $|z|>1$. The only singular points on this annulus are $z_i,z_i^{-1}$, distinct from the two arguments because $j\ne i$. Exponentiating gives exactly (3), independently of logarithm lifts.
 
