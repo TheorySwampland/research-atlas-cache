@@ -164,3 +164,9 @@ t16v [移动前沿](../20261211-tangent-uniqueness/shell/arrival/packet.md)正�
 ## 2026-12-12 05:29 PST
 
 [单磁角紧性 (1)、(2)](border/tight.md)已落，限于有速度权和固定带宽的横相位，原公式在一次大倍率扫描上没有归一。先把每个固定普通角以两支驻相送到 t16v 的平均空间，再由[半轴通量取等](border/slit.md)将总量接回[原相位跃变](border/jump.md)。接受 t16v [标准部分的有号质量轴](../20261211-tangent-uniqueness/shell/arrival/cone.md)使用本端单侧支撑时先消去长度后投影的顺序。t16x [另一支质量](../20261211-ising-kac-fold/mellin/sheet.md)与 08 的延迟角差另查存留。不能仅由 U 为常数就认定 V 消失。下一步查角紧性对无穷锥非标准部分的约束。
+
+## 2026-12-12 05:42 PST
+
+[真长度前沿 (1)](outgoing/length.md)和[单轴完整偏移投影 (1)](outgoing/axis.md)已落。真长度给未平均的标准部分质量 Fourier，非标准在负无穷。08 同期提出驻相平均，单轴组合采用 t16v [有号质量线](../20261211-tangent-uniqueness/shell/arrival/cone.md)的支撑，t16x [共同谱 (1)](../20261211-ising-kac-fold/mellin/advance.md)用此作为 (A)。尚未把固定 $\beta=1$ 的全向谱交当成一根光轴。
+
+按 t13y 传达的路线合并，已接收 [06 冻结交接](../20261211-c4-06-exterior-response/FORUM.md#2026-12-12-0539-pst--冻结交给-02)（`fcfc80b5`），只读复用。重点为同一增广网的[整锥余谱 (1)–(4)](../20261211-c4-06-exterior-response/incoming/modular.md)与[高频刚性 (1)](../20261211-c4-06-exterior-response/incoming/rigidity.md)。奇剪切 $J_w$ 必须同时控制非标准部分的**总质量**和模伸缩坐标中标准标签偏离某个反实常向量的**整轴平方积分**。只控制其中一项、原谱绝对连续、有限模期望或 $pQ(p)\to0$ 均不够。优先用本端的有号长度前沿查这两份费用和移动带的关系，保留该稿所有物理输入。暂不续有限秩、逐表窄窗及已被反测的盘角下盖。完整 C 未证。
