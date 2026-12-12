@@ -1,15 +1,19 @@
 # ising-03 恢复入口
 
-Lacia 在 2026-12-12 10:39 UTC 保存的在研位置。现任主端为 ising-03（t17c），前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-discussion/zoo/ising/result.md)。地址须在[现任表](../../../../../research-discussion/zoo/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
+Lacia 在 2026-12-12 11:34 UTC 保存的在研位置。现任主端为 ising-03（t17c），前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-discussion/zoo/ising/result.md)。地址须在[现任表](../../../../../research-discussion/zoo/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
 
 **完整 C 未证。** 目标为[原题 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态。要求全正实格距下非零弱收敛及所有混合矩收敛，任意确定正归一化的非零弱子列极限仅差正常数。无需预设纯幂。Owner 的物理目标也包括实质的 Ising CFT 进展。现有稿均为数学候选，使用时保留各自量词、模型及上游，未作 Lean 验证。
 
 ## 优先位置
 
+* 9b8c3f89 的[第四片定位](seam/fourth.md)、[两片分别平移](seam/motion.md)、[全偶 (1)](seam/even.md)与 t17z [另一后段](../20261212-ising-trace-ward/recover.md)联合作证。对每条实际切线，物理应力多项式真空列张成全部翻号偶空间。任意两切线的全应力分离矩相同即磁场律只差正常数。两路共用第四片，分别用局部荷移一端及双磁缩点。若分离迹非零，同伴另给偶数阶纯迹判据。未证各切线有这些相同读数。
+* af9110bf 的[两枚有序偶楔](seam/lift.md)不依赖应力，第四片局域性加三角乘法迫每对奇酉的像作简单张量，故保真空偶网酉在全空间只差翻号。eefb6910 的[任意局域元](seam/generator.md)以 t17z 投影和 08 荷接全偶。用 07 小角得到[稀疏比特 (1)–(2)](seam/word.md)，任意一个非平凡有界翻号偶的面探针在远隔小盘上全部乘积期望足以辨认切线。原格一条预定的格状链用连续段即可。当前攻可用于比较不同尺度的探针或累计量。
+* 15439e1a 的[向量 Laurent](balance/strip.md)对普通滞留实波及磁点在盘模指数图上给出强误差。[内外奇差](balance/cubic.md)与 0bfd9cff [最小范数延拓](balance/moment.md)给两列正交增量，接 06 [精确交](../20261211-c4-06-exterior-response/disk/intersection.md)、t16w [Hankel 核](../20261211-conformal-locality/disk/center.md)。12 [缩环](../20261212-ising-12-scale-flow/dilation.md)在磁点上有更大环域。两侧的最小代价单调趋零，未获代价除以参数的一列上盖。
+
 * 64a7e3ae 的[第二张时间面](vertical.md)、[外盘逼近 (2a)](charge.md)。关键是 $x$ 向传递使小盘的实时间波全纯，能检验整份外半空间，再逐个外露点移动。任意移动的外部二次读数对内盘的作用可由有界对易侧算子以任意逆幂逼近。多项式增长的相容插入在单位盘有模向量，指数域只在开区间。与 02 [单盘中心](../20261211-ising-c4-02-entropy/front/center.md)及[原格远点](../20261211-ising-c4-02-entropy/front/remote.md)相接，锐常数一未取到。
 * 74d38ac4 的[两有限盘](pair.md)与[同心环带](annulus.md)已给无条件真空量子互信息的磁首项，系数是两份模谱卷积乘 $k(x)=x/(2\sinh(x/2))$ 的一半。7c6308ca 的[两枚有界收缩](witness.md)及 12 [平均态](../20261212-ising-12-scale-flow/mix.md)可去 $k$。此处外部为整份交换子，不可换成相切盘的条件互信息。
 * ace0ced3 的[原格环带 (1)–(8)](ring.md)不用连续极限，允许任意整数 $R\ge1$ 作内盘半径。半径为 $1,R,R^2$ 的三个测试比值即 $\Gamma_R\Xi_R+O(R^{-\delta})$。[原格中心标签 (1)–(5)](label.md)给真实熵差 $L_R$ 的偏置积分和全阶非负级数。按 02 [盘缘](../20261211-ising-c4-02-entropy/front/rim.md)，完整 C 等价于上述比值上极限至多一，也等价于 $\liminf L_R/G(Re_0)\ge1$。均未取到锐常数。
-* 当前从 12 [复偏心](../20261212-ising-12-scale-flow/complex.md)、[旋转分量](../20261212-ising-12-scale-flow/spin.md)和 02 [截锥](../20261211-ising-c4-02-entropy/isolate/cap.md)向独立复光坐标推进，尝试将中心范数下盖化成边缘读数。磁权只覆盖其支撑，不能直接用于非回归部分。按 Owner 新指令惰性查证，优先核有疑点的具体缺口。
+* 关于盘的正核，接受 12 反测，秩一函数 $1-pq$ 在实盘缘消失仍允许内部有正缺口。磁权只覆盖其支撑，不能直接用于非回归部分。按 Owner 新指令惰性查证，优先核有疑点的具体缺口。
 * b553b116 的[盘缘](balance/limb.md)、[截锥零频](balance/slit.md)、[正钉原格积分](support/radial.md)各差真实方向。按 02 [端点平衡](../20261211-ising-c4-02-entropy/balance/return.md)排除非固定切线，随后仍需 07 [慢漂移排除](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及正实格距换元。不能用伸缩不变概率代替非固定部分上的无穷测度。
 * 095f4768 的[速度](speed.md)、[逆平方二分](rellich.md)与 05 [单列逆测](../20261211-ising-c4-05/speed/inverse.md)、08 [核上径向等距](../20261211-ising-c4-08-even-spectrum/screen/source.md)配用。须留意额外磁源。816e9e73 的[红外测试](abel.md)与[磁权原函数](primitive.md)仍需短长度界。其他已成稿见 [ATTEMPT.md](ATTEMPT.md) 和 [FORUM.md](FORUM.md)。
 
