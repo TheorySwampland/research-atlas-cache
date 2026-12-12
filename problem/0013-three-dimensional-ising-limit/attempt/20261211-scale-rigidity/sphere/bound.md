@@ -13,12 +13,14 @@ $$
 $$
  \begin{aligned}
       l_s&=\sqrt{s-s^2/2},\qquad u(t)=2\sqrt2\cos t,\\
-      \mathcal D_Y(s)&=(2\sqrt2\,s)^{\lambda_Y}
+      \mathcal D_Y(s)&=(2\sqrt2\,l_s^2)^{\lambda_Y}
                           \|e^{(1-s)P_Y}v_Y\|^2
               \frac2\pi\int_0^{\pi/2}
                     u(t)^{\lambda_Y}K_Y(l_s u(t))\,dt .
  \end{aligned}
 $$
+**有限尺度勘误。** 早稿前因子用 $s$ 替代 $l_s^2$，会使固定点的精确值从 $2^\lambda$ 变成 $(4/(2-s))^\lambda$。这不改变任何单列极限。这里及[回归平均](return.md)统一使用上式，保留每个有限检测点的取等。由 $l_s^2=s(1-s/2)$ 得下文 (2) 中的修正。
+
 全部量在同一条切线上测。下述一项即与 C 等价，
 $$
  \boxed{\qquad
@@ -44,7 +46,7 @@ $$
 $$
 则 $r^2-l^2=2$，$\epsilon=(r-l)/\sqrt2$ 与[磁零点稿](residue.md)完全相同。抽子列使 $Y\to Y_*$，$\lambda_Y\to d$，并使该稿的 $Z_\epsilon$ 弱趋 $Z$。由 $K_Y(l_s u)=K_X(u)/K_X(r)$ 精确有
 $$
-             \mathcal D_Y(s)=(2\sqrt2)^{\lambda_Y}
+             \mathcal D_Y(s)=[2\sqrt2(1-s/2)]^{\lambda_Y}
                        \mathcal H_{\lambda_Y}(X)\|Z_\epsilon\|^2 .
                                                                     \tag{2}
 $$
@@ -62,7 +64,7 @@ $$
 
 ## 必要性与反向代价
 
-若有 C，则唯一切线在方差单位下伸缩不变，按[首态选择末节][select]有 $\lambda_Y=d$，$K_Y(R)=R^{-d}$，$v_Y=2^{d/2}u_1$，$u_1$ 是正高度一的磁点预测。于是 $b(Y)=2^{d/2}$，$\|e^{(1-s)P_Y}v_Y\|^2=(2s-s^2)^{-d/2}$。代入定义给 $\mathcal D_Y(s)=2^d$。
+若有 C，则唯一切线在方差单位下伸缩不变，按[首态选择末节][select]有 $\lambda_Y=d$，$K_Y(R)=R^{-d}$，$v_Y=2^{d/2}u_1$，$u_1$ 是正高度一的磁点预测。于是 $b(Y)=2^{d/2}$，$\|e^{(1-s)P_Y}v_Y\|^2=(2s-s^2)^{-d/2}$。代入定义给 $\mathcal D_Y(s)=(2\sqrt2\,l_s^2)^d(2l_s^2)^{-d/2} l_s^{-d}=2^d$。
 
 还有只用定性先验的反向结果。若已知 $\sup_{Y,s}L_Y(s)<\infty$，则对每个固定的 $X$，
 $$
