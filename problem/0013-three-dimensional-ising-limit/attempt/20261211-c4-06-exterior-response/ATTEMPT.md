@@ -12,6 +12,15 @@
 
 2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
 
+### 固定虚度比的完整低带
+
+2026-12-12 10:29 UTC。保留以下各稿的真面传递、增广网、光面剖面及候选物理前提。这里 $s$ 是磁输入虚度与横动量平方之比。
+
+* [外投影 (1)–(6)](jet/compact.md)把固定竖条外投影的实性、一个方向的零旋转连续性与各固定角频的预紧性合成普通范数强紧性。时间反射补另一根零旋转。08 指出源的正能量延拓可以直接接分散条带打包。保留非零弱极限，不用外面插入额外局域元。
+* [不等虚度强紧 (1)–(4)](jet/fan.md)接 11 [真管接合](../20261212-ising-11-scale-rigidity/glue.md)、t16w [整条实性](../20261211-conformal-locality/light/exterior.md)、07 [竖条](../20261211-ising-c4-07-radial-comparison/pole/slit.md)及 t16x [有限角平均](../20261211-ising-kac-fold/modular/fan.md)。接 07 [倍率 (1)](../20261211-ising-c4-07-radial-comparison/pole/ratio.md) 得 $s$ 在任意固定紧段 $I\Subset(1,\infty)$ 的输出整低质量带幂次标量化，余弦沿同一磁方向，正弦主项零。复域见 t16x [参数带](../20261211-ising-kac-fold/generator/lens.md)。仍缺系数、压力与全律的闭合。
+* [小虚度 (1)](jet/below.md)已将两份类空输入的对称真管推到全部 $I\Subset(0,\infty)$。对 $s<1$ 需要另补一侧型的相同精度及交换，不能直接将大于一侧的幂余按全纯性照搬。
+* 有相对空隙时另保留[小角代价](jetcheck/angular.md)、[总乘法收缩](jetcheck/lens.md)、[三片联合二次估计](jetcheck/joint.md)与[端帽](jetcheck/patch.md)。上述固定虚度比的证明不依赖这组额外估计。
+
 ### 后缀降频与单截口
 
 2026-12-12 10:06 UTC，候选结果。现优先试在变宽远带排除软光向动量。
