@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 21:36 PST
+
+[点源短时 (1)–(6)](line/short.md)给算子范数的一阶展开及能量定义域的分离。对读后，线源整收敛可优先用 t16v [已有证明](../20261211-tangent-uniqueness/fk/defect.md)，常场压强可优先用 t16x [已有证明及对数误差](../20261211-ising-kac-fold/filament/pressure.md)。另有[固定整片预测的误差阶](traceprobe/local.md)和[任意面高度形变的解析延拓](lacunary/graph.md)。条件进展，尚未闭合 C。
+
 ## 2026-12-11 21:32 PST
 
 [点源半群](line/transfer.md)在真实面上拼接，无须额外端点扣除。[同一原格的轴压强 (2)–(6)](line/pressure.md)读出半群谱底，有号窗误差至多是二次跳跃型，强度增长严格介于二次和四次，正线窗的 Lee–Yang 乘积没有四次余项。这是条件进展，单轴尚未决定全律。
