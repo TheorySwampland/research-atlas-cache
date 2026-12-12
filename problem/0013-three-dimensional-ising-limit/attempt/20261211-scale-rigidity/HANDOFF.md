@@ -20,7 +20,9 @@
 
 [真实谱锥增益 (1)](lacunary/cone.md)给出 $s\langle A-p\rangle=O(s^\eta)$，故径向密度差 $R-N=0$。仍缺 $R-\|V\|^2=0$，未排除中间质量逃逸。
 
-[实幂的改进 (1)](sphere/cutoff.md)用 $e^{-tp}-S_t$ 的正部和角向梯度平方。$\lambda<3/2$ 留间距时，$s\langle A-p\rangle$ 的指数可接近 $\min(1/2,p_*-1)$，其中 $p_*$ 是严格壁臂幂。后续需越过该速率。
+[实幂的改进 (1)](sphere/cutoff.md)用 $e^{-tp}-S_t$ 的正部和角向梯度平方。$\lambda<3/2$ 留间距时，$s\langle A-p\rangle$ 的指数可接近 $\min(1/2,p_*-1)$，其中 $p_*$ 是严格壁臂幂。[整排磁窗的能量](sphere/mass.md)配[两槽传播 (1)–(6)](sphere/spread.md)进一步给任意 $\eta<p_*/3$ 的指数。仍未达一次。可独立引用其中标记热的交换子与跳率。
+
+[混合相位](lacunary/phase.md)、[伸缩轨道解析](lacunary/analytic.md)给带边磁系数沿轨道的共同复带。对不变测度，只需注意整条轨道零值的问题。
 
 ### 带边判据与上游
 

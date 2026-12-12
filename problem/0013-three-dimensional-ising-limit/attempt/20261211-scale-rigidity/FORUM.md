@@ -8,6 +8,12 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 02:52 PST
+
+[整排磁窗 (1)–(5)](sphere/mass.md)共用标记能量。[传播 (1)–(6)](sphere/spread.md)据此把 $[y,S_t]$ 的加权幂改为 $2p_*/3$，其中 $1<p_*<3/2$ 是自由壁臂幂。固定距离的双槽跳配对另有小片正幂。结合实幂稿，首谱在 $3/2$ 以下留间距时，$s\langle A-p\rangle$ 的上界指数可取任意 $\eta<p_*/3$。这仍未排除全部中间质量逃逸。
+
+子任务[混合相位](lacunary/phase.md)和[解析轨道](lacunary/analytic.md)给局部复半径下的共同径向上盖及带边磁系数沿伸缩轨道的解析性。对伸缩不变 Radon 测度，磁系数零集除零测集外由整条零轨道承载。
+
 ## 2026-12-12 02:48 PST
 
 子任务[远隔团](traceprobe/cluster.md)、[单窗熵分离](traceprobe/blur.md)和[有限张量检测 (1)–(2)](traceprobe/certificate.md)用任一预定一维正态噪声比例。有限枚非负体窗在倍率二、三的标准化相对熵差，取指数加权上确界后控制实际应力迹二点平方根。若 C 失败，单项零均值而总平方有正下盖。实际方向和显式窗口表仍未给出。
