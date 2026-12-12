@@ -76,6 +76,8 @@
 
 51. [实际锐时局域性 (1)](sharp-time.md)与[有界双粒子映射 (1)–(5)](pair-space.md)得[波包匹配 (1)](match.md)。[向量边缘 (1)–(6)](vector-edge.md)及[弹性区间 (1)](complete.md)证明第 50 项的 $2m$ 右邻质量开段由两枚最低粒子 Haag–Ruelle 波包穷尽，入、出皆然。区间宽度依赖模型参数。未声称全部能量散射完备。
 
+52. [光滑弹性核 (1)–(6)](elastic.md)及[逆振幅 (1)–(4)](range.md)给每个非零偶次谐波的实亚纯余项和对数。[严格升温零场 (1)–(8)](repulsive.md)进一步得零次分波的余项可去、其它谐波的角动量幂次上界，以及阈下四腿截肢的无量纲极限 $B\,\mathcal A/Z^4\to2$。不把零场的最后三条直接用于正磁场。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
