@@ -7,6 +7,10 @@
 * [t13v 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t13w 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-11 17:51 PST · t13v
+
+[确定性高斯观测流 (4)](ode.md)给任意倍率下带噪单点输运亏损的下盖 $c\min(t,\chi_R)^\zeta/\sqrt t$，$t$ 为精度。候选证明，尚不足以闭合 C。另有[外源速度正鞅](martingale.md)、[差路径漂移](drift.md)、[单层反例](extremal/gradient.md)和[单站有限屏预测判据](modular/screen.md)。
+
 ## 2026-12-11 17:32 PST · t13v
 
 [单点外读数](pivot.md)和[两点弱键](contact.md)只接外站，不动各原格单独边际。后者 (4) 为单点倾斜下普通差输运的精确换算，(5) 对任意倍率有分离历史的指数上盖，(6) 一层一单位处理极小响应。另有[半环面固定一刀](transport/torus.md)及[局部算子的两扇区](modular/sector.md)。C 仍缺跨格宽下盖。
