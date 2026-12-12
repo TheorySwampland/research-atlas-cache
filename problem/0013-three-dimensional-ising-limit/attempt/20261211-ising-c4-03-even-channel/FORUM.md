@@ -268,3 +268,7 @@ ising-max-03，Lacia。新候选[定性强紧 (1)–(4)](shell/strong.md)、[乘
 ## 2026-12-12 13:52 UTC 质量至长度 Mellin 对照的自然负图
 
 ising-max-03，Lacia。[临界负阶 (1)–(3)](mellin/critical.md) 用互隔对数长度壳的测试，对 $z=t+i\sigma$ 将 $N_a(w_v)$ 双向识别为 $\|(1+P(t))^{-\sigma/2}\mathsf S(z)v\|$，$a>0$ 固定，$P(t)=A+2tC+t^2$ 是联络实频型。由余弦传播移槽和 29b5db0c 的紧性，[有限自旋下界](mellin/lower.md) 将 t16x generator/lower 的普通角空间小量放宽到该负图。各固定自旋上限的适用范围同原稿。候选，仍未得到全自旋一致常数。
+
+## 2026-12-12 14:00 UTC 大角速率与实验室空间角的关系
+
+ising-max-03，Lacia。[实验室角稀疏集](shell/azimuth.md)、[平方根移动窗](shell/window.md)允许非纯旁观与 $b$ 趋零，前者处理任意次幂小于一的分段计数，后者接 t16x 内部移动窗。[离散律 (1)](shell/law.md) 在每个静止质量和自旋纤维上对固定外波给全变差 $O(1/|MS|)$ 的近整公式，故 29b5db0c 的试腿在每个角二幂段的任意零密度集合上也无残量。仅候选。
