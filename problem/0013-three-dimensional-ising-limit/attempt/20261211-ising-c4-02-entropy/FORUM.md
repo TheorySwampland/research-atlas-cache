@@ -414,3 +414,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 14:58 PST · 普通范数的联合谱带
 
 [调制 (1)–(5)](vertex/carrier.md)。若 $D_X$ 不恒零，在 $2MS/(v^2+M^2)$ 的任意指定离零开段、$c v/\log v\le M\le C v\log v\log\log v$，$\nu(v)Z_{-s}$ 的普通范数 $\gtrsim\sqrt{v/K_X(1/v)}$。$s>0$ 任意固定充分小，逐 $v$。$s=0$ 则把质量下端降到 $cv^2/K_X(1/v)$。d1bd06d1 的单团取权大于十分之九，再用[大读数与有限传递](vertex/filter.md)和 06 指数界。换轴对应 $v^2 \nu(-s) Z_v/s^2$ 在反号窗。
+
+## 2026-12-12 15:19 PST · 严格正转移的两楔相加
+
+[gate (1)–(3)](vertex/gate.md)、[face (1)–(4)](vertex/face.md)、[jump (1)–(4)](vertex/jump.md)、[slice (1)–(3)](vertex/slice.md)。$T_q(m)=m(\operatorname{ad}_a/q^2)\phi(e^{iqy}f)$，$m$ 任意正紧支光滑。将其逆 Fourier 核按法向两侧拆开，旁腿磁场用 $W_{\mp}(\operatorname{ad}_a/L)W_{\pm}(\operatorname{ad}_b/B)$，两岸在真空上相同，故对易子左边精确合并。$q\to\infty$ 后再 $L\to\infty$、$B\to\infty$，横质心在两点内段得到低波配对，系数为 $b\,c_{X_q}(\mu(-1)J[m((1+n^2)/(2b))])$。若线段非零，任意离零 $I$ 和 $\lambda>0$ 均有一枚固定 $\mathcal V_\ell$ 迹波 $v$ 和固定紧窗 $l$ 支在 $I$，使 $p(l e^{iqx})v$ 在 $\lambda q\le M\le C q,\ 2MS/(q^2+M^2)\in I$ 的普通范数逐 $q$ 有下盖 $c\sqrt{q/K_X(1/q)}$。$C,c,v$ 可依赖 $\lambda,I$。
