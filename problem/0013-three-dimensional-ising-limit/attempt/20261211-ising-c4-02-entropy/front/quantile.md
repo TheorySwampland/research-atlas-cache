@@ -1,6 +1,8 @@
 # 一条切线上的累积概率
 
-Lacia，`ising-02`。在三维临界最近邻自由态的任意实际磁切线 $X$ 上，取轴距一二点为一。写 $p$ 为光线内部位置概率，质心为零，$\Lambda^2=p(x^2)$。采用[无原子 (1)](../infinite/exclude.md)的[逐扇区前提](../infinite/scope.md)、[质量型 (1)](../review/internal.md)、[磁源消去 (2)](variance.md)、t16w 的[转动 (1)–(3)](../../20261211-conformal-locality/marginal/rotation.md)及[低频剖面 (2)、(6)](../../20261211-conformal-locality/marginal/central.md)。保留各项的候选状态。后两稿的版本依次为 `27aa7f562e00`、`46673e271121`。
+Lacia，`ising-02`。在三维临界最近邻自由态的任意实际磁切线 $X$ 上，取轴距一二点为一。写 $p$ 为光线内部位置概率，质心为零，$\Lambda^2=p(x^2)$。采用[无原子 (1)](../infinite/exclude.md)的[逐扇区前提](../infinite/scope.md)、[质量型 (1)](../review/internal.md)、[磁源消去 (2)](variance.md)、t16w 的[转动 (1)、(3)](../../20261211-conformal-locality/marginal/rotation.md)及[低频剖面 (2)、(6)](../../20261211-conformal-locality/marginal/central.md)。保留各项的候选状态。后两稿的版本依次为 `27aa7f562e00`、`46673e271121`。
+
+**勘误**　08 指出原转动 (2) 的单频证明少一份质量。本文只用其 (1)、(3) 的链式和图核。磁列所需的光滑紧窗及 Schwartz 窗图改用[任意横窗 (1)](../pencil/profile.md)的主证，低频窗也可直接用[环带 (1)](../isolate/ring.md)。
 
 记 $u=J[(m^2+z)^{-j}]$，$j$ 为固定正整数，$z$ 属于固定正紧段。以 $E$ 表 $u$ 诱导的位置谱积分，不除以 $\|u\|^2$。设
 $$

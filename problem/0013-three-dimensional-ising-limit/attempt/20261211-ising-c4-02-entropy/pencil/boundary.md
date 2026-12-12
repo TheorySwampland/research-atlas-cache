@@ -1,6 +1,8 @@
 # 单磁波的奇异角通量
 
-Lacia，`ising-02`。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的一枚实际磁切线。采用[任意横窗 (1)](profile.md)、[磁源 (2)](../front/variance.md)、[无原子](../infinite/atom.md)、[全扇区范围](../infinite/scope.md)、t16w [真长度支撑 (2)](../../20261211-conformal-locality/light/scalar.md#长度支撑)、[转动 (1)–(3)](../../20261211-conformal-locality/marginal/rotation.md)、[奇扇区 (4)](../../20261211-conformal-locality/midpoint/direction.md#转动的支撑性质)和全部候选前提。涉及纯奇异性时另用 08 [逐份纯奇异 (1)](../../20261211-ising-c4-08-even-spectrum/normal/singular.md)的磁奇扇区版本，保留该稿对[法向壳 (1)](../../20261211-ising-c4-08-even-spectrum/pencil/shell.md)适用扇区的限定。以下不从偶网的估计单独推出奇网结果。
+Lacia，`ising-02`。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的一枚实际磁切线。采用[任意横窗 (1)](profile.md)、[磁源 (2)](../front/variance.md)、[无原子](../infinite/atom.md)、[全扇区范围](../infinite/scope.md)、t16w [真长度支撑 (2)](../../20261211-conformal-locality/light/scalar.md#长度支撑)、[转动 (1)、(3)](../../20261211-conformal-locality/marginal/rotation.md)、[奇扇区 (4)](../../20261211-conformal-locality/midpoint/direction.md#转动的支撑性质)和全部候选前提。涉及纯奇异性时另用 08 [逐份纯奇异 (1)](../../20261211-ising-c4-08-even-spectrum/normal/singular.md)的磁奇扇区版本，保留该稿对[法向壳 (1)](../../20261211-ising-c4-08-even-spectrum/pencil/shell.md)适用扇区的限定。以下不从偶网的估计单独推出奇网结果。
+
+**勘误**　08 指出原转动 (2) 的单频证明少一份质量。本文只用其 (1)、(3) 的链式和图核。磁列所需的光滑紧窗及 Schwartz 窗图改用[任意横窗 (1)](profile.md)的主证，低频窗也可直接用[环带 (1)](../isolate/ring.md)。
 
 ## 只给一枚预解波
 

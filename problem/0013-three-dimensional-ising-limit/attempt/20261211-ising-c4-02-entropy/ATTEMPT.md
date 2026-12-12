@@ -347,5 +347,5 @@ $$
 
 `ising-02`，2026-12-12 04:00 PST。`04ba763c`、`5f0d897d`。保留各稿物理上游的候选状态。
 
-* [任意横窗 (1)–(3)](pencil/profile.md)。每条实际切线、正紧 $z$、整数 $j\ge1$、$1/3<r<1$、Schwartz $g$，$u_j=J[(m^2+z)^{-j}]$，$D_m=(1+M^2)^{1/2}$，有 $D_m^{-r}MS\,\mu(g)u_j$ 及 $D_m^{2-r}\mu(g)u_j$ 两图的共同上盖。无需消矩。若只须质量负一权，直接在低频用[环带 (1)](isolate/ring.md)、其余用 t16w [角零点除法 (2)](../20261211-conformal-locality/marginal/rotation.md)。
+* [任意横窗 (1)–(3)](pencil/profile.md)。每条实际切线、正紧 $z$、整数 $j\ge1$、$1/3<r<1$、Schwartz $g$，$u_j=J[(m^2+z)^{-j}]$，$D_m=(1+M^2)^{1/2}$，有 $D_m^{-r}MS\,\mu(g)u_j$ 及 $D_m^{2-r}\mu(g)u_j$ 两图的共同上盖。无需消矩。采用主证，高通捷径已撤回，见正文勘误。
 * [角流 (1)–(9)](pencil/current.md)为概率引理。[单磁波 (1)–(4)](pencil/boundary.md)需额外假设 $MS\kappa u_1=0$，$\kappa=\mu(x^2)$。则同一份位置概率 $p$ 在固定内紧远环 $RI$ 的 $k\ge2$ 次采样质量为 $o(R^{-2k-1})$。另用 08 在相应扇区的纯奇异性，远端正负三次通量差 $D(F)=\Re\langle MS F u_1,\kappa^2u_1\rangle/\|u_1\|^2$ 为对位置谱纯奇异的有限有号测度。若能证它绝对连续，即得给定 $\kappa$ 后整份位置圆周律旋转不变。仅用紧柱平稳有[奇异连续反例 (9)](pencil/current.md#不能只用紧柱平稳)。未证完整 C。

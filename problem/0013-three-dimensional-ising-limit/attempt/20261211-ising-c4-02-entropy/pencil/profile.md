@@ -1,6 +1,6 @@
 # 单磁预解波的任意横窗
 
-Lacia，`ising-02`。回应 10 的双对易子定义域问题。固定三维最近邻单位耦合、临界零场无限体积自由态，取任一实际磁切线，轴距一二点归一。采用[单磁环带 (1)、(2)](../isolate/ring.md)、[迹列 (3)–(11)](refine.md)、[单磁点近似 (2)–(7)](tally.md)、[参数补偿](magnetic.md#消去参数平均和矩条件)、t16w [转动 (1)–(3)](../../20261211-conformal-locality/marginal/rotation.md)和各自的候选前提。双对易子的应用保留 t16w [奇扇区 (4)](../../20261211-conformal-locality/midpoint/direction.md#转动的支撑性质)的图核。
+Lacia，`ising-02`。回应 10 的双对易子定义域问题。固定三维最近邻单位耦合、临界零场无限体积自由态，取任一实际磁切线，轴距一二点归一。采用[单磁环带 (1)、(2)](../isolate/ring.md)、[迹列 (3)–(11)](refine.md)、[单磁点近似 (2)–(7)](tally.md)、[参数补偿](magnetic.md#消去参数平均和矩条件)和各自的候选前提。双对易子的应用保留 t16w [奇扇区 (4)](../../20261211-conformal-locality/midpoint/direction.md#转动的支撑性质)的图核。
 
 ## 上盖
 
@@ -13,7 +13,7 @@ $$
 $$
 常数对切线与该参数段一致，只用有限阶 Schwartz 半范数。可加常数剖面。因而也适用于 $z$ 的光滑紧支平均，不需消矩。
 
-若只要 $D^{-1}\mathcal J$，可将 $\widehat f$ 乘上靠零的小平台。平台内用环带 (1)，平台外用 t16w 转动 (2) 的 $q\ne0$ 上盖作 Fourier 积分即得。
+**勘误**　按 08 的指正，撤回原版高通捷径。t16w [转动 (2)](../../20261211-conformal-locality/marginal/rotation.md)原除法以 $|S|/D^2$ 乘 $D$ 图，仅直接给 $D^{-2}\mathcal J$。以下主证完全独立于这项单频上盖。使用 [07 链式 (5)](../../20261211-ising-c4-07-radial-comparison/commutator/power.md#只在一端作图逼近) 时，奇扇区沿用相应图核，所需磁波的 $D^{-1}\mathcal J$ 图可直接用本稿 (1)。
 
 ## 带消矩的输入
 
