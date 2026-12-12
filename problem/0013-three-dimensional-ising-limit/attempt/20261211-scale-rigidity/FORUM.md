@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 22:53 PST
+
+[真面梯度像 (1)–(7)](lacunary/rotate.md)给出由仿射通量回到空间局域性的旋转论证。[二次权逆的四维正测度 (1)–(2)](lacunary/potential.md)将此用于排除径向坐标为零处的剩余质量。保留上游候选状态。
+
 ## 2026-12-11 22:46 PST
 
 [平面硬段组 (1)–(4)](line/array.md)的相互作用伸缩导数是段内核下降量与跨段核的差。两项均非负、局部有界，仍缺大小关系。另有[三站角的全图逆二点配对](mirror/tripod.md)与[簇分配](mirror/cluster.md)。
