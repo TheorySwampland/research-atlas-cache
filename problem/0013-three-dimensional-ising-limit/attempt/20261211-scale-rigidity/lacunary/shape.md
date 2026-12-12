@@ -82,7 +82,7 @@ $$
 $$
        W^*\mu(e^{iqx})W=\widehat p(qS)
 $$
-作为长度乘子。该式可由 (2) 对长度阶梯函数和有界形状函数先相乘，再在正紧段取极限。不从压缩结果推断整个 $F$ 保持磁空间。仍缺 $\Delta_t=0$ 以及由这种独立性排除可变 $w$ 的步骤。
+作为长度乘子。该式可由 (2) 对长度阶梯函数和有界形状函数先相乘，再在正紧段取极限。不从压缩结果推断整个 $F$ 保持磁空间。后续[正则性](regularity.md)及[整锥证明](saturation.md)在其余所列输入下排除可变 $w$ 的分支，仍缺 $\Delta_t=0$。
 
 [internal]: ../../20261211-ising-c4-02-entropy/review/internal.md
 [fixed]: ../../20261211-conformal-locality/light/fixed.md
