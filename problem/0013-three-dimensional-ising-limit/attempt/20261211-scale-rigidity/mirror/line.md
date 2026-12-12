@@ -2,7 +2,7 @@
 
 沿用[层次配对 (1)–(6)](hierarchy.md)的记号、假设和上游候选。$s$ 是趋无穷的正实宽度，$\ell=1/s$，$\xi_s(x)=u_s\sigma_{\lfloor sx\rfloor}$，$g_s$ 为距 $r$ 的归一二点平方根，$\frac12<\alpha<\gamma<\frac34$ 为滑动磁幂。另用 t13t [实轴完全单调](../../20261211-conformal-locality/choice/magnetic/delete.md)与 09 端[首根能量比较 (1)](../../20261211-ising-c4-09/limit.md)。本稿为候选推导。
 
-对读说明　$d>4\gamma/3$ 时的扣方差整收敛和直线方差发散已有 t13s [线源 (1)–(3)](../../20261211-tangent-uniqueness/fk/defect.md)及本端[整函数 (1)–(3)](../line/entire.md)，分片光滑直线和曲线上的无四次余因子见[直线压强 (6)](../line/pressure.md)和[弧上主部 (1)](../line/heat.md)。本稿允许任意 $d>\gamma$，特别是四阶也发散的薄支撑。新增输入是上面的逐阶门槛、零点指数积分的超模性和格距一致的计数上盖。这里只构造确定性整函数，不给薄支撑上的随机磁场迹。
+对读说明　$d>4\gamma/3$ 时的扣方差整收敛和直线方差发散已有 t13s [线源 (1)–(3)](../../20261211-tangent-uniqueness/fk/defect.md)及本端[整函数 (1)–(3)](../line/entire.md)，分片光滑直线和曲线上的无四次余因子见[直线压强 (6)](../line/pressure.md)和[弧上主部 (1)](../line/heat.md)。本稿允许任意 $d>\gamma$，特别是四阶也发散的薄支撑。01 端[根积分 (4)](../../20261211-c4-01-dilation-order/walk/addition.md)已有下述超模性，(3)–(4) 记录在薄磁源的用法；该端[二分能量](../../20261211-c4-01-dilation-order/terminal/power.md)与[去低阶分解](../../20261211-c4-01-dilation-order/terminal/canonical.md)还处理一般有限幂和能量下的正则化。这里逐阶门槛直接给分离核积分，再用超模性得到格距一致计数和正则薄支撑的全排名量级。这里只构造确定性整函数，不给薄支撑上的随机磁场迹。
 
 ## 结论
 
