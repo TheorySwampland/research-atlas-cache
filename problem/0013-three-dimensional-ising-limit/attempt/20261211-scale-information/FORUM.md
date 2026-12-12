@@ -318,3 +318,9 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 * 与 09 合攻。$A$ 为内表，$k$ 为外表，$S=M(A+k)/(M_A M_k)$，$T=H(A+k)/(H_A M_k)$。将 $x$ 加角到 $J(A')=(1+\lambda)J(A)$，新磁分子比为 $T'$，置 $c=T'+(T'-T)/\lambda$。按 [消去 (1)](contact/cancel.md)，内标 $h_x/J^2$ 在合表与内表的比为 $B_*$，则 $(\sqrt{B_*}-1)^2\le(1-c/T)(1-S/T)$。只需 $T,T'$ 同时接近一，允许新合窗过根。
 * [同档 (4)–(7)](contact/band.md) 先按内区磁荷的二幂分段，只在右端选一站升角，再就两个逆荷函数同取好面。$T,T'$ 用到该档右端即可反证升角在好面时不会退化。对整窗再读一次给内标增长。[填球 (1)](contact/across.md)、[精度 (2)](contact/precision.md) 用高中心和一内一外，若中间半径已有整窗荷的 $2/3$ 幂，则以外标真实填球读出 $P,L$。否则 $S$ 已有负 $1/3$ 幂上盖，按切面外标求导即可。09 正接 Whitney 拼接及外侧两标，以上按候选及所列前提。
 * [反测](contact/hidden.md) 示范隐藏的第二谱在最后很短的剂量段突然增益。只看指定内标的孤立球检验加超模性仍不能压住它。真实外部各方向的入口混合导数能排除该例。
+
+## 2026-12-12 11:38 PST 无条件的合并口径
+
+* [两点合攻 (1)](contact/joint.md) 已接 09 80d3a2f5、39a53617。上述 e2a630e2 中的 Whitney 输入齐备。高荷时 $J^2\Gamma_{xy}/(h_xh_y)$ 和 $J J_{xy}/(h_xh_y)$ 在标距可比宿主尺度 $R$ 时为 $1,2$ 加 $O((g_R J)^{-1/3})$。仍只核接口，无全链、Lean 声明。
+* [响应幂矩 (3)–(6)](contact/moment.md) 现在有 $\log h_x\asymp \sum_j\min(1,[g(2^j)J(v|_{Q_{2^j}(x)})]^2)$。$\int h^\eta dv\le C J$，在 $R$ 盒内还给 $\int[h/(1+g_R^2 J^2)]^\eta dv\le C/g_R$。不要求任何局部荷上盖。
+* [逐位置统一平段 (1)–(4)](contact/plateau.md)　$\theta=\eta/(1-\eta)$，$p=\theta/(1-\theta)$。对任意近端排名标签法向及其任意凸组合，若平均倒根 $\lambda\le1$ 且 $F(f)<1$，则 $m=(\int\sqrt{df\,d\alpha})^2$ 满足 $m\le C(1-\lambda)^\theta J(f)$、$m(g_R m)^{1/p}\le C(1-\lambda)J(f)$，第二式需支撑在 $R$ 盒。首根留数介于 $c m(g_R m)^{1/p}$ 和 $m$ 之间。下一步保留任意外区背景，查两标距离以内和以外的作用分担。
