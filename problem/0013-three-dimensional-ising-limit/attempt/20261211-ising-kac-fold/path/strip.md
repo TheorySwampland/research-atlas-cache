@@ -1,6 +1,6 @@
 # 固定倍窄带只读得到位置原子
 
-固定一条实际磁切线，使用[互离根 (2)–(3)](tensor.md)、[分离上盖 (2)](power.md)、[有序乘积 (1)](product.md)、本端[两位置 (1)–(2)][boost]和 05 [归一位置强极限 (1)][strong]的候选输入。本页只需要单枚旧标签的通量公式，不需要[任意阶的精确律](law.md)。
+固定一条实际磁切线，使用本端[两位置 (1)–(5)][boost]、05 [归一位置强极限 (1)][strong]及[变宽窗 (1)][vary]的候选输入。单位置的第一种证明不依赖高阶记录导数或[有序乘积](product.md)。
 
 记 $A$ 为真实物理正能量，$D^*D=A$，$I=DA^{-1/2}$ 在真空取零，$B_\epsilon$ 按 [05 光向约定][limit]，$\tau=\sqrt2\epsilon$，$E_\epsilon=\tau B_\epsilon A B_\epsilon^*=b+\epsilon^2 a$。记 $J_\epsilon=I B_\epsilon^*$，在 $\mathcal H=\mathbf1_{\{b>0\}}L^2(\pi)$ 上为等距。真面位置写作 $(x,y)$，$x$ 是推进方向，$y$ 是横坐标。光向位置概率为 $\lambda$，含中心位置，$G_g=\int g(y)\lambda(dy)$，$H_g=bG_g$。$b$ 与所有 $G_g$ 在同一个交换谱中。对每个谱点写
 $$
@@ -22,7 +22,7 @@ $$
 $$
 $\mu=\pi M$ 为真标记测度。设 $\psi\in\operatorname{Dom}\sqrt A$，取 $\phi=\sqrt b\,\psi$，左侧也可将 $J_\epsilon\phi$ 换为 $\sqrt\tau D B_\epsilon^*\psi$。若 $\phi$ 的剖面在一个横区上几乎必然无原子，则这一区内任意固定倍 $\tau$ 纵条的归一位置能量趋零。若对这一 $\phi$，$x/\tau$ 在能量测度下紧，则其剖面必须几乎必然纯原子。由[条件谱判据](conditional.md)，原子部分还可进一步缩小。
 
-与此相容，05 [平方根宽度 (1)][critical] 已给出 $x/\sqrt\tau$ 在上述测度下趋零。若一份输入的剖面有弥散部分，则这一部分的能量在每个固定倍 $\tau$ 的纵条之外仍有质量。这里说的是所有子列上界，没有先假定 $x/\tau$ 有概率极限。
+与此相容，05 [平方根宽度 (1)][critical] 已给出 $x/\sqrt\tau$ 在上述测度下趋零。若一份输入的剖面有弥散部分，则每个固定倍 $\tau$ 纵条外的质量下极限至少为该输入在弥散部分的谱平均。这里说的是所有子列上界，没有先假定 $x/\tau$ 有概率极限。
 
 ## 局部纵坐标的聚点
 
@@ -57,30 +57,36 @@ $$
 $$
 关键是这里读到 $bG_g$。不把 $b$ 从 (4) 中约掉。
 
-取 $f(x,y)=\chi(x)g(y)$，$\chi$ 实光滑紧支，在零点附近为一。取 $\psi,\phi$ 在固定 $A$ 能带，$u=B_\epsilon^*\psi,\ v=B_\epsilon^*\phi$。第一位置权取 $p_\epsilon(x,y)=F(s,y)$。当 $\epsilon$ 小时，这些权支在一个跟 $f$ 的支撑互离的固定紧片 $U$ 上。由[互离通量 (3)](tensor.md)的一根双线性式，
-$$
- \begin{split}
- &\tau^2 E_\pi\int p_\epsilon(Y)
-               \overline{D_Yu}\,D_Y L_f v\,M(dY)\\
- &=\tau^2 E_\pi\iint p_\epsilon(Y) f(Z)
-              \overline{C_{YZ}u}\,C_{YZ}v\,M(dY)M(dZ)
-                                   +O_{F,f,\psi,\phi}(\tau^{1-\rho-\nu}).
- \end{split}                                                       \tag{5}
-$$
-取 $0<\nu<1-\rho$。事实上 $T_{f,\{Y\}}(v)=D_Y L_f v+2\int f(Z)k(Y,Z)D_Zv\,M(dZ)$，修正项在第一片的联合二次范数由[分离上盖 (2)](power.md)控制为 $O(\tau^{-1/2-\rho-\nu})$，另一槽是 $O(\tau^{-1/2})$。此处不微分 $p_\epsilon$，误差只用它的上确界。因此容许 $\tau$ 单位的纵向变化。
+取 $f(x,y)=\chi(x)g(y)$，$\chi$ 实光滑紧支，在零点附近为一。取 $\psi,\phi$ 在固定 $A$ 能带，$u=B_\epsilon^*\psi,\ v=B_\epsilon^*\phi$。第一位置权取 $p_\epsilon(x,y)=F(s,y)$。当 $\epsilon$ 小时，这些权支在一个跟 $f$ 的支撑互离的固定紧片 $U$ 上。令 $T_p=\tau B_\epsilon L_{p_\epsilon} B_\epsilon^*$，$T_f$ 用固定面权 $f$。由 [05 变宽窗 (1)][vary]，$T_p$ 在该输入能带上一致有界。确实 $l=1+\operatorname{Lip}p_\epsilon\le C_F/\tau$，搬回后的输入在 $A\le C/\tau$，用 $Q_{p_\epsilon}A$ 及该稿 (1) 的误差
+$C_F l^\sigma(l+C/\tau)^{1-\sigma}$ 即可。权的上确界可先归一。
 
-右侧主项为 Hermitian 型。令 $T_f=\tau B_\epsilon L_f B_\epsilon^*$。左侧为
+因此对任一 $\phi$ 如上，$T_p\phi$ 沿所取子列有弱向量极限。其与任意固定紧能带 $\eta$ 的配对为
 $$
-           \langle E_\epsilon^{1/2}\psi,\,
-                           Q_\epsilon(F) E_\epsilon^{1/2} T_f\phi\rangle .
+       \lim\langle\eta,T_p\phi\rangle
+          =\lim\langle\sqrt{E_\epsilon}\eta,
+                         Q_\epsilon(F)\sqrt{E_\epsilon}\phi\rangle
+          =\langle\sqrt b\,\eta,Q(F)\sqrt b\,\phi\rangle .
 $$
-由[有序乘积 (1)](product.md)，$T_f\phi\to H_g\phi$ 且 $E_\epsilon T_f\phi\to bH_g\phi$。乘上一致有界且强收敛的 $E_\epsilon^{1/2}(1+E_\epsilon)^{-1}$ 得 $E_\epsilon^{1/2}T_f\phi\to b^{1/2}H_g\phi$。故极限
+稠密性确定整个弱极限。右侧配对还适用于 $\eta\in\operatorname{Dom}\sqrt b$，按 $A$ 谱截断逼近即可。另一方面 $T_f\phi\to H_g\phi$ 强收敛，由[本端两位置 (1)][boost]。用其 (4) 对每个正 $\epsilon$ 的两枚光滑分离窗，得
+$$
+ \boxed{\quad
+    \langle T_p\psi,T_f\phi\rangle
+       = \tau^2 E_\pi\iint p_\epsilon(Y) f(Z)
+              \overline{c_u(Y,Z)}\, c_v(Y,Z)\,M(dY)M(dZ)
+                              +O_{F,f,\psi,\phi}(\tau^{1-\rho}) .
+ \quad}                                                            \tag{5}
+$$
+这里 $\rho=3-2p\in(0,1)$ 用[能带上盖 (2)][weight]的指数。确实 (4) 中的 $k$ 项不微分 $p_\epsilon$，直接以其上确界和固定紧支估计。取一枚固定截断，在 $U$ 上为一，在 $f$ 支撑上为零。该项由两输入各自对截断的 $J$ 上盖及 Cauchy 控制，乘 $\tau^2$ 后至多 $C\tau^2(1/\tau)^{1+\rho}$。
+
+(5) 右侧主项为 Hermitian 型。左侧用一弱一强，得到
 $$
              \langle b^{1/2}\psi,Q(F)H_g b^{1/2}\phi\rangle
 $$
 仍为 Hermitian 型。$\bigcup_{R\ge1}\mathbf1_{\{A\le R,\ b\ge1/R\}}\mathcal H$ 在 $H_g$ 的算子图中稠密，并含在所用 $b^{1/2}\phi$ 中。图稠密可先截 $b$ 到正紧段，此时 $|H_g|\le\|g\|_\infty b$ 有界，随后再截 $A$。$Q(F)$ 有界自伴，于是保持 $H_g$ 的域且与它对易，给 (4)。
 
-特别对任意开区间 $V$、$V'\subset V$ 的 Borel 子集，$Q(K,V')$ 与 $H_{\mathbf1_{\mathbb R\setminus V}}$ 强交换。先在 $V$ 内用紧支窗，以测度逼近 $Q(K,V')$。对外面的光向能量，先用支在闭区间外且留间隙的光滑权，再取逆解算子或指数的强极限。固定端点在算子值的 $\lambda$ 下无质量，因中心位置为 Lebesgue 直积分变量，见 [05 窄带投影 (3) 后][null]。同理可在外侧另乘任意有界 Borel 横窗。
+另一条证明允许 $p_\epsilon$ 只给支撑及上确界，不用它的 Lipschitz 常数。把 (5) 左边改成 $\tau^2\langle Du,p_\epsilon D L_f v\rangle$，按[互离根 (3)](tensor.md)及[分离上盖 (2)](power.md)误差是 $O(\tau^{1-\rho-\nu})$，$0<\nu<1-\rho$。由[有序乘积 (1)](product.md)得 $E_\epsilon^{1/2}T_f\phi\to b^{1/2}H_g\phi$，直接传极限即可。[多位置稿 (2)](multiple.md)采用这一版本。
+
+特别对任意开区间 $V$、$V'\subset V$ 的 Borel 子集，$Q(K,V')$ 与 $H_{\mathbf1_{\mathbb R\setminus V}}$ 强交换。先在 $V$ 内用紧支窗，以测度逼近 $Q(K,V')$。对外面的光向能量，先用支在闭区间外且留间隙的光滑权，再取预解算子或指数的强极限。固定端点在算子值的 $\lambda$ 下无质量，因中心位置为 Lebesgue 直积分变量，见 [05 窄带投影 (3) 后][null]。同理可在外侧另乘任意有界 Borel 横窗。
 
 ## 在带标记的光向空间分出一份原子
 
@@ -129,6 +135,8 @@ $$
 令 $L\to\infty$ 后 (1) 的右侧不变。因而 $x/\tau$ 在任意移心下若有紧性，则取 $g=1$ 必有 $\lambda_{\rm at}(\mathbb R)=1$ 在所用输入的谱上几乎处处。这里未由全位置能量反推紧性。
 
 [boost]: ../mirror/boost.md
+[weight]: ../mirror/weight.md
+[vary]: ../../20261211-ising-c4-05/action/vary.md
 [strong]: ../../20261211-ising-c4-05/boost/strong.md
 [limit]: ../../20261211-ising-c4-05/boost/limit.md
 [critical]: ../../20261211-ising-c4-05/evolution/critical.md
