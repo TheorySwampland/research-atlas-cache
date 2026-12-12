@@ -66,6 +66,64 @@ def density(moment, target=()):
     return {k: v for k, v in poly.items() if v}
 
 
+def check_heat(m, fourth):
+    # Now the first variable is v itself, and the other three are natural reports Y.
+    edges = range(1, 4)
+    unit = (0, 0, 0, 0)
+    one = {unit: Fraction(1)}
+    variable = [{tuple(int(i == j) for i in range(4)): Fraction(1)} for j in range(4)]
+    v = variable[0]
+    vv = multiply(v, v)
+    vvv = multiply(v, vv)
+
+    def derivative(p, i):
+        return {a[:i]+(a[i]-1,)+a[i+1:]: a[i]*b for a, b in p.items() if a[i]}
+
+    @lru_cache(maxsize=None)
+    def power(p, i, j):
+        if p == 1:
+            return m(i, j)
+        return sum(power(p-1, i, k)*m(k, j) for k in edges)
+
+    def linear(i, j):
+        return add({unit: m(i, j)}, v, -power(2, i, j))
+
+    @lru_cache(maxsize=None)
+    def wick(indices):
+        if not indices:
+            return one
+        i, rest = indices[0], indices[1:]
+        result = multiply(variable[i], wick(rest))
+        for a, j in enumerate(rest):
+            q = add(v if i == j else {}, vv, m(i, j))
+            result = add(result, multiply(q, wick(rest[:a]+rest[a+1:])), -1)
+        return result
+
+    phi, expected = {}, {}
+    for i, j in product(edges, repeat=2):
+        phi = add(phi, multiply(linear(i, j), wick((i, j))), Fraction(1, 2))
+        contraction = sum(fourth(i, j, k, l)*power(3, k, l) for k, l in product(edges, repeat=2))
+        quadratic = add(add({}, v, -2*power(3, i, j)), vv, power(4, i, j))
+        quadratic = add(quadratic, vvv, -contraction)
+        expected = add(expected, multiply(quadratic, wick((i, j))), Fraction(1, 2))
+    for i in edges:
+        cubic = {}
+        for j, k, l in product(edges, repeat=3):
+            entry = fourth(i, j, k, l)
+            phi = add(phi, wick((i, j, k, l)), entry/24)
+            cubic = add(cubic, wick((j, k, l)), entry)
+            for a in edges:
+                expected = add(expected, multiply(linear(i, a), wick((a, j, k, l))), entry/6)
+        expected = add(expected, multiply(cubic, cubic), Fraction(1, 72))
+
+    actual = derivative(phi, 0)
+    for i in edges:
+        p = derivative(phi, i)
+        actual = add(actual, add(derivative(p, i), multiply(p, p)), Fraction(1, 2))
+    # Equality modulo functions of v, exactly as in reverse (7).
+    assert all(key[1:] == (0, 0, 0) for key in add(actual, expected, -1))
+
+
 def check(weights):
     m = square(weights)
     one = {(0, 0, 0, 0): Fraction(1)}
@@ -78,6 +136,7 @@ def check(weights):
     def fourth(i, j, k, l):
         return (m(i, j, k, l)-m(i, j)*m(k, l)-m(i, k)*m(j, l)-m(i, l)*m(j, k))
 
+    check_heat(m, fourth)
     for i in edges:
         q = density(m, (i,))
         actual = integral(multiply(multiply(q, q), inverse))
@@ -107,7 +166,7 @@ def check(weights):
 if __name__ == "__main__":
     for weights in ((1, 1, 1, 1), (2, 2, 2, 2), (1, 2, 4, 3), (3, 1, 5, 7)):
         check(weights)
-    print("Exact checks passed for 12 edge and 4 single-spin expansions.")
+    print("Exact checks passed for 12 edge expansions, 4 single-spin expansions and 4 reverse heat identities.")
     for path in sorted(Path(__file__).parent.glob("*.md")):
         body = path.read_text()
         assert body.count("$$") % 2 == 0, path
