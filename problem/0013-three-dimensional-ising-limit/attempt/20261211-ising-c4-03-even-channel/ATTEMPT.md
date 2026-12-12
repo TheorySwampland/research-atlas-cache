@@ -13,6 +13,11 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [原子权重的 Fisher 信息 (1)–(4)](transport.md)、[同号比值障碍 (1)–(7)](segment/slope.md)、[两端总变差 (1)–(2)](segment/variation.md) | 02 联合极限及本端导数互项。逐频下盖另用角标记与平衡反证 | 要区别同点原子和向大质量逃逸的部分 |
+| [固定有限窗](segment/window.md)及[额外质量矩 (1)](segment/mass.md)给 $M^\eta N_1$ 的一阶图界，某个固定 $\eta>0$ | ising-03 子任务，逐切线和全轨道使用 02 通量、07 插入及 08 应力算子等输入 | 未达到高质量主项的二阶域 |
+| [共同频率](balance/frequency.md)、[全倍率积分能量 (1)](balance/energy.md)、[径向图投影 (1)–(3)](balance/projection.md) | ising-03 子任务，平衡测度上 $B>0.324\delta$，换轴余波的质量图平方等于尾投影能量 | 未排除非零迹 |
+| [带校正半群 (1)–(2)](seam/ambient.md)、[原格标记质量](seam/weight.md)和[位置桥 (1)–(3)](seam/path.md)给标记半群在整个联合测试上的强极限及位置轨道的 Skorokhod 收敛 | ising-03 子任务。沿给定实际切线，桥用正高磁窗。面记录只取固定时刻联合律 | 不推出跨切线比较 |
+| [值域直和 (1)](support/joint.md)、[共同矩阵 (1)](support/matrix.md)及[两种 Rényi 二阶型 (2)–(3)](support/renyi.md) | ising-03 子任务。独立相容响应，矩阵结论另要反射不变，二阶型计算用有限谱压缩。[指数](support/index.md)、[有限阶磁窗](support/magnetic.md)补明延拓和单面检出的实时间依赖 | 未在标量方向排除这些谱条件 |
 | [正扩张](seam/extension.md)、[位置定位](seam/position.md)、[面记录导数](seam/record.md)、[分离跳核 (1)–(2)](seam/jump.md)与[最大域 (1)–(2)](seam/maximum.md) 给有界联合函数的入域判据，所构造的扩张等于 07 指定型 | ising-03 子任务。真实梯度入域同期见 05 和 t16x。采用 05 方片筛选、t16x 求和及 07 联合型等工作稿 | 此时只在单一实际切线上识别闭型 |
 | [局域左因子](support/ideal.md)、[条件矩阵的值域](support/column.md)、[真空补项](support/positive.md)、[无限指数](support/index.md)、[字符](support/character.md)、[有限阶磁窗](support/magnetic.md)及[负部余量](support/entropy.md) | ising-03 子任务。保留相容性、平移不变和三次球界，指数结论另需对应反射或群对称，负部定量下界须迹配对非零 | 还没有从实际标量性推出有限指数或迹配对非零 |
 | [二原子与逐频下界 (1)–(2)](segment/mark.md) 给 C 失败时正负各固定光滑角窗的读数对偶下盖 | ising-03 子任务。用 02 角读数、t13t 单切线与平衡平均及本端二原子下界 | 现有平移模仍容许此下盖 |

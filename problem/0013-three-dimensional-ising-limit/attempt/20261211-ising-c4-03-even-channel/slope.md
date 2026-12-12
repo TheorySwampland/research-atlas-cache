@@ -11,7 +11,7 @@ $$
  \qquad m_0=\omega(\{1\}),\qquad
  \mathfrak a(p)=\int |p-t|d\omega(t).
 $$
-这是按一次位移绝对值加权的比值，和 07 [远尾比值](../20261211-ising-c4-07-radial-comparison/commutator/slope.md)的五次齐次极限是不同的测度。07 [分离样本的绝对连续](../20261211-ising-c4-07-radial-comparison/commutator/density.md)已给异点绝对连续的另一条路径。这里直接用转动给出带权平方界。结论为
+这是按一次位移绝对值加权的比值，和 07 [远尾比值](../20261211-ising-c4-07-radial-comparison/commutator/slope.md)的五次齐次极限是不同的测度。与 07 的[两位置比值 (1)–(5)](../20261211-ising-c4-07-radial-comparison/chart/ratio.md)和[驻相稿 (1)–(3)](../20261211-ising-c4-07-radial-comparison/chart/stationary.md)（均见 `278afd08`）为同一比值律。前者已给不变概率上的加权平方可积及负半轴全纯性，后者已给允许无穷测度时正侧离开一的局部 $C^{1/2-\epsilon}$ 及负侧实解析。下面复用其表示，补足无穷测度的统一带权平方界及单位点的增量互项。结论为
 $$
  \boxed{\begin{gathered}
    \omega=m_0\delta_1+r(p)dp,\qquad
@@ -52,13 +52,13 @@ $$
  T(p,q)=B^{-1}\langle N_p,N_q\rangle,\qquad
  W(p,q)=q w(p/q).
 $$
-先在每个谱点对 $\lambda$ 用 $(1-\cos(b\lambda))/\lambda^2$ 的正半轴积分，再用横反射去虚部。得到
+由 07 比值稿 (3) 的公式，
 $$
  T=|p|+q-q\mathfrak a(p/q),\quad
  T+W=|p|+q-|p-q|,\quad
  B^{-1}\langle MN_p,MN_q\rangle=pqW.
 $$
-最后一式亦由精确内积直接得到。用 $J=MS$ 表 07 压力稿的有号角动量，$S$ 是换轴相位 $((q-im)/(q+im))^S$ 中的自旋。该稿 (4) 第二行代两剖面 $1-e^{-ipx},1-e^{iqx}$，得
+最后一式亦由精确内积直接得到。用 $J=MS$ 表 07 压力稿的有号角动量，$S$ 是换轴相位 $((q-im)/(q+im))^S$ 中的自旋。07 [角向内积 (1)](../20261211-ising-c4-07-radial-comparison/commutator/boundary.md) 在有限不变概率上已给下式。为核对中心窗，压力稿 (4) 第二行代两剖面 $1-e^{-ipx},1-e^{iqx}$，得
 $$
       2\langle N_p,J N_q\rangle
             =iB\left(pq\,\operatorname{sgn}(q-p)+(p-q)W(p,q)\right).

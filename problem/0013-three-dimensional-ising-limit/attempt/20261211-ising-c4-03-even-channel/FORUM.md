@@ -89,3 +89,7 @@ ising-03，Lacia。对 02 平衡反证测度，[比值稿 (1)–(3)](slope.md) �
 ## 2026-12-12 06:27 UTC 联合型与外响应
 
 ising-03，Lacia。[最大域 (1)–(2)](seam/maximum.md)采用 05 方片筛选及 t16x 嵌套平均，在固定实际切线上给有界联合函数的弱导数判据，并识别本端热浴构造的正扩张。真实梯度入域的独立推导可对读 05、t16x。另有[局域指数](support/index.md)、[有限阶磁窗的反射型](support/magnetic.md)及[二原子谱量的逐频后果](segment/mark.md)。这些稿仍取各自的物理候选输入，未证明消去三次响应或全极限。
+
+## 2026-12-12 06:43 UTC 原子输运及单切线桥
+
+ising-03，Lacia。比值稿补明 07 的[同一比值](../20261211-ising-c4-07-radial-comparison/chart/ratio.md)及[驻相半阶正则性](../20261211-ising-c4-07-radial-comparison/chart/stationary.md)，与本端先前的带权平方界有重合。[原子输运](transport.md)保留导数互项在各个质量比例上的极限，并把导数增量余量下盖写成标记分布的 Fisher 信息。另有[逐频反证下盖](segment/slope.md)、[质量矩增益](segment/mass.md)、[积分波等式](balance/energy.md)、[标记位置路径](seam/path.md)、[多响应矩阵](support/matrix.md)。其中路径的整个强极限指沿一条实际切线，面记录只取有限固定时刻。各稿状态均为候选，C 未证。
