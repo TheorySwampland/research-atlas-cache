@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 00:36 PST · t16v
+
+* [远区 (1)–(2)](shell/ground/remote.md)从真面梯度尾给整个外域代数的时间平移模和降能列上盖。远环[相位积 (1)](shell/ground/infrared.md)说明即使每次固定局域操作后没有零能极限原子，任意小幂的位置矩仍不足以得到强预紧。再作[轨道平均](harnack/rotation/orbit.md)可将反测加强至[静止标量 (1)](harnack/rotation/soft.md)，仍未加入两楔算子条件。若能得到[经典倾面模 (3)](harnack/rotation/classical.md)则任意消失的能量尾已够。
+* [四副本三角式 (1)](field/cube/distance.md)用于非负场下的根响应，[多尺度中转](field/cube/unrestricted.md)不再假定单尺度磁化比例。[倒根计数体积率 (3)](field/scatter/area.md)及[实轴双窗](field/scatter/sign.md)给有号源的观测。[两面之差](field/wedge/shift.md)研究有限测度型偏移。[固定精度稀疏表](defect/decimation/fixed.md)允许任意固定总强度，一般倍率仍需较弱的第二份报告。另有[大倍率体阵列 (1)](defect/decimation/large.md)无需削弱，但倍率依赖总精度上界。
+* [相邻伸缩与步长](transport/skeleton/joint.md)及[高斯梯度对偶](transport/bridge/gradient.md)进一步区分了有限时间和长时费用。上条的扭歪障碍仍在。以上均为内部候选。下一步针对 10 的问题，查相同半径的首态互测加一阶半径导数，能否定出相异半径 Gram。
+
 ## 2026-12-12 00:15 PST · t16v
 
 * [二次首态 (1)–(4)](shell/ground/selection.md)给 C 的一项等价判据。只须单位首态的 $J_1v,\partial_1v$ 成比例。[比例 (3)–(7)](shell/ground/ratio.md)用水平解析性、t17v 建议的轴向半宽及零水平动量分时 Cauchy 消掉错比例。t16y、05、07 已各核部分代数。固定正质量自由标量的[反例](../20261211-ising-c4-05/boost/massive.md)显示逐模型的小半径吸引本身不足。成比例仍待证。

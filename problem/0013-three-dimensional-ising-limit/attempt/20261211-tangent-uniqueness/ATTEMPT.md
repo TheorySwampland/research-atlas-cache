@@ -13,6 +13,20 @@
 
 [首态判据与依赖](shell/ground/README.md)将 C 化为真面二次位置生成元的非真空首态 $v$ 在自伴推进 $J_1$ 与平移导数 $\partial_1$ 上是否取到 Cauchy 等号。若只知道二者作用在 $v$ 上成比例，[零动量分时比较 (6)–(7)](shell/ground/ratio.md)强制正确比例，由[两半径首态 (3)–(4)](shell/ground/selection.md)接回全部磁矩。未经这项假定，已得全切线一致的小半径首态平均识别，见 07 [磁归一](../20261211-ising-c4-07-radial-comparison/exterior/record.md)与本端[强局部性](shell/ground/compact.md)。尚缺在半径一处达到等号。全程只用尺度换元，未要求原格纯幂定标。
 
+## 续研位置
+
+截至 12 月 12 日 00:36 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)，进一步的弱配对问题见[讨论](FORUM.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。各并行单元保留各自的状态说明。
+
+| 单元 | 可复用的材料 | 仍需控制 |
+| --- | --- | --- |
+| [角向型](harnack/rotation/README.md) | 首态隙、倾面紧性、软层反测 | 经典角模或额外的算子条件 |
+| [首态平均](shell/stationary/README.md) | 偏离磁窗时的短时损失、梯度互测 | 一次位置余向量的强消失 |
+| [根响应](field/cube/README.md) | 四副本距离、任意剂量的中转 | 精确斜率 |
+| [双面差场](field/wedge/README.md) | 有限偏移的奇异性 | 两切线所需的保序耦合 |
+| [实根观测](field/scatter/README.md) | 符号、倒根计数及体积率 | 振幅的跨格比较 |
+| [抽取](defect/decimation/README.md) | 任意固定精度稀疏表的有条件比较 | 固定倍率下的无界精度 |
+| [分层试验](transport/skeleton/README.md)与[高斯桥](transport/bridge/README.md) | 相邻伸缩、主值、有限时间极限 | 排除扭歪反例所容许的损耗 |
+
 ## 新的选择问题
 
 * **非尺度轨道。** 07 端[球面共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)是一条条件证明，各实际切线若各有尺度律即可得到 C。10 端[单边判据](../20261211-ising-c4-10-replica-coupling/plane/ratio.md)只需每枚切线单独控制面迹递增测试的相反伸缩响应。本端[单迹与 Gram 恒等式](shell/stationary/README.md)采用 03、05、07 各端的前提，研究排除非尺度轨道所需的正性。上述长链未独立核完。

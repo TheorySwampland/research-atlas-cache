@@ -30,6 +30,14 @@ $$
 * [联合下盖 (1)–(5)](ratio.md)把同端[全阶标记投影](../skeleton/projection.md)的费用权比随步更新，只在临界比值周围 $\delta^{m-1}$ 宽内磨平较小权。每步相对损失 $O(\delta^{m+1})$，只改前 $2m$ 个 Hermite 阶，裁负误差 $O(e^{-c/\delta})$。固定增幅时在 $j\delta^{m+2}\le c_1$ 得 $c\exp(-Cj\delta^{m+1})$ 下盖。
 * [首差上盖 (1)–(7)](escape.md)对每个父读数按其当前两磁荷的归一差 $x$ 选择游走偏置。每 $\asymp\delta^{-2}$ 层，$x$ 的跳步可比于 $(|x|+\delta^{m-1})(1-x^2)$。凹函数估计给出 $C\exp(-c j\delta^{m+1})$ 上盖，无终深限制。这些估计没有排除假定的首差。
 
+## 从一对真站或一对校准叶起步
+
+* [有限时间 (1)–(3)](finite.md)以一对真站为起点。若 $j\delta^2\to\infty$、$j\delta^{m+1}\to t<\infty$，则双权微分费用趋于 $\min(\lambda a,\rho b)e^{-\Lambda_*t}/\max(\lambda,\rho)$。其中 $\lambda=\lim b_{kR}/b_R$，$\rho$ 是低阶配准比例。在 $t=0$ 仍须保留两者可能不同造成的前因子。
+* [末次真实倾斜 (1)–(5)](terminal.md)把最后一次复制后的真实体窗同翻写成旧表双权微分费用的积分，两个权为原格的上下平均响应 $D_X,\lambda D_Y$。误差至多 $C\sqrt h$，$h$ 为末次高斯通道矩阵的平方范数。上一项作一次常权复制后，真实 $2J_f/(M'b_{R'})$ 趋于 $\lambda e^{-\Lambda_*t}\int_D\min(D_X,\rho D_Y)/\max(\lambda,\rho)$。
+* [二次时间 (1)–(3)](semigroup.md)由同端[有限时间曲线](../skeleton/horizon.md)得到 $j\delta^2\to t<\infty$ 时常权末次复制的真实值，另给出三次张量成比例时的长期极限和有界反射链的启动法。
+* [分层替换 (1)–(2)](separate.md)在高斯替换前保留两层旧表各自的报告，在费用中仍然只读两者之和。即使种子只有一对，输入矩阵也从第一步起对角正定。
+* [早时损失 (1)–(4)](early.md)用两枚二值叶校准到 $\lambda\theta_Y/\theta_X=\rho$，两层各按叶强度归一。若 $j\delta^2\to t<\infty$，$\eta=\delta^{m-1}$，则 $[1-\mathfrak J_E^0(1+\eta z,1-\eta z)]/\eta\to E_z|Z_t|$，其中 $dZ_t=\sqrt{\kappa Z_t^2+\zeta/4}\,dW_t$。配准比例恰为 $\lambda$ 时可直接读真站。
+
 ## 两层共同观测
 
 * [分段传回 (1)–(4)](segment.md)可对每个物理胞先分别求和再取小，也允许一般二部图配对。将单站高斯报告 $s=T\sigma+\sqrt T G$ 按 $\Phi'(s)=\tfrac18\operatorname{sech}^4(L+|s|)$ 变换，$L$ 为读标的原场与入射键总量上盖。任一有序报告耦合的共同增量均能传回真实自旋。两个最优值只差固定倍数。对未变换报告，传回损失至多为归一最优值负对数的平方根乘常数再取指数。

@@ -96,3 +96,18 @@ $$
 [chart]: chart.md
 [count]: count.md
 [variation]: variation.md
+
+## 未截断的迹距离
+
+沿用 (1)–(3) 的记号，还有
+$$
+   \boxed{\qquad
+      \int_I\|S(e^{i\theta})-V_1\|_1\,d\theta
+             \le C t^2\log(e n/t^2).
+      \qquad}                                                       \tag{5}
+$$
+当 $t=0$ 时右侧取零。先只保留 $I_+$ 外的谱，按 (3) 的论证费用至多 $C t^2$。依次加回段内每个特征角，用秩 $r_j=\operatorname{rank}P_j$ 及迹范数的两个上盖，所增加的迹距离至多
+$$
+         C\min\{r_j,a_j^2/|\theta-\theta_j|\}.
+$$
+第一个上盖用 Cayley 变换在秩 $r_j$ 改动下的差仍为秩至多 $r_j$ 的两酉之差，第二个用 (3) 证明中的预解式恒等式。角积分给 $C a_j^2\log(e r_j/a_j^2)$。最后 $\sum r_j\le n,\ \sum a_j^2\le t^2$，按 $a_j^2$ 加权对数凹性即可。此式用于[两枚特征函数的符号](sign.md)。

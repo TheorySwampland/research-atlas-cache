@@ -58,7 +58,7 @@ $$
 $$
 最后一式对 $b$ 取光滑紧支，或二次以下多项式。更一般的 $b$ 可先作在两片附近恒一的大截断。若 $\operatorname{supp}f\subset D$，则 (3) 等于 $\int f\mathcal L_D b$，没有一阶项。
 
-为证极限，先有离对角的弱极限 $\mu_D/t\to\nu_D$。这是正高度稿由单环极限识别来源的步骤，也可按位置矩 (1) 对互隔的张量窗直接用[单环的正高度入口](../../../20261211-scale-rigidity/traceprobe/bracket.md#单磁腿抵达平面)。紧集上一致质量上盖给任意连续测试。另有
+为证极限，先有离对角的弱极限 $\mu_D/t\to\nu_D$。正高度稿使用了略带磨光的端点。这里按位置矩 (1) 对互隔的张量窗直接用[单环的正高度入口](../../../20261211-scale-rigidity/traceprobe/bracket.md#单磁腿抵达平面)。紧集上一致质量上盖给任意连续测试。另有
 $$
    \iint f(x)\frac{|x-y|^2}{2t}\mu_D(x,t,y)\,dy\,dx
             \longrightarrow\int f(x) l_D(x)\,dx

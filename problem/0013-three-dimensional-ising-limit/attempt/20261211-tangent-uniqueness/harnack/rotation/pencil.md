@@ -103,7 +103,7 @@ $$
 $$
                m_0=\tau/a,\qquad m_j=\lambda_j w_j/a .
 $$
-其余弦振荡条件均一致成立，因为分子不超过 $a$，分子分母斜率均不超过一。$\sqrt f D u_R$ 弱收敛到 $\sqrt a D u$，这由 $f\ge\tau$、在每个紧片最终等于 $a$ 和总型有界得到。故对 $v\in\mathcal Y$，
+这两类速度比均一致满足上述振荡条件，因为分子不超过 $a$，分子分母斜率均不超过一。$\sqrt f D u_R$ 弱收敛到 $\sqrt a D u$，这由 $f\ge\tau$、在每个紧片最终等于 $a$ 和总型有界得到。故对 $v\in\mathcal Y$，
 $$
     \langle v,L_{fm_i}u_R\rangle
          \longrightarrow
