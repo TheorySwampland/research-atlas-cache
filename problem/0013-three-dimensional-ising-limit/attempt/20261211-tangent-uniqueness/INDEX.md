@@ -259,6 +259,7 @@
 * [任意多团非负源的磁荷损失与三次能量](field/cluster.md)
 * [共用单窗分布时的首根强比较](field/contact.md)
 * [真实场、平方泡与四点上界](field/crossover.md)
+* [共同最大点之外只加一列等大立方](field/cube-test.md)
 * [用一枚立方的硬钉磁荷定标](field/cube.md)
 * [所有有限维磁窗的整密度和局部极限](field/density.md)
 * [一对永不移动的钉点](field/dipole.md)
