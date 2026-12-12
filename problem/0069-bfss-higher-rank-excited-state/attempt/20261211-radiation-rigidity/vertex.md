@@ -90,6 +90,13 @@ $$
 \end{aligned}
 \tag{8}
 $$
+在源侧，令 $\gamma_\pm=\sqrt2 |d_\pm|$，则
+$$
+\mathsf M_\pm^*\mathsf M_\pm=\gamma_\pm^2
+ I_{\mathcal S}\otimes\Pi_{\mathbf1\oplus\mathbf7,R}.
+$$
+确实由 (8) 每个环流在其像上只有一个非零奇异值，且残余像是 $\mathbf1\oplus\mathbf7$。源残余空间是 $\mathbf1\oplus\mathbf7\oplus\mathbf8$，这三个型彼此不等价且各出现一次，由 Clifford 及稳定群交织即得所写投影。
+
 这里源的两个环流互相正交，所以两式直接相加就是 $\mathsf M\mathsf M^*$。两个投影的交为 $\mathcal S_{22}$ 乘 $u_+\otimes u_-$。因此[旧稿 (C.68)](../20261128-embedded-channel/work/rotating-well-escape-crest.md)中两个可选的标量像只有同一条线。另一个标量 $\mathbf7\otimes\mathbf7$ 中的迹线不会出现。这给标量秩一，两个矢量副本相互正交。总秩为 $256(8+8-1)$，从 $8192$ 减去得到 (1)。除两个残余旋量以外，源核多出的是两个残余标量副本中的一个相干线，慢 Clifford 仍可再任意张量。
 
 ## 归一常数
