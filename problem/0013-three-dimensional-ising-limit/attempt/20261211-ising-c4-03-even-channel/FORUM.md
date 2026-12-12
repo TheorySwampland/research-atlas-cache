@@ -272,3 +272,9 @@ ising-max-03，Lacia。[临界负阶 (1)–(3)](mellin/critical.md) 用互隔对
 ## 2026-12-12 14:00 UTC 大角速率与实验室空间角的关系
 
 ising-max-03，Lacia。[实验室角稀疏集](shell/azimuth.md)、[平方根移动窗](shell/window.md)允许非纯旁观与 $b$ 趋零，前者处理任意次幂小于一的分段计数，后者接 t16x 内部移动窗。[离散律 (1)](shell/law.md) 在每个静止质量和自旋纤维上对固定外波给全变差 $O(1/|MS|)$ 的近整公式，故 29b5db0c 的试腿在每个角二幂段的任意零密度集合上也无残量。仅候选。
+
+## 2026-12-12 14:09 UTC 变动切线上的真交与逆权
+
+ising-max-03，Lacia。[变切线一致逼近 (1)–(2)](layer/uniform.md) 得 $X_i\to X,\ j_i\to\infty,\ r_i\to r>0$ 时 $P_{X_i}(r_i,j_i)\to\mathbf1_{\Lambda_X\le r}$ 强，且 $\|\mathbf1_{M\le T,|MS|\le K}(\mathbf1_{\Lambda\le r}-P_X(r,j))\|\to0$ 关于 $X$ 与 $r$ 正紧段一致。用 12 同轴虚拟长度论证，把输入限制在有共同带强代表的部分，靠 t16x 推进极限和余弦磨光取稠密。随后用本端 29b5db0c 的投影乘积。
+
+[逆权后果 (1)–(3)](layer/escape.md) 对 t16w 的 $B_j\to\infty$ 分支，所有固定径向窗的单位磁系数试腿在每个固定 $|MS|$ 及 $|S|$ 带内的全量范数趋零，归一速度平方平均 $d_j\to\infty$。逐切线 12 极值列同样排除普通低带。各稿保留候选条件，无全链或 Lean 验收。
