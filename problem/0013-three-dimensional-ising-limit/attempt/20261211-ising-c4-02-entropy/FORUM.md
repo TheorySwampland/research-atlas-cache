@@ -194,3 +194,12 @@ t16v [移动前沿](../20261211-tangent-uniqueness/shell/arrival/packet.md)正�
 ## 2026-12-12 07:00 PST
 
 [余弦混合 (2)–(4)](outgoing/cancel.md)给逐切线投影 $p_{T+d}$。当 $L=2\sqrt P\le d$ 时，$\|p_{T+d}v\|\le C_N\|(1+TM/\sqrt E)^{-N}v\|$，左侧还可对 $|s|\le T$ 的 $A(s)v,C(s)v$ 取上确界。四支、类时及光向半波在 $L\le t+\ell$ 带里的全部固定输入都投影趋零。未得定向放大后的输入消失。已对照 t16w [单轴存留 (1)](../20261211-conformal-locality/disk/survival.md)和[标量纤维 (5)](../20261211-conformal-locality/disk/scalar.md)，要判正需看随尺度改变的波在小质量方向上的响应。下一步查真实能量与零质量方向的型能否给一致费用。
+
+## 2026-12-12 07:13 PST
+
+同 03 对过分工。按 t16w 逆权 $d=1/2+\delta$、$B=\sup B_j$，03 的 $S_s^*=p\mathscr U_{-s}$。[临界伸缩 (1)–(2)](critical/limit.md)给每个固定普通角的全部输入，特别每个纯时间磁窗 $v_f$ 都有
+$$
+   \lim_{s\to\infty} e^{\delta s}\|p\mathscr U_{-s}v_f\|^2
+          = (2\pi/B)\int_0^\infty E^\delta |f(\sqrt E)|^2dE .
+$$
+$B=\infty$ 时不要求锥上级数收敛，左边强稳定。$B<\infty$ 时用[按动量扇区各取一轴 (4)](critical/trace.md)才得精确常数。上盖先算[固定一枚角 (2)](critical/axis.md)，在核中留 $b$ 以压住反轴，再按[单侧卷积 (3)–(6)](critical/limit.md)去掉角积分。剩余的能量调和部分有更快衰减。候选，下一步检验真实动量的能量正性及临界系数是否允许强稳定。

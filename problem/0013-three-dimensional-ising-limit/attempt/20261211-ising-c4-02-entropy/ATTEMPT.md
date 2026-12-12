@@ -435,3 +435,10 @@ $$
 ## 四支在零质量处的重合
 
 `ising-max-02`，2026-12-12 07:00 PST。接 t16y [方向系数 (1)–(6)](../20261211-scale-rigidity/mirror/casimir.md)与本端共同投影。[余弦混合 (1)–(4)](outgoing/cancel.md)同时控制全部角、全部次数的零质量系数 Riesz 投影。混合 $G,F$ 的余弦和与不带质量平移的余弦后，积在零壳上保原余弦，实际积分对 $T\beta M/\sqrt{a+\beta^2b}$ 任意幂快降。得到普通时间全部四支、类时平方根和光向平方根的固定输入消失。适用于任一实际切线，也适用于逆权积分后的较小投影。没有得到运动输入在光锥附近的统一消失。各上游保留候选前提，C 未证。
+
+## 定向存留与纯伸缩的精确换算
+
+`ising-max-02`，2026-12-12 07:13 PST。逆权 $\tau$，$d=1/2+\delta$，取 $P\le1$ 中先对 $\tau$ 积分的零质量系数代表闭张成 $\mathcal H$。用 t16w [单轴存留](../20261211-conformal-locality/disk/survival.md)、[标量纤维](../20261211-conformal-locality/disk/scalar.md)、[全角临界上盖](../20261211-conformal-locality/disk/allangle.md)及 03 [低角](../20261211-ising-c4-03-even-channel/jet/row.md)等候选前提。
+
+* [锥读数 (1)–(4)](critical/trace.md)将单轴投影的质量除以 $B=\sup_j B_j$ 的规范移到锥上，分方向选择光轴，得常数一的下盖。[固定角 (1)–(3)](critical/axis.md)在放大一根轴时读固定普通角的零旋转谱密度，用 $b\chi(\epsilon\sqrt E)$ 一致控制任意正质量与静止自旋。
+* [临界极限 (1)–(7)](critical/limit.md)给每个固定普通角 $h$ 的 $e^{\delta s}\|S_s^*h\|^2$ 普通极限。$B$ 有限时为零质量级数在 $E^\delta\,dE\,d\phi$ 下的平方积分除以 $B$，每个非零输入严格正。$B$ 无穷时对全部固定角均为零。纯时间磁窗 $f(\sqrt E)$ 的读数正为 $(2\pi/B)\int E^\delta |f(\sqrt E)|^2dE$。这是纯伸缩轨道，另见 03 的[升角极限 (1)](../20261211-ising-c4-03-even-channel/jet/scale.md)。未判正，C 仍未证。
