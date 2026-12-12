@@ -3,7 +3,7 @@
 * 目标是在 Brown 的完整实现范畴中，判定原始 $\phi^4$ 规范振幅的有理线性张成 $V$ 是否满足 $\Delta_L V\subseteq\mathcal O(C_{0,0})\otimes V$。
 * 路线从两个标架共同保留的最小子商入手，研究全圈限制、纯商的轨道和实现轨道所需的图关系。
 * 状态为在研。本端为 `atlas-8`，Lacia，启动时间 2026-12-11 18:39 PST（2026-12-12 02:39 UTC）。
-* 当前结论包括全圈 $W_7\mathcal{FP}_{0,0}^{\mathfrak m}=\mathbb Q\oplus\mathbb Q\zeta^{\mathfrak m}(3)$ 及任意圈 zigzag 的规范提升，从而所有奇单 zeta 生成的稳定子代数都在 $V$ 内。两项均为本次证明稿，待独立复核。一般闭性仍待证。
+* 当前结果为全圈 $W_7\mathcal{FP}_{0,0}^{\mathfrak m}=\mathbb Q\oplus\mathbb Q\zeta^{\mathfrak m}(3)$、所有奇单 zeta 的规范图代表、单值动机多重 zeta 至通常权二十的物理表示及一族完整闭性。一般图仍未解决。所有新证明均待独立复核。
 
 ## 入口
 
@@ -15,5 +15,8 @@
 4. [小图的混合 Tate 上界](small.md)连同[全圈权七与四面体](weight-seven.md)给出 Brown §9.5 提出的低权等式。
 5. [齐次解判据](variation.md)与[端点系数](coefficient.md)给出变分周期环中的唯一性工具。
 6. [参数链图](chain.md)及[zigzag 定理](zigzag.md)给出任意圈奇单 zeta 及其乘积的规范图代表。
+7. [电导换元](completion.md)直接交换删点，给出带权版和矩恒等式。
+8. [三外点族](three-point.md)和[单值字递推](single-valued.md)给出任意圈的一批图的动机值。
+9. [秩证书](rank.md)证明该族到十四圈及其乘积闭性、全图到五圈闭性。
 
 采用有限有理线性组合。只用有证据的规范提升，完整保留 Tate 特征及非 Tate 纯因子。所有圈数均可用于表示一个共轭元。
