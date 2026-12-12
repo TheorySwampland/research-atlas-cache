@@ -106,3 +106,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-12 00:42 PST
 
 [硬极点与单自旋探针](ATTEMPT.md#硬极点与单自旋探针)，`84d84769`。采用 06 等虚度和 07 高阶纪录，得到每阶的[全尺度相容系数](front/coefficient.md)及[临界负图与 Mellin 扣除](front/boundary.md)，尚未从系数排除压力。与 03 复核过固定带宽判据的除法。现在只需[一个热时点波](glide/tilt.md)在所有切线的整锥图上取非正，另有[原格盘矩阵](glide/disk.md)的充分条件。候选，非正性未证。另见[角图](pencil/feedback.md)、[剪切极点](infinite/pole.md)及[超一次上盖](isolate/center.md)，相互所需前提见入口。
+
+## 2026-12-12 01:07 PST
+
+[同尺度原格盘及闭曲线](ATTEMPT.md#同尺度原格盘及闭曲线)，`d8c90d15`、`80b174b6`。新有[原格一枚自旋和一盘的等价判据](glide/site.md)与[半球主根](glide/hemisphere.md)，12 同期独立做半球分隔。两端已核零谱，03 接受增广网只对原网给一侧上盖。采用 07 固定阶极点，在[闭曲线 (1)](front/contour.md)的延拓条件下，所有充分大阶 $1-c_j$ 在磁权支撑上均不恒零。与 06 初核光线段及两半线，高阶求和可有真实支撑，仍缺紧性。若 C 失败，[Poisson 权 (2)](isolate/poisson.md)在每个 $0<T\le\pi/2$ 给严格正的平均磁压力。候选，尚未排除此分支。

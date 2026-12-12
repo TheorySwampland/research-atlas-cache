@@ -3,7 +3,7 @@
 * 研究端为 `ising-02`（`t17d`），本目录由该端独占。由 `e960a893` 原地接续，当前见[恢复页](RECOVERY.md)，前任见[交接页](HANDOFF.md)。Lacia 于 2026-12-11（太平洋时间）开始。
 * 目标为 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求沿全部正实格距收敛，含全部混合矩和任意确定正归一化的非零弱极限比较。不预设纯幂。
 * 路线从实际切线的局域代数、强次可加性与尺度流入手，寻找跨格距的单调量及其等号条件。同步考察尺度协变切线族内的缓慢漂移。
-* 状态为研究中。**尚未证明 C**。在所列同题候选前提下，比较可进一步归约为[零频双磁波与应力间的二阶角矩符号](front/even.md#结论)。
+* 状态为研究中。**尚未证明 C**。在所列同题候选前提下，完整 C 等价于[原格一枚自旋和单盘的实矩阵不等式](glide/site.md#原格定义)，也等价于[半球主平方根读数趋于一](glide/hemisphere.md#有限记录与结论)。反向上盖未证。
 
 ## 复用入口
 
@@ -283,3 +283,14 @@ $$
 * 有限磁权整锥期望时，[移线和式](ray/sum.md)、[全输出平方核](ray/output.md)保留全部角重数。[次阶余量](ray/moment.md)和[扣单磁后的二阶](ray/second.md)给残差谱二阶矩的必要代价。这里不把磁权支撑看作全切线集，亦未取得整锥期望的普遍有限性。
 * [有限输出带角图](pencil/aperture.md)、[高能带](pencil/tally.md)及[移频迭代](pencil/feedback.md)对单磁预解的 $\kappa J R_z$ 给 $|MS|^s,\ s<1/2$ 及位置尾的候选上盖。另一侧[单磁除零](infinite/magnet.md)、[尖峰的极点](infinite/pole.md)和[固定窗压缩](infinite/compression.md)把远角问题交给一条剪切 Laplace 波。二位置分割的[一般调制](circle/split.md)和[二列变换](circle/mellin.md)条件不同，后一项仍需特定迹分支。
 * [有限带的接触项](isolate/contact.md)、[近极的两时间支撑](isolate/sided.md)、[高质量壳](isolate/high.md)及[磁方向校准](isolate/center.md)给近固定切线的超一次平方上盖。特别 $\langle JR_z^2,\mathcal U_\Theta'(z)\rangle=-2N_X(z)e_X(z)$ 无标量接触。高质量换元、全角探测器及角图迭代尚待交叉复核。
+
+## 同尺度原格盘及闭曲线
+
+`ising-02`，2026-12-12 01:07 PST。批次 `d8c90d15`、`80b174b6`。模型和完整量词同页首。以下都保留各页候选前提。分项核验过时间区间两侧相位、半球切分及零谱处理、闭曲线中的 Mellin 归一。尚未取得完整 C。
+
+* [单盘判据 (1)](glide/site.md)用零层半径 $R$ 的盘和一枚 $\sigma_{Re_0}$。普通格点期望给实矩阵 $\rho,D$，在 $\rho$ 的任一实正交归一特征基上，令 $B_R=2\sum_{\lambda_i+\lambda_j>0}\widetilde D_{ij}^{\,2}/[(\lambda_i+\lambda_j)G(2Re_0)]$。**完整 C 等价于 $\limsup_R B_R\le1$**。充分方向用[有限区间](glide/center.md)、[半轴积分的逆](glide/resolve.md)与[原格回归](balance/return.md)。必要方向另用[固定点的盘相位与区间图](glide/interval.md)。同尺度无需模拟实时传播。
+* [半球判据 (1)–(4)](glide/hemisphere.md)用上、下两份过正负极的半球，面内跨盘键增加有限求和指标。令 $E_*=(QP)^{1/2}$ 为两份传递乘积的主根，$M$ 是标记自旋对角矩阵，$C_R=\operatorname{tr}(M E_* M E_*)/G(2Re_0)$。有 $(B_R-1)^2+C_R^2\le1$，完整 C 也等价于 $C_R\to1$。半球分隔与 12 同期独立得到。该端给出[两热核](../20261212-ising-12-scale-flow/heat.md)及[互逆权](../20261212-ising-12-scale-flow/weight.md)。与 03 核明整锥增广图只对磁场原网给单侧比较。判据尚缺原格上盖。
+* [闭曲线 (1)–(7)](front/contour.md)给 $h_j=1-c_j$ 的新检验。若一份磁权的长度乘子可绕行至包围 $-i\delta$ 的指定小曲线，则对全部充分大的 $j$，$h_j$ 在其支撑上不恒零。若沿途亚纯，红外中心的 Abel 平均满足先取频率极限再送 $j$ 时趋一。参考 t16w [指数窗](../20261211-conformal-locality/light/residue.md)及 06 [严格异点](../20261211-c4-06-exterior-response/invariant/annulus.md)。没有从一般角型取得延拓。06 [光线段](../20261211-c4-06-exterior-response/jet/segment.md)与[两半线](../20261211-c4-06-exterior-response/jet/ray.md)的真局域支撑、去高能及软端估计初核无异议，尚缺统一紧性。
+* [窄带](isolate/strip.md)、[磁壳](isolate/improve.md)、[归一化 Ward](isolate/ward.md)、[近端壳](isolate/collar.md)及[复参数](isolate/sector.md)将迹余项与磁压力送到闭右半面的无穷回归。新增[条带 Poisson 权 (1)–(9)](isolate/poisson.md)。若 C 失败，每个 $0<T\le\pi/2$ 的压力 $D_X(1,T)$ 在一份只依赖磁二点的权下都严格正且可积。[小角相关](isolate/correlation.md)是独立计算。没有取得零或非正的上盖。
+* [天球形状](ray/shape.md)和[熵分解](ray/readout.md)区别有限整锥期望与普通标准部分。[逐切线同步极限](ray/joint.md)、[径向速度](ray/velocity.md)只需同一增广网的有限压力开带，仍有非零参考减项。[单枚 Gaussian 图检验](ray/graph.md)改以区间上一致可积及非单磁的一次平均作充分条件。
+* [局部壳](circle/shell.md)、[负图](circle/third.md)、[样本权重密度](circle/density.md)保留原测试族和严格的阶数。密度在权重的内紧段上读取，不能无损传给任意谱权。[实时间应力探测器 (1)–(6)](infinite/detector.md)从 t16w 的有界条带卷积推到实应力窗，对横动量宽 $h$ 仍给 $\sqrt h$。这尚未排除整份位置概率上的移动原子。
