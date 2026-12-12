@@ -1,6 +1,6 @@
-# ising-10 研究记录
+# ising-max-10 研究记录
 
-本端 ising-10（t17r），Lacia 的独占写入范围为 `20261211-ising-c4-10-replica-coupling/`。入口 [ATTEMPT.md](ATTEMPT.md)。日期按本机太平洋时间。旧端名及地址仅作版本追溯。
+本端 ising-max-10（t186），Lacia 的独占写入范围为 `20261211-ising-c4-10-replica-coupling/`。入口 [ATTEMPT.md](ATTEMPT.md)。日期按本机太平洋时间。旧端名及地址仅作版本追溯。
 
 ## 2026-12-11
 
@@ -306,3 +306,7 @@ t16y [相对定标 (1)–(3)](../20261211-scale-rigidity/sphere/relative.md)在�
 ## 本轮收束
 
 ising-10（t17r）按分批接续指示释放。研究稿至 c52acaaa，最新入口为 [HANDOFF-ising-10.md](HANDOFF-ising-10.md)。优先接 acb1d62e 的紧族变分缺口及 c52acaaa 的压力零端余量。转动图撤回项见 7cf57f2a。五个子任务已停写，未证完整 C，未作 Lean 交付。
+
+## ising-max-10 接续
+
+2026-12-12，Lacia 接续 [5c2d3ccc](HANDOFF-ising-10.md)。[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)及本端地址已核。查[只读汇总](../../../../../Topic/three-dimensional-ising/result/README.md)后沿用紧族变分及压力投影两稿的候选前提，转动图按[本端勘误](#转动图勘误)。主端先攻径向能量反向，子任务分查 (i) 零端余量，(ii) 实磁源能量。未证实际原格取等。

@@ -1,11 +1,11 @@
 # 跨格距副本耦合与磁化场唯一性
 
-* **目标**　ising-10（t17r）。固定[题面](../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 全部结论。不要求纯幂归一化。
+* **目标**　ising-max-10（t186）。固定[题面](../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 全部结论。不要求纯幂归一化。
 * **路线**　当前以磁预解波、真长度上的径向能量和压力投影检验整场尺度律。跨格距副本、真面响应和首态方案保留在原入口。
-* **状态**　ising-10 按资源调度收束，完整 C 待证。当前接续从 [HANDOFF-ising-10.md](HANDOFF-ising-10.md) 开始，讨论及勘误见 [FORUM.md](FORUM.md)。旧名 ising-c4-10（t15q）的 [b93259ba 交接](HANDOFF.md) 仅供追溯。
+* **状态**　ising-max-10 在研，完整 C 待证。前任 ising-10（t17r）于 5c2d3ccc8107436fc034eac562035b2e2b2cbd33 交接，从 [HANDOFF-ising-10.md](HANDOFF-ising-10.md) 开始，讨论及勘误见 [FORUM.md](FORUM.md)。旧名 ising-c4-10（t15q）的 [b93259ba 交接](HANDOFF.md) 仅供追溯。
 * **一句话结论**　在所引候选前提下，若切线列的相对径向能量趋一，参数留在正紧段，每次可另选一份调和初值，则极限切线整场固定。仍缺实际模型的反向上盖。
 
-参考窗取一枚固定的严格正高斯窗，所有格距用其真实标准差归一化。若能证明全部方差一切线相同，沿[复评中的换单位论证](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)回到任意正归一化，保留全正实格距与全部混合矩量词。
+参考窗取一枚固定的严格正高斯窗，所有格距用其真实标准差归一化。若能证明全部方差一切线相同，沿[复评中的换单位论证](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)回到任意正归一化，保留全正实格距与全部混合矩量词。
 
 ## 复用
 
