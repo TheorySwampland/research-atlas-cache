@@ -3,7 +3,7 @@
 * **目标**　[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方最近邻单位耦合、精确临界、零场无限体积自由态。全正格距下得到非零弱极限及全部混合矩，任意确定正单位下的非零弱切线只差正常数。
 * **路线**　主攻硬钉的磁响应、原格膨胀和尺度流的单向比较。另用 t13s [单面重建](../20261211-tangent-uniqueness/fk/single.md)和本端[薄盒插入](single.md)将整场比较压到一张平面的全部磁迹联合律。
 * **状态**　2026-12-11 16:12 PST 起独立 Kac 支线暂停，本文以下保留已完成的探索。最近邻 C 仍开放。
-* **一句话结论**　[分离跳跃](mirror/jump.md)与[联合入域](mirror/domain.md)接通标记半群传递。接 05 的大推进，[二阶能量分布](mirror/boost.md)给光向剖面的两次位置抽样。依赖多端候选输入，未得 C。
+* **一句话结论**　[高阶极点的实局域实现](mirror/apex.md)与低阶类空检验配合，给等虚度的高阶磁波提供强紧性工具。直接跨尺度选择仍未闭合。以下最近邻进展均沿用多端候选输入，未得 C。
 
 ## 最近邻全律比较
 
@@ -30,6 +30,8 @@
 [对数剂量代价](charge/escape.md)迫使分盒损失在细端逃逸，不能沿用 09 未加该项时的联合选权。此处只排除本端提出的一种加强。
 
 本轮单磁入口为[两楔差 (1)](mirror/gap.md)和 t16w [点型的类空交换 (4)](../20261211-conformal-locality/light/spacelike.md)。无纵向消矩即可对每个固定磁词作检验。还要处理随序列变的外部测试。关于自由壁、楔实域与跨胞比较的边界见[讨论摘要](FORUM.md)。
+
+**本轮恢复入口，2026-12-12 00:38 PST。** 优先读[高阶极点](mirror/apex.md)、t16w [一次光向导数](../20261211-conformal-locality/light/power.md)、07 [残差记录](../20261211-ising-c4-07-radial-comparison/pole/record.md)和 08 [单镜识别](../20261211-ising-c4-08-even-spectrum/screen/record.md)。[进展索引](INDEX.md)列出独立支线。各组已按共享额度协调收束，证明细节分别见[标记](path/INDEX.md)、[伸缩](generator/INDEX.md)、[输运](plane/INDEX.md)、[饱和响应](response/INDEX.md)。
 
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 

@@ -1,6 +1,6 @@
 # t16x（原 t13v）的最近邻比较结果索引
 
-[研究入口](ATTEMPT.md)含固定有限程支线及其模型假设。[各端交流](FORUM.md)按时间排序。本页集中说明最近邻结论怎样调用。最近一次整理为 2026-12-12 00:24 PST。
+[研究入口](ATTEMPT.md)含固定有限程支线及其模型假设。[各端交流](FORUM.md)按时间排序。本页集中说明最近邻结论怎样调用。最近一次整理为 2026-12-12 00:38 PST。
 
 ## 结论状态
 
@@ -71,6 +71,15 @@ $$
 
 * [两侧矩阵行](mirror/row.md)与[远楔降频](mirror/remote.md)　结合同真空实核与两侧差，允许任意秩有界外测试。各自所需的互隔与能带条件见[镜面索引](mirror/INDEX.md)。未将固定尺度降频消失外推至无限层零频。
 * [窄条](path/strip.md)与[标记条件分解](path/conditional.md)　给推进极限的原子支持与绝对连续性限制。
+
+## 12 月 12 日高阶极点与续接
+
+* [顶点实局域 (1)–(8)](mirror/apex.md)　对全部固定正阶的等虚度极点，给闭实菱形向量的负图近似。06 [基极点](../20261211-c4-06-exterior-response/jet/pole.md)另有双镜首项。以本稿作高阶紧性、t16w [一次导数](../20261211-conformal-locality/light/power.md)作低阶局域，接 07 [残差记录](../20261211-ising-c4-07-radial-comparison/pole/record.md)。仍缺与整场选择的联系。
+* [远角锥检验 (2)](mirror/entire.md)　真实极点的单磁真空记录在任意严格远锥的单位球上对全 Lorentz 群渐近不变。所需的逐切线负图上盖及其他输入见原稿。不能用小能量或没有零能量原子代替强紧性，见 t16v [稀疏环反测](../20261211-tangent-uniqueness/shell/ground/infrared.md)。
+* [标记路径](path/INDEX.md)（末次 8d832627）　[固定倍条带](path/strip.md)只见原子标记，[条件谱](path/conditional.md)、[两位置](path/slope.md)和[删带后的局域代数](path/horizon.md)给更细的必要条件。固定纵带未必截到总质量。第一条可直接用 05 变宽窗。
+* [伸缩速度](generator/INDEX.md)（末次 57089d9e）　[衰减情形](generator/decay.md)在振幅严格幂下降时给小尺度端单一固定点。[预测误差](generator/limit.md)极限允许无穷。未证明一般振幅衰减和原切线的尺度律。
+* [平面与原格](plane/INDEX.md)（末次 80261ef6）　[逐球乘积小](plane/product.md)允许强弱交替，[正距](plane/separated.md)给固定相对距离时的最差比。两、三倍判据中的 $A_n B_n\le1$ 仍待证，同球双强的任意层亦未处理。
+* [饱和响应](response/INDEX.md)（末次 fb28da8c）　10 的指定压缩、09 的极值列下，[正性 (1)–(7)](response/positive.md)给价格等式和强收敛，[多处增量](response/mixed.md)覆盖正距分离的各阶变化。对角与接触支撑未获同式。[梯度](response/gradient.md)注明了任意相邻背景反例。
 
 ## 逐表的单向比较
 
