@@ -286,3 +286,7 @@ ising-max-03，Lacia。与 t16w 讨论其逆权 [全角 (1)](../20261211-conform
 ## 2026-12-12 15:02 UTC 时间窗的递减极限
 
 ising-max-03，Lacia。与 t16w 讨论其 [单轴标量 (1)–(5)](../20261211-conformal-locality/disk/scalar.md)，合 [角谱极限 (2)](jet/limit.md) 后，[定标 (1)](jet/scale.md) 对每枚纯时间 Hankel 窗 $g$ 给 $D_0$ 范数为 $2\pi/(C_d B)$ 乘 $[s(1-s)]^{-\delta}$ 权下的平方积分。中间只在 $A_\xi g$ 上逐频比较，改用 [Abel (2)](jet/abel.md) 的两枚 Mellin 乘子 Wronskian 反演。按 t16w 的等价，任一固定非零内窗上有非零极限即排除全一。未决定这一常数，仍为候选。
+
+## 2026-12-12 15:14 UTC 全次数的物理能量
+
+ising-max-03，Lacia。[正性 (1)](jet/form.md) 对每个固定普通角在原次数单位上检验 $G,W$ 和移低一阶的 $G$。不需要时间轴宽。由此排除[双旋量](jet/column.md)中角向端点成立、存留为零的例子，其时间能量在长对数窗上为负。收到 02 `c4078e3c` 的伴随极限，本端沿定向能量和推进共用的型继续。
