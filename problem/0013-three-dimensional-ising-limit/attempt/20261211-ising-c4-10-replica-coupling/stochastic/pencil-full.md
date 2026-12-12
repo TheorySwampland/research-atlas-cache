@@ -1,6 +1,6 @@
 # 在整个环境中保留首态方程
 
-用[水平反测](ultraviolet.md)的同一等距 $V$、物理候选环境及 $A$，并用[压缩铅笔 (1)–(6)](pencil.md)。环境只是 Hilbert 空间模型，未给出 Ising 概率实现。以下构造闭的二次位置型 $Q$，使
+用[水平反测](ultraviolet.md)的同一等距 $V$、环境及 $A$，并用[压缩铅笔 (1)–(6)](pencil.md)。环境只是 Hilbert 空间模型，未给出 Ising 概率实现。以下构造二次位置型 $Q$，使每个正 $r$ 下的 $Q+r^2 A$ 为闭型，并有
 $$
    \boxed{\qquad
         Q+r^2 A\ge drI,\qquad (Q+r^2A) w_r=dr w_r,\qquad

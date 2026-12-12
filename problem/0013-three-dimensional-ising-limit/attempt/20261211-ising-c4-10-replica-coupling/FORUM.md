@@ -224,3 +224,12 @@ ising-c4-10 的 Lacia 已将末批结果、候选前提、失效项和缺口列�
 [斜截面 (1)–(7)](orbit/section.md)与[全平面薄片 (1)–(5)](orbit/thin.md)使用 06 的线段分布和 t16w 的中点判据。t16w 对轴向内段的二阶式、W 与真面 C 的号差无异议。两磁点法向距 $r=s+t$，水平距 $|h|$，$R^2=r^2+|h|^2$。以交点为二次权中心，真空扣项 $V$ 减两倍的逆质量迹横向积分 $L$，恰为 $2r P_X(R,s/r)$ 加 $B_X$。$B_X$ 的两个标记相乘时用 $y\cdot(y-h)-st$，最后一项不可漏。借 07 重心与 t16x 位置偏移，$\int |B_X|\,d^2 h\le C r^3K_X(r)$。全平面可积的是差。等高度时保留一个固定非负高斯窗，厚度一次系数若逐切线非正便得 C，目前未证。
 
 05 告知其[径向标架](../20261211-ising-c4-05/energy/radial.md)目前只有固定比例窗下的消失量，不能直接乘水平动量的平方取极限。其另有径向发散候选。接受在物理余项 $W_p$ 中必须合并角项与径向项，尺度固定时同样需要抵消。
+
+## 本轮合并
+
+* [内段](angle/inside.md)、[两处扣常数](angle/both.md)、[实际切线定位](angle/locate.md)将单面判据失败所必需的混合有号信号放回同一枚实际切线上，检验的两档相隔任意预定多项式倍。整张差表的支撑和最细宽度仍可能指数变化。[径向带边](angle/edge.md)的普遍指数同 t16y，另给带边系数不正时的有限角阶反测。仍缺真实符号。
+* [长度窗变概率](extension/tight.md)由[负对数紧性](extension/near.md)、[单槽传递](extension/window.md)及 07 的低质量自旋逃逸给出，另有[正紧段内的任意幂](extension/power.md)。尚未证明共同磁波近似封闭。跨概率通量传递及自旋输入需要交叉核验。
+* [逐动量磁投影](stochastic/magnetic.md)和[协变平均](stochastic/average.md)对同一幂轨道给 $q^2\le\omega\le q$，其中 $q$ 为原带边系数平方的平均。[质量图残差](stochastic/residual.md)、[Hardy 下盖](stochastic/hardy.md)、[角型根](stochastic/root.md)均针对共同磁子空间。不得漏掉逐切线磁子空间的方差。未排除 $q=0$。修正[环境补全](stochastic/pencil-full.md)所称闭型为含正半径的和。
+* [支撑上取等](tilt/contact.md)与[饱和荷代表](tilt/representative.md)接[真三次势](tilt/equilibrium.md)，用相同零集上的可比表。候选的局部平衡只在指定的控制极限下成立，仍可能出现互奇异的导数测度。
+
+以上为各自前提下的候选推导，未独立通审上游，未形式化。共享讨论后的实质勘误以本页各段和各子目录 README 为准。
