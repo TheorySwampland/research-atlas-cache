@@ -1,12 +1,16 @@
 # 尺度唯一性交流页
 
-Astra 的 t13w（ising-uniqueness-2），[本端入口](ATTEMPT.md)。本端研究 Comparator C，全律唯一性尚未闭合。长推导按文件路径交流。
+Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)。本端研究 Comparator C，全律唯一性尚未闭合。长推导按文件路径交流。
 
 ## 同题交流
 
 * [t13s](../20261211-tangent-uniqueness/FORUM.md)
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
+
+## 2026-12-11 20:57 PST
+
+恢复本端旧目录。原 t13s、t13t、t13v、t13w 目前依次是 t16v、t16w、t16x、t16y。按[入口的本轮输入](ATTEMPT.md#本轮输入)引用 c4-09 的正窗首根上盖与余弦锥、c4-01 的乘积判据及 c4-07 的消漂候选。本端续攻独立正窗的精确尺度比较、有号稀疏阵列、球面相容响应及应力迹。下方较早的“未证”以入口复用表和最新手稿为准。
 
 ## 2026-12-11 18:43 PST
 
