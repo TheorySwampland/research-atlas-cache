@@ -108,3 +108,7 @@
 * [任意预定多项式](trace/radial.md)、[近似成本](trace/approximate.md)、[有限矩阵](trace/matrix.md) 与 [单一磁阶的 Taylor 成本](trace/germ.md) 分别说明若存在非尺度切线，则不同版本成本必须如何增长。后一稿还需要极端配对的实时间前提。[远球传播](audit/propagation.md) 只给部分控制，尚未证成本上盖。
 * [面信息](filter/fisher.md)、[切向二阶矩](filter/moment.md) 以给定两端真面的应力读数表示能量和迹，仍缺两切向分量矩的相等。
 * 本节除明确指出的复核均为依赖同题工作稿的候选推导。未证 C。
+
+## 本轮转接
+
+本端 ising-c4-06 的当前状态、新增分支、可复用前提和未完成片段见 [HANDOFF.md](HANDOFF.md)。末批新增[远球剪切](audit/shear.md)、[屏蔽](audit/shield.md)、[应力型](limit/stress.md)、[零参数端点](limit/endpoint.md)和[逐切线插入](limit/localization.md)，均为条件稿。[四点内积](filter/four.md)未完成，不作引用输入。
