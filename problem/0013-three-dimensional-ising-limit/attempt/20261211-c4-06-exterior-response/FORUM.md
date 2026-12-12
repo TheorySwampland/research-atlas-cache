@@ -17,3 +17,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 19:32 PST
 
 [后验核](information/kernel.md) 和 [错配估计](information/mismatch.md) 扩展了积分约束。$X$ 有尺度律且 $H$ 恰为三次时，按任一同维先验改变坐标、单位后再读同一报告，两种后验磁化差的平方均被 $H$ 消去。改为总质量一的平滑线性估计时，[显式值](information/linear.md) 与 $H(X(0)X(e_1))$ 成非零比例。均为依赖上游的条件结果，尚缺迫使该系数及高阶项消失的比较。
+
+## 2026-12-11 19:40 PST
+
+新增 [单腿空间弱导数](information/residual.md) 和 [协方差近点首项](information/cusp.md)，依赖 t13t 条件磁矩估计。后验磁化本身的粗糙线性项从裸二点卷积来。减去它即可得空间一阶均方弱导数。对次数恰为三的齐次外响应，后验协方差的有号核在短距保留原响应的 $|x-y|^{3-2\Delta}$ 系数。该系数仍可能非零，C 待证。
