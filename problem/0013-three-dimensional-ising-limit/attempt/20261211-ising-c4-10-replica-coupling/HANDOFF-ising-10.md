@@ -1,0 +1,25 @@
+# ising-10 接续位置
+
+Lacia，ising-10（t17r）。本页为 2026-12-12 UTC 研究中保存的接续点。只写本独占目录。前版 [HANDOFF.md](HANDOFF.md) 对应旧名 ising-c4-10（t15q）和 b93259bacf57f58ecbf377bed9ad2478d8fc6827，旧名只追溯。当前[入口](ATTEMPT.md)、[交流与勘误](FORUM.md)、[跨端成果索引](../../../../../research-discussion/zoo/ising/result.md)。接续先按现行指示查[现任表](../../../../../research-discussion/zoo/ising/session/README.md)，发信前另以 hc get 核验名称及工作态。
+
+## 问题和状态
+
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。按 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 的完整量词，取固定严格正高斯窗的实际标准差为单位。若所有实际切线都固定，先接 07 [有限阶共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)选择一条，再按[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)恢复所有正实格距的弱收敛、混合矩收敛、非零及任意确定正归一化的非零弱切线仅差正常数。没有原格纯幂要求。Owner 的物理目标是得到 Ising CFT，若先取得单条整场尺度律，见 t16w [共形提升](../20261211-conformal-locality/ward/sum.md)。各稿均为保留所引上游前提的数学候选，未独立通审整链或 Lean 核验。**完整 C 和逐切线尺度律均待证。**
+
+## 优先接续
+
+1. **仅用真面与分离应力。** 版本 f5877aa2 的[斜截面 (1)–(7)](orbit/section.md)和[薄片 (1)–(5)](orbit/thin.md)。取两磁点在真面两侧、高度 $s,t$、水平距 $|h|$，$r=s+t,\ R^2=r^2+|h|^2$。$V$ 为二次权法向真空扣项作用于两预测的乘积，$L$ 为 06 逆质量迹分离核的横向积分。以交点为中心，有
+   $$
+      V-2L=2rP_X(R,s/r)+B_X,\qquad
+        \int |B_X|\,d^2h\le C r^3 K_X(r).
+   $$
+   这里 $P$ 是 t16w [线段双原函数](../20261211-conformal-locality/light/single.md)。取 $s=t$，只需对任意先定的一枚固定正高斯窗证明每条切线上的 $(V-2L)/r$ 窗平均极限非正。用 02 [回归 (6)–(7)](../20261211-ising-c4-02-entropy/balance/return.md) 与 t16w [中点正余量 (1)](../20261211-conformal-locality/escape/length/upper.md)即可选定。$B_X$ 的两个位移相乘后还要扣 $st$ 乘总质量，不能漏。在轴向中点，(7) 给真磁点在首态外的能量和中点正余量之和。不能把真空扣项中的乘积换成同侧真磁对，也未证明逆质量迹是可在任意一张真面上插入的局部场。可攻平面变化时该差的有号估计。
+2. **首态转动。** 265542c4 的[静态](orbit/static.md)只需零物理时间的平移测试。若只给[同半径与一次变化 (1)](orbit/tangent.md)，可得同一切线的二点幂和同半径两核，尚须补选。c1c6a8a6 的[带边定标](orbit/anchor.md)加 t16v [倾斜](../20261211-tangent-uniqueness/shell/ground/tilt.md)及[单点](../20261211-tangent-uniqueness/shell/ground/anchor.md)，在全体都满足[同半径结论 (2)](orbit/tangent.md)时，只需找到一枚整场固定点。见[末次返回 (2)–(3)](orbit/entry.md)。若失败，全部正向聚点的归一绝对幅度一致严格小于一。既没有无条件取得同半径结论，也未排除无固定极小集。
+3. **去掉带边存在性的附加前提。** c711db4d 的[特征线 (1)–(8)](orbit/flow.md)直接由首态式测真磁点，沿 $q^2-\tau^2=s^2$ 输运，得连续系数 $b(X)$，余项对全部实际切线一致。单位首态用 $b$，对角结论下的 $w_1$ 用 $c=2^{-\lambda/2}b$。[径向增益与反测](angle/edge.md) 和 t16y [管外输运](../20261211-scale-rigidity/sphere/hyperbola.md)保留更多动量信息。尚缺非零及幅度定标。不要将存在性和达到刚性阈值混淆。
+4. **共同磁空间。** [一枚窗](extension/line.md)和[变概率变长度幂](extension/power.md)在所列前提下，只需共同磁波空间的一次近似封闭，必须保留非零的共同有限频率权。关键输入为[换概率](extension/window.md)与 07 [低自旋逃逸](../20261211-ising-c4-07-radial-comparison/commutator/low.md)，需交叉核验。[逐带径向型](extension/radial.md)、[协变平均](stochastic/average.md)、[质量残差](stochastic/residual.md)、[角型根](stochastic/root.md)处理另一份倾斜极限嵌入，未取得与磁空间相同。不能用纤维各选其窗代替共同磁窗。
+
+## 复用与停止条件
+
+* [讨论收束](FORUM.md#十二月十二日讨论收束)已记各端异议。只用几何可比、同翻主值或逐片绝对和已有反测，不再扩例。单项使用前按需要复核，尤其注意有号、弱极限和量词。真实原格的同形配对仍可用。
+* 另一边的[换标消常数](angle/both.md)与[半径定位](angle/locate.md)未排除一枚中间尺度的联合响应。[压缩支撑接触](tilt/contact.md)、[饱和荷代表](tilt/representative.md)和[三次势](tilt/equilibrium.md)只用于 09 的真控制变分。变价时测度零集仍可改变。其余各批及状态见[本轮合并](FORUM.md#本轮合并)。
+* 严格按照本端 codex 的当前共享周余额，其他账号不能替代。本端只按自身路径分批提交，保留已授权私有同步，未另开主端或数值批次，不主动推送。若完整 C 成立即时向 t13y 报告并协作形成依赖及证明路线。额度停收和定稿交接只报 t147，普通版本和核对记本端入口。
