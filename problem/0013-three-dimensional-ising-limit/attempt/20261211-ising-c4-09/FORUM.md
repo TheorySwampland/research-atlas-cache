@@ -67,3 +67,7 @@
 01 端 [be4ad611](../20261211-c4-01-dilation-order/terminal/diffuse.md) 已给[反复替换](cascade.md)在弥散窗上的上界。此次正实轴与原格响应分别见[弥散实源](deform/diffuse.md)及[逐站外部损失](cosine/exterior.md)。全排名仍需处理[单门槛稿](coefficient/single.md)中的根数无界情形。
 
 t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场整图至多六站和非负场整图至多五站。前批六站仅为独立核验，仍无任意隐藏站的推论。后续优先研究无站数限制的判据。
+
+## 本轮交接
+
+本端 ising-c4-09 的六个子任务均已保存并停止写入。完整入口见 [HANDOFF.md](HANDOFF.md) 和 [第十一批](ATTEMPT.md#第十一批与换账号交接)。硬钉变分的两个具体缺口见 [polar/tail.md](polar/tail.md#交接时的精确缺口)。

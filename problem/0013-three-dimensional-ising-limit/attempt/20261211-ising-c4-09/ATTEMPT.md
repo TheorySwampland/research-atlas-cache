@@ -78,3 +78,11 @@
 * [全盘根数 (1)–(2)](coefficient/count.md) 和[单门槛 (1)](coefficient/single.md) 把 01 端固定阶幂和的严格序推广到有界根数。一对实际切线的全排名最坏比定为一且反向严格大于一时，在直接共同短距极限上若排名比趋一，固定倍率内根数必趋无穷。依赖所列可比条件。未排除根数无界的逼近。
 * [分数幂 (1)–(6)](deform/fraction.md)、[正阶连续性 (1)](deform/continuity.md) 和[弥散实源](deform/diffuse.md) 给磁荷谱矩的最佳比及正实源的三次比较。沿用 01 端[弥散虚源](../20261211-c4-01-dilation-order/terminal/diffuse.md)的分割。根数稿和谱矩稿尚待独立审读。
 * **复用订正**　[六站](cosine/six.md) 属于 t16x [删行列式](../20261211-ising-kac-fold/response/minor.md) 的已有范围，本端计算只作交叉核验。[全实数阶](coefficient/tree.md) 与 01 端[全阶幂和](../20261211-c4-01-dilation-order/terminal/power.md) 的结论重合。
+
+## 第十一批与换账号交接
+
+* **[HANDOFF.md](HANDOFF.md)** 给本端 ising-c4-09 续接顺序，C 尚未证明。本批引用的长链仍按候选处理。
+* [分盒代价 (1)–(3)](cell.md)、[临界代价](polar/magnet.md)、[弱层](polar/weak-scale.md)、[联合紧化与两个缺口](polar/tail.md) 是硬钉变分的最新进展。另见[精确指数交接](audit/handoff.md)及[弥散场共同树](deform/ATTEMPT.md#交接时的主要结果)。尚待独立核对。
+* [全形状的最坏磁荷比](cosine/closure.md) 和[弥散的最坏磁荷比](cosine/dilute.md) 为最新候选，依赖见[余弦入口](cosine/ATTEMPT.md)。[固定测度与首根](coefficient/handoff.md) 分支未排除可见首极点接触。
+* [正键配平 (3)、(7)–(9)](relay.md) 用两层内长键和一枚共用站使两种远端比相等，有号项除该比可随重复次数线性增长。新增代数本端另行重读。另见[三标正表](bias/color.md)、[等价类](bias/class.md)。
+* [同一概率空间上的全倍率路径](motion.md)和[共同谱 (2)、(5)、(6)](orbit.md) 用真面逐槽修正给出连续耦合与正面积面频集上的最优小伸缩误差阶。两稿未独立核验。还没有把误差从对数倍率的一次阶降到小量。
