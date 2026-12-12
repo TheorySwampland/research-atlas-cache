@@ -9,7 +9,9 @@ import sys
 
 
 class Calculation:
-    def __init__(self,limit):
+    def __init__(self,limit,mode=0):
+        self.mode=mode%10
+        self.project=(mode//10)%10
         self.memo={}
         self.fact={}
         self.limit=limit
@@ -121,11 +123,46 @@ class Calculation:
                 est=sum(len(C[k]) for k in rest)*max(1,len(a)+len(b))
                 cost=(0 if unit else 1,est+len(a)+len(b),len(rest),-len(a),i,j)
                 moves.append((cost,i,j,a,b,unit))
+        if self.mode and moves and len(active)>=4:
+            rank=[]
+            unit_exists=any(item[-1] for item in moves)
+            for prev,i,j,a,b,unit in moves:
+                if unit_exists and not unit:
+                    continue
+                f=F[j]
+                others=G+F[:j]+F[j+1:]
+                if prev[1]>200000:
+                    continue
+                terms=[f.resultant(g,i) if g.degrees()[i] else g for g in others]
+                length=sum(len(g) for g in terms)
+                if length>2000:
+                    continue
+                vals=[[int(v) for v in g.degrees()] for g in terms if g]
+                bad=sum(1 for w in zip(*vals) if max(w)>1)
+                pivot=(bad, length+len(b),prev)
+                if self.mode==2:
+                    pivot=(length+len(b),bad,prev)
+                if self.mode==3:
+                    pivot=(len(a)+len(b),bad,length,prev)
+                rank.append((pivot,i,j,a,b,unit))
+            if rank:
+                moves=rank
         for _,i,j,a,b,unit in sorted(moves)[:2]:
             rest=F[:j]+F[j+1:]
             f=F[j]
             def res(p):
                 return f.resultant(p,i) if p.degrees()[i] else p
+            if not unit and self.project and any(p.degrees()[i] for p in G):
+                def lead(p):
+                    for _ in range(int(p.degrees()[i])):
+                        p=p.derivative(i)
+                    return p
+                if (self.prove([res(p) for p in rest],[res(p) for p in G])
+                        and self.prove([lead(p) for p in rest]+[a],[lead(p) for p in G]+[b])
+                        and self.prove(rest+[a,b],G)):
+                    self.memo[key]=True
+                    return True
+                continue
             if (unit or self.prove(rest+[a,b],G)) and self.prove([res(p) for p in rest],[res(p) for p in G]+[a]):
                 self.memo[key]=True
                 return True
@@ -145,18 +182,26 @@ class Calculation:
         return False
 
 
-def attempt(G,x,k,limit,torus=False,reverse=False):
+def attempt(G,x,k,limit,torus=False,reverse=False,mode=0):
     ps,c=determine_star(G,x)
+    shape=mode//100
+    if shape and len(ps)==2:
+        ps=[ps[0]+ps[1],ps[shape%2]]
+    if shape and len(ps)==3:
+        p,q,r=ps
+        ps=[[p+q,p+r,q+r],[p+q,q+r,q],[p+q,p,r],[p+q,p+r,r]][(shape-1)%4]
     variables=c.context().gens()
     if reverse:
         P=variables[0].context()
         def reverse_poly(p):
-            return P.from_dict({tuple(1-i for i in mon):val for mon,val in p.terms()})
+            choose=set(range(len(variables))) if reverse is True else set(reverse)
+            return P.from_dict({tuple(1-i if j in choose else i for j,i in enumerate(mon)):val for mon,val in p.terms()})
         ps=[reverse_poly(p) for p in ps]
         c=reverse_poly(c)
     F=[p.subs({k:1}) for p in ps]
-    Z=[c.subs({k:1})]+([y for y in variables if y!=variables[k]] if torus else [])
-    calc=Calculation(limit)
+    active=set(range(len(variables))) if torus is True else set(torus or [])
+    Z=[c.subs({k:1})]+[y for j,y in enumerate(variables) if j in active and j!=k]
+    calc=Calculation(limit,mode)
     try:
         answer=calc.prove(F,Z)
     except Limit:
