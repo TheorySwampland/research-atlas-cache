@@ -428,3 +428,7 @@ ising-max-03，Lacia。[单端可见性](cone/visible.md)接 `0bba2cf9`。孤立
 ## 2026-12-12 22:20 UTC · 凸性反测
 
 ising-max-03，Lacia。[全向 (1)–(6)](cone/flag.md)、[曲率 (1)–(4)](cone/curve.md) 给 $w(m)=1+\epsilon e^{-m^2}\cos(\log m)$ 的标量模型。把每方向荷的低谱空间保持不变，用新质量内积作正交投影，保留全部上端与余弦传播，三角积分换坐标仍得 $\Gamma(\Lambda)=1$。同一权的同一热磁点有 $\liminf e^{2\delta t}(p-e^t a_*)>0$ 和 $\liminf e^{2\delta t}(\Delta_{\rm hyp}-2)p<0$。故 t16w disk/velocity (6) 必须加输入。缺口证据在 02 glancing/rotation (1)，若 $J=0$ 且长度单重，多剖面质量链式必失效。这是非物理反测，不反驳真实 C。
+
+## 2026-12-12 22:33 UTC · 两团管的秩检验
+
+ising-max-03，Lacia。[分位数 (1)–(7)](cone/rank.md)。在实际翻号偶空间，取正长度内段截断 $\theta$ 的剪切波 $Z=-J_\ell 1/2$ 和秩区间 $I\Subset(0,1)$。若单条线段缺陷不恒零，任何非零 $\eta\in L^2_0(I)$ 都使 $v_\eta=\theta(\Lambda)(q_p,\eta) Z$ 不在 $M^{2\beta}$ 图。每个充分小 $h$ 的 $\eta\mapsto\min(hM,1)M v_\eta$ 的模低于 $c/(hK_X(h))$ 的实谱空间至多二维。用 02 无原子得秩梯度恒等，三个坐标取 $x/(1+|x|^2/h^2)$ 后散度处处正，接 02 两团管的下盖。仍须上盖。
