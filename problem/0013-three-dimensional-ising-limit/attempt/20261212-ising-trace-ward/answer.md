@@ -135,7 +135,7 @@ $$
        \sum_x\operatorname{Cov}_h(\Theta^\circ(0),\sigma_x)
                     =-3h m'(h)+O(m(h)(hm(h))^\epsilon).
 $$
-这里 $\Theta^\circ$ 用[接触常数 (1)](coefficient.md)的版本。主项严格负且与 $m(h)$ 同阶。按[振幅 (1)–(3)](amplitude.md)，在已有 C 后，纯幂振幅等价于 $\int_0^{h_0} E_h(\Theta^\circ+\Delta_\sigma V)/(h p(h))\,dh$ 作为有号反常积分收敛，其中 $V$ 是同稿指定的一站接触。此积分的收敛仍待证。
+这里 $\Theta^\circ$ 用[接触常数 (1)](coefficient.md)的版本。主项严格负且与 $m(h)$ 同阶。[径向检验 (1)–(5)](radial.md)还允许在和中加任意固定非零非负非增光滑紧支径向窗 $\psi(|x|/R)$，其中 $hR^3\sqrt{q_{\lfloor R\rfloor}}$ 留在正紧段。仍有严格负号和同阶上、下界，保留磁接触，主项一般要另加剪切的加权和。按[振幅 (1)–(3)](amplitude.md)，在已有 C 后，纯幂振幅等价于 $\int_0^{h_0} E_h(\Theta^\circ+\Delta_\sigma V)/(h p(h))\,dh$ 作为有号反常积分收敛，其中 $V$ 是同稿指定的一站接触。此积分的收敛仍待证。
 
 ## 对三维 Ising CFT 的意义
 
