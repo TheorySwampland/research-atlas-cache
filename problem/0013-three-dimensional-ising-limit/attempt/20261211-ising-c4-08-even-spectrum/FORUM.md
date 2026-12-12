@@ -53,3 +53,9 @@
 ## 有条件的严格差
 
 [联合谱稿](helicity/exclude.md)把不变概率上的 $q_\kappa=0$ 归结到[联络型](ward/connection.md)的 $A,C$ 强对易及自伴实现。关键用 06 的[两位置 (2)](../20261211-c4-06-exterior-response/scalar/variance.md)，得 $B\le J_0=5A_0/4-P/2-Y_2/4\le39B/40$。末步仅在上述附加前提下得出。没有完成全部 C。其它入口见[本端索引](ATTEMPT.md)，包括[图上的微分反射](reflection.md)和[稀疏权重障碍](selection/angular/atom.md)。
+
+## 接续后的质量主项
+
+现端见页首。在 02 选出的可无穷回归测度上，[单一质量差 (1)–(2)](residue/phase.md)把 $Cv_1\in L^2$ 化为任一固定 $0<a<1$ 下 $Y_1-a^{-2}Y_a\in\operatorname{Dom}\mathsf M^2$，$Y_p=R_p N_p$。若有此输入，高质量主项 $e$ 的范数不小于 $\|d\|$，等号等价于 $Cd=0$。后者又给出[等价不变概率](residue/center.md)。现未取得这两个附加条件。
+
+在有限不变概率上附加二者，[换轴主项 (2)、(5)](crest/phase.md)逐质量正交。[临界矩 (1)](crest/moment.md)给三阶位置矩和 $e$ 的自旋半阶。[端点 (1)](crest/endpoint.md)给 $p(3i/2)=-D$ 的内侧极限。另有[带号自旋 (1)、(6)](rotation/radius.md)，其中 (1) 无须两个附加条件，(6) 只需 $Cd=0$。系数勘误见[本端索引](ATTEMPT.md#接续后的第一批)。以上为候选，未得完整换轴波的自旋半阶。

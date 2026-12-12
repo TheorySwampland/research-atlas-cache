@@ -62,3 +62,10 @@
 * [质量缩窗](selection/angular/window.md)、[孤立原子](selection/angular/atom.md)、[剪切波](selection/angular/shear.md)及[有限点障碍](selection/angular/compact.md)限制固定的稀疏原子权重。另有[升频尾](selection/angular/normal.md)和[光滑密度](selection/angular/density.md)的局部约束。候选，仍容许连续变化的原子权重或粗糙弥散测度。
 
 原端收束与接续起点见 [HANDOFF.md](HANDOFF.md)。以下由 `ising-c2-08` 接续。
+
+## 接续后的第一批
+
+* [中心配对 (1)–(7)](residue/center.md) 在允许无穷的不变测度上，只用迹列证明 $Cd=0$ 时存在等价不变概率，且逐纤维所有半径 $D_X(R)=D_X(1)/R$。与 07 的[中心稿](../20261211-ising-c4-07-radial-comparison/orbit/center.md)部分重合。这样自伴强对易假设下的联合谱排除也涵盖 02 选出的无穷测度。联络一般情形仍开。[联合谱分解 (3)](helicity/joint.md)下的向前倍率已改为 $1-ic/n+O(n^{-2})$，稳定化因子为 $n^{iC}$，公式 (3) 和原结论不变。
+* [逐纤维伸缩积分](residue/virial.md)及[剪切的标量右逆](residue/inverse.md)保留无穷测度的端点差与中心估计，分别列出与 02 手稿的换算。[质量差 (1)–(5)](residue/phase.md)证明 $Cv_1$ 有全局二次代表等价于单个比例下换轴差落在质量平方域，也等价于 $(1+m^2)R_1N_1=e+E$，$e$ 是质量重数常向量，$E\in L^2$。这时 $\|e\|\ge\|d\|$，等号等价于 $Cd=0$。一般没有逐质量正交。
+* [换轴主项](crest/phase.md)、[临界矩 (1)–(6)](crest/moment.md)、[高能读数](crest/energy.md)与[下一条 Mellin 线](crest/endpoint.md)采用有限不变概率，再假设 $Cd=0,\ Cv_1\in L^2$。从已有的 $7/3$ 以下阶矩出发得到 $\mathbb E_\rho |y|^3<\infty$、$\sum |j|\|\Pi_j e\|^2<\infty$ 及 $p(3i/2)=-D$ 的内侧极限。无需原先的 $2.53$ 阶启动或三阶对数矩。自旋半阶只针对 $e$，没有传到完整换轴波。
+* [径向配对 (1)–(6)](rotation/radius.md)在不变概率上把带号自旋的一槽与无量纲位置边缘律联系。另设 $Cd=0$ 时得到沿质量变量的精确一阶等式，不需 $Cv_1\in L^2$。以上各项仍依赖所列物理候选，完整 C 待证。
