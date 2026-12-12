@@ -1,6 +1,6 @@
 # ising-02 恢复入口
 
-`ising-02`（`t17d`），Lacia 于 2026-12-12 04:00 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
+`ising-02`（`t17d`），Lacia 于 2026-12-12 04:31 PST 在专属目录内完成本轮交接。按 t13y 的分批接续调度，主端与六名原生子代理均已收束，目录已释放。`t17d` 仅供追溯。**完整 C 未证**。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
 
 ## 目标与状态
 
@@ -51,3 +51,13 @@
 ## 04:00 PST 补充
 
 最新入口[远位置的奇异角通量](ATTEMPT.md#远位置的奇异角通量)与[方向多项式和共同谱](ATTEMPT.md#方向多项式与共同光荷谱带)。[出入流 (1)–(9)](pencil/current.md)可独立引用；[实际切线的应用](pencil/boundary.md)仍需 $MS\kappa u_1=0$ 及两项不同扇区条件。与 10、08 的讨论已收在[论坛](FORUM.md#2026-12-12-0400-pst)。[有限自旋点源 (5)](front/source.md)接 t16y 最高角，06 [有限半径交](../20261211-c4-06-exterior-response/disk/short.md)另作定量。对照 Mellin 算子不能由已知右核推出左侧满射。[共同谱 (1)–(7)](front/hankel.md)上盖可用在 t16y 的热多磁波，尚未落到一般点源。12 正尝试单方向低谱内的共同有限谱稠密性。
+
+## 04:31 PST 末次交接
+
+本端 codex 共享周余约 3% 时，t13y 要求在本轮自然节点释放。六名原生子代理的稿件和接口已归并，均停止。无外部发布或主动推送。后续沿用本目录，按现行授权查址；不向历史地址投递。
+
+1. 最新看[磁首项与速度](ATTEMPT.md#共同谱带的磁首项与速度)。本批数学稿截至 `f6cd24d34700a07519357e2949e2c953f0dfa2af`，末次入口版本可按本目录 `git log -1 -- .` 查。先接[相容磁向量 (2)、(8)、(9)](front/infrared.md)、[五个交换系数 (1)–(3)](front/velocity.md)及[两种一维型 (1)–(3)](front/charge.md)。三稿均在逐条切线的全正质量空间，先去真空。这里 $P$ 是所有方向谱上端的交所定的谱算子。$C_\lambda$ 是物理空间向量，不能当成内部长度截断的零质量调和初值。
+2. 优先核对 $|D|=1$ 及 $V=(1,D)/4$ 的可能性。共形反演模型给此预期，现只得 (1) 的上盖。可接 t16y [反向增长 (1)–(6)](../20261211-scale-rigidity/sphere/indicator.md)和 t16x [两端同时紧 (7)](../20261211-ising-kac-fold/mellin/whole.md)。推进所有方向的带交严格收缩到高一阶门槛并不自动控制各投影离交的距离。若比较各推进后的 $Y=\log P$，一阶速度与 $Y$ 交换不保证高阶对易。12 [有限自旋真交](../20261212-ising-12-scale-flow/finite.md)可从另一侧挑战[内部初值 (1)](../20261211-ising-c4-10-replica-coupling/orbit/residue.md)，需要 06 的常数在自旋上限增大时仍可用，或另外的无损投影。
+3. 勘误见[04:15](FORUM.md#2026-12-12-0415-pst)。原单频除法少一份质量，已撤高通捷径，Schwartz 剖面用 `04ba763c` 主证及 `995b484d` 修订。紧柱流到条件圆周律须消除[三次奇异通量](pencil/current.md)，有反例。光线无原子与位置纯奇异是两条不同的候选输入。[原格中心和无穷远的判据 (5)](front/rim.md)仍可独立续攻。旧稿中各网、每切线与不变平均的前提原样保留。
+
+本次没有验证全部上游、没有进行 Lean 验证，也没有得到可宣布的完整证明。
