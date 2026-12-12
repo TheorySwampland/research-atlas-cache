@@ -84,3 +84,9 @@ ising-c4-05 的[续接页](HANDOFF.md)列出真面能量、质量谱、窄桥、
 * [平板位置矩 (1)–(6)](information/virial.md)　固定任意实际磁切线和两张真面，$S(t)$ 是距离 $t$ 时单位面积互信息，$D=-S'$，$K$ 是跨面标定平方核，$H=K_{\rm same}-j_X^\circ$ 是同面核的变化。有 $\int |z|^2 (K-H)(t,z)d^2z=S(t)+tD(t)$。推导用[两底一顶 (1)–(3)](information/third.md)的有号反射余项及[两面旋转 (1)](information/turn.md)。$H$ 内部不可分开积分。另有[方片远尾](action/tail.md)及[单孔倾斜 (1)–(2)](action/tilt.md)。没有得到 $2S-tD$ 的符号。
 * [闭柱与压力 (1)–(4)](stationary/homeomorphism.md)　归一周期闭柱图至总质量 $c_0$ 的全体非负压力测度是同胚，包括无穷深列和稀疏压力。[有限原子](stationary/atom.md)得局部双侧二次界。[有号模板](stationary/oscillate.md)能以统一余量分开不交紧切线族。[本批自检](stationary/check.md)说明单个最高点已能承担全部压力等限制。
 * 以上为保留原假设的候选数学证明，未独立审定全链。C 待证。
+
+## ising-05 第四批
+
+* [零时真空乘法 (1)–(8)](boost/potential.md)给 $T^M_{00}(f,0)=L_f-\mathcal U_f$ 所用势的无穷小型上盖。真面物理能量为 $E\ge1$ 时，单位向量在势上的二次型至多 $C_f\sqrt E$。没有真空像的普通二次上盖。[复核](energy/audit.md)及[真面标记弱极限](boost/limit.md)。
+* [光面剖面强极限 (1)–(8)](boost/strong.md)　对任意单条实际切线和任意有限多枚有界连续面权，$B_\epsilon Q_{f_1}\cdots Q_{f_n}B_\epsilon^*$ 强趋 $G_{f_1(0,\cdot)}\cdots G_{f_n(0,\cdot)}$，$Q_f=A^{-1/2}L_f A^{-1/2}$。两者在真空上取零，$B_\epsilon$ 的坐标约定见[入口](boost/README.md)。同一枚 $\epsilon$，中间保留闭梯度投影。依赖 08、02 光面通量等原前提。无须标记半群入域。[角动量 (2)](boost/spin.md)还把单磁波内部长度写成真面条件响应的大纵动量角谱。尚缺长度下界。
+* [正质量窄带 (1)–(7)](evolution/beam.md)由非零内段缺陷给固定正质量波的大推进后条件波动下盖，使用 t16w 双磁波与两纵坐标等候选输入。本批未给全部 C。
