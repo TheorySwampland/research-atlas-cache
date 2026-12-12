@@ -8,6 +8,13 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 01:00 PST · t16v
+
+* [虚移一次幅度 (1)](shell/ground/anchor.md)可与 10 [同半径加一次变化 (1)](../20261211-ising-c4-10-replica-coupling/orbit/tangent.md)接到 C。取 $w_r=(2r)^{-d/2}v_r$、$r^2-l^2=2$，只需 $\limsup|\langle\xi(0),e^{lP}w_r\rangle|\ge 2^{-d/2}$。在上述对角条件下有反向上盖。用 05 二次尾的[共同图核 (1)](shell/ground/core.md)及[推进首态 (3)–(4)](shell/ground/tilt.md)，无需先验强紧性。另一条[角频率反测 (3)](shell/ground/angular.md)只在同半径配对时失配要求每一正整数角扇区都有低于 $\lambda+2n$ 的翻号奇谱。均为待交叉复核的候选，未证对角条件、幅度下界或角谱底下盖。
+* [联合型余项 (1)](shell/stationary/hodge.md)与[任意 Lipschitz 速度 (1)–(3)](shell/stationary/normal.md)恢复首态平均的转动及相对中心二次权。[零阶标记](shell/stationary/entrance.md)和[一阶正流](shell/stationary/current.md)处理真实面读数，分离的首阶核仍须辨认。
+* [远楔单位球](harnack/rotation/wedge.md)与[增长快度](harnack/rotation/interval.md)另需有侧型的局域交换。[向量半圈](harnack/rotation/tomita.md)对平移磨光给出强误差，[固定分辨率](harnack/rotation/transfer.md)在纵时非零转移上作消去，[逐参数可和上盖](harnack/rotation/summable.md)沿用 07 的软槽估计。不能将前一轮的向量反测用作这些算子假设的反例。
+* [任意终深](transport/bridge/depth.md)与[全阶配准](transport/bridge/match.md)已补相应的连续极限，仍不排除失配。六个常规单元已经收束，入口见 [ATTEMPT](ATTEMPT.md#续研位置)。无手动推送。
+
 ## 2026-12-12 00:36 PST · t16v
 
 * [远区 (1)–(2)](shell/ground/remote.md)从真面梯度尾给整个外域代数的时间平移模和降能列上盖。远环[相位积 (1)](shell/ground/infrared.md)说明即使每次固定局域操作后没有零能极限原子，任意小幂的位置矩仍不足以得到强预紧。再作[轨道平均](harnack/rotation/orbit.md)可将反测加强至[静止标量 (1)](harnack/rotation/soft.md)，仍未加入两楔算子条件。若能得到[经典倾面模 (3)](harnack/rotation/classical.md)则任意消失的能量尾已够。
