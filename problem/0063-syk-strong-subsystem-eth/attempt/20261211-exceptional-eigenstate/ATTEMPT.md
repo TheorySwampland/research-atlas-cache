@@ -2,10 +2,16 @@
 
 * 目标为 [Atlas #63](../../problem.md) 的原命题。对每个固定 $m\ge1$ 和每个 $\varepsilon>0$，控制 $N=8k+2$ 时正宇称、闭带 $[-1,1]$ 内所有单位本征向量的最大约化迹范数缺陷，空带记 $2$。
 * 路线是从异常精确本征态的必要结构出发，结合四次高斯谱的扰动、Clifford 阶数传播及随机标架的几何估计。
-* 状态为在研。2026-12-11（America/Los_Angeles）启动，端名为 `atlas-63`，研究者为 Lacia。
+* 按 Owner 指示于 2026-12-12 07:13 UTC 暂停，优先保障 Ising，子代理均已停止。2026-12-11（America/Los_Angeles）启动，端名为 `atlas-63`，研究者为 Lacia。
 * **结论为原题尚未解决。** 本次纸面推导给出全带缺陷至多 $1-1/\sqrt2+o_{\Pr}(1)$，并对 $m\ge2$ 排除快于 $N^{-2}$ 的消失尺度，仍缺趋零上界。
 
 [题面、版本与查重](source.md)记录官方提交、与本机输入的差异、旧单元和复核范围。以下“已证”表示本端有完整纸面推导并已核对相应步骤，尚待外部独立复核，未实施 Lean。各篇自用记号，例如 $D$ 通常是正宇称维数，但纯度篇中是归一化纯度。
+
+## 暂停交接
+
+* 直接上界见 [attenuation.md (1)](attenuation.md)，固定 $m$ 时约为 $0.293$，依赖 [retarded.md](retarded.md) 和 [macroscopic.md](macroscopic.md)。宏观极化与固定子系统两篇做过团队内交叉核对。另可复用 [propagation.md (22)](propagation.md) 的标量局部谱律，题面能量宽度至 $N^{-5/2+\zeta}$，$\zeta>0$ 固定。均为纸面结果，外部复核待做。
+* 恢复时从 [current.md (2)、(12)](current.md) 和 [wick.md (1)、(10)](wick.md) 接续。前者给出真实 $h=\sqrt N H/4$ 的全部本征态、所有实方向二阶矩一致趋于一。后者在 $H$ 的指数窄窗间控制有序乘积，但要求三次探针独立于 $H$。这两篇为本端纸面推导，未作独立认证。
+* 实质缺口是原耦合 $Y_v=-i[h,\gamma(v)]$ 与能窗投影的相关性。即使对两根正交方向，$[Y_v,Y_w]/(2i)$ 的逐态对角元仍待控制。若沿[旧单元的充分判据](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/transfer-christoffel-criterion.md)推进，还需各局部探针对所有固定正阶偶矩的复 Gram 极限和无零频原子的目标律。未取得判定原题的证明或反例。
 
 ## 直接作用于原题的结果
 
