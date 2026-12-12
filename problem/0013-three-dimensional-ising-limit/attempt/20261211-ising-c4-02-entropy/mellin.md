@@ -79,3 +79,29 @@ $\xi>N$ 的合计由 $D\le1$ 得到 $O(\sqrt N e^{-c_3\sqrt N})$。这证明 (1)
 ## 与应力条件的区别
 
 ising-c4-08 的 [应力尾项](../20261211-ising-c4-08-even-spectrum/tail.md) 是给定有界长度源投到大输出半径的泄漏。本页源为磁场，所有有界长度源本就不能超出原半径。本页 (1) 测的是**大长度源投向小输出**，且概率采用 [磁权](weight.md)。不能把两个对数直接相消。
+
+## 复核后的精确式
+
+内部复核提出的加强如下。设 $K_*=\lim_{s\to\infty}k(s)$，允许 $+\infty$。则
+
+$$
+       \lim_{N\to\infty}\frac1{\log N}\int_1^N D(\xi)d\xi
+                        =2^{2d+1} K_* .                              \tag{4}
+$$
+
+实际 $C_d=2^{-\delta-2}/\Gamma(\delta)$。对于 $\xi\ge1$，
+$$
+ \frac{e^{\pi\xi/2}}{2\pi}
+ \left|\Gamma\left(\frac{1+\delta-i\xi}{2}\right)\right|^2
+        =(\xi/2)^\delta(1+O(\xi^{-2})).
+$$
+余量可积。取 $t=1/\arctan(1/s)\sim s$，(3) 得
+$$
+          t^{-\delta}\int_1^\infty \xi^\delta e^{-\xi/t} D(\xi)d\xi
+                          \longrightarrow 2^\delta K_*/C_d .
+$$
+对 $dt/t$ 从一积到 $T$，左端为
+$\int_1^\infty D(\xi)\int_{\xi/T}^{\xi} v^{\delta-1}e^{-v}dv\,d\xi$。
+取 $T=N^{1-\epsilon}$，$\xi>N$ 代价为 $o(1)$，其余内核至多 $\Gamma(\delta)$，给出下极限。取 $T=N^{1+\epsilon}$，$M\le\xi\le N$ 上内核至少为 $\int_{N^{-\epsilon}}^M v^{\delta-1}e^{-v}dv$，给出上极限。先送 $N$ 再送 $M$，最后送 $\epsilon\downarrow0$ 即得 (4)。
+
+而且 $K_*=0$ 当且仅当 $A=0$。若有一个频率 $D(\xi)>0$，由连续性和 (3) 得 $p+s k(s)\ge c s^{1-\delta}$ 于大 $s$，所以 $k(s)>0$ 于某处，单调性给 $K_*>0$。若 $D\equiv0$，则 $A=0$，因为 $\mathbf1_{R>1}R^{-3/2+i\xi}$ 的复张成在 $R>1$ 的二次空间稠密，换元为对数后用 Fourier 唯一性。反之 $A=0$ 使 $k(s)=-p/s$。由 (5)–(6) 的谱支撑与换元，$A=0$ 还等价于所有阈值都双向交织，即 $\Lambda L=LR$ 的谱演算等式。
