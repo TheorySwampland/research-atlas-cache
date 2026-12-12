@@ -56,6 +56,8 @@
 
 40. [有宽热读数 (1)–(5)](wide.md)、[真实有限部 (1)](finitepart.md)与[变温短距二点 (1)–(6)](expansion.md)给直接读出齐次能量均值的公式。没有 D 时也只须扣临界三点的一阶积分。另有 E 时给出该积分的 Gamma 函数形式和共振对数。
 
+41. 另有 E 时，[径向传递 (1)–(3)](annulus.md)、[球内定点 (1)–(4)](glue.md)及[实际外端 (1)–(4)](outside.md)给两源球面演化与真实无限体积态的关系。[抽象递推 (1)–(4)](recursion.md)导出[短距展开 (1)–(5)](radial.md)至任意固定有限阶。[两种二点 (1)–(5)](wilson.md)另算真空热系数，并保留可能存在的同阶或更低偶态。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
