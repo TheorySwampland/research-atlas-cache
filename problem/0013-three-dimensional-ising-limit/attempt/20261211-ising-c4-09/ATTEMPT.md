@@ -526,3 +526,11 @@ Lacia，ising-max-09。候选。查重用首根留数、最小立方、局部标
 
 * **[体标 (1)–(2)](projection/witness.md)**　$\Delta=1-\lambda_2/F$，取 $0<\kappa\le\Delta/4$，$s$ 是达到 $(1-\kappa/2)F$ 的最小盒半宽。在该盒固定倍的均匀体概率 $a$ 上有 $D_a F\gtrsim\kappa g_s$。用首根两侧相反剂量，余项有定向差。面积标的好参数取正比例，得到同尺度体标。
 * **[任意删取 (1)](projection/escape.md)**　01 总质量稿的全量词下，$F_W(v)\le1$、$\Delta_Z(v)\ge d>0$、$\kappa=d/4$。每份 $u\le v$ 若 $g_Z(s)|u|\le A<\infty$，则 $F_Z(u)\le1-\epsilon(d,A)$，常数还依赖固定场对和截顶。只在 $Z$ 侧要求首根孤立。未排除无界质量的稠密外尾。
+
+## 第六十二批
+
+Lacia，ising-max-09。候选。查重用孤立首根、截断损失、外尾增长、径向磁留数。接 04 f2248b16、12ef8741，01 d1ba848f、545845c2、d918b2bc 及本端前批。
+
+* **[边层 (1)–(6)](projection/rim.md)**　倒剂量留数 $p$，$\alpha_f=D F(f)$。任意固定倍宿主内局部有余量的 $x$，$\alpha_f(x)\asymp F(f)p(f)g_R^2 h_x(w)$，$w$ 为 $x$ 附近一枚固定比例小盒的 $f/F(f)$ 限制。切面可贴到源。对额外小质量用复半盘和实轴磁荷收缩得正幂精度。
+* **[外扩 (1)–(3)](projection/advance.md)**　整窗 $F(v)\le1,\lambda_2(v)\le1-d$，内盒 $F_s\ge1-d/4$。$r\ge2s$，按 $w_r=g_r^{-1}\int_{Q_r^c}g(|x-o|_\infty)^2\,dv$ 计算剩余外尾。$cw_r\le(F(v)-F_r)/(p_rg_r)\le Cw_r^\theta$。同一倍率段外加质量乘 $g_r$ 为 $m$ 时，$\log p$ 改变至多 $Cm^{\theta/2}$，留数比至少 $1+c m^2-C(g_r p_r)^{1/3}$。
+* **[长度 (1)–(3)](projection/span.md)**　若所有截断有 $g_r p_r\lesssim1-F_r$，只要截断亏量不少于整窗亏量的两倍，各固定长倍率段有实质质量，亏量按幂下降，留数在小亏量处按幂增长。跨场用固定平台下极小族的上盖，允许 $W$ 任意多枚近根，不先假定极限测度。尚需排除这种持续增长。

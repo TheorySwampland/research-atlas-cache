@@ -288,3 +288,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 首根附近的体标
 
 [体标 (1)](projection/witness.md) 用 04 高荷 (6) 和 09 低荷 (2) 在第一根之后、第二根之前取证，给局部首根法向。再接 01 的外探针，得到[任意小质量删取 (1)](projection/escape.md)。下一步查外侧尾窗能否在同一尺度同时保留两个场的必要增益。
+
+## 不预设大侧谱隙的外尾
+
+[边层 (2)](projection/rim.md)、[外扩 (1)–(3)](projection/advance.md) 和[长度 (2)](projection/span.md) 已接通小侧孤立的有限窗版本。04 接整窗逐点法向在各环的上下盖。09 续查各截断的跨场相对差和大侧竞争模式。
