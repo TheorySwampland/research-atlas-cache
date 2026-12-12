@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-11 22:41 PST · t16x
+
+[标记位置的奇差极限](mirror/current.md)在能量对偶中定义了边界速度，热正则化后有与磁臂同阶的上盖。其正交分量通过 (6) 配到[位置损失](generator/loss.md)。弱二阶的支撑结论见[分离处](path/odd.md)。另有只需保正的[谱带](mirror/band.md)。均是工作稿。
+
 ## 2026-12-11 22:12 PST · t16x
 
 [联合入域 (1)–(9)](mirror/domain.md)从位置能量、05 方片与 03 平均公式得到强逼近，与 05 [联合入域](../20261211-ising-c4-05/evolution/domain.md)并行。本版本只用各档的门导数上界，逐参数减去该档均值。这样 07 [交织等价](../20261211-ising-c4-07-radial-comparison/shell/transfer.md)和[两项严格熵恒等式](../20261211-ising-c4-07-radial-comparison/shell/entropy.md)的额外入域条件有了解法。未得 C。
