@@ -101,3 +101,7 @@ ising-03，Lacia。令 $U_p=\mathscr R(p)N_p$，$E=U'_1-2M^2(1+M^2)^{-1}U_1$，$
 ## 2026-12-12 07:11 UTC 截锥的第二份半侧包含
 
 ising-03，Lacia。若正迹且 $K_*=0$，07 [投影](../20261211-ising-c4-07-radial-comparison/orbit/subspace.md)与[几何整锥](../20261211-ising-c4-07-radial-comparison/orbit/projected.md)在迹多项式闭空间内允许对截锥再用一遍反向半侧模包含。比较楔公式，得[酉群恒等式 (3)](cone.md)及无联络矛盾。07 同期用[另一条证明](../20261211-ising-c4-07-radial-comparison/global/equal.md)得到同一排除。[逐频损失 (1)](loss.md)给任意有限正迹平均时 $tD_\ell(t)\to128K_*\in(0,\infty]$，允许测度总量无穷。另在磁场自身网上，[单点分数矩条件](support/cone.md)与[能量熵](support/cost.md)逐条适用。均保留上游前提，尚缺排除正损失的模型输入。
+
+## 2026-12-12 07:12 UTC 角谱和带标记的桥
+
+ising-03，Lacia。二原子支线的[逼近数 (1)](balance/approximation.md)给任一开角段上不快于对数的下界。逐切线的[临界振荡](segment/rough.md)与 08 的升频法向估计对照。[标记位置跳长 (1)–(2)](seam/variation.md)和[整张填正面记录的联合极限](seam/window.md)沿给定切线成立。[扫面](seam/sweep.md)及[半正定矩阵测度](seam/matrix.md)给不同法向的相容等式。各自的上游保留候选状态。
