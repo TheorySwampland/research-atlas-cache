@@ -56,7 +56,7 @@ $$
 (\nu_N*\varphi_h)((-\infty,0])-\tfrac12
 =-\tfrac C6(\rho''*\varphi_h)(0)+O(N^{-4+\epsilon})
 $$
-with the probability of (1). The base measure and $r_1$ are even, with respective mass one and zero. Fourier inversion of (1) controls the remaining primitive. The density at energies tending to zero tends uniformly to $\rho(0)$ by [the endpoint law](endpoint.md) using its integral bound. Apply the mean value theorem and $\rho''(0)=-\rho(0)$.
+with the probability of (1). The base measure and $r_1$ are even, with respective mass one and zero. Fourier inversion of (1) controls the remaining primitive. The density at energies tending to zero tends uniformly to $\rho(0)$ by [the endpoint law](endpoint.md) using its integral bound. The smoothed median tends to zero since the density tends uniformly to $\rho$ in a fixed neighborhood of zero and the centered count there tends to zero. Apply the mean value theorem and $\rho''(0)=-\rho(0)$.
 
 For completeness the central limit calculation can be obtained directly from the two homogeneous Gaussian chaoses. Their variances are
 $$
@@ -102,4 +102,4 @@ $$
 \qquad k=\lceil N^{1/4}\rceil .
 \tag{5}
 $$
-On $|u|\le N^{1/8}$ integrate (4), retaining the vanishing power at zero. Outside use the short-time Gaussian second-moment bound up to $a\sqrt N$ and [the escape estimate](escape.md) thereafter, by contractivity of orthogonal projection onto the tail. The same conclusion holds for any fixed Clifford monomial with the short-time bound (9) of [the grade note](grade.md). In particular the smoothed central count used in (3) is exponentially well approximated in $L^2$ by its projection on this growing chaos space. No estimate in (5) suppresses the high frequencies of a sharp microscopic counting test beyond the cutoff $T$.
+On $|u|\le N^{1/8}$ integrate (4), retaining the vanishing power at zero. Outside use the short-time Gaussian second-moment bound up to $a\sqrt N$ and [the escape estimate](escape.md) thereafter, by contractivity of orthogonal projection onto the tail. The same conclusion holds for any fixed Clifford monomial with the short-time bound (9) of [the grade note](grade.md), reducing the fixed multiple in $T$ if needed. In particular the smoothed central count used in (3) is exponentially well approximated in $L^2$ by its projection on this growing chaos space. No estimate in (5) suppresses the high frequencies of a sharp microscopic counting test beyond the cutoff $T$.
