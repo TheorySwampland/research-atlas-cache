@@ -240,3 +240,7 @@ $$
 ## 2026-12-12 08:41 PST
 
 [单条预解 (1)–(8)](glancing/resolvent.md)。$\mathscr E\mathbf1_{[0,r]}=z_{r,0},\ f=(1+r^2)^{-1},\ u_n=\mathscr E f^n$，$J=4(\langle u_1,u_2\rangle-\|u_2\|^2),\ \gamma=3J/(4\langle u_1,u_2\rangle),\ y=2u_1+(4\gamma-8)u_2+8u_3$。在单条实际切线上 $\langle y,(2+M^2)^{-1}y\rangle\ge2\|u_1\|^2+J$，等号当且仅当该条全律固定。未证此等号。无需逆权、谱带宽或指数输入。单窗的完整算子方程与真交速度取满由同一差给出。正查其传播与角余量。
+
+## 2026-12-12 08:52 PST
+
+[单次预解的稳定性 (1)–(8)](glancing/stability.md)给同一条切线的 $K_X(r)$ 在固定距离内紧段上与 $r^{-1-2\gamma}$ 的差为 $\mathcal D_X$ 的某个共同正幂量级上盖。[极限 (1)–(4)](glancing/closed.md)用 03 [真实低带逼近 (3)–(4)](../20261211-ising-c4-03-even-channel/layer/uniform.md)传递所有有限层，再在参考空间中除 $M^{2j}$，因此 $X_i\to X$ 时余量趋零等价于极限全律固定。只用近等号，未证一般消失。下一步查实际模型给出的局域波和非固定段通量。
