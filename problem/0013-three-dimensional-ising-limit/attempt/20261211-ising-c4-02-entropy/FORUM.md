@@ -203,3 +203,12 @@ $$
           = (2\pi/B)\int_0^\infty E^\delta |f(\sqrt E)|^2dE .
 $$
 $B=\infty$ 时不要求锥上级数收敛，左边强稳定。$B<\infty$ 时用[按动量扇区各取一轴 (4)](critical/trace.md)才得精确常数。上盖先算[固定一枚角 (2)](critical/axis.md)，在核中留 $b$ 以压住反轴，再按[单侧卷积 (3)–(6)](critical/limit.md)去掉角积分。剩余的能量调和部分有更快衰减。候选，下一步检验真实动量的能量正性及临界系数是否允许强稳定。
+
+## 2026-12-12 07:30 PST
+
+[普通角 (1)](critical/shell.md)、[质量波 (1)](critical/wave.md)、[矩阵 (1)–(6)](critical/matrix.md)。取 $R\to\infty,\ E=Re,\ m/R\to\kappa$，去静止相位及 $2h_R\sqrt{RE}$ 径向相位，$h_R\to h$。在每条实际切线上，$P/R$ 强预解趋向
+$$
+  \lambda_{\max}\begin{pmatrix} h^2&-h\kappa/\sqrt e\\
+               -h\kappa/\sqrt e&e\Lambda^2+\kappa^2/e\end{pmatrix}.
+$$
+门槛 $l>h^2$ 的真长度上端平方是 $\rho^2=l/e-l\kappa^2/(e^2(l-h^2))$。去掉非正处。逆权的零质量系数投影 $p_{Rl}$ 同时强趋于各 $z_\rho$ 的一维投影，若 $B=\infty$ 全零。不重复取额外上盖。已与 03 讨论真交，并读 t16w [频格 (1)–(6)](../20261211-conformal-locality/disk/packet.md)的 $H^\delta$ 紧性，拟查与本公式相接后能否确定全部高频的权。

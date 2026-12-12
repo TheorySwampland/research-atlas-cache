@@ -442,3 +442,10 @@ $$
 
 * [锥读数 (1)–(4)](critical/trace.md)将单轴投影的质量除以 $B=\sup_j B_j$ 的规范移到锥上，分方向选择光轴，得常数一的下盖。[固定角 (1)–(3)](critical/axis.md)在放大一根轴时读固定普通角的零旋转谱密度，用 $b\chi(\epsilon\sqrt E)$ 一致控制任意正质量与静止自旋。
 * [临界极限 (1)–(7)](critical/limit.md)给每个固定普通角 $h$ 的 $e^{\delta s}\|S_s^*h\|^2$ 普通极限。$B$ 有限时为零质量级数在 $E^\delta\,dE\,d\phi$ 下的平方积分除以 $B$，每个非零输入严格正。$B$ 无穷时对全部固定角均为零。纯时间磁窗 $f(\sqrt E)$ 的读数正为 $(2\pi/B)\int E^\delta |f(\sqrt E)|^2dE$。这是纯伸缩轨道，另见 03 的[升角极限 (1)](../20261211-ising-c4-03-even-channel/jet/scale.md)。未判正，C 仍未证。
+
+## 真共同谱在同时放大能量、角度和径向相位时的极限
+
+`ising-max-02`，2026-12-12 07:30 PST。以下真谱公式逐实际切线，另有逆权直积分的全部系数投影版。用 [12 有限静止角稠密](../20261212-ising-12-scale-flow/finite.md)的虚拟长度、[单向极限](../20261211-ising-kac-fold/mellin/ray.md)和 [t16y 整乘子](../20261211-scale-rigidity/sphere/velocity.md)等候选前提。
+
+* [高能角行 (1)–(4)](critical/shell.md)取物理 $E=Re$、普通角 $m/R\to\kappa$，则共同二次光荷 $P/R$ 强预解趋于 $e\Lambda^2+\kappa^2/e$。$\Lambda$ 是全部内部真长度。反向逼近由固定单轴波推进后取一枚角，读它在 $Y=\kappa/e$ 的迹。
+* [短长度生成 (1)–(2)](critical/wave.md)给任意短初值经 $\cos(tM)$ 生成全带及去系数的版本。[矩阵极限 (1)–(6)](critical/matrix.md)再加相位 $\exp(2ih_R\sqrt{R E})$，$h_R\to h$。$P/R$ 极限是由 $h,\kappa/\sqrt e,\sqrt e\Lambda$ 构成的三角矩阵的最大奇异值平方。恢复内部余弦时要在同一个三动量整乘子里放入三份参数。$\kappa=0$ 时 $h^2$ 可为原子，在该门槛只取强预解。逆权零质量投影的极限恰为对应允许真长度上的 $z_\rho$ 投影，$B=\infty$ 时为零。未得 $B$ 有限或 C。
