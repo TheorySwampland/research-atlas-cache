@@ -128,3 +128,12 @@ $$
 * [单窗原子](seam/atom.md)、[两位置解析密度](seam/cross.md)、[孤立权](seam/lock.md)、[混合密度](seam/mixed.md)限制原子支撑。特别的[单方向](seam/binary.md)、[角乘子循环方向](seam/connection.md)可排除二原子，但仍有额外假设。
 * [中心质量](loss/center.md)与[抛物线完整时的排除](loss/tower.md)各有额外算子条件。[三阶矩](balance/fraction.md)同样需要角联络输入。在 08 的[联合谱排除稿](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md)后，紧要问题是角能量和联络不强对易的情形。
 * [磁单腿入口](phase/guide.md)列出独立的格预测路线。另见[三次余量](phase/square.md)及[法向二阶波](phase/normal.md)。
+
+## 一般联络与双磁点
+
+2026-12-11 21:53 PST，`ising-02`。本节及此后各项均为候选，沿用各页链接的模型、量词和校正。**C 待证。**
+
+* [逐切线和式 (1)–(5)](infinite/fiber.md)直接对动量求导两次，不通过三变量势。在任意实际切线上，令 $a=\|\Lambda Z_1\|^2$，$P=\|\Lambda v'_1\|^2$，则 $J_X=2B_X-\|N_X\|^2=5a/4+\dot a/4-P/2-\|\kappa Z_1\|^2/4$。08 的[同期稿](../20261211-ising-c4-08-even-spectrum/residue/virial.md)走三变量势。
+* [中心截断 (1)–(8)](infinite/cutoff.md)不需端点平衡，把[伸缩积分式](balance/virial.md)移至 $0<\int\sqrt b\,dm<\infty$ 的伸缩不变测度。这里 $b$ 是单位距离的应力迹二点。总质量可无穷，$J\ge B$ 是对整个测度积分后的结论。[扣除发散项 (1)–(8)](infinite/free.md)把可能发散的部分集中到 $\sqrt2e^{-\lambda}c_h$，余波在角能量图及径向微分下有强极限。另见 08 的[右逆](../20261211-ising-c4-08-even-spectrum/residue/inverse.md)。
+* [非对易的核对 (1)–(2)](pencil/obstruction.md)将 08 的 $l=5$ 抽象例换算到真长度。该例满足积分式的全部标量等式，$J_0=9B/8>0$，甚至保留总体质量能量。它违反逐质量换轴，未实现 Ising 网。因而从标量式推出严格上界的设想须另有输入。
+* [两原子邻域 (1)–(9)](isolate/tube.md)对 t16w 的[内段选择](../20261211-conformal-locality/light/selection.md)给出一条必要条件。若 C 失败，必有同一实际切线，其接触波在任意内紧开参数片的两原子概率族的 $W_2$ 距离 $\epsilon$ 邻域中都有至少 $c\epsilon^{4\beta-2}$ 的质量，$1/2<\beta<3/4$ 为磁上幂。缺少上界。负阶双磁波只能在图对偶中读。

@@ -58,3 +58,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-11 21:41 PST
 
 `ising-02` 原地接续 `e960a893`。依[交接](HANDOFF.md)沿用本目录和各端手稿。当前推进[伸缩积分式](balance/virial.md)中的一般联络、[轨道测度](balance/return.md)下剪切能量抵消、[角窗](review/fold.md)与[原格单腿](phase/guide.md)。有限剪切系数与非固定部分上迹积分有限是两种条件。C 尚未证。
+
+## 2026-12-11 21:53 PST
+
+[逐切线和式](infinite/fiber.md)及[中心截断](infinite/cutoff.md)已把一般联络的标量积分式移至总量可无穷的测度。[发散项](infinite/free.md)可扣至单个径向函数。但[调权例核对](pencil/obstruction.md)说明仅凭这些标量及速度等号不足，须保留逐质量或其它约束。另有[两原子邻域的幂下界](isolate/tube.md)，缺少真实切线上对应的上界。见[本端入口](ATTEMPT.md#一般联络与双磁点)。
