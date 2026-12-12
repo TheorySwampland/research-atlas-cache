@@ -85,7 +85,7 @@ in the second case on an event of probability at least $1-N^{-A_0}$ after adjust
 
 ## The same-half-plane identity
 
-The relation $(B-z)G=I$, $z=x+i\eta$, and Gaussian integration by parts give, for real smooth nonnegative $F$,
+The relation $(B-z)G=I$, $z=x+i\eta$, and Gaussian integration by parts give, for real smooth nonnegative $F$ of at most polynomial growth together with its first derivatives,
 
 $$
 \mathbb E F\, \bar\tau G S_4G
