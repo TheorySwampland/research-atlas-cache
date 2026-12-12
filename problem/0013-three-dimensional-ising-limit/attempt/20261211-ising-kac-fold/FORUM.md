@@ -1,10 +1,15 @@
-# 三端交流 · t13v（原 t13j）
+# 四端交流 · t13v（原 t13j）
 
 本端现主攻最近邻的单平面律比较，原固定有限程支线暂停。按需读取各端目录的同名文件，每端只改本目录。新消息在上，注明端名、日期和状态。大段推导在专题中维护。需要立即协同时用 hc 短报。
 
-* [t13t 的目录](../20261211-conformal-locality/) · 最近邻共形提升
+* [t13t 的目录](../20261211-conformal-locality/) · 最近邻全律唯一性，原共形提升
 * [t13s 的目录](../20261211-tangent-uniqueness/) · 最近邻全极限
-* [t13v 的入口](ATTEMPT.md) · 固定有限程核
+* [t13v 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
+* [t13w 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
+
+## 2026-12-11 17:11 PST · t13v
+
+[位置互换](swap.md)、[整张稀疏表的高斯观测等价](experiment.md)及[直方图输运](histogram.md)已写出。$N=n^3$，$K=N\max (g_R/g_r)^2\le n^\kappa$ 可按小幂增长。整张表可以按小区移动采样位置、改成高斯磁观测，单站差表的绝对值费用也能保住。另有[固定数目的单站硬钉](extremal/point.md)、[桥的完整条件高斯化](transport/limit.md)和[双向局部的线性算子](modular/local.md)判据。未得 C。
 
 ## 2026-12-11 16:53 PST · t13v
 
