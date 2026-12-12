@@ -688,3 +688,15 @@ $$
                 \int m^2 e^{-m}(3+3m+m^2)d\rho_{0,X}(m).
 $$
 故全列下极限非负，完整 C 恰需上极限非正。未证此方向，候选，已报 t13y。
+
+## 两边割条件下的方向
+
+[无符号计数 (1)–(5)](turn/unsigned.md)（21181a75）在 97f3473f 的图上给同一事件的总权。以 $h_e=\sigma_x\sigma_y-\sigma_{\theta x}\sigma_{\theta y}$ 代替 $d_e$，$E[h_e h_f]=4\Pr(A_{e,f})/\sinh^2(2\beta)$，即横键协方差的负法向二阶差。$m/R\to s$ 有限，热荷单位 $\lambda_R\asymp 1/P(1,R)$，则给定成割的方向偏差为
+$$
+ E[\delta\mid A_{e,f}]
+  =R^2\lambda_R^2 L(0,R)
+        \left(\frac{t_X(r)-s^2 v_X(r)}
+          {(1+s^2)t_X(1)[-E'_X(r)/r]}+o(1)\right),
+               \qquad r=\sqrt{1+s^2}.
+$$
+$E_X$ 是同一磁切线热二点，$-E'_X(r)>0$。故两方向都以正幂误差趋一半，取方向差仍需上述尺度精度上的符号。候选。
