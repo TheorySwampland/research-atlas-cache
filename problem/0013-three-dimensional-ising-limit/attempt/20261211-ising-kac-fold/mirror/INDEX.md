@@ -41,6 +41,8 @@
 * [远角锥的全群不变性 (1)–(6)](entire.md)　同一负图条件、t16w 真极点及其[一致解析 (6)](../../20261211-conformal-locality/light/angle.md)。任意严格角内单位球的记录矩阵元在全 Lorentz 群下渐近不变。没有从此推出等于真空态。
 * [顶点分裂与高阶极点 (1)–(8)](apex.md)　每个固定正阶 $j$ 给真实菱形内的自伴真空波，逼近 $i^j b^{j+2}\widehat h\,\mu(l(qx))J[(q^2/(m^2+q^2))^{j+1}]$，$l=\cos,\sin$。使用 02 [因果分裂 (1)](../../20261211-ising-c4-02-entropy/front/magnetic.md)。与低阶局域的配套见 t16w [一次导数](../../20261211-conformal-locality/light/power.md)及 07 [残差记录](../../20261211-ising-c4-07-radial-comparison/pole/record.md)。不含无穷求和。
 
+* [增长阶数 (1)](gevrey.md)　实硬截断在全部 $1\le j\le q^{\kappa/3}$ 留住输出位移时的误差为 $\exp(-c q^{\kappa/2})$。接 06 [线段合成](../../20261211-c4-06-exterior-response/jet/segment.md)与[单侧实核 (1)–(4)](window.md)，非等虚度记录可按每个方向分别取半线长度 $(\log q)^2$ 乘任意慢散因子。若容许双向增加支撑，06 [窄管 (2)](../../20261211-c4-06-exterior-response/jet/tube.md)仅需对数长乘慢散因子。上述长度仍无界。
+
 ## 下一步
 
 这些传递在同一切线中，跨尺度选择仍开。新输入是原本条件使用的标记半群与真实物理法向梯度相容。

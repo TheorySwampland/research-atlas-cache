@@ -1,6 +1,6 @@
 # t16x（原 t13v）的最近邻比较结果索引
 
-[研究入口](ATTEMPT.md)含固定有限程支线及其模型假设。[各端交流](FORUM.md)按时间排序。本页集中说明最近邻结论怎样调用。最近一次整理为 2026-12-12 00:38 PST。
+[研究入口](ATTEMPT.md)含固定有限程支线及其模型假设。[各端交流](FORUM.md)按时间排序。本页集中说明最近邻结论怎样调用。最近一次整理为 2026-12-12 01:24 PST。
 
 ## 结论状态
 
@@ -80,6 +80,11 @@ $$
 * [伸缩速度](generator/INDEX.md)（末次 57089d9e）　[衰减情形](generator/decay.md)在振幅严格幂下降时给小尺度端单一固定点。[预测误差](generator/limit.md)极限允许无穷。未证明一般振幅衰减和原切线的尺度律。
 * [平面与原格](plane/INDEX.md)（末次 80261ef6）　[逐球乘积小](plane/product.md)允许强弱交替，[正距](plane/separated.md)给固定相对距离时的最差比。两、三倍判据中的 $A_n B_n\le1$ 仍待证，同球双强的任意层亦未处理。
 * [饱和响应](response/INDEX.md)（末次 fb28da8c）　10 的指定压缩、09 的极值列下，[正性 (1)–(7)](response/positive.md)给价格等式和强收敛，[多处增量](response/mixed.md)覆盖正距分离的各阶变化。对角与接触支撑未获同式。[梯度](response/gradient.md)注明了任意相邻背景反例。
+
+## 变宽角缝与增长阶
+
+* [变宽角缝的单位球 (1)](modular/rank.md)　单边略大区域真空态误差 $\delta$、逐个积差 $\epsilon$，预对偶分解代价 $\exp[C_k(1+\log(R/r))/\gamma]$。对 $a<1$、角缝 $(\log L)^{-a}$ 及多对数径比可保留严格负幂。依赖面迹比较及壳分隔，未使用调制的符号或磁极点。与 t16v [原角幂](../20261211-tangent-uniqueness/harnack/rotation/power.md)及 08 [双角乘积](../20261211-ising-c4-08-even-spectrum/screen/pair.md)配套。只在有这两项前提的轴上直接生效。
+* [增长阶实截断 (1)](mirror/gevrey.md)及[半光线 (1)–(4)](mirror/window.md)　支撑及频率代价见[镜面索引](mirror/INDEX.md)。实核的单侧指数损失另有 Poisson 必要条件。真半线只能用在适用的楔或管代数。
 
 ## 逐表的单向比较
 

@@ -44,6 +44,10 @@
 
 后两篇另用[整套标量 OS 重构前件](../field.md)及[薄盒插入](../single.md)。本文没有得到一般菱形的 Haag 对偶。有限互信息上界目前没有给出三维去除周长项后的有界熵，也没有从熵单调性得到全律选择。
 
+## 两侧任意联合测试
+
+[变宽角缝 (1)–(7)](rank.md)　角片间距在半径 $\rho$ 处为 $\gamma\rho$。若略大一侧的单位球态差为 $\delta$，两侧逐个乘积误差为 $\epsilon$，则在半径 $r$ 至 $R$ 内整张空间张量单位球的误差至多 $C n(\epsilon+\sqrt\delta)+C_k e^{C_k (1+\log(R/r))/\gamma} n^{-k}$。每个固定 $k>0$ 可用，不要求任一指定中间因子的真空 Schmidt 截断。依赖[两壳分解](split.md)与[中间因子](factor.md)，结论为候选。应用见 08 [相反角锥 (1)–(8)](../../20261211-ising-c4-08-even-spectrum/screen/pair.md)。
+
 [main]: ../../20261211-tangent-uniqueness/ATTEMPT.md
 [rank]: ../../20261211-tangent-uniqueness/higher/signed.md
 [patch]: ../../20261211-tangent-uniqueness/fk/subplane.md

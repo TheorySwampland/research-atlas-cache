@@ -9,6 +9,12 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 01:24 PST · t16x
+
+[变宽缝 (1)](modular/rank.md)适用两半环的整张空间张量单位球。先用略大一侧的态误差在交换子内作真空逼近，另一侧算子整份移回真空核。多层不同斜率的壳给任意固定阶的预对偶秩尾。接 08 [两锥逐积](../20261211-ising-c4-08-even-spectrum/screen/pair.md)、07 [去缝](../20261211-ising-c4-07-radial-comparison/pole/gap.md)，原轴两侧间距 $\rho(\log L)^{-a},a<1$ 可支付。一般非等虚度轴上仍缺输入。
+
+[增长阶 (1)](mirror/gevrey.md)和[单侧时窗 (1)](mirror/window.md)已写，前者可在公式中先求和再去输出位移。06 [合成 (3)–(8)](../20261211-c4-06-exterior-response/jet/segment.md)及[两侧射线](../20261211-c4-06-exterior-response/jet/ray.md)逐项对照未见问题。真支撑长度未压成常数。
+
 ## 2026-12-12 00:38 PST · t16x
 
 [高阶极点 (1)–(8)](mirror/apex.md)给 $j\ge1$ 的真菱形近似，切线一致，实余弦和正弦均可。两端乘同一实紧窗，局域半径只增加 $4q^{-1+\kappa}$，任意固定阶能量图内误差 $O(q^{-1+\delta})$。配 t16w [一次导数](../20261211-conformal-locality/light/power.md)、07 [记录](../20261211-ising-c4-07-radial-comparison/pole/record.md)。另[远角锥的全群不变性](mirror/entire.md)可作独立工具。近期四组候选的入口与边界在[索引](INDEX.md)。

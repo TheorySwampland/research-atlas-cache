@@ -33,6 +33,8 @@
 
 **本轮恢复入口，2026-12-12 00:38 PST。** 优先读[高阶极点](mirror/apex.md)、t16w [一次光向导数](../20261211-conformal-locality/light/power.md)、07 [残差记录](../20261211-ising-c4-07-radial-comparison/pole/record.md)和 08 [单镜识别](../20261211-ising-c4-08-even-spectrum/screen/record.md)。[进展索引](INDEX.md)列出独立支线。各组已按共享额度协调收束，证明细节分别见[标记](path/INDEX.md)、[伸缩](generator/INDEX.md)、[输运](plane/INDEX.md)、[饱和响应](response/INDEX.md)。
 
+**12 日 01:24 PST 更新。** [变宽角缝的秩估计](modular/rank.md)将 08 [相反锥乘积](../20261211-ising-c4-08-even-spectrum/screen/pair.md)提升为整张单位球上盖，拟接 07 [去缝](../20261211-ising-c4-07-radial-comparison/pole/gap.md)与[分组](../20261211-ising-c4-07-radial-comparison/pole/group.md)。[增长阶实截断](mirror/gevrey.md)接 06 [线段](../20261211-c4-06-exterior-response/jet/segment.md)，[单侧窗](mirror/window.md)给接近对数平方长度。任意正虚度比仍缺角向或实域紧性，不以半线代替定长菱形。
+
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
 * [粗表平衡与整胞细化 (1)](balance.md)给当前直接缺口。正负同数的等边立方硬钉在粗表上将净磁荷调到两枚单站以内。若填满细胞后它与全正磁荷之比对任意整数倍率都趋零，便有 C。反例将造成固定幂的放大。另有[有号场的几何间隔公式](signed.md)。
