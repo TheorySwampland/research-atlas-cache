@@ -1,0 +1,971 @@
+% !TeX program = lualatex
+% Build with latexmk -lualatex note.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,left=30mm,right=30mm,top=27mm,bottom=28mm,headheight=15pt,headsep=9mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{yurie-thm}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142E46}
+\definecolor{sea}{HTML}{006960}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+  pdftitle={Weak charge superadditivity in an invariant sector},
+  pdfauthor={Lacia},pdfsubject={Atlas problem 93. Conditional counterexample and spectral criterion}}
+\setlength{\parskip}{2pt}
+\setlength{\parindent}{1em}
+\setlength{\emergencystretch}{1.5em}
+\clubpenalty=9000
+\widowpenalty=9000
+\displaywidowpenalty=9000
+\numberwithin{equation}{section}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Weak charge superadditivity in an invariant sector}
+\fancyhead[R]{\small\sffamily\color{sea}Atlas 93}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\HH}{\mathcal{H}}
+\newcommand{\TT}{\mathcal{T}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\cl}{\mathrm{cl}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\dist}{\operatorname{dist}}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{\texttt{arXiv:#1}}}
+\newcommand{\absq}[1]{\lvert #1\rvert^{2}}
+\newcommand{\scft}{\mathcal{N}=2}
+\newcommand{\su}{\mathcal{Q}}
+\newcommand{\bq}{\overline{\mathcal{Q}}}
+\renewcommand{\refname}{Reference}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\sffamily\bfseries\color{sea}THEORETICAL PHYSICS RESEARCH ATLAS \enspace / \enspace 93}
+\par\medskip
+\noindent{\LARGE\bfseries\color{ink}Weak charge superadditivity\\[3pt]in an invariant sector}
+\par\medskip
+\noindent{\sffamily Lacia \enspace $\cdot$ \enspace \texttt{atlas-93} \enspace $\cdot$ \enspace 12 December 2026}
+\par\smallskip
+\noindent{\color{sea}\rule{\linewidth}{0.65pt}}
+
+\begin{abstract}
+Taking all local fields invariant under a subtorus turns a prescribed integral ray of joint charges into a single internal circle problem.
+We use this observation to identify a candidate counterexample based on the three-dimensional $O(3)$ Wess--Zumino model with four supercharges.
+For its proposed moduli space metric we prove a global classical minimum, allowing nonuniform fields and both branches.
+The one-loop finite part on every interior rational ray is strictly positive.
+We determine the least degree of the $F=0$ holomorphic twist cohomology. A spectral comparison permits general positive measures, and under additional causal and current constraints the two predicted bosonic frequencies are forced.
+The conclusion for a complete CFT is conditional.
+The existence of a parent satisfying the full axioms and the transfer of the finite part to its unrestricted minimum remain open.
+\end{abstract}
+
+\section{The question and the reduction}\label{sec:reduction}
+
+Let $f(q)$ be the lowest eigenvalue of $D$ in the charge-$q$ local-operator space, with value $+\infty$ on an empty sector.
+Atlas problem 93 \cite{atlas} asks if every admissible theory and faithful internal circle admit an integer $k>0$ for which all positive multiples occur and
+\begin{equation}\label{eq:weak}
+ f((m+n)k)\ \ge\ f(mk)+f(nk) \qquad (m,n\ge 1).
+\end{equation}
+The unit can depend on the theory and the circle.
+All spins, statistics and other charges participate in the minimum.
+This is the weak version of the question in \cite[Sec.~3.6]{CRS}.
+A family with unbounded required unit \cite{SW} and violations on unsuitable sublattices \cite{CFGMR} leave this version open.
+
+We use the class in \cite{atlas} throughout.
+In particular it requires a unitary local graded Wightman theory in integer dimension $d\ge3$, the conformal vacuum with clustering, a local stress tensor with finite positive normalization, radial quantization with finite-dimensional bounded energy subspaces, and an associative Euclidean OPE converging in radial Hilbert norm.
+The internal action is implemented by local currents.
+The class is closed under the following operation.
+
+\begin{theorem}[Restriction to a ray]\label{thm:ray}
+Let a compact internal torus $T$ act faithfully on an admissible theory by local currents, with character lattice $\Lambda$.
+Write $F_{\TT}(\lambda)$ for the joint minimum.
+For each primitive $v\in\Lambda$ there is an admissible theory with a faithful circle whose single-charge minimum is $f(n)=F_{\TT}(nv)$.
+Consequently the universal assertion \eqref{eq:weak} is equivalent to the corresponding universal assertion on integral rays in theories with these tori.
+\end{theorem}
+
+\begin{proof}
+The charge support is a group.
+For homogeneous smeared local fields $A,B$ with nonzero vacuum vectors and definite parity, translate $B$ to large spacelike separation.
+Graded locality and clustering give
+\begin{equation*}
+ \|A B_x\Omega\|^2
+ =\langle\Omega,A^\dagger A B_x^\dagger B_x\Omega\rangle
+ \longrightarrow\|A\Omega\|^2\|B\Omega\|^2>0 .
+\end{equation*}
+The even product $A^\dagger A$ accounts for the sign.
+This proves closure under addition.
+Conjugate fields supply negative charges by the state--operator correspondence and positivity of the conjugate two-point function.
+Any proper subgroup of the character lattice has a nontrivial annihilator in $T$, contradicting faithfulness.
+
+Set $K=\ker(v\colon T\to U(1))$.
+Take all $K$-invariant local fields in their vacuum representation.
+The radial space is exactly
+\begin{equation*}
+ \HH^K=\widehat{\bigoplus}_{n\in\ZZ}\HH_{nv}.
+\end{equation*}
+Indeed the surviving characters are the multiples of $v$, and averaging the field of any finite-energy invariant state gives that same state.
+Restriction preserves the Wightman properties, unique vacuum and finite spectral cutoffs.
+The OPE of invariant fields takes values in the closed invariant space, so convergence and associativity persist.
+Averaging the stress tensor retains its Ward action.
+Its norm remains positive because translations act nontrivially, and it stays finite by orthogonal projection.
+Choose an integral cocharacter pairing to one with $v$ and average its current over $K$.
+It still implements the quotient circle, which is faithful by charge support.
+No additional twisted sectors enter this vacuum subtheory.
+A nonprimitive ray can be handled by passing to a common sublattice.
+The converse follows by taking a one-dimensional torus.
+\end{proof}
+
+\begin{lemma}[Spectral obstruction]\label{lem:fekete}
+Suppose $f$ is nondecreasing on nonnegative integers and $\liminf_{q\to\infty} f(q)/q\le\mu$.
+If $k$ works in \eqref{eq:weak}, then $f(nk)\le\mu nk$ for every positive $n$.
+In particular a strictly positive limiting excess above the line rules out every $k$.
+\end{lemma}
+
+\begin{proof}
+For $b=nk$, superadditivity gives $f(jb)\ge j f(b)$.
+For $q\ge b$, use $j=\lfloor q/b\rfloor$ and monotonicity, then take the lower limit.
+\end{proof}
+
+The monotonicity holds for a Cartan of internal $SO(3)$ because each energy eigenspace decomposes into finite spin multiplets.
+Separately, $f(bn)=\alpha n+C+o(1)$ with $C>0$ on \emph{one} fixed sublattice suffices even without monotonicity.
+For any tested $k$, take large $q$ divisible by both $b$ and $k$.
+Then $f(2q)-2f(q)=-C+o(1)<0$.
+
+\section{A parent theory and the metric}\label{sec:model}
+
+Consider the proposed three-dimensional $\scft$ infrared fixed point of the superpotential
+\begin{equation}\label{eq:super}
+ W=g S(X_1^2+X_2^2+X_3^2),\qquad g\ne0 .
+\end{equation}
+This is the $N=3$ specialization of \cite[Eq.~(1.2)]{CIPY}, with renamed fields.
+We assume the usual interacting chiral fields with dimensions
+\begin{equation*}
+ \delta=\Delta_X,\qquad \eta=\Delta_S=2-2\delta,\qquad
+ \tfrac{1}{2}<\delta<\tfrac{3}{4}.
+\end{equation*}
+The last interval follows from the superpotential relation and the strict scalar unitarity bound for both fields.
+The flavor charge $F$ acts with weights $1,-2$ on $X_i,S$.
+Let $Q$ rotate the triplet, with weights $1,0,-1$.
+The principal candidate keeps the $F=0$ local fields.
+The internal raising and lowering currents have $Q=\pm1$ and $F=0$, so the indicated circle is faithful.
+All other quantum numbers are unrestricted.
+
+The F terms give the union of the quadric $X\cdot X=0$, $S=0$ and the complex $S$ axis.
+On the quadric use
+\begin{equation*}
+ X_+=z_1^2,\qquad X_-=z_2^2,\qquad X_0=\ii\sqrt{2}z_1 z_2 .
+\end{equation*}
+Here $z\sim-z$ and the coordinates on the cover have scaling weight $\delta/2$.
+They need not be local fields at the origin.
+In these coordinates $F$ has weights $(1/2,1/2)$ and $Q$ has weights $(1/2,-1/2)$.
+The $U(2)$ action is transitive at fixed $w=z^\dagger z$.
+The two-derivative Kähler metric follows from $K=c_X w^{1/\delta}$.
+Indeed an invariant Hermitian metric has components $h(w)\delta_{ij}+h'(w)\bar{z}_i z_j$ by the Kähler condition.
+Scale covariance gives $h\propto w^{1/\delta-1}$.
+The other branch has $K=c_S|S|^{1/\eta}$.
+The physical input here is the usual moduli description with precisely the tangent chiral multiplets massless at generic points.
+The superpotential Hessian has complex rank two on the smooth quadric and three on the punctured axis.
+
+Use polar variables
+\begin{equation*}
+ z=\sqrt{w}\left(\cos(\theta/2)\ee^{\ii(\varphi+\psi)/2},
+ \sin(\theta/2)\ee^{\ii(\varphi-\psi)/2}\right),\qquad u=\cos\theta .
+\end{equation*}
+Normalize the two nonnegative radial variables $r,s$ to have kinetic energy $(\dot{r}^2+\dot{s}^2)/2$.
+With $a=1/\delta$, $A=a/4$, $B=a^2/4$, $t=1-\delta$ and $\xi=\arg S$, the real metrics are
+\begin{align}
+ g_X&=\dd r^2+r^2\left[A(\dd\theta^2+\sin^2\theta\,\dd\psi^2)
+       +B(\dd\varphi+u\,\dd\psi)^2\right],\label{eq:metric}\\
+ g_S&=\dd s^2+s^2\dd\xi^2/(4\eta^2).\nonumber
+\end{align}
+The generators on the product are $K_Q=\partial_\psi$ and $K_F=\partial_\varphi-2\partial_\xi$.
+For the variational calculation we allow the two branches to overlap at arbitrary points of space.
+The true union is a subset of this enlarged configuration space.
+
+\section{The global classical minimum}\label{sec:minimum}
+
+Write $\Phi$ for the product coordinates on the unit spatial two-sphere.
+All integrals below use its area element.
+Define the charges by the integrated metric pairing of $\dot{\Phi}$ with the respective Killing fields.
+The energy is
+\begin{equation}\label{eq:energy}
+ E_{\cl}[\Phi]=\frac{1}{2}\int\big(\absq{\dot{\Phi}}+\absq{\nabla\Phi}\big)
+ +\frac{1}{8}\int(r^2+s^2).
+\end{equation}
+The curvature term is the conformal one for the canonically normalized radius \cite[Sec.~2]{CRS}.
+
+\begin{theorem}\label{thm:classical}
+At $Q=q>0$ and $F=m$ with $|m|<q$, the minimum of \eqref{eq:energy} over finite-energy configurations is
+\begin{equation}\label{eq:classical}
+ H(q,m)=\sqrt{\delta(q^2-tm^2)}.
+\end{equation}
+Writing $\nu=m/q$ and $\Omega=\sqrt{\delta/(1-t\nu^2)}$, equality requires a spatially constant orbit, up to its phases, with
+\begin{equation}\label{eq:orbit}
+ s=0,\quad u=\nu,\quad 4\pi r_0^2=\frac{q}{A\Omega},\qquad
+ \dot{\Phi}=\Omega(\partial_\psi-t\nu\partial_\varphi).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+First allow the $X$ branch to carry flavor charge $m_X$.
+Write $K$ for its kinetic energy, $G=\int|\nabla\Phi_X|^2$, and define
+\begin{equation*}
+ R=\int r^2,\quad w=\frac{\int r^2u}{R},\quad
+ v=\frac{\int r^2(u-w)^2}{R},\quad d_0=(a-1)v,\quad g_0=4G/R.
+\end{equation*}
+Here $R>0$ since only this branch carries $Q$.
+Choose $c=\int ru/\int r$.
+The Poincaré inequality on the unit sphere, whose first positive eigenvalue is two, gives
+\begin{align*}
+ Rv &\le\int r^2(u-c)^2\le\frac{1}{2}\int|\nabla(ru-cr)|^2\\
+ &\le\int(2|\nabla r|^2+r^2|\nabla\theta|^2)
+ \le \frac{4}{a} G .
+\end{align*}
+In the third step use $|\nabla(ru)|^2\le|\nabla r|^2+r^2|\nabla\theta|^2$ and $|c|\le1$.
+Both $r,ru$ are Lipschitz at the tip with zero extension there.
+The weak gradient estimate follows on smooth charts and by vanishing of weak gradients almost everywhere on the zero level set.
+In particular $d_0\le (a-1)\delta g_0$, strictly less than $\delta g_0$ for $g_0>0$.
+
+The Gram entries for the two integrated Killing vectors are
+\begin{equation*}
+ I_{QQ}=AR+(B-A)R(w^2+v),\qquad I_{QF}=BRw,\qquad I_{FF}=BR .
+\end{equation*}
+Projecting the velocity onto their span yields
+\begin{equation*}
+ 2ARK\ \ge\ \frac{(q-wm_X)^2}{1-w^2+d_0}+\delta m_X^2 .
+\end{equation*}
+A zero denominator forces $q=wm_X$ and the first term is then zero.
+Weighted Cauchy applied to $q=(q-wm_X)+wm_X$ gives
+\begin{align*}
+ q^2&\le
+ \left(\frac{1-w^2+d_0}{1+g_0}+\frac{w^2}{1+\delta g_0}\right)
+ \left(\frac{(1+g_0)(q-wm_X)^2}{1-w^2+d_0}
+       +(1+\delta g_0)m_X^2\right).
+\end{align*}
+The first factor is at most $(1+d_0)/(1+\delta g_0)\le1$.
+Consequently $2AR(1+g_0)K\ge q^2-t m_X^2$.
+Adding $R(1+g_0)/8$ and applying the arithmetic-geometric mean inequality bounds the branch energy by $H(q,m_X)$ from below when its radicand is nonnegative.
+Independently, the inertia $BR$ gives the lower bound $\delta|m_X|$.
+
+The axis costs at least $\eta|m-m_X|/2=t|m-m_X|$.
+On $[-q,q]$ the function $H(q,\cdot)$ has Lipschitz constant $t$, with strict derivative bound in the interior.
+For $|m_X|>q$, first clip $m_X$ to the closer endpoint, where $\delta|m_X|$ joins $H$.
+This decreases the axis cost and the linear lower bound.
+Hence the total energy is at least $H(q,m)$ throughout the enlarged space.
+
+In the interior, equality forces $m_X=m$, $s=0$, and $G=0$ by the strict bounds.
+Equality in Cauchy gives $w=m/q$.
+The kinetic projection and equality of kinetic and potential energy then give \eqref{eq:orbit}.
+Direct substitution verifies both charges and the claimed energy.
+\end{proof}
+
+The estimates include spatial segregation, crossings through the tip and arbitrary local angular velocities.
+At $m=0$ one can see the effect of the restriction directly.
+For a constant shape the $Q$ inertia is $r^2[A+(B-A)u^2]$ per unit area.
+At fixed $F=0$ the effective inertia is $Ar^2(1-u^2)$.
+Its maximum lies at $u=0$.
+A free total $F$ instead permits the two poles of the sphere of directions.
+This explains why the maximization over orthogonal charges in \cite[Sec.~3]{PS} does not apply to this restricted spectrum.
+The invariant theory retains local fluctuations of the $F$ current.
+
+\section{The finite part of the tangent spectrum}\label{sec:casimir}
+
+\subsection{Quadratic system}
+
+Start with $m=0$, $\mu=\sqrt{\delta}$ and cylinder time $\tau$.
+Use the normalized coordinates
+\begin{equation*}
+ \rho=r-r_0,\quad p=r_0\sqrt{A}\,(\psi-\mu\tau),\quad
+ x=r_0\sqrt{A}\,u,\quad y=r_0\sqrt{B}\,\varphi .
+\end{equation*}
+Substituting \eqref{eq:metric} in the Lagrangian and discarding a total derivative gives
+\begin{equation}\label{eq:quad}
+ \mathcal{L}_2=\frac{1}{2}\sum_{v=\rho,p,x,y}(\dot{v}^2-|\nabla v|^2)
+                  +\rho\dot{p}+x\dot{y}+\frac{t}{2}x^2 .
+\end{equation}
+Indeed the two gyroscopic coefficients are $2\mu\sqrt{A}=\mu\sqrt{B/A}=1$.
+The negative squared mass in the rotating frame is $-(B-A)\mu^2/A=-t$.
+
+For $\lambda=\ell(\ell+1)$, the longitudinal frequencies are $\ell,\ell+1$.
+The transverse characteristic equation and its roots are
+\begin{align}
+ (\lambda-t-\omega^2)(\lambda-\omega^2)-\omega^2&=0,\nonumber\\
+ \omega_{\ell,\pm}^2&=\lambda+\frac{1-t}{2}\pm\sqrt{\lambda+\frac{(1-t)^2}{4}} .
+ \label{eq:frequency}
+\end{align}
+At $\ell\ge1$, $\lambda-t>0$ and the Hamiltonian is positive definite.
+At $\ell=0$ one must impose both fixed total momenta.
+For example the transverse Hamiltonian reduces from
+$(P_x^2+(P_y-x)^2-tx^2)/2$ at $P_y=0$ to an oscillator of frequency $\mu$.
+The longitudinal one has frequency one.
+The two removed phase coordinates contribute no zero-point energy.
+Only the constant modes of the cyclic momenta have been fixed.
+
+As a check, the angular manifold at constant radius is $S^3/\{\pm1\}$ with a squashed metric.
+The angular Laplacian in the sector $(q,m)$ has lowest eigenvalue
+$[q(q+1)-tm^2]/A$ for integral $q\ge|m|$.
+This follows by writing the round angular Casimir in Euler angles and changing the inverse fiber inertia from $1/A$ to $1/B$.
+The four-dimensional radial oscillator therefore has ground energy
+\begin{equation*}
+ \frac{1+\sqrt{1+4\delta[q(q+1)-tm^2]}}{2}
+ =H(q,m)+\frac{1+\Omega}{2}+O(q^{-1}).
+\end{equation*}
+One can verify the eigenvalue with the radial function $r^\gamma\ee^{-r^2/4}$, $\gamma(\gamma+2)=[q(q+1)-tm^2]/A$.
+This check concerns only spatially constant fields.
+
+\subsection{Flavor ratio and fermions}
+
+For $|\nu|<1$ set $V=\Omega(\partial_\psi-t\nu\partial_\varphi)$.
+Its norm is
+\begin{equation*}
+ |V|^2=\Omega^2 r^2[A(1-t\nu^2)+(B-A)(u-\nu)^2].
+\end{equation*}
+The one nonzero squared mass in the rotating frame is $-t_\nu$ with
+\begin{equation}\label{eq:tnu}
+ t_\nu=\frac{t(1-\nu^2)}{1-t\nu^2},\qquad 1-t_\nu=\Omega^2 .
+\end{equation}
+The antisymmetric blocks of $\nabla V$ come from $\dd V^\flat/2$.
+The radial and velocity directions give rate $1/2$.
+The remaining form at the orbit is
+\begin{equation*}
+ \frac{\Omega r_0^2 B}{2}\,\dd u\wedge(\dd\varphi+t\nu\,\dd\psi).
+\end{equation*}
+It annihilates $V$ and its squared norm is $\Omega^2[a(1-\nu^2)+\nu^2]/4=1/4$.
+Thus the same two blocks \eqref{eq:quad} occur with $t$ replaced by $t_\nu$.
+
+For the tangent fermions use the two-derivative supersymmetric sigma model.
+In a frame invariant under the two angles, the time connection is $\nabla V$, by torsion freeness.
+Each of the two real rotation planes shifts the unit-sphere Dirac frequencies $n=1,2,\ldots$ by $\pm1/2$.
+Their multiplicities are $2n$ per sign.
+There is no level crossing and the pair sums are unchanged.
+The free finite part vanishes by $\zeta(-2)=0$.
+There is no additional R rotation, since both generators are ordinary flavors.
+This step assumes precisely the massless fermions of the two tangent chiral multiplets.
+
+\subsection{Sign}
+
+Write $j=\ell+1/2$ and use $z$ for the parameter $t_\nu$.
+Define
+\begin{align}
+ s_\ell(z)&=\sqrt{2\lambda+1-z+2\sqrt{\lambda(\lambda-z)}},\nonumber\\
+ R_\ell(z)&=j s_\ell(z)-2j^2+z/2,\qquad C(z)=\sum_{\ell\ge0}R_\ell(z).
+ \label{eq:finite}
+\end{align}
+The half-integer subtraction is the analytic finite part of the frequency sum.
+Both $\zeta(-2,1/2)$ and $\zeta(0,1/2)$ vanish.
+The longitudinal frequency sum is exactly $2j$ and has zero finite part.
+This specifies the scheme for the two-derivative calculation, consistent with \cite{PS}.
+
+\begin{theorem}\label{thm:sign}
+For $0<z<1/2$ the series \eqref{eq:finite} is absolutely convergent and
+\begin{equation}\label{eq:sign}
+ \frac{7z}{60}< C(z)<\frac{z}{4} .
+\end{equation}
+\end{theorem}
+\begin{proof}
+The zero layer contributes
+\begin{equation*}
+ R_0=\frac{\sqrt{1-z}-(1-z)}{2}
+ =\frac{z\sqrt{1-z}}{2(1+\sqrt{1-z})}>\frac{z}{5} .
+\end{equation*}
+For $\ell\ge1$ put $D_\ell=(\sqrt{\lambda}-\sqrt{\lambda-z})^2$.
+Then $s_\ell^2=4j^2-2z-D_\ell$ and
+\begin{equation*}
+ -R_\ell=\frac{D_\ell+(2j-s_\ell)^2}{4}.
+\end{equation*}
+Here $\lambda\ge2$, $D_\ell\le z^2/(3\lambda)$, $2z+D_\ell\le25z/12$, and $s_\ell/(2j)\ge9/10$.
+Rationalizing the difference gives
+\begin{equation*}
+ -R_\ell\le\frac{z^2}{\lambda}
+ \left(\frac{1}{12}+\frac{(25/12)^2}{16(1+9/10)^2}\right)
+ <\frac{z^2}{6\lambda}.
+\end{equation*}
+Sum $1/\lambda=1/\ell-1/(\ell+1)$ over the positive layers.
+The lower bound follows from $z/5-z^2/6>7z/60$.
+The upper bound follows from $R_0<z/4$.
+\end{proof}
+
+\begin{statement}[Physical prediction]\label{st:prediction}
+If the parent is an admissible SCFT and the full joint minimum has the moduli space expansion through the one-loop finite part, then every fixed rational $\nu$ with $|\nu|<1$ gives a counterexample to \eqref{eq:weak} in one invariant theory.
+\end{statement}
+\begin{derivation}
+Write $\nu=p/b$ in lowest terms with $b>0$.
+Keep all local fields annihilated by $bF-pQ$.
+On the surviving lattice $(Q,F)=(bn,pn)$ an integral linear combination $cQ+dF$ with $cb+dp=1$ has charge $n$.
+The parent torus is faithful, by the weights of $X_0$ and $X_+$.
+Theorem~\ref{thm:ray} identifies the exact minimum in the new theory.
+The specified matching gives
+\begin{equation}\label{eq:needed}
+ f(n)=n\sqrt{\delta(b^2-tp^2)}+C(t_\nu)+o(1).
+\end{equation}
+By Theorem~\ref{thm:sign} every unit fails on a sufficiently large equal pair.
+The argument uses a single fixed theory and ratio before taking the large-charge limit.
+\end{derivation}
+
+This prediction concerns an explicit proposed parent.
+In particular, the ratio of the two angular metric coefficients follows from the scaling weight of $X$.
+A controlled identification of the \emph{minimum} is still essential.
+A tower with \eqref{eq:needed} supplies only an upper bound.
+
+\section{The protected spectrum at zero flavor charge}\label{sec:short}
+
+There is an algebraic check on possible competitors to \eqref{eq:needed}.
+We use the bulk holomorphic twist of a chiral theory with superpotential, following \cite[Sec.~5.1]{CDG}.
+We state exactly which calculation is internal to that complex.
+
+Let $x,y,z,s$ denote $X_+,X_-,X_0,S$ respectively in this section.
+Their weights $(Q,F)$ are $(1,1),(-1,1),(0,1),(0,-2)$ and their R weights $r_a$ are $\delta,\delta,\delta,\eta$.
+Each letter is a series $a(u)=\sum_{n\ge0}a_n u^n$.
+Use the polynomial algebra on the even modes with an exterior algebra on the odd modes of $\xi_a$.
+The differential vanishes on the even variables and acts coefficientwise by
+\begin{equation}\label{eq:jets}
+ \dd\xi_y=2xs,\qquad \dd\xi_x=2ys,\qquad
+ \dd\xi_z=2zs,\qquad \dd\xi_s=2xy+z^2 .
+\end{equation}
+The odd letter has opposite flavor weights and R weight $1-r_a$.
+Give $a_n$ and $\xi_{a,n}$ spin projections $n$ and $n+1/2$.
+The degree $e=R_{\rm sc}+j_3$ is $r_a+n$ and $3/2-r_a+n$, respectively.
+The differential raises $e$ by $1/2$ and preserves $j_3+R_{\rm sc}/2$.
+The latter is strictly positive on all letters, so each fixed graded piece for the preserved degree is finite.
+
+\begin{theorem}\label{thm:short}
+At $F=0,\ Q=q>0$ the lowest $e$ with nonzero cohomology of \eqref{eq:jets} is
+\begin{equation}\label{eq:short}
+ e_{\min}(q)=q+\frac{3}{8} q^2+2\dist(q/4,\ZZ)^2 .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+The coefficients $f_n=[u^n]x(u)s(u)$ form a regular sequence in every finite prefix.
+Indeed, in the polynomial ring through mode $m$, the common zero locus of $f_0,\ldots,f_m$ is the union of the linear subspaces on which the orders of vanishing of the two truncated series sum to at least $m+1$.
+Its irreducible components have codimension $m+1$.
+Every prefix has the expected codimension, which yields regularity in the polynomial ring by the Cohen--Macaulay property.
+The corresponding Koszul homology is concentrated in exterior degree zero.
+Passing to the filtered union and filtering by the number of other odd letters shows that setting all $\xi_y$ and all $f_n$ equal to zero is a quasi-isomorphism.
+Write $B$ for the resulting ring in the $x,s$ variables alone.
+
+In $B$, the least sum of indices for a nonzero monomial of bidegree $(p,b)$ in $x,s$ is $pb$, with $x_0^p s_p^b\ne0$.
+To see this, dualize at a fixed index sum.
+A dual functional is a polynomial symmetric separately in $u_1,\ldots,u_p$ and $v_1,\ldots,v_b$.
+Its coefficient of $\prod_i u_i^{n_i}\prod_j v_j^{m_j}$ is the value on $\prod_i x_{n_i}\prod_j s_{m_j}$.
+Annihilating every multiple of $f_n$ says that this polynomial vanishes at each $u_i=v_j$.
+It is divisible by $\prod_{i,j}(u_i-v_j)$.
+The product itself is separately symmetric and its coefficient of $\prod_j v_j^p$ is nonzero, proving both claims.
+
+In any surviving monomial write $p,b,l$ for the counts of $x,s,\xi_z$.
+Only $x$ has positive $Q$ after the reduction.
+The two flavor constraints give $p\ge q$ and
+\begin{equation*}
+ 2b+l=q+2n_y+n_z+2n_{\xi_s}\ge q,
+\end{equation*}
+where $n_a$ counts the other letters.
+The index sum of the $l$ identical odd letters is at least $l(l-1)/2$.
+Dropping the remaining positive degrees gives
+\begin{equation*}
+ e\ge \delta q+\eta b+(3/2-\delta)l+qb+l(l-1)/2
+ \ge q+qb+l^2/2 .
+\end{equation*}
+Minimization reduces to integral $0\le b\le q/2$ with $l=q-2b$.
+Completing the square gives \eqref{eq:short}.
+
+For an optimal $b$ take the cochain
+\begin{equation*}
+ x_0^q s_q^b\,\xi_{z,0}\xi_{z,1}\cdots\xi_{z,l-1}.
+\end{equation*}
+It is closed since $x_0^q s_i=0$ for all $i<q$ by the bidegree estimate.
+It has nonzero image in the complex obtained by additionally setting $y,z,\xi_x,\xi_s$ to zero.
+That complex has zero differential.
+The cochain cannot be a boundary.
+\end{proof}
+
+\begin{statement}[Identification with short multiplets]
+Suppose the full graded cohomology of the infrared SCFT agrees with \eqref{eq:jets}.
+Then the smallest dimension among superconformal multiplets subject to shortening at $(Q,F)=(q,0)$ is $e_{\min}(q)-1/2$.
+\end{statement}
+\begin{derivation}
+There are no chiral bottoms here.
+A spin-zero harmonic representative would contain only zeroth even modes, and the required product of $x_0$ and $s_0$ is zero.
+A right shortened bottom of physical spin $j_s$ at $D=j_s+1+r$ has a harmonic representative one supercharge higher, of dimension $D+1/2$.
+The raising-spin component survives the shortening \cite[Sec.~2.1.2]{CDI}.
+A strict long multiplet has no harmonic representative, as at most one supercharge reduces $D-r-j_3$ by one and its primary has $D-r-j_s>1$.
+For the opposite shortening use conjugation followed by the internal Weyl reflection.
+Thus the minimum follows from Theorem~\ref{thm:short}.
+\end{derivation}
+
+The complete graded identification is stronger than equality of an index with a signed generating series.
+With that identification, a linear competing tower must eventually consist of long multiplets.
+
+\section{A test of the complete spectrum}\label{sec:ward}
+
+Return to $Q=q,F=0$ and write $\mu=\sqrt{\delta}$.
+The following criterion uses actual matrix elements on the lightest states.
+It avoids positing an expansion of the minimum as in \eqref{eq:needed}.
+Its spectral assumptions are independent requirements that remain to be verified.
+
+\subsection{A positive spectral measure}
+
+Use radial Poincaré supercharges $\su_\alpha,\bq_\alpha$ and denote radial adjoints by a dagger.
+Normalize their combined anticommutator trace to $8D$.
+For a flavor generator $A$ let $J_A$ be the real linear multiplet bottom and $\chi^A=[\su,J_A]/\sqrt{2}$, with $\widetilde{\chi}^A$ the other chirality.
+At zero time set
+\begin{equation*}
+ B^A_\alpha=\frac{1}{\sqrt{2}}\int\overline{\gamma_n^{\alpha\beta}}\,
+ \chi^A_\beta\,\dd\Omega,
+ \qquad M_A=\int J_A\,\dd\Omega ,
+\end{equation*}
+and use the same definition with tildes.
+Unsmoothed operators here denote finite energy matrix elements.
+Projecting the real linear multiplet transformation \cite[Eq.~(6.12)]{CDFK} radially and taking the trace gives, in an energy eigenstate,
+\begin{equation}\label{eq:trace}
+ \sum_\alpha\langle\{\bq_\alpha,B^A_\alpha\}\rangle=\langle A-M_A\rangle,
+ \qquad
+ \sum_\alpha\langle\{\su_\alpha,\widetilde{B}^A_\alpha\}\rangle=\langle -A-M_A\rangle .
+\end{equation}
+The scalar derivative term in each trace is $[D,M_A]-M_A$ before taking the expectation.
+The minus sign comes from the scaling dimension one of $J_A$.
+The vector sign is fixed by the free-field convention $J_A=\bar{Z} Z$, $j_0=-\ii(\bar{Z}\dot{Z}-Z\dot{\bar{Z}})$.
+Assume the standard graded Ward identities on the common domain of energy states and smeared fields.
+
+For a normalized ground vector $\Psi$ of energy $E$ in the sector, write $H=D-E$ there.
+For each odd matrix $B$ use the vector $(B\Psi,\overline{B^\dagger\Psi})$ in the sum of the sector and its conjugate.
+Its squared norm, when finite, is $\langle\{B^\dagger,B\}\rangle$.
+In this double space use the signed frequency
+\begin{equation*}
+ K=(H+1/2)\oplus\overline{(-H+1/2)} .
+\end{equation*}
+Take the four rows of
+\begin{equation*}
+ B^+=\mu B^Q-\delta B^F,\qquad
+ B^-=-\mu\widetilde{B}^Q-\delta\widetilde{B}^F ,
+\end{equation*}
+and denote their double vectors by $b_i$.
+The corresponding rows $s_i$ of $\bq^\dagger,\su^\dagger$ have support precisely within $K=0$.
+Define $N_q$ as half the sum of the spectral measures of $s_i/2-b_i$ for $|K|$.
+For a nonnegative weight $F$ with $F(0)=1$ put
+\begin{equation*}
+ W_q(F)=\frac{1}{2}\sum_i\|F(|K|)^{1/2} b_i\|^2-\delta\langle M_F\rangle .
+\end{equation*}
+In $M_F$ the subscript is the flavor generator.
+Then
+\begin{equation}\label{eq:square}
+ E-\mu q+W_q(F)=\int_{[0,\infty)}F(w)\,\dd N_q(w).
+\end{equation}
+To prove this, expand the squares on a finite energy cutoff including $K=0$.
+The crossed terms are given by \eqref{eq:trace} and the two $M_Q$ terms cancel.
+Pass to the limit by positivity.
+One cannot use a subtracted finite part of an infinite anticommutator as an upper bound for a smeared positive sum.
+
+\subsection{A comparison involving four neutral densities}
+
+We give an independent spectral estimate.
+The measures allowed by the lemma can have continuous support and need not be the measures of \eqref{eq:quad}.
+Take $\ell\ge1$, $j=\ell+1/2$, $\lambda=\ell(\ell+1)$, $L=\sqrt{\lambda}$.
+For each of the $2j$ real spherical harmonics take two sets of data, labeled by $\tau=0,t$.
+Write $U=(u,b)^{\mathsf T}$ for either set.
+The entries are square-integrable vectors over a measure $\dd\alpha(\omega)$ on $\omega\ge0$, possibly with common multiplicity.
+Only the real Gram matrix is used.
+Assume the bounds
+\begin{equation}\label{eq:moment}
+ 2\int\omega\,\operatorname{Re}(UU^\dagger)\,\dd\alpha
+ =\begin{pmatrix}1&0\\0&\kappa\end{pmatrix},\quad
+ 0\le\kappa\le1,\qquad
+ 2\int\omega^3|u|^2\,\dd\alpha\le\lambda+C_* ,
+\end{equation}
+with $C_*$ uniform.
+The intended pairs $(u,Lb)$ are the radial fluctuation with $Q$ density and the shape fluctuation with $F$ density.
+In the parent the normalized fields in these pairs, projected onto a real unit harmonic, are
+\begin{equation*}
+ \frac{1}{\sqrt{q}}
+ \left(\frac{J_F}{2A r_*},\frac{j^Q_0}{\sqrt{A}\,r_*}\right),
+ \qquad
+ \frac{1}{\sqrt{q}}
+ \left(\frac{J_Q}{\sqrt{A}\,r_*},\frac{j^F_0}{\sqrt{B}\,r_*}\right),
+ \qquad r_*^2=\mu/\pi.
+\end{equation*}
+Taking these as limiting vectors is an extra assumption.
+The accompanying calculations describe a route to \eqref{eq:moment} using local flat-vacuum data.
+
+For $\sigma=\pm1$ put $r_\sigma=j+\sigma/2$ and define
+\begin{align}
+ z_\sigma&=\frac{u-\sigma\omega b/L}{\sqrt{2}},&
+ h_\sigma&=\frac{(\omega+\sigma)u-\sigma Lb}{\sqrt{2}},\nonumber\\
+ k_\sigma&=\frac{\ell|h_\sigma-(\ell+1)z_\sigma|^2
+       +(\ell+1)|h_\sigma-\ell z_\sigma|^2}{4j},&
+ w_\sigma&=2j+\omega-r_\sigma .
+ \label{eq:kernels}
+\end{align}
+Write $N_\ell^*$ for the sum over the layer and both signs of the pushforwards of $k_\sigma\,\dd\alpha$ under $\omega\mapsto w_\sigma$.
+Also write $V_\ell=\sum_m\int|u_{\ell m,t}|^2\,\dd\alpha$ for the shape variance in that layer.
+The shifts $w_\sigma$ are the two spinor couplings of a bosonic response at energy $\omega$.
+In the quadratic model, $Lb=\dot{v}+u$ for the phase $v$, and $\partial_0(Lb)=\Delta v$ by current conservation.
+Thus $v=-\ii\omega b/L$ on the energy component, giving the two polarizations in \eqref{eq:kernels}.
+We do not impose $h_\sigma=\omega z_\sigma$ in the following theorem.
+
+\begin{theorem}[Filtered comparison]\label{thm:window}
+Let $F_a(w)=(1+a^2w^2)^{-1}$.
+If $\sum_{\ell\ge1}\int F_a\,\dd N_\ell^*$ is finite for all sufficiently small $a>0$, then $\sum_{\ell\ge1}F_a(2j)V_\ell$ is finite and
+\begin{equation}\label{eq:filter}
+ \liminf_{a\downarrow0}\sum_{\ell\ge1}
+ \left\{\int F_a\,\dd N_\ell^*-
+ F_a(2j)\left[1+\frac{t}{2}(V_\ell-1)\right]\right\}
+ \ge\sum_{\ell\ge1}R_\ell(t).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Define the positive matrix $M_\tau$ and the two auxiliary matrices
+\begin{align*}
+ M_\tau&=\begin{pmatrix}\lambda+1-\tau&-L\\-L&\lambda\end{pmatrix},
+ &D_\tau&=\omega I-\sqrt{M_\tau},\\
+ B_\tau&=\sqrt{M_\tau}-\frac{\lambda}{j}I+
+ \frac{L}{2j}\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\end{align*}
+A pointwise expansion gives
+\begin{equation}\label{eq:matrix}
+ k_++k_- -\frac{\tau}{2}|u|^2
+ =\frac{1}{2}|D_\tau U|^2+\omega U^\dagger B_\tau U .
+\end{equation}
+In fact the sums of the squared $h_\sigma$ and $z_\sigma$ norms are $\omega^2|u|^2+|u-Lb|^2$ and $|u|^2+\omega^2|b|^2/\lambda$.
+The real cross sum equals $\omega(|u|^2+|b|^2-\operatorname{Re}\langle u,b\rangle/L)$.
+
+Since $\sqrt{M_0}=(M_0+\lambda I)/(2j)$, monotonicity of the matrix square root gives
+\begin{equation}\label{eq:b}
+ B_\tau\le B_0=\operatorname{diag}(1/(2j),0).
+\end{equation}
+The sign of the second diagonal entry permits a loss of spectral weight in the energy sum for the phase momentum.
+Indeed \eqref{eq:moment} gives
+\begin{equation*}
+ \int\omega U^\dagger B_\tau U\,\dd\alpha
+ \ge\frac{1}{2}\tr B_\tau=\frac{1}{2}s_\ell(\tau)-\frac{\lambda}{j}.
+\end{equation*}
+After summing over $4j$ pairs the unfiltered layer difference in \eqref{eq:filter} is at least $R_\ell(t)$.
+
+We need an estimate uniform in the filter scale.
+Set $d_\sigma=\omega-r_\sigma$ and $L_\sigma=F_a(2j+d_\sigma)/F_a(2j)$.
+Consider
+\begin{equation*}
+ \mathcal{E}=\sum_\sigma L_\sigma k_\sigma
+ -\frac{\tau}{2}|u|^2-\omega U^\dagger B_\tau U .
+\end{equation*}
+We bound the integrated negative part by $O(j^{-3})$ for each pair at large $j$.
+Fix a sufficiently large constant $K_0$.
+
+On $|\omega-j|\le K_0$, $|L_\sigma-1|\le C|d_\sigma|/j$.
+Here $\sqrt{k_\sigma}\le C|U|$ because the coefficients in $h_\sigma-r_\pm z_\sigma$ are bounded.
+Also $|d_\sigma|\sqrt{k_\sigma}\le C|D_0 U|$.
+To see this, split $U$ into the eigenspaces of $\sqrt{M_0}$ with eigenvalues $r_\sigma$ and $r_{-\sigma}$.
+For the first component use the preceding estimate.
+For the second, $b=\sigma L u/r_{-\sigma}$, so both $z_\sigma,h_\sigma$ vanish at $\omega=r_{-\sigma}$.
+The derivatives of the two rows in \eqref{eq:kernels} are bounded.
+This proves the estimate.
+Since $\|\sqrt{M_0}-\sqrt{M_\tau}\|\le C/j$, \eqref{eq:matrix} and Young's inequality give
+\begin{equation*}
+ \mathcal{E}\ge\frac{1}{2}|D_\tau U|^2-
+ \frac{C}{j}\left(|D_\tau U|+j^{-1}|U|\right)|U|
+ \ge-C' j^{-2}|U|^2 .
+\end{equation*}
+The square-root estimate follows from the Sylvester equation for their difference and the lower bound $c j$ on both square roots.
+The central interval has $\int |U|^2\,\dd\alpha=O(1/j)$ by \eqref{eq:moment}.
+
+Elsewhere in $0\le\omega\le2j$, both $L_\sigma$ are bounded below by a positive constant.
+By \eqref{eq:matrix} at $\tau=0$, $k_++k_-\ge|D_0 U|^2/2$.
+Since $|D_0 U|\ge(K_0-1/2)|U|$, \eqref{eq:b} implies $\mathcal{E}\ge0$ when $K_0$ is large enough.
+Finally, at $\omega>2j$, $L_\sigma\ge c j^2/\omega^2$ and $|D_0 U|\ge c'\omega|U|$.
+Thus $\mathcal{E}\ge c''j^2|U|^2-C(\omega/j)|u|^2$.
+Negativity requires $\omega\ge c_0 j^3$ and its integral is bounded by
+\begin{equation*}
+ \frac{C}{j}\int_{\omega\ge c_0 j^3}\omega |u|^2\,\dd\alpha
+ \le\frac{C'}{j^7}\int\omega^3|u|^2\,\dd\alpha=O(j^{-5}).
+\end{equation*}
+
+Multiplying back by $F_a(2j)$ and summing over the layer now bounds the filtered difference from below by $F_a(2j)R_\ell(t)-O(j^{-2})$.
+This is a summable lower bound.
+It also implies the variance summability assertion since $1+t(V_\ell-1)/2\ge1-t/2>0$.
+Apply monotone convergence within each layer and Fatou's lemma over the layers to obtain \eqref{eq:filter}.
+\end{proof}
+
+\subsection{A sufficient condition for failure}\label{sec:condition}
+
+Here is one precise interface between the comparison and the exact problem.
+It separates the lower bound from the single diagonal quantity that still needs ultraviolet control.
+
+\begin{theorem}[Conditional counterexample]\label{thm:conditional}
+Suppose the parent in Section~\ref{sec:model} is admissible, has the Ward identities in Section~\ref{sec:ward}, and satisfies $\liminf f(q)/q\le\mu$ in its $F=0$ sector.
+Assume that any sequence of ground states with $q\to\infty$ and $E\le\mu q$ has a subsequence with the following properties.
+\begin{enumerate}
+ \item The measures $N_q$ obey a lower bound on nonnegative continuous tests of compact support,
+ \begin{equation}\label{eq:domination}
+ \liminf_{q\to\infty}\int b\,\dd N_q
+ \ \ge\ \int b\,\dd N_0^*+\sum_{\ell\ge1}\int b\,\dd N_\ell^* .
+ \end{equation}
+ Here the nonzero layers satisfy \eqref{eq:moment}--\eqref{eq:kernels}, and the nonnegative measure $N_0^*$ has mass at least $1/2+(1+\mu^2)/(4\mu)$.
+ \item For every sufficiently small $a>0$, $\limsup_q W_q(F_a)$ is finite.
+ With $V_0=1/(2\mu)$, assume
+ \begin{equation}\label{eq:diagonal}
+ \limsup_{a\downarrow0}\left\{
+ \limsup_{q\to\infty} W_q(F_a)
+ -\sum_{\ell\ge0}F_a(2j)\left[1+\frac{t}{2}(V_\ell-1)\right]
+ \right\}< C(t).
+ \end{equation}
+\end{enumerate}
+Then the $F$-invariant theory violates \eqref{eq:weak} for every $k$.
+\end{theorem}
+
+\begin{proof}
+A valid $k$ would give such a sequence by Lemma~\ref{lem:fekete}.
+By \eqref{eq:square}, $W_q(F_a)\ge\int F_a\,\dd N_q$.
+Using \eqref{eq:domination} and nonnegative compactly supported approximations to $F_a$ proves the summability hypothesis of Theorem~\ref{thm:window}.
+Apply that theorem and use the identity
+\begin{equation*}
+ \frac{1}{2}+\frac{1+\mu^2}{4\mu}
+ =1+\frac{t}{2}(V_0-1)+R_0(t).
+\end{equation*}
+The left side of \eqref{eq:diagonal} must be at least $C(t)$.
+\end{proof}
+
+The two assumptions have different roles.
+The lower bound \eqref{eq:domination} asks for some of the positive intermediate states.
+In the tangent system a spinor of orbital angular momentum $\ell$ couples to total spins $\ell\pm1/2$.
+The partial traces of those projections are $(2\ell+2)/(2\ell+1)$ and $2\ell/(2\ell+1)$.
+The squared current amplitude and the definition of $N_q$ each contribute a factor $1/2$, giving the two weights in \eqref{eq:kernels}.
+In the full parent one needs control of the current superpartners acting on the density states, including the order of the energy projections.
+For example the leading fermion residue, after division by $\sqrt{q}$, does not decide this order-one statement.
+
+For the diagonal comparison \eqref{eq:diagonal}, write $m_A$ for the moment map of a flavor generator $A$ in a smooth vacuum, with $m_F=Ar^2$ and $m_Q=Ar^2u$.
+Let $A_c=\delta F+c\mu Q$, $c=\pm1$.
+In the Kähler metric the inverse-metric Gram of the two holomorphic differentials is
+\begin{equation}\label{eq:contact}
+ \langle\partial m_{A_c},\partial m_{A_d}\rangle
+ =\mathbf1_{c=d}\,m_{A_c}+cd\,\frac{t}{8\delta}r^2 u^2 .
+\end{equation}
+In fact the symplectic pairing vanishes because the flows commute.
+The real metric pairing of the two Killing fields divided by two gives \eqref{eq:contact} directly from \eqref{eq:metric}.
+After removing the linear moment term, the first surviving Taylor term at the equator is $t x^2/2$ for $c=d$.
+This fixes the shape coefficient in the proposed matching.
+
+In the quadratic ground state,
+\begin{equation*}
+ V_\ell=j(M_t^{-1/2})_{11}\quad(\ell\ge1),\qquad
+ \frac{t}{2}\sum_{\ell\ge0}(V_\ell-1)=-tC'(t).
+\end{equation*}
+The first identity follows from the frequency matrix or the elementary covariance of a harmonic oscillator.
+The second follows by differentiating each ground energy with respect to the coefficient $-t/2$ of the shape square.
+Differentiation is allowed since the derivative of the subtracted tail in \eqref{eq:finite} is $O(1/\lambda)$ uniformly on compact subintervals.
+This also follows by differentiating the rationalized bounds in the proof of Theorem~\ref{thm:sign}.
+The layer $\ell=0$ uses the fixed-momentum oscillator.
+
+\begin{remark}[An unresolved contact term]
+The identity \eqref{eq:contact} holds in a static smooth vacuum.
+Promoting it to a statement about a short time product in the large-charge state is precisely a matching problem.
+Even in a free theory a bilinear spinor operator can create a scalar and a spinor from the vacuum, giving infinitely many positive spectral weights.
+Dropping a power divergence in that sum need not preserve a Ward inequality.
+The first term in the subtraction in \eqref{eq:diagonal} is of order $1/a$.
+Its coefficient does not determine the finite remainder.
+\end{remark}
+
+\section{Rigidity of the limiting density spectrum}\label{sec:rigidity}
+
+The comparison has a further consequence.
+A finite upper bound of either sign in \eqref{eq:diagonal} severely restricts the allowed one-particle measures.
+This section states an independent version of the result, making explicit the locality and low-harmonic information it uses.
+
+Assume the data of Theorem~\ref{thm:window} are rotation invariant within each angular layer.
+Use $p=Lb$, $h_u=0$, $h_p=1$, and the real spectral matrix
+\begin{equation*}
+ \dd\nu_\ell=2\omega\,\operatorname{Re}
+ \left[\begin{pmatrix}u\\p\end{pmatrix}
+ \begin{pmatrix}u\\p\end{pmatrix}^{\dagger}\right]\dd\alpha .
+\end{equation*}
+Use the notation separately for each block.
+At $\ell=0$ let $p=0$ and let the $u$ entry be a probability measure with finite second moment.
+A matrix of measures is called causal here if the sphere kernel whose harmonic multipliers are its cosine transforms is supported at angular distance at most $|s|$ at time difference $s$.
+For Hermitian fields this property of the real symmetric energy-weighted measures comes from the time derivative of the commutator and symmetrization.
+It is retained under polynomials in $-\partial_s^2$ and $-\Delta$.
+
+\begin{theorem}[Causal rigidity]\label{thm:rigidity}
+Assume \eqref{eq:domination} on a sequence with $E\le\mu q$.
+Assume the finite upper bounds in Theorem~\ref{thm:conditional}, with the right hand side of \eqref{eq:diagonal} replaced by any finite constant.
+Suppose both spectral matrices are causal and the following conditions hold.
+\begin{enumerate}
+ \item The longitudinal $\kappa$ is one.
+ At $\ell=1$ the longitudinal sum $u+p$ has support only at $\omega=1$ in the energy-weighted space.
+ \item The transverse zero mode has energy-weighted measure $\delta_\mu$.
+ \item In the transverse block, a local spatial current $\mathbf j$ satisfies $\dot{p}=\operatorname{div}\mathbf j$ in the spectral representation.
+ Its energy-weighted measure is purely longitudinal, meaning it annihilates divergence-free test vector fields.
+ The energy-weighted cosine kernel of $\dot{\mathbf j}-\nabla(p-u)$ is causal.
+\end{enumerate}
+Then for each nonzero layer and block the normalized matrix $2\omega\,\operatorname{Re}(UU^\dagger)\dd\alpha$ is exactly the spectral resolution of $\sqrt{M_\tau}$.
+The longitudinal zero mode has energy-weighted measure $\delta_1$.
+\end{theorem}
+
+\begin{proof}
+Keeping the square in \eqref{eq:matrix} when taking the lower limit by Fatou gives
+\begin{equation}\label{eq:defect}
+ \sum_{\ell\ge1}j e_\ell<\infty,\qquad
+ e_\ell=\int|D_\tau U|^2\,\dd\alpha
+\end{equation}
+in each block.
+The finite upper bound suffices for this step by the same comparison as in Theorem~\ref{thm:conditional}.
+
+Introduce the two local residuals
+\begin{equation*}
+ r_u=(\omega^2-\lambda-1+\tau)u+p,\qquad
+ r_p=(\omega^2-\lambda)p+\lambda u .
+\end{equation*}
+At zero angular momentum the residuals are understood directly with respect to the energy-weighted measure, with $r_p=0$.
+Let $G_{ab,\ell}(\epsilon)$ be their real Gram matrix in the energy-weighted space with multiplier $|\widehat{g}(\epsilon\omega)|^2$, where $g$ is smooth, real, even, compactly supported, and of integral one.
+Its spatial kernel is supported at distance at most $C_g\epsilon$ by causality.
+Since
+\begin{equation*}
+ (r_u,r_p/L)^{\mathsf T}=(\omega I+\sqrt{M_\tau})D_\tau U,
+\end{equation*}
+for $k\ge1$, $j_k=k+1/2$,
+\begin{equation}\label{eq:boundG}
+ |G_{ab,k}(\epsilon)|\le C j_k^{h_a+h_b}
+ (\epsilon^{-3}+j_k^2/\epsilon)e_k .
+\end{equation}
+The zero-layer entry $G_{uu,0}$ is $O(1+\epsilon^{-2})$ by the finite second moment.
+
+Fix the first point at the north pole.
+To compare a multiplier at $\ell$ with the constant one, pair its kernel with $P_\ell(\cos\theta)-1$ and insert a smooth cutoff equal to one on the support, vanishing for $\theta>C'\epsilon$.
+Here $P_\ell$ is the Legendre polynomial.
+The Legendre coefficients of the test, including the dimension factor $2k+1$, are bounded by
+\begin{equation*}
+ C_{\ell,N}j_k\epsilon^4(1+j_k\epsilon)^{-N}.
+\end{equation*}
+Indeed the scaled test and its derivatives are $O_\ell(\epsilon^2)$ and the area is $O(\epsilon^2)$.
+Repeated integrations by parts with the sphere Laplacian give the decay.
+For the test $P_\ell-1-\lambda(P_1-1)/2$ the quadratic term also cancels, gaining two further powers of $\epsilon$.
+Combining these estimates with \eqref{eq:defect} and \eqref{eq:boundG} gives
+\begin{align}
+ G_{uu,\ell}-G_{uu,0}&=O_\ell(\epsilon),\nonumber\\
+ G_{up,\ell}&=o_\ell(1),\label{eq:resbounds}\\
+ G_{pp,\ell}-\lambda G_{pp,1}/2&=O_\ell(\epsilon).\nonumber
+\end{align}
+In the middle line $G_{up,0}=0$ and the remaining summand is bounded by $C j_k e_k$ times a bounded function of $j_k\epsilon$ vanishing at zero.
+No a priori fifth moment is needed.
+
+In the longitudinal block at $\ell=1$, the sum $r_u+r_p=(\omega^2-1)(u+p)$ vanishes.
+Thus $G_{uu,1}=G_{pp,1}=-G_{up,1}\to0$.
+Equation~\eqref{eq:resbounds} gives vanishing of both diagonal residuals at every fixed layer.
+In the transverse block $G_{uu,0}=0$, so $r_u=0$ there and at every other layer by Fatou.
+
+For the remaining transverse residual, put $\mathbf V=\dot{\mathbf j}-\nabla(p-u)$.
+It is purely longitudinal and $\operatorname{div}\mathbf V=-r_p$.
+Its smoothed energy-weighted kernel on normalized gradient harmonics therefore has multipliers $G_{pp,k}/\lambda_k$.
+Fix a north pole $y_0$ and a unit tangent vector $a$.
+The fields
+\begin{equation*}
+ F(y)=\nabla(a\cdot y),\qquad K(y)=(y_0\times a)\times y
+\end{equation*}
+have the same value and zero covariant derivatives at $y_0$.
+The second is a divergence-free Killing field.
+Applying the kernel to $F$ at $y_0$ is thus equivalent to applying it to the localized difference $F-K$.
+The first field is a gradient of degree one.
+The same coefficient estimate applies, by the vector harmonic addition bound and integration by parts with the Hodge Laplacian.
+The factor $j_k^2$ in \eqref{eq:boundG} is canceled by $\lambda_k$, so
+\begin{equation*}
+ G_{pp,1}/2\le
+ C_N \epsilon^4\sum_{k\ge1}j_k(1+j_k\epsilon)^{-N}
+ (\epsilon^{-3}+j_k^2/\epsilon)e_k=O(\epsilon).
+\end{equation*}
+Equation~\eqref{eq:resbounds} and Fatou now give $r_p=0$ in this block as well.
+
+The total mass of the transverse $pp$ entry is a polynomial in $\lambda$ of degree at most one.
+Indeed the zero-time causal kernel is supported on the diagonal.
+A rotation-invariant point-supported distribution at a pole is a polynomial in the Laplacian, as follows by taking invariant principal symbols inductively.
+The growth bound $\kappa\lambda\le\lambda$ controls its degree, and its value at $\lambda=0$ is zero.
+Hence $\kappa$ is constant over the positive layers.
+The residual equations force $U$ to be an eigenvector of $M_\tau$ with eigenvalue $\omega^2$.
+Its integrated energy-weighted Gram matrix must commute with $M_\tau$.
+Since $L>0$, \eqref{eq:moment} then forces $\kappa=1$.
+Each of the two one-dimensional eigenspaces consequently has its unit projection as its weight.
+At $\ell=0$ the equation for the longitudinal $r_u$ determines the frequency one.
+\end{proof}
+
+The assumptions isolate real information.
+In the proposed application the longitudinal combination at $\ell=1$ is the energy density, whose first harmonic is a global conformal generator.
+The shape zero mode is related by the internal raising generator to the neighboring charge.
+The condition on the divergence-free part is essential to the argument.
+For example on scalars and one-forms a wave system with spatial operator
+\begin{equation*}
+ \begin{pmatrix}\Delta_0+1-t&-\dd^*\\-\dd&\Delta_1+\beta\end{pmatrix},
+ \qquad \beta>0 ,
+\end{equation*}
+where the Hodge Laplacians are nonnegative, has finite propagation speed.
+On the gradient harmonics its matrix is $M_t+\operatorname{diag}(0,\beta)$.
+The spectral resolution of its positive square root satisfies \eqref{eq:moment}, $r_u=0$ and \eqref{eq:defect}, since the square-root change is $O(1/j)$ and $e_\ell=O(j^{-3})$.
+Yet $r_p=\beta p$.
+This example concerns the moment constraints alone.
+In the accompanying work the complementary angular channels of the current multiplet are used to test for the missing vector contribution.
+
+\section{What remains open}\label{sec:open}
+
+There are two independent questions about the proposed counterexample.
+
+\paragraph{Construction.}
+The infrared model \eqref{eq:super} is a specific interacting candidate studied in the bootstrap literature.
+The analysis here supplies no construction with all the graded Wightman, conformal, current and norm-convergent OPE properties of the Atlas statement.
+Theorem~\ref{thm:ray} preserves those properties once they hold for the parent.
+
+\paragraph{Control of the minimum.}
+Assuming that parent, Theorem~\ref{thm:classical} addresses nonuniformity and the second branch within the specified classical action.
+Theorem~\ref{thm:sign} addresses the entire quadratic finite part.
+Neither controls an unforeseen lower family of long multiplets.
+One route is to justify \eqref{eq:needed} by a uniform comparison of the quantum Hamiltonian with the moduli description.
+A second route is to verify the one-sided slope and the response hypotheses of Theorem~\ref{thm:conditional}.
+The proof of the latter would tolerate a finite matching loss strictly smaller than $C(t)$.
+
+At the level of moduli space power counting, $r_0^2$ grows as $q$ while angular velocities stay finite.
+A local term of derivative order $k$ in three dimensions scales as $q^{3-k}$ on this background.
+Curvature counts as two derivatives.
+Analytic covariant scalar terms with three derivatives require an antisymmetric contraction, which vanishes on the spatially uniform trajectory on the round static cylinder.
+The usual prediction is therefore the one-loop term of Section~\ref{sec:casimir}.
+This argument concerns a local expansion near a smooth orbit.
+The needed uniform result includes the order of the ultraviolet and charge limits and applies to whatever state minimizes the two charges.
+Establishing such a result or an unconditional alternative is still necessary to settle the original conjecture.
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{atlas}
+\href{https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/93-cft-weak-charge-superadditivity.md}{Weak charge superadditivity in unitary CFTs},
+\emph{Theoretical Physics Research Atlas}, problem 93, version \texttt{a722fed}.
+\bibitem{CRS}
+G.~Cuomo, L.~Rastelli and A.~Sharon,
+\emph{Moduli Spaces in CFT: Large Charge Operators},
+\arx{2406.19441v2}.
+\bibitem{SW}
+A.~Sharon and M.~Watanabe,
+\emph{A counterexample to the CFT convexity conjecture},
+\arx{2301.08262v3}.
+\bibitem{CFGMR}
+T.~Cohen, I.~Fadakar, A.~Gomes, A.~Monin and R.~Rattazzi,
+\emph{Superadditivity at Large Charge}, \arx{2503.16603v1}.
+\bibitem{PS}
+F.~K.~Popov and A.~Sharon,
+\emph{Towers of Operators in CFTs and Convexity Bounds at Large Charge},
+\arx{2607.28726v1}.
+\bibitem{CIPY}
+S.~M.~Chester, L.~V.~Iliesiu, S.~S.~Pufu and R.~Yacoby,
+\emph{Bootstrapping $O(N)$ Vector Models with Four Supercharges in $3\le d\le4$},
+\arx{1511.07552v1}.
+\bibitem{CDG}
+K.~Costello, T.~Dimofte and D.~Gaiotto,
+\emph{Boundary Chiral Algebras and Holomorphic Twists},
+\arx{2005.00083}.
+\bibitem{CDI}
+C.~C\'ordova, T.~T.~Dumitrescu and K.~Intriligator,
+\emph{Multiplets of Superconformal Symmetry in Diverse Dimensions},
+\arx{1612.00809}.
+\bibitem{CDFK}
+C.~Closset, T.~T.~Dumitrescu, G.~Festuccia and Z.~Komargodski,
+\emph{Supersymmetric Field Theories on Three-Manifolds},
+\arx{1212.3388v3}.
+\end{thebibliography}
+
+\end{document}
