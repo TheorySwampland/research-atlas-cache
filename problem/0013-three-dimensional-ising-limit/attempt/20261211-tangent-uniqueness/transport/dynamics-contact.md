@@ -201,7 +201,7 @@ $$
      \le\liminf_h E\int g(Z_h^+-Z_h^-)\,d\nu
      \le C\liminf_h E\int g\, H_h K_h/A_Y(h) .
 $$
-末步用 $\nu\le H$ 和 $U_h^+-U_h^-=K_h/A_Y(h)$，把 $g$ 移过卷积的误差只须在 $F'$ 有界时支付 $O_g(h)E\nu(\operatorname{supp}g+B_1)$，邻域可取任何固定的小宽度。互换两层得到 (12) 第一式。若保留 $F'$ 的有界性，还得到在每个充分小尺度的厚度下盖
+末步用 $\nu\le H$ 和 $U_h^+-U_h^-=K_h/A_Y(h)$，把 $g$ 移过卷积的误差只须在 $F'$ 有界时支付 $O_g(h)E\nu(\operatorname{supp}g+B_{\delta_g})$，邻域可取留在 $O$ 内的任何固定小宽度 $\delta_g$。互换两层得到 (12) 第一式。若保留 $F'$ 的有界性，还得到在每个充分小尺度的厚度下盖
 $$
     \liminf_h E\int g(y)\min\left(1,
               \frac{K(B_{2h}(y))}{h^3 A_Y(h)}\right)d\nu(y)

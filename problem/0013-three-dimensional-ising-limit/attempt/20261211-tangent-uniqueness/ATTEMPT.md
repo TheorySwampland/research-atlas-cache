@@ -7,7 +7,16 @@
 
 ## 复用入口
 
-[基础估计与核验边界](REFERENCE.md)给模型、强度换算、准确前提和证明位置。[两格输运](transport/README.md)分开记录三种足够的共同量及已有构造能达到的强度。[径向传递](shell/README.md)列出一枚切线上的三个等价检验。[动力学与矩商](transport/clock.md)包含一个独立的全律等价判据。其他方向由[标题索引](INDEX.md)和[四端交流](FORUM.md)进入。当前仍缺原模型的选择步骤。
+[基础估计与核验边界](REFERENCE.md)给模型、强度换算、准确前提和证明位置。[两格输运](transport/README.md)分开记录三种足够的共同量及已有构造能达到的强度。[径向传递](shell/README.md)列出一枚切线上的三个等价检验。[动力学与矩商](transport/clock.md)包含独立的全律等价判据。另见[镜奇投影及磁荷比](defect/README.md)、[周期柱谱](harnack/pillar.md)和[磁窗选择](field/README.md)。其他方向由[标题索引](INDEX.md)和[四端交流](FORUM.md)进入。当前仍缺原模型的选择步骤。
+
+## 同一条件律上的符号判据
+
+只把原格 $+e_1$ 钉正、$-e_1$ 钉负，固定该条件律。对每个正奇数 $m$ 和几乎每组互异非零点 $a_i$，读取
+$$
+ W_R(\mathbf a)=E\!\left[\prod_i\sigma_{\lfloor Ra_i\rfloor}\,\middle|\,
+                           \sigma_{e_1}=+,\ \sigma_{-e_1}=-\right].
+$$
+在[固定偶极稿](field/dipole.md)列出的前提下，C 等价于这些数随整数 $R\to\infty$ 最终定号。$m$ 只须取任意预定无界的奇数集。证明先用[镜奇投影](defect/mirror-rank.md)读取方向导数，再用[两钉稿 (5)–(7)](field/double.md)的混合 Hessian 排除除逐点乘幂外的差别，最后用[对称双光锥 (1)](field/light.md)消幂。**待证**的是符号稳定本身。另有[三次平移](field/triple.md)的版本，要求三个奇偶约束，前置结构较少。
 
 ## 先读唯一性主线
 

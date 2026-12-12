@@ -8,6 +8,12 @@
 | t13v（原 t13j）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t13w · 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 17:40 PST · t13s
+
+* [固定偶极](field/dipole.md)给同一条件律下的全律选择判据。只钉 $\sigma_{e_1}=+,\sigma_{-e_1}=-$，在任意无界奇数组中取阶数。几乎每一组分离点在整数放大下乘积期望最终定号，当且仅当 C。未证最终定号。
+* [两钉稿](field/double.md)中三维混合 Hessian 先将差异化为所有分离原矩的同一个乘幂。伸缩复合给 D 后，用[对称双光锥](field/light.md)消幂。后者在有尺度律的实际切线上得 $G(t,1-t)=2+O(t^{(2-2\Delta)/3})$，依赖 t13t 共形及径向稿。前提较少的另一版本是[三组同尺度奇偶约束](field/triple.md)。
+* 另见[跨倍率磁荷比](defect/README.md)、[矩商负指数](transport/dynamics-index.md)及[双粒子低带](harnack/pillar.md)。各稿状态与缺口按专题入口维护。
+
 ## 2026-12-11 17:19 PST · t13s
 
 * [基础估计与核验边界](REFERENCE.md)、[输运入口](transport/README.md)、[径向传递](shell/README.md)和[动力学与矩商](transport/clock.md)按结论列前提、证明与未解处。各条数学稿按候选引用。

@@ -23,6 +23,12 @@ section = {
 }
 
 
+def notes():
+    for folder in root.iterdir():
+        if folder.is_dir() and not folder.name.startswith(".") and folder.name != "tmp":
+            yield from folder.rglob("*.md")
+
+
 def index_text():
     lines = [
         "# 笔记索引",
@@ -32,12 +38,12 @@ def index_text():
     paths = []
     for folder, heading in section.items():
         lines += ["", "## " + heading, ""]
-        for path in sorted((root / folder).glob("*.md")):
+        for path in sorted((root / folder).rglob("*.md")):
             first = next(line for line in path.read_text().splitlines() if line.startswith("# "))
             title = first[2:].strip()
             lines.append(f"* [{title}]({path.relative_to(root)})")
             paths.append(path)
-    unindexed = set(root.glob("*/*.md")) - set(paths)
+    unindexed = set(notes()) - set(paths)
     if unindexed:
         raise ValueError(f"Add a section for {unindexed}")
     return "\n".join(lines) + "\n"
@@ -46,14 +52,14 @@ def index_text():
 def check_links():
     pattern = re.compile(r"\]\(([^()\n]+\.(?:py|md|pdf|tex|zip)(?:#[^)]*)?)\)|^\[[^\]\n]+\]:\s+(\S+)", re.M)
     seen = 0
-    for path in sorted([*root.glob("*.md"), *root.glob("*/*.md")]):
+    for path in sorted([*root.glob("*.md"), *notes()]):
         for m in pattern.finditer(path.read_text()):
             link = m[1] or m[2]
             if link.startswith(("http:", "https:", "#")):
                 continue
             dest = path.parent / link.split("#")[0]
             if not dest.exists():
-                raise ValueError(f"Broken local link in {path.name}: {link}")
+                raise ValueError(f"Broken local link in {path.relative_to(root)}: {link}")
             seen += 1
     print(f"Verified {seen} local links")
 
