@@ -36,3 +36,5 @@
 [两电流的多数表决](FORUM.md#两份电流共用一棵树)给任意固定深度下的逐图正性和一路下盖。另有[量化单面判据](conic/normal.md)及[闭角速度](tilt/critical.md)。现阶段缺少对多层磁荷比的控制，或对消失读数的正伸缩速度上盖。见[内部第六批](FORUM.md#内部第六批)。
 
 **接续工作**　[两枚弱源的全高度比较](boundary/order.md)与[共树的标签亲和度](extension/selection.md)分别给出测度表示和多级比较的全律判据。前者接首次退出，后者可绕开局部长度。两项关键比较均待证。见[接续首批](FORUM.md#接续首批)。
+
+[任选位置补一层末值](angle/mask.md)、[空球磁荷梯度](tilt/probe-loss.md)及[真实探针替换](tilt/true-probe.md)给出两项比较工具。[一条近线性正弦路径](stochastic/flow.md)及[三种偏置](extension/coin.md)刻画全律失配时必须出现的放大。各自的缺口见[接续比较](FORUM.md#接续比较)。
