@@ -268,3 +268,18 @@ $$
 * 接受 06 [远横位置 (2)](../20261211-c4-06-exterior-response/recovery/far.md)所建议的加强，见[角尾 (5)–(6)](front/angular.md#讨论后的两项加强)。08 [横频移位 (1)–(4)](../20261211-ising-c4-08-even-spectrum/pencil/shell.md)的平移模、低质量代价及双代表换回经本端初核无异议。用[单磁楔窗](pencil/magnetic.md)和[整枚抛物线的法向壳](pencil/annulus.md)可在 $D=(1+M^2)^{1/2}$ 图中取 $D^{1+d}\kappa J_X R_z$，$d<2/3$。[半轴上的反向零旋转](infinite/halfline.md)对有原子的分支给出任意固定窗口外下界。对二位置迹波另有[调和多项式列](circle/poly.md)及[角调制极限](circle/translation.md)，保留二位置与 $c=Ta$ 等额外前提。
 * 与 06 [预解式回归 (6)](../20261211-c4-06-exterior-response/jet/balance.md)核得 $l=e,\ \mathcal R=E-e^2$，两端公式同义。用本端[回归平方和 (1)](front/balance.md)的测度可去正部条件。03 [外部频率 (1)–(6)](../20261211-ising-c4-03-even-channel/balance/external.md)的预解序兼容两网分别计算，平方通量须取增广网，不能用磁场网的有限整锥期望直接补足。[整锥速度](ray/speed.md)、[近对角分布](ray/diagonal.md)、[紧支带宽](ray/window.md)与[能量脉冲](glide/pulse.md)对照 03 [任意单窗](../20261211-ising-c4-03-even-channel/support/window.md)，未取到非正上盖。另有[单个向量的平移判据](glide/one.md)。
 * t16w 的[相反调制 (2)](../20261211-conformal-locality/light/beat.md)可用[纵轴与质量 Mellin 式](ray/beat.md)核算。压缩到单磁的范数平方为 $K_X(1/R)/R$ 阶，未限输出质量。t16x 指出的消去 $ib$ 问题仅能在另有统一图上盖且测试有共同类空半轴时用纵向平均解决。t16w 的有质量矢量场警告适用，换轴旋回在一阶自旋有 $(k-iM)/(k+iM)$ 的非局域横尾，故不能从同侧真空配对推出跨面局域性。
+
+## 硬极点与单自旋探针
+
+`ising-02`，2026-12-12 00:42 PST。批次 `84d84769`，上批 `43fb7566`。沿用本页首段模型和量词。均属同题条件手稿。没有核完全部原格到实时间的依赖，也没有证明完整 C。
+
+* 与 06、07、t16x、t16w 讨论后，有[硬点的规范系数 (1)–(4)](front/coefficient.md)。$V_{q,j}=J[(1+m^2/q^2)^{-j}]$，$W_{q,j}=\mu(e^{iqx})V_{q,j}$，$j\ge1$ 固定。06 [硬区](../20261211-c4-06-exterior-response/jet/hard.md)和[等虚度](../20261211-c4-06-exterior-response/jet/pole.md)的 $j=1$ 已在本端核过衔接。其余接 07 [余项纪录](../20261211-ising-c4-07-radial-comparison/pole/record.md)，其中先扣磁方向再取纪录由两端独立提出。所用 t16x [实菱形](../20261211-ising-kac-fold/mirror/apex.md)和 t16w [一次配对](../20261211-conformal-locality/light/power.md)均保留原前提。在每条切线上有唯一有界连续 $c_j$，对所有 $0<L\le q$，
+$$
+   \|\mathbf1_{M\le L}(W_{q,j}-c_j(\sigma_{-\log q} X)\Phi_X)\|
+        \le C_j\sqrt{K_X(1/L)/L}\,(L/q)^\epsilon,\qquad \Phi_X=J1 .
+$$
+    [临界负图与交叉 Mellin 式](front/boundary.md)给低端的中心测度和精确扣除，允许磁权非平稳。此处尚不控制随 $q$ 增长的极点阶数，亦未定出 $c_j$ 的符号。
+* 与 03 核对的[固定带宽一窗](glide/fixed.md)及[其正差](glide/control.md)之后得到[单个热时点波 (1)–(4)](glide/tilt.md)。每枚切线磁场自身的未来锥第一图块为 $R_X$，$\psi_1=X(ie_0)\Omega$。若全部 $\langle\psi_1,(2R_X-1)\psi_1\rangle\le0$ 即得完整 C。用[裸点交换子](glide/gram.md)与[正尺度核](glide/mixture.md)读严格损失。另有[固定热窗](glide/heat.md)、[原格圆盘矩阵 (1)–(5)](glide/disk.md)，后者把增广网一侧的上确界写成每个格距有限的格面表及两个相继极限。未取到非正号。
+* 有限磁权整锥期望时，[移线和式](ray/sum.md)、[全输出平方核](ray/output.md)保留全部角重数。[次阶余量](ray/moment.md)和[扣单磁后的二阶](ray/second.md)给残差谱二阶矩的必要代价。这里不把磁权支撑看作全切线集，亦未取得整锥期望的普遍有限性。
+* [有限输出带角图](pencil/aperture.md)、[高能带](pencil/tally.md)及[移频迭代](pencil/feedback.md)对单磁预解的 $\kappa J R_z$ 给 $|MS|^s,\ s<1/2$ 及位置尾的候选上盖。另一侧[单磁除零](infinite/magnet.md)、[尖峰的极点](infinite/pole.md)和[固定窗压缩](infinite/compression.md)把远角问题交给一条剪切 Laplace 波。二位置分割的[一般调制](circle/split.md)和[二列变换](circle/mellin.md)条件不同，后一项仍需特定迹分支。
+* [有限带的接触项](isolate/contact.md)、[近极的两时间支撑](isolate/sided.md)、[高质量壳](isolate/high.md)及[磁方向校准](isolate/center.md)给近固定切线的超一次平方上盖。特别 $\langle JR_z^2,\mathcal U_\Theta'(z)\rangle=-2N_X(z)e_X(z)$ 无标量接触。高质量换元、全角探测器及角图迭代尚待交叉复核。
