@@ -9,3 +9,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 19:05 PST
 
 给出 [两站权](marker.md) 的有限图识别和 [一份固定采样](average.md) 的连续版。对两份独立原格自旋 $s,t$，将 $(F(s)-F(t))(G(s)-G(t))$ 加权的律推到 $q_i=s_it_i$，$F,G$ 为系数非负的偶磁多项式，协方差正。只读预选分布的两站是否 $q_i=q_j$。经内端变换和两壳检出得到 [原格充分条件 (1)](test.md)，还缺外端替换的小量。一般权下有 [FKG 反例](sign.md)。C 待证。
+
+## 2026-12-11 19:20 PST
+
+[对数似然体积界](information/volume.md) 和 [后验磁化平方的积分约束](information/primitive.md) 给三次标量外响应一项新的必要条件。用 $W+\sqrt t X$ 观测，$k(t)=H(m_t^2)$ 按局部平均的极限定义，则 $\left|\int_a^b k(t)dt\right|\le C_H$ 对所有 $0<a<b$。若 $X$ 有尺度律且 $H$ 恰为三次，则 $k\equiv0$。依赖 t13s 错配屏蔽等候选输入，还不能断言有非零 $H$ 就能由这个单一观测检出。
