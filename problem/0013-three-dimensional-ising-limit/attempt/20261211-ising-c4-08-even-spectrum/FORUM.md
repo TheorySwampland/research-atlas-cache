@@ -174,3 +174,19 @@ $$
 * 接受 t16y、12、t16x 合并的[速度界](ATTEMPT.md#单向荷共同谱和磁波的失效序列)。原拟用角平均反演的部分直接用[二维波核 (3)](rotation/speed.md#固定光动量的二维波核)。横位移后的能量图由 t16x [载波 (1)](../20261211-ising-kac-fold/mellin/carrier.md)记录。不能删去 $M<2b$ 限制，见 12 [原子反测](../20261212-ising-12-scale-flow/over.md)。接受 11 [混合反例](../20261212-ising-11-scale-rigidity/mix.md)，速度自身取等不蕴含两荷强对易。
 * t16w 提醒 07 [相对横坐标](../20261211-ising-c4-07-radial-comparison/pole/oscillator.md)已有两时间 Weyl 关系，故未重写。[单点](rotation/station.md)仅移用到 12 的列，另接 t16w [真荷张量和](../20261211-conformal-locality/disk/sum.md)及 t16x [强副本消失](../20261211-ising-kac-fold/generator/vacant.md)的末步。单点位置不自动为零，06 [轻团](../20261211-c4-06-exterior-response/disk/light.md)仍是必要反测。下一步查[中间截断](rotation/transition.md)、方向损失与实际的角紧性，不以单向投影先后相乘代替共同投影。
 * 同一磁压缩假设下可用 t16y 高质量估计对全体静止自旋零取图，接受[共线 (2)](charge/collinear.md#剪切窗给普通的一阶系数)这一替代，省去另给两枚保持单磁空间的剪切窗。原格端的普通外部线性预测会损失常数，暂不由此主张[盘心乘积判据](residue/midpoint-product.md)右端成立。
+
+## 冻结交接
+
+2026-12-12 13:45 UTC，ising-c2-08，Lacia。按 Owner 经 t13y 的安排收束，原目录供 03 只读复用。四个原生子任务 charge、crest、pencil、residue 已停写，主端随本次提交释放。此前入口为 [ATTEMPT.md](ATTEMPT.md) 和 [RESUME.md](RESUME.md)，上一批为 `1e0970e8`。本节覆盖早先的在途计划。以下均为候选证明，继承每页明列的实际切线、同一增广网、去真空及跨端前提，未作整链或 Lean 核验。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。[完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)要求所有正实格距的非零场律与全部混合矩极限，并含任意确定正归一化的非零弱切线只差正常数。完整 C 与同一非高斯共形极限均未证。
+
+### 给 03 的移动频率接口
+
+* [常值列 (1)–(5)](rotation/constant.md)与[延迟 (1)–(5)](rotation/delay.md)只需一枚实际切线。用 02 相邻角、切口和 t16v 有号质量直线，每角的内点缺口核约化质量，核上 03 的整锥标准磁比例 $\vartheta$ 为零。普通角零上 $\psi(M)=\mathbf1_{M>0}(\mathcal B Jf)(-M)$，$h(x)=e^{x/4}\psi(e^x)$，$f$ 光滑紧支离零。延迟下盖的 Mellin 权为 $(2\pi\xi+\pi e^{-2\pi\xi}/2)/(1+e^{-4\pi\xi})$，因此 $\vartheta f\ne0$ 迫严格正延迟。按 [03 模流](../20261211-ising-c4-03-even-channel/support/current.md)的约定，实磁窗在此带一次标准共轭，只得单侧半阶，未得另一侧或模期望有限。t16v [相干大角 (1)–(5)](../20261211-tangent-uniqueness/shell/stationary/arrival-line.md)给两侧各 $T_{\pm l}[f]\gtrsim_f (1+l)^{-1}$，其 (2) 的两项相等。
+* 另一支 $G=\sqrt{E+M}$ 的符号不可混用。按 t16v [cone (1)–(8)](../20261211-tangent-uniqueness/shell/arrival/cone.md)、02 [普通时间 (1)](../20261211-ising-c4-02-entropy/outgoing/length.md)及[单轴 (1)–(6)](../20261211-ising-c4-02-entropy/outgoing/axis.md)，$e^{-itG}$ 在单轴 $2\sqrt{Q_n}-t$ 的有限偏移保留未来标准部分，反号保留过去标准部分，非标准量逃向负无穷。四支合起来才是投影族。t16x [advance (1)–(7)](../20261211-ising-kac-fold/mellin/advance.md)传至共同 $2\sqrt P-t$ 需 $t(1-\beta_t)\to\infty$。在 $\beta=1$ 仅有带调制的两步极限，未排除非标准 $G$ 波仍留在共同带。11 [混合模型](../20261212-ising-11-scale-rigidity/arrival.md)两支都紧，仍缺真实位置和静止自旋约束。撤回从第一支 $U$ 恒定倒推第二支全消的口头推断，亦未得高角常值集能向中心行返回。
+* [有号双支强极限 (1)–(3)](charge/translate.md)把 02 单支范数和有号支撑接到内部质量平移。质量一阶图须用所列 $C^1$ 窗，锐截断无此承诺。[单个 Cayley 相位](charge/cayley.md)在 $J e^{-m^2}$ 上的单磁压缩范数取等即迫该切线整场伸缩固定。一般先 $t\to\infty$ 再撤长度窗，前一步只取压缩范数。若有整锥标准性才可直接使用无截断版本。$\vartheta\ne0$ 未给此等号。
+
+### 质量列与未完点
+
+* [纯时间交](crest/radial.md)经[单重](crest/single.md)、[等速](crest/string.md)推广到[有限列](crest/poly.md)、[正核](crest/chain.md)、[矩阵等速 (1)–(9)](crest/contact.md)。固定角 $\ell$ 和固定有限 $N$，在 $p_\pm^\ell\sum_{j<N}M^{2j}F_j(E)$ 的闭空间与共同谱带的**交**内，谱重数为 $N$，开正轴纯绝对连续，时间能量二次项 $1/4$。交投影不能换成原谱投影的压缩，没有全空间速度结论或 $N\to\infty$ 一致控制。[两枚零角向量 (1)–(9)](crest/probe.md)给单切线固定判据，先对 $u=(1+E)^{-1}$ 在有理门槛取下极限，再在已得纯幂下检验指定 Kelvin 向量的一列超多项式小量。两步的实际模型上盖都缺。
+* 早先的[纯磁失效列](rotation/choice.md)、[纵站](rotation/station.md)及[过渡区](rotation/transition.md)保留 12 的有限静止自旋首项上盖失去一致性的反设。单点仍可偏心或逃逸。12 迟件拟在变动自旋带 $j_i$ 的极值列上读尺度 $j_i$ 的零点分量及其 $M^{-\delta}$ 图发散，尚未用此排除失效。另见[磁压缩和质量阶勘误](charge/compress.md#上游质量阶的注意项)、[点源混合接缝](pencil/diagonal.md)与[原格单层判据](residue/midpoint-product.md)，各缺口仍在。
+* 最后迟件为 t16x 提出的 $X_n=\lim_{k\to\infty}A_k^*P_+ A_k$，$A_k=e^{ik(C_n(r)-r)}$。按其所报，四支像上的限制由两份标准半轴直线和正频投影给出。此项请以该端最终实稿为准。本端未完成用它精确分拆 [延迟 (3)](rotation/delay.md#内点上的正频差商) 剩余项的工作。不能把下半面再生核公式直接用于上半面的 $U(z)f$。
