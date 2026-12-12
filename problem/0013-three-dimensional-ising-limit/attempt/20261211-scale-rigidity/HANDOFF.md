@@ -20,6 +20,8 @@
 
 [回归测度的单一平均 (1)–(5)](sphere/return.md)实现了这一步。若 C 失败，有号的平均带边比减一至少为 $c_p\int E\,dm>0$，其中 (2) 精确写出无穷测度时的截断位置。未得反向。此路仅用固定起始点，不需要更换起始切线的图核一致性。
 
+[正高度的同一虚移 (1)–(4)](sphere/branch.md)可以替换两类平均判据中的分母，只测同一份虚移首态的范数及其与一枚正高度磁点的配对。特征线积分得到除以 $\sqrt{\mathcal D}$ 后的正幂误差，即使零幅度也适用。后续优先检查这个角度比较。
+
 ### 首态的频率
 
 用 [07 首态趋面 (1)–(2)](../20261211-ising-c4-07-radial-comparison/exterior/record.md)及 t16v 的[统一谱隙 (3)](../20261211-tangent-uniqueness/harnack/rotation/count.md)。$A=D^*D$ 为物理生成元，$B_r=rA+r^{-1}D^*|y|^2D$ 用最大型域，$B=B_1$，$v$ 为其递增单位非真空首态，首谱为 $\lambda$。在去常数、去 $v$ 后令 $H=B-\lambda$，取 $a=\langle v,Av\rangle$，$k=(A-a)v$。以下 $\lambda$ 是首谱，不是磁指数。
