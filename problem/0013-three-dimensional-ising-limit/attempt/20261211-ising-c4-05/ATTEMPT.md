@@ -117,3 +117,4 @@
 * [一维磁过程与正壁](audit/README.md#ising-05-本轮入口)给任意两条实际切线的若干同律充分条件。[两条窄带](evolution/line.md)给定真面余部时有条件互信息的精确量级。[面积得分](action/README.md#面积得分)另给三向位置 Fisher 信息的极限及下降界。
 * [相邻磁面](regression/README.md#相邻磁面)给真实面增量及给定面协方差的高斯波动子列。尚缺各归一系数的尺度唯一性。[空间变速热浴](boost/speed.md)给定位置速率后接光向剖面。
 * [未平均光向响应](sector/README.md)只在局域表示中看到真空，能量仍可能弥散。[同楔局域化](boost/notch.md)另给带模权的窄角响应估计。真面标记角频率的[单一预解窗](energy/resolvent.md)下界足以选出整律，尚缺该下界。
+* [跨端讨论与边界](FORUM.md#2026-12-12-0813-utc-讨论收束)列出这轮接受与放弃的判断。新入口含[真面小片](evolution/spot.md)、[单轴角平均](sector/angular.md)、[两次极限与压力](energy/phase.md)、[应力片反测](difference/stress.md)及[单格键判据](stationary/bond.md)。
