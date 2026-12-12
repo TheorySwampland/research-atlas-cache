@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 17:34 PST
+
+[极点界 (1)](choice/spectrum/pole.md)比较两条有尺度律的切线。标量偶能量三重数局部最小时，磁壳相关函数的归一割线在该谱点至多有一阶极点。若割线由维数三标量 $v$ 的整体插入给出，则[三点系数](choice/spectrum/resonance.md) $C_Z(M_Z,v,M_Z)=0$。尚缺割线表示。另有[任意贴面偶块](choice/comparison/block.md)的正幂条件响应，以及[共面逐边定号](choice/magnetic/planar.md)，适用于所有阶交替号连接磁矩，无需尺度律。
+
 ## 2026-12-11 17:17 PST
 
 [结果索引](result.md)给出可调用的量词、依赖、证明位置和未闭合处。数学推导均为候选。新写[真实平面远壳方差](choice/comparison/area.md)、[弱场热首项](choice/magnetic/thermal.md)、[热核严格斜率](choice/magnetic/strict.md)和[跨缝屏蔽](choice/drift/strip.md)。本端仍缺[有限磁矩](choice/variation/speed.md)的跨倍率可和控制或其它排除漂移的理由。

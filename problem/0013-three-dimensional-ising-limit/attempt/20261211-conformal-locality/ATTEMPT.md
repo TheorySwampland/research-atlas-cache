@@ -20,6 +20,10 @@
 | [孤立](choice/drift/isolation.md)、[幂速度](choice/drift/rate.md)、[窄带](choice/drift/band.md)、[两磁系数](choice/drift/coefficient.md)、[漂移方向](choice/drift/flow.md) | 若每条切线已有尺度律而 C 仍失败，至少一条切线有所有两磁态都看不到的维数三偶标量 |
 | [磁点碰撞](choice/variation/pair.md)、[标量报告](choice/variation/report.md)、[整体单射](choice/variation/injective.md) | 两磁系数为零时，整体变形由所有磁矩检出。常权消失会迫使每个局部插入也消失 |
 
+## 邻近切线的谱比较
+
+对两条均有尺度律的实际切线，[球壳传递](choice/spectrum/ring.md)与[条件协方差的差](choice/spectrum/residual.md)给出[预解式的割线界](choice/spectrum/pole.md)。若标量偶能量三的重数在极限点局部最小，归一差的极限在该谱点至多有一阶极点。[三点系数约束](choice/spectrum/resonance.md)另需不同切线的差商有整体插入表示，**这项仍待证明**，不能用原格速度直接替代。
+
 ## 自由壁与全场选择
 
 主线见[整场判据](choice/selector.md)。[自由壁偶通道的精确三次量级](surface/lower.md)结合半环带的正消息收缩给出[单键与整层位移的标定](choice/front.md)。[逐层恢复](choice/wall.md)把移动自由壁的磁响应相加，得到全格平面窗的全部指数矩，误差有固定幂。尚待解决的是总响应在各个格宽上的选择。

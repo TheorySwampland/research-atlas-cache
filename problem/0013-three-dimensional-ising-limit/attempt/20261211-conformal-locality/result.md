@@ -26,6 +26,10 @@
 * [整体积分单射 (2)](choice/variation/injective.md)只在一条有尺度律的实际切线上使用。记 $M_X$ 为翻号偶、$O(3)$ 标量、径向能量三的实空间。若 $v\in M_X$ 的[两磁系数](choice/drift/coefficient.md)为零，则 $\int d^3z\,\langle O_v(z)\prod_i X(f_i)\rangle$ 对所有分离窗均为零蕴涵 $v=0$。[碰撞 (2)、(6)](choice/variation/pair.md)先处理对数奇性，[带噪密度 (3)–(6)](choice/variation/report.md)使常权与局部权可比较。对两磁系数非零的方向，约去同一单腿接触后以二点倍率读出。
 * [一处无边际态](choice/drift/isolation.md)及[不可见方向](choice/drift/flow.md)要求**所有**实际切线各有尺度律。此时若 C 失败，每条 $M_X\ne0$，且至少一条有两磁系数为零的非零向量。若有一条 $M_X=0$，用[幂精度稿](choice/drift/rate.md)甚至给纯幂定标。这里不假设已排除维数三标量。
 
+## 两条有尺度律的切线
+
+用[两律局部范数](choice/drift/secant/norm.md)或[加强版](choice/drift/secant/extension.md)的 $d_i$。[观测精度 (1)、(4)](choice/drift/secant/observe.md)给固定盒报告的一阶比较，[紧性](choice/drift/secant/compact.md)处理有限域归一密度差。[极点界 (1)](choice/spectrum/pole.md)使用前者及[三壳残差 (2)](choice/spectrum/residual.md)。设 $X_i,Y_i\to Z$ 均有尺度律，球壳按各自维数伸缩，径向步长 $L=4$，记 $G_X(z)=\sum_{n\ge1}z^{n-1}E_X[A_0 B_n]$，$A,B$ 为两枚壳内的分离磁窗乘积，分别取翻号偶、正交群平均。则 $(G_{X_i}-G_{Y_i})/d_i$ 在去掉 $Z$ 的径向谱所给的极点后局部一致有界。若 $\dim M_Z$ 局部最小，子列极限在 $e^{3L}$ 至多有一阶极点。**附加条件**若两律间分离磁矩差商由同一 $v\in M_Z$ 的[有限部分](choice/spectrum/resonance.md)给出，则 $C_Z(w,v,w')=0$ 对所有 $w,w'\in M_Z$ 成立。割线的非零插入表示及三点系数映射的单射性均待证。
+
 ## 自由面与改键
 
 | 适用情形 | 结论与出处 | 待补 |
@@ -42,6 +46,8 @@
 在弱齐次正场 $H$ 下写 $s=(Hm(H))^{-1/3}$，$e(H)=E_H\varepsilon-E_0\varepsilon$，$L$ 为全格热泛函，$L(\varepsilon)=1$。有 [热首项 (1)](choice/magnetic/thermal.md) 和 [导数 (1)](choice/magnetic/derivative.md)，$e(H)\asymp H e'(H)\asymp p_s$，$Q_H(x)-G(x)$ 与其场导数的首项分别是 $e(H)A(x)$ 与 $e'(H)A(x)$，$A(x)=L(\sigma_0\sigma_x)$，$1\le|x|\ll s$ 时相对误差有正幂。[谱测度 (2)](choice/magnetic/band.md)与 [t13w 中性场 (5)](../20261211-scale-rigidity/response/neutral.md)都给 $A$ 条件负定。[严格斜率](choice/magnetic/strict.md)与[格点增量 (1)](choice/magnetic/step.md)给 $\Delta_i A(x)\asymp (1+x_i)q_R/(R^2p_R)$，$x_i\ge0$、$R=|x|$ 充分大。**待证**的是移动频带之间及高阶量的跨格宽比较。
 
 任意实际切线上还可用[非退化四面体形状 (1)](choice/magnetic/shape.md)，固定其余五边，$U=-\kappa_4$ 对第六边 $r=|x-y|$ 满足 $0<-\partial_r U\le -S_2'(r)S_2(u,v)$，无须尺度律。它对带真实磁单位的四点定号，尚未对除以二次方差的无量纲比值定号。
+
+共面时，[逐边公式 (1)–(4)](choice/magnetic/planar.md)给任意偶阶矩及 $(-1)^{m-1}\kappa_{2m}$ 在平面内所有两两距离非减的运动下非增，使用[单流删除与虚场](choice/magnetic/delete.md)。[压强稿](choice/magnetic/pressure.md)给除以强度平方后的压降完全单调性。[真实面偶块 (1)](choice/comparison/block.md)允许 $s$ 大小的面片内所有 $r$ 分离、半径 $O(r)$ 的有界偶扰动同时作用，远处有界测试 $F$ 的条件协方差之和在二次范数中至多 $C\|F\|_\infty(r/s)^\kappa(s/L)^{1+\kappa}$，$L\gg s$ 为分离距离。
 
 ## 版本说明
 
