@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 18:32 PST
+
+[三次外圈 (1)](choice/beta/shell.md)将重定标后一步变化低于二阶、三点型为零时的三次项与四点有限部分联系起来，依赖[局部交换](choice/beta/local.md)和[低阶配平](choice/beta/balance.md)。据[二维判据](choice/beta/exclude.md)，若实际切线各自有尺度律而 C 仍失败，二维者还须四点型恒为零。此链刚写，属优先复核的候选。尚不能排除更高重数和三、四点均为零的情形，亦未证明每条切线有尺度律。
+
 ## 2026-12-11 18:24 PST
 
 [三次方向识别](choice/beta/orientation.md)、[法向定号](choice/beta/normal.md)给出新的必要条件。假定各切线都有尺度律但 C 失败，维数三偶标量仅二维且四点有限部分不全为零处，一步三次项只能是 $by^3\tau$，$y$ 是法向坐标，$\tau$ 沿切线族。尚未识别它和四点型的关系。另有[一张线性接缝迹](choice/magnetic/trace.md)和[单面读数的压强](choice/comparison/pressure.md)。均为候选。

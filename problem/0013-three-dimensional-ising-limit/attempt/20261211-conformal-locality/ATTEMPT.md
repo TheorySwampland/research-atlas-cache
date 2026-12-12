@@ -34,7 +34,7 @@
 
 [多球预解式](choice/spectrum/branch.md)给出三点型在磁模板坐标中的一阶精度。[四点有限部分 (1)](choice/spectrum/four.md)是两条不同尺度律切线合并时的又一必要条件。[时间切片](choice/spectrum/slice.md)算出球挖孔与时间截断的应力差额，进而得到[径向谱和式 (1)](choice/spectrum/sum.md)。这些约束尚未排除所有非零割线。它们都不能代替全体实际切线各自尺度协变的证明。
 
-[局部二阶识别](choice/drift/affine/identify.md)进一步使[一步的三次项](choice/beta/orientation.md)只依赖方向。在上述二维情形，若四点有限部分不恒为零而 C 仍失败，三次项只能是[法向距离三次乘一个切向向量](choice/beta/normal.md)。还不能断定这个向量非零或判定它与四点型的关系。
+[局部二阶识别](choice/drift/affine/identify.md)进一步使[一步的三次项](choice/beta/orientation.md)只依赖方向。在上述二维情形，若四点有限部分不恒为零而 C 仍失败，三次项只能是[法向距离三次乘一个切向向量](choice/beta/normal.md)。接着由[逐格三次比较](choice/beta/local.md)、[低阶配平](choice/beta/balance.md)及[外圈计算](choice/beta/shell.md)得到一个待重点复核的[四点判据](choice/beta/exclude.md)。按这条候选推导，若所有实际切线各有尺度律而 C 仍失败，则任一二维边际切线的三点型和四点有限部分必须同时为零。此判据不假设唯一自旋二。
 
 ## 自由壁与全场选择
 
