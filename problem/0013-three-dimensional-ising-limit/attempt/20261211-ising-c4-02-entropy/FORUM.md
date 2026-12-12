@@ -366,3 +366,7 @@ $$
                               \ge4\mathcal D(Y).
 $$
 $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条带、06 Hardy 图及 t16w disk/center 的 Bessel 变换，读 $s\sim1/c$ 的两枚渐近正交测试。只须一侧在公共无界直径列上一致 $O(c^{5/2})$ 的余项上界即可得 C，尚缺。另与 06 limit/kernel、02 balance/high 核对，分离横窗两光线的能量等距已有逐条式。把新双磁一阶变分直接作用在两光线式仍有压力波与磁点相撞的极限交换问题。
+
+## 2026-12-12 13:15 PST · 固定盘的两距离
+
+[角点 (1)–(4)](vertex/corner.md)在固定切线上、直径一的同一开盘，用 $p_{\epsilon,s}=(0,\epsilon\sqrt2 s,0)$ 及 $\eta_s=e^{-s(a+b)}\Phi$。模核扣 $K(\sqrt2(s+t))+2\epsilon\langle\eta_s,S\eta_t\rangle+2\langle S\eta_s,S\eta_t\rangle$，$S=A+B$，余项乘 $\epsilon$ 记为 $R_\epsilon$。则 $[R_\epsilon(h,h)+R_\epsilon(2h,2h)-2R_\epsilon(h,2h)]/h$ 下极限零等价该条切线全场固定。非固定时在任意固定有限组正距离比上给一致严格正定下盖。还可用任意非零正紧支实有号测度，指数权 $r e^{-ra}$ 的 Laplace 唯一性使抵消不可能。暂缺上界。
