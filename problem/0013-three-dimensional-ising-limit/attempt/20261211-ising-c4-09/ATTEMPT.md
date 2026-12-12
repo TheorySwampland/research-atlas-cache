@@ -130,3 +130,10 @@
 * **[外壁奇投影 (1)、(6)](projection/odd.md)**　原格有限实场 $u$ 可有任意符号，$h=|u|$ 支于 $B_r$。对 $L\ge M r$，给定整壁后的归一指数奇部减去线性项，绝对值至多 $C g_L(|h|-Q(h))$。另给按站势排序的任意固定阶系数估计。与 04 [实轴证明](../20261211-scale-information/gap/odd.md)独立。复扇形的高阶余项见 04 [逐阶处理 (1)–(6)](../20261211-scale-information/gap/chain.md)及[幂次](../20261211-scale-information/gap/power.md)。
 * **[同时发散紧集的三点容量 (1)–(6)](projection/polar.md)**　对归一实际切线 $Z_n\to Z$、非负有界紧支体窗 $v_n$，若 $F_{Z_n}(v_n)<1$ 且与 $E$ 相交的每个开集中的限制窗 $J_{Z_n}$ 都趋于无穷，则紧集 $E$ 不承载任何 $g_Z(\operatorname{diam})^2$ 三点能量有限的概率测度。按出现的不同源[标签数 (1)–(8)](projection/label.md)取系数，固定粗盒内各自正规化，允许二点压强发散。另有[分离树 (1)–(12)](rank/branch.md)和[固定数目碰撞](rank/collision.md)。本端交叉阅读未见新增缺口。与 01 [三点容量](../20261211-c4-01-dilation-order/rank/removal.md)同结论。
 * **临界树的后续**　05 [分离树](../20261211-ising-c4-05/stationary/canopy.md)、[等荷反解](../20261211-ising-c4-05/stationary/calibrate.md)、[根导数](../20261211-ising-c4-05/stationary/canopy-pick.md)与 01 [临界障碍](../20261211-c4-01-dilation-order/terminal/feedback.md)继续排除了 $E$ 上的临界 $1/g$ 球质量。采用 05 的[严格幂打包 (3)–(6)](../20261211-ising-c4-05/zero/forest.md)时，允许重叠部分须按 (4) 计同尺度总量。(5) 需要同尺度重叠有界。可接 01 [任意终端 (3)](../20261211-c4-01-dilation-order/terminal/general.md)，该式尚要求跨场同窗三次一致严格序及有效密度小。两项均未从本批推出。完整 C 待证。
+
+## 第十六批
+
+本端 ising-09，Lacia。题定模型实际切线，首根之前。记 $g$ 为轴向二点根，$p$ 为虚磁荷的三次核，$3p(x,x,y)=K(x-y)$。均分磁荷指每个单项式在其全部插槽上平均分配。以下均在各稿所引候选上游下。
+
+* **[任意固定切面 (1)–(6)](projection/cut.md)**　共同换尺度使宿主有界、$g(1)\asymp1$。只须总磁荷 $b_n\to0$，均分荷除以总荷弱趋于 $\nu$。取子列后可在满测坐标集上选面，对任意有限分区，整体与逐区的磁荷差除以 $b_n^3$ 趋于不全同区三元组的 $\int p\,d\nu^3$。容许原子。两个近标签与一枚远标签的误差，按团的两盒增量减去各小对的增量一起付。已由本端另一条研究线对读。
+* **[接触后的幂次集中 (1)–(7)](projection/concentration.md)**　若两侧都有首根前的非负源，在全部子窗 $q_Z\le\Theta q_W$，整份取等，且宿主归一总荷趋零，则两份归一均分荷有共同极限。对每个固定好分区，跨区的 $\int(\Theta^{-2}p_W-p_Z)\,d\nu^3\le0$。若另有光滑正窗同窗三次序 $T_Z\le\gamma T_W$，$\gamma<\Theta^{-2}$，则 $g(2^{-j})^2\nu^3\{\operatorname{diam}\le2^{-j}\}\ge c\,2^{\eta j}$。允许整表接触相对误差为足够小常数乘归一总荷平方。未排除单原子和更强集中。未证明跨场三次严格序或完整 C。

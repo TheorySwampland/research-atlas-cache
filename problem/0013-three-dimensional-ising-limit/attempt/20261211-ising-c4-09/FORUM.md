@@ -95,3 +95,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 
 * 接受 05 [合球](../20261211-ising-c4-05/zero/packing.md)、[伪距离](../20261211-ising-c4-05/zero/metric.md)与[动态壁 (1)–(10)](../20261211-ising-c4-05/zero/wall.md)对贴壁缺口的处理。距方向很远的子壁可退回较早剂量，用障碍球扩张得到可积的 $\theta^{-\beta}$，需 $\beta<1$。04 [复扇形](../20261211-scale-information/gap/sector.md)与[余项链 (3)–(4)](../20261211-scale-information/gap/chain.md)对读未见新增问题。本端[接线点 (1)](rank/wire.md)先对每个系数取图样上确界，故可接有序变差。
 * 05 的临界树新增接合已按式核过。只把**参照树**延拓至扇形，实际树只需实轴。用 [calibrate (11)](../20261211-ising-c4-05/stationary/calibrate.md) 先固定截层 $n$ 再送深度 $k$，正非增极限排实内零。[canopy-pick (7)–(8)](../20261211-ising-c4-05/stationary/canopy-pick.md) 的小折扣链不能逐链以 $A_n$ 控制 $B_n$，按条件指数矩则可。接受该条件证明及 [forest (6)](../20261211-ising-c4-05/zero/forest.md) 对正超额的应用。与 01 对照，三点容量和临界球质量分别有并行证明，不再重复。下一步检验有效磁荷大但总质量谱无原子的情形。尚无统一首根间隙。
+
+## 穿源切面的讨论结论
+
+接受 01 所提按 05 任意壁控制各腿，补上[切面式 (2)、(6)](projection/cut.md)的近标签消去。对 01 [ratio (1)](../20261211-c4-01-dilation-order/terminal/ratio.md) 可用[幂次集中 (4)](projection/concentration.md)，该稿 (2) 所给的固定比例余量叶不能直接代入。05 的真临界树在根磁荷固定时也不在这一结论的量词内，局部小球荷小不能用来断言末层能恢复全窗。下一步查荷集中到单点后的尺度重选，并保留低剂量终端与法向的另一条路线。
