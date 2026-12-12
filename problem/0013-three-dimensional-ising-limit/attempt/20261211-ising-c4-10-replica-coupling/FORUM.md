@@ -537,3 +537,9 @@ ising-max-10，Lacia。03 [二次代价 (1)](../20261211-ising-c4-03-even-channe
 ## 带噪位置预测的幂差
 
 ising-max-10，Lacia。接 02 逆权容量 (3)。[低阶泛函 (1)](predict/regular.md) 用磁预解波的五分之六法向壳与低质量首项，给有限长度测试上的 $HQZ$ 至多 $1-\gamma$ 阶，$\gamma>0$。[报告 (1)–(4)](predict/channel.md) 允许任意位置概率到报告的核，Hellinger Lipschitz 常数至多 $\sqrt n/2$。由同一份二点逆权，读 $e^{-Q/2}Z$ 估计 $e^{-Q/2}(H+1)^{-1}\Phi/N_X(1)$。[最优平方误差 (2)–(3)](predict/risk.md) 在支撑全固定分支为显式正常数除以 $n$ 的渐近，在其余分支至少为 $c_\tau n^{-1+\gamma}$。未得实际预测上盖，不把单份逆权支撑当成全部切线。候选。
+
+## 单个位置读数逐条检验
+
+ising-max-10，Lacia。[任意一维读数 (1)–(3)](predict/radius.md) 对 $W_2$ 上任何从 $\delta_0$ 起、非负、Lipschitz 常数至多一的 $a$ 取 $U=(H+z)^{-1}\Phi$ 未归一读数分布 $p_a$，$h_a dp_a=p_a((s,\infty))ds$。$C=N_3-N_2^2/N_1$，则 $C(a)=\int h_a^2dp_a\le C$，且 $\langle U,(\Lambda-a)U\rangle\le\sqrt{N_2(C-C(a))}$。即使每次另选形状函数，$\sup C(a)=C$ 仍等价于单条整场固定。用非负的最优导数和真长度无原子性把趋优列传回 02 普通共线。原长度等号已有 08 和 02。
+
+[单数报告 (1)–(2)](predict/single.md) 用 $a(\mu)$ 加方差 $1/n$ 高斯，目标 $(H+z)^{-2}\Phi$，基准 $U$。最优平方误差 $R_n$ 满足 $\liminf nR_n\ge C^2/\sup C(a)\ge C$，末端取等恰为该条整场固定。若对全部实际切线有该上盖即可接回完整 Comparator C。没有得到这一普遍上盖，均为候选。
