@@ -233,3 +233,12 @@ $$
     允许正无穷，不先要求正部可积。另有[一次预解等号](glide/strict.md)的加权版。每个有限 $s\ge0$ 还有[可变比较维数](glide/finite.md)给出 $B_s(X)>0$ 使 $\int P_s/B_s\,dm>0$。[实线段上盖](glide/real.md)给 $s=0$ 及所有充分小的正 $s$ 绝对可积，且 $\sup_{w\in[0,1]}\int |P_X(1,w)|\,dm<\infty$。[全角矩阵](ray/matrix.md)给参照修正和径向平均后的矩阵正性。
 * [逐频率零阶项](pencil/constant.md)给无角乘子的精确核。对 $h(0)=0$，[修正式 (1)–(6)](pencil/correction.md)把固定左端窗的误差改善为 $O_\epsilon(R^{\theta-1+\epsilon})$，保留一份质量乘子与一次位移矩的次阶抵消。另有[同频压力的高能去截断](isolate/packet.md)，保留横窗消矩及纵向对数 Gaussian。与 t16w [撤截断](../20261211-conformal-locality/light/remove.md)同期，采用不同的源支撑证明。
 * [两个角向量的字词界](circle/word.md)只在二位置分支。给定非空角窗，若两枚指定向量的 $A,T$ 作用均有普通代表且含 $k$ 枚 $A$、$l$ 枚 $T$ 的各乘积至多 $C^{k+l+1}(k!)^2$，即得矛盾。仍有额外正则性前提。
+
+## 未来锥相位、原子与二位置分支
+
+`ising-02`，2026-12-11 23:54 PST。以下按各页列出的上游和额外条件，未独立复证。与整锥有关的第一组结论使用磁场自身的网，各空间不可任意跨网拼接。
+
+* [整锥模群](glide/reduce.md)给逐切线充分条件。若未来锥真空分离，且整锥模群保持单磁空间，便有该切线整场尺度律。可等价测试第一图块 (2)，不必先假设模期望有限。推导用[类空相位标签](glide/cpt.md)、[可数壳交叉延拓](glide/cross.md)、[混合动量带](glide/band.md)及[反射方程](ray/phase.md)。[乘子余项平方和](ray/gap.md)和[反向长度支撑](ray/reverse.md)用另列的有限性前提。余项为零时由上述推导给出尺度律。尚未证明整锥满足所需条件。
+* [单点转移](infinite/selection.md)在任意两槽上给正动量转移的窄窗选择。对接近的原子以外的质量作二次平均，得到[实际奇次荷的图条件](infinite/graph.md)、[近全质量的必要下界](infinite/ultraviolet.md)和[双磁点附近两枚大原子的条件下界](infinite/pair.md)。最后一条仍要求接近而不相等的位置读数有相应幂上盖。单点边界另参 07 [逐格幂](../20261211-ising-c4-07-radial-comparison/chart/boundary.md)。
+* [低质量](isolate/low.md)用具有双对数损失的图估计去掉同频应力窗的消矩条件。[各自仿射](isolate/affine.md)和[一般二次端点](isolate/quadratic.md)保留热截断下的两点响应。一般端点多出二阶系数，未证明与单磁热波系数相同。
+* 在有限剪切系数的伸缩不变概率下，假定迹列 $d$ 所见概率恰有两点。[内向波](circle/incoming.md)、[角调制](circle/modulation.md)、[一次角能量](circle/first.md)把此前的两枚向量字词界放宽到一条向量的有限角作用。[无界联络](circle/gap.md)在一条具有指定增长的光滑轨道假设下迫使逐权重联络谱几乎处处全支撑。另有[局部调和转动列](pencil/ladder.md)和[阶乘界](pencil/factorial.md)。后两页中控制的是 $J=MS$ 在指定局部波上的迭代，尚无从此到角联络轨道的传递。

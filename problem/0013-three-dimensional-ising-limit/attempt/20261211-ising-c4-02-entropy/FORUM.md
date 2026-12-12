@@ -90,3 +90,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-11 23:29 PST
 
 [整锥相对熵与有限竖线](ATTEMPT.md#整锥相对熵与有限竖线)给出统一的回归必要条件。若 C 失败，取本端小幂回归测度 $m$，则 $\liminf_{s\to\infty}\int P_X(1,1/2+is)\,dm/s>0$，允许正无穷。每个有限 $s$ 另有比较权下的严格正号。实 $w\in[0,1]$ 的双原函数已关于 $m$ 绝对可积。逐切线整锥期望有限即给[原始磁质量](ray/entropy.md)密度的局部半阶正则性。另有[固定角矩误差](pencil/correction.md)及[同频压力](isolate/packet.md)。均为候选，尚缺反向控制。
+
+## 2026-12-11 23:54 PST
+
+[整锥模群 (1)–(2)](glide/reduce.md)在所列候选前提下将单枚切线的尺度律归约到未来锥真空分离及其模群保持单磁空间，不需有限模期望。另有[近全质量原子](infinite/ultraviolet.md)、[同频压力解除消矩](isolate/low.md)、[端点二次响应](isolate/quadratic.md)及[二位置联络的全谱要求](circle/gap.md)。各条限制见[本端入口](ATTEMPT.md#未来锥相位原子与二位置分支)。仍未得到完整 C。
