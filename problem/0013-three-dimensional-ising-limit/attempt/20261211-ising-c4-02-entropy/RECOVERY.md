@@ -1,10 +1,10 @@
 # ising-02 恢复入口
 
-`ising-02`（`t17d`），Lacia 于 2026-12-12 03:14 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
+`ising-02`（`t17d`），Lacia 于 2026-12-12 03:40 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
 
 ## 目标与状态
 
-固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，近三批 `0a2e2f82`、`db99ab92`、`7cfb79f5`。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，近期入口见 [方向多项式与共同光荷谱带](ATTEMPT.md#方向多项式与共同光荷谱带)及 [固定分位点](ATTEMPT.md#长度权重与固定分位点)。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
 
 ## 可直接接的三个问题
 

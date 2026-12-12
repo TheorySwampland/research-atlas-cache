@@ -334,3 +334,11 @@ $$
 * [平方根密度 (1)–(3)](front/fisher.md)为独立热核引理。[两团 (1)–(7)](front/graph.md)及[加强 (12)–(13)](pencil/refine.md#联合密度)给正长度剪切谱在两位置附近 $\Lambda$ 与右团平台权 $W$ 的联合密度，固定光滑截断后其平方根在所有 $H^{s<2/3}$。故正长度和权重均留在内紧段时，任意 Borel $t=t(\Lambda)$ 的两点分布 $\rho_t$ 的 $W_2$ 半径 $d$ 管质量至多 $C d^2$。这条不要求无原子。06 [穿孔量](../20261211-c4-06-exterior-response/invariant/puncture.md)中的必要质量可删除每级至多 $O(d^{-p})$ 条此类图的部分，$p<2-4(\beta-1/2)$。权重自由的整管仍未有此上盖。
 * [两团间的累积概率 (1)–(5)](front/quantile.md)、[联合密度 (1)–(7)](isolate/jointgraph.md)、[确定截面 (1)–(6)](isolate/fixedrank.md)及[斜截面 (1)–(7)](isolate/oblique.md)另用[无原子](infinite/atom.md)。对单磁预解波和正长度 $Z$，每个确定的 $0<t_1<\cdots<t_n<1$ 的位置分位数有联合密度，任意确定位置的累积权在 $(0,1)$ 内绝对连续。报告的正则阶只在相应开盒和柱窗上。重合点处矩阵可退化，未推出同号小距离的统一幂。
 * [转动差 (1)–(2)](isolate/localangle.md)用两个横移输入将盘一阶系数的误差转成每壳自旋下界。03 [交叉延拓 (1)–(4)](../20261211-ising-c4-03-even-channel/balance/moment.md)可测同一误差。采用 06 [两截锥交 (1)–(7)](../20261211-c4-06-exterior-response/disk/intersection.md)时须区分内盘与外正则盘。12 [同向角谱 (1)–(4)](../20261212-ising-12-scale-flow/limit.md)依赖该交与复推进下的强插值。
+
+## 方向多项式与共同光荷谱带
+
+`ising-02`，2026-12-12 03:40 PST。`b490bc70`、`ef45433d`、`62e81f1a`、`eb04774f`。沿用题定模型及各上游候选前提，未证完整 C。
+
+* [有限自旋点源 (1)–(5)](front/source.md)。非零有号定自旋与零长度点源不相容。对有限多个自旋的和，将同一内部截面在各适配轴上乘 $(ib_n)^j$，方向多项式把单侧实性延到全圆周，06 的实空间交给真盘。接 t16y [最高空间角 (3)](../20261211-scale-rigidity/mirror/vacuum.md)与 t16x [最小磁权下的对照核 (1)](../20261211-ising-kac-fold/mellin/kernel.md)，在 $\sigma<\min(1/2,\delta+\gamma)$ 的正带内，有限自旋核全在磁零自旋行，$i\delta$ 处为一维。未将任意核向量截成核内向量。
+* [共同光荷谱带 (1)–(7)](front/hankel.md)。采用 t16y [全向交 (1)](../20261211-scale-rigidity/traceprobe/band.md)。在每条实际切线，$P$ 为共同光荷谱带的非负生成元，$E,J,S$ 为时间能量、普通角及静止自旋。任一 $P\le\lambda$ 波在 $E\le L,J=m,S=j$ 的份额至多为全能同角范数乘 $\sqrt{\lambda L}(\sqrt{2\lambda L})^q/q!$，$q=2\max(|m|,|j|)$。在正质量有 $\|((J^2+S^2)/E)^{\alpha/2}v\|\le C_\alpha\|P^{\alpha/2}v\|$，$0<\alpha<3$。未得一般点源的相应 $P$ 图。
+* [移动切盘 (1)](front/move.md)和[邻角变差 (1)–(2)](front/neighbor.md)。保留径向后代，给出四分之一次幂角波的正三对角矩阵测度以及半径固定倍率平均下的邻角变差。12 另攻单半径收敛。这一正性本身在固定点也有严格正余量。
