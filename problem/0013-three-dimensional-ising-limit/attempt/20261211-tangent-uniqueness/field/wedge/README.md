@@ -1,0 +1,179 @@
+# 四次单位根与逐键复场比较
+
+* **目标**　为 Comparator C 的[磁荷比较](../sector/order.md)补齐有限图角度估计。
+* **结论**　归一配分的模在 $|\Im z|\le\Re z$ 时随铁磁键逐条非减。整个角域上复截断二点的模逐项至多为零场二点。在半角 $\theta\le\pi/6$ 的较小角域，站磁化及远端磁荷的线性损失落在半角 $3\theta$ 的扇形中。这两个半角均最优。
+* **状态**　下文给出有限图证明，待独立核对。切线的传递沿用既有输入。未证明跨格距的选择，尚不能推出 C。
+* **后续**　[六点与五次能量](six.md)及[临界角同向磁荷](endpoint.md)处理三次项恰消失时的两场比较。有混合相位时，参看[实源分割](../sector/cut.md)。
+
+## 两份自旋给出一个钟模型
+
+取任意有限图 $G$，零场，自由，二体耦合 $J_{ab}\ge0$ 有限。写
+$$
+ Z_G(z)=E_{G,0}\exp(z\cdot\sigma),\qquad
+ A_{G,D}(z)=\log Z_G(z)-\log Z_D(z).
+$$
+图 $D$ 允许逐键减弱、删站及删站上的场。还可在保留的站把 $z_j$ 换成 $r_j z_j$，其中 $0\le r_j\le1$。下文这个约定包括在 $D$ 的记号中。写
+$$
+ {\cal W}_\theta=\{h+\mathrm i u:h\ge0,\ |u|\le h\tan\theta\},
+ \qquad 0\le\theta\le\pi/4 .
+$$
+不要求 $u$ 逐点同号。
+
+对两份独立同分布的自旋 $\sigma,\tau$ 置
+$$
+ \alpha_j=\frac{\sigma_j+\tau_j+\mathrm i(\sigma_j-\tau_j)}2
+         =e^{\mathrm i\varphi_j},\qquad
+ \varphi_j\in(\pi/2)\mathbb Z/(2\pi\mathbb Z).
+$$
+这是每站四种取值的双射。两份键的指数为 $\sum_{ab}2J_{ab}\cos(\varphi_a-\varphi_b)$。以这份零场钟模型的归一平均记作 $\langle\cdot\rangle$。则
+$$
+ |Z_G(h+\mathrm i u)|^2
+    =\left\langle
+        \exp\left(\sum_j(H_j\alpha_j+T_j\overline{\alpha_j})\right)
+      \right\rangle,\qquad H=h+u,\quad T=h-u.                      \tag{1}
+$$
+下文的 $H,T$ 为两组独立的非负变量。
+
+对任意 $q\in\mathbb Z^V$ 写 $C_q(\varphi)=\cos(q\cdot\varphi)$。有
+$$
+ \langle\alpha^q\rangle=\langle C_q\rangle\ge0,\qquad
+ \boxed{\quad\langle C_q C_p\rangle\ge
+             \langle C_q\rangle\langle C_p\rangle
+                 \quad(q,p\in\mathbb Z^V).\quad}                    \tag{2}
+$$
+第一式的等号由共轭对称，正号由逐边展开
+$\exp[J_{ab}(\alpha_a\overline{\alpha_b}+\alpha_b\overline{\alpha_a})]$
+后按站平均得到，每个单项式平均为零或一。
+
+第二式给出一份适用于偶数阶钟模型的平方证明。取两份角 $\varphi,\varphi'$，先按每站独立的均匀先验，后加两份相同的边权。均匀先验可如此实现。每站独立地公平选择奇偶 $\epsilon_j$，再给定 $\epsilon$ 取两组独立同分布的角 $a,b$，各站均匀于 $\pi k/4$，$k\in\{0,\ldots,7\}$ 且 $k\equiv\epsilon_j\bmod 2$。令 $\varphi=a+b$，$\varphi'=a-b$，角均模 $2\pi$。每站 $32$ 个可能原像中每对输出恰有两个原像，相差 $(\pi,\pi)$。故输出先验正确。写 $\nabla_e a=a_j-a_k$ 对 $e=jk$，则两份权及测试之差为
+$$
+ \exp\left(\sum_e4J_e\cos(\nabla_e a)\cos(\nabla_e b)\right),\qquad
+ C_q(\varphi)-C_q(\varphi')=-2\sin(q\cdot a)\sin(q\cdot b).
+$$
+协方差是两枚测试之差乘积的期望的一半。若 $\mathcal Z$ 为钟模型用均匀先验的配分，则
+$$
+ \mathcal Z^2\operatorname{Cov}(C_q,C_p)
+   =2 E_\epsilon\sum_{n\in\mathbb N^E}
+           \prod_e\frac{(4J_e)^{n_e}}{n_e!}
+       \left(E_{a\mid\epsilon}
+          \left[\sin(q\cdot a)\sin(p\cdot a)
+                       \prod_e\cos^{n_e}(\nabla_e a)\right]\right)^2.
+                                                                    \tag{3}
+$$
+有限图上绝对收敛。这里独立性只用于给定奇偶、展开权后的先验。跳过奇偶限制直接在四次单位根上取半和半差，一般得不到正确先验。
+
+对 $H^mT^n$，(1) 的系数是 $\langle C_{m-n}\rangle/(m!n!)$。对一条键 $e=jk$ 求导，分子变为 $2\operatorname{Cov}(C_{m-n},C_{\mathbf e_j-\mathbf e_k})$。所以模平方的全部这些系数非负，并随键逐条非减。删站可以先把场和邻键置零，再抛掉孤站。由此
+$$
+ \boxed{\quad |Z_G(z)|\ge |Z_D(z)|\ge1,\qquad
+  \Re E_{G,z}[\sigma_j\sigma_k]\ge E_{G,0}[\sigma_j\sigma_k]
+          \quad(z\in{\cal W}_{\pi/4}).\quad}                       \tag{4}
+$$
+次式是 $\tfrac12\partial_{J_{jk}}\log |Z_G|^2\ge0$，包含原键为零的右导数。最优性只需两枚独立站同时加 $z_j=z_k=\epsilon e^{\mathrm i\theta}$。增键导数的符号由 $\Re\tanh^2(\epsilon e^{\mathrm i\theta})$ 给出，固定 $\pi/4<\theta<\pi/2$ 时在原点右侧为负。
+
+## 删图压差与两倍角
+
+取 $0<\theta<\pi/4$，$z=h+\mathrm i u\in{\cal W}_\theta$。记
+$$
+ c=\cos\theta,\quad s=\sin\theta,\quad
+ f=h/c,\quad f_\pm=(f\pm u/s)/2,\quad
+ \zeta(w)=\sqrt w\,f_++f_-/\sqrt w,\qquad \Re w>0 .
+$$
+取正半轴上为正的平方根。于是 $\zeta(w)\in{\cal W}_{\pi/4}$，$\zeta(1)=f$，$\zeta(e^{2\mathrm i\theta})=z$。写
+$$
+       F=\frac{Z_D}{Z_G},\qquad A=-\log F,\qquad B_\lambda=1-F^\lambda
+                           \quad(\lambda>0).
+$$
+取从零场延拓、在实轴上实值的对数。例如沿 $t z$ 积分对数导数。由 (4) 线段上没有零点，该分支沿 $\zeta(w)$ 全纯。$A$ 的虚部是连续相位差，未按 $2\pi$ 取余。
+
+设 $P$ 为 $A$ 或任一 $B_\lambda$，两者沿 $\zeta(w)$ 均有非负实部，且在正轴上实值。由半平面 Schwarz 引理，
+$$
+ \left|\frac{P(z)-P(f)}{P(z)+P(f)}\right|\le
+       \left|\frac{e^{2\mathrm i\theta}-1}{e^{2\mathrm i\theta}+1}\right|
+       =\tan\theta .
+$$
+若 $P(f)=0$ 则整条曲线上恒零，以下按此解读。圆盘的中心为 $P(f)/\cos(2\theta)$、半径为 $P(f)\tan(2\theta)$。故 $|\Im P(z)|\le\tan(2\theta)\Re P(z)$，但圆盘的横向左端点只给 $(\sec(2\theta)-\tan(2\theta))P(f)$。另用实轴对称可得更强的实部控制，合写为
+$$
+ \boxed{\quad
+ \cos(2\theta)P(f)\le\Re P(z)\le\frac{P(f)}{\cos(2\theta)},
+ \qquad |\Im P(z)|\le\tan(2\theta)\Re P(z).\quad}                  \tag{5}
+$$
+
+具体地，对 $P(\zeta(w))$ 使用[正实部表示](../sector/curve.md#一变元正实部表示)，它是核
+$$
+             \frac{(1+x)w}{w^2+x},\qquad 0\le x\le\infty
+$$
+的正混合，总质量 $P(f)$。也可以将半平面映到单位圆盘，对正调和函数取圆周 Poisson 测度的弱极限，并按实轴对称把共轭边界点配对。核在 $w=e^{2\mathrm i\theta}$ 等于
+$$
+       \frac1{\cos(2\theta)+\mathrm i d\sin(2\theta)},\qquad
+                              d=(1-x)/(1+x)\in[-1,1].
+$$
+这给出 (5) 的上下盖。于是相位亦有 $|\Im A(z)|\le\tan(2\theta)\log|Z_G(z)/Z_D(z)|$，模有
+$$
+       F(f)^{\sec(2\theta)}\le |F(z)|\le F(f)^{\cos(2\theta)}.
+                                                                    \tag{6}
+$$
+(5) 包含 $\lambda=1,2$ 的损失，适用于删图和逐站缩小振幅。$\theta=0$ 的声明直接由实轴读出。
+
+## 复截断二点和磁化
+
+记 $m_i=\partial_i\log Z_G$，$\Gamma_{ij}=\partial_j m_i$，$K_{ij}=\Gamma_{ij}(0)$。由[双流删除式 (2)](../../../20261211-conformal-locality/choice/magnetic/delete.md)，
+$$
+       \Gamma_{ij}(z)=K_{ij}\,E_C F_C(z)^2,\qquad
+               F_C=Z_{G-C}/Z_G .
+$$
+$C$ 的分布只取零场，$K_{ij}=0$ 时整项为零。故
+$$
+ \boxed{\quad |\Gamma_{ij}(z)|\le K_{ij}
+            \qquad(z\in{\cal W}_{\pi/4}).\quad}                    \tag{7}
+$$
+当 $\theta<\pi/4$，(6) 与 Jensen 还给
+$$
+   |\Gamma_{ij}(z)|
+       \le K_{ij}^{1-\cos(2\theta)}
+                           \Gamma_{ij}(f)^{\cos(2\theta)}.
+$$
+同样，$P=K_{ij}-\Gamma_{ij}$ 满足 (5)。这些结论逐项成立。单站 $\Gamma(z)=\operatorname{sech}^2 z$ 的模在任何更大的角域都可超过一，取足够小的半径即可。
+
+令 $Q$ 为任一非负线性组合的 $m_i$，$L=DQ(0)$，$D(z)=L(z)-Q(z)$。取 $0\le\theta\le\pi/6$。有
+$$
+ \boxed{\quad
+ \Re D(z)\ge\cos(3\theta)D(f),\qquad
+             |\arg D(z)|\le3\theta\quad(D(z)\ne0).\quad}           \tag{8}
+$$
+事实上先取 $Q=m_i$，径向积分给
+$$
+       D(z)=\sum_j z_j\int_0^1(K_{ij}-\Gamma_{ij}(t z))\,dt .
+$$
+每个被积项的角度由 (5) 控制。由 $|\Im z_j|\le s f_j$ 与 $\Re z_j=c f_j$，
+$$
+ \Re[z_j P(z)]
+      \ge f_j(c-s\tan(2\theta))\Re P(z)
+      \ge f_j\cos(3\theta)P(f).
+$$
+求和即可。也可用[单份整数电流积分分部 (2)](../../../20261211-ising-c4-10-replica-coupling/energy/path.md)直接把 $m_i(z)$ 写成 $\sum_j K_{ij}z_j E F_{ij}(z)$，其中 $F_{ij}$ 同时弱化键和站振幅。此时只需 (5) 的 $\lambda=1$。
+
+结合[磁化下盖 (1)](../../../20261211-ising-c4-09/coefficient/minimum.md)及 $cD(f)\ge D(h)$，得到
+$$
+     \big(1-4\sin^2\theta\big)D(h)
+                  \le L(h)-\Re Q(z)\le D(h).                       \tag{9}
+$$
+上式用到沿非负实射线 $Q(tf)/t$ 非增，由 GHS 或[射线表示](../sector/curve.md#一变元正实部表示)得到。固定 $\theta>\pi/6$ 且 $\theta<\pi/2$ 时，单站 $z-\tanh z=z^3/3+O(z^5)$ 在该射线原点右侧有负实部。故 (8) 给出的非负实部角域最优，(9) 的左端系数在每个允许角度也最优。
+
+## 极限和边界
+
+固定有限支撑窗可按自由耗尽传递。沿同一实际磁切线列，在固定紧支光滑窗上使用[格胞积分与矩传递](../../../20261211-critical-magnetic-path/paper/field.tex)。有限维复指数矩及固定阶导数局部一致收敛，且对所用源有 (4) 的分母下界。对截断二点以两枚非负探测窗积分，再逐项使用 (7)，其右侧为相应零场二点。若要处理有号探测，先取探测窗的绝对值给右侧上盖。
+
+磁荷版 (8)–(9) 取[远端响应 (1)–(3)](../../transport/charge.md)中的远探测除以零场二点，再送远。远探测是非负线性组合，极限的 $L(h)=\int h$。这里复指数的绝对值至多为实倾斜指数，所需一致可积性与实窗相同。实源的正负拆分和上面 $f_\pm$ 的构造都可在共同的非负基窗上实施。对有界紧支窗另用既有二点可积和指数矩连续性作逼近。删图版仅在两份归一配分确有共同极限时传递，不需要假设连续删图存在。
+
+(9) 改善了[反向转动磁源 (2)](../sector/curve.md)的角度。对于大实源，$D$ 可以远大于 $Q-DQ[f]$，故不能直接把 (9) 代入[两场比较 (1)](../sector/order.md)而保留同样的余量。尚缺同一场单位下足以区分不同切线的有序性。
+
+## 同向极大猜想的纠错
+
+不能把混合相位的磁化实部直接用同向值上盖。取两站单边 $J>0$，令 $\theta=\pi/6$，$z_2=(3\pi/2)e^{\mathrm i\theta}$，第一站场分别取 $\epsilon e^{-\mathrm i\theta}$ 和 $\epsilon e^{\mathrm i\theta}$。在 $\epsilon=0$，
+$$
+ \left.\frac{d}{d\epsilon}\right|_0
+    \Re\big[m_2(\epsilon e^{-\mathrm i\theta},z_2)
+           -m_2(\epsilon e^{\mathrm i\theta},z_2)\big]
+     =2\sin\theta\,\tanh J\,\Im\operatorname{sech}^2 z_2>0 .
+$$
+的确，第一站零场时 $\Gamma_{21}=\tanh J\,\operatorname{sech}^2 z_2$，且 $\sin(2\Im z_2)=-1$。两值在零点相等，故充分小的正 $\epsilon$ 给严格反例。此例由有限表抽样发现，符号由上式直接验证。

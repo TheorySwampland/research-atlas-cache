@@ -1,0 +1,77 @@
+"""Exact checks of the path bound and lifting of a two-spin product table."""
+
+from collections import defaultdict
+from fractions import Fraction as Rational
+from itertools import combinations, product
+from math import prod
+
+
+def check_path(vertex_count, edges):
+    # Each edge weight is exp(2J), so all configuration weights are rational.
+    vertices = tuple(range(vertex_count))
+    law = {}
+    for spins in product((-1, 1), repeat=vertex_count):
+        law[spins] = prod(weight for i, j, weight in edges if spins[i] == spins[j])
+    total = sum(law.values())
+    kernel = {
+        (i, j): Rational(sum(weight * s[i] * s[j] for s, weight in law.items()), total)
+        for i, j in product(vertices, repeat=2)
+    }
+    results = [0, 0, 0]
+    for idx in vertices:
+        others = [v for v in vertices if v != idx]
+        for size in range(vertex_count):
+            for pinned in combinations(others, size):
+                mass = defaultdict(int)
+                average = defaultdict(int)
+                for spins, weight in law.items():
+                    pattern = tuple(spins[j] for j in pinned)
+                    mass[pattern] += weight
+                    average[pattern] += spins[idx] * weight
+                error = {
+                    pattern: sum(kernel[idx, j] * s for s, j in zip(pattern, pinned))
+                    - Rational(average[pattern], weight)
+                    for pattern, weight in mass.items()
+                }
+                for pattern, value in error.items():
+                    for position, sign in enumerate(pattern):
+                        if sign != -1:
+                            continue
+                        upper = pattern[:position] + (1,) + pattern[position + 1 :]
+                        diff = error[upper] - value
+                        assert 0 <= diff <= 2 * kernel[idx, pinned[position]]
+                        results[0] += 1
+                for ghost in vertices:
+                    actual = sum(
+                        weight * spins[ghost] * error[tuple(spins[j] for j in pinned)]
+                        for spins, weight in law.items()
+                    ) / total
+                    bound = sum(
+                        kernel[idx, j] * kernel[j, ell] * kernel[ell, ghost]
+                        for j in pinned for ell in pinned if j != ell
+                    )
+                    assert 0 <= actual <= bound
+                    results[1] += 1
+                    results[2] += int(0 < actual < bound)
+    return results
+
+
+def check_pair():
+    count = 0
+    values = [Rational(i, 12) for i in range(1, 12)]
+    for (x, X), (y, Y) in product(combinations(values, 2), repeat=2):
+        gain = min(X - x, Y - y, X * Y - x * y, (1 - x) * (1 - y) - (1 - X) * (1 - Y))
+        assert gain >= min(x, 1 - X, y, 1 - Y) * min(X - x, Y - y)
+        count += 1
+    return count
+
+
+if __name__ == "__main__":
+    samples = [
+        (5, [(0, 1, 2), (2, 3, 5), (3, 4, 3)]),
+        (6, [(j, (j + 1) % 6, 2 + j) for j in range(6)] + [(1, 4, 4), (2, 5, 3)]),
+        (7, [(i, j, 2 + (i * j + i + j) % 4) for i, j in combinations(range(7), 2)]),
+    ]
+    totals = tuple(map(sum, zip(*(check_path(*graph) for graph in samples))))
+    print("pin increments, path inequalities, strict interior cases", totals)
+    print("ordered product tables", check_pair())

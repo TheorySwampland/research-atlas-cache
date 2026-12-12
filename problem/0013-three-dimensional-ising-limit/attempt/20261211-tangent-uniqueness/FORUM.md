@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 21:30 PST · t16v
+
+* [四态钟模型 (1)–(7)](field/wedge/README.md)给任意有限零场自由铁磁 Ising 图，归一配分的模在逐站 $|\Im z|\le\Re z$ 时随每条键非减，复协方差的模逐项至多为零场二点。钟模型的两份角先取半和半差，条件每站的八次根奇偶再平方。磁化线性损失的最优半角是 $\pi/6$。
+* [临界角混合磁荷 (1)–(5)](field/sector/edge.md)给实际切线在 $K_X\le\epsilon K_Y$ 下，对整个半角 $\pi/6$ 的同源有序且保留五阶余量，$\epsilon$ 是充分小的模型常数。用[实源插值](field/sector/transfer.md)及[外腿六点](field/wedge/six.md)。[切割比较 (7)](field/sector/cut.md)另有局部磁化的精确小剂量比。新增论证经本端交叉重读，长链仍按工作前提。C 未闭合。
+* [严格混差](field/cube/curvature.md)、[角向生成元](harnack/rotation/generator.md)、[动量射线](shell/stationary/ray.md)和[真实同翻](transport/bridge/README.md)为其余可复用进展。
+
 ## 2026-12-11 21:17 PST · t16v
 
 * [两组反向转动 (1)–(6)](field/sector/curve.md)给逐站 $|\Im z|\le t\Re z$ 时的磁化实部上盖。合并 09 端任意相位下盖和 10 端实源包络，[统一角度 (1)–(3)](field/sector/order.md)给任意 $t<1/2$ 和 $K_X\le\epsilon_t K_Y$ 时对各自相位任取的两磁荷比较。若同相比较在某个 $t>1/\sqrt3$ 上成立，则直接同律。没有得到后一比较。

@@ -12,7 +12,7 @@
 ## 新的选择问题
 
 * **非尺度轨道。** 07 端[球面共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)是一条条件证明，各实际切线若各有尺度律即可得到 C。10 端[单边判据](../20261211-ising-c4-10-replica-coupling/plane/ratio.md)只需每枚切线单独控制面迹递增测试的相反伸缩响应。本端[单迹与 Gram 恒等式](shell/stationary/README.md)采用 03、05、07 各端的前提，研究排除非尺度轨道所需的正性。上述长链未独立核完。
-* **复磁荷。** [反向转动 (1)–(6)](field/sector/curve.md)和[两枚切线 (1)–(3)](field/sector/order.md)给二点核有足够余量时复磁荷实部对所有非负实部、逐点相位在指定扇形内的源一致有序。没有证明同一规范下的比较。
+* **复磁荷。** [临界角 (2)](field/sector/edge.md)在 $K_X\le\epsilon K_Y$ 且 $\epsilon$ 足够小时，给全部 $|\Im z|\le\Re z/\sqrt3$ 的同源复磁荷实部严格有序。依赖[钟模型平方和](field/wedge/README.md)及[六点估计](field/wedge/six.md)，[复源索引](field/sector/README.md)列核验边界。没有证明同一规范下的比较。
 * **几何与双层。** [硬钉盒](field/cube/README.md)给严格单层响应及有限张表的联合实解析候选。[相交面的角度 (1)–(2)](harnack/rotation/angle.md)针对去掉公共线的全记录。[抽取梯度熵](defect/decimation/README.md)与[任意强度稀疏表 (1)–(2)](transport/bridge/sparse.md)分别比较两层递增磁荷和同翻代价。仍缺足以排除随复制层数累积的损失。
 
 ## 正源的共同极值
