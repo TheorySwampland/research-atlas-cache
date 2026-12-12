@@ -1,13 +1,14 @@
 # ADE chiral algebra identification · atlas-91
 
 * 目标　证明 [Atlas 91](../../problem.md) 的单主 W 代数共形同构及实际半 BPS Casimir 像的强生成。
-* 路线　复用 `30f74d7`。在光滑 Kähler 锥上保留一个超荷，缩小横向圆，用低能局域响应控制普通维数上界。
+* 路线　复用 `30f74d7`。在光滑圆帽的平直尖端保留题定超荷组合，检验真空配对能否给出低能局域算符的维数上界。另有独立的热响应路线。
 * 状态　在研。Lacia，hc 端 `atlas-91`，2026-12-11 18:41 PST 启动。
-* 结论　五维正规谱给出所需级数。新归约允许额外态，所缺集中在六维守恒流的局域低能匹配和光滑谱连续性。仍是条件性进展。
+* 结论　已构造平直尖端的形式等变背景。五维正规谱给出所需级数。仍须核实无穿孔端的真实低能匹配，属条件进展。
 
 ## 入口
 
 * [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。
+* [平直尖端的等变圆帽](work/omega.md)　刚性超荷由完全平直的管延到渐近平直小圆。
 * [一次普通热态的 R 流上界](work/moment.md)　只需归一化荷矩上界和已知正规模式的热权下界。两者均可从[局域响应](work/current.md)和正则模代数检验。
 * [符号判据](work/sign.md)和[有限秩检验](work/koszul.md)　不使用统一热尾，允许未知的[额外单态](work/singlet.md)。
 * [固定底空间的两步极限](work/fixed-ball.md)　几何与动力学主线。用[光滑锥背景](work/cone.md)和[双帽异常](work/cap.md)，在[匹配误差](work/matching.md)所列条件下得到[五维谱比较](work/spectrum.md)与 [AdS 全谱](work/ads.md)。
