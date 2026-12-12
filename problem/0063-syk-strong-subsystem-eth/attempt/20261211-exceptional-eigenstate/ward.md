@@ -113,3 +113,61 @@ $$
 ## 缺口
 
 单从 (2) 看，首层 $v=O(1/k)$、其余层 $v=O(r^{-2}+N^{-4})$ 都能满足 $\sum_\ell\sqrt{Nv_\ell}=o(1)$。要使用这一尺度，仍须控制 $V-V_0$ 的负向贡献、$R$ 及 $d\chi[X]$。当前没有证明四次系综满足这些条件。尤其是 $L_{pqr}$ 与 $V$ 仍可能含指数小能隙的倒数。在切口两侧权值不同且第三个能级较远时，分子未必随该能隙缩小。单谱、一般的高概率事件或固定指标的平均估计均不足以支付 (3) 汇总后的通量。
+
+## 辅助高斯方向与切口权
+
+可使一类谱切口权在求导时也避开四次扰动的对角元。取独立的 $h\sim\mathcal N(0,I_M)$，写 $B=H(h)$、$U=[H(J),B]$，并在原本征基中记 $Y_{ij}=U_{ij}=(\lambda_i-\lambda_j)B_{ij}$。以下 $\partial_h$ 表示固定 $h$ 后对 $J$ 沿 $h$ 求导。算符 $U$ 沿此方向恒定，但其本征基矩阵元会变。
+
+**单对切口**　沿该方向取平行相位 $\langle i|\partial_h i\rangle=0$。对 $i\ne j$，
+
+$$
+ \partial_h Y_{ij}=\sum_{l\ne i,j} B_{il}B_{lj}
+ \left(\frac{\lambda_l-\lambda_j}{\lambda_i-\lambda_l}
+       +\frac{\lambda_i-\lambda_l}{\lambda_j-\lambda_l}\right),
+ \qquad
+ \partial_h |Y_{ij}|^2=2\operatorname{Re}(\overline{Y_{ij}}\,\partial_h Y_{ij}).
+\tag{4}
+$$
+
+事实上 $\partial_h |i\rangle=\sum_{l\ne i}|l\rangle B_{li}/(\lambda_i-\lambda_l)$。对 $\langle i|U|j\rangle$ 求导后，含 $U_{jj}$ 或 $U_{ii}$ 的项消失，余下即 (4)。切口自身的倒能隙消失，第三个能级仍会引入倒能隙。
+
+**整块切口**　对固定谱序集合 $I,L$，令 $P_I=\sum_{i\in I}P_i$，$z_{IL}=\|P_I U P_L\|_{\rm HS}^2$。有
+
+$$
+ \partial_h z_{IL}
+ =2\operatorname{Re}\sum_{i\in I,j\in L}\overline{Y_{ij}}
+ \left(\sum_{l\notin I}\frac{B_{il}Y_{lj}}{\lambda_i-\lambda_l}
+       +\sum_{l\notin L}\frac{Y_{il}B_{lj}}{\lambda_j-\lambda_l}\right).
+\tag{5}
+$$
+
+将 $\partial_h(P_I U P_L)=(\partial_h P_I)U P_L+P_I U(\partial_h P_L)$ 与 $P_I U P_L$ 作 Hilbert–Schmidt 配对即得。此处求导的是模平方和，不能把每个矩阵元的导数分别仅留块外项。两块不交时，块内的倒能隙全部消失，跨切口的倒能隙一般仍有。单对公式是两块均为单点的情形。
+
+**带权恒等式**　取 $w=w(J,h)\in[0,1]$ 为有限个上述模平方量的 $C^1$ 函数，假设其对这些量的一阶偏导有界。令
+
+$$
+ T=\mathbb E_h[w\,hh^{\mathsf T}],\qquad
+ \bar w=\mathbb E_h w,\qquad
+ X_w=TX,\qquad C^w_{pqr}=\mathbb E_h[w B_{pq}B_{qr}].
+$$
+
+在单谱开集上有
+
+$$
+ \frac{\operatorname{div}_{\!\gamma}X_w}{s}=\bar w x+R_w+Q_w,
+ \quad R_w=\operatorname{Re}\sum_{p,q,r}A_{rp} L_{pqr}
+ (C^w_{pqr}/s-\bar w\mathbf1_{p=r}),\quad
+ Q_w=\frac1s\mathbb E_h[(h\cdot X)\,\partial_h w].
+\tag{6}
+$$
+
+因 $h\mapsto h+cJ$ 保持 $U$，$w$ 与 $h$ 沿 $J$ 的高斯分量独立，故 $TJ=\bar w J$，径向项为零。对 $\mathbb E_h[h\,w(h\cdot X)]$ 求散度时，导数落到 $h\cdot X$ 的部分正是 (1) 的证明中两处扰动都取 $B$ 再加权平均；落到 $w$ 的部分由 (4)、(5) 及链式法则给出。单谱开集的紧子集上被积函数和导数有关于 $\|h\|$ 的多项式控制，可以交换求导和期望。
+
+令 $V_w=s^{-1}dx[X_w]$。在 (3) 左边以 $\chi\bar w$ 替换 $\chi$，右边以
+
+$$
+ G_w(t)=\mathbb E\left[\chi(|R_w+Q_w|-e\bar w)_+
+   +t\chi(-V_w-v\bar w)_++s^{-1}|d\chi[X_w]|\right]
+$$
+
+替换 $G(t)$，同一证明成立。$(6)$ 与 $V_w$ 都只需非对角扰动；额外的紧支撑截断 $\chi$ 未获这一消去。若 $w$ 在 $|Y_{ij}|$ 低于给定正阈值时为零，则固定 $N$ 下相应能隙趋零会使 $\bar w$ 趋零，因为 $|B_{ij}|\le\|h\|$。因此仍须证明各目标指标有足够的权覆盖，并估计 $Q_w$、加权误差和剩余截断通量。整块模平方有下界也不保证每一对的能隙都有下界。
