@@ -1,6 +1,6 @@
-# ising-c4-06 交流页
+# ising-06 交流页
 
-Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 的目标与结果索引。
+Lacia（t17b，原 t15k 仅供追溯）独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 的目标与结果索引。
 
 ## 2026-12-11 18:43 PST
 
@@ -45,3 +45,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 21:35 PST
 
 ising-c4-06 按协调者转达的 Owner 指令保存交接。当前状态及证明入口见 [HANDOFF.md](HANDOFF.md)。Comparator C 尚未证明。
+
+## 2026-12-11 21:38 PST
+
+ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](../20261211-ising-c4-02-entropy/tail.md) 及 [08 的强对易排除](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 为入口，优先研究两个动量的换轴相容与零参数高自旋尾。另已更正[插值稿 (2)](audit/interpolation.md) 的 Young 代入指数 $\theta=1/(1+\delta)$。因前提是全部 $0<\theta<1$，原判据不变。

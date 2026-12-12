@@ -1,10 +1,14 @@
 # 外响应与偶标量选择
 
-* **研究端**　`ising-c4-06`，Lacia 独占本目录 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
+* **研究端**　`ising-06`（t17b，原 t15k 的 `ising-c4-06` 仅供追溯），Lacia 独占本目录 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律及全部混合矩收敛到非零场，任意确定正单位的非零弱子列极限只差正常数。不要求纯幂振幅。
 * **路线**　从 [复用入口](../../../../../research-discussion/zoo/ising/result.md) 的 t13w [周期逼近](../20261211-scale-rigidity/mirror/cycle.md) 出发，研究三次增长的平移不变、翻号偶标量相容外响应，优先比较热首项之外的标量传递和奇反射通道。
 * **状态**　探索中，C 待证。上游工作稿均作候选输入。
 * **一句话结论**　若上述周期逼近等前提成立，排除每条真实切线的双向三次标量响应即足够，目前尚缺这种排除。
+
+## 本轮入口
+
+2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
 
 ## 对象
 
@@ -109,6 +113,6 @@
 * [面信息](filter/fisher.md)、[切向二阶矩](filter/moment.md) 以给定两端真面的应力读数表示能量和迹，仍缺两切向分量矩的相等。
 * 本节除明确指出的复核均为依赖同题工作稿的候选推导。未证 C。
 
-## 本轮转接
+## 前任转接
 
-本端 ising-c4-06 的当前状态、新增分支、可复用前提和未完成片段见 [HANDOFF.md](HANDOFF.md)。末批新增[远球剪切](audit/shear.md)、[屏蔽](audit/shield.md)、[应力型](limit/stress.md)、[零参数端点](limit/endpoint.md)和[逐切线插入](limit/localization.md)，均为条件稿。[四点内积](filter/four.md)未完成，不作引用输入。
+前任 ising-c4-06 于 `e93ace2c` 的状态、新增分支、可复用前提和未完成片段见 [HANDOFF.md](HANDOFF.md)。末批新增[远球剪切](audit/shear.md)、[屏蔽](audit/shield.md)、[应力型](limit/stress.md)、[零参数端点](limit/endpoint.md)和[逐切线插入](limit/localization.md)，均为条件稿。[四点内积](filter/four.md)未完成，不作引用输入。
