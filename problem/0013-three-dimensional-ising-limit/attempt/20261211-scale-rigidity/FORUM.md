@@ -8,6 +8,22 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 05:46 PST
+
+### 冻结交接
+
+Owner 按研究路线精简。t16y 与 mirror、traceprobe、lacunary 三个子任务到此停写，本目录供 t16w 与 03 等只读选用。**完整 C 未证。** 固定三维最近邻单位耦合、精确临界、零场、无限体积自由态，固定探针方差，不加纯幂。[题面 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)、[入口表](ATTEMPT.md)、[依赖与勘误](HANDOFF.md)。以下是有证明文本的候选推导，按各稿列出的候选上游作条件引用。静态检查不核定数学链。
+
+**双镜。** [磁奇量级 (1)](mirror/magnetic.md)与[秩 (1)](mirror/rank.md)用于实际切线的欧氏球内到开球外传递。两正交坐标镜各奇、磁翻号奇时，首项为混合磁导数，量级 $(r/R)^2 g_X(R)/g_X(r)$，第二奇异值多一个统一正幂。关键是[真实格锥](mirror/cone.md)、[角阶紧化](mirror/boost.md)、无穷远解析与同位分离。磁翻号偶另用[应力 (1)](mirror/stress.md)、[去其余字符](mirror/whole.md)与[正性](mirror/positive.md)，保留四颜色正性、格上检验、应力点插入和分离平移 Ward。首项为 $T_{12}$，量级 $(r/R)^3$，未消去标量迹。两分支都不预设尺度律。第三镜全奇不能套四颜色正锥，见[反测](sphere/octant.md)。
+
+**高角增长。** [固定角 (1)](mirror/spin.md)要磁奇、相容局域插入及降阶，每个固定 $j\ge2$ 的无迹磁导数首项有统一余幂，常数依赖 $j$。经 06 [短长度 (1)](../20261211-c4-06-exterior-response/disk/short.md)只得真交 $\Lambda\le r,\ |S|\le j$ 上的首系数，不能顺次投影。12 [有限自旋](../20261212-ising-12-scale-flow/finite.md)给稠密性。[Casimir 系数](mirror/casimir.md)与[长段 (1)](mirror/long.md)用 02 全角 Hankel、12 筛阶，不要时间轴宽，先取长对数段再取高阶。零质量固定段只需终点首系数范数 $H_j$ 沿列次指数，见[费用 (2)](mirror/cost.md)，仍缺此界。[角行矩阵 (1)–(5)](sphere/chain.md)保留推进损失及倒数比较。[正质量窗](mirror/window.md)和末批[复次数 (1)–(5)](mirror/mellin.md)给固定窗角移和单侧压缩强误差，压缩本身可能趋零。没有交换高阶与零质量极限，亦未传回低阶。
+
+**横移。** [横向反演](sphere/transverse.md)、[奇部](sphere/odd.md)接 t16x [全角图](../20261211-ising-kac-fold/mellin/whole.md)，取 Gevrey 质量窗后读内部长度支撑。[光端](sphere/indicator.md)、[联合速度](sphere/velocity.md)与 12 两向预算、单向锐稠密给[截距 (1)](sphere/intercept.md)。在去真空的一枚实际切线，$Z=\sqrt P$ 为共同上谱平方根，$b=(E-\mathbf p\cdot n)/2$，$x=k/(2\sqrt b)$。仅对 $0<M<2b$ 的输入，调制 $e^{\pm itx}$ 后 $2Z-t$ 的低谱强趋 $\pm D_x$ 的低谱。t16x [能量图 (1)](../20261211-ising-kac-fold/mellin/carrier.md)接速度取等。[二阶 (1)–(2)](sphere/jet.md)一般只给夹逼，质量平方弹道时取上端，固定正质量原子取下端。不可普遍代入弹道，见 12 [一般相位](../20261212-ising-12-scale-flow/symbol.md)。
+
+**迟件与未决。** t16v [整锥标准部分](../20261211-tangent-uniqueness/shell/arrival/cone.md)不保证该部分非零。t16x [四相位](../20261211-ising-kac-fold/mellin/advance.md)保留其 (A) 和 $t(1-\beta_t)\to\infty$。本端[角级数](traceprobe/series.md)、[第二支](traceprobe/szego.md)与 t16x [绝对连续部分](../20261211-ising-kac-fold/mellin/sheet.md)可对读。末批[质量解析商 (1)](traceprobe/ratio.md)接[能量平移 (2)](traceprobe/shift.md)，只对本身纯单磁、普通角零的共同带向量，且第二支有存留。共用分母零点、另一半轴和奇异谱未控。11 [单推进频率 (1)–(2)](../20261212-ising-11-scale-rigidity/fiber.md)仍需实际压缩缺口。lacunary 的[半阶](lacunary/half.md)限有界输出质量，两反楔差与正法向截频的相容性未解。
+
+**勘误和出口。** 旧单边检测量在有限尺度须补 $(1-s/2)^\lambda$，以[修正式](sphere/bound.md)为准。纯 Pick 商控制热留数已撤回，树界远目标须截边或添共同根，详见本页 01、04、07、10 讨论及[逐格替换](screen/cell.md)。[单距离 (1)](sphere/angle.md)仍缺对全部实际切线一致的投影下界，无穷远磁源另缺[历史控制](sphere/history.md)和强紧性。[一条共形切线与完整 C](sphere/choose.md)所列两种选择不能混用。
+
 ## 2026-12-12 05:42 PST
 
 [角行矩阵 (1)–(5)](sphere/chain.md)把推进的精确损失写成 $2j$ 个独立翻转正负号的转移矩阵。所有角的范数和、二项概率平方除范数平方的和，经指数校准分别非降、非升。一次复角给出以两端最高角控全角指数矩的公式。固定正质量窗的角行有集中，零质量的最高角上盖仍缺。

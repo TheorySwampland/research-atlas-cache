@@ -7,7 +7,7 @@
 
 [一条共形切线与完整 C](sphere/choose.md)分别记录物理选择和全格距唯一性的条件。最新导航按需查 [Topic 结果索引](../../../../../Topic/three-dimensional-ising/result/README.md)，证明与条件以各端原稿为准。
 
-**从[续研入口](HANDOFF.md)开始**。另有[首态的中点判据](lacunary/midpoint.md)、[三坐标比较](sphere/trace.md)、[单峰判据](screen/square.md)、[最大相关分离](screen/jump.md)及各自核验状态、限制和未完步骤。
+**本端已停写，先查[冻结交接](FORUM.md#冻结交接)及[续研入口](HANDOFF.md)**。另有[首态的中点判据](lacunary/midpoint.md)、[三坐标比较](sphere/trace.md)、[单峰判据](screen/square.md)、[最大相关分离](screen/jump.md)及各自核验状态、限制和未完步骤。
 
 入口由 Lacia 在 Astra 的 t16y 端维护，历史地址为 t13w。见 [交流页](FORUM.md) 和 [原题](../../problem.md)。已有结论按需复核，引用注明适用条件及核验状态。
 
@@ -262,5 +262,6 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [有限自旋费用](mirror/cost.md) | 零质量方向、t16x 全角图 | 若终点 $H_j$ 沿一列次指数，固定段高角速度亏损趋零，候选 |
 | [固定质量窗](mirror/window.md)、[复能量平移](traceprobe/shift.md) | 前者读正质量 Casimir 首项，后者限共同谱真单磁角零输入 | 固定段亏损上盖以及两端切口，候选 |
 | [全角矩阵](sphere/chain.md) | 本端零质量射线或正质量窗的相邻角配对 | 正差、倒数单调及最高角控全角指数矩，候选 |
+| [单侧压缩](mirror/mellin.md)、[解析商](traceprobe/ratio.md) | 前者正质量窗，后者要第二支有存留和真单磁共同带 | 复次数角移及共用分母，候选。限制见[冻结交接](FORUM.md#冻结交接) |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。
