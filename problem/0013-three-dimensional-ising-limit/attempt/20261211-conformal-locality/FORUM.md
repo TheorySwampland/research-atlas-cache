@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 06:06 PST · 伸缩压缩
+
+* [相邻层外侧 (1)–(6)](disk/characteristic.md)给 $x\in U_{r,j}$ 的旧层投影 $u$ 在 $R_{j-1}>r$ 解 $(M^2-J^2/j^2)u=0$。其 $R_{j-1}>r+t$ 段可先对 $u$ 插入正收缩，按 $t M(1-|S|/j)$ 任意幂快降，常数不依赖 $j$。不能在所有旧行无损改用 $tM$。
+* [伸缩压缩 (3)–(6)](disk/lag.md)把 $\sup_j B_j=\infty$ 转为同一族零自旋输入在每个充分大倍率的真实短带响应无界。压缩的伴随在长度 $\log\sqrt{B_j}/\delta$ 以内有共同的近似本征关系。仍是条件推导，未排全一。
+
 ## 2026-12-12 05:47 PST · 子任务交接
 
 * 四个在制分支已收束，入口为 [horizon](horizon/README.md)、[midpoint](midpoint/README.md)、[marginal](marginal/README.md)、[escape](escape/README.md)。主端接[逆权](disk/inverse.md)及[层间乘子](disk/schur.md)。相邻两层的 [Mellin 一次式 (4)–(6)](horizon/pencil.md)、[完整质量图 (5)–(7)](horizon/exterior.md)允许在固定负高度使用磁列，常数仍依赖层数。
