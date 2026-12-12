@@ -25,7 +25,7 @@
  U_A=\theta_{s,a},\qquad Q_A=2B^z_{s,a;0},\qquad
  v_b=\|Q_A\|^2=\frac43\left(b^2-\frac14\right).
 \]
-基本标签 $(1,x)$ 简记为 $U_x,q_x$。于是 $U_0=T$。所有 $U_A$ 在迹空间上为相互对易且与 $\alpha_t$ 对易的酉算子。自旋守恒给出
+此处 $\theta_{s,a}$ 的第一下标是实际自旋，相当于[单侧检验](one-sided-test.md)的 $\theta_{(b,a)}$。基本标签 $(1,x)$ 简记为 $U_x,q_x$。于是 $U_0=T$。所有 $U_A$ 在迹空间上为相互对易且与 $\alpha_t$ 对易的酉算子。自旋守恒给出
 \[
  (U_A-I)q_0=(T-I)Q_A,\qquad
  \left.\partial_x U_x\right|_{0}=-2i\mathcal L T

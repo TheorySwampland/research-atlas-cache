@@ -9,7 +9,7 @@
  \|X\|_k^2=\sum_{l\in\mathbb Z}e^{ikl}\langle X_l,X_0\rangle,\qquad
  \langle A,B\rangle=\tau(A^\dagger B).
 \]
-所有有限辅助因子在固定参数下都有指数衰减的迹 $L^2$ 空间尾，故下文的纤维级数绝对收敛。下标 $2$ 代表物理范数时不与动量混用。
+所有有限辅助因子在固定参数下都有指数衰减的迹 $L^2$ 空间尾。确实可把截断宽度等分给有限多行，每行对外侧辅助因子作单行吸收，保留已有物理和辅助因子为旁观张量因子。各行在等距映射后累加的误差仍指数衰减。对零均值向量的远距平移内积，由不交局域近似的迹因子化得到绝对可和性。下标 $2$ 代表物理范数时不与动量混用。
 
 令 $P_n=n^{-1}\sum_{m=0}^{n-1}\theta^m$。证明对所有正整数 $n$，
 \[
@@ -364,3 +364,131 @@ $O(ma^2+nb^2)=O(a^{15}/\log^2(ea))$。因此
 ### 条件改进
 
 若另能证明点范数的 $O(1/(mn))$ 平方界只需 $b\ge c_\epsilon(2+ma^2)^{1/2}a^\epsilon$，对任意 $\epsilon>0$、$m=a$、$n$ 至多为 $a$ 的某一足够高的固定次幂成立，则 (14) 仍适用。取 $b\asymp a^{3/2+\epsilon}$，$n\asymp b^2/(a\log^2 a)$，将得到余流平方范数 $O(a^{-3-2\epsilon}\log^2 a)$、原函数范数 $O(a^{5+4\epsilon}/\log^2 a)$。这意味着对任意 $\varepsilon>0$ 可得 $M_2(t)\le C_\varepsilon t^{20/13+\varepsilon}$ 以及 $\mathscr D_\phi(R,R^{-3/2})\ge c_{\phi,\varepsilon} R^{-2/5-\varepsilon}$。本条件没有用在 (19)–(21) 中。
+
+## 多级平均只需点估计
+
+下面消去 (14) 中的 $\sqrt m$ 损失，并推广到任意有限层。关键是同时在各切分坐标上平均提升，保留第一物理站的条件期望。为给出清晰的依赖，设
+\[
+ a_1,\ldots,a_d\ge1,\qquad
+ m_1,\ldots,m_d\ge1,\qquad
+ U_i=\theta_{a_i,0},\qquad
+ P=\prod_{i=1}^d P_{a_i,m_i},\qquad M_{>i}=\prod_{j=i+1}^d m_j,\quad
+ M=\prod_{i=1}^d m_i .
+\]
+设 $K\ge1$ 满足下面的**点估计**。每个 $1\le i\le d$ 和 $1\le l\le m_i$ 都有
+\[
+ \left\|P_{a_i,l}\prod_{j>i}P_{a_j,m_j}j_0\right\|_2^2
+ \le \frac{K}{lM_{>i}} .
+ \tag{22}
+\]
+只要一个后缀的第一边长度可以变，后面的长度可固定。将证明如下**全动量估计**，其中 $C_0$ 为绝对常数，
+\[
+ \boxed{\displaystyle
+ \sup_k\|Pj\|_k
+ \le C_0^d\sqrt K
+ \left[
+ \frac1{\sqrt M}+
+ \log(eM)\sum_{i=1}^d\frac1{a_i\sqrt{M_{>i}}}
+ \right].}
+ \tag{23}
+\]
+(22) 是静态有限辅助张量问题。由 (17) 的证明，若每个 $j\ge2$ 都满足
+\[
+ a_j\ \ge\ 576\left[2+\sum_{i<j}(m_i-1)a_i\right]^2 ,
+ \tag{24}
+\]
+依次加入新载体就可以取 $K=3^d$，因为所有子区间平均仍在同一保留代数中。[低阶估计](low-rank.md)式 (1) 将给出更强的替代条件。
+
+### 首站的精确损失
+
+设 $C=\mathbb E_{\ge1}$，作用在右半链 $[0,\infty)$ 上。本小节 $\Theta=\theta_{a,0}$、$t=1-4\chi_a/a^4$。对 $CX=0$，
+\[
+ \|(I-C)\Theta^l X\|_2^2=t^l\|X\|_2^2 .
+\]
+事实上 $X=\sum_\alpha\sigma_0^\alpha X_\alpha$，$X_\alpha$ 属于 $[1,\infty)$，变换后首站的 Pauli 系数由 $l$ 个门的 $A$ 矩阵乘积给出。它们的归一辅助 Gram 为 $t^l I$，与其右侧的 $\Theta^l X_\alpha$ 迹独立。此计算对任意 $L^2$ 的右尾系数由稠密性成立。因为 $\Theta$ 保持右半链及其平移，$(I-C)\Theta^l C=0$。故极化后，$i\le j$ 时有精确等式
+\[
+ \begin{aligned}
+ \langle (I-C)\Theta^i X,(I-C)\Theta^j X\rangle
+ &=t^i\langle X,\Theta^{j-i}X\rangle,\\
+ \langle C\Theta^i X,C\Theta^j X\rangle
+ &=(1-t^i)\langle X,\Theta^{j-i}X\rangle .
+ \end{aligned}
+ \tag{25}
+\]
+将第二行的 $1-t^{\min(i,j)}$ 展成几何和。任意整数 $L\ge0$、$l\ge1$ 有
+\[
+ \boxed{\displaystyle
+ \|C\Theta^L P_{a,l}X\|_2^2
+ =(1-t^L)\|P_{a,l}X\|_2^2
+ +\frac1{l^2}\sum_{u=1}^{l-1}(1-t)t^{L+u-1}
+ (l-u)^2\|P_{a,l-u}X\|_2^2 .}
+ \tag{26}
+\]
+
+对第一边长度 $l\le m_i$ 的第 $i$ 个后缀，各边允许在相应正向序列上平移 $0\le L_i\le l$、$0\le L_j\le m_j$（$j>i$）。记该平移后的平均为 $P_{[i,d]}^{L,l}$。由 (22)、(26)，
+\[
+ \|C P_{[i,d]}^{L,l}j_0\|_2\le C_1^d\sqrt K\,
+ \sum_{j=i}^d\frac1{a_j\sqrt{M_{>j}}}
+ =:E_i .
+ \tag{27}
+\]
+详证如下。记 $Y=\prod_{j>i}(U_j^{L_j}P_{a_j,m_j})j_0$，$e=\|CY\|_2$，$X=(I-C)Y$。因平移可交换且酉，(22) 给
+$\|P_{a_i,h} X\|_2^2\le 2K/(hM_{>i})+2e^2$ 对 $1\le h\le l$。代入 (26)，用 $1-t^{L_i}\le L_i(1-t)$ 和 $\sum_{u=1}^{l-1}(l-u)\le l^2/2$，对应 $K$ 的部分至多 $3(1-t)K/M_{>i}$。对应 $2e^2$ 的权重和至多一。最后加回 $CY$ 的贡献，得
+\[
+ \|C U_i^{L_i}P_{a_i,l}Y\|_2
+ \le \frac{2\sqrt K}{a_i\sqrt{M_{>i}}}+(1+\sqrt2)e .
+\]
+末端 $Cj_0=0$，从后往前迭代可取 $C_1=3$。这里 $1-t\le 4/(3a_i^2)$。尤其在两级情形，首项为 $O(1/(a\sqrt n))$，用各个 $\theta_a^i$ 的范数分别相加会多付 $\sqrt m$。
+
+### 不同次序的公共提升
+
+对一个标签序列 $\mathcal I$ 用 $V_\mathcal I$ 表示按此顺序先后作用的单站乘积，故写成矩阵时最后一个标签在最左。对每个将要平均的前段 $W$，把 $\mathcal I$ 重排成 $\pi$，使 $W$ 在前、余下标签 $W'$ 在后。用 $\mathscr R_\pi$ 表示逐次换序的辅助酉矩阵，使
+\[
+ V_\pi=\mathscr R_\pi V_\mathcal I\mathscr R_\pi^\dagger,\qquad
+ \iota_{\pi,x}(Z)=
+ \iota_{\mathcal I,x}(\mathscr R_\pi^\dagger Z\mathscr R_\pi).
+\]
+因各门均为零快度，$V_{\mathrm{rev}\,\mathcal I}=V_\mathcal I^\dagger$，并且同一 $\mathscr R_\pi$ 实施反序列间的换序。确实每次相邻交换在倒序时仍交换同两因子，零快度的 $\mathbb R$ 自伴且逆矩阵是自身。用倒序中的相应交换依同一次序逐步作用即可。
+
+将 (6) 中的 $F_m,G_m$ 在次序 $\pi$ 中构成，再分别用 $\mathscr R_\pi^\dagger(\cdot)\mathscr R_\pi$ 转回共同坐标，记为 $\widetilde F_W,\widetilde G_W$。在共同物理站 $1$ 及切口 $2$ 中有
+\[
+ \begin{aligned}
+ (\operatorname{id}\otimes\iota_{\mathcal I,2})
+ [V_\mathcal I^\dagger\widetilde F_W V_\mathcal I]
+ &= C W j_0,\\
+ (\operatorname{id}\otimes\iota_{\mathrm{rev}\,\mathcal I,2})
+ [\widetilde G_W]&=C W' j_0 .
+ \end{aligned}
+ \tag{28}
+\]
+第一行在 $\pi$ 坐标中等于 $V_L^\dagger C(\boldsymbol\sigma,r_m)V_L$ 的像，正是只迹掉首站的变换后流。第二行在倒序坐标中使用 $V_R^\dagger$ 作前段的单站乘积，故只迹掉首站恰得 $V_R C(\boldsymbol\sigma,s_m)V_R^\dagger$ 的像。此处 $C(v,w)$ 是 (3) 的双线性式，$C Wj_0$ 中的 $C$ 是条件期望。各 $\theta$ 交换，故倒序的前段变换等于 $W'$。两种嵌入均为保迹等距，(28) 因而控制整个平均提升的点范数。
+
+设一组切分使用非负权重 $p_W$，和为一。记 $D_{\mathcal I}(W')$ 为 $Q(V_R^\dagger)$ 在 $\pi$ 坐标下按原切口 $2$ 嵌入的结果。由 (5)、(6)、(28) 得
+\[
+ \boxed{\displaystyle
+ \left\|\sum_W p_W\,[q(W)+\zeta^2 D_{\mathcal I}(W')]\right\|_k
+ \le 2\left[
+ \left\|C\sum_W p_W Wj_0\right\|_2+
+ \left\|C\sum_W p_W W'j_0\right\|_2\right].}
+ \tag{29}
+\]
+等式 (28) 的使用不要求不同的前段形成包含关系。这里固定的是整个有序序列，各切分点都可独立选择重排。若在序列最前加上固定标签串 $W_0$ 而将所有切分的前段改成 $W_0W$，使用只对原来各槽换序的选择，后段项变为 $W_0D_{\mathcal I}(W')$。这由嵌入的定义直接成立，未将后段解释为独立随机向量。
+
+### 多级二分
+
+固定后缀 $i,\ldots,d$，记
+\[
+ B_i(l)=C_2 P_{a_i,l}\prod_{j>i}P_{a_j,m_j}j_0,\qquad
+ C_2=\mathbb E_{\ge2}.
+\]
+对 $2\le l\le m_i$ 分成 $L=\lfloor l/2\rfloor$ 与 $N=l-L$。第一次在标签数 $(N,m_{i+1},\ldots,m_d)$ 上作 (29)，各前段次数独立地均匀取 $0,\ldots,N-1$ 和 $0,\ldots,m_j-1$。对应的后段次数于是各在 $1,\ldots,N$ 和 $1,\ldots,m_j$ 上均匀。第二次在整个序列前加 $L$ 个 $a_i$ 标签，在每个前段前加上相同的 $L$ 个标签。两次右端都由 (27) 控制，因 $L\le N$。将第一次的平均施以 $U_i^L$，再从第二次减去它，(29) 的后段完全消去。因此
+\[
+ \left\| C_2 U_i^L P_{a_i,N}\prod_{j>i}P_{a_j,m_j}j_0
+   - U_i^L B_i(N)\right\|_k\le8 E_i .
+\]
+由两块的平均权重，
+\[
+ \|B_i(l)\|_k\le
+ \max\{\|B_i(L)\|_k,\|B_i(N)\|_k\}+8E_i .
+\]
+$\|B_i(1)\|_k$ 是下一后缀的全长尾范数，最后的空后缀为零。迭代所有层，得到 $\|C_2 Pj_0\|_k\le8\sum_i \lceil\log_2 m_i\rceil E_i$。再加首两站条件期望差的纤维范数，至多 $2\sqrt{K/M}$，从而 (23) 成立。
