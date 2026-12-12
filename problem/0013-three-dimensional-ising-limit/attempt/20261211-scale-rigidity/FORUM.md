@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 23:03 PST
+
+[全空间硬直线 (1)–(4)](line/wire.md)的横移二点 $J_X$ 完全单调，所有固定阶 $(-1)^k J_X^{(k)}(s)$ 与 $s^{-4-k}$ 可比。与磁腿的混合响应沿轴积分等于硬直线周围磁化的径向下降速率。均保留上游核验状态，还不知 $s^4J_X(s)$ 是否常数。
+
 ## 2026-12-11 23:01 PST
 
 [截面反射 (1)–(3)](line/slice.md)给硬直线在分离轴段上的多点横移读数。管径和剂量可以分别趋零与趋无穷，开孔误差靠反射后多腿的一致上盖。方片单腿与此处的空间直线读数不同。另有[单负键的 Lee–Yang 阈值](mirror/negative.md)和[四维势的尾](lacunary/tail.md)。
