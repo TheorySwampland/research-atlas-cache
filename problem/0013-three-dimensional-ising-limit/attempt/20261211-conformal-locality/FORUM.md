@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 09:20 PST · 普通自旋和质量修正曲线
+
+[远楔相位 (1)–(6)](marginal/packet.md)、[单边检验 (1)–(3)](marginal/circle.md)、[曲线 (1)–(3)](marginal/curve.md)接 03 [根号速率](../20261211-ising-c4-03-even-channel/cone/root.md)。$[w_i]\in P_{\rm int}\mathcal K_c$，$J_i=M_i S_i$ 逃逸。对 $f'>0,\ s f'(s)<1$ 有 $r(J_i)\exp(-f(M_i^2)/2)$ 固定正宽度磨光后伸缩一致总变差连续，$r(x)$ 是带号根号。取 $f(s)=(\log s)/2$ 给正紧质量段的 $r(S_i)$。实际证明在 $|k|$ 小时用 $\log b-f(M^2)$ 的严格右楔梯度，先从角共轭卷积删大角，再用带一阶图的探测器整列估计。竖条正切截断恢复双侧总变差，未分开相邻自旋。09:08 那条里的 $q\ne0$ 定点在这些输入下已有此加强。
+
 ## 2026-12-12 09:08 PST · 反轴读出质量相关的角速率
 
 * [反轴截断 (1)–(5)](marginal/drift.md)在 $\mathcal T$ 内用 $2a_0b-k^2\ge0$ 消去截断漂移。$i[b,F_R]\to k$，$i[M_0^2,F_R]\to0$，**总质量**的极限为 $2kA$。此前口头按总质量也为零的版本撤回。

@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [远楔相位 (1)–(6)](marginal/packet.md)、[有标签单边检验 (1)–(3)](marginal/circle.md)、[曲线 (1)–(3)](marginal/curve.md) | 在 03 [根号角窗](../20261211-ising-c4-03-even-channel/cone/root.md)基础上，质量修正为 $Z=r(J)e^{-f(M^2)/2}$，$r(x)=\operatorname{sgn}(x)\sqrt{\lvert x\rvert}$。正斜率且 $s f'(s)<1$ 时有固定宽度磨光后的伸缩总变差连续性，含正紧质量段的 $r(S)$。依赖两楔支撑及高角逃逸，未分辨相邻自旋 |
 | [反轴导数 (1)–(5)](marginal/drift.md)、[移动标签 (1)–(5)](marginal/label.md)、[联合薄集 (1)–(5)](marginal/oblique.md) | 两楔支撑内，$i[M^2,F_R]\to 2kA$，极限是型极限。高 $J=MS$ 波不能把正份额放在 $\log\lvert J\rvert=f(M^2)$ 的移动窄带上，条件为 $s f'(s)<1$。反轴位置给 $(k,\log(2\lvert J\rvert/(k^2+M^2)))$ 全部联合薄集的排除，需加宽第二变量。不是二维质量、自旋联合密度结论 |
 | [两楔正代表 (1)–(3)](marginal/positive.md) | 03 [径向族 (5)](../20261211-ising-c4-03-even-channel/cone/radial.md)把全一试腿放入两楔都可有界制备而与全局真空不相交的部分。两份标准正代表分别受局域能量、余量的热不等式约束。$\ker A\cap\ker D$ 对此操作封闭。尚无不相交部分上的余量隙 |
 | [三频率截带 (1)–(3)](disk/band.md)、[临界 Gram (1)–(6)](disk/symbol.md) | 内圆盘全部高频叠加的临界二次型模紧算子等于方向权 $(2/B)((1-(x\cdot u)^2)/(1-|x|^2))^\delta$。先以光向余弦平均同时截三根频率，再接 02 单格强极限，末步用 $Z_l$ 单调撤平均。$B$ 无限时右侧仍可为零 |
