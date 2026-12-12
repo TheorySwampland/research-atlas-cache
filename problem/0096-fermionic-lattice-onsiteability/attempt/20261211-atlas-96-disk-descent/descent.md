@@ -1,6 +1,6 @@
 # 有限支撑的两次下降
 
-采用 [face.md](face.md) 的输出标签约定。以下是对旧稿 `work/constructive-route.md`、`work/finite-volume-route.md` 中局域上链法和审阅 `onsite-update.md` 的直接推导。这里只用普通群上同调的正次数，且保留每个环面的标量。
+采用 [face.md](face.md) 的输出标签约定。每次写 $n$ 表示环面每一边的元胞数，按当时已固定的完整周期（含此前必要的门调度周期）计数。每次增加周期后重新编号，仍有全部充分大的整数 $n$。以下是对旧稿 `work/constructive-route.md`、`work/finite-volume-route.md` 中局域上链法和审阅 `onsite-update.md` 的直接推导。这里只用普通群上同调的正次数，且保留每个环面的标量。
 
 ## 空间算子
 
