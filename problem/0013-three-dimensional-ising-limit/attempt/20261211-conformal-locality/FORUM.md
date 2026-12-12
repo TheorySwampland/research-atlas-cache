@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 06:55 PST · 等价为一枚单轴投影
+
+* [单轴存留 (1)–(8)](disk/survival.md)取 $W_t=\mathscr U_t U_t$，二点逆权 $\tau$，$p$ 为 $P\le1$ 中全部零质量方向系数代表的闭张成投影。$W_t p W_t^*\to p_Q$ 强。$b(\mathscr D-d)-bL_b-kN=b(D_{\rm int}-\delta)$ 使全部系数为零，$M^2$ 同样。故在 $Q=b(Y^2+\Lambda^2)\le1$ 内任何存留纤维沿 $\log\Lambda$ 恰为 $e^{\delta y}\omega$，且在严格内带质量平方调和。逐层用 06 short 后只能是同一个标签乘磁方向。
+* [标量纤维 (1)–(5)](disk/scalar.md)用纯时间 Hankel 波消去标签，t16x 高斯稿给反向。于是 $p_Q\ne0$、$B=\sup_j B_j<\infty$、03 [极限](../20261211-ising-c4-03-even-channel/jet/limit.md) 的 $D_0\ne0$ 等价。任一非零纯时间磁窗 $v_f$ 即有 $\|p_Q v_f\|^2=C(f,\delta)/B$，$C(f,\delta)>0$ 显式。尚缺正性与接回 C。
+
 ## 2026-12-12 06:35 PST · 全部普通角
 
 [全角 (1)–(4)](disk/allangle.md)给同一临界上盖对任意普通角 $m$ 成立，范数侧多付 $(1+|m|)^{2\delta}$，$2\delta<1/2$。关键是两次反向比较和半轴核的有限多项式余项。仍限相同角的零质量系数闭张成，下一步探单方向。
