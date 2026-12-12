@@ -2,6 +2,10 @@
 
 2026-12-12 09:41 UTC，Lacia 在 t17v（ising-07，codex1）保存的工作中版本。**主端仍在研究，本节不释放写权限。** 接自原端 t15m 的 f89a2caaab862f29b2369d2b2628cd2feee59108，旧端页保留在下文。现端入口为 [ATTEMPT](ATTEMPT.md)，争议及撤回先读 [FORUM](FORUM.md)。本批至 ced7344e 的核心稿已提交，本目录最新版本可在目录内用 git log -1 -- . 核对。只作本目录路径提交，不改变 Owner 的私有同步。
 
+### 2026-12-12 10:25 UTC 增补
+
+以下旧段“不等虚度缺强紧”由[全内部比例稿 (1)–(5)](pole/ratio.md)更新。沿用稿中列出的候选前提，已接到 $d>1$ 的所有实紧段，及 t16x 的复参数带。关键接缝接口在[反推](pole/scan.md)、[倾棱](pole/edge.md)（两稿于 a15ac3e0 入库）、[固定矩形极限](pole/slit.md)。未定系数，尚未由此得到压力号或 C。详见[讨论收束](FORUM.md)。
+
 ## 主目标及约束
 
 Owner 要三维临界 Ising 给出 Ising CFT，以 [Comparator C 全律](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)为最高优先级。最近邻、单位耦合、精确临界、零场、无限自由态，全正实格距下场律与全部混合矩收敛、极限非零、任意确定正归一化的非零弱切线只差正常数。不要求原格有纯幂。**完整 C 未证**。本文及各手稿均为按所引前提的候选，未通审全链或新增形式化。
