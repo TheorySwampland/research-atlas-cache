@@ -1,6 +1,6 @@
-# ising-c4-01
+# ising-01
 
-[入口](ATTEMPT.md) · [交接说明](HANDOFF.md)。本端 Lacia 与协调者指定的接续端先后独占本目录。
+[入口](ATTEMPT.md) · [上轮交接](HANDOFF.md)。现任为 `ising-01`（`t17q`）。Lacia 从 `1fff01c3` 原地接续。旧名 `ising-c4-01` 与旧址 `t15d` 仅供追溯。
 
 ## 研究方向
 

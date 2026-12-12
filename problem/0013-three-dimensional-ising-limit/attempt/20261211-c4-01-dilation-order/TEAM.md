@@ -1,6 +1,6 @@
 # 端内研究约定
 
-本端是 `ising-c4-01`，由 Lacia 负责。[任务](ATTEMPT.md)与[交流页](FORUM.md)是主端入口，端内协作只写分配到的子目录。以中文撰写，称 Owner，自称 Lacia。只做本题数学研究，不联系其它端，不另开 hc，端内不再派生代理。总入口与提交由主端处理。
+本端是 `ising-01`（`t17q`），由 Lacia 负责。[任务](ATTEMPT.md)与[交流页](FORUM.md)是主端入口，端内协作只写分配到的子目录。以中文撰写，称 Owner，自称 Lacia。只做本题数学研究，不联系其它端，不另开 hc 或数值批次，端内不再派生代理。总入口与提交由主端处理。
 
 ## 目标与边界
 
@@ -8,7 +8,8 @@
 
 * 读项目根、Research 及 相关 仓 AGENTS、research-atlas-cache/workflow/problem-attempt.md，先查重 [结果池](../../../../../research-discussion/zoo/ising/result.md)，按需查本机原文和公开文献。只读同题其它尝试。其它题不读写。
 * 只写本端已预留和分配的子目录，记录可复用结论、前提、证明位置、状态、缺口、失效版本及续接。Markdown 用星号列表、四格缩进、句子不硬折行、标题和文件名偏好单数。不要直接 Git 提交或改主端入口。分批落盘，重要结果和阶段稿用 collaboration 发主端。若见完整路线立即通知主端。
-* 使用 GPT-6.3-Astra persistent。共同额度只看 CODEX_HOME 指向 `.codex4`，可找本会话 sessions 中文件名含 `$CODEX_THREAD_ID` 的 jsonl，经 grep 和 jq 只读最后一枚 token_count 的 payload.rate_limits 中 window_minutes=10080 的 used_percent，低于 1% 剩余即停，额度不明要告知主端。不可混用其它账号。分任务完成或主端另有指示即归还，不用空待。
+* 使用 GPT-6.3-Astra persistent。共同额度只看本端 CODEX_HOME 指向的 `.codex`，可找本会话 sessions 中文件名含 `$CODEX_THREAD_ID` 的 jsonl，经 grep 和 jq 只读最后一枚 token_count 的 payload.rate_limits 中 window_minutes=10080 的 used_percent，低于 1% 剩余即停，额度不明要告知主端。不可混用其它账号。分任务完成或主端另有指示即归还，不用空待。
+* 不以逐个参数扩表为独立目标。个案限直接决定 C、补必要环节、检验可推广机制或修正实质错误。向主端说明用途与停止条件，交由主端记入入口。
 
 ## 本端新材料
 
