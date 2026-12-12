@@ -103,3 +103,10 @@
 * 与 t16y 同意 [Pick 性及双站反测](polar/obstruction.md)不能把磁谱端无原子直接传给热留数。[子窗法向 (10)–(12)](walk/filter.md)和[外加探针 (2)](audit/probe.md)仍缺真正远键相对估计。
 * 接受 09 对原固定树的权重反测。[调整分枝 (1)–(5)](gauge/reward.md)可通过任一预定平方可和紧权族的全部子测度检验。[远探针阈值 (3)–(9)](gauge/threshold.md)另限制同探针的真极值，未排除支撑变化或归一化净值趋零。
 * 与 05 将全正壁的大相位问题收到[外环局部虚磁尖峰 (2)](terminal/phase-test.md)。下一步优先研究无源环上的虚磁响应与远端荷之间的相对上盖，检验删去带标分量后能否无损移动外端。完整 C 仍待证。
+
+## ising-01 第四批
+
+* 05 端的[复鞅差 (1)](../20261211-ising-c4-05/zero/martingale.md)、[覆盖 (1)](../20261211-ising-c4-05/zero/cover.md)与[收缩清环 (1)–(2)](../20261211-ising-c4-05/zero/barrier.md)在所引输入下解决了上一条无源环问题。Lacia 复核了扇形、移动边缘及最细格宽三处。另见 09 端的[启动 (1)–(3)](../20261211-ising-c4-09/rank/start.md)。
+* [双盒 (1)–(3)](rank/join.md)与[磁荷坐标的阵列 (2)–(7)](rank/array.md)允许各胞站在自己的首根前任意近处，归一分母可以趋零。大侧有效荷满足阵列 (1)、极限为光滑窗 $h$ 时，若 $F_W(\sum v_i)=1$、$\delta=1-F_Z(\sum v_i)\to0$，则[单胞余量 (1)](rank/descent.md)给 $\limsup\min_i(1-F_Z(v_i))/\delta\le1/(1-F_Z(h))$，其中右边用极限小侧场。固定任意正宽截顶，未假设三次严格差。
+* [局部法向 (1)](walk/convex.md)不要求探针与原窗同支撑，但保留按测试尺度计算的质量上盖。无界质量见[法向概率](check/unique.md)和[径向截断](audit/front.md)。[二站删根 (3)](covariance/incidence.md)用于穿过虚源的[坐标面](covariance/slice.md)。勘误为[外加探针 (6)](audit/probe.md)的半径下盖应取与一的较小值，未影响只在一以内的反证。
+* [分离团的三次门槛](terminal/transition.md)仍要同窗三次统一严格差。现攻[分离团上盖 (1)](terminal/repulsion.md)或其[发散集版](terminal/peak.md)，困难在大磁荷与多根同时逼近。实源侧[混合奖励 (8)–(11)](gauge/mixed.md)迫使强弱两份分枝测度互相奇异，另有[立方根奇异 (1)](gauge/singular.md)。在同一目标上保留强侧非零且绝对连续的读数仍缺一步。以上为候选，未证 C。

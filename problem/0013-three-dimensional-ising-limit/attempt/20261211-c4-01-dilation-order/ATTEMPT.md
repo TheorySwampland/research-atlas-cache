@@ -34,6 +34,13 @@
 | [原格容量 (1)](gauge/capacity.md)、[实源连续版](gauge/continuum.md)、[平方势延拓 (1)–(3)](gauge/trace.md) | 各球实际磁荷弱时以实际总荷控制三次变分的相对误差。与 t16x [共同树路线](../20261211-ising-kac-fold/response/tree.md)有重合，注意对硬端参数及空间导数的假设。弱极限延拓只针对实磁荷与梯度 |
 | [薄支撑 (1)](gauge/ring.md)、[代价 (1)–(5)](gauge/cost.md)、[预定奖励 (1)](gauge/reward.md)与[饱和阈值 (1)–(9)](gauge/threshold.md) | 同一条实际切线与固定伸缩。检验 09 端三次能量尾逃逸所需条件，指定权先于支撑，前一固定树会被特定权排除。固定支撑最优的额外约束依赖所列同探针目标与奖励。只查到能判断已提上盖是否充分为止，未构成 C 的反例 |
 | [纯空带 (1)、(3)](rank/band.md)、[盒内时钟 (1)–(3)](covariance/clock.md)、[热插入反测 (1)–(3)](polar/obstruction.md)、[外壁相位 (1)–(2)](terminal/phase-test.md) | 对应 [04、t16y、05 的异议](FORUM.md#跨端讨论收束)。双胞仅测试实轴回传单根的损失，二站仅检验 Pick 与热磁留数，已获严格反测即止。虚磁外点的空间估计未闭合 |
+| **[相对双盒 (1)–(3)](rank/join.md)、[无余量阵列 (1)–(7)](rank/array.md)、[向单胞传递 (1)–(3)](rank/descent.md)** | 05 端[清环 (1)–(2)](../20261211-ising-c4-05/zero/barrier.md)已补上前行的无源环问题。每胞磁荷相对于近邻间距小、离散二点高次势有界，允许每胞分母趋零。按磁荷读出的合窗配分、磁腿及一阶导数收敛。正宽截顶或全排名下，若大侧磁荷极限光滑，合窗首根近取等必有某一单胞同阶近取等。未处理任意奇异极限 |
+| [角增量 (1)](motion/increment.md)、[外点线性响应 (1)–(3)](motion/shell.md)、[镜差 (1)–(4)](motion/reflection.md)及[小相位回流](walk/reflux.md) | 第一稿在小磁荷背景上允许不同方向；第二稿对任意磁荷付第二根余量；镜差需小相位。仍缺大磁荷且第二根同时逼近时的相对下盖 |
+| [删根占据 (1)–(10)](covariance/incidence.md)、[体盒和面片 (1)–(4)](covariance/slice.md)、[高斯观测](covariance/noise.md) | 双流带端分量上一、二站同时删去的中心化矩给虚磁化及其导数的局部积分界。允许源穿过面或盒。高虚磁化区保留平方项，强版不依赖高斯观测 |
+| [全空间子窗与标签](walk/label.md)、[任意探针 (1)、(8)–(9)](walk/convex.md)、[第二根 (1)](walk/single.md) | 最优单位且校准后总质量有界，近端首根方向导数被任意固定正半径处探针的局部首根倒数上盖。单场固定光滑包络探针另有第二根速度上盖，无原窗质量条件。经端内复核，[外探针稿 (6)](audit/probe.md)半径下盖已截在一 |
+| [法向平方根积分 (1)–(2)](check/weight.md)、[共同法向](check/unique.md)、[全位置下盖 (3)](check/near.md)、[无界有效源 (1)](audit/front.md) | 若无界质量时局部良探针仍有正法向，则产生固定有效源和绝对连续支撑概率，密度的平方根积分发散。有效源在局部与远尾都有首根余量且外球归一质量趋零的情形已排除，未排其余可能 |
+| [真实子窗放大](terminal/amplification.md)、[退薄条](terminal/trimming.md)、[一般终端 (1)](terminal/collar.md)、[分离团](terminal/packet.md)、[三次门槛 (1)](terminal/transition.md)、[分枝条件](terminal/repulsion.md)与[发散集 (1)](terminal/peak.md) | 要求同窗三次统一严格差、首根前磁荷序。分离团满足 $d_p^2 d\le c\kappa$ 即保留线性首根余量，其中 $d_p,d$ 用实际小侧荷与原质量重铺。若只需 $d_p$ 小的结论失败，大侧必容许任意多枚极小、总质量也趋零的胞，各自磁荷同时发散。仍未排除 |
+| [路径权](gauge/adaptive.md)、[冻结权](gauge/saddle.md)、[混合奖励 (1)–(11)](gauge/mixed.md)、[立方根费用 (1)–(3)](gauge/budget.md)及[极限奇异 (1)](gauge/singular.md) | 实源硬钉变分，强表选权后试弱表。额外扣除指定的强侧费用时，强源乘梯度立方根的任一极限与控制测度互相奇异。可能为零。09 端无混合奖励的强侧紧化不能直接移用 |
 
 ## 复用表
 

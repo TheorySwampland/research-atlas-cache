@@ -80,7 +80,7 @@ $$
                  \big(j_U(t)|_{Q_M}+\epsilon t a\big).
                                                                     \tag{6}
 $$
-这只需[慢网格代换][contact]的各固定阶传递，输入重铺由 $f_i+a_i$ 的重铺上盖，细层条件亦可按该和选择。任意预定有限表的 $\epsilon$ 可共用网格，以下只用一列 $\epsilon\downarrow0$。由 (5)，右端半径至少是 $1/F_U(\sigma_U|_{Q_M}+\epsilon a)$，因为各项非负且输入受 $t(\sigma_U|_{Q_M}+\epsilon a)$ 上盖。
+这只需[慢网格代换][contact]的各固定阶传递，输入重铺由 $f_i+a_i$ 的重铺上盖，细层条件亦可按该和选择。任意预定有限表的 $\epsilon$ 可共用网格，以下只用一列 $\epsilon\downarrow0$。由 (5)，右端半径至少是 $\min\{1,1/F_U(\sigma_U|_{Q_M}+\epsilon a)\}$，因为各项非负且在 $0<t<1$ 时输入受 $t(\sigma_U|_{Q_M}+\epsilon a)$ 上盖。
 
 固定小 $\epsilon>0$。由凸性，$F_{Z_i}(f_i+\epsilon a_i)\ge1+3\kappa\epsilon/4$ 于充分大的 $i$。用[径向截断 (3)][decay]，选择依赖 $\epsilon$ 的固定壳宽，使一份壳窗首根倒数至少为 $1+\kappa\epsilon/2$。它必碰 $K$，否则由 $f_i$ 上盖。壳宽固定，因此它被 $f_i^M+\epsilon a_i$ 上盖，$M$ 充分大且固定，与 $i$ 无关。整格约定只需给 $M$ 另留一圈固定距离。另一方面在某个固定小球尺度，每球上该合窗首根倒数至多为 $1+\kappa\epsilon/4$，因 $F_{Z_i}(f_i)\le1$。按[紧列稿 (6) 的证明][tight]用[单场局部余量][boundary]，早根的磁荷留数有共同正下界。因此 (6) 在 $Z$ 侧的级数半径至多 $(1+\kappa\epsilon/2)^{-1}$。写 $\sigma=\sigma_Z$，得到
 $$
@@ -180,3 +180,72 @@ $H_i$ 的支撑及局部小条件在选列时固定保留，因为 $l_0$ 固定�
 [replace]: ../walk/replace.md
 [odd]: ../../20261211-conformal-locality/choice/magnetic/odd.md
 [simple]: ../terminal/measure.md
+
+## 一枚固定光滑标的整份端点谱
+
+取固定非负光滑紧支窗 $b$。可把单腿 $J$ 换成
+$$
+        m_b(v)=-D_b\log M(v),\qquad M(v)=E e^{iX(v)} .
+$$
+下式仍限于[总质量稿][mass]的场对和 $g_Z(1)=1$ 的单位。令 $f_i$ 是任意 $F_{W_i}(f_i)\le1$ 的非负有界紧支体窗，$|f_i|$ 有共同上盖。则
+$$
+       \boxed{\quad
+          \lim_{t\uparrow1}\limsup_i (1-t)m_{b,Z_i}(t f_i)=0 .
+            \quad}                                                \tag{14}
+$$
+这比只控制第一枚根的 $D_b F$ 多处理了一团相邻根。证明采用[紧列稿 (5)–(7)][tight]和[标量移动谱 (1)](scalar.md)的局部标版本。$m_b$ 对正方向是 Pick 函数，有限图由各站磁化相加，连续端由 Hurwitz 传递，亦见[实移法向 (3)](../walk/attenuation.md)。单腿正分式的总质量由 $|v|$ 改成 $G(b,v)$，在本标上至多 $C_b|v|$，由滑动幂、近对角可积和 $b$ 的密度上盖即得。多元系数非负性见[删图稿 (2)][delete]。
+
+### 固定标的代换
+
+先说明在固定盒的慢网格代换中，输出可直接换成 $m_b$，输入有效源仍按原来每格的远端 $J$ 生成。记真实正源读数 $q_b(v)=E_v X(b)$。它有
+$$
+ \begin{aligned}
+     0&\le D_u q_b(v)\le G(b,u)\le C_b|u|,\\
+     0&\le-D_uD_w q_b(v)\le C_b\iint g(|x-y|)\,du(x)dw(y).
+ \end{aligned}
+$$
+首行由 GHS，第二行按[实磁荷二阶式 (1) 的证明][replace]在实三阶界中对 $b$ 槽作 Cauchy，利用 $\int G(x,z)b(z)\,dz\le C_b$。
+
+若小包 $u$ 支在半宽 $r$ 的盒内，外场 $V$ 与中心 $x$ 的距离至少 $Pr$，$P$ 大且 $Pr<1$，有
+$$
+ q_b(V+u)-q_b(V)
+             =d_b(V,x)\,Q(u)
+                   +O_b\big((P^{-\gamma}+(Pr)^{3-2\beta})|u|\big),
+              \qquad 0\le d_b(V,x)\le C_b .                      \tag{15}
+$$
+这里 $\beta<3/4$ 是滑动上幂。先去掉 $b$ 在半宽 $Pr/2$ 的盒内部分，其增量由 GHS 和该距离内二点积分上盖，至多 $C_b(Pr)^{3-2\beta}|u|$。对余标 $b'$ 沿 $s u$ 积分协方差。用[有序相对传递 (1)][relative]，内读数取 $X(u)$，外读数取 $X(b')$，倾斜分别为 $s u,V$。于是主项为 $\Gamma_V(x,b')D_u Q(su)$，相对误差 $O(P^{-\gamma})$。中心磁点按空盒取样，亦可先在原格保留同一个中心站。$d_b(V,x)=\Gamma_V(x,b')\le G(x,b')\le C_b$。再用 $Q(u)\le |u|$ 得 (15)。这正是[外部试验的实场代换 (3)][exchange]中磁化版本，同时允许探针与小包相交。
+
+把[小窗代换 (3)][replace]中输出的 $Q$ 替换成 $q_b$，原格内的代理质量依然取 $Q(u)$。由上述两项估计，逐格相同的证明只在右侧增加 $C_b(Pr)^{3-2\beta}|v|$，其中 $v$ 是要代换的固定盒整窗。选层保持 $P\to\infty$、$Pr\to0$，故[代换 (6)][replace]的输出可改成 $m_b$，按 $m_b(i v)=i q_b(v)$、正系数和统一小盘上盖传递。固定测度的细层连续性也同样成立。在[固定测度稿 (2) 后][measure]，把重铺以后两端质量误差用 $C_b$ 倍质量上盖，微胞自身的真实质量与 $Q$ 之差仍按三点细层和估计。固定格的读数在场对收敛时用固定 $b$ 的矩传递即可。这样得到投到固定标的各阶 $P_{2k+1}^{b}$，它们非负且在共同支配下可从下传递。这里没有对 $m_b$ 断言半径必等于首根，首根的传递仍用原来的 $J$。
+
+### 从正原子到斜率
+
+若 (14) 失败，取子列使 $m_{b,Z_i}(t f_i)$ 的极限有端点原子 $p_b>0$，按 $1/(1-t)$ 记。原窗可不紧。丢掉 $Q_M$ 外的远尾时，在实轴 $q_b$ 上只损失 $O_b(g(M)^2\sup_i|f_i|)$ 乘固定实剂量，因 $b$ 有固定支撑。故[紧列稿 (3)][tight]中对固定剂量的截尾仍成立。取固定 $Q_R$ 使远尾与 $b$ 的二点配对至多 $p_b/8$，仍按本页 (5) 的 $\sigma$ 及[紧列稿 (5)–(6)][tight]只在盒内作良集替换。取 $l_0$ 使 $C_b(|\sigma|_{Q_R}-|h_{l_0}|)<p_b/8$。以 $m_b$ 作输出，按 (15) 和其后的固定阶传递，[紧列稿 (5)][tight]的右端改为 $P_{2n+1}^{b}$ 的级数，输入不变。全窗 $F$ 的上盖保持，已由本页 (10) 通过 $J$ 取得。再由 $t h_l\uparrow t\sigma|_{Q_R}\ge j_Z(t)|_{Q_R}$ 和正系数，按[紧列稿 (7)][tight]取对角列，得新窗 $v_i=H_i+e_i$，$F_{W_i}(v_i)\le1$，$|v_i|$ 共同有界，$H_i$ 为固定良集 $h_{l_0}$ 的磨光并满足局部小条件。此时
+$$
+       G_{Z_i}(b,e_i)\le p_b/2,\qquad
+       \lim_{t\uparrow1}\lim_i (1-t)m_{b,Z_i}(t v_i)\ge p_b .
+$$
+第一个上盖为磨光和格边界误差留了余量。外部保留的整格限制距 $b$ 仍有固定大距离。
+
+在[标量移动谱](scalar.md)中把 $J$ 换成 $m_b$，所有质量用 $G(b,\cdot)$ 代替。该稿的 Pick 性、正系数、共同小盘界、只在配分零点有非零倒极点这四条均成立，第二根估计与磁标无关。由该稿 (3) 后的结论，存在 $s_i\downarrow0$ 和 $\alpha>0$ 使 $F_{Z_i}(v_i+s_iH_i)=1+\alpha s_i+o(s_i)$。由凸性及 $F_{Z_i}(v_i)\le1$，加量后的窗沿 $H_i$ 的导数至少 $\alpha/2$。但 $F_{W_i}(v_i+s_iH_i)\le1+s_i$，两场仍近取等。将窗同除以 $Z_i$ 首根倒数，再用[子窗稿 (10)][filter]即矛盾。证明 (14)。
+
+## 有限位置上的热标检验
+
+对固定的 $b\ge0$ 令 $H(v)=\mathcal L(\sin X(v))$，$J=H/M$。记
+$$
+      T_{b,\infty}(v)=|b|-\frac{D_b H(v)}{M(v)}
+                       =|b|+m_b(v)J(v)-D_b J(v).
+$$
+这是一个磁标留在有限位置、另一个按磁单位送远的二标响应。由[删图系数序][delete]的未截断二点损失公式，$T_{b,\infty}\ge0$，且 $D_bJ\ge0$。于是 (14) 在 $|f_i|$ 另有正下盖时给
+$$
+      \boxed{\quad
+       \lim_{t\uparrow1}\limsup_i
+          (1-t)\frac{T_{b,\infty}(t f_i)}{J(t f_i)}=0 .
+        \quad}                                                     \tag{16}
+$$
+这里 $J(t f_i)\ge t |f_i|$。因此若 $J$ 在先取列极限后至端点仍有界，每枚固定 $b$ 的 $T_{b,\infty}$ 都没有该次序的正留数。
+
+对 $b=\phi_R$ 为固定概率窗的远平移，[热读出 (2)][read]给逐窗极限 $T_{\phi_R,\infty}(v)/T_Z(R)\to-\Lambda(\cos X(v))/M(v)$。式 (16) 只允许先固定 $R$。该读出稿的误差在此要付 $E|\cos X(v)/M(v)-1|$，缺少变窗及临近首根的一致界。故 (16) 还没有传到真正的远端热标。抽象关系 $J=t(A+\epsilon/(1-t^2))$、$U=tB/(1-t^2+\epsilon/A)$ 会给 $JU=ABt^2/(1-t^2)$，这与有限标版 (16) 不相容，若把 $U$ 解释为有限标比值且 $A,B$ 固定为正。若该式只给远端热商的局部模型，仍缺上述换序。另若它声称给出共同紧支及固定磁单位的整条磁荷，则 $Q(y)=y(A+\epsilon/(1+y^2))$ 无界，与[固定盒磁荷的一次范数上盖][charge]直接冲突。此最后一条不排除只描述端点渐近的模型。
+
+[relative]: ../../20261211-ising-c4-09/cosine/relative.md
+[exchange]: ../../20261211-ising-c4-09/exchange/response.md
+[read]: ../../20261211-tangent-uniqueness/thermal/read.md
