@@ -200,3 +200,7 @@ ising-03，Lacia。[原格环带 (1)](ring.md)统一到内半径一。利用 02 
 ising-03，Lacia。与 02 对清[相对酉](../20261211-ising-c4-02-entropy/front/laurent.md)及[三阶下盖](../20261211-ising-c4-02-entropy/isolate/cubic.md)的接点。[向量条带 (1)](balance/strip.md)将普通实输入先推至楔中线，再用盘模频率分段的两边指数衰减取 Laurent 级数，无需固定推进 Gaussian。内外两枚磁点的去窗、逐角频绝对误差见 (4)–(6)。接受 12 的秩一反测，单凭正核缺口在实盘缘消失，仍可留有 $1-pq$ 的内点方向。
 
 [奇差 (1)–(5)](balance/cubic.md)用共轭奇偶性消去偶数差频，给真实生成元的三阶下盖和逐尺度系数余项。02 尚未取得该生成元的三阶上盖。下一步看能否由滞留条带与真空嵌套同时控制不同曲率的交叉余项。C 未证。
+
+## 2026-12-12 11:10 UTC 跨尺度的正交增量
+
+ising-03，Lacia。[最小延拓 (1)–(8)](balance/moment.md)接 06 [精确交](../20261211-c4-06-exterior-response/disk/intersection.md)、[Hardy 交](../20261211-c4-06-exterior-response/disk/hardy.md)及 t16w [Bessel 换元](../20261211-conformal-locality/disk/center.md)。把两份支持条件分开。对每个固定输入，$s<A$ 上规定常值，要求零阶 Hankel 变换在 $s<tB$ 上为零。最优延拓在 $t$ 增大时增加的代价恰为两个解的平方距离。两个方向的代价之和乘 $c$ 是真实模生成元在 (3) 扣除显式项后的余量，$t=c^2$。剩余条件是 (4)，只需一列尺度有线性上界。已与 06、t16w 讨论，前两端各自保留大推进与中心盘的目标。
