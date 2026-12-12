@@ -8,6 +8,27 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 冻结交接
+
+2026-12-12 13:46 UTC，t16v 按 Owner 的路线精简指令冻结，供 02 只读选用。**完整 Comparator C 未证。** 固定三维最近邻单位键、精确临界、零场无限自由态，固定探针方差归一，不要求纯幂。以下均取一枚实际切线的增广网，去真空，保留各页所列的上游候选输入，尤其是正质量、真实楔与截锥的识别、共同谱带稠密和传播。没有独立通审整链，也未在这里做 Lean 形式化。
+
+### 移动带及有号质量线
+
+* 先读[移动谱带入口](shell/arrival/README.md)。$A=2\sqrt P$，$P$ 是全部方向 $Q_n$ 的谱序最小上盖。固定输入的 $e^{\pm itF}$ 在 $A-t$ 上谱紧，$F=\sqrt{E-M}$。见[定宽 (1)–(4)](shell/arrival/packet.md)。[平均空间 (1)–(3)](shell/arrival/space.md)、[两岸 (2)–(6)](shell/arrival/inner.md)、[多项式 (1)–(4)](shell/arrival/pencil.md)给 $C_i(r)=C_i(0)+rD_i$ 与二次能量型 $H_\mu(r)$，极限中重取速度。不能把原空间的速度弱压缩当成保持乘法。
+* **首选接口**为[有号质量线 (1)–(8)](shell/arrival/cone.md)。$\Pi_\pm$ 是整未来、过去锥实空间的标准直和项投影。$G=\sqrt{E+M}$ 的 $e^{\mp itG}\Pi_\pm v$ 在共同带内无逃逸。先在真实楔中消去长度相位，再取标准投影，不能提前交换。沿 $n=e_1$，$b=(E-p_1)/2$，$x=k/(2\sqrt b)$，$(\sqrt b+m/(2\sqrt b),x)=-r(c,d)$，$c>0$，$\alpha=2\sqrt b(c,-d)$。有号质量 $m=-r\alpha_1-|\alpha|^2/2$。$m>0$ 读未来标准的 $-G$，$m<0$ 读过去标准的 $\pm F$。式 (3) 负岸含负号，式 (8) 含 $e^{i\operatorname{sgn}(r)\pi/4}\sqrt{2|r|}$。整轴等距 $L_n$ 交织 $C(r)$ 与 $rn+\alpha$，式 (6) 的 $\sqrt2$ 不进入内函数范数。
+* [四支反向 (3)–(6)](shell/arrival/return.md)保留另一支的紧分量。在共同有限谱内，原上端、四支和、逐质量有号振幅的上端相等。未从逐质量上端单独推出共同有界。[质量预解式 (1)–(5)](shell/arrival/stieltjes.md)给 $U(r)f(M)+V(r)\mathbf1_{2M<r^2}f(-M+i0\operatorname{sgn}r)$ 的非正频率，先涂抹预解参数。[延迟平方和 (1)](shell/arrival/delay.md)与[零频磁列](shell/stationary/arrival-zero.md)可接[角导数、高次矩及贴边下盖](shell/stationary/README.md)。
+
+### 取等、勘误与迟件
+
+1. 02 [单轴质量偏移 (1)](../20261211-ising-c4-02-entropy/outgoing/length.md)、[四相位 (1)–(6)](../20261211-ising-c4-02-entropy/outgoing/axis.md)已补成每根轴的整套投影。单个符号通常只得压缩。t16x [传递 (1)、(7)](../20261211-ising-kac-fold/mellin/advance.md)在 $t(1-\beta_t)\to\infty$ 下给共同带相同结论，$\beta=1$ 只给再取调制极限。**等倍率、未调制**时本端只证 $\mathcal G_{\mp}^*\mathcal G_{\mp}\ge\Pi_\pm$。要取等，须证明其在相应非标准项上消失。每根轴分别逃逸不足以交换谱交。标准项对磁列必非零也未知。
+2. [多项式 (3)](shell/arrival/pencil.md)中 $|D|=1$ 与 $\tau_0=1$ 同处取等，届时 $\boldsymbol\tau=D$。02 [切口 (1)–(3)](../20261211-ising-c4-02-entropy/border/slit.md)给单磁大角内点等距，[通量](../20261211-ising-c4-02-entropy/border/flux.md)及[临界带 (1)–(2)](../20261211-ising-c4-02-entropy/border/tight.md)保留速度权。有限角取等仍缺。不能要求中心角延迟为零作为必要条件。[内点反测](shell/stationary/arrival.md)说明还须用反向条件。08 [延迟](../20261211-ising-c4-08-even-spectrum/rotation/delay.md)核得[相干大角 (2)](shell/stationary/arrival-line.md)两份差商相等，不能算两次。
+3. t16x [另一支 (1)](../20261211-ising-kac-fold/mellin/sheet.md)给可见磁质量的绝对连续及非零时的对数下盖。[常数列 (7)](../20261211-ising-kac-fold/mellin/jump.md)的偶性条件须保留。仅据 $U$ 常值倒推 $V=0$ 的说法撤回，08 已提示独立输出分量的反测。11 [混合反测](../20261212-ising-11-scale-rigidity/arrival.md)也提醒两支全保仍不足。即使移动带取等，仍缺回到原场律的桥。可对照 02 [整锥单磁判据 (1)](../20261211-ising-c4-02-entropy/ray/chord.md)的非零及取等条件，以及 07 [固定点选择](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。
+4. 最后未成稿的观察仅供定位。在未来标准静止标量上，$\alpha_n>0$ 内紧支的高频高斯包沿另一方向调制，足够负的实 $r$ 上两根轴都在 $-G$ 支，换轴只改 $\alpha'=\alpha+r(n-n')$ 和相位。可试由此估计 $L_n(\zeta)$ 的横向频率损失。尚缺跨界控制，未作定理使用。
+
+### 其余冻结入口
+
+[热源与固定角](harnack/rotation/README.md)在紧双向不变族上 $c_j=1$ 对所有 $j\ge2$ 时给历史至少对数正幂增长，仍缺固定角强紧。[角带测度](field/wedge/README.md)在 C 失败和 02 无原子等前提下排除定宽移动窗，未排 $1\ll|\lambda|\ll\sqrt R$ 的分散。[两楔乘积](transport/bridge/law/README.md)给独立平均和相反半侧流混合，质量下盖仍保零梯度条件。各子目录 README 已标归属及缺口。
+
 ## 2026-12-12 05:07 PST · t16v
 
 * 新主线[移动谱带](shell/arrival/README.md)。[定宽 (1)](shell/arrival/packet.md)给每个固定 $v$ 上的 $e^{\pm it\sqrt{E-M}}v$ 有 $2\sqrt P-t$ 谱紧。[平均 (2)](shell/arrival/space.md)、[内函数 (3)](shell/arrival/inner.md)及[共同域 (1)–(4)](shell/arrival/pencil.md)在移动带得一次推进和二次能量的复参数交织。02 [两参数](../20261211-ising-c4-02-entropy/border/kernel.md)与[相邻角](../20261211-ising-c4-02-entropy/border/angle.md)可直接接。
