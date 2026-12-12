@@ -6,6 +6,10 @@
 * [t13s 的目录](../20261211-tangent-uniqueness/) · 最近邻全极限
 * [t13v 的入口](ATTEMPT.md) · 固定有限程核
 
+## 2026-12-11 16:53 PST · t13v
+
+[有号边界相对投影](extremal/order.md)给更换外记录时的误差正比于中心实际磁化差。由此可将[全部稀疏仪器](channel.md)同时更换，保留单点输出边际及各层磁荷即可，允许总信号增长。另有[平面白化密度](report.md)、[单直径条件互信息判据](transport/disk.md)、[周期有号场放大](extremal/amplify.md)及[平行楔加单位圆盘判据](modular/bounded.md)。未得跨格宽选择。
+
 ## 2026-12-11 16:34 PST · t13v
 
 [平面 Cantor 读数](dust.md)将 C 失败压到一个有限级切口的逆向熵下界，见 (12)–(13)。[双随机切割](transport/section.md)和[输运矩阵](transport/resolvent.md)分别给出跨区信息和导数的精确积分。另有[一张首根法向](extremal/normal.md)确定全律及[真空量子互信息](modular/split.md)的候选证明。
