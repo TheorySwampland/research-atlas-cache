@@ -83,3 +83,20 @@ $R F$ 在 $\mathbb R^E_0$ 中按原点放大。先把形式视为环境对数坐
 证明只用 (1) 与[全局代表](toric.md)。在 $E'\subset F$ 的放大面 $R E'$ 上，各个有序块的相邻坐标区间至少相隔 $R$。前缀贪心或逐顶点线性比较表明，未保持到 $P_{E'}$ 的项比最大项小至少一个指数因子 $e^{-R}$。更详细地，任意 $a\in kP_F$ 可按该面上 $u$ 的坐标降序比较其前缀和与最大基的 $k$ 倍之差。各差为非负整数，若 $a\notin kP_{E'}$，至少一个分块断点处的差为正。因而 $\Psi_F^k$ 的被丢弃项与非面分子项在归一化后都为 $O(e^{-R})$。对固定余链，系数限制与直接求值之差在整面上一致为 $O(e^{-R})$，包括角点。
 
 若 $\eta=\mathcal D\beta$，对 $R F$ 应用 Stokes，$\epsilon_p(-1)^p$ 与 $\epsilon_{p+1}$ 的项抵消，误差至多 $O((1+R)^d e^{-R})$。若用带零边界数据的内部格点全局顶形式代表，则只有 $\Pi$ 项，区域穷尽全部正对数空间，绝对收敛给出 (4)。所有闭余链都与这样的代表相差一个全局总余边界，因为 (1) 计算全部相对上同调。这证明 (4)。该公式只算比较矩阵的一行，动机结论还须与 Hodge 过滤、权及有理结构合用。
+
+## 比较图
+
+将上述两种限制放在同一张图中。取同时解消 $X$ 上的 $A,B$，写 $k:W=X\setminus A\hookrightarrow X$。记 $C_B$ 为从整个 $X$ 开始的常数闭覆盖复形（列 $p$ 为 $p$ 重交的常数层直像），$C_D$ 为其在 $W$ 上的限制。记 $U_B$ 为逐个 $p$ 重交 $B_F$ 的 $\Omega^\bullet_{B_F}(\log A|_{B_F})$ 所成的复形，横向为**普通拉回**。记 $L_B$ 为逐交 $\Omega_X^\bullet(\log(A+B))\otimes\mathcal O_{B_F}$ 所成的复形，横向为**系数限制**。记 $L_D=k^* L_B$。用 $\mathcal I=\Omega_X^\bullet(\log(A+B))(-B)$。在取超上同调及复比较后有
+\[
+\begin{array}{ccccc}
+ U_B &\longleftarrow& \mathcal I &\longrightarrow& L_B\\
+ \downarrow && \downarrow && \downarrow\\
+ k^*U_B &\longleftarrow& k^*\mathcal I &\longrightarrow& L_D\\
+ \uparrow && \uparrow &&\uparrow\\
+ C_D\otimes\mathbb C &\longleftarrow& j_!\mathbb C
+  &\longrightarrow& C_D\otimes^{\mathbf L} Rj_*\mathbb C .
+\end{array}
+\]
+上两行箭头均由第零列包含给出。下行右箭头经过投影公式 $j_!\mathbb C\simeq j_!\mathbb C\otimes^{\mathbf L} Rj_*\mathbb C$ 与闭覆盖增广。中间下箭头的逆比较来自相对 Poincaré 引理。右下竖箭头经 $Rj_*\mathbb C\simeq\mathcal L^\bullet$ 再取系数限制。交换性可直接在 $W$ 上用 $j_!\mathbb C$ 的局部常数截面检验，沿 $D$ 延零的截面落入相对核，两个增广都给同一第零列。上半图的竖箭头均表示从 $X$ 到 $W$ 的限制，在总对象上左边由逐交开簇比较给出同构，其余由两行正合解析得出。
+
+这里只在**上行横箭头**要求按形式次数的过滤拟同构，在**右下竖箭头**要求按列的过滤拟同构。这两点已分别由局部坐标下的逐次正合及穿孔圆比较给出。右列中间的代数复形由 (1) 计算。下行两侧都是同一相对对象的塔，但横箭头仅用于比较总对象，不要求普通塔与保留法向塔逐列同构。例如在分支的一般点后者还看见该分支的法向圆。

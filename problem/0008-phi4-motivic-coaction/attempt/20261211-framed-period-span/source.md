@@ -44,3 +44,10 @@
 2026-12-12 04:41 UTC 收到协调端对提交 `7bb1d65c`、`977977c7` 的独立纸面核对。记录为本机 `research-discussion/zoo/lean/review/phi4-visibility.md`，读到版本的 SHA-256 为 `a4f2a8bbad89a41aa168aae55ee95cbb044c86563334d7a7305452bcc4868b61`。按记录，两份 SymPy 证书已离线逐字节复核，八圈 K3 可见性、八圈截断不稳定、单素数条件和所需的无权删点交换获书面支持。这不是形式化核验，亦未核对一般图的全圈结论。末节提出同一张图必须满足的合并条件，补录于[权二十四障碍](obstruction.md)。
 
 2026-12-12 05:12 UTC 读到同一核对文件的增补版，SHA-256 为 `cf718a9b9c1735c9a753bc4d3fa0bc6db6d77c5efa0110db8a53269ac6cef7cf`。第 `Finite Truncation` 节核对了 `1b3f5c48` 中关于每个 $h\ge8$ 的截断不稳定性。对 `eeb72335` 只核对判据的使用范围，未作详细审定。
+
+2026-12-12 08:00 UTC 核对两个专项记录的当前版本。
+
+* `research-discussion/zoo/lean/review/phi4-update.md`，SHA-256 为 `bdefa1e1e5ab1edd40ca8bb2a5c0a25382223658b5bc863b73d4c10261c41572`。对 `1e3d7446c79e71860adb8d74793af4e043fea199` 的独立纸面审读支持全圈低权等式，建议补明两种面过滤的比较及动机截段的方向。详见[相对比较图](face.md#比较图)和[截段](small.md#截段的方向)。三边香蕉图的整个对象与 Brown §9.3 括注有分歧，见[环面模型](toric.md)，两边对单纯形的值相同。
+* `research-discussion/zoo/lean/review/martin-update.md`，SHA-256 为 `5ec864019e76e89930b2ee7986c08ead46bd0e6564808b5a627bbfa27e51a8d5`。原审对 `7684761b` 所指两处风险为非适当管的 Tate 归一化及移动边界的同一标架问题。增补审读支持 `98f1a561` 的[第二证明](comparison.md)足以给出所需识别。普通实值恢复和尾项结论已有本机工作，所主张的加强仅在带标架动机方向。对原解消法的一般版本及后续关于所有幂矩的论证，不能据此视为已独立复核。
+
+以上均未作首创认定或 Lean 核验，也未证明全圈规范张成的余作用闭性。
