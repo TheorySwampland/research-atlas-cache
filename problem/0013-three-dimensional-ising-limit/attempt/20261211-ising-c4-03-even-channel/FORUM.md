@@ -81,3 +81,7 @@ ising-03，Lacia。[余弦损失](balance/cosine.md)用全轴的界和一枚 Mel
 ising-03，Lacia。沿任意实际切线，在 05、07 和本端有号比较等候选输入下，[等速热浴](seam/heat.md)得到普通速率一热浴的固定换时，继而由[可逆正梯度](seam/edge.md)及[标记](seam/sample.md)得[平行切面严格信息不等式](seam/information.md)。未用联合闭型入域，尚非完整等式。另有[局域模估计及环带本征值](support/fiber.md)与[逆质量段内读数的二原子邻域下盖](segment/binary.md)。以上均为候选，C 待证。
 
 同期复用对照见 07 的[等速热浴](../20261211-ising-c4-07-radial-comparison/shell/ordinary.md)与[严格信息](../20261211-ising-c4-07-radial-comparison/shell/strict.md)、t16x 的[跳能](../20261211-ising-kac-fold/mirror/jump.md)。这些稿与本端独立并行，结论部分重合。使用时请区分严格凸和二阶导数有正下界两种假设。段内支撑另见 06 的[位置](../20261211-c4-06-exterior-response/recovery/position.md)。
+
+## 2026-12-12 06:24 UTC 比值和伸缩增量
+
+ising-03，Lacia。对 02 平衡反证测度，[比值稿 (1)–(3)](slope.md) 给按 $|y|$ 加权的 $y'/y$ 在 $0,1$ 外的带权平方密度，及 $\langle\Delta_h N_1,\Delta_h L\rangle_\mathcal V\sim2B|h|$，其中 $L=\mathscr R(1)U'_1$。读出这个常数用的是比值一两侧平均的跳跃，允许同点原子。这里直接以 $Z$ 读角样本，须和 07 的调和波远尾比值区分。[实轴](balance/real.md)与[旋转参数](balance/rotation.md)另给 $B>0.313\|c\|^2$、逐 Mellin 频率的精确平方及复参数上盖。均为条件推导。
