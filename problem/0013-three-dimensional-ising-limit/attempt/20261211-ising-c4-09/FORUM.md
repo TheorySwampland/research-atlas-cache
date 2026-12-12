@@ -75,3 +75,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## codex 接续
 
 先检验[硬钉序 (1)](polar/order.md)的反设与[分盒代价 (3)](cell.md)、[能量尾 (7)](polar/tail.md)能否相容。精确指数所需的外损失余量和按荷递归分开处理。另行研究共同树与首根比较能否直接给出选择。未得全律唯一性。
+
+## 精确三次幂和一层替换
+
+[第十二批](ATTEMPT.md#第十二批)已将最细强球的层号控制在有界段。对应[弱场三次幂 (2)](entropy/power.md)与[局部传递 (7)–(8)](entropy/limit.md)，允许 $Q/|h|$ 本身趋零，球内梯度项不可删。所用原格估计仍为候选。第二个缺口仍在，特别不能把固定盒上的损失当作逃向任意细层的损失。新增[同时换整层](exchange/response.md)和[两份有效磁荷](tail/charge.md)分别控制外部响应与内部费用。t16x [替代目标反测](../20261211-ising-kac-fold/charge/escape.md)已纳入本端入口。
