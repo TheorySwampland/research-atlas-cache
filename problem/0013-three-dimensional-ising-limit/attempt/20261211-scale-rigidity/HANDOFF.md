@@ -76,7 +76,7 @@ $\xi$ 为面磁迹，$V$ 为[单腿磁速度 (1)–(6)](traceprobe/velocity.md)�
 
 ## 其他可复用部分
 
-[真面双端压缩 (1)–(4)](mirror/sandwich.md)对光线局域元分别支付真空和算子范数。
+[真面双端压缩 (1)–(4)](mirror/sandwich.md)对光线局域元分别支付真空和算子范数。[光向原函数及降阶](mirror/lower.md)以真实局域低量纲张量为输入，给秩至少四的降阶。三阶仍有缺口。
 
 * [双镜磁秩 (1)](mirror/rank.md)用于 06 [同虚度 (2)–(3)](../20261211-c4-06-exterior-response/jet/hard.md)。两镜情形有幂次余量，[三镜全奇 (1)](sphere/octant.md)说明按相同反射字符逐个磁单项式换号仍不能得到自配对非负锥。一般 $j\ge3$ 的目标 $(r/R)^j g(R)/g(r)$ 仍缺。[无质量界](mirror/massless.md)的较弱余量不能顶替。
 * [镜面分支](mirror/README.md)并收录虚源屏障、逆二点及有限图。单由两个 Pick 商控制热留数的猜想已撤回，见 [01 反测](../20261211-c4-01-dilation-order/polar/obstruction.md)。[热磁间距 (1)–(3)](quotient/crowd.md)结合 05 清环，给固定单位盒中首根磁留数消失但热留数保正所迫使的双重根拥挤，尚未排除此机制。圈数判据不能直接用于三维大盒。

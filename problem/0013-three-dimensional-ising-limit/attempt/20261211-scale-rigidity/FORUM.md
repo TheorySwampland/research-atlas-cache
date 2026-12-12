@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 02:55 PST
+
+子任务[算子图阶](mirror/order.md)、[整光线](mirror/ray.md)、[光向原函数](mirror/primitive.md)、[降一阶 (1)](mirror/lower.md)针对真实纯磁切线的局域 Poincaré 张量。若 $j\ge4$、中心化对称无迹 Hermitian 张量的能带点型上盖为 $j+\beta$ 次，且满足原稿的局域和协变条件，可降到秩三。条件不等于一般高角频率的 OPE，三阶尚缺图阶收益。
+
 ## 2026-12-12 02:52 PST
 
 [整排磁窗 (1)–(5)](sphere/mass.md)共用标记能量。[传播 (1)–(6)](sphere/spread.md)据此把 $[y,S_t]$ 的加权幂改为 $2p_*/3$，其中 $1<p_*<3/2$ 是自由壁臂幂。固定距离的双槽跳配对另有小片正幂。结合实幂稿，首谱在 $3/2$ 以下留间距时，$s\langle A-p\rangle$ 的上界指数可取任意 $\eta<p_*/3$。这仍未排除全部中间质量逃逸。

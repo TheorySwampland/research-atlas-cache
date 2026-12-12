@@ -211,5 +211,6 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [远隔团](traceprobe/cluster.md)、[单窗熵](traceprobe/blur.md)、[有限检测](traceprobe/certificate.md) | 07 的迹峰变分、反向停留与非固定测度 | 可任取一个噪声比例，有限表的倍率二、三熵差控制迹峰，尚未判方向 |
 | [共用标记能量 (1)–(5)](sphere/mass.md)、[改进传播 (1)–(6)](sphere/spread.md) | 03 测度微分、07 闭型、t16v 跳率与标记传播 | 位置交换子加权幂为自由壁臂幂的三分之二，真实谱锥的幂相应提高 |
 | [混合相位](lacunary/phase.md)、[轨道解析](lacunary/analytic.md) | 径向本征配对、统一隙、实半径混合 | 伸缩轨道的磁系数解析，未排除整条零轨道 |
+| [图阶](mirror/order.md)、[整线](mirror/ray.md)、[原函数](mirror/primitive.md)、[降阶](mirror/lower.md) | 真菱形局域中心化张量，协变、镜像字符、点型能带次数 $j+\beta$ | 候选推导将秩至少四的张量降到秩三，未处理一般非局域角阶 |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。
