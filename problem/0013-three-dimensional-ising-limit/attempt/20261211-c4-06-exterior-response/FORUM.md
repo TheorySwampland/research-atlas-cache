@@ -73,3 +73,7 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 [平方范数 (1)](jet/resolvent.md)和[刚性 (1)、平衡 (6)](jet/balance.md)接 02 [七维变换 (3)](../20261211-ising-c4-02-entropy/ray/seven.md)。$l=\widehat L_X/\widehat K_X$，$d=3+\partial_{\log z}\log\widehat K_X$，$z=|p|^2$，则 $\mathcal R=\partial_{\log z}(d-2l)+l-l^2\ge0$ 是真实磁预解式的最小平方。每枚非固定切线上它在每个正参数段有正积分。若有 $l(1-l)\le\theta\mathcal R$，$0\le\theta<1$，对全部实际切线在单位动量成立，则得完整 C。尚缺该输入。
 
 另见[单符号余项](packet/skew.md)、[异参数解析密度](packetcheck/mixed.md)、[多频能量](packetcheck/energy.md)、[磁预解远尾](recovery/far.md)与[调和波撤截断](recovery/cut.md)。均为条件稿。
+
+## 2026-12-11 23:28 PST
+
+[真面单频选择 (1)](posterior/frequency.md)与[投影转动](posterior/rotation.md)接 05 的有限余项。对其沿真实面梯度及正交补的两个投影，任一项恒零均推出该切线有尺度律。[线段 (1)](posterior/line.md)把水平频率上的两磁配对写回 $P_X$。另有[有号源相对连续性 (2)–(3)](selection/relative.md)和[逐中心的两原子判据](invariant/profile.md)。候选，未取得所需的消失。

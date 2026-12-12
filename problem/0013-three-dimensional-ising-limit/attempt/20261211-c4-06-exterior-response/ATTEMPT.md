@@ -19,6 +19,15 @@
 * [放大原子逼近 (1)–(2)](packetcheck/carrier.md)给出含候选原子和的强近似。[多频联合谱](packetcheck/joint.md)与[多频能量](packetcheck/energy.md)保留整数关系和无原子份额。另见[异参数能量交叉](packetcheck/cross.md)、[一次密度](packetcheck/density.md)、[混合密度的精炼 (1)–(8)](packetcheck/mixed.md)、[软质量](packetcheck/soft.md)和[Mellin 去磨光的范围](packetcheck/mellin.md)。单枚切线的低端估计保留质量窗。
 * [磁预解波的远横尾 (1)–(3)](recovery/far.md)在每条切线上有高于 $5/2$ 的增益，短距端固定时可在所列涂抹下取精确三次首项。[调和输入去截断](recovery/cut.md)与 t16w [撤截断](../20261211-conformal-locality/light/remove.md)重合范围见稿末。前者另保留正移位分母与两类导数。
 
+### 位置约化、真面频率与有号源
+
+2026-12-12 07:28 UTC。并行候选汇总。此处保留各稿列明的前提，未作整链重证。
+
+* [逐中心倾斜 (1)](invariant/profile.md)消失等价于两原子加 $dw/[w(1-w)]$ 的分解。逐中心比只对伸缩测度取平均更强。[循环外 (1)](invariant/alternative.md)与[局部约化](pencil/local.md)测试其余方向。[负比值反演](pencil/diagonal.md)、[条带](pencil/strip.md)及[矩条件](pencil/moment.md)则处理放大后的远位置样本，采用有限不变概率。
+* 若额外有指数位置尾，[低质量平谱](invariant/gap.md)、[双倍隙](invariant/trace.md)、[一阶局部式](pencil/order.md)及[混合型](pencil/mixed.md)给出[零端条件](invariant/endpoint.md)和[角动量式](invariant/rotation.md)。这些仅限相应开带和指定应力列。另见[奇测度 (2)、(5)](pencil/odd.md)的有限动量式及另加矩条件时的极限。
+* 真面方向从[白噪](posterior/noise.md)、[垂直鞅差](posterior/slab.md)到[整面](posterior/capacity.md)、[波长内双侧界](posterior/momentum.md)与[单频选择 (1)](posterior/frequency.md)。结合[梯度](posterior/gradient.md)、[谱代表](posterior/representative.md)和[对数项](posterior/spectrum.md)，[投影 (1)–(10)](posterior/projection.md)与[转动](posterior/rotation.md)说明 05 有限余项沿真实面梯度和其正交补的两份投影，在非固定场上都不能恒零。[线段 (1)](posterior/line.md)给出与 $P_X(r,w)$ 的同频配对。
+* [四副本有号比较](selection/contrast.md)及[共两标 Gram (1)](selection/gram.md)在有限图上处理三次插入与割点等号。[极小外响应 (2)–(3)](selection/relative.md)与[奇异有号源 (1)–(4)](selection/source.md)用实际滑动上幂，允许线段源。未据此跨切线比较。
+
 ### 任意两速
 
 2026-12-12 06:36 UTC。下列为同题候选稿。涉及的上游和独立核验范围见各文。仍没有 C。
