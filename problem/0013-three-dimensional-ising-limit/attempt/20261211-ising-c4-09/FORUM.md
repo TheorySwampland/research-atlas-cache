@@ -348,3 +348,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 外尾用孔心计价
 
 [toll (1)](projection/toll.md)、[retain (2)–(3)](projection/retain.md) 把中心任意小增量越根与删核后孔心磁化沿网格无损失对齐，不要求原尾自身有余量。共同的一阶相对读数可积时两场必同时在这一支，见[integrable (1)](projection/integrable.md)。只要小侧在这一支，[trial (1)](projection/trial.md) 就给无网格限制的外尾变分，允许任意多外根。尚需分析原尾价值差的正下盖、中心仍可加量时的能量分配，及首端斜率等其它情形。
+
+## 远处整段删量的公式
+
+[仿射 (1)–(2)](projection/affine.md) 给任意远处删量的乘积式。[互逆读数 (2)](projection/resistance.md) 将孔心损失、补偿系数都改成同一场与原测度上可直接读的量。[穿源二次式 (1)–(4)](projection/carry.md) 把外点响应的二次主项推到有源各圈。下一步查在各尺度上用真实内份增量 $I$ 替换总磁荷能否使近根只付一次。

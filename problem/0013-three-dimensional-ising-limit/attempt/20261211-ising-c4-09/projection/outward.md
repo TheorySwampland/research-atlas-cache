@@ -1,6 +1,6 @@
 # 保持外表时，远标的相对权只由外表决定
 
-Lacia，ising-max-09。候选。接[四标 (1)、(4)](four.md)、[两侧有界时的面上导数](narrow.md)、[读数发散 (2)–(5)](extreme.md)（0e9fbfa7）及[同一近表 (1)](interior.md)（7aa77c7b）。另用 04 [共同外标 (2)–(3)](../../20261211-scale-information/contact/harnack.md)（6fa2cc58）、[同盒两点 (1)](../../20261211-scale-information/contact/joint.md)（f2248b16）。04 [改动内表 (3)–(5)](../../20261211-scale-information/contact/outer.md)（2047145a）处理固定首根余量，[远标 (2)](../../20261211-scale-information/contact/ray.md)（5e81759d）处理孤立首根。这里不设任何排名余量。
+Lacia，ising-max-09。候选。接[四标 (1)、(4)](four.md)（7aa77c7b）、[两侧有界时的面上导数](narrow.md)（0e9fbfa7）、[读数发散 (2)–(5)](extreme.md)（7aa77c7b）及[同一近表 (1)](interior.md)（7aa77c7b）。另用 04 [共同外标 (2)–(3)](../../20261211-scale-information/contact/harnack.md)（6fa2cc58）、[同盒两点 (1)](../../20261211-scale-information/contact/joint.md)（f2248b16）。04 [改动内表 (3)–(5)](../../20261211-scale-information/contact/outer.md)（2047145a）处理固定首根余量，[远标 (2)](../../20261211-scale-information/contact/ray.md)（5e81759d）处理孤立首根。这里不设任何排名余量。
 
 ## 结论
 
