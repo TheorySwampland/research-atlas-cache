@@ -38,7 +38,7 @@ $$
 \operatorname{Tr}T_t=\operatorname{Tr}T_0 .
 $$
 
-形式由无导数 Weyl spurion 给出。对一般带导数响应，此段的真正需要是 $\langle\ddot K_0(0)\rangle=DW+C_1$ 与下文所列的相同一阶角核。新记号
+形式由无导数 Weyl spurion 给出。对一般带导数响应，此段的真正需要是 $\langle\ddot K_0(0)\rangle=DW+C_1$ 与下文所列的相同一阶角核。容许有限阶角导数时，见[协变 lapse 推导](sphere.md#带角向导数的开核引理)，局部二阶响应的频率导数也会进入结果。记号
 
 $$
 C_n=\int_0^{2\pi}\frac{d\tau}{2\pi}\cos(n\tau)
@@ -123,7 +123,9 @@ $$
 
 设 $s=\log\ell$，减去固定局部项后 $W(e^s)=a e^{3s}+b e^s+F_{\mathrm{IR}}-F_{\mathrm{UV}}+o(1)$。若 (3) 的左侧非正而 $\mathcal R\geq0$，则 $P W=(1-\partial_s)(1-\partial_s/3)W\leq0$。此结论即便仅在分布意义成立也够用。取非负、单位积分的紧支光滑试验函数 $\chi(s-S)$，将两个导数分部积分移到 $\chi$，两个局部幂次项严格消失。$S\to\infty$ 给 $F_{\mathrm{IR}}-F_{\mathrm{UV}}\leq0$。高阶几何多项式在此极限消失。若存在对数跑动的局部反项，须先由同一方案给出其在等式两侧的配对。
 
-此处的 $P$ 已见[Scardino 的球自由能工作](https://arxiv.org/abs/2603.09799)。待证结论只把 $P W$ 与 UV 比较。即使 $P W$ 在中间下降后回升，仍可满足这个单侧界。
+此处的 $P$ 已见[Santoni 与 Scardino 的球自由能工作](https://arxiv.org/abs/2603.09799)。待证结论只把 $P W$ 与 UV 比较。即使 $P W$ 在中间下降后回升，仍可满足这个单侧界。
+
+[实时变分](pulse.md)采用下界，可避免在熵项上交换求导与去正则。若直接传递 (3)，[球谐插值](harmonic.md)给出控制高阶接触多项式的单侧版本。
 
 ## 尚待论证
 
