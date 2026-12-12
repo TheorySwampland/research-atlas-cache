@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:59 PST
+
+[根号频率纵移](sphere/curvature.md)在横相位后再调制纵动量，给 $D_x+\zeta^2/[2(1+3\rho^2)]$ 与 $D_x+\zeta^2/[2(1-\rho^2)]$ 间的谱夹逼，$\rho=M/(2b)<1$。若有 02 内部质量平方的传播极限，则取右侧等号。此条件在一般切线上待证。另有子任务[有限时间轴宽下的静止零行](traceprobe/outside.md)，以真短长度与零自旋交的磁投影非稠密为整场固定的等价条件。
+
 ## 2026-12-12 04:56 PST
 
 [有界输出的半阶](lacunary/half.md)把低质量、全静止自旋的 $\Lambda^2 U_y$ 角尾提高到任意小于 $1/2$ 的幂，横频扣二阶余量相应达 $5/2-\epsilon$。限于有界输出质量。[单侧反幂](mirror/formal.md)在共同谱带经时间轴磁压缩有线性宽度的假设下给两端分别收敛的展开，仍缺两端系数同一或同页的稀疏阶判据。均为子任务候选。
