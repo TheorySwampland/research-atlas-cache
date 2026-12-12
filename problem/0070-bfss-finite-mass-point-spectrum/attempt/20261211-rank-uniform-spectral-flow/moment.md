@@ -1,6 +1,6 @@
 # 第四个中心幂与正能层外响应
 
-[不同能量谱和式](transition.md) 的符号测度还有一项精确消失。设 $W$ 有正指数矩，例如[指数衰减命题](decay.md) 覆盖的所有非阈值正能原子。本节得到
+[不同能量谱和式](transition.md) 的符号测度还有一项精确消失。设 $W$ 有正指数矩，例如[指数衰减命题](decay.md) 覆盖的所有非阈值正能原子。[直接剪切证明](shear.md#两次能量矩给出的第四次权) 将前提减至 $\langle\alpha^2\rangle_W<\infty$。本节得到
 \[
  \boxed{\quad
  \int (1-\lambda/E)^4\,d\beta=0,\qquad
@@ -16,10 +16,10 @@
 
 令 $z=e_1+i e_2$，$a=zz^t$。原空间的复乘子 $F=A(a)=\operatorname{Tr}(X_1+iX_2)^2$。采用[不同能量推导的 (4)–(7)](transition.md#乘数空间消去)，记
 \[
- U=|u_{\bar a}\rangle\langle u_a|,\qquad
+ U=|u_a\rangle\langle u_{\bar a}|,\qquad
  Z=\frac1{\dim V}\operatorname{Tr}_V(M_{\bar a}^*M_a).
 \]
-这里取的是两次 $F$ 的双线性配对，故第一列使用 $\bar a$。$U$ 在第一旋转平面有绝对权四，普通 Clifford 次数必为八，因为 $\Lambda^k\mathbb C^{16}$ 的第一权绝对值至多 $\min(k,16-k)/2$。又有 $PU=U$。同能层之外，
+这里取的是两次 $F$ 的双线性配对，故第一列使用 $\bar a$。具体地，按实正交基展开后系数为 $a_i a_j$，故 $\sum a_i a_j|u_i\rangle\langle u_j|=|u_a\rangle\langle u_{\bar a}|$。$U$ 在第一旋转平面有绝对权四，普通 Clifford 次数必为八，因为 $\Lambda^k\mathbb C^{16}$ 的第一权绝对值至多 $\min(k,16-k)/2$。又有 $PU=U$。同能层之外，
 \[
  (Z)_8\,d\nu=256(1-\lambda/E)\,U\,d\beta. \tag{2}
 \]
