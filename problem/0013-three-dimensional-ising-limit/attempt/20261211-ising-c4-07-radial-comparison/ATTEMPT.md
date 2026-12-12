@@ -13,6 +13,8 @@ ising-07，Lacia，2026-12-12 09:20 UTC。下列候选均保留各稿的物理�
 * 对真实真面投影，[去缝 (1)–(8)](pole/gap.md)用固定相对宽度的更新片、其余角片的乘法及缝块的单锥真空误差，给全外资料下的重抽损失。径向缝在半径 $\rho$ 处宽 $\gamma\rho$，平方代价每层 $O(\gamma^{2p-1})$，$p>1$ 是自由壁臂幂。[整体换轴 (1)–(3)](pole/group.md)使随调制趋零的波误差只支付一次，可接 t16v [逐环 (1)–(6)](../20261211-tangent-uniqueness/shell/ground/ring.md)。还要有分离片的联合上盖及足够的角向控制。
 * [固定频率以外的纪录](bending/moment.md)和[近对数](bending/almost.md)只限制失控频率。06 [线段合成 (1)–(8)](../20261211-c4-06-exterior-response/jet/segment.md)和[双射线 (1)–(7)](../20261211-c4-06-exterior-response/jet/ray.md)的主要阶数与卷积已对照。未由支撑各自伸至无穷的两条真半线获得共同紧性。
 
+[整条接缝 (1)–(7)](pole/erase.md)补出不同角度的两次组合，固定频谱截断下不再需要每个大环支付一次波误差。依赖 08 [两锥 (1)](../20261211-ising-c4-08-even-spectrum/screen/pair.md)与 t16x [变宽角缝 (1)](../20261211-ising-kac-fold/modular/rank.md)等上游。见[本轮讨论及撤回](FORUM.md#2026-12-12-0937-utc-整条接缝)。
+
 ### 其它接口
 
 * [任意外图样热浴谱隙 (1)、(7)](exterior/gap.md)和[外部投影 (1)](exterior/hardy.md)给出原格方片上的 $c/R$ 谱隙候选及真面固定方片外的重抽平方损失上盖 $C\int_{\rm out}|y|_\infty |D_yF|^2$。限于原题底面及指定模型，不假定内部有额外外场。[首态高矩](ground/mass.md)和[水平推进](ground/horizontal.md)给[球面三方向 (3)](ground/sphere.md)中的一次谱矩，未证 (4) 的单边关系。
