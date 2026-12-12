@@ -6,7 +6,7 @@ Let $X$ be smooth connected projective of dimension three, $K_X\simeq\mathcal O_
 
 ## Producing the polarization
 
-There is a smooth modification $w:M\to P$, an ample rational class $D$, and fixed positive constants $a,b,t$ such that
+There is a smooth projective $M$ with a projective birational morphism $w:M\to P$, an ample rational class $D$, and fixed positive constants $a,b,t$ such that
 
 $$
 D=aH_1+bH_2-tF-Z,\qquad D\ge H_1+H_2,\qquad \int_M D^6\le C.

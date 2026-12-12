@@ -229,7 +229,7 @@ This identity includes exceptional divisors with $z_j=0$.
 
 ### A bounded class for the first exceptional divisor
 
-We use the total pullback $F_0$ rather than an estimate on the strict transform. Every component of $F_0$ is $g$-exceptional. Indeed $(f_1\times f_2)^{-1}(\Delta)$ has dimension at most four. Over the common isomorphism open it has dimension three, over a generic point of any curve each factor fibre has dimension at most one, and over finitely many points the two fibres can each have dimension two. Hence
+Every component of the total pullback $F_0$ is $g$-exceptional. Indeed $(f_1\times f_2)^{-1}(\Delta)$ has dimension at most four. Over the common isomorphism open it has dimension three, over a generic point of any curve each factor fibre has dimension at most one, and over finitely many points the two fibres can each have dimension two. Hence
 $$
  F_0=F+\sum_j m_j E_j
 $$

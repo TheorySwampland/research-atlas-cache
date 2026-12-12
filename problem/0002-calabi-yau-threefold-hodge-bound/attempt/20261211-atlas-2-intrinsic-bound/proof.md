@@ -45,7 +45,7 @@ Use the polarization construction in [diagonal.md](diagonal.md), up to the proof
 
 The [independent differentiation lemma](product.md) now gives a system of order $2+s$ per unit degree with $1/4<s<1/2$. Its two minimal tensor factors become free on individual modifications after removal of their fixed divisors. The base on each geometric generic projection fibre away from the diagonal consists of finitely many points. Their orders after division by the degree tend to zero by [the multiplicity estimate](multiplicity.md). For exceptional surface images that estimate uses a nef class from the incidence and the degree of a covering curve at the blowup creating the surface. The first diagonal exceptional is free over a very general coordinate after subtraction of the prescribed order.
 
-Apply [the adjoint construction](adjoint.md) to obtain smooth $f_i:X_i\to X$ and a smooth projective $g:Y\to X_1\times X_2$, all birational. We use the notation $A_i$ of that construction for the classes called $D_i$ in [Proposition 3 of the mixed estimate](mixed.md#a-version-on-modified-factors). Suppressing pullbacks,
+Apply [the adjoint construction](adjoint.md) to obtain smooth projective varieties $X_i,Y$ and projective birational morphisms $f_i:X_i\to X$ and $g:Y\to X_1\times X_2$. We use the notation $A_i$ of that construction for the classes called $D_i$ in [Proposition 3 of the mixed estimate](mixed.md#a-version-on-modified-factors). Suppressing pullbacks,
 $$
 D=A_1+A_2-tF-Z,\qquad 1/4\le t\le1.
 \tag{2}

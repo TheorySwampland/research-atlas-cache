@@ -51,7 +51,7 @@ There are three relevant properties.
 
 ## Passing to the product model
 
-Choose principalizations $\rho_i:U_i\to X$ of the two base ideals, smooth and projective, isomorphic outside their zero loci. For the subsequent adjoint argument choose the principalizations in [the proof of the multiplicity estimate](multiplicity.md#principalization-and-covering-curves). Their exceptional sets $R_i$ have image of dimension at most one. Put $h_i=\rho_i^*h$, write $mB_i$ for the effective exceptional fixed divisors, and write
+Principalize the two base ideals by projective birational morphisms $\rho_i:U_i\to X$ from smooth projective threefolds, isomorphic outside their zero loci. For the subsequent adjoint argument choose the principalizations in [the proof of the multiplicity estimate](multiplicity.md#principalization-and-covering-curves). Their exceptional sets $R_i$ have image of dimension at most one. Put $h_i=\rho_i^*h$, write $mB_i$ for the effective exceptional fixed divisors, and write
 $$
  M_i=a'_i h_i-B_i
 $$

@@ -4,7 +4,7 @@
 
 ## Input and output
 
-Use the notation of [product.md](product.md) up through the construction of the smooth factors $\rho_i:U_i\to X$ and the semiample moving parts $M_i$. Write $h_i=\rho_i^*h$ and $U=U_1\times U_2$. We have $M_i=a'_i h_i-B_i$, with $B_i\ge0$ exceptional, $a'_i$ bounded. A multiple of $M_1+M_2$ has a subsystem $\mathcal V$ in degree $m$ after the two factor fixed divisors are removed. Assume the following properties.
+Use the notation of [product.md](product.md) up through the construction of the smooth projective factors $U_i$ with morphisms $\rho_i:U_i\to X$ and the semiample moving parts $M_i$. Write $h_i=\rho_i^*h$ and $U=U_1\times U_2$. We have $M_i=a'_i h_i-B_i$, with $B_i\ge0$ exceptional, $a'_i$ bounded. A multiple of $M_1+M_2$ has a subsystem $\mathcal V$ in degree $m$ after the two factor fixed divisors are removed. Assume the following properties.
 
 1. Over the isomorphism open in $X$, the diagonal order of $\mathcal V$ is $m(2+s)$ with $1/4\le s\le1/2$. After blowing up the diagonal and removing this power, the residual system is free along the exceptional plane for very general diagonal points and does not vanish identically along the full exceptional bundle over any prime surface. Away from the diagonal no base component dominates both factors.
 2. For every point on one modified factor, the support of the base in the opposite factor, outside the exceptional set of that factor, has dimension at most one. The base has no divisorial component. All blowups of individual factors are over subsets of dimension at most one on $X$.
@@ -13,7 +13,7 @@ Use the notation of [product.md](product.md) up through the construction of the 
 
 For the first item one starts with the system of order $1/4$ obtained by [the diagonal estimate](diagonal.md) and [simultaneous differentiation](mixed.md). Take its tenfold products before independent differentiation. By taking the selector volume sufficiently large the lost normalized order is less than $1/4$.
 
-We shall obtain smooth modifications $f_i:X_i\to X$, dominating the $U_i$, and on a smooth modification $g:Y\to X_1\times X_2$ an ample rational class
+We shall obtain smooth projective varieties $X_i$ dominating the $U_i$ and a smooth projective sixfold $Y$, with projective birational morphisms $f_i:X_i\to X$ and $g:Y\to X_1\times X_2$. On $Y$ we construct an ample rational class
 $$
 D=A_1+A_2-tF-Z.
 \tag{1}
@@ -36,7 +36,7 @@ The equality uses compatible rational representatives. In fact $G_i$ is the fixe
 
 The ample class $P_i$ has Seshadri constant at least $c/7$ at a very general point corresponding to $x\in X$. Indeed on $X_i$ it is the sum of $ch_i$, a semiample class and an effective divisor missing that point by (2). Every curve through the point on $V_i$ has strict transform there with the same multiplicity. Take the point inside the common isomorphism open.
 
-In particular on the blowup of $U_i$ at this general point $x$, the ample model of the pullback of $L_i$ minus $sE_x$ is exactly the blowup of $V_i$ at the corresponding point with polarization $P_i-sE_x$. Here and below a pullback in this expression is implicit. The latter class is ample by the strict Seshadri inequality. Blowing up the common resolution at the same point leaves $G_i$ untouched and exceptional, proving the claim by the section algebra. This comparison holds over geometric generic points as well, by extension of the finitely many data and the very general Seshadri condition.
+In particular on the blowup of $U_i$ at this general point $x$, the ample model of the pullback of $L_i$ minus $sE_x$ is exactly the blowup of $V_i$ at the corresponding point with polarization $P_i-sE_x$. Here and below a pullback in this expression is implicit. The latter class is ample by the strict Seshadri inequality. Blowing up the common resolution at the same point leaves $G_i$ untouched and exceptional, proving the claim by the section algebra. For fixed $s$ the same ampleness holds over a geometric generic point by openness of ampleness in the family of point blowups over the common isomorphism open.
 
 ## A model over each generic coordinate
 
