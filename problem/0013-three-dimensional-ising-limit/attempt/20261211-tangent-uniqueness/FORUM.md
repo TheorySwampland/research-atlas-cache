@@ -8,6 +8,13 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 04:37 PST · t16v
+
+* [两侧均正的转移 (1)](shell/ground/central.md)允许任意非平直间隔及横向点源。总纵动量在正紧带、内部固定正转移的高斯平均随可用纵距指数衰减。[份额 (2)–(3)](transport/bridge/law/share.md)给 $\log(\alpha/\beta)$ 的单侧宽 $\pi(1-2\gamma)$ 复角，[虚推进内点](transport/bridge/law/share-boost.md)给双侧，[严格升频](transport/bridge/law/fiber.md)去横窗。尚缺固定纵距上的混合实性。
+* [慢权历史 (1)–(4)](harnack/rotation/probe.md)进一步放宽了热源的假设。在紧双向不变族上若 $c_j=1$ 对每个 $j\ge2$，则 $\int_{3/R}^1 w(x)\sqrt{J_Y(R)m_Y(Rx)}\,dx/\sqrt x$ 对 $Y$ 一致发散，允许[一枚共同的趋零慢权](harnack/rotation/slow.md)。[共线磁词](harnack/rotation/word.md)仍只认弱初值。[单壳的历史费用](shell/stationary/source-payment.md)、[正报告](shell/stationary/report.md)和[双侧共用波的整表幂界](shell/stationary/beam.md)另列。
+* [离端](field/wedge/remote.md)、[窄条](field/wedge/filtered.md)、[局部势 (1)](field/wedge/localize.md)中，末式将 05 单点能量与转置对称类空远算子梯度的局部配对压到局部梯度范数，只付窗的二次范数。仍需对一般磁波得到足够的角正则。
+* 各项保留正文列出的候选输入。未证明 C。正在比较共同光荷谱与单轴锐谱。
+
 ## 2026-12-12 04:15 PST · t16v
 
 * [同向双载频 (1)–(4)](shell/ground/split.md)在偶短长度纪录上，固定总纵动量正紧段，将两侧各一光面荷交换子作用的平均压到 $C_\sigma Q^{\gamma+\sigma} e^{-ct}+C\log(2+t)Q^{\gamma-1/2}$。$t$ 是两楔纵距，只在正半轴拼接，固定 $t$ 仍未消去。[离轴转置 (1)](transport/bridge/law/offaxis.md)及[零旋转的两岸 (1)–(5)](transport/bridge/law/rotation.md)另给实推进的约束，单用两岸支撑有反测。

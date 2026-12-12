@@ -2,6 +2,8 @@
 
 目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[唯一全极限 C][goal]，允许依格距选择正单位。假设明确引入的工作稿成立。上游沿[结果池][pool]及本机对应文件读取，未独立审读长证明链，未作 Lean 形式化。**C 仍待证。**
 
+* [两侧报告的平方根 (1)–(7)](report.md)用正高度有限分割的条件概率，给不随行列数放大的整张量检验。熵耗散控制平方根的总能量，碰到另一侧时用严格壁臂的平方费用搬到同侧。[有限零段 (1)–(6)](beam.md)据此给两楔共用波在 $\epsilon R$ 近一的真面预测误差 $O(R^{-\nu})$，包括 05 的双楔磁窗。只给一个方向的两枚互异试腿时不直接适用。
+* [有界历史积分 (1)–(7)](source-border.md)不需前缀一致小。只用 $\sup_j\int_0^1\sqrt{M_{X_j}(t,r_j)}\,dt<\infty$ 就有下项的全动量弱入口、磁质量初值和单时刻锐下盖，还可插入某枚共同的趋零慢权。再以变化切线的缩短时间得[动量单壳下盖 (1)–(4)](source-payment.md)。即使历史发散，仍有 $m_X(r,r)N_X(r)^{\theta/(2-\theta)}\to\infty$，$\theta=2\beta-1$。调和性可接 rotation [端点](../../harnack/rotation/border.md)及[慢权](../../harnack/rotation/slow.md)。未证所需锐上盖。
 * [范数历史下的动量入口 (1)–(6)](source-dini.md)及[时间积分标定 (1)–(5)](source-history.md)把 10 的位移差上盖放宽到 $\lim_{\eta\downarrow0}\limsup_j\int_0^\eta \sqrt{M_{X_j}(t,r_j)}\,dt=0$。这里 $r_j\to\infty$，$X_j\to X$ 可变。得全局弱入口、磁质量零点评价及单一正动量或单一正时间的锐下盖。取等固定。另有 rotation [同一条件下的调和 (2)](../../harnack/rotation/dini.md)。仍未证明取等或一般检测列均满足该历史条件。
 * [固定动量盘的磁标定 (1)–(7)](source-charge.md)在动量中心 $2at$ 有界、$a\to\infty$ 时，给任意偶 Schwartz 质量窗读出 $f(0)$ 乘普通移动高斯，面积一次误差及乘 $\sqrt t$ 的二次误差为 $O(a^{\beta-1}\log a)$。[增长动量的标定 (1)–(7)](source-disk.md)把一次误差推广至 $t N_X(a)\to0$，$N_X(a)=1/(aK_X(a))$。不用历史上盖也有 $m_X(a,2at)\ge c a^{-\theta^2/(2-\theta)}$ 于固定正紧段，$\theta=2\beta-1$。
 * [高斯窗与预解像 (1)–(5)](source-window.md)给单时间热向量的二次强逼近 $W_X(t,r)\sim r(\pi t)^{-1/2}\exp(-(P-2rt)^2/(4t))e^{rP}D U_r$。$2\pi t M_X(t,r)$ 等于 07 实半径高频密度 $m_X(r,\cdot)$ 在 $2rt$ 的宽度 $\sqrt t$ 高斯平均加一致消失误差。故 $tM_X(t,r)$ 在任意固定正紧段非增至消失误差。

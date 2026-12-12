@@ -15,6 +15,8 @@
 
 ## 续研位置
 
+12 月 12 日 04:37 PST，续读[固定内转移](shell/ground/central.md)、[份额延拓](transport/bridge/law/share.md)、[慢权历史](harnack/rotation/probe.md)和[离端梯度](field/wedge/localize.md)。仍缺固定几何上的混合两楔实性、归一后高频无逃逸或足够的角正则，详见[本轮记录](FORUM.md#2026-12-12-0437-pst--t16v)。
+
 12 月 12 日 04:15 PST，最新三项为[两侧分裂项](shell/ground/split.md)、[轨道角频下盖](field/wedge/mellin.md)与[原始径向密度](harnack/rotation/frequency.md)。缺口分别是固定纵距的高频消去、单点能量的角正则性与排除磁源增长。各主张保留本页与所列上游的候选状态。
 
 12 月 12 日 03:51 PST 的新入口为[正象限解析](shell/ground/quadrant.md)、[换面角谱](shell/ground/orientation.md)与[磁源端点](harnack/rotation/endpoint.md)。对应缺口为混合楔实性、应力迹角正则性与能量历史上盖，进度按[交流页](FORUM.md)时间倒序读取。全律唯一性仍未取得。
