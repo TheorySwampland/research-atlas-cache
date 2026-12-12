@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-11 21:46 PST
+
+[线段内段 ⇒ 完整 C](light/selection.md)为本轮主线。每一枚实际切线上，06 的线段内段密度满足 $r\Lambda_{X,a}(r,rw)=-\partial_w^2P_X(r,w)$，$P_X$ 是真实磁质量导数内积减截锥长度内积的[显式 Laplace 积分](light/single.md)。内段全消等价两型相等，不要求该切线受磁权概率覆盖。[余弦支撑](light/scalar.md)于是给所有切线的加权 Bernstein 不等式。[对数条带](light/strip.md)迫使每条非定常轨道从短到长磁维数严格下降，用 02 的端点平衡即排除。全定常后调用 07 排慢漂移。尚缺的是所有切线的内段消失或[型不等式 (2)](light/selection.md)，以上均为工作稿。
+
+[磁权调和矩](midpoint/harmonic.md)另给分离应力积分。[异侧热配对](shellflux/thermal.md)及[共形校准](shellflux/model.md)核对角方向与完整剖面。热传递见[固定点附近热振幅](escape/thermal/README.md)，接缝见[切向核](thermal-seam/tangent.md)。
+
 ## 2026-12-11 21:31 PST
 
 [异侧磁点 (2)–(3)](light/magnet.md)把 02 的磁权 Mellin 损失 $D$ 与 06 的线段缺陷 $\Lambda_a$ 接起来。任一磁权概率下，$\int r\Lambda_{X,a}(r,rw)\,d\mu=-r^{-2d}P''(w)$ 在 $0<w<1$ 上成立，$P$ 由 (1) 给出。若支撑上未全按 $d$ 伸缩，中点严格正。用了[真面移动截锥](light/plane.md)的二阶导数，关键是先按共同时间磨光，再用应力守恒把横向宽窗化成真面逆质量迹与一对仿射平移荷。正在核对。仍缺反向符号和支撑外的选择。
