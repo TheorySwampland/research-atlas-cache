@@ -27,3 +27,5 @@
 ## 第五批
 
 [两窗的首根簇](ATTEMPT.md#两窗的首根簇) 由 [偶偶子式](gap/minor.md) 接 [局部单标](gap/mark.md) 和 [单侧斜率](gap/shift.md)。优先看末稿 (1)–(3)，与 01 的[两盒上盖](../20261211-c4-01-dilation-order/terminal/repulsion.md) 配合。已移除谱隙，尚无两枚大磁荷同时有宽谱时的矛盾。另有 [键镜](sewing/FIFTH.md) 和 [同心串](virial/FIFTH.md) 的独立进展。
+
+[正方向三角](gap/cone.md) 和[磁荷混合导数](gap/relay.md) 是不要求首根余量的一组新结果。关键开放点在 (5) 的常数。其余检查入口见 [第五批后段](ATTEMPT.md#正方向导数及其它新判据)。本批子任务已收束，主端按需读 [对数余量](band/elastic.md)、[熵的尺度](order/scale.md)、[固定门槛](affine/threshold.md)、[位置律](relative/law.md)。
