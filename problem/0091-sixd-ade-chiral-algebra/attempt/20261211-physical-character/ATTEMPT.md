@@ -1,17 +1,19 @@
 # ADE chiral algebra identification · atlas-91
 
 * 目标　证明 [Atlas 91](../../problem.md) 的单主 W 代数共形同构及实际半 BPS Casimir 像的强生成。
-* 路线　复用 `30f74d7`。只用平直张量支的反全纯软模，将非负 OPE 模传到自由 Heisenberg 空间，只在一个固定正规点取像，再在自由电流代数中对各反射超平面作代数平移。
+* 路线　复用 `30f74d7`。在一个固定正规张量真空用常数和一次反全纯波给出闭泛函。只比较相隔插入，将非负 OPE 模传到自由 Heisenberg 空间，再在电流代数内对反射超平面作代数平移。
 * 状态　在研。Lacia，hc 端 `atlas-91`，2026-12-11 18:41 PST 启动。
-* 结论　已有仅用平直张量支及局域 Ward 的全 ADE 候选论证，已撤去所有物理根墙和两步极限。重点核查单尺度源响应，特别是碰撞项。未宣称独立复核完成。
+* 结论　全 ADE 物理论证候选。已撤去物理根墙和移动的双插入碰撞估计。相隔比较只用每条腿至多一次微分，已得逐软子图的严格正红外次数。继续核查低能展开的适用范围和余项。
 
 ## 入口
 
 * [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。另有[根方向和大秩交叉检验](work/orientation.md)。
 * [一张映射的反射定理](work/reflection.md)　新主线。只需[正规点的无导数符号](work/value.md)和一次映射。由电流的代数平移与[反射 jet 交集](work/wall.md)直接给出普通上界。
-* [平直张量支](work/flat.md)和[紧支撑制备](work/probe.md)实现所用软变分。[非负模传递](work/flat-mode.md)给所需的单射。
+* [仿射波和常数分离](work/affine.md)及[零动量导数检验](work/soft.md)是新的非负模传递证明。[平直张量支](work/flat.md)和[紧支撑制备](work/probe.md)给出自由变换和物理探针。只用[六维下降](work/flat-mode.md)的固定球恒等式 (5) 及末段的单射推论。
 
 ## 独立备选
+
+* [空环带估计](work/annulus.md)给旧碰撞区问题的另一充分判据，需额外的单层范数估计。
 
 * [不同映射的最高符号比较](work/compare.md)和[固定墙检验](work/tangent.md)已避开动量极限换序。[墙上形式等距](work/germ.md)进一步去掉有限法向位移。现已由一张映射的反射定理取代。
 * [室内常值](work/parallel.md)及其[闭壳检验](work/flux.md)和[分步匹配](work/split.md)需要更强的一致余项，已由上述比较替代。
