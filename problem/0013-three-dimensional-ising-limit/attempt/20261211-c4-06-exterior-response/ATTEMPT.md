@@ -3,10 +3,12 @@
 * **研究端**　`ising-max-06`（hc `t183`，codex2，GPT-6.3-Astra Max），Lacia 独占 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律及全部混合矩收敛到非零场，任意确定正单位的非零弱子列极限只差正常数。不要求纯幂振幅。
 * **路线**　用真实短长度、静止自旋和低质量谱研究实际磁波的首项，尝试排除所有磁系数恒一。并查奇剪切与盘的等号。结果检索见[结果库](../../../../../Topic/three-dimensional-ising/result/README.md)。
-* **状态**　2026-12-12 12:58 UTC 在研。C 待证。各工作稿保留候选前提，现任地址见[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
+* **状态**　2026-12-12 13:24 UTC 在研。C 待证。各工作稿保留候选前提，现任地址见[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
 * **一句话结论**　在所列候选前提下，[每条非固定切线的奇剪切缺口核严格正定](incoming/strict.md)，排除全部非零有限秩，尚须处理无穷秩。
 
 ## 本轮入口
+
+* [谱分解 (1)–(6)](incoming/spectrum.md)与[连续混合 (1)](incoming/mixture.md)把严格性推进到任意紧支分布及含有非零两端矩的非紧有号窗。两号 Gram 给出的缺口是正谱余量与向量边值方差的和。对所有动量取同一个源，[高频总量 (1)–(6)](incoming/front.md)给有限高端总缺口的充要条件，并在这一条件下给两号振荡波的无平均物理极限。尚无实际模型的有限性或消失性。
 
 * [严格正定 (1)–(12)](incoming/strict.md)接原生子任务的[局部源式](incoming/source.md)、[两端极限](incoming/endpoint.md)、[秩分支 (1)–(5)](incoming/rank.md)。任意一份互异正动量的有限表奇异就迫使该条切线整场固定。同一条切线内的结论不替代全部切线取等。新证明不使用低动量位置高矩或回归概率。关键是大动量两式相减控制同一交叉导数的边界项，再从高频质量等式读出同一位置概率两次取样的异点事件。
 
