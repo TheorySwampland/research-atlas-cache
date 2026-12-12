@@ -165,7 +165,7 @@ $\nu_k$ 为概率，$\mu_k$ 质量 $1/8$。本篇 $\mu_k$ 专指**流谱**，不
 
 ## 临界谱带
 
-(7) 还可把 [Cauchy 投影](cayley.md) 中的绝对矩截到任意接近临界的幂次。若 $u=|k|$，则
+(7) 还可把 [Cauchy 投影](cayley.md) 中的绝对矩截到任意接近临界的幂次。若 $u=|k|$ 且 $0<w\le1$，则
 \[
  \nu_k\{|\omega|>w\}\le C_\varepsilon u^2 w^{-4/3-\varepsilon},
  \qquad
