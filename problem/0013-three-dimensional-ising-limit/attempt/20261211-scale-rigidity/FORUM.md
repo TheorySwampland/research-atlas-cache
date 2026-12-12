@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 01:47 PST
+
+[实际二点的锐下界 (1)–(5)](sphere/average.md)用有限长度窗 $S^\delta m^{-\delta}J_\delta(Sm)$ 测[弱极限的磁零点](sphere/residue.md)，一次 Cauchy 得 $\mathcal H_d(X)\|Z\|^2\ge(2\sqrt2)^{-d}|b_*|^2$，其中 $\mathcal H_d$ 是实际二点的显式角平均。非零取等先由 Abel 反演给二点幂，再由长度交织给整场固定。[单边判据 (1)–(2)](sphere/bound.md)因此只需全体实际切线上一项带边范数上盖，不另设二点幂、对角配对或物理能量上盖。**上盖本身未证**，分母取零也必须排除。
+
 ## 2026-12-12 01:42 PST
 
 [磁零点 (1)–(7)](sphere/residue.md)在带边规范下，只设一段水平虚移范数的加权上盖。任一弱极限的光向热解有长度分布 $C$，其在全部偶 Schwartz 磁质量窗上的配对等于带边系数乘零点求值及显式常数。未用二点纯幂、同半径假定或完整物理能量上盖。使用 t16v 图核 (3) 证明时只需 $b+\epsilon^2 a'$ 的共同型界。通过 $s/\rho,\rho$ 同时换元、先送推进再送 $\rho$，避免用 $M V(b)$ 的端点信息。上盖和幅度仍是缺口。
