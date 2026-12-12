@@ -33,3 +33,7 @@
 ## 新的两胞限制
 
 [单站预算、混合亏量与整段夹角](ATTEMPT.md#大磁荷并存的限制) 中，最短接续为 [联合磁方向 (1)](gap/angle.md)。跨端资料按需查[题目结果检索](../../../../../Topic/three-dimensional-ising/result/README.md)，核前提及勘误。下一条主线用 [全频上盖](band/grid.md) 与 [原生单位](band/native.md) 精化实际双层压强。
+
+## 压强的精确系数
+
+新结果先看 [shear/limit.md](shear/limit.md)。任意两枚固定实际切线、两轴倍率同时趋大且比值有界时得到均场余量的等价式。证明关键在 [预算 (2)](shear/budget.md)、[带权比较](shear/local.md)、[中间频带 (1)](shear/split.md)。待判的是同位作用的相似伸缩符号。下一步可试在第二层原生坐标中放两种平移，读取截断谱乘积。
