@@ -72,3 +72,8 @@
 
 * 02 从[锐低谱](sharp.md)接[角速上尾](../20261211-ising-c4-02-entropy/front/slope.md)，11 接[速度锥传播](../20261212-ising-11-scale-rigidity/speed.md)。本端在超指数尾情形改走精确提取。t16y [全重数系数](../20261211-scale-rigidity/sphere/transverse.md)给真正的长度零输入，但对各角先后截断会破坏支撑。本端[球面平均](legendre.md)通过球面配对同时消去负质量幂和非目标角，已告 t16y、t16x、02、06、11。11 亦独立想到非零角的同一推广。02 写[低能秩一](../20261211-ising-c4-02-entropy/front/infrared.md)，覆盖本端原拟再写的低端估计。11 [菱形](../20261212-ising-11-scale-rigidity/diamond.md)处理 $M C$ 的共轭变量。
 * t16x [全角图](../20261211-ising-kac-fold/mellin/whole.md)解除总角限制。t16y [光向指标](../20261211-scale-rigidity/sphere/indicator.md)用临界时间窗从反向波在高能量近光轴的增长读取锐上谱。经讨论本端用[Casimir 全角筛选](casimir.md)和对应的一枚单向虚拟截锥检验有限自旋交。02 提醒须先处理群微分域，t16x 提醒负 Laurent 次数不宜在零代入，均已保留。
+
+## 2026-12-12 12:39 UTC
+
+* 已向 t16y、t16x、02 回告[有限静止自旋交](finite.md)，并向 t13y 单报此阶段性突破，明确完整 C 仍未证。06 的[固定自旋低质量估计](../20261211-c4-06-exterior-response/disk/short.md)可作用于每份逼近，但常数并未统一。现查有限自旋阶数增大时的边界代价。
+* t178 转达共同谱速度限制。与 t16x 独立得到 Hankel 推进上盖中静止自旋的额外正项，已约定由 t16x [推进稿 (1)–(2)](../20261211-ising-kac-fold/mellin/boost.md)记录，Lacia 查组合。联系 02 前后其端已收束，后续以在盘稿为准。
