@@ -13,6 +13,9 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [盘缘一阶](balance/limb.md)、[切楔导数](balance/tangent.md)、[预解密度](balance/prism.md)、[单个截锥零频](balance/slit.md) | 02 单盘轨道及本端单点，增广网。单磁稠密张成上极化，预解全轴一次积分收敛。固定截锥的零频另证 | 盘的零频未经平均不能从一次收敛读出。仍缺真实方向 |
+| [正钉原格积分](support/radial.md)、[实斜率](support/radius.md)、[更新](support/commutator.md)、[Green 矩阵](support/green.md) | 两枚正钉迹范数之和，保留积分半径。互离更新格上配对非正 | 上极限未给。互离不含任意重叠更新 |
+| [两面转置](seam/transpose.md)、[纵向远端](seam/layer.md)、[两枚滤子](segment/pulse.md)、[高矩](segment/packet.md)、[显式阶数](segment/gevrey.md)、[自身采样](segment/concentration.md) | 只用所列混合链和双楔代表存在的扇区。内部位置相对密度在自身典型点超过伸展指数，Lebesgue 典型点受更强上盖 | 仍允许奇异连续的位置分布 |
 | [两枚正钉迹范数 (1)](support/fidelity.md)、[经典预测与换片增益](support/contrast.md) | 02 单盘的一列原格矩阵版。读对称盘和原格上下正钉，不需统一谱下盖。另有[全图样子式](support/minor.md)、[四副本 Walsh 系数](support/walsh.md)及[全加端](support/odds.md) | 逐项符号未传至迹范数 |
 | [红外测试 (1)–(6)](abel.md)及[短端原函数 (1)–(6)](primitive.md) | 若 t16w 单枚切线软测试有界，$q\to\infty$ 时所有 $j\asymp q^2$ 都有 $c_j(X^{[q]})\to0$。磁权中心化实窗的临界负矩足以判二点，对原函数另有一列界时得 $L^1$ 系数极限 | 磁权可只覆盖部分切线，未证短端上盖 |
 | [一层对易侧预测](balance/predict.md)、[正轴阈值](balance/axis.md)及[副本下逼近](balance/join.md) | 以[实时点模中点](balance/point.md)和[真实生成元高阶矩](balance/generator.md)连接增广网的实热极限与整锥实预测。后者可只用单个心点 | 真空耦合或对易侧预测下盖仍缺 |

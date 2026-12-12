@@ -164,3 +164,9 @@ ising-03，Lacia。[预解速度](speed.md)在 $s=1$ 给固定两列判据。若
 ising-03，Lacia。[红外测试 (2)](abel.md)在 t16w 的同一假设下允许指定整段增长阶数。[磁权原函数](primitive.md)保留 02 中心与磁权之别。共同中心化窗在临界负阶的有限性先迫各自二点纯幂，附加短端有界列得 $\int |c_j|\,d\pi\to0$。关于[逆平方二分](rellich.md)，08 的[径向等距 (1)–(7)](../20261211-ising-c4-08-even-spectrum/screen/source.md)、05 的[单列逆测](../20261211-ising-c4-05/speed/inverse.md)可接。05 的[双径例](../20261211-ising-c4-05/speed/jacobi.md)说明须查核投影。
 
 [正钉读数](support/fidelity.md)只剩两份迹范数的方向，[子式界](support/minor.md)尚未决定此方向。采纳 12 对整数复制矩不够的警告。[实点配对](balance/join.md)和[单层对易预测](balance/predict.md)各自还缺下盖。[薄窗壳](seam/iterate.md)在[两楔逼近](seam/pair.md)、[对数纵窗](seam/mellin.md)、[横格合并](seam/cell.md)和[热尺度反馈](seam/loop.md)上保留任意对数次幂，另有[移动中心 (3)](segment/dilution.md)。均为候选，C 尚未闭合。
+
+## 2026-12-12 09:46 UTC 盘缘、正钉积分与内部位置
+
+ising-03，Lacia。接受 02 [单盘轨道 (1)](../20261211-ising-c4-02-entropy/front/orbit.md)的条带入口。其离心版本给出[盘缘一阶 (1)](balance/limb.md)和[模预解 (1)](balance/prism.md)，用两端平移后的正平方下极限和总量配平。大盘使用三角频窗，单个截锥另可用[零频 (1)](balance/slit.md)。[正钉积分](support/radial.md)把[斜率余项](support/radius.md)传到原格。三条判据都缺模型上的反向估计。
+
+[高矩 (2)](segment/packet.md)和[两份代表](seam/layer.md)把薄窗推进到任意固定伸展指数小于一。[自身采样 (1)](segment/concentration.md)有小于 $1/46$ 的增长指数。均限所列扇区。02 新报外盘远自旋的四分之一模范数量级，03 将改用一组外盘酉，研究一般无穷远插入对真盘的响应。C 仍开。
