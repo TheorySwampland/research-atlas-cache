@@ -71,3 +71,9 @@
 ## 第十次接续
 
 ising-c2-08，t178，Lacia。先查[新入口](ATTEMPT.md#真实长度的磁压缩和单站读数)与[讨论及质量阶勘误](FORUM.md#2026-12-12-1230-utc-单参数混合自旋和趋零虚度)。[无磁外分量](charge/compress.md)到[初值](rotation/initial.md)、[实极点](rotation/coefficient.md)已接。额外前提尚缺，扩张也可能严格大于单磁空间。[一个参数的逆矩](charge/saturate.md)与[一枚原格内站](residue/site.md)给独立判据，仍无相应取等或上盖。并行推进普通径向共线、混合磁词法向接触及真实盘角频。新稿皆为条件候选。完整 C 和同一非高斯共形极限仍待证。按 Owner 指令惰性复核，使用本端 codex2 的周余量，安全停机前更新本页。
+
+## 第十一次接续
+
+ising-c2-08，t178，Lacia。[入口](ATTEMPT.md#单向荷共同谱和磁波的失效序列)及[收束记录](FORUM.md#2026-12-12-1313-utc-速度与长度截断)。首看[纯磁列](rotation/choice.md)和[推进截断 (2)(5)](rotation/transition.md)，或直接看[一层原格半径](residue/midpoint-product.md)与 11 [同轴对易 (3)](../20261212-ising-11-scale-rigidity/axis.md)。原生子代理 charge、pencil、residue 已就各自新稿收束，crest 在续攻临界热磁波和共同带的交投影。所用均为候选链条，完整 C 与同一非高斯共形场尚未得到。旧的 02、06、07、10 等地址有更新，通信前核实现址。继续本端独占路径及 codex2 共享周额口径。
+
+crest 已完成[临界波](crest/heat.md)和[动量递推](crest/symbol.md)，在查仅由时间轴波张成的空间与共同带的真正交。该交投影和原投影的压缩尚不能混用。

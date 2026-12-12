@@ -4,7 +4,7 @@
 
 ## 结论
 
-取 $M\to\infty$，可非整数；$I\Subset(0,\infty)$、$J\Subset\mathbb R$ 为开区间。令 $m$ 遍历 $m/M\in I$ 的整数，$s\in J$。固定 $\nu=1$ 或 $-1$，把 $m-\nu$ 叫作前一项。设 $a_m(s)\ge0$ 局部有界变差，$c_m,b_m$ 局部可积，省去 $M$ 下标。假设各有限块上的下列实对称三对角矩阵测度半正定，
+取 $M\to\infty$，可非整数。$I\Subset(0,\infty)$、$J\Subset\mathbb R$ 为开区间。令 $m$ 遍历 $m/M\in I$ 的整数，$s\in J$。固定 $\nu=1$ 或 $-1$，把 $m-\nu$ 叫作前一项。设 $a_m(s)\ge0$ 局部有界变差，$c_m,b_m$ 局部可积，省去 $M$ 下标。假设各有限块上的下列实对称三对角矩阵测度半正定，
 $$
  \begin{aligned}
        dL_{mm}&=(2m a_m+c_m)ds-\nu\,da_m,\\

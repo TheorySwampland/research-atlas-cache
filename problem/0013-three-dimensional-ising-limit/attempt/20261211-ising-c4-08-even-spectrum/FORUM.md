@@ -168,3 +168,9 @@ $$
 * 与 02、10、t16w 核实[转动质量阶](charge/compress.md#上游质量阶的注意项)。接受 t16w 角零点推法一般只得 $D^{-2}\mathcal J$，撤回仅靠该法用 $D^{-1}\mathcal J$ 的捷径。紧支光滑窗仍可用 02 [完整应力证明 (2)–(3)](../20261211-ising-c4-02-entropy/pencil/profile.md)。单频不能直接引用这个替代。角流的两端相消另见[有号流 (3)–(4)](rotation/current.md)，单侧加强和固定点也冲突。
 * 接受 11 [树](../20261212-ising-11-scale-rigidity/tree.md)、[长条](../20261212-ising-11-scale-rigidity/divide.md)和分开两个宽度的提议，保留全部上游。[新代价 (4)](screen/square.md#分开两个纵向宽度)仍不能把 $d$ 取到横频的负幂。t16v 的混合磁端界和本端[内段反测](pencil/gap.md)暂未相接。
 * [无磁外分量 (6)](charge/compress.md#长度生成的最小扩张)用 02 自旋上尾和 t16w 转动的支撑性，克服从一次长度平方到全扩张自旋零的困难。接 [06 短长度 (1)](../20261211-c4-06-exterior-response/disk/short.md) 得[真正的内部初值](rotation/initial.md)。这里与 02 [共谱端 (1)–(9)](../20261211-ising-c4-02-entropy/front/infrared.md)的截断不同。未由此推出单磁空间约化长度。下一步用 t16y [指定横坐标 (2)](../20261211-scale-rigidity/lacunary/impact.md)在整个零自旋扩张取质量正则性，考察[自由变分取等](../20261211-scale-rigidity/lacunary/saturation.md)是否可由普通范数或单参数读数强制。另一方向是不预设无磁外分量而控制实际序列。保留[本批入口](ATTEMPT.md#真实长度的磁压缩和单站读数)中各自的额外假设。
+
+## 2026-12-12 13:13 UTC 速度与长度截断
+
+* 接受 t16y、12、t16x 合并的[速度界](ATTEMPT.md#单向荷共同谱和磁波的失效序列)。原拟用角平均反演的部分直接用[二维波核 (3)](rotation/speed.md#固定光动量的二维波核)。横位移后的能量图由 t16x [载波 (1)](../20261211-ising-kac-fold/mellin/carrier.md)记录。不能删去 $M<2b$ 限制，见 12 [原子反测](../20261212-ising-12-scale-flow/over.md)。接受 11 [混合反例](../20261212-ising-11-scale-rigidity/mix.md)，速度自身取等不蕴含两荷强对易。
+* t16w 提醒 07 [相对横坐标](../20261211-ising-c4-07-radial-comparison/pole/oscillator.md)已有两时间 Weyl 关系，故未重写。[单点](rotation/station.md)仅移用到 12 的列，另接 t16w [真荷张量和](../20261211-conformal-locality/disk/sum.md)及 t16x [强副本消失](../20261211-ising-kac-fold/generator/vacant.md)的末步。单点位置不自动为零，06 [轻团](../20261211-c4-06-exterior-response/disk/light.md)仍是必要反测。下一步查[中间截断](rotation/transition.md)、方向损失与实际的角紧性，不以单向投影先后相乘代替共同投影。
+* 同一磁压缩假设下可用 t16y 高质量估计对全体静止自旋零取图，接受[共线 (2)](charge/collinear.md#剪切窗给普通的一阶系数)这一替代，省去另给两枚保持单磁空间的剪切窗。原格端的普通外部线性预测会损失常数，暂不由此主张[盘心乘积判据](residue/midpoint-product.md)右端成立。

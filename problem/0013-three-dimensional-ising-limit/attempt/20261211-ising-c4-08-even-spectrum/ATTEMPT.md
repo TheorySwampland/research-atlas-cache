@@ -186,3 +186,13 @@
 * [高度 (1)–(2)](screen/height.md)和[虚度代价 (1)–(4)](screen/square.md)接 11 的分树，分子规范小虚度代价降为 $\exp(C d^{-1/\zeta})$，任意 $1<\zeta<2-1/(2p)$，$p>1$ 为壁臂。无有限自旋前提。全一假设下的短位置软窗可取 $r/N^{1+\theta}$，$0<\theta<\zeta/2$。
 * [双磁接触](pencil/cusp.md)、[倾斜](pencil/slant.md)、[内段](pencil/gap.md)、[正则性](pencil/order.md)研究一般零长度波的反轴实性。光滑横窗下残留密度光滑且端点平坦，尚未证明其内部消失。
 * [实盘内外](residue/circle.md)、[夹角](residue/alignment.md)、[形状](residue/shape-gap.md)、[逐格](residue/angular.md)、[三对角](residue/pivot.md)、[一枚移动角频](residue/single-bin.md)、[改变切线](residue/moving.md)及[热时比例](residue/proportion.md)、[可变倍率](residue/additive.md)给多种取等判据。[一侧曲率 (1)、(5)–(7)](residue/one-side.md)及[原格单站 (1)–(3)](residue/site.md)用盘内一个站位的真空矩阵平方根，区分存在固定切线和全部正实格距唯一性，缺原格非正上盖。
+
+## 单向荷、共同谱和磁波的失效序列
+
+* [两根余弦 (1)–(3)](rotation/speed.md)给方向和共同速度上盖。对每条实际切线，$V_0+\sqrt{V_0^2-|\mathbf V|^2}\le1/4$。联合 t16y [推进约束](../20261211-scale-rigidity/sphere/velocity.md)、t16x [角约束](../20261211-ising-kac-fold/mellin/boost.md)和 12 [偏差比较](../20261212-ising-12-scale-flow/combination.md)，可在某些强极限读出取等，仍缺实际算子对易。
+* 若 06 [短长度 (1)](../20261211-c4-06-exterior-response/disk/short.md)的首项系数没有对自旋带一致的上盖，则 12 [降阶 (10)–(17)](../20261212-ising-12-scale-flow/cone/ladder.md)给局部失效列。[磁窗选择 (1)–(5)](rotation/choice.md)允许列中从一开始只用真实单磁 Gaussian，真长度截断后除去物理、旁观双非真空及强副本。[纵分裂 (1)–(4)](rotation/station.md)允许每枚慢纵尺度分别只留单点，仍可能有偏心与逃逸。[移动截断 (1)–(6)](rotation/transition.md)将 t16x [谱序极限](../20261211-ising-kac-fold/mellin/ray.md)和 12 的单轴下盖接合，给中间正测度、纵向速度和横向导数控制。局部极限究竟能否保留非零强度仍待解决。
+* [长度纤维共线](charge/collinear.md)、[Fisher 取等](charge/fisher.md)、[投影后四阶矩](charge/fourth.md)保留[磁压缩](charge/compress.md)的前提。普通图到质量图使用 t16y [指定位置 (2)](../20261211-scale-rigidity/lacunary/impact.md)。四阶判据讨论的是投影后的真长度。裸指数矩不足，见其末节反例。
+* [法向各阶](pencil/jet.md)、[固定纵窗](pencil/axis.md)与[两磁接缝](pencil/diagonal.md)给高自旋的同轴检验。若混合开片已消，可消去近端，远端仍可能有高阶点导数。混合开片消失与二磁生成尚未证。
+* [实盘横频带](residue/transverse-band.md)、[原格角频](residue/lattice-band.md)、[三个轴距](residue/chord.md)、[盘心二点乘积 (1)–(3)](residue/midpoint-product.md)将原格判据减至盘内一个标记和普通轴距。最后一稿仅一层整数半径，归一比的上极限一等价存在固定切线，下极限一等价完整 C。缺相应的下盖。
+
+* [逐纤维端点](crest/front.md)、[临界热磁波](crest/heat.md)、[动量多项式](crest/symbol.md)及[质量平方的增益](crest/gain.md)给另一种接近速度取等的检验。在 Lebesgue 几乎每个共同谱纤维可逼近速度圆。按倒热时作二次平均，紧谱带上的热波速度损失趋零。未证明整个速度支撑在圆上。
