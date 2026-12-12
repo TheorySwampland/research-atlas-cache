@@ -15,6 +15,8 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [固定极点 (1)–(4)](light/pole.md)、[全角 (2)–(6)](light/angle.md)、[换轴位置 (2)](midpoint/direction.md) | 横频等于虚质量，固定一阶极点时，取两次光向导数后只剩五个角频率。真面梯度尾趋零，各轴光面二次位置矩在小修正后统一有界。06 [双镜展开](../20261211-c4-06-exterior-response/jet/pole.md)另给等虚度低能强标量化。一般比及系数仍待查 |
+| [外片时钟](escape/clock/README.md)、[单块探测](horizon/score.md) | 外部真面梯度消失的局部识别，及单列横线的块重抽误差。外部弱识别不自动给强紧性 |
 | [全类空局域性 (2)、(4)](light/spacelike.md)、[倾楔](light/tilted.md) | $K=cR$，接 t16x 的[小纵频判据](../20261211-ising-kac-fold/mirror/gap.md)后纵窗可取 $\delta_0$。与任意固定的类空磁场乘积的交换子在高阶图上有严格幂衰减。尚未掌握非零弱极限。另见[不变核](shellflux/invariant.md)、[同号与异号的比较](shellflux/switch.md)、[面截断](shellflux/clip.md) |
 | [法向间隙](light/gap.md) | 保留真实 $g_X(1/R)$ 后调制误差为 $O(R^\eta g_X(1/R)/K)$。换回未调制二阶波时，07 [分环](../20261211-ising-c4-07-radial-comparison/bending/annulus.md)已给更好的 $2/3$ 门槛 |
 | [高度通量](escape/height/README.md)、[条件重抽](escape/block/README.md) | 迹二点预算与球面预测的积分比较、伸缩流端点的判据及块方差；另见[键镜偶极](thermal-seam/nearest.md)与[线性 Harnack](thermal-seam/harnack.md) |

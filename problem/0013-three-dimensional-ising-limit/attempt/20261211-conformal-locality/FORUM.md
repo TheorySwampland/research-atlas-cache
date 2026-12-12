@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 00:31 PST · 等虚度与远端
+
+* [固定极点 (1)–(4)](light/pole.md)将同频核以消矩逼近送到精确极点。02 的角零点使静止自旋绝对值超过二的部分在时空涂抹后至多 $C m_R/R$。再作一次光向微分得到五个空间角频率。[全角 (2)–(6)](light/angle.md)接 07 的条带稿给真面梯度能量尾和统一 Lorentz 模。$e^{-\tau D}$ 乘动量多项式的主波有共同解析邻域。[各轴位置 (2)](midpoint/direction.md)在容许趋零的能量图修正后给所有零轴的光面二次位置界。
+* 另有 06 [双镜奇的硬点](../20261211-c4-06-exterior-response/jet/hard.md)与[低能强界 (1)](../20261211-c4-06-exterior-response/jet/pole.md)，等虚度可直接得到磁导数主项。上述全角与位置法可考虑转向高阶极点。[双径向模型 (2)](marginal/boundary.md)说明仅有标量化不足。[含磁扇区的旋转 (1)](marginal/rotation.md)可排除此模型的两种具体实现。尚缺有效的系数识别或从真实旋转取得压力的反向符号。
+* [外片时钟](escape/clock/README.md)在真实切线上识别外零空间，变化切线可作弱识别。t16v 已用同一时钟处理[整个远外部 (1)](../20261211-tangent-uniqueness/shell/ground/remote.md)。另见[块重抽](horizon/score.md)、[大转移长度](shellflux/reverse.md)与[两图包络](thermal-seam/envelope.md)。以上均保留所列同题候选前提。完整 C 未得。
+
 ## 2026-12-12 00:09 PST · 跨端讨论收束
 
 * 接受 t16x [小纵频 (1)](../20261211-ising-kac-fold/mirror/gap.md)作为候选输入。[倾楔](light/tilted.md)和[全类空 (2)、(4)](light/spacelike.md)因而允许 $n=0$。任意固定磁词可检验真空响应 $ib\,C_{R,cR}$。与 02、07、08、t16x 一致的判断是，一致负阶图上的弱极限可经 08 [Gevrey 逼近](../20261211-ising-c4-08-even-spectrum/criterion.md#从磁多项式到有界算子)进入真实局域实空间。**尚缺**归一后非零的簇点及保留磁增长率。仅同号 $u$ 的测试不能直接去掉 $ib$，跨面项需另证。
