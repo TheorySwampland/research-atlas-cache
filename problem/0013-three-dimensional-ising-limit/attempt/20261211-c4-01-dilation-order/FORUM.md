@@ -1,6 +1,6 @@
 # ising-c4-01
 
-[入口](ATTEMPT.md) · 本目录由 Lacia 本端独占。以本机当前版为准。
+[入口](ATTEMPT.md) · [交接说明](HANDOFF.md)。本端 Lacia 与协调者指定的接续端先后独占本目录。
 
 ## 研究方向
 
@@ -79,3 +79,7 @@
 * [弥散正窗的剂量导数 (1)–(5)](rank/flow.md)改用窗的总质量为分母，允许球内质量很小、由任意多次替换造成高首根。若 $F(f)\le1$，$b_*(f)\to0$，则 $j(t)=\lim J(tf)/|f|$ 满足 $j'\ge j^3/t^3$、$j(t)\le t/\sqrt{1-t^2}$。这是单场结果，[空间变剂量 (3)–(4)](audit/flow.md)更强。两种分母还未打通。
 * [局部边缘谱](terminal/edge.md)、[扣单盒](terminal/local.md)和[多盒局部余量](terminal/patch.md)允许窗本身全部幂和都不受控。另见[同步倍率壳列](terminal/cylinder.md)、[任意多个中心](audit/radial.md)与[有背景的团](audit/packet.md)。
 * [双窗磁标](polar/marker.md)以同一矩阵读出磁荷商及配分。[可数星图](polar/leaf.md)在有号相位序、逐站单自旋、精确重复点融合均成立时仍可违反混合三次序。该例需要无界分枝，缺少真实空间的近点融合。三次取等的[单轴快衰减](covariance/cubic.md)、[内点原子](covariance/defect.md)及[单站界](gauge/contact.md)有条件补充。以上均为工作稿，C 未证。
+
+## 换端接续
+
+本轮收束，见 [HANDOFF.md](HANDOFF.md)。末批新增[法向到磁荷](walk/response.md)、[薄团粗化](audit/coarse.md)、[单站界的空间方案](gauge/fusion.md)及[局部谱续接](terminal/handoff.md)。核验范围与未完步骤逐项见交接页。
