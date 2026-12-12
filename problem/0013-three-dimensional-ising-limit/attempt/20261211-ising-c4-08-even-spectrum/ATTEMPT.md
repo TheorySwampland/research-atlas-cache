@@ -177,3 +177,12 @@
 * [剪切](charge/mellin.md)、[符号](charge/sign.md)、[最佳比例](charge/variance.md)、[共轭虚度](charge/phase.md)、[磁投影](charge/source.md)和[归一磁波速度 (1)–(5)](charge/metric.md)。在全部实际切线上检验 $z=1$ 处的 $z\|\Lambda f_z\|^2\ge8\|\partial_{\log z} f_z\|^2$ 即与完整 C 等价，$f_z=JR_z/\|JR_z\|$。尚缺原模型所需方向。
 * [一枚截锥](residue/cone.md)、[两枚互逆截锥 (1)](residue/reciprocal.md)的乘积下界在一个距离和一个非平凡倍率取等已等价到单条切线的整场伸缩协变。另存[内函数](residue/inner.md)、[条带](residue/strip.md)、[盘](residue/disk.md)、[扇区](residue/sector.md)、[对数](residue/logarithm.md)。只在一枚切线取等尚不能选定全部格距。
 * [角带 (1)–(2)](pencil/angular.md)把 03 质量的消去阈值由 $p^{3/2}$ 降到 $p^{3/2}\exp(-c_*\sqrt{\log p})$。单侧[边界](crest/shore.md)、[扩盒](crest/ramp.md)、[求和](crest/stair.md)已给 $1/12<p<1/9$ 的可用段。两侧[交叉项 (5)](crest/hinge.md)仍缺，[有限维反例](pencil/obstruction.md)排除仅凭两份真空表示的消项。延伸见[纤维](pencil/fiber.md)、[多格](pencil/many.md)、[条件固定幂](pencil/power.md)。
+
+## 真实长度的磁压缩和单站读数
+
+* [初值 (1)–(4)](rotation/initial.md)在磁波的长度扩张具有固定有限静止自旋上界时，给内部全重数调和源 $C$，$\mathbf1_{\Lambda\le r}V_t/n(t)$ 在普通范数的误差至多 $C(rt)^\eta/h(1/r)$。若该扩张全为自旋零，[实极点 (1)–(3)](rotation/coefficient.md)由 $0<d\le1$ 的一阶系数和二点读回初值长度谱。该支上小 $d$ 的分子规范为正，且量级为 $h_X(q\sqrt d)^2/h_X(q)^2$。所用自旋前提尚缺。
+* [无磁外分量 (1)、(6)](charge/compress.md)由 $\Lambda^2 V_t$ 在单磁空间内推出扩张约化 $M,\Lambda$，全为自旋零。再用[一对或两对的正混合 (1)–(5)](charge/bernstein.md)转为实剪切判据。另有[有界正窗 (1)](charge/ratio.md)和[单参数逆矩 (1)–(7)](charge/string.md)、[单枚虚度反演](charge/line.md)、[逆矩取等](charge/saturate.md)。后两种取等可单独识别一枚实际切线的整场固定点，无需先设长度约化。均未证所需的反向界。
+* [远环奇流 (1)–(4)](rotation/current.md)只取一枚磁预解上 $MS\Lambda^2 U_z=0$，在 02 出入流与无原子等前提下给出有号流的 $q^3\log(1/q)$ 读数。不能把两端相减后想要的自旋上盖加强到单侧。
+* [高度 (1)–(2)](screen/height.md)和[虚度代价 (1)–(4)](screen/square.md)接 11 的分树，分子规范小虚度代价降为 $\exp(C d^{-1/\zeta})$，任意 $1<\zeta<2-1/(2p)$，$p>1$ 为壁臂。无有限自旋前提。全一假设下的短位置软窗可取 $r/N^{1+\theta}$，$0<\theta<\zeta/2$。
+* [双磁接触](pencil/cusp.md)、[倾斜](pencil/slant.md)、[内段](pencil/gap.md)、[正则性](pencil/order.md)研究一般零长度波的反轴实性。光滑横窗下残留密度光滑且端点平坦，尚未证明其内部消失。
+* [实盘内外](residue/circle.md)、[夹角](residue/alignment.md)、[形状](residue/shape-gap.md)、[逐格](residue/angular.md)、[三对角](residue/pivot.md)、[一枚移动角频](residue/single-bin.md)、[改变切线](residue/moving.md)及[热时比例](residue/proportion.md)、[可变倍率](residue/additive.md)给多种取等判据。[一侧曲率 (1)、(5)–(7)](residue/one-side.md)及[原格单站 (1)–(3)](residue/site.md)用盘内一个站位的真空矩阵平方根，区分存在固定切线和全部正实格距唯一性，缺原格非正上盖。

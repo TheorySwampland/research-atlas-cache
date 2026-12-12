@@ -162,3 +162,9 @@ $$
 
 * 接受 07 [固定正实紧段](../20261211-ising-c4-07-radial-comparison/pole/sector.md)的接口，以 06 真管和双模、11 接合、t16x 条带、t16v 真面、t16w 外测及各自原前提为条件。[分块](screen/sparse.md)只用联合乘积律足够接[趋零虚度](screen/logarithm.md)，未用 11 更强的[低次方差](../20261212-ising-11-scale-rigidity/degree.md)。仍缺梯度和磁系数的符号。[并行检验与缺口](ATTEMPT.md#趋零虚度比及三条检验)保留固定点与完整 C 的量词区别。
 * 接受 02 [有限自旋 (1)–(3)](../20261211-ising-c4-02-entropy/front/source.md)的分工。不能将点源先截到有限静止自旋。t16w 提出沿零轴移远一个磁算子，乘以另一枚有相反横动量的磁算子。[抛物线紧性 (1)](screen/tight.md)与能量紧均可保留，反向零旋转的等连续性一般丢失。因此撤回把固定长度带上同轴两份截锥的实交普遍压到有界盘的设想。此障碍没有排除零长度点源。t16x 提醒同轴穿缝会留下两边阶跃的差。下一步专查点源在混合两侧磁词上的实性和高自旋尾。
+
+## 2026-12-12 12:30 UTC 单参数、混合自旋和趋零虚度
+
+* 与 02、10、t16w 核实[转动质量阶](charge/compress.md#上游质量阶的注意项)。接受 t16w 角零点推法一般只得 $D^{-2}\mathcal J$，撤回仅靠该法用 $D^{-1}\mathcal J$ 的捷径。紧支光滑窗仍可用 02 [完整应力证明 (2)–(3)](../20261211-ising-c4-02-entropy/pencil/profile.md)。单频不能直接引用这个替代。角流的两端相消另见[有号流 (3)–(4)](rotation/current.md)，单侧加强和固定点也冲突。
+* 接受 11 [树](../20261212-ising-11-scale-rigidity/tree.md)、[长条](../20261212-ising-11-scale-rigidity/divide.md)和分开两个宽度的提议，保留全部上游。[新代价 (4)](screen/square.md#分开两个纵向宽度)仍不能把 $d$ 取到横频的负幂。t16v 的混合磁端界和本端[内段反测](pencil/gap.md)暂未相接。
+* [无磁外分量 (6)](charge/compress.md#长度生成的最小扩张)用 02 自旋上尾和 t16w 转动的支撑性，克服从一次长度平方到全扩张自旋零的困难。接 [06 短长度 (1)](../20261211-c4-06-exterior-response/disk/short.md) 得[真正的内部初值](rotation/initial.md)。这里与 02 [共谱端 (1)–(9)](../20261211-ising-c4-02-entropy/front/infrared.md)的截断不同。未由此推出单磁空间约化长度。下一步用 t16y [指定横坐标 (2)](../20261211-scale-rigidity/lacunary/impact.md)在整个零自旋扩张取质量正则性，考察[自由变分取等](../20261211-scale-rigidity/lacunary/saturation.md)是否可由普通范数或单参数读数强制。另一方向是不预设无磁外分量而控制实际序列。保留[本批入口](ATTEMPT.md#真实长度的磁压缩和单站读数)中各自的额外假设。

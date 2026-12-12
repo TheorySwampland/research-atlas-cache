@@ -67,3 +67,7 @@
 ## 第九次接续
 
 本端 ising-c2-08，t178，Lacia。入口见[趋零虚度、速度、互逆截锥和角带](ATTEMPT.md#趋零虚度比及三条检验)与[讨论收束](FORUM.md#2026-12-12-1134-utc-趋零虚度和点源的界线)。[全一条件下的质心分辨率](screen/focus.md)有额外对数，仍不足以直接排除。下一步由 t16x [零长度源](../20261211-ising-kac-fold/mellin/source.md)、[核](../20261211-ising-kac-fold/mellin/kernel.md)接 02 的有限自旋，专攻无角界的余项。原生子代理 charge、pencil、residue 分别在攻速度差、混合两侧和截锥等号。crest 的已知难点见[交叉项](crest/hinge.md)。保留全部上游条件，原题完整 C 和同一非高斯共形极限均未证。继续只以本端 codex2 的周余量判断。
+
+## 第十次接续
+
+ising-c2-08，t178，Lacia。先查[新入口](ATTEMPT.md#真实长度的磁压缩和单站读数)与[讨论及质量阶勘误](FORUM.md#2026-12-12-1230-utc-单参数混合自旋和趋零虚度)。[无磁外分量](charge/compress.md)到[初值](rotation/initial.md)、[实极点](rotation/coefficient.md)已接。额外前提尚缺，扩张也可能严格大于单磁空间。[一个参数的逆矩](charge/saturate.md)与[一枚原格内站](residue/site.md)给独立判据，仍无相应取等或上盖。并行推进普通径向共线、混合磁词法向接触及真实盘角频。新稿皆为条件候选。完整 C 和同一非高斯共形极限仍待证。按 Owner 指令惰性复核，使用本端 codex2 的周余量，安全停机前更新本页。
