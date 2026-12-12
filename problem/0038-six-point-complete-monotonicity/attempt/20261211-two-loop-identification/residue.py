@@ -16,7 +16,8 @@ from fractions import Fraction as Q
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-INPUT = HERE.parents[4] / "Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work"
+ROOT = HERE.parents[4] if len(HERE.parents) > 4 else HERE
+INPUT = ROOT / "Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work"
 STEIN = "hexagon_coproducts_5loops.m"
 COSMIC = "SixGluonAmpsAndCops.m"
 EIGHT = "MHV8quintuples.txt"
@@ -32,7 +33,11 @@ def read(name, folder):
     if raw.exists():
         data = raw.read_bytes()
     elif name == STEIN:
-        data = (INPUT / "three-loop" / name).read_bytes()
+        candidates = (HERE / "work" / name, HERE / name, INPUT / "three-loop" / name)
+        path = next((p for p in candidates if p.is_file()), None)
+        if path is None:
+            raise FileNotFoundError(f"Place the original {name} in {HERE / 'work'}")
+        data = path.read_bytes()
     else:
         with zipfile.ZipFile(raw.with_suffix(".zip")) as archive:
             data = archive.read(name)

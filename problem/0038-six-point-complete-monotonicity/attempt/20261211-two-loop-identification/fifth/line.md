@@ -1,6 +1,6 @@
 # 五圈纯系数与第一法向族
 
-此篇和 [四圈结果](../four-loop.md) 一样使用非 cosmic 的 [1609.00669v2，式 (2)–(3)、(6)](https://arxiv.org/pdf/1609.00669v2#page=2) 及 [作者数据](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html)。五圈取 $F_5=-\mathcal E^{(5)}$，相当于 `-euvw[5]/32`。数据与本机矩阵的对应由 [physical.py](../physical.py) 检查。令
+此篇和 [四圈结果](../four-loop.md) 一样使用非 cosmic 的 [1609.00669v2，式 (2)–(3)、(7)](https://arxiv.org/pdf/1609.00669v2#page=2) 和 [式 (12)–(15)](https://arxiv.org/pdf/1609.00669v2#page=3) 及 [作者数据](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html)。五圈取 $F_5=-\mathcal E^{(5)}$，相当于 `-euvw[5]/32`。数据与本机矩阵的对应由 [physical.py](../physical.py) 检查。令
 $$
 H(x,y,z)=F_5(1-x,1-y,1-z),\qquad
 c_n=[x^n]H(x,0,0),\qquad d_n=[x^ny]H(x,y,0).

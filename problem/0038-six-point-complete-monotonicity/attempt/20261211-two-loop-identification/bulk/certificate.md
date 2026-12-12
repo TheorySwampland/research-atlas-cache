@@ -188,7 +188,7 @@ $$
 
 ## 7　复算
 
-在本目录使用带本机作者文件的 Research 工作树。输入路径与 SHA-256 由 [residue.py](../residue.py) 检查。`basis.py` 与 `logrows.py` 可从零生成文本表，已有时则按字节核对。无需运行作者的 Mathematica 代码。以下是本机指令，主检验为单进程。
+在本目录使用带本机作者文件的 Research 工作树，也可按 [公开输入说明](../input.md) 将原始文件放入父目录的 `work/`。输入路径与 SHA-256 由 [residue.py](../residue.py) 检查。`basis.py` 与 `logrows.py` 可从零生成文本表，已有时则按字节核对。无需运行作者的 Mathematica 代码。以下是本机指令，主检验为单进程。
 
 ```sh
 uv run --no-project python -B cut.py

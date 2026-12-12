@@ -19,7 +19,7 @@ $$
 
 输入是以下已发表的有限圈函数解。使用这些解及其所指定的实解析欧氏支作为物理输入，不重作振幅自举，不假设更高圈延续同一字母表。下列行等式和应用于 (B) 的论证为本端核验。
 
-* [Caron-Huot–Dixon–McLeod–von Hippel，1609.00669v2](https://arxiv.org/pdf/1609.00669v2#page=2)，式 (2)–(3)、(6)，[作者数据](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html) 的 `hexagon_coproducts_5loops.m`。本机原单元 `work/three-loop/hexagon_coproducts_5loops.m` 的 SHA-256 与本次线上文件相同。只取 `euvw`，即 MHV。其大写 `E` 是另一螺旋度。
+* [Caron-Huot–Dixon–McLeod–von Hippel，1609.00669v2](https://arxiv.org/pdf/1609.00669v2#page=2)，式 (2)–(3)、(7) 及 [式 (12)–(15)](https://arxiv.org/pdf/1609.00669v2#page=3)，[作者数据](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html) 的 `hexagon_coproducts_5loops.m`。本机原单元 `work/three-loop/hexagon_coproducts_5loops.m` 的 SHA-256 与本次线上文件相同。只取 `euvw`，即 MHV。其大写 `E` 是另一螺旋度。作者文件头部将微分式标为 (6)，而论文 v2 的 (6) 是 Steinmann 限制，分权微分式见 (7)。
 * [Caron-Huot 等，1903.10890v2](https://arxiv.org/pdf/1903.10890v2#page=9)，§2、式 (2.29)、[第 25 页](https://arxiv.org/pdf/1903.10890v2#page=25)，[作者 Cosmic 数据](https://s3df.slac.stanford.edu/people/lance/Cosmic/index.html) 的 `SixGluonAmpsAndCops.m`。前五圈给出整行，六、七圈分别取一、三重末项后降至权 11。
 * [Dixon–Liu，2308.08199v1，式 (2.2)–(2.10)](https://arxiv.org/pdf/2308.08199v1#page=7)，[式 (2.26)–(2.30)](https://arxiv.org/pdf/2308.08199v1#page=10) 和 [第 18 页](https://arxiv.org/pdf/2308.08199v1#page=18)，上述 Cosmic 数据的 `MHV8quintuples.txt`。八圈用 384 个独立的五重末项及该文件随附的逐层关系。它们取值于上一条的权 11 基。用的是作者的函数级系数。
 * 两种 cosmic 约定均需把已知有限因子 $\rho$ 乘回，恢复 Atlas 的 BDS-like 振幅。前一种 $\rho=1+O(g^6)$，后一种 $\rho=1+O(g^4)$，$a=2g^2$。乘回对 $F_L$ 的改变量是常数乘不高于 $L-2$ 圈函数的和，对数次数至多 $2L-4$。这恰落在 (B) 的余量内。故下面仅对高次部分使用 cosmic 表，结论 (B) 对恢复归一化后的 $F_L$ 成立。任何低阶符号检验仍须实际恢复该因子。

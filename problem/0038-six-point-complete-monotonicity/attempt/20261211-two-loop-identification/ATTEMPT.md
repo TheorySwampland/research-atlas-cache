@@ -30,6 +30,8 @@
 
 ## 依据
 
+[四、五圈公开输入与复算边界](input.md) 给出从公开作者表还原精确字段的入口。已采纳协调端 `research-discussion/zoo/lean/review/high-loop.md` 的引文修正，区别 1609.00669v2 的 (6) 与 (7)。
+
 [来源与题面逐项核对](source.md) 包含文献版本、式号、本地文件校验和与证据等级。二圈初稿已由同端子代理独立检算，采用其简化的三重导数截角积分。后两篇也经过同端子代理检算并核对引文。协调端另有独立纸面复核，见 `research-discussion/zoo/lean/review/six-point-update.md`。已采纳其中关于两处可去商的建议。三篇尚未经人类或形式核验。
 
 * [原题](../../problem.md) 固定正判别式、有限常数与耦合。Comparator 在 `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`，`TwoLoop` 的最近题面复核指纹为 `7759824bfe8d603a`。

@@ -17,14 +17,14 @@ $$
 
 ## 1　所用证据与衔接
 
-物理输入见 [留数核对第 1 节](residue.md) 中的 [1609.00669v2，式 (2)–(3)、(6)](https://arxiv.org/pdf/1609.00669v2#page=2) 及 [作者的 Steinmann 数据](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html)，并在 [初值推导第 5 节](bulk/seed.md) 使用 [1903.10890v2，式 (4.10)–(4.12)](https://arxiv.org/pdf/1903.10890v2#page=28) 的固定阶余项原点展开。使用函数级的解及其实解析欧氏支。具体说，令
+物理输入见 [留数核对第 1 节](residue.md) 中的 [1609.00669v2，式 (2)–(3)、(7)](https://arxiv.org/pdf/1609.00669v2#page=2) 和 [式 (12)–(15)](https://arxiv.org/pdf/1609.00669v2#page=3) 及 [作者的 Steinmann 数据](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html)，并在 [初值推导第 5 节](bulk/seed.md) 使用 [1903.10890v2，式 (4.10)–(4.12)](https://arxiv.org/pdf/1903.10890v2#page=28) 的固定阶余项原点展开。使用函数级的解及其实解析欧氏支。具体说，令
 $$
 H(x_1,x_2,x_3)=\mathcal E^{(4)}(1-x_1,1-x_2,1-x_3)
 =\sum_{i,j,k\ge0} c_{ijk}x_1^i x_2^j x_3^k .
 $$
 由 [引理 A](transfer.md) 这是单位多圆盘内的对称全纯函数，任意固定阶可以逐项求导。
 
-本机输入路径相对于 `Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/`，固定仓版本 `f0025b4e1f427ea012444cb6f6b25a3431650585`。原稿及其证书均待外部独立审阅。
+[公开输入说明](input.md) 给出独立还原物理矩阵的办法。本机输入路径相对于 `Topic/planar-n4-amplitude/research/six-point-complete-monotonicity/work/`，固定仓版本 `f0025b4e1f427ea012444cb6f6b25a3431650585`。原稿及其证书均待外部独立审阅。
 
 1. `four-loop-line.md` 给出 $c_{n00}$ 在正阶仅于 $2\le n\le8$ 为负，其余严格正。原稿分 $n\ge256$ 的调和界与较小次数的区间证明。用 `four-loop-line/certificate.json` 和 `four-loop-line/hpl.json` 取低阶与常数。
 2. `four-loop-face/face-uniform.md` 给出 $c_{ij0}>0$ 对所有 $i,j\ge1$。第一、二法向族分别见 `first-normal.md` 和 `normal-family.md`。对两指标均至少 90 的区域用 `principal-uniform-new.md` 和 `principal-residual.md`，对较小指标从 3 到 89 的无穷带用 `refined-tail.md` 和 `principal-band.json`，余下 41391 个无序对用 `certificate-engine.md` 所述 Arb 证书。低阶使用 `first-normal-coefficient.json` 和 `normal-family.json`。

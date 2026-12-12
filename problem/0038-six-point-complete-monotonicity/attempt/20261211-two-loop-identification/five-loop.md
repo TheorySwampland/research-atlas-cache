@@ -1,6 +1,6 @@
 # 五圈完全单调性与显式下界
 
-**定理 14**　以 [Caron-Huot 等，1609.00669v2，式 (2)–(3)、(6)](https://arxiv.org/pdf/1609.00669v2#page=2) 指定的欧氏函数解及其 [作者表](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html) 为物理输入。记 $F_5=-\mathcal E^{(5)}$，$Q=(0,1)^3$，$S=\{u,v,w>0:u+v+w<1\}$。则
+**定理 14**　以 [Caron-Huot 等，1609.00669v2，式 (2)–(3)、(7)](https://arxiv.org/pdf/1609.00669v2#page=2) 和 [式 (12)–(15)](https://arxiv.org/pdf/1609.00669v2#page=3) 指定的欧氏函数解及其 [作者表](https://s3df.slac.stanford.edu/people/lance/Steinmann/index.html) 为物理输入。记 $F_5=-\mathcal E^{(5)}$，$Q=(0,1)^3$，$S=\{u,v,w>0:u+v+w<1\}$。则
 
 $$
 \boxed{(-1)^{5+i+j+k}\partial_u^i\partial_v^j\partial_w^k\mathcal E^{(5)}>0
@@ -44,4 +44,4 @@ $$
 
 ## 3　证据状态
 
-[原始稀疏表的比较](physical.py) 与 [五圈线的证书](fifth/line.md) 先行。两段端点极限论证与分权范数验证器分别经过同端子代理只读检查。已采纳面角点的先径向后横向论证、整列相等模长轴的无对数说明及单侧误差说明。当前的 [面记录](fifth/face.txt) 与 [体记录](fifth/bulk.txt) 来自最终树的独立重放，复算办法见 [证书第 7 节](fifth/certificate.md)。独立重放指先保存分割再禁用搜索复查每片，和建树用同一套算术内核。仍需端外审查，尚未经形式验证。
+从 [公开输入的独立还原](input.md) 可复算全部五圈数据。[原始稀疏表的比较](physical.py) 与 [五圈线的证书](fifth/line.md) 先行。两段端点极限论证与分权范数验证器分别经过同端子代理只读检查。已采纳面角点的先径向后横向论证、整列相等模长轴的无对数说明及单侧误差说明。当前的 [面记录](fifth/face.txt) 与 [体记录](fifth/bulk.txt) 来自最终树的独立重放，复算办法见 [证书第 7 节](fifth/certificate.md)。独立重放指先保存分割再禁用搜索复查每片，和建树用同一套算术内核。仍需端外审查，尚未经形式验证。

@@ -3,12 +3,13 @@
 from collections import defaultdict
 from fractions import Fraction as Q
 from functools import lru_cache
+import argparse
 import ast
 import hashlib
 import json
 import re
 
-from residue import INPUT, STEIN, Tables, read, parse, amplitude
+from residue import HERE, INPUT, STEIN, Tables, read, parse, amplitude
 
 INPUT_DIGEST = {
     4: 'd054eb66b78ecda28f3e07198a7c560bcd8cfdc38b15761507684a45482553ff',
@@ -67,10 +68,103 @@ def polynomial(s):
     return convert(ast.parse(s, mode='eval').body)
 
 
+def relative(loop):
+    return {4: 'four-loop-scan', 5: 'five-loop-scan'}[loop]+'/system-exact.json'
+
+
 def local(loop):
-    data = (INPUT/{4: 'four-loop-scan', 5: 'five-loop-scan'}[loop]/'system-exact.json').read_bytes()
-    assert hashlib.sha256(data).hexdigest() == INPUT_DIGEST[loop]
+    portable = HERE/'work'/relative(loop)
+    if portable.is_file():
+        data = portable.read_bytes()
+        assert hashlib.sha256(data).hexdigest() == PORTABLE_DIGEST[loop]
+    else:
+        data = (INPUT/relative(loop)).read_bytes()
+        assert hashlib.sha256(data).hexdigest() == INPUT_DIGEST[loop]
     return json.loads(data)
+
+
+# Exact data only. A certificate must not depend on the unused numeric strings
+# in the original local Wolfram serialization.
+PORTABLE_DIGEST = {
+    4: '29665b63776adb07cd20d7250151227ca91d9698e21e42f1a0c3a6d92274ceb6',
+    5: 'a13c8015ec7ab65995295f49ade3006fb06828974b2d4dffecbad26740c1f0e3',
+}
+
+
+def exact_row(p):
+    labels = ('z2', 'z3', 'z5', 'z7', 'z53', 'z73')
+    z = {name: 'Z['+', '.join(name[1:])+']' for name in labels}
+    seq = sorted(p, key=lambda t: tuple(t.count(x) for x in reversed(labels)))
+    terms = []
+    for key in seq:
+        value = p[key]
+        terms.append(str(value)+''.join('*'+z[t] for t in key))
+    out = ' + '.join(terms).replace(' + -', ' - ') or '0'
+    assert polynomial(out) == p
+    return out
+
+
+def extract(loop):
+    """Recover all exact fields used by the proofs from the public .m file."""
+    m = Tables(read(STEIN, HERE/'work'))
+    labels = [p+x for p in ('', '1-', 'y') for x in 'uvw']
+    edges = {name: [] for name in labels}
+    dim, off, b = [1], [0], []
+    for k in range(1, 2*loop+1):
+        off.append(off[-1]+dim[-1])
+        current = 0
+        for label in labels:
+            slot = 'MG'+label.replace('1-', 'om')
+            row = defaultdict(Q)
+            for n, d, i, j in parse(m[f'{slot}[{k}]'], k-1):
+                if not n:
+                    continue
+                assert i >= 1 and 1 <= j <= dim[k-1]
+                current = max(current, i)
+                row[j, i] += Q(n, d)
+            for (j, i), q in sorted(nonzero(row).items()):
+                edges[label].append([off[k]+i-1, off[k-1]+j-1, str(q)])
+        assert current
+        dim.append(current)
+    for k, n in enumerate(dim):
+        p = [{} for _ in range(n)]
+        for word, q in polynomial(m[f'G111[{k}]']).items():
+            assert word[0].startswith('g') and all(v.startswith('z') for v in word[1:])
+            i = int(word[0][1:])
+            assert 1 <= i <= n
+            p[i-1][word[1:]] = q
+        b.extend({'weight': k, 'index': i+1, 'exact': exact_row(v)} for i, v in enumerate(p))
+    amp = {}
+    for k in range(1, loop+1):
+        a = m.row(f'euvw[{k}]', 2*k)
+        amp[str(k)] = [[off[2*k]+i-1, str(q/2**k)] for i, q in sorted(a.items())]
+    return dict(dimension=dim, offset=off, matrix=edges, boundary=b, amplitude=amp)
+
+
+def restore(loop, write, compare):
+    obj = extract(loop)
+    legacy = INPUT/relative(loop)
+    if compare:
+        data = legacy.read_bytes()
+        assert hashlib.sha256(data).hexdigest() == INPUT_DIGEST[loop]
+        orig = json.loads(data)
+        for key in ('dimension', 'offset', 'matrix', 'amplitude'):
+            assert obj[key] == orig[key], (loop, key)
+        for v, a in zip(obj['boundary'], orig['boundary'], strict=True):
+            assert v['index'] == a['index'] and v['weight'] == a['weight']
+            assert list(polynomial(v['exact']).items()) == list(polynomial(a['exact']).items()), (v, a['exact'])
+    data = json.dumps(obj, separators=(',', ':')).encode('ascii')+b'\n'
+    digest = hashlib.sha256(data).hexdigest()
+    print('public exact fields', loop, digest, flush=True)
+    assert digest == PORTABLE_DIGEST[loop]
+    if write:
+        dst = HERE/'work'/relative(loop)
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        if dst.exists():
+            assert dst.read_bytes() == data
+        else:
+            with dst.open('xb') as f:
+                f.write(data)
 
 
 def match(loop):
@@ -116,6 +210,13 @@ def boundary(system, loop):
 
 
 if __name__ == '__main__':
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--extract', action='store_true', help='write the two exact-only tables under work/')
+    p.add_argument('--compare', action='store_true', help='check extraction against the local archive')
+    args = p.parse_args()
     for n in (4, 5):
+        if args.extract or args.compare:
+            restore(n, args.extract, args.compare)
+            continue
         sys = match(n)
         print('signed value at 111', boundary(sys, n))
