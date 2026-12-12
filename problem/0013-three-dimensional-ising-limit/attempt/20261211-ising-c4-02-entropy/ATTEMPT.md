@@ -449,3 +449,7 @@ $$
 
 * [高能角行 (1)–(4)](critical/shell.md)取物理 $E=Re$、普通角 $m/R\to\kappa$，则共同二次光荷 $P/R$ 强预解趋于 $e\Lambda^2+\kappa^2/e$。$\Lambda$ 是全部内部真长度。反向逼近由固定单轴波推进后取一枚角，读它在 $Y=\kappa/e$ 的迹。
 * [短长度生成 (1)–(2)](critical/wave.md)给任意短初值经 $\cos(tM)$ 生成全带及去系数的版本。[矩阵极限 (1)–(6)](critical/matrix.md)再加相位 $\exp(2ih_R\sqrt{R E})$，$h_R\to h$。$P/R$ 极限是由 $h,\kappa/\sqrt e,\sqrt e\Lambda$ 构成的三角矩阵的最大奇异值平方。恢复内部余弦时要在同一个三动量整乘子里放入三份参数。$\kappa=0$ 时 $h^2$ 可为原子，在该门槛只取强预解。逆权零质量投影的极限恰为对应允许真长度上的 $z_\rho$ 投影，$B=\infty$ 时为零。未得 $B$ 有限或 C。
+
+## 固定宽度的光向频格
+
+`ising-max-02`，2026-12-12 07:35 PST。续 `8a8892d3` 及 t16w [频格](../20261211-conformal-locality/disk/packet.md)（0bd55484）的候选物理输入。[光向平面 (1)–(3)](critical/plane.md)取 $x=R\log(b/R)$ 及 $k$，在未取普通角的整个平面给 $P/R$ 和 $p_{Rl}$ 的强极限。对偶坐标 $(H,Y)$ 上门槛一要求 $H^2+Y^2<1$ 且真长度至多 $\rho=\sqrt{1-Y^2/(1-H^2)}$。[单格调制 (1)–(3)](critical/carrier.md)在逆权给真实向量极限 $2G(H,Y)z_\rho/(B\rho^{2\delta})$，两份翻号频率的和，$B=\infty$ 时为零。各式都未判 $B$ 有限，亦未证 C。
