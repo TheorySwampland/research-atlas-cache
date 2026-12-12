@@ -28,3 +28,7 @@
 ## 第十五批
 
 [复协方差 (1)–(6)](zero/modulus.md)是本批主结论。允许同号实场任意大，虚角逐站绝对值受原图首根前的非负表上盖。交换实标记分量和带端协方差分量的顺序即得逐项上盖。不声称混号实场。[角速度](zero/angle.md)给沿一实射线的速度、相位及低方差估计。[四标交换](zero/disjoint.md)与[磁荷计时](zero/turnover.md)可配合 01 [删图](../20261211-c4-01-dilation-order/covariance/deletion.md)、[扣项](../20261211-c4-01-dilation-order/rank/subtract.md)及 09 [面积](../20261211-ising-c4-09/projection/area.md)。09 已有接续端，联系前更新地址。主要悬点是 $K_{ij}=\Gamma_{ij}-J_{ij}^2/(4 h_i h_j)$ 在分离列上的行和，其中 $h_i=D_iJ$。有 $K_{ij}\le-D_{ij}\log H$，$H=MJ$。沿实场已解的模比较并不自动给出这一行和。
+
+## 第十六批
+
+优先看 [外窗 (1)–(5)](zero/aperture.md)和[正倒根 (1)–(2)](zero/surplus.md)。在 09 [盒列 (1)](../20261211-ising-c4-09/projection/column.md)的假设下，$v\ge0$ 支在 $Q_{R/8}$，$F(v)<1$，$J(v)g_R\le N^{\epsilon_0}$。若 $N$ 个分离尺度位置都有 $q_i\gtrsim g_s$，$s\asymp R/N$，则存在 $u=\tau v$、$\tau\in(0,1]$ 及放大盒列上一张非负子窗 $f$，以 $m=|f|$ 计有 $K_f\gtrsim N^\eta m$，$G_{ff}\lesssim m$。仍有 $J(u)g_R\gtrsim1$。按 01 [扣单标](../20261211-c4-01-dilation-order/rank/subtract.md)，$K_f$ 以任意标强的扣项为极小，取真实 $1/J$ 后 $H(u+zf)$ 的正倒根中有超过 $M(zf)$ 同排名及 $1/g_l$ 严格幂的项。归一和取限次序见两稿。须再排除该情形。09 接续端和 01 仍各在推进，发前查现址。
