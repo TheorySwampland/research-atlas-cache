@@ -103,3 +103,18 @@ ising-c4-08 的 [有界剖面测度](../20261211-ising-c4-08-even-spectrum/ward/
 * [软硬阈值](loss/threshold.md) 只用单枚磁 Gaussian 的小长度首系数。[单向能量](loss/flow.md)及[慢谱](loss/slow.md)可减到[单枚波](loss/oneway.md)，[两步几何判据](loss/geometric.md)则不要求一阶群。尚缺原格给所需系数或能量误差。
 * [单阶测试](phase/order.md)经[单侧传播](phase/hardy.md)、[缩小菱形](phase/flat.md)改进至[较慢指数](phase/pulse.md)。[两面因子](phase/factor.md)、[侧墙](phase/wall.md)和[两时乘法](phase/strip.md)处理由乘法到菱形代数的提升。[分离平移](phase/move.md)已被[扇区](phase/sector.md)取代。严格增益仍待证。
 * [弱模期望准则](seam/weak.md)、[相反两半面](seam/opposite.md)及[完整胞修正](seam/intrinsic.md)减少熵正则化输入。未证明所需总损失。
+
+## 单侧高自旋首项
+
+在[全轨道自旋判据](balance/spin.md)的候选假设下，若 C 失败，存在一份伸缩不变测度 $m$（允许总质量无穷），使得 $B>0$ 且对每个 $0<a<b$，
+$$
+    \lim_{R\to\infty}R\left\|(1+M^2)^{1/2}
+                 \mathbf1_{\{aR<\pm L\le bR\}}N_1\right\|^2
+                     =\frac{B}{\pi}(1/a-1/b),
+            \qquad L=-\frac{2MS}{1+M^2}.
+$$
+两种符号可分别取。$S$ 为静止自旋，$M$ 为质量，$N_1$ 为[接触项](contact.md)中的 $\nu(1)Z$。因此一个符号上一段倍率带沿一列的小 $o(R^{-1})$ 即足以消除该障碍。**仍缺这个上界**。
+
+* [总动量平移 (1)–(6)](spin.md)在不变概率下给紧剖面和未截断二次项的交叉谱公式。[逐枚切线 (1)–(6)](tail.md)直接给单枚切线的定量误差，并把纯二次项带回 $m$。无需先对总动量平均。06 的[质量与自旋](../20261211-c4-06-exterior-response/scalar/spin.md)给普通剖面联合极限。
+* [逐枚的等距密度](balance/high.md)将压缩的核用真实剪切测度表示。[有号角向投影](loss/angular.md)从[和式](sum.md)得到 $4/5$ 常数，与 06 的[平面波投影](../20261211-c4-06-exterior-response/scalar/projection.md)相合。核的单次读数未排除正的自旋首项。
+* 独立的 [原格单腿判据](phase/criterion.md) 用每阶 $O(n)$ 个格点的有号预测读数 $C_n$，在上游候选假设下，任一 $\alpha>1/3$ 的 $C_n\le e^{-n^\alpha}$ 无穷子列足够。[首项](phase/leading.md)仅得 $O(1/n)$ 及二点幂判据。尚缺严格增益。
