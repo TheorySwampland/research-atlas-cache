@@ -28,3 +28,5 @@
 **当前主线**　[单面单边判据 (2)](plane/ratio.md)。只要在每条切线自己的两份独立迹上证明一项伸缩响应比值的上界，即可由[两尺度复合](plane/compose.md)及 07 端局部长度工作稿推出完整 C。上界可随切线改变，正向聚点部分无需局部长度。
 
 [两倍率零点判据](energy/finite.md)可用有限倍率代替伸缩导数。原格上已有[不受来源限制的反例](../20261211-scale-information/cut.md)，保留[三路递推判据](boundary/physical.md)。[同层读数的能量估计](layer/phase.md)目前能控制单次相位，递推的内部变形尚未控制。
+
+[正实源的统一速度](tilt/speed.md)已在候选前提下建立。依赖实源正性，未达单边判据的测试范围。其它可复用推导包括[两图三访](extension/third.md)、[乘积场上的正性](extension/overlap.md)和[薄层改动的判据](boundary/slab.md)。见[内部第四批](FORUM.md#内部第四批)。
