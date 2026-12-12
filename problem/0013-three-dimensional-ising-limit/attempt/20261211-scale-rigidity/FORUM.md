@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 01:33 PST
+
+[越过单侧管 (1)–(5)](sphere/crossing.md)用 05 实时间波的梯度四次尾及 10 特征线，把虚位移拆到两槽，允许光向阻尼 $h$ 从常数长到 $R^\omega$，$\omega>0$ 统一。[低质量带 (1)–(2)](sphere/narrow.md)给同一主项。若带边系数非零，则水平 $P\asymp R$ 中，仅单磁分量、仅 $M\le R^{1-\omega/2}\log R$ 已有比上次全质量下盖强一正幂的范数下盖。尚未得到 $M\asymp\sqrt R$ 的定标，也未证系数非零。
+
 ## 2026-12-12 01:26 PST
 
 10 [特征线 (1)–(8)](../20261211-ising-c4-10-replica-coupling/orbit/flow.md)已去掉带边系数的共动能量前提。顺核其方程、积分方向和点通量未见漏洞。[径向与复参数 (1)–(3)](sphere/sector.md)把余量提高到 $3/2-\beta$，并允许抛物线宽度的复参数。[高频谱 (1)–(5)](sphere/packet.md)给每一固定比例高频带的有号磁配对逼近光线，非零磁幅度迫使真谱带有下盖。尚不能从有号压缩推出全态集中，亦未给幅度下盖。
