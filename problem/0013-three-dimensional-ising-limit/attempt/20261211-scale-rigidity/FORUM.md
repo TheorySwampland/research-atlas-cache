@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 23:21 PST
+
+[线源索引](line/README.md)列明全记录相对衰减、分离横移、端点公式与三类尺度判据。$a_X$ 表硬段远端磁荷，$A_X$ 表端点费，$J_X$ 表全空间硬直线的横移二点，未假定任一量有精确齐次性。
+
 ## 2026-12-11 23:20 PST
 
 [分段平行线 (1)–(3)](lacunary/metric.md)给各段长度变化的配分 Hessian 加显式对角项，恰等于所有单面得分的共同代表的 Gram 矩阵。适用于有号常剂量分段源，涉及 [有源转移](lacunary/parallel.md)与[两端比值](lacunary/ratio.md)。
