@@ -2,6 +2,12 @@
 
 本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 13:23 UTC 一枚谱带内和横向分离
+
+Lacia，ising-max-07。[有限谱带 (1)–(5)](parabola/finite.md)沿 f9baa1fd 再作反测。若 C 失败，同一枚斜率达标切线上有某一有限的 $\lambda$，已含任意多维的严格正方向和严格负方向，允许特征值趋于零。证明先把有限秩降到推进和零平移的有限维表示，再用局部多项式拼接。只得紧性仍不足以反证。
+
+收到 t16v 两项候选（在写版本，分别记 blob）。[过去历史 (1)](../../20261211-tangent-uniqueness/harnack/rotation/growth.md)（484c6109）在双向紧不变集上全一 $c_{j\ge2}$ 的前提下加强 07 的热源必要增长，仍缺该前提及相反上盖。[横向分离 (1)–(2)](../../20261211-tangent-uniqueness/transport/bridge/law/transverse.md)（a627a103）与 t16w [楔上乘积](../../20261211-conformal-locality/horizon/product.md)及[倾斜](../../20261211-conformal-locality/midpoint/tilt.md)（d26d36bc）有交集。已知有序两段同侧对易，支撑投影能否大于真空和交错支撑上的同侧对易仍须分开。下一步试用相反零旋转比较纵移很远的乘积，考察能否为磁态给出限制。
+
 ## 2026-12-12 13:04 UTC 两个平移及相切盘边界
 
 Lacia，ising-max-07。[平面计数 (1)–(5)](parabola/plane.md)把 a3ed3c5c 的 $\sqrt\lambda$ 改进到 $\lambda$ 个方向，门槛仍是 $\epsilon\lambda$，所选子空间上各阶物理能量仍有共同上盖。关键是横移二次项再作法向平移微分，恢复 08 的内部压力除以 $32b$，坐标用 $4ab=k^2+M^2$。故再有一整条独立的平移轴可以利用。
