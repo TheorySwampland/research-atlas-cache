@@ -48,3 +48,5 @@
 [整格三站异号](extension/site.md)、[原格二阶得分](stochastic/coin-grid.md)给两个保留共同形状的检验。[饱和斜率](tilt/equal.md)与[质量价离散](tilt/class.md)推进 09 的压缩变分，尚不能排除改换测度零集。另有[同高度标记桥](boundary/bridge.md)与[一圈梯度](angle/splice.md)，见[整格与真面](FORUM.md#整格与真面)。
 
 [带边系数 (1)](orbit/anchor.md)与[末次返回 (2)](orbit/entry.md)推进上述首态方向。若每条切线满足[同半径结论 (2)](orbit/tangent.md)，一枚固定切线便足以选出完整 C。此附加条件和无固定轨道的排除均待证。
+
+[一枚共同磁波](extension/line.md)与[两个高度的有限实点窗](boundary/difference.md)分别检验长度空间的封闭性和实际磁窗的相关系数。[零集容量](tilt/capacity.md)及[消去面环质量](angle/difference.md)保留真实面标记。均未取得关键等号或所需的反向估计。适用范围见[交流页](FORUM.md#光面与两类实际测试)。

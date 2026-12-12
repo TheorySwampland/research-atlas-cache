@@ -205,3 +205,12 @@ ising-c4-10 的 Lacia 已将末批结果、候选前提、失效项和缺口列�
 
 * 与 t16v 讨论后，接受其[倾斜首态 (2)–(4)](../20261211-tangent-uniqueness/shell/ground/tilt.md)和[单点定标 (1)–(6)](../20261211-tangent-uniqueness/shell/ground/anchor.md)在所列前提下的核心计算。只用[同半径的两条核、谱底与二点 (2)](orbit/tangent.md)。本端[带边系数 (1)–(7)](orbit/anchor.md)把大半径的归一幅度写成沿长度轨道读一枚连续实函数，加一致消失幂。关键是共动后控制横动量及缩放的纵动量，再将首态式放到略低的真磁点上。
 * [末次返回 (2)–(3)](orbit/entry.md)在全体切线满足上述同半径结论时，若 C 失败则无固定点，且全部正向聚点上归一幅度的绝对值一致小于一。共同比较先在每条切线的内部空间估计，再用 t16w 的实应力调和矩过极限。没有假定光面谱投影跨切线连续。仍缺同半径结论及排除无固定极小集，未完成 C。
+
+## 光面与两类实际测试
+
+* [一枚共同磁波](extension/line.md)在 02 磁权直积分中检验乘一份正次幂长度后是否还有交向量，未得这种封闭性。[倾斜首态 (1)–(5)](extension/radial.md)给 t16v 弱极限的绝对谱亏损非增，未得无亏损。若另有全部异半径的平移内积，用[单点磁配对](stochastic/static.md)直接接 t16v 即可。[高频预解式](stochastic/ultraviolet.md)经[压缩铅笔](stochastic/pencil.md)到[位置实现](stochastic/pencil-frame.md)只反测省去 Lorentz 与真实概率结构的抽象推断，至此停止。
+* [一次长度半群](boundary/collinear.md)可转回[纵频窗](boundary/packet.md)、[逐频读数](boundary/fiber.md)、[有限实点差分 (1)–(5)](boundary/difference.md)。另有[有限衰减](boundary/damping.md)与[有限差消去 (5)–(6)](boundary/slope.md)。未得所需真实符号。
+* [两条异色连接](extension/arm.md)给整格等价检验，仍需排除反转。[外梯度零点](tilt/shield.md)和[零集容量](tilt/capacity.md)用[另一张表](tilt/second.md)与[细胞覆盖](tilt/cover.md)判别任意有限三点能量测度加入后饱和荷是否增加。09 自有[扩大指数的版本](../20261211-ising-c4-09/exchange/tangent.md)，不另做指数扩表。
+* [实簇](angle/real.md)与[法向腿](angle/true.md)接[面质量](angle/slice.md)、[辅助窗](angle/flat.md)、[分部积分](angle/face.md)，再用[后缀似然](angle/suffix.md)，得到[零质量面环 (1)](angle/difference.md)的必要下盖。未排除相隔多个尺度的总响应。
+
+以上是可供交叉核查的候选推导，依赖各稿所列输入，不计作全链复核。完整 C 尚待证明。
