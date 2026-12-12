@@ -76,3 +76,11 @@ $$
 [主稿 (1)–(5)](cluster/rigidity.md)在[回归测度](../20261211-ising-c4-02-entropy/balance/return.md)上允许总量无穷。若 $K=i[A,C]$ 对 $A$ 的相对型界为零，即 $|K[u]|\le\epsilon A[u]+c_\epsilon\|u\|^2$ 对任意 $\epsilon>0$ 成立，则 $\mathcal P=0$、$K=0$、$d=0$。这也排除有界交换子的非固定分支。$K$ 的相对界未证。另有不经两簇的[单侧条件 (1)](pencil/sign.md)。
 
 [双簇极限](cluster/limit.md)和[逆长度](cluster/rate.md)使用抛物线模平移与推进 Gaussian 的对楔代表。[光面迹](charge/flux.md)、[压力的可加性 (1)–(14)](charge/cluster.md)和[角型等价](residue/commutator.md)连接两簇极限与零交换子。若有光面压力在长真长度的图范数衰减，直接见[图分解 (6)](cluster/graph.md)，无需先处理联络。各条沿用所列候选前提，尚无完整 C。
+
+## 单磁压力和线段中点
+
+对**每枚实际切线**，如果单位线段内正中点密度 $\Lambda_{X,a_0}(1,1/2)=-\partial_w^2 P_X(1,1/2)$ 非正，则在所列上游下推出完整 C。这里直接读内段密度。另一个分别充分的符号是单磁热波 $U=J_X e^{-m^2/2}$ 上 $\mathcal J_X(U,U)\le0$，其中 $\mathcal J_X=[H,[H,\Lambda^2]]+8H$、$H=\mathsf M^2$。见[热波稿 (2)、(5)–(10)](cluster/heat.md)，沿用 t16w 的比较长度截断，差方向曲率用 Beta 密度，尺度平均用半轴 Hardy。两项都缺物理符号。
+
+若 C 失败，[二位置检验 (1)](cluster/tube.md)给出一枚实际切线，在**任意**预定内权重区间的二位置概率附近，所有大间距都有高质量图有界、压力严格正的偶波。可把未除间距的二次 Wasserstein 距离限制为 $(\log R)^\gamma$，$\gamma>3/2$。另见[同楔乘积](charge/product.md)、[外部滤波](charge/filter.md)和[全变差极限](pencil/variation.md)。
+
+[单侧角上盖](charge/side.md)及[反对偶版本](pencil/dual.md)、[逐轨道负向角波](residue/frequency.md)是双簇刚性的加强，均允许总量无穷。索引及分支前提见 [ATTEMPT.md](ATTEMPT.md#角压力量的负部)。以上为候选推导，未完成 C。

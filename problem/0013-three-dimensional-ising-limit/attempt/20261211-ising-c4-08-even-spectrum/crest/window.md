@@ -97,7 +97,7 @@ $$
 $$
 先在正长度紧带使用 $\mathsf M^2 Z=0$ 和二重对易子的乘法公式，$aZ,bZ$ 的二阶域由 (1) 给出。对乘子多项式成立后，固定 $R$ 在谱盒内取 $C^2$ 一致逼近即可。具体可先写 $b_+=b[\chi(a)-\chi(0)]$，各因子在质量一阶图有界，$aZ,bZ$ 的质量平方已是普通向量，二重项在小长度取零或由 $O_R(\lambda^2)Z$ 控制。于是局部公式给全空间算子式。也可先乘长度截断，固定 $R$ 用支撑离零消去零端，再用 $\operatorname{Dom}\mathsf M$ 的长度光滑上截断图收敛去掉大端。后者由[质量型的截断估计](../ward/connection.md#对数长度上的闭型)或质量型公式直接给出。
 
-右侧在 $a<1$ 为零；前两项在每个 $I_L$ 由 (4) 至多 $C R^{-1/2}k(r)$。末项在 $1\le a\le2$ 上模平方去掉 $Z$ 后至多 $C\Gamma_a$，用 $\Gamma_b\le Ca,\ |\Gamma(a,b)|^2\le\Gamma_a\Gamma_b$。因此在 $L\ge1,\ 2L\le cR$ 时，
+右侧在 $a<1$ 为零。前两项在每个 $I_L$ 由 (4) 至多 $C R^{-1/2}k(r)$。末项在 $1\le a\le2$ 上模平方去掉 $Z$ 后至多 $C\Gamma_a$，用 $\Gamma_b\le Ca,\ |\Gamma(a,b)|^2\le\Gamma_a\Gamma_b$。因此在 $L\ge1,\ 2L\le cR$ 时，
 $$
             \|\mathbf1_{I_L}\mathsf M^2(b_+Z)\|
                               \le C\sqrt{L/R}\,k(r) .
@@ -111,7 +111,7 @@ $$
 
 ## 求和
 
-在 $L>C_0\log(2R)$ 时可用 $z$ 的指数长度尾。固定 $R$ 的全局 $\|\mathsf M^2(b_+Z)\|$ 至多为 $R$ 的固定多项式，由 (7) 及 $\Gamma_a+\Gamma_b\le Ca$、$|b|\le Ca$、$1\le a\le2$ 上的限制可知；$\|b_- Z\|\le C\|a Z\|=O(R^{3/2})$。故取 $C_0$ 充分大，此端乘 $R$ 后总贡献至多 $C R^{-1}$。其余环在 $R$ 充分大后均有 $2L\le cR$。综上得
+在 $L>C_0\log(2R)$ 时可用 $z$ 的指数长度尾。固定 $R$ 的全局 $\|\mathsf M^2(b_+Z)\|$ 至多为 $R$ 的固定多项式，由 (7) 及 $\Gamma_a+\Gamma_b\le Ca$、$|b|\le Ca$、$1\le a\le2$ 上的限制可知。$\|b_- Z\|\le C\|a Z\|=O(R^{3/2})$。故取 $C_0$ 充分大，此端乘 $R$ 后总贡献至多 $C R^{-1}$。其余环在 $R$ 充分大后均有 $2L\le cR$。综上得
 $$
  R^3|\langle G(\psi(\cdot/R))Z,z\rangle|
       \le C R^{-1}+C\sum_{L\le C_0\log(2R)}

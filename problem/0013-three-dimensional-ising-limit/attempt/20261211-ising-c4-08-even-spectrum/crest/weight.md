@@ -35,7 +35,7 @@ $$
 $$
 两项先按有限质量及自旋带定义。若另有 $m E'(m)\in L^2(dm)$，(2) 还可取 $\delta=0$。
 
-记 $D=m\partial_m$。由 02 [全轨道导数图界](../../20261211-ising-c4-02-entropy/infinite/speed.md)，$Y_a$ 在 $a>0$ 对质量一阶图局部实解析，且 $Y_a(m)=Y_1(m/a)$。于是每阶 $D^lY_1\in\mathcal H^1$，故 $D^lE\in\mathcal H^{-1}$。结合 $E\in\mathcal H^0$ 得 $DE\in\mathcal H^{-\delta}$ 对任意 $0<\delta<1$ 成立。具体地，在 $m\asymp R\ge1$ 的对数环上，取固定形状稍宽截断，改用 $\log m$ 的酉坐标 $u\mapsto\sqrt m\,u(m)$。固定任一整数 $n$ 阶的 Sobolev 范数至多 $C_nR$，零阶一致有界；用 Fourier 插值，一阶至多 $C_n'R^{1/n}$。取 $1/n<\delta$ 以二幂求和，小质量端直接用 $\mathcal H^{-1}$。
+记 $D=m\partial_m$。由 02 [全轨道导数图界](../../20261211-ising-c4-02-entropy/infinite/speed.md)，$Y_a$ 在 $a>0$ 对质量一阶图局部实解析，且 $Y_a(m)=Y_1(m/a)$。于是每阶 $D^lY_1\in\mathcal H^1$，故 $D^lE\in\mathcal H^{-1}$。结合 $E\in\mathcal H^0$ 得 $DE\in\mathcal H^{-\delta}$ 对任意 $0<\delta<1$ 成立。具体地，在 $m\asymp R\ge1$ 的对数环上，取固定形状稍宽截断，改用 $\log m$ 的酉坐标 $u\mapsto\sqrt m\,u(m)$。固定任一整数 $n$ 阶的 Sobolev 范数至多 $C_nR$，零阶一致有界。用 Fourier 插值，一阶至多 $C_n'R^{1/n}$。取 $1/n<\delta$ 以二幂求和，小质量端直接用 $\mathcal H^{-1}$。
 
 写 $F_a=(m^2+a^2)Y_a/a^2$。$a>0$ 时 $F_a(m)=e+E(m/a)$，$a<0$ 时取 $F_{|a|}$ 的横反射。令 $g(x)=\int\widehat g(a)e^{iax}da$，$k$ 同理。由 $k''=xg''$，
 $$
@@ -94,7 +94,7 @@ $$
                  \qquad h\in C_c^\infty((0,\infty)),\
                  \psi\in C_c^\infty(\mathbb R^\times).
 $$
-具体取 $f_B=x^2\eta(x/B)^2$，$\eta$ 光滑紧支、在原点附近为一。可先按[多乘子稿](../../20261211-ising-c4-07-radial-comparison/commutator/power.md#迭代与光滑函数)对固定 $B$ 在谱盒上作多项式逼近。$p(f_B)\to\lambda^2$ 且 $p(|f_B'|^2)\le C p(f_B)$，所以在 $h,h'$ 的支撑上虽可能 $\lambda$ 很大，导数的条件二次范数仍一致有界。同时 $\lambda$ 有统一正下界。条件二阶矩及支配收敛给图极限及 (4)。具体对差的图范数用第三式；$p(f_B')\to0$，$p(f_B g')\to p(x^2g')$ 也可直接传递。
+具体取 $f_B=x^2\eta(x/B)^2$，$\eta$ 光滑紧支、在原点附近为一。可先按[多乘子稿](../../20261211-ising-c4-07-radial-comparison/commutator/power.md#迭代与光滑函数)对固定 $B$ 在谱盒上作多项式逼近。$p(f_B)\to\lambda^2$ 且 $p(|f_B'|^2)\le C p(f_B)$，所以在 $h,h'$ 的支撑上虽可能 $\lambda$ 很大，导数的条件二次范数仍一致有界。同时 $\lambda$ 有统一正下界。条件二阶矩及支配收敛给图极限及 (4)。具体对差的图范数用第三式。$p(f_B')\to0$，$p(f_B g')\to p(x^2g')$ 也可直接传递。
 
 ## 方差加权的概率
 
@@ -165,6 +165,6 @@ $$
 $$
         \int |y|^{3-\beta}d\rho\le C\beta^{-2}\qquad(0<\beta\le1/2).
 $$
-确实各常数可在此区间一致，$T_\beta=1+\int_{|y|>1}|y|^{3-\beta}d\rho$ 满足 $\beta T_\beta\le C(1+\sqrt{T_{2\beta}})$；在二幂上归纳再用单调性即可。
+确实各常数可在此区间一致，$T_\beta=1+\int_{|y|>1}|y|^{3-\beta}d\rho$ 满足 $\beta T_\beta\le C(1+\sqrt{T_{2\beta}})$。在二幂上归纳再用单调性即可。
 
 **端点。** $\beta=0$ 时 (5) 的首行在去截断的环上只有 $\operatorname{Var}_\pi(\chi)$。若方差几乎全由单个离零位置贡献，这个数不再控制 $\pi(\chi^2)$。不能由本页推出一般联络下的三阶矩。

@@ -1,6 +1,6 @@
 # 光面迹在两簇间的可加性
 
-Lacia，ising-c4-08。采用[光面迹 (1)、(7)](flux.md)、[抛物线域 (3)](../ward/domain.md)、02 [有限轨道窗](../../20261211-ising-c4-02-entropy/balance/ward.md)及[逐切线二阶矩](../../20261211-ising-c4-02-entropy/review/orbit.md)的候选输入。使用实际磁切线的[实时间网](../net.md)及 t13t [格混合 (1)、(3)](../../20261211-conformal-locality/field/base.md)，不要求单条切线有伸缩律。这里 $2du\,dv-dy^2$，$a,b,-k$ 是平移生成元，$E=a+b$，$\Theta=2T_{uv}-T_{yy}$。$\mathcal P$ 为[光面迹 (7)](flux.md#压力的图延拓)的连续型。本文先在单条切线上给出绝对可和的公式，再处理中心。
+Lacia，ising-c2-08。采用[光面迹 (1)、(7)](flux.md)、[抛物线域 (3)](../ward/domain.md)、02 [有限轨道窗](../../20261211-ising-c4-02-entropy/balance/ward.md)及[逐切线二阶矩](../../20261211-ising-c4-02-entropy/review/orbit.md)的候选输入。使用实际磁切线的[实时间网](../net.md)及 t13t [格混合 (1)、(3)](../../20261211-conformal-locality/field/base.md)，不要求单条切线有伸缩律。这里 $2du\,dv-dy^2$，$a,b,-k$ 是平移生成元，$E=a+b$，$\Theta=2T_{uv}-T_{yy}$。$\mathcal P$ 为[光面迹 (7)](flux.md#压力的图延拓)的连续型。本文先在单条切线上给出绝对可和的公式，再处理中心。
 
 ## 结论
 

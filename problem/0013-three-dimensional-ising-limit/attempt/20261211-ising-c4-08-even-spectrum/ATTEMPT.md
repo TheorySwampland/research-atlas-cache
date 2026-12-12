@@ -89,3 +89,15 @@
 * [重权散度 (1)–(3)](crest/weight.md)在一般联络和可无穷回归测度下，只另设 $Cv_1\in L^2$，即得全部三阶以下的位置矩。[临界集中](crest/concentration.md)给三阶截断的对数界。[端点](crest/window.md)、[二位置](crest/binary.md)分别列出所需的额外条件。未将端点用于所有一般联络。
 * [正弦变换](pencil/local.md)和[乘积局部性](pencil/product.md)把带号换轴消项扩展到真长度窗和位置乘积。仍在 $Cd=0$ 且有被选方向的自旋半阶和三阶位置矩的有限概率上。
 * [中心密度](residue/density.md)用逐切线变化量控制高质量下界。[游走模型](residue/model.md)保留真长度热界、剪切支撑和若干标量和式，缺逐中心接触、真实网和完整换轴。仅用于识别不足的前提。
+
+## 一个磁波及两处角位置
+
+* [单磁预解 (1)–(3)](cluster/magnet.md)将 t16w 的一阶调和矩平均改写为真实光面压力。只须对每枚实际切线测一次 $J_X(1+m^2)^{-2}$ 的正则化压力非正。更局部的[磁热波与中点密度 (1)–(10)](cluster/heat.md)给两项分别充分的条件。其一是 $J_X e^{-m^2/2}$ 的压力非正。其二是每枚实际切线在**单位线段内正中点**的密度 $\Lambda_{X,a_0}(1,1/2)=-\partial_w^2 P_X(1,1/2)\le0$。用比较维数的参考修正、半轴 Hardy 及原格端点平衡，不预设单切线有尺度律。这两个符号均未证。
+* [两处距离 (1)–(6)](cluster/distance.md)与[二位置检验 (1)–(5)](cluster/tube.md)给一条偶扇区充分条件。若 C 失败，存在实际切线，对任意内部权重区间 $I\Subset(0,1)$，所有充分大 $R$ 上，在离 $\{(1-w)\delta_{-Rw}+w\delta_{R(1-w)}:w\in I\}$ 的二次 Wasserstein 距离不超过 $(\log R)^\gamma$ 的支撑内，有单位质量图下的一致正压力方向，任意 $\gamma>3/2$。不需把联络实现为算子。该位置窗是实测位置所成，尚无其中的压力上盖。
+* [同楔乘积 (1)–(8)](charge/product.md)、[奇偶传递](charge/parity.md)、[长度窗](charge/window.md)及[两个光向动量 (1)–(10)](charge/filter.md)在固定切线上给出压力可加性和光向动量滤波。[全变差](pencil/variation.md)及[几乎处处的外部纤维](pencil/point.md)给逐簇同奇偶性时的加强。另一条[共用纵坐标的磁对](charge/pair.md)及[定量聚类](charge/rate.md)采用相反两楔，允许两枚磁腿共用同一纵向时空点，仍在复核。
+
+## 角压力量的负部
+
+* [同楔单侧](charge/side.md)与[模群中点](pencil/midpoint.md)、[角相对界](pencil/relative.md)将双簇刚性所需的绝对值界放宽到只约束负部。现只需 $K[u]\ge-\epsilon A[u]-c_\epsilon\|u\|^2$ 对所有正 $\epsilon$ 成立。由[联络在高片的衰减](charge/decay.md)、[预解正则化](pencil/resolvent.md)、[高角方向](pencil/direction.md)及[分数图](pencil/fraction.md)还可保留联络平方。见[角条件索引](pencil/guide.md)的域限定，不能把弱型条件改为只在个别算子核上的同一符号。
+* [反对偶判据](pencil/dual.md)及[逐轨道频带 (1)](residue/frequency.md)无需预设联络有算子代表。在可无穷的回归测度下，若非固定集有测度，几乎每条所选轨道的所有充分大尺度上都有负的角方向。后者定位了中心及频率。辅助的[逐轨道增长](residue/return.md)、[单侧短窗](residue/window.md)、[角波](residue/witness.md)、[有限步长](residue/step.md)和[角域](residue/domain.md)另给局部角共轭条件。没有排除一般负方向。
+* [二位置调和转移](crest/transfer.md)、[重数下界](crest/rank.md)、[Euler 矩](crest/euler.md)、[三重数](crest/three.md)及[有限块极限](crest/cutoff.md)限制角概率恰为二位置的分支，按各自的域、重数与分块条件使用。这里的二位置发生在 $d$ 向量的谱上，与上段任意高角测试靠近二位置不同。[分数质量尾](crest/fraction.md)另给 $Cd=0$ 分支的 Mellin 带和自旋矩加强。

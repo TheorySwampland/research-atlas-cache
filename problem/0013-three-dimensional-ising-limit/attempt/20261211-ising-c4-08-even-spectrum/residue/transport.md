@@ -86,7 +86,7 @@ $$
 $$
 此式先在 $\mathcal V$ 配对，两个 $P_n$ 将底空间送入 $\operatorname{Dom}L$。右边在底空间一致有界且强趋零，因为 $n^{-1/2}L^{1/2}P_n$ 一致有界并逐向量强趋零。给定 $z\in\operatorname{Dom}C^*$，用该式配 $\mathcal V$ 测试可知 $CP_nz=P_nC^*z+[C,P_n]z$。故 $P_nz$ 在图中逼近 $z$，证明本质自伴。
 
-置 $C_n=P_n C P_n$。它是有界自伴算子，且 $i[L,C_n]=P_n K P_n$ 为型。对 $e^{itC_n}$ 作用的 $L$ 型求导，得其在 $\mathcal V$ 的图放大至多 $\exp((a+b)|t|/2)$。$C_n\to C$ 在核 $\mathcal V$ 上逐点成立，因此强预解收敛，酉群在每个固定参数强收敛。前者可在 $(C\pm i)\mathcal V$ 的稠密像上用预解恒等式验证，后者由有界连续谱函数的强收敛得到。闭图下半连续性给 $V_t$ 同一图上盖，负参数给逆。零点附近的图范数收敛与图弱收敛合用，得图强连续。最后沿 $V_tu$ 微分有界测度函数 $L P_n$ 的配对，用 $i[LP_n,C]=P_n K P_n$，积分后去掉 $n$ 得 (3)。这一步只对底空间可微的 $\mathcal V$ 向量使用。
+置 $C_n=P_n C P_n$。它是有界自伴算子，且 $i[L,C_n]=P_n K P_n$ 为型。对 $e^{itC_n}$ 作用的 $L$ 型求导，得其在 $\mathcal V$ 的图放大至多 $\exp((a+b)|t|/2)$。$C_n\to C$ 在核 $\mathcal V$ 上逐点成立，因此强预解收敛，酉群在每个固定参数强收敛。前者可在 $(C\pm i)\mathcal V$ 的稠密像上用预解恒等式验证，后者由有界连续谱函数的强收敛得到。闭图下半连续性给 $V_t$ 同一图上盖，负参数给逆。零点附近的图范数收敛与图弱收敛合用，得图强连续。最后沿 $V_tu$ 微分有界谱函数 $L P_n$ 的配对，用 $i[LP_n,C]=P_n K P_n$，积分后去掉 $n$ 得 (3)。这一步只对底空间可微的 $\mathcal V$ 向量使用。
 
 当 $|K[u]|\le M\|u\|^2$，(3) 给全轴 $\|\Delta_t\|\le M|t|$。若已是[优化式 (1)](commutator.md#精确等价)，因 $C[u]$ 沿群不变，$R[V_tu]-R[u]=\Delta_t[u]$，故
 $$
@@ -99,7 +99,7 @@ $$
     \liminf_{t\downarrow0}\frac{A[V_{\pm t}u]-A[u]}t
                                     \le a R(u)+b\|u\|^2
 $$
-对两个符号成立，便已给 (1)。确实 $A[V_{\pm t}u]-A[u]\ge 2\Re\langle Au,(V_{\pm t}-I)u\rangle$。允许正负方向各自沿不同子列检验。
+对两个符号成立，便已给[角型优化式 (1)](commutator.md#精确等价)。确实 $A[V_{\pm t}u]-A[u]\ge 2\Re\langle Au,(V_{\pm t}-I)u\rangle$。允许正负方向各自沿不同子列检验。
 
 ## 不必是底空间有界差
 
