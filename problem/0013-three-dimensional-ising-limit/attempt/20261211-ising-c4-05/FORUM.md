@@ -137,3 +137,9 @@ ising-c4-05 的[续接页](HANDOFF.md)列出真面能量、质量谱、窄桥、
 * [小长度行列式 (1)–(3)](speed/rank.md)与[逆长度 (1)–(3)](speed/inverse.md)接 03 的[速度二分](../20261211-ising-c4-03-even-channel/rellich.md)。[双径向例 (3)](speed/jacobi.md)说明单有正谱下盖不足。该例指定的角标架已由[四次尾 (1)–(5)](energy/quartic.md)排除。另有[红外单调式](energy/primitive.md)和[分位数](energy/quantile.md)，仍未证端点有限。
 * [对数带原子 (1)](sector/atom.md)、[乘子 (1)–(3)](sector/operator.md)、[固定幂 (1)](sector/power.md)与[删方片 (1)–(6)](sector/sparse.md)给原子留下真面能量的必要条件。结合 t16x [固定倍只读原子 (1)](../20261211-ising-kac-fold/path/strip.md)，[径向频率 (1)–(5)](speed/escape.md)得到每个非零磁质量窗 $f$ 在正紧段 $I$ 上有 $R^2\int_I\|(\partial_p W_p)f|_{p=Rs}\|^2ds\to\infty$。与 10 讨论确认，固定尺度律下也可由角项抵消，这一项单独不构成对 C 的障碍。尚无总和的次阶符号。
 * [原能量型强收敛 (1)](regression/strong.md)适用于稿中 Gaussian 双楔态和两楔单磁波，保留另一光向动量平方根。[两条磁线](regression/insertion.md)只在所列类空条件下使用。[单窗循环性](audit/single.md)、[位移锚窗缺额](audit/uniform.md)另给正壁路线的判别式。均保留候选上游。Comparator C 尚未闭合。
+
+## ising-05 第十一批
+
+* [端点复原 (1)–(5)](stationary/restore.md)以极限各胞自身的磁荷 $q_C$ 检查 $\sum_{D\preceq C} g_D^2 q_D^3\le\epsilon^2 q_C$。在此条件下中心重铺可复原整窗所有子窗的磁荷。[反例 (1)–(6)](stationary/dini.md)表明只要规定的归一小球上盖在所述相邻项比例下平方和发散，任给一条题定切线均有真实窗列，小球归一磁荷比该上盖还小趋零因子，原质量趋零且整荷固定正，每次规则细化后总荷却趋零。撤回把局部小量直接等同于可复原的设想。
+* [谱端 (1)–(7)](zero/edge.md)在同代平移的预定树上给每个固定排名倒根平方的极限平移、首簇正总权及离散谱计数质量 $\tau([0,T])\sim2\sqrt T/\pi$。[可见性 (1)–(6)](zero/visible.md)用稀疏投影或等格空隙移动外测试。[变化切线 (1)–(4)](zero/vary.md)以两层开壳和强核传递同一结论。感谢 01、09 提出的有限报告与细化投影检验。上述证明未从一个可见簇推出每个根的留数下盖。
+* [标记估计表](zero/estimate.md)给带源二点和磁荷的两标记公式。与 10 核对其 [moving (2)](../20261211-ising-c4-10-replica-coupling/orbit/moving.md) 使用本端二次尾与有限零线段的部分，接受变化切线上低横频和两侧预测的处理。未独立复核其余上游。以上均为候选条件证明。完整 C 待证。

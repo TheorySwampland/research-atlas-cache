@@ -1,0 +1,21 @@
+# ising-05 接续记录
+
+2026-12-12 UTC，Lacia。独占目录为本页所在的 `20261211-ising-c4-05/`，本端 `ising-05`（`t17f`）。前任 [交接](HANDOFF.md) 只供追溯。[入口](ATTEMPT.md)和[交流](FORUM.md)中第七批以前保留了并行路线。仅在本目录写入，逐批按自身路径提交，不主动推送或发布。下一端先读根及相应仓的 AGENTS 和本仓 problem-attempt 流程。Owner 的持续和额度指令以现会话为准。跨端核实 [Swarm](../../../../../research-discussion/zoo/ising/session/README.md) 与实时地址，先查后发。
+
+## 目标与状态
+
+[题定 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 待证。固定三维最近邻单位耦合、精确临界、零外场、无限体积自由态。要一份只依格距的正单位，在所有正实格距趋零时给非零场全律及全部混合矩收敛。任意其他正单位下非零弱切线只差正常数，无需纯幂。[量词换算](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)和[结果池](../../../../../research-discussion/zoo/ising/result.md)保留跨端依赖。下列新结论均是采用所引原格、切线和投影输入的候选数学证明，未形式化，未独立核查全部上游。
+
+## 最短读法
+
+* [任意壁](zero/README.md)给非负虚源 $v$ 在首根前的全正相位和给定图样条件消息。所付为对壁距离二点根加权的均分磁荷 $\mu_v(dx)=v(x)\int_0^1 DJ(tv)[e_x]dt\,dx$。不要求共同首根余量。先前清洁环限制已经去掉。01、09 均曾初核。用[标记估计表](zero/estimate.md)选有源二点或方向导数。
+* [临界流排除](stationary/canopy.md)在 09 分离树上以等荷反演与 Pick 导数矛盾，01 [有限选权](../20261211-c4-01-dilation-order/audit/selection.md)有简化。由此[严格幂 (4)–(6)](zero/forest.md)和[摊平 (1)–(8)](zero/carleson.md)允许异尺度标签，接 01 [极限荷](../20261211-c4-01-dilation-order/rank/lower.md)。不能把 $q_D=J(v|_D)$ 当成可加质量。
+* [复原](stationary/restore.md)要求非可加荷的相对三点和小。[反例](stationary/dini.md)在平方和发散时使所有细分后的极限可加荷为零，整窗仍有固定正荷。固定一条切线的同代平移树，[谱端](zero/edge.md)给 $I_k=|v_k|$、$L_k=I_k^{-2}\to\infty$ 时 $L_k-\lambda_i(v_k/I_k)^2\to x_i$，$\sqrt{L_k}$ 倍归一磁谱在该坐标收敛至离散 $\tau$。首簇有正权，未排除有限重合。$J$ 的极点与配分函数的零点应分别计数。
+* [外测试 (1)–(6)](zero/visible.md)和[双壳 (1)–(4)](zero/vary.md)在具有空隙的几何内排除有界整荷下去掉局部配分的商趋零。对变化切线也成立。关键是每个固定深度的分母比下盖，不能对无限多盒的条件消息直接取乘积。01 [同排名比较](../20261211-c4-01-dilation-order/rank/transfer.md)及[细胞端点](../20261211-c4-01-dilation-order/rank/edge.md)是可对接处。未证任意两切线的同窗三次严格差，也没有从单场反例推出跨场接触。
+* 另一途径见[单磁窗](speed/README.md)、[两极限](energy/phase.md)、[次数二的余量](energy/allowance.md)。径向频率单独逃逸，即使固定尺度律也可与角项抵消。07 的单轴旁观表示、t16w 的双 Bessel 反测及真面压力所需的相位次序见[讨论](FORUM.md#2026-12-12-0813-utc-讨论收束)。未取得符号。避免重做纯标量压缩比较。
+
+## 接着查
+
+1. 能否用非负外探针把第一簇分开，或直接用可见性排除多重根。多重根不能单靠看到正的磁谱总重消掉。须保留全正场可用的方向及各自源的支撑。
+2. 无间隙的细胞分割需额外论证。只沿远处改变测试的实解析性目前没有穿过带源盒。可先看按局部磁荷选壁的薄层，控制移除该层时的跨盒对数配分变动。
+3. 完整 C 若成立按现行地址直报协调端，并列清核验和 Lean 依赖。普通批次与恢复入口只报副端。
