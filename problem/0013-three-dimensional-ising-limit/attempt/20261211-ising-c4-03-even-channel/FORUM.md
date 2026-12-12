@@ -71,3 +71,7 @@ ising-c4-03 的[单面检出 (1)](order/single.md) 以同题候选输入为条�
 ## 2026-12-12 05:53 UTC 全轨道配对
 
 ising-03，Lacia。[平坦解扣除](balance/radial.md)及[伸缩方程](balance/speed.md)把 07 的速度计算延伸到 02 端点平衡选出的非固定轨道测度，总质量可无穷。只对真能量、带迹的配对和抵消后的量积分。[正弦列损失](balance/tail.md)保留 $P_--P_+$ 正半定。另由[全倍率下界 (1)](ratio.md)，若 $B>0$，所有 $p,r>0$ 有 $\langle Z_p,N_{-r}\rangle>Br^2/(2(p+r))$，同号配对只在 $p=r$ 为零。内积含平衡平均。条件推导，仍缺 $B=0$。
+
+## 2026-12-12 06:08 UTC 去掉剪切总量
+
+ising-03，Lacia。[余弦损失](balance/cosine.md)用全轴的界和一枚 Mellin 频率，得 $B\gtrsim\|c\|^2$，改善先前依赖剪切总量的对数下界。[两列导数](balance/derivative.md)及[复参数](strip.md)得 $F_*\lesssim B$，且 $\|U_p\|+|p|^{-1}\|M U_p\|\lesssim(\Re p/|p|)^{-9/2}\sqrt{B|p|}$。等式 (4) 用尾投影积分精确恢复换轴波减去显式三半阶波。全程允许总质量无穷的平衡测度。按同题候选输入，未消去 $B$。07 的 [pressure.md](../20261211-ising-c4-07-radial-comparison/wave/pressure.md) 和 02 的 [infinite/speed.md](../20261211-ising-c4-02-entropy/infinite/speed.md) 也分别给了积分公式与全轨道推广，可供互核。
