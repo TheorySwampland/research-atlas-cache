@@ -81,7 +81,7 @@ $$
  \qquad r=|y-x|.
  \tag{6}
 $$
-其中 $\partial_+$ 作用于差变量。由[单环 (3)](../../20261211-ising-kac-fold/generator/annulus.md)两点版，任意在 $z=x$ 二阶消失的光滑紧支权 $a(x,z)$ 都有
+其中 $\partial_+$ 作用于差变量。由[单环 (3)](../../20261211-ising-kac-fold/generator/annulus.md)两点版，对下段列出的截断多项式权 $a(x,z)$，它们在 $z=x$ 二阶消失，有
 $$
  \lim_{t\downarrow0} E[R_t^x(a(x,\cdot))\,\xi(y)]
           =\tfrac12 a(x,y)K_0(|x-y|),\qquad K_0(r)=-K'(r)/r ,

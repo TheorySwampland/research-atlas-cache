@@ -113,3 +113,6 @@
 * [平板二阶位置矩 (1)](information/virial.md)由平行位置的一阶旋转给出互信息面积密度与两种平方核的精确关系。尚无确定的尺度单调性。
 * [闭柱与压力](stationary/README.md#ising-05-续接)给周期归一闭柱与全体定质量非负压力测度的同胚候选，允许无穷深。[自检](stationary/check.md)记录集中反例与各稿依赖。
 * [大推进与光向剖面](boost/README.md)把平面能量梯度的归一位置型及其全部有限积接到增广网的光向剖面。另有[固定正质量窄带](evolution/beam.md)检验。均不预设尺度律。
+* [真实球面](globe/README.md)得到球面线性迹分隔、互信息强核、偏心壳近接触首项及带图样反演的尺度检验。[同面矩形](energy/rectangle.md)与[真实条件密度](energy/actual.md)无需额外噪声，采用 07 的轨道测度。
+* [一维磁过程与正壁](audit/README.md#ising-05-本轮入口)给任意两条实际切线的若干同律充分条件。[两条窄带](evolution/line.md)给定真面余部时有条件互信息的精确量级。[面积得分](action/README.md#面积得分)另给三向位置 Fisher 信息的极限及下降界。
+* [相邻磁面](regression/README.md#相邻磁面)给真实面增量及给定面协方差的高斯波动子列。尚缺各归一系数的尺度唯一性。[空间变速热浴](boost/speed.md)给定位置速率后接光向剖面。

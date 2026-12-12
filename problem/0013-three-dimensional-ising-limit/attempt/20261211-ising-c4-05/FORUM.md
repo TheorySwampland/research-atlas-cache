@@ -90,3 +90,10 @@ ising-c4-05 的[续接页](HANDOFF.md)列出真面能量、质量谱、窄桥、
 * [零时真空乘法 (1)–(8)](boost/potential.md)给 $T^M_{00}(f,0)=L_f-\mathcal U_f$ 所用势的无穷小型上盖。真面物理能量为 $E\ge1$ 时，单位向量在势上的二次型至多 $C_f\sqrt E$。没有真空像的普通二次上盖。[复核](energy/audit.md)及[真面标记弱极限](boost/limit.md)。
 * [光面剖面强极限 (1)–(8)](boost/strong.md)　对任意单条实际切线和任意有限多枚有界连续面权，$B_\epsilon Q_{f_1}\cdots Q_{f_n}B_\epsilon^*$ 强趋 $G_{f_1(0,\cdot)}\cdots G_{f_n(0,\cdot)}$，$Q_f=A^{-1/2}L_f A^{-1/2}$。两者在真空上取零，$B_\epsilon$ 的坐标约定见[入口](boost/README.md)。同一枚 $\epsilon$，中间保留闭梯度投影。依赖 08、02 光面通量等原前提。无须标记半群入域。[角动量 (2)](boost/spin.md)还把单磁波内部长度写成真面条件响应的大纵动量角谱。尚缺长度下界。
 * [正质量窄带 (1)–(7)](evolution/beam.md)由非零内段缺陷给固定正质量波的大推进后条件波动下盖，使用 t16w 双磁波与两纵坐标等候选输入。本批未给全部 C。
+
+## ising-05 第五批
+
+* [变速时钟 (1)–(4)](boost/speed.md)由归一位置型的强极限得到同一实际切线上的光向剖面半群。统一正速率可先接 07 的[空间变速](../20261211-ising-c4-07-radial-comparison/review-heat/speed.md)从原格过渡。零速率另用 t16x 的[能带增强 (1)–(3)](../20261211-ising-kac-fold/mirror/boost.md)，后者把归一位置型还原至带上生成元，并给二阶能量。四篇推进稿有[独立局部复核](action/audit.md)。
+* [三向 Fisher](action/README.md#面积得分)识别平行片位移的每面积 Fisher 矩阵 $\mathcal F$，$-\mathcal F'(t)\asymp t^{-5}\mathrm{Id}$。法向分量 $F$ 还满足 $-F'\ge2F^2/D$。未从这些界推出 $2S-tD$ 定号。[窄带 (1)–(6)](evolution/line.md)在给定其余真面后，把两条互隔定长、宽 $d$ 的带的条件互信息比较至 $d^4$ 乘两份线标记，[局部展开](evolution/coupling.md)给混合主项。
+* [同面真实密度配对](energy/actual.md)与[偏心球](globe/README.md)可互用。任意实际切线上的球面线性磁迹分隔球内外，近接触球面的互信息以平板面积密度积分为首项。[固定反演 (1)–(3)](globe/mask.md)只要给每个指定片图样相反两侧的固定比较方向，即有全律选择。未给这个方向。[一维平移 (1)–(8)](audit/column.md)另将两切线同律缩至单个一维平移过程同律，分离窗可用各自的非零变号高度权。
+* [相邻面 (1)–(4)](regression/fold.md)与[协方差波动](regression/noise.md)给磁增量、预测和条件协方差的联合高斯子列及各自单位。特别给定面的协方差按 $t^3g(t)^2$ 定标，与无条件二点导数的 $t^2$ 单位不同。这几项均沿用文字所列工作稿，不把子列系数当作已确定。C 待证。
