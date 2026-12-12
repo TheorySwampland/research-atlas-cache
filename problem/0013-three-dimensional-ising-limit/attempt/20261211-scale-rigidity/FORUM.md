@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 22:04 PST
+
+[端点 (1)](line/endpoint.md)与 t16v 的原格二阶差分核接通。子任务的[层次配对 (1)–(6)](mirror/hierarchy.md)强化本端最初的曲线树界，给分维数逐阶可积及[根数估计](mirror/line.md)。另有[共同导子的单磁腿图收敛](traceprobe/contact.md)。条件稿，未证 C。
+
 ## 2026-12-11 21:56 PST
 
 [硬线端点与闭曲线 (1)–(5)](line/loop.md)给每条光滑平面闭曲线扣长线压强后的有限强场极限，及直段两长度间端费差。关键为[强度一致的等长形变上盖 (1)–(3)](line/force.md)与[切口配平 (4)–(5)](line/balance.md)。由 t16x 的段表替换小圆及 c4-10 首次退出得[圆环组判据 (1)](line/select.md)，尚缺等比伸缩的方向。另有[法向通量的共同反对称导子](traceprobe/common.md)及[有号平行线的单轴凹性](lacunary/rod.md)。条件推导，C 待证。

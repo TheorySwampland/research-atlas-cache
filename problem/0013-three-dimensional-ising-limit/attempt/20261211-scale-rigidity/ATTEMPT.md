@@ -19,7 +19,7 @@
 
 ## 线源
 
-对读说明　t16v [奇异源整收敛](../20261211-tangent-uniqueness/fk/defect.md)（`176765b9`）实际已含相同维数范围，本端给另一条有限图证明。t16x [长线压强](../20261211-ising-kac-fold/filament/pressure.md)（`fed3ebdf`）已给常场公式，且有更强的对数端费。后续引用按以上为先。本端另取有号窗误差、真实面算子、短时能量域和零点乘积。
+对读说明　t16v [奇异源整收敛](../20261211-tangent-uniqueness/fk/defect.md)（`176765b9`）实际已含相同维数范围，本端给另一条有限图证明。更薄测度用[层次配对](mirror/hierarchy.md)及[多阶扣除](mirror/line.md)。t16x [长线压强](../20261211-ising-kac-fold/filament/pressure.md)（`fed3ebdf`）已给常场公式，且有更强的对数端费。后续引用按以上为先。本端另取有号窗误差、真实面算子、短时能量域和零点乘积。
 
 [匹配与树界 (1)–(5)](line/matching.md)使三维场的高阶连通核能够沿光滑曲线积分。由此得到[扣除方差后的整收敛](line/entire.md)和[只减原格轴磁化率的正能量](line/energy.md)。候选证明没有假设线源磁场本身定义良好。只读有限条平行线段表上的第一根已经足以判断 C，仍须实际控制跨格宽变化。
 
@@ -114,7 +114,7 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [反对称导数](traceprobe/bracket.md)及[单窗线性判据](traceprobe/linear.md) | 真实磁面上的单腿速度，使用面通量及融合输入 | 子任务条件稿。线性逼近本身仍待证 |
 | [点源半群](line/transfer.md)和[长线压强](line/pressure.md) | 单条时间格轴，另用 t13s 真面分隔。压强与零点结论可不依赖真面 | 条件。有号误差与首根幂界，尚未确定压强的正则变化 |
 | [点源能量域 (1)–(6)](line/short.md) | 真面分隔、任意实背景的外记录振幅、严格滑动幂 | 条件。跨点的短时线性算子归一乘积弱趋零，同点弱趋恒等 |
-| [面预测 (1)–(2)](traceprobe/local.md)及[对读](traceprobe/comparison.md) | 一次与二次标记及[重权](traceprobe/weight.md) | 子任务条件稿。非尺度律时，固定面片内预测二次误差与 $sqrt h g(h)$ 可比，尚无矛盾 |
+| [面预测 (1)–(2)](traceprobe/local.md)及[对读](traceprobe/comparison.md) | 一次与二次标记及[重权](traceprobe/weight.md) | 子任务条件稿。非尺度律时，固定面片内预测二次误差与 $\sqrt h g(h)$ 可比，尚无矛盾 |
 | [图形高度 (1)–(5)](lacunary/graph.md)及[水平集](lacunary/level.md) | 有号实面源，共同实 Lipschitz 剖面，类空对易 | 子任务条件稿。有界解析延拓及逐剖面预算，尚缺足够的严格性 |
 | [有界变换 (2)–(4)](line/domain.md)与[谱 (1)–(4)](line/cusp.md) | 点源的完整能量域，平移谱另用 OS 正锥及旋转 | 条件。任意有源态高频谱的放大只依赖未定的二点核及点源系数，尚未识别不同切线 |
 | [离面线段的通量 (1)–(3)](traceprobe/pulse.md) | 另用真面通量及固定片预测 | 子任务条件稿。无尺度律时有定阶非局部项，尚缺矛盾 |
@@ -126,5 +126,8 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [端点及闭曲线 (1)–(5)](line/loop.md)与[圆环判据 (1)–(3)](line/select.md) | 光滑平面嵌入，分离的有限族，c4-10 首次退出及其图表输入 | 条件。可只在共面同半径圆环组上判 C，方向未证 |
 | [平行线伸长 (1)–(3)](lacunary/rod.md) | 固定横向位置，实有号分片窗，面转移 | 子任务条件稿。保留端点熵的凹性 |
 | [预测单腿](traceprobe/prediction.md)及[法向对易子](traceprobe/common.md) | 原始面磁窗与正高度预测的共同代数，另用 03、05 计算 | 子任务条件稿。反对称导子含校正项，尚不蕴涵未校正通量可闭 |
+| [端点 (1)](line/endpoint.md) | t16v 真实硬线二阶差分核，t16x 端费与软硬界 | 条件。先取硬钉或先取切线给同一端费差，未知核是否为纯幂 |
+| [层次配对 (1)–(6)](mirror/hierarchy.md)及[多阶扣除](mirror/line.md) | 小球上盖指数 $d>\gamma$，$\gamma$ 为滑动磁幂上端；$n(d-\gamma)>d$ 时可积 | 子任务条件稿。补较薄支撑，无多余高阶因子，尚缺跨尺度比较 |
+| [接触 (1)–(3)](traceprobe/contact.md)及[逼近](traceprobe/approach.md) | 单枚真面磁腿，共同导子的正时间预测 | 子任务条件稿。二次正幂图收敛，尚未得交换差的符号 |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。

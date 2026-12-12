@@ -32,6 +32,8 @@ $$
 
 ## 有限面窗
 
+本节 (4) 及核的完全单调性可直接引用 t16w [面压强 (1)–(2)](../../20261211-conformal-locality/choice/magnetic/pressure.md)。此处保留对符号和归一的说明，后续新步骤是等弧长条带与发散方差的处理。
+
 设 $\nu$ 是非负紧支有界面密度，沿同平面速度场 $v$ 推动，$v$ 光滑且在支撑附近 Lipschitz。记 $d^2=|x-y|^2$，$\dot d^2=2(x-y)\cdot(v(x)-v(y))$。按[逐边式][edge]对全磁矩逐项求导，有
 $$
           \frac{d}{d\theta}\log E e^{\sqrt\lambda X(\nu)}
