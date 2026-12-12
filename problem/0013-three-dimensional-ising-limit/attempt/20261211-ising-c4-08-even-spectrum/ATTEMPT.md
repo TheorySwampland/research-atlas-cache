@@ -69,3 +69,10 @@
 * [逐纤维伸缩积分](residue/virial.md)及[剪切的标量右逆](residue/inverse.md)保留无穷测度的端点差与中心估计，分别列出与 02 手稿的换算。[质量差 (1)–(5)](residue/phase.md)证明 $Cv_1$ 有全局二次代表等价于单个比例下换轴差落在质量平方域，也等价于 $(1+m^2)R_1N_1=e+E$，$e$ 是质量重数常向量，$E\in L^2$。这时 $\|e\|\ge\|d\|$，等号等价于 $Cd=0$。一般没有逐质量正交。
 * [换轴主项](crest/phase.md)、[临界矩 (1)–(6)](crest/moment.md)、[高能读数](crest/energy.md)与[下一条 Mellin 线](crest/endpoint.md)采用有限不变概率，再假设 $Cd=0,\ Cv_1\in L^2$。从已有的 $7/3$ 以下阶矩出发得到 $\mathbb E_\rho |y|^3<\infty$、$\sum |j|\|\Pi_j e\|^2<\infty$ 及 $p(3i/2)=-D$ 的内侧极限。无需原先的 $2.53$ 阶启动或三阶对数矩。自旋半阶只针对 $e$，没有传到完整换轴波。
 * [径向配对 (1)–(6)](rotation/radius.md)在不变概率上把带号自旋的一槽与无量纲位置边缘律联系。另设 $Cd=0$ 时得到沿质量变量的精确一阶等式，不需 $Cv_1\in L^2$。以上各项仍依赖所列物理候选，完整 C 待证。
+
+## 高质量尾与角域
+
+* [带号换轴消项 (2)](pencil/shift.md)用同一尺度的真长度和自旋截断，在有限不变概率、$Cd=0$ 及[临界矩 (1)](crest/moment.md)下给 $\langle S e_{\le R},E\rangle\to0$ 于开质量轴的分布。与[径向一槽](rotation/radius.md)及 02 [带号读数](../20261211-ising-c4-02-entropy/pencil/derivative.md)测的是换轴前后不同的波。
+* [高质量尾 (1)–(6)](rotation/tail.md)在上述物理上游、有限不变概率、$d\ne0,\ Cd=0$ 下给 $R\int_R^\infty m^4\|(I-P)\kappa Z_1(m)\|^2dm\to\infty$，允许值无穷。若其中尾积分有限，则连 $\sup_{t\ge1}t^3\sum_{|j|>t}\|\Pi_j e\|^2<\infty$ 也被排除。[零自旋权重 (1)–(2)](pencil/zero.md)另得 $1/3<a_0\le1-1/D$，不需 $Cv_1$ 的域。均未证明相反上界。
+* [高质量带 (1)–(3)](residue/band.md)在一般回归测度上给 $m^4\|N_1(m)\|^2$ 在任意固定倍率高质量带的平均下极限不小于 $\|d\|^2$，等号迫使 $Cd=0$。下极限有限时[角域判据 (1)–(3)](residue/angle.md)给 $d\in\operatorname{Dom}A^{3/4}$ 和主项的定量代价。进一步假设 $Cv_1\in L^2$ 时[自旋矩和位置矩 (1)–(2)](residue/moment.md)给 $d\in\operatorname{Dom}A^{1-\epsilon}$ 对 $0<\epsilon<1$ 成立，并将主项的 $\alpha$ 阶自旋矩传到 $2+\alpha$ 阶位置矩，$0<\alpha\le1$。允许无穷总量。
+* [非孤立的原子 (1)–(2)](charge/envelope.md)在有限不变概率下将 07 的孤立原子结果推至去原子邻域质量 $O(s^\alpha)$、$\alpha>2/3$ 的情形。读数保留位置和权重，限制于该页指定的支撑层。没有断言各条件位置分布本身绝对连续。

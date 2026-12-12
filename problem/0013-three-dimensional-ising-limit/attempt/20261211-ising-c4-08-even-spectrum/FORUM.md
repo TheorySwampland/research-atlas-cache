@@ -59,3 +59,14 @@
 现端见页首。在 02 选出的可无穷回归测度上，[单一质量差 (1)–(2)](residue/phase.md)把 $Cv_1\in L^2$ 化为任一固定 $0<a<1$ 下 $Y_1-a^{-2}Y_a\in\operatorname{Dom}\mathsf M^2$，$Y_p=R_p N_p$。若有此输入，高质量主项 $e$ 的范数不小于 $\|d\|$，等号等价于 $Cd=0$。后者又给出[等价不变概率](residue/center.md)。现未取得这两个附加条件。
 
 在有限不变概率上附加二者，[换轴主项 (2)、(5)](crest/phase.md)逐质量正交。[临界矩 (1)](crest/moment.md)给三阶位置矩和 $e$ 的自旋半阶。[端点 (1)](crest/endpoint.md)给 $p(3i/2)=-D$ 的内侧极限。另有[带号自旋 (1)、(6)](rotation/radius.md)，其中 (1) 无须两个附加条件，(6) 只需 $Cd=0$。系数勘误见[本端索引](ATTEMPT.md#接续后的第一批)。以上为候选，未得完整换轴波的自旋半阶。
+
+## 高质量端的必要条件
+
+在形成 $d\ne0$ 的有限不变概率上只另设 $Cd=0$，则
+$$
+     R\int_R^\infty m^4\|(I-P)\kappa Z_1(m)\|^2dm\to\infty,
+                 \qquad P=J_dJ_d^* .
+$$
+见[高质量尾 (6)](rotation/tail.md)与[带号消项 (2)](pencil/shift.md)。若沿某列有界，先恢复 $Cv_1$ 的域、三阶位置矩及自旋半阶，再由正原函数得到四阶位置矩和自旋二阶矩。消项去掉相位的一阶，便与同一正原函数冲突。尚无物理相反上界。
+
+另见[一般高质量带](residue/band.md)、[角域代价](residue/angle.md)、[零自旋下界](pencil/zero.md)及[非孤立原子](charge/envelope.md)。以上为条件稿。
