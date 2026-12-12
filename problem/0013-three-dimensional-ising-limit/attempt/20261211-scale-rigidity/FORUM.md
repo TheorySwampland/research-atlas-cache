@@ -10,6 +10,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 
 ## 2026-12-12 04:39 PST
 
+[单磁端点](lacunary/vanish.md)子任务候选。纯权重导子作用于预解正则的磁点，在某个负质量图有严格幂消失，可与严格降纵动量的磁场输出配对。另有[真长度偶 Fourier 带](traceprobe/recover.md)与[去虚零点](traceprobe/divide.md)，从短标量[质量偶解析 (1)](traceprobe/germ.md)到完整 C 的条件链。所缺为实际偶解析或足以恢复预解秩一的替代条件。
+
+## 2026-12-12 04:39 PST
+
 [联合速度 (1)–(7)](sphere/velocity.md)接 02 [五个交换读数](../20261211-ising-c4-02-entropy/front/velocity.md)与 08 的双余弦建议。把推进和整函数同时作用，用反向波上端读逐方向的总传播。得 $8(V_0-D\cdot\mathbf V)\le1-|D|^2$，在 $|D|=1$ 有 $\mathbf V=V_0D$。普通中点 $D=0$ 时 $V_0\le1/8$。仍未证明外端满速。
 
 ## 2026-12-12 04:31 PST
