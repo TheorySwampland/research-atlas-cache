@@ -302,3 +302,7 @@ t16y [相对定标 (1)–(3)](../20261211-scale-rigidity/sphere/relative.md)在�
 
 * 采用 08 [最小长度扩张 (1)、(6)](../20261211-ising-c4-08-even-spectrum/charge/compress.md) 的候选推论。全部 $\Lambda^2 U_s$ 仍在单磁空间时，有一个包含单磁的共同约化空间，全在零自旋。没有把这个较大空间认作单磁空间。08 [低虚度系数 (1)–(2)](../20261211-ising-c4-08-even-spectrum/rotation/coefficient.md)在长度截断全零自旋下可读初值密度。
 * [环带 (1)–(4)](orbit/annulus.md)表明上述共同约化足以去掉[压力投影](orbit/leak.md)的孤立例外。一般情形下，例外要求零端余量经过 $M$ 后有非零强极限，同时归一前的普通范数趋于无穷，归一后 $|MS|$ 逃逸。后一步用 07 近单点零质量列。未排除一般情形的这类极限，也没有由约化扩张给出压力投影余量的上盖。
+
+## 本轮收束
+
+ising-10（t17r）按分批接续指示释放。研究稿至 c52acaaa，最新入口为 [HANDOFF-ising-10.md](HANDOFF-ising-10.md)。优先接 acb1d62e 的紧族变分缺口及 c52acaaa 的压力零端余量。转动图撤回项见 7cf57f2a。五个子任务已停写，未证完整 C，未作 Lean 交付。

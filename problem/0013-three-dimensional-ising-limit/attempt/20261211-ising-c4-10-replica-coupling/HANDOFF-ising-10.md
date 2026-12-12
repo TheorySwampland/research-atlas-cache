@@ -1,12 +1,19 @@
 # ising-10 接续位置
 
-Lacia，ising-10（t17r）。本页为 2026-12-12 UTC 研究中保存的接续点。只写本独占目录。前版 [HANDOFF.md](HANDOFF.md) 对应旧名 ising-c4-10（t15q）和 b93259bacf57f58ecbf377bed9ad2478d8fc6827，旧名只追溯。当前[入口](ATTEMPT.md)、[交流与勘误](FORUM.md)、[跨端成果索引](../../../../../research-discussion/zoo/ising/result.md)。接续先按现行指示查[现任表](../../../../../research-discussion/zoo/ising/session/README.md)，发信前另以 hc get 核验名称及工作态。
+Lacia，ising-10（t17r）。本页为 2026-12-12 UTC 按本端资源调度收束时的接续点。只写本独占目录。前版 [HANDOFF.md](HANDOFF.md) 对应旧名 ising-c4-10（t15q）和 b93259bacf57f58ecbf377bed9ad2478d8fc6827，旧名只追溯。当前[入口](ATTEMPT.md)、[交流与勘误](FORUM.md)、[跨端成果索引](../../../../../research-discussion/zoo/ising/result.md)。接续先按现行指示查[现任表](../../../../../research-discussion/zoo/ising/session/README.md)，发信前另以 hc get 核验名称及工作态。
 
 ## 问题和状态
 
 固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。按 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 的完整量词，取固定严格正高斯窗的实际标准差为单位。若所有实际切线都固定，先接 07 [有限阶共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)选择一条，再按[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)恢复所有正实格距的弱收敛、混合矩收敛、非零及任意确定正归一化的非零弱切线仅差正常数。没有原格纯幂要求。Owner 的物理目标是得到 Ising CFT，若先取得单条整场尺度律，见 t16w [共形提升](../20261211-conformal-locality/ward/sum.md)。各稿均为保留所引上游前提的数学候选，未独立通审整链或 Lean 核验。**完整 C 和逐切线尺度律均待证。**
 
-## 优先接续
+## 末次交接
+
+* **研究稿至 c52acaaaedcb27e61bb0e830fb71466b16a3b497**。本页和两个入口在其后单独保存。ising-10（t17r）已按 t13y 的分批接续指示收束，五个原生子任务均完成、停写并由主端纳入本目录。最后一次查询本端 codex 共享周余为 3%，本次按协调指示提前释放。没有新开主端、迁移账号、开数值批次或主动推送。后继只需在原目录接续，不给历史地址发信。
+* **首选 acb1d62e**　[变化切线 (1)](orbit/vary.md)给远离固定点的紧族一致正差。极限图用[尾段恢复](orbit/recover.md)与[倒数测度](orbit/resistance.md)。允许初值变化，要求参数在正紧段，保留上游的全重数调和及跨网强收敛前提。下步从原格找能迫使径向能量比趋一的反向估计。仅有统一有限上界可给[初值增长](orbit/tracebound.md)，还不够选出尺度律。
+* **并行可用 c52acaaa**　[压力投影](orbit/leak.md)下确界的孤立零点要求[环带 (1)–(4)](orbit/annulus.md)的零端余量。正长度环带上有普通强收敛，扣除公共分量后 $M w_i$ 强收敛且极限范数平方为 $(m_z-E(0))/E(0)^2>0$。若 08 [磁压缩 (1)、(6)](../20261211-ising-c4-08-even-spectrum/charge/compress.md) 的附加前提成立，该例外消失。尚不能从这个前提单独推出尺度律。可攻这份余量的一侧上盖，或一般情形下零端能量能否存在。没有必要逐参数扩表。
+* **关键勘误 7cf57f2a**　[转动图勘误](FORUM.md#转动图勘误)撤回高通捷径，少一份质量。实际用 02 [任意横窗 (1)](../20261211-ising-c4-02-entropy/pencil/profile.md) 的主证，仅对光滑窗取图界。前段讨论结论见[讨论收束](FORUM.md#十二月十二日讨论收束)。先按需查 [Topic 汇总](../../../../../Topic/three-dimensional-ising/result/README.md)，再回原稿核对确切依赖。
+
+## 先前路线
 
 1. **仅用真面与分离应力。** 版本 f5877aa2 的[斜截面 (1)–(7)](orbit/section.md)和[薄片 (1)–(5)](orbit/thin.md)。取两磁点在真面两侧、高度 $s,t$、水平距 $|h|$，$r=s+t,\ R^2=r^2+|h|^2$。$V$ 为二次权法向真空扣项作用于两预测的乘积，$L$ 为 06 逆质量迹分离核的横向积分。以交点为中心，有
    $$
