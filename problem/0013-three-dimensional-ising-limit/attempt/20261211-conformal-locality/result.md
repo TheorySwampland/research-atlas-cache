@@ -41,6 +41,16 @@ $$
 
 若全部实际切线各有尺度律，[局部坐标与法向速度](choice/drift/normal/window.md)结合[二维定号](choice/drift/normal/sign.md)给出只需一处 $\dim M_X=2$ 且 $C_X\ne0$ 即得 C。更一般，若重数局部不变，$K=\{v:C_X(v,\cdot,\cdot)=0\}$ 一维且在 $K^\perp$ 上 $C_X(y,y,\cdot)=0$ 只可能 $y=0$，则[三次型单调函数](choice/drift/normal/cubic.md)也给 C。高维核另需该稿的内部图条件。**未证**的是全体尺度律及实际谱满足这些条件。
 
+[多球同时留数 (5)](choice/spectrum/branch.md)还给对有尺度律的切线，在 $m=\dim M_X$、$k=\dim K_X$ 均局部常数的点，任何趋近它的非零割线方向 $v$ 都在 $K_X$ 且
+$$
+       \operatorname{FP}\int
+         \langle O_v(z)O_p(x_1)O_q(x_2)O_u(x_3)\rangle_X\,d^3z=0
+                \qquad(p,q\in K_X,\ u\in M_X).
+$$
+这里 $K_X=\{v:C_X(v,\cdot,\cdot)=0\}$，[有限部分](choice/spectrum/four.md)用三枚中心各自的球挖孔。若还用 t13w 的[自旋二单纯性](../20261211-scale-rigidity/mirror/level.md)，当 $v,p$ 为单位态而外面另两腿为 $v,p$，可将 $0,e_1,\infty$ 三处的积分换成[径向和式](choice/spectrum/sum.md)。其中时间截断的额外常数为[应力项 (1)](choice/spectrum/slice.md) $9/(8\pi C_T)$，不能忽略。**待证**的是排除同时满足这些检验的方向。
+
+[混合二次式](choice/drift/normal/mixed.md)涉及另一对更近的原格。[有限组仿射余量](choice/drift/affine/probe.md)在共同窗口、同一重数下给 $\|\mathcal D U\|\le C(d^2+|\mathcal D F|)$ 的中心单元上盖，$F$ 为检出全部 $M_X$ 的 $m$ 枚磁读数，$\mathcal D$ 为系数和为零、有界系数的固定有限组合。必须按[中心振幅稿 (2)](choice/drift/affine/center.md)先扣除各长度的纯增益。
+
 ## 自由面与改键
 
 | 适用情形 | 结论与出处 | 待补 |
@@ -61,6 +71,10 @@ $$
 共面时，[逐边公式 (1)–(4)](choice/magnetic/planar.md)给任意偶阶矩及 $(-1)^{m-1}\kappa_{2m}$ 在平面内所有两两距离非减的运动下非增，使用[单流删除与虚场](choice/magnetic/delete.md)。[压强稿](choice/magnetic/pressure.md)给除以强度平方后的压降完全单调性。[真实面偶块 (1)](choice/comparison/block.md)允许 $s$ 大小的面片内所有 $r$ 分离、半径 $O(r)$ 的有界偶扰动同时作用，远处有界测试 $F$ 的条件协方差之和在二次范数中至多 $C\|F\|_\infty(r/s)^\kappa(s/L)^{1+\kappa}$，$L\gg s$ 为分离距离。
 
 [逐边严格性 (1)](choice/magnetic/positive.md)将共面各阶展开的非负号加强至严格正，含共线分离构形，使用[有序删图的零值传播](choice/magnetic/propagate.md)及[避管](choice/magnetic/tube.md)。[边界乘积误差](choice/comparison/product.md)与[缩点判据](choice/comparison/ultraviolet.md)给 $\limsup_{h\downarrow0}h^6 b_X(h)>0$ 时所有散度不恒为零的平面切向响应的伴随域只有零。此结论不适用于未减去真空的通量。
+
+[有序删图的整区图样](choice/magnetic/record.md)、[热接触](choice/magnetic/contact.md)及[有序接缝](choice/magnetic/join.md)把一对宏观二点差 $o(q_R)$、一枚内键差 $o(p_R)$ 与远离改键处的整片概率比趋一联系。各自的共同完整区及键序要求以原稿为准。[有限强度整缝](choice/magnetic/interval.md)给 $\beta_c-a/(R^2p_R)$ 下有界参数保持正距时的严格分离。
+
+[零动量剪切](choice/comparison/shear.md)无条件给每条实际切线水平无迹分量的零动量二点与 $t^{-4}$ 可比。[两份质量谱](choice/comparison/mass.md)将应力法向真空与旋转梯度切向真空的范数差化为 $\pi\|\Delta f\|_2^2\int_h^1 s^5 b_X(s)ds/48+O_f(1)$；[远面投影](choice/comparison/remote.md)对二次逆能量给出去近面预测后的极限。尚缺消去迹部分的上盖。
 
 ## 版本说明
 

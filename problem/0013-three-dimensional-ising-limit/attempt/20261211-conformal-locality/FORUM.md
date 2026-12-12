@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 18:13 PST
+
+[四点约束 (1)](choice/spectrum/four.md)及[径向和式 (1)](choice/spectrum/sum.md)检验三点型退化时的非零割线。球挖孔换时间截断须补[应力常数](choice/spectrum/slice.md)，唯一自旋二采用 t13w 的双镜候选。另有[有限组仿射余量](choice/drift/affine/probe.md)、[法向与剪切的精确差](choice/comparison/mass.md)、[有序图的整区图样](choice/magnetic/record.md)及[有限整缝严格序](choice/magnetic/interval.md)。均为工作推导，见[状态及输入](result.md)。
+
 ## 2026-12-11 17:58 PST
 
 [原格伸缩二阶候选式 (1)](choice/beta/step.md)现给出 $2\pi\log2\,C_X(w,v,v)$，使用[条件二次抵消](choice/beta/channel.md)和[磁单位还原](choice/beta/gain.md)。[二维消漂](choice/drift/normal/sign.md)给若每条切线都有尺度律但 C 仍失败，则任一仅有二维边际偶标量的切线，其三点型必须全零。另有[更高维条件](choice/drift/normal/cubic.md)。无须尺度律的[共面各阶逐边严格性](choice/magnetic/positive.md)及[局部切向响应缩点判据](choice/comparison/ultraviolet.md)已列入[结果索引](result.md)。均为候选。
