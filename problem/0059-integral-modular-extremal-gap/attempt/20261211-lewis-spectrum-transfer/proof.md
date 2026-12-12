@@ -15,7 +15,7 @@ $$
 
 **上界不依赖整数自旋的区间估计。** 接受下文的外部热上界 U 即有 $\gamma_{\mathbb Z}\le\gamma_{\mathbb R}\le s$。
 
-**匹配结论依赖计算机辅助下界。** 再接受外部存在定理 L，包括它所用的区间估计，便有
+**匹配结论依赖计算机辅助下界。** 再接受外部存在定理 L，包括它所用的[区间估计](audit.md)，便有
 
 $$
 \boxed{\gamma_{\mathbb Z}=\gamma_{\mathbb R}=s}.
@@ -29,34 +29,40 @@ $$
 
 ## 外部输入
 
-* **U，热上界。** Lewis [推论 C.2，式 (C.4)，第 46 页](https://hexagonmath.org/pdf/2612.00849v1#page=46)及[其适用范围](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/modular_bootstrap/paper/modular_bootstrap_gap_proof.tex#L51-L73)，对应补充定理 S9.23。取其[逐谱形式](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/FiveTerm/UpperFiveTermPaper.lean#L29-L97) `spinless_spectral_gap`。存在 $C_+>0$ 和 $n_0\ge24$，对每个实数 $n\ge n_0$ 以及每个 [`AdmissibleSpectrum virasoroProblem (n / 12)`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Crossing/Setup.lean#L1452-L1468)，存在一项 $i$ 使
+### 热上界 U
+
+Lewis [定理 A.3，第 38 页](https://hexagonmath.org/pdf/2612.00849v1#page=38)直接量化热谱。合用[推论 C.2，式 (C.4)，第 46 页](https://hexagonmath.org/pdf/2612.00849v1#page=46)及[其适用范围](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/modular_bootstrap/paper/modular_bootstrap_gap_proof.tex#L51-L73)，可得 Virasoro 上界，详见补充定理 S8.1、S9.23。取其[逐谱形式](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/FiveTerm/UpperFiveTermPaper.lean#L29-L97) `spinless_spectral_gap`。存在 $C_+>0$ 和 $n_0\ge24$，对每个实数 $n\ge n_0$ 以及每个 [`AdmissibleSpectrum virasoroProblem (n / 12)`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Crossing/Setup.lean#L1452-L1468)，存在一项 $i$ 使
+$$
+a+t_i < U(n):=P_5(n)+(C_++1)\frac{\log n}{n},\qquad
+P_5(n)=sn+A_{\rm opt}n^{1/3}+c_0^*+c_1^{\rm Langer}n^{-1/3}+d_2^*n^{-2/3}.
+$$
+其中 $+1$ 来自源码把非严格上界写为严格逐谱界。$C_+$ 和 $n_0$ 在谱量词之前选取。
+
+### 整数见证 L
+
+采用[补充定理 S21.5，式 (S21.21) 及证明](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/modular_bootstrap/paper/integrality_lattice.tex#L172-L226)在 $\Omega_0^{\mathbb Z}$ 上的构造部分。它明列[主文定理 L.1](https://hexagonmath.org/pdf/2612.00849v1#page=109)所用的计算前提。[源码的存在形式](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/SpinZL8Corollaries.lean#L153-L161)是 `int6_exists_int_spectrum_of_enclosures`，显式接收 `SpinZAuxEnclosure` 和 `SpinZEnclosures`。对每个固定 $\delta>0$，对所有充分大的实 $c$，存在正测度 $\nu$，满足下列性质。
+
+* [支撑约束](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/Defs.lean#L216-L222)为 $\nu(X^c)=0$，其中
     $$
-    a+t_i < U(n):=P_5(n)+(C_++1)\frac{\log n}{n},\qquad
-    P_5(n)=sn+A_{\rm opt}n^{1/3}+c_0^*+c_1^{\rm Langer}n^{-1/3}+d_2^*n^{-2/3}.
+    X=\{(u,v):u,v\ge0,\ u-v\in\mathbb Z,\ u+v\ge T_\delta(c)\},\qquad
+    T_\delta(c)=\bar\xi n+(A_{\rm opt}-\delta)n^{1/3}.
     $$
-    其中 $+1$ 来自源码把非严格上界写为严格逐谱界。$C_+$ 和 $n_0$ 在谱量词之前选取。
-* **L，整数见证。** 采用[补充定理 S21.5，式 (S21.21) 及证明](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/modular_bootstrap/paper/integrality_lattice.tex#L172-L226)在 $\Omega_0^{\mathbb Z}$ 上的构造部分。它明列[主文定理 L.1](https://hexagonmath.org/pdf/2612.00849v1#page=109)所用的计算前提。[源码的存在形式](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/SpinZL8Corollaries.lean#L153-L161)是 `int6_exists_int_spectrum_of_enclosures`，显式接收 `SpinZAuxEnclosure` 和 `SpinZEnclosures`。对每个固定 $\delta>0$，对所有充分大的实 $c$，存在正测度 $\nu$，满足下列性质。
-    * [支撑约束](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/Defs.lean#L216-L222)为 $\nu(X^c)=0$，其中
-        $$
-        X=\{(u,v):u,v\ge0,\ u-v\in\mathbb Z,\ u+v\ge T_\delta(c)\},\qquad
-        T_\delta(c)=\bar\xi n+(A_{\rm opt}-\delta)n^{1/3}.
-        $$
-        [`spinZGapThr`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Integrality/Lattice/LatReserve.lean#L79-L82)度量移位后的能量 $u+v$。
-    * [`IsIntegerCounting`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Integrality/IntClosed.lean#L42-L48) 给出集合 $B\subset\mathbb R^2$、正整数 $m_p$，使 $\nu=\sum_{p\in B}m_p\delta_p$，且每个紧集与 $B$ 的交有限。
-    * [`SpinCrossingMeasureOn`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/SpinDDefs.lean#L74-L83) 给出所有正温度下的对角 Laplace 可积性以及[双温交叉](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/Defs.lean#L330-L346)。存在定理还给出所有正实双温的联合可积性。下文把交叉式展开为式 (1)。
+    [`spinZGapThr`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Integrality/Lattice/LatReserve.lean#L79-L82)度量移位后的能量 $u+v$。
+* [`IsIntegerCounting`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Integrality/IntClosed.lean#L42-L48) 给出集合 $B\subset\mathbb R^2$、正整数 $m_p$，使 $\nu=\sum_{p\in B}m_p\delta_p$，且每个紧集与 $B$ 的交有限。
+* [`SpinCrossingMeasureOn`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/SpinDDefs.lean#L74-L83) 给出所有正温度下的对角 Laplace 可积性以及[双温交叉](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/Defs.lean#L330-L346)。存在定理还给出所有正实双温的联合可积性。下文把交叉式展开为式 (1)。
 
 这两项是引入的外部结果。只用主文 (5.6) 的整数自旋正测度可能保留连续能量。补充定理 S12.12 的热整数谱缺少角势约束。S16.5 允许连续自旋。三者均不能充当 L。S21.5 同时具备所需的两种整数性。其对称版本也可用，本题无需左右交换对称性。
 
 ## 谱与模不变性的对应
 
-记 $u=h-a/2$，$v=\bar h-a/2$，$E=u+v$，$J=u-v$。则 $\Delta=a+E$，$J=h-\bar h$。非真空手征阈值恰是 $u,v\ge0$。取按权重对合并的可数支撑 $B$ 和正权 $m_p$，先只假定 $\sum_{p\in B}m_p e^{-tE_p}<\infty$ 对一切 $t>0$ 成立。定义
+这里用 Lewis 补充材料 §S21 的 $E$，等于 [Chang–Liu–Ma 式 (2.2)–(2.4)](https://arxiv.org/html/2609.39930v1#S2.SS1) 的 $\widehat E$，与柱面能量 $\Delta-c/12$ 相差 $1/12$。记 $u=h-a/2$，$v=\bar h-a/2$，$E=u+v$，$J=u-v$。则 $\Delta=a+E$，$J=h-\bar h$。非真空手征阈值恰是 $u,v\ge0$。取按权重对合并的可数支撑 $B\subset[0,\infty)^2$ 和正权 $m_p$，先只假定 $\sum_{p\in B}m_p e^{-tE_p}<\infty$ 对一切 $t>0$ 成立。定义
 
 $$
 Q_a(z)=e^{\pi a z}(1-e^{-2\pi z}),\qquad
 F(z,w)=Q_a(z)Q_a(w)+\sum_{p=(u,v)\in B}m_p e^{-2\pi(zu+wv)} .
 $$
 
-把[主文 (K.1)–(K.2)](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/modular_bootstrap/paper/spinning_dual.tex#L9-L20)中的真空差项移到左侧，得
+对来自 L 的谱，把[主文 (K.1)–(K.2)](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/modular_bootstrap/paper/spinning_dual.tex#L9-L20)中的真空差项移到左侧，得
 $$
 \sqrt{br}\,F(b,r)=F(1/b,1/r)\qquad(b,r>0). \tag{1}
 $$
@@ -82,12 +88,19 @@ $$
 
 任取 Atlas 正实重数谱。局部有限性使支撑成为按正整数维数截断的有限集之可数并。任取支撑点，在不超过它的维数的有限非空集上取最小值，就得到全谱最小值。这也说明 [`gap`](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0059IntegralModularExtremalGap/Integrality/Definition.lean#L67-L78) 中的 `sInf` 与 $\Delta_1$ 一致。
 
-以每个不同权重对作一个指标 $i$，取 $t_i=E_i$，$d_i=m_i$。允许不同指标有相同的 $t_i$。有 $d_i>0$，$t_i\ge0>-a$，且 $t_i\le R$ 等价于 $\Delta_i\le R+a$。热和满足
+题面也可把 $Z$ 看成函数，比较仓直接量化谱。两种读法的隙相同。令 $L_Z(\beta)=F(\beta,\beta)-Q_a(\beta)^2$ 和 $e_1=\Delta_1-a$。当 $\beta\to\infty$ 时，
+$$
+e^{2\pi\beta e_1}L_Z(\beta)=\sum_p m_p e^{-2\pi\beta(E_p-e_1)}
+\ \longrightarrow\ \sum_{E_p=e_1}m_p\in(0,\infty).
+$$
+由 $\beta=1$ 的可和序列支配即得。故 $e_1=-\lim_{\beta\to\infty}\log L_Z(\beta)/(2\pi\beta)$，只由 $Z$ 决定。
+
+以每个不同权重对作一个指标 $i$，取 $t_i=E_i$，$d_i=m_i$。允许不同指标有相同的 $t_i$。题面的严格截断与比较仓的闭截断等价，因为 $\{\Delta\le D\}\subset\{\Delta<D+1\}$，反向只需取子集。有 $d_i>0$，$t_i\ge0>-a$，且 $t_i\le R$ 等价于 $\Delta_i\le R+a$。热和满足
 $$
 \sum_i d_i e^{-2\pi\beta t_i}
 =e^{2\pi\beta a}\sum_i d_i e^{-2\pi\beta\Delta_i}<\infty .
 $$
-沿 $\tau=i\beta$ 直接由 $S$ 不变性及 (2) 得 $F(\beta,\beta)=\beta^{-1}F(1/\beta,1/\beta)$。这正是 [`virasoroProblem`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Crossing/Setup.lean#L120-L138) 的权一交叉，真空多项式为 $(1-e^{-2\pi\beta})^2$。因此 U 的全部假设均满足，包含有 $E_i=0$ 的情形。
+沿 $\tau=i\beta$ 直接由 $S$ 不变性及 (2) 得 $F(\beta,\beta)=\beta^{-1}F(1/\beta,1/\beta)$。这正是 [`virasoroProblem`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Crossing/Setup.lean#L120-L138) 的权一交叉，真空多项式为 $(1-e^{-2\pi\beta})^2$。此时定理 A.3 的总位移为 $1+1=2$，$n\ge24$ 已满足 $n\ge12\cdot 2$。因此 U 的全部假设均满足，包含有 $E_i=0$ 的情形。
 
 由 U 选出的态给出 $\Delta_1\le a+t_i<U(n)$。取上确界时保留弱不等式。$U(n)>0$ 最终成立，故空类的值 $0$ 也在上界内。整数谱包含于本题的离散实重数谱，于是对一切充分大的实 $c$，
 $$
@@ -108,7 +121,7 @@ $$
 $$
 这里用的是 $a+\bar\xi n=sn$。没有假设构造的最小值恰好落在截断处。
 
-反过来，把任意 Atlas 整数谱的非真空点减去 $(a/2,a/2)$ 并按原重数取 Dirac 和，紧集上的总维数有上界，故满足 `IsIntegerCounting`。由 (2) 及上述反向延拓，它满足 (1)。因此在每个 $c>1$、每个 $T>0$，存在 $Delta_1\ge a+T$ 的 Atlas 整数谱，当且仅当存在满足 L 中三项测度条件、把 $T_\delta(c)$ 换成 $T$ 的见证。这个存在性等价避开了[上游只取正移位阈值的定义](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/SpinIntObstruction.lean#L40-L55)在空集上的约定。实重数对应也要求支撑离散且每个紧集上有限，不能直接换成所有正测度。
+反过来，把任意 Atlas 整数谱的非真空点减去 $(a/2,a/2)$ 并按原重数取 Dirac 和，紧集上的总维数有上界，故满足 `IsIntegerCounting`。由 (2) 及上述反向延拓，它满足 (1)。因此在每个 $c>1$、每个 $T>0$，存在 $\Delta_1\ge a+T$ 的 Atlas 整数谱，当且仅当存在满足 L 中三项测度条件、把 $T_\delta(c)$ 换成 $T$ 的见证。这个存在性等价避开了[上游只取正移位阈值的定义](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Spin/SpinIntObstruction.lean#L40-L55)在空集上的约定。实重数对应也要求支撑离散且每个紧集上有限，不能直接换成所有正测度。
 
 ## 量词与比较
 
@@ -130,6 +143,13 @@ slope R = ENNReal.ofReal s
 slope I = slope R
 ```
 
-第一行补齐 [`statement.md`](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0059-integral-modular-extremal-gap/statement.md) 尚未指定的答案，第三行正是 [`integral_slope_eq_real_slope`](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0059IntegralModularExtremalGap/Integrality/Challenge.lean#L9-L12)。对 $c>1$ 归一化与非空有界谱类的上确界相容，空类在 `ENNReal` 中取底元。也可直接逐谱用 (3) 的上界控制 `iSup`，用 (4) 的见证项控制下界，再取实 $c$ 的 `atTop` 即可。最终有界足够，较小中心荷处不需要把 `∞` 转为实数。
+用比较仓原命名空间展开主目标，可写成下面的命题类型。常数用上游同名的 Mathlib 函数 $\operatorname{arsinh}$，所需导入见 [`Constants.lean`](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/lean/FormalResearch/ModularBootstrap/Constants.lean#L1-L5)。
 
-只用当前上游接口时，可转接的**证明类型**为无区间前提的 `slope I ≤ slope R ∧ slope R ≤ ENNReal.ofReal s`，以及以 `(E : SpinZAuxEnclosure) (E' : SpinZEnclosures)` 为参数的 `ENNReal.ofReal s ≤ slope I`。后二者夹逼才给出带同样参数的三个等式。符号 `I`、`R`、`s` 是上述数学简写。本文未在 Lean 中实现这些转接。
+```lean
+slope (fun d => ∃ k : ℕ, d = (k : ℝ)) =
+  ENNReal.ofReal ((Real.pi ^ 2 + 4 * Real.arsinh 1 ^ 2) / (12 * Real.pi ^ 2))
+```
+
+上面三个目标的第一行补齐 [`statement.md`](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0059-integral-modular-extremal-gap/statement.md) 尚未指定的答案，第三行正是 [`integral_slope_eq_real_slope`](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0059IntegralModularExtremalGap/Integrality/Challenge.lean#L9-L12)。对 $c>1$ 归一化与非空有界谱类的上确界相容，空类在 `ENNReal` 中取底元。也可直接逐谱用 (3) 的上界控制 `iSup`，用 (4) 的见证项控制下界，再取实 $c$ 的 `atTop` 即可。最终有界足够，较小中心荷处不需要把 `∞` 转为实数。
+
+只用当前上游接口时，可转接的**证明类型**为无区间前提的 `slope I ≤ slope R ∧ slope R ≤ ENNReal.ofReal s`，以及以 `(E : SpinZAuxEnclosure) (E' : SpinZEnclosures)` 为参数的 `ENNReal.ofReal s ≤ slope I`。合用上下界给出带同样参数的三个等式。符号 `I`、`R`、`s` 是上述数学简写。本文未在 Lean 中实现这些转接。
