@@ -75,7 +75,7 @@ $$
  \sqrt{D^2+\varepsilon^2}=\frac2\pi\int_0^\infty
   \left(I-\frac{r^2}{D^2+\varepsilon^2+r^2}\right)dr .
 $$
-写 $a_r=\sqrt{\varepsilon^2+r^2}$，把逆矩阵分成 $\pm\mathrm i a_r$ 处的一阶预解式之差除以 $2\mathrm i a_r$。每个预解式的二阶余项含三个预解式，其中复位移后的范数仍至多 $2/a_r$。故余项上界为 $C u^2\|E\|\|E\|_2\int r^2/a_r^4\,dr\le C u^2\|E\|\|E\|_2/\varepsilon$。由 $\|J_{Z_2}\|\le C_\theta$，实线性高斯内积按实坐标复化后，其相位虚部的方差至多 $C_\theta t^2 u^2/p$。取指数矩即为 (7) 的附加因子。
+写 $a_r=\sqrt{\varepsilon^2+r^2}$，把逆矩阵分成 $\pm\mathrm i a_r$ 处的一阶预解式之差除以 $2\mathrm i a_r$。每个预解式的二阶余项含三个预解式，其中复位移后的范数仍至多 $2/a_r$。故余项上界为 $C u^2\|E\|\|E\|_2\int r^2/a_r^4\,dr\le C u^2\|E\|\|E\|_2/\varepsilon$。由 $\|J_{Z_2}\|\le C_\theta$，实线性高斯内积按实坐标复化后（实轴上的整块输出自伴，故只需取高斯的 Hermitian 部再作迹乘积），其相位虚部的方差至多 $C_\theta t^2 u^2/p$。取指数矩即为 (7) 的附加因子。
 
 具体的 Fourier 步骤可先对平滑紧支输入作一维移线，其他动量和内部指标作参数。固定有限秩和样本时，位移后乘子在整个实动量线上由 $\exp(C_\theta |u|t\|\xi\|/\sqrt p)$ 控制，故移线合法。再用 Plancherel、非负积分及加权 $L^2$ 逼近即得 (7)。
 
@@ -109,7 +109,7 @@ $$
  \qquad B_i(\Pi_i)=\Pi_i-f_R(\Pi_i).
 \tag{9}
 $$
-于是 $X_i$ 变为 $X_i+D_i$，$D_i=(dB_i)^*\xi_i/p$。每个 $D_i$ 条件中心化，颜色协方差在该谱基下由 (3) 的差商控制。具体地令 $P_i=\mathbf1_{\{|\Pi_i|>R\}}$，$k_i=\operatorname{Tr}P_i$，则
+于是 $X_i$ 变为 $X_i+D_i$，$D_i=(dB_i)^*\xi_i/p$。每个 $D_i$ 条件中心化，颜色协方差在该谱基下由[记录微分式 (3)](clip.md)的差商控制。具体地令 $P_i=\mathbf1_{\{|\Pi_i|>R\}}$，$k_i=\operatorname{Tr}P_i$，则
 $$
  \mathbb E_\xi D_i^2\le
        C\delta^{-2}(P_i+(k_i/p)I),\quad
@@ -136,7 +136,7 @@ $$
 $$
 这一步未假设 $\Pi_i$ 的高谱方向与 $X_j$ 独立。原四次能归一化有界，对所有交叉项用 Cauchy–Schwarz 即可。微分身份只需不同方向的混合导数，按乘积核作 Sobolev 逼近或从紧支光滑核和非负二次型闭包得到。
 
-在 (2) 下已证位置版 (3)，故给定很小的 $\delta$ 可选 $L$ 使 $\limsup_p B(L)\le\delta^6$。再取足够大的固定 $R_0$ 使 $\delta^{-4}R_0^{-2}+\delta^{-2} L^2R_0^{-2}\le\delta^4$。在 $R=2^j R_0$ 中按 $\Pi$ 的二阶矩作[选择 (13)](clip.md#一个选择规则)，取 $1\le j\le J$，$J\ge\delta^{-4}$。归一化电荷至多 $C_m\delta^2+o_p(1)$，熵损失趋于零，势能的归一化上升在秩上极限后至多 $C_m\delta^2$。结合 (5)、(8)，先令秩趋无穷，再让 $\delta\downarrow0$，最后让 $l\to\infty$，如位置证明一样把下降量放在最大半径处。去掉中心的标量仍无影响，证得动量版 (3)。
+在 (2) 下已证位置版 (3)，故给定很小的 $\delta$ 可选 $L$ 使 $\limsup_p B(L)\le\delta^6$。再取足够大的固定 $R_0$ 使 $\delta^{-4}R_0^{-2}+\delta^{-2} L^2R_0^{-2}\le\delta^4$。在 $R=2^j R_0$ 中按 $\Pi$ 的二阶矩作[选择 (13)](clip.md#一个选择规则)，取 $1\le j\le J$，$J\ge\delta^{-4}$。归一化电荷至多 $C_m\delta^2+o_p(1)$，熵损失密度在先取秩上极限后令 $\delta\downarrow0$ 时趋于零，势能的归一化上升在秩上极限后至多 $C_m\delta^2$。结合 (5)、(8)，先令秩趋无穷，再让 $\delta\downarrow0$，最后让 $l\to\infty$，如位置证明一样把下降量放在最大半径处。去掉中心的标量仍无影响，证得动量版 (3)。
 
 ## 基态及边界
 
