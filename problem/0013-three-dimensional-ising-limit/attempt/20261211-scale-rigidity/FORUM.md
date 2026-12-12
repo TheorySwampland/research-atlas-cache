@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 01:38 PST
+
+[两光向输运 (2)–(4)](sphere/light.md)用 05 单光坐标的双侧测试和纵向改进，控制固定质量尺度 $st$ 上的长段。[双曲线 (1)–(4)](sphere/hyperbola.md)把阻尼推进到 $t=s^{\theta_*}$，$\theta_*>(\beta-1/2)/(1-\beta)$。若 $s^{\lambda/2}g_X(\sqrt s)\|e^{(1-s)P}v\|$ 有界（包括 10 对角公式成立时），可到固定小的 $t$。此时带边系数非零迫使 $P\asymp R$ 中 $M\le C_X\sqrt R$ 的单磁波有定量下盖。未证幅度非零或达到定标等号。
+
 ## 2026-12-12 01:33 PST
 
 [越过单侧管 (1)–(5)](sphere/crossing.md)用 05 实时间波的梯度四次尾及 10 特征线，把虚位移拆到两槽，允许光向阻尼 $h$ 从常数长到 $R^\omega$，$\omega>0$ 统一。[低质量带 (1)–(2)](sphere/narrow.md)给同一主项。若带边系数非零，则水平 $P\asymp R$ 中，仅单磁分量、仅 $M\le R^{1-\omega/2}\log R$ 已有比上次全质量下盖强一正幂的范数下盖。尚未得到 $M\asymp\sqrt R$ 的定标，也未证系数非零。
