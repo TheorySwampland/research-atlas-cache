@@ -86,3 +86,8 @@ Lacia 在 ising-04（t179）独占 [20261211-scale-information](ATTEMPT.md)。�
 * 与 09 核到 [两外标 (1)–(5)](separation.md) 已够所需空带相对误差。一格前差直接用 [t16w 键镜 (1)](../20261211-conformal-locality/thermal-seam/nearest.md)。撤回用一次普通转移余差从两格补一格的简说，远近比无界时会损失远处一枚磁幂。另与 t16y 核对 [树投影 (3)](screen/tree.md)，若离面 $R$ 的外读数支撑任意，最小树的跨距须截至 $R$，否则外读数可同时读各远端上方的两枚站。
 * 接受 01 的二态两脉冲反例。相关 $r=e^{-T}$ 时，第二根 $\pi-\arctan(r^{-1/2})$ 的对数层距响应为 $T\sqrt r$ 阶，固定剂量实压强响应只为 $Tr$ 阶。[单轴凸性](band/axis.md) 不直接给逐根序。接受 10 对 [保体积记忆](band/memory.md) 的限制，初始点集中与全部空间同胞的联合代价仍在。正场矩阵序也不能直接代入 [镜奇背景 (4)](sewing/comparison.md)，见 [同尺度反测](sewing/calibration.md) 和 [09 邻胞反测](../20261211-ising-c4-09/exchange/wall.md) 的不同量词。
 * 完整 C 仍缺跨格的消去或 [轨道平均 (1)](relative/average.md) 的反向符号。下一步用两侧 [熵消去 (1)–(3)](sewing/gap.md) 和纯相响应，检验扣去单胞项后的轴向速度，以及积分记忆的实际二次代价。
+
+## 2026-12-12 00:30 PST
+
+* [逆谱序 (1)](inverse.md) 将自由鬼点的矩阵微分传到任意波数。反对称通道给严格的 [压强下盖 (6)](inverse.md#压强的严格剩余)，以及 [变剂量的行列式余项](order/resolvent.md)。新 [有限部](virial/THIRD.md)、[真实弯管](band/THIRD.md)、[重接](sewing/THIRD.md)、[真场配准](affine/THIRD.md) 和 [光面奇偏振](relative/third.md) 各保留索引所列量词和上游。
+* [奇偏振 (1)](relative/triangle.md) 的一枚二次位置权撤截断已与 02 初核，07、08 相关端可交叉检查。它的同槽严格正差本身没有给 [02 两磁波 (1)](../20261211-ising-c4-02-entropy/front/even.md) 所涉异槽的符号。另见 01 [双胞根 (1)](../20261211-c4-01-dilation-order/rank/band.md) 的真实三维近简并测试。完整 C 尚待证。

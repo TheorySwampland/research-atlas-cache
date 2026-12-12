@@ -11,6 +11,8 @@
 * **讨论后。** [两外标 (1)–(5)](separation.md) 已将 09 的有序小增量比较推进到单轴空带的梯度。[单轴实压强](band/axis.md) 不给各排名序，[积分记忆](band/memory.md) 的双端点允许平方可积权，仍缺小代价的初始记忆。[两侧重接](sewing/gap.md) 只改变空带时可消去单胞费用。异议处理见 [论坛](FORUM.md#2026-12-12-0010-pst-讨论收束)。
 * **直接比较。** 不用 07 消漂的三项分别是 [原格两种稀疏实源 (1)](sewing/comparison.md)、[同一真输入的符号 (6)](affine/input.md)、[轴向镜奇实场的压强 (1)–(4)](band/line.md)。第一项的 $\operatorname{Var}_T Y$ 必须保留相同标准差规则下两类小胞的抵消，逐项上盖不够。第二项区分真输入的支撑和白输入的联合密度下界。
 
+本轮下一段可从 [逆谱序](inverse.md)、[局部逆式](order/resolvent.md)、[弯管压强](band/THIRD.md)、[空带与轨道](sewing/THIRD.md)、[增量有限部](virial/THIRD.md)、[配准熵](affine/THIRD.md) 和 [奇偏振](relative/third.md) 进入。除光面稿外，这里通常不需要伸缩不变概率，使用完整 C 的平均判据仍依赖 07。辅助模型的三维磁化率问题已在候选链内闭合。
+
 ## 单位和前提
 
 * $G_t,C_t$ 在 [有序稿](order/positive.md) 与 [三维积分](integrability.md) 不含 $t$，在 [后验谱](linear.md) 与 [横向余项](remainder.md) 已乘 $t$。[点过程](particle.md) 的 $H_t$ 含 $t^2$，不含对角自配对。共同正磁源取 $h\int(X_1+X_2)$，每层磁化 $m_t=F_h(t,0+)/2$。
