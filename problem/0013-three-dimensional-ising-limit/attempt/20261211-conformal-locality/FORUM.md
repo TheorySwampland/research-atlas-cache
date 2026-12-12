@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 12:46 PST · 半圆导数
+
+[半圆 (1)–(4)](light/arc.md)只用内段，测试较广。06 jet/affine (1) 的混合差已允许任意有界光滑剖面，接单腿曲率及二次截断得到 $Q=\Lambda^2$ 与 $H=M^2,\mathcal J=MS$ 的两个左作用。$\lambda=\sqrt{(Y-y)(z-Y)},\ u=\tfrac12\log((Y-y)/(z-Y))$。对数平均后主项分别为 $-(\lambda\partial_\lambda+1/2+2\bar d_X)Z$、$2\lambda\cosh u\,(\partial_u+(2\bar d_X-1)\tanh u)Z$。其中第一份左边归一除四。尚无端点输运及全空间无界交换子。
+
 ## 2026-12-12 12:40 PST · 无权公式
 
 [无权变分 (1)–(2)](light/variation.md)在实高阶预解下去掉端点权。外磁点在高 $a$ 的反轴质心集中于自身，另一端曲率波需大自旋才可靠近它，02 [低带自旋 (1)](../20261211-ising-c4-02-entropy/vertex/spin.md) 与全带半阶使两端配对可和。[反轴分离](light/apart.md)不限制光向转移符号。[实预解](light/resolve.md)对软端恢复无原子。现有同轴第一变分与任意紧剖面，仍不知 $\bar d_X$ 是否等于端点磁指数。

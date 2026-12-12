@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [半径与圆周导数 (1)–(4)](light/arc.md) | 内段另接 06 [独立热时 (1)](../20261211-c4-06-exterior-response/jet/affine.md)，用 $g=x^2$，将双磁波在 $Q=\lambda^2$ 上的两份热配对化作径向、角向导数。可用紧长度、正一阶质量图的任意测试。未取半圆两端 |
 | [无权双磁一阶式 (1)–(2)](light/variation.md) | 任意紧剖面、任意一侧的双楔 Gaussian 测试。实正高阶预解正规化下，导数含两端分别的 $d_j(\sqrt{2P_i/\epsilon})$，对数平均仅含单个 $\bar d_X$。用 [02 角尾 (1)](../20261211-ising-c4-02-entropy/vertex/spin.md) 接[反轴分离 (1)](light/apart.md)及[无权实预解 (1)](light/resolve.md)去掉端点权。未证明压力消失 |
 | [双磁曲率 (1)–(4)](light/both.md) | 两端加固定高次的 $b^2(Y-y)(z-Y)$ 权，在楔测试上得到任意光滑剖面的共同法向热一次项，端点系数为 $1/2+A_X(\epsilon/(2bw_i))$。未取零频或去端点权 |
 | [消去双腿混合余项 (1)–(6)](light/cross.md) | 共纵坐标的双磁波在楔内 Gaussian 测试上，两份法向位移的热差相乘再配 $H_f$，得 $O(\epsilon^{1+\gamma})$。用两次守恒分部和[移位双磁窗 (1)](light/displaced.md) 的长矩形损失 $D^\beta$。此处不用锐横质心投影 |
