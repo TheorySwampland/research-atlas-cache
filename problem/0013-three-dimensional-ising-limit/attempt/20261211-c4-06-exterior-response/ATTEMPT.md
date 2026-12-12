@@ -3,10 +3,12 @@
 * **研究端**　`ising-max-06`（hc `t183`，codex2，GPT-6.3-Astra Max），Lacia 独占 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律及全部混合矩收敛到非零场，任意确定正单位的非零弱子列极限只差正常数。不要求纯幂振幅。
 * **路线**　用真实短长度、静止自旋和低质量谱研究实际磁波的首项，尝试排除所有磁系数恒一。并查奇剪切与盘的等号。结果检索见[结果库](../../../../../Topic/three-dimensional-ising/result/README.md)。
-* **状态**　2026-12-12 12:38 UTC 在研。C 待证。各工作稿保留候选前提，现任地址见[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
-* **一句话结论**　[共同低谱的五个速度量](front/joint.md)满足两个联合方向约束，沿任意无穷推进都强趋于同一光向的极值，尚不能在有限推进上取等。
+* **状态**　2026-12-12 12:58 UTC 在研。C 待证。各工作稿保留候选前提，现任地址见[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
+* **一句话结论**　在所列候选前提下，[每条非固定切线的奇剪切缺口核严格正定](incoming/strict.md)，排除全部非零有限秩，尚须处理无穷秩。
 
 ## 本轮入口
+
+* [严格正定 (1)–(12)](incoming/strict.md)接原生子任务的[局部源式](incoming/source.md)、[两端极限](incoming/endpoint.md)、[秩分支 (1)–(5)](incoming/rank.md)。任意一份互异正动量的有限表奇异就迫使该条切线整场固定。同一条切线内的结论不替代全部切线取等。新证明不使用低动量位置高矩或回归概率。关键是大动量两式相减控制同一交叉导数的边界项，再从高频质量等式读出同一位置概率两次取样的异点事件。
 
 * **更正旧路线。** [单侧下盖障碍 (1)–(3)](finiteangle/gap.md)在实际尺度固定点上也给 [disk/angle (3)](disk/angle.md) 严格缺口。保留旧文的充分性，撤去争取该下盖的建议。改读[逐格总误差 (1)–(3)](finiteangle/flow.md)。非固定切线对每个 $m/R^2$ 正紧带，除 $o(R^2)$ 个角阶外有严格的归一模对数耗散。对[非纯幂二点 (1)、(9)](finiteangle/sparse.md)，每一角阶还有 $c/m$ 的下盖。二点纯幂与整场固定两项必须分开。
 * [红外交叉反测 (1)–(10)](infrared/shift.md)与[连续重数 (1)](infrared/parabola.md)说明复紧段总变差、正实参数的正性与全部固定正虚度比的全内部首项幂余仍允许首项全一。交叉测度各自绝对连续，却集中到零点。抽象模型保留 03 的抛物线标量正性和严格有限正的损失极限，未实现质量双对易子和局域网。上述两组原生子任务推导均为候选。
