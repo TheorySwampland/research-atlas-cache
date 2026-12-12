@@ -108,7 +108,18 @@ Take an actual translation-averaged tangent sequence and its anchored local limi
 $$
  \int|\widehat b_1|^2\,d\tau_L .
 $$
-Indeed translate the smearing around the circle with parallel color transport, contracting color, and use Parseval in the constant gauge. For each $h_{\rm c}$ the frequencies are $(2\pi n+\alpha(h_{\rm c}))/L$, the weights are the corresponding squared electric amplitudes divided by $dL^2$ in unnormalized Fourier coordinates, and the Cartan constant includes the horizontal rotor. Equivalently the measure has total mass on each band equal to the band norm squared in (2) of [response](response.md) divided by $dL$. Across the base point use the residual-invariant periodic covariant field. The two descriptions agree first on smooth sections and then for finite-energy smears. Real tests may always use symmetrized measures. This computation is for the original ensemble without merging any marginal density.
+Indeed translate the smearing around the circle with parallel color transport, contracting color, and use Parseval in the constant gauge. For each $h_{\rm c}$ the frequencies are $(2\pi n+\alpha(h_{\rm c}))/L$, the weights are the corresponding squared electric amplitudes divided by $dL^2$ in unnormalized Fourier coordinates, and the Cartan constant includes the horizontal rotor. Explicitly, before symmetrization,
+$$
+ \tau_L(I)=\frac1{d L^2}\sum_{n,\alpha}\int J(h_{\rm c})
+   1_{\{q\in I\}}\,\|\widehat E_n^\alpha \xi_L(h_{\rm c})\|^2\,dh_{\rm c},
+ \quad
+ \widehat E_n^\alpha \xi_L=
+ \begin{cases}
+ L(-i\partial_{h_{\rm c}})^\alpha \xi_L &\text{constant Cartan},\\
+ \mathcal Q_n^\alpha \xi_L/(iq)&\text{otherwise}.
+ \end{cases}
+$$
+Rotations to the common color basis are applied on the left after the field acts on the vector. Within each weight the frequency differences are $2\pi(n-m)/L$, so the spatial average removes off-diagonal terms. There is no derivative of a zero-mode multiplier. Equivalently the measure has total mass on each band equal to the band norm squared in (2) of [response](response.md) divided by $dL$. Across the base point use the residual-invariant periodic covariant field. The two descriptions agree first on smooth sections and then for finite-energy smears. Real tests may always use symmetrized measures. This computation is for the original ensemble without merging any marginal density.
 
 Take a further subsequence on which the mean kinetic energies converge and $\tau_L$ converges vaguely to $\tau$. By (2) of [response](response.md) these measures have bounded mass on compact sets and uniformly bounded mass on each high dyadic shell. Thus fixed Schwartz weights pass to the limit. For a compact $f$ use (8) in the form of the local Gauss identity for $b_1=f'$ and lower semicontinuity of the square in the local normal limit. It gives $\nu_\chi\le p^2\tau$. This deduction only needs real tests since the measures are even; extend to Schwartz Fourier tests by cutting off the inverse transforms and using the upper bound. In particular (5) holds, $\tau_\chi\le\tau$, and both marginal canonical measures have (5) by (4). The kinetic expectations of $\chi$ are bounded above by the corresponding limits, by local lower semicontinuity of the free stress on nonnegative squared spatial weights. One justification is the positive occupation sum with smooth cutoff equal to the square root of that weight and with its finite vacuum constant restored, as in (5) of [localization](localization.md).
 
