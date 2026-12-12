@@ -35,7 +35,7 @@ We use the following endpoint facts.
 
 ## A projective variation
 
-We detail the construction because the same formula is used after separating the source into different topological classes. The following GIT arguments are made only for actual algebraic sources.
+We detail the construction because the same formula is used after separating the source into different topological classes. The following GIT arguments are made only for actual algebraic sources. Take $H$ very ample in their construction. Replacing $H$ by a positive multiple scales the linear Hilbert coefficient and the cut reciprocally and leaves the constant pair parameter unchanged.
 
 Take a locally free generator $G$ as in (3) of [the transport note](rank-zero.md), making the modified Hilbert polynomial $g(dn+\chi_\tau)$ on the chosen weight, $g=\operatorname{rk}G$. One may use a finite band and add generators in all other weights, which contribute zero to the modified polynomial here. At the torsion endpoints a Brauer gerbe may be presented this way by the Kummer sequence, with the selected normalization incorporated in $G$. The weight subcategory is open and closed at fixed polynomial. Use the unflagged pair GIT theorem of [Lin, Theorems 1.1, 1.2, 4.4 and 4.10](https://arxiv.org/abs/2006.16530v5) with fixed source and a positive **constant** stability parameter multiplied by $g$. At parameter zero use the semistable sheaf Quot presentation. The unflagged good quotient is projective. We give the relative linearization which produces the required variation near each unflagged cut.
 
