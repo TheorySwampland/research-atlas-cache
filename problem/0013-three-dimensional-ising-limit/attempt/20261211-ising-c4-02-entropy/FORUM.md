@@ -418,3 +418,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 15:19 PST · 严格正转移的两楔相加
 
 [gate (1)–(3)](vertex/gate.md)、[face (1)–(4)](vertex/face.md)、[jump (1)–(4)](vertex/jump.md)、[slice (1)–(3)](vertex/slice.md)。$T_q(m)=m(\operatorname{ad}_a/q^2)\phi(e^{iqy}f)$，$m$ 任意正紧支光滑。将其逆 Fourier 核按法向两侧拆开，旁腿磁场用 $W_{\mp}(\operatorname{ad}_a/L)W_{\pm}(\operatorname{ad}_b/B)$，两岸在真空上相同，故对易子左边精确合并。$q\to\infty$ 后再 $L\to\infty$、$B\to\infty$，横质心在两点内段得到低波配对，系数为 $b\,c_{X_q}(\mu(-1)J[m((1+n^2)/(2b))])$。若线段非零，任意离零 $I$ 和 $\lambda>0$ 均有一枚固定 $\mathcal V_\ell$ 迹波 $v$ 和固定紧窗 $l$ 支在 $I$，使 $p(l e^{iqx})v$ 在 $\lambda q\le M\le C q,\ 2MS/(q^2+M^2)\in I$ 的普通范数逐 $q$ 有下盖 $c\sqrt{q/K_X(1/q)}$。$C,c,v$ 可依赖 $\lambda,I$。
+
+## 2026-12-12 15:28 PST · 正转移的单磁算子与无调制二阶
+
+[reverse (1)–(4)](vertex/reverse.md)、[flat (1)–(4)](vertex/flat.md)、[detect (1)–(3)](vertex/detect.md)。$m>0$ 侧光滑紧窗，$T^0=m(\operatorname{ad}_a/q^2)\phi_f$，$\psi$ 用 gate (1) 的同一旁腿。$q^2\langle H_g\xi,\operatorname{ad}_b^N T^0\psi\rangle$ 等于 $\phi_{g''f}$ 的 $b$ 转移乘 $b^{N+1}c_{X_q}(Q J[m(n^2/(2b))])/2$，再加 $o(1)$，$N\ge4$。主系数全零等价于端点斜率恒定。$g=y^2$ 时若开段缺陷非零且有非常斜率的小尺度极限，固定有界长度迹波 $QJ_\ell F$ 在任意指定方向 $2S/M$ 和相应 $M\asymp q$ 上必须有 $c/(q^2 h_X(q))$ 下盖。两项前提都要用。
