@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 03:39 PST
+
+[长度密度 (1)–(4)](lacunary/density.md)与[自由变分 (1)–(4)](lacunary/reduce.md)给调和初值的正密度和额外取等法。若一枚实际磁预解在初值产生的径向一阶图闭包中，则单磁空间约化全部长度谱投影，其质量型完全由一份一维权给出。该取等条件和变权必须为幂仍缺。
+
 ## 2026-12-12 03:37 PST
 
 [应力的四颜色正性 (1)–(6)](mirror/positive.md)把内端应力和外端应力响应同时定向。两磁外响应中的径向系数 $f_X(r)\asymp rK_X(r)$，一般三点给分解系数 $A,B,C\ge0$，未证 $C^2\le AB$。[小区间图 (1)](traceprobe/tiny.md)只对时间轴的磁窗图作精确识别，作为真实小盘的下比较。
