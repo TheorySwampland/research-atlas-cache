@@ -77,7 +77,7 @@ $$
               \asymp\sum_{i,j,k}v_i v_j v_k q_{n(i,j,k)} .
 $$
 
-三点中有重合时，$-\kappa_4(\sigma_i,\sigma_i,\sigma_k,\sigma_z)=2G(i-k)G(i-z)$，送 $z$ 至远端即可。三点互异时所引式的总质量正是该四点除以远端二点的极限。对每枚固定窗按 [磁荷传递](../20261211-scale-rigidity/capacity/continuum.md) 取格极限，三次系数只需三阶磁矩的传递，亦可先在零附近取共同复圆周。能量传递用上节同样的小直径估计及双向二点比较。得到 $P_X(h)$ 与 $h$ 的三次能量可比。
+三点中有重合时，$-\kappa_4(\sigma_i,\sigma_i,\sigma_k,\sigma_z)=2G(i-k)G(i-z)$，送 $z$ 至远端即可。三点互异时所引式的总质量正是该四点除以远端二点的极限。对每枚固定窗按 [磁荷传递](../20261211-scale-rigidity/capacity/continuum.md) 取格极限，确切的磁荷单位为 $Q_{\rm lat}(t h^{(s)})/u_s\to Q_X(tf)$，所以三次能量核带 $u_s^2$。三次系数只需三阶磁矩的传递，亦可先在零附近取共同复圆周。能量传递用上节同样的小直径估计及双向二点比较。得到 $P_X(h)$ 与 $h$ 的三次能量可比。
 
 [t13t 正实部表示 (2)](../20261211-conformal-locality/choice/magnetic/odd.md) 给 $P_X(h)/\int h\le F_X(h)^2$。这里只需谱在 $[0,F_X(h)^2]$ 上，面窗可先做厚度磨光，用二阶与局部磁荷的连续性取极限。也可以直接在格上用同一表示后传极限。$F_X(h)\le F_X(f)$ 来自[正窗单调性](../20261211-tangent-uniqueness/field/first-zero.md)。传递这两个上盖时，任一固定非负窗的首根倒数按整函数零点连续性收敛，允许倒数为零，因格上零点全实。这证明 (1)。
 
@@ -85,6 +85,6 @@ $$
 
 ## 适用范围与缺口
 
-* (2) 用于 $Y=X,\ X$ 一侧改为空间放大 $\lambda$ 的场时，最坏比值与 $\sup_r g_X(\lambda r)/g_X(r)$ 可比，特别地对体窗也有 $C\lambda^{-a}$ 上盖。故 [短距代换稿 (1)–(3)](../20261211-scale-rigidity/zero/ultraviolet.md) 在体窗上对一条实际切线的任意固定伸缩对自动有有限常数。
+* (2) 用于 $Y=X,\ X$ 一侧改为空间放大 $\lambda$ 的场时，最坏比值与 $\sup_r g_X(\lambda r)/g_X(r)$ 可比，特别地对体窗在 $\lambda\ge1$ 有 $C\lambda^{-a}$ 上盖，在 $0<\lambda<1$ 有 $C\lambda^{-b}$ 上盖。故 [短距代换稿 (1)–(3)](../20261211-scale-rigidity/zero/ultraviolet.md) 在体窗上对一条实际切线的任意固定伸缩对自动有有限常数。
 * 若比较同一切线的两个倍率，所有形状可用同一 $C$。尚不能把 $C$ 改为一，或把最坏首根比换成逐个局部的精确比值。尤其 [乘积稿 (2)](../20261211-scale-rigidity/capacity/product.md) 和全律选择仍待证。
 * 对有号实窗，用绝对值给出的无零域常有严重损失。这里没有排除 [t13w 稀疏阵列](../20261211-scale-rigidity/zero/gap.md) 的幂次分离。
