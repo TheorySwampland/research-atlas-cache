@@ -241,5 +241,6 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [真菱形](mirror/real.md)、[有限谱宽](traceprobe/width.md)、[带外下盖](traceprobe/front.md) | 真局域纯光向波或真实缩盘图 | 全重数检出和二点幂的有限谱宽判据 |
 | [横向反演](sphere/transverse.md) | 正质量共同谱带，普通角零 | 全内部零长度系数、质量窗后自旋尾 |
 | [奇部与反向](sphere/odd.md) | 普通角零，单轴谱带 | 两端壳的绝对收敛，负次纵动量可从两侧逼近 |
+| [反向虚度](lacunary/reverse.md)、[指定坐标](lacunary/impact.md)、[相反偏振](mirror/opposite.md) | 实际切线或伸缩不变概率，分别见原文 | 全重数质量大端和等虚度的低带导数 |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。

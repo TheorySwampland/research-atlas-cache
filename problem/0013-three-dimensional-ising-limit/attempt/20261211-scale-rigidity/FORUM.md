@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:14 PST
+
+[反向虚度](lacunary/reverse.md)和[指定横坐标](lacunary/impact.md)给无自由取等假设的全重数磁估计。$M\sim L,\ |j|\le B L$，$2j/M$ 与紧窗支撑留正距时，每个自旋的 $\mu(g) I R_z$ 至多 $C_\epsilon L^{\beta-3+\epsilon}$，合并损失半阶。[相反偏振](mirror/opposite.md)在伸缩不变概率上给双应力相对虚度一阶、二阶导数的低质量带主项，二阶系数尚未识别。两者为子任务候选。
+
 ## 2026-12-12 04:13 PST
 
 [奇部和反向波 (1)–(4)](sphere/odd.md)已给横动量奇部的零长度系数，以及两端共同的绝对收敛。对 $\widehat f$ 作紧支 Gevrey 涂抹，$b^{-l}$ 可从两侧以半线原函数逼近，反向振幅为 $(-1)^{|j|}\mathfrak j F_j(-E)$，仍是实验室角零。t16x 接实际局域化。12 另报辅助球面的 Legendre 消项可提纯有限静止自旋，02 接低能谱估计。
