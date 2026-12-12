@@ -43,6 +43,13 @@ $$
 
 ## 两个单参数群的共同型域
 
+先说明前件中的两份图核在本文开头的两种物理表示都可由 [正向传播 (1)](../heat.md#内部传播) 得出。对 $\sqrt Q$ 谱支在 $[0,R]$ 的向量 $v$，有
+$$
+       \|\mathbf1_{\sqrt Q\ge R+s}e^{-tH}v\|
+                         \le e^{-s^2/(2t)}\|v\|,\qquad s>0 .
+$$
+内部表示取热时间 $t/2$，光向表示在 $b>0$ 取 $t/(2b)$ 再把长度乘 $\sqrt b$，零动量处平凡。故 $e^{-tH}v\in\mathcal V$，而且在 $\sqrt Q$ 图中趋于 $v$，先限到 $R+1$ 的谱段，再对外带用上式积分即可。这给 $Q$ 的型核。另一方面固定 $t>0$，$e^{-tH}$ 从底空间到 $\sqrt H$ 图域有界，而这些 $v$ 在底空间中稠密，故再送 $t\downarrow0$ 即给 $H$ 的型核。此处只用了已知的正向估计。
+
 由 (1)，$W_c$ 在 $\mathcal V$ 强连续，图增长至多线性。确实 Hilbert 强连续、图范数有界给图弱连续，图范数也连续。群律比较一次系数得 $W_c^*dW_c=d+2cQ$。
 
 先证明 $A_s$ 保持 $\mathcal V$。对实 $f$ 为常数加 Schwartz 函数，按 (1) 在 Fourier 积分下展开，得到
@@ -61,7 +68,7 @@ $$
                      \quad(v\in\operatorname{Dom}\sqrt H).          \tag{5}
 $$
 
-取实非负光滑紧支 $F$ 在正半轴邻近零处等于 $r$ 的光滑延拓。这里非负性和以下上界仅要求于正半轴。可取 $F(r)=r\chi(\sqrt r)^2$，$\chi$ 在零附近恒一并在大正数后为零。令 $f_n(r)=n F(r/n)$，则 $r|f'_n(r)|^2\le C f_n(r)$ 于 $r\ge0$。对 $v\in\operatorname{Dom}H$，$s\mapsto\langle A_s v,f_n(Q) A_s v\rangle$ 由 (5) 有平方根的 Lipschitz 上界 $C'\sqrt{h(v)}$，常数不依赖 $n$。对固定 $n$ 以 $\operatorname{Dom}H$ 在单独 $H$ 型域的稠密性扩展到整个型域。再对 $v\in\mathcal V$ 令 $n\to\infty$，一侧用 Fatou，一侧用 $f_n(r)\le Cr$ 支配，得到 $A_s\mathcal V=\mathcal V$ 和线性图增长，且在零点图强连续。
+取光滑实紧支 $F$，在正半轴等于 $F(r)=r\chi(\sqrt r)^2$，$\chi$ 在零附近恒一并在大正数后为零，在负半轴任取光滑紧支延拓。令 $f_n(r)=n F(r/n)$，则 $r|f'_n(r)|^2\le C f_n(r)$ 于 $r\ge0$。对 $v\in\operatorname{Dom}H$，$s\mapsto\langle A_s v,f_n(Q) A_s v\rangle$ 由 (5) 有平方根的 Lipschitz 上界 $C'\sqrt{h(v)}$，常数不依赖 $n$。对固定 $n$ 以 $\operatorname{Dom}H$ 在单独 $H$ 型域的稠密性扩展到整个型域。再对 $v\in\mathcal V$ 令 $n\to\infty$，一侧用 Fatou，一侧用 $f_n(r)\le Cr$ 支配，得到 $A_s\mathcal V=\mathcal V$ 和线性图增长，且在零点图强连续。
 
 为得到精确常数和导数，对 $v\in\operatorname{Dom}H\cap\mathcal V$ 先用 $u_c=(W_c-I)/(ic)$ 作为 $Q$ 的有界近似。$W_c$ 保持 $H$ 的公共型域，且
 $$

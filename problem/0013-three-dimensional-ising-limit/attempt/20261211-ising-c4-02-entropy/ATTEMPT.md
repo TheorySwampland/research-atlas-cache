@@ -118,3 +118,13 @@ $$
 * [总动量平移 (1)–(6)](spin.md)在不变概率下给紧剖面和未截断二次项的交叉谱公式。[逐枚切线 (1)–(6)](tail.md)直接给单枚切线的定量误差，并把纯二次项带回 $m$。无需先对总动量平均。06 的[质量与自旋](../20261211-c4-06-exterior-response/scalar/spin.md)给普通剖面联合极限。
 * [逐枚的等距密度](balance/high.md)将压缩的核用真实剪切测度表示。[有号角向投影](loss/angular.md)从[和式](sum.md)得到 $4/5$ 常数，与 06 的[平面波投影](../20261211-c4-06-exterior-response/scalar/projection.md)相合。核的单次读数未排除正的自旋首项。
 * 独立的 [原格单腿判据](phase/criterion.md) 用每阶 $O(n)$ 个格点的有号预测读数 $C_n$，在上游候选假设下，任一 $\alpha>1/3$ 的 $C_n\le e^{-n^\alpha}$ 无穷子列足够。[首项](phase/leading.md)仅得 $O(1/n)$ 及二点幂判据。尚缺严格增益。
+
+## 分辨质量和自旋
+
+以下均为条件推导。全轨道中纯角窗的 $m$ 可为无限测度，涉及单独剪切列的推导目前仍须可积。每份推导所需上游见各页。
+
+* [分位数型](review/rank.md)和[质量比例](review/joint.md)将角尾里的 $(1+M^2)^{-1}$ 识别为条件位置概率在读出点的原子权，连续部分给零。[平方根尺度](review/chirp.md)、[收缩窗](review/window.md)和[角密度](review/density.md)经[乘法对称](review/fold.md)加强到半整数逐点极限和窄至 $R^{-1/3}\log^6(2+R)$ 以上的局部极限。没有证明角密度首项为零。
+* [半轴二次剖面](side.md)给出位置正负两半的高自旋矩阵，单独读任一半时仍然两侧都有尾。[分离权](loss/uniform.md)、[相位曲率](loss/curvature.md)、[反向旋转](audit/shear.md)、[混合式](audit/mixed.md)与[圆周导数](audit/circle.md)给其他限制。[换轴波](audit/square.md)、[七次角尾](audit/moment.md)处理紧剖面。
+* [单窗原子](seam/atom.md)、[两位置解析密度](seam/cross.md)、[孤立权](seam/lock.md)、[混合密度](seam/mixed.md)限制原子支撑。特别的[单方向](seam/binary.md)、[角乘子循环方向](seam/connection.md)可排除二原子，但仍有额外假设。
+* [中心质量](loss/center.md)与[抛物线完整时的排除](loss/tower.md)各有额外算子条件。[三阶矩](balance/fraction.md)同样需要角联络输入。在 08 的[联合谱排除稿](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md)后，紧要问题是角能量和联络不强对易的情形。
+* [磁单腿入口](phase/guide.md)列出独立的格预测路线。另见[三次余量](phase/square.md)及[法向二阶波](phase/normal.md)。
