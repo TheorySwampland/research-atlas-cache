@@ -26,14 +26,14 @@ $$
 m_x=\log(x/\sqrt p),\qquad x_+=-e^{m_x-t},\quad x_-=-e^{m_x+t}.
 $$
 
-这里 $x_\pm$ 已乘上坐标 $x$，分别对应 `x * xp` 和 `x * xm`。$\delta=2\sqrt p\sinh t$。两根及倒数均为负，所有实多对数都在 $(-\infty,1)$。用 [共同定义](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0038SixPointCompleteMonotonicity/Definition.lean) 的递归积分，从 $\operatorname{Li}_1(s)=-\log(1-s)$ 起逐阶得到 $\operatorname{Li}_n'(s)=\operatorname{Li}_{n-1}(s)/s$ 及实解析性。零点的可去商由 $\operatorname{Li}_{n-1}(s)=s+O(s^2)$ 的收敛幂级数给出，单点赋值不影响积分。求导并在 $x=1$ 定常数得
+这里 $x_\pm$ 已乘上坐标 $x$，分别对应 `x * xp` 和 `x * xm`。$\delta=2\sqrt p\sinh t$。两根及倒数均为负，所有实多对数都在 $(-\infty,1)$。用 [共同定义](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/lean/ResearchAtlas/Atlas0038SixPointCompleteMonotonicity/Definition.lean) 的递归积分，从 $\operatorname{Li}_1(s)=-\log(1-s)$ 起逐阶得到实解析性和 $\operatorname{Li}_n'(s)=\operatorname{Li}_{n-1}(s)/s$（$n\ge2,\ s<1,\ s\ne0$）。零点的可去商由 $\operatorname{Li}_{n-1}(s)=s+O(s^2)$ 的收敛幂级数给出，单点赋值不影响积分。连续延拓给出 $\operatorname{Li}_n'(0)=1$（$n\ge1$）。求导并在 $x=1$ 定常数得
 
 $$
 f(x)=\operatorname{Li}_2(1-x)+\tfrac12\log^2x
-=-\operatorname{Li}_2(1-1/x),\qquad f'(x)=\frac{\log x}{x(1-x)} .
+=-\operatorname{Li}_2(1-1/x),\qquad f'(x)=\frac{\log x}{x(1-x)}\quad(x>0,\ x\ne1).
 $$
 
-所以 $Y=\sum_x f(x)$，余项内的负平方与 $Y^2/8$ 完全抵消。以下写 $\zeta_2=\pi^2/6$。
+函数等式对 $x=1$ 也成立，导数的连续延拓值为 $f'(1)=-1$。两处导数值都按极限理解，不能在零分母处直接套用 Lean 的除法。于是 $Y=\sum_x f(x)$，余项内的负平方与 $Y^2/8$ 完全抵消。以下写 $\zeta_2=\pi^2/6$。
 
 记 $h_n(b)=\ell_n(-e^b)$，其中 $\ell_n$ 就是 `ell`。有 $h_n'=h_{n-1}$（$n\ge2$），$h_1(b)=b/2-\log(1+e^b)$，$h_n(-b)=(-1)^{n+1}h_n(b)$。对 $r_\pm=e^{\mp t}/\sqrt p$，$p r^2=dr-1$ 给出
 

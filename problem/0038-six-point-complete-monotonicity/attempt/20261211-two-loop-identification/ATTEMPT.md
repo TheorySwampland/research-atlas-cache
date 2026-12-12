@@ -8,7 +8,7 @@
 
 ## 依据
 
-[来源与题面逐项核对](source.md) 包含文献版本、式号、本地文件校验和与证据等级。二圈初稿已由同端子代理独立检算，采用其简化的三重导数截角积分。后两篇也经过同端子代理检算并核对引文。三篇仍待独立于本端的人类或形式复核。
+[来源与题面逐项核对](source.md) 包含文献版本、式号、本地文件校验和与证据等级。二圈初稿已由同端子代理独立检算，采用其简化的三重导数截角积分。后两篇也经过同端子代理检算并核对引文。协调端另有独立纸面复核，见 `research-discussion/zoo/lean/review/six-point-update.md`。已采纳其中关于两处可去商的建议。三篇尚未经人类或形式核验。
 
 * [原题](../../problem.md) 固定正判别式、有限常数与耦合。Comparator 在 `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`，`TwoLoop` 的最近题面复核指纹为 `7759824bfe8d603a`。
 * `Topic/planar-n4-amplitude` 在 `f0025b4e1f427ea012444cb6f6b25a3431650585`，单元为 `research/six-point-complete-monotonicity`。其中 `work/two-loop.md` 最后改动于 `affdcbf66813ae772b4474650983a6cde3fa4d64`。原稿及 `work/two-loop-log.md` 是待复核的候选推导。另参照 `research-discussion/zoo/lean/review/partial-field.md` 中 #38 的风险分析。
