@@ -364,3 +364,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [余量 (1)](contact/margin.md) 实际切线，$v\le A\nu$，$F(v)\le1,F(\nu)\le A$。$F(v)\le1-c$ 的等价判据是每个立方 $D$ 上 $\int_D h_x(v_D)d\nu(x)\le B\nu(KD)$，$K$ 固定。左右两边用同一个测试测度。[正测度 (1)–(7)](contact/measure.md) 在 $v\le\nu,F(\nu)\le1$ 下允许无界支撑、部分盒的二点能量无穷，且仅需各零边界盒；允许在左边除以 $1+g_D^2J(v_D)^2$ 后取端点下极限。归一层由两荷乘积和放大后的质量比较去掉。
 * [提高 (1)–(4)](contact/improve.md) 对 $\{h>t\}$ 作 Whitney 分解直接得稍高次矩。[分段 (1)–(9)](contact/block.md) 在假设每盒一次矩仍有上盖的增加段内，以任意小固定常数乘 $\nu$ 的平方势上盖对数导数的增量。小荷的一步用 05 逐壳，大段只付一次局部比值，余下在前方选一段低荷带用 09 小球。此处是磁化场上对同一源的条件，跨场匹配由 09 另接。
+
+## 2026-12-12 13:06 PST 外尾任意一段
+
+* [反向 (2)](contact/reverse.md) 对有界荷、孔内点磁化有界的好切面，任意足够远的 $z$ 有 $-D_z^k S\asymp\Gamma_{oz}(k)/g_l$（$S$ 足够小）。以增加孔内点磁化定外标的单位。外表伸到任意远，允许 $z$ 在外表源上。
+* [首根 (1)](contact/amplify.md) 若整窗恰根而 $2l$ 内与 $l$ 外各有余量，则 $p\asymp h_o(k_l)/g_l$，$k_l$ 为外圈。按[有余量时的分段 (3)](contact/product.md) 和 09 projection/effective (2) 及 01 audit/growth (1)，[任意一段 (3)](contact/amplify.md) 给两场在同一外尾 $Q_R\setminus Q_s$ 上的中心响应都与 $p_R/p_s$ 可比。此处常数不沿 $R/s$ 累乘。还需排除整个无界源，亦未把首根接触都化为孤立接触。
