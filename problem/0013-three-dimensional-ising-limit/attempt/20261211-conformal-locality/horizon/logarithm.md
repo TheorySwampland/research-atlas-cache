@@ -1,5 +1,7 @@
 # 窄角响应逃到高角频时的对数上界
 
+见[本目录的结论范围](README.md)及[随尺度变化的相位校正](carrier.md)。本页只估计未作相位校正的远角频。
+
 采用 07 的[窄角读数 (1)–(3)](../../20261211-ising-c4-07-radial-comparison/massless/ray.md)与[角频尾 (1)–(3)](../../20261211-ising-c4-07-radial-comparison/massless/angle.md)的候选输入。极限的反向限制另用该端[普通角投影消失 (1)–(2)](../../20261211-ising-c4-07-radial-comparison/massless/vanish.md)。使用同一条实际切线 $X$ 为源，$X_\delta=\sigma_{\log\delta}X$ 为目标。端点 $\delta\downarrow0$ 不是先在一份已知的尺度协变场中作变换。下文只需增广网的楔对偶、局域循环性、应力能量界及所引光线公式。若前件只在翻号偶空间中已知，以下取同一扇区。
 
 ## 结论
