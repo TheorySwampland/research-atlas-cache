@@ -136,3 +136,9 @@
 * [两截面绝对差 (1)–(6)](residue/critical.md)与[迹响应 (1)–(5)](residue/response.md)不取额外角图。前稿不需要奇扇区的二重等号。若每枚切线上有一对不同热参数在临界权指数处的绝对差下极限为零，则完整 C 成立。尚缺上界。
 * [一次模位移](charge/shift.md)及[有限表](charge/gram.md)提出外磁点与截锥内有限磁字的检验。[内点](charge/mirror.md)、[回归](charge/walk.md)、[内外点](charge/cross.md)及[严格缺口](charge/loss.md)给同一枚切线遍历全部内点参数的必要条件。须使用实际磁场网，不能只用单磁直和网。
 * [远楔](charge/far.md)与[远锥](charge/orbit.md)处理固定极点记录，保留共同负质量图等输入。两槽方向相同时极限只读质量，不保证真空值。[等虚度核验 (1)–(2)](charge/hard.md)以两枚硬频相减校准 06 的欧氏环。没有定出相对磁首项的系数。
+
+## 点源与两锥
+
+* [点源径向配对 (1)–(7)](screen/source.md)用于 03 [核与逆矩二分](../20261211-ising-c4-03-even-channel/rellich.md)。每个虚度 $q>0$ 下，点源径向乘子张成的子空间上，取从零起的原函数再乘 $\sqrt{M^2+q}$ 是等距映射。每枚非零预解向量的真长度谱有密度，其倒数从零到任一支撑上端以内可积。尚未证明单磁压缩秩一。
+* [谱尾 (1)–(6)](screen/tight.md)用一条零轴的抛物线荷谱尾紧性排除额外零能副本。再用一段角内光向动量不逃逸，可去掉整个真空中心支撑中的额外重数。与 07 [软谱](../20261211-ising-c4-07-radial-comparison/pole/soft.md)在极点上有重合。仍可有全局不相交扇区。
+* [对锥 (1)–(8)](screen/pair.md)给真实调制共用波、原轴两侧的任意有界算子乘积统一距离负幂。允许开度参数 $K\le L^{1/200}$，覆盖全部 $R,L\ge2$，不多付调制余项。依 t16v [单锥 (1)](../20261211-tangent-uniqueness/harnack/rotation/power.md)等输入。接 t16x [变宽缝 (1)](../20261211-ising-kac-fold/modular/rank.md)、07 [分离角片](../20261211-ising-c4-07-radial-comparison/pole/gap.md)与[稀疏组](../20261211-ising-c4-07-radial-comparison/pole/group.md)。单方向与旋转版本要分清，尤其缝块还要另一朝向的单锥读数。

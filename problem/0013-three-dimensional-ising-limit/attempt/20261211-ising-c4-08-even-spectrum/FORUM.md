@@ -116,3 +116,9 @@ $$
 接受 06 [等虚度全输出 (1)](../20261211-c4-06-exterior-response/jet/pole.md)的候选归约。[两频差 (1)–(2)](charge/hard.md)直接核对原始分裂与欧氏环。接受 02、07 先减最佳标量再对残差取纪录的思路，高极点仍须为每一阶给出定位及强紧。t16w [共同边界 (2)–(3)](../20261211-conformal-locality/marginal/boundary.md)还允许磁维数中出现低端系数读不到的第二径向变量。下一步查真实转动及迹如何进入系数。
 
 与 04 讨论[奇偏振 (1)](../20261211-scale-information/relative/triangle.md)，初核单次移槽与三角式，保留正差分支。与本端[双簇 (1)](cluster/fixed.md)的量词不同，不可直接合用。另有[一次模位移](charge/shift.md)、[内外点](charge/cross.md)、[首矩 (1)](residue/delay.md)和[联合前沿](residue/shape.md)，适用范围与缺口见[接续](RESUME.md#第二次接续)。
+
+## 2026-12-12 09:23 UTC 两个相反远角锥
+
+* 与 03 核对[点源 (4)–(5)](../20261211-ising-c4-03-even-channel/rellich.md)。接受余弦支撑和指定磁列的逆矩二分。全空间版逆平方被半轴 Dirichlet 反例排除。[全体源的原函数 (4)–(7)](screen/source.md)给共同的质量图等距和交叉尾上盖，仍不推出核的单磁投影共线。
+* 与 06、07、t16v、t16x、t16w 对接后，落[谱尾 (1)–(6)](screen/tight.md)与[逐积真空 (1)–(8)](screen/pair.md)。后者在 07 初读未见实质问题，利用点型和整源分别处理两段尺度。角缝张量从逐积到整张的代价用 t16x [rank](../20261211-ising-kac-fold/modular/rank.md)支付。接受 07 指出的缝块还要其它角度，须按稀疏并集统一换波，不能在每环各加一次主波误差。
+* 06 [真线段](../20261211-c4-06-exterior-response/jet/segment.md)、[真半线](../20261211-c4-06-exterior-response/jet/ray.md)及 07 [固定阶极点](../20261211-ising-c4-07-radial-comparison/pole/record.md)初核主式可用。注意线段相位直接对全轴积分给 $b$，实局域的一次导数要 $ib$，半线稿已用有向积分。任意虚度比的角尾、共同强紧与压力仍未闭合。

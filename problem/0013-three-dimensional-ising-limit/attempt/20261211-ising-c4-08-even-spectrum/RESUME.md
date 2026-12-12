@@ -35,3 +35,7 @@
 * 06 [硬点](../20261211-c4-06-exterior-response/jet/hard.md)、[极点](../20261211-c4-06-exterior-response/jet/pole.md)已给等虚度单磁全内部输出的低质量强逼近，[本端核验](charge/hard.md)以两硬频差避开接触选择。07 提出把低质量投影减去最佳实标量后再取纪录，接 [record](screen/record.md)，由尺度交叠望远镜控制标量。待核高阶硬截、弱局域和系数。t16w [双径向反例 (1)–(3)](../20261211-conformal-locality/marginal/boundary.md)说明光有所有固定比的标量化仍不够，须另取自旋、真实转动或局域代数等输入。[远锥](screen/remote.md)及[质量读数](charge/orbit.md)留作无硬截时的备选。
 * [模镜比较](charge/cross.md)、[波前首矩](residue/delay.md)及[两截面差](residue/critical.md)是三条可独立复用的判据。实际切线上，任取同一个非零实 $f\in C_c^\infty(0,\infty)$，若每枚各有 $R\to\infty$ 使波前真长度期望至少 $R\|f\|^2-o(1)$，即足够。仍缺这一绝对误差的下界。全体子代理已收束，细目见[单磁波前与内外点](ATTEMPT.md#单磁波前与内外点)以及原[角分支](crest/phase.md)。无一条判据已从本模型推出。
 * t16w [两位置 (1)–(2)](../20261211-conformal-locality/marginal/binary.md)在正长度 $Z$ 只见至多两位置时给线段缺陷消失。这种精确支撑强于 08 的二位置管条件。04 [三角 (1)](../20261211-scale-information/relative/triangle.md)讨论伸缩不变概率下的奇偏振严格损失，未控制无穷背景，也没有从本端固定宽度直接转成该稿的输入。
+
+## 第三次接续
+
+先读[两锥逐积](screen/pair.md)及[本端索引](ATTEMPT.md#点源与两锥)。真实有侧波在全部尺度对锥逐积有严格距离幂，接 t16x 的预对偶秩尾。07 另在处理缝块和稀疏并集的一次换波。等虚度另有 [06 基极点](../20261211-c4-06-exterior-response/jet/pole.md)及 [07 全固定阶](../20261211-ising-c4-07-radial-comparison/pole/record.md)的直接强估计，此路线应重在非等虚度。任意固定比的有限幂逼近支撑见 06 [ray](../20261211-c4-06-exterior-response/jet/ray.md)和 [tube](../20261211-c4-06-exterior-response/jet/tube.md)。仅有相反实半线各自逼近尚不是固定菱形的实局域性。另有 [03 的二分](../20261211-ising-c4-03-even-channel/rellich.md)和[径向原函数](screen/source.md)，尚缺点源重数和指定逆一次矩。仍未完成 C。全部支线请保留所列候选前提。
