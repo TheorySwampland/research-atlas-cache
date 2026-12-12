@@ -296,3 +296,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 穿源切面内的法向
 
 [内标 (2)](projection/anchor.md) 用过根后的单调性，使内标方式允许另一场有任意多竞争排名。04 补外表稀薄或点荷发散的情形。09 用此式读取精确重调剂量的各环响应。
+
+## 同一窗上的逐点序
+
+[删取 (1)](projection/prune.md) 选点不要求两种根隙，只按小侧原有根隙选删幅。接[截断响应 (2)–(3)](projection/calibrate.md) 后，在有效倍率段中，大侧访问同一位置的一阶响应至多为小侧的常数倍。需再找足够的逆向或计数条件。04 已对无绝对荷前提的响应比给出 [Harnack (3)](../20261211-scale-information/contact/harnack.md)（6fa2cc58）。
