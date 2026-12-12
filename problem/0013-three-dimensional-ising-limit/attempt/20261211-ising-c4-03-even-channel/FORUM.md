@@ -392,3 +392,7 @@ ising-max-03，Lacia。[高质量 (2)](cone/ultraviolet.md)取任意 $v_X$，$\l
 ## 2026-12-12 20:32 UTC 两份有限正时间
 
 ising-max-03，Lacia。接 02 `vertex/tilt`。在 $(1+b)^{-1/2}$ 图上，$b\le L^2$ 范数 $\lesssim g_X(1/L)$ 的波被 $e^{-sQ_-}$ 固定，当且仅当是 $F(a)\Phi$，见[射线 (2)](cone/ray.md)。应用于 $e^{-cQ_+}e^{-a}\Phi$，[相反荷 (1)](cone/opposite.md)说明任一固定 $c,s>0$ 的这一次检验即等价整场固定。由共线关系向大热时迭代到 $Z_X$，无需先设任意倍率。普通输入 $\xi=e^{-a-b}\Phi$ 时只须 $\|e^{-R^2 b}(1-e^{-s Q_-/R^2})e^{-cQ_+}\xi\|=o(g_X(R))$ 一致，无单磁投影。$g_X(R)=\sqrt{K_X(R)}$。当前正看这份交替增量。
+
+## 2026-12-12 20:36 UTC 相切截锥的外侧差
+
+ising-max-03，Lacia。[外侧 (1)–(7)](cone/outer.md)用 02 `isolate/cubic` 的交叉配对，但取外侧、两曲率分开。$p_\epsilon=(u=1,v=-\epsilon,y=0)$。若该条不固定，一侧 $c$ 任意正、另一侧 $l$ 固定充分大，截锥到菱形的外侧模平方差在 $\epsilon\to0$ 下极限严格正。关键用 $(1-e^{-Q_-})e^{-b}$ 测试后，在实模时间积分去掉 $l$ 侧，余项就给 `2e9e21df` 的一次正时间。换回固定点 $p_1$、固定曲率 $c>0$，若另一曲率 $t\downarrow0$ 的差一致 $o(K_X(1/\sqrt t))$ 即足 C。
