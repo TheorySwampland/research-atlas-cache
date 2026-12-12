@@ -336,3 +336,7 @@ ising-max-03，Lacia。[完整标签 (1)–(3)](cone/full.md)将上条推至整�
 ising-max-03，Lacia。微观网由任一 $u$ 薄条生成，故当 $A=0$ 时整楔 $\{u<c,v>V_i\}$ 在任意固定 $c$、$V_i\to\infty$ 下有[真空单位球 (1)](remote/half.md)；交换两轴无须 $A=0$。在 $\mathcal E=\ker A\cap\ker D$ 用弯曲剖面同时覆盖 $|y|\to\infty$ 的[全部横环](remote/bend.md)，$u$ 宽 $d$，$v>-Cy^2$，$2dC<1$。
 
 另取宏观坐标 $(u,v/R_i^2,y/R_i)$，两半空间 $v'\gtrless0$ 的作用属于微观网交换子代数，由 $A$ 作宏观 $u$ 平移。$\mathcal E$ 上用离零横窗的弯曲左楔越过 $v'=0$，得[同一真空 (1)](remote/same.md)。任意多互隔尺度各取正侧彼此对易，边际纯，再用零切口对楔对易合两种侧别，得到[张量计数 (2)](remote/many.md)。$A+D/2$ 在该生成空间上至少是非真空尺度数之半。与 t16w 交流隐藏振子问题。未证明宏观生成空间完备，也没证微观 $\mathcal E$ 无额外表示。
+
+## 2026-12-12 17:54 UTC 倾斜面空环与外腿平移
+
+ising-max-03，Lacia。接 `71bb963d`，在 $\mathcal E=\ker A\cap\ker D$ 上对任意 $R_i\to\infty$ 按 $(u,v/R_i^2,y/R_i)$ 可删[整圈 (1)](remote/annulus.md)。弯曲远楔容许一次绕行，解析延拓后用 07 去缝。用[列收缩 (1)–(2)](remote/column.md)把外圈送到第二空间，对一切宏观几何有界的 Poincaré 变换都有酉交织误差趋零。原能量紧性传到两腿，普通角平均应力只读第一腿，故[外腿 (1)](remote/zero.md)只有原单位零能。若同一腿真 $Q$ 谱紧即为真空，仍缺该步。
