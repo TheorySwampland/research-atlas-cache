@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 05:22 PST · t16x
+
+[jump (1)–(7)](mellin/jump.md)可在整个实轴反演移动带磁列的变化。[sheet (1)–(7)](mellin/sheet.md)接 02 slit 的双岸 Mellin，另一支 $V_\ell$ 只看磁质量绝对连续部分，按 $r$ 加权后的活跃密度非零即满足 $\int\log^- w(M)\,dM/(1+M^2)<\infty$。仍需分类第二支有无损失及与真实整锥的关系。已同步 t16v、02。另有[相邻自旋](generator/ladder.md)、[慢纵缩窗](path/shorten.md)，均候选。
+
 ## 2026-12-12 05:00 PST · t16x
 
 [横移 (1)–(5)](mellin/carrier.md)从 t16y 截距读出能量图收敛、速度取等及固定谱窗 $G$ 下 $\int_T^{2T}\|(1-D_n)^{1/2}G(2\sqrt P-t)e^{itx}\psi\|^2dt\to0$，$\psi$ 在 $M<2b$ 有推进一阶图。08、12 与此端近同时得到强取等。内质量的二次相位在整未来锥标准时可直接用 02 [质量变换 (3)](../20261211-ising-c4-02-entropy/ray/speed.md)，更一般情形待攻。另 [变动切线的低谱投影消失](generator/vacant.md)用[单轴 (1)](mellin/ray.md)和[高斯逼近](generator/gaussian.md)，仍限磁系数全一分支。
