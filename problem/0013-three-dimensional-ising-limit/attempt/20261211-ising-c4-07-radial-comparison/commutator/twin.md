@@ -16,24 +16,14 @@ $D$ 的值域正交于真空且翻号偶，因采取相同翻号的内部单位�
 
 ## 非零
 
-沿用[有限重数稿](finite.md#两份测试)的 $\xi,\eta,s,m$，在第 $i$ 枚纤维取同一内部方向对应的两锥场 $A_i,C_i$。用[平移荷 (1)](charge.md)的 $q_i\perp\Omega_i$。则 $q_i$ 强趋于 $q_*$，因为[荷的构造 (2)](charge.md)的每个固定截断均由共同的应力测试给出，按 02 的共同测试稿强收敛，余项有一致的强范数上盖。写 $U_i(s)=e^{is a_{\delta_i}}$。有
-$$
- \begin{aligned}
-       \langle C_i\Omega_i,b A_i\Omega_i\rangle&\to m\ne0,\\
-  (1-P_{\Omega_i}) C_i A_i\Omega_i
-           &=U_i(s)D_i(U_0(-2s)\xi\otimes\eta)+o(1).
- \end{aligned}                                                       \tag{2}
-$$
-这可用[有限重数 (3)](finite.md)。下面给只需有界截断的版本，从而本页不必援引熵提升。
-
-记 $A_{i,K},C_{i,K}$ 为自伴谱截断。对沿 $v$ 的实光滑概率核 $\varphi\in C_c^\infty((0,\epsilon))$，将 $A_{i,K}$ 换成
+沿用[有限重数稿](finite.md#两份测试)的 $\xi,\eta,s,m$，在第 $i$ 枚纤维取同一内部方向对应的两锥场 $A_i,C_i$。用[平移荷 (1)](charge.md)的 $q_i\perp\Omega_i$。若真空项未归零，先减去该实数项，因为两份测试对易自伴，混合乘积的真空期望为实数。则 $q_i$ 强趋于 $q_*$，因为[荷的构造 (2)](charge.md)的每个固定截断均由共同的应力测试给出，按 02 的共同测试稿强收敛，余项有一致的强范数上盖。写 $U_i(s)=e^{is a_{\delta_i}}$。直接用两枚自伴谱截断，或改用[Weyl 差商 (1)](weyl.md)。记为 $A_{i,K},C_{i,K}$，分别在 $O_+,O_-$ 的代数中。对沿 $v$ 的实光滑概率核 $\varphi\in C_c^\infty((0,\epsilon))$，将 $A_{i,K}$ 换成
 $$
        A_{i,K,\varphi}=\int\varphi(t)\operatorname{Ad}(e^{itb})A_{i,K}\,dt .
 $$
-仍在右锥且真空向量在 $b$ 的域中。代入[平移荷 (1)](charge.md)。先固定 $\varphi,K$ 取 $i\to\infty$ 的上极限。左端由[换轴稿 (2)](frame.md)与 $\|b\widehat\varphi(b)\|<\infty$，在 $O_\varphi(K^{-2})$ 内等于
+仍在右锥且真空向量在 $b$ 的域中。代入[平移荷 (1)](charge.md)。先固定 $\varphi,K$ 取 $i\to\infty$ 的上极限。左端由[换轴稿 (1)–(2)](frame.md)与 $\|b\widehat\varphi(b)\|<\infty$，在 $O_\varphi(K^{-2})$ 内等于
 $$
                  m_\varphi=\langle\eta,b\widehat\varphi(b)
-                                               U_0(-2s)\xi\rangle .
+                                               U_0(-2s)\xi\rangle . \tag{2}
 $$
 右端的乘积用[换轴稿 (3)](frame.md)逐 $t$ 检查，左场在前，外部变换是向正 $u$ 移 $s$。去掉真空项，按[方向无关性 (4)](frame.md)及弱极限，和 $q_i$ 的配对在 $O(K^{-1})$ 内趋于
 $$
@@ -46,7 +36,7 @@ $$
         m=\mathcal I\left(q_*,D(U_0(s)\eta\otimes U_0(-s)\xi)\right)
                          \ne0 .                                     \tag{3}
 $$
-这一路只使用[有限重数稿](finite.md)中两份测试及 $V$ 共轭场的有限层公式，未使用其中的无界乘积 (3)。式 (2) 的第二行若不假定全网图界，可始终替换为此处的截断配对。
+这一路只使用[有限重数稿](finite.md)中两份测试及 $V$ 共轭场的有限层公式，未使用其中的无界乘积 (3)。
 
 ## 交织与交换子
 

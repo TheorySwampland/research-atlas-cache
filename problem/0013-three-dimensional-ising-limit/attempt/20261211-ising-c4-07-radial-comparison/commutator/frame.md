@@ -1,6 +1,6 @@
 # 双腿的方向无关性
 
-本端 ising-c4-07，Lacia。候选推导。用[单原子场](generator.md)、[同向两波的乘法 (5)](../chart/ray.md#两种乘法一致)和[双无质量平移](pair.md)的记号。假设 $\mathcal H_{1,X}\ne0$。选翻号确定且楔模共轭实的内部单位向量 $c\in\ker\kappa_X$，采用[零质量壳排除](../massless/fiber.md)及其[无奇偶版本](../massless/energy.md)。实际只需 $c$ 不含零质量。令 $X_\delta=\sigma_{\log\delta}X$，沿 $\delta\downarrow0$。以下只用有限计数层上的场和其有界谱截断，不依赖全网半阶图界。
+本端 ising-c4-07，Lacia。候选推导。用[单原子场](generator.md)、[同向两波的乘法 (5)](../chart/ray.md#两种乘法一致)和[双无质量平移](pair.md)的记号。假设 $\mathcal H_{1,X}\ne0$。选翻号确定且楔模共轭实的内部单位向量 $c\in\ker\kappa_X$，采用[零质量壳排除](../massless/fiber.md)及其[无奇偶版本](../massless/energy.md)。实际只需 $c$ 不含零质量。令 $X_\delta=\sigma_{\log\delta}X$，沿 $\delta\downarrow0$。以下只用有限计数层上的场和其有界谱截断，不依赖全网半阶图界。也可直接采用 [Weyl 差商 (1)](weyl.md) 替换全部谱截断及有限层乘法。
 
 ## 单腿换轴
 
@@ -83,6 +83,6 @@ $$
         \|(D_\delta^r-D_\delta^{gt})(x\otimes z)\|
                        \le C_{\xi,\eta}/K .
 $$
-这里 $x=U_0(r)\xi,z=U_0(gt)\eta$，$x,z$ 可独立遍历相应标准实空间。两腿的交换用了 $D_\delta\Sigma=D_\delta$。因推进、保 $n$ 的剪切及其乘积的交织精确，$D_\delta^r=D_\delta,\ D_\delta^{gt}=D_\delta^g$。令 $K\to\infty$。两个实空间的复张成都稠密，且各算子范数一致有界，得到 (4)。保 $n$ 射线的情形直接用精确交织。
+这里 $x=U_0(r)\xi,z=U_0(gt)\eta$，$x,z$ 可独立遍历相应标准实空间。两腿的交换用了 $D_\delta\Sigma=D_\delta$。因推进、保 $n$ 的剪切及其乘积的交织精确，后者用 $bY$ 是全位置测度的一阶矩，故剖面交织逐点截断即可，$D_\delta^r=D_\delta,\ D_\delta^{gt}=D_\delta^g$。令 $K\to\infty$。两个实空间的复张成都稠密，且各算子范数一致有界，得到 (4)。保 $n$ 射线的情形直接用精确交织。
 
 对纯平移可用[双无质量平移 (1)](pair.md)。也可完全避开半阶提升。在以上比较中让一楔额外平移 $a$。选不平行的同一 $m$，先限 $a$ 使 $W(m,n)+a\subset W(m,n)$，两个截断仍然对易，故 (4) 对该平移乘前面的换轴成立。已有纯换轴的结论，消去该换轴得该平移的结论。此类平移包含开锥，用差可得任意平移。严格地，满足 (4) 的固定群元对乘法和逆封闭，按定义展开并用酉性即可。故此证明只需 (1) 中两平移的普通范数版本。

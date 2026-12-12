@@ -33,7 +33,7 @@ $$
                       i\overline{h_\varphi(e^s l_y)}\right)
                                              \beta_s(C)\Omega .
 $$
-复参数取 $-\pi/2\le\Im s\le0$，和号内改用上述下半平面延拓在 $e^s l_y$ 处的值。该函数在下半平面绝对值至多 $C_\varphi |z|$，由零邻域解析、有界光滑边值的 Cauchy 积分和远处衰减。故算子和按 $\operatorname{Dom} b$ 有 $C_\varphi e^{\Re s}b$ 的上盖，给出图连续的向量延拓。把 $B$ 谱压到任一有界带，按边界解析唯一性该延拓等于相应的复推进；再穷尽带得到闭算子 (1)。在 $z=-i l_y$ 时，(1) 的实核由 $i(-i)=1$ 给出。另对 $A\in\mathcal N$，
+复参数取 $-\pi/2\le\Im s\le0$，和号内改用上述下半平面延拓在 $e^s l_y$ 处的值。该函数在下半平面绝对值至多 $C_\varphi |z|$，由零邻域解析、有界光滑边值的 Cauchy 积分和远处衰减。故算子和按 $\operatorname{Dom} b$ 有 $C_\varphi e^{\Re s}b$ 的上盖，给出图连续的向量延拓。把 $B$ 谱压到任一有界带，按边界解析唯一性该延拓等于相应的复推进。再穷尽带得到闭算子 (1)。在 $z=-i l_y$ 时，(1) 的实核由 $i(-i)=1$ 给出。另对 $A\in\mathcal N$，
 $$
             \Delta^{1/4}D A\Omega=D_+\,\Delta^{1/4} A\Omega.
 $$

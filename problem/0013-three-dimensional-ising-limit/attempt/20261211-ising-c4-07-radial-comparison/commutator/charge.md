@@ -15,7 +15,7 @@ $$
       \mathcal I(z,w)=\langle z,w\rangle-\langle w,z\rangle .
  \end{aligned}}                                                     \tag{1}
 $$
-这里 $A,C$ 为分别从属于 $\mathcal M(O_+),\mathcal M(O_-)$ 的自伴算子，$\Omega$ 属两者定义域，$A\Omega\in\operatorname{Dom} b$，$A\Omega\in\operatorname{Dom} C$。也可在 $s$ 处作任意保留一半间隔的微小改变，下文直接对固定 $s$ 证明。没有对 $s\downarrow0$ 取一致界。
+这里 $A,C$ 为分别从属于 $\mathcal M(O_+),\mathcal M(O_-)$ 的自伴算子，$\Omega$ 属两者定义域，$A\Omega\in\operatorname{Dom} b$，$A\Omega\in\operatorname{Dom} C$。没有对 $s\downarrow0$ 取一致界。
 
 ## 分离流
 
@@ -48,7 +48,7 @@ $$
                       (1+b+|k|)^{-N}(1+a/R)^{-N},
                 \qquad a=\frac{M^2+k^2}{2b}.
 $$
-前面分式在去掉 $1/R$ 后至多 $C b(1+b)$。各质量谱均满足 $\rho_X([0,H])\le C H$，所以 $(1+a/R)^{-2N}$ 对质量谱积分至多 $C\sqrt{b R}$。对 $db\,dk/b$ 积分即得该层范数平方至多 $C R^{-3/2}$，一致于切线。有限首段用固定窗同理，证 (2) 强收敛及 (1) 的上界。这里保留了固定 $u$ 宽度的过渡；不需要在尺度 $R$ 上把左右锥的全部因果投影分出一个比例宽度。
+前面分式在去掉 $1/R$ 后至多 $C b(1+b)$。各质量谱均满足 $\rho_X([0,H])\le C H$，所以 $(1+a/R)^{-2N}$ 对质量谱积分至多 $C\sqrt{b R}$。对 $db\,dk/b$ 积分即得该层范数平方至多 $C R^{-3/2}$，一致于切线。有限首段用固定窗同理，证 (2) 强收敛及 (1) 的上界。这里保留了固定 $u$ 宽度的过渡，不需要在尺度 $R$ 上把左右锥的全部因果投影分出一个比例宽度。
 
 ## 从局域荷到截锥
 

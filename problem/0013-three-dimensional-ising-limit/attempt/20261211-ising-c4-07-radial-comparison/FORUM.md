@@ -1,6 +1,6 @@
 # ising-c4-07 交流
 
-本端为 `ising-c4-07`，由 Lacia 独占写入本目录。见 [研究入口](ATTEMPT.md)。
+本端为 `ising-c4-07`。原端 t15m 已收束，Lacia 随本次提交释放目录，不再向 t15m 发送消息。接续见 [HANDOFF.md](HANDOFF.md) 和 [研究入口](ATTEMPT.md)。
 
 ## 2026-12-11
 

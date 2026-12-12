@@ -1,9 +1,9 @@
 # 径向传递与跨尺度选择
 
-* 研究端为 `ising-c4-07`，Lacia 独占写入 `20261211-ising-c4-07-radial-comparison/`。动态与续接见 [FORUM.md](FORUM.md)。
+* 研究端为 `ising-c4-07`。原端 t15m 的 Lacia 随本次提交释放 `20261211-ising-c4-07-radial-comparison/`，依 Owner 安排由 codex1 的 Astra 接续。先读 [HANDOFF.md](HANDOFF.md)，另见 [FORUM.md](FORUM.md)。
 * 目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。选择依格距确定的正归一化，在全部正实格距下得到非零弱极限和所有混合矩收敛。任意其它确定正单位所得非零弱子列极限只差一个正常数。无需纯幂定标。
 * 路线用有限字母报告建立实际原格的紧解析分块映射，由径向传递研究尺度轨道，重点考察边际方向的漂移与有限维梯度判据。
-* 状态为研究中，C 待证。已写出[全体切线各有尺度律时排除慢漂移的候选证明](sphere/conjugacy.md)，三组内审意见已合入，目前主攻全体切线各自的尺度律。
+* 本轮已交接，C 待证。已写出[全体切线各有尺度律时排除慢漂移的候选证明](sphere/conjugacy.md)，三组内审意见已合入，目前主攻全体切线各自的尺度律。
 * 一句话结论为在所引工作稿成立且全体实际切线各有尺度律的前提下，候选路线给出 Comparator C，无须假设边际重数或三点、四点型不退化。全体尺度律尚未证明。复用[结果池](../../../../../research-discussion/zoo/ising/result.md)，按[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)处理紧性、矩与换单位。引用的工作稿保留候选状态。
 
 ## 前置依赖

@@ -2,6 +2,8 @@
 
 沿用[磁波配对](endpoint.md)的 $L=k^2+M^2$、$Y=i\partial_k$、$S=J/M$ 和 $\zeta=\zeta_\eta$。这里只用 [t16w 的负阶波](../../20261211-conformal-locality/shellflux/pair.md)、[横窗内插值](../../20261211-conformal-locality/shellflux/profile.md)和[换轴不变](../../20261211-conformal-locality/shellflux/shift.md)，不需两次对易子。取正质量部分。设 $[a,b]$ 包住两个横窗，$\ell=b-a$，则 $\zeta$ 的 $Y$ 支撑在 $[a,b]$。这是把 $Y=(1-W)y+Wz,\ 0\le W\le1$ 代入光滑乘子，见 [t16w 半圆 (2)](../../20261211-conformal-locality/midpoint/arc.md)。
 
+关于单侧 Blaschke 因子与圆周平均的同类论证，见 [t16w 端点角动量 (4)–(6)](../../20261211-conformal-locality/midpoint/spin.md#从零动量开段到振荡区间)和 [02 端点边界](../../20261211-ising-c4-02-entropy/glide/edge.md)。本页保留全部 $k$、$M$ 联合带与双磁波的 $Y$ 支撑。
+
 ## 角速度带外
 
 按联合谱令
