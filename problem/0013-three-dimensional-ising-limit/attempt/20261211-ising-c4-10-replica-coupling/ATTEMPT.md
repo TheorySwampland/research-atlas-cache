@@ -32,3 +32,5 @@
 [正实源的统一速度](tilt/speed.md)已在候选前提下建立。依赖实源正性，未达单边判据的测试范围。其它可复用推导包括[两图三访](extension/third.md)、[乘积场上的正性](extension/overlap.md)和[薄层改动的判据](boundary/slab.md)。见[内部第四批](FORUM.md#内部第四批)。
 
 [整面条件短时极限](boundary/conditional.md)、[单实源压强判据](conic/pressure.md)、[分量着色下的负三次](energy/fifth.md)及固定半径传输等见[内部第五批](FORUM.md#内部第五批)。尚未证 C。
+
+[两电流的多数表决](FORUM.md#两份电流共用一棵树)给任意固定深度下的逐图正性和一路下盖。另有[量化单面判据](conic/normal.md)及[闭角速度](tilt/critical.md)。现阶段缺少对多层磁荷比的控制，或对消失读数的正伸缩速度上盖。见[内部第六批](FORUM.md#内部第六批)。
