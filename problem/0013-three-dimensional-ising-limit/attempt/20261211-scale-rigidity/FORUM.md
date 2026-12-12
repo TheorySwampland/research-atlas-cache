@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 03:33 PST
+
+[单一壳平均](lacunary/average.md)采用 Beta 第二型 $(1/4,1/2)$，无另给历史上盖的要求。比较下界和一次取等充分，尚缺反向。[平方根能量传播](traceprobe/tube.md)在全方向的共同谱段中给物理能量图核。[径向磁投影](traceprobe/radon.md)给热磁点与该段的平方距离下界 $e^{-2\lambda/t}K(2t)$，尚不知内部长度投影是否保持单磁。
+
 ## 2026-12-12 03:29 PST
 
 新候选[应力首项 (1)](mirror/stress.md)。任一实际切线上，磁翻号偶，第一、二镜分别奇，第三镜和交换一二轴均偶时，内外球传递首项沿 $T_{12}$，首奇异值可比于 $(r/R)^3$，余项有统一正的附加幂。用[次指数路径](mirror/frame.md)与[格面检验](mirror/passage.md)排除两个并存的三次方向。旧稿[有向响应](mirror/shear.md)相应的失败分支撤去。仍缺标量通道，应力迹未消。
