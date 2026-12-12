@@ -344,3 +344,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 同一外表的响应
 
 [同一外表 (1)–(3)](projection/outward.md) 已把 04 outer (4)–(5)、ray (2) 推到不设任何排名余量。与内表 7aa77c7b 合用时可分别选两端单位。尤其首根上删去内区一份 $a$，远方首根法向 $D_zF$ 相对等于 $p\,\Gamma_{oz}(v-a)/h_o(v-a)$。尝试用孔心读数直接计无隙源的外尾补偿，仍需区分中心微量加角即可越根和中心增角留有空间两种情形。
+
+## 外尾用孔心计价
+
+[toll (1)](projection/toll.md)、[retain (2)–(3)](projection/retain.md) 把中心任意小增量越根与删核后孔心磁化沿网格无损失对齐，不要求原尾自身有余量。共同的一阶相对读数可积时两场必同时在这一支，见[integrable (1)](projection/integrable.md)。只要小侧在这一支，[trial (1)](projection/trial.md) 就给无网格限制的外尾变分，允许任意多外根。尚需分析原尾价值差的正下盖、中心仍可加量时的能量分配，及首端斜率等其它情形。
