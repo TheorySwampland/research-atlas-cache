@@ -32,7 +32,7 @@ After extracting a common subsequence, there is a positive measure $\sigma$ on n
 $$
 \lim M_N(t_1,\ldots,t_k)=
 2m\int_0^\infty \prod_{j=1}^k f(t_j+u)\,du
-+\int\prod_{j=1}^k y(t_j)\,d\sigma(y),\qquad k\ge4.
++\int\prod_{j=1}^k y(t_j)\,d\sigma(y),\qquad k\ge5.
 \tag{1}
 $$
 
