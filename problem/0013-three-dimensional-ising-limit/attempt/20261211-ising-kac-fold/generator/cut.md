@@ -76,6 +76,10 @@ $\|\mathbf1_{a\asymp A}H^{(*)}P\|\le C q^C A^{-1/2}$，见本端[两岸差 (2)][
 
 在余下的两磁槽加转移截断 $|\alpha|\le 2q^B,\ |\gamma|\le 2L,\ |\kappa|\le C q^{B+1}$，均在实际矩形为一。乘子 $\widetilde m^\sigma-m^\sigma$ 在 $\alpha_s,\gamma$ 取值，各固定阶单位盒导数由 (3) 统一为任意负幂，因为此时 $|\alpha_s|$ 及换元各阶导数只付固定多项式。反变换的一次范数由二阶 Sobolev 控制，故按平移共轭在磁点型的上盖前乘任意小负幂。$H$ 在 $b\le L$ 上范数至多 $L$。这证明 (2)，选各次 Taylor 阶数在 $B$ 之后。
 
+## 截断宽度的导数
+
+把 $\psi(qu)$ 改为 $\psi(u/r)$，$c/q\le r\le C/q$，$0<c<C<\infty$ 固定。(2)–(4) 一致保持。更可对任一固定整数 $j\ge1$，用 $(r\partial_r)^j\widetilde T_s^\sigma$ 代替 (2) 的 $D_s$，仍成立。确实空间窗改为 $[(-x\partial_x)^j\psi](u/r)$，在零的邻域恒零，频率卷积核的零次矩也消失。按 $qr$ 在紧段的一致 Schwartz 半范数用 (3) 的 Taylor 估计即可。故 07 [四分之一圈](../../20261211-ising-c4-07-radial-comparison/pole/diamond.md)所用的一阶宽度导数在两负图上可取任意预定负幂。
+
 ## 倾楔与两岸
 
 对固定 $0<\nu<1/20$，有某个固定 $C_0,m$，$|s|\le q$ 时
@@ -127,6 +131,8 @@ $$
 ## 仍缺的交换
 
 (1) 只保证磁型与有法向余量的 $C$ 交换。标准证明欲对 $[H,\widetilde T^\sigma]$ 作同样交换，需将 $C$ 以实剖面酉共轭后仍能穿过磁型。t16w [点型的晚楔证明][point]明确只保留 $v$ 余量。故截去错误的 $u$ 半线远端及 (2)–(6) 的负幂估计本身不能在 11 [解析接合](../../20261212-ising-11-scale-rigidity/glue.md) 的整条上边主张剖面对易子精确局域。平移 $H$ 至 $u=-\sigma/q$ 也要另证它在磁腿上的费用，因中间 $a$ 可达 $q^2$ 量级。
+
+补记　08 [半圈 (1)–(5)](../../20261211-ising-c4-08-even-spectrum/screen/cross.md)已在未共轭楔交换外加入双对易和半圈的候选处理，控制试腿带对楔 Tomita 图或经推进磨光的版本。需要高法向输入与输出的精细误差时另见 06 [截宽 (1)–(4)](../../20261211-c4-06-exterior-response/jet/slit.md)。
 
 [chart]: ../../20261211-c4-06-exterior-response/jetcheck/chart.md
 [below]: ../../20261211-ising-c4-08-even-spectrum/screen/below.md
