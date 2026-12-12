@@ -68,3 +68,34 @@ $$
 确实在每个区间作谱投影，取模长比较，最后用微分定理。最高角可不计入 (3)，但不能在 (4) 中直接将 $\widetilde\rho_{j-1}$ 写成 $\rho_{j-1}$。
 
 **边界。** (3) 的选取条件仍含 $F_j(B)$。没有把逐阶的倒数可积改成同一 $b/B$ 对全部 $j$ 一致。
+
+## 逆权的质量谱列
+
+接 t16w [逆权 (1)–(3)](../20261211-conformal-locality/disk/inverse.md)、[伸缩乘子 (1)](../20261211-conformal-locality/disk/schur.md)及[零行输出 (1)](../20261211-conformal-locality/horizon/current.md)。在其直积分上取 $y=\log R_j,\ x=-\log M$，伸缩均为平移，Fourier 核为 $e^{-ipy}$。从 $y$ 表示到 $x$ 表示的酉变换记为乘子 $H_j(p)$，静止自旋在后者为常角算子。前者的 $T_j,X_j,N_j$ 也为常角算子，因为它们既与长度又与伸缩对易。用磁系数径向方向 $e_j=a_j/\|a_j\|$，令
+$$
+       h_j(p)=H_j(p)e_j,\qquad
+       F_\delta(p)=2^{ip}\frac{\Gamma((\delta+ip)/2)}
+                                     {\Gamma((\delta-ip)/2)} .
+$$
+对任意 $b(l)=\sqrt{A+B l^2}$，要求根号内在 $|l|\le j$ 非负，有
+$$
+   \boxed{\quad
+      \|b(S)^s h_j(p-is)\|
+       \le |F_\delta(p-is)|\,\|\sqrt{T_j} b(N_j)e_j\|^s
+                        \quad(p\in\mathbb R,\ 0<s<1).
+   \quad}                                                           \tag{5}
+$$
+这里 $h_j$ 从实边向下作解析延拓。证明只用磁系数向量的同次性。
+
+确实，取 $u(y)=e^{\delta y}f(e^y)$，先取 $u$ 光滑紧支。记 $W u$ 为 $u e_j$ 在 $x$ 表示的像。由整数速度 (3) 及本页复窗论证，
+$$
+    \|b(S)e^{-x}Wu\|^2
+       =\|\sqrt{T_j}b(N_j)e_j\|^2
+                        \|e^{-y}(u'-\delta u)\|^2 .
+$$
+故 $W(\partial_y+2)^{-1}$ 在普通及权 $e^{-y}$ 到权 $e^{-x}$ 的二次范数间都有界。第二种情形可先对紧支输入取向右的指数卷积，再光滑截断去尾。其平移乘子 $h_j(z)/(2+iz)$ 在 $-1<\Im z<0$ 有界全纯。具体对紧支两槽取 $e^{-isx}W(\partial_y+2)^{-1}e^{isy}$ 的矩阵元，$-1\le\Im s\le0$ 用三线，实部平移对应 Fourier 频率平移，因而所得乘子满足分布 Cauchy–Riemann 方程。下边界几乎处处有
+$$
+   \|b(S) h_j(p-i)\|
+            = |1-\delta+ip|\,\|\sqrt{T_j} b(N_j)e_j\| .
+$$
+再取 $f$ 在零附近为一且紧支，$Wu$ 仍有 $e^{-x}$ 图，而 $\widehat u$ 在 $-i\delta$ 有单极点。$\widehat{Wu}=h_j\widehat u$ 在 $-\delta<\Im z<0$ 由加权 Fourier 变换及边值唯一性成立，故 $h_j(-i\delta)=0$。$F_\delta$ 在条带内只有这一个单零点，两边模分别为一及 $|1-\delta+ip|$。对 $b(S)^{iz}h_j(z)/F_\delta(z)$ 用三线即得 (5)，增长由 Gamma 比的多项式界控制，$b$ 有零时先给 $A$ 加正数再取极限。没有在条带上边之外取得统一反演，也未由 (5) 上盖 $B_j$。
