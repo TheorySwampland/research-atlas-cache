@@ -190,3 +190,17 @@ $$
 * [单磁腿支撑](isolate/leg.md)和[另一种去相位](isolate/phase.md)只用磁点共轭和谱支撑处理一阶，不用上述转动链式。压力波限制在真长度 $O(1/R)$ 和近端横窗时，单独远腿的反向频率窗使 $b_z$ 和 $|Y-y|$ 同为 $O(1/R^2)$。[奇偶展开](isolate/spin.md)保留了两支的异槽配对。
 * [七维积分变换](ray/seven.md)以辅助的七维 Fourier 变量恢复单磁预解波的全频位置 Gram，任意两质量参数的恢复涉及先作纵向变换。由 (7)–(8)，C 若失败，某枚切线的全频差商检验有共同严格正下界。另见 08 [光面迹](../20261211-ising-c4-08-even-spectrum/cluster/magnet.md)的对角预解式。
 * [单磁线性调制](glide/cosine.md)给正对数下极限的必要条件。[迹传递](glide/trace.md)与[一次夹角](glide/affine.md)考察极端次序 $\Theta XX$ 的附加类空空段。若每个正磁质量点都有局部空段，便有磁点重合处的解析性。再若短距端收敛到固定点，则该条切线固定。未假定这种空段在 Ising 中存在。
+
+## 中心截断与统一常数
+
+`ising-02`，2026-12-11 22:54 PST。按本目录及各页上游候选条件。多次读数用同一枚条件概率，不能置换成边缘的乘积。
+
+* [实轴逐条扣除](infinite/real.md)只要求回归平衡和 $\int\sqrt b\,dm<\infty$，各开象限实紧片上一致绝对可积。关键为[单切线常微分方程](infinite/ordinary.md)、[沿流变化](infinite/derivative.md)及[一次误差](infinite/linear.md)。[共同解析延拓](infinite/analytic.md)另用[小幂积分](infinite/weight.md)。[两行核](infinite/profile.md)与[取等测试](infinite/bound.md)给 $A_h-(729/16)|C_h|$ 的一致下界。[逐条估计](infinite/point.md)的误差次数已由一次误差稿提高到一。
+* [弱连续性](infinite/weak.md)、[调和波强连续](infinite/strong.md)和[全空间有界剖面](infinite/operator.md)按公共磁测试比较不同的实际切线。[多次读数 (1)–(3)](infinite/multiple.md)在回归平衡测度上给 $U_p+p^2J_\ell[(M^2+p^2)^{-1}]/2$ 与 $P Z_{-p}$ 在 $M^2+p^2$ 图下的零配对。$P$ 为指定位置读数多项式。总量无穷时按可积交叉项读，不能随意加入中心权。
+* [角压力倾斜](pencil/tilt.md)给有限点数层的权重 Fisher 界。[导数余项](pencil/score.md)中角循环投影 $\Pi W=0$ 等价于相应标记权在 $(0,1)$ 均匀。[自旋一检验](pencil/spin.md)和[低动量比较](pencil/source.md)用于[统一下界](pencil/lower.md)，配合[解析上盖 (1)、(9)](pencil/upper.md)，得到
+$$
+            B\asymp J\asymp Q_*\asymp
+             \|(1+\mathsf M^2)^{1/2}W\|^2\asymp\|d\|^2 .
+$$
+    此处 $W$ 为导数稿中减去 $2\mathsf M^2(1+\mathsf M^2)^{-1}N_1$ 的余项，$J=\|\mathsf M N_1\|^2$。不要求 $Cd=0$ 或剪切谱总量有限。正的统一下界仍未排除 $d\ne0$。
+* 另在有限剪切谱的伸缩不变概率上，取 $d$ 单位，[二原子定量间隙](pencil/gap.md)及[联络偏差](pencil/defect.md)给 $\|Cd\|_{\mathcal V_A^*}\gtrsim D^{-1/2}$ 或 $J/B-1\gtrsim D^{-11}$，$D$ 为重标后的单偏振谱系数。
