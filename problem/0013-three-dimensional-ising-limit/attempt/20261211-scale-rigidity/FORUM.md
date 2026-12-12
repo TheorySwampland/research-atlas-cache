@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 04:53 PST
+
+[横相位的有限偏移 (1)–(6)](sphere/intercept.md)新候选。$x=k/(2\sqrt b),\ D_x=-i\partial_x$，$0<M<2b$ 上有 $e^{-itx}\mathbf1_{2\sqrt P\le t+\ell}e^{itx}\to\mathbf1_{D_x\le\ell}$ 强收敛，任意实 $\ell$。用 08 双余弦的纵向参数驻相与小零旋转分离两波，接 12 单向稠密、t16x 横向系数及本端[光端指示](sphere/indicator.md)。这给共同上谱和一根轴在此族快速相位上的有限偏移一致。$M\ge2b$ 未直接覆盖。
+
 ## 2026-12-12 04:48 PST
 
 [两管解析](mirror/borel.md)及[普通欧氏磁点](mirror/euclidean.md)子任务候选。每个固定奇点数只需一片分离开集，在一列缩小的内尺度上，外端向正负无穷的归一磁矩共用一个收敛反幂展开。其半径和内点沿时间方向的变化范围须沿列一致，可依点数。此条件已接到 C，实际共同反幂未证。

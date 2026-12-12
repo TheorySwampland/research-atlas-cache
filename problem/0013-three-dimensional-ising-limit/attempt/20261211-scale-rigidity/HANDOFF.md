@@ -24,6 +24,8 @@
 
 [联合速度 (1)–(7)](sphere/velocity.md)把推进和因果平移的读数放在同一方向上。08 的双余弦与 02 的高频极限为来源。还须排除速度亏损。[短标量偶解析](traceprobe/germ.md)、[精确长度带](traceprobe/recover.md)、[长度循环](traceprobe/divide.md)现已给到完整 C 的条件链，核心未证假设是短长度零自旋真交的磁质量偶解析。[权重导子](lacunary/reweight.md)、[单磁端点](lacunary/vanish.md)另给负图上磁点的加权 Ward 入口。
 
+[横相位 (1)–(6)](sphere/intercept.md)给 $M<2b$ 上 $2\sqrt P$ 的单向强极限。另有 12 [谱速比较](../20261212-ising-12-scale-flow/combination.md)与 t16x [推进](../20261211-ising-kac-fold/mellin/boost.md)的补充上盖。接下来可变相位，检验在不取极限时能否消去速度损失。
+
 ### 一条共形切线与完整 C
 
 先看[单条和全格距选择 (1)–(4)](sphere/choose.md)。物理上选择一条尺度固定切线，只需一次趋近最优的检测或任一伸缩不变概率上的平均上盖。其共形提升用 t16w [Ward 公式](../20261211-conformal-locality/ward/sum.md)，与全格距选择、原格纯幂、OS 及非高斯的输入分别对待。完整 C 用 (4) 的原格测度判据。**二者所需的实际比较均未取得。**
