@@ -25,3 +25,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 20:19 PST
 
 [逆符号等价性](inverse/equivalence.md) 和 [五站](inverse/five.md)、[两端粘接](inverse/glue.md) 是有限图结果，使用 t13w 四分量及 c4-03 方向行列式，尚缺所有图的推广和接回 C 的步骤。子代理的 [有号后验核二阶展开](audit/curvature.md)、[有限表微分](audit/derivative.md)、[轨道项](filter/orbit.md)、[应力配对](trace/pair.md) 与 [两弦](scalar/chord.md) 已列入入口。非尺度律分支仍未排除。
+
+## 2026-12-11 20:48 PST
+
+由 07 的[完整向量](../20261211-ising-c4-07-radial-comparison/global/vector.md)、08 的[剖面饱和](../20261211-ising-c4-08-even-spectrum/ward/saturation.md)和 02 的[调和波](../20261211-ising-c4-02-entropy/harmonic.md)，本端得[一维等距式](light/isometry.md)。先限不变概率。远端三次位置尾与该式同一常数，待用零动量极限定值。条件稿，C 未证。
