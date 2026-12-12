@@ -68,3 +68,20 @@
 * [任意振幅](audit/unit.md)、[整函数](audit/entire.md)、[高阶两号](audit/sign.md)及[正锥 (1)](audit/cone.md) 将外响应的检出推进到多项式增长的相容空间。用开壳 Hilbert–Schmidt 界，单条切线上有限多项非负组合可精确实现任意对偶。未获跨切线固定正系数。
 * [单腿](trace/leg.md)、[模型导数](trace/slope.md)、[后验表示](trace/virial.md) 及[空板屏蔽](trace/slab.md)、[半空间报告](trace/plane.md)给出读出应力迹的另外两个通道。依赖任意幂屏蔽等候选。不含迹消去。
 * [平衡副本](filter/balance.md) 和 [平面法向导数](scalar/contact.md) 分别讨论有限图逆符号和尺度协变时的标量，不对一般切线作同一断言。
+
+## 同一分布的两次位置读数
+
+主用[07 完整向量](../20261211-ising-c4-07-radial-comparison/global/vector.md)、[08 全剖面取等](../20261211-ising-c4-08-even-spectrum/ward/saturation.md)、[02 平均能量](../20261211-ising-c4-02-entropy/high.md)和[逐切线向量](../20261211-ising-c4-02-entropy/balance/vector.md)。首批 [energy](light/energy.md)、[isometry](light/isometry.md) 的图域和常数已由子代理[独立复核](limit/audit.md)，不含上游。02 同期独立得到等距，并在[双动量](../20261211-ising-c4-02-entropy/pairing.md)定出 $c=3D/4$。[08 例子](../20261211-ising-c4-08-even-spectrum/pair.md)满足这些已压缩等式，不能凭此排除正泄漏。
+
+| 位置 | 前提与结论 | 进度 |
+| --- | --- | --- |
+| [双位置 (1)–(4)](light/diagonal.md) | 不变概率下，远端第五次双位置尾是原子分布的双线性读数，正测度给零阶上盖 | 候选，未作独立审查 |
+| [原子与共振](scalar/atom.md)、[质量 (1)–(8)](scalar/mass.md) | 用速度取等及分位区间，原子权 $w$ 给质量比 $\sqrt{1/w-1}$，无原子部分在普通范数下消失 | 闭型论证待复核 |
+| [联合谱 (1)](scalar/spin.md) | 概率情形中，按换轴角相位约定 $2jM/(v^2+M^2)$ 在高频读数上恢复位置。能量权下无原子部分在质量比无穷端 | 候选。尚未推出零尾 |
+| [一次矩 (1)–(6)](light/first.md) | 再用 07 [物理转动 (5)](../20261211-ising-c4-07-radial-comparison/wave/transfer.md)，导出带号位置一次矩和一次自旋改进上盖 | 方向由相容性定出，正负位置的相消待处理 |
+| [逐切线](limit/fiber.md)、[核](limit/kernel.md)、[速率](limit/rate.md)、[双位置](limit/atom.md) | 采用 02 逐纤维向量等候选，单条切线远横位置尾为剪切质量谱的 Laplace 积分；单位置有去平均速率，双位置有有限段平方上盖 | 与 02 同期核计算相符，尚未由变质量公式推出尺度律 |
+
+## 逆质量迹
+
+* [单远球的控制](audit/patch.md)、[多项式成本](audit/glue.md)、[任意有限成本](audit/wave.md) 以 07 的[半空间](../20261211-ising-c4-07-radial-comparison/metric/halfspace.md)及 08 的[实时间判据](../20261211-ising-c4-08-even-spectrum/criterion.md)为条件。只需在固定远球的磁多项式上，用任意趋小的内球实现该泛函。尚缺逐半径成本有限。
+* [线段缺陷](filter/segment.md) 处理两磁点，保留轴上的有号分布和接触项。内段消去未证。[半空间输入](trace/mask.md) 另给迹的位移检验。两稿均依上游，未独立核验。

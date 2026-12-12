@@ -29,3 +29,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 20:48 PST
 
 由 07 的[完整向量](../20261211-ising-c4-07-radial-comparison/global/vector.md)、08 的[剖面饱和](../20261211-ising-c4-08-even-spectrum/ward/saturation.md)和 02 的[调和波](../20261211-ising-c4-02-entropy/harmonic.md)，本端得[一维等距式](light/isometry.md)。先限不变概率。远端三次位置尾与该式同一常数，待用零动量极限定值。条件稿，C 未证。
+
+## 2026-12-11 21:00 PST
+
+[双位置尾](light/diagonal.md)读出同一标量概率两次采样的对角分量，[质量分辨](scalar/mass.md)与[自旋联合谱](scalar/spin.md)可对权重进一步分解。[有号一次矩](light/first.md)给 $-\int x\langle B_g,\mu(dx)B_g\rangle=c\int x|g'-2g/x|^2dx/|x|^4$，$c=3D/4$。本式用伸缩不变概率、07 端调和波转动及联合谱等候选。普通能量等距也见 02 端[同期推导](../20261211-ising-c4-02-entropy/high.md)。单切线的无平均普通能量尾见 [limit/kernel](limit/kernel.md)。反波实空间另有[单远球有限性判据](audit/wave.md)。以上均未推出 C。
