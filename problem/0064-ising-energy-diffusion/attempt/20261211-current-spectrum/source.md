@@ -41,3 +41,8 @@ $$
 * Hexagon 站内 [energy diffusion](https://hexagonmath.org/search?q=energy+diffusion)、[tilted-field](https://hexagonmath.org/search?q=tilted-field) 在本次查询均为 0 项。[2612.00535v2](https://hexagonmath.org/2612.00535v2) 讨论无挫折自旋环谱隙。
 * [Žnidarič](https://arxiv.org/html/2505.15521v3) §III.4.2 有同参数数值，[Yi-Thomas 等](https://arxiv.org/abs/2310.06886v2) 是算法比较，[Zanoci–Swingle](https://arxiv.org/abs/2012.11601) 使用开系统。[Ampelogiannis–Doyon](https://arxiv.org/abs/2501.07749v3) 的耗散链下界和 [Chalker–Hahn](https://arxiv.org/abs/2510.02198v3) 的随机大局域维数弱耦合研究与目标有不同的动力学假设。
 * [Chiba](https://arxiv.org/abs/2307.16703) 排除指定范围内非平凡的有限支撑守恒量。该结论本身未排除涨落 Hilbert 空间中的无限平方可和尾。针对 mixed-field Ising、quasilocal charge、Hamiltonian diffusion、energy current 与 hydrodynamic limit 的补查未找到本题的严格联合极限或反例。
+
+
+## 再核
+
+2026-12-12 05:30 UTC 再查官方 HEAD 仍为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`，本题 blob 仍为 `e6085a655fb1db216ea55c6828f8fba2e1a5e180`。本机筛查仍列 #64 为在研。[Cao 的正路径计数](https://arxiv.org/pdf/2012.06544#page=4) 处理倾斜 Ising 链的高频矩增长，其对单个 Pauli 字的正性不能直接用于反射奇的电流差，也不控制零频窗口。[Anand 等的张量计算](https://arxiv.org/abs/2610.40776v1) 给高温输运预测，未提供本题的解析联合极限。继续按原题研究。
