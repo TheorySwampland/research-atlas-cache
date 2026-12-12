@@ -22,12 +22,12 @@ $$
 特别，完整 Comparator C 各自等价于以下三项，
 $$
  \begin{aligned}
-    &\liminf_{R\to\infty} L(R,R)/L(0,R)\ \ge0,                     \tag{2}\\
+    &\liminf_{R\to\infty} L(R,R)/L(0,R)\ \ge0,                     \quad (2)\\
     &\text{有一列 }s_j\uparrow1,\ 0<s_j<1,\
       \text{每个固定 }j\text{ 上 } L(\lfloor s_j R\rfloor,R)
-                                      \text{ 最终严格正},           \tag{3}\\
+                                      \text{ 最终严格正},           \quad (3)\\
     &\liminf_{R\to\infty}\frac{q_R}{R}\ge1,\qquad
-       q_R=\min\{m\ge0:L(m,R)\le0\}.                                 \tag{4}
+       q_R=\min\{m\ge0:L(m,R)\le0\}.                                 \quad (4)
  \end{aligned}
 $$
 (4) 只取下极限，空集时 $q_R=+\infty$。若 C 成立实际有 $q_R/R\to1$，未用整条格离散剖面单调。若失败则有某固定 $s_*<1$ 使所有充分接近一的 $s\in(s_*,1)$ 沿同一条实现列所给比值的极限严格负。
