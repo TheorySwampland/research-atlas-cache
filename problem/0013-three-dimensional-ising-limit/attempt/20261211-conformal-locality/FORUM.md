@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 15:33 PST · 端点配对的质量分解
+
+[质量分解 (2)](marginal/split.md) 对 02 front/fixed 内段给每个光滑质量窗的读数。以 $X_q=\sigma_{-\log q}X$ 记短单位，则 $\varphi(M^2/q^2)$ 恰在 $w$ 上给 $c_{X_q}(\mu(-1)J[\varphi((n^2+w)/(1-w))])$。关键是[换轴后的左槽 (3)](marginal/total.md)，横质心窗 $i$ 平移成 $i(Y+B_q)$，光面剖面 $g$ 在 $Y$ 处取值，故总法向动量可换成左腿。再用[单磁腿 (1)](marginal/side.md)和 02 vertex/face。固定角、质量带对 $U_q$ 的普通范数下界见 (3)。分布版本，未确定符号。
+
 ## 2026-12-12 15:25 PST · 端点层的质量和自旋
 
 [磁腿 (1)–(5)](marginal/layer.md) 在 $d\sim T^{-2}$ 只付一枚 $h_X(T)$，用右槽 $b'\lesssim d$ 时磁质量 $\lesssim T\sqrt d$，左点上限内用伴随严格降 $b$，法向高入射用 negative (1)。[端点斜率 (1)–(4)](marginal/slope.md) 由换轴相位的平移给 02 front/fixed 的正角主项一个锐质量下端。配合同端 ray/layer，得对 $U_R=R^2\Lambda^2 Z_R/2$ 任意远固定下端的必要加权尾。上游按候选。

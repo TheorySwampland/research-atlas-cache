@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [单腿](marginal/side.md) → [总法向动量](marginal/total.md) → [质量分解 (1)–(3)](marginal/split.md) | 02 front/fixed 的内段角响应可插入任意固定的 $\varphi(M^2/q^2)$，在位置比例 $w$ 乘 $c_{X_q}(\mu(-1)J[\varphi((n^2+w)/(1-w))])$。得到实际调和剪切输入的固定质量及角带普通范数下界，任意小幂损失。依赖换轴、端层及全自旋磁首项 |
 | [端层里的软磁腿 (1)](marginal/layer.md) → [单侧斜率 (1)–(4)](marginal/slope.md) | 宽 $d$ 的左端层在 $M\le T$ 上只付 $h_X(T)h_X(T\sqrt d)$。固定左端窗的 $2S/M$ 上限为线段长，故 02 固定测试的正角配对可锐删 $M/R<\sqrt{w/(1-w)}$ 以下任意严格子段。对指定调和压力波给加权下盖，未给普通范数的相同结论 |
 | [两种任意宽度 (1)](marginal/width.md) → [同步收缩 (1)](marginal/nest.md) | 非零开段缺陷要求两点管宽 $\sigma$、一团任意固定比例缩到 $h\le\sigma$ 的谱质量至少 $c/[hK_X(h)\sigma K_X(\sigma)]$。固定迹波的 $2S/M$ 与该团质心可按次序读到相距 $O(\sigma)$，$\sigma\ge R^{-\kappa}$。未得反向上盖 |
 | [有次序的双门 (1)–(5)](marginal/mask.md) | 对任一两点概率及其一侧，可在该侧任意小固定线性自旋区间先投影，再在概率的任意小固定 $W_2$ 邻域读出临界下盖。真实迹波上推出。允许剔除 $M<R^\gamma$，$\gamma<1-\delta_+$ |
