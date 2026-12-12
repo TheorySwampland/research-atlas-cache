@@ -7,7 +7,7 @@
 
 ## 入口
 
-* [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。
+* [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。另有[根方向和大秩交叉检验](work/orientation.md)。
 * [平直张量支](work/flat.md)　主线。[紧支撑制备](work/probe.md)实现所用软变分。[非负模传递](work/flat-mode.md)给单射，[室内常值](work/parallel.md)及其[闭壳检验](work/flux.md)与[分步匹配](work/split.md)给同一像的单根墙约束，[交集引理](work/wall.md)给普通上界。
 
 ## 独立备选
