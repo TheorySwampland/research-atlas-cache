@@ -54,3 +54,10 @@
 * [删键输运 (1)–(10)](deform/transport.md) 与[归一全阶](deform/moment.md) 及[增键分配](deform/balance.md) 给可比图的同方差累积量单调和逐频比较，含传递群的均匀窗。另有[任意纯虚场三阶](deform/third.md)。未实现实际改格距。
 * [角点](cosine/corner.md)、[留数](cosine/residue.md)、[对角阵列](cosine/array.md) 和[倾斜接触](cosine/tilt.md) 给全律识别与差异放大。角点及留数新增步骤已重读。[单个非偶阶倒根幂和](coefficient/power.md) 和[转移概率](coefficient/transition.md) 涉及同一识别问题的实轴版本。
 * [有号管的恢复](polar/recover.md)、[逐盒规定实背景符号](polar/local.md)、[双层交换](bias/swap.md)和[后验识别](bias/scalar.md) 见各子页所引假设，候选。未得真实场的同一极限。
+
+## 第八批
+
+* **[硬钉梯度序 (1)–(6)](polar/order.md)、[稀疏比较 (1)–(8)](polar/comparison.md)、[能量版 (1)–(6)](polar/energy.md)** 在所引长度与首次退出等候选前提下，原格的单向有限常数比较足以决定完整 C。只需检验中心与远处的带场协方差除以零场值，场可限于多组充分分离的点表，单剂量和非对角二点行和皆可任意小。前两稿局部推理独立重读通过。该单向界待证。
+* [逆核源荷 (1)–(4)](riccati.md) 与 [双背景 (1)–(4)](polar/inverse.md) 分别化简 06 端逆二点符号问题与其带场加强。前稿新增步骤已独立重读，后者见[四站余项与五站双背景](polar/four.md)的低阶进展，一般图待证。[任意实方向径向增强](outward.md)有两站反例，不能直接推广实场模序。
+* [两远盒单步](cosine/retreat.md)、[格层差分](cosine/layer.md) 在所引候选上游前提下给任意阶重复正窗的单步严格序，新增步骤已独立重读。多窗与斜率的延伸见[余弦入口](cosine/ATTEMPT.md)，未得紧邻布局的全尺度序。
+* [双层空表](bias/empty.md)、[热方向](deform/thermal.md)、[体积项](deform/volume.md)、[前缀曲率](coefficient/primitive.md) 及[稀疏单步](coefficient/decrement.md) 是不同的实场或首根谱读数。各自前提、失效版本和待证项见[双层](bias/ATTEMPT.md)、[改键](deform/ATTEMPT.md)、[幂和](coefficient/ATTEMPT.md)，留作候选。
