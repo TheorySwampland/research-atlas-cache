@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 23:45 PST
+
+[远端预测的简单过零 (1)–(4)](screen/cross.md)只留一种预测。在任一无尺度律切线上，每个充分小的预定正精度都有一枚正窗使该配对恰好为零、精度导数非零。另有[物理梯度与递增面函数 (1)](lacunary/report.md)，沿用[变密度传递 (1)–(6)](lacunary/tilt.md)。
+
 ## 2026-12-11 23:41 PST
 
 [单标量报告 (1)–(4)](screen/report.md)与[固定精度复制 (1)–(2)](screen/copy.md)把每枚切线是否有尺度律归到同一枚窗、同一次含噪观测的两个配对乘积非负。异号结论在无尺度律的每枚切线上都成立，不用跨切线同向。尚缺在实际模型排除这种异号。
