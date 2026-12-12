@@ -57,6 +57,10 @@
 * [体迹振幅与全范数 (1)–(7)](amplitude.md)　t16y 的单腿积分项 $Y_s(f_h)$ 在两种宽度下均可保留 $a(s)=s^2\sqrt{2\pi\int_s^\infty r b_X(r)dr}$ 的因子。若 $\int_0^1 a(s)g(s)\,ds/s<\infty$，则存在 $\Delta_*$ 使 $(V-\Delta_*\xi)(f_h)$ 的原面全范数平方除 $h g(h)^2\mathcal L_{X_{[h]}}(f)$ 后也收敛至 $(4\pi/3)\int r^4 b_X(r)dr$。在此额外条件下，右楔包含 (H) 即可得尺度律。还缺该可积性或低高度的改进。
 * [低高度的两份上盖 (1)–(5)](decay.md)　若一条切线满足 $a(s)=O(s^\delta)$，$0<\delta\le1/2$，则 $X_{[h]}$ 在 $h\downarrow0$ 时趋于单一尺度协变切线，$g(h)\sim c_X h^{-\Delta}$，且 $\|(V-\Delta\xi)(f_h)\|/g(h)=O_{X,f}(h^{\gamma\delta/(\Delta+\gamma-\delta)})$。这里只用 t16y 的小档压缩幂 $\gamma>0$ 和本端振幅。若 $\int_0^\infty r^4 b_X(r)dr<\infty$，可取 $\delta=1/2$ 且误差为小 $o$。再加 (H) 和 $\gamma\ge(\Delta-1/2)^2/(1-\Delta)$ 才由此推出该切线本身有尺度律。数值要求及一般衰减仍未取得。
 
+## 内部质量和长度
+
+* [逐个虚度与复参数带 (1)–(3)](lens.md)　以全输出实虚度 $d>1$ 的低质量磁首项为明确假设 (H)，这里 (H) 和[楔条件](mass.md)分开。只要余幂共同，允许常数逐点变化。两割线平面的调和测度将范数结论推到包含 $d=1$ 及其下方一小段的复域。高阶系数及余项常数至多按固定底数指数增长，允许阶数随频率对数增长。尚未覆盖一切正虚度，亦未由此排除长度损失。
+
 ## 适用边界
 
 法向梯度的可闭性不蕴涵 t13t 的[切向伸缩算子可闭](../../20261211-conformal-locality/choice/comparison/generator.md)。尤其不能通过在一个型域内逼近另一个型域的非平凡读数，直接把 05 的[原格一步标定](../../20261211-ising-c4-05/evolution/calibration.md)换成面磁读数的任意精度标定。当前无撤回项。
