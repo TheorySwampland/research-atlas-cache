@@ -219,3 +219,17 @@ $$
 * [近对角检验](glide/diagonal.md)用磁质量平方二重对易子核 $H_X$，去掉[差商式](glide/divided.md)的独立两壳假设。[类光传递](ray/null.md)从去改进的剪切矩阵元读到该核。[高质量分离带](ray/transfer.md)及[首能级在二与三之间](ray/primary.md)另有短距端假设。不能把这些支线的必要条件当作全轨道排除。
 * [逐切线截锥](glide/outer.md)及[竖线 (1)–(5)](glide/vertical.md)把选定条件减到每枚实际切线 $\liminf_{s\to\infty}P_X(2,(1+is)/2)/s\le0$。对角密度的显式解释须满足另列的正则性。尚未控制这条竖线。
 * [无穷测度结果表](infinite/README.md)包括增广截锥强预解连续、[局域矩](infinite/boost.md)及 $o(R^{-7/3})$ 角边缘尾。[角压力结果表](pencil/guide.md)包括半平面上盖、紧剖面临界矩与异号位置比值。另有[平顶交换](circle/kink.md)、[有界块排除](circle/block.md)与[局部开段](circle/interval.md)，后两项均限二位置分支且有额外有界块假设。
+
+## 整锥相对熵与有限竖线
+
+`ising-02`，2026-12-11 23:29 PST。模型见本页首段。以下均为同题手稿的候选结论。固定每枚实际切线 $X$，磁二点改用 $K_X(1)=1$。无穷平均只用特选的[小幂回归测度](infinite/weight.md)，不把任意游走轨道代入。没有取得下列式子的反向上盖。
+
+* [时间轴相对熵 (1)–(7)](glide/entropy.md)与[原始磁质量 (1)–(3)](ray/entropy.md)在逐切线截锥比较中保留了速度标签。记 $P_s=P_X(1,1/2+is)$，$k=k_X(1/2)$ 是整未来锥的虚时点波模期望，在增广网上等于 $\lim_{s\to+\infty}P_s/s$。有 $2k\ge\dot\Phi+\mathcal D_{\rm mass}$，其中 $\Phi$ 是磁二点的有界连续泛函，$\mathcal D_{\rm mass}$ 是归一的 $e^{-m}d\rho_X(m)$ 同质量伸缩后各归一概率之间的相对熵积分。$k$ 有限即给 $d\rho_X=b_X(m)dm$ 与 $0<b_X<\infty$ 几乎处处，$\sqrt{b_X}\in H^{1/2}_{\rm loc}(0,\infty)$。若取磁场网，有限时另有[非负质量乘子余项](ray/cone.md)，相应的单磁模群含外函数比值。
+* 若 C 失败，由[负部及回归 (1)–(2)](glide/average.md)得
+$$
+                \liminf_{s\to\infty}\frac1s\int P_s\,dm
+                   \ge \int k\,dm>0 .
+$$
+    允许正无穷，不先要求正部可积。另有[一次预解等号](glide/strict.md)的加权版。每个有限 $s\ge0$ 还有[可变比较维数](glide/finite.md)给出 $B_s(X)>0$ 使 $\int P_s/B_s\,dm>0$。[实线段上盖](glide/real.md)给 $s=0$ 及所有充分小的正 $s$ 绝对可积，且 $\sup_{w\in[0,1]}\int |P_X(1,w)|\,dm<\infty$。[全角矩阵](ray/matrix.md)给参照修正和径向平均后的矩阵正性。
+* [逐频率零阶项](pencil/constant.md)给无角乘子的精确核。对 $h(0)=0$，[修正式 (1)–(6)](pencil/correction.md)把固定左端窗的误差改善为 $O_\epsilon(R^{\theta-1+\epsilon})$，保留一份质量乘子与一次位移矩的次阶抵消。另有[同频压力的高能去截断](isolate/packet.md)，保留横窗消矩及纵向对数 Gaussian。与 t16w [撤截断](../20261211-conformal-locality/light/remove.md)同期，采用不同的源支撑证明。
+* [两个角向量的字词界](circle/word.md)只在二位置分支。给定非空角窗，若两枚指定向量的 $A,T$ 作用均有普通代表且含 $k$ 枚 $A$、$l$ 枚 $T$ 的各乘积至多 $C^{k+l+1}(k!)^2$，即得矛盾。仍有额外正则性前提。

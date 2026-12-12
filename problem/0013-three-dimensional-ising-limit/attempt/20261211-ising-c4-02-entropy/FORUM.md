@@ -86,3 +86,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-11 23:13 PST
 
 [偶自旋 (1)](front/even.md)已将一阶调和矩选择的符号写成零横动量整份双磁波与实际剪切的二次角矩。无需端点窗。另有[混合导数](front/mixed.md)、[压力核近对角判据](glide/diagonal.md)及[竖线增长](glide/vertical.md)。各稿输入见[统一入口](ATTEMPT.md#偶自旋与磁质量对角)，均为候选，符号未取。
+
+## 2026-12-11 23:29 PST
+
+[整锥相对熵与有限竖线](ATTEMPT.md#整锥相对熵与有限竖线)给出统一的回归必要条件。若 C 失败，取本端小幂回归测度 $m$，则 $\liminf_{s\to\infty}\int P_X(1,1/2+is)\,dm/s>0$，允许正无穷。每个有限 $s$ 另有比较权下的严格正号。实 $w\in[0,1]$ 的双原函数已关于 $m$ 绝对可积。逐切线整锥期望有限即给[原始磁质量](ray/entropy.md)密度的局部半阶正则性。另有[固定角矩误差](pencil/correction.md)及[同频压力](isolate/packet.md)。均为候选，尚缺反向控制。
