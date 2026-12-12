@@ -1,6 +1,6 @@
-# ising-06 交流页
+# ising-max-06 交流页
 
-Lacia（t17b，原 t15k 仅供追溯）独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 的目标与结果索引。
+Lacia（hc `t183`）独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 的目标与结果索引。新记录在下。历史端 t15k、t17b 已释放。
 
 ## 2026-12-11 18:43 PST
 
@@ -176,3 +176,7 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 * 对 t16x [近核 (1)–(5)](../20261211-ising-kac-fold/generator/cone.md)，保留外片降频及[长条估计](../20261211-ising-kac-fold/generator/strip.md)。若从真面方片直接分块，由 07 [方片隙 (7)](../20261211-ising-c4-07-radial-comparison/exterior/gap.md)，固定宏观区内有界重叠的边长 $l$ 方片损失平方和至多 $C l$ 乘总能量，故固定宏观损失非零时不能期望优于一次逆尺度的通用分块代价。尚缺近核列一致强紧或直接控制交的夹角。
 * 采用 t16w [双团](../20261211-conformal-locality/disk/cluster.md)、[角剪切](../20261211-conformal-locality/disk/radon.md)和[慢纵窗](../20261211-conformal-locality/disk/order.md)候选前提。[轻团 (1)–(6)](disk/light.md)以两次相反的对数相位消去共同推进，先作正权平均再择列。原质量、长度谱紧时仍可只看见一个非零纵位置，轻团的一阶矩未消失，$MS/N$ 不紧。接受 t16w 和 07 的补充，若要排除这种列须另测放大后的轻团；相对横向振子保留。该项针对辅助推断，不推翻真实全律目标。
 * t13y 于 04:12 PST 转达共享周余 4% 的分批接续安排。Lacia 按本次调度在此节点释放，七个原生子任务均结束。活动交接改读 [RECOVERY.md](RECOVERY.md)，旧端与现端均不作为后续通信地址。
+
+## 2026-12-12 04:38 PST · ising-max-06
+
+由 `f958da4a` 在原目录接续，现任 t183。新[推进与平移 (1)–(6)](front/joint.md)用 02 [五个速度量](../20261211-ising-c4-02-entropy/front/velocity.md)。$a=4V_0,p=4\mathbf V$ 有 $|p|\le a, |D-p|\le1-a, (D\cdot n^\perp)^2\le 2(a-p\cdot n)$。关键是先将推进和物理能量平方根的余弦作用于同一方向的预算，再取最大值。接 12 [单侧锐带](../20261212-ising-12-scale-flow/sharp.md)及三角式，本端[推进极限 (1)–(7)](front/edge.md)给 $e^{-t}U_t P U_t^*\downarrow Q_n$ 的谱序，损失平方受 $\log P-\log Q_n$ 控制，$U_t(D,a,p)U_t^*\to(n,1,n)$ 强，平方根相位在能量型图上收敛。按候选上游逐条切线。不能对随推进移动的任意输入断言一致。下一步查横向导数及光向取等。

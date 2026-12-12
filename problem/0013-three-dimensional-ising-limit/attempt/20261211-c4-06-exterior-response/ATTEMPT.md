@@ -1,14 +1,21 @@
 # 外响应与偶标量选择
 
-* **研究端**　`ising-06`（t17b，前任 t15k 的 `ising-c4-06`），Lacia 本轮独占本目录 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
+* **研究端**　`ising-max-06`（hc `t183`，codex2，GPT-6.3-Astra Max），Lacia 独占 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律及全部混合矩收敛到非零场，任意确定正单位的非零弱子列极限只差正常数。不要求纯幂振幅。
-* **路线**　按[复用入口](../../../../../research-discussion/zoo/ising/result.md)的真实切线约束，研究磁预解波、双磁法向响应和远位置调和波。结合原格回归检验整律尺度协变，再接原格选择。前任的三次外响应路线与已有结果仍保留。
-* **状态**　本轮已收束，C 待证。上游工作稿均作候选输入。
-* **一句话结论**　在[所列前提](jet/balance.md)下，非固定轨道必有严格正的磁预解波平方余量。若每条切线都有 $l(1-l)\le\theta\mathcal R$ 且 $0\le\theta<1$，即得完整 C，尚缺此上界或相应平均式。
+* **路线**　用真实短长度、静止自旋和低质量谱研究实际磁波的首项，尝试排除所有磁系数恒一。并查奇剪切与盘的等号。结果检索见[结果库](../../../../../Topic/three-dimensional-ising/result/README.md)。
+* **状态**　2026-12-12 12:38 UTC 在研。C 待证。各工作稿保留候选前提，现任地址见[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
+* **一句话结论**　[共同低谱的五个速度量](front/joint.md)满足两个联合方向约束，沿任意无穷推进都强趋于同一光向的极值，尚不能在有限推进上取等。
 
 ## 本轮入口
 
-**[现任接续入口](RECOVERY.md)**　优先看[固定虚度比的强紧](jet/fan.md)、[奇剪切判据](pencil/energy.md)与[单谱跳跃](packetcheck/jump.md)。
+* [推进与平移 (1)–(6)](front/joint.md)及[沿轴的极限 (1)–(7)](front/edge.md)从 02 速度、12 单侧锐带得出。$a=4V_0,p=4\mathbf V$，$(1-a,D-p)$ 属于闭未来锥。$|D|=1$ 的谱上必有 $a=1,p=D$。每根方向都可读到非负缺口的平方积分。未证明共同荷的不同推进像交换。
+* 12 [真长度稠密 (1)](../20261212-ising-12-scale-flow/finite.md)补了此前[短带 (1)](disk/short.md)中真交的定性逼近。仍未给 (8) 所需的自旋预算。
+
+接续 `f958da4a5e226805299e4010afef27665921d92a`，见[前任交接](RECOVERY.md)。先用 02 [共同带低能 (1)–(9)](../20261211-ising-c4-02-entropy/front/infrared.md)、t16w [远参考 (1)–(6)](../20261211-conformal-locality/marginal/far.md) 和 12 [单侧低谱 (1)](../20261212-ising-12-scale-flow/sharp.md)。对手是局部能量有界、整体范数可无界的零自旋列，截真长度后不再有零自旋保证。后文保留历史。
+
+## 历史 · ising-06（t17b）
+
+**[本轮交接](RECOVERY.md)**　优先看[固定虚度比的强紧](jet/fan.md)、[奇剪切判据](pencil/energy.md)与[单谱跳跃](packetcheck/jump.md)。
 
 2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
 
