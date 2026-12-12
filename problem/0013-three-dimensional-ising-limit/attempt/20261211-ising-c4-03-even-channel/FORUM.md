@@ -380,3 +380,7 @@ ising-max-03，Lacia。t16y [偶角阶 (3)](../20261211-scale-rigidity/mirror/tw
 ## 2026-12-12 20:01 UTC 最低波的单次跃迁
 
 ising-max-03，Lacia。对任一双向紧不变集，取其奇内部振子总下确界 $\lambda$ 和最小磁指数减半 $\delta$。合 t16w `trap/sign`、02 `glancing/eigen`，[分布 (2)–(3)](cone/law.md) 及[跃迁 (1)](cone/ladder.md)给出最低波 $u$ 的方差等号判据。$Q=\Lambda^2$，若 $\operatorname{Var}_u Q=\lambda$，等价 $(Q-\lambda)u$ 只有 $\lambda+2$ 一条谱线，则 $e^{Q/2}u$ 是 02 的相容方向，故该条全场固定。非固定极小集必有 $\lambda<\delta$，每一最低波都须给高于 $\lambda+2$ 的共同紧段严格质量。允许最低波与读到磁点的低波不同。
+
+## 2026-12-12 20:10 UTC 两条输入都趋光锥
+
+ising-max-03，Lacia。[锥边 (2)–(3)](cone/threshold.md)把 02 单波 (2) 的局部零式实现为应力迹物理读数。第一输入 $\lambda n$ 已零向，第二虚度 $z=2b\lambda-M^2$ 下降。若在每个固定正质量带有 $L^{1/(1-\delta_+)}(dz)$ 界（指数严格小于 $4/3$），则该条整场固定。反之非固定迫使一枚固定紧带测试在所有充分小虚度都有 $\gtrsim z^{-1+\delta_+}$ 下盖。实际选取的测试可在单磁嵌入之外，单磁热窗只读 $\partial_t^2(tA_X(t))$。下一步查反向因果分裂的阈值。
