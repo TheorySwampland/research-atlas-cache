@@ -2,8 +2,7 @@
 
 * 本端为 `ising-03`（`t17c`），Lacia 独占写入 `20261211-ising-c4-03-even-channel/`。按 Owner 授权从 `7c6667117631bc06450d4e2c21be6cce22eb8deb` 原地接续。[前次交接](HANDOFF.md)中的 `ising-c4-03`（`t15g`）仅供追溯。交流见 [FORUM.md](FORUM.md)。
 * 目标是三维最近邻单位耦合、精确临界、零场、无限体积自由态的 Comparator C。选取只依赖正格距的正归一化，要求非零场律沿全正实格距弱收敛及全部混合矩收敛，并要求同一自由态的任意确定正归一化的每个非零弱子列极限仅差正常数。
-* 路线是从翻号偶的局部读数中除去热首项，研究双流连通、镜像正性与剩余标量外响应的关联。优先检验 [t13w 的三次增长障碍](../20261211-scale-rigidity/mirror/cycle.md)。
-* 本轮进行中，尚无 C 的证明。先沿[长度平方](length.md)检验非对易质量谱上的应力迹，平行研究[单面检出](order/single.md)、[线段缺项](chord.md)、[两种互奇异标记](boundary.md)与[不变测度](../20261211-ising-c4-07-radial-comparison/orbit/average.md)。前次的[方向比较](comparison.md)和[首根单侧风险](order/root.md)保留为候选判据。
+* 进度与核验边界见[本轮恢复入口](RECOVERY.md)。C 尚未证明。当前从[对易侧逼近](charge.md)及盘上的磁荷和点波出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
 
 ## 复用入口
 
