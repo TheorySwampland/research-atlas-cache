@@ -90,7 +90,7 @@ $$
 e(t)=\prod_i(t-a_i),\qquad b(a_i)=\sigma_i\chi_\alpha(a_i)\quad(i\in I_\alpha),\qquad \deg b<r
 $$
 
-定义 $b$ 为 Lagrange 插值。其系数的分母只用根差。各 $b(a_i)^2=0$，故 $b^2/e$ 是多项式。取 $x^2=e,\ y=b/x$ 作为 $t=0$ 的形式级数，必要时在系数域中添加 $\sqrt{e(0)}$。于是
+定义 $b$ 为 Lagrange 插值。先在 $\mathbb C[a_1,\ldots,a_r,\Delta(a)^{-1}]$ 上的外代数偶部计算。其系数的分母只用根差，诸 $t-a_i$ 两两互素。各 $b(a_i)^2=0$，故 $b^2/e$ 是多项式。取 $x^2=e,\ y=b/x$ 作为 $t=0$ 的形式级数，必要时在系数域中添加 $\sqrt{e(0)}$。于是
 
 $$
 E=e,\qquad H=-2b,\qquad F=-b^2/e,\qquad

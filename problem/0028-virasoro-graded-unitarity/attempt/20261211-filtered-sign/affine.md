@@ -2,7 +2,7 @@
 
 **定理。** 设 $m\ge1,\ q=2m+1,\ k=-2+2/q$。令 $U=L_k(\mathfrak{sl}_2)$，以仿射流和 Sugawara 向量各计一次的滤过记作 $\mathcal R$。在每个共形权上，规范化紧实结构的径向 Hermitian 型 $S$ 限制到各 $\mathcal R_p$ 非退化，在 $\mathcal R_p\cap\mathcal R_{p-1}^{\perp}$ 上符号为 $(-1)^p$。
 
-此处是 [Popov–Rastelli v5](https://arxiv.org/abs/2611.06616v5) 的仿射转移所需的输入。以下用正流 Lie 代数的普通 Chevalley–Eilenberg 复形将定号归约到[不变量界](height.md)，再由该界排除余下情形。复形在每个总权上有限维。
+此处是 [Popov–Rastelli v5](https://arxiv.org/abs/2611.06616v5) 的仿射转移所需的输入。本文取 Hermitian 型对第一槽线性。以下用正流 Lie 代数的普通 Chevalley–Eilenberg 复形将定号归约到[不变量界](height.md)，再由该界排除余下情形。主证明的平方和式只用到这个复形的前两步。复形在每个总权上有限维。
 
 ## 规范与归纳
 
