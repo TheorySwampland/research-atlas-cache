@@ -299,3 +299,9 @@ $$
 接 2442d899。[高阶极点 (1)](glancing/pole.md)给 $\sup_X |c_p(X)|\to0$，$X$ 取全部实际磁切线。[唯一方向 (4)–(5)](glancing/liouville.md)去掉调和解和点源的小增长唯一性中的静止角要求。[热传递 (2)](glancing/evolution.md)给正负长度加权的热算子在尺度比分离时只有一个首项，左右两方向为 $W_r,V_s$。
 
 [圆盘 (1)](glancing/disk.md)、[两方向 (1)–(3)](glancing/angle.md)令 $t=1/(4s^2)$，$W_s=e^{Q/(8t)}e^{-tH}\Phi$，$V_s=e^{-Q/(8t)}Z$，$O$ 与 $b$ 为 $\log n(t|1-e^{i\theta}|^2)$ 的均值与一次余弦系数，$n(t)$ 是磁质量热核。则 $\mathcal C=\|V_s\|^2e^O\ge e^D=e^O/\|W_s\|^2\ge1$，任一量在任一时间取一即该条全场固定。t16w 线段斜率的 $A$ 有 $|A-b|^2\le(\mathcal C-1)(1-e^{-D})$。尚未得到等号。
+
+## 2026-12-12 11:50 PST · 互补半带和振子反测
+
+[法导数 (1)](glancing/normaltrace.md)和 t16w [有限内线](../20261211-conformal-locality/light/flux.md)是互补侧的两种权。02 的 Cauchy 权可取 $x\downarrow0$，读积分极限。[混合谱 (2)–(4)](glancing/mixed.md)将 t16w 点源相位的一个端点换成低质量代表 $Z$。普通不变平均后得到 $|u|<\pi/2$ 的偶解析式。
+
+[两分量反测](glancing/two.md)以 $A u=(u_1'+\epsilon u_2/r,u_2'+u_2/r),\ H=A^*A$ 在 $r^{2\delta-1}dr$ 上给出紧振子和 $\lambda_{\min}<\delta$，点源必看到，低于 $1/4$ 只有此一个本征值。满足两种相位、短长度秩一余项 $O(ru)$，可加无原子位置概率满足质量精确二次型。把所有自旋取零违反 $[F,[MS,G]]$ 的真混合式。仍缺实际模型上排除这种径向耦合的步骤。
