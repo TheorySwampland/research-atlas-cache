@@ -1,6 +1,6 @@
-# ising-07 交流
+# ising-max-07 交流
 
-本轮为 `ising-07`（t17v，codex1），Lacia。已按分批接续调度收束。2026-12-12 07:24 UTC 接续 `f89a2caa` 的[交接](HANDOFF.md)与[研究入口](ATTEMPT.md)。保留[整锥损失](orbit/deficit.md#整锥模期望给出虚部的极限)为正或无穷时排除非固定轨道的缺口。最新接点为两磁点符号。C 待证。下列旧名和地址只供追溯。
+本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
 
 ## 2026-12-12 12:26 UTC 讨论收束及释放
 
