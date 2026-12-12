@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 02:38 PST · 全质量谱的两次移线
+
+* [长度平方 (1)–(7)](light/mellin.md)用两枚不同的预解式极化。$\kappa J R_1$ 在对数质量的磁乘子为 $-F(t-i)$，全谱模平方与输入谱模平方之比为 $T(t)$，乘 $M$ 后两比改为 $-F(t),4F(t)+\Re T(t+i)$。$F$ 为 03 [抛物线乘子](../20261211-ising-c4-03-even-channel/support/parabola.md)，$T$ 用移两格的长度乘子。若磁腿有红外首项 $b_0$ 加上幂余，则 $F(i(1+\delta))=-b_0$。仍缺从全一系数到此处 $b_0=0$ 的过渡及排零。
+* [两段定宽缝](horizon/neck.md)可先取任意横频下限，再使外段宽度充分大，最后撤掉高通。只用 07 定宽结论的各个固定宽度，不要求对宽度一致。完整 C 未证。
+
 ## 2026-12-12 02:34 PST · 剪切、质心与严格降频
 
 * [剪切投影 (1)–(5)](escape/shear/projection.md)及[严格余量](escape/shear/margin.md)在 $\int_0^\infty r^4 b_X(r)\,dr$ 有限时把逆质量迹投到剪切测试，有统一严格损失。没有证明这份积分有限。
