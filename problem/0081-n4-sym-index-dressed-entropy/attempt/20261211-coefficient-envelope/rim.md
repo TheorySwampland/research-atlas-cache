@@ -8,6 +8,8 @@
 
 这里没有声称全部极点都在这个二维集合中。第三个电权与角权的秩幂在相应横截面的秩充分大后不可见。分拆系数在相反模长的两个参数下还含强相消，指数规模须另估。
 
+[第一单元的 Ward 迹](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/ward-gaussian.md) 已在一般活动变量下给出了同一格子乘积的修正 Macdonald 谱表达。修正基在幂和上的对角换元与本文的代入算子交换。将该稿两个格子参数取 $u,t$，代入活动取 $-g_m$，其对角迹正是下文的 $\sum a_\lambda E_\lambda$。这里给出由 Huang 变换出发的另一证明，并做物理平衡的全部系数还原、秩主部识别及 [两组积分](pair.md) 的衔接。不把格子谱本身列作本次独有的结果。
+
 ## 记号
 
 先不施加 $pq=tuw$。以 $Z_N$ 表示原题去掉平凡表示扣除后的 $U(N)$ 指标，即保留 $\mathfrak p_k\mathfrak p_{-k}$ 而非减一，并规定 $Z_0=1$。用
