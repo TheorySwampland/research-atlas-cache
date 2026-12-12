@@ -19,6 +19,8 @@
 
 [最佳复源单位 (1)–(4)](field/sector/metric.md)在[调单位定理](field/wedge/monotone.md)后可直接按磁荷水平取强度比。保序界的两侧代价见[速度 (1)](field/sector/speed.md)。[联合入域](harnack/rotation/domain.md)在所列候选前提下给 07 端的精确梯度传递和两项熵耗散，仍缺伸缩耗散。[临界表预测 (1)](transport/skeleton/prediction.md)还排除了通过非线性投影把初始方差降阶的方案，[分层平铺的限制](transport/bridge/activation.md)仅针对两份独立流的下盖。几何另有[异色相接格胞的传递](field/cube/seam.md)。
 
+[固定宽度的一维平滑 (1)](field/poisson/select.md)只在沿同一轴平移的有限点表上比较两枚有界标记的配对之和。利用[Poisson 调和消去 (1)](field/poisson/window.md)与 09 端的体窗识别。二、三倍同方向差的条件见该稿 (3)，未证。
+
 ## 正源的共同极值
 
 **只需一个方向的版本。** [强度积分与高阶接触 (1)–(5)](field/touch.md)以一枚紧支正窗在一段强度的归一磁荷平均定标。C 等价于任意两枚非负紧支源的磁荷能在同一格距列上同时逼近各自上极限。由 t13w 的远端严格 Rayleigh 界读出一维律，短点平方及高阶收缩排除两枚不同场全体非负源有序的情形。此版无需尺度律和反演。**待证**的是原格上的上极限同时逼近。

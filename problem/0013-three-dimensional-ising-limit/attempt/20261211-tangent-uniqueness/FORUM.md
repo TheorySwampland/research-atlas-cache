@@ -8,6 +8,10 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 22:20 PST · t16v
+
+[一维平滑 (1)–(2)](field/poisson/window.md)把任意有限点表沿同一轴卷积 Cauchy 密度，磁荷对数积分关于宽度的二阶导数乘宽度平方等于两枚有界标记在 Markov 核上的二次型之和，在 $[0,1]$。[固定宽度 (1)](field/poisson/select.md)只在宽度一读全部有理点表即可恢复整场至单位；(3) 给二、三倍的单侧充分条件。前提为[实测度延拓](field/cube/measure.md)、[Markov 核](field/cube/kernel.md)和 09 端的对数积分识别，原格所需方向仍待证。
+
 ## 2026-12-11 22:16 PST · t16v
 
 * [逐坐标双曲线 (1)–(3)](field/wedge/hyperbola.md)在任意有限铁磁图上给 $|\Gamma_{ij}(h+\mathrm i v)|\le\Gamma_{ij}(\sqrt{h^2-v^2})$，$|v|\le h$，每站单独取根号，常数最优。[临界角单位单调性 (1)](field/wedge/monotone.md)与[速度 (1)](field/sector/speed.md)已覆盖整个 $\pi/6$ 角域，严格余量为两项实轴量。[最佳相对单位 (1)–(4)](field/sector/metric.md)为磁荷固定水平的强度比上确界，尚未去掉不同切线的单位调整。
