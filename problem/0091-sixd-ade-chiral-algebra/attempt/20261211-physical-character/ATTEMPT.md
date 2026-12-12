@@ -8,7 +8,7 @@
 ## 入口
 
 * [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。
-* [单尺度比较定理](work/one-scale.md)　主线。[四维下降](work/descent.md)把[真空模](work/contour.md)化为一次真空缩放。用[有限阶检验](work/scale.md)的标度间隙和[尺度估计](work/shell.md)的源幂次，不需这两篇中的双尺度余项。
+* [单尺度比较定理](work/one-scale.md)　主线。[四维下降](work/descent.md)把[真空模](work/contour.md)化为一次真空缩放。用[有限阶检验](work/scale.md)的标度间隙和[尺度估计](work/shell.md)的源幂次，不需这两篇中的双尺度余项。[固定内区的谱条件](work/core.md)给出另一种验证源局域性的办法。
 * [平直尖端的等变圆帽](work/omega.md)　刚性超荷由完全平直的管延到渐近平直小圆。[纯主极点的边界局域微分](work/boundary.md)给出一条平移 Koszul 计算。[另一组一阶源](work/rotation.md)在同一平直圆帽上直接检验 R 混合。[有限区间检验](work/strip.md)允许零自旋场与未知端点耦合。
 * [一次普通热态的 R 流上界](work/moment.md)　只需归一化荷矩上界和已知正规模式的热权下界。两者均可从[局域响应](work/current.md)和正则模代数检验。
 * [符号判据](work/sign.md)和[有限秩检验](work/koszul.md)　不使用统一热尾，允许未知的[额外单态](work/singlet.md)。

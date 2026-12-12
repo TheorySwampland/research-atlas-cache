@@ -63,3 +63,11 @@ $$
 ## 检验边界
 
 (1) 允许 $B$ 在耦合 $j=0$ 体场时本非单独的四维理论，但仍有实质前提。需要平直缩帽的对称真空和通常的开区弱场极限，规范投影与连续异常匹配无漏项，尤其不能另有带异常的 Wess–Zumino 模式。还须保证辅助有限片在四维 IR 不被迫破缺对称，没有无限喉产生新的非局域极限。这些条件不是单由自伴性给出的。若直接采用文献的无穿孔纯主极点字典，则上述辅助检验不是额外必经的一条前提。
+
+## 可复用的四维尺度结果
+
+若已知上述辅助片的对称 IR 为局域尺度不变物理理论，可以在合适的假设下把“有四维超共形极限”减弱。核对了 OpenAI `231fff3d` 版 [Scale and conformal symmetry in four-dimensional operational quantum field theory 的主定理](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/01-introduction.tex#L17-L85)及其[完整的物理理论假设](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/02-foundations.tex#L23)，源码 blob 分别为 `67c260abc546d7a74a1917c755653b27d094e2a2`、`f7a3579e8c2adba5c5ae6a172c99b76f4d0dbc72`。允许费米分级。若有限区间系统满足其假设，包括真空不破缺连续尺度、离散实维数和各点场有限尺度支撑、局域有界操作网与场的从属性、物理应力与维里流 Ward，则其定理给出局域可改进的无迹应力张量和局域共形 Ward。只需这种局域结论。关于假设的其他版本和核查范围，见 [Nakayama 2611.39283 第 4.7、5 节](https://arxiv.org/html/2611.39283v1#S4.SS7)。
+
+在此基础上，若保留的超流是通常的幺正点场，则与 $\mathcal N=2$ 超共形代数的接合是局域的。旋量平移荷由维 $7/2$ 的流产生，模改进取其守恒的共形初级部分。$(1,1/2)$ 及共轭自旋在该维数饱和幺正界，去掉 Gamma 迹，乘 $x\!\!\!/$ 即给特殊超流。额外自旋 $1/2$ 初级的导数在这一维数非零范数，不能在另一个不可约多重态内抵消散度。若有全导数改进，保持原来的紧支撑通量。于是可用上面的超共形 R 检验。有关流多重态见 [Córdova–Dumitrescu–Intriligator 四维部分](https://arxiv.org/html/1612.00809#S5)。
+
+这项外部结果不提供闭合帽或有限片的对称真空存在性，也不能直接用于无限半空间的边界广义自由场。文中只核查其定理适用条件，未独立复证原文的分析部分。
