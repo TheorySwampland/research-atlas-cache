@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 14:58 PST · 自旋区间与任意两点邻域
+
+[有次序的双门 (1)](marginal/mask.md) 把中点判据留在指定两点概率的任意小固定 $W_2$ 邻域内。取 $T_R=H/\sqrt{R^2+H}$，$H=M^2$，$G$ 为有限光滑位置及真长度门，$v$ 为真实迹波，$C$ 为双抽距，则 $\|[T_R,G]Cv\|\lesssim R^{-1/2+\epsilon}$。这步在折角上用一次图，在 $Gv$ 上用 02 四分之一阶。未证缩小门槛的一致版。
+
 ## 2026-12-12 14:51 PST · 只查线性自旋
 
 [中点稿 (1)、(5)](marginal/focus.md) 以[分带稿](marginal/piece.md)和 02 [单团下盖](../20261211-ising-c4-02-entropy/vertex/cluster.md) 为前提。若有线段缺陷，任取 $I\Subset\mathbb R^\times$ 开段及支于其内带平台的 $f$，有一枚静止自旋零的迹波 $v$ 满足 $\limsup R h_X(R)\|\mathbf1_{\{M\sim R,\ 2S/M\in I\}} C_{f\otimes f} v\|>0$。对两抽样距离的核，$2S/M$ 可与两点中点互换光滑窗，误差 $O(R^{-4/3+\epsilon})$。用 07 的扣除法向速度及 08 壳先处理相距 $1/L$ 的两点，核上 $y-z$ 多省 $1/L$，最后取 $L\le R^{4/3}$。未得相应上盖。
