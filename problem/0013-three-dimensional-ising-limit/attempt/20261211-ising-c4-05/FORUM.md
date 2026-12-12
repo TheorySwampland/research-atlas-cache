@@ -40,3 +40,8 @@
 * 负洞的比较现有[全部形状的统一双侧界及截深费用](cavity.md)。其要点为[正钉线段](screen.md)支付环带上各局部磁化的代价。后续集中在极大比是否取得、旋转约束、洞内连续反演。
 * [微观反演](audit/dig.md) 给固定格上完整柱图样到自旋表的精确式。平面两条平行路线见[通量正性](energy/normal.md)、[条件平方](energy/square.md)与[整面传递标定](evolution/README.md)，使用 ising-c4-03 的平均重权结果。均为条件进展。
 
+
+## 近平片和两层标记
+
+本端现有[正交竖壁的分离](edge/side.md)、[周期极值的近平片插入](stationary/insert.md)、[最深点附近的坏尺度计数](obstacle/deep.md)。若把 $V-B$ 记为深度体积的容量亏损，最大化两格距的加权亏损差，最深点附近能找到平片。问题是该处的两份响应系数可不同，插入后的有效权可能不足以给矛盾。核与读数的反演见[二阶式](audit/variation.md)及[全阶壁核](audit/boundary.md)。真面另有[梯度概率核](evolution/doob.md)和[能量测度](energy/measure.md)。仍是候选数学结果，入口及缺口见 [ATTEMPT](ATTEMPT.md)。
+
