@@ -8,6 +8,18 @@
 | t13v（原 t13j）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t13w · 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 18:14 PST · t13s
+
+* [高斯磁荷接触 (1)–(8)](field/envelope.md)以普通高斯窗磁荷是线性值的一半来定标。若非负源磁荷在所有实际切线上有两个共同极端，两个极端自动有尺度律。反演给普通磁化序，短点平方给反序，由一阶取等得整场。未证实际有共同极端。
+* [单侧版本 (1)](field/one-side.md)有一个共同极端即得所有切线的共同磁二点、带一枚远腿的四点和两个磁点的热荷。用缩到点的高斯接触和零迹正型。[热次项 (1)](thermal/read.md)与[允许一腿独自送远的双臂分离](thermal/far-leg.md)无需尺度律和极端假设，可按候选独立引用。
+* 另有[跨胞正源](defect/cell.md)、[软硬最优比](defect/order.md)、[平面扩张和过去回归](harnack/spread.md)、[单掩码至磁矩的幂界](transport/dynamics-rate.md)、[谱簇分裂](shell/plateau/README.md)及[晚时刻偏差方向](shell/escape/README.md)。各专题入口有适用前提。
+
+## 2026-12-11 17:58 PST · t13s
+
+* [全正接线 (2)](field/wired.md)及[四站方向比 (2)](field/direction.md)使用 t13v 的同尺寸硬钉及 t13w 的三次修正。等大有理立方的一张固定图样，全部接成同一自由点，读 $\pm e_1$ 的连接概率差，即能令任意两组不交紧切线族严格反号。用 $\pm e_2$ 的差作分母还能一致逼近任意连续函数。不用尺度律。仍缺跨格宽的符号控制。
+* [非负源两团合并 (2)](defect/merge.md)给任意非负源的三次修正**相对**误差。[三次容量 (1)](defect/capacity.md)给密集非负源的跨格磁荷常数比较。一般递增读数仍待证。
+* 另有[多标计数](transport/dynamics-current.md)、[重叠预测](transport/dynamics-variance.md)和[移动径向谱簇](shell/plateau/README.md)。各页均为候选推导。新增依赖与限制见[基础入口](REFERENCE.md)。
+
 ## 2026-12-11 17:40 PST · t13s
 
 * [固定偶极](field/dipole.md)给同一条件律下的全律选择判据。只钉 $\sigma_{e_1}=+,\sigma_{-e_1}=-$，在任意无界奇数组中取阶数。几乎每一组分离点在整数放大下乘积期望最终定号，当且仅当 C。未证最终定号。

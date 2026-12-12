@@ -25,3 +25,19 @@
 ## 与另一条谱路线的分工
 
 [选择稿第二项](selection.md)另假设**全部**切线尺度协变，此时只须一条没有恰为三的上述能级。共形端已平行给出[孤立判据](../../20261211-conformal-locality/choice/drift/isolation.md)，并在相应前提下加强到[幂速度和振幅](../../20261211-conformal-locality/choice/drift/rate.md)。若仅使用第二项，优先查该稿及[漂移的必要条件](../../20261211-conformal-locality/choice/drift/flow.md)。本目录保留三圈证明，便于和不要求全部切线尺度律的单侧收缩对照。
+
+## 共形切线之间的比较
+
+[一阶谱分裂](plateau/README.md)使用共形端新写出的两律割线，给出固定一端时任意径向能级的移动谱簇如何一阶分裂。
+若所有切线各有尺度律而 C 失败，则在边际重数取局部最小值的每条切线上，必有非零边际标量 $v$ 满足 $C_X(v,M_X,M_X)=0$。
+这项固定能级的共同核条件也见[共形端共振稿](../../20261211-conformal-locality/choice/spectrum/resonance.md)。
+[共形端相位稿](../../20261211-conformal-locality/choice/drift/secant/phase.md)已将其重数下限提到二。
+这里仍未排除公共核，亦未取得所需的尺度律。
+
+## 原格偏差与速度的方向
+
+[任意晚时刻](escape/README.md)假设全部切线有尺度律，且边际重数在 $X$ 附近恒定。
+在 $X$ 的等距磁矩坐标中，$t$ 为对数观察半径，$r$ 为到任一参考切线的坐标距离，两者的场律均趋于 $X$。
+若 $tr\to\infty$，每个单位偏差极限 $\xi$ 都满足 $C_X(\xi,\xi,\cdot)=0$，磁矩速度为 $o(r^2)$。
+若 $tr/(1+|\log r|)\to\infty$，且某固定 $N\ge8$ 满足 $r^N=o(H(t))$，另得 $C_X(\xi,\eta,\cdot)=0$，$\eta$ 为一步位移的极限方向，$H$ 是[迹速度上盖](escape/weight.md)。
+这使用共形端新写的二次公式及混合差分，仍容许在三点型的奇点附近运动。

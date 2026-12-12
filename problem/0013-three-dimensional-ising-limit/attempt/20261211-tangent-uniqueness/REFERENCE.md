@@ -39,6 +39,8 @@
 
 ## 四端共用的选择问题
 
+* **高斯窗磁荷定标**　[共同极值 (1)–(2)](field/envelope.md)只要求两枚非负源能同时逼近各自上极限，且另有一列同时逼近各自下极限。[单侧 (1)](field/one-side.md)给共同二点与两种响应核。[孤立远腿 (1)](thermal/far-leg.md)允许把双域实臂的一条外腿单独送远。[梯度热次项 (1)](thermal/read.md)从 $DQ_Z(f)[\phi_r]$ 扣去 $1-Q_Z(f)^2K_Z(r)$，除以中心化磁平方乘远磁窗的磁荷，得到 $H_Z(f)$。后两项在未选出尺度律时也适用。
+* **同一全正接线点**　[固定图样 (2)](field/wired.md)把 C 还原到同一几何整体放大时，$\pm e_1$ 到接线点的概率差是否反复有余量地变号。[方向比 (2)](field/direction.md)同时分开不交紧切线族，另用[两团合并 (2)](defect/merge.md)。[三次容量 (1)](defect/capacity.md)在任意有限非负源上给磁荷的两侧常数比较，不能直接把[单根极值 (1)](defect/extremum.md)的全部递增读数限制到该类源。
 * **两层联合变化**　[输运入口](transport/README.md)列出整段历史损失、图割费用、实际构造与下界缺口。t13v 的[整表等价 (3)](../20261211-ising-kac-fold/experiment.md)和[直方图费用](../20261211-ising-kac-fold/histogram.md)已把规则位置的稀疏实验接到高斯差报告。只用总变差等价时不能自动传递无界输运费。
 * **偶标量余项**　[单切线吸引](shell/selection.md)、[格环传递](shell/annulus.md)和[两枚磁多项式](shell/pair.md)列出了足够推出 C 的输入。取一条尺度协变切线时，还依赖 t13t 的[共形提升](../20261211-conformal-locality/ward/sum.md)、[径向谱](../20261211-conformal-locality/radial/space.md)。若已知每条切线各自协变，参看该端的[幂精度](../20261211-conformal-locality/choice/drift/rate.md)。只用已有的热秩一正幂余量，指数还达不到这里所需的三。
 * **选择全部磁矩**　[磁荷恢复](transport/charge.md)从一个开集内全部充分小的非负源的远端响应恢复该开集的场律。t13w 已给[零积分场的一致分离](../20261211-scale-rigidity/response/cubic.md)和[热荷分离](../20261211-scale-rigidity/response/sign.md)。它们给出可区分性，还需要在原格上排除这些分离。
