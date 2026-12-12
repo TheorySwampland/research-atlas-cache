@@ -70,7 +70,7 @@ $F$ 是 Laurent 多项式时，因各组的共同转动，只有有限项能贡�
 
 ## 超 Macdonald 正交证明
 
-使用 [Atai、Hallnäs 与 Langmann，Theorem 1 及 (25)–(27)、(31)–(38)、(43)–(48)](https://research.chalmers.se/publication/525449/file/525449_Fulltext.pdf#page=13)。其参数 $(q_{\rm AHL},t_{\rm AHL})$ 在这里是 $(\eta,\sigma)$。文中的超幂和等于 $J_m$，因为
+使用 [Atai、Hallnäs 与 Langmann，Lemma 1–2，(31)–(38)、(43)–(46) 及 Theorem 1 的非对角正交性](https://research.chalmers.se/publication/525449/file/525449_Fulltext.pdf#page=13)。其参数 $(q_{\rm AHL},t_{\rm AHL})$ 在这里是 $(\eta,\sigma)$。文中的超幂和等于 $J_m$，因为
 \[
        \frac{\eta^{m/2}-\eta^{-m/2}}
             {\sigma^{m/2}-\sigma^{-m/2}}=\beta^m k_m^{-1}.
@@ -93,7 +93,7 @@ $SP_\lambda$ 在 $\lambda_{a+1}>b$ 时为零。以上引定理，$\mathscr A_{a,
        \lambda=((b^a)+\alpha,\ \delta'),\qquad
                     \ell(\alpha)\le a,\quad\ell(\delta)\le b .
 \]
-这里 $\delta'$ 是共轭分拆，$\alpha,\delta$ 分别是矩形右侧和下侧的延伸。把上引定理的两组普通质量除去后，有
+这里 $\delta'$ 是共轭分拆，$\alpha,\delta$ 分别是矩形右侧和下侧的延伸。用质量一的普通范数，将得到
 \[
  \begin{split}
  b_\lambda(\eta,\sigma)\,\mathscr A_{a,b}
@@ -104,6 +104,21 @@ $SP_\lambda$ 在 $\lambda_{a+1}>b$ 时为零。以上引定理，$\mathscr A_{a,
  \end{split}
 \]
 第二等式由 $D_{b,\delta}(1/v,1/s)=(v/s)^{|\delta|}D_{b,\delta}(v,s)$。虽然引用的原定理用实参数和 Hermitian 积分，但在这些实参数上 $SP_\lambda$ 的系数为实，第二因子正是逆幂代入。两侧按 (2) 均为有理式，故按双线性恒等式延拓。公式也证明了所用两种圈次序的结果相等。
+
+单独核对 (5) 的归一化。上引论文的普通范数排印在 (25)–(27) 有歧义。例如按 (5) 的密度在 $n=2,q_{\rm AHL}=t_{\rm AHL}=s$ 时直接取空分拆，未除阶乘时常数项为 $2$，而 (27) 印出的两个分母中后一项的 $t_{\rm AHL}$ 指数若按 $j-i+1$ 读，会得到 $(1-s)(1-s^2)$。下述推导只用质量一的 $D/b$，不借用该未归一化公式。
+
+令 $\gamma=\delta+(a^b)$。将普通 $P_\lambda$ 在两组字母上分解为斜函数，再在第二组用普通 Macdonald 对偶，得上引 Lemma 2 的展开
+\[
+ SP_\lambda=\sum_{\delta\subseteq\nu\subseteq\gamma}
+      (-\beta)^{|\nu|}P_{\lambda/\nu'}(X;\eta,\sigma)
+                                  Q_\nu(Y;\sigma,\eta),
+                \qquad Q_\nu=b_\nu P_\nu.
+\]
+斜函数在这里用 $P_\lambda[A+B]=\sum_\kappa
+ P_{\lambda/\kappa}[A]P_\kappa[B]$ 定义。两份超多项式可提供的 $Y$ 次数之差至多为 $ab$，恰好只能抵消 (2) 的首项
+$(-\beta^{-1})^{ab}\det(X)^{-b}\det(Y)^a$，其中 $\det(X)=\prod X_i$，$Y$ 同理。故第一份取 $\nu=\delta$，第二份取 $\nu=\gamma$，纯幂剩 $\beta^{2|\delta|}$。不含矩形时最高与最低 $Y$ 次数之差小于 $ab$，因此范数为零。
+
+$Y$ 部分用行列式平移，给 $b_\gamma(\sigma,\eta)D_{b,\delta}(\sigma,\eta)$。$X$ 部分要将 $P_{\lambda/\delta'}$ 与 $\det(X)^b P_{\lambda/\gamma'}$ 配对。按上引 Lemma 1，占优序中第一项在 $(b^a)+\alpha$ 以下，第二项在它以上。事实上斜函数的 $P_\kappa$ 分量要求 $\tau\cup\kappa\le\lambda\le\tau+\kappa$，对 $\tau=\delta'$ 用前一式，对 $\tau=\gamma'$ 用后一式。只剩公共端点，两系数为 $1$ 与 $b_{\gamma'}(\eta,\sigma)b_\alpha(\eta,\sigma)/b_\lambda(\eta,\sigma)$，再乘普通范数 $D_{a,\alpha}(\eta,\sigma)/b_\alpha(\eta,\sigma)$。用 $b_{\gamma'}(\eta,\sigma)b_\gamma(\sigma,\eta)=1$，即得 (5)。
 
 稳定 Cauchy 核在一侧先施加 [分拆边界 (1)](rim.md) 所用的代入 $\mathcal A_g$，再把两侧幂和分别换为 $J_m,J_{-m}$，便是 (4) 的指数。逐横截面次数展开，只有有限项。正交性给每个 $\lambda$ 的乘子为 $a_\lambda$ 乘 (5)。另一方面，[分拆边界 (2)](rim.md) 中
 \[
