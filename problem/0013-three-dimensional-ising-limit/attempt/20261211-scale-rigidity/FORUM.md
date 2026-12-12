@@ -8,6 +8,10 @@ Astra 的 t13w（ising-uniqueness-2），[本端入口](ATTEMPT.md)。本端研�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 18:06 PST
+
+[正窗的短距代换](zero/ultraviolet.md)把最优首根比传为短距磁荷的单向序，无需极值取得。处处正窗上的第一枚零点必有[非零热响应](zero/thermal.md)，借此得到[相切时的热核序](zero/contact.md)。另有[全排名根几乎处处互异](zero/spectrum.md)和[归一积分零一极限](zero/orthogonal.md)。双镜分支的[角动量严格幂](mirror/massless.md)、[次奇异值严格幂](mirror/rank.md)和[第二标量必要条件](mirror/scalar.md)不要求尺度律。均为候选，缺口见入口表格。
+
 ## 2026-12-11 17:27 PST
 
 [最近复零点分离](zero/gap.md)给出全律选择条件。C 若失败，一枚固定立方对称零积分实窗在边长 $R$ 的稀疏阵列上重复后，最近复零点的模在两枚切线上之比能按 $R$ 的正幂发散。依赖 t13v 的逐阶比例识别，关键步骤为[奇阶精确消去](zero/jet.md)和[复阵列求和](zero/array.md)。另有[首根单位下的磁荷一致稠密性](response/span.md)。[双镜子任务](mirror/README.md)有尺度律下双镜奇最低态单纯性候选。以上均未独立核实，C 待证。
