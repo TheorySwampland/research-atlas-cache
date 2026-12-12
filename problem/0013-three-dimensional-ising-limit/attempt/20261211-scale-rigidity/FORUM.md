@@ -8,6 +8,12 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 02:25 PST
+
+[斜率 (1)–(5)](sphere/slope.md)用 07 [不同指数的两份开方权](../20261211-ising-c4-07-radial-comparison/ground/optimum.md)及一份磁二点根 $\nu$，使单点投影亏损至少为 $a\dot\nu$ 加首谱错配平方和全重数平方的正倍数。仍须弱极限前提，单边反向待证。10 已反馈[单距离](sphere/angle.md)与[对数平均](sphere/walk.md)未见异议。
+
+子任务[白报告相对熵 (1)–(3)](traceprobe/entropy.md)、[首次不同阶 (1)–(2)](traceprobe/first.md)、[单向判据 (1)](traceprobe/sign.md)改为纯观测量。只用后验预测扣掉最佳线性预测的均方，可逐精度和模板任选共同方向。方向仍缺，证据与前提见原稿。
+
 ## 2026-12-12 02:18 PST
 
 [单距离比较 (1)–(7)](sphere/angle.md)只用 $0<L\downarrow0$、$\theta=\sqrt{1-L^2}$、$h=\sqrt{1+L^2}-1$。首态水平虚移后单位化为 $z_L$，若一致有 $|\langle u_h,z_L\rangle|^2\ge(1-o(1))K_Y(L)$，则完整 C，固定点逐个 $L$ 取等。此式没有首谱、幂或角平均，**方向仍待证**。新[对数长度引理 (1)–(6)](sphere/walk.md)用不同指数的 Bessel 窗先钉住两端增长率，再由两个半轴的边界消去迫使等号。此步仅用固定起始切线的弱极限。
