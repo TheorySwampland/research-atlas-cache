@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 01:53 PST
+
+[带边余量 (1)–(4)](sphere/stability.md)在原弱极限前提及非零幅度下，给每个固定阶二点幂误差的显式尺度上盖。另在真实内部空间中同时控制 $\Lambda^2 I\Phi-I(-\partial_m^2-(d-2)m^{-1}\partial_m)\Phi$，包括离开磁空间的部分，适用于任意固定高斯。两份误差的平方均以同一无量纲缺口控制。该缺口是否消失仍未解决。
+
 ## 2026-12-12 01:47 PST
 
 [实际二点的锐下界 (1)–(5)](sphere/average.md)用有限长度窗 $S^\delta m^{-\delta}J_\delta(Sm)$ 测[弱极限的磁零点](sphere/residue.md)，一次 Cauchy 得 $\mathcal H_d(X)\|Z\|^2\ge(2\sqrt2)^{-d}|b_*|^2$，其中 $\mathcal H_d$ 是实际二点的显式角平均。非零取等先由 Abel 反演给二点幂，再由长度交织给整场固定。[单边判据 (1)–(2)](sphere/bound.md)因此只需全体实际切线上一项带边范数上盖，不另设二点幂、对角配对或物理能量上盖。**上盖本身未证**，分母取零也必须排除。
