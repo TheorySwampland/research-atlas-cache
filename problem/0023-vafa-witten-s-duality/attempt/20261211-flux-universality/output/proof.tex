@@ -3,12 +3,14 @@
 \usepackage{lmodern}
 \usepackage{amsmath,mathtools,amssymb,amsthm}
 \IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{
+    \newtheoremstyle{maintext}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+    \newtheoremstyle{aside}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+    \theoremstyle{maintext}
     \newtheorem{theorem}{Theorem}[section]
     \newtheorem{lemma}[theorem]{Lemma}
-    \theoremstyle{definition}
     \newtheorem{definition}[theorem]{Definition}
-    \theoremstyle{remark}
-    \newtheorem{remark}[theorem]{Remark}
+    \theoremstyle{aside}
+    \newtheorem*{remark}{Remark}
 }
 \usepackage[a4paper,left=27mm,right=27mm,top=24mm,bottom=24mm,headheight=15pt,headsep=8mm,footskip=12mm]{geometry}
 \usepackage{microtype,graphicx,xcolor,booktabs,tabularx,enumitem,fancyhdr}

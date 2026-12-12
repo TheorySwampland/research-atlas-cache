@@ -158,4 +158,19 @@ With the preceding conventions, every specified geometric flux equals
 In particular a flux with nonzero Brauer image has $\mathsf V_w=0$.
 \end{theorem}
 
-The evaluation will be proved first as a statement about coefficients. In \S\ref{sec:operator} the exceptional factors become operators at points of a sheaf. Their K3 values are computed in \S\S\ref{sec:k3}--\ref{sec:haar}. The universal formulas to which we apply these operators have two different origins. For ordinary sheaves we use Mochizuki's formula in \S\ref{sec:ordinary}. For a nonzero Brauer class the key step is to move \emph{one-dimensional} unframed sheaves through a path of gerbes, as in \S\S\ref{sec:transport}--\ref{sec:brauer}. A second set of exceptional coefficients then removes all dependence on the auxiliary source. Section~\ref{sec:reconstruction} gives the common reconstruction. The vertical calculation and the distinction between a cusp identity and the actual meromorphic transformation occupy \S\S\ref{sec:vertical}--\ref{sec:duality}.
+\subsection{How to verify the formula}
+
+\paragraph{Ordinary counts.}
+The pair prescription has a projective tangent term. Even at zero Higgs field there are potentially contributions from Chern classes above the virtual rank of the sheaf tangent. Lemma~\ref{surface:horizontal} eliminates them using two auxiliary section lines. A point modification can still change Gieseker stability. Lemma~\ref{hecke:rule} compares its two presentations, and Theorem~\ref{operator:theorem} allows one blowup to change the determinant degree to a unit modulo $r$. Thus the residue calculation of \S\ref{sec:ordinary} is needed only at coprime degree. The operator proof also works for the stable twisted counts.
+
+\paragraph{Nonzero Brauer image.}
+A nonzero map from a fixed locally free source of minimal rank gives a one-dimensional quotient. Duality converts this to a pair on a curve in the surface. The comparison in Theorem~\ref{transport:main} applies to the unframed factors of its wall crossings. Theorem~\ref{wall:split} then separates the source using formal weights. In \S\ref{sec:brauer} a high power of an insertion from a holomorphic two-form forces a specified rank-one factor to carry the obstruction trace reduction. This yields a second universal expression in which the source determinant can be varied independently at each exceptional curve.
+
+\paragraph{Determining the two expressions.}
+The exceptional multipliers without insertions give only $r$ sums. Marked exceptional curves supply a matrix of moments of rank at most $2^{r-1}$ after removal of a quadratic exponential. The K3 calculation in \S\S\ref{sec:k3}--\ref{sec:haar} and infinitesimal rank conditions in \S\ref{sec:reconstruction} determine which point insertions can be inverted inside an integral. This allows a comparison with the test of \S\ref{sec:test} after clearing denominators. The ordinary answer is obtained first. Its application to an algebraic specialization on the test family supplies the twisted test. Only this auxiliary family requires a period variation of the surface.
+
+\paragraph{Matching the cusps.}
+The vertical calculation starts from framed sheaves. The first and mixed period derivatives in \S\ref{sec:vertical} determine the individual summands of the blowup weights. Section~\ref{sec:continuation} continues their sums and identifies the germs at the other cusp. Section~\ref{sec:duality} compares the geometric dimension projections with the modular translates and fixes the phase for $r=2$.
+
+\paragraph{A normalization check.}
+For K3, $q^a g^2=\eta(\tau/r)^{-24}$. Since the lattice is even, the horizontal part of $z_w$ keeps exactly the terms $q^{d/r}$ with integer $d\equiv -(r-1)c^2/2\bmod r$ in this eta power. The vertical part is $\one_{\{w=0\}}\eta(r\tau)^{-24}/r^2$. In particular at $r=2$ the coefficient of $q^{-2}$ in $U_0$ is $1/8$, while a flux of square two modulo four starts with $q^{-1/2}$ in $z_w$, including for a non-algebraic flux. This recovers the powers and divisors in the K3 case of \href{https://arxiv.org/abs/2006.10368v2}{Jiang--Kool}.
