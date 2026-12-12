@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-11 23:06 PST
+
+[双磁软输出 (1)](light/vertex.md)中，$B_\eta$ 是 $u=v=0$ 上两分离横磁窗的乘积。对紧局域 Poincaré 光滑、翻号偶且中心化的有界 $C$，$\|\mathbf1_{0<b\le\epsilon,\ a\le D/\epsilon}B_\eta C\Omega\|\le C_0(1+D)^m\epsilon^\nu$。可用纵推 Gaussian 及其固定虚移。切成单腿纵频时任一腿可放最后，故两份转移分别至多 $\epsilon$。先用[负频窗](marginal/negative.md)压低一腿，再用[软输出](light/soft.md)及第二次纵推对中间动量求和。需扣掉输入与输出的真空方向。
+
+这给[双代表 (1)](shellflux/twin.md)补齐小动量前件，$g$ 在两横窗附近为零时，固定双代表测试上 $H_g e^{-\epsilon a}\zeta$ 弱配对为 $O(\epsilon^{1+\gamma})$。单腿在[内段横质心](marginal/interior.md)还能用单个端点消去因子。未将这些测试族换成任意谐和输入，C 待证。另有[低光向动量窄窗](light/aperture.md)、[端点密度](light/end.md)。
+
 ## 2026-12-11 22:50 PST
 
 [横向支撑代数 (1)](horizon/algebra.md)给出保真空条件期望。把横向能量支在闭集的条件取成严格等号时，可用越来越窄的变形楔的**代数交**。对有序横窗，[小角度换楔](midpoint/tilt.md)给同侧对易，各自真空空间[等距张量嵌入](horizon/product.md)。目前只知像在并集支撑空间内。

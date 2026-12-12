@@ -15,6 +15,8 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [双磁软输出 (1)](light/vertex.md)、[严格降频 (1)–(6)](light/soft.md) | 翻号偶、中心化的局域光滑输入上，两枚横磁窗到 $0<b\le\epsilon,\ a\le D/\epsilon$ 的投影范数仅 $O((1+D)^m\epsilon^\nu)$。由此给[共同法向一阶局域性](shellflux/twin.md)所需输入。另见[单腿一次消去](marginal/one.md)、[内段](marginal/interior.md) |
+| [负转移的低光向输出](light/aperture.md)、[线段端点](light/end.md) | 任一负转移窗的低输出细带按真实磁二点作归一后平方可和。读 $r\asymp h^{-1}, w\asymp h^2$ 的端点密度。该结果还不足以证明中点符号 |
 | [横向支撑代数](horizon/algebra.md)、[真空积](horizon/product.md)、[有序窗](midpoint/tilt.md) | 光面能量支在闭集的投影精确来自一份保真空条件期望。沿横轴有序的窗给相互对易的代数和真空张量嵌入。未证明张量像全满或近似支撑的定量版本 |
 | [负光向转移](marginal/negative.md)、[外磁窗](marginal/exterior.md) | 在 $b$ 负转移离零时，磁窗将有界 $b$ 上的 $E^{1/2}$ 输入送入 $E^s,\ s<(1-\beta)/2$。用 07 的探测器估计。另见[法向两侧](shellflux/normal.md)、[伴随](shellflux/adjoint.md)、[实外窗](shellflux/outside.md) |
 | [短距端的局部作用](escape/trace/README.md) | 短距有协变极限且点迹首项能量 $d<2$ 时给真面局部等价，$d<3/2$ 时进一步给体场局部等价和有限个本征场生成的条件指数密度。首项限制仍缺 |
