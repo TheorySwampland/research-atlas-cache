@@ -379,3 +379,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [任意穿源 (1)–(2)](contact/mix.md) 实际切线上 $F(v)\le1-d$，$R/r\to\infty$，任意两内标 $x,y$ 在 $Q_r$、外标 $z,w$ 在 $Q_R^c$，则 $\Gamma_{xz}\Gamma_{yw}/(\Gamma_{xw}\Gamma_{yz})=1+o_d(1)$。源可占满所有圈，标可在源上，$w$ 可换为磁荷方向，标可为非负窗。无速率。
 * [命中 (2)](contact/transit.md) 重权双流分量的 $T_i=(\mathbf1_{i\in K}+\Delta_i^2)/E(\mathbf1_{i\in K}+\Delta_i^2)$ 含删图磁化差。相隔大倍率时 $E T_iT_j=K_{ij}+o(1)$、$E T_iT_jT_k\le K_{ij}K_{jk}+o(1)$，$K_{ij}=\Gamma_{xz}\Gamma_{ij}/(\Gamma_{xj}\Gamma_{iz})$。稀选使 $K$ 近常数，后半圈体标的平均在前一圈的 $T_i$ 加权下集中到 $K$。由[前半圈 (1)](contact/active.md) 的 $\int\Delta\,dv$ 集中去掉权，得 $K$ 趋一。若有长的稀薄段则直接用[空带 (4)](contact/route.md)。下一步接穿源伸缩和反向定价。
+
+## 2026-12-12 13:44 PST 去核二点给孤立首根的外侧法向
+
+* [孤立 (2)](contact/ray.md) 设 $v$ 恰根、第二根有隙。可选 $o,l$ 让 $Q_{2l}$ 内与 $Q_l$ 外各有隙，$k$ 留核外。远 $z$ 的 $D_zF(v)\sim C\Gamma_{oz}(k)$，$C=p(v)/h_o(k)$。用 [穿源 (1)](contact/mix.md)（18426027）在远端加中间标，近表移动时[同一比值 (4)](contact/outer.md)；以旧角正谱和共同隙延拓。
+* [远尾替换 (1)–(4)](contact/coefficient.md) 让 $b$ 在 $Q_R$ 内等于 $k$，外仍有首根余量，$R/l\to\infty$ 时 $F(v-k+b)-1$ 的主项恰为 $C[q_o(b)-q_o(k)]$。对只增或只删有相对误差，增减并存则付两正段误差。[固定测度 (1)](contact/probe.md) 在空盒里放小球并保持非零内荷，反读孔心磁化。[外尾 (4)–(5)](contact/suffix.md) 在 09 同一有效源、01 稠密外尾假定下得到去核磁化的极值条件，余项为截断误差单位的 $o(1)$。未证这个正最大值不可能。
