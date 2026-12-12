@@ -104,7 +104,7 @@ $F$ 在 $\mathfrak m$ 中的边缘为 $dp/(2\pi p^2)$。本篇的条件坐标 $p
  v_A r_A(C)=\langle Q_A,U_C Q_A\rangle
    =v_A-\langle Q_A,Q_C\rangle .
 \]
-这里 $Q_A$ 与原列表的第二槽 $U_A Q_C$ 正交。若用逆门，偏迹系数相同，因为它是原压缩在归一迹内积中的伴随且标量为实。令 $A$ 沿表 $(A,C_1,\ldots,C_n)$ 依次移至末尾，每个相邻门只涉及 $A$ 和一个尚未碰过的槽。递次偏迹得到 $\langle Q_A,(\prod_j U_{C_j})Q_A\rangle=v_A\prod_j r_A(C_j)$；用原槽坐标时，最内层单门独有的槽先取迹，如 [正向矩](cayley.md) 式 (4) 的证明。由 [辅助相位](tilt.md) 式 (1)–(2) 的两槽极限，得到第二行。又由 $\langle Q_A,U_W Q_A\rangle=v_A-\langle Q_A,Q_W\rangle$，其中 $Q_W$ 是列表自旋和，此等式同样只用总自旋守恒及原列表正交性，得到第三行。用 $W X_{W'}=X_{WW'}-X_W$ 和 $m_A(WW')=m_A(W)m_A(W')$ 即得第四行。这一步允许 $Y$ 来自任意正向词的线性闭包。
+这里 $Q_A$ 与原列表的第二槽 $U_A Q_C$ 正交。若用逆门，偏迹系数相同，因为它是原压缩在归一迹内积中的伴随且标量为实。令 $A$ 沿表 $(A,C_1,\ldots,C_n)$ 依次移至末尾，每个相邻门只涉及 $A$ 和一个尚未碰过的槽。递次偏迹得到 $\langle Q_A,(\prod_j U_{C_j})Q_A\rangle=v_A\prod_j r_A(C_j)$。用原槽坐标时，最内层单门独有的槽先取迹，如 [正向矩](cayley.md) 式 (4) 的证明。由 [辅助相位](tilt.md) 式 (1)–(2) 的两槽极限，得到第二行。又由 $\langle Q_A,U_W Q_A\rangle=v_A-\langle Q_A,Q_W\rangle$，其中 $Q_W$ 是列表自旋和，此等式同样只用总自旋守恒及原列表正交性，得到第三行。用 $W X_{W'}=X_{WW'}-X_W$ 和 $m_A(WW')=m_A(W)m_A(W')$ 即得第四行。这一步允许 $Y$ 来自任意正向词的线性闭包。
 
 对单原子正权用 [快度过程](rapidity-process.md) 式 (14) 在 $L^2(\mathfrak m)$ 逼近。乘积望远镜给任意有限个槽的逼近。对于紧支一般正权，用同质量离散测度作弱逼近。$X_W$ 中对应的单个增量由路径连续性逐点收敛，平方范数由 [波形分解](wave.md) 式 (6) 确定且不变，因而在 $L^2$ 中强收敛。确实有界增量先对有限测度集合上的测试通过支配收敛，结合范数有界给弱收敛。其余内积可用乘积望远镜传递，$m_A$ 用 $\mathbb P_A$ 的有界密度或有界收敛即可。
 
@@ -162,7 +162,7 @@ $F$ 在 $\mathfrak m$ 中的边缘为 $dp/(2\pi p^2)$。本篇的条件坐标 $p
 
 ## 解析乘子与线性算子束
 
-固定 $b$，简写 $c=c_b$，$S_t=e^{itG_b}$。若 $c=0$ 结论显然，以下设 $c>0$。在 (7) 中，$S_t$ 是酉算子值的乘子 $M_t(p)$，原因是它与 $C$ 的所有谱投影交换。这里可取可分 Hilbert 空间。由 (1) 中 $K_{AC}$ 的连续性（见 [辅助相位](tilt.md)）、路径连续性和上述正权逼近，正向词可用可数稠密族逼近。乘子表示也可直接在圆周坐标验证，对常向量作用后与任意标量指标函数交换，用可数稠密族和逆算子即得几乎处处的酉矩阵值。
+固定 $b$，简写 $c=c_b$，$S_t=e^{itG_b}$。若 $c=0$ 结论显然，以下设 $c>0$。在 (7) 中，$S_t$ 是酉算子值的乘子 $M_t(p)$，原因是它与 $C$ 的所有谱投影交换。这里可取可分 Hilbert 空间。由 [辅助相位](tilt.md) 式 (1) 中 $K_{AC}$ 的连续性、路径连续性和上述正权逼近，正向词可用可数稠密族逼近。乘子表示也可直接在圆周坐标验证，对常向量作用后与任意标量指标函数交换，用可数稠密族和逆算子即得几乎处处的酉矩阵值。
 
 对任意实 $t$，$U(c|t|)S_t$ 在 $\mathscr K$ 上都是等距乘子，因为它是 $V_+(2t)$ 或 $V_-(-2t)$。所以
 \[
@@ -628,3 +628,99 @@ $d\sigma_*(x)=D_*|x|^{-1/3}dx/(4I_0)$ 所得。
 $D_*|x|^{-7/3}dx/(4I_0)$ 对 $2(1-\cos(tx))$ 的积分。仍用上述 $g$，这次以 $1-g(x)$ 夹逼带外指示函数，用 $g(0)=1$ 将其写成 $\widehat g(t)$ 对 $1-\cos(tx)$ 的 Fourier 积分。由于 $(4+2\theta)/3<2$，同一三阶导数界给误差 $O(R^{-2\theta/3}\epsilon^{-2}+\epsilon)$。取 $\epsilon=R^{-2\theta/9}$ 得第二式。
 
 (23)–(32) 约束实际乘子的二阶行为和频率尾。余项幂次很小，没有由此得到四阶展开或 [题定函数的等式](variance.md)。
+
+## 有限个方向的联合临界谱
+
+(23) 可以同时保留多个方向，包括特征函数的虚部。仍取紧支概率 $f$，给定有限个实值有界方向 $b_j$，只要求 $\int b_j\,df=0$，不限一阶快度矩。记
+\[
+ d_j=-2\int yb_j(y)df(y),\qquad
+ u_j=\mathsf A_{b_j}e,\qquad
+ L_j(p)=\mathsf B_{b_j}+p\mathsf A_{b_j}.
+\]
+令 $\tau_{ij,p}$ 表示强对易的 $L_1(p),\ldots,L_n(p)$ 关于 $u_i,u_j$ 的矩阵元联合谱测度。则对任意 Schwartz 函数 $a$，$w\downarrow0$ 时有
+\[
+ \boxed{\displaystyle
+ w^{-2/3}\int a(x/w)d\tau_{ij,w^{2/3}p}(x)
+   =\mathcal T_{ij,p}(a)+O_a(w^{\theta/18})}
+ \tag{33}
+\]
+对全部实 $p$ 一致成立，其中
+\[
+ \mathcal T_{ij,p}(a)=
+ \begin{cases}
+ |p|\,d_i d_j\displaystyle\int v^2a(d\,|p|^{3/2}v)\,d\mathcal L_*(v),
+       &p\ne0,\\[4pt]
+ \dfrac{D_* d_i d_j}{4 I_0}
+      \displaystyle\int a(dv)|v|^{-1/3}\,dv,&p=0 .
+ \end{cases}
+\]
+这里 $d=(d_1,\ldots,d_n)$，$a(dv)$ 表示在向量 $v d$ 处取值。若 $d=0$，两式均直接定义为零。因而整个矩阵极限只支持在这条直线上，且矩阵方向为 $d_i d_j$。这给出各辅助方向的共同极限，仍然使用同一个未知形状的 $\mathcal L_*$。
+
+### 复特征函数
+
+对 $r\in\mathbb R^n$，写 $b_r=\sum_j r_j b_j$、$u_r=\sum_j r_j u_j$，记
+\[
+ \begin{aligned}
+ \mathscr R_\delta(r,p)
+ &=\frac{1-\langle e,\exp(i\delta^{-3}L_{b_r}(\delta^2p))e\rangle}{p^2},\\
+ \mathscr R(r,p)
+ &=\frac{1-\mathcal F(p|r\cdot d|^{2/3})}{p^2}.
+ \end{aligned}
+\]
+这里 $L_{b_r}(p)$ 表示方向 $b_r$ 的束。由 $\langle e,L_{b_r}(p)e\rangle=0$，
+\[
+ \mathscr R_\delta(r,p)=\delta^4\int_0^{\delta^{-3}}
+   (\delta^{-3}-v)\langle u_r,e^{ivL_{b_r}(\delta^2p)}u_r\rangle dv .
+ \tag{34}
+\]
+这从标量二阶积分余项和谱定理得到，不要求 $e$ 属于生成元平方的定义域。两函数由 (34) 及 (24) 在零点连续延拓。
+
+对 $|r|=1$，(23) 的证明给 $\operatorname{Re}\mathscr R_\delta(r,p)=\mathscr R(r,p)+O(\delta^\theta)$，常数在单位球上一致。具体地，(27) 原样成立，(29) 前的 $G_\delta-\Omega$ 换成 $G_\delta-(r\cdot d)\Omega$，其中 $G_\delta$ 用 $b_r$，其余各步的常数仅需要方向范数和 $|r\cdot d|$ 的上界。带限复原使用同一个最大带宽。该论证不要求 $r\cdot d$ 非零。
+
+对 $a_0>0$ 有缩放关系
+\[
+ \mathscr R_\delta(a_0 r,p)=a_0^{4/3}\mathscr R_{\delta/a_0^{1/3}}(r,a_0^{2/3}p).
+\]
+在右侧新尺度小于一时用刚才实部的一致上界，大于等于一时用 (34)。故 $\operatorname{Re} \mathscr R_\delta(tr,p)\le C |t|^{4/3}$。按 (30) 的条件律解释，对 $0\le t\le 1/M$ 取平均，得到
+\[
+ \Pr\{|G_\delta|>M\mid F_\delta=p\}\le C p^2 M^{-4/3}\qquad(M>0).
+ \tag{35}
+\]
+因此 (26) 的前两行也适用于 $(F_\delta,G_\delta)$。
+
+现给虚部的估计。由 (11) 及中心化，给定 $F_\delta$ 时 $G_\delta$ 均值为零。故可在 (30) 使用
+$j(x)=\sin x-x$ 代替原来的余弦差，极限侧在各 $p_0$ 上均值为零。先将其换为
+$j_N(x)=j(x)\chi_0(x/N)$，$N\ge1$，其中 $\chi_0$ 实偶、光滑紧支，且在 $[-1,1]$ 为一。由 (35) 与 (26)，宽度 $\delta$ 的测试在除以 $\delta$ 后的尾误差为 $O(N^{-1/3})$。截断后有
+\[
+ \begin{aligned}
+ |j_N(x)|&\le C N\min(1,|x|^2),\\
+ |j_N(x)-j_N(y)|&\le C N\min(1,|x-y|)
+                         \,[\min(1,|x|)+\min(1,|y|)] .
+ \end{aligned}
+\]
+第二式在距离小于一时由导数界 $|j'_N(x)|\le C\min(1,|x|)$ 得到，大距离时由第一式得到。因此 (27) 外移及 (29) 内部的 Cauchy–Schwarz 证明同样适用，代价至多 $O(N\delta^\theta)$。这里对 $G_\delta$ 的截断二阶量在 $E_R$ 上可用 (29) 和 $(r\cdot d)\Omega$ 的截断二阶量控制。选 $N=\delta^{-\theta/2}$。虚部本身由 (34) 是实轴上带限的，和 (31) 用同一带宽。复函数的虚部按实轴限制与其复共轭之差处理。对 Schwartz 核作 (30) 后相同的复原，得 $\sup_p|\operatorname{Im}\mathscr R_\delta(r,p)|\le C\delta^{\theta/6}$。
+
+结合实部的估计和缩放关系，置 $\zeta=\theta/6$，则
+\[
+ \sup_{p\in\mathbb R}|\mathscr R_\delta(r,p)-\mathscr R(r,p)|
+       \le C\delta^\zeta |r|^{(4-\zeta)/3}
+       \qquad(r\in\mathbb R^n).
+ \tag{36}
+\]
+在 $|r|\le\delta^3$ 时直接用 (34) 和 $\mathscr R$ 的 $C|r|^{4/3}$ 上界即可。
+
+### 联合谱的反演
+
+置 $h(x)=x_i x_j a(x)$，$w=\delta^3$。因 $L_j(\delta^2p)e=\delta^2p\,u_j$，对 $p\ne0$ 有
+\[
+ w^{-2/3}\int a(x/w)d\tau_{ij,w^{2/3}p}(x)
+ =-\int_{\mathbb R^n}\widehat h(r)\mathscr R_\delta(r,p)
+            \frac{dr}{(2\pi)^n}.
+\]
+这只需联合谱定理和 $h(0)=0$。固定 $w$，左边由联合酉群及 Fourier 反演关于 $p$ 连续，右边由 (34) 也连续，所以在零点仍成立。由 (36)，右边用 $\mathscr R$ 代替 $\mathscr R_\delta$ 的误差为 $O_a(w^{\theta/18})$。对 $p\ne0$，将 $\mathscr R$ 的定义代回再作 Fourier 反演即得 (33) 非零点的表达式。对 $p=0$，使用
+\[
+ \mathscr R(r,0)=D_*|r\cdot d|^{4/3}/2
+ =\frac{D_*}{4I_0}\int_{\mathbb R}
+          (1-\cos(vr\cdot d))|v|^{-7/3}dv
+\]
+并利用 $h(0)=0$，得到 (33) 其余部分。绝对交换由 $\widehat h$ 快速衰减及余弦差积分的 $4/3$ 次增长保证。
