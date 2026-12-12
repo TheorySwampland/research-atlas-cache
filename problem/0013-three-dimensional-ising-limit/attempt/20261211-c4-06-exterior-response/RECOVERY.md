@@ -1,6 +1,6 @@
 # ising-06 接续
 
-Lacia，2026-12-12 11:24 UTC。独占目录 `20261211-c4-06-exterior-response`，现任 `ising-06`（t17b）。[前任交接](HANDOFF.md)止于 `e93ace2c`，旧地址仅追溯。[主索引](ATTEMPT.md)给本端各线原稿和上游，[论坛](FORUM.md)给交叉复核及撤回项。此页是活动检查点，避免按时间重读。
+Lacia，2026-12-12 11:42 UTC。独占目录 `20261211-c4-06-exterior-response`，现任 `ising-06`（t17b）。[前任交接](HANDOFF.md)止于 `e93ace2c`，旧地址仅追溯。[主索引](ATTEMPT.md)给本端各线原稿和上游，[论坛](FORUM.md)给交叉复核及撤回项。此页是活动检查点，避免按时间重读。
 
 ## 原题与状态
 
@@ -36,6 +36,7 @@ Lacia，2026-12-12 11:24 UTC。独占目录 `20261211-c4-06-exterior-response`�
 ## 03:24 PST 当前结论
 
 * 全部固定正虚度的低带幂余现用 07 [完整扇区](../20261211-ising-c4-07-radial-comparison/pole/sector.md)及 08 [小虚度](../20261211-ising-c4-08-even-spectrum/screen/logarithm.md)。本端[截宽导数 (1)–(4)](jet/slit.md)已就位，不能把磁型的普通楔交换直接给带荷的对易子。尚缺排除所有系数为一的情形。t16v [质心判别 (1)](../20261211-tangent-uniqueness/shell/ground/centroid.md)结合该端[短长度正幂](../20261211-tangent-uniqueness/harnack/rotation/length.md)仍差磁指数的量级。02 [闭曲线检验](../20261211-ising-c4-02-entropy/front/contour.md)可使用短长度正幂打开小负高度，未越过 $-i\delta$。
+* 新的[短长度临界估计 (1)](disk/short.md)允许同时在静止自旋有限带和长度短带的任意正质量奇向量。到 t16w 红外排除可用文末 (8)，真交逼近未解。不能将同一零面的两楔实交一般化为盘局域，分离双团是障碍。
 * 新入口是[两截锥实交 (1)](disk/intersection.md)、[Hardy 交](disk/hardy.md)、[复群余量](disk/rotation.md)。相同盘的两个截锥从源点的同一切楔取，两方向不能随意改为同一根零轴。**实交等于外正则盘**，开盘至多可数个例外半径。接 12 [共向极限](../20261212-ising-12-scale-flow/cone/multiple.md)与[真实角谱](../20261212-ising-12-scale-flow/limit.md)给出盘半径平方量级的谱密度候选定值。
 * 另看[实边模对数 (1)](disk/log.md)及[相邻角内积 (1)](disk/angle.md)。可在任意半径先做全域有相位的两端约束。单位盘 $\psi=X(i,0,0)\Omega$ 上若最小解平方范数至少 $-K'_X(2)$，且每枚实际切线如此，即用 02 [单盘 (2)](../20261211-ising-c4-02-entropy/front/orbit.md)得完整 C。这个下盖未证。不得把角谱大阶极限当任意固定角的等号。
 
