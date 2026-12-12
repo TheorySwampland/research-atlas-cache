@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 15:41 PST · 保持质量的横频延拓
+
+[任意远位置的质量式](marginal/flux.md) 也适用伸缩固定的切线。[换变量](marginal/chart.md) 取 $q=R\sqrt z$、$p=M^2/R^2$、$d=2S/(Mr)$，则 $w=pd/(p+z)$，单磁质量平方在 $R$ 单位为 $\rho=p(1-d)$，与 $z$ 无关。用任意远位置的非零通量消掉分母，每尺度先选母切线使其短单位恰为 $U$。[共同扇区 (1)–(5)](marginal/sector.md) 得 $c_U(\mu(e^{-isx})J f(n^2))$ 关于 $s>0$ 的全纯扇区，$f$ 只须 Schwartz。仍依赖双磁端点和全自旋首项，未得 C。
+
 ## 2026-12-12 15:33 PST · 端点配对的质量分解
 
 [质量分解 (2)](marginal/split.md) 对 02 front/fixed 内段给每个光滑质量窗的读数。以 $X_q=\sigma_{-\log q}X$ 记短单位，则 $\varphi(M^2/q^2)$ 恰在 $w$ 上给 $c_{X_q}(\mu(-1)J[\varphi((n^2+w)/(1-w))])$。关键是[换轴后的左槽 (3)](marginal/total.md)，横质心窗 $i$ 平移成 $i(Y+B_q)$，光面剖面 $g$ 在 $Y$ 处取值，故总法向动量可换成左腿。再用[单磁腿 (1)](marginal/side.md)和 02 vertex/face。固定角、质量带对 $U_q$ 的普通范数下界见 (3)。分布版本，未确定符号。
