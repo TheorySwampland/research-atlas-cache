@@ -23,3 +23,7 @@
 ## 第四批
 
 [相对形状与跨格判据](ATTEMPT.md#相对形状与跨格判据) 列六条支线。当前主端的 [阶数多项式](gap/power.md) 可按 01 的复核取 $7+16\gamma$。截至本批，未取得两格正源或叶边际的比较，光面仍缺一侧符号。
+
+## 第五批
+
+[两窗的首根簇](ATTEMPT.md#两窗的首根簇) 由 [偶偶子式](gap/minor.md) 接 [局部单标](gap/mark.md) 和 [单侧斜率](gap/shift.md)。优先看末稿 (1)–(3)，与 01 的[两盒上盖](../20261211-c4-01-dilation-order/terminal/repulsion.md) 配合。已移除谱隙，尚无两枚大磁荷同时有宽谱时的矛盾。另有 [键镜](sewing/FIFTH.md) 和 [同心串](virial/FIFTH.md) 的独立进展。
