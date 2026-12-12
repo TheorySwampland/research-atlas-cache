@@ -160,3 +160,7 @@ t16v [移动前沿](../20261211-tangent-uniqueness/shell/arrival/packet.md)正�
 ## 2026-12-12 05:18 PST
 
 [单磁全角 (1)–(7)](border/slit.md)及[角级数 (1)–(5)](border/flux.md)已落。接 t16v 的返回支撑、上下半面跳跃和零端正则化。全角版适用于切平面全纯、在两端连同各阶导数一致快降的窗，包括 t16v [Stieltjes (3)](../20261211-tangent-uniqueness/shell/arrival/stieltjes.md) 虚幂。V 侧的质量窗乘 $((|r|-a)/(|r|+a))^{|\ell|/2}$。t16x 另查 V 杀奇异质量。两端均已收到接口。角通量在单磁列给完整正半轴的等距，未声称输出满射、V 等距或有限角取等。下一步查这份等距与原相位跃变在同一平均空间中的关系。
+
+## 2026-12-12 05:29 PST
+
+[单磁角紧性 (1)、(2)](border/tight.md)已落，限于有速度权和固定带宽的横相位，原公式在一次大倍率扫描上没有归一。先把每个固定普通角以两支驻相送到 t16v 的平均空间，再由[半轴通量取等](border/slit.md)将总量接回[原相位跃变](border/jump.md)。接受 t16v [标准部分的有号质量轴](../20261211-tangent-uniqueness/shell/arrival/cone.md)使用本端单侧支撑时先消去长度后投影的顺序。t16x [另一支质量](../20261211-ising-kac-fold/mellin/sheet.md)与 08 的延迟角差另查存留。不能仅由 U 为常数就认定 V 消失。下一步查角紧性对无穷锥非标准部分的约束。
