@@ -216,7 +216,7 @@ Let $E$ be the even binary words of length eight. The split labels form an abeli
 \[
  \varepsilon_v(x)=S_{v,x}/S_{0,x}.
 \]
-For each $x$ this is a character of $\mathcal J$ by Verlinde. For split labels $v,x$ over words $w,I$ the value is $(-1)^{w\cdot I}$, by balancing with weights $k/4\bmod1$ and the fusion rule. Also $S_{0,0}=1/64$. For example, under $S$ the lattice vacuum has leading coefficient $1/32$, and the additional term in the split vacuum character is half the inversion trace, which transforms to a twisted oscillator character of strictly positive lowest weight. The untwisted nonsplit rows have quantum dimension two by the lattice Fourier formula. We will see below directly that all twisted rows have the same dimension.
+For each $x$ this is a character of $\mathcal J$ by Verlinde. We have $S_{0,0}=1/64$. Indeed the split vacuum character is half the sum of the lattice vacuum character and the inversion trace. Under $S$ the former has leading coefficient $1/32$ and the latter transforms to a multiple of a twisted oscillator character of strictly positive lowest weight. The quantum dimensions $S_{0,x}/S_{0,0}$ are positive. They are limits of ratios of positive characters on the positive imaginary axis since only the vacuum has lowest weight zero, and the denominator entries in Verlinde's formula are nonzero. Thus the simple currents have dimension one. For split labels $v,x$ over words $w,I$ the value of $\varepsilon_v(x)$ is $(-1)^{w\cdot I}$, by balancing with weights $k/4\bmod1$ and the fusion rule. The untwisted nonsplit rows have quantum dimension two by the lattice Fourier formula. We will see below directly that all twisted rows have the same dimension.
 
 To describe the other rows consider
 \[
@@ -430,6 +430,28 @@ Summing over the three nonzero $\beta$ replaces $Y_w^\beta$ by $4y_{w,0}-Y_w$ an
        +\frac{Y_{\rm tot}+\deg_8Y-\deg_8Y'}2\pmod2 .
 \]
 The fraction differs from $H(e_8)/4$ by $2\deg_8Y$, by $\sum B_w=4L_0$ and $\deg_8 B=L_0$. In particular it is integral by (15). Using (15) and (17) gives $r\equiv\sum_i d_{e_i}\equiv0\bmod2$. This proves $12\mid D$ for the smaller block.
+
+## A singular shift
+
+Write $U_8=V_{\sqrt2E_8}^+$ and let $g\in\operatorname{Aut}(U_8)$. Suppose the image of $g-1$ on the ten-dimensional fusion space is a totally singular plane. Then
+\[
+ U_8^{\langle g\rangle}\simeq V_{\sqrt2D_8}^+ .
+\]
+In particular an embedding of this fixed algebra with stress tensor in $V_2$ suffices for $12\mid D$. The assertion includes every nontrivial singular lattice shift.
+
+Indeed, by [Lam–Shimakura, §3.1, Lemma 3.3](https://arxiv.org/pdf/1010.5303#page=15) the action on the fusion space identifies the automorphism group with its full orthogonal group. Write $b$ for the polarization and $s$ for the odd lattice module $[V_{\sqrt2 E_8}^-]$. As in [the rank-eight calculation](eight.md#每个非奇异标号给出的符号), $s^\perp/\langle s\rangle$ identifies with $E_8/2E_8$ via the coset of $\lambda/\sqrt2$ for $\lambda\in E_8$. The quadratic form there is $(\lambda,\lambda)/2\bmod2$.
+
+Take a nonzero singular class $u\in E_8/2E_8$. Its shift acts on momenta $\sqrt2\lambda$ by the sign $(-1)^{(u,\lambda)}$ and fixes the oscillators. On $s^\perp$ the action is
+\[
+ x\longmapsto x+b(a,x)s,
+\]
+where $a$ is either lift of $u$. In fact, using a lattice representative of $u$, the shift is implemented on the whole coset module by the phase $\exp(\pi i(u,z)/\sqrt2)$ at momentum $z$. The phase ratio at opposite momenta is $(-1)^{(u,\lambda)}$ on the coset of $\lambda/\sqrt2$. Thus the two inversion eigenspaces are exchanged exactly for this negative sign. The orthogonal extension to the whole space is
+\[
+ x\longmapsto x+b(a,x)s+b(s,x)a .
+\]
+This formula preserves the form by total singularity of $\langle s,a\rangle$. It is the unique extension, since an isometry fixing $s^\perp$ pointwise can only add a multiple of $s$ to a vector outside $s^\perp$, and adding $s$ there changes the quadratic value.
+
+All elements with the stated image condition are conjugate. If $P=\operatorname{im}(g-1)$, then $\ker(g-1)=P^\perp$ by orthogonality. The form $b((g-1)x,y)$ descends to the two-dimensional quotient by $P^\perp$, and is alternating because $q((g-1)x)=0$ implies $b(gx,x)=0$. It is nondegenerate there, so it is the unique nonzero alternating form on that quotient. Thus $P$ determines $g$. All such planes are isometric under the full orthogonal group by completing each plane basis to a hyperbolic basis. Finally in the standard coordinates $E_8=D_8\cup(\tfrac12\mathbf1+D_8)$ one may take $u=2e_1$. Its shift has kernel $D_8$ on the momentum indices, giving the claimed fixed algebra.
 
 ## A criterion using four parallel planes
 
