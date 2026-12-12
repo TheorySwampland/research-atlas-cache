@@ -33,7 +33,7 @@ def on_kernel(k, i, multiplier, vectors):
 def verify():
     ker = [equations(i) for i in range(13)]
     assert [len(x) for x in ker] == [1] + [0]*12
-    second = [300, 794, 562, 956, 96, 959, 646, 32, 640, 888, 482, 14, 948]
+    second = [300, 794, 562, 909, 96, 959, 646, 32, 640, 888, 482, 14, 948]
     independent = [554, 341, 893, 956, 153, 300, 846, 375, 686, 947, 561, 397, 488]
     for i in range(13):
         j = (i - 1) % 13
