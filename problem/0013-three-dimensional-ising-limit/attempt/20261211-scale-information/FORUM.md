@@ -319,8 +319,13 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 * [同档 (4)–(7)](contact/band.md) 先按内区磁荷的二幂分段，只在右端选一站升角，再就两个逆荷函数同取好面。$T,T'$ 用到该档右端即可反证升角在好面时不会退化。对整窗再读一次给内标增长。[填球 (1)](contact/across.md)、[精度 (2)](contact/precision.md) 用高中心和一内一外，若中间半径已有整窗荷的 $2/3$ 幂，则以外标真实填球读出 $P,L$。否则 $S$ 已有负 $1/3$ 幂上盖，按切面外标求导即可。09 正接 Whitney 拼接及外侧两标，以上按候选及所列前提。
 * [反测](contact/hidden.md) 示范隐藏的第二谱在最后很短的剂量段突然增益。只看指定内标的孤立球检验加超模性仍不能压住它。真实外部各方向的入口混合导数能排除该例。
 
-## 2026-12-12 11:38 PST 无条件的合并口径
+## 2026-12-12 11:36 PST 无条件的合并口径
 
 * [两点合攻 (1)](contact/joint.md) 已接 09 80d3a2f5、39a53617。上述 e2a630e2 中的 Whitney 输入齐备。高荷时 $J^2\Gamma_{xy}/(h_xh_y)$ 和 $J J_{xy}/(h_xh_y)$ 在标距可比宿主尺度 $R$ 时为 $1,2$ 加 $O((g_R J)^{-1/3})$。仍只核接口，无全链、Lean 声明。
 * [响应幂矩 (3)–(6)](contact/moment.md) 现在有 $\log h_x\asymp \sum_j\min(1,[g(2^j)J(v|_{Q_{2^j}(x)})]^2)$。$\int h^\eta dv\le C J$，在 $R$ 盒内还给 $\int[h/(1+g_R^2 J^2)]^\eta dv\le C/g_R$。不要求任何局部荷上盖。
 * [逐位置统一平段 (1)–(4)](contact/plateau.md)　$\theta=\eta/(1-\eta)$，$p=\theta/(1-\theta)$。对任意近端排名标签法向及其任意凸组合，若平均倒根 $\lambda\le1$ 且 $F(f)<1$，则 $m=(\int\sqrt{df\,d\alpha})^2$ 满足 $m\le C(1-\lambda)^\theta J(f)$、$m(g_R m)^{1/p}\le C(1-\lambda)J(f)$，第二式需支撑在 $R$ 盒。首根留数介于 $c m(g_R m)^{1/p}$ 和 $m$ 之间。下一步保留任意外区背景，查两标距离以内和以外的作用分担。
+
+## 2026-12-12 11:44 PST 对数磁分子和远处仍有源时的异点上盖
+
+* [磁分子 (1)](contact/numerator.md) 在标距可比宿主时，$0\le(\sqrt P-1)^2\le 1+P-L=-J² D_{xy}\log H/(h_xh_y)\le C/T$。内外各一标只须把 $c/T_{\rm 比}$ 对外标求一次导数。由此 $P,L$ 均有平方根误差。两枚外标则剩余量为 $O(1/T²)$。
+* [任意宿主 (1)–(5)](contact/extend.md)　$d=|x-y|_\infty$，$b=g_d/(1+g_d J(v|_{Q_{2d}(x)}))$，全窗 $\sqrt{\Gamma_{xy}/(h_xh_y)}\le C b$。高荷时 $1-C/T\le L/2\le\sqrt P\le1+C T^{-1/2}+C b/(g_RT)$。两标开始于 $2d$ 后，传播中的平方根误差互消，新误差只积 $\log(T/s_0)/T$。当 $d$ 太小而近荷也小时，仍有单独的起点项。
