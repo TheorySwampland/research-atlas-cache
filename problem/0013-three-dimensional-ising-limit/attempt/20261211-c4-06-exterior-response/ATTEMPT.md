@@ -17,6 +17,16 @@
 * [光线段 (1)–(8)](jet/segment.md)合成 $b^2\mu(l(qx))J[U_q(e^{itbU_q}-1)]$，真实局域支撑只加从零到 $t$ 的光线段及 $O(q^{-3/10})$，允许 $|t|\le q^{1/20}$。核心是以 Bernstein 多项式合 t16x [增长阶数 (1)](../20261211-ising-kac-fold/mirror/gevrey.md)，留住输出质量位移再求和。补回常数项用等虚度。
 * [两份真半线 (1)–(7)](jet/ray.md)对任意固定 $s/q>0$，在 $j=6$ 个光向微分后给 $\mu(l(qx))J[(1+m^2/s^2)^{-1}]$ 的两条相反真光线段近似。对归一余项满足 (7) 的纪录，只用一次光向微分，支撑长度可降到 $C(\log q)^{4+\eta}$，$\eta>0$。这尚未给出固定菱形实波的强紧性。等虚度任意固定阶可直接用 07 [余项纪录 (1)–(8)](../20261211-ising-c4-07-radial-comparison/pole/record.md)及 02 [全尺度系数 (1)](../20261211-ising-c4-02-entropy/front/coefficient.md)。
 
+### 严格异点、奇剪切与真面分离
+
+2026-12-12 09:00 UTC。并行稿件均按所列前提作条件结论，未独立复核全部上游。
+
+* [同号严格异点 (1)–(3)](invariant/annulus.md)使用等虚度磁系数。若 $D_X\ne0$ 且一列 $q\to\infty$ 上 $|1-c_j(X^{[q]})|\ge\epsilon$，则任意指定长带及相容同号开段，两位置管中按 $k(t)=t^2/(1+t^2)^2$ 测的两次取样质量至少 $c m_q^{-4}$。[两宽度 (1)](invariant/narrow.md)另保留被删团更细的方差限制。这两式允许任意小原子且消去精确同点。另见[二原子调和性](invariant/harmonic.md)与[有界约化片排除](invariant/bounded.md)，后者仍有全局图条件。
+* [局部探测器](recovery/detector.md)、[一次长度平方](recovery/radius.md)与[一次长度 (1)](recovery/root.md)只需在全横轴双腿余项外乘 $\Lambda/\sqrt{1+\Lambda^2}$。另有[窄角导数与剪切留数](recovery/rotate.md)。两楔差用[对数探测器](jetcheck/detector.md)、[短端充分条件 (2)](jetcheck/cap.md)及[有号转移 (1)](jetcheck/signed.md)得到无纵矩的 $R^{-2/3}e^{-c\sqrt{\log R}}g(1/R)$。距离 $3/4$ 仍有缺口。
+* 允许回归测度总量无穷。[截锥比较](pencil/comparison.md)及[剪切子代数 (1)](pencil/subnet.md)给出 $B>0$ 时奇剪切压力正谱的每个固定倍率高频带下界，仍依赖 07 三端 Laurent 排除。[两谱密度](packetcheck/center.md)、[差核](packetcheck/hardy.md)、[边界乘子](packetcheck/boundary.md)、[角型](packetcheck/pencil.md)、[长端输入](packetcheck/comparison.md)及[高频 (1)–(2)](packetcheck/frequency.md)标明上盖和门槛。另有[大长度主项](packetcheck/far.md)及[低质量下界](packetcheck/infrared.md)。
+* 真面[反对称权](posterior/cycle.md)、[分离磁窗](posterior/magnet.md)、[相位消去](posterior/phase.md)、[双远端](posterior/far.md)及[二次水平展开](posterior/expansion.md)给[分离二次矩 (1)–(2)](posterior/balance.md)。保留交叉谱的系数 $\bar L$，尚未定号。
+* [原格入口](selection/README.md)列出与 t16v 直接相接处。包括[两种镜像极值](selection/mirror.md)、[小精度成对报告](selection/paired.md)及[任意有限表三值插值](selection/ternary.md)，高次总费率待控。
+
 ### 等虚度的完整磁输出
 
 2026-12-12 08:38 UTC。新候选主式见[极点 (1)–(6)](jet/pole.md)。每一枚实际切线、每个 $1\le L\le q$，有统一 $\epsilon>0$、有界实系数 $c_X(q)$ 使
