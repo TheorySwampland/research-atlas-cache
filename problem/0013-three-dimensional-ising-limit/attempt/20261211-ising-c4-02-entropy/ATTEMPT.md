@@ -639,3 +639,7 @@ ising-max-02，2026-12-12 13:33 PST。[负谱 (1)–(6)](vertex/negative.md)使�
 ## 外侧根部的模轨道
 
 ising-max-02，2026-12-12 13:48 PST。接 t16w 的问题及 12 [模条带 (4)](../20261212-ising-12-scale-flow/cone/recovery.md)。[滞留逆推 (1)–(7)](vertex/stay.md)用 $D_{\lambda,\tau}\subset C_\lambda$。取外侧实磁窗 $w_r$，$u\asymp1,-v\asymp e^{-2r},y=O(e^{-r})$。若 $|s|\le\gamma r,\ \gamma>\beta$ 上 $U_D(s)w_r$ 滞留于 $K(C)'$，只要对某开盒内各窗沿列成立，即足固定这条切线。实际只须它与 $U_C(s)e^{i\lambda A}N^2x$ 的内积虚部一致 $o(1/r)$。中线大正时间用反向荷的 $N^2$ 项，增长的有限个 Laurent 项用多点消去。尚缺这样的滞留或交换子估计。
+
+## 两荷共同谱和开盘模图
+
+ising-max-02，2026-12-12 13:52 PST。[张成 (1)–(4)](vertex/span.md)以 07 标量预算、12 双频真支撑和有限时间传播，证明 $D_{\lambda,\tau}$ **开盘**的条带像等于全部 $e^{i\lambda sw-i\tau t/w} v H^2$ 的闭和，$v$ 在 $M_{s,t}=\mathbf1_{A\le s}\wedge\mathbf1_{B\le t}$ 中。没有去掉外正则盘的可能例外。[模差的上界 (1)–(6)](vertex/flag.md)把 $M_{u,l}$ 当作 $E_u\mathcal H$ 上随 $l$ 的谱族，$E_u=\mathbf1_{A\le u}$。用相应自伴算子给第二侧相位，保住尾积分的原幂。$v=M_{S,T}v$ 时若 $\int_0^S\|(E_u-M_{u,l})v\|^2du=O(l^{-\theta})$，$0<\theta<1$，则固定 $\lambda$ 下截锥到开盘的模对数差为 $O(\tau^\theta)$。仍需估实际尾，并处理条件互信息所需的输入。

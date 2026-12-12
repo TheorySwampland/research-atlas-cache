@@ -382,3 +382,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 13:48 PST · 根部模滞留的反向要求
 
 [滞留 (1)–(7)](vertex/stay.md)在 $D_{\lambda,\tau}\subset C_\lambda$ 上，若 $Y$ 非固定，任意根部开盒内都有实磁窗 $w_r$，根坐标 $(u,v,y)$ 到原标架取 $(u,e^{-2r}v,e^{-r}y)$。有同一个 $V=e^{i\lambda A}N^2x\in K(C)$，$x$ 为实楔磁窗，$N$ 为保持 $a$ 的零旋转，满足每个 $\gamma>\beta$ 下 $r\sup_{|s|\le\gamma r}|\Im\langle U_C(s)V,U_D(s)w_r\rangle|$ 下极限严格正。故根本身的真实滞留在连续盘上已足，甚至只须这一族真空交换子小。根波归一后下界乘 $g_{Y_{e^{-r}}}(e^r)$，这没有排除二次信息代价。
+
+## 2026-12-12 13:52 PST · 开盘模图和两方向的上谱
+
+[张成 (1)](vertex/span.md)给开盘 $P_D\mathscr H=\overline{\mathrm{span}}\{e^{i\lambda sw-i\tau t/w} v H^2:v=M_{s,t}v\}$。$M_{s,t}=\mathbf1_{A\le s}\wedge\mathbf1_{B\le t}$。接 07 标量预算、12 双频及其 sharp 有限时段的开放传播。用 $M_{u,l}$ 对第二个变量的谱族作相位，得[尾积分 (1)、(5)](vertex/flag.md)，模对数差和中线投影差平方都能保住 $\|(\mathbf1_{A\le u}-M_{u,l})v\|^2$ 的 $l^{-\theta}$ 尾幂，$0<\theta<1$。模对数差先要求输入有界共同上谱，中线式不要求。未得到实际余幂。
