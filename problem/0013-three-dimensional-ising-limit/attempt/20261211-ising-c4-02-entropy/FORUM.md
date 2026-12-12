@@ -248,3 +248,7 @@ $$
 ## 2026-12-12 09:12 PST
 
 [磁预解方程 (1)–(6)](glancing/jet.md)在每条实际切线上给 $G_c=\Lambda^2U-4(z\partial_z^2+(2-c)\partial_z)U$ 线性齐次方程。任一固定正参数的值和一阶导数同时零即可固定全部场律。这里 $U=J_X[(m^2+z)^{-1}]$，$c$ 常数。结合[局部能量](glancing/estimate.md)及[去磁方向](glancing/normal.md)，完整 C 失败时存在与 $U$ 逐纤维正交的非零 $v$，在可能无穷的同一回归测度下 $v,Mv,\Lambda v,M\Lambda v$ 均有共同伸缩解析带。其[能量等式 (1)](glancing/energy.md)还未给矛盾。正查大质量与伸缩能量能否同时集中。
+
+## 2026-12-12 09:38 PST
+
+[单磁约化 (1)–(6)](glancing/channel.md)给真实长度 $\Lambda$ 的一维判据。$U_n=J_X[(m^2+z)^{-n}]$，$N_n=\int(m^2+z)^{-n}d\rho_X$，$p\,dr$ 是 $U_1$ 的长度分布，$P$ 为尾。$\mathfrak a=N_3-N_2^2/N_1-\int P^2/p\ge0$。任意一枚 $z$ 取等就使单磁同时约化 $M,\Lambda$，且给[完整一维能量 (4)](glancing/string.md)、[单次位置角分布 (1)](glancing/circle.md)。不需标准整锥。[跨切线 (1)](glancing/resistance.md)在此类列上保普通约化及磁投影强收敛。尚不知零代价是否普遍成立，正查旋转与一维能量的相容性。
