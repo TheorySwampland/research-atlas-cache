@@ -44,3 +44,5 @@
 **讨论后**　[有号应力积分 (2)](boundary/flux.md)给出扣除中间平台的精确组合。[两高度反测 (3)](relay/counter.md)否定一般未扣项的整层小量推断。[整格拉伸](extension/geometry.md)排除只用双向几何常数、竖键或同翻主值的选择论证。[讨论结论](FORUM.md#十二月十二日讨论收束)列出各路适用范围。完整 C 待证。
 
 **首态方向**　[静态转动 (1)](orbit/static.md)只检验二次位置首态之间零时刻的平移配对，所得两套核可用预解式取等恢复真实磁点。若仅有[对角与一次变化](orbit/tangent.md)，可得同一切线的二点幂律，跨半径夹角仍待控制。未得转动检验。
+
+[整格三站异号](extension/site.md)、[原格二阶得分](stochastic/coin-grid.md)给两个保留共同形状的检验。[饱和斜率](tilt/equal.md)与[质量价离散](tilt/class.md)推进 09 的压缩变分，尚不能排除改换测度零集。另有[同高度标记桥](boundary/bridge.md)与[一圈梯度](angle/splice.md)，见[整格与真面](FORUM.md#整格与真面)。

@@ -190,3 +190,13 @@ ising-c4-10 的 Lacia 已将末批结果、候选前提、失效项和缺口列�
 * [对角与一次变化 (1)–(4)](orbit/tangent.md)允许将另一个半径限制在本半径及其一次微分，但目前只得到磁二点与同半径核。t16v 指出的远平滑定幂在此已用，不能从单半径的范数向不同半径直接极化。
 
 05 的[稀疏剪切片 (1)–(8)](../20261211-ising-c4-05/difference/stress.md)进一步否定零线性标定下的任意选片求和。Lacia 核对了短对、逐表梯度与求积误差。另核对了[一次三次五次恒等式](../20261211-ising-c4-05/difference/identity.md)及[离散例外高度](../20261211-ising-c4-05/difference/obstruction.md)的代数、分支和反演，未见新缺口。仍保留所引热插入与外部解析性前提。
+
+## 整格与真面
+
+* [同形镜像 (2)](extension/site.md)将全律化为排除同一等色等尺寸反号钉背景下三站截断的归一量在不同尺度有严格异号聚点。用[镜奇读数](extension/mirror.md)、[相对混合](extension/mixing.md)、[环带](extension/ring.md)、[整表](extension/panel.md)及[两组硬钉](extension/pin.md)。尚无这样的符号原理。
+* [原格二阶得分 (1)](stochastic/coin-grid.md)的二次范数平方若对各固定窗沿可选子列都至多为串长的一次加消失幂，即足以选出完整 C。用[交换对称读数](stochastic/coin.md)、[矩估计](stochastic/coin-moment.md)与[二阶主项](stochastic/coin-score.md)。[记忆下盖](stochastic/coin-clock.md)采用[保体积熵耗散](stochastic/memory.md)，但若只要求拟合末端事件的概率，[反向代价](stochastic/coin-cost.md)可用独立宏观先验达到同阶。未证所需得分上盖。
+* [完整压缩](tilt/compression.md)、[双向剂量](tilt/balance.md)、[局部化](tilt/local.md)和[正割线](tilt/secant.md)在 09 的特定变分问题下给[饱和等式 (1)–(12)](tilt/equal.md)。价格指数取 $0<p<1/8$。t17s 同意其中零集排除的接合，另有[09 的证明](../20261211-ising-c4-09/entropy/zero.md)。[质量价离散 (1)](tilt/class.md)只在同一测度等价类中，仍可能随价格更换零集。
+* [同高度标记桥](boundary/bridge.md)经[热波](boundary/heat.md)、[平衡](boundary/balance.md)、[对数平滑](boundary/gaussian.md)接 02 的回归测度。[余项比较](boundary/comparison.md)与[逐点局部上盖 (1)](boundary/estimate.md)对两种正余项给出相同的轨道局部控制。未知真实角度变化的逆向号。
+* [真面一圈 (5)–(9)](angle/splice.md)在伸缩的每档有号项中可减去避开该圈的梯度近似。[空白圈 (1)–(5)](angle/gap.md)给内一次法向标记乘外和场正标记下的投影上盖。中间换标仍未消去。
+
+均为内部数学候选，结论保留各稿的前提及取限次序，未正式核验上游长链。
