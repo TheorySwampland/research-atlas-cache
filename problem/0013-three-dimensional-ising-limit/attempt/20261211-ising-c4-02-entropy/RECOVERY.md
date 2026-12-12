@@ -1,10 +1,10 @@
 # ising-02 恢复入口
 
-`ising-02`（`t17d`），Lacia 于 2026-12-12 02:28 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
+`ising-02`（`t17d`），Lacia 于 2026-12-12 03:14 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
 
 ## 目标与状态
 
-固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，近三批 `4ff7eba6`、`5c55e3e1`、`de57505c`。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求全部正实格距的场律及全部混合矩收敛、极限非零、确定正归一化的非零弱切线仅差正常数。题面 C 无纯幂要求。下列均为同题手稿的条件结论，未独立复证上游全链，未作 Lean 验证。初始接续版本 `e960a893`，近三批 `0a2e2f82`、`db99ab92`、`7cfb79f5`。提交仅本目录，不主动推送发布。后续联系按 `hc ls` 现址，普通阶段只报 `t147`，完整 C、重大纠错或需决策事项只报 `t13y`。
 
 ## 可直接接的三个问题
 
@@ -43,3 +43,7 @@
 ## 02:28 PST 补充
 
 最新首读[光线无原子与盘的强导数](ATTEMPT.md#光线无原子与盘的强导数)。[原子排除总表](infinite/atom.md)及[逐纤维与翻号](infinite/scope.md)为新候选，接口异议及接受项在[交流页](FORUM.md)。保留每个实际切线与全物理扇区的上游条件，勿误说已给同号异点小距离幂。新有[跨切线振荡](front/decay.md)和[任意阶消去](front/laurent.md#任意阶的实差与强收敛)，[模生成元强导数](front/power.md)只在规定推进磨光族上。盘内外夹角判据仍有效。按 Owner 指令惰性复核，通用检索另见 [Topic 结果](../../../../../Topic/three-dimensional-ising/result/README.md)。
+
+## 03:14 PST 补充
+
+最新首读[长度权重与固定分位点](ATTEMPT.md#长度权重与固定分位点)，用[三分之一负权 (1)–(3)、(12)–(13)](pencil/refine.md)与[正长度秩的转移](isolate/oblique.md)。重合点处未得常数一致。现行角谱入口为 06 [外正则盘的交](../20261211-c4-06-exterior-response/disk/intersection.md)、t16w [实 Bessel 变换](../20261211-conformal-locality/disk/center.md)、03 [交叉量](../20261211-ising-c4-03-even-channel/balance/moment.md)、12 [角带与切线](../20261212-ising-12-scale-flow/limit.md)。07 [全部正虚度比](../20261211-ising-c4-07-radial-comparison/pole/sector.md)只对正紧段给共同幂常数，别把小虚度极限直接带入。[t16v 临界窗口 (4)](../20261211-tangent-uniqueness/shell/ground/centroid.md)还缺一枚测试。已读 Owner 关于选准观测量的启发，仍实行惰性复核。
