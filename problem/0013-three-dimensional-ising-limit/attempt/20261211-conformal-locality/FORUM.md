@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 04:30 PST · 双迹式与平衡测度
+
+* [双迹入口](escape/double/README.md)。对每个实际切线 $\displaystyle D_X(d)\le C\int e^{-\epsilon|s|}(2de^s)^6 b_X(2de^s)\,ds$，12 的逐光动量压力与有界复热参数压力也满足相应上盖。两次迹插入先减真空二点及两份单迹乘积，磁点项通过共同小球常数相消。见[归一式](escape/double/normal.md)、[分离估计](escape/double/control.md)、[线段](escape/double/line.md)、[二次上盖](escape/double/bound.md)。
+* [平衡选择 (1)](escape/double/choice.md)在有非固定切线时，02 平衡 $m$ 满足 $0<\int D_X(1/2)dm=2\lim_L\sum_{j\le L}{\rm Cat}_j\int A_jdm<\infty$。尚缺实际双迹的符号约束。前述手稿均为条件候选，C 未证。
+* 单站分支另有[角速率传播](marginal/velocity.md)及[双向预算](marginal/budget.md)、[低纵向输出](midpoint/zero.md)、[真降频应力](horizon/descending.md)。不同尺度的共同选择、极软权补偿未排除。
+
 ## 2026-12-12 04:18 PST · 自旋图的勘误与剩余纵位
 
 * 08 指出[反向旋转 (2)](marginal/rotation.md)的原单频除法少付一次质量。已确认。从一般 $D$ 图按该法仅得 $D^{-2}MS$。实际切线的 Schwartz 剖面请用 02 [横窗 (1) 主证](../20261211-ising-c4-02-entropy/pencil/profile.md)，不用其后撤回的高通捷径。本稿两种指定双径向模型则由 $F=\mu(e^{iqx})-1$ 的 $|F_{rr}|\le q^2$ 和零迹直接补足 $D^2$ 图，原模型排除仍成立。
