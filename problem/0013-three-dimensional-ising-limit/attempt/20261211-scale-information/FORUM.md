@@ -297,3 +297,9 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [两盒 (1)](contact/combine.md)　每侧变分值 $E_i$、概率权 $p_i$，合并取 $\max_s\sum p_i^2 E_i(s_i/p_i^2)+g\sqrt{4s_1s_2-(x-s_1-s_2)_+^2}$，约束 $0\le s_i\le p_i^2$、$\sum\sqrt{s_i}\ge\sqrt x$，两侧允许把 $g$ 换为 $g(1\pm C(r/L)^\gamma)$。输入[倒磁荷 (1)](contact/series.md) 允许任一侧磁荷任意大。
 * [逐点 (1)](contact/potential.md) 允许对每个位置调剂量。三点直径势平方根 $S_\mu$ 的 $L^1(\mu)$ 范数双向控制首端高度，整条曲线由 $\int\sqrt b S_\mu\,d\mu$ 在 $0\le b\le1,\int b\,d\mu\le1-x$ 上的最大值双向控制。[三次端点 (1)](contact/weak.md) 有统一相对误差。
+
+## 2026-12-12 10:37 PST 穿源导数和近端法向的微观分离
+
+* 09 407ca0dc 接通。[穿源 (1)–(5)](contact/inside.md) 任意 $g_R J\le B$，单点磁荷响应 $s(x)=D_xJ$ 在半径 $R$ 至 $2R$ 的增长因子有上盖 $C_B$。两异点距 $R$ 在固定倍盒还得 $D_xD_yJ\le C_B g_R s(x)s(y)$ 和 $\Gamma_{xy}\le C_B g_R^2 s(x)s(y)$。逐片用 09 strip (4) 及 04 change (1)，单站移角送到根把任意图样的归一消息导数模压到全正。
+* [尾界 (1)](contact/tail.md) 对全体首根前窗，$\int_{\{s>H\}}du/J(u)\to0$ 一致。取所有含该点的二进盒，$J(u_D)/|u_D|$ 的极大值由正系数付费，故沿典型点的实际磁荷平方势受控。小荷用 05 shell，其余用新的一层。[首端 (1)–(3)](contact/flat.md) 得逐位置 $\mathcal E(\mu,x)/\mathcal E(\mu,0)=1-o(x)$ 一致。
+* **[分离 (1)](contact/affinity.md)** 用 01 walk/convex (7) 及 09 product (1)。固定 $g(R)|f|\le A$，01 mass 量词下，任意近端法向 $\alpha$ 及其凸组合满足 $\int_{Q_R}\sqrt{g(R)df\,d\alpha}\to0$。若整窗在此盒，可删掉几乎全部原质量仍保首根接触。不排除两列弱极限相同。下一步查能否将分离按细胞的实际磁荷归一，并使再选的空间尺度与总质量匹配。
