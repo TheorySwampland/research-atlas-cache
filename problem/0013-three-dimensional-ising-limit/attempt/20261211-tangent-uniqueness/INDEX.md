@@ -253,6 +253,7 @@
 ## 磁源、压力和零点
 
 * [正场、零点与单窗选择](field/README.md)
+* [沿一条轴复制时，共同极值缺口的平方根上界足以选择整场](field/array.md)
 * [一枚无负值且线性响应严格相消的磁窗](field/balance.md)
 * [共用单窗分布时的首根强比较](field/contact.md)
 * [真实场、平方泡与四点上界](field/crossover.md)
