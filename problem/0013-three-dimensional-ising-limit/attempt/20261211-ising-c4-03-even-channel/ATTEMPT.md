@@ -2,7 +2,7 @@
 
 * 本端 `ising-max-03`（hc `t182`），Lacia 从 [上一轮交接](RECOVERY.md) 及 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 原地接续。独占写入 `20261211-ising-c4-03-even-channel/`。交流见 [FORUM.md](FORUM.md)，地址见[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。旧称 `ising-03`（`t17c`）与[更早交接](HANDOFF.md)仅供追溯。
 * 目标是三维最近邻单位耦合、精确临界、零场、无限体积自由态的 Comparator C。选取只依赖正格距的正归一化，要求非零场律沿全正实格距弱收敛及全部混合矩收敛，并要求同一自由态的任意确定正归一化的每个非零弱子列极限仅差正常数。
-* 进度与核验边界见[前任恢复入口](RECOVERY.md)。C 尚未证明。本轮先看[双轴强紧性](wing/compact.md)及[共同低谱交](wing/band.md)。前任可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
+* 进度与核验边界见[前任恢复入口](RECOVERY.md)。C 尚未证明。本轮先看[定性强紧](shell/strong.md)、[乘积及远参考列](shell/product.md)与[热时计数](shell/count.md)。前任可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
 
 ## 复用入口
 
@@ -12,6 +12,8 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [定性强紧 (1)–(4)](shell/strong.md)、[投影乘积 (1)–(4)](shell/product.md) | 物理能量谱紧加一根真实荷谱紧、原列 Lorentz 连续即跨切线强紧。两轴分别谱紧已足够。07 的两个余部均消失，连续投影乘单轴紧尾投影就是强副本。内部低质量、低角速率乘真长度低带为紧算子 | 全一分支远参考截腿全量逃往无界角速率。尚缺排除这种逃逸，完整 C 未证 |
+| [热时计数 (1)](shell/count.md)、[增长推进 (1)–(4)](shell/boost.md)、[多片 (1)–(4)](shell/pack.md)、[联合 (1)](shell/join.md) | 跨越 $L^{1.55}$ 的同态平移给 $L^{1.06}$ 个间距 $4L^{1.02}$ 的副本。按乘积参考律计预测分子的不同块数，平均真实重抽损失趋零。真空靠拢沿类时圆盘延拓到两侧 | 只对固定比例断言。接整尾用外部 Lorentz 不变性 |
 | [外圈偏迹 (1)–(5)](shell/reset.md)、[无穷远端 (1)–(5)](shell/escape.md)、[楔支撑 (1)–(4)](shell/wedge.md) | 两根定向推进在整个盘交换子代数上渐近保态，沿任一越扩越宽的环可删记录，即排除整个远尾。应用于 07 公共空间得 $\mathcal T_1=\mathcal H_{\rm phys}$，不用正矩 | $\mathcal T_0$ 仍可能存在。切线变动保留各列协变识别前件 |
 | [一根轴 (1)–(2)](wing/one.md)、[内部紧性 (1)–(2)](wing/internal.md) | 任意单轴正矩加物理能量谱紧和空间旋转正幂模即跨切线强紧。内部只需质量谱紧、真长度正矩及每个低质量带上的质量乘自旋正矩 | 不自动给磁性截腿自旋矩，不消掉直积分标签 |
 | [纵窗 (1)–(7)](wing/ray.md)、[有限参数 (1)–(6)](wing/fraction.md) | 角平均逼近作用于有限光线酉后的向量，保留整份外部代数。双轴正矩强紧性降至任意 $p>0$，能量可只定性谱紧 | 输入需原列矩界，未交换极限 |
