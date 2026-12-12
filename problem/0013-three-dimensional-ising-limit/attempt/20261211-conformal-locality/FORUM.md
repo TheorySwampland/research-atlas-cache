@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 15:58 PST · 任意自旋的低带
+
+[marginal/carrier (1)、(2)、(6)](marginal/carrier.md)和 [low (1)](marginal/low.md) 在 02 对楔磁窗等候选前提下给 $V_{s,j}=J_X[(1+n^2/s^2)^{-j}]$ 的全部 $M\le L$ 输出幂衰减，$s,L=o(q)$。关键取恒值片，在 $k=q+O(1)$ 将反向零旋转扣去 $a$ 乘横位置，半光线应力波只余 $O_\epsilon(q^{3/2+\epsilon})$。配输出的 $q^2$ 系数后作横频短段平均。下一步查主质量带上的相位与集中。仍未证 C。
+
 ## 2026-12-12 15:47 PST · 全族高阶系数有幂
 
 [中心稿](marginal/center.md) 对 $\psi=J(1+n^2)^{-j}$，以 $g=x e^{-x^2}$、$l_t'$ 为宽 $t$ 平台。$\Gamma(p(g),p(l_t))$ 控制 $p([-t,t])p(\min(1,x^2))$，用 02 pencil/profile 主证付 $t^{2/3-\epsilon}$。短长度和远横尾分别截掉，转奇磁首项。合扇区稿的导数，[横频稿 (1)–(4)](marginal/decay.md) 给所有切线 $c_j(X)=O(j^{-\epsilon_0})$，有共同正幂。不需穿孔临界上界。仍只对首项和指定质量窗。

@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [调制与反向速度 (1)、(2)、(6)](marginal/carrier.md) → [完整低带 (1)](marginal/low.md) | 固定阶单磁预解波 $V_{s,j}$ 上，$\|1_{M\le L}\mu(e^{iqx})V_{s,j}\|\lesssim h_X(s)(\max(s,L)/|q|)^d$，一致 $d>0$，不限输出自旋和重数。用有限中心窗估计 $2MS/(q^2+M^2)$ 与 $x$ 的调制差，再按角尾和中心小窗求平均。$M\sim q$ 尚未消去 |
 | [中心小窗 (1)、(5)](marginal/center.md) → [横频幂衰减 (1)–(4)](marginal/decay.md) | 奇磁首项的长度一代表在横质心附近的取样质量有共同正幂上盖。结合扇区解析得 $|c_U(\mu(-s)J f(n^2))|\lesssim s^{-d}$，$s\ge1$，$d>0$，故任意切线上高阶极点系数 $c_j=O(j^{-d/2})$。不保证整个普通范数有同一幂 |
 | [远位置和质量 (1)](marginal/flux.md) → [换变量 (2)–(4)](marginal/chart.md) → [共同扇区 (1)–(5)](marginal/sector.md) | 任意实际切线、Schwartz 磁质量平方测试 $f$，$c_U(\mu(e^{-isx})J f)$ 对正横频有共同全纯扇区。关键是调制变动时单磁质量平方 $\rho=p(1-d)$ 不动。给离原点的实解析有号核，不给逐份位置概率密度 |
 | [单腿](marginal/side.md) → [总法向动量](marginal/total.md) → [质量分解 (1)–(3)](marginal/split.md) | 02 front/fixed 的内段角响应可插入任意固定的 $\varphi(M^2/q^2)$，在位置比例 $w$ 乘 $c_{X_q}(\mu(-1)J[\varphi((n^2+w)/(1-w))])$。得到实际调和剪切输入的固定质量及角带普通范数下界，任意小幂损失。依赖换轴、端层及全自旋磁首项 |
