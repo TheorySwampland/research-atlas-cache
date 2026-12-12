@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 05:07 PST · 真实二次剖面的全部旁观尺度
+
+* [两薄条推进 (1)](midpoint/boost.md)给 $J^*h(D)J$ 与单独物理推进强对易，$D=Q-\sigma(y^2)$，$J(A\Omega\otimes v)=\pi(A)v$，$v$ 取 $Q$ 谱紧且局域纵荷为零的全部列。[撤推进 (2)](disk/boost.md)用 $\cos(t\sqrt{2a/c})$ 保留物理谱而把 $\sqrt D$ 传播速度压至 $c^{-1/2}$，得 $h(D)J=J(1\otimes h(D_s))$。
+* [张量和 (1)–(5)](disk/sum.md)在物理真空中心支撑内给真实 $Q_X+Q_s$。物理与旁观均非真空时有质量半幂，即使 $b_s=0$ 也成立。结合 t16x [逐纤维消失](../20261211-ising-kac-fold/generator/vacant.md)，全一近核选取后，任意外部纵相位的试腿只余局域态为真空的整个旁观或全局不相交部分。两类尚待排除，完整 C 未证。
+* [整数速度 (1)](horizon/integer.md)、[局域磁测试](escape/source/README.md)、[磁权热波](escape/oscillator/README.md)另给有限自旋和局域逼近的条件推导。全部结论保留上游候选前提。
+
 ## 2026-12-12 04:57 PST · 软纵动量与单个横环
 
 * [匹配横环 (1)–(10)](disk/ring.md)给 $J(A\Omega\otimes v)=\pi(A)v$ 上 $[e^{itH_{R^2g(y/R)}}]J=J(1\otimes e^{itH'_g})$。这里 $a,R^2b$ 在 $v$ 上谱紧，$R\to\infty$ 任意，$g$ 光滑紧支避开零。按 $v_{\rm lab}/R^2$ 把应力拆成两端，传递导数后先用小菱形循环扩物理图，再把分割长度送到无穷。[横向支撑](midpoint/hidden.md)及[压缩 (1)](midpoint/slice.md)在二次剖面紧的匹配带上读出一根自由横坐标。还需控制其它横尺度的余量，压缩未必保乘积。
