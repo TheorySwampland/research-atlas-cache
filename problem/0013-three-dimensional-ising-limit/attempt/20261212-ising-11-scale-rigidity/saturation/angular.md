@@ -2,7 +2,7 @@
 
 * **目标**　检验 [并源间距 (5)][compact] 中的支撑代价是否能由变分值差控制。模型同该稿，$X$ 为实际切线的正倍数，$Y=X(k\,\cdot)$，$k=2$ 或 $3$。
 * **结论**　若 [硬钉序 (1)][order] 被违反，存在同一非负径向探针、同一开环带和一套旋转平均价格，具有正硬端变分值。每张正值原表几乎全部质量都集中在面积至多 $\exp(-c t^{-1/p})$ 的方向集上，见 (3)。先给定任意发散速度再选权，还可得到 (5)。同一价格下，非零极限源的旋转轨道在并源距离下有无穷 Hausdorff 维数。全域饱和荷和目标值沿这条轨道恒定。没有排除正极值，未证 C。
-* **候选输入**　09 端 [硬钉序 (1)、(6)][order] 取 `1576e577`，[硬端见证][witness] 取 `792f2b43`，[双源包络 (2)][pair] 取 `d2eddd0d`，[分离探针 (1)][contact] 及 [慢增选权 (1)–(7)][tail] 取 `c4023256`，[总荷上盖 (4)][cut] 取 `70797b48`，[固定剂量 (6)][station] 和 [薄集二阶界 (9)][thin] 取 `d2eddd0d`。10 端 [完整压缩 (1)][cost] 取 `4069585b`。09 端 [整球删除 (1)–(5)][first] 取本机工作稿，内容标识 `d661c529e538`。另用 [运动曲线稿][orbit] 的版本和前提。新增证明只需紧化及点梯度的候选输入，不将完整的逐胞饱和等式推广到旋转平均价格。
+* **候选输入**　09 端 [硬钉序 (1)、(6)][order] 取 `1576e577`，[硬端见证][witness] 取 `792f2b43`，[双源包络 (2)][pair] 取 `d2eddd0d`，[分离探针 (1)][contact] 及 [慢增选权 (1)–(7)][tail] 取 `c4023256`，[总荷上盖 (4)][cut] 取 `70797b48`，[固定剂量 (6)][station] 和 [薄集二阶界 (9)][thin] 取 `d2eddd0d`。10 端 [完整压缩 (1)][cost] 取 `4069585b`。09 端 [整球删除 (1)–(5)][first] 本轮按 `e82b2111` 复核。另用 [运动曲线稿][orbit] 的版本和前提。新增证明只需紧化及点梯度的候选输入，不将完整的逐胞饱和等式推广到旋转平均价格。
 
 ## 旋转对称的试验
 
@@ -108,6 +108,30 @@ $$
 
 这里的取价次序不可倒转。尚未从真实两表证明，存在一个先于 $\beta_j$ 的共同角向截断仍能保留正值。若能给出这项额外输入，(5) 与正质量下盖便冲突。没有据此撤回原来的 [统一重数][compact]，那里控制的是同一测度等价类内的不同价格数。
 
+## 与平台后快降的选权次序
+
+09 端 `e82b2111` 的 [联合选权 (1)–(6)][rate] 和 [任意幂精度 (1)–(2)][scale] 不要求相邻层缓降。前面为 (5) 显式构造的一份缓降权不保证已有快降段。若希望两种用途同时满足，改用下述**下包络**，并把最后选奖励和选 $\beta$ 合为一次。
+
+先固定 $H,b$ 及证明 (5)、(6) 所需的较大 $J(t)$。它只依赖域、模型和给定要求。另按 09 端次序预定 $a_i^0$、$\eta$、统一弱球包络及原质量误差 $\omega_j$。在 [联合选权 (5) 前][rate] 取 $b_0(j)=\lfloor j/4\rfloor$，$\gamma_1>3/2$，$0<p<1/8$，把容许下包络扩大为
+$$
+ \beta_j^0=\max\left\{(1+j)^{-p},\ \omega_{b_0(j)}^{\gamma_1},
+                 \ \sup_{\{0<t\le1:\ 2J(t)\ge j\}}\sqrt t\right\}.
+ \tag{7}
+$$
+$\omega$ 可在一处截顶。该包络非增趋零，随后才按 09 的闭参数空间同时选 $W,\beta$，包括 $\beta_j\ge W_{b_0(j)}^{\gamma_1}$。总荷改用 $T_J\le C/\beta_{2J}$，证明是在 [切口 (4)][cut] 中对 $l\le2J$ 用 $\beta_{2J}$，对 $l>2J$ 用至少 $J$ 层的几何衰减及原有多项式上盖。于是 $\beta_{2J(t)}\ge\sqrt t$ 正好给 (5)、(6)。预留的二倍层号使这一步不依赖 $\beta_{J(t)}$ 到 $\beta_{2J(t)}$ 之间降得多快。
+
+给定任意参数邻域和幂 $m$，选小常数 $d_*>0$，在 $j\le\lfloor 7N/4\rfloor$ 把 $\beta_j$ 提到至少 $d_*$，其它层及 $W$ 不动。先使 $d_*$ 小到修改留在邻域，再取 $N$ 足够大使修改前 $\beta_{\lfloor 7N/4\rfloor}<d_*$、$\beta_{2N}<d_*^m$，且 [快降 (1)][scale] 的两个门槛均小于 $d_*$。此改动仍保留 (7)。因此快降稠密开条件可照旧相交。没有预先指定快降所在的 $N$，也不允许取 $H$ 依赖最后得到的 $N,\beta,\mu$。尤其若 $1/a^0_{\lfloor N/2\rfloor}$ 也作为平台门槛，仍保留 [细脉冲 (5) 后][scale] 的慢增价障碍。
+
+若还要求 [紧化 (4)][compact] 对整个质量价区间一致，在 [联合选权 (3)–(4)][rate] 的有界候选集上写 $e_j=R_{j+1}-R_j+(\zeta/\xi_0)S_j^0$，$E=\sum e_j$，$D_N=\sum_{j>N} e_j$。设 $\mathcal J$ 为旧联合目标。沿该稿稠密性证明先使 $W$ 有限支且留严格余量，再用 $W'_j=W_j+\lambda\mathbf1_{j\le N}$，$\beta'_j=\max(\beta_j,(W'_{b_0(j)})^{\gamma_1})$，则
+$$
+ \mathcal J'=\mathcal J+\lambda(E-D_N)
+             -\lambda_2\sum_j(\beta'_j-\beta_j)E_j^X,\qquad
+ 0\le\beta'_j-\beta_j\le\lambda^{\gamma_1}.
+$$
+对固定 $\lambda$，$\sup[\mathcal J+\lambda(E-D_N)]$ 由 [Dini 步骤 (2)][compact] 一致升至 $\sup[\mathcal J+\lambda E]$。把试验的 $t$ 提至至少 $\lambda^\alpha$，$1/2<\alpha<\gamma_1-1$，不动 $E,D_N$，故新上确界的附加损失至多 $C(\lambda^{2\alpha}+\lambda^{\gamma_1-\alpha})=o(\lambda)$。先定小 $\lambda$ 再取 $N$，即可让 $D_N\ge\varepsilon$ 的候选一致低于新上确界至少 $\lambda\varepsilon/2$。这是开条件，因为全部候选和仅限 $D_N\ge\varepsilon$ 的上确界都可先把 $t$ 提至至少 $\tau$，统一只损 $C\tau^2$，所得上确界关于权有共同 Lipschitz 界 $C(1+\tau^{-1})$。再送 $\tau\downarrow0$ 即得所需连续性。
+
+以上兼容的是价格选择。09 端 [精度 (2)][scale] 的体位置部分仍依赖其原来的域和胞费估计。本页未将它自动传入任意环带。10 端 `3a260367` 的 [支撑接触][support]、[换表代表][representative]、[逐点三次势][equilibrium] 沿用各自所引原始价格与前提，这里未用它们断言更换层权后已有相同结论。[同价插值][midpoint] 只用本页的平均价格和所列上盖。
+
 [compact]: compact.md
 [union]: union.md
 [orbit]: orbit.md
@@ -122,3 +146,9 @@ $$
 [cost]: ../../20261211-ising-c4-10-replica-coupling/tilt/compression.md
 [first]: ../../20261211-ising-c4-09/diffuse/first.md
 [charge]: ../../20261211-tangent-uniqueness/transport/charge.md
+[rate]: ../../20261211-ising-c4-09/diffuse/rate.md
+[scale]: ../../20261211-ising-c4-09/entropy/scale.md
+[support]: ../../20261211-ising-c4-10-replica-coupling/tilt/contact.md
+[representative]: ../../20261211-ising-c4-10-replica-coupling/tilt/representative.md
+[equilibrium]: ../../20261211-ising-c4-10-replica-coupling/tilt/equilibrium.md
+[midpoint]: midpoint.md
