@@ -20,7 +20,7 @@ $$
 
 用算子 $\mathcal D_i$ 及基本解 $G_i$ 如[小孔检验](patch.md)。记其微分阶数为 $a_i$，标量为二，其余为一。记 $p_i=6-a_i$，则 $G_i(x)$ 齐次次数为 $-p_i$。对三形式利用全外代数上的 $(d+d^\dagger)^2=-\Box$，无需为二形式势选规范。
 
-先移 $x_i$。取内截止 $\chi_0$，在半径约 $R$ 的窄壳中从一变零。对其余尚在外面的点 $x_j$ 挖相互分开的小孔 $\chi_j$，半径为足够小的固定数乘 $r_j$。令 $\vartheta=1-\chi_0-\sum_j\chi_j$。将 $f(w)=\langle X_L\cdots E_i(w)\cdots\rangle$ 当作原次序下的张量函数。Green 公式给出
+先移 $x_i$。取径向内截止 $\chi_0$，在半径约 $R$ 的窄壳中从一变零。各次的内壳按未收缩字母数和序位预选，完全不依赖内点方向。对其余尚在外面的点 $x_j$ 挖相互分开的小孔 $\chi_j$，半径为足够小的固定数乘 $r_j$。令 $\vartheta=1-\chi_0-\sum_j\chi_j$。将 $f(w)=\langle X_L\cdots E_i(w)\cdots\rangle$ 当作原次序下的张量函数。Green 公式给出
 $$
  f(x_i)=\int G_i(x_i-w)
  \left(\vartheta\,\mathcal D_i f+
