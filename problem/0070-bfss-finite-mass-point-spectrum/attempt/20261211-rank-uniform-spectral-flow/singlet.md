@@ -3,7 +3,7 @@
 记 $P_+=\mathbf1_{(0,\infty)}(h_N)$，$r^2=\sum_i\operatorname{Tr}X_i^2$。对题面的每个 $N\ge2$ 及物理形式域，有
 \[
  \boxed{\qquad
-    \|r^{-1}P_+ u\|\le C\,\|h_N^{1/2}P_+ u\|,\qquad C=10^5 .
+    \|r^{-1}P_+ u\|\le C\,\|h_N^{1/2}P_+ u\|,\qquad C=1100 .
  \qquad} \tag{1}
 \]
 这里给出一个从宽的数值常数。算符是全空间原算符。可以有零模，不预设其维数；可用于连续谱及点谱。证明中只有[非平凡旋转型的 Hardy 界](hardy.md)、原超荷与[旋转反对易式](rotation.md#核心恒等式) 及以下有限维估计。正耦合改变不影响常数。此结论本身仍不排除在 $q^2$ 的能量上，波函数位于半径 $1/q$ 及更远处。
@@ -50,7 +50,7 @@
 \]
 该项的绝对值至多为 $2\sup_n\|\Sigma(n)\| M^2$，因为 $r^2 f^6\le w$。下面证明
 \[
- \boxed{\quad\|\Sigma(n)\|\le 9\sqrt{195/196}<9.\quad} \tag{3}
+ \boxed{\quad\|\Sigma(n)\|\le 9\sqrt{43}/7<9.\quad} \tag{3}
 \]
 
 上述分部积分可先给 $w$ 乘径向紧截断。$V$ 在所有超荷图域内并且是旋转有限型，局部椭圆性或紧支撑图核逼近足以使用反对易式。外截断导数与 $B_{P,\beta}$ 相乘有界，支撑逃逸，误差随列尾消失。所有估计均先固定 $\ell$。
@@ -80,76 +80,67 @@ $\|\cdot\|_1$ 为核范数，$\|\operatorname{sym}(c b^t)\|_1\le |b|$。
 
 ### 八个共轴平面的平方
 
-令 $L_i=\sum_{j\ne i}D_{ij}(S_{ij})\mathcal T_{ij}$，两指标同时反序保持每项不变。于是 $\Sigma=\sum_i L_i/2$。对互异的 $i,j,k$ 有
+给定实对称 $H$，令
+\[
+ L_i(H)=\sum_{j\ne i} D_{ij}(H)\mathcal T_{ij},\qquad
+ \Sigma=\tfrac97\sum_i L_i(H_i).
+\]
+两指标同时反序保持每项不变。对秩一正交投影 $P'$，互异的 $i,j,k$ 有
+\[
+ [D_{ij}(P'),D_{ik}(P')]=-\tfrac i2 D_{jk}(P'),\qquad
+ \mathcal T_{ij}\mathcal T_{ik}=+i\mathcal T_{jk}. \tag{5}
+\]
+前者由 Clifford 关系或 $D_{ij}(P')$ 为半个旋转生成元给出，后者的正号来自**右乘逆序**。置 $R_{ij}=2D_{ij}(P')$，用[平方和 $\sum R_{jk}^2=18$](rotation.md#算符与空间) 得
 \[
  \begin{aligned}
- [D_{ij}(S),D_{ik}(T)]&=-\tfrac i4 D_{jk}(ST+TS),\\
- \mathcal T_{ij}\mathcal T_{ik}&=+i\mathcal T_{jk}.
- \end{aligned} \tag{5}
+ L_i(P')^2
+ &=\tfrac14\sum_{j\ne i}R_{ij}^2+
+   \tfrac14\sum_{j<k,\ j,k\ne i}R_{jk}\mathcal T_{jk}\\
+ &=\tfrac14\left(25 I-
+      \sum_{j<k,\ j,k\ne i}(R_{jk}-\mathcal T_{jk}/2)^2\right)
+ \le \tfrac{25}4 I .
+ \end{aligned} \tag{6}
 \]
-第一式用实反对称矩阵 $M,N$ 的 $[\chi^t M\chi,\chi^t N\chi]=4\chi^t[M,N]\chi$，以及 $\gamma^{ij}\gamma^{ik}=-\gamma^{jk}$。第二式的正号来自**右乘逆序**。所以
-\[
- \begin{aligned}
- \Sigma^2&\le\tfrac94\sum_i L_i^2,\\
- \sum_i L_i^2&=2\sum_{i<j}D_{ij}(S_{ij})^2+
-     \tfrac14\sum_{j<k}D_{jk}(W_{jk})\mathcal T_{jk},\\
- W_{jk}&=\sum_{i\ne j,k}\{S_{ij},S_{ik}\}\\
- &=a^2\left(2\sum_i H_i^2-4H_j^2-4H_k^2+5\{H_j,H_k\}\right).
- \tag{6}
- \end{aligned}
-\]
-最后一行只用到了 $\sum H_i=0$ 和剩下七个 $i$。
+常数 25 来自 18 加其余八个轴上的 $28/4$。这里不需要指定耦合后属于哪一个旋转型。
 
-### 固定颜色二次型的改进
-
-给定秩一投影 $P'$，把所有平面系数均换成同一个 $P'$，记为 $L_i(P')$ 和 $\Sigma(P')$。有
+若秩一投影 $P',P''$ 互相正交，则不同投影的左作用是不同颜色上的偶次项，彼此对易。同一共轴指标下，右作用 $\mathcal T_{ij},\mathcal T_{ik}$ 在 $j\ne k$ 时反对易。所以
 \[
- \Sigma(P')-L_i(P')\le9I,\qquad
- L_i(P')^2\le9I,\qquad
- 2\Sigma(P')-4L_i(P')\le24I . \tag{7}
+ \left\|\{L_i(P'),L_i(P'')\}\right\|
+ =\left\|2\sum_{j\ne i}D_{ij}(P')D_{ij}(P'')\right\|
+ \le 9
 \]
-为见第一式，置 $R_{jk}=2D_{jk}(P')$，则左边是去掉 $i$ 轴的 $\operatorname{Spin}(8)$ 上左右旋转的点积
-$\sum_{j<k,\ j,k\ne i}R_{jk}\mathcal T_{jk}/2$。左边的 Casimir $C_L$ 至多为 18，因全部九维旋转的平方和恰为 18。右边生成元 $t_{jk}/2$ 的平方和为 7。对角作用为 $R_{jk}-\mathcal T_{jk}/2$，其 Casimir $C_{\rm diag}$ 满足
+由列 Cauchy 不等式及两个 $\sum_{j\ne i}D_{ij}(P')^2\le18I/4$ 得到。按 $H$ 的实谱分解展开平方，设其特征值为 $\lambda_l$，有
 \[
- 2(\Sigma(P')-L_i(P'))=C_L+7I-C_{\rm diag}.
+ \|L_i(H)\|^2\le \tfrac{25}{4}\sum_l\lambda_l^2+
+              9\sum_{l<m}|\lambda_l\lambda_m|
+       =\tfrac92\|H\|_1^2+\tfrac74\operatorname{tr}H^2. \tag{7}
 \]
-非平凡 $\operatorname{Spin}(8)$ 型的 Casimir 至少为 7。半整数权时每一平面平方至少 $1/4$，共 28 个平面。整数权时取一平面非零权 $m$，其平方及与其共享一个指标的其余六对平面平方和的期望至少 $m^2+6|m|$，由旋转交换子和正平方得到。平凡型上 $C_L=7$，因为每个左生成元等于右生成元作用，且左右可交换。$C_L$ 保持这两部分，故得上界 9。按 (5)，
-\[
- L_i(P')^2=\sum_{j\ne i}D_{ij}(P')^2+
-          \tfrac12(\Sigma(P')-L_i(P'))\le 18/4+9/2=9 .
-\]
-第三式由 $2(\Sigma(P')-L_i(P'))-2L_i(P')$ 立得。它对任意半正定 $S$ 也成立，右侧改为 $24\operatorname{tr}S$，用线性性即可。
 
 ### 余量
 
-令 $S_0=\sum_i\operatorname{tr}H_i^2$。直接算得
+对 $\operatorname{sym}(c z^t)$，$|c|=1$，至多两个非零本征值，由 $(c\cdot z\pm |z|)/2$ 给出。故
 \[
- \operatorname{tr}H_i^2=\tfrac12(g_i^2+5g_i/9+2/81),
- \qquad S_0=\tfrac12(7/9+\sum g_i^2)\le8/9,
- \qquad \sum_i\sqrt{\operatorname{tr}H_i^2}\le2 .
+ \|H_i\|_1^2=7g_i/9+1/81,\qquad
+ \operatorname{tr}H_i^2=\tfrac12(g_i^2+5g_i/9+2/81).
 \]
-最后一式因为平方根函数 $x\mapsto\sqrt{x^2+5x/9+2/81}$ 在 $x\ge0$ 为凹函数（$8/81-25/81<0$），最大和在 $g_i=1/9$ 取得。于是
-$\sum_{j<k}\|\{H_j,H_k\}\|_1\le 4-S_0$。按 (6) 的前三项用 (7)，最后一项用 (4)，得
+于是 (7) 的平方根为
 \[
- \sum_{j<k}D_{jk}(W_{jk})\mathcal T_{jk}
- \le a^2\big(24 S_0+5(4-S_0)\big)I
- \le \tfrac{2988}{49}I .
+ F(g_i)=\sqrt{\tfrac78g_i^2+\tfrac{287}{72}g_i+\tfrac{25}{324}} .
 \]
-因而
+该函数在非负轴上为凹函数，因为 $4(7/8)(25/324)<(287/72)^2$。$\sum g_i=1$，从而
 \[
- \|\Sigma\|^2\le
- \tfrac94\left(\tfrac{144}{7}+\tfrac{2988}{196}\right)
-   =81\cdot\tfrac{195}{196}.
+ \|\Sigma\|\le\tfrac97\sum_i F(g_i)
+ \le \tfrac97\cdot9F(1/9)=9\sqrt{43}/7.
 \]
-这完成 (3)。这里用的是算符上界，不用 $W_{jk}$ 的正性。
+这完成 (3)。这一短证来自本次旋转型复核，代替了较早的算符上界 $9\sqrt{195/196}$。
 
 ## 回到单态
 
 由先前的两类项，
 \[
- 18(1-\sqrt{195/196})M^2\le144\sqrt2\, B M .
+ 18(1-\sqrt{43}/7)M^2\le144\sqrt2\, B M .
 \]
-因 $1-\sqrt{195/196}>1/392$，得 $M\le 3136\sqrt2\,B$。固定 $\alpha$，则 $\|f^2 V_\alpha\|\le4M$。任选 $\beta\ne\alpha$，$f V_\alpha$ 是物理形式域向量，所有实单位超荷作用的范数相同，所以
+因 $1-\sqrt{43}/7>1/16$，得 $M\le 128\sqrt2\,B$。固定 $\alpha$，则 $\|f^2 V_\alpha\|\le4M$。任选 $\beta\ne\alpha$，$f V_\alpha$ 是物理形式域向量，所有实单位超荷作用的范数相同，所以
 \[
  \begin{aligned}
  \|f u\|&\le \|Q_\alpha(f V_\alpha)\|+2\sqrt2 M\\
@@ -162,3 +153,37 @@ $\sum_{j<k}\|\{H_j,H_k\}\|_1\le 4-S_0$。按 (6) 的前三项用 (7)，最后一
  \|\mathbf1_{\{r\le R\}}\mathbf1_{(0,q^2]}(h_N)\|\le C Rq .
 \]
 和[近零波长逃逸](escape.md) 的差别在于这里任意 $q,R>0$ 都适用，谱带可以下达零的右侧，但只能控制相对于波长较小的球。
+
+## 超过一次的逆矩
+
+同一证明还给出
+\[
+ \boxed{\quad
+ \|r^{-s}P_+ u\|\le C\,\|h_N^{s/2}P_+u\|,\qquad 0\le s\le9/8 ,
+ \quad} \tag{8}
+\]
+其中 $C$ 可用绝对常数。先对谱支撑在正的紧区间内的 $u$ 证明。$s\le1$ 时，对 $f^z h_N^{-z/2}$ 在该谱区间输入上作三线插值。虚轴的界为一，实部一的界由 (1) 给出，因为虚次幂在两侧均酉，$f\le1/r$。$\ell\downarrow0$ 给 $\|r^{-s}P_+u\|\le1100^s\|h_N^{s/2}P_+u\|$。
+
+对 $1<s\le9/8$，先取非平凡旋转型的列 $U$。$f^{s-1} U$ 仍属非平凡型。由[常数 4 的界](hardy.md) 及 $|\nabla f|\le f^2$，
+\[
+ \|f^s U\|
+  \le4\|f^{s-1}Q_\alpha U\|+2\sqrt2(s-1)\|f^s U\| .
+\]
+第二项可吸收，第一项用前一段，因 $Q_\alpha$ 保持正谱且其绝对值为 $h_N^{1/2}$。因此
+$\|f^s U\|\le 8\cdot1100^{s-1}\|h_N^{s/2}U\|$。
+
+最后对旋转单态 $u$ 重做上文，取 $w=f^{2s+2},\,M=\|f^{s+1}V\|_\tau$。对角项仍为零，非导数项同样用 $f^s W_{\beta\alpha}$ 的界，因为 $w r\le f^{2s+1}$。前一段给出其范数至多 $8\cdot1100^{s-1}\|h_N^{s/2}u\|$。导数项至多 $(s+1)\|\Sigma\|M^2$。仍有严格余量
+\[
+ 18-(s+1)9\sqrt{43}/7
+ \ge 18\left(1-\frac{17\sqrt{43}}{112}\right)>0 ,
+\]
+因 $17^2\cdot43=12427<12544=112^2$。所以 $M\le C\|h_N^{s/2}u\|$。将最后一对超荷作用到 $f^s V_\alpha$，交换子界为 $s f^{s+1}/\sqrt2$，得到 (8)。谱截断及 $\ell$ 的极限用非负乘子的下半连续性处理。
+
+特别地，任意 $q>0$ 和 $\rho>0$ 有
+\[
+ \|\mathbf1_{\{r\le\rho\}}\mathbf1_{(0,q^2]}(h_N)\|
+        \le C(q\rho)^{9/8},\qquad
+ \|\mathbf1_{\{r\le\rho\}}r^{-1}\mathbf1_{(0,q^2]}(h_N)\|
+        \le C q(q\rho)^{1/8}.
+\]
+这里没有去掉任何正谱成分。对零能量本身没有这两个界。
