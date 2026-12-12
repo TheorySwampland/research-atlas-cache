@@ -121,7 +121,7 @@ $$
  S(\mathbf U)=\prod_i W_i(p_{U_i}).
  \tag{12}
 $$
-It is a unit vector in the Haar norm. A chart change $p_U\mapsto p'_U$ multiplies (12) on the left by $\Gamma_{\rm t}(p_U'{}^{-1}p_U)$ by (1), since this is an endpoint-one loop on the unchanged core. Thus (12) is genuinely a section. The target electric flow of a path $k$ varying inside that core with endpoint $v$ is the translation $U\mapsto vU$ with multiplier in the following identity, shown for one factor:
+It is a unit vector in the Haar norm. A chart change $p_U\mapsto p'_U$ multiplies (12) on the left by $\Gamma_{\rm t}(p_U'{}^{-1}p_U)$ by (1), since this is an endpoint-one loop on the unchanged core. Thus (12) is genuinely a section. The target electric flow of a path $k$ varying inside that core with endpoint $v$ is the translation $U\mapsto vU$ with multiplier in the following single-factor identity.
 $$
  \Gamma_{\rm t}(p_U^{-1} k^{-1}p_{vU})\,W_{\rm in}(p_{vU})
           = W_{\rm in}(p_U)\,W_{\rm in}(k).
@@ -140,7 +140,7 @@ has the transformation-group law by cancellation, and (12) is equivariant. On ta
 $$
  \gamma_i=p_{U'_i}^{-1}g_i p_{U_i}.
 $$
-This is $g_i$ and $g_{i+1}$ at its two ends, agreeing with the cap rotations on (11). It is a smooth periodic transformation on the whole target. Factor out its actual paired target implementation:
+This is $g_i$ and $g_{i+1}$ at its two ends, agreeing with the cap rotations on (11). It is a smooth periodic transformation on the whole target. Factoring out its actual paired target implementation gives
 $$
  D(\mathbf g,\mathbf U)=\Gamma_{\rm t}(\gamma)\,(1\otimes D_{\rm e}(\mathbf g)).
  \tag{15}
@@ -168,6 +168,8 @@ These are form-domain bounds. In each Haar chart the weak first derivatives of (
 
 
 ## Stability and the length limit
+
+**Length proposition.** Take the physical continuum forms of [regulator](regulator.md) and the finite electric actions (1). At fixed $N\ge2$, $g>0$ and $m\ge0$, each revised-character spectral bottom divided by length has a finite limit along all positive real lengths tending to infinity. The common local subtraction must be used on every input and output.
 
 These consequences also give a short proof of the extensive estimate. Use free normal ordering by the infinite-line vacuum of the same mass, with the universal local electric subtraction at scale $g$. On a large circle write $F_m$ for the covariant free occupation. The holonomy-dependent finite free vacuum term is bounded by $C_N/L$ by the Fourier formula in [the regulator calculation](regulator.md). Fix a length $r$ with $0<gr\ll1$ and $mr\le1$. Translation average the state. In a workspace of size comparable with $r$, rescale all lengths by $r$ and apply (3). With constants uniform for $mr\le1$ this yields
 $$

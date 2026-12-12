@@ -65,7 +65,7 @@ $$
 $$
 for a unit color, with the sum convention for several colors. In particular $\varphi'$ satisfies (5) of [comparison](comparison.md) with the zero-atom prescription there, and $D=\tau_T-\tau_{\varphi'}$ is a positive measure. To see convexity for the offset integral directly, restrict to each bounded interval, apply the affinity infimum or its integral version, and exhaust as in (5).
 
-We claim that for a common even unit mollifier $b_{\epsilon,x}$ the following bound holds:
+We claim that for a common even unit mollifier $b_{\epsilon,x}$ we have
 $$
  \left|\int|\widehat b(\epsilon p)|^2\,
                     d(\tau_T-\tau_\varphi)(p)\right|
@@ -77,7 +77,7 @@ $$
  V_j^*(S(h_x)+D_j(h_x(a_j)))V_j
  \tag{8}
 $$
-on the product natural vector. This follows by (3) and the fact that $D_j$ annihilates the unrotated register vector. For each color the same $b_*$ is used in that direction. The register variables on the left and right are independent in the squared norm of (4): after (3) all terms act by multiplication on the rank-one kernel $\eta(g)\overline{\eta(g')}$. With probability $(1-t)^2$ they are both inactive and the expression agrees exactly with the original. For the other pairs the **integrated, subtracted** squared norm is bounded uniformly in $\epsilon,g,g',s$ on compact angle ranges. Here are details.
+on the product natural vector. This follows by (3) and the fact that $D_j$ annihilates the unrotated register vector. For each color the same $b_*$ is used in that direction. The register variables on the left and right are independent in the squared norm of (4) because after (3) all terms act by multiplication on the rank-one kernel $\eta(g)\overline{\eta(g')}$. With probability $(1-t)^2$ they are both inactive and the expression agrees exactly with the original. For the other pairs the **integrated, subtracted** squared norm is bounded uniformly in $\epsilon,g,g',s$ on compact angle ranges. Here are details.
 
 * At fixed labels the current part of (8) acts on the rotated doubled vector with one smooth color rotation on each hand, possibly the identity, and then is pulled back unitarily. That vector has uniformly bounded local free moment. The ordinary two-hand current has the same leading central coefficient. The centered term of (4)–(5) of [arc](arc.md), with the common primitive $h_x$, bounds its integrated square after the same logarithmic subtraction. This also covers the cross term between the two hands.
 * The remaining term in (8) is $h_x(a_j)$ times a vector of bounded norm in each color direction, from differentiating the fixed smooth $g$-rotation. It is independent of $x$ apart from that scalar. Its squared integral costs a constant. The cross terms with the current only require the averaged smearing $\int w(x)h_x(a_j)h_x(y)\,dx$ or $\int w(x)h_x(y)\,dx$, with $w$ the smooth spatial weight. These profiles are uniformly bounded with bounded first derivative in $y$ by the unit $L^1$ norm of the mollifier and the fixed comparison profile. They have common compact support and bounded $H^1$ norm, sufficient for the current vector estimate by the central term and Sugawara. The cross with the fixed electric mean uses the same single integrated smearing. Its own squared norm is bounded by (5) of [comparison](comparison.md).

@@ -13,7 +13,7 @@ Here $r_j=1-2\tan\theta\sin(\pi j/N)$ and $\theta=\pi/(2N)$. At $g=1$ the displa
 The following are the interfaces to the other parts of the argument. Each is needed for the stated deduction. The new derivations aim to replace the earlier conditional physical assumptions.
 
 1. [Regulator](regulator.md), [arc](arc.md) and [response](response.md) give the ordered limits, $\alpha_{N,k}=(\beta_k-\beta_0)/g$ and the mass sign. At each fixed $Q$ the multiplier is $\eta_Q=Q^2/(p^2+Q^2)$, and each of the two legs of the common real packet has transform $\sqrt{\eta_Q}$. Its compact approximants converge in $L^2$ and hence in CAR norm. The band removal in (9)–(10) of [response](response.md) is after the thermodynamic limit.
-2. For any charged tangent sequence write $\varphi_R,\varphi_P$ for its two even, color-averaged, locally normal chiral marginals. By (11) of [comparison](comparison.md) each minimizes the canonical energy. [Mixing](mixing.md) and [support](support.md) give reduction of $p_i=s(\varphi_i)$ by the actual current groups. With $M_i=p_i F^{**}p_i$ its reflected joining is
+2. After parity and spatial translation averaging and passage to a common local subsequence, for each charged tangent sequence write $\varphi_R,\varphi_P$ for its two even, color-averaged, locally normal chiral marginals. By (11) of [comparison](comparison.md) each minimizes the canonical energy. [Mixing](mixing.md) and [support](support.md) give reduction of $p_i=s(\varphi_i)$ by the actual current groups. With $M_i=p_i F^{**}p_i$ its reflected joining is
     $$
     \chi_Z(x,y)=q_{\varphi_R}(p_R x p_R,\mathcal J(p_P y p_P)),
     \quad q_\varphi(x,y)=\langle h_\varphi^{1/4} x h_\varphi^{1/4},h_\varphi^{1/4} y h_\varphi^{1/4}\rangle .

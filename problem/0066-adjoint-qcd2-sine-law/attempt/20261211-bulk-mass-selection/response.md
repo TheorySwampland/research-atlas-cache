@@ -17,15 +17,17 @@ $$
  \|E_{|q|<P_0}u\|^2\le C\langle\mathcal R\rangle_u .
  \tag{2}
 $$
-Indeed the first band uses $L^{-1}\sum\|Q_nu\|^2/q^2$. Each vector mode is a sum of an annihilating chiral current and a creating opposite current. In an orthogonal real color basis their creation commutator is $\kappa |n|$; for root components one can group the full color column or include the zero-mode commutator bounded by $C\sqrt{1+L_0}$ in expectation. The annihilation sum is bounded by Sugawara and (1), and the central sum by $C L$ after dividing. Equivalently enlarge the positive shell to the corresponding unshifted integer band in all colors. To see the low estimate, above $P_0$ reorder the creation column and subtract the central term. The occupation part costs $C\langle F_0+L\rangle/P_0^2$, and the pair terms on each dyadic shell are bounded by Cauchy–Schwarz between one such occupation column and the full creating one. Their sum is bounded by $C\langle F_0+L\rangle$ since the mixed terms have an extra inverse dyadic frequency. Replacing the denominators by the unshifted ones in the central subtraction costs a convergent $O(\sum_{n\gtrsim L} L/n^2)$, and the possible root commutators are bounded by (1) with the same summable kernel. The subtracted scalar from moving the angular split to fixed physical $P_0$ is $O(L)$ by the logarithm in [regulator](regulator.md). The positive low part is therefore bounded by the total form plus $C\langle F_0+L\rangle$. No inverse at a soft root was used in the estimates.
+Indeed the first band uses $L^{-1}\sum\|Q_nu\|^2/q^2$. Each vector mode is a sum of an annihilating chiral current and a creating opposite current. In an orthogonal real color basis their creation commutator is $\kappa |n|$. For root components one can group the full color column or include the zero-mode commutator bounded by $C\sqrt{1+L_0}$ in expectation. The annihilation sum is bounded by Sugawara and (1), and the central sum by $C L$ after dividing. Equivalently enlarge the positive shell to the corresponding unshifted integer band in all colors. To see the low estimate, above $P_0$ reorder the creation column and subtract the central term. The occupation part costs $C\langle F_0+L\rangle/P_0^2$, and the pair terms on each dyadic shell are bounded by Cauchy–Schwarz between one such occupation column and the full creating one. Their sum is bounded by $C\langle F_0+L\rangle$ since the mixed terms have an extra inverse dyadic frequency. Replacing the denominators by the unshifted ones in the central subtraction costs a convergent $O(\sum_{n\gtrsim L} L/n^2)$, and the possible root commutators are bounded by (1) with the same summable kernel. The subtracted scalar from moving the angular split to fixed physical $P_0$ is $O(L)$ by the logarithm in [regulator](regulator.md). The positive low part is therefore bounded by the total form plus $C\langle F_0+L\rangle$. No inverse at a soft root was used in the estimates.
 
 ## Rotation and its electric connection
 
 Let $Q\ge P_0$ and $|t|\le1/4$. In the two-component convention of (4) in [regulator](regulator.md), define
 $$
- f_Q(p)=\frac p{p^2+Q^2},\qquad
- U_{t,Q}(p)=\exp\left(-\tfrac i2\sigma_2\arctan(t f_Q(p))\right),
- \qquad \eta_Q(p)=1-p f_Q(p)=\frac{Q^2}{p^2+Q^2}.
+ \begin{aligned}
+ f_Q(p)&=\frac p{p^2+Q^2},\qquad
+ \eta_Q(p)=1-p f_Q(p)=\frac{Q^2}{p^2+Q^2},\\
+ U_{t,Q}(p)&=\exp\left(-\tfrac i2\sigma_2\arctan(t f_Q(p))\right).
+ \end{aligned}
  \tag{3}
 $$
 The same letter $U$ will denote the Fock lift continuous from the identity. The rotation differs from one by a Hilbert–Schmidt operator at fixed $L$, respects the Majorana real structure, and is covariant in the actual momentum. Its normal-ordered generator has zero scalar upon a Weyl or coweight transition. Indeed the difference of the reference polarizations in this comparison is spin-planar in $\sigma_1,\sigma_3$, and its trace against $\sigma_2$ vanishes label by label. This also proves there is no scalar Berry term from the Cartan derivative. Thus one retains the same center and Gauss constraint, including across spectral flow.
@@ -50,7 +52,7 @@ This includes the radial derivative at $q=0$, with its horizontal normalization.
 $$
  \frac1L\sum_p\frac{1}{p^2+cQ^2}\le C/Q
 $$
-in square, uniformly on the shifted mesh; the unitary rotations on the legs do not change this estimate. For the increments insert $|e^{ipr}-1|^2$ in this sum. Splitting at $1/|r|$ gives $C\min(1/Q,|r|)$. Multiplying the two leg bounds proves (4), including any contraction scalar. In these conventions the coefficient of the differentiated connection before the outer unitary rotations, up to a common sign, is the quadratic with Fourier terms
+in square, uniformly on the shifted mesh. The unitary rotations on the legs do not change this estimate. For the increments insert $|e^{ipr}-1|^2$ in this sum. Splitting at $1/|r|$ gives $C\min(1/Q,|r|)$. Multiplying the two leg bounds proves (4), including any contraction scalar. In these conventions the coefficient of the differentiated connection before the outer unitary rotations, up to a common sign, is the quadratic with Fourier terms
 $$
  \frac1{2L}\sum_{p,p'} e^{i(p-p')x}
  c_{p'}^\dagger(T^a_{\rm adj}\otimes\sigma_2)c_p
@@ -108,7 +110,9 @@ At each fixed $L$ the first rotation takes the massless free form domain onto th
 
 ## Ordered response and tangent class
 
-A tangent sequence in character $k$ consists of normalized states with $L\to\infty$ and $\langle h\rangle/L\to0$. One may spatially translate-average and parity-average them. Let the mass response of a cluster point be
+**Mass proposition.** Under the fixed-circle and length propositions, the bulk right derivative in character $k$ at zero mass equals the minimum of (9) on the corresponding tangent class. Its value is finite. The comparison uses (1)–(8) at $g=1$ and the massless equality of spectral bottoms. No charged-profile or strict-sign claim enters this step.
+
+A tangent sequence in character $k$ consists of normalized states with $L\to\infty$ and $\langle h\rangle/L\to0$. Average in both spatial translation and fermion parity before selecting the locally convergent subsequence. Both operations preserve the energy and the integrated band tests on each character. Let the mass response of a cluster point be
 $$
  f=\lim_{Q\to\infty}\lim_{L\to\infty} L^{-1}\langle M_Q\rangle .
  \tag{9}
