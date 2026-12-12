@@ -20,3 +20,5 @@
 [无标记梯度判据](comparison/cubic.md)直接处理任意两条切线的比较，允许它们的短距行为完全不同。[分离三窗](comparison/power.md)得到与两条切线距离无关的幂次。仍需证明相反方向的估计。
 
 [原格幂门槛](comparison/grid.md)与[热方程微分](comparison/heat.md)给出检验全律差异的一枚后验方差比。待证其对数时间正超额在实际原格上不能线性增长。
+
+[单面远端磁荷](plane/charge.md)把单切线尺度律化成两种响应的比例。[伸缩](plane/opening.md)与[振幅](plane/weight.md)在同一组三阶测试上均非负。比例条件及完整 C 待证。
