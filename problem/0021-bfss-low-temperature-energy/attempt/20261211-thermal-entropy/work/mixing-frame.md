@@ -16,7 +16,7 @@ $$
  \le C'\left(\eta+\sqrt{\frac{d r}{n}}\right).
 \tag{1}
 $$
-这里 $C'$ 可依赖 $m$、输入常数和逆温区间。一个固定正概率意义下的谱隙下界将把[双向秩比较](two-way-rank.md)的范围扩到 $r=o(n/\log n)$。若只知道 $\gamma$ 可以衰减，则判据要求 $\eta=o(1)$ 且 $r\log n=o(n\gamma)$。没有证明实际角块态满足此条件。
+这里 $C'$ 可依赖 $m$、输入常数和逆温区间。若以 $1-o(1)$ 的概率有固定正的谱隙下界，式 (1)将把[双向秩比较](two-way-rank.md)的范围扩到 $r=o(n/\log n)$。若只知道 $\gamma$ 可以衰减，则判据要求 $\eta=o(1)$ 且 $r\log n=o(n\gamma)$。没有证明实际角块态满足此条件。
 
 ## 一次微分和随机字
 
@@ -97,7 +97,8 @@ $$
 
 给出误差细节。把 $W_d=W'W''$ 分两半，分别求导。在 $\partial W''$ 项中对 $W'$ 取 Haar 二矩近似，$n\,\mathbb E|\operatorname{Tr}((W'\partial W'')^*Y)|^2$ 的主项为 $\mathbb E\|Y(\partial W'')^*\|_2^2$。另半相反，用 (4) 求和给 $Cnd\|Y\|_2^2$。计算 $F_X^*\partial_a F_X$ 时，对右半即先作用的 $k$ 个插入点，左侧至少 $k$ 个因子可取 Haar 二矩近似。利用 $\partial W=W D_{\rm right}$，相应主项为右乘 $-\Phi^j B_a$，$j$ 从零到 $k-1$。对左半取右侧二矩，用 $\partial W=D_{\rm left}W$ 和 $\mathbb E(\partial U)U^*=-B_a$，得到左乘 $+\Phi^j B_a$。合起来是 (6) 的反 Hermitian 主项。
 
-上述每次二矩替换均为两个矩阵元的乘积求和。具体地，对任意矩阵 $A,B$，把 $n\mathbb E\operatorname{Tr}(W^*A)\overline{\operatorname{Tr}(W^*B)}$ 中的二矩换成 Haar 所致误差不超过 $n^3e^{-\gamma k}\|A\|_2\|B\|_2$，由两个 $n^2$ 项的绝对和即知。固定其余因子后可直接应用此界，单次导数的算符范数至多 $d$。计入两半、所有 $O(n^2)$ 个微分和插入点的求和，只需 $Cn^5(d+1)^2 e^{-\gamma k}$。由 $\gamma\ge n^{-1}$ 可将误差定在 $O(n^{-40})$。于是 $\partial G_X=O(n^{-40})$，在 $I$ 附近对逆平方根用收敛幂级数即得 (6)。对偶空间用复共轭的映射，所有界相同。
+上述每次二矩替换均为两个矩阵元的乘积求和。具体地，对任意矩阵 $A,B$，把 $n\mathbb E\operatorname{Tr}(W^*A)\overline{\operatorname{Tr}(W^*B)}$ 中的二矩换成 Haar 所致误差不超过 $n^3e^{-\gamma k}\|A\|_2\|B\|_2$，由两个 $n^2$ 项的绝对和即知。固定其余因子后可直接应用此界，单次导数的算符范数至多 $d$。计入两半、所有 $O(n^2)$ 个微分和插入点的求和，只需 $Cn^5(d+1)^2 e^{-\gamma k}$。由 $\gamma\ge n^{-1}$ 可将误差定在 $O(n^{-50})$。于是 $\partial G_X=O(n^{-40})$，在 $I$ 附近对逆平方根用收敛幂级数即得 (6)。对偶空间用复共轭的映射，所有界相同。
+
 ## 多指标和热态
 
 在 $\lambda$ 分量使用[同秩比较的等距交织](same-rank.md)，将 $V_\lambda$ 嵌入 $M^{\otimes b}$，$b=\frac12\|\lambda\|_1$。用 $V_X^{\otimes b}$ 处理 $b$ 个矩阵指标，得到等距 $J_\lambda(X)$，对偶版本同理。在 $b\le n^4$ 时
