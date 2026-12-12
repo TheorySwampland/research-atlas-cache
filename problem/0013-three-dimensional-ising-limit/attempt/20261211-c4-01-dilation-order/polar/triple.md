@@ -145,3 +145,42 @@ $$
 $l\in A$ 只看右侧 $j=l$ 一项即可。当 $|A|\ge3$ 时，每个 $l$ 处均有严格不等。对外站取一组具有指定源的整数电流并额外加入双份生成树即可得到多个事件同时发生的严格正质量。对内站右侧还有其它正项。
 
 由 (2) 对任意首根 $v$ 有 $n\cdot v\le(\pi/2)\sum_{j\in A}n_j=n\cdot w$。至少三个直角时严格。逐坐标加任意非负整数倍 $\pi$ 不改变法向，也保留此结论。原直角表在有号版本中可各自变号。由于固定图的非负首根点集紧，严格情形还有一个根面内的相对开邻域使 (1) 仍成立。这里的邻域未控制随图的变化。
+
+## 直角表再添两站
+
+令 $A$ 非空，$w$ 在 $A$ 上为 $\pi/2$，另在两个不同外站 $i,j$ 有严格介于 $0,\pi$ 且不等于 $\pi/2$ 的角，其余为零。对奇集 $S$ 记 $N^S_l=E\sigma_l\sigma_S$。对偶集 $B$ 记 $K_B=E\sigma_B>0$。下标 $Si,Sij$ 表并入相应站。由 (10)，每枚非负首根 $v$ 均满足
+$$
+             N^S\cdot v\le\frac\pi2\sum_{l\in S}N^S_l .           \tag{11}
+$$
+
+**$A$ 为奇集。** 无条件有 (1)。两枚新角的正切必须异号，由余弦展开可知。交换后可取为 $a,\pi-c$，其中 $0<a,c<\pi/2$。令 $x=\tan a,z=\tan c$，$U=K_{Ai},V=K_{Aj}$。根方程和一枚正法向分别为
+$$
+         xU=zV,\qquad n=N^A+xz N^{Aij}.
+$$
+因此 $n_i=U+xz V$，$n_j=V+xz U$。由 (11) 给出
+$$
+ \begin{aligned}
+ n\cdot w-n\cdot v
+     &\ge a U+(\pi-c)V+xz\big[(a-\pi/2)V+(\pi/2-c)U\big]\\
+     &\ge V\big[(\pi-c)-z+z^2\arctan(1/z)\big]>0 .
+ \end{aligned}
+$$
+最后用 (8) 及 $z/(1+z^2)\le1/2$。
+
+**$A$ 为偶集。** 两枚新角正切同号，两角均钝时整体反射化为均锐，直角不变。仍令 $x=\tan a,y=\tan b$ 表锐角的正切。此时
+$$
+         xy=K_A/K_{Aij},\qquad n=x N^{Ai}+y N^{Aj}.
+$$
+若 $K_{Aij}\ge K_A$，有 (1)。因为 $n_i=xK_A+y K_{Aij}$，$n_j=yK_A+x K_{Aij}$。再用 (11)，得到
+$$
+           n\cdot w-n\cdot v
+                    \ge K_A[R(x)+R(y)],\qquad
+            R(t)=\frac{\arctan t}{t}-t\arctan(1/t).
+$$
+函数 $R$ 递减，因为 $R'(t)=1/t-(\arctan t)/t^2-\arctan(1/t)\le0$，用 (8) 即得。又有 $R(1/t)=-R(t)$，而 $xy\le1$。
+
+若 $K_{Aij}=G_{ij}K_A$ 也有 (1)。确实此时 $xG_i+yG_j$ 是两站首根 $(a,b)$ 的法向。将 (10) 分别用于 $Ai,Aj$，把 $i,j$ 两行留在一起，得到
+$$
+            n\le K_A(xG_i+yG_j)+\sum_{l\in A}n_l G_l .
+$$
+与 $v$ 配对后第一项至多 $K_A[(x+G_{ij} y)a+(y+G_{ij} x)b]=n_i a+n_j b$，其余每项用 (2) 即得。以上两个偶集判据不覆盖 $G_{ij}K_A<K_{Aij}<K_A$ 的一般情形。

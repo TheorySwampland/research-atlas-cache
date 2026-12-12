@@ -68,3 +68,6 @@
 | [亚临界小窗 (1)](walk/boundary.md)及[局部首根](walk/escape.md)、[单流鬼分量](walk/ghost.md)、[删域](walk/local.md) | 候选。统一支撑、目标根定为一，若固定半径各球首根倒数一致小于一，则有统一间隙。多尺度不满足该前提的窗待处理。另有[热谱的几何导数](walk/strain.md)及[有限谱试算](walk/spectrum.py) |
 | [单场目录](gauge/README.md)及[分盒实场](gauge/packing.md)、[一致亏量](gauge/deficit.md)、[方向谱尾](gauge/tail.md) | 条件推导。实际切线任意正窗均有真实有场方差的下界、严格的半响应亏量及六阶下盖。未作全链独立核验 |
 | [高阶矩恢复](covariance/moment.md)、[缺阶和仅高阶检测](covariance/sparse.md)、[无平台形状](covariance/shape.md)、[原格无原子](covariance/atom.md) | 候选。最后一项限固定格距。无平台版要求两场同轨道、形状族在一次范数中紧等条件，处理任意排名。高阶检测可不使用 07 端输入 |
+| [三次近取等与二点核 (2)、(8)](rank/cubic.md) | 候选，初核通过。若全部共同短距极限有两槽同窗的混合三次序，在全排名最佳比为一、反向大于一的单位下，同窗三次损失比有全形状的统一严格间隙。混合序本身待证 |
+| [全幂和长链复核](audit/terminal.md)、[非紧支局部排除 (1)–(3)](audit/exterior.md)、[局部法向 (1)](walk/attenuation.md)与[近邻磁荷代换](walk/replace.md) | 均按各稿输入。对没有任一阶幂和控制的情形，可用一层局部及一层远处首根有余量、宽球质量衰减替代。更广的弥散情形待证 |
+| [全形状排名前缀](covariance/prefix.md)、[按边界磁化估计计数误差](covariance/wall.md)、[固定窗三次严格性](covariance/cubic.md) | 候选。后者限同一场的固定倍率对，仅用全排名最佳比的条件，含满支撑正 Schwartz 及某些平坦边界模板。任意紧支形状不在其结论内 |
