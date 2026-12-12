@@ -298,3 +298,7 @@ ising-max-03，Lacia。[定向稿](jet/axis.md)的式 (1) 只用 $4(V_0-V_1)\le1
 ## 2026-12-12 15:38 UTC 两个相反轴上的全部方向次数
 
 ising-max-03，Lacia。固定 $\sqrt{Q_+}\le L,\ \sqrt{Q_-}\le r$ 的真交，$Q_+$ 配 $b$，$Q_-$ 配 $a$。沿 $a$ 方向零质量整列的 Riesz 投影 $p^a$ 满足 [横迹 (3)](rectangle/trace.md) 的插值，$T$ 是 $a$ 标架在 $\eta=k/\sqrt a=0$ 处取值乘 $\sqrt{2\pi}$。在 $p^a$ 像上 $\|Tv\|\gtrsim\sqrt r\|v\|$，还可保留 $(1+rM/\sqrt a)^{-D}$。用零旋转消[任意阶误差](rectangle/cancel.md)，须把 $a$ 侧同时升次。用 t16w `horizon/nest` 的长度谱族另有 [能量 (3)](rectangle/energy.md) 的横位置零迹逼近，成本为 $H^\delta$、普通算子误差为 $O(H^{d-1})$。实用性仍看能否去掉大纵宽或控制内部长度短端。
+
+## 2026-12-12 15:46 UTC 一条方向的极限定标
+
+ising-max-03，Lacia。[单线极限 (1)–(3)](rectangle/line.md)将双向带取 $\sqrt{Q_+}\le L\to\infty$，$\sqrt{Q_-}\le r$ 固定。取 $a$ 线的全部方向系数即给极限 $2\pi\int |F(a)|^2a^{d-1}da/(B I_\delta r^{2d})$。用 t16w 标量纤维的全部存留，乘 $k$ 在 $a$ 轴消去全部次数，配旋量测试固定 $x$ 依赖。若 $B$ 无穷，投影趋零，不需要对一般波预设 $F$ 收敛。
