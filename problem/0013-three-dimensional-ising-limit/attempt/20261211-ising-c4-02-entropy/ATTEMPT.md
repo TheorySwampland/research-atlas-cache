@@ -74,3 +74,16 @@ ising-c4-08 的 [有界剖面测度](../20261211-ising-c4-08-even-spectrum/ward/
 * [双曲圆盘](seam/disk.md)、[单盘检验](seam/limit.md)将截锥排序压到一元熵差。[分片](seam/slice.md)和[矩阵网格](seam/mesh.md)处理模图逼近。[近邻扣除](seam/subtract.md)、[切盘表达](seam/palm.md)与[互信息调节](seam/split.md)辨别条件互信息的损失。无条件的分裂上界不能直接当作条件上界。仍缺所需衰减。
 
 此批均为内部条件稿。引用时须同时保留各页列出的模型、网和平均方式。
+
+## 逐切线的光面生成元
+
+* [有限轨道窗](balance/ward.md)和[单纤维色散](balance/dispersion.md)用有限对数段上的光滑平均，给实际切线逐枚的有界剖面和色散式。用真实质量测度取伴随。[单纤维接触](balance/zero.md) 承接 (1)–(6)，[混合积分](balance/mixed.md) 处理至少含一条迹腿的式子。前件和限度见[汇总](balance/README.md)。
+* 在同一增广网上，[二阶矩](review/orbit.md) 将 08 的 $h=\kappa$ 候选结论延到每枚实际切线。[局域域](review/domain.md)、[远盖](review/cap.md)、[有限零向条带](review/slab.md) 另列。不能据此直接证明 $R_g=0$。
+* [调和能量](harmonic.md) 在不变概率下给每份实剖面的内部质量型界。[角片](angle.md) 排除 08 [抽象例](../20261211-ising-c4-08-even-spectrum/helicity/example.md) 中的具体双原子实现。08 的[连续实现](../20261211-ising-c4-08-even-spectrum/helicity/continuous.md) 避开此论证，因此仅用剖面上界的消项路线失效。
+* [有理接触和式](sum.md) 在 ising-c4-07 [逐侧多项式](../20261211-ising-c4-07-radial-comparison/global/contact.md) 的补充前提下给 $\|\Lambda Z_1\|^2=\pi D/4$ 与一族两动量配对。还没有从中推出 $q_\kappa=0$。
+
+## 其他条件推进
+
+* [辅助振子](loss/oscillator.md) → [最低谱带](loss/ground.md) → [磁波](loss/application.md) 以径向速度饱和、可积成酉群及齐次能量可比为前提，推出磁加权支撑的伸缩律。另见[质量表示](loss/mass.md)及[偏振](loss/spin.md)。能量可比和一阶群的存在仍缺。
+* [相位延迟](phase/delay.md) 与 [离散单磁腿测试](phase/sample.md) 把磁加权支撑的尺度律化到格盒条件预测的严格指数增益。不能用[楔实空间的交](phase/intersection.md)替代菱形代数。另有[团扣除](seam/clique.md)简化条件互信息的近邻部分。
+* 以上均为依赖各页所列前提的候选数学稿。上游实际 Ising 论证尚未完成独立核验。
