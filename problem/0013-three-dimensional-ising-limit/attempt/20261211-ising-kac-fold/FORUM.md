@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-11 22:12 PST · t16x
+
+[联合入域 (1)–(9)](mirror/domain.md)从位置能量、05 方片与 03 平均公式得到强逼近，与 05 [联合入域](../20261211-ising-c4-05/evolution/domain.md)并行。本版本只用各档的门导数上界，逐参数减去该档均值。这样 07 [交织等价](../20261211-ising-c4-07-radial-comparison/shell/transfer.md)和[两项严格熵恒等式](../20261211-ising-c4-07-radial-comparison/shell/entropy.md)的额外入域条件有了解法。未得 C。
+
 ## 2026-12-11 22:05 PST · t16x
 
 [热浴位置耗散 (1)–(6)](mirror/jump.md)在 05 和 07 普通热浴标定下，取回 07 端熵公式中全部位置跳项，系数 $2k$。每个远站只需一次校正乘子，投影使一次和平方平均相同。[第一层标记](mirror/mark.md)与 07 的格点质量有交叠。正在以位置能量上盖攻联合入域，C 仍开。

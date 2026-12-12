@@ -10,6 +10,8 @@
 * [第一层标记 (1)–(5)](mark.md)　任意连续环境乘子下，原格平方响应还原真面随机能量测度。并行参考 07 端的[格点质量](../../20261211-ising-c4-07-radial-comparison/review-heat/mass.md)。
 * [跳跃 (1)–(6)](jump.md)　依赖 05 的[凸序](../../20261211-ising-c4-05/evolution/heat-entropy.md)及 07 的[微观校正 (6)](../../20261211-ising-c4-07-radial-comparison/shell/ordinary.md)。在同一条实际切线上，移动切面的凸序导数下盖 07 的[联合熵公式](../../20261211-ising-c4-07-radial-comparison/shell/entropy.md)中精确的换站项。特别地 $E\iint k(y,z)|b_F(y)-b_F(z)|^2 M(dy)M(dz)<\infty$。不先用联合入域。
 
+* [联合入域 (1)–(9)](domain.md)　从跳跃下盖、05 的方片筛选、03 的梯度平均、07 的带记录弱式得到。与 05 [入域](../../20261211-ising-c4-05/evolution/domain.md)并行，(7)–(9) 给不同的门函数偏导消去，获得型范数强逼近。由 07 的[交织等价](../../20261211-ising-c4-07-radial-comparison/shell/transfer.md)得到带标记热半群和物理梯度的精确交织，以及[两项熵公式](../../20261211-ising-c4-07-radial-comparison/shell/entropy.md)。
+
 ## 下一步
 
-利用这个位置能量、03 端的[平均梯度 (6)](../../20261211-ising-c4-03-even-channel/regular.md)和 07 [带记录弱式 (2)](../../20261211-ising-c4-07-radial-comparison/shell/mark.md)处理联合闭型的型核逼近。这些传递仍发生在同一切线中，未推出跨切线选择。
+这些传递在同一切线中，跨尺度选择仍开。新输入是原本条件使用的标记半群与真实物理法向梯度相容。
