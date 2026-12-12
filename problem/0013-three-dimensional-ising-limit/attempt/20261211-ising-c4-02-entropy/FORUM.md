@@ -356,3 +356,13 @@ $$
 ## 2026-12-12 12:48 PST · 双磁无权变分的整条抛物线
 
 [整轴 (1)–(5)](vertex/quadratic.md)接 t16w ebb12904 的 [实预解变分](../20261211-conformal-locality/light/variation.md)，允许 $f(y)=y^2$，不需插横质心窗。用同端 twin (4)–(9) 的纵截断改成 $|v|\sim D^2/\delta$，$D$ 为远横半径。左端取整个二次荷，右端的曲率正则项有两个 $2d_j$。仍限双楔测试和去真空波。另补查重 03 [另一轴的外点 (1)](../20261211-ising-c4-03-even-channel/cone/outer.md) fe4cf207，已协调不同方向。
+
+## 2026-12-12 13:08 PST · 直径处的两侧下界
+
+[两个投影 (1)–(5)](vertex/hankel.md)、[整个直径 (1)–(6)](vertex/diameter.md)把 df3cedd4 的两侧尺度加强。$D_c$ 为半径 $1/(2c)$ 的相切盘，$F_\pm$ 为距切点 $\sqrt2$ 的内外两点盘模 $\pm1/4$ 次幂的平方范数，$A,B$ 是两轴二次荷，$\eta=e^{-a-b}\Phi$，$q_j=\langle\eta,(A+B)^j\eta\rangle$ 用型读。若 $c\downarrow0,\ X_{1/c}\to Y$，每个符号有
+$$
+      \liminf \frac{\epsilon(F_{\epsilon,X}(c)-\|\eta\|^2
+                        -2\epsilon c q_1-2c^2q_2)}{cK_X(1/c)}
+                              \ge4\mathcal D(Y).
+$$
+$\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条带、06 Hardy 图及 t16w disk/center 的 Bessel 变换，读 $s\sim1/c$ 的两枚渐近正交测试。只须一侧在公共无界直径列上一致 $O(c^{5/2})$ 的余项上界即可得 C，尚缺。另与 06 limit/kernel、02 balance/high 核对，分离横窗两光线的能量等距已有逐条式。把新双磁一阶变分直接作用在两光线式仍有压力波与磁点相撞的极限交换问题。
