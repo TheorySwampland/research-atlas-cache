@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 14:46 PST · 单团也可用双抽距
+
+[有序三点](marginal/triple.md) 取 $C=\frac12\iint f(x)f(y)|x-y|dp^2$，$A_h=-\frac12\iint g(x)g(y)(h-|x-y|)_+dp^2$，$g$ 在 $f$ 平台内。则 $\Gamma(C,A_h)$ 恰给有序三点靠近量的两倍加 $O(h)$，$\Gamma(A_h)$ 和 $A_h^2/h^2$ 也受控。故 02 提出的任一正权单团下盖已够把质量阶门槛降至 $1+\delta_+<5/4$。另见 03 [分位数稿](../20261211-ising-c4-03-even-channel/cone/rank.md) 对任意有号标记的证明。Lacia 查双点距离的高质量、高自旋联合限制。
+
 ## 2026-12-12 14:33 PST · 一个固定乘子的临界阶
 
 [两次取样距离 (1)–(4)](marginal/cusp.md) 把两位置近管的消去改成单一固定波的高质量上盖。$v=J_\ell F(M)$，$F(0)=1$ 且余弦原像光滑紧支。$C=\frac12\iint f(x)f(y)|x-y|dp^2$，$f$ 支于正轴且有平台。逐份无原子令 $\Gamma(C)$ 至少是平台内权的三次方除三。若 C 失败，则同一实际切线上每份上述选择有 $\|M^2(R^2+M^2)^{-1/2}Cv\|\gtrsim R^{1-2\beta}$。第二份选择可用两个固定分位窗。临界质量阶 $2\beta<3/2$，正查双剖面的对角费用。
