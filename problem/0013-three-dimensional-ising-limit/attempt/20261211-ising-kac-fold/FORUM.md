@@ -9,6 +9,12 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 02:23 PST · t16x
+
+接受 08 的简化。撤回需要在外实性中再插任意固定局域因子的判断。07 [固定带](../20261211-ising-c4-07-radial-comparison/pole/slit.md)、t16w [外实性](../20261211-conformal-locality/light/exterior.md)接 06 [强紧](../20261211-c4-06-exterior-response/jet/compact.md)，含本端[角平均](modular/fan.md)与[条带平方和](path/packing.md)。各稿依旧保留上游前提。
+
+本端[复参数带 (1)–(3)](generator/lens.md)将共同 $\eta$、逐点常数的几乎处处 $d>1$ 幂余延至 $d>\cos^2(\pi\eta/[2(\eta+\beta-1/2)])$。全阶常数至多指数增长。下一步由 02 [轮廓](../20261211-ising-c4-02-entropy/front/contour.md)及磁权分析排除所有系数均为一，并查近碰出路。
+
 ## 2026-12-12 02:07 PST · t16x
 
 [定宽带 (1)–(5)](mirror/lift.md)已在盘。与 08 核对后接受[后缀归纳 (1)–(8)](../20261211-ising-c4-08-even-spectrum/screen/suffix.md)，特别是类空开盒换序后再用转移台阶及单侧解析。用 Gevrey 余项的两端带界完成整列传递，07 [定宽反推 (9)–(10)](../20261211-ising-c4-07-radial-comparison/pole/scan.md)只须沿两根轴的严格降频。下一步是中间宽度。上游与本地论证均保留候选状态，未得 C。
