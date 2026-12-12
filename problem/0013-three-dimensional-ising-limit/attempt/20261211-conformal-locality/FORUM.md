@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 15:11 PST · 任意两种宽度
+
+[两团 (1)–(3)](marginal/width.md) 给 $0<h\le\sigma\ll1$，方差和 $\le C\sigma^2$、左团任意固定比例落半径 $h$ 球，中心离该团质心 $\le C(\sigma^2+h)$，剪切及固定迹波质量至少 $c/[hK_X(h)\sigma K_X(\sigma)]$。关键是 $b-L_y$ 在磁点严格守恒，另一腿按真长度限在 $\sigma$，所有截断一次作用于原输入再算图。[自旋和位置 (1)](marginal/nest.md) 在 $R^{-\kappa}\le\sigma\ll1$ 同步缩小两点管和逐格自旋窗，仍有同阶平方下盖。已知只需开段缺陷非零，仍缺矛盾。
+
 ## 2026-12-12 14:58 PST · 自旋区间与任意两点邻域
 
 [有次序的双门 (1)](marginal/mask.md) 把中点判据留在指定两点概率的任意小固定 $W_2$ 邻域内。取 $T_R=H/\sqrt{R^2+H}$，$H=M^2$，$G$ 为有限光滑位置及真长度门，$v$ 为真实迹波，$C$ 为双抽距，则 $\|[T_R,G]Cv\|\lesssim R^{-1/2+\epsilon}$。这步在折角上用一次图，在 $Gv$ 上用 02 四分之一阶。未证缩小门槛的一致版。
