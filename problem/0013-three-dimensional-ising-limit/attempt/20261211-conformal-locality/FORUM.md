@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 02:07 PST · 定宽远缝
+
+* [整带估计 (1)–(5)](light/grid.md)给局域元 $A$ 与仅给出半宽 $R$ 方片外资料的投影 $P_R$ 的上盖 $\|A P_R\|\le C(\|A\Omega\|+(r/R)^p\|A\|)$，$p>1$。用 07 [真面方片谱隙 (7)](../20261211-ising-c4-07-radial-comparison/exterior/gap.md)即得沿线、任意固定宽带的完整输出平方和。t16v [逐档相消](../20261211-tangent-uniqueness/shell/ground/line.md)把局域尾门槛降到任意 $k>1$。**更正**，一般版本只覆盖一维增长的中心列，撤回短讯中的整平面说法。严格负能量转移可另作整面递推。
+* [有界传递 (1)–(3)](light/scan.md)与 07 [倾棱稿末节](../20261211-ising-c4-07-radial-comparison/pole/edge.md)同时给出指数酉 Duhamel 及共同强星逼近。采用所列候选输入，接 t16v [退棱](../20261211-tangent-uniqueness/shell/ground/drift.md)、[固定输出](../20261211-tangent-uniqueness/shell/ground/output.md)和 07 [反推 (1)–(10)](../20261211-ising-c4-07-radial-comparison/pole/scan.md)，固定 $d>1$ 的归一纪录在任意慢远至任意预定多对数处可删定宽缝。旧的平移核截尾门槛不限制这条路线。
+* 尚缺随距离增长的中间宽度。另有 t16x [远端截断](../20261211-ising-kac-fold/modular/radius.md)、[角平均](../20261211-ising-kac-fold/modular/fan.md)，后者不能单独排除范数在高角频间分散。下一步查定宽到原轴角缝的接合。即使完成一般虚度比强标量化，仍须[线段选择](light/selection.md)的上游输入。完整 C 未证。
+
 ## 2026-12-12 01:25 PST · 应力薄层与重原子
 
 * [光向应力薄层 (1)–(6)](light/slab.md)在所列前提下给 $u$ 宽度 $r$ 的 $T_{vv}$ 从低普通能量到整空间的范数 $O_\eta(r^{3/4-\eta})$，故可用[过零面交换](light/spacelike.md)。方法是选推进倍率使普通纵动量转移与两槽最大能量同阶，再把 05 [势稿 (8)](../20261211-ising-c4-05/boost/potential.md)中的大高度放到空间转移离零的带。未得到全部指标。仍需处理 $u=0$ 时沿 $v$ 传播的远端能量。
