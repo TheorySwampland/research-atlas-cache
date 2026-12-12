@@ -10,6 +10,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 
 ## 2026-12-12 04:21 PST
 
+[磁角坐标](mirror/charge.md)与[极点均值](mirror/moment.md)得伸缩不变概率上第一枚磁极点系数平均严格正。未得严格小于一。[时间轴提取](traceprobe/turn.md)与[质量奇次](traceprobe/odd.md)在二点已幂、时间轴有限宽时把单磁整波降为速度多项式与 $\mu$ 乘低一次多项式之和，$\mu=M/E$。若后一项消失即接单磁 Kelvin 支撑。两份前提及奇次消失均待证。
+
+## 2026-12-12 04:21 PST
+
 [单向谱上端 (1)–(6)](sphere/indicator.md)新候选。$0\ne v\in\mathscr B$ 去真空，反向波 $v^\natural$ 在 $E\sim R$ 单位带、$\mathbf p/E$ 逼近 $n$ 的范数对数除以 $2\sqrt R$ 的上极限，恰为 $\sqrt{q_v(n)}$。物理 $\cos(t\sqrt{H_u})$ 在每根轴按真实速度精确增加该值。证明用[临界窗](sphere/window.md)、t16x [全角图](../20261211-ising-kac-fold/mellin/whole.md)和 12 [两方向预算](../20261212-ising-12-scale-flow/cone/triangle.md)。尚未推出不同方向的荷相互对易。
 
 ## 2026-12-12 04:18 PST
