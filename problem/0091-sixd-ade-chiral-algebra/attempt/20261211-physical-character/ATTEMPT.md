@@ -8,7 +8,7 @@
 ## 入口
 
 * [总论证和证明边界](output/argument.md)　合并本次主线。物理前提由下列新证明进一步减弱。
-* [有限种物理场的输入 F](work/finite.md)　比 S 更小的前提。[单中心](work/single.md)重构每个未知场。[横向反射](work/transverse.md)和[平移通量](work/translate.md)控制两个未知场，足够比较全部模。零导数响应可只用[有限个四阶极点](work/residue.md)。
+* [有限种物理场的输入 F](work/finite.md)　比 S 更小的前提。[单中心](work/single.md)重构每个未知场。[横向反射](work/transverse.md)和[平移通量](work/translate.md)控制两个未知场。[凸构型延拓](work/convex.md)再从张量插值字母与平移流恢复全部 S。零导数响应可只用[有限个四阶极点](work/residue.md)。
 * [固定比例的单点 Wilson 输入 S](work/patch.md)及[多尺度反射正性界](work/os.md)给出[向内传播公式](work/green.md)，由此得[真实余项的一致估计](work/uniform.md)和[固定球闭泛函](work/closed.md)。只对固定比例相隔点用普通低能级数。
 
 * [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。另有[根方向和大秩交叉检验](work/orientation.md)。
