@@ -1,0 +1,162 @@
+{
+  "input_sha256": "5da2b474e3e209ac4db8e6637aa746d78a7fdad429d6324c1e9b42d1fb203da4",
+  "levels": [
+    [
+      1,
+      3,
+      2,
+      "d048cbe2ef2ccf2cb392b08594255b5135b7482e90bc7b1920f9074d3f44fdc6"
+    ],
+    [
+      2,
+      33,
+      5,
+      "a3e0e254a407f5ab860505af25272896ee7373e889a2cb0c9c392197910645b3"
+    ],
+    [
+      3,
+      127,
+      20,
+      "0835e5c849183530aedb1b317f3d0ae8629ad954d0124c37f44626201ecdd3e0"
+    ],
+    [
+      4,
+      392,
+      85,
+      "998330c02298fbacffcd81220b8127cea0ad9a7fcee2619549453bd62350ece6"
+    ],
+    [
+      5,
+      1094,
+      394,
+      "76d85c77fe07f3a22a5f7dce000c4f932f19d3159b2721d00ac16de16ece6e3c"
+    ],
+    [
+      6,
+      2708,
+      877,
+      "8cea9ac5fa6b85c315f522cc5c764923f81b4a7a0781942ba3449cdf50aa9219"
+    ],
+    [
+      "wwwwwww",
+      4385,
+      1884,
+      "efb33d024f2c2fa9ba465c99deeaa43681b881e655e50c0ba47d79c7f122a61e"
+    ],
+    [
+      "wwwwwwv",
+      4385,
+      1884,
+      "00fb453de5b5e54207dbc25208117ffb3751a34fa9c4a538e91e2f6e9707c037"
+    ]
+  ],
+  "identities": {
+    "3": {
+      "wwvBuu": "1/32",
+      "wwvvBu": "1/32",
+      "wwwSvu": "1/8",
+      "wwwvBu": "1/16",
+      "wwwwBu": "1/64"
+    },
+    "4": {
+      "wwwvvvBu": "1/64",
+      "wwwwvBuu": "1/128",
+      "wwwwvvBu": "1/256",
+      "wwwwwSvu": "1/64",
+      "wwwwwvBu": "1/128",
+      "wwwwwwBu": "1/768"
+    },
+    "5": {
+      "wwwwvvvvBu": "1/2048",
+      "wwwwwvvvBu": "1/512",
+      "wwwwwwvBuu": "1/1024",
+      "wwwwwwvvBu": "1/3072",
+      "wwwwwwwSvu": "1/768",
+      "wwwwwwwvBu": "1/1536",
+      "wwwwwwwwBu": "1/12288"
+    },
+    "6": {
+      "wwwwwvvvvvBu": "1/4096",
+      "wwwwwwvvvvBu": "1/24576",
+      "wwwwwwwvvvBu": "1/6144",
+      "wwwwwwwwvBuu": "1/12288",
+      "wwwwwwwwvvBu": "1/49152",
+      "wwwwwwwwwSvu": "1/12288",
+      "wwwwwwwwwvBu": "1/24576",
+      "wwwwwwwwwwBu": "1/245760"
+    },
+    "7": {
+      "wwwwwwvvvvvvBu": "1/294912",
+      "wwwwwwwvvvvvBu": "1/49152",
+      "wwwwwwwwvvvvBu": "1/393216",
+      "wwwwwwwwwvvvBu": "1/98304",
+      "wwwwwwwwwwvBuu": "1/196608",
+      "wwwwwwwwwwvvBu": "1/983040",
+      "wwwwwwwwwwwSvu": "1/245760",
+      "wwwwwwwwwwwvBu": "1/491520",
+      "wwwwwwwwwwwwBu": "1/5898240"
+    },
+    "8": {
+      "wwwwwwwvvvvvvvBu": "1/589824",
+      "wwwwwwwwvvvvvvBu": "1/4718592",
+      "wwwwwwwwwvvvvvBu": "1/786432",
+      "wwwwwwwwwwvvvvBu": "1/7864320",
+      "wwwwwwwwwwwvvvBu": "1/1966080",
+      "wwwwwwwwwwwwvBuu": "1/3932160",
+      "wwwwwwwwwwwwvvBu": "1/23592960",
+      "wwwwwwwwwwwwwSvu": "1/5898240",
+      "wwwwwwwwwwwwwvBu": "1/11796480",
+      "wwwwwwwwwwwwwwBu": "1/165150720"
+    },
+    "9": {
+      "wwwwwwvvvvvvuuuuuu": "1/56623104",
+      "wwwwwwwvvvvvvuuuuu": "0",
+      "wwwwwwwvvvvvvvuuuu": "0",
+      "wwwwwwwwvvvvvuuuuu": "0",
+      "wwwwwwwwvvvvvvuuuu": "1/75497472",
+      "wwwwwwwwvvvvvvvuuu": "0",
+      "wwwwwwwwvvvvvvvvBu": "1/75497472",
+      "wwwwwwwwvvvvvvvvuu": "1/150994944",
+      "wwwwwwwwwvvvvvuuuu": "0",
+      "wwwwwwwwwvvvvvvuuu": "0",
+      "wwwwwwwwwvvvvvvvBu": "1/9437184",
+      "wwwwwwwwwvvvvvvvuu": "0",
+      "wwwwwwwwwvvvvvvvvu": "0",
+      "wwwwwwwwwvvvvvvvvv": "0",
+      "wwwwwwwwwwvvvvuuuu": "1/125829120",
+      "wwwwwwwwwwvvvvvuuu": "0",
+      "wwwwwwwwwwvvvvvvBu": "1/94371840",
+      "wwwwwwwwwwvvvvvvuu": "1/188743680",
+      "wwwwwwwwwwvvvvvvvu": "0",
+      "wwwwwwwwwwvvvvvvvv": "1/754974720",
+      "wwwwwwwwwwwvvvvuuu": "0",
+      "wwwwwwwwwwwvvvvvBu": "1/15728640",
+      "wwwwwwwwwwwvvvvvuu": "0",
+      "wwwwwwwwwwwvvvvvvu": "0",
+      "wwwwwwwwwwwvvvvvvv": "0",
+      "wwwwwwwwwwwwvvvuuu": "0",
+      "wwwwwwwwwwwwvvvvBu": "1/188743680",
+      "wwwwwwwwwwwwvvvvuu": "1/377487360",
+      "wwwwwwwwwwwwvvvvvu": "0",
+      "wwwwwwwwwwwwvvvvvv": "1/1132462080",
+      "wwwwwwwwwwwwwvvvBu": "1/47185920",
+      "wwwwwwwwwwwwwvvvuu": "0",
+      "wwwwwwwwwwwwwvvvvu": "0",
+      "wwwwwwwwwwwwwvvvvv": "0",
+      "wwwwwwwwwwwwwwvBuu": "1/94371840",
+      "wwwwwwwwwwwwwwvvBu": "1/660602880",
+      "wwwwwwwwwwwwwwvvuu": "1/1321205760",
+      "wwwwwwwwwwwwwwvvvu": "0",
+      "wwwwwwwwwwwwwwvvvv": "1/2642411520",
+      "wwwwwwwwwwwwwwwSvu": "1/165150720",
+      "wwwwwwwwwwwwwwwvBu": "1/330301440",
+      "wwwwwwwwwwwwwwwvvu": "0",
+      "wwwwwwwwwwwwwwwvvv": "0",
+      "wwwwwwwwwwwwwwwwBu": "1/5284823040",
+      "wwwwwwwwwwwwwwwwvu": "0",
+      "wwwwwwwwwwwwwwwwvv": "1/10569646080",
+      "wwwwwwwwwwwwwwwwwv": "0",
+      "wwwwwwwwwwwwwwwwww": "1/95126814720"
+    }
+  }
+}
