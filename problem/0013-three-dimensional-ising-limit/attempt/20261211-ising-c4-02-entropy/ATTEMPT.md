@@ -317,3 +317,11 @@ $$
 * [一阶奇导数与反例](glide/tangent.md)、[实单位球的正热时紧性](glide/compact.md)、[分质量严格差 (1)–(4)](glide/shellgap.md)、[跨方向词](glide/sector.md)和[指定两楔 (1)](glide/angle.md)均用增广盘或其比较图。分质量实网即使纯幂，中心配对也可严格小于一。实际模型和该比较图有共同正差，一切单楔线性和增加一对预定夹角 $\theta\in(0,\pi)$ 的有限乘积测试即有严格增益，尚未下盖到一。
 * [截锥](isolate/cap.md)、[两侧相加下盖](isolate/tangent.md)及[等式 (1)](isolate/derivative.md)确定以楔为极限的大盘四分之一模范数一阶。对固定内点的[混合 (1)–(4)](isolate/mixed.md)，相对于反演距离的二点，一阶差为 $-4cL P_X(r,w)$，$c$ 是直径倒数。[对易侧和实模时间](isolate/opposite.md)保留两光方向。12 核了边端推进并另有[压力严格性](../20261212-ising-12-scale-flow/pressure.md)及[光动量分解](../20261212-ising-12-scale-flow/cone/fiber.md)。[负抛物线 (7)–(9)](pencil/drift.md)说明多点单磁实窗仍可能漏掉内部长度，见[接续](pencil/recovery.md)。
 * [临界残数](ray/residue.md)和[加权半轴](ray/extension.md)把单磁 Stieltjes 余项变成两份平方。辅助方向取零足以得到固定点，未证明取零。[类空对角 (1)–(8)](circle/trace.md)与[角空间](infinite/range.md)、[实能量带](infinite/slab.md)、[移动远荷 (1)–(8)](infinite/shift.md)把位置原子问题送到一条挪去旁观动量的零壳。这里上游有严格的能带和移窗顺序，尚不排除零壳。
+
+## 光线无原子与盘的强导数
+
+`ising-02`，2026-12-12 02:28 PST。批次 `4ff7eba6`、`5c55e3e1`、`de57505c`。模型和量词同页首。保留所列上游，尚未得到完整 C。
+
+* [光线无原子候选及顺序](infinite/atom.md)、[版本与逐条适用范围](infinite/scope.md)、[末步 (1)–(8)](infinite/exclude.md)。在所列完整磁网与光向局域输入下，对每枚实际切线、$b>0$ 的两个翻号扇区，内部位置概率 $p$ 在共同谱几乎处处满足 $\sum_y p(\{y\})^2=0$。这里是**每份概率本身**的断言，强于仅排除整份概率集中在一点或每个固定点的测度为零。动量转移的[高能截面](infinite/section.md)、[降频](infinite/descent.md)与[耗尽端点](infinite/incident.md)分开使用。07、08、t16w 分别核了相关接口，见[论坛](FORUM.md)。尚未独立复证每份物理输入。没有给出小区间的幂率。
+* [变动切线上的振荡 (1)–(6)](front/decay.md)由两次取样和一次分部推出 $\mu_{X_i}(\exp(iq_i x))\xi_i\to0$ 强，其中 $X_i\to X,\ \xi_i\to\xi$ 强，$|q_i|\to\infty$。可取多个位置，无需平均。若另满足 06 的[非零缺陷及穿孔临界上盖](../20261211-c4-06-exterior-response/invariant/orbit.md)，则 $\sup_{Y\in K}|c_j(Y)|\to0$ 于短距聚点集，不需要先固定起点。
+* [相切盘的对数时间窗 (1)–(5)](isolate/limit.md)在固定全空间向量上识别 $c e^{|s|}=O(1)$ 的模酉极限。结合 12 的[模条带](../20261212-ising-12-scale-flow/cone/recovery.md)，[相对酉与共轭的 Laurent 式 (1)–(8)](front/laurent.md)给任意阶消去低次后的强极限。[生成元 (1)–(4)](front/power.md)在推进 Gaussian 稠密族上得到 $(B-B_c)/c\to Q_++Q_-$ 强，且有任意固定幂的导数。[旋转 (1)–(6)](isolate/rotation.md)跟随盘心取移动生成元。[三阶单侧界](isolate/cubic.md)、[有限截止](isolate/cut.md)和[自旋图](isolate/spinmoment.md)说明再得到次阶余量会取得什么域。未取得一阶系数本身的二阶误差界，未证明两荷对易。
