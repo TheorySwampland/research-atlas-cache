@@ -11,7 +11,7 @@
 * [径向单频 (1)–(7)](lacunary/frequency.md)只要在每条切线上 $k$ 关于 $H$ 的谱为单点，就能锁定频率二并得 C。见[物理射线](lacunary/ray.md)和[分支索引](lacunary/README.md)。对 07 首态趋面的调用已经交叉读过，未逐层通审其前提。
 * [中点与端点 (1)–(5)](lacunary/midpoint.md)给 $p=\dot\lambda=2a-\lambda$，$D_X=\lambda-8\|k\|^4/\|\sqrt Hk\|^2$。已推 $\ddot\lambda\le D_X$，取等即单频。待证 $p=0$ 时 $D_X\le0$，再在单侧任意一列不交的稀疏倍增带上证 $D_X\le C_j p^2$ 且 $\sum 1/C_j=\infty$。也可只用物理试探向量，不必求逆。
 * [球面三坐标 (1)–(4)](sphere/trace.md)精确写出三份频率余量的和，待证 $\mathcal S_X\ge6-C\dot\lambda^2$。t16v 及 07 反馈未发现恒等式错误。仅有余量非负给相反方向，不能倒用。另可沿用 07 建议，将右端改为 $6+4p/\lambda-O(p^2\log(2/|p|))$，只在 $-\delta\le p\le0$ 检验，按中点稿的负带积分处理。
-* 目前 t16v 在查旋度与位置配对的总量，07 在查首态射线和谱估计。接续宜先查各端最新稿，避免重做。
+* [复圆盘](sphere/disk.md)只对首谱恒定的支路。一般实半径有[水平指数矩](sphere/tube.md)和[角频率 (1)](sphere/radial.md)的非负余量。若 $h_n\le2n+C$ 则 t16v [倾斜 (3)](../20261211-tangent-uniqueness/shell/ground/tilt.md)的范数归一弱极限方程仍成立。这是角频率稿中的 Rayleigh 商，不是该扇区底。尚缺此上盖和足够的磁幅度。t16v 在查[单点定标](../20261211-tangent-uniqueness/shell/ground/anchor.md)，07 在查首态射线和谱估计。
 
 ### 真面上一枚磁窗的方向
 
