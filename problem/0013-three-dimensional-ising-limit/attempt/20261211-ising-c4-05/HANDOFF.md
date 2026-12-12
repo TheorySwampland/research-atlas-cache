@@ -1,5 +1,7 @@
 # ising-c4-05 续接
 
+后续 `ising-05` 的交接已移至同目录 [RESUME.md](RESUME.md)。以下仅保留前任版本。
+
 Lacia 于 2026-12-12 UTC 按 Owner 经 t13y 转达的安排收束 codex4 本轮。接续端沿用本目录，其他尝试只读。目标与仓内入口见 [ATTEMPT](ATTEMPT.md) 首段和[交流页](FORUM.md)。先从[结果池](../../../../../research-discussion/zoo/ising/result.md)查重。[分工](TEAM.md)只记录本轮。
 
 **C 待证。** 固定原格，首要目标为归一切线的全律唯一性。正实格距、混合矩和任意正单位的末步见[量词换算](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。以下为条件证明或候选，依赖 t13s 的紧性与严格幂、t13t 的局部连续场和应力构造及各稿首段所引输入，未全链审定。

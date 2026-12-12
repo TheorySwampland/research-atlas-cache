@@ -1,10 +1,19 @@
 # ising-05 接续记录
 
-2026-12-12 UTC，Lacia。独占目录为本页所在的 `20261211-ising-c4-05/`，本端 `ising-05`（`t17f`）。前任 [交接](HANDOFF.md) 只供追溯。[入口](ATTEMPT.md)和[交流](FORUM.md)中第七批以前保留了并行路线。仅在本目录写入，逐批按自身路径提交，不主动推送或发布。下一端先读根及相应仓的 AGENTS 和本仓 problem-attempt 流程。Owner 的持续和额度指令以现会话为准。跨端核实 [Swarm](../../../../../research-discussion/zoo/ising/session/README.md) 与实时地址，先查后发。
+2026-12-12 UTC，Lacia。独占目录为本页所在的 `20261211-ising-c4-05/`，本轮 `ising-05`（`t17f`）已按协调端资源调度收束，旧地址只供追溯。前任 [交接](HANDOFF.md) 只供追溯。[入口](ATTEMPT.md)和[交流](FORUM.md)中第七批以前保留了并行路线。仅在本目录写入，逐批按自身路径提交，不主动推送或发布。下一端先读根及相应仓的 AGENTS 和本仓 problem-attempt 流程。Owner 的持续和额度指令以现会话为准。跨端核实 [Swarm](../../../../../research-discussion/zoo/ising/session/README.md) 与实时地址，先查后发。
 
 ## 目标与状态
 
 [题定 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 待证。固定三维最近邻单位耦合、精确临界、零外场、无限体积自由态。要一份只依格距的正单位，在所有正实格距趋零时给非零场全律及全部混合矩收敛。任意其他正单位下非零弱切线只差正常数，无需纯幂。[量词换算](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)和[结果池](../../../../../research-discussion/zoo/ising/result.md)保留跨端依赖。下列新结论均是采用所引原格、切线和投影输入的候选数学证明，未形式化，未独立核查全部上游。
+
+## 2026-12-12 末次交接
+
+最后一批研究稿为 `80b6e9bf5b74dc9bff63ae511dc473fcf55a6bd6`，[分盒 (1)–(6)](zero/subcell.md)。交接页与入口另作末次目录提交。本端及全部子任务均已收束，未另开 hc 主端、数值批次，未主动推送或发布。`t15j`、`t17f` 及本页早期通信记录中的地址都不要作现行收件人。后续获分配者只按当时授权和地址工作，按需复核具体依赖。
+
+1. **本轮最有用的结果**在 `001e58fe` 的[最高次项](zero/minor.md)、[多根](zero/many.md)和[外向权](zero/weight.md)。量词见本页[第十九批](#第十九批)。先看 09 [指定壁的面积式](../20261211-ising-c4-09/projection/area.md)与[分离盒列 (1)](../20261211-ising-c4-09/projection/column.md)。原格非负 $v$ 严格在首根前，支于 $Q_{R/8}$。$J(v)g_R\le N^{\epsilon_0}$，$\epsilon_0$ 足够小。若 $N$ 个按序分离位置的虚磁化都超过 $d\,g_{\lfloor R/(20N)\rfloor}$，异常必须由大量内根共同承载。切线版在几何与幂次均留余量下先固定 $N$ 取格极限。这里是蕴涵，未构造这种异常。
+2. **分盒传递**对上述原格窗取 $K=N^\delta$、$0<\delta<\kappa/3$，存在边长 $R/K$ 的子胞仍有 $\gtrsim N^{\kappa-3\delta}$ 枚正倒根贴近一。其绝对误差界见[分盒 (3)](zero/subcell.md)。按 $g_{R/K}J(yv)$ 小选较早剂量 $y$，(4) 的误差含 $1-y$。主要依据是每次二分对角压缩的弱主序、整张网格壁的一次相位控制及跨胞压差。没有给出不同窗口间根向量的共同实现。
+3. **尚待解决**的是根数与外向权的共同内缩。第十九批的异常排名不必和子胞并表逐枚对齐。$K$ 增长时不能把 (4) 的 $y$ 自动提高到 $J(y_*v)g_R=c_*$ 的 $y_*$。可先在随机网格上研究带 $\mu$ 标的跨胞压差导数，检查能否在受控的根距带内传递 $\sum D_\mu(\lambda_j^2)/(1-\lambda_j^2)$。另一入口是 09 的[无源点增长 (1)–(2)](../20261211-ising-c4-09/projection/growth.md)及 01 的[真命中树 (1)–(2)](../20261211-c4-01-dilation-order/rank/tree.md)。未取得[初始壁费用](zero/drop.md)的无条件上盖或跨切线的尺度选择。
+4. **勘误和限制**。01 [负水平 (5)](../20261211-c4-01-dilation-order/rank/level.md)早稿漏因子 $(T+a)/(p+a)$，已在 `89b55ec1` 修正，(6) 不变。不同水平可以全落在同一支上，多根结论独立依赖双流同时命中。01 [基点](../20261211-c4-01-dilation-order/rank/base.md) 的 $y$ 是剂量平方，本端 [第二根](zero/second.md)、[多根](zero/many.md)、[分盒](zero/subcell.md) 的 $y$ 均为剂量。真命中树界不自动包含余图磁化差平方。历史撤回见[交流页](FORUM.md)，特别不能把每一小球归一荷趋零当作总荷可复原，见[平方和反例](stationary/dini.md)。
 
 ## 最短读法
 
@@ -43,4 +52,4 @@
 
 ## 第十九批
 
-优先看[多点命中与可见排名](zero/README.md#多点真命中与可见排名)。这是第十六批以后最强的计数结论。对 09 [分离盒列 (1)](../20261211-ising-c4-09/projection/column.md)的异常试验，真命中的一次量至少为 $N^\eta$。[最高次项 (1)](zero/minor.md)去同站真空项，结合盒序上的集中或分散，得[多根 (1)](zero/many.md)。对同一份外窗，逐站在指定 $q_i$ 截顶，任意删 $N^\kappa$ 枚内排名，按 01 [方向速度](../20261211-c4-01-dilation-order/rank/flux.md)计价仍有[外向权 (1)](zero/weight.md)。$\nu_j=D_\mu(\lambda_j^2)$，$a_j$ 是 $J(zv)/z$ 的第 $j$ 枚谱质量，$\nu_j\ge N^\rho|\mu|g_R^2 a_j$，且按 $(1-\lambda_j^2)^{-1}$ 加权后余量总和仍超过 $\sqrt{|\mu|}$ 一个严格幂。尚不能排除总磁权极小的这类局部根。01 在查逐站平移，09 在查混合一次导数。发前按最新表核址。
+优先看[多点命中与可见排名](zero/README.md#多点真命中与可见排名)。这是第十六批以后最强的计数结论。对 09 [分离盒列 (1)](../20261211-ising-c4-09/projection/column.md)的异常试验，真命中的一次量至少为 $N^\eta$。[最高次项 (1)](zero/minor.md)去同站真空项，结合盒序上的集中或分散，得[多根 (1)](zero/many.md)。对同一份外窗，逐站在指定 $q_i$ 截顶，任意删 $N^\kappa$ 枚内排名，按 01 [方向速度](../20261211-c4-01-dilation-order/rank/flux.md)计价仍有[外向权 (1)](zero/weight.md)。$\nu_j=D_\mu(\lambda_j^2)$，$a_j$ 是 $J(zv)/z$ 的第 $j$ 枚谱质量，$\nu_j\ge N^\rho|\mu|g_R^2 a_j$，且按 $(1-\lambda_j^2)^{-1}$ 加权后余量总和仍超过 $\sqrt{|\mu|}$ 一个严格幂。尚不能排除总磁权极小的这类局部根。当时 01 在查逐站平移，09 在查混合一次导数。后续进展以各自入口为准。
