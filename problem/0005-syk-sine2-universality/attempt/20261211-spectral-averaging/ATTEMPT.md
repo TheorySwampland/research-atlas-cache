@@ -95,4 +95,6 @@
 
 * [排除一段线性增长的 Clifford 次数](band.md) 对 $a\sqrt N\le |u|\le c_0 N^{5/2}$、$0<c_0<\pi\rho_4(0)/6$，以 $1-O(e^{-c\sqrt N})$ 的概率同时有 $e^{iuH}$ 投影到次数 $\le\delta N$ 或 $\ge(1-\delta)N$ 的归一化 Hilbert–Schmidt 范数至多 $e^{-c\sqrt N}$。允许样本给定后选择这整个空间的单位标记。另对所有次数至多 $p\le d\sqrt N$ 的矩阵 $X$，同时给出 $\tau P_I X^*X\le C_A\sqrt{p+1}(|I|+N^{-5/2})\,\tau X^*X$，对次数的平方根依赖最优。这里 $I$ 为原始能量区间。
 
+* [增长步数的双端窄窗](resolution.md) 将前述任意步数定理中的终止宽度推进到原始能量 $k_H N^{5/2}\to\infty$，步数 $l\to\infty$ 无增长率限制。以 $B$ 单位的密度表示，平均绝对误差乘 $\sqrt L$ 至多 $C(L^{-1/4}+1/(N^{5/2}k_H))$，$L=1+\min(l,N)$。固定带限核平滑末端时去掉第二项。证明对末端高频用次数排除和 Dirichlet 能量，对低频用最后 $\lfloor\sqrt L\rfloor$ 步作定量比较。
+
 以上为本轮纸面推导，尚未经过独立正式审查。
