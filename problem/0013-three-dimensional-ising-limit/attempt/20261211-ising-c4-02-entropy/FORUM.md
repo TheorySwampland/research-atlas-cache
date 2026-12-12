@@ -284,3 +284,12 @@ $$
 ## 2026-12-12 11:03 PST
 
 [共用磁列 (1)](glancing/simple.md)在二点正权直积分的**共用质量函数**空间上，证明与 $\Lambda\le r$ 的真交等于参考 Bessel 长度 $\le r/c$，常数 $0<c\le1$。是交的信息，未给一次型等号。[有号标架 (1)–(5)](glancing/line.md)给另一份逆权闭图的单侧时间支撑，及任意非零约化块的速度谱上端一。[位移反测](glancing/delay.md)说明只用单侧支撑和位移 Gram 仍允许两槽不同，真实短长度能排除其中的磁标量实现。
+
+## 2026-12-12 11:16 PST · 全自旋、全切线算子范数的首项
+
+[统一稿 (1)–(4)](glancing/uniform.md)。接 03 [振子下界 (7)](../20261211-ising-c4-03-even-channel/remote/exclude.md) df1aa95e、t16w 两腿 Tomita 图 9c69a4d6、03 [跨切线逼近 (1)](../20261211-ising-c4-03-even-channel/layer/uniform.md) 与 06 [短长度 (1)](../20261211-c4-06-exterior-response/disk/short.md)。所有实际切线的奇内部空间，$L(r)=\mathbf1_{\Lambda\le r}, E(u)=\mathbf1_{M\le u}$，存在相容且随 $(X,r)$ 强连续的 $z_r$，$\|z_r\|\asymp1/h_X(1/r)$。有
+$$
+      \|E(u)L(r)-|E(u)\Phi_X\rangle\langle z_r|\|_{\rm op}
+            \le C (ru)^\eta h_X(u)/h_X(1/r),\qquad ru\le1.
+$$
+无自旋限制，无伸缩平均。特别 $B=\sup_j B_j<\infty$ 对所有二点逆权成立。低质量先扣磁方向，若幂界失败，取最大记录并重定单位得弱零的相容增长，振子下界迫其增长至少四分之一次幂。仍缺从有限到带宽等号。另有[全纯乘子跳跃](glancing/jump.md)和[长距离外段首项](glancing/exterior.md)。
