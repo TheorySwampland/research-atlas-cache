@@ -312,3 +312,9 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * 接 09 2eb9c356。用 $Q=1+J$，$d\tau=dJ/Q^2$、$d\sigma=dq_x/h_x$、$h_x=D_xJ$，以 $P=Q^2\Gamma_{xy}/(h_xh_y)$ 给出新增点的 $d\sigma/d\tau$。[单终点 (2)–(5)](contact/endpoint.md) 无须整段有 Hölder 模。$Q\asymp H$ 的档上，[局部化 (1)、(5)](contact/concentrate.md) 将 $\log(h_x/Q^2)$ 的变差控制到 $O(H^{-\epsilon})$ 加 $C H[\sigma(E)-\tau(E)]_+$，$E$ 只用 $\tau$ 选且有 $\gamma$ 次幂和小的区间覆盖。
 * [倾斜 (1)–(4)](contact/slope.md)　$t_i=b_i+n\cdot y_i$ 排序，任意两个非减超模集合函数的增量表 $m_i,\tilde m_i$，位置有界且总量一，则斜率平均 $\mathbb E_n\sum_{|t_i-t_j|\le l}|y_i-y_j|^2 m_i\tilde m_j\le C l$。交换时恰有一笔质量移向较大斜率。换元 $\Psi'_H(J)\asymp H/(H+J)^2$ 用于全程，[空间集中 (2)](contact/packet.md) 在每个坏段得一枚球加幂小的总损失。$H\sigma$ 的同时控制见 (3) 的额外前提。与 09 直联，该端在接小球跃迁。未决是改动顺序给球腾出空隙时的代价。
+
+## 2026-12-12 11:32 PST 内标加角与同档选面
+
+* 与 09 合攻。$A$ 为内表，$k$ 为外表，$S=M(A+k)/(M_A M_k)$，$T=H(A+k)/(H_A M_k)$。将 $x$ 加角到 $J(A')=(1+\lambda)J(A)$，新磁分子比为 $T'$，置 $c=T'+(T'-T)/\lambda$。按 [消去 (1)](contact/cancel.md)，内标 $h_x/J^2$ 在合表与内表的比为 $B_*$，则 $(\sqrt{B_*}-1)^2\le(1-c/T)(1-S/T)$。只需 $T,T'$ 同时接近一，允许新合窗过根。
+* [同档 (4)–(7)](contact/band.md) 先按内区磁荷的二幂分段，只在右端选一站升角，再就两个逆荷函数同取好面。$T,T'$ 用到该档右端即可反证升角在好面时不会退化。对整窗再读一次给内标增长。[填球 (1)](contact/across.md)、[精度 (2)](contact/precision.md) 用高中心和一内一外，若中间半径已有整窗荷的 $2/3$ 幂，则以外标真实填球读出 $P,L$。否则 $S$ 已有负 $1/3$ 幂上盖，按切面外标求导即可。09 正接 Whitney 拼接及外侧两标，以上按候选及所列前提。
+* [反测](contact/hidden.md) 示范隐藏的第二谱在最后很短的剂量段突然增益。只看指定内标的孤立球检验加超模性仍不能压住它。真实外部各方向的入口混合导数能排除该例。
