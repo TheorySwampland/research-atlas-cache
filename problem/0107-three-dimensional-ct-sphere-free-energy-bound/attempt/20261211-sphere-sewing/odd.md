@@ -253,3 +253,53 @@ F_s-F_{\rm SR}<
 $$
 
 这仍需要控制额外奇谱的位置，(J) 是一个有定量余量的充分条件。它与只假设偶标量维数上界没有逻辑等价关系。
+
+## 体内等时条件与一阶角动量
+
+若有反射正的径向展开，体内另满足普通高斯分布方程，则 (B) 也可由欧氏式获得。具体设 $G_{f,g}(t)=\langle A|\mathrm T\bar\Phi[f](t)\bar\Phi[g](0)|A\rangle$，$G_{Lf,f}$ 在零附近局部可积，且
+
+$$
+-G_{f,f}''+G_{Lf,f}=\delta(t)\|f\|_w^2/(S\kappa).
+$$
+
+$G_{f,f}$ 是偶函数，方程给出 $G_{f,f}'(0+)=-\|f\|_w^2/(2S\kappa)$。在径向谱中把有限个负频项分离，对正频部分以单调收敛取右导即得 (B)。
+
+[角动量消去式](angular.md) 所需 $j=1$ 的双通道留数同样能用延拓获得。对一个 $S^{-1}\int Y_j^2=1$ 的实球谐投影，例如 $Y_1=\sqrt3 n_1$，旋转不变性使之与 $L_1$ 投影的权重相同。算子、最低 Dirichlet 模与系数替换为
+
+$$
+\begin{aligned}
+L^{(j)}&=L+j(j+1)\sec^2\theta, &
+f_{D,j}&=\sin^s\theta\cos^j\theta,\\
+I_{D,j}&=\tfrac12\mathrm B(1+s/2,j+3/2),&
+\frac{g_j^2}{2(y+j)}&=-S^2K_0\frac{(y)_j}{(3/2)_j},
+\qquad g_j=s\sqrt{\kappa S/I_{D,j}}.
+\end{aligned}
+$$
+
+直接代入有 $L^{(j)} f_{D,j}=(y+j)^2 f_{D,j}$。上端正则解为
+
+$$
+\cos^j\theta\,
+{}_2F_1\left(\frac{x+j-\omega}{2},\frac{x+j+\omega}{2}; j+\frac32;\cos^2\theta\right).
+$$
+
+在边界换序的证明中，将大频率参数 $\lambda^2$ 改为 $\omega^2-x^2-j(j+1)\sec^2\theta$。对固定的内部截断及其左侧，大频时该量正且与 $\omega^2$ 一致可比。$M'$ 多出 $-(\lambda^2)'|F'|^2/\lambda^4\ge0$，其余估计不变。共振时通量仍为 $g_j q/S$，由 (G)、(H) 的归一便得到 [angular.md](angular.md) 式 (1)。以上要求相应球谐的体内方程、对易与正则性。
+
+## 临界端点的另一种写法
+
+若 $x\downarrow\delta$ 时仅一个标量能量 $E_*(x)\to3^+$，删去该项的 $H_{\rm reg}(y)$ 趋于 $H_\delta<0$ 且 $H'_{\rm reg}(y)$ 有界，由 $H_\phi(y)=0$ 得
+
+$$
+p_*=-H_{\rm reg}(y)\frac{(E_*-3)(E_*+s)}{2E_*+s-3},
+\qquad
+H'_\phi(y)=H'_{\rm reg}(y)-H_{\rm reg}(y)\frac{2y}{(E_*-3)(E_*+s)} .
+$$
+
+无混合标量共振时 $bR/(E_*-3)\to-\pi^2/(96H_\delta)$。若同时满足 [angular.md](angular.md) 式 (11) 的假设，则
+
+$$
+\frac{\gamma}{E_*-3}\longrightarrow
+-\frac{\delta(3-\delta)}{80\pi^2 C_T H_\delta}.
+$$
+
+这些关系只是端点的一致性检验，不能替代分支的全程估计。
