@@ -15,9 +15,9 @@
 
 ## 续研位置
 
-截至 12 月 12 日 02:00 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)。另有[同半径的替代判据](shell/ground/README.md#同半径的替代判据)，一次虚位移幅度步骤见[低光向动量与长度定标 (5)](shell/ground/anchor.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。八个并行单元都已收尾，保留各自的状态说明。后续的高调制角锥、逐环紧性及有限半径截断见[最新讨论](FORUM.md)。
+截至 12 月 12 日 02:08 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)。另有[同半径的替代判据](shell/ground/README.md#同半径的替代判据)，一次虚位移幅度步骤见[低光向动量与长度定标 (5)](shell/ground/anchor.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。八个并行单元都已收尾，保留各自的状态说明。后续的高调制角锥、逐环紧性及有限半径截断见[最新讨论](FORUM.md)。
 
-与 07、t16w 的新接口见[退棱 (2)–(5)](shell/ground/drift.md)及[固定输出模差 (1) 到定宽带 (2)](shell/ground/output.md)。取楔棱的一个光向坐标为距离 $T$，快度按 $1/T$ 放大观测后，模差趋于单光向严格降频核。整体消真空使直线平方和中仍可退棱。由 07 [倾棱稿 (2)](../20261211-ising-c4-07-radial-comparison/pole/edge.md)的磁词到有界元需另证，定宽带以外仍须补齐变宽区。此处尚未得到 C。
+与 07、t16w 的新接口见[退棱 (2)–(5)](shell/ground/drift.md)及[固定输出模差 (1) 到定宽带 (2)](shell/ground/output.md)。取楔棱的一个光向坐标为距离 $T$，快度按 $1/T$ 放大观测后，模差趋于单光向严格降频核。整体消真空使直线平方和中仍可退棱。07 [倾棱稿 (2)、(9)](../20261211-ising-c4-07-radial-comparison/pole/edge.md)和 t16w [有界传递 (1)](../20261211-conformal-locality/light/scan.md)给上述有界前提的候选证明。变宽区正由 11 [接合 (1)–(6)](../20261212-ising-11-scale-rigidity/glue.md)处理。取定宽、变宽和外区的联合投影可用[删区夹角 (1)](shell/ground/join.md)。还须衔接横向高通、四分之一圈及中心有界区内的窄缝。此处尚未得到 C。
 
 新补的[同侧长横带 (1)](shell/ground/strip.md)与[两侧逐积 (1)–(3)](shell/ground/cross.md)容许极大的横向距离。轴旁[直线估计 (2)–(6)](shell/ground/line.md)只须局域逼近误差幂大于一，适用于总和消去真空的算子。下一步是从点型模差的负图估计取得固定涂抹波的缝内重抽消失，或另攻首态等号。具体限制见[本轮收束](FORUM.md)。
 

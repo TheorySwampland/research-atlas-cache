@@ -1,6 +1,6 @@
 # 固定输出的模差传到整条定宽带
 
-与 07 及 t16w 讨论后的桥接。采用 07 [锥外探测 (1)–(10)](../../../20261211-ising-c4-07-radial-comparison/pole/scan.md)、[单侧能量带 (2)](../../../20261211-ising-c4-07-radial-comparison/massless/local.md)、t16w [直线 (1)–(5)](../../../20261211-conformal-locality/light/grid.md)、[逐尺度相消 (2)–(4)](line.md)及其候选前提。这页用一个**有界算子前提**。07 [穿过源窗的倾棱 (2)](../../../20261211-ising-c4-07-radial-comparison/pole/edge.md)给磁词，单有任意有限阶的多项式结论仍须作有界传递。
+与 07 及 t16w 讨论后的桥接。采用 07 [锥外探测 (1)–(10)](../../../20261211-ising-c4-07-radial-comparison/pole/scan.md)、[单侧能量带 (2)](../../../20261211-ising-c4-07-radial-comparison/massless/local.md)、t16w [直线 (1)–(5)](../../../20261211-conformal-locality/light/grid.md)、[逐尺度相消 (2)–(4)](line.md)及其候选前提。这页用一个**有界算子前提**。07 [穿过源窗的倾棱 (2)](../../../20261211-ising-c4-07-radial-comparison/pole/edge.md)给磁词，单有任意有限阶的多项式结论仍须作有界传递。后续 07 同页 (9) 及 t16w [有界传递 (1)–(3)](../../../20261211-conformal-locality/light/scan.md)已给所需候选论证，适用于各稿注明的纪录列及共同有界的强星提升。
 
 ## 所需的测试
 
