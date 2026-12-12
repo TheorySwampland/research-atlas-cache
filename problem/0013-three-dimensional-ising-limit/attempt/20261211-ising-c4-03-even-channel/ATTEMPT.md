@@ -12,6 +12,7 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [单向远楔 (1)–(4)](remote/half.md)、[弯曲 (1)–(3)](remote/bend.md)、[宏观作用 (1)–(4)](remote/image.md)、[同一真空 (1)–(3)](remote/same.md)、[张量计数 (1)–(3)](remote/many.md) | 两楔支撑 $\mathcal T$。$A=0$ 时整楔只沿 $v$ 远移即真空范数趋近，另有 $D=0$ 时同时覆盖全部远横环的一段二次纵宽。对任意族互隔尺度 $(u,v/R^2,y/R)$，$\mathcal E=\ker A\cap\ker D$ 上两侧给同一张量真空，$A+D/2$ 在其生成部分至少是非真空因子数之半 | 未得生成空间的完备或 $\mathcal E$ 等于微观物理真空空间。候选 |
 | [完整标签 (1)–(3)](cone/full.md)、[固定纵频 (1)–(3)](cone/unit.md) | 将 `e82ae898` 推至整个 $\mathfrak B'$，先以 $e_L=\mathbf1_{A\le L}$ 压缩，再按 $a_0$ 限带。交换子代数在固定 $b=1$ 上有统一的正规表示。$\mathfrak B$ 中有强星连续收缩 $W_t$，满足 $W_t f(b)=f(e^t b)W_t$ | 未得局域网上的几何推进或固定菱形制备 |
 | [逆测试 (1)–(9)](cone/matrix.md)、[正规乘积 (1)–(2)](cone/spatial.md) | 只用慢纵窗近正性、平移协变及局域总量，适用于非交换标签。正 $b$ 两楔支撑上，$p\mathfrak Bp$ 表局域网的正 $b$ 角代数，$\mathcal C=(p\mathfrak Bp\vee W^*(a))'$。$f(b)X$ 延拓为 $L^\infty(db)\bar\otimes\mathcal C$ 的正规表示 | 保留真实法向平移。未给全局真空中心支撑等号 |
 | [共同倾角 (1)–(2)](cone/tilt.md)、[平方根比较](cone/square.md)、[纵动量密度 (1)–(10)](cone/density.md)、[内部平方根窗 (1)–(4)](cone/root.md) | $b^0=b>0$ 时对任意共同标签直和的纵动量谱有总变差平移连续模。相邻尺度在同一倾斜真面上作 Fourier，误差按平方根鞅求和。对 $P_{\rm int}$ 上逃向高 $J=MS$ 的波，$r(J)=\operatorname{sgn}(J)\sqrt{|J|}$ 的谱按任意固定正宽度磨光后，对伸缩有总变差连续模 | 只读内部角速率的边际，不把真实与局域质量混同。候选 |
