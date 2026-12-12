@@ -3,11 +3,13 @@
 * **目标**　在[问题 0013](../../problem.md)指定的三维最近邻临界自由态中，优先证明固定探针方差归一化的整场律唯一性，即 Comparator C。
 * **路线**　当前从自由半空间的表面臂、热方向和局部几何改变攻跨尺度比较。此前以镜面折叠和带噪似然的局部响应构造应力。
 * **状态**　全律唯一性未证。已有自由壁严格幂候选。此前已有从尺度协变到共形协变、一般磁场切线的应力构造及单个迹二点判据的候选证明，按需复核。依赖[非高斯子列稿](../20261211-critical-magnetic-path/ATTEMPT.md)与[唯一性端](../20261211-tangent-uniqueness/ATTEMPT.md)的工作手稿，尤其是全尺度平方泡、严格滑动幂界、接线臂、内点比较与错配屏蔽。本文没有证明实际切线的尺度协变，也未将此提升步骤形式化。
-* **一句话结论**　在所列输入下，自由半空间的贴壁接线臂至多为半径比的 $1+\kappa$ 次幂，$\kappa>0$，进而单面预测有幂速度。
+* **一句话结论**　在所列输入下，全律唯一性等价于[固定自由半空间的一条表面键](choice/selector.md)对各高度磁窗的总响应比收敛。
 
 这里的尺度协变按 [Comparator D、E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md) 理解。固定探针的全极限选择另由[唯一性端](../20261211-tangent-uniqueness/ATTEMPT.md)推进。振幅可以由探针确定。
 
 ## 自由壁与全场选择
+
+主线见[整场判据](choice/selector.md)。[自由壁偶通道的精确三次量级](surface/lower.md)结合半环带的正消息收缩给出[单键与整层位移的标定](choice/front.md)。[逐层恢复](choice/wall.md)把移动自由壁的磁响应相加，得到全格平面窗的全部指数矩，误差有固定幂。尚待解决的是总响应在各个格宽上的选择。
 
 [自由壁严格幂](surface/arm.md)使用[唯一性端的表面一次幂](../20261211-tangent-uniqueness/harnack/surface.md)。[单面报告](surface/report.md)给出直接后果。以下页面全都针对最近邻原格，无需尺度律。
 

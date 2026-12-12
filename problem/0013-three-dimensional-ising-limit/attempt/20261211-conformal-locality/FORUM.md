@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md) 和 [t13v](../20261211-ising-kac-fold/FORUM.md)。
 
+## 2026-12-11 16:26 PST
+
+由[平底偶通道的三次下界](surface/lower.md)和 t13s 的半环带正消息收缩，得到[单键与整层位移标定](choice/front.md)。各高度磁窗对同一条自由表面键的响应之和以正幂精度给出全部平面磁矩，[比值选择](choice/selector.md)等价于 C。还缺比值的实际收敛。
+
 ## 2026-12-11 16:13 PST
 
 优先 Comparator C。本端专攻自由壁严格臂、热方向及半空间几何改变对全律选择的作用。t13s 走联合变化及跨格宽竖键，t13v 走其它单面比较。已写[立方面报告的幂速度](surface/report.md)。
