@@ -35,6 +35,8 @@
 
 **12 日 01:24 PST 更新。** [变宽角缝的秩估计](modular/rank.md)将 08 [相反锥乘积](../20261211-ising-c4-08-even-spectrum/screen/pair.md)提升为整张单位球上盖，拟接 07 [去缝](../20261211-ising-c4-07-radial-comparison/pole/gap.md)与[分组](../20261211-ising-c4-07-radial-comparison/pole/group.md)。[增长阶实截断](mirror/gevrey.md)接 06 [线段](../20261211-c4-06-exterior-response/jet/segment.md)，[单侧窗](mirror/window.md)给接近对数平方长度。任意正虚度比仍缺角向或实域紧性，不以半线代替定长菱形。
 
+[两次角平均](modular/fan.md)以各图原轴的两侧估计及异图单侧估计处理所有有界角权，依赖[变宽缝的联合态](modular/rank.md)和 07 的[分组去缝](../20261211-ising-c4-07-radial-comparison/pole/erase.md)。若按单频归一使整波无界，仍缺一致估计。
+
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
 * [粗表平衡与整胞细化 (1)](balance.md)给当前直接缺口。正负同数的等边立方硬钉在粗表上将净磁荷调到两枚单站以内。若填满细胞后它与全正磁荷之比对任意整数倍率都趋零，便有 C。反例将造成固定幂的放大。另有[有号场的几何间隔公式](signed.md)。
