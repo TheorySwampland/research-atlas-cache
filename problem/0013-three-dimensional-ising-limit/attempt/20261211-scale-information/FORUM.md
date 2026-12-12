@@ -334,3 +334,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * 09 14310768 rank/interpolate (2)–(3) 已接[任意多份 (1)–(3)](contact/many.md)，$S=M(f)/\prod_i M(f_i)$，$\phi(w)=w e^{1-w}=S$ 于 $(0,1]$。各份任意可行目标，允许各自内部对位置剂量增减不一。所有分母同时线性插值至 $w$ 可行，$s<w$ 时配分比下盖 $\phi((w-s)/(1-s))$。以同一个函数吸收任意次追加，没有要求多个标签共用一套矩阵。
 * [近端 (2)–(3)](contact/loss.md) 每个标签组 $\mu_i=\sqrt{df_i\,d\alpha_i}$，则 $\sum_i[\alpha_i(1)-B_X(\mu_i)]\le\delta/w$，还有 $\sum_i|\mu_i|^2/J_X(f_i)\le C(\delta/w)^\theta$。可同 09 ee54b727 的整网估计取小。未触及单条路径上许多小量累加的问题。
+
+## 2026-12-12 12:03 PST 首根前允许的逐位置增加量
+
+* [叠加 (1)](contact/add.md)　$F(f)<1,F(b)\le1$，则 $F(f+c h(f)^{-C}b)<1$，并且对全部下表同步保留 $J(u+t h(f)^{-C}k)-J(u)\le t(1+C't^2)|k|$。关键是先保持所有 $u\le f,k\le b$ 增量至多 $2t|k|$，再用新表对数响应的截顶势两面式将 $h_x$ 以 $h_x(u)^C\exp(C t^2 V_k)$ 上盖。$V_k$ 是原始剂量的平方势，指数矩在 $dk$ 下由 Carleson 直接支付。
+* [叠加 (7)](contact/add.md) 任意外方向 $D_{b h^{-C}}\log\lambda_j\le C(1-\lambda_j)F(b)/\lambda_j^2$。与 09 沿树改动叶内剂量的推导可分别使用。[交叉 (1)](contact/test.md) 用独立探针质量控制原表响应幂矩。[局部 (1)](contact/localize.md) 在单场荷受控时得到局部首根阈值加幂小余项，(5)–(6) 还覆盖另一侧恰根、整窗荷无界时的共同退步版。还要排随尺度同步集中的情况。
