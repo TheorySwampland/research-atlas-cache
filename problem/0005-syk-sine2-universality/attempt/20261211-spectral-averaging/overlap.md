@@ -4,7 +4,7 @@ We sharpen the positive identity by keeping the actual quartic labels visible. T
 
 ## Result
 
-Use the positive sector of the [Atlas model](source.md). In the notation of [the first positive identity](positive-identity.md), $B=\sqrt N H_N$, $z=x+i\eta$, $G=(B-z)^{-1}$, $L=\Im G$, $l=\tau L$. Let $T$ be conjugation averaged over single Majoranas and $S_j$ the corresponding average over $j$ distinct sites. Put
+Work on the full Clifford representation of the [Atlas model](source.md) with normalized full trace $\tau$. The stated spectral consequences are for positive parity. In the notation of [the first positive identity](positive-identity.md), $B=\sqrt N H_N$, $z=x+i\eta$, $G=(B-z)^{-1}$, $L=\Im G$, $l=\tau L$. Let $T$ be conjugation averaged over single Majoranas and $S_j$ the corresponding average over $j$ distinct sites. Put
 
 $$
 U=\sqrt N\,l,\quad W=\sqrt N\,\tau(T^2L)^2,\quad
@@ -47,7 +47,7 @@ $$
 c_{p,h}=\frac{2N}{M}\binom ph\binom{N-p}{4-h}.
 $$
 
-When $|B'|=|C|$, exchange $B'$ and $C$ in the average of the conjugate trace. Subtracting it leaves $\tau (G^C)^* L^A G^{B'}$. Conjugate by the monomial on $A$ to obtain $K_{|A|}$, because $A\cup C$ and $A\cup B'$ are quartets. When $|A|=|C|$, exchange $A$ and $C$ instead. Cyclicity gives $\tau (G^C)^* G^A L^{B'}$, which similarly yields $K_{|B'|}$. This proves
+When $|B'|=|C|$, exchange $B'$ and $C$ in the average of the conjugate trace. Subtracting it leaves $\tau (G^C)^* L^A G^{B'}$. Conjugate by the monomial on $A$ to obtain $K_{|A|}$, because $A\cup C$ and $A\cup B'$ are quartets. When $|A|=|C|$, exchange $A$ and $C$ instead. Cyclicity gives $\tau (G^C)^* G^A L^{B'}$, which yields $K_{|B'|}$ after conjugation by the monomial on $B'$. In the latter case the conjugated factors initially occur in reversed order. All three matrices are symmetric under transpose in the common real Majorana basis, so transposing the product and cyclically permuting the trace gives the stated order. This proves
 
 $$
 \begin{aligned}
