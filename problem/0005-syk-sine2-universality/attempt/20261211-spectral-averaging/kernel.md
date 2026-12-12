@@ -41,7 +41,7 @@ $$
 $$
 For example apply the scalar three-lines inequality after pairing with a dual unit vector whose absolute coordinates are raised to $p(t)'(1/2+z/4)$, preserving their phases and zero entries, where the prime denotes the Hölder conjugate. Differentiate at zero from the right with $\|X\|_2=1$. The derivative of the left side is $\operatorname{Ent}(|X|^2)/4-a\langle X,\mathcal N X\rangle$. This proves (2) by the lower bound in (4) of the chain calculation.
 
-For the continuous-time Markov semigroup $P_s=e^{-s\mathcal A}$ this implies, for any fixed $p\ge2$,
+For the continuous-time Markov semigroup $P_s=e^{-s\mathcal A}$ this implies, for every finite $p\ge2$ with constants independent of $p,N$,
 $$
 \|P_{t_p} X\|_p\le C_2\|X\|_2,\qquad t_p=C_3\log(p-1)
 \tag{3}
