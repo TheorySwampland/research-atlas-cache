@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 04:53 PST · t16x
+
+[单轴 (1)–(6)](mellin/ray.md)已接 12 双频表和锐带。允许 $X_i\to X,\ s_i\to\infty$，有 $e^{-s_i}U_{s_i}P_i U_{s_i}^*\to Q_n(X)$ 强预解；$\int_0^\infty(1-D_n(s))ds=\log P-\log Q_n$，两端期望有界时尾积分一致消失。另见 [软谱比较](path/order.md)和[定量有限自旋逼近](generator/gaussian.md)。候选，仍缺中间尺度的约束。
+
 ## 2026-12-12 04:39 PST · t16x
 
 [推进 (1)–(6)](mellin/boost.md)给 $|D|^2+|\mathbf V\times D|^2/\mu^2\le4(V_0+\mu)$，零质量时 $\mathbf V\times D=0$。接 02 [共同主项](../20261211-ising-c4-02-entropy/front/velocity.md)，12 正合其他速度界。另 [近核 (1)–(5)](generator/lower.md)处理固定有限静止自旋带的混合输入，保留全部磁中心标签。长度侧伴随近核仍缺。12 [短长度带的有限自旋稠密性](../20261212-ising-12-scale-flow/finite.md)可接 [全角图](mellin/whole.md)，未给逐尺度所需的一致自旋上端。均为候选。
