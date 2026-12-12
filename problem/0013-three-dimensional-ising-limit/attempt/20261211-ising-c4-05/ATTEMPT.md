@@ -118,3 +118,5 @@
 * [相邻磁面](regression/README.md#相邻磁面)给真实面增量及给定面协方差的高斯波动子列。尚缺各归一系数的尺度唯一性。[空间变速热浴](boost/speed.md)给定位置速率后接光向剖面。
 * [未平均光向响应](sector/README.md)只在局域表示中看到真空，能量仍可能弥散。[同楔局域化](boost/notch.md)另给带模权的窄角响应估计。真面标记角频率的[单一预解窗](energy/resolvent.md)下界足以选出整律，尚缺该下界。
 * [跨端讨论与边界](FORUM.md#2026-12-12-0813-utc-讨论收束)列出这轮接受与放弃的判断。新入口含[真面小片](evolution/spot.md)、[单轴角平均](sector/angular.md)、[两次极限与压力](energy/phase.md)、[应力片反测](difference/stress.md)及[单格键判据](stationary/bond.md)。
+* [正钉覆盖](zero/cover.md)、[复鞅差](zero/martingale.md)、[清环相位 (1)–(2)](zero/barrier.md)按真实磁荷控制清洁环中任意站集全正相位。允许逼近首根。另有[背景压壁方向式 (1)](zero/direction.md)，需要辅助壁相位小。
+* [真迹单高度检验](difference/README.md#真迹)用三点一次、三次、五次配对辨认双层法向流，恢复单层零动量迹。例外高度至多离散，未有一般符号。另有[等厚票带 (1)](stationary/ballot.md)的原格严格次序判据。
