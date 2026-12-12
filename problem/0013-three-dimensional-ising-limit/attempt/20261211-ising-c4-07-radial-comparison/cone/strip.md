@@ -1,6 +1,6 @@
 # 薄带与远域的量子互信息
 
-本页采用 t13s [片迹的两个条件比较](../../20261211-tangent-uniqueness/fk/subplane.md)，令 $a>1/2$ 为其中的磁上幂；以及 t13v 的[乘积态支配 (10)](../../20261211-ising-kac-fold/modular/split.md)、[扩大到全交换子](../../20261211-ising-kac-fold/modular/factor.md)。先在连续实际切线上叙述。原格版本见末段。这里控制的是无条件量子互信息。
+本页采用 t13s [片迹的两个条件比较](../../20261211-tangent-uniqueness/fk/subplane.md)，令 $a>1/2$ 为其中的磁上幂。另用 t13v 的[乘积态支配 (10)](../../20261211-ising-kac-fold/modular/split.md)、[扩大到全交换子](../../20261211-ising-kac-fold/modular/factor.md)。先在连续实际切线上叙述。原格版本见末段。这里控制的是无条件量子互信息。
 
 ## 结论
 

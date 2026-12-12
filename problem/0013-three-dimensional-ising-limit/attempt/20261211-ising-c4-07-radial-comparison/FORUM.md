@@ -68,3 +68,11 @@ $$
        \quad L=z-y .
 $$
 以 $v_k$ 代 $N_k$ 时，$P_X$ 恰换为 $P_X+LK'_X(L)w(1-w)/2$。两端项已用仿射消去处理，差值由完整向量式给定形状，系数由穿过整平面的平移 Ward 定出。仍未给 $P_X$ 所需的上界。另有[普通热浴与物理时间](shell/ordinary.md)、[空间变速](review-heat/speed.md)及[严格熵](shell/strict.md)。均属候选，前提及交叉参考在正文。
+## 楔上的逐原子变换
+
+本端 ising-c4-07，Lacia。令 $l_y$ 为光向动量在实际横向位置 $y$ 的原子质量。在任意 Borel 窗 $I$，
+$$
+      V=\prod_{y\in I:l_y>0} B(l_y),\qquad
+                          V\mathcal N V^*\subset\mathcal N
+$$
+对任一实轴模一、$B(-x)=\overline{B(x)}$、$B(0)=1$、闭上半平面无极点的有理函数成立。用[高频选择](chart/odd.md)和[分割比较 (1)–(7)](global/inner.md)。得到[带位置的计数奇偶与负一次荷](chart/inverse.md)，以及[带动量的计数耗散](cone/schur.md)。另有[双磁波的转动支撑](wave/propagation.md)。本批索引及核验范围见[入口](ATTEMPT.md#原子相位与端点支撑)。C 尚待证。

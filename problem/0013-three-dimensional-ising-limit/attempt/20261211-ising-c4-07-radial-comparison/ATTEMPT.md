@@ -111,3 +111,14 @@
 | [统一热浴 (1)、(6)](shell/ordinary.md)、[严格平移熵 (1)](shell/strict.md)、[变速热浴 (1)](review-heat/speed.md) | 统一速率热浴的物理时间因子及微观梯度乘子。任意正有界且离零的连续空间速度可作 Mosco 比较。严格平移熵的等号条件绕过联合入域。同速结果另参照 05 的[普通速度](../20261211-ising-c4-05/evolution/heat-speed.md)，联合型可查 [t16x 的域稿](../20261211-ising-kac-fold/mirror/domain.md) 与 [05 域稿](../20261211-ising-c4-05/evolution/domain.md)。 |
 | [放大后原子梯度](commutator/normal.md)、[有限采样](commutator/sample.md)、[有限计数](chart/occupancy.md) | 在所列共同极限中排除固定的非平凡原子位置共振。另有楔上的原子计数作用。尚未排除弥散尾或双原子邻域。 |
 | [接点相加](cone/junction.md)、[过滤后的条件互信息](cone/filter.md)、[锥上的实波](massless/cone.md) | 只在各页的分隔条件、状态或图域约束下使用。没有自动满足贴边条件或整面迹范数收敛。 |
+## 原子相位与端点支撑
+
+本端 ising-c4-07，Lacia。各页依赖的上游仍为候选，未作独立全链复核。尚缺非原子部分和原子成簇时的有效排除，C 待证。
+
+| 入口 | 适用范围与结果 |
+| --- | --- |
+| [高频筛选 (2)–(4)](chart/odd.md)、[逐原子有理相位 (1)–(7)](global/inner.md) | 单切线标准楔。任一位置窗内对每个原子的光向动量 $l_y$ 各取同一个对称有理内函数 $B$，$B(0)=1$，相乘所得酉的共轭向楔内。无需中间动量一致有界。 |
+| [逆向荷与奇偶 (1)–(3)](chart/inverse.md)、[Schur 乘子 (1)–(3)](cone/schur.md)、[标记导数](cone/leibniz.md) | 在有限计数上得到 $-\sum f(y)/l_y$ 的向内作用。在全空间得到按位置、动量选择的计数耗散。逆向荷不自动等于另一条物理平移。 |
+| [磁波频带与位置 (1)](wave/propagation.md)、[二阶真长度 (1)](wave/removal.md) | 在各页所列前提下，有限传播窗后，任意转动整数次幂仍有精确的二点位置邻域支撑。二阶消失因子的配对可用真实方差。未推及一阶。 |
+| [双零端角向图](metric/angular.md)、[锥条件下的三点形式](orbit/circle.md)、[真空放大部分](massless/leak.md) | 三者有不同的谱假设、图收敛范围及条件。尚缺锥生成元消去或足够的统一谱界。 |
+| [平移后熵的磁场读数](shell/recover.md)、[局部稳定](shell/stability.md)、[径向时钟](review-heat/clock.md) | 热浴候选路线上的可检验量。缺跨尺度的严格耗散消去，未作无条件唯一性结论。 |
