@@ -166,7 +166,7 @@ $$
 $$
 在 $a<1/4$ 时[全纯路线式 (4)](same-rank.md)的幂更好，两者可择优。
 
-[双向秩比较](two-way-rank.md)中两种输出态都满足 $\langle\mathsf b\rangle\le CNr$，$N=n+r$。在 Gibbs 变分式中代入 (11)，用 $\langle\sqrt{\mathsf b}\rangle\le\sqrt{\langle\mathsf b\rangle}$，并计入原来的 $C(N^{3/2}r+Nr^2)$ 能量误差，得到
+[双向秩比较](two-way-rank.md)中两种输出态都满足 $\langle\mathsf b\rangle\le CNr$，$N=n+r$。在 Gibbs 变分式中代入 (11)，用 $\langle\sqrt{\mathsf b}\rangle\le\sqrt{\langle\mathsf b\rangle}$，并计入原来的 $C Nr$ 能量误差，得到
 $$
 \boxed{\qquad
 \sup_{\beta\in I}|p_N-p_n|\ \le\ C N^{-1/4}\sqrt r\log(eN)
@@ -176,6 +176,6 @@ $$
 $$
 只需在 $r\le\sqrt N$ 验证代入式，较大 $r$ 直接用热压绝对界。特别是 $r=o(\sqrt N/\log^2 N)$ 时两者之差趋零。
 
-同样令 $\zeta=N^{-1/4}\sqrt r\log(eN)$。在 $\zeta$ 小于一固定阈值时，[双向谱比较式 (10)](two-way-rank.md)可把密度缓冲换为 $C\zeta$，对数计数代价仍为 $C N^{3/2}$。具体地，先定输出窗口再定 $K$，使 (10) 的偏移被 $\Phi$ 覆盖。窗口内 $\sqrt b\,L\le c_*n^{3/4}$，故 $bL\le C n^{3/2}$，环境计数与物理计数的因子仍为 $e^{C N^{3/2}}$。输出软约束能量的超额至多 $C N^2\zeta$，在相应投影上质量至少 $c\zeta$。删去侧的有限振子维数对数 $O(Nr\log(eN))$ 仍为 $O(N^{3/2})$，其余步骤相同。
+同样令 $\zeta=N^{-1/4}\sqrt r\log(eN)$。在 $\zeta$ 小于一固定阈值时，[双向谱比较式 (10)](two-way-rank.md)可把密度缓冲换为 $C\zeta$，对数计数代价还可取 $C N^{3/2}/\log(eN)$。具体地，先定输出窗口再定 $K$，使 (10) 的偏移被 $\Phi$ 覆盖。窗口内 $\sqrt b\,L\le c_*n^{3/4}$，故 $bL\le C n^{3/2}/L$，环境计数与物理计数的因子至多 $e^{C N^{3/2}/\log(eN)}$。输出软约束能量的超额至多 $C N^2\zeta$，在相应投影上质量至少 $c\zeta$。删去侧的有限振子维数对数 $O(Nr\log(eN))$ 为 $O(N^{3/2}/\log(eN))$，因为 $r\le C\sqrt N/\log^2(eN)$。其余步骤相同。
 
 上述比较对象是完整物理压力、基态及带阈值缓冲的谱，均保留原质量能。能量密度的 Gibbs 均值只有在温度导数受控时才能由此比较。

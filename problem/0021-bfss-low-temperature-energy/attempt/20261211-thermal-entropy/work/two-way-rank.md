@@ -1,6 +1,6 @@
 # 真实物理谱与压力的双向秩比较
 
-设 $N=n+r$，$1\le r\le n$，固定 $m>0$ 和逆温紧区间 $I\Subset(0,\infty)$。$Z_j$ 是题卡在秩 $j$ 的原始配分函数。令 $p_j=j^{-2}\log Z_j$，$L=\log(eN)$。本节证明
+设 $N=n+r$，$n\ge2,\ 1\le r\le n$，固定 $m>0$ 和逆温紧区间 $I\Subset(0,\infty)$。$Z_j$ 是题卡在秩 $j$ 的原始配分函数。令 $p_j=j^{-2}\log Z_j$，$L=\log(eN)$。本节证明
 
 $$
 \boxed{\ \sup_{\beta\in I}|p_N-p_n|\le C_{m,I}\,(r^3/N)^{1/4}L^3 .\ }
@@ -45,24 +45,25 @@ S(\tau)\ge S(\rho_N)-C Nr,\qquad
 \tag{3}
 $$
 
-比较能量。动能因系数 $1/n$ 增大而至多增加 $C Nr$，质量项只减。首先控制漏掉的跨块路径。令 $D=\sum_i X_i^2\ge0,\ U=\operatorname{Tr}(QD)$。对固定 $X$，按 Haar 共轭平均，用 $(\sum_{a=1}^r d_a)^2\le r\sum_a d_a^2$ 和单位复球面二阶矩得
+比较能量。动能因系数 $1/n$ 增大而至多增加 $C Nr$，质量项只减。四次项可直接控制中间投影。因位置边缘共轭不变，可先固定 $X$，把 $P$ 当作 Haar 均匀的秩 $n$ 投影。令 $P_0=P-(n/N)I$。无迹空间的伴随不可约性和 $\operatorname{Tr}P_0^2=nr/N$ 给出
 $$
-\mathbb E_g(\operatorname{Tr}QgDg^*)^2\le
-r^2\frac{(\operatorname{Tr}D)^2+\operatorname{Tr}D^2}{N(N+1)}
-\le\frac{2r^2R^4}{N(N+1)} .
+\mathbb E(P_0 M P_0)=\frac{nr}{N(N^2-1)}(\operatorname{Tr}(M)I-M/N).
 $$
-球面矩由 $\mathbb E(vv^*)^{\otimes2}=(I+\mathrm{Swap})/[N(N+1)]$ 得到。位置边缘共轭不变，故 $\langle U^2\rangle\le C r^2$。而
+具体地，在无迹实正交基中各分量具有共同的方差 $nr/[N(N^2-1)]$ 且不相关，再用完备关系。置 $D=X_iP_0 X_j-X_jP_0X_i$，则
 $$
-[A_i,A_j]=P[X_i,X_j]P-PX_iQX_jP+PX_jQX_iP ,
+\begin{aligned}
+\mathbb E\|[A_i,A_j]\|_{\rm HS}^2
+&=\mathbb E\|P((n/N)[X_i,X_j]+D)P\|_{\rm HS}^2\\
+&\le (n/N)^2\|[X_i,X_j]\|_{\rm HS}^2+\mathbb E\|D\|_{\rm HS}^2,\\
+\mathbb E\|D\|_{\rm HS}^2&\le\frac{4r}{N^2-1}\operatorname{Tr}(X_i^2)\operatorname{Tr}(X_j^2).
+\end{aligned}
 $$
-末两项 HS 范数之和至多 $2U$。对九方向的成对数组用 $L^2$ 三角不等式并比较四次系数 $n\le N$，有
-$$
-\langle V_n(A)\rangle^{1/2}\le \langle V_N(X)\rangle^{1/2}+C\sqrt N\,r .
-$$
-Yukawa 项中，$F_N(B)$ 的范数均值至多 $CN^{3/2}\sqrt r$。$F_N(A)$ 的一粒子伴随算符分块保持 $\mathfrak{su}(n)$ 与 $B$，在前者恰为原 $F_n(A)$ 的系数，在后者的伴随作用 HS 范数平方为 $2r|A|^2$（从 $2N|A|^2$ 减去 $2n|A|^2$）。由[费米矩阵的迹范数估计](spectral-band.md)得剩余项范数至多 $C\sqrt{lr}|A|$，均值至多 $CNr$。综合得到
+先删掉最外两个投影，交叉项因 $\mathbb E P_0=0$ 精确消失。由 (2) 求和得到 $\langle V_n(A)\rangle\le\langle V_N(X)\rangle+C Nr$。
+
+Yukawa 项关于坐标的一次系数按伴随表示变换，故由物理态的共轭不变性，$\langle F_N(B)\rangle=l\langle F_N(X)\rangle/(N^2-1)$，绝对值至多 $C Nr$。$F_N(A)$ 的一粒子伴随算符分块保持 $\mathfrak{su}(n)$ 与 $B$，在前者恰为原 $F_n(A)$ 的系数，在后者的伴随作用 HS 范数平方为 $2r|A|^2$（从 $2N|A|^2$ 减去 $2n|A|^2$）。由[费米矩阵的迹范数估计](spectral-band.md)得剩余项范数至多 $C\sqrt{lr}|A|$，均值至多 $CNr$。综合得到
 $$
 \operatorname{Tr}\tau H_{n,m}^{\rm amb}\le\operatorname{Tr}\rho_N H_{N,m}
-+C (N^{3/2}r+Nr^2).
++C Nr.
 \tag{4}
 $$
 
@@ -99,7 +100,7 @@ $$
 两方向均对输出应用[同秩估计 (3)](same-rank.md)，对输入取 Gibbs 态。若 $1\le r\le N^{1/3}$，则
 $$
 |\log Z_N-\log Z_n|
-\le C\big(N^{3/2}r+Nr^2+ N L^3(Nr)^{3/4}\big)
+\le C\big(Nr+ N L^3(Nr)^{3/4}\big)
 \le C'N^{7/4}r^{3/4}L^3 .
 \tag{7}
 $$
