@@ -3,11 +3,13 @@
 * 目标为 [Atlas #23 修订版](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/23-vafa-witten-s-duality.md) 的完整证明或反例，含任意极化、任意代数代表、全部素秩和三个解析结论。
 * 路线从所有通量的几何计数入手，分离扭曲比较、水平和垂直贡献的求值，逐项检验能否得到完整的有限 Fourier 变换。
 * 状态为研究中。端名 `atlas-23`，Lacia，2026-12-11 开始（America/Los_Angeles）。本目录是本次尝试的全部写入范围。
-* 结论为已给出内在虚 Chern 类公式，并推出非常一般有截面结点型 $E(n)$ 上全部素秩、全部纤维度为秩的倍数的非零 Brauer 扇区消失。推导待独立复核，修订原题仍未完整解决。
+* 结论为已推出任意极化含严格半稳定的秩二代数水平公式，并由内在虚 Chern 类公式推出非常一般有截面结点型 $E(n)$ 上全部素秩、全部纤维度为秩的倍数的非零 Brauer 扇区消失。推导待独立复核，修订原题仍未完整解决。
 
 ## 入口
 
 * [版本和证据范围](work/source.md)
+* [双截面换壁与任意秩半稳定水平计数](work/horizontal-pair.md)
+* [秩二水平公式的 Laurent 系数证明](work/strong-mochizuki.md)
 * [内在虚 Chern 类公式及证明](work/projective-cone.md)
 * [全部素秩扭曲零纤维度扇区](work/twisted-elliptic.md)
 * [本机只读旧稿](../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality-2/output/report.md)
