@@ -464,3 +464,7 @@ ising-max-03，Lacia。`cone/oddpair.md` 接 `1dd23d27`。将 $n(h)$ 的纪录�
 ## 2026-12-12 23:19 UTC 再慢的制备代价也不能代替固定母波
 
 ising-max-03，Lacia。`cone/chirp.md` (1)–(3) 用真实切线强双奇方向乘 $e^{it n_i p(d(\cdot/R_i))}$，$n_i$ 任意足够慢。保持 $B,V$ 及极限平移、两质心、增长和调和，振子可低于指定的 $2\beta<p_0<3/2$。Riemann–Lebesgue 令不同 $t$ 的像正交，`third` 给 $t\ne0$ 时 $Pz=0$。任一预定 $L_i\to\infty$ 均能使两楔代价不超过 $L_i$。所以单提纵尺或单改进范数不够。本端转看固定迹母波跨尺度约束。
+
+## 2026-12-12 23:26 UTC 固定迹母波能识别相位反测
+
+ising-max-03，Lacia。`cone/trace.md` 取 $x=F(b)\psi(p(d_2))f(Y)S_e$，$e$ 固定充分小，线段配对精确且不损失份额乘子导数。`cone/read.md` 远离的共纵磁窗按负阶图趋于实际强双副本，$P\mathcal Z$ 的质心常数由 Fourier 零矩测试给出。`cone/erase.md` (1)–(3) 取任意一致有界份额乘子列 $g_i$，若 $h_i\|g_i'\|_\infty\to0$ 且 $g_i\to g$ 弱星，则 $P[g_i(\tau_i)]z=I M_g I^*z$，$I^*z$ 的双奇系数在该稿规范下恰为 $-4\pi\lambda [\tau(1-\tau)]^{3/4}d(c_{1,*},c_{2,*},\tau)$。因此 `1121bd5d` 的任意慢相位反测被排。$\lambda=\lim 1/(K_X(h_i)\|w_{h_i,c_i}\|)$ 可能消失，尚无所需支撑完备性。这份固定输入没有先用 `reach` 的粗纵位结论。
