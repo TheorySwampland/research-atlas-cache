@@ -25,6 +25,10 @@
 
 [大推进的二阶能量分布](mirror/boost.md)依赖[能带代价](mirror/weight.md)和 05 端的归一算子强极限。标记位置的奇差、真实磁端的接触项分别从[镜面索引](mirror/INDEX.md)、[路径索引](path/INDEX.md)进入。
 
+[光面两窗的仿射速度](mirror/tilt.md)允许各自独立的斜率和截距。反向零旋转的一般光滑窗直接用 t16w [局部推进](../20261211-conformal-locality/shellflux/widen.md)。[大推进有序乘积](path/product.md)给四次位置矩，[伸缩修正](generator/scalar.md)的二次范数对任意有号窗与原磁方差可比。
+
+[对数剂量代价](charge/escape.md)迫使分盒损失在细端逃逸，不能沿用 09 未加该项时的联合选权。此处只排除本端提出的一种加强。
+
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
 * [粗表平衡与整胞细化 (1)](balance.md)给当前直接缺口。正负同数的等边立方硬钉在粗表上将净磁荷调到两枚单站以内。若填满细胞后它与全正磁荷之比对任意整数倍率都趋零，便有 C。反例将造成固定幂的放大。另有[有号场的几何间隔公式](signed.md)。
