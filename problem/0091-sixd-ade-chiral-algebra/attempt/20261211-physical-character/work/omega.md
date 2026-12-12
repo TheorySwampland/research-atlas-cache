@@ -16,6 +16,13 @@ $$
 $$
 $u=1$ 即第一与第四个手征超荷之和。旋量与矢量的常数换算由最后一式固定。$u=0$ 为[旧稿的 Poincaré 微分](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)。每个物理谐和代表同时被这两个 Poincaré 分量及两个特殊分量湮灭，故从 $u=0$ 到形式 $u$ 使用**同一组**代表。$H=h_1+R$、$F=h_3+r$ 和 $A=-h_2+r$ 与两项通勤。只在 $A+F=0$ 上取微分。赋 $u$ 质量维数一、形式 R 权一，$\mathcal Q_u$ 总 R 权 $1/2$。
 
+**号数对照。** BRvR 的 (2.4) 取 $\widetilde Q_{\mathbf A}=Q_{\mathbf A,3},\ Q_{\mathbf A}=Q_{\mathbf A,4}$，与其附录表 3 最后一栏有对调。本处用正文 (2.4)、(2.5)、(2.7) 的反全纯平移、(2.8) 的 $\mathcal Z_{14}$ 及表 3 的荷列。若直接以附录振子 $[\alpha_{\mathbf1},\alpha_{\mathbf4}]=[\alpha_{\mathbf2},\alpha_{\mathbf3}]=1$ 复核，取 $\mathcal R_{AB}$ 为对称乘积，得
+$$
+\{\mathcal Q_u,Q_{\mathbf4,4}\}=P_{34}-u\mathcal R_{34},\qquad
+\mathcal Q_u^2=u(h_2-h_3+\mathcal R_{14}-\mathcal R_{23}).
+$$
+故为与上述正文及荷相符，用 $R^-= -\mathcal R_{34},\ r=(\mathcal R_{23}-\mathcal R_{14})/2,\ R=-(\mathcal R_{14}+\mathcal R_{23})/2$。前两项同附录 (A.3) 的字面号数相反。这也给 $[R^-,\mathfrak q]=Q_{\mathbf3,3}+Q_{\mathbf4,4}$，正好抵消 $[P_{34},\mathfrak s]$。这些是统一原文记号所需的选择，题定的第一手征超荷不变。
+
 在共同谐和空间上，原来的全纯场在 $u$ 下用 $\exp(\bar z\,u R^-)$ 极化。按 R 权守恒，真空 OPE 系数从 $u=1$ 变成 $u^{R_a+R_b}$ 乘原值。由平面局域性和 (1)，在有一个平直管的背景上也能对相隔点使用
 $$
 \partial_{\bar z}\,a_u(z)=[\mathcal Q_u,(Q_{\mathbf4,4}a)_u(z)\},
@@ -48,9 +55,15 @@ $$
 \mathcal A_0=iJ f\,d\theta/2,\qquad
 (\mathcal F_0)_{56}=-iKJ/2 .
 $$
-自旋联络为 $-f\Gamma_{56}d\theta/2$，故 $\epsilon$ 平行。改用光滑平凡化时 $f$ 换为 $f-1$，同时旋转自旋标架。在远处共转标架中为普通周期约化。空间转动与补偿共同给 $F$。
+自旋联络为 $-f\Gamma_{56}d\theta/2$，故 $\epsilon$ 平行。改用光滑平凡化时 $f$ 换为 $f-1$，同时旋转自旋标架。在远处共转标架中为普通周期约化。空间转动与补偿共同给 $F$。具体地，刚性参数按 $i\mathcal L^{\rm Kos}_{\partial_\theta}$ 变换，平直常旋量的角权为 $i\Gamma_{56}/2$。到旋转标架的联合变换 $\exp(-\theta\Gamma_{56}/2)\exp(i\theta J/2)$ 将 $F$ 化为 $i\partial_\theta$。两个因子各自转一周是负一。这里用标准的 $TM\oplus\mathcal N$ 上的 spin 结构，见 [Monnier §2](https://arxiv.org/html/1706.01903#S2)，不能把 R 因子单独当成单值的 Spin(5) 规范变换。
 
 首先令 $u=0$，辅助三形式为零。辅助标量 $D_0$ 取 $SU(2)_R\times U(1)_r$ 单态，使 $\delta\chi=0$。说明其存在不需选择 $D_0$ 的额外自由系数。曲率只作用于 $56$，在 $\Gamma_{56}=is$、$J=s$ 的旋量上，去迹后的曲率作用是等变的，乘 $K$。在 $\mathbf{16}=\mathbf5\otimes\mathbf4-\mathbf4$ 中每种 $r$ 的该双重态重数一。$\mathbf{14}$ 的单态 $\mathrm{diag}(2,2,2,-3,-3)$ 在 $\mathbf5$ 上可逆，乘 Clifford 矩阵给已去迹、非零的映射。$J\mapsto-J$ 与法向反射的对称使两系数相同。因而唯一相应的 $D_0$ 使该方程对**所有** $\Gamma_{56}=is,\ J=s$ 的分量成立。
+
+显式归一化为 $(D\cdot X)^{mn}=\tfrac12D^{mn}{}_{rs}X^{rs}$ 时，$D_0$ 在 $3_0,1_+,1_-$ 上分别取 $-3K,9K/2,9K/2$，辛迹线上为零。对任意 $Jx=t x,Jp=s p$，$\Gamma_{56}=is$，曲率加辅助项在自由指标取 $x$ 时为
+$$
+(15K/16)st\,x\wedge p-\tfrac14 D_0\cdot(x\wedge p).
+$$
+$st=1$ 时落在带荷线上，$st=-1$ 时模辛迹落在三重态。两者均为 $-3K\,x\wedge p/16$ 模辛迹，故余项全是指标迹。作为检验，[CJ (3.5)–(3.6)](https://arxiv.org/html/1305.2886#S3) 的自由标量质量平方为 $2K/5+(2/15)D_0\cdot$，分别给 $0,K,K$。$F=0$ 三重态的正规零动量解是常数；带荷标量的径向算子为 $\partial_y^2+(f/a)\partial_y-f^2/a^2-K$，两个解为 $1/a$ 和 $(\int_0^y a)/a$，后者在尖端正规，在圆柱端斜率一。这与自由张量低能的边界选择相容。
 
 ## 非零形式源
 
@@ -68,7 +81,7 @@ $$
 \eta&=-v c\sum_s b_s\Gamma_1\epsilon_s .
 \end{aligned} \tag{3}
 $$
-三形式在作用于负手征旋量的 Clifford 块中给出，取 (2.2) 规定的对偶部分。$\gamma B$ 在相反块为零。$J$ 与 $L$ 通勤，$U$ 对它们均不变。$d=0$ 于平直管内，该处 $v\ell L$ 可用 $\exp(v\bar z L)$ 消去，$\varepsilon$ 同时增加 $v\bar z\sum b_s\epsilon_s$。这时恰是平直 $\epsilon+v x\!\!\!/\sum b_s\Gamma_1\epsilon_s$。由 $[P_{34},S_{\mathbf4}^3-S_{\mathbf3}^4]=-Q_{\mathbf4,4}-Q_{\mathbf3,3}$，特殊部分正是 (1) 的相对符号。尖端处 $a\Gamma_5$ 在光滑标架是径向位置的 Clifford 乘法。所有源均光滑。
+三形式在作用于负手征旋量的 Clifford 块中给出，取 (2.2) 规定的对偶部分。$\gamma B$ 在相反块为零。可取 Wick 旋转 $\Gamma^L_0=i\Gamma^E_1,\ \Gamma^L_j=\Gamma^E_{j+1}$，则 [CJ (A.8)](https://arxiv.org/html/1305.2886#A1) 的手征矩阵是 $-i\Gamma_{123456}$，$\epsilon_s$ 为正手征。$\gamma B$ 非零要求 $\Gamma_{12}=i$ 及 $\Gamma_{34},\Gamma_{56}$ 同号，本征积为 $-i$。$J$ 与 $L$ 通勤，$U$ 对它们均不变。$d=0$ 于平直管内，该处 $v\ell L$ 可用 $\exp(v\bar z L)$ 消去，$\varepsilon$ 同时增加 $v\bar z\sum b_s\epsilon_s$。这时恰是平直 $\epsilon+v x\!\!\!/\sum b_s\Gamma_1\epsilon_s$。由 $[P_{34},S_{\mathbf4}^3-S_{\mathbf3}^4]=-Q_{\mathbf4,4}-Q_{\mathbf3,3}$，特殊部分正是 (1) 的相对符号。尖端处 $a\Gamma_5$ 在光滑标架是径向位置的 Clifford 乘法。所有源均光滑。
 
 ### 第一变分
 
@@ -84,8 +97,12 @@ $$
 $$
 三项依次来自翻转的曲率、降权曲率、三形式导数。例如 $B\Gamma_5\epsilon_s=-2is\Gamma_5\epsilon_s$。对 $r=p_s$ 前两楔积抵消，对 $r=b_s$ 各自为零，对 $r=b_{-s}$ 第三项抵消第一项，对 $r=p_{-s}$ 只剩 $-(p_+\wedge b_-+p_-\wedge b_+)$。最后者是辛迹，故 (4) 的无迹投影为零。其余二次项中降权曲率的作用要按 (2.2) 的自由指标检查。其 Clifford 乘法含 $\gamma W\Gamma_1\epsilon_s=0$。同理三形式作用于 $\eta_r$ 或三形式导数作用于 $W\Gamma_1\epsilon_s$ 为零。故 $\delta\chi=0$。
 
+还有两个独立全局平行超荷。将 (3) 中的旋量换为 $b_s\epsilon_s$，特殊参数取零。第一变分立刻消失。第二变分除 $D_0$ 已消项之外，只剩 $2 L^{[m}{}_r b_s^{n]}-sU^{mn}(b_s)_r$，惟 $r=p_{-s}$ 时两项分别为 $-sU,sU$。这给 $Q_{\mathbf4,4}$ 和 $Q_{\mathbf3,3}$ 的全局延拓。
+
 ## 闭合和用途
 
 矢量双线性没有二次项。切向 $x^3,x^4$ 保持平直端的旋转，在法向把平直半径换为 $a$ 恰仍给 $\partial_\theta$。这也由方程的闭合和 Killing 场在开集上唯一决定得到。剩下的 R 参数由连接的保形对称确定，在平直管内按 (1) 已固定，协变常数差在开集为零即处处为零。由此可用相同的 $A,F,H$ 分级。$H$ 在平移不变标架中是平面转动和 R Cartan 合成的对称。源仅需作任意**有限阶**响应，不假定复热态存在。
+
+此处用局域 Ward。任一纯背景的局域超对称反常对费米参数必须再含费米源，故在整个纯玻色族上消失，沿 $u$ 求导亦然。对插入可能有的接触项，可先把平直管的规范变换以光滑截断延拓出去，让所用尖端插入都落在严格平直规范中，局部源的 jet 与原题相同。相隔插入间无交叉接触。这个检验不主张一般有源超流关联处处无异常。
 
 在 $y>y_1$，$c=d=1/2$，降权和三形式源平移不变且为 $O(u)$。$u=0$ 即标准的平直小圆和无穿孔帽。这条路线的局域输入是对该物理系统的源微分及低能插入的匹配。方程 (3) 解决的是外背景和刚性超荷的延拓，尚未单凭 Killing 方程断言匹配、六维 Ward 或低能完备性。
