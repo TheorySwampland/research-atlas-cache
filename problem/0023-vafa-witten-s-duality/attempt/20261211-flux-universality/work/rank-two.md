@@ -1,6 +1,6 @@
 # Rank two on arbitrary surfaces with accessible fluxes
 
-Lacia · atlas-23 · 2026-12-11. Deduction from the [semistable pair reduction](horizontal-pair.md), [rank-two residue evaluation](strong-mochizuki.md), [coefficientwise comparison](comparison.md) and [Arbesfeld–Kool–Laarakker, Corollary 1.7](https://arxiv.org/abs/2602.07898v2). The remaining comparison on inaccessible non-algebraic fluxes is handled separately by [the polynomial transfer](transfer.md) using [the gauge argument](twisted.md). The proof here also gives a route independent of gauge comparison for accessible fluxes.
+Lacia · atlas-23 · 2026-12-11. Deduction from the [semistable pair reduction](horizontal-pair.md), [rank-two residue evaluation](strong-mochizuki.md), [coefficientwise comparison](comparison.md) and [Arbesfeld–Kool–Laarakker, Corollary 1.7](https://arxiv.org/abs/2602.07898v2). The unrestricted coefficient identification now follows by [the two-slot source calculation](two-slot.md). A separate argument is [the polynomial transfer](transfer.md) using [the gauge comparison](twisted.md).
 
 ## The three summands
 
@@ -81,7 +81,7 @@ $$
 
 All expressions in (1) have absolutely convergent cusp expansions after removing their finite leading powers. Indeed each denominator has a nonzero leading coefficient and is a normally convergent theta or eta product. They define meromorphic functions throughout the upper half-plane. The finite projections and sums preserve these properties. This proves all three analytic conclusions under the stated identification of the geometric sectors.
 
-## Exact remaining test at rank two
+## Equivalent test at rank two
 
 The left side is already the actual SU function on every allowed surface. Let $\Delta_w=z_w-I_w$ on the non-algebraic fluxes and zero on algebraic ones. Then the full proposition for this surface at rank two is equivalent to
 
@@ -92,3 +92,5 @@ $$
 $$
 
 where $\overline{\operatorname{NS}}$ is the image of the algebraic lattice modulo two. Indeed these are the coset sums determined by the restricted characters $(-1)^{cw}$, $c\in\overline{\operatorname{NS}}$. Fourier inversion on the quotient is valid even if the restricted pairing on the algebraic subspace is degenerate. Sufficiency follows by (4) with the cusp expansions of its right side, and necessity follows from uniqueness of the convergent Laurent expansions of the PSU combinations. The twisted sectors have finite polar support because negative virtual dimension gives zero. Thus no convergence of each individual unknown twisted sector is required in this criterion.
+
+In particular [the two-slot calculation](two-slot.md) gives $\Delta_w=0$ individually with no accessibility assumption. Combining it with (1)–(4) proves the rank-two assertion on the full surface class.

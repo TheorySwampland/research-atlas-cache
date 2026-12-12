@@ -256,7 +256,7 @@ $$
 $$
 The parenthesis is asymptotic to $2\Theta_q/r$. Implicit differentiation and then another derivative prove (20). The factor $2/r$ here is essential.
 
-For the $j$-th sheet the period of $v_i$ on $|w|=|q|^j\rho$ is $i/r-\mathbf1_{j<i}$, by varying the $i$-th gap at fixed mean. The period of $v_{ij}$ is zero on every sheet. We integrate functions against $d\log w/(2\pi i)$ throughout. A first derivative has at most simple poles at crossings. The residues on the two branches of a crossing sum to zero because the sum of the corresponding two roots is holomorphic there in all polynomial parameters. Between the radii $q^j\rho$ and $q^{j-1}\rho$ for $1\le j<r$ the only crossing point is $P_j'$. Subtracting periods gives residue $-\mathbf1_{j=i}$ for $v_i$ there and zero for $v_{ik}$ for every $k$. Consequently
+For the $j$-th sheet the period of $v_i$ on $|w|=|q|^j\rho$ is $i/r-\mathbf1_{j<i}$, by varying the $i$-th gap at fixed mean. The period of $v_{ij}$ is zero on every sheet. We integrate functions against $d\log w/(2\pi i)$ throughout. A first derivative has at most simple poles at crossings. The residues on the two branches of a crossing sum to zero because the sum of the corresponding two roots is holomorphic there in all polynomial parameters. Take $0<\rho<\min_i|P_i(0)|/2$ first and then $q>0$ sufficiently small. Between the radii $q^j\rho$ and $q^{j-1}\rho$ for $1\le j<r$ the only crossing point is $P_j'$. Subtracting periods gives residue $-\mathbf1_{j=i}$ for $v_i$ there and zero for $v_{ik}$ for every $k$. Consequently
 $$
  v_i(w)=D\log\theta_Q(w/P_i)-D\log\theta_Q(w/P_i')+i/r.
 \tag{21}
@@ -452,7 +452,7 @@ $$
 $$
 This derivation applies on a minimal general-type surface. In Kodaira dimension zero or one one can use the same argument with the full basic sum in AKL. In that case each tuple weight has no pair factors, every output flux is isotropic, and relabeling $i\mapsto ai$ permutes the tuple sum. Point blowups tensor (35) with the $B_l$ law.
 
-These slash operators are consistent for words. Indeed a word representing the identity has $W_g\lambda_g=1$ from $B$, $W_g^{12}=1$ from the eta identity, and $\lambda_g^8=1$ by (30), giving $W_g^e\rho(g)=1$. Define a right action $f|g=W_g^{-e}\rho(g)^{-1}f(g\tau)$. The left cosets of $\Gamma_0(r)$ have representatives $1,ST^j$ for $0\le j<r$. Therefore
+These slash operators are consistent for words. Indeed a word representing the identity has $W_g\lambda_g=1$ from $B$, $W_g^{12}=1$ from the eta identity, and $\lambda_g^8=1$ by (30), giving $W_g^e\rho(g)=1$. Define a right action $f|g=W_g^{-e}\rho(g)^{-1}f(g\tau)$. Representatives of $\Gamma_0(r)\backslash\mathrm{SL}_2(\mathbb Z)$ are $1,ST^j$ for $0\le j<r$, as seen from the projective bottom row modulo $r$. Therefore
 $$
  Z^{\rm an}=V+\sum_{j=0}^{r-1}(V|S)|T^j
 \tag{36}
