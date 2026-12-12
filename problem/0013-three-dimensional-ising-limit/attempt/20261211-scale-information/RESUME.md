@@ -47,3 +47,7 @@
 ## 同尺度的相反速度
 
 主端最新入口是 [count (1)–(4)](shear/count.md)。同一时刻的瞬时符号已能检出任何非尺度切线。先看 [velocity (2)](shear/velocity.md)、[direction (2)](shear/direction.md)、[remove (3)](shear/remove.md)。若要得到 C，只需对任意两枚固定小窗把相反增量速度同时越过门槛的总对数长度压成有限。不能只用有符号积分的有界性。
+
+## 一枚窗的两种正剂量
+
+[穿越 (4)–(6)](shear/crossing.md) 是不依消漂的原格等价判据，具体模型和上游见[二次读数 (1)](shear/double.md)。[反演 (2)–(4)](shear/recover.md) 排除了恒源重新定标对全律的遮蔽。只须控制同窗两剂量的空间稀释与响应之比 [D/A](shear/balance.md)，例如对其差的正部作加权对数尺度积分。尚未取得上盖。
