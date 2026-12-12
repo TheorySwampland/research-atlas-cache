@@ -276,6 +276,7 @@
 * [不抹平的有限站首根](field/point-zero.md)
 * [从去掉场簇后的反泡图到临界等温线](field/positive-field.md)
 * [有限个全正钉与原点的磁化差](field/positive-pin.md)
+* [多团磁荷损失的显式公式和跨格宽比较](field/potential.md)
 * [从一个高斯窗的高尾选择全部二点和体压](field/pressure.md)
 * [真实磁场切线上的严格 Rayleigh 不等式](field/rayleigh.md)
 * [等距实源组的二次相对误差](field/replica.md)
