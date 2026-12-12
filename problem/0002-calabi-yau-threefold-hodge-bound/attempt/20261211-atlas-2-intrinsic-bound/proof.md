@@ -1,6 +1,6 @@
 # A proposed uniform Hodge bound for smooth projective Calabi–Yau threefolds
 
-**Status.** Complete candidate argument assembled 2026-12-12 UTC. It is intended as a paper proof for scrutiny. It has no human verification or Lean certificate. Linked notes are part of the proof. The [source record](source.md) identifies the existing results and [middle.md](middle.md) explains how this use of the OpenAI diagonal estimate differs from the earlier conditional application.
+**Status.** Complete candidate argument assembled 2026-12-12 UTC. It is intended as a paper proof for scrutiny. It has no human verification or Lean certificate. The [continuous manuscript](manuscript.pdf) gives the entire proof in one file, with [TeX source](manuscript.tex) and a [versioned review record](review.md). This outline uses the linked notes as parts of its argument. The [source record](source.md) identifies the existing results and [middle.md](middle.md) explains how this use of the OpenAI diagonal estimate differs from the earlier conditional application.
 
 ## Theorem
 
@@ -29,13 +29,13 @@ Suppose for a contradiction there is a sequence with $\rho\to\infty$. Passing be
 The [second Chern estimate](chern.md) and [the selector argument](selector.md) give the following data on that smooth model, still denoted $X$.
 
 * The morphism associated to sufficiently divisible multiples of $L$ is a small birational morphism $X\to T$, possibly an isomorphism. It has $L=f^*A_T$ for an ample Cartier divisor $A_T$ and a fixed multiple $\ell A_T$ is very ample.
-* There is an ample rational $h$, $1\le h^3\le2$, with $Cqh-L$ nef, $\epsilon(h;x)>1/7$ very generally and $h^2S\ge c q$ for every prime divisor $S$.
+* There is an ample rational $h$, $1\le h^3\le2$, with $qh-L$ nef, $\epsilon(h;x)>1/7$ very generally and $h^2S\ge c q$ for every prime divisor $S$.
 * After normalization $h^3=1$ the primitive divisor space $U=\{u:h^2u=0\}$ with norm $\|u\|^2=-h u^2$ satisfies
-  $$
-  |S h u|\le C h^2S\,\|u\|
-  \qquad\text{for all prime divisors }S .
-  \tag{1}
-  $$
+    $$
+    |S h u|\le C h^2S\,\|u\|
+    \qquad\text{for all prime divisors }S .
+    \tag{1}
+    $$
 
 Use the rational $h$ for constructions with sections. Rescale to cube one for real cohomology afterwards, absorbing a factor between $1$ and $2^{1/3}$ into the constants.
 

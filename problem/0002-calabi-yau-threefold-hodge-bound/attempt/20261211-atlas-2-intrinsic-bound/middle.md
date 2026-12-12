@@ -1,6 +1,6 @@
 # Uniform control of the middle Betti number
 
-**Status.** Paper proof in this attempt, pending independent mathematical review. The conditional application of the general OpenAI rank theorem was already in the [previous unit](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/conditional-top-form-hodge-bound.md). The purpose here is to remove the dependence on that general rank theorem, its higher-dimensional inputs, and numerical semiampleness. The argument still uses the diagonal method of OpenAI, specialized and checked in [diagonal.md](diagonal.md), and the fibre case of Engel–Filipazzi–Greer–Mauri–Svaldi. An independent AI review on 2026-12-12 UTC checked the three notes, including the hypotheses of the main citations, and found no blocking gap. The two incidence arguments and the precise base ideal have since been made explicit. The external theorems themselves have not been audited in full. No Lean or human verification is claimed.
+**Status.** Proposed proof in this attempt. See the [review record](review.md) for the scope of the checks. The conditional application of the general OpenAI rank theorem was already in the [previous unit](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/conditional-top-form-hodge-bound.md). The purpose here is to remove the dependence on that general rank theorem, its higher-dimensional inputs, and numerical semiampleness. The argument still uses the diagonal method of OpenAI, specialized and checked in [diagonal.md](diagonal.md), and the fibre case of Engel–Filipazzi–Greer–Mauri–Svaldi. An independent AI review on 2026-12-12 UTC checked the three notes, including the hypotheses of the main citations, and found no blocking gap. The two incidence arguments and the precise base ideal have since been made explicit. The external theorems themselves have not been audited in full. No Lean or human verification is claimed.
 
 **Proposition.** For the entire [class in the question](../../problem.md), $b_3(X)$, hence $h^{2,1}(X)$, is bounded by an absolute constant.
 
@@ -15,6 +15,8 @@ Apply the following dichotomy to $U$ itself. This avoids any assumption that a f
 
 In both cases $b_3(X)=b_3(U)$ is bounded. No condition on the fundamental group is used. $\square$
 
-## Remaining issue
+## What the middle bound leaves to prove
 
 Combined with [Xu, Theorem 1.3](https://arxiv.org/pdf/2611.30618v1) and the fibre result, this bounds the requested sum for the union of the finite-marked-chamber case and the case with a fibred smooth projective flop model. The only possible escaping sequence has $\rho\to\infty$, infinitely many marked chambers and no fibred smooth projective flop model. This reduction concerns the original threefolds, since the proposition already applies to the whole class. In particular the reduction does not assume that their very general deformations have the same chambers.
+
+The subsequent [Picard argument](proof.md#reduction-to-large-minimum-volume) treats the nonfibred case with any number of marked chambers. It does not require the cited chamber theorem or the middle bound.

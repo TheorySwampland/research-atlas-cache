@@ -1,6 +1,6 @@
 # Clearing divisorial base conditions on two modified factors
 
-**Status.** Paper proof for the Picard-number argument, pending independent review. Starting from [the polarization](selector.md) and [the diagonal system](diagonal.md), we construct the two factor systems used in [the multiplicity estimate](multiplicity.md) and [the adjoint construction](adjoint.md).
+**Status.** Paper proof for the Picard-number argument. See the [review record](review.md) for the scope of the checks. Starting from [the polarization](selector.md) and [the diagonal system](diagonal.md), we construct the two factor systems used in [the multiplicity estimate](multiplicity.md) and [the adjoint construction](adjoint.md).
 
 ## Input
 

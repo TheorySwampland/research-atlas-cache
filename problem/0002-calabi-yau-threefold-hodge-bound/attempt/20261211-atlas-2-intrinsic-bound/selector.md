@@ -1,6 +1,6 @@
 # A polarization with uniform control on every prime surface
 
-**Status.** Reduction with proof, pending independent review. The [second Chern estimate](chern.md) gives $c=o(V)$ for large minimum volumes, which supplies the inequality $7c<2V-24$ used when excluding exceptional divisors. This reduction includes rigid prime divisors.
+**Status.** Reduction with proof. See the [review record](review.md) for the scope of the checks. The [second Chern estimate](chern.md) gives $c=o(V)$ for large minimum volumes, which supplies the inequality $7c<2V-24$ used when excluding exceptional divisors. This reduction includes rigid prime divisors.
 
 The section restriction and the exclusion of exceptional divisors reproduce the useful parts of two earlier local arguments, [positive prime degree](https://github.com/ACACIA0047/calabi-yau-threefold/blob/fa77c7b3bedfd3fa39321097466379cfc75d299f/research/calabi-yau-threefold-hodge-bounds/work/minimum-selector-positive-prime-degree.md) and [the small ample model](https://github.com/ACACIA0047/calabi-yau-threefold/blob/876fc24702a6930e63efafb0cb486ba4c2106b43/research/calabi-yau-threefold-hodge-bounds-2/work/nef-model-hodge-transfer.md). The final step converts the surface degree bounds to the norm estimate needed for the modified product. No cone conjecture, rationality of the nef boundary or finiteness of the number of marked chambers is used.
 
@@ -41,9 +41,9 @@ For any such smooth resolution $W\to Y$, taking coefficients of divisors along t
 Take $V\ge36$. Then $r\ge6$ and (1) shows that restriction to every prime surface $S\subset X$ has rank at least $r-1$.
 
 * If $L^2 S>0$, pull the restricted bundle to a smooth model of $S$, with resulting nef big divisor $N$. Its section space has dimension at least $r-1$. On a smooth surface $h^0(N)\le N^2+2$. Indeed after resolving the complete system its free part $P$ has the same section count. If its image is a surface, $N^2\ge P^2\ge h^0(P)-2$ by nefness and the degree bound. If its image is a curve, write $P$ as the pullback of a degree-$a$ line bundle after Stein factorization. A general fibre $G$ has $NG\ge1$ by Hodge index and integrality. Thus $N^2\ge NP\ge a\ge h^0(P)-1$. Here $N$ also denotes its pullback on the resolution of the system. Consequently
-    $
+    $$
     L^2 S\ge r-3\ge V/12 . \tag{2}
-    $
+    $$
 * If $S$ maps to a point under $f$, the restriction has rank at most one, which is impossible.
 * If $S$ maps onto a curve $C$, all restricted sections come from $A$ on that curve, so $r-1\le AC+1$ by passing to its normalization. Thus $AC\ge r-2$. This uses the sections from $Y$ itself and does not require the exceptional surface to have connected general fibres over $C$.
 

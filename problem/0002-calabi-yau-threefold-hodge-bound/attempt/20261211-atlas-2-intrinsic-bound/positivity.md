@@ -1,6 +1,6 @@
 # A threefold estimate for every big nef polarization
 
-**Status.** Proof below, pending independent review. This argument uses ordinary threefold results, with no numerical semiampleness conjecture and no rank theorem. Its purpose is to obtain the local positivity needed in the diagonal argument directly. It adapts the two-link argument in the [earlier minimum-volume note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/acdabbb5f118301cc21d6c2f175e611083be700d/research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md) and the fibre thickening in [OpenAI, Uniform Pluricanonical Iitaka Fibrations, §6](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Uniform-Pluricanonical-Iitaka-Fibrations-October-3-2026/build/sections/scalar.tex). The two bounds are applied to the **same arbitrary covering family**, without taking its chain quotient. There is no claim of priority for the general principle of normalized positivity.
+**Status.** Proof below. See the [review record](review.md) for the scope of the checks. This argument uses ordinary threefold results, with no numerical semiampleness conjecture and no rank theorem. Its purpose is to obtain the local positivity needed in the diagonal argument directly. It adapts the two-link argument in the [earlier minimum-volume note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/acdabbb5f118301cc21d6c2f175e611083be700d/research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md) and the fibre thickening in [OpenAI, Uniform Pluricanonical Iitaka Fibrations, §6](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Uniform-Pluricanonical-Iitaka-Fibrations-October-3-2026/build/sections/scalar.tex). The two bounds are applied to the **same arbitrary covering family**, without taking its chain quotient. There is no claim of priority for the general principle of normalized positivity.
 
 ## Statement
 
@@ -71,10 +71,10 @@ Here are two incidence details. In both arguments take images of finite-type var
 
 * Let $N$ be the non-quasi-finite locus of $p$, closed in $Y$. If $z\in N\cap F_t$, an irreducible positive-dimensional component of $p^{-1}(p(z))$ through $z$ has positive-dimensional image under $f$, since $p|_{F_{t'}}$ is finite for every $t'$. Its image closure $B$ contains $t$, and on a dense open the corresponding curves pass through $p(z)\in C_t$. This is the first impossibility above. Thus $N$ misses the **entire** fibre for very general $t$. As $f$ is proper, $f(N)$ is closed and proper. The same inclusion $F_t\subset Y\setminus N$ therefore holds for every $t$ in a dense open of $T$.
 * If the generic degree of $p$ exceeds one, over a dense open of $X$ the evaluation is finite étale of that degree. A general point of $C_t$ lies in that open and has only one preimage in $F_t$ by birationality on the fibre. Consider the locally closed incidence
-  $$
-  \{(z,z')\in F_t\times Y:p(z)=p(z'),\ f(z')\ne t\}.
-  $$
-  Some irreducible component has dense meeting-point image in $C_t$. Its parameter image under $(z,z')\mapsto f(z')$ cannot be constant since two distinct integral curves have finite intersection. Taking its closure as $B$, the image of $Y_B$ contains a dense subset of $C_t$. This is the second impossibility. Hence $p$ has generic degree one.
+    $$
+    \{(z,z')\in F_t\times Y:p(z)=p(z'),\ f(z')\ne t\}.
+    $$
+    Some irreducible component has dense meeting-point image in $C_t$. Its parameter image under $(z,z')\mapsto f(z')$ cannot be constant since two distinct integral curves have finite intersection. Taking its closure as $B$, the image of $Y_B$ contains a dense subset of $C_t$. This is the second impossibility. Hence $p$ has generic degree one.
 
 By Zariski's main theorem the quasi-finite open of the birational morphism $p$ embeds as an open subset of $X$. It contains the full general normalization fibre. Thus the rational map to a projective compactification of $T$ is regular along $C_t$ and constant there. Pull back a very ample system from that compactification on the domain of the rational map, taking closures of general members. This gives a nonzero movable system whose degree on $C_t$ is zero. It is big by the divisor argument, whereas a big divisor has positive degree on a general covering curve by Kodaira's lemma. The contradiction gives the upper bound for $\gamma$.
 

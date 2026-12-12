@@ -41,7 +41,7 @@ $$
  M F\le\lambda,\qquad \lambda M^2\le C .
  \tag{2}
 $$
-For the first assertion, at the blowup which creates $G$ take lines in a general projective-space fibre. At this step the moving class, with all divisorial factors removed so far, is the pullback of the preceding moving class minus $d$ times the new exceptional, where $d\ge0$ is the generic residual order divided by $m$. Its degree on such a line is $d$. Subsequent subtractions can only decrease the degree of a general strict transform. Indeed these curves sweep the strict transform of $G$, so a general one is not contained in a subsequent centre. The coefficient $\lambda$ includes $d$ and nonnegative contributions from earlier fixed parts pulled back, hence $d\le\lambda$. For the second assertion, intersect on $U_2$ and use $M_2=a'_2 h_2-B_2$:
+For the first assertion, at the blowup which creates $G$ take lines in a general projective-space fibre. At this step the moving class, with all divisorial factors removed so far, is the pullback of the preceding moving class minus $d$ times the new exceptional, where $d\ge0$ is the generic residual order divided by $m$. Its degree on such a line is $d$. Subsequent subtractions can only decrease the degree of a general strict transform. Indeed these curves sweep the strict transform of $G$, so a general one is not contained in a subsequent centre. The coefficient $\lambda$ includes $d$ and nonnegative contributions from earlier fixed parts pulled back, hence $d\le\lambda$. For the second assertion, use $M_2=a'_2 h_2-B_2$ on $U_2$ to obtain
 $$
  \lambda M^2\le B_2 M_2^2
  \le a'_2 h_2 M_2^2\le(a'_2)^3 h_2^3.
@@ -54,7 +54,7 @@ Let $W'\subset X\times G$ be the image of $W$ after forgetting the first modific
 $$
  B=p_*\nu^*h^2
 $$
-on the smooth surface $G$. It is nef: for an integral curve $F$ on $G$, the divisor $p^*F$ is effective, and $BF=h^2\nu_*p^*F\ge0$. Moreover
+on the smooth surface $G$. For any integral curve $F$ on $G$, the divisor $p^*F$ is effective, so $BF=h^2\nu_*p^*F\ge0$ and $B$ is nef. Moreover
 $$
  B^2\ge\eta^4,\qquad BF\ge c q
  \quad\text{for a general member of the family in (2)}.
@@ -85,4 +85,4 @@ Hence $q\sigma^6\le C$, as required. This proof allows arbitrary infinitely near
 
 ## Generic fibre
 
-Over the geometric generic first coordinate, away from the diagonal point, the base is a finite set. Each remaining point has order the generic order along its component: localization at the generic base point preserves the corresponding local ring, and the finite residue extensions are separable, so a geometric point has the same order after splitting. At the diagonal the prescribed order is removed by the point blowup, leaving no residual base on the exceptional plane by [product.md](product.md). Thus when $q$ is large all other normalized orders are less than one. The local inequality $\operatorname{lct}(I)\ge1/\operatorname{ord}(I)$ on a smooth variety gives the klt assertion needed in [adjoint.md](adjoint.md).
+Over the geometric generic first coordinate, away from the diagonal point, the base is a finite set. Localization over the generic point of the first factor preserves the local ring at the generic point of each dominating component. Since the finite residue extensions are separable, each resulting geometric point has the same order after splitting. At the diagonal the prescribed order is removed by the point blowup, leaving no residual base on the exceptional plane by [product.md](product.md). Thus when $q$ is large all other normalized orders are less than one. The local inequality $\operatorname{lct}(I)\ge1/\operatorname{ord}(I)$ on a smooth variety gives the klt assertion needed in [adjoint.md](adjoint.md).

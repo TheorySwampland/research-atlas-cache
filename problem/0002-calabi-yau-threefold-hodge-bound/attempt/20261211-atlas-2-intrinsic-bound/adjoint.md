@@ -53,7 +53,7 @@ $$
 K_W+B'=J+G-N,\qquad G,N\ge0 .
 \tag{3}
 $$
-Negative coefficients can occur only on $p$-exceptional divisors, so $G$ is $p$-exceptional. On either generic fibre $G$ is exceptional over the ordinary point blowup there. All components of $N$ have proper image in each original factor. The coefficient assertion follows from the geometric generic check, since every divisor dominating a factor restricts to a divisor after generic base change and relative canonical divisors restrict to canonical divisors. The adjoint in (3) is big: $K_W$ is effective and the general free summands of $\Gamma$ include a big class, unaltered because they are chosen on the resolution.
+Negative coefficients can occur only on $p$-exceptional divisors, so $G$ is $p$-exceptional. On either generic fibre $G$ is exceptional over the ordinary point blowup there. All components of $N$ have proper image in each original factor. The coefficient assertion follows from the geometric generic check, since every divisor dominating a factor restricts to a divisor after generic base change and relative canonical divisors restrict to canonical divisors. The adjoint in (3) is big since $K_W$ is effective and the general free summands of $\Gamma$ include a big class, unaltered because they are chosen on the resolution.
 
 Use BCHM once more to take the ample model $V$ of this big klt adjoint, with ample divisor $P_V$. On a common resolution $\lambda:T\to W$, $\psi:T\to V$,
 $$
@@ -65,7 +65,7 @@ On the geometric generic fibre over the first copy, (3) has $N=0$ and its right 
 
 ## Section transfer and the two systems on the product
 
-In large divisible degree $k$, pull sections of $kP_V$ back to $T$, add the fixed $kG_V$ and descend to $W$. Add $kN$ and remove $kG$ by pushing to $U$. This gives a space in $H^0(U,k(L_1+L_2))$ with order at least $ks$ along the generic diagonal, as the strict diagonal exceptional is absent from $G,N$. Pull to $X_1\times X_2$ and remove $k(G_1+G_2)$. This is valid for every section: the fixed parts are those of the two complete factor systems, and sections of the exterior product are spanned by products. Denote the resulting linear system by $\mathcal V^+$, with rational class $P_1^++P_2^+$, where $P_i^+=\phi_i^*P_i$.
+In large divisible degree $k$, pull sections of $kP_V$ back to $T$, add the fixed $kG_V$ and descend to $W$. Add $kN$ and remove $kG$ by pushing to $U$. This gives a space in $H^0(U,k(L_1+L_2))$ with order at least $ks$ along the generic diagonal, as the strict diagonal exceptional is absent from $G,N$. Pull to $X_1\times X_2$ and remove $k(G_1+G_2)$. This operation is valid for every section because the fixed parts come from the two complete factor systems and products span the sections of the exterior product. Denote the resulting linear system by $\mathcal V^+$, with rational class $P_1^++P_2^+$, where $P_i^+=\phi_i^*P_i$.
 
 On either geometric generic coordinate fibre, after blowing up the diagonal point and removing its $ks$ power, $\mathcal V^+$ is free everywhere. Indeed on the common resolution above that generic fibre the two expressions of the adjoint have the same ample model. For example, work over the geometric generic point of the first factor, choosing $k$ so $kP_V$ and $k(P_2-sE_x)$ are generated. Dominate the generic fibre $T_\eta$ and the point blowups of $U_2,X_2,V_2$ by one further smooth resolution. Using pullbacks on it, in each sufficiently divisible degree $k$ the fixed part is
 $$
