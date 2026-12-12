@@ -292,3 +292,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [倒数凹性 (1)、(4)](contact/resistance.md)　$1/J(\sum f_i/d_i)$ 在其正的首根前域中沿任意线段凹。取实稳定二元行列式，磁标在第二个实稳定多项式上，用截线两端的正定性判沿线的极点符号。[水平匹配 (1)](contact/level.md) 以该切平面把改量后的 $W$ 侧磁荷导数分布同 $Z$ 侧匹配，平方根误差至多 $2J_Z/D_f J_Z$，只需首根和首根前磁荷序。
 * [变分值 (1)–(6)](contact/energy.md)　取概率标签 $y$ 和概率体窗 $f_i$。在 $F(\sum t_i f_i)\le1$ 内最小化 $\sum y_i^2/t_i-x/J(\sum t_i f_i)$，记 $E(y,x)$。$x=0$ 反演首根，$x=1$ 侧首项反演同窗三次。首端平段长度恰为首根留数乘 $E(y,0)$。未给变化窗口的一致平段。下一步在分隔两盒上查变分值的合并。
+
+## 2026-12-12 10:36 PST 细化空间标签
+
+* [两盒 (1)](contact/combine.md)　每侧变分值 $E_i$、概率权 $p_i$，合并取 $\max_s\sum p_i^2 E_i(s_i/p_i^2)+g\sqrt{4s_1s_2-(x-s_1-s_2)_+^2}$，约束 $0\le s_i\le p_i^2$、$\sum\sqrt{s_i}\ge\sqrt x$，两侧允许把 $g$ 换为 $g(1\pm C(r/L)^\gamma)$。输入[倒磁荷 (1)](contact/series.md) 允许任一侧磁荷任意大。
+* [逐点 (1)](contact/potential.md) 允许对每个位置调剂量。三点直径势平方根 $S_\mu$ 的 $L^1(\mu)$ 范数双向控制首端高度，整条曲线由 $\int\sqrt b S_\mu\,d\mu$ 在 $0\le b\le1,\int b\,d\mu\le1-x$ 上的最大值双向控制。[三次端点 (1)](contact/weak.md) 有统一相对误差。
