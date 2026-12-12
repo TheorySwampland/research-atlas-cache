@@ -10,6 +10,13 @@
 
 2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
 
+### 两个法向热时
+
+2026-12-12 07:44 UTC。适用于每一枚实际切线。上游均作条件输入。共同纵坐标中两种能量图的勘误用 t16w [修正稿](../20261211-conformal-locality/marginal/axis.md)及[核验](jetcheck/audit.md#两种负阶)。
+
+* [反向实位移 (1)](jet/hyperbola.md)把两正热时写成实轴上符号相反的两次平移。双楔中用[乘法与贴零](jet/product.md)保留真空腿，再取[严格负转移](jet/transfer.md)和[撤平滑](jet/sharp.md)。[实时间格 (1)–(12)](jetcheck/strip.md)给出不经复热时的版本，并消去测试的横向阶数。两路都保留横质心 $Y$ 在两磁窗内段的限制。
+* [独立热时 (1)–(3)](jet/affine.md)给出任意光滑有界剖面相对端点插值的双差，涂抹后在质量负阶图有严格高于一次的幂。一次导数允许只消当前腿的曲率。[局部推进 (2)、(5)](jet/boost.md)分别给两端各自仿射时的静止转动读数和任意剖面时的组合。[图阶 (1)](jetcheck/regularity.md)允许内段测试没有横向导数，静止转动只需在负质量阶。与 [07 端点](../20261211-ising-c4-07-radial-comparison/wave/endpoint.md)和 [t16w 双楔](../20261211-conformal-locality/shellflux/widen.md)重合与新增的范围见各稿。尚无逆质量迹的消失。
+
 ### 磁预解式与单符号能量
 
 2026-12-12 07:25 UTC。均属候选，C 待证。
