@@ -2,6 +2,13 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 03:42 PST · 同轴反测和两团公式
+
+* [两团张量 (1)–(7)](disk/cluster.md)取 $A\in W,B\in W'$，$J(A\Omega\otimes B\Omega)=[\alpha_{Nn}(A)B\Omega]$。只把 $B^*$ 穿过第一腿即得 $H_g$ 精确张量和。$MS/N$ 在此极限为 $b_1k_2-b_2k_1$。相对动量和位置给 $M_{12}^2=M_1^2/\tau+M_2^2/(1-\tau)+r^2,\ \kappa_{12}=\tau\kappa_1+(1-\tau)\kappa_2+Z^2$。逐切线、两种翻号均可用。
+* [同轴反测 (1)–(6)](disk/parallel.md)在每个 $s,T>0$ 给 $\|\mathbf1_{M\le T}\mathbf1_{\Lambda\le s}\|_{\rm ess}>0$，故不能把同一零面上相反的两条切口实交装到某个有界圆盘。该反测允许大自旋，未反驳真正的有限自旋交或所需的单磁幂。另一零方向的 $Q$ 在两团上至少花 $N^2$。
+* [共同近核](midpoint/joint.md)与[振子试腿](midpoint/radial.md)从全一系数导出弱零列，能量上极限至多 $\delta$。直接两团的相对横轴自身已有 $1/2$ 底。尚缺对一般弱零列的反向分解，磁权中心也须处理。
+* [远环](escape/far/README.md)给任意切线实频主项、双镜系数的符号和小横频三次项。[快速支](escape/shear/shift.md)、[边界压力](marginal/edge.md)、[质心对数加强](horizon/center.md)沿用各自输入。以上均为候选。
+
 ## 2026-12-12 03:27 PST · 外圆周和短长度
 
 * [外点角频 (1)–(5)](disk/outer.md)使用 12 [共向投影 (1)–(2)](../20261212-ising-12-scale-flow/cone/multiple.md)。半径 $R$ 盘外点距圆心 $\sqrt w R$，各角频 $j\ge0$ 的负四分之一次模幂平方加权 $w^j$，在 $u=j/R^2$ 得到 $2\sqrt{\pi}\|e^{-u\kappa/2}u_{u/(w-1)}\|^2du/\sqrt{u(w^2-1)}$。权的精确 Laplace 参数是 $e^{-2tu}$。

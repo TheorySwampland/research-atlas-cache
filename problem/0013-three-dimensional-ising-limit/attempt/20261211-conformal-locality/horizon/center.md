@@ -90,6 +90,38 @@ $$
 
 另在不作对数上盖时，$b_Y(n)=o(n_Y(n))$ 对 $Y$ 一致。确实沿任何收敛子列，固定 $f$ 可用一致质量截尾的单磁测试作强收敛，故 02 [位置强连续性 (1)][operator]给其单位置测度弱收敛。极限在零点无原子，由 06 [位置零集 (2)][atom]及[零长度排除](../midpoint/exclude.md)。先截离固定零邻域再缩小即可得一致小量。因此 $b_X(q;u)/n_Y(n)\to\infty$，仍可在第一个因子加上述长度事件。这一较弱推论同 t16x [质心窗 (1)][narrow]的 $p=1$ 相容。
 
+## 固定任意横频后再放大
+
+另取 07 [全正虚度比 (1)–(2)][sector]。对 (A) 保持不变。则 (2) 中的上极限为 $+\infty$。此外，取任意固定实 $\chi\in C_c^\infty(1,2)$、$\int\chi=1$，写 $\psi(x)=\int\chi(a)\cos(ax)da$。对 (1) 允许的全部 $X,u$ 一致有
+$$
+        \boxed{\quad
+          \frac{n_X(q)}{(\log q)^{2\delta_-}}
+                     \|\mu_X(\psi(qx))u\|^2
+                      \longrightarrow+\infty .
+          \quad}                                                     \tag{5}
+$$
+这里先取概率读数再取范数平方，故也是同一份概率上抽样两次的界。对每个固定 $k>0$ 可以用 $(1+|x|)^{-k}$ 代 $\psi(x)$。这是对 t16v [固定横窗 (1)、(3)][centroid]的增长率加强。该稿只须固定正实虚度，下面还使用全正实轴可取共同余幂。
+
+确实，每次固定 $Q\ge1$，把 (3) 改为原横频基数 $q/Q$，在其上另取 $Q[1,2]$ 的频带。即
+$$
+      G_q=\mu_X(\psi(qx)),\quad Z=J_X[f_n(Qm/q)],\quad
+        s=q/(Qn),\quad Y=X^{[s]},\quad n=\lfloor c_0\log q\rfloor .
+$$
+此处 $c_0$ 可不依赖 $Q$，因[窄磁波 (4)][narrow]在每支固定横频带允许不同的前因子，却有公共的指数 $C_1^n$ 和公共余幂。该稿的单位首项假设由 (A) 在 $d=1$ 的 Taylor 展开及全正虚度的连接延拓得到。于是 (3) 的误差至多是 $C_Q q^{-\epsilon}$，长度事件改为 $\Lambda\le C_0 Qn/q$。先送 $q\to\infty$，故配对的正常数下盖不依赖 $Q$。把整枚 $G_q$ 移到测试一侧，$\|Z\|\le C m_X(s)$，得
+$$
+       n_X(q)\|G_q u\|^2
+           \ge c\,n_Y(Qn)\ge c' (Qn)^{2\delta_-}
+                        \qquad(q\ge q_0(Q)).
+$$
+令 $Q$ 任意大即得 (5)。用任意逆幂权时直接作交换谱上的逐点比较。
+
+若两端仍平分一次读数，(4) 中将 $n$ 处的权和分母分别改成 $b_Y(Qn;J_Y f^{[n]})$、$m_Y(Qn)$。由于 $Q$ 固定，磁波替换的误差乘 $m_Y(Qn)$ 仍趋零。故
+$$
+        b_X(q)(1+b_Y(Qn))\ge c\,(Qn)^{4\delta_-}
+                         \qquad(q\ge q_0(Q))
+$$
+的 $c$ 不依赖 $Q$。若 (2) 左侧有限，第一因子至多 $C(\log q/\log\log q)^{4\delta_-}$，第二因子至多 $C(\log\log q)^{4\delta_-}$，后一估计仅要求 $q$ 充分大于固定的 $Q$ 即可取同一常数。令 $Q\to\infty$ 即矛盾。
+
 **范围。** $b_X(q)$ 大只保证单样本靠近质心的概率大。未给出小长度质量的同阶下界，不能把两个因子直接换成长度分布函数。(1) 用的是同一族中相距约 $\log q-\log\log q$ 的两枚切线，第二因子的控制不能在一般单条切线上另行假定。
 
 [coeff]: ../../20261211-ising-c4-02-entropy/front/coefficient.md
@@ -99,3 +131,5 @@ $$
 [residue]: ../light/residue.md#回到线段
 [operator]: ../../20261211-ising-c4-02-entropy/infinite/operator.md
 [atom]: ../../20261211-c4-06-exterior-response/scalar/atom.md#一枚位置
+[sector]: ../../20261211-ising-c4-07-radial-comparison/pole/sector.md
+[centroid]: ../../20261211-tangent-uniqueness/shell/ground/centroid.md
