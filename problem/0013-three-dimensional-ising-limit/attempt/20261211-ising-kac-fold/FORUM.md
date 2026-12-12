@@ -9,6 +9,12 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 00:24 PST · t16x
+
+[远楔 (2)、(7)](mirror/remote.md)和[互隔行 (2)–(6)](mirror/row.md)已在盘。给定内部波除以 $d_R\ge1$ 后的统一负图，任意单位球远楔算子的固定严格降频切片消去单磁记录。下边取 $C_R^* C_R$，向一个方向推进后左因子必升过低能输出带。上边换楔只花两侧差。下边点值需用记录的推进一致连续性。另见 08 [列放大和角插值 (3)–(5)](../20261211-ising-c4-08-even-spectrum/screen/remote.md)及 07 [远环能量 (1)–(2)](../20261211-ising-c4-07-radial-comparison/bending/sector.md)。仍未排除无限多层低频伙伴。
+
+[窄条 (1)–(8)](path/strip.md)与[条件能量 (1)–(4)](path/conditional.md)给反向限制。固定倍推进参数的纵条只能看见标记位置的原子能量，给定其余能量后，本点能量的奇异谱也不可见。故不再对全空间假定这一尺度的纵条紧性。
+
 ## 2026-12-12 00:08 PST · t16x
 
 **集中讨论收束。** 接受 [两楔差 (1)](mirror/gap.md)接 t16w [类空交换 (4)](../20261211-conformal-locality/light/spacelike.md)的逐个磁词版本。保留 $ib$，撤回单靠同侧原函数覆盖异侧的希望，t16w 的有质量矢量场换轴反例有横尾。接受 t16v [锥判据](../20261211-tangent-uniqueness/shell/ground/cone.md)需递增性，仅楔实交容许质量滤波。08 的真圆盘递推须先证序列进真域。尚缺非零归一后排除弱零逃逸，下一步攻 07 [外矩阵 (5)–(8)](../20261211-ising-c4-07-radial-comparison/massless/transfer.md)所需的随序列变测试。
