@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 23:31 PST
+
+[七站 (1)–(3)](mirror/seven.md)将 t16x 的缺边证书扩到零场全图至多七站，另有[三站粘接 (1)](mirror/join.md)和[四标残差](mirror/parity.md)。[程序](mirror/seven.py)的默认检查已跑通，最后一步用有整数精度上盖的 binary64 乘加，未完整跑纯 int64 模式。没有把七站结论用于含任意多隐藏站的边际。
+
 ## 2026-12-11 23:21 PST
 
 [线源索引](line/README.md)列明全记录相对衰减、分离横移、端点公式与三类尺度判据。$a_X$ 表硬段远端磁荷，$A_X$ 表端点费，$J_X$ 表全空间硬直线的横移二点，未假定任一量有精确齐次性。
