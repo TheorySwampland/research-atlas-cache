@@ -229,8 +229,158 @@ def traces():
     polynomial.cache_clear()
 
 
+def endcap():
+    """Four-scalar terminal tensor in the ordered (14, 13, 12) pairing basis."""
+    e0 = (one, zero, zero)
+    e2 = (zero, zero, one)
+
+    def D(d):
+        return (d-1)*(d-2)
+
+    def B(i, z, source):
+        k = 0 if i == 2 else 2
+        out = [zero]*3
+        for j, v in enumerate(source):
+            out[k] += z*v*(6 if j == k else 1)
+            out[j] -= (z-2)*v
+            out[j if j == k else 3-j-k] += z*(z-2)*v
+        return tuple(out)
+
+    def scale(c, v):
+        return tuple(c*w for w in v)
+
+    assert B(1, -x-2, B(2, -x, e2)) == scale(D(x+2)*D(-x-2), e0)
+    assert B(1, x, B(2, x+y, B(1, y, e2))) == B(2, y, B(1, x+y, B(2, x, e2)))
+
+    # Formal spectral points (x,y,a,0), alternating signs.
+    nodes = (zero, R(-2), y, y-2)
+    values = (scale(D(y)*D(-a), e0), B(3, -a, B(2, -y, e2)),
+              B(2, a-y, B(3, -y, e0)), scale(D(a-y)*D(y), e2))
+    delta = prod(u-v for u, v in combinations(nodes, 2))
+    normalized = [zero]*3
+    for i, v in enumerate(values):
+        rest = nodes[:i]+nodes[i+1:]
+        term = (-1)**i*prod(u-w for u, w in combinations(rest, 2))*prod(x-u for u in rest)
+        for j in range(3):
+            normalized[j] += v[j]*term
+    normalized = tuple(p.exquo(2*delta) for p in normalized)
+
+    # Independent formulas from FFOPE III, "4scalarM".
+    def s2(p, q, r, s):
+        return ((p-s)*(p-q+2)*(q-r+2)*(r-s+2)).exquo(R(4))
+
+    def s1(p, q, r, s):
+        d, e = q-p, s-r
+        num = (d*e+1)*(d+2)*(e+2)*s2(p, q, r, s)-D(d)*D(e)*s2(q, p, s, r)
+        return num.exquo((-d-e)*(d+2)*(e+2))
+
+    assert normalized == (s1(x, y, a, zero), s2(x, y, a, zero), s1(y, a, zero, x+2))
+
+
+def homogeneous_endcap():
+    """Construct and check the eight-scalar homogeneous solution of (41)."""
+    from fractions import Fraction
+    from collections import deque
+
+    slots = tuple(range(8))
+
+    def pairings(indices):
+        if not indices:
+            yield ()
+            return
+        for j in range(1, len(indices)):
+            for d in pairings(indices[1:j]+indices[j+1:]):
+                yield ((indices[0], indices[j]),)+d
+
+    diagrams = tuple(pairings(slots))
+
+    def move(d, perm):
+        return tuple(sorted(tuple(sorted((perm[i], perm[j]))) for i, j in d))
+
+    def relabel(vector, perm):
+        return {move(d, perm): v for d, v in vector.items()}
+
+    def swap(i):
+        return slots[:i]+(i+1, i)+slots[i+2:]
+
+    def cup(d, i):
+        if (i, i+1) in d:
+            return d, 6
+        mate = {v: u for pair in d for u, v in (pair, pair[::-1])}
+        perm = list(slots)
+        perm[mate[i]], perm[i+1] = i+1, mate[i]
+        return move(d, perm), 1
+
+    def symmetric_minus_trace(vector, i):
+        out = defaultdict(int)
+        for d, v in vector.items():
+            out[d] += v
+            out[move(d, swap(i))] += v
+            other, count = cup(d, i)
+            out[other] -= count*v
+        return out
+
+    # The leading coefficient is the determinant of the two groups of four slots.
+    seeds = {4: {tuple(enumerate(p)): parity(p) for p in permutations(slots[4:])}}
+    assert sum(v*6**cycle_count(tuple(j-4 for _, j in d))
+               for d, v in seeds[4].items()) == 360
+
+    @cache
+    def coeff(marks):
+        perm = marks+tuple(j for j in slots if j not in marks)
+        return {d: v*parity(perm) for d, v in relabel(seeds.get(len(marks), {}), perm).items()}
+
+    # Generate the lower coefficients using the last identity in (42).
+    for k in (3, 2, 1, 0):
+        rhs = {i: symmetric_minus_trace(coeff(slots[:k]+(i,)), i) for i in range(k, 7)}
+        seed = {d: Fraction(rhs[6][d], 2) for d in diagrams if (6, 7) in d}
+        queue = deque(seed)
+        while queue:
+            d = queue.popleft()
+            for i in range(7):
+                if i+1 == k:
+                    continue
+                other = move(d, swap(i))
+                value = (0 if i < k else rhs[i][d])-seed[d]
+                if other in seed:
+                    assert seed[other] == value
+                else:
+                    seed[other] = value
+                    queue.append(other)
+        assert len(seed) == len(diagrams) == 105
+        seeds[k] = clean(seed)
+
+    # Verify every instance, including the vanishing coefficients above degree four.
+    for k in range(9):
+        for marks in combinations(slots, k):
+            v = coeff(marks)
+            for i in range(7):
+                if i in marks and i+1 in marks:
+                    assert relabel(v, swap(i)) == {d: -c for d, c in v.items()}
+                elif i in marks or i+1 in marks:
+                    alternate = tuple(sorted(set(marks) ^ {i, i+1}))
+                    assert relabel(v, swap(i)) == {d: -c for d, c in coeff(alternate).items()}
+                else:
+                    rhs = symmetric_minus_trace(coeff(tuple(sorted(marks+(i,)))), i)
+                    for d in diagrams:
+                        assert v.get(d, 0)+v.get(move(d, swap(i)), 0) == rhs[d]
+            # Rotate (p_1,...,p_8) to (p_2,...,p_8,p_1+2).
+            turn = slots[1:]+(0,)
+            moved = tuple(sorted((j-1) % 8 for j in marks))
+            rhs = relabel(coeff(moved), turn)
+            if 0 not in marks:
+                for d, value in relabel(coeff(moved+(7,)), turn).items():
+                    rhs[d] = rhs.get(d, 0)+2*value
+            assert v == {d: -value for d, value in rhs.items() if value}
+            reflected = tuple(7-i for i in marks[::-1])
+            assert v == {d: (-1)**k*c for d, c in relabel(coeff(reflected), slots[::-1]).items()}
+    coeff.cache_clear()
+
+
 if __name__ == "__main__":
     fusion_and_rll()
     central_watson()
     traces()
-    print("Exact fusion, RLL, central Watson and independent trace checks passed.")
+    endcap()
+    homogeneous_endcap()
+    print("Exact fusion, RLL, central Watson, trace and both endcap checks passed.")
