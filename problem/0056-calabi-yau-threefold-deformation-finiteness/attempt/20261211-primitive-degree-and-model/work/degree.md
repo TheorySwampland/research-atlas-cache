@@ -46,7 +46,7 @@ $$
 
 ## 小次数四维簇的排除
 
-设 $Z\to W^\nu\to W$ 是正规化后取解消，$P$ 是超平面类的拉回。它无基点、nef 且 big。为了将 $X$ 的有理映射提升至 $W^\nu$，先检查 $W$ 在 $V$ 泛点的正规性。
+设 $Z\to W^\nu\to W$ 是正规化后取解消，约定在 $W$ 的光滑处同构，$P$ 是超平面类的拉回。它无基点、nef 且 big。为了将 $X$ 的有理映射提升至 $W^\nu$，先检查 $W$ 在 $V$ 泛点的正规性。
 
 若 $W$ 沿 $V$ 的泛点不正规，则在该泛点的正规化商非零，泛长度至少为一。一般三重超平面所截的整曲线 $\overline C$ 因而有至少 $a$ 个奇点。也可直接看正则性，维数四的非正则局部环切去三个一般方程后若为正则一维环，则原嵌入维数至多四，矛盾。因 $\deg\overline C=e\le r+b<2r-1$，Castelnuovo 给 $p_a(\overline C)\le e-r\le b<a$，不可能。故 $W$ 在 $V$ 的泛点正规且光滑。将 $W^\nu\to W$ 拉回到 $|H|$ 有定义的开集，所得纤维积的主分支约化后有限双有理，故与原正规开集同构。这也给出到 $Z$ 的有理提升，像为 $V$ 的严格变换 $\widetilde V$，其中 $P^3\widetilde V=a$。
 
@@ -58,7 +58,7 @@ $$
 
 由 [Hartshorne 高自交曲线定理，见 Ciliberto–Dedieu, Theorem 2.5](https://arxiv.org/pdf/2304.01851v4#page=6)，$S$ 双有理于以 $C$ 为截面的直纹面，变换在 $C$ 附近同构。所以 $q(S)=g$，一般母线的严格变换与 $P$ 的交为一。消没和 Serre 对偶还给出 $H^1(\mathcal O_Z)\simeq H^1(\mathcal O_T)\simeq H^1(\mathcal O_S)$，这些同构来自限制。
 
-若 $g>0$，$S$ 到 $\operatorname{Alb}(Z)$ 的映射在 Albanese 簇上诱导同源，其像为曲线。$Z$ 的 Albanese 像也只能是一维。若维数至少二，则在 $Z\to W$ 同构的稠密开集内，一般线性截面 $S$ 的切平面会在一般点映成二维，矛盾。记 Albanese 态射的 Stein 分解为 $f:Z\to B$。一般光滑纤维 $F$ 上 $P|_F$ 无基点且 big，故由两次消没可知 $S\cap F$ 连通。它是 $S$ 的 Albanese 铅笔的一般纤维，即上述母线的严格变换。所以 $P^3F=1$。由 $q(X)=0$，从 $X$ 到该 Albanese 簇的有理映射为常值，$\widetilde V$ 包含在 $f$ 的一个纤维中。各纤维总 $P^3$ 次数均为一，各分量次数非负，这与 $a>e$ 矛盾。
+若 $g>0$，限制 $\operatorname{Pic}^0(Z)\to\operatorname{Pic}^0(T)$ 的核为零。事实上若 $L\in\operatorname{Pic}^0(Z)$ 在 $T$ 上平凡，则由 $H^1(Z,L(-P))=0$ 得到 $L$ 有非零截面，因数值平凡而平凡。此消没用 $P-L$ 仍为 nef-big。结合维数相等和特征零，限制为同构，对 $T\to S$ 的限制也一样。对偶给出 $\operatorname{Alb}(S)\simeq\operatorname{Alb}(Z)$。由于 $C$ 是上述直纹面的截面，$C\to\operatorname{Alb}(Z)$ 在平移和同构下就是 Abel–Jacobi 嵌入。但 $X$ 支配 $\widetilde V$ 且 $q(X)=0$，所以 $\widetilde V$ 在此 Albanese 簇中的像为一点。一般 $C$ 与 $\widetilde V$ 含有 $a$ 个不同的交点，矛盾。
 
 故 $g=0$。逐次限制 $P$ 的截面，由各层 $q=0$ 得
 
