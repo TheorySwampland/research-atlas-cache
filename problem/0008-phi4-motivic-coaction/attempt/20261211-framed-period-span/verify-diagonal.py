@@ -12,6 +12,9 @@ import sys
 import networkx as nx
 import diagonal as graph
 from affine import attempt
+import exchange
+import potential
+import kernel
 
 
 @cache
@@ -54,7 +57,32 @@ def verify(n):
             assert u!=v and set(G[u])|{u}==set(G[v])|{v}
             types["twins"]+=1
         else:
-            x,k,torus,reverse=entry
+            if entry[0]=="exchange":
+                _,x,v,target=entry
+                assert table[target][0]!="exchange"
+                H=G.copy()
+                S=sorted(H[v])
+                assert len(S)==3 and not any(H.has_edge(i,j) for i,j in combinations(S,2))
+                H.add_edges_from(combinations(S,2))
+                H.remove_node(v)
+                assert nx.is_isomorphic(H,nx.from_graph6_bytes(target.encode()))
+                left=exchange.trial(G,tuple(x) if isinstance(x,list) else x,v,False,False,50000,0)
+                assert left[0] is True
+                steps+=left[1]
+                types["exchange"]+=1
+                if isinstance(x,list):
+                    assert len(set(x))==3 and v not in x
+                    right=exchange.trial(G,tuple(x),v,True,False,50000,10,True)
+                elif nx.triangles(G,x):
+                    assert x!=v and v not in G[x] and G.degree[x]==3
+                    right=potential.trial(G,v,x,1,0,0,0 if name=="GCxvbo" else 10,50000)
+                else:
+                    steps+=kernel.verify(G,x,v)
+                    continue
+                assert right[0] is True
+                steps+=right[1]
+                continue
+            x,k,torus,reverse,*mode=entry
             assert nx.is_biconnected(G)
             triangle=isinstance(x,list)
             if triangle:
@@ -62,7 +90,7 @@ def verify(n):
             else:
                 assert G.degree[x]==3
             assert 0<=k<n-3-(0 if triangle else nx.triangles(G,x))
-            res=attempt(G,x,k,200000,torus,reverse)
+            res=attempt(G,x,k,200000,torus,reverse,*mode)
             assert res[0] is True,(n,name,entry,res[:2])
             types["triangle" if triangle else "star"]+=1
             steps+=res[1]
