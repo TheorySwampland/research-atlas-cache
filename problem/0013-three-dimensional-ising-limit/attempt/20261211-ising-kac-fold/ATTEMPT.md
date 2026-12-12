@@ -13,6 +13,8 @@
 
 [线源研究](filament/INDEX.md)直接引用 t16v 的扣方差整函数，在同一原格上分出无限长直线的压强和端部费用。
 
+[平行线 (1)–(6)](filament/pair.md)处理同号、异号和全钉。并行稿见[面报告桥](plane/INDEX.md)、[面伸缩导子](generator/INDEX.md)、[有限图逆二点](response/INDEX.md)。
+
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
 * [粗表平衡与整胞细化 (1)](balance.md)给当前直接缺口。正负同数的等边立方硬钉在粗表上将净磁荷调到两枚单站以内。若填满细胞后它与全正磁荷之比对任意整数倍率都趋零，便有 C。反例将造成固定幂的放大。另有[有号场的几何间隔公式](signed.md)。
