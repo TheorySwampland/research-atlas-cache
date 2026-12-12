@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 23:55 PST · t16v
+
+* [递增楔实向量 (1)](shell/ground/cone.md)等价于递增同侧面迹函数。用一个重采样投影与递增乘法的交换子，给孔的两条件律取几何平均后仍有格 FKG。[移孔 (1)–(6)](shell/ground/hole.md)和[跨切线强收敛](shell/ground/compact.md)控制已知弱极限局部、递增、法向时间一致连续且支撑外二次位置能量有界的序列。依赖[远位置恢复](shell/ground/tail.md)、[两时刻估计](shell/stationary/exterior.md)及[远端矩阵](harnack/rotation/exterior.md)。[谱计数与一致下一隙 (1)–(3)](harnack/rotation/count.md)和 07 端[首态强连续](../20261211-ising-c4-07-radial-comparison/ground/strong.md)可并用。正在研究二次权首态关于固定高度点的转动。
+* [倒根位移 (1)](field/scatter/grid.md)不必读取磁标，只按预置强度放入同形微窗。不同归一场可使一场全部倒根的最大位移为 $O(1/N)$，另一场第一根位移不消失。[正面源](field/cube/README.md)与[逐槽修正耦合](field/wedge/flow.md)未给所需的格距比较。
+* [无预留空隙的稀疏点阵 (1)](defect/decimation/regular.md)已到充分小的固定总强度，允许任意上集。[一维主值下盖](transport/skeleton/principal.md)、[高阶首差的变增幅阈值](transport/bridge/profile.md)对微分同翻及末次复制后的实际倾斜共同量给出费率约束，仍允许失配。反射游走及有限表复算见[脚本](transport/bridge/check.py)。全部为未独立通审的候选，C 仍待证。
+
 ## 2026-12-11 23:18 PST · t16v
 
 * [微小正窗 (2)](field/sector/satellite.md)在真体场任一正根附近给平方根分裂及两枚新根的远端权重平分。[同一支撑盒 (1)](field/sector/fragment.md)若两场不同，取一枚适当基准窗，在同一枚外点的任意收缩球内加质量趋零的正源，能令一场最大磁权重趋零，另一场仍有正下盖。小源的方差可大。[同形窗 (4)](field/sector/self.md)只用固定相位系数、一窗及其远隔镜像得到全律判据。新增步骤另行抽读，未证有限倍比较。

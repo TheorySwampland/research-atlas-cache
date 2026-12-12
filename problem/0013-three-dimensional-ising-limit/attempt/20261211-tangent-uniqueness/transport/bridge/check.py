@@ -3,7 +3,7 @@
 from collections import defaultdict
 from fractions import Fraction as Rational
 from itertools import combinations, product
-from math import prod
+from math import atan, cos, log, pi, prod, sin, sqrt
 
 
 def check_path(vertex_count, edges):
@@ -133,6 +133,68 @@ def check_mixture():
     return count
 
 
+def check_reflection():
+    count = 0
+    for size in (4, 5, 8, 13, 24, 40):
+        for slope in (0.01, 0.05, 0.1):
+            profile = [sin(pi * i / (size - 1)) for i in range(size)]
+            test = [cos(pi * (i + 0.5) / size) for i in range(size)]
+            u = [1.0 / size] * size
+            for _ in range(size**2):
+                next_u = [0.0] * size
+                for i, mass in enumerate(u):
+                    right = 0.5 + slope * profile[i] / size
+                    next_u[i] += 0.5 * mass
+                    next_u[min(i + 1, size - 1)] += 0.5 * right * mass
+                    next_u[max(i - 1, 0)] += 0.5 * (1.0 - right) * mass
+                assert abs(sum(next_u) - 1.0) < 1e-11
+                assert 0.5 / size <= min(next_u) <= max(next_u) <= 2.0 / size
+                assert max(abs(x - y) for x, y in zip(next_u, next_u[1:])) <= 20 * slope / size**2
+                real = sum(x * y for x, y in zip(test, next_u))
+                expected = 0.5 * (1.0 + cos(pi / size)) * sum(x * y for x, y in zip(test, u))
+                expected -= slope * sin(pi / size) / size * sum(
+                    x * y * sin(pi * (i + 0.5) / size) for i, (x, y) in enumerate(zip(u, profile))
+                )
+                assert abs(real - expected) < 1e-12
+                u = next_u
+                count += 1
+            assert real <= -0.1 * slope
+    return count
+
+
+def check_ratio():
+    # Sample the concavity calculations in ratio.md and escape.md.
+    count = 0
+    for radius in (1.0, 0.3, 0.1, 0.01, 0.001):
+        width = radius / 4
+
+        def escape_value(x):
+            def primitive(v):
+                return v * atan(v / radius) - 0.5 * radius * log(radius**2 + v**2)
+            return sqrt(1 - x**2) + primitive(1) - primitive(abs(x))
+
+        def clipped_value(x):
+            if abs(x) >= width:
+                return 1 - abs(x)
+            return 1 - 0.5 * (width + x**2 / width)
+
+        for step in (0.02, 0.05, 0.1):
+            for index in range(-999, 1000):
+                x = index / 1000
+                jump = step * (abs(x) + radius)
+                nodes = [
+                    ((1 + sign * jump * x) / 2, (x + sign * jump) / (1 + sign * jump * x))
+                    for sign in (-1, 1)
+                ]
+                assert abs(sum(p * y for p, y in nodes) - x) < 1e-12
+                gap = escape_value(x) - sum(p * escape_value(y) for p, y in nodes)
+                assert gap + 1e-13 >= 0.01 * step**2 * radius * escape_value(x)
+                loss = clipped_value(x) - sum(p * clipped_value(y) for p, y in nodes)
+                assert -1e-13 <= loss <= 20 * step**2 * radius * clipped_value(x) + 1e-13
+                count += 1
+    return count
+
+
 if __name__ == "__main__":
     samples = [
         (5, [(0, 1, 2), (2, 3, 5), (3, 4, 3)]),
@@ -144,3 +206,5 @@ if __name__ == "__main__":
     print("ordered product tables", check_pair())
     print("cell projection identities", check_project())
     print("mixture and simultaneous gains", check_mixture())
+    print("reflected walk steps (floating point)", check_reflection())
+    print("ratio martingale tests (floating point)", check_ratio())
