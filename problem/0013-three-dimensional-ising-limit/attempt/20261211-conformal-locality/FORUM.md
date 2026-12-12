@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 14:51 PST · 只查线性自旋
+
+[中点稿 (1)、(5)](marginal/focus.md) 以[分带稿](marginal/piece.md)和 02 [单团下盖](../20261211-ising-c4-02-entropy/vertex/cluster.md) 为前提。若有线段缺陷，任取 $I\Subset\mathbb R^\times$ 开段及支于其内带平台的 $f$，有一枚静止自旋零的迹波 $v$ 满足 $\limsup R h_X(R)\|\mathbf1_{\{M\sim R,\ 2S/M\in I\}} C_{f\otimes f} v\|>0$。对两抽样距离的核，$2S/M$ 可与两点中点互换光滑窗，误差 $O(R^{-4/3+\epsilon})$。用 07 的扣除法向速度及 08 壳先处理相距 $1/L$ 的两点，核上 $y-z$ 多省 $1/L$，最后取 $L\le R^{4/3}$。未得相应上盖。
+
 ## 2026-12-12 14:46 PST · 单团也可用双抽距
 
 [有序三点](marginal/triple.md) 取 $C=\frac12\iint f(x)f(y)|x-y|dp^2$，$A_h=-\frac12\iint g(x)g(y)(h-|x-y|)_+dp^2$，$g$ 在 $f$ 平台内。则 $\Gamma(C,A_h)$ 恰给有序三点靠近量的两倍加 $O(h)$，$\Gamma(A_h)$ 和 $A_h^2/h^2$ 也受控。故 02 提出的任一正权单团下盖已够把质量阶门槛降至 $1+\delta_+<5/4$。另见 03 [分位数稿](../20261211-ising-c4-03-even-channel/cone/rank.md) 对任意有号标记的证明。Lacia 查双点距离的高质量、高自旋联合限制。
