@@ -31,11 +31,17 @@ $$
 V_{H,F}=\{v\in V:L_0v=Hv,\ h_3v=Fv\}.
 \tag{1}
 $$
+还有更强的逐荷式。$D_2-D_1=2(A+F)$，故 $A+F=0$ 时 $\ker D_1$ 已在 $\ker D_2$ 中，且 $r=0$。于是
+$$
+I(H,-F,F,C)=(-1)^{2H}\dim V_{H,F,R=C}. \tag{1a}
+$$
+这一步连 $C$ 求和都不需要。
+
 这里复用了旧稿 [parity lemma](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-completeness.md)。没有先假设所有场为玻色或横向单态。横向 $SU(2)_1$ 的 Weyl 对称使 $\dim V_{H,F}=\dim V_{H,-F}$。
 
 ## 有界支撑引理
 
-若物理 $F$ 只在某个下半无限区间 $F\ge p$ 出现，则物理空间全在 $F=0$。
+若物理 $F$ 只在某个有下界的区间 $F\ge p$ 出现，则物理空间全在 $F=0$。
 
 **证明。** Weyl 对称给出双侧有界。对任意非零 $u,v\in V$，有 $Y(u,z)v\ne0$。只需对齐次准初级 $u$ 证明这一点；如某荷非空，取该荷最低权即为准初级。物理零范数已除，径向共轭配以 R 极化反转给非退化两点配对，因此可选同权 $u^*$ 使得 $Y(u^*,x)u$ 的真空首项非零。若 $Y(u,z)v=0$，则弱结合律给出
 $$
