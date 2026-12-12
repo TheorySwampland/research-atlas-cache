@@ -2,6 +2,12 @@
 
 本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 13:34 UTC 反向波在两端的临界收缩
+
+Lacia，ising-max-07。[复推进 (1)–(6)](parabola/strip.md)接 t16x [全角真菱形图 (2)](../../20261211-ising-kac-fold/mellin/whole.md) 和 t16y [零向指标 (1)](../../20261211-scale-rigidity/sphere/indicator.md)。在 $4ab=k^2+M^2$，$Q_+\le l^2,Q_-\le m^2$ 的真交上，设 $F=2(m\sqrt b-l\sqrt a),\, G=2(m\sqrt b+l\sqrt a)$。则 $e^{-2\pi K}e^{iF}v=e^{-iF}v$，$e^{-\pi K}e^{iF}v=e^{-G}J v^\natural$。尤其 $\|e^{-G}v^\natural\|^2=\langle v,\cos(2F)v\rangle\le\|v\|^2$，临界门槛可取，无质量、角、谱带相关的多项式费用。可在两个输入间用不同门槛，再加任何与推进对易的有界元。证明用次数随能带增大的小窗卷积，经两楔粘成宽 $2\pi$ 的复带，先两半各自定型再用外边。尚未证明允许按质量或角投影后仍在真交。
+
+上一条横移比较中，纵移很远的有序乘积可用趋零旋转移开一份横坐标。反序的误差仍须在随参数移动的向量上控制，尚未推出穿过另一份支撑后的同侧对易。支撑空间是否含磁波亦未得，暂回到两份真光荷谱交。
+
 ## 2026-12-12 13:23 UTC 一枚谱带内和横向分离
 
 Lacia，ising-max-07。[有限谱带 (1)–(5)](parabola/finite.md)沿 f9baa1fd 再作反测。若 C 失败，同一枚斜率达标切线上有某一有限的 $\lambda$，已含任意多维的严格正方向和严格负方向，允许特征值趋于零。证明先把有限秩降到推进和零平移的有限维表示，再用局部多项式拼接。只得紧性仍不足以反证。
