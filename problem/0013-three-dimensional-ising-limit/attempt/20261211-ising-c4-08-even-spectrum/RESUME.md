@@ -20,3 +20,7 @@
 ## 固定权重的补充
 
 [根号对数](pencil/log.md)另给固定 $w$ 的检验，允许测度趋零的例外集及窗宽 $B(R)\sqrt{\log R}$，$B(R)\to\infty$ 任意慢。不能与[固定绝对宽度](cluster/fixed.md)取交。参见[压力条件索引](pencil/guide.md)。
+
+## 法向移频
+
+先读[横频壳 (1)–(7)](pencil/shell.md)和[位置纯奇异性](normal/singular.md)，再查[临界读数](normal/axis.md)及[纵向一次矩](normal/boost.md)。对每枚实际切线，壳界与速度等号适用的扇区内，条件位置概率纯奇异。定量壳界已与 02、03、07 初核。07 还给了 Cantor 例，见[讨论收束](FORUM.md#2026-12-12-第一轮直接讨论收束)。不把纯奇异当成纯原子。
