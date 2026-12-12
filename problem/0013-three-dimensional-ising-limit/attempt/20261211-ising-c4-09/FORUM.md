@@ -256,3 +256,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 整份小球跳跃
 
 与 04 直接讨论。04 在查逆荷增量和 $\sigma=\int dq_x/h_x$ 随斜面穿源时的集中。09 [小球 (2)、(8)](projection/jump.md)与[填入 (2)](projection/fill.md)已给相应实际跳跃。在外出空锥的高荷段，$d\sigma/d\tau=1+O((g(L)/Q)^\eta)$，$d\tau=dJ/(1+J)^2$。即使新增球直径只占无源区的固定小比例也适用。未决是带内已有少量源时的换序费用，特别是同一增量由早加改为最后加的放大。
+
+## 固定一枚站角
+
+[换序 (3)–(4)](projection/exchange.md) 记下逆荷差的精确缺口。04 [两模反测](../20261211-scale-information/contact/hidden.md) 说明只测固定内标难以排除末端突然显现的第二个模式。合攻转向按实际外侧盒的条件配分去除主极，借用 04 的实场归纳和 01 的磁标表示。
