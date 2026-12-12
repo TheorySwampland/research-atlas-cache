@@ -1,6 +1,6 @@
 """Rational checks of the current counts and the two root identities.
 
-See positive-field.md (2)–(4) and simple-zero.md (6)–(7).
+See positive-field.md (2)–(4), simple-zero.md (6)–(7), and replica.md (2).
 For (6) use imaginary w, so that exp(iw) is a positive rational.
 
 Take exp(h)=2 and integral f. Sum physical edges as zero, positive even
@@ -25,7 +25,7 @@ def check(f, edges):
     weight = tuple(F(2)**i for i in f)
 
     @cache
-    def spin(mask, tilted=False):
+    def spin(mask, tilted=False, signs=None):
         configs = ((tuple(s[i] if mask >> i & 1 else 0 for i in sites))
                    for s in product((-1, 1), repeat=n)
                    if all(mask >> i & 1 or s[i] == 1 for i in sites))
@@ -36,7 +36,8 @@ def check(f, edges):
             y = sum(a * b for a, b in zip(f, s))
             p = prod(w**(s[i]*s[j]) for i, j, w in edges)
             if tilted:
-                p *= F(2)**y
+                p *= F(2)**(y if signs is None else sum(
+                    f[i]*signs[i]*s[i] for i in sites))
             Z += p
             t += p*y
             q += p*y**2
@@ -128,6 +129,12 @@ def check(f, edges):
     # Reveal the ordinary xy,0 component. The raw weights sum both
     # currents on its complement, so changing its field costs a ratio.
     vacuum = [(cover, weight) for a, cover, weight in records() if not a]
+    # A signed deletion factor may exceed one. Its mean still cannot.
+    patterns = sorted(set(tuple(sign if f[k] else 1 for k, sign in enumerate(bits))
+                          for bits in product((-1, 1), repeat=n)))
+    above_one = 0
+    comparisons = 0
+
     for i, j in product(sites, repeat=2):
         sources = (1 << i) ^ (1 << j)
         deleted = [F(0)]*(full+1)
@@ -141,19 +148,41 @@ def check(f, edges):
         assert sum(deleted) == spin(full)[0]**2 * G[i][j]
         assert Z**2*Gamma[i][j] == sum(
             p*(spin(d, True)[0]/spin(d)[0])**2 for d, p in enumerate(deleted))
+        mass = sum(deleted)
+        for signs in patterns:
+            signed_Z, *_, signed_gamma = spin(full, True, signs)
+            average = deviation = F(0)
+            for d, p in enumerate(deleted):
+                if not p:
+                    continue
+                ratio = (spin(d, True, signs)[0] * spin(full)[0]
+                         / (spin(d)[0] * signed_Z))**2
+                absolute_ratio = (spin(d, True)[0] * spin(full)[0]
+                                  / (spin(d)[0] * Z))**2
+                assert 0 <= absolute_ratio <= min(ratio, 1)
+                above_one += int(ratio > 1)
+                average += p * ratio
+                deviation += p * abs(1 - ratio)
+            comparisons += 1
+            assert average * G[i][j] == mass * signed_gamma[i][j]
+            assert average <= mass
+            assert deviation * G[i][j] <= 2 * mass * (G[i][j] - Gamma[i][j])
         for z, w in product(sites, repeat=2):
             fourth = spin_moment(sources ^ (1 << z) ^ (1 << w))
             separate = (fourth + G[i][j]*G[z][w] - G[i][z]*G[j][w]
                         - G[i][w]*G[j][z])/2
             assert sum(p*spin(d)[4][z][w] for d, p in enumerate(deleted)) == (
                 spin(full)[0]**2 * separate)
-    print(f"{n} sites, {len(edges)} edges, source {f}, all checks passed")
+    print(f"{n} sites, {len(edges)} edges, source {f}, {comparisons} signed checks,"
+          f" {above_one} factors above one, all checks passed")
+    return above_one
 
 
 if __name__ == "__main__":
     path = [(0, 1, F(4, 3)), (1, 2, F(7, 5))]
     triangle = path + [(2, 0, F(3, 2))]
     cycle = path + [(2, 3, F(11, 7)), (3, 0, F(5, 4))]
+    witnesses = 0
     for f, edges in [
         ((1,), []),
         ((0, 1, 2), path),
@@ -162,4 +191,5 @@ if __name__ == "__main__":
         ((0, 2, 1, 0), cycle),
         ((3, 0, 1, 2), cycle + [(1, 3, F(17, 11))]),
     ]:
-        check(f, edges)
+        witnesses += check(f, edges)
+    assert witnesses > 0
