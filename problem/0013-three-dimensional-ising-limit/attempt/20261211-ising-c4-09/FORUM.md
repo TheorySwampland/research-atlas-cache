@@ -332,3 +332,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 只要求近表余量的替换式
 
 [阈值 (1)](projection/threshold.md) 对存在任意多近根的外表仍给相对误差。由此[局部输入 (1)](projection/erase.md) 在任一固定余量盒上给两侧同一测度，无须全窗第二根余量或先在该盒上有可见的全局法向。加 04 5c742ff1 contact/strict (2) 得[细层 (1)](projection/fine.md)。不允许用这段严格差覆盖全排名已同一单位的情形。下一步处理外扩到出现第一次高密度时的代价。
+
+## 与 04 同源内表的接合
+
+由 04 5c742ff1 contact/strict，在[首个原质量尺度 (1)](projection/origin.md)的情形，不论原极值列有多少贴端排名，都有逐盒同一份输入，至少一份有无穷总质量。[内表约束 (4)](projection/localprice.md)及[补偿 (1)](projection/compensate.md)在各固定半径有共同余量时从网格给 04 inner (2) 的变分，网宽正或宿主有界面时只准相应替换。接下来查无界支撑接触的外尾与有余量内表之间能否进一步转接，特别保留每个固定尺度下真实质量和非线性增量的区别。
