@@ -1,6 +1,6 @@
 # 有限传播锥外的载体相关与临界频带下界
 
-2026-12-11，端名 `atlas-98`，Lacia。纸面推导，待独立复核。以下沿用 [共谱与切口约定](cayley.md)，只用有限自旋代数和有限程相互作用的传播界。没有假设 Bethe 完备性或流体闭合。
+2026-12-11，端名 `atlas-98`，Lacia。纸面推导，待独立复核。以下沿用 [共谱与切口约定](cayley.md)，只用有限自旋代数和有限程相互作用的传播界。没有假设 Bethe 完备性或流体闭合。式 (1) 给出临界频带下界，式 (13) 推及一般频率，式 (15) 将第一空间矩的时间平均下界提升到 $T_*^{2/5}$，并保留两条键的间距。
 
 ## 结论
 
@@ -166,5 +166,97 @@ $F_N(T)=N^{-1}\sum_n g_N(n/N)T^n$。由 Poisson 求和，$F_N(e^{ik})=\sum_{\ell
 
 (12) 使一阶绝对矩的临界下界摆脱了固定非零频率的贡献。剩余问题仍包括排除由少量 $N^{-1}$ 附近的谱权承担该下界，以及辨认临界谱律。有限传播本身没有把 (7) 的有效时间从 $N$ 延长到 $N^{3/2}$。
 
+## 一般频率与两键间距
+
+上述方法另给出一项不需要平滑时间的估计。仍取同一 $g,h,\psi$，令
+\[
+ B(k)=1\qquad\text{或}\qquad
+ B(k)=1-\cos(Lk),\qquad L\in\mathbb Z,\ |L|\ge4N .
+\]
+对所有充分大的 $N$、任意 $z>0$，有
+\[
+ \boxed{\displaystyle
+ \mathcal D_B(N,z)=
+ \int\psi(p)B(p/N)
+ \int\frac{\omega^2}{z^2+\omega^2}\,d\nu_{p/N}(\omega)
+ \frac{dp}{2\pi}
+ \ \ge\ c_h\min\{N^{-1/2},N^{-3}z^{-2}\}.}
+ \tag{13}
+\]
+常数与 $L,z,N$ 无关。对于这个级别的结论，还允许 $h$ 为任意固定非负非零光滑紧支函数，只需将 $h$ 归一化并把卷积 $h*\check h$ 的平移量增大到支撑全在 $(1,C_h)$，同时要求 $|L|\ge2C_h N$。
+
+**证明。** 以 $s_0 N$ 为时间，用 $\widehat g$ 取代 (11) 中的 $\widehat g_N$，并在积分中插入 $B(p/N)$。当 $B=1$ 时，积分绝对值仍为 $s_0G/(24\sqrt N)+o(N^{-1/2})$。对 $B=1-\cos(Lk)$，不妨令 $L>0$。记 (8) 左端为 $m_n$。Poisson 求和后每个 $m_n$ 替换为 $m_n-(m_{n+L}+m_{n-L})/2$。当 $g(n/N)\ne0$ 时，$L-n\ge 2N$，用 (8) 及 $m_{n-L}=\overline{m_{L-n}}$，主项中的 $r^n$ 换为
+\[
+ r^n-\frac12 r^{n+L}+\frac12 r^{L-n}\ge \frac12 r^n .
+\]
+余项仍一致指数小。所有主项同相且 $g\ge0$，所以
+\[
+ c_h N^{-1/2}\ \le\
+ \int\psi(p)B(p/N)\int|\sin(s_0N\omega)|\,d\nu_{p/N}(\omega)
+ \frac{dp}{2\pi}.
+ \tag{14}
+\]
+增大平移量时，仍直接用 (8)，主项常数相应减小并保持正值。
+
+令 $d_z(\omega)=\omega^2/(z^2+\omega^2)$。按 $|\omega|\ge z$ 和 $|\omega|<z$ 分开，有
+\[
+ |\sin(s_0N\omega)|\le 2d_z(\omega)+\sqrt2\,s_0Nz\,\sqrt{d_z(\omega)}.
+\]
+因 $\int\psi(p)B(p/N)dp/(2\pi)\le2M$，Cauchy–Schwarz 给 (14) 右端至多为 $2\mathcal D_B+2s_0Nz\sqrt{M\mathcal D_B}$。两项至少有一项不小于左端的一半，遂得 (13)。
+
+## 时间平均的输运下界
+
+在同一条链上取
+\[
+ I_x(t)=2\int_0^t \alpha_s(j_x)\,ds,\qquad
+ j_x=(\boldsymbol S_x\times\boldsymbol S_{x+1})^z,\qquad
+ D_L(t)=\tau[(I_L(t)-I_0(t))^2],\qquad
+ M_1(t)=\tau[I_0(t)^2]=4\sum_j |j|C(j,t).
+\]
+此处 $D_L$ 为相同时间演化下的差流方差。对所有充分大的 $T_*>0$ 和每个非零整数 $L$，
+\[
+ \boxed{\displaystyle
+ \frac1{T_*}\int_{T_*}^{2T_*}M_1(t)\,dt\ge c\,T_*^{2/5},
+ \qquad
+ \frac1{T_*}\int_{T_*}^{2T_*}D_L(t)\,dt
+ \ge c\,\min\{|L|,T_*^{4/5}\}^{1/2}.}
+ \tag{15}
+\]
+这里 $T_*$ 是时间窗长度，用来与平移算子 $T$ 区分。这提高了 [旧稿][separation] 的平均下界 $T_*^{2/9}(\log T_*)^{-2/9}$ 和间距下界，仍然只适用于时间平均。
+
+令 $F(k,t)=\int\cos(t\omega)\,d\nu_k(\omega)$。连续性方程给
+$(\alpha_t-I)q_0=(T^{-1}-I)I_0(t)$，所以 $I_0(t)$ 关于平移的谱测度乘上 $q(k)^2$ 即 $2(1-F(k,t))\,dk/(2\pi)$。零动量没有漏项，因为 $I_0(t)$ 均值为零，平移不动空间只有常数。于是
+\[
+ M_1(t)=2\int_{-\pi}^{\pi}\frac{1-F(k,t)}{q(k)^2}\frac{dk}{2\pi},
+ \quad
+ D_L(t)=4\int_{-\pi}^{\pi}
+ (1-\cos(Lk))\frac{1-F(k,t)}{q(k)^2}\frac{dk}{2\pi}.
+ \tag{16}
+\]
+用固定时间空间指数尾、守恒和
+$2\int (1-\cos(jk))q(k)^{-2}dk/(2\pi)=|j|$
+即得 $M_1$ 的空间求和式。积分中的非负性来自时间谱，未假定空间核处处非负。
+
+对时间平均有
+\[
+ \frac1{T_*}\int_{T_*}^{2T_*}(1-\cos(t\omega))\,dt
+ \asymp \frac{\omega^2}{T_*^{-2}+\omega^2}.
+\]
+这是因为两边在零处均二阶消失，非零处均正，且当 $|T_*\omega|\to\infty$ 时均趋一。对 $N\ge1$，由 $\psi$ 的快速衰减，
+\[
+ N \sum_{\ell\in\mathbb Z}\psi(N(k+2\pi\ell))\,q(k)^2
+ \le C_h/N,\qquad |k|\le\pi .
+\]
+将 (13) 的 $p$ 积分折回动量圆，再用 (16)，相应时间平均至少为
+\[
+ c_h N\,\mathcal D_B(N,T_*^{-1})
+ \ \ge\ c'_h\min\{N^{1/2},T_*^2 N^{-2}\}.
+\]
+对 $M_1$ 取 $N=T_*^{4/5}$。对 $D_L$ 取 $N=\min\{T_*^{4/5},|L|/4\}$，这给出 (15) 中所有足够大的间距。余下只有有限个间距。对每个固定 $L>0$，
+$I_L(t)-I_0(t)=(I-\alpha_t)\sum_{j=1}^L 2S^z_j$，区间源的生成元像为 $2(j_0-j_L)\ne0$。其非零频率谱质量严格正，时间平均由有界收敛趋于该质量的两倍。对有限个 $L$ 同时取下界，负间距用平移对称性即可。
+
+在 $|L|\asymp T_*^{2/3}$ 上，(15) 只强制 $T_*^{1/3}$ 量级，精确轮廓所对应的差流方差量级为 $T_*^{2/3}$。没有从上述结论推断空间二阶矩的幂次。
+
 [time]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-time-law.md
 [prior]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/finite-momentum-slow-gauge.md
+[separation]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/separation-current-bound.md
