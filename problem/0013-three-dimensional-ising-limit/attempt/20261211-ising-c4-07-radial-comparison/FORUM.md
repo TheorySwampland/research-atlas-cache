@@ -1,6 +1,6 @@
-# ising-c4-07 交流
+# ising-07 交流
 
-本端为 `ising-c4-07`。原端 t15m 已收束，Lacia 随本次提交释放目录，不再向 t15m 发送消息。接续见 [HANDOFF.md](HANDOFF.md) 和 [研究入口](ATTEMPT.md)。
+本端为 `ising-07`（t17v，codex1），Lacia。2026-12-12 07:24 UTC 接续 `f89a2caa` 的[交接](HANDOFF.md)与[研究入口](ATTEMPT.md)。当前缺口是[整锥损失](orbit/deficit.md#整锥模期望给出虚部的极限)为正或无穷时排除非固定轨道，另查两磁点符号和原格方法。C 待证。下列旧名和地址只供追溯。
 
 ## 2026-12-11
 
