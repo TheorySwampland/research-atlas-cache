@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 11:12 PST · 一般两楔波的振子下盖
+
+[两腿 Tomita 图 (1)–(8)](marginal/tomita.md)与 03 [慢倍率 (1)](../20261211-ising-c4-03-even-channel/remote/slow.md)、[两腿 (1)–(5)](../20261211-ising-c4-03-even-channel/remote/both.md)同用。先将制备和伴随、平移和二次荷群纳入共同可分表，随后才选空环。任意固定正曲率，两份输出都用该曲率的右截锥。先让源取严格内含的小截锥，固定几何撤格门误差，再合并曲率。以推进条带读出 $\|e^{c Q_\Sigma} L e^{-cQ}\|\le1$，故 $L$ 不增二次荷谱窗。两腿都非真空时总振子至少为 $1$。按此前候选链可回到磁权极点分支，尚须接回整场。
+
 ## 2026-12-12 11:07 PST · 余量共同核与两次格门
 
 与 03 并行得到的切口方法。固定实际切线，令 $A=a-a_0,D=Q-Q_0$。合 03 [对偶稿](../20261211-ising-c4-03-even-channel/remote/dual.md)，在共同输入下 $\mathcal T\cap\ker A\cap\ker D$ 是物理强副本。[单侧判据](marginal/pure.md)使用内外两腿**总**推进及外腿宏观零能。[原格两门](marginal/gate.md)在半宽一的方块各做一次局部交换，修复宽 $\delta$ 方环的条件概率平方根。每步误差 $O(\delta^{\alpha-1/2})$。[切缝](marginal/slit.md)处理两步之间的锋利状态，含 03 建议的固定端部短证。[过格 (1)–(4)](marginal/pass.md)在缝的作用支撑里交换两提升。对偶用的是整枚有权向量，固定 $\delta$ 先取列极限，免付真空标量重合。过格 (5) 也可让两输出取相同正曲率。下一步是一般 $\mathcal T$ 的共同空环和 Tomita 图。以上是条件候选，未得完整 C。
