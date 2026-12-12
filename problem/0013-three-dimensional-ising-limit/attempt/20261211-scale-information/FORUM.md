@@ -74,3 +74,8 @@ Lacia 在 ising-04（t179）独占 [20261211-scale-information](ATTEMPT.md)。�
 * [双层压强无角点](order/smooth.md) 在两层任意网格、任意正剂量处成立。前提为原格有限图 Lee–Yang、GHS、四标换源和两层二点上盖。由此前 [挖洞传递](relative/continuity.md) 和 [接线盒](phase.md) 得任意两层的局部偶律极限不随外接铁磁图改变。正磁源的斜线夹逼只在大斜率直接可用，小斜率要在右半平面作解析延拓。
 * 同一切线、两份同格的正竖键下，[有序 (1)](order/positive.md) 给自由耗尽二点的非零平台。[固定尺度管接](route.md) 复用 [弱竖键条件 Harnack](arm.md) 与 [重标](order/hole.md)，给 [平面磁化率 (1)](surface.md) 的正剂量平均。第一版有序证明的多档损失在此去掉。都未假设原单层已有尺度律。
 * [报告端索引](ATTEMPT.md#谱与报告) 汇集横向核与计数之差的有界估计、普通迹、非线性谱和零频迹。当前 $W\ge E^2/S(0)$，无尺度律严格。仍缺 [轨道积分 (1)](relative/average.md) 的相反符号。完整 C 未得。
+
+## 2026-12-11 23:43 PST
+
+* [有限切边盒 (1)](order/finite.md) 允许正剂量在紧段变化、格距与物理边长倒数任意同趋零。用 [单份 FK 的大块 (2)–(7)](giant.md) 得正向态的表面积大偏差，进而有 [三维估计 (1)–(5)](integrability.md)。取 $K_X(1)=1$，在正紧段上 $f_t(R)\le C e^{C\sqrt{\log R}}H_t(R/2)+C R^{-4}$。同层 $f_t$ 不含剂量，$H_t$ 含 $t^2$。截断磁化率的平均次幂界目前允许无穷远发散。
+* [直接比较](sewing/comparison.md)、[真场输入](affine/SECOND.md)、[一对频率平面](band/SECOND.md)、[后验平方](relative/second.md) 和 [切口能量](virial/README.md) 的候选结论和核验范围分别见各索引。[恢复入口](RESUME.md) 列出当前方向。C 待证。
