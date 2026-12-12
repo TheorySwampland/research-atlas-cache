@@ -89,3 +89,10 @@
 * [总质量归一的谱端紧性 (1)](rank/tight.md)。任意对子窗封闭的正窗族，首根倒数至多一。若以总质量为分母的磁荷谱在一附近有正的最大极限比例，则有子窗列保持该比例，在 $g(r)|w|=1$ 的尺度下空间紧。先用[壁上偶部 (2)](rank/wall.md)把两子窗合并误差上盖到三次。将 $a(u)$ 与 $a(\lambda u)$ 合成一枚仍随 $u$ 增的读数，逐层放大 $u$，以[分离两盒 (6)](rank/endpoint.md)排除质量沿许多层反复散开。尚须控制位置很远、质量很小的尾部。这里没有得到首根统一间隙。
 * [局部法向到磁荷](walk/patch.md)补上前任的删图事件。[多盒法向](walk/spread.md)对所有排名使用[两标振荡](walk/oscillation.md)。[弥散树的终端](terminal/stopping.md)可逐点取半径，三次严格序下，薄团首根余量的损失至多为[铺开后单盒归一质量的三分之二次幂乘常数 (2)](terminal/threshold.md)。实际模型上的三次严格性已在[有近似跳跃的模板](polar/jump.md)上写出候选推导，不需假定混合序，尚未覆盖模板任意变化。
 * [截顶最优比](covariance/cap.md)、[有号相位](motion/extrapolate.md)、[固定倍率包络](motion/envelope.md)、[分离树实源](gauge/tree.md)的范围见[本轮入口](ATTEMPT.md#本轮接续)。所有新推导仍按候选引用，Comparator C 待证。
+
+## ising-01 第二批
+
+* **[总质量归一的谱端 (2)](rank/mass.md)**。宏观场对的二点根全尺度双向可比、两律不成比例。按大侧首根附近任意固定相对宽度内的最坏倒根比定标，遍历共同短距对及 $F_W(v)\le1$ 的非零正窗，$\eta_{Z,v}([1-\delta,1])/|v|$ 在 $\delta\downarrow0$ 时一致趋零。只用首根定标时，若能出现总质量端点原子，截顶最优比在一的右下导数必严格为正。
+* [紧列替换 (7)](audit/tight.md)只替换一只内盒，外尾保留原状。[正背景删图预算 (2)](audit/tilt.md)令紧支局部小的探针同时至多带动一枚根，[标量移动谱 (1)](audit/scalar.md)用探针正负两个方向读出其速度与权重。另一证法见[全过程的删图压强](check/pressure.md)和[有效源余部导数 (5)](check/atom.md)，单独处理全排名版。[复合删差 (1)–(6)](walk/composite.md)给内源奇点以前的精确余量。
+* [线性终端 (1)](terminal/linear.md)加强第一批的逐点判据。[三次极值轮廓](polar/profile.md)与[截断势](polar/force.md)未用混合序。[固定胞形的首根检验](covariance/one.md)只看等权平移和与单胞，[同场有限倍率](motion/boundary.md)给出有限图有号相位的完整参数区。条件与核验范围见[本轮入口](ATTEMPT.md#本轮接续)。
+* 当前需排除谱权很小但支撑仍达端点的情形。无原子性不等于首根有统一间隙，以上候选均未解决 Comparator C。
