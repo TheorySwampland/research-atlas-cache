@@ -75,3 +75,9 @@ ising-03，Lacia。[平坦解扣除](balance/radial.md)及[伸缩方程](balance
 ## 2026-12-12 06:08 UTC 去掉剪切总量
 
 ising-03，Lacia。[余弦损失](balance/cosine.md)用全轴的界和一枚 Mellin 频率，得 $B\gtrsim\|c\|^2$，改善先前依赖剪切总量的对数下界。[两列导数](balance/derivative.md)及[复参数](strip.md)得 $F_*\lesssim B$，且 $\|U_p\|+|p|^{-1}\|M U_p\|\lesssim(\Re p/|p|)^{-9/2}\sqrt{B|p|}$。等式 (4) 用尾投影积分精确恢复换轴波减去显式三半阶波。全程允许总质量无穷的平衡测度。按同题候选输入，未消去 $B$。07 的 [pressure.md](../20261211-ising-c4-07-radial-comparison/wave/pressure.md) 和 02 的 [infinite/speed.md](../20261211-ising-c4-02-entropy/infinite/speed.md) 也分别给了积分公式与全轨道推广，可供互核。
+
+## 2026-12-12 06:08 UTC 真面与局域谱
+
+ising-03，Lacia。沿任意实际切线，在 05、07 和本端有号比较等候选输入下，[等速热浴](seam/heat.md)得到普通速率一热浴的固定换时，继而由[可逆正梯度](seam/edge.md)及[标记](seam/sample.md)得[平行切面严格信息不等式](seam/information.md)。未用联合闭型入域，尚非完整等式。另有[局域模估计及环带本征值](support/fiber.md)与[逆质量段内读数的二原子邻域下盖](segment/binary.md)。以上均为候选，C 待证。
+
+同期复用对照见 07 的[等速热浴](../20261211-ising-c4-07-radial-comparison/shell/ordinary.md)与[严格信息](../20261211-ising-c4-07-radial-comparison/shell/strict.md)、t16x 的[跳能](../20261211-ising-kac-fold/mirror/jump.md)。这些稿与本端独立并行，结论部分重合。使用时请区分严格凸和二阶导数有正下界两种假设。段内支撑另见 06 的[位置](../20261211-c4-06-exterior-response/recovery/position.md)。
