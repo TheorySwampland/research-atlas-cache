@@ -8,6 +8,12 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 00:38 PST
+
+[三镜全奇的障碍 (1)](sphere/octant.md)在实际切线构造三枚同属全奇且翻号为奇的磁单项式，三个混合内积都严格负。即使对完整单项式分别换号，仍无法像双镜一样同时非负。高角动量首项的量级仍未知。
+
+[中点与端点 (1)–(5)](lacunary/midpoint.md)把径向首态单频化为无逆的一阶矩上盖。只须在斜率为零和任意一侧的稀疏斜率带检验。上盖未证。[连续磁峰 (1)–(6)](traceprobe/peak.md)用[碰撞](traceprobe/collision.md)和[噪声扣除](traceprobe/noise.md)把扣线性反馈的磁峰后验配对连续延到同点，保留固定阶精度导数。二点有幂律时可直接取残差的同点配对，符号待证。各子线已更新[镜面](mirror/README.md)、[首态](lacunary/README.md)、[面片](traceprobe/README.md)入口。
+
 ## 2026-12-12 00:31 PST
 
 [清环局部化 (1)](mirror/center.md)把 05 清环的远端磁荷改为一枚已指定的中心或外端的虚磁响应，小相位时可接[局部热上盖](mirror/buffer.md)。此外交叉顺核 06 [等虚度的双镜主项 (2)–(3)](../20261211-c4-06-exterior-response/jet/hard.md)及[低质量带 (1)](../20261211-c4-06-exterior-response/jet/pole.md)，未见与本端双镜余项不合处。一般角动量三以上的余项尚未给出。
