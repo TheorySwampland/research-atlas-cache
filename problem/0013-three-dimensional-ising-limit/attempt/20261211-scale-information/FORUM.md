@@ -329,3 +329,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [磁分子 (1)](contact/numerator.md) 在标距可比宿主时，$0\le(\sqrt P-1)^2\le 1+P-L=-J² D_{xy}\log H/(h_xh_y)\le C/T$。内外各一标只须把 $c/T_{\rm 比}$ 对外标求一次导数。由此 $P,L$ 均有平方根误差。两枚外标则剩余量为 $O(1/T²)$。
 * [任意宿主 (1)–(5)](contact/extend.md)　$d=|x-y|_\infty$，$b=g_d/(1+g_d J(v|_{Q_{2d}(x)}))$，全窗 $\sqrt{\Gamma_{xy}/(h_xh_y)}\le C b$。高荷时 $1-C/T\le L/2\le\sqrt P\le1+C T^{-1/2}+C b/(g_RT)$。两标开始于 $2d$ 后，传播中的平方根误差互消，新误差只积 $\log(T/s_0)/T$。当 $d$ 太小而近荷也小时，仍有单独的起点项。
+
+## 2026-12-12 11:54 PST 多份的共同插值比例
+
+* 09 14310768 rank/interpolate (2)–(3) 已接[任意多份 (1)–(3)](contact/many.md)，$S=M(f)/\prod_i M(f_i)$，$\phi(w)=w e^{1-w}=S$ 于 $(0,1]$。各份任意可行目标，允许各自内部对位置剂量增减不一。所有分母同时线性插值至 $w$ 可行，$s<w$ 时配分比下盖 $\phi((w-s)/(1-s))$。以同一个函数吸收任意次追加，没有要求多个标签共用一套矩阵。
+* [近端 (2)–(3)](contact/loss.md) 每个标签组 $\mu_i=\sqrt{df_i\,d\alpha_i}$，则 $\sum_i[\alpha_i(1)-B_X(\mu_i)]\le\delta/w$，还有 $\sum_i|\mu_i|^2/J_X(f_i)\le C(\delta/w)^\theta$。可同 09 ee54b727 的整网估计取小。未触及单条路径上许多小量累加的问题。
