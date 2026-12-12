@@ -46,7 +46,7 @@ $$
 
 Choose $s$ sections from a complex basis of the second system independent modulo $J$ over the geometric generic field. Their products with a basis of the first system remain linearly independent modulo $V_m$. A relation specializes to a relation modulo $J$, so each first-factor coefficient is identically zero. This contradicts (3) by (2). The estimates do not depend on the hypothetical centre, which can vary with $m$.
 
-We include the base-locus transfer because a discrepancy estimate alone concerns a different linear system. Choose $m$ as above with generically finite map, and take a general $\Delta\in\frac1m|m(A-\tau E)|$. On a log resolution $p:W\to P$ of the system write $K_W+\Delta_W=p^*(K_P+\Delta)$. Use canonical representatives with $K_Y=0$, $K_P=2E$. The coefficient along a fixed or exceptional place over a centre dominant on both sides is
+We include the base-locus transfer because a discrepancy estimate alone concerns a different linear system. Choose $m$ as above with generically finite map, and take a general $\Delta\in\frac1m|m(A-\tau E)|$. On a log resolution $p:W\to P$ of the base ideal together with $E$ write $K_W+\Delta_W=p^*(K_P+\Delta)$. Use canonical representatives with $K_Y=0$, $K_P=2E$. The coefficient along a fixed or exceptional place over a centre dominant on both sides is
 
 $$
 1-A_Y(v)+v(\mathfrak b_m)/m-t\,v(E)<1.
@@ -58,7 +58,7 @@ $$
 K_W+B_W=p^*(K_P+\Delta)+G-N,
 $$
 
-where $G$ is effective $p$-exceptional, $N\ge0$ has no component dominant on both sides. The adjusted adjoint is big since $K_W$ is effective and the free part is big. The [BCHM ample model theorem](https://doi.org/10.1090/S0894-0347-09-00649-3) supplies a klt model $V$, an ample adjoint $D_V$ and on a common smooth resolution $r:S\to W$, $q:S\to V$ an equality
+where $G$ is effective $p$-exceptional, $N\ge0$ has no component dominant on both sides. The adjusted adjoint is big since $K_W$ is effective and the free part is big. The [BCHM ample model theorem, Theorem 1.2(2) and §3.6](https://doi.org/10.1090/S0894-0347-09-00649-3) supplies a klt model $V$, an ample adjoint $D_V$ and on a common smooth resolution $r:S\to W$, $q:S\to V$ an equality
 
 $$
 r^*(K_W+B_W)=q^*D_V+G_V
@@ -70,7 +70,7 @@ If the stable base locus of $A-tE$ has a component dominant on both sides, take 
 
 Globally, pull back sections of large multiples of $D_V$, add the multiple of $G_V$, descend to $W$, add the multiple of $N$, and remove the multiple of $G$ by pushing to $P$. This gives sections of the corresponding multiples of $A-tE$, since $K_P+\Delta\sim_{\mathbf Q}A-tE$. Near $z$ the exceptional factors cancel, so global generation on $V$ contradicts the putative base point.
 
-Finally take an ample $J=m'(H_1+H_2)-\lambda E$ on $P$ with $\lambda>0$. Apply the same result after subtracting a sufficiently small rational $\varepsilon J$ from $A-tE$, using the strict margins. Resolve the stable base ideal of a divisible multiple by $w:M\to P$, also keeping the transforms of $E$ normal crossing. This is unchanged off the base locus. Write $w^*(A-tE-\varepsilon J)=M_0+G_0$ with $M_0$ semiample and $G_0$ effective. Take $T\ge0$ exceptional with $-T$ relatively ample for $w$. Then $M_0+\varepsilon w^*J-uT+H_1+H_2$ gives (1) for $u>0$ small, with $a=a_0+1$, $b=b_0+1$ and $Z=t(w^*E-F)+G_0+uT$. Volume monotonicity gives the bound $20a^3 b^3 l^2$.
+Finally take an ample $J=m'(H_1+H_2)-\lambda E$ on $P$ with $\lambda>0$. Apply the same result after subtracting a sufficiently small rational $\varepsilon J$ from $A-tE$, using the strict margins. Choose a divisible multiple realizing the stable base locus set-theoretically and resolve its base ideal by $w:M\to P$, also keeping the transforms of $E$ normal crossing. This is unchanged off the base locus. Write $w^*(A-tE-\varepsilon J)=M_0+G_0$ with $M_0$ semiample and $G_0$ effective. Take $T\ge0$ exceptional with $-T$ relatively ample for $w$. Then $M_0+\varepsilon w^*J-uT+H_1+H_2$ gives (1) for $u>0$ small, with $a=a_0+1$, $b=b_0+1$ and $Z=t(w^*E-F)+G_0+uT$. Volume monotonicity gives the bound $20a^3 b^3 l^2$.
 
 ## A metric estimate
 
