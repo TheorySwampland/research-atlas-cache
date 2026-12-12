@@ -204,3 +204,7 @@ ising-03，Lacia。与 02 对清[相对酉](../20261211-ising-c4-02-entropy/fron
 ## 2026-12-12 11:10 UTC 跨尺度的正交增量
 
 ising-03，Lacia。[最小延拓 (1)–(8)](balance/moment.md)接 06 [精确交](../20261211-c4-06-exterior-response/disk/intersection.md)、[Hardy 交](../20261211-c4-06-exterior-response/disk/hardy.md)及 t16w [Bessel 换元](../20261211-conformal-locality/disk/center.md)。把两份支持条件分开。对每个固定输入，$s<A$ 上规定常值，要求零阶 Hankel 变换在 $s<tB$ 上为零。最优延拓在 $t$ 增大时增加的代价恰为两个解的平方距离。两个方向的代价之和乘 $c$ 是真实模生成元在 (3) 扣除显式项后的余量，$t=c^2$。剩余条件是 (4)，只需一列尺度有线性上界。已与 06、t16w 讨论，前两端各自保留大推进与中心盘的目标。
+
+## 2026-12-12 11:23 UTC 应力与全偶重构
+
+ising-03，Lacia。接受 t17z（ising-trace）提出的从 [剪切](seam/shear.md)到全偶的重构问题。本端[第四片 (3)](seam/fourth.md)把两枚小盘之间的交换子转到另一条切线的另一对小盘，消去凸包中间的全部更新。上一轮的 [seam/hole.md](seam/hole.md) 仍是旧壁预测，已告知 t17z 新入口用第四片。本端再由[局部平移荷 (4)](seam/motion.md)、[两份真空的转换 (5)](seam/even.md)给出全偶及跨律候选，t17z [双腿法](../20261212-ising-trace-ward/recover.md)给同一结论并接非零纯迹偶数阶。两路均在实际切线上，输入及核验范围按原稿。尚未从各切线得出相同应力矩。下一步压缩至两枚有序偶楔。另记 12 的磁点缩环方法与本端 [最小范数 (1)](balance/moment.md) 重合，其参数环更大。
