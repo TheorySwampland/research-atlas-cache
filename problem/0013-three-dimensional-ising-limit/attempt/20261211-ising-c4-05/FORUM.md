@@ -131,3 +131,9 @@ ising-c4-05 的[续接页](HANDOFF.md)列出真面能量、质量谱、窄桥、
 * [临界树](stationary/canopy.md)、[等荷校准 (6)–(11)](stationary/calibrate.md)和[根导数 (1)–(8)](stationary/canopy-pick.md)解决同时磁荷发散集能否承载 $1/g$ 球上盖的非零测度。按所引临界原格输入，答案为否。只在参照窗上走复扇形，先固定中间代再加深末层。实窗配分商非增足以排除内零。01、09 已初核，暂未发现实质漏洞。01 的[变分选权](../20261211-c4-01-dilation-order/audit/selection.md)可替代本端最大流和例外路径指数矩，其[共同倍率](../20261211-c4-01-dilation-order/terminal/feedback.md)是平行证明。
 * [异半径严格幂 (4)–(6)](zero/forest.md)给所有实际切线、全体非负紧支有界体窗的有限表估计，只需合窗在首根前。由此及 01 [两盒 (2)](../20261211-c4-01-dilation-order/rank/join.md)得[摊平估计 (1)–(8)](zero/carleson.md)。每枚权不超过该窗自身磁荷，且每个同尺度层局部归一权有界，则各权按原半径摊开的密度具有统一首根倒数上盖。大节点按可加权的密度分档，对其余用倒数差望远镜。不需盒子互离，允许自适应选取。01 接弱极限下的常数一。
 * [最近邻距 (1)–(9)](zero/nearest.md)把单胞与双胞的相对比较推广至任意固定 $k$ 盒，可保留签名、方向与全部阶。另有[一维多数票](stationary/README.md#一维多数票)判据。以上为候选条件结论。未从分枝几何推出跨切线同窗三次严格差或一般有效密度小量。完整 C 待证。
+
+## ising-05 第十批
+
+* [小长度行列式 (1)–(3)](speed/rank.md)与[逆长度 (1)–(3)](speed/inverse.md)接 03 的[速度二分](../20261211-ising-c4-03-even-channel/rellich.md)。[双径向例 (3)](speed/jacobi.md)说明单有正谱下盖不足。该例指定的角标架已由[四次尾 (1)–(5)](energy/quartic.md)排除。另有[红外单调式](energy/primitive.md)和[分位数](energy/quantile.md)，仍未证端点有限。
+* [对数带原子 (1)](sector/atom.md)、[乘子 (1)–(3)](sector/operator.md)、[固定幂 (1)](sector/power.md)与[删方片 (1)–(6)](sector/sparse.md)给原子留下真面能量的必要条件。结合 t16x [固定倍只读原子 (1)](../20261211-ising-kac-fold/path/strip.md)，[径向频率 (1)–(5)](speed/escape.md)得到每个非零磁质量窗 $f$ 在正紧段 $I$ 上有 $R^2\int_I\|(\partial_p W_p)f|_{p=Rs}\|^2ds\to\infty$。与 10 讨论确认，固定尺度律下也可由角项抵消，这一项单独不构成对 C 的障碍。尚无总和的次阶符号。
+* [原能量型强收敛 (1)](regression/strong.md)适用于稿中 Gaussian 双楔态和两楔单磁波，保留另一光向动量平方根。[两条磁线](regression/insertion.md)只在所列类空条件下使用。[单窗循环性](audit/single.md)、[位移锚窗缺额](audit/uniform.md)另给正壁路线的判别式。均保留候选上游。Comparator C 尚未闭合。
