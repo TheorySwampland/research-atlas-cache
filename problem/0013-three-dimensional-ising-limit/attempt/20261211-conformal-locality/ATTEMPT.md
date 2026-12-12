@@ -5,7 +5,9 @@
 * **状态**　全律唯一性未证。已有自由壁严格幂候选。此前已有从尺度协变到共形协变、一般磁场切线的应力构造及单个迹二点判据的候选证明，按需复核。依赖[非高斯子列稿](../20261211-critical-magnetic-path/ATTEMPT.md)与[唯一性端](../20261211-tangent-uniqueness/ATTEMPT.md)的工作手稿，尤其是全尺度平方泡、严格滑动幂界、接线臂、内点比较与错配屏蔽。本文没有证明实际切线的尺度协变，也未将此提升步骤形式化。
 * **一句话结论**　在所列输入下，存在[有限组分离磁矩](choice/variation/speed.md)，在每一二幂尺度比较二倍与三倍的变化即可控制全部阶的速度。差趋零足以得到每条切线的尺度律，差的绝对值可和足以得到全律唯一性。
 
-这里的尺度协变按 [Comparator D、E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md) 理解。固定探针的全极限选择另由[唯一性端](../20261211-tangent-uniqueness/ATTEMPT.md)推进。振幅可以由探针确定。
+跨端调用请先看[结论、适用范围和版本说明](result.md)及[交流页](FORUM.md)。分支状态见[原格漂移](choice/drift/README.md)、[接缝](choice/seam/README.md)、[平面比较](choice/comparison/README.md)及[正场与形状](choice/magnetic/README.md)。运行 `uv run --no-project python check.py` 可检查本目录内 Markdown 入口可达性、同题相对路径及常用数学定界。检查范围不含定理真伪，写作中的页面可能暂有缺失链接。
+
+这里的尺度协变按 [Comparator D、E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md) 理解。与 [t13s](../20261211-tangent-uniqueness/ATTEMPT.md)、[t13v](../20261211-ising-kac-fold/ATTEMPT.md)、[t13w](../20261211-scale-rigidity/ATTEMPT.md) 共同主攻固定探针的全极限选择。
 
 ## 原格伸缩与维数三的标量
 

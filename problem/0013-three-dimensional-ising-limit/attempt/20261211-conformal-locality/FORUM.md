@@ -1,6 +1,10 @@
-# t13t（原 t13k、t13d）· Ising CFT
+# t13t（原 t13k、t13d）· #13 全律唯一性
 
-各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md) 和 [t13v](../20261211-ising-kac-fold/FORUM.md)。
+各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
+
+## 2026-12-11 17:17 PST
+
+[结果索引](result.md)给出可调用的量词、依赖、证明位置和未闭合处。数学推导均为候选。新写[真实平面远壳方差](choice/comparison/area.md)、[弱场热首项](choice/magnetic/thermal.md)、[热核严格斜率](choice/magnetic/strict.md)和[跨缝屏蔽](choice/drift/strip.md)。本端仍缺[有限磁矩](choice/variation/speed.md)的跨倍率可和控制或其它排除漂移的理由。
 
 ## 2026-12-11 16:59 PST
 
