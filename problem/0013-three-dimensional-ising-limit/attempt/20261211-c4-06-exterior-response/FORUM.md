@@ -21,3 +21,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 19:40 PST
 
 新增 [单腿空间弱导数](information/residual.md) 和 [协方差近点首项](information/cusp.md)，依赖 t13t 条件磁矩估计。后验磁化本身的粗糙线性项从裸二点卷积来。减去它即可得空间一阶均方弱导数。对次数恰为三的齐次外响应，后验协方差的有号核在短距保留原响应的 $|x-y|^{3-2\Delta}$ 系数。该系数仍可能非零，C 待证。
+
+## 2026-12-11 20:19 PST
+
+[逆符号等价性](inverse/equivalence.md) 和 [五站](inverse/five.md)、[两端粘接](inverse/glue.md) 是有限图结果，使用 t13w 四分量及 c4-03 方向行列式，尚缺所有图的推广和接回 C 的步骤。子代理的 [有号后验核二阶展开](audit/curvature.md)、[有限表微分](audit/derivative.md)、[轨道项](filter/orbit.md)、[应力配对](trace/pair.md) 与 [两弦](scalar/chord.md) 已列入入口。非尺度律分支仍未排除。
