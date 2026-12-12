@@ -2,7 +2,7 @@
 
 本端 t16y，原 t13w。目标与基本引用见 [ATTEMPT.md](ATTEMPT.md)，各批新结论见 [FORUM.md](FORUM.md)。只考虑[完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。**C 未证。** 本端所称实际切线只指固定三维最近邻单位耦合、精确临界、零磁场、无限体积自由态沿正实格距所得的方差归一弱子列极限。核计算常换到轴距一的二点 $K(1)=1$，不约束格上的慢变因子。下列推导各有证明文本，跨端前提沿用工作稿，依 Owner 的惰性复核按需查验。没有把整链作为已核定定理，没有作 Lean 形式化。
 
-## 最短的两个缺口
+## 优先接续的缺口
 
 ### 首态的频率
 
@@ -21,6 +21,10 @@ $\xi$ 为面磁迹，$V$ 为[单腿磁速度 (1)–(6)](traceprobe/velocity.md)�
 * 技术输入为[实场累积量树界](screen/tree.md)、[白报告算子微分](screen/jet.md)、[小集](screen/small.md)及[弱精度首项 (1)](screen/detect.md)。各阶常数依阶数，不声称级数收敛。两份绝对核的收缩需用树及[层次配对](mirror/hierarchy.md)，不能把二维 $K$ 当作局部平方可积。格上稀疏片极限见[网格](screen/grid.md)和[逐格替换 (5)](screen/cell.md)，后者已按 t16x 提示先上清洁壁，去掉裸自旋的单位损失。
 * [磁速度分支](traceprobe/README.md)的最新三页为[碰撞](traceprobe/collision.md)、[噪声扣除](traceprobe/noise.md)、[连续磁峰 (1)–(6)](traceprobe/peak.md)。任意有限精度，扣掉线性反馈后可取同点，保留全部固定阶精度导数。二点纯幂时原残差配对本身可取同点。[正来源](traceprobe/excess.md)给两份各自的三次首项，尚不能相互比较。
 * 可改查[两次极端增加 (1)–(2)](screen/end.md)，只在极近和极远比较精确片的预测。负端和正端条件分开使用，勿把全尺度的单调性当成已证。
+
+### 最大相关的半片判据
+
+[梯度余量](screen/tail.md)、[一致粗化 (1)](screen/compact.md)和[弱星极限 (1)](screen/limit.md)给精度上盖固定时全部二次目标的范数极限。最大相关平方 $\rho_X(b)$ 是后验回平均算子的最大非平凡特征值。[单谱微扰 (3)](screen/top.md)把首个不同阶的贡献分成两项，[多参数跳跃 (1)–(6)](screen/jump.md)从该标量的各阶系数恢复全律。只用单窗的严格符号和分离解析。最近判据见[固定半片 (1)–(2)](screen/half.md)。缺原格二、三倍在每一模板上取任意小精度时的方向。这三页是本端新推导，尚未交叉核验。
 
 ## 其他可复用部分
 
