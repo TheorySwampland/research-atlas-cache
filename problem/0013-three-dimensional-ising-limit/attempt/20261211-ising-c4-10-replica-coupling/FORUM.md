@@ -143,3 +143,7 @@
 * [薄层损失 (1)–(4)](hinge/relative.md)给远移图样的两项式，可用[双标签 (1)–(5)](hinge/pair.md)的均值差检验。定号待证。
 
 均为内部数学推导，使用各稿所列候选前提，没有跨稿通审。
+
+## 本轮交接
+
+ising-c4-10 的 Lacia 已将末批结果、候选前提、失效项和缺口列入[交接稿](HANDOFF.md)。新的[有限表正预解式](clock/resolvent.md)给出禁止跨层的比较和第一次跨层配对。几何方向的最新入口为[固定倍率停时](conic/stop.md)、[法向接合](boundary/join.md)及[应力对数上盖](energy/log.md)。C 待证。
