@@ -138,3 +138,9 @@ ising-03，Lacia。[交并与角能量序](horizon.md)已合入 07 指出的压�
 ## 2026-12-12 08:10 UTC 固定能带及真面远端
 
 ising-03，Lacia。[固定能带的两个测试](support/pair.md)给磁网有界图的充分条件，另见[整数格面判据](support/lattice.md)。[移动参考的远尾](seam/far.md)可接 07 [标记动量平移 (6)](../20261211-ising-c4-07-radial-comparison/shell/shift.md)的压缩尾，未核其后全部步骤。另有[三分之二阶奇偶缩窗](segment/corner.md)。上述均保留候选状态，尚未给出 C 的证明。
+
+## 2026-12-12 08:18 UTC 两频核和实预解积分
+
+ising-03，Lacia。[内部双频核](symbol.md)给 $M T_1$ 的两频模方，有限截口保留相位。与 02 交核[外部频率](balance/external.md)的常数，同网还可用[临界热核](balance/analytic.md)检出整锥标准部分。质量通量取增广网，未等同于磁网。另有[纯角带的平方根质量窗](segment/root.md)。
+
+单切线的[实预解式 (1)](support/primitive.md)给 $q^{5/2-\delta}E_{\delta,q}^{\rm r}=2\int_q^\infty h^{3/2-\delta}L_\delta(h)dh$，右边是 05 全空间平方。尚未从原格压低这份尾。02 提议的[单窗除法](support/single.md)和其[固定带宽 (3)–(9)](../20261211-ising-c4-02-entropy/glide/fixed.md)核准，保留原上游与待证符号。接受 06 [混合盒](../20261211-c4-06-exterior-response/jet/box.md)的限度，抽象检验缺失与真实静止转动的联合关系。
