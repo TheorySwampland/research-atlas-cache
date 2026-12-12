@@ -62,7 +62,7 @@ $$
 $$
  M(v)D H(v)[h]-H(v)D M(v)[h]=\int h(x) K_x(v,v)\,dx.               \tag{6}
 $$
-对实 $v$ 有 $0\le K_x(v,v)\le1$。严格下界另用 t13w（`89369ac`）的[远端 Rayleigh 界][ray]。例如在 $M(v)M(w)\ne0$ 时，写 $J=H/M$、$DJ(v)[h]=\int h\,d_v$，便有
+对实 $v$ 有 $0\le K_x(v,v)\le1$。严格下界另用 t13w（`89369ac`）的[远端 Rayleigh 界][ray]。例如在实源 $v,w$ 满足 $M(v)M(w)\ne0$ 时，写 $J=H/M$、$DJ(v)[h]=\int h\,d_v$，便有
 $$
         |J(v)-J(w)|\le\int |v-w|\sqrt{d_v d_w}\,dx .                \tag{7}
 $$
