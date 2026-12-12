@@ -16,7 +16,7 @@ $$
  \boxed{\qquad
      \sup_{t\in\mathbb R}
        \frac1Q\int_Q^{2Q}
-         |P_+|\partial|^\rho U_{i,q}(t)|\,dq
+         \left|P_+|\partial|^\rho U_{i,q}(t)\right|\,dq
                       \le C_\rho Q^{\gamma-1/2}.
       \qquad}                                                       \tag{1}
 $$

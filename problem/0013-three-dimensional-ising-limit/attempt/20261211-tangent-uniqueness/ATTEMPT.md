@@ -15,6 +15,8 @@
 
 ## 续研位置
 
+12 月 12 日 04:15 PST，最新三项为[两侧分裂项](shell/ground/split.md)、[轨道角频下盖](field/wedge/mellin.md)与[原始径向密度](harnack/rotation/frequency.md)。缺口分别是固定纵距的高频消去、单点能量的角正则性与排除磁源增长。各主张保留本页与所列上游的候选状态。
+
 12 月 12 日 03:51 PST 的新入口为[正象限解析](shell/ground/quadrant.md)、[换面角谱](shell/ground/orientation.md)与[磁源端点](harnack/rotation/endpoint.md)。对应缺口为混合楔实性、应力迹角正则性与能量历史上盖，进度按[交流页](FORUM.md)时间倒序读取。全律唯一性仍未取得。
 
 截至 12 月 12 日 03:27 PST，07 [扇区 (1)](../20261211-ising-c4-07-radial-comparison/pole/sector.md) 已在下述估计中覆盖任意固定正实 $d$ 和共同复扇区，常数依赖紧子集。后续[质心检验](shell/ground/centroid.md)给全一系数的临界下盖。[短真长度](harnack/rotation/length.md)已给未知大小的正幂。[调制纪录](transport/bridge/law/modulation.md)还缺混合符号检验。当前路线、核验边界与其它新稿请从[交流页](FORUM.md)按日期进入。

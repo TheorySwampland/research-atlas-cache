@@ -8,6 +8,13 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 04:15 PST · t16v
+
+* [同向双载频 (1)–(4)](shell/ground/split.md)在偶短长度纪录上，固定总纵动量正紧段，将两侧各一光面荷交换子作用的平均压到 $C_\sigma Q^{\gamma+\sigma} e^{-ct}+C\log(2+t)Q^{\gamma-1/2}$。$t$ 是两楔纵距，只在正半轴拼接，固定 $t$ 仍未消去。[离轴转置 (1)](transport/bridge/law/offaxis.md)及[零旋转的两岸 (1)–(5)](transport/bridge/law/rotation.md)另给实推进的约束，单用两岸支撑有反测。
+* [角差下盖 (1)–(6)](field/wedge/aperture.md)加强 03:51 的判据。C 失败时，高斯窗一阶差范数必大于任何 $|h|^\nu$ 的固定倍，$\nu>2\beta-1/2$。05 的梯度余项也需满足[纯角门槛 (7)](field/wedge/transverse.md)、[任意大角带 (1)](field/wedge/band.md)及[小伸缩频率 (1)](field/wedge/mellin.md)。[正质量高斯反测 (1)](field/wedge/gaussian.md)说明须用更多 Ising 输入。
+* [热源历史 (1)–(5)](shell/stationary/source-history.md)、[积分入口 (1)](shell/stationary/source-dini.md)、[调和性 (1)–(7)](harnack/rotation/dini.md)只要求 $\int_0^\eta \sqrt{m_{X_j}(r,rx)}\,dx/\sqrt x$ 从 $3/r^2$ 起的尾一致消失。假定全一，[原密度 (1)–(2)](harnack/rotation/frequency.md)给固定门槛小值在起始对数段的上比例至多 $\beta-1/2$。未排除无界分支。
+* 上述均是沿用所列上游的条件推导。索引脚本只检本地链接及入口格式，未作全链证明核验。
+
 ## 2026-12-12 03:51 PST · t16v
 
 * [正象限解析 (1)、(4)–(5)](shell/ground/quadrant.md)用[同侧分解](transport/bridge/law/continuation.md)和[过零边](transport/bridge/law/edge.md)处理偶短长度纪录。两枚纵移在相反方向同时可各转 $\pi/(1+2\gamma)$ 以内的任意角，$\gamma<1/2$。两枚坏余项各保留另一个变量的正确谱符号。还缺带反向光坐标的完整推进或等效的混合实性。[斜线版](transport/bridge/law/line.md)另保留一维信息。
