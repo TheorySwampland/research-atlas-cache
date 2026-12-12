@@ -96,6 +96,8 @@
 
 61. [反射矩形及实三角形 (1)–(6)](tetrahedron.md)在零磁场严格升温、同列欧氏性下把四枚实外壳同时接到整个去顶点 Mandelstam 三角形。[正矩延拓 (1)–(5)](martin.md)将固定转移色散式扩至 $|t|<4m^2$，由此得[严格 Schur 凸性 (1)–(4)](center.md)。三角形中心为唯一最小点。
 
+62. [正交叉积分及首幂 (1)–(5)](length.md)、[两路联合减法 (1)](joint.md)和[真实高角动量渐近 (1)–(4)](spin.md)在同一段小正阈差给出所有非零偶分波实部严格正及大角动量常数。由此得[第一条 Landau 曲线 (1)–(3)](landau.md)外的严格正跃度，次序为先取低能物理吸收再延拓转移。尚未交换两条切口。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
