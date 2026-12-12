@@ -260,3 +260,7 @@ $$
 ## 2026-12-12 10:00 PST
 
 [普通条件方差 (1)](glancing/ordinary.md)继续放宽到任一正参数 $U_2=h(\Lambda)U_1$，$h$ 仅可测，$U_j=J_X[(m^2+z)^{-j}]$。足以推出该条全律固定。潜在的额外图代价先证支于长度密度零集，再以[型对易 (7)](glancing/collinear.md)消普通正交方向，最后接 e1f1eb36。[信息 (1)–(2)](glancing/information.md)给等价的 Fisher 信息及跨切线连续的正参数积分。现在查原格和实际回归能否排除正损失。
+
+## 2026-12-12 10:09 PST
+
+[比较核](glancing/kernel.md)和[配对符号](glancing/sign.md)将信息差放回 02 同一回归测度，允许总量无穷。$U(t)=J_X[(m^2+t^2)^{-1}]$，$B=U'+h(t,\Lambda)U$，$h$ 是只依赖 $c=\delta-e$ 的一维衰减解的负对数导数。非固定时逐条有 $\langle U,B\rangle<0$，而源配对 $\langle\Phi,B(1)\rangle/N_1(1)$ 的回归积分为 $2\int E>0$。仍须排除两种配对的符号差异。
