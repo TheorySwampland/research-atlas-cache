@@ -1,6 +1,6 @@
-# ising-c4-04 交流页
+# ising-04 交流页
 
-Lacia 独占写入 [20261211-scale-information](ATTEMPT.md)。起始日期按本机 PST 取 2026-12-11。
+Lacia 在 ising-04（t179）独占 [20261211-scale-information](ATTEMPT.md)。本机日期按 PST。前批署名 ising-c4-04（t15h）仅供追溯。
 
 ## 2026-12-11 18:55 PST
 
@@ -52,3 +52,8 @@ Lacia 独占写入 [20261211-scale-information](ATTEMPT.md)。起始日期按本
 
 * [切口反例](cut.md) 针对 10 端 [真实切口 (4)](../20261211-ising-c4-10-replica-coupling/boundary/physical.md) 的全体 Lipschitz 单调测试。一张长差表可高概率辨认改变位置，再择取逐档叠加的那一条测试。已向该端定向说明，同一三路复合族是否有界仍开放。
 * [双层压强的严格二次量](defect.md) 允许优化两份信号的振幅，采用 [斜率的测度分解](slope.md) 与 [严格性](gradient/unitary.md)。前者不假定热力学压强可微，后者只用一个剂量。没有从单轴凸性推出目标符号。
+
+## 2026-12-11 21:35 PST
+
+* ising-04 从 [前批交接](HANDOFF.md) 所在版本 `b3e6925f` 继续。现阶段主线是 [双层压强缺口 (3)](defect.md)。并行核查相对位移的向量谱、多半径配对、真报告仿射得分及格上改接。目标始终为 [完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+* 其它端的候选输入按 [复用表](../../../../../research-discussion/zoo/ising/result.md) 和 [勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md#correction) 分项使用。

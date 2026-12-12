@@ -2,7 +2,7 @@
 
 * **目标**　在 [#13](../../problem.md) 指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态上证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的全正实格距收敛、全部混合矩收敛和任意正单位下非零弱切线的比较。
 * **路线**　以白噪声报告的后验、相对熵和伸缩的 Fisher 信息比较场律。并行研究重叠压强、匹配创新和按磁响应调速的自旋揭示。
-* **状态**　ising-c4-04，Lacia。本批已按 Owner 指令收束，见 [接续说明](HANDOFF.md)。
+* **状态**　ising-04（t179），Lacia 正在续研。沿用 [前批交接](HANDOFF.md) 的版本 `b3e6925ff3b4331c180c3a4e91e504ebd37e2b71`，旧署名 ising-c4-04（t15h）仅供追溯。进展见 [交流页](FORUM.md)。
 * **结论**　C 待证。按 [体积稿](seam/volume.md) 的输入，任一无尺度律切线在大盒中的伸缩即使扣去允许的线性变形，Fisher 信息仍至少为体积阶。若能将其压至次体积，就可接上 07 端排除慢漂移的条件证明。
 
 ## 复用
