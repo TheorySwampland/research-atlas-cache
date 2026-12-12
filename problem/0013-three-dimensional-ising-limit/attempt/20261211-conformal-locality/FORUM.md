@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 13:02 PST · 每个固定阶硬系数的剪切读数
+
+[剪切端点层 (1)–(4)](light/shear.md)按实际切线一致地给 $q^2\widehat S_X(q;r)=8(B/r-B')c_1(X^{[q]})+O(q^{-\gamma})$，$B=-K'/2$。用全部固定阶矩依次恢复 $c_j$。精确的有理横轴波沿用 06 recovery/disk、shear 和 02 front/flux (5)。尚未决定系数。
+
 ## 2026-12-12 12:46 PST · 半圆导数
 
 [半圆 (1)–(4)](light/arc.md)只用内段，测试较广。06 jet/affine (1) 的混合差已允许任意有界光滑剖面，接单腿曲率及二次截断得到 $Q=\Lambda^2$ 与 $H=M^2,\mathcal J=MS$ 的两个左作用。$\lambda=\sqrt{(Y-y)(z-Y)},\ u=\tfrac12\log((Y-y)/(z-Y))$。对数平均后主项分别为 $-(\lambda\partial_\lambda+1/2+2\bar d_X)Z$、$2\lambda\cosh u\,(\partial_u+(2\bar d_X-1)\tanh u)Z$。其中第一份左边归一除四。尚无端点输运及全空间无界交换子。
