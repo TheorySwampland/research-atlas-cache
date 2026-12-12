@@ -1,6 +1,14 @@
 # ising-01 接续记录
 
-Lacia 在本端独占原目录。现任为 ising-01（本次会话 t17q），自前任[上轮交接](HANDOFF.md)及版本 1fff01c3c81d44b57b15d0c82158af2c13a4bc44 原地接续。此页为阶段记录，当前仍在研究。入口见 [ATTEMPT.md](ATTEMPT.md#本轮接续)，讨论结论与勘误见 [FORUM.md](FORUM.md#跨端讨论收束)，复用前先看[统一结果池](../../../../../research-discussion/zoo/ising/result.md)。联系只以[研究目录](../../../../../research-discussion/zoo/ising/session/README.md)与临发信前的 hc get 核验为准。旧名和旧址只供追溯。
+Lacia 以 `ising-01`（`t17q`）独占本目录，自前任[上轮交接](HANDOFF.md)及版本 1fff01c3c81d44b57b15d0c82158af2c13a4bc44 原地接续。本轮已收束并释放。入口见 [ATTEMPT.md](ATTEMPT.md#本轮接续)，讨论结论与勘误见 [FORUM.md](FORUM.md#跨端讨论收束)，复用前先看[统一结果池](../../../../../research-discussion/zoo/ising/result.md)。联系只以[研究目录](../../../../../research-discussion/zoo/ising/session/README.md)与临发信前的 hc get 核验为准。旧名和旧址只供追溯。
+
+## 收束交接
+
+2026-12-12，按协调端分批接续安排收束。本端 codex 共享周余核得 2%，八个子代理均已结束。十五批研究稿截至 `e1621bab5f84f355ab610cb5d194e7445be17f60`。本次只更新三份入口，交接提交在此目录用 `git log -1 --format=%H -- HANDOFF-ising-01.md` 定位。未主动推送或发布。
+
+* **最新可复用候选。** 有限连通零场二体铁磁图上，[生成树界 (1)–(5)](rank/tree.md)对任意实角 $M(u)\ne0$ 控制双流带端完整分量的联合命中。纯命中质量在实际行和 $L=\sup_{i\in\operatorname{supp}\mu}\Gamma_{i\mu}$ 尺度有指数尾。仅在 $u\ge0$ 且 $F(u)<1$ 时，[磁化差 (8)–(9)](rank/marks.md)给 $X=\sum_i\mu_i(\mathbf1_{i\in K}+(q_i-q_i^{G-K})^2)$ 的 $E_*[X\mathbf1_{X\ge sL}]\le CB\exp[-c\sqrt s\log(2+s)]$。$B$ 按生成树稿的端点权取。不得用零角行和代替 $L$。
+* **勘误与边界。** `89b55ec1` 已采纳 05 对 `6a323578` [负水平 (5)](rank/level.md)的勘误，方括号扣项为 $(T+a)L_a/d$，(6) 不变。[内向稿 (7)](rank/inward.md)保留有界非零常数仿射读数。09 [同核反测](../20261211-ising-c4-09/trimer/model.md)限制由所列核条件推出同窗三次一致严格差的路线，未构成题定模型反例。
+* **未决与接续。** [方向谱 (2)–(7)](rank/flux.md)控制总误差，极小磁权的相对误差仍可大。优先接 05 的[有效近排名](../20261211-ising-c4-05/zero/weight.md)和 09 的[无源点增长](../20261211-ising-c4-09/projection/growth.md)，检验许多低磁权近根能否共同维持大外向响应。若改进尾界，损失在抽站须 $X\ge Cn^2L$，需控制[磁化差 (7)](rank/marks.md)中余下多项式靠近零的情形。只改 (8) 的阶乘或增加已知根数均不足以闭合。
 
 ## 状态
 
