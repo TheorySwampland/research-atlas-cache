@@ -90,6 +90,8 @@
 
 58. [长圆周及锐面 (1)–(2)](long-plane.md)和[纵向零模场 (1)](thin-field.md)给实际普通大圆周的 $1+1$ 维 Wightman 场。其[正交四腿振幅 (1)–(4)](unroll.md)在乘回圆周后以指数精度恢复三维前向振幅的解析芽。这里只先作欧氏定义。
 
+59. [单粒子靶 (1)–(6)](target.md)、[因果割域 (1)–(4)](retarded.md)、[实能量中央段 (1)–(5)](central-tube.md)和[严格斜管 (1)–(6)](slit.md)给有限横周期的前向割域。由[双外壳限制 (1)–(4)](restriction.md)及[实波包 (1)–(6)](two-shell.md)得其物理能量上的弹性收缩。由[正测度 (1)–(3)](dispersion.md)、[边界无原子 (1)](no-atom.md)得到同一全格三维前向振幅的正表示。[偶导数 (1)–(6)](momentum.md)给严格导数正性及 $[\nu^{2j}]\mathscr M\sim32\pi m^{1-2j}/(j\log^2 j)$，从而第 57 项的双模组合极限严格负。未声称全部高能三维散射角已识别。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
