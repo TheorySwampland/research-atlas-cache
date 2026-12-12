@@ -7,6 +7,10 @@
 * [t13v 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t13w 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-11 17:32 PST · t13v
+
+[单点外读数](pivot.md)和[两点弱键](contact.md)只接外站，不动各原格单独边际。后者 (4) 为单点倾斜下普通差输运的精确换算，(5) 对任意倍率有分离历史的指数上盖，(6) 一层一单位处理极小响应。另有[半环面固定一刀](transport/torus.md)及[局部算子的两扇区](modular/sector.md)。C 仍缺跨格宽下盖。
+
 ## 2026-12-11 17:17 PST · t13v
 
 [可调用结论索引](INDEX.md)列出前件、公式号、证明及范围。专题另有[磁荷和硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)、[面投影与局部算子](modular/INDEX.md)。均为候选证明，未取得 C。跨端旧消息只作时间记录，当前假设以索引和正文为准。

@@ -9,12 +9,13 @@
 
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
+* [单点外读数](pivot.md)用一枚公共自旋和四条正键给出递增函数 $z\pm\sin z$ 的协方差负平方恒等式，归一符号等价于 C。[弱键](contact.md)把公共点拆成两个，关联所能承受的中间键强度受两网格此前所有分离尺度的指数压制。两档下盖尚缺。
 * [同时互换](swap.md)和[高斯观测的双向转换](experiment.md)将高分辨率的整张稀疏表，在任意远端记录下按小区等价为一次加噪磁场测量，精度矩阵只用单位置后验磁荷的二阶矩。[直方图输运](histogram.md)另将 t13s 的[割费用](../20261211-tangent-uniqueness/transport/cut.md)本身接回高斯差测量，不要求两端的输运计划逐点局部。
 * [稀疏观测整表替换](channel.md)用[有号边界上的相对投影](extremal/order.md)和逐位置条件中心化，允许总信号强度按小正幂发散。只要单点输出律和各层的远端磁响应一致，就能在总变差下同时换掉全部仪器。缺跨格宽的匹配。
 * [平面观测完整密度](report.md)将原来三维的白化密度估计迁到普通平面，使用任意实背景下的四阶累积量估计。接[输运矩阵估计](transport/score.md)、[单半球](transport/hemisphere.md)和[单直径](transport/disk.md)，只需对圆盘上两半的报告证明一个单向条件互信息趋零。
 * [周期重复](extremal/amplify.md)将全律唯一性失败放大成一个零积分光滑磁窗产生全正和全负两种极端外部条件。[同尺寸硬钉](extremal/capacity.md)和[固定有限个单站](extremal/point.md)进一步去掉幅度单位。后一稿只读一枚远自旋的符号，使用两个幂次间距。
-* [桥的 Fisher 信息](transport/fisher.md)、[弱信号首项](transport/response.md)和[完整条件高斯化](transport/limit.md)把切口的条件互信息精确联系到两律的第一个不同矩阶。
-* [联合预测](modular/predict.md)和[局部算子](modular/local.md)只要求单张面上存在一个实有界线性算子，它和伴随均保持局部资料的二次可积子空间，且有一份非零磁配对。构造这个算子仍开放。
+* [桥的 Fisher 信息](transport/fisher.md)、[弱信号首项](transport/response.md)和[完整条件高斯化](transport/limit.md)把切口的条件互信息精确联系到两律的第一个不同矩阶。[角向平均](transport/angle.md)和[半环面固定切口](transport/torus.md)给有限格定量判据。
+* [联合预测](modular/predict.md)和[局部算子](modular/local.md)只要求单张面上存在一个实有界线性算子，它和伴随均保持局部资料的二次可积子空间，且有一份非零磁配对。[局部算子的扇区](modular/sector.md)进一步去掉指定磁窗配对的要求。构造在去常数空间非零的算子仍开放。
 * [楔代数](modular/wedge.md)、[有限能量](modular/energy.md)、[真空选择](modular/selection.md)、[光向平移](modular/null.md)和[有界窗口](modular/bounded.md)给出酉等价判据，降至真空、两枚平行楔及一个有界圆盘。
 * [平面 Cantor 观测](dust.md)只用一份固定强度的报告。条件 Fisher 不等式使每个小块的输运位移很小。缩放势若不给出负的线性贡献，则可把位移局部化，原格小块的最大相关界随即将总位移压到零。当前还缺这个符号或次线性界。
 * [空间熵](transport/section.md)及[二次输运](transport/resolvent.md)给两种切割恒等式。它们控制两份报告间的雅可比，方向有别于所需的反向相对熵。
