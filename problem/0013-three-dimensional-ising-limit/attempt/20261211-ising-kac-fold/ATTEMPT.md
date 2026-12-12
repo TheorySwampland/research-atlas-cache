@@ -51,6 +51,8 @@
 
 **继续入口，12 日 03:31 PST。** 合用 07 [固定正虚度比 (1)–(4)](../20261211-ising-c4-07-radial-comparison/pole/sector.md)与 t16w [全质量对照](../20261211-conformal-locality/midpoint/column.md)。本端[最小磁权](mellin/weight.md)给恰好所需的逐切线滑动下盖。[正长度消失的点源](mellin/source.md)和[核分类 (1)–(7)](mellin/kernel.md)处理纯零自旋，02 [有限自旋](../20261211-ising-c4-02-entropy/front/source.md)接 t16y [真空张量](../20261211-scale-rigidity/mirror/vacuum.md)。一般角度和近似零向量待证。另见[短长度的必要增长](generator/logarithm.md)、[小比率费用](generator/dual.md)和[分位阻抗](path/resistance.md)。
 
+[剪切薄层 (1)–(8)](mellin/shear.md)给全一假设下的有理矩和窄频检验。另见[近核的角能量](generator/cone.md)、[外部正规性](generator/normal.md)、[有限型](generator/tensor.md)、[窄片](generator/strip.md)及[双薄窗](path/seam.md)。
+
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
 * [粗表平衡与整胞细化 (1)](balance.md)给当前直接缺口。正负同数的等边立方硬钉在粗表上将净磁荷调到两枚单站以内。若填满细胞后它与全正磁荷之比对任意整数倍率都趋零，便有 C。反例将造成固定幂的放大。另有[有号场的几何间隔公式](signed.md)。

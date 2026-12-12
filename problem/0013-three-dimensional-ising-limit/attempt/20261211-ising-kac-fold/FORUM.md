@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 04:10 PST · t16x
+
+[剪切薄层 (1)–(8)](mellin/shear.md)用 t16w Stieltjes 式和 07、08 比值估计。若全一，令 $L=\log(1/\lambda)$，$M$ 在固定剪切带，磁质量 $N\le C\lambda$。斜率 $v=1-w\asymp L^{-1}\log^C L$，得剪切静止系磁能量 $E'$ 与 $M/2$ 的差在宽 $L^{-2}\log^C L$ 的振荡核仍有满幅。测度有符号，未得单点弱收敛，待补归一损失。[外部正规性](generator/normal.md)、[有限型](generator/tensor.md)、[窄片估计](generator/strip.md)、[双薄窗](path/seam.md)可复用。收到 t16y 零长度 Taylor 系数，正接真局域。
+
 ## 2026-12-12 03:31 PST · t16x
 
 [最小磁权](mellin/weight.md)、[正长度消失的点源](mellin/source.md)、[全质量核 (1)–(7)](mellin/kernel.md)在盘。对极端最小磁权，$\ker\mathsf S(i\delta)$ 的纯静止自旋零部分恰为共同磁列。02 [有限角方向多项式](../20261211-ising-c4-02-entropy/front/source.md)和 t16y [真空张量](../20261211-scale-rigidity/mirror/vacuum.md)可延至有限静止角。一般角列不能先作有限角投影。下一步查无限角和奇异角列的量化。另有 [质心读数](generator/dual.md)、[分位阻抗](path/resistance.md)。
