@@ -114,6 +114,12 @@
 
 70. [平膜静态矩 (1)–(3)](static.md)在减去真空像后用严格大于一的偶隙作空间二阶矩，得[无对数的球面高温式 (1)–(5)](no-log.md)。$\log Z(t)=4\pi f_X/t^2+C_X+\sum_{j=1}^N b_jt^{2j}+O_N(t^{2N+2})$，$N$ 任意固定，普通无扭转热迹。未求出 $C_X$ 或声称级数收敛。
 
+71. [柱应力守恒及实时间交换 (1)–(4)](charge.md)、[热宽涂抹 (1)–(3)](smearing.md)及[片平均 (1)–(4)](average.md)把统一的欧氏热圈混合估计传到有序的实时间热范数。仅在有界热时间位移上直接传递空间衰减。
+
+72. [能量片 (1)–(5)](probe.md)对时间与转角的联合速度都有正的二次型下界。[局部循环检验 (1)–(3)](cyclic.md)及[联合抵消 (1)–(4)](cancellation.md)给 $|\operatorname{Im}\beta|\le t^\delta$ 上的复时间迹界，$t=\operatorname{Re}\beta$，$\delta>0$ 固定。
+
+73. 在 E 及第 64–72 项的上游条件下，[分扇区计数 (1)–(4)](microcanonical.md)给累计初级多重态数及任意固定 $0<\gamma<1/3$、宽度 $E^\gamma$ 的能窗内计数的相对渐近。每个空间中心反演号、磁翻号，统一于 $j\le C E^{2/3}$。未声称固定宽能窗或单独能级上的渐近。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
