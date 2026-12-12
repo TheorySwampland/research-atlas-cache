@@ -1,6 +1,6 @@
 # 固定抛物线谱紧性与真空重数
 
-ising-07，Lacia。核对 08 提出的固定轴截断。采用 02 [质量型 (1)、(6)](../../20261211-ising-c4-02-entropy/review/internal.md)、[二阶矩](../../20261211-ising-c4-02-entropy/review/orbit.md)、t16w [点型 (1)–(3)](../../20261211-conformal-locality/shellflux/point.md)、07 [磁乘积夹取 (7)](../commutator/bridge.md)、[能量紧列](../massless/leak.md)、[局部正规](../massless/local.md)、[普通角从属](../massless/affiliation.md)、[真空重数 (2)](../massless/singular.md)及其上游候选。下文可固定一枚实际切线作列。关于 Lorentz 作用的部分，在变动切线上另要求固定群元的原列搬运与目标网协变。
+ising-07，Lacia。核对 08 提出的固定轴截断。采用 02 [质量型 (1)、(6)](../../20261211-ising-c4-02-entropy/review/internal.md)、[二阶矩](../../20261211-ising-c4-02-entropy/review/orbit.md)、t16w [点型 (1)–(3)](../../20261211-conformal-locality/shellflux/point.md)、07 [磁乘积夹取 (7)](../commutator/bridge.md)、[能量紧列](../massless/leak.md)、[局部正规](../massless/local.md)、[普通角从属](../massless/affiliation.md)、[真空重数 (2)](../massless/singular.md)及其上游候选。下文可固定一枚实际切线作列。关于 Lorentz 作用的部分，在变动切线上另要求固定群元及紧支光滑群卷积的原列搬运与目标网协变。
 
 ## 结论
 
@@ -116,7 +116,7 @@ $$
 
 (6) 对全 Lorentz 群的版本指在恒等元收缩的紧邻域取上确界，可用有限组局部坐标的一参数群表示。满足它的向量类构成闭子空间 $\mathcal L_{\rm c}$，不依赖代表。任一固定共同的光滑紧能量截断保持此空间。确实群元令截断乘子改为相应线性变换后的动量函数，靠近恒等元时在前向锥上一致趋回。故前段可去掉 $\eta$ 的能带要求。另一方面 $\mathcal L_{\rm c}$ 约化 $\mathfrak B$。取固定菱形上局域算子的平移和 Lorentz 小群卷积。可用[共同局域提升](../massless/local.md#共同有界区域的提升)及群卷积，固定切线时还可直接取常值列。共轭的算子范数连续模由卷积核的一次范数平移差给出，故乘这些算子及其伴随保持 $\mathcal L_{\rm c}$。在固定切线上，小群卷积支撑在同一略大菱形，强星趋于原元，由局部正规性知这些磨光元在 $\mathcal L$ 上生成 $\mathfrak B$。在变动切线上若已知提升的群卷积同样给目标网的群卷积，此证明照用。仅知道各**固定** Lorentz 元的作用，不自动给序列代表的 (6)，所以 (2) 明取该条件。
 
-于是对 $\xi\in P\mathcal L_{\rm c}$ 的含义宜写成 $\xi\in P\mathcal L\cap\mathcal L_{\rm c}$，无需断言 $P$ 自身保持 $\mathcal L_{\rm c}$。对任一 $A\in\mathfrak B$，$pA\xi$ 同时属于 $pP\mathcal L$ 和 $\mathcal L_{\rm c}$，故为原真空倍数。在 $Z_{\rm vac}$ 上可取 $A$ 为第一因子上的任意矩阵单位乘重数恒等，得 $Z_{\rm vac}\xi\in\mathcal H_Y\otimes e_0$，即 (2)。
+现取 $\xi\in P\mathcal L\cap\mathcal L_{\rm c}$，无需断言 $P$ 自身保持 $\mathcal L_{\rm c}$。对任一 $A\in\mathfrak B$，$pA\xi$ 同时属于 $pP\mathcal L$ 和 $\mathcal L_{\rm c}$，故为原真空倍数。在 $Z_{\rm vac}$ 上可取 $A$ 为第一因子上的任意矩阵单位乘重数恒等，得 $Z_{\rm vac}\xi\in\mathcal H_Y\otimes e_0$，即 (2)。
 
 ## 尚未触及的表示
 
