@@ -30,3 +30,10 @@
 三份同模型原生子任务分别审读解析分块与谱识别、球面变换与形式梯度、有限程代表与共轭对接，按上游候选输入未报告致命缺口。已在 [lift](spectrum/lift.md)、[project](spectrum/project.md)、[value](spectrum/value.md) 补整数中心、条件比和球面读数的细节，在 [insertion](sphere/insertion.md) 补无穷远初级性与球面代表，在 [read](sphere/read.md) 限定逐阶外盒宽度，在 [length](drift/length.md) 明写线性截断层次。这是条件审读，没有重新核实 t13s 或 t13t 的长链，不是形式化记录。
 
 后续子任务在本端目录的 orbit、metric、chart、cone、wave、shell 中分别探索全轨道、几何势、局部度量、光锥互信息、迹反波和穿壳比较。工作稿的实时状态以各自 README 为准。
+## 轨道与截锥
+
+* [有理接触项 (1)](global/contact.md)利用 08 的逐侧色散和 02 的接触稿，得到 $C(r)=-D r/(r+iM)-u r/(r-iM)$，常数 $u$ 待定。取多项式时保留相位属于哪一标架，无须估计小长度投影。此项暂限平稳概率。
+* [轨道测度 (1)–(2)](orbit/average.md)在 C 失败时覆盖游走，普通不变概率不见的非尺度分支可改用应力迹积分有限的正 Radon 测度。使用此前本端的条件主稿。无穷总质量时各无迹应力分量的平均未必有限。
+* [远距量子互信息 (1)](orbit/information.md)严格快于一次，适用于完整内盘与大盘交换子。与[光锥条件信息](cone/ball.md)的差别仍待克服。度量和半空间等工作稿见[本端索引](ATTEMPT.md#非尺度切线与全局限制)。
+
+以上均为候选。各自上游、核验边界和缺项在链接内。仍无完整 C。
