@@ -84,3 +84,57 @@ $$
 这里将 $a,b$ 列成左端，$z,w$ 列成右端。先消去 $bz,aw$ 两点块。其内部边数向量对应 $r$ 条左至右的边，其中 $aw,bz$ 为 $S_r$ 的两个参数。用 $P,Q_0$ 记录 $a,z$ 的已用端口，剩下对 $E$ 的端口由 $[P^r Q_0^r]$ 补足。两点块给出 $(r!)^4$ 倍的 $J_r$ 及 $(q_{bE}+Pq_{aE})^r(q_{wE}+Q_0 q_{zE})^r$。余下三角各接一组左端和一组右端，用[三点公式](triangle.md)即得 $(r!)^6\mathcal H_X$。
 
 式 (2) 把[交换定理](gate-proof.md)式 (3) 中的单个四项式幂换成带额外两层选择的 $J_r$。已有定理不能直接给出这个新增权重下的比较。
+
+## 两组各四个变量的同一取系数问题
+
+设 $t^{(-i)}$ 为把 $t_i$ 改为零所得的向量。定义
+
+$$
+ \begin{aligned}
+ U &= q_{aw}q_{bw}t_a t_b t_w/t_z,\qquad
+ V = q_{az}q_{bz}t_a t_b t_z/t_w,\\
+ T &= q_{zw}Q(t)+(q_{az}q_{bw}+q_{aw}q_{bz}-q_{ab}q_{zw})t_a t_b,\\
+ D_*(t)&=J_r\left(U,V,\frac{Q(t^{(-b)})Q(t^{(-a)})}{t_z t_w}\right)
+        =J_r(U,V,U+V+T).
+ \end{aligned}
+$$
+
+设 $\mathcal B(P,R)=[x^rt^r]P(x)R(t)Q(x+t)^{2r}$，两组变量各四个，允许负指数。则 (1) 的两个右端分别是
+
+$$
+ \mathcal B(D_{ab,zw},D_*),\qquad
+ q_{zw}^r \mathcal B(D_{az,bw},D_{bz,aw}). \tag{3}
+$$
+
+**第一式的证明。** 对 $i=z,w$ 把 $y_i,v_i$ 合并成 $t_i=y_i+v_i$，另保留 $p=y_z/v_z,\ q=y_w/v_w$。令 $t_a=y_a,t_b=v_b$。在常数项中有
+
+$$
+ \frac{Q(y)}{y_z y_w}=A+B/p+C/q,\qquad
+ \frac{Q(v)}{v_z v_w}=D+Ep+Fq ,
+$$
+
+这里 $B=q_{aw}t_a/t_z,C=q_{az}t_a/t_w,A=q_{zw}+B+C$，以及 $E=q_{bw}t_b/t_z,F=q_{bz}t_b/t_w,D=q_{zw}+E+F$。提取 $y_z^r v_z^r y_w^r v_w^r$ 时这两个分母已经用掉。两个新比值的常数项正是
+
+$$
+ \operatorname{CT}_{p,q}(A+B/p+C/q)^r(D+Ep+Fq)^r
+ =J_r(AD,BE,CF).
+$$
+
+为取 $t_z^r t_w^r$ 而在被提取式中补进 $(t_z t_w)^r$，就得到 $D_*$。此换元仅涉及有限常数项。对原单项式 $y_i^c v_i^d$，先取 $t_i$ 的常数项要求 $c+d=0$，此时 $(1+y_i/v_i)^{-c-d}=1$，再对比值取常数项恰要求 $c=d=0$。第二式沿用 (1)。
+
+还可统一展开两个式子中出现的全部 $J_r$。有
+
+$$
+ J_r(U,V,U+V+T)
+ =
+ \sum_{2p+d\le r}
+ \frac{r!}{p!^2 d!(r-2p-d)!}
+ \binom{2r-2p-d}{r-2p}
+ (UV)^p (U+V)^{r-2p-d}T^d. \tag{4}
+$$
+
+事实上在 $J_r$ 中固定前两个参数的总次数 $i$，对应的二项方和为
+$\sum_p\binom i{2p}\binom{2p}p(UV)^p(U+V)^{i-2p}$，这由 $(1+x)^i(U+V/x)^i$ 取常数项即得。再取 $T^d$，对剩余的 $i$ 用
+$\sum_i \binom ri\binom{r-2p-d}{i-2p}=\binom{2r-2p-d}{r-2p}$ 即得 (4)。
+
+式 (3) 只是同一双线性型下的两个表达式。$D_*$ 中出现负幂，故不能把它当作另一个普通两点块直接交换。
