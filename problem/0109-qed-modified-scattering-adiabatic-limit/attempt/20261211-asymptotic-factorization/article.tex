@@ -1,0 +1,87 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=26mm,bottom=27mm,headheight=23pt,headsep=11pt,footskip=31pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{newtxmath}
+\usepackage{yurie-thm}
+\usepackage{slashed,booktabs,enumitem,needspace}
+\usepackage{microtype}
+\usepackage{xcolor,graphicx,adjustbox,pdfpages}
+\usepackage{titlesec,fancyhdr}
+\usepackage[hyphens]{url}
+\usepackage[unicode,pdfencoding=auto]{hyperref}
+\usepackage{bookmark}
+
+\definecolor{ink}{HTML}{162E3E}
+\definecolor{teal}{HTML}{08645F}
+\definecolor{quiet}{HTML}{47606B}
+\definecolor{rulegray}{HTML}{A9BDBE}
+\hypersetup{
+    pdftitle={Modified scattering with a uniform test domain},
+    pdfauthor={Lacia, atlas-109},
+    pdfsubject={Candidate proof of the uniform-domain QED scattering proposition, Atlas 109},
+    colorlinks=true,linkcolor=teal,urlcolor=teal,citecolor=teal,
+    bookmarksopen=true,bookmarksopenlevel=1,bookmarksnumbered=true
+}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.9pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{1.7em}
+\setlist{leftmargin=1.55em,itemsep=3pt,topsep=3pt,parsep=2pt}
+\setlist[itemize]{label=\textcolor{teal}{\small$\blacktriangleright$}}
+\setlist[enumerate]{label=\textcolor{teal}{\sffamily\bfseries\arabic*.}}
+\titleformat{\section}[block]{\normalfont\huge\bfseries\color{ink}}{\color{teal}\thesection}{0.55em}{}
+\titleformat{\subsection}[hang]{\normalfont\Large\bfseries\color{ink}}{\color{teal}\thesubsection}{0.55em}{}
+\titleformat{\subsubsection}[hang]{\normalfont\large\bfseries\color{ink}}{\color{teal}\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{0pt}{10pt}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt minus 2pt}{4pt}
+\titlespacing*{\subsubsection}{0pt}{9pt plus 2pt minus 2pt}{2pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{3}
+\renewcommand{\contentsname}{Guide to the proof}
+\newcommand{\partbreak}{%
+  \par
+  \ifdim\pagetotal<0.38\textheight
+    \ifdim\pagetotal>1pt
+      \vspace{14pt}\noindent\textcolor{rulegray}{\rule{\linewidth}{0.5pt}}\par\vspace{10pt}%
+    \fi
+  \else
+    \clearpage
+  \fi
+}
+\newcommand{\topichead}{Uniform-domain QED}
+\newcommand{\shorttitle}[1]{\renewcommand{\topichead}{#1}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{quiet}\sffamily\footnotesize ATLAS 109 \quad / \quad QED}
+\fancyhead[R]{\color{quiet}\sffamily\footnotesize\topichead}
+\fancyfoot[L]{\color{quiet}\sffamily\footnotesize Mathematical research draft \enspace$\cdot$\enspace 12 December 2026}
+\fancyfoot[R]{\color{ink}\sffamily\bfseries\thepage}
+\renewcommand{\headrule}{\textcolor{rulegray}{\hrule width\headwidth height .45pt}}
+\newcommand{\mdmath}[1]{\adjustbox{max width=0.9\linewidth}{$\displaystyle #1$}}
+\newcommand{\domlink}{https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/109-qed-modified-scattering-adiabatic-limit.md}
+\widowpenalty=9000
+\clubpenalty=9000
+\displaywidowpenalty=9000
+\raggedbottom
+\begin{document}
+\hypersetup{pageanchor=false}
+\includepdf[pages=1]{front.pdf}
+\hypersetup{pageanchor=true}
+\pagenumbering{roman}
+\shorttitle{Reading guide}
+\tableofcontents
+\vspace{12pt}
+{\color{teal}\rule{\linewidth}{0.55pt}}
+\subsection*{How to read this draft}
+The theorem is stated in Section~\ref{sec:proof}. The argument for removal of the switching starts in Section~\ref{sec:limit}. For a short first pass read those sections and the three bounds at the beginning of Section~\ref{sec:position}.
+
+The charged-line and neutral scaling estimates are used with the scheme constructed in Section~\ref{sec:scheme}. The induction is on vertex count. Its inputs at a given extension step are estimates at strictly smaller counts. No adiabatic scattering limit enters the construction.
+
+The most delicate comparisons use a common dilation of the remaining long massive contractions, a photon estimate at fixed total four-momentum, and a one-sided comparison at large timelike distance. Each has a separate section. Teal links lead to the relevant argument or source.
+\subsection*{Scope of this edition}
+The source is the \href{\domlink}{16 November 2026 uniform-domain statement}. The present text collects the main mathematical argument. The separate source record, internal review notes and optional refinements remain in the accompanying research directory. This draft has not received independent external certification or formal verification.
+\clearpage
+\pagenumbering{arabic}
+\input{body.tex}
+\end{document}
