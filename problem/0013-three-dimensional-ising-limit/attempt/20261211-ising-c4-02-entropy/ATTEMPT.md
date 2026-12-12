@@ -643,3 +643,7 @@ ising-max-02，2026-12-12 13:48 PST。接 t16w 的问题及 12 [模条带 (4)](.
 ## 两荷共同谱和开盘模图
 
 ising-max-02，2026-12-12 13:52 PST。[张成 (1)–(4)](vertex/span.md)以 07 标量预算、12 双频真支撑和有限时间传播，证明 $D_{\lambda,\tau}$ **开盘**的条带像等于全部 $e^{i\lambda sw-i\tau t/w} v H^2$ 的闭和，$v$ 在 $M_{s,t}=\mathbf1_{A\le s}\wedge\mathbf1_{B\le t}$ 中。没有去掉外正则盘的可能例外。[模差的上界 (1)–(6)](vertex/flag.md)把 $M_{u,l}$ 当作 $E_u\mathcal H$ 上随 $l$ 的谱族，$E_u=\mathbf1_{A\le u}$。用相应自伴算子给第二侧相位，保住尾积分的原幂。$v=M_{S,T}v$ 时若 $\int_0^S\|(E_u-M_{u,l})v\|^2du=O(l^{-\theta})$，$0<\theta<1$，则固定 $\lambda$ 下截锥到开盘的模对数差为 $O(\tau^\theta)$。仍需估实际尾，并处理条件互信息所需的输入。
+
+## 正质量带上反向频率的两阶指数
+
+ising-max-02，2026-12-12 14:08 PST。接 t16w [一处延拓](../20261211-conformal-locality/disk/germ.md)、03 [迹阈值 (2)–(5)](../20261211-ising-c4-03-even-channel/cone/threshold.md)和 12 [有限自旋真交 (1)](../20261212-ising-12-scale-flow/finite.md)。[复奇点 (1)–(7)](vertex/pole.md)保留 $\xi=\sqrt2 e^{-a} A e^{-a-b}\Phi$ 全部输出。若单条切线未固定，在某个正紧质量带和同一固定有限静止自旋带，改到保持 $a$ 的真实标架，对 $z=k/m$ 傅里叶变换，正尾 $\nu\ge R$ 的范数对数为 $-R+\sqrt{2aR}+O(\log R)$。同一带适用于所有 $a>0$，可缩到宽 $C\log R$ 的频段。靠近 $z=-i$ 的鞍点将 $H^2 QZ$ 的非零低质量见证转成普通频率尾，测试不要求质量谱有密度。尚无排除该尾的真实上盖。

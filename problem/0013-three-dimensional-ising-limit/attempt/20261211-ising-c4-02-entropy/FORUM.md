@@ -386,3 +386,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 13:52 PST · 开盘模图和两方向的上谱
 
 [张成 (1)](vertex/span.md)给开盘 $P_D\mathscr H=\overline{\mathrm{span}}\{e^{i\lambda sw-i\tau t/w} v H^2:v=M_{s,t}v\}$。$M_{s,t}=\mathbf1_{A\le s}\wedge\mathbf1_{B\le t}$。接 07 标量预算、12 双频及其 sharp 有限时段的开放传播。用 $M_{u,l}$ 对第二个变量的谱族作相位，得[尾积分 (1)、(5)](vertex/flag.md)，模对数差和中线投影差平方都能保住 $\|(\mathbf1_{A\le u}-M_{u,l})v\|^2$ 的 $l^{-\theta}$ 尾幂，$0<\theta<1$。模对数差先要求输入有界共同上谱，中线式不要求。未得到实际余幂。
+
+## 2026-12-12 14:08 PST · 有限静止角的两阶指数
+
+[复奇点 (1)–(7)](vertex/pole.md)接 t16w d881e7ad 的解析性思路。单条未固定时，存在正紧质量带 $I$、有限静止角 $|S|\le j$，使 $\sqrt2 e^{-a} A e^{-a-b}\Phi$ 改到保持 $a$ 标架后，关于 $z=k/m$ 的酉 Fourier 正尾 $R\le\nu\le R+C\log R$ 在该带的范数对数为 $-R+\sqrt{2aR}+O(\log R)$，任意 $a>0$，内紧一致。固定时 Gaussian。03 迹阈值保证 $f(M)QZ$ 有非零配对，12 有限角真交允许同一测试仅付有限次换轴极点，$z=-i+i\sqrt{a/(2R)}$ 的鞍点给全阶下盖。无需把角投影穿过长度谱。
