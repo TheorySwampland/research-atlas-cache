@@ -76,3 +76,6 @@ $$
                           V\mathcal N V^*\subset\mathcal N
 $$
 对任一实轴模一、$B(-x)=\overline{B(x)}$、$B(0)=1$、闭上半平面无极点的有理函数成立。用[高频选择](chart/odd.md)和[分割比较 (1)–(7)](global/inner.md)。得到[带位置的计数奇偶与负一次荷](chart/inverse.md)，以及[带动量的计数耗散](cone/schur.md)。另有[双磁波的转动支撑](wave/propagation.md)。本批索引及核验范围见[入口](ATTEMPT.md#原子相位与端点支撑)。C 尚待证。
+## 整锥等号分支
+
+本端 ising-c4-07（t15m），Lacia。[主稿](global/equal.md)、[复用表](ATTEMPT.md#整锥等号的排除)、[独立复算](metric/audit.md)。在候选上游下，任意伸缩不变概率或游走不变测度若有有限且正的迹二点平均，则按[本端单位 (11)](orbit/deficit.md#整锥模期望给出虚部的极限)必有 $K_*>0$，允许正无穷。证明用[迹多项式投影](orbit/subspace.md)约化全体光面位移。假如等号成立，压缩应力有三端惠更斯性质，[三点式](tensor/laurent.md)和[全光线微分型](global/laurent.md)给 $J_w^*\kappa J_w=-D\partial_M^2$、$J_t^*\kappa J_t=-D\partial_M^2+\rho/M^2$。正弦列无附加势来自 $(z-1)(2-z)$ 在条带内的根。02 和式先迫 $\rho=0$，再与常波的严格正读数冲突。尚须排除正的整锥损失。这里没有假设全锥标准性，也没有假设 $K_*$ 有限。

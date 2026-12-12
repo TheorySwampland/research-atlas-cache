@@ -90,3 +90,30 @@ $$
            J_0 AB\Omega=(J_0 B J_0)(J_0 A J_0)\Omega.
 $$
 右侧两算子互换时只用了两端对易。再由相同的稠密性及有限计数的分离极限即得。没有使用两枚同楔算子在位置分离时对易。
+
+## 最低项由最高项给出
+
+取 $n\ge m$，$j=n-m$，则对任意 $\xi\in\mathcal H_j$，
+$$
+ \boxed{\quad
+    \langle\xi,F_{nm}(A,B)\rangle
+       =\langle C_{jm}(\xi\otimes P_m B^*\Omega),P_n A\Omega\rangle .
+        \quad}                                                       \tag{4}
+$$
+确实先取 $\xi=P_j C\Omega$，$C\in\mathcal N_{\rm fin}$。在实参数下先取 $s^n$ 系数，再移过对楔乘子，得到
+$$
+   \sum_l t^l\langle\xi,F_{nl}(A,B)\rangle
+               =\langle\Phi'_t(B^*)P_j C\Omega,P_n A\Omega\rangle .
+$$
+取 $t^m$ 系数，右端第一槽为 $F_{jm}(C,B^*)$，因 $j+m=n$ 在对角计数 $n$ 上正好是最高项。由 (1) 及稠密性给 (4)，故
+$$
+     \|P_{n-m}F_{nm}(A,B)\|
+              \le \sqrt{\binom n m}\,\|P_n A\Omega\|\,\|P_m B^*\Omega\| .
+$$
+另一个次序，$m\ge n$ 时对 $\xi\in\mathcal H_{m-n}$ 有
+$$
+        \langle\xi,F_{nm}(A,B)\rangle
+               =\langle C_{n,m-n}(P_n A^*\Omega\otimes\xi),
+                                                        P_m B\Omega\rangle ,
+$$
+先取 $t^m$ 系数、移过 $\Phi_s(A)$ 即得。注意这里的伴随是真正的算子伴随，没有将 $P_m B^*\Omega$ 直接换作 $J_0 P_m B\Omega$。当 $\min(n,m)\le1$，计数区间的全部项已由上述两端给出。

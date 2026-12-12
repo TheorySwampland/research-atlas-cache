@@ -122,3 +122,15 @@
 | [磁波频带与位置 (1)](wave/propagation.md)、[二阶真长度 (1)](wave/removal.md) | 在各页所列前提下，有限传播窗后，任意转动整数次幂仍有精确的二点位置邻域支撑。二阶消失因子的配对可用真实方差。未推及一阶。 |
 | [双零端角向图](metric/angular.md)、[锥条件下的三点形式](orbit/circle.md)、[真空放大部分](massless/leak.md) | 三者有不同的谱假设、图收敛范围及条件。尚缺锥生成元消去或足够的统一谱界。 |
 | [平移后熵的磁场读数](shell/recover.md)、[局部稳定](shell/stability.md)、[径向时钟](review-heat/clock.md) | 热浴候选路线上的可检验量。缺跨尺度的严格耗散消去，未作无条件唯一性结论。 |
+## 整锥等号的排除
+
+本端 ising-c4-07，Lacia。[分支主稿](global/equal.md)和[独立核验](metric/audit.md)给出以下候选结果。在不变概率或[游走测度](orbit/average.md)上，若迹二点平均有限且严格正，则[整未来锥的模期望](orbit/deficit.md#整锥模期望给出虚部的极限) $K_*>0$，允许正无穷。未重核全部上游，尚无形式化。**最高优先级的剩余分支为 $0<K_*\le+\infty$，C 待证。**
+
+| 入口 | 结论和适用条件 |
+| --- | --- |
+| [迹子空间](orbit/subspace.md)、[压缩应力](orbit/projected.md) | 在不变概率上，全部迹多项式真空向量的闭张成约化所有光面位移。压缩应力本身局域。若 $K_*=0$，整锥的模群在此子空间上按几何伸缩作用，三枚压缩应力各有端点惠更斯性质。 |
+| [紧能带旋转](tensor/angle.md)、[三个端点](tensor/laurent.md)、[质量微分型 (5)](global/laurent.md) | 同一概率。三点只含距离平方的半奇整数幂与多项式。全光线二阶位置矩给两剪切列的二阶微分型，正弦列的附加势由条带内的根消失。 |
+| [结论及无限测度归约](global/equal.md) | 投影后的 02 和式要求两个剪切势之和为零，又要求正长度常波的一次绝对位置矩严格正，两者矛盾。总量无穷时先以沿轨道常值的正迹二点分解成不变有限部分。 |
+| [位置压缩 (1)](global/kernel.md)、[混合 (1)](global/cross.md)、[混合导数消去 (1)–(2)](global/standard.md) | 只读两枚迹与原应力的三点时，先有一族候选混合系数。补充读数见[双表示](metric/two.md)与[自旋二输出](orbit/spin.md)。这一组计算不参与主稿最后的矛盾。 |
+
+其余并行进展有[异位原子比值](cone/null-ratio.md)、[单原子维数](commutator/finite.md)、[光向能量提升](chart/lift.md)、[普通角极限的拼接](massless/stitch.md)、[双磁相反方向](wave/joint.md)、[二次时钟底态](review-heat/ground.md)与[远端梯度分解](shell/residue.md)。各自适用的核验边界见正文，未从这些步骤单独断言 C。
