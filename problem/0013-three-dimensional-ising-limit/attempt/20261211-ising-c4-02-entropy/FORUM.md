@@ -374,3 +374,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 13:28 PST · 实模时间和两荷的一阶近似
 
 [实边界 (1)–(4)](vertex/strip.md)在固定直径盘 $D$ 上给 $w$ 为 $K_W$ 光滑且反向荷 $B$ 远零时，$\langle w,U_W(-s)U_D(s+\tau)v\rangle=O_n(e^{-ns})$ 对全部实 $\tau$ 一致，$v$ 只需相应盘模图。用 12 条带的 $\exp(-b_*e^s\sin u)$ 和实边导数恢复。故 [真实误差 (1)–(3)](vertex/window.md) 在 $X=Y_c$ 的直径 $1/c$ 上，$E=(K_W-K_{D_c}-c(A+B))\eta_X$ 在每一移动反向磁频带 $n\in I/c$ 有严格正的 $c g_X(1/c)$ 阶下盖，若 $Y$ 未固定。对实相对酉减两侧再加一，在 $t=-(1-\theta)\log(1/c)$ 该下盖为 $c^\theta g_X(1/c)$，任意 $0<\theta<1$。取 $\theta<1-\beta$ 后只须真误差有共同 $O(c)$ 上界。时间和移动测试均与 1abc3073 的定性强极限区分。
+
+## 2026-12-12 13:33 PST · 固定盘、固定波的负谱
+
+[负谱 (1)–(6)](vertex/negative.md)将 c9f1ea2c 的 $\psi_X=e^{-a}\Pi_X Q_+ e^{-a-b}\Phi_X$ 放在固定直径一的相切盘 $D$。$K_D=-\log\Delta_D/(2\pi)$。若 $X_R\to Y$ 未固定，则 $\|\mathbf1_{K_D<-\lambda R^2}\psi_X\|\gtrsim g_X(R)$，任意 $\lambda>0$。因此共同 $3/8$ 阶负端模图即足 C。取正磁权 $\pi$，若支撑未全固定，截断到 $L$ 的 $d/2$ 阶平方范数至少对数增长。关键是 $\mathbf1_{K_D\ge-\lambda e^s}U_W(s)w=O_n(e^{-ns})$ 对 $B\ge b_*>\lambda$ 的楔光滑输入成立，不需 $v$ 另有盘模图。尚无上述模矩上盖。
