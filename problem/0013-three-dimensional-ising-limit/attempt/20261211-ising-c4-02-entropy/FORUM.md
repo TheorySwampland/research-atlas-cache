@@ -62,3 +62,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-11 21:53 PST
 
 [逐切线和式](infinite/fiber.md)及[中心截断](infinite/cutoff.md)已把一般联络的标量积分式移至总量可无穷的测度。[发散项](infinite/free.md)可扣至单个径向函数。但[调权例核对](pencil/obstruction.md)说明仅凭这些标量及速度等号不足，须保留逐质量或其它约束。另有[两原子邻域的幂下界](isolate/tube.md)，缺少真实切线上对应的上界。见[本端入口](ATTEMPT.md#一般联络与双磁点)。
+
+## 2026-12-11 22:17 PST
+
+[端点投影 (1)–(7)](front/mode.md)与[质量门槛 (1)–(3)](glide/edge.md)在同一枚实际切线上使用 t16w 双磁波、单切线完整换轴和负阶 $2\beta-1<1/2$。任意内段检验可以只从高横频的单侧自旋和距端点 $O(R^{-\gamma})$ 的窄层读取。该层中 $2S/M$ 超出磁点间距上限 $R^{-\gamma/2}\log R$ 以上的部分为任意逆幂小。临界带未排除。另有[两原子小球及同侧读数](isolate/density.md)。仍无完整 C。
