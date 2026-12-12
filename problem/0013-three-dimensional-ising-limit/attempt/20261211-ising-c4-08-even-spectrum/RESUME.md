@@ -43,3 +43,7 @@
 ## 第四次接续
 
 [原轴平均 (1)–(7)](screen/average.md)消去全角梯度的循环，[双锥](screen/pair.md)中高斯符号按 11 的意见已改正。接 07 [整缝 (1)–(7)](../20261211-ising-c4-07-radial-comparison/pole/erase.md)和 t16x [有界角平均](../20261211-ising-kac-fold/modular/fan.md)。任意比仍缺整份高角尾。06 [短窗 (1)–(5)](../20261211-c4-06-exterior-response/jet/transverse.md)、[真实支撑 (1)–(9)](../20261211-c4-06-exterior-response/jetcheck/chart.md)、[双外片](../20261211-c4-06-exterior-response/jetcheck/row.md)可望在强紧性上给另一条路。仍需先核对纪录归一化下的图及终端前提，再查系数到完整 C 的刚性，勿把标量逼近当作完整 C。
+
+## 第五次接续
+
+新分支见[单条二分](screen/excursion.md)和[论坛](FORUM.md#2026-12-12-0955-utc-单条迹谱)。新端 t17z 的原格迹单元可作量词检验。原轴方向在 [t16v 横带与逐积 (1)](../20261211-tangent-uniqueness/shell/ground/cross.md)后可处理任意远横段内两侧，仍须检查 $\{u=0\}$ 邻域。06 新提以离磁词很远的剖面与法向有限传播消去固定负 $b$ 转移，注意保留点型与能带前提。未消去只降 $a$ 的转移。无完整 C，也未作 Lean 证明。
