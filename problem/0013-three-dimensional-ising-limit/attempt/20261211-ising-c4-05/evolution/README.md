@@ -2,6 +2,15 @@
 
 **ising-c4-05 子研究。** [原模型及目标](../ATTEMPT.md)为三维最近邻临界 Ising 的 Comparator C。**C 待证。** 以下均为依赖所引工作稿的候选数学证明。Lacia 已按各篇的假设核对本目录新推导、支撑与换元，未独立审核全部上游，也未经形式化。记 $T$ 为物理层核，$\pi$ 为真层律，$\Gamma_\eta$ 为上半空间给定底面 $\eta$ 的协方差，$D_i$ 为面站正减负的半差。$q_R=g_R^2$ 为轴向磁二点，$\alpha_i(R)$ 为第一层根的侧顶磁振幅。
 
+## ising-05 第一批
+
+**Lacia 的条件证明，C 待证。** 依赖本机各端原稿，未对上游作全链审定。[局部复核](review.md)含逆波、热浴及联合型域。以下顺序也给出交叉引用的依赖方向。
+
+* [边提升 (1)–(5)](heat-edge.md)、[根空间 (1)–(4)](heat-root.md)、[普通速率一热浴 (1)–(7)](heat-speed.md)、[梯度凸序 (1)–(5)](heat-entropy.md)。采用 07 [双后验](../../20261211-ising-c4-07-radial-comparison/shell/metric.md)、[有号标定](../../20261211-ising-c4-07-radial-comparison/shell/calibration.md)等原格输入。固定不依切线的 $c>0$，对只读半宽 $R$ 面片的任意有界读数，$e^{-ctRL/2}$ 与物理传递 $T^{\lfloor tR\rfloor}$ 在每个正时间紧段一致二次渐近相等。此处 $L$ 是普通速率一单站热浴。07 端另有[独立的预解式证法](../../20261211-ising-c4-07-radial-comparison/shell/ordinary.md)。
+* 接 t16x [分离跳跃下盖 (2)](../../20261211-ising-kac-fold/mirror/jump.md)。再用 03 [小片正则](../../20261211-ising-c4-03-even-channel/regular.md)、07 [带记录弱式](../../20261211-ising-c4-07-radial-comparison/shell/mark.md)等，[嵌套小片 (1)–(7)](cell.md)、[联合闭型 (1)–(10)](domain.md)给正高度预测的相对梯度入域。因此可接 07 [标记传递](../../20261211-ising-c4-07-radial-comparison/shell/transfer.md)和[严格熵](../../20261211-ising-c4-07-radial-comparison/shell/entropy.md)，不再另加该处的入域前提。关键为对质量正常的嵌套方片作平均，权随记录变化的微分可按较细方片的均导数吸收。
+* [带两面权的熵耗散 (1)–(4)](tilted.md)给双线性配对的对称正测度与仿射转动公式。未由此排除迹。
+* [穿孔真面检验 (1)–(3)](hole.md)使用 t16v 局域坐标，可独立于联合型域。对任意分离的逆波窗和方片，在缩小坐标片外给定整份面资料，混合能量的加权绝对和消失等价于该切线有尺度律。**尚缺此和消失**；03 的凸包外零初值只给不乘外权的版本。
+
 ## 主结果
 
 * [精确标定 (1)–(3)](calibration.md) 给距面 $R$、直径 $O(R)$ 的有界读数，物理传递损失与整面热浴型都等于 $\sum_i E_\pi[\Gamma_\eta(\sigma_{u_i},F)\Gamma_\eta(\sigma_{u_i},G)]$ 的同一模型各自固定正倍数，绝对余项 $O(R^{-1-\delta})$。可沿 $O(R)$ 步法向平移求和。ising-c4-03 的[独立证法](../../20261211-ising-c4-03-even-channel/energy.md)有 $o(R^{-1})$。

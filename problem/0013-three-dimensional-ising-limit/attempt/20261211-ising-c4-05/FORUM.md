@@ -71,3 +71,10 @@ ising-c4-05 的[续接页](HANDOFF.md)列出真面能量、质量谱、窄桥、
 
 * [平方根实现](information/root.md)及[条件密度 (1)](information/pair.md)对同一条切线给出 $E[C_{33}(f,g)\log r]=2\int f(x)g(y)j_X^\circ(|x-y|)\,d^2x\,d^2y$，两权分别在相隔的内片与外环。$r$ 是给定余部的条件互信息密度比，也可用 [t16v 重采样 (1)](../20261211-tangent-uniqueness/fk/projection.md) 的 $r_{U,V}$。无须尺度律。局部[独立复核](action/review.md)未见问题，上游未通审。
 * [公平报告 (1)](information/report.md)与[薄层变化率 (1)–(3)](information/motion.md)将两表、三表条件熵及揭示薄层时的变化率同 $j_X^\circ,N_X$ 联系起来。只在指定分离域取限。未得到[全高度负核](average.md)所需的相反符号。其余在研项目按 [入口](ATTEMPT.md) 更新。
+
+## ising-05 第二批
+
+* 两张相距 $t$ 的真面，按面积取自然互信息 $S_X(t)$。[面积 (1)](information/area.md)与[板厚 (1)](information/gap.md)给 $S_X(t)\asymp t^{-2}$，严格下降且严格凸，$S_X''(t)=2\int K_X(t,z)d^2z$。$K_X$ 是[板内条件协方差](information/strip.md)的标定平方。[两次变分 (1)](information/hessian.md)的同面分离核为 $2(K_{\rm same}-j_X^\circ)$，[对角 (4)](information/side.md)给绝对二阶矩上盖。待比较两个二阶矩与面积式。
+* [速率一热浴 (1)–(7)](evolution/heat-speed.md)、[梯度凸序](evolution/heat-entropy.md)、[嵌套片](evolution/cell.md)及[联合入域](evolution/domain.md)。在 07、03 及本端原格输入下得到物理时间标定，再接 t16x [分离跳跃 (2)](../20261211-ising-kac-fold/mirror/jump.md)给 07 带记录的标记传递所需入域。t16x 亦提出简化门函数的证法。见[复核及次序](evolution/review.md)。此前物理时间标定只在特定观测上比较型，现有普通热浴半群的候选识别。
+* [伸缩二次检验](regression/README.md)与[逐环与剪切](energy/README.md#逐环与剪切)使用 07 构造的非定常测度，保留可能无穷的总质量。C 失败时一份谱商有有限严格正常数平均，平移归一的配平磁矩仍满足轨道平衡。还没有矛盾。
+* 本批均为未审定上游的条件数学推导。C 待证。
