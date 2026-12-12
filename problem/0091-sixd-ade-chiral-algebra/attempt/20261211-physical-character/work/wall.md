@@ -30,7 +30,7 @@ $$
 $$
 \operatorname{ch}(\mathcal H(\mathbb R)/U)=q\prod_{m\ge1}(1-q^m)^{-1}.
 $$
-$J$ 的陪集为权一最高向量。$c=25$ 的 Kac 行列式零权为 $h_{r,s}=1-(r+s)^2/4,\ r,s\ge1$，没有权一。故它生成的 Verma 模简单，按角色已占满商。这里也可用已有[秩一物理论证的行列式约定](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-completeness.md#rank-one-consequence)。
+$L_1J=-2b\,1,\ L_{n\ge2}J=0$，故 $J$ 的陪集为权一最高向量。$c=25$ 的 Kac 行列式零权为 $h_{r,s}=1-(r+s)^2/4,\ r,s\ge1$，没有权一。故它生成的 Verma 模简单，按角色已占满商。这里也可用已有[秩一物理论证的行列式约定](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-completeness.md#rank-one-consequence)。
 
 若 $\mu(V_{A_1})$ 在该商中的像非零，取最低非零权。由于所有正 Vir 模都保持这个像，最低项必须是商中唯一的最高权线，权为一。但相互作用理论无权一谐和场。按 [BRvR 附录 C](https://arxiv.org/html/1404.1079v2#A3) 的表，权一只能来自维二半 BPS 自由张量，已排除。故 $\mu(V_{A_1})\subset U$。没有用未知的正规乘积相容性，也没有要求 $\mu(V_{A_1})$ 事先包含全部 $U$。
 
@@ -69,7 +69,7 @@ $$
 $$
 E_{\mathbb C}/s_\alpha\longrightarrow E_{\mathbb C}/W
 $$
-在该分量的一般点 étale。可直接看完成局部环，两边均为同一形式幂级数环对同一二元群取不变。其 $m$ 阶 jet 映射在该处也 étale，且支配相应的基点除子，因任意 jet 都能由选定的基点提升。$g$ 拉回该 jet 空间恰等于由 $f\in B_\alpha$ 给出的正则函数。极点若有，在这个 étale 拉回后仍为极点，矛盾。故 $g$ 无余维一极点。Chevalley 定理给 $Y$ 为仿射空间，因而 $g$ 为多项式。证毕。
+在该分量的一般点 étale。可直接看完成局部环，两边均为同一形式幂级数环对同一二元群取不变。其 $m$ 阶 jet 映射在该处也 étale，且支配相应的基点除子，因任意 jet 都能由选定的基点提升。$g$ 拉回该 jet 空间恰等于由 $f\in B_\alpha$ 给出的正则函数。两者在 $X$ 上作为有理函数相同，而 $X\to J_m(E_{\mathbb C}/s_\alpha)$ 在正则开集上支配。极点若有，在这个 étale 拉回后仍为极点，矛盾。故 $g$ 无余维一极点。Chevalley 定理给 $Y$ 为仿射空间，因而 $g$ 为多项式。证毕。
 
 各固定权只需有限阶，秩一 jet 子环里若有更高阶变量，可按权齐次分解后截断。故 (3)、(4) 给出的上界是基本不变量 $f_i$ 的导数环。其自由性由 Chevalley Jacobian 在正则点逐阶的三角替换给出，权正是 $d_i+n$。这证明 (2)，同时排除半整数非整数权。
 
