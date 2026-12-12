@@ -152,3 +152,50 @@ If the third profile satisfies no nonzero polynomial relation of this degree, th
  (c-uv)PQ+uPB+vQA-AB=0
 \]
 identically in \(c\), giving \(PQ=0\) for all \(z_1,z_2\). One of \(u,v\) must be harmonic and hence constant. Its corresponding matrix profile now has only one scalar diagonal entry that can vary, so it has a stationary point. The separated theorem then forces constancy. Cyclic permutation proves the assertion for every block.
+
+## Two independent low-degree relations
+
+In fact in a nonconstant separated solution, at least two of the three profiles each satisfy **two relatively prime real polynomial equations** of degree at most seven. More precisely, for the \(k\)-profile this holds whenever \(h_k=H_{kk}\) is nonconstant. If a profile fails this stronger condition, its own diagonal entry \(h_k\) is constant, the other two diagonal entries are nonconstant, and every common irreducible factor of its relations of degree at most seven depends on the off-diagonal variables.
+
+We give the argument for \(k=3\). Write the formal matrix as
+\[
+ H(a,b,w,s)=
+ \begin{pmatrix}
+ a+p(z_2)&w&\bar v(z_2)\\
+ s&b+q(z_1)&u(z_1)\\
+ v(z_2)&\bar u(z_1)&d(z_1,z_2)
+ \end{pmatrix},
+ \qquad d=h_3>0,
+\]
+where \(d\) is a sum of functions of \(z_1,z_2\) separately. Here \(d\) denotes a diagonal entry, and \(p,q\) denote diagonal profiles, independently of the notation in earlier sections. The third profile has coordinates \(a,b,w,s\) with \(a,b\) real and \(s=\bar w\) on actual values. The four complex polynomial coordinates arise from the complexification of \(a,b,\operatorname{Re}w,\operatorname{Im}w\) by an invertible linear change.
+
+Let \(\mathcal L\) be the space of all complex polynomials of degree at most seven vanishing on the third profile. By the preceding result it contains a nonzero element. If there is no common irreducible factor, choose any nonzero real element and then a real element avoiding each of its finitely many complex irreducible factors. Such a choice is possible since the real subspace spans \(\mathcal L\) over \(\mathbb C\) and a real vector space cannot be covered by finitely many proper linear subspaces. This gives the two claimed equations.
+
+Suppose therefore that \(F\) is a common irreducible factor. It vanishes at some realized point of the profile, since otherwise dividing a nonzero element of least degree by \(F\) produces an element of still smaller degree in \(\mathcal L\). In particular every cleared \(12\)-plane equation above holds at every complex zero of \(F\), and we may use its rational version where the determinant is nonzero.
+
+First, \(F\) cannot depend on \(a,b\) alone. Indeed we may then hold any zero \((a,b)\) fixed and send \(w=s\to\infty\). The limiting inverse is \(e_3e_3^t/d\), with smooth convergence in \(z_1,z_2\) locally. As in (2), the limiting curvature traces come from the restriction to the third line, now having the scalar connection \(\partial\log d\). In particular the right side is independent of \(a,b\). Comparing two distinct zeros of \(F\) gives
+\[
+ \delta a\,\Delta_1 d+\delta b\,\Delta_2 d=0,\qquad
+ (\delta a,\delta b)\ne(0,0).
+\]
+There are such zeros since a nonconstant polynomial in two complex variables has infinitely many zeros. Separation and periodicity force at least one of the two Laplacians to vanish. Thus \(d\) depends on at most one coordinate and the limiting curvature square vanishes. If \(d\) depends only on \(z_1\), take a realized zero of \(F\) and integrate the limiting equation
+\[
+ (a+p(z_2))\Delta_1 d=2T
+\]
+over \(z_2\). The coefficient is positive and the integral of \(T\) is zero, giving \(\Delta_1 d=0\). The other case is symmetric. With \(d\) constant we can normalize it to one. At the same zero \((a,b)\), the freedom to vary \(w,s\) arbitrarily gives (3) for all \(c\), with \(T=0\), exactly as in the preceding section. Thus one profile is stationary and the solution is constant, a contradiction.
+
+We can now assume \(F\) depends on \(s\), by replacing it if necessary by the factor obtained from complex conjugation in the four original real coordinates. Indeed this conjugation exchanges \(w,s\) and preserves \(\mathcal L\). For generic fixed complex \((b,w)\), take \(a_n\to+\infty\) and choose roots \(s_n\) of \(F(a_n,b,w,s_n)=0\). This is possible since the leading coefficient in \(s\) is a nonzero polynomial and, for those generic pairs, does not vanish identically in \(a\). Normalize \((a_n,s_n)\) by \(\max(a_n,|s_n|)\) and pass to a limiting pair \((\lambda,\mu)\ne(0,0)\).
+
+At fixed \(z_1,z_2\) put
+\[
+ B=\frac{|u|^2}{d}-q,\qquad C=\frac{\bar u\bar v}{d}.
+\]
+By expansion in the first column,
+\[
+ \det H=d\{a_n(b-B)+s_n(C-w)\}+O(1).
+\]
+All entries of the adjugate are \(O(\max(a_n,|s_n|))\). Thus when \(\lambda(b-B)+\mu(C-w)\ne0\), the inverse stays bounded, and so does the curvature side. Dividing the plane equation by \(a_n\) forces \(\Delta_1 d=0\) there. Consequently, if \(\Delta_1 d\) is not identically zero, every point \((B,C)\) from the set where \(\Delta_1 d\ne0\) lies on one affine complex line through \((b,w)\). This holds for every generic \((b,w)\), forcing \((B,C)\) to be a single constant pair on that set. Indeed two distinct points would determine the same line for all generic pairs.
+
+The nonzero set of \(\Delta_1 d\) is a product \(U\times\mathbb C\), by separation. If \(v\) is nonzero at some \(z_2\), fix this \(z_2\). The equation for \(C\) gives \(u\) proportional to \(d\) on \(U\), and then \(q=|u|^2/d-B\). At a maximum of the \(z_1\)-dependent part of \(d\) in the closure of \(U\), these two functions have zero differential. Such a maximum exists by the same harmonic maximum principle used in [the mutual dependence argument](separated.md). The first matrix profile would be stationary. If \(v\) vanishes identically, \(d\) must vary with \(z_2\), since otherwise the second profile has only a single real scalar entry varying. Constancy of \(B\) for all \(z_2\) now gives \(u=0\) and \(q=-B\) on \(U\), again yielding a stationary first profile at the same type of maximum. Both conclusions contradict nonconstancy by the separated theorem.
+
+Thus \(\Delta_1 d=0\). Interchanging the first two coordinates, with the corresponding exchange of the off-diagonal variables, gives \(\Delta_2 d=0\), hence constant \(h_3\). Neither \(a\) nor \(b\) can be constant on the third profile, since such a linear relation would have to be divisible by \(F\) and we already excluded factors depending on \(a,b\) alone. Therefore \(h_1,h_2\) are nonconstant. Applying the result cyclically proves the claimed two-relation obstruction.
