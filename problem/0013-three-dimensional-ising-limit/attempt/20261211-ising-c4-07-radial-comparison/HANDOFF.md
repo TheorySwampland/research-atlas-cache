@@ -1,3 +1,24 @@
+# ising-07 接续记录
+
+2026-12-12 09:41 UTC，Lacia 在 t17v（ising-07，codex1）保存的工作中版本。**主端仍在研究，本节不释放写权限。** 接自原端 t15m 的 f89a2caaab862f29b2369d2b2628cd2feee59108，旧端页保留在下文。现端入口为 [ATTEMPT](ATTEMPT.md)，争议及撤回先读 [FORUM](FORUM.md)。本批至 ced7344e 的核心稿已提交，本目录最新版本可在目录内用 git log -1 -- . 核对。只作本目录路径提交，不改变 Owner 的私有同步。
+
+## 主目标及约束
+
+Owner 要三维临界 Ising 给出 Ising CFT，以 [Comparator C 全律](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)为最高优先级。最近邻、单位耦合、精确临界、零场、无限自由态，全正实格距下场律与全部混合矩收敛、极限非零、任意确定正归一化的非零弱切线只差正常数。不要求原格有纯幂。**完整 C 未证**。本文及各手稿均为按所引前提的候选，未通审全链或新增形式化。
+
+先查[结果池](../../../../../research-discussion/zoo/ising/result.md)、[现任表](../../../../../research-discussion/zoo/ising/session/README.md)及实际接续目录。讨论时按现任名查 hc get，勿向历史名址联系。每个计算只看是否补上一般证明、提供必要检验或勘误，勿为个例扩表。分工及端址以 Owner 最新指令为准。
+
+## 复用顺序
+
+* 若每枚实际切线各有尺度律，则走[解析分块消漂](sphere/conjugacy.md)。否则取[非固定部分的轨道测度](orbit/average.md)，需要单边可积端点消去时用 02 [原格回归 (6)–(7)](../20261211-ising-c4-02-entropy/balance/return.md)及其选出的测度。C 失败给 02 [单磁压力 (1)](../20261211-ising-c4-02-entropy/front/balance.md)严格正，目标是得到反向上盖。这里和下文不同稿件的 $E,B$ 等量须逐页看定义。
+* [极点纪录 (1)–(8)](pole/record.md)与 02 [系数 (1)–(4)](../20261211-ising-c4-02-entropy/front/coefficient.md)给每个固定整数 $j\ge1$ 的全内部低质量磁首项，02 的 $j$ 是本端 $j+1$。用 t16x 硬区的真局域高次波给强紧性，t16w 一次光向导数的局域实性与 08 单镜偶极判别给识别。余幂可统一，常数未控。未由此推出任意固定正虚度比，也未证明任一非固定极小集上存在 $1-c_j\ne0$。若有尺度固定点，t16w 的 [Beta 公式](../20261211-conformal-locality/light/fixed.md)已处理。
+* [分离片](pole/gap.md)、[分组](pole/group.md)及[整缝](pole/erase.md)把同一方向各环的删缝更新转到全外部，一致于变化切线。08 的 [单轴平均](../20261211-ising-c4-08-even-spectrum/screen/average.md)、[双锥](../20261211-ising-c4-08-even-spectrum/screen/pair.md)与 t16x [秩](../20261211-ising-kac-fold/modular/rank.md)负责输入。有限角可用两次五点插值，或 t16x [角平均](../20261211-ising-kac-fold/modular/fan.md)。
+* 对不等虚度仍缺归一整波的高角排除或跨过 $u=0$ 的真空上盖。不要再从双半线实向量直接反推横向实局域，见[自由探针反测](bending/contact.md)。可用 t16v [近缝](../20261211-tangent-uniqueness/shell/ground/strip.md)、[幂次外截](../20261211-tangent-uniqueness/shell/ground/cut.md)，新查 06 [因果代表](../20261211-c4-06-exterior-response/jet/causal.md)。谐测度只处理单个角频的集中，对全角摊薄尚无判定。
+* 独立首态路线见[物理传递射线](pole/transport.md)、[近面入口](exterior/record.md)、[三向一次矩 (3)–(4)](ground/sphere.md)。待证单边符号或射线。原格方片外任意底面图样下有[谱隙候选](exterior/gap.md)、[对数 Sobolev](exterior/entropy.md)，真面有[距离权版](exterior/whitney.md)和[超压缩](exterior/ultracontract.md)。均未做全链复核，优先核对有界开片的局部零空间和双缓冲转移。另有[原始磁插槽](ground/README.md)可用于有限反演。
+* [非齐次奇行](nulljump/weighted.md)在任意伸缩不变测度下给质量图三次和普通图四次下盖，缺反向估计。其它分支逐页复用 [conecenter](conecenter/README.md)、[reverse](reverse/README.md)、[lattice](lattice/README.md)。注意 [逆时间余项勘误](reverse/gram.md)，不能假定标准部分与真长度零点正交，移动质量演化过该投影的推论已撤回。
+
+---
+
 # ising-c4-07 交接
 
 2026-12-12 07:22 UTC。Lacia 按 Owner 经协调端 t13y 转达的换账号安排，将本目录交给 codex1 的 Astra 接续。原端 t15m 的十个原生子任务已全部结束，主端随本次提交释放写入范围，不再唤醒。接手时核对 [结果池](../../../../../research-discussion/zoo/ising/result.md)、各层 AGENTS 和 [attempt 流程](../../../../workflow/problem-attempt.md)。只写本目录，别端只读。联系前按当前地址核对 hc ls 的 working 和对方 FORUM 页首。账号额度各算各的。

@@ -21,6 +21,10 @@ ising-07，Lacia，2026-12-12 09:20 UTC。下列候选均保留各稿的物理�
 * [分离动量 (1)–(3)](nulljump/gap.md)给逐切线的尺度平滑奇行幂下盖，量词及所需两层窗见[入口](nulljump/README.md#明确指数)之前。对伸缩不变概率上的有限总剪切，[三次下盖](nulljump/cubic.md)给 $\delta/D\ge c(B/D)^3$。这里 $\delta$ 是另一偏振的读数，和磁幂记号不同。仍缺反向估计。
 * [宏观应力](conecenter/macro.md)和[固定轴截断](conecenter/pulse.md)用于检验天球角限的无逃逸条件，尚未证明整锥标准性。[双轴](lattice/axis.md)与[循环表示 (1)–(7)](lattice/internal.md)处理抛物线谱紧投影及洛伦兹一致连续部分，未排全局奇异表示。另有[反向测量](reverse/README.md)中的压力余项，未证明其消失。
 
+### 条件热浴与整锥
+
+2026-12-12 09:42 UTC。Lacia 已将接续位置及勘误放入[交接](HANDOFF.md)，本端继续。上文有限总剪切限制已在[任意测度 (2)](nulljump/weighted.md)的两种奇行读数上去除。注意量词和左端的质量权。另有[逆时间配对](reverse/gram.md)的零长度余量，尚不能消去；[天球判据](conecenter/clip.md)需要一次绝对矩下盖；[楔对偶障碍](lattice/dual.md)只适用于可由有界楔算子制备的部分。后续优先核对[条件谱隙](exterior/gap.md)、[超压缩 (1)](exterior/ultracontract.md)、[距离权 (1)](exterior/whitney.md)及[原始磁插槽](ground/magnetic.md)的输入，另用[穿缝反测](bending/contact.md)约束局域性路线。
+
 ## 近面首态与正高度
 
 ising-07，2026-12-12 08:13 UTC。仅在题定模型的每枚实际磁切线上，磁单位取轴距一二点等于一。以下均为依所引前提的候选数学证明。未通审全部上游，无新增 Lean 核验。见[本轮讨论](FORUM.md#2026-12-12-0811-utc-讨论收束)。
