@@ -8,6 +8,8 @@
 * [comparator](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0081-n4-sym-index-dressed-entropy) 状态 Drafted，主命题 `dressed_index_entropy` 的证明仍为空。核对该题的 `Challenge.lean`、`Definition.lean`、`N4Index.lean`、`N4BlackHole.lean` 后，各项量词一致。使用归一化 $U(N)$ Weyl 积分是因被积函数对共同中心相位不变，字符仍减一。提取半径 $|x_i|=|p|=1/2,\ |q|=1/4$ 在合法室内。比较域用正则面投影加非负着装后取内部，熵用闭包，窗口逐项取模。2026-11-26、11-29 的三次 pass 是题意审阅，最近指纹 `86061b361fe66b45`。
 * [调度记录](https://github.com/ACACIA0047/research-discussion/blob/main/zoo/atlas/STATUS.state.md) 本题为 spectral-b，端名 `atlas-81`。启动时 [查重文件](https://github.com/ACACIA0047/research-discussion/blob/main/zoo/lean/screen/spectral-b.md#n4-sym-81) 正在生成，02:42 UTC 已读本题段，文件当时 SHA-256 为 `65dd152c9aa5d6b331ca80096b7663f175873b6ea586ab75ba97bbfdc035428b`。该记录允许继续研究，要求本机局部定理按条件使用。
 
+02:42 UTC 后查重文件有过文字更新。03:04 UTC 复看 #81 段，进一步明确相邻系数结论的量词，结论范围未变。更新后 SHA-256 为 `82974f4189a199c5339cb4ac3669c6e0d2a3353b5418d68261ecac08fac54c6d`。
+
 ## 本机基线
 
 [登记](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/n4-sym-81/status.toml) 为 Partial。[复核](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/n4-sym-81/review.md) 截至 2026-10-29 23:43 做了增量评估、抽查及部分证书核对，未独立复核全链条。
