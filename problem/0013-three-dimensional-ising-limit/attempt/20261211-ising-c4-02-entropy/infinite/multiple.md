@@ -81,7 +81,7 @@ $$
 
 ## 反号两槽
 
-记 $\mathcal J$ 为楔共轭在内部空间的反酉作用。由 08 [内部测度的对称性](../../20261211-ising-c4-08-even-spectrum/ward/measure.md#一阶二阶矩与对称)，对实剖面有 $\mathcal J G_g\mathcal J=G_g$，故 $\mathcal J P\mathcal J=P^*$。同一反酉保持 $M,\kappa$，保持 $J_t,J_\ell$ 的实输入而反转 $J_w$ 的实输入。因此 $\mathcal J Z_p=Z_{-p}$，$\mathcal J L_p=L_{-p}$，且 $\mathcal J U_p=U_{-p}$，末式可直接用 $U_p=p^2\kappa Z_p/2+W_p$ 及有理波验证。正长度上的稳定式按长度窗先作。故在 $q=-p$ 时，(1) 第二项由反酉恰等于第一项，不需取实部，即得 (2)。最后在 (2) 用 $P=\nu(y)$ 及 (6)，按反酉
+记 $\mathcal J$ 为楔共轭在内部空间的反酉作用。由 08 [内部测度的对称性](../../20261211-ising-c4-08-even-spectrum/ward/measure.md#一阶二阶矩与对称)，对实剖面有 $\mathcal J G_g\mathcal J=G_g$，故 $\mathcal J P\mathcal J=P^*$。同一反酉保持 $M,\kappa$，保持 $J_t,J_\ell$ 的实输入而反转 $J_w$ 的实输入，见 08 [径向稿的实结构](../../20261211-ising-c4-08-even-spectrum/radial.md)及 07 [单切线反酉](../../20261211-ising-c4-07-radial-comparison/orbit/jump.md#仅用实动量)。因此 $\mathcal J Z_p=Z_{-p}$，$\mathcal J L_p=L_{-p}$，且 $\mathcal J U_p=U_{-p}$，末式可直接用 $U_p=p^2\kappa Z_p/2+W_p$ 及有理波验证。正长度上的稳定式按长度窗先作。故在 $q=-p$ 时，(1) 第二项由反酉恰等于第一项，不需取实部，即得 (2)。最后在 (2) 用 $P=\nu(y)$ 及 (6)，按反酉
 $$
             \langle Z,\nu(y) Z_{-p}\rangle_X
                          =\langle Z_p,\nu(y)Z\rangle_X

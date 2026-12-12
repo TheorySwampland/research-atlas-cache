@@ -54,7 +54,7 @@ $$
 
 ## 一般弱零列
 
-对任意弱趋零的 $\zeta_i\in\mathcal H_i$，固定 $\epsilon>0$，置 $F_{\epsilon,i}=e^{-\epsilon B_i^2}$。则 $F_{\epsilon,i}\zeta_i$ 以及 $S_{-,i} F_{\epsilon,i}\zeta_i$ 都弱趋零。确实 $e^{\pi B_i-\epsilon B_i^2}$ 是推进谱的有界连续函数，对应的推进积分核一次可积；$\mathcal J_i$ 是楔反射反酉，保持强收敛，因为在磁多项式上只作固定的几何变换和复共轭，见 t13v 楔稿。于是
+对任意弱趋零的 $\zeta_i\in\mathcal H_i$，固定 $\epsilon>0$，置 $F_{\epsilon,i}=e^{-\epsilon B_i^2}$。则 $F_{\epsilon,i}\zeta_i$ 以及 $S_{-,i} F_{\epsilon,i}\zeta_i$ 都弱趋零。确实 $e^{\pi B_i-\epsilon B_i^2}$ 是推进谱的有界连续函数，对应的推进积分核一次可积。$\mathcal J_i$ 是楔反射反酉，保持强收敛，因为在磁多项式上只作固定的几何变换和复共轭，见 t13v 楔稿。于是
 $$
   F_{\epsilon,i}\zeta_i
       =\tfrac12(1+S_{-,i})F_{\epsilon,i}\zeta_i

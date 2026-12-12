@@ -21,14 +21,14 @@ $$
 当 $n=1$ 时右端用长度带读出。所有这些量在切线紧集上一致有界，允许 $p$ 留在任意非零紧段。取 $b,k$ 外部变量上固定的光滑紧带波包 $\Psi$，支撑在 $b>0$，范数一。若 $X_i\to X$，则
 $$
  \boxed{\qquad
-     \Psi\otimes P_i Z_{p,X_i}\longrightarrow
+     \Psi\otimes P(X_i) Z_{p,X_i}\longrightarrow
                                     \Psi\otimes P Z_{p,X},\qquad
-     \Psi\otimes D_p P_i Z_{p,X_i}\longrightarrow
+     \Psi\otimes D_p P(X_i) Z_{p,X_i}\longrightarrow
                                \Psi\otimes D_p P Z_{p,X}
                               \quad\text{强}.
    \qquad}                                                         \tag{2}
 $$
-此处 $P_i$ 表在 $X_i$ 的整个乘积，不是上一式中删去一因子的记号。两向量上的断言可分别复线性延拓，(1) 只按实剖面使用。特别对 $p,q\ne0$，
+此处 $P(X_i)$ 表在 $X_i$ 的整个乘积。两向量上的断言可分别复线性延拓，(1) 只按实剖面使用。特别对 $p,q\ne0$，
 $$
       \boxed{\quad X\longmapsto \langle Z_p,P Z_q\rangle_X
                        \quad\text{连续}.\quad}                    \tag{3}
@@ -64,4 +64,4 @@ $$
 
 当 $n\ge2$ 时将一个因子分给第一槽，其余给第二槽，用 (2) 的普通强连续性即得 (3)。$n=1$ 时在 $Z_p,Z_q$ 先作共同截断，使用 $|G_{g_1}|\le C\min(1,\Lambda^2)$，再去截断。这也给出了[原单次连续性稿](continuity.md)的另一条证明。
 
-**范围。** (2) 是调和波在这些乘子作用后的强连续性。未证明 $\mu_X(g)$ 在所有变化 Hilbert 向量上强连续。若某个 $g_j(0)\ne0$，可先减去该值再展开乘积，需保留至少一枚零点消去因子才使用 $Z_p$ 的本页版本。
+**范围。** (2) 是调和波在这些乘子作用后的强连续性。关于一般向量的另一证明见[全空间强连续性 (1)](operator.md)。若某个 $g_j(0)\ne0$，可先减去该值再展开乘积，需保留至少一枚零点消去因子才使用 $Z_p$ 的本页版本。
