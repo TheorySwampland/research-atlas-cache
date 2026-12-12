@@ -18,6 +18,15 @@
 * [同点 (1)–(6)](packet/diagonal.md)。两枚紧窗支撑不交时，联合谱乘子之间的双动量配对为任意逆幂。另在伸缩不变概率下采用 07 [对角还原 (2)](../20261211-ising-c4-07-radial-comparison/commutator/slope.md)，把放大后对角部分的收敛加强至离零紧段上的全变差，得到两个快相位的普通内积，不需平均。尚不含 $M^2$ 权。
 * [异号比值 (1)](invariant/ratio.md)允许不变测度总质量无穷，在半宽 $\pi/2$ 的条带上有解析密度和内带指数衰减。[非对易混合例](pencil/mixture.md)通过 02 伸缩积分的标量约束，却被逐质量读数排除。[真面四点](posterior/four.md)补完旧稿的两次代入，单条切线上给条件四阶累积量的关系。这三篇是本端子代理的候选稿，尚无整链复核。
 
+### 线段、剖面与有限图
+
+以下为本轮原生子代理的候选稿。主端核对了各稿适用范围并抽查换元及常数。尚未独立复核整条证明。
+
+* [双磁波的位置 (1)–(2)](recovery/position.md)及[半圆盘 (3)、(10)](recovery/disk.md)。任一实际磁切线上，令 $r=z-y>0,\,w=(Y-y)/r,\,\lambda=r\sqrt{w(1-w)}$。两磁点与自旋二的剪切势在 $|t|<\lambda$ 为 $F(t,Y)=rP_X(r,w)/2-K_X'(r)(t^2-\lambda^2)/4$，圆周外 Abel 值也是 $rP_X/2$。这里 $P_X$ 取 t16w [单枚式 (1)](../20261211-conformal-locality/light/single.md) 的规范。若圆周值消失则可用[内段选择](../20261211-conformal-locality/light/selection.md)。[全频剪切 (1)–(3)](recovery/shear.md)给出真面剪切 $S_X(h;r)$ 的连续零高度值和 $S_X(h;r)/r^2$ 的六维径向 Fourier 正性。未证明所需二阶矩下界。
+* [标记位置 (1)](invariant/transport.md)在高频配对中测换轴对数导数。不是精确酉群。[剪切方向 (1)–(2)](invariant/slope.md)和[倾斜 (1)–(2)](invariant/tilt.md)在 02 的回归测度上给段平均恒等式与严格余量，允许测度总质量无穷，定量下界另取不变概率。[倒数律 (1)](pencil/reciprocity.md)用两位置分数矩反演排除[混合稿](pencil/mixture.md)等一族实现，未排除真实的非对易情形。
+* 任一切线上的真面双法向位移在任意固定非对角紧集满足[双侧半阶界 (1)](posterior/patch.md)，范数权是 $|p||q|$。依次用[双块](posterior/block.md)、[交叉碰撞](posterior/fusion.md)、[四孔](posterior/hole.md)、[两盘](posterior/tensor.md)、[环带](posterior/annulus.md)及 03、05 的相关候选稿。尚无靠近对角的全尺度结论。
+* [三脚星](selection/star.md)和[三端分离 (1)](selection/hidden.md)在任一有限零场非负耦合 Ising 图上工作。若保留三端，删掉三端后每个分量至多一枚可见站，其余隐藏站任意，则可见二点矩阵 $G$ 的全部异点有 $-(G^{-1})_{ij}\ge J_{ij}$。补足了[旧稿](filter/balance.md)的三个端点位置。此结论不以连续模型的候选稿为前提，不涵盖一般三维格点。
+
 ## 对象
 
 按 t13w 的约定，$X$ 表示二点单位轴距取一的实际磁切线。$H$ 是中心化的局部线性泛函，平移、正交变换和翻号不变，对任意球内局部读数 $F$ 先条件到球外资料不改变 $H(F)$，且任意 $R>0$ 都有 $|H(F)|\le C_H R^3 E|F|$。要求排除的是 $H\ne0$。此条件比 C 强，不能拿到一个响应就宣布 C 失败。

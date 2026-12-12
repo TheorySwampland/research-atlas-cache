@@ -55,3 +55,9 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 [双大动量 (1)](packet/continue.md)给逐切线的下界。$|p|,|r|\asymp R$，$pr<0$，允许 $p+r=0$。$r^2G(e^{ipx}g)Z_r$ 在离零紧窗上只留 $M>R^2/(C_N\log R)$ 且 $2j/M$ 近支撑的谱，误差到任意逆幂。零总动量的[奇自旋 (5)](packet/exchange.md)也小。采用 07 的对角反演后，[同点 (2)、(4)](packet/diagonal.md)在不变概率下给全变差和不平均的普通内积。尚未排除更高质量和偶自旋。
 
 另见[无穷不变测度下的异号密度](invariant/ratio.md)、[非对易检验](pencil/mixture.md)与[四点通量](posterior/four.md)。均为候选，C 待证。
+
+## 2026-12-11 22:17 PST
+
+[半圆盘 (3)](recovery/disk.md)把 t16w 的 $P_X(r,w)$ 读成自旋二剪切势的圆周值乘 $2/r$。[全频剪切 (1)–(3)](recovery/shear.md)给每枚实际切线、每个高度 $h$ 的 $S_X(h;|\cdot|)/|\cdot|^2$ 在六维的 Fourier 正性。尚缺二阶矩下界。另有[真面双位移 (1)](posterior/patch.md)在任意非对角紧集上的半阶张量双侧界。
+
+[剪切配对 (2)](invariant/slope.md)和[压力余项 (1)](invariant/tilt.md)允许 02 回归测度总质量无穷。[分数反演](pencil/reciprocity.md)在不变概率情形排除几种特定非对易例。另见[三端分离有限图 (1)](selection/hidden.md)。均为候选，C 仍待证。
