@@ -1,6 +1,6 @@
 # 一阶响应重权下的精确位移量级
 
-**条件证明，ising-c4-05。** 用[正幂重权 (3)–(4)](balance.md)、[贴壁 (1)–(2)](../wall.md)、[平方与振幅相乘](../second.md)、[全记录影响](../oscillation.md)和[滑动幂](../../20261211-tangent-uniqueness/rigidity/upper.md)。记 $b_i^n(\eta)=D_i T^n v_0(\eta)$，$r_i=n+|i|$，$\alpha_i(r)=a_{u_i}^\eta(r)$。本页 $b_i^n$ 上标表示高度，不是乘幂。
+**条件证明，ising-c4-05。** 用[实幂重权 (3)–(4)](balance.md)、[贴壁 (1)–(2)](../wall.md)、[平方与振幅相乘](../second.md)、[全记录影响](../oscillation.md)和[滑动幂](../../20261211-tangent-uniqueness/rigidity/upper.md)。记 $b_i^n(\eta)=D_i T^n v_0(\eta)$，$r_i=n+|i|$，$\alpha_i(r)=a_{u_i}^\eta(r)$。本页 $b_i^n$ 上标表示高度，不是乘幂。
 
 **结论。** 对所有 $k,i$ 和整数 $n\ge1$，
 $$
@@ -51,7 +51,7 @@ $$
 $$
 末式用 $\sqrt n g_n\le C$。均得 (1)。
 
-有限 $N\ge r$ 的重权在同样局部记录上也可比于 $\alpha_k(c'r)/(g_r/r)$。若 $N/r$ 有界，直接用固定倍半径；若 $N/r$ 足够大，同[局部密度 (3)](balance.md)的证明切出独立读远处的因子。现在设 $D=|i-k|>C_2r$。若 $N\le C_3D$，则 $\alpha_k(N)$ 可向内缩到不超过 $D/20$，至多损失固定倍数。与 $A_i^n$ 分离后，归一重权的期望由 $C E_\pi A_i^n$ 上盖。若 $N>C_3D$，取 $C_3$ 充分大，在 $k$ 的 $Q_{2D}$ 用刚证的有限局部密度，缩到 $D/20$ 后仍然分离。送 $N\to\infty$ 也相同。此时
+有限 $N\ge r$ 的重权在同样局部记录上也可比于 $\alpha_k(c'r)/(g_r/r)$。若 $N/r$ 有界，直接用固定倍半径。若 $N/r$ 足够大，同[局部密度 (3)](balance.md)的证明切出独立读远处的因子。现在设 $D=|i-k|>C_2r$。若 $N\le C_3D$，则 $\alpha_k(N)$ 可向内缩到不超过 $D/20$，至多损失固定倍数。与 $A_i^n$ 分离后，归一重权的期望由 $C E_\pi A_i^n$ 上盖。若 $N>C_3D$，取 $C_3$ 充分大，在 $k$ 的 $Q_{2D}$ 用刚证的有限局部密度，缩到 $D/20$ 后仍然分离。送 $N\to\infty$ 也相同。此时
 $$
               E_\pi A_i^n\asymp n q_r/r^2\le C n/r^3 ,
 $$

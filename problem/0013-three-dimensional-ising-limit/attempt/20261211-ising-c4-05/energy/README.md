@@ -2,7 +2,7 @@
 
 **ising-c4-05 · Lacia 的条件推导。** 面向[本端 Comparator C 目标](../ATTEMPT.md)。仅讨论固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态及其实际磁切线。**C 待证。** 以下依赖 t13s、t13t、ising-c4-03、本端和 evolution 的候选稿。已按正文前提核对本目录的推导次序、符号与积分阶数，未独立复核全部上游，未经形式化。
 
-**主要进展。** 正高度读数投到真面后，法向通量减去真空项给正能量，来自一份与面积奇异、满支撑的随机测度。以条件二点和三点的比值可写出伸缩通量期望的绝对可积公式，还得到分离真空预测的三点核及局部半阶型。尚缺证明迹判据中的一个有号积分为零，亦未排除各条切线均有尺度律时的漂移。
+**主要进展。** 正高度读数投到真面后，法向通量减去真空项给正能量，来自一份与面积奇异、满支撑的随机测度。以条件二点和三点的比值可写出伸缩通量期望的绝对可积公式，还得到分离真空预测的三点核，以及反演后全局等价于半阶 Sobolev 范数平方的正型。尚缺证明迹判据中的一个有号积分为零，亦未排除各条切线均有尺度律时的漂移。
 
 ## 记号
 
@@ -20,6 +20,7 @@ $\xi$ 是水平面 $P$ 的真实磁迹，$u_F=E[F\mid\xi]$，$F$ 为正高度紧
 | 伸缩通量的期望满足 $E D u_F=-\iint \lvert y-z\rvert^2 Q_F(y,z)\,d^2y\,d^2z$ | [通量投影 (1)](profile.md)、[镜奇消去 (1)–(6)](cancellation.md)、[迹积分 (1)–(6)](trace.md)。$Q_F\,d^2y\,d^2z=E[k c_F M(dy)M(dz)]$，先取期望再绝对可积 |
 | 法向真空预测的局部能量 $V_z(f,g)$ 由全对称三点核 $N$ 唯一表示，两近一远时 $N$ 是六次核 $j$ 乘三次核 $J$ 加严格幂余项 | [三点核 (1)–(5)](triple.md)、[融合 (1)–(3)](fusion.md)、[仿射消去 (1)](affine.md)。$j$ 取 ising-c4-03 的[单位](../../20261211-ising-c4-03-even-channel/plane/energy.md)，$J$ 取 [evolution 的无穷远型](../evolution/infinity.md) |
 | $V_z(f,f)=j(R)Q_X(f,f)[1+O((s/R)^\rho)]\asymp R^{-6}\lVert f\rVert_{\dot H^{1/2}}^2$，$s$ 为 $f$ 的支撑半径，$R\gg s$ 为圆心到 $z$ 距离 | [局部半阶型 (1)](elliptic.md)。误差统一于所有符号及频率，另用[无穷远谱下盖](../evolution/lower.md) |
+| $V_z(f,f)\asymp\lVert f_z^\#\rVert_{\dot H^{1/2}}^2$，常数独立于频率、符号和支撑内外半径。$f_z^\#(u)=\lvert u\rvert^2 f(z+u/\lvert u\rvert^2)$ | [多尺度测试 (1)–(2)](test.md)、[内端抑制 (1)](inner.md)、[全局双侧界 (1)](global.md)。对任意避开 $z$ 的紧支光滑 $f$ 成立 |
 | $R_X(\lvert x-y\rvert)=\frac12\mathrm{pv}\int(z-x)\cdot(z-y)N(x,y,z)d^2z$ 测到应力迹的一份法向一次积分，$\lvert R_X(r)\rvert\lesssim r^{-5}$ | [法向一次矩 (1)](moment.md)。已有尺度律时 $R_X=0$，且 $N$ 是三份逆三次距离的积乘正常数，见[共形检验 (1)](conformal.md)。未证逆向 |
 | 法向二次矩满足 $-6\int_h^R d^3 S_X(d)\,dd=\int_h^R r^5 b_X(r)\,dr+O(1)$，误差统一于全部区间和切线 | [法向二次矩 (1)–(3)](sum.md)。$\iint f(y)g(z)S_X(\lvert y-z\rvert)d^2y\,d^2z=2\int_0^\infty H(t)dt$，须用所有正高度 |
 

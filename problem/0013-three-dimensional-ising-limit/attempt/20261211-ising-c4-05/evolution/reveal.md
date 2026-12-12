@@ -20,7 +20,7 @@ $\kappa_i$ 是[单站系数](calibration.md)中的函数，连续且有固定正
 
 ## 有限盒上的路径级数
 
-先在上半空间有限自由子盒中计算。给 $ \eta$ 抽独立速率二的时钟，负站在其首次响时披露，正站始终不披露。令 $\mu_s$ 为至时刻 $s$ 的后验，$p_j(s)=\mu_s(\eta_j=-)$，$a_i(s)=\operatorname{Cov}_{\mu_s}(\eta_i,g)$。已披露站称为冻结。置
+先在上半空间有限自由子盒中计算。给 $\eta$ 抽独立速率二的时钟，负站在其首次响时披露，正站始终不披露。令 $\mu_s$ 为至时刻 $s$ 的后验，$p_j(s)=\mu_s(\eta_j=-)$，$a_i(s)=\operatorname{Cov}_{\mu_s}(\eta_i,g)$。已披露站称为冻结。置
 $$
  A_{ij}(s)=
  \frac{\operatorname{Cov}_{\mu_s}(\eta_i,\eta_j)}{2p_j(s)}
@@ -54,7 +54,7 @@ $$
 
 记 $r_j(\eta)=\mu(\eta_j=-\mid\eta_{\ne j})/\mu(\eta_j=+\mid\eta_{\ne j})$。有限盒上随 $t\to\infty$，所有负站均已披露，给未冻结站在两种符号下的其余自旋都趋向实际记录。若 $\eta_j=+$，则 $e^{2t}p_j(t)\to r_j(\eta)$，故
 $$
-  e^{2t}a_j(t)\ \longrightarrow\
+  e^{2t}a_j(t)\ \longrightarrow
         4\mathbf1_{\{\eta_j=+\}} r_j(\eta) D_j g(\eta).
 $$
 左边由 $C\|g\|_\infty$ 上盖，在 $a(0)=E[\Psi(t)e^{2t}a(t)]$ 中可取极限。再把 $\eta_j$ 的两种取值平均，$D_j g$ 不读此站，便得到 (1) 的显式核

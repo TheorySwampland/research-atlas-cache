@@ -33,11 +33,11 @@ $$
 以下中间估计先在原格取底面为零层，所有半径乘共同格宽，省略取整。$h$ 与其他正尺度先固定再传到切线。记 $X_s^y$ 为 $(y,s)$ 上的自旋除以该尺度的 $g$，$b_y(h,S)=\Gamma_\xi(X_h^y,X_S^y)$。取 $h\ll S$，其中 $S$ 是小于读数最低高度充分多的固定数。按[任意固定底面的相对影响](../oscillation.md)、[贴壁 (1)](../wall.md)和[两段相乘 (7)、(9)–(10)](../second.md)，有
 $$
  \begin{aligned}
- |\Gamma_\xi(A_h^y,F)|&\le C b_y(h,S),\
+ |\Gamma_\xi(A_h^y,F)|&\le C b_y(h,S),\\
  b_y(h,S)&\lesssim b_y(h,l)b_y(l,S)
-                      &&(h\ll l\ll S),\
- 0\le b_y(h,l)&\lesssim(h/l)^p,\
- E b_y(h,l)^2&\asymp(h/l)^3,\
+                      &&(h\ll l\ll S),\\
+ 0\le b_y(h,l)&\lesssim(h/l)^p,\\
+ E b_y(h,l)^2&\asymp(h/l)^3,\\
  E b_y(h,l)&\lesssim (h/l)^{1+\alpha}.
  \end{aligned}                                                     \tag{4}
 $$

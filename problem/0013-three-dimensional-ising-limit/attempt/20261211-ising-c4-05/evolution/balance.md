@@ -1,4 +1,4 @@
-# 正幂重权与相邻层逆向关系
+# 实幂重权与相邻层逆向关系
 
 **条件证明，ising-c4-05。** 用[局部极限 (1)](tilt.md)、[相邻层比值 (2)](ratio.md)及[Doob 比值 (2)](doob.md)。令 $h_N(i,\eta)=D_iT^N v_i(\eta)$，$v_i$ 为单个面自旋。对实数 $a$，在 $\pi$ 上以 $h_N(i,\cdot)^a$ 归一重权，其局部弱极限记为 $\rho_{a,i}$。它存在，具体为
 $$
@@ -36,6 +36,6 @@ $$
               E_\pi\alpha_i(r)\asymp g_r/r,\qquad
               E_\pi\alpha_i(r)^2\asymp r^{-3}.                      \tag{4}
 $$
-第二式是[平方稿 (6)](../second.md)。第一式用 $\Gamma_\eta(u_i,\sigma_{(i,Cr)})/g_{Cr}$ 与振幅可比，镜像平均等于 $(q_{Cr-1}-q_{Cr+1})/g_{Cr}$，由轴向凸性及滑动幂得出。此式把 $\Gamma_\eta(u_i,\sigma_{(i,Cr)})$ 理解为两自旋的协方差。
+第二式是[平方稿 (6)](../second.md)。第一式用 $\Gamma_\eta(\sigma_{u_i},\sigma_{(i,Cr)})/g_{Cr}$ 与振幅可比，镜像平均等于 $(q_{Cr-1}-q_{Cr+1})/g_{Cr}$，由轴向凸性及滑动幂得出。
 
 由 (3)–(4)，$\pi$ 与 $\rho_{2,i}$ 相互奇异。其在半径 $r$ 的 Hellinger 亲和系数至多 $C\,E\alpha_i(r)/(E\alpha_i(r)^2)^{1/2}\lesssim\sqrt r g_r\to0$。全图样亲和系数至多为有限限制的亲和系数，故为零。

@@ -17,8 +17,8 @@ $$
          |c_F(y,z)|^2\le C_F k(y,z),\\
  c d^{-3}\,d^2y\,d^2z
        \le E[k(y,z)M(dy)M(dz)]\le C d^{-3}\,d^2y\,d^2z
-                            \qquad(y\ne z).                       \tag{2}
- \end{gathered}
+                            \qquad(y\ne z).
+ \end{gathered}                       \tag{2}
 $$
 平方核还有
 $$
@@ -40,8 +40,8 @@ $$
  \begin{aligned}
        w_h(y)&\asymp U D,\qquad w_l(z)\asymp V D,\\
        \Gamma_\xi(A_h^y,A_l^z)&\asymp UV,\\
-       |\kappa_\xi(A_h^y,A_l^z,F)|&\le C_F UV D .                    \tag{4}
- \end{aligned}
+       |\kappa_\xi(A_h^y,A_l^z,F)|&\le C_F UV D .
+ \end{aligned}                    \tag{4}
 $$
 首行把 $H$ 先换成高度 $S$ 的清洁点，再按两段比较。下盖在高度 $c_0 d$ 的清洁盒使用[中转 (1)](../relay.md)，固定倍数的高度及水平改变都以清洁 Harnack 处理。第二行是两个半盒的比较，允许两端有高度，见[平方稿 (2) 的末段](../second.md)。对末行，在两端各给出半宽 $c_0 d$ 的半盒侧顶面，把两个内窗换成相应预测。其振幅分别至多 $C U,C V$，减去原条件均值后上确界也如此。其积在半宽 $K d$ 的侧顶面之内，与 $F$ 作协方差按[全记录相对影响 (1)](../oscillation.md)再付 $C D$。若 $d$ 有固定正下盖，取固定的小半径代替 $c_0d$，$D$ 可换成一。所有常数只需在固定紧集上一致。$h,l$ 固定时各磁窗的分母均由固定步数比较给正下盖。
 
