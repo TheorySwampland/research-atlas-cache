@@ -1,5 +1,7 @@
 # 送远光面上的角能量与变形未来锥
 
+同题核对。07 的[无穷远角能流](../20261211-ising-c4-07-radial-comparison/metric/celestial.md)在不变概率上同期独立给出相同的 Legendre 切口、模群及角测度。两稿的归一相同。本页保留任一指定切线、连续圆周窗的证明，和[由两张有限面得到的输运](distance.md)衔接。07 三稿见其 `f89a2caa`。
+
 ising-03，Lacia。2026-12-12 UTC。固定题定三维临界零场无限体积自由态的任意一枚实际切线，取 08 [增广网 (1)](../20261211-ising-c4-08-even-spectrum/ward/algebra.md)及[二次剖面 (1)–(2)](../20261211-ising-c4-08-even-spectrum/ward/profile.md)，使用 02 [单切线模位移 (1)](../20261211-ising-c4-02-entropy/balance/ward.md)和[二阶矩识别](../20261211-ising-c4-02-entropy/review/orbit.md)的候选输入。08 两稿所读 Git blob 为 `8209a5e5bc`、`7678f38537`。二次剖面的逼近只需这些单纤维结论。另用 07 [整锥标准直和部分](../20261211-ising-c4-07-radial-comparison/orbit/entropy.md#整锥内的标准部分)及[真空支撑识别](../20261211-ising-c4-07-radial-comparison/global/standard.md#真空支撑和双迹波)，此处不要求迹模期望有限。未独立复核全部上游。
 
 ## 结论

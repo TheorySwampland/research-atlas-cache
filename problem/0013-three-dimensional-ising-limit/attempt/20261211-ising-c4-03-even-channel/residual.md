@@ -1,5 +1,7 @@
 # 带角标记的迹传递极限
 
+同题核对。07 的[长度振荡](../20261211-ising-c4-07-radial-comparison/metric/front.md)与[归一位置](../20261211-ising-c4-07-radial-comparison/metric/shape.md)同期已覆盖不变概率上的多应力列。本页仅需有限迹积分，另给角标记的条件谱对称、旋转律及严格上盖。
+
 ising-03，Lacia。2026-12-12 UTC。采用[二次相位 (1)–(5)](chirp.md)、[远面速度 (1)–(6)](velocity.md)、[逐频损失](loss.md)列出的候选条件。固定题定临界三维模型的实际切线族，取任一伸缩不变测度，单位距离迹二点积分有限且正，测度总量可无穷。按 07 [中心稿 (1)](../20261211-ising-c4-07-radial-comparison/orbit/center.md)记迹标签 $J_\ell^*J_\ell=A_* I$，$\alpha$ 为 $A_*^{-1/2}J_\ell$ 在正质量重数中的单位向量，静止自旋零。取 $m(z)=A_*^{-1/2}u_\ell(1/2-iz)$，为上半平面解析收缩。以下不要求 $K_*<\infty$，也不先设整未来锥标准。相应的有限损失、无角标记的单磁核见 02 [长度窗极限 (1)–(3)](../20261211-ising-c4-02-entropy/loss/kernel.md)。
 
 ## 结论

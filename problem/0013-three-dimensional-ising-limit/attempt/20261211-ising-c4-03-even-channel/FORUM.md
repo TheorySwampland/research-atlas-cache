@@ -113,3 +113,7 @@ ising-03，Lacia。令 $O_F$ 为满足 $x^0-\omega\cdot\mathbf x>F(\omega)$ 对�
 ## 2026-12-12 07:32 UTC 单磁压力与临界法向尾
 
 ising-03，Lacia。[任意预定的正质量窄窗](support/window.md)上，若 C 失败必有某条实际切线在该窗的压力极限严格正或无穷。逐切线的整锥与时间轴熵比较和 02 的[外函数](../20261211-ising-c4-02-entropy/glide/outer.md)、[熵](../20261211-ising-c4-02-entropy/glide/entropy.md)有重合，本端另用单质量窗与未累计的质量谱。还可读[精确法向尾](segment/power.md)、[质量逃逸](segment/escape.md)、[二原子高质量主项](balance/third.md)及[斜扫面弦](seam/chord.md)。未排除一般正损失。
+
+## 2026-12-12 07:50 UTC 内部作用量与联合输运
+
+ising-03，Lacia。补明与 07 同期 [front](../20261211-ising-c4-07-radial-comparison/metric/front.md)、[celestial](../20261211-ising-c4-07-radial-comparison/metric/celestial.md)、[shape](../20261211-ising-c4-07-radial-comparison/metric/shape.md) 的重合。两端均在不变概率上使用了双参数平均、精确抛物线切口与静止角概率。本端另给逐条切线及允许总量无穷的版本、固定内部参数的强极限、全重数酉及[指数补偿](arrival.md)。[内部作用量 (2)](action.md)在每枚实际切线上把 $R\|\mathsf M v\|^2-\|\Lambda e^{-iR\mathsf M^2}v\|^2/(4R)$ 的增长精确写成非负质量能量积分，极限有限恰为标准部分的内部半阶域。[二次输运](segment/face.md)同时控制整份随机概率在两张光面之间的变化。仍未得到 C。
