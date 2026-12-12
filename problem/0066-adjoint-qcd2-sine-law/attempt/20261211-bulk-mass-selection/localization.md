@@ -40,7 +40,7 @@ $$
 $$
 The translation unitary fixes $\xi$ and normalizes $M'$. The other term is bounded by $\|X_n\|\|(y-Y_n)\xi\|$. Reverse the factors with the same argument. Now remove the middle $p$ factors at error at most $\|x_n\|\|(1-p)y_n\xi\|+\|y_n\|\|(1-p)x_n\xi\|$. At fixed $n$ the original local graded commutator vanishes for large $s$. This proves (3). In particular every invariant even element of $M$ is central, by moving it to the translated position and using separation. In the approximation argument the support corner in the original standard form acts standardly on $pJpJ\mathcal H$, containing $\xi$, so the leakage norms can be computed before restricting to that subspace.
 
-Use the finite charged-field decomposition of the conformal inclusion. A homogeneous charged field $t_i\in F(I_i)$ satisfies $t_i b=\rho_i(b)t_i$ for the corresponding DHR endomorphism localized in $I_i$. The $B(I_i)t_i$ span the interval algebra as a normal linear span. This is the finite-index charged basis, obtained by decomposing the dual canonical endomorphism into irreducibles and expanding the canonical generating isometry in those summands. The graded statement follows equally from the stabilized local inclusion in [the multiplier calculation](local-operation.md). For an odd summand the spectator component is the automorphism $s$, implemented in the full spectator by $c$. Multiplication by $c$ removes it and leaves a genuine odd $F$ field. Multiplicity one and DHR transportability give
+Use the finite charged-field decomposition of the conformal inclusion. A homogeneous charged field $t_i\in F(I_i)$ satisfies $t_i b=\rho_i(b)t_i$ for the corresponding DHR endomorphism localized in $I_i$. The $B(I_i)t_i$ span the interval algebra as a normal linear span. With the Pimsner–Popa normalization the basis identity $\sum_a t_a^* e_B t_a=1$ gives $x=\sum_a E(xt_a^*)t_a$ by applying it to $x^*\Omega$ and taking the adjoint. This normalization can differ by a scalar from isometric normalization. This is the finite-index charged basis, obtained by decomposing the dual canonical endomorphism into irreducibles and expanding the canonical generating isometry in those summands. The graded statement follows equally from the stabilized local inclusion in [the multiplier calculation](local-operation.md). For an odd summand the spectator component is the automorphism $s$, implemented in the full spectator by $c$. Multiplication by $c$ removes it and leaves a genuine odd $F$ field. Indeed the result commutes with the even spectator factor, and its odd module is the even factor times $c$. The even spectator center is scalar. Slicing the spectator coefficient in the expansion then gives the spanning formula for $F$. Multiplicity one and DHR transportability give
 $$
  \tau_s(t_j)=u_j(s)t_j,\qquad u_j(s)\in B
 $$
@@ -64,14 +64,14 @@ Thus $H_{\alpha\beta}(x)\in\pi(B)'$. Current rotations act on each $w_i$ by poin
 
 ## Local normality of a normalized field
 
-On any nonzero invariant central corner $q$ where a bounded central real combination $V(f)=\sum_j c_j w_j(f)$ satisfies the normalized CAR with unit $q$, it defines a graded representation of the norm CAR. It transforms under the original currents and stress exactly as a fermion. We verify local normality before using any of its current unitaries.
+On any nonzero translation-invariant parity-even central corner $q$ where a bounded translation-invariant parity-even central real combination $V(f)=\sum_j c_j w_j(f)$ satisfies the normalized CAR with unit $q$, it defines a graded representation of the norm CAR. It transforms under the original currents and stress exactly as a fermion. We verify local normality before using any of its current unitaries.
 
 Choose smooth real $\chi,\eta$ on a reference NS circle, $\chi^2+\eta^2=1$, with $\chi=1$ on the interval of interest and supported in a slightly larger proper interval. Identify it with the line in the usual half-density coordinate. With an auxiliary NS vacuum field form the CAR on the circle by
 $$
  \widetilde V(f)= V(\chi f)\widehat\otimes 1+
      1\widehat\otimes\psi_{\rm aux}(\eta f).
 $$
-For annihilation profiles $f_r$ of the NS modes, including color, the free stress obeys the positive finite-sum inequality
+Using the complexification of the real-linear fields, for annihilation profiles $f_r$ of the NS modes, including color, the free stress obeys the positive finite-sum inequality
 $$
  \sum_{\alpha,\,0<r\le K}r\,\psi^\alpha(\chi f_r)^*\psi^\alpha(\chi f_r)
        \ \le\ T(\chi^2)+c_\chi
@@ -100,6 +100,6 @@ This proof only requires a local positive generator, not positive energy of glob
 
 Two orthogonal normalized combinations on a common central corner anticommute for all packets by (1). The even algebra of the first then commutes with the second field, including the first field's local currents by local normality. By (6) these are the original currents, acting nontrivially by adjoint rotations on the second field. This contradicts the CAR. If a two-by-two Gram minor were strictly positive on a nonzero central projection, one could shrink it to have both Gram–Schmidt denominators bounded away from zero and obtain such a pair. This proves the rank bound. Finally on $e$ exhaust by projections $a\ge1/n$ to define $\lambda(\psi(f))=w_0(f)/a$ there. Its norm is bounded by the CAR and the local representations agree on overlaps. The coefficients $b_j=A_{0j}/a$ are bounded and the differences in (2) square to zero. Off $e$, $w_0(f)=0$. This completes the proof.
 
-[charged]: https://arxiv.org/html/2107.09345v2#S3
+[charged]: https://arxiv.org/html/2107.09345v2#S2.SS2
 [stress]: https://arxiv.org/abs/2103.16475
 [weiner]: https://arxiv.org/abs/math-ph/0507066
