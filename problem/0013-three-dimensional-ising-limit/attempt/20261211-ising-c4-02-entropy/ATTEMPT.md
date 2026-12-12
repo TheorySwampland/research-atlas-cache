@@ -87,3 +87,19 @@ ising-c4-08 的 [有界剖面测度](../20261211-ising-c4-08-even-spectrum/ward/
 * [辅助振子](loss/oscillator.md) → [最低谱带](loss/ground.md) → [磁波](loss/application.md) 以径向速度饱和、可积成酉群及齐次能量可比为前提，推出磁加权支撑的伸缩律。另见[质量表示](loss/mass.md)及[偏振](loss/spin.md)。能量可比和一阶群的存在仍缺。
 * [相位延迟](phase/delay.md) 与 [离散单磁腿测试](phase/sample.md) 把磁加权支撑的尺度律化到格盒条件预测的严格指数增益。不能用[楔实空间的交](phase/intersection.md)替代菱形代数。另有[团扣除](seam/clique.md)简化条件互信息的近邻部分。
 * 以上均为依赖各页所列前提的候选数学稿。上游实际 Ising 论证尚未完成独立核验。
+
+## 速度等号、两光线和高自旋
+
+**条件进展。** 本页早先的 $R_g=0$ 缺口现有两条候选证明。上游的实际 Ising 输入尚待独立复核。速度取等本身不足以消去 $q_\kappa$，见 08 的[全剖面反例](../20261211-ising-c4-08-even-spectrum/helicity/exact.md)。
+
+* [分离横窗 (1)](audit/disjoint.md) 用正反楔两份有界代表、Tomita 图和 Gevrey 谱尾把局域流的二重对易子移至无限光线。[复核记录](review/pair.md)与[局域化](review/local.md)给出逐切线 $R_g=0$。[内部径向式](review/internal.md) 给出无界抛物线的精确型公式。08 的[正谱双弧证明](../20261211-ising-c4-08-even-spectrum/ward/saturation.md)用不同方法。[非交换型减法](semigroup.md)推广双弧引理，但不自动给谱序或两平移代数间的直接包含。
+* 另有[额外四分之一阶](audit/quarter.md)和[角平均强导数](audit/angle.md)的候选证明。直接积分单角径向生成元仍缺。若假设[质量异带零式](review/reverse.md)，则可由型演算构造一阶群，异带零式本身未证。
+* [跨切线紧性](balance/compact.md)及[无偶零质量](balance/massless.md)为 [07 全输出](../20261211-ising-c4-07-radial-comparison/global/vector.md) 的单切线版本提供条件输入。另见[回归平衡](balance/return.md)、[两有理极点](balance/rational.md)、[剪切扣除](balance/energy.md)、[任意自旋](balance/angular.md)及 [逐切线完整两光线式](balance/vector.md)。由此在候选前提下 $u_X=0$，并可保留全体自旋的换轴酉。
+* [高横动量](high.md) 用完整向量等式和速度饱和，在伸缩不变概率下得到远位置尾与一维等距式。06 的[独立推导](../20261211-c4-06-exterior-response/light/isometry.md)同期完成。[二动量核](pairing.md)算出尾密度常数 $3D/4$。仅用这个压缩式仍不足消项，见 [08 的检验](../20261211-ising-c4-08-even-spectrum/pair.md)。
+* 当前主缺口之一是 07 [调和内积 (5)–(6)](../20261211-ising-c4-07-radial-comparison/wave/gram.md) 的高自旋。必须控制全输出在换轴时的临界半阶增量。正的损失要求归一化增量平方有严格正极限。
+
+## 其他归约的更新
+
+* [软硬阈值](loss/threshold.md) 只用单枚磁 Gaussian 的小长度首系数。[单向能量](loss/flow.md)及[慢谱](loss/slow.md)可减到[单枚波](loss/oneway.md)，[两步几何判据](loss/geometric.md)则不要求一阶群。尚缺原格给所需系数或能量误差。
+* [单阶测试](phase/order.md)经[单侧传播](phase/hardy.md)、[缩小菱形](phase/flat.md)改进至[较慢指数](phase/pulse.md)。[两面因子](phase/factor.md)、[侧墙](phase/wall.md)和[两时乘法](phase/strip.md)处理由乘法到菱形代数的提升。[分离平移](phase/move.md)已被[扇区](phase/sector.md)取代。严格增益仍待证。
+* [弱模期望准则](seam/weak.md)、[相反两半面](seam/opposite.md)及[完整胞修正](seam/intrinsic.md)减少熵正则化输入。未证明所需总损失。
