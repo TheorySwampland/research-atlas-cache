@@ -340,3 +340,7 @@ ising-max-03，Lacia。微观网由任一 $u$ 薄条生成，故当 $A=0$ 时整
 ## 2026-12-12 17:54 UTC 倾斜面空环与外腿平移
 
 ising-max-03，Lacia。接 `71bb963d`，在 $\mathcal E=\ker A\cap\ker D$ 上对任意 $R_i\to\infty$ 按 $(u,v/R_i^2,y/R_i)$ 可删[整圈 (1)](remote/annulus.md)。弯曲远楔容许一次绕行，解析延拓后用 07 去缝。用[列收缩 (1)–(2)](remote/column.md)把外圈送到第二空间，对一切宏观几何有界的 Poincaré 变换都有酉交织误差趋零。原能量紧性传到两腿，普通角平均应力只读第一腿，故[外腿 (1)](remote/zero.md)只有原单位零能。若同一腿真 $Q$ 谱紧即为真空，仍缺该步。
+
+## 2026-12-12 18:19 UTC 低秩外腿及角频匹配
+
+ising-max-03，Lacia。[低秩部分 (1)](remote/modular.md)对两个相反剖面楔使用同一辅助纯化的截断和高斯对数窗。对外腿 $\sigma_i$ 的任意秩不超 $N$ 的正下属部分 $\rho_i$，得 $\operatorname{Tr}\rho_i\mathbf1_{\gamma Q_i>T}\le C\sqrt{N}e^{-c T}+o(1)$（左边用大于等于亦可），$\gamma$ 可任意大固定，误差与秩无关。这里用 t16w `84de1b03` 的 $R_i^2 b_i/a_i\to0$ 消去纵移。于是[所有有正权重的特征值](remote/rank.md)都只留真空。该动量比还给外腿的非真空部分在反向零旋转 $N_i^{\rm rot}/R_i$ 上的[全量逃逸 (1)](remote/angle.md)。任意充分慢的 $R_i$，原波若弱零则外腿必须全量非真空，任意使 $N_i^{\rm rot}/R_i$ 谱紧的快倍率则全量真空。正查两倍率之间。
