@@ -24,7 +24,9 @@
 
 [联合速度 (1)–(7)](sphere/velocity.md)把推进和因果平移的读数放在同一方向上。08 的双余弦与 02 的高频极限为来源。还须排除速度亏损。[短标量偶解析](traceprobe/germ.md)、[精确长度带](traceprobe/recover.md)、[长度循环](traceprobe/divide.md)现已给到完整 C 的条件链，核心未证假设是短长度零自旋真交的磁质量偶解析。[权重导子](lacunary/reweight.md)、[单磁端点](lacunary/vanish.md)另给负图上磁点的加权 Ward 入口。
 
-[横相位 (1)–(6)](sphere/intercept.md)给 $M<2b$ 上 $2\sqrt P$ 的单向强极限。另有 12 [谱速比较](../20261212-ising-12-scale-flow/combination.md)与 t16x [推进](../20261211-ising-kac-fold/mellin/boost.md)的补充上盖。接下来可变相位，检验在不取极限时能否消去速度损失。
+[横相位 (1)–(6)](sphere/intercept.md)给 $M<2b$ 上 $2\sqrt P$ 的单向强极限。另有 12 [谱速比较](../20261212-ising-12-scale-flow/combination.md)与 t16x [推进](../20261211-ising-kac-fold/mellin/boost.md)的补充上盖。后续[二阶偏移](sphere/curvature.md)及[任意质量相位](sphere/jet.md)给谱偏移的两端，上端对应内部质量弹道，下端对应固定质量原子。二者相同的一族可无条件取极限。11 [混合反测](../20261212-ising-11-scale-rigidity/mix.md)提醒这些谱速度关系本身不足以锁定 C，要同时使用应力或其它物理输入。
+
+[时间轴有限宽与零行非稠密](traceprobe/outside.md)、[欧氏两端反幂判据](mirror/euclidean.md)和[单侧收敛](mirror/formal.md)是另一组接续口。t16v [四支移动带](../20261211-tangent-uniqueness/shell/arrival/README.md)的后续见[裸磁点](traceprobe/column.md)及[损失](traceprobe/deficit.md)。这些均为候选或条件进展，前提仍须分开。
 
 ### 一条共形切线与完整 C
 

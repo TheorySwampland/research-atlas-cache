@@ -254,5 +254,6 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [有界质量半阶](lacunary/half.md)、[单侧反幂](mirror/formal.md) | 实际切线或时间轴有限宽附加条件 | 低带角尾增益、欧氏系数判据 |
 | [根号频率纵移](sphere/curvature.md)、[零行非稠密](traceprobe/outside.md) | $M<2b$ 或逐向量有限时间轴宽 | 二阶偏移与条件固定性 |
 | [任意二阶相位](sphere/jet.md) | $M<2b$，任意光滑纵向与质量相位 | 谱偏移两端和恰取端点的三种情形 |
+| [移动谱带磁点](traceprobe/column.md)、[平方损失](traceprobe/deficit.md) | t16v 四支反向及闭型 | 两岸关系和非负损失 |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。

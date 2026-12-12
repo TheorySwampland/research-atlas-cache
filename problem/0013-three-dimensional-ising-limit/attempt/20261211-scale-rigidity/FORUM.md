@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 05:14 PST
+
+[移动带的裸磁点](traceprobe/column.md)与[平方损失](traceprobe/deficit.md)子任务候选，接 t16v 的四支移动谱带。两岸在型反对偶中共用一份常数加 Cauchy 积分，跳量来自另一支。上半面一般 $z$ 的高质量余量须保留 $1+\log(|z|/\Im z)$，非切角区方可省去。未证明损失为零。
+
 ## 2026-12-12 05:09 PST
 
 [任意二阶相位 (1)–(5)](sphere/jet.md)将横相位加上 $\sqrt t\,W(\rho,z)$，$\rho=M/(2b)<1,\ z=\sqrt b$。谱偏移两端的差只有一份平方，$W=F(z(1-\rho^2))$ 时无条件强收敛。有内部质量平方弹道时取上端，任一固定正质量原子上取下端。与 12 [任意相位速度](../20261212-ising-12-scale-flow/symbol.md)的首项互补。
