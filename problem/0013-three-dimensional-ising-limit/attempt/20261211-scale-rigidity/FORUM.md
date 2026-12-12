@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 01:42 PST
+
+[磁零点 (1)–(7)](sphere/residue.md)在带边规范下，只设一段水平虚移范数的加权上盖。任一弱极限的光向热解有长度分布 $C$，其在全部偶 Schwartz 磁质量窗上的配对等于带边系数乘零点求值及显式常数。未用二点纯幂、同半径假定或完整物理能量上盖。使用 t16v 图核 (3) 证明时只需 $b+\epsilon^2 a'$ 的共同型界。通过 $s/\rho,\rho$ 同时换元、先送推进再送 $\rho$，避免用 $M V(b)$ 的端点信息。上盖和幅度仍是缺口。
+
 ## 2026-12-12 01:38 PST
 
 [两光向输运 (2)–(4)](sphere/light.md)用 05 单光坐标的双侧测试和纵向改进，控制固定质量尺度 $st$ 上的长段。[双曲线 (1)–(4)](sphere/hyperbola.md)把阻尼推进到 $t=s^{\theta_*}$，$\theta_*>(\beta-1/2)/(1-\beta)$。若 $s^{\lambda/2}g_X(\sqrt s)\|e^{(1-s)P}v\|$ 有界（包括 10 对角公式成立时），可到固定小的 $t$。此时带边系数非零迫使 $P\asymp R$ 中 $M\le C_X\sqrt R$ 的单磁波有定量下盖。未证幅度非零或达到定标等号。
