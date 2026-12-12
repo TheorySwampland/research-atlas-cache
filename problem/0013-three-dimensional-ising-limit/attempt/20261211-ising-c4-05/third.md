@@ -15,7 +15,7 @@ $$
 
 ## 重叠投影公式
 
-取任意铁磁背景 $\mu$，一枚半宽 $R$、中心 $x$ 的格盒内部保持全部原格键且无场。记 $m_x=E_\mu\sigma_x$。两份独立的背景样本记为 $\sigma,\tau$，$Q_v=\sigma_v\tau_v$。令 $s=\lfloor\delta R\rfloor$，$\delta$ 充分小固定，$r_0$ 足够大时 $s\ge1$。以 $\rho$ 为**全格原零场**在 $Q_s(x)$ 的记录律。用 t13s 的单层磁系数 $\ell(u)$，定义
+取任意铁磁背景 $\mu$，一枚半宽 $R$、中心 $x$ 的格盒内部保持全部原格键且无场。记 $m_x=E_\mu\sigma_x$。两份独立的背景样本记为 $\sigma,\tau$，$Q_v=\sigma_v\tau_v$。令 $s=\lfloor\delta R\rfloor$，$\delta$ 充分小固定，$R$ 足够大时 $s\ge1$。以 $\rho$ 为**全格原零场**在 $Q_s(x)$ 的记录律。用 t13s 的单层磁系数 $\ell(u)$，定义
 $$
      T(q)=E_{\rho\otimes\rho}[\ell(u)\ell(v)\mid u v=q]
 $$
