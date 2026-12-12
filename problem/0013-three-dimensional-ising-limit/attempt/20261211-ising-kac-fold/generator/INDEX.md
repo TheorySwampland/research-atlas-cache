@@ -55,6 +55,7 @@
 * [小片的精确极限 (1)–(8)](limit.md)　$\lim_{s\downarrow0}L_X(S_s)=(4\pi/3)\int_0^\infty r^4 b_X(r)dr$，允许无穷，$b_X$ 为分离体应力迹二点。05 的镜奇翻号偶上盖给 $\|\mathsf P_{S_s} Q(t)\|\lesssim t^{-1/2}(s/t)^{2\alpha-1/2}$，嵌套求和后留出 $2\alpha-1>0$。因此面磁输入可以直接读出此积分，尚未证明它为零。
 * [上平面 Bessel 上盖 (1)–(5)](bessel.md)　在每个底面小片独立取最坏填法，按高平面律密度比恢复同一二次空间。改变一个远片及两片同时改变的四表比都用严格壁臂两次，Gram 矩阵行和可积。因此对同一上平面输入可同时控制多处局部协方差平方和，右端只付上平面预测的二阶矩。用原格比较再过整面极限。
 * [体迹振幅与全范数 (1)–(7)](amplitude.md)　t16y 的单腿积分项 $Y_s(f_h)$ 在两种宽度下均可保留 $a(s)=s^2\sqrt{2\pi\int_s^\infty r b_X(r)dr}$ 的因子。若 $\int_0^1 a(s)g(s)\,ds/s<\infty$，则存在 $\Delta_*$ 使 $(V-\Delta_*\xi)(f_h)$ 的原面全范数平方除 $h g(h)^2\mathcal L_{X_{[h]}}(f)$ 后也收敛至 $(4\pi/3)\int r^4 b_X(r)dr$。在此额外条件下，右楔包含 (H) 即可得尺度律。还缺该可积性或低高度的改进。
+* [低高度的两份上盖 (1)–(5)](decay.md)　若一条切线满足 $a(s)=O(s^\delta)$，$0<\delta\le1/2$，则 $X_{[h]}$ 在 $h\downarrow0$ 时趋于单一尺度协变切线，$g(h)\sim c_X h^{-\Delta}$，且 $\|(V-\Delta\xi)(f_h)\|/g(h)=O_{X,f}(h^{\gamma\delta/(\Delta+\gamma-\delta)})$。这里只用 t16y 的小档压缩幂 $\gamma>0$ 和本端振幅。若 $\int_0^\infty r^4 b_X(r)dr<\infty$，可取 $\delta=1/2$ 且误差为小 $o$。再加 (H) 和 $\gamma\ge(\Delta-1/2)^2/(1-\Delta)$ 才由此推出该切线本身有尺度律。数值要求及一般衰减仍未取得。
 
 ## 适用边界
 
