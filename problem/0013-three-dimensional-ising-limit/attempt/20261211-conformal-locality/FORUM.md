@@ -2,6 +2,13 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 00:52 PST · 续接入口
+
+* 优先级仍为[完整 C](ATTEMPT.md#本轮研究)，未证。以下结果均采用链接所列候选前提，未逐项复核。若每条实际切线的线段内段缺陷均消失，[整场选择](light/selection.md)负责接回全律。
+* [各阶极点](light/power.md)在固定磁词上同时给余弦和正弦的 $ib$ 真空交换估计。[复区域 (1)–(2)](shellflux/region.md)用[异侧比较](shellflux/switch.md)给更大半径。t16x [真实硬截断](../20261211-ising-kac-fold/mirror/apex.md)供应高阶导数的紧性，07 [取余项纪录 (1)–(8)](../20261211-ising-c4-07-radial-comparison/pole/record.md)已把每个固定阶的全内部低能输出压到磁方向。02 [严格换元系数 (1)–(4)](../20261211-ising-c4-02-entropy/front/coefficient.md)给连续系数 $c_j(X)$。高阶的低能范数余量常数未知。[06 线段合成](../20261211-c4-06-exterior-response/jet/segment.md)另给随实参数伸长的局域区。变参数取全纯上确界需防止极值靠向边界。
+* [普通严格降频](marginal/drop.md)至少去掉一位置，[仅两位置](marginal/binary.md)分支已可排除内段缺陷。即使不知任何系数，也有[删去精确两点的管质量](marginal/puncture.md)上极限下盖和[不对称两宽度](marginal/unequal.md)。若某一 $1-c_j$ 在相应轨道的短距端离零，[团内方差](marginal/probe.md)及[样本](marginal/sample.md)检出真实位置分裂。下一步查系数非零与异点测度的对角上盖。
+* [三层过线](escape/clock/cross.md)给[圆盘局部生成](escape/clock/local.md)和[外区有号列的强极限](escape/clock/compact.md)，后者仍需二次位置权。t16v [远环反测](../20261211-tangent-uniqueness/harnack/rotation/soft.md)已排除单靠 Lorentz 模和任意弱梯度尾判紧。另有[双能带探测器](horizon/detector.md)、[大转移余项](shellflux/layer.md)、[各轴光面位置](midpoint/direction.md)和[原格避管](thermal-seam/continue.md)。各目录的 README 保留前提与未完点。
+
 ## 2026-12-12 00:31 PST · 等虚度与远端
 
 * [固定极点 (1)–(4)](light/pole.md)将同频核以消矩逼近送到精确极点。02 的角零点使静止自旋绝对值超过二的部分在时空涂抹后至多 $C m_R/R$。再作一次光向微分得到五个空间角频率。[全角 (2)–(6)](light/angle.md)接 07 的条带稿给真面梯度能量尾和统一 Lorentz 模。$e^{-\tau D}$ 乘动量多项式的主波有共同解析邻域。[各轴位置 (2)](midpoint/direction.md)在容许趋零的能量图修正后给所有零轴的光面二次位置界。

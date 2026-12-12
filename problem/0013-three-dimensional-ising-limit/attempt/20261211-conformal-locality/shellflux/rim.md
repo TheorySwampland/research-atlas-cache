@@ -164,3 +164,29 @@ $$
 $T_0$ 的扣除使 $T^{-\varepsilon}-T_0$ 的乘子在 $|\alpha\gamma|\ll R^2$ 时多一份 $O(|\alpha\gamma|/R^2)$。对 $j_\varepsilon$ 只读 $b\lesssim R^{-2+\sigma_0}d^{-2}$，再大有任意幂的快降。主段 $a\asymp R^2$ 时应力槽的横频和内部质量至多为 $R^{\sigma_0/2}$ 乘 $O(1/d)$，而从固定输入来的纵向转移为负的部分并未因此自动再小一个幂。
 
 若将 (1) 的四项分别再改进 $(Rd)^{-1/2}$（允许任意小正幂损失），则分环稿 (6) 的外段总费用改为 $C_\eta R^{-3/2+\eta}g_X(1/R)\,r_0^{-1}$。与内段 (4) 取 $r_0=R^{-3/4}$ 时配平，正好覆盖 $\beta<3/4$。本页未证明该增益，也未在固定阶 $n$ 下将共同顶点换成有正间距的两个顶点。
+
+## 合成一枚高类空跳跃
+
+式 (1) 还有更短的形式，
+$$
+     \boxed{\quad
+        I_d=\sum_{\varepsilon=\pm1}
+              \langle j_\varepsilon,\mathcal T C^{(\varepsilon)}\Omega\rangle
+                    + O_p(R^{-p}) .
+       \quad}                                                        \tag{4}
+$$
+两符号前都是正号，$\mathcal T=T^+-T^-$，$C^{(\varepsilon)}=A_\varepsilon^*B_\varepsilon$。这时输出投影仍在最外槽，且磁转移满足 $-2\alpha\gamma/R^2\in\operatorname{supp}\chi$。不带前因子的低法向项完全消失。
+
+确实取[一次实局域交换](#一次实局域交换)中的大截断 $J=J_\varepsilon$，$C=A^*B$。因 $J$ 及 $S=T^{-\varepsilon}-T_0$ 都可和 $C$ 交换，该节所给的差为
+$$
+        -\varepsilon\langle\Omega,[J,S]C\Omega\rangle
+                       =\langle\Omega,[J,\mathcal T] C\Omega\rangle .
+$$
+后一个等号只用 $J$ 与 $T_0,T^{\varepsilon}$ 交换。对实窗 $\mathcal T$ 是 Hermitian 型，且 $\mathcal T\Omega=0$，因转移在严格类空区。因此只余 $\langle j,\mathcal T C\Omega\rangle$。逐项读时，首项把 $J$ 移到真空，第二项把 $\mathcal T$ 移到真空，所需图域和撤截断均同前节。实虚分开后仍可处理复系数的张量展开。故得 (4)。特别不必在不同的外算子间比较零动量投影。
+
+用 (4) 在[应力短长度稿](layer.md#一个外格上的磁窗)代替 (1) 时，可以先将输入限在 $a_i,b_i\le R^\gamma$，输出限在 $a_o\le R^{2+2\sigma_0}, b_o\le R^{\sigma_0}/L$。选 $\gamma>3\sigma_0$，则在主段自动有
+$$
+             a_o\gtrsim R^{2-\gamma},\qquad
+             b_i-b_o\gtrsim R^{-2\sigma_0}.
+$$
+所以只需正的有限个二幂量级范围 $R^{2-\gamma}\lesssim A\lesssim R^{2+2\sigma_0}$，固定倍率端点调整不影响证明。该稿 (5) 的四变量展开只需一枚光滑的 $\chi$，不需扣除 $T_0$，亦不须在输出很低的 $b$ 带上求负转移的非紧尾和。按该稿同一长度投影及其上盖得到相同的 (2)。这一步的主段估计本身无需 $n$ 充分大，但在取得 (4) 之前使用物理窗的远尾及法窗替换时仍须消矩。

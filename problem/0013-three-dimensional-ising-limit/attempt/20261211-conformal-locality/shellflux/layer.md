@@ -97,7 +97,7 @@ $$
 $$
 再用其普通范数上盖。输出 $a_o/A$ 上的因子与此投影对易。由 (3) 和 (5)，该带总费用至多
 $$
-   C R^{c_4(\eta+\gamma+\sigma_0)}
+   C R^{c_4\eta+c_5(\gamma+\sigma_0)}
       \min(1,A/R^2)\ A^{-1/2}g_X(A^{-1/2})\ \sqrt d\
       \frac{d^{5/2}}L\left(\frac A L\right)^{1/4}L^{-\theta/2}
                          + C R^{-p_0+O(1)} .
