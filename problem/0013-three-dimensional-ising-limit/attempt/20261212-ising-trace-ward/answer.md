@@ -185,6 +185,8 @@ $$
 $$
 右边有限已够全距真迹小量。在包括 07 的上述候选下，它与完整 C 等价。Lacia 没有证明该和有限。将 $D$ 换成水平剪切 $P_1-P_2$，同一模型的右侧必发散。
 
+[周期底面 (1)–(4)](period.md)还给一个不用无限高度和的版本。将第三轴零层固定为任一周期图样，在上半空间的原格条件律中取高度 $n$ 的 $D$ 的一个周期的水平均值。原格真迹 $o(r^{-6})$ 当且仅当这个均值是**对所有周期和填法一致**的 $o(n^{-3})$。可只要求每个充分大的固定整数 $K$ 分别对周期 $Kn$ 成立。这里周期延拓的只有底面自旋。[两次翻转](flip.md)与[矩形分解](rectangle.md)给同一条件的两站版本。Lacia 目前能得 $O(n^{-3})$，还缺严格小量。
+
 [C]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
 [D]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#d-尺度协变的量子场论
 [ab]: ../../../../../research-task/task/research-swarm/ising/result.md#lean
