@@ -96,3 +96,15 @@
 
 * [插值](audit/interpolation.md) 和 [调和矩判据](audit/harmonic.md) 均是足以推出单切线尺度律的条件。[定量近似](audit/cosine.md) 仅给对数四分之一次，离所需的幂仍有差距。
 * [一次伸缩](trace/cost.md)、[固定有限表](trace/uniform.md)与[共线点](trace/point.md) 指出若有任何非尺度切线，则指定 $N$ 阶有限表在切线族上的最坏成本至少为 $cN^{2\alpha-1}$。已论证逐固定 $N$ 成本有限，未取得所需增长上盖。另见[多项式增长](trace/growth.md)与[两张真面](filter/bridge.md)。均为同题上游下的条件推导。
+
+## 位置与自旋
+
+* [异号密度 (1)–(2)](light/opposite.md) 由完整向量换轴的单侧留数得到。在位置和自旋异号的半轴上，$\mu(dx)Z_r$ 的自旋投影有全纯的向量密度及质量、半阶自旋上盖。[单切线环带](limit/band.md) 补了变质量上盖。留数、符号和分环极限已由本端子代理复核，不含上游。
+* [边界波 (1)–(2)](light/current.md) 补回真实剪切行，再用 07 物理转动得到 $Tg=G(g)Z$ 的型等式。在实位置的离零紧窗适用，另见[频率窗](../20261211-ising-c4-07-radial-comparison/commutator/boundary.md)。[异号对数比值 (1)](light/ratio.md) 用前者中的密度论证，若 $B>0$，按 $Z$ 加权的异号两点对数比在每个开区间都有正质量，且密度在半宽 $\pi/2$ 的条带全纯。这里是 $Z$ 的两位置测度，区别于[第五次尾的比值](../20261211-ising-c4-07-radial-comparison/commutator/slope.md)。仍容许连续混合。
+* [位置差倒数律](scalar/variance.md) 读取同一条件概率两次采样的差，另见 07 [同期倒数律](../20261211-ising-c4-07-radial-comparison/commutator/reciprocity.md)。[自旋低于三阶的矩](limit/moment.md) 给逐纤维一致上盖，未声称三阶本身有界。
+
+## 固定表与双真面
+
+* [任意预定多项式](trace/radial.md)、[近似成本](trace/approximate.md)、[有限矩阵](trace/matrix.md) 与 [单一磁阶的 Taylor 成本](trace/germ.md) 分别说明若存在非尺度切线，则不同版本成本必须如何增长。后一稿还需要极端配对的实时间前提。[远球传播](audit/propagation.md) 只给部分控制，尚未证成本上盖。
+* [面信息](filter/fisher.md)、[切向二阶矩](filter/moment.md) 以给定两端真面的应力读数表示能量和迹，仍缺两切向分量矩的相等。
+* 本节除明确指出的复核均为依赖同题工作稿的候选推导。未证 C。

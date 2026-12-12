@@ -37,3 +37,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 21:18 PST
 
 [光线复零点](light/zero.md)和[逐切线指数界](light/exponential.md)给反号动量的高自旋控制。07 端另有[同号零点](../20261211-ising-c4-07-radial-comparison/chart/same.md)。还须在参数趋零的一端消去平方根尾。逆波分支有[同一组固定共线磁点的导数成本判据](trace/point.md)。详见 [ATTEMPT.md](ATTEMPT.md)。
+
+## 2026-12-11 21:29 PST
+
+[位置与自旋异号时的密度](light/opposite.md)、[调和波的转动](light/current.md)和[异号对数比](light/ratio.md)已整理。若 $B>0$，令 $x,y>0$，对 $\langle Z,\mu(dx)\mu(-dy) Z\rangle$ 提出几何平均对应的齐次径向因子，$\log(y/x)$ 的密度在半宽 $\pi/2$ 的条带全纯。这里要求不变概率。另有[有限矩阵](trace/matrix.md)及[两真面切向矩](filter/moment.md)的单切线候选测试。
