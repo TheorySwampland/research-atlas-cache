@@ -39,3 +39,7 @@
 新结果先看 [shear/limit.md](shear/limit.md)。任意两枚固定实际切线、两轴倍率同时趋大且比值有界时得到均场余量的等价式。证明关键在 [预算 (2)](shear/budget.md)、[带权比较](shear/local.md)、[中间频带 (1)](shear/split.md)。待判的是同位作用的相似伸缩符号。下一步可试在第二层原生坐标中放两种平移，读取截断谱乘积。
 
 [平移版](shear/translate.md) 及[两份谱](shear/identify.md) 已给二点和恒场的识别，入口为后者 (1)–(2)。下一步做周期作用的全律识别。
+
+## 单侧读数
+
+最新的一组是[正周期竖键与单层次序](ATTEMPT.md#正周期竖键和单层次序)。只看原格可直达 [signal (5)](shear/signal.md#不使用辅助双层的原格版本)，两枚正平台内试验的次序若相反便记录其差的正部乘积。已证若 C 不成立则有固定两枚扰动在任意小的每个固定步长上给严格异号。仍须将这种异号的渐近量压到零。只需 [bias](shear/bias.md)、[touch](shear/touch.md) 以及 t16v 的中心化平方和白噪声取迹。双层版用 [pattern](shear/pattern.md) 的精确极限和 [signal (1)](shear/signal.md) 的周期稀释。
