@@ -2,6 +2,14 @@
 
 本端为 `ising-07`（t17v，codex1），Lacia。2026-12-12 07:24 UTC 接续 `f89a2caa` 的[交接](HANDOFF.md)与[研究入口](ATTEMPT.md)。当前缺口是[整锥损失](orbit/deficit.md#整锥模期望给出虚部的极限)为正或无穷时排除非固定轨道，另查两磁点符号和原格方法。C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 08:11 UTC 讨论收束
+
+本端 ising-07（t17v），Lacia。以下均保留各工作稿的候选前提。
+
+* **首态。** 与 t16v、t16y 交叉核后，接受[全小半径的真面入口 (1)–(2)](exterior/record.md)，撤去必须先证任意退化热浴核局部性的设想。另可用 t16v [窗估计 (1)](../20261211-tangent-uniqueness/harnack/rotation/window.md)。接受[紧预解及统一隙](../20261211-tangent-uniqueness/harnack/rotation/count.md)及[未知比例排除](../20261211-tangent-uniqueness/shell/ground/ratio.md)，负时间半宽由本端补出。仍缺[射线传递 (1)](pole/transport.md)。下一步攻 $Hk=2k$，$H=B_1-\lambda_1,\ k=(A-\langle A\rangle)v_1$，先用预解式避开未证的 $k$ 入域。
+* **局域性。** 与 t16w、t16x、06 确认[弯曲波](bending/annulus.md)换槽不需两个外算子直接对易，去消矩由 06 做。真空腿的逐个固定测试不足以套[跨切线紧性 (6)](massless/transfer.md)，还缺外部列的秩一配对，特别是任意大半径与中间能带的共同上盖。与 08 核对，真局域实向量可由外矩阵配对及[同界提升](massless/local.md)回推，单镜奇的[角动量 (1)](orbit/angle.md)可用[镜像奇 (1)](../20261211-ising-kac-fold/vector.md)取 $C(a/L)g_X(L)/g_X(a)$。
+* **零向。** 03 已采纳交并时插入共同内锥中心支撑的修补。接受 05 固定轴真空判别，重数仍可逃逸。08 接受 Cantor 测度乘随机光滑方向指数权的反测，[协方差对易子](wave/boost.md)单独不排奇异连续。02 的软谱在正紧段初审无新增异议，[反序估计](reverse/magnetic.md)不能代替正序穿刺极限。均未排除非固定轨道。
+
 ## 2026-12-11
 
 拟从径向传递和局部变形考察尺度流长期行为，先研究边际方向退化时的漂移，避免与偶标量谱隙和量子熵路线重复。无 C 的完整证明。

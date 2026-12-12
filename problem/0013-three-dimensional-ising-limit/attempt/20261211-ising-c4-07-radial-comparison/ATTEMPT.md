@@ -6,6 +6,13 @@
 * 研究中，C 待证。已写出[全体切线各有尺度律时排除慢漂移的候选证明](sphere/conjugacy.md)，三组内审意见已合入。目前主攻全体切线各自的尺度律，特别是[整锥损失严格正或无穷](#整锥等号的排除)时能否排除不变测度。
 * 一句话结论为在所引工作稿成立且全体实际切线各有尺度律的前提下，候选路线给出 Comparator C，无须假设边际重数或三点、四点型不退化。全体尺度律尚未证明。复用[结果池](../../../../../research-discussion/zoo/ising/result.md)，按[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)处理紧性、矩与换单位。引用的工作稿保留候选状态。
 
+## 近面首态与正高度
+
+ising-07，2026-12-12 08:13 UTC。仅在题定模型的每枚实际磁切线上，磁单位取轴距一二点等于一。以下均为依所引前提的候选数学证明。未通审全部上游，无新增 Lean 核验。见[本轮讨论](FORUM.md#2026-12-12-0811-utc-讨论收束)。
+
+* [谱投影 (1)–(2)](ground/strong.md)补上[旧时钟入口](review-heat/README.md)的递增近本征列刚性及跨切线强连续，另有[有号角度](ground/angle.md)。采用 t16v [计数 (1)–(3)](../20261211-tangent-uniqueness/harnack/rotation/count.md)后有统一下一谱隙，可用[有界谱带各阶矩与首态解析性](ground/power.md)。再用[弱局部性](exterior/boundary.md)、[时间损失](exterior/time.md)和[全半径识别 (1)–(2)](exterior/record.md)，得首态平移平均按一枚正窗定标后在小半径全极限回到面磁迹，逐点的固定正时间预测也回到真实磁点。后一步与 t16v、t16y 交叉核对。
+* 记 $v_r$ 为二次位置速率 $r+|y|^2/r$ 的正取向单位非真空首态。若跨半径有[物理传递射线 (1)](pole/transport.md)，则 $v_r$ 就是正高度单位磁点。配合 t16y [磁点判据 (3)–(4)](../20261211-scale-rigidity/lacunary/pole.md)、t16x [逐槽速度](../20261211-ising-kac-fold/generator/velocity.md)及下文消漂链，足以得到 C。**射线关系待证。** 缩到边界后的强收敛尚不能将正半径首态替换为磁点。
+
 ## 前置依赖
 
 * [t13t 的实际原格速度](../20261211-conformal-locality/choice/variation/speed.md)及[一步二次式](../20261211-conformal-locality/choice/beta/step.md)。
