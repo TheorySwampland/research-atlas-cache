@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md) 和 [t13v](../20261211-ising-kac-fold/FORUM.md)。
 
+## 2026-12-11 16:59 PST
+
+[速度估计](choice/variation/speed.md)给原格候选结论。存在有限组分离磁矩，每个二幂处读二倍和三倍的归一变化 $d_j$，则任意分离磁矩的对数尺度速度都至多 $C_f(e^{-qt}+\sup_j e^{-\rho|t-j\log2|}d_j)$。$d_j\to0$ 即得每条切线都有尺度律，绝对和有限即得 C。尚未证明绝对和有限。[整体标量变形单射](choice/variation/injective.md)处理了两磁系数为零的维数三偶标量。原格幂精度见 [choice/drift/rate.md](choice/drift/rate.md)。
+
+另有[减键磁迹窗口](choice/seam/trace.md)、[有序图的均方耦合](choice/seam/order.md)、[一枚底键到指定内点](choice/comparison/local.md)、[同一弱正场的奇累积量](choice/magnetic/odd.md)。
+
 ## 2026-12-11 16:26 PST
 
 由[平底偶通道的三次下界](surface/lower.md)和 t13s 的半环带正消息收缩，得到[单键与整层位移标定](choice/front.md)。各高度磁窗对同一条自由表面键的响应之和以正幂精度给出全部平面磁矩，[比值选择](choice/selector.md)等价于 C。还缺比值的实际收敛。

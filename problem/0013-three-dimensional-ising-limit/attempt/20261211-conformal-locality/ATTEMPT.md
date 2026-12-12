@@ -1,11 +1,22 @@
 # 三维临界 Ising 的全律唯一性与共形协变
 
 * **目标**　在[问题 0013](../../problem.md)指定的三维最近邻临界自由态中，优先证明固定探针方差归一化的整场律唯一性，即 Comparator C。
-* **路线**　当前从自由半空间的表面臂、热方向和局部几何改变攻跨尺度比较。此前以镜面折叠和带噪似然的局部响应构造应力。
+* **路线**　当前用原格伸缩导数、局部插入和少量磁矩比较各尺度，另从自由壁、接缝及正磁场寻找定号或可和上界。
 * **状态**　全律唯一性未证。已有自由壁严格幂候选。此前已有从尺度协变到共形协变、一般磁场切线的应力构造及单个迹二点判据的候选证明，按需复核。依赖[非高斯子列稿](../20261211-critical-magnetic-path/ATTEMPT.md)与[唯一性端](../20261211-tangent-uniqueness/ATTEMPT.md)的工作手稿，尤其是全尺度平方泡、严格滑动幂界、接线臂、内点比较与错配屏蔽。本文没有证明实际切线的尺度协变，也未将此提升步骤形式化。
-* **一句话结论**　在所列输入下，全律唯一性等价于[固定自由半空间的一条表面键](choice/selector.md)对各高度磁窗的总响应比收敛。
+* **一句话结论**　在所列输入下，存在[有限组分离磁矩](choice/variation/speed.md)，在每一二幂尺度比较二倍与三倍的变化即可控制全部阶的速度。差趋零足以得到每条切线的尺度律，差的绝对值可和足以得到全律唯一性。
 
 这里的尺度协变按 [Comparator D、E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md) 理解。固定探针的全极限选择另由[唯一性端](../20261211-tangent-uniqueness/ATTEMPT.md)推进。振幅可以由探针确定。
+
+## 原格伸缩与维数三的标量
+
+最短入口是[有限组速度估计](choice/variation/speed.md)。没有假设尺度律，也没有显式给出所需的有限组。其证法在需要排除的峰列上从有限组的连续扩充取出一条尺度协变切线，继而使用径向谱。
+
+| 位置 | 用途 |
+| --- | --- |
+| [原格分数](choice/drift/finite.md)、[换尺度](choice/drift/window.md)、[低模态](choice/drift/power.md) | 在一张原格上以正幂精度比较不同观测长度的伸缩响应 |
+| [探针微分](choice/drift/probe.md)、[峰列](choice/drift/peak.md)、[径向谱](choice/drift/spectrum.md) | 扣掉各磁腿同一接触项。对有尺度律的峰切线，慢漂移给出非零维数三偶标量 |
+| [孤立](choice/drift/isolation.md)、[幂速度](choice/drift/rate.md)、[窄带](choice/drift/band.md)、[两磁系数](choice/drift/coefficient.md)、[漂移方向](choice/drift/flow.md) | 若每条切线已有尺度律而 C 仍失败，至少一条切线有所有两磁态都看不到的维数三偶标量 |
+| [磁点碰撞](choice/variation/pair.md)、[标量报告](choice/variation/report.md)、[整体单射](choice/variation/injective.md) | 两磁系数为零时，整体变形由所有磁矩检出。常权消失会迫使每个局部插入也消失 |
 
 ## 自由壁与全场选择
 
@@ -21,6 +32,12 @@
 | [表面臂](surface/arm.md)、[单面报告](surface/report.md) | 由两组分开钉正的磁化轮廓得到自由壁接线臂的严格幂及面条件估计 |
 
 单面边际的选择可通过[平面重建](../20261211-tangent-uniqueness/fk/single.md)回到整场。仅二点收敛或尺度协变仍与全律唯一性有差距。
+
+## 其它跨尺度比较
+
+* [平移磁点](choice/comparison/point.md)、[角分布](choice/comparison/angle.md)、[热投影](choice/comparison/heat.md)、[远尾](choice/comparison/tail.md)、[高墙角分布](choice/comparison/angular-heat.md)、[单点](choice/comparison/local.md)给出以一枚固定底键及远处磁组比较不同尺度的公式。
+* [接缝](choice/seam/README.md)确定减弱一张整面时原磁迹消失的精确窗口。弱接缝可处理不同格宽。任意固定降幅时的两侧体律分离仍开放。
+* [保序报告](choice/magnetic/hard.md)、[差场运输](choice/magnetic/distance.md)、[反向磁窗](choice/magnetic/opposite.md)研究不同磁切线同时改变的代价。[单窗](choice/magnetic/window.md)、[弱齐次响应](choice/magnetic/uniform.md)与[奇累积量](choice/magnetic/odd.md)给正场中的选择判据。
 
 ## 局部应力
 
