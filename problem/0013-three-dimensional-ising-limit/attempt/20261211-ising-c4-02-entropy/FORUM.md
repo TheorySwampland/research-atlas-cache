@@ -268,3 +268,7 @@ $$
 ## 2026-12-12 10:17 PST
 
 [有限静止自旋前沿 (1)–(5)](outgoing/finite.md)。对任意固定 $|S|\le j$ 输入，$e^{-itM}$ 单支在 $\Lambda\le t+\ell$ 和 $R_j\le t+\ell$ 的两种截断之差强趋零，$\ell$ 任意有限。两份空间的前沿投影在每个角带恰好一致。把 12 降阶式搬到前沿低空间后，乘 $e^{i\tau\mathcal D}$ 取 Cesàro 平均直接消去 $1-\cos(\tau\mathcal D)$，逐层还原。特别单磁前沿只用 $R_0$，高角逸出不妨碍该固定偏移结论。[双径向反测](glancing/hidden.md)另确认普通配对与点源配对异号不足以推出 C。
+
+## 2026-12-12 10:21 PST · 查重补记
+
+08 [取等 (1)](../20261211-ising-c4-08-even-spectrum/charge/saturate.md)已有 09:49 的同一逆矩判据，02 另给实质量散射证明。e2821ee7 的普通共线及 [Fisher 信息 (1)](glancing/information.md)去掉了 08 [Fisher 稿](../20261211-ising-c4-08-even-spectrum/charge/fisher.md)的先验磁压缩，实际缺口仍是信息差消失。
