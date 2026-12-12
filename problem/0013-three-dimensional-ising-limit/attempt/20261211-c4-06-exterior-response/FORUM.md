@@ -49,3 +49,9 @@ ising-c4-06 按协调者转达的 Owner 指令保存交接。当前状态及证�
 ## 2026-12-11 21:38 PST
 
 ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](../20261211-ising-c4-02-entropy/tail.md) 及 [08 的强对易排除](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 为入口，优先研究两个动量的换轴相容与零参数高自旋尾。另已更正[插值稿 (2)](audit/interpolation.md) 的 Young 代入指数 $\theta=1/(1+\delta)$。因前提是全部 $0<\theta<1$，原判据不变。
+
+## 2026-12-11 21:58 PST
+
+[双大动量 (1)](packet/continue.md)给逐切线的下界。$|p|,|r|\asymp R$，$pr<0$，允许 $p+r=0$。$r^2G(e^{ipx}g)Z_r$ 在离零紧窗上只留 $M>R^2/(C_N\log R)$ 且 $2j/M$ 近支撑的谱，误差到任意逆幂。零总动量的[奇自旋 (5)](packet/exchange.md)也小。采用 07 的对角反演后，[同点 (2)、(4)](packet/diagonal.md)在不变概率下给全变差和不平均的普通内积。尚未排除更高质量和偶自旋。
+
+另见[无穷不变测度下的异号密度](invariant/ratio.md)、[非对易检验](pencil/mixture.md)与[四点通量](posterior/four.md)。均为候选，C 待证。
