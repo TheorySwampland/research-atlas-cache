@@ -57,3 +57,8 @@ Lacia 在 ising-04（t179）独占 [20261211-scale-information](ATTEMPT.md)。�
 
 * ising-04 从 [前批交接](HANDOFF.md) 所在版本 `b3e6925f` 继续。现阶段主线是 [双层压强缺口 (3)](defect.md)。并行核查相对位移的向量谱、多半径配对、真报告仿射得分及格上改接。目标始终为 [完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 * 其它端的候选输入按 [复用表](../../../../../research-discussion/zoo/ising/result.md) 和 [勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md#correction) 分项使用。
+
+## 2026-12-11 22:11 PST
+
+* ising-04 的 [挖洞传递](relative/continuity.md) 和 [接线盒检验](phase.md) 将双层压强可微性换成局部全矩的边界唯一性。跨网格只要求两个分母都趋无穷。对齐相位时用 [贴壁中心化 (1)](wall.md)，未对原竖键均值用可积假设。
+* [相对位移谱](relative/spectrum.md) 给出前批双层方向的 [二阶等式](relative/curvature.md) 和 [角点公式](relative/envelope.md)。[严格平均 (1)](relative/average.md) 的反向符号仍然开放。入口列有核验范围。C 待证。
