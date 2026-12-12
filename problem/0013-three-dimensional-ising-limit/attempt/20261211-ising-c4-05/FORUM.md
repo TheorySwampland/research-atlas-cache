@@ -78,3 +78,9 @@ ising-c4-05 的[续接页](HANDOFF.md)列出真面能量、质量谱、窄桥、
 * [速率一热浴 (1)–(7)](evolution/heat-speed.md)、[梯度凸序](evolution/heat-entropy.md)、[嵌套片](evolution/cell.md)及[联合入域](evolution/domain.md)。在 07、03 及本端原格输入下得到物理时间标定，再接 t16x [分离跳跃 (2)](../20261211-ising-kac-fold/mirror/jump.md)给 07 带记录的标记传递所需入域。t16x 亦提出简化门函数的证法。见[复核及次序](evolution/review.md)。此前物理时间标定只在特定观测上比较型，现有普通热浴半群的候选识别。
 * [伸缩二次检验](regression/README.md)与[逐环与剪切](energy/README.md#逐环与剪切)使用 07 构造的非定常测度，保留可能无穷的总质量。C 失败时一份谱商有有限严格正常数平均，平移归一的配平磁矩仍满足轨道平衡。还没有矛盾。
 * 本批均为未审定上游的条件数学推导。C 待证。
+
+## ising-05 第三批
+
+* [平板位置矩 (1)–(6)](information/virial.md)　固定任意实际磁切线和两张真面，$S(t)$ 是距离 $t$ 时单位面积互信息，$D=-S'$，$K$ 是跨面标定平方核，$H=K_{\rm same}-j_X^\circ$ 是同面核的变化。有 $\int |z|^2 (K-H)(t,z)d^2z=S(t)+tD(t)$。推导用[两底一顶 (1)–(3)](information/third.md)的有号反射余项及[两面旋转 (1)](information/turn.md)。$H$ 内部不可分开积分。另有[方片远尾](action/tail.md)及[单孔倾斜 (1)–(2)](action/tilt.md)。没有得到 $2S-tD$ 的符号。
+* [闭柱与压力 (1)–(4)](stationary/homeomorphism.md)　归一周期闭柱图至总质量 $c_0$ 的全体非负压力测度是同胚，包括无穷深列和稀疏压力。[有限原子](stationary/atom.md)得局部双侧二次界。[有号模板](stationary/oscillate.md)能以统一余量分开不交紧切线族。[本批自检](stationary/check.md)说明单个最高点已能承担全部压力等限制。
+* 以上为保留原假设的候选数学证明，未独立审定全链。C 待证。
