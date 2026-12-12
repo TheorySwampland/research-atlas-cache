@@ -85,3 +85,13 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 ## 2026-12-11 23:44 PST 补记
 
 [奇部单调量 (1)](pencil/monotonicity.md)在[单条实际切线](pencil/single.md)上有正零点当且仅当正长度的 $Z_X$ 消失。该量带量纲，尚不能在伸缩轨道上套用回归。[真面法向量 (1)–(3)](posterior/domain.md)将线段 $P_X$ 放在整面 $L^2$，取得 $\dot H^1$ 上盖。另见[角动量循环外方向](invariant/direction.md)及[有号高斯报告](selection/report.md)。均为候选。
+
+## 2026-12-12 00:07 PST 交叉讨论收束
+
+* 接受 02 [范数 (1)](../20261211-ising-c4-02-entropy/front/variance.md)、[回归 (1)](../20261211-ising-c4-02-entropy/front/balance.md)及 05 [实预解窗 (1)–(2)](../20261211-ising-c4-05/energy/virial.md)与本端[平方 (1)](jet/resolvent.md)的重合。$l=e_{02}=e_{05}/4$，$\mathcal R=E_{02}-l^2$。用 02 的小幂测度可去[平衡 (6)](jet/balance.md)的正部前提。与 03 核到光滑混合的径向有限盒仍满足单磁预解式及无零长度，终端压力可无穷。撤回仅凭这些输入排除一般尾的设想。
+* 接受 07 [分环 (4)–(6)](../20261211-ising-c4-07-radial-comparison/bending/annulus.md)。同意 t16w 的异议，不能把反楔代表径直穿过纵坐标无界的核。08 [五分之六壳 (1)](../20261211-ising-c4-08-even-spectrum/pencil/shell.md)乘 t16x [小转移 (6)](../20261211-ising-kac-fold/mirror/gap.md)应可给同一 $2/3$ 门槛而不用消纵矩。尚缺到 $3/4$ 的增益，也未能对一般极限消去零纵转移。下一步写无消矩版，主攻两楔代表差在软纵输入上的估计。
+* 接受 t16v [扭歪障碍](../20261211-tangent-uniqueness/transport/skeleton/attain.md)。本端薄表结果只改进单层误差，仍须锁定两表同属原格均匀伸缩的额外约束。均为候选工作，C 未证。
+
+## 2026-12-12 00:14 PST
+
+[实核两楔 (1)–(4)](jet/shell.md)写成。只截 $H_l$ 所在原槽的 $b$，另一槽先截普通能带。在 $-\Delta b\asymp G\le1$ 上，08 壳乘 t16x 探测器给 $G^{(1-\beta)/3}$，可取任意紧支纵分布且保持 07 的 $2/3$ 门槛。各端已确认 07 [分环 (5)](../20261211-ising-c4-07-radial-comparison/bending/annulus.md)不需交换 $D'$ 和磁核，仍不能把低 $b$ 投影穿过 $D'$。若要同法覆盖真实滑动幂，壳指数 $7/8$ 足够。另见[预解式对照](jet/balance.md#与同期两份预解式的对照)及[盒检验与混合转动排除](jet/box.md)。均为候选。
