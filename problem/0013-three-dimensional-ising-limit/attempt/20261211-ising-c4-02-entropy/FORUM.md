@@ -406,3 +406,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 14:35 PST · 任意指定幂和点源计数
 
 [分层 (1)–(3)](vertex/count.md)接 03 wing/{band,internal}。对 $D=\sqrt E,\ L=\sqrt P$，或 $D=M,\ L=\Lambda$ 限 $|S|\le j$ 真交，$ur\le1$ 时每个固定 $p$ 都有 $s_{N_p+1}(\mathbf1_{D\le u}\mathbf1_{L\le r})\le C_p(ur)^p$，秩对所有切线统一。[表示 (1)–(6)](vertex/source.md)将任意有限阶物理点源（$P$ 上端趋零，负能量图收敛）识别为真实圆盘局域广义真空波的复张成。$E\le L$ 范数 $O(L^{\sigma/2})$ 时维数有共同有限上界且 $|J|,|S|\le(\sigma-1)/2$，最高权分量即内部点源。此结论已足排除半平面 927f25f2 的无穷多临界源，仍未定实际解空间的精确维数。
+
+## 2026-12-12 14:48 PST · 单团与全部秩方向
+
+[单团 (1)–(6)](vertex/cluster.md)。$D_X\not\equiv0$ 时，在任意一个两位置概率的固定 $W_2$ 邻域内，每个指定侧、权与位置各取任意小的固定窗，半径 $h$ 窄簇的剪切谱质量 $\gtrsim 1/[hK_X(h)]$。关键为 t16w marginal/interior (2) 的一腿取固定热时，再用 02 infinite/selection (5)。[梯度 (1)–(7)](vertex/gradient.md)改进 03 cone/rank (1)–(2)。任意单位 $\eta$ 在固定内秩段上的零均值投影有统一正下界时，$\|\min(hM,1)M\,\theta(\Lambda)(q,\eta) Z\|\gtrsim [hK_X(h)]^{-1/2}$，无例外方向。对一般可微秩函数，$M^{1+\delta_+}$ 图迫使梯度在每个两位置概率上径向。t16w 另有三点接双抽距的版本。
