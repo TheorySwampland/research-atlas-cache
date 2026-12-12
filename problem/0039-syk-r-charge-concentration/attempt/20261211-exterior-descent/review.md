@@ -80,3 +80,7 @@
 独立复核分支核对 `c7cd4fb1` 的 [primitive.md](primitive.md) 和 [veronese.md](veronese.md)，未发现错误，确认增广变量权一的分解、极值先后次序和混合 Casimir 的标量公式。首行界的证明仍待完成。
 
 同一分支另逐式核对 `1abcd551` 的 [renew.md](renew.md)、[renew-four.md](renew-four.md)，重放该次提交的 [renew.cpp](renew.cpp)。当时的四个检验合计秩分别为 $2000,2591,2000,625$。确认两次极限的收缩与恒秩论证、十四维的两个旁观输入、四态顶层商中共同的原像、四种投影及其消元顺序，未发现错误。确认 $70\le N\le75$ 的五次 RC。之后新增的 `together` 检验不在这次复核范围。
+
+## 五次的二十八维同构和双二十九维拼接
+
+独立复核分支审查 `0561bc9e` 的 [renew-square.md](renew-square.md)，单线程重放 [renew.cpp](renew.cpp) 和 [repeat.cpp](repeat.cpp)。确认二十八维五态核的 $H^2$ 商系数、$d_3 H^{-1}d_0$ 的符号及相对次数三、五达到最小的条件。在二十九维取 $\Omega=\ell$ 时，复核了 $d=0,a=b$ 的消元和 $X=\Pi\Omega'b$，核实 `together` 总秩 $3966$、最大 $568$ 列，以及两组 $170,194$ 个标量矩阵均满列秩。多维 $W$ 的逐标签分解与开集相交未见错误。确认五次 $76$ 至 $81$ 和 $88$ 至 $93$ 的完整 RC。
