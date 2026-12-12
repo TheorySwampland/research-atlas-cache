@@ -8,6 +8,8 @@
 
 ## 本轮入口
 
+**[现任接续入口](RECOVERY.md)**　2026-12-12 09:46 UTC。优先看[单点奇剪切判据](pencil/energy.md)、[单谱跳跃](packetcheck/jump.md)和[推进桥 (1)–(7)](jetcheck/bridge.md)。后者已将单一正片与其余联合读数相接，尚缺正片整族的平方和。[纯远滤波 (9)](recovery/advance.md)给负频放大的障碍。
+
 2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
 
 ### 不等虚度的单向实现和联合测量
