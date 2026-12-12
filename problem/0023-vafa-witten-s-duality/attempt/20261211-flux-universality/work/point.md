@@ -12,7 +12,7 @@ Research note for atlas-23, 2026-12-11 (Pacific time). New paper argument awaiti
 
 ## Scope and result
 
-Use the notation and conventions of [the point-modification note](twisted.md), in particular its two derived presentations of the incidence of a point quotient. For the blowup argument assume a nonzero Brauer class of index $r$ and twisted sheaves of that minimal rank. This includes every nonalgebraic flux in the problem. A fixed additional determinant on the chosen gerbe is allowed. Characters of the universal sheaf for the insertions are always centered by removing the first Chern class. The fixed-point relation alone also applies to ordinary slope-coprime classes.
+Use the notation and conventions of [the point-modification note](twisted.md), in particular its two derived presentations of the incidence of a point quotient. For the blowup argument assume a nonzero Brauer class of index $r$ and twisted sheaves of that minimal rank. This includes every nonalgebraic flux in the problem. A fixed additional determinant on the chosen gerbe is allowed. Characters of the universal sheaf for the insertions are always centered by removing the first Chern class. The fixed-point relation also applies directly to ordinary slope-coprime classes. The section on the ordinary comparison below explains the polarization choice that extends the blowup applications to them.
 
 Let $p:Y\to X$ be a point blowup with center $x$ and exceptional curve $C$. Denote by $D_{X,\xi}(z)$ the virtual integral of a monomial $z$ at its matching charge. Its factors may be any of
 
@@ -233,7 +233,7 @@ The proof is that of (9) with the following adjustments.
   $$
   With the constants above this holds for $\kappa\ge\kappa_0+2B$. For $2j>B$ use $d(\kappa)-2rj+B$, and for $2j\le B$ use the zero-excess bound at $\kappa-j$. For perturbed regular metrics the expected dimension drops by $4rj$ in real degrees. Consequently the argument excluding algebraic defects and bubbles goes through, including the small-perturbation limit. This proves (10) using (1).
 
-In rank three the stabilization factor on the gauge side can be removed by the published negative-sphere and blowup identities. More precisely, using [Daemi–Xie, §2.4 (C1) and Proposition 2.22](https://arxiv.org/abs/1701.00571),
+In rank three the stabilization factor on the gauge side can be removed by the published negative-sphere and blowup identities. More precisely, using [Daemi–Xie, §2.4 (C1) and Proposition 2.22, pp. 71–72](https://msp.org/gt/2020/24-1/gt-v24-n1-p02-s.pdf),
 $$
 \mathcal D^3_{\widehat X,w}(E_{(2)}^6 Z)
 =-6\mathcal D^3_{X,w}(Z)

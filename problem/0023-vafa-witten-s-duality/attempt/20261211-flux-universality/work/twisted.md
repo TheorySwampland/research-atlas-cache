@@ -2,6 +2,14 @@
 
 Status on 2026-12-11 (Pacific time), atlas-23. New paper argument awaiting independent review. The coefficientwise reduction (1)–(5) and the direct exceptional calculation (7)–(9) have separate proofs. The proposed rank-two extension (15) combines (7) with high-charge gauge theory. No Hodge variation is needed in these arguments. Higher-rank terminal integrals and a closed evaluation of the resulting Euler series are separate problems.
 
+| Equation | Result and boundary |
+| --- | --- |
+| (1)–(5) | Point-modification recursion for arbitrary ranks under the specified stability conditions. |
+| (6) | Rank-two formula used for the remaining Donaldson data, known in the ordinary coprime case. |
+| (7)–(9) | Two exact twisted exceptional moments from a relative Grassmannian, independent of gauge theory. See also the [arbitrary-rank argument](point.md). |
+| (10)–(11) | Uniform large-charge bound and comparison of the algebraic and gauge counts on the auxiliary blowup. |
+| (12)–(15) | Recovery from the high-degree tail, passage to all lifts and descent to each original twisted charge. |
+
 ## Scope
 
 Fix the surface of [Atlas #23](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/23-vafa-witten-s-duality.md), the rank $r$, a flux $w$ and a lift $\xi$. Denote by $M_n$ the fixed-determinant sheaf moduli with the virtual tangent $R\mathcal H om_\pi(\mathcal E,\mathcal E)_0[1]$, where the relative Hom is taken in the corresponding category. Use one of two hypotheses.
@@ -283,7 +291,7 @@ Fix energy $b$ on $Y$ and put $d=4b-3\chi$. Suppose the following hold.
 * The complement of the regular bundle locus in the compact sheaf moduli at $b$ has complex dimension $<d$.
 * For all integers $j\ge1$ with $b-j\ge0$, the bundle moduli at $b-j$ have complex dimension $<d-2j$ when nonempty.
 
-These inequalities hold uniformly for $b\ge b_*+\lfloor B/2\rfloor$. Indeed for $2j>B$ use the bound $d(b-j)+B=d(b)-4j+B<d(b)-2j$. For $2j\le B$ we have $b-j\ge b_*$, giving the improved bound $d(b)-4j$. There is no requirement that moduli at low charge be regular or nonempty. For one fixed $Y$ with an ordinary coprime determinant the same is true by the ordinary large-discriminant theorem used in [Göttsche–Nakajima–Yoshioka, Appendix A](https://arxiv.org/abs/math/0606180).
+These inequalities hold uniformly for $b\ge b_*+\lfloor B/2\rfloor$. Indeed for $2j>B$ use the bound $d(b-j)+B=d(b)-4j+B<d(b)-2j$. For $2j\le B$ we have $b-j\ge b_*$, giving the improved bound $d(b)-4j$. There is no requirement that moduli at low charge be regular or nonempty. For one fixed $Y$ with an ordinary coprime determinant use [O'Grady, Corollary B′, with (0.2)–(0.4)](https://arxiv.org/abs/alg-geom/9404004) after taking a sufficiently large odd multiple of the polarization. His good locus has $\operatorname{Hom}(E,E\otimes K_Y)_0=0$ and the stable bundle locus is dense, so again their intersection is dense of the expected dimension on every component and the finitely many smaller charges give a bounded excess. The earlier use of Lieblich §3.2.4 is solely for the optimal gerbe of nonzero Brauer class of order two.
 
 Under the two inequalities the comparison is
 $$
@@ -395,3 +403,16 @@ For the lower-charge push against the dimension-zero class, the rules of (3) rea
 | Integral | $-1$ | $-22$ | $3$ | $-51/2$ | $-48$ | $3/2$ | $-1$ |
 
 Thus $\int\operatorname{ch}_2(T^{\rm vir})^2/2=414$ and $\int\operatorname{ch}_4(T^{\rm vir})=15$. The top Chern integral is $414-6\cdot15=324$, agreeing with the coefficient of $t^2$ in $\prod_{m\ge1}(1-t^m)^{-24}$.
+
+## Consequence for an individual Brauer lift
+
+On a minimal surface of general type let $w$ be any fixed nonalgebraic flux in rank two. Put $d_0\in\{0,1,2,3\}$ equal to $-\xi^2-3\chi\bmod4$ and $A=2^{2-\chi+K^2}$. Using the two basic classes $0,K$ and their signs as in [van Bree–Gholampour–Jiang–Kool, §5.3](https://arxiv.org/abs/2308.02288v2), (15) predicts the following nonzero leading integrals, at exactly $d_0$.
+
+| $d_0$ | Insertion | Integral |
+| --- | --- | --- |
+| $0$ | $1$ | $2A$ |
+| $1$ | $\mu_2(K)$ | $2AK^2$ |
+| $2$ | $\mu_2(\mathrm{pt})$ | $4A$ |
+| $3$ | $\mu_2(K)\mu_2(\mathrm{pt})$ | $4AK^2$ |
+
+Indeed the relative sign of the two basic terms is $(-1)^{\chi+K\xi}=(-1)^{d_0}$, and $K^2>0$. Thus, subject to the above comparison, the particular twisted moduli with this virtual dimension is nonempty. Taking the double dual gives a twisted bundle with the same determinant and discriminant at most $3\chi+d_0$. Its endomorphism algebra is an Azumaya algebra of degree two with this upper bound on its second Chern number, for the specified lift. This conclusion fixes $w$ and does not require varying it to improve a bound over a whole Brauer class.
