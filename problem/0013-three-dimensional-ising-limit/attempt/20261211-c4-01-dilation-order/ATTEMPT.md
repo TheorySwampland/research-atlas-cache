@@ -59,3 +59,12 @@
 | [校准斜率 (1)–(2)](gauge/sharp.md)和[半响应](gauge/half.md) | 候选。按双曲正切校准后，真实响应斜率不低于单站斜率。实场磁化、探测磁化、远端磁荷分别按文中假设。依赖 09 端实磁化最小值，不给跨格距符号 |
 | [实轴核验](audit/local.md)、[固定期望分位 (1)](covariance/level.md)及[谱尾余量](covariance/decay.md) | 实轴序及期望分位检测均有条件。谱尾指数余量依赖零点和密度的尺度估计。计算接口与精确假设见各稿 |
 | [固定强度比的对数增长率](walk/comparison.md) | 条件。单窗热迹差的高场增长率择律。对数振幅条件待证 |
+| [合窗前缀、全谱平方误差 (1)–(6)](rank/block.md)、[全纯交叉项与有号计数 (1)–(5)](rank/cross.md) | 有限图至切线。用 Borcea–Brändén 推论 6.7。任意有限份数正窗，合并误差平方和只付跨窗协方差，允许每一窗方差很大。块稿已交叉核对，[精确双窗与删低阶版本](audit/block.md)及[独立相位证明](audit/split.md)有其它扰动上盖。未得跨格距同基谱序 |
+| [有号计数锥 (1)–(7)](rank/cone.md)和[双实场 (1)–(8)](rank/real.md) | 三维正窗，双向二点可比，存在有限参数使全部有号计数有序。坐标不可再降时，短距极限有整族相位序、实压差的正积分及逐根严格性。[复核与阈值](audit/real.md)，另有 [09 端的实点等价式](../20261211-ising-c4-09/slit.md)。尚缺最优参数乘积为一 |
+| [交错谱余项 (2)、(7)](audit/transfer.md)、[全阶及局部根簇 (3)、(5)](audit/pole.md) | 在 [短距稿 (1)](rank/transfer.md) 的条件下，反向最优值大于一时方差与各阶带号累积量有统一的磁荷余项。只用标量条件仍不够，见独立双站例 |
+| [角域和全排名误差 (1)–(4)](rank/sector.md)、[扣除双曲正切 (2)–(3)](polar/strip.md)、[三站根窗](polar/triple.md)、[留数和](polar/residue.md) | 正根窗和延展探测的最优法向系数在单站探测或三站根窗已得一。一般情形有 $\pi/2$ 上盖。参见[紧性](polar/compact.md)与[切平面](polar/tangent.md)。最优系数仍待证 |
+| [有限二点能量测度](terminal/measure.md)、[逐根严格性](terminal/strict.md)、[剖面 (11)](terminal/profile.md) | 候选。若全排名最优比正向一反向大于一，共同短距极限中 $V(f)/\lambda_j(f)^2$ 有界的窗与排名有统一间隙。远端正下界依赖分离磁点与长管 |
+| [二分盒幂和](terminal/power.md)、[删图四点](terminal/pole.md)、[去低阶分解](terminal/canonical.md)、[单色试验](terminal/trial.md)、[壳间截断 (10)](terminal/annulus.md) | 候选长链，待独立核验。上一行方差有界可放宽至任意一枚固定阶倒根幂和相对有界。不能直接排除 [09 端反复代换](../20261211-ising-c4-09/cascade.md) |
+| [亚临界小窗 (1)](walk/boundary.md)及[局部首根](walk/escape.md)、[单流鬼分量](walk/ghost.md)、[删域](walk/local.md) | 候选。统一支撑、目标根定为一，若固定半径各球首根倒数一致小于一，则有统一间隙。多尺度不满足该前提的窗待处理。另有[热谱的几何导数](walk/strain.md)及[有限谱试算](walk/spectrum.py) |
+| [单场目录](gauge/README.md)及[分盒实场](gauge/packing.md)、[一致亏量](gauge/deficit.md)、[方向谱尾](gauge/tail.md) | 条件推导。实际切线任意正窗均有真实有场方差的下界、严格的半响应亏量及六阶下盖。未作全链独立核验 |
+| [高阶矩恢复](covariance/moment.md)、[缺阶和仅高阶检测](covariance/sparse.md)、[无平台形状](covariance/shape.md)、[原格无原子](covariance/atom.md) | 候选。最后一项限固定格距。无平台版要求两场同轨道、形状族在一次范数中紧等条件，处理任意排名。高阶检测可不使用 07 端输入 |

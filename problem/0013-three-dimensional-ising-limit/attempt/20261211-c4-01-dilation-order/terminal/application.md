@@ -141,3 +141,4 @@ $$
 [hard]: ../../20261211-ising-kac-fold/extremal/capacity.md
 [add]: ../../20261211-scale-rigidity/response/addition.md
 [zero]: ../../20261211-tangent-uniqueness/field/first-zero.md
+[odd]: ../../20261211-tangent-uniqueness/higher/signed.md

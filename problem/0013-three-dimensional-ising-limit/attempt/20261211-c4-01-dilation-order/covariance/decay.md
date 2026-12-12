@@ -93,3 +93,81 @@ $$
                r^{-1}\operatorname{span}\{f,f',\ldots,f^{(m-1)}\}
 $$
 逼近所有 $|n|>N$ 的 $v_n$，单列误差至多 $(C t_{m+2})^{m+2}|\lambda_n|^{m+1}$。负半轴用 $M(t_n)=0$ 改从负无穷端积分，同一展开式适用。保留 $2N$ 个低排名原列，在余列取上述逼近，按平方和得到秩不超过 $2N+m$ 的算子，Hilbert–Schmidt 误差至多 $C e^{-c_* N}$。因为 $B$ 在 $u_n$ 张成空间的正交补为零，算子范数误差也有同一上盖。故奇异值结论成立。特别地，$L$ 的迹尾按其自身特征值次序也呈一致指数衰减。
+
+## 只读低阶磁矩的版本
+
+上述光滑化还有一个不需显式低排名输入的版本。令 $S$ 仍为在路径资料 $\gamma$ 下抽取的单层标量，$\rho$ 为其分布，$B V=E[V(\gamma)\mid S]$。在资料的二范数空间中取
+$$
+       Q_N=\text{到 }\operatorname{span}
+                    \{B^*1,B^*s,\ldots,B^*s^{N-1}\}
+                    \text{ 的正交投影}.
+$$
+有
+$$
+         \boxed{\quad
+                     \|B(I-Q_N)\|\le C e^{-c_*N}.
+                 \quad}                                             \tag{5}
+$$
+$Q_N V$ 只需知道 $\langle B V,s^j\rangle_\rho$ 及上述有限组向量的 Gram 矩阵。后者由[单窗收缩稿 (2)](contraction.md)的联合分布给出，亦可从 $U$ 的矩直接算，因其两频率变换为
+$$
+       E e^{i tS+i vT}=-
+                 \frac{M'(t)M(v)+M(t)M'(v)}{t+v}.
+$$
+按原点 Taylor 级数只需至多 $2N$ 阶矩。未估计这个 Gram 矩阵求逆的数值稳定性。
+
+**证明。** 取 $Q_N V=0,\ \|V\|_2\le1$，写 $b=B V$、$u(s)=r(s)b(s)$。因 $b$ 前 $N$ 个矩为零，及 $\rho$ 的 $2N$ 阶矩为 $E U^{2N+2}/(2N+1)$，有
+$$
+       |\widehat u(t)|\le
+                  \frac{|t|^N}{N!}\left(\frac{E U^{2N+2}}{2N+1}\right)^{1/2}.
+$$
+按[矩表稿 (2)](moment.md)，$\|U\|_{2N+2}\le C(N+1)/t_{N+1}$。取 $d>0$ 充分小，则 $|t|\le d t_N$ 时上式至多 $C e^{-cN}$。
+
+其余频率由 Cauchy–Schwarz 和上述两频率变换给
+$$
+           |\widehat u(t)|^2\le
+                 E|E[e^{itS}\mid\gamma]|^2
+                          = M'(t)^2-M(t)M''(t).
+$$
+右端用[矩表稿 (2)](moment.md)可上盖为 $C\exp[-c N(|t|/t_N)^\kappa]$。事实上 $|M''|\le1$，在 $[t-1,t+1]$ 上用 $M$ 的上盖和二阶 Taylor 得 $|M'(t)|^2\le C\sup_{|v-t|\le1}|M(v)|$。对充分大的 $N$，$|t|\ge d t_N$ 时邻域内的频率仍至少为 $|t|/2$。反演得 $\|u\|_\infty\le C e^{-cN}$。
+
+取 $0<\delta<c$，令 $R>0$ 满足 $r(R)=e^{-\delta N}$，对所有充分大 $N$ 有 $1\le R\le C\sqrt N$，用一致密度下盖和高斯尾上盖。故在 $[-R,R]$ 上 $\int |u|^2/r\le C e^{-c'N}$。在外部用[单窗收缩稿 (4)](contraction.md)迹公式的限制版，
+$$
+      \int_{|s|>R}|b(s)|^2d\rho(s)
+         \le \|\mathbf1_{|s|>R} B\|_{\rm HS}^2
+         \le 4\int_R^\infty \sup_{v\ge s} f(v)\,ds .
+$$
+$P(R)\le r(R)$，由密度的一致 Lipschitz 上盖得 $\sup_{v\ge R}f(v)\le C e^{-\delta N/2}$，另有 $\sup_{v\ge s} f(v)\le C e^{-c s^2}$，取几何平均即得指数余项。这证明 (5)。
+
+在[投影稿](score.md)中取 $V$ 是居中端点分数在根向量闭线性包上的正交投影。若 $E[X(g-cp)U^j]=0$ 对 $1\le j\le N$ 成立，则 $Q_N V=0$，因为
+$$
+       \int s^{j-1} B V(s)\,d\rho(s)=
+                         j^{-1} E[X(g-cp)U^j].
+$$
+故**已知头 $N$ 阶磁矩的归一化速度全为零**时，无须再假设任一排名的速度为零，就有
+$$
+      \left\|\frac{d\nu_g}{d\rho}-c\right\|_{L^2(\rho)}
+           \le C e^{-c_*N}\left(\sum_n |b_n|^2\right)^{1/2}.
+$$
+一般情形仍可用 $B Q_N V$ 逼近左侧的函数。此处没有假设两条不同切线使用同一个 $Q_N$。
+
+## 允许带误差的低阶信息
+
+对任意非零 $V$，用
+$$
+      d_N=\max_{0\le j<N}
+             \frac{|\langle B V,s^j\rangle_\rho|}
+                  {\|V\|_2\|s^j\|_{L^2(\rho)}} .
+$$
+则存在统一 $C,\theta,c_*>0$ 使
+$$
+    \boxed{\quad
+       d_N\le \frac{\|B V\|_2}{\|V\|_2}
+                 \le C(e^{-c_*N}+d_N^\theta).
+    \quad}                                                          \tag{6}
+$$
+此式直接使用矩，无需逆矩阵。左边是 Cauchy–Schwarz。右边归一 $\|V\|_2=1$，任选 $1\le n\le N$。在 (5) 的低频证明中补回所有 $j<n$ 的 Taylor 项，所付至多
+$$
+         d_N\sum_{j<n}\frac{|t|^j}{j!}\|s^j\|_{L^2(\rho)}
+                      \le C e^{Cn}d_N\qquad (|t|\le d t_n).
+$$
+确实 $\|s^j\|_{L^2(\rho)}=(E U^{2j+2}/(2j+1))^{1/2}\le (Cn/t_n)^{j+1}$，用[矩表稿 (2)](moment.md)及概率空间上的幂平均。余项和高频按 (5) 不变。故 $\|u\|_\infty\le C(e^{-c n}+e^{C n}d_N)$。仍在 $r(R)=e^{-\delta n}$ 处分割，内区间用这个上盖，外区间只用限制迹，得相同形式的 $\|B V\|_2$ 上盖，常数允许改变。最后按[矩表稿](moment.md)取 $n$ 为 $N$ 与小常数乘 $\log(1/d_N)$ 中较小者的整数部分，$d_N=0$ 时直接用 (5)，$d_N$ 较大时用收缩性。即得 (6)。
