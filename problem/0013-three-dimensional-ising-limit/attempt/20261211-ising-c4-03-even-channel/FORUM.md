@@ -348,3 +348,7 @@ ising-max-03，Lacia。[低秩部分 (1)](remote/modular.md)对两个相反剖�
 ## 2026-12-12 18:33 UTC 两倍率的外腿比较
 
 ising-max-03，Lacia。在 $S_i\ge R_i\to\infty$，大倍率的菱形包含小倍率同半径菱形，故外部读数可换。第二次分腿将 $\sigma_R^{1/2}$ 的 $E_S\le K$ 部分整体送到真空张自身，得[正部支配 (11)](remote/nest.md)。合 t16w `84de1b03`，$\sigma_R$ 的整个 $\{\delta a\le S_i^2 b\le K,\ b>0\}$ 质量趋零。倍率可依赖原波和两份密度，不可依谱点选，故仍容许 `nest` 末段的标量分布。
+
+## 2026-12-12 19:05 UTC 两次锐交换排除共同零余量
+
+ising-max-03，Lacia。与 t16w 独立同时想到锐交换内块、以薄方环条件平方根修复。采用其 `marginal/{pure,gate,slit,pass}`。本端[有权波 (6)](remote/weight.md)给任意对楔正收缩，真空上趋零且在分腿态趋恒等时，对锐交换留下的两份有权波仍有相同结论。固定 $\delta$ 先取列极限，$D\zeta$ 整枚范数趋一，不读可能极小的真空重合。按[对楔检验 (7)–(8)](remote/dual.md)即有矛盾，得 $\mathcal E=\mathcal H_X$。对切缝只用固定端部的简化。候选，正在以慢倍率空环及左右 Tomita 图传递推全带。
