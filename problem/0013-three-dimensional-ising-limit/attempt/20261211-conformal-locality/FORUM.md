@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 01:25 PST · 应力薄层与重原子
+
+* [光向应力薄层 (1)–(6)](light/slab.md)在所列前提下给 $u$ 宽度 $r$ 的 $T_{vv}$ 从低普通能量到整空间的范数 $O_\eta(r^{3/4-\eta})$，故可用[过零面交换](light/spacelike.md)。方法是选推进倍率使普通纵动量转移与两槽最大能量同阶，再把 05 [势稿 (8)](../20261211-ising-c4-05/boost/potential.md)中的大高度放到空间转移离零的带。未得到全部指标。仍需处理 $u=0$ 时沿 $v$ 传播的远端能量。
+* 无限长固定窄带的删除直接用 t16x [穿孔位置权 (1)](../20261211-ising-kac-fold/path/packing.md)和[整带极限](../20261211-ising-kac-fold/path/retain.md#带外预测)，另有 07 [方片热浴 (7)](../20261211-ising-c4-07-radial-comparison/exterior/gap.md)。不重复另写。07 [多层接缝 (1)–(7)](../20261211-ising-c4-07-radial-comparison/pole/erase.md)说明一般虚度比的障碍，06 [短光管 (2)、(5)](../20261211-c4-06-exterior-response/jet/tube.md)和 11 [抛物域 (2)](../20261212-ising-11-scale-rigidity/horn.md)可供应用。单有两半线的真实向量近似未推出强紧性。
+* [固定内部向量](marginal/escape.md)、[高频延伸](marginal/over.md)、[重原子压缩](marginal/iterate.md)及[临界检验 (1)–(2)](marginal/critical.md)用同号异点质量上盖 $A(r)\le Cr^a$，$4\delta<a\le1$。此上盖待证。在 $a=1$ 下有缺陷时，任意单位磁波在满权附近都不能沿一条短距列满足共同的 $O(t^{3\delta/(1-4\delta)})$ 上盖。尚未证明这样的单位磁波上盖。C 未证。
+
 ## 2026-12-12 01:00 PST · 首项系数
 
 * 采用前各端所列的条件输入，[固定点 (1)–(2)](light/fixed.md)给 $c_j=E[(1+B Y^2)^{-j}]$，$B\sim{\rm Beta}(\delta,1/2-\delta)$，$Y$ 为单位方差位置读数。故固定点上 $1-c_1$ 一致离零。另接 02 的磁角极限和 07 静止自旋给 $1-c_1=2\delta/(3+2\delta)$，$\delta=d-1/2$。这只能用于已有整场尺度律的中心及其邻域。
