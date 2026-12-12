@@ -388,3 +388,7 @@ ising-max-03，Lacia。[锥边 (2)–(3)](cone/threshold.md)把 02 单波 (2) �
 ## 2026-12-12 20:18 UTC 一枚有界横窗
 
 ising-max-03，Lacia。[高质量 (2)](cone/ultraviolet.md)取任意 $v_X$，$\langle\Phi_X,v_X\rangle=1$ 且有一致 $s>\delta_+$ 质量图。$g=2(1-\cos y)$ 或任何有界同二次项，$p(x)=x^4 e^{-x^2}$。$R^2h_X(R)e^{-R^2Q_X}p(M_X/R)\mu_X(g)v_X$ 除回单位后一致逼近 $d_{\sigma_{-\log R}X}$，其在整族上确界趋零等价 C。亦可用 $Q_Xv_X$。若失败，在 02 非固定回归测度上 $M^2h_X(M)$ 权的任意高端平方积分发散，见 (5)–(6)。只用一个短距端可能漏掉轨道内部。
+
+## 2026-12-12 20:32 UTC 两份有限正时间
+
+ising-max-03，Lacia。接 02 `vertex/tilt`。在 $(1+b)^{-1/2}$ 图上，$b\le L^2$ 范数 $\lesssim g_X(1/L)$ 的波被 $e^{-sQ_-}$ 固定，当且仅当是 $F(a)\Phi$，见[射线 (2)](cone/ray.md)。应用于 $e^{-cQ_+}e^{-a}\Phi$，[相反荷 (1)](cone/opposite.md)说明任一固定 $c,s>0$ 的这一次检验即等价整场固定。由共线关系向大热时迭代到 $Z_X$，无需先设任意倍率。普通输入 $\xi=e^{-a-b}\Phi$ 时只须 $\|e^{-R^2 b}(1-e^{-s Q_-/R^2})e^{-cQ_+}\xi\|=o(g_X(R))$ 一致，无单磁投影。$g_X(R)=\sqrt{K_X(R)}$。当前正看这份交替增量。
