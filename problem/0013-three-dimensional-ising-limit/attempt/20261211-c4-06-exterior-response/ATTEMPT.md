@@ -17,6 +17,13 @@
 * [无纵矩两楔 (1)–(4)](jet/shell.md)将 07 [分环 (1)](../20261211-ising-c4-07-radial-comparison/bending/annulus.md)的 $2/3$ 门槛用于任意紧支纵分布，包括单点及其任意固定阶导数。用 08 五分之六壳加 t16x 探测器。仍限于两枚固定的楔推进 Gaussian，尚缺达到 $3/4$ 的增益。
 * [回归对照](jet/balance.md#与同期两份预解式的对照)使用 02 的小幂测度后去掉 (6) 的正部条件。与 03 讨论的[有限盒 (2)–(5)](jet/box.md)给出抽象的无限终端压力检验，满足光滑磁质量谱、无零长度、质量型、全单磁预解式范数等式及角标记的一次边际。混合转动和开片域可排除此例。它没有给出实际 Ising 切线。
 
+### 全横轴与短长度
+
+2026-12-12 08:15 UTC。以下是同组候选加强，尚待整链核验。
+
+* [远剖面正阶](jetcheck/energy.md)及[两端同斜率 (1)、(6)](jetcheck/plateau.md)在截距不同的情形也给全横轴热差的 $H^1$ 上盖 $O(t^{1/2-\delta})$。另见[外段 (10)](jetcheck/regularity.md)、[正长度权](jetcheck/length.md)。[一次纵差 (8)](recovery/soft.md)涵盖趋零的负转移。由[跨端单腿](recovery/lever.md)得到[一次端点多项式 (1)、(8)](recovery/cross.md)，全横轴的两热时式只需一次外部 $(Y-y)(z-Y)$，可用单个平台读出 $r^2\partial_r\int P_X(r,w)dw$。另有[转动流 (3)、(6)–(9)](recovery/current.md)直接给出线段平均。尚无符号。
+* [剪切波自旋图](packetcheck/angular.md)及[短长度 (1)–(2)](packetcheck/short.md)给出 $\exp(-c\sqrt{\log(1/h)})$ 的尾，在 02 无穷回归测度下将角矩推进到 $7/3$ 端点。另有[零参数交叉位置 (1)](packetcheck/endpoint.md)的 $8/3$ 次矩及相应的低质量端点。
+
 ### 两个法向热时
 
 2026-12-12 07:44 UTC。适用于每一枚实际切线。上游均作条件输入。共同纵坐标中两种能量图的勘误用 t16w [修正稿](../20261211-conformal-locality/marginal/axis.md)及[核验](jetcheck/audit.md#两种负阶)。

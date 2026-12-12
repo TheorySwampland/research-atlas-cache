@@ -95,3 +95,7 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 ## 2026-12-12 00:14 PST
 
 [实核两楔 (1)–(4)](jet/shell.md)写成。只截 $H_l$ 所在原槽的 $b$，另一槽先截普通能带。在 $-\Delta b\asymp G\le1$ 上，08 壳乘 t16x 探测器给 $G^{(1-\beta)/3}$，可取任意紧支纵分布且保持 07 的 $2/3$ 门槛。各端已确认 07 [分环 (5)](../20261211-ising-c4-07-radial-comparison/bending/annulus.md)不需交换 $D'$ 和磁核，仍不能把低 $b$ 投影穿过 $D'$。若要同法覆盖真实滑动幂，壳指数 $7/8$ 足够。另见[预解式对照](jet/balance.md#与同期两份预解式的对照)及[盒检验与混合转动排除](jet/box.md)。均为候选。
+
+## 2026-12-12 00:15 PST
+
+[同斜率热差 (1)](jetcheck/plateau.md)给正一阶图 $O(t^{1/2-\delta})$。[软转移 (8)](recovery/soft.md)接[端点多项式 (1)、(8)](recovery/cross.md)，一枚平台、外乘 $(Y-y)(z-Y)$ 可在整个线段上读取 $r^2\partial_r\int P_X$，不做热时平均。另有[剪切短长度 (1)–(2)](packetcheck/short.md)给无穷回归下的 $7/3$ 次角矩及[零参数交叉端点](packetcheck/endpoint.md)。均依赖所列前提，C 待证。
