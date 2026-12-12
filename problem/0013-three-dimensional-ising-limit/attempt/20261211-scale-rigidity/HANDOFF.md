@@ -1,0 +1,36 @@
+# 续研入口
+
+本端 t16y，原 t13w。目标与基本引用见 [ATTEMPT.md](ATTEMPT.md)，各批新结论见 [FORUM.md](FORUM.md)。只考虑[完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。**C 未证。** 本端所称实际切线只指固定三维最近邻单位耦合、精确临界、零磁场、无限体积自由态沿正实格距所得的方差归一弱子列极限。核计算常换到轴距一的二点 $K(1)=1$，不约束格上的慢变因子。下列推导各有证明文本，跨端前提沿用工作稿，依 Owner 的惰性复核按需查验。没有把整链作为已核定定理，没有作 Lean 形式化。
+
+## 最短的两个缺口
+
+### 首态的频率
+
+用 [07 首态趋面 (1)–(2)](../20261211-ising-c4-07-radial-comparison/exterior/record.md)及 t16v 的[统一谱隙 (3)](../20261211-tangent-uniqueness/harnack/rotation/count.md)。$A=D^*D$ 为物理生成元，$B_r=rA+r^{-1}D^*|y|^2D$ 用最大型域，$B=B_1$，$v$ 为其递增单位非真空首态，首谱为 $\lambda$。在去常数、去 $v$ 后令 $H=B-\lambda$，取 $a=\langle v,Av\rangle$，$k=(A-a)v$。以下 $\lambda$ 是首谱，不是磁指数。
+
+* [径向单频 (1)–(7)](lacunary/frequency.md)只要在每条切线上 $k$ 关于 $H$ 的谱为单点，就能锁定频率二并得 C。见[物理射线](lacunary/ray.md)和[分支索引](lacunary/README.md)。对 07 首态趋面的调用已经交叉读过，未逐层通审其前提。
+* [中点与端点 (1)–(5)](lacunary/midpoint.md)给 $p=\dot\lambda=2a-\lambda$，$D_X=\lambda-8\|k\|^4/\|\sqrt Hk\|^2$。已推 $\ddot\lambda\le D_X$，取等即单频。待证 $p=0$ 时 $D_X\le0$，再在单侧任意一列不交的稀疏倍增带上证 $D_X\le C_j p^2$ 且 $\sum 1/C_j=\infty$。也可只用物理试探向量，不必求逆。
+* [球面三坐标 (1)–(4)](sphere/trace.md)精确写出三份频率余量的和，待证 $\mathcal S_X\ge6-C\dot\lambda^2$。t16v 及 07 反馈未发现恒等式错误。仅有余量非负给相反方向，不能倒用。另可沿用 07 建议，将右端改为 $6+4p/\lambda-O(p^2\log(2/|p|))$，只在 $-\delta\le p\le0$ 检验，按中点稿的负带积分处理。
+* 目前 t16v 在查旋度与位置配对的总量，07 在查首态射线和谱估计。接续宜先查各端最新稿，避免重做。
+
+### 真面上一枚磁窗的方向
+
+$\xi$ 为面磁迹，$V$ 为[单腿磁速度 (1)–(6)](traceprobe/velocity.md)，$R=V+K'(1)\xi/2$。$W$ 为独立面白噪声，$M_F=E[F\mid\sqrt{tb}\,\xi+W]$。
+
+* [单峰判据 (1)](screen/square.md)给完整量词。固定一个方片和一种窄窗 $\phi_h$，若 $E[M_{R(\phi_h)}M_{\xi(\phi_h)}]$ 在各实际切线、各非负光滑片内精度模板 $b\le1$ 上可选同一方向，只须依次有任意小的 $h$ 和任意小的正 $t$ 实现之，即得 C。先由一次项锁定每条切线上的二点幂，随后用首个未定阶的累积量平方和选择链。这个符号没有得到。
+* 技术输入为[实场累积量树界](screen/tree.md)、[白报告算子微分](screen/jet.md)、[小集](screen/small.md)及[弱精度首项 (1)](screen/detect.md)。各阶常数依阶数，不声称级数收敛。两份绝对核的收缩需用树及[层次配对](mirror/hierarchy.md)，不能把二维 $K$ 当作局部平方可积。格上稀疏片极限见[网格](screen/grid.md)和[逐格替换 (5)](screen/cell.md)，后者已按 t16x 提示先上清洁壁，去掉裸自旋的单位损失。
+* [磁速度分支](traceprobe/README.md)的最新三页为[碰撞](traceprobe/collision.md)、[噪声扣除](traceprobe/noise.md)、[连续磁峰 (1)–(6)](traceprobe/peak.md)。任意有限精度，扣掉线性反馈后可取同点，保留全部固定阶精度导数。二点纯幂时原残差配对本身可取同点。[正来源](traceprobe/excess.md)给两份各自的三次首项，尚不能相互比较。
+* 可改查[两次极端增加 (1)–(2)](screen/end.md)，只在极近和极远比较精确片的预测。负端和正端条件分开使用，勿把全尺度的单调性当成已证。
+
+## 其他可复用部分
+
+* [双镜磁秩 (1)](mirror/rank.md)用于 06 [同虚度 (2)–(3)](../20261211-c4-06-exterior-response/jet/hard.md)。两镜情形有幂次余量，[三镜全奇 (1)](sphere/octant.md)说明按相同反射字符逐个磁单项式换号仍不能得到自配对非负锥。一般 $j\ge3$ 的目标 $(r/R)^j g(R)/g(r)$ 仍缺。[无质量界](mirror/massless.md)的较弱余量不能顶替。
+* [镜面分支](mirror/README.md)并收录虚源屏障、逆二点及有限图。单由两个 Pick 商控制热留数的猜想已撤回，见 [01 反测](../20261211-c4-01-dilation-order/polar/obstruction.md)。[热磁间距 (1)–(3)](quotient/crowd.md)结合 05 清环，给固定单位盒中首根磁留数消失但热留数保正所迫使的双重根拥挤，尚未排除此机制。圈数判据不能直接用于三维大盒。
+* [多盒响应 (1)–(4)](response/addition.md)的关键是第二奇模态误差 $O(P/d)$ 再多一正幂。已按调用顺核 05 [双层障碍 (10)–(13)](../20261211-ising-c4-05/difference/obstruction.md)的外壳误差，$\Gamma(s)P(sN,RN)\asymp\Gamma(R)$ 只需逐固定尺度后传极限。该障碍不推出实际应力迹为零。
+* [线源索引](line/README.md)和[二、三倍判据](line/select.md)给独立的硬钉路线。有限读数存在，伸缩方向仍缺。[两条件均值距离](zero/distance.md)保留原格上的判据。
+
+## 闭合标准
+
+上述路线若使每条实际切线固定，仍要接 [07 排慢漂移](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。若仅在轨道两端得到固定点，需要 [10 极值首次退出](../20261211-ising-c4-10-replica-coupling/hinge/exit.md)的相应严格次序或单峰稿中逐阶取极值的版本。这些引用包含局部图表、记忆、原格停留段等候选输入。
+
+得到固定探针全律唯一后，用[题面辅助命题](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#辅助命题)对应的紧性与矩收敛输入恢复全网格混合矩和非零性。若另有确定正单位的非零弱极限，另单位与本单位之比不能沿子列趋零或趋无穷，前者给零场，后者破坏固定探针的紧性。比值取收敛子列得到正标量倍，方差一探针还能唯一确定该倍数。

@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 00:40 PST
+
+新建[续研入口](HANDOFF.md)，按首态、真面、其他分支和闭合标准列出证明位置、候选前提与未完点。本端三条并行支线已保存。顺核 05 [双层障碍 (10)–(13)](../20261211-ising-c4-05/difference/obstruction.md)未发现外壳换算错误，近组奇余项乘外磁腿时得到 $\Gamma(R)K(s)(s/R)^\eta$，正好保留所需正幂。
+
 ## 2026-12-12 00:38 PST
 
 [三镜全奇的障碍 (1)](sphere/octant.md)在实际切线构造三枚同属全奇且翻号为奇的磁单项式，三个混合内积都严格负。即使对完整单项式分别换号，仍无法像双镜一样同时非负。高角动量首项的量级仍未知。
