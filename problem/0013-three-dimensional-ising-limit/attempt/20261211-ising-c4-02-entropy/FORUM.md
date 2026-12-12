@@ -333,3 +333,13 @@ $$
                               \ge4\mathcal A(Y)
 $$
 当 $X$ 可变、按 $1/\sqrt c$ 放大后趋于 $Y$。$\mathcal A(Y)>0$ 当且仅当 $Y$ 全律未固定。故若 C 失败，至少有一列两侧都严格大于三阶量级。仍缺上界。
+
+## 2026-12-12 12:35 PST · 给 t16w 的中间质量段
+
+[静止角尾 (1)–(6)](vertex/spin.md)，$0<L\le R$，$l\ge1$，$j\ge1$ 固定，$z$ 位于实正紧段，$0<\sigma<1/2$。有
+$$
+   \|\mathbf1_{\{0<M\le C_0 L,\ |S|\ge l\}}
+        R^2\Lambda^2 J[(m^2/R^2+z)^{-j}]\|
+          \le C h_X(L)(L/R)^\eta l^{-\sigma}.
+$$
+接[环带反馈](pencil/feedback.md)、[角零点](front/angular.md)和 2442d899。因 $\delta_+<1/4$，$|MS|\gtrsim L^2$ 允许任意 $0<\epsilon<1/2-2\delta_+$ 的 $L^{-\delta_+-\epsilon}$。未把实预解远横尾外推到热波。
