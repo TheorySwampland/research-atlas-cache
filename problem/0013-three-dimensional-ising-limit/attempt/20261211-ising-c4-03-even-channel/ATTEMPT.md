@@ -13,6 +13,10 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [两枚正钉迹范数 (1)](support/fidelity.md)、[经典预测与换片增益](support/contrast.md) | 02 单盘的一列原格矩阵版。读对称盘和原格上下正钉，不需统一谱下盖。另有[全图样子式](support/minor.md)、[四副本 Walsh 系数](support/walsh.md)及[全加端](support/odds.md) | 逐项符号未传至迹范数 |
+| [红外测试 (1)–(6)](abel.md)及[短端原函数 (1)–(6)](primitive.md) | 若 t16w 单枚切线软测试有界，$q\to\infty$ 时所有 $j\asymp q^2$ 都有 $c_j(X^{[q]})\to0$。磁权中心化实窗的临界负矩足以判二点，对原函数另有一列界时得 $L^1$ 系数极限 | 磁权可只覆盖部分切线，未证短端上盖 |
+| [一层对易侧预测](balance/predict.md)、[正轴阈值](balance/axis.md)及[副本下逼近](balance/join.md) | 以[实时点模中点](balance/point.md)和[真实生成元高阶矩](balance/generator.md)连接增广网的实热极限与整锥实预测。后者可只用单个心点 | 真空耦合或对易侧预测下盖仍缺 |
+| [薄剖面的平方根对数 (1)–(3)](segment/dilution.md)及[光向荷变分](segment/orbit.md) | 在已有混合式的扇区，固定向量、任意移动中心。另有[任意对数幂](seam/iterate.md)、[两类采样](seam/typical.md)、[旋转配对](seam/phase.md) | 还未取得固定幂 |
 | [实窗速度 (1)–(4)](speed.md)、[点源或逆平方 (1)–(6)](rellich.md) | 奇部增广网。C 失败必有一枚切线的归一预解波以超过长度除以 $\sqrt2$ 的速度改变。等价检验两试探方向的负惯性，并给磁列可见的点源和低谱二分 | 余弦支撑不足以判定点源重数，逆矩只测指定磁列 |
 | [单阶长度矩 (1)–(2)](balance/degree.md)及[固定相对窗](balance/window.md) | 只在一列任意高阶上比较 $G_1$ 的真实长度与二倍内部质量。比较要对全部切线一致 | 仍缺由模型给出的下盖 |
 | [带两个对数的薄剖面 (1)–(2)](seam/dilute.md)、[双尺度独立](seam/joint.md) | 08 壳消项加[任意中心](seam/translate.md)及[可测横移](seam/label.md)。反向零旋转的[剪切导数](segment/turn.md)与[低壳和](segment/filter.md)另给固定测试的定量消项 | 未在任意高能输入上一致 |
