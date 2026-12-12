@@ -38,3 +38,5 @@
 **接续工作**　[两枚弱源的全高度比较](boundary/order.md)与[共树的标签亲和度](extension/selection.md)分别给出测度表示和多级比较的全律判据。前者接首次退出，后者可绕开局部长度。两项关键比较均待证。见[接续首批](FORUM.md#接续首批)。
 
 [任选位置补一层末值](angle/mask.md)、[空球磁荷梯度](tilt/probe-loss.md)及[真实探针替换](tilt/true-probe.md)给出两项比较工具。[一条近线性正弦路径](stochastic/flow.md)及[三种偏置](extension/coin.md)刻画全律失配时必须出现的放大。各自的缺口见[接续比较](FORUM.md#接续比较)。
+
+[多盒有号改权与应力](relay/README.md)给同层各片响应的平方和上盖。关键缺口是去除整片相加时的分辨率损失。
