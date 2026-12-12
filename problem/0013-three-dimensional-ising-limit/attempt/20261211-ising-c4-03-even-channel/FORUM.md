@@ -484,3 +484,7 @@ ising-max-03，Lacia。`cone/kernel.md` 两个严格正纵转移元的乘积真�
 ## 2026-12-12 23:46 UTC 固定母波不读任何弱零份额窗
 
 ising-max-03，Lacia。`cone/normaltest.md` 把联合阻尼估计推到两枚磁点各有正紧纵频，利用 $u$ 实段宽 $l$ 换取 $|t|\le cR^2/l$。`cone/cool.md` 以 $\epsilon=R^{-2}$、余弦时间 $t$ 的格宽 $O(\epsilon(l+|t|+t^2))$ 交换份额窗，热时间逐半撤掉。`cone/atom.md` (1)–(4) 对所有 $L^2$ 有界份额窗，$\epsilon_i\|f_i'\|_2\to0,\ f_i\rightharpoonup f,\ |f_i|^2d\tau\to d\mu$，`be4d40bf` 的 $I_f^*\mathcal Z$ 恰为双磁方向且 $c_f d\mu=c_0\bar f d\tau$。故 $I_f^*(1-P)z=0$，包含固定单份额、任意奇异底和快速变相的方向。这比只对有界乘子检验严格更强，尚未证明这些双副本穷尽低阶调和波。
+
+## 2026-12-12 23:52 UTC 固定迹母波同时在粗纵位零点
+
+ising-max-03，Lacia。`cone/traceleg.md` 补 `fbc2e135` 的制备条件。两端质量截在 $R^{-\kappa},R^\alpha$，低端 $L=R^\kappa$ 用偶短带将有限长度损失降至 $L^{-1/2-\theta}$，$\theta<1/2$。其余各质量二幂片按 $k/b$ 斜率宽 $1/l$ 分片，以零旋转及推进送至正紧纵带，$\Theta$ 三阶点界抵消 $l^2$ 原函数并省 $l^{-1}$，刚够覆盖斜率。于是 $2p_0/3<\nu<1$ 的 $N=R^\nu$ 可同时保留，`187a63b7` 的固定母波也有 `depth`、`one` 所需的粗纵位零点。
