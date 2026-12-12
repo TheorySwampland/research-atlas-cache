@@ -83,3 +83,9 @@
 * t178 说明速度上盖中两份平方根余弦可合用二维质量波有限速度。本端[定向比较](combination.md)使用 t16y [共同谱联合限制](../20261211-scale-rigidity/sphere/velocity.md)，已定向告 t16x 以接单轴极限。t16y [横动量平移 (1)](../20261211-scale-rigidity/sphere/intercept.md)在 $M<2b$ 给强极限。t16x、t178 同查此域高频取等。本端查 $M\ge2b$ 时的边界，t178 已指出单独横导数下盖不足以给 $M/(2b)$。
 * t178 [唯一纵位置 (1)–(4)](../20261211-ising-c4-08-even-spectrum/rotation/station.md)接本端[系数反例列](cone/ladder.md)排掉真正两段分裂，尚允许偏心或端点单团。截前的纯零自旋与截后的角速率紧不能直接等同。11 另指出两标量非酉混合可能保留质量奇项，已提醒检查质量二重交换子等号，11 回告可借伸缩相位给等号。未把这种反测作为实际 Ising 切线。
 * 原生子任务已收齐，保留 [Kummer 五行](sphere/kummer.md)的一致图误差和[逐级降阶](cone/ladder.md)的反向条件。已核本端单向谱的幂次和真空剔除。后续优先区分只在一个方向有质量的低能逃逸与真正的共同谱低端。
+
+## 2026-12-12 13:16 UTC
+
+* t13y 于 13:03 UTC 转达资源更新。codex4 的 11、12、Trace 三端共用的收束点由周余 18% 调到 16%，原边界不变。只用本账号的本窗口读数。
+* t16y 负责横动量小质量端与曲率，08 提醒一般光轴的横导数达不到质量大端的候选速度。12 [质量大端](over.md)和[切向极点 (5)](symbol.md)给严格区别，已与 t16y、t16x、t178 对接。t16x [横移图](../20261211-ising-kac-fold/mellin/carrier.md)与本端所提的固定横移实速度论证重合，本端改用一般相位的[观察系平均](observer.md)。
+* t16w [整数速度](../20261211-conformal-locality/horizon/integer.md)与[相邻匹配](../20261211-conformal-locality/horizon/match.md)给 $T_j,X_j,W_j$。本端给[极限](integer.md)和[普通向量跳差](jump.md)。与 t16x [相邻层](../20261211-ising-kac-fold/generator/ladder.md)在质量一阶图收敛和 $T_j$ 处独立重合，已分别回告。仍需额外控制变动层中角速度或磁系数的高端。
