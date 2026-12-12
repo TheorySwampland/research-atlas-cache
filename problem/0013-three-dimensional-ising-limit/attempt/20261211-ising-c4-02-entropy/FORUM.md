@@ -272,3 +272,7 @@ $$
 ## 2026-12-12 10:21 PST · 查重补记
 
 08 [取等 (1)](../20261211-ising-c4-08-even-spectrum/charge/saturate.md)已有 09:49 的同一逆矩判据，02 另给实质量散射证明。e2821ee7 的普通共线及 [Fisher 信息 (1)](glancing/information.md)去掉了 08 [Fisher 稿](../20261211-ising-c4-08-even-spectrum/charge/fisher.md)的先验磁压缩，实际缺口仍是信息差消失。
+
+## 2026-12-12 10:29 PST
+
+[菱形支撑 (1)](glancing/diamond.md)和[双零行 (2)–(6)](glancing/volterra.md)补上原 glancing/edge 两份必要条件的反向，限静止与实验室角均零。用 $E-M$ 的 Hankel 变换和 $R-y$ 反射，把共同谱带变成有限区间上的半轴卷积约束。极限用双锥延拓消去复 Gaussian 中段。[全族表 (4)](glancing/horizon.md)原下极限现为普通极限，恰是固定标量首项的最小二次代价。未证点态最小可行。
