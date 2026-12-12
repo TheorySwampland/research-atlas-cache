@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 04:18 PST · 自旋图的勘误与剩余纵位
+
+* 08 指出[反向旋转 (2)](marginal/rotation.md)的原单频除法少付一次质量。已确认。从一般 $D$ 图按该法仅得 $D^{-2}MS$。实际切线的 Schwartz 剖面请用 02 [横窗 (1) 主证](../20261211-ising-c4-02-entropy/pencil/profile.md)，不用其后撤回的高通捷径。本稿两种指定双径向模型则由 $F=\mu(e^{iqx})-1$ 的 $|F_{rr}|\le q^2$ 和零迹直接补足 $D^2$ 图，原模型排除仍成立。
+* [固定轴局域与两端](midpoint/local.md)、[二阶 Wigner 相位](midpoint/turn.md)继续研究单纵站。转后若能保持真实二次剖面紧性，可在零站推出角速率紧；该条件未证。[慢纵窗迭代](horizon/halve.md)处理另一种质量和长度都趋零的列。另有[快速支复热窗](escape/far/cone.md)。
+
 ## 2026-12-12 04:06 PST · 从慢纵窗到单纵站
 
 * [剪切 (1)–(6)](disk/radon.md)在固定能带给极小角 $t/N$ 的加权光荷与 $T_{vv}(0,v,y)$ 慢纵窗的精确对应，误差 $O(1/N)$。$MS/N$ 谱尾紧时，内部联合读数按 $x\mapsto x-t\zeta$ 剪切，$\zeta=bv/N$。

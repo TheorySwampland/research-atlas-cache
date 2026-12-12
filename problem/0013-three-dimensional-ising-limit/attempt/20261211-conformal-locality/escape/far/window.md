@@ -32,6 +32,8 @@ $$
 
 ## 同一长度上的乘子
 
+以下 (3)–(4) 正是 03 [Bessel 尾传播 (6)](../../../20261211-ising-c4-03-even-channel/support/bessel.md#从一个实预解传到每个高斯)换单位后的形式。保留简证以便[全角严格性](point.md#严格正定)使用局部乘子。
+
 令
 $$
      \varphi_*(s)=\int_0^\infty e^{-v}\varphi_v(s)\,dv,\qquad

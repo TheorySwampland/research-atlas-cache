@@ -24,24 +24,47 @@ $$
 
 ## 乘子波的自旋图
 
-写 $f_\lambda=(N^2+\lambda)^{-1}$。对 $\lambda>0$、$j=1,2,\ldots$ 记 $u_j=J f_\lambda^j$。存在常数 $C_j,K_j$ 使
+**勘误（2026-12-12，08 指出）。** 原稿从 $D$ 图的角零点除法推 $D^{-1}\mathcal J$ 时少算了一次 $\mathcal M$。该步一般只能给 $D^{-2}\mathcal J$。以下把单频 (2) 限在本页指定的两种双径向质量实现，补入其二阶估计。对实际切线的任意 Schwartz 窗，若需 (3)，改用 02 [任意横窗 (1) 的主证](../../20261211-ising-c4-02-entropy/pencil/profile.md)，保留其上游前提。不要从该结果单独推出无空间衰减的实指数窗。
+
+写 $f_\lambda=(N^2+\lambda)^{-1}$。对 $\lambda>0$、$j=1,2,\ldots$ 记 $u_j=J f_\lambda^j$。**在本页的两种指定模型内**存在常数 $C_j,K_j$ 使
 $$
        \|D^{-1}\mathcal J \mu(e^{iqx})u_j\|
                        \le C_j(1+|q|+|q|^{-1})^{K_j},
                          \qquad q\ne0 .                            \tag{2}
 $$
-说明从角零点到此式的推论。取 $q>0$，$\sigma=c_0\min(1,q)$，$c_0$ 小于 $1/4$ 及 $\sqrt\lambda/4$。把 02 稿 (1) 分母改为 $s+q-2\sigma+i\operatorname{sgn}(k)\mathcal M$，分子仍是 $s-q+i\operatorname{sgn}(k)\mathcal M$，$k$ 为自旋行。所得因子在 $\Re s=\sigma$ 模一。在此半平面，
+
+先补模型内的二阶图。写 $z>0$ 为权坐标，$r$ 为第一份长度，$H=\mathcal M^2$。置
 $$
-      \|D\mu(e^{iqx})J f_{s^2}\|
+       F(r,z)=\mu(e^{iqx})-1
+             =\frac{e^{iqrz}+z^2 e^{-iqr/z}}{1+z^2}-1 .
+$$
+有 $F(0,z)=F_r(0,z)=0,\ |F_{rr}|\le q^2,\ |F_r|\le |q|,\ |F|\le q^2 r^2/2$，对全部 $z$ 一致。对 $\Re s>0$ 和 $\epsilon>0$ 置
+$v_\epsilon=J[e^{-\epsilon N^2}f_{s^2}]$。在两种模型均有
+$$
+ H(Fv_\epsilon)=F H v_\epsilon
+        -2 F_r\partial_r v_\epsilon
+        -\big(F_{rr}+(2a-1)F_r/r\big)v_\epsilon .
+$$
+确实 $F$ 保质量型域，且在第二模型的共同迹处将迹送到零。按两份径向导数型分部，新增边界项有因子 $r^{2a-1}F_r=O(r^{2a})$。可先在 $r$ 为正的内区分部并以宽 $\eta$ 的截断靠近零，导数碰截断时由 $|F_r|\le q^2 r$ 和两槽局部平方积分直接消失。$\partial_r$ 的范数由质量图控制。又
+$$
+    H v_\epsilon=J[e^{-\epsilon N^2}]-s^2 v_\epsilon,\qquad
+    \|FJ[e^{-\epsilon N^2}]\|
+       \le C q^2\epsilon^{1-\delta/2},
+$$
+末式由[模型的 Gaussian 公式](spectator.md#质量与长度)及 $r\le R$。$v_\epsilon\to J f_{s^2}$ 于一阶图，故由闭性，$\Re s\ge\sigma=c_0\min(1,q)$、$q>0$ 时
+$$
+            \|D^2 F J f_{s^2}\|
                   \le C(1+|s|+q+q^{-1})^K .
 $$
-用 $G_f$ 的质量型上盖和径向谱的多项式增长即可。先作有限正紧质量和有限自旋截断，除去各行的 $|k|-2$ 次因子并用最大模。为免无穷远影响，可再除 $(1+s)^{K+1}$，在每份固定截断的无穷半圆上逆因子一致趋一。于是除法后的向量有同一类多项式界，幂不依赖截断。
+这里 $c_0$ 取小于 $1/4$ 及 $\sqrt\lambda/4$，用径向质量谱控制预解式。一阶图在此半面至多付 $|s|+\sigma^{-1}$ 的固定次幂。
+
+再用角零点。把 02 角零点稿 (1) 分母改为 $s+q-2\sigma+i\operatorname{sgn}(k)\mathcal M$，分子仍是 $s-q+i\operatorname{sgn}(k)\mathcal M$，$k$ 为自旋行。所得因子在 $\Re s=\sigma$ 模一。先作有限正紧质量和有限自旋截断，除去各行的 $(|k|-2)_+$ 次因子并用最大模。为免无穷远影响，可再除 $(1+s)^{K+1}$，在每份固定截断的无穷半圆上逆因子一致趋一。于是除法后的向量有同一类多项式界，幂不依赖截断。
 
 在 $\sqrt\lambda$ 的一个固定小盘内，因子模平方比一至少小
 $$
           \frac{c q}{(1+q^2)(1+\mathcal M^2)} .
 $$
-乘回后，在取 $D$ 图的向量上再乘 $|k|/(1+\mathcal M^2)$ 只多付 $C(1+q^2)/q$，因为 $v e^{-\eta v}\le1/\eta$。这控制 $D^{-1}\mathcal J$。撤去截断，再对 $s^2$ 用 Cauchy 求导得 (2)。负 $q$ 用反射，或直接取两份共轭角零点。因而当 $f$ 在物理位置有足够多的消矩时，$G_f u_j\in\mathcal D$，由 Fourier 积分和闭性。下文只需 $1\le j\le4$。
+乘回后，在取 $D^2$ 图的向量上再乘 $|k|/(1+\mathcal M^2)$ 只多付 $C(1+q^2)/q$，因为 $v e^{-\eta v}\le1/\eta$。这控制 $|S|$，因而控制 $D^{-1}\mathcal J$。常数项的 $\mathcal J$ 为零。撤去截断，再对 $s^2$ 用 Cauchy 求导得 (2)。负 $q$ 用反射，或直接取两份共轭角零点。因而当 $f$ 在物理位置有足够多的消矩时，$G_f u_j\in\mathcal D$，由 Fourier 积分和闭性。下文只需 $1\le j\le4$。
 
 若 $v,G_f v,G_g v\in\mathcal D$，按 07 [乘积式 (5)](../../20261211-ising-c4-07-radial-comparison/commutator/power.md#只在一端作图逼近)有 $G_fG_g v\in\mathcal D$ 及 (1) 的向量式。只须在 (1) 先固定测试族的一端，另一端移回 $\mathcal J$ 后仅需 $\mathcal D$ 图逼近，再移回到 $v,G_fv,G_gv$ 上，按图对偶和共同谱截断取值。迭代及光滑逼近得对任意有限份上述读数的光滑函数 $P,Q$，
 $$
