@@ -1,9 +1,9 @@
 # 外响应与偶标量选择
 
-* **研究端**　`ising-06`（t17b，原 t15k 的 `ising-c4-06` 仅供追溯），Lacia 独占本目录 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
+* **研究端**　`ising-06`（t17b，前任 t15k 的 `ising-c4-06`），Lacia 本轮独占本目录 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律及全部混合矩收敛到非零场，任意确定正单位的非零弱子列极限只差正常数。不要求纯幂振幅。
 * **路线**　按[复用入口](../../../../../research-discussion/zoo/ising/result.md)的真实切线约束，研究磁预解波、双磁法向响应和远位置调和波。结合原格回归检验整律尺度协变，再接原格选择。前任的三次外响应路线与已有结果仍保留。
-* **状态**　探索中，C 待证。上游工作稿均作候选输入。
+* **状态**　本轮已收束，C 待证。上游工作稿均作候选输入。
 * **一句话结论**　在[所列前提](jet/balance.md)下，非固定轨道必有严格正的磁预解波平方余量。若每条切线都有 $l(1-l)\le\theta\mathcal R$ 且 $0\le\theta<1$，即得完整 C，尚缺此上界或相应平均式。
 
 ## 本轮入口
@@ -11,6 +11,10 @@
 **[现任接续入口](RECOVERY.md)**　优先看[固定虚度比的强紧](jet/fan.md)、[奇剪切判据](pencil/energy.md)与[单谱跳跃](packetcheck/jump.md)。
 
 2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
+
+### 本轮收束
+
+2026-12-12 04:16 PST，按 t13y 的分批接续调度，本端在本目录原位释放，后续先看 [RECOVERY.md](RECOVERY.md)。新增[轻团反测 (1)–(6)](disk/light.md)，纵边际单点不足以锁定原点。短长度真交可接 [12 球面平均](../20261212-ising-12-scale-flow/legendre.md)，共同带逼近代价和近交仍未解。完整 C 未证。
 
 ### 短长度与有限静止自旋
 
