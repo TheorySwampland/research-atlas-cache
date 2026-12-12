@@ -50,7 +50,7 @@ $E_J^*$ 为平移平均 $g_J^2\sum_C(x_C^*)^3$，$o_{M,J}(1)\to0$ 对固定 $M$ 
 
 ## 外部探针
 
-本页简记 $Q,b$ 为 $X$ 侧量。先用体密度 $h=s\mu_n$，在固定 $s$ 下最终 $h\le H_n$。[重叠摊开 (4)][overlap]及前后说明给 $h+V$ 的各层总荷与局部荷相同类型的上盖。具体在 $l\le J$ 的邻域中只需扩大固定倍后取 $h$ 的磁荷；在 $l>J$ 时 $V$ 的局部质量上盖是至多固定枚相交邻胞 $x_C$ 的和乘 $C2^{-3(l-J)}$，$T_l(V)\le|V|\le C(1+J)^p$。故可在包含全源域的固定紧集上使用[归一读数 (3)](normalized.md)和[环带 (1)–(3)](annulus.md)，取固定弱半径充分小。$z\in\operatorname{supp}\rho_C$ 时
+本页简记 $Q,b$ 为 $X$ 侧量。先用体密度 $h=s\mu_n$，在固定 $s$ 下最终 $h\le H_n$。[重叠摊开 (4)][overlap]及前后说明给 $h+V$ 的各层总荷与局部荷相同类型的上盖。具体在 $l\le J$ 的邻域中只需扩大固定倍后取 $h$ 的磁荷。在 $l>J$ 时 $V$ 的局部质量上盖是至多固定枚相交邻胞 $x_C$ 的和乘 $C2^{-3(l-J)}$，$T_l(V)\le|V|\le C(1+J)^p$。故可在包含全源域的固定紧集上使用[归一读数 (3)](normalized.md)和[环带 (1)–(3)](annulus.md)，取固定弱半径充分小。$z\in\operatorname{supp}\rho_C$ 时
 $$
     b_{h+\tau V}(z)\le b_h(z)\le b_{W_C}(z)
                    \le (1+C M^{-\gamma})B_C(h),\qquad0\le\tau\le1. \tag{4}
