@@ -59,3 +59,26 @@ $$
 其中 $Q$ 见[伸缩稿末节](opening.md#用三次矩核对系数)。
 
 两种响应的第三阶正性由不同的有限图比较得到。尚未证明两种正泛函在整个测试空间成比例。
+
+## 普通梯度的另一侧
+
+同一条路径还给出第三个正泛函
+$$
+               C(G)=2 E\int\nabla_z G(D)\,dz-\mathcal L_-G(D) .
+$$
+事实上在有限图对两份独立表取 $H_i(d)=\partial_iG(d)$，[路径式 (3)](../../20261211-c4-01-dilation-order/phase/path.md)给
+$$
+        G_{oi} E H_i(\sigma-\tau)-W_{oi} E_\tau H_i(A-\tau)
+          =\sum_j W_{oj}\big[B'_i E_\tau (\partial_j H_i)(A-\tau)\big].
+$$
+这里 $\tau$ 是路径以外独立的一份原表，公式应用于 $E_\tau H_i(\sigma-\tau)$ 与第二份路径表的第 $i$ 个单站。若 $\partial_{iju}G\ge0$，等号右边各项非负。因为给定路径而不固定公用的区间值时，$B'_i$ 中心化，另一因子递增，由上文的递增生成或 FKG 得到。另一方面，路径式只对 $E_\tau G(\sigma-\tau)$ 插入第一层的根，给
+$$
+          E[(\sigma_o-\tau_o)G(\sigma-\tau)]
+                    =2\sum_i W_{oi} E_\tau H_i(A-\tau)
+$$
+对奇 $G$ 成立。故前式积 $2\sum_i$，再按同样的格胞单位、远根平均及极限，就得 $C(G)\ge0$。由此对任何三阶变分非负的光滑柱测试，
+$$
+       \mathcal L_+\big[S(\nabla G(D))\big]\le
+                 \mathcal L_-G(D)\le 2 E\int\nabla_zG(D)\,dz .
+$$
+两个差分别是 $R$ 和 $C$，它们的和另有[高度积分](height.md)。三次齐次时 $R=2C$，但在正实指数上的两个归一化响应分别是 $L(g)-DL(g)[g]$ 与 $\int g-L(g)$，不能把三次比例直接沿用。
