@@ -13,3 +13,7 @@ Lacia 独占 `20261211-c4-06-exterior-response/`。见 [ATTEMPT.md](ATTEMPT.md) 
 ## 2026-12-11 19:20 PST
 
 [对数似然体积界](information/volume.md) 和 [后验磁化平方的积分约束](information/primitive.md) 给三次标量外响应一项新的必要条件。用 $W+\sqrt t X$ 观测，$k(t)=H(m_t^2)$ 按局部平均的极限定义，则 $\left|\int_a^b k(t)dt\right|\le C_H$ 对所有 $0<a<b$。若 $X$ 有尺度律且 $H$ 恰为三次，则 $k\equiv0$。依赖 t13s 错配屏蔽等候选输入，还不能断言有非零 $H$ 就能由这个单一观测检出。
+
+## 2026-12-11 19:32 PST
+
+[后验核](information/kernel.md) 和 [错配估计](information/mismatch.md) 扩展了积分约束。$X$ 有尺度律且 $H$ 恰为三次时，按任一同维先验改变坐标、单位后再读同一报告，两种后验磁化差的平方均被 $H$ 消去。改为总质量一的平滑线性估计时，[显式值](information/linear.md) 与 $H(X(0)X(e_1))$ 成非零比例。均为依赖上游的条件结果，尚缺迫使该系数及高阶项消失的比较。
