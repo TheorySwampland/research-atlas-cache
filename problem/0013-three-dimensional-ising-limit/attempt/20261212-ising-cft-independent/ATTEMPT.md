@@ -19,6 +19,7 @@
 10. [孤立单粒子 (1)–(5)](shell.md)用[局部比较](interior.md)、[柱传播](cylinder.md)、[振荡](oscillation.md)、[报告](report.md)、[有限柱隔离](isolation.md)在该升温场的磁循环空间给出单重奇标量质量壳及上方正隙。
 11. [指数权 (1)](tree.md)、[截肢 (1)](amputation.md)给[亚阈值四重壳的严格下界 (2)](below.md)，负四阶约定。
 12. [双粒子散射 (1)](scattering.md)通过[注入](injection.md)、[总能量解析域](channel.md)、[预解式](resolvent.md)与[波包边缘](packet.md)将亚阈值读数接到真实波包。新推导，未独立复核。
+13. [有序相 (1)–(2)](cold.md)给自发磁化和跨相超标度关系。[自由盒](box.md)、[自由膜](slab.md)、[双侧局部去接线](local.md)与[膜厚 (1)](thickness.md)给自由和周期薄膜的临界点位移量级。
 
 ## 研究边界
 
