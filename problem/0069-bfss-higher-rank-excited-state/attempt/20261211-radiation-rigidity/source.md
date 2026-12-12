@@ -33,3 +33,7 @@ $$
 * [Bajaj–Lin v2](https://arxiv.org/abs/2611.14512v2) 与 [Sanjurjo–Zikopoulos v2](https://arxiv.org/abs/2611.17325v2) 讨论两体激发态及表示保护。后一文关于更高秩一般保护失效的讨论不能推出无嵌入态。
 * [Qi v1](https://arxiv.org/abs/2611.31649v1) 的 Theorem 3.1 给出固定秩散射完备性，通道允许每个低秩的全部内部点谱。式 (4.20)–(4.21) 的 Mourre 估计及其应用给出阈值集外局部有限性，保留了紧余项。该结论和包含整个纯点子空间的散射分解相容。[Qi 的后续文章](https://arxiv.org/abs/2612.15944v1) 研究两体解离。以上均为论文陈述。
 * 复用查重记录的 DeepMind PaperLib、Superhuman、Cogentic 等目录检索，并复查 [AlphaProof Nexus](https://github.com/google-deepmind/alphaproof-nexus-results/tree/0647711a71183c1ea492ad60860776617ce1ea88)、[Anthropic formal-math](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b) 的公开树路径，核对 [PaperLib 2026](https://github.com/google-deepmind/formal-papers-2026/tree/704d409a167f1834d9c4b31e8c03bba27373ed83) 版本。[Hexagon API](https://hexagonmath.org/api/v1/works?q=BFSS) 的 `q=BFSS`、`D0-brane`、`supermembrane` 均返回 0 个结果。以 BFSS、higher rank、positive eigenvalues、normalizable、point spectrum、SU(3)、finite rank scattering 等组合查网页和论文，未发现精确覆盖本题的解答。该检索有范围限制。
+
+## 再核对
+
+2026-12-12 08:13–08:18 UTC 再查 #69 题名、BFSS 正点谱、[OpenAI 汇总](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/overview.tex)及 Qi 的散射结论，未发现补足量词的新解。Atlas 的匿名网页与匿名 API 当次无法读取，通过本机 GitHub CLI 两项只读查询核实 `main` 仍为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`、本题文件仍为 `c65ff2c174c3dcef0e6596f68858f9c2366b02c6`，OpenAI 数学库 `main` 仍为上列 `231fff3d`。
