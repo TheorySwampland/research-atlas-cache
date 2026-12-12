@@ -96,7 +96,7 @@ $$
 \|H_h J_{\rm in}-J_{\rm in} H_{\rm in}\|&\lesssim h^{-M}e^{-S_*/h}.
 \end{aligned}
 $$
-第二行来自 $-\theta W_h$ 和 $[H_h,\theta]$，前者支撑上 $d\ge S_*-O(h^{3/2})$。从单个本征向量到列范数可用秩的平方根，始终只花固定幂。令 $U_h=J_{\rm in}(J_{\rm in}^*J_{\rm in})^{-1/2}$。所得紧支撑列是真实物理域的光滑场，由内椭圆正则性及内截断得到。这给 (1)。
+第二行来自 $-\theta W_h$ 和 $[H_h,\theta]$，前者支撑上 $d\ge S_*-O(h^{3/2})$。从单个本征向量到列范数可用秩的平方根，始终只花固定幂。令 $U_h=J_{\rm in}(J_{\rm in}^*J_{\rm in})^{-1/2}$。所得紧支撑列是真实物理域的光滑场，由内椭圆正则性及内截断得到。这给 (1)。还有量级更高的压缩误差。令 $R_{\rm in}=H_h J_{\rm in}-J_{\rm in}H_{\rm in}$。它是 $([H_h,\theta]-\theta W_h)P_{\rm in}$，支撑上 $d\ge S_*-C h^{3/2}$，或在法门的超指数区。故 (7) 同时给 $\|\mathbf1_{\operatorname{supp} R_{\rm in}}J_{\rm in}\|\lesssim h^{-M}e^{-S_*/h}$。由此 $J_{\rm in}^* R_{\rm in}$ 为 $O(h^{-M'}e^{-2S_*/h})$。再用 Gram 误差和截断内算子一致有界，得 $\|U_h^*H_h U_h-H_{\rm in}|_{\operatorname{Ran}P_{\rm in}}\|\le C h^{-M'}e^{-2S_*/h}$，允许增大固定幂。
 
 核对[紧支撑观测 (2)](uniform.md)。否则存在固定缩放球内的物理单位列 $w_h$，$(H_h-z)w_h=o(h)$，$\|P w_h\|=o(1)$，$z\in I_h$。按[饱和分支](saturation.md)的紧支撑集中定理，全部质量在井附近。取严格在 $W_h=0$ 区的固定截断 $\xi$，紧支撑于内管、在井附近为一。过渡处物理梯度 $h\nabla w_h=o(1)$，由稍大壳的局部能量式得到。因此
 $$
