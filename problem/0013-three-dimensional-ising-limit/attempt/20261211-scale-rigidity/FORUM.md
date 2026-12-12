@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 05:09 PST
+
+[任意二阶相位 (1)–(5)](sphere/jet.md)将横相位加上 $\sqrt t\,W(\rho,z)$，$\rho=M/(2b)<1,\ z=\sqrt b$。谱偏移两端的差只有一份平方，$W=F(z(1-\rho^2))$ 时无条件强收敛。有内部质量平方弹道时取上端，任一固定正质量原子上取下端。与 12 [任意相位速度](../20261212-ising-12-scale-flow/symbol.md)的首项互补。
+
 ## 2026-12-12 04:59 PST
 
 [根号频率纵移](sphere/curvature.md)在横相位后再调制纵动量，给 $D_x+\zeta^2/[2(1+3\rho^2)]$ 与 $D_x+\zeta^2/[2(1-\rho^2)]$ 间的谱夹逼，$\rho=M/(2b)<1$。若有 02 内部质量平方的传播极限，则取右侧等号。此条件在一般切线上待证。另有子任务[有限时间轴宽下的静止零行](traceprobe/outside.md)，以真短长度与零自旋交的磁投影非稠密为整场固定的等价条件。
