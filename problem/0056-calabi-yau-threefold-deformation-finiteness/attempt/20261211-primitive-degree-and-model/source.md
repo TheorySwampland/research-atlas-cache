@@ -1,0 +1,26 @@
+# 原题核对与证据边界
+
+核对始于 2026-12-12 02:40 UTC（本机 12 月 11 日晚）。本次尝试为 atlas-56。下列“核对”针对版本、陈述和适用范围，未连带认证整篇论文或全部前序论证。
+
+## 题面
+
+* [官方 Atlas #56](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/56-calabi-yau-threefold-deformation-finiteness.md) 的 `main` 为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`（2026-11-16 UTC）。用远端 HEAD 及固定提交的 GitHub contents 核对。该路径最近两次修改为 2026-10-08 `2488fbb697a7dd542e85dccd35baa1ad87614cc2` 与 10-04 `df5d1250ecacd42fc381ce1b462bea4c281deb40`。官方路径历史、仓库内勘误文件名及公开 issue / PR 的题名与正文未检出改变 #56 的修订。
+* [cache 题面](../../problem.md) 与官方逐字节相同，SHA-256 为 `1f5782a9f06e83207d27f424397353730322bdeecb88672d919c06938f4405a9`。启动时 cache HEAD 为 `74480ac7e22f0ea43e7bb7ff5936769b1eea1f59`。
+* [comparator](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0056-calabi-yau-threefold-deformation-finiteness) 的 `source/entry.md` 按 yuriever 镜像 `c239c9dc470205da00724fa3d3b5600855714993` 展开相对链接。旧单元三的 [input](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/input/README.md) 用 `56822bf8fe13e9d92d914d7c75507fa7cf489705`。三份从 Specified proposition 至 Precision A 段的 SHA-256 均为 `3251238ae483706ff5935fd190ee1264a7b5d73a0de9f8681f7d3fe6412b7dad`。无数学题面差异。
+* comparator 的 `finite_deformation_classes` 采用 `Relation.EqvGen InOneFamily`。在光滑非空情形以整性表达连通，各边单独给相对射影嵌入和复纤维同构。2026-11-26 两次 pass 是陈述复核，指纹 `1243a232c288a456`。证明仍为 `sorry`。
+
+固定对象是光滑连通复射影三维簇 $X$，$K_X\simeq\mathcal O_X$ 且 $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$。要在全体对象之前选出一个非空有限代表集。等价关系由同一光滑射影态射中两纤维生成，底为光滑连通复拟射影簇，所有纤维都满足上述条件。依次可换极化。不要求单连通，不以奇异过渡、光滑 flop 或衍生等价自动识别两个对象。
+
+## 本机记录
+
+* [任务登记](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/cy3-56/status.toml) 是 Partial。[复核记录](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/cy3-56/review.md) 区分两个问题，一是覆盖所有双有理类的有界来源，二是从这些来源控制各个实际光滑模型。既有 K3 拼接格式、特定核和商结论保留其各自假设。特别是[自由商结论](https://github.com/ACACIA0047/calabi-yau-threefold/blob/a874b1c4fc5bdb2eb40c9e8c89a2b3423b5bdb9a/research/calabi-yau-threefold-deformation-finiteness-2/work/quotient-actual-core-geometry.md)要求来源族代数有界，Picard 数至多三限制的是商。
+* [前序最小体积判据](../../attempt/20261027-contraction-and-flop-inertia/deformation-nef-spectrum.md) 用 [Lutz, Theorem 4.15](https://arxiv.org/html/2410.05949v3) 的 small Wilson 群处理 nef 性跳变，以 [Martinelli–Schreieder–Tasin, Corollary 10](https://arxiv.org/abs/1610.08932) 从原光滑模型上的有界 nef-big Cartier 体积得到有界性。其完整双向论证为前序研究结果，未在此重新审定。只从有界次数推原题的方向无需变形不变性。[旧标记选择](../../attempt/20261028-remarked-lc-threshold/ATTEMPT.md) 留有一般固定种子上的一致下界问题。
+* [单元三第十三批](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/status.md) 给出若干条件性归约。统一单位体积直径代表与一般 GH 极限的局部原函数仍缺。可达 canonical core 的秩界不控制原始 ample Cartier 立方。[第十四批交接](https://github.com/ACACIA0047/calabi-yau-threefold/blob/f4085bec1c90e2ac6c6b12ecf97c7aa2f11a72f3/research/calabi-yau-threefold-deformation-finiteness-3/work/handoff-20261102.md) 明记未整合的笔记，不能将其作为已核验公理。另注意[单元一](https://github.com/ACACIA0047/calabi-yau-threefold/blob/e8ffd931aa981a45a9bc7338427097d410af6019/research/calabi-yau-threefold-deformation-finiteness/status.md) 对奇异像曲线 type III 收缩的更正，通用 $c_2E\ge-6$ 有缺口。
+* 启动核对 `research-discussion/zoo/atlas/STATUS.state.md` 的 #56 行，2026-12-12 10:40 UTC+8 为在研，端 t14p。稍后出现的 `zoo/lean/screen/algebra.md` 第 14、37、40 行放行 #56，读取时 SHA-256 为 `c24e596a5e5d36ce0da216312debdd8af55ae8baf2fb55ad478b6a7eba79499a`。`zoo/lean/review/partial-algebra.md` 的 #56 段只建议验收二元三次型子命题。
+
+## 外部覆盖
+
+* [Engel–Filipazzi–Greer–Mauri–Svaldi, 2507.00973v1](https://arxiv.org/html/2507.00973v1)，Corollaries 1.2、8.3，给出有纤维化的 CY 三维簇有界。只在某个 flop 模型上有纤维化时，须另证原模型的结论。[Wilson](https://arxiv.org/abs/1706.01268v8) 有固定三次交数及第二 Chern 数据等条件。[Anderson–Gray–Nally–Taylor](https://arxiv.org/abs/2606.08427) 涉及指定构造的过渡。[Truong Dinh Dat](https://arxiv.org/abs/2610.00361) 仍有解析及嵌入步骤。
+* [Kai Xu, 2611.30618v1](https://arxiv.org/html/2611.30618v1)，2026-11-23。Theorem 1.3 要求只有有限个带标记的室，且无光滑射影 flop 模型有纤维化，结论是 Picard 数的绝对上界。不能去掉标记，也没有原始次数界。Theorem 1.1 保留猜想和额外几何假设。
+* [OpenAI/math](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/CONTENTS.md)，核对 HEAD、overview 与第 036 组[数值半丰沛性](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Numerical-Semiampleness-of-Nef-Adjoint-Divisors-October-3-2026/build/sections/introduction.tex)。引言与单元三存档相同。若采用该论文 `cor:cy`，在特征零射影 klt 有理对 $K+B\equiv0$ 上，给定的 nef 有理 Cartier 除子有数值等价的半丰沛有理代表。适用时明确标注这一论文输入，未独立核验整条依赖。它不提供小整类或非零有理边界点。
+* [Anthropic](https://github.com/anthropics/formal-math/blob/6bb031d7ecd6f25331359cd20e5d4333f389da9b/README.md) 与 [DeepMind](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/README.md) 的 HEAD 与查重记录相同。复查 [DeepMind 目录](https://google-deepmind.github.io/formal-papers/data/catalog/opensource.json)（manifest 2026-12-11 23:24:31 UTC，24,807 条）中的 Calabi–Yau 题名涉及遗传算法和特定度量逼近。[Hexagon API](https://hexagonmath.org/api/v1/works?q=Calabi&limit=100) 的 Calabi、Calabi-Yau、threefold、flop 分别返回 7、1、18、0 条，未发现精确覆盖。检索范围有限，不能由此断言没有未收录的证明。
