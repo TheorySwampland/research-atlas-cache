@@ -3,7 +3,7 @@
 * **目标**　[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方最近邻单位耦合、精确临界、零场无限体积自由态。全正格距下得到非零弱极限及全部混合矩，任意确定正单位下的非零弱切线只差正常数。
 * **路线**　主攻硬钉的磁响应、原格膨胀和尺度流的单向比较。另用 t13s [单面重建](../20261211-tangent-uniqueness/fk/single.md)和本端[薄盒插入](single.md)将整场比较压到一张平面的全部磁迹联合律。
 * **状态**　2026-12-11 16:12 PST 起独立 Kac 支线暂停，本文以下保留已完成的探索。最近邻 C 仍开放。
-* **一句话结论**　两片联合投影在虚度比小于一时已有[截断、换腿和截尾](mirror/INDEX.md#正切口的外部投影)的候选证明。各端在接合一般比率的强紧性，尚未确定低质量磁系数或完整 C。
+* **一句话结论**　[小虚度的两片外实性](mirror/tail.md)和[从混合磁词到真菱形](mirror/homotopy.md)已有候选接合。尚缺由低质量系数或[角向严格隙](path/gap.md)排除内段缺陷，完整 C 待证。
 
 ## 最近邻全律比较
 
@@ -46,6 +46,8 @@
 **续接于 2026-12-12 02:23 PST。** 中间宽度采用 11 的[接合](../20261212-ising-11-scale-rigidity/glue.md)、07 的[固定带极限](../20261211-ising-c4-07-radial-comparison/pole/slit.md)和 t16w 的[外部实性](../20261211-conformal-locality/light/exterior.md)。只需实性，毋须插一个内侧因子。06 [强紧 (1)–(6)](../20261211-c4-06-exterior-response/jet/compact.md)用[固定角紧性](modular/fan.md)和[带平方和](path/packing.md)排走质量。接下来使用[复参数估计 (1)–(3)](generator/lens.md)攻击所有磁系数均为一的情形，另考察相异标记的近碰。
 
 **续接于 2026-12-12 02:46 PST。** 等虚度以上采用 07 [实比率 (1)](../20261211-ising-c4-07-radial-comparison/pole/ratio.md)。等虚度以下，正切口的有侧磁场会越过原零面，不能把剖面荷共轭后的楔当成还留法向余量。[两片导数](mirror/column.md)、[正图](mirror/bank.md)、[截尾](mirror/tail.md)及 07 [菱形](../20261211-ising-c4-07-radial-comparison/pole/diamond.md)合用给出两片的实部比较。尚需合并 08 [单楔交换](../20261211-ising-c4-08-even-spectrum/screen/cross.md)的磨光和长带、扇形的其余环节。另见[严格角判据](path/return.md)与[正频率严格隙](path/gap.md)。
+
+**12 日 03:01 PST。** [两条缝同伦 (1)–(4)](mirror/homotopy.md)取得 07 [剖面 (2)](../20261211-ising-c4-07-radial-comparison/pole/profile.md)所需的局域结论。假定 07 的比率估计完整延至所有正紧段，[质心窗 (1)–(9)](generator/central.md)是全一系数的必要条件。若从[平均距离 (1)](path/distance.md)获得所需的高质量带上盖，可直接走 t16w 的整场选择。
 
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
