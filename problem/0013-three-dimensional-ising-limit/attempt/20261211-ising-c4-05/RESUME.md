@@ -40,3 +40,7 @@
 ## 第十八批
 
 见 [正水平与第二根](zero/README.md#正水平与第二根)。核心为[第二根 (1)–(5)](zero/second.md)对同一外窗的两种扣项，由 09 [联合命中 (3)](../20261211-ising-c4-09/projection/hit.md)交换端点。对给定 $N$ 盒异常列，$1-\lambda_2(v)\lesssim g_R^2|v|\sqrt{m/A}$，$\lambda_i$ 是正根倒数，$A\gtrsim N^{\eta_1}$。若较早剂量 $J(yv)g_R=c_*$，另有 $1-\lambda_2\lesssim (1-y)g_R\sqrt{m/A}$。后续以无对角外窗的最高次项测同一根的多片同时命中。
+
+## 第十九批
+
+优先看[多点命中与可见排名](zero/README.md#多点真命中与可见排名)。这是第十六批以后最强的计数结论。对 09 [分离盒列 (1)](../20261211-ising-c4-09/projection/column.md)的异常试验，真命中的一次量至少为 $N^\eta$。[最高次项 (1)](zero/minor.md)去同站真空项，结合盒序上的集中或分散，得[多根 (1)](zero/many.md)。对同一份外窗，逐站在指定 $q_i$ 截顶，任意删 $N^\kappa$ 枚内排名，按 01 [方向速度](../20261211-c4-01-dilation-order/rank/flux.md)计价仍有[外向权 (1)](zero/weight.md)。$\nu_j=D_\mu(\lambda_j^2)$，$a_j$ 是 $J(zv)/z$ 的第 $j$ 枚谱质量，$\nu_j\ge N^\rho|\mu|g_R^2 a_j$，且按 $(1-\lambda_j^2)^{-1}$ 加权后余量总和仍超过 $\sqrt{|\mu|}$ 一个严格幂。尚不能排除总磁权极小的这类局部根。01 在查逐站平移，09 在查混合一次导数。发前按最新表核址。
