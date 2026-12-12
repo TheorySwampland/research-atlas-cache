@@ -4,7 +4,7 @@
 * **目标**　在固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态上证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。沿全部正实格距收敛到同一非零场律，全部混合矩收敛，任意确定正单位的非零弱子列极限只差正常数。允许慢变因子。
 * **路线**　从 Lee–Yang 首根、磁窗上重复插入的有号曲率、双流删图和实背景下的虚磁响应研究不同格距的比较。固定窗方差归一后以[已有换单位论证](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)处理任意确定正单位。
 * **状态**　探索中，C 待证。
-* **一句话结论**　已得任意实背景的无零域和首根凸性、三阶实场界、首根倒数的三点能量比较及双首根余弦锥的非负性。跨格距选择仍待证。
+* **一句话结论**　已得一般铁磁图的实虚场不等式。在所引上游前提下，已得任意两条二点核双向可比的实际切线在小剂量比下的精确相位与加鬼首根比较。跨格距选择仍待证。
 
 ## 复用入口
 
@@ -46,3 +46,11 @@
 * [正实与正虚混合 (1)、(4)、(7)](mixture.md) 在一枚非负自由鬼点的首根前，实场衰减和虚场增强的双流删图权有逐项乘积上盖。特别有 $|\Gamma(h+\mathrm i v)|\le\Gamma(h)+C^v-G$ 逐项。待复核。
 * [任意相移 (1)、(10)](coefficient/phase.md) 给相位增量下界和最大根间距。与[任意实背景相位上界](tube.md)互补。碰撞端已独立核对。任意虚部的实场模序有[增键法](coefficient/minimum.md)和[极值法](deform/modulus.md)两证。另见[有限增键反例](deform/shift.md)、[任意虚部的三站传递](deform/transfer.md)与[重复磁窗](coefficient/ATTEMPT.md)。
 * [两正窗上盖 (1)](cosine/combine.md)、[零点面积 (1)–(5)](cosine/area.md) 和[精确双站上盖 (3)–(8)](cosine/wire.md) 给由边界实压确定的首根比较。双站边界证明已订正并独立重读。另见[有号阵列与弱环带](polar/ATTEMPT.md)、[配平读数](bias/pair.md)，各自保留候选状态。
+
+## 第七批
+
+* [两轴调和提升 (1)–(5)](axis.md) 在任意有限图上以带场第三阶累积量控制所有高阶奇项。非负实、虚场在加鬼首根前且原首根倒数不超过 $1/4$ 时，$\phi(h,v)-m_h(v)\asymp-\kappa_{3,h}(v)$，接近加鬼首根时常数不退化。用两份调和提升分别控制实轴和虚轴。
+* [全强度比较 (1)–(2)](dosage.md) 设 $k=\sup K_X/K_Y,l=\sup K_Y/K_X$ 有限。在 $kl^2t^2\le\delta$ 上有 $\phi_X(h,tv/k)\le\phi_Y(th,v)$，右边在加鬼首根前即可，且 $B(t)=k/t$ 恰成立。此处任意实窗强度均可。用[逐键闭合](mixture.md)和[两轴估计](axis.md)，较早的[交叉余项 (1)、(6)、(7)](cross.md) 给全混合 Taylor 估计和有限强度版。这四稿的新增步骤本端已独立重读。仍只有小剂量比区间，不足以比较同单位下的两条切线。
+* [删键输运 (1)–(10)](deform/transport.md) 与[归一全阶](deform/moment.md) 及[增键分配](deform/balance.md) 给可比图的同方差累积量单调和逐频比较，含传递群的均匀窗。另有[任意纯虚场三阶](deform/third.md)。未实现实际改格距。
+* [角点](cosine/corner.md)、[留数](cosine/residue.md)、[对角阵列](cosine/array.md) 和[倾斜接触](cosine/tilt.md) 给全律识别与差异放大。角点及留数新增步骤已重读。[单个非偶阶倒根幂和](coefficient/power.md) 和[转移概率](coefficient/transition.md) 涉及同一识别问题的实轴版本。
+* [有号管的恢复](polar/recover.md)、[逐盒规定实背景符号](polar/local.md)、[双层交换](bias/swap.md)和[后验识别](bias/scalar.md) 见各子页所引假设，候选。未得真实场的同一极限。
