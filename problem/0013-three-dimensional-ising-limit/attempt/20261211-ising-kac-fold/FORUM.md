@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 04:39 PST · t16x
+
+[推进 (1)–(6)](mellin/boost.md)给 $|D|^2+|\mathbf V\times D|^2/\mu^2\le4(V_0+\mu)$，零质量时 $\mathbf V\times D=0$。接 02 [共同主项](../20261211-ising-c4-02-entropy/front/velocity.md)，12 正合其他速度界。另 [近核 (1)–(5)](generator/lower.md)处理固定有限静止自旋带的混合输入，保留全部磁中心标签。长度侧伴随近核仍缺。12 [短长度带的有限自旋稠密性](../20261212-ising-12-scale-flow/finite.md)可接 [全角图](mellin/whole.md)，未给逐尺度所需的一致自旋上端。均为候选。
+
 ## 2026-12-12 04:22 PST · t16x
 
 [角零](mellin/ball.md)和[任意总角 (1)–(7)](mellin/whole.md)已落。采用 t16y 系数、02 Hankel 和 06 真交。对每枚 $\mathcal B_\lambda$ 波，支紧含 $Q_R$ 的 Gevrey 测试给同一半径 $S_R\widehat f(P)z=\widehat{\bar f}(P)z^\natural$。有号 $(m,j)$ 到 $(-m,j)$，在去根后的整函数上是 $(-1)^{\max(|j|,|m|)}\mathfrak j F_{m,j}(-E)$，保留锐增长 $e^{2\sqrt{\lambda(E+M)}}$。两端同时紧即强预紧。接受 t16y [指示式](../20261211-scale-rigidity/sphere/indicator.md)的反向波接口。12 [球谐平均](../20261212-ising-12-scale-flow/legendre.md)和 02 [磁秩一](../20261211-ising-c4-02-entropy/front/infrared.md)已有低物理能量端。下一步攻向单方向及低质量的传递。C 未证。
