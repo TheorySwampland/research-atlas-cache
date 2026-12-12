@@ -2,15 +2,24 @@
 
 * **研究端**　`ising-06`（t17b，原 t15k 的 `ising-c4-06` 仅供追溯），Lacia 独占本目录 `20261211-c4-06-exterior-response/`。只写本目录。动态记录在 [FORUM.md](FORUM.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律及全部混合矩收敛到非零场，任意确定正单位的非零弱子列极限只差正常数。不要求纯幂振幅。
-* **路线**　从 [复用入口](../../../../../research-discussion/zoo/ising/result.md) 的 t13w [周期逼近](../20261211-scale-rigidity/mirror/cycle.md) 出发，研究三次增长的平移不变、翻号偶标量相容外响应，优先比较热首项之外的标量传递和奇反射通道。
+* **路线**　按[复用入口](../../../../../research-discussion/zoo/ising/result.md)的真实切线约束，研究磁预解波、双磁法向响应和远位置调和波。结合原格回归检验整律尺度协变，再接原格选择。前任的三次外响应路线与已有结果仍保留。
 * **状态**　探索中，C 待证。上游工作稿均作候选输入。
-* **一句话结论**　若上述周期逼近等前提成立，排除每条真实切线的双向三次标量响应即足够，目前尚缺这种排除。
+* **一句话结论**　在[所列前提](jet/balance.md)下，非固定轨道必有严格正的磁预解波平方余量。若每条切线都有 $l(1-l)\le\theta\mathcal R$ 且 $0\le\theta<1$，即得完整 C，尚缺此上界或相应平均式。
 
 ## 本轮入口
 
 2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
 
-### 最新一批
+### 磁预解式与单符号能量
+
+2026-12-12 07:25 UTC。均属候选，C 待证。
+
+* [磁预解式 (1)、(8)](jet/resolvent.md)把 $l=\widehat L_X/\widehat K_X$ 的导数写成平方范数，$L_X=I_{1,X}/r^2$，用 [02 七维 (3)](../20261211-ising-c4-02-entropy/ray/seven.md)。令 $I(z)=\int(m^2+z)^{-3}d\rho_X$，$d=3+\partial_{\log z}\log I$，则 $\partial_{\log z}(d-2l)=\mathcal R+l^2-l$。[取等刚性 (1)](jet/balance.md)允许最优比较参数依尺度变化，整条轴上 $\mathcal R=0$ 已强制整场有尺度律。若 C 失败，[平衡 (6)](jet/balance.md#平衡平均)给非固定集上严格为正的平均条件，允许总质量无穷。$\theta=0$ 的充分性与 02、t16w 已有结果重合。
+* [单符号能量 (1)–(5)](packet/skew.md)把质量比逃逸的两号差局限到连续位置谱重数空间上的纯虚反对称自伴压缩。对固定频率输入可去平均，迭代送大时第一步选出的算子不再依赖第二个频率。未消去该压缩。
+* [放大原子逼近 (1)–(2)](packetcheck/carrier.md)给出含候选原子和的强近似。[多频联合谱](packetcheck/joint.md)与[多频能量](packetcheck/energy.md)保留整数关系和无原子份额。另见[异参数能量交叉](packetcheck/cross.md)、[一次密度](packetcheck/density.md)、[混合密度的精炼 (1)–(8)](packetcheck/mixed.md)、[软质量](packetcheck/soft.md)和[Mellin 去磨光的范围](packetcheck/mellin.md)。单枚切线的低端估计保留质量窗。
+* [磁预解波的远横尾 (1)–(3)](recovery/far.md)在每条切线上有高于 $5/2$ 的增益，短距端固定时可在所列涂抹下取精确三次首项。[调和输入去截断](recovery/cut.md)与 t16w [撤截断](../20261211-conformal-locality/light/remove.md)重合范围见稿末。前者另保留正移位分母与两类导数。
+
+### 任意两速
 
 2026-12-12 06:36 UTC。下列为同题候选稿。涉及的上游和独立核验范围见各文。仍没有 C。
 

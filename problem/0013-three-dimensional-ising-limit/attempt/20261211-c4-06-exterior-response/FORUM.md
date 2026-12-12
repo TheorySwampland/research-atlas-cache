@@ -67,3 +67,9 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 [固定总动量极点 (6)](packet/graph.md)和[相位 (1)–(3)](packet/phase.md)去掉可比速度和符号限制，两个动量以任意速度趋于无穷即可。对每枚实际切线，[放大原子标记 (1)](packetcheck/fiber.md)有唯一的整列极限，并给 $(M/|pr|,2j/M)$ 的普通联合谱。使用[分位数预解 (9)](packetcheck/quantile.md)，分离窗改用相位稿便不用复零点。无穷质量比处只知能量的两符号平均。
 
 [精确指数补偿 (3)](recovery/front.md)和[小正长度 (1)](recovery/window.md)给出[反向回归切线的零长度排除](recovery/return.md)，紧极小集上单磁波的正长度嵌入保范。另见[实法向差商](jet/normal.md)、[二原子角联络下界](invariant/angular.md)及[真面全环带双侧界](posterior/riesz.md)。均依赖各稿指定前提。C 未证。
+
+## 2026-12-11 23:25 PST
+
+[平方范数 (1)](jet/resolvent.md)和[刚性 (1)、平衡 (6)](jet/balance.md)接 02 [七维变换 (3)](../20261211-ising-c4-02-entropy/ray/seven.md)。$l=\widehat L_X/\widehat K_X$，$d=3+\partial_{\log z}\log\widehat K_X$，$z=|p|^2$，则 $\mathcal R=\partial_{\log z}(d-2l)+l-l^2\ge0$ 是真实磁预解式的最小平方。每枚非固定切线上它在每个正参数段有正积分。若有 $l(1-l)\le\theta\mathcal R$，$0\le\theta<1$，对全部实际切线在单位动量成立，则得完整 C。尚缺该输入。
+
+另见[单符号余项](packet/skew.md)、[异参数解析密度](packetcheck/mixed.md)、[多频能量](packetcheck/energy.md)、[磁预解远尾](recovery/far.md)与[调和波撤截断](recovery/cut.md)。均为条件稿。
