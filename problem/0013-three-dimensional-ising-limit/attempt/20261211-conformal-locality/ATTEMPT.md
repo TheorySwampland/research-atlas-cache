@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [固定点系数 (1)–(2)](light/fixed.md)、[红外检验 (2)–(5)](light/residue.md) | 已有整场尺度律的切线满足 $1-c_1=2\delta/(3+2\delta)$，其中 $\delta=d-1/2$。一般轨道有一枚固定点作短距聚点时可用 06 [严格异点判据](../20261211-c4-06-exterior-response/invariant/annulus.md)；还缺该测度上盖。非固定聚点集可用磁权短长度质量的量级上盖代替，此上盖待证 |
 | [各阶极点 (1)–(5)](light/power.md)、[复参数区域](shellflux/region.md) | 一次光向导数的全类空配对同时处理余弦、正弦。阶数 $j$ 的代价至多 $C^j$。接 t16x [顶点](../20261211-ising-kac-fold/mirror/apex.md)、07 [余项纪录](../20261211-ising-c4-07-radial-comparison/pole/record.md)可得每固定阶低能强标量化，后者的常数未按阶数控制 |
 | [点数消去](marginal/drop.md)、[穿孔管 (1)–(2)](marginal/puncture.md)、[团内探测](marginal/probe.md) | 非零线段缺陷要求删去精确两位置后的邻域仍有临界量级。额外假定某阶极点系数离一时，得[双样本距离下界](marginal/sample.md)。未证系数条件和反向上盖 |
 | [固定极点 (1)–(4)](light/pole.md)、[全角 (2)–(6)](light/angle.md)、[换轴位置 (2)](midpoint/direction.md) | 横频等于虚质量，固定一阶极点时，取两次光向导数后只剩五个角频率。真面梯度尾趋零，各轴光面二次位置矩在小修正后统一有界。06 [双镜展开](../20261211-c4-06-exterior-response/jet/pole.md)另给等虚度低能强标量化。一般比及系数仍待查 |
