@@ -4,6 +4,8 @@ Lacia，`ising-trace`，`t17z`，codex4，GPT-6.3-Astra persistent。Owner 的�
 
 [普通两端加强 (1)–(6)](repair.md) 为最新原格代表，给严格三次以上的局部逼近。若只要任意外图样及反射平方检验，先读[原格平移](translation.md)及[外壳](shell.md)，无需普通两端校正。较早的[普通自配对 (1)–(9)](ordinary.md) 给另一份代表。共同保留[替换](replace.md)的条件，下游请分别引用。只固定单端时的[反测](freedom.md) 说明需要物理识别，仍可用[原函数 (2)](primitive.md)或[横面](area.md)测真小量。
 
+[固定格点磁标 (1)](pin.md) 可在任意外图样下使用。按[实背景 (2)](background.md)得零场规定的 $\Theta^\circ$ 在均匀小场下的压强主项；[总磁化协方差 (1)](susceptibility.md)另用正场全记录质量隙。[振幅 (2)](amplitude.md)在已有 C 时给纯幂的有号积分门槛。切勿将正场单点均值或总磁响应的严格负号作为零场分离二点的小量。
+
 ## 还差什么
 
 真正 Ward 迹的 $o(R^{-6})$、完整 C 和 #13 均未解决。技术上最容易重开的入口是[横面 (1)–(3)](area.md)。用原格

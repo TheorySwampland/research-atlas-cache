@@ -127,3 +127,5 @@
 [局部实源 (1)–(4)](source.md) 和[均匀场 (1)–(7)](equation.md) 用零场固定的迹读数检验真实均匀小磁场。对直接进入指数的 $h$，$m(h)$ 为磁化，$p(h)=\int_0^h m$，有 $E_h\Theta^\circ=3(p(h)-h m(h))+o(hm(h))$，主项严格负且与 $hm(h)$ 同阶。由完整 C 可进一步得到 $-E_h\Theta^\circ/(h m(h))\to\Delta_\sigma$。未据此声称零场分离迹二点有小量。
 
 [格点磁标 (1)–(7)](pin.md) 在同一截断上给出任意外记录下的一枚定点磁标 Ward，含相应磁单位的严格幂余量。[实背景 (1)–(7)](background.md) 进而给出分离多点版本，以及整个缓变实场的一致幂余量。均匀弱场压强公式中的余项可改为 $O((h m(h))^{1+\epsilon'})$，某个 $\epsilon'>0$。两种极限次序分别见正文。
+
+[总磁化协方差 (1)–(2)](susceptibility.md) 再用 `t16v` 正场质量隙，得到 $\sum_x\operatorname{Cov}_h(\Theta^\circ,\sigma_x)=-3h\chi(h)+O(m(h)(hm(h))^\epsilon)$。负号在小正场下严格。[振幅 (1)–(3)](amplitude.md) 用带固定接触的迹在均匀源上的期望，给出等价于纯幂振幅的一条有号反常积分，等价时保留完整 C 的前提。
