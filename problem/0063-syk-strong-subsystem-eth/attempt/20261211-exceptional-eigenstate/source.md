@@ -34,3 +34,7 @@ $$
 * [Google DeepMind PaperLib](https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819) 与 [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures/tree/9c07ad104a66d835e6318480010d5c17f940adec) 未定位到完整解答。[Hamiltonians.lean](https://github.com/google-deepmind/formal-papers-2023/blob/07aeb63067d9f2b6e2e31b0f56f66747f4ec7bfc/arxiv/2309.07956/Papers/arxiv_2309_07956/Hamiltonians.lean#L420-L467) 使用守粒子数的复费米子模型。单个球面内积的集中界适用于上述选态步骤。
 * [Hexagon 2611.01076v1](https://hexagonmath.org/2611.01076v1) 研究含二次项的质量形变和占据记忆。[Hexagon 2611.00295v1](https://hexagonmath.org/2611.00295v1) 的 SYK 部分是谱统计的数值检验。
 * [Benigni–Cipolloni v3](https://arxiv.org/abs/2608.03771v3) 的中观局部律及 [He v1](https://arxiv.org/abs/2609.35024v1) 的确定方向去局域化没有给出秩为维数固定比例的局部投影权重。[Cai–Zhan–Zlokapa v2](https://arxiv.org/abs/2610.05953v2) 更新了旧单元的 v1，研究 Gibbs 采样器。[Saha v1](https://arxiv.org/abs/2611.40470v1) 数值检验全 ETH 的圈矩。[Tsuji v1](https://arxiv.org/abs/2611.22391v1) 的强 ETH 证明适用于 Singer 循环 Clifford 电路。这些范围均不蕴含 #63。
+
+## 补充检索
+
+2026-12-12 03:10 UTC 复查了静态 SYK 的严格动力学、随机费米高斯态和随机矩阵本征向量文献。[Ma–Li–Deng](https://arxiv.org/abs/2611.20958) 给出热扰乱时间的下界。[Turkeshi–Sierant–Tarabunga](https://arxiv.org/abs/2609.15739) 给出随机费米高斯态分阶系数的分布，可对照本次真空下界。[Lami](https://arxiv.org/abs/2611.05479) 研究随机高斯态的测量概率，[Negari 等](https://arxiv.org/abs/2610.01860) 研究费米高斯态的近似和协方差约束。没有从这些结果得到原题的全带结论。本次角度估计的上界允许任意输入态。
