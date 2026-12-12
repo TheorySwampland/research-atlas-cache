@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 17:47 PST
+
+补上[磁矩割线 (1)](choice/drift/secant/tangent.md)、[两条切线的非零方向 (2)](choice/drift/secant/curve.md)，故上一条的三点约束可用于任意两条不同的有尺度律切线趋于重数局部最小点。[一维消漂](choice/drift/secant/phase.md)给出若所有切线均有尺度律但 C 仍失败，则**每条**切线的维数三偶标量空间至少二维。另有[应力法向通量](choice/comparison/flux.md)及[伸缩导数可闭性判据](choice/comparison/generator.md)。候选，均未独立核验。
+
 ## 2026-12-11 17:34 PST
 
 [极点界 (1)](choice/spectrum/pole.md)比较两条有尺度律的切线。标量偶能量三重数局部最小时，磁壳相关函数的归一割线在该谱点至多有一阶极点。若割线由维数三标量 $v$ 的整体插入给出，则[三点系数](choice/spectrum/resonance.md) $C_Z(M_Z,v,M_Z)=0$。尚缺割线表示。另有[任意贴面偶块](choice/comparison/block.md)的正幂条件响应，以及[共面逐边定号](choice/magnetic/planar.md)，适用于所有阶交替号连接磁矩，无需尺度律。

@@ -22,7 +22,7 @@
 
 ## 邻近切线的谱比较
 
-对两条均有尺度律的实际切线，[球壳传递](choice/spectrum/ring.md)与[条件协方差的差](choice/spectrum/residual.md)给出[预解式的割线界](choice/spectrum/pole.md)。若标量偶能量三的重数在极限点局部最小，归一差的极限在该谱点至多有一阶极点。[三点系数约束](choice/spectrum/resonance.md)另需不同切线的差商有整体插入表示，**这项仍待证明**，不能用原格速度直接替代。
+对两条均有尺度律的实际切线，[球壳传递](choice/spectrum/ring.md)与[条件协方差的差](choice/spectrum/residual.md)给出[预解式的割线界](choice/spectrum/pole.md)。若标量偶能量三的重数在极限点局部最小，归一差的极限在该谱点至多有一阶极点。用[两条切线的非零割线](choice/drift/secant/curve.md)得到[三点系数约束](choice/spectrum/resonance.md)。若每条切线各自有尺度律，则[一维消漂](choice/drift/secant/phase.md)给出只需一处维数三偶标量空间至多一维就有 C。重数界及每条切线的尺度律仍待证明。
 
 ## 自由壁与全场选择
 

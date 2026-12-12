@@ -28,7 +28,7 @@
 
 ## 两条有尺度律的切线
 
-用[两律局部范数](choice/drift/secant/norm.md)或[加强版](choice/drift/secant/extension.md)的 $d_i$。[观测精度 (1)、(4)](choice/drift/secant/observe.md)给固定盒报告的一阶比较，[紧性](choice/drift/secant/compact.md)处理有限域归一密度差。[极点界 (1)](choice/spectrum/pole.md)使用前者及[三壳残差 (2)](choice/spectrum/residual.md)。设 $X_i,Y_i\to Z$ 均有尺度律，球壳按各自维数伸缩，径向步长 $L=4$，记 $G_X(z)=\sum_{n\ge1}z^{n-1}E_X[A_0 B_n]$，$A,B$ 为两枚壳内的分离磁窗乘积，分别取翻号偶、正交群平均。则 $(G_{X_i}-G_{Y_i})/d_i$ 在去掉 $Z$ 的径向谱所给的极点后局部一致有界。若 $\dim M_Z$ 局部最小，子列极限在 $e^{3L}$ 至多有一阶极点。**附加条件**若两律间分离磁矩差商由同一 $v\in M_Z$ 的[有限部分](choice/spectrum/resonance.md)给出，则 $C_Z(w,v,w')=0$ 对所有 $w,w'\in M_Z$ 成立。割线的非零插入表示及三点系数映射的单射性均待证。
+用[两律局部范数](choice/drift/secant/norm.md)或[加强版](choice/drift/secant/extension.md)的 $d_i$。[观测精度 (1)、(4)](choice/drift/secant/observe.md)给固定盒报告的一阶比较，[紧性](choice/drift/secant/compact.md)处理有限域归一密度差。[极点界 (1)](choice/spectrum/pole.md)使用前者及[三壳残差 (2)](choice/spectrum/residual.md)。设 $X_i,Y_i\to Z$ 均有尺度律，球壳按各自维数伸缩，径向步长 $L=4$，记 $G_X(z)=\sum_{n\ge1}z^{n-1}E_X[A_0 B_n]$，$A,B$ 为两枚壳内的分离磁窗乘积，分别取翻号偶、正交群平均。则 $(G_{X_i}-G_{Y_i})/d_i$ 在去掉 $Z$ 的径向谱所给的极点后局部一致有界。若 $\dim M_Z$ 局部最小，子列极限在 $e^{3L}$ 至多有一阶极点。按[两条切线非零割线 (1)–(2)](choice/drift/secant/curve.md)取窗口。两律不同，沿子列分离磁矩差商由同一 $0\ne v\in M_Z$ 的[有限部分](choice/spectrum/resonance.md)给出，故 $C_Z(w,v,w')=0$ 对所有 $w,w'\in M_Z$ 成立。此处尚未排除非零核。若每条切线有尺度律且 C 失败，则[一维消漂](choice/drift/secant/phase.md)还给每条 $\dim M_Z\ge2$。用的是不同切线的割线和原格对切线的割线两种比较。
 
 ## 自由面与改键
 
@@ -54,4 +54,4 @@
 * [原格平移的低模态证明](choice/drift/power.md)给配对意义的正幂速度。[早期证明](choice/drift/finite.md)保留为输入，原来的对数精度不能直接用在正幂截断参数下。不能把配对估计称为整个未积分分数的幂小量。
 * [共形提升](ward/sum.md)使用一条有尺度律的切线。其后构造的[一般应力](stress/local.md)允许不具尺度律的切线。两者的假设不能对换。
 * [表面一次界](../20261211-tangent-uniqueness/harnack/surface.md)仍是严格幂证明的前置输入。自由半空间的臂界、真实平面下的折叠界和给定任意记录的上界须按各自量词使用。
-* [本机旧尝试](stress/history.md)只作路线索引。进行中的割线重建先分清[变精度的局部公式](choice/drift/secant/transfer.md)和[固定整盒的报告比较](choice/drift/secant/observe.md)。两律的整体插入表示、曲率消去等，尚未写出闭合命题前不列为可调用输入。
+* [本机旧尝试](stress/history.md)只作路线索引。进行中的割线重建先分清[变精度的局部公式](choice/drift/secant/transfer.md)和[固定整盒的报告比较](choice/drift/secant/observe.md)。两律的整体插入表示现用[磁矩割线 (1)](choice/drift/secant/tangent.md)。[应力法向通量 (1)](choice/comparison/flux.md)给已减去条件均值的边界极限，[伸缩导数](choice/comparison/generator.md)将一条切线的尺度律等价成其在指定预测域上的可闭性，尚未证明该性质。
