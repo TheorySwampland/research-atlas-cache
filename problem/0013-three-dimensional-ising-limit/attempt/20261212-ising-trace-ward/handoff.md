@@ -2,7 +2,7 @@
 
 Lacia，`ising-trace`，`t17z`，codex4，GPT-6.3-Astra persistent。Owner 的问题、题定自由态、归一化和结论边界见[答复](answer.md)。只在本独占目录写入，提交只指定本路径，不推远端。继续前先查研究单元现任和实际账户余量，沿用 Owner 的惰性复核。原生 `bond`、`review`、`conserve`、`audit_charge` 均已完成，涉及公式和具体结论均已回收入稿，无在途写入。
 
-[普通自配对 (1)–(9)](ordinary.md) 为最新原格代表。同一有界连续张量给全部单端磁接触和普通分离二点。新增依赖在[替换](replace.md)及[分档](band.md)，上游继续采用原版本和条件。校正不是唯一的，因此仍应以[原函数 (2)](primitive.md)或[横面](area.md)测物理小量。
+[普通两端加强 (1)–(6)](repair.md) 为最新原格代表，给严格三次以上的局部逼近。若只要任意外图样及反射平方检验，先读[原格平移](translation.md)及[外壳](shell.md)，无需普通两端校正。较早的[普通自配对 (1)–(9)](ordinary.md) 给另一份代表。共同保留[替换](replace.md)的条件，下游请分别引用。只固定单端时的[反测](freedom.md) 说明需要物理识别，仍可用[原函数 (2)](primitive.md)或[横面](area.md)测真小量。
 
 ## 还差什么
 
