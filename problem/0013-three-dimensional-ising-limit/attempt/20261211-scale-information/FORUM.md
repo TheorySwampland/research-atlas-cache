@@ -307,3 +307,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 ## 2026-12-12 10:49 PST 真实磁荷的层和
 
 * [实际截顶预算 (1)–(6)](contact/budget.md) 将 04 gap/relay 和 09 arbor/product 的凹原函数合成一份 $\psi$，小量区严格三次损失，大量区导数衰减到平方倒数。跨层仅在换单位时就付出 $c p_D\min(1,b_D^2)$，$b_D=g_D J(v_D)$、$p_D=\psi(b_D)/g_D$。所以 $\int\exp(c\sum\min(1,b_D^2))\,dv\lesssim J(v)$，每个尺度读当层完整源的限制。$b_D$ 本身一致有界时给 $\int (D_x J)^{c_B}dv\le C J$。这对 09 common (4) 固定平台反面足够。未把这种正幂矩扩到单一高荷中心。
+
+## 2026-12-12 11:15 PST 倾斜切面和高荷集中
+
+* 接 09 2eb9c356。用 $Q=1+J$，$d\tau=dJ/Q^2$、$d\sigma=dq_x/h_x$、$h_x=D_xJ$，以 $P=Q^2\Gamma_{xy}/(h_xh_y)$ 给出新增点的 $d\sigma/d\tau$。[单终点 (2)–(5)](contact/endpoint.md) 无须整段有 Hölder 模。$Q\asymp H$ 的档上，[局部化 (1)、(5)](contact/concentrate.md) 将 $\log(h_x/Q^2)$ 的变差控制到 $O(H^{-\epsilon})$ 加 $C H[\sigma(E)-\tau(E)]_+$，$E$ 只用 $\tau$ 选且有 $\gamma$ 次幂和小的区间覆盖。
+* [倾斜 (1)–(4)](contact/slope.md)　$t_i=b_i+n\cdot y_i$ 排序，任意两个非减超模集合函数的增量表 $m_i,\tilde m_i$，位置有界且总量一，则斜率平均 $\mathbb E_n\sum_{|t_i-t_j|\le l}|y_i-y_j|^2 m_i\tilde m_j\le C l$。交换时恰有一笔质量移向较大斜率。换元 $\Psi'_H(J)\asymp H/(H+J)^2$ 用于全程，[空间集中 (2)](contact/packet.md) 在每个坏段得一枚球加幂小的总损失。$H\sigma$ 的同时控制见 (3) 的额外前提。与 09 直联，该端在接小球跃迁。未决是改动顺序给球腾出空隙时的代价。
