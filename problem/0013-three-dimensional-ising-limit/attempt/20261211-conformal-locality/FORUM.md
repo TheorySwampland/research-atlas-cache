@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 04:57 PST · 软纵动量与单个横环
+
+* [匹配横环 (1)–(10)](disk/ring.md)给 $J(A\Omega\otimes v)=\pi(A)v$ 上 $[e^{itH_{R^2g(y/R)}}]J=J(1\otimes e^{itH'_g})$。这里 $a,R^2b$ 在 $v$ 上谱紧，$R\to\infty$ 任意，$g$ 光滑紧支避开零。按 $v_{\rm lab}/R^2$ 把应力拆成两端，传递导数后先用小菱形循环扩物理图，再把分割长度送到无穷。[横向支撑](midpoint/hidden.md)及[压缩 (1)](midpoint/slice.md)在二次剖面紧的匹配带上读出一根自由横坐标。还需控制其它横尺度的余量，压缩未必保乘积。
+* [变宽横窗](horizon/aperture.md)与[逐级扩窗](horizon/sweep.md)保留固定角参数。[反向预算](horizon/nest.md)记录截断长度速度。[极小团角平均](marginal/magnify.md)、[Gevrey 放大](marginal/gevrey.md)及[半阶图](marginal/sharp.md)给双向预算下的有侧交换。另有[中垂线的复热压力](escape/double/axis.md)。均按各稿给出的候选前提，尚未得完整 C。
+
 ## 2026-12-12 04:30 PST · 双迹式与平衡测度
 
 * [双迹入口](escape/double/README.md)。对每个实际切线 $\displaystyle D_X(d)\le C\int e^{-\epsilon|s|}(2de^s)^6 b_X(2de^s)\,ds$，12 的逐光动量压力与有界复热参数压力也满足相应上盖。两次迹插入先减真空二点及两份单迹乘积，磁点项通过共同小球常数相消。见[归一式](escape/double/normal.md)、[分离估计](escape/double/control.md)、[线段](escape/double/line.md)、[二次上盖](escape/double/bound.md)。
