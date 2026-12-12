@@ -352,3 +352,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 远处整段删量的公式
 
 [仿射 (1)–(2)](projection/affine.md) 给任意远处删量的乘积式。[互逆读数 (2)](projection/resistance.md) 将孔心损失、补偿系数都改成同一场与原测度上可直接读的量。[穿源二次式 (1)–(4)](projection/carry.md) 把外点响应的二次主项推到有源各圈。下一步查在各尺度上用真实内份增量 $I$ 替换总磁荷能否使近根只付一次。
+
+## 一次穿根的方向
+
+[lever (3)](projection/lever.md) 在整体任意多近根时保留一份有量内表的统一单极点邻域，[gate (1)](projection/gate.md) 用它替代整窗排名隙。共同导数可积时，按 [range (5)](projection/range.md) 有整段正差。选段时不能只看 $B_D=N_D/J(k_D)$ 的变化倍率，它可能在很短空间距离内变动很大。使用 $X_D$ 并从其最后一次过给定值处开始能同时保留固定倍率比较和大荷时的两面估计。待查补偿量远大于 $X_D$ 时如何再选中心。
