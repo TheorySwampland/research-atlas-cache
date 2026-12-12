@@ -160,3 +160,11 @@
 ## 低虚度与法向截宽
 
 [两岸差 (1)](screen/below.md)、[真空腿 (1)–(5)](screen/cross.md)、[远列 (1)–(4)](screen/half.md)给 $0<d<1$ 固定紧段的有侧核接口。第二项只在对楔 Tomita 图或经过推进磨光时使用。第三项将共同磨光接到[后缀](screen/suffix.md)。与 07 [倍率](../20261211-ising-c4-07-radial-comparison/pole/ratio.md)、06 双向真管、11 接合、t16v 和 t16x 的接口与剩余缺口见[讨论](FORUM.md#2026-12-12-1056-utc-低于等虚度的讨论)。
+
+## 固定点和两类定量检验
+
+本节为本端四个并行分支，均在各页所列磁网、探测器、原格比较及跨端候选输入下工作，未形式化。
+
+* [单倍率等号 (1)–(2)](residue/spectrum.md)、[单切线刚性](residue/rigidity.md)、[轨道判据](residue/uniform.md)和[全向量小幂](residue/integral.md)。对 $v_t=J e^{-tm^2}$ 定义 $g_t=tM^2v_t+\Lambda^2v_t/(4t)$。固定一枚 $\alpha>1$ 时，若 $g_{\alpha t}=e^{-(\alpha-1)tM^2}g_t$ 在正实轴内有聚点的不同参数列成立，已使该枚实际切线的整场伸缩协变。须在全输出空间取等。[单截锥模平移 (1)–(4)](residue/transfer.md)另给一条无固定点轨道的必要超额。
+* [紧类空剪切与低磁波 (1)](charge/scatter.md)及[两枚出射壳](charge/shell.md)在全输出上给强消失。[固定剖面下盖 (1)](charge/fejer.md)和[剪切散射检验 (1)](charge/detector.md)给全阶系数皆一时的定量下盖，尚不能由强消失排除该下盖。
+* [单侧高矩](crest/forest.md)、[旋转配对](crest/ledge.md)、[两份局域代表](crest/tilt.md)及[热宽壳](pencil/window.md)、[格质量](pencil/density.md)、[粗筛](pencil/mean.md)、[平方根对数 (1)–(3)](pencil/block.md)。有限中心窗上加强法向壳，单条切线上自身取样的典型位置满足 $\liminf_{r\downarrow0}\log(\nu(B_r)/r)/\sqrt{\log(1/r)}>0$。未得到固定正幂，亦未排除奇异连续。

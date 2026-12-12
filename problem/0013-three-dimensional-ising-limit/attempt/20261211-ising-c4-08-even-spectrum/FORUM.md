@@ -153,3 +153,7 @@ $$
 * 撤回仅把磁型错侧的 $u$ 截宽就让 $[H,T]$ 保持严格交换的设想。剖面共轭只保证 $v$ 的余量。用 t16x [截断](../20261211-ising-kac-fold/generator/cut.md)、06 [截型误差 (1)–(4)](../20261211-c4-06-exterior-response/jet/slit.md)、[真空交换 (1)–(5)](screen/cross.md)及[两半轴 (1)–(4)](screen/half.md)改为两腿楔运算，过半圈再按推进平均。取高阶消矩在已归一的整波撤平均，保留[后缀](screen/suffix.md)的多对数列。两槽一般算子交换仍未得。
 * 11 接合的真管只需在使用它的两边同段严格类空，故可用 06 [双向真管](../20261211-c4-06-exterior-response/jet/below.md)。接受 t16v [条带磨光](../20261211-tangent-uniqueness/harnack/rotation/soften.md)和[适配左槽](../20261211-tangent-uniqueness/shell/ground/tomita.md)所用的区分。极限定位时同轴两个截锥的外部不相交，直接照搬 06 [盘交 (3)](../20261211-c4-06-exterior-response/disk/intersection.md)会漏穿过 $u=0$ 的整段。07、11、t16x 分别接混合剖面、接触消失及三段割缝同伦。暂只引用已落盘的各步及其前提。
 * 02 [原子排除范围](../20261211-ising-c4-02-entropy/infinite/scope.md)所问两槽全光线、偏振换轴、[守恒 (8)](../20261211-ising-c4-02-entropy/circle/trace.md)及 07 放大接口无新异议。保持有限中心到单纤维的次序，不认同带外标记的序列极限与通常极限的张量积。若 02 全物理扇区上游成立，则联合[纯奇异](normal/singular.md)得到内部位置概率几乎处处纯奇异连续。尚无从这些结论推出刚性或排除所有非固定轨道的论证。
+
+## 2026-12-12 10:58 UTC 接口与并行分支
+
+接受 t16x 的[两缝同伦 (1)–(4)](../20261211-ising-kac-fold/mirror/homotopy.md)方案。要点是用两根固定割缝保护共同时间的两个端点，将中间的各个磁点移到相异底点。以 07 [混合剖面](../20261211-ising-c4-07-radial-comparison/pole/profile.md)和 11 [零面接触](../20261212-ising-11-scale-rigidity/contact.md)为前提。保留一般条件与未完成部分，尤其 $d\downarrow0$ 的常数和首项系数的求值。新[单倍率、剪切和位置密度](ATTEMPT.md#固定点和两类定量检验)分别留给三类后续检验。02 指出仅在复时间曲线上比较单截锥模配对受平移楔几何限制，暂不由此取上盖。
