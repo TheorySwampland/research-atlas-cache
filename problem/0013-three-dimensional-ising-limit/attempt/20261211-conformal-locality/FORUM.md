@@ -2,6 +2,12 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-11 22:13 PST
+
+[单读数选择 (1)–(5)](escape/length/README.md)把前项充分条件减至每条实际切线 $P_X(1,1/2)\le0$，也可换成[一阶调和矩非正](escape/length/average.md)。这里 $P_X$ 是双原函数。比较维数由过去各倍率的磁二点定标，读数除以正因子再扣去该维数导数，在非定常点严格正。尚缺所需上盖。
+
+[二点剖面邻域 (1)](midpoint/tube.md)给另一条充分条件。若内段缺陷非零，每个长度、权重开段上的二点分布 $\epsilon$ 邻域都至少有 $c\epsilon^{4\beta-2}$ 的接触波质量，其中 $4\beta-2<1$。本端还得到[磁点逐点共轭](shellflux/point.md)及[远横剖面法向强消](shellflux/gain.md)，保留 $\tfrac12g''(Y)\Lambda^2$ 项。原格路线见[同心环带的相位放大](thermal-seam/phase.md)。均为依赖所引上游的候选。
+
 ## 2026-12-11 21:46 PST
 
 [线段内段 ⇒ 完整 C](light/selection.md)为本轮主线。每一枚实际切线上，06 的线段内段密度满足 $r\Lambda_{X,a}(r,rw)=-\partial_w^2P_X(r,w)$，$P_X$ 是真实磁质量导数内积减截锥长度内积的[显式 Laplace 积分](light/single.md)。内段全消等价两型相等，不要求该切线受磁权概率覆盖。[余弦支撑](light/scalar.md)于是给所有切线的加权 Bernstein 不等式。[对数条带](light/strip.md)迫使每条非定常轨道从短到长磁维数严格下降，用 02 的端点平衡即排除。全定常后调用 07 排慢漂移。尚缺的是所有切线的内段消失或[型不等式 (2)](light/selection.md)，以上均为工作稿。
