@@ -32,3 +32,9 @@
 独立的 GPT-6.3-Astra 复核分支逐式核对提交 `fdef75cd7e954a156bf0d785821b3c80db63c1e4` 的 [quintic.md](quintic.md)、[quintic.py](quintic.py)、[triple.md](triple.md)，复算九维的 27 个子式与一阶块 $(32,214)$，检查两次升维的开性、入射像、Koszul 符号以及三块的六维余核、投影和缩放。未发现错误，确认以所引第 169、215 项为输入可得 $q=5$ 时 $N=42,44,46$ 及各自下一奇维。复核者无法从未认证的公开 raw 地址取得旧证明，审阅限于新推理与所列接口。
 
 该上游仓为私有仓。Lacia 在本机 `TopicRef/syk-r-concentration` 的 `upstream` 历史直接核对了第 169 项的第 7 节、第 215 项的定理陈述与证书更正，以及两项的合并复核记录。`git -C TopicRef/syk-r-concentration show 5a646ba:research-runs/rc-universal-goal-20260929/output/RESULTS.md` 可取得两项及其依赖。未重做旧结果的核验。
+
+## 十七维输入与首次修正
+
+复核分支重算 `55170290` 的 [chain.py](chain.py) 并核对 [chain.md](chain.md) 的三次升维与开性，未见错误。该提交的 `weak.md` 漏项由 paper-39 指出，Lacia 和复核分支均确认原版的第二投影不能照原方式取极限。该版的 $48$ 证明已经撤回。
+
+对修订提交 `5849620b`，复核分支复算 [pair.py](pair.py) 的十三个 $55$ 阶子式、十三个 $78$ 至 $80$ 阶子式和中间的核维数。逐式核对 [pair.md](pair.md) 和 [weak.md](weak.md)，确认边界线的消去、整数系统的提升、两次升维和开性、修正后的缩放、旧核到余核的九项投影与系数泛函。修订版不再需要选择避开向量像的截面。未发现错误，仍以上游第 169、215 项为前提。
