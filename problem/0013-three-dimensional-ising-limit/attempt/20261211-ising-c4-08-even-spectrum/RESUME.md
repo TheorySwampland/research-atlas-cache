@@ -39,3 +39,7 @@
 ## 第三次接续
 
 先读[两锥逐积](screen/pair.md)及[本端索引](ATTEMPT.md#点源与两锥)。真实有侧波在全部尺度对锥逐积有严格距离幂，接 t16x 的预对偶秩尾。07 另在处理缝块和稀疏并集的一次换波。等虚度另有 [06 基极点](../20261211-c4-06-exterior-response/jet/pole.md)及 [07 全固定阶](../20261211-ising-c4-07-radial-comparison/pole/record.md)的直接强估计，此路线应重在非等虚度。任意固定比的有限幂逼近支撑见 06 [ray](../20261211-c4-06-exterior-response/jet/ray.md)和 [tube](../20261211-c4-06-exterior-response/jet/tube.md)。仅有相反实半线各自逼近尚不是固定菱形的实局域性。另有 [03 的二分](../20261211-ising-c4-03-even-channel/rellich.md)和[径向原函数](screen/source.md)，尚缺点源重数和指定逆一次矩。仍未完成 C。全部支线请保留所列候选前提。
+
+## 第四次接续
+
+[原轴平均 (1)–(7)](screen/average.md)消去全角梯度的循环，[双锥](screen/pair.md)中高斯符号按 11 的意见已改正。接 07 [整缝 (1)–(7)](../20261211-ising-c4-07-radial-comparison/pole/erase.md)和 t16x [有界角平均](../20261211-ising-kac-fold/modular/fan.md)。任意比仍缺整份高角尾。06 [短窗 (1)–(5)](../20261211-c4-06-exterior-response/jet/transverse.md)、[真实支撑 (1)–(9)](../20261211-c4-06-exterior-response/jetcheck/chart.md)、[双外片](../20261211-c4-06-exterior-response/jetcheck/row.md)可望在强紧性上给另一条路。仍需先核对纪录归一化下的图及终端前提，再查系数到完整 C 的刚性，勿把标量逼近当作完整 C。
