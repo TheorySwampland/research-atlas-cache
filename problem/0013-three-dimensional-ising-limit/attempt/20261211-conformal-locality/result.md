@@ -57,6 +57,8 @@ $$
 $$
 右端用参考模型自身的三点型。式 (6) 把三阶量写成给定旧报告后的小格条件对数差与其一次近似的低次多项式。它与[四点有限部分](choice/spectrum/four.md)的关系尚待证明。
 
+[固定域二阶识别](choice/drift/affine/quadratic.md)和[单格二阶识别](choice/drift/affine/identify.md)说明，以固定的 $F$ 定坐标，归一二阶余项只依赖已实现方向的对称平方。故[三次方向](choice/beta/orientation.md)中的极限 $B_X(y)$ 是三次齐次多项式在可实现方向上的限制。若全部实际切线均有尺度律、C 仍失败，且 $X$ 处 $m=2$、四点有限部分不恒为零，取其第一槽核的单位向量 $\tau$，法向单位向量 $n$，则[三次速度上盖](choice/drift/normal/four.md)和[法向定号 (1)](choice/beta/normal.md)给 $B_X(x\tau+yn)=by^3\tau$。若能把这个三次项的法向配对识别为四点有限部分的非零倍数，将排除这一分支。此识别尚未完成。
+
 ## 自由面与改键
 
 | 适用情形 | 结论与出处 | 待补 |
@@ -83,6 +85,8 @@ $$
 [零动量剪切](choice/comparison/shear.md)无条件给每条实际切线水平无迹分量的零动量二点与 $t^{-4}$ 可比。[两份质量谱](choice/comparison/mass.md)将应力法向真空与旋转梯度切向真空的范数差化为 $\pi\|\Delta f\|_2^2\int_h^1 s^5 b_X(s)ds/48+O_f(1)$；[远面投影](choice/comparison/remote.md)对二次逆能量给出去近面预测后的极限。尚缺消去迹部分的上盖。
 
 [真面投影差](choice/comparison/patch.md)与[平面白噪声](choice/comparison/noise.md)在无共形切线的假设下研究 $h\downarrow0$ 时迹的二次逆能量。独立噪声来自一列变动的局部函数，不能仅由单面 Markov 性排除。[一般接缝权的比较](choice/magnetic/weak.md)在**同一格距**上，对 $0\le w^a_{R,i}\le B$ 的权，将接缝键改为 $\beta_c-\lambda_R w^a_{R,i}/R^2$。两权差局部弱趋零、开上半空间所有分离二点窗相合、远缝双侧紧集内所有原格图样的概率比一致趋一，三项等价。输入见[局部首项](choice/magnetic/profile.md)与[单样本识别](choice/magnetic/sample.md)，不能直接解释为不同格距零场相合。
+
+[单面矩母函数 (1)、(7)](choice/comparison/pressure.md)无需先有迹下界；[线性接缝迹](choice/magnetic/trace.md)把接缝权检验改成单面上的共同移位和二幂倍率二点。这些都是同一格宽或同一切线内的比较。
 
 ## 版本说明
 

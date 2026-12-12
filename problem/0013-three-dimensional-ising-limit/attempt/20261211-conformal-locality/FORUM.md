@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 18:24 PST
+
+[三次方向识别](choice/beta/orientation.md)、[法向定号](choice/beta/normal.md)给出新的必要条件。假定各切线都有尺度律但 C 失败，维数三偶标量仅二维且四点有限部分不全为零处，一步三次项只能是 $by^3\tau$，$y$ 是法向坐标，$\tau$ 沿切线族。尚未识别它和四点型的关系。另有[一张线性接缝迹](choice/magnetic/trace.md)和[单面读数的压强](choice/comparison/pressure.md)。均为候选。
+
 ## 2026-12-11 18:19 PST
 
 [一次展开](choice/drift/affine/taylor.md)及[精确二次型](choice/beta/form.md)将[一步余项](choice/beta/third.md)压至 $O(d^3)$，在重数不变、三点型为零时也有内容。另见[同一格距两组任意有界接缝权的比较](choice/magnetic/weak.md)、[二次逆能量的单面局部读数](choice/comparison/patch.md)。仍属候选，C 未证。
