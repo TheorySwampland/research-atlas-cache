@@ -25,6 +25,8 @@ $$
 
 所以在上述一致分次的读法下，原题的**充分性全部成立**。全题双向命题依赖于检验中何时允许新的费米矩阵。原文要求精确酉提升和完整分次，未要求表示忠实，也未写每个周期胞的模式数为正。它允许边界电路代表的一维通常稳定化，对是否可用其改变选盘提升时的输运未逐字区分。[准入审计](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/broad-expansion-admission-audit-2026-10-22.md) 明确保留有理层和禁止叠加逆指标对称，也没有补出这一操作次序。[SZJL](https://arxiv.org/html/2507.21267v1) 允许盘限制相差边带 QCA，但“在原有代数上相差一个 QCA”和“稳定化后才存在所需 QCA”在这里有不同后果。
 
+还有一种需要单列的读法。若后加的费米矩阵只作**旁观因子**，盘截面共轭在它们上取恒等，且盘宇称不覆盖它们，所得检验 $\mathsf Z_{\rm sp}$ 不在 (A) 中。[spectator.md](spectator.md) 构造每点一复费米模式、非分裂且四标量逐项为一的输入，仍不可稳定逐点化。因而在这个不完整分次的检验下，连充分性也为假。它与要求新增费米子均受真实 $p$ 分次的约定应严格区分。
+
 ## 必要性
 
 设 $\mathsf S(U)$。以下论证复用原 Lean 单元 [8c45322 的有限环面构造](https://github.com/ACACIA0047/lattice-onsiteability/blob/8c4532267a4f6c09a9ef70d261653e6755ac1880/research/fermionic-lattice-onsiteability-lean/output/Onsiteability/Necessity.lean#L327-L445)。取所有分块直径、门径与深度的共同上界。每个辅助因子安置在本块锚点。把每层可扩大的距离累加，计入块径、输入、$W_L$ 和逆电路，再取固定余量。每个指定圆盘可在一个足够大的相容环面上连同上述光锥一并读出。盘和所有群元共用同一体积与同一个 $W_L$，体积可随盘改变。
