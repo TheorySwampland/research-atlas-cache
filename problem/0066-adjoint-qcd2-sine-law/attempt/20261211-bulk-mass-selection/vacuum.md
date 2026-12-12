@@ -82,7 +82,19 @@ $$
 $$
 The identity holds by commutativity. The first factor in each term has every fixed smooth seminorm $O(2^{-7n})$ while $\|b_n''\|_2=O(2^{5n/2})$. Thus taking derivatives gives a norm-convergent vector series, all profiles in a common compact interval. It represents the required functional and is orthogonal to $\ker\mathsf P$. Equivalently the vacuum belongs to the domain of $X(f)$ for zero-integral $f$: to check this last identification, test against the dense form-preserving vectors including $A=\exp(itX(f))$. On the cyclic subspace of this self-adjoint generator, equality of the matrix elements for all $t$ identifies the finite measure of the weak vector with the measure $x\,d\mu_\Omega(x)$ by uniqueness of Fourier transforms. Its Radon–Nikodym derivative is in $L^2(\mu_\Omega)$, so the second moment is finite. The original test set then identifies the vector. This argument only uses local spectral projections and normality, with no field multiplication at sharp points.
 
-Consequently $Y_s(X(f))\Omega\to X(f)\Omega$ for these $f$. Lower semicontinuity in (6) gives the corresponding upper bound on the squared energy norm. With the unitary Fourier convention this implies
+Consequently $Y_s(X(f))\Omega\to X(f)\Omega$ for these $f$. Lower semicontinuity in (6) gives the corresponding upper bound on the squared energy norm. In fact there is equality. We give a polarization check independent of the ultraviolet current comparison. For a fixed real zero-integral test put $U_t=e^{itX}$ and
+$$
+ C_r=U_{-r}i[H,X]U_r,\qquad M(t)=\int_0^1 C_{ut}\,du .
+$$
+In the fixed larger block $[H,U_t]=t U_t M(t)$ and $C'_r=U_{-r}[X,[H,X]]U_r$ as weak forms. These follow by integration on the graph core and then by form approximation, using (7) of [stress](stress.md). The group is strongly continuous on the form domain by the locally bounded graph action, interpolation and density. Stationarity gives $\operatorname{Tr}\sigma U_z M(z)=0$ for $z\ne0$, and at zero by continuity. Polarizing (5), for real $s,t\ne0$,
+$$
+ \begin{split}
+ \langle\mathsf H^{1/2}Y_s\Omega,\mathsf H^{1/2}Y_t\Omega\rangle
+  &=s^{-1}\operatorname{Tr}\sigma U_{t-s}\big(M(t)-M(t-s)\big)\\
+  &=\operatorname{Tr}\sigma U_{t-s}\int_0^1 u\,du\int_0^1 C'_{u(t-\theta s)}d\theta .
+ \end{split}
+$$
+This has the joint limit $\tfrac12\omega([X,[H,X]])$ because the integrands are continuous on form vectors and locally uniformly form bounded. Thus the energy vectors are Cauchy and closedness gives equality in (6) for $X(f)\Omega$. The weaker bound alone suffices for the projection argument below. With the unitary Fourier convention this implies
 $$
 \begin{aligned}
  \|H(f)\Omega\|^2&\le \frac C2\int |p|^3|\widehat f(p)|^2\,dp,\\
@@ -135,7 +147,7 @@ Indeed $\widehat{xf'-f}=-p\widehat f'-2\widehat f$, $p j=E h$ away from zero, an
 
 Let $\mu$ be the measure of $z$. Skew symmetry of $B'(0)$ gives $\int D(\overline\phi\psi)d\mu=0$. In coordinates $(s=E^2-p^2,p)$ one has $D=E\partial_p$, so $\partial_p(E\mu)=0$ separately on each half-line. This means $E\mu$ is the product of Lebesgue measure in $p$ and a measure in $s$, also for an atom at $s=0$. Reflection identifies the two measures. Naming twice this measure $\rho$ and restoring $p^2,pE$ proves (10). Neither centered vector has a component at $p=0$.
 
-The energy norm bound (6) and (10) give $\int d\rho\le C$ in these Fourier units (the same coefficient as in the free theory). In fact the energy norm bound for $j$ gives $\int (p^2+s)\,d\rho(s)\le Cp^2+2a$ at almost every $p\ne0$, hence $\int s\,d\rho\le2a$ by taking $p\to0$. In particular $\int\sqrt s\,d\rho(s)<\infty$. For equality of total weight, compare the scaled $(H+P)/2$ stress with bounded right chiral packets as in [the null calculation](null-current.md). The upper bound suffices: (31) there implies a limiting norm **at most** the free right stress norm. The adjoint norm vanishes on a creating-frequency profile. Its matrix elements against the isometric free right singlet space are therefore given by the equal-time commutator. They are exactly the free ones by the local estimate below. The free stress is itself a singlet in the closure of those tests. Projection onto that space already uses up the full upper bound. This gives equality, with no assumption that (6) is continuous under an unbounded thermodynamic limit.
+The energy norm bound (6) and (10) give $\int d\rho\le C$ in these Fourier units (the same coefficient as in the free theory). In fact the energy norm bound for $j$ gives $\int (p^2+s)\,d\rho(s)\le Cp^2+2a$ at almost every $p\ne0$, hence $\int s\,d\rho\le2a$ by taking $p\to0$. In particular $\int\sqrt s\,d\rho(s)<\infty$. With the preceding polarization check and real zero-mean tests, (10) gives both $\int d\rho=C$ and $\int s\,d\rho=2a$ by comparing respectively the energy and momentum first spectral moments in (6). As a separate check of total weight, compare the scaled $(H+P)/2$ stress with bounded right chiral packets as in [the null calculation](null-current.md). The upper bound suffices: (31) there implies a limiting norm **at most** the free right stress norm. The adjoint norm vanishes on a creating-frequency profile. Its matrix elements against the isometric free right singlet space are therefore given by the equal-time commutator. They are exactly the free ones by the local estimate below. The free stress is itself a singlet in the closure of those tests. Projection onto that space already uses up the full upper bound. This gives equality, with no assumption that (6) is continuous under an unbounded thermodynamic limit.
 
 ## Packet interface
 
