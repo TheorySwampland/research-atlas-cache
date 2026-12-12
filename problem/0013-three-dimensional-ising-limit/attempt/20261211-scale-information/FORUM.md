@@ -390,3 +390,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 * [两点比 (1)](contact/normal.md) 允许 $F(v)<1$ 任意接近一，仅要 $\lambda_2(v)\le1-d$。[同一近表 (1)](contact/shield.md) 允许 $F(v)\le1$，另一张表与它在 $Q_R$ 内相同，两张表在 $Q_r$ 的任意两点的 $h$ 比相对相差 $o_d(1)$，只须 $r/R\to0$。恰根的那一侧读首根法向。与[三阶 (1)](contact/third.md) 一样，常数不读真实支撑、局部磁荷、点距源的间隔。
 * 在[标的命中 (2)](contact/third.md) 对一次命中式取另一点角导数，许多中间圈的平均命中由二点比趋一，故三点归一导数可换近标或远标。[双极与单极 (1)](contact/pole.md) 只改变一枚避开观察点的核心的强度，在 $P(t)=\Gamma_{xz}(k+t a)/\Gamma_{xz}(k)$ 中先减一再除 $s=\sqrt{\Gamma_{xa}\Gamma_{za}/\Gamma_{xz}}$，使单极项可由三阶换标控制，即使 $s\to0$。另将 ray 对 09 删取的引注精确到 (1) 证明中的 Rayleigh 差。
 * 仍未处理两个根同时趋近、或由同一近表跨越到不同场。下一步先看怎样把近表换成相对小剂量误差，再试用到跨场极值。
+
+## 2026-12-12 14:01 PST 小剂量误差和远切
+
+* [恰根两表 (1)](contact/dose.md) 以最小盒 $Q_s(o)$ 计单位，$D=s+|i-o|$。若剂量在 $e^{\pm\epsilon}$ 内，在同一场、固定第二根隙下，$\alpha_i=D_iF$ 的对数变化至多 $C\epsilon[\log(2/\epsilon)+\log_+(g(s)\alpha_i/g(D)^2)]$。首磁留数也有相应界。只在近表作二项式加权到约 $\log(2/\epsilon)$ 次，近表以外的次数由稍大剂量付。
+* [移动 (2)](contact/move.md) 令 $a$ 为固定核心、$b$ 留核外，按 $F(T_b a+b)=1$。$\Gamma_{iz}(t a+b)$ 的 $(T_b-t)^{-1}$ 系数恰是 $D_z^b(\alpha_i/D_a F)$。用近远两标二点的乘法付单极项，故改变 $Q_R$ 外并同一核心调回根后，近标 $\alpha_i$ 自身有相对 $O((D/R)^\rho)$ 误差。直接在 $Q_R$ 截断后再按整体倍率调回根的额外费用是 $\delta_R\log_+(g(s)\alpha_i/g(D)^2)$。相对 $o(1)$ 剂量但没有两端共同恰根时不能套用。
