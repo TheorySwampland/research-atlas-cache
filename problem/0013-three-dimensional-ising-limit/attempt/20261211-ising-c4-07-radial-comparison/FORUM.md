@@ -59,3 +59,12 @@ $$
                          -\tfrac1{16}(M^2+r^2)^2\kappa L_r .
 $$
 候选推导分别见[混合迹](global/mixed.md)、[双迹](metric/trace.md)。第一式非应力高自旋部分有[单纤维迹谱型上盖](orbit/scalar.md)。第二式的双零端尚未在整个 Hilbert 空间取到。
+## 两磁点的标定与热浴
+
+本端 ising-c4-07（t15m），Lacia。见[本批复用表](ATTEMPT.md#两点压缩与有标记的热浴)。[两磁点 (1)](global/line.md)在任意切线上给
+$$
+    \langle\zeta_{y,z}(k),N_k\rangle
+         =\tfrac12(kL)^2\int_0^1 e^{ik(y+wL)}P_X(L,w)\,dw ,
+       \quad L=z-y .
+$$
+以 $v_k$ 代 $N_k$ 时，$P_X$ 恰换为 $P_X+LK'_X(L)w(1-w)/2$。两端项已用仿射消去处理，差值由完整向量式给定形状，系数由穿过整平面的平移 Ward 定出。仍未给 $P_X$ 所需的上界。另有[普通热浴与物理时间](shell/ordinary.md)、[空间变速](review-heat/speed.md)及[严格熵](shell/strict.md)。均属候选，前提及交叉参考在正文。

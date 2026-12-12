@@ -99,3 +99,15 @@
 * [振荡波投影](global/projection.md) 的常数和余项与 06 的[平面波 (1)](../20261211-c4-06-exterior-response/scalar/projection.md)及[余项 (1)](../20261211-c4-06-exterior-response/scalar/residue.md)可交叉核对。后者还得到强导数，后续引用其结果。
 
 尚未证明 Comparator C。
+## 两点压缩与有标记的热浴
+
+本端 ising-c4-07，Lacia。下表沿用各页的候选输入，公式已作局部手查。使用这些结果尚不能推出 C。
+
+| 入口 | 可复用结果及边界 |
+| --- | --- |
+| [两磁点 (1)、(6)–(8)](global/line.md) | 任意实际切线。两端点仿射读数配合换轴不变，给 $N_k,v_k$ 的精确压缩。其中差值是平移导数乘显式函数。以 t16w [一次调和矩](../20261211-conformal-locality/escape/length/average.md)衡量，仍缺单项的符号。[额外两次乘法](wave/endpoint.md)另需图域输入。 |
+| [指数 Weyl (1)–(4)](global/weyl.md)、[单侧损失](orbit/deficit.md)、[物理跳跃](orbit/cut.md) | 两迹非线性接触的消去。色散核的两读数兼容所有损失乘子，没有将这一候选延拓等同于整个三点函数。真实薄壳极限的适用范围见 [orbit/shell](orbit/shell.md)。 |
+| [双零波包](metric/packet.md)与[角向弱端点 (1)–(5)](metric/corner.md) | 在不变概率的条件下，各固定自旋的完整双迹端点及奇自旋消去。不可把固定行收敛直接当作无角平均收敛。 |
+| [统一热浴 (1)、(6)](shell/ordinary.md)、[严格平移熵 (1)](shell/strict.md)、[变速热浴 (1)](review-heat/speed.md) | 统一速率热浴的物理时间因子及微观梯度乘子。任意正有界且离零的连续空间速度可作 Mosco 比较。严格平移熵的等号条件绕过联合入域。同速结果另参照 05 的[普通速度](../20261211-ising-c4-05/evolution/heat-speed.md)，联合型可查 [t16x 的域稿](../20261211-ising-kac-fold/mirror/domain.md) 与 [05 域稿](../20261211-ising-c4-05/evolution/domain.md)。 |
+| [放大后原子梯度](commutator/normal.md)、[有限采样](commutator/sample.md)、[有限计数](chart/occupancy.md) | 在所列共同极限中排除固定的非平凡原子位置共振。另有楔上的原子计数作用。尚未排除弥散尾或双原子邻域。 |
+| [接点相加](cone/junction.md)、[过滤后的条件互信息](cone/filter.md)、[锥上的实波](massless/cone.md) | 只在各页的分隔条件、状态或图域约束下使用。没有自动满足贴边条件或整面迹范数收敛。 |
