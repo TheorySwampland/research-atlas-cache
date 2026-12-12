@@ -180,3 +180,8 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 ## 2026-12-12 04:38 PST · ising-max-06
 
 由 `f958da4a` 在原目录接续，现任 t183。新[推进与平移 (1)–(6)](front/joint.md)用 02 [五个速度量](../20261211-ising-c4-02-entropy/front/velocity.md)。$a=4V_0,p=4\mathbf V$ 有 $|p|\le a, |D-p|\le1-a, (D\cdot n^\perp)^2\le 2(a-p\cdot n)$。关键是先将推进和物理能量平方根的余弦作用于同一方向的预算，再取最大值。接 12 [单侧锐带](../20261212-ising-12-scale-flow/sharp.md)及三角式，本端[推进极限 (1)–(7)](front/edge.md)给 $e^{-t}U_t P U_t^*\downarrow Q_n$ 的谱序，损失平方受 $\log P-\log Q_n$ 控制，$U_t(D,a,p)U_t^*\to(n,1,n)$ 强，平方根相位在能量型图上收敛。按候选上游逐条切线。不能对随推进移动的任意输入断言一致。下一步查横向导数及光向取等。
+
+## 2026-12-12 04:40 PST · 单侧测试与交叉测度
+
+* [单侧下盖障碍 (1)–(3)](finiteangle/gap.md)说明旧[单盘角矩阵 (3)](disk/angle.md)在尺度固定点上也至少损失 $d/(2+2d)$ 的相对量。撤去争取该下盖的建议。[高角耗散 (1)–(3)](finiteangle/flow.md)给同一切线的盘模对数逐格总误差，$T_m/G_m$ 在 $m/R^2$ 任意正紧带的正比例角阶上趋零就给该切线整场固定。[短弦 (1)、(9)](finiteangle/sparse.md)对任一单格用 $mT_m/G_m\to0$ 或四分之一次模幂的 $m(1-\gamma_m/B_m)\to0$ 确定二点纯幂，允许变切线列取极限。没把后者当成整场固定。
+* [交叉测度 (1)–(10)](infrared/shift.md)及[抛物线 (1)](infrared/parabola.md)是对 t16w [红外 (3)](../20261211-conformal-locality/light/residue.md) 的抽象反测。正性、全内部低质量幂余与复紧段变差上盖仍允许交叉量趋于零点质量，甚至有 $0<\lim tD(t)<\infty$ 和 03 抛物线标量正性。缺质量型和物理网。以上两组为独立子任务候选，未验全链。
