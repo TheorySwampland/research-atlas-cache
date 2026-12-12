@@ -6,7 +6,7 @@ $$
      (e^{isB}w)(b)=w(e^s b),\qquad
  \mathsf L=2ba\ge0.
 $$
-其中 $\mathsf L$ 只作用于 $\mathcal H_0$。设 $W_{V,l}=\{u<-l,\ v>V\}$，$l,V\ge0$。记 $E=1+a+b$，$\mathcal H_m=\operatorname{Dom} E^m\cap\mathcal H_1$，下文为免 $\mathcal H_1$ 与 $m=1$ 的图域混淆，图范数专写作 $\|\cdot\|_{(m)}$。设 $\Omega$ 为真空向量。
+其中 $\mathsf L$ 只作用于 $\mathcal H_0$。设 $W_{V,l}=\{u<-l,\ v>V\}$，$l,V\ge0$。记 $E=1+a+b$，$\mathcal D_m=\operatorname{Dom} E^m\cap\mathcal H_1$，图范数写作 $\|\cdot\|_{(m)}$。设 $\Omega$ 为真空向量。
 
 ## 命题
 

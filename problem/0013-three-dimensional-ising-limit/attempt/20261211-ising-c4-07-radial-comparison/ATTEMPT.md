@@ -77,3 +77,15 @@
 | [反向零旋转](commutator/rotation.md)、[内部双对易](commutator/internal.md)与[紧剖面的半阶正则性](wave/regular.md) | 给出 Pauli–Lubanski 标量的剖面公式，需保留指定核。紧剖面结果尚未推广到二次剖面的调和极限。 |
 
 [游走候选测度](orbit/average.md)的总质量可能无穷。跨单纤维推广见 [orbit](orbit/README.md)。上表不把对不变概率的论证自动用于那份测度。平面及光锥互信息的独立结果见 [cone](cone/README.md)，标记面生成元见 [shell](shell/README.md)，曲面几何与重接见 [chart](chart/README.md)。失效方案及反例就地说明。
+## 高自旋与位置分辨
+
+下一批采用上表与各页所引上游候选前提，未作 Lean 核验。完整唯一性仍待证。
+
+| 位置 | 结论与核验边界 |
+| --- | --- |
+| [高频角分布](global/sign.md)与[单侧二次剖面 (1)–(4)](global/quadrant.md) | 伸缩不变概率上的位置分辨给两种半轴二次剖面的高自旋尾。仅约束带符号一次矩尚容许相反符号同强度发散。06 的[质量自旋联合式](../20261211-c4-06-exterior-response/scalar/spin.md)和 02 的[全轨道纯尾](../20261211-ising-c4-02-entropy/review/joint.md)分别覆盖更强和更一般的情形。 |
+| [振荡波投影 (1)–(5)](global/projection.md) | 以 02 双动量及[本端一次矩](wave/first.md)为输入，位置乘法在两份三角波空间中投影后，恰有五分之一平方范数留在正交补。结合 08 的置换式得到对称余项的正核。 |
+| [剖面拆分 (1)–(2)](global/sparse.md) | 非负光线位置读数可按原子、奇异连续、绝对连续三份各自生成楔的正向包含。证明用确定稀疏窗和 08 的非负差。未证明任一部分为零。 |
+| [同号复零点 (1)–(4)](chart/same.md)及[任意质量零点](chart/analytic.md) | 用真实张量因果分裂补同号。异号参见 06 的[复零点](../20261211-c4-06-exterior-response/light/zero.md)。两侧的指数抑制都留有零动量端点。物理输入和单纤维界限见 [orbit](orbit/README.md)。 |
+| [条件协方差 (1)–(5)](commutator/reciprocity.md)与[重复原子](commutator/slope.md) | 同一总动量下的向量反演及双位置远尾。与 06 的[倒数式](../20261211-c4-06-exterior-response/scalar/variance.md)有重合。署名和适用前提见各页。 |
+| [能量带探测](metric/detector.md)及[细管](metric/tube.md) | 在类空能量转移的固定空间动量处有范数上盖。仍缺趋向光锥时的严格小量。 |

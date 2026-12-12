@@ -6,8 +6,8 @@ $$
  \boxed{\quad
   E[(k(y,z)+|c_F(y,z)|^2) M(dy)M(dz)]
      \le C_F\begin{cases}
-          R^{-6} r^{-3},dy\,dz,&r<cR,\\
-          R^{-6} S^{-3},dy\,dz,&r\ge cR .
+          R^{-6} r^{-3}\,dy\,dz,&r<cR,\\
+          R^{-6} S^{-3}\,dy\,dz,&r\ge cR .
         \end{cases}\quad}                                          \tag{1}
 $$
 

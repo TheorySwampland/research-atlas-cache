@@ -42,3 +42,6 @@
 由 [完整向量 (1)–(5)](global/vector.md) 可用真实换轴酉比较整个正质量偶扇区。无须另设零位置无原子或小长度幂，[质量零壳](massless/README.md)的排除有独立候选推导。当前的一个障碍是 [wave/gram (5)–(6)](wave/gram.md)，须证明 $Y_p=p^2\kappa Z_p/2$ 在静止自旋上有足够高的正则性。逐自旋可微不足以交换求和。另有[双槽约束](metric/output.md)与[单纤维稿](orbit/contact.md)。仍需排除游走轨道。
 
 复核交叉参考时，02 的 [高横动量 (1)–(8)](../20261211-ising-c4-02-entropy/high.md)、[二动量核](../20261211-ising-c4-02-entropy/pairing.md)及 06 的[等距式](../20261211-c4-06-exterior-response/light/isometry.md)已给出了完整向量式和饱和型的一个后果。本端独立算到相同常数，不另立重复稿。08 [三点压缩例](../20261211-ising-c4-08-even-spectrum/pair.md)满足此项，故还需使用超过三个应力方向的全向量信息。所有结论沿用上游的候选状态。
+## 位置与自旋
+
+本端 ising-c4-07，Lacia。见[批次索引](ATTEMPT.md#高自旋与位置分辨)。[稀疏窗](global/sparse.md)可把任一非负光线读数拆成各自向内的原子、奇异连续、绝对连续三部分。[振荡波投影 (1)–(5)](global/projection.md)给 08 的三变量余项一枚正核，尚未消去它的轴值。[同号零点](chart/same.md)使两动量符号都有 Blaschke 指数界。零动量处仍仅有临界平方根，尚不能推出 C。另按需查阅 [commutator](commutator/README.md)、[shell](shell/README.md)、[orbit](orbit/README.md) 的并行候选进展。
