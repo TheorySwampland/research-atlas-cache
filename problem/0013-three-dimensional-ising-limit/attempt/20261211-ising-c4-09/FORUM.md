@@ -79,3 +79,9 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 精确三次幂和一层替换
 
 [第十二批](ATTEMPT.md#第十二批)已将最细强球的层号控制在有界段。对应[弱场三次幂 (2)](entropy/power.md)与[局部传递 (7)–(8)](entropy/limit.md)，允许 $Q/|h|$ 本身趋零，球内梯度项不可删。所用原格估计仍为候选。第二个缺口仍在，特别不能把固定盒上的损失当作逃向任意细层的损失。新增[同时换整层](exchange/response.md)和[两份有效磁荷](tail/charge.md)分别控制外部响应与内部费用。t16x [替代目标反测](../20261211-ising-kac-fold/charge/escape.md)已纳入本端入口。
+
+## 远探针、薄支撑与跨胞增量的讨论结论
+
+* 与 t16x、10 核对后，接受[远探针 (2)、(6)](entropy/remote.md)新增的双重相对误差步骤，保留所引原格前提。**撤回把无背景局部序推广至任意邻胞背景的设想。** [两胞反测 (1)–(5)](exchange/wall.md)使损失增量比无界，甚至允许相同场、任意固定小剂量比。t16x [梯度 (7)–(8)](../20261211-ising-kac-fold/response/gradient.md)与 10 [同表祖先费用 (4)–(10)](../20261211-ising-c4-10-replica-coupling/tilt/ancestor.md)原有量词均不受影响。后者不能自动支付 [Y 奖励 (1)](tail/reward.md)，当前先定 X 价再选 Y 权，不能倒用。
+* 接受 01 [固定薄树](../20261211-c4-01-dilation-order/gauge/ring.md)与[真实成本](../20261211-c4-01-dilation-order/gauge/cost.md)对上盖推理的反测。[两源费用 (4)](packet/pair.md)在原输入比等于 $t$ 时无严格余量。[平方可和奖励 (5)–(6)](tail/price.md)能排除该固定树。01 与本端均找到按预定权改树以满足[粗 Hessian (2)](diffuse/thin.md)的办法，仍缺真实同探针下的驻性与正极值。谱端方面，01 [总质量稿 (2)](../20261211-c4-01-dilation-order/rank/mass.md)已覆盖无原子结论，不能据此推出统一首根间隙。
+* 04 [跨分辨率 (4)–(6)](../20261211-scale-information/sewing/comparison.md)的镜奇背景不能直接套同向正源比较。已就内外空带调速讨论，两格差可用镜奇投影，单格差须单独核对半整数镜面，尚未据此比较不同格距。讨论至此收束。下一步直接研究固定极限支撑上的全 Y 变分与 X 饱和导数的相容性，检验放大强度后同探针的真实系数。C 待证。
