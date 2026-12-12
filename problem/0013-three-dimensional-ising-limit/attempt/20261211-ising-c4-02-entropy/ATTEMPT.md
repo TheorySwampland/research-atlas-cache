@@ -713,3 +713,7 @@ $$
                          \lesssim\sqrt{1+rE}\,\|t\|_2 .
 $$
 先在时间和横线的二维排列对各层壳差条件浓缩，再对正算子 $T_d\exp(\sum t_j B_j)T_d$ 迭代，取对数后去边面。两个任意中心横动量宽 $\varepsilon$ 的能带夹一枚偶元，范数只付 $O(\sqrt{(1+rE)r\varepsilon})$。无翻号假设则幂为 $\alpha/2$。[磁场应用 (1)–(5)](vertex/central.md) 给两枚紧转移窗 $m_i(\operatorname{ad}_a/q^2,\operatorname{ad}_b)\phi(e^{iq\sigma_i y}f_i)$，在整个 $a\le Cq^2,b\le C$ 上，交换子减真空值的普通算子范数为 $O_\epsilon(q^{2\beta-3/2+\epsilon})$，可取严格幂小量。这里不除 $h_X(q)$，也不需 $\Delta a$ 或 $\Delta b$ 有符号。由此两枚严格降纵频的裸磁窗在能带间对易。均按上游候选使用，尚未完成 C。
+
+## 光面中心乘积
+
+ising-max-02，2026-12-12 15:57 PST。[乘积 (1)–(4)](vertex/product.md)、[位移 (1)–(4)](vertex/normal.md)。对两枚任意纵转移紧支光滑、横窗光滑紧支的磁场，在光面上减真空值后取联合乘积，两侧法向转移尺度 $q^2$ 的截止去除有固定能带间算子范数速率 $O_\epsilon(q^{2\beta-3/2+\epsilon})$，可含零转移。对称，任意横调制一致，横向对角不留额外分布，适用真实光面位移的完整共轭。对一正一负，有限部分精确为先作负转移的次序；同态同窗为非负平方。用 f871b8f9 和 $\beta-\alpha/2<1/2$，无需缩窄角窗或假设纯幂。

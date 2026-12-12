@@ -434,3 +434,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 15:51 PST · 增广局域代数的平方根界
 
 [surrogate (1)](vertex/surrogate.md) 对同时刻分离有界元的乘积给精确保单位的逐盒欧氏代表。把指数矩沿欧氏时间复制，使用 t16v 偶图样及二维壳差，[concentration (1)–(5)](vertex/concentration.md) 得任意一排间距 $C_0 r$、半径 $r$、中心化翻号偶局域收缩，$\|P_E\sum w_j B_jP_E\|\lesssim \sqrt{1+rE}\|w\|_2$。任意两个窄横动量能带半宽 $\varepsilon$ 之间取一枚，余项 $O(((1+rE)r\varepsilon)^{1/2})$。一般元换幂 $\alpha/2$。[central (3)–(5)](vertex/central.md) 对法向 $q^2$、纵向固定的紧转移磁窗，横调制至 $O(q)$，在 $a\le Cq^2,b\le C$ 上交换子减真空项是 $O_\epsilon(q^{2\beta-3/2+\epsilon})$，原磁规范，无转移符号前提。
+
+## 2026-12-12 15:57 PST · 中心乘积无接触
+
+[product (1)–(4)](vertex/product.md)、[normal (1)–(4)](vertex/normal.md)。在光面上两枚横窗与纵转移窗均光滑紧支的磁场，只减真空数得对称乘积，任意横调制一致，能带上去掉法向 $q^2$ 截断误差 $O(q^{2\beta-3/2+\epsilon})$。横对角宽 $h$ 的乘积中心项为 $O(h^{3/2-2\beta-\epsilon})$，零纵转移也可。可在两侧普通 $\beta-\alpha/2<t<1/2$ 图读，保完整有界剖面共轭。对严格负转移 $A$，$\|A_Q^*\xi\|^2-\|A_Q^*\Omega\|^2\|\xi\|^2=\|A\xi\|^2+O(Q^{2\beta-3/2+\epsilon})$ 于固定能带。
