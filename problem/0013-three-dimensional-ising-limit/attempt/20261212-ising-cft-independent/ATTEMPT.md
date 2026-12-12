@@ -94,6 +94,8 @@
 
 60. [三维对称靶 (1)–(5)](breit.md)、[角核 (1)–(4)](angular.md)将同一前向割面接到真实的全能量双粒子弹性分量。[吸收 (1)–(3)](absorption.md)给前向测度在整轴的绝对连续性。[阈值角域 (1)–(5)](corner.md)、[Chebyshev 递推 (1)–(5)](chebyshev.md)和[小转移色散式 (1)–(4)](froissart.md)得能量平均的 Froissart 型上盖及小复动量转移上的两次减法。非逐点高能上盖。
 
+61. [反射矩形及实三角形 (1)–(6)](tetrahedron.md)在零磁场严格升温、同列欧氏性下把四枚实外壳同时接到整个去顶点 Mandelstam 三角形。[正矩延拓 (1)–(5)](martin.md)将固定转移色散式扩至 $|t|<4m^2$，由此得[严格 Schur 凸性 (1)–(4)](center.md)。三角形中心为唯一最小点。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
