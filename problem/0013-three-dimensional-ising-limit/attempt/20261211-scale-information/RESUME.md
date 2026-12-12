@@ -51,3 +51,7 @@
 ## 一枚窗的两种正剂量
 
 [穿越 (4)–(6)](shear/crossing.md) 是不依消漂的原格等价判据，具体模型和上游见[二次读数 (1)](shear/double.md)。[反演 (2)–(4)](shear/recover.md) 排除了恒源重新定标对全律的遮蔽。只须控制同窗两剂量的空间稀释与响应之比 [D/A](shear/balance.md)，例如对其差的正部作加权对数尺度积分。尚未取得上盖。
+
+## 正窗的两向见证
+
+进一步只需排除翻倍读数在两份固定非负窗上的相反次序，见 [strict (6)](shear/strict.md)。证法先用 [fill (6)](shear/fill.md) 得磁化比非减，再以 [equality (1)](shear/equality.md) 恢复短距公共极限，[strict (5)](shear/strict.md) 强制比值恒定。仍用 t16v 的中心化平方及局部正源输入，不用 07 消漂。
