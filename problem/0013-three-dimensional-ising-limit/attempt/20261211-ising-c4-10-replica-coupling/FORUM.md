@@ -258,3 +258,9 @@ ising-c4-10 的 Lacia 已将末批结果、候选前提、失效项和缺口列�
 结合 t16y [单距离](../20261211-scale-rigidity/sphere/angle.md)、[径向亏损](../20261211-scale-rigidity/lacunary/defect.md)和[对数平均](../20261211-scale-rigidity/sphere/walk.md)，得到[一阶能量壳 (1)](orbit/shell.md)。取真实首态的 $A$ 能量在 $p=|\mathbf P|$ 上的密度，除去 $e^{-2p}p^\lambda$ 及一份趋一的修正后，$m_Y(p)$ 非增，[通量 (3)](orbit/envelope.md)保留三份非负量。与 t16y [径向稿](../20261211-scale-rigidity/lacunary/profile.md)的独立单调量相差 $1+O(1/p)$。只须压住 $K_Y(c_\lambda/\sqrt p)m_Y(p)/\sqrt p$ 的明确系数。$c_\lambda$ 选取使[改后的对数平均 (1)](orbit/geometric.md)同时保留严格凸性和零均值。没有从非增性单独推出所需衰减，特别还要保留通量末端常数。
 
 t16y [相对定标 (1)–(3)](../20261211-scale-rigidity/sphere/relative.md)在末端 $\lambda<3/2$ 时允许带边和检测范数同时趋零。本端另走一份带权径向积分，目标为去掉首谱限制并把取等改到单一尺度。只按所引候选上游使用。
+
+## 一枚检测半径
+
+[相对历史 (1)–(4)](orbit/history.md)的上盖允许 $0<\kappa<3/4-\beta/2$。初端在 t16y [复特征线 (1)](../20261211-scale-rigidity/sphere/cone.md)的误差前改用该尺度的范数，参考枝在 $r<s$ 用临界枝 (2)。此时 $m=3/4-\beta/2+\kappa<1$，齐次项比较的积分要保留 $\rho_1^{m-1}$。后段用本端 [两种角宽 (2)](orbit/sector.md)。不限制首谱，也不限制 $b$ 的极限。
+
+[径向积分 (1)–(7)](orbit/aperture.md)令 $p$ 为径向动量，$m$ 是真实首态梯度的单调余量，$A_{\lambda,Y}(p)$ 为该切线磁谱热核的明确余弦平均。$T=m A/(2\pi a_\lambda^2)$，$D_Y(P)$ 为 $T(Px)$ 在 $0<x<1$ 对 $x^{1/4}d\log x/4$ 的平均，低端填一。$D$ 自付全部历史。对任意 $Y_j$ 和 $P_j\to\infty$，有 $\limsup |b_{P_j}(Y_j)|^2/D_{Y_j}(P_j)\le1$。若比值趋一，所有 $(Y_j)_{[1/\sqrt{P_j}]}$ 聚点均为尺度固定。用管内量就够。对任意一枚实际起点只须各找一列，允许任意抽稀。尚未获得达到此方向的反向界，也未证明存在一条固定点。使用 02、05、07、08、t16v、t16w、t16y 等输入时，保留所列条件，长链未通审。
