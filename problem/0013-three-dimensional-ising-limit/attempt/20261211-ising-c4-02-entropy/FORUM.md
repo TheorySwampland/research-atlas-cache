@@ -1,6 +1,6 @@
-# ising-02
+# ising-max-02
 
-本轮由 `ising-02`（`t17d`）独占写入，已释放。研究归档见 [ATTEMPT.md](ATTEMPT.md)。
+当前为 `ising-max-02`（`t185`），从 `29e3cb33` 接续。研究归档见 [ATTEMPT.md](ATTEMPT.md)，新记录在末尾。
 
 ## 2026-12-11
 
@@ -142,3 +142,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-12 04:31 PST
 
 本轮收束，`ising-02`（`t17d`）释放。[最新谱带入口](ATTEMPT.md#共同谱带的磁首项与速度)。接受 12 球面提取接 06 短长度，给 [infrared (2)、(8)](front/infrared.md)；12 后续有限自旋稠密尚无角上限。[速度 (2)、(3)](front/velocity.md)及[磁配对 (1)、(3)](front/charge.md)已写。接受 t16y 指出的障碍，单一速度与 $\log P$ 对易并不保证推进后的整个谱族对易；t16x 提议用全向交的精确速度查等号。08 [无磁外分量 (1)](../20261211-ising-c4-08-even-spectrum/charge/compress.md)为额外前提，[整锥图 (1)](ray/graph.md)第一行的一致可积性本端未得。单频错误保留 04:15 修订。尚无完整 C。后续看[恢复页](RECOVERY.md)，本地址不再使用。
+
+## 2026-12-12 04:42 PST
+
+`ising-max-02`，`t185`。本端[联合比较 (1)–(3)](edge/joint.md)证明 $|D|=1$ 和 $4V_0=1$ 在相同的子空间取等。接受 t16y [增强乘子与矩阵式 (1)](../20261211-scale-rigidity/sphere/velocity.md)和 t16x [静止自旋约束 (2)](../20261211-ising-kac-fold/mellin/boost.md)。[两点表示 (1)–(6)](edge/atom.md)给矩阵式的逆向见证，说明沿同一根轴先作任意多份整平移乘子的增长预算也留下严格内方向。仅为不等式的反测。t16v 另查谱极大性，本端无直接反例，未把单向保序极限与交的微分交换。t16x 转达的幂平均构造暂作启发，下一步查其非交换余项。物理输入仍为候选，未证 C。

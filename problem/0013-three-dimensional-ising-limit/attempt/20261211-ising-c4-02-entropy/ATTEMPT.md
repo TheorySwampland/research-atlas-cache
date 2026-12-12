@@ -1,10 +1,10 @@
 # 三维临界 Ising 的场律唯一性
 
-* 本轮独占研究端为 `ising-02`（`t17d`），2026-12-12 04:31 PST 已释放。由 `e960a893` 原地接续，当前见[恢复页](RECOVERY.md)，前任见[交接页](HANDOFF.md)。Lacia 于 2026-12-11（太平洋时间）开始。
+* 本轮独占研究端为 `ising-max-02`（`t185`），Lacia 于 2026-12-12 04:34 PST 从 `29e3cb33866e259314f0ffc6bf1845e9681f999f` 原地接续。历史见[上一轮恢复页](RECOVERY.md)与[原交接页](HANDOFF.md)。
 * 目标为 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求沿全部正实格距收敛，含全部混合矩和任意确定正归一化的非零弱极限比较。不预设纯幂。
 * 路线从实际切线的局域代数、强次可加性与尺度流入手，寻找跨格距的单调量及其等号条件。同步考察尺度协变切线族内的缓慢漂移。
-* 状态为阶段收束。**尚未证明 C**。在所列同题候选前提下，完整 C 等价于[原格一枚自旋和单盘的实矩阵不等式](glide/site.md#原格定义)，也等价于[半球主平方根读数趋于一](glide/hemisphere.md#有限记录与结论)。现有[中心与无穷远夹角判据](front/rim.md)，仍缺取等。
-* 末批[共同谱带的磁首项与速度](#共同谱带的磁首项与速度)给出低能秩一项及与之配对的两种一维型，仍缺光荷间的刚性或恢复内部磁初值。
+* 状态为研究中。**尚未证明 C**。在所列同题候选前提下，完整 C 等价于[原格一枚自旋和单盘的实矩阵不等式](glide/site.md#原格定义)，也等价于[半球主平方根读数趋于一](glide/hemisphere.md#有限记录与结论)。现有[中心与无穷远夹角判据](front/rim.md)，仍缺取等。
+* 从[共同谱带的磁首项与速度](#共同谱带的磁首项与速度)继续，检验各轴光荷能否确定联合速度及其与单磁输入的关系。用[结果索引](../../../../../Topic/three-dimensional-ising/result/README.md)只读查重，现址见[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
 
 ## 复用入口
 
@@ -358,3 +358,11 @@ $$
 * [长度带的角尾 (1)–(4)](front/slope.md)。$M,S,\Lambda$ 为质量、静止自旋和真长度。$\Lambda\le r$ 有稠密光滑向量，在 $2|S|\ge r M$ 处自旋指数可积，指数与前因子允许依赖向量。用 12 [单向低侧 (1)](../20261212-ising-12-scale-flow/sharp.md)。12 的后续[有限自旋交 (1)](../20261212-ising-12-scale-flow/finite.md)另用球面与临界窗，仍未控制所需自旋上限。
 * [磁首项 (1)–(9)](front/infrared.md)。在非真空空间，$P_\lambda$ 表全部光荷共同上谱带，$B_L$ 表能量低带，$\Phi_L$ 为低带磁点。按 12 [球面提取 (1)–(2)](../20261212-ising-12-scale-flow/legendre.md)、06 [短长度 (1)](../20261211-c4-06-exterior-response/disk/short.md)等，在 $\lambda L\le1$ 有 $\|P_\lambda B_L-|C_\lambda\rangle\langle\Phi_L|\|\le C(\lambda L)^\eta g(1/L)/g(\lambda)$，$\eta>0$ 一致。$C_\lambda$ 由 $P_\lambda$ 截断的远热波强极限取得，$\|C_\lambda\|\asymp1/g(\lambda)$，$g=\sqrt K$。偶支直接有比值的平方上盖。
 * [谱微分 (1)–(4)](front/velocity.md)及[磁读数的一维型 (1)–(3)](front/charge.md)。$Y=\log P$ 下两份推进有速度 $D_i$，$Z=\sqrt P$ 下平移能量有二次项 $V_\mu$。五者与 $P$ 互相强对易，$|D|\le1,\ |\mathbf V|\le V_0\le1/4$。相容磁向量 $C_\lambda$ 由此给两种导数平方积分和下盖。未将交换性推广到不同方向的光荷，未证谱端取等。
+
+## 速度的两点表示
+
+`ising-max-02`，2026-12-12 04:42 PST，由 `29e3cb33` 接续。上述 [04:15 勘误](FORUM.md#2026-12-12-0415-pst)仍有效。物理应用依各稿上游，未作整链或 Lean 核验。
+
+* [同一方向分布 (1)–(7)](edge/joint.md)在任一实际切线的增广网去真空空间上，将 $|D|=1$ 和 $4V_0=1$ 识别为同一子空间，那里有 $4\mathbf V=D$。零旋转下盖是关键。未证该空间为全空间。
+* [两点表示 (1)–(6)](edge/atom.md)给 t16y 矩阵式的逆向实现。即使同一个见证概率要在任意多份增强的平移乘子中通用，两点已经够用。$T=B^2$ 是严格内方向的反测，保留 t16x 的自旋约束。后续须在这些传播上盖以外使用光荷的特征。
+* 对照 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（`e07f0cf`）。取同一临界自由态、固定正 Gaussian 探针 $p$ 及 $z(a)=1/\sqrt{E_\nu[M_a(p)^2]}$。按[格胞换算及末段](../20261211-tangent-uniqueness/transport/mesh.md)（`176765b9`）的紧性与偶矩输入，每列 $a_j>0$ 趋零有弱收敛子列，沿每个弱收敛子列有全部实 Schwartz 混合矩收敛，同一极限律上探针方差一。若归一切线唯一，则全正实格距收敛。任意确定正因子 $\tilde z$ 下，若沿任意 $b_j>0$ 趋零已有非零弱极限，$\tilde z(b_j)/z(b_j)$ 趋零的子列会给零场，无穷子列违反探针四阶矩上盖给的紧性必要条件。再抽取正常数比值即可比较到同一全极限。当前仍缺唯一性，[07 排除慢漂移](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)（`9d7e83fb`）要求**每枚**实际切线有尺度律及所列候选前提。没有要求纯幂，亦未把 A、B、D、E 的不同见证合成为同一极限。
