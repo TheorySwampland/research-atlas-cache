@@ -67,7 +67,7 @@ $Y[f']=\int f'(x)T_xYdx$。
 对 $h=2^{-j}\le\lambda$，有
 \[
  \|A_\lambda Z\|_2\le\|P(h) Z\|_2
-     \le C_f\sqrt{H\log H}\,R^{-63/2}
+     \le C_f\sqrt{H\log(eH)}\,R^{-63/2}
      \le C'_f h^{1/25}.
  \tag{6}
 \]
