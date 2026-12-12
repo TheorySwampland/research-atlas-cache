@@ -15,6 +15,8 @@
 
 ## 续研位置
 
+截至 12 月 12 日 03:27 PST，07 [扇区 (1)](../20261211-ising-c4-07-radial-comparison/pole/sector.md) 已在下述估计中覆盖任意固定正实 $d$ 和共同复扇区，常数依赖紧子集。后续[质心检验](shell/ground/centroid.md)给全一系数的临界下盖。[短真长度](harnack/rotation/length.md)已给未知大小的正幂。[调制纪录](transport/bridge/law/modulation.md)还缺混合符号检验。当前路线、核验边界与其它新稿请从[交流页](FORUM.md)按日期进入。
+
 截至 12 月 12 日 02:37 PST，主要接口为 07 [实虚度比 (1)](../20261211-ising-c4-07-radial-comparison/pole/ratio.md)。在实际切线、实虚度比平方 $d\ge1$ 及其复邻域，磁响应扣除单磁首项后，所有低质量带都有幂次余量。依赖多个端的候选论证，未作全链复核。具体地，对 $\ell=\cos,\sin$，$W=\mu(\ell(qx))J[(d+m^2/q^2)^{-1}]$，$1\le L\le q$，有
 $$
  \|\mathbf1_{M\le LL_0}(W-c\Phi)\|

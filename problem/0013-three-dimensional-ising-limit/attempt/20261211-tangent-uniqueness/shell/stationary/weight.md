@@ -1,68 +1,93 @@
-# 允许无穷总质量的单迹插入上盖
+# 一次位置差消去伸缩修正的对角梯度
 
-本页固定题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。用 c4-07 的[条件主稿][slow]、[单倍率上盖][scale]、[局部停留][stay]及[游走测度][radon]，并用 t13t 的[局部平移][translation]、[点插入][point]。这些工作稿与所引上游均保留候选状态。
+采用[支撑外的梯度 (2)–(4)](outside.md)、[对称应力迹核 (1)–(2)](hessian.md)、[磁正时间上盖 (5)](witness.md)，另用 t16x [强入口 (1)][strong]、[逐槽修正 (1)–(2)][velocity]、[弱交换式 (4)][sign]，07 [正高度刚体式 (2) 前][rigid]与 03 [远能量 (1)][far]。均为所列候选输入下的条件证明，固定实际切线，$Q=M_1,\ M=M_2,\ d\mu=\pi(d\xi)M(dy)$。磁二点 $K=g^2$，$K(1)=1$，滑动幂 $1/2<\alpha\le\beta<3/4$，贴壁幂可取 $1<p<3/2$。
 
-## 可用的轨道权
+## 结论
 
-以 $\sigma_s$ 表长度变为 $e^s$ 后重新定场单位的流，$X$ 表实际切线，$\Theta$ 表分离应力的迹，$b_X(r)=\langle\Theta(0)\Theta(r e_3)\rangle_X$。记 $\mathcal U$ 为非尺度协变开集。在上述前提下，若 Comparator C 失败，则可取 $\mathcal U$ 上非零伸缩不变正 Radon 测度 $\mu$ 及非负有界可测函数 $D$，满足
+令 $f,h$ 为实光滑紧支二维面权，不要求支撑分离。置 $\mathcal L=r\partial_r$，$r=|x-z|$，
 $$
-      \int b_X(1)\,d\mu(X)=1,\qquad
-      \int D(X)^p\,d\mu(X)<\infty\quad( p\ge p_0 )
-                                                               \tag{1}
+ \mathcal Z(f,h)=E[V(f)V(h)]
+      -\tfrac14\iint f(x)h(z)\mathcal L^2 K(r)\,d^2x\,d^2z .
 $$
-其中 $0<p_0<1$。给定任意固定 $C<\infty$，有
+这是 t16x [单窗判据][sign]中的二次差。用 $B_t^x=D u_t^x$ 表高 $t$ 磁点预测的物理梯度，取
 $$
-           \sup_{|u|\le C} D(\sigma_{u}X)\le C' D(X).
-                                                               \tag{2}
+ \begin{aligned}
+      C_i(t,f)(y)&=\frac1t\int f(x)(y_i-x_i)B_t^x(y)\,d^2x ,\\
+      W_i(h)(y)&=\int h(z)(y_i-z_i) S(z,y)Q(dz).
+ \end{aligned}
 $$
-对位置 $x$、长度 $r>0$，$\partial^k\Theta(x)$ 在球 $B_{2r}(x)$ 外的全部配对可用只读 $r<|y-x|<2r$ 的中心化翻号偶读数 $Z_{x,r,k}$ 实现，并有
+第二式在位置紧片上一次绝对可积，且
 $$
-    \boxed{\qquad \|Z_{x,r,k}\|_\infty
-                  \le C_k r^{-3-|k|}D(\sigma_{\log r}X).\qquad}  \tag{3}
+ \boxed{\begin{aligned}
+      &\|\mathbf1_{|y|\le R} W(h)\|_{L^2(\mu)}
+                    \le C R^{3/2}g(R)\|h\|_{L^2(d^2z)}
+                           &&(\operatorname{supp}h\subset B_R),\\
+      &\mathcal Z(f,h)=\tfrac12\lim_{t\downarrow0}
+                       \int C(t,f)\cdot W(h)\,d\mu .
+ \end{aligned}}                                                       \tag{1}
 $$
-特别是去掉 $r$ 的显式量纲后，在每个固定尺度上的代表上盖对 $\mu$ 可积且积分上盖与尺度无关。只对至少有一枚迹的配对使用，不能由此平均任意无迹应力。
+特别在非固定切线上，原始磁插槽的交换差只使用 $V$ 在各自支撑外的梯度。不能把两个未加位置差的全局梯度放到同一个二次空间。[三位置稿](triangle.md)另将 $C$ 换成只用原面两点核 $k$ 的级数。
 
-## 从原格路径长度到权
+## 二次闭合
 
-若有伸缩不变概率给 $\mathcal U$ 正质量，取其在 $\mathcal U$ 上的限制并按 (1) 归一，$D=1$ 即够，(3) 为[点插入 (1)–(2)][point]。下文设所有不变概率均集中在尺度不动点集。此时任何 $\tau>0$ 均满足[单倍率稿 (P)][scale]。沿用[游走测度 (3)、(6)][radon]的 $\tau,\mathcal P,d_h(X)$，其中 $d_h(X)$ 为 $\mathcal P$ 中归一分离磁矩在第 $h,h+1$ 步的最大变差。令
+用[局部梯度稿 (2)](outside.md)的单环 $V_d^q$，$q(v)=|v|^2\chi(v)$ 为固定二幂分割模板。令
 $$
-  D_0(X)=\sum_{h\in\mathbb Z}e^{-c|h|}d_h(X),\qquad
-  D(X)=\sup_{0\le u\le\tau}D_0(\sigma_u X).
+       W_{d,i}=y_i D V_d^q(h)-D V_d^q(z_i h).
 $$
-$c>0$ 充分小，取在[单倍率稿末段][scale]允许的指数中。[游走测度 (5)–(6)][radon]对小的固定 $c$ 仍给 $\int D_0^{p_0} d\mu_0<\infty$，其中 $\mu_0$ 是连续时间平均前的 $\sigma_\tau$ 不变测度。使用该稿强版的 $p_0<1$。$D_0(\sigma_{j\tau}X)\le e^{c|j|} D_0(X)$。定义 $D$ 后立即有 (2)，且由紧时间上的连续性可测。
+对每个 $R>0$，各档在 $B_R$ 上有上盖
+$$
+       \|\mathbf1_{B_R} W_d\|_{L^2(\mu)}
+        \le C\sqrt d\,g(d)\|h\|_2
+            \begin{cases}
+                R,& d\ge R,\\
+                d(R/d)^{3/2-p},&d<R ,
+            \end{cases}                                              \tag{2}
+$$
+仍取 $\operatorname{supp}h\subset B_R$。$d\ge R$ 用原来的全局梯度界。$d<R$ 时，把输入 $z$ 和输出 $y$ 分成边长 $c d$ 的方片。两片中心距离除以 $d$ 后与一取大，记作 $b$。未乘位置差前，每个片对上的二次算子范数上盖为 $C\sqrt d\,g(d)b^{-3/2-p}$，见[局部梯度稿 (2) 的逐片证明](outside.md#单环的远片)。在两片中各减去输入片中心坐标，多付 $C b d$。对固定片求和到 $b\lesssim R/d$，费用为 $C d(R/d)^{3/2-p}$；二维离散 Young 即得 (2)。按 $d$ 求和使用 $\alpha>1/2,\ p>\beta$，得到 (1) 首行的上盖，且 $\sum_d W_d$ 在每个位置紧片的二次空间绝对收敛。
 
-为使 (1) 对 $D$ 成立，需排除在两次离散观测中间的大幅摆动。由[单倍率稿 (8)][scale]对 $\mathcal P$ 中每枚磁矩 $M$，
-$$
-     \sup_{|u|\le 2\tau}|\partial_u M(\sigma_u X)|\le C D_0(X).
-$$
-故 $\sup_{0\le u\le\tau} d_h(\sigma_u X)\le C D_0(\sigma_{h\tau}X)$。由 $p_0<1$ 的次加性和 $\sigma_\tau$ 不变性，
-$$
-     \int D^{p_0}\,d\mu_0
-     \le C\sum_h e^{-p_0 c|h|}\int D_0^{p_0}\,d\mu_0 <\infty .
-$$
-(2) 允许如[游走稿末节][radon]先作时间平均再归一。由 $D$ 有界得 (1)。这一步不以总质量有限为条件。
+## 恢复积分核
 
-## 贴壳代表的上确界
+记 $W_*=\sum_d W_d$。在离 $\operatorname{supp}h$ 正距的有界开片上，由[支撑外稿 (3)–(4)](outside.md)与[对称核 (2)](hessian.md)，$W_*=W(h)$。还须排除支在 $y=z$ 的分布。
 
-[单倍率稿][scale]证明 (1) 时实际先控制了更强的量
+先证 $W(h)$ 的一次绝对可积性。限 $y,z$ 在某一固定紧集，距离 $s\le|y-z|\le2s$，$s$ 充分小。用边长 $s/8$ 的小片对分开两位置，每对按所在位置、长度 $s$ 取正磁窗 $H'$ 作参考。以 $H$ 为原来的固定正参考，$b(y)=D_y^{H'}u_H$。由[两段估计 (4) 后][wall]和贴壁衰减，$b(y)\le C s^p$。参考换元给
 $$
-    A(X)=\sup_{\|\psi\|_{C^6}\le1}
-          \|E[\Theta(\psi)\mid\mathcal F_X(Q_4^c)]\|_2,
-           \qquad \operatorname{supp}\psi\Subset Q_1^\circ .
+    |S^H(z,y)| Q^H(dz)M^H(dy)
+       = b(y) |S^{H'}(z,y)| Q^{H'}(dz) M^{H'}(dy).
 $$
-条件期望指该稿中光滑窗的外侧代表。具体在该稿 (7) 后的峰值选择，取 $t=0$，给出 $A(X)\le C D_0(X)$。这比仅用 $\sqrt{b_X(1)}$ 的上盖更适于本处。按固定小倍 $a$ 缩放，使稍大的 $Q_{4a}$ 仍在 $B_{1/10}$ 内。由开壳条件独立，$\psi(\cdot/a)$ 的上述外侧代表 $Z$ 可在该小球内一枚壳上读取，有
-$$
-       E|Z|\le C D(X)\|\psi\|_{C^6}
-$$
-由 (2) 和应力换元得到。对单位球外任意可积 $G$，[局部平移 (1)][translation]遂使 $\langle\Theta(\psi((\cdot-z)/a))G\rangle_X$ 在 $z=0$ 附近的任意固定阶导数满足同一上盖乘 $C_k E|G|$。零阶用区域相对密度上盖。
+现在以 $s$ 为长度单位，右端除 $b$ 后三份的换元因子依次为 $s,s g(s),s^{-1}$，首个 $s$ 来自二次模板和应力层。其余单位档的积分取期望有统一上盖，用[对称核 (1)](hessian.md)在 $\sigma_{12}$ 的二次界及总质量上盖。乘位置差 $O(s)$，再计入 $O(s^{-2})$ 对，整档至多 $C_h s^p g(s)$。故一次绝对可和。在固定互隔紧片上直接用原来的 $\sigma_{12}$ 即可。
 
-最后用 $\delta_0=[\chi(s)(s_+)^7/7!]^{(8)}+q(s)$，其中 $\chi$ 为原点邻域恒一的紧支光滑截断，$q$ 光滑紧支。三坐标张量积把点配对化为有限个 $C^6$ 窗的平移导数，先取光滑逼近，使用上一段的再高一阶界。故点及其导数在外端 $L^1$ 单位球上一致受 $C_k D(X)$ 控制。按[点插入 (2)][point]取外侧的任意薄壳代表，用一次相似换元即证 (3)。
+再将 $h$ 分到边长 $\delta$ 的格片。对每片只把 $y$ 在其三倍加宽中的部分留作误差，余下已两位置分离。$W(h)$ 的误差在一次范数趋零，由刚证的绝对可积。$W_*$ 的误差在二次范数至多 $C\delta^{3/2} g(\delta)\|h\|_2$，将 (2) 的求和版平移到每一片后用有限重叠。这里可用有界可测窗，因逐片算子本已在面积二次空间有界。于是 $W_*=W(h)$，且 (1) 首行成立。
 
-同一论证允许把切线上的任何固定分离配对中一枚迹换成 (3)。可测性只需求到标量配对层次。分离应力可用局部截断和有限窗极限，给定整面时用可数柱函数生成的有穷分割作条件化，再令分割递增。均值用可测概率核计算。有界代表的最优范数也可由外区可数稠密柱测试的对偶上确界读出。没有使用逐 $X$ 任选的代表在另一枚切线上的可测对应。
+## 二次差
 
-[slow]: ../../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md
-[scale]: ../../../20261211-ising-c4-07-radial-comparison/orbit/trace.md
-[stay]: ../../../20261211-ising-c4-07-radial-comparison/orbit/length.md
-[radon]: ../../../20261211-ising-c4-07-radial-comparison/orbit/average.md
-[point]: ../../../20261211-conformal-locality/local/point.md
-[translation]: ../../../20261211-conformal-locality/local/translation.md
+对 $V(h)$ 及 $V(z_i h)$ 暂用有限环带和 $V_*$。固定 $t>0$，真面梯度配对给
+$$
+ \begin{aligned}
+ &\tfrac12\int C(t,f)\cdot
+                (y\,D V_*(h)-D V_*(z h))\,d\mu\\
+  &\qquad =
+      \left\langle\frac1{2t}\int f(x)L_{|y-x|^2}u_t^x\,d^2x,
+                         V_*(h)\right\rangle\\
+  &\qquad\quad+
+      \tfrac12\sum_i\big(
+        \langle\partial_i P_t\xi(x_i f),V_*(h)\rangle
+         -\langle\partial_i P_t\xi(f),V_*(z_i h)\rangle\big).
+ \end{aligned}                                                        \tag{3}
+$$
+确实 $(y-x)\cdot(y-z)=|y-x|^2+(y-x)\cdot(x-z)$，且 $L_{y_i-x_i}u_t^x=t\partial_i u_t^x$，$\partial_i$ 为移动支撑的导数。先在 $y$ 的大圆盘上作截断，再由[强入口证明末段][strong]及仿射刚体式去掉。核对大圆盘上的误差也可用下段。
+
+对 $0<t\le t_0$ 及 $R$ 充分大，
+$$
+       \|\mathbf1_{R<|y|<2R} C(t,f)\|_2\le C_{\epsilon,f} R^{-1+\epsilon}
+                 \qquad(\epsilon>0).                              \tag{4}
+$$
+事实上[磁入口外片 (5)](witness.md)对 $f$ 的光滑非负上盖给逐记录 $C_f R Y_t$，$Y_t$ 任意固定阶矩一致有界。$E M(\{R<|y|<2R\})\le C R^{-4}$ 由[远能量 (1)][far]，参考总质量有各阶矩，故 Hölder 插值即得。由 (2)，在 $W$ 端即使只取部分和，大环上的二次范数也至多 $C_h R^{3/2}g(R)$。取 $\epsilon<\alpha-1/2$，远环乘积绝对可和。紧片上 $C(t,f)$ 在固定 $t$ 时二次可积。于是可在 (3) 左边让所有环带恢复，右边由 $V_*\to V$ 的二次收敛传递。
+
+最后送 $t\downarrow0$。右边首项由[强入口 (1)][strong]得到 $E[V(f)V(h)]$，仿射项中 $\partial_i P_t\xi(f)\to \partial_i\xi(f)$ 于二次空间。按[逐槽修正 (1)][velocity]，$E[\xi_x V_z]=-\mathcal L K(|x-z|)/2$。仿射项再作用 $(x-z)\cdot\nabla_x/2$，合为 $-\mathcal L^2K/4$。作为位置分布也成立，因为 $\mathcal L^j K(r)=O_j(K(r))$ 对 $j=1,2$ 成立，且 $r^2K(r)\to0$。这给 (1) 次行。
+
+[strong]: ../../../20261211-ising-kac-fold/generator/strong.md
+[velocity]: ../../../20261211-ising-kac-fold/generator/velocity.md
+[sign]: ../../../20261211-ising-kac-fold/generator/commutator.md
+[rigid]: ../../../20261211-ising-c4-07-radial-comparison/ground/coordinate.md
+[far]: ../../../20261211-ising-c4-03-even-channel/plane/energy.md
+[wall]: ../../../20261211-ising-c4-05/energy/measure.md

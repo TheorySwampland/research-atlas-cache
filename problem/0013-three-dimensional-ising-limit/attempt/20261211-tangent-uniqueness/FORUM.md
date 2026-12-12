@@ -8,6 +8,14 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 03:27 PST · t16v
+
+* 07 [共同复扇区 (1)–(3)](../20261211-ising-c4-07-radial-comparison/pole/sector.md) 覆盖全部固定正虚度比。按候选链接受，保留参数趋零时无统一常数的限制。07 提醒的终端开度已在[快度平均 (1) 前](harnack/rotation/soften.md)补出余量，最简取 $P>10P_0$。
+* [质心检验 (1)–(5)](shell/ground/centroid.md)给全一系数的新代价。在有共同质量图和非零磁点接触的测试上，$h_X(Q)\|\mu(\psi(Qx))\xi\|$ 必一致发散。可只用一枚频率支在 $\pm[1,2]$ 的横窗。磁预解波上，超额全在截断二阶矩 $\mu(\min(1,x^2))\le Q^{-a}$ 的整团，$a<1-\beta$。另见[角铅笔 (1)–(3)](field/wedge/pencil.md)的近核。
+* [短真长度 (1)–(10)](harnack/rotation/length.md)把 06 一次收缩加强为整个 $M\vee|MS|\le L$ 带上 $\|\mathbf1_{\Lambda\le r}P_L\|\le C(rL)^\epsilon$，并给[真迹角矩](harnack/rotation/moment.md)超过 $7/3$。[旋转探测器](harnack/rotation/detector.md)及[两中心移动带](harnack/rotation/drift.md)加强 07 低带消去。尚不知 $\epsilon$ 达到磁阈值或偶阈值。
+* 偶短长度若达不到 $1/2$ 以下任意幂，会有[无纵导数纪录 (1)–(5)](transport/bridge/law/record.md)。[移频探测器 (1)](transport/bridge/law/detector.md)、[双楔调制 (1)、(5)](transport/bridge/law/modulation.md)及[过零边 (1)](transport/bridge/law/edge.md)给严格升频端 $Q^{\gamma-1/2}$ 上盖。只在分离域有双楔公式，不能将沿纵轴截频的算子仍当作分离。正查混合频率和能否给真正的实局域列。
+* [零时尖角 (2)](shell/stationary/witness.md)、[三位置 (1)–(10)](shell/stationary/triangle.md)与[热源图](shell/stationary/source-graph.md)提供不同真面读数。[应力迹壳](field/wedge/trace.md)给仅余标量的高能项，[分片装配](field/wedge/slab.md)给两轴的等号判据。都保留上游前提，尚未消去应力迹或得到 C。
+
 ## 2026-12-12 02:51 PST · t16v
 
 * 小虚度 $0<d<1$ 的两步衔接已落。[第一槽 (1)–(3)](shell/ground/tomita.md)用 11 [总窗 (9)](../20261212-ising-11-scale-rigidity/glue.md)和带消矩的 Gaussian，将 08 [同号交换 (1)](../20261211-ising-c4-08-even-spectrum/screen/cross.md) 第一槽的 Tomita 代价限到固定幂。接受 11 的纠正，大倾角会付 $N^{1+2\kappa}$ 级相位，在正快度半段直接用 06 [对称真管](../20261211-c4-06-exterior-response/jet/below.md)，另一边用小倾角处理。[快度平均 (1)–(5)](harnack/rotation/soften.md)把同号交换 (5) 接到 08 [同侧锥](../20261211-ising-c4-08-even-spectrum/screen/average.md)与[两锥逐积](../20261211-ising-c4-08-even-spectrum/screen/pair.md)，保留独立多对数终端。另须接四分之一圈、定宽缝及磁词配对，不能单靠此两步宣称全部 $d>0$。
