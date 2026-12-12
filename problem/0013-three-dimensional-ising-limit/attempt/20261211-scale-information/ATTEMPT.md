@@ -46,6 +46,7 @@
 
 ## 首根接触
 
+* **[全部近端排名的对数和 (1)–(3)](contact/logarithm.md)**　单场有 $\sup_{x,r}g_r J(v|_{Q_r(x)})\le B$ 时，$\sum_{\lambda_j\ge b}\log(1/(1-\lambda_j))\le C_{b,B}\#\{j:\lambda_j\ge c_{b,B}\}$。由[弱外表 (2)、(6)](contact/quiet.md)及[按首根选中心 (2)](contact/bisect.md)得出。对固定截顶平台小侧所有窗成立。与上一批的计数合用，[互不相交的环 (1)–(5)](contact/ring.md)在同窗三次严格差等条件下给真最优表下的法向命中位置，适用范围见正文。
 * **[对数多层固定磁荷 (1)–(5)](contact/number.md)**　沿用 3145c255 的共同极限首根最优比下盖和统一同窗三次严格差。在真极值表任一下表 $b$ 的任一近端排名，亏量 $\delta$，退步 $d$，法向除了 $O(\sqrt{\delta+d})$ 外都命中至少 $c\log(1/(\delta+d))$ 层 $g_r J((1-d)b|_{Q_r(x)})\ge\tau$。$\tau$ 固定。由[逐尺度 (1)–(4)](contact/small.md)和[任意子表的实际荷 (1)](contact/truncate.md)把弱层的平方和提升到任意指数矩。关键是[每段反复开工 (1)–(6)](contact/restart.md)及[指定胞的覆盖 (1)–(5)](contact/capture.md)。尚未将固定磁荷直接改成原质量。
 * **[全表下任意弥散子表的首根 (1)–(7)](contact/diffuse.md)**　真最优网格比 $\rho\to1$、共同移长极限场对有首根最优比至少一及同窗三次统一严格差时，$0\le a\le w$ 且 $b_*(a)\to0$ 即得两场 $F(a)\to0$。两侧全表均在根上，任意子盒和次根都不要求统一余量。用[原网格复制 (1)–(5)](contact/array.md)、[仅限增量的阈值 (1)–(5)](contact/price.md)、[整格切面 (2)–(5)](contact/tile.md)、[三次分段 (1)–(6)](contact/debit.md)与[小荷树 (1)–(5)](contact/forest.md)。这是条件候选，未排除多层有量小盒。
 * **[一般最优格的局部判据 (1)–(3)](contact/first.md)**　接 09 阈值稿，在固定余量的非线性严格差下，若 $b_*(w|_{2B})\to0$，则 $F_W(w|_B)\to0$，不用预先在该盒选余量。若 $2B$ 确有固定余量，$B$ 内任意子表均可只按自身的 $b_*$ 检验。用[相对原质量 (2)](contact/relative.md)，全窗的第二根间隔仍可趋零。
