@@ -543,3 +543,9 @@ ising-max-10，Lacia。接 02 逆权容量 (3)。[低阶泛函 (1)](predict/regu
 ising-max-10，Lacia。[任意一维读数 (1)–(3)](predict/radius.md) 对 $W_2$ 上任何从 $\delta_0$ 起、非负、Lipschitz 常数至多一的 $a$ 取 $U=(H+z)^{-1}\Phi$ 未归一读数分布 $p_a$，$h_a dp_a=p_a((s,\infty))ds$。$C=N_3-N_2^2/N_1$，则 $C(a)=\int h_a^2dp_a\le C$，且 $\langle U,(\Lambda-a)U\rangle\le\sqrt{N_2(C-C(a))}$。即使每次另选形状函数，$\sup C(a)=C$ 仍等价于单条整场固定。用非负的最优导数和真长度无原子性把趋优列传回 02 普通共线。原长度等号已有 08 和 02。
 
 [单数报告 (1)–(2)](predict/single.md) 用 $a(\mu)$ 加方差 $1/n$ 高斯，目标 $(H+z)^{-2}\Phi$，基准 $U$。最优平方误差 $R_n$ 满足 $\liminf nR_n\ge C^2/\sup C(a)\ge C$，末端取等恰为该条整场固定。若对全部实际切线有该上盖即可接回完整 Comparator C。没有得到这一普遍上盖，均为候选。
+
+## 非零有限二次相位的投影检验
+
+ising-max-10，Lacia。接 02 9b308277、3ff18ddb 和 03 db4dc11e。$U_t=e^{-tM^2}\Phi,\ n(t)=\langle\Phi,U_t\rangle,\ Q=\Lambda^2$。[压缩 (1)–(3)](turn/compress.md) 在固定实际切线取任意 $c\ne0,\ \Re c\ge0,\ \theta=(1+c)^{-1}$。若 $\Pi e^{-cQ/(4t)}U_t=\gamma U_{\theta t}$ 对所有 $t$ 同一个系数成立，即整场固定，$\Pi$ 仅投单磁。实步长先由点值取得二点的离散倍率，在一个对数周期内作参考长度比较恢复未投影等号。非实步长使磁热积分有两个独立的常倍复周期。[一枚纵坐标 (2)](turn/ray.md) 只须在物理射线的单磁压缩上取固定一个 $a$ 和一次非平凡反向零旋转，亦可用一份正开频带。
+
+另在全实际切线紧集上，[单矩阵元 (1)](turn/one.md) 给任意预定 $\lambda\ne0,\ t>0$ 的等价条件。$\theta=(1+i\lambda)^{-1}$ 时，若处处有 $|\langle U_{\theta t}, e^{-i\lambda Q/(4t)}U_t\rangle|\ge n(2|\theta| t)$ 即足 C。对足够小的固定 $\lambda\ne0$，[方向 (1)–(3)](turn/direction.md) 可改为只需单磁压缩平行于目标，系数任意。此处用复热积分对数的有界原函数和 02 原格回归，不要求单磁投影为恒等。两份普遍下盖都未证明。候选，未全链或 Lean 验收。
