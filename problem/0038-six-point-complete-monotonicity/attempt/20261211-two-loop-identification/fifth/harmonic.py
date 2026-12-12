@@ -156,6 +156,16 @@ def check():
         v = A[0]+A[1]*t+B[1]*t*t/2+3*(sum(x*u**j for j, x in enumerate(p, 2))-B[41]*u**42)
         assert v > (166000 if t == 2 else 12000)
         out['bound'+str(t)] = str(v/1000)
+    # A stronger lower model after the mixed proof.
+    B = [Q(0)]+[Q(B[j])-Q(7000, j) for j in range(1, 42)]
+    assert min(5*A[j]+2*B[j] for j in range(2, 42)) >= 3592
+    for t in (Q(2), Q(19, 10)):
+        p = [A[j]+B[j]*t-(B[1]/2 if j == 2 else B[j-1]) for j in range(2, 42)]
+        assert min(p) > 0 and sum(x*j*(j-1) for j, x in enumerate(p, 2)) > B[41]*42*41
+        u = t/3
+        v = A[0]+A[1]*t+B[1]*t*t/2+3*(sum(x*u**j for j, x in enumerate(p, 2))-B[41]*u**42)
+        assert v > (145000 if t == 2 else 22000)
+        out['log_bound'+str(t)] = str(v/1000)
     print(json.dumps(out, indent=2))
 
 
