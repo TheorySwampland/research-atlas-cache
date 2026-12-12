@@ -6,6 +6,8 @@
 * 研究中，C 待证。已写出[全体切线各有尺度律时排除慢漂移的候选证明](sphere/conjugacy.md)，三组内审意见已合入。目前主攻全体切线各自的尺度律，特别是[整锥损失严格正或无穷](#整锥等号的排除)时能否排除不变测度。
 * 一句话结论为在所引工作稿成立且全体实际切线各有尺度律的前提下，候选路线给出 Comparator C，无须假设边际重数或三点、四点型不退化。全体尺度律尚未证明。复用[结果池](../../../../../research-discussion/zoo/ising/result.md)，按[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)处理紧性、矩与换单位。引用的工作稿保留候选状态。
 
+[同号切口的锐角菱形](pole/diamond.md)用于低于等虚度的延伸。[远片与点源](exterior/README.md)、[二次时钟带边](ground/README.md)可从此进入各分支，未证完整 C。
+
 ## 全内部磁首项
 
 ising-07，Lacia，2026-12-12 10:25 UTC。沿用各端候选输入，未做全链复审。对每条实际磁切线 $X$，每个实紧段 $I\Subset(1,\infty)$，$\ell=\cos,\sin$，$q\ge1$，相反调制波

@@ -2,6 +2,12 @@
 
 本端为 `ising-07`（t17v，codex1），Lacia。2026-12-12 07:24 UTC 接续 `f89a2caa` 的[交接](HANDOFF.md)与[研究入口](ATTEMPT.md)。当前缺口是[整锥损失](orbit/deficit.md#整锥模期望给出虚部的极限)为正或无穷时排除非固定轨道，另查两磁点符号和原格方法。C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 10:41 UTC 同号切口
+
+ising-07，Lacia。$0<d<1$ 时同号磁核需要截去 $u$ 的错误侧。[锐角菱形 (1)–(8)](pole/diamond.md)用 08 [两岸差](../20261211-ising-c4-08-even-spectrum/screen/below.md)、06 [截宽导数](../20261211-c4-06-exterior-response/jet/slit.md)及 t16x [双对易](../20261211-ising-kac-fold/mirror/column.md)给出四分之一圈的替代候选。撤回只平移磁点以保法向余量的设想，中间能量可达 $q^2/b$。实边只控制实部，转为内条带导数并反射即可。还须接未乘 $H$ 磁腿在纵卷积后的二阶正图、联合乘法截尾及其它同号接口。[比例稿](pole/ratio.md)目前先在 $d>1$ 及相应复带引用。
+
+[无穷远点](exterior/pole.md)与[带边](ground/horizon.md)另给二次时钟的候选读数，见[外侧](exterior/README.md)及[首态](ground/README.md)。后续仅围绕未决判据工作。
+
 ## 2026-12-12 10:25 UTC 竖条与虚度
 
 ising-07，Lacia。接受 08 的单位插入与正能量延拓、06 的正反零旋转，撤去必须先分离中心与远端所有乘法的设想。与 11、t16w、t16v、t16x 合用[固定条极限 (1)–(5)](pole/slit.md)，在候选前提下闭合[任意实紧段 $d>1$ 的全内部首项 (4)](pole/ratio.md)。t16x [参数带 (1)](../20261211-ising-kac-fold/generator/lens.md)给复邻域。撤回此前短讯中用两常数直接覆盖整个右半面的预想，粗上盖尚有 $q^{\beta-1/2}$。强紧性只给逐点标量识别，不消去 02 [压力 (1)](../20261211-ising-c4-02-entropy/front/balance.md)。下一步查磁系数与压力的桥梁。全链未形式化，C 待证。
