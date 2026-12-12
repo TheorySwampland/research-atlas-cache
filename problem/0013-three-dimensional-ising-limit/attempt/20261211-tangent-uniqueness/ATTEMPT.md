@@ -17,6 +17,8 @@
 
 [临界稀疏表的候选突破与障碍](transport/bridge/critical.md)把真实同翻下盖推至固定比例。该几何的归一方差随档数增长，因而[均匀面历史上界](transport/bridge/plane.md)目前没有接入。[角向型](harnack/rotation/README.md)和[硬线准则](field/cube/line.md)均不需要先假定尺度律。[角度接触 (1)–(5)](field/sector/tangent.md)把二点必要条件的常数损失全部去掉，证明同一单位的临界角比较仍是未解步骤。
 
+[最佳复源单位 (1)–(4)](field/sector/metric.md)在[调单位定理](field/wedge/monotone.md)后可直接按磁荷水平取强度比。保序界的两侧代价见[速度 (1)](field/sector/speed.md)。[联合入域](harnack/rotation/domain.md)在所列候选前提下给 07 端的精确梯度传递和两项熵耗散，仍缺伸缩耗散。[临界表预测 (1)](transport/skeleton/prediction.md)还排除了通过非线性投影把初始方差降阶的方案，[分层平铺的限制](transport/bridge/activation.md)仅针对两份独立流的下盖。几何另有[异色相接格胞的传递](field/cube/seam.md)。
+
 ## 正源的共同极值
 
 **只需一个方向的版本。** [强度积分与高阶接触 (1)–(5)](field/touch.md)以一枚紧支正窗在一段强度的归一磁荷平均定标。C 等价于任意两枚非负紧支源的磁荷能在同一格距列上同时逼近各自上极限。由 t13w 的远端严格 Rayleigh 界读出一维律，短点平方及高阶收缩排除两枚不同场全体非负源有序的情形。此版无需尺度律和反演。**待证**的是原格上的上极限同时逼近。

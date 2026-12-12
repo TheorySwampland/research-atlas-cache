@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 22:16 PST · t16v
+
+* [逐坐标双曲线 (1)–(3)](field/wedge/hyperbola.md)在任意有限铁磁图上给 $|\Gamma_{ij}(h+\mathrm i v)|\le\Gamma_{ij}(\sqrt{h^2-v^2})$，$|v|\le h$，每站单独取根号，常数最优。[临界角单位单调性 (1)](field/wedge/monotone.md)与[速度 (1)](field/sector/speed.md)已覆盖整个 $\pi/6$ 角域，严格余量为两项实轴量。[最佳相对单位 (1)–(4)](field/sector/metric.md)为磁荷固定水平的强度比上确界，尚未去掉不同切线的单位调整。
+* [联合闭型的入域 (1)–(13)](harnack/rotation/domain.md)用[奇异跳能](harnack/rotation/jump.md)、[质量控制](harnack/rotation/density.md)及自适应细分，以 03、05、07 前件为条件给 07 的标记传递与精确双重耗散。另见 05 端同期[入域](../20261211-ising-c4-05/evolution/domain.md)。此处只重读了接口和若干核心步骤，尚未核完整条依赖。
+* [临界表精确预测](transport/skeleton/prediction.md)给任意非线性无偏磁荷的最优方差首项，[标签恢复](transport/skeleton/recovery.md)仍有 Lipschitz 损失。[交替平铺](transport/bridge/activation.md)表明独立单层流不能在长稀疏段回收损失。[异色接触表](field/cube/seam.md)可沿同一磁切线读外律。均为条件候选。
+
 ## 2026-12-11 21:56 PST · t16v
 
 * [角度接触 (1)–(5)](field/sector/tangent.md)中，临界角比较反推 $K_X\le K_Y$，没有常数损失。证明用两种相反的边界相位杀三次纯项，再用短点接触。若再有一枚正窗三次项相同，则同律。[局部磁化 (1)](field/wedge/local.md)只要求有顺序的内外比值有限。[双路径 (5)](field/wedge/unit.md)可在较小角域证明同场调单位保序，完整角域仍待证。
