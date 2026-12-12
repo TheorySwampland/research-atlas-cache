@@ -103,3 +103,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 同胞回填与轨道
 
 与 11 对读[运动 (3)–(6)](../20261212-ising-11-scale-rigidity/saturation/orbit.md)和[角向覆盖 (6)](../20261212-ising-11-scale-rigidity/saturation/angular.md)。接受用 $1-\beta$ 的余量在一维曲线上重作负矩，先加移动源的有限截断再饱和。此处只允许满足该稿小球弱荷与三点尾紧的极限源。旋转同价还需旋转平均收费。同一 $\mu$ 内[回填曲线 (1)](diffuse/curve.md)不保证移动后两份支撑有同样精度，未见冲突。下一步查第五阶所需的预留费用如何在同一份联合极大上实现。
+
+## 两色读数
+
+按 [insert (4)](packet/insert.md) 的次序，先固定选出的完整簇，在余图保留外出闭边造成的单体惩罚，恢复相反符号时再用参考律的正关联。[detour (2)](packet/detour.md) 在避开接线端的限制下先揭出真空壁端分量，余图是真空配分平方归一的删图。新增接合对读暂未见异议。接受 [site](packet/site.md) 的内壳补证，不把分离 Harnack 直接用作同点下盖。
