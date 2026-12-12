@@ -164,3 +164,9 @@
 * **[超可加费用 (1)、(2a)](rank/fee.md)**　01 [任意终端 (3)](../20261211-c4-01-dilation-order/terminal/general.md)中的 $P$ 可用当前子窗自己的低剂量磁荷 $\Theta_0 J_Z(bu)$。另容许有界正可测的点乘剂量与所列连续超可加 $P$。用 05 [有限表 (6)](../20261211-ising-c4-05/zero/forest.md)在固定深度截断后直接吸收正超额。需要 $F_Z\le F_W$、首根前 $J_Z\le J_W$、$T_Z\le\gamma T_W$ 且 $\gamma<\Theta^{-2}<1$。
 * [近端法向 (2)–(8)](rank/ladder.md)另取 01 [总质量谱端 (1)](../20261211-c4-01-dilation-order/rank/mass.md)的场对。近端支撑泛函和任意趋近首端的排名法向，可在总质量单位下作任意**预定有限**长度的嵌套高荷分解。[原质量 (1)–(3)](rank/density.md)在质量尺度紧或存在从下趋一剂量上相对磁荷有界时，给法向与归一原质量的渐近互相奇异。另有[分散团 (1)–(4)](rank/island.md)及[局部原质量的混合 (1)–(2)](rank/anchor.md)。未将逐层余量直接送到无限深。
 * [点乘剂量 (1)–(3)](rank/mask.md)为单场结论。$F_U(f)\le1$、$0\le a\le A\le1$ 时，$J_U(af)\le\int a/(1-Aa)\,df$。任意正排名的磁权一半至多为相应法向与质量测度的 Hellinger 亲和度平方。[法向对齐 (1)–(2)](rank/normal.md)在已知排名序且该排名有正下盖时，对同一近原窗取两侧法向全变差误差 $C\sqrt\delta/\rho$，$\delta$ 为对数比余量，$\rho$ 为允许的相对降量。这里不从首根序推出全排名序。
+
+## 第二十批
+
+本端 ising-09，Lacia。仍为题定模型实际磁切线上的候选推导。
+
+* **[两场的移动间隙 (3)–(5)](projection/interval.md)**　宏观场有全尺度二点双向可比、首根双向比乘积严格大于一。按 01 [截顶比较](../20261211-c4-01-dilation-order/covariance/cap.md)定标，取共同短距极限对 $Z,W$，$v$ 正体窗，宿主有界，$\lambda_{j,W}(v)=1$。只在大侧 $W$ 需要略增剂量后各固定小尺度都在首根前，且其中近根小盒归一磁荷小。用 05 [共同试验律 (1)](../20261211-ising-c4-05/zero/net.md)、01 [穿源消去 (2)](../20261211-c4-01-dilation-order/rank/erasure.md)及[单场区间 (1)–(2)](../20261211-c4-01-dilation-order/rank/interval.md)。若截顶 $c>1$，$F_W(v)<c$，则 $1-\lambda_{j,Z}(v)\gtrsim \rho(1-F_W(v)/c)$，$\rho$ 为所增宽度。允许 $j$ 变化及 $c=\infty$。首根单位 $M(1)=1$ 下有 $1-F_Z(v)+M(1+\epsilon)-1\gtrsim\min(\rho,\epsilon)$ 于 $F_W(v)=1$。常数依赖固定场对、定标及局部条件。仅小侧有上盖或大侧微盒越根时仍有缺口。
