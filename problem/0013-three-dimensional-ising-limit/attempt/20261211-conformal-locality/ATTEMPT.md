@@ -24,6 +24,10 @@
 
 对两条均有尺度律的实际切线，[球壳传递](choice/spectrum/ring.md)与[条件协方差的差](choice/spectrum/residual.md)给出[预解式的割线界](choice/spectrum/pole.md)。若标量偶能量三的重数在极限点局部最小，归一差的极限在该谱点至多有一阶极点。用[两条切线的非零割线](choice/drift/secant/curve.md)得到[三点系数约束](choice/spectrum/resonance.md)。若每条切线各自有尺度律，则[一维消漂](choice/drift/secant/phase.md)给出只需一处维数三偶标量空间至多一维就有 C。重数界及每条切线的尺度律仍待证明。
 
+## 原格的二阶变化
+
+[一步二次式 (1)](choice/beta/step.md)给原格靠近具有尺度律的切线时的一步变化。将线性投影除以两律距离的平方，极限为 $2\pi\log2$ 乘维数三标量的三点型。证明按[无穷远坐标](choice/beta/coordinate.md)、[球面首项](choice/beta/projection.md)、[计数位置](choice/beta/shift.md)、[条件对数恒等式](choice/beta/condition.md)、[换精度](choice/beta/channel.md)及[恢复磁单位](choice/beta/gain.md)组织。[二维情形](choice/drift/normal/sign.md)及[更高维](choice/drift/normal/cubic.md)将其用于消去法向偏离。若所有切线均有尺度律而 C 仍失败，每条切线的维数三偶标量至少二维，且恰为二维者的三点型必须完全为零。尚不能排除这些退化情形。
+
 ## 自由壁与全场选择
 
 主线见[整场判据](choice/selector.md)。[自由壁偶通道的精确三次量级](surface/lower.md)结合半环带的正消息收缩给出[单键与整层位移的标定](choice/front.md)。[逐层恢复](choice/wall.md)把移动自由壁的磁响应相加，得到全格平面窗的全部指数矩，误差有固定幂。尚待解决的是总响应在各个格宽上的选择。

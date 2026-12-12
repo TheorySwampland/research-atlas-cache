@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 17:58 PST
+
+[原格伸缩二阶候选式 (1)](choice/beta/step.md)现给出 $2\pi\log2\,C_X(w,v,v)$，使用[条件二次抵消](choice/beta/channel.md)和[磁单位还原](choice/beta/gain.md)。[二维消漂](choice/drift/normal/sign.md)给若每条切线都有尺度律但 C 仍失败，则任一仅有二维边际偶标量的切线，其三点型必须全零。另有[更高维条件](choice/drift/normal/cubic.md)。无须尺度律的[共面各阶逐边严格性](choice/magnetic/positive.md)及[局部切向响应缩点判据](choice/comparison/ultraviolet.md)已列入[结果索引](result.md)。均为候选。
+
 ## 2026-12-11 17:47 PST
 
 补上[磁矩割线 (1)](choice/drift/secant/tangent.md)、[两条切线的非零方向 (2)](choice/drift/secant/curve.md)，故上一条的三点约束可用于任意两条不同的有尺度律切线趋于重数局部最小点。[一维消漂](choice/drift/secant/phase.md)给出若所有切线均有尺度律但 C 仍失败，则**每条**切线的维数三偶标量空间至少二维。另有[应力法向通量](choice/comparison/flux.md)及[伸缩导数可闭性判据](choice/comparison/generator.md)。候选，均未独立核验。

@@ -30,6 +30,17 @@
 
 用[两律局部范数](choice/drift/secant/norm.md)或[加强版](choice/drift/secant/extension.md)的 $d_i$。[观测精度 (1)、(4)](choice/drift/secant/observe.md)给固定盒报告的一阶比较，[紧性](choice/drift/secant/compact.md)处理有限域归一密度差。[极点界 (1)](choice/spectrum/pole.md)使用前者及[三壳残差 (2)](choice/spectrum/residual.md)。设 $X_i,Y_i\to Z$ 均有尺度律，球壳按各自维数伸缩，径向步长 $L=4$，记 $G_X(z)=\sum_{n\ge1}z^{n-1}E_X[A_0 B_n]$，$A,B$ 为两枚壳内的分离磁窗乘积，分别取翻号偶、正交群平均。则 $(G_{X_i}-G_{Y_i})/d_i$ 在去掉 $Z$ 的径向谱所给的极点后局部一致有界。若 $\dim M_Z$ 局部最小，子列极限在 $e^{3L}$ 至多有一阶极点。按[两条切线非零割线 (1)–(2)](choice/drift/secant/curve.md)取窗口。两律不同，沿子列分离磁矩差商由同一 $0\ne v\in M_Z$ 的[有限部分](choice/spectrum/resonance.md)给出，故 $C_Z(w,v,w')=0$ 对所有 $w,w'\in M_Z$ 成立。此处尚未排除非零核。若每条切线有尺度律且 C 失败，则[一维消漂](choice/drift/secant/phase.md)还给每条 $\dim M_Z\ge2$。用的是不同切线的割线和原格对切线的割线两种比较。
 
+## 原格与有尺度律的切线相近时
+
+取[比较范围](choice/beta/coordinate.md)内的双窗归一场 $P_i,Q_i\to X$，$P_i$ 是原格或有尺度律的切线，$Q_i$ 有尺度律，$d_i$ 是加强局部范数，$v$ 是归一割线给出的径向态。取 $w_i\in M_{Q_i}$ 趋于 $w$。令 $P_i'$ 为伸缩二倍后**重新以双窗定标**的同一原格，$A_Q(P)[w]$ 为 $Q$ 下每单位体积对数密度差与 $O_w(\infty)$ 的配对。[一步二次式 (1)](choice/beta/step.md)给
+$$
+       \lim_i d_i^{-2}\big(A_{Q_i}(P_i')[w_i]-A_{Q_i}(P_i)[w_i]\big)
+                                    =2\pi\log2\,C_X(w,v,v).
+$$
+二次项的近区由[逐格揭示](choice/beta/channel.md)与[增益变动](choice/beta/gain.md)两种不同的条件归一化消去。远区用[球面投影 (5)](choice/beta/projection.md)。应优先复核无穷远态作用在有尾局部函数上的换序，二次比较的条件旧数据及取极限先后。未假设二次坐标在全空间绝对收敛。
+
+若全部实际切线各有尺度律，[局部坐标与法向速度](choice/drift/normal/window.md)结合[二维定号](choice/drift/normal/sign.md)给出只需一处 $\dim M_X=2$ 且 $C_X\ne0$ 即得 C。更一般，若重数局部不变，$K=\{v:C_X(v,\cdot,\cdot)=0\}$ 一维且在 $K^\perp$ 上 $C_X(y,y,\cdot)=0$ 只可能 $y=0$，则[三次型单调函数](choice/drift/normal/cubic.md)也给 C。高维核另需该稿的内部图条件。**未证**的是全体尺度律及实际谱满足这些条件。
+
 ## 自由面与改键
 
 | 适用情形 | 结论与出处 | 待补 |
@@ -48,6 +59,8 @@
 任意实际切线上还可用[非退化四面体形状 (1)](choice/magnetic/shape.md)，固定其余五边，$U=-\kappa_4$ 对第六边 $r=|x-y|$ 满足 $0<-\partial_r U\le -S_2'(r)S_2(u,v)$，无须尺度律。它对带真实磁单位的四点定号，尚未对除以二次方差的无量纲比值定号。
 
 共面时，[逐边公式 (1)–(4)](choice/magnetic/planar.md)给任意偶阶矩及 $(-1)^{m-1}\kappa_{2m}$ 在平面内所有两两距离非减的运动下非增，使用[单流删除与虚场](choice/magnetic/delete.md)。[压强稿](choice/magnetic/pressure.md)给除以强度平方后的压降完全单调性。[真实面偶块 (1)](choice/comparison/block.md)允许 $s$ 大小的面片内所有 $r$ 分离、半径 $O(r)$ 的有界偶扰动同时作用，远处有界测试 $F$ 的条件协方差之和在二次范数中至多 $C\|F\|_\infty(r/s)^\kappa(s/L)^{1+\kappa}$，$L\gg s$ 为分离距离。
+
+[逐边严格性 (1)](choice/magnetic/positive.md)将共面各阶展开的非负号加强至严格正，含共线分离构形，使用[有序删图的零值传播](choice/magnetic/propagate.md)及[避管](choice/magnetic/tube.md)。[边界乘积误差](choice/comparison/product.md)与[缩点判据](choice/comparison/ultraviolet.md)给 $\limsup_{h\downarrow0}h^6 b_X(h)>0$ 时所有散度不恒为零的平面切向响应的伴随域只有零。此结论不适用于未减去真空的通量。
 
 ## 版本说明
 
