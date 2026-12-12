@@ -30,7 +30,7 @@ $$
                    = k^{j'}_y\big((\lambda U_b(f))_{f\in\mathcal F}\big)
                                                                     \tag{2}
 $$
-输出粗字母 $y$。给定原格后，把各细字母的独立性与 (2) 中的私有随机数一起积分，所得即粗格胞的有效核 $\widetilde K_{bR}$. 它只读粗格胞内立方，因为所有目标窗支撑到该内立方边界有固定正距离，且 $b$ 足够大。它的每项概率至少 $m$。由 Jensen、统一 Lipschitz 界及 (1) 得到
+输出粗字母 $y$。给定原格后，把各细字母的独立性与 (2) 中的私有随机数一起积分，所得即粗格胞的有效核 $\widetilde K_{bR}$。它只读粗格胞内立方，因为所有目标窗支撑到该内立方边界有固定正距离，且 $b$ 足够大。它的每项概率至少 $m$。由 Jensen、统一 Lipschitz 界及 (1) 得到
 $$
  E_\mu\sum_y\left|\widetilde K_{bR}(y\mid\sigma)-
                           K^{j'}_{bR}(y\mid\sigma)\right|
