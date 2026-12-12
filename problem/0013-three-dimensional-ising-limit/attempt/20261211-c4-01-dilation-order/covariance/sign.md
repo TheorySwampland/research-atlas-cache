@@ -105,3 +105,23 @@ $$
          C_{ij}\exp\{E+4 C(c,d)\}/M_G(h)^2 .                       \tag{7}
 $$
 事实上 $M_G(i w)\le e^{2 C(c,d)} M_G(i v)$，把 $\log M_G(i(xc+yd))$ 的混合导数在 $[0,1]\times[-1,1]$ 积分即可。混合导数的模至多 $C(c,d)$，用纯虚场协方差的非负级数。配合[有号管](../angle/consequence.md)得 $R_G(h,w)\ge M_G(h)e^{-2C(c,d)}$，代入 (6)。若 $h\ge0$，还有 $R_G(h,w)\ge1$ 无须指数代价，由[鬼点稿 (4)](ghost.md)在固定 $w$ 时 $M_D(i w)^2\ge0$ 直接可见。使用 [c4-09 的实场模比较](../../20261211-ising-c4-09/coefficient/minimum.md) 可在 $h\ge0$ 时进一步给 $R_G(h,w)\ge M_G(h)$，且 (5) 可用任意 $w$ 满足 $|w|\le v$。
+
+## 保留实磁场损失
+
+由 [09 端加鬼比较 (1)、(4)](../../20261211-ising-c4-09/mixture.md)，在 (2) 下有
+$$
+       \frac{R_D(H,v)}{M_D(H)}\le
+       \frac{R_G(H,v)}{M_G(H)} .
+$$
+代入 (1) 的最后一行，按同稿 (4) 即得
+$$
+       |\Gamma_{ij}^G(h+i w)| R_G(h,w)^2
+            \le [\Gamma_{ij}^G(H)+C_{ij}-G_{ij}] R_G(H,v)^2.
+$$
+所以 (3) 的第二项还可加强为
+$$
+     |\Gamma_{ij}^G(h+i w)|
+               \le\frac{\Gamma_{ij}^G(H)+C_{ij}-G_{ij}}
+                             {(1-2A-B)^2}.                         \tag{8}
+$$
+条件 (2) 的端点由连续性。以实际切线上的非负探测窗求和时，分母与探测站无关，故同一加强成立。
