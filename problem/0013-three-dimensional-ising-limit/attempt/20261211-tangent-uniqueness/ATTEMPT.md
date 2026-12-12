@@ -9,6 +9,10 @@
 
 [基础估计与核验边界](REFERENCE.md)给模型、强度换算、准确前提和证明位置。[两格输运](transport/README.md)分开记录三种足够的共同量及已有构造能达到的强度。[径向传递](shell/README.md)列出一枚切线上的三个等价检验。[动力学与矩商](transport/clock.md)包含独立的全律等价判据。另见[镜奇投影及磁荷比](defect/README.md)、[周期柱谱](harnack/pillar.md)和[磁窗选择](field/README.md)。其他方向由[标题索引](INDEX.md)和[四端交流](FORUM.md)进入。当前仍缺原模型的选择步骤。
 
+## 二次位置首态
+
+[首态判据与依赖](shell/ground/README.md)将 C 化为真面二次位置生成元的非真空首态 $v$ 在自伴推进 $J_1$ 与平移导数 $\partial_1$ 上是否取到 Cauchy 等号。若只知道二者作用在 $v$ 上成比例，[零动量分时比较 (6)–(7)](shell/ground/ratio.md)强制正确比例，由[两半径首态 (3)–(4)](shell/ground/selection.md)接回全部磁矩。未经这项假定，已得全切线一致的小半径首态平均识别，见 07 [磁归一](../20261211-ising-c4-07-radial-comparison/exterior/record.md)与本端[强局部性](shell/ground/compact.md)。尚缺在半径一处达到等号。全程只用尺度换元，未要求原格纯幂定标。
+
 ## 新的选择问题
 
 * **非尺度轨道。** 07 端[球面共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)是一条条件证明，各实际切线若各有尺度律即可得到 C。10 端[单边判据](../20261211-ising-c4-10-replica-coupling/plane/ratio.md)只需每枚切线单独控制面迹递增测试的相反伸缩响应。本端[单迹与 Gram 恒等式](shell/stationary/README.md)采用 03、05、07 各端的前提，研究排除非尺度轨道所需的正性。上述长链未独立核完。

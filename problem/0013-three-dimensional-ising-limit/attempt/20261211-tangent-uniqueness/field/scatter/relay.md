@@ -135,3 +135,40 @@ $$
 [split]: ../sector/split.md
 [satellite]: ../sector/satellite.md
 [affinity]: affinity.md
+
+## 用实荷缺口代替方差
+
+在 (7) 的条件下记 $p=f+g$，对任意 $s_0>0$ 有
+$$
+    \boxed{\quad
+        H^2(\bar\rho_U,\bar\rho_V)
+         \le C\left[I-\frac{Q(s_0 p)}{s_0}
+                  +\delta I\left(1+\log^+\frac{B_0}{I s_0}\right)\right].
+       \quad}                                                        \tag{8}
+$$
+此处只要实轴读数存在并有固定盒上盖。因而即使 $p$ 所看方差很大，实轴在弱剂量上接近线性也足够。
+
+高端同 (7)。在 $0<s\le s_0$ 上，令 $m_i(s)=m_i(sp)$，$I_i=m_i'(0)$，$i=U,V$。用[反向转动 (4)](../sector/curve.md)和 GHS 的逐项符号，
+$$
+       \int\frac{2u}{(1+u)^2}\,d\nu_{i,s}(u)
+              \le\frac14[m_i(s)-s m_i'(s)-s^2 m_i''(s)] .
+$$
+两标都适用，因为正标磁化的二阶源导数非正，远标按实轴极限传递。右侧按 $ds/s^2$ 积到 $s_0$，给
+$$
+               \tfrac14[I_i-m_i(s_0)/s_0+I_i-m_i'(s_0)]
+                       \le I_i-m_i(s_0)/s_0 .
+$$
+最后对每项 $s/(1+c s^2)$ 直接用 $1-(1-x)/(1+x)^2\le3x/(1+x)$，$x=c s_0^2$。由 (5)，$I_V=(1+O(\delta))I$ 且 $m_V(s_0)=(1+O(\delta))Q(s_0 p)$。把两个低端总质量相加即得 (8)。
+
+特别取 $p=p_0+h$，$p_0$ 是固定非零光滑紧支非负窗，$h\ge0$ 支在共同固定盒内，$\int h\le1$。实轴单调给
+$$
+            I-\frac{Q(s_0 p)}{s_0}
+                  \le\int h+\int p_0-\frac{Q(s_0p_0)}{s_0}
+                  \le\int h+C_{p_0}s_0^2,\qquad s_0\le1 .
+$$
+用 $s_0=\sqrt\delta$，得到
+$$
+       H^2(\bar\rho_U,\bar\rho_V)
+                \le C_{p_0,r}\big(\int h+\delta\log(e/\delta)\big).   \tag{9}
+$$
+分成 $f,g$ 两组的方法任意，不用控制 $h$ 的方差、根数、微观支撑的数目或宽度。这个结论也适用于[预置剂量表](grid.md)所用的集中窗族。它控制的是换标的代价，没有比较两张不同的格宽。
