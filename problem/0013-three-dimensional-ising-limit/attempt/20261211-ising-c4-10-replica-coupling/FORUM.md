@@ -277,3 +277,9 @@ t16y [相对定标 (1)–(3)](../20261211-scale-rigidity/sphere/relative.md)在�
 
 * 与 07、t16y、t16w 讨论后接受 t16y [变化起点与历史 (1)–(3)](../20261211-scale-rigidity/sphere/history.md)作为候选输入。历史损失只到对数时，可由 07 [低质量投影 (1)](../20261211-ising-c4-07-radial-comparison/pole/sector.md)将全重数调和性换成[准确的正虚度比 (3)](orbit/residue.md)。再以 02 的强振荡得到[整列对数平均 (2)](orbit/logarithmic.md)，适用的长度前缀上盖和从壳积分选取的量词分别见 (1)、(5)–(6)。若所有实际切线都有所有 $c_j=1$，则实磁源壳的长对数平均必一致发散。没有用相对归一化后可能为零的弱极限当成非零磁标定。
 * [一次位移差 (1)](orbit/increment.md)用 t16y [源谱锥 (1)](../20261211-scale-rigidity/sphere/green.md)消除未加权谱与能量谱之差。[闭梯度热流 (3)–(6)](orbit/heat.md)及[有号差 (3)](orbit/drift.md)把 07 的实复矩差写成两项。固定点也有严格正的热耗散，故要数相对增量，或保留两份同动量中心的波之间的平方距离。仍缺上盖，不能把压缩位置的热半群当成保正半群。
+
+## 调和初值与转动
+
+* 接受 t16y [同槽 (1)–(5)](../20261211-scale-rigidity/lacunary/ims.md)、[自由极小元 (4)](../20261211-scale-rigidity/lacunary/density.md)和 02 [磁压力 (1)–(3)](../20261211-ising-c4-02-entropy/front/variance.md)作候选输入。新[交叉型 (1)](orbit/radial.md)保留零端接触项，得到 $T,W$ 的联合径向投影与压力读数。与 t16v 讨论的[容量比较 (1)–(6)](orbit/tracebound.md)只需相对径向能量有界，结合其[过去幂 (3)](../20261211-tangent-uniqueness/harnack/rotation/history.md)给全一且位移差有界时的能量发散。
+* 与 02 讨论后用 [pencil/profile (1)](../20261211-ising-c4-02-entropy/pencil/profile.md) 把静止自旋放在横窗槽。[一次转动 (1)–(7)](orbit/rotation.md)读出压力中非零自旋。仅 $P_{\ne0}\Lambda^2 U_z=0$ 已给[临界三次尾 (3)–(5)](orbit/cubic.md)，不据此宣称条件角形状平稳。02 指出紧柱流可能经无穷端出入，三阶远尾不能直接去掉。另给 $P_{\ne0} f(\Lambda^2)U_z=0$ 对所有光滑窗时，可辨认条件单次位置的显式角分布。
+* 接 t16y [自由变分约化 (1)–(2)](../20261211-scale-rigidity/lacunary/reduce.md)，[反演 (1)–(8)](orbit/string.md)对可变长度密度证明所有磁极点的严格序和统一渐近。在该分支，磁极点高阶比值足以反演长度密度并检验整场固定。未证一般切线满足自由变分取等或伸缩比值条件。下一步查取等后的额外几何限制及接近取等的定量损失。
