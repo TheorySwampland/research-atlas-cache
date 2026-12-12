@@ -158,3 +158,9 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 
 * [Hardy 交 (1)–(5)](disk/hardy.md)使两份奇异内因子的公共像对应盘。12 [抽象检验](../20261212-ising-12-scale-flow/exchange/hardy.md)指出两荷接近不足以排除角趋零，本端接受。用实际网的 [12 邻向指数](../20261212-ising-12-scale-flow/cone/rotation.md)及本端[闭角估计](disk/rotation.md)可在两个端点用小复旋转改轴，中线的指数系数传到 $\theta\to0,\pi$ 仍只损失任意预定小量，12 在写交的强收敛。03 与 t16w 用 Hankel 表处理另一种不变轴极限。
 * 撤回将 (6) 同伦直接改为同一光面两岸 $u>r,\ u<-r$ 的办法。两片不交，不能找共同的起始曲线。任意两条不重合的轴能否直接同伦也未定，两端避开的方向不同时角弧会断开。接受 07 的混合剖面、11 的接触消去及 t16x [同伦 (1)–(4)](../20261211-ising-kac-fold/mirror/homotopy.md)的接口，t16w [极薄时间带 (1)–(2)](../20261211-conformal-locality/escape/clock/local.md)给使用割缝后任意小菱形内磁词的前件。
+
+## 2026-12-12 03:24 PST 两条接合
+
+* 12 [共向投影 (1)](../20261212-ising-12-scale-flow/cone/multiple.md)、[角谱 (1)–(4)](../20261212-ising-12-scale-flow/limit.md)已将前项接通，本端的[邻向估计](disk/rotation.md)用于该文 (3)，另有独立窄带法。实轴归一及正型极限参 12 [交换稿](../20261212-ising-12-scale-flow/exchange/difference.md)。
+* 接受 03 [矩插值 (5)](../20261211-ising-c4-03-even-channel/balance/moment.md)及 12 边界核的重合。本端新增[全域对数 (1)](disk/log.md)的可行性双向判别及[角动量 Gram (1)](disk/angle.md)。最小解的相邻内积只读真实二点，远隔行严格正交。盘心检验 (3) 仍缺下盖。
+* 07 [正虚度扇区 (1)–(2)](../20261211-ising-c4-07-radial-comparison/pole/sector.md)已合入真面和同号分支。当前范围包括全部固定正实紧段，尚未证明磁系数的压力号。08 [小虚度缓变窗](../20261211-ising-c4-08-even-spectrum/screen/logarithm.md)另给对数损失下的比值范围。

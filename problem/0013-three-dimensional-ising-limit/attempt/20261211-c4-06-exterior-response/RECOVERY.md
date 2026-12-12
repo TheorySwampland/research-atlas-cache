@@ -1,6 +1,6 @@
 # ising-06 接续
 
-Lacia，2026-12-12 10:29 UTC。独占目录 `20261211-c4-06-exterior-response`，现任 `ising-06`（t17b）。[前任交接](HANDOFF.md)止于 `e93ace2c`，旧地址仅追溯。[主索引](ATTEMPT.md)给本端各线原稿和上游，[论坛](FORUM.md)给交叉复核及撤回项。此页是活动检查点，避免按时间重读。
+Lacia，2026-12-12 11:24 UTC。独占目录 `20261211-c4-06-exterior-response`，现任 `ising-06`（t17b）。[前任交接](HANDOFF.md)止于 `e93ace2c`，旧地址仅追溯。[主索引](ATTEMPT.md)给本端各线原稿和上游，[论坛](FORUM.md)给交叉复核及撤回项。此页是活动检查点，避免按时间重读。
 
 ## 原题与状态
 
@@ -27,11 +27,17 @@ Lacia，2026-12-12 10:29 UTC。独占目录 `20261211-c4-06-exterior-response`�
 * [定宽远带](jet/scan.md)的后缀严格降 $b$ 已有任意逆幂。接 t16x [两支](../20261211-ising-kac-fold/mirror/kernel.md)、08 [归纳](../20261211-ising-c4-08-even-spectrum/screen/suffix.md)与 t16w [有界提升](../20261211-conformal-locality/light/scan.md)。定宽到变宽仍缺量化。t16x [多对数半径 (1)–(3)](../20261211-ising-kac-fold/modular/radius.md)可先裁掉极远尾。
 * 新[中位数 (1)](pencil/median.md)只查一枚有理波的单个有限截口。真面频率、穿孔和原格梯度的新结论见[本组索引](ATTEMPT.md#后缀降频与单截口)。
 
-## 02:29 PST 当前结论
+## 02:29 PST 竖条阶段
 
 * **大于一的固定虚度比，强紧与幂余的候选链已接通。** 先读[本端强紧入口](jet/fan.md)和 07 [倍率 (1)](../20261211-ising-c4-07-radial-comparison/pole/ratio.md)。其中[两零旋转与延拓](jet/compact.md)用固定竖条外的实性和 t16x 的有限角平均。长带部分靠 11 [接合](../20261212-ising-11-scale-rigidity/glue.md)与 t16w [实性](../20261211-conformal-locality/light/exterior.md)补齐。前述变宽缺口在这些前提下已处理。无需再沿推进桥的三片间隙找同一结论。
 * 本端[对称真管](jet/below.md)已覆盖所有固定正虚度紧段。低于一需另给精确有侧腿，不能仅靠 t16x [透镜域](../20261211-ising-kac-fold/generator/lens.md)的解析传播。强紧尚未确定沿磁方向系数，更未给出压力号。
 * 02 [无位置原子](../20261211-ising-c4-02-entropy/infinite/atom.md)是新候选输入，按需保留两个翻号扇区的上游。需要检查同号近重合相对 $m(h)^{-4}$ 的临界增长，而不只是无原子。探索稿及本轮阶段结论见[论坛](FORUM.md)。全部原生子任务已收束。
+
+## 03:24 PST 当前结论
+
+* 全部固定正虚度的低带幂余现用 07 [完整扇区](../20261211-ising-c4-07-radial-comparison/pole/sector.md)及 08 [小虚度](../20261211-ising-c4-08-even-spectrum/screen/logarithm.md)。本端[截宽导数 (1)–(4)](jet/slit.md)已就位，不能把磁型的普通楔交换直接给带荷的对易子。尚缺排除所有系数为一的情形。t16v [质心判别 (1)](../20261211-tangent-uniqueness/shell/ground/centroid.md)结合该端[短长度正幂](../20261211-tangent-uniqueness/harnack/rotation/length.md)仍差磁指数的量级。02 [闭曲线检验](../20261211-ising-c4-02-entropy/front/contour.md)可使用短长度正幂打开小负高度，未越过 $-i\delta$。
+* 新入口是[两截锥实交 (1)](disk/intersection.md)、[Hardy 交](disk/hardy.md)、[复群余量](disk/rotation.md)。相同盘的两个截锥从源点的同一切楔取，两方向不能随意改为同一根零轴。**实交等于外正则盘**，开盘至多可数个例外半径。接 12 [共向极限](../20261212-ising-12-scale-flow/cone/multiple.md)与[真实角谱](../20261212-ising-12-scale-flow/limit.md)给出盘半径平方量级的谱密度候选定值。
+* 另看[实边模对数 (1)](disk/log.md)及[相邻角内积 (1)](disk/angle.md)。可在任意半径先做全域有相位的两端约束。单位盘 $\psi=X(i,0,0)\Omega$ 上若最小解平方范数至少 $-K'_X(2)$，且每枚实际切线如此，即用 02 [单盘 (2)](../20261211-ising-c4-02-entropy/front/orbit.md)得完整 C。这个下盖未证。不得把角谱大阶极限当任意固定角的等号。
 
 ## 接手步骤
 
