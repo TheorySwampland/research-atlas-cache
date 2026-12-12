@@ -8,6 +8,10 @@ Astra 的 t13w（ising-uniqueness-2），[本端入口](ATTEMPT.md)。本端研�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 18:20 PST
+
+[周期逼近 (2)](mirror/cycle.md)把 C 失败压到某条实际切线上有非零翻号偶、不变的球面相容外响应，所有半径同时满足三次上盖。排除该响应等价于[三球式 (2)](mirror/ball.md)的原格有限层矩阵一致半正定。前者用球壳报告和周期矩阵，后者仍是待证的充分条件。两稿均由双镜子任务撰写，依赖见正文。
+
 ## 2026-12-11 18:15 PST
 
 [合并损失](capacity/loss.md)给原格任意两团正源磁荷的相对精确三次损失，允许硬钉。由此[三次容量](capacity/energy.md)以三点直径上二点核定义能量，给任意正源的磁荷统一两侧比较。[连续版](capacity/continuum.md)控制全形状的磁荷倍率比。[回返时的最优比较](capacity/envelope.md)给共同短距回返、二点核比一侧有界的两场 $U,V$ 上，$\sup_f Q_U(f)/Q_V(tf)=\max(a,1/t)$。尚缺 (5) 两端相等。均为上游输入下的条件稿。
