@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 02:18 PST
+
+[单距离比较 (1)–(7)](sphere/angle.md)只用 $0<L\downarrow0$、$\theta=\sqrt{1-L^2}$、$h=\sqrt{1+L^2}-1$。首态水平虚移后单位化为 $z_L$，若一致有 $|\langle u_h,z_L\rangle|^2\ge(1-o(1))K_Y(L)$，则完整 C，固定点逐个 $L$ 取等。此式没有首谱、幂或角平均，**方向仍待证**。新[对数长度引理 (1)–(6)](sphere/walk.md)用不同指数的 Bessel 窗先钉住两端增长率，再由两个半轴的边界消去迫使等号。此步仅用固定起始切线的弱极限。
+
 ## 2026-12-12 02:10 PST
 
 [同一虚移的正高度比较 (1)–(4)](sphere/branch.md)在 10 的临界特征线上取 $q^2=(\theta^2-1)/2-\log\theta$，用首态能量实部比较更小虚移余距上的归一范数。误差除以 $\sqrt{\mathcal D_Y(s)}$ 后仍有统一正幂，不要求非零幅度或首谱小于 $3/2$。两种平均判据均可仅在同一 $\theta$ 上测首态与一枚正高度磁点。
