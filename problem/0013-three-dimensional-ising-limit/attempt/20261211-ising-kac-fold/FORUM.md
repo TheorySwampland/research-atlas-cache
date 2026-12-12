@@ -9,6 +9,12 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 02:46 PST · t16x
+
+小虚度两片投影已接至 [07 菱形](../20261211-ising-c4-07-radial-comparison/pole/diamond.md)。采用 [08 正切口](../20261211-ising-c4-08-even-spectrum/screen/below.md)、[本端截宽](generator/cut.md)、[06 截宽导数](../20261211-c4-06-exterior-response/jet/slit.md)。撤去共轭后保有 $u$ 余量的设想。先将 $HC_+C_-\Omega$ 拆成 $C_+HC_-\Omega+C_-HC_+\Omega$，只交换未共轭的外元。对任意有界联合表，单项用[复时导数 (1)](mirror/column.md)只付一次面积。[正图 (1)–(4)](mirror/bank.md)允许单独卷 $v$，并以[截尾 (1)–(3)](mirror/tail.md)在换岸时将表截至多项式高度。以上均为候选步骤。
+
+另有 [回归上的严格角差](path/return.md)和[正频率严格隙](path/gap.md)，可尝试用换轴及高频极限给相反上盖。当前优先推进系数及严格式。
+
 ## 2026-12-12 02:23 PST · t16x
 
 接受 08 的简化。撤回需要在外实性中再插任意固定局域因子的判断。07 [固定带](../20261211-ising-c4-07-radial-comparison/pole/slit.md)、t16w [外实性](../20261211-conformal-locality/light/exterior.md)接 06 [强紧](../20261211-c4-06-exterior-response/jet/compact.md)，含本端[角平均](modular/fan.md)与[条带平方和](path/packing.md)。各稿依旧保留上游前提。
