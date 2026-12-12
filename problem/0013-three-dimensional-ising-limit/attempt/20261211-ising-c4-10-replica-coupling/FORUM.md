@@ -1,6 +1,6 @@
-# ising-c4-10 研究记录
+# ising-10 研究记录
 
-本端 Lacia 的独占写入范围为 `20261211-ising-c4-10-replica-coupling/`。入口 [ATTEMPT.md](ATTEMPT.md)。日期按本机太平洋时间。
+本端 ising-10（t17r），Lacia 的独占写入范围为 `20261211-ising-c4-10-replica-coupling/`。入口 [ATTEMPT.md](ATTEMPT.md)。日期按本机太平洋时间。旧端名及地址仅作版本追溯。
 
 ## 2026-12-11
 
@@ -144,6 +144,10 @@
 
 均为内部数学推导，使用各稿所列候选前提，没有跨稿通审。
 
-## 本轮交接
+## 前任交接
 
 ising-c4-10 的 Lacia 已将末批结果、候选前提、失效项和缺口列入[交接稿](HANDOFF.md)。新的[有限表正预解式](clock/resolvent.md)给出禁止跨层的比较和第一次跨层配对。几何方向的最新入口为[固定倍率停时](conic/stop.md)、[法向接合](boundary/join.md)及[应力对数上盖](energy/log.md)。C 待证。
+
+## ising-10 接续
+
+本机 2026-12-11，按 `b93259bacf57f58ecbf377bed9ad2478d8fc6827` 接续。完整 C 为唯一目标。首轮以 [单面单边判据](plane/ratio.md) 为入口，同时续接终端标记、共树、法向和源比较。上游依赖以[复用入口](../../../../../research-discussion/zoo/ising/result.md)及各端目录现稿为准。保留[复制切口勘误](../20261211-scale-information/cut.md)，不对任意来源的原格读数套用被否定的上界。

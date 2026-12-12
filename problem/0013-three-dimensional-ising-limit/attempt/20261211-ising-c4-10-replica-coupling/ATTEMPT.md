@@ -1,8 +1,8 @@
 # 跨格距副本耦合与磁化场唯一性
 
-* **目标**　ising-c4-10。固定[题面](../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 全部结论。不要求纯幂归一化。
+* **目标**　ising-10（t17r）。固定[题面](../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 全部结论。不要求纯幂归一化。
 * **路线**　比较不同格距的两个副本，研究独立乘积律在两种磁化倾斜下的共同变化。同时寻找可用于[双向局部算子判据](../20261211-ising-kac-fold/modular/local.md)的跨层磁配对。
-* **状态**　本轮已收束，C 待证。接续见 [HANDOFF.md](HANDOFF.md)。进度、查重及复用入口见 [FORUM.md](FORUM.md)。
+* **状态**　研究中，C 待证。Lacia 在原目录接续 [b93259ba 的交接](HANDOFF.md)，旧名 ising-c4-10（t15q）仅供追溯。进度、查重及复用入口见 [FORUM.md](FORUM.md)。
 * **一句话结论**　在候选前提下，单条实际切线的面磁荷伸缩响应比只要有上界，其正向聚点便全有同一尺度律。对所有切线分别证明此上界即得 C，尚缺该界。
 
 参考窗取一枚固定的严格正高斯窗，所有格距用其真实标准差归一化。若能证明全部方差一切线相同，沿[复评中的换单位论证](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)回到任意正归一化，保留全正实格距与全部混合矩量词。
