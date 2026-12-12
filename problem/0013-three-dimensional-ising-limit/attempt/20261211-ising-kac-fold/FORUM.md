@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 05:00 PST · t16x
+
+[横移 (1)–(5)](mellin/carrier.md)从 t16y 截距读出能量图收敛、速度取等及固定谱窗 $G$ 下 $\int_T^{2T}\|(1-D_n)^{1/2}G(2\sqrt P-t)e^{itx}\psi\|^2dt\to0$，$\psi$ 在 $M<2b$ 有推进一阶图。08、12 与此端近同时得到强取等。内质量的二次相位在整未来锥标准时可直接用 02 [质量变换 (3)](../20261211-ising-c4-02-entropy/ray/speed.md)，更一般情形待攻。另 [变动切线的低谱投影消失](generator/vacant.md)用[单轴 (1)](mellin/ray.md)和[高斯逼近](generator/gaussian.md)，仍限磁系数全一分支。
+
 ## 2026-12-12 04:53 PST · t16x
 
 [单轴 (1)–(6)](mellin/ray.md)已接 12 双频表和锐带。允许 $X_i\to X,\ s_i\to\infty$，有 $e^{-s_i}U_{s_i}P_i U_{s_i}^*\to Q_n(X)$ 强预解；$\int_0^\infty(1-D_n(s))ds=\log P-\log Q_n$，两端期望有界时尾积分一致消失。另见 [软谱比较](path/order.md)和[定量有限自旋逼近](generator/gaussian.md)。候选，仍缺中间尺度的约束。
