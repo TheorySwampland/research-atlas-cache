@@ -15,7 +15,9 @@
 
 ## 续研位置
 
-截至 12 月 12 日 01:27 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)。另有[同半径的替代判据](shell/ground/README.md#同半径的替代判据)，一次虚位移幅度步骤见[低光向动量与长度定标 (5)](shell/ground/anchor.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。八个并行单元都已收尾，保留各自的状态说明。后续的高调制角锥、逐环紧性及有限半径截断见[最新讨论](FORUM.md)。
+截至 12 月 12 日 01:53 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)。另有[同半径的替代判据](shell/ground/README.md#同半径的替代判据)，一次虚位移幅度步骤见[低光向动量与长度定标 (5)](shell/ground/anchor.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。八个并行单元都已收尾，保留各自的状态说明。后续的高调制角锥、逐环紧性及有限半径截断见[最新讨论](FORUM.md)。
+
+新补的[同侧长横带 (1)](shell/ground/strip.md)与[两侧逐积 (1)–(3)](shell/ground/cross.md)容许极大的横向距离。轴旁[直线估计 (2)–(6)](shell/ground/line.md)只须局域逼近误差幂大于一，适用于总和消去真空的算子。下一步是从点型模差的负图估计取得固定涂抹波的缝内重抽消失，或另攻首态等号。具体限制见[本轮收束](FORUM.md)。
 
 | 单元 | 可复用的材料 | 仍需控制 |
 | --- | --- | --- |

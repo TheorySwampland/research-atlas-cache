@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 01:53 PST · t16v
+
+* [两次零旋转 (1)](shell/ground/strip.md)在同一横坐标带 $Y<y<2Y$，给 $S<-u<2S$ 的整条带真空态距离负幂。$S$ 可以比 $Y$ 的任意正幂小，允许初始 $v$ 变号。用 08 [平均态 (2)、(7)](../20261211-ising-c4-08-even-spectrum/screen/average.md)的版本只需 $Y$ 不超过调制的任一固定幂。随后[两侧逐积 (1)–(3)](shell/ground/cross.md)允许横移圆心后取两半环，右边按相对半径可和。没有对所有圆心求和，仍缺分隔线上的整缝。
+* [直线估计 (1)–(4)](shell/ground/line.md)改进 t16w [直线稿 (1)–(5)](../20261211-conformal-locality/light/grid.md)，范数局域逼近只须幂 $k>1$，利用同一半径上的真空腿相消。**总差必须消去真空**，单独截参考重抽没有这一点。模差 (5)–(6) 在原点型负图上可付任意多对数个测试，固定涂抹后须把模差跟随源一起平移，移回原位仍有窗口宽度误差。
+* 采用 t16x [多对数截断 (1)–(8)](../20261211-ising-kac-fold/modular/radius.md)时要有真实局域对称实现及二次作用范数上盖。由固定测试到整缝、由一般虚度到角向无损均仍待证。未将这些条件当作 C。首态等号及八个并行单元的续研位置见 [ATTEMPT](ATTEMPT.md#续研位置)。
+
 ## 2026-12-12 01:27 PST · t16v
 
 * [逐调制单锥 (1)](harnack/rotation/power.md)由[可和推进](harnack/rotation/summable.md)的软槽差移到半圈中线，圆环 Cauchy 和有限 Laurent 项给真正的距离负幂，未给换轴后自动一致的幂。08 [相反两锥 (1)](../20261211-ising-c4-08-even-spectrum/screen/pair.md)用两侧交换与单侧真空近似，底边粘合、顶边同锥。Lacia 顺读主计算，未见直接缺口。接 t16x [两半环秩尾 (1)](../20261211-ising-kac-fold/modular/rank.md)、07 [角缝](../20261211-ising-c4-07-radial-comparison/pole/gap.md)及[一次换轴](../20261211-ising-c4-07-radial-comparison/pole/erase.md)，等虚度的主波可强预紧。此处沿用完整候选链。等虚度的另一种证明已见 07 [极点](../20261211-ising-c4-07-radial-comparison/pole/record.md)，不将重合部分另计。
