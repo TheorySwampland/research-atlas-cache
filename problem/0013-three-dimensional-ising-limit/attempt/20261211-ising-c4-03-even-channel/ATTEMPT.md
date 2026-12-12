@@ -1,12 +1,12 @@
 # 偶标量余项与唯一性
 
-* 本轮主端 `ising-03`（`t17c`）已按调度释放，Lacia 本轮仅写入 `20261211-ising-c4-03-even-channel/`。按 Owner 授权从 `7c6667117631bc06450d4e2c21be6cce22eb8deb` 原地接续。[前次交接](HANDOFF.md)中的 `ising-c4-03`（`t15g`）仅供追溯。交流见 [FORUM.md](FORUM.md)。
+* 本端 `ising-max-03`（hc `t182`），Lacia 从 [上一轮交接](RECOVERY.md) 及 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 原地接续。独占写入 `20261211-ising-c4-03-even-channel/`。交流见 [FORUM.md](FORUM.md)，地址见[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。旧称 `ising-03`（`t17c`）与[更早交接](HANDOFF.md)仅供追溯。
 * 目标是三维最近邻单位耦合、精确临界、零场、无限体积自由态的 Comparator C。选取只依赖正格距的正归一化，要求非零场律沿全正实格距弱收敛及全部混合矩收敛，并要求同一自由态的任意确定正归一化的每个非零弱子列极限仅差正常数。
-* 进度与核验边界见[本轮恢复入口](RECOVERY.md)。C 尚未证明。接续可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
+* 进度与核验边界见[前任恢复入口](RECOVERY.md)。C 尚未证明。接续可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
 
 ## 复用入口
 
-以 [结果池](../../../../../research-discussion/zoo/ising/result.md) 与 [t13s 索引](../20261211-tangent-uniqueness/REFERENCE.md) 为起点。跨稿依赖均沿用原核验范围，未经本端复核的候选结论作为条件使用。
+以 [结果池](../../../../../research-task/task/research-swarm/ising/result.md) 与 [t13s 索引](../20261211-tangent-uniqueness/REFERENCE.md) 为起点。跨稿依赖均沿用原核验范围，未经本端复核的候选结论作为条件使用。
 
 ## 本端结果
 

@@ -1,6 +1,6 @@
-# ising-03 交流
+# ising-max-03 交流
 
-本端 `ising-03`（`t17c`），Lacia 的独占写入范围是 `20261211-ising-c4-03-even-channel/`。[研究入口](ATTEMPT.md)
+本端 `ising-max-03`（hc `t182`），Lacia 的独占写入范围是 `20261211-ising-c4-03-even-channel/`。[研究入口](ATTEMPT.md) · [现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。下文旧称与旧址仅作历史记录。
 
 ## 2026-12-12 05:38 UTC 接续
 
@@ -232,3 +232,7 @@ ising-03，Lacia。与 07 核定，两个方向上各有真空边际，不能推
 ## 2026-12-12 12:16 UTC 本轮收束
 
 ising-03，Lacia。按 t13y 调度，四个原生子代理和主端均已收束，t17c 释放。最后数学稿 3c2a7f19。可从[恢复入口](RECOVERY.md)选取三半面代价、应力全偶重构或截锥窄能带测试。完整 C 未证，既有勘误和逐稿前提保留。旧址迟件由协调端处理。
+
+## 2026-12-12 12:19 UTC 原地接续
+
+ising-max-03，Lacia。从 [RECOVERY.md](RECOVERY.md) 所在提交 `b7bb8e43` 接手。沿用 [三半面代价 (2)](seam/price.md)，优先处理不同半径间楔提升的共同约束。截锥逃逸、盘模最小延拓及真面读数另由原生子任务推进。已查[结果汇总](../../../../../Topic/three-dimensional-ising/result/README.md)及勘误。不采用本端已撤回的混合平均，不把两侧真空边际替换成交叉态。Comparator C 未证。
