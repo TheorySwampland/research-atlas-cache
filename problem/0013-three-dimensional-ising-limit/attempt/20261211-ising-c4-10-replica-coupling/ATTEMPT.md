@@ -7,6 +7,8 @@
 
 参考窗取一枚固定的严格正高斯窗，所有格距用其真实标准差归一化。若能证明全部方差一切线相同，沿[复评中的换单位论证](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)回到任意正归一化，保留全正实格距与全部混合矩量词。
 
+[单次压力与有限体积 (1)–(6)](orbit/volume.md)及[第二个点源 (1)](orbit/zero.md)将单次局部条件的例外压到共同分量总量有限且含无限自旋的情形。另有[磁环源的两分量反测](dispatch/supply.md)，限制实复矩方法，未触及一般非线性位置剖面的质量型。
+
 ## 复用
 
 [配平观测](clock/terminal.md) · [有限时间](clock/finite.md) · [原格衔接](clock/scale.md)。前两篇为有限表推导，后一篇依赖工作稿。核验边界及缺口见[交流页](FORUM.md)。
