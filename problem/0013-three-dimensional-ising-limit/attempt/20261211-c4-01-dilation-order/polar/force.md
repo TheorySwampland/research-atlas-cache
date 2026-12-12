@@ -87,8 +87,8 @@ $$
      &\liminf_{r\to\infty} K_V(r)/K_U(r)\ge1,\\
      &\lim_{\substack{|x|\to\infty\\x\in\operatorname{supp}\nu}}
                                 K_V(|x|)/K_U(|x|)=1
-                               \quad\text{若支撑无界}.              \tag{5}
- \end{aligned}
+                               \quad\text{若支撑无界}.
+ \end{aligned}                                                      \tag{5}
 $$
 包括全部有限总质量的轮廓，不要求局部三点能量有限。对全空间任一有限三点能量、有限质量的同窗真取等测度，也可直接用本稿，因为 $\Gamma$ 的同窗非负性给 $\mathcal V\ge0$，(3) 可直接从一阶变分取得，$D(a)=\Gamma(a\nu,a\nu,a\nu)$。
 
@@ -97,7 +97,7 @@ $$
            F_R(x)=\int_{D_R(x)^c}\Gamma(x,y,z)\,d\nu(y)d\nu(z).
                                                                     \tag{6}
 $$
-确实，(3) 中由 (2) 支付的外段现在绝对收敛，(6) 两边只差共同常数 $c_\infty=c-\int\bar\Gamma\,d\nu^{\otimes2}$。用半径 $R$ 的固定形状光滑概率窗作平均，(12) 的[非负势](profile.md)给 $c_\infty\ge0$，误差由 $C K(R)M(4R)^2$ 及级数尾控制。用 (3) 取 $x$ 为原点、$a$ 支在 $B_{R/4}$ 且在 $B_{R/8}$ 为一，梯度至多 $C/R$，内段绝对值至多 $C K(R) M(R)^3$。取 $M(R)\le C M(R/8)$ 的一列趋于无穷的半径，由[轮廓增长 (2)](profile.md)知存在。$D(a)\ge0$ 给 $c_\infty\le0$。这一步在局部能量无穷时使用带 $J_a$ 的 (3)。
+确实，(3) 中由 (2) 支付的外段现在绝对收敛，(6) 两边只差共同常数 $c_\infty=c-\int\bar\Gamma\,d\nu^{\otimes2}$。用半径 $R$ 的固定形状光滑概率窗作平均，[轮廓稿 (12) 的非负势](profile.md)给 $c_\infty\ge0$，误差由 $C K(R)M(4R)^2$ 及级数尾控制。用 (3) 取 $x$ 为原点、$a$ 支在 $B_{R/4}$ 且在 $B_{R/8}$ 为一，梯度至多 $C/R$，内段绝对值至多 $C K(R) M(R)^3$。取 $M(R)\le C M(R/8)$ 的一列趋于无穷的半径，由[轮廓增长 (2)](profile.md)知存在。$D(a)\ge0$ 给 $c_\infty\le0$。这一步在局部能量无穷时使用带 $J_a$ 的 (3)。
 
 缓变时对任意 $\zeta>0$，充分大 $r$ 后有 $M(2^j r)\le2^{\zeta j} M(r)$，只须逐次用二倍比。因此 (6) 适用。取 $|x|=r\to\infty$，固定 $0<\delta<1/8$。由近对融合及场核的尺度一致连续性，
 $$

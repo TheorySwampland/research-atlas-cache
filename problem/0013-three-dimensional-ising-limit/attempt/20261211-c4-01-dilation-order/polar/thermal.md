@@ -23,8 +23,8 @@ $$
       &\le A_Z(r)/A_Z(R)\le C(r/R)^\gamma,\\
    A_Z(r) B_Z(r)&\asymp K_Z(r),\\
   |\partial_s^j H(s)|&\le C_j H(s) s^{-j}
-                 \qquad (H=A_Z,B_Z,K_Z,\ j\ge0).                 \tag{2}
- \end{aligned}
+                 \qquad (H=A_Z,B_Z,K_Z,\ j\ge0).
+ \end{aligned}                                                      \tag{2}
 $$
 特别地 $B_Z(r)/B_Z(R)$ 在 $r\le R$ 时介于 $c(R/r)^{2\alpha+\gamma}$ 与 $C(R/r)^{2\beta+1-\gamma}$ 之间。常数在 $K_Z(1)=1$ 的所有切线上统一。若 $V=b Z(\ell\,\cdot)$，$b,\ell>0$，则
 $$
@@ -51,8 +51,8 @@ $$
  &\mathfrak l\big((\sigma_a\sigma_0-G(a,0))\sigma_c\big)\\
  &\quad = L(\sigma_a\sigma_0)\,
             \mathfrak l\big((\epsilon_0-E\epsilon_0)\sigma_c\big)
-               +O\big(q_d P(d,t)(d/t)^\gamma\big).                 \tag{6}
- \end{aligned}
+               +O\big(q_d P(d,t)(d/t)^\gamma\big).
+ \end{aligned}                                                      \tag{6}
 $$
 确实，先把 $\sigma_a,\sigma_0$ 分别投到各自半径 $d/10$ 的小盒面，乘积 $F$ 的绝对值由 $Cq_d$ 上盖。$d$ 有界时可直接用原自旋。投影不改变 $L$，因定义它的外测试在两盒外。把 $\sigma_c$ 换成其半径 $t/10$ 盒面上的预测 $V$，绝对值至多 $C\sqrt{q_t}$。将 $\mathfrak l$ 限制到半径 $4t$ 盒内，由[有号磁首项 (1)][odd]及最近邻 Markov 性，其密度 $H$ 只读该完整盒面，$|H|\le C/\sqrt{q_t}$。故左边就是 $\operatorname{Cov}(F,VH)$。外记录 $VH$ 避开半径 $t/2$ 的内盒，且一致有界。对这份协方差用热秩一式即得 (6)。这一步先用磁泛函的局部密度，再用热投影，因而没有无穷远额外磁腿的误差倍增。
 

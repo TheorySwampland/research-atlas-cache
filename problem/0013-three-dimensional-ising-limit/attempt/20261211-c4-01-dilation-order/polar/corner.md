@@ -67,8 +67,8 @@ $$
     |\nabla_x^j R(x;y,z)|\lesssim{}&
         L^{-j}K(L)(L/u)^{p_+}\\
         &+\sum_{i=1,2:\ d_i<u/C_0}
-            d_i^{-j} A(d_i) B(u) (d_i/u)^\eta .                    \tag{5}
- \end{aligned}
+            d_i^{-j} A(d_i) B(u) (d_i/u)^\eta .
+ \end{aligned}                                                      \tag{5}
 $$
 确实，若 $d_1\ll u$，第一枚热项与 $6p$ 的近对项相消，剩下的两条显式二点及另一枚热项均按尺度 $L$ 求导，余项用热核稿 (4)。$d_2\ll u$ 相同。若 $u\ll L$，此时 $x$ 为外点，热核稿 (5) 让 $6p$ 的导数只付外距，另两项用 (2)。全部可比时直接用热核稿 (8)。
 

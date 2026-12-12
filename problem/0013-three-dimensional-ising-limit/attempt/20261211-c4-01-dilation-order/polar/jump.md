@@ -97,10 +97,10 @@ $$
 $$
  \begin{aligned}
    E(x)&=6\iint \partial_y\partial_z p(x,y,z)h(y)h(z)\,dy\,dz\\
-       &=S_1(x)-2\int(\partial A)(x-y)h(y)(\partial W_Z)(y)\,dy ,   \tag{9}\\
+       &=S_1(x)-2\int(\partial A)(x-y)h(y)(\partial W_Z)(y)\,dy ,\\
    S_1&\in C^2,\qquad
    |\nabla^2S_1(x+w)-\nabla^2S_1(x)|\lesssim |w|^\eta A(|w|)
- \end{aligned}
+ \end{aligned}                                                      \tag{9}
 $$
 对某个 $\eta>0$。这里把径向核写成向量函数，$\partial A(x-y)$ 指对其差向量求导。特别 $E$ 连续，且由 (8) 得
 $$
@@ -132,14 +132,14 @@ $$
    |\nabla_x^j R_1|\lesssim{}&
          L^{-j-2}K(L)(L/u)^{p_++1}\\
         &+\sum_{i=1,2:\ d_i<u/C_0}
-              d_i^{-j-1} A(d_i)\frac{B(u)}u(d_i/u)^\eta .           \tag{12}
- \end{aligned}
+              d_i^{-j-1} A(d_i)\frac{B(u)}u(d_i/u)^\eta .
+ \end{aligned}                                                      \tag{12}
 $$
-取 $\eta<\min(\gamma,\eta_1,2-p_+)$。若 $d_1\ll u$，有 $\partial_z=\partial_c,\ \partial_y=-\partial_a-\partial_c$，由 (11) 得第二行；近对热主项的两次导数在扣除后还留 $A(d_1)(\partial^2 B)(z-y)$，其上盖由第二行吸收，因为多出 $d_1/u$。显式二点及另一枚已扣的热项只按 $u$ 求导。$d_2\ll u$ 情形相同。若 $u\ll L$，对 $y,z$ 作内对再用 (11)，$\nabla_x$ 全部为外点导数，另外两次至多花 $u^{-2}$，显式热项花 $(L/u)^{p_++1}$ 即够。其余距离都可比时，用[热核稿 (8)](thermal.md)在单位盒上的纯导数及同样的截断插值即可。
+取 $\eta<\min(\gamma,\eta_1,2-p_+)$。若 $d_1\ll u$，有 $\partial_z=\partial_c,\ \partial_y=-\partial_a-\partial_c$，由 (11) 得第二行。近对热主项的两次导数在扣除后还留 $A(d_1)(\partial^2 B)(z-y)$，其上盖由第二行吸收，因为多出 $d_1/u$。显式二点及另一枚已扣的热项只按 $u$ 求导。$d_2\ll u$ 情形相同。若 $u\ll L$，对 $y,z$ 作内对再用 (11)，$\nabla_x$ 全部为外点导数，另外两次至多花 $u^{-2}$，显式热项花 $(L/u)^{p_++1}$ 即够。其余距离都可比时，用[热核稿 (8)](thermal.md)在单位盒上的纯导数及同样的截断插值即可。
 
 上述 $\partial_y\partial_z p$ 也是局部可积的分布导数。为核对，可先在尺度可比时用 $|\nabla_y p|\lesssim K(L)/L$，有近对时对最小边 $d$ 用粗界 $C K(L)/d$，由 (11) 及显式二点得到。挖去最小边小于 $\delta$ 的管，分部积分产生的边界项在 $L\asymp s\gtrsim\delta$ 的二幂层至多 $C\delta^2 s^3 K(s)/\delta$，可和且趋零，零阶更小。二阶导数可用 $C K(L)/d^2$ 作局部可积上盖。故在 (8) 将两次差商移到核上时，所得为该导数沿两次短平移的平均，在固定有界区按 $L^1$ 收敛。由 $h,v$ 有界及支撑一致，极限即 $\int (E_V-E_U)v/6$。只待连续性便得到 (10)。
 
-令 $S_1=\iint R_1 h h$，由 $\int(\partial B)(z-y)h(z)\,dz=-(\partial W_Z)(y)$ 得 (9) 中分解的符号。对 $S_1$ 的余量重复[角点稿 (4)–(5)](corner.md)的近远积分。具体地，在 $\min(d_1,d_2)\le4r$，(12) 第一行二阶项积分至多 $C r^2 K(r)$，因为 $p_++1<3$；$L\gg r$ 时用体积 $C r^3 L^3$。在远区用第三阶乘位移，至多
+令 $S_1=\iint R_1 h h$，由 $\int(\partial B)(z-y)h(z)\,dz=-(\partial W_Z)(y)$ 得 (9) 中分解的符号。对 $S_1$ 的余量重复[角点稿 (4)–(5)](corner.md)的近远积分。具体地，在 $\min(d_1,d_2)\le4r$，(12) 第一行二阶项积分至多 $C r^2 K(r)$，因为 $p_++1<3$。$L\gg r$ 时用体积 $C r^3 L^3$。在远区用第三阶乘位移，至多
 $$
                 C r\sum_{s\gtrsim r\ \text{二幂层}} s K(s)
                    \lesssim r^2 K(r)\lesssim r^{2-p_+}A(r)
@@ -154,7 +154,7 @@ $$
            +4\pi(a_+-a_-)(\partial W_Z)(0) I_Z(|x_1|)
            +o(|x|^2 A_Z(|x|)),                                    \tag{13}
 $$
-$\Pi_{2,Z}$ 为至多二次的多项式。由 (9) 只需对 $\partial A*(h\partial W_Z)$ 作展开。与[角点稿 (7)](corner.md)同理，将卷积内的密度换成截断的两侧常数乘 $(\partial W_Z)(0)$，差 $q$ 有界且 $\int_{|y|<s}|q|=o(s^3)$。对 $|y|\lesssim r=|x|$ 内的导数核，若 $|x-y|<\epsilon r$，由 $\partial A$ 的可积上盖至多花 $C\epsilon^{2+\gamma} r^2 A(r)$，余下区域再用 $q$ 的一次范数；Taylor 系数可按零点周围的二幂层估计。外段三阶余项与上稿的四阶同样按 $(r/s)^\gamma$ 可和。半空间主项的法向一阶卷积就是上稿计算的平面积分，奇异部分为 $-2\pi I_Z(|x_1|)$。由 (9) 的 $-2$ 得 (13)。
+$\Pi_{2,Z}$ 为至多二次的多项式。由 (9) 只需对 $\partial A*(h\partial W_Z)$ 作展开。与[角点稿 (7)](corner.md)同理，将卷积内的密度换成截断的两侧常数乘 $(\partial W_Z)(0)$，差 $q$ 有界且 $\int_{|y|<s}|q|=o(s^3)$。对 $|y|\lesssim r=|x|$ 内的导数核，若 $|x-y|<\epsilon r$，由 $\partial A$ 的可积上盖至多花 $C\epsilon^{2+\gamma} r^2 A(r)$，余下区域再用 $q$ 的一次范数。Taylor 系数可按零点周围的二幂层估计。外段三阶余项与上稿的四阶同样按 $(r/s)^\gamma$ 可和。半空间主项的法向一阶卷积就是上稿计算的平面积分，奇异部分为 $-2\pi I_Z(|x_1|)$。由 (9) 的 $-2$ 得 (13)。
 
 按 (10) 及较大侧的近似正密度，$\Pi_{2,V}=\Pi_{2,U}$。选 $x_r\in S$，$x_r/r\to e$，同[角点稿 (7)](corner.md)得
 $$
