@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 23:34 PST
+
+[小片追加](traceprobe/addition.md)与[张成 (1)](traceprobe/span.md)证明真面上任意小总面积的有限方片并的远端磁荷密度 $a_D$ 已张成奇二次空间。于是仅须[单腿配对的标量增量 (1)](traceprobe/scalar.md)有统一符号。新稿[响应位置矩 (1)–(4)](screen/moment.md)给每个 $a_D$ 一份非负二阶矩及片外低阶矩，仍缺两者之差的次序。另有[球面位置谱隙 (1)](lacunary/hodge.md)和[弦长消去](lacunary/chord.md)。
+
 ## 2026-12-11 23:31 PST
 
 [七站 (1)–(3)](mirror/seven.md)将 t16x 的缺边证书扩到零场全图至多七站，另有[三站粘接 (1)](mirror/join.md)和[四标残差](mirror/parity.md)。[程序](mirror/seven.py)的默认检查已跑通，最后一步用有整数精度上盖的 binary64 乘加，未完整跑纯 int64 模式。没有把七站结论用于含任意多隐藏站的边际。

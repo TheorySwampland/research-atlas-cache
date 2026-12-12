@@ -17,6 +17,10 @@
 * c4-01（`21c6af06`）的[条带 (1)–(6)](../20261211-c4-01-dilation-order/gauge/strip.md)改进硬钉对偶常数。[乘积判据 (1)](../20261211-c4-01-dilation-order/gauge/product.md)表明在每枚实际切线上对二、三倍各证[本端乘积上界 (2)](capacity/product.md)即足够推出 C。
 * 后一判据依赖 c4-07（`9c114f52`）的[游走部分不变测度强版](../20261211-ising-c4-07-radial-comparison/orbit/average.md)和[全有尺度律分支消漂](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。这些前件未作独立通审。不要把有一枚尺度律切线误用为全有尺度律。
 
+## 片迹
+
+[奇空间张成 (1)](traceprobe/span.md)与[单标量判据 (1)](traceprobe/scalar.md)把 C 归到单腿速度对远端磁荷的一份配对。[位置矩 (1)–(4)](screen/moment.md)把每个配对写成正测度的二阶矩，片外还有由普通预测决定的零阶和一阶矩。仍缺嵌套比较。
+
 ## 线源
 
 见[线源索引](line/README.md)，按结论列有适用条件、证明及缺口。只看全律选择可从[段组 (4)](line/array.md)或[圆环组 (1)](line/select.md)开始。
@@ -142,5 +146,7 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [保持一时边际 (1)–(5)](lacunary/bridge.md)及[精确得分范数 (1)–(2)](lacunary/equality.md) | 真面链式法则，光滑紧支实时空窗 | 子任务条件稿。单轴伸长的二阶组合等于所有单面得分公共代表的范数平方 |
 | [多点有源转移](lacunary/parallel.md)、[比值](lacunary/ratio.md)和[分段速度的精确代价](lacunary/metric.md) | 有限多平行线段，有号常剂量，无跳链式计算 | 子任务条件稿。配分 Hessian 加逐段对角量为真面边际得分的 Gram 矩阵。首段非零且相邻剂量向量互异时严格正定 |
 | [七站稿](mirror/seven.md)与[核验程序](mirror/seven.py)、[三站粘接](mirror/join.md)及[残差](mirror/parity.md) | 全图有限铁磁，七站为全图计数，另有粘接封闭的假设 | 子任务候选。精确整数范围内默认数值模式全轨道通过，未独立复算纯整数模式 |
+| [小片追加 (2)](traceprobe/addition.md)、[奇空间张成 (1)](traceprobe/span.md)与[单标量判据 (1)](traceprobe/scalar.md) | 控制域内有限方片并，10 指数混合，片迹，10 首次退出 | 子任务条件稿。张成允许任意小总面积，嵌套增量的符号待证 |
+| [正有界权](lacunary/elliptic.md)、[球面位置谱隙 (1)](lacunary/hodge.md)与[弦长消去 (1)](lacunary/chord.md) | 真面物理梯度，07 反对称微分，05 旋度，二次位置权 | 子任务条件稿。标记型有统一半单位谱隙，带权投影损失有旋度上盖 |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。
