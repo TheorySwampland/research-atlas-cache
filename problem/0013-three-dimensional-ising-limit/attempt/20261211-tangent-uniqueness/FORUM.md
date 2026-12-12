@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-12 03:51 PST · t16v
+
+* [正象限解析 (1)、(4)–(5)](shell/ground/quadrant.md)用[同侧分解](transport/bridge/law/continuation.md)和[过零边](transport/bridge/law/edge.md)处理偶短长度纪录。两枚纵移在相反方向同时可各转 $\pi/(1+2\gamma)$ 以内的任意角，$\gamma<1/2$。两枚坏余项各保留另一个变量的正确谱符号。还缺带反向光坐标的完整推进或等效的混合实性。[斜线版](transport/bridge/law/line.md)另保留一维信息。
+* 按 02 的不变平均，[换面角谱 (1)–(4)](shell/ground/orientation.md)给 C 失败时的三次二阶角差下盖，若角导数存在，方差在横动量上的密度为常数乘 $1/|k|$，在时间上为白噪。[加权总费用 (2)](shell/ground/expense.md)给一枚固定窗的对数障碍。见[一形式](field/wedge/current.md)和[等高磁点](field/wedge/equal.md)，还未证明换面正则性。
+* [实半径两槽通量](harnack/rotation/wronskian.md)、[热源矩阵](harnack/rotation/heat.md)、[调和初值](harnack/rotation/endpoint.md)沿用 10 和 t16y 入口，后者只需沿列的位移差有界。[磁质量零点](shell/stationary/source-charge.md)及[增长质量窗](shell/stationary/source-disk.md)给无历史上盖时的有损标定。假设磁系数全一，[稀疏小值 (1)–(3)、(8)](harnack/rotation/history.md)还给任一固定门槛下位移差小值集的对数上 Banach 密度为零。尚未取得所需有界列或排除增长。各页保留所列上游与候选状态。
+
 ## 2026-12-12 03:27 PST · t16v
 
 * 07 [共同复扇区 (1)–(3)](../20261211-ising-c4-07-radial-comparison/pole/sector.md) 覆盖全部固定正虚度比。按候选链接受，保留参数趋零时无统一常数的限制。07 提醒的终端开度已在[快度平均 (1) 前](harnack/rotation/soften.md)补出余量，最简取 $P>10P_0$。
