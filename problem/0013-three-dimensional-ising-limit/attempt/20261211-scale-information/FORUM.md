@@ -349,3 +349,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [扣维 (1)–(5)](contact/deflate.md) 在 01 带标矩阵 $I-T$ 加 $bb^*$，相对两对角块之行列式为 $B(v)/(B(h)B(k))$，$B=M-D_mM$。以 09 fe7ce9c6 和 04 1ad9f373 的面标选择分别处理有界、高内荷、高外点三种几何，[选盒 (1)–(6)](contact/select.md) 在不假定外窗任何根隙时得统一下盖，内侧加标块有 $c\kappa$ 谱隙。
 * [分配 (1)–(5)](contact/packing.md) 顺次切出首端余量不超过 $\kappa$ 的小盒时，一步只付一枚首根及全部保留排名对数余量正损失和 $O(1)$。故 $\delta_n=1-\lambda_n/F\ge c e^{-Cn}D_n$，$D_n$ 是最优分出 $n$ 份的共同相对余量。对发散排名，$\delta_n\le\epsilon\ll\kappa$ 时仍可分出 $n/(1+C/\log(c\kappa/\epsilon))$ 份。上界用 01 covariance/opposite (1)。未给 $\delta_n/D_n$ 的统一下盖，尤其未证明该比在近端不小于 $1-o(1)$。下一步看各次改动能否按同一张留量测度计价，或直接在两场的加权计数上传递。
+
+## 2026-12-12 12:35 PST 任意外环的整窗法向
+
+* [固定旧角 (1)–(4)](contact/freeze.md) 取 $k$ 为局部旧角，其余角合并为 $h$。$q_x(k+t h)-q_x(k)$ 的首谱质量在删去一块后，平方根变化上盖为 $C_d\sqrt{\eta\Gamma_{xh}(k)}$，$\eta$ 为删后首端余量。下盖改用二项式权，负谱不会与正首根混淆。
+* [整窗 (1)–(5)](contact/annulus.md) 接 09 702a92c0。与 09 外扩对相同场同一圈，$v$ 已调 $F=1$，孤立间隙 $d$，$F_s\ge1-d^2/100$，$|x|\asymp R\ge 2s$，得 $D_xF(v)\asymp p_R g_R^2 h_x(v|_{Q_{R/8}(x)})$。$p_R$ 是截断窗的倒剂量留数。无需假定截断余量和留数有双向界，也不要求全窗总质量受控。09 在查大侧的近竞争排名，本端续查局部量能否反映到两场的共同法向。
