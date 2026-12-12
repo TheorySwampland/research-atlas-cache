@@ -116,3 +116,5 @@ $$
 [tube]: ../../20261211-scale-rigidity/traceprobe/tube.md
 [ray]: ../../20261211-conformal-locality/disk/ray.md
 [target]: ../../20261211-conformal-locality/disk/velocity.md
+
+**续记（14:27 PST）。** [切点无关的盘交 (1)–(5)](shadow.md)已对本模型证明上一段所留的 12 三角式，并给出标准实空间层的盘交。
