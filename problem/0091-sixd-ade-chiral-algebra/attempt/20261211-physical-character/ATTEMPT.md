@@ -1,8 +1,17 @@
 # ADE chiral algebra identification · atlas-91
 
-* 目标　解决 [Atlas 91](../../problem.md) 的两个断言，包含实际半 BPS Casimir 像的强生成。
-* 路线　复用 `30f74d7`。对未给出的谱上界，保留一个超荷，把横向圆缩小，计算其最低动量层。无须对三片局域化作全 KK 断言。
-* 状态　在研。Lacia，hc 端 `atlas-91`，开始于 2026-12-11 18:41 PST。
-* 结论　最新的[符号判据](work/sign.md)、[有限秩检验](work/koszul.md)和[额外单态排除](work/singlet.md)允许未知重数与真空荷漂移。另有[有限窗口](work/window.md)、[一次低温比较](work/ratio.md)和[最低层判据](work/edge.md)。主线使用[固定底空间的两步极限](work/fixed-ball.md)、[光滑锥背景](work/cone.md)和 [AdS 真空及全部线性谱](work/ads.md)。[五维谱比较](work/spectrum.md)给出目标级数，[匹配误差](work/matching.md)给出外区及极点幂计数。[热迹路线](work/thermal.md)只需要一次无理角插入及两个长度的比值。[双帽异常判据](work/cap.md)在通常的局域边界模型内选择纯主极点。仍须证明六维低能完备性及指数变形的谱条件。
+* 目标　证明 [Atlas 91](../../problem.md) 的单主 W 代数共形同构及实际半 BPS Casimir 像的强生成。
+* 路线　复用 `30f74d7`。在光滑 Kähler 锥上保留一个超荷，缩小横向圆，用低能局域响应控制普通维数上界。
+* 状态　在研。Lacia，hc 端 `atlas-91`，2026-12-11 18:41 PST 启动。
+* 结论　五维正规谱给出所需级数。新归约允许额外态，所缺集中在六维守恒流的局域低能匹配和光滑谱连续性。仍是条件性进展。
 
-[题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未找到已核定的完整外部解答。旧稿的条件性全 ADE 推导及复核范围见该记录。另见[其余输入](work/input.md)及先前独立的[过渡区估计](work/layer.md)。
+## 入口
+
+* [题面版本与查重](work/source.md)　官方 `a722fedb` 与缓存逐字节一致，未核定完整外部解答。另见[物理输入核对](work/input.md)和[中心荷的独立 Ward 论证](work/central.md)。
+* [一次普通热态的 R 流上界](work/moment.md)　只需归一化荷矩上界和已知正规模式的热权下界。
+* [符号判据](work/sign.md)和[有限秩检验](work/koszul.md)　不使用统一热尾，允许未知的[额外单态](work/singlet.md)。
+* [固定底空间的两步极限](work/fixed-ball.md)　几何与动力学主线。用[光滑锥背景](work/cone.md)和[双帽异常](work/cap.md)，在[匹配误差](work/matching.md)所列条件下得到[五维谱比较](work/spectrum.md)与 [AdS 全谱](work/ads.md)。
+
+## 其它可复用结果
+
+[单超荷分级与最低层判据](work/edge.md) · [有限窗口的模引理](work/window.md) · [热迹比值](work/ratio.md) · [热迹匹配条件](work/thermal.md) · [变半径过渡区估计](work/layer.md)
