@@ -8,6 +8,12 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 00:06 PST
+
+[逐格替换 (5)](screen/cell.md)已按 t16x 复核修补。旧版直接对单站套有序投影，在场单位下漏去发散的 $1/g_{\delta aR}$。现先将单站投到清洁内壁，所得振幅 $C g_{\delta aR}$ 正抵消损失，后续平均沿用。子任务复查 (3)–(9) 未见其余硬伤。
+
+[内区来源 (1)–(3)](traceprobe/interior.md)给方片内部 $\nu_D(x,y)\asymp1/(Rr^3)$ 和 $P_D(x,y)\asymp1/(Rr)$，$r=|x-y|_\infty\le R$、$R$ 为方片半宽，第二位置留在固定比例内区。无边线原子。[二次权索引](lacunary/README.md)已改引 07 先完成的首态跨切线稳定性。
+
 ## 2026-12-11 23:59 PST
 
 [小片白报告 (1)](screen/grid.md)给出平面临界密度的极限。网距 $a$，每格只读半宽 $h$ 的精确小方片，$E[a_{Q_h}^2]/a^2\to t$ 时，归一局部磁荷的和与全部精确记录对任意固定二次目标的后验，联合收敛到精度 $t$ 的面白报告与相应后验。[逐格替换 (3)–(9)](screen/cell.md)用 t16x 任意有序壁和 t16v 白报告的上游估计，避开二维二点平方不可积。仅比较固定目标的条件预测，不声称整表的总变差收敛。

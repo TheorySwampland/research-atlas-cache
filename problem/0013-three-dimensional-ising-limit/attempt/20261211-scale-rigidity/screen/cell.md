@@ -46,7 +46,7 @@ $$
 $$
 由[有序投影 (1)][order]。现在给定目标支撑自旋的任意图样和极大全正图样。其对上述壁的条件律在共同背景下有序，故耦合后仍满足 (4)。两端中心自旋的平均差除 $g_R$ 至多 $C_d$，这是[白报告 (4) 证明中的极端边界振幅][noise]。所以 $E[H_z-L(z)X_{i_j}\mid\mathcal E,\text{目标支撑}]$ 随目标图样的振幅至多 $C_d e(h/a)^\gamma$。与 $F_R$ 取条件协方差，主项就是 $L(z)C_{i_j}$。另外 $E[H_z\mid\mathcal E]=1+O((h/a)^\gamma)$，由清洁盒壁的[相对混合][mix]及 Markov 性。除以该数得到 (3) 第一式，按同一密度估计及 (2) 即得第二式。$F_R$ 可以有任意符号，无需它递增。
 
-同一推导将 $H_z$ 换成中心附近的 $\sigma_i$，其原格磁荷正好为一，$E_0|\sigma_i|=1$。用半宽 $2\delta aR$ 的内盒得到
+对邻近站 $i$ 要先在清洁内盒磨光。令 $s=\lfloor\delta aR\rfloor$，先取 $\delta$ 充分小。用给出 $i$ 周围半宽 $s$ 的完整壁时 $\sigma_i$ 的条件均值 $P_i$，该预测振幅由正边界臂给出 $\|P_i\|_\infty\le C g_s$。给定外壁的均值差以及原格磁荷都不因替换改变，后者为一，因为所有足够远的点均在小壁外。将[有序投影 (1)][order]用于 $P_i$，内端半宽 $3s$，$E_0|P_i|\le Cg_s$ 抵消该式的 $1/g_{3s}$。对有序壁故有 $|\Delta\sigma_i-\Delta\sigma_{i_j}|\le C\delta^\gamma\Delta\sigma_{i_j}$。除以 $g_R$ 再按 (4) 的目标图样耦合得到下式。其余 $\delta<1/16$ 用 $|C_i|\le C_d$ 放大常数即可。
 $$
              |C_i-C_{i_j}|\le C_d\delta^\gamma
               \qquad (|i-i_j|_\infty\le\delta a R).                \tag{5}
