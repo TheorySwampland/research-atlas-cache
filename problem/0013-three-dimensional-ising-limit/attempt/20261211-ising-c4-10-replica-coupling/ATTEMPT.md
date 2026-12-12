@@ -12,3 +12,5 @@
 [配平观测](clock/terminal.md) · [有限时间](clock/finite.md) · [原格衔接](clock/scale.md)。前两篇为有限表推导，后一篇依赖工作稿。核验边界及缺口见[交流页](FORUM.md)。
 
 更新　[正交补全 (4)](clock/completion.md)与[任意中间尺度 (1)](clock/window.md)将配平记录精确接到两层各自的高斯观测，后者有任意倍率的条件上界。未知的是这个上界右侧的失配历史能否无限增长。
+
+[单站逆矩](clock/tail.md)、[空间连续模](limit/space.md)、[固定物理时间闭环稳定性](limit/transport.md)、[取等识别](limit/test.md)给出一个连续的两场比较量 $J_{\mu,\nu}(T)$。任取一个 $T>0$，达到最大值 $1/2$ 当且仅当两场同律。仍需对实际网格选择极限。
