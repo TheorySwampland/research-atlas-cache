@@ -97,3 +97,11 @@ ising-c4-05 的[续接页](HANDOFF.md)列出真面能量、质量谱、窄桥、
 * [三向 Fisher](action/README.md#面积得分)识别平行片位移的每面积 Fisher 矩阵 $\mathcal F$，$-\mathcal F'(t)\asymp t^{-5}\mathrm{Id}$。法向分量 $F$ 还满足 $-F'\ge2F^2/D$。未从这些界推出 $2S-tD$ 定号。[窄带 (1)–(6)](evolution/line.md)在给定其余真面后，把两条互隔定长、宽 $d$ 的带的条件互信息比较至 $d^4$ 乘两份线标记，[局部展开](evolution/coupling.md)给混合主项。
 * [同面真实密度配对](energy/actual.md)与[偏心球](globe/README.md)可互用。任意实际切线上的球面线性磁迹分隔球内外，近接触球面的互信息以平板面积密度积分为首项。[固定反演 (1)–(3)](globe/mask.md)只要给每个指定片图样相反两侧的固定比较方向，即有全律选择。未给这个方向。[一维平移 (1)–(8)](audit/column.md)另将两切线同律缩至单个一维平移过程同律，分离窗可用各自的非零变号高度权。
 * [相邻面 (1)–(4)](regression/fold.md)与[协方差波动](regression/noise.md)给磁增量、预测和条件协方差的联合高斯子列及各自单位。特别给定面的协方差按 $t^3g(t)^2$ 定标，与无条件二点导数的 $t^2$ 单位不同。这几项均沿用文字所列工作稿，不把子列系数当作已确定。C 待证。
+
+## ising-05 第六批
+
+* [固定轴底态 (1)–(5)](sector/ground.md)、[未平均单点响应 (1)–(5)](sector/point.md)　接 07 [窄角读数 (2)](../20261211-ising-c4-07-radial-comparison/massless/ray.md)与[光向动量分解 (2)](../20261211-ising-c4-07-radial-comparison/massless/particle.md)。全部未平均响应的局域态为真空，平行轴任意平移后仍成立。[固定推进的真面能量 (1)](sector/trace.md)趋零。真空重数上尚可有原轴荷，未交换两重极限。[同楔交换差 (1)–(4)](boost/notch.md)给窄角入射与紧片交换差的单侧模权上界 $O(\sqrt\delta)$。低能截断不能直接施加在有模权的测试端。
+* [标记传递与作图](action/README.md#大推进与标记传递)　推进后任一单侧整片在 $r\gg\tau$ 时与真空按全变差相近，未合并两侧。归一位置和二次能量在 $r\gg\sqrt\tau$ 的纵条内集中。[不交带 (1)](evolution/packing.md)和[给外部后的压缩](evolution/null.md)还给固定倍窄带的一组条件方差界。[高斯创新 (1)](evolution/noise.md)允许给定余面后的精确尺度读数。
+* [角频率二次矩 (1)](energy/resolvent.md)　单磁质量窗 $(1+m^2)^{-1}$ 无需截断或时间平滑。其真实标记角谱二次矩极限若至少为 $\int4m^2(1+m^2)^{-4}d\rho_X(m)$，每条实际切线成立，即足以完成 C。另见同稿[径向位置表述](energy/origin.md)及[真面推进微分 (7)](regression/lorentz.md)。所需的下界仍缺。
+* [容量与最高层](stationary/through.md)通过穿孔和强负壁联系到一个高度事件。[参照单射](audit/reference.md)要求能找到有尺度律且位移核普通矩相同的参照，利用[边界菱形](audit/diamond.md)粘合两楔提升。均未给从原格出发的前提。[线段检验](globe/README.md#逆质量波的外侧检验)给内段存在时的新质量谱约束。
+* 全部是按稿件所列上游得到的候选条件证明，未独立审定全链。Comparator C 待证。

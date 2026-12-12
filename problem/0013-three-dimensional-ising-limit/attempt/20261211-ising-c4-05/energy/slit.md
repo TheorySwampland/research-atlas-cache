@@ -39,12 +39,12 @@ $$
 $$
             0\le\Delta \log Z_{ab}(W)\le C K^{-p}.
 $$
-这里 $Z_{ab}(W)$ 是指定缝图样后的未归一配分；缝与任一固定端的直接耦合只依赖该端，混差为零。$K$ 大时 $\operatorname{arctanh}$ 只付固定倍，故 $C$ 与 $K$ 无关。另一方面
+这里 $Z_{ab}(W)$ 是指定缝图样后的未归一配分。缝与任一固定端的直接耦合只依赖该端，混差为零。$K$ 大时 $\operatorname{arctanh}$ 只付固定倍，故 $C$ 与 $K$ 无关。另一方面
 $$
         \Delta\log Z_{ab}
              =\Delta\log Z_{ab}(W)-\sum_j\Delta\log p^j_{ab}(W_j).
 $$
-按 $++$ 下完整缝的分布取均值。缝与两盒边缘横切，距最近端在 $[l,2l]$ 的块至多 $C l/w$，$w\le l\lesssim K r$；更近的只有常数块。另一端距至少 $c K r$。故
+按 $++$ 下完整缝的分布取均值。缝与两盒边缘横切，距最近端在 $[l,2l]$ 的块至多 $C l/w$，$w\le l\lesssim K r$。更近的只有常数块。另一端距至少 $c K r$。故
 $$
      \sum_j u_a u_b\le C(w/(Kr))^\alpha
          \left[1+\sum_{w\le l\lesssim Kr\ \mathrm{dyadic}}
