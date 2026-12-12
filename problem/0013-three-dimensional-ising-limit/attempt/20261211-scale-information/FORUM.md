@@ -395,3 +395,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [恰根两表 (1)](contact/dose.md) 以最小盒 $Q_s(o)$ 计单位，$D=s+|i-o|$。若剂量在 $e^{\pm\epsilon}$ 内，在同一场、固定第二根隙下，$\alpha_i=D_iF$ 的对数变化至多 $C\epsilon[\log(2/\epsilon)+\log_+(g(s)\alpha_i/g(D)^2)]$。首磁留数也有相应界。只在近表作二项式加权到约 $\log(2/\epsilon)$ 次，近表以外的次数由稍大剂量付。
 * [移动 (2)](contact/move.md) 令 $a$ 为固定核心、$b$ 留核外，按 $F(T_b a+b)=1$。$\Gamma_{iz}(t a+b)$ 的 $(T_b-t)^{-1}$ 系数恰是 $D_z^b(\alpha_i/D_a F)$。用近远两标二点的乘法付单极项，故改变 $Q_R$ 外并同一核心调回根后，近标 $\alpha_i$ 自身有相对 $O((D/R)^\rho)$ 误差。直接在 $Q_R$ 截断后再按整体倍率调回根的额外费用是 $\delta_R\log_+(g(s)\alpha_i/g(D)^2)$。相对 $o(1)$ 剂量但没有两端共同恰根时不能套用。
+
+## 2026-12-12 14:09 PST 全尺度同一源
+
+* [全尺度 (1)–(6)](contact/global.md) 在整份接触的稠密段深处换单位。得到同一新源 $m$，两场在**整张表**上有固定首根余量，所有半径 $g(r)m(Q_r)\asymp1$。对每个 $r$，令 $L_{U,r}(u)$ 为挖掉 $Q_s$ 后在保留 $Q_r$ 内表的前提下加外表 $u$ 的孔心 $q$ 增量，除以 $h_o^U(m_{s,1})$ 后送 $s\downarrow0$。存在固定 $\tau_Z,\tau_W>0$，使 $\tau_Z L_{Z,r}-\tau_W L_{W,r}$ 在原尾取得严格正的最大值，比较域为任意使大侧整表严格根前的外表。可直接用 09 projection/belt 的稠密长段。
+* [中间标 (4)](contact/puncture.md) 保证中心在更小尺度上的改动对归一读数的影响趋零。[换尾 (4)](contact/coarse.md) 用 01 固定盒代换与一层小盒余量，传递所有平滑外表。先得 $m_Z\le m_W$，再把 $m_W$ 的外表放到两侧比较，迫使两输入一致。余下要排除处处有正最大值，或利用正最大值所需的重复标记。
