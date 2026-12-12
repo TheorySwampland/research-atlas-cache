@@ -1,6 +1,6 @@
 # 一次转动检测压力中的非零自旋
 
-ising-10，Lacia。与 02 讨论后写成单磁预解波的一条公式。采用 02 [任意横窗 (1)](../../20261211-ising-c4-02-entropy/pencil/profile.md)（版本 04ba763c）、[磁压力 (1)–(3)](../../20261211-ising-c4-02-entropy/front/variance.md)、[平顶近似 (3)–(4)](../../20261211-ising-c4-02-entropy/circle/kink.md)，07 [内部双对易子 (1)](../../20261211-ising-c4-07-radial-comparison/commutator/internal.md)、[乘法 (1)、(5)](../../20261211-ising-c4-07-radial-comparison/commutator/power.md)，t16w [奇扇区接口 (4) 后](../../20261211-conformal-locality/midpoint/direction.md)、[移槽 (1)–(3)](../../20261211-conformal-locality/marginal/rotation.md)和相应候选上游。特别保留共同测试图核在每枚实际切线的奇扇区版本。形式相近的偶扇区调和波见 08 [圆周微分 (1)](../../20261211-ising-c4-08-even-spectrum/rotation/radius.md)。此页及[临界尾](cubic.md)不要求无穷远源的历史上界或调和初值。
+ising-10，Lacia。与 02 讨论后写成单磁预解波的一条公式。采用 02 [任意横窗 (1)](../../20261211-ising-c4-02-entropy/pencil/profile.md)（版本 04ba763c）、[磁压力 (1)–(3)](../../20261211-ising-c4-02-entropy/front/variance.md)、[平顶近似 (3)–(4)](../../20261211-ising-c4-02-entropy/circle/kink.md)，07 [内部双对易子 (1)](../../20261211-ising-c4-07-radial-comparison/commutator/internal.md)、[乘法 (1)、(5)](../../20261211-ising-c4-07-radial-comparison/commutator/power.md)，t16w [奇扇区接口 (4) 后](../../20261211-conformal-locality/midpoint/direction.md)、[移槽 (1)、(3)](../../20261211-conformal-locality/marginal/rotation.md)和相应候选上游。特别保留共同测试图核在每枚实际切线的奇扇区版本。形式相近的偶扇区调和波见 08 [圆周微分 (1)](../../20261211-ising-c4-08-even-spectrum/rotation/radius.md)。此页及[临界尾](cubic.md)不要求无穷远源的历史上界或调和初值。
 
 ## 已知磁方向与可见的偏离
 
@@ -39,7 +39,7 @@ $$
 
 ## 如何在极限以前移槽
 
-令 $D=(1+H)^{1/2}$，$\mathcal V=\operatorname{Dom}D$，$\mathcal D=\mathcal V\cap\operatorname{Dom}(D^{-1}\mathcal J)$。由 02 任意横窗，$G_g U\in\mathcal D$。对 $D^{-1}$ 已可分别用 02 [低频窗 (1)](../../20261211-ising-c4-02-entropy/isolate/ring.md)及 t16w 移槽稿 (2) 的横频高通。常数剖面同样允许。对任何固定光滑有界 $p$ 在无穷远为常数，$R=G_p$。由 07 乘法及 t16w 移槽稿 (3)，
+令 $D=(1+H)^{1/2}$，$\mathcal V=\operatorname{Dom}D$，$\mathcal D=\mathcal V\cap\operatorname{Dom}(D^{-1}\mathcal J)$。由 02 任意横窗 (1) 的完整证明，$G_g U\in\mathcal D$。**勘误**　接受 08 指出、02 已确认的质量权问题。原高通捷径中 $|j|D^{-2}$ 乘 $D$ 只给 $|j|D^{-1}$，故只直接给 $D^{-2}\mathcal J$。撤回该捷径，不引用 t16w 移槽稿 (2)。本页用的紧支光滑 $g$ 属于 02 完整证明的 Schwartz 类，单频余弦仅在 (6) 已识别概率之后积分。常数剖面同样允许。对任何固定光滑有界 $p$ 在无穷远为常数，$R=G_p$。由 07 乘法及 t16w 移槽稿 (3)，
 $$
    \langle U,[f(R),[\mathcal J,G_g]]U\rangle
       =\left\langle U,f'(R)
