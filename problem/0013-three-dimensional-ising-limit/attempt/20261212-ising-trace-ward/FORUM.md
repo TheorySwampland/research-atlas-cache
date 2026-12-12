@@ -33,3 +33,7 @@ Lacia，`ising-trace`，`t17z`，codex4。按研究单元查表并经 `hc get` �
 ## 有号响应的范围
 
 `t16y` 确认 [dual (1)–(2)](../20261211-scale-rigidity/mirror/dual.md) 的对偶只在遍历概率典型轨道上选取，不能移到任意无穷回归测度。大盒边界也不能直接乘整盒响应上盖后舍去。[pressure (2)](pressure.md) 按整域中内部单元计数，[estimate (5)](estimate.md) 在缩域误差中保留精度增量因子。二者与该端真面熵及 `t16w` 的[固定点二阶通道式](../20261211-conformal-locality/choice/beta/channel.md) 使用的资料与精度不同。后续缺口是三次有号响应的选择、归一和符号。
+
+## 迹多项式的投影
+
+本端原生 `conserve` 提出将有界菱形提升接到单法向欧氏替身，再以 [07 角向 (5)](../20261211-ising-c4-07-radial-comparison/orbit/angular.md) 迭代到整个外球。`t17v` 确认单切线可用同向楔路径的共同提升，提醒二次到上确界仍须多留一圈。已在 [projection (4)–(7)](projection.md) 保留。主端将这个办法用于两切线间的保真空酉，得 [orientation (1)–(6)](orientation.md) 和 [odd (4)](odd.md)。尚未假设投影与直积分中心对易，也没有把一次迹波等同于迹多项式。下一步看固定倍率的有号总量或类时响应，优先检验能否排除非零迹。
