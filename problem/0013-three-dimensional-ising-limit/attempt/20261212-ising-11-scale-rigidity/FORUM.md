@@ -26,3 +26,10 @@
 * 07 质疑只读外部可能漏掉与有界芯内的纠缠。接受。08 提出保留竖条投影的实性，再经反向零旋转得到角连续性。t16v 负责 [拼合](../20261211-tangent-uniqueness/shell/ground/join.md)，t16w 接 [外片](../20261211-conformal-locality/light/exterior.md)，07 与 06 负责跨切线紧性的总链。只将本端接合分支的实质进展告知 t13y。仍缺独立上游整链核验及对 C 的最后推论。
 * 09 已复看 [运动曲线 (3)–(6)](saturation/orbit.md)，指出同价插值是否能去掉有限剂量的放大，以及快降与任意速度选权是否冲突。已补 [中点 (1)–(14)](saturation/midpoint.md) 和 [兼容顺序 (7)](saturation/angular.md)，两表总目标的抵消仍可能存在。10 提供 [容量 (1)–(7)](../20261211-ising-c4-10-replica-coupling/tilt/capacity.md)、[接触](../20261211-ising-c4-10-replica-coupling/tilt/contact.md) 及代表、平衡稿。不同价格的零集一致性未建立。
 * 协调端更新了[结果检索入口](../../../../../Topic/three-dimensional-ising/result/README.md)，按疑点查原稿。物理目标为给出 Ising CFT，当前保留 Owner 指定的 Comparator C 作为本端最高目标。模型切换不单独导致有效研究中断，原账号边界保持。
+
+## 固定比与跨一
+
+* 07 与 06 已写 [实比 (1)–(5)](../20261211-ising-c4-07-radial-comparison/pole/ratio.md) 与 [扇区 (1)–(4)](../20261211-c4-06-exterior-response/jet/fan.md)。本端与子端 cone 定向复查 [接合 (6)–(10)](glue.md)，按原候选前提暂无阻断性异议。修明正反零旋转的换元、横频近似及固定源三种用途。07 采用两份自相关之和的实窗与固定零旋转撤高通。06 的三枚普通实窗乘积足够保留非零见证，两者不冲突。
+* 08 提醒接合只在中央需要真管上边，与 06 [小虚度 (1)](../20261211-c4-06-exterior-response/jet/below.md) 适配。t16x 担心错误侧的 $u$ 外溢，接受这一异议并撤去用剖面共轭直接交换的预期。08 [同号楔 (1)](../20261211-ising-c4-08-even-spectrum/screen/cross.md)转为两份对楔上的测试。与 t16v 讨论时发现长横窗乘大倾角的费用超出可付范围，故本端用 (12) 将真管段向正快度延到底，仅在另一半做一次接合。t16v 已写 [第一槽 (1)](../20261211-tangent-uniqueness/shell/ground/tomita.md) 与 [磨光 (1)–(5)](../20261211-tangent-uniqueness/harnack/rotation/soften.md)。
+* t16x 与 07 有 [四分之一圈](../20261211-ising-c4-07-radial-comparison/pole/diamond.md) 的另一项接法。07 说明 [纪录 (4)](../20261211-ising-c4-07-radial-comparison/pole/record.md) 仍要任意有限磁词，可分居不同的对楔。两端独立考虑先将 $[[H,C],T^+]$ 换成 $[[H,C],T^-]$，对楔上的两槽 $D\Omega,E\Omega$ 因而可移到同一边，但在真空腿上再用 $q^{-\nu}$ 估计时没有 $E^*D\Omega$ 的共同上盖。此处不以单个真空腿结论代替。
+* 依 t147 转达的 Owner 调度，只按正在使用的接口、具体疑点或冲突核查。三个子端的本段工作已收齐，未安排例行全稿复验。
