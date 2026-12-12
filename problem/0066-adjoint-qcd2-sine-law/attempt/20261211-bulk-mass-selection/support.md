@@ -111,7 +111,12 @@ $$
  \delta p_\epsilon=\epsilon r_\epsilon\,\delta X\,r_\epsilon
  \tag{10}
 $$
-when paired with any bounded finite-trace-support operator. For detail, Haagerup $L^2$ embeds continuously in the weak $\tau$-space $L^{2,\infty}$ by homogeneity of the distribution function. These test operators are in the Lorentz predual $L^{2,1}$. In the difference quotient the extra factor $\alpha_h(r_\epsilon)$ converges strongly with adjoint and is uniformly bounded. Its product with a finite-support test converges in $L^{2,1}$ by ordinary $L^2$ convergence and boundedness on a uniformly finite trace support on one side: split the singular-value integral at a small positive number and use the operator norm near zero. Rearrangement Hölder now gives (10).
+when paired with any bounded finite-trace-support operator. Here is an elementary bound for the weak differentiation. A homogeneous Haagerup $L^2$ element $Z$ satisfies $\tau(1_{|Z|>a})=\|Z\|_{2,H}^2/a^2$ by scaling, with constant fixed by applying (3) in the window of $|Z|^2$. Consequently
+$$
+ |\tau(A Z)|\le a\|A\|_{1,\tau}
+      +2\|A\|_\infty \|Z\|_{2,H}^2/a
+$$
+for bounded trace-class $A$. With test $C$ the resolvent difference quotient pairs the $X$ difference quotient against $A_h=r_\epsilon C\,\alpha_h(r_\epsilon)$ times $\epsilon$. These $A_h$ are uniformly bounded and converge in ordinary trace norm by strong-star convergence of the resolvents. Apply the estimate first with $A_h-A_0$ and the bounded Haagerup-norm difference quotients, taking $h\to0$ and then $a\to\infty$. Apply it next with $A_0$ and the error from $\delta X$, taking $h\to0$ then $a\to0$. This proves (10).
 
 The function $s\mapsto\tau(C_s p_\epsilon)$ is differentiable in the ordinary sense since $S C_s^{1/2}\in L^2(\tau)$. Its derivative up to sign is (10) paired with $C_s$. By (8) this gives
 $$
