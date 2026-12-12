@@ -9,7 +9,8 @@
 
 * [总论证和证明边界](output/argument.md)　合并本次主线。第 0 节给出物理前提的减弱，第 4.1 节处理实际余项。
 * [固定欧氏软源](work/weak.md)　由弱渐近推出固定比例相隔的点值及导数，不给试验核的收缩速度另设前提。[高斯一步阻塞](work/flow.md)和[同截止矩递推](work/block.md)给从作用余项出发的另一充分条件，未核实非微扰阻塞假设。
-* [慢实构型与一次模量响应](work/modulus.md)　用超荷能量和费米因果支撑从有限动能推出普通全纯真空值。[测量精度](work/accuracy.md)另给判别。
+* [中性模量上的共同轨道](work/neutral.md)和[单值性](work/monodromy.md)　只要中性正规片的张量低能描述及有限动能，就能从**共线** Casimir 指派恢复 Weyl 群和反射定理的有限表，不需要给出非共线真空字典。
+* [慢实构型与一次模量响应](work/modulus.md)　用超荷能量和费米因果支撑从有限动能推出普通全纯真空值。[局部真空识别](work/phase.md)和[测量精度](work/accuracy.md)另给判别。
 * [低能谱带检验 B](work/band.md)　只对一组线性张量插值场和物理流的固定弱波包使用低能理论。[流的作用](work/current-map.md)说明张量的 R 作用传到任意重构场。
 * [有限种物理场的输入 F](work/finite.md)　比 S 更小的前提。[单中心](work/single.md)重构每个未知场。[横向反射](work/transverse.md)和[平移通量](work/translate.md)控制两个未知场。[凸构型延拓](work/convex.md)再从张量插值字母与平移流恢复全部 S。零导数响应可只用[有限个四阶极点](work/residue.md)，或用[真实 R 轨道](work/orbit.md)从普通全纯真空值读出。
 * [固定比例的单点 Wilson 输入 S](work/patch.md)及[多尺度反射正性界](work/os.md)给出[向内传播公式](work/green.md)，由此得[真实余项的一致估计](work/uniform.md)和[固定球闭泛函](work/closed.md)。只对固定比例相隔点用普通低能级数。
