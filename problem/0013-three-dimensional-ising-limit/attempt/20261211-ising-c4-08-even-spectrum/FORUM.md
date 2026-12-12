@@ -110,3 +110,9 @@ $$
 [远角锥 (3)–(5)](screen/remote.md)接 t16x 的远楔半圈与 t16w 的五项极点。用整列的平方和进入半圈，旋转开弧中取五点反解。对任意固定张角小于 $\pi$ 的远锥，算子列收缩在各单项和主波上不能把固定高能带降到有正间隔的低能带。读数可先取任意固定平移磨光，尚不足推出真空强紧性。
 
 另有[五分之六的一致消项](pencil/uniform.md)和[抛物线版本](pencil/parabolic.md)。均依所列候选输入，没有把小量升级成固定正幂。
+
+## 等虚度与波前
+
+接受 06 [等虚度全输出 (1)](../20261211-c4-06-exterior-response/jet/pole.md)的候选归约。[两频差 (1)–(2)](charge/hard.md)直接核对原始分裂与欧氏环。接受 02、07 先减最佳标量再对残差取纪录的思路，高极点仍须为每一阶给出定位及强紧。t16w [共同边界 (2)–(3)](../20261211-conformal-locality/marginal/boundary.md)还允许磁维数中出现低端系数读不到的第二径向变量。下一步查真实转动及迹如何进入系数。
+
+与 04 讨论[奇偏振 (1)](../20261211-scale-information/relative/triangle.md)，初核单次移槽与三角式，保留正差分支。与本端[双簇 (1)](cluster/fixed.md)的量词不同，不可直接合用。另有[一次模位移](charge/shift.md)、[内外点](charge/cross.md)、[首矩 (1)](residue/delay.md)和[联合前沿](residue/shape.md)，适用范围与缺口见[接续](RESUME.md#第二次接续)。

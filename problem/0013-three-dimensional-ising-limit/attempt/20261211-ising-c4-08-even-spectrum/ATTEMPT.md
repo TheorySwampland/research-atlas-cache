@@ -129,3 +129,10 @@
 
 * [列放大 (3)–(5)](screen/remote.md)在 t16x 远楔与 t16w 固定极点的前提下，对 $b^2\widehat f c_R/d_R$ 的五份空间角频率分别成立，$f$ 空间圆对称，$d_R\ge1$ 给统一真空负图。任意张角严格小于 $\pi$ 的一个远角锥内，允许列长任意的算子列收缩。任意有固定谱隙的普通能量下降部分在这些向量上消失。未将有限多个锥的全部联合单位球视作单锥单位球。
 * [软波 (1)–(3)](pencil/soft.md)、[临界项消失](pencil/vanish.md)和[一致版](pencil/uniform.md)把[纯奇异](normal/singular.md)反馈至法向转移，得固定横向紧片上小于五分之六阶首项的余量。先有大 $O$ 才用纯奇异性，方向不循环。[整抛物线](pencil/parabolic.md)接 02 分环，$Q_*$ 在同一测试族上也有 $o(A^{-5/6})$。不保证实际能量图单位球上的一致性或多一份正幂。
+
+## 单磁波前与内外点
+
+* [波前首矩 (1)–(2)](residue/delay.md)将任一实际切线上的 03 整锥压力 $\ell_X[f/\sqrt m]$ 写作 $R\|f\|^2-\langle e^{iRM}J_X f,\Lambda e^{iRM}J_X f\rangle$ 的极限，允许正无穷。证明依次用[中线](residue/midline.md)、[复波](residue/arrival.md)、[梯度](residue/energy.md)、[固定窗](residue/front.md)和[实时间](residue/radiation.md)。[标记](residue/marked.md)及[联合极限](residue/shape.md)给一次采样的前沿独立性。使用奇扇区二重对易子等号。
+* [两截面绝对差 (1)–(6)](residue/critical.md)与[迹响应 (1)–(5)](residue/response.md)不取额外角图。前稿不需要奇扇区的二重等号。若每枚切线上有一对不同热参数在临界权指数处的绝对差下极限为零，则完整 C 成立。尚缺上界。
+* [一次模位移](charge/shift.md)及[有限表](charge/gram.md)提出外磁点与截锥内有限磁字的检验。[内点](charge/mirror.md)、[回归](charge/walk.md)、[内外点](charge/cross.md)及[严格缺口](charge/loss.md)给同一枚切线遍历全部内点参数的必要条件。须使用实际磁场网，不能只用单磁直和网。
+* [远楔](charge/far.md)与[远锥](charge/orbit.md)处理固定极点记录，保留共同负质量图等输入。两槽方向相同时极限只读质量，不保证真空值。[等虚度核验 (1)–(2)](charge/hard.md)以两枚硬频相减校准 06 的欧氏环。没有定出相对磁首项的系数。
