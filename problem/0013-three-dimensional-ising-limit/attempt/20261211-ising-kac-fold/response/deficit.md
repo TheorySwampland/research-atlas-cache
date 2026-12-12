@@ -58,9 +58,7 @@ $$
 $$
  \begin{aligned}
   0&\le b_X(sw;x)-b_X(sw+v;x)\\
-   &\le \min\left\{ C\sqrt{\epsilon U_h(x)},\ 
-              C\sqrt{\epsilon(U_{s w}(x)+\epsilon)},\\
-                                     e^{-c U_{s w}(x)}\right\}\\
+   &\le \min\left\{ C\sqrt{\epsilon U_h(x)},C\sqrt{\epsilon(U_{s w}(x)+\epsilon)}, e^{-c U_{s w}(x)}\right\}\\
    &\le C\sqrt{\epsilon\log(1/\epsilon)}\,
                            \sqrt{\min(1,U_h(x))}.
  \end{aligned}
