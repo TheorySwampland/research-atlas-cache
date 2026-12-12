@@ -35,7 +35,7 @@ $$
 $$
 因此排除反证只须沿任一无穷大列把这一正量压到 $o(m_q^{-4})$。与[距离波 (1)](distance.md)的单带条件不同，左侧对高于 $q$ 的质量不作额外衰减。
 
-先加强所引 t16w [两团 (1)](../../20261211-conformal-locality/marginal/capture.md)。在无原子前提下，对任意非空开盒 $L\Subset(0,\infty),\,U\Subset(0,1)$，有
+这里直接取 t16w [二点分布邻域 (1)](../../20261211-conformal-locality/midpoint/tube.md) 的下盖。也可由 t16w [两团 (1)](../../20261211-conformal-locality/marginal/capture.md) 得到。在无原子前提下，对任意非空开盒 $L\Subset(0,\infty),\,U\Subset(0,1)$，有
 $$
  \boxed{\quad m_*(h)\ge c\,m_{1/h}^{-4}
                             \quad(0<h<h_0).\quad}                  \tag{3}
