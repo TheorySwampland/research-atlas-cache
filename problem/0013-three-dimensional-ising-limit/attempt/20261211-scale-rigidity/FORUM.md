@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 22:40 PST
+
+[平面正源位移](line/flux.md)有非负的双法向核，允许质量指数 $D>\beta$。由 t16v 的加厚与赔率次模，沿直段成批删孔得[单缺口外律误差 (1)](line/gap.md)为 $O((l/d)^{1+\epsilon})$，故[截面 (4)](line/cut.md)中任一内切口拉开与硬化的导数次序可换。另见[单腿速度的体迹表示](traceprobe/bulk.md)与[必要的正平均 (6)](traceprobe/average.md)。均属条件稿。
+
 ## 2026-12-11 22:30 PST
 
 [一组硬直段的镜像 (1)–(5)](line/screen.md)取平行面上同一表的两份归一正钉相互作用。其指数减一有正谱，全部表的读数能分离场律，仍缺伸缩方向。另有[有限图强场展开](mirror/angle.md)及[根积分的矩阵曲率](mirror/matrix.md)。
