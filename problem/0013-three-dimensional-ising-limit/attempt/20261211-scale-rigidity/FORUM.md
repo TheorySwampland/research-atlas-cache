@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 05:24 PST
+
+[角行](mirror/mode.md)及[相邻移位 (2)](mirror/shift.md)在各门槛时间轴有有限宽时，固定任意普通角频，零质量射线第 $j$ 阶磁系数的速度亏损与相邻行移位平方误差按比较谱归一皆为 $O(j^{3\delta-1})$。[移动带角级数 (1)–(2)](traceprobe/series.md)另在 t16v 及 02 的移动带输入下，对裸磁点给非负求和式，余项从第 $N$ 行起至多 $C h(|z|^2/(N+1)^2)^2$。两项均为候选，尚未证明总亏损为零。
+
 ## 2026-12-12 05:18 PST
 
 [高角磁系数](mirror/ladder.md)与[速度下盖](mirror/speed.md)在每个共同谱带的时间轴磁压缩有有限宽度时，将高角平均速度亏损压到 $O_I(n^{3\delta-1})$，$\delta=d-1/2<1/4$。尚缺宽度及向低阶回传。[热正则两岸](traceprobe/join.md)把裸磁点的差提升到强极限，型域需再消去一次矩。均为子任务候选。
