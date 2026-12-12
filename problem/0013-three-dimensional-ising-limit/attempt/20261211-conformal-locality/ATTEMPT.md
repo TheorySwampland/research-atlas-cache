@@ -26,6 +26,8 @@
 
 ## 原格的二阶变化
 
+按前提选择结论和核验次序，见[一步变化入口](choice/beta/README.md)。
+
 [一步二次式 (1)](choice/beta/step.md)给原格靠近具有尺度律的切线时的一步变化。将线性投影除以两律距离的平方，极限为 $2\pi\log2$ 乘维数三标量的三点型。证明按[无穷远坐标](choice/beta/coordinate.md)、[球面首项](choice/beta/projection.md)、[计数位置](choice/beta/shift.md)、[条件对数恒等式](choice/beta/condition.md)、[换精度](choice/beta/channel.md)及[恢复磁单位](choice/beta/gain.md)组织。[二维情形](choice/drift/normal/sign.md)及[更高维](choice/drift/normal/cubic.md)将其用于消去法向偏离。若所有切线均有尺度律而 C 仍失败，每条切线的维数三偶标量至少二维，且恰为二维者的三点型必须完全为零。尚不能排除这些退化情形。
 
 [虚拟一次变分](choice/drift/affine/virtual.md)与[距离平方余项](choice/drift/affine/taylor.md)进一步给出[一步三次上盖及格内公式](choice/beta/third.md)。此处要求参考切线的边际标量重数不变。若三点型为零，仅用二次速度趋零来排除漂移仍不够。
