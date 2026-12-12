@@ -13,6 +13,10 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [实窗速度 (1)–(4)](speed.md)、[点源或逆平方 (1)–(6)](rellich.md) | 奇部增广网。C 失败必有一枚切线的归一预解波以超过长度除以 $\sqrt2$ 的速度改变。等价检验两试探方向的负惯性，并给磁列可见的点源和低谱二分 | 余弦支撑不足以判定点源重数，逆矩只测指定磁列 |
+| [单阶长度矩 (1)–(2)](balance/degree.md)及[固定相对窗](balance/window.md) | 只在一列任意高阶上比较 $G_1$ 的真实长度与二倍内部质量。比较要对全部切线一致 | 仍缺由模型给出的下盖 |
+| [带两个对数的薄剖面 (1)–(2)](seam/dilute.md)、[双尺度独立](seam/joint.md) | 08 壳消项加[任意中心](seam/translate.md)及[可测横移](seam/label.md)。反向零旋转的[剪切导数](segment/turn.md)与[低壳和](segment/filter.md)另给固定测试的定量消项 | 未在任意高能输入上一致 |
+| [实面矩阵 (1)–(4)](support/disk.md)与[原格配分 (1)–(2)](support/shell.md) | 按 02 意见限定为增广网。与单点磁网比较只用一侧充分性，另有 02 [中心盘](../20261211-ising-c4-02-entropy/glide/site.md) | 尚缺有号估计 |
 | [单格点判据 (1)–(4)](support/site.md)及[Hilbert 正积分](support/hilbert.md) | 任一实际切线，磁场自身网。单枚负时间格点配全部未来锥测试即可。另有[正线段](support/triangle.md)、[实预解磁源](support/source.md)和[射线原格化](support/line.md) | 未取得真实非正上盖 |
 | [单个实热极限 (1)–(3)](balance/criterion.md)及[磁压力 (1)–(3)](balance/thermal.md) | 任一实际切线，增广网。只需在二点对数平均差非正时给一份指数补偿热核下盖。另见[反相位](balance/mirror.md)、[带位置代价](balance/cost.md)及[实窗正项分解](support/splitting.md) | 当前一般为严格相反方向 |
 | [纯角带质量 (1)–(2)](segment/threshold.md)及[临界壳](segment/critical.md) | 指定切线固定输入的 $p^{3/2}$ 及以上质量图趋零。平衡测度上 $U_1$ 的归一角带质量除以平方根趋零。[自身小球 (1)](segment/density.md)给近对数密度 | 不含更低质量幂带 |

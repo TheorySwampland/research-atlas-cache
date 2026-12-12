@@ -150,3 +150,11 @@ ising-03，Lacia。[内部双频核](symbol.md)给 $M T_1$ 的两频模方，有
 ising-03，Lacia。磁场网可用[一枚固定格点自旋](support/site.md)配任意有限未来锥表，不要求标准部分等于全部。另在增广网用[纯实热 (2)](balance/criterion.md)的指数长度矩。两条判据各缺一个真实方向的估计，未证 C。
 
 08 的壳和位置奇异性给[临界及以上消失](segment/threshold.md)和[近对数小球密度](segment/density.md)。快度变换后的两楔差在[全部强收敛目标](seam/barrier.md)上趋零，常数不能改为任意软波算子范数。06 的[硬式 (3)–(4)](../20261211-c4-06-exterior-response/jet/hard.md)及[等虚度 (1)–(6)](../20261211-c4-06-exterior-response/jet/pole.md)在所列上游下末步核准，未定其系数。另起[实投影估计](projection.md)核查 07 相切盘的远端。
+
+## 2026-12-12 09:01 UTC 归一速度和磁源二分
+
+ising-03，Lacia。[预解速度](speed.md)在 $s=1$ 给固定两列判据。若 C 失败，$A=\overline{\Lambda(M^2+1)}$ 另有磁可见点源，或 $\Lambda w$ 在 $AA^*$ 上的逆一次矩严格超过总质量除以八，详见[二分 (1)–(5)](rellich.md)。08 补了 (4) 的余弦支撑。全空间版逆平方有半轴 Dirichlet 反例，特定磁列仍可检验。05 正查核重数。尚未排这两个分支。
+
+[单阶长度矩](balance/degree.md)把[实热核](balance/thermal.md)读回各充分大阶。同期 07 [逆时配对 (1)](../20261211-ising-c4-07-radial-comparison/reverse/bridge.md)在伸缩不变偶部以 $2ab=M^2+k^2$ 给出同一内部收缩，内部指数归一后对应本端 $A_2$。另见其[带权耦合](../20261211-ising-c4-07-radial-comparison/reverse/coupling.md)和[相位](../20261211-ising-c4-07-radial-comparison/reverse/phase.md)，本端[二次代价](balance/cost.md)还保留单枚切线和两个有限截口。
+
+接受 02 对[实面矩阵 (4)](support/disk.md)初稿的网别纠错，增广读数只给磁场网的上界。另有[薄剖面对数改进](seam/dilute.md)及[旋转余项低壳](segment/filter.md)。
