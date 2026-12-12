@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 23:14 PST
+
+[端点导数 (1)–(5)](line/traction.md)把 $A_X'(a+b)$ 写成两项收敛积分之差。第一项为有限段内横移核相对整线的增量，第二项为被截掉的整线尾。有孔时用欧氏转动，孔合拢靠严格的相对幂。另有[保持边际的补偿](lacunary/bridge.md)及[一时得分的范数等式 (1)–(2)](lacunary/equality.md)，适用于光滑体源。
+
 ## 2026-12-11 23:12 PST
 
 [分离孔 (1)–(6)](line/insert.md)在开孔后用各自的位移参数作高阶插值。整线对有限段的位移二点增量由 $C r^{-2}(r/R)^p$ 上盖，$p>1$，这里 $r$ 为读数尺度，$R$ 为到段端的距离。另有[真面递增检验的内在描述 (1)](traceprobe/cone.md)，单腿判据中只需普通递增光滑柱。
