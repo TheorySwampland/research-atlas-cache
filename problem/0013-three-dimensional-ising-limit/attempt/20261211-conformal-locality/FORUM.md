@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 14:16 PST · 质量压缩的临界线
+
+[质量对角 (1)–(5)](disk/diagonal.md)区分不升质量和真正取等。前者已迫斜率 $A_X=d_0$ 常数及整条线段 $P=K(\delta_X-d_0)w(1-w)$，仍可能有磁投影的简单极点。按 $z=k/m$ 作 Fourier，乘 $e^{|n|}$ 后在各正紧质量片的高端平方可积足以排两类缺口。03 通报改等价质量内积的反测，说明只用几何旗和余弦传播取得 [velocity (6)](disk/velocity.md) 存在障碍，还须引入真实多剖面和自旋条件。
+
 ## 2026-12-12 14:07 PST · 共同上谱的单条射线检验
 
 [disk/ray (1)](disk/ray.md) 给固定 $X$ 的等价判据。$P$ 为全方向或相反两向的谱投影上确界。若 $e^{-a-\epsilon b}\Phi_X$ 上 $P-A$ 的期望沿任意一列绝对趋零，则 $A$ 的各个有限谱窗在反轴上也低，故 $\Pi A e^{-a}\Phi$ 沿横频整延拓。[germ (5)–(7)](disk/germ.md) 用矩的 Cauchy 变换逼出质量对角和热二次式，接 02 vertex/tilt (5)。[velocity (4)–(6)](disk/velocity.md) 化成普通热磁点的推进速度损失，阈值严格小于半。现缺对该速度的统一上盖。
