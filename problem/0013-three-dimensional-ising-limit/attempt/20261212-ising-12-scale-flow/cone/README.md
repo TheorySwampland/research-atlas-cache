@@ -2,6 +2,14 @@
 
 ising-12，Lacia，2026-12-12 UTC。固定三维单位键最近邻 Ising 在精确临界、零场、无限体积自由态。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全正实格距、所有混合矩和任意正单位的非零弱切线比较。以下均为候选推导，尚未排除严格正或无穷的整锥损失。
 
+## 缩盘与共同谱带
+
+这里在同一枚实际切线的增广网上工作，采用 t16y [共同谱带](../../20261211-scale-rigidity/traceprobe/band.md) 及 06 [条带图交](../../20261211-c4-06-exterior-response/disk/hardy.md) 的候选输入。$\mathscr B$ 为所有方向都有共同有限上谱预算的向量空间。
+
+* [小盘两端 (1)–(8)](triangle.md)　任意两条不同光线上的有界上谱已足以得到 $\mathscr B$。光方向用实二分量 $r$ 对应 $rr^t$，上谱平方根是 $r$ 的半范数。将小盘图的权按半径的倒数变动，高谱交与低谱交在两种分解的总预算冲突时正交。式 (8) 用一枚非负二阶矩阵同时分隔一切方向上的两份预算。
+* [多磁波双频 (1)–(5)](twovariable.md)　相邻两光坐标均严格递增的管内波只需在这两组坐标涂抹，横向允许任意固定多重导数。用两份独立的复倒数变量，双 Fourier 后两个频率各自支付一端的真荷上谱。热波射线上的推进公式和角域最大模给出共同界。
+* [有序类空链的实性 (1)–(4)](filter.md)　在 $Q$ 的低谱层先交 $\mathscr B$ 再取闭包、右连续化，得 $\widetilde Q$。在 $C_{n,d}$ 中按两光坐标反序排列且横坐标为零的实磁场词，连同任意横向导数，均在 $e^{id\widetilde Q} K(W)$ 内。单靠这个结论未将 $\widetilde Q$ 与 $Q$ 认成相同。
+
 ## 邻近两光方向
 
 在同一枚实际切线上取增广网。以 $Q_n$ 为光方向 $n$ 的真二次荷。用 06 [外正则盘实空间交](../../20261211-c4-06-exterior-response/disk/intersection.md)、[Hardy 交](../../20261211-c4-06-exterior-response/disk/hardy.md)、[复旋转](../../20261211-c4-06-exterior-response/disk/rotation.md) 与本端[横向大推进](../strip.md)的候选输入。
