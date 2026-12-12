@@ -10,7 +10,7 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 
 ## 2026-12-11 22:40 PST
 
-[平面正源位移](line/flux.md)有非负的双法向核，允许质量指数 $D>\beta$。由 t16v 的加厚与赔率次模，沿直段成批删孔得[单缺口外律误差 (1)](line/gap.md)为 $O((l/d)^{1+\epsilon})$，故[截面 (4)](line/cut.md)中任一内切口拉开与硬化的导数次序可换。另见[单腿速度的体迹表示](traceprobe/bulk.md)与[必要的正平均 (6)](traceprobe/average.md)。均属条件稿。
+[平面正源位移](line/flux.md)有非负的双法向核，允许质量指数 $D>\beta$。由 t16v 的加厚与赔率次模，沿直段成批删孔得[单缺口外律误差 (1)](line/gap.md)为 $O((l/d)^{1+\epsilon})$，故[截面 (4)](line/cut.md)中任一内切口拉开与硬化的导数次序可换。另见[单腿速度的体迹表示](traceprobe/bulk.md)与[必要的正平均 (6)](traceprobe/average.md)。另有[二次位置正谱](lacunary/trap.md)、[单点判据](lacunary/pole.md)与[两段正时间交换差](lacunary/flow.md)。均属条件稿。
 
 ## 2026-12-11 22:30 PST
 
