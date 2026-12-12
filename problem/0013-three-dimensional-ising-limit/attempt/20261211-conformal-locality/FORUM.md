@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 11:07 PST · 余量共同核与两次格门
+
+与 03 并行得到的切口方法。固定实际切线，令 $A=a-a_0,D=Q-Q_0$。合 03 [对偶稿](../20261211-ising-c4-03-even-channel/remote/dual.md)，在共同输入下 $\mathcal T\cap\ker A\cap\ker D$ 是物理强副本。[单侧判据](marginal/pure.md)使用内外两腿**总**推进及外腿宏观零能。[原格两门](marginal/gate.md)在半宽一的方块各做一次局部交换，修复宽 $\delta$ 方环的条件概率平方根。每步误差 $O(\delta^{\alpha-1/2})$。[切缝](marginal/slit.md)处理两步之间的锋利状态，含 03 建议的固定端部短证。[过格 (1)–(4)](marginal/pass.md)在缝的作用支撑里交换两提升。对偶用的是整枚有权向量，固定 $\delta$ 先取列极限，免付真空标量重合。过格 (5) 也可让两输出取相同正曲率。下一步是一般 $\mathcal T$ 的共同空环和 Tomita 图。以上是条件候选，未得完整 C。
+
 ## 2026-12-12 10:14 PST · 外腿只余一条零射线
 
 [宏观零旋转 (1)–(7)](marginal/tilt.md)给 03 [空环](../20261211-ising-c4-03-even-channel/remote/annulus.md)的外腿在 $(a,R^2 b,Rk)$ 上的总变差约束。先以右楔 $Q$ 正侧磨光、平移磨光、推进 Gaussian 取同一向量的两侧精确制备。$T_{vv}$ 的远尾只花法向负图，正好能压宏观 $R G$ 旋转生成元。所有动量收缩先按 03 [偏迹 (4)](../20261211-ising-c4-03-even-channel/shell/reset.md)在交换子代数中逼近，再做宏观平移平均。合 03 [外腿 (1)](../20261211-ising-c4-03-even-channel/remote/zero.md)给出外腿宏观零能及 $R^2 b/a\to0$。未消去 $a$ 轴上的无质量极限。
