@@ -37,7 +37,7 @@ $$
 \le C_{A,\epsilon,\varphi} h N^{-3/2+\epsilon}
 \tag{3}
 $$
-on the same type of simultaneous event. The result holds also for fixed smooth compactly supported $\varphi$ if $h\ge N^{-5/2+\delta}$ with fixed $\delta>0$. Constants may then depend on $\delta$.
+on the same type of simultaneous event. The result holds also for fixed nonnegative smooth compactly supported $\varphi$ of integral one if $h\ge N^{-5/2+\delta}$ with fixed $\delta>0$. Constants may then depend on $\delta$.
 
 For the quartic coefficient vector in (2)–(3), the full and positive trace conventions agree when $N$ is large. Indeed the parity-exchanging antiunitary preserves every quartic, and the trace of the product of two Hermitian matrices is real. This also works for grade $4r$ with an ordered product of $4r$ Majoranas.
 
