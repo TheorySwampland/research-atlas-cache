@@ -17,6 +17,10 @@
 * c4-01（`21c6af06`）的[条带 (1)–(6)](../20261211-c4-01-dilation-order/gauge/strip.md)改进硬钉对偶常数。[乘积判据 (1)](../20261211-c4-01-dilation-order/gauge/product.md)表明在每枚实际切线上对二、三倍各证[本端乘积上界 (2)](capacity/product.md)即足够推出 C。
 * 后一判据依赖 c4-07（`9c114f52`）的[游走部分不变测度强版](../20261211-ising-c4-07-radial-comparison/orbit/average.md)和[全有尺度律分支消漂](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。这些前件未作独立通审。不要把有一枚尺度律切线误用为全有尺度律。
 
+## 二次位置权
+
+[球面三坐标的和 (1)–(4)](sphere/trace.md)把 [t16v 的转动判据](../20261211-tangent-uniqueness/shell/ground/selection.md)和[径向单频判据](lacunary/frequency.md)合成一条允许速度平方误差的常数六下界，尚未证明。采用 07 首态连续、t16v 共同图与统一下一隙、10 首次退出等候选前提。07 [小半径入口](../20261211-ising-c4-07-radial-comparison/exterior/record.md)的分片及纪录步骤已交叉顺读，未发现确定漏洞。
+
 ## 片迹
 
 [窄窗后验判据 (1)](screen/square.md)只用一个固定面方片，一枚缩窄的固定形状磁窗和任意弱的非负白报告。单腿扣轴距一磁斜率，与原窗的后验配对若有共同方向，即给 C。逐阶选择不需要场在原格上有纯幂。共同方向待证。
@@ -166,5 +170,6 @@ t13s 同期的[合并](../20261211-tangent-uniqueness/defect/merge.md)、[容量
 | [一条射线 (1)](lacunary/ray.md)、[径向单频 (1)–(7)](lacunary/frequency.md) | 二次位置最大域，依赖 07 单重与 t16v 共同图和统一下一隙 | 子任务条件稿。频率若是点质量则必在二，单频待证 |
 | [实根椭圆 (1)](mirror/ellipse.md)和[分边 (1)–(3)](mirror/subdivision.md) | 有限连通零场铁磁图，分边需原图形全强度的符号 | 子任务候选。热磁比未传到连续定标，一腿符号未给一般证明 |
 | [精度包络 (1)–(2)](traceprobe/envelope.md) | 有界方片及可测非负精度，依赖[梯度重权](traceprobe/channel.md)与[分时粗化](traceprobe/coarse.md) | 子任务条件稿。弱精度的一阶因子趋一，两份密度的差未定号 |
+| [自身磁窗的包络](traceprobe/joint.md) | 精度有界、目标为真面正磁窗，允许与报告重叠 | 子任务条件稿。延拓了远端密度的夹界，未决定残差符号 |
 
 各引用路径按初稿撰写时的同题工作区。t13s、t13t、t13v 均标记其数学推导待复核。其他端有多个历史版本时，优先循上表链接找到调用的准确不等式。新结论若改变旧命题的范围，在相应行记录。

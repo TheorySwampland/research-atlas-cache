@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 00:22 PST
+
+[球面三坐标 (1)–(4)](sphere/trace.md)把两条首态判据合成一份只用 $B$ 自身逆的下界。$f=(2J_1v,2J_2v,(2A-B)v)$，若 $\sum_i\langle f_i,((\lambda+2)^2B^{-1}/\lambda-I)f_i\rangle\ge6-C\dot\lambda^2$，则非负频率缺口迫使 $\lambda$ 沿伸缩非减，两端的缺口为零，接 10 首次退出得 C。尚未证明常数六。另有[自身磁窗的精度夹界](traceprobe/joint.md)。
+
 ## 2026-12-12 00:18 PST
 
 [一枚窄窗与自身后验 (1)](screen/square.md)给出完整 C 的条件判据。限定同一方片和同一窄窗形状，若单腿扣掉轴距一的磁斜率后，与原窗的白报告后验配对在任意弱精度可选同一个符号，即得 C。弱精度的一阶先给各切线自己的二点幂，随后用逐阶磁累积量平方的单调性、每阶的取等和 10 首次退出。碰撞积分用受限配对，未预设场矩逐槽尺度律。所需符号未证。
