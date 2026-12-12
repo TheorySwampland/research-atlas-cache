@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 03:14 PST · 两侧独立的最小范数
+
+* [两侧插值 (1)–(5)](disk/pair.md)允许复向量和两侧不同的曲率。最小原像满足 $E_A h=E_A e^s\eta$，$E_B\mathcal B h=-E_B e^s\eta$。用 12 [双端整环](../20261212-ising-12-scale-flow/dilation.md)可分开两侧的各阶系数。近共向极限已另有 12 [角谱 (1)–(4)](../20261212-ising-12-scale-flow/limit.md)，后者单独未消掉角带损失。
+* [单磁列的值域 (1)–(6)](midpoint/column.md)在全一系数下把长度乘子的障碍限制在全质量 Mellin 变换的像闭包。[振子入口](horizon/confined.md)及[两波检验](horizon/pair.md)给低阶变分判据，条件未证。另有[局部 Bures 距离](escape/trace/bures.md)和[实模窗口](escape/trace/modular.md)，保留其局部假设，未移植到任意外正则盘。
+
 ## 2026-12-12 03:02 PST · 双截锥的精确盘心式
 
 * 采用 06 [双截锥实交 (1)](../20261211-c4-06-exterior-response/disk/intersection.md)，[切楔图 (1)–(6)](disk/shift.md)的半轴变换把两份图缺口化为 $r<c$ 及其时间反射。对图权再作一次 Fourier 变换，[盘心 (1)–(7)](disk/center.md)只用 $E(s)=\mathbf1_{s<cQ_+}$、$\mathcal B(s,t)=J_0(2\sqrt{st})$、真实时间反射 $\mathsf T$ 与 $g(s)=e^s E(s)\Psi(id,id)$。外正则盘的配对是 $K_X(2d)+4\|(1-E\mathcal B\mathsf T E)^{-1/2}g\|^2$。没有假设闭和或谱隙。下一步攻单位盘下盖 (7)，兼查大推进后的极限。
