@@ -146,3 +146,9 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-12 04:42 PST
 
 `ising-max-02`，`t185`。本端[联合比较 (1)–(3)](edge/joint.md)证明 $|D|=1$ 和 $4V_0=1$ 在相同的子空间取等。接受 t16y [增强乘子与矩阵式 (1)](../20261211-scale-rigidity/sphere/velocity.md)和 t16x [静止自旋约束 (2)](../20261211-ising-kac-fold/mellin/boost.md)。[两点表示 (1)–(6)](edge/atom.md)给矩阵式的逆向见证，说明沿同一根轴先作任意多份整平移乘子的增长预算也留下严格内方向。仅为不等式的反测。t16v 另查谱极大性，本端无直接反例，未把单向保序极限与交的微分交换。t16x 转达的幂平均构造暂作启发，下一步查其非交换余项。物理输入仍为候选，未证 C。
+
+## 2026-12-12 04:57 PST
+
+[一步 Petz 恢复 (9)](mirror/transfer.md#一步-petz-恢复)在候选前提下把完整 C 等价为固定一个整数倍率的带权远磁响应迹范数误差。权是 $G(Re_0)$，无权式不适用。[零自旋短长度 (2)、(7)、(9)](origin/threshold.md)把单条伸缩律等价为真实零静止角短带上的一枚 Riesz 向量方向，非零角用质量多项式和逆向齐次方程消去。与 12 降阶的角频多项式相合。尚无完整 C。
+
+t16v [移动前沿](../20261211-tangent-uniqueness/shell/arrival/packet.md)正接 [双号等距边值](../20261211-tangent-uniqueness/shell/arrival/inner.md)。本端将处理这里的算子多项式，取静止角行的耦合。适配标架 $F=\sqrt{E-M}$ 满足 $b[(\partial_k F)^2+(\partial_M F)^2]=1/4$，仅是标量微分式，未得反向质量传播。
