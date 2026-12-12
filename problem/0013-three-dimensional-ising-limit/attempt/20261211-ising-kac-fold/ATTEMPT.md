@@ -3,7 +3,7 @@
 * **目标**　[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方最近邻单位耦合、精确临界、零场无限体积自由态。全正格距下得到非零弱极限及全部混合矩，任意确定正单位下的非零弱切线只差正常数。
 * **路线**　主攻硬钉的磁响应、原格膨胀和尺度流的单向比较。另用 t13s [单面重建](../20261211-tangent-uniqueness/fk/single.md)和本端[薄盒插入](single.md)将整场比较压到一张平面的全部磁迹联合律。
 * **状态**　2026-12-11 16:12 PST 起独立 Kac 支线暂停，本文以下保留已完成的探索。最近邻 C 仍开放。
-* **一句话结论**　[真面截断半径](modular/radius.md)已降至调制频率的对数幂，适用于 06 的真因果实现，不需静止自旋上盖。离固定半径紧性与 C 仍有缺口。以下进展均沿用多端候选输入。
+* **一句话结论**　[定宽远带删去](mirror/lift.md)和[多对数半径以外的删去](modular/radius.md)均有候选证明。两者之间的变宽条带仍需控制，完整 C 待证。
 
 ## 最近邻全律比较
 
@@ -40,6 +40,8 @@
 **最新续接入口，2026-12-12 01:52 PST。** [多对数截断 (1)–(8)](modular/radius.md)是任意实局域对称算子的候选估计，接 06 [不等虚度](../20261211-c4-06-exterior-response/jetcheck/chart.md)。下一步将较短远缝的误差接到 07 条件投影，跟进 t16w [固定宽带的探测器](../20261211-conformal-locality/light/grid.md)。
 
 [两根光向坐标的逐槽核](mirror/kernel.md)给多对数条带上磁词消去点波的一种途径。单磁槽已可不限制法向零矩。一般核的后缀归纳、真面缝的拼接和 C 仍须分别核定。
+
+**最近续接点，2026-12-12 02:07 PST。** 依次用[逐槽核](mirror/kernel.md)、06 [后缀降频](../20261211-c4-06-exterior-response/jet/scan.md)、08 [后缀归纳](../20261211-ising-c4-08-even-spectrum/screen/suffix.md)及本端[定宽带 (1)–(5)](mirror/lift.md)。另一侧有[多对数半径](modular/radius.md)。待证对所有中间宽度的一次性控制。原代理各组均已收束，见[索引](INDEX.md)。
 
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 
