@@ -3,7 +3,7 @@
 * **目标**　[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方最近邻单位耦合、精确临界、零场无限体积自由态。全正格距下得到非零弱极限及全部混合矩，任意确定正单位下的非零弱切线只差正常数。
 * **路线**　主攻硬钉的磁响应、原格膨胀和尺度流的单向比较。另用 t13s [单面重建](../20261211-tangent-uniqueness/fk/single.md)和本端[薄盒插入](single.md)将整场比较压到一张平面的全部磁迹联合律。
 * **状态**　2026-12-11 16:12 PST 起独立 Kac 支线暂停，本文以下保留已完成的探索。最近邻 C 仍开放。
-* **一句话结论**　[高阶极点的实局域实现](mirror/apex.md)与低阶类空检验配合，给等虚度的高阶磁波提供强紧性工具。直接跨尺度选择仍未闭合。以下最近邻进展均沿用多端候选输入，未得 C。
+* **一句话结论**　[真面截断半径](modular/radius.md)已降至调制频率的对数幂，适用于 06 的真因果实现，不需静止自旋上盖。离固定半径紧性与 C 仍有缺口。以下进展均沿用多端候选输入。
 
 ## 最近邻全律比较
 
@@ -36,6 +36,8 @@
 **12 日 01:24 PST 更新。** [变宽角缝的秩估计](modular/rank.md)将 08 [相反锥乘积](../20261211-ising-c4-08-even-spectrum/screen/pair.md)提升为整张单位球上盖，拟接 07 [去缝](../20261211-ising-c4-07-radial-comparison/pole/gap.md)与[分组](../20261211-ising-c4-07-radial-comparison/pole/group.md)。[增长阶实截断](mirror/gevrey.md)接 06 [线段](../20261211-c4-06-exterior-response/jet/segment.md)，[单侧窗](mirror/window.md)给接近对数平方长度。任意正虚度比仍缺角向或实域紧性，不以半线代替定长菱形。
 
 [两次角平均](modular/fan.md)以各图原轴的两侧估计及异图单侧估计处理所有有界角权，依赖[变宽缝的联合态](modular/rank.md)和 07 的[分组去缝](../20261211-ising-c4-07-radial-comparison/pole/erase.md)。若按单频归一使整波无界，仍缺一致估计。
+
+**最新续接入口，2026-12-12 01:52 PST。** [多对数截断 (1)–(8)](modular/radius.md)是任意实局域对称算子的候选估计，接 06 [不等虚度](../20261211-c4-06-exterior-response/jetcheck/chart.md)。下一步将较短远缝的误差接到 07 条件投影，跟进 t16w [固定宽带的探测器](../20261211-conformal-locality/light/grid.md)。
 
 先看[可调用结论、前件和缺口](INDEX.md)。专题索引分为[磁荷与硬钉](extremal/INDEX.md)、[加噪输运](transport/INDEX.md)和[单面局域性](modular/INDEX.md)。这里的“已得”均指依赖所引手稿的候选论证，未作独立审查。
 

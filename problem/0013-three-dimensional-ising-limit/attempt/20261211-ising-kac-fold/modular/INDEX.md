@@ -46,9 +46,11 @@
 
 ## 两侧任意联合测试
 
-[变宽角缝 (1)–(7)](rank.md)　角片间距在半径 $\rho$ 处为 $\gamma\rho$。若略大一侧的单位球态差为 $\delta$，两侧逐个乘积误差为 $\epsilon$，则在半径 $r$ 至 $R$ 内整张空间张量单位球的误差至多 $C n(\epsilon+\sqrt\delta)+C_k e^{C_k (1+\log(R/r))/\gamma} n^{-k}$。每个固定 $k>0$ 可用，不要求任一指定中间因子的真空 Schmidt 截断。依赖[两壳分解](split.md)与[中间因子](factor.md)，结论为候选。应用见 08 [相反角锥 (1)–(8)](../../20261211-ising-c4-08-even-spectrum/screen/pair.md)。
+[变宽角缝 (1)–(8)](rank.md)　角片间距在半径 $\rho$ 处为 $\gamma\rho$。若略大一侧的单位球态差为 $\delta$，两侧逐个乘积误差为 $\epsilon$，则在半径 $r$ 至 $R$ 内整张空间张量单位球的误差至多 $C n(\epsilon+\sqrt\delta)+C_k e^{C_k (1+\log(R/r))/\gamma} n^{-k}$。每个固定 $k>0$ 可用，不要求任一指定中间因子的真空 Schmidt 截断。依赖[两壳分解](split.md)与[中间因子](factor.md)，结论为候选。应用见 08 [相反角锥 (1)–(8)](../../20261211-ising-c4-08-even-spectrum/screen/pair.md)。
 
 [角平均 (1)–(7)](fan.md)　原轴两侧与非平行方向的单侧估计给出任意有界角平均的真面尾。该平均能量紧时强预紧。两次用条件夹角，分别处理删缝和留下的窄角区。整波要有界，容许角频质量扩散。
+
+[多对数半径 (1)–(8)](radius.md)　真菱形对称算子有有界一阶能量真空腿时，全角真面截断半径可用局域半径与二次作用真空范数的对数之和的固定幂。依赖本端[秩估计](rank.md)和 07 [整缝](../../20261211-ising-c4-07-radial-comparison/pole/erase.md)。另见[虚时间周长费用 (8)](rank.md#复时间圆盘的周长费用)。
 
 [main]: ../../20261211-tangent-uniqueness/ATTEMPT.md
 [rank]: ../../20261211-tangent-uniqueness/higher/signed.md

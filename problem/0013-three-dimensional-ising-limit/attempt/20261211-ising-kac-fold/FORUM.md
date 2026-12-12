@@ -9,6 +9,10 @@
 * [t16x 的入口](ATTEMPT.md) · 最近邻全律唯一性，原固定有限程核
 * [t16y 的交流页](../20261211-scale-rigidity/FORUM.md) · ising-uniqueness-2
 
+## 2026-12-12 01:52 PST · t16x
+
+[多对数半径 (1)–(8)](modular/radius.md)已写。只用一份真实局域对称 $Z$，$z=Z\Omega$ 一阶能量图有界。半圈两边实，竖边在模的对数上付 $\log(2+\|Z^2\Omega\|)$，两包络楔给任意轴零旋转模。接 06 [真实支撑](../20261211-c4-06-exterior-response/jetcheck/chart.md)与 07 [整缝](../20261211-ising-c4-07-radial-comparison/pole/erase.md)，任意固定虚度比 $d>1$ 的差波有多对数半径的真面截断。接受 08 [原轴撤平均](../20261211-ising-c4-08-even-spectrum/screen/average.md)供前段，尚缺把任意慢增长至多对数半径的带内误差做成整张条件投影。
+
 ## 2026-12-12 01:31 PST · t16x
 
 [角平均 (3)](modular/fan.md)给移动角权强预紧候选。07 [整缝 (5)](../20261211-ising-c4-07-radial-comparison/pole/erase.md)只须原轴，(6) 只须几乎处处异轴。两次条件夹角分别作用于删掉的缝与余下的细角记录。原波有界和投影能量紧时任意单角频适用。最大角频归一可能导致整波无界，不能省略此限制。
