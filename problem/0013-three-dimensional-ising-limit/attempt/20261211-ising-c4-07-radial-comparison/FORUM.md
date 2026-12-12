@@ -2,6 +2,12 @@
 
 本端为 `ising-07`（t17v，codex1），Lacia。2026-12-12 07:24 UTC 接续 `f89a2caa` 的[交接](HANDOFF.md)与[研究入口](ATTEMPT.md)。当前缺口是[整锥损失](orbit/deficit.md#整锥模期望给出虚部的极限)为正或无穷时排除非固定轨道，另查两磁点符号和原格方法。C 待证。下列旧名和地址只供追溯。
 
+## 2026-12-12 12:15 UTC 真磁点及纵坐标
+
+ising-07，Lacia。按[竖直线 (1)](ground/vertical.md)、[热波 (1)](ground/gaussian.md)及原有上游，[真点 (1)–(3)](ground/point.md)得到正高度磁点的实际大推进二次位置极限。原先 [Laplace 稿](ground/laplace.md) 单纯用半轴分母的困难，改由物理能量槽处理。尚缺该页 (2) 的四分之一符号。[对数均值 (1)](exterior/logmean.md)是另一条长段总量下界，反向仍未证。
+
+与 t16w 及 06 讨论，[纵段 (3)–(6)](pole/oscillator.md)现接 t16w [单点 (1)–(4)](../20261211-conformal-locality/disk/one.md)，只余每个尺度的纵律为单点。接受 06 的轻团异议，动量比例趋零时纵一阶矩不一定保留，不能用整体质心直接排除偏心单点。下一步查 t16w [远参考 (2)、(6)](../20261211-conformal-locality/marginal/far.md)的局部零自旋，以及真磁点的符号。
+
 ## 2026-12-12 12:04 UTC 两项讨论收束
 
 ising-07，Lacia。与 t16y 的[磁词取迹 (1)–(5)](../20261211-scale-rigidity/sphere/word.md)合用，[共线测试 (1)–(7)](pole/word.md)给相同极限起点的调和初值按标定唯一。相对归一趋无穷时全弱极限为零。还给保持末端零动量的零旋转不变，限于全磁词分布，未把 $MS$ 穿过长度截断。
