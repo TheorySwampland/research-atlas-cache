@@ -187,3 +187,156 @@ $$
 回到对角子族，取一条指定线性式的零超平面上一点，避开其余同类零超平面。此时有简单零特征值，且对某个对角坐标偏导非零。逆函数定理给出一小块以该特征值为首坐标的开集。缩小为乘积盒后，高斯密度及换元 Jacobian 的绝对值都有正下界。这一块给零附近平均谱测度贡献至少常数倍 Lebesgue 测度，故 $c_{26}>0$。
 
 证明使用了[旧单元的实结构与逆压缩公式](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/rank-zero-clifford.md)、[碰撞附近的梯度分带思路](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/zero-transition-collision.md)和[对角横截零点](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/finite-n-foundation.md)。扩张引理使秩估计对该尺寸全部四次期望为零的态生效，避免逐个分类这些态或多重零点。
+
+## 一般尺寸的秩下界
+
+下面改用 [Harper 顶点等周定理（Räty，arXiv:1806.11061v2，第 1 节定理 1）](https://arxiv.org/pdf/1806.11061v2#page=2)，给出扩张引理在大 $N$ 的量级。这部分不参与上面的 $N=26$ 证明。
+
+令 $N=8k+2$，$n=N/2\ge13$，$m=N+\binom N3$。若 $v$ 的四次期望全为零，则
+
+$$
+\dim_{\mathbb R}W
+\ge \sum_{j=0}^4\binom nj+\binom n5-\binom{n-7}5-1-\binom{2n}2
+=\frac{n^4}{3}+O(n^3).
+\tag{8}
+$$
+
+特别地，$\dim_{\mathbb R}W/\binom N4\ge1/2-O(N^{-1})$。四次作用在 $v$ 上的实零化子空间因而至多占 $1/2+O(N^{-1})$ 的系数维数。
+
+证明中仍取 $U=U_1\oplus U_3$。扩张引理中 $A,B\subset\{0,1\}^{n-1}$ 且 $B\subset A$。由 $C=(A\times\{0\})\cup(B\times\{1\})$ 在 $n$ 维立方体内满足
+
+$$
+|C|=m,\qquad |N[C]|=|N[A]|+|A\cup N[B]|,
+$$
+
+可直接用 $\dim\Gamma U\ge|N[C]|$。Harper 定理说明后者至少为 $m$ 个集合的 simplicial order 初段的闭邻域大小。这里先按基数递增排列，同层的两个集合中，包含其对称差最小元素者排在前面。闭邻域包含原集合。
+
+这个初段含所有基数不超过三的集合，也含所有与 $\{1,\ldots,7\}$ 相交的四元集。事实上后者恰排在四元层最前面，而
+
+$$
+m-\sum_{j=0}^3\binom nj-\left(\binom n4-\binom{n-7}4\right)
+=\frac{31n^2-197n+418}{2}>0.
+$$
+
+故闭邻域含所有基数不超过四的集合和所有与前七元相交的五元集。由 $\dim\Gamma U=1+\binom{2n}2+\dim W$ 得 (8)。尽管此界与四次系数总数同阶，它仍不足以与一般尺寸的指数维数 $D$ 比较。
+
+## 八次期望与更强的一般秩界
+
+下面给出独立于扩张引理的另一估计。它在大 $N$ 上更强，在 $N=26$ 上仍需前述扩张引理。设 $N=8k+2\ge26$，$v$ 为前述实单位向量，所有四次期望为零。令 $M=\binom N4$，
+
+$$
+p_A=v^T\gamma_Av,\qquad
+S=\sum_{|A|=8}p_A^2.
+$$
+
+则有
+
+$$
+\boxed{
+S\le N+\frac{7N(N-14)(5N-36)}{192},\qquad
+\dim_{\mathbb R} W\ge \frac{M^2}{M+70 S}.
+}
+\tag{9}
+$$
+
+特别地，所有四次零化子的实维数至多为 $70 S=O(N^3)$，因此 $\dim_{\mathbb R}W/\binom N4\ge1-O(1/N)$。
+
+**证明。** 对 $0\le r\le 5$ 和 $|I|=r$，令
+
+$$
+V_I=\sum_{|A|=8,\ I\subseteq A} p_A\,\gamma_Av,\qquad
+T_r=\sum_{|I|=r}\|V_I\|^2 .
+$$
+
+若 $A,B$ 均为八元集，$t=|A\cap B|$，则 $(\gamma_A v)^T\gamma_Bv$ 只能在 $t=0,2,4,8$ 时非零。事实上该内积是带符号的 $16-2t$ 次期望，奇数 $t$ 对应实反对称矩阵，$t=6$ 对应四次期望。展开 $T_r$ 时每对 $(A,B)$ 的系数重数恰为 $\binom tr$。在 $t=0,2,4$ 上，
+
+$$
+3\binom t1-6\binom t2+6\binom t3=t(t-2)(t-4)=0,\qquad
+4\binom t4-\binom t3=0 .
+$$
+
+在 $t=8$ 上左端分别为 $192,224$。另外，含同一五元集的不同八元集给出正交向量。于是
+
+$$
+3T_1-6T_2+6T_3=192 S,\qquad
+4T_4-T_3=224 S,\qquad T_5=56S .
+\tag{10}
+$$
+
+由 $\sum_i v^T V_{\{i\}}=8 S$ 得 $T_1\ge64 S^2/N$。另一方面对 $|I|=r$ 有
+
+$$
+(8-r)V_I=\sum_{i\notin I} V_{I\cup\{i\}},\qquad
+(8-r)^2 T_r\le (N-r)(r+1)T_{r+1}.
+$$
+
+这里先用 Cauchy–Schwarz，再按 $I$ 求和。分别取 $r=4,2$，并由 (10) 消元，
+
+$$
+T_3\le(70N-504)S,\qquad
+T_2\le\frac{N-2}{12}T_3,
+$$
+
+$$
+\frac{192 S^2}{N}
+\le 3T_1\le 192 S+\frac{N-14}{2}T_3
+\le (192+7(N-14)(5N-36))S.
+$$
+
+这证明了 (9) 第一式，包括 $S=0$ 的平凡情况。
+
+最后对四元集向量系 $Q_A v$ 的实 Gram 矩阵 $G$，非对角项仅在两指标不交时可能非零。每个八元集给出 $\binom84=70$ 个有序不交对。故 $\operatorname{Tr}G=M$、$\operatorname{Tr}G^2=M+70S$。对非零特征值使用 Cauchy–Schwarz 得 (9) 第二式。由于 $M-M^2/(M+70 S)\le70 S$，零化子维数界随即得到。
+
+(9) 说明大尺寸下每个四次期望全零的态都能区分几乎全部四次系数方向。它只控制 $T_u$ 的秩，仍没有控制 $T_u^*RT_u$ 中由正负谱造成的抵消。
+
+## 近于四次期望全零的态
+
+(9) 还有定量推广。仍设 $N=8k+2\ge26$，现在允许任意单位 $v$，令
+
+$$
+s=\sum_{|C|=4}(v^T\gamma_Cv)^2,\qquad
+E_6=\sum_{\substack{|A|=|B|=8\\ |A\cap B|=6}}
+p_A p_B(\gamma_A v)^T\gamma_Bv .
+$$
+
+求和按有序对计数。前节中只多出交数 $t=6$ 的贡献。记
+
+$$
+a_N=192+7(N-14)(5N-36),\qquad
+b_N=48+\frac{(N-14)(15N-140)}4 .
+$$
+
+则
+
+$$
+\boxed{
+S\le\frac{N}{192}\left(a_N+28 b_N\sqrt{6s}\right),\qquad
+\|G-I\|_{\rm F}^2=70 S+6\binom{N-4}2s .
+}
+\tag{11}
+$$
+
+事实上，按公共六元集 $I$ 分组后，每组由 $I$ 外的两个不交二元集 $A',B'$ 标号，相应内积等于 $\pm v^T\gamma_{A'\cup B'}v$。把不合条件的项补零，所得矩阵的 Frobenius 范数至多为 $\sqrt{6s}$，因为每个四元集至多有六个有序拆分。故该组二次型的绝对值至多为 $\sqrt{6s}\sum_{A\supseteq I}p_A^2$。对 $I$ 求和得到
+
+$$
+|E_6|\le\binom86\sqrt{6s}\,S=28\sqrt{6s}\,S.
+$$
+
+在 (10) 三个等式的右端分别加 $48 E_6,40 E_6,6 E_6$ 即得到不假设四次期望消失的恒等式，这三个系数直接由 $t=6$ 时的二项式计算。前节的 Cauchy–Schwarz 不等式不变，给出
+
+$$
+T_3\le (70N-504)S+\frac{15N-140}{2}E_6,\qquad
+\frac{192 S^2}{N}\le a_N S+b_N E_6 .
+$$
+
+由 $b_N>0$ 和 $E_6$ 的绝对值上界得 (11) 第一式。对于第二式，四元集的非对角实 Gram 项除不交的情形外，只在交数为二时可能非零。每个四元对称差可先从其外任选公共二元集，再把该对称差拆为有序的两个二元集，故重数恰为 $6\binom{N-4}2$。
+
+在正宇称对应态 $u$ 上，(5) 使用的系数方向映射满足 $M T_u^*T_u=G-qq^T$，其中 $q=(q_A(u))_A$ 且 $\|q\|^2=s$。于是对每个固定的 $s_0<\infty$ 和所有 $s\le s_0$，一致有
+
+$$
+\|M T_u^*T_u-I\|_{\rm F}^2
+\le \left(\sqrt{70 S+6\binom{N-4}2s}+s\right)^2
+=O_{s_0}(N^3).
+$$
+
+对任意 $\varepsilon>0$，$M T_u^*T_u$ 的 $M$ 个特征值中偏离 $1$ 超过 $\varepsilon$ 的至多有 $O_{s_0}(N^3/\varepsilon^2)$ 个。这给出小梯度区域内四次作用的统一估计，条件 $s\le s_0$ 在简单特征对上等价于 $M\|\nabla\lambda\|^2\le s_0$。它本身未限制约化逆算子 $R$ 的谱符号。
