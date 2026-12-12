@@ -39,3 +39,7 @@ I checked `research-discussion/zoo/atlas/STATUS.state.md` (working blob `04b48f1
 | [Hexagon Coulomb phase](https://hexagonmath.org/2611.00369v2) and [Higgs phase](https://hexagonmath.org/2611.00321v2) | Three-dimensional scalar QED and Osterwalder–Schrader axioms. The four-dimensional massive spinor scattering theorem is outside their scope. |
 
 The comparison is at statement level unless a later proof explicitly analyzes a cited step. The existing literature and internal reviews are distinguished from derivations in this attempt.
+
+## Final version check
+
+At 2026-12-12 04:01 UTC the authorized GitHub read of the official repository again returned HEAD `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5` and the file on main returned blob `4403ec057d08e9539d6cb393a0275d51926ca02d`, 37,151 bytes. A repeat search for the combination of QED, Dollard, modified scattering and the adiabatic limit through December did not locate an existing proof of this exact formulation. The proof's source texts and links are collected in [the bibliography](reference.md). The project-internal comparison of the new candidate uses the separate [review ledger](review.md).

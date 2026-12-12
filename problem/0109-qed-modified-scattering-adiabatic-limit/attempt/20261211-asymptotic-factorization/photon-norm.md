@@ -2,7 +2,7 @@
 
 We prove a norm bound for gluing neutral blocks across an arbitrary positive-energy **photon** cut. It includes a cut with a single photon, single-particle channels in either layer, multiple connected factors and spectator photons. The bound survives the restoration of a narrower total-momentum window. The vertices of the two-layer diagram are the connected numerical kernels of [the neutral estimate](neutral.md). We state the induction hypothesis explicitly. An \(L^2\) norm bound by itself, without localization or a fixed-total bound, is insufficient for the argument.
 
-This lemma addresses a step of a proposed induction for Atlas #109. It does not supply the complementary estimate when there is a massive particle on the cut. Upper bounds by powers of a logarithm do not imply that the scattering limit exists.
+The [neutral decomposition](photon.md) uses this lemma inductively. The [position proof](position.md#elimination-of-long-massive-cuts) treats the complementary terms with massive particles on the cut. Convergence requires a further cancellation proved in [the variation argument](limit.md).
 
 ## Positive norms and scale
 
@@ -10,7 +10,7 @@ Ignore constants in the Lorentz measure, fixed finite sums over polarizations, a
 
 Take \(0<t\le s\le1\). The scale \(s\) is the injection width of the separated factors. The total width finally required can be \(t\). External photon energies are bounded by \(K\ge1\). The estimates permit powers of \(1+K\), the aperture constants and \(1+|\log s|\). For a compact injection test write \(\mathbf1_s(V)\) for \(\mathbf1_{\{|V|\le C s\}}\), allowing fixed enlargements of \(C\) at successive occurrences. The energy of every cut particle is bounded by a constant times \(1+K\) by positivity. The proof is at finite perturbative order.
 
-Let \(\mu=d\mu_0\) and \(\nu_j\) be the following measure for the total momentum \(P\) of \(j\) labelled photons:
+Let \(\mu=d\mu_0\). For the total momentum \(P\) of \(j\) labelled photons define
 \[
  \nu_0=\delta_0^{(4)},\qquad
  \nu_1=\mu,\qquad
@@ -77,7 +77,7 @@ For \(m,n\ge2\) it is enough to prove (4) at width \(s\), since in this case bot
 
 ## Singleton and soft transition
 
-Suppose one side of a block consists of a single photon \(p\), and the other of \(l\) photons. Put \(E=p^0+s\), \(h=l+1\). Every energy is \(O(E)\). When \(p^0\gg s\), positivity and the total window imply \(k^-\lesssim s\) on every other leg, with the axis of \(p\). Thus the bound (2) in [the neutral proof](neutral.md#main-estimate), with \(R\asymp E\), gives the following scalar bound for the reduced coefficient:
+Suppose one side of a block consists of a single photon \(p\), and the other of \(l\) photons. Put \(E=p^0+s\), \(h=l+1\). Every energy is \(O(E)\). When \(p^0\gg s\), positivity and the total window imply \(k^-\lesssim s\) on every other leg, with the axis of \(p\). Thus the bound (2) in [the neutral proof](neutral.md#main-estimate), with \(R\asymp E\), bounds the reduced coefficient by
 \[
  H_h(E,s)=E^{\,2+h/2}s^{\,2-h/2}. \tag{7}
 \]
@@ -109,7 +109,7 @@ This proves (5) since \(\sqrt{D_1}=\sqrt{sE}\). For \(l=1\), \(H_2=E^3s\), so di
  \ \lesssim_l\ \frac{s}{s+Z^0}\big(1+\log(1+Z^0/s)\big)
              \int d\Phi_l(Z). \tag{10}
 \]
-For its proof use the rest frame of \(Z\), put \(z=2Z\cdot w/Z^2\) and integrate the remaining \(l-1\) photons. The resulting probability measure in this rest frame is proportional to \(z(1-z)^{l-3}\,dz\,d\omega\), \(0<z<1\). The lab energy is \((Z^0/2)z(1+v\cos\theta)\) with \(0\le v<1\). For \(v\le1/2\) the angular average is \(O(s/(s+Z^0 z))\). For \(v>1/2\) the elementary angular integral adds at most \(C(1+\log(1+Z^0/s))\) to that bound as a multiplicative factor. The weight \(z\) makes the \(z\)-integral uniform. This includes the endpoint at vanishing longitudinal fraction. Since \(s+Z^0\asymp E\), the factor \(E^{l+1}\) in (9) absorbs the inverse square root of \(E\).
+For its proof use the rest frame of \(Z\), put \(z=2Z\cdot w/Z^2\) and integrate the remaining \(l-1\) photons. The resulting probability measure in this rest frame is proportional to \(z(1-z)^{l-3}\,dz\,d\omega\), \(0<z<1\). The lab energy is \((Z^0/2)z(1+v\cos\theta)\) with \(0\le v<1\). For \(v\le1/2\) the angular average is \(O(s/(s+Z^0 z))\). For \(v>1/2\) the elementary angular integral adds at most \(C(1+\log(1+Z^0/s))\) to that bound as a multiplicative factor. The weight \(z\) makes the \(z\)-integral uniform. This includes the endpoint at vanishing longitudinal fraction. Since \(s+Z^0\asymp E\), the factor \(E^{l+1}\) in (9) absorbs the inverse square root of \(E\). This uses the energy of this particular transition on both sides of (9). A larger parent energy cannot be used in the denominator of the angular average for a low-energy child.
 
 If one side is empty, the other has even size \(l\ge2\) and total energy \(O(s)\). Use isotropic degree \(d_l\) from [the neutral proof](neutral.md#isotropic-induction). The reduced fiber norm is \(O_{\log}(s^{d_l+l-2})\), at most \(O_{\log}(s^4)\). The weight in (5) is \(s^2\), so a gain of \(\sqrt s\) is available without a Ward estimate. An incident \(w\) has \(w^0\lesssim s\), hence \(g_s(w)\) is bounded below. This also covers a soft end of a selected edge opposite a singleton.
 

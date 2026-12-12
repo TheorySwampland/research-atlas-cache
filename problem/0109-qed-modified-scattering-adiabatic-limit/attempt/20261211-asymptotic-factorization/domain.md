@@ -4,7 +4,7 @@ The definitions and signs are those of [Atlas #109, a722fed](https://github.com/
 
 **Theorem.** For every allowed mass and sector, clause (0) holds, including the formal composition and Krein-adjoint identities. Every coefficient of each profile intertwiner commutes with both free charges \(Q_{\rm BRST}\) and \(Q_{\rm gh}\). For every scheme satisfying the stated axioms the finite-cutoff part of (1) holds to every order. These statements require no further normalization.
 
-The quantitative estimate below proves convergence of the two relative cutoff modifiers on packets and gives a sufficient bound for (2). This bound for the full scattering coefficients remains a separate obligation. A final proposition reduces the profile dependence under (1) to finitely many moments on each fixed class of packets. The theorem above by itself gives neither the adiabatic limit in (1) nor (2) or (3).
+The quantitative estimate below controls the two relative cutoff modifiers on packets. For their use between moving states see [the profile argument](limit.md#profile-covariance), which relies on a separate scattering estimate. The finite-moment reduction at the end of this file is an optional consequence under (1).
 
 ## A multiplier estimate on the massive shell
 

@@ -1,6 +1,6 @@
 # Neutral kernel at a null ray
 
-This is a mathematical argument for the [uniform-domain problem](source.md) at Atlas commit `a722fed`. It gives an all-order estimate for the complete connected, amputated, neutral numerical distributions, including their internal photon cuts. The normalization hypothesis concerns only the vacuum and photon two-point jets. Joint compatibility with any supplementary charged normalization must be checked separately. The conclusions control a soft or collinear region of the scattering forms. A hard process with an attached collinear cluster requires a further gluing argument.
+This is a mathematical argument for the [uniform-domain problem](source.md) at Atlas commit `a722fed`. It gives an all-order estimate for the complete connected, amputated, neutral numerical distributions, including their internal photon cuts. The normalization hypothesis concerns only the vacuum and photon two-point jets. The [scheme proof](scheme.md) imposes these conditions together with the charged normalization. The estimates here control the soft and common collinear regions. General connections to other regions are treated in [the photon bound](photon.md) and [the position proof](position.md).
 
 The earlier exploration of this problem in the QED repository, unit `qed-modified-scattering-adiabatic-limit-2`, identified the isotropic indices, the first three-photon bridge, the four-derivative local jet cancellation, and the loss from boosting narrow tests. See `work/neutral-photon-forest.md`, `work/neutral-collinear.md`, and `work/neutral-ward-detail.md` there. The argument below includes the needed proofs. Its extra steps are the moving-center cut estimate, splitting on thin tests, and the resulting collinear bounds. For the causal conventions and splitting framework see [Duch, arXiv:1801.10147v2, §§2–4](https://arxiv.org/pdf/1801.10147v2), especially Definition 3.6 and Lemma 3.7.
 
@@ -184,7 +184,7 @@ Let
  r_i=t+|z_i|,\quad x_i=r_i/R,\quad d=t/R,\quad
  X=\prod_{i\le h}\sqrt{x_i}.
 \]
-Use \(0<t\le R\le1\) and the following restrictions on the centers, with \(C\) fixed:
+For \(0<t\le R\le1\) take the centers to satisfy, with fixed \(C\),
 \[
  \begin{array}{ll}
  |z_i|\le CR,\quad |z_i^-|\le Ct,\quad
@@ -194,7 +194,7 @@ Use \(0<t\le R\le1\) and the following restrictions on the centers, with \(C\) f
 \]
 In particular the light-cone signs of the currents may differ. The individual aperture in (14) holds for actual null momenta with \(k_i^-\lesssim t\), shifted by \(O(t)\). It also holds for the cut endpoints generated below.
 
-Choose any finite maximum order. There exists \(0<\gamma<1/2\), possibly decreasing with that order, such that the following bounds hold as tests in independent injections of width \(t\):
+Choose any finite maximum order. There exists \(0<\gamma<1/2\), possibly decreasing with that order, such that the bounds on tests in independent injections of width \(t\) are
 \[
 \begin{array}{c|c|c}
  h & \text{bound on }T_h & \text{bound on }T_h-P_4\\ \hline
@@ -204,7 +204,7 @@ Choose any finite maximum order. There exists \(0<\gamma<1/2\), possibly decreas
  R^h d^{\,2-h/2+\gamma}X .
 \end{array} \tag{15}
 \]
-Logarithms as above are allowed. In the middle column, the entries for \(h=2,4\) get an additional factor \(d^\gamma\) whenever at least one lower index is different from minus. If the kernel is multiplied in relative position \(y\) by any fixed smooth annulus test \(\vartheta(ty)\), then its Fourier transform evaluated at \(z\), with any \(j\) derivatives, has the following bounds up to logs:
+Logarithms as above are allowed. In the middle column, the entries for \(h=2,4\) get an additional factor \(d^\gamma\) whenever at least one lower index is different from minus. If the kernel is multiplied in relative position \(y\) by any fixed smooth annulus test \(\vartheta(ty)\), then its Fourier transform evaluated at \(z\), with any \(j\) derivatives, obeys, up to logarithms,
 \[
  t^{-j}X
  \begin{cases}

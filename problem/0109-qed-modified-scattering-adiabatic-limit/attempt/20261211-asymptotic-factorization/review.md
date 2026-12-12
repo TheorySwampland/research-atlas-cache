@@ -23,3 +23,42 @@ The draft at `2e21a08` covered all four clauses. The first pass assigned separat
 | (T4)–(T6), (V2)–(V7) | Separate sign recomputation gives \(W-W^{\rm op}=-2i\,\mathrm{sgn}(x^0)D\). The logarithmic derivatives involve the future and past halves, respectively. The two commutators with the sector pulse cancel the two classical insertions in (V6). The free BRST commutator gives the plus \(e\) in (V7). |
 
 These checks have not supplied external validation. The interfaces most sensitive to an error are the uniformity of the photon induction in all of the relative apertures, the retention of the actual massive terms in the dilation argument, and propagation of packet errors on the one-sided timelike comparison. A final check should track the same kernels through all three steps.
+
+## Check against the isolated charge at second order
+
+The earlier unit's [phase check](https://github.com/ACACIA0047/qed-infrared-scattering/blob/fbf2c72ebd604f17b6dd6ee32be5486558c9fa1a/research/qed-modified-scattering-adiabatic-limit-2/work/self-phase-source-check.md) retains a nonzero finite contribution even though the Coulomb quadratic on one particle has no self term. The present argument must allow it. Here is the comparison, on a compact massive chart.
+
+For an unmodified single charge with no exterior photons, put \(g_w(u)=g(wu)\). The \(n=2,h=0\) term of (L4), after the center integration and division by \(2!\), has coefficient
+\[
+ \frac{w^2}{2}\int d\mu_0(K)\,
+           |\widetilde g_w(w\cdot K)|^2
+ =\frac{1}{8\pi^2}\int_0^\infty u|\widetilde g_w(u)|^2\,du .
+\]
+Here the transform of the one-variable function is one dimensional. The angular integral of \(w^2/(1-\beta\cdot\omega)^2\) is \(4\pi\). The vacuum term vanishes by the neutral bound. The positive sign is the product of \(i^2\) and the photon metric sign. The value depends on \(g\), as allowed before the modifiers.
+
+For the two half currents let \(O=A_+(g_R)\), \(I=A_-(g_R)\). Their *sum* has the full-line wave to leading order in the norm relevant here. Indeed in coordinate time the sum has Fourier integral
+\(R w^\mu\int dz\,\eta(z)e^{ik\cdot z}\int du\,g(wu+z/R)e^{iRk\cdot w u}\).
+The full \(u\)-integral has no endpoint. Taylor expansion in \(z/R\) and in \(K\cdot z/R\), \(K=R k\), with integrations by parts in \(u\) gives error \(O_N(\langle K\rangle^{-N})\) in the wave, hence \(O(R^{-1})\) in shell norm. The first microscopic photon insertion at this order also has that leading wave by the single vertex and the small spatial transfer integral. The same bound follows by setting \(\vec p'=\vec p+\vec b/R\) in the single vertex. The total-energy mismatch outside bounded \(K,b\) gives arbitrary Fourier decay in \((K,b)\) on a compact massive chart since \(1-|\beta|\) is bounded below there. Taylor subtraction then gives \(O(R^{-1})\) in the integrated shell norm. Each separate half costs at most a square root of a logarithm, so these errors disappear in the second-order product.
+
+Thus the second-order expression on this channel retains the term \([O,I]/2\) from the ordered product of the three linear exponentials. The sector commutator with their leading sum vanishes. In the rest frame the integral for \([O,I]\) at unit switching has weight
+\[
+       \frac{i}{2\pi}\frac{(r-a)_+-(-r-a)_+}{2r},
+ \qquad a=z^0-z'^0,\quad r=|\vec z-\vec z'|
+\]
+against the product of the two boosted profiles. It follows by integrating the two nonnegative proper times at fixed sum. The absolute weight at finite switching is bounded by \(C(1+|a|/r)\), which is integrable against the absolute profile product. Exchange of \(z,z'\) averages the fraction to \(1/2\). Hence \([O,I]/2\) tends to \(i/(8\pi)\) as in the earlier result. The derivative comparison (T5)–(T6) takes place at separated times and never sets this constant to zero. This check is independent of any claim of vanishing of this channel in a source discussion. It is not an input to the all-order proof.
+
+## Synthesis and independent reading
+
+The internal checks above were followed by a fresh end-to-end reading of the proof in reverse dependency order, starting at [the limit argument](limit.md). It found no surviving counterconfiguration for the ordinary graded convention. In particular the use of A.4 on the enlarged packets was checked again. The [finite-product argument](timelike.md#finite-products) now records the density proof in positive polynomially weighted \(L^2\) norms. The point of this choice is that removing a ball at the massless origin need not converge in the full angular Schwartz topology.
+
+I also checked the separate review notes under `research-discussion/zoo/lean/review/`, without changing them. The versions read on 12 December 2026 UTC were working files, with Git blob identifiers as follows.
+
+| File | Blob | Scope used |
+| --- | --- | --- |
+| `qed-input.md` | `102b3020940176ffbbc251a092a6a29c04eaf829` | Discusses (L3) and (N1) at `80413b9` under their hypotheses. Its (N1) check uses the fixed-total formulas. |
+| `qed-estimate.md` | `474467c7d15682bce6b3edf54457d65f3ef86a42` | Conditional check of (P) through (T), including the revision on derivative order, absolute convergence and angular assumptions. |
+| `qed-limit.md` | `89f32b801376929e02e726431fad4007043dff9e` | Checks the passage to (V1) and (0)–(3) conditional on local inputs. It separates the two photon cap estimates and the producing and receiving localizations. |
+
+The numerical support margin is now explicit at the end of [the comparison](timelike.md#quantitative-passage-through-products). On the positive two-port estimate the varied position is summed before invoking the symmetric jet cancellation. The proof retains the original massive branch until after the common dilation. The companion notes are not inputs to the argument. They check overlapping portions with different assumptions and should not be counted as three certifications of the entire theorem.
+
+No mathematical gap is being intentionally left as a hypothesis of the main assertion. In particular the only normalization inputs to the local estimates are constructed in the simultaneous induction. The principal points for further adversarial review are the estimates identified above. A paper proof of a new claim in this setting needs scrutiny beyond project-internal review. There is no claim of a Lean theorem, a verified solution in the published literature, or a result on the superseded test spaces.
