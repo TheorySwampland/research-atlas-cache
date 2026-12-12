@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 07:27 PST · 旋量测试的临界紧性
+
+* [提升 (1)–(5)](disk/spinor.md)、[频格 (1)–(6)](disk/packet.md)。把 $G$ 取在半径严格小于一的内圆盘，单磁振幅在零质量锥上是 $\widehat G(u,v)$，$b=u^2,a=v^2,k=2uv$。投到全部零质量系数的张成所得 $T$，从偶 $H^\delta$ 连续，并且 $T$ 紧当且仅当 $B=\infty$。关键是每格 $Ne$ 用 $N^d[\chi(\sqrt b-N)+\chi(-\sqrt b-N)]W_{\log N}^*\Gamma$。先在单轴余量内零系数逼近，纵推进磨光取迹，频格 Bessel 合成后只付 $N^\delta$。允许全部方向和次数同时变化。
+* [标量反测 (1)–(2)](disk/bystander.md)与 03 同时想到。有正平移及 03 [定向降阶](../20261211-ising-c4-03-even-channel/jet/axis.md)，但质量为零，$P$ 非真实全方向交。故保留真实交及正质量是后续重点。尚未取得实际切线的不紧性，也未证完整 C。
+
 ## 2026-12-12 06:55 PST · 等价为一枚单轴投影
 
 * [单轴存留 (1)–(8)](disk/survival.md)取 $W_t=\mathscr U_t U_t$，二点逆权 $\tau$，$p$ 为 $P\le1$ 中全部零质量方向系数代表的闭张成投影。$W_t p W_t^*\to p_Q$ 强。$b(\mathscr D-d)-bL_b-kN=b(D_{\rm int}-\delta)$ 使全部系数为零，$M^2$ 同样。故在 $Q=b(Y^2+\Lambda^2)\le1$ 内任何存留纤维沿 $\log\Lambda$ 恰为 $e^{\delta y}\omega$，且在严格内带质量平方调和。逐层用 06 short 后只能是同一个标签乘磁方向。
