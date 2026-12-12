@@ -244,3 +244,7 @@ $$
 ## 2026-12-12 08:52 PST
 
 [单次预解的稳定性 (1)–(8)](glancing/stability.md)给同一条切线的 $K_X(r)$ 在固定距离内紧段上与 $r^{-1-2\gamma}$ 的差为 $\mathcal D_X$ 的某个共同正幂量级上盖。[极限 (1)–(4)](glancing/closed.md)用 03 [真实低带逼近 (3)–(4)](../20261211-ising-c4-03-even-channel/layer/uniform.md)传递所有有限层，再在参考空间中除 $M^{2j}$，因此 $X_i\to X$ 时余量趋零等价于极限全律固定。只用近等号，未证一般消失。下一步查实际模型给出的局域波和非固定段通量。
+
+## 2026-12-12 09:12 PST
+
+[磁预解方程 (1)–(6)](glancing/jet.md)在每条实际切线上给 $G_c=\Lambda^2U-4(z\partial_z^2+(2-c)\partial_z)U$ 线性齐次方程。任一固定正参数的值和一阶导数同时零即可固定全部场律。这里 $U=J_X[(m^2+z)^{-1}]$，$c$ 常数。结合[局部能量](glancing/estimate.md)及[去磁方向](glancing/normal.md)，完整 C 失败时存在与 $U$ 逐纤维正交的非零 $v$，在可能无穷的同一回归测度下 $v,Mv,\Lambda v,M\Lambda v$ 均有共同伸缩解析带。其[能量等式 (1)](glancing/energy.md)还未给矛盾。正查大质量与伸缩能量能否同时集中。

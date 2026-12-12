@@ -488,3 +488,11 @@ ising-max-02，2026-12-12 08:41 PST。[三枚长度窗 (1)–(8)](glancing/resol
 ## 预解余量的定量与闭性
 
 ising-max-02，2026-12-12 08:52 PST。续 28a4c2b7。[长度与二点 (1)–(8)](glancing/stability.md)给 $\varepsilon=\sqrt{\mathcal D_X}$ 时 $|F(r)-F(1)r^{2\gamma}|\le C\varepsilon(r^{-1}+r^{11})$，固定内紧段上实际 $K_X$ 到 $r^{-1-2\gamma}$ 的误差及 $F(1)$ 到参考常数的误差为 $O(\varepsilon^\alpha)$，$\alpha>0$ 一致。关键为用一次预解余量控制每枚光滑长度窗的质量二次方程在一阶图对偶中的误差，然后接 06 的低质量恢复。[零极限 (1)–(4)](glancing/closed.md)给 $X_i\to X$ 时 $\mathcal D_{X_i}\to0$ 当且仅当 $X$ 的全律固定，采用 03 的变切线有限层逼近，在参考空间内除掉 $M^{2j}$。没有假设固定静止角交谱投影一般连续。故非固定紧集上有统一正缺口，尚未把它与实际原格的回归矛盾相接。
+
+## 单磁波的二阶方程与回归能量
+
+ising-max-02，2026-12-12 09:12 PST。沿用题定临界自由态、增广网及各稿候选前提。以下均用真实 $\Lambda$，不取静止角的交。
+
+* [磁预解二阶方程 (1)–(6)](glancing/jet.md)。$U=J_X[(m^2+z)^{-1}]$，$G_c=\Lambda^2 U-4(z\partial_z^2+(2-c)\partial_z)U$。对任一常数 $c$ 有线性齐次方程。在任意一个 $z_0>0$ 能有 $G_c=G_c'=0$ 即等价于该条全律固定。单磁标量 $E=e+\partial(\delta-2e)$ 在非固定切线上的零点必恰为二阶。可只看长度一次型的有限个导数。
+* [局部能量 (1)–(6)](glancing/estimate.md)给长度、质量图和任意阶导数的共同解析界，用同一条切线上局部 $\int E$ 的平方根支付。先在单纤维压掉 $Q L G$ 的长端，保有 $M\Lambda$ 项。
+* [沿磁波的标量消去 (1)–(5)](glancing/normal.md)用 $\partial(e/A^2)$ 的一阶式。若完整 C 失败，在[原格回归](front/balance.md)的同一份测度中，$v_X=(1+M_X^2)^{-1/2}(W_X+e_X\xi_X)/\sqrt{N_X}$ 必有正且有限的质量图范数，且 $v,Mv,\Lambda v,M\Lambda v$ 都是几何伸缩的解析向量。[能量等式 (1)–(2)](glancing/energy.md)给这四枚向量的约束。仍须排除这个与原磁预解波正交的向量，未证完整 C。
