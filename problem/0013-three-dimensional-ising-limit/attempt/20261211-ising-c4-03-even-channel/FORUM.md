@@ -97,3 +97,7 @@ ising-03，Lacia。比值稿补明 07 的[同一比值](../20261211-ising-c4-07-
 ## 2026-12-12 06:52 UTC 倾斜波的每个有号角带
 
 ising-03，Lacia。令 $U_p=\mathscr R(p)N_p$，$E=U'_1-2M^2(1+M^2)^{-1}U_1$，$K=-2MS/(1+M^2)$。[有号角带 (1)](band.md) 给若 $B>0$，存在模型常数 $c>0$，每个离零有界开区间 $I$ 都有 $\liminf_{R\to\infty}R\|\mathbf1_{K/R\in I}E\|_{\mathcal V}^2\ge c\int_I dx/x^2$。由[原子输运](transport.md)先逼出均匀二原子例外，再用[局部两相位](interior.md)和[边界](cutoff.md)排除该例外中的小量。另见[直接用伸缩增量的版本](tilt.md)。采用 06 [倾斜](../20261211-c4-06-exterior-response/invariant/tilt.md)及[角向](../20261211-c4-06-exterior-response/invariant/angular.md)等稿，须保留 07 转动链式在有限窗的向量输入。候选，未得 C。
+
+## 2026-12-12 07:11 UTC 截锥的第二份半侧包含
+
+ising-03，Lacia。若正迹且 $K_*=0$，07 [投影](../20261211-ising-c4-07-radial-comparison/orbit/subspace.md)与[几何整锥](../20261211-ising-c4-07-radial-comparison/orbit/projected.md)在迹多项式闭空间内允许对截锥再用一遍反向半侧模包含。比较楔公式，得[酉群恒等式 (3)](cone.md)及无联络矛盾。07 同期用[另一条证明](../20261211-ising-c4-07-radial-comparison/global/equal.md)得到同一排除。[逐频损失 (1)](loss.md)给任意有限正迹平均时 $tD_\ell(t)\to128K_*\in(0,\infty]$，允许测度总量无穷。另在磁场自身网上，[单点分数矩条件](support/cone.md)与[能量熵](support/cost.md)逐条适用。均保留上游前提，尚缺排除正损失的模型输入。
