@@ -199,6 +199,16 @@ $$
 $$
 确实新阈值是 $rN^{-b}/\ell\asymp N^{-b}\log N$，新上盖的对数损失只按 $\log N$ 固定幂计，取足够小的 $\epsilon$ 即可吸收。用 (4) 代回 $Z$，(8) 的末项指数遂改为 $-4d_0 b+\epsilon$。选 $1-2a=a/4-5b/2=4d_0 b$，即得共同值 $\gamma'_\Lambda$。同理在 (9) 的第二项用 $F$ 小事件，指数可改为 $-2d_0 a+\epsilon$，取 $1-2a=2d_0 a$ 得 $\gamma'_F$。各自与假设的上盖矛盾。(11) 用的是共同常数，故谱带版也成立。
 
+## 较强的远端输入
+
+若另取 06 [远位置尾 (2)](../../20261211-c4-06-exterior-response/recovery/far.md)，可用其任一有效尾幂 $\tau\in(5/2,3)$ 代替 (6) 前的 $5/2$。(6) 最后一因子变为 $(\ell/u)^{\tau-2}$，(8) 中 $5b/2-a/4$ 改为 $\tau b-(\tau-2)a/2$。因此 $\gamma_\Lambda,\gamma'_\Lambda$ 分别可提高到
+$$
+ \frac{(\tau-2)d_0}{(\tau+2)d_0+2\tau},
+     \qquad
+ \frac{(\tau-2)d_0}{(\tau+2)d_0+\tau}.
+$$
+只在这一改进上用该稿。
+
 [narrow]: ../../20261211-conformal-locality/marginal/central.md
 [shear]: ../../20261211-conformal-locality/midpoint/symmetric.md
 [atom]: ../../20261211-ising-c4-02-entropy/infinite/exclude.md
