@@ -8,6 +8,12 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 00:29 PST
+
+[磁根拥挤 (1)–(3)](quotient/crowd.md)结合 05 [清环 (1)–(2)](../20261211-ising-c4-05/zero/barrier.md)与 t16v 热秩一，给固定单位盒内首根一的正窗，若磁留数 $p\to0$ 但热留数不趋零，则取子列有第一枚磁根的平方倒距 $b\le C p^{1+1/q}$，第二枚配分根的相应距离 $d\le C|v|p^{1/q}$，其中 $1<q<3$。尚未排除多根同时靠近。[清洁小盒](mirror/buffer.md)按本站虚磁化及其导数控制局部热插入。
+
+[逐位置导数](traceprobe/marked.md)把精度微分保留到两种根标记。[三次首项 (1)](traceprobe/excess.md)在白报告投影扣掉线性反馈后给真面来源的几乎处处严格正三次项和四次余项。两份来源仍需相互比较。
+
 ## 2026-12-12 00:26 PST
 
 [首态梯度对数 (1)](lacunary/logarithm.md)由[倒数位置权 (1)](lacunary/log.md)给 $D v$ 在 $q\,d\mu$ 意义下对数的每个固定有限阶矩有共同上盖。保留标记测度的原假设。未证负幂矩或频率结论。
