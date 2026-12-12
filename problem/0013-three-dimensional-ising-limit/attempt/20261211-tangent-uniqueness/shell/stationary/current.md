@@ -22,10 +22,10 @@ $$
         \Phi_r^f\{|y-x|\ge R\}&\le C R^{-p-\alpha}.
  \end{aligned}}                                                       \tag{1}
 $$
-还有某个 $1<q<2$，使对每个非负递增或非负递减的面读数 $B$，
+对每个 $1<q<\infty$ 及每个非负递增或非负递减的面读数 $B$，
 $$
                         \int B(\xi)\,d\Phi_r^f
-                               \le C \|B\|_{L^q(\pi)}.              \tag{2}
+                               \le C_q \|B\|_{L^q(\pi)}.              \tag{2}
 $$
 递增、递减按[有序类][strict]的有界二次闭包及其单调截断使用。特别对任一固定紧支实光滑面窗 $\varphi$，$\xi(\varphi)$ 在这些测度下有统一的次高斯尾。
 
@@ -47,7 +47,7 @@ $$
 $$
       \int B_t\,d\Phi_r^f\le \lambda_r E[F_r(f)(h+C_0)B_t].
 $$
-若 $B$ 递减，用 $(h-C_0)B_t$，梯度的另一项仍非负。由[一致高矩 (1)](power.md)和 Hölder 得 (2) 的上盖，$q$ 为 $2+\delta$ 的对偶指数。先在有界截断下穷尽面片并送 $t\downarrow0$，沿二次收敛子列在 $\pi$ 下几乎处处收敛，$\Phi_r^f$ 的面边际对 $\pi$ 绝对连续。解除有界截断用单调收敛。对非负窗的正磁尾及负磁尾分别用此式和 Wick 上盖。有号窗分为两份，故亦有次高斯尾。
+若 $B$ 递减，用 $(h-C_0)B_t$，梯度的另一项仍非负。由[一致高矩 (1)](power.md)和 Hölder 得 (2) 对某个 $1<q<2$ 的上盖。改用[全部固定阶矩 (1)](moment-tail.md)中的 $q/(q-1)$ 阶矩，就允许任意给定的 $1<q<\infty$。先在有界截断下穷尽面片并送 $t\downarrow0$，沿二次收敛子列在 $\pi$ 下几乎处处收敛，$\Phi_r^f$ 的面边际对 $\pi$ 绝对连续。解除有界截断用单调收敛。对非负窗的正磁尾及负磁尾分别用此式和 Wick 上盖。有号窗分为两份，故亦有次高斯尾。
 
 可将面记录写成任意可数稠密的紧支光滑面窗序列的取值。由 (1)、(2)，这些坐标与 $x,y$ 的联合测度紧，任一极限无 $x=y$ 的质量。具体地，对第 $j$ 个坐标取足够高的截尾门槛，使丢失的质量至多 $\epsilon 2^{-j}$，再用紧区间的可数积。这里只主张所选坐标下的紧性。尤其 (2) 没有把面边际的任意可测集合都按原面概率的小幂上盖。
 
@@ -76,7 +76,7 @@ $$
     \longrightarrow c E\iint a(x,y)f(x)|y-x|^2
                       k(x,y)D_yu_J\,M_1(dx)M(dy)                    \tag{5}
 $$
-对连续紧支且避开对角的 $a$ 成立，则该切线已有尺度律。确实按 07 [真面入口 (2)][entrance]与 t16x [单环][annulus]、[逐槽强入口 (1)][strong]，右侧在撤截断后等于 $c\langle V(f),u_J\rangle$，其中 $V(f)$ 为[逐槽速度 (1)][velocity]。可取 $a$ 为距离的有限二幂环之和，另乘足够大紧截断。先对固定分离环用磁入口，位置真实梯度在该紧集有界、质量二次矩有限，Cauchy 传递。逐环极限在二次范数可和由单环稿的 (2) 给出。此处 $2$ 已由 $D P_t \xi(f)/(2t)$ 的入口和 $L_{|y-x|^2}P_t\xi/(2t)$ 的入口相消。由 (1)、(4) 与预测核稠密性便得 $c V(f)=\lambda_*\xi(f)$。按[逐槽判据][velocity]即得所述结论。把这个结果在全部切线上使用可再接[完整选择][selection]的共同上游。
+对连续紧支且避开对角的 $a$ 成立，则该切线已有尺度律。确实按 07 [真面入口 (2)][entrance]与 t16x [单环][annulus]、[逐槽强入口 (1)][strong]，右侧在撤截断后等于 $c\langle V(f),u_J\rangle$，其中 $V(f)$ 为[逐槽速度 (1)][velocity]。可取 $a$ 为距离的有限二幂环之和，另乘足够大紧截断。先对固定分离环用磁入口，位置真实梯度在该紧集有界、质量二次矩有限，Cauchy 传递。逐环极限在二次范数可和由单环稿的 (2) 给出。逐环的散度等式也已见 t16x [标记势 (1)][potential]。此处 $2$ 已由 $D P_t \xi(f)/(2t)$ 的入口和 $L_{|y-x|^2}P_t\xi/(2t)$ 的入口相消。由 (1)、(4) 与预测核稠密性便得 $c V(f)=\lambda_*\xi(f)$。按[逐槽判据][velocity]即得所述结论。把这个结果在全部切线上使用可再接[完整选择][selection]的共同上游。
 
 还有标量核对。取光滑非负互隔面窗 $f,g_0$，$d=|x-z|$，则
 $$
@@ -84,7 +84,7 @@ $$
        \frac1r\langle A F_r(f),\xi(g_0)\rangle
             =\lambda_*\iint\frac{f(x)g_0(z)G(d)}{d^2}\,d^2x\,d^2z . \tag{6}
 $$
-由[Robin 式 (4)][profile]，左边取极限前正好是
+这与 07 [推进偶极 (2)][dipole] 的第一行相同，此处只列无幂误差的双窗版本。由[Robin 式 (4)][profile]，左边取极限前正好是
 $$
       \lambda_r\int f(x)N_r
            \left\langle v_{r,x},\xi\left(\frac{g_0(\cdot)}{r^2+|\cdot-x|^2}\right)
@@ -105,3 +105,5 @@ $$
 [strong]: ../../../20261211-ising-kac-fold/generator/strong.md
 [velocity]: ../../../20261211-ising-kac-fold/generator/velocity.md
 [selection]: ../ground/selection.md
+[dipole]: ../../../20261211-ising-c4-07-radial-comparison/exterior/dipole.md
+[potential]: ../../../20261211-ising-kac-fold/generator/potential.md

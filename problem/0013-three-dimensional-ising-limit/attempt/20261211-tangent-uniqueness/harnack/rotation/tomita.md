@@ -78,8 +78,7 @@ $$
                          +C_\sigma\sqrt{\delta_n+h}.
          \quad}                                                       \tag{5}
 $$
-确实取 $k(v)=e^{-\pi\lambda+\pi^2/(2\sigma^2)}
-\gamma_\sigma(v)e^{i(\lambda-\pi/\sigma^2)v}$，则
+确实取 $k(v)=e^{-\pi\lambda+\pi^2/(2\sigma^2)}\gamma_\sigma(v)e^{i(\lambda-\pi/\sigma^2)v}$，则
 $k(v-i\pi)=\gamma_\sigma(v)e^{i\lambda v}$。在 (1) 的证明中，用于图上盖和交换的只有两条积分线 $k(v)$ 及 $k(v-i\pi)$，在这两条线上核的绝对值均由 $C_\sigma\gamma_\sigma(v)$ 上盖，一致于 $\lambda\ge0$。真空移围道只需每个固定 $\lambda$。再用 $\|F(s)^\sharp\|\le e^{-\pi\lambda+\pi^2/(2\sigma^2)}$。
 
 (1)、(5) 适用于有限族 $C_j$ 取输出的平方和范数，只须两项

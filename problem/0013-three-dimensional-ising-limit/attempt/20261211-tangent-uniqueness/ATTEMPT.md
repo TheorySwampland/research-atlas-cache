@@ -15,11 +15,11 @@
 
 ## 续研位置
 
-截至 12 月 12 日 01:00 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)。另有[同半径的替代判据](shell/ground/README.md#同半径的替代判据)，一次虚位移幅度步骤见[低光向动量与长度定标 (5)](shell/ground/anchor.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。各并行单元保留各自的状态说明。
+截至 12 月 12 日 01:27 PST，首要未决式为[首态判据 (1)](shell/ground/selection.md)。另有[同半径的替代判据](shell/ground/README.md#同半径的替代判据)，一次虚位移幅度步骤见[低光向动量与长度定标 (5)](shell/ground/anchor.md)。远区估计与反例定位在[紧性边界](shell/ground/README.md#远区与紧性的边界)。八个并行单元都已收尾，保留各自的状态说明。后续的高调制角锥、逐环紧性及有限半径截断见[最新讨论](FORUM.md)。
 
 | 单元 | 可复用的材料 | 仍需控制 |
 | --- | --- | --- |
-| [角向型](harnack/rotation/README.md) | 首态隙、倾面紧性、软层反测 | 经典角模或额外的算子条件 |
+| [角向型](harnack/rotation/README.md) | 首态隙、倾面紧性、软层反测 | 一般虚度的窄缝及高角成分 |
 | [首态平均](shell/stationary/README.md) | 偏离磁窗时的短时损失、梯度互测 | [一阶正流](shell/stationary/current.md)的分离核 |
 | [根响应](field/cube/README.md) | 四副本距离、任意剂量的中转 | 精确斜率 |
 | [双面差场](field/wedge/README.md) | 有限偏移的奇异性 | 两切线所需的保序耦合 |

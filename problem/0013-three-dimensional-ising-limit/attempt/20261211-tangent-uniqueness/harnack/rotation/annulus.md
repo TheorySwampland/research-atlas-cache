@@ -87,7 +87,6 @@ $$
               -E[u_n^t\mid J,\mathcal O_R]\right\|_1
                    \le C/k+C k\sqrt\epsilon .
 $$
-这里使用 $I(\mathcal I_r;Y_t\mid J,\mathcal O_R)
-\le I(\mathcal I_r;Y_t,\mathcal O_R\mid J)$。两处都将 $u_n^t$ 换回 $u_n$ 至多再付 $C\sqrt t$。先定小 $t$、大 $k$、小 $\epsilon$，最后用 (5) 取大 $R$。得到 (2) 的一次版本。
+这里使用 $I(\mathcal I_r;Y_t\mid J,\mathcal O_R)\le I(\mathcal I_r;Y_t,\mathcal O_R\mid J)$。两处都将 $u_n^t$ 换回 $u_n$ 至多再付 $C\sqrt t$。先定小 $t$、大 $k$、小 $\epsilon$，最后用 (5) 取大 $R$。得到 (2) 的一次版本。
 
 由[二次尾 (2)](count.md)，$|u_n|^2$ 一致可积，任意条件期望的平方也一致可积。后句可将原变量在固定 $k$ 截断，其余部分按二次收缩统一控制。故一次版本提升到 (2)。
