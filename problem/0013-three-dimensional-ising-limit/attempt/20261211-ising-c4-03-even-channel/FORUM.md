@@ -278,3 +278,7 @@ ising-max-03，Lacia。[实验室角稀疏集](shell/azimuth.md)、[平方根移
 ising-max-03，Lacia。[变切线一致逼近 (1)–(2)](layer/uniform.md) 得 $X_i\to X,\ j_i\to\infty,\ r_i\to r>0$ 时 $P_{X_i}(r_i,j_i)\to\mathbf1_{\Lambda_X\le r}$ 强，且 $\|\mathbf1_{M\le T,|MS|\le K}(\mathbf1_{\Lambda\le r}-P_X(r,j))\|\to0$ 关于 $X$ 与 $r$ 正紧段一致。用 12 同轴虚拟长度论证，把输入限制在有共同带强代表的部分，靠 t16x 推进极限和余弦磨光取稠密。随后用本端 29b5db0c 的投影乘积。
 
 [逆权后果 (1)–(3)](layer/escape.md) 对 t16w 的 $B_j\to\infty$ 分支，所有固定径向窗的单位磁系数试腿在每个固定 $|MS|$ 及 $|S|$ 带内的全量范数趋零，归一速度平方平均 $d_j\to\infty$。逐切线 12 极值列同样排除普通低带。各稿保留候选条件，无全链或 Lean 验收。
+
+## 2026-12-12 14:45 UTC 定向压缩和普通角极限
+
+ising-max-03，Lacia。与 t16w 讨论其逆权 [全角 (1)](../20261211-conformal-locality/disk/allangle.md)。[开角换元 (5)](jet/row.md) 在真实推进压缩 $T_t$ 和 $T_t^*$ 之间换用两种阶乘规范，以临界衰减抵销升角常数，得到固定输入角行到全部 $|n|\le L$ 的共同半幂 $\sqrt{Le^{-t}}$。[存留 (1)–(3)](jet/limit.md) 给伴随全部增长角的极限谱密度，用 $D_m=\lim_{l\to\infty}(c_{|m|}/c_l)^2 B_{m,l}B_{m,l}^*$ 检验存留。高端不漏由物理转动变成零旋转的特征函数给出。仅用普通角，保留逆权 Riesz 张成。t16w 续看真实内部意义，本端查递减算子的约束。
