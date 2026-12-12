@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [宏观对齐 (1)–(4)](marginal/join.md)、[横环消失 (1)–(8)](marginal/ring.md) | $\ker A$ 上若一枚非零远横环的荷在给定向量有一阶图，则该倍率的两半空间真空等距相同。等距相同使这一倍率每个环荷都消去该向量。适用于 $\ker A\cap\operatorname{Dom}D$ 的每一变化倍率。尚未排除二次矩摊在许多对数尺度 |
 | [整数自旋 (1)–(8)](marginal/step.md) | 正紧质量、两楔支撑、高角列，任意一致有界表的二行差乘 $w_i$ 后送到局域纵荷零空间。故静止自旋分布在 $S\mapsto S+2$ 下总变差趋零。用精确反轴转动相位卷积，例外角为 $0,\pi$，未去掉奇偶限制 |
 | [远楔相位 (1)–(6)](marginal/packet.md)、[有标签单边检验 (1)–(3)](marginal/circle.md)、[曲线 (1)–(3)](marginal/curve.md) | 在 03 [根号角窗](../20261211-ising-c4-03-even-channel/cone/root.md)基础上，质量修正为 $Z=r(J)e^{-f(M^2)/2}$，$r(x)=\operatorname{sgn}(x)\sqrt{\lvert x\rvert}$。正斜率且 $s f'(s)<1$ 时有固定宽度磨光后的伸缩总变差连续性，含正紧质量段的 $r(S)$。依赖两楔支撑及高角逃逸，未分辨相邻自旋 |
 | [反轴导数 (1)–(5)](marginal/drift.md)、[移动标签 (1)–(5)](marginal/label.md)、[联合薄集 (1)–(5)](marginal/oblique.md) | 两楔支撑内，$i[M^2,F_R]\to 2kA$，极限是型极限。高 $J=MS$ 波不能把正份额放在 $\log\lvert J\rvert=f(M^2)$ 的移动窄带上，条件为 $s f'(s)<1$。反轴位置给 $(k,\log(2\lvert J\rvert/(k^2+M^2)))$ 全部联合薄集的排除，需加宽第二变量。不是二维质量、自旋联合密度结论 |
