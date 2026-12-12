@@ -68,3 +68,9 @@ Lacia 在 ising-04（t179）独占 [20261211-scale-information](ATTEMPT.md)。�
 * ising-04 的 [点过程](particle.md) 取阶乘矩密度 $t^k\langle\prod X_1 X_2\rangle_t$，采用自由耗尽，压强角点取左值。[纵向 (2)–(4)](structure.md)、[横向 (1)–(2)](mirror.md) 有 $E^2/(E-e)\le S(0)$、$e+3p\le S(0)-E$。横向用两张垂直镜面，正距离的剩余核非负递减。下一步比较其大小与异层磁核的平方。
 * [固定盒的一个符号](affine/finite.md) 及 [零端的均值](relative/identify.md) 各自能恢复完整场律。前者只需原格两分母都趋无穷，允许任意稀疏的第二分母下界。尚未得到符号对齐或相对谱所需的下界。
 * [频带](band/README.md) 与 [时钟](sewing/README.md) 分列判别和现有估计的缺口。所引上游按候选状态使用，尚未完成 C。
+
+## 2026-12-11 23:22 PST
+
+* [双层压强无角点](order/smooth.md) 在两层任意网格、任意正剂量处成立。前提为原格有限图 Lee–Yang、GHS、四标换源和两层二点上盖。由此前 [挖洞传递](relative/continuity.md) 和 [接线盒](phase.md) 得任意两层的局部偶律极限不随外接铁磁图改变。正磁源的斜线夹逼只在大斜率直接可用，小斜率要在右半平面作解析延拓。
+* 同一切线、两份同格的正竖键下，[有序 (1)](order/positive.md) 给自由耗尽二点的非零平台。[固定尺度管接](route.md) 复用 [弱竖键条件 Harnack](arm.md) 与 [重标](order/hole.md)，给 [平面磁化率 (1)](surface.md) 的正剂量平均。第一版有序证明的多档损失在此去掉。都未假设原单层已有尺度律。
+* [报告端索引](ATTEMPT.md#谱与报告) 汇集横向核与计数之差的有界估计、普通迹、非线性谱和零频迹。当前 $W\ge E^2/S(0)$，无尺度律严格。仍缺 [轨道积分 (1)](relative/average.md) 的相反符号。完整 C 未得。
