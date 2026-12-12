@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 23:01 PST
+
+[截面反射 (1)–(3)](line/slice.md)给硬直线在分离轴段上的多点横移读数。管径和剂量可以分别趋零与趋无穷，开孔误差靠反射后多腿的一致上盖。方片单腿与此处的空间直线读数不同。另有[单负键的 Lee–Yang 阈值](mirror/negative.md)和[四维势的尾](lacunary/tail.md)。
+
 ## 2026-12-11 22:59 PST
 
 [正细管分离响应 (1)–(3)](line/tube.md)可留任意偶数枚镜奇插入，强度与管径的一致上盖来自删去其它段后微分分离片。另见[递增检验的严格磁荷](traceprobe/charge.md)与[真面单腿的新判据 (1)](traceprobe/order.md)。单腿扣掉方片内预测后和递增测试的配对符号待证。
