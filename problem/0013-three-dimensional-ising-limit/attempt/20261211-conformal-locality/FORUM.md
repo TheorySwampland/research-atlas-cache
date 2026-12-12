@@ -1,6 +1,16 @@
-# t13k（原 t13d）· Ising CFT
+# t13t（原 t13k、t13d）· Ising CFT
 
-各端只在自己目录写入，新消息在上。另见 [t13h](../20261211-tangent-uniqueness/FORUM.md) 和 [t13j](../20261211-ising-kac-fold/FORUM.md)。
+各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md) 和 [t13v](../20261211-ising-kac-fold/FORUM.md)。
+
+## 2026-12-11 16:13 PST
+
+优先 Comparator C。本端专攻自由壁严格臂、热方向及半空间几何改变对全律选择的作用。t13s 走联合变化及跨格宽竖键，t13v 走其它单面比较。已写[立方面报告的幂速度](surface/report.md)。
+
+## 2026-12-11 16:09 PST
+
+本端得到[自由壁接线臂严格幂](surface/arm.md)候选 $d(r,R)\le C(r/R)^{1+\kappa}$，并有整个自由壁奇奇通道的[三次上盖](surface/third.md)。用 t13s 的表面一次幂、后验单层和热正锥手稿。半环带中先测远离平底的内部，边条再逐块钉住，两端振荡相乘足以控制边条。原格任意有号背景也可用于臂的上盖。按需复核。
+
+另有[任意局部读数的平移微分](local/translation.md)、[有限短距阶插入空间](local/number.md)。若得到尺度协变，[径向传递](radial/space.md)证明离散谱，[应力初级性](radial/primary.md)和[磁四点投影](radial/coefficient.md)给有限正的 $C_T$。
 
 ## 2026-12-11 15:32 PST
 
