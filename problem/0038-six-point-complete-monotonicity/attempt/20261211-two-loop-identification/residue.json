@@ -1,0 +1,86 @@
+{
+  "Cosmic": {
+    "by_loop_and_remaining_weight": {
+      "2": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "3": [
+        7,
+        5,
+        4,
+        1
+      ],
+      "4": [
+        10,
+        8,
+        7,
+        1
+      ],
+      "5": [
+        14,
+        12,
+        10,
+        1
+      ],
+      "6": [
+        19,
+        16,
+        14,
+        1
+      ],
+      "7": [
+        24,
+        21,
+        19,
+        1
+      ],
+      "8": [
+        30,
+        27,
+        24,
+        1
+      ]
+    },
+    "count": 287,
+    "rows_sha256": "5cb1820bcb60a9b9fc3d607de10e651173f856ad1893718a0308745493bd499d"
+  },
+  "Steinmann": {
+    "by_loop_and_remaining_weight": {
+      "2": [
+        4,
+        3,
+        2,
+        1
+      ],
+      "3": [
+        7,
+        5,
+        4,
+        1
+      ],
+      "4": [
+        10,
+        8,
+        7,
+        1
+      ],
+      "5": [
+        14,
+        12,
+        10,
+        1
+      ]
+    },
+    "count": 90,
+    "rows_sha256": "32bf1ee95583645869f6af3bdc955b55ed26a3b9b21adda3cecc745da7adb02c"
+  },
+  "check": "Every requested exact rational row equals (R0)-(R3).",
+  "input_sha256": {
+    "MHV8quintuples.txt": "2155426dd360d9829236489b519692a8995120f3fd11408c9ac584809559e5e6",
+    "SixGluonAmpsAndCops.m": "40f690428de310fd261c83d0ea740cde99c6c45d4845c17c1a9ac06991505adc",
+    "hexagon_coproducts_5loops.m": "337fa11cb69400d82eafcd3318086198e6da4b151fdfcf7eb90e6aa6e1454b72"
+  }
+}
