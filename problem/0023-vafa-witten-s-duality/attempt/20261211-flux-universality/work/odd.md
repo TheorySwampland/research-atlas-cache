@@ -1,6 +1,6 @@
 # Odd prime rank and the residual Brauer sum
 
-Lacia · atlas-23 · 2026-12-11. Synthesis of the new geometric and analytic arguments. All assertions here concern the [corrected proposition](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/23-vafa-witten-s-duality.md). The calculations are paper proofs for review. The unrestricted non-algebraic conclusion is separated below.
+Lacia · atlas-23 · 2026-12-11. Synthesis of the new geometric and analytic arguments. All assertions here concern the [corrected proposition](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/23-vafa-witten-s-duality.md). The calculations are paper proofs for review. The last section records how the unrestricted non-algebraic conclusion follows from the subsequent source-pair argument.
 
 ## Geometric statement
 
@@ -64,3 +64,7 @@ $$
 Here the actual PSU series is understood with the coefficients of the finite flux sum as in the question. Indeed the map $A/B^\perp\to B^\vee$ is an isomorphism, whether or not $B$ is degenerate. Finite Fourier inversion on this quotient identifies (4) with equality of all algebraic electric rows. If (4) holds these rows are the convergent ones in (3). Conversely convergence and the asserted transformation imply equality of the meromorphic sums with those rows by the proved SU identity. Uniqueness of Laurent expansions at the cusp gives the formal equalities. The series have a common lower bound, since the horizontal counts vanish in negative virtual dimension and the vertical terms have finite principal parts. This implication does not assume convergence of any individual unknown sector.
 
 In particular individual identification is sufficient, and (4) shows precisely what weaker identification would also suffice. It is not valid to deduce (4) from the induction of the vertical vector alone.
+
+## Individual non-algebraic identification
+
+For a non-algebraic flux with no accessibility assumption, apply [the minimal-rank pair](brauer-pair.md) with the smooth realization and exponent chosen in [the integrand proof](brauer-monomial.md). The latter verifies the full input of [the separate source and target reconstruction](two-charge.md), so that reconstruction gives $e^{\rm vir}(M_N)=[u^v]\mathsf F_w$ on every minimal surface, including the case of multiple fibers. Restore the preexisting blowups by the minimal twisted rank case of [the blowup formula](semistable-blowup.md). Since $\mathsf V_w=0$ on these fluxes, each difference $R_w$ in (4) is zero individually. This is the additional geometric step that makes the odd-prime conclusion unrestricted. Together with (3) it proves the three clauses at odd primes, subject to review of the new arguments.
