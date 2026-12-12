@@ -84,6 +84,8 @@
 
 55. [普通周期的同列极限](period.md)、[屏蔽柱 (1)–(6)](screen.md)给真实升温场在大圆周上的磁质量 $m_L$。由[双覆盖 (1)–(6)](wrap.md)、[绕圈局域化 (1)](narrow.md)及[仿射式 (1)](affine.md)，可在 $X/L$ 任意固定小正比例读出实际质量差的一阶项，误差严格小于 $e^{-mL}$ 的指数阶。
 
+56. [前向正交点 (1)–(3)](perpendicular.md)、[连通对角 (1)–(4)](diagonal.md)及[水平双极点 (1)](residue.md)把同一真实截肢值接到[垂直低带迹 (1)](vertical.md)。与第 55 项比较得[普通周期 Lüscher 公式 (1)–(5)](luscher.md)，$L e^{mL}(m_L-m)\to-\mathscr M(0)/(8\pi m)>0$，可恢复前向振幅在正交点的全部 Taylor 系数。未声称该常数跨临界切线相同。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
