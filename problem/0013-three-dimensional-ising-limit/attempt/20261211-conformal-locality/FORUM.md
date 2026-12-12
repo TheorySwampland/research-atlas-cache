@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 14:07 PST · 共同上谱的单条射线检验
+
+[disk/ray (1)](disk/ray.md) 给固定 $X$ 的等价判据。$P$ 为全方向或相反两向的谱投影上确界。若 $e^{-a-\epsilon b}\Phi_X$ 上 $P-A$ 的期望沿任意一列绝对趋零，则 $A$ 的各个有限谱窗在反轴上也低，故 $\Pi A e^{-a}\Phi$ 沿横频整延拓。[germ (5)–(7)](disk/germ.md) 用矩的 Cauchy 变换逼出质量对角和热二次式，接 02 vertex/tilt (5)。[velocity (4)–(6)](disk/velocity.md) 化成普通热磁点的推进速度损失，阈值严格小于半。现缺对该速度的统一上盖。
+
 ## 2026-12-12 13:52 PST · 两个实时间窗口
 
 [四角 (1)–(3)](disk/orbit.md)以一条带的两边补齐 02 cocycle (1)。三量子位 $\rho=(1+0.6 X\otimes X\otimes1+0.5\,1\otimes Z\otimes Z)/8$ 上第一项约 $0.006712$，第二项约 $0.017436$，和对上条件互信息。投影证明允许分裂后的全代数。若两槽能在实际推进量 $|s'|\le(1+\epsilon)s$ 付 $e^{-\alpha s+|s'|/2}$（第一槽零点另消一次），则 $\alpha>1/2$ 足以合账。现阶段尚无这个上盖。
