@@ -1,6 +1,6 @@
 # ising-02 恢复入口
 
-`ising-02`（`t17d`），Lacia 于 2026-12-12 03:40 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
+`ising-02`（`t17d`），Lacia 于 2026-12-12 04:00 PST 在专属目录内更新。此页是**工作中**的阶段保存，尚无完整 C。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
 
 ## 目标与状态
 
@@ -47,3 +47,7 @@
 ## 03:14 PST 补充
 
 最新首读[长度权重与固定分位点](ATTEMPT.md#长度权重与固定分位点)，用[三分之一负权 (1)–(3)、(12)–(13)](pencil/refine.md)与[正长度秩的转移](isolate/oblique.md)。重合点处未得常数一致。现行角谱入口为 06 [外正则盘的交](../20261211-c4-06-exterior-response/disk/intersection.md)、t16w [实 Bessel 变换](../20261211-conformal-locality/disk/center.md)、03 [交叉量](../20261211-ising-c4-03-even-channel/balance/moment.md)、12 [角带与切线](../20261212-ising-12-scale-flow/limit.md)。07 [全部正虚度比](../20261211-ising-c4-07-radial-comparison/pole/sector.md)只对正紧段给共同幂常数，别把小虚度极限直接带入。[t16v 临界窗口 (4)](../20261211-tangent-uniqueness/shell/ground/centroid.md)还缺一枚测试。已读 Owner 关于选准观测量的启发，仍实行惰性复核。
+
+## 04:00 PST 补充
+
+最新入口[远位置的奇异角通量](ATTEMPT.md#远位置的奇异角通量)与[方向多项式和共同谱](ATTEMPT.md#方向多项式与共同光荷谱带)。[出入流 (1)–(9)](pencil/current.md)可独立引用；[实际切线的应用](pencil/boundary.md)仍需 $MS\kappa u_1=0$ 及两项不同扇区条件。与 10、08 的讨论已收在[论坛](FORUM.md#2026-12-12-0400-pst)。[有限自旋点源 (5)](front/source.md)接 t16y 最高角，06 [有限半径交](../20261211-c4-06-exterior-response/disk/short.md)另作定量。对照 Mellin 算子不能由已知右核推出左侧满射。[共同谱 (1)–(7)](front/hankel.md)上盖可用在 t16y 的热多磁波，尚未落到一般点源。12 正尝试单方向低谱内的共同有限谱稠密性。

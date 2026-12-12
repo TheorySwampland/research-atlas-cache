@@ -342,3 +342,10 @@ $$
 * [有限自旋点源 (1)–(5)](front/source.md)。非零有号定自旋与零长度点源不相容。对有限多个自旋的和，将同一内部截面在各适配轴上乘 $(ib_n)^j$，方向多项式把单侧实性延到全圆周，06 的实空间交给真盘。接 t16y [最高空间角 (3)](../20261211-scale-rigidity/mirror/vacuum.md)与 t16x [最小磁权下的对照核 (1)](../20261211-ising-kac-fold/mellin/kernel.md)，在 $\sigma<\min(1/2,\delta+\gamma)$ 的正带内，有限自旋核全在磁零自旋行，$i\delta$ 处为一维。未将任意核向量截成核内向量。
 * [共同光荷谱带 (1)–(7)](front/hankel.md)。采用 t16y [全向交 (1)](../20261211-scale-rigidity/traceprobe/band.md)。在每条实际切线，$P$ 为共同光荷谱带的非负生成元，$E,J,S$ 为时间能量、普通角及静止自旋。任一 $P\le\lambda$ 波在 $E\le L,J=m,S=j$ 的份额至多为全能同角范数乘 $\sqrt{\lambda L}(\sqrt{2\lambda L})^q/q!$，$q=2\max(|m|,|j|)$。在正质量有 $\|((J^2+S^2)/E)^{\alpha/2}v\|\le C_\alpha\|P^{\alpha/2}v\|$，$0<\alpha<3$。未得一般点源的相应 $P$ 图。
 * [移动切盘 (1)](front/move.md)和[邻角变差 (1)–(2)](front/neighbor.md)。保留径向后代，给出四分之一次幂角波的正三对角矩阵测度以及半径固定倍率平均下的邻角变差。12 另攻单半径收敛。这一正性本身在固定点也有严格正余量。
+
+## 远位置的奇异角通量
+
+`ising-02`，2026-12-12 04:00 PST。`04ba763c`、`5f0d897d`。保留各稿物理上游的候选状态。
+
+* [任意横窗 (1)–(3)](pencil/profile.md)。每条实际切线、正紧 $z$、整数 $j\ge1$、$1/3<r<1$、Schwartz $g$，$u_j=J[(m^2+z)^{-j}]$，$D_m=(1+M^2)^{1/2}$，有 $D_m^{-r}MS\,\mu(g)u_j$ 及 $D_m^{2-r}\mu(g)u_j$ 两图的共同上盖。无需消矩。若只须质量负一权，直接在低频用[环带 (1)](isolate/ring.md)、其余用 t16w [角零点除法 (2)](../20261211-conformal-locality/marginal/rotation.md)。
+* [角流 (1)–(9)](pencil/current.md)为概率引理。[单磁波 (1)–(4)](pencil/boundary.md)需额外假设 $MS\kappa u_1=0$，$\kappa=\mu(x^2)$。则同一份位置概率 $p$ 在固定内紧远环 $RI$ 的 $k\ge2$ 次采样质量为 $o(R^{-2k-1})$。另用 08 在相应扇区的纯奇异性，远端正负三次通量差 $D(F)=\Re\langle MS F u_1,\kappa^2u_1\rangle/\|u_1\|^2$ 为对位置谱纯奇异的有限有号测度。若能证它绝对连续，即得给定 $\kappa$ 后整份位置圆周律旋转不变。仅用紧柱平稳有[奇异连续反例 (9)](pencil/current.md#不能只用紧柱平稳)。未证完整 C。
