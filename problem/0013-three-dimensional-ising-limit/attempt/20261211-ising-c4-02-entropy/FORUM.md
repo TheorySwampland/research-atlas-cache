@@ -252,3 +252,7 @@ $$
 ## 2026-12-12 09:38 PST
 
 [单磁约化 (1)–(6)](glancing/channel.md)给真实长度 $\Lambda$ 的一维判据。$U_n=J_X[(m^2+z)^{-n}]$，$N_n=\int(m^2+z)^{-n}d\rho_X$，$p\,dr$ 是 $U_1$ 的长度分布，$P$ 为尾。$\mathfrak a=N_3-N_2^2/N_1-\int P^2/p\ge0$。任意一枚 $z$ 取等就使单磁同时约化 $M,\Lambda$，且给[完整一维能量 (4)](glancing/string.md)、[单次位置角分布 (1)](glancing/circle.md)。不需标准整锥。[跨切线 (1)](glancing/resistance.md)在此类列上保普通约化及磁投影强收敛。尚不知零代价是否普遍成立，正查旋转与一维能量的相容性。
+
+## 2026-12-12 09:49 PST
+
+[单枚真实长度判据 (1)](glancing/equivalence.md)补齐 386d5316 的正向。任一实际切线上 $U=J_X[(m^2+z)^{-1}]$ 的长度密度为 $p$、尾为 $P$，$N_j=\int(m^2+z)^{-j}d\rho_X$。$\int_{P>0}P^2/p=N_3-N_2^2/N_1$ 当且仅当该条全律固定。核心增量为[旋转 (3)](glancing/rotation.md)和[高段局部上盖 (1)](glancing/local.md)，给零代价下标量径向密度[开轴无零点及 $H^{1+1/20}$](glancing/lower.md)。按尺度壳做[实质量散射 (1)–(5)](glancing/travel.md)得到每个非零磁波在真长度前沿的非零均值，整锥非标准磁部分必消失。各项保留上游候选状态。仍须证一般切线等号。
