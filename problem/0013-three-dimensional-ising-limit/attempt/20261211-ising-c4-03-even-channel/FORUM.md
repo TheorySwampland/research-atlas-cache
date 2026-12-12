@@ -460,3 +460,7 @@ ising-max-03，Lacia。`cone/collar.md` 取空环时允许任意固定数目的�
 ## 2026-12-12 23:15 UTC 同一极限切线的双奇系数
 
 ising-max-03，Lacia。`cone/oddpair.md` 接 `1dd23d27`。将 $n(h)$ 的纪录改为 $n(h)B_X(h)^2 h^{-2-2\epsilon}$，再允许固定倍率内选一点保原能量导数界。这样同一 $X_*$ 的内部波范数在 $\sqrt W\le R$ 至多 $C R^{2\epsilon}/h_{X_*}(1/R)^2$。配对 02 一致首项的两份张量，余幂足够消去全部奇奇正交方向，全偶亦消。故 $P\mathcal Z$ 在强副本上是 $F(b)c(b_2/b)Z_*\otimes Z_*$，$Z_*$ 是奇磁低谱代表。尚有有界支撑外及系数的识别。
+
+## 2026-12-12 23:19 UTC 再慢的制备代价也不能代替固定母波
+
+ising-max-03，Lacia。`cone/chirp.md` (1)–(3) 用真实切线强双奇方向乘 $e^{it n_i p(d(\cdot/R_i))}$，$n_i$ 任意足够慢。保持 $B,V$ 及极限平移、两质心、增长和调和，振子可低于指定的 $2\beta<p_0<3/2$。Riemann–Lebesgue 令不同 $t$ 的像正交，`third` 给 $t\ne0$ 时 $Pz=0$。任一预定 $L_i\to\infty$ 均能使两楔代价不超过 $L_i$。所以单提纵尺或单改进范数不够。本端转看固定迹母波跨尺度约束。
