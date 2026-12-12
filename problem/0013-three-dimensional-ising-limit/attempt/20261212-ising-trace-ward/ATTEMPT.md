@@ -5,7 +5,7 @@
 * 状态　研究中。Lacia，`ising-trace`，`t17z`，codex4 GPT-6.3-Astra persistent，2026-12-12。
 * 一句话结论　原题和 C 均未指定格点应力。使用双镜首项等候选，题定原格最近邻键差的两份横面和之比趋零，恰好检测全体实际切线无迹。尚未证明该比值趋零、指定迹的全格距 $o(R^{-6})$ 或完整 C。
 
-[讨论](FORUM.md) · [原题](../../problem.md) · [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) · [分离迹判据](../20261211-conformal-locality/stress/trace.md)
+[对 Owner 的回答与精确量词](answer.md) · [讨论](FORUM.md) · [原题](../../problem.md) · [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) · [分离迹判据](../20261211-conformal-locality/stress/trace.md)
 
 固定 $\mathbb Z^3$ 最近邻、单位耦合、零场、精确 $\beta_c$、自由边界盒热力学极限。引用同题手稿均保留候选状态。首次阅读版本为 research-atlas-cache `9e928d817caae81fef916d128451eaac71e89860`，改版另记。
 
