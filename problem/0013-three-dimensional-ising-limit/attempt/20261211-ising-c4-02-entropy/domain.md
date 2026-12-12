@@ -12,7 +12,7 @@ $$
 
 $A$ 为属于半径小于 $\rho$ 的标准朝向菱形代数的有界算子。也允许从属于它的自伴算子且 $\Omega\in\operatorname{Dom} A$。实平移可以吸进 $y$，故假定 $A$ 的菱形以零为心。这个域稠密，由任一更小菱形的循环性及 $e^{-\tau H}$ 的单射性得到。
 
-设 $M$ 与 $M'$ 分别包含半径 $2\rho$ 的一枚菱形的代数。则 $\mathcal E_\rho\subset\bigcap_{j\ge1}\operatorname{Dom} K_M^j$。更定量地，若上面两枚菱形的中心和 $y$ 距原点均不超过 $C\rho$，则对 $0<\tau\le\rho$ 和 $L>0$ 有
+设 $M$ 与 $M'$ 分别包含半径 $2\rho$ 的一枚标准朝向菱形的代数。则 $\mathcal E_\rho\subset\bigcap_{j\ge1}\operatorname{Dom} K_M^j$。更定量地，若上面两枚菱形的中心和 $y$ 距原点均不超过 $C\rho$，则对 $0<\tau\le\rho$ 和 $L>0$ 有
 
 $$
  \left\|\mathbf1_{\{|K_M|\ge L\}}e^{-\tau H}U(y)A\Omega\right\|
