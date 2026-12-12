@@ -1,0 +1,154 @@
+{
+  "raw_sha256": "ec711487ab708a1fbfd0723d3cced5995900e8bbf8c0d3e7068365fea36f11b7",
+  "corrected_sha256": "92d0a34a59d9df97ada7b22bc1d179fc89d2f61360c099623174761b478f5d25",
+  "signed_c7_table_minus_v2": "3*z4*(2*z2*z3-5*z5)^2",
+  "u11_matches_after_correction": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "first_normal_matches_fifth": true,
+  "rows": {
+    "1": {
+      "C": {
+        "words": 2,
+        "terms": 2,
+        "sha256": "f6a7b141e9c7c2ef2e58bb11cb1c3bcea0fa343c8ccc616b410b17565117e49b"
+      },
+      "B": {
+        "words": 1,
+        "terms": 1,
+        "sha256": "19d156beabe35d3aa1ce04ca643a9c277f7fd0f8b26790610fd68252301c7029"
+      },
+      "G": {
+        "words": 0,
+        "terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "2": {
+      "C": {
+        "words": 10,
+        "terms": 10,
+        "sha256": "5993b3e061bb6987f8a89841fcc71d01e0622ad1bc15f6caace4bc6fbc90a83f"
+      },
+      "B": {
+        "words": 4,
+        "terms": 5,
+        "sha256": "47fedc3b75cc247819a214593078e0783a866b6159bce99db08dd28072713f8e"
+      },
+      "G": {
+        "words": 0,
+        "terms": 0,
+        "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      }
+    },
+    "3": {
+      "C": {
+        "words": 41,
+        "terms": 42,
+        "sha256": "45ddfa6734cef481618c44ba617ad5d6673d1d8a09aead6180cee2705977904f"
+      },
+      "B": {
+        "words": 19,
+        "terms": 22,
+        "sha256": "16d6e520bd66316984d5c5f2e4f5c627e6797a7c75d8fc1fc6e9cb33b163b094"
+      },
+      "G": {
+        "words": 7,
+        "terms": 8,
+        "sha256": "2c1df0e9accb1314f7731e82dc5e230dd15d3f2329c87a835856506bdde0b766"
+      }
+    },
+    "4": {
+      "C": {
+        "words": 172,
+        "terms": 179,
+        "sha256": "9474fbb1bd346e67f33c1b1c40bb456620248fc833c66a1aa8bb6efc0f16f1e5"
+      },
+      "B": {
+        "words": 91,
+        "terms": 114,
+        "sha256": "4898b505464685fb4626e0c7eda93731dbe4c11f472b78b9bffceff82972dc0a"
+      },
+      "G": {
+        "words": 39,
+        "terms": 50,
+        "sha256": "7db5620a8f53ae70c26fea1fc4a703f192c01a52d351dbed8cd27e6c52863d59"
+      }
+    },
+    "5": {
+      "C": {
+        "words": 694,
+        "terms": 732,
+        "sha256": "5e6f059c2c1f5cdc740fec6d64a115074b937027139aae1b82333a0d5e8e1308"
+      },
+      "B": {
+        "words": 422,
+        "terms": 583,
+        "sha256": "b173efa58d3a658113e6585c0c9a7f78cc63b451cf3c95dafbb1eea1ab6dd1f3"
+      },
+      "G": {
+        "words": 187,
+        "terms": 244,
+        "sha256": "c4bffa70390c72578dfd89e0406f0a1d5e23dd5e5439c5478e8d4b5c1216c3e5"
+      }
+    },
+    "6": {
+      "C": {
+        "words": 2798,
+        "terms": 2974,
+        "sha256": "7cfd9592c5d0d3d29c09b39a357deefe70e48f02b4ec5b46693fff854c4ff85d"
+      },
+      "B": {
+        "words": 1911,
+        "terms": 2726,
+        "sha256": "af2ab6b777f9ae6ce473746c070c8e48c54b4b7d8ecfa156f8e7d9d9a0629fd9"
+      },
+      "G": {
+        "words": 763,
+        "terms": 1079,
+        "sha256": "4917e216c2b149d45dd95b24b957ada0caacacc8873ed7c9b72f7ab4a9c8b1de"
+      }
+    },
+    "7": {
+      "C": {
+        "words": 11260,
+        "terms": 12016,
+        "sha256": "e44efa4f17fb80e3c5afbc0972613d3fc7c08ad89f23c846c126a2555afbed0e"
+      },
+      "B": {
+        "words": 8004,
+        "terms": 11620,
+        "sha256": "c0e5d9a0c2478339d30392b8d2e274ebc6226603efa7933195fde042c5dce25d"
+      },
+      "G": {
+        "words": 3067,
+        "terms": 4462,
+        "sha256": "25db973fc59a9d9f0be202cfdc7bcb8dea1dc043b9d9f45587cca988491a44d0"
+      }
+    },
+    "8": {
+      "C": {
+        "words": 45051,
+        "terms": 48166,
+        "sha256": "7e82270d2bbac868e5b0e039cb152b49b4ca751af0624606085c4348ac6d6dc5"
+      },
+      "B": {
+        "words": 32525,
+        "terms": 47599,
+        "sha256": "a04a781b514c1b6f9a7645917da0ffd46e91d064e75b6fbd39dcc53a7204d4c0"
+      },
+      "G": {
+        "words": 12283,
+        "terms": 18004,
+        "sha256": "690a1e688264956ab975d6d8743c47e67491e30164f54089b325eb736d47e721"
+      }
+    }
+  }
+}
