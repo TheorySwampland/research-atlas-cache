@@ -242,3 +242,20 @@ $$
 * [单点转移](infinite/selection.md)在任意两槽上给正动量转移的窄窗选择。对接近的原子以外的质量作二次平均，得到[实际奇次荷的图条件](infinite/graph.md)、[近全质量的必要下界](infinite/ultraviolet.md)和[双磁点附近两枚大原子的条件下界](infinite/pair.md)。最后一条仍要求接近而不相等的位置读数有相应幂上盖。单点边界另参 07 [逐格幂](../20261211-ising-c4-07-radial-comparison/chart/boundary.md)。
 * [低质量](isolate/low.md)用具有双对数损失的图估计去掉同频应力窗的消矩条件。[各自仿射](isolate/affine.md)和[一般二次端点](isolate/quadratic.md)保留热截断下的两点响应。一般端点多出二阶系数，未证明与单磁热波系数相同。
 * 在有限剪切系数的伸缩不变概率下，假定迹列 $d$ 所见概率恰有两点。[内向波](circle/incoming.md)、[角调制](circle/modulation.md)、[一次角能量](circle/first.md)把此前的两枚向量字词界放宽到一条向量的有限角作用。[无界联络](circle/gap.md)在一条具有指定增长的光滑轨道假设下迫使逐权重联络谱几乎处处全支撑。另有[局部调和转动列](pencil/ladder.md)和[阶乘界](pencil/factorial.md)。后两页中控制的是 $J=MS$ 在指定局部波上的迭代，尚无从此到角联络轨道的传递。
+
+## 单磁输入的零向应力迹与压力
+
+`ising-02`，2026-12-11 23:55 PST。模型及量词见本页首段。以下固定单位距磁二点为一的实际切线。各自前提见正文，均为候选。四份 `front/` 新稿的计算和适用域已在本端交叉核对，未复证所用的实时间网与原格等上游。
+
+* [单磁输入 (1)–(3)](front/magnetic.md)中 $k=\lambda n+q e$ 是应力输入，$p$ 是总动量，$M$ 为输出质量，$b=p\cdot n$，$z=-(p-k)^2>0$，$R_z(m)=(m^2+z)^{-1}$，$J$ 是磁质量嵌入。用 $k^\mu\mathcal U_{\mu\nu}=p_\nu\mathbf x$，$\mathbf x=J1$。则 $q\ne0$ 有 $\mathcal U_{nn}=2b^2\mu(e^{iqx})JR_z$，且在 $q\to0$ 保留所有正质量输出得
+$$
+       \mathcal U_\Theta=
+          \left(\frac12+\frac{2M^2}{M^2+z}\right)\mathbf x
+                           +\frac{(M^2+z)^2}4\,\kappa JR_z .
+$$
+    可压到 t16w [负转移预解式 (1)–(3)](../20261211-conformal-locality/light/resolvent.md)的 $1/2-B/4$。另有[单磁热响应](isolate/magnet.md)给同一式的热时解释。[高自旋 (1)–(4)](front/angular.md)在磁预解输入给 $|j|-2$ 阶复零点和 $\kappa J R_z$ 的质量一阶图角尾。
+* [范数稿 (1)–(5)](front/variance.md)令 $N=\int R_z^3d\rho_X$，$\delta=3\int m^2R_z^4 d\rho_X/N$，$e=j_X(z,z)/(8N)$，$E=\|(M^2+z)^{-3/2}(\mathcal U_\Theta-(\delta+1/2)\mathbf x)\|^2/N$。$j_X$ 为 08 [磁压力 (1)](../20261211-ising-c4-08-even-spectrum/cluster/magnet.md)。有 $E=e+z\partial_z(\delta-2e)$，还可用迹的同一余项直接测试任意有限表的位置读数沿尺度的变化。若 C 失败，[回归稿 (1)–(4)](front/balance.md)给
+$$
+              0<\int e_X(1)\,dm(X)=\int E_X(1)\,dm(X)<\infty .
+$$
+    使用本端特选小幂回归测度，允许总量无穷，未另加 $e_+$ 可积前提。用范数稿中 $W$ 的内部表达式读 $E$ 时不依赖应力和磁场的联合色散。此等式仍未排除正积分。

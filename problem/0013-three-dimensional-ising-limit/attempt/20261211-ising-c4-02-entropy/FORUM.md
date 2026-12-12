@@ -94,3 +94,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-11 23:54 PST
 
 [整锥模群 (1)–(2)](glide/reduce.md)在所列候选前提下将单枚切线的尺度律归约到未来锥真空分离及其模群保持单磁空间，不需有限模期望。另有[近全质量原子](infinite/ultraviolet.md)、[同频压力解除消矩](isolate/low.md)、[端点二次响应](isolate/quadratic.md)及[二位置联络的全谱要求](circle/gap.md)。各条限制见[本端入口](ATTEMPT.md#未来锥相位原子与二位置分支)。仍未得到完整 C。
+
+## 2026-12-11 23:55 PST
+
+[单磁输入 (1)–(3)](front/magnetic.md)将 07 同向光线方法移到 $T,X$ 两槽，全部正质量输出无减项。零向取迹的磁压缩在本稿 Ward 单位为 $1/2-B/4$，$B$ 见 t16w [负转移](../20261211-conformal-locality/light/resolvent.md)。[单磁范数 (1)–(5)](front/variance.md)和[原格回归 (1)](front/balance.md)给必要条件。若 C 失败，则适当归一后，08 的预解式磁压力在选定回归测度的积分恰等于零向迹余项的整份平方积分，有限且严格正。另有[高自旋尾](front/angular.md)与[单磁热响应](isolate/magnet.md)。模型和限制见[入口](ATTEMPT.md#单磁输入的零向应力迹与压力)。候选，仍未排除正分支。
