@@ -2,7 +2,6 @@
 
 from collections import defaultdict
 from itertools import product
-from math import atan2, pi
 from random import Random
 
 
@@ -77,9 +76,22 @@ def check(n, trials, seed):
         for x, y in faces
         if (x - center) ** 2 + (y - center) ** 2 <= (center - 3) ** 2
     }
-    angles = {}
-    for x, y, j in sites:
-        angles[x, y, j] = atan2(y + (1 + j) / 3 - center, x + (2 - j) / 3 - center)
+    # Integer coordinates scaled by three. Centroids avoid the horizontal axis.
+    position = {
+        (x, y, j): (3 * (x - center) + 2 - j, 3 * (y - center) + 1 + j)
+        for x, y, j in sites
+    }
+
+    def crossing(t, v):
+        a, b = position[t]
+        c, d = position[v]
+        determinant = a * d - b * c
+        assert b * d > 0 or determinant != 0  # no segment through the center
+        if b > 0 > d and determinant > 0:
+            return 1
+        if b < 0 < d and determinant < 0:
+            return -1
+        return 0
 
     def product_on_disk(active):
         left, right = wall(active & disk), wall(disk - active)
@@ -93,10 +105,7 @@ def check(n, trials, seed):
         assert all(g[f[t]] == t for t in sites)
         square = product_on_disk(active)
         # Signed crossings of the angle cut, counting counterclockwise as +1.
-        count = sum(
-            (angles[v] - angles[t] < -pi) - (angles[v] - angles[t] > pi)
-            for t, v in square.items()
-        )
+        count = sum(crossing(t, v) for t, v in square.items())
         assert count == 1
     print(f"{n} by {n}, {trials} cases: slot circuit, inverse, and unit flux passed")
 

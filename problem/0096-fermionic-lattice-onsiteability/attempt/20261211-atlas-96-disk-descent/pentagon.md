@@ -310,7 +310,7 @@ $$
 
 $$
 \begin{aligned}
-&([f'_g(Y)](K'_{g,h,k}(Z) f'_g(t_{h,k}(Z))))\ t_{g,hk}(Y f_h(Z) C_{h,k}),\\
+&([f'_g(Y)]\,(K'_{g,h,k}(Z) f'_g(t_{h,k}(Z))))\ t_{g,hk}(Y f_h(Z) C_{h,k}),\\
 &t_{g,h}(Y)\ [f_g(Y)]\big(([C_{g,h}]t_{gh,k}(Z)) K_{g,h,k}(Z)\big).
 \end{aligned}
 $$
