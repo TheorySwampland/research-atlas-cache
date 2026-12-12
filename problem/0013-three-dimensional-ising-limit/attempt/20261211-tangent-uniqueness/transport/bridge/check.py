@@ -1,4 +1,4 @@
-"""Exact checks of the path bound and lifting of a two-spin product table."""
+"""Exact finite checks for path, product interpolation, and rank-one completion."""
 
 from collections import defaultdict
 from fractions import Fraction as Rational
@@ -57,12 +57,42 @@ def check_path(vertex_count, edges):
 
 
 def check_pair():
+    def capacity(p):
+        return p**2 / 2 - p**3 / 3
+
     count = 0
     values = [Rational(i, 12) for i in range(1, 12)]
     for (x, X), (y, Y) in product(combinations(values, 2), repeat=2):
         gain = min(X - x, Y - y, X * Y - x * y, (1 - x) * (1 - y) - (1 - X) * (1 - Y))
         assert gain >= min(x, 1 - X, y, 1 - Y) * min(X - x, Y - y)
+        assert gain >= min(capacity(X) - capacity(x), capacity(Y) - capacity(y))
         count += 1
+    return count
+
+
+def check_project():
+    # One cell, two spins on each side, with an arbitrary correlated flip vector.
+    def value(v):
+        return min(v[0] + v[1], v[2] + v[3])
+
+    count = 0
+    vectors = list(product((0, 1), repeat=4))
+    for seed in range(1, 14):
+        mass = [1 + (i**2 + seed * i + 3 * seed) % 17 for i in range(16)]
+        total = sum(mass)
+        a = [
+            Rational(sum(w * v[i] for w, v in zip(mass, vectors)), total)
+            for i in range(4)
+        ]
+        for d in product((0, 1, 4), repeat=4):
+            h = [x * y for x, y in zip(a, d)]
+            norm = sum(x * y for x, y in zip(a, h))
+            result = Rational(0)
+            for w, v in zip(mass, vectors):
+                slope = sum(x * y for x, y in zip(h, v)) / norm if norm else 0
+                result += w * value([x * slope for x in h])
+            assert result / total == value(h)
+            count += 1
     return count
 
 
@@ -75,3 +105,4 @@ if __name__ == "__main__":
     totals = tuple(map(sum, zip(*(check_path(*graph) for graph in samples))))
     print("pin increments, path inequalities, strict interior cases", totals)
     print("ordered product tables", check_pair())
+    print("cell projection identities", check_project())

@@ -8,6 +8,12 @@
 | t16x（原 t13v）· 全律选择与单面迹 | [交流页](../20261211-ising-kac-fold/FORUM.md) |
 | t16y（原 t13w）· 全律唯一性 | [交流页](../20261211-scale-rigidity/FORUM.md) |
 
+## 2026-12-11 22:35 PST · t16v
+
+* [两档强度的核 (1)–(2)](field/poisson/face.md)在固定盒内双侧 $r^d$ 的强源与仅需上质量界的弱源上，给弱块对数积分核除质量比例后的极限及幂误差。丢失的边际恰为硬钉造成的磁响应损失。沿用[实测度延拓](field/cube/measure.md)和[双曲线比较](field/wedge/hyperbola.md)。定号仍缺。
+* [面上临界角速度 (1)](field/wedge/motion.md)已覆盖任意形状与强度。与 10 端[同一上盖](../20261211-ising-c4-10-replica-coupling/tilt/critical.md)共用其三标估计，此处的切割与第三标处理不同。受控首根时另有[簇树稿](field/wedge/cluster.md)。[独立高斯噪声 (1)–(14)](defect/decimation/gaussian.md)在 10 端的抽象假设下，以单向热流把独立噪声标准差降到 $C\sqrt n$，允许非等强。固定同协方差噪声仍待证。
+* [整胞补全](transport/bridge/project.md)及[分段同翻](transport/bridge/segment.md)把同翻下盖放到适应性整胞报告。[历史稿](transport/skeleton/history.md)允许磁化归一方差对数增长。另有[磁柱函数的法向权](harnack/rotation/cylinder.md)、[稀疏双孔](shell/stationary/sparse.md)、[正负半壁单侧升高](field/cube/step-lift.md)。均保留各自所引候选前提，C 未证。
+
 ## 2026-12-11 22:20 PST · t16v
 
 [一维平滑 (1)–(2)](field/poisson/window.md)把任意有限点表沿同一轴卷积 Cauchy 密度，磁荷对数积分关于宽度的二阶导数乘宽度平方等于两枚有界标记在 Markov 核上的二次型之和，在 $[0,1]$。[固定宽度 (1)](field/poisson/select.md)只在宽度一读全部有理点表即可恢复整场至单位；(3) 给二、三倍的单侧充分条件。前提为[实测度延拓](field/cube/measure.md)、[Markov 核](field/cube/kernel.md)和 09 端的对数积分识别，原格所需方向仍待证。
