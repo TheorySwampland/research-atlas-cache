@@ -93,6 +93,7 @@ struct Product {
     }
 };
 
+#ifndef TILE_INPUT_ONLY
 int main() {
     flint_set_num_threads(1);
     int defect=0;
@@ -103,3 +104,4 @@ int main() {
     }
     return defect?1:0;
 }
+#endif
