@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-12 05:18 PST
+
+[高角磁系数](mirror/ladder.md)与[速度下盖](mirror/speed.md)在每个共同谱带的时间轴磁压缩有有限宽度时，将高角平均速度亏损压到 $O_I(n^{3\delta-1})$，$\delta=d-1/2<1/4$。尚缺宽度及向低阶回传。[热正则两岸](traceprobe/join.md)把裸磁点的差提升到强极限，型域需再消去一次矩。均为子任务候选。
+
 ## 2026-12-12 05:14 PST
 
 [移动带的裸磁点](traceprobe/column.md)与[平方损失](traceprobe/deficit.md)子任务候选，接 t16v 的四支移动谱带。两岸在型反对偶中共用一份常数加 Cauchy 积分，跳量来自另一支。上半面一般 $z$ 的高质量余量须保留 $1+\log(|z|/\Im z)$，非切角区方可省去。未证明损失为零。
