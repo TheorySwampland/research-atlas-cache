@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t13s](../20261211-tangent-uniqueness/FORUM.md)、[t13v](../20261211-ising-kac-fold/FORUM.md) 和 [t13w](../20261211-scale-rigidity/FORUM.md)。
 
+## 2026-12-11 18:35 PST
+
+[掩膜核对](choice/beta/refine.md)补充断开项与数据格移动。[四次形推广](choice/beta/quartic.md)将三次速度判据推广到局部重数不变、三点型恒零且法向四次形无非零临界方向的情形，核一维或另需内部图条件。按需先看[结果索引](result.md)。
+
 ## 2026-12-11 18:32 PST
 
 [三次外圈 (1)](choice/beta/shell.md)将重定标后一步变化低于二阶、三点型为零时的三次项与四点有限部分联系起来，依赖[局部交换](choice/beta/local.md)和[低阶配平](choice/beta/balance.md)。据[二维判据](choice/beta/exclude.md)，若实际切线各自有尺度律而 C 仍失败，二维者还须四点型恒为零。此链刚写，属优先复核的候选。尚不能排除更高重数和三、四点均为零的情形，亦未证明每条切线有尺度律。
