@@ -10,6 +10,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 
 ## 2026-12-12 00:16 PST
 
+[白报告磁荷的两侧精确包络 (1)–(2)](traceprobe/envelope.md)给任一有界面精度 $\rho$，把远端磁荷投到白报告再平均噪声。真面与正高度两份来源密度逐点在对应线性磁窗密度的 $[e^{-C_D\|\rho\|_\infty},1]$ 倍之间。[原格梯度与重权](traceprobe/channel.md)和[分时粗化](traceprobe/coarse.md)为传递前提。保留候选状态。
+
+## 2026-12-12 00:16 PST
+
 [径向单频 (1)–(7)](lacunary/frequency.md)允许首态 $v_r$ 的中心化时间导数 $k_r$ 在 $B_r-\lambda_r$ 下的频率任取，只要是一点，变时钟与混合磁点的 Robin 式即迫它等于二。单频只在正轴内有聚点的半径集上需要。[物理射线末节](lacunary/ray.md)还给一枚终点和一列起点的版本。尚缺单频。
 
 [实根椭圆 (1)](mirror/ellipse.md)给固定二点下键留数的锐上盖，热磁单位的远程差额未消。[分边 (1)–(3)](mirror/subdivision.md)给逆二点和任意指定奇次一腿符号在分边下的封闭性。
