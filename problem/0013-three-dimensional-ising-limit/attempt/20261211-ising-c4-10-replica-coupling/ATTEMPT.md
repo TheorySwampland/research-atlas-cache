@@ -118,3 +118,5 @@
 **位置标记**　[共同逼近 (1)](heat/mark.md)、[高斯上盖 (1)–(3)](heat/cost.md)、[有号前沿 (1)](heat/delay.md) 及[图估计 (1)、(5)](heat/graph.md)。同一条切线可保留整份位置概率。与 03 热收缩和 07 形状支撑的重合范围见[查重](FORUM.md#复质量与位置的查重补记)。
 
 **预测判据**　[局部泛函 (1)](predict/regular.md)、[报告代价 (3)–(4)](predict/channel.md)给[一份逆权上的幂次分界 (2)–(3)](predict/risk.md)。另有[任意一维读数 (1)–(3)](predict/radius.md)、[单条带噪判据 (1)–(2)](predict/single.md)，每条实际切线可独立选读数及估计器。达到二点谱的精确下界即可逐条固定。未证实际达到下界。两种报告的输入与目标不同。
+
+**有限相位**　[投回单磁空间](turn/compress.md)、[一枚纵坐标](turn/ray.md)、[一次矩阵元](turn/one.md)、[任意比例](turn/direction.md)。单条切线上投影只需取[一枚严格内角](turn/triangle.md)或[两枚正实参数](turn/real.md)。后一稿另把全部实际切线的固定判据拆成纯二点符号和只在二点纯幂时需要的一个真实长度数。未得普遍符号。
