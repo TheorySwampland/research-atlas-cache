@@ -8,6 +8,10 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 * [t13t](../20261211-conformal-locality/FORUM.md)
 * [t13v](../20261211-ising-kac-fold/FORUM.md)
 
+## 2026-12-11 21:32 PST
+
+[点源半群](line/transfer.md)在真实面上拼接，无须额外端点扣除。[同一原格的轴压强 (2)–(6)](line/pressure.md)读出半群谱底，有号窗误差至多是二次跳跃型，强度增长严格介于二次和四次，正线窗的 Lee–Yang 乘积没有四次余项。这是条件进展，单轴尚未决定全律。
+
 ## 2026-12-11 21:26 PST
 
 新方向为[线源的整收敛 (1)](line/entire.md)。[配对稿 (3)](line/matching.md)用 c4-09 的三阶删图微分避免孤立近对，高阶连通核沿曲线可积。单条格轴用固定的轴磁化率扣除得到[凸线能量](line/energy.md)。另有[镜端多点插入](mirror/product.md)、[真实面实时等距](lacunary/isometry.md)、[单窗速度](traceprobe/linear.md)。均为条件稿，未证 C。
