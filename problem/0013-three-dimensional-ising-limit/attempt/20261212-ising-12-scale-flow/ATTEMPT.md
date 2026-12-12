@@ -59,3 +59,10 @@
 * 关键使用 06 [实空间交](../20261211-c4-06-exterior-response/disk/intersection.md)与 [Hardy 值域](../20261211-c4-06-exterior-response/disk/hardy.md)，本端[邻向指数图](cone/rotation.md)、[公共倍数的强收敛](cone/multiple.md)和[强插值 (1)–(7)](lift.md)。近方向的复旋转与 06 [旋转稿](../20261211-c4-06-exterior-response/disk/rotation.md)同时独立得出。插值的作用是避免凭强收敛交换无界逆。
 * [闭带相对模酉](exchange/boundary.md)进一步恢复归一化后的两边酉值。其前提 (1) 由公共倍数稿 (1) 给出。[有限角频率](exchange/hardy.md)和[洛伦兹协变](exchange/lorentz.md)两份反测不具备真截锥的全部定位，不能套用公共倍数结论。
 * [复角边界](sphere/corner.md)及[旋转夹角](sphere/sector.md)在上述定值后可以读出整锥磁质量的标准部分及实截锥模矩。另有[伸缩移位 (1)–(7)](dilation.md)给半轴上两个方向分开时的全 Laurent 系数逆图界，余量按标记次数控制。
+
+## 角谱的强收敛与刚性
+
+* [逐格总误差 (1)–(4)](cell.md)把高角带求和改成角格绝对误差的和。只须固定一枚实际切线并令盘半径趋于无穷，允许任意移动子集。使用大推进后绕盘心的物理旋转，亦适用于多枚内外波的交叉谱。不排除稀疏例外角阶。
+* [互补角窗 (1)–(8)](sphere/pair.md)给出另一严格判据。$t=1/3,q=1/2$ 时一对内外波的交叉值为一。范数平方乘积下极限等于一当且仅当整场固定。允许固定的正测度角带，尚无所需上盖。[整锥转角](sphere/approach.md)、[实外盘分类](sphere/outside.md)及[共同相位](exchange/relative.md)给改变盘与角窗的限制。
+* [实轴模速度 (1)–(3)](speed.md)给前管单磁波上相对模酉的全阶强导数收敛，允许取普通无界模差。另有[型极限](exchange/difference.md)、[局域图核与模导数](exchange/jet.md)和[大零旋转下的模共轭](exchange/turn.md)。
+* [锐截光荷](cone/cut.md)与[平坦逼近](cone/variation.md)给谱门槛两侧的稠密光滑族。[端点代价](cone/edgecost.md)及[实际磁点](cone/magnetic.md)说明有些自乘误差衰减慢于 $R^{-2}$，不能直接让有号总式二阶逐项过极限。
