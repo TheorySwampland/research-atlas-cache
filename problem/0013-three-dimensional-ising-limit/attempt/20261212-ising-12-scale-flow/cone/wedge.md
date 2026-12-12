@@ -66,3 +66,32 @@ $$
 若每个真实单胞条件量被固定数目的 (1) 型有缓冲滞留费用控制，满足 $2\pi\tau\ge\beta s-C_{m,C}$ 和 $g\ge c_{m,C}e^{-\gamma s}$，则 $\beta>1+2\gamma$ 就足够。此处若 $\tau$ 更大可只取阈值时间。若用 (2) 型有限矩阵，则把 $g^{-1}$ 换为 $1+\log k$，还必须对整份排序证明足够的模图逼近，不得直接对 $k$ 取上确界。
 
 真实相切盘中的条件区是切盘的完整胞组。该区的模群没有在这里识别为楔推进。尤其不能只把条件区放入外楔，便把 (1) 的左侧改成以原条件区为条件的互信息。条件互信息对条件区没有这样的包含单调性。双方同时贴边时的完整估计也待证。
+
+## 严格性与独立副本的障碍
+
+补充一条与时间窗无关的判据。设 $F\subset M$ 同受 $\Omega$ 循环分离，$U\subset F$ 且 $\overline{U\Omega}=\mathcal H$。假设真实联合态在 $U\bar\otimes F'$ 上正规，$I(U:F')<\infty$。则
+
+$$
+                 F\subsetneq M
+             \quad\Longrightarrow\quad I(U:F')>I(U:M').           \tag{4}
+$$
+
+给出取等时的直接证明。取相对模算子的自然正锥惯例，可对照 [Petz 恢复的模共轭公式](https://arxiv.org/pdf/2006.08002#page=7)。在 $\mathcal H\otimes\mathcal H$ 上，$\Omega_0=\Omega\otimes\Omega$ 对 $U\bar\otimes M'\subset U\bar\otimes F'$ 都循环分离，给出两份边际积。将大代数上的真实联合态 $\rho$ 限制到小代数，恰为相应小联合态。以 $D_L$ 表对应的相对模算子，方向取 $D_{\rho,\omega_0}$，下标 $L$ 区分大小。对每个小代数元 $a$，在 $a\Omega_0$ 上相对模型为 $\rho(aa^*)$，故小代数的闭型是大型的限制。因而 $R_{\rm big}(s)\ge R_{\rm small}(s)$，$R_L(s)=(s+D_L)^{-1}$。
+
+相对熵为 $\langle\Omega_0,D_L\log D_L\,\Omega_0\rangle$。由 $x\log x=\int_0^\infty (x/(1+s)-x/(x+s))\,ds$，两份期望中 $D_L$ 的一阶矩都为一，两熵之差为
+
+$$
+      \int_0^\infty s\,\langle\Omega_0,
+              (R_{\rm big}(s)-R_{\rm small}(s))\Omega_0\rangle ds .
+$$
+
+可先截断，每个 $x$ 的被积式符号固定，有限熵及 $x\log x$ 的负部有界给支配收敛。若两熵相同，正性和连续性使两预解在 $\Omega_0$ 上处处相同。由谱演算得 $\xi=D_L^{1/2}\Omega_0$ 对两边是同一个向量。它是每一边限制态在相应自然正锥的向量，故同时被 $J_U\otimes J_M$ 与 $J_U\otimes J_F$ 固定。于是 $1\otimes J_M J_F$ 固定 $\xi$，对 $a\in U,y\in F'$ 有
+
+$$
+         \omega(ay)=\rho(a\otimes y)
+                     =\rho(a\otimes E(y))=\omega(aE(y)).
+$$
+
+$U\Omega$ 稠密给 $y\Omega=E(y)\Omega$，$F'$ 的分离性给 $y=E(y)\in M'$，所以 $F'=M'$，证毕。
+
+在上面的楔例取 $U=Y$ 含一枚开菱形，$X$ 为另一枚开菱形且含不与 $M$ 全部对易的元，即可套用 (4)。对任一这样的正差做 $n$ 份独立张量副本，模群按张量因子作用，时间窗未变，互信息差按相对熵可加性乘 $n$。因而仅用抽象滞留、标准性和分裂性，无法给独立于副本数的完整熵差上盖。副本检验没有改变目标 Ising 模型，只用于说明为何 (2) 要保留测量代价，或在 (1) 中引用固定模型的分裂估计。

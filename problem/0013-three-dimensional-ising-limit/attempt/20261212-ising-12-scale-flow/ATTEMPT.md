@@ -13,3 +13,10 @@
 * [球面反演](sphere/README.md)给一次边际校准后的条件预测分离。原格使用薄窗，单条切线无穷比特结论另需短端看见非固定切线。缺反向亲和度下界。
 
 本端与原生子代理的结果是候选数学稿。上游按[结果池](../../../../../research-task/task/research-swarm/ising/result.md)和[勘误](../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction)的量词使用。未启动新的 Lean、数值或编译批次。
+
+## 原格谱与半球
+
+* [临界盘的面积律](area.md)给出真空及归一磁波的全部正阶 Rényi 熵 $S_q\asymp_q R$，$R$ 为盘半径。下界用[盘缘的纯度 (1)–(2)](exchange/rim.md)。上界取两份密度的几何平均使原格上半壳成为 Markov 链。依赖 t16v 任意实场赔率的原格候选。真空的 von Neumann 熵部分与 02 [原格面积律](../20261211-ising-c4-02-entropy/glide/area.md)重合。
+* [谱带 (1)–(4)](band.md)在两侧真空循环性等前提下，将热核检验限制到 $\log t\asymp R$。保留有号整数复制的版本。[删边反测 (1)–(6)](exchange/replica.md)否定只由全部正系数复制差推出所需符号，覆盖任意固定正温和反射对称的单位键有限诱导子图族。该图的二点指数小，不反驳全格临界结论。
+* [半球与缓冲环带](sphere/README.md)还给出两份内盘的对称复制、逐项商的实际障碍和[薄带二值符号 (4)–(7)](sphere/angular.md)。[删带 (1)–(6)](sphere/strip.md)在两份剩余壳有固定相对间距后再做整数循环。未证整壳符号。
+* [楔例](cone/wedge.md)代入模滞留时间，允许一侧贴边，横距比 $L/a$ 大时得到 $O((a/L)^2(1+\log(L/a)))$。双曲相切盘的条件区仍不能换为外楔。
