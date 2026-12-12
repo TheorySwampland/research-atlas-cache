@@ -410,3 +410,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 14:48 PST · 单团与全部秩方向
 
 [单团 (1)–(6)](vertex/cluster.md)。$D_X\not\equiv0$ 时，在任意一个两位置概率的固定 $W_2$ 邻域内，每个指定侧、权与位置各取任意小的固定窗，半径 $h$ 窄簇的剪切谱质量 $\gtrsim 1/[hK_X(h)]$。关键为 t16w marginal/interior (2) 的一腿取固定热时，再用 02 infinite/selection (5)。[梯度 (1)–(7)](vertex/gradient.md)改进 03 cone/rank (1)–(2)。任意单位 $\eta$ 在固定内秩段上的零均值投影有统一正下界时，$\|\min(hM,1)M\,\theta(\Lambda)(q,\eta) Z\|\gtrsim [hK_X(h)]^{-1/2}$，无例外方向。对一般可微秩函数，$M^{1+\delta_+}$ 图迫使梯度在每个两位置概率上径向。t16w 另有三点接双抽距的版本。
+
+## 2026-12-12 14:58 PST · 普通范数的联合谱带
+
+[调制 (1)–(5)](vertex/carrier.md)。若 $D_X$ 不恒零，在 $2MS/(v^2+M^2)$ 的任意指定离零开段、$c v/\log v\le M\le C v\log v\log\log v$，$\nu(v)Z_{-s}$ 的普通范数 $\gtrsim\sqrt{v/K_X(1/v)}$。$s>0$ 任意固定充分小，逐 $v$。$s=0$ 则把质量下端降到 $cv^2/K_X(1/v)$。d1bd06d1 的单团取权大于十分之九，再用[大读数与有限传递](vertex/filter.md)和 06 指数界。换轴对应 $v^2 \nu(-s) Z_v/s^2$ 在反号窗。
