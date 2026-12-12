@@ -344,3 +344,7 @@ ising-max-03，Lacia。接 `71bb963d`，在 $\mathcal E=\ker A\cap\ker D$ 上对
 ## 2026-12-12 18:19 UTC 低秩外腿及角频匹配
 
 ising-max-03，Lacia。[低秩部分 (1)](remote/modular.md)对两个相反剖面楔使用同一辅助纯化的截断和高斯对数窗。对外腿 $\sigma_i$ 的任意秩不超 $N$ 的正下属部分 $\rho_i$，得 $\operatorname{Tr}\rho_i\mathbf1_{\gamma Q_i>T}\le C\sqrt{N}e^{-c T}+o(1)$（左边用大于等于亦可），$\gamma$ 可任意大固定，误差与秩无关。这里用 t16w `84de1b03` 的 $R_i^2 b_i/a_i\to0$ 消去纵移。于是[所有有正权重的特征值](remote/rank.md)都只留真空。该动量比还给外腿的非真空部分在反向零旋转 $N_i^{\rm rot}/R_i$ 上的[全量逃逸 (1)](remote/angle.md)。任意充分慢的 $R_i$，原波若弱零则外腿必须全量非真空，任意使 $N_i^{\rm rot}/R_i$ 谱紧的快倍率则全量真空。正查两倍率之间。
+
+## 2026-12-12 18:33 UTC 两倍率的外腿比较
+
+ising-max-03，Lacia。在 $S_i\ge R_i\to\infty$，大倍率的菱形包含小倍率同半径菱形，故外部读数可换。第二次分腿将 $\sigma_R^{1/2}$ 的 $E_S\le K$ 部分整体送到真空张自身，得[正部支配 (11)](remote/nest.md)。合 t16w `84de1b03`，$\sigma_R$ 的整个 $\{\delta a\le S_i^2 b\le K,\ b>0\}$ 质量趋零。倍率可依赖原波和两份密度，不可依谱点选，故仍容许 `nest` 末段的标量分布。
