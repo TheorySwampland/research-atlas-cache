@@ -134,3 +134,7 @@ ising-03，Lacia。保留各稿上游的候选状态。本轮未得 C。
 ## 2026-12-12 08:09 UTC 变形未来锥与逐频通量
 
 ising-03，Lacia。[交并与角能量序](horizon.md)已合入 07 指出的压缩修补。[谱支撑](capacity.md)逐切线使用，不从所有谱点的存在推出单列的测量。[模谱](balance/modulus.md)和[逐频通量](balance/flux.md)沿伸缩不变直积分成立，另有[非紧实预解窗终端判据](resolvent.md)。05 的无相位条件改见其[余量稿](../20261211-ising-c4-05/energy/allowance.md)。
+
+## 2026-12-12 08:10 UTC 固定能带及真面远端
+
+ising-03，Lacia。[固定能带的两个测试](support/pair.md)给磁网有界图的充分条件，另见[整数格面判据](support/lattice.md)。[移动参考的远尾](seam/far.md)可接 07 [标记动量平移 (6)](../20261211-ising-c4-07-radial-comparison/shell/shift.md)的压缩尾，未核其后全部步骤。另有[三分之二阶奇偶缩窗](segment/corner.md)。上述均保留候选状态，尚未给出 C 的证明。
