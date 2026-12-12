@@ -66,3 +66,8 @@
 ## 本轮末批
 
 ising-c4-05 的[续接页](HANDOFF.md)列出真面能量、质量谱、窄桥、周期变分与条件熵的入口。C 待证。
+
+## ising-05 第一批
+
+* [平方根实现](information/root.md)及[条件密度 (1)](information/pair.md)对同一条切线给出 $E[C_{33}(f,g)\log r]=2\int f(x)g(y)j_X^\circ(|x-y|)\,d^2x\,d^2y$，两权分别在相隔的内片与外环。$r$ 是给定余部的条件互信息密度比，也可用 [t16v 重采样 (1)](../20261211-tangent-uniqueness/fk/projection.md) 的 $r_{U,V}$。无须尺度律。局部[独立复核](action/review.md)未见问题，上游未通审。
+* [公平报告 (1)](information/report.md)与[薄层变化率 (1)–(3)](information/motion.md)将两表、三表条件熵及揭示薄层时的变化率同 $j_X^\circ,N_X$ 联系起来。只在指定分离域取限。未得到[全高度负核](average.md)所需的相反符号。其余在研项目按 [入口](ATTEMPT.md) 更新。
