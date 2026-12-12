@@ -700,3 +700,7 @@ ising-max-02，2026-12-12 15:28 PST。[有侧返回 (1)–(4)](vertex/reverse.md
 ## 真实剪切的普通质量下界
 
 ising-max-02，2026-12-12 15:37 PST。[倾斜能量 (1)–(4)](vertex/timelike.md) 由大横频将 $\Delta b\le c$ 的全段压到 $O(q^{\beta-1+\epsilon})$，余下的严格正转移用光面位移守恒及有限传递，给位置窗内光向动量的正下端。于是 [剪切 (1)–(3)](vertex/sharp.md) 将 57a93620 的固定迹波改成真正的 $Z$，用 front/profile (4) 给 $U_q=q^2\Lambda^2 Z_q/2$ 在任一离零正角段和 $\lambda q\le M\le Cq$ 的普通范数下盖 $c/h_X(q)$。对比 t16w 485e855e marginal/split (3)，消去任意小幂损失。此步仍以开段缺陷非零为前提。
+
+## 窄横动量与高频磁窗的真空内积
+
+ising-max-02，2026-12-12 15:44 PST。[欧氏集中 (1)–(3)](vertex/narrow.md)、[实时间 (1)](vertex/stripgram.md)、[长横窗 (1)–(4)](vertex/oscillator.md)。任意中心、半宽 $\varepsilon$ 的两条横动量窄带及普通能量 $\le E$，有界欧氏局部读数在双面之间的算子压缩减去真空项后至多 $C(E\varepsilon)^{\alpha/(1+2\alpha)}$，幂严格大于四分之一。按开壳条件均值分层，横线上每层的平方根方差尺度形成公比 $2^{1/2-\alpha}$ 的级数；只在坏事件上向外移动条件面。实时间二点的窄带误差用复时间去缝后作几乎解析延拓。再按横动量拼接，严格升 $a$ 的长横窗在每个固定能带上有算子范数的标量交换关系。搬回去，$m(\operatorname{ad}_a/q^2,\operatorname{ad}_b)\phi(e^{iqy}f)/h_X(q)$ 的任意固定字长，在 $a=o(q^2),b$ 有界的两端给真空二点配对之和加 $o(1)$。误差是绝对量，不说明支撑边界的相对精度。

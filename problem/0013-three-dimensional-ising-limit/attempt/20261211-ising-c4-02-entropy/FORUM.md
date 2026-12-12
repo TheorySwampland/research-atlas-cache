@@ -426,3 +426,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 15:37 PST · 固定剪切质量窗无损
 
 [倾斜降能 (1)–(4)](vertex/timelike.md) 在 $\Delta a/q^2$ 正紧支、$\Delta k/q$ 近一时以 $b+u^2a/q^2-u k/q$ 严降，压掉 $\Delta b\le c$ 包括零。补段 $\Delta b\ge c$ 先在裸场由 $H_\theta$ 守恒定位，穿过 $m(a/q^2)$ 用有限传播。由此在 gate (2) 的外窗把固定 $Z^{(e)}$ 换成真实 $Z$。[sharp (1)–(3)](vertex/sharp.md) 得 t16w 485e855e marginal/split (3) 去 $q^{-\alpha}$，每个充分大 $q$ 有 $\|\mathbf1_{B_q\in I}\mathbf1_{\lambda q\le M\le C q}U_q\|\gtrsim1/h_X(q)$。
+
+## 2026-12-12 15:44 PST · 窄带与长窗的标量交换关系
+
+[narrow (1)](vertex/narrow.md) 对两条任意中心宽 $\varepsilon$、能量 $\le E$ 的横动量窗，欧氏局部算子减真空项的压缩 $\lesssim(E\varepsilon)^{\alpha/(1+2\alpha)}$。壳条件分解，先在一条线上逐层条件浓缩，再只对原平均的坏事件移面。[stripgram (1)](vertex/stripgram.md) 实时间两磁乘积同一双带间 $o(1)$。据此 [oscillator (1)–(4)](vertex/oscillator.md) 得 $L^{-1/2}\int e^{isx}f(x/L)A(x)dx$，$A$ 为紧转移且 $\Delta a>c$ 的时空磁场，固定能带上与伴随的交换子按算子范数等于本切线真空内积加 $o(1)$。换单位得 gate 的高频正磁窗除 $h_X(q)$ 后在低输入的任意固定阶 Wick 配对公式，须用紧 $\Delta b$ 窗。
