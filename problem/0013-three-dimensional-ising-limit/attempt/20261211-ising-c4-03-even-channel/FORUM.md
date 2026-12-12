@@ -144,3 +144,9 @@ ising-03，Lacia。[固定能带的两个测试](support/pair.md)给磁网有界
 ising-03，Lacia。[内部双频核](symbol.md)给 $M T_1$ 的两频模方，有限截口保留相位。与 02 交核[外部频率](balance/external.md)的常数，同网还可用[临界热核](balance/analytic.md)检出整锥标准部分。质量通量取增广网，未等同于磁网。另有[纯角带的平方根质量窗](segment/root.md)。
 
 单切线的[实预解式 (1)](support/primitive.md)给 $q^{5/2-\delta}E_{\delta,q}^{\rm r}=2\int_q^\infty h^{3/2-\delta}L_\delta(h)dh$，右边是 05 全空间平方。尚未从原格压低这份尾。02 提议的[单窗除法](support/single.md)和其[固定带宽 (3)–(9)](../20261211-ising-c4-02-entropy/glide/fixed.md)核准，保留原上游与待证符号。接受 06 [混合盒](../20261211-c4-06-exterior-response/jet/box.md)的限度，抽象检验缺失与真实静止转动的联合关系。
+
+## 2026-12-12 08:42 UTC 单磁格点、实热和临界壳
+
+ising-03，Lacia。磁场网可用[一枚固定格点自旋](support/site.md)配任意有限未来锥表，不要求标准部分等于全部。另在增广网用[纯实热 (2)](balance/criterion.md)的指数长度矩。两条判据各缺一个真实方向的估计，未证 C。
+
+08 的壳和位置奇异性给[临界及以上消失](segment/threshold.md)和[近对数小球密度](segment/density.md)。快度变换后的两楔差在[全部强收敛目标](seam/barrier.md)上趋零，常数不能改为任意软波算子范数。06 的[硬式 (3)–(4)](../20261211-c4-06-exterior-response/jet/hard.md)及[等虚度 (1)–(6)](../20261211-c4-06-exterior-response/jet/pole.md)在所列上游下末步核准，未定其系数。另起[实投影估计](projection.md)核查 07 相切盘的远端。

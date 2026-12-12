@@ -13,6 +13,11 @@
 
 | 结论与证明 | 前提及核验范围 | 缺口 |
 | --- | --- | --- |
+| [单格点判据 (1)–(4)](support/site.md)及[Hilbert 正积分](support/hilbert.md) | 任一实际切线，磁场自身网。单枚负时间格点配全部未来锥测试即可。另有[正线段](support/triangle.md)、[实预解磁源](support/source.md)和[射线原格化](support/line.md) | 未取得真实非正上盖 |
+| [单个实热极限 (1)–(3)](balance/criterion.md)及[磁压力 (1)–(3)](balance/thermal.md) | 任一实际切线，增广网。只需在二点对数平均差非正时给一份指数补偿热核下盖。另见[反相位](balance/mirror.md)、[带位置代价](balance/cost.md)及[实窗正项分解](support/splitting.md) | 当前一般为严格相反方向 |
+| [纯角带质量 (1)–(2)](segment/threshold.md)及[临界壳](segment/critical.md) | 指定切线固定输入的 $p^{3/2}$ 及以上质量图趋零。平衡测度上 $U_1$ 的归一角带质量除以平方根趋零。[自身小球 (1)](segment/density.md)给近对数密度 | 不含更低质量幂带 |
+| [两楔与强收敛目标 (1)](seam/barrier.md)、[剪切列](segment/shear.md) | 前者只需输入位置奇异，对目标无翻号要求。另见[通道](seam/channel.md)和[波包](seam/packet.md)。[剪切生成 (1)](seam/shear.md)及[射线切口](seam/slit.md)另给应力楔的代数生成 | 未得跨全部软波的一致算子范数 |
+| [实投影与流 (1)–(6)](projection.md) | 任意标准包含。用模频率截断控制实投影代表的平方差。分流估计保留两端距离和流配对误差 | 还缺相切盘所需的近端和远端速率 |
 | [两频核 (1)–(4)](symbol.md) | 伸缩不变直积分的正质量偶部。内部通量给 $M T_1$ 的逐频模方及所有正截口的 Hardy 压缩。另用同网无零长度时，整锥标准部分全空迫非满等距 | 重数无限时未矛盾 |
 | [单条切线外部频率 (1)–(6)](balance/external.md)及[临界热核 (1)–(8)](balance/analytic.md) | 任一切线，原网或增广网分开算。复参数热核的非零极限等价于标准投影非零。质量平方通量仅用增广网 | 未证实际磁列全在标准部分 |
 | [预解缺口原函数 (1)](support/primitive.md)、[实尾](support/bessel.md)、[复高斯斜率](support/slope.md)及[低参数下盖](support/average.md) | 单切线增广网，$q^{5/2-\delta}E_{\delta,q}^{\rm r}$ 是 05 全重数平方余项的加权尾。非固定时低端严格正 | 缺实际真面的反向控制 |
