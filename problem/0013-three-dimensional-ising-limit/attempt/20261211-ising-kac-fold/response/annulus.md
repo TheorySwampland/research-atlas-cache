@@ -4,13 +4,12 @@
 
 ## 结论
 
-固定题定实际切线、共同有界源域和观测紧集 $D$，$h,h'$ 都满足[归一稿 (1)](normalized.md)的弱球和 $T_l$ 缓增条件，弱球门槛可预先减小固定倍。对 $0<r<R\le S$ 和 $o\in D$，以 $B_s=B_s(o)$。若 $h=h'$ 在 $B_R\setminus B_r$，则对 $x,x'\in B_r$，
+固定题定实际切线、共同有界源域和观测紧集 $D$，$h,h'$ 都满足[归一稿 (1)](normalized.md)的弱球和 $T_l$ 缓增条件，弱球门槛可预先减小固定倍。对 $0<r<R\le S$ 和 $o\in D$，以 $B_s=B_s(o)$。若 $h=h'$ 在 $B_r^c$，则对 $x,x'\in B_r$，
 $$
   \boxed{\qquad
      \left|\log\frac{b_h(x)}{b_{h\mathbf1_{B_R}}(x)}
            -\log\frac{b_{h'}(x')}{b_{h'\mathbf1_{B_R}}(x')}\right|
-            \le C(r/R)^\xi
-       \quad\text{当 }h=h'\text{ 在 }B_r^c .
+            \le C(r/R)^\xi .
                  \qquad}                                          \tag{1}
 $$
 只在中间带相同时有下列四表版本。给出非负背景 $W$，$U,U'$ 支在 $B_r$，$V,V'$ 支在 $B_R^c$。记 $H_{ab}=W+a+b$，各表都满足上述前提。则
