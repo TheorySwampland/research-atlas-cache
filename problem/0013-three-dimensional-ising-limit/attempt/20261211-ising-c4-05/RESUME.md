@@ -24,3 +24,7 @@
 
 1. 缺少任意移动窗的起点费用。目标 $A(4r)\le C(M+g_rH)$。01 [局部条件 (1)](../20261211-c4-01-dilation-order/rank/exterior.md)成立时已有该上盖，能接远投影、两点排斥及 09 的[饱和插入](../20261211-ising-c4-09/projection/mark.md)。09 [逐片 (1)](../20261211-ising-c4-09/projection/reveal.md)给相位费用。另查虚角带权双流根在无源环中换端点，单站 $q$ 即虚磁化，目标 $q_y\lesssim g_r^2J$。近首根时不能只保截顶后的上盖。
 2. 仍追踪全律 C。完整 C 若成立按现行地址直报协调端，并列清核验和 Lean 依赖。普通阶段与恢复入口只报副端。
+
+## 第十五批
+
+[复协方差 (1)–(6)](zero/modulus.md)是本批主结论。允许同号实场任意大，虚角逐站绝对值受原图首根前的非负表上盖。交换实标记分量和带端协方差分量的顺序即得逐项上盖。不声称混号实场。[角速度](zero/angle.md)给沿一实射线的速度、相位及低方差估计。[四标交换](zero/disjoint.md)与[磁荷计时](zero/turnover.md)可配合 01 [删图](../20261211-c4-01-dilation-order/covariance/deletion.md)、[扣项](../20261211-c4-01-dilation-order/rank/subtract.md)及 09 [面积](../20261211-ising-c4-09/projection/area.md)。09 已有接续端，联系前更新地址。主要悬点是 $K_{ij}=\Gamma_{ij}-J_{ij}^2/(4 h_i h_j)$ 在分离列上的行和，其中 $h_i=D_iJ$。有 $K_{ij}\le-D_{ij}\log H$，$H=MJ$。沿实场已解的模比较并不自动给出这一行和。
