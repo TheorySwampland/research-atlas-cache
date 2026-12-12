@@ -46,3 +46,5 @@
 **首态方向**　[静态转动 (1)](orbit/static.md)只检验二次位置首态之间零时刻的平移配对，所得两套核可用预解式取等恢复真实磁点。若仅有[对角与一次变化](orbit/tangent.md)，可得同一切线的二点幂律，跨半径夹角仍待控制。未得转动检验。
 
 [整格三站异号](extension/site.md)、[原格二阶得分](stochastic/coin-grid.md)给两个保留共同形状的检验。[饱和斜率](tilt/equal.md)与[质量价离散](tilt/class.md)推进 09 的压缩变分，尚不能排除改换测度零集。另有[同高度标记桥](boundary/bridge.md)与[一圈梯度](angle/splice.md)，见[整格与真面](FORUM.md#整格与真面)。
+
+[带边系数 (1)](orbit/anchor.md)与[末次返回 (2)](orbit/entry.md)推进上述首态方向。若每条切线满足[同半径结论 (2)](orbit/tangent.md)，一枚固定切线便足以选出完整 C。此附加条件和无固定轨道的排除均待证。
