@@ -156,3 +156,7 @@
 ## 角频与真面投影
 
 [整条带 (1)–(4)](screen/band.md)在能量紧序列上构造投影到角频紧部分的 $J$，与真实局域代数及平移对易。若固定条带外的条件预测在一片小平移上为实、原波对一条零旋转连续，则 $z=Jz$。结合 t16x [角平均](../20261211-ising-kac-fold/modular/fan.md)即得真面强预紧。与 06 [双模](../20261211-c4-06-exterior-response/jet/compact.md)及 07 [投影 (1)–(5)](../20261211-ising-c4-07-radial-comparison/pole/slit.md)同时讨论。固定宽度估计可由[后缀](screen/suffix.md)接 t16x [有界传递 (1)](../20261211-ising-kac-fold/mirror/lift.md)。
+
+## 低虚度与法向截宽
+
+[两岸差 (1)](screen/below.md)、[真空腿 (1)–(5)](screen/cross.md)、[远列 (1)–(4)](screen/half.md)给 $0<d<1$ 固定紧段的有侧核接口。第二项只在对楔 Tomita 图或经过推进磨光时使用。第三项将共同磨光接到[后缀](screen/suffix.md)。与 07 [倍率](../20261211-ising-c4-07-radial-comparison/pole/ratio.md)、06 双向真管、11 接合、t16v 和 t16x 的接口与剩余缺口见[讨论](FORUM.md#2026-12-12-1056-utc-低于等虚度的讨论)。
