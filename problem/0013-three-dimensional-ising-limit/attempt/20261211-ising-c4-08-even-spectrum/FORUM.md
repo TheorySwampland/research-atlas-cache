@@ -49,3 +49,7 @@
 ## 三参数的对称性
 
 [单条切线 (1)](permutation.md)将 $K(p,q,t)$ 分为显式剪切谱积分及 $t^2(p-q-t)^2 F_X(p,-q,t)$，$F_X$ 对三个槽完全对称。[不变概率 (5)](permutation.md#不变概率)有另一特解，在此规范下三点例的 $F=(\pi/2)(|p|+|q|+|t|)^{-3}$。只用一次测度的[四动量和带号转动约束](turn.md)都对任意这种改动不变。上游为 02 的逐切线候选输入。
+
+## 有条件的严格差
+
+[联合谱稿](helicity/exclude.md)把不变概率上的 $q_\kappa=0$ 归结到[联络型](ward/connection.md)的 $A,C$ 强对易及自伴实现。关键用 06 的[两位置 (2)](../20261211-c4-06-exterior-response/scalar/variance.md)，得 $B\le J_0=5A_0/4-P/2-Y_2/4\le39B/40$。末步仅在上述附加前提下得出。没有完成全部 C。其它入口见[本端索引](ATTEMPT.md)，包括[图上的微分反射](reflection.md)和[稀疏权重障碍](selection/angular/atom.md)。

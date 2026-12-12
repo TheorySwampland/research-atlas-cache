@@ -53,3 +53,10 @@
 
 * [三参数分解 (1)–(5)](permutation.md)在 02 的逐纤维候选输入下给 $K(p,q,t)$ 的逐质量特解和完全对称余项。四条[有理式](permutation.py)已逐质量符号核验。[带号自旋与质量方程](turn.md)消去二次测度配对后对任意这种余项恒等，故两种消元均不足以消去它。保留双读数或全部输出仍可增加约束。
 * [真长度的联络 (1)–(8)](ward/connection.md)和[乘子循环方向](ward/cyclic.md)得到对数坐标下的二次算子型与联络对易。[无联络时的角谱递推](helicity/radial.md)在所列附加条件下消去 $q_\kappa$，无需整质量算子与角谱投影强对易。[二次卷积](helicity/convolution.md)补入 $a=12D$。联络型的消去及该分支的无限测度版本仍待证。
+
+## 联合谱排除与高频读数
+
+* [联合谱排除 (1)–(5)](helicity/exclude.md)为本批主要条件结论。在伸缩不变概率上采用联系到全输出的候选输入。若[联络稿](ward/connection.md)的 $A,C$ 强对易且 $C$ 有自伴实现，使用[联合谱分解 (1)–(6)](helicity/joint.md)和 06 的双读数约束可得 $B\le J_0\le39B/40$，从而 $q_\kappa=0$。各常数已自查。未证明物理空间有此联合谱，亦未排除无穷总质量测度。无需[竖带](helicity/strip.md)、[角尾幂](helicity/slit.md)、[下一条 Mellin 线](helicity/endpoint.md)所用的矩条件。
+* [真长度余波二阶域](ward/trace.md)、[角梯度与三半阶变换](ward/lift.md)和[三阶矩提升](ward/gain.md)。在 $Cd=0$ 及 $C:\operatorname{Dom}\sqrt A\to\mathcal N$ 图有界等前提下，由 $2.53$ 阶矩有限推出三阶矩有限，不用联合谱。这两个前提和起始矩仍待证。02 端[慢权窗验证](../20261211-ising-c4-02-entropy/balance/fraction.md)可相互核对。
+* [位置误差 (1)–(5)](position.md)及[反射 (1)–(5)](reflection.md)从 06 的等距空间和 07 的同一总动量反演给出全输出微分反射、位置误差负 Sobolev 界及零总动量的自旋图估计。均为条件推导，尚缺 $1/y$ 端点。
+* [质量缩窗](selection/angular/window.md)、[孤立原子](selection/angular/atom.md)、[剪切波](selection/angular/shear.md)及[有限点障碍](selection/angular/compact.md)限制固定的稀疏原子权重。另有[升频尾](selection/angular/normal.md)和[光滑密度](selection/angular/density.md)的局部约束。候选，仍容许连续变化的原子权重或粗糙弥散测度。
