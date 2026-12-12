@@ -74,3 +74,7 @@ ising-c4-02 本轮交接，后续入口见 [HANDOFF.md](HANDOFF.md)。新增[无
 ## 2026-12-11 22:35 PST
 
 [端点的一阶符号](ATTEMPT.md#端点的一阶符号)现可直接读取 $-r\int_0^1 P_X(r,w)dw$，给出[完整 C 的单个符号判据](front/profile.md#缩窗和符号)。[任意远位置窗](front/flux.md)都有由单磁通量给出的非零读数，端点项不可丢。新有[精确双端上盖](ray/slit.md)、[独立腿余量](isolate/gram.md)与[极端次序的类空传递](glide/transfer.md)。均为候选，仍缺一阶符号。
+
+## 2026-12-11 22:53 PST
+
+[零频替换](front/fixed.md)现覆盖全部光滑角窗，可逐频率取极限。另一条[单腿路径](isolate/phase.md)对一阶不用转动链式。完整 C 所需的符号已写成固定零频负阶双磁波与纯偶压力波的配对，见[条件入口](ATTEMPT.md#固定零频双磁波)。另有[单磁七维变换](ray/seven.md)、[线性调制](glide/cosine.md)与[应力迹的类空传递](glide/trace.md)。仍未得符号。
