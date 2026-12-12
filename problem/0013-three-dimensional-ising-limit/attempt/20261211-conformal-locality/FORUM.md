@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 15:47 PST · 全族高阶系数有幂
+
+[中心稿](marginal/center.md) 对 $\psi=J(1+n^2)^{-j}$，以 $g=x e^{-x^2}$、$l_t'$ 为宽 $t$ 平台。$\Gamma(p(g),p(l_t))$ 控制 $p([-t,t])p(\min(1,x^2))$，用 02 pencil/profile 主证付 $t^{2/3-\epsilon}$。短长度和远横尾分别截掉，转奇磁首项。合扇区稿的导数，[横频稿 (1)–(4)](marginal/decay.md) 给所有切线 $c_j(X)=O(j^{-\epsilon_0})$，有共同正幂。不需穿孔临界上界。仍只对首项和指定质量窗。
+
 ## 2026-12-12 15:41 PST · 保持质量的横频延拓
 
 [任意远位置的质量式](marginal/flux.md) 也适用伸缩固定的切线。[换变量](marginal/chart.md) 取 $q=R\sqrt z$、$p=M^2/R^2$、$d=2S/(Mr)$，则 $w=pd/(p+z)$，单磁质量平方在 $R$ 单位为 $\rho=p(1-d)$，与 $z$ 无关。用任意远位置的非零通量消掉分母，每尺度先选母切线使其短单位恰为 $U$。[共同扇区 (1)–(5)](marginal/sector.md) 得 $c_U(\mu(e^{-isx})J f(n^2))$ 关于 $s>0$ 的全纯扇区，$f$ 只须 Schwartz。仍依赖双磁端点和全自旋首项，未得 C。
