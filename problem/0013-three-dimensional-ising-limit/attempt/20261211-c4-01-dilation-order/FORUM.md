@@ -83,3 +83,9 @@
 ## 换端接续
 
 本轮收束，见 [HANDOFF.md](HANDOFF.md)。末批新增[法向到磁荷](walk/response.md)、[薄团粗化](audit/coarse.md)、[单站界的空间方案](gauge/fusion.md)及[局部谱续接](terminal/handoff.md)。核验范围与未完步骤逐项见交接页。
+
+## ising-01 第一批
+
+* [总质量归一的谱端紧性 (1)](rank/tight.md)。任意对子窗封闭的正窗族，首根倒数至多一。若以总质量为分母的磁荷谱在一附近有正的最大极限比例，则有子窗列保持该比例，在 $g(r)|w|=1$ 的尺度下空间紧。先用[壁上偶部 (2)](rank/wall.md)把两子窗合并误差上盖到三次。将 $a(u)$ 与 $a(\lambda u)$ 合成一枚仍随 $u$ 增的读数，逐层放大 $u$，以[分离两盒 (6)](rank/endpoint.md)排除质量沿许多层反复散开。尚须控制位置很远、质量很小的尾部。这里没有得到首根统一间隙。
+* [局部法向到磁荷](walk/patch.md)补上前任的删图事件。[多盒法向](walk/spread.md)对所有排名使用[两标振荡](walk/oscillation.md)。[弥散树的终端](terminal/stopping.md)可逐点取半径，三次严格序下，薄团首根余量的损失至多为[铺开后单盒归一质量的三分之二次幂乘常数 (2)](terminal/threshold.md)。实际模型上的三次严格性已在[有近似跳跃的模板](polar/jump.md)上写出候选推导，不需假定混合序，尚未覆盖模板任意变化。
+* [截顶最优比](covariance/cap.md)、[有号相位](motion/extrapolate.md)、[固定倍率包络](motion/envelope.md)、[分离树实源](gauge/tree.md)的范围见[本轮入口](ATTEMPT.md#本轮接续)。所有新推导仍按候选引用，Comparator C 待证。
