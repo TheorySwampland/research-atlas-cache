@@ -68,6 +68,15 @@ C_\rho=\frac1{2\pi i}\oint_{|z|=\rho}z^m a_u(z)b(0)\,dz .
 $$
 本节 $m$ 表示模号。所得原像为一个固定的局域态和严格相隔的紧支撑插入。它们与 $B$ 一同使用 (3)。不曾让原像的尺度随测量 $\mathcal F$ 的 $S$ 一同增大。亦不把极限和一个待估的碰撞积分交换。
 
+### 用一个有界径向原像替代小圈
+
+还可直接在固定球态上作 Hodge。记 $A=\{q,q^\dagger\}$，按[旧振子核对](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)为 $K$ 的正倍数。因 $s,q^\dagger$ 都为下 R 权的特殊超荷，$\{s,q^\dagger\}=0$。$D$ 与 $A$ 通勤。若 $\Pi$ 是正交谐和投影，则
+$$
+ H_0=q^\dagger A^{-1}(1-\Pi),\qquad
+ \{D,H_0\}=1-\Pi .
+$$
+固定 $\rho$ 与一个大于 $\rho$ 又小于最近外点距离的切球，在球中制备 $C_\rho$ 的态。因 $D C_\rho=0$，$C_\rho-\Pi C_\rho=D(H_0 C_\rho)$。在每个 $u$ 次数的固定 $H,R$ 扇区，非零 $K$ 有正下界，$\|H_0 f\|^2\le\langle f,A^{-1}(1-\Pi)f\rangle$。$q^\dagger$ 只降半级，保留严格径向余量。$\Pi C_\rho=c_u$ 由角向 OPE 直接读出。于是 (5) 可只用这个固定球态得到，完全没有积分到碰撞处的原像。
+
 ## 相隔比较的结论
 
 在 (5) 中，现在可选任意大的有限圈及更大的外点。作统一伸缩 $x=L\hat x$，取
