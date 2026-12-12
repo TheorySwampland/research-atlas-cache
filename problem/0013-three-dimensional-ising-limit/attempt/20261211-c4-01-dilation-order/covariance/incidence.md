@@ -10,13 +10,13 @@ $$
  B(\mu)=\sum_i\mu_i q_i^2,\qquad m=\sup_{\operatorname{supp}\mu}q_i .
 $$
 对任意非负窗 $y$（也可为一站），若 $\Gamma_{iy}>0$ 在 $\mu$ 的支撑上成立，则有
-$
+$$
  \boxed{\qquad
      \Gamma_{\mu w}\ \le\
         6\Gamma_{yw}\sup_{j\in\operatorname{supp}\mu}
                     \frac{\Gamma_{\mu j}}{\Gamma_{yj}} .
  \qquad}                                                            \tag{0}
-$
+$$
 即只在 $\mu$ 支撑上比较 $\Gamma\mu$ 与 $\Gamma y$，便可以常数六传到全图。若 $G_{iy}\ge L>0$ 在 $\mu$ 支撑上成立，则有
 $$
  \boxed{\qquad

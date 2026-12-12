@@ -110,3 +110,9 @@
 * [双盒 (1)–(3)](rank/join.md)与[磁荷坐标的阵列 (2)–(7)](rank/array.md)允许各胞站在自己的首根前任意近处，归一分母可以趋零。大侧有效荷满足阵列 (1)、极限为光滑窗 $h$ 时，若 $F_W(\sum v_i)=1$、$\delta=1-F_Z(\sum v_i)\to0$，则[单胞余量 (1)](rank/descent.md)给 $\limsup\min_i(1-F_Z(v_i))/\delta\le1/(1-F_Z(h))$，其中右边用极限小侧场。固定任意正宽截顶，未假设三次严格差。
 * [局部法向 (1)](walk/convex.md)不要求探针与原窗同支撑，但保留按测试尺度计算的质量上盖。无界质量见[法向概率](check/unique.md)和[径向截断](audit/front.md)。[二站删根 (3)](covariance/incidence.md)用于穿过虚源的[坐标面](covariance/slice.md)。勘误为[外加探针 (6)](audit/probe.md)的半径下盖应取与一的较小值，未影响只在一以内的反证。
 * [分离团的三次门槛](terminal/transition.md)仍要同窗三次统一严格差。现攻[分离团上盖 (1)](terminal/repulsion.md)或其[发散集版](terminal/peak.md)，困难在大磁荷与多根同时逼近。实源侧[混合奖励 (8)–(11)](gauge/mixed.md)迫使强弱两份分枝测度互相奇异，另有[立方根奇异 (1)](gauge/singular.md)。在同一目标上保留强侧非零且绝对连续的读数仍缺一步。以上为候选，未证 C。
+
+## ising-01 第五批
+
+* **[同时发散集的临界球质量障碍 (1)](terminal/feedback.md)**。单场，无需跨场三次差。每窗首根倒数小于一，所有碰到紧集 $E$ 的开集上原窗限制的磁荷均发散。则 $E$ 不承载满足 $\nu(Q_r(x))\le C/g(r)$ 的概率，$g$ 是单位距离归一后的极限二点根。无需原窗质量共同有界。已覆盖[发散集 (1)](terminal/peak.md)的全部临界情形。
+* [三点容量 (2)](rank/removal.md)用[确定切分 (2)](rank/forest.md)保留居中偶部的两份衰减。对小链放大，得[一致全不连通 (1)](rank/partition.md)。与 09 的[分离树](../20261211-ising-c4-09/rank/branch.md)、[标签法](../20261211-ising-c4-09/projection/polar.md)及 05 的分离树讨论有重合。临界时按[有限树选权 (2)](audit/selection.md)保留每条祖先链上足够大的分枝量。弱代理作[复校准 (2)](rank/calibration.md)，任一儿子极轻时仍有相对三次余项。真窗只按实轴荷反解，[固定层的归一配分商 (7)](rank/coupling.md)与代理一致接近。于是同一根荷的两条[链式求导 (7)、(9)](terminal/feedback.md)分别要求共同乘子的对数导数有界和无界。
+* [一般终端 (3)](terminal/general.md)与[分离团 (2)](terminal/packet.md)都可去掉两盒强分枝假设，见[应用 (10)](terminal/feedback.md#用于有效磁荷门槛)。此处仍依赖全尺度二点根双向可比、同窗三次一致严格差及首根前磁荷序。未证明两枚孤立窗的强分枝上盖。其它估计及适用范围列在[本轮入口](ATTEMPT.md#本轮接续)。以上均为候选。当前转向有效密度不小时的跨场比较及三次一致严格差，完整 C 仍待证。

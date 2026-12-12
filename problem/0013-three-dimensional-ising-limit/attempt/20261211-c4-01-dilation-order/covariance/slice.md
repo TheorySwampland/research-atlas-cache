@@ -42,7 +42,7 @@ $$
        \int_S q_u\,d\lambda\le C_K g(R)^2 f^\theta J.
  \qquad}                                                           \tag{2}
 $$
-先用$P$ 内部的有限矩形并，取格距趋零的对应站集。用[删根前两矩 (9)–(10)][current]，$q_i J_{\rm lat}$ 收敛到 $q_u J$，平方和乘 $U^2$，$\dot q_i$ 乘 $U$，$\dot J_{\rm lat}$ 除以 $U$。由上一节得 (1)；若 $S$ 全部包含在开集 $q_u J<K+1$，以略大的上盖得 (2)。一般 $S$ 用测度正则性先取紧子集，再在上述开集中以有限小矩形并逼近。(1) 同样用逼近，容许 $P$ 被虚窗穿过。
+先用 $P$ 内部的有限矩形并，取格距趋零的对应站集。用[删根前两矩 (9)–(10)][current]，$q_i J_{\rm lat}$ 收敛到 $q_u J$，平方和乘 $U^2$，$\dot q_i$ 乘 $U$，$\dot J_{\rm lat}$ 除以 $U$。由上一节得 (1)。若 $S$ 全部包含在开集 $q_u J<K+1$，以略大的上盖得 (2)。一般 $S$ 用测度正则性先取紧子集，再在上述开集中以有限小矩形并逼近。(1) 同样用逼近，容许 $P$ 被虚窗穿过。
 
 特别地 $\epsilon=g(R)J$，若 $0<\epsilon\le1$，在 $P$ 上有
 $$
@@ -77,7 +77,28 @@ $$
     \alpha_v(h\mathbf1_{\{q_{tv}J(tv)\le K\}})
                     \le C_K A (1-t)g(R)J(tv).
 $$
-因此凡在所考察支撑单位下有 $(1-t)g(R)J(tv)\to0$ 的试验列，宏观有界扰动中保留的法向只能在 $q_{tv}J(tv)$ 发散的一侧。该陈述允许 $K$ 固定后再增大，尚未证明高读数一侧的法向也消失。对固定单窗，$J(tv)$ 一般有首根极点，不能默认左述小量条件。
+因此凡在所考察支撑单位下有 $(1-t)g(R)J(tv)\to0$ 的试验列，宏观有界扰动中保留的法向只能在 $q_{tv}J(tv)$ 发散的一侧。该陈述允许 $K$ 固定后再增大。对固定单窗，$J(tv)$ 一般有首根极点，不能默认左述小量条件。
+
+## 低总磁荷时补回高读数
+
+仍取 $F(v)=1$、$u=tv$，$P$ 为体盒，$h$ 如上，令 $b=g(R)|v|$、$\epsilon=g(R)J(tv)$。有
+$$
+ \boxed{\qquad
+       \alpha_v(h)\ \le\
+          C A\left((1-t)\epsilon+b\epsilon^{3/\beta-2}\right).
+ \qquad}                                                            \tag{5}
+$$
+事实上令 $S_+=P\cap\{q_{tv}J(tv)>1\}$，由 (3) 前的水平集估计，
+$$
+        f_+=\lambda(S_+)\le C\epsilon^{3/\beta}.
+$$
+用[单腿正分式][odd]的总质量上盖首根质量，有 $2\alpha_v(h\mathbf1_{S_+})\le G(v,h\mathbf1_{S_+})$。对任意 $x$，二点核对 $S_+$ 按最近位置求和，给
+$$
+      G(v,h\mathbf1_{S_+})\le C A b f_+^{1-2\beta/3}.
+$$
+低读数用 (4) 即得 (5)。另一条可用的高读数上盖为 $\alpha_v(h\mathbf1_{S_+})\le F(h\mathbf1_{S_+})\le C A f_+^{1-\beta/3}$，依次用首根凸性及方差上盖。
+
+若 $b\to0$，且有一列 $t\uparrow1$ 使 $(1-t)J(tv)/|v|\to0$ 与 $\epsilon\to0$，则 $\alpha_v(h)=o(A b)$。例如在总质量谱端消失时可以选 $1-t=\sqrt b$，因为 $J(tv)\le |v|/(1-t^2)$。本结论只对满足两项小量条件的序列使用，不把 $F(v)=1$ 的单枚正窗当成这样的列。
 
 [current]: incidence.md
 [charge]: ../../20261211-tangent-uniqueness/transport/charge.md

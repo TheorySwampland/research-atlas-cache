@@ -4,7 +4,7 @@
 * 目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律与所有混合矩收敛到同一非零场，任意确定正单位所得非零弱切线只差正常数。无需纯幂定标。
 * 路线从同一个原格在不同膨胀下的序比较入手，用场平方自平均及磁响应检验这种比较是否迫使切线相同。
 * 状态为探索中。Comparator C 的跨格距选择仍待证。
-* 一句话结论为以首根附近任意固定相对宽度内的最坏倒根比定标后，若两律不同，所有共同短距对、所有正窗的小侧磁谱在大侧首根处的质量比例一致趋零。尚缺允许极小谱权的首根间隙。见[总质量版 (1)–(6)](rank/mass.md)、[相位传递](rank/transfer.md)与[复用总池](../../../../../research-discussion/zoo/ising/result.md)。
+* 当前进展为[总质量版 (1)–(6)](rank/mass.md)给出共同短距对的谱端无原子，[临界球质量障碍 (1)](terminal/feedback.md)排除同时发散集承载临界球上盖的概率。后者是单场结论。在同窗三次一致严格差等额外条件下得到[有效磁荷门槛 (10)](terminal/feedback.md#用于有效磁荷门槛)。跨场仍缺三次一致严格差及大有效密度时的首根间隙。见[相位传递](rank/transfer.md)与[复用总池](../../../../../research-discussion/zoo/ising/result.md)。
 
 ## 入口
 
@@ -39,8 +39,14 @@
 | [删根占据 (1)–(10)](covariance/incidence.md)、[体盒和面片 (1)–(4)](covariance/slice.md)、[高斯观测](covariance/noise.md) | 双流带端分量上一、二站同时删去的中心化矩给虚磁化及其导数的局部积分界。允许源穿过面或盒。高虚磁化区保留平方项，强版不依赖高斯观测 |
 | [全空间子窗与标签](walk/label.md)、[任意探针 (1)、(8)–(9)](walk/convex.md)、[第二根 (1)](walk/single.md) | 最优单位且校准后总质量有界，近端首根方向导数被任意固定正半径处探针的局部首根倒数上盖。单场固定光滑包络探针另有第二根速度上盖，无原窗质量条件。经端内复核，[外探针稿 (6)](audit/probe.md)半径下盖已截在一 |
 | [法向平方根积分 (1)–(2)](check/weight.md)、[共同法向](check/unique.md)、[全位置下盖 (3)](check/near.md)、[无界有效源 (1)](audit/front.md) | 若无界质量时局部良探针仍有正法向，则产生固定有效源和绝对连续支撑概率，密度的平方根积分发散。有效源在局部与远尾都有首根余量且外球归一质量趋零的情形已排除，未排其余可能 |
-| [真实子窗放大](terminal/amplification.md)、[退薄条](terminal/trimming.md)、[一般终端 (1)](terminal/collar.md)、[分离团](terminal/packet.md)、[三次门槛 (1)](terminal/transition.md)、[分枝条件](terminal/repulsion.md)与[发散集 (1)](terminal/peak.md) | 要求同窗三次统一严格差、首根前磁荷序。分离团满足 $d_p^2 d\le c\kappa$ 即保留线性首根余量，其中 $d_p,d$ 用实际小侧荷与原质量重铺。若只需 $d_p$ 小的结论失败，大侧必容许任意多枚极小、总质量也趋零的胞，各自磁荷同时发散。仍未排除 |
+| [真实子窗放大](terminal/amplification.md)、[退薄条](terminal/trimming.md)、[一般终端 (1)](terminal/collar.md)、[分离团](terminal/packet.md)、[三次门槛 (1)](terminal/transition.md)、[分枝条件](terminal/repulsion.md)与[发散集 (1)](terminal/peak.md) | 要求同窗三次统一严格差、首根前磁荷序。分离团满足 $d_p^2 d\le c\kappa$ 即保留线性首根余量，其中 $d_p,d$ 用实际小侧荷与原质量重铺。若只需 $d_p$ 小的结论失败，大侧必容许任意多枚极小、总质量也趋零的胞，各自磁荷同时发散并承载临界球上盖的概率。第五批已在所引前提下排除此情形 |
 | [路径权](gauge/adaptive.md)、[冻结权](gauge/saddle.md)、[混合奖励 (1)–(11)](gauge/mixed.md)、[立方根费用 (1)–(3)](gauge/budget.md)及[极限奇异 (1)](gauge/singular.md) | 实源硬钉变分，强表选权后试弱表。额外扣除指定的强侧费用时，强源乘梯度立方根的任一极限与控制测度互相奇异。可能为零。09 端无混合奖励的强侧紧化不能直接移用 |
+| [二点容量 (2)](rank/polar.md)、[确定切分 (2)、(7)](rank/forest.md)与[三点容量 (2)](rank/removal.md) | 单场列，允许每窗的总质量和支撑共同无界。若每个碰到紧集的开集上，原窗的限制在首根前具有趋于无穷的磁荷，则该紧集不承载三点能量有限的概率。沿任何进一步缩放传递，得到[一致全不连通 (1)](rank/partition.md)。确定切分与能量去尾已经端内复核 |
+| **[临界球质量障碍 (1)–(9)](terminal/feedback.md)**、[选权 (2)](audit/selection.md)、[扇形反解 (1)–(2)](audit/inverse.md)、[复校准 (2)–(5)](rank/calibration.md)及[等荷比较 (3)–(7)](rank/coupling.md) | 同一单场假设。即使三点能量无穷，也不能承载 $\nu(Q_r)\le C/g(r)$ 的概率。$g$ 为场列在各固定半径的极限二点根。实轴真窗与弱代理按每节点自己的磁荷反解，只有代理用到复扇形。各有限层先取足够细原格，粗层先固定再加深 |
+| [一般穿源树 (1)–(4)](terminal/general.md)及**[应用 (10)](terminal/feedback.md#用于有效磁荷门槛)** | 全尺度可比、同窗三次一致严格差、首根前磁荷序。局部首根倒数有 $\kappa$ 余量的各子窗由同一加性费用 $P$ 支付，则其余子窗的 $g(\mathrm{diam})P$ 统一充分小便保留线性首根余量。使用 05 端任意壁。未得孤立两盒的强分枝上盖 |
+| [交互压强 (1)–(4)](covariance/interaction.md)、[多环](covariance/annular.md)、[单站相位 (1)](covariance/monitor.md)和[双胞斜率 (1)–(6)](terminal/resolvent.md) | 单场，首根前两窗的交互压强有对数下盖。格上单站全正角超模。两胞与多环只测试大荷排斥的推导，至获得必要限制为止。不能直接把单站换成宏观接线鬼点 |
+| [截断余量 (1)](audit/reach.md)、[逐段增长](audit/growth.md)、[排名空隙](audit/angle.md)与[外点格步 (1)–(3)](motion/outward.md) | 前三者限制不可积有效源及近根谱权，见各稿的局部、尾部和正宽截顶条件。外点稿需第二倒根余量或所列截停斜率条件 |
+| [奇异方向 (1)–(8)](gauge/slack.md) | 实场混合奖励下，满足祖先势约束的强表奇异方向有严格一阶损失。强侧质量在弱侧支撑之外或祖先势有限时仍未排除 |
 
 ## 复用表
 
