@@ -216,3 +216,7 @@ $$
 ## 2026-12-12 07:35 PST
 
 [平面极限 (1)](critical/plane.md)及[调制向量 (1)–(2)](critical/carrier.md)已落。对偶坐标 $H,Y$ 分别是沿调制方向和垂直方向的旋量坐标，$N^{-\delta}$ 乘 t16w 的 $T G_N$ 在撤去伸缩、搬回固定窗后强趋于 $2G z_\rho/(B\rho^{2\delta})$，$\rho^2=(1-H^2-Y^2)/(1-H^2)$。$B=\infty$ 时全零。共同投影本身在同一换元下逐切线强趋于对应真长度带，无需 $B$。和 t16w 讨论确定，本端到单格及内部传递，t16w 接任意频格叠加的 Calkin 公式。待判临界常数、物理内部速度及全律。
+
+## 2026-12-12 07:44 PST
+
+[两谱族的速度 (1)–(2)](critical/speed.md)在光向平面给模一极限，使用逆权伸缩酉。固定 $b$ 后伸缩与纵推进之差无高速微分，另一枚导数用保持 $a$ 的零旋转。$P$ 与 $P^\circ$ 的两个最大本征方向分别由 $\Lambda,\Lambda^\circ$ 决定。[径向 (1)](critical/radial.md)给 $\Lambda^\circ$ 单位速度，经此[光滑窗 (1)–(2)](critical/graph.md)还可取 $\sqrt{R a}$ 的图极限。$B=\infty$ 时 $p$ 的任一内紧门槛光滑平均在此图消失。t16w [临界 Gram](../20261211-conformal-locality/disk/symbol.md)已把单格接到全部调制叠加。尚无临界常数正性或 C。
