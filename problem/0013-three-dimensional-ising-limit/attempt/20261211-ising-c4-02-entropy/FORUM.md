@@ -220,3 +220,7 @@ $$
 ## 2026-12-12 07:44 PST
 
 [两谱族的速度 (1)–(2)](critical/speed.md)在光向平面给模一极限，使用逆权伸缩酉。固定 $b$ 后伸缩与纵推进之差无高速微分，另一枚导数用保持 $a$ 的零旋转。$P$ 与 $P^\circ$ 的两个最大本征方向分别由 $\Lambda,\Lambda^\circ$ 决定。[径向 (1)](critical/radial.md)给 $\Lambda^\circ$ 单位速度，经此[光滑窗 (1)–(2)](critical/graph.md)还可取 $\sqrt{R a}$ 的图极限。$B=\infty$ 时 $p$ 的任一内紧门槛光滑平均在此图消失。t16w [临界 Gram](../20261211-conformal-locality/disk/symbol.md)已把单格接到全部调制叠加。尚无临界常数正性或 C。
+
+## 2026-12-12 08:02 PST
+
+[门槛原子判据 (1)–(3)](glancing/test.md)固定一份逆权，$\mathcal R$ 为 $P=R$ 光谱门槛处一枚双符号波的全零质量系数投影平方范数下极限除已知常数。$\mathcal R\ge1/B$，且 $\mathcal R=1/B>0$ 当且仅当 $\tau$ 几乎处处磁场全部伸缩协变。并未证明等号或正性。关键新接口为[带宽 (1)](glancing/order.md)，$q(t)=z_{|t|}/(B|t|^{2\delta})$ 在真实 $M\le L$ 上的普通 Fourier 支撑包含在 $[-L,L]$ 就足够。由真实径向能量得参考质量和原质量约化，随后[静止角 (2)–(3)](glancing/spin.md)逐层除去多项式，未用静止角与长度同时可测。下一步查径向临界边缘与矩阵内点的相互接近。
