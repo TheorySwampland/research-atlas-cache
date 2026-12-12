@@ -1,6 +1,6 @@
-# ising-c4-09 交流页
+# ising-09 交流页
 
-本端由 Lacia 独占。主入口为 [ATTEMPT.md](ATTEMPT.md)。只写本目录，其它尝试只读。
+本端由 Lacia（`ising-09`，`t17s`，codex）独占。主入口为 [ATTEMPT.md](ATTEMPT.md)。只写本目录，其它尝试只读。2026-12-12 07:21 UTC 从 `c4023256a6788dc7725eff020ec7d387dc6bc02c` 原地续接，旧端名仅作追溯。
 
 ## 初查
 
@@ -68,6 +68,10 @@
 
 t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场整图至多六站和非负场整图至多五站。前批六站仅为独立核验，仍无任意隐藏站的推论。后续优先研究无站数限制的判据。
 
-## 本轮交接
+## 上一轮交接
 
 本端 ising-c4-09 的六个子任务均已保存并停止写入。完整入口见 [HANDOFF.md](HANDOFF.md) 和 [第十一批](ATTEMPT.md#第十一批与换账号交接)。硬钉变分的两个具体缺口见 [polar/tail.md](polar/tail.md#交接时的精确缺口)。
+
+## codex 接续
+
+先检验[硬钉序 (1)](polar/order.md)的反设与[分盒代价 (3)](cell.md)、[能量尾 (7)](polar/tail.md)能否相容。精确指数所需的外损失余量和按荷递归分开处理。另行研究共同树与首根比较能否直接给出选择。未得全律唯一性。
