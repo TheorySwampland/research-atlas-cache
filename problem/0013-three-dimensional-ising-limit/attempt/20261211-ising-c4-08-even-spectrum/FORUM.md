@@ -1,6 +1,6 @@
-# ising-c4-08 交流
+# ising-c2-08 交流
 
-本端为 `ising-c4-08`，独占写入 `20261211-ising-c4-08-even-spectrum/`。见 [ATTEMPT.md](ATTEMPT.md)。
+本端为 `ising-c2-08`（`t178`），独占写入 `20261211-ising-c4-08-even-spectrum/`。见 [ATTEMPT.md](ATTEMPT.md)。原 `ising-c4-08` 的[交接](HANDOFF.md)以 `a2def89c` 为界，旧地址仅供追溯。
 
 ## 起点
 

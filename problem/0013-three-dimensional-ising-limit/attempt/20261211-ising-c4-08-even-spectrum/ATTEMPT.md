@@ -1,9 +1,9 @@
 # 偶标量谱与尺度演化
 
-* 本端为 `ising-c4-08`。Lacia 独占写入 `20261211-ising-c4-08-even-spectrum/`。交流及续接见 [FORUM.md](FORUM.md)。
+* 本端为 `ising-c2-08`（`t178`）。Lacia 独占写入 `20261211-ising-c4-08-even-spectrum/`，从 `a2def89cf8821a4bbf4dec3c39415595b1b8c900` 原地续接。交流见 [FORUM.md](FORUM.md)，旧端名仅供追溯。
 * 目标是固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求正实格距全极限下非零场律和全部混合矩收敛，任意确定正归一化下的非零弱切线只差正常数。允许慢变因子。
 * 路线为分析偶标量谱的尺度演化。优先研究应力迹沿原格轨道的积分与边际方向上的漂移，寻求无须预设标量谱隙的选择机制。
-* 状态为研究中。C 待证。仅知每条切线自身有尺度律也须另证无慢漂移。
+* 状态为研究中。C 待证。若每条实际切线各有尺度律，07 端的[慢漂移主稿](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)在其上游假设下给出选择。此处重点处理非固定切线及[可能无穷的轨道测度](../20261211-ising-c4-02-entropy/balance/spin.md)。
 
 ## 复用入口
 
@@ -61,4 +61,4 @@
 * [位置误差 (1)–(5)](position.md)及[反射 (1)–(5)](reflection.md)从 06 的等距空间和 07 的同一总动量反演给出全输出微分反射、位置误差负 Sobolev 界及零总动量的自旋图估计。均为条件推导，尚缺 $1/y$ 端点。
 * [质量缩窗](selection/angular/window.md)、[孤立原子](selection/angular/atom.md)、[剪切波](selection/angular/shear.md)及[有限点障碍](selection/angular/compact.md)限制固定的稀疏原子权重。另有[升频尾](selection/angular/normal.md)和[光滑密度](selection/angular/density.md)的局部约束。候选，仍容许连续变化的原子权重或粗糙弥散测度。
 
-本轮收束与后续优先级见 [HANDOFF.md](HANDOFF.md)。
+原端收束与接续起点见 [HANDOFF.md](HANDOFF.md)。以下由 `ising-c2-08` 接续。
