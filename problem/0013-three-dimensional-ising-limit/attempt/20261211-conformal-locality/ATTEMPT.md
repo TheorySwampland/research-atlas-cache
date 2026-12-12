@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [切楔的半轴表示 (1)–(6)](disk/shift.md)、[盘心 Bessel 公式 (1)–(7)](disk/center.md) | 采用 06 [两个截锥的实空间交](../20261211-c4-06-exterior-response/disk/intersection.md)，外正则盘的四分之一模范数平方由 $Q_\pm$、单磁热波、时间反射和一枚标量 Bessel 变换给出。单位盘式 (7) 等价于完整 C，尚缺下盖 |
 | [长度平方的全质量谱 (1)–(7)](light/mellin.md) | 磁权直积分中由同一长度乘子读出 $\kappa J R_1$ 及其乘 $M$ 后的全平方范数密度和磁投影。若磁投影有越过 $-\delta$ 的低质量负图，则 03 [抛物线乘子](../20261211-ising-c4-03-even-channel/support/parabola.md)在 $i(1+\delta)$ 另有一零点。这份负图及第二零点的排除待证 |
 | [整条外投影 (1)–(7)](light/exterior.md) | 在 11 [长带接合](../20261212-ising-11-scale-rigidity/glue.md)、07 [竖条投影](../20261211-ising-c4-07-radial-comparison/pole/slit.md)等候选前提下，固定虚度比 $s>1$ 的实高通余项在整条缝外的联合投影为渐近实向量。另用 06 [两根零旋转](../20261211-c4-06-exterior-response/jet/compact.md)及固定角强紧性可排除高角弥散。仍待选择磁系数 |
 | [整带平方和 (1)–(5)](light/grid.md)、[有界传递 (1)–(3)](light/scan.md) | 采用 07 方片谱隙与严格壁臂，消真空且有快速局域逼近的算子沿任意定宽带平方可和，不截输出。接 07 [倾棱 (1)–(9)](../20261211-ising-c4-07-radial-comparison/pole/edge.md)及 t16v [固定输出](../20261211-tangent-uniqueness/shell/ground/output.md)可删一般虚度比 $d>1$ 的定宽远缝。中间宽度见上一行 |

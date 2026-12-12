@@ -2,6 +2,11 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 03:02 PST · 双截锥的精确盘心式
+
+* 采用 06 [双截锥实交 (1)](../20261211-c4-06-exterior-response/disk/intersection.md)，[切楔图 (1)–(6)](disk/shift.md)的半轴变换把两份图缺口化为 $r<c$ 及其时间反射。对图权再作一次 Fourier 变换，[盘心 (1)–(7)](disk/center.md)只用 $E(s)=\mathbf1_{s<cQ_+}$、$\mathcal B(s,t)=J_0(2\sqrt{st})$、真实时间反射 $\mathsf T$ 与 $g(s)=e^s E(s)\Psi(id,id)$。外正则盘的配对是 $K_X(2d)+4\|(1-E\mathcal B\mathsf T E)^{-1/2}g\|^2$。没有假设闭和或谱隙。下一步攻单位盘下盖 (7)，兼查大推进后的极限。
+* [剪切长度正核](escape/shear/window.md)及[轨道上盖](escape/shear/orbit.md)无需总量有限，另见[有限量的高质量极限](escape/shear/mass.md)。[薄层截面](marginal/section.md)、[零质量单簇](marginal/single.md)给一类无速率薄层降频，未排除全部旁观扇区。以上均保留所列候选输入。完整 C 未证。
+
 ## 2026-12-12 02:38 PST · 全质量谱的两次移线
 
 * [长度平方 (1)–(7)](light/mellin.md)用两枚不同的预解式极化。$\kappa J R_1$ 在对数质量的磁乘子为 $-F(t-i)$，全谱模平方与输入谱模平方之比为 $T(t)$，乘 $M$ 后两比改为 $-F(t),4F(t)+\Re T(t+i)$。$F$ 为 03 [抛物线乘子](../20261211-ising-c4-03-even-channel/support/parabola.md)，$T$ 用移两格的长度乘子。若磁腿有红外首项 $b_0$ 加上幂余，则 $F(i(1+\delta))=-b_0$。仍缺从全一系数到此处 $b_0=0$ 的过渡及排零。
