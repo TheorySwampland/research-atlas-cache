@@ -99,3 +99,7 @@
 * [深浅两端](edge/README.md)及[形状亏损](obstacle/deficit.md)给最浅根响应对数与几何和的双侧比较、有号高度余项与最小 Lipschitz 上盖的半阶能量比较。[通量分块](stationary/block.md)、[运输上盖](stationary/transport.md)、[近均匀压力](obstacle/dual.md)处理共轭和近平片。双侧比较未升级为同谱。
 * [全局半阶型](energy/global.md)、[二次权的精确范数](energy/potential.md)、[重叠对数](energy/overlap.md)表明直接去掉两种截断都会保留同一缩放对数项，齐次延拓的缺失本身还不足以排除非定常测度。[实面标架](evolution/frame.md)给能量空间的质量谱嵌入与联络。[正质量高斯检验](evolution/gaussian.md)是对符号猜想的检验，不满足原格的严格幂及轨道平衡。
 
+
+## 账号接续
+
+[ising-c4-05 续接入口](HANDOFF.md)汇集本轮末批候选、所需输入、失效项与待证步骤。
