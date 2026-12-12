@@ -279,6 +279,7 @@
 * [非负窗口第一枚 Lee–Yang 零点的单纯性](field/simple-zero.md)
 * [仅用任意无穷多个分离偶阶判定全律唯一性](field/sparse-order.md)
 * [短点平方的全部矩和双侧指数界](field/square.md)
+* [一段强度定标后只须上极限能同时逼近](field/touch.md)
 * [同一尺度下三次平移的三个奇偶约束](field/triple.md)
 * [一张固定的纯接线几何](field/wired.md)
 * [从固定排名零点到单窗的尺度选择](field/zero.md)
