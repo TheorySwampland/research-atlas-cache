@@ -85,11 +85,13 @@ Both systems have order at least $ks$ along the generic diagonal. Take their lin
 
 ## Final modification
 
-Take a common smooth log resolution of this system and the original diagonal ideal, preserving the ordinary diagonal blowup wherever the system after division already generates. Concretely one first resolves the strict diagonal preserving its good open, blows it up, then principalizes the residual diagonal ideal and the base ideal after removing the diagonal factor, with the preceding exceptional support normal crossing. Off the diagonal all extra centres can be chosen over the base. Each modification of the diagonal over the locus where a factor model differs from $X$ is over a subset of dimension at most one of $X$. Use smooth factor models with normal-crossing exceptional loci throughout. This proves all centre assertions in (1). We have
+First principalize the original diagonal ideal pulled back to the product of the two smooth models, with the ordered normal crossing boundary of the factor modifications. Use [Włodarczyk, Definition 2.1.3 and Proposition 3.0.8](https://arxiv.org/pdf/math/0401401v1#page=16) with mark one. Over the common isomorphism open this is the ordinary diagonal blowup. Indeed the local model in étale coordinates is a linear subspace with empty boundary. Translation invariance forces the first nonempty centre to be the whole subspace. The controlled transform is then the unit ideal. Invertibility of the pulled-back ideal gives a morphism to $P$.
+
+On this first model subtract $ks$ times **only the prime over the generic diagonal**. The generic order suffices to divide by this Cartier factor. No divisibility by the full pulled-back diagonal ideal to order $ks$ at bad points is being used. Now principalize the residual base ideal with the existing boundary. All its centres lie above the residual base, which misses every fibre over a dense open of each coordinate by properness and the geometric generic generation. Each modification above the bad diagonal is over a subset of dimension at most one of $X$. Above a prime surface $S$ in the diagonal the ordinary blowup is unchanged at the generic point of $E|_S$ by the initial-symbol property. This proves the centre assertions in (1). We have
 $$
 M_0=g^* L_0-s F-Z_0
 $$
-semiample with $Z_0$ effective and $g$-exceptional, supported over the indicated centres and possibly intersecting $F$.
+semiample with $Z_0$ effective and $g$-exceptional, supported over the indicated centres. It includes the extra terms from the subsequent pullback of the subtracted divisor. It can meet $F$ but has no $F$ component.
 
 Choose $J_i=h_i-\epsilon_i T_i$ ample on $X_i$, with $T_i$ effective exceptional for $f_i$ and $\epsilon_i>0$ small. This is possible by taking the common resolutions by blowups. Put $A_i=2(M_i+P_i^++J_i+h_i)$, and choose a positive rational $u$ so small that $g^*(J_1+J_2)-uT$ is ample for an effective $g$-exceptional divisor $T$ with $-T$ relatively ample, and $s+u\operatorname{ord}_F(T)\le1$. Define
 $$

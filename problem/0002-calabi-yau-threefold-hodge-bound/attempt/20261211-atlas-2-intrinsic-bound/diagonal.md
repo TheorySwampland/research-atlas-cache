@@ -46,13 +46,13 @@ $$
 
 Choose $s$ sections from a complex basis of the second system independent modulo $J$ over the geometric generic field. Their products with a basis of the first system remain linearly independent modulo $V_m$. A relation specializes to a relation modulo $J$, so each first-factor coefficient is identically zero. This contradicts (3) by (2). The estimates do not depend on the hypothetical centre, which can vary with $m$.
 
-We include the base-locus transfer because a discrepancy estimate alone concerns a different linear system. Choose $m$ as above with generically finite map, and take a general $\Delta\in\frac1m|m(A-\tau E)|$. On a log resolution $p:W\to P$ of the base ideal together with $E$ write $K_W+\Delta_W=p^*(K_P+\Delta)$. Use canonical representatives with $K_Y=0$, $K_P=2E$. The coefficient along a fixed or exceptional place over a centre dominant on both sides is
+We include the base-locus transfer because a discrepancy estimate alone concerns a different linear system. Choose $m$ as above with generically finite map. Fix a log resolution $p:W\to P$ of the system together with $E$, then take a general $\Delta\in\frac1m|m(A-\tau E)|$ and write $K_W+\Delta_W=p^*(K_P+\Delta)$. Use canonical representatives with $K_Y=0$, $K_P=2E$. The coefficient along a fixed or exceptional place over a centre dominant on both sides is
 
 $$
 1-A_Y(v)+v(\mathfrak b_m)/m-t\,v(E)<1.
 $$
 
-This follows by writing $K_P+\Delta=\pi^*(K_Y+\pi_*\Delta)-tE$. The free part has coefficients $1/m$. Increase negative coefficients to zero and lower coefficients at least one to numbers just below one. This gives a klt boundary $B_W$ with
+Indeed the defining inclusion of sections gives $\pi^*\pi_*\Delta=\Delta+\tau E$ even if $\Delta$ contains $E$. Thus $K_P+\Delta=\pi^*(K_Y+\pi_*\Delta)-tE$. The free part has coefficients $1/m$. Increase negative coefficients to zero and lower coefficients at least one to numbers just below one. This gives a klt boundary $B_W$ with
 
 $$
 K_W+B_W=p^*(K_P+\Delta)+G-N,

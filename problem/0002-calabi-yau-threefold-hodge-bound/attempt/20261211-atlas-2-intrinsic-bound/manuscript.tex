@@ -198,11 +198,11 @@ For large divisible $m$, no divisorial valuation $v$ with centre dominant on bot
 \]
 Choose $s$ elements of a complex basis of the second system independent modulo $J$ over the geometric generic field. Their products with a basis of the first system are independent modulo $V_m$, since reduction modulo $J$ forces each first-factor coefficient of a relation to vanish generically. This contradicts \eqref{cost}, uniformly over the hypothetical valuations.
 
-Choose such an $m$ with generically finite map and a general $\Theta\in\frac{1}{m}|m(A-\tau E)|$. On a log resolution $p:W\to P$ of the base ideal together with $E$ write $K_W+\Theta_W=p^*(K_P+\Theta)$. For fixed or exceptional places with centres dominant on both sides the coefficient is
+Choose such an $m$ with generically finite map. Fix a log resolution $p:W\to P$ of the system together with $E$, then take a general $\Theta\in\frac{1}{m}|m(A-\tau E)|$ and write $K_W+\Theta_W=p^*(K_P+\Theta)$. For $\pi:P\to X^2$ we have $\pi^*\pi_*\Theta=\Theta+\tau E$, even if $\Theta$ contains $E$, by the defining inclusion of sections. Thus $K_P+\Theta=\pi^*(\pi_*\Theta)-t E$ for compatible canonical divisors. At fixed or exceptional places with centres dominant on both sides the coefficient of $\Theta_W$ is
 \[
  1-A_{X^2}(v)+v(\mathfrak b_m)/m-t v(E)<1,
 \]
-since $K_P=2E$. Free coefficients are $1/m$. Raise negative coefficients to zero and lower coefficients at least one to rational numbers slightly below one. The klt boundary $B$ obtained satisfies
+using $K_P=2E$. Free coefficients are $1/m$. Raise negative coefficients to zero and lower coefficients at least one to rational numbers slightly below one. The klt boundary $B$ obtained satisfies
 \begin{equation}\label{trunc}
  K_W+B=p^*(K_P+\Theta)+G-N,
 \end{equation}
@@ -525,11 +525,13 @@ On $X_1\times X_2$ put $L_0=M_1+M_2+P_1^++P_2^+$, always pulling back from the i
 \end{enumerate}
 Both have order at least $ks$ along the generic diagonal. The base after subtraction lies in the intersection of their bases. The first system excludes any residual base over either geometric generic coordinate. The second retains generation at a general point of each $E|_S$ and the fibre dimension property of Section~\ref{prod} away from the factor exceptional sets. Indeed, over any point on one new factor, a surface in the other base outside its exceptional set would descend to such a surface for the earlier system. An off-diagonal four-dimensional centre with both images proper must be a product of surfaces, and neither surface can have two-dimensional image in the corresponding original $X$. Over the bad part of the diagonal a four-dimensional centre again has to be a product of exceptional surfaces. Over a generic point of a curve each factor fibre has dimension at most one, and over a point each has dimension at most two.
 
-Take a common resolution as in the statement, principalizing the system and the original diagonal ideal. Resolve the strict diagonal preserving the good open, blow it up, and principalize the remaining diagonal ideal and residual system, preserving the loci where they already generate. Off the diagonal all further centres can be taken over the base. Near the generic diagonal and over each general coordinate the ordinary blowup alone suffices. A four-dimensional centre \emph{inside} $E$ with proper image on the diagonal would have to be $E|_S$, excluded by the second system. These choices give all three centre conditions. Write
+First principalize the pulled-back original diagonal ideal. Use functorial principalization with mark one and the ordered normal crossing boundary of the factor modifications \cite[Definition 2.1.3 and Proposition 3.0.8]{wl}. On the common isomorphism open this gives just the ordinary diagonal blowup. Indeed in étale coordinates the ideal is that of a linear subspace with empty boundary. Translation invariance forces the first nonempty centre to be that whole subspace, and the controlled transform is then the unit ideal.
+
+On this model subtract only $ks$ times the prime lying over the generic diagonal, using the order there. This division by a Cartier factor requires no assumption on the order along other components of the pulled-back diagonal. Principalize the residual base ideal with the existing boundary. All centres lie over the residual base. By properness its image misses a dense open of each coordinate, by the geometric generic generation already proved. A four-dimensional centre inside $E$ with proper image on the diagonal would have to be $E|_S$, excluded by the second system. Thus we have all three centre conditions. The invertible diagonal ideal gives the map to $P$. Write
 \[
  M_0=g^*L_0-sF-Z_0
 \]
-for the semiample moving class, where $Z_0$ is effective exceptional away from the generic point of $F$.
+for the semiample moving class. The effective $g$-exceptional divisor $Z_0$ includes the extra components of the subsequent pullback of the subtracted divisor and has no $F$ component.
 
 \paragraph{An ample representative.}
 Take the resolutions by blowups. Choose effective exceptional divisors $T_i,T_0$ with negatives relatively ample over $X$ and $X_1\times X_2$ respectively. Let $J_i=h_i-\epsilon_i T_i$ be ample, with $\epsilon_i>0$ small. Choose $u>0$ so small that the last parenthesis below is ample and $t=s+u\ord_F(T_0)\le1$. Put
@@ -834,6 +836,7 @@ The comparison with the volume form, the original diagonal system, and the metri
 \bibitem{slc} OpenAI, \href{https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/Uniform-indices-for-semi-log-canonical-log-Calabi-Yau-pairs-October-5-2026}{\emph{Uniform indices for semi-log-canonical log Calabi--Yau pairs}}, 5 October 2026, revision \texttt{231fff3d}.
 \bibitem{tian} G. Tian, \emph{Smoothness of the universal deformation space of compact Calabi--Yau manifolds and its Peterson--Weil metric}, Mathematical Aspects of String Theory (1987), 629--646. \href{https://doi.org/10.1142/9789812798411_0029}{doi\hspace{0.25em}10.1142/9789812798411\_0029}.
 \bibitem{voisin} C. Voisin, \emph{Hodge Theory and Complex Algebraic Geometry I}, Cambridge University Press, 2002. \doi{10.1017/CBO9780511615344}.
+\bibitem{wl} J. W{\l}odarczyk, \emph{Simple Hironaka resolution in characteristic zero}, \arx{math/0401401v1}.
 \bibitem{xu} K. Xu, \emph{Picard-rank bounds for Calabi--Yau threefolds and the Integral Anosov Conjecture}, PDF title, \arx{2611.30618v1}.
 \bibitem{yau} S.-T. Yau, \emph{On the Ricci curvature of a compact Kähler manifold and the complex Monge--Ampère equation, I}, Comm. Pure Appl. Math. 31 (1978), 339--411. \doi{10.1002/cpa.3160310304}.
 \end{thebibliography}
