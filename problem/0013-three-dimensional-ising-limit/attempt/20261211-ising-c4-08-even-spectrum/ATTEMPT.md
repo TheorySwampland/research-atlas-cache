@@ -1,13 +1,13 @@
 # 偶标量谱与尺度演化
 
 * 本端为 `ising-c2-08`（`t178`）。Lacia 独占写入 `20261211-ising-c4-08-even-spectrum/`，从 `a2def89cf8821a4bbf4dec3c39415595b1b8c900` 原地续接。交流见 [FORUM.md](FORUM.md)，旧端名仅供追溯。
-* 目标是固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求正实格距全极限下非零场律和全部混合矩收敛，任意确定正归一化下的非零弱切线只差正常数。允许慢变因子。
+* 物理主目标是从临界模型得到同一非高斯磁场的共形极限，范围按[物理口径](../../../../../research-discussion/zoo/ising/formalization.md#physical-goal)记录。另列全律目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求正实格距全极限下非零场律和全部混合矩收敛，任意确定正归一化下的非零弱切线只差正常数。允许慢变因子。
 * 路线为分析偶标量谱的尺度演化。优先研究应力迹沿原格轨道的积分与边际方向上的漂移，寻求无须预设标量谱隙的选择机制。
 * 状态为研究中。C 待证。若每条实际切线各有尺度律，07 端的[慢漂移主稿](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)在其上游假设下给出选择。此处重点处理非固定切线及[可能无穷的轨道测度](../20261211-ising-c4-02-entropy/balance/spin.md)。
 
 ## 复用入口
 
-先查[汇总](../../../../../research-discussion/zoo/ising/result.md)。本端以 [t13t 的速度、割线和三次展开](../20261211-conformal-locality/result.md)、[t13s 的单切线选择](../20261211-tangent-uniqueness/shell/selection.md)、[t13w 的相容外响应](../20261211-scale-rigidity/mirror/cycle.md) 为起点。上述手稿按候选输入使用。已核验、候选、待证与失效项随批次分别记录。
+先查[现行结果表](../../../../../Topic/three-dimensional-ising/result/README.md)与[汇总](../../../../../research-discussion/zoo/ising/result.md)。本端以 [t13t 的速度、割线和三次展开](../20261211-conformal-locality/result.md)、[t13s 的单切线选择](../20261211-tangent-uniqueness/shell/selection.md)、[t13w 的相容外响应](../20261211-scale-rigidity/mirror/cycle.md) 为起点。上述手稿按候选输入使用。已核验、候选、待证与失效项随批次分别记录。
 
 ## 伸缩不变平均
 
@@ -152,3 +152,7 @@
 ## 远磁词的严格转移
 
 [后缀 (1)–(8)](screen/suffix.md)接 t16x [两支核 (8)](../20261211-ising-kac-fold/mirror/kernel.md)与 06 [光向后缀 (1)](../20261211-c4-06-exterior-response/jet/scan.md)。对每个固定词长、固定输出能带、固定正隙，任一后缀的合计 $a$ 或 $b$ 转移严格负时，所有远横中心的平方和消失。允许最远到调制对数的固定次幂。首槽用单磁列 Gram，长词用类空换序后的谱支撑排除所有零矩余项。上游仍按候选。
+
+## 角频与真面投影
+
+[整条带 (1)–(4)](screen/band.md)在能量紧序列上构造投影到角频紧部分的 $J$，与真实局域代数及平移对易。若固定条带外的条件预测在一片小平移上为实、原波对一条零旋转连续，则 $z=Jz$。结合 t16x [角平均](../20261211-ising-kac-fold/modular/fan.md)即得真面强预紧。与 06 [双模](../20261211-c4-06-exterior-response/jet/compact.md)及 07 [投影 (1)–(5)](../20261211-ising-c4-07-radial-comparison/pole/slit.md)同时讨论。固定宽度估计可由[后缀](screen/suffix.md)接 t16x [有界传递 (1)](../20261211-ising-kac-fold/mirror/lift.md)。
