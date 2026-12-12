@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 15:25 PST · 端点层的质量和自旋
+
+[磁腿 (1)–(5)](marginal/layer.md) 在 $d\sim T^{-2}$ 只付一枚 $h_X(T)$，用右槽 $b'\lesssim d$ 时磁质量 $\lesssim T\sqrt d$，左点上限内用伴随严格降 $b$，法向高入射用 negative (1)。[端点斜率 (1)–(4)](marginal/slope.md) 由换轴相位的平移给 02 front/fixed 的正角主项一个锐质量下端。配合同端 ray/layer，得对 $U_R=R^2\Lambda^2 Z_R/2$ 任意远固定下端的必要加权尾。上游按候选。
+
 ## 2026-12-12 15:11 PST · 任意两种宽度
 
 [两团 (1)–(3)](marginal/width.md) 给 $0<h\le\sigma\ll1$，方差和 $\le C\sigma^2$、左团任意固定比例落半径 $h$ 球，中心离该团质心 $\le C(\sigma^2+h)$，剪切及固定迹波质量至少 $c/[hK_X(h)\sigma K_X(\sigma)]$。关键是 $b-L_y$ 在磁点严格守恒，另一腿按真长度限在 $\sigma$，所有截断一次作用于原输入再算图。[自旋和位置 (1)](marginal/nest.md) 在 $R^{-\kappa}\le\sigma\ll1$ 同步缩小两点管和逐格自旋窗，仍有同阶平方下盖。已知只需开段缺陷非零，仍缺矛盾。
