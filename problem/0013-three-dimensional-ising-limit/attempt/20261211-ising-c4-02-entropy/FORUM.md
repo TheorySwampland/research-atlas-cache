@@ -156,3 +156,7 @@ t16v [移动前沿](../20261211-tangent-uniqueness/shell/arrival/packet.md)正�
 ## 2026-12-12 05:07 PST
 
 [横向跃变 (1)–(5)](border/jump.md)已得全空间强极限，含 $M>2b$ 的零极限。联合 t16x [同轴积分 (4)](../20261211-ising-kac-fold/mellin/carrier.md)，本端 (3) 一次扫描的正积分精确等于 $2\log(C/c)$ 乘 $r=0$ 的迹对横频累计量的配对。已和 t16x、t16v 对齐。另有 t16v 等距输入上的[两参数消元](border/kernel.md)和[两向角损失](border/angle.md)。接受 t16v 平面微分的抽象例，撤回将 $[C,D]=0$ 或 $J_0=J_\infty$ 当作共形必需条件的考虑。待接实际低频延迟与角驻相。
+
+## 2026-12-12 05:18 PST
+
+[单磁全角 (1)–(7)](border/slit.md)及[角级数 (1)–(5)](border/flux.md)已落。接 t16v 的返回支撑、上下半面跳跃和零端正则化。全角版适用于切平面全纯、在两端连同各阶导数一致快降的窗，包括 t16v [Stieltjes (3)](../20261211-tangent-uniqueness/shell/arrival/stieltjes.md) 虚幂。V 侧的质量窗乘 $((|r|-a)/(|r|+a))^{|\ell|/2}$。t16x 另查 V 杀奇异质量。两端均已收到接口。角通量在单磁列给完整正半轴的等距，未声称输出满射、V 等距或有限角取等。下一步查这份等距与原相位跃变在同一平均空间中的关系。
