@@ -1,6 +1,6 @@
 # 内部交换正算子值测度
 
-在[增广实空间](algebra.md)中采用[有界通量](flux.md)所得实线性。以下给出[横轴稿的测度假设](../detector.md#测度假设)及[有界定位 (1)](../cut.md)。论证沿用 [OpenAI 第 3 节末](https://github.com/openai/math/blob/main/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/03-null-current.tex#L745-L895) 的谱序与紧性方法。$h$ 始终是 (1) 型增广实空间的截锥内部算子。
+在[增广实空间](algebra.md)中采用[有界通量](flux.md)所得实线性。以下给出[横轴稿的测度假设](../detector.md#测度假设)及[有界定位 (1)](../cut.md)。论证沿用 [OpenAI 第 3 节末](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/03-null-current.tex#L745-L895) 的谱序与紧性方法。$h$ 始终是 (1) 型增广实空间的截锥内部算子。
 
 ## 交换性
 

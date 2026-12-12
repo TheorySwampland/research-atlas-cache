@@ -1,6 +1,6 @@
 # 三维两光线的色散恒等式
 
-在[因果限制](causal.md)和[内部测度](measure.md)的候选前提下证明[横轴稿 (4)](../detector.md)。四维的色散与减项方法见 [OpenAI 第 4 节](https://github.com/openai/math/blob/main/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/04-dispersion.tex#L256-L405)。此处的输出为应力标量和自旋二两种偏振，横轴只有一维，故按 $dM$ 直接做减项。
+在[因果限制](causal.md)和[内部测度](measure.md)的候选前提下证明[横轴稿 (4)](../detector.md)。四维的色散与减项方法见 [OpenAI 第 4 节](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/04-dispersion.tex#L256-L405)。此处的输出为应力标量和自旋二两种偏振，横轴只有一维，故按 $dM$ 直接做减项。
 
 ## 全光线给出的跳跃
 
@@ -35,17 +35,18 @@ $$
 
 * 对 $\Im z\ne0$，括号中的波在 $N\to\infty$ 为 $O_z(N^{2-2d})$，原点有界，是 $L^2(dN)$ 全纯向量。按 $N^2\le2(1+|z|)$ 和补集分段，得到关于 $|z|+|\Im z|^{-1}$ 的有限次多项式上盖。由 Cauchy 核的分布跳跃，(2) 的跳跃即 (1)。具体对紧支 $z$ 测试，在 $N$ 紧段，Poisson 近似单位给一致收敛，乘子的 $O(\Im z)$ 误差至多多付对数。在 $N$ 尾部直接用上面的可积幂。故可先作跳跃再作用 $\mu(q)$。
 * 余项的两分布边界相同，且其一维 Fourier 支撑各在相反半轴。后者由半平面幂界给出，亦可对离开零点的反向频率紧支窗移积分到高虚部，其 Fourier 测试的指数衰减胜过多项式。故共同边界的 Fourier 支撑在原点，给多项式。全纯余项由分布边界唯一性同为此多项式。次数在固定输出质量紧段上可统一选取，因[因果限制](causal.md) 的管界、转动谐波次数和 (2) 的增长次数统一。$q$ 可沿任意正、负紧片移动，趋于零时常数可变，次数不变。
-* 固定 $b,M,q,z$，原来收缩后的因果两分支也对 $r$ 为不超过四次的多项式。先看实边界，零旋转 $\beta$ 保持 $n$，将 $\bar n$ 送到 $\bar n+\beta e+\beta^2 n/2$，将 $e$ 送到 $e+\beta n$。于是
+
+固定 $b,M,q,z$，原来收缩后的因果两分支也对 $r$ 为不超过四次的多项式。先看实边界，零旋转 $\beta$ 保持 $n$，将 $\bar n$ 送到 $\bar n+\beta e+\beta^2 n/2$，将 $e$ 送到 $e+\beta n$。于是
 $$
           r\mapsto r+b\beta,\qquad
           a\mapsto a+\beta(q+r)+b\beta^2/2,\qquad
           \lambda\mapsto\lambda+\beta q .
 $$
-    $X,z$ 固定，输出适配标架随之搬运，$n$ 收缩不变，余下两个 $\bar n$ 收缩在原标架中至多给四次。分裂已选 Lorentz 协变，故按 $r=0$ 的全部张量分量展开即可。该关系由边界唯一性进入半平面。另一方面
+$X,z$ 固定，输出适配标架随之搬运，$n$ 收缩不变，余下两个 $\bar n$ 收缩在原标架中至多给四次。分裂已选 Lorentz 协变，故按 $r=0$ 的全部张量分量展开即可。该关系由边界唯一性进入半平面。另一方面
 $$
  D_N^2 c(r,N)=D_N^2\ell/2+(r^4-6N^2r^2+N^4)t-4Nr(r^2-N^2)w
 $$
-    本身对 $r$ 至多四次，故 (2) 也逐项如此。因而余项按 $r$ 和 $z$ 联合为多项式，可在有限个 $r$ 节点作插值。$z=r^2$ 代入后仍是 $r$ 多项式，系数可依赖 $q$。反向同理，系数可依赖 $r$。在比较点反向通道的外坐标为 $a=(M^2+v^2)/(2b)$，但总推进权为零，两个 $n$ 与两个 $\bar n$ 的权相消，输出标架被推进搬运，密度 $d^3p/M$ 不变，且 (2) 独立于 $b$。所以反向通道可以用任一固定 $a$ 计算，多项式性不受影响。
+本身对 $r$ 至多四次，故 (2) 也逐项如此。因而余项按 $r$ 和 $z$ 联合为多项式，可在有限个 $r$ 节点作插值。$z=r^2$ 代入后仍是 $r$ 多项式，系数可依赖 $q$。反向同理，系数可依赖 $r$。在比较点反向通道的外坐标为 $a=(M^2+v^2)/(2b)$，但总推进权为零，两个 $n$ 与两个 $\bar n$ 的权相消，输出标架被推进搬运，密度 $d^3p/M$ 不变，且 (2) 独立于 $b$。所以反向通道可以用任一固定 $a$ 计算，多项式性不受影响。
 
 ## 一维正则化
 

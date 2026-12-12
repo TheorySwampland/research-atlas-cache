@@ -31,3 +31,9 @@
 * 上游新增 [ward](ward/algebra.md) 三维有界剖面，使用内菱形代数增广后再作截锥，有界公式见[测度](ward/measure.md)，交换见[色散](ward/dispersion.md)。候选。
 * 下游 [helicity 卷积 (1)](helicity/convolution.md) 和[径向谱 (3)–(6)](radial.md) 连接内部长度与两偏振的交换。尚缺 $u_t(1)=0$。
 * 若先取得单条协变切线，[selection 球面轨道](selection/orbit.md) 给任意非常数有限径向能带读数的绝对连续性，有望用于检验磁四点中不可见的偶态。
+
+## 必须保留物理输入
+
+[helicity 反例](helicity/example.md) 满足本端 [detector (4)](detector.md) 和谱测度条件，含 $h=\kappa$ 及零位置无原子，但对数系数 $q_\kappa=4$。已用[整数核验](helicity/identity.md)检查。这是抽象内部谱模型。未实现局域场，也未核验清分母前的逐侧减项。不要把仅有多项式总歧义的公式当成足够消项。
+
+[ward 索引](ward/INDEX.md) 现有增广网上的 $h=\kappa$ 候选证明。[primitive (2)](primitive.md) 从真实光线通量给额外限制，排除两份完全精确交织。本端继续查真空变化式对其他谱块的制约。

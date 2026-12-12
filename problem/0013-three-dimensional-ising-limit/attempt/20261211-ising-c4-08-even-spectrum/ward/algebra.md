@@ -1,6 +1,6 @@
 # 有界剖面的模平移
 
-沿用[不变平均](../average.md)、[实时间应力](../operator.md)、[标准实空间](../net.md)及[截锥](../parabola.md)的候选输入。固定任意伸缩不变概率。下文在其直积分中工作，省略帽号。几何采用 [OpenAI 第 2 节](https://github.com/openai/math/blob/main/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/02-foundations.tex#L916-L1307) 的有界剖面法。这里补足代数的选择，并在三维重做所需的比较。此页不使用平移 Ward 公式。
+沿用[不变平均](../average.md)、[实时间应力](../operator.md)、[标准实空间](../net.md)及[截锥](../parabola.md)的候选输入。固定任意伸缩不变概率。下文在其直积分中工作，省略帽号。几何采用 [OpenAI 第 2 节](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/02-foundations.tex#L916-L1307) 的有界剖面法。这里补足代数的选择，并在三维重做所需的比较。此页不使用平移 Ward 公式。
 
 ## 增广实空间
 

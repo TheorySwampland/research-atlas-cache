@@ -1,6 +1,6 @@
 # 三维有界剖面的应力通量
 
-采用[模平移](algebra.md)与[推进荷](charge.md)的候选前提。以下推导依 [OpenAI 第 3 节](https://github.com/openai/math/blob/main/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/03-null-current.tex) 的变分方法。重做三维估计，尤其远盖在本维有直接范数界。只用直积分的酉伸缩，以及各切线共同的应力量纲。记 $\mathcal I(\xi,\eta)=\langle\xi,\eta\rangle-\langle\eta,\xi\rangle$。
+采用[模平移](algebra.md)与[推进荷](charge.md)的候选前提。以下推导依 [OpenAI 第 3 节](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/03-null-current.tex) 的变分方法。重做三维估计，尤其远盖在本维有直接范数界。只用直积分的酉伸缩，以及各切线共同的应力量纲。记 $\mathcal I(\xi,\eta)=\langle\xi,\eta\rangle-\langle\eta,\xi\rangle$。
 
 **结论。** $g\mapsto H_g$ 在 $C_b^\infty(\mathbb R)$ 上按型实线性。取紧含在右、左楔的有界 Hermitian 局域算子 $A,C$，先作足够小的光滑紧支 Poincaré 群卷积。对实 Schwartz 剖面 $g$，
 $$

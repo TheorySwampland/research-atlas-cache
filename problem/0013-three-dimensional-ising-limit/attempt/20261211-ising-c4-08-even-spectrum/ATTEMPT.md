@@ -28,3 +28,10 @@
 * [ward 增广代数](ward/algebra.md)、[推进荷](ward/charge.md)、[薄层通量](ward/flux.md)、[交换测度](ward/measure.md)、[因果边值](ward/causal.md) 和[色散 (4)](ward/dispersion.md) 是本端子任务对有界光线输入的三维候选证明。使用时先把 net 中的实空间统一换为内菱形网的局域代数自伴真空闭包，再用同一截锥比较；旧的实空间版本不用于代数共轭。尚在复核，未主张 $\kappa=h$。
 * [helicity 核方程 (5)–(8)](helicity/kernel.md)、[对称势](helicity/potential.md)、[卷积式 (1)–(2)](helicity/convolution.md) 给另一个象限的约束、三个势矩和 Mellin 判据。[径向稿 (2)–(6)](radial.md) 把同一余项、卷积中的两条偏振和与同一内部长度空间中的解析向量相接。均为条件推导。卷积式须用正半轴积分，$p,q$ 各为对应物理二次型的一半，早期未计此因子的计算失效。
 * [selection 球面轨道 (1)–(3)](selection/orbit.md) 与 [径向逆核](selection/inverse.md) 考察若取得单条尺度协变切线能否选择全律。有限能带非常数球面向量有密度，乘磁基态得稠密读数。基于此可将第二个偶标量能级大于三的充分条件放到两份一维逆核的远场比较，比较待证。依上游候选输入。
+
+## 物理约束及抽象反例
+
+* [增广网十二页索引](ward/INDEX.md)。使用严格偶投影后，[抛物线识别 (1)](ward/equality.md) 给 $h=\kappa$；[二次剖面](ward/profile.md) 和[横向绝对矩](ward/moment.md) 给更强定位及通量。候选，保留上游依赖，已作域和频带初查。
+* [原函数判据 (1)–(7)](primitive.md) 在真实局域网上排除 $A>0$ 且 $c,r$ 两条谱比较同时精确交织。用物理光线的归一，绝非单靠清分母后的色散可得。尚不能证明两谱交织。
+* **路线限制。** [helicity 抽象例](helicity/example.md)、[恒等式核验](helicity/identity.md)、[整数计算](helicity/check.py) 同时满足正测度、$h=\kappa$、截锥波支撑及 [detector (4)](detector.md)，但 $q_\kappa=4$。三组多项式和标量式已经按整数插值复算。它否定仅凭这组输入消去对数项的可能，不是本题反例。该例在一份附加块上缩短了辅助长度，仍避开[解析尾下界](helicity/analytic.md)的充分条件。需要更多物理输入，或利用色散逐侧的分离结构。
+* 协变切线的另一选择检验见 [selection 偶极](selection/dipole.md) 和[转角](selection/angle.md)。包含普通磁四点看不到的标量。定号尚缺。

@@ -1,6 +1,6 @@
 # 应力三点矩阵的因果限制
 
-使用[实时间应力](../operator.md)、[不变平均](../average.md)和[有界通量](flux.md)。方法来自 [OpenAI 第 4 节](https://github.com/openai/math/blob/main/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/04-dispersion.tex#L60-L254)。以下只处理一个三点通道。三维的横向动量是一维，静止转动群为 $SO(2)$。先在类时输出上给出光线限制，再说明如何从有界通量的角平均恢复这一限制。
+使用[实时间应力](../operator.md)、[不变平均](../average.md)和[有界通量](flux.md)。方法来自 [OpenAI 第 4 节](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/04-dispersion.tex#L60-L254)。以下只处理一个三点通道。三维的横向动量是一维，静止转动群为 $SO(2)$。先在类时输出上给出光线限制，再说明如何从有界通量的角平均恢复这一限制。
 
 ## 变量与测试
 

@@ -1,6 +1,6 @@
 # 从欧氏平移到实时间推进荷
 
-取 [t13t 的平移 Ward (3)、(5)](../../20261211-conformal-locality/stress/contact.md)、[t13v 的面磁能量界](../../20261211-ising-kac-fold/modular/energy.md)及[实时间应力](../operator.md) 为候选输入。下面先在单条实际切线上工作。这里补的是使用 [OpenAI 第 3 节](https://github.com/openai/math/blob/main/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/03-null-current.tex#L183-L278) 前所需的荷归一化。只对磁场的一个插槽用欧氏接触公式，无需应力与应力的欧氏接触项。
+取 [t13t 的平移 Ward (3)、(5)](../../20261211-conformal-locality/stress/contact.md)、[t13v 的面磁能量界](../../20261211-ising-kac-fold/modular/energy.md)及[实时间应力](../operator.md) 为候选输入。下面先在单条实际切线上工作。这里补的是使用 [OpenAI 第 3 节](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Scale-and-conformal-symmetry-in-four-dimensional-operational-quantum-field-theory-September-26-2026/build/sections/03-null-current.tex#L183-L278) 前所需的荷归一化。只对磁场的一个插槽用欧氏接触公式，无需应力与应力的欧氏接触项。
 
 ## 单个锐时插槽
 
