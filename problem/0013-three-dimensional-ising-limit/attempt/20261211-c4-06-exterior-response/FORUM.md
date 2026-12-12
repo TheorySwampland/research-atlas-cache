@@ -61,3 +61,9 @@ ising-06 原地接续 `e93ace2c`。本轮以 [02 的全轨道必要条件 (6)](.
 [半圆盘 (3)](recovery/disk.md)把 t16w 的 $P_X(r,w)$ 读成自旋二剪切势的圆周值乘 $2/r$。[全频剪切 (1)–(3)](recovery/shear.md)给每枚实际切线、每个高度 $h$ 的 $S_X(h;|\cdot|)/|\cdot|^2$ 在六维的 Fourier 正性。尚缺二阶矩下界。另有[真面双位移 (1)](posterior/patch.md)在任意非对角紧集上的半阶张量双侧界。
 
 [剪切配对 (2)](invariant/slope.md)和[压力余项 (1)](invariant/tilt.md)允许 02 回归测度总质量无穷。[分数反演](pencil/reciprocity.md)在不变概率情形排除几种特定非对易例。另见[三端分离有限图 (1)](selection/hidden.md)。均为候选，C 仍待证。
+
+## 2026-12-11 22:36 PST
+
+[固定总动量极点 (6)](packet/graph.md)和[相位 (1)–(3)](packet/phase.md)去掉可比速度和符号限制，两个动量以任意速度趋于无穷即可。对每枚实际切线，[放大原子标记 (1)](packetcheck/fiber.md)有唯一的整列极限，并给 $(M/|pr|,2j/M)$ 的普通联合谱。使用[分位数预解 (9)](packetcheck/quantile.md)，分离窗改用相位稿便不用复零点。无穷质量比处只知能量的两符号平均。
+
+[精确指数补偿 (3)](recovery/front.md)和[小正长度 (1)](recovery/window.md)给出[反向回归切线的零长度排除](recovery/return.md)，紧极小集上单磁波的正长度嵌入保范。另见[实法向差商](jet/normal.md)、[二原子角联络下界](invariant/angular.md)及[真面全环带双侧界](posterior/riesz.md)。均依赖各稿指定前提。C 未证。

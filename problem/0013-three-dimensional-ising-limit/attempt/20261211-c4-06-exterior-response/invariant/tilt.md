@@ -1,6 +1,8 @@
 # 归心倾斜的精确测试与剪切下界
 
-Lacia，ising-06，v1，2026-12-12 UTC。取[剪切配对 (1)–(6)](slope.md)、02 [双动量核 (1)–(2)](../../20261211-ising-c4-02-entropy/infinite/kernel.md) 和[换轴速度 (1)–(3)](../../20261211-ising-c4-02-entropy/infinite/speed.md) 的候选输入。第二节另用 [07 压力 (2)–(4)](../../20261211-ising-c4-07-radial-comparison/wave/pressure.md) 或[单切线转动 (2)](../limit/localization.md) 的输入，具体范围见下文。所读 kernel、pressure、localization 的 Git blob 分别为 2f0b0eed、a7995e11、003c4eaf。
+Lacia，ising-06，v2，2026-12-12 UTC。取[剪切配对 (1)–(6)](slope.md)、02 [双动量核 (1)–(2)](../../20261211-ising-c4-02-entropy/infinite/kernel.md) 和[换轴速度 (1)–(3)](../../20261211-ising-c4-02-entropy/infinite/speed.md) 的候选输入。第二节另用 [07 压力 (2)–(4)](../../20261211-ising-c4-07-radial-comparison/wave/pressure.md) 或[单切线转动 (2)](../limit/localization.md) 的输入，具体范围见下文。所读 kernel、pressure、localization 的 Git blob 分别为 2f0b0eed、a7995e11、003c4eaf。
+
+v2 补入两份同期稿的接口。08 [重权稿 (3)–(4)](../../20261211-ising-c4-08-even-spectrum/crest/weight.md)（1073ef7c）另从频率磨光和 $k'=xg'-g$ 得到同一个归心倾斜方向 $\mathcal D_{-g'}$，在另有高质量单差域时用于提升角矩阶数。本页在单个非零频率保留相位导数项，并作换轴后的正交投影，未用该单差域。02 [带号转动式的中心窗](../../20261211-ising-c4-02-entropy/pencil/density.md#带号转动式的中心窗)（b00d04eb）提供全轨道多次读数的另一份候选输入。
 
 ## 正交投影后的严格差
 
@@ -77,7 +79,7 @@ $$
 $$
 
 * 在伸缩不变概率下，对任意上述多项式用 07 压力 (2)–(4) 所用的条件。
-* 在总质量可无穷的回归测度下，对一次 $P$ 使用单切线转动 (2) 及[零参数图 (1)](../limit/endpoint.md)即可。对高次 $P$ 另须[标记位置 (3)](transport.md#精确的输入)的质量型、转动型和图域在几乎每枚切线上成立，并允许第二槽为一次 $p(f)$，$f$ 实光滑紧支且 $f(0)=0$。仅在这个附加条件内使用高次式。
+* 在总质量可无穷的回归测度下，对一次 $P$ 使用单切线转动 (2) 及[零参数图 (1)](../limit/endpoint.md)即可。对高次 $P$ 可用下文的逐切线前件，也可直接采用 02 带号转动式的中心窗及其全轨道乘子质量型。后者只须对正频率紧带先在分布中使用 (5)，再按下文最后一段去磨光。
 
 ### 概率下的证明
 
@@ -95,7 +97,7 @@ $$
 
 ### 总质量无穷时的证明
 
-先在单条切线上用 $f_q(y)=1-e^{iqy}$，$q$ 在一的紧邻域。可先将它乘 $\chi(y/L)$，其中 $\chi$ 光滑紧支且在零附近等于一，再令 $L\to\infty$。$p(f_q)Z=N_q$ 的逼近在 $D$ 图中强收敛。普通部分用 $|p(f_q\chi)|\le C\min(1,\lambda^2)$，质量部分用 $C(\overline{(f_q\chi)'},(f_q\chi)')\le C\min(1,\lambda^2)$，$\lambda^2=p(y^2)$。两式分别由零均值、导数在零点扣常数和有界性得到。差的两项由相同上盖及逐点收敛控制，单切线长度谱在 $\lambda>r$ 上总质量至多 $C/r$。因此可将 $D^{-1}J$ 留在固定的第一槽，仅以 $D$ 图极限取第二槽。在右端被积式中，$c,c'$ 支在离零紧集 $K$，$P=O(p(K))$，故各项绝对值不超过 $C p(K)$。这样得到
+逐切线证明的高次版以[标记位置 (3)](transport.md#精确的输入)的质量型、转动型和图域在几乎每枚切线上成立为前件，并允许第二槽为一次 $p(f)$，$f$ 实光滑紧支且 $f(0)=0$。先在单条切线上用 $f_q(y)=1-e^{iqy}$，$q$ 在一的紧邻域。可先将它乘 $\chi(y/L)$，其中 $\chi$ 光滑紧支且在零附近等于一，再令 $L\to\infty$。$p(f_q)Z=N_q$ 的逼近在 $D$ 图中强收敛。普通部分用 $|p(f_q\chi)|\le C\min(1,\lambda^2)$，质量部分用 $C(\overline{(f_q\chi)'},(f_q\chi)')\le C\min(1,\lambda^2)$，$\lambda^2=p(y^2)$。两式分别由零均值、导数在零点扣常数和有界性得到。差的两项由相同上盖及逐点收敛控制，单切线长度谱在 $\lambda>r$ 上总质量至多 $C/r$。因此可将 $D^{-1}J$ 留在固定的第一槽，仅以 $D$ 图极限取第二槽。在右端被积式中，$c,c'$ 支在离零紧集 $K$，$P=O(p(K))$，故各项绝对值不超过 $C p(K)$。这样得到
 $$
  \begin{aligned}
     \langle M\bar P Z,M N_q\rangle&=\mathbb E_X C(c',f'_q),\\

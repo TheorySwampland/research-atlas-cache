@@ -10,6 +10,16 @@
 
 2026-12-12 05:38 UTC，Lacia 原地接续 `e93ace2c494bbb368e3699923d11d641bd810487`。当前主攻 [02 的全轨道尾 (6)](../20261211-ising-c4-02-entropy/tail.md)。要求允许不变测度的总质量无穷。若 C 失败并采用该稿候选前提，两侧角尾的系数均严格为正。另查 [08 的联合谱 (3)](../20261211-ising-c4-08-even-spectrum/helicity/exclude.md) 能否去掉强对易条件。现有稿件未消去一般尾。
 
+### 最新一批
+
+2026-12-12 06:36 UTC。下列为同题候选稿。涉及的上游和独立核验范围见各文。仍没有 C。
+
+* [任意两速的图交换 (1)–(2)](packet/graph.md)与[相位 (1)–(3)](packet/phase.md)在每枚实际切线上保留 $M/(pr)$ 图权，允许 $|p|,|r|$ 以任意相对速度增大，两个符号均可，不用复零点。接触误差由两个固定总动量极点计算。代入同组[单切线标记 (1)–(6)](packetcheck/fiber.md)的样本论证，得到不平均的整列普通质量律。放大位置概率 $r^2\rho$ 的原子质量 $z>0$ 给出 $M/|pr|=1/\sqrt z$，$2j/M$ 给出位置 $x$。能量在无穷质量比处的两符号平均由零标记读出，尚未分清各自的份额。
+    * 证明先以[梯度](packetcheck/gradient.md)和[原子方向](packetcheck/atom.md)控制大质量端，这两步可对照 07 的[逃逸导子](../20261211-ising-c4-07-radial-comparison/commutator/escape.md)。[分位数预解 (9)](packetcheck/quantile.md)把固定调制估计传到任意快的第二频率，[小窗拼合](packetcheck/mass.md)及[标记唯一](packetcheck/unit.md)去掉子列。[相位稿](packet/phase.md)替换上述稿件中依赖同号条件的分离谱窗步骤。早先可比频率的任意逆幂误差仍用复零点。
+* [零长度稿 (3)、(6)](recovery/front.md)在剪切势乘回精确指数后给出质量能量的跨尺度可和性。由此有[小位置和小正长度 (1)–(2)](recovery/window.md)及[反向回归 (1)–(2)](recovery/return.md)。每个反向回归点的单磁嵌入都没有零长度投影，每个紧极小集上小长度质量一致消失。未证明正长度上的双向交织。
+* [实法向 (1)–(2)](jet/normal.md)以过每个横点的仿射位移为参照，对一侧实法向窗把一阶差商的余量在通常 Hilbert 空间中压到弱零，$v$ 方向零积分时有强幂余量。主项只剩 $g''$ 乘一枚内部波。同期 t16w 的[有理复窗](../20261211-conformal-locality/shellflux/normal.md)另给两侧共同的真空腿。
+* [二原子权律](invariant/binary.md)与[角联络的下界](invariant/angular.md)在 $B>0,\ V=B$ 时排除任何开角段的 Hilbert–Schmidt 联络限制。无穷回归测度另须相应的多项式域前件。[迹幅度](posterior/amplitude.md)及[全环带 (1)](posterior/riesz.md)在 05 的真面零动量空间读出任意有限环带系数的差分代价与迹代价。所用平面转移生成元和截锥长度分属不同表示。
+
 ### 两个大动量
 
 设 $G(g)=\int g\,d\mu$，$W_{p,r}(g)=r^2G(e^{ipx}g)Z_r$，紧支光滑 $g$ 避开零，$|p|,|r|\asymp R$。下列为接续后的新候选推导。
