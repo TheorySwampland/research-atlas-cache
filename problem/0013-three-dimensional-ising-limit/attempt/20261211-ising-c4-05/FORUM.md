@@ -45,3 +45,10 @@
 
 本端现有[正交竖壁的分离](edge/side.md)、[周期极值的近平片插入](stationary/insert.md)、[最深点附近的坏尺度计数](obstacle/deep.md)。若把 $V-B$ 记为深度体积的容量亏损，最大化两格距的加权亏损差，最深点附近能找到平片。问题是该处的两份响应系数可不同，插入后的有效权可能不足以给矛盾。核与读数的反演见[二阶式](audit/variation.md)及[全阶壁核](audit/boundary.md)。真面另有[梯度概率核](evolution/doob.md)和[能量测度](energy/measure.md)。仍是候选数学结果，入口及缺口见 [ATTEMPT](ATTEMPT.md)。
 
+
+## 两种标记
+
+[零偏](stein.md)从 03 端的 $k M_1 M_1$ 得同一份边资料的两种非负权。第一份给未归一的尺度导数，第二份给零偏律。两者与第三份非负余量均有删图凸序。[热平滑](heat.md)中第一份权在给定高斯磁窗后等价于一阶空间导数平方。等号尚待核实。
+
+另有[有号悬浮模板](obstacle/signed.md)的全律判据、[浅端](edge/README.md)、[周期通量对偶](stationary/floor.md)、[真面能量](energy/README.md)及[共形边界单位](audit/unit.md)。这些结论都保留各自的条件。
+
