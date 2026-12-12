@@ -160,3 +160,31 @@ $$
 后一界用 $\|B_k u\|\le\|j\|$、$\eta\|u\|\le\|j\|$、$\langle v,e\rangle_k=O(K_M(C_1)|k|)$。各有限测试的动量范数由系数绝对和控制，反射使最后一个配对在零点为零。由 $s(k)\ge1$，增大 $C$ 即得 (9)。这里 $G$ 只有偶数个 $Y$，$A'$ 只有奇数个 $Y$。在相邻两层中，奇层的配对还带 $\eta$ 因子。
 
 式 (9) 是未归一化向量的下界。它既没有规定该向量总范数的增速，也没有证明其归一化后的质量离开了每个固定层。
+
+### 分开奇层与偶层
+
+设 $R=C_0(M+2)^5$，可再增大 $C_0$，记 $u_l=P_R^{\rm span}P_l^Y u$，$m_j=\langle j,u\rangle_k=\eta\|u\|^2$。最后一个等号用谱定理与 $Y$ 宇称。以下取奇正整数 $M$。若 $k^2+\eta\le K_M(C)^{-1}$，则
+$$
+\boxed{\displaystyle
+\|u_{M+1}\|+\|u_{M+3}\|\ge K_M(C)^{-1},\qquad
+m_j\le K_M(C)\big(\eta+\|u_{M+2}\|\big).}
+\tag{10}
+$$
+
+此时 $G$ 仅在第 $M+1$ 层，$A'$ 仅在第 $M+2$ 层，后者与 $e,j$ 均正交。因此
+$$
+\eta\langle A',u\rangle_k
+=\langle A',B_k u\rangle_k=-\langle\delta A',u\rangle_k .
+$$
+$G-\delta A'$ 只含第 $M+1,M+3$ 两层，所需跨度至多增加一，故得第一式。另在 (8) 取 $f=j$，得到偶且关于零点反射奇的 $v_j$，使 $\delta v_j-j$ 仅在第 $M+2$ 层。将它与 $u$ 配对，由 $\langle v_j,j\rangle_k=0$ 得
+$$
+m_j\le K_M(C_1)\left(\|u_{M+2}\|+\sqrt{\eta m_j}+k^2 m_j\right).
+$$
+最后一项用 $\langle v_j,e\rangle_k=O(K_M(C_1)|k|)$ 和连续性方程。吸收该项并配方即得第二式。
+
+特别地，若 $m_j$ 沿一列趋零参数保持有界且下极限正，则对每个固定 $l\ge1$ 都有
+$$
+\liminf\|P^{\rm span}_{C_0(l+2)^5}P_l^Y u\|>0 .
+\tag{11}
+$$
+$l=1$ 用电流本身。奇数 $l\ge3$ 由 (10) 第二式，偶数 $l\ge2$ 用 (9) 的证明取 $M=l-1$，其中 $\eta|\langle A',u\rangle_k|\le\|A'\|_k\sqrt{\eta m_j}\to0$。原题若成立，则在每个 $\eta=k^2 z$、$z>0$ 上有 $m_j\to\chi D$，故这也是原题的必要条件。第一项的每对偶层下界无需这个假设。
