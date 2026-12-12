@@ -2,8 +2,8 @@
 
 * **目标**　判定[原题](../../problem.md)的精确周期、全分次代数、允许的逐点稳定化下的双向命题。
 * **路线**　用同一圆盘内的完整输运指标确定正方形面所需的边界修正。用相离的面和均匀有限边电路把作用化为顶点问题。再在圆盘内比较奇偶与标量下降，保留式 (60) 的固定取法。
-* **状态**　2026-12-11 晚（PST，UTC 2026-12-12）开始。已核原题和公开来源，正在证明充分性。初始登记的 Proof 不作推理依据。
-* **一句话结论**　目前没有查到覆盖此精确候选的公开解答，旧证明中盘、边和相容选择的连接需要补证。
+* **状态**　2026-12-11 晚（PST，UTC 2026-12-12）开始。已核原题和公开来源。已得到两种盘级稳定化定义的严格分离。一般充分性正核对端点比较及实际盘截断。初始登记的 Proof 不作推理依据。
+* **一句话结论**　若先在原系统算出盘缺陷再允许边带费米矩阵，则必要性为假。若从选择盘提升时起可用，则该反例的四层见证均可取恒等。
 
 ## 范围
 
@@ -15,6 +15,12 @@
 * 审阅为 `research-discussion/zoo/lean/review/onsite-update.md`，本轮读取的 SHA-256 为 `b568fd13b34cd9f74069960e2c1d018bdf0a86b57559f41bef11847f5f49eda2`。特别保留非分裂扩张下直接补恒等会改变乘法缺陷的检验。
 * [8c45322](https://github.com/ACACIA0047/lattice-onsiteability/tree/8c4532267a4f6c09a9ef70d261653e6755ac1880/research/fermionic-lattice-onsiteability-lean) 的有限环面必要性及其盘级解释可复用。本端没有重编 Lean。盘允许的普通稳定化与物理输入中新增的逐点真表示须逐次区别。
 * `research-task/problem/fermionic-onsiteability-96/status.toml` 为原登记。本端不修改它，也不借用任何其它题目的内容。
+
+## 阶段结果
+
+* [wall.md](wall.md) 给出严格分离。七个玻色量子位的周期电路沿 $C_4\to C_2$ 拉回，原盘指标要求正有理 $r$ 满足 $2r^2=1$。稳定逐点化证明仅用 [cut.md](cut.md)、[face.md](face.md) 和 [descent.md](descent.md)。小型可复算检验见 [wall.py](wall.py)。首批证据 `0d4f3430`。
+* [t16n 的独立稿](https://github.com/ACACIA0047/lattice-onsiteability/tree/35bff4b5c928f6b83d2354a5f47a31084583ad02/sidecar/fermionic-onsiteability/article) 明取盘级扩充。与本端独立得到的相切转移、面提升、有限环面必要性方向一致。稳定化分离例由两端独立提出，本端采用三价格槽位实现。
+* 本端用 [pentagon.md](pentagon.md) 的偶箭头计算跟踪式 (60)，用 [texture.md](texture.md) 的正方格门定序直接算实现类。两项均需与实际盘比较接合。
 
 ## 恢复
 
