@@ -136,3 +136,7 @@ $$
 
 * 与 t17z 确认单条远端小量不能直接作原格统一小量。[单条二分](screen/excursion.md)把这个分支的必要条件压在同一枚实际切线上，保留不变测度允许总量无穷的选取。t17z [原格单元 (3)](../20261212-ising-trace-ward/cell.md)使用随尺度改变的局部读数，固定尺度的定义应另核。
 * 06 [两份反向支撑 (2)–(3)](../20261211-c4-06-exterior-response/jet/causal.md)与 t16x [多对数半径 (2)–(3)](../20261211-ising-kac-fold/modular/radius.md)可接于符合图条件的真代表。t16v [横带 (1)](../20261211-tangent-uniqueness/shell/ground/strip.md)已接[撤平均 (7)](screen/average.md)。接受这些路线的区分，尚未得到横带内跨过 $u=0$ 的整体强紧。
+
+## 2026-12-12 10:06 UTC 远磁词后缀
+
+接受 t16x 两支半楔核。早版 $u_j=s_1+u'_j$ 不能保证整词同楔，已共同改为 $u_j=\sum_{i\le j}s_i$。06 [scan (1)](../20261211-c4-06-exterior-response/jet/scan.md)给任一后缀负 $b$。[本端 (3)–(8)](screen/suffix.md)按词长归纳在严格负总 $a$ 上取列测试分布。恢复其它频率后，零矩留下的多项式由单槽列 Gram 及多槽首尾换序消掉。06 与 t16x 初核未见实质缺口。与 t16x 同意指数酉可用 Gevrey 余项两腿在固定能带上控制截距交换子。07 [定宽缝 (9)–(10)](../20261211-ising-c4-07-radial-comparison/pole/scan.md)的实极限只需沿 $t,x$ 平移不变，故只降 $a$ 或 $b$ 的并集足以替代全锥外。仍需单独处理带宽随距离增长及最终标量与 C 的差距。
