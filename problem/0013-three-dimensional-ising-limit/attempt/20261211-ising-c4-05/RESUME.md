@@ -36,3 +36,7 @@
 ## 第十七批
 
 [剩余谱](zero/residue.md)与[近层](zero/collar.md)把上一批同一份探针的异常转到磁分子第一根开始的窄层。$F(v)<1$，$J(z)=J(zv)$，$U_a(z)=q_f(zv)-(D_fJ(zv)-m)/(J(z)+az)$，$m=|f|$。01 [水平 (1)–(6)](../20261211-c4-01-dilation-order/rank/level.md)给任意 $a\ge0$ 的谱。先看[负支 (1)–(6)](zero/negative.md)用原模型在所有 $J(\rho)<0$ 区间上的两份精确积分，还缺 $D_f J(\rho v)$ 的有限预算。留意所有导数均沿 $f$ 在当前剂量加角，不再乘 $\rho$。下一步 $s=z^2,\ L=J(z)/z,\ Q=q_f(zv)/z,\ R=(D_fJ(zv)-m)/s$，接 01 实水平 $c$ 下 $Q-R/(L-c)$ 的分式。$c=L(s_0)$、$s_0<0$ 时多出一枚实场极点，尝试以实场耗散控制其余谱。以上是两场比较尚需的原格步骤，未由此得到同窗接触或 C。
+
+## 第十八批
+
+见 [正水平与第二根](zero/README.md#正水平与第二根)。核心为[第二根 (1)–(5)](zero/second.md)对同一外窗的两种扣项，由 09 [联合命中 (3)](../20261211-ising-c4-09/projection/hit.md)交换端点。对给定 $N$ 盒异常列，$1-\lambda_2(v)\lesssim g_R^2|v|\sqrt{m/A}$，$\lambda_i$ 是正根倒数，$A\gtrsim N^{\eta_1}$。若较早剂量 $J(yv)g_R=c_*$，另有 $1-\lambda_2\lesssim (1-y)g_R\sqrt{m/A}$。后续以无对角外窗的最高次项测同一根的多片同时命中。
