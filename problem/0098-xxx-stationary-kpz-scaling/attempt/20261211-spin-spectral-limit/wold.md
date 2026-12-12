@@ -348,3 +348,283 @@ $\int b\,df=0$、$-2\int yb(y)\,df(y)=1$。这时用 $F_\delta=\int p_{\delta y}
  \tag{17}
 \]
 这一式使用 $w_A$ 本身在 $\mathsf B$ 的定义域中，并没有把两个分量分别放入定义域。
+
+## 算子束极限的局部一致性
+
+最后将 (13) 加强为不取动量包的结论。仍取两个原子，或该式后所述满足
+$\int b\,df=0$、$-2\int yb(y)df(y)=1$ 的紧支概率及有界方向。设
+\[
+ H_\delta(t,p)=
+ \langle e,e^{it\delta^{-3}(\mathsf B_b+\delta^2p\mathsf A_b)}e\rangle .
+\]
+对任意固定 $T,K>0$ 有
+\[
+ \boxed{\displaystyle
+ \sup_{|t|\le T,\ |p|\le K}
+ |H_\delta(t,p)-\mathcal F(p|t|^{2/3})|
+ \le C_{T,K,f,b}\delta^{1/744}
+ \qquad (0<\delta<1).}
+ \tag{18}
+\]
+这是两种极限表示之间的误差，未给出量子链的时间收敛率。
+
+先证明一个轨道增量界。记 $s=9/8$，$\kappa=1/248$，取任一 $\chi\in C_c^\infty(\mathbb R\setminus\{0\})$。这一段写 $p_0$ 表示原快度零处的值，不用它表示一般的 $F$。有
+\[
+ \|\chi(p_y)\Omega_y-\chi(p_0)\Omega\|_{L^s(\mathfrak m)}
+ \le C_\chi |y|^\kappa\qquad (0<|y|\le1).
+ \tag{19}
+\]
+事实上，用 [时间极限](limit.md) 式 (4)–(5) 的 $L(\xi)$ 分别逼近两端频率，在 $\chi$ 支撑上 $p^2$ 权可除掉，代价至多 $C_\chi\xi^{1/62}$。对 $L(\xi)$ 的快度增量用 [快度过程](rapidity-process.md) 式 (15) 证明中的正标签 $L^2$ 界，乘 $\chi(p_y)$ 后用其支撑的 $\mathfrak m$ 测度有限降到 $L^s$，得
+$C_\chi\xi^{-3}|y|\sqrt{\log(e+\xi/|y|)}$。另一项来自截断函数自身的增量，利用 $\|L(\xi)\|_\infty\le C\xi^{-3}$ 和 [轨道导数](path.md) 式 (1) 得
+\[
+ \|\chi(p_y)-\chi(p_0)\|_{L^s(\mathfrak m)}
+ \le 2|y|\,\|\chi'(p_0)\Omega\|_{L^s(\mathfrak m)}
+ \le C_\chi |y| .
+\]
+取 $\xi=|y|^{1/4}$ 即得 (19)，$|y|$ 离开零点时直接用有界的 $L^s$ 范数。
+
+选 $l\in C_c^\infty(\mathbb R\setminus\{0\})$，在 $1/2\le |p|\le 5/2$ 上等于 $p$。对 $\chi=l'$ 用 (19)，再按路径积分，得
+\[
+ \begin{aligned}
+ \left\|\sup_{|y|\le d}
+ |l(p_y)-l(p_0)+2y l'(p_0)\Omega|\right\|_{L^s(\mathfrak m)}
+ &\le C d^{1+\kappa},\\
+ \left\|\sup_{|y|\le d}|l(p_y)-l(p_0)|\right\|_{L^s(\mathfrak m)}
+ &\le C d ,
+ \end{aligned}
+ \qquad 0<d\le1.
+ \tag{20}
+\]
+这里的上确界由连续版本定义，先对绝对导数积分再用 Minkowski 即可。若 $1\le|p_0|\le2$ 且路径在 $[-d,d]$ 走出上述恒等区，第二行中的上确界至少为 $1/2$，故此类样本的测度为 $O(d^s)$。
+
+现在按 $p_0=x$ 条件化。由膨胀不变性，归一化路径
+\[
+ R(u)=p_{u/\sqrt{|x|}}/|x|
+\]
+的条件律仅依赖 $\operatorname{sgn} x$。确实，膨胀保持 $R$，任一有界连续路径测试的条件均值在 $\log|x|$ 坐标下对每个平移几乎处处不变，故几乎处处为常数。取连续路径空间上的可数决定族即可，两个符号的分布分别记为 $\mathbb Q_\pm$。由 [轨道导数](path.md) 知 $R'(0)$ 存在几乎处处。对 (20) 取 $1\le |x|\le2$ 的两段，代入 $y=u/\sqrt{|x|}$。在未走出恒等区的样本上，$R$ 的一阶余项是第一行中相应的余项除以 $|x|$。走出恒等区的样本用截断一控制。每段的 $x$ 边缘质量为固定正数，故
+\[
+ \mathbb E_{\mathbb Q_\pm}
+ \min\left(1,\frac{\sup_{|u|\le d}|R(u)-R(0)-uR'(0)|}{d}\right)
+ \le C d^\kappa .
+ \tag{21}
+\]
+
+令 $\bar y=\int y\,df(y)$，将 (13) 证明中的 $F_\delta,G_\delta$ 换为
+\[
+ F_\delta=\int p_{\delta(y-\bar y)}df(y),\qquad
+ G_\delta=\delta^{-1}\int b(y)p_{\delta(y-\bar y)}df(y).
+\]
+平移不变性使这一步保持两个坐标的联合律。由 (1) 和膨胀律，$H_\delta(t,p)$ 仍是给定 $F_\delta=p$ 时 $e^{it G_\delta}$ 的条件均值。两个坐标的展开中，第一式的一阶项与第二式的常数项恰好消失，第二式的一阶项给出 $\Omega$。在 (21) 取 $d=C_{K,f}\delta$ 覆盖所有归一化参数，得到
+\[
+ \underset{0<|x|\le K+1}{\operatorname{ess\,sup}}\,
+ \mathbb E_{\mathfrak m}\left[
+ \min\left(1,\delta^{-1}|F_\delta-p_0|+|G_\delta-\Omega|\right)
+ \,\middle|\,p_0=x\right]\le C_{K,f,b}\delta^\kappa .
+ \tag{22}
+\]
+这里归一化路径乘回 $|x|$，仅用其上界，因而常数不会在 $x\to0$ 发散。
+
+由 (10) 得 $H_\delta$ 关于 $p$ 的 Lipschitz 常数至多 $C_T/\delta$，零点值为一。极限乘子在相同紧集上有与 $\delta$ 无关的 Lipschitz 常数，因为 $\int|v|d\mathcal L_*<\infty$。置 $\epsilon=\delta^{\kappa/3}$。当 $|p|\le2\epsilon\delta$，直接与零点比较即得 (18)。其余情况取以 $p$ 为中心、半径 $\epsilon\delta$ 的区间 $I$，在 $I$ 上 $dx/(2\pi x^2)$ 的密度上下界之比至多九。写
+\[
+ E=\{p_0\in I\},\qquad E'=\{F_\delta\in I\}.
+\]
+两边缘完全相同，故 $\mathfrak m(E)=\mathfrak m(E')\in(0,\infty)$，且
+\[
+ \frac{\mathfrak m(E\triangle E')}{\mathfrak m(E)}
+ =2\frac{\mathfrak m(E\setminus E')}{\mathfrak m(E)}
+ \le C\left(\epsilon+\frac{\delta^\kappa}{\epsilon^2}\right).
+\]
+在 $I$ 的两个端点各留 $\epsilon^2\delta$ 宽的边缘，所占比例至多 $C\epsilon$。其余部分若离开 $I$，由 (22) 及 Markov 不等式得右侧第二项。
+
+因此 $H_\delta$ 在这个边缘测度下的区间平均可先从 $E'$ 改到 $E$，再由 (22) 将 $e^{itG_\delta}$ 换成 $e^{it\Omega}$，共付 $O_T(\epsilon)$。所得结果为极限乘子的同一区间平均。用两侧 Lipschitz 界把平均换成点值再付 $O_T(\epsilon)$，得到 (18)。
+
+## 除以动量平方后的极限
+
+还可在零动量取得更强的比较。这一步额外使用 [方差与谱常数](variance.md) 的带权比较和临界尾上界。保留 (18) 的假设，以下用
+\[
+ \begin{aligned}
+ u_b&=\mathsf A_b e,\qquad \theta=1/72000,\\
+ V_\delta(t,p)&=\frac{2(1-\operatorname{Re}H_\delta(t,p))}{p^2},&
+ V(t,p)&=\frac{2(1-\mathcal F(p|t|^{2/3}))}{p^2}.
+ \end{aligned}
+\]
+在 $p=0$ 用连续延拓，特别地 $V(t,0)=D_*|t|^{4/3}$。则
+\[
+ \boxed{\displaystyle
+ \sup_{|t|\le T,\ p\in\mathbb R}
+ |V_\delta(t,p)-V(t,p)|\le C_{T,f,b}\delta^\theta
+ \qquad(0<\delta<1).}
+ \tag{23}
+\]
+而且 $V(t,\cdot)$ 对 $|t|\le T$ 一致为 $\theta$ 阶 Hölder 连续。故有
+\[
+ \boxed{\displaystyle
+ \mathcal F(p)=1-\tfrac12 D_* p^2+O(|p|^{2+\theta})\quad(p\to0).}
+ \tag{24}
+\]
+(23) 仍只涉及算子束和极限剖面的比较，(24) 也未对微观有符号空间核的更高矩作断言。
+
+### 频率截断和移出区间的代价
+
+先列两项对原始条件坐标 $p_0=x$ 的控制。常数不依赖 $x$。按 [方差与谱常数](variance.md) 式 (3) 和 [时间极限](limit.md) 的齐次条件律，对每个 $M>0$，
+\[
+ \Pr\{|\Omega|>M\mid p_0=x\}\le Cx^2 M^{-4/3}.
+\]
+再令 $\gamma=1/300$，$L_\xi^{\rm r}=\operatorname{Re}L(\xi)$，$0<\xi<1$。由 [方差与谱常数](variance.md) 式 (5) 得
+\[
+ \mathbb E_{\mathfrak m}\big[\min(1,|\Omega-L_\xi^{\rm r}|^2)
+                         \mid p_0=x\big]\le C x^2\xi^{4\gamma}.
+ \tag{25}
+\]
+具体地，在该式取 $k=x/N$、$b=\lceil\xi\sqrt N\rceil$，先平方，再对 $t\in[0,1]$ 和 $x$ 的任意非负紧支连续权积分。由 [时间极限](limit.md) 中固定正标签和物理时间的联合收敛，左侧变为两个极限指数之差的平方积分。用 $1-\operatorname{sinc}v\asymp\min(1,v^2)$ 及任意动量测试即得 (25)。因此条件式对几乎处处的 $x$ 成立，常数在各紧集相同。只需对固定 $\xi$ 逐次积分。
+
+对任意有限区间 $J$，按 $dx/(2\pi x^2)$ 积分，由上述两项及尾积分公式，
+\[
+ \begin{aligned}
+ \int_{\{p_0\in J\}} |\Omega|\mathbf1_{\{|\Omega|>M\}}d\mathfrak m
+ &\le C|J| M^{-1/3},\\
+ \int_{\{p_0\in J\}}\min(1,|\Omega|^2)d\mathfrak m
+ &\le C|J|,\\
+ \int_{\{p_0\in J\}}\min(1,|\Omega-L_\xi^{\rm r}|^2)d\mathfrak m
+ &\le C|J|\xi^{4\gamma}.
+ \end{aligned}
+ \tag{26}
+\]
+这些都是可积量，即使 $0\in J$。由快度平移，对 $p_v,\Omega_v,L_\xi^{\rm r}\circ\mathcal S_v$ 也成立。
+
+取 $l\ge1$ 使 $|y-\bar y|\le l$ 于 $f$ 的支撑上，仍用 (22) 前的中心化 $F_\delta,G_\delta$。任取 $z\in\mathbb R$、$R\ge1$，置
+\[
+ I=[z-\delta,z+\delta],\quad
+ I_R=[z-(1+R)\delta,z+(1+R)\delta],\qquad
+ E_R=\{p_v\in I_R\ \text{对所有 }|v|\le l\delta\}.
+\]
+若 $p_0$ 或 $F_\delta$ 属于 $I$，则连续路径在此窗口内至少碰到 $I$，因为 $F_\delta$ 是路径值的概率平均。再若 $E_R$ 失败，路径在 $I_R$ 中至少积累 $R\delta$ 的变差。$|p'_v|=2|\Omega_v|$ 中 $|\Omega_v|\le R/(8l)$ 的部分最多贡献 $R\delta/2$。由 (26) 第一行，
+\[
+ \mathfrak m\big((\{p_0\in I\}\cup\{F_\delta\in I\})\setminus E_R\big)
+ \le\frac4{R\delta}\int_{-l\delta}^{l\delta}\!
+     \int_{\{p_v\in I_R\}}|\Omega_v|\mathbf1_{\{|\Omega_v|>R/(8l)\}}
+                  d\mathfrak m\,dv
+ \le C_l\delta R^{-1/3}.
+ \tag{27}
+\]
+这里没有除以 $\mathfrak m\{p_0\in I\}$。
+
+### 窗口内的平方误差
+
+令 $T_M$ 将实数截到 $[-M,M]$，$M\ge1$。在 $E_R$ 内，对所有 $|v|\le l\delta$，
+\[
+ \frac1\delta\int_{E_R}|T_M(\Omega_v)-T_M(\Omega)|^2d\mathfrak m
+ \le C_l M^2
+ \left[R\xi^{4\gamma}+\delta\xi^{-6}\log(e+\xi/\delta)\right].
+ \tag{28}
+\]
+在两个端点将截断频率换成截断的 $L_\xi^{\rm r}$，各自用
+$|T_M(x)-T_M(y)|^2\le4M^2\min(1,|x-y|^2)$
+及 (26) 最后一行。两截断正标签近似之间，去掉截断和 $E_R$，用 [快度过程](rapidity-process.md) 式 (15) 证明中的正标签增量界及 [时间极限](limit.md) 式 (4) 的系数 $O(\xi^{-3})$，即得余项。未截断的两个尾部则有
+\[
+ \frac1\delta\int_{E_R}
+     (|\Omega_v-T_M(\Omega_v)|+|\Omega-T_M(\Omega)|)\,d\mathfrak m
+ \le C_l R M^{-1/3}.
+\]
+由路径积分、中心化与两个方向矩条件，
+\[
+ D_\delta:=\frac{|F_\delta-p_0|}{\delta}+|G_\delta-\Omega|
+ \le\frac{C_b}{\delta}\int_{-l\delta}^{l\delta}|\Omega_v-\Omega|dv .
+\]
+对截断差用 Cauchy–Schwarz，对尾部用 $\min(1,x)^2\le x$（$x\ge0$）。由此
+\[
+ \frac1\delta\int_{E_R}\min(1,D_\delta)^2d\mathfrak m
+ \le C_{f,b}\left[
+ M^2 R\xi^{4\gamma}+ M^2\delta\xi^{-6}\log(e+\xi/\delta)+ R M^{-1/3}
+ \right].
+ \tag{29}
+\]
+取 $R=\delta^{-3\theta}$、$M=\delta^{-30\theta}$、$\xi=\delta^{1/8}$。第一项为 $\delta^{57\theta}$，第二项至多为 $C\delta^{1/4-60\theta}\log(e/\delta)$，第三项为 $\delta^{7\theta}$。因而 (29) 右侧至多为 $C\delta^{7\theta}$。
+
+### 窄动量包和带限复原
+
+对支撑在 $[-1,1]$ 的 Lipschitz 函数 $a$，用 (1) 与膨胀律得到
+\[
+ \begin{aligned}
+ &\int a((p-z)/\delta)
+        [V_\delta(t,p)-V(t,p)]\,\frac{dp}{2\pi\delta}\\
+ &\quad=\frac1\delta\int
+  \left[a((F_\delta-z)/\delta)|1-e^{itG_\delta}|^2
+       -a((p_0-z)/\delta)|1-e^{it\Omega}|^2\right]d\mathfrak m .
+ \end{aligned}
+ \tag{30}
+\]
+$E_R$ 之外的贡献由 (27) 控制为 $O_a(\delta^\theta)$。在 $E_R$ 内，以 $d\mathfrak m/\delta$ 计算，(26) 给 $1-e^{it\Omega}$ 的 $L^2$ 范数至多 $C_T\sqrt R$。由 (29)，两个时间指数之差以及两个测试之差的 $L^2$ 范数至多 $C_{T,a}\delta^{7\theta/2}$。先换时间指数，用平方差及 Cauchy–Schwarz，再换测试，用 $|1-e^{it\Omega}|\le2$ 和同一不等式，合计代价至多
+$C_{T,a}\delta^{7\theta/2}\sqrt R= C_{T,a}\delta^{2\theta}$。
+因此 (30) 的模至多 $C_{T,a}\delta^\theta$，常数与 $z$ 无关，且对 $a$ 至多依赖于其上确界和 Lipschitz 常数的一次式（其余固定依赖 $f,b$ 省略）。用整数平移的光滑单位分解把任意固定 Schwartz 测试拆开，块上的上确界与 Lipschitz 常数可和，故同一估计适用于这些测试。两端分别也可积，因为对每个 $\delta$ 两个 $V$ 函数都是有界的，前者可由下面的 (31) 核实。
+
+令 $L(p)=\mathsf B_b+p\mathsf A_b$。因 $L(\delta^2p)e=\delta^2p\,u_b$，自伴谱演算给出
+\[
+ V_\delta(t,p)
+ =\delta^4\int_{-T_\delta}^{T_\delta}
+    (T_\delta-|v|)\langle u_b,e^{ivL(\delta^2p)}u_b\rangle\,dv,
+ \qquad T_\delta=|t|\delta^{-3}.
+ \tag{31}
+\]
+先在 $p\ne0$ 证明，再取连续延拓。由 (9)，右侧对复 $p$ 为整函数，模至多
+$\delta^{-2}t^2\|u_b\|^2\exp(c_b |t|\,|\operatorname{Im}p|/\delta)$。
+因此它作为实轴缓增分布的 Fourier 支撑包含于 $[-c_b |t|/\delta,c_b |t|/\delta]$。这也可直接将支撑于带外单侧的光滑紧支 Fourier 测试作反演，乘积积分向衰减的半平面移线。测试与带端间的正距离提供指数衰减，沿实部的可积衰减由两次分部积分得到。
+
+取 Schwartz 函数 $\eta$，使 $\widehat\eta$ 光滑紧支且在 $[-c_b T,c_b T]$ 的邻域恒为一，记 $\eta_\delta(p)=\delta^{-1}\eta(p/\delta)$。对任意 $|t|\le T$ 有
+\[
+ V_\delta=\eta_\delta*V_\delta,\qquad
+ (\eta_{\delta/2}-\eta_\delta)*V_\delta=0 .
+\]
+由 (30) 的 Schwartz 版本，
+\[
+ \|V_\delta-\eta_\delta*V\|_\infty+
+ \|(\eta_{\delta/2}-\eta_\delta)*V\|_\infty
+ \le C_T\delta^\theta .
+\]
+在第二项按 $\delta,\delta/2,\ldots$ 望远镜求和，$\eta_{\delta/2^n}*V$ 逐点趋于连续的 $V$，这就证明 (23)。还可对第二项的核求一次导数，在 (30) 代入相应固定 Schwartz 函数并提出 $\delta^{-1}$，故其导数范数至多 $C_T\delta^{\theta-1}$。从固定尺度的光滑卷积出发，将二进差分在两个点的距离处切分，较粗层用导数界，较细层用上确界。两段几何级数给 $V$ 的一致 $\theta$ 阶 Hölder 界，从而得 (24)。
+
+## 零动量槽谱与频率尾的余项
+
+记 $\mu_b$ 为自伴 $\mathsf B_b$ 在槽向量 $u_b=\mathsf A_b e$ 上的谱测度，
+$I_0=\int_0^\infty(1-\cos x)x^{-7/3}dx$。在 (18) 的紧支和方向矩条件下，
+\[
+ \boxed{\begin{aligned}
+ w^{-2/3}\mu_b([-w,w])&=\frac{3D_*}{4I_0}
+                   +O(w^{\theta/9})\qquad(w\downarrow0),\\
+ R^{4/3}\mathcal L_*\{|v|>R\}&=\frac{3D_*}{8I_0}
+                   +O(R^{-2\theta/9})\qquad(R\to\infty).
+ \end{aligned}}
+ \tag{32}
+\]
+第一行是辅助算子束的零动量结果。这里 $u_b$ 的归一方式和 [方差与谱常数](variance.md) 中物理 $j_x$ 的归一方式不同，不能将前者的误差项直接用于后者。
+
+由 (31)，$V_\delta(t,0)=|t|^{4/3}V_{\delta/|t|^{1/3}}(1,0)$，$t\ne0$。当 $|t|>\delta^3$ 时用 (23)，否则用 (31) 的 $C\delta^{-2}t^2$ 界，即得
+\[
+ \left|V_\delta(t,0)-D_*\,|t|^{4/3}\right|
+ \le C\delta^\theta |t|^{(4-\theta)/3}
+\]
+令 $w=\delta^3$，以 $d\sigma_w(x)=w^{-2/3}d\mu_b(wx)$ 表示先按 $\omega\mapsto\omega/w$ 推前再乘该因子。则 (31) 给出
+\[
+ \int \frac{2(1-\cos(tx))}{x^2}d\sigma_w(x)
+ =D_* |t|^{4/3}+O(w^{\theta/3}|t|^{(4-\theta)/3}).
+\]
+被积函数在零点取 $t^2$。主项正是把测度换为
+$d\sigma_*(x)=D_*|x|^{-1/3}dx/(4I_0)$ 所得。
+
+取 $[-1,1]$ 指示函数的光滑实偶上下包络 $g$，分别在边界宽 $0<\epsilon<1/4$ 内过渡，取值在 $[0,1]$，三阶以内的 $j$ 阶导数由 $C_j\epsilon^{-j}$ 控制。用 $h(x)=x^2g(x)$ 的 Fourier 反演，因 $h(0)=0$ 可将余弦换成余弦减一，再除以 $x^2$，零点由二阶导数给出同一延拓。因此
+\[
+ \left|\int g\,d(\sigma_w-\sigma_*)\right|
+ \le Cw^{\theta/3}\int |\widehat h(t)|\,|t|^{(4-\theta)/3}dt
+ \le Cw^{\theta/3}\epsilon^{-2}.
+\]
+最后一步用 $\|h\|_1\le C$、$\|h^{(3)}\|_1\le C\epsilon^{-2}$ 及 $(4-\theta)/3<2$。同一积分界和两种测度的非负核积分保证绝对交换。$\sigma_*$ 对过渡区间的质量为 $O(\epsilon)$，取 $\epsilon=w^{\theta/9}$ 得第一式。
+
+对第二式取 $V_*$ 服从 $\mathcal L_*$。由 (24)，
+\[
+ 2R^{4/3}(1-\mathbb E\cos(tV_*/R))
+ =D_*|t|^{4/3}+O(R^{-2\theta/3}|t|^{(4+2\theta)/3}).
+\]
+此界对全线成立，因大参数时可直接用特征函数的模界。主项对应
+$D_*|x|^{-7/3}dx/(4I_0)$ 对 $2(1-\cos(tx))$ 的积分。仍用上述 $g$，这次以 $1-g(x)$ 夹逼带外指示函数，用 $g(0)=1$ 将其写成 $\widehat g(t)$ 对 $1-\cos(tx)$ 的 Fourier 积分。由于 $(4+2\theta)/3<2$，同一三阶导数界给误差 $O(R^{-2\theta/3}\epsilon^{-2}+\epsilon)$。取 $\epsilon=R^{-2\theta/9}$ 得第二式。
+
+(23)–(32) 约束实际乘子的二阶行为和频率尾。余项幂次很小，没有由此得到四阶展开或 [题定函数的等式](variance.md)。
