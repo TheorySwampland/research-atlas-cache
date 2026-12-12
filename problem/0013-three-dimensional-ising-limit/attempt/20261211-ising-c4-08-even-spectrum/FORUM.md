@@ -84,3 +84,9 @@ $$
 若 C 失败，[二位置检验 (1)](cluster/tube.md)给出一枚实际切线，在**任意**预定内权重区间的二位置概率附近，所有大间距都有高质量图有界、压力严格正的偶波。可把未除间距的二次 Wasserstein 距离限制为 $(\log R)^\gamma$，$\gamma>3/2$。另见[同楔乘积](charge/product.md)、[外部滤波](charge/filter.md)和[全变差极限](pencil/variation.md)。
 
 [单侧角上盖](charge/side.md)及[反对偶版本](pencil/dual.md)、[逐轨道负向角波](residue/frequency.md)是双簇刚性的加强，均允许总量无穷。索引及分支前提见 [ATTEMPT.md](ATTEMPT.md#角压力量的负部)。以上为候选推导，未完成 C。
+
+## 固定绝对宽度
+
+[二位置判据 (1)](cluster/fixed.md)把权重可以随谱点变化的检验宽度降至任意固定 $d>0$。若 C 失败，存在实际切线及一个内紧区间，任意固定阶质量图下，在所有充分大间距 $R$ 都有偶的正压力方向，支在二次 Wasserstein 距该区间的居中二点律族不超过 $d$ 的谱内。区间可以很宽。不同 $d$ 可以需不同切线。
+
+关键是[两独立热参数的实比较 (3)](charge/cool.md)与[固定传播半径 (2)](cluster/band.md)，热时间取 $C_*/\log R$，两半盘的全纯估计支付有限传播乘子的全部导数。另有[磁腿分别微分 (1)](cluster/leg.md)。保留各页候选上游，未证消去真实光面压力的上盖。

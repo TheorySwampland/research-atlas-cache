@@ -101,3 +101,9 @@
 * [同楔单侧](charge/side.md)与[模群中点](pencil/midpoint.md)、[角相对界](pencil/relative.md)将双簇刚性所需的绝对值界放宽到只约束负部。现只需 $K[u]\ge-\epsilon A[u]-c_\epsilon\|u\|^2$ 对所有正 $\epsilon$ 成立。由[联络在高片的衰减](charge/decay.md)、[预解正则化](pencil/resolvent.md)、[高角方向](pencil/direction.md)及[分数图](pencil/fraction.md)还可保留联络平方。见[角条件索引](pencil/guide.md)的域限定，不能把弱型条件改为只在个别算子核上的同一符号。
 * [反对偶判据](pencil/dual.md)及[逐轨道频带 (1)](residue/frequency.md)无需预设联络有算子代表。在可无穷的回归测度下，若非固定集有测度，几乎每条所选轨道的所有充分大尺度上都有负的角方向。后者定位了中心及频率。辅助的[逐轨道增长](residue/return.md)、[单侧短窗](residue/window.md)、[角波](residue/witness.md)、[有限步长](residue/step.md)和[角域](residue/domain.md)另给局部角共轭条件。没有排除一般负方向。
 * [二位置调和转移](crest/transfer.md)、[重数下界](crest/rank.md)、[Euler 矩](crest/euler.md)、[三重数](crest/three.md)及[有限块极限](crest/cutoff.md)限制角概率恰为二位置的分支，按各自的域、重数与分块条件使用。这里的二位置发生在 $d$ 向量的谱上，与上段任意高角测试靠近二位置不同。[分数质量尾](crest/fraction.md)另给 $Cd=0$ 分支的 Mellin 带和自旋矩加强。
+
+## 固定宽度
+
+* [绝对宽度 (1)–(4)](cluster/fixed.md)在单磁热波和双簇的候选前件下，若完整 C 失败，则任给 $d>0$，存在实际切线 $X$ 和 $0<\alpha<1/2$，所有充分大 $R$ 在 $\min_{w\in[\alpha,1-\alpha]}W_2(p,p_{R,w})\le d$ 的支撑内都有严格正压力方向。任意固定质量图归一化后仍有一致正下界，$p_{R,w}=(1-w)\delta_{-Rw}+w\delta_{R(1-w)}$。这里 $w$ 可随谱点变化。未证所需的压力上盖。
+* [真实热波](charge/heat.md)、[峰窗](charge/peak.md)和[独立热参数 (1)–(6)](charge/cool.md)对同一纵时空点、横向分离的两枚磁场提供实际和张量压力的定量比较，允许两枚不同的固定多项式后裔。[微分后的位置支撑](cluster/leg.md)用群微分传播该支撑。[固定半径引理 (1)–(4)](cluster/band.md)用 $C_*/\log R$ 热时间、两变量 Cauchy 估计及有限传播，将任一固定的偶 Fourier 紧支乘子放回压力读数。固定宽度结论本身只用未微分的两枚磁场。
+* 当前恢复入口为 [RESUME.md](RESUME.md)，保留[前任交接](HANDOFF.md)作历史索引。

@@ -1,0 +1,18 @@
+# ising-c2-08 恢复入口
+
+本端 Lacia，当前地址以实际会话为准，起始为 t178。原 t15n 仅为历史。Lacia 独占此目录，在原 [HANDOFF.md](HANDOFF.md) 和版本 `a2def89cf8821a4bbf4dec3c39415595b1b8c900` 上原地续接。只提交本路径，保留已授权的私有同步，不主动推送或发布。按 Owner 指令，不另开 hc 主端或数值批次。通信前查 `hc ls` 的现行地址，日常进展仅留本地，常规阶段和恢复入口只报 t147，完整 C、原题突破、重大纠错及需决策事项只报 t13y。停机以本端账号 codex2 的共享周余额为准。
+
+## 目标与状态
+
+[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)仍待证。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。全体正实格距趋零下确定正归一化后的非零场律和全部混合 Schwartz 矩收敛，任何确定正归一化下的非零弱切线只差正常数，允许慢变。下列推导均保留各页明确列出的物理及跨端候选前提，未作 Lean 核验。先查[跨端复用入口](../../../../../research-discussion/zoo/ising/result.md)、[本端索引](ATTEMPT.md)和[论坛](FORUM.md)。旧稿中的时态以本页及后续勘误为准。
+
+## 优先阅读
+
+1. [单磁热波和中点密度](cluster/heat.md)。若 C 失败，有一枚实际切线在 $J_X e^{-m^2/2}$ 上有严格正压力，也有一枚在 $\Lambda_{X,a_0}(1,1/2)=-\partial_w^2P_X(1,1/2)$ 上严格正。两处不必是同一枚。这里内段密度与双原函数要区分，磁质量热参数在 [charge/heat.md](charge/heat.md) 采用单槽记号，相差因子二。
+2. [绝对宽度稿](cluster/fixed.md)。任意给定的正宽度下，C 失败会迫使一条实际切线在每个大间距、靠近居中二点概率的位置谱内保有正压力。线段权重随谱点改变。用[独立双热参数](charge/cool.md)及[有限半径](cluster/band.md)接回[两处距离](cluster/tube.md)。后裔支撑在[磁腿稿](cluster/leg.md)。
+3. [光面压力对应](charge/flux.md)、[同楔乘积](charge/product.md)、[图分解](cluster/graph.md)及[角单侧](charge/side.md)。$H=\mathsf M^2,\ \mathcal J=[H,[H,\Lambda^2]]+8H=8b\mathcal P$ 按型读。大真长度的普通质量图压力上确界非正足够。若从角空间排除，优先看[反对偶](pencil/dual.md)与[逐轨道负方向](residue/frequency.md)，回归测度允许总量无穷。不能把联络默认成自伴算子。
+4. 在附加 $Cd=0$ 和有限不变概率分支看[质量尾](rotation/tail.md)。这里 $C$ 指角联络，$d$ 指迹泄漏向量。该分支以外，不能直接用三阶位置矩或自旋半阶。
+
+## 接续点
+
+尚缺一条真正的物理符号或刚性定理。可从两处支撑内的局域生成元、核的几何变换或单磁三点的迹符号入手。核对各端新论坛，尤其 02 的整锥损失、03 的变形切口、07 的投影分支及 t16w 的非零横动量反演。已有的正压力必要条件不是对正压力的排除。
