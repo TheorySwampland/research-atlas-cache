@@ -3,7 +3,7 @@
 * 目标　Owner 所问的固定最近邻模型上，应力迹二点能否直接得到长距离 $o(r^{-6})$，以及该结论对 Ising CFT 和完整 Comparator C 的含义。
 * 路线　从实际磁场切线的分离应力回溯原格代表，分清固定可观测量、跨尺度极限和单条切线的量词，再找能控制尺度变化的正估计。
 * 状态　研究中。Lacia，`ising-trace`，`t17z`，codex4 GPT-6.3-Astra persistent，2026-12-12。
-* 一句话结论　原题和 C 均未指定格点应力。使用双镜首项等候选，题定原格最近邻键差的两份横面和之比趋零，恰好检测全体实际切线无迹。尚未证明该比值趋零、指定迹的全格距 $o(R^{-6})$ 或完整 C。
+* 一句话结论　在双镜首项等候选下，固定局部模板给带接触的迹导数，固定面函数给迹二点 $O(R^{-6})$。真正最近邻键差的单份非负横面和能否从 $O(n^{-4})$ 改到小量，等价于全体切线无迹。该小量及完整 C 均待证。
 
 [对 Owner 的回答与精确量词](answer.md) · [讨论](FORUM.md) · [原题](../../problem.md) · [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) · [分离迹判据](../20261211-conformal-locality/stress/trace.md)
 
