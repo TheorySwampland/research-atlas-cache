@@ -28,4 +28,6 @@
 * [Holden v2](https://arxiv.org/abs/2604.00095v2) 给出等荷小黑洞不稳定性证据。完整 Fourier 核、原始积分环上的贡献与全四荷窗口还须处理。[Kolanowski 等](https://arxiv.org/abs/2608.07660) 给出低温约束与引力鞍点选择，未控制这里的微正则全域。[Tierz](https://arxiv.org/abs/2607.03735v1) 的多引力子等荷投影及 $U(3)$ 提取和 [Kim 等](https://arxiv.org/abs/2610.20340) 的小秩上同调也不满足本题联合尺度。
 * [三维推广](https://arxiv.org/abs/2611.08618v1) 对应不同理论。[De Marco 等](https://arxiv.org/abs/2612.14135v1) 的多项式 Bethe 方程及低秩分支结构没有给出全部有限秩积分的统一渐近。
 
+* 06:15 UTC 后另核对 [Huang, 2610.18452v1](https://arxiv.org/pdf/2610.18452#page=16) 的完整指标单和变换及 Schur 指标双和，和 [Dowd、Murthy 与 Nedelin, 2612.04522v1](https://arxiv.org/abs/2612.04522v1) 的半 BPS 指标展开。前者 §2 的一般秩变换在 [分拆边界](rim.md) 中使用，后者讨论半 BPS 展开的膜解释。两者都没有给出原题的全秩缩窗估计。[Atai、Hallnäs 与 Langmann](https://research.chalmers.se/publication/525449/file/525449_Fulltext.pdf#page=13) 的超 Macdonald 正交定理用于 [双和积分](pair.md)。
+
 检索结果只说明在上述覆盖范围内未找到精确同题解答。若新证据改变这一判断，先核对量词再更新。
