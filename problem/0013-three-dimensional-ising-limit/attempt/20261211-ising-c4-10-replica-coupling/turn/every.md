@@ -36,5 +36,5 @@ $$
 
 若只取[小片稿](cap.md)的分段倒数平方和，单环稿 (5)–(6) 给更小的 $s=31/40$，有幂小比例的例外阶。两种结论都只在球内非线性响应上给幂改进，尚未把每条实际切线识别为固定点。
 
-[annulus]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/annulus.md
-[harmonic]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/harmonic.md
+[annulus]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/annulus.md
+[harmonic]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/harmonic.md

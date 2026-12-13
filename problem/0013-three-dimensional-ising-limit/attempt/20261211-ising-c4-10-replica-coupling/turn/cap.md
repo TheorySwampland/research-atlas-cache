@@ -24,7 +24,7 @@ $$
                            \frac{\sqrt n}{h_X(n^s)}n^{-\epsilon}.
                                                                     \tag{2}
 $$
-相对 t13y [球内线性磁窗 (1)](../../../../../research-task/task/research-swarm/ising/review/uniqueness/harmonic.md) 的上盖 $\sqrt n/h_X(n)$，这多出至少 $c n^{(1-s)\delta_- -\epsilon}$，可取严格正幂。没有得到每个单独阶的这种下盖，也未达共形标定的 $\sqrt n/h_X(\sqrt n)$。
+相对 t13y [球内线性磁窗 (1)](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/harmonic.md) 的上盖 $\sqrt n/h_X(n)$，这多出至少 $c n^{(1-s)\delta_- -\epsilon}$，可取严格正幂。没有得到每个单独阶的这种下盖，也未达共形标定的 $\sqrt n/h_X(\sqrt n)$。
 
 ## 缩到一张相切方片
 
