@@ -72,7 +72,7 @@ $$
 $$
 |\eta(\tau)|^2 Z(\tau,\bar\tau)=F(y-ix,y+ix). \tag{2}
 $$
-确实，非真空项为 $m_pe^{-2\pi yE_p}e^{2\pi ixJ_p}$，绝对收敛。真空为 $e^{2\pi ay}|1-e^{2\pi i\tau}|^2$。所需的 Dedekind 变换律及非零性见本机既有 [`Eta.lean`](https://github.com/ACACIA0047/modular-bootstrap/blob/49a987205c66e8be7c7925f23ed09a1a81d283ca/research/modular-bootstrap-conjecture-d-lean-3/output/GapFamily/Analytic/Foundation/Eta.lean#L25-L73)。
+确实，非真空项为 $m_pe^{-2\pi yE_p}e^{2\pi ixJ_p}$，绝对收敛。真空为 $e^{2\pi ay}|1-e^{2\pi i\tau}|^2$。所需的 Dedekind 变换律及非零性见本机既有 [`Eta.lean`](https://github.com/ACACIA0047/modular-bootstrap--lean/blob/dcf0ce096949826dd2a836e15c336cef0af234e3/research/modular-bootstrap-conjecture-d-lean-3/output/GapFamily/Analytic/Foundation/Eta.lean#L25-L73)。
 
 **从正实双温恢复整个上半平面。** 这一步对应 Lewis [补充定理 S13.1(a)](https://github.com/cmbant/airy-edge-companion/blob/1512aebcedd81d6e2c02aa3f0d0bf015a6ada8db/modular_bootstrap/paper/spinning_foundations.tex#L67-L78)。以下给出只用一元恒等定理的证明。固定 $y>0$，在连通带 $|\operatorname{Im}z|<y$ 上令 $b=y-iz,\ r=y+iz$，考察
 $$
