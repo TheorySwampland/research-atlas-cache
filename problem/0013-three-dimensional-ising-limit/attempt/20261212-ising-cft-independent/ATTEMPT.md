@@ -212,6 +212,8 @@
 
 119. **[交叉角曲线 (1)–(4)](production-curve.md)** 确定八旁一段上四枚最低粒子的产生概率有角右端 $w/(w-4)$。[交叉矩 (1)–(2)](production-moment.md)及[移动窗 (1)–(3)](production-window.md)进一步求出角动量在 $j\asymp N$、能量在宽 $N^{-1/2}$ 的窗内的带权极限。$w=8$ 处系数为 $8\pi^2$，结论在每个足够大的尺度成立。
 
+120. [交叉正密度 (1)–(5)](cross-density.md)把低侧的两枚阈值积分写成局部双谱项。[扣除高侧主项的角矩 (1)–(4)](cross-moment.md)中两侧的极点相消，能量多项式检验下余项全纯穿过首触点。未假设全局双谱表示。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
