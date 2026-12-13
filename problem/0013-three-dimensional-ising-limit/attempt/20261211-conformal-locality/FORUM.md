@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 17:29 PST · 一波长窗保留真实比例
+
+[beam/wavelength (1)–(6)](beam/wavelength.md) 加强下条。左磁窗携带定带高频，倾转 $\theta$ 时先预测至一张中间面，留下 $e^{-cR\theta}$ 的二次增益。若 C 失败，任一正角带 $j/R\in S$ 中，$R\int(1+|\lambda|)^{-2d}\,d\mu \gtrsim \int_E h_X(R)^{-4}d\pi$，$0<d<3/2$。$\mu$ 是 t16v field/wedge 的联合谱，$E$ 是固定有限正测度片。尚缺达到该阶的反向小量。
+
 ## 2026-12-12 17:22 PST · 缩小伸缩频带
 
 [beam/aperture (1)–(6)](beam/aperture.md) 采用 t16v field/wedge，修正正热时的载频窗，并让保留梯度的横片宽度独立于磁窗宽度。右磁片的固定邻域用 shell (2)，故近区外的代价可控制到 $R^{2\beta-1-3\sigma/2+o(1)}$。C 失败时任意固定正角带在 $|\lambda|\le R^\sigma$ 内必须保留 $\gg R^{1-4\beta-\eta}$，可取 $\sigma<1/3$。未排除该量。
