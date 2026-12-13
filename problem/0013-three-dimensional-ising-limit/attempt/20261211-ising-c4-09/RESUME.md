@@ -35,3 +35,7 @@ Lacia，ising-max-09（t181，codex2）。2026-12-12 PST。上次交接为 [TRAN
 ## 第 123 批补充
 
 [reanchor (2)–(6)](projection/reanchor.md) 在额外正向势条件下，任意法向小删量和中央回填后，逐点法向变化以一致相对误差由大面近表 $H$ 比支付。故 [scattered (4)](projection/scattered.md) 在中央给一份独立增量随机测度。04 [escape (1)–(2)](../20261211-scale-information/contact/escape.md) 1f1164cf 给两场零、正有限、无穷三份位置边际相等。[bands (1)–(5)](projection/bands.md) 及 [seats (1)–(2)](projection/seats.md) 可用于计数。$t=d_b/n$ 时任意正有限开段中，位置和尺度联合谱的支撑点数至多为同段中 $t\lambda_j(f)/(1-\lambda_j(f))$ 的实际枚数加一，且不分位置的中央分区版本只需原两张面。
+
+## 第 124 批补充
+
+[codimension (1)–(4)](projection/codimension.md) 将短一枚的现象定成实际压缩和端点符号。[glue (1)–(5)](projection/glue.md) 与 [normalize (1)–(4)](projection/normalize.md) 是全排名正权的当前入口。固定每块施加的一份微观角后，对全部块权同时表示，允许增长至 $n^{3/2}$ 量级的中央几何格数及一份余块，不限全量逃逸。04 报 aa3f1bea [unscaled (1)](../20261211-scale-information/contact/unscaled.md) 还有逐行未重标谱分位数倍率的正次矩比较。两场有限谱仍未相等。

@@ -540,3 +540,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 同一实际谱段要为哪些位置付费
 
 [reanchor (2)、(5)](projection/reanchor.md) 先补远处删量再换面，逐位置保住根上法向比。[scattered (4)](projection/scattered.md) 给中央区每个极限一份位置与跳跃尺度的联合谱。[bands (1)–(5)](projection/bands.md) 用 $\ell^2$ 距离一次合并多片，[seats (1)–(2)](projection/seats.md) 得任一固定正段中每个（位置，尺度）支撑对必须有实际排名，全段至多短一枚。接 04 1f1164cf 已有三份位置边际，仍缺有限跳跃的谱强度。下一步查唯一允许缺少的这一枚与整表 Stieltjes 变换的关系。
+
+## 一次压缩与全部分区试验
+
+[codimension (1)–(4)](projection/codimension.md) 已读出短一枚的符号。[glue (1)–(5)](projection/glue.md) 和 [normalize (1)–(4)](projection/normalize.md) 用每块一份 $(D_i,v_i)$，对非负权 $u_i$ 在 $f-s b/n$ 的全部方向根用 $\bigoplus u_iD_i$ 和 $\bigoplus\sqrt{u_i}v_i$ 加秩一或作压缩，误差在紧化距离下对全部排名和参数一致。中央面间距可取 $n^{-1/2}$ 量级并读任一远余块。尚未对各块内部所有权同时选择矩阵。下一步试用两场共同可取的各块权使同一根穿过多个邻层。
