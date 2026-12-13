@@ -396,3 +396,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 任意首根前内点对
 
 [inside (1)](projection/inside.md) 的两内标允许任意近。[kernel (1)](projection/kernel.md) 和 [average (1)](projection/average.md) 给 $p_{xy}=\sqrt{\Gamma_{xy}/(h_x h_y)}\asymp\sum_{s\ge |x-y|}^{\rm dyad}g_s\,\mathrm{avg}_{Q_s(x)}(1/h_z)$，整表有序时 $p$ 准反序。$F<1$ 即可。与 [visit (1)](projection/visit.md) 合用可尝试给多次联合命中，仍须避免在低荷长段把 $J_{xy}/(2h_xh_y)$ 与 $p_{xy}$ 当作同阶。
+
+## 截顶荷及精确倒数
+
+[weighted (1)](projection/weighted.md) 在二阶归一导数上保留每层的 $\tau_s=\min(1,T_s)$，可用于 04 的局部退步。[reciprocal (1)–(2)](projection/reciprocal.md) 接 04 add，指数取一。在 (6) 处，保持全部子表相对各自旧一阶响应的比值积分才能保留 $L_s/h$。下一步用局部截顶和法向计费，不把全表上的 $h$ 当作局部的 $L_s$。
