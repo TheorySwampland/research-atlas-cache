@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 16:06 PST · 质心附近跨过磁幂
+
+[parabola (1)](marginal/parabola.md) 在旧的三次取样中把剖面换成宽 $R=t^{-1/2}$ 的抛物线，02 isolate/ring (1) 以 $D^{-r}\mathcal J$ 付 $R^{1-r/2+\epsilon}$，$r>1/3$。三次横尾使真长度四次权缺失为 $O(R^{-1+\epsilon})$，于是 $E_u[Q^2 p([-t,t])]\lesssim t^{1/2-\epsilon}$。[offaxis (1)–(2)](marginal/offaxis.md) 用反向零旋转按固定横位置非驻相，$qt\ge q^\epsilon$ 时小角带在同一精度下只读中心。重要限制是逆长度图在测试上，不能直接穿过角投影。下一步试用小角双磁矩阵或单磁接触。C 尚待。
+
 ## 2026-12-12 15:58 PST · 任意自旋的低带
 
 [marginal/carrier (1)、(2)、(6)](marginal/carrier.md)和 [low (1)](marginal/low.md) 在 02 对楔磁窗等候选前提下给 $V_{s,j}=J_X[(1+n^2/s^2)^{-j}]$ 的全部 $M\le L$ 输出幂衰减，$s,L=o(q)$。关键取恒值片，在 $k=q+O(1)$ 将反向零旋转扣去 $a$ 乘横位置，半光线应力波只余 $O_\epsilon(q^{3/2+\epsilon})$。配输出的 $q^2$ 系数后作横频短段平均。下一步查主质量带上的相位与集中。仍未证 C。

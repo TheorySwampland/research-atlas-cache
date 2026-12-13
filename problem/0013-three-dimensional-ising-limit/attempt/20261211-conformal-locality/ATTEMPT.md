@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [真长度四次权 (1)](marginal/parabola.md) → [小角投影 (1)–(2)](marginal/offaxis.md) | 单磁预解波 $u$ 有 $\|\Lambda^2\mu([-t,t])^{1/2}u\|\lesssim_\epsilon t^{1/4-\epsilon}$。调制到 $q$，$|2MS/(M^2+q^2)|\le t$ 只读 $\lesssim t$ 内位置，$qt\ge q^\epsilon$，无质量上端，余项 $O(q^{-j+\delta_+/2})$。对真长度逆二次图的同带测试，所得幂可严格超过 $\delta_+$ |
 | [调制与反向速度 (1)、(2)、(6)](marginal/carrier.md) → [完整低带 (1)](marginal/low.md) | 固定阶单磁预解波 $V_{s,j}$ 上，$\|1_{M\le L}\mu(e^{iqx})V_{s,j}\|\lesssim h_X(s)(\max(s,L)/|q|)^d$，一致 $d>0$，不限输出自旋和重数。用有限中心窗估计 $2MS/(q^2+M^2)$ 与 $x$ 的调制差，再按角尾和中心小窗求平均。$M\sim q$ 尚未消去 |
 | [中心小窗 (1)、(5)](marginal/center.md) → [横频幂衰减 (1)–(4)](marginal/decay.md) | 奇磁首项的长度一代表在横质心附近的取样质量有共同正幂上盖。结合扇区解析得 $|c_U(\mu(-s)J f(n^2))|\lesssim s^{-d}$，$s\ge1$，$d>0$，故任意切线上高阶极点系数 $c_j=O(j^{-d/2})$。不保证整个普通范数有同一幂 |
 | [远位置和质量 (1)](marginal/flux.md) → [换变量 (2)–(4)](marginal/chart.md) → [共同扇区 (1)–(5)](marginal/sector.md) | 任意实际切线、Schwartz 磁质量平方测试 $f$，$c_U(\mu(e^{-isx})J f)$ 对正横频有共同全纯扇区。关键是调制变动时单磁质量平方 $\rho=p(1-d)$ 不动。给离原点的实解析有号核，不给逐份位置概率密度 |
