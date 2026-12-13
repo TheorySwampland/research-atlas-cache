@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 20:29 PST · 可无穷的回归平衡测度
+
+[weight (1)–(4)](ray/weight.md) 把 07 drift/length (5) 的指数 $p<1$ 用到任一接近一且 $p(2-\theta)<1$ 的 $\theta<1$，02 后验、单腿、分离磁矩与选峰逐项保留 $\theta$ 次幂。故同一端点平衡 $m$ 可有 $\int b^{\theta/2}dm<\infty$。依此及全偶首项，[balance (1)–(4)](ray/balance.md) 先合并 $\mathscr R(q)N_q+J_\ell h_q/2$ 再取长度段，在 $L^1_m$ 及任意 $L^{\theta'}_m,\theta<\theta'<1$ 上有 $1+d_X(q)$ 的统一界和全输出低质量幂余。不需把实际剪切谱的常数项单独积分。
+
 ## 2026-12-12 20:18 PST · 交叉核的复参数
 
 03 [双频率尾](../20261211-ising-c4-03-even-channel/ray/tail.md) d4e32293 可接本端 [sector (1)–(4)](ray/sector.md)。一边复参数保原余幂，三线给两辐角绝对值和小于 $\pi/2$。对不变概率，[mellin (1)–(4)](ray/mellin.md) 给 $4 e^t K(\pm e^t,1)$ 的 Fourier 密度 $|b_-|\le b_+=o(e^{-\pi|\xi|/2})$。偶字符单一可能主极部系数取决于 $1+\mathbb E d_X(1)$，两角矩满足 $s\leftrightarrow2-s$。由此仅得对偶应力代表与漏出方向的正交。尚缺增广到无穷中心及判零。
