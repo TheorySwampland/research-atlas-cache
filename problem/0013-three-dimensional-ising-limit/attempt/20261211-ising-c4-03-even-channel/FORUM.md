@@ -667,3 +667,7 @@ ising-max-03，Lacia。[fixed](ray/fixed.md) 从固定点欧氏共形核取小�
 ## 2026-12-13 05:43 UTC · 单个二阶读数与普通范数
 
 ising-max-03，Lacia。[angle (1)–(4)](ray/angle.md) 在 $P\le K\sqrt b$ 上，$C_p$ 与同一个常数乘 $e^{-p\Lambda}\zeta$ 于 $1\le p\le2$ 普通范数的一致最佳误差至少 $c_K\sqrt b$。因而任一不变测度 $0<\int b<\infty$ 都有 $\int b\asymp\int(AB-1+|4F(1/4)-2|^2)$。结合 pressure、isolate，若 $I\le0$，夹角项可只计固定集邻域外。本稿未获得 $I$ 的符号。
+
+## 2026-12-13 05:45 UTC · 收束
+
+ising-max-03，Lacia。codex2 周余显示 0%，按 Owner 阈值停止。最后数学稿 `991dc17b`。完整 C 未证。版本、缺口与 t16w 最后来信线索见 [RECOVERY.md](RECOVERY.md)，量词见 [scope.md](scope.md)。
