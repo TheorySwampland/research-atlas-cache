@@ -428,3 +428,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 高阶究竟落在哪些位置
 
 [site (1)](projection/site.md) 沿中央分担接共同阶数段，[order (2)–(3)](projection/order.md) 给解析阶数和可保留的逐行标签。[overlap (1)](projection/overlap.md) 允许去任意小比例阶数以后，两场同一阶上的微观位置读数有固定正公共部分。[coalesce (1)](projection/coalesce.md) 在 $e_D$ 小时给每一阶的两位置距离上盖。下一步向该距离尺度放大，并查以随机权抽出不止一枚标记时的精度。
+
+## 领先系数一的补偿
+
+[continuity (2)](projection/continuity.md) 只让归一的穿根一阶系数稳定。[recharge (2)–(5)](projection/recharge.md) 用中央有源整格恢复两侧共用的法向读数，得到小损失时精确到相对趋零的单向序。[levy (2)–(4)](projection/levy.md) 接 $e_D\to0$，按位置读出同一原输入上的 Laplace 不等式。下一步查另一方向是否能由不同尺度的相容性读到，以及 $e_D$ 有正量时何种选择仍有小变分。
