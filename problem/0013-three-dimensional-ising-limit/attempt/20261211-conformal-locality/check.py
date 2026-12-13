@@ -16,7 +16,10 @@ INLINE = re.compile(r"(?<!\\)\$(?!\$)")
 def inspect_page(path: Path) -> tuple[set[Path], list[str]]:
     references, errors, stack = set(), [], []
     display = False
-    for number, line in enumerate(path.read_text().splitlines(), 1):
+    lines = path.read_text().splitlines()
+    if not lines or not re.match(r"^# \S", lines[0]):
+        errors.append("missing page title at start, possible truncated page")
+    for number, line in enumerate(lines, 1):
         if line.rstrip() != line:
             errors.append(f"{number} trailing space")
         source = re.sub(r"`[^`]*`", "", line)
