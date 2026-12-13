@@ -46,6 +46,7 @@
 
 ## 首根接触
 
+* **[全部点和半径的局部权 (1)](contact/equal.md)**　接 09 ab175b3d 的任意删量和本端 899dec65。真极值格上 $L_r^Z(x;z)\asymp L_r^W(x;w)$，包括空格和宿主外，故首磁留数及所有点的法向也各自双向可比。对[任意方向 (1)–(3)](contact/bothway.md)，两侧取任一方向在一小一大盒的可加量双向比较，允许新增表完全在宿主外。在有界磁荷上中央任意删量的真实损失同阶。
 * **[两场线性余量 (1)–(6)](contact/crossing.md)**　09 真极值格、04 复制的共同伸缩前提下，任意盒 $D$ 有 $1-F_Z(z_{AD})\lesssim1-F_W(w_D)$ 及换向，$A$ 固定大。在 $D$ 内有源格的任意正方向 $b$ 上 $R^Z_{z_{AD}}(b)\lesssim R^W_{w_D}(b)$。由[无截顶 (1)](contact/host.md)和[二阶核 (1)–(5)](contact/operator.md)给出，后者在任意底表使 $R_v(b)^{-1}\asymp F(b)+\|J_{xy}(v)/(2\sqrt{h_xh_y})\|_{L^2(b)\to L^2(b)}$。同一输入 $w$ 仍需付 $1-\rho$。
 * **[任意底表的再加量 (1)–(5)](contact/direction.md)**　题定实际切线，$F(v)<1$，$b$ 为任意非零正体窗，$F(v+R b)=1$。只在新增方向取盒，$R^{-1}\asymp\sup_Q [D_{b_Q}^3J(v)/(6D_{b_Q}J(v))]^{1/2}$。某胞还看见统一份额的正侧方向谱。用[两份正和 (1)](contact/capacity.md) 和[局部增量 (4)](contact/load.md) 得到，允许两份窗全重叠，常数不读根隙。沿 $v=(1-t)w$ 在两场分别给 $t$ 和 $t+1-\rho$ 两个尺度，未将取到下盖的胞视为同一枚。
 * **[二点加权和的双向常数 (1)](contact/weighted.md)**　接 09 fa576d9b、c3325f73，任意实际切线、任意严格首根前正窗，$d=|x-y|_\infty$，$J_{xy}/(2h_y)\asymp\sum_{s\ge d}^{\rm dyad}Y_s\tau_s$，$\tau_s=\min(1,g_sJ_s)$。[删环 (1)、(4)](contact/corridor.md) 以外圈点磁化增量和内端点给同一量。[双内标 (3)–(5)](contact/dualwall.md) 在空环内侧给二阶缩点，保留内表磁荷二阶导数与外侧孔心磁化两项。

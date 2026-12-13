@@ -498,3 +498,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 * [operator (1)、(2)](contact/operator.md) 用方向负谱模至多 $F(b)$，从 f2c24132 降到二阶。$R_v(b)^{-1}\asymp F(b)+\|K_{v,b}\|$，核为 $J_{xy}/(2\sqrt{h_x h_y})\asymp\sum_{s\ge d}g_s\tau_s\sqrt{L_s(x)L_s(y)}$，在 $db$ 上积分，随 $v$ 增加至多损失固定下盖。
 * [host (1)](contact/host.md) 以 09 volume (2) 令 high (5) 一直走到整表，完全去掉宿主单位截顶。两侧真极值对任意盒 $J_W(w_D)\lesssim J_Z(z_{LD})$ 和换向，$z=w/\rho$。
 * [crossing (1)–(6)](contact/crossing.md) 在真最优格上延伸 09 grid (2)，把固定余量改为线性。任意有源方向的可加量也可传递，$R^Z_{z_{AD}}(b)\lesssim R^W_{w_D}(b)$。中央半盒上的一阶权之比为同一 $c_D\gtrsim1$ 至常数。正接 09 的去量公式，仍需处理局部高荷处反正切与真实磁荷的两份分母。
+
+## 2026-12-12 17:12 PST 同一极值列上两侧的所有局部权
+
+* [equal (1)–(4)](contact/equal.md) 真极值格、复制的极限对前提下，所有点和半径 $L_r^Z(x;z)\asymp L_r^W(x;w)$，全表首磁留数及每点法向同阶。在 $J_Z+J_W$ 未大幅增加处，09 ab175b3d delete (1) 取内标，送到另一边。其它连续段由同盒精确高荷系数及低荷平方项各自求和，控制比值。由最近有源格推广到宿主外。
+* [bothway (1)–(3)](contact/bothway.md) 去掉 crossing 的新增窗支撑条件，任意同一窗在一小一大盒上可加至根的剂量双向传递。原盒上两表的归一磁荷皆有界时，删中央减量的损失可直接双向比较，不必先假定内份余量或整格减量。下一步接 09 截顶删量。
