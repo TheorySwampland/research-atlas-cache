@@ -504,3 +504,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 非原子区域按局部钟重读实际排名
 
 [composition (1)–(2)](projection/composition.md) 和 [beyond (1)–(2)](projection/beyond.md) 由负向识别一条有理 Pick 复合，再用 04 c550171f 的全排名读数给出穿越。原方向超过局部门槛的初段全都严格分离。与 04 pointorder 的逐位置输入序互补。下一步查能否用额外正负标记移动门槛，识别此前只见局部响应差的位置。
+
+## 谱顶恰碰到指定排名时仍可比较
+
+[velocity (1)](projection/velocity.md) 由条件均值和二元消元读出全部固定可见根的位移。[closed (1)](projection/closed.md) 改进 04 c1700b37 signedband 的积分条件，不必保留越过所问排名的正余量。下一步查仍有剩余谱时，能否进一步利用固定介质上从一个排名到下一个排名的移动。
