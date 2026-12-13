@@ -216,6 +216,8 @@
 
 121. [非实角相位 (1)–(4)](cross-phase.md)用两方向不能共用主出态的事实，将吸收越过复角边界的非实部分。[能量权逼近 (1)–(4)](cross-weight.md)及[单角估计 (1)–(2)](cross-fourier.md)处理实端点。**[每个充分大的正偶角动量都有四枚最低粒子产生 (1)–(5)](production-each.md)** 给逐角动量、任意小能段的系数与端点误差。在八旁任一宽 $2K/j$ 的窗有同阶双侧界，$K$ 是固定的充分大常数。
 
+122. [时间错位 (1)–(6)](time-match.md)比较两份出射团的中心。高频下实时间错位与抵达时间差不能同时被空间平移补偿。[小盒 Fourier 估计 (1)–(2)](time-frequency.md)给移动波矢的尾界，[移动纵向谱窗 (1)–(4)](time-cell.md)扣除逐能动量的横向真空指数，准备提高第 121 项的能量分辨率。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
