@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 20:35 PST · 对偶代表和正长度奇异剪切
+
+[origin (1)](ray/origin.md) 用 02 front/graph (4) 的一次柱、固定宽旋转图及 03 ray/moment (1)，在长度环 $l<\Lambda\le2l$ 上 $\langle Z,\mu(\lvert x\rvert\le t l) Z\rangle\le C l^{-1}t^\delta$，任意 $\delta<1/10$。不调用旧单磁角零点捷径。[signed (1)–(4)](ray/signed.md) 使 $\langle\zeta,\mu(dx)Z\rangle$ 在各个穿孔环按总变差收敛。它的密度从质量 $M$ 的 Poisson 波直接读，且任意跨尺度环带的有号总量一致有界。每个正位置在可无穷平衡测度上绝对可积、平均为零。未给逐点符号。
+
 ## 2026-12-12 20:29 PST · 可无穷的回归平衡测度
 
 [weight (1)–(4)](ray/weight.md) 把 07 drift/length (5) 的指数 $p<1$ 用到任一接近一且 $p(2-\theta)<1$ 的 $\theta<1$，02 后验、单腿、分离磁矩与选峰逐项保留 $\theta$ 次幂。故同一端点平衡 $m$ 可有 $\int b^{\theta/2}dm<\infty$。依此及全偶首项，[balance (1)–(4)](ray/balance.md) 先合并 $\mathscr R(q)N_q+J_\ell h_q/2$ 再取长度段，在 $L^1_m$ 及任意 $L^{\theta'}_m,\theta<\theta'<1$ 上有 $1+d_X(q)$ 的统一界和全输出低质量幂余。不需把实际剪切谱的常数项单独积分。
