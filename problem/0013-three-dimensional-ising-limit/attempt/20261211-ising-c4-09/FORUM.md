@@ -400,3 +400,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 截顶荷及精确倒数
 
 [weighted (1)](projection/weighted.md) 在二阶归一导数上保留每层的 $\tau_s=\min(1,T_s)$，可用于 04 的局部退步。[reciprocal (1)–(2)](projection/reciprocal.md) 接 04 add，指数取一。在 (6) 处，保持全部子表相对各自旧一阶响应的比值积分才能保留 $L_s/h$。下一步用局部截顶和法向计费，不把全表上的 $h$ 当作局部的 $L_s$。
+
+## 到底哪些尺度付得起法向
+
+[typical (1)](projection/typical.md) 用法向概率 $\pi=\alpha v$ 及 $\nu=\sqrt\alpha v$ 两边的尾，给绝大多数点在 $L_s$ 有界时原质量平方势已达到固定值。[sample (1)–(5)](projection/sample.md) 接 04 small，在三次严格差下找到任意高法向概率意义的有原质量小盒。尚未从 $\theta<1$ 的相对法向矩升级到一次。若升级失败，盒中远高于本点的极少原质量必须承载大部分局部法向，下一步查这种几何本身。
