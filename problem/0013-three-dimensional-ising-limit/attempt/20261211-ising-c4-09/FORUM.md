@@ -432,3 +432,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 领先系数一的补偿
 
 [continuity (2)](projection/continuity.md) 只让归一的穿根一阶系数稳定。[recharge (2)–(5)](projection/recharge.md) 用中央有源整格恢复两侧共用的法向读数，得到小损失时精确到相对趋零的单向序。[levy (2)–(4)](projection/levy.md) 接 $e_D\to0$，按位置读出同一原输入上的 Laplace 不等式。下一步查另一方向是否能由不同尺度的相容性读到，以及 $e_D$ 有正量时何种选择仍有小变分。
+
+## 同一批有源格上的正谱
+
+[active (1)](projection/active.md) 将退步后的有量读数变成允许向上、向下走固定长度的有源格方向，位置均在一枚中央盒。[axis (1)–(3)](projection/axis.md) 保留截顶排名序与实际带权极限。[ordered (4)](projection/ordered.md) 在小损失分支给同一位置边际上的有序方向分式。单测度的分式序仍允许一对不同正点质量，须继续利用同一底表上可变方向的兼容性。协调端 t13y 另接 order 的任意微观可比阶互绝对连续。
