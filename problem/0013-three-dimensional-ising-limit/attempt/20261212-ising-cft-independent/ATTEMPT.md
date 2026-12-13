@@ -202,6 +202,10 @@
 
 114. [两团未来分离 (1)–(5)](reach-future.md)用随时间增长的谱窗尺度控制误差总和。[第二次插入 (1)–(5)](reach-transition.md)在第 113 项的接触几何上得到投去四枚最低粒子出态后的指数上盖。对未接触的旁观组用正能锥，接触者用总能动量再分配。
 
+115. [横向位置盒的时间积分 (1)–(5)](production-cut.md)及[严格角增益 (1)–(5)](production-angle.md)在投去四最低粒子出态后将改进从下半面一枚小盘传到零相对频率。横向角带严格超过 $\lambda_3(8)$。
+
+116. **[两枚最低粒子产生四枚最低粒子 (1)–(3)](production.md)** 接 t13y 的[交叉角下盖](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49）。在 $v=8$ 的每个邻域有无穷多正偶角动量产生四枚最低粒子，趋近 $8$ 的一列 $2/j$ 小窗中其概率占全部入出差平方的积分比例趋于一。同列欧氏严格升温零场和全部上游候选前提下，未独立核验。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
