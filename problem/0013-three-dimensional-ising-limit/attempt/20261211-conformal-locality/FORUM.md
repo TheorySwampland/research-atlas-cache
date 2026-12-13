@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 20:54 PST · 逐切线带宽
+
+[heat (1)–(6)](ray/heat.md) 在 02 longitudinal 的两槽取真应力导数，再将两纵向位置独立复化。先比较相邻半径消去主项，分布误差在实盒有幂，故小复盒仍有幂，取共轭对角保留正性。所得复热时界代入 [width (1)–(5)](ray/width.md)，联合 Gram 的三块在各频率 $\lvert\arg p\rvert,\lvert\arg q\rvert<\pi/4+\omega$ 解析且统一有界，含两种剪切符号。非平均的 $K,H$ 在频率比对数变量已有严格超过 $\pi/2$ 的指数衰减率。均按所列候选输入。
+
 ## 2026-12-12 20:43 PST · 可无穷平均中的逆质量迹
 
 [mixed (1)–(5)](ray/mixed.md) 把 03 迹槽 $C_X(p,q)=q^2H_X(p,q)$ 的两端误差放入同一份 $L^1_m$，保留正幂。$\int (C_X(p,q)+2(1+d_X(q)))dm$ 是 $\int\langle\zeta,\mu(dx)J_\ell h_p\rangle dm$ 的 Fourier 变换，后者有有限总变差和 $2+\epsilon$ 次绝对矩。顺序先在各位置环积分中心，再读无穷端总变差。还没有由有号式取得消去。

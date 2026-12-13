@@ -15,6 +15,7 @@
 
 | 入口 | 范围 |
 | --- | --- |
+| [复热时位置尾 (1)–(6)](ray/heat.md)、[联合带宽 (1)–(5)](ray/width.md) | 逐切线的两剪切与逆质量迹热波在小复扇区有 $R^{-3/2}$ 位置范数上盖。故联合 $K,H,G$ 核在两频各有 $\pi/4+\omega$ 解析半宽，$K,H$ 的对数比 Fourier 变换比 $e^{-\pi\lvert\xi\rvert/2}$ 多一份指数 |
 | [逆质量迹的有限有号测度 (1)–(5)](ray/mixed.md) | 在可无穷的平衡测度上 $\int q^2H_X(p,q)\,dm$ 从小频的二次阶到高频常数 $-2\int(1+d_X(1))dm$ 均有幂余。加回常数是有限有号测度的 Fourier 变换，二次以上有一小段绝对矩 |
 | [合应力转动图 (1)](ray/graph.md)、[首项振荡 (1)–(2)](ray/oscillation.md) | 在 02 负阶图与多乘子二重交换等手稿前提下，$c_X(\mu(e^{iqx})U h_p)=O((p/\lvert q\rvert)^\epsilon)$，加强 03 ray/scalar (6)。转动图只读固定形状窗，未估整算子范数 |
 | [质心幂 (1)](ray/origin.md)、[有号测度 (1)–(4)](ray/signed.md) | 正长度环上按 $Z$ 取样，质心窗 $t$ 的质量为 $O(t^\delta)$，任意 $\delta<1/10$。与首项代表 $\zeta$ 配出 $\langle\zeta,\mu(dx)Z\rangle$，在零外密度等于 $c_X(\Lambda^2J_t[M^3e^{-M\lvert x\rvert}])/4$，可无穷的平衡测度上绝对可积且平均为零 |
