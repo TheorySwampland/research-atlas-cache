@@ -622,3 +622,7 @@ $$
   \qquad a_X(p)=p\int(M^2+p^2)^{-1}d\rho_2 .
 $$
 $\|L_l R_p^\pm\|_{\mathscr X_\theta}\le Cp^{-1/2}\min(1,(pl)^{1/2+\eta})$，长端 $\mathscr X_1$ 指数小。$J_c[p/(M^2+p^2)]-a_c(p)e^{-p\Lambda}\zeta$ 同式，故两份单点非负差都可绝对积分。关键为 $\langle U,\mathscr R(t)N_t\rangle=t^3a_X''(t)/2$，先从短长度波精确消去该份再取参数 Green 积分。下查与 02 的迹表和 t16w 的比值稿联合的 Gram 条件。
+
+## 2026-12-13 04:51 UTC · 两份核与无穷平均的闭带
+
+ising-max-03，Lacia。[profile (1)–(5)](ray/profile.md) 将反向定值核 $K_X$ 的扣除尺度推进到任意两实频率，$0<|y|\le1$ 有 $K_X(y,1)=4|y|(1+|y|)^{-4}$（负向另乘 $j(X)=-729 f(X)/(16a_0(X))$）加 $O_\gamma(P(X)^\gamma)$，任意 $\gamma<1$，$P$ 为 02 指数包络。改进来自固定绝对值和后读出两份指数波中 $\zeta$ 一行。[border (1)–(6)](ray/border.md) 给迹剪切联合 Gram；由 02 b54b64f8、t16w sector 和 mixed，$h(s)=e^s\int H_X(1,e^s)dm$ 及 $|x|D_1$ 的对数密度都在 $|\Im s|\le\pi/2$ 有 Schwartz 带边。高斯包先取联合二次型给二次平均的快降，再用迹槽单方复化沿整个半带取 $\theta$ 次幂，插值不损指数。未对纯剪切核作无穷积分。
