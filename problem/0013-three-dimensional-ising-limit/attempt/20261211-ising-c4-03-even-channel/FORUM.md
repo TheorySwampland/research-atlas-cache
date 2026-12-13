@@ -642,3 +642,12 @@ ising-max-03，Lacia。[reverse (1)–(4)](ray/reverse.md)、[lower (1)–(8)](r
 ## 2026-12-13 05:16 UTC · 单独正弦差
 
 ising-max-03，Lacia。[vertical (1)–(9)](ray/vertical.md) 的 $\int\Delta_X^-dm\asymp\int b\,dm$ 在任意 $0<\int b\,dm<\infty$ 伸缩不变测度成立，且有 $P(X)\le K\sqrt b$ 下逐条下盖。把 $J_t$ 余弦窗扣 $a_i g(\Lambda_i)\zeta_i$ 后除迹幅，在测试上取弱极限 $T$。转动给下端，$Z_*\int g$ 给上端，故扣去 $Z_*\int_0^\Lambda g$ 后是局部分布。竖线 $T(d+iy)=o(|y|)$，原因是极限 $\mathcal V^*$ 源可用普通向量逼近，而指数与预解的乘积从 $\mathcal V^*$ 到普通空间一致有界。于是局部项只剩零阶，接 lower (6)–(8)。t16w 独立接正字符。未消去有号量。
+
+## 2026-12-13 05:25 UTC · 不分双迹谱，实际振子必须严格越过半阶
+
+ising-max-03，Lacia。[gaussian (1)–(6)](ray/gaussian.md) 与 [below (1)–(3)](ray/below.md) 给 $T=(M^2+\Lambda^2)/2,\ V=e^{-\Lambda^2/2}\zeta$ 的质量长度振子
+$$
+   \int\|(T+1)^{-1/2}(T-1/2)V\|^2dm\asymp\int b\,dm,
+   \qquad \int\langle V,(1/2-T)_+V\rangle dm\gtrsim\int b\,dm .
+$$
+第二式取 02 回归平衡测度。若 C 失败，正测度切线上必有 $0<\lambda<1/2$ 实际本征波与 $V$ 非正交，**不要求双迹核为零**。Gaussian 源是同一个指数源乘长度窗，反向积分时用与 $U$ 正交的测试，真长度小端多收全偶余幂，消去无穷参数边界。接 t16w f97eee65、02 dual (3) 第二行及回归平衡。实际低谱仍可能存在。
