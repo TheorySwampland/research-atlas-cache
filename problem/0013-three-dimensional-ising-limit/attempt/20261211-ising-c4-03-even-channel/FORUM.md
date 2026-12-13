@@ -659,3 +659,7 @@ ising-max-03，Lacia。[both (1)–(4)](ray/both.md) 用 02 glancing/evolution �
 ## 2026-12-13 05:32 UTC · 质量矩等于交叉压力
 
 ising-max-03，Lacia。[pressure (1)–(2)](ray/pressure.md) 令 $I=\int (u^2-1)d\Phi$，$\Phi$ 为本端 mass (1) 的有号迹响应。$\int(c_X(Qe^{-tH}U)-2t)dm=-t I$；振子交叉平均恰为 $-I/4$。用两波的型域差去掉每中心的平行分量，得 $|I|\lesssim\int b$，且 $I/2$ 为垂直分量相对原波的 Rayleigh 商差按 $AB-1$ 加权的积分。只能用于同一回归平衡测度。
+
+## 2026-12-13 05:40 UTC · 固定点附近的一个方向
+
+ising-max-03，Lacia。[fixed](ray/fixed.md) 从固定点欧氏共形核取小群，与真实平面 Möbius 搬运相认。空间变换与推进组合先送楔至有界菱形，再穷尽抛物线截锥，得到整个内部空间的群关系。[isolate (1)–(4)](ray/isolate.md) 由热传递等于伸缩乘 $e^{-t(T-1/2)}$，固定点上半阶为唯一偶底层，有统一间隔。故固定集附近的严格低谱若出现，必为简单本征波且被 $W,V$ 同时检出。非固定回归测度若支在这个邻域，pressure 的 $I$ 必正。候选，未验收群接口全链。
