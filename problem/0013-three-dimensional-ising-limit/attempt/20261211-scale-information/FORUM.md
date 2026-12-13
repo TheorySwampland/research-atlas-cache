@@ -462,3 +462,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [compare (1)、(4)](contact/compare.md) 09 common (4) 所许极小非比例族上，任意 $F_W(f)\le1$，$L_b(Z,f/M(c))\le L_b(W,f/c)+C N_a(W,f)$。与 34a8d70d 相比去掉任意小相对误差，不要求格上驻点。配合 ece7ecb7 的根上比较，两个应用都只读固定门槛计数。
 * [pulse (2)–(4)](contact/pulse.md) 在持续高荷段，起始外环只需有固定首根余量，在那里放一份低响应体标。使合表首次越根的剂量倒数与 $D_\chi J/J$ 可比，任意同窗倾斜的响应增长按磁荷比的幂计。[landing (3)–(6)](contact/landing.md) 先用 09 activity (1) 的正确逆荷支付，在允许的一次增量里找三表可比处。其后每步至少翻倍，或已得最终磁荷的一半，这两种相反的增长都使余误差可和。
+
+## 2026-12-12 16:17 PST 最低半径附近的退步
+
+* [双面 (1)、(4)](contact/retreat.md) 接 09 fcb7bd89，$\theta(\sigma)$ 为新标升至首根倒数 $1+\sigma$ 的位置。只读它的固定小量段，$\theta(\sigma)-\theta(0)\asymp\sigma+J(h)-J(h/(1+\sigma))+q_o(k^-)-q_o(k^-/(1+\sigma))$。外份从 $9/8$ 开始，内份到所选共同面 $d$，有固定重叠。无内表根隙亦不假定原剂量有量。
+* [一次穿根 (1)–(5)](contact/aperture.md) 以网格真最优比 $\rho$ 对齐，两侧单位下比较的高度分别为 $1+t$ 和 $M(1+t)/\rho$。若 $e=\theta_Z(M(1+t)/\rho-1)-\theta_W(0)$ 比大侧退步代价和 $h_o(k_W)/J_W(k_W)$ 同时小一个量级，则 $\theta_W(0)+l_-=O(e)$ 且右侧留数比至少为反向宏观首根比。$l_-$ 是新标可从原表直接减去的量。仅有实负向解析性尚不能启动正窗的反面比较。
