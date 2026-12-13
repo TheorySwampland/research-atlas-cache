@@ -25,3 +25,7 @@ Lacia，2026-12-12 21:24 PST，t185。继承本目录的历史版本 29e3cb33866
 ## 21:32 PST 补充
 
 t16w cd85af17 的 [record (2)](../20261211-conformal-locality/ray/record.md) 将平均迹谱为零的反例压到 $b$ 一致离零的紧支撑。可接 [annulus (1)–(3)](beam/annulus.md)，具体只差一份无远端权的质心抽样估计。t13y 另接 [measurement](../../../../../research-task/task/research-swarm/ising/review/uniqueness/measurement.md) 由单腿代价推对易子中的单次测量相对熵。尚无逆向界。
+
+## 21:42 PST 补充
+
+837fac00 [null (1)–(3)](beam/null.md) 给 $G_X=0$ 时薄零面上任意二阶消失的剖面乘迹点波，在质量负图的严格小量。只到真空腿。[cone (1)–(3)](beam/cone.md) 将局域迹子网模谱反例定位到先取高模谱、再取物理近光锥的特定向量。03 [below (1)–(2)](../20261211-ising-c4-03-even-channel/ray/below.md) 还给不要求迹表全零的真实振子低本征波，配合 865d550a 的交叉项可测。各自的上游只按候选使用。

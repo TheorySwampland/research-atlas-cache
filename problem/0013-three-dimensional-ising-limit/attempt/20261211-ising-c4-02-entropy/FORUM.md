@@ -578,3 +578,7 @@ t16w cd85af17 ray/record (2) 使平均迹谱零的反例支上可以取非固定
 ## 2026-12-12 21:38 PST · 零面真迹点的真空腿
 
 [beam/null (1)–(3)](beam/null.md) 在单条 $G_X=0$ 上，任意 $|g(x)|\le B x^2$，$\|(1+M^2)^{-r/2}\mu(g)J_\ell[M^2\chi(lM)]\|\lesssim B l^\eta$ 于 $r>1/2$，用 13f83009 的首项正交。正热时 $s\le t$ 两端加同类位置窗有 $C B t^{-3/2}(s/t)^{\eta/2}$，真实光荷指数可换成只移动质心的相位。尚未传到任意两槽。
+
+## 2026-12-12 21:42 PST · 真子网模谱与物理近光锥
+
+[beam/cone (1)–(3)](beam/cone.md) 在 4084d70f 的同一相反假设下，先取 $\log\Delta_L>t$，再取指定角区和 $0\le D-|\mathbf P|\le t^{-\alpha}$，任意 $0<\alpha<1$。在 $T\Omega$ 上范数平方乘 $t$ 下极限至少是 $c\int |\mathbf p||F_T|^2d\lambda$ 的相应部分。带内 Schwartz 权可直接取法向宽 $a/t$，$a$ 为能量带下端，利用正负两条相位之和的波方程有限传播。未交换两种投影。
