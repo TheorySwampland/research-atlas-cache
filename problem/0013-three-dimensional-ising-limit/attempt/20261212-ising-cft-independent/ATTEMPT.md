@@ -220,6 +220,8 @@
 
 123. [时间错位在两条割线上的应用 (1)–(6)](time-pair.md)选不同横距的两份速度以对齐预计抵达时间。[移动角带的取壳 (1)–(5)](time-shell.md)、[中段盒 (1)–(3)](time-band.md)与[单角高频 (1)–(5)](time-wave.md)把能量频率上限推到指数尺度。**[四体产生的指数窄窗 (1)–(5)](production-fine.md)** 在八旁开段对所有足够大的正偶 $j$，允许任意位置、长度低至 $e^{-cj}$ 的能量窗，给出统一的加权首项。宽 $2L/j$ 的窗不再限制 $L$ 大小。保留条件结论与逐点散射概率的区别。
 
+124. [比较向量的位置矩 (1)–(3)](production-weight.md)及[带权四体逼近 (1)–(5)](production-distance.md)不要求四体投影保持位置权。[常规能量 (1)–(5)](production-regular.md)由质量谱的任意阶加权极限吸收，得到八旁去掉闭可数集后逐紧段本质一致的四粒子产生等价式，八本身仍允许例外。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
