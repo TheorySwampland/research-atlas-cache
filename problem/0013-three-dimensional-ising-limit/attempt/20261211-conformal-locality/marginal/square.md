@@ -66,3 +66,10 @@ $$
 
 [feedback]: ../../20261211-ising-c4-02-entropy/pencil/feedback.md
 [circle]: ../../20261211-ising-c4-02-entropy/glancing/circle.md
+## 所有低质量行
+
+[完整低带 (1)](low.md)中的共同指数可以改为任意
+$$
+                  0<d<\lambda_*/2 .                                \tag{6}
+$$
+先用 $u$ 和 $1\le L\le q$，写 $D_*=q/L\to\infty$。取小 $\epsilon>0$，把 $|S|>qD_*^\epsilon$ 部分按[调制稿 (2)](carrier.md)用 $\exp(-cD_*^\epsilon)$ 消去。其余满足 $|B_q|\le 2D_*^{-1+\epsilon}$。用小角稿 (1)，$t=2D_*^{-1+\epsilon}$ 满足 $qt\ge q^\epsilon$。只需读宽 $16t$ 的窗，按本页 (1) 用概率 Cauchy 得 $O_\lambda(D_*^{-(1-\epsilon)\lambda/2})$。余项 $O(q^{-j+\delta_+/2})$ 足够。$\lambda,\epsilon$ 可分别逼近 $\lambda_*,0$，再照低带稿换单位即可。

@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 16:27 PST · 磁预解波在整段上移频
+
+[envelope (1)–(6)](marginal/envelope.md) 在两楔表示中取 $H_{\delta_0}$，横频留高段。转到保持 $a$ 标架后去掉 $2S\arctan(k/M)$，$k$ 的每次对数导数只付 $q^\epsilon$，普通误差可取 $q^{-\nu}$，$\nu<2j-\delta_+$。[density (1)–(3)](marginal/density.md) 给低自旋向量密度及两份样本差的穿孔密度，正指数仍需证明。另 [square (6)](marginal/square.md) 给完整低带幂的提高。均为候选。
+
 ## 2026-12-12 16:19 PST · 一次逆长度
 
 [wide (1)–(2)](marginal/wide.md) 选 Fourier 支撑离零的窄窗，反向非驻相也给过大的角截断。半阶 $\mathcal J=MS$ 只付 $L^{1/2+\epsilon}$ 及位置小窗的范数，合 02 pencil/feedback (1) 读 $Q$ 的导子，得到 [square (1)、(5)](marginal/square.md)。$E_u[Qp([-t,t])]$ 的指数可严格大于 $1/2$，$Q=\Lambda^2$。无权上盖也已改进，仍未达到磁接触的预期量级。C 未证。
