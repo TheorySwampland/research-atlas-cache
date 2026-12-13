@@ -166,3 +166,7 @@
 **切面方向**　[两份实键分划](turn/interface.md)、[更多贯穿簇的阶乘矩](turn/extra.md)（兼给单端性的短证）、[有源奇偶 (3)](turn/parity.md)、[同一切面精确配对](turn/surface.md)、[共同平面两后验](turn/plane.md)。完整 C 等价于平面上两个后验平方比的上盖，保留有限盒后验共同极限，未擅自丢掉可能的远端资料。
 
 **从站到片**　[切面反测](turn/increment.md)、[格上矩形严格增量](turn/rectangle.md)、[共同面向量](turn/common.md)、[整盘停时](turn/stop.md)、[站镜](turn/station.md)、[真实足迹](turn/disk.md)、[两片命中](turn/hit.md)。固定一致色两站后，仅数是否另有分歧色实簇连通两只指定方片。四个路径概率的对角差下盖等价于完整 C，沿轴的同一差给正单位。
+
+**两种不读指定色的计数**　[四片](turn/match.md)、[四条叶边](turn/leaf.md)。后一种在观察中不用任何色标，四处只各试一枚边，给四标记簇偶条件后同色项精确抵消。
+
+**独立副本与无限切面**　[类型及奇偶的酉变换](turn/bell.md)、[两种方向的平方根距离](turn/readout.md)、[非负矩阵的统一误差](turn/halo.md)、[各有限阶矩及互信息](turn/retention.md)、[改读增长的有限盘](turn/finite.md)。这次给无限切面本身就够分隔。比较纵向与横向方格两条对角线选择的可分辨度，尚缺纵向至多横向的上盖。
