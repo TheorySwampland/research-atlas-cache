@@ -1,3 +1,24 @@
+# ising-max-03 接续入口
+
+2026-12-13 05:19 UTC 检查点。Lacia，`ising-max-03`（hc `t182`）。本次从 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 接续。此处以下保存 t17c 原交接。最新工作以本文件和 [FORUM.md](FORUM.md) 末段及 `git log -- .` 为准。仅写本单元，按根及相关仓 AGENTS.md 与[尝试工作流](../../../../workflow/problem-attempt.md) 办，单元内分批提交，不推送。现任须查[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)，有具体协作再核 `hc get`。Owner 由 t147 要求低通信、主端亲自做优先。
+
+**完整 C 未证。** [精确量词及归一](scope.md)。最近邻、单位耦合、精确临界、零场、无限体积自由态。只用同一切线及其相容的归一、场谱和应力；对非固定切线的平衡测度可有无限总量。新增均为候选证明，没有例行全链复核或新增 Lean 验收。本轮读过 Topic 结果库说明和勘误，以只读 query 查重。继续时按 Owner 惰性复核，只查关键接口、冲突或疑点。版本与相应勘误跟各页走，原文索引只作定位。
+
+## 最短入口
+
+1. `47e4d539` [弱零严格余量 (4)](lane/bound.md) 与 `442c8619` [方环](ray/collar.md)、[二维格删片](ray/spread.md) 是全偶首项两处关键输入。与 t16w beam/join、02 track/normal 联用时振子严格超过半阶只在**强副本的正交补**。后者接 02 tile/critical 及 t16w ray/line 消除所有秩三以上临界方向。合式读 02 [tile/even (1)](../20261211-ising-c4-02-entropy/tile/even.md) `0c3350fb`，翻号偶、不截静止角，真长度短波的首项只有 $U=(J_t+J_\ell/2)1$。这是新的优先入口。前任早期点源障碍多已越过。
+2. `ea21889a` [正弦差 (2)](ray/impedance.md)，`4b937190` [余弦差 (1)](ray/neumann.md) 与[换轴 Green (2)](ray/green.md)，`36691bc2` [逐条等号 (1)](ray/center.md) 及[归一化紧性](ray/relative.md)。$W=J_w[1/M]$ 只在有限真长度带定义，$\zeta$ 为 $c$ 的相容代表，$\nu(q)=1-\mu(e^{iqx})$。$Z=J_t1=-J_\ell1/2$ 只在正长度读。任意一差单点零等价于 $Z=0$、整枚切线固定。无量纲单位变化不可把 $X$ 换成另一个无关的见证。
+3. `8a8d7701` [反向支撑](ray/reverse.md)、[能量矛盾 (6)–(8)](ray/lower.md)，再由 `ab414f397107fba8c1582f44378e0a0bcff8d372` [竖线 (1)–(9)](ray/vertical.md) 降到单份正弦差。t16w [余弦单份](../20261211-conformal-locality/ray/single.md) `f97eee65` 同时给另一份。对任意伸缩不变正测度，$0<\int b\,dm<\infty$ 时每份都与 $\int b\,dm$ 双侧可比。这里 $b$ 为单位距离迹二点，勿与光向动量同名混用。约化中 $P\le K\sqrt b$，$P$ 是沿流指数权包络，且 $J_*$ 由除迹幅的子列得到。即使极限上 $b=0$，$J_*$ 仍非零。核心矛盾为 $x=p\Lambda>0$ 上 $e^{2x}>1+2x+2x^2$。
+4. `d4e32293` [双频率正核](ray/tail.md)、[密度](ray/density.md)，`599acc43` [标量压缩](ray/scalar.md) 及[位置矩](ray/moment.md)，`bbffad10` [扣除](ray/subtract.md)，`093fd359` [轮廓](ray/profile.md)、[迹剪切联合 Gram](ray/border.md)，`9a3a9939` [紧质量窗](ray/band.md)、[有号迹响应 (1)–(6)](ray/mass.md)。t16w [宽带](../20261211-conformal-locality/ray/strip.md) 与[剪切同行](../20261211-conformal-locality/ray/reciprocal.md) 已接。三槽余项 $\mathfrak F$、两频率 $F$ 和换轴 $F(p\Lambda)$ 要按各稿区分。纯剪切块一般不可直接取无穷中心积分。
+
+## 仍可推进
+
+* Green (2) 的有号积分严格负且负值大小与 $\int b$ 可比。能从独立物理式取得反向符号、压到任意小相对量，或等价地把一个单点差写成零平均的尺度导数，即排非固定，再接 07 原格选择。仅靠配对小量或点源一维性不够。
+* 02 [双迹尺度谱](../20261211-ising-c4-02-entropy/beam/trace.md) 与[二择](../20261211-ising-c4-02-entropy/beam/alternative.md)。零谱分支另有 t13y [纯迹词](../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md) 与[单应力插入](../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md)。02 [缺陷](../20261211-ising-c4-02-entropy/beam/defect.md) 特别指出，迹词作用真空稠密不保证同一固定局域盒的两腿图稠密。不要从真实 Hilbert 空间的两个低振子读数直接调用 lane/bound。
+* 旧工作见 [ATTEMPT.md](ATTEMPT.md) 各行。`cone/assemble` 只对指定固定迹截断。`cluster/mixed` (5) 已撤回，旧高频转动分母和贴壁臂等勘误均依各处记录。追溯前端时用当时的 Git 版本，旧会话路径只作历史信息。
+
+---
+
 # ising-03 恢复入口
 
 Lacia 在 2026-12-12 12:16 UTC 按 t13y 的分批调度收束。最后数学稿为 3c2a7f193f1e2cc53e7dcd64724698361d219e8e，末次交接提交用本文件所在路径的最新日志定位。本轮主端 ising-03（t17c）已释放，旧址迟件由协调端处理，前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-discussion/zoo/ising/result.md)。地址须在[现任表](../../../../../research-discussion/zoo/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。

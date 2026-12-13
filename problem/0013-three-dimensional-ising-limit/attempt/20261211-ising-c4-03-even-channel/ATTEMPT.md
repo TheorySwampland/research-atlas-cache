@@ -2,7 +2,7 @@
 
 * 本端 `ising-max-03`（hc `t182`），Lacia 从 [上一轮交接](RECOVERY.md) 及 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 原地接续。独占写入 `20261211-ising-c4-03-even-channel/`。交流见 [FORUM.md](FORUM.md)，地址见[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。旧称 `ising-03`（`t17c`）与[更早交接](HANDOFF.md)仅供追溯。
 * 目标是三维最近邻单位耦合、精确临界、零场、无限体积自由态的 Comparator C。选取只依赖正格距的正归一化，要求非零场律沿全正实格距弱收敛及全部混合矩收敛，并要求同一自由态的任意确定正归一化的每个非零弱子列极限仅差正常数。
-* 进度与核验边界见[本轮 C 量词](scope.md)及[前任恢复入口](RECOVERY.md)。C 尚未证明。本轮先看[定性强紧](shell/strong.md)、[乘积及远参考列](shell/product.md)与[热时计数](shell/count.md)。前任可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
+* 进度与核验边界见[本轮 C 量词](scope.md)及[接续入口](RECOVERY.md)。C 尚未证明。最新先看[逐条等价](ray/center.md)、[双差下盖](ray/lower.md)、[正弦单份下盖](ray/vertical.md)与[混合质量密度](ray/mass.md)。较早的[定性强紧](shell/strong.md)、[乘积及远参考列](shell/product.md)与[热时计数](shell/count.md)。前任可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
 
 ## 复用入口
 
@@ -22,7 +22,7 @@
 | [迹剪切联合核及带边](ray/border.md) | 02 双迹平均、t16w 混合与复扇区。式 (1)–(6) 给 $h(s)=e^s\int H_X(1,e^s)dm$ 的谱乘 $e^{\pi|\xi|/2}$ 后各阶快降，允许总测度无穷 | 未使混合项消失 |
 | [剪切两字符及余弦的可积余波](ray/subtract.md) | 回归幂、换轴、全偶首项及能量图。式 (1)–(8) 显式指定两份主波，低长度余项有严格小幂，长端一次可积且指数小，$\int\Delta_X^+dm$ 有限 | 未排正的回归读数 |
 | [奇部的参数 Green 公式](ray/green.md) | 02 全偶首项与回归平衡、质量参照。回归测度可无限。式 (1)–(6) 将奇部非负差的积分换成 $-2\Re\langle W,(1-e^{-\Lambda})\Lambda^{-2}\mathscr R(1)N_1\rangle$ 的绝对可积配对 | 若 C 失败则严格正，缺逆向符号 |
-| [应力余弦判据](ray/neumann.md) | 02 应力射线、余弦支撑、内部型及图稠密性，t16w 旋转上支撑。式 (1) 每切线非负，单点等号给全余弦交织，旋转一次得奇部全等号及 $Z_X=0$ | 未给单点等号，未从 $Z_X=0$ 反推单条迹消失 |
+| [应力余弦判据](ray/neumann.md) | 02 应力射线、余弦支撑、内部型及图稠密性，t16w 旋转上支撑。式 (1) 每切线非负，单点等号给全余弦交织，旋转一次得奇部全等号及 $Z_X=0$ | 逐条反向已由 [center (1)](ray/center.md) 补足。未迫使单点等号 |
 | [零参数奇剪切的变分式](ray/impedance.md) | 全偶余幂给 $W=J_w[1/M]$ 的局部存在。$\Delta_X(p)=2p\|e^{-p\Lambda}W\|^2-p A_p\ge0$，一次取等当且仅当正长度 $Z_X=0$ (1)–(5) | 候选，需反向比较 |
 | [一槽为迹](ray/scalar.md) | (1)–(6) 单位置密度与真剪切谱的 Laplace 积分，$Z$ 端点系数有 $1+d(q)$ | 候选，$p=0$ 直接用分离式 |
 | [正长度角矩](ray/moment.md) | 去掉全偶首项后逐条切线 $Z$ 的无量纲位置矩可严格超过 $5/2$，可能无穷的指定测度积分后严格超过 $9/4$ (1)–(5) | 候选，无角联络域假设 |
