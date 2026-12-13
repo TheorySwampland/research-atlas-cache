@@ -156,6 +156,10 @@
 
 91. [两面权 (1)–(3)](seed-polymer.md)及[正交空间的连通矩阵 (1)–(4)](connected-matrix.md)给大时间实际转移的一份精确表示，冗余只在零谱。连通项按覆盖胞数有指数衰减的 Hilbert–Schmidt 上盖。此处占用胞数没有物理粒子数解释。
 
+92. [连续平移与真实动量 (1)–(4)](shifted-layer.md)、[两组分离及模紧性 (1)–(4)](split-symbol.md)把连通传递和各组总动量相接。[欧氏旋转的测试 (1)–(4)](boost-test.md)给局部向量的质量测度关于动量的总变差光滑性。
+
+93. [每个动量 (1)–(3)](all-fiber.md)证明每个真实动量分支和完整扇区有相同的质量谱测度类，含嵌入能级的压缩速度。由[两种本质谱 (1)](essential.md)，在固定真动量 $p$，非真空偶、奇的本质能谱分别从 $\sqrt{4m^2+|p|^2},\sqrt{9m^2+|p|^2}$ 开始直至无穷。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
