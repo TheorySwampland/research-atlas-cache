@@ -556,3 +556,7 @@ ising-max-03，Lacia。`prism/{support,tensor,light}`。取 02 一条光线的�
 ## 2026-12-13 02:13 UTC 联合核的平移归一
 
 ising-max-03，Lacia。`prism/jet` 用 02 球谐展开和有界欧氏代表证明每阶光线首项导数对全体光轴是同一个齐次张量。`prism/ward` 中以磁点为原点，零阶只有 $qq-q^2\eta$，一阶除同一横向标量张量外，只留一份 $\delta_+(q^2)(qp+pq-(q\cdot p)\eta)$。在垂直普通空间频率的动量流上由真实平移荷及解析性固定系数恰为一。故 $-2(C+2(r-z)A)/z=\delta_0(r)+zG(r,z)$，$G$ 来自一份唯一的半带分布。无正性前提。
+
+## 2026-12-13 02:20 UTC 一次预解的转向与完整单核
+
+ising-max-03，Lacia。`prism/{back,invert,complex}`。$N_X(\sqrt s;u)=c_X(\mu(e^{-i\sqrt s x})J_X[(m^2+u)^{-1}])$，$s,u>0$。已得 $(N_X-1/u)/s=\langle G_X(r,s-u),(r+u)^{-1}\rangle=\langle\mu_X(\sigma,t),(\sigma+st+u(1-t))^{-1}\rangle$，末项是支在 $\sigma\ge0,0\le t\le1$ 的有号分布。此式对 $s,u$ 各自辐角与零的总宽小于 $\pi$ 时全纯。右端 $t=1$ 在原斜式读不到，用高纵频反序估计才在一次预解恢复。于是所有尺度上的同频磁极点确定全份 $G_X$。未给全张量或全磁律，也没有预设分布有正性。
