@@ -894,3 +894,11 @@ $$
                   \int e^{-(R^2-1)m^2/(2j)}\,d\rho_X(m).
 $$
 内移一点和相切同一小片的投影，分别给这一相对下、上盖。与 t13y [薄层预测](../../../../../research-task/task/research-swarm/ising/review/uniqueness/tangent.md) 衔接，已报 t13y。上述结论均为所引候选前提下的推导。$R>1$ 固定时尚无此相对渐近，也未得 C。
+
+## 半盒、短时间和更远的质量窗
+
+[余弦窗 (1)–(4)](turn/cosine.md)（f44c31d3）用 $\int b(s)\cos(s\sqrt{z+\lambda^2 z^2})ds$，将 medium 的相对渐近扩大到 $j(R-1)\to\infty,\ \sqrt j(R-1)=o(\log j)$。支撑长度 $\eta$ 的实时间窗在正轴逼近热乘子，只付 $\exp(C/\eta)$。
+
+[过去半盒 (1)–(4)](turn/past.md)（44e9a0d4，02 beam/exterior Git blob 5808a8da）在 02 多盒的单盒坐标，取 $Z^-=(A_e a_{y'})(w)/a_{y'}(w)$。只读后方半壳和零时方片，即在紧接的真面精确投出 $A\Omega$，不需要前方缓冲。读数按二次范数付 $C\|A\|$。对时间反演满足 $\mathsf C A^*\mathsf C=A$ 的元，逐质量配对可直接在零面计算。
+
+[全距 (1)–(7)](turn/range.md)（01ce542f）由此将每个角阶的下界提高到 $c_j\gtrsim\sqrt n/h_X(M_0)$，其中 $M_0=n^{3/4}/\sqrt{\log(2+n)}$。outer 的所有半径下盖和线性预测占比中也把 $n^{7/8}$ 换成 $M_0$。制备中两腿截断费用为 $o(1/\sqrt N)$，故同一内读数仍能供所有 $T=o(M_0)$。未达 $\sqrt n$ 带，完整 C 待证。仍为所引上游下候选。

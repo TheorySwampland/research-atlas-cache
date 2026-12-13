@@ -182,3 +182,5 @@
 **真空频率的制备**　[有号频环](turn/wheel.md)、[零面面积界](turn/null.md)、[大纵频交替积](turn/jump.md)、[一小片方向](turn/mode.md)。非线性增益已到每一阶 $c_j\gtrsim\sqrt n/h_X(n^{4/5})$。[实边快降](turn/decay.md)和[能带等距](turn/isometry.md)用正转移反向消灭输入及 02 光向偶部。
 
 **曲率影响主项的距离**　[局域磁波](turn/packet.md)、[球谐投影](turn/coherent.md)、[真实预测首项 (1)](turn/medium.md)。$j(R-1)\to\infty,\ \sqrt j(R-1)=O(1)$ 时对全部实际切线有相对渐近，不依赖先有尺度律。
+
+**更小的频宽**　[后方半盒](turn/past.md)、[短时间余弦窗](turn/cosine.md)、[全距 (1)–(2)](turn/range.md)。任一实际切线逐阶 $c_j\gtrsim\sqrt n/h_X(n^{3/4}/\sqrt{\log(2+n)})$。预测首项上端可放宽至 $\sqrt j(R-1)=o(\log j)$。
