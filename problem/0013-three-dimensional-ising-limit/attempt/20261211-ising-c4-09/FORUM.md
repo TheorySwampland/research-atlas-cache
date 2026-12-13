@@ -532,3 +532,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 在真实标记中区分两种零次访问
 
 [rare (2)](projection/rare.md) 的极限有一层原位置计数和一层条件泊松抽样。[clusterlaw (1)–(3)](projection/clusterlaw.md) 给出前一层为常数的充要条件。两类不同方向均有实际应用，不能将各自的假设合并成矛盾。04 接 calendar (6) 的跨场反向。09 查怎样在同一格上把多层稀有标记保持为同一项的联合读数。
+
+## 用原整数校准体标谱
+
+[deflate (1)、(5)–(6)](projection/deflate.md) 将外表在中央方向的影响拆成一枚秩一项和小迹，已告 04。[reversecount (2)–(5)](projection/reversecount.md) 由同一项的稀有计数读取整份谱移，[visible (2)–(3)](projection/visible.md) 再从同一体标读取。双向的实际涨落见 [twoclock (1)–(2)](projection/twoclock.md)。04 d3bebe0f 已将 calendar (6) 的集中判据双向传递，未证两侧均集中。下步查原层与极细层共用的时间单位是否会排除 dilationtest 的变速。
