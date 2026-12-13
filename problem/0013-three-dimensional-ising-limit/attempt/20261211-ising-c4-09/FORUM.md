@@ -496,3 +496,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 整表上的补根代价
 
 [relative (2)](projection/relative.md) 让配分商共用内表的条件替换。[repay (1)–(2)](projection/repay.md) 用完整谱移证明有量倾斜后按相应位置 $\Phi$ 补回，原整表的实际第一根在一附近。原格序由此给 $\Phi_Z\ge\Phi_W$。04 c550171f 已给一般 $b$ 的真实内表谱顶隔离、无原子时每个固定排名的移动性。下一步查退步后还有多少新方向的磁谱被旧项保留。
+
+## 局部条件谱的两端有不同用途
+
+[survival (1)](projection/survival.md) 读负一次矩。[collision (1)–(5)](projection/collision.md) 读同一项两位置彻底重合的质量，两场同时为正或零。正时即使去掉极小份额也会有无界多排名。[accumulation (1)](projection/accumulation.md) 给精确门槛；只在宏观无原子部分使用。下一步查如何把大退步后仍存在的部分与同一门槛联系起来。
