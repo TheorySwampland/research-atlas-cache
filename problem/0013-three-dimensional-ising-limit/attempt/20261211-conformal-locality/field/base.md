@@ -97,4 +97,4 @@ $P_t$ 为截至 $t$ 的似然。任意实场下 $C_t$ 正半定且由逐项 DSS 
 [overlap]: ../../20261211-tangent-uniqueness/core/selection.md
 [vertical]: ../../20261211-tangent-uniqueness/harnack/antisymmetric.md
 [rotation]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
-[lean]: https://github.com/ACACIA0047/ising-3d-scaling-limit-lean/blob/b1e4cacaa8ae182d67aa25ebf55dbb902ebffd5c/research/nonzero-qft/output/README.md
+[lean]: https://github.com/ACACIA0047/three-dimensional-ising--lean/blob/b1e4cacaa8ae182d67aa25ebf55dbb902ebffd5c/research/nonzero-qft/output/README.md

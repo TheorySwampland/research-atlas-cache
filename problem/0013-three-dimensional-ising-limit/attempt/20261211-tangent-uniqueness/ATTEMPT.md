@@ -140,4 +140,4 @@ $d$ 是在紧族上刻画弱收敛的度量。常数对整数 $k\ge1$ 一致。�
 
 ## 与形式化的边界
 
-QFT comparator 的 [A、B](https://github.com/ACACIA0047/ising-3d-scaling-limit-lean/blob/b1e4cacaa8ae182d67aa25ebf55dbb902ebffd5c/research/nonzero-qft/output/NONGAUSSIAN.md) 给出存在子列。B 的易感率输入是 $\chi_r^2/r^{3+\delta}$ 对某个 $\delta>0$ 无界。它本身不包含这里的全尺度比值。固定探针下的全网格紧性、矩传递、换单位和任意两条收敛子列给出同一律共同蕴涵 C，最后一项是本次核心目标。
+QFT comparator 的 [A、B](https://github.com/ACACIA0047/three-dimensional-ising--lean/blob/b1e4cacaa8ae182d67aa25ebf55dbb902ebffd5c/research/nonzero-qft/output/NONGAUSSIAN.md) 给出存在子列。B 的易感率输入是 $\chi_r^2/r^{3+\delta}$ 对某个 $\delta>0$ 无界。它本身不包含这里的全尺度比值。固定探针下的全网格紧性、矩传递、换单位和任意两条收敛子列给出同一律共同蕴涵 C，最后一项是本次核心目标。

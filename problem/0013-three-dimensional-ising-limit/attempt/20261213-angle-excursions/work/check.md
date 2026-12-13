@@ -4,7 +4,7 @@
 
 ## A、B 与 C
 
-[原题 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 要求沿全部正实格距收敛，含全部混合矩。对换过确定性正归一化的任意非零弱子列极限，还要求只差一个正常数。[已核的场极限定理](https://github.com/ACACIA0047/ising-3d-scaling-limit-lean/blob/90bf29fe63ea8bdc8c07896cf9082d7ee2d4be45/research/positive-fourth-lean/output/PositiveFourth.lean#L14-L39)给出选定的同一整数倒数子列，含每个非零非负测试的严格负四阶累积量和一组分离四点。没有许诺任意二幂子列。
+[原题 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 要求沿全部正实格距收敛，含全部混合矩。对换过确定性正归一化的任意非零弱子列极限，还要求只差一个正常数。[已核的场极限定理](https://github.com/ACACIA0047/three-dimensional-ising--lean/blob/90bf29fe63ea8bdc8c07896cf9082d7ee2d4be45/research/positive-fourth-lean/output/PositiveFourth.lean#L14-L39)给出选定的同一整数倒数子列，含每个非零非负测试的严格负四阶累积量和一组分离四点。没有许诺任意二幂子列。
 
 “反射正性、GKS 和 Lebowitz 就够做非高斯”漏掉了严格性。高斯 Wick 配对正好使四阶亏损为零。[非高斯稿引言](https://github.com/ACACIA0047/research-release/blob/b00ff674c112bf36484592ea7f7bc4cb231b1fae/paper/ising/zh/tex/zh/intro.tex)说明为什么需要选取易感率记录尺度，并用折叠流与能量估计在同一列保留正的亏损。
 

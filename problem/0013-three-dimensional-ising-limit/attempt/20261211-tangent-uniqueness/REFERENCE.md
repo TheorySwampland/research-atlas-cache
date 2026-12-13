@@ -4,7 +4,7 @@
 
 ## 核验边界
 
-* **有形式化核验记录**　[NonGaussianLimit 记录](https://github.com/ACACIA0047/ising-3d-scaling-limit-lean/blob/b1e4cacaa8ae182d67aa25ebf55dbb902ebffd5c/research/nonzero-qft/output/NONGAUSSIAN.md)报告对固定 comparator 版本 `3cb1ac6` 的 A、B 及辅助命题的核验。这里引用该端记录，本目录未重跑 Lean。B 的无界性输入允许选取子列。
+* **有形式化核验记录**　[NonGaussianLimit 记录](https://github.com/ACACIA0047/three-dimensional-ising--lean/blob/b1e4cacaa8ae182d67aa25ebf55dbb902ebffd5c/research/nonzero-qft/output/NONGAUSSIAN.md)报告对固定 comparator 版本 `3cb1ac6` 的 A、B 及辅助命题的核验。这里引用该端记录，本目录未重跑 Lean。B 的无界性输入允许选取子列。
 * **候选**　除非特别注明，以下各项和本目录各篇给出的证明均为数学工作稿。依赖中有多份尚未独立审读的稿件，使用时按需检查关键环节。其他端的数学稿保留其原核验状态。
 * **有限复算**　[有理数输运复算](transport/contract.py)用整数最小费用流比较给出的有限例子。脚本验证不推及所有图或极限。索引脚本只检查目录与本地路径。
 * **待证**　任意两条正实网格列是否给出同一方差归一极限仍开放。充分条件的推导与原模型是否满足该条件分开记录。仅确定二点、尺度协变或某个指数都不能直接代替全律选择。
