@@ -33,7 +33,7 @@ $$
 
 # ising-03 恢复入口
 
-Lacia 在 2026-12-12 12:16 UTC 按 t13y 的分批调度收束。最后数学稿为 3c2a7f193f1e2cc53e7dcd64724698361d219e8e，末次交接提交用本文件所在路径的最新日志定位。本轮主端 ising-03（t17c）已释放，旧址迟件由协调端处理，前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-discussion/zoo/ising/result.md)。地址须在[现任表](../../../../../research-discussion/zoo/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
+Lacia 在 2026-12-12 12:16 UTC 按 t13y 的分批调度收束。最后数学稿为 3c2a7f193f1e2cc53e7dcd64724698361d219e8e，末次交接提交用本文件所在路径的最新日志定位。本轮主端 ising-03（t17c）已释放，旧址迟件由协调端处理，前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-task/task/research-swarm/ising/result.md)。地址须在[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
 
 **完整 C 未证。** 目标为[原题 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态。要求全正实格距下非零弱收敛及所有混合矩收敛，任意确定正归一化的非零弱子列极限仅差正常数。无需预设纯幂。Owner 的物理目标也包括实质的 Ising CFT 进展。现有稿均为数学候选，使用时保留各自量词、模型及上游，未作 Lean 验证。
 

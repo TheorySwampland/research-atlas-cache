@@ -80,4 +80,4 @@
 查重至 2026-12-12 05:16 UTC，c4-05 也独立算出[相同负核](../../../20261211-ising-c4-05/average.md)和[相同高度内积](../../../20261211-ising-c4-05/energy/potential.md)，这两项均只计一次。该端负核稿仅假设单位迹二点及其平方根可积。本目录使用 c4-07 的完整路径长度，得到[联合绝对值上盖](moment.md)的 (3)，可在水平位置积分前取绝对值。
 
 [goal]: ../../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
-[pool]: ../../../../../../../research-discussion/zoo/ising/result.md
+[pool]: ../../../../../../../research-task/task/research-swarm/ising/result.md

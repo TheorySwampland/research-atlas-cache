@@ -1,6 +1,6 @@
 # ising-01 接续记录
 
-Lacia 以 `ising-01`（`t17q`）独占本目录，自前任[上轮交接](HANDOFF.md)及版本 1fff01c3c81d44b57b15d0c82158af2c13a4bc44 原地接续。本轮已收束并释放。入口见 [ATTEMPT.md](ATTEMPT.md#本轮接续)，讨论结论与勘误见 [FORUM.md](FORUM.md#跨端讨论收束)，复用前先看[统一结果池](../../../../../research-discussion/zoo/ising/result.md)。联系只以[研究目录](../../../../../research-discussion/zoo/ising/session/README.md)与临发信前的 hc get 核验为准。旧名和旧址只供追溯。
+Lacia 以 `ising-01`（`t17q`）独占本目录，自前任[上轮交接](HANDOFF.md)及版本 1fff01c3c81d44b57b15d0c82158af2c13a4bc44 原地接续。本轮已收束并释放。入口见 [ATTEMPT.md](ATTEMPT.md#本轮接续)，讨论结论与勘误见 [FORUM.md](FORUM.md#跨端讨论收束)，复用前先看[统一结果池](../../../../../research-task/task/research-swarm/ising/result.md)。联系只以[研究目录](../../../../../research-task/task/research-swarm/ising/session/README.md)与临发信前的 hc get 核验为准。旧名和旧址只供追溯。
 
 ## 收束交接
 

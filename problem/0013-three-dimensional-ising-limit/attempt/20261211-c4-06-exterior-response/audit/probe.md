@@ -4,7 +4,7 @@
 
 ## 检出
 
-固定中心单位立方 $Q$，取一枚实际计算切线 $Z$，在某个非负 $f\in C_c^\infty(Q)$ 上有 $\kappa_4(Z(f))<0$。只需有这样一枚切线及窗，见[正窗第四累积量的复用入口](../../../../../../research-discussion/zoo/ising/result.md#positive-fourth)，必要时固定换单位。计算模型是全空间 $W+\lambda Z$，$\lambda>0$。$M_{\lambda,L}(x;y)$ 表只在 $D_L=(-L,L)^3$ 读 $y$ 时模型对 $Z(x)$ 的后验均值。
+固定中心单位立方 $Q$，取一枚实际计算切线 $Z$，在某个非负 $f\in C_c^\infty(Q)$ 上有 $\kappa_4(Z(f))<0$。只需有这样一枚切线及窗，见[正窗第四累积量的复用入口](../../../../../../research-task/task/research-swarm/ising/result.md#positive-fourth)，必要时固定换单位。计算模型是全空间 $W+\lambda Z$，$\lambda>0$。$M_{\lambda,L}(x;y)$ 表只在 $D_L=(-L,L)^3$ 读 $y$ 时模型对 $Z(x)$ 的后验均值。
 
 另取任意实际真场 $X$ 和 t13w [周期稿](../../20261211-scale-rigidity/mirror/cycle.md) 的 $H\in\mathcal N_X$。真输入只在 $E\subset Q$ 上有信号，别处为纯白噪，定义
 $$

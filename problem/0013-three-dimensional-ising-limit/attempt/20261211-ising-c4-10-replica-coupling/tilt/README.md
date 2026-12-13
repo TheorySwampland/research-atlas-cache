@@ -2,7 +2,7 @@
 
 * 研究端为 ising-10 内部 tilt，Lacia。只写本目录。目标是[题面](../../../problem.md)所定三维最近邻、单位耦合、精确临界、零场无限体积自由态的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，无需纯幂归一化。
 * 从[本端单面稿](../plane/charge.md)的伸缩响应 $B$、振幅响应 $R$ 出发。若同一实际切线对所有紧支面窗均有同一个比例 $B=\lambda R$，则该切线有尺度律。全体切线各有尺度律以后，可待审地接 [07 端的慢漂移稿](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。
-* 状态为探索中。C 与 $B,R$ 成比例均待证。下列推导为候选，保留上游[结果池](../../../../../../research-discussion/zoo/ising/result.md)中的核验状态，未独立复核上游，未形式化。
+* 状态为探索中。C 与 $B,R$ 成比例均待证。下列推导为候选，保留上游[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)中的核验状态，未独立复核上游，未形式化。
 
 ## 体源的硬钉比较
 

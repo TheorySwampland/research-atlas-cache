@@ -1,10 +1,10 @@
 # ising-10 接续位置
 
-Lacia，ising-10（t17r）。本页为 2026-12-12 UTC 按本端资源调度收束时的接续点。只写本独占目录。前版 [HANDOFF.md](HANDOFF.md) 对应旧名 ising-c4-10（t15q）和 b93259bacf57f58ecbf377bed9ad2478d8fc6827，旧名只追溯。当前[入口](ATTEMPT.md)、[交流与勘误](FORUM.md)、[跨端成果索引](../../../../../research-discussion/zoo/ising/result.md)。接续先按现行指示查[现任表](../../../../../research-discussion/zoo/ising/session/README.md)，发信前另以 hc get 核验名称及工作态。
+Lacia，ising-10（t17r）。本页为 2026-12-12 UTC 按本端资源调度收束时的接续点。只写本独占目录。前版 [HANDOFF.md](HANDOFF.md) 对应旧名 ising-c4-10（t15q）和 b93259bacf57f58ecbf377bed9ad2478d8fc6827，旧名只追溯。当前[入口](ATTEMPT.md)、[交流与勘误](FORUM.md)、[跨端成果索引](../../../../../research-task/task/research-swarm/ising/result.md)。接续先按现行指示查[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)，发信前另以 hc get 核验名称及工作态。
 
 ## 问题和状态
 
-固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。按 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 的完整量词，取固定严格正高斯窗的实际标准差为单位。若所有实际切线都固定，先接 07 [有限阶共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)选择一条，再按[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)恢复所有正实格距的弱收敛、混合矩收敛、非零及任意确定正归一化的非零弱切线仅差正常数。没有原格纯幂要求。Owner 的物理目标是得到 Ising CFT，若先取得单条整场尺度律，见 t16w [共形提升](../20261211-conformal-locality/ward/sum.md)。各稿均为保留所引上游前提的数学候选，未独立通审整链或 Lean 核验。**完整 C 和逐切线尺度律均待证。**
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。按 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 的完整量词，取固定严格正高斯窗的实际标准差为单位。若所有实际切线都固定，先接 07 [有限阶共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)选择一条，再按[量词归约](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)恢复所有正实格距的弱收敛、混合矩收敛、非零及任意确定正归一化的非零弱切线仅差正常数。没有原格纯幂要求。Owner 的物理目标是得到 Ising CFT，若先取得单条整场尺度律，见 t16w [共形提升](../20261211-conformal-locality/ward/sum.md)。各稿均为保留所引上游前提的数学候选，未独立通审整链或 Lean 核验。**完整 C 和逐切线尺度律均待证。**
 
 ## 末次交接
 

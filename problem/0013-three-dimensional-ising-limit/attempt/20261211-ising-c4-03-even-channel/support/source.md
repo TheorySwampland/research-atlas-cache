@@ -127,4 +127,4 @@ $$
 
 (5) 使每个 $c$ 上 $p_c(X,s)-2c$ 的符号只可由负变正。因为与之同号的是严格递增的 $(e^{-2cs}U_c(s))'$。若 $s_1<s_2$，选 $s$ 在两者之间。由两个端点的异号性，有某个 $c$ 在该 $s$ 满足 $p_c(X,s)-2c=0$。故在 $s_1,s_2$ 对应的符号严格相反，在 $c$ 的一个邻域上仍然如此。因此 $F(\sigma_{-s}X)$ 对 $s$ 严格递增，沿通常正向轨道则严格递减。
 
-最后取 $\int_0^1 F(\sigma_t X)dt$。它有界连续，沿轨导数为 $F(\sigma_1 X)-F(X)$，在每枚非固定切线上严格负。若有非固定切线，由 02 端点平衡的单侧版本，在非固定集上的一份非零回归测度下此导数可积且积分必须为零，矛盾。故所有实际切线固定。再按 07 [固定点集排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[题面量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得完整 C。
+最后取 $\int_0^1 F(\sigma_t X)dt$。它有界连续，沿轨导数为 $F(\sigma_1 X)-F(X)$，在每枚非固定切线上严格负。若有非固定切线，由 02 端点平衡的单侧版本，在非固定集上的一份非零回归测度下此导数可积且积分必须为零，矛盾。故所有实际切线固定。再按 07 [固定点集排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[题面量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得完整 C。

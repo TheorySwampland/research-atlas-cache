@@ -6,7 +6,7 @@ Lacia 在 2026-12-11 晚（PST）按 Owner 经 t13y 转达的要求收束 codex4
 
 题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。[Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 待证。要沿全部正实格距以一种确定正归一化得到非零场律和全部混合矩收敛，且任意确定正单位下的非零弱子列极限仅差正常数。不要求纯幂归一化。本轮无完整唯一性证明，不进入 Lean。
 
-先查 [复用入口](../../../../../research-discussion/zoo/ising/result.md)、[唯一性量词](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md) 和本端 [ATTEMPT](ATTEMPT.md)、[FORUM](FORUM.md)。本端入口是分批索引，同题材以较后条目的进度为准。有限自旋表恒等式有直接证明。涉及实际切线的结果采用各文链接的候选上游，未作全链复审或形式化。主要依赖 t13s 的全尺度磁幂、混合、奇投影、开壳分隔及白报告，t13t 的欧氏性与局部微分。由每条切线各有尺度律到整条原格列选定一个场律，另依赖 07 端 [有限阶共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md) 和 [轨道长度](../20261211-ising-c4-07-radial-comparison/drift/length.md) 的消漂候选链。
+先查 [复用入口](../../../../../research-task/task/research-swarm/ising/result.md)、[唯一性量词](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md) 和本端 [ATTEMPT](ATTEMPT.md)、[FORUM](FORUM.md)。本端入口是分批索引，同题材以较后条目的进度为准。有限自旋表恒等式有直接证明。涉及实际切线的结果采用各文链接的候选上游，未作全链复审或形式化。主要依赖 t13s 的全尺度磁幂、混合、奇投影、开壳分隔及白报告，t13t 的欧氏性与局部微分。由每条切线各有尺度律到整条原格列选定一个场律，另依赖 07 端 [有限阶共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md) 和 [轨道长度](../20261211-ising-c4-07-radial-comparison/drift/length.md) 的消漂候选链。
 
 ## 下一步可从三处选择
 

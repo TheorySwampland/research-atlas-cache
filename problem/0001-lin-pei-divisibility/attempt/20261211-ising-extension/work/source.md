@@ -19,7 +19,7 @@
 * [登记](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/lin-pei-1/status.toml)和[复核](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/lin-pei-1/review.md)均保留部分结论。[首个单元](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/output/result.md)所记内部通过的结果包括全部 framed VOA、$V_1$ 有级别 1 或 2 的单因子和若干非 framed 族。任意单因子级别 $k$ 有 $24\mid kD$。对准初级的单个 Ising 向量，部分能量迹给 $3\mid D$。含 $U_{3A}$ 的适当嵌入已有 $12\mid D$。不重复逐族验证。
 * [第三个单元](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/output/result.md)的算术特化、整数模型与有限精度商保留了原迹，但商的整对偶缝合尚缺。全亏格二 Fourier 系数整性有实际反例。所选二次量为 $\mathcal T_2=nD^2/12$，其普遍整性未证明。后期推导多由作者自核，不能整体标作独立通过。
 * 2026-12-05 [同题记录](../../20261205-marked-isogeny-trace/ATTEMPT.md)（aaaadc042e20933ddd242fac1866bc005fe34598）证明允许多项式格包含在真实特征标整张成中。原题要的是反向包含。其[构造](../../20261205-marked-isogeny-trace/work/virtual-character.md)中的实际循环置换 orbifold 公式可复用。
-* 启动时查看研究讨论仓 zoo/atlas/STATUS.state.md 的本题行，状态从启动核对更新为在研，端为 t149。zoo/lean/screen/algebra.md 在启动后出现，已复查其第 1 题与上游筛查，读取时 SHA-256 为 c24e596a5e5d36ce0da216312debdd8af55ae8baf2fb55ad478b6a7eba79499a。该记录放行一般情形。
+* 启动时查看research-task 的 task/research-swarm/atlas/STATUS.state.md 的本题行，状态从启动核对更新为在研，端为 t149。task/research-swarm/lean/screen/algebra.md 在启动后出现，已复查其第 1 题与上游筛查，读取时 SHA-256 为 c24e596a5e5d36ce0da216312debdd8af55ae8baf2fb55ad478b6a7eba79499a。该记录放行一般情形。
 
 ## 公开结果
 

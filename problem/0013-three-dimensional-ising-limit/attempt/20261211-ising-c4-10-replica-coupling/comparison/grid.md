@@ -49,7 +49,7 @@ $$
 
 末端真实磁窗的误差如[三窗 (11)](power.md)，另有固定窗的格胞 $O_g(1/R)$ 误差。这些误差对 $k$ 一致。若不能对所有充分大的 $R$ 统一选定有限检出表，可依次排除一个可数稠密测试集的前 $j$ 项，令各自配对小于 $1/j$。沿反例列抽取两格距各自的切线和两末端归一振幅，极限满足 $d(\mu,\nu)\ge\delta$ 且两振幅最大值为一。与[三次稿的正弦检出](cubic.md)矛盾。取足够大的紧域容纳这些末窗与全部累计位移，得 (2)。
 
-若 (3) 只在 $R_j\to\infty$ 上成立，仍有 $\sup_k d(\mu_{R_j},\mu_{kR_j})\to0$。固定 $j$，对任一实现某条切线的实半径列，取最接近的 $R_j$ 整倍数，相对变化趋零，由[原格窗的连续性](../../20261211-tangent-uniqueness/transport/mesh.md)得同一切线。故所有切线到 $\mu_{R_j}$ 的距离一致趋零。最后按[复评](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得到全部正网格律、全部混合矩和任意正单位的非零弱切线陈述。
+若 (3) 只在 $R_j\to\infty$ 上成立，仍有 $\sup_k d(\mu_{R_j},\mu_{kR_j})\to0$。固定 $j$，对任一实现某条切线的实半径列，取最接近的 $R_j$ 整倍数，相对变化趋零，由[原格窗的连续性](../../20261211-tangent-uniqueness/transport/mesh.md)得同一切线。故所有切线到 $\mu_{R_j}$ 的距离一致趋零。最后按[复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得到全部正网格律、全部混合矩和任意正单位的非零弱切线陈述。
 
 ## 有限维对偶
 

@@ -1,6 +1,6 @@
 # 等差对角线上的有限阶格差
 
-**候选，待复核。** 用[共同点表 (7)–(8)](pair.md)、[一致实解析 (1)–(4)](analytic.md)、[原格单坐标差分 (4)–(5)](step.md#原格单坐标的两阶差分)、t16w [格差的 Fourier 论证](../../20261211-conformal-locality/fold/difference.md)及其上游。得到 C 仍需 07 端[消漂](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。双向结论另用 07 端[强版不变测度 (1)–(2)](../../20261211-ising-c4-07-radial-comparison/orbit/average.md)。
+**候选，待复核。** 用[共同点表 (7)–(8)](pair.md)、[一致实解析 (1)–(4)](analytic.md)、[原格单坐标差分 (4)–(5)](step.md#原格单坐标的两阶差分)、t16w [格差的 Fourier 论证](../../20261211-conformal-locality/fold/difference.md)及其上游。得到 C 仍需 07 端[消漂](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。双向结论另用 07 端[强版不变测度 (1)–(2)](../../20261211-ising-c4-07-radial-comparison/orbit/average.md)。
 
 ## 格上读数
 

@@ -58,4 +58,4 @@ $$
 
 ## 复核对应
 
-只读核对了 `research-discussion/zoo/lean/review/ade-physical.md` 和 `ade-algebra.md`，启动核对时 Git blob 分别为 `ba8ef2209caa05fb57de67aa16f82286ef50a5be`、`fd29e1e6484687af80f0b27015aa28a0b7f171e5`。物理复核给出的 $e^{-t^2/r^2}$ 检验正确，旧[两步匹配](split.md)若无共同壳界，不能排除这种换序问题。此处没有沿开室趋墙，没有同室到所有墙的武断认同，也不调用[常值检验](parallel.md)。直接在每面墙作单次匹配后，(1) 是在两张**不同**映射之间的纯代数比较。代数复核中的权一消失在上述假设中已明列，Miura 定理可另作核对。
+只读核对了 `research-task/task/research-swarm/lean/review/ade-physical.md` 和 `ade-algebra.md`，启动核对时 Git blob 分别为 `ba8ef2209caa05fb57de67aa16f82286ef50a5be`、`fd29e1e6484687af80f0b27015aa28a0b7f171e5`。物理复核给出的 $e^{-t^2/r^2}$ 检验正确，旧[两步匹配](split.md)若无共同壳界，不能排除这种换序问题。此处没有沿开室趋墙，没有同室到所有墙的武断认同，也不调用[常值检验](parallel.md)。直接在每面墙作单次匹配后，(1) 是在两张**不同**映射之间的纯代数比较。代数复核中的权一消失在上述假设中已明列，Miura 定理可另作核对。

@@ -68,7 +68,7 @@ $$
 
 ## 回到全律与反向
 
-第四项下，正高度点随平移和长度换元均为相应二次位置算子的本征向量。由 t16y [正高度点 (3)–(4)](../../../20261211-scale-rigidity/lacunary/pole.md)，t16x [强入口](../../../20261211-ising-kac-fold/generator/strong.md)和[逐槽修正](../../../20261211-ising-kac-fold/generator/velocity.md)，每条实际切线各有尺度律。再用 07 的[慢漂移排除](../../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)和[全量词归约](../../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)，得到完整 C。这里保留 07 端上游假设，未独立核完该长链。
+第四项下，正高度点随平移和长度换元均为相应二次位置算子的本征向量。由 t16y [正高度点 (3)–(4)](../../../20261211-scale-rigidity/lacunary/pole.md)，t16x [强入口](../../../20261211-ising-kac-fold/generator/strong.md)和[逐槽修正](../../../20261211-ising-kac-fold/generator/velocity.md)，每条实际切线各有尺度律。再用 07 的[慢漂移排除](../../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)和[全量词归约](../../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)，得到完整 C。这里保留 07 端上游假设，未独立核完该长链。
 
 反向，C 使唯一归一切线具有尺度律，t16y [正高度点 (5)](../../../20261211-scale-rigidity/lacunary/pole.md)给 $u_r^0$ 是 $B_r$ 的本征向量。该磁点与 $v_r$ 的重叠严格正，由正窗首态重叠和[清洁中转 (2)](../../../20261211-ising-c4-05/relay.md)在同尺度上换点。因此本征值等于 $\lambda_r$，由单重性即第四项。点的刚体公式给第三、二项。
 

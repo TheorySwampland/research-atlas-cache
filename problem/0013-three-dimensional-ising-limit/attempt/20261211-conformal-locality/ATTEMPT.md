@@ -7,11 +7,11 @@
 
 跨端调用请先看[结论、适用范围和版本说明](result.md)及[交流页](FORUM.md)。分支状态见[原格漂移](choice/drift/README.md)、[接缝](choice/seam/README.md)、[平面比较](choice/comparison/README.md)及[正场与形状](choice/magnetic/README.md)。运行 `uv run --no-project python check.py` 可检查本目录内 Markdown 入口可达性、同题相对路径及常用数学定界。检查范围不含定理真伪，写作中的页面可能暂有缺失链接。
 
-这里的尺度协变按 [Comparator D、E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md) 理解。本目录由 t16w（原 t13t）独占。另见 [t16v](../20261211-tangent-uniqueness/ATTEMPT.md)、[t16x](../20261211-ising-kac-fold/ATTEMPT.md)、[t16y](../20261211-scale-rigidity/ATTEMPT.md) 与[跨端汇总](../../../../../research-discussion/zoo/ising/result.md)。
+这里的尺度协变按 [Comparator D、E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md) 理解。本目录由 t16w（原 t13t）独占。另见 [t16v](../20261211-tangent-uniqueness/ATTEMPT.md)、[t16x](../20261211-ising-kac-fold/ATTEMPT.md)、[t16y](../20261211-scale-rigidity/ATTEMPT.md) 与[跨端汇总](../../../../../research-task/task/research-swarm/ising/result.md)。
 
 ## 本轮研究
 
-题面采用[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。选择一份正的确定单位，要求沿全部正实格距弱收敛到非零场且混合矩全收敛。再比较任意正的确定单位下任一非零弱极限，证明只差正常数。后半部和换格距可调用[量词归约](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的相关步骤。
+题面采用[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。选择一份正的确定单位，要求沿全部正实格距弱收敛到非零场且混合矩全收敛。再比较任意正的确定单位下任一非零弱极限，证明只差正常数。后半部和换格距可调用[量词归约](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的相关步骤。
 
 | 入口 | 范围 |
 | --- | --- |

@@ -22,7 +22,7 @@ $$
 $$
 亦可把中项改成 $\sup_{s>0}\max_{f,\pm} R^\Theta_{1,X^{[s]}}(V_{f,\pm})$，只差因子二。可在选表前指定任一有限阶 $l$ 及 $\epsilon>0$，要求每个窗的 $C^l$ 范数和质量不超过 $\epsilon$。不声称对任意预定的单窗成立。有限表的大小和具体窗没有有效数值。
 
-因此在 07 端[有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的候选输入下，以下条件等价于 Comparator C
+因此在 07 端[有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选输入下，以下条件等价于 Comparator C
 $$
        \forall X\ \text{实际归一切线},\qquad
           \max_{f\in\mathcal F,\,\pm}

@@ -2,7 +2,7 @@
 
 **目标**　固定三维立方格点、最近邻单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。须沿全部正格距有非零场律与混合矩极限，并使任意正单位下的非零弱子列极限仅差一个正倍数。这里是[本端](../ATTEMPT.md)的独立子目录。
 
-**状态**　候选数学推导。已手查本目录等式的系数、两种面标记的用途及强弱极限，所引上游未整链核验，无形式化结果。C 待证。按[结果池](../../../../../../research-discussion/zoo/ising/result.md)检索，上游用本端 [跳跃](../mirror/jump.md) 及 [联合入域](../mirror/domain.md)（至 d9a4bd23），07 端 [闭型](../../20261211-ising-c4-07-radial-comparison/shell/form.md) 和 [磁点入口](../../20261211-ising-c4-07-radial-comparison/shell/entrance.md)（e8b92bb7），[传递](../../20261211-ising-c4-07-radial-comparison/shell/transfer.md)（55a268a6），另有各页列明的依赖。
+**状态**　候选数学推导。已手查本目录等式的系数、两种面标记的用途及强弱极限，所引上游未整链核验，无形式化结果。C 待证。按[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)检索，上游用本端 [跳跃](../mirror/jump.md) 及 [联合入域](../mirror/domain.md)（至 d9a4bd23），07 端 [闭型](../../20261211-ising-c4-07-radial-comparison/shell/form.md) 和 [磁点入口](../../20261211-ising-c4-07-radial-comparison/shell/entrance.md)（e8b92bb7），[传递](../../20261211-ising-c4-07-radial-comparison/shell/transfer.md)（55a268a6），另有各页列明的依赖。
 
 **读取顺序**　只核查固定倍窄带时，可由本端 [大推进 (1)、(4)](../mirror/boost.md) 和 05 [变宽窗 (1)](../../20261211-ising-c4-05/action/vary.md) 直接读 [单位置判据](strip.md) 的第一种证明，再接 [条件能量谱](conditional.md)。另从 [穿孔上盖](packing.md) 接 [删带恢复](retain.md) 和 [有限零面段](horizon.md)。这条链不需高阶记录导数。若要同时放大两个位置或测相对坐标，则另外使用 [任意阶精确律](law.md) 的带一枚通量的逼近。
 

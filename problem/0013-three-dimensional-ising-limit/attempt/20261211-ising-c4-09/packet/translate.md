@@ -94,4 +94,4 @@ $$
 [point]: ../../20261211-tangent-uniqueness/field/point-zero.md
 [odd]: ../../20261211-ising-kac-fold/extremal/point.md
 [finite]: jet.md#有限阶足以识别不动轨道
-[unit]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[unit]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md

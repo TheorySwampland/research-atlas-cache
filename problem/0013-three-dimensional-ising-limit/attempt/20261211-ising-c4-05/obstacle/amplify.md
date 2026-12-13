@@ -1,6 +1,6 @@
 # 悬浮正钉的最深点响应可把场律差别放大到指数级
 
-**条件证明，Comparator C 的等价判据。** 允许零层的正壁上方有悬浮的正硬钉盒，盒下方不接柱。用[两洞的反向投影](pair.md)、[中心片稿 (4)](disk.md)、[局部平壁 (2)、(4)](../edge/flat.md)、[柱并稿 (1)、(3)](../hull.md)，以及 t13v 的[有序投影 (1)](../../20261211-ising-kac-fold/extremal/order.md)、[同尺寸盒的场律识别 (1)–(7)](../../20261211-ising-kac-fold/extremal/capacity.md)与 t13s 的[固定正盒极限 (1)](../../20261211-tangent-uniqueness/box/fixed.md)。最后从方差归一化切线唯一性到 C 用[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。
+**条件证明，Comparator C 的等价判据。** 允许零层的正壁上方有悬浮的正硬钉盒，盒下方不接柱。用[两洞的反向投影](pair.md)、[中心片稿 (4)](disk.md)、[局部平壁 (2)、(4)](../edge/flat.md)、[柱并稿 (1)、(3)](../hull.md)，以及 t13v 的[有序投影 (1)](../../20261211-ising-kac-fold/extremal/order.md)、[同尺寸盒的场律识别 (1)–(7)](../../20261211-ising-kac-fold/extremal/capacity.md)与 t13s 的[固定正盒极限 (1)](../../20261211-tangent-uniqueness/box/fixed.md)。最后从方差归一化切线唯一性到 C 用[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。
 
 ## 几何和读数
 

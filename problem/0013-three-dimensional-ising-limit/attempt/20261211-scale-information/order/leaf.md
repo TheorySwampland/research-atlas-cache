@@ -1,6 +1,6 @@
 # 用全非负的辅助边和三次正向改场比较两种格距
 
-ising-04，Lacia。固定 [题定](../../../problem.md) 的三维最近邻、单位耦合、精确临界、零场、无限体积自由态。采用 [两类胞表 (3)、(8)–(10)](../sewing/comparison.md)、[单胞远腿及条件比较 (4)–(7)](../sewing/determinant.md)、[磁荷恢复 (1)–(5)](../../20261211-tangent-uniqueness/transport/charge.md) 与 [原题量词](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md) 所列候选前提。下文另用 [正场下的磁截断矩阵序](operator.md#磁化截断的单侧上盖)。这里直接比较任意两列，不需要慢漂移结论。
+ising-04，Lacia。固定 [题定](../../../problem.md) 的三维最近邻、单位耦合、精确临界、零场、无限体积自由态。采用 [两类胞表 (3)、(8)–(10)](../sewing/comparison.md)、[单胞远腿及条件比较 (4)–(7)](../sewing/determinant.md)、[磁荷恢复 (1)–(5)](../../20261211-tangent-uniqueness/transport/charge.md) 与 [原题量词](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md) 所列候选前提。下文另用 [正场下的磁截断矩阵序](operator.md#磁化截断的单侧上盖)。这里直接比较任意两列，不需要慢漂移结论。
 
 ## 一个正向配分判据
 

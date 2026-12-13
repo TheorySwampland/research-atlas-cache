@@ -2,7 +2,7 @@
 
 * **研究端**　ising-10（t17r）内部 angle，Lacia。只写本目录，主端维护提交。旧端名仅供追溯。见[本端入口](../ATTEMPT.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场无限体积自由态，证明 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。包括全正实格距弱收敛、全部混合矩收敛、非零性和任意正单位的非零弱切线只差正常数。以正高斯探针真实标准差定单位。
-* **状态**　C 待证。以下为条件数学稿，保留[本端交流页](../FORUM.md)与[共享索引](../../../../../../research-discussion/zoo/ising/result.md)所列候选前件，未独立复核长链，未形式化。未发现需要撤回的版本。前期较弱的下界单列在末节。
+* **状态**　C 待证。以下为条件数学稿，保留[本端交流页](../FORUM.md)与[共享索引](../../../../../../research-task/task/research-swarm/ising/result.md)所列候选前件，未独立复核长链，未形式化。未发现需要撤回的版本。前期较弱的下界单列在末节。
 
 ## 两个时钟
 

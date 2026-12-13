@@ -81,7 +81,7 @@ $$
 故 $(\chi_{8s}-\chi_{4s})/\chi_{4s}\lesssim 1/D_s$。由 $D_{4s}\le4D_s+3$，若 $D_{4s}$ 超过固定大常数，将有 $\chi_{8s}\le(3/2)\chi_{4s}$，继而 $D_{8s}\ge(4/3)D_{4s}$。迭代违反 (1) 的线性下界。故 $D_s$ 有界，$S_{s/2}\le(1-c)S_s$，迭代得 (4) 第一式。取固定大 $L$ 使 $\chi_{Ls}\ge2\chi_s$，以 (1) 对外壳求和得 $\chi_s\lesssim s^3 q(s)$。固定倍率的比较及其余各式随之成立。
 
 [bar]: ../20261211-tangent-uniqueness/paper/barrier.tex
-[kac]: ../../../../../research-discussion/zoo/ising/discussion/kac-result-transfer.zh.md
+[kac]: ../../../../../research-task/task/research-swarm/ising/discussion/kac-result-transfer.zh.md
 [mms]: https://www.ihes.fr/~duminil/publi/2018universality_pfaffian.pdf#page=48
 [dt]: https://arxiv.org/abs/1502.03050
 [dss]: https://arxiv.org/abs/2107.09243

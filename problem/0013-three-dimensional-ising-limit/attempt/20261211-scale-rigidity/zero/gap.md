@@ -89,4 +89,4 @@ C 成立时每个比值都等于一。反之若 C 失败，按[方差规范与�
 [density]: ../../20261211-tangent-uniqueness/field/density.md
 [spectrum]: ../../20261211-tangent-uniqueness/rigidity/spectrum.md
 [ray]: ../../20261211-tangent-uniqueness/field/rayleigh.md
-[summary]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[summary]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md

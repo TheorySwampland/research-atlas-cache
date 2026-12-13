@@ -1,6 +1,6 @@
 # 外有任意正源时的相对奇偶投影
 
-ising-c4-10 内部 tilt。实际磁切线 $X$ 可用任意正常数单位，$K(r)$ 为二点密度，$g(r)=\sqrt{K(r)}$。记 $M(f)=E e^{X(f)}$，$W_f=e^{X(f)}/M(f)$，$q(f)=L_X(f)=\mathcal L_X(W_f)$。本组沿用[单面稿](../plane/charge.md)、[复用入口](../../../../../../research-discussion/zoo/ising/result.md)和本页所列候选输入，未独立核验上游。后续见[双包比较](packet.md)和[伸缩速度](speed.md)。
+ising-c4-10 内部 tilt。实际磁切线 $X$ 可用任意正常数单位，$K(r)$ 为二点密度，$g(r)=\sqrt{K(r)}$。记 $M(f)=E e^{X(f)}$，$W_f=e^{X(f)}/M(f)$，$q(f)=L_X(f)=\mathcal L_X(W_f)$。本组沿用[单面稿](../plane/charge.md)、[复用入口](../../../../../../research-task/task/research-swarm/ising/result.md)和本页所列候选输入，未独立核验上游。后续见[双包比较](packet.md)和[伸缩速度](speed.md)。
 
 ## 真实的外部倾斜
 

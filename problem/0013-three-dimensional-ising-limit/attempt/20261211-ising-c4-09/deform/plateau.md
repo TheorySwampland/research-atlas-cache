@@ -77,4 +77,4 @@ $$
         \frac{H_X(f+\tau_y f)}{Q_X(f+\tau_y f)}
                    =\tfrac12 A_X(y) Q_X(f)(1+o(1)).
 $$
-对 $g$ 同样，取比值再送远得 $Q_X(f)/Q_X(g)=Q_Y(f)/Q_Y(g)$。把 $g$ 换为 $t g$ 后用 $Q_X(tg)/t\to\int g$，即得两磁荷完全相同。按磁荷恢复与[紧性、换单位](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)，得到全部正实格距和任意正单位下的 C。尚缺 (3) 右端。
+对 $g$ 同样，取比值再送远得 $Q_X(f)/Q_X(g)=Q_Y(f)/Q_Y(g)$。把 $g$ 换为 $t g$ 后用 $Q_X(tg)/t\to\int g$，即得两磁荷完全相同。按磁荷恢复与[紧性、换单位](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)，得到全部正实格距和任意正单位下的 C。尚缺 (3) 右端。

@@ -38,7 +38,7 @@ $$
 
 反过来，若 $A_{\mathcal S}$ 恒零，取任意固定的 $X$。所有 $q_X(H)$ 不会全为零。否则由余弦 Taylor 系数和非负窗极化，$N_X=M_X$ 在固定位置对全部避开原点的偶柱多项式成立。平移到任一位置 $z$，然后挖去每枚面窗在 $z$ 的小邻域再恢复，得到位置积分后的相等。$N_X$ 的恢复用删图的完整图 Wick 上盖，$M_X$ 另有 $S_X(z)$ 需与一枚面腿或远腿配对，近对的积分费用 $O(\delta^{2-2\beta})$，故也可恢复。对精确梯度便有 $p_X=d_X$ 恒等，与 10 端[三次非零](../../20261211-ising-c4-10-replica-coupling/plane/opening.md#用三次矩核对系数)及[三近一远缺口](../../20261211-ising-c4-10-replica-coupling/energy/plane.md)矛盾。
 
-于是有实数 $\lambda$ 使 $B_X(H)=\lambda q_X(H)$ 在全部上述余弦成立。沿任一射线只需参数趋零的区间，因为各阶 Taylor 绝对可和，$B_X$ 只额外付一阶导数及至多一次远端配对。非负窗极化给避开原点的全部偶柱多项式。将窗在标记点挖去再恢复对 $B_X$ 也成立，因一阶导数所在位置 $w$ 只有 $|z-w|^2 K_0(z,w)\le C K(|z-w|)$ 的可积奇点，余下删图的面腿只用固定次数 Wick。积分后套在 $\nabla G$ 上，得 $b_X(G)=\lambda(p_X(G)-d_X(G))$。由[10 端单面比例](../../20261211-ising-c4-10-replica-coupling/plane/charge.md#比例与尺度律)，该实际体切线有尺度律。每条实际切线都能由整数半径列给出，故可用上引固定点选择及[量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)完成 (2)。
+于是有实数 $\lambda$ 使 $B_X(H)=\lambda q_X(H)$ 在全部上述余弦成立。沿任一射线只需参数趋零的区间，因为各阶 Taylor 绝对可和，$B_X$ 只额外付一阶导数及至多一次远端配对。非负窗极化给避开原点的全部偶柱多项式。将窗在标记点挖去再恢复对 $B_X$ 也成立，因一阶导数所在位置 $w$ 只有 $|z-w|^2 K_0(z,w)\le C K(|z-w|)$ 的可积奇点，余下删图的面腿只用固定次数 Wick。积分后套在 $\nabla G$ 上，得 $b_X(G)=\lambda(p_X(G)-d_X(G))$。由[10 端单面比例](../../20261211-ising-c4-10-replica-coupling/plane/charge.md#比例与尺度律)，该实际体切线有尺度律。每条实际切线都能由整数半径列给出，故可用上引固定点选择及[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)完成 (2)。
 
 ## 四段算术平均
 

@@ -12,11 +12,11 @@
 
 * [控制面](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/martin-sequence-25) 为 Partial。评估 `review.md` 针对 `6609d35` 和当时工作文件，明确未复核证明。
 * [旧单元最终稿](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/output/report.md) 给出全序列恢复整个正 Mellin 族的鞍点论证、负整数插值、$P_{8,30}/P_{8,36}$ 的全指标证书及直接周期证明。反方向明示未完成。旧稿的三角乘积表明即使只取 $K_5$ 与八面体，跨规模的全称命题也要求 $\log(20\zeta(5))/\log(6\zeta(3))$ 无理。这里先按旧稿结论和论证引用，未据评估将其升为外部复核。
-* [查重状态](https://github.com/ACACIA0047/research-discussion/blob/48635fc7a2c0ff234e3374008383b6339b62786a/zoo/atlas/STATUS.state.md) 将本题列作 field 可派发，警示不能以有限前缀代替全序列。启动时 `zoo/lean/screen/field.md` 本地未出现，当前提交中也未找到。
+* [查重状态](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/atlas/STATUS.state.md) 将本题列作 field 可派发，警示不能以有限前缀代替全序列。启动时 `task/research-swarm/lean/screen/field.md` 本地未出现，当前提交中也未找到。
 
 ## 公开查重
 
-2026-12-12 02:43 UTC 已读新落盘的 `research-discussion/zoo/lean/screen/field.md` 本题条目（读时工作树 blob `e8867762153ebafff1ac0eafb4f01308d8533fb7`）。其结论也是放行，未将旧稿当作完整解答。对照的公开仓 HEAD 与该筛查一致。
+2026-12-12 02:43 UTC 已读新落盘的 `research-task/task/research-swarm/lean/screen/field.md` 本题条目（读时工作树 blob `e8867762153ebafff1ac0eafb4f01308d8533fb7`）。其结论也是放行，未将旧稿当作完整解答。对照的公开仓 HEAD 与该筛查一致。
 
 * [OpenAI](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/CONTENTS.md) 的目录及 [形式化索引](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/formalization.yaml)、[Anthropic](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b)、[Google DeepMind](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Combinatorics/Graph/Symanzik.lean) 未找到完整命题。后者的图多项式理论尚不涉及由单点周期得到各指标。OpenAI 与 GDM 的 GitHub 递归树结果有截断，故同时使用筛查的目录记录。Hexagon 站内 [Martin sequence](https://hexagonmath.org/search?q=Martin+sequence)、[Martin invariant](https://hexagonmath.org/search?q=Martin+invariant) 和 [Feynman periods](https://hexagonmath.org/search?q=Feynman+periods) 当时返回零项。这些检索不能排除漏检。
 * [Panzer–Yeats v2](https://arxiv.org/abs/2304.05299v2) 猜想 1.10 及推论 5.20、5.22 分别是原题与已证的序列公式和递推性质。[McGill 摘要](https://www.math.mcgill.ca/bpym/events/2025AGCFI.html) 和 [Mainz 第 35 页](https://indico.mitp.uni-mainz.de/event/413/contributions/5723/attachments/4051/5363/MAMP2025_Panzer.pdf#page=35) 涉及恢复方向。即使接受完整恢复，也不够推出反向。

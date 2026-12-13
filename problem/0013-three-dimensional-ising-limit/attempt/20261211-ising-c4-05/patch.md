@@ -120,7 +120,7 @@ $$
    =\left(\frac{\langle\sigma_{o_1}\cdots\sigma_{o_m}\rangle}{g_R^m}\right)^2
       +O_{\mathbf z}\big((r/R)^\eta\big).}                           \tag{8}
 $$
-于是以下各项等价，所用切线紧性和逐点矩收敛来自 t13s 的[格距换算](../20261211-tangent-uniqueness/transport/mesh.md)与[分离点步骤](../20261211-tangent-uniqueness/fk/defect.md)，最后换单位见[复评](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。
+于是以下各项等价，所用切线紧性和逐点矩收敛来自 t13s 的[格距换算](../20261211-tangent-uniqueness/transport/mesh.md)与[分离点步骤](../20261211-tangent-uniqueness/fk/defect.md)，最后换单位见[复评](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。
 
 1. Comparator C。
 2. 对某个共同 $r(R)\ge1$、$r(R)/R\to0$，式 (8) 左侧在每个固定偶数阶、任一互异的有理点组上沿全正实 $R$ 有极限。

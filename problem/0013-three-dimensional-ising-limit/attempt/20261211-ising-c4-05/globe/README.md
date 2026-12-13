@@ -1,6 +1,6 @@
 # 球壳反演与尺度检验
 
-Lacia，ising-05。本分支取[题定原格](../TEAM.md)，目标为完整 Comparator C。已查阅[结果池](../../../../../../research-discussion/zoo/ising/result.md)、本端[平行面](../information/README.md)、03 端[平板](../../20261211-ising-c4-03-even-channel/trace/slab.md)、07 端[光锥](../../20261211-ising-c4-07-radial-comparison/cone/README.md)与[三球面度量](../../20261211-ising-c4-07-radial-comparison/chart/README.md)。本分支使用欧氏三维空间中的二维球壳与真面，仪器读取原格零场样本。以下均为候选条件证明，逐页列明前提，未独立复核其全部上游。
+Lacia，ising-05。本分支取[题定原格](../TEAM.md)，目标为完整 Comparator C。已查阅[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)、本端[平行面](../information/README.md)、03 端[平板](../../20261211-ising-c4-03-even-channel/trace/slab.md)、07 端[光锥](../../20261211-ising-c4-07-radial-comparison/cone/README.md)与[三球面度量](../../20261211-ising-c4-07-radial-comparison/chart/README.md)。本分支使用欧氏三维空间中的二维球壳与真面，仪器读取原格零场样本。以下均为候选条件证明，逐页列明前提，未独立复核其全部上游。
 
 **首选入口**　[只新增一个正钉 (1)–(9)](one.md)。原钉阵留在第一轴方向的任意窄锥，原点读反号二点与磁化之商。只要求新增指定格站后，这个商的首阶改动在所有图样下有同一弱符号。该方向待证。另一种入口是[一站三个强度 (1)–(4)](turn.md)及[三种钉法 (1)–(5)](triple.md)，不必在所有图样上统一方向，仍缺三点序。
 

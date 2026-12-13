@@ -52,4 +52,4 @@ $$
 * 对某个固定 $T>0$，$\inf_{k\ge1}\limsup_{R\to\infty}D_{R,k}(T)>0$。
 * 对 $k=2,3$ 各有 $\limsup_{R\to\infty}D_{R,k}(T)>0$，再有一列整数 $R\to\infty$ 满足 $\liminf_{k\to\infty}D_{R,k}(T)\ge R^{-o(1)}$。三处可用不同的固定 $T>0$。
 
-理由正是[原格历史稿 (2)–(5)](../../20261211-tangent-uniqueness/transport/mesh.md)的两步。第一步用固定倍率无穷历史的有界性得到每一枚切线的尺度律，第二步用无界倍率的历史排除慢漂移。离散半径到实半径、全部混合矩和任意正单位比较用该稿及[唯一性复评](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。这里所需的是两格宽的原模型上 (2) 左侧的**下界**，仍未证明。即便 C 成立，也没有证明某个特定的配平方案一定满足所列下界。
+理由正是[原格历史稿 (2)–(5)](../../20261211-tangent-uniqueness/transport/mesh.md)的两步。第一步用固定倍率无穷历史的有界性得到每一枚切线的尺度律，第二步用无界倍率的历史排除慢漂移。离散半径到实半径、全部混合矩和任意正单位比较用该稿及[唯一性复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。这里所需的是两格宽的原模型上 (2) 左侧的**下界**，仍未证明。即便 C 成立，也没有证明某个特定的配平方案一定满足所列下界。

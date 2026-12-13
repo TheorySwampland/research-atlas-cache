@@ -7,7 +7,7 @@
 
 ## 查重
 
-t13s [同步创新](../../20261211-tangent-uniqueness/box/innovation.md)已用共同布朗运动生成两份真实边际，在共同物理精度下证明局部条件副本的差为测度。由[异常集](../../20261211-tangent-uniqueness/transport/exceptional.md)这类差可集中于共同细集。t15q [配平观测](../../20261211-ising-c4-10-replica-coupling/clock/terminal.md)用两份独立先验和一份按两层后验响应自适应选方向的记录，考察有序耦合的共同翻号。本目录的时间换算预先确定，只让两层的创新噪声相关。t13v [双向局部算子](../../20261211-ising-kac-fold/modular/local.md)给目标判据。更多依赖见[上级入口](../ATTEMPT.md)和[复用池](../../../../../../research-discussion/zoo/ising/result.md)，上游各稿的条件性照旧。
+t13s [同步创新](../../20261211-tangent-uniqueness/box/innovation.md)已用共同布朗运动生成两份真实边际，在共同物理精度下证明局部条件副本的差为测度。由[异常集](../../20261211-tangent-uniqueness/transport/exceptional.md)这类差可集中于共同细集。t15q [配平观测](../../20261211-ising-c4-10-replica-coupling/clock/terminal.md)用两份独立先验和一份按两层后验响应自适应选方向的记录，考察有序耦合的共同翻号。本目录的时间换算预先确定，只让两层的创新噪声相关。t13v [双向局部算子](../../20261211-ising-kac-fold/modular/local.md)给目标判据。更多依赖见[上级入口](../ATTEMPT.md)和[复用池](../../../../../../research-task/task/research-swarm/ising/result.md)，上游各稿的条件性照旧。
 
 ## 第一批
 

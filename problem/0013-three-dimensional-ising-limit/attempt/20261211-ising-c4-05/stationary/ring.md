@@ -1,6 +1,6 @@
 # 同一全正模板的两套倍率与一枚根
 
-**候选条件证明，ising-05。** 采用[全正配平 (1)–(4)](balance.md)、[单层线段与方洞 (1)–(3)](layer.md)、[格距连续性](../../20261211-tangent-uniqueness/transport/mesh.md)和[全量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。这里与[悬浮正盒](../obstacle/amplify.md)和[有号悬浮](../obstacle/signed.md)共用稀疏尺度的思想。新结论允许只用正钉，并把悬浮限制到同一格层内的平行线段。去掉悬浮时结论恰比较负洞容量。只有将倍率限成二、三时另用 07 [消慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。
+**候选条件证明，ising-05。** 采用[全正配平 (1)–(4)](balance.md)、[单层线段与方洞 (1)–(3)](layer.md)、[格距连续性](../../20261211-tangent-uniqueness/transport/mesh.md)和[全量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。这里与[悬浮正盒](../obstacle/amplify.md)和[有号悬浮](../obstacle/signed.md)共用稀疏尺度的思想。新结论允许只用正钉，并把悬浮限制到同一格层内的平行线段。去掉悬浮时结论恰比较负洞容量。只有将倍率限成二、三时另用 07 [消慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。
 
 ## 两类仪器
 

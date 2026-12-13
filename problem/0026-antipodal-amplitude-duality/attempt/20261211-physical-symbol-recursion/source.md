@@ -10,13 +10,13 @@
 
 ## 本机复核
 
-* research-task 的 `04c8d54a` 下 `problem/antipodal-duality-26/status.toml` 只登记名称、种类和题号。research-discussion 的 `zoo/atlas/STATUS.state.md` 启动时从可派发更新为在研，明确将有限阶与完整命题分列。启动时 `zoo/lean/screen/field.md` 尚未出现。
+* research-task 的 `04c8d54a` 下 `problem/antipodal-duality-26/status.toml` 只登记名称、种类和题号。research-task 的 `task/research-swarm/atlas/STATUS.state.md` 启动时从可派发更新为在研，明确将有限阶与完整命题分列。启动时 `task/research-swarm/lean/screen/field.md` 尚未出现。
 * research-atlas-comparator 的 `72201c4d` 下本题 statement.md、review.toml 与 status.toml 将形式化列为受阻。2026-11-26 复核通过了两环表格张量比较的范围说明，继而移除 TwoLoopSymbol。该比较以两端已给出的符号为输入。
 * Topic/planar-n4-amplitude 旧单元 `research/antipodal-amplitude-duality` 最近一次提交为 `98a594a`。其 STATUS.md 报告未解决，未经过独立整体验证。work/qbar-dilog-factor-review.md 复核的是有限源的二重对数因子及 $\delta_{2,2}$。欧氏正则性推导依赖微扰图表示和一般点红外消去。多粒子 OPE、边界重建、微分源与割的匹配各有物理前提。有限权重的秩、候选终端约束和七环或更高阶数据均不足以作全阶输入。
 
 ## 查重更新
 
-2026-12-12 02:43 UTC 已见 research-discussion 的 `zoo/lean/screen/field.md`，所读版本 SHA-256 为 `b5439619aada5ee652d8405ff297cb6373f709a160ade37157d9563bdda104b5`。本题条目标为放行，要求保持三项完整目标。下列核查覆盖该条及本次新增检索。
+2026-12-12 02:43 UTC 已见 research-task 的 `task/research-swarm/lean/screen/field.md`，所读版本 SHA-256 为 `b5439619aada5ee652d8405ff297cb6373f709a160ade37157d9563bdda104b5`。本题条目标为放行，要求保持三项完整目标。下列核查覆盖该条及本次新增检索。
 
 * [OpenAI 数学资料](https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints) 的论文目录、[Anthropic formal-math](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b)、[Google DeepMind formal-papers](https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819) 及 [2026 分仓](https://github.com/google-deepmind/formal-papers-2026/tree/704d409a167f1834d9c4b31e8c03bba27373ed83) 的路径、题名及站点检索未定位到完整命题。大库递归树有截断，已分读 OpenAI 的 preprints 子树。GDM 的 [GoncharovIntegral.lean](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/NumberTheory/MultipleZeta/GoncharovIntegral.lean#L277-L315) 给出已知多重多对数在收敛域的求导等引理，前提是已给定该函数。此处只读定理，未运行 Lean。Hexagon 的 [antipodal duality](https://hexagonmath.org/search?q=antipodal+duality)、[form factors](https://hexagonmath.org/search?q=form+factors) 和 [six-gluon](https://hexagonmath.org/search?q=six-gluon) 三次目录搜索均返回 0 项。
 * [Dixon 等](https://arxiv.org/abs/2112.06243v2) 给出到七环的证据。[Dixon–Liu](https://arxiv.org/abs/2308.08199) 在八环使用了对偶边界。[He、Jing、Li 的数据说明](https://doi.org/10.5281/zenodo.22800071) 覆盖二至九环的六点 MHV 振幅符号，已通过 [DataCite 元数据](https://api.datacite.org/dois/10.5281/zenodo.22800071) 核对该范围。

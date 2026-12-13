@@ -34,11 +34,11 @@
 
 ## 依据
 
-[四、五圈公开输入与复算边界](input.md) 给出从公开作者表还原精确字段的入口。已采纳协调端 `research-discussion/zoo/lean/review/high-loop.md` 的引文修正，区别 1609.00669v2 的 (6) 与 (7)。
+[四、五圈公开输入与复算边界](input.md) 给出从公开作者表还原精确字段的入口。已采纳协调端 `research-task/task/research-swarm/lean/review/high-loop.md` 的引文修正，区别 1609.00669v2 的 (6) 与 (7)。
 
-[来源与题面逐项核对](source.md) 包含文献版本、式号、本地文件校验和与证据等级。二圈初稿已由同端子代理独立检算，采用其简化的三重导数截角积分。后两篇也经过同端子代理检算并核对引文。协调端另有独立纸面复核，见 `research-discussion/zoo/lean/review/six-point-update.md`。已采纳其中关于两处可去商的建议。该端其后的 `high-loop.md` 记录另一个团队完成了 Comparator 原声明的验收，范围为 $P$ 上的光滑性和非严格符号。本端没有实施 Lean。严格加强、原稿恒等式、Wilson 圈实积分核验均仍属纸面结果。
+[来源与题面逐项核对](source.md) 包含文献版本、式号、本地文件校验和与证据等级。二圈初稿已由同端子代理独立检算，采用其简化的三重导数截角积分。后两篇也经过同端子代理检算并核对引文。协调端另有独立纸面复核，见 `research-task/task/research-swarm/lean/review/six-point-update.md`。已采纳其中关于两处可去商的建议。该端其后的 `high-loop.md` 记录另一个团队完成了 Comparator 原声明的验收，范围为 $P$ 上的光滑性和非严格符号。本端没有实施 Lean。严格加强、原稿恒等式、Wilson 圈实积分核验均仍属纸面结果。
 
 四、五圈已有端外纸面排错及部分结构复核，保留为计算机辅助证明候选。
 
 * [原题](../../problem.md) 固定正判别式、有限常数与耦合。Comparator 在 `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`，`TwoLoop` 的最近题面复核指纹为 `7759824bfe8d603a`。
-* `Topic/planar-n4-amplitude` 在 `f0025b4e1f427ea012444cb6f6b25a3431650585`，单元为 `research/six-point-complete-monotonicity`。其中 `work/two-loop.md` 最后改动于 `affdcbf66813ae772b4474650983a6cde3fa4d64`。原稿及 `work/two-loop-log.md` 是待复核的候选推导。另参照 `research-discussion/zoo/lean/review/partial-field.md` 中 #38 的风险分析。
+* `Topic/planar-n4-amplitude` 在 `f0025b4e1f427ea012444cb6f6b25a3431650585`，单元为 `research/six-point-complete-monotonicity`。其中 `work/two-loop.md` 最后改动于 `affdcbf66813ae772b4474650983a6cde3fa4d64`。原稿及 `work/two-loop-log.md` 是待复核的候选推导。另参照 `research-task/task/research-swarm/lean/review/partial-field.md` 中 #38 的风险分析。

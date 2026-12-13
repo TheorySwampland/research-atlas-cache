@@ -31,7 +31,7 @@ ising-04，Lacia。2026-12-11 晚 PST。复用 [原端接续](../HANDOFF.md) 的
 
 ## 复核与限制
 
-本机依据 [跨端入口](../../../../../../research-discussion/zoo/ising/result.md) 查重。直接使用的旧稿及本轮查阅时各文件的原提交如下，均按候选条件保留。
+本机依据 [跨端入口](../../../../../../research-task/task/research-swarm/ising/result.md) 查重。直接使用的旧稿及本轮查阅时各文件的原提交如下，均按候选条件保留。
 
 * 本端以 `b3e6925f` 为交接快照。高频三窗 `034c4ade`，精度谱 `afc89568`，局部偶预测 `e952dc49`，共同强实现与动量解析 `6664da50`，原格谱及单行 `1aa52424`，后验局部化 `72623529`。
 * [全尺度泡](../../20261211-tangent-uniqueness/higher/bootstrap.md)、[正边界臂](../../20261211-tangent-uniqueness/core/wired.md)、[一般](../../20261211-tangent-uniqueness/fk/mixing.md) 与 [翻号偶混合](../../20261211-tangent-uniqueness/fk/even.md)、[开壳条件独立](../../20261211-tangent-uniqueness/box/markov.md)、[错配屏蔽](../../20261211-tangent-uniqueness/box/mismatch.md) 均取 `176765b9`。另用 [09 任意实场三阶](../../20261211-ising-c4-09/third.md) 的 `54525da6`。

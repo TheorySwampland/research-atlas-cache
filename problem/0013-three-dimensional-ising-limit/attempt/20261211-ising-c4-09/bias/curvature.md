@@ -136,6 +136,6 @@ $$
         G''\ \ge\ c_0|G'|+2\|q'\|^2-C\epsilon .
 $$
 
-乘 $w(r)=r^{1+\delta}e^{-r/N}$，从固定充分大的 $r_0$ 到无穷积分。$G'$ 一致有界，无穷端消失，$|w'|\le c_0 w/2$ 对 $N,r_0$ 充分大成立。分部积分吸收得 $\int_{r_0}^\infty w\|q'\|^2\le C'$，与 $N$ 无关。送 $N\to\infty$ 再用 Cauchy，得 $\int_1^\infty\|q'\|\,dr<\infty$。故 $q$ 有极限，(2) 和紧性给场律唯一。按[混合矩与任意单位](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)回到题面。
+乘 $w(r)=r^{1+\delta}e^{-r/N}$，从固定充分大的 $r_0$ 到无穷积分。$G'$ 一致有界，无穷端消失，$|w'|\le c_0 w/2$ 对 $N,r_0$ 充分大成立。分部积分吸收得 $\int_{r_0}^\infty w\|q'\|^2\le C'$，与 $N$ 无关。送 $N\to\infty$ 再用 Cauchy，得 $\int_1^\infty\|q'\|\,dr<\infty$。故 $q$ 有极限，(2) 和紧性给场律唯一。按[混合矩与任意单位](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)回到题面。
 
 (6) 只是充分条件，未将该误差速度列为题目的要求。两项比较均待证。

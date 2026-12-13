@@ -1,6 +1,6 @@
 # 一张无壁格面、两个站和一个普通自旋和的奇次幂
 
-**候选条件证明，ising-05。** 只使用题定原格的无壁零场期望。采用 t13s [平面迹](../../20261211-tangent-uniqueness/fk/trace.md)、[有号投影 (1)–(2)](../../20261211-tangent-uniqueness/higher/signed.md)、[分离内外区 (4)](../../20261211-tangent-uniqueness/fk/mixing.md)、[短磁点对 (3)](../../20261211-tangent-uniqueness/defect/thermal-slope.md)、[单面重建](../../20261211-tangent-uniqueness/fk/single.md)，t13t [分离点实解析](../../20261211-conformal-locality/stress/kernel.md)和[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)及其上游。局部分片用[整除稿 (6) 后](division.md)的初等步骤。此判据不使用正壁、硬钉、外磁场、线段极限或任一切线的尺度律。
+**候选条件证明，ising-05。** 只使用题定原格的无壁零场期望。采用 t13s [平面迹](../../20261211-tangent-uniqueness/fk/trace.md)、[有号投影 (1)–(2)](../../20261211-tangent-uniqueness/higher/signed.md)、[分离内外区 (4)](../../20261211-tangent-uniqueness/fk/mixing.md)、[短磁点对 (3)](../../20261211-tangent-uniqueness/defect/thermal-slope.md)、[单面重建](../../20261211-tangent-uniqueness/fk/single.md)，t13t [分离点实解析](../../20261211-conformal-locality/stress/kernel.md)和[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)及其上游。局部分片用[整除稿 (6) 后](division.md)的初等步骤。此判据不使用正壁、硬钉、外磁场、线段极限或任一切线的尺度律。
 
 ## 结论
 

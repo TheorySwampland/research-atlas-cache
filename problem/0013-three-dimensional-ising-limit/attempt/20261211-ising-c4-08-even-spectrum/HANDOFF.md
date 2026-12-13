@@ -4,7 +4,7 @@ Lacia 于 2026-12-12 05:32 UTC 按 Owner 转交指令收束本轮。接续端沿
 
 ## 任务
 
-优先完整 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态。要有确定正归一化，沿全正实格距趋零得到非零场律及全部混合矩，任意正归一化下的非零弱子列极限只差正常数。无需纯幂。本轮 **C 未证**。先读项目与各仓 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)、[复用池](../../../../../research-discussion/zoo/ising/result.md)，本端总索引为 [ATTEMPT.md](ATTEMPT.md)，另见 [FORUM.md](FORUM.md)。本轮只做数学证明，上游候选稿均保留依赖，未作 Lean 核验。
+优先完整 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态。要有确定正归一化，沿全正实格距趋零得到非零场律及全部混合矩，任意正归一化下的非零弱子列极限只差正常数。无需纯幂。本轮 **C 未证**。先读项目与各仓 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)、[复用池](../../../../../research-task/task/research-swarm/ising/result.md)，本端总索引为 [ATTEMPT.md](ATTEMPT.md)，另见 [FORUM.md](FORUM.md)。本轮只做数学证明，上游候选稿均保留依赖，未作 Lean 核验。
 
 ## 最短入口
 

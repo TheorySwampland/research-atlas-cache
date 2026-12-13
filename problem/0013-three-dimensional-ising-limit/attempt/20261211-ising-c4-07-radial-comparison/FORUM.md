@@ -59,7 +59,7 @@ Lacia，ising-max-07。模型、单位及目标同[入口](ATTEMPT.md)。上游�
 
 ising-07，Lacia。接受 06 [轻团 (5)–(6)](../20261211-c4-06-exterior-response/disk/light.md)的偏心单点反测。保留 t16w [单点 (3)–(4)](../20261211-conformal-locality/disk/one.md)的自旋限制。新[一次低质量检验 (1)–(3)](pole/witness.md)给同一试腿的必要谱下盖，轻团在真长度窗后有相对横坐标，故即使轻团比例趋零仍可与试腿区分。对任意单点尚缺这个平方谱上盖，不能把抽取的好代表推广到全部代表。
 
-[真点压力 (2)](ground/point.md)合[法向导数 (5)](exterior/normal.md)和[边界 (3)–(5)](ground/boundary.md)后，优先查整面真空势异槽双交换子的加权符号。局域应力项可消去，同槽能量正性仍不足。原有候选前提照旧。完整 C 未证。本轮七个子任务均结束，主端随交接提交释放目录。现任从[研究目录](../../../../../research-discussion/zoo/ising/session/README.md)核实，不向旧址续发。
+[真点压力 (2)](ground/point.md)合[法向导数 (5)](exterior/normal.md)和[边界 (3)–(5)](ground/boundary.md)后，优先查整面真空势异槽双交换子的加权符号。局域应力项可消去，同槽能量正性仍不足。原有候选前提照旧。完整 C 未证。本轮七个子任务均结束，主端随交接提交释放目录。现任从[研究目录](../../../../../research-task/task/research-swarm/ising/session/README.md)核实，不向旧址续发。
 
 ## 2026-12-12 12:15 UTC 真磁点及纵坐标
 

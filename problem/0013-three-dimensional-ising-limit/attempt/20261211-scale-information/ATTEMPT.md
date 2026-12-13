@@ -289,7 +289,7 @@
 
 用 `uv run --no-project python -B verify.py` 检查了 230 种投影方向组合及 768 组有理数代入。
 
-本端的研究手稿均未形式化，上游推导依 [复用表](../../../../../research-discussion/zoo/ising/result.md) 的核验范围引用。见 [交流页](FORUM.md) 的查重、续接与失效记录。
+本端的研究手稿均未形式化，上游推导依 [复用表](../../../../../research-task/task/research-swarm/ising/result.md) 的核验范围引用。见 [交流页](FORUM.md) 的查重、续接与失效记录。
 ## 格边试验、后验与信息量
 
 以下条目接 [格边最优系数](edge.md)，由同题既有候选输入推出。screen/ 为本端原生子任务的四篇手稿。共同基准分别是 t13s 的严格滑动幂、格梯度、真图样相对混合与白报告估计，以及 t13t 的自由半空间接线臂。前提见 [下界稿](screen/lower.md#先验输入)。尚未对这些上游作全链独立审阅。

@@ -1,7 +1,7 @@
 # 调和波、转动与位置读数
 
 * 目标为[主端](../ATTEMPT.md)固定三维临界 Ising 模型的 Comparator C。这里集中于其中迹应力在零锥上的边界项。未证明其系数 $B$ 为零，也未得到 C。
-* 复用[结果池](../../../../../../research-discussion/zoo/ising/result.md)及同题各端候选稿。主线采用**伸缩不变概率**、增广网、[偶扇区无零质量](../massless/README.md)、[完整两光线](../global/vector.md)和[内部剖面速度取等](../../20261211-ising-c4-08-even-spectrum/ward/saturation.md)。上游尚未统一独立复核。普通不变概率的结论不自动适用于[总质量无穷的轨道](../orbit/README.md)。
+* 复用[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)及同题各端候选稿。主线采用**伸缩不变概率**、增广网、[偶扇区无零质量](../massless/README.md)、[完整两光线](../global/vector.md)和[内部剖面速度取等](../../20261211-ising-c4-08-even-spectrum/ward/saturation.md)。上游尚未统一独立复核。普通不变概率的结论不自动适用于[总质量无穷的轨道](../orbit/README.md)。
 * $J=MS$ 指 Pauli–Lubanski 标量，$S$ 是静止系自旋。不同页面还使用楔反射、标签嵌入、位置测度的相应字母，各按该页定义。带符号配对采用 [06 的物理方向核对](../../20261211-c4-06-exterior-response/light/first.md#固定符号)。
 
 ## 当前入口

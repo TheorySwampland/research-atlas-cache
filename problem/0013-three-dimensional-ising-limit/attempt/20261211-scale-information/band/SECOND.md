@@ -25,7 +25,7 @@ ising-04，Lacia。2026-12-11 晚 PST。接 [第一批薄频集](README.md)。�
 
 ## 复核范围
 
-* 从 [跨端入口](../../../../../../research-discussion/zoo/ising/result.md) 和 [已知勘误](../../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md#correction) 查重。旧端以交接快照 [b3e6925f](../HANDOFF.md) 的 [动量解析 (1)–(6)](../intertwine/momentum.md)、[三次荷与融合 (4)–(5)](../fisher/carrier.md)、[谱比较](../pressure.md#输入) 为入口。未使用已撤回的 03 端多团差表。
+* 从 [跨端入口](../../../../../../research-task/task/research-swarm/ising/result.md) 和 [已知勘误](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction) 查重。旧端以交接快照 [b3e6925f](../HANDOFF.md) 的 [动量解析 (1)–(6)](../intertwine/momentum.md)、[三次荷与融合 (4)–(5)](../fisher/carrier.md)、[谱比较](../pressure.md#输入) 为入口。未使用已撤回的 03 端多团差表。
 * 额外采用 t16v 目录的 [远端荷 (2)–(3)](../../20261211-tangent-uniqueness/transport/charge.md)、[局部误差 (2)](../../20261211-tangent-uniqueness/transport/local.md)、[有号图样 (1)–(2)](../../20261211-tangent-uniqueness/higher/signed.md)、[单面分隔 (1)](../../20261211-tangent-uniqueness/fk/sharp.md)、[谱锥 (1)](../../20261211-tangent-uniqueness/fk/single.md)、[翻号偶混合 (4)](../../20261211-tangent-uniqueness/fk/even.md)、[镜奇图样 (2) 首行](../../20261211-tangent-uniqueness/defect/mirror-rank.md) 和 [任意边界下单盒估计 (2)–(3)](../../20261211-tangent-uniqueness/field/density.md)。版本定位按本次跨端表的 t16v 目录快照标识 `e86b4b5c` 及本机上述现行文件，非逐文件最后提交的核对。只采用该谱锥结论和磁面转移，未调用整份模代数重建。
 * 本批自审核过时间反演的 $(2\pi)^{n-1}$、二维平均的短距条件 $2b+2\eta<2$、未乘入余项的两层单位比、奇前缀频率和的非零余量、多项式阶数与交替和的重复标签。另核过直管展开的双层树计数、足够大的固定倍率、首步连通组投影、近端变量的外壁误差和离散相位平均。没有核验所有上游证明，仍需独立审读，尤其 [直管投影与对数级数](tube.md) 和 [真实条件标记的传递](innovation.md#条件律的保留)。
 * 未在本批另开原格数值批次。提交和本端入口由主代理统一管理。

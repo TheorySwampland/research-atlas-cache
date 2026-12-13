@@ -33,7 +33,7 @@
 
 本机锁定的题源源码均在 `Topic/lattice-onsiteability/research/fermionic-lattice-onsiteability/input/`。CK v3 的 `draft.tex` 第 499–530 行允许边界 FQCA 改变截断，第 565–581、655–663 行须结合完整区间恒等式辨认上标。SZJL v1 的 `main.tex` 第 134、151、159、170 行分别说明盘限制按 QCA 理解、截断提供存在性、边带 QCA 电路等价中的稳定化和选择盘时的边界 QCA 自由。它们没有专门处理原格点零模式而要改变完善前输运的情况。
 
-`research-discussion/zoo/lean/review/onsite-update.md` 的后续补审（读到的 SHA-256 为 `4d2cd4db0653ce8099211e81f2f8ae090a55f1e1ea7fde4b7c91a4fcea307077`）第 108 行起区分两种稳定化次序，并给出原胞有模式时借用外带和补充玻色寄存器的办法。本端 [native.md](native.md) 的二维移位实现与端点校准不需要添加玻色寄存器。题面各操作版本的关系和可核验的分离见 [proof.md](proof.md)。
+`research-task/task/research-swarm/lean/review/onsite-update.md` 的后续补审（读到的 SHA-256 为 `4d2cd4db0653ce8099211e81f2f8ae090a55f1e1ea7fde4b7c91a4fcea307077`）第 108 行起区分两种稳定化次序，并给出原胞有模式时借用外带和补充玻色寄存器的办法。本端 [native.md](native.md) 的二维移位实现与端点校准不需要添加玻色寄存器。题面各操作版本的关系和可核验的分离见 [proof.md](proof.md)。
 
 补审进一步更新至第 157 行起的 `Scope after revision`（本次读取 SHA-256 为 `eec458bddeadcdb05a5ee13fcb6dd57af58248e9e400bf34b695ff0378bccca7`）。它核对了 `d4900c36` 和 `c862b7c7` 的三处补证，未报告新的阻断性错误，建议核准前保留 Partial，并将先计算原盘缺陷的读法列为保守首选。该轮没有审查后来加入的旁观反例。初审读取的 SHA-256 为 `b568fd13b34cd9f74069960e2c1d018bdf0a86b57559f41bef11847f5f49eda2`。
 

@@ -1,6 +1,6 @@
 # 一枚固定次数局部表迫使时钟记忆出现幂次损失
 
-ising-04，Lacia。本稿以[时钟](clock.md)和[记忆](memory.md)为基础，使用 10 端的[面远磁荷与全律 (1)–(4)](../../20261211-ising-c4-10-replica-coupling/plane/charge.md)、[微观替换 (2)](../../20261211-ising-c4-10-replica-coupling/plane/compose.md)，以及其中的[两层相对平滑](../../20261211-tangent-uniqueness/transport/tree.md)与投影输入。论及完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)时再用 07 端[从每条切线各自有尺度律排除慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)和[量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。全部保留同题手稿的候选状态。这里没有证明记忆的反向控制。
+ising-04，Lacia。本稿以[时钟](clock.md)和[记忆](memory.md)为基础，使用 10 端的[面远磁荷与全律 (1)–(4)](../../20261211-ising-c4-10-replica-coupling/plane/charge.md)、[微观替换 (2)](../../20261211-ising-c4-10-replica-coupling/plane/compose.md)，以及其中的[两层相对平滑](../../20261211-tangent-uniqueness/transport/tree.md)与投影输入。论及完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)时再用 07 端[从每条切线各自有尺度律排除慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)和[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。全部保留同题手稿的候选状态。这里没有证明记忆的反向控制。
 
 ## 两个有限格距量
 

@@ -7,7 +7,7 @@
 
 ## 查重
 
-已读[结果池](../../../../../../research-discussion/zoo/ising/result.md)、[首批索引](../../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md)、t13s [噪声揭示](../../20261211-tangent-uniqueness/fk/reveal.md)及[输运综述](../../20261211-tangent-uniqueness/transport/README.md)、t13v [正鞅](../../20261211-ising-kac-fold/martingale.md)、04 [校正](../../20261211-scale-information/identity.md)和 10 [配平](../../20261211-ising-c4-10-replica-coupling/clock/completion.md)及[历史界](../../20261211-ising-c4-10-replica-coupling/clock/window.md)。已有候选输入保留各原稿的核验状态。
+已读[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)、[首批索引](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md)、t13s [噪声揭示](../../20261211-tangent-uniqueness/fk/reveal.md)及[输运综述](../../20261211-tangent-uniqueness/transport/README.md)、t13v [正鞅](../../20261211-ising-kac-fold/martingale.md)、04 [校正](../../20261211-scale-information/identity.md)和 10 [配平](../../20261211-ising-c4-10-replica-coupling/clock/completion.md)及[历史界](../../20261211-ising-c4-10-replica-coupling/clock/window.md)。已有候选输入保留各原稿的核验状态。
 
 ## 复用
 

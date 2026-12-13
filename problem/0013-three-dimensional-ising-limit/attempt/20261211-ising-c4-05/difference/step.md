@@ -1,6 +1,6 @@
 # 原格上固定偶站表与相邻半径的一步
 
-**候选，待复核。** 本页用[共同点表 (1)–(8)](pair.md)、t13s [分离点矩收敛](../../20261211-tangent-uniqueness/fk/defect.md#从相离点传到整函数)、[全正臂](../../20261211-tangent-uniqueness/core/wired.md)、[全尺度输入](../../20261211-tangent-uniqueness/higher/bootstrap.md)、t16w [轴向传递](../../20261211-conformal-locality/fold/difference.md)、07 端[排除慢漂](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及所引上游。双向变号另用 07 端[强版不变测度 (1)–(2)](../../20261211-ising-c4-07-radial-comparison/orbit/average.md)。全部在题设三维最近邻、精确临界、零场无限自由态，格距极限的单位按[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。
+**候选，待复核。** 本页用[共同点表 (1)–(8)](pair.md)、t13s [分离点矩收敛](../../20261211-tangent-uniqueness/fk/defect.md#从相离点传到整函数)、[全正臂](../../20261211-tangent-uniqueness/core/wired.md)、[全尺度输入](../../20261211-tangent-uniqueness/higher/bootstrap.md)、t16w [轴向传递](../../20261211-conformal-locality/fold/difference.md)、07 端[排除慢漂](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及所引上游。双向变号另用 07 端[强版不变测度 (1)–(2)](../../20261211-ising-c4-07-radial-comparison/orbit/average.md)。全部在题设三维最近邻、精确临界、零场无限自由态，格距极限的单位按[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。
 
 ## 站表与判据
 

@@ -1,6 +1,6 @@
 # ising-c4-01 接续
 
-Lacia 依 Owner 经协调者 t13y 的换端指令在本目录交接，原端停止写入后由协调者安排同名端接续。只写本目录。入口为 [ATTEMPT.md](ATTEMPT.md) 的复用表、[FORUM.md](FORUM.md) 第八至十二批及[全题结果池](../../../../../research-discussion/zoo/ising/result.md)。上一整批为 `d1ba848f`。接续时按项目及各仓 AGENTS、[尝试流程](../../../../workflow/problem-attempt.md)和协调者所给新账号条件工作，原端共享额度读数不适用于接续端。
+Lacia 依 Owner 经协调者 t13y 的换端指令在本目录交接，原端停止写入后由协调者安排同名端接续。只写本目录。入口为 [ATTEMPT.md](ATTEMPT.md) 的复用表、[FORUM.md](FORUM.md) 第八至十二批及[全题结果池](../../../../../research-task/task/research-swarm/ising/result.md)。上一整批为 `d1ba848f`。接续时按项目及各仓 AGENTS、[尝试流程](../../../../workflow/problem-attempt.md)和协调者所给新账号条件工作，原端共享额度读数不适用于接续端。
 
 ## 当前状态
 

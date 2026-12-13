@@ -37,7 +37,7 @@ $$
            \limsup_{\min(P,Q)\to\infty} l(P,Q; B(h,\epsilon))=0 .
    \quad}                                                          \tag{4}
 $$
-若 C 失败，则有两条不同的方差一切线。这里用的是 [归一化与换单位](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md) 的全正实格宽版本。对这两列用 (1) 和 [单半径 (6)](detection.md) 即得某个 $M$ 和一致正下界。若 C 成立，同律时可用相同场样本，故 (1) 在每个固定频集给零极限。本判据不依赖 07 的消漂。
+若 C 失败，则有两条不同的方差一切线。这里用的是 [归一化与换单位](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md) 的全正实格宽版本。对这两列用 (1) 和 [单半径 (6)](detection.md) 即得某个 $M$ 和一致正下界。若 C 成立，同律时可用相同场样本，故 (1) 在每个固定频集给零极限。本判据不依赖 07 的消漂。
 
 ## 有限个半径的平均
 

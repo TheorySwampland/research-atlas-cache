@@ -18,7 +18,7 @@
 
 ## 复核范围
 
-本机 `research-discussion/zoo/lean/review/` 中三份同题报告的快照如下。它们按段给出审读意见，均未覆盖简化后的全链。
+本机 `research-task/task/research-swarm/lean/review/` 中三份同题报告的快照如下。它们按段给出审读意见，均未覆盖简化后的全链。
 
 | 报告与 SHA-256 | 覆盖版本与条件 |
 | --- | --- |

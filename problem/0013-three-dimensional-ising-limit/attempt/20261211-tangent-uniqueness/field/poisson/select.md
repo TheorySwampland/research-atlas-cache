@@ -31,7 +31,7 @@ $$
 
 ## 零振荡与单方向次序
 
-(1) 对全部切线两两成立即给 C，按[全量词归约](../../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)传递正实网格及混合矩。若只考虑同一条实际切线 $X$，记 $\sigma_t$ 是空间按 $e^t$ 放大后重取单位的流。对全部 $\beta$，
+(1) 对全部切线两两成立即给 C，按[全量词归约](../../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)传递正实网格及混合矩。若只考虑同一条实际切线 $X$，记 $\sigma_t$ 是空间按 $e^t$ 放大后重取单位的流。对全部 $\beta$，
 $$
      J_{\sigma_t X}(\beta,1)=J_X((e^t)_*\beta,e^t),
 $$

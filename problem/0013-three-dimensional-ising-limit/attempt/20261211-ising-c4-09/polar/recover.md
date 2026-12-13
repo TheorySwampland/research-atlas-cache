@@ -100,4 +100,4 @@ $$
 ## 推论与边界
 
 * 若 $\mathcal B_X\subset\mathcal B_Y$，则所有 $b_X^\infty(\phi)\le b_Y^\infty(\phi)$。这一步只用 (2)。
-* 若固定探针方差一的实际切线在所有有号窗给同一 $S^+$，或任意两条格宽列可以取子列使上述实际梯度的闭凸包有共同极限，则由 (2)、(6) 及[单位换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得 Comparator C。所需的跨格宽同一性尚待证明。
+* 若固定探针方差一的实际切线在所有有号窗给同一 $S^+$，或任意两条格宽列可以取子列使上述实际梯度的闭凸包有共同极限，则由 (2)、(6) 及[单位换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得 Comparator C。所需的跨格宽同一性尚待证明。

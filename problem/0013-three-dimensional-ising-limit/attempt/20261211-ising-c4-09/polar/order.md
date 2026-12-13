@@ -101,4 +101,4 @@ $$
 [fixed]: ../../20261211-tangent-uniqueness/box/fixed.md
 [exit]: ../../20261211-ising-c4-10-replica-coupling/hinge/exit.md
 [length]: ../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md
-[unit]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[unit]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md

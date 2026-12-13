@@ -12,7 +12,7 @@
 
 * [登记](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/ising-diffusion-64/status.toml) 只有题名、类型和编号。[旧评估](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/ising-diffusion-64/review.md) 看了 `2c4b1c4` 及部分工作稿，明确未复核证明。它指出有限参数界不能解决长时问题。
 * [旧单元最终报告](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/output/report.md) 晚于该次评估所指快照。核对 [谱归约](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/memory-kernel.md) 中的连续性方程、Schur 补及对称谱测度紧性后，沿用下节的入口。有限支撑计算、文献综述与其它长稿未逐一独立复核。
-* 启动时 `research-discussion/zoo/atlas/STATUS.state.md` 的 #64 行指向闭链双标度缺口。已核对 `zoo/lean/review/partial-lattice.md` 的 Ising Diffusion 节。`zoo/lean/screen/lattice.md` 在首次检查后出现，02:43 UTC 已读其 #64 节和检索范围（当时 Git blob `56a30cc051f839962b13e147f5f9b84a5b9e4693`）。没有找到同题全解主张。
+* 启动时 `research-task/task/research-swarm/atlas/STATUS.state.md` 的 #64 行指向闭链双标度缺口。已核对 `task/research-swarm/lean/review/partial-lattice.md` 的 Ising Diffusion 节。`task/research-swarm/lean/screen/lattice.md` 在首次检查后出现，02:43 UTC 已读其 #64 节和检索范围（当时 Git blob `56a30cc051f839962b13e147f5f9b84a5b9e4693`）。没有找到同题全解主张。
 
 ## 可复用结论
 

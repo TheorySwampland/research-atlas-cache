@@ -8,7 +8,7 @@
 
 ## 最近邻全律比较
 
-本轮于 2026-12-11 20:54 PST 在 `t16x` 恢复。复用[结果池](../../../../../research-discussion/zoo/ising/result.md)和[十端候选与勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md)。
+本轮于 2026-12-11 20:54 PST 在 `t16x` 恢复。复用[结果池](../../../../../research-task/task/research-swarm/ising/result.md)和[十端候选与勘误](../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md)。
 
 [同源交叉 (1)–(4)](crossing.md)给出新候选判据。不同切线必在同一枚任意弱的光滑非负源下出现两处相反的远端响应差，两个观测点可事先固定为 $0,e_1$ 且都在支撑外。尚缺排除交叉的格上比较。
 
@@ -102,7 +102,7 @@
 
 $R$ 表观测半径，$m$ 是固定的核跨度。允许任意有限支撑的非负二体核，正键位移生成 $\mathbb Z^3$，坐标置换和独立变号保持核不变，不要求径向非增。所有常数可依赖核。这里不取 Kac 双重极限，不要求以纯幂代替实际标准差。原[题面](../../problem.md)针对最近邻，以下旧稿研究有限程推广。
 
-起点为 [Kac 迁移讨论](../../../../../research-discussion/zoo/ising/discussion/kac-result-transfer.zh.md) 与 [模型讨论](../../../../../research-discussion/zoo/ising/discussion/ising-kac.zh.md)。前者给出 $r^{-2}$ 轴下界、弱 MMS、反泡与非零场子列，也给出反射正性的反例。最近邻输入主要来自 [t13d 的原证明](../20261211-critical-magnetic-path/ATTEMPT.md)（版本 b70dac2）和 [t13h 的全尺度手稿](../20261211-tangent-uniqueness/ATTEMPT.md)，用到的有限图步骤在各处注明。
+起点为 [Kac 迁移讨论](../../../../../research-task/task/research-swarm/ising/discussion/kac-result-transfer.zh.md) 与 [模型讨论](../../../../../research-task/task/research-swarm/ising/discussion/ising-kac.zh.md)。前者给出 $r^{-2}$ 轴下界、弱 MMS、反泡与非零场子列，也给出反射正性的反例。最近邻输入主要来自 [t13d 的原证明](../20261211-critical-magnetic-path/ATTEMPT.md)（版本 b70dac2）和 [t13h 的全尺度手稿](../20261211-tangent-uniqueness/ATTEMPT.md)，用到的有限图步骤在各处注明。
 
 ## 推导顺序
 

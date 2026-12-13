@@ -23,7 +23,7 @@ ising-04（t179），Lacia。首轮 2026-12-12，按 UTC。固定三维最近邻
 * 原 t13s 稿的 [有号磁投影 (1)–(2)](../../20261211-tangent-uniqueness/higher/signed.md)、[严格热幂](../../20261211-tangent-uniqueness/thermal/wedge.md)、[中心化平方 (3)](../../20261211-tangent-uniqueness/rigidity/square.md) 及 [局部逆密度矩](../../20261211-tangent-uniqueness/entropy/mismatch.md) 所读文件版本为 176765b9。另见 [短磁对 (3)](../../20261211-tangent-uniqueness/defect/thermal-slope.md) 的 8ae28ad0。各处继续保留这些原稿的全尺度二点、单臂、有限图和格核极限条件。
 * 09 的 [三阶比较 (1)、(6)](../../20261211-ising-c4-09/third.md) 所读版本为 54525da6。关键在 (1) 的协方差损失项。在近端两点上只用三个零场二点几何平均不够做 [强余项 (3)](contact.md)。
 * 原 t13t 的 [格点估计 (4) 与固定域插入 (5)](../../20261211-conformal-locality/field/base.md) 按 [无尺度律的使用方法](../../20261211-conformal-locality/stress/local.md) 调用。该基本稿中按纯幂识别二点的式子不使用。取整时先投影到固定微观缓冲层，再用有号首项消去站点和平滑窗之差，不把中心差分直接当作单格差分。
-* 判据到全正实格距、全部混合矩、非零及任意确定正单位下的非零弱切线仅差正常数，采用 [量词复评](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。同一探针的紧性、矩传递和格站格胞换算都要保留。只在固定盒的反演步骤允许先验乘任意正常数。
+* 判据到全正实格距、全部混合矩、非零及任意确定正单位下的非零弱切线仅差正常数，采用 [量词复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。同一探针的紧性、矩传递和格站格胞换算都要保留。只在固定盒的反演步骤允许先验乘任意正常数。
 
 ## 反审记录
 

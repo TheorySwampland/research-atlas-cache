@@ -65,5 +65,5 @@ $$
 $\mathcal K$ 是紧连通集，沿正实尺度连续轨道的尾闭包取递减交即可。若每条切线有尺度律且 C 失败，则按[归一化归约][reduction]它不止一点，故无孤立点。单射与连续性使 (5) 的原点也不是零集的孤立点。由[解析曲线选择][valette]（引理 2.2.3）取从原点出发的非平凡零弧，再沿 $\psi$ 提升。这里只断言扩展映射有一条解析弧，曲线选择不直接用于可能不具次解析性的实际切线集。
 
 [local]: ../../20261211-tangent-uniqueness/transport/local.md
-[reduction]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[reduction]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md
 [valette]: https://arxiv.org/pdf/2507.23622v1#page=47

@@ -31,11 +31,11 @@ A\omega=a(\operatorname{Tr}R_\omega^2-\operatorname{Tr}F_h^2),
 
 ## 查重记录
 
-启动时[总表](../../../../../research-discussion/zoo/atlas/STATUS.state.md)中本题属 algebra 组，可派发。2026-12-12 02:41 UTC 分组文件 `zoo/lean/screen/algebra.md` 尚未落盘。
+启动时[总表](../../../../../research-task/task/research-swarm/atlas/STATUS.state.md)中本题属 algebra 组，可派发。2026-12-12 02:41 UTC 分组文件 `task/research-swarm/lean/screen/algebra.md` 尚未落盘。
 
 ### 补核
 
-02:43 UTC 已能读取[分组记录中 #99 的 Release 说明](../../../../../research-discussion/zoo/lean/screen/algebra.md)（读取时文件 SHA-256 为 `c24e596a5e5d36ce0da216312debdd8af55ae8baf2fb55ad478b6a7eba79499a`），结论和主表一致。另作以下限定检索，均未见完全覆盖。目录、关键词和引用数据库都有漏收可能。
+02:43 UTC 已能读取[分组记录中 #99 的 Release 说明](../../../../../research-task/task/research-swarm/lean/screen/algebra.md)（读取时文件 SHA-256 为 `c24e596a5e5d36ce0da216312debdd8af55ae8baf2fb55ad478b6a7eba79499a`），结论和主表一致。另作以下限定检索，均未见完全覆盖。目录、关键词和引用数据库都有漏收可能。
 
 * 核对 [OpenAI math 目录](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/CONTENTS.md)、README 和 overview.tex，按 Strominger、Aeppli、heterotic、Fu–Yau 筛查，未发现相应题名或摘要。[已识别 Chern 连接材料](https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/lean/OAI/Geometry/PrescribedRicci/ChernConnection.lean)按分组复核限于 Kähler 背景。GitHub 全树接口对该仓返回截断，未用它作完整性证据。
 * [Anthropic formal-math](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b)的清单与树路径均无对应条目。确认 [Google DeepMind formal-papers](https://github.com/google-deepmind/formal-papers/tree/6fbdced1be1cb1154052f19f5ca64052e32dc819) 版本，筛查[开放目录](https://google-deepmind.github.io/formal-papers/data/catalog/opensource.json)共 24,807 项标题，Strominger、Aeppli、heterotic 只命中异质弦 Gepner 模型。

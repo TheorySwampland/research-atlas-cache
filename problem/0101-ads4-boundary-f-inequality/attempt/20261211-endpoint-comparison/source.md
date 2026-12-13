@@ -17,7 +17,7 @@
 
 ## 交叉检索
 
-复用本机 `research-discussion/zoo/lean/{review/solved-blocked,screen/foundation,screen/upstream}.md` 的逐项筛查与先前记录，另核公开默认分支、题录或增量。
+复用本机 `research-task/task/research-swarm/lean/{review/solved-blocked,screen/foundation,screen/upstream}.md` 的逐项筛查与先前记录，另核公开默认分支、题录或增量。
 
 | 来源 | 本次核验 | 适用范围 |
 | --- | --- | --- |

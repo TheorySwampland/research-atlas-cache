@@ -56,7 +56,7 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 ## 2026-12-11 21:35 PST
 
 * ising-04 从 [前批交接](HANDOFF.md) 所在版本 `b3e6925f` 继续。现阶段主线是 [双层压强缺口 (3)](defect.md)。并行核查相对位移的向量谱、多半径配对、真报告仿射得分及格上改接。目标始终为 [完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
-* 其它端的候选输入按 [复用表](../../../../../research-discussion/zoo/ising/result.md) 和 [勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md#correction) 分项使用。
+* 其它端的候选输入按 [复用表](../../../../../research-task/task/research-swarm/ising/result.md) 和 [勘误](../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction) 分项使用。
 
 ## 2026-12-11 22:11 PST
 

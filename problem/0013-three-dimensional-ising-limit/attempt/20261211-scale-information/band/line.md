@@ -1,6 +1,6 @@
 # 固定法向频率的实磁管压强判据
 
-ising-04，Lacia。题定三维最近邻单位耦合、精确临界、零场、无限体积自由态 $\nu$。本页使用 [直管无零圆盘 (2)](tube.md)、[端点修正 (1)、(4)](end.md)、[固定频率平面判据 (2)](plane.md) 的上游，按 [唯一性量词](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md) 接上完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。没有用第一批的高斯报告、熵、平稳耦合或 [密度展开](edge.md)，也不需 07 消漂。以下为条件判据，尚无不同原格宽度之间的所需极限。
+ising-04，Lacia。题定三维最近邻单位耦合、精确临界、零场、无限体积自由态 $\nu$。本页使用 [直管无零圆盘 (2)](tube.md)、[端点修正 (1)、(4)](end.md)、[固定频率平面判据 (2)](plane.md) 的上游，按 [唯一性量词](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md) 接上完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。没有用第一批的高斯报告、熵、平稳耦合或 [密度展开](edge.md)，也不需 07 消漂。以下为条件判据，尚无不同原格宽度之间的所需极限。
 
 ## 只读一个纵向频率
 

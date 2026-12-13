@@ -5,7 +5,7 @@
 ## 版本
 
 * 题面、旧工作和公开结果见 [题面与证据](source.md)。交付前复查官方 HEAD 仍为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`。主稿使用裸 $s_N+k$ 减去裸 $s_N$。旧缓存偶数 $N$ 的参考是裸零。若将新结论换回旧标签，斜率是 $c_N(|\cos(\pi p/N)|-1)$，不能把新命题的正号套到旧题上。
-* 协调端的三项查错以总稿 [bdbe4564][base] 为合核基准，另核对其较早的分项版本。下表使用读取时的 SHA-256 定位本地临时交流文件，文件路径相对 `research-discussion/zoo/lean/review/`。本端没有改动这些记录。
+* 协调端的三项查错以总稿 [bdbe4564][base] 为合核基准，另核对其较早的分项版本。下表使用读取时的 SHA-256 定位本地临时交流文件，文件路径相对 `research-task/task/research-swarm/lean/review/`。本端没有改动这些记录。
 
 | 记录 | 覆盖的推导 | 本次读取的 SHA-256 |
 | --- | --- | --- |
@@ -39,6 +39,6 @@
 上述推导没有借用未分类的红外真空，也不要求质量算子在固定时间去掉一切点裂后仍有有限真空范数。[备用角平均](angular.md) 的点场延拓需要另证，未用于原题。Lean 实施由协调端另行安排，本次只提交数学稿和可复现的阅读版。
 
 [base]: https://github.com/ACACIA0047/research-atlas-cache/tree/bdbe4564448d9a989accac6939a988b2258df441/problem/0066-adjoint-qcd2-sine-law/attempt/20261211-bulk-mass-selection
-[history]: ../../../../../research-discussion/zoo/lean/review/qcd-history.md
-[spectrum]: ../../../../../research-discussion/zoo/lean/review/qcd-spectrum.md
-[algebra]: ../../../../../research-discussion/zoo/lean/review/qcd-algebra.md
+[history]: ../../../../../research-task/task/research-swarm/lean/review/qcd-history.md
+[spectrum]: ../../../../../research-task/task/research-swarm/lean/review/qcd-spectrum.md
+[algebra]: ../../../../../research-task/task/research-swarm/lean/review/qcd-algebra.md

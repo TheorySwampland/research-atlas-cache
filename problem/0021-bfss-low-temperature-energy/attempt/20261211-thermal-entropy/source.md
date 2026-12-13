@@ -11,7 +11,7 @@
 
 ## 查重与文献
 
-本机 `research-discussion/zoo/atlas/STATUS.state.md` 启动时将 #21 放行，随后标为在研。`zoo/lean/screen/spectral.md` 启动瞬间尚未出现，02:41 UTC 已读取其 #21 查重行、段落和上游来源，工作树 blob `cc87f778977d087e910c608e50d3a2b08cd8786e`。下表区分论文或目录声称的结果与本次核对的适用范围。检索未命中不构成排他证明。
+本机 `research-task/task/research-swarm/atlas/STATUS.state.md` 启动时将 #21 放行，随后标为在研。`task/research-swarm/lean/screen/spectral.md` 启动瞬间尚未出现，02:41 UTC 已读取其 #21 查重行、段落和上游来源，工作树 blob `cc87f778977d087e910c608e50d3a2b08cd8786e`。下表区分论文或目录声称的结果与本次核对的适用范围。检索未命中不构成排他证明。
 
 | 来源 | 结论与适用范围 |
 | --- | --- |

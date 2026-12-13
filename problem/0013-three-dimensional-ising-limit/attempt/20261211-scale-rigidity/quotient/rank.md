@@ -70,4 +70,4 @@ $$
 [wedge]: ../../20261211-tangent-uniqueness/thermal/wedge.md
 [ray]: ../zero/orthogonal.md
 [simple]: ../../20261211-tangent-uniqueness/field/rayleigh.md
-[units]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[units]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md

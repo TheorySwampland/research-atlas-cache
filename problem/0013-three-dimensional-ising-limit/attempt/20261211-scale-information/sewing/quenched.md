@@ -1,6 +1,6 @@
 # 全格距唯一性与随机符号背景下的两个线性方差
 
-ising-04，Lacia。采用[中性实窗 (1)](molecule.md)、[稀疏实源 (1)–(5)](dilute.md)及各自所列同题候选输入。用于完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)时，另用[07 端慢漂移链](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。所有试验只是三维最近邻、单位耦合、精确临界、零场、无限体积自由态上的归一指数期望。辅助独立正负号不入原题模型。
+ising-04，Lacia。采用[中性实窗 (1)](molecule.md)、[稀疏实源 (1)–(5)](dilute.md)及各自所列同题候选输入。用于完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)时，另用[07 端慢漂移链](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。所有试验只是三维最近邻、单位耦合、精确临界、零场、无限体积自由态上的归一指数期望。辅助独立正负号不入原题模型。
 
 ## 一项全用原格定义的判据
 

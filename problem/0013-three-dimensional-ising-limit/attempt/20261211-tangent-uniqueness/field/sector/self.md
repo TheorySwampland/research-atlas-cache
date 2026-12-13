@@ -61,4 +61,4 @@ $$
              \quad(v\ge0,\ \operatorname{supp}v\subset D).
        \qquad}                                                      \tag{4}
 $$
-确实逐窗有 $I_-(v)\le I_X(v),\ I_+(v)\ge I_Y(v)$。即使用两份 $R\to\infty$ 的任意事先指定无穷子列，反证也一样。沿用[全量词归约](../../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。可把 $v$ 限制为每个紧支概率窗均能由其在某共同紧支下作光滑逼近的可数表，理由是先将 (4) 右侧传到固定两场再逼近，无需原格上下极限自身的连续性。这里所需的有限常数比较尚未取得。
+确实逐窗有 $I_-(v)\le I_X(v),\ I_+(v)\ge I_Y(v)$。即使用两份 $R\to\infty$ 的任意事先指定无穷子列，反证也一样。沿用[全量词归约](../../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。可把 $v$ 限制为每个紧支概率窗均能由其在某共同紧支下作光滑逼近的可数表，理由是先将 (4) 右侧传到固定两场再逼近，无需原格上下极限自身的连续性。这里所需的有限常数比较尚未取得。

@@ -13,7 +13,7 @@
 
 ## 本轮输入
 
-目标包括沿所有正实格距的非零弱极限、所有混合矩收敛及任意确定正单位下的非零弱切线只差一个正倍数。按[复用池](../../../../../research-discussion/zoo/ising/result.md)及[十端勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md)逐项引用。以下给本轮开始时使用的候选版本，未独立通审上游。
+目标包括沿所有正实格距的非零弱极限、所有混合矩收敛及任意确定正单位下的非零弱切线只差一个正倍数。按[复用池](../../../../../research-task/task/research-swarm/ising/result.md)及[十端勘误](../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md)逐项引用。以下给本轮开始时使用的候选版本，未独立通审上游。
 
 * c4-09（目录版本 `53cdd9c1`）的[正窗首根 (1)–(2)](../20261211-ising-c4-09/limit.md)补足本端容量对偶的反向上盖，体窗及平面窗均可。其[正虚窗 (1)–(4)](../20261211-ising-c4-09/tube.md)与[余弦 (1)–(2)](../20261211-ising-c4-09/cosine/cone.md)在一般有限图给首根凸性和余弦锥非负配对，含连续极限版本。这些结论不自动给全阶逐系数矩阵正性。
 * c4-01（`21c6af06`）的[条带 (1)–(6)](../20261211-c4-01-dilation-order/gauge/strip.md)改进硬钉对偶常数。[乘积判据 (1)](../20261211-c4-01-dilation-order/gauge/product.md)表明在每枚实际切线上对二、三倍各证[本端乘积上界 (2)](capacity/product.md)即足够推出 C。
@@ -66,7 +66,7 @@
 * [磁荷三次项](response/cubic.md)通过固定间距下统一的正因子实现任意连续函数的符号逼近。[热量判据](response/sign.md)只需排除同一弱有号实源在两条格距列上对远端短键产生相反的归一响应，磁荷可同时为正。
 * [双镜四分量](mirror/quadrant.md)有直接的有限图符号证明。在此基础上，[标量外响应](mirror/scalar.md)把 C 失败压缩到存在第二个三次增长方向，仍需排除。
 
-文中直接引用的跨端手稿均当作候选。紧性、矩传递和更换单位如何接到 C 见[历史汇总](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)；本端不处理 Lean 或慢变因子有极限的问题。
+文中直接引用的跨端手稿均当作候选。紧性、矩传递和更换单位如何接到 C 见[历史汇总](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)；本端不处理 Lean 或慢变因子有极限的问题。
 
 ## 正源容量
 

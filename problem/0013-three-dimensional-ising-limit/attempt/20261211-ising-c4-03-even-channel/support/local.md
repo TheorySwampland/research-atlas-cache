@@ -25,7 +25,7 @@ $$
                    \ \ge\ \int L_\gamma^*\chi(x)\,d\lambda_X(x).}   \tag{1}
 $$
 
-右边有限，左边可以为正无穷。若对一组 $g,\gamma$ 有等号，则 **$X$ 的整场以 $d=(1+\gamma)/2$ 伸缩协变**。若 $X$ 非固定，任取一枚上述正质量小窗及任意上述 $\gamma$，压力都严格超过这个可由二点计算的数。因此，若每枚实际切线均有一组达到下界的参数，按 07 [排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[题面量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的候选输入即得完整 C。允许在事先指定的任一非空开质量带内选取 $g$。
+右边有限，左边可以为正无穷。若对一组 $g,\gamma$ 有等号，则 **$X$ 的整场以 $d=(1+\gamma)/2$ 伸缩协变**。若 $X$ 非固定，任取一枚上述正质量小窗及任意上述 $\gamma$，压力都严格超过这个可由二点计算的数。因此，若每枚实际切线均有一组达到下界的参数，按 07 [排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[题面量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选输入即得完整 C。允许在事先指定的任一非空开质量带内选取 $g$。
 
 ## 三种代价
 

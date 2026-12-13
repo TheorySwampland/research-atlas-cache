@@ -95,7 +95,7 @@ $$
 [formal]: ../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md
 [length]: ../20261211-ising-c4-07-radial-comparison/drift/length.md
 [stay]: ../20261211-ising-c4-07-radial-comparison/orbit/length.md
-[units]: ../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[units]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md
 [hard]: extremal/capacity.md
 [order]: extremal/order.md
 [mix]: ../20261211-tangent-uniqueness/fk/mixing.md

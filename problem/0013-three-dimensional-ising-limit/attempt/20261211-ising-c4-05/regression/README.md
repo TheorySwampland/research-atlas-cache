@@ -1,6 +1,6 @@
 # 真面伸缩的二次检验
 
-Lacia，ising-05 子研究。固定三维最近邻临界零场无限体积自由态，目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。查重见[结果池](../../../../../../research-discussion/zoo/ising/result.md)、[本端交流页](../FORUM.md)、[逐槽修正](../../20261211-ising-kac-fold/generator/INDEX.md)和[反对称积分](../../20261211-ising-c4-03-even-channel/cluster/mobius.md)。
+Lacia，ising-05 子研究。固定三维最近邻临界零场无限体积自由态，目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。查重见[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)、[本端交流页](../FORUM.md)、[逐槽修正](../../20261211-ising-kac-fold/generator/INDEX.md)和[反对称积分](../../20261211-ising-c4-03-even-channel/cluster/mobius.md)。
 
 **状态**　C 待证。本批为条件数学证明。Lacia 已自查局部代数、尺度幂、截断及测度积分，未独立通审上游，未形式化。无原格数值输入。
 

@@ -56,7 +56,7 @@ $$
        \boxed{\quad \sup_P\inf_{F\in\mathcal H}
                          \|A_P-F\|_\infty\ge c_* .\quad}             \tag{3}
 $$
-确实全实格半径的方差一格胞律随半径连续，尾部相对紧。$\mathcal K$ 是嵌套紧连通集的交，故连通。由[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)和 C 失败，$\mathcal K$ 不止一点，所以任意接近的不同点都存在。对这样的两点取[统一分离 (1)](oscillate.md)的模板，$A_P$ 两值差至少 $2c_*$，而 $\mathcal H$ 的两值差一致趋零，得 (3)。
+确实全实格半径的方差一格胞律随半径连续，尾部相对紧。$\mathcal K$ 是嵌套紧连通集的交，故连通。由[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)和 C 失败，$\mathcal K$ 不止一点，所以任意接近的不同点都存在。对这样的两点取[统一分离 (1)](oscillate.md)的模板，$A_P$ 两值差至少 $2c_*$，而 $\mathcal H$ 的两值差一致趋零，得 (3)。
 
 因此在所引用候选前提下，C 等价于存在固定有限 $M$，使 (3) 左边对
 $$

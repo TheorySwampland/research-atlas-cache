@@ -32,7 +32,7 @@ $$
 
 ## 查重
 
-* 核对 `research-discussion/zoo/atlas/STATUS.state.md` 本题条目和 `zoo/lean/screen/lattice.md` 的 Adjoint QCD2 节，后者启动过程中到达，本地 SHA-256 为 `f5953aae32bfe9d7e14beb271745f74d57f2d35bf7d3376fc518a1eaf09e0b8d`。同组的 `zoo/lean/review/partial-lattice.md` 指明缩放、有限 CAR 与条件推论的适用范围。
+* 核对 `research-task/task/research-swarm/atlas/STATUS.state.md` 本题条目和 `task/research-swarm/lean/screen/lattice.md` 的 Adjoint QCD2 节，后者启动过程中到达，本地 SHA-256 为 `f5953aae32bfe9d7e14beb271745f74d57f2d35bf7d3376fc518a1eaf09e0b8d`。同组的 `task/research-swarm/lean/review/partial-lattice.md` 指明缩放、有限 CAR 与条件推论的适用范围。
 * 复查远端 HEAD 与查重记录吻合的 [OpenAI][oai]、[Anthropic][ant]、[DeepMind PaperLib][gdm] 和 [Nexus][nexus]。未检出修订谱命题的解答。[DeepMind 的有限 Majorana 构造][jw] 可用作 CAR 的底层材料。查重记录中的 [OpenAI 质量 QCD][qcd4] 为四维基本表示模型，[Hexagon 2612.00919v1][hx] 为三维纯规范场。Hexagon 本端直接请求返回 403，该项采用查重组核实的范围，并用公开检索补查。
 * [Komargodski 等][law] §6.4 给出物理猜想及至 $N=5$ 的红外计算。[Dempsey 等格点工作][ham] 与 [无限格研究][inf] 是调节器来源、强耦合或数值证据。另查 arXiv 及 INSPIRE 中 `2008.07567`、`2311.09334`、`2409.19164`、`2601.16262` 的 2026 年引文，含 [2610.25567][par] 的激发谱参数依赖。未定位到覆盖所定两次谱极限与全部首阶系数的公开证明或反例。此结论限于可查范围。
 

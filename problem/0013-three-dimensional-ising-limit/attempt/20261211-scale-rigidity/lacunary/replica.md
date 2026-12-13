@@ -100,4 +100,4 @@ C 成立时可取 $c_T=1$。反向由[固定单位与全极限的换算][units]�
 [trace]: ../../20261211-tangent-uniqueness/fk/trace.md
 [point]: ../../20261211-ising-kac-fold/extremal/point.md
 [fuse]: ../../20261211-tangent-uniqueness/higher/odd-projection.md
-[units]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[units]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md

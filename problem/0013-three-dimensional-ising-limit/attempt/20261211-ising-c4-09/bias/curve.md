@@ -32,7 +32,7 @@ $$
 
 ## 由曲线到全部窗
 
-使用[实际切线的紧性和矩传递](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)、[远隔解耦](../../20261211-tangent-uniqueness/field/mirror.md)及[正窗次二次压强 (5)](../../20261211-tangent-uniqueness/field/rayleigh.md)的候选输入。
+使用[实际切线的紧性和矩传递](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)、[远隔解耦](../../20261211-tangent-uniqueness/field/mirror.md)及[正窗次二次压强 (5)](../../20261211-tangent-uniqueness/field/rayleigh.md)的候选输入。
 
 对标准化正窗有 Wick 上盖 $E e^{sA}\le e^{s^2/2}$，故 $E e^{v A^2/2}\le(1-v)^{-1/2}$ 于 $v<1$。对 $B$ 同样。取 $t<v<1$ 可支付 (1) 中任意固定多项式。对任意非负窗 $f$ 邻域的复扰动，方差用双线性延拓，平方根取在正值的分支。在共同 $\psi$ 方差一规范下，任意实有号窗的 $2k$ 阶矩由其绝对值的 Wick 上盖控制，标准差至多为 $C\sup (1+|x|)^6|g(x)|$。于是足够小的复扰动保留指数矩余量。具体地，对扰动后的标准化读数 $\widetilde A$，$|\widetilde A|\le |A|+|H_1|+|H_2|$，其中 $H_i$ 为实窗且 Wick 标准差上盖可任意小。用加权 Cauchy 将平方拆成三项，再用 Hölder 即可。分母实处至少一。故 (1) 在有限参数表上实解析，沿曲线局部解析。在 $I$ 的共同复邻域有统一上盖和原格到切线的局部一致收敛，包括任意固定阶导数。此处 $f_u\ge\psi$ 保证原标准差统一离零。
 

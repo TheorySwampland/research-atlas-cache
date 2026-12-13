@@ -1,6 +1,6 @@
 # 一张预置原格表的二阶行列式
 
-ising-04，Lacia。此页使用[确定镜像对](paired.md)的镜奇上盖与[稀疏实源](dilute.md)的最近距离求和。为使两个尺度**同时**趋于无穷，下面回到原格重做一处比较。另用[格磁荷及其传递 (2)–(3)](../../20261211-tangent-uniqueness/transport/charge.md)、[有号次高斯](../../20261211-tangent-uniqueness/rigidity/subgaussian.md)、[真体谱](../intertwine/momentum.md)、[07 端排除慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)和[量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。保留同题上游候选状态。这里给出一条等价判据，尚未证明所需的行列式极限。
+ising-04，Lacia。此页使用[确定镜像对](paired.md)的镜奇上盖与[稀疏实源](dilute.md)的最近距离求和。为使两个尺度**同时**趋于无穷，下面回到原格重做一处比较。另用[格磁荷及其传递 (2)–(3)](../../20261211-tangent-uniqueness/transport/charge.md)、[有号次高斯](../../20261211-tangent-uniqueness/rigidity/subgaussian.md)、[真体谱](../intertwine/momentum.md)、[07 端排除慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)和[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。保留同题上游候选状态。这里给出一条等价判据，尚未证明所需的行列式极限。
 
 ## 模型与结论
 

@@ -61,4 +61,4 @@ $$
 [ly]: ../../20261211-tangent-uniqueness/field/first-zero.md
 [bound]: ../../20261211-ising-c4-09/limit.md
 [recover]: ../../20261211-tangent-uniqueness/field/first-zero.md
-[units]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[units]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md

@@ -49,7 +49,7 @@ $$
                     \ge c_{X,k}(1+a)^{-k-(1+\gamma)/2}.             \tag{3}
 $$
 
-因此若每枚实际切线都能在某列 $a_n\to\infty$、某列 $\gamma_n\in I$ 上证明 $B_{\gamma_n}(a_n)=o(a_n^{-(1+\gamma_n)/2})$，则按 07 [固定点集内排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[题面量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的候选前提即得完整 C。没有从原格证明所需改进。
+因此若每枚实际切线都能在某列 $a_n\to\infty$、某列 $\gamma_n\in I$ 上证明 $B_{\gamma_n}(a_n)=o(a_n^{-(1+\gamma_n)/2})$，则按 07 [固定点集内排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[题面量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选前提即得完整 C。没有从原格证明所需改进。
 
 ## 高斯的完整转移
 

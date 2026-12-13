@@ -115,6 +115,6 @@ $$
                   \mathbf1_{\Lambda\le S}L=L\mathbf1_{R\le S}
                                  \qquad(S>0).                       \tag{7}
 $$
-特别 $z=q u_{\sqrt2}$，达到该弱极限的子列强收敛。又 (7) 给磁波上完整的长度型等号，按 t16w [整场选择第一步](../../../20261211-conformal-locality/light/selection.md#第一步纯幂二点且有-2-时选定该切线的整场)，该切线为尺度固定点。逐条成立后可用 07 [共轭](../../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词归约](../../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得全部 C。
+特别 $z=q u_{\sqrt2}$，达到该弱极限的子列强收敛。又 (7) 给磁波上完整的长度型等号，按 t16w [整场选择第一步](../../../20261211-conformal-locality/light/selection.md#第一步纯幂二点且有-2-时选定该切线的整场)，该切线为尺度固定点。逐条成立后可用 07 [共轭](../../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词归约](../../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得全部 C。
 
 不曾用异半径首态之间的核，也不要求弱聚点有非零范数。若 $|q|<1$，(5) 允许长度谱内额外的正交分量，(6) 也允许弱极限的范数亏损。这是此处仍需解决的具体余量。

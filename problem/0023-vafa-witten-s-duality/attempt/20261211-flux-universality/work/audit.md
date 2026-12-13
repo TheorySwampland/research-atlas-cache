@@ -34,7 +34,7 @@ $$
 
 ### 障碍元与有限增厚
 
-[外侧曲线复核](../../../../../../research-discussion/zoo/lean/review/vafa-witten-cycle.md)针对 `93d30335`，指出把支撑线丛代数化到某个有限增厚仍不足以运输障碍元。这一点已在 `d885b731` 的[工作稿](rank-zero.md)及主稿引理 8.6–8.8 中处理。局部例子取 $R=\mathbb C[[u,v]]$，$T=R/(u)$。在 $R$ 上 $\operatorname{Ext}^2(T,T)=0$，但在 $R/(u^n)$ 上交替乘 $u$ 和 $u^{n-1}$ 的分解给出 $\operatorname{Ext}^2(T,T)=T$，对每个 $n\ge2$ 都如此。
+[外侧曲线复核](../../../../../../research-task/task/research-swarm/lean/review/vafa-witten-cycle.md)针对 `93d30335`，指出把支撑线丛代数化到某个有限增厚仍不足以运输障碍元。这一点已在 `d885b731` 的[工作稿](rank-zero.md)及主稿引理 8.6–8.8 中处理。局部例子取 $R=\mathbb C[[u,v]]$，$T=R/(u)$。在 $R$ 上 $\operatorname{Ext}^2(T,T)=0$，但在 $R/(u^n)$ 上交替乘 $u$ 和 $u^{n-1}$ 的分解给出 $\operatorname{Ext}^2(T,T)=T$，对每个 $n\ge2$ 都如此。
 
 在同一相对光滑环境中令 $J=I/I^2$，$\phi_i$ 为法锥嵌入所用映射，$q_i$ 为到障碍层的商，$\beta$ 为全纯参数张量诱导的同构。所需等式是
 
@@ -52,7 +52,7 @@ $$
 
 ### 秩二与次数筛选
 
-[外侧通量复核](../../../../../../research-discussion/zoo/lean/review/vafa-witten-update.md)已区分前期的条件性 Fourier 结论、未核定的规范理论途径与后续逐通量候选。审读时应以第 12 节统一证明为准。
+[外侧通量复核](../../../../../../research-task/task/research-swarm/lean/review/vafa-witten-update.md)已区分前期的条件性 Fourier 结论、未核定的规范理论途径与后续逐通量候选。审读时应以第 12 节统一证明为准。
 
 * 第 2 节定向 $\mu_r$-gerbe 下降先核对惯性作用，再在同一射影概形上用 Siebert。第 3 节给出扭曲层的权零求值解消及点商行列式的导出拉回。第 4 节用带标架固定点分类排除所有低于 $\delta_k$ 的项，包括虚维非负的情形。
 * 在几何积分的商里只得 $\rho^r=q$。先按维数余类投影，不把单一行列式的 $\rho$ 指定为 $u^2$。第 12.3 节的字符替换说明哪些标量只能平移 $q$ 的整数幂。引理 12.7 用 $1,\nu_2,\ldots,\nu_2^{r-1}$ 展开倒数，极点阶至多线性增长。引理 12.13 在取系数前先截断 Laurent 标量，所需总次数为 $O(1+L)$，两侧腔室上界为二次增长。
@@ -61,7 +61,7 @@ $$
 
 ## 审读范围与文件
 
-[协调端秩二审阅稿](../../../../../../research-discussion/zoo/release/review/vafa-witten/README.md)整理的是较早的秩二结果。其附篇式 (F.2) 涉及的高荷比较仍需单独审查。本目录的[规范理论笔记](twisted.md)、[条件转移](transfer.md)、[可达通量](comparison.md)、[属一无截面形变](torsor.md)及[变动周期](variable-period.md)保留为并行推导或备选材料。它们不在上述定理 1.1 的依赖链内。
+[协调端秩二审阅稿](../../../../../../research-task/archive/task/research-swarm/release/review/vafa-witten/README.md)整理的是较早的秩二结果。其附篇式 (F.2) 涉及的高荷比较仍需单独审查。本目录的[规范理论笔记](twisted.md)、[条件转移](transfer.md)、[可达通量](comparison.md)、[属一无截面形变](torsor.md)及[变动周期](variable-period.md)保留为并行推导或备选材料。它们不在上述定理 1.1 的依赖链内。
 
 同端不同审查轮次分别检查了半稳定 Hecke 与吹起、K3 与辛群积分、形式矩与截断、曲线无框虚类、换壁与源分离、两个行列式的指数、奇素秩垂直周期。早期垂直查错还包含小素秩的辅助分拆检查，正文只用一般证明。外侧两份报告在读取时的 SHA-256 分别是 `8e2dbaf4ddc80f711f71b39fa13d20d1fb8d99553645e71bf840c296c6de07bc`（cycle）和 `45ecc0dcc2afc811333ff203bd39995e98e80b05c5d82b8b7bcc5562b5ee41a5`（update）。
 

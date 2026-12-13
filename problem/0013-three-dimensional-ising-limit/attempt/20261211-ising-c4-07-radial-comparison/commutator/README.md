@@ -1,6 +1,6 @@
 # 平行光线的一阶局域性
 
-本目录为 `ising-c4-07` 的独立研究子任务。目标见[本端入口](../ATTEMPT.md)，固定三维最近邻单位耦合临界零场自由态，研究 Comparator C 的尺度律分支。复用[结果池](../../../../../../research-discussion/zoo/ising/result.md)，不把跨端候选稿当作已验证定理。
+本目录为 `ising-c4-07` 的独立研究子任务。目标见[本端入口](../ATTEMPT.md)，固定三维最近邻单位耦合临界零场自由态，研究 Comparator C 的尺度律分支。复用[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)，不把跨端候选稿当作已验证定理。
 
 * [分离横窗 (1)–(2)](local.md) 把 [02 的正差](../../20261211-ising-c4-02-entropy/metric.md) 消去化为不同横向区间上两条光线对易子的初速为零。只要求原始两个剖面为紧支，后面把导数而非原函数局部化。归约已手查，分离初速尚待证。
 * [08 的有界剖面](../../20261211-ising-c4-08-even-spectrum/ward/measure.md)及其[抛物线加强](../../20261211-ising-c4-08-even-spectrum/ward/equality.md)涉及伸缩不变概率的增广网，后者给 $h=\kappa$。本目录的归约只用 $\kappa\le h$。这项区别不能直接通过对易子代数消除。

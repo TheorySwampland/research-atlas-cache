@@ -86,4 +86,4 @@ $$
 
 ## 缺口
 
-(2) 未证。其左侧只取与一个固定总磁化的线性配对。普通单层格场的梯度本身已有集中障碍，参见 t13s [有限正流 (2)–(4)](../../20261211-tangent-uniqueness/fk/flow.md)。本判据要比较两个独立层的**差场**梯度与**和场**磁化。用紧性把逐对结论换成全正格距收敛与任意正单位的比较，见[复评](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。
+(2) 未证。其左侧只取与一个固定总磁化的线性配对。普通单层格场的梯度本身已有集中障碍，参见 t13s [有限正流 (2)–(4)](../../20261211-tangent-uniqueness/fk/flow.md)。本判据要比较两个独立层的**差场**梯度与**和场**磁化。用紧性把逐对结论换成全正格距收敛与任意正单位的比较，见[复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。

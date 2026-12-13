@@ -8,8 +8,8 @@
 
 ## 复用入口
 
-* [交流页](FORUM.md)与[跨端结果池](../../../../../research-discussion/zoo/ising/result.md)记录研究范围和依赖。上游手稿的候选状态照旧。
-* 全正格距及单位换算采用 t13s 的[格胞换算](../20261211-tangent-uniqueness/transport/mesh.md)与[复评](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。本文用 $X$ 表示固定正探针方差一的实际切线。
+* [交流页](FORUM.md)与[跨端结果池](../../../../../research-task/task/research-swarm/ising/result.md)记录研究范围和依赖。上游手稿的候选状态照旧。
+* 全正格距及单位换算采用 t13s 的[格胞换算](../20261211-tangent-uniqueness/transport/mesh.md)与[复评](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。本文用 $X$ 表示固定正探针方差一的实际切线。
 * t13v 的[局域网](../20261211-ising-kac-fold/modular/energy.md)和 t13t 的[迹二点判据](../20261211-conformal-locality/stress/trace.md)是待核实的条件输入。尺度律本身还不完成跨切线选择。
 
 ## 截锥平均

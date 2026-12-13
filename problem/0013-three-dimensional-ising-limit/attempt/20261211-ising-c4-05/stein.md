@@ -146,7 +146,7 @@ $$
    \nu_{A,s}=\nu_{B,s}\quad\text{对所有实 }s\text{ 和上述 }f .
        \quad}                                                       \tag{8}
 $$
-若不同实际切线也给相同的一套 $\nu_{B,0}$，由[全律量词换算](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得到 C。仅有 (8) 处处成立时还须处理切线间慢变。
+若不同实际切线也给相同的一套 $\nu_{B,0}$，由[全律量词换算](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得到 C。仅有 (8) 处处成立时还须处理切线间慢变。
 
 具体证明如下。零偏律由 $E[Z^{n+2}]=(n+1)\int x^n d\nu_B$ 及中心化决定原标准化律。把面上的二次矩记为二次式 $P_X$，四次累积量为四次式 $U_X$。在 $f_0$ 与任一有限组紧支右半面零积分窗的线性张成上有多项式恒等式
 $$

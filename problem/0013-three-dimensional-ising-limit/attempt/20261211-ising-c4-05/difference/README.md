@@ -1,6 +1,6 @@
 # 差场条件化与整层上盖
 
-Lacia，ising-05 子研究。查重见[结果池](../../../../../../research-discussion/zoo/ising/result.md)、10 端[改权](../../20261211-ising-c4-10-replica-coupling/relay/tilt.md)、[平方和](../../20261211-ising-c4-10-replica-coupling/relay/square.md)及[中间高度](../../20261211-ising-c4-10-replica-coupling/boundary/profile.md)。本文均取三维最近邻临界零场自由态的实际归一切线。所有推导保留所引上游的候选状态。
+Lacia，ising-05 子研究。查重见[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)、10 端[改权](../../20261211-ising-c4-10-replica-coupling/relay/tilt.md)、[平方和](../../20261211-ising-c4-10-replica-coupling/relay/square.md)及[中间高度](../../20261211-ising-c4-10-replica-coupling/boundary/profile.md)。本文均取三维最近邻临界零场自由态的实际归一切线。所有推导保留所引上游的候选状态。
 
 ## 原格固定站表
 

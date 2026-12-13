@@ -120,4 +120,4 @@ $$
 
 由质量双侧幂和分部，$W_X(E)\asymp E^4 S_X(E)$，其中 $S_X(E)=2\pi\rho_X([0,E])$。下盖只须保留 $m<E/2$。$l_X'$ 一致有界且一致 Lipschitz。确实 $W_X$ 的 Euler 导数至两阶均由 $C E^4 S_X(E)$ 上盖，二阶按几乎处处读，一阶用紧支连续核，随切线在紧段连续。故 $(Ll_X)(0)$ 有界且随切线连续，近零取对称二阶差，远处用一致一阶界。按[整锥稿的原函数](cone.md#两端聚点)，它是 $X\mapsto (J*l_X')(0)$ 的轨道导数，$\widehat J(\xi)=\tanh(\pi\xi/2)/\xi$。对于仅有 $C^{1,1}$ 的 $l_X$，先在 $x$ 作光滑紧支近似单位，此式两端在紧段收敛且极限导数连续，故仍逐点成立。
 
-若有非固定切线，取 02 [原格回归 (6)–(7)](../../20261211-ising-c4-02-entropy/balance/return.md)的非零测度。由 (1)、(4) 该轨道导数在全部非固定点严格负，正部为零，按回归的单侧平衡其积分只能为零，矛盾。故每枚切线均已固定。按 07 [有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[题面量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)即得完整 C。
+若有非固定切线，取 02 [原格回归 (6)–(7)](../../20261211-ising-c4-02-entropy/balance/return.md)的非零测度。由 (1)、(4) 该轨道导数在全部非固定点严格负，正部为零，按回归的单侧平衡其积分只能为零，矛盾。故每枚切线均已固定。按 07 [有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[题面量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)即得完整 C。

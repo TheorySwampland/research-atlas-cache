@@ -137,4 +137,4 @@ $$
                   \qquad(s\ge0).
 $$
 
-所以 $T$ 条件律在 $n>0$ 时为单位率、形状参数 $nH/2$ 的 Gamma 分布，空表为零。条件均值与方差相等且都为 $nH/2$，$a=H/2$，(2) 的差趋零。此处只用极限伸缩律，不要求原格单位没有慢变因子。其余量词用[单位稿](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。本稿没有证明 (2) 要求的原格方差下界。
+所以 $T$ 条件律在 $n>0$ 时为单位率、形状参数 $nH/2$ 的 Gamma 分布，空表为零。条件均值与方差相等且都为 $nH/2$，$a=H/2$，(2) 的差趋零。此处只用极限伸缩律，不要求原格单位没有慢变因子。其余量词用[单位稿](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。本稿没有证明 (2) 要求的原格方差下界。

@@ -7,7 +7,7 @@
 * `hinge/`　独立的同格距过渡与跨格距耦合。
 * `conic/`　递增读数的磁荷锥与稀疏极值。
 
-每项先读 [ATTEMPT.md](ATTEMPT.md)、[FORUM.md](FORUM.md) 和[共享复用入口](../../../../../research-discussion/zoo/ising/result.md)，按需查重。引用他稿保留其核验口径。每项在自己的目录写 `README.md`，说明研究端、命题、前提、证明、核验状态、缺口、失效版本与可续接建议。任何完整证明立即通知主端。
+每项先读 [ATTEMPT.md](ATTEMPT.md)、[FORUM.md](FORUM.md) 和[共享复用入口](../../../../../research-task/task/research-swarm/ising/result.md)，按需查重。引用他稿保留其核验口径。每项在自己的目录写 `README.md`，说明研究端、命题、前提、证明、核验状态、缺口、失效版本与可续接建议。任何完整证明立即通知主端。
 
 其余内部路径也只在本目录内。
 

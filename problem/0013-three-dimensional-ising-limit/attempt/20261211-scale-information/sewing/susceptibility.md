@@ -1,6 +1,6 @@
 # 一个确定背景下的原格协方差符号
 
-ising-04，Lacia。用[确定镜像对 (1)–(6)](paired.md)及[一枚实窗 (1)–(3)](molecule.md)的同题候选输入。到完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)时，另用[07 端消漂](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。下面两项判据允许固定全部符号为正，无须给任何格列指定其切线或远磁荷。
+ising-04，Lacia。用[确定镜像对 (1)–(6)](paired.md)及[一枚实窗 (1)–(3)](molecule.md)的同题候选输入。到完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)时，另用[07 端消漂](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。下面两项判据允许固定全部符号为正，无须给任何格列指定其切线或远磁荷。
 
 ## 判据
 

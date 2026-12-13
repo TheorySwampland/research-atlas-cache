@@ -25,7 +25,7 @@ $$
 * [任务登记和复核](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/bfss-69/review.md) 的 `status.toml` 只有名称、类型和编号。2026-10-26 复核维持当时约 30% 的主观进度，未独立重证。
 * [旧单元](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/STATUS.md) 的结果按待复核研究推导处理。第 1 批给出普通旋转类型的非紧性以及 $N\ge5$ 时 superspin 与颜色共轭各扇区的连续通道。第 60 批主张在固定 $N,M$ 下，所有 $E\in[0,M]$ 本征态的 $\langle X\rangle^{1/2}$ 范数一致受控，因而含阈值总重数有限。后者若成立，原题等价于每个指定秩正点子空间无限维。第 108 批得到若干通道加权提取等估计，完整匹配仍缺失。
 * [旧尝试一](../20261027-threshold-boundary/ATTEMPT.md) 给出高角动量阈值、受约束局部快模间隙与力模型估计。[旧尝试二](../20261128-embedded-channel/ATTEMPT.md) 在 `bf8c05f80cfb6ef18dab8468a131e19e17d329eb` 给出 $SU(3)$ 近井窗剔除有限维核心后的补算子无本征值，以及依赖 Qi 交换子输入的非阈值边界矩阵判据。其精确隧穿振幅、矩阵是否奇异和全部高能扇区均未判定。这里按旧稿主张列出，不假设它们已获独立验证。
-* [查重总表](https://github.com/ACACIA0047/research-discussion/blob/48635fc7a2c0ff234e3374008383b6339b62786a/zoo/atlas/STATUS.state.md) 将 #69 标为可派发。启动后同步出现的 `research-discussion/zoo/lean/screen/spectral-b.md` 于 02:43 UTC 核对，读取时的 Git blob 为 `472561004a7173ac0cea0663a2df41f2dbf5b2bf`。其 #69 条目区分了阈值外局部有限性和含阈值有限性的本机推导，均不足以决定原题。
+* [查重总表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/atlas/STATUS.state.md) 将 #69 标为可派发。启动后同步出现的 `research-task/task/research-swarm/lean/screen/spectral-b.md` 于 02:43 UTC 核对，读取时的 Git blob 为 `472561004a7173ac0cea0663a2df41f2dbf5b2bf`。其 #69 条目区分了阈值外局部有限性和含阈值有限性的本机推导，均不足以决定原题。
 
 ## 外部证据
 

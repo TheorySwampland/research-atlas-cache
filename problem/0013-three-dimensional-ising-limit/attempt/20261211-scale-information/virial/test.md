@@ -1,6 +1,6 @@
 # 固定两枚原格法向差及独立符号的全律检验
 
-ising-04，Lacia。目标为 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md) 的 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。条件输入为 [固定面点恢复](anchor.md)、[有号方格 (1)–(6)](checker.md) 及所引各稿，另用 t16v [固定偶极 (1)–(2)](../../20261211-tangent-uniqueness/field/dipole.md#固定偶极的极限)、[分离磁点传递](../../20261211-tangent-uniqueness/field/point-zero.md#从场律到逐点磁矩)、[线性面迹](../../20261211-tangent-uniqueness/fk/trace.md) 和 [全量词复评](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。本检验不经过先证尺度律、再消除慢漂移的路线。
+ising-04，Lacia。目标为 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md) 的 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。条件输入为 [固定面点恢复](anchor.md)、[有号方格 (1)–(6)](checker.md) 及所引各稿，另用 t16v [固定偶极 (1)–(2)](../../20261211-tangent-uniqueness/field/dipole.md#固定偶极的极限)、[分离磁点传递](../../20261211-tangent-uniqueness/field/point-zero.md#从场律到逐点磁矩)、[线性面迹](../../20261211-tangent-uniqueness/fk/trace.md) 和 [全量词复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。本检验不经过先证尺度律、再消除慢漂移的路线。
 
 ## 原格上的数
 
@@ -70,7 +70,7 @@ $$
 
 若 C 成立，按候选的相对紧性、单位距分离点传递和非零单位换算，$1/g_R$ 规范下所有子列极限同律。确实同一规范的极限在单位距离二点为一，已知非零切线只差正常数时该常数只能是一。由 (3)，每个固定 $l$ 的有限张表上 (1) 的差一致趋零，故 $d_l=0$。
 
-反之若 C 失败，按 [全量词复评](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)，存在两列 $R,S$ 给出两枚不同的单位距归一实际切线 $X,Y$。具体地，在全尺度磁幂、矩传递及 Wick 上盖下，该规范相对紧且固定非负非零探针的方差上下有界离零。若该规范只有一枚场律极限，则沿全部正实格距 $a\downarrow0$ 有场律及全部混合矩收敛，取格点和规范 $a^3/g_{1/a}$ 即可。格胞积分与格点和的差按半范数趋零。任意另一确定正归一化给非零弱极限时，其相对系数趋零的子列只能给零，趋无穷的子列由四次矩和 Paley–Zygmund 违反紧性。故抽到一条相对系数趋于正常数的子列即可识别非零弱切线。这样会得到 C，矛盾。
+反之若 C 失败，按 [全量词复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)，存在两列 $R,S$ 给出两枚不同的单位距归一实际切线 $X,Y$。具体地，在全尺度磁幂、矩传递及 Wick 上盖下，该规范相对紧且固定非负非零探针的方差上下有界离零。若该规范只有一枚场律极限，则沿全部正实格距 $a\downarrow0$ 有场律及全部混合矩收敛，取格点和规范 $a^3/g_{1/a}$ 即可。格胞积分与格点和的差按半范数趋零。任意另一确定正归一化给非零弱极限时，其相对系数趋零的子列只能给零，趋无穷的子列由四次矩和 Paley–Zygmund 违反紧性。故抽到一条相对系数趋于正常数的子列即可识别非零弱切线。这样会得到 C，矛盾。
 
 对上述不同的 $X,Y$，按 [随机正负小方 (2)](checker.md#首次差异) 在同一对切线上取得 $N,c,p$。固定 $l$ 后，两列上的 (3) 对有限张表一致，故将 $c$ 减半就能把两种概率同时传回原格。这给出失败时的严格下盖，证 (2) 以及逐幂阈值的版本。
 

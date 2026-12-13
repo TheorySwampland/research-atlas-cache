@@ -1,6 +1,6 @@
 # 任一实际磁切线的物理零质量壳
 
-本端 ising-c4-07，目标为固定最近邻临界 Ising 的 [Comparator C](../ATTEMPT.md)。本目录研究完整物理平移谱的一项条件结论。沿用[结果池](../../../../../../research-discussion/zoo/ising/result.md)中的上游候选稿。这里没有要求场律满足尺度律，也未证明 C。
+本端 ising-c4-07，目标为固定最近邻临界 Ising 的 [Comparator C](../ATTEMPT.md)。本目录研究完整物理平移谱的一项条件结论。沿用[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)中的上游候选稿。这里没有要求场律满足尺度律，也未证明 C。
 
 ## 结论
 

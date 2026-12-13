@@ -61,6 +61,6 @@ $$
 
 ## 判据的范围
 
-由 (2)，如果这些原格读数都有极限，则任意两枚方差一切线的正源 $Q$ 都相同，由 t13s 的[磁响应恢复](../../20261211-tangent-uniqueness/transport/charge.md)同律。最后由[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的紧性、矩传递与换单位链条得到 C。反向由归一磁切线唯一和 (2) 得到。
+由 (2)，如果这些原格读数都有极限，则任意两枚方差一切线的正源 $Q$ 都相同，由 t13s 的[磁响应恢复](../../20261211-tangent-uniqueness/transport/charge.md)同律。最后由[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的紧性、矩传递与换单位链条得到 C。反向由归一磁切线唯一和 (2) 得到。
 
 在 (1) 的比值里不再需要输入 $A(d),T(L_*)$ 或首项幂的数值。仍须在格源中指定场单位 $u_R$。该读数的终端位于源支撑外，不可把[平台公式 (5)](local.md)中两边共用的齐次强场误差直接代入。

@@ -1,6 +1,6 @@
 # 只检验一个高度的整面迹
 
-**候选等价条件，上盖待证。** 用[单高度恢复 (1)](trace.md)、[整面传递 (5)](plane.md)、[固定倍率选择 (4)](stress.md#两种外门)和 10 端[法向流局部化 (1)–(5)](../../20261211-ising-c4-10-replica-coupling/boundary/locality.md)。从每一枚实际切线都有尺度律到 Comparator C，还需 07 端[有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)，这条长链此处未独立复核。
+**候选等价条件，上盖待证。** 用[单高度恢复 (1)](trace.md)、[整面传递 (5)](plane.md)、[固定倍率选择 (4)](stress.md#两种外门)和 10 端[法向流局部化 (1)–(5)](../../20261211-ising-c4-10-replica-coupling/boundary/locality.md)。从每一枚实际切线都有尺度律到 Comparator C，还需 07 端[有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)，这条长链此处未独立复核。
 
 取同一体窗的方差归一化，记 $X^{[a]}=X(a\,\cdot)/a_X(a)$，其中 $a_X(a)$ 是相应标准差。对任意一枚实际归一切线 $X$，设
 $$

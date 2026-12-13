@@ -54,6 +54,6 @@ $$
 
 ## 回到全部正实格距
 
-于是 $\mathcal K=\mathcal F$。由 [07 的有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及其前件排除固定点集合内的慢漂移。由[题面量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得固定探针方差一时的全正实格距弱收敛、非零性和全部混合矩收敛，任意其它正确定单位的非零弱极限仅差正常数。这里的证明未指定磁场的纯幂归一化。
+于是 $\mathcal K=\mathcal F$。由 [07 的有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及其前件排除固定点集合内的慢漂移。由[题面量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得固定探针方差一时的全正实格距弱收敛、非零性和全部混合矩收敛，任意其它正确定单位的非零弱极限仅差正常数。这里的证明未指定磁场的纯幂归一化。
 
 **核验边界**　本文使用了 02、07 两端的局部长度、原格回归及排慢漂移手稿。若其中的原格输入未通过，前两步仍是逐条切线的条件结论。当前最直接的未证项是 (1) 或 (2)。

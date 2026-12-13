@@ -6,7 +6,7 @@
 
 ## 研究记录
 
-* 先读 [t13v 平面密度](../report.md)、[输运索引](../transport/INDEX.md)和[反向熵](../dust.md)，本机版本 e906598d。[t13s 三维密度](../../20261211-tangent-uniqueness/entropy/density.md)及[单面重建](../../20261211-tangent-uniqueness/fk/single.md)为 53550e63。查重另见[结果池](../../../../../../research-discussion/zoo/ising/result.md)和[首批勘误](../../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md)。
+* 先读 [t13v 平面密度](../report.md)、[输运索引](../transport/INDEX.md)和[反向熵](../dust.md)，本机版本 e906598d。[t13s 三维密度](../../20261211-tangent-uniqueness/entropy/density.md)及[单面重建](../../20261211-tangent-uniqueness/fk/single.md)为 53550e63。查重另见[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)和[首批勘误](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md)。
 * [平面首项](response.md)用完整报告的最优线性高斯输运剔除短距发散。首次分离阶按平面测量，可能与体内不同。此前的[体域首项](../transport/response.md)只直接处理二点核平方可积时的整表。
 
 * [二次费用 (1)–(3)](cost.md)直接比较整盘和两半各自最优的平方距离。三份费用可以分别发散，先相减则在任意两条各自收敛的格距列上有有限极限，其为零恰当两枚体切线同律。

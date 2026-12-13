@@ -24,7 +24,7 @@ $$
 * [登记与评估](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/syk-eth-63) 的 status.toml 只登记问题。review.md 评估至 03024d7 和并入 c4f9598 的部分工作，自述未独立复核证明。其批评是指数个精确本征态仍未受控，固定阶平均量无法弥合此缺口。
 * [旧单元截至 411fd04](https://github.com/ACACIA0047/syk-r-concentration/tree/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth) 的最新入口为 output/report.md 和 work/continuation.md。output/handoff.md 只记较早暂停。旧稿自报单模上界严格小于 $1/\sqrt 2$，仍为正常数，还给出了有限时间近似本征态的阻碍。对这些分支未作独立认证，本次证明不默认它们成立。
 * 已核对 [work/selected-subsystem-eth.md](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/selected-subsystem-eth.md) 中的条件球面步骤。固定其余 $s-1$ 个正交方向后，最后方向上的期望值是长度至多一的向量与 $N-s+1$ 维均匀单位向量的内积。长度界来自一组两两反对易的 Hermitian 对合。以球面偶矩估计矩母函数，再用局部 Clifford 展开和并集界，得到 $2K_m k_N \exp[-(N-2m+1)\varepsilon^2/(2K_m)]$，其中 $K_m=2^{2m-1}-1$，$k_N$ 为旋转不变选态族的大小上限。此处空选集取零。取全带并集时指数代价为 $N(\log 2)/2+O(1)$，小 $\varepsilon$ 下无效。
-* 已读 research-discussion 的 zoo/atlas/STATUS.state.md 中 #63 的放行与 t14q 分派记录、zoo/lean/review/partial-spectral.md 的 #63 评估和 2026-12-12 的 zoo/lean/screen/spectral.md（启动后落盘，读取版本 SHA-256 为 `1e1b0affb60ef1cada4e6506304462fa0d72ef5da28a5c02209cbfc8e147411c`）。这些记录没有给出全带结论。
+* 已读 research-task 的 task/research-swarm/atlas/STATUS.state.md 中 #63 的放行与 t14q 分派记录、task/research-swarm/lean/review/partial-spectral.md 的 #63 评估和 2026-12-12 的 task/research-swarm/lean/screen/spectral.md（启动后落盘，读取版本 SHA-256 为 `1e1b0affb60ef1cada4e6506304462fa0d72ef5da28a5c02209cbfc8e147411c`）。这些记录没有给出全带结论。
 
 ## 外部检索
 

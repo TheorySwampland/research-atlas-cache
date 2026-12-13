@@ -11,11 +11,11 @@
 | [Atlas #38](../../problem.md) | `research-atlas-cache` 的题面提交 `24f1092a125a9e933aeaad91a675bada59158d70`。列出的 $P$、$a$、$Y$、实欧氏支、树级 1 和无额外有限因子均保留。 |
 | [Comparator 题面](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0038-six-point-complete-monotonicity/statement.md) | `research-atlas-comparator` 提交 `72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`。该目录的 `source/entry.md`、`status.toml`、`review.toml` 均已对照。全圈 `Blocked`，二圈 `Proposed proof`，题面审核指纹 `7759824bfe8d603a`。审核的是题面。`TwoLoop/Challenge.lean` 仍以 `sorry` 占位。 |
 | [本机原稿](https://github.com/ACACIA0047/planar-n4-amplitude/blob/affdcbf66813ae772b4474650983a6cde3fa4d64/research/six-point-complete-monotonicity/work/two-loop.md) | `Topic/planar-n4-amplitude` 的 `research/six-point-complete-monotonicity`，所读仓头 `f0025b4e1f427ea012444cb6f6b25a3431650585`。`work/two-loop.md` 最后改动 `affdcbf66813ae772b4474650983a6cde3fa4d64`。另用 `work/two-loop-log.md` 的面消去、`work/physical-ladder.md` 的单级参数化及该单元 `STATUS.md` 的高圈边界。均按未刊候选结果处理。 |
-| 复核意见 | `research-discussion/zoo/lean/review/partial-field.md` 中 #38。所读文件 SHA-256 为 `b28494bb97a1571afa743bba1423cbec08b0ea2efd9b634c4fc1c2cbd37e73b0`。该评估指出根式和积分需函数级对接，并提出用双混合导数、光滑延拓和一元下界来核验。 |
+| 复核意见 | `research-task/task/research-swarm/lean/review/partial-field.md` 中 #38。所读文件 SHA-256 为 `b28494bb97a1571afa743bba1423cbec08b0ea2efd9b634c4fc1c2cbd37e73b0`。该评估指出根式和积分需函数级对接，并提出用双混合导数、光滑延拓和一元下界来核验。 |
 
 ### 后续复核
 
-* `research-discussion/zoo/lean/review/six-point-update.md` 核对二圈纸面推导，所读 SHA-256 为 `6461a5a75f51244b471afcc092f9df3295073b04074a3cf05d75bee59b8af341`。已在主稿第 1 节明确两处商的定义域和可去值。
+* `research-task/task/research-swarm/lean/review/six-point-update.md` 核对二圈纸面推导，所读 SHA-256 为 `6461a5a75f51244b471afcc092f9df3295073b04074a3cf05d75bee59b8af341`。已在主稿第 1 节明确两处商的定义域和可去值。
 * 同目录 `high-loop.md` 所读 SHA-256 为 `7468fae3d9b1be2defcd4d27fc346cdcc68708c9d2d26f8a9536ec051a770eaa`。其所引二圈 Comparator 验收记录限于非严格符号与光滑性，由协调端另行安排。本端未执行形式验证。其对本端四、五圈的审阅以 `d8bf8eaf` 为快照，复查了输入、端点部分等式、四圈有限补集和五圈树结构等，未独立核对所有算术。后续补入的 [作者文件还原](input.md) 和 [高圈代数](higher/line.md) 超出该评审快照。
 
 ## 题面核对

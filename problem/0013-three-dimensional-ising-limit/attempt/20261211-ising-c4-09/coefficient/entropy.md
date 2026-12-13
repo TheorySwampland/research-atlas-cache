@@ -41,7 +41,7 @@ $$
                       E_X(f)-E_Y(f)=c\,m(f)
                           \qquad(f\ge0),                           \tag{5}
 $$
-其中 $c=E_X(p)-E_Y(p)$。这一步先在概率窗相减，再用 (3)。下面证明 (5) 使两场同律至正常数。方差一再使常数为一。最后用[紧性、矩传递与单位换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)即可得 C 的全实格距收敛和任意确定正单位的非零弱切线比较。
+其中 $c=E_X(p)-E_Y(p)$。这一步先在概率窗相减，再用 (3)。下面证明 (5) 使两场同律至正常数。方差一再使常数为一。最后用[紧性、矩传递与单位换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)即可得 C 的全实格距收敛和任意确定正单位的非零弱切线比较。
 
 ## 远隔两窗
 

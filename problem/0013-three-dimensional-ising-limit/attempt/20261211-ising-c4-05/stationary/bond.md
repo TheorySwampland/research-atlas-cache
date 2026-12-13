@@ -1,6 +1,6 @@
 # 一枚固定格键与同层全正线段
 
-**候选条件证明，ising-05。** 使用[投影配平 (1)–(3)](projection.md)、[单高悬浮 (2)](layer.md)、[平壁两端 (1)–(3)](../positive.md)、[反向投影 (2)–(5)](../obstacle/pair.md)、[磁窗与壁单位 (2)–(7b)](../audit/mouth.md)及其上游。正传递使用原格层链，参见[同层硬段 (6) 前](../../20261211-ising-kac-fold/filament/stack.md)。最后用[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。这里不假设尺度律，也不使用 07 排慢漂移。所有几何只在题设原格上作条件观测。
+**候选条件证明，ising-05。** 使用[投影配平 (1)–(3)](projection.md)、[单高悬浮 (2)](layer.md)、[平壁两端 (1)–(3)](../positive.md)、[反向投影 (2)–(5)](../obstacle/pair.md)、[磁窗与壁单位 (2)–(7b)](../audit/mouth.md)及其上游。正传递使用原格层链，参见[同层硬段 (6) 前](../../20261211-ising-kac-fold/filament/stack.md)。最后用[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。这里不假设尺度律，也不使用 07 排慢漂移。所有几何只在题设原格上作条件观测。
 
 ## 原格判据
 

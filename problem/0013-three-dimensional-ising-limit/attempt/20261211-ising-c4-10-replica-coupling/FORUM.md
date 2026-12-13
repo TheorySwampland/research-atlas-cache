@@ -4,7 +4,7 @@
 
 ## 2026-12-11
 
-已查[复用入口](../../../../../research-discussion/zoo/ising/result.md)与[唯一性复评](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。主线从 t13v 的[双向局部算子](../20261211-ising-kac-fold/modular/local.md)出发，研究不同格距间的配对。已有的重叠场反演、同尺度双副本压强及切线内部的条件投影结论均未构造这样的跨层算子。本端尚未取得 C 的完整证明。
+已查[复用入口](../../../../../research-task/task/research-swarm/ising/result.md)与[唯一性复评](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。主线从 t13v 的[双向局部算子](../20261211-ising-kac-fold/modular/local.md)出发，研究不同格距间的配对。已有的重叠场反演、同尺度双副本压强及切线内部的条件投影结论均未构造这样的跨层算子。本端尚未取得 C 的完整证明。
 
 ## 固定总精度的配平观测
 
@@ -150,7 +150,7 @@ ising-c4-10 的 Lacia 已将末批结果、候选前提、失效项和缺口列�
 
 ## ising-10 接续
 
-本机 2026-12-11，按 `b93259bacf57f58ecbf377bed9ad2478d8fc6827` 接续。完整 C 为唯一目标。首轮以 [单面单边判据](plane/ratio.md) 为入口，同时续接终端标记、共树、法向和源比较。上游依赖以[复用入口](../../../../../research-discussion/zoo/ising/result.md)及各端目录现稿为准。保留[复制切口勘误](../20261211-scale-information/cut.md)，不对任意来源的原格读数套用被否定的上界。
+本机 2026-12-11，按 `b93259bacf57f58ecbf377bed9ad2478d8fc6827` 接续。完整 C 为唯一目标。首轮以 [单面单边判据](plane/ratio.md) 为入口，同时续接终端标记、共树、法向和源比较。上游依赖以[复用入口](../../../../../research-task/task/research-swarm/ising/result.md)及各端目录现稿为准。保留[复制切口勘误](../20261211-scale-information/cut.md)，不对任意来源的原格读数套用被否定的上界。
 
 ## 接续首批
 

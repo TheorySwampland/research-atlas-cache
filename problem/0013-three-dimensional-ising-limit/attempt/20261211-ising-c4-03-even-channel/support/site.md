@@ -119,4 +119,4 @@ $$
                  \mathbf1_{\{\partial_s\Phi_c(X,0)>0\}}dc .
 $$
 
-$F$ 连续有界。换元 $\sigma_{-s}X$ 时 $\Phi_c$ 只平移并乘正数，所以 (4) 使 $F(\sigma_{-s}X)$ 在每条非固定轨道上严格递增。确实任两时刻之间取中间时刻，在那里必有某个 $c$ 使导数为零。严格凸性使两端的符号相反，连续性把异号扩到一段 $c$，其余参数不会反向。于是 $\int_0^1 F(\sigma_t X)dt$ 的正向轨道导数在非固定部分严格负。按 02 端点平衡，该部分若非空则有一份非零回归测度，此导数必可积且积分为零，矛盾。故全部实际切线固定，继由 07 [固定点集排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[题面量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得完整 C。
+$F$ 连续有界。换元 $\sigma_{-s}X$ 时 $\Phi_c$ 只平移并乘正数，所以 (4) 使 $F(\sigma_{-s}X)$ 在每条非固定轨道上严格递增。确实任两时刻之间取中间时刻，在那里必有某个 $c$ 使导数为零。严格凸性使两端的符号相反，连续性把异号扩到一段 $c$，其余参数不会反向。于是 $\int_0^1 F(\sigma_t X)dt$ 的正向轨道导数在非固定部分严格负。按 02 端点平衡，该部分若非空则有一份非零回归测度，此导数必可积且积分为零，矛盾。故全部实际切线固定，继由 07 [固定点集排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[题面量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得完整 C。

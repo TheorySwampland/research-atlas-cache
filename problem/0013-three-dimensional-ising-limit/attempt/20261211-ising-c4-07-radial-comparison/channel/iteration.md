@@ -67,4 +67,4 @@ $$
 当前已得的是条件核统一稳定、每步可选的有限字母规则和增益的有限盒公式。**尚未证明**字母律收敛或磁场的任意两个聚点相同。条件核的一致收敛本身也不保证选中唯一的 Gibbs 态。
 
 [local]: ../../20261211-tangent-uniqueness/transport/local.md
-[reduction]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[reduction]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md

@@ -2,7 +2,7 @@
 
 目标是在不预设尺度律时，从固定三维临界最近邻自由态的实际磁切线 $X$ 构造局部度量变分，检验其能否排除非尺度协变切线。若全体实际切线各有尺度律，另须接回[本端主稿](../sphere/conjugacy.md)和[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 
-本分支只使用同题候选输入。版本沿[结果池](../../../../../../research-discussion/zoo/ising/result.md)及[本端入口](../ATTEMPT.md)，未独立核验全部上游推导，也未作 Lean 验证。下列均为候选数学稿。工作进行中，尚未证明 C。
+本分支只使用同题候选输入。版本沿[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)及[本端入口](../ATTEMPT.md)，未独立核验全部上游推导，也未作 Lean 验证。下列均为候选数学稿。工作进行中，尚未证明 C。
 
 ## 交接
 

@@ -48,4 +48,4 @@
 * **两层联合变化**　[输运入口](transport/README.md)列出整段历史损失、图割费用、实际构造与下界缺口。t13v 的[整表等价 (3)](../20261211-ising-kac-fold/experiment.md)和[直方图费用](../20261211-ising-kac-fold/histogram.md)已把规则位置的稀疏实验接到高斯差报告。只用总变差等价时不能自动传递无界输运费。
 * **偶标量余项**　[单切线吸引](shell/selection.md)、[格环传递](shell/annulus.md)和[两枚磁多项式](shell/pair.md)列出了足够推出 C 的输入。取一条尺度协变切线时，还依赖 t13t 的[共形提升](../20261211-conformal-locality/ward/sum.md)、[径向谱](../20261211-conformal-locality/radial/space.md)。若已知每条切线各自协变，参看该端的[幂精度](../20261211-conformal-locality/choice/drift/rate.md)。只用已有的热秩一正幂余量，指数还达不到这里所需的三。
 * **选择全部磁矩**　[磁荷恢复](transport/charge.md)从一个开集内全部充分小的非负源的远端响应恢复该开集的场律。t13w 已给[零积分场的一致分离](../20261211-scale-rigidity/response/cubic.md)和[热荷分离](../20261211-scale-rigidity/response/sign.md)。它们给出可区分性，还需要在原格上排除这些分离。
-* **先查已有证明**　按[标题索引](INDEX.md)定位本目录，按[交流页](FORUM.md)查其他端。题面及旧成果范围见[问题](../../problem.md)。本机旧尝试的分类与固定版本链接在 `$HOME/Project/Research/research-discussion/zoo/ising/review/uniqueness/README.md`。
+* **先查已有证明**　按[标题索引](INDEX.md)定位本目录，按[交流页](FORUM.md)查其他端。题面及旧成果范围见[问题](../../problem.md)。本机旧尝试的分类与固定版本链接在 `$HOME/Project/Research/research-task/task/research-swarm/ising/review/uniqueness/README.md`。

@@ -1,6 +1,6 @@
 # 正键环带上的角响应与全律选择
 
-使用[接线 (5)](wire.md)、[弯曲正窗 (1)–(3)](curve.md)、[弱减键 (1)–(2)](bond.md)及所列候选输入。无须独立副本，所有图只改动同一张原格的有限条最近邻边，零场，键强可全取严格正。下文给出完整 C 的一个等价检验，其中排除慢漂移的方向用 07 端[球面共轭稿](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[全格距换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的候选前提。**待证的是角响应的次线性上界。**
+使用[接线 (5)](wire.md)、[弯曲正窗 (1)–(3)](curve.md)、[弱减键 (1)–(2)](bond.md)及所列候选输入。无须独立副本，所有图只改动同一张原格的有限条最近邻边，零场，键强可全取严格正。下文给出完整 C 的一个等价检验，其中排除慢漂移的方向用 07 端[球面共轭稿](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[全格距换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选前提。**待证的是角响应的次线性上界。**
 
 ## 真实二点
 

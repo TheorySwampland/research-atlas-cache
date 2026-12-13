@@ -1,6 +1,6 @@
 # ising-c4-09 接续
 
-2026-12-12 07:18 UTC。Lacia 按 Owner 经协调端 t13y 转达的指令收束 codex4 本轮，六个子代理均已保存、停止写入。下一端在本目录续接。**Comparator C 未证**，未向协调端报告完成证明。目标、写入界限与按批复用表见 [ATTEMPT.md](ATTEMPT.md)。先读项目及有关仓指引、[尝试流程](../../../../workflow/problem-attempt.md)和[复用总表](../../../../../research-discussion/zoo/ising/result.md)。这里均为数学工作稿。除入口所标局部复核外，各长链特别是 07 固定点选择、10 首次退出及实际切线输入保留候选状态。
+2026-12-12 07:18 UTC。Lacia 按 Owner 经协调端 t13y 转达的指令收束 codex4 本轮，六个子代理均已保存、停止写入。下一端在本目录续接。**Comparator C 未证**，未向协调端报告完成证明。目标、写入界限与按批复用表见 [ATTEMPT.md](ATTEMPT.md)。先读项目及有关仓指引、[尝试流程](../../../../workflow/problem-attempt.md)和[复用总表](../../../../../research-task/task/research-swarm/ising/result.md)。这里均为数学工作稿。除入口所标局部复核外，各长链特别是 07 固定点选择、10 首次退出及实际切线输入保留候选状态。
 
 ## 建议先接硬钉变分
 

@@ -1,6 +1,6 @@
 # 同一张原格的四个系数
 
-取[题面](../../../problem.md)指定的最近邻临界自由态，$\sigma,\tau$ 为独立副本，$D=\sigma-\tau,S=\sigma+\tau$，以下只读取 $\mathbb Z^2\times\{0\}$ 的**真实格站**。使用[局部中心速度](local.md)、[逐圈证明](smooth.md)的候选前提，包括 t13s [镜奇磁首项 (2)](../../20261211-tangent-uniqueness/defect/mirror-rank.md)、[任意有号磁首项](../../20261211-tangent-uniqueness/higher/signed.md)、[内外图样比较 (4)](../../20261211-tangent-uniqueness/fk/mixing.md)在原格的版本。另用[平面迹](../../20261211-tangent-uniqueness/fk/trace.md)及[整数格距与任意格距的换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。本文为条件证明。
+取[题面](../../../problem.md)指定的最近邻临界自由态，$\sigma,\tau$ 为独立副本，$D=\sigma-\tau,S=\sigma+\tau$，以下只读取 $\mathbb Z^2\times\{0\}$ 的**真实格站**。使用[局部中心速度](local.md)、[逐圈证明](smooth.md)的候选前提，包括 t13s [镜奇磁首项 (2)](../../20261211-tangent-uniqueness/defect/mirror-rank.md)、[任意有号磁首项](../../20261211-tangent-uniqueness/higher/signed.md)、[内外图样比较 (4)](../../20261211-tangent-uniqueness/fk/mixing.md)在原格的版本。另用[平面迹](../../20261211-tangent-uniqueness/fk/trace.md)及[整数格距与任意格距的换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。本文为条件证明。
 
 ## 量及结论
 

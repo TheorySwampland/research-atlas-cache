@@ -1,6 +1,6 @@
 # 同一枚有界相位的稀疏环带检验
 
-采用[格环乘法 (2)](ring.md)及其全部候选输入。下面的结论把每条实际切线的尺度律接入 07 端[排除慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)时，再用该长链及[固定归一到完整 C](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的候选前提。这里给出检验，**不声称已经证明所需上盖**。
+采用[格环乘法 (2)](ring.md)及其全部候选输入。下面的结论把每条实际切线的尺度律接入 07 端[排除慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)时，再用该长链及[固定归一到完整 C](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选前提。这里给出检验，**不声称已经证明所需上盖**。
 
 ## 一组环上的单一乘积
 

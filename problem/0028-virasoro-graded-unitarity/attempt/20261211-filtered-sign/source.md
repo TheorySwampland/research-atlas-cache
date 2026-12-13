@@ -12,7 +12,7 @@
 
 * [状态与 2026-11-16 评估](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/virasoro-graded-unitarity-28)登记为 Partial。评估明确只读记录，未复核证明。
 * [旧单元](https://github.com/ACACIA0047/virasoro-minimal-voa/tree/47256158d79266eae56cdcea295379985c97d737/research/virasoro-graded-unitarity)报告全部 $q$ 的 $p\le4$，全部层在 $q=5$ 到权 44、$q=7$ 到权 25，以及 $c\le-8192P^2$ 时的 $p\le P$。这些为原稿报告，不能用最后一项交换量词。旧稿的平面型归约可直接检查，详见下文。
-* research-discussion 的 zoo/atlas/STATUS.state.md 启动时标记本端在研，随后标为候选在审，避免重复已证参数及条件仿射转移。zoo/lean/review/partial-algebra.md 记载对奇数 $5\le q\le17$、$0\le h\le12$ 的 91 个矩阵另做了精确复算。该项没有验证无界层。
+* research-task 的 task/research-swarm/atlas/STATUS.state.md 启动时标记本端在研，随后标为候选在审，避免重复已证参数及条件仿射转移。task/research-swarm/lean/review/partial-algebra.md 记载对奇数 $5\le q\le17$、$0\le h\le12$ 的 91 个矩阵另做了精确复算。该项没有验证无界层。
 
 ## 形式等价
 
@@ -27,7 +27,7 @@ $$
 
 ## 外部查重
 
-2026-12-12 UTC 复查启动后出现的 zoo/lean/screen/algebra.md 第 28 题及上游说明，和 zoo/lean/review/partial-algebra.md 的既有结论一致。以下分开记录可用内容和限制。
+2026-12-12 UTC 复查启动后出现的 task/research-swarm/lean/screen/algebra.md 第 28 题及上游说明，和 task/research-swarm/lean/review/partial-algebra.md 的既有结论一致。以下分开记录可用内容和限制。
 
 * [Popov–Rastelli v5](https://arxiv.org/abs/2611.06616v5) 以 $L_{-2+2/q}(\mathfrak{sl}_2)$ 的分级幺正性为假设得到转移。检视 [LeanVOA 的第二层定理](https://github.com/Fedor-Popov/Lean_VOA/blob/faedf8eb9e3fe275d3ac09e645aac694e496e965/VOA/Examples/VirasoroLengthTwoLayerPositive.lean) 和[第 19 章](https://github.com/Fedor-Popov/Lean_VOA/blob/faedf8eb9e3fe275d3ac09e645aac694e496e965/Notes/Textbook/chapters/L19.tex)。无条件的仿射论证对 $k<-2$ 用普通流的 PBW 长度，Sugawara 向量计二。所需 $k=-2+2/q>-2$，且边界过滤不同。长度二结论不覆盖无界层。本次未编译这些文件。
 * [Kulkarni v1](https://arxiv.org/abs/2611.17403v1) 在过滤假设下给必要条件。[Beem–Garner](https://arxiv.org/abs/2509.10364) 的保性结论需输入分级幺正性。经 [INSPIRE](https://inspirehep.net/api/literature?q=refersto%3Arecid%3A2955873) 查询原论文、Popov–Rastelli 和 Kaufmann 的引用集（各 14、1、5 项），并按题名、分级幺正、Kaufmann 和边界容许级别检索，未找到覆盖全题的定理。

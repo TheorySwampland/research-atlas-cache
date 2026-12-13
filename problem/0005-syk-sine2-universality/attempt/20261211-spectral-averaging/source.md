@@ -24,11 +24,11 @@ $$
 * [控制面](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/syk-sine2-5/status.toml) 指向[第十五批总结](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/output/RESULT.md)。[2026-11-16 评估](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/syk-sine2-5/review.md) 针对较早的 `01099a6` 及工作文件，且明言未复核证明。
 * 旧稿通过可构造积分、径向平均和横截零点得到 $c_N\in(0,+\infty]$，用纯态四次期望下界在 $N=10,18$ 排除无穷。$N=26$ 已有所有四次期望均为零的态。不能沿用全体纯态梯度下界。
 * [旧稿圈方程归约](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/stationary-window.md) 依赖两条尚无证明的微观协方差收缩估计及尺度匹配，转移律的多项式精度不提供这些估计。
-* 启动时 research-discussion/zoo/atlas/STATUS.state.md 中本题为可派发，随后登记 `t14c`。02:41 UTC 查 `zoo/lean/screen/spectral.md` 未见文件或本地 Git 历史。可用的 `zoo/lean/review/partial-spectral.md` 本题段落重申旧稿边界，并指出广义 Wigner 的结果不能套用。
+* 启动时 research-task/task/research-swarm/atlas/STATUS.state.md 中本题为可派发，随后登记 `t14c`。02:41 UTC 查 `task/research-swarm/lean/screen/spectral.md` 未见文件或本地 Git 历史。可用的 `task/research-swarm/lean/review/partial-spectral.md` 本题段落重申旧稿边界，并指出广义 Wigner 的结果不能套用。
 
 ## 本轮查重
 
-2026-12-12 02:47 UTC 复查，`research-discussion/zoo/lean/screen/spectral.md` 已补齐，读取时 Git blob `cc87f778977d087e910c608e50d3a2b08cd8786e`。第 7、25 行准许继续，所引官方提交与上文相符。本轮同时检查 arXiv 题名和摘要的 SYK 与 Sachdev 检索、微观谱统计关键词、下列资料和定理适用范围。未找到恰好解决原题的证明或反例。这一结论有检索范围限制。文献的定理陈述与版本经过核对，未独立重审其整篇证明，也未运行 Lean。
+2026-12-12 02:47 UTC 复查，`research-task/task/research-swarm/lean/screen/spectral.md` 已补齐，读取时 Git blob `cc87f778977d087e910c608e50d3a2b08cd8786e`。第 7、25 行准许继续，所引官方提交与上文相符。本轮同时检查 arXiv 题名和摘要的 SYK 与 Sachdev 检索、微观谱统计关键词、下列资料和定理适用范围。未找到恰好解决原题的证明或反例。这一结论有检索范围限制。文献的定理陈述与版本经过核对，未独立重审其整篇证明，也未运行 Lean。
 
 | 来源 | 可用结论与边界 |
 | --- | --- |

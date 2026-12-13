@@ -21,9 +21,9 @@
 * `research-task` 的 `04c8d54a0360cb69a1a367f75580c1c4d5343076` 中，[登记与复核](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/bfss-70) 区分了 8.1 的定性间隙和 8.2 的局部构型排除。2026-10-26 的 20% 是主观进度估计，复核明确未独立重证整条推导。
 * [旧单元](https://github.com/ACACIA0047/bfss-matrix-model/tree/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum) 读 ENTRY、STATUS、input 来源及相关批次。第 84 批报告每个固定秩的定性正点谱间隙，第 100 批对一族四酉矩阵的旋转邻域给出局部 Dirichlet 估计。原作者标注了待独立复核的范围。即使接受二者，随秩的间隙下界及其它区域都还需要论证。
 * 本仓该题此前最后一笔为 `f6d78d1b50b038870c717a2a617c6b940d15be7b`。已查 15 份旧入口。以 [coherent bundle](../20261028-coherent-bundle-source/ATTEMPT.md) 为例，$R\gg N^8$ 的快基态投影控制外区已有质量，不能推出原本征态有非消失外区质量。旧稿只作为线索，使用时逐项标明依赖。
-* `research-discussion/zoo/atlas/STATUS.state.md` 的本题条目指出固定秩不覆盖严格增秩和 $2N\varepsilon$ 极限，分配给 `t14v` / `atlas-70`。启动时 `zoo/lean/screen/spectral-b.md` 尚未落盘。
+* `research-task/task/research-swarm/atlas/STATUS.state.md` 的本题条目指出固定秩不覆盖严格增秩和 $2N\varepsilon$ 极限，分配给 `t14v` / `atlas-70`。启动时 `task/research-swarm/lean/screen/spectral-b.md` 尚未落盘。
 
-* 随后已读 `research-discussion/zoo/lean/screen/spectral-b.md` 中本题的证据与来源（SHA-256 `82974f4189a199c5339cb4ac3669c6e0d2a3353b5418d68261ecac08fac54c6d`）。它将本题放行，特别提醒检验 $1/N$ 量级、精确点谱及跨秩一致性。
+* 随后已读 `research-task/task/research-swarm/lean/screen/spectral-b.md` 中本题的证据与来源（SHA-256 `82974f4189a199c5339cb4ac3669c6e0d2a3353b5418d68261ecac08fac54c6d`）。它将本题放行，特别提醒检验 $1/N$ 量级、精确点谱及跨秩一致性。
 
 ## 论文边界
 

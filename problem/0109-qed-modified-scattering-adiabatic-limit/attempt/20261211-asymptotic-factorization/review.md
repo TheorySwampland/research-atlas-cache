@@ -51,7 +51,7 @@ against the product of the two boosted profiles. It follows by integrating the t
 
 The internal checks above were followed by a fresh end-to-end reading of the proof in reverse dependency order, starting at [the limit argument](limit.md). It found no surviving counterconfiguration for the ordinary graded convention. In particular the use of A.4 on the enlarged packets was checked again. The [finite-product argument](timelike.md#finite-products) now records the density proof in positive polynomially weighted \(L^2\) norms. The point of this choice is that removing a ball at the massless origin need not converge in the full angular Schwartz topology.
 
-I also checked the separate review notes under `research-discussion/zoo/lean/review/`, without changing them. The versions read on 12 December 2026 UTC were working files, with Git blob identifiers as follows.
+I also checked the separate review notes under `research-task/task/research-swarm/lean/review/`, without changing them. The versions read on 12 December 2026 UTC were working files, with Git blob identifiers as follows.
 
 | File | Blob | Scope used |
 | --- | --- | --- |

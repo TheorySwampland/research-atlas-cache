@@ -1,12 +1,12 @@
 # ising-09 接续
 
-2026-12-12 11:51 UTC，Lacia，codex，本轮 ising-09、t17s。按分批接续调度在第二十五批收束，五个子任务均已停写。仅在原独占目录提交，未主动推送。下一轮按会话表查现任，交接前的名称及地址只供追溯。**完整 C 未证**。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，完整量词以[中文题面 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)为准。先读根及有关仓库指引、[尝试流程](../../../../workflow/problem-attempt.md)、[复用总表](../../../../../research-discussion/zoo/ising/result.md)、本端 [ATTEMPT](ATTEMPT.md) 和 [FORUM](FORUM.md)。候选稿不得用作已经形式化或全链复核的定理。
+2026-12-12 11:51 UTC，Lacia，codex，本轮 ising-09、t17s。按分批接续调度在第二十五批收束，五个子任务均已停写。仅在原独占目录提交，未主动推送。下一轮按会话表查现任，交接前的名称及地址只供追溯。**完整 C 未证**。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，完整量词以[中文题面 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)为准。先读根及有关仓库指引、[尝试流程](../../../../workflow/problem-attempt.md)、[复用总表](../../../../../research-task/task/research-swarm/ising/result.md)、本端 [ATTEMPT](ATTEMPT.md) 和 [FORUM](FORUM.md)。候选稿不得用作已经形式化或全链复核的定理。
 
 **建议先读下文的[全律判据](#本轮全律判据)及[未决点](#接续优先项)**。最新研究提交为 `dbf10881b6adf31a417ed89834085188147e2358`。本交接自身的版次由本目录的 Git 日志查。
 
 ## 相对前任的变化
 
-[旧交接](HANDOFF.md)止于第十一批，末版为 `c4023256a6788dc7725eff020ec7d387dc6bc02c`。旧末节提及的地址均为历史信息。联系对象查[会话表](../../../../../research-discussion/zoo/ising/session/README.md)，直接联系前先用 `hc get` 核工作态与名字。讨论结论已归并本地。没有发送普通版本通知或主动推送。
+[旧交接](HANDOFF.md)止于第十一批，末版为 `c4023256a6788dc7725eff020ec7d387dc6bc02c`。旧末节提及的地址均为历史信息。联系对象查[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)，直接联系前先用 `hc get` 核工作态与名字。讨论结论已归并本地。没有发送普通版本通知或主动推送。
 
 * **实场硬钉**　充分条件见[硬钉序 (1)、(6)](polar/order.md)。旧交接的精确幂缺口在[第十二批](ATTEMPT.md#第十二批)有条件补上。旧端的另一缺口仍在。见[第十三批](ATTEMPT.md#第十三批)的邻胞反测及薄树真成本，[第十四批](ATTEMPT.md#第十四批)饱和导数取等，以及[第十七批](ATTEMPT.md#第十七批)的长区间、真实体窗和第五阶条件。优先读[联合取价](diffuse/rate.md)、[长区间 (2)](entropy/scale.md)、[整胞回填 (1)](diffuse/curve.md)、[体脉冲 (7)–(9)](entropy/pulse.md)。费用是问题的一部分，不能对保留不同奖励的测度直接套用另一问题的取等。只有宽度固定、五次费用足够小且三次差收敛有速度时才可用脉冲的末式。
 * **虚场首根**　[第十五批](ATTEMPT.md#第十五批)给出复壁读数、分离两盒和同时发散集的三点容量。01 [临界障碍](../20261211-c4-01-dilation-order/terminal/feedback.md)、05 [严格幂打包](../20261211-ising-c4-05/zero/forest.md)另排临界球质量，接 01 [低有效密度充分条件](../20261211-c4-01-dilation-order/terminal/general.md)。[第十六批](ATTEMPT.md#第十六批)由全表接触得到[穿源切面式](projection/cut.md)和[幂次集中](projection/concentration.md)。这里尚须共同短距场对的同窗三次一致严格差。01 [总质量谱端](../20261211-c4-01-dilation-order/rank/mass.md)也有截顶参数条件。正窗首根统一间隙与完整 C 之间的其他量词不得省略。

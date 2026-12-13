@@ -4,7 +4,7 @@
 
 ## 前任恢复记录
 
-`ising-02`（`t17d`），Lacia 于 2026-12-12 04:31 PST 在专属目录内完成本轮交接。按 t13y 的分批接续调度，主端与六名原生子代理均已收束，目录已释放。`t17d` 仅供追溯。**完整 C 未证**。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-discussion/zoo/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
+`ising-02`（`t17d`），Lacia 于 2026-12-12 04:31 PST 在专属目录内完成本轮交接。按 t13y 的分批接续调度，主端与六名原生子代理均已收束，目录已释放。`t17d` 仅供追溯。**完整 C 未证**。上一端的[原交接](HANDOFF.md)保留用于历史追溯。先读[本端入口](ATTEMPT.md)、[论坛](FORUM.md)、[同题结果池](../../../../../research-task/task/research-swarm/ising/result.md)、[本题流程](../../../../workflow/problem-attempt.md)及[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。其它目录只读。
 
 ## 目标与状态
 

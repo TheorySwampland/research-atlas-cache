@@ -64,7 +64,7 @@ $$
 $$
 显然 (1) 已足够。用任意一条连接两不同固定点轨道的长度测度代替 $m$ 时，导数积分会保留端点差，不能原样应用 (5)。
 
-由此排除全部非固定切线后，按[07 的共轭稿](../../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)排除固定点集合内的慢漂移。再按[题面量词归约](../../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得固定探针归一的全正实格距弱收敛、非零性和全部混合矩收敛，其它正常数归一的非零极限仅差正倍数。未要求原格有纯幂归一。
+由此排除全部非固定切线后，按[07 的共轭稿](../../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)排除固定点集合内的慢漂移。再按[题面量词归约](../../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得固定探针归一的全正实格距弱收敛、非零性和全部混合矩收敛，其它正常数归一的非零极限仅差正倍数。未要求原格有纯幂归一。
 
 ## 中点读数的另一份逼近
 

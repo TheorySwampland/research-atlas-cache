@@ -86,4 +86,4 @@ $$
 $$
 这将[高度窗稿 (7)](window.md)的有界间隔内出现下盖加强为**每个倍率**有同一正下盖，不要求先取极小集。反过来有尺度律者，按[单份位移循环性](recovery.md)，每个比例缺额为零。
 
-所以，如能在原格给出每条实际切线的自位移齐次，且对每条切线只给 $\inf_{r>0}e_X(r,r)=0$，也可按 07 [有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)得到 Comparator C。此处只需逐条选择任意稀疏的好倍率，尚未证明这两项原格前件。
+所以，如能在原格给出每条实际切线的自位移齐次，且对每条切线只给 $\inf_{r>0}e_X(r,r)=0$，也可按 07 [有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)得到 Comparator C。此处只需逐条选择任意稀疏的好倍率，尚未证明这两项原格前件。

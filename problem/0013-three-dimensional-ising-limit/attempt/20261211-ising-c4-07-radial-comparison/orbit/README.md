@@ -3,7 +3,7 @@
 * 目标为[本端](../ATTEMPT.md)的 Comparator C。固定题定三维最近邻临界零场无限自由态，允许格距决定的任意正单位。
 * 本分支研究全体伸缩不变概率都集中在尺度协变切线上时，仍由无穷多次稀疏经过产生非尺度协变切线的情形。先把实际轨道的局部解析长度用于分离磁矩和应力迹，然后考察游走部分上的不变测度。
 * 状态为研究中，C 待证。全部依赖保留候选状态，本文未作 Lean 核验。2026-12-12 03:52 UTC 起分批记录。
-* 复用[实际格上的有限字母报告](../channel/iteration.md)、[校准](../flow/gain.md)、[局部解析分块](../flow/map.md)、[局部长度](../drift/length.md)、[t13s 有号首项](../../20261211-tangent-uniqueness/higher/signed.md)与 [t13t 速度稿](../../20261211-conformal-locality/choice/variation/speed.md)。跨端版本和状态见[结果池](../../../../../../research-discussion/zoo/ising/result.md)。
+* 复用[实际格上的有限字母报告](../channel/iteration.md)、[校准](../flow/gain.md)、[局部解析分块](../flow/map.md)、[局部长度](../drift/length.md)、[t13s 有号首项](../../20261211-tangent-uniqueness/higher/signed.md)与 [t13t 速度稿](../../20261211-conformal-locality/choice/variation/speed.md)。跨端版本和状态见[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)。
 
 ## 第一批
 

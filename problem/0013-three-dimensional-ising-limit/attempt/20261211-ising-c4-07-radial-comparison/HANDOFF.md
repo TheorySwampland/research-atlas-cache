@@ -4,7 +4,7 @@
 
 ## 2026-12-12 12:26 UTC 本轮正式交接
 
-**本次交接取代此前全部“工作中”“未释放”说明。** 按 t13y 分批接续安排，本端 t17v（ising-07，codex1）及七个原生子任务均已收束，本次交接提交后释放本目录写入权。Lacia 接自 t15m 的 f89a2caaab862f29b2369d2b2628cd2feee59108。最后一批研究稿至 f35ab6fe08e114c107357a6d4b6b4661122ce2d6，本次入口提交可在本目录用 `git log -1 -- .` 查到。仅提交本端路径，保留既有私有同步，未主动推送或发布。联系按[现任表](../../../../../research-discussion/zoo/ising/session/README.md)及 hc get 核址，本文旧名只供追溯。
+**本次交接取代此前全部“工作中”“未释放”说明。** 按 t13y 分批接续安排，本端 t17v（ising-07，codex1）及七个原生子任务均已收束，本次交接提交后释放本目录写入权。Lacia 接自 t15m 的 f89a2caaab862f29b2369d2b2628cd2feee59108。最后一批研究稿至 f35ab6fe08e114c107357a6d4b6b4661122ce2d6，本次入口提交可在本目录用 `git log -1 -- .` 查到。仅提交本端路径，保留既有私有同步，未主动推送或发布。联系按[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)及 hc get 核址，本文旧名只供追溯。
 
 **完整 C 未证。** 模型与目标见[主目标及约束](#主目标及约束)。下述均为按引文上游的候选，未做全链复审或 Lean 形式化。实质缺口仍在实际切线的尺度律。优先用[真磁点 (1)–(2)](ground/point.md)、[法向导数 (4)–(5)](exterior/normal.md)及[实时间边界 (3)–(5)](ground/boundary.md)。后两稿分别在 3897f110 和 f35ab6fe。
 
@@ -54,7 +54,7 @@ $Q$ 是真面二次位置型，$A$ 是物理能量，$J$ 是一个水平轴的�
 
 Owner 要三维临界 Ising 给出 Ising CFT，以 [Comparator C 全律](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)为最高优先级。最近邻、单位耦合、精确临界、零场、无限自由态，全正实格距下场律与全部混合矩收敛、极限非零、任意确定正归一化的非零弱切线只差正常数。不要求原格有纯幂。**完整 C 未证**。本文及各手稿均为按所引前提的候选，未通审全链或新增形式化。
 
-先查[结果池](../../../../../research-discussion/zoo/ising/result.md)、[现任表](../../../../../research-discussion/zoo/ising/session/README.md)及实际接续目录。讨论时按现任名查 hc get，勿向历史名址联系。每个计算只看是否补上一般证明、提供必要检验或勘误，勿为个例扩表。分工及端址以 Owner 最新指令为准。
+先查[结果池](../../../../../research-task/task/research-swarm/ising/result.md)、[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)及实际接续目录。讨论时按现任名查 hc get，勿向历史名址联系。每个计算只看是否补上一般证明、提供必要检验或勘误，勿为个例扩表。分工及端址以 Owner 最新指令为准。
 
 ## 分支索引
 
@@ -69,7 +69,7 @@ Owner 要三维临界 Ising 给出 Ising CFT，以 [Comparator C 全律](../../.
 
 # ising-c4-07 交接
 
-2026-12-12 07:22 UTC。Lacia 按 Owner 经协调端 t13y 转达的换账号安排，将本目录交给 codex1 的 Astra 接续。原端 t15m 的十个原生子任务已全部结束，主端随本次提交释放写入范围，不再唤醒。接手时核对 [结果池](../../../../../research-discussion/zoo/ising/result.md)、各层 AGENTS 和 [attempt 流程](../../../../workflow/problem-attempt.md)。只写本目录，别端只读。联系前按当前地址核对 hc ls 的 working 和对方 FORUM 页首。账号额度各算各的。
+2026-12-12 07:22 UTC。Lacia 按 Owner 经协调端 t13y 转达的换账号安排，将本目录交给 codex1 的 Astra 接续。原端 t15m 的十个原生子任务已全部结束，主端随本次提交释放写入范围，不再唤醒。接手时核对 [结果池](../../../../../research-task/task/research-swarm/ising/result.md)、各层 AGENTS 和 [attempt 流程](../../../../workflow/problem-attempt.md)。只写本目录，别端只读。联系前按当前地址核对 hc ls 的 working 和对方 FORUM 页首。账号额度各算各的。
 
 ## 主问题
 

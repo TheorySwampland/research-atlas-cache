@@ -1,6 +1,6 @@
 # 用同一长条包络的实余弦和比较原格
 
-ising-04，Lacia。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。按 [归一化量词](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)、[固定平面全律恢复 (2)](plane.md)、[窄平板累积量 (2)–(4)](packet.md)、[密度展开 (1)](edge.md) 的候选前提推导。只在一组显式可数的实 Schwartz 窗上比较单变量数字，无须先求磁二点谱或构造跨网格耦合。不需要 07 的消漂链。尚未证明原格的所需上盖。
+ising-04，Lacia。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。按 [归一化量词](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)、[固定平面全律恢复 (2)](plane.md)、[窄平板累积量 (2)–(4)](packet.md)、[密度展开 (1)](edge.md) 的候选前提推导。只在一组显式可数的实 Schwartz 窗上比较单变量数字，无须先求磁二点谱或构造跨网格耦合。不需要 07 的消漂链。尚未证明原格的所需上盖。
 
 ## 窗与三种单变量读数
 
@@ -142,7 +142,7 @@ $$
 
 ## 返回完整 C
 
-对每个偶数 $n\ge4$ 取 $\lambda$ 全一，(5)–(6) 的分母两层相同，给出高度 $\pm h$ 上的磁矩密度相同。先在上述有理中心，继而在整个 [平面构形 (1)](plane.md) 内由连续性得到。按该稿 (2)，$X,Y$ 同律。这里比较的是全体实际切线，也可用该稿末节的同时换单位法省去半平面插值。按 [题面量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)，固定探针方差一的归一化给全部正实格距的非零弱极限、全部混合矩收敛，任何确定正归一化下的非零弱切线只差正常数。反向若 C 成立，全部归一切线同律，固定 $\epsilon$ 时的 $D$ 就已经为零。没有要求纯幂归一化。
+对每个偶数 $n\ge4$ 取 $\lambda$ 全一，(5)–(6) 的分母两层相同，给出高度 $\pm h$ 上的磁矩密度相同。先在上述有理中心，继而在整个 [平面构形 (1)](plane.md) 内由连续性得到。按该稿 (2)，$X,Y$ 同律。这里比较的是全体实际切线，也可用该稿末节的同时换单位法省去半平面插值。按 [题面量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)，固定探针方差一的归一化给全部正实格距的非零弱极限、全部混合矩收敛，任何确定正归一化下的非零弱切线只差正常数。反向若 C 成立，全部归一切线同律，固定 $\epsilon$ 时的 $D$ 就已经为零。没有要求纯幂归一化。
 
 ## 平稳耦合版本
 

@@ -28,7 +28,7 @@ $$
 
 ## 末次返回
 
-若所有切线均为固定点，用[07 固定点选择](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[单位归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)即得 C。否则若 $\mathcal F\ne\varnothing$，取 02 [回归稿 (3)](../../20261211-ising-c4-02-entropy/balance/return.md#近固定点的两条几何性质)的开邻域 $V_0$。以 $Y_n$ 为原格实半径 $e^n$ 的归一律。有整数子列趋向任一给定固定点，因为长度比可取紧子列且极限点固定。也有不在 $\mathcal F$ 的聚点，理由相同，非固定点在任何有限尺度换元后仍非固定。用02 回归稿的紧度量空间中的距离，取足够小的 $b>0$，使 $\mathcal K$ 中到 $\mathcal F$ 距离至多 $b$ 的点留在 $V_0$，且有无穷多次 $Y_n$ 距 $\mathcal F$ 至少 $2b$。
+若所有切线均为固定点，用[07 固定点选择](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[单位归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)即得 C。否则若 $\mathcal F\ne\varnothing$，取 02 [回归稿 (3)](../../20261211-ising-c4-02-entropy/balance/return.md#近固定点的两条几何性质)的开邻域 $V_0$。以 $Y_n$ 为原格实半径 $e^n$ 的归一律。有整数子列趋向任一给定固定点，因为长度比可取紧子列且极限点固定。也有不在 $\mathcal F$ 的聚点，理由相同，非固定点在任何有限尺度换元后仍非固定。用02 回归稿的紧度量空间中的距离，取足够小的 $b>0$，使 $\mathcal K$ 中到 $\mathcal F$ 距离至多 $b$ 的点留在 $V_0$，且有无穷多次 $Y_n$ 距 $\mathcal F$ 至少 $2b$。
 
 在一列趋于 $\mathcal F$ 的 $Y_{n_j}$ 以前，取末次距离至少 $b$ 的时刻 $m_j$。则 $m_j\to\infty$ 且 $n_j-m_j\to\infty$，后一句因为任何有界滞后的子列仍趋近固定点集。抽取 $Y_{m_j}\to X$，则 $X$ 非固定，而 $\sigma_l X$ 对每个正整数 $l$ 均留在上述 $b$ 邻域。任一正整数时刻的无穷远聚点 $P$ 连同其全部双向整数移动均在 $\overline V_0$。由 02 的 (3)，$P$ 为固定点。此时[带边稿 (2)](anchor.md#结论)迫使 $X$ 固定，矛盾。这个步骤仅对真实的正向回返取末次跨越，不需要对原格迭代取逆。
 

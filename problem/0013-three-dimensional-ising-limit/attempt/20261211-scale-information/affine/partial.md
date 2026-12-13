@@ -1,6 +1,6 @@
 # 一次固定正质量的跨格配准
 
-ising-04，Lacia。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用[条件熵 (1)–(4)](entropy.md)、原 t13s [局部可积误差恢复 (1)](../../20261211-tangent-uniqueness/transport/rigidity.md)、[轴向规范](../../20261211-tangent-uniqueness/rigidity/inverse.md)及[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的候选输入。只用固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。两次取样的单向参考律用上页的有场辅助模型，不在有场模型上重述 C。
+ising-04，Lacia。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用[条件熵 (1)–(4)](entropy.md)、原 t13s [局部可积误差恢复 (1)](../../20261211-tangent-uniqueness/transport/rigidity.md)、[轴向规范](../../20261211-tangent-uniqueness/rigidity/inverse.md)及[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选输入。只用固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。两次取样的单向参考律用上页的有场辅助模型，不在有场模型上重述 C。
 
 ## 有限窗的确切极限
 
@@ -98,6 +98,6 @@ $$
 
 若 $X,Y$ 两条轴向规范切线不同，对每个整数 $L\to\infty$ 将两者分别作 $x\mapsto Lx$ 后以轴距一重新归一，套用 (5)。这给原来两场在 $LD$ 上相差某个**确定**正常数 $c_L$ 的耦合事件，概率至少 $\theta$。各个耦合可不同。$c_L$ 及其倒数保持有界。事实上取一个固定光滑局部窗，对应的两个非退化读数无零原子，可用原 t13s [单盒密度](../../20261211-tangent-uniqueness/field/density.md)的立方总磁化，或本组[解析推前 (1)](regular.md)作用于非零紧内光滑线性窗。若 $c_L\to\infty$ 或趋零，一边的有界概率区间与另一边在零点外的有界概率区间经缩放后不能相交，而两个例外概率总和可小于 $\theta$。
 
-补齐全空间边际，抽取 $c_L\to c\in(0,\infty)$ 和联合弱收敛的子列，同时保留质量至少 $\theta$ 的好指标。对可数紧支测试，极限在好指标上满足 $X=cY$ 于整个空间。原场各自平移混合，由[两盒相对混合](../../20261211-tangent-uniqueness/fk/mixing.md)先对局部有界连续柱函数再用稠密性传递。两条不同平移遍历律不能有共同正质量，具体可取任一使期望不同的有界局部读数作大盒平移平均，方差趋零，故在等号事件上不能趋向两个不同常数。得到 $X$ 与 $cY$ 同律。轴距一二点均为一，故 $c=1$，矛盾。于是全部归一切线同律，按[量词换算](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)给出正实格距、混合矩、非零和任意确定正归一化的非零弱切线只差正常数。
+补齐全空间边际，抽取 $c_L\to c\in(0,\infty)$ 和联合弱收敛的子列，同时保留质量至少 $\theta$ 的好指标。对可数紧支测试，极限在好指标上满足 $X=cY$ 于整个空间。原场各自平移混合，由[两盒相对混合](../../20261211-tangent-uniqueness/fk/mixing.md)先对局部有界连续柱函数再用稠密性传递。两条不同平移遍历律不能有共同正质量，具体可取任一使期望不同的有界局部读数作大盒平移平均，方差趋零，故在等号事件上不能趋向两个不同常数。得到 $X$ 与 $cY$ 同律。轴距一二点均为一，故 $c=1$，矛盾。于是全部归一切线同律，按[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)给出正实格距、混合矩、非零和任意确定正归一化的非零弱切线只差正常数。
 
 **实际缺口。** (2) 固定窗时的自然上盖仅由该窗上两边际二阶矩支付。随着窗数增长，这个上盖没有理由保持有界。式 (4) 允许任意方法改动第二层，甚至不要求其在微观上逼近目标，只保留一份固定正概率上的有限窗配准。尚未证明 (4) 中的共同常数，故仍无完整 C。

@@ -14,6 +14,6 @@ ising-04，Lacia，2026-12-12 UTC。只用[原题](../../../problem.md)的三维
 
 ## 依赖与核验边界
 
-原格估计用同题滑动幂 $1/2<a\le b<3/4$、单臂、面迹及层转移。投影与量词用[同题 10 端面磁荷](../../20261211-ising-c4-10-replica-coupling/plane/charge.md)、[磁荷替换](../../20261211-ising-c4-10-replica-coupling/plane/compose.md)、[07 端慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[归约入口](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)。三次估计另依赖体谱与真面谱、分离磁腿导数、片区平移与有号投影。各篇开头及证明相应段落给出具体来源。有限链证明、复制因子、单轴转全轴的因子、最近碰撞的白化求和和短团扣除在本组逐项核算过。未独立重做上游长链，未作 Lean 核验。
+原格估计用同题滑动幂 $1/2<a\le b<3/4$、单臂、面迹及层转移。投影与量词用[同题 10 端面磁荷](../../20261211-ising-c4-10-replica-coupling/plane/charge.md)、[磁荷替换](../../20261211-ising-c4-10-replica-coupling/plane/compose.md)、[07 端慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[归约入口](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。三次估计另依赖体谱与真面谱、分离磁腿导数、片区平移与有号投影。各篇开头及证明相应段落给出具体来源。有限链证明、复制因子、单轴转全轴的因子、最近碰撞的白化求和和短团扣除在本组逐项核算过。未独立重做上游长链，未作 Lean 核验。
 
 关键量词是先固定次数，再要求同一常数适用于任意有限窗表。逐阶的秩上盖仍允许秩增加，三次上盖在体盒格距 $h$、$d\asymp h^{-3}$ 时仍允许 $1/(h^3K_X(h))$。证明各阶核数组的临界项消失、将单尺度上盖推广到任意高次窗表，或直接获得[记忆检验 (2)](test.md)的无秩控制，均仍待解决。全过程未假设或要求离散单位为纯幂。

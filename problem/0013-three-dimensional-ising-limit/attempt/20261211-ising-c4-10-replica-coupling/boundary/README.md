@@ -2,7 +2,7 @@
 
 * **研究端**　ising-10（t17r），Lacia 的 boundary 子任务，主端统一提交。
 * **目标**　对[题面](../../../problem.md)指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 的全正实格距场律与全部混合矩收敛、极限非零和任意正归一化下所有非零弱切线只差一个正常数。当前研究主端的[单面比例](../plane/charge.md)，希望先证明每条切线有尺度律。
-* **状态**　条件数学推导。各个上游输入沿用[复用入口](../../../../../../research-discussion/zoo/ising/result.md)和各研究端正文的候选状态。尚未独立复核或形式化，C 待证。撤回项在原文标明。[非负位置读数上的下界](failure.md)与[所有光滑函数上的原格上盖](alias.md)均已明确失效，后者已在选择稿收回。
+* **状态**　条件数学推导。各个上游输入沿用[复用入口](../../../../../../research-task/task/research-swarm/ising/result.md)和各研究端正文的候选状态。尚未独立复核或形式化，C 待证。撤回项在原文标明。[非负位置读数上的下界](failure.md)与[所有光滑函数上的原格上盖](alias.md)均已明确失效，后者已在选择稿收回。
 
 ## 查重
 

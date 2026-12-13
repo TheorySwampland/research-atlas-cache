@@ -1,10 +1,10 @@
 # ising-05 接续记录
 
-2026-12-12 UTC，Lacia。独占目录为本页所在的 `20261211-ising-c4-05/`，本轮 `ising-05`（`t17f`）已按协调端资源调度收束，旧地址只供追溯。前任 [交接](HANDOFF.md) 只供追溯。[入口](ATTEMPT.md)和[交流](FORUM.md)中第七批以前保留了并行路线。仅在本目录写入，逐批按自身路径提交，不主动推送或发布。下一端先读根及相应仓的 AGENTS 和本仓 problem-attempt 流程。Owner 的持续和额度指令以现会话为准。跨端核实 [Swarm](../../../../../research-discussion/zoo/ising/session/README.md) 与实时地址，先查后发。
+2026-12-12 UTC，Lacia。独占目录为本页所在的 `20261211-ising-c4-05/`，本轮 `ising-05`（`t17f`）已按协调端资源调度收束，旧地址只供追溯。前任 [交接](HANDOFF.md) 只供追溯。[入口](ATTEMPT.md)和[交流](FORUM.md)中第七批以前保留了并行路线。仅在本目录写入，逐批按自身路径提交，不主动推送或发布。下一端先读根及相应仓的 AGENTS 和本仓 problem-attempt 流程。Owner 的持续和额度指令以现会话为准。跨端核实 [Swarm](../../../../../research-task/task/research-swarm/ising/session/README.md) 与实时地址，先查后发。
 
 ## 目标与状态
 
-[题定 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 待证。固定三维最近邻单位耦合、精确临界、零外场、无限体积自由态。要一份只依格距的正单位，在所有正实格距趋零时给非零场全律及全部混合矩收敛。任意其他正单位下非零弱切线只差正常数，无需纯幂。[量词换算](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)和[结果池](../../../../../research-discussion/zoo/ising/result.md)保留跨端依赖。下列新结论均是采用所引原格、切线和投影输入的候选数学证明，未形式化，未独立核查全部上游。
+[题定 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 待证。固定三维最近邻单位耦合、精确临界、零外场、无限体积自由态。要一份只依格距的正单位，在所有正实格距趋零时给非零场全律及全部混合矩收敛。任意其他正单位下非零弱切线只差正常数，无需纯幂。[量词换算](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)和[结果池](../../../../../research-task/task/research-swarm/ising/result.md)保留跨端依赖。下列新结论均是采用所引原格、切线和投影输入的候选数学证明，未形式化，未独立核查全部上游。
 
 ## 2026-12-12 末次交接
 

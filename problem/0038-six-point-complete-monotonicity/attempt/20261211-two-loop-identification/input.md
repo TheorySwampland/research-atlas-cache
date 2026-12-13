@@ -32,4 +32,4 @@ uv run --no-project python -B physical.py
 * **四圈体**　[命题 9](bulk/certificate.md) 可直接使用原始 `.m`。权八顶行常数可依据 [原点展开](bulk/seed.md) 或 [五圈文件中的独立周期推导](fifth/endpoint.md)。四圈为在线构造的完整二分检查，只有汇总，未保存树。单独重读汇总不能证明各叶的算术有效性。
 * **四圈完整定理**　仍需 [定理 10 第 1 节](four-loop.md) 列出的另一仓原稿。其路径相对于固定版本 `f0025b4e1f427ea012444cb6f6b25a3431650585` 的 `research/six-point-complete-monotonicity/work/`。特别是 `four-loop-line.md`，`four-loop-face/face-uniform.md` 所列的第一、第二法向族、主张量、余量以及每条无穷带，`four-loop-face/certificate-engine/` 的 Arb 输入输出，另有 `four-loop-bulk-line/hpl.json`。`simplex.py` 仍从这些既有证书读低阶和有限补集。此处的还原只负责所用的公开物理矩阵与角点常数。
 
-独立复核的范围另见 `research-discussion/zoo/lean/review/high-loop.md`。五圈建树与重放共享同一套算术，四圈另依赖既有的解析长尾和 Arb 递推。两个高圈定理仍是计算机辅助证明候选。
+独立复核的范围另见 `research-task/task/research-swarm/lean/review/high-loop.md`。五圈建树与重放共享同一套算术，四圈另依赖既有的解析长尾和 Arb 递推。两个高圈定理仍是计算机辅助证明候选。

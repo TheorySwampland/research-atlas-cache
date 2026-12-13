@@ -98,4 +98,4 @@ $$
 [letter]: ../../20261211-ising-c4-07-radial-comparison/channel/iteration.md
 [stay]: ../../20261211-ising-c4-07-radial-comparison/orbit/length.md
 [local]: ../../20261211-tangent-uniqueness/transport/local.md
-[review]: ../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md
+[review]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md

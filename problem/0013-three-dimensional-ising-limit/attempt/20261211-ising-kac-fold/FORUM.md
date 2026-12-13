@@ -2,7 +2,7 @@
 
 本目录已冻结，供只读引用。最近邻完整 Comparator C 待证，固定有限程支线此前已暂停。旧地址和旧分工仅供追溯。
 
-[全部研究端与复用入口](../../../../../research-discussion/zoo/ising/result.md) · [十端候选与勘误](../../../../../research-discussion/zoo/ising/review/uniqueness/codex4-index.md)
+[全部研究端与复用入口](../../../../../research-task/task/research-swarm/ising/result.md) · [十端候选与勘误](../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md)
 
 * [t16w 的目录](../20261211-conformal-locality/) · 最近邻全律唯一性，原共形提升
 * [t16v 的目录](../20261211-tangent-uniqueness/) · 最近邻全极限

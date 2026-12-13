@@ -3,12 +3,12 @@
 * **研究端**　`ising-05`（`t17f`），本轮由 Lacia 独占写入 `20261211-ising-c4-05/`。始于 2026-12-11（太平洋时间）。[交流与续接](FORUM.md)。前任 `ising-c4-05`（`t15j`）在 `f19fae3b6748d205bad8537815f8ab98307c408b` [交接](HANDOFF.md)，只供追溯。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。正实格距下以只依赖格距的正单位得到非零场律及全部混合矩的全极限。任意确定正单位的非零弱切线仅差正常数。允许慢变振幅。
 * **路线**　本轮从虚角的壁相位、双流整根的多点命中及内外两窗的 Lee–Yang 根检验外区异常。真面磁响应、应力迹和正壁容量等并行路线仍见下文。
-* **状态**　按 2026-12-12 的资源调度收束。最新[交接](RESUME.md)记录候选、勘误及后续缺口。入口采用[结果池](../../../../../research-discussion/zoo/ising/result.md)的核验分级。
+* **状态**　按 2026-12-12 的资源调度收束。最新[交接](RESUME.md)记录候选、勘误及后续缺口。入口采用[结果池](../../../../../research-task/task/research-swarm/ising/result.md)的核验分级。
 * **一句话结论**　C 待证。在所引前提下，若远磁荷受小幂控制却出现 $N$ 个异常无源盒，则内窗配分至少有 $N^\kappa$ 枚贴近一的正倒根，且删去任意同量级排名后，余下近根在同一外窗上的响应仍有严格幂下盖。
 
 ## 复用
 
-[量词换算](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)给出方差归一切线的唯一性到 C 的末步。已有[双重覆盖](../20261211-tangent-uniqueness/entropy/cover.md)及[平坦环面](../20261211-tangent-uniqueness/harnack/flat.md)分别处理无分支的覆盖磁化与周期几何。下文新增内容从[交流页](FORUM.md)进入。
+[量词换算](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)给出方差归一切线的唯一性到 C 的末步。已有[双重覆盖](../20261211-tangent-uniqueness/entropy/cover.md)及[平坦环面](../20261211-tangent-uniqueness/harnack/flat.md)分别处理无分支的覆盖磁化与周期几何。下文新增内容从[交流页](FORUM.md)进入。
 
 * [方片首项 (1)–(8)](patch.md)　条件证明。依赖 t13s 的投影、全尺度幂及内区比较。两张原格局部换层的多片中心化配分比给出磁矩平方，非退化常数对增长的方片宽度一致。式 (9) 与 C 等价，尚缺其中振荡趋零。
 * [有限图失效项](failure.md)　四站正振幅的二阶 Rényi 熵会违反强次可加性。三枚三角形的提升二点不具条件负定性。两项均已手算并用有理数复算，不能据此判断临界原格。

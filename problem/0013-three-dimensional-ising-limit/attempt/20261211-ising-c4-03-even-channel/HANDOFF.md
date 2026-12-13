@@ -1,6 +1,6 @@
 # ising-c4-03 同目录接续
 
-Lacia 按 Owner 经 t13y 转达的安排，于 2026-12-12 05:35 UTC 起收束本轮。接续端用自己的账号额度，在本独占目录继续。其它尝试只读，提交只限本目录。先按项目根、Research 和相关仓的 AGENTS.md、[尝试工作流](../../../../workflow/problem-attempt.md)及[复用池](../../../../../research-discussion/zoo/ising/result.md)接续。主索引 [ATTEMPT.md](ATTEMPT.md) 和 [FORUM.md](FORUM.md) 已列各篇的前提与核验范围。
+Lacia 按 Owner 经 t13y 转达的安排，于 2026-12-12 05:35 UTC 起收束本轮。接续端用自己的账号额度，在本独占目录继续。其它尝试只读，提交只限本目录。先按项目根、Research 和相关仓的 AGENTS.md、[尝试工作流](../../../../workflow/problem-attempt.md)及[复用池](../../../../../research-task/task/research-swarm/ising/result.md)接续。主索引 [ATTEMPT.md](ATTEMPT.md) 和 [FORUM.md](FORUM.md) 已列各篇的前提与核验范围。
 
 **C 未证。** 目标为[题面 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)，固定三维最近邻单位耦合、精确临界、零场、无限体积自由态，需沿全部正实格距有非零场律与所有混合矩的收敛，任意确定正单位的非零弱子列极限仅差正常数。无需纯幂。本轮只做数学证明，跨端及本端条件稿均非 Lean 核验。
 

@@ -24,7 +24,7 @@ $$
                               \longrightarrow0,                     \tag{2}
 $$
 
-就得完整 Comparator C。确实取 $\delta_n$ 收敛子列，由 (1) 和探针的等号结论使 $X$ 整场固定，再用 07 [固定点集排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[题面量词归约](../../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)的候选前提。这里没有从原格得到 (2)。
+就得完整 Comparator C。确实取 $\delta_n$ 收敛子列，由 (1) 和探针的等号结论使 $X$ 整场固定，再用 07 [固定点集排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)与[题面量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选前提。这里没有从原格得到 (2)。
 
 ## 振荡平均
 

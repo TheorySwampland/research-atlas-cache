@@ -36,5 +36,5 @@
 ## 验证与接续
 
 * 有限代数复算命令为 `uv run --no-project python -B check.py`。以自然表示的半超迹定标，二次 Casimir 在全部 70 个伴随基元上为四，普通共形 Casimir 在 10 个 $R$ 生成元上为零。对 $0\le h\le6$ 的 792 组候选紧致最高权作精确检查，唯一相符者为 $h=4$ 标量 $\mathbf{14}$。由三点约束另建 360 行有理线性系统，秩 108，全部 108 个混合括号与 (1) 相同。[程序](check.py)仅核有限代数，物理 Ward 作用、无限维下降和缝合使用纸面论证。
-* 最初入口 `243d925c`，初版三点证明 `b24b0b93`。Lacia 主端与只读独立子审阅分别得到同一核归纳。协调侧的两份独立复核记录见 `research-discussion/zoo/lean/review/exceptional-update.md` 与 `exceptional-descent.md`，范围为初稿。其后增加 Casimir 选择、平移补证和缝合分析，另作只读反向审阅。已补明抽象逆向所需的宇称正交、PBW 形式中的 $u\in U(\mathfrak n)$ 和权格依据。补充文件已随本端提交。
+* 最初入口 `243d925c`，初版三点证明 `b24b0b93`。Lacia 主端与只读独立子审阅分别得到同一核归纳。协调侧的两份独立复核记录见 `research-task/task/research-swarm/lean/review/exceptional-update.md` 与 `exceptional-descent.md`，范围为初稿。其后增加 Casimir 选择、平移补证和缝合分析，另作只读反向审阅。已补明抽象逆向所需的宇称正交、PBW 形式中的 $u\in U(\mathfrak n)$ 和权格依据。补充文件已随本端提交。
 * 核定原题只需阅读 [proof.md](proof.md)。若要进一步缩小原有局域通量的输入，可一并阅读 [translation.md](translation.md)。无需把积分后缝合结论提升为未经积分的完整 OPE 完备性。
