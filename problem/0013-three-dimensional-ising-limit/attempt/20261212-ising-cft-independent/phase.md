@@ -9,8 +9,8 @@ $$
 $$
  \boxed{\quad
    u_R M^+(\beta_R(t))\longrightarrow M_X(t),\qquad
-   X_R\ {\buildrel +\over\Longrightarrow}\ \mathbb P_X^{t,+},
-       \qquad X_R\ {\buildrel {\rm f}\over\Longrightarrow}\
+   X_R\ \overset{+}{\Longrightarrow}\ \mathbb P_X^{t,+},
+       \qquad X_R\ \overset{\rm f}{\Longrightarrow}\
                     \tfrac12(\mathbb P_X^{t,+}+\mathbb P_X^{t,-}) .
            \quad}
  \tag{1}
@@ -27,7 +27,7 @@ $$
           \le [m_R(t,s_1)-m_R(t,s_2)]R^{-3}\sum_i |f(i/R)|.
  \tag{2}
 $$
-对 $s_i>0$ 送格距极限。非负磁化有界且单调，故 $M_X$ 存在，用 (2) 及[小盒矩上盖](magnetic.md#小盒与边界费用)得到趋零磁场的场律及全部矩。由[冷相 (1)](cold.md)在每个正紧段上 $M_X$ 有固定正下界。由正场 GKS，$m_X(t,s)$ 随 $t$ 非减；$M_X$ 是连续函数的下确界，故右连续。
+对 $s_i>0$ 送格距极限。非负磁化有界且单调，故 $M_X$ 存在，用 (2) 及[小盒矩上盖](magnetic.md#小盒与边界费用)得到趋零磁场的场律及全部矩。由[冷相 (1)](cold.md)在每个正紧段上 $M_X$ 有固定正下界。由正场 GKS，$m_X(t,s)$ 随 $t$ 非减。$M_X$ 是连续函数的下确界，故右连续。
 
 再令 $I$ 为任意降温正紧段。由[温度平均 (1)](plateau.md)，
 $$

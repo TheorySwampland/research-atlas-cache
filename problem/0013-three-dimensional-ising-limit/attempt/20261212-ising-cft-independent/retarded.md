@@ -12,7 +12,7 @@ $$
 
 ## 一维能量的延拓
 
-对 $\operatorname{Im}\nu>0$，按因果支撑作 $\widehat R(\nu,x)$；对下半平面用 $-i\mathbf1_{t<0}$ 乘同一交换子。两者在
+对 $\operatorname{Im}\nu>0$，按因果支撑作 $\widehat R(\nu,x)$。对下半平面用 $-i\mathbf1_{t<0}$ 乘同一交换子。两者在
 $$
           \mathcal O_d=\mathbb C\setminus
                     \big((-\infty,-d]\cup[d,\infty)\big)
@@ -43,7 +43,7 @@ $$
                      \phi_L(0,-x/2)|p\rangle
  \tag{3}
 $$
-减三份相应配对给出。确实在严格正 $s$ 由[锐时能量 (1)](thin-field.md)与两端的紧能量支撑，内场作用在这样的波包向量上可用谱演算；各外能量的因子分给相应波包。真空及两条单粒子配对分别同样延拓。与 (2) 的延拓相等，由时间分布的 Fourier 支撑唯一性。此处意为整个表达式先在实 $s>0$ 取所给谱乘子再配外波包，未将时间增长因子与固定波包的全谱混同。
+减三份相应配对给出。确实在严格正 $s$ 由[锐时能量 (1)](thin-field.md)与两端的紧能量支撑，内场作用在这样的波包向量上可用谱演算。各外能量的因子分给相应波包。真空及两条单粒子配对分别同样延拓。与 (2) 的延拓相等，由时间分布的 Fourier 支撑唯一性。此处意为整个表达式先在实 $s>0$ 取所给谱乘子再配外波包，未将时间增长因子与固定波包的全谱混同。
 
 ## 支撑给出的粗管
 
@@ -56,6 +56,6 @@ $$
        \delta(\nu)&=\operatorname{dist}(\nu,\mathbb C\setminus\mathcal O_d).
  \end{split}}                                                       \tag{4}
 $$
-上盖一致于小靶动量紧片，任意固定阶靶导数允许改变 $M$。因果支撑及尖时多项式上盖直接给将 $\delta$ 换成 $|\operatorname{Im}\nu|$ 的版本，对 $B$ 只需将空间微分送到测试。当 $|\operatorname{Im}\nu|\ge 1/(1+|n|)$ 或 $|\operatorname{Re}\nu|\ge d$，这已足够。余下若 $|\operatorname{Im}\nu|\ge d-|\operatorname{Re}\nu|$，则它与 $\delta$ 可比；否则 (2) 的直接估计用 $d-|\operatorname{Re}\nu|$ 代价即可，因指数因子至多损失常数。故 (4) 在整个割域成立。
+上盖一致于小靶动量紧片，任意固定阶靶导数允许改变 $M$。因果支撑及尖时多项式上盖直接给将 $\delta$ 换成 $|\operatorname{Im}\nu|$ 的版本，对 $B$ 只需将空间微分送到测试。当 $|\operatorname{Im}\nu|\ge 1/(1+|n|)$ 或 $|\operatorname{Re}\nu|\ge d$，这已足够。余下若 $|\operatorname{Im}\nu|\ge d-|\operatorname{Re}\nu|$，则它与 $\delta$ 可比。否则 (2) 的直接估计用 $d-|\operatorname{Re}\nu|$ 代价即可，因指数因子至多损失常数。故 (4) 在整个割域成立。
 
 真空及交换配对的扣除用于得到频谱间隔 $d$。因果支撑则来自三份被扣配对合计在交换两内腿时不变。两者在此次延拓中分别使用。

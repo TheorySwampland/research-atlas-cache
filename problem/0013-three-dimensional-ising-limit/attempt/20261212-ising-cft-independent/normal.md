@@ -1,6 +1,6 @@
 # 临界局部代数上的正规性
 
-采用[撤去小片温变 (1)–(2)](gap.md)及其输入。另用 t13v [实时间网与零面代数 (5)](../20261211-ising-kac-fold/modular/wedge.md)和[片迹纤维 (3)](../20261211-ising-kac-fold/modular/split.md)的候选结论。取正时间有限分段热表 $b$，$|b|\le B$，空间和时间支撑可随表变大；每份表本身紧支。以 $\omega_b^{\rm vec}$ 表示[小片稿](gap.md)的正单位向量 $\Psi_b$ 所给的态。则对任一固定有界临界局部代数 $\mathcal B_r$，
+采用[撤去小片温变 (1)–(2)](gap.md)及其输入。另用 t13v [实时间网与零面代数 (5)](../20261211-ising-kac-fold/modular/wedge.md)和[片迹纤维 (3)](../20261211-ising-kac-fold/modular/split.md)的候选结论。取正时间有限分段热表 $b$，$|b|\le B$，空间和时间支撑可随表变大。每份表本身紧支。以 $\omega_b^{\rm vec}$ 表示[小片稿](gap.md)的正单位向量 $\Psi_b$ 所给的态。则对任一固定有界临界局部代数 $\mathcal B_r$，
 $$
   \boxed{\quad
    0\le A_i\le1,\quad A_i\downarrow0\text{ 于 }\mathcal B_r
@@ -31,7 +31,7 @@ $$
                             \ \le C_\eta .
  \tag{2}
 $$
-前者是固定正距下的相对密度比较，将紧区切成有限片，对外部正密度积分。后者是给出平面片迹 $e$ 后，$u$ 与正距表面 $Y$ 的条件密度上盖。两者可用[条件分片估计](../20261211-ising-kac-fold/modular/split.md)及 t16v [片迹比较](../20261211-tangent-uniqueness/fk/subplane.md)；$Y$ 先按附近体窗逼近，与 $e$ 的交线无面面积，不额外条件化。逼近用一切正乘积柱函数再作单调类扩张。此处比较代价可在 $\eta\downarrow0$ 时很大，故必须按上述次序取极限。
+前者是固定正距下的相对密度比较，将紧区切成有限片，对外部正密度积分。后者是给出平面片迹 $e$ 后，$u$ 与正距表面 $Y$ 的条件密度上盖。两者可用[条件分片估计](../20261211-ising-kac-fold/modular/split.md)及 t16v [片迹比较](../20261211-tangent-uniqueness/fk/subplane.md)。$Y$ 先按附近体窗逼近，与 $e$ 的交线无面面积，不额外条件化。逼近用一切正乘积柱函数再作单调类扩张。此处比较代价可在 $\eta\downarrow0$ 时很大，故必须按上述次序取极限。
 
 ## 有限维逼近
 

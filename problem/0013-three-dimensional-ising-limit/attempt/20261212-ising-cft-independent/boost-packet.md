@@ -30,7 +30,7 @@ $j!\,(C(b+l+1)/b)^j\|Y\|_2$
 
 ## 高斯窗内的倾斜
 
-记 $a=(e,p)$ 在固定紧域，$\mathbf Z=(H,\mathbf P)$。先取实际面向量 $Y$ 支在水平原点半径 $\epsilon L$ 内，$0<\epsilon<1$ 固定；平移 $zL$ 和实时间演化 $\tau L$，$z,\tau$ 在固定紧域。定义
+记 $a=(e,p)$ 在固定紧域，$\mathbf Z=(H,\mathbf P)$。先取实际面向量 $Y$ 支在水平原点半径 $\epsilon L$ 内，$0<\epsilon<1$ 固定。平移 $zL$ 和实时间演化 $\tau L$，$z,\tau$ 在固定紧域。定义
 $$
           Y_L=e^{-i L(\tau H+z\cdot\mathbf P)} G_L(a)Y .
 $$

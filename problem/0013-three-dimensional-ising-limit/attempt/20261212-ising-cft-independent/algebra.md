@@ -25,7 +25,7 @@ $$
 $$
 如果在右边直接把全空间势拿来作级数，就不能保持菱形中的支撑。重复[移动边带 (2)–(4)](causal.md#随时间扩张的内区)，这次把未扰动传播改为 $\alpha^b$。它由[因果式 (1)](causal.md)将 $\mathcal B_{a+}$ 送入 $\mathcal B_{a+|s|+}$，所以移动内区的传播结论依旧对右极限代数成立。与外侧乘法的对易只用正距离，边圈的等号位置在面积积分中可忽略。内区、边带的积分和及余项估计不变。
 
-设 $t\ge0$，移动半径为 $u+s+4j\rho$。对 $\delta<r-u-t$、$k=\lfloor\delta/(8\rho)\rfloor$，右侧截到第 $k$ 步之前的各项皆属于 $\mathcal R_b(r)$。事实上对其中每段内传播再按其有界内势作完整 Duhamel 展开。每一项是以 $\alpha_t^b(B(f))$ 及下列类型的算子作反复对易：
+设 $t\ge0$，移动半径为 $u+s+4j\rho$。对 $\delta<r-u-t$、$k=\lfloor\delta/(8\rho)\rfloor$，右侧截到第 $k$ 步之前的各项皆属于 $\mathcal R_b(r)$。事实上对其中每段内传播再按其有界内势作完整 Duhamel 展开。每一项是以 $\alpha_t^b(B(f))$ 及下列类型的算子作反复对易得到的。
 $$
              \alpha^b_{t-s}\left(
                     \int_{D(s)} c(x) W_\rho(0,x)\,d^2x\right),

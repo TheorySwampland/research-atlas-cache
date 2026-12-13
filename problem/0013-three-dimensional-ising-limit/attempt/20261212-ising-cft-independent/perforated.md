@@ -30,7 +30,7 @@ $$
           \left(1+\sum_{j\le s}j^2 h_\theta(j)\right)
                                 \left(\sum_F w\right)^2 .
 $$
-初始单位块直接用 $c q_b$，更大尺度可移固定多档。对 $n\ge2s$，$s$ 大于固定常数时，$F$ 至原点的腿可直接移到 $F$ 所在面的粗角点，因而上界为 $C q_b h_\theta(s)$；对 $n b e_1$ 同理用 $C q_b h_\theta(n-s)$。在边棱上保持至少一个分隔坐标即可。由分隔二次型，
+初始单位块直接用 $c q_b$，更大尺度可移固定多档。对 $n\ge2s$，$s$ 大于固定常数时，$F$ 至原点的腿可直接移到 $F$ 所在面的粗角点，因而上界为 $C q_b h_\theta(s)$。对 $n b e_1$ 同理用 $C q_b h_\theta(n-s)$。在边棱上保持至少一个分隔坐标即可。由分隔二次型，
 $$
      h_\theta(n)\le
         C\,\frac{s^2 h_\theta(s)}

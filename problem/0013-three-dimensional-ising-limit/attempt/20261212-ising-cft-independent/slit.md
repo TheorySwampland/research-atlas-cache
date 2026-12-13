@@ -22,7 +22,7 @@ $$
 ## 去掉恰好一份根指数
 
 对大 $N=N_n$，置 $s_N=\pi/2-1/N$，先取 $|u|\le s_N$。在此有 $\delta(\nu)\ge c N^{-2}$。确实投影落在两实端点之间时，用
-$|\sin\zeta\mp1|=\cosh v\mp\sin u$；投影越过一端点时，$|\sinh v|\ge|\cot u|$，故 $|\operatorname{Im}\nu|\ge d\cos^2 u$。取 $\|h\|_{C^M}\le1$。在条带上令
+$|\sin\zeta\mp1|=\cosh v\mp\sin u$。投影越过一端点时，$|\sinh v|\ge|\cot u|$，故 $|\operatorname{Im}\nu|\ge d\cos^2 u$。取 $\|h\|_{C^M}\le1$。在条带上令
 $$
              f_N(\zeta)=
               \frac{e^{N d\cos\zeta}\langle B(d\sin\zeta,\cdot),h_n\rangle}
@@ -49,7 +49,7 @@ $$
 $$
 为证用映射
 $\exp(i\pi(\zeta+s_N)/(2s_N))$
-到上半单位盘，底段为弧，弧长有固定正下界且离两端有正距。半盘 Poisson 核为整盘核减实轴反射核；当半径 $r\le e^{-1}$，其在该弧上至少为 $c r\sin\theta$，$\theta$ 为映点的极角。因 $1\le\pi/(2s_N)\le2$ 得所述下界。下半条带一样。故由两常数定理，在 $|v|\ge1$ 得另一个指数小量，其负指数至少为上式乘 $c'N$。在 $|v|\le1$ 的中间矩形用上下边已经得到的余量。可直接将
+到上半单位盘，底段为弧，弧长有固定正下界且离两端有正距。半盘 Poisson 核为整盘核减实轴反射核。当半径 $r\le e^{-1}$，其在该弧上至少为 $c r\sin\theta$，$\theta$ 为映点的极角。因 $1\le\pi/(2s_N)\le2$ 得所述下界。下半条带一样。故由两常数定理，在 $|v|\ge1$ 得另一个指数小量，其负指数至少为上式乘 $c'N$。在 $|v|\le1$ 的中间矩形用上下边已经得到的余量。可直接将
 $$
       \cos\!\left(\frac{\pi u}{2s_N}\right)
          \frac{\cosh(\pi v/(2s_N))}{\cosh(\pi/(2s_N))}
@@ -76,7 +76,7 @@ $$
                     |B|\le C(1+|\nu|+|k|+\delta(\nu)^{-1})^{M'}.
  \tag{4}
 $$
-确实分割的近端误差 $\ell |\operatorname{Im}k|$ 有界，而 $\cos u\,e^{-2|v|}$ 的倒数至多是 $1+|\nu|+\delta(\nu)^{-1}$ 的固定次幂。后者用 $e^{|v|}\le C(1+|\nu|)$，再将 $u$ 沿实方向送至最近的竖边，得 $\delta(\nu)\le C \cos u\,(1+|\nu|)$。总和是指数尾乘多项式。定义全纯代表时对局部紧集可以固定分割，重叠部分按实横频的唯一性粘合；缩小分割仅为估计。
+确实分割的近端误差 $\ell |\operatorname{Im}k|$ 有界，而 $\cos u\,e^{-2|v|}$ 的倒数至多是 $1+|\nu|+\delta(\nu)^{-1}$ 的固定次幂。后者用 $e^{|v|}\le C(1+|\nu|)$，再将 $u$ 沿实方向送至最近的竖边，得 $\delta(\nu)\le C \cos u\,(1+|\nu|)$。总和是指数尾乘多项式。定义全纯代表时对局部紧集可以固定分割，重叠部分按实横频的唯一性粘合。缩小分割仅为估计。
 
 当 $p'=p=0$，$d=\mu$，$k=i\rho_\mu(\nu)$ 在 (3) 内。故
 $$

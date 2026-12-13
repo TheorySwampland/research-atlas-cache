@@ -29,7 +29,7 @@ $$
         \phi(F)=\int e^{ivH} M(F(v,\cdot)) e^{-ivH}\,dv
                           \quad\text{在 }\operatorname{Dom} N^p
 $$
-得到第二式。时间移位给出 $\mathcal D_\infty$ 不变及 $[H,\phi(F)]=i\phi(\partial_v F)$。用 $(1+\lambda N)^{-1}$ 夹一次对易子，范数 $O(\lambda^{1-p})$，得实测试的本质自伴性，见[原能量稿 (3)](../20261211-ising-kac-fold/modular/energy.md#实时间测试及自伴性)。与 Wightman 场的识别逐项用[该稿 (4)](../20261211-ising-kac-fold/modular/energy.md#与-os-重构的一致)。其条件在此为：正虚时间插入 $e^{-vH}$ 的矩由实际锐面 Markov 性给出，面磁窗有任意固定阶指数矩，$e^{-vH}$ 在所有有限 $L^q$ 强连续，有序真空管的边值由 (1) 控制。所给的磁多项式实时间真空向量 $\mathcal D_0$ 张成稠密集。又 $\mathcal D_0$ 保持实时间平移，用光滑时间卷积后以有限和逼近，故在每个 $\operatorname{Dom}N^n$ 的图范数中稠密。
+得到第二式。时间移位给出 $\mathcal D_\infty$ 不变及 $[H,\phi(F)]=i\phi(\partial_v F)$。用 $(1+\lambda N)^{-1}$ 夹一次对易子，范数 $O(\lambda^{1-p})$，得实测试的本质自伴性，见[原能量稿 (3)](../20261211-ising-kac-fold/modular/energy.md#实时间测试及自伴性)。与 Wightman 场的识别逐项用[该稿 (4)](../20261211-ising-kac-fold/modular/energy.md#与-os-重构的一致)。核实该处条件时，正虚时间插入 $e^{-vH}$ 的矩由实际锐面 Markov 性给出，面磁窗有任意固定阶指数矩，$e^{-vH}$ 在所有有限 $L^q$ 强连续，有序真空管的边值由 (1) 控制。所给的磁多项式实时间真空向量 $\mathcal D_0$ 张成稠密集。又 $\mathcal D_0$ 保持实时间平移，用光滑时间卷积后以有限和逼近，故在每个 $\operatorname{Dom}N^n$ 的图范数中稠密。
 
 ## 从弱对易到谱对易
 

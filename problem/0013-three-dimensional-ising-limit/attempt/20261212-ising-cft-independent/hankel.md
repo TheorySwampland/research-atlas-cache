@@ -79,7 +79,7 @@ $$
                            (1+\log L)^2/L\right)\right].
  \tag{5}
 $$
-余项只需对 $|w|\ge1$ 的两条射线和单位弧绝对积分；$e^{\operatorname{Re}w}$ 沿射线指数下降。
+余项只需对 $|w|\ge1$ 的两条射线和单位弧绝对积分。$e^{\operatorname{Re}w}$ 沿射线指数下降。
 
 最后
 $$

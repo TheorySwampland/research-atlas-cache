@@ -43,7 +43,7 @@ $$
                          (m^2-w^2)^2 D_1(w^2)^2}.
  \tag{3}
 $$
-先在小 $w$ 附近证明：从 $\operatorname{Re}v$ 近零走到 $m$，去壳变换的绝对域由直径余量及凸性覆盖，再保留小复邻域。左边的取值由 (2) 已确定。式 (3) 给出 $0\le\operatorname{Re} w\le m+\eta$ 的延拓。确实在 $p=0$、实 $0\le w\le m$ 用[正交权及其凸包](perpendicular.md)，余量一致。再选 $\eta>0$ 及 $p$ 小球，且 $m+\eta$ 严格小于其它单磁根。整个闭竖直带都可用，$|\operatorname{Im}w|\to\infty$ 时任意次反幂下降，见[该稿对位置导数的估计](perpendicular.md#核对角度余量)。这里未在任意大虚部除掉可能有零点的磁窗变换。
+先处理小 $w$。沿路径从 $\operatorname{Re}v$ 近零走到 $m$，去壳变换的绝对域由直径余量及凸性覆盖，再保留小复邻域。左边的取值由 (2) 已确定。式 (3) 给出 $0\le\operatorname{Re} w\le m+\eta$ 的延拓。确实在 $p=0$、实 $0\le w\le m$ 用[正交权及其凸包](perpendicular.md)，余量一致。再选 $\eta>0$ 及 $p$ 小球，且 $m+\eta$ 严格小于其它单磁根。整个闭竖直带都可用，$|\operatorname{Im}w|\to\infty$ 时任意次反幂下降，见[该稿对位置导数的估计](perpendicular.md#核对角度余量)。这里未在任意大虚部除掉可能有零点的磁窗变换。
 
 定 $w=m$，由[正交点 (2)](perpendicular.md)得
 $$

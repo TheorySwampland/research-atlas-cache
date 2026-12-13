@@ -55,7 +55,7 @@ $$
                       \mathcal D^j F,\qquad
         G_\epsilon=(F_\epsilon-z)^{-1}.
 $$
-证明 $\|G_\epsilon\|\le C/\epsilon$ 可把 $F_\epsilon-z$ 按 $Q_J$ 及其补作两块。补块由间隙在小 $\epsilon$ 可逆，逆范数有界；两枚交叉块 $O(\epsilon)$。$Q_J$ 的对角块虚部至多 $-c\epsilon+O(\epsilon^2)-\operatorname{Im}z$，消去补块的修正为 $O(\epsilon^2)$。故该块修正后及其伴随都有 $c\epsilon/2$ 的模下界，得到整个逆及所述上盖。
+证明 $\|G_\epsilon\|\le C/\epsilon$ 可把 $F_\epsilon-z$ 按 $Q_J$ 及其补作两块。补块由间隙在小 $\epsilon$ 可逆，逆范数有界。两枚交叉块 $O(\epsilon)$。$Q_J$ 的对角块虚部至多 $-c\epsilon+O(\epsilon^2)-\operatorname{Im}z$，消去补块的修正为 $O(\epsilon^2)$。故该块修正后及其伴随都有 $c\epsilon/2$ 的模下界，得到整个逆及所述上盖。
 
 记 $V_\pm(\epsilon)=\sum_{a=0}^h(\pm\epsilon A)^a/a!$。各多项式仅在外部权上使用。则
 $$

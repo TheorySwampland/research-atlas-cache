@@ -54,7 +54,7 @@ $$
 
 ## 局部从属
 
-设 $f$ 支在 $O$ 的紧子集。对 $B\in\mathcal W(O)'$，取 $B_\delta$ 为 $B$ 沿原时间平移以半宽 $\delta$ 的近似单位平滑。$B_\delta$ 及其伴随保留 $\mathcal D_\infty$，因为平滑后的轨道具有各阶算子范数导数。对充分小的 $\delta$ 以及所有充分小的 $\rho$，$B_\delta$ 与 $\epsilon_\rho(f)$ 对易。事实上原乘法只需半径 $\rho$ 的平面磁窗，时间平移后仍处于 $O$，就连再移至多 $\delta$ 也如此。用 (1) 在 $\mathcal D_\infty$ 取极限。故实 $f$ 下，$\epsilon(f)$ 的闭图对 $B_\delta\oplus B_\delta$ 及其伴随不变。送 $\delta\downarrow0$，得对整个对易代数的从属关系。由磁网局域性，严格类空支撑的两份场在共同光滑域对易；可先分割测试至互相类空的小菱形中。这里只需闭算子从属及两种次序的积均定义，利用有界极分解截断即可。
+设 $f$ 支在 $O$ 的紧子集。对 $B\in\mathcal W(O)'$，取 $B_\delta$ 为 $B$ 沿原时间平移以半宽 $\delta$ 的近似单位平滑。$B_\delta$ 及其伴随保留 $\mathcal D_\infty$，因为平滑后的轨道具有各阶算子范数导数。对充分小的 $\delta$ 以及所有充分小的 $\rho$，$B_\delta$ 与 $\epsilon_\rho(f)$ 对易。事实上原乘法只需半径 $\rho$ 的平面磁窗，时间平移后仍处于 $O$，就连再移至多 $\delta$ 也如此。用 (1) 在 $\mathcal D_\infty$ 取极限。故实 $f$ 下，$\epsilon(f)$ 的闭图对 $B_\delta\oplus B_\delta$ 及其伴随不变。送 $\delta\downarrow0$，得对整个对易代数的从属关系。由磁网局域性，严格类空支撑的两份场在共同光滑域对易。可先分割测试至互相类空的小菱形中。这里只需闭算子从属及两种次序的积均定义，利用有界极分解截断即可。
 
 ## 联合 Wightman 函数
 

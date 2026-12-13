@@ -49,7 +49,7 @@ $$
            k(r)=r^y\int_{1<|x|<1/r} [\epsilon(x)]_{\rm out}\,d^3x .
  \tag{3}
 $$
-靠近单位球面取 Hilbert 范数极限；积分的平方范数为热标与反演热标的跨面对，因 $4-2e>0$ 收敛。也可先与临界内球磁柱配对，由[球壳 (1)](annulus.md)的导数与稠密性确定。外点向量是 $|x|^{-2e}[\epsilon(x/|x|^2)]_{\rm in}$。内点热态只含 $D=e+j$，$j\in\mathbb N_0$。事实上由[径向核](primary.md#径向谱中的位置)，半径 $\rho<1$ 的内点态 $\psi$ 有
+靠近单位球面取 Hilbert 范数极限。积分的平方范数为热标与反演热标的跨面对，因 $4-2e>0$ 收敛。也可先与临界内球磁柱配对，由[球壳 (1)](annulus.md)的导数与稠密性确定。外点向量是 $|x|^{-2e}[\epsilon(x/|x|^2)]_{\rm in}$。内点热态只含 $D=e+j$，$j\in\mathbb N_0$。事实上由[径向核](primary.md#径向谱中的位置)，半径 $\rho<1$ 的内点态 $\psi$ 有
 $$
          \langle\psi,S_v\psi\rangle
                   = A e^{-e v}(1-\rho^2 e^{-v})^{-2e}.
@@ -87,7 +87,7 @@ $$
            \langle f_k\mid\epsilon\rangle=B_k\sqrt A,
            \qquad a_{k,\lambda}=\langle f_k,v_\lambda\rangle .
 $$
-(4) 与内球的 Taylor 展开相乘，热热累积量由[外端 (4)](outside.md)读出，两个热一阶项的乘积只从 $2\min(e,y)>\max(e,y)$ 开始（共振容许对数），故此处可略。单热项为偶读数，磁源第一次也要付 $h>2$。从真空及 $\kappa k(r)$ 与内球一阶变动得到的合量就是物理单位球热表在临界的一次导数：
+(4) 与内球的 Taylor 展开相乘，热热累积量由[外端 (4)](outside.md)读出，两个热一阶项的乘积只从 $2\min(e,y)>\max(e,y)$ 开始（共振容许对数），故此处可略。单热项为偶读数，磁源第一次也要付 $h>2$。从真空及 $\kappa k(r)$ 与内球一阶变动得到的合量就是物理单位球热表在临界的一次导数，满足下式。
 $$
              \kappa r^y B_k A
               \int_{|x|<1/r}|x-z_-|^{-e}|x-z_+|^{-e}\,d^3x .

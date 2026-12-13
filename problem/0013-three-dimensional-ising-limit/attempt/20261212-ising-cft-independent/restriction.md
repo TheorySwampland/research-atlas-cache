@@ -27,7 +27,7 @@ $B_s=B(\nu+i s,k;p',p)$，$s>0$。则
 
 ## 斜管给出的 Fourier 方向
 
-在实变量 $\mathbf x=(\nu,k,p',p)$ 上取任意局部光滑紧支截断，Fourier 号为 $e^{-i\Xi\cdot\mathbf x}$。首先 $B_s$ 在分布中有极限，且其局部 Fourier 变换在下面的闭锥外任一严格分开的方向集上有任意次反幂上盖，关于小 $s$ 一致：
+在实变量 $\mathbf x=(\nu,k,p',p)$ 上取任意局部光滑紧支截断，Fourier 号为 $e^{-i\Xi\cdot\mathbf x}$。首先 $B_s$ 在分布中有极限，且其局部 Fourier 变换在下面的闭锥外任一严格分开的方向集上有任意次反幂上盖，且该界在小 $s$ 下可统一选取。
 $$
            \Xi_\nu\ge\sigma_1|\Xi_k|,\qquad
           \sigma>\sigma_1> E_*/k_* .
