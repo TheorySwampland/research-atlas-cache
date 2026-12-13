@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 17:22 PST · 缩小伸缩频带
+
+[beam/aperture (1)–(6)](beam/aperture.md) 采用 t16v field/wedge，修正正热时的载频窗，并让保留梯度的横片宽度独立于磁窗宽度。右磁片的固定邻域用 shell (2)，故近区外的代价可控制到 $R^{2\beta-1-3\sigma/2+o(1)}$。C 失败时任意固定正角带在 $|\lambda|\le R^\sigma$ 内必须保留 $\gg R^{1-4\beta-\eta}$，可取 $\sigma<1/3$。未排除该量。
+
 ## 2026-12-12 17:06 PST · 无原子时的高频自旋
 
 [beam/rank (1)–(5)](beam/rank.md) 在 07 分位相位稿选取原子以前取真实连续秩。居中秩窗 $\eta$ 的 $2MS/v^2$ 主项为 $K_B$，$B=-\eta^2+2\eta'\int_t^1\eta$；高频秩振荡给任意非负 $g$ 的 $K_g$，可取 $\|\eta\|_2\to1$ 及 $K_\eta\to0$。这给正质量偶部整份分位律的自旋读数，尚无速率。另 [travel (1)](beam/travel.md) 从 03 cone/delay (3) 补实余弦形式，临界两相位延迟和双势界均已有 03 前稿。
