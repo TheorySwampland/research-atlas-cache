@@ -250,6 +250,8 @@
 
 138. [宽带改键 (1)–(3)](rod-width.md)、[相邻误差 (1)–(3)](rod-join.md)、[接回原线 (1)](rod-end.md)及[中线比较 (1)](rod-midline.md)把镜奇估计提升至整份远边际。[两分量移位](rod-vector.md)和[同壁探针 (1)](rod-wall.md)给**[有限轴段的真实形状导数 (1)–(3)](line-shape.md)**。一阶响应就是第 137 项的位移插入，连接端无另一份一阶项。无 D 或 E。
 
+139. [按总变差细分 (1)–(3)](shape-mesh.md)给**[可求长线的形状一阶公式 (1)–(3)](shape-graph.md)**，即直线处在三维有界变差扰动下的 Fréchet 导数，允许接路与局部回退。[互离形变 (1)–(3)](shape-mixed.md)从真实配分比得到任意阶位移分离累积量，二阶为第 137 项的二点。未取同处重复导数。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
