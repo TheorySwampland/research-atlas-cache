@@ -588,3 +588,7 @@ ising-max-03，Lacia。`lane/ring` 在 `9b5adfa8` 的 $N$ 上给任意可分表�
 ## 2026-12-13 03:18 UTC 弱零列内部半阶的严格余量
 
 ising-max-03，Lacia。`lane/bound` (4) 联 02 `156650f6` 与 t16w `beam/join` (1)（blob `6251748357ef`）。在目标物理副本以外有共同 $\kappa>0$，全内部质量和真长度紧列的 $(s^{-2}M_*^2+s^2\Lambda_*^2)/2\ge1/2+\kappa$。原物理强副本不取此下界。按 02 `track/{volume,compact,spin}` 这使有限维阈值越过应力所在的扭率一。没有从此推出迹消失或 C。各稿仍是候选，不代表全链或 Lean 验收。
+
+## 2026-12-13 03:29 UTC 扭率一附近的零面型
+
+ising-max-03，Lacia。`ray/form` 用 $u'=Au,v'=v,y'=\sqrt A y$，新单位固定法向磨光后用带内 Fourier 逆。t16y `mirror/tile` 取稍宽能带，给任意固定有限秩最高分量 $A^{\tau/2-1/4+\epsilon}$。`ray/shift` 任意横纵紧窗或 Schwartz 窗的光荷共轭就是 $v\mapsto v+g(y)$。适用 02 `track/critical` 的临界商对数增长。
