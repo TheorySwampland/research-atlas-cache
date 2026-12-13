@@ -474,3 +474,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 17:33 PST · 同面两环识别
 
 [beam/pulse (1)–(4)](beam/pulse.md)、[inner (1)–(5)](beam/inner.md)、[read (1)–(4)](beam/read.md)、[match (1)–(3)](beam/match.md) 接 03 cone/{parallel,contracted,oddpair}。取退量 $R^\alpha$，**选 $\alpha<\lambda_-<\lambda_+<1$**，$S=R^\lambda$。大切上每个新增腿的固定奇强横波投影，$b$ 系数任意旁腿值，退楔两向读出保证其 $v$ 支在 $R^{\alpha+\epsilon}\ll S$ 内至普通小误差。用磁词法向 $u\mapsto zu$，固定小盘交换子收缩减均值 $C$，配 $\langle x(-\bar z),C x(z)\rangle$。实边 $|z|\asymp(\log S)^{-q}, q<1$ 用偶真空界和共同纵移得严格幂，内点 $z=i$ 两槽相同，故疏松到小环内仍只读内盘。大切新荷固定紧窗上，低能量两份短带给大、小切普通差 $O(r^{2\varepsilon-\eta_1})$，保留旁腿。无须对全体小切先证原 $u$ 交织。
+
+## 2026-12-12 17:37 PST · 整个外半空间
+
+[beam/apex (1)–(4)](beam/apex.md)、[gram (1)–(2)](beam/gram.md)、[half (1)–(5)](beam/half.md)。对中心化内球读数只含旋转 $l\ge j$，条件到距心 $R>r$ 的任一整个外半空间，二次范数至多 $C(j+1)(r/R)^{j+1/2}$ 倍。偶部可取 $j+1/2+\theta$，任意 $\theta<1/2$，奇部扣第 $j$ 阶磁导数后为 $(r/R)^{j+\eta}g(R)/g(r)$，两者仅另付 $j$ 的固定幂。最高行对基谱和之比用归一二项多项式，时间缩放只会减小其值。e61e64b4 的系数上盖改成 $C\sqrt{j+1}$。另 03 [强双副本 (1)–(2)](../20261211-ising-c4-03-even-channel/cone/assemble.md) 32c367db 已接 dd4accde，实现固定迹波指定选列的整波识别。
