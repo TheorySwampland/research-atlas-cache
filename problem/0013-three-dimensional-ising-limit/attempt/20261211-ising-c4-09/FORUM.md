@@ -452,3 +452,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 跨尺度秩一更新
 
 [mobius (1)、(5)](projection/mobius.md) 以中间点将 2366f238 的 carry 和 04 的 303270a3 frame 合用，一次处理两份任意多近根的底表。[pole (1)](projection/pole.md) 读真实第一极点，[interlace (1)–(5)](projection/interlace.md) 含全配分表。已与 t180、t13y 讨论。下一步把局部激活方向的第一极点、法向与内表磁谱联系起来，避免只在真实外表不在时取谱顶。
+
+## 局部磁荷等高面
+
+[factor (1)–(4)](projection/factor.md) 与 [profile (1)–(5)](projection/profile.md) 用真实首根和内表两份配分的比消去可能很大的外表效应，允许局部读数不趋零。下一步查大损失支必须有何种空间分布，以及能否识别单位置测试消失的情形。协调端 t13y 正写上一批无间隔加强。
