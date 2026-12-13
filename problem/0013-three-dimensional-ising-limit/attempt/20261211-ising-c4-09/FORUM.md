@@ -456,3 +456,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 局部磁荷等高面
 
 [factor (1)–(4)](projection/factor.md) 与 [profile (1)–(5)](projection/profile.md) 用真实首根和内表两份配分的比消去可能很大的外表效应，允许局部读数不趋零。下一步查大损失支必须有何种空间分布，以及能否识别单位置测试消失的情形。协调端 t13y 正写上一批无间隔加强。
+
+## 大损失还要数同一层上是否分开
+
+[ring (1)–(6)](projection/ring.md) 把 04 defect (6) 的末项改成一球一环。[fork (1)](projection/fork.md) 给另一支的两片联合响应。已与 t180 讨论，04 接仅需厚环条件的树估计，09 接分开的两片。均未识别两场全律。
