@@ -174,3 +174,7 @@
 **归一和切面资料**　[均匀四柱管反测](turn/prism.md)、[两种切面奇偶的恢复](turn/charge.md)。正传递不能单独给两类方向比较。
 
 **球面调和矩**　[逐角短弧](turn/arc.md)、[平方根质量带](turn/band.md)、[相切球的正表](turn/pivot.md)、[纯生过程](turn/birth.md)。各实际切线上 $c_j\lesssim\sqrt{1+j}$，尚缺 t13y 共形标定中的 $1/h_X(\sqrt{1+j})$ 因子。
+
+**非线性读数**　[相切小片](turn/cap.md)、[固定一个角阶](turn/focus.md)、[严格增益 (1)](turn/every.md)。全部实际切线每一阶 $c_j\gtrsim\sqrt n/h_X(n^{7/8})$，严格超过实心球全部线性磁窗。
+
+**实际预测**　[外球 Gamma 权](turn/gamma.md)、[短弧的位置](turn/saddle.md)、[逐质量支撑](turn/slice.md)、[预测一族外球 (1)–(2)](turn/outer.md)。固定倍率时仍有非线性严格幂增益。$R^2-1\lesssim n^{-3/4}$ 时预测范数与 $R^{-j-1}h_X(n/\sqrt{R^2+n(R^2-1)})/\sqrt n$ 同阶。
