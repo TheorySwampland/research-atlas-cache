@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 21:16 PST · 单余弦差
+
+[single (1)–(8)](ray/single.md) 以 03 ray/lower 的双差反证和该端建议的竖线估计，得到单独 $\Delta^+$ 的相对下盖。在 $P\le K\sqrt b$ 下若 $\Delta^+=o(b)$，则正弦余波除 $\sqrt b$ 的弱极限在长度上局部。竖线普通范数 $o(|y|)$ 排除所有正阶导数。送回换轴奇部，再用 03 归一迹的强传递及 Green 积分，恢复另一行的普通范数小量。故在 $\int b\,dm=1$ 的回归测度上 $c\le\int\Delta^+dm\le C$，$c>0$ 不读总质量。未得迫零。
+
 ## 2026-12-12 21:09 PST · 两行倒数
 
 [reciprocal (1)–(6)](ray/reciprocal.md) 给 03 ray/mass 的纯剪切对应式。$c_X(\nu(1)J_i\psi)$ 在回归测度上扣除显式参照后，质量密度为 $R_i(\log M)\,dM/M^2$。两行在 $\log M$ 的共同带内解析，$R_t$ 偶、$R_w$ 奇，均有 $1+\epsilon$ 的指数衰减。偶行零、二阶矩都是 $A$，所以与半份逆质量迹合并后的零阶矩严格为零。还缺将有号响应变为刚性。
