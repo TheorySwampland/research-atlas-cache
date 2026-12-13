@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 20:18 PST · 交叉核的复参数
+
+03 [双频率尾](../20261211-ising-c4-03-even-channel/ray/tail.md) d4e32293 可接本端 [sector (1)–(4)](ray/sector.md)。一边复参数保原余幂，三线给两辐角绝对值和小于 $\pi/2$。对不变概率，[mellin (1)–(4)](ray/mellin.md) 给 $4 e^t K(\pm e^t,1)$ 的 Fourier 密度 $|b_-|\le b_+=o(e^{-\pi|\xi|/2})$。偶字符单一可能主极部系数取决于 $1+\mathbb E d_X(1)$，两角矩满足 $s\leftrightarrow2-s$。由此仅得对偶应力代表与漏出方向的正交。尚缺增广到无穷中心及判零。
+
 ## 2026-12-12 20:07 PST · 光线交换式的首项
 
 03 [方格](../20261211-ising-c4-03-even-channel/ray/spread.md) 已写，02 [整合页](../20261211-ising-c4-02-entropy/tile/even.md) 现含无损临界能带与降阶。按这组候选及 02 balance/vector，02 与本端独立得到[反向定值 (1)](ray/contact.md)，$q^{-2}c_X(\nu(q)Z_r)$ 对称且在 $q=-r$ 等于 $-1/(4q^2)$。用 02 beam/moment 的取样矩作用于对偶代表，得[频率分离 (1)–(4)](ray/ratio.md)，含固定切线逐频率的低质量强估计。仍未分开应力方向中的两份标签。
