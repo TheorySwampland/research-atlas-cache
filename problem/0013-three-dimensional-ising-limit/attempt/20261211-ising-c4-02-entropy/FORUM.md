@@ -562,3 +562,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 20:48 PST · 迹对的光轴系数与无穷平衡测度
 
 [beam/point (1)–(4)](beam/point.md) 用两消矩薄窗在 $\tau=u_i$ 付 $\delta^2$，真迹点一槽的格数成本 $\delta^{-3/2}$，故 $B^{(2)}$ 在两端没有接触。[trace (1)–(5)](beam/trace.md) 设 $A=A^\Theta$，$w(z)=(1+\tanh z)/2$，有 $\int A_X(1,w(z))dm=\cosh z\int e^{iz\xi}d\sigma$，$\sigma$ 有限偶正、全部矩有限；$pq\int G_X(p,q)dm$ 的谱是 $\pi^2 d\sigma/(3\cosh(\pi\xi/2))$。$m$ 只需 t16w ray/weight。$\int D_X(1)dm\ge0$，$D=\int A\,dw$，等号恰使整份迹对光轴系数和全部 $G$ 逐条几乎处处为零。
+
+## 2026-12-12 21:04 PST · 二阶压力取等时的实际低谱
+
+[beam/dual (1)–(3)](beam/dual.md) 接 03 border (1)，若 $G_X=0$，则 $c_X(Qe^{-tM^2}U)=2t$，所有热时。设 $W=e^{Q/2}e^{-M^2/4}U,\ V=e^{-Q/2}\zeta$，有 $(\mathfrak h_1-1/2)(W,V)=0$。[alternative (1)–(3)](beam/alternative.md) 在前述 $\sigma=0$ 而 C 失败时，正测度族上两波不平行，分别单位化后和与差各自的振子 Rayleigh 商同时至多半阶；还可改成垂直 $V$ 的非零差，另取正测度族。实物低谱仍可能存在，只有逃逸序列享有严格余量。
