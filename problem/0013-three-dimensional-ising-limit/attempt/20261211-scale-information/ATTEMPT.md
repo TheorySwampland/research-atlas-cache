@@ -46,6 +46,7 @@
 
 ## 首根接触
 
+* **[删后协方差的全部正试验 (1)–(3)](contact/gram.md)**　真极值格上 $0\le u\le w,\ u\ne w$，对任意非负有界紧支体方向 $b$ 有 $\Gamma^Z_{bb}(u/\rho)\asymp\Gamma^W_{bb}(u)$，即有号方向倒根的完整平方和双向比较。用[向外完整和 (1)–(5)](contact/shadow.md)把 629fcd23 的平方和提升至该读数，不给有号方向的半正定序或逐个排名的相同余量。
 * **[任意增删量的首根距离 (1)–(4)](contact/transfer.md)**　真极值格上全部可测 $0\le u\le w$ 和任意非零非负有界紧支体窗 $b$ 均有 $R^Z_{u/\rho}(b)\asymp R^W_u(b)$，$1-F_Z(u/\rho)\asymp 1-F_W(u)$，不扩大盒。09 729e0733 接[角损失 (1)–(3)](contact/decline.md)。用删量过程中[剩余角损失的平方和 (1)](contact/drain.md)证明[保留局部权处的算子 (1)](contact/column.md)，只在一侧的局部权下降有固定倍上盖时换场。固定排名仍带 $j$ 的常数。换回相同输入 $u$ 后保留 $1-\rho$。
 * **[全部点和半径的局部权 (1)](contact/equal.md)**　接 09 ab175b3d 的任意删量和本端 899dec65。真极值格上 $L_r^Z(x;z)\asymp L_r^W(x;w)$，包括空格和宿主外，故首磁留数及所有点的法向也各自双向可比。对[任意方向 (1)–(3)](contact/bothway.md)，两侧取任一方向在一小一大盒的可加量双向比较，允许新增表完全在宿主外。在有界磁荷上中央任意删量的真实损失同阶。
 * **[两场线性余量 (1)–(6)](contact/crossing.md)**　09 真极值格、04 复制的共同伸缩前提下，任意盒 $D$ 有 $1-F_Z(z_{AD})\lesssim1-F_W(w_D)$ 及换向，$A$ 固定大。在 $D$ 内有源格的任意正方向 $b$ 上 $R^Z_{z_{AD}}(b)\lesssim R^W_{w_D}(b)$。由[无截顶 (1)](contact/host.md)和[二阶核 (1)–(5)](contact/operator.md)给出，后者在任意底表使 $R_v(b)^{-1}\asymp F(b)+\|J_{xy}(v)/(2\sqrt{h_xh_y})\|_{L^2(b)\to L^2(b)}$。同一输入 $w$ 仍需付 $1-\rho$。

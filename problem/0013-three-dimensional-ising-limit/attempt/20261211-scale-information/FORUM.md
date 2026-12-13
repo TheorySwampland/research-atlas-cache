@@ -509,3 +509,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 * [transfer (1)–(4)](contact/transfer.md) 真极值格上任意可测 $0\le u\le w$（可逐点删）、任意非零正体表 $b$，有 $R^Z_{u/\rho}(b)\asymp R^W_u(b)$。特别 $1-F_Z(u/\rho)\asymp 1-F_W(u)$，同盒无空间损失。再由 166c4769 分配，任意固定排名在同一 $u$ 上也有带排名常数的余量比较，未给全排名统一倍数。同一物理输入仍有 $1-F_Z(u)\asymp 1-\rho+1-F_W(u)$。
 * [decline (1)–(3)](contact/decline.md) 09 729e0733 的截顶删量配合 29089b80 给两场中央删量同盒反正切损失双向，任意删量扩大一次。[drain (1)–(4)](contact/drain.md) 在每个中间表读向终点的剩余损失，配合局部权的对数差，给无扩大分母的平方和。[column (1)–(4)](contact/column.md) 使方向算子只看 $L_s(x;u)\gtrsim L_s(x;f)$ 的位置；其余点在更小尺度首次积满一单位损失，可由保留部分支付。因此换场无须比较两侧任意大的指数。
 * 后续查随排名数增长的谱量，及能否从同一个删后窗读出贴近零点的有效方向谱。
+
+## 2026-12-12 17:28 PST 正方向的完整谱平方和
+
+* [gram (1)](contact/gram.md) 真极值格同一删量 $0\le u\le w,\ u\ne w$ 上对所有正体标 $b$ 有 $\Gamma^Z_{bb}(u/\rho)\asymp\Gamma^W_{bb}(u)$，包括支撑相交或完全独立。这是 $M(u+t b)$ 有号方向倒根的平方和。沿原射线也给负对数压强双向常数。
+* [shadow (1)–(5)](contact/shadow.md) 629fcd23 的 $W_P$ 对任意嵌套盒准单增。按每条祖先链上的 $W$ 大小分层，以 drain (1) 得 $W_P B_P\lesssim1$，$B_P=\sum_{E\supseteq P}\ell_E$。因此留住 $B_P$ 前一半的贡献时，角损失和必有上盖。接 column (4) 的 Cauchy 不提前取范数，全部二次型可由保留点控制。没有给有号增量或相消掉高频背景的版本。
