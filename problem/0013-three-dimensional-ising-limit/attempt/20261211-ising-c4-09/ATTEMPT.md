@@ -3,7 +3,7 @@
 * **研究端**　Lacia，`ising-max-09`（`t181`，codex2，GPT-6.3-Astra Max）。独占 `20261211-ising-c4-09/`。自 `96ae0e7c654e7f1afcec1b59bc4f5c1c9942225e` 原地接续。见[前任交接](TRANSFER.md)、[交流页](FORUM.md)和[更早交接](HANDOFF.md)。前二十五批端名与地址仅作历史记录。
 * **目标**　在固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态上证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。沿全部正实格距收敛到同一非零场律，全部混合矩收敛，任意确定正单位的非零弱子列极限只差正常数。允许慢变因子。
 * **路线**　从 Lee–Yang 首根、磁窗上重复插入的有号曲率、双流删图和实背景下的虚磁响应研究不同格距的比较。固定窗方差归一后以[已有换单位论证](../../../../../research-discussion/zoo/ising/review/uniqueness/README.md)处理任意确定正单位。
-* **状态**　完整 C 未证。接一般外壁估计和跨场接触，已推进至[原始次数](projection/calendar.md)、[稀有标记](projection/rare.md)及[整表方向谱的小迹余量](projection/deflate.md)。数学稿均为候选，上游引用保留各自的核验程度。
+* **状态**　完整 C 未证。接一般外壁估计和跨场接触，已推进至[原始次数](projection/calendar.md)、[稀有标记](projection/rare.md)及[整表方向谱的小迹余量](projection/deflate.md)。见[本轮接续](RESUME.md)。数学稿均为候选，上游引用保留各自的核验程度。
 * **一句话结论**　[外壁一次上盖](../20261211-scale-information/potential/bound.md) 无须内根计数，给出[两份磁荷乘积上盖](arbor/product.md)和[只剩荷量级的缩点判据](projection/common.md)。在所列双场截顶与共同缩点条件下，每一对进一步共同短距非零极限的全律只差同一正常数。还缺能产生共同缩点对的步骤及全体实际切线的结论。
 
 ## 复用入口
