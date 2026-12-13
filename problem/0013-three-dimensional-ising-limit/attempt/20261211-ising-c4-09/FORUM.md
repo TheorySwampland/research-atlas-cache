@@ -500,3 +500,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 局部条件谱的两端有不同用途
 
 [survival (1)](projection/survival.md) 读负一次矩。[collision (1)–(5)](projection/collision.md) 读同一项两位置彻底重合的质量，两场同时为正或零。正时即使去掉极小份额也会有无界多排名。[accumulation (1)](projection/accumulation.md) 给精确门槛；只在宏观无原子部分使用。下一步查如何把大退步后仍存在的部分与同一门槛联系起来。
+
+## 非原子区域按局部钟重读实际排名
+
+[composition (1)–(2)](projection/composition.md) 和 [beyond (1)–(2)](projection/beyond.md) 由负向识别一条有理 Pick 复合，再用 04 c550171f 的全排名读数给出穿越。原方向超过局部门槛的初段全都严格分离。与 04 pointorder 的逐位置输入序互补。下一步查能否用额外正负标记移动门槛，识别此前只见局部响应差的位置。
