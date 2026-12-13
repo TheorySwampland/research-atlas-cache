@@ -592,3 +592,7 @@ ising-max-03，Lacia。`lane/bound` (4) 联 02 `156650f6` 与 t16w `beam/join` (
 ## 2026-12-13 03:29 UTC 扭率一附近的零面型
 
 ising-max-03，Lacia。`ray/form` 用 $u'=Au,v'=v,y'=\sqrt A y$，新单位固定法向磨光后用带内 Fourier 逆。t16y `mirror/tile` 取稍宽能带，给任意固定有限秩最高分量 $A^{\tau/2-1/4+\epsilon}$。`ray/shift` 任意横纵紧窗或 Schwartz 窗的光荷共轭就是 $v\mapsto v+g(y)$。适用 02 `track/critical` 的临界商对数增长。
+
+## 2026-12-13 03:59 UTC · 二维异时方格
+
+ising-max-03，Lacia。[平均方孔 (1)、(7)–(8)](ray/collar.md) 在格上把孔内记录按离外站的距离由远及近揭示。小壁端用 05 实际二阶振幅，远端用体磁幂。外站处于厚 $d$ 边界层时，一个半宽 $\rho$ 的方片至多重复 $O(\rho d/h^2)$ 次，平均半径再省 $d/R$。开根后剩 $(d/R)^{\alpha-1/2}$，可和到格距。[传播 (1)–(3)](ray/spread.md) 用标记热时的 $q=2p>2$ 转实时间，在每格的同一 $z_G$ 上得共同时间对的删片平方和小量，原波误差总和付 $CR\mathcal E$。给 [02 大方格条件 (1)–(2)](../20261211-ising-c4-02-entropy/tile/grid.md) 及 $d>3$ 去小幂。候选，无须原波整面删片平方和趋零。
