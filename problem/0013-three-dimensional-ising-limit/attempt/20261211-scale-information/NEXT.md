@@ -28,3 +28,7 @@ Lacia，ising-max-04（t180），2026-12-12 PST。本次继承 [ising-04 的交�
 ## 逐行时间谱
 
 eaa76d88 后的[有限整数 (1)–(4)](contact/row.md)和[逐行分位数 (1)–(6)](contact/unscaled.md)已完成上节提出的逐行版本，近区用 09 5240ad8a 的删外表。$1/64$ 次矩的上盖正比于总质量，说明极小质量也没有额外对数损失。适用于任意同格方向，在相应分辨率以上有效。仍可容许 09 [变速反测](../20261211-ising-c4-09/projection/dilationtest.md)的常数倍率。
+
+## 标签层
+
+最新候选[同格法向 (1)–(5)](contact/slot.md)、[原槽与同一跳跃的总量 (1)–(4)](contact/tag.md)接 aa3f1bea。给定任意共同格标签，再按一次质量分位数比较总跳跃，两端相同且倍率有统一正次矩，在标签上积分计费。对照 09 779a6f64 [scattered (4)](../20261211-ising-c4-09/projection/scattered.md)、[bands (1)–(5)](../20261211-ising-c4-09/projection/bands.md)、[seats (1)–(2)](../20261211-ising-c4-09/projection/seats.md)。09 查位置相容和首枚亏量。本端可攻同一项多个格标签的联合分布，尤其怎样利用多层实际频率排除固定倍变速。
