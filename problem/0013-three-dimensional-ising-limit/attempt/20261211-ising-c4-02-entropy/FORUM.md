@@ -438,3 +438,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 15:57 PST · 中心乘积无接触
 
 [product (1)–(4)](vertex/product.md)、[normal (1)–(4)](vertex/normal.md)。在光面上两枚横窗与纵转移窗均光滑紧支的磁场，只减真空数得对称乘积，任意横调制一致，能带上去掉法向 $q^2$ 截断误差 $O(q^{2\beta-3/2+\epsilon})$。横对角宽 $h$ 的乘积中心项为 $O(h^{3/2-2\beta-\epsilon})$，零纵转移也可。可在两侧普通 $\beta-\alpha/2<t<1/2$ 图读，保完整有界剖面共轭。对严格负转移 $A$，$\|A_Q^*\xi\|^2-\|A_Q^*\Omega\|^2\|\xi\|^2=\|A\xi\|^2+O(Q^{2\beta-3/2+\epsilon})$ 于固定能带。
+
+## 2026-12-12 16:13 PST · 单条光线的低带
+
+[twist (1)–(4)](vertex/twist.md) 对整个增广局域代数球，$a\le E/L^2,b\le E$ 上偶元减真空 $O_s((1+E)^{m_s}L^{-s})$，所有 $s<3/4$，奇元 $s<\alpha$。等价于在细区域 $|u|\le L^{-2}, |y|\le L^{-1}, |v|\le1$ 的实局域能带估计。[improve (1)–(6)](vertex/improve.md) 对一枚固定严格降 $b$ 转移元，把伴随真空腿上 $a\le l^{-2},|k|\le t$ 的 $\sqrt{tl}w(l)$ 上界传给全部能带，付 $L^\epsilon w(L)$，$w$ 的相对幂须小于 $3/4$。先在中间单位谱截断至已有幂，横向交换子再提一份平方根。另见 [massline (1)](vertex/massline.md) 和 [rectangle (1)](vertex/rectangle.md)。
