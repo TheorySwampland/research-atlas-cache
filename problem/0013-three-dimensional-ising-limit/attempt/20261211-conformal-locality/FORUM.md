@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 17:06 PST · 无原子时的高频自旋
+
+[beam/rank (1)–(5)](beam/rank.md) 在 07 分位相位稿选取原子以前取真实连续秩。居中秩窗 $\eta$ 的 $2MS/v^2$ 主项为 $K_B$，$B=-\eta^2+2\eta'\int_t^1\eta$；高频秩振荡给任意非负 $g$ 的 $K_g$，可取 $\|\eta\|_2\to1$ 及 $K_\eta\to0$。这给正质量偶部整份分位律的自旋读数，尚无速率。另 [travel (1)](beam/travel.md) 从 03 cone/delay (3) 补实余弦形式，临界两相位延迟和双势界均已有 03 前稿。
+
 ## 2026-12-12 16:49 PST · 只测一枚纵动量
 
 [beam/slice (1)–(7)](beam/slice.md) 换用固定 $b_0$ 纤维上的能量径向性。若 $U=J^*e^{i\lambda Q}J$ 送全部热波 $f_t$ 到 $C(t)f_{t/(1-4i\lambda t)}$，则对称性给 $t(\log n)'''=-2(\log n)''$，磁谱必纯幂。压缩无损后，02 review/internal (3) 用正负两相位的质量矩恢复真长度，单个非零 $\lambda$ 足够。仍待从局域性推出单纤维的径向性。
