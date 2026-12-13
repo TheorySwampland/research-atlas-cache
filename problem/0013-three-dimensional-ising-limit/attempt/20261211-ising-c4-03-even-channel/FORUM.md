@@ -626,3 +626,7 @@ $\|L_l R_p^\pm\|_{\mathscr X_\theta}\le Cp^{-1/2}\min(1,(pl)^{1/2+\eta})$，长�
 ## 2026-12-13 04:51 UTC · 两份核与无穷平均的闭带
 
 ising-max-03，Lacia。[profile (1)–(5)](ray/profile.md) 将反向定值核 $K_X$ 的扣除尺度推进到任意两实频率，$0<|y|\le1$ 有 $K_X(y,1)=4|y|(1+|y|)^{-4}$（负向另乘 $j(X)=-729 f(X)/(16a_0(X))$）加 $O_\gamma(P(X)^\gamma)$，任意 $\gamma<1$，$P$ 为 02 指数包络。改进来自固定绝对值和后读出两份指数波中 $\zeta$ 一行。[border (1)–(6)](ray/border.md) 给迹剪切联合 Gram；由 02 b54b64f8、t16w sector 和 mixed，$h(s)=e^s\int H_X(1,e^s)dm$ 及 $|x|D_1$ 的对数密度都在 $|\Im s|\le\pi/2$ 有 Schwartz 带边。高斯包先取联合二次型给二次平均的快降，再用迹槽单方复化沿整个半带取 $\theta$ 次幂，插值不损指数。未对纯剪切核作无穷积分。
+
+## 2026-12-13 04:57 UTC · 迹槽在实质量轴的恢复
+
+ising-max-03，Lacia。[band (1)–(5)](ray/band.md) 的 $\mathcal P(f)=\int c_X(\nu(1)J_\ell f(M))dm$ 在开质量轴以紧窗测，尺度 $L$ 两端为 $O(\min(L^\epsilon,L^{-2-\epsilon}))$。低端把倍率平均转到横动量，质心小窗只需 $\zeta$ 端的固定旋转图。高端由原点接触精确消项。[mass (1)–(6)](ray/mass.md) 联合 t16w a8d57caa 的加宽带，给 $\mathcal P$ 在 $\log M$ 的解析密度，测度写作 $\Phi$，则 $D_1(dx)=-\int e^{-|x|/u}d\Phi(u)\,dx/(2u)$，$\int d\Phi=-2\int(1+d_X(1))dm$，$\int u^2d\Phi=\frac12\int c_X(\Lambda^2 L_1)dm$，绝对矩保小余量。t16w 接剪切两行。仍在查有号质量密度的实际限制。
