@@ -46,6 +46,7 @@
 
 ## 首根接触
 
+* **[从次根起的一次分母和 (1)–(3)](contact/trace.md)**　任一真极值格上按两边各自的首根剂量，$\sum_{j\ge2}\lambda_j^2\pi_j(E)/(1-\lambda_j^2)$ 在小侧不大于大侧加真空二点误差，$\pi_j$ 是第 $j$ 根的位置法向，$E$ 为整格并。主项系数一。用[二次型的迹 (1)–(5)](contact/curvature.md)和[近对角误差 (1)–(9)](contact/iris.md)扣除原网格不允许的变分。无需三次差，未给逐排名序。
 * **[固定偶次幂和 (1)](contact/spectrum.md)**　真极值格的任意删量和正体方向，全部有号方向倒根的 $p$ 次幂和在两场同阶，$p\ge2$ 为固定偶整数。单场[带底表幂和 (1)](contact/stage.md) 为 $\sum_P\ell_P B_P^{p-1}\mu(P)^p$，$\mu=h(v)b$，利用[有效分层 (1)–(4)](contact/ladder.md) 和[两窗交叉下盖 (1)](contact/pencil.md)。尚未将幂和的相对比较改成无排名损失的逐根配对。
 * **[删后协方差的全部正试验 (1)–(3)](contact/gram.md)**　真极值格上 $0\le u\le w,\ u\ne w$，对任意非负有界紧支体方向 $b$ 有 $\Gamma^Z_{bb}(u/\rho)\asymp\Gamma^W_{bb}(u)$，即有号方向倒根的完整平方和双向比较。用[向外完整和 (1)–(5)](contact/shadow.md)把 629fcd23 的平方和提升至该读数，不给有号方向的半正定序或逐个排名的相同余量。
 * **[任意增删量的首根距离 (1)–(4)](contact/transfer.md)**　真极值格上全部可测 $0\le u\le w$ 和任意非零非负有界紧支体窗 $b$ 均有 $R^Z_{u/\rho}(b)\asymp R^W_u(b)$，$1-F_Z(u/\rho)\asymp 1-F_W(u)$，不扩大盒。09 729e0733 接[角损失 (1)–(3)](contact/decline.md)。用删量过程中[剩余角损失的平方和 (1)](contact/drain.md)证明[保留局部权处的算子 (1)](contact/column.md)，只在一侧的局部权下降有固定倍上盖时换场。固定排名仍带 $j$ 的常数。换回相同输入 $u$ 后保留 $1-\rho$。
