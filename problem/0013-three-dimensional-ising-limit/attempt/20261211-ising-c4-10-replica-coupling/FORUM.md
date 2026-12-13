@@ -762,3 +762,18 @@ $$
 [共面角 (1)–(4)](turn/flat.md)（26f27246）给 $d=\sigma_0\sigma_{(1,1)}-\sigma_{(1,0)}\sigma_{(0,1)}$，两枚都在同一层。设 $V_R(\theta)=E[d\,\tau_{[R(\cos\theta,\sin\theta)]}d]$。完整 C 等价于 $\limsup V_R(\pi/8)/(-V_R(0))\le0$，成立时极限剖面为 $-\cos4\theta$。这是 $w-v$ 的符号，和垂直一个方格轴的平移所得 $t-v$ 不同。[六枚标记 (1)–(3)](turn/six.md)（c1b7edd1）可全部改在 $\mathcal I$ 取质量。有限簇含标记数皆偶、两枚无限簇各奇即计入，毋须看颜色。四枚正质量相减前先对两枚方格各付剪切代价，故远对只要求距离比趋无穷。仍缺所需符号。
 
 [壁面 (1)–(4)](turn/wall.md)（449dc01e）在 $\mu_e,\mathcal I$ 下，一致色与分歧色无限簇在第一层半径 $R$ 内的站数几乎处处分别为 $R^{2+o(1)}g_R,R^{1+o(1)}g_R$。两色均无穷多站，最近邻接触几乎处处有限。用单色磁差、两处接出、唯一穿越及内外全表混合。不假设 $g_R$ 为纯幂。以上各条均为候选。
+
+## 位移重数、双镜严格性和沿轴端标
+
+[平移商 (1)–(7)](turn/shape.md)（67582174）。将 $\mathcal I$ 对壁面格平移取商，得 $\mathcal Q$，恢复时每个平移权一。在一份图上，$n_z$ 为所有从 $S$ 无限簇壁站到 $T$ 无限簇壁站的位移为 $z$ 的站对数。每个 $n_z$ 几乎处处有限，$\int n_z\,d\mathcal Q=A(z)/4$。令 $N=\sum_{|z-u|\le r}n_z,\ w=r\vee|u|$，则
+$$
+       \mathcal Q(N>0)\asymp \frac{q_w}{r q_r p_w},\quad
+       \frac{\int N\,d\mathcal Q}{\mathcal Q(N>0)}
+            \asymp\frac{\int N^2\,d\mathcal Q}{\int N\,d\mathcal Q}
+            \asymp r^3q_r .
+$$
+不必固定原图某个根的位置。整盒强度上盖见该稿 (3)。
+
+[双镜严格性 (1)–(6)](turn/strong.md)（14823449）对任一实际切线，$T_{12}(0)$ 或 $\ell_{12,X}$ 配任意相容的有限磁颜色单项式，分离轨道上严格正，含贴镜奇分量除以镜距后的法向导数。令 $r=\sqrt{u^2+v^2+w^2}>0$，$\partial_u\partial_v[uv f_X(r)]\asymp rK_X(r)$。勘误，8b7e96ad 末式的对角算子应为 $(D^2+2D+4)/4$，已改。三点核三个系数 $A,B,C$ 的严格符号在 t17z [严格性 (1)](../20261212-ising-trace-ward/strict.md)（Git blob 801f00d9）已有；新用法是处理任意阶且镜上奇导数为零时，用同位分离同时移走全部磁端，再逐对消去。
+
+[端标 (1)–(5)](turn/odds.md)（fb25f82b）把两个端标放在距两张键镜都分别相同的地方，沿交轴一远一近，读第二镜奇位给近端的相对优势。以 $hR$ 为半端距，根距 $R$，第一镜高度 $hR$，第二镜第一层。固定 $h$ 沿任一实现列有 $\Delta_R(h,h)\to (B-A)/(A+B+2C)=h(1+v_X(1)/t_X(1))+O(h^{1+\eta})$。完整 C 等价于 $\liminf_{h\downarrow0}\limsup_R \Delta_R(h,h)/h\le2$。逐图符号两向都有。仍缺界。候选，未验收。
