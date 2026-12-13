@@ -476,3 +476,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 原始偶阶的两处位置
 
 [pressure (1)–(4)](projection/pressure.md) 不删例外阶，按零底表的真实累积量计。它和 [count (1)](projection/count.md) 在删后表上的回填计数用途不同。回到主线还需辨认跨场条件能否控制这些方差与交互的差值。
+
+## 交互压强和局部近根数
+
+[partition (1)–(4)](projection/partition.md) 保留指定宽度，允许单侧长程支撑。关键是把两个端点按位置的最小、最大值分配，各自只付一份完整磁荷。[barycenter (2)–(3)](projection/barycenter.md) 按插槽比例给出非负谱误差。[localize (3)](projection/localize.md) 使方向模式按原表近端的实际区域计数，排名无界仍只损总量。已与 t180 讨论端点计费。下一步要看对同一角的多层分割会不会留下必须付费的相对谱差。
