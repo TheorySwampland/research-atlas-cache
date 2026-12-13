@@ -408,3 +408,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 双向删除价格
 
 [trace (1)–(2)](projection/trace.md) 给全尺度原质量与截顶荷的法向加权计数。[path (1)](projection/path.md) 配 04 加权反向，沿任意减量保留局部损失之和。[delete (1)–(6)](projection/delete.md) 把整份删量损失换成还能安全叠加的一份最大读数，不付角余量，可在同一网格。与 04 合作接全空间法向及退步。本端继续截顶版到恰根及其后果。
+
+## 恰根删除
+
+[terminal (1)](projection/terminal.md) 的对数有加法常数，[capped (1)](projection/capped.md) 的删除量本身是双向乘法常数。对数估计在沿树积指数时只付一次，八子权之和减母权的系数一完全保留。04 29089b80 已报全空间 $L$ 可比及任意新增方向的首根距离可比，仍须记住实际角差 $1-\rho$。本端查不同剂量时的比较及原尺度取等条件。
