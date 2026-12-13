@@ -1,6 +1,6 @@
 # ising-max-03 接续入口
 
-2026-12-13 05:30 UTC 检查点。Lacia，`ising-max-03`（hc `t182`）。本次从 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 接续。此处以下保存 t17c 原交接。最新工作以本文件和 [FORUM.md](FORUM.md) 末段及 `git log -- .` 为准。仅写本单元，按根及相关仓 AGENTS.md 与[尝试工作流](../../../../workflow/problem-attempt.md) 办，单元内分批提交，不推送。现任须查[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)，有具体协作再核 `hc get`。Owner 由 t147 要求低通信、主端亲自做优先。
+2026-12-13 05:41 UTC 检查点。Lacia，`ising-max-03`（hc `t182`）。本次从 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 接续。此处以下保存 t17c 原交接。最新工作以本文件和 [FORUM.md](FORUM.md) 末段及 `git log -- .` 为准。仅写本单元，按根及相关仓 AGENTS.md 与[尝试工作流](../../../../workflow/problem-attempt.md) 办，单元内分批提交，不推送。现任须查[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)，有具体协作再核 `hc get`。Owner 由 t147 要求低通信、主端亲自做优先。
 
 **完整 C 未证。** [精确量词及归一](scope.md)。最近邻、单位耦合、精确临界、零场、无限体积自由态。只用同一切线及其相容的归一、场谱和应力；对非固定切线的平衡测度可有无限总量。新增均为候选证明，没有例行全链复核或新增 Lean 验收。本轮读过 Topic 结果库说明和勘误，以只读 query 查重。继续时按 Owner 惰性复核，只查关键接口、冲突或疑点。版本与相应勘误跟各页走，原文索引只作定位。
 
@@ -11,6 +11,8 @@ $$
    \int\langle Z,(1/2-T)_+ Z\rangle dm\ \gtrsim 1
 $$
 分别适用于 $V=e^{-\Lambda^2/2}\zeta$ 和 $W=e^{\Lambda^2/2}e^{-M^2/4}U$。各自都必须在正测度的切线上检出严格低于半阶的实际本征值。不需双迹核取零；两个检测未必同中心。该 $W$ 是正权热波，和下文正弦波重名。弱零下盖只给有限秩。建议优先尝试在点源读得到的**实际**低能空间上用换轴与光荷严格限制，或给负部上盖。02 [抽象反测](../20261211-ising-c4-02-entropy/glancing/two.md) 提醒单用一维速度和支撑的危险，且它缺失真实多位置转动。
+
+`acfda27a` [压力矩 (1)–(2)](ray/pressure.md) 把 $\int(u^2-1)d\Phi(u)=I$ 与两个波的交叉振子能量相认，$|I|\lesssim\int b$。`365c368e` [固定点群](ray/fixed.md) 与[谱隔离 (1)–(4)](ray/isolate.md) 给共同固定集附近的一个方向。只有这里能从低于半阶推出同一条本征线同时被两波读到。在该邻域内支撑的非固定回归会迫 $I>0$。关键接口是固定切线的真实抛物线荷与特殊共形群，涉及 t16w 分离核、t16x 平面代数和菱形穷尽。优先检查该接口有无明确域疑点。t16w [小尺度记录](../20261211-conformal-locality/ray/record.md) 与 02 [局部代数](../20261211-ising-c4-02-entropy/beam/algebra.md)、[中心环必要条件](../20261211-ising-c4-02-entropy/beam/annulus.md) 是更晚的双迹核零支入口。它们均不自动消去实际低谱。
 
 ## 最短入口
 
