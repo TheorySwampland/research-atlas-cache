@@ -404,3 +404,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 到底哪些尺度付得起法向
 
 [typical (1)](projection/typical.md) 用法向概率 $\pi=\alpha v$ 及 $\nu=\sqrt\alpha v$ 两边的尾，给绝大多数点在 $L_s$ 有界时原质量平方势已达到固定值。[sample (1)–(5)](projection/sample.md) 接 04 small，在三次严格差下找到任意高法向概率意义的有原质量小盒。尚未从 $\theta<1$ 的相对法向矩升级到一次。若升级失败，盒中远高于本点的极少原质量必须承载大部分局部法向，下一步查这种几何本身。
+
+## 双向删除价格
+
+[trace (1)–(2)](projection/trace.md) 给全尺度原质量与截顶荷的法向加权计数。[path (1)](projection/path.md) 配 04 加权反向，沿任意减量保留局部损失之和。[delete (1)–(6)](projection/delete.md) 把整份删量损失换成还能安全叠加的一份最大读数，不付角余量，可在同一网格。与 04 合作接全空间法向及退步。本端继续截顶版到恰根及其后果。
