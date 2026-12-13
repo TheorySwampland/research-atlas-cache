@@ -482,3 +482,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 17:45 PST · 移动中心
 
 [beam/plateau (1)–(5)](beam/plateau.md)、[record (1)–(6)](beam/record.md) 将 03 cone/average (2) 8396137a 改成紧盒内逐中心一致且有一次 $a$ 能量的强公式。逐质量片 $l\ge1$ 在固定质心平台内取 $f_l(Y)=f_0(Y/l)$，以 $k'=lk,\ a'=l^2a,\ b'=b$ 给 Fourier 额外 $l$ 正抵 $l^{-1}$，不需要斜率分片，$v'=v$，故 $L=R^m$ 任意大，去尾无需中心面积。只在同一中心上取纪录排除过大值。用型恒等式两端各算一次，平方根图亦收敛。当前份额窗固定在开区，不对随 $h$ 变窄或趋端的窗作结论。
+
+## 2026-12-12 17:49 PST · 双磁主项的份额密度
+
+[beam/residual](beam/residual.md)、[share](beam/share.md)、[sampling (1)–(2)](beam/sampling.md) 接 03 cone/assemble、liftpair 和 02 8096d81e。任意固定内紧份额带，$\gamma<\min(2\eta,3/2-2\beta)$，每个长度至少 $h^\gamma$ 的区间 $I$ 内一致地有 $K_X(h)^2\|\mathbf1_{\tau\in I} e^{-q/2}x\|^2=\int_I R_{X_h,c}(w)dw+o(|I|)$，显式 $R$ 含两枚真实长度 Laplace 变换。在二次单位球内次数 $h^{-\gamma}$ 的所有三角窗还有一次能量和给定底强公式。纪录在粗尺度切成 $t^\gamma$ 个可移频小块。对原波 $w$ 的小切旧真空配对，先用大切等距读出等于指定 $I_g$ 的配对，再撤旧份，故不需要把 $I_g$ 放进普通两楔支撑。
