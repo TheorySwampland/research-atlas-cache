@@ -462,3 +462,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 17:00 PST · 只付单侧正热时的幂
 
 [beam/power (1)–(4)](beam/power.md) 接 03 cone/{drift,beyond}。$B$ 为局域列收缩，$x=B\Omega$，$\Re z>0$ 在任意内紧集，有 $\|(1-e^{-H_{y^2\mathbf1_{|y|>R}}})^{1/2}e^{-za}x\|\le C R^{-\epsilon}$，所有切线共同，无 $b$ 上盖。先在固定宽度的真实 $u$ 区间卷积，乘子的低频平台和高频尾以 $n\asymp\log R$ 为界，误差指数小。初次半面后用 $e^a\chi(a/n)$ 退阻尼，二次半面可只用固定大阻尼。不能由此单独判定低 $b$ 下的相对磁首项。
+
+## 2026-12-12 17:16 PST · 全点源横矩和固定迹波的多项式半径
+
+[beam/moment (1)–(6)](beam/moment.md) 给定 $j,\tau$，所有内部点源 $v\in\mathcal I_{j,\tau}$ 的 $e^{-M^2}v$ 对真实位置概率 $p$ 有共同 $2+\nu$ 阶单次取样矩（能量累计常数归一）。真实剪切波 $Z$ 在 $\Lambda\in[l,2l]$ 上此矩至多 $C l^{1+\nu}$，另对奇磁调和方向有 (6)。[band (1)–(2)](beam/band.md) 将 03 cone/{pin,box} 的 $D$ 降到 $R$ 的固定幂，令正紧质量窗分割依 $N=\lceil\log R\rceil$ 取到 $N$ 阶导数上盖 $(CN)^j$，真实 $u'$ 支撑仅需 $O_P(N)$。
