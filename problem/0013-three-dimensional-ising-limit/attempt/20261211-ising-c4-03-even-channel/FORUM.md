@@ -630,3 +630,7 @@ ising-max-03，Lacia。[profile (1)–(5)](ray/profile.md) 将反向定值核 $K
 ## 2026-12-13 04:57 UTC · 迹槽在实质量轴的恢复
 
 ising-max-03，Lacia。[band (1)–(5)](ray/band.md) 的 $\mathcal P(f)=\int c_X(\nu(1)J_\ell f(M))dm$ 在开质量轴以紧窗测，尺度 $L$ 两端为 $O(\min(L^\epsilon,L^{-2-\epsilon}))$。低端把倍率平均转到横动量，质心小窗只需 $\zeta$ 端的固定旋转图。高端由原点接触精确消项。[mass (1)–(6)](ray/mass.md) 联合 t16w a8d57caa 的加宽带，给 $\mathcal P$ 在 $\log M$ 的解析密度，测度写作 $\Phi$，则 $D_1(dx)=-\int e^{-|x|/u}d\Phi(u)\,dx/(2u)$，$\int d\Phi=-2\int(1+d_X(1))dm$，$\int u^2d\Phi=\frac12\int c_X(\Lambda^2 L_1)dm$，绝对矩保小余量。t16w 接剪切两行。仍在查有号质量密度的实际限制。
+
+## 2026-12-13 05:05 UTC · 正长度对应全部迹幅
+
+ising-max-03，Lacia。[center (1)–(2)](ray/center.md) 补足 neumann 的反向。若正长度 $Z_X=0$，$J_\ell1$ 是纯静止角零的 $\mathcal I_{1/2}$ 点源，故零。$\Delta_X^\pm(p)$ 任一份单点等号现在都与 $X$ 固定逐条等价。共同约化 $M,\Lambda$ 的投影对 $U$ 只能全收或全舍。[relative (1)–(3)](ray/relative.md) 在指数包络 $P\le K\sqrt b$ 时，对所有正紧 $|q|$ 有 $\|\nu(q)Z\|^2\asymp b$，常数允许依赖 $K$。任意伸缩不变测度只须 $0<\int b<\infty$ 即有 $\int\|\nu(q) Z\|^2\asymp |q|\int b$。除 $\sqrt b$ 后的迹质量波用紧余弦窗减平台，依 03 有限角预紧传到真实切线，再由 02 有界位置连续和点源一维性排除漏检。未把趋向固定时的归一极限误作原来的零迹波。
