@@ -472,3 +472,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [完整下盖 (1)–(6)](contact/gate.md) 09 fcb7bd89 的共同孔、真网格截断或全表上，$e=\theta_Z(M(1+t)/\rho-1)-\theta_W(0)\gtrsim\min\{1,N/K,w_W(t)\}$，不要求原表能减新标。若 $e$ 与上式右端之比趋零，0089a641 的右侧留数比在新标剂量为零处给 $J_Z(u/M(1+t))\gtrsim N/e$，实际用掉的角表始终非负。
 * [稀疏外表 (2)](contact/trim.md) 09 common (4) 可在任意拆分 $f=a+k$ 下将支撑价格换成 $1/g_s+J_Z(k/M(c))$，$s$ 只量 $a$。按 09 activity (1) 各圈的反正切增量全在同一标尺上付，外表可以伸到任意远。与上条合用给矛盾。仍须处理 $w_Z$ 的内外降量及 $N/K$ 变小。
+
+## 2026-12-12 16:37 PST 按固定门槛查退步
+
+* [expense (1)](contact/expense.md) 接 883c3c7e 低荷总和，$\sup_{D,u\le v_D} [p_D(u)-p_D(e^{-t}u)]/p_D(u)\lesssim t+\sup_{D:g_DJ(v_D)\ge\tau}g_D[p_D(v_D)-p_D(e^{-t}v_D)]$。两边都许把 $t$ 除掉取零，给 [maximum (1)](contact/maximum.md) 的首根余量判据。此处上确界右端只读原表，不对所有下表查。若只查小半径，结论要缩半径。
+* [earliest (1)–(4)](contact/earliest.md) 无三次严格差，在 09 最低半径 $r$ 的任意固定倍内，小侧 $L_r$ 至多 $C g_l/g_r$，用格上法向给大侧有源格同一下表界，任意内份对数退步 $t$ 后，反正切损失至多 $Ct(g_l/g_r)^{1-\eta}$ 倍原量。应用于原格差时仍可能 $r/l$ 太大。下一步查以实际导数替换最坏网宽，以及这份读数能否控制多层的退步。
