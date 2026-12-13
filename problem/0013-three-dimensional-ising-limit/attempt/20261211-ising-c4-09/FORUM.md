@@ -528,3 +528,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 很小的标记区与整张表
 
 [affinity (2)](projection/affinity.md) 用 04 offset (4) 和 inverse (2) 把第二方向根的隙传给各径向根以及另一恰根表的标记位置分布。新根步骤已告 t180。[choice (1)–(4)](projection/choice.md) 对外访项容许换到原标记的任意一小份，条件整数在法向比例下对齐。未要求 $n$ 大于任何谱总数或格数。下一步查给定大标记数时，稀有子标记自身的离散分布，尤其质量趋零时能否去掉绝对误差。
+
+## 在真实标记中区分两种零次访问
+
+[rare (2)](projection/rare.md) 的极限有一层原位置计数和一层条件泊松抽样。[clusterlaw (1)–(3)](projection/clusterlaw.md) 给出前一层为常数的充要条件。两类不同方向均有实际应用，不能将各自的假设合并成矛盾。04 接 calendar (6) 的跨场反向。09 查怎样在同一格上把多层稀有标记保持为同一项的联合读数。
