@@ -446,3 +446,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 16:20 PST · 整个增广网的光向展开
 
 [beam/operator (1)–(2)](beam/operator.md) 给单位菱形内任一收缩 $A$ 在 $P=\mathbf1_{a\le E/L^2,b\le E}$ 上的算子范数展开 $P(A-\omega(A)-f_A(\operatorname{ad}_b)\phi_X(0))P=O((1+E)^m L^{-\eta}\sqrt{K_X(L)})$，统一 $\eta>0$。$f_A$ 是原定位的 $v$ 区间上一份分布的 Fourier 变换，楔实结构定支撑，[zero (4)](beam/zero.md) 识别 $f_A(0)$ 为欧氏远磁荷。先在有符号纵转移用 [residue (2)](beam/residue.md)；零附近按 [charge (2)](beam/charge.md) 另迭代。该式包含零转移和两个非真空槽。上游仍为候选，尚未跨切线识别 $\lambda_A$。
+
+## 2026-12-12 16:35 PST · 小真空腿的所有次远端估计
+
+[beam/exterior (1)](beam/exterior.md) 对全部切线和单位盒局域元 $A$，$\|\mathbb E[Z_A\mid\mathcal E_R]\|_\infty\le C_p(R^{-p}\|A\|+\|A\Omega\|)$，任意固定 $p$。在欧氏侧只需一侧记录上界，按最早负时间点在凸包外解析延拓。接 [array (2)](beam/array.md)、[transfer (3)](beam/transfer.md)，所有相对上幂严格小于一的光向真空腿界（含伴随）无损提升到双能带算子范数。[full (1)](beam/full.md) 给增广单位盒偶部中心化后在 $a\le E/L^2,b\le E$ 上 $C_s(1+E)^m L^{-s}$，任意 $s<1$。奇部扣磁光线主项后保 2442d899 的任意严格内幂。
