@@ -548,3 +548,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 同一枚体标和每块两份微观标签
 
 [opposite (1)](projection/opposite.md) 给不交块先删后加。[gauge (1)](projection/gauge.md) 从 04 sensor 改为移动根积分，任意小的增量也有相对精度，已与 04 沟通。[twin (1)–(4)](projection/twin.md) 给每块含两份重叠微观标签时的共同谱，不只读总量。在真实格上用极值序时，仍须选择对应的整格权。未决点是两份场在正有限跳跃谱内的具体尺度差，下一步应先用同步变速反测检验这些共同谱约束，再投入更高排名。
+
+## 本轮收束
+
+[startest (1)–(3)](projection/startest.md) 使全排名共同表示的同向序和原始整数同在一张形式表上成立，仍可逐位置变速。没有实现真实磁化场。下一步宜把 strict 的三次损失与近端计数同一份窗配对。完整 C 未证。codex2 周余报 0%，本端按 Owner 指令停止，仅交接 t147。
