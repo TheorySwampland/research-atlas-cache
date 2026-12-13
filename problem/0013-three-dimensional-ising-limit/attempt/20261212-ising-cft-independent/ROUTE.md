@@ -2,7 +2,7 @@
 
 [主稿及逐项索引](ATTEMPT.md)　[研究日志](FORUM.md)　[工作单位](input.md)　[题面](../../problem.md)　[分项声明](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)
 
-本目录第 1–141 项是独立研究中的**条件证明候选**。截至本版，未经过整链独立核验。优先复核热形变和位移。两者都有直接的原格定义，能在确定一条磁列以后与连续可观测量相接，不必先选定一个共形理论。大部分稿件只需按以下一路及其引用阅读。项号对应主稿，括号内公式号只在相应页内有效。
+本目录第 1–142 项是独立研究中的**条件证明候选**。截至本版，未经过整链独立核验。优先复核热形变和位移。两者都有直接的原格定义，能在确定一条磁列以后与连续可观测量相接，不必先选定一个共形理论。大部分稿件只需按以下一路及其引用阅读。项号对应主稿，括号内公式号只在相应页内有效。
 
 ## 量词
 
@@ -37,6 +37,8 @@ $\kappa$ 一般表示加到逆温上的热坐标，三方向各加 $\kappa\lambd
 4. **位移幂与标定。** 第 136 项把半球通道换为[两域各奇](displacement-sector.md)。[相邻段](rod-linear.md)和[无限段](rod-infinite.md)使一格真平移的望远镜比较足以确定[格二点量级 $n^{-4}$](displacement-power.md)。第 137 项[段系数](rod-charge.md)由加法误差取得，[整线 Ward](displacement-ward.md)固定正单位。此处没有使用单凸起代替整段。
 5. **实际曲线。** 第 138–139 项先对整盒改键做[混合差](rod-width.md)，在[端部](rod-end.md)和[中线](rod-midline.md)改进整份投影。用[同壁磁窗](rod-wall.md)比较两份直线探针，得[真移位](line-shape.md)。[逐层细化](shape-mesh.md)只做有限层，随后换粗比较，给[有界变差导数](shape-graph.md)和[分离的高阶响应](shape-mixed.md)。目前没有碰撞处的二次形变公式。
 6. **折角函数。** 第 140–141 项另取同列 D。[四图](cusp.md)扣除直线自能，[双档](cusp-shell.md)给[平角系数](cusp-small.md)，[对折](cusp-fold.md)给[平行线](parallel-line.md)系数。[共同壳](line-shell.md)及[单臂转动](ray-motion.md)再给[二阶公式](cusp-slope.md)。用[反演后的解析性](shell-analytic.md)及[熵下界](cusp-strict.md)得严格正曲率时另用 E。直角在原格的对数增量界可以单看[角的熵](corner-entropy.md)与[逐尺度比较](corner-scale.md)，无需 D。
+
+7. **射线之间的切换。** 第 142 项在同列 E 下将[球面反射](star.md)用于任意有限偶数条射线。长臂的[精确有限部分](cap-angle.md)和[高能谱权](cap-fusion.md)共用[内外改动](cap.md)的径向态。第 140–141 项的斜率和曲率证明不以此为输入。
 
 ## 两条较长的条件链
 
