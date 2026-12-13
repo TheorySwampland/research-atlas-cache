@@ -254,6 +254,8 @@
 
 140. [任意折角 (1)–(3)](cusp.md)在同列 D 时给偶凸的对数系数 $b_X(\theta)$，零角为直线。[两臂一致估计 (1)–(3)](cusp-shell.md)导出**[小折角 (1)–(2)](cusp-small.md)** 的 $b_X(\theta)=C_X(1)\theta^2/12+O(|\theta|^{2+\eta})$。[对折极限 (1)](cusp-fold.md)还给 $\psi b_X(\pi-\psi)\to\mathcal J_X$。无需 E，尚未从全格推出 D。
 
+141. [穿线共同壳 (1)–(2)](line-shell.md)及[单臂转动 (1)](ray-motion.md)给**[折角函数 (1)–(2)](cusp-slope.md)** 在同列 D 下局部 $C^{2,\eta}$，一阶由位移均值、二阶由两射线位移协方差确定。另加同列 E 时，由[热量变分的解析性](shell-analytic.md)及[分层相对熵 (1)–(6)](cusp-strict.md)得全内区间 $b_X''>0$。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
