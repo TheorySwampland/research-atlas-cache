@@ -29,3 +29,7 @@ t16w cd85af17 的 [record (2)](../20261211-conformal-locality/ray/record.md) 将
 ## 21:42 PST 补充
 
 837fac00 [null (1)–(3)](beam/null.md) 给 $G_X=0$ 时薄零面上任意二阶消失的剖面乘迹点波，在质量负图的严格小量。只到真空腿。[cone (1)–(3)](beam/cone.md) 将局域迹子网模谱反例定位到先取高模谱、再取物理近光锥的特定向量。03 [below (1)–(2)](../20261211-ising-c4-03-even-channel/ray/below.md) 还给不要求迹表全零的真实振子低本征波，配合 865d550a 的交叉项可测。各自的上游只按候选使用。
+
+## 额度收束
+
+2026-12-12 21:44 PST，codex2 周余量显示 0%。最后接 [filtration (1)](beam/filtration.md)，普通单腿和真实子网模谱下盖的幂比 4084d70f 强一倍，仍限于非零迹且 $G_X=0$。7907e4ef 的物理近光锥定位另读普通时间版本。可接 t16w 7c5ee094 的 ray/phase、beta（末次来讯，未核）。截至此处完整 C 未证。下一端按本目录 git log -1 的实际提交接续，t185 仅供追溯。

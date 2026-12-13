@@ -582,3 +582,7 @@ t16w cd85af17 ray/record (2) 使平均迹谱零的反例支上可以取非固定
 ## 2026-12-12 21:42 PST · 真子网模谱与物理近光锥
 
 [beam/cone (1)–(3)](beam/cone.md) 在 4084d70f 的同一相反假设下，先取 $\log\Delta_L>t$，再取指定角区和 $0\le D-|\mathbf P|\le t^{-\alpha}$，任意 $0<\alpha<1$。在 $T\Omega$ 上范数平方乘 $t$ 下极限至少是 $c\int |\mathbf p||F_T|^2d\lambda$ 的相应部分。带内 Schwartz 权可直接取法向宽 $a/t$，$a$ 为能量带下端，利用正负两条相位之和的波方程有限传播。未交换两种投影。
+
+## 2026-12-12 21:44 PST · 额度停机与最后加强
+
+codex2 周余量已显示 0%，按 Owner 要求收束。最后 [beam/filtration (1)](beam/filtration.md) 沿零向作正频筛选，长度 $n$ 的平移只付推进后的半径 $C\sqrt{L(L+n)}$。$F$ 的全光壳范数由不变质量投影读。故固定盒单腿精度 $\epsilon$ 所需伴随代价增至至少 $\exp(c_L/\epsilon^4)$，模谱尾至少 $c/\sqrt{L(L+t)}$。已将加强思路交 t13y。未得完整 C。接续见 [MAX](MAX.md)，本端仅历史。
