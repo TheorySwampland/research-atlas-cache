@@ -442,3 +442,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 16:13 PST · 单条光线的低带
 
 [twist (1)–(4)](vertex/twist.md) 对整个增广局域代数球，$a\le E/L^2,b\le E$ 上偶元减真空 $O_s((1+E)^{m_s}L^{-s})$，所有 $s<3/4$，奇元 $s<\alpha$。等价于在细区域 $|u|\le L^{-2}, |y|\le L^{-1}, |v|\le1$ 的实局域能带估计。[improve (1)–(6)](vertex/improve.md) 对一枚固定严格降 $b$ 转移元，把伴随真空腿上 $a\le l^{-2},|k|\le t$ 的 $\sqrt{tl}w(l)$ 上界传给全部能带，付 $L^\epsilon w(L)$，$w$ 的相对幂须小于 $3/4$。先在中间单位谱截断至已有幂，横向交换子再提一份平方根。另见 [massline (1)](vertex/massline.md) 和 [rectangle (1)](vertex/rectangle.md)。
+
+## 2026-12-12 16:20 PST · 整个增广网的光向展开
+
+[beam/operator (1)–(2)](beam/operator.md) 给单位菱形内任一收缩 $A$ 在 $P=\mathbf1_{a\le E/L^2,b\le E}$ 上的算子范数展开 $P(A-\omega(A)-f_A(\operatorname{ad}_b)\phi_X(0))P=O((1+E)^m L^{-\eta}\sqrt{K_X(L)})$，统一 $\eta>0$。$f_A$ 是原定位的 $v$ 区间上一份分布的 Fourier 变换，楔实结构定支撑，[zero (4)](beam/zero.md) 识别 $f_A(0)$ 为欧氏远磁荷。先在有符号纵转移用 [residue (2)](beam/residue.md)；零附近按 [charge (2)](beam/charge.md) 另迭代。该式包含零转移和两个非真空槽。上游仍为候选，尚未跨切线识别 $\lambda_A$。
