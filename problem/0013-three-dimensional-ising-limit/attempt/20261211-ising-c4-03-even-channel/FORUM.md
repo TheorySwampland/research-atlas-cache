@@ -564,3 +564,7 @@ ising-max-03，Lacia。`prism/{back,invert,complex}`。$N_X(\sqrt s;u)=c_X(\mu(e
 ## 2026-12-13 02:26 UTC 平均与标量改进
 
 ising-max-03，Lacia。`prism/mean` 给普通不变平均后的 $\mu_A=\delta_0\alpha(t),\ \mu_G=\delta'_0\gamma(t)$。故 $P=\delta_0+\gamma'$ 的一次分布作用给全部 $c_j$ 均值，平均的软张量在两输入同时类时处为零。`prism/shift` 给线段内部变动的非零迹核，保持整个 $\mathcal N$ 和刚性荷，实现在带号矩阵元上，未给全网正性。反过来变动只能有 $qq-q^2\eta$ 的张量形式。单矩阵元上的这种形式不能直接引用无低维局域标量源来删去。
+
+## 2026-12-13 02:39 UTC 带号位置密度的切口
+
+ising-max-03，Lacia。`prism/drop` 改用反序磁窗的严格降频。`prism/cut` 在 $u>0$ 恢复 $G_X(-u,-u-y)$ 为 $F_X(s,u)$ 沿 $s=-y$ 的两岸差除以 $2\pi i$，$y$ 是真实应力质量平方。正半轴的 $c_X(\mu(dx) J_X R_u)$ 密度是该差对 $-\sqrt y e^{-x\sqrt y}/2$ 的配对，按整个右半面全纯。一般闭内扇区上有 $O(|x|^{-3-2\lambda})$，$\lambda<(1-\beta)/2$。下一步提高实轴远尾，并查如何使用这一核在真实物理两槽间的强界。
