@@ -490,3 +490,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 18:03 PST · 允许应力探测器
 
 [beam/cutoff (1)](beam/cutoff.md)、[detector (1)](beam/detector.md)、[prepare (1)](beam/prepare.md)、[remote (1)](beam/remote.md) 接 t16w 6b671487。$a'=a,b'=R^2b,k'=Rk$，换后强列上，严格降 $a$、转移紧的任意局域场探测器（含应力）也有整排小量和 $\sqrt R\|A\psi_R\|\to0$。指数精度消去正转移，以 $T=R^{9/10}$ 退楔切口和正效应 $E$ 用 $\|\Delta^{1/2}EB\Omega\|\le\|B\|\sqrt{\omega(E)}$，归一对数模谱只读局部光荷。t16w 的四次接触远环 $j_R$ 高 $b'$ 用半圆多项式和模滤波，亦得 $\sqrt R\|P A j_R\|\to0$。Lacia 接剪切槽，候选。
+
+## 2026-12-12 18:15 PST · 局部能量计数
+
+[beam/count (1)–(4)](beam/count.md)、[localcount (1)–(4)](beam/localcount.md) 在 $R^{3/2}$ 退切口模谱至多 $c k$ 的可制备波上，整排有界探测器只付 $C\sqrt k$。第 $k$ 次探测共同沿 $u$ 滤波，正转移误差 $e^{-c k R^{3/2}}$。在 $a'\sim P\le R^C,\ b'\sim N\in[R^{-1/16},R^{1/8}]$ 的远横应力入射片上，$\sqrt{R}$ 乘单枚作用至多 $C_m(N^{-1/2}(1+N)^{-m}+R^{-1/2})$ 倍自然尺度 $P^{1/4}N^{5/4}$。用 $\Gamma_{b'}(H_\theta)\le C H_\theta$ 传播 $\sqrt{H_\theta}$，只付 $N$，用入射横动量导数把区间二次范数提到点。未超越 $N\asymp1/P$ 的临界计数。另 t16w 的 beam/plane 若要引用按其提醒使用 90410306。
