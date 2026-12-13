@@ -520,3 +520,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 条件于实际整数标记数
 
 [palm (2)](projection/palm.md) 在两张好面上得到全空间的一致相对估计。[integer (2)–(4)](projection/integer.md) 对原总次数逐区间读出真实原格法向，外部区域可逐整数。标记区内部的平均和方差见 [color (1)–(2)](projection/color.md)。不要求有源格的极限分布无原子。下面要辨别长总次数能否在弱极限中逃掉期望，及哪一种实际位置的标记能校准内外读数。
+
+## 未缩放总次数和首根重叠
+
+[calendar (1)–(6)](projection/calendar.md) 使各种位置的原始次数都可由临界表先删后补读取。[radial (2)–(3)](projection/radial.md) 表明，若要判断总次数是否集中，须数径向近根在所选标记上的重叠。单有根距未给出此量。下面查更换标记区时，这份次数律能否保持在同一单位。
