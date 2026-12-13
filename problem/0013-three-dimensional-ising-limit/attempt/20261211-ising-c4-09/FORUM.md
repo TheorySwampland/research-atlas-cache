@@ -492,3 +492,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 有量且位置分开时的一般条件律
 
 [tilted (1)](projection/tilted.md) 和 [conditional (1)–(5)](projection/conditional.md) 给一般位置的两份计数条件律。$X$ 为新方向，$Y$ 为原方向。两份条件计数只差各位置独立的随机波动。给定 $X$，$Y$ 的平均就是 $X$，在不交片上各读一次的所有联合矩不变。下一步查 $X>0$ 而原计数为零的费率，尤其与大侧退步至 $T$ 有关的部分。
+
+## 整表上的补根代价
+
+[relative (2)](projection/relative.md) 让配分商共用内表的条件替换。[repay (1)–(2)](projection/repay.md) 用完整谱移证明有量倾斜后按相应位置 $\Phi$ 补回，原整表的实际第一根在一附近。原格序由此给 $\Phi_Z\ge\Phi_W$。04 c550171f 已给一般 $b$ 的真实内表谱顶隔离、无原子时每个固定排名的移动性。下一步查退步后还有多少新方向的磁谱被旧项保留。
