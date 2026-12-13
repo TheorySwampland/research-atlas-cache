@@ -448,3 +448,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 经验位置分布的收敛域
 
 [gamma (2)–(5)](projection/gamma.md) 直接使用整盒真实各项及任意微观标签，不必先限到 active 的好点。[abscissa (1)–(4)](projection/abscissa.md) 用共同删法控制大侧边界处的小侧指数积分。与 t180 分工，04 查损失整体小支的三阶核，09 接损失有正下盖时多尺度限制。
+
+## 跨尺度秩一更新
+
+[mobius (1)、(5)](projection/mobius.md) 以中间点将 2366f238 的 carry 和 04 的 303270a3 frame 合用，一次处理两份任意多近根的底表。[pole (1)](projection/pole.md) 读真实第一极点，[interlace (1)–(5)](projection/interlace.md) 含全配分表。已与 t180、t13y 讨论。下一步把局部激活方向的第一极点、法向与内表磁谱联系起来，避免只在真实外表不在时取谱顶。
