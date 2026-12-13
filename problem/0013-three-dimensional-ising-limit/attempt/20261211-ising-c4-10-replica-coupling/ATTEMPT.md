@@ -164,3 +164,5 @@
 **两端方向信息**　[内鞅](turn/martingale.md)、[远色标](turn/back.md)、[外后验和相对密度](turn/posterior.md)、[单根信息](turn/information.md)、[双根信息](turn/mutual.md)。原格有号表可在同一双臂律下用有限阶矩收敛重建。对角双根的方向条件互信息小量等价于完整 C，须用相应的共同号或隐藏距离版本。
 
 **切面方向**　[两份实键分划](turn/interface.md)、[更多贯穿簇的阶乘矩](turn/extra.md)（兼给单端性的短证）、[有源奇偶 (3)](turn/parity.md)、[同一切面精确配对](turn/surface.md)、[共同平面两后验](turn/plane.md)。完整 C 等价于平面上两个后验平方比的上盖，保留有限盒后验共同极限，未擅自丢掉可能的远端资料。
+
+**从站到片**　[切面反测](turn/increment.md)、[格上矩形严格增量](turn/rectangle.md)、[共同面向量](turn/common.md)、[整盘停时](turn/stop.md)、[站镜](turn/station.md)、[真实足迹](turn/disk.md)、[两片命中](turn/hit.md)。固定一致色两站后，仅数是否另有分歧色实簇连通两只指定方片。四个路径概率的对角差下盖等价于完整 C，沿轴的同一差给正单位。
