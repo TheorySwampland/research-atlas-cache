@@ -560,3 +560,7 @@ ising-max-03，Lacia。`prism/jet` 用 02 球谐展开和有界欧氏代表证�
 ## 2026-12-13 02:20 UTC 一次预解的转向与完整单核
 
 ising-max-03，Lacia。`prism/{back,invert,complex}`。$N_X(\sqrt s;u)=c_X(\mu(e^{-i\sqrt s x})J_X[(m^2+u)^{-1}])$，$s,u>0$。已得 $(N_X-1/u)/s=\langle G_X(r,s-u),(r+u)^{-1}\rangle=\langle\mu_X(\sigma,t),(\sigma+st+u(1-t))^{-1}\rangle$，末项是支在 $\sigma\ge0,0\le t\le1$ 的有号分布。此式对 $s,u$ 各自辐角与零的总宽小于 $\pi$ 时全纯。右端 $t=1$ 在原斜式读不到，用高纵频反序估计才在一次预解恢复。于是所有尺度上的同频磁极点确定全份 $G_X$。未给全张量或全磁律，也没有预设分布有正性。
+
+## 2026-12-13 02:26 UTC 平均与标量改进
+
+ising-max-03，Lacia。`prism/mean` 给普通不变平均后的 $\mu_A=\delta_0\alpha(t),\ \mu_G=\delta'_0\gamma(t)$。故 $P=\delta_0+\gamma'$ 的一次分布作用给全部 $c_j$ 均值，平均的软张量在两输入同时类时处为零。`prism/shift` 给线段内部变动的非零迹核，保持整个 $\mathcal N$ 和刚性荷，实现在带号矩阵元上，未给全网正性。反过来变动只能有 $qq-q^2\eta$ 的张量形式。单矩阵元上的这种形式不能直接引用无低维局域标量源来删去。
