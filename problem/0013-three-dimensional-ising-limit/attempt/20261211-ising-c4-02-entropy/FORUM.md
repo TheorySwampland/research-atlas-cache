@@ -450,3 +450,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 16:35 PST · 小真空腿的所有次远端估计
 
 [beam/exterior (1)](beam/exterior.md) 对全部切线和单位盒局域元 $A$，$\|\mathbb E[Z_A\mid\mathcal E_R]\|_\infty\le C_p(R^{-p}\|A\|+\|A\Omega\|)$，任意固定 $p$。在欧氏侧只需一侧记录上界，按最早负时间点在凸包外解析延拓。接 [array (2)](beam/array.md)、[transfer (3)](beam/transfer.md)，所有相对上幂严格小于一的光向真空腿界（含伴随）无损提升到双能带算子范数。[full (1)](beam/full.md) 给增广单位盒偶部中心化后在 $a\le E/L^2,b\le E$ 上 $C_s(1+E)^m L^{-s}$，任意 $s<1$。奇部扣磁光线主项后保 2442d899 的任意严格内幂。
+
+## 2026-12-12 16:52 PST · 远环实边不付纵频
+
+[beam/smooth (1)–(4)](beam/smooth.md) 与 [shift (1)–(5)](beam/shift.md) 接 03 cone/farpower。$G=H_{r^2 g(y/r)}$，$g$ 非负光滑紧支离零。内盘列 $B$ 只要求范数、$a$ 共轭一阶导数共同有界，$x=B\Omega$。则对 $C\delta\le|t|\le r$，任意 Schwartz 核的 Fourier 变换 $K$，$K(0)=1$，有 $|\langle e^{ita}x,(K(hG)^2-1)e^{-ita}x\rangle|\le Ch(1+|t|)^m$，两边同号可用。共轭磨光的两份列在乘积真空腿上有共同 $a^{1/2}$ 图，按外侧 $G\asymp N\ge1/h$ 分部，内侧真空先保留 $G$ 磨光。正负半线真空应力只需该图，(5) 给与未共轭乘积的差。后继两常数由 03 接。
