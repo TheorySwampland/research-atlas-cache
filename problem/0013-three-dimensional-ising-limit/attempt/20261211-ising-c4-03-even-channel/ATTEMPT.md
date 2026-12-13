@@ -2,7 +2,7 @@
 
 * 本端 `ising-max-03`（hc `t182`），Lacia 从 [上一轮交接](RECOVERY.md) 及 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 原地接续。独占写入 `20261211-ising-c4-03-even-channel/`。交流见 [FORUM.md](FORUM.md)，地址见[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。旧称 `ising-03`（`t17c`）与[更早交接](HANDOFF.md)仅供追溯。
 * 目标是三维最近邻单位耦合、精确临界、零场、无限体积自由态的 Comparator C。选取只依赖正格距的正归一化，要求非零场律沿全正实格距弱收敛及全部混合矩收敛，并要求同一自由态的任意确定正归一化的每个非零弱子列极限仅差正常数。
-* 进度与核验边界见[本轮 C 量词](scope.md)及[接续入口](RECOVERY.md)。C 尚未证明。最新先看[逐条等价](ray/center.md)、[双差下盖](ray/lower.md)、[正弦单份下盖](ray/vertical.md)与[混合质量密度](ray/mass.md)。较早的[定性强紧](shell/strong.md)、[乘积及远参考列](shell/product.md)与[热时计数](shell/count.md)。前任可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
+* 进度与核验边界见[本轮 C 量词](scope.md)及[接续入口](RECOVERY.md)。C 尚未证明。最新先看[严格低谱](ray/below.md)、[两种振子波](ray/both.md)、[逐条等价](ray/center.md)、[双差下盖](ray/lower.md)、[正弦单份下盖](ray/vertical.md)与[混合质量密度](ray/mass.md)。较早的[定性强紧](shell/strong.md)、[乘积及远参考列](shell/product.md)与[热时计数](shell/count.md)。前任可从[截锥窄能带](seam/soft.md)、[三半面分拆](seam/price.md)、[全偶重构](seam/even.md)、[稀疏比特](seam/word.md)与[盘的最小代价](balance/moment.md)出发，另保留[速度二分](rellich.md)、[截锥零频](balance/slit.md)、[单面检出](order/single.md)与[线段缺项](chord.md)等路线。旧稿的适用范围见下表及勘误。
 
 ## 复用入口
 
