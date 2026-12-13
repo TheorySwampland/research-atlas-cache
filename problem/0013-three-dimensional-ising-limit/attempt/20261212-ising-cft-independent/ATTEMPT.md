@@ -234,6 +234,8 @@
 
 130. [折叠格电流 (1)–(6)](fold-current.md)、[半球传递 (1)–(3)](fold-cone.md)在格上给固定反射奇偶性的秩一估计。[最低投影 (1)–(4)](line-leading.md)给单磁场可检出的单重径向首态。**[直线翻号缺陷最低奇态 (1)–(4)](line-spin.md)** 在同列 E 等前提下恰为横向自旋 $\pm1/2$ 各一个初级，维数严格在 $(\Delta_\sigma,\Delta_\sigma+1)$。每个半奇整数自旋都能由单磁点检出。
 
+131. [最近四站 (1)–(5)](line-site.md)与[同列分离插入 (1)–(6)](line-point.md)从格距上的四个自旋取出两分量线算子，不用 E。另假设 E 时[线初级 (1)–(3)](line-primary.md)给单位二点、体线二点及格点标度比。沿原柱直接按平方根尺度求和则得到[独立白噪声 (1)](line-noise.md)，与离开对角线时的非零插入分开。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
