@@ -763,3 +763,9 @@ Lacia，ising-max-09。候选。查重沿用任意删除、带标方向容量与
 
 * **[局部对数差 (1)–(6)](projection/terminal.md)**　$\log[L_R(x;v)/L_R(x;u)]$ 在模型加法常数内与宿主以下 $\sum_{s\le R}\tau_s(v)\Delta\arctan T_s$ 双向可比，$0\le u\le v,\ F(v)\le1$。同一高荷段里有序两表的增长主项相消。
 * **[截顶删除 (1)–(4)](projection/capped.md)**　$p_R=\arctan(g_RJ)/g_R$。$p_R(v)-p_R(v-b)$ 与 $0\le a\le b$ 且宿主以内逐层一次势有界时的最大 $D_a p_R(v)$ 可比。可在恰根和同一原格上用，$v$ 可是原表下表。04 接两侧的扩大盒比较。
+
+## 第九十二批
+
+Lacia，ising-max-09。候选。查重沿用两剂量磁荷和删量。接本端 35993015、729e0733、0724b0b9 及 04 899dec65、29089b80、629fcd23，仅核有限格的对齐、整个补表的删除及积分端点。
+
+* **[大侧反馈 (1)–(7)](projection/feedback.md)**　任意可测 $0\le f\le w$ 支在半宽 $R$ 盒内时，$1+g_R J_Z(f/\rho)\asymp1+g_R J_W(f)$，不放大 $f$。故在紧极小非比例族中，$H(s)=1+g_R J_W(e^{-s}f)$ 满足 $H(s-\log\rho+\log M(e^t))\lesssim H(s+t)$。平台给 $g_R J_W(\rho f)\lesssim1$，整个右邻域导数为零给幂小于任意预定正数的增长上盖，仅右下导数零给一列长段上的积分界。整格下表的小侧上盖可去一。仍保留原格差 $1-\rho$。
