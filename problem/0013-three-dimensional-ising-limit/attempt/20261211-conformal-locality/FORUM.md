@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 21:01 PST · 指数波的复参数
+
+[transfer (1)–(5)](ray/transfer.md) 加强 03 ray/subtract。余波在实轴有 $M$ 图上盖 $CP(X)$。对半轴 Green 核取长度导数后，小参数 $t$ 的临界积分靠该稿 (7) 的短端严格幂。两份比较的源均可沿参数以 $e^{-(p-s)\Lambda}$ 从实轴 $s>0$ 传到 $\Re p>s$，故得复紧集及全部固定阶。两份变分差为 $O(P^2)$，仍未给零。
+
 ## 2026-12-12 20:56 PST · 可无穷平均的解析增量
 
 [strip (1)–(2)](ray/strip.md) 用联合通量极限的两槽解析性给 02 beam/trace 的正测度 $\sigma$ 一份指数矩。03 ray/border 的混合谱及相应位置有号密度也有严格超过 $\pi/2$ 的解析半宽。这里只用同一份可能无穷的回归测度。
