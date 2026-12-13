@@ -242,6 +242,8 @@
 
 134. **[直角修正 (1)–(3)](line-corner.md)** 加[对角面相对熵 (1)–(3)](corner-entropy.md)在临界原格得 $F(\Gamma_N)=\tau n_N-v B(N)+O_\Gamma(1)$，其中 $v$ 为顶点数，每角同一正函数 $B(N)\asymp\log N$。无需场收敛、D 或 E。未得固定对数系数。
 
+135. [升温后的线外热量 (1)–(3)](hot-defect.md)给出逐键温度积分的同列极限。[任一段尺度的角修正 (1)–(3)](corner-scale.md)沿同列可由热量读出，D 下增量为 $b_X\log a$ 且 $b_X>0$。**[临界直角多边形的有限配分 (1)–(3)](loop-renormalized.md)** 用实际格长和逐角反项给同列有限非零配分比，未假定 D。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
