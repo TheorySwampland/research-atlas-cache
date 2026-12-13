@@ -424,3 +424,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 同时读两场的实际高阶系数
 
 [hot (4)](projection/hot.md) 和 [moderate (1)](projection/moderate.md) 分别从低荷和高荷端扣掉法向平方费用，低端用 04 883c3c7e。[pulse (1)–(2)](projection/pulse.md) 留下在预定放大范围内同时适用于两场的同批盒，[spectrum (1)、(4)](projection/spectrum.md) 在共同原输入上同时给 $1-\lambda\asymp t$ 的磁谱权、$1/t$ 量级的阶数。下一步要区分 $e_D$ 趋零和不趋零时实际能比较的量，保留严格三次差条件，另查小剂量在无限多尺度间的累计。
+
+## 高阶究竟落在哪些位置
+
+[site (1)](projection/site.md) 沿中央分担接共同阶数段，[order (2)–(3)](projection/order.md) 给解析阶数和可保留的逐行标签。[overlap (1)](projection/overlap.md) 允许去任意小比例阶数以后，两场同一阶上的微观位置读数有固定正公共部分。[coalesce (1)](projection/coalesce.md) 在 $e_D$ 小时给每一阶的两位置距离上盖。下一步向该距离尺度放大，并查以随机权抽出不止一枚标记时的精度。
