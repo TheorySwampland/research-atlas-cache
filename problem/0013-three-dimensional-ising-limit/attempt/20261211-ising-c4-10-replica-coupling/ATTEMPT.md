@@ -188,3 +188,5 @@
 **越过平方根**　[两份单侧制备](turn/shore.md)、[贴壁留缝](turn/notch.md)、[逐段更新](turn/curtain.md)、[增长能带](turn/flank.md)、[严格幂渐近 (1)](turn/wider.md)。在 $j(R-1)\to\infty,\ R-1=O(j^{-1/2+\eta})$ 取得实际外球预测方差相对首项，$\eta>0$ 共同，允许逐项改换实际切线。这里的首项随切线变动。
 
 **量化面误差**　[整片记录](turn/report.md)、[两翼联合](turn/mixed.md)、[细缝](turn/sliver.md)、[一族质量窗 (1)](turn/leak.md)。另见 [ising-max-10 接续](HANDOFF-ising-max-10.md)。
+
+**副本交换的物理能量**　[一圈交换](turn/flip.md)、[低能带](turn/relay.md)、[多圈](turn/cascade.md)、[两翼同时对易](turn/sew.md)、[同一保单位映射 (1)–(5)](turn/series.md)。不要求 E。由[方环 (1)–(2)](turn/ribbon.md)可对 $\tau=N^\lambda$ 读到质量零，但支撑仍含完整方环。球内预测的幂精度另见[高斯窗](turn/gaussian.md)与[相对误差](turn/rate.md)。
