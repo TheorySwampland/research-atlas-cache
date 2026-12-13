@@ -46,6 +46,7 @@
 
 ## 首根接触
 
+* **[同一位置算子的预解式 (1)–(4)](contact/resolvent.md)**　单场任意根前表 $v$，$0<a\le v$，$\mu=h(v)a$，若有[逐点势上盖及低荷总和 (1)](contact/blind.md)，且 $\int\sum_s u_s^2\,d\mu=o(|\mu|)$，则所有 $|b|\le c$ 的 $J(v+ba)-J(v)$ 都等于 $\langle1,b(I-Kb)^{-1}1\rangle_\mu+o(|\mu|)$，$K$ 的核 $k_{xy}=J_{xy}/(2h_x h_y)$ 固定。用[三阶余项 (1)–(6)](contact/defect.md)作微分，关键是[同近表两标 (1)–(6)](contact/frame.md)及[逐站正交分解 (1)–(5)](contact/perp.md)。尚不改变原场律。
 * **[相邻四根 (1)–(4)](contact/ratio.md)**　同一仿射方向上截顶调整后，按小侧上一根 $H$、本根 $p$，大侧本根 $q$、下一根 $L$，若 $L<p\le q<H$，同排名的位置亲和度平方至少 $(p-L)(H-q)/[(q-L)(H-p)]$，截顶的剂量范围须覆盖 $1/L$。单场[移动距离 (1)–(6)](contact/offset.md)及[方差 (1)–(7)](contact/variance.md)只用二元稳定表示，允许有号扰动。无外隙时仍可用[超出量分配 (1)–(5)](contact/allocation.md)按谱段分配位置质量，不给逐个配对。
 * **[从次根起的一次分母和 (1)–(3)](contact/trace.md)**　任一真极值格上按两边各自的首根剂量，$\sum_{j\ge2}\lambda_j^2\pi_j(E)/(1-\lambda_j^2)$ 在小侧不大于大侧加真空二点误差，$\pi_j$ 是第 $j$ 根的位置法向，$E$ 为整格并。主项系数一。用[二次型的迹 (1)–(5)](contact/curvature.md)和[近对角误差 (1)–(9)](contact/iris.md)扣除原网格不允许的变分。无需三次差，未给逐排名序。
 * **[固定偶次幂和 (1)](contact/spectrum.md)**　真极值格的任意删量和正体方向，全部有号方向倒根的 $p$ 次幂和在两场同阶，$p\ge2$ 为固定偶整数。单场[带底表幂和 (1)](contact/stage.md) 为 $\sum_P\ell_P B_P^{p-1}\mu(P)^p$，$\mu=h(v)b$，利用[有效分层 (1)–(4)](contact/ladder.md) 和[两窗交叉下盖 (1)](contact/pencil.md)。尚未将幂和的相对比较改成无排名损失的逐根配对。
