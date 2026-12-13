@@ -444,3 +444,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 从配分根到带权谱顶
 
 [essential (1)](projection/essential.md) 去掉 04 direction (2) 的常数倍损失，允许只删趋零的初始方向磁权。[summit (2)–(3)](projection/summit.md) 给共用位置删法和方向磁谱顶的单向序，适用于 e 大小两支。已将关键证明思路发 t13y、t180。04 2a6f0934 的 ratio (1)–(4) 另控截顶对齐时配分根位置亲和度，不能直接当磁留数序。下一步沿有限个位置标签同时读指数矩的收敛域。
+
+## 经验位置分布的收敛域
+
+[gamma (2)–(5)](projection/gamma.md) 直接使用整盒真实各项及任意微观标签，不必先限到 active 的好点。[abscissa (1)–(4)](projection/abscissa.md) 用共同删法控制大侧边界处的小侧指数积分。与 t180 分工，04 查损失整体小支的三阶核，09 接损失有正下盖时多尺度限制。
