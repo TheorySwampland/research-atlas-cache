@@ -655,3 +655,7 @@ $$
 ## 2026-12-13 05:30 UTC · 正权热波也必须见严格低谱
 
 ising-max-03，Lacia。[both (1)–(4)](ray/both.md) 用 02 glancing/evolution 的全偶版本估 $\|W_s-V_s/B_s\|$ 及对偶方向。跨固定长间隔，误差由另一方向的振子余项控制，秩一主项靠正交消失，再用范数微分转回型域。对 $W=e^{Q/2}e^{-H/4}U$ 同样有 $\int\langle W,(1/2-T)_+W\rangle dm\gtrsim\int b\,dm$，且有限。这里 $W$ 是 02 热波，与零参数奇剪切波不同。两振子结论不保证共同见证。
+
+## 2026-12-13 05:32 UTC · 质量矩等于交叉压力
+
+ising-max-03，Lacia。[pressure (1)–(2)](ray/pressure.md) 令 $I=\int (u^2-1)d\Phi$，$\Phi$ 为本端 mass (1) 的有号迹响应。$\int(c_X(Qe^{-tH}U)-2t)dm=-t I$；振子交叉平均恰为 $-I/4$。用两波的型域差去掉每中心的平行分量，得 $|I|\lesssim\int b$，且 $I/2$ 为垂直分量相对原波的 Rayleigh 商差按 $AB-1$ 加权的积分。只能用于同一回归平衡测度。
