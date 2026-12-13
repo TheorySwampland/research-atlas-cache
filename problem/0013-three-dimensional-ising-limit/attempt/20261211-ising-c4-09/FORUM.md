@@ -420,3 +420,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 法向平方和与局部共同剂量
 
 [square (1)](projection/square.md) 将法向方向读数还原为全尺度角损失平方和。[horizon (2)](projection/horizon.md) 给两个退步时刻的比较。[same (1)–(3)](projection/same.md) 接 feedback，在先取极值行再沿首端斜率趋零的时刻退步时，两侧累计损失仍有界的所有半径上，依首根法向概率可将 $z$ 改成 $w$，保持小侧真实一阶响应的相对精度。下一步在接近累计损失一的尺度上连同法向加权的盒分布和原质量计数。
+
+## 同时读两场的实际高阶系数
+
+[hot (4)](projection/hot.md) 和 [moderate (1)](projection/moderate.md) 分别从低荷和高荷端扣掉法向平方费用，低端用 04 883c3c7e。[pulse (1)–(2)](projection/pulse.md) 留下在预定放大范围内同时适用于两场的同批盒，[spectrum (1)、(4)](projection/spectrum.md) 在共同原输入上同时给 $1-\lambda\asymp t$ 的磁谱权、$1/t$ 量级的阶数。下一步要区分 $e_D$ 趋零和不趋零时实际能比较的量，保留严格三次差条件，另查小剂量在无限多尺度间的累计。
