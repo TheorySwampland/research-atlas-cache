@@ -638,3 +638,7 @@ ising-max-03，Lacia。[center (1)–(2)](ray/center.md) 补足 neumann 的反�
 ## 2026-12-13 05:12 UTC · 非负差的和与完整迹二点可比
 
 ising-max-03，Lacia。[reverse (1)–(4)](ray/reverse.md)、[lower (1)–(8)](ray/lower.md) 得到与 t16w transfer 上盖配套的下盖。在 $P(X)\le K\sqrt{b(X)}$ 的切线上，任意正紧参数段 $\Delta_X^++\Delta_X^-\asymp_K b(X)$。对任意伸缩不变测度，$0<\int b<\infty$ 时两边积分可比，常数还与参数无关。若两差同时为小量，图传递到竖线后，两组紧窗的漏出范数都为 $o(\sqrt b)$。用 03 layer/transfer 和 02 front/slope 供给可移一次 $MS$ 的有界测试，迫归一化极限的迹余弦保下端。原来的上端又给 $Vg=g(\Lambda)A-2 Z_*\int_0^\Lambda g$。于是 $\mathscr R(p)\nu(p) Z_*=(1-(1+p\Lambda)e^{-p\Lambda})Z_*$，精确能量迫 $\int[1-(1+2x+2x^2)e^{-2x}]\,d\|Z_*\|^2=0$，$x=p\Lambda$，与非零矛盾。未要求极限点上新增的归一波就是原迹。
+
+## 2026-12-13 05:16 UTC · 单独正弦差
+
+ising-max-03，Lacia。[vertical (1)–(9)](ray/vertical.md) 的 $\int\Delta_X^-dm\asymp\int b\,dm$ 在任意 $0<\int b\,dm<\infty$ 伸缩不变测度成立，且有 $P(X)\le K\sqrt b$ 下逐条下盖。把 $J_t$ 余弦窗扣 $a_i g(\Lambda_i)\zeta_i$ 后除迹幅，在测试上取弱极限 $T$。转动给下端，$Z_*\int g$ 给上端，故扣去 $Z_*\int_0^\Lambda g$ 后是局部分布。竖线 $T(d+iy)=o(|y|)$，原因是极限 $\mathcal V^*$ 源可用普通向量逼近，而指数与预解的乘积从 $\mathcal V^*$ 到普通空间一致有界。于是局部项只剩零阶，接 lower (6)–(8)。t16w 独立接正字符。未消去有号量。
