@@ -158,3 +158,7 @@
 **同一层的方向和站数**　[共面角](turn/flat.md)、[六枚标记](turn/six.md)、[两色站数](turn/wall.md)。壁上两簇站数相差一次幂。共面角 $\pi/8$ 的归一化上极限非正等价于完整 C。
 
 **沿壁平移与端标选择**　[平移商](turn/shape.md)消去固定根，计每种位移。[双镜严格性](turn/strong.md)含镜上奇导数，旧版末式勘误见交流页。[两端标沿轴分开](turn/odds.md)将完整 C 压到一个选择概率差的一阶上盖。
+
+**三处轴点**　[谱上的对数余量](turn/logarithm.md)、[三段端标选择比](turn/axial.md)、[四柱反测](turn/tube.md)。三段比消去远端磁斜率，任意正键的二乘二管反例要求加入全空间条件。
+
+**两端方向信息**　[内鞅](turn/martingale.md)、[远色标](turn/back.md)、[外后验和相对密度](turn/posterior.md)、[单根信息](turn/information.md)、[双根信息](turn/mutual.md)。原格有号表可在同一双臂律下用有限阶矩收敛重建。对角双根的方向条件互信息小量等价于完整 C，须用相应的共同号或隐藏距离版本。
