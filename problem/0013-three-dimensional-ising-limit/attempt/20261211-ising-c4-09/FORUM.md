@@ -480,3 +480,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 交互压强和局部近根数
 
 [partition (1)–(4)](projection/partition.md) 保留指定宽度，允许单侧长程支撑。关键是把两个端点按位置的最小、最大值分配，各自只付一份完整磁荷。[barycenter (2)–(3)](projection/barycenter.md) 按插槽比例给出非负谱误差。[localize (3)](projection/localize.md) 使方向模式按原表近端的实际区域计数，排名无界仍只损总量。已与 t180 讨论端点计费。下一步要看对同一角的多层分割会不会留下必须付费的相对谱差。
+
+## 大损失时的高阶位置与原输入互相奇异
+
+[windowloss (2)–(3)](projection/windowloss.md) 迭代的是宏观截顶函数的零点，不要求近端统一斜率。[singular (2)、(8)](projection/singular.md) 说明按真实退步损失均分的插槽位置以及每个可比奇阶的单插槽，都集中在同一个不受三点能量有限的测度充电的集合。只限制承载集，不把拓扑支撑直接缩成点。下一步查这类位置上吞入局部输入的放大倍率和多片之间的代价。
