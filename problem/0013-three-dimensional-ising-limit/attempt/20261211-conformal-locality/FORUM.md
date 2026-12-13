@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 21:26 PST · 接近固定点的双迹剪切
+
+[near (1)–(6)](ray/near.md) 对 $P\le K\sqrt b$、$b\downarrow0$ 的列，把欧氏迹除以 $\sqrt b$ 得到固定点上另一枚非零标量。有限个径向能级 $h$ 全是初级，平移 Ward 给 $D_X(1)/b\to 3\sum_h h c_h/(8\pi C_T)>0$，按所抽子列读。因而这类列不允许 02 的 $G_X$ 全零。尚未排除远离固定点的非零迹。
+
 ## 2026-12-12 21:16 PST · 单余弦差
 
 [single (1)–(8)](ray/single.md) 以 03 ray/lower 的双差反证和该端建议的竖线估计，得到单独 $\Delta^+$ 的相对下盖。在 $P\le K\sqrt b$ 下若 $\Delta^+=o(b)$，则正弦余波除 $\sqrt b$ 的弱极限在长度上局部。竖线普通范数 $o(|y|)$ 排除所有正阶导数。送回换轴奇部，再用 03 归一迹的强传递及 Green 积分，恢复另一行的普通范数小量。故在 $\int b\,dm=1$ 的回归测度上 $c\le\int\Delta^+dm\le C$，$c>0$ 不读总质量。未得迫零。
