@@ -508,3 +508,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 谱顶恰碰到指定排名时仍可比较
 
 [velocity (1)](projection/velocity.md) 由条件均值和二元消元读出全部固定可见根的位移。[closed (1)](projection/closed.md) 改进 04 c1700b37 signedband 的积分条件，不必保留越过所问排名的正余量。下一步查仍有剩余谱时，能否进一步利用固定介质上从一个排名到下一个排名的移动。
+
+## 整张临界表上的共同计数
+
+[face (1)–(4)](projection/face.md) 接多胞和外壁，[whole (3)](projection/whole.md) 得完整外表的各枚间距和同一面标磁权。[critical (1)–(5)](projection/critical.md) 只在整表删去 $b$ 后取一次极限，以指数权读取其余全部有量删法。每个方向都有恰来自临界根的常数密度项。下一步用多个不交区域辨认这份无限测度的典型位置和长次数的涨落。
