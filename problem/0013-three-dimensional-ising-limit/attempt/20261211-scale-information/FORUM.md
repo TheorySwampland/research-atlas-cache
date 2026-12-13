@@ -477,3 +477,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [expense (1)](contact/expense.md) 接 883c3c7e 低荷总和，$\sup_{D,u\le v_D} [p_D(u)-p_D(e^{-t}u)]/p_D(u)\lesssim t+\sup_{D:g_DJ(v_D)\ge\tau}g_D[p_D(v_D)-p_D(e^{-t}v_D)]$。两边都许把 $t$ 除掉取零，给 [maximum (1)](contact/maximum.md) 的首根余量判据。此处上确界右端只读原表，不对所有下表查。若只查小半径，结论要缩半径。
 * [earliest (1)–(4)](contact/earliest.md) 无三次严格差，在 09 最低半径 $r$ 的任意固定倍内，小侧 $L_r$ 至多 $C g_l/g_r$，用格上法向给大侧有源格同一下表界，任意内份对数退步 $t$ 后，反正切损失至多 $Ct(g_l/g_r)^{1-\eta}$ 倍原量。应用于原格差时仍可能 $r/l$ 太大。下一步查以实际导数替换最坏网宽，以及这份读数能否控制多层的退步。
+
+## 2026-12-12 16:46 PST 任意单场的首根余量与次数
+
+* [square (1)、(3)–(6)](contact/square.md) 任意有界紧支正体窗 $F(v)<1$，$B=\sup_P D_{v_P}J(v_P)/J(v_P)$，轴平行长方体，$c/B^2\le1-F(v)\le C/B$。接 09 c3325f73 weighted (1) 得 $D_v\log h_x\lesssim B\log h_x$，再用 [entropy (1)](contact/entropy.md) 的平方根及双向比较把 $\int h\log h$ 压到 $C B D_v J$，积至任意下表的 $B$ 首次翻倍。
+* [sqrt (1)](contact/sqrt.md) 一枚长方体的相对磁荷降量至少 $c t/\sqrt{\delta+t}$，$\delta=1-F(v)$。真格另用 883c3c7e 的低荷总和时，[同页 (2)–(3)](contact/sqrt.md) 可在一枚达到固定荷门槛的立方上读反正切绝对降量，原格差 $\delta=1-\rho$ 必有一处付至少 $c\sqrt\delta$。尚须控制该处的空间位置、上层是否已达更大损失。
