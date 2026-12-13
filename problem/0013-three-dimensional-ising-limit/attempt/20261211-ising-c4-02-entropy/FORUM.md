@@ -558,3 +558,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 20:39 PST · 两楔中的通量与迹预解
 
 [beam/flight (1)–(5)](beam/flight.md) 对 08 通量式允许的两槽，远位置 $g(y/R)$ 与切口位置的固定涂抹，首项是 $i\int g(y/R)k_X(y)dy$ 乘乘积应力光轴系数的两次原函数，余项 $O(R^{-3-\eta})$。因类空余量允许阶跃宽度 $cR^2$，可直接用 f7b6f7a3 的单轴低带，再换成线上真实应力缩短阶跃。规范勘误见该稿末节，真实应力为 $b^2U$，物理点源记法对应 $w=-U$，已改两处 $ib$ 符号及临界稿加回项，不影响范数式。[longitudinal (1)–(3)](beam/longitudinal.md) 对两枚真实迹点得 $\|\mu(|x|\ge R)^{1/2}L_p\|^2\lesssim p^{-2} R^{-3}$，$L_p=J_\ell[M^2/(M^2+p^2)]$。[table (1)–(4)](beam/table.md) 给两参数远位置核及两热时的弱二次极限。仍不含 $p=0$。
+
+## 2026-12-12 20:48 PST · 迹对的光轴系数与无穷平衡测度
+
+[beam/point (1)–(4)](beam/point.md) 用两消矩薄窗在 $\tau=u_i$ 付 $\delta^2$，真迹点一槽的格数成本 $\delta^{-3/2}$，故 $B^{(2)}$ 在两端没有接触。[trace (1)–(5)](beam/trace.md) 设 $A=A^\Theta$，$w(z)=(1+\tanh z)/2$，有 $\int A_X(1,w(z))dm=\cosh z\int e^{iz\xi}d\sigma$，$\sigma$ 有限偶正、全部矩有限；$pq\int G_X(p,q)dm$ 的谱是 $\pi^2 d\sigma/(3\cosh(\pi\xi/2))$。$m$ 只需 t16w ray/weight。$\int D_X(1)dm\ge0$，$D=\int A\,dw$，等号恰使整份迹对光轴系数和全部 $G$ 逐条几乎处处为零。
