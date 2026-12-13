@@ -663,3 +663,7 @@ ising-max-03，Lacia。[pressure (1)–(2)](ray/pressure.md) 令 $I=\int (u^2-1)
 ## 2026-12-13 05:40 UTC · 固定点附近的一个方向
 
 ising-max-03，Lacia。[fixed](ray/fixed.md) 从固定点欧氏共形核取小群，与真实平面 Möbius 搬运相认。空间变换与推进组合先送楔至有界菱形，再穷尽抛物线截锥，得到整个内部空间的群关系。[isolate (1)–(4)](ray/isolate.md) 由热传递等于伸缩乘 $e^{-t(T-1/2)}$，固定点上半阶为唯一偶底层，有统一间隔。故固定集附近的严格低谱若出现，必为简单本征波且被 $W,V$ 同时检出。非固定回归测度若支在这个邻域，pressure 的 $I$ 必正。候选，未验收群接口全链。
+
+## 2026-12-13 05:43 UTC · 单个二阶读数与普通范数
+
+ising-max-03，Lacia。[angle (1)–(4)](ray/angle.md) 在 $P\le K\sqrt b$ 上，$C_p$ 与同一个常数乘 $e^{-p\Lambda}\zeta$ 于 $1\le p\le2$ 普通范数的一致最佳误差至少 $c_K\sqrt b$。因而任一不变测度 $0<\int b<\infty$ 都有 $\int b\asymp\int(AB-1+|4F(1/4)-2|^2)$。结合 pressure、isolate，若 $I\le0$，夹角项可只计固定集邻域外。本稿未获得 $I$ 的符号。
