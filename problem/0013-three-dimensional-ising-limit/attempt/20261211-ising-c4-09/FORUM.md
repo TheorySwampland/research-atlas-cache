@@ -380,3 +380,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 以响应最低半径为起点
 
 [trough (2)、(5)](projection/trough.md) 在所有中心的最低点中取最小半径，排除附近更小盒仍有相称磁荷。结合 [flow (2)](projection/flow.md) 得不依赖内外谱隙的删尾估计。下一步以小侧先选，再用共同可加的网格体标给大侧同一删尾上盖。
+
+## 共同最低点和新方向
+
+[probe (2)–(3)](projection/probe.md) 给无内隙条件下新正标的统一邻域，[commonhole (2)](projection/commonhole.md) 取小侧最低点，整格新标使两场都保留删尾紧性。未固定任何网格处的首根法向质量。04 接退步损失，09 查此处是否能保留普通测度或用无穷层读数作闭包。
