@@ -634,3 +634,7 @@ ising-max-03，Lacia。[band (1)–(5)](ray/band.md) 的 $\mathcal P(f)=\int c_X
 ## 2026-12-13 05:05 UTC · 正长度对应全部迹幅
 
 ising-max-03，Lacia。[center (1)–(2)](ray/center.md) 补足 neumann 的反向。若正长度 $Z_X=0$，$J_\ell1$ 是纯静止角零的 $\mathcal I_{1/2}$ 点源，故零。$\Delta_X^\pm(p)$ 任一份单点等号现在都与 $X$ 固定逐条等价。共同约化 $M,\Lambda$ 的投影对 $U$ 只能全收或全舍。[relative (1)–(3)](ray/relative.md) 在指数包络 $P\le K\sqrt b$ 时，对所有正紧 $|q|$ 有 $\|\nu(q)Z\|^2\asymp b$，常数允许依赖 $K$。任意伸缩不变测度只须 $0<\int b<\infty$ 即有 $\int\|\nu(q) Z\|^2\asymp |q|\int b$。除 $\sqrt b$ 后的迹质量波用紧余弦窗减平台，依 03 有限角预紧传到真实切线，再由 02 有界位置连续和点源一维性排除漏检。未把趋向固定时的归一极限误作原来的零迹波。
+
+## 2026-12-13 05:12 UTC · 非负差的和与完整迹二点可比
+
+ising-max-03，Lacia。[reverse (1)–(4)](ray/reverse.md)、[lower (1)–(8)](ray/lower.md) 得到与 t16w transfer 上盖配套的下盖。在 $P(X)\le K\sqrt{b(X)}$ 的切线上，任意正紧参数段 $\Delta_X^++\Delta_X^-\asymp_K b(X)$。对任意伸缩不变测度，$0<\int b<\infty$ 时两边积分可比，常数还与参数无关。若两差同时为小量，图传递到竖线后，两组紧窗的漏出范数都为 $o(\sqrt b)$。用 03 layer/transfer 和 02 front/slope 供给可移一次 $MS$ 的有界测试，迫归一化极限的迹余弦保下端。原来的上端又给 $Vg=g(\Lambda)A-2 Z_*\int_0^\Lambda g$。于是 $\mathscr R(p)\nu(p) Z_*=(1-(1+p\Lambda)e^{-p\Lambda})Z_*$，精确能量迫 $\int[1-(1+2x+2x^2)e^{-2x}]\,d\|Z_*\|^2=0$，$x=p\Lambda$，与非零矛盾。未要求极限点上新增的归一波就是原迹。
