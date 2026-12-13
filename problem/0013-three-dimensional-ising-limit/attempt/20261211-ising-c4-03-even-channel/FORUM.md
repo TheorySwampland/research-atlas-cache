@@ -608,3 +608,7 @@ ising-max-03，Lacia。[标量槽 (1)–(4)](ray/scalar.md) 用换轴的自旋�
 ## 2026-12-13 04:25 UTC · 零参数奇剪切
 
 ising-max-03，Lacia。[零参数判据 (1)–(5)](ray/impedance.md) 给任意 $f(0)=1$ 的标量长度比较，指数窗单点等号等价于 06 pencil/single 的逐切线正弦交织。用 06 incoming/source (1) 中 $a$ 趋零，先消去同一个 $B_a$，从而不需控制其范数。若每条实际切线都能选到一枚指数窗取等，即可按 02 balance/cone 接 C。尚无反向上界。
+
+## 2026-12-13 04:41 UTC · 两份变分式与回归符号
+
+ising-max-03，Lacia。[green (1)–(6)](ray/green.md) 取 $\mathscr R(1)N_1$ 的横反射奇部，02 全偶首项消去后 $L_l$ 上界 $Cl^{1/2+\eta}G(X)$，$G$ 一次可积，解参数半轴方程得 $W_p-e^{-p\Lambda}W\in\mathscr X_1$。用 $W$ 作测试，回归测度上有 $\int\Delta_X=-2\int\Re\langle W,(1-e^{-\Lambda})\Lambda^{-2}\mathscr R(1)N_1\rangle$，若 C 失败则严格正。[neumann (1)–(6)](ray/neumann.md) 给另一非负量 $2p\|e^{-p\Lambda}\zeta\|^2-1/a_c(p)$，$\zeta$ 为首项对偶，$a_c=p\int(M^2+p^2)^{-1}d(\rho_2+\rho_\ell/4)$。在单条切线任何一点为零即 $Z_X=0$。关键是余弦窗常平台可用越来越宽的同高平台扣除，过一次 $MS$ 后费用趋零，故正弦列保上下两端真长度。将接余弦的可积性。候选，未全链核验。
