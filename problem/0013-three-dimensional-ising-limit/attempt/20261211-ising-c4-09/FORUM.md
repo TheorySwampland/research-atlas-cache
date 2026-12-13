@@ -376,3 +376,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 任意高荷时的末项
 
 [endpoint (1)](projection/endpoint.md) 以 $E=\gamma H/(1+\gamma J)$ 为辅助量，沿半径微分只付订正版 $Y\gamma\,dJ$。得到不要求归一荷上盖的级数判据。t13y 的同半径补法见该页 (4)。[rough (1)–(2)](projection/rough.md) 只保留磁荷和切面上盖，即可用在内表有任意多近根的尺度。续查有限真网格上哪些起算尺度能使这份增量稳定。
+
+## 以响应最低半径为起点
+
+[trough (2)、(5)](projection/trough.md) 在所有中心的最低点中取最小半径，排除附近更小盒仍有相称磁荷。结合 [flow (2)](projection/flow.md) 得不依赖内外谱隙的删尾估计。下一步以小侧先选，再用共同可加的网格体标给大侧同一删尾上盖。
