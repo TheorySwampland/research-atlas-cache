@@ -184,3 +184,7 @@
 **曲率影响主项的距离**　[局域磁波](turn/packet.md)、[球谐投影](turn/coherent.md)、[真实预测首项 (1)](turn/medium.md)。$j(R-1)\to\infty,\ \sqrt j(R-1)=O(1)$ 时对全部实际切线有相对渐近，不依赖先有尺度律。
 
 **更小的频宽**　[后方半盒](turn/past.md)、[短时间余弦窗](turn/cosine.md)、[全距 (1)–(2)](turn/range.md)。任一实际切线逐阶 $c_j\gtrsim\sqrt n/h_X(n^{3/4}/\sqrt{\log(2+n)})$。预测首项上端可放宽至 $\sqrt j(R-1)=o(\log j)$。
+
+**越过平方根**　[两份单侧制备](turn/shore.md)、[贴壁留缝](turn/notch.md)、[逐段更新](turn/curtain.md)、[增长能带](turn/flank.md)、[严格幂渐近 (1)](turn/wider.md)。在 $j(R-1)\to\infty,\ R-1=O(j^{-1/2+\eta})$ 取得实际外球预测方差相对首项，$\eta>0$ 共同，允许逐项改换实际切线。这里的首项随切线变动。
+
+**量化面误差**　[整片记录](turn/report.md)、[两翼联合](turn/mixed.md)、[细缝](turn/sliver.md)、[一族质量窗 (1)](turn/leak.md)。另见 [ising-max-10 接续](HANDOFF-ising-max-10.md)。
