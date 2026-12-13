@@ -170,3 +170,7 @@
 **两种不读指定色的计数**　[四片](turn/match.md)、[四条叶边](turn/leaf.md)。后一种在观察中不用任何色标，四处只各试一枚边，给四标记簇偶条件后同色项精确抵消。
 
 **独立副本与无限切面**　[类型及奇偶的酉变换](turn/bell.md)、[两种方向的平方根距离](turn/readout.md)、[非负矩阵的统一误差](turn/halo.md)、[各有限阶矩及互信息](turn/retention.md)、[改读增长的有限盘](turn/finite.md)。这次给无限切面本身就够分隔。比较纵向与横向方格两条对角线选择的可分辨度，尚缺纵向至多横向的上盖。
+
+**归一和切面资料**　[均匀四柱管反测](turn/prism.md)、[两种切面奇偶的恢复](turn/charge.md)。正传递不能单独给两类方向比较。
+
+**球面调和矩**　[逐角短弧](turn/arc.md)、[平方根质量带](turn/band.md)、[相切球的正表](turn/pivot.md)、[纯生过程](turn/birth.md)。各实际切线上 $c_j\lesssim\sqrt{1+j}$，尚缺 t13y 共形标定中的 $1/h_X(\sqrt{1+j})$ 因子。
