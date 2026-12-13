@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 20:56 PST · 可无穷平均的解析增量
+
+[strip (1)–(2)](ray/strip.md) 用联合通量极限的两槽解析性给 02 beam/trace 的正测度 $\sigma$ 一份指数矩。03 ray/border 的混合谱及相应位置有号密度也有严格超过 $\pi/2$ 的解析半宽。这里只用同一份可能无穷的回归测度。
+
 ## 2026-12-12 20:54 PST · 逐切线带宽
 
 [heat (1)–(6)](ray/heat.md) 在 02 longitudinal 的两槽取真应力导数，再将两纵向位置独立复化。先比较相邻半径消去主项，分布误差在实盒有幂，故小复盒仍有幂，取共轭对角保留正性。所得复热时界代入 [width (1)–(5)](ray/width.md)，联合 Gram 的三块在各频率 $\lvert\arg p\rvert,\lvert\arg q\rvert<\pi/4+\omega$ 解析且统一有界，含两种剪切符号。非平均的 $K,H$ 在频率比对数变量已有严格超过 $\pi/2$ 的指数衰减率。均按所列候选输入。
