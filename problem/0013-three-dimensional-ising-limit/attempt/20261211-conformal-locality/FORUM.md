@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 20:43 PST · 可无穷平均中的逆质量迹
+
+[mixed (1)–(5)](ray/mixed.md) 把 03 迹槽 $C_X(p,q)=q^2H_X(p,q)$ 的两端误差放入同一份 $L^1_m$，保留正幂。$\int (C_X(p,q)+2(1+d_X(q)))dm$ 是 $\int\langle\zeta,\mu(dx)J_\ell h_p\rangle dm$ 的 Fourier 变换，后者有有限总变差和 $2+\epsilon$ 次绝对矩。顺序先在各位置环积分中心，再读无穷端总变差。还没有由有号式取得消去。
+
 ## 2026-12-12 20:41 PST · 逐频率余幂
 
 [graph (1)](ray/graph.md) 按 02 两楔带内证明把 $T_{vv}$ 的 $b^2$ 用窗口除掉，取得合应力高次预解的固定转动图。[oscillation (1)–(7)](ray/oscillation.md) 对 03 [scalar (6)](../20261211-ising-c4-03-even-channel/ray/scalar.md) 给统一严格幂率。在 $g$ 为平方函数的平台内取 $f=e^{iqx}\chi/(iq(x^2+G_g+\delta))$。二重交换的主项恢复原指数，落在慢窗与谱系数的导数只付固定多项式乘 $\lvert q\rvert^{-1}$。小分母用对偶代表的长度和一次样本矩。没有要求整位置概率的逐频率幂上盖。
