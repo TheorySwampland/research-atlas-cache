@@ -472,3 +472,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 位置方差和任意权的曲率
 
 [suffix (3)–(5)](projection/suffix.md) 以所有平移阈值回收除首根以外的净非负部分。[spatial (1)](projection/spatial.md) 读到所有宏观 Lipschitz 位置权，正负部分无需间距。核心二次式已直接发 t180、t13y。04 d06c00b8 已在有量且集中的树支给出未扣均值的正方向严格差。09 接分开支与多位置极限。
+
+## 原始偶阶的两处位置
+
+[pressure (1)–(4)](projection/pressure.md) 不删例外阶，按零底表的真实累积量计。它和 [count (1)](projection/count.md) 在删后表上的回填计数用途不同。回到主线还需辨认跨场条件能否控制这些方差与交互的差值。
