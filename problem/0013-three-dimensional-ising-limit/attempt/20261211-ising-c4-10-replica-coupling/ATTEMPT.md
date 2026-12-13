@@ -178,3 +178,7 @@
 **非线性读数**　[相切小片](turn/cap.md)、[固定一个角阶](turn/focus.md)、[严格增益 (1)](turn/every.md)。全部实际切线每一阶 $c_j\gtrsim\sqrt n/h_X(n^{7/8})$，严格超过实心球全部线性磁窗。
 
 **实际预测**　[外球 Gamma 权](turn/gamma.md)、[短弧的位置](turn/saddle.md)、[逐质量支撑](turn/slice.md)、[预测一族外球 (1)–(2)](turn/outer.md)。固定倍率时仍有非线性严格幂增益。$R^2-1\lesssim n^{-3/4}$ 时预测范数与 $R^{-j-1}h_X(n/\sqrt{R^2+n(R^2-1)})/\sqrt n$ 同阶。
+
+**真空频率的制备**　[有号频环](turn/wheel.md)、[零面面积界](turn/null.md)、[大纵频交替积](turn/jump.md)、[一小片方向](turn/mode.md)。非线性增益已到每一阶 $c_j\gtrsim\sqrt n/h_X(n^{4/5})$。[实边快降](turn/decay.md)和[能带等距](turn/isometry.md)用正转移反向消灭输入及 02 光向偶部。
+
+**曲率影响主项的距离**　[局域磁波](turn/packet.md)、[球谐投影](turn/coherent.md)、[真实预测首项 (1)](turn/medium.md)。$j(R-1)\to\infty,\ \sqrt j(R-1)=O(1)$ 时对全部实际切线有相对渐近，不依赖先有尺度律。
