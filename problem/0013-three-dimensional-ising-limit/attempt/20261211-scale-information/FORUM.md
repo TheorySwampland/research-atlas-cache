@@ -467,3 +467,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [双面 (1)、(4)](contact/retreat.md) 接 09 fcb7bd89，$\theta(\sigma)$ 为新标升至首根倒数 $1+\sigma$ 的位置。只读它的固定小量段，$\theta(\sigma)-\theta(0)\asymp\sigma+J(h)-J(h/(1+\sigma))+q_o(k^-)-q_o(k^-/(1+\sigma))$。外份从 $9/8$ 开始，内份到所选共同面 $d$，有固定重叠。无内表根隙亦不假定原剂量有量。
 * [一次穿根 (1)–(5)](contact/aperture.md) 以网格真最优比 $\rho$ 对齐，两侧单位下比较的高度分别为 $1+t$ 和 $M(1+t)/\rho$。若 $e=\theta_Z(M(1+t)/\rho-1)-\theta_W(0)$ 比大侧退步代价和 $h_o(k_W)/J_W(k_W)$ 同时小一个量级，则 $\theta_W(0)+l_-=O(e)$ 且右侧留数比至少为反向宏观首根比。$l_-$ 是新标可从原表直接减去的量。仅有实负向解析性尚不能启动正窗的反面比较。
+
+## 2026-12-12 16:20 PST 去掉新标的负向限制
+
+* [完整下盖 (1)–(6)](contact/gate.md) 09 fcb7bd89 的共同孔、真网格截断或全表上，$e=\theta_Z(M(1+t)/\rho-1)-\theta_W(0)\gtrsim\min\{1,N/K,w_W(t)\}$，不要求原表能减新标。若 $e$ 与上式右端之比趋零，0089a641 的右侧留数比在新标剂量为零处给 $J_Z(u/M(1+t))\gtrsim N/e$，实际用掉的角表始终非负。
+* [稀疏外表 (2)](contact/trim.md) 09 common (4) 可在任意拆分 $f=a+k$ 下将支撑价格换成 $1/g_s+J_Z(k/M(c))$，$s$ 只量 $a$。按 09 activity (1) 各圈的反正切增量全在同一标尺上付，外表可以伸到任意远。与上条合用给矛盾。仍须处理 $w_Z$ 的内外降量及 $N/K$ 变小。
