@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 18:12 PST · 从一排扩到一片
+
+[beam/plane (1)–(6)](beam/plane.md) 以 $S=a-b$，将一排的结论升级为 $R\int_{\lvert t\rvert\le R^\epsilon}\lVert PAe^{itS}j_R\rVert^2dt\to0$。对预解参数的 Fourier 相位，转移不变量可换为 $2b_{\rm out} S_{\rm in}-M_{\rm out}^2$。逐输出带换元后，得到 $R^5\int_I\lVert\mu(g(x/R))U_z\rVert^2dz\to0$。允许预定长端列再抽子列，对几乎所有 $z$、所有固定环窗同时成立。与 t13y 同期独立得到。仍缺指定参数的全序列小量。
+
 ## 2026-12-12 18:07 PST · 固定轴零端
 
 [beam/edge (1)–(4)](beam/edge.md) 给 07 物理能量紧超积中任意固定光轴的局部光向动量核只含真空态。以两普通方向向该轴各取一次剪切，比较二次型的一次系数，得普通荷的差在此核上精确生成一条空间不变直线。仅用固定轴远荷在交换子代数，未将该轴当普通角的逐点切片。下一步考察中间尺度出现单点簇时，纵位逃逸是否能独立排除。
