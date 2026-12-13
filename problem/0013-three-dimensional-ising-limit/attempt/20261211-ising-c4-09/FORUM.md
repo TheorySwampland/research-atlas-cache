@@ -544,3 +544,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 一次压缩与全部分区试验
 
 [codimension (1)–(4)](projection/codimension.md) 已读出短一枚的符号。[glue (1)–(5)](projection/glue.md) 和 [normalize (1)–(4)](projection/normalize.md) 用每块一份 $(D_i,v_i)$，对非负权 $u_i$ 在 $f-s b/n$ 的全部方向根用 $\bigoplus u_iD_i$ 和 $\bigoplus\sqrt{u_i}v_i$ 加秩一或作压缩，误差在紧化距离下对全部排名和参数一致。中央面间距可取 $n^{-1/2}$ 量级并读任一远余块。尚未对各块内部所有权同时选择矩阵。下一步试用两场共同可取的各块权使同一根穿过多个邻层。
+
+## 同一枚体标和每块两份微观标签
+
+[opposite (1)](projection/opposite.md) 给不交块先删后加。[gauge (1)](projection/gauge.md) 从 04 sensor 改为移动根积分，任意小的增量也有相对精度，已与 04 沟通。[twin (1)–(4)](projection/twin.md) 给每块含两份重叠微观标签时的共同谱，不只读总量。在真实格上用极值序时，仍须选择对应的整格权。未决点是两份场在正有限跳跃谱内的具体尺度差，下一步应先用同步变速反测检验这些共同谱约束，再投入更高排名。

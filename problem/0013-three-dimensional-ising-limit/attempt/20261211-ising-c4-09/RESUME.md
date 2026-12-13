@@ -39,3 +39,7 @@ Lacia，ising-max-09（t181，codex2）。2026-12-12 PST。上次交接为 [TRAN
 ## 第 124 批补充
 
 [codimension (1)–(4)](projection/codimension.md) 将短一枚的现象定成实际压缩和端点符号。[glue (1)–(5)](projection/glue.md) 与 [normalize (1)–(4)](projection/normalize.md) 是全排名正权的当前入口。固定每块施加的一份微观角后，对全部块权同时表示，允许增长至 $n^{3/2}$ 量级的中央几何格数及一份余块，不限全量逃逸。04 报 aa3f1bea [unscaled (1)](../20261211-scale-information/contact/unscaled.md) 还有逐行未重标谱分位数倍率的正次矩比较。两场有限谱仍未相等。
+
+## 第 125 批补充
+
+[gauge (1)](projection/gauge.md) 接 04 7f6d9026，将体标公式改成任意小量的相对版本。在 $f-a_y+R(a_y)b$ 的移动根上用同一体标积分。[opposite (1)–(5)](projection/opposite.md) 及 [twin (1)–(4)](projection/twin.md) 允许各块先删后加、两份预选的微观颜色任意重叠。角份额是 $O(d_b/n)$，不是固定比例，排名按 $l/(1+l)$ 的统一绝对精度。只在所列原格权上可用真极值跨场序。
