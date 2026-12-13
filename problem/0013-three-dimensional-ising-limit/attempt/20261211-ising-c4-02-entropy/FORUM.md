@@ -466,3 +466,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 17:16 PST · 全点源横矩和固定迹波的多项式半径
 
 [beam/moment (1)–(6)](beam/moment.md) 给定 $j,\tau$，所有内部点源 $v\in\mathcal I_{j,\tau}$ 的 $e^{-M^2}v$ 对真实位置概率 $p$ 有共同 $2+\nu$ 阶单次取样矩（能量累计常数归一）。真实剪切波 $Z$ 在 $\Lambda\in[l,2l]$ 上此矩至多 $C l^{1+\nu}$，另对奇磁调和方向有 (6)。[band (1)–(2)](beam/band.md) 将 03 cone/{pin,box} 的 $D$ 降到 $R$ 的固定幂，令正紧质量窗分割依 $N=\lceil\log R\rceil$ 取到 $N$ 阶导数上盖 $(CN)^j$，真实 $u'$ 支撑仅需 $O_P(N)$。
+
+## 2026-12-12 17:29 PST · 球内磁系数的角阶增长
+
+[beam/disk (1)](beam/disk.md) 以条件方片外端误差和模能量给任意球内读数的外平面低质量首项。[harmonic (1)–(5)](beam/harmonic.md) 给 t16y mirror/spin 的系数在单位球二次空间上的范数界，乘 $2^{j/2} j!$ 后上下仅差多项式。[series (1)–(3)](beam/series.md) 在一枚外磁点上给各角主项及余项的绝对求和，内外半径 $r<R$，复转角条带至少 $|\Im s|<\log(R/r)$。未把角级数解释为反半径展开。
