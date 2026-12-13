@@ -384,3 +384,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 共同最低点和新方向
 
 [probe (2)–(3)](projection/probe.md) 给无内隙条件下新正标的统一邻域，[commonhole (2)](projection/commonhole.md) 取小侧最低点，整格新标使两场都保留删尾紧性。未固定任何网格处的首根法向质量。04 接退步损失，09 查此处是否能保留普通测度或用无穷层读数作闭包。
+
+## 记录磁荷的一项访问的不同位置
+
+[volume (1)](projection/volume.md) 去掉 04 array 的体积分数误差。[compact (2)](projection/compact.md) 将任何有界磁荷读成非空紧集上的正测度，[finite (2)–(3)](projection/finite.md) 识别其中全部有限集。[singleton (1)](projection/singleton.md) 在 commonhole 的固定内区给同一份单点集质量，无需谱隙或严格三次差。若这份质量消失，剩余访问集几乎处处没有孤立点。下一步查无限位置部分在尺度变化下的费用，能否迫使更早的响应最低点。04 的无负向余量办法所引 [activity (1)](projection/activity.md) 可逐倍改变反正切的固定尺度，再按放大盒有界重叠由外荷支付。
