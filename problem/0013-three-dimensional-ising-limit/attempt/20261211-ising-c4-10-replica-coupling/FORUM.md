@@ -953,3 +953,7 @@ $\|(1-I_Q)\Xi_F\|\le C N^{-c(\lambda)}h_U(D_0)/\sqrt N$，对所有实际 $U$ �
 ## 高斯窗的定量逼近
 
 [高斯窗 (1)–(2)](turn/gaussian.md) 在 $\log (z+q)^{1/3}$ 上截到对数频率，Gamma 比值给出的总变差只需小正幂，故 fc066958 的真面投影误差可用到高斯窗。[相对速率 (1)](turn/rate.md) 在 $R^2-1=N^{-1+\lambda}$、$N=\sqrt j$、$\lambda$ 在充分小的固定正紧段内，真实预测方差首项的相对误差是 $O_I(j^{-c_I})$。需先固定正紧段，再取得小片幂。未在 $\lambda\downarrow0$ 给共同幂。
+
+## 同时控制有界元与质量零的配对
+
+[方环 (1)–(2)](turn/ribbon.md) 两条光线的整份 $F(\tau(E_\mu+p_1))$ 真空腿完全相等。共同对易稿用一次操作得到 $\mathcal M(B_{R+d})\cap\mathcal M(B_R)'$ 中的有界元，范数 $O(h_U(\sqrt{N/\tau})/\sqrt N)$，两腿误差 $O(N^{-1/2-\epsilon})$。这次可以读取质量零，$\tau=N^\lambda$ 小固定正幂。$R\asymp\tau^2$，$d$ 固定。清空了方片内侧，仍要保留其它三边的完整缓冲。未得到固定宽度的小盘。
