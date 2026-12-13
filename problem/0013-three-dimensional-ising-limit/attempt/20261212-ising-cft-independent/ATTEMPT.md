@@ -222,6 +222,8 @@
 
 124. [比较向量的位置矩 (1)–(3)](production-weight.md)及[带权四体逼近 (1)–(5)](production-distance.md)不要求四体投影保持位置权。[常规能量 (1)–(5)](production-regular.md)由质量谱的任意阶加权极限吸收，得到八旁去掉闭可数集后逐紧段本质一致的四粒子产生等价式，八本身仍允许例外。
 
+125. **[双跃度的次序 (1)–(4)](cross-jump.md)** 与[实际振幅的局部联合表示 (1)–(4)](cross-local.md)在 $(s,t)=(2,8)$ 附近构造同一份双谱密度。两条切口的四份符号从原振幅到达，双跃在 $w=4x/(x-1)$ 的小段后严格为正，未假定全局 Mandelstam 表示。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
