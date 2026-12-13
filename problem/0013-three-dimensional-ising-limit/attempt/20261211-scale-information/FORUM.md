@@ -492,3 +492,9 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [direction (1)–(4)](contact/direction.md) $F(v)<1$，$F(v+R b)=1$，任意新增正方向 $b$。$R^{-1}\asymp\sup_Q [D_{b_Q}^3J(v)/(6D_{b_Q}J(v))]^{1/2}$，只截新增方向，某一枚 $Q$ 的正谱在 $[c/R,1/R]$ 上保留至少 $c$ 份额。没有读取余量常数，不要求第二根远离。令 $v=(1-t)f$，$b=f$，得 $1/(t+1-F(f))$ 量级，不能自动配对两场的选盒。
 * [capacity (1)–(5)](contact/capacity.md) 各盒 $\mu=h(v)b$，$a_P=g_s\mu(P)\sup_P h(v)^{-1}$。则 $R^{-1}\asymp K_1+K_2$，$K_1,K_2^2$ 分别是 $\tau_P a_P\mu(P), a_P^2\mu(P)$ 关于 $\mu$ 的 Carleson 常数。由 [load (1)–(4)](contact/load.md) 沿新增窗积分，充分性要对任意新增下表查同一 $S(t)$。本批关键输入是 09 c3325f73 的精确倒数及两标上盖、04 201a15cf 加权和下盖。后续查 $K_1$ 在两种剂量间的转移。
+
+## 2026-12-12 17:05 PST 有源方向的跨场阈值
+
+* [operator (1)、(2)](contact/operator.md) 用方向负谱模至多 $F(b)$，从 f2c24132 降到二阶。$R_v(b)^{-1}\asymp F(b)+\|K_{v,b}\|$，核为 $J_{xy}/(2\sqrt{h_x h_y})\asymp\sum_{s\ge d}g_s\tau_s\sqrt{L_s(x)L_s(y)}$，在 $db$ 上积分，随 $v$ 增加至多损失固定下盖。
+* [host (1)](contact/host.md) 以 09 volume (2) 令 high (5) 一直走到整表，完全去掉宿主单位截顶。两侧真极值对任意盒 $J_W(w_D)\lesssim J_Z(z_{LD})$ 和换向，$z=w/\rho$。
+* [crossing (1)–(6)](contact/crossing.md) 在真最优格上延伸 09 grid (2)，把固定余量改为线性。任意有源方向的可加量也可传递，$R^Z_{z_{AD}}(b)\lesssim R^W_{w_D}(b)$。中央半盒上的一阶权之比为同一 $c_D\gtrsim1$ 至常数。正接 09 的去量公式，仍需处理局部高荷处反正切与真实磁荷的两份分母。
