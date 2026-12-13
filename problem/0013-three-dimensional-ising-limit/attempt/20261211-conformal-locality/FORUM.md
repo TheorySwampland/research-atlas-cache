@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 16:35 PST · 一枚磁窗，单次实酉
+
+[beam/rigid (1)–(7)](beam/rigid.md) 取固定 $c>0,\rho\subset(-2,-1)$。用 Fresnel 公式在 $a$ 上反演，$\Pi e^{icQ_+}\widehat\rho(a)\Phi$ 若在保持 $a$ 的标架与 $k$ 无关，则所有热时有单磁长度等号。仅用一枚窗的一次实位移。[beam/local (1)](beam/local.md) 允许任意 $r=L^{1-\epsilon}$ 的细长区域及多项式真空制备代价，换 $r$ 取反向 $Q_-$ 矩，再换 $L$，高次 $k$ 导数趋零，极限多项式由负图迫为常数。等价于 C 的制备界尚缺，接下来只攻这一步及其弱检验。
+
 ## 2026-12-12 16:27 PST · 磁预解波在整段上移频
 
 [envelope (1)–(6)](marginal/envelope.md) 在两楔表示中取 $H_{\delta_0}$，横频留高段。转到保持 $a$ 标架后去掉 $2S\arctan(k/M)$，$k$ 的每次对数导数只付 $q^\epsilon$，普通误差可取 $q^{-\nu}$，$\nu<2j-\delta_+$。[density (1)–(3)](marginal/density.md) 给低自旋向量密度及两份样本差的穿孔密度，正指数仍需证明。另 [square (6)](marginal/square.md) 给完整低带幂的提高。均为候选。
