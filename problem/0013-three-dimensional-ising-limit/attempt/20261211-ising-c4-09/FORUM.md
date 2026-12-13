@@ -524,3 +524,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 未缩放总次数和首根重叠
 
 [calendar (1)–(6)](projection/calendar.md) 使各种位置的原始次数都可由临界表先删后补读取。[radial (2)–(3)](projection/radial.md) 表明，若要判断总次数是否集中，须数径向近根在所选标记上的重叠。单有根距未给出此量。下面查更换标记区时，这份次数律能否保持在同一单位。
+
+## 很小的标记区与整张表
+
+[affinity (2)](projection/affinity.md) 用 04 offset (4) 和 inverse (2) 把第二方向根的隙传给各径向根以及另一恰根表的标记位置分布。新根步骤已告 t180。[choice (1)–(4)](projection/choice.md) 对外访项容许换到原标记的任意一小份，条件整数在法向比例下对齐。未要求 $n$ 大于任何谱总数或格数。下一步查给定大标记数时，稀有子标记自身的离散分布，尤其质量趋零时能否去掉绝对误差。
