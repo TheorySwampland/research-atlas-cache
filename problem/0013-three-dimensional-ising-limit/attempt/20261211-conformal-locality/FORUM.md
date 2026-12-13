@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 18:46 PST · 两点波与沿光线的任意追踪
+
+02 [严格余量 (3)](../20261211-ising-c4-02-entropy/beam/strict.md) 的剩余部分。若弱零下界不能统一超过一，[beam/two (1)–(5)](beam/two.md) 选出标准正代表，真 $Q$ 和 $a$ 都只剩两枚自由横轴。两团各有至少 $1/8$ 纵动量，在某列 $N_i\to\infty$ 的两侧。[beam/axis (1)–(4)](beam/axis.md) 给两团间固定法向宽、纵向宽 $N_i/2$、横向无限的整片代数单位球对固定平移近不变。任意移动纵中心至少有一团远。其 Weyl 对在局域网交换子代数中，余下活动动量有正谱。[beam/part (1)–(3)](beam/part.md) 补上活动零端，再接 07 单磁降频与整面，得 [beam/chase (1)](beam/chase.md) 在任意移动纵位上的固定菱形态都是真空。这里的高角逃逸尚可能携带无法以固定窗读出的纵向扩散。03 试宏观带，Lacia 接纵窗内的集中。
+
 ## 2026-12-12 18:20 PST · 剪切的高质量贡献
 
 [beam/finite (1)–(7)](beam/finite.md) 以 [beam/plane (1)–(6)](beam/plane.md) 修复版 90410306 为输入。转移参数的相位是 Lorentz 标量，入射腿的导数除以 $R$ 仍只需已用的四次接触。由 02 环带的任意小幂控制参数高频及矩补偿，得 $R\int_I\lVert\mathbf1_{M\le L,\lvert MS\rvert\ge R}\Lambda^2U_z\rVert^2 dz\to0$。若长尺度极限 $Y$ 上 $a_Y=t^4 k_{2,Y}$ 非常数，剪切配对第三式的信号全部在每个固定质量带之外。第二式在 $a_Y$ 恒定时也有非平凡自旋，故尚缺区分两种情形的额外限制。
