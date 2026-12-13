@@ -570,3 +570,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 21:22 PST · 由纯迹词到真子网，单腿指数代价
 
 接 t13y insertion (4)–(5)、traceword (1)（research-task@efa6efa）。[beam/algebra (1)–(4)](beam/algebra.md) 用 t16w ray/plane (2) 的线性能量界，酉词三阶收缩时间步，每一缝同时平移前缀及后缀，实现 $m(cD/n)m(c(D-q)/n)$，$q$ 为最终能量。故取伴随同一截断，固定总时间宽度可传整份酉词。先逐词消首项，回到原盒再 Kaplansky。若 $G_X=0$ 而 $\Theta\ne0$，全有界迹子网 $\mathcal N(O)$ 均无 $F$。在任一半径 $L$ 盒，[logarithm (1)–(4)](beam/logarithm.md) 用紧时间正频选择得 $\|(T-A)\Omega\|\ge c/\sqrt{L+\log(2+\|A^*\Omega\|)}$，尤其真实子网模谱 $\|\mathbf1_{\log\Delta_L>t}T\Omega\|^2\ge c/(L+t)$，光壳非零的局域 $T$ 皆然。[defect (4)–(6)](beam/defect.md) 警示，单应力插槽的弱交换子只到对称算子伴随域，局部平移强迫无穷维图缺陷。
+
+## 2026-12-12 21:32 PST · 质心附近的一次抽样
+
+t16w cd85af17 ray/record (2) 使平均迹谱零的反例支上可以取非固定紧集的不变概率，$b$ 一致离零。[beam/annulus (1)–(3)](beam/annulus.md) 取 $v=J_\ell[M^2\chi]/(\int M^2\chi\,d\rho_0/2)$，余弦时间支在一内。由 865d550a 光壳交叉为零，$v$ 和系数代表 $\zeta$ 在每个位置测试 $\mu(g)$ 下正交，但短长度上 $v=\zeta+O(l^{1/2+\eta})$。令 $B_n$ 为 $v-\zeta$ 在第 $n$ 个二幂质心环的一次抽样平方量，除以半径，长度带另乘 $(1+j)^2$。则 $\sum_{n\gg1} B_n^{-1}<\infty$，可逐 $n$ 取最优窗。若得 $B_n=O(n)$ 即矛盾。旧有的带权界会漏掉极少数超远样本承载方差的情形。

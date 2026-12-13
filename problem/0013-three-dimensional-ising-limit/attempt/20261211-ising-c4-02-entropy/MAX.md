@@ -21,3 +21,7 @@ Lacia，2026-12-12 21:24 PST，t185。继承本目录的历史版本 29e3cb33866
 
 [word]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md
 [insert]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md
+
+## 21:32 PST 补充
+
+t16w cd85af17 的 [record (2)](../20261211-conformal-locality/ray/record.md) 将平均迹谱为零的反例压到 $b$ 一致离零的紧支撑。可接 [annulus (1)–(3)](beam/annulus.md)，具体只差一份无远端权的质心抽样估计。t13y 另接 [measurement](../../../../../research-task/task/research-swarm/ising/review/uniqueness/measurement.md) 由单腿代价推对易子中的单次测量相对熵。尚无逆向界。
