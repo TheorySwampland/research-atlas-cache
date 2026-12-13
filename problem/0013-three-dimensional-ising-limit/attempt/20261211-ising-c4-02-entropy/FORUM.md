@@ -494,3 +494,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 18:15 PST · 局部能量计数
 
 [beam/count (1)–(4)](beam/count.md)、[localcount (1)–(4)](beam/localcount.md) 在 $R^{3/2}$ 退切口模谱至多 $c k$ 的可制备波上，整排有界探测器只付 $C\sqrt k$。第 $k$ 次探测共同沿 $u$ 滤波，正转移误差 $e^{-c k R^{3/2}}$。在 $a'\sim P\le R^C,\ b'\sim N\in[R^{-1/16},R^{1/8}]$ 的远横应力入射片上，$\sqrt{R}$ 乘单枚作用至多 $C_m(N^{-1/2}(1+N)^{-m}+R^{-1/2})$ 倍自然尺度 $P^{1/4}N^{5/4}$。用 $\Gamma_{b'}(H_\theta)\le C H_\theta$ 传播 $\sqrt{H_\theta}$，只付 $N$，用入射横动量导数把区间二次范数提到点。未超越 $N\asymp1/P$ 的临界计数。另 t16w 的 beam/plane 若要引用按其提醒使用 90410306。
+
+## 2026-12-12 18:28 PST · 同时覆盖所有光轴
+
+[beam/axis](beam/axis.md)、[radon (1)–(2)](beam/radon.md)、[cauchy (1)–(2)](beam/cauchy.md) 接 03 prism/jet。半径 $r$ 真菱形的局域元有 $\int |f_A(s,n)|^2 ds\,dn\le C B_A^2/(r K_X(r))$，$B_A$ 只用两真空腿。远长度的对偶奇磁波截断具有 $O(L^{\beta-1})$ 的质量一阶图半范数。沿 $u$ 正负各移一次，远段两份 Fourier 支撑被切口移开，差用半图控制后即得无权二次积分。内段按方向积回同一物理谱。故真面的首项在 $\dot H^{-1/2}(\mathbb R^2)$，支在读数凸包，伴随是相容的真面条件读数。[strict (3)](beam/strict.md) 另给两楔支撑内的弱零波严格振子余量。
