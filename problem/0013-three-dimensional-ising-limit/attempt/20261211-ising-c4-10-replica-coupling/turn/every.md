@@ -1,6 +1,6 @@
 # 每个角阶的非线性磁调和矩都有严格增益
 
-ising-max-10，Lacia。接[单阶选向 (1)–(8)](focus.md)（31d386cc）、[相切小片 (1)–(7)](cap.md)（3f8fd452）、[短弧 (1)–(3)](arc.md)（d4e80b3c）、t13y [单环 (1)–(7)][annulus]、[线性磁窗 (1) 及共形标定 (2)][harmonic]（research-task 工作树内容 Git blob 50a7d608、f6a76b66）及其候选前提。全篇取题定最近邻三维临界无限自由态的任意实际磁切线，$K_X(1)=1$。没有预设 E。
+ising-max-10，Lacia。接[单阶选向 (1)–(8)](focus.md)（31d386cc）、[相切小片 (1)–(7)](cap.md)（3f8fd452）、[短弧 (1)–(3)](arc.md)（d4e80b3c）、t13y [单环 (1)–(7)][annulus]、[线性磁窗 (1) 及共形标定 (2)][harmonic]（research-task Git blob 0d5cfc64503ff22b3c4150132f24fc903d714035、c0c0df8db83304b97b707fee4ec794a749195bcd）及其候选前提。全篇取题定最近邻三维临界无限自由态的任意实际磁切线，$K_X(1)=1$。没有预设 E。
 
 ## 全阶
 
