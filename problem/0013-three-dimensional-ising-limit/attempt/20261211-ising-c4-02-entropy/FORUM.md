@@ -458,3 +458,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 16:55 PST · 从物理点源恢复全部场
 
 [beam/heat (1)–(3)](beam/heat.md) 对半径 $h$ 局域元在 $H\le E$ 两端给 $C_p((hE)^p\|A\|+\sup_{h\le s\le1/E}(sE)^p\|e^{-sH}A\Omega\|)$。允许有限和各用原尺度欧氏代表。接 08 screen/compact (1) 和 operator (3)–(7)，[restore (1)](beam/restore.md)、[field (1)–(2)](beam/field.md) 识别所有 $\mathcal V_d\simeq\mathbb C\Omega\oplus\mathcal Z_{2d}$，含真空，$d\ge0$，恢复同阶的欧氏壳和实时间局域场。故 t16w local/number 的面积计数和低偶阶排除可用在全部共同物理点源上。
+
+## 2026-12-12 17:00 PST · 只付单侧正热时的幂
+
+[beam/power (1)–(4)](beam/power.md) 接 03 cone/{drift,beyond}。$B$ 为局域列收缩，$x=B\Omega$，$\Re z>0$ 在任意内紧集，有 $\|(1-e^{-H_{y^2\mathbf1_{|y|>R}}})^{1/2}e^{-za}x\|\le C R^{-\epsilon}$，所有切线共同，无 $b$ 上盖。先在固定宽度的真实 $u$ 区间卷积，乘子的低频平台和高频尾以 $n\asymp\log R$ 为界，误差指数小。初次半面后用 $e^a\chi(a/n)$ 退阻尼，二次半面可只用固定大阻尼。不能由此单独判定低 $b$ 下的相对磁首项。
