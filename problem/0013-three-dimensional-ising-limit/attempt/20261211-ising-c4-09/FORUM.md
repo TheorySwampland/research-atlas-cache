@@ -516,3 +516,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 真实整表的长计数和改单位检验
 
 [level (6)](projection/level.md) 对任意非常数的有界位置权给严格正的二阶响应。[duration (1)–(5)](projection/duration.md) 中的新计数和原计数共用一份极限读数。单靠每个排名严格有序、位置概率相同及任意分色的条件序，仍允许 [dilationtest](projection/dilationtest.md) 的统一变速。下一步查不能随计数一起换单位的量，优先用整表中实际的均匀退步或外表删量。
+
+## 条件于实际整数标记数
+
+[palm (2)](projection/palm.md) 在两张好面上得到全空间的一致相对估计。[integer (2)–(4)](projection/integer.md) 对原总次数逐区间读出真实原格法向，外部区域可逐整数。标记区内部的平均和方差见 [color (1)–(2)](projection/color.md)。不要求有源格的极限分布无原子。下面要辨别长总次数能否在弱极限中逃掉期望，及哪一种实际位置的标记能校准内外读数。
