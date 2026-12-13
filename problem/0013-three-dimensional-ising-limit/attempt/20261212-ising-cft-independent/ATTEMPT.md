@@ -248,6 +248,8 @@
 
 137. [单位长向量系数 (1)–(4)](rod-charge.md)把完整翻号段的远处镜奇响应写成原格单层向量的和，系数 $a>0$。**[同列位移插入与平移 Ward (1)–(3)](displacement-ward.md)** 在无 D 下成立，格单位恰为 $-a R^2$ 乘横键半差。[位移初级 (1)](displacement-primary.md)在同列 E 时给维数二、横向自旋正负一的双态，以及由负热一点评价定出的混合二点常数。
 
+138. [宽带改键 (1)–(3)](rod-width.md)、[相邻误差 (1)–(3)](rod-join.md)、[接回原线 (1)](rod-end.md)及[中线比较 (1)](rod-midline.md)把镜奇估计提升至整份远边际。[两分量移位](rod-vector.md)和[同壁探针 (1)](rod-wall.md)给**[有限轴段的真实形状导数 (1)–(3)](line-shape.md)**。一阶响应就是第 137 项的位移插入，连接端无另一份一阶项。无 D 或 E。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
