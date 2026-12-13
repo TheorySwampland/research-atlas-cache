@@ -46,6 +46,7 @@
 
 ## 首根接触
 
+* **[二点加权和的双向常数 (1)](contact/weighted.md)**　接 09 fa576d9b、c3325f73，任意实际切线、任意严格首根前正窗，$d=|x-y|_\infty$，$J_{xy}/(2h_y)\asymp\sum_{s\ge d}^{\rm dyad}Y_s\tau_s$，$\tau_s=\min(1,g_sJ_s)$。[删环 (1)、(4)](contact/corridor.md) 以外圈点磁化增量和内端点给同一量。[双内标 (3)–(5)](contact/dualwall.md) 在空环内侧给二阶缩点，保留内表磁荷二阶导数与外侧孔心磁化两项。
 * **[一阶响应比 (1)–(6)](contact/square.md)**　接 09 c3325f73 weighted (1)。任意单场严格首根前，令 $B=\sup_P D_{v_P}J(v_P)/J(v_P)$，$P$ 为轴平行长方体，则 $c/B^2\le1-F(v)\le C/B$。用[平方根计费 (1)](contact/entropy.md)得 $\int h\log h\,dv\lesssim B D_v J$，常数不读支撑。[有限退步 (1)–(3)](contact/sqrt.md) 对真格另用 883c3c7e 低荷总和，$\delta=1-\rho$ 时一枚达到固定荷门槛的立方上，$z$ 退至 $w$ 的反正切损失至少 $c\sqrt\delta$。
 * [相对退步 (1)–(4)](contact/expense.md) 在 883c3c7e 的低荷层条件下，任意子表在每个盒子的截顶荷相对损失，只需查原表达到固定门槛的各盒绝对损失。由[最大导数 (1)–(3)](contact/maximum.md) 得全半径余量判据。[网宽损失 (1)–(4)](contact/earliest.md) 不用三次严格差，09 最低半径 $r$ 处任一侧的 $O(r)$ 内表在对数剂量退 $t$ 后，当地反正切下降至多 $C t(g_l/g_r)^{1-\eta}$，$l$ 为网宽。
 * **[有限真格上的完整穿根下盖 (1)–(6)](contact/gate.md)**　接 09 fcb7bd89 的共同孔，无需新标可减。若 $\rho$ 为真格最优比，则 $\theta_Z(M(1+t)/\rho-1)-\theta_W(0)\gtrsim\min\{1,N/K,w_W(t)\}$。在 0089a641 只剩右侧留数比的情形，未加新标时即有大磁荷，按[固定标尺缩去外尾 (1)–(2)](contact/trim.md)和 09 common (4) 排除。未给退步费的统一消失。

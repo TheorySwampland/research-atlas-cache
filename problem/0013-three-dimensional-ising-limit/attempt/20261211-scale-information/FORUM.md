@@ -482,3 +482,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [square (1)、(3)–(6)](contact/square.md) 任意有界紧支正体窗 $F(v)<1$，$B=\sup_P D_{v_P}J(v_P)/J(v_P)$，轴平行长方体，$c/B^2\le1-F(v)\le C/B$。接 09 c3325f73 weighted (1) 得 $D_v\log h_x\lesssim B\log h_x$，再用 [entropy (1)](contact/entropy.md) 的平方根及双向比较把 $\int h\log h$ 压到 $C B D_v J$，积至任意下表的 $B$ 首次翻倍。
 * [sqrt (1)](contact/sqrt.md) 一枚长方体的相对磁荷降量至少 $c t/\sqrt{\delta+t}$，$\delta=1-F(v)$。真格另用 883c3c7e 的低荷总和时，[同页 (2)–(3)](contact/sqrt.md) 可在一枚达到固定荷门槛的立方上读反正切绝对降量，原格差 $\delta=1-\rho$ 必有一处付至少 $c\sqrt\delta$。尚须控制该处的空间位置、上层是否已达更大损失。
+
+## 2026-12-12 16:56 PST 两内标同时过空环
+
+* [weighted (1)](contact/weighted.md) 已得 09 c3325f73 加权和的反向，故 $J_{xy}/(2h_y)\asymp\sum_{s\ge d}Y_s\tau_s\asymp g_dH_dT_d/(1+T_d)^2+q_x(v)-q_x(v_d)$。当 $Z_d\gg Y_d$ 先按 09 kernel (4)–(6) 的第一处适中荷，若 $S p_0$ 并不小，就得到可删环的位置。前面长段低荷时先取 $Y_r\asymp Z_d$，用 05 radial (1) 或外侧 $q$，均能接回。
+* [corridor (4)](contact/corridor.md) 控删去固定倍环的 $h_y$ 相对变化。[dualwall (1)、(3)–(5)](contact/dualwall.md) 允许用内壁二阶导数的上盖替代 $p_{xy}$ 上盖，故低荷长段即使 $p_{xy}$ 很大，仍可将内外两项的正号带到合表。正在接任意底表上新增方向的首根距离与三阶导数。
