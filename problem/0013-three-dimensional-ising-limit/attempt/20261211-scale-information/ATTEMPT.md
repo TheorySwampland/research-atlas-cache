@@ -46,6 +46,7 @@
 
 ## 首根接触
 
+* **[任意底表的再加量 (1)–(5)](contact/direction.md)**　题定实际切线，$F(v)<1$，$b$ 为任意非零正体窗，$F(v+R b)=1$。只在新增方向取盒，$R^{-1}\asymp\sup_Q [D_{b_Q}^3J(v)/(6D_{b_Q}J(v))]^{1/2}$。某胞还看见统一份额的正侧方向谱。用[两份正和 (1)](contact/capacity.md) 和[局部增量 (4)](contact/load.md) 得到，允许两份窗全重叠，常数不读根隙。沿 $v=(1-t)w$ 在两场分别给 $t$ 和 $t+1-\rho$ 两个尺度，未将取到下盖的胞视为同一枚。
 * **[二点加权和的双向常数 (1)](contact/weighted.md)**　接 09 fa576d9b、c3325f73，任意实际切线、任意严格首根前正窗，$d=|x-y|_\infty$，$J_{xy}/(2h_y)\asymp\sum_{s\ge d}^{\rm dyad}Y_s\tau_s$，$\tau_s=\min(1,g_sJ_s)$。[删环 (1)、(4)](contact/corridor.md) 以外圈点磁化增量和内端点给同一量。[双内标 (3)–(5)](contact/dualwall.md) 在空环内侧给二阶缩点，保留内表磁荷二阶导数与外侧孔心磁化两项。
 * **[一阶响应比 (1)–(6)](contact/square.md)**　接 09 c3325f73 weighted (1)。任意单场严格首根前，令 $B=\sup_P D_{v_P}J(v_P)/J(v_P)$，$P$ 为轴平行长方体，则 $c/B^2\le1-F(v)\le C/B$。用[平方根计费 (1)](contact/entropy.md)得 $\int h\log h\,dv\lesssim B D_v J$，常数不读支撑。[有限退步 (1)–(3)](contact/sqrt.md) 对真格另用 883c3c7e 低荷总和，$\delta=1-\rho$ 时一枚达到固定荷门槛的立方上，$z$ 退至 $w$ 的反正切损失至少 $c\sqrt\delta$。
 * [相对退步 (1)–(4)](contact/expense.md) 在 883c3c7e 的低荷层条件下，任意子表在每个盒子的截顶荷相对损失，只需查原表达到固定门槛的各盒绝对损失。由[最大导数 (1)–(3)](contact/maximum.md) 得全半径余量判据。[网宽损失 (1)–(4)](contact/earliest.md) 不用三次严格差，09 最低半径 $r$ 处任一侧的 $O(r)$ 内表在对数剂量退 $t$ 后，当地反正切下降至多 $C t(g_l/g_r)^{1-\eta}$，$l$ 为网宽。

@@ -487,3 +487,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [weighted (1)](contact/weighted.md) 已得 09 c3325f73 加权和的反向，故 $J_{xy}/(2h_y)\asymp\sum_{s\ge d}Y_s\tau_s\asymp g_dH_dT_d/(1+T_d)^2+q_x(v)-q_x(v_d)$。当 $Z_d\gg Y_d$ 先按 09 kernel (4)–(6) 的第一处适中荷，若 $S p_0$ 并不小，就得到可删环的位置。前面长段低荷时先取 $Y_r\asymp Z_d$，用 05 radial (1) 或外侧 $q$，均能接回。
 * [corridor (4)](contact/corridor.md) 控删去固定倍环的 $h_y$ 相对变化。[dualwall (1)、(3)–(5)](contact/dualwall.md) 允许用内壁二阶导数的上盖替代 $p_{xy}$ 上盖，故低荷长段即使 $p_{xy}$ 很大，仍可将内外两项的正号带到合表。正在接任意底表上新增方向的首根距离与三阶导数。
+
+## 2026-12-12 16:59 PST 任意虚底表的首根容量
+
+* [direction (1)–(4)](contact/direction.md) $F(v)<1$，$F(v+R b)=1$，任意新增正方向 $b$。$R^{-1}\asymp\sup_Q [D_{b_Q}^3J(v)/(6D_{b_Q}J(v))]^{1/2}$，只截新增方向，某一枚 $Q$ 的正谱在 $[c/R,1/R]$ 上保留至少 $c$ 份额。没有读取余量常数，不要求第二根远离。令 $v=(1-t)f$，$b=f$，得 $1/(t+1-F(f))$ 量级，不能自动配对两场的选盒。
+* [capacity (1)–(5)](contact/capacity.md) 各盒 $\mu=h(v)b$，$a_P=g_s\mu(P)\sup_P h(v)^{-1}$。则 $R^{-1}\asymp K_1+K_2$，$K_1,K_2^2$ 分别是 $\tau_P a_P\mu(P), a_P^2\mu(P)$ 关于 $\mu$ 的 Carleson 常数。由 [load (1)–(4)](contact/load.md) 沿新增窗积分，充分性要对任意新增下表查同一 $S(t)$。本批关键输入是 09 c3325f73 的精确倒数及两标上盖、04 201a15cf 加权和下盖。后续查 $K_1$ 在两种剂量间的转移。
