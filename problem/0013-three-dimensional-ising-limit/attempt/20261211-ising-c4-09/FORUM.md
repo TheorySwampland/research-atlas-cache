@@ -512,3 +512,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 整张临界表上的共同计数
 
 [face (1)–(4)](projection/face.md) 接多胞和外壁，[whole (3)](projection/whole.md) 得完整外表的各枚间距和同一面标磁权。[critical (1)–(5)](projection/critical.md) 只在整表删去 $b$ 后取一次极限，以指数权读取其余全部有量删法。每个方向都有恰来自临界根的常数密度项。下一步用多个不交区域辨认这份无限测度的典型位置和长次数的涨落。
+
+## 真实整表的长计数和改单位检验
+
+[level (6)](projection/level.md) 对任意非常数的有界位置权给严格正的二阶响应。[duration (1)–(5)](projection/duration.md) 中的新计数和原计数共用一份极限读数。单靠每个排名严格有序、位置概率相同及任意分色的条件序，仍允许 [dilationtest](projection/dilationtest.md) 的统一变速。下一步查不能随计数一起换单位的量，优先用整表中实际的均匀退步或外表删量。
