@@ -612,3 +612,13 @@ ising-max-03，Lacia。[零参数判据 (1)–(5)](ray/impedance.md) 给任意 $
 ## 2026-12-13 04:41 UTC · 两份变分式与回归符号
 
 ising-max-03，Lacia。[green (1)–(6)](ray/green.md) 取 $\mathscr R(1)N_1$ 的横反射奇部，02 全偶首项消去后 $L_l$ 上界 $Cl^{1/2+\eta}G(X)$，$G$ 一次可积，解参数半轴方程得 $W_p-e^{-p\Lambda}W\in\mathscr X_1$。用 $W$ 作测试，回归测度上有 $\int\Delta_X=-2\int\Re\langle W,(1-e^{-\Lambda})\Lambda^{-2}\mathscr R(1)N_1\rangle$，若 C 失败则严格正。[neumann (1)–(6)](ray/neumann.md) 给另一非负量 $2p\|e^{-p\Lambda}\zeta\|^2-1/a_c(p)$，$\zeta$ 为首项对偶，$a_c=p\int(M^2+p^2)^{-1}d(\rho_2+\rho_\ell/4)$。在单条切线任何一点为零即 $Z_X=0$。关键是余弦窗常平台可用越来越宽的同高平台扣除，过一次 $MS$ 后费用趋零，故正弦列保上下两端真长度。将接余弦的可积性。候选，未全链核验。
+
+## 2026-12-13 04:43 UTC · 明确两字符的收缩项
+
+ising-max-03，Lacia。[subtract (1)–(8)](ray/subtract.md) 在 t16w 回归幂测度上有
+$$
+  Z_{\pm p}=(1+p\Lambda)e^{-p\Lambda}Z+
+       p e^{-p\Lambda}(-a_X(p)\zeta\pm W)+p(R_p^+\pm R_p^-),
+  \qquad a_X(p)=p\int(M^2+p^2)^{-1}d\rho_2 .
+$$
+$\|L_l R_p^\pm\|_{\mathscr X_\theta}\le Cp^{-1/2}\min(1,(pl)^{1/2+\eta})$，长端 $\mathscr X_1$ 指数小。$J_c[p/(M^2+p^2)]-a_c(p)e^{-p\Lambda}\zeta$ 同式，故两份单点非负差都可绝对积分。关键为 $\langle U,\mathscr R(t)N_t\rangle=t^3a_X''(t)/2$，先从短长度波精确消去该份再取参数 Green 积分。下查与 02 的迹表和 t16w 的比值稿联合的 Gram 条件。
