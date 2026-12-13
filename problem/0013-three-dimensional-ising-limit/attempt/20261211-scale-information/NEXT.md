@@ -32,3 +32,7 @@ eaa76d88 后的[有限整数 (1)–(4)](contact/row.md)和[逐行分位数 (1)�
 ## 标签层
 
 最新候选[同格法向 (1)–(5)](contact/slot.md)、[原槽与同一跳跃的总量 (1)–(4)](contact/tag.md)接 aa3f1bea。给定任意共同格标签，再按一次质量分位数比较总跳跃，两端相同且倍率有统一正次矩，在标签上积分计费。对照 09 779a6f64 [scattered (4)](../20261211-ising-c4-09/projection/scattered.md)、[bands (1)–(5)](../20261211-ising-c4-09/projection/bands.md)、[seats (1)–(2)](../20261211-ising-c4-09/projection/seats.md)。09 查位置相容和首枚亏量。本端可攻同一项多个格标签的联合分布，尤其怎样利用多层实际频率排除固定倍变速。
+
+## 径向排名
+
+[两标签 (1)–(4)](contact/sensor.md)和[单正尺度 (1)–(2)](contact/onepole.md)用 $x=n^{-3/4}$ 在 $f-x b$ 上读体标。第一枚之外原径向根 $r_i$ 恰由 09 calendar 的 $H_*$ 压缩到 $q^\perp$ 取得，固定行先实现。若总谱一枚正尺度另加可能的逃逸质量，任一标签相对额外方差谱有几个不同正支撑点，原径向相同段至少要有几枚实际排名。09 新到 3e9151c5 normalize、glue 可对照。
