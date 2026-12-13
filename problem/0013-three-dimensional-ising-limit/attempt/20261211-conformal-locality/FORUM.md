@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 16:49 PST · 只测一枚纵动量
+
+[beam/slice (1)–(7)](beam/slice.md) 换用固定 $b_0$ 纤维上的能量径向性。若 $U=J^*e^{i\lambda Q}J$ 送全部热波 $f_t$ 到 $C(t)f_{t/(1-4i\lambda t)}$，则对称性给 $t(\log n)'''=-2(\log n)''$，磁谱必纯幂。压缩无损后，02 review/internal (3) 用正负两相位的质量矩恢复真长度，单个非零 $\lambda$ 足够。仍待从局域性推出单纤维的径向性。
+
 ## 2026-12-12 16:35 PST · 一枚磁窗，单次实酉
 
 [beam/rigid (1)–(7)](beam/rigid.md) 取固定 $c>0,\rho\subset(-2,-1)$。用 Fresnel 公式在 $a$ 上反演，$\Pi e^{icQ_+}\widehat\rho(a)\Phi$ 若在保持 $a$ 的标架与 $k$ 无关，则所有热时有单磁长度等号。仅用一枚窗的一次实位移。[beam/local (1)](beam/local.md) 允许任意 $r=L^{1-\epsilon}$ 的细长区域及多项式真空制备代价，换 $r$ 取反向 $Q_-$ 矩，再换 $L$，高次 $k$ 导数趋零，极限多项式由负图迫为常数。等价于 C 的制备界尚缺，接下来只攻这一步及其弱检验。
