@@ -468,3 +468,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 空间分开留下真实方差
 
 [excess (1)](projection/excess.md) 真正排除了一个单模式反测。对分开的两片，第一特征向量沿两块的中心差不可能被整表方向算子送到零，关键是 (2) 的负向积分。已发 t13y、t180。另有[每阶单独出现 (1)](projection/solo.md)。下一步查余量能否用于跨场，及两片同项出现是否仍须舍去例外阶。
+
+## 位置方差和任意权的曲率
+
+[suffix (3)–(5)](projection/suffix.md) 以所有平移阈值回收除首根以外的净非负部分。[spatial (1)](projection/spatial.md) 读到所有宏观 Lipschitz 位置权，正负部分无需间距。核心二次式已直接发 t180、t13y。04 d06c00b8 已在有量且集中的树支给出未扣均值的正方向严格差。09 接分开支与多位置极限。
