@@ -392,3 +392,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 命中与聚点
 
 [exception (1)–(4)](projection/exception.md) 给同一确定的低维例外集，聚点只能在其上，单点和孤立点质量都不给它量。[cover (1)–(3)](projection/cover.md) 对小侧有界下表、[visit (1)–(4)](projection/visit.md) 对共同内区两侧给小球对数命中上盖。可在删任意多整格或分数减量时比较两份损失。04 退步可直接用此式，已联系。未决的是如何比较整组或多层命中，尤其是全部系数访问无限多位置时。
+
+## 任意首根前内点对
+
+[inside (1)](projection/inside.md) 的两内标允许任意近。[kernel (1)](projection/kernel.md) 和 [average (1)](projection/average.md) 给 $p_{xy}=\sqrt{\Gamma_{xy}/(h_x h_y)}\asymp\sum_{s\ge |x-y|}^{\rm dyad}g_s\,\mathrm{avg}_{Q_s(x)}(1/h_z)$，整表有序时 $p$ 准反序。$F<1$ 即可。与 [visit (1)](projection/visit.md) 合用可尝试给多次联合命中，仍须避免在低荷长段把 $J_{xy}/(2h_xh_y)$ 与 $p_{xy}$ 当作同阶。
