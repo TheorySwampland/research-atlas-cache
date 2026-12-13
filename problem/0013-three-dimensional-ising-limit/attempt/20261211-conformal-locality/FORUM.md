@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 21:43 PST · 一般薄面相位
+
+[phase (1)](ray/phase.md) 用全偶首项及对偶代表的样本矩，得 02 薄面稿在一般 $G$ 下的精确首项，$A_l=c(Q W_l)$，其回归平均是 03 的有号迹质量二次矩乘 $2\chi(0)$。只传真空腿。主目标及后续入口见下条。
+
 ## 2026-12-12 21:42 PST · 停留段与后续入口
 
 [slope (1)–(3)](ray/slope.md) 将显式系数改写为 $C D_X(1)=3(3b-\dot b/2)/(8\pi)+o(W^2)$。整段积分余项只付入端 $W^2$ 和本段 $\int b$。若双迹表为零，接 [record (2)](ray/record.md) 后可直接用 02 [质心环 (1)–(3)](../20261211-ising-c4-02-entropy/beam/annulus.md)，仍缺未加权的质心窄窗控制。若保留正双迹谱，03 [压力 (1)–(2)](../20261211-ising-c4-03-even-channel/ray/pressure.md) 有独立的振子约束，尚未给出跨出固定点邻域后的抵消。完整 C 未证。
