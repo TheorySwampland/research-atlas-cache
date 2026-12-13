@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 17:44 PST · 远环试验与自旋门槛
+
+[beam/shear (1)–(4)](beam/shear.md) 将 10 orbit/rotation (1)、02 isolate/ring 与本端七维远尾合用。设 $U=J[(m^2+p^2)^{-1}]$，$L=MS/(M^2+p^2)$。若一枚长端聚点的 $t^4k_2(t)$ 非常数，则除离散的 $p$ 外，$(M^2+p^2)^{1/2}\Lambda^2U$ 在相应 $\lvert L\rvert=R^{1\pm\epsilon}$ 带上有平方量 $\gg R^{-1-\eta}$，任意超半阶图发散。反过来，超半阶图给剪切按幂趋于常数。未证临界图，也未去掉 02 带权有号流。
+
 ## 2026-12-12 17:29 PST · 一波长窗保留真实比例
 
 [beam/wavelength (1)–(6)](beam/wavelength.md) 加强下条。左磁窗携带定带高频，倾转 $\theta$ 时先预测至一张中间面，留下 $e^{-cR\theta}$ 的二次增益。若 C 失败，任一正角带 $j/R\in S$ 中，$R\int(1+|\lambda|)^{-2d}\,d\mu \gtrsim \int_E h_X(R)^{-4}d\pi$，$0<d<3/2$。$\mu$ 是 t16v field/wedge 的联合谱，$E$ 是固定有限正测度片。尚缺达到该阶的反向小量。
