@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 16:19 PST · 一次逆长度
+
+[wide (1)–(2)](marginal/wide.md) 选 Fourier 支撑离零的窄窗，反向非驻相也给过大的角截断。半阶 $\mathcal J=MS$ 只付 $L^{1/2+\epsilon}$ 及位置小窗的范数，合 02 pencil/feedback (1) 读 $Q$ 的导子，得到 [square (1)、(5)](marginal/square.md)。$E_u[Qp([-t,t])]$ 的指数可严格大于 $1/2$，$Q=\Lambda^2$。无权上盖也已改进，仍未达到磁接触的预期量级。C 未证。
+
 ## 2026-12-12 16:06 PST · 质心附近跨过磁幂
 
 [parabola (1)](marginal/parabola.md) 在旧的三次取样中把剖面换成宽 $R=t^{-1/2}$ 的抛物线，02 isolate/ring (1) 以 $D^{-r}\mathcal J$ 付 $R^{1-r/2+\epsilon}$，$r>1/3$。三次横尾使真长度四次权缺失为 $O(R^{-1+\epsilon})$，于是 $E_u[Q^2 p([-t,t])]\lesssim t^{1/2-\epsilon}$。[offaxis (1)–(2)](marginal/offaxis.md) 用反向零旋转按固定横位置非驻相，$qt\ge q^\epsilon$ 时小角带在同一精度下只读中心。重要限制是逆长度图在测试上，不能直接穿过角投影。下一步试用小角双磁矩阵或单磁接触。C 尚待。
