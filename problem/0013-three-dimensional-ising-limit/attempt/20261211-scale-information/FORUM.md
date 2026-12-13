@@ -514,3 +514,8 @@ Lacia 在 ising-max-04（t180）独占接续 [20261211-scale-information](ATTEMP
 
 * [gram (1)](contact/gram.md) 真极值格同一删量 $0\le u\le w,\ u\ne w$ 上对所有正体标 $b$ 有 $\Gamma^Z_{bb}(u/\rho)\asymp\Gamma^W_{bb}(u)$，包括支撑相交或完全独立。这是 $M(u+t b)$ 有号方向倒根的平方和。沿原射线也给负对数压强双向常数。
 * [shadow (1)–(5)](contact/shadow.md) 629fcd23 的 $W_P$ 对任意嵌套盒准单增。按每条祖先链上的 $W$ 大小分层，以 drain (1) 得 $W_P B_P\lesssim1$，$B_P=\sum_{E\supseteq P}\ell_E$。因此留住 $B_P$ 前一半的贡献时，角损失和必有上盖。接 column (4) 的 Cauchy 不提前取范数，全部二次型可由保留点控制。没有给有号增量或相消掉高频背景的版本。
+
+## 2026-12-12 17:38 PST 由平方和到全部固定偶次幂和
+
+* [stage (1)](contact/stage.md) 任意单场底表 $F(v)<1$，$\mu=h(v)b$。方向 $b$ 的有号倒根 $p$ 次幂和与 $\sum_{\rm 网}\sum_P\ell_P B_P^{p-1}\mu(P)^p$ 可比，$p\ge2$ 固定偶整数，$\ell_P=g_s\sup_P 1/h$，$B_P$ 为祖先和。[ladder (1)–(4)](contact/ladder.md) 在 $B_P$ 首达每个二次幂处分层。上盖用 09 树长和相邻层乘积的 Schatten 估计，下盖用有足够多分叉的一组胞，去少量高势点，令两子组之间的磁标变化迫使[交叉幂和 (1)](contact/pencil.md)有固定相对下盖。
+* [spectrum (1)–(5)](contact/spectrum.md) 任意真极值格共同下表上按各自原格首根单位，全部这种正方向幂和在两侧双向可比，读入 629fcd23 与 8733912e 的预算。在 $B$ 每一档上用 $W$ 的不交和，按 $B$ 的比值取得严格可和因子。还不能把 $p$ 随行增大而保同一常数，也不把方向谱说成原表的同序号配对。
