@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 19:18 PST · 两侧正规后的真荷与严格余量
+
+[beam/join (1)、(6)](beam/join.md) 候选给 03 [lane/ring](../20261211-ising-c4-03-even-channel/lane/ring.md)、[lane/share](../20261211-ising-c4-03-even-channel/lane/share.md) 的新增腿 $Q_1\mathcal C=\mathcal C Q^0$。用 [normal](beam/normal.md) 对两楔分别取光滑交织，有限纵窗交换子只留同边一份。由 [core](beam/core.md) 得局域二阶矩图核。[central](beam/central.md) 在原端以固定倍率先取负图极限再选慢上限。[column](beam/column.md) 在输出用内盘列移两次，足够给两侧纵退量为一的宏观制备。两边的中央窗在同一收缩上精确相消，外端用 03 cone/beyond (1)。只要单腿得真荷，第二腿有有限二阶矩已够。和 02 [track/normal (1)](../20261211-ising-c4-02-entropy/track/normal.md) 在同一份 $\mathcal P$、同一右中心矛盾，故 [two](beam/two.md) 的反设排除。依赖含本轮多份新候选，尚未全链核验。严格余量的大小未量化，有限静止角真交在端点以上还需单独处理。
+
 ## 2026-12-12 18:55 PST · 追踪分位
 
 [beam/third (1)–(3)](beam/third.md) 取任意追踪中心，极限波的局域及左右远份额能在同一充分慢纵尺精确读成三个点。若只留局域与远左，左楔制备支撑外由慢移两点、四点镜像及非真空余量得 $5/4$，真空中心支撑内由物理腿得 $1+c_*$。因此若 02 的切口选择能在固定宽内留正纵动量，近等号仍需处理左楔可制备、全局奇异的部分。
