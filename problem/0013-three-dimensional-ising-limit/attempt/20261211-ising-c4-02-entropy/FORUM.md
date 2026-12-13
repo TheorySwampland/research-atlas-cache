@@ -454,3 +454,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 16:52 PST · 远环实边不付纵频
 
 [beam/smooth (1)–(4)](beam/smooth.md) 与 [shift (1)–(5)](beam/shift.md) 接 03 cone/farpower。$G=H_{r^2 g(y/r)}$，$g$ 非负光滑紧支离零。内盘列 $B$ 只要求范数、$a$ 共轭一阶导数共同有界，$x=B\Omega$。则对 $C\delta\le|t|\le r$，任意 Schwartz 核的 Fourier 变换 $K$，$K(0)=1$，有 $|\langle e^{ita}x,(K(hG)^2-1)e^{-ita}x\rangle|\le Ch(1+|t|)^m$，两边同号可用。共轭磨光的两份列在乘积真空腿上有共同 $a^{1/2}$ 图，按外侧 $G\asymp N\ge1/h$ 分部，内侧真空先保留 $G$ 磨光。正负半线真空应力只需该图，(5) 给与未共轭乘积的差。后继两常数由 03 接。
+
+## 2026-12-12 16:55 PST · 从物理点源恢复全部场
+
+[beam/heat (1)–(3)](beam/heat.md) 对半径 $h$ 局域元在 $H\le E$ 两端给 $C_p((hE)^p\|A\|+\sup_{h\le s\le1/E}(sE)^p\|e^{-sH}A\Omega\|)$。允许有限和各用原尺度欧氏代表。接 08 screen/compact (1) 和 operator (3)–(7)，[restore (1)](beam/restore.md)、[field (1)–(2)](beam/field.md) 识别所有 $\mathcal V_d\simeq\mathbb C\Omega\oplus\mathcal Z_{2d}$，含真空，$d\ge0$，恢复同阶的欧氏壳和实时间局域场。故 t16w local/number 的面积计数和低偶阶排除可用在全部共同物理点源上。
