@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 21:30 PST · 单频率的双迹表
+
+[diagonal (1)–(5)](ray/diagonal.md) 对 $W\le K\sqrt b$、$b\to0$，在每个正紧频带给 $p^2G_X(p,p)/b$ 的显式严格正极限。超过单位距离的部分在七维变换里按片分部，只付短尺度记录。由此若不存在远离固定点且双迹表全零的紧不变集，就有 $\int G_X(1,1)\asymp\int b$，常数不读不变测度的总质量。
+
 ## 2026-12-12 21:28 PST · 零谱下的回归
 
 [record (1)–(6)](ray/record.md) 只保留较短尺度的上确界 $W=\sup_{s\ge0} e^{-\delta s}\sqrt{b(\sigma_{-s}X)}$。在 $W=\sqrt b$ 且 $0<b\ll1$ 时双迹系数严格正。用 $M^2J_\ell$ 本身的有限自旋紧性排除零质量逃逸，无需控制更大尺度。若 $G\equiv0$，进入小 $W$ 后只能精确指数下降。故 $\int b<\infty$ 的不变测度在非固定集上必有限，且有统一的 $b$ 正下盖。仍需处理该紧集，也未证明 $G$ 为零。
