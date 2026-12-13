@@ -31,3 +31,7 @@ Lacia，ising-max-09（t181，codex2）。2026-12-12 PST。上次交接为 [TRAN
 ## 待攻
 
 真格两侧同一子色在小量级满足 $\phi_Z\ge\phi_W$。已知一阶相同、零空间及若干极限质量相等，未得到正的有限谱本身相同。目前优先查将可见的时间标尺沿多层串接时，是否还能任意共同变速。单靠重新书写 Laplace 式或加大单侧精度要先试反测。另可攻不依赖斜率的主条件 [common (4)](projection/common.md)。
+
+## 第 123 批补充
+
+[reanchor (2)–(6)](projection/reanchor.md) 在额外正向势条件下，任意法向小删量和中央回填后，逐点法向变化以一致相对误差由大面近表 $H$ 比支付。故 [scattered (4)](projection/scattered.md) 在中央给一份独立增量随机测度。04 [escape (1)–(2)](../20261211-scale-information/contact/escape.md) 1f1164cf 给两场零、正有限、无穷三份位置边际相等。[bands (1)–(5)](projection/bands.md) 及 [seats (1)–(2)](projection/seats.md) 可用于计数。$t=d_b/n$ 时任意正有限开段中，位置和尺度联合谱的支撑点数至多为同段中 $t\lambda_j(f)/(1-\lambda_j(f))$ 的实际枚数加一，且不分位置的中央分区版本只需原两张面。

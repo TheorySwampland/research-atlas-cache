@@ -536,3 +536,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 ## 用原整数校准体标谱
 
 [deflate (1)、(5)–(6)](projection/deflate.md) 将外表在中央方向的影响拆成一枚秩一项和小迹，已告 04。[reversecount (2)–(5)](projection/reversecount.md) 由同一项的稀有计数读取整份谱移，[visible (2)–(3)](projection/visible.md) 再从同一体标读取。双向的实际涨落见 [twoclock (1)–(2)](projection/twoclock.md)。04 d3bebe0f 已将 calendar (6) 的集中判据双向传递，未证两侧均集中。下步查原层与极细层共用的时间单位是否会排除 dilationtest 的变速。
+
+## 同一实际谱段要为哪些位置付费
+
+[reanchor (2)、(5)](projection/reanchor.md) 先补远处删量再换面，逐位置保住根上法向比。[scattered (4)](projection/scattered.md) 给中央区每个极限一份位置与跳跃尺度的联合谱。[bands (1)–(5)](projection/bands.md) 用 $\ell^2$ 距离一次合并多片，[seats (1)–(2)](projection/seats.md) 得任一固定正段中每个（位置，尺度）支撑对必须有实际排名，全段至多短一枚。接 04 1f1164cf 已有三份位置边际，仍缺有限跳跃的谱强度。下一步查唯一允许缺少的这一枚与整表 Stieltjes 变换的关系。
