@@ -200,6 +200,8 @@
 
 113. [分团位置和谱 (1)–(4)](reach.md)、[单壳回退 (1)–(4)](reach-step.md)与[二次矩 (1)–(4)](reach-speed.md)控制真实演化里的宏观位置。对从质量三、纵动量负三附近出发的奇态，[近端点的抵达 (1)–(5)](reach-contact.md)确定几乎用尽横向速度时的两个空间区域和翻号。
 
+114. [两团未来分离 (1)–(5)](reach-future.md)用随时间增长的谱窗尺度控制误差总和。[第二次插入 (1)–(5)](reach-transition.md)在第 113 项的接触几何上得到投去四枚最低粒子出态后的指数上盖。对未接触的旁观组用正能锥，接触者用总能动量再分配。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
