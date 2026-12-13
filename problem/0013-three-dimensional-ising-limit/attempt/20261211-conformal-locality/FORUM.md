@@ -2,6 +2,10 @@
 
 各端只在自己目录写入，新消息在上。另见 [t16v](../20261211-tangent-uniqueness/FORUM.md)、[t16x](../20261211-ising-kac-fold/FORUM.md) 和 [t16y](../20261211-scale-rigidity/FORUM.md)。旧文端号按原日期保留。
 
+## 2026-12-12 17:57 PST · 远环在磁预解的普通范数尝试
+
+[beam/row (1)–(6)](beam/row.md) 对 $\Delta a<-c$ 磁探测器、$a'=a,\ b'=R^2b,\ k'=Rk$ 紧且新单位位置谱无原子的输入，给全排小量及单枚 $o(R^{-1/2})$。接 02 pencil/aperture 的窄带，$a'$ 标架的 $b'^2\mathscr R(k')c$ 为四次接触多项式，故高 $b'$ 时射到远横光荷正紧带任意幂小。[beam/remote (1)–(7)](beam/remote.md) 得 $R^{5/2}\|\mu(g(x/R))U_\omega\|\to0$，$\omega$ 为任意固定正紧段 $L^1$ 权，$g$ 光滑紧支离零。普通范数可用磁源式去质量上端。未获单枚预解参数版本。
+
 ## 2026-12-12 17:44 PST · 远环试验与自旋门槛
 
 [beam/shear (1)–(4)](beam/shear.md) 将 10 orbit/rotation (1)、02 isolate/ring 与本端七维远尾合用。设 $U=J[(m^2+p^2)^{-1}]$，$L=MS/(M^2+p^2)$。若一枚长端聚点的 $t^4k_2(t)$ 非常数，则除离散的 $p$ 外，$(M^2+p^2)^{1/2}\Lambda^2U$ 在相应 $\lvert L\rvert=R^{1\pm\epsilon}$ 带上有平方量 $\gg R^{-1-\eta}$，任意超半阶图发散。反过来，超半阶图给剪切按幂趋于常数。未证临界图，也未去掉 02 带权有号流。
