@@ -470,3 +470,7 @@ $\mathcal D$ 有界下半连续，恰在整场固定点为零。用 12 嵌套条
 ## 2026-12-12 17:29 PST · 球内磁系数的角阶增长
 
 [beam/disk (1)](beam/disk.md) 以条件方片外端误差和模能量给任意球内读数的外平面低质量首项。[harmonic (1)–(5)](beam/harmonic.md) 给 t16y mirror/spin 的系数在单位球二次空间上的范数界，乘 $2^{j/2} j!$ 后上下仅差多项式。[series (1)–(3)](beam/series.md) 在一枚外磁点上给各角主项及余项的绝对求和，内外半径 $r<R$，复转角条带至少 $|\Im s|<\log(R/r)$。未把角级数解释为反半径展开。
+
+## 2026-12-12 17:33 PST · 同面两环识别
+
+[beam/pulse (1)–(4)](beam/pulse.md)、[inner (1)–(5)](beam/inner.md)、[read (1)–(4)](beam/read.md)、[match (1)–(3)](beam/match.md) 接 03 cone/{parallel,contracted,oddpair}。取退量 $R^\alpha$，**选 $\alpha<\lambda_-<\lambda_+<1$**，$S=R^\lambda$。大切上每个新增腿的固定奇强横波投影，$b$ 系数任意旁腿值，退楔两向读出保证其 $v$ 支在 $R^{\alpha+\epsilon}\ll S$ 内至普通小误差。用磁词法向 $u\mapsto zu$，固定小盘交换子收缩减均值 $C$，配 $\langle x(-\bar z),C x(z)\rangle$。实边 $|z|\asymp(\log S)^{-q}, q<1$ 用偶真空界和共同纵移得严格幂，内点 $z=i$ 两槽相同，故疏松到小环内仍只读内盘。大切新荷固定紧窗上，低能量两份短带给大、小切普通差 $O(r^{2\varepsilon-\eta_1})$，保留旁腿。无须对全体小切先证原 $u$ 交织。
