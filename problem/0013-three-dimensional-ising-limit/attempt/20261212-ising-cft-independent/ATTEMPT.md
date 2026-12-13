@@ -196,6 +196,8 @@
 
 111. [一般有界局域源 (1)–(4)](local-polar.md)、[有限误差的角延拓 (1)–(3)](finite-angle.md)及[定量真空极化 (1)–(4)](polar-cost.md)将三粒子结论推广至任意有界局域算子。制备出的最低粒子有限能窗范数至多为指定三体窄窗范数的固定正幂乘算子范数的余幂，代价随局域半径至多指数增长。
 
+112. [指数谱窗 (1)–(3)](exponential-window.md)给出高斯能动量窗的指数精度空间分离，并把谱所禁止的占用组数上盖提高至指数。[单团倾斜 (1)–(2)](boost-packet.md)与[多团倾斜 (1)–(3)](boost-many.md)得到实时间传播中能量中心失配的指数压低。
+
 ## 研究边界
 
 [题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
