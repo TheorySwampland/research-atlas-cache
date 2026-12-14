@@ -1,13 +1,17 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　用真实条件互信息、变形的相对熵和正反热波检验 RG 运动。
+* **路线**　从真实体压力、局部伸缩信息和后验动量转移研究 RG 方向。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　在所引候选前提下，给定中间整块后原格互信息由面积阶降为侧边长度阶，同一宏观伸缩的两种实现可分别付出体积和接缝代价，仍缺排除非固定运动的符号。
+* **一句话结论**　在所引候选下，有限信息分支固定短端和非热耦合后，临界温度坐标唯一，且有严格单调的圆球量。仍未排除非热运动或无限信息复归。
 
 ## 本轮主结果
 
-[本轮索引、证明与未决问题](work/noiseresult.md)汇集[原格侧边定理](work/noiseedge.md)、[伸缩代价](work/noiseseam.md)与[正反热波](work/fixedcostpair.md)。
+[本轮证明索引与未决问题](work/scatterresult.md)　[热轴单值性](work/scattergraph.md)　[原格双侧压力](work/scatterheat.md)
+
+## 此前的原格条件互信息与正反热波
+
+见[上轮索引](work/noiseresult.md)。
 
 ## 此前的单站尾与二次变形
 
@@ -15,7 +19,7 @@
 
 ## 此前的磁场方向与热交换
 
-[磁场方向、真实伸缩与全阶热交换](work/flowtest.md)给出该轮索引与未决问题。优先见[原格上的双侧方向下界 (5)–(6)](work/flowdirection.md)、[简单周期分支的裸点公式](work/flowpoint.md)、[逐动量耗散](work/flowmode.md)和[全阶热交换证明](work/heatmotionall.md)。尚缺跨尺度的二次累计上界。
+见[磁场方向、真实伸缩与全阶热交换](work/flowtest.md)。
 
 ## 此前的偏置守恒与有效作用
 
