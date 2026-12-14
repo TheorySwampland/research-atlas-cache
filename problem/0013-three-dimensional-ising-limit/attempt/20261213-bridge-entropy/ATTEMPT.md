@@ -1,13 +1,17 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　用局部格应力测量真实伸缩，与磁化引起的逐动量响应对照，并用球面传递研究解析 EFT 的热交换。
+* **路线**　用原格真面上单站剪切的大值概率控制伸缩累计，并研究原格二次变形、真长度单矩和局部有效作用的谱。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　在所引候选前提下，C 失败将迫使原格在同一弱正背景上出现任意多同时增减的方差方向，另已排除所有偶数分组漏掉不可约热交换的可能。
+* **一句话结论**　在所引候选前提下，单站尾判据能检出孤立尺度偏离，任意起点的尾累计极值能测出移动遍历分量的应力迹强度，尚缺使其消失的有号估计。
 
 ## 本轮主结果
 
-[磁场方向、真实伸缩与全阶热交换](work/flowtest.md)给出本轮索引与未决问题。优先见[原格上的双侧方向下界 (5)–(6)](work/flowdirection.md)、[简单周期分支的裸点公式](work/flowpoint.md)、[逐动量耗散](work/flowmode.md)和[全阶热交换证明](work/heatmotionall.md)。尚缺跨尺度的二次累计上界。
+[本轮索引与判断](work/rootresult.md)汇集证明和未决问题。优先见[单站尾判据](work/roottail.md)、[任意起点极值](work/rootmaximum.md)、[真面精确维数](work/rootdimension.md)、[全格对称二次变形](work/rootsymmetric.md)、[真长度单向式](work/reallengthsquare.md)和[局部有效作用的谱](work/modeorderinverse.md)。
+
+## 此前的磁场方向与热交换
+
+[磁场方向、真实伸缩与全阶热交换](work/flowtest.md)给出该轮索引与未决问题。优先见[原格上的双侧方向下界 (5)–(6)](work/flowdirection.md)、[简单周期分支的裸点公式](work/flowpoint.md)、[逐动量耗散](work/flowmode.md)和[全阶热交换证明](work/heatmotionall.md)。尚缺跨尺度的二次累计上界。
 
 ## 此前的偏置守恒与有效作用
 
