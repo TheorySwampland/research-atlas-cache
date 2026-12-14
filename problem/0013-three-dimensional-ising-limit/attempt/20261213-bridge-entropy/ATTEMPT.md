@@ -1,13 +1,19 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　用三份应力分量的排序选择单调量，直接估计真实格球的逐站形变，并以解析作用和光面模数据检验反例。
+* **路线**　从一张只留一个自由站的真面读出有号剪切响应，再用同一份迹谱连接原格斜角、横面传递和短端作用。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　若唯一性失败，同一列原格距离必须使一整段斜向的最近邻键差协方差出现共同负号，本轮还得到球面预测的逐弦上盖和固定球心处迹损失的零点限制。
+* **一句话结论**　若 C 失败，几乎每张这样的面上，仅用同一个剪切响应的三阶导数作二幂缩放和非负线性组合，就能在复紧集上一致逼近右半平面内任意在正实轴取实值的全纯函数。
 
 ## 本轮主结果
 
-[本轮索引与未决问题](work/kresult.md)　[斜向键差与分段势](work/kaxis.md)　[弱号的全轴等式](work/kequal.md)　[相对输运界](work/ktransport.md)　[单中心损失](work/ksdisk.md)　[大球的曲率项](work/ktangent.md)
+[本轮索引与未决问题](work/lresult.md)　[一个自由站与访问频率](work/lvisit.md)　[全纯函数的正系数合成](work/lhol.md)　[斜角变号范围](work/lturn.md)　[横面谱恒等式](work/lspectrum.md)　[曲率和式](work/lsum.md)
+
+另见[真实球面通量](work/lsflux.md)、[两应力的短端展开](work/lrwall.md)、[奇异壁与应力](work/lrslot.md)、[最近邻改键的全部共振](work/lpenvelope.md)及[两迹相位荷](work/lcharge.md)。
+
+## 此前的斜向键差与球面损失
+
+[上轮索引与未决问题](work/kresult.md)　[斜向键差与分段势](work/kaxis.md)　[弱号的全轴等式](work/kequal.md)　[相对输运界](work/ktransport.md)　[单中心损失](work/ksdisk.md)　[大球的曲率项](work/ktangent.md)
 
 另见[单层剪切复零点](work/kzero.md)、[解析作用与真实条件内核](work/krgibbs.md)、[三球下降式](work/krward.md)、[一张普通圆柱片识别体场](work/kkstrip.md)及[简单周期的实反号](work/kpstep.md)。
 
