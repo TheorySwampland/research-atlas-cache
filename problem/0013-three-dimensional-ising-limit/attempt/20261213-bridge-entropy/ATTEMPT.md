@@ -1,13 +1,17 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　用有号键的实场比较、自由边界恢复和两次折叠控制直扭线，沿用解析 EFT 研究补温后的体尺度方向。
+* **路线**　用镜像占据表识别磁观测，在原格上比较任意子集的翻片与整轴平移，结合解析 EFT 追踪补温后的体流动。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　体磁切线唯一决定自由域和扭线磁场，弱偶线扰动沿尺度消失，伸缩固定的体端携带具有离散谱的共形扭线，尚缺体流动的方向估计。
+* **一句话结论**　直扭线的原格偶传递指数达到任意小损失的二，伸缩固定体端的扭线最低奇态恰为相关半角双重态，最低非常数偶态恰为位移双重态，体唯一性仍未闭合。
 
 ## 本轮主结果
 
-[本轮索引与未决问题](work/gresult.md)　[有号实场差](work/gsigned.md)　[原格线扰动稳定性](work/gweak.md)　[扭线最低维数](work/gforce.md)　[补温后双尺度比较](work/grstability.md)
+[本轮索引与未决问题](work/hresult.md)　[原格传递](work/hlattice.md)　[粗糙管稳定](work/htube.md)　[偶谱重数](work/hrank.md)　[实线源](work/hsource.md)　[真热荷总和式](work/hrcharge.md)
+
+## 此前的扭线和体热法向
+
+[上轮索引与未决问题](work/gresult.md)　[有号实场差](work/gsigned.md)　[原格线扰动稳定性](work/gweak.md)　[扭线最低维数](work/gforce.md)　[补温后双尺度比较](work/grstability.md)
 
 ## 此前的扭线和正壁前沿
 
