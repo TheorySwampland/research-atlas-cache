@@ -1,13 +1,17 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　从正壁磁响应的复高度延拓构造伸缩单调量，用双壁谱和原格全阶连通核检验取等条件。
+* **路线**　检验正壁前沿单调量的取等条件，分离根磁幅和体流动，用折叠与应力构造绕线反号的缺陷。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　得到一份沿实际伸缩流非增的高频衰减量及其精确总量式，尚未证明取等会迫使整场固定。
+* **一句话结论**　正壁前沿单调量恒为一，另得到扭线的连续旋转、对径一阶零点与严格磁衰减，尚缺体尺度方向。
 
 ## 本轮主结果
 
-[本轮索引与未决问题](work/eresult.md)　[伸缩单调量](work/edirection.md)　[原格全阶](work/eytree.md)　[双壁谱底](work/emass.md)
+[本轮索引与未决问题](work/fresult.md)　[扭线角比较](work/ftorder.md)　[根磁幅](work/ftdrift.md)
+
+## 此前的正壁磁响应与磁连通函数
+
+见[上轮索引](work/eresult.md)。
 
 ## 此前的正壁位移与原格四点
 
