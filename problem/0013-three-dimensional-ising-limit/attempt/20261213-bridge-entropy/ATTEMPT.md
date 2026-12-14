@@ -1,13 +1,46 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　从真实升温格建立全阶磁热 EFT，按真实协方差反演磁化，确定限制梯度展开的中间态。回到临界格检验消热剪切与非固定 RG 轨道。
+* **路线**　用原格真面上单站剪切的大值概率控制伸缩累计，并研究原格二次变形、真长度单矩和局部有效作用的谱。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　严格升温连续场的有限能量有效作用在整个实对偶空间解析，任意阶连通磁顶角的轴向解析边界由奇数分组精确决定，但仍缺迫使消热剪切衰减的跨温度不等式。
+* **一句话结论**　在所引候选前提下，单站尾判据能检出孤立尺度偏离，任意起点的尾累计极值能测出移动遍历分量的应力迹强度，尚缺使其消失的有号估计。
 
 ## 本轮主结果
 
-[研究入口与未决问题](work/eft.md)列出本轮四条证明线。优先读以下结果。
+[本轮索引与判断](work/rootresult.md)汇集证明和未决问题。优先见[单站尾判据](work/roottail.md)、[任意起点极值](work/rootmaximum.md)、[真面精确维数](work/rootdimension.md)、[全格对称二次变形](work/rootsymmetric.md)、[真长度单向式](work/reallengthsquare.md)和[局部有效作用的谱](work/modeorderinverse.md)。
+
+## 此前的磁场方向与热交换
+
+[磁场方向、真实伸缩与全阶热交换](work/flowtest.md)给出该轮索引与未决问题。优先见[原格上的双侧方向下界 (5)–(6)](work/flowdirection.md)、[简单周期分支的裸点公式](work/flowpoint.md)、[逐动量耗散](work/flowmode.md)和[全阶热交换证明](work/heatmotionall.md)。尚缺跨尺度的二次累计上界。
+
+## 此前的偏置守恒与有效作用
+
+[过零磁层、偏置守恒与有效作用的梯度展开](work/bias.md)为本轮证明索引及未决问题。
+
+* **唯一性。** [单截面导数 (2)、(6)](work/coneupperwave.md)把整段增量改进到逐截面估计，尚缺反向上界。在简单周期假设下，[补温相位微分 (1)–(2)](work/periodictrace.md)精确给出一枚固定局部格扰动产生应力迹的系数，尚不能证明该系数消失。
+* **解析 EFT。** [任意光滑磁化的二阶梯度项](work/analyticgradient.md)允许变号。[非零平台全阶展开](work/analytictower.md)及[大幅延拓](work/analyticpatch.md)给出 Gevrey 轮廓指数小的截断误差。指定磁源横截过零时，首个压力损失改由[零集面积分](work/rampsurface.md)控制。
+* **跨尺度观测。** [偏置守恒 (1)–(5)](work/biasbalance.md)证明远端亏损必有有限距离的严格补偿。同一压力泛函的[长波极限](work/biaslimit.md)读取梯度自由能，[远端响应](work/biasrecover.md)则恢复全部零场磁律。
+
+## 此前的全局作用与磁投影
+
+[全局有效作用、磁投影的整密度与径向导数](work/action.md)是本轮证明索引，列出全部新增推导与未决问题。
+
+* **解析 EFT。** [全局增长律 (2)](work/actioncost.md)控制每枚实际切线上任意实磁化的有效作用。[大磁化首项 (1)](work/actionlimit.md)确定精确局域系数，未假设伸缩不变。
+* **磁场分布。** [虚轴衰减 (1)](work/fouriercost.md)用同一有号源的实压力控制特征函数。[给定外部后的密度](work/conditionaldensity.md)在内部限制线性无关时几乎必然处处实正且有整延拓。[统一下界](work/uniformdensity.md)还允许无条件的正交单位探针和切线一起变化。
+* **唯一性。** [一次径向导数 (2)](work/pwavesign.md)在充分大的固定偶阶、几乎每个单一非例外构型上只缺单侧估计，尚无显式阶数门槛。另一条路由[截锥增量 (1)](work/rgplus.md)将所需的统一上界放宽至沿一个无穷序列的 $O(T^{-1/4})$。两处估计都未取得。[稀疏改键](work/cyclebond.md)只在简单周期假设下适用。
+
+## 此前的临界动量 EFT
+
+[临界 EFT 证明索引与未决问题](work/criticaleft.md)列出本轮推导和各自的适用范围。
+
+* **C 的单个读数。** [固定分量 (1)–(3)](work/onecomponent.md) 在题定临界零场的无限格上只用同一构型的四点一、二阶动量导数和一个二点谱值。若 C 失败，有共同的二幂子列使该读数几乎处处趋于非零。若 C 成立，在每个非例外紧片上一致趋零。[逐点维数消元](work/onejet.md) 用单磁软奇性排除伪解，无需拟合磁维数。
+* **临界 EFT。** [全空间勒让德反演](work/criticalfredholm.md)及[一致解析性](work/criticalprofile.md)适用于有限方差的有号磁源。[原格谱下界](work/latticecone.md)给出[全阶非例外动量解析性](work/criticalmomentum.md)。[单通道分解](work/criticalchannel.md)和[真实反演](work/criticalvertex.md)区分磁首项的抵消与热交换的保留。[三维逐级谱](work/bulkspectrum.md)把四点顶角的红外热响应与伸缩后场的高频特征值联系起来。
+* **控制流动方向。** 软热通道有严格的径向符号，尚不能控制硬动量的反对称导数组合。另有[磁轴补偿](work/fieldward.md)。如果存在移动遍历概率且低标量只有热与单重率三方向，则[临界面真解析](work/analyticphase.md)，[任意弱正铁磁装饰](work/phaseforge.md)经调温能连续改变相位。此为条件分支，未排除周期。
+* **面缺陷。** [增强面的选相](work/planesign.md)覆盖每一正增强量。[硬壁极限](work/orderedwall.md)给出两侧体场共用一个符号的条件独立极限。
+
+## 此前的严格升温 EFT
+
+[研究入口与未决问题](work/eft.md)列出严格升温的四条证明线。
 
 * **EFT 解析性。** [全局勒让德对偶 (1)](work/eftonto.md) 及[无动量截断的顶角 (1)](work/eftvertex.md) 给出真实磁化的可逆性和逐腿方差归一后的统一阶乘界。另有[磁热联合复盘](work/hotcomplex.md)与[真实应力尺度上的剪切](work/hotstress.md)。热侧结论统一于严格正的热参数紧段。
 * **解析边界。** [轴向管域 (1)–(2)](work/eftchannel.md) 给出所有奇数子集的精确质量阈值。故一张单频磁源在 $2n$ 阶的波数半径分别为奇 $n$ 时的 $m/n$ 和偶 $n$ 时的 $m/(n-1)$。[全阶相加](work/eftwave.md)通常只剩 Gevrey 一阶的梯度展开。这里的奇点结论针对连通核。
