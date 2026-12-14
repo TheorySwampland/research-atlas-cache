@@ -17,7 +17,7 @@ $$
         Y_R=S_R/\sqrt{\operatorname{Var} S_R(p)}
 $$
 
-的 $Y_{R_j}$ 在全部混合矩下有欧氏不变的极限，且有四枚测试的四阶累积量非零。$R^{-5/2}$ 在商中精确抵消。核验范围见 research-release `b98cecb9` 的 [定理 2.1–2.2 对照，第 195–207 项](../../../../../research-release/paper/ising/material/ising-lean/INDEX.md)，特别是 [同一列](../../../../../research-release/paper/ising/material/ising-lean/positive/PositiveFourth/Common.lean) 与 [四窗](../../../../../research-release/paper/ising/material/ising-lean/positive/PositiveFourth/Separation.lean)。下文只沿这条列用连续极限。
+的 $Y_{R_j}$ 在全部混合矩下有欧氏不变的极限，且有四枚测试的四阶累积量非零。$R^{-5/2}$ 在商中精确抵消。核验范围见 research-release `b98cecb9` 的 [定理 2.1–2.2 对照，第 195–207 项](https://github.com/ACACIA0047/research-release/blob/b98cecb923375d19c3c65adbbb14f372897bf8ae/paper/ising/material/ising-lean/INDEX.md)，特别是 [同一列](https://github.com/ACACIA0047/research-release/blob/b98cecb923375d19c3c65adbbb14f372897bf8ae/paper/ising/material/ising-lean/positive/PositiveFourth/Common.lean) 与 [四窗](https://github.com/ACACIA0047/research-release/blob/b98cecb923375d19c3c65adbbb14f372897bf8ae/paper/ising/material/ising-lean/positive/PositiveFourth/Separation.lean)。下文只沿这条列用连续极限。
 
 ## 用轴上的极限夹住旋转不变的谱
 

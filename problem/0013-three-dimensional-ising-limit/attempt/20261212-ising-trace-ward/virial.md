@@ -103,5 +103,5 @@ $$
 [diff]: ../20261211-conformal-locality/fold/difference.md
 [cell]: cell.md
 [upper]: ../20261211-tangent-uniqueness/rigidity/upper.md
-[ratio]: ../../../../../research-release/paper/ising/en/tex/en/inverse.tex
+[ratio]: https://github.com/ACACIA0047/research-release/blob/b98cecb923375d19c3c65adbbb14f372897bf8ae/paper/ising/en/tex/en/inverse.tex
 [base]: ../20261211-conformal-locality/field/base.md

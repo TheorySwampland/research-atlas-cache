@@ -97,4 +97,4 @@ $$
 [local]: local.md
 [virial]: virial.md
 [cell]: cell.md
-[ratio]: ../../../../../research-release/paper/ising/en/tex/en/inverse.tex
+[ratio]: https://github.com/ACACIA0047/research-release/blob/b98cecb923375d19c3c65adbbb14f372897bf8ae/paper/ising/en/tex/en/inverse.tex
