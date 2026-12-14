@@ -1,13 +1,17 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　用球面条件律拼接奇异作用，以平面磁迹的两倍率亲和度研究 RG 方向。
+* **路线**　用真平面的尺度似然和法向应力矩追踪 RG 方向，以升温侧的 Yang–Lee 边缘控制解析 EFT。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　在所引候选下，固定短端的热轴单值性和严格尺度方向推进至迹首能量小于二，仍缺固定点附近的统一控制。
+* **一句话结论**　真平面给出严格的尺度增量，逼近固定端时损失的信号却可变成独立白噪声，升温侧另得边缘奇性和动量带的定量界。
 
 ## 本轮主结果
 
-[索引与未决处](work/wallresult.md)　[尺度方向](work/walldirection.md)　[奇异作用](work/wallsew.md)　[热轴单值性](work/wallaxis.md)
+[本轮索引与未决问题](work/irresult.md)　[真面尺度方向](work/irheight.md)　[端点白噪声](work/irroundwhite.md)　[边缘奇性](work/iredgeweight.md)　[解析 EFT](work/iredgeband.md)
+
+## 此前的球面作用与尺度方向
+
+见[上轮索引](work/wallresult.md)、[平行面片](work/walldirection.md)、[奇异作用](work/wallsew.md)和[热轴单值性](work/wallaxis.md)。
 
 ## 此前的临界温度轴与尺度方向
 
