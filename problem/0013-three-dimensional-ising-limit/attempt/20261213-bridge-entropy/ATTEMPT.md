@@ -1,13 +1,19 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　用镜像占据表识别磁观测，在原格上比较任意子集的翻片与整轴平移，结合解析 EFT 追踪补温后的体流动。
+* **路线**　用球面磁词的法向关系比较双磁、磁热短弦，以应力守恒排除非固定端的传递等号，再在原格三层球壳上比较相邻两步的预测损失。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　直扭线的原格偶传递指数达到任意小损失的二，伸缩固定体端的扭线最低奇态恰为相关半角双重态，最低非常数偶态恰为位移双重态，体唯一性仍未闭合。
+* **一句话结论**　去热商只需一个倍率的非严格上界即可推出 C，另得到直接控制应力迹的逐尺度不等式，尚缺对真实原格三壳误差的控制。
 
 ## 本轮主结果
 
-[本轮索引与未决问题](work/hresult.md)　[原格传递](work/hlattice.md)　[粗糙管稳定](work/htube.md)　[偶谱重数](work/hrank.md)　[实线源](work/hsource.md)　[真热荷总和式](work/hrcharge.md)
+[本轮索引与未决问题](work/iresult.md)　[逐尺度方向](work/idirection.md)　[单倍率两壳判据](work/istep.md)　[三壳等号](work/iconvex.md)　[局部平移排除](work/islocal.md)　[混合曲率](work/icross.md)
+
+另见[直扭线形状导数](work/ilshape.md)、[平面单源识别](work/ikbit.md)、[三球压差](work/irbudget.md)与[补温压力解析性](work/ijpressure.md)。
+
+## 此前的扭线和真热荷
+
+[上轮索引与未决问题](work/hresult.md)　[原格传递](work/hlattice.md)　[粗糙管稳定](work/htube.md)　[偶谱重数](work/hrank.md)　[实线源](work/hsource.md)　[真热荷总和式](work/hrcharge.md)
 
 ## 此前的扭线和体热法向
 
