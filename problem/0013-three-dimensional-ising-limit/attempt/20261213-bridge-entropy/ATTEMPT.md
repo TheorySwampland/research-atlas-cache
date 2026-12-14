@@ -1,13 +1,19 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　用球面磁词的法向关系比较双磁、磁热短弦，以应力守恒排除非固定端的传递等号，再在原格三层球壳上比较相邻两步的预测损失。
+* **路线**　从曲面主曲率之差恢复加速面内的完整体观测，用解析作用研究三球压差的方向，并在临界格上分解三壳预测的二阶损失。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　去热商只需一个倍率的非严格上界即可推出 C，另得到直接控制应力迹的逐尺度不等式，尚缺对真实原格三壳误差的控制。
+* **一句话结论**　任意实际切线的零厚度加速面能生成三维双锥代数，带固定短端且最高作用能量低于二的分支上得到修正三球压差的局部严格下降，原格远距离双站项仍未定号。
 
 ## 本轮主结果
 
-[本轮索引与未决问题](work/iresult.md)　[逐尺度方向](work/idirection.md)　[单倍率两壳判据](work/istep.md)　[三壳等号](work/iconvex.md)　[局部平移排除](work/islocal.md)　[混合曲率](work/icross.md)
+[本轮索引与未决问题](work/jresult.md)　[加速面与三维双锥](work/jlocal.md)　[两种加速度恢复物理平移](work/jkshift.md)　[非脐曲面](work/jsurface.md)　[修正压差的下降式](work/jgradient.md)　[原格长弦公式](work/jsnoise.md)
+
+另见[逐边微分](work/jledge.md)和[周期分支的复零点](work/jjzero.md)。
+
+## 此前的三壳方向与球面曲率
+
+[上轮索引与未决问题](work/iresult.md)　[逐尺度方向](work/idirection.md)　[单倍率两壳判据](work/istep.md)　[三壳等号](work/iconvex.md)　[局部平移排除](work/islocal.md)　[混合曲率](work/icross.md)
 
 另见[直扭线形状导数](work/ilshape.md)、[平面单源识别](work/ikbit.md)、[三球压差](work/irbudget.md)与[补温压力解析性](work/ijpressure.md)。
 
