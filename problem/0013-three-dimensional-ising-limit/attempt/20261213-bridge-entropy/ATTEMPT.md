@@ -1,13 +1,17 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　从真实体压力、局部伸缩信息和后验动量转移研究 RG 方向。
+* **路线**　用球面条件律拼接奇异作用，以平面磁迹的两倍率亲和度研究 RG 方向。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　在所引候选下，有限信息分支固定短端和非热耦合后，临界温度坐标唯一，且有严格单调的圆球量。仍未排除非热运动或无限信息复归。
+* **一句话结论**　在所引候选下，固定短端的热轴单值性和严格尺度方向推进至迹首能量小于二，仍缺固定点附近的统一控制。
 
 ## 本轮主结果
 
-[本轮证明索引与未决问题](work/scatterresult.md)　[热轴单值性](work/scattergraph.md)　[原格双侧压力](work/scatterheat.md)
+[索引与未决处](work/wallresult.md)　[尺度方向](work/walldirection.md)　[奇异作用](work/wallsew.md)　[热轴单值性](work/wallaxis.md)
+
+## 此前的临界温度轴与尺度方向
+
+见[上轮索引](work/scatterresult.md)。
 
 ## 此前的原格条件互信息与正反热波
 
