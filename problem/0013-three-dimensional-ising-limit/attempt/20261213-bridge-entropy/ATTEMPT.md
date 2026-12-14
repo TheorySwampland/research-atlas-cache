@@ -1,13 +1,22 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　从真实升温格建立全阶磁热 EFT，按真实协方差反演磁化，确定限制梯度展开的中间态。回到临界格检验消热剪切与非固定 RG 轨道。
+* **路线**　从原格整面传递谱建立临界 EFT 的动量解析性，分离热与磁的软奇性，再用真实四点的共形生成元检验尺度流动。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　严格升温连续场的有限能量有效作用在整个实对偶空间解析，任意阶连通磁顶角的轴向解析边界由奇数分组精确决定，但仍缺迫使消热剪切衰减的跨温度不等式。
+* **一句话结论**　在所引候选前提下，精确临界零场的非例外动量上有解析 EFT，C 等价于几乎任一单独四动量构型的一项实读数沿二幂趋零，尚缺该读数的衰减估计。
 
 ## 本轮主结果
 
-[研究入口与未决问题](work/eft.md)列出本轮四条证明线。优先读以下结果。
+[临界 EFT 证明索引与未决问题](work/criticaleft.md)列出本轮推导和各自的适用范围。
+
+* **C 的单个读数。** [固定分量 (1)–(3)](work/onecomponent.md) 在题定临界零场的无限格上只用同一构型的四点一、二阶动量导数和一个二点谱值。若 C 失败，有共同的二幂子列使该读数几乎处处趋于非零。若 C 成立，在每个非例外紧片上一致趋零。[逐点维数消元](work/onejet.md) 用单磁软奇性排除伪解，无需拟合磁维数。
+* **临界 EFT。** [全空间勒让德反演](work/criticalfredholm.md)及[一致解析性](work/criticalprofile.md)适用于有限方差的有号磁源。[原格谱下界](work/latticecone.md)给出[全阶非例外动量解析性](work/criticalmomentum.md)。[单通道分解](work/criticalchannel.md)和[真实反演](work/criticalvertex.md)区分磁首项的抵消与热交换的保留。[三维逐级谱](work/bulkspectrum.md)把四点顶角的红外热响应与伸缩后场的高频特征值联系起来。
+* **控制流动方向。** 软热通道有严格的径向符号，尚不能控制硬动量的反对称导数组合。另有[磁轴补偿](work/fieldward.md)。如果存在移动遍历概率且低标量只有热与单重率三方向，则[临界面真解析](work/analyticphase.md)，[任意弱正铁磁装饰](work/phaseforge.md)经调温能连续改变相位。此为条件分支，未排除周期。
+* **面缺陷。** [增强面的选相](work/planesign.md)覆盖每一正增强量。[硬壁极限](work/orderedwall.md)给出两侧体场共用一个符号的条件独立极限。
+
+## 此前的严格升温 EFT
+
+[研究入口与未决问题](work/eft.md)列出严格升温的四条证明线。
 
 * **EFT 解析性。** [全局勒让德对偶 (1)](work/eftonto.md) 及[无动量截断的顶角 (1)](work/eftvertex.md) 给出真实磁化的可逆性和逐腿方差归一后的统一阶乘界。另有[磁热联合复盘](work/hotcomplex.md)与[真实应力尺度上的剪切](work/hotstress.md)。热侧结论统一于严格正的热参数紧段。
 * **解析边界。** [轴向管域 (1)–(2)](work/eftchannel.md) 给出所有奇数子集的精确质量阈值。故一张单频磁源在 $2n$ 阶的波数半径分别为奇 $n$ 时的 $m/n$ 和偶 $n$ 时的 $m/(n-1)$。[全阶相加](work/eftwave.md)通常只剩 Gevrey 一阶的梯度展开。这里的奇点结论针对连通核。
