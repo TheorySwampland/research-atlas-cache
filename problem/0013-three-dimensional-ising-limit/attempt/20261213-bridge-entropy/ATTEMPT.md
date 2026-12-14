@@ -1,13 +1,17 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　用原格真面上单站剪切的大值概率控制伸缩累计，并研究原格二次变形、真长度单矩和局部有效作用的谱。
+* **路线**　用真实条件互信息、变形的相对熵和正反热波检验 RG 运动。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　在所引候选前提下，单站尾判据能检出孤立尺度偏离，任意起点的尾累计极值能测出移动遍历分量的应力迹强度，尚缺使其消失的有号估计。
+* **一句话结论**　在所引候选前提下，给定中间整块后原格互信息由面积阶降为侧边长度阶，同一宏观伸缩的两种实现可分别付出体积和接缝代价，仍缺排除非固定运动的符号。
 
 ## 本轮主结果
 
-[本轮索引与判断](work/rootresult.md)汇集证明和未决问题。优先见[单站尾判据](work/roottail.md)、[任意起点极值](work/rootmaximum.md)、[真面精确维数](work/rootdimension.md)、[全格对称二次变形](work/rootsymmetric.md)、[真长度单向式](work/reallengthsquare.md)和[局部有效作用的谱](work/modeorderinverse.md)。
+[本轮索引、证明与未决问题](work/noiseresult.md)汇集[原格侧边定理](work/noiseedge.md)、[伸缩代价](work/noiseseam.md)与[正反热波](work/fixedcostpair.md)。
+
+## 此前的单站尾与二次变形
+
+见[上轮索引与判断](work/rootresult.md)。
 
 ## 此前的磁场方向与热交换
 
