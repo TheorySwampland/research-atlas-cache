@@ -1,13 +1,19 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
 * **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
-* **路线**　从曲面主曲率之差恢复加速面内的完整体观测，用解析作用研究三球压差的方向，并在临界格上分解三壳预测的二阶损失。
+* **路线**　用三份应力分量的排序选择单调量，直接估计真实格球的逐站形变，并以解析作用和光面模数据检验反例。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
-* **一句话结论**　任意实际切线的零厚度加速面能生成三维双锥代数，带固定短端且最高作用能量低于二的分支上得到修正三球压差的局部严格下降，原格远距离双站项仍未定号。
+* **一句话结论**　若唯一性失败，同一列原格距离必须使一整段斜向的最近邻键差协方差出现共同负号，本轮还得到球面预测的逐弦上盖和固定球心处迹损失的零点限制。
 
 ## 本轮主结果
 
-[本轮索引与未决问题](work/jresult.md)　[加速面与三维双锥](work/jlocal.md)　[两种加速度恢复物理平移](work/jkshift.md)　[非脐曲面](work/jsurface.md)　[修正压差的下降式](work/jgradient.md)　[原格长弦公式](work/jsnoise.md)
+[本轮索引与未决问题](work/kresult.md)　[斜向键差与分段势](work/kaxis.md)　[弱号的全轴等式](work/kequal.md)　[相对输运界](work/ktransport.md)　[单中心损失](work/ksdisk.md)　[大球的曲率项](work/ktangent.md)
+
+另见[单层剪切复零点](work/kzero.md)、[解析作用与真实条件内核](work/krgibbs.md)、[三球下降式](work/krward.md)、[一张普通圆柱片识别体场](work/kkstrip.md)及[简单周期的实反号](work/kpstep.md)。
+
+## 此前的加速面与曲率压差
+
+[上轮索引与未决问题](work/jresult.md)　[加速面与三维双锥](work/jlocal.md)　[两种加速度恢复物理平移](work/jkshift.md)　[非脐曲面](work/jsurface.md)　[修正压差的下降式](work/jgradient.md)　[原格长弦公式](work/jsnoise.md)
 
 另见[逐边微分](work/jledge.md)和[周期分支的复零点](work/jjzero.md)。
 
