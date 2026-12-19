@@ -15,6 +15,8 @@ $$
 * **中间带。** 在欧氏时间 $-s,t$ 切开，中心为零时，$s,t\ge d>0$。对纯磁外部词，严格时间序下的 $B_r(e,f)$ 有一个在原磁场空间上有界的夹心算子 $A_r(e,f;s,t)$ 实现。设其范数在两方向、两间隔和中心上一致趋零。所用输入可拆成[正间隔识别](../20261211-ising-c4-08-even-spectrum/operator.md#L21-L45)以及[固定间隔的差估计](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/7140766f883e8b91f0857799bc2ab284e5e277bc/research/stress-tensor-lean/output/StressTensor/IsingIII/OPE/Buffered/Main.lean)。外端仍处在间隔以外。这里的范数是原磁 Hilbert 空间上的算子范数，不能只给每对固定磁词的逐点数值极限。
 * **换向。** 使用联合场在分离欧氏点上的连续 Schwinger 值，约定不同时间方向给同一组值，分量按 Wick 指标的旋转变换。这是从严格时间序推到全部分离点时所用的解析延拓输入。若只取单一谱管而尚未给出跨序相容性，则先保留该管内的结论。下文不把待证的 OPE 或外部场的共形变换律当作输入。
 
+换向的解析依据见[联合局域场稿](../20261220-stress-local-ope/proof.md#L351-L410)。[小角度论证](tilt.md)给出只使用一次小推进和相邻交换的版本。它与下文的两次向量延拓处理不同的问题。
+
 ## 两次按向量延拓
 
 先令所有点的时间投影严格互异，外点在两切口之外。把某个正时间切口以后的有序词 $R$ 看成 Hilbert 空间向量 $r_R$，切口以前的有序词 $L$ 给出 $\ell_L$。左侧取反序、伴随及时反射，内积对第二槽线性，含真空的空词予以保留。这里仅对正虚时有序点定义向量，实时间单点算子不需要存在。
@@ -59,4 +61,4 @@ $$
 
 ## 形式化边界
 
-原磁 GNS 上的算子估计解决了中间带的大小。要把结论登记为一般场命题，仍须在同一空间提供联合词的切口配对、两侧磁点词的总性、同一阻尼型对纯磁词的 Wick 识别，以及联合场跨时间方向的相容性。这四项中任何一项若只对 $\sigma,T$ 写出，都应按实际范围标记。这一论证没有给一般无界局域场构造几何共形导数。
+原磁 GNS 上的算子估计解决了中间带的大小。一般联合场已有[单切面内积](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/cd47b729dc10ccd78f758303ab983cc2137a649a/research/stress-tensor-lean/output/StressTensor/IsingIII/OPE/Buffered/Tube/Point.lean#L80)和[强边值](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/cd47b729dc10ccd78f758303ab983cc2137a649a/research/stress-tensor-lean/output/StressTensor/IsingIII/OPE/Buffered/Tube/Boundary.lean#L92)。要得到完整结论，还须在同一空间把它们与两侧磁点词的总性、同一阻尼型对纯磁词的 Wick 识别和跨排序相容性接在一起。一般局域场的[几何弱导数](ward.md)是另一项工作。
