@@ -16,7 +16,7 @@ $$
 
 强形式为非空时，其开集上的六层维数由欧拉数确定且均为全系数空间的最小值。各次微分秩这时固定，所以可对上同调丛使用秩开性。对同时包含核和商的条件，也可以把核的定义方程和商掉的列一起计入矩阵，使用[原始矩阵的开性论证](chain.md)，将其中的五次微分换成七次。新增的一次或多次形式均是自由参数。每一组有限非空开条件只要在同一全参数空间中，就能取交，不要求所有特化见证相同。
 
-$23$ 维强形式的出处是作者合作仓 `f429890f86e15b07b2a4dec3ac01ee1cbb96920c` 中的[冻结第 10 项](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/input/acacia-fixed/output/RESULT.md#L136-L153)，该文件 SHA-256 为 `48ecab85b0b302453234ae8cb3f8db4553f826b43cf635bc2307a4f3c1528d8e`。它记录对 $E^8$ 的 $490291$ 阶主子式及独立重建审阅，余下 $23$ 维恰为入射边界，和已知更低次消失相交得强支撑 $[9,14]$。[同分支第 138 项](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/output/RESULT.md#L2535-L2539) 另给一个证明。这里采用第 10 项已复核结论，未重放旧的大证书。第 10 项是私有仓历史，可从本机 `TopicRef/syk-r-concentration` 按上述提交读取。
+$23$ 维强形式的出处是作者合作仓 `f429890f86e15b07b2a4dec3ac01ee1cbb96920c` 中的[冻结第 10 项](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/input/acacia-fixed/output/RESULT.md#L136-L153)，该文件 SHA-256 为 `48ecab85b0b302453234ae8cb3f8db4553f826b43cf635bc2307a4f3c1528d8e`。它记录对 $E^8$ 的 $490291$ 阶主子式及独立重建审阅，余下 $23$ 维恰为入射边界，和已知更低次消失相交得强支撑 $[9,14]$。[同分支第 138 项](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/output/RESULT.md#L2535-L2539) 另给一个证明。这里采用第 10 项已复核结论，未重放旧的大证书。第 10 项是私有仓历史，可从本机 `TopicRef/syk-r-concentration--research--chimingchang` 按上述提交读取。
 
 ## 十七维与二十三维的拼接
 

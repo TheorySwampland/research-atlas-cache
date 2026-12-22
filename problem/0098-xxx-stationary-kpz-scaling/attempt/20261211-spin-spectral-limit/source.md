@@ -4,7 +4,7 @@
 
 ## 依据
 
-* [官方题面](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/98-xxx-stationary-kpz-scaling.md) 取官方仓 main 的 HEAD，git ls-remote 与本机 TopicRef/theoretical-physics-research-atlas 的提交均为 a722fedb9ed234a86b93970e30ffcc32a6a0c9f5（2026-11-16）。此路径最后改动为 eb4ebec9ae173e165f84626d1c5d55e6ce439015（2026-10-23）。在固定提交中查 #98 相关记录，并搜仓内公开 issue 和 PR 的标题、正文、评论中的 98 或 XXX、stationary KPZ，未发现改变题意的勘误。
+* [官方题面](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/98-xxx-stationary-kpz-scaling.md) 取官方仓 main 的 HEAD，git ls-remote 与本机 TopicRef/theoretical-physics--problem-atlas--chimingchang 的提交均为 a722fedb9ed234a86b93970e30ffcc32a6a0c9f5（2026-11-16）。此路径最后改动为 eb4ebec9ae173e165f84626d1c5d55e6ce439015（2026-10-23）。在固定提交中查 #98 相关记录，并搜仓内公开 issue 和 PR 的标题、正文、评论中的 98 或 XXX、stationary KPZ，未发现改变题意的勘误。
 * [本机题面](../../problem.md) 与官方 git 对象内容逐字节相同，SHA-256 为 fde951b00335e811a01270925465392119bc8ef0c546d1c3165a3c4a741d0173。旧单元引 4d6e859aab4cba3611afec312d6fb643a829ba1d，comparator 引 c239c9dc470205da00724fa3d3b5600855714993。两份副本在第 3、7、109 行把相对链接改为固定提交链接，数学内容无差异。
 * [Comparator](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0098-xxx-stationary-kpz-scaling) 的状态为 Drafted，2026-11-26 两次 pass 审查的是陈述，第二次指纹 14043d5f24238474。周期链长 n+3，每键为 $\mathrm{Swap}/2-I/4$，全空间迹除以 $2^{n+3}$。Challenge.lean 有未证目标，额外显式列出热力学极限、逐时空间绝对可和与平稳剖面的解析数据。这里以官方数学陈述为准。
 * 在 $\tau$ 为自旋 $1/2$ 无限链的无穷温乘积归一迹、$\alpha_t(A)=e^{itH}Ae^{-itH}$ 为局域相互作用确定的动力学的记号下，先固定 $x,t$ 取周期环长趋于无穷，再检验 $F_x(t)=4\tau(\alpha_t(S_x^z)S_0^z)$。不用有界的全链哈密顿量，也不投影到总磁化为零的子空间。

@@ -4,7 +4,7 @@
 
 ## 版本
 
-* 上游 [chimingchang 主分支题面][up] 由 `git ls-remote` 核对为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`。GitHub 树与本机 `TopicRef/theoretical-physics-research-atlas` 的同一提交给出题面 blob `0c210b20f2f31c0158c6274034c281d8c22675da` 和 [勘误、复核记录][review] blob `7fc685e58e276e01e4ebca6cb94257bfea483201`。题面 SHA-256 为 `17bcb4025219cad977b21a37abf0f2ce643cd8fcacd8e8596271d883a109fa2f`。
+* 上游 [chimingchang 主分支题面][up] 由 `git ls-remote` 核对为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`。GitHub 树与本机 `TopicRef/theoretical-physics--problem-atlas--chimingchang` 的同一提交给出题面 blob `0c210b20f2f31c0158c6274034c281d8c22675da` 和 [勘误、复核记录][review] blob `7fc685e58e276e01e4ebca6cb94257bfea483201`。题面 SHA-256 为 `17bcb4025219cad977b21a37abf0f2ce643cd8fcacd8e8596271d883a109fa2f`。
 * 题面路径最近变更为 `4d6e859aab4cba3611afec312d6fb643a829ba1d`，日期 2026-10-29。[PR #2][pr] 于 2026-10-30 合并，合并提交 `54ed0b5ea7b814d1ed75e6d6a4271c2b9e517ca1`。在所核实主分支中未见后续本题勘误。
 * [比较仓][rac] `72201c4d` 的 `source/entry.md` 引用镜像 `c239c9dc`，[第三单元输入][unit] 引用 `4d6e859a`。将各自的固定提交链接还原为相对链接后，两份全文均与上游相同。比较仓 `review.toml` 两项通过均审查**陈述**，`Challenge.lean` 仍以 `sorry` 结尾。已对照 `Definition.lean` 的中心作用、Gauss 律、能量和极限顺序，本次不实施 Lean。
 * [当前缓存](../../problem.md) 是 2026-10-09 版。它以链路 0 的裸 $p=0$ 为参考。现版以 $s_N=N(N-1)/2\bmod N$ 为参考，令 $p=s_N+k$。这保留奇秩，在偶秩同时平移被减数和减数，正弦自变量为 $k$。现版还明写了 Haar、两种费米宇称、Clifford 维数、左右电场、Gauss 约束、无截断的形式域和每个 $L$ 上的有限差值极限。跃迁质量符号、规范群、格距和极限次序未改。现版把开放性标为不确定。
