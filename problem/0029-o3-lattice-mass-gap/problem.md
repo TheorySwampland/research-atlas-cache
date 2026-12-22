@@ -1,14 +1,14 @@
 # 29. Exponential spin-correlation decay in the planar O(3) lattice sigma model
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-29) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-29) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 29. Formulation reviewed 2026-09-29; release scope checked 2026-10-07. **Well-posedness: Pass. Precision: A. Open status: Claimed resolved; verification pending.**
 
 ## Release update of 2026-10-07
 
-**Current disposition: claimed resolved; verification pending.** The relevant exact claim is [Proposition 2.1(i), p. 9, of the O(3) continuum companion](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf). Its uniform covariance estimate on sufficiently large unpinned rectangular tori implies this dossier's all-coupling periodic-limsup bound; the [release review](../records/openai-mathematics-release-review-2026-10-07.md#problem-29) gives the deduction. The separate free-boundary O(n) theorem and its Lean formalization alone do not establish that periodic statement. The periodic estimate and its dependencies have not been independently certified here. The dossier moves to the [verification register](../announced-resolutions.md#problem-29), with its proposition and ratings unchanged.
+**Current disposition: claimed resolved; verification pending.** The relevant exact claim is [Proposition 2.1(i), p. 9, of the O(3) continuum companion](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-canonical-massive-continuum-limit-of-the-two-dimensional-O3-model-October-4-2026/massive-continuum-o3.pdf). Its uniform covariance estimate on sufficiently large unpinned rectangular tori implies this dossier's all-coupling periodic-limsup bound; the [release review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/openai-mathematics-release-review-2026-10-07.md#problem-29) gives the deduction. The separate free-boundary O(n) theorem and its Lean formalization alone do not establish that periodic statement. The periodic estimate and its dependencies have not been independently certified here. The dossier moves to the [verification register](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/announced-resolutions.md#problem-29), with its proposition and ratings unchanged.
 
-[Full release review](../records/openai-mathematics-release-review-2026-10-07.md).
+[Full release review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/openai-mathematics-release-review-2026-10-07.md).
 
 **Specified proposition.** On \(\Lambda_L=(\mathbb Z/L\mathbb Z)^2\), for integers \(L\ge3\), take spins \(\sigma_x\in S^2\), normalized rotation-invariant measure \(d\omega\), periodic boundary conditions, and
 \[

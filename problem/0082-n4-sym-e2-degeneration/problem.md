@@ -1,6 +1,6 @@
 # 82. Higher quantum lifting and E2 degeneration in N=4 SYM
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-82) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research and source audit](../records/n4-sym-q-cohomology-research-2026-10-16.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-82) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research and source audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/n4-sym-q-cohomology-research-2026-10-16.md)
 
 Stable problem ID: 82. Formulated, audited and admitted 2026-10-16. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.** Scope: candidate formalization / formal perturbative quantum cohomology. Current significance assessed 2026-10-16.
 
@@ -70,4 +70,4 @@ A single negative example is provisionally physics Tier 3 upper–Tier 2 lower a
 
 ## Subproblem and internal milestones
 
-[#85, the R-007 second obstruction](85-n4-sym-r007-second-obstruction.md), is the separately tracked subproblem. The SU(2) hairy classes O1′ and O1″ of 2606.27955v2 Eqs. (3.4)–(3.5) provide further all-orders-survival milestones. Extending first-order lifting of that paper's core tower On to all n≥1 is a related calculation, not logically a subproblem of E2 degeneration. These milestones receive no additional main-table rows.
+[#85, the R-007 second obstruction](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/85-n4-sym-r007-second-obstruction.md), is the separately tracked subproblem. The SU(2) hairy classes O1′ and O1″ of 2606.27955v2 Eqs. (3.4)–(3.5) provide further all-orders-survival milestones. Extending first-order lifting of that paper's core tower On to all n≥1 is a related calculation, not logically a subproblem of E2 degeneration. These milestones receive no additional main-table rows.

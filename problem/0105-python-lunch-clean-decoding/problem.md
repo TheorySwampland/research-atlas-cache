@@ -1,6 +1,6 @@
 # 105. Python's Lunch and optimal clean decoding
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-105) · [Operational formulation and audit](../formulations/susskind-python-lunch-2026-10-25.md) · [Admission record](../records/susskind-atlas-admission-audit-2026-10-25.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-105) · [Operational formulation and audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/susskind-python-lunch-2026-10-25.md) · [Admission record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/susskind-atlas-admission-audit-2026-10-25.md)
 
 Stable problem ID: 105. Refined, reviewed and admitted 2026-10-25. **Well-posedness: Version awaiting specification. Precision: B. Open status: Open in source; formulation incomplete.**
 
@@ -13,7 +13,7 @@ For an independently specified microscopic family with one semiclassical Python'
 \quad\text{in probability}.
 \]
 
-The complete chosen operational contract is [PL-clean in the formulation record](../formulations/susskind-python-lunch-2026-10-25.md#fixed-operational-contract). It fixes logical, constriction and bulge registers \(a_N<c_N<b_N=O(N)\), a known subexponential-size encoder over \(\{H,T,T^\dagger,\mathrm{CNOT}\}\), the exact polar isometry of its postselected block, a polynomial budget of initially clean ancillas, and uniform operator-norm decoding error \(10^{-2}\). Work qubits must be returned to zero on the code. Each use of the encoder is charged gate by gate; classical preprocessing is free. The decoder has no complementary boundary, quantum advice or postselection.
+The complete chosen operational contract is [PL-clean in the formulation record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/susskind-python-lunch-2026-10-25.md#fixed-operational-contract). It fixes logical, constriction and bulge registers \(a_N<c_N<b_N=O(N)\), a known subexponential-size encoder over \(\{H,T,T^\dagger,\mathrm{CNOT}\}\), the exact polar isometry of its postselected block, a polynomial budget of initially clean ancillas, and uniform operator-norm decoding error \(10^{-2}\). Work qubits must be returned to zero on the code. Each use of the encoder is charged gate by gate; classical preprocessing is free. The decoder has no complementary boundary, quantum advice or postselection.
 
 The target requires high-probability near-isometry and a matching leading exponent, with \(\Delta S_N=(b_N-c_N)\log2+o(N)\) established independently from the geometry. It also fixes a margin below general isometry-synthesis saturation. These conventions select a coherent isometry task; they do not assert equivalence to arbitrary CPTP recovery.
 
@@ -35,7 +35,7 @@ The known amplitude-amplification construction gives an upper-bound route. The n
 
 [Brown–Gharibyan–Penington–Susskind, 1912.00228, §§4.1–4.4](https://arxiv.org/html/1912.00228) supplies the construction and identifies the missing optimality argument. [Twirled Perfect Tensor Networks, 2605.23670v2](https://arxiv.org/html/2605.23670v2), §§3–6 and Appendix A, supplies useful factorization conditions and limitations involving local costs and maximal isometry complexity. These are included in the contract and receive no credit as a future advance.
 
-The [October 25 audit](../formulations/susskind-python-lunch-2026-10-25.md#current-literature-baseline-and-status-audit) also separates refined QES selection, correlation tests and Wigner-negativity calculations from this clean-decoder lower bound. The source-supported parent remains open, while the selected physical family is incomplete. The canonical status is therefore **Open in source; formulation incomplete**.
+The [October 25 audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/susskind-python-lunch-2026-10-25.md#current-literature-baseline-and-status-audit) also separates refined QES selection, correlation tests and Wigner-negativity calculations from this clean-decoder lower bound. The source-supported parent remains open, while the selected physical family is incomplete. The canonical status is therefore **Open in source; formulation incomplete**.
 
 ## Current significance
 
@@ -47,4 +47,4 @@ These estimates assume a complete affirmative result for the same independently 
 
 A faster decoder in a family meeting the independently fixed physical conditions would constrain the exponent at that scope. Failure to construct an admissible family, an easy stabilizer example or a toy-model counterexample alone would not have that consequence. The record separately assesses negative and toy-only outcomes.
 
-The next step is to select and verify one physical encoder/dictionary family before seeking its lower bound. Existing [holographic entropy-cone entry #46](46-covariant-holographic-entropy-cone.md) addresses entropy inequalities, not this operational cost.
+The next step is to select and verify one physical encoder/dictionary family before seeking its lower bound. Existing [holographic entropy-cone entry #46](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/46-covariant-holographic-entropy-cone.md) addresses entropy inequalities, not this operational cost.

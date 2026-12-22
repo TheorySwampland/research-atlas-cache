@@ -1,8 +1,8 @@
 # 24. SU(2) WRT asymptotics for closed three-manifolds (half-integer version)
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-24) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-24) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-24).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-24).
 
 Stable problem ID: 24. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Status uncertain.**
 
@@ -30,7 +30,7 @@ as \(\hbar=1/n\to0^+\) along all sufficiently large integers \(n\). This selects
 
 **Cross-field contribution.** Directly connects quantum topology with oscillatory asymptotics governed by classical moduli spaces.
 
-**Limits.** Distinct from the exponential knot-volume limit in [#3](03-colored-jones-volume-conjecture.md); their root sequences must not be conflated. Existence of the expansion does not automatically provide physical identifications of its coefficients.
+**Limits.** Distinct from the exponential knot-volume limit in [#3](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/03-colored-jones-volume-conjecture.md); their root sequences must not be conflated. Existence of the expansion does not automatically provide physical identifications of its coefficients.
 
 **Plausible range and confidence.** Physics: Tier 2 lower–Tier 2 upper, medium. Mathematics: Tier 2 upper–Tier 1 lower, medium. These concern the contribution of a complete affirmative resolution; uncertainty about the stronger version's truth is recorded separately in open status.
 
@@ -50,4 +50,4 @@ The main baseline repair concerns Murakami's August 2025 preprint. Its Corollary
 
 Fresh searches targeted 2025–2026 resolutions and actual non-half-integer or logarithmic counterexamples. [Andersen–Petersen's Theorem 3.4](https://arxiv.org/pdf/1803.09510#page=20) permits rational/logarithmic terms for mapping tori with special coloured links, but does not demonstrate a forbidden nonzero term for the closed uncoloured invariant. Local singular stationary-phase models also do not suffice: equal-phase contributions may cancel in the total invariant. No verified counterexample was located. Nevertheless, the freshest general formulation checked does not affirm the half-integer restriction, so its exact-version status is conservatively marked uncertain; the broader Puiseux conjecture is supported-open.
 
-The current contribution assessment of the unchanged universal target is in the [8 October 2026 review](../records/full-current-significance-review-2026-10-08.md#problem-24). Label the scope “original conjecture, stronger half-integer version.” Do not count complex-phase expansions, coloured-link theorems, or one manifold's resurgence package as solving this proposition.
+The current contribution assessment of the unchanged universal target is in the [8 October 2026 review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-24). Label the scope “original conjecture, stronger half-integer version.” Do not count complex-phase expansions, coloured-link theorems, or one manifold's resurgence package as solving this proposition.

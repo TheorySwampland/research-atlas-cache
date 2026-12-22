@@ -1,8 +1,8 @@
 # 55. A uniform tadpole cost for complete geometric Hodge-vacuum stabilization
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-55) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-swampland-landscape-research-2026-10-04.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-55) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-swampland-landscape-research-2026-10-04.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-55).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-55).
 
 Stable problem ID: 55. Reviewed 2026-10-04. **Well-posedness: Version awaiting specification. Precision: B. Open status: Open in source; formulation incomplete.**
 

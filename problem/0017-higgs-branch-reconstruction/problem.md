@@ -1,10 +1,10 @@
 # 17. Higgs branch reconstruction for general 4D N=2 SCFTs
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-17) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-17) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 17. Original precision: **C**. Not included in this review of the 30 original A entries.
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-17).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-17).
 
 **Specified proposition.** For a unitary 4D N=2 SCFT \(\mathcal T\), take its Schur VOA \(V(\mathcal T)\) and set \(C_2(V)=\operatorname{span}\{a_{(-2)}b\}\). Prove \(\mathbb C[\mathcal M_H(\mathcal T)]\cong(V(\mathcal T)/C_2(V(\mathcal T)))_{\rm red}\) as Poisson algebras, where the left side is the function ring of the reduced Higgs variety.
 

@@ -1,6 +1,6 @@
 # 90. Exact finite coupling parity selection in N=4 SYM
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-90) · [First-obstruction subproblem #83](83-n4-sym-first-obstruction-parity.md) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Full formulation and audits](../records/83-finite-coupling-parity-audit-2026-10-18.md) · [Admission and significance assessment](../records/n4-sym-exact-parity-admission-2026-10-18.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-90) · [First-obstruction subproblem #83](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/83-n4-sym-first-obstruction-parity.md) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Full formulation and audits](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/83-finite-coupling-parity-audit-2026-10-18.md) · [Admission and significance assessment](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/n4-sym-exact-parity-admission-2026-10-18.md)
 
 Stable problem ID: 90. Formulated, audited and admitted 2026-10-18. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 
@@ -8,7 +8,7 @@ Current significance assessed 2026-10-18. The assessed result is the complete ex
 
 ## Fixed objects and comparison
 
-The definitions and normalization conditions in [the formulation contract, §§1–3](../records/83-finite-coupling-parity-audit-2026-10-18.md#1-exact-theory-and-quantum-graviton-space) are incorporated into this statement in full. In particular:
+The definitions and normalization conditions in [the formulation contract, §§1–3](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/83-finite-coupling-parity-audit-2026-10-18.md#1-exact-theory-and-quantum-graviton-space) are incorporated into this statement in full. In particular:
 
 - For every N >= 2, use vacuum local operators of exact SU(N) N=4 SYM on the unit radial three-sphere, Q = Q^4_-, every finite coupling g > 0 and every theta modulo 2pi. Keep derivatives, descendants and actual finite-N identities. No restriction to generic couplings, BMN origins or a regular interval is imposed.
 - Let \(\mathscr H\) be exact harmonic Q-cohomology. Define \(\mathscr G\) independently as the span of the identity and all finite regular cohomological OPE products of all exact half-BPS multiplet cohomologies, with all multiplicities, descendants and parenthesizations. The product is the specified Bochner–Martinelli mode of the punctured OPE. Neither parity nor Cartan restriction defines \(\mathscr G\).
@@ -26,7 +26,7 @@ These are actual finite-coupling operators. A formal perturbation series does no
 
 ## Specified conjecture
 
-For every N >= 2 and every theta, admissible frames exist. For every such frame and every physical charge c, assert the following conjunction, using the exact [C1–C4 contract](../records/83-finite-coupling-parity-audit-2026-10-18.md#4-specified-exact-completion-candidate).
+For every N >= 2 and every theta, admissible frames exist. For every such frame and every physical charge c, assert the following conjunction, using the exact [C1–C4 contract](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/83-finite-coupling-parity-audit-2026-10-18.md#4-specified-exact-completion-candidate).
 
 **C1. Exact cusp limits.** For C-invariant subspaces \(G_0\subset S_0\subset E_{1,c}\subset W_{N,c}\),
 
@@ -74,19 +74,19 @@ Frame existence and C1–C3 are conclusions, not assumptions used to restrict C4
 
 ## Audit conclusions and source scope
 
-**Precision A.** **Well-posedness verdict: Pass for the specified candidate formulation.** The [completed audit](../records/83-finite-coupling-parity-audit-2026-10-18.md#5-well-posedness-audit) fixes the independent quantum graviton space, coupling domain, actual comparison limits, equivalences, quantifiers and quotient filtration. Its rejected free-phase comparison prescription remains recorded. Existence of the specified comparison objects is part of the conjecture, so being unproved does not itself lower precision.
+**Precision A.** **Well-posedness verdict: Pass for the specified candidate formulation.** The [completed audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/83-finite-coupling-parity-audit-2026-10-18.md#5-well-posedness-audit) fixes the independent quantum graviton space, coupling domain, actual comparison limits, equivalences, quantifiers and quotient filtration. Its rejected free-phase comparison prescription remains recorded. Existence of the specified comparison objects is part of the conjecture, so being unproved does not itself lower precision.
 
-**Open-status verdict: Status uncertain.** The [2026-10-18 source audit](../records/83-finite-coupling-parity-audit-2026-10-18.md#6-open-status-audit) found neither a complete proof nor a direct refutation of this strengthened candidate. [2610.20340v1, §2.4](https://arxiv.org/html/2610.20340v1#S2.SS4) motivates eventual quantum parity selection. [2610.22332v1, §§6–7](https://arxiv.org/html/2610.22332v1#S7) supplies first-order lifting restrictions and leaves a universal first-order question open. Neither specifies or settles this complete exact comparison. Source-supported openness of a related question is not transferred to the new conjunction.
+**Open-status verdict: Status uncertain.** The [2026-10-18 source audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/83-finite-coupling-parity-audit-2026-10-18.md#6-open-status-audit) found neither a complete proof nor a direct refutation of this strengthened candidate. [2610.20340v1, §2.4](https://arxiv.org/html/2610.20340v1#S2.SS4) motivates eventual quantum parity selection. [2610.22332v1, §§6–7](https://arxiv.org/html/2610.22332v1#S7) supplies first-order lifting restrictions and leaves a universal first-order question open. Neither specifies or settles this complete exact comparison. Source-supported openness of a related question is not transferred to the new conjunction.
 
 The original verbal parent remains B as an unqualified source formulation. This A-grade candidate is a new, explicitly strengthened completion; its equivalence to that source formulation has not been proved.
 
 ## Relation to first-obstruction subproblem #83
 
-[#83](83-n4-sym-first-obstruction-parity.md) is retained under #90 as an independently numbered **research subproblem and first-order diagnostic**. This is an editorial relationship, not a claimed logical implication in either direction.
+[#83](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/83-n4-sym-first-obstruction-parity.md) is retained under #90 as an independently numbered **research subproblem and first-order diagnostic**. This is an editorial relationship, not a claimed logical implication in either direction.
 
 An affirmative #83 removes same-parity BMN nongravitons at the first obstruction and therefore suffices for the corresponding BMN-origin formal survivor restriction. It does not establish frame existence, C1–C3, the non-BMN part of C4 or exact coverage at all finite couplings. Conversely, #90 allows same-parity classical classes to survive the first obstruction and disappear later, so it does not require an affirmative #83. A counterexample to #83 need not refute #90.
 
-#83 retains its own A / Pass / Supported open audit and its physics Tier 2 lower, mathematics Tier 3 upper assessment. Its narrower proposition and rating are not absorbed into this row. Formal E2 degeneration in [#82](82-n4-sym-e2-degeneration.md) also remains distinct: this exact conjecture does not determine which perturbative page removes a class.
+#83 retains its own A / Pass / Supported open audit and its physics Tier 2 lower, mathematics Tier 3 upper assessment. Its narrower proposition and rating are not absorbed into this row. Formal E2 degeneration in [#82](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/82-n4-sym-e2-degeneration.md) also remains distinct: this exact conjecture does not determine which perturbative page removes a class.
 
 ## Current significance
 

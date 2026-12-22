@@ -1,8 +1,8 @@
 # 10. Color–kinematics representations at all loops and multiplicities
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-10) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-10) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-10).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-10).
 
 Stable problem ID: 10. Original precision: **B**. Not included in this review of the 30 original A entries.
 

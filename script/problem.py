@@ -6,9 +6,13 @@ Commands:
             with the attempt count of each problem.
     check   Verify that snapshots match the registered source, that every directory under
             problem/ is registered, and that PROBLEM.out.md is up to date. Exit 1 on any finding.
+
+A snapshot is the Atlas file with its relative links pointed at the Atlas repository, at the same commit.
+A problem marked `verbatim` in PROBLEM.toml keeps the original bytes.
 """
 
 import argparse
+import posixpath
 import re
 import subprocess
 import sys
@@ -20,6 +24,7 @@ REGISTRY = ROOT / "PROBLEM.toml"
 VIEW = ROOT / "PROBLEM.out.md"
 PROBLEM_DIR = ROOT / "problem"
 DEFAULT_ATLAS = Path.home() / "Project/Research/TopicRef/theoretical-physics--problem-atlas--chimingchang"
+LINK_PATTERN = re.compile(r"(\]\(|^\[[^\]\n]+\]:[ \t]*)([^)\s]+)", re.M)
 DIRECTORY_PATTERN = re.compile(r"^(\d{4})-[a-z0-9]+(-[a-z0-9]+)*$")
 
 
@@ -36,6 +41,26 @@ def upstream(atlas, commit, path):
         check=True,
     )
     return result.stdout
+
+
+def snapshot(atlas, source, problem):
+    commit, path = problem["commit"], problem["path"]
+    content = upstream(atlas, commit, path)
+    if problem.get("verbatim"):
+        return content
+    listing = subprocess.run(
+        ["git", "-C", str(atlas), "ls-tree", "-r", "-t", "--name-only", commit], capture_output=True, check=True, text=True
+    )
+    existing = set(listing.stdout.splitlines())
+
+    def localize(match):
+        file, mark, anchor = match.group(2).partition("#")
+        target = posixpath.normpath(posixpath.join(posixpath.dirname(path), file))
+        if not file or target not in existing:
+            return match.group(0)
+        return f"{match.group(1)}{source['repository'].rstrip('/')}/blob/{commit}/{target}{mark}{anchor}"
+
+    return LINK_PATTERN.sub(localize, content.decode()).encode()
 
 
 def attempt_count(directory):
@@ -65,7 +90,7 @@ def sync(atlas):
     for problem in problems:
         directory = PROBLEM_DIR / problem["directory"]
         directory.mkdir(parents=True, exist_ok=True)
-        (directory / "problem.md").write_bytes(upstream(atlas, problem["commit"], problem["path"]))
+        (directory / "problem.md").write_bytes(snapshot(atlas, source, problem))
     VIEW.write_text(render_view(source, problems))
     print(f"Synced {len(problems)} problems.")
     return 0
@@ -84,10 +109,10 @@ def check(atlas):
             finding.append(f"{name}: duplicate directory or ID")
         seen_directory.add(name)
         seen_id.add(problem["id"])
-        snapshot = PROBLEM_DIR / name / "problem.md"
-        if not snapshot.is_file():
+        local = PROBLEM_DIR / name / "problem.md"
+        if not local.is_file():
             finding.append(f"{name}: missing problem.md")
-        elif snapshot.read_bytes() != upstream(atlas, problem["commit"], problem["path"]):
+        elif local.read_bytes() != snapshot(atlas, source, problem):
             finding.append(f"{name}: problem.md differs from {problem['path']} at {problem['commit'][:7]}")
     if PROBLEM_DIR.is_dir():
         for directory in sorted(PROBLEM_DIR.iterdir()):

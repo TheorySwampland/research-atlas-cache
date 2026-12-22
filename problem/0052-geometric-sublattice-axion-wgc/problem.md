@@ -1,8 +1,8 @@
 # 52. Geometric sublattice axion weak gravity in Calabi–Yau orientifolds
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-52) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-swampland-landscape-research-2026-10-04.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-52) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-swampland-landscape-research-2026-10-04.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-52).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-52).
 
 Stable problem ID: 52. Prepared and checked 2026-10-04. **Well-posedness: Version awaiting specification. Precision: B. Open status: Open in source; formulation incomplete.**
 
@@ -57,7 +57,7 @@ Unproved existence of a specified minimizer or bound would be part of an eventua
 
 [Long–Sheshmani–Vafa–Yau, *Non-Holomorphic Cycles and Non-BPS Black Branes*](https://arxiv.org/abs/2104.06420), relates non-BPS attractors to conjectural asymptotic volumes of connected local minima. Connected local minima and unrestricted global mass minimizers are not interchangeable.
 
-[Gendler–Sheridan–Stillman–Wu, *Holes in Calabi–Yau Effective Cones*, §6](https://arxiv.org/html/2603.11173v1#S6), proves geometric bounds in particular examples and squeezes some limiting volumes. These results do not establish the proposed uniform sublattice inequality. See [#53](53-calabi-yau-effective-cone-holes.md) for a separate, precisely formulated holomorphicity question.
+[Gendler–Sheridan–Stillman–Wu, *Holes in Calabi–Yau Effective Cones*, §6](https://arxiv.org/html/2603.11173v1#S6), proves geometric bounds in particular examples and squeezes some limiting volumes. These results do not establish the proposed uniform sublattice inequality. See [#53](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/53-calabi-yau-effective-cone-holes.md) for a separate, precisely formulated holomorphicity question.
 
 [Vittmann, *The Axion-Instanton Weak Gravity Conjecture and Scalar Fields*](https://arxiv.org/abs/2302.11210), proposes a scalar-sensitive variant supported by IIA calculations. It does not prove the IIB statement above.
 

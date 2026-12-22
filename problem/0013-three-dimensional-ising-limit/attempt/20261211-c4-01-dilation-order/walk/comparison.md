@@ -188,4 +188,4 @@ $$
 若 C 失败，(9) 给一列 $n_j$，在两条可随层号重标的实际切线之间，$\widetilde J_R(\alpha s_R(n_j))$ 的上下极限比至少为 $e^{c n_j}$，其中 $c>0$ 可以依赖那两条初始切线。由 (10)，在固定强度版本也有某列 $m\in\mathcal M_j$ 的比值至少为 $e^{c'M_j}$。两条结论针对这里构造的固定窗。用于尝试证明 C 时，需要对这两种增长中的一种给出实际原格的排除估计，普通的分离上盖 (3) 或热迹的单侧单调性并未排除它们。
 
 [first]: ../../20261211-tangent-uniqueness/field/first-zero.md
-[statement]: ../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
+[statement]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限

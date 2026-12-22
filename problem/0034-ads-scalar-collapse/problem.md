@@ -1,10 +1,10 @@
 # 34. Fixed-Gaussian scalar collapse in reflecting AdS₄
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-34) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-34) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 34. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-34).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-34).
 
 **Specified proposition.** Set the AdS radius to one and \(4\pi G=1\). Use the spherically symmetric real massless Einstein–scalar system with \(\Lambda=-3\), regular center, and normalizable reflecting boundary behavior in Bizoń–Rostworowski v5, Eqs. (1)–(8). In their coordinates,
 \[
@@ -37,7 +37,7 @@ Determine the initial metric from their constraints (5)–(6), with \(A(0,0)=1\)
 
 **Limits.** Does not establish generic collapse, collapse of all small data, a collapse-time scaling law, equilibration, or vacuum/nonspherical instability. Periodic solutions for other initial data do not contradict this existential claim.
 
-**Plausible range and confidence.** Physics: Tier 2 lower–upper, medium confidence. Mathematics: Tier 2 lower–upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](../records/full-current-significance-review-2026-10-08.md#problem-34).
+**Plausible range and confidence.** Physics: Tier 2 lower–upper, medium confidence. Mathematics: Tier 2 lower–upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-34).
 
 ## Well-posedness and open-status check
 

@@ -1,6 +1,6 @@
 # 67. Noninteger sandwiched Rényi QNEC for half-sided modular inclusions
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-67) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research and review record](../records/hep-th-symmetry-confinement-holography-cigar-research-2026-10-09.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-67) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research and review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-symmetry-confinement-holography-cigar-research-2026-10-09.md)
 
 Stable problem ID: 67. Reviewed 2026-10-09. **Well-posedness: Pass. Precision: A. Open status: Supported open.**
 
@@ -60,7 +60,7 @@ otherwise set it to $+\infty$. Faithfulness of $\omega$ makes $x$ unique. The fu
 
 **Mathematics: Tier 2, lower.** Establishes a noncommutative convexity inequality across real $L^p$ indices and their corresponding state domains for the specified modular inclusions. The remaining content is an extension beyond cyclic integer-product identities, including type III algebras; a classification of algebras or a general interpolation principle is not asserted.
 
-**Cross-field contribution.** Relates modular inclusion theory and noncommutative $L^p$ geometry to quantum information under null deformations. It belongs to QFT quantum information and entropy bounds. It complements the classical geometric entropy-vector target [#46](46-covariant-holographic-entropy-cone.md), and does not evaluate the SYK eigenstate property in [#63](63-syk-strong-subsystem-eth.md).
+**Cross-field contribution.** Relates modular inclusion theory and noncommutative $L^p$ geometry to quantum information under null deformations. It belongs to QFT quantum information and entropy bounds. It complements the classical geometric entropy-vector target [#46](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/46-covariant-holographic-entropy-cone.md), and does not evaluate the SYK eigenstate property in [#63](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/63-syk-strong-subsystem-eth.md).
 
 **Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 lower, medium confidence. Mathematics: Tier 3 upper–Tier 2 upper, medium confidence. The physics primary reflects the substantial integer-index baseline and absence of a specified new application; the upper alternative gives greater weight to the additional continuous-index and state-domain control.
 

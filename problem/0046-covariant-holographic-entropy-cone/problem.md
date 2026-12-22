@@ -1,10 +1,10 @@
 # 46. Covariant holographic entropy cone equality in a fixed regulated classical geometry class
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-46) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-round4-research-2026-09-30.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-46) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-round4-research-2026-09-30.md)
 
 Stable problem ID: 46. Prepared and checked 2026-09-30. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-46).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-46).
 
 **Specified proposition.** For every integer $n\ge1$, every entropy vector in the following class must have a finite weighted-graph min-cut realization. The class concerns the classical area prescription, with no bulk quantum-entropy term.
 

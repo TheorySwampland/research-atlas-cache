@@ -89,7 +89,7 @@ $$
 
 本页证明 (2) 足以给 C，未证明任何一组能分离实际切线的读数确实满足 (2)。与[同源交叉](crossing.md)相比，(3) 避免在单张表上控制两个观测位置的乘积，代价是使用首次退出稿和 07 端的候选链。
 
-[target]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md
+[target]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md
 [mesh]: ../20261211-tangent-uniqueness/transport/mesh.md
 [exit]: ../20261211-ising-c4-10-replica-coupling/hinge/exit.md
 [formal]: ../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md

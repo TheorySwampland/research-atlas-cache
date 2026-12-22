@@ -1,10 +1,10 @@
 # 47. Zero-temperature CP breaking in pure SU(2) Yang–Mills at theta = pi
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-47) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Original research record](../records/hep-th-round4-research-2026-09-30.md) · [Formulation review](../records/b-grade-formulation-2026-09-30.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-47) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Original research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-round4-research-2026-09-30.md) · [Formulation review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/b-grade-formulation-2026-09-30.md)
 
 Stable problem ID: 47. Reviewed 2026-09-30; formulation revised the same day. **Well-posedness: Version awaiting specification. Precision: B. Open status: Open in source; formulation incomplete.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-47).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-47).
 
 **Specified target.** In ordinary four-dimensional pure SU(2) Yang–Mills theory, without matter or a supersymmetric or center-stabilizing deformation, the vacuum energy has a nonzero topological-density cusp at $\theta=\pi$. Its two one-sided branches must correspond to distinct CP-conjugate pure infinite-volume vacuum states. The global gauge group is SU(2), with its fundamental Wilson lines and an angle of period $2\pi$. Neither confinement, a mass gap at $\pi$, nor the desired vacuum degeneracy is an assumption.
 
@@ -12,7 +12,7 @@ This revision fixes a regulator, topological-charge definition, scale sequence, 
 
 ## Fixed scalar subproblem
 
-Use the [specified common regulator](../formulations/su2-theta-regulator-2026-09-30.md), and let $F_n(\tau,L;\theta)$ and $q_n(\tau,L;\theta)$ be its real free-energy difference density and logarithmic derivative where defined. The following proposition is a candidate mathematical formalization authored for this atlas, not a theorem statement quoted from the numerical papers.
+Use the [specified common regulator](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/su2-theta-regulator-2026-09-30.md), and let $F_n(\tau,L;\theta)$ and $q_n(\tau,L;\theta)$ be its real free-energy difference density and logarithmic derivative where defined. The following proposition is a candidate mathematical formalization authored for this atlas, not a theorem statement quoted from the numerical papers.
 
 Prove that there is $\delta\in(0,\pi/2)$ such that, writing
 $$
@@ -59,4 +59,4 @@ The source audit was repeated through **30 September 2026**, including overlap/a
 
 The CP-conservation claim in [Ai–Garbrecht–Tamarit, v2](https://arxiv.org/abs/2404.16026v2) uses infinite volume before the sum over topological sectors. The present finite-torus integrals perform that sum before their limiting operations. The cited claim therefore does not establish a result for this specific ordered-limit core; no judgment on the broader dispute is needed here.
 
-The pure-state target remains open in the checked literature and incompletely formulated here. [#48](48-yang-mills-cp-broken-deconfined-phase.md) remains distinct: a zero-temperature cusp does not determine the existence or width of a thermal coexistence interval, and such an interval does not control cooling to zero temperature without extra assumptions.
+The pure-state target remains open in the checked literature and incompletely formulated here. [#48](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/48-yang-mills-cp-broken-deconfined-phase.md) remains distinct: a zero-temperature cusp does not determine the existence or width of a thermal coexistence interval, and such an interval does not control cooling to zero temperature without extra assumptions.

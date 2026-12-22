@@ -1,10 +1,10 @@
 # 112. Von Neumann reflected entropy in Haar random tensor networks
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-112)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-112)
 
 Stable problem ID: 112. Admitted 2026-10-26.
 
-[Admission and audits](../records/broad-expansion-third-admission-audit-2026-10-26.md) · [Original screening, S06](../records/hep-th-broad-expansion-screening-2026-10-23.md#s06-von-neumann-reflected-entropy-in-haar-random-tensor-networks) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+[Admission and audits](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/broad-expansion-third-admission-audit-2026-10-26.md) · [Original screening, S06](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-broad-expansion-screening-2026-10-23.md#s06-von-neumann-reflected-entropy-in-haar-random-tensor-networks) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md)
 
 Research and assessment date: **2026-10-26**, Asia/Shanghai.
 
@@ -120,4 +120,4 @@ A valid counterexample would limit this precise Haar-network duality. Its signif
 
 ## Relation to the atlas
 
-This is distinct from [#46](46-covariant-holographic-entropy-cone.md), which concerns inequalities among covariant holographic entropies, and [#105](105-python-lunch-clean-decoding.md), which concerns decoding resources. It is also distinct from the unadmitted screening candidate S14, an inequality for all finite-dimensional states. The current entry is one main target, with no separately counted replica or small-network subproblem.
+This is distinct from [#46](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/46-covariant-holographic-entropy-cone.md), which concerns inequalities among covariant holographic entropies, and [#105](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/105-python-lunch-clean-decoding.md), which concerns decoding resources. It is also distinct from the unadmitted screening candidate S14, an inequality for all finite-dimensional states. The current entry is one main target, with no separately counted replica or small-network subproblem.

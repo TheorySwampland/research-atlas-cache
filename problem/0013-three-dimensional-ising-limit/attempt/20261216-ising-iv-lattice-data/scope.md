@@ -43,4 +43,4 @@ $C_T$ 在两篇中的作用不同。III 证明应力的二点具有指定张量�
 [defined]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L53
 [positive]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Triple.lean#L95
 [definition]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Measurement.lean#L33
-[state]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/work/STATE.md#判定
+[state]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/work/STATE.md

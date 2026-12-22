@@ -1,6 +1,6 @@
 # 77. Nonanomalous compact CFT reconstruction from closed surfaces
 
-[Three-version comparison](../hep-th-open-problems-significance-2026-09-28.md#cft-reconstruction-versions) · [Verification-pending register](../announced-resolutions.md#problem-77) · [Admission and audits](../records/cft-reconstruction-three-versions-audit-2026-10-14.md)
+[Three-version comparison](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#cft-reconstruction-versions) · [Verification-pending register](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/announced-resolutions.md#problem-77) · [Admission and audits](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/cft-reconstruction-three-versions-audit-2026-10-14.md)
 
 Stable problem ID: 77. Formulated and audited 2026-10-14. **Well-posedness: Pass after clarification. Precision: A. Open status: Claimed resolved; verification pending.**
 
@@ -25,7 +25,7 @@ Here \(s\) is omitted for bosonic theories. The equivalence is a unitary symmetr
 
 **Precision A.** The source data, target category, analytic and unitarity requirements, equality and natural-isomorphism conclusion are fixed by the pinned definition and the conventions above.
 
-**Scope: specified functorial formulation; CFT restriction of an existing broader claim.** Continuous spectra, divergent finite-volume thermal amplitudes and projective gravitational anomalies are outside this registered model class. The statement does not cover every formal VOA in [#31](31-all-genus-voa-reconstruction.md).
+**Scope: specified functorial formulation; CFT restriction of an existing broader claim.** Continuous spectra, divergent finite-volume thermal amplitudes and projective gravitational anomalies are outside this registered model class. The statement does not cover every formal VOA in [#31](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/31-all-genus-voa-reconstruction.md).
 
 ## Well-posedness audit
 
@@ -56,4 +56,4 @@ The arXiv version history consulted on the audit date lists v1, submitted 1 July
 
 ## Relation to the other versions
 
-[#78](78-anomalous-analytic-cft-reconstruction.md) fixes a line-valued anomaly and asks an analytic global question. [#79](79-local-field-vacuum-sewing-reconstruction.md) uses marked local raw sewing data and reconstructs the local field algebra. Neither is obtained just by renaming the data in this entry. In particular, an all-genus formal VOA series does not by itself supply the finite global functor required here.
+[#78](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/78-anomalous-analytic-cft-reconstruction.md) fixes a line-valued anomaly and asks an analytic global question. [#79](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/79-local-field-vacuum-sewing-reconstruction.md) uses marked local raw sewing data and reconstructs the local field algebra. Neither is obtained just by renaming the data in this entry. In particular, an all-genus formal VOA series does not by itself supply the finite global functor required here.

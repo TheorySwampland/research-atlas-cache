@@ -1,10 +1,10 @@
 # 110. Quintic primitive-D4 MSW modularity
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-110)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-110)
 
 Stable problem ID: 110. Admitted 2026-10-26.
 
-[Admission and audits](../records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S09](../records/hep-th-broad-expansion-screening-2026-10-23.md#s09-exact-primitive-d4-msw-modularity-on-the-quintic) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+[Admission and audits](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S09](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-broad-expansion-screening-2026-10-23.md#s09-exact-primitive-d4-msw-modularity-on-the-quintic) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md)
 
 Research and assessment date: **2026-10-26**, Asia/Shanghai. **Well-posedness: Pass after clarification. Precision: A. Open status: Status uncertain.**
 

@@ -1,10 +1,10 @@
 # 54. Finiteness of isolated maximal atypical Hodge-special points in CY4 families
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-54) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-swampland-landscape-research-2026-10-04.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-54) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-swampland-landscape-research-2026-10-04.md)
 
 Stable problem ID: 54. Reviewed 2026-10-04. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-54).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-54).
 
 **Specified proposition.** Let $f:\mathcal X\to S$ be any smooth projective family of connected complex fourfolds with a relatively ample integral polarization $h$, over a smooth connected quasi-projective complex variety $S$. Assume that every fiber $X_s$ has $K_{X_s}\simeq\mathcal O_{X_s}$ and $H^i(X_s,\mathcal O_{X_s})=0$ for $i=1,2,3$. Let $\mathbb V$ be the torsion-free primitive integral local system in $R^4f_*\mathbb Z$, with its cup-product polarization $Q$. Assume its period map is generically finite onto its image and its generic special Mumford–Tate group $G$ has $\mathbb Q$-simple adjoint group.
 

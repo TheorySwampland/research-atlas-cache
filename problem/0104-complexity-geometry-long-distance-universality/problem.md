@@ -1,6 +1,6 @@
 # 104. Exact long-distance universality of complexity geometry
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-104) · [Formulation and local exclusion](../formulations/susskind-complexity-geometry-2026-10-25.md) · [Admission record](../records/susskind-atlas-admission-audit-2026-10-25.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-104) · [Formulation and local exclusion](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/susskind-complexity-geometry-2026-10-25.md) · [Admission record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/susskind-atlas-admission-audit-2026-10-25.md)
 
 Stable problem ID: 104. Refined, reviewed and admitted 2026-10-25. **Well-posedness: Version awaiting specification. Precision: B. Open status: Open in source; formulation incomplete.**
 
@@ -23,7 +23,7 @@ d_{J,n}(I,V)\le d_{H,n}(I,V)
 \qquad V\in\mathcal E_n,
 \]
 
-where \(C\) is independent of \(n\) and the additive term is negligible relative to the distance throughout the advertised regime. The [formulation record](../formulations/susskind-complexity-geometry-2026-10-25.md#source-contract-and-the-surviving-question) fixes the geometric objects and specifies what a nonvacuous completion must supply.
+where \(C\) is independent of \(n\) and the additive term is negligible relative to the distance throughout the advertised regime. The [formulation record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/susskind-complexity-geometry-2026-10-25.md#source-contract-and-the-surviving-question) fixes the geometric objects and specifies what a nonvacuous completion must supply.
 
 By monotonicity, a successful comparison would also control every more expensive schedule retaining the same low-weight costs: \(d_{J,n}\le d_{J',n}\le d_{H,n}\).
 
@@ -41,7 +41,7 @@ The displayed contract is a template until those choices are made. The endpoint 
 
 ## An excluded sharpening, now part of the baseline
 
-The [complete local argument](../formulations/susskind-complexity-geometry-2026-10-25.md#why-the-attractive-all-endpoint-a-formulation-fails) excludes the following tempting version:
+The [complete local argument](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/susskind-complexity-geometry-2026-10-25.md#why-the-attractive-all-endpoint-a-formulation-fails) excludes the following tempting version:
 
 \[
 J_{n,k}=x^{2(k-2)}\ (k\ge3),\qquad

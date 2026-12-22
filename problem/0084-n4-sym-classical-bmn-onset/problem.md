@@ -1,6 +1,6 @@
 # 84. All-rank classical BMN onset in N=4 SYM
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-84) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research and source audit](../records/n4-sym-q-cohomology-research-2026-10-16.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-84) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research and source audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/n4-sym-q-cohomology-research-2026-10-16.md)
 
 Stable problem ID: 84. Formulated, audited and admitted 2026-10-16. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 

@@ -1,10 +1,10 @@
 # 45. Higher-dimensional CFTs: higher-spin towers at infinite distance
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-45) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-five-additions-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-45) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-five-additions-2026-09-29.md)
 
 Stable problem ID: 45. Reviewed 2026-09-29. **Well-posedness: Framework awaiting formalization. Precision: C. Open status: Open in source; formulation incomplete.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-45).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-45).
 
 **Specified target.** Fix an integer $d>2$. Consider a connected conformal manifold $\mathcal M$ of unitary local $d$-dimensional CFTs, with a canonically normalized local stress tensor, finite positive stress-tensor coefficient $C_T$ at each point, and exactly marginal local operators as tangent directions. Identify physically equivalent points, including dualities, and use the resulting quotient's Zamolodchikov geodesic distance $d_Z$.
 
@@ -19,7 +19,7 @@ This is the qualitative endpoint direction of [Perlmutter–Rastelli–Vafa–Va
 
 **Precision C.** The obstruction is the presently unfixed common framework for the entire class, not an unknown classification. One must select CFT axioms, regularity and operator-bundle conditions for conformal families, the physical equivalence relation, and a topology of degeneration that defines the hypothesized limiting CFT. The completion criterion must control normalized local operators and their spectra sufficiently to recognize conserved currents. A fixed axiomatic class with these definitions could support an A statement even if many members have not been constructed. The present physical terminology has not yet made those choices.
 
-**Scope: original conjecture / subproblem; research target.** The entry retains the source's qualitative direction and its assumption of a bona fide CFT limit, while leaving quantitative refinements separate. No claim is made that every escaping sequence has a limit. This differs from [#11](11-cft-distance-conjecture.md), which concerns ordinary primary-gap closure in two dimensions. Neither proposition is a restatement of the other.
+**Scope: original conjecture / subproblem; research target.** The entry retains the source's qualitative direction and its assumption of a bona fide CFT limit, while leaving quantitative refinements separate. No claim is made that every escaping sequence has a limit. This differs from [#11](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/11-cft-distance-conjecture.md), which concerns ordinary primary-gap closure in two dimensions. Neither proposition is a restatement of the other.
 
 **Existing baseline, reviewed 2026-10-08.** [Baume–Calderón-Infante, 2305.05693v2, §§3–5](https://arxiv.org/html/2305.05693v2) establishes the reverse direction, from a higher-spin point to infinite distance, and explicitly leaves the converse outstanding. Its quantitative conclusions have additional conditions. The 2026 [quiver analysis](https://arxiv.org/abs/2601.08909) and [large-N Lagrangian survey](https://arxiv.org/abs/2607.12014) study weak-coupling limits, Hagedorn spectra and rates; they do not derive a higher-spin endpoint for every admitted infinite-distance sequence.
 

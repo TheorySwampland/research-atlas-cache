@@ -1,8 +1,8 @@
 # 36. Maulik–Toda sheaf invariants equal GW-defined BPS coefficients
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-36) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-36) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-36).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-36).
 
 Stable problem ID: 36. Reviewed 2026-09-29. **Well-posedness: Repaired. Precision: A. Open status: Supported open.**
 
@@ -50,4 +50,4 @@ The revised formula states the coefficient field, the reduced source of Hilbert�
 
 The fresh search included “Maulik Toda Gopakumar 2026 correspondence,” together with checks of the original conjecture, the 2026 journal version of [degree-two local-curve comparisons](https://arxiv.org/html/2408.11698v2), and [Kinjo–Koseki, JEMS 28 (2026), Conjecture 2.7](https://ems.press/content/serial-article-files/52161). The former proves the comparison in a specific degree-two setting and certain genus ranges; the latter still separates the general CY condition from established local-curve results. Neither supplies a proof for every projective threefold in this conditional statement. No general claimed resolution or counterexample was found.
 
-The gap is identification of two independent constructions, not numerical integrality or eventual genus vanishing on the GW side. Established GW/PT results alone leave the sheaf/perverse comparison to prove, so the scope stays conditional and all-genus. The current significance assessment is recorded in the [2026-10-08 full review](../records/full-current-significance-review-2026-10-08.md#problem-36). Search evidence supports openness without proving that no later unindexed result exists.
+The gap is identification of two independent constructions, not numerical integrality or eventual genus vanishing on the GW side. Established GW/PT results alone leave the sheaf/perverse comparison to prove, so the scope stays conditional and all-genus. The current significance assessment is recorded in the [2026-10-08 full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-36). Search evidence supports openness without proving that no later unindexed result exists.

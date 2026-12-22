@@ -1,6 +1,6 @@
 # 86. Stable Cartan-image saturation
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-86) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Admission and source audit](../records/stable-cartan-admission-audit-2026-10-17.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-86) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Admission and source audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/stable-cartan-admission-audit-2026-10-17.md)
 
 Stable problem ID: 86. Formulated, audited and admitted 2026-10-17. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 
@@ -8,7 +8,7 @@ Current significance assessed 2026-10-17. The physical application is classical 
 
 ## Fixed statement
 
-Use the [shared relative-complex contract](../formulations/stable-cartan-relative-complex-2026-10-17.md), including its characteristic-zero field, graded exterior signs, augmentation, full algebraic duals, literal block-zero towers and contragredient Weyl action. In particular,
+Use the [shared relative-complex contract](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/stable-cartan-relative-complex-2026-10-17.md), including its characteristic-zero field, graded exterior signs, augmentation, full algebraic duals, literal block-zero towers and contragredient Weyl action. In particular,
 
 \[
 A_{r|s}=\mathbb C[z_1,\ldots,z_r]\otimes\Lambda(\theta_1,\ldots,\theta_s),
@@ -62,7 +62,7 @@ The provenance boundary does not leave a truth-affecting choice in this adopted 
 
 **Open-status verdict: Status uncertain.** The local source explicitly states C1 as open, and its latest residual handoff retains unresolved universal GL and SL cells. The public-source search through October 17 found no resolution of the exact all-r,s, all-rank GL/SL/C statement. Independent literature support for this particular universal formulation remains insufficient for a stronger open-status label.
 
-The local project reports C1 in the GL/SL stable range k<=N, the C stable range k<=2N, and further type-A rank-one, top-degree and low-sector cases. Its reported GL2 k=3 campaigns close total fine degrees four and five. The latest prospective tests are GL (N,k,|nu|)=(2,3,6) and literal SL (2,4,5); their exhaustive campaigns are not certified completed results. These are reported project baselines, not computations independently replayed by this audit. See the [admission record](../records/stable-cartan-admission-audit-2026-10-17.md) for provenance.
+The local project reports C1 in the GL/SL stable range k<=N, the C stable range k<=2N, and further type-A rank-one, top-degree and low-sector cases. Its reported GL2 k=3 campaigns close total fine degrees four and five. The latest prospective tests are GL (N,k,|nu|)=(2,3,6) and literal SL (2,4,5); their exhaustive campaigns are not certified completed results. These are reported project baselines, not computations independently replayed by this audit. See the [admission record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/stable-cartan-admission-audit-2026-10-17.md) for provenance.
 
 The relevant public results have narrower or different conclusions:
 
@@ -80,4 +80,4 @@ The relevant public results have narrower or different conclusions:
 
 ## Research milestones and relation to other entries
 
-Keep the physical 2|3 case, type-A/type-C workstreams and first residual finite sectors under this single row. The nearby [#83](83-n4-sym-first-obstruction-parity.md) concerns a quantum differential and parity selection, and [#84](84-n4-sym-classical-bmn-onset.md) concerns the first appearance of classical nongravitons. Neither follows from C1 alone. Previously proposed stable-image Cartan faithfulness is a separate assertion; its counterexamples do not refute this saturation problem.
+Keep the physical 2|3 case, type-A/type-C workstreams and first residual finite sectors under this single row. The nearby [#83](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/83-n4-sym-first-obstruction-parity.md) concerns a quantum differential and parity selection, and [#84](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/84-n4-sym-classical-bmn-onset.md) concerns the first appearance of classical nongravitons. Neither follows from C1 alone. Previously proposed stable-image Cartan faithfulness is a separate assertion; its counterexamples do not refute this saturation problem.

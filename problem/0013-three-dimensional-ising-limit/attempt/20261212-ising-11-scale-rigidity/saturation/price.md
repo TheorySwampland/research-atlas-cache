@@ -90,7 +90,7 @@ $$
 * 只改变一枚 $Y$ 奖励系数 $v_j$，固定 $d$ 及其它全部数据，且保持可行前提时，一个等价类只允许一个该系数。因为 (1) 在同一 $d$ 强制 $a=1$，两份 $Y$ 驻性之差为 $(v'_j-v_j)R'_j(\mu)=0$，而 $R'_j(\mu)\ge b_Y(\mu)>0$ 在源上几乎处处，使用 GHS 和活跃下盖。此条无需 (5)。
 * 即使按 [紧参数选权 (1)–(4)](compact.md) 对整个紧区间选了共同的权，(3) 也只限制每个零集族。相互奇异的测度可以弱收敛到同一测度。未从弱紧性推出共用零集族，也未把同一支撑闭包当作相互绝对连续。[并源判别 (1)](union.md) 给出等价性的一项标量判据，[稳定性 (1)](stability.md) 允许两份加权饱和测度在总变差下接近。无撤回的旧结论。
 
-[target]: ../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
+[target]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
 [compression]: ../../20261211-ising-c4-10-replica-coupling/tilt/compression.md
 [equal]: ../../20261211-ising-c4-10-replica-coupling/tilt/equal.md
 [class]: ../../20261211-ising-c4-10-replica-coupling/tilt/class.md

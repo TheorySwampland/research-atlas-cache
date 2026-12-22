@@ -1,14 +1,14 @@
 # 48. A CP-broken deconfined thermal phase in pure SU(2) Yang–Mills
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-48) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-round4-research-2026-09-30.md) · [Formulation revision](../records/b-grade-formulation-2026-09-30.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-48) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-round4-research-2026-09-30.md) · [Formulation revision](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/b-grade-formulation-2026-09-30.md)
 
 Stable problem ID: 48. Reviewed and reformulated 2026-09-30. **Well-posedness: Version awaiting specification. Precision: B. Open status: Open in source; formulation incomplete.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-48).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-48).
 
 ## Physical target retained
 
-Consider ordinary four-dimensional pure SU(2) Yang–Mills theory at $\theta=\pi$, at positive temperature $T$ on $\mathbb R^3\times S^1_{1/T}$ in Euclidean signature. There is no dynamical fundamental matter, supersymmetric extension, center-stabilizing deformation, or compact spatial direction in the final theory. Use the integer-normalized angle and common regulator specified in [the common regulator](../formulations/su2-theta-regulator-2026-09-30.md).
+Consider ordinary four-dimensional pure SU(2) Yang–Mills theory at $\theta=\pi$, at positive temperature $T$ on $\mathbb R^3\times S^1_{1/T}$ in Euclidean signature. There is no dynamical fundamental matter, supersymmetric extension, center-stabilizing deformation, or compact spatial direction in the final theory. Use the integer-normalized angle and common regulator specified in [the common regulator](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/su2-theta-regulator-2026-09-30.md).
 
 The proposed physical phase is a nonempty open temperature interval in which **CP and the thermal $\mathbb Z_2$ center symmetry are both spontaneously broken in the same extremal equilibrium state**. In the topological-density and fundamental-Polyakov-loop version retained from the previous dossier, its completion criterion is
 $$
@@ -25,7 +25,7 @@ The shorthand $T_{\mathrm{dec}}(\pi)<T_{\mathrm{CP}}$ describes the target only 
 
 This section supplies an **A-level mathematical test formulation**, not an upgrade of the full physical entry. It chooses explicit finite integrals, an ultraviolet sequence, two observables, and an order of source removal. Its equivalence to the extremal-state target above is not asserted.
 
-**Shared ultraviolet definition.** Use exactly the admissible SU(2) Wilson integral, overlap-index charge $Q_n$, coupling $g_n^2=1/n$, lattice spacing $a_n$, periodic extents $N_0,N_s$, and four-volume $\mathcal V_n$ defined in [the common regulator](../formulations/su2-theta-regulator-2026-09-30.md). Set $\tau=1/T$, so the ultraviolet limit is taken with $T$ and $L$ fixed, not at a fixed temporal number of lattice sites. Write $V_{3,n}=a_n^3N_s^3$.
+**Shared ultraviolet definition.** Use exactly the admissible SU(2) Wilson integral, overlap-index charge $Q_n$, coupling $g_n^2=1/n$, lattice spacing $a_n$, periodic extents $N_0,N_s$, and four-volume $\mathcal V_n$ defined in [the common regulator](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/su2-theta-regulator-2026-09-30.md). Set $\tau=1/T$, so the ultraviolet limit is taken with $T$ and $L$ fixed, not at a fixed temporal number of lattice sites. Write $V_{3,n}=a_n^3N_s^3$.
 
 **A fixed finite-flow center probe.** Starting from $U$, evolve the links by Wilson gradient flow, using the usual unrestricted Wilson plaquette action as the flow generator, with initial condition $V_0=U$. Precisely, use the link-flow equation (1.4) of [Lüscher, *Properties and uses of the Wilson flow in lattice QCD*](https://arxiv.org/abs/1006.4518v3), with its generator and coupling conventions and with SU(3) replaced by SU(2). The hard admissibility constraint defines the integration domain only; it is not differentiated in the flow equation. Choose physical flow time
 $$

@@ -1,6 +1,6 @@
 # 87. Cartan faithfulness of physical symplectic stable cohomology
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-87) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Admission and source audit](../records/stable-cartan-admission-audit-2026-10-17.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-87) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Admission and source audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/stable-cartan-admission-audit-2026-10-17.md)
 
 Stable problem ID: 87. Formulated, audited and admitted 2026-10-17. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 
@@ -8,7 +8,7 @@ Current significance assessed 2026-10-17. This is a classical, physical-coeffici
 
 ## Fixed objects
 
-Use the [shared relative-cohomology contract](../formulations/stable-cartan-relative-complex-2026-10-17.md), with ground field \(\mathbb C\), coefficient superalgebra
+Use the [shared relative-cohomology contract](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/stable-cartan-relative-complex-2026-10-17.md), with ground field \(\mathbb C\), coefficient superalgebra
 
 \[
 A=\mathbb C[z_+,z_-]\otimes\Lambda(\theta_1,\theta_2,\theta_3),
@@ -48,7 +48,7 @@ An affirmative proof establishes injectivity of Cartan restriction on the actual
 
 ## Existing baseline and audits
 
-The original project's general C2 assertion included unitary, symplectic and even-orthogonal towers. The [admission audit](../records/stable-cartan-admission-audit-2026-10-17.md) records its counterexamples and the source-to-intrinsic comparison. Those failures do not determine the present symplectic statement.
+The original project's general C2 assertion included unitary, symplectic and even-orthogonal towers. The [admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/stable-cartan-admission-audit-2026-10-17.md) records its counterexamples and the source-to-intrinsic comparison. Those failures do not determine the present symplectic statement.
 
 The non-Coulomb unitary gravitons reported in [2610.20340v1](https://arxiv.org/html/2610.20340v1) cannot simply be transported along a Lie-algebra embedding: nontriviality, the relevant invariant expression and stable-image membership all require new checks. In particular, [2610.22332v1, §2](https://arxiv.org/html/2610.22332v1) describes symplectic stable multi-traces using even-length single-trace generators; the odd-length SU(3) example does not provide a symplectic counterexample.
 

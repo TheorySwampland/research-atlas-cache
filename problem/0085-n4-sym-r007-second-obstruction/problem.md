@@ -1,16 +1,16 @@
 # 85. The second quantum obstruction of the SU(3) R-007 class
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-85) · [Parent #82](82-n4-sym-e2-degeneration.md) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Source audit](../records/n4-sym-q-cohomology-research-2026-10-16.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-85) · [Parent #82](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/82-n4-sym-e2-degeneration.md) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Source audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/n4-sym-q-cohomology-research-2026-10-16.md)
 
 Stable problem ID: 85. Formulated, audited and admitted 2026-10-16. **Active subproblem of #82. Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Supported open.** Current significance assessed 2026-10-16.
 
-**Parent problem: [#82](82-n4-sym-e2-degeneration.md).**
+**Parent problem: [#82](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/82-n4-sym-e2-degeneration.md).**
 
 ## Specified question
 
-Use the full perturbative SU(N) local-operator complex and reduced obstruction pages fixed in [#82](82-n4-sym-e2-degeneration.md), now at N=3. No assumption that Coulomb-type classes cannot be lifting targets is imposed.
+Use the full perturbative SU(N) local-operator complex and reduced obstruction pages fixed in [#82](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/82-n4-sym-e2-degeneration.md), now at N=3. No assumption that Coulomb-type classes cannot be lifting targets is imposed.
 
-Use the [classical BMN algebra of #84](84-n4-sym-classical-bmn-onset.md#fixed-classical-bmn-contract). Identify R-007 independently of its proposed quantum survival. Let V be the charge-conjugation-odd, SU(3)_R highest-weight subspace of classical BMN cohomology with
+Use the [classical BMN algebra of #84](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/84-n4-sym-classical-bmn-onset.md#fixed-classical-bmn-contract). Identify R-007 independently of its proposed quantum survival. Let V be the charge-conjugation-odd, SU(3)_R highest-weight subspace of classical BMN cohomology with
 
 \[
 (2J_1,2J_2;2q_1,2q_2,2q_3)=(5,5;14,8,8),\qquad q_i=R_i+J,

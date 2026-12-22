@@ -30,7 +30,7 @@ $$
 * 本目录另有直接全律判据，如[全偶重构](seam/even.md)及[三半面代价](seam/price.md)。仍须在原模型证明跨切线读数相同或代价的正下界。另一充分路径见 [t16w 内段判据 (1)–(2)][segment] 与 [07 排慢漂移][drift]。只在某个不变子集成立的等式不能替代该判据对全部切线的要求。
 * 现状是同一子列的矩与律可对齐，跨列选择尚未完成。没有把非零 OS、非高斯、伸缩或共形的不同存在见证合并。上述新稿均是研究候选，复用上游各自的局部核查和勘误，没有给全链复核或新增 Lean 验收。旧稿以 [RECOVERY.md](RECOVERY.md) 为入口，本轮续看 [ATTEMPT.md](ATTEMPT.md) 与 [FORUM.md](FORUM.md) 末段。
 
-[C]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md
+[C]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md
 [units]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md
 [segment]: ../20261211-conformal-locality/light/selection.md
 [drift]: ../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md

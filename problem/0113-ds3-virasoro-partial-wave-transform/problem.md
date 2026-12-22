@@ -1,6 +1,6 @@
 # 113. Two-branch gravitational Virasoro partial-wave transform on the four-punctured sphere
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-113) · [Fixed two-branch contract](../formulations/113-ds3-fixed-channel-contract-2026-10-26.md) · [Second formulation and status audit](../records/de-sitter-fixed-contract-reassessment-2026-10-26.md) · [Initial admission](../records/de-sitter-atlas-admission-audit-2026-10-26.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-113) · [Fixed two-branch contract](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/113-ds3-fixed-channel-contract-2026-10-26.md) · [Second formulation and status audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/de-sitter-fixed-contract-reassessment-2026-10-26.md) · [Initial admission](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/de-sitter-atlas-admission-audit-2026-10-26.md)
 
 Stable problem ID: 113. Admitted and refined in two reviews on 2026-10-26. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 
@@ -15,7 +15,7 @@ Both chiralities of the ket have charge \(c\). Use the independent real-polariza
 =\overline{C_c^\infty(\mathcal T_{0,4},\mathcal L_{c,\boldsymbol\nu})}^{\|\cdot\|_{\rm grav}},
 \]
 
-with the source Ward-transformation line and ghost/half-density pairing. Its fixed sphere-gauge expression is the integral of \(|\Psi|^2d^2z\) over the full marked cover, with the positive overall normalization set to one. This selected realization is independent of the unknown waves; the statement does not define its Hilbert space as their range. The [technical contract](../formulations/113-ds3-fixed-channel-contract-2026-10-26.md) fixes markings, block germs, pole exclusions, measures and equality topology.
+with the source Ward-transformation line and ghost/half-density pairing. Its fixed sphere-gauge expression is the integral of \(|\Psi|^2d^2z\) over the full marked cover, with the positive overall normalization set to one. This selected realization is independent of the unknown waves; the statement does not define its Hilbert space as their range. The [technical contract](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/113-ds3-fixed-channel-contract-2026-10-26.md) fixes markings, block germs, pole exclusions, measures and equality topology.
 
 For \(\nu>0\) and \(s\in\mathbb R\), require the exact descendant-normalized germ
 
@@ -50,7 +50,7 @@ The previous domain choice is now the specified real-polarization completion. Th
 
 An arbitrary orthonormal basis or a Gram-operator square root does not satisfy the fixed block germ. A change to more branches, an extra spectral sector, another completion or weaker asymptotics is a different proposition. Ordinary Verlinde-loop normality is not assumed: the two branches generally have different loop eigenvalues. The selected statement also does not require ordinary unitary highest-weight Virasoro modules at nonreal central charge.
 
-The [original broader formulation](../formulations/ds3-virasoro-partial-waves-2026-10-26.md) remains **B as an extension**. Its global channel-selection problem is not proved solved merely by selecting this testable ansatz. It has no second main-table row or additional stable ID.
+The [original broader formulation](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/ds3-virasoro-partial-waves-2026-10-26.md) remains **B as an extension**. Its global channel-selection problem is not proved solved merely by selecting this testable ansatz. It has no second main-table row or additional stable ID.
 
 ## Renewed open-status audit
 
@@ -60,7 +60,7 @@ The audit additionally distinguishes the parabolic/cusp boundary sector of [Kim�
 
 The next status test is a concrete obstruction or realization of the exact two-branch Gram identity, including the global marked cover. A contradiction for one allowed parameter value disproves the universal candidate. It must not be described as a no-go for the broader dS3 quantization.
 
-The [further source audit](../records/de-sitter-further-research-2026-10-26.md#effect-on-the-existing-atlas-entries) adds [Chae, 2610.30126v2, §§6.3–6.4 and 7](https://arxiv.org/pdf/2610.30126): its finite OPE ensemble and compact-support collar estimate do not establish full-cover gravitational Plancherel. Global norm and mapping-class issues remain in its outlook. A useful first test of this candidate is packet-norm summability over deck translates; a local collision-end normalization alone cannot settle it. The additional consistency screen changes neither the grade nor the status.
+The [further source audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/de-sitter-further-research-2026-10-26.md#effect-on-the-existing-atlas-entries) adds [Chae, 2610.30126v2, §§6.3–6.4 and 7](https://arxiv.org/pdf/2610.30126): its finite OPE ensemble and compact-support collar estimate do not establish full-cover gravitational Plancherel. Global norm and mapping-class issues remain in its outlook. A useful first test of this candidate is packet-norm summability over deck translates; a local collision-end normalization alone cannot settle it. The additional consistency screen changes neither the grade nor the status.
 
 ## Current significance
 

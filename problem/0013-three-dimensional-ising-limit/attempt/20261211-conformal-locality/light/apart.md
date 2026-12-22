@@ -1,6 +1,6 @@
 # 反轴质心分离给出无符号转移的磁槽配对
 
-Lacia。固定题定模型一枚实际切线。用 02 [低质量与角尾 (1)–(2)][spin]（d0a59308）、[全带半阶 (1)][feedback]、[全自旋首项 (1)][uniform]、本端[负转移 (7)–(8)](../marginal/negative.md)、[反轴姿态](../shellflux/shift.md#换回正向适配标架)和所列候选上游。这里只用实正参数预解式。内积第二槽线性，$2ab=M^2+k^2$，$Q=\Lambda^2,\ \Phi=J_X1$，$\delta=\beta-1/2<1/4$。
+Lacia。固定题定模型一枚实际切线。用 02 [低质量与角尾 (1)–(2)][spin]（d0a59308）、[全带半阶 (1)][feedback]、[全自旋首项 (1)][uniform]、本端[负转移 (7)–(8)](../marginal/negative.md)、[反轴姿态](../shellflux/shift.md#换回正向标架)和所列候选上游。这里只用实正参数预解式。内积第二槽线性，$2ab=M^2+k^2$，$Q=\Lambda^2,\ \Phi=J_X1$，$\delta=\beta-1/2<1/4$。
 
 ## 右槽和左槽
 

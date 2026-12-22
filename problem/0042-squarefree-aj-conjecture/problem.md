@@ -1,8 +1,8 @@
 # 42. Corrected squarefree AJ conjecture for all knots
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-42) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Five-addition review](../records/hep-th-five-additions-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-42) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Five-addition review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-five-additions-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-42).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-42).
 
 Stable problem ID: 42. Reviewed 2026-09-29. **Well-posedness: Pass for the specified revised version. Precision: A. Open status: Supported open; the unrevised multiplicity-sensitive formula is excluded.**
 
@@ -72,7 +72,7 @@ Equality takes place in $\mathbb Q(M)[L]$. Consequently, precisely the nonzero r
 
 **Mathematics: Tier 1, lower.** The remaining contribution is an exact all-knots bridge between two independently constructed invariants: the primitive quantum recurrence and the reduced geometric boundary curve. It would close a central universal gap that neither $q$-holonomicity nor the known special classes fills. The range includes Tier 2 upper because the correspondence retains only generic reduced boundary support, without multiplicities, a complete character variety, or a classification of knots.
 
-**Cross-field contribution and limits.** The bridge is between a difference operator and a classical moduli curve. It contains no volume-growth estimate, no root-of-unity limit, no complete WKB expansion, and no multiplicity or Stokes information. In particular, it is distinct from [problem 3](03-colored-jones-volume-conjecture.md), and its physics rating does not inherit that entry's leading-exponential geometric content. It also provides no classification of knots or character varieties.
+**Cross-field contribution and limits.** The bridge is between a difference operator and a classical moduli curve. It contains no volume-growth estimate, no root-of-unity limit, no complete WKB expansion, and no multiplicity or Stokes information. In particular, it is distinct from [problem 3](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/03-colored-jones-volume-conjecture.md), and its physics rating does not inherit that entry's leading-exponential geometric content. It also provides no classification of knots or character varieties.
 
 **Plausible range and confidence.** Physics: Tier 2 lower–upper, medium. Mathematics: Tier 2 upper–Tier 1 lower, medium. These assess the remaining universal squarefree correspondence, without credit for a stronger quantum-geometry program.
 

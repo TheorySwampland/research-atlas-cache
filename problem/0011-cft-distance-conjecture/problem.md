@@ -1,10 +1,10 @@
 # 11. 2D CFT distance: infinite distance ⇒ gap closure
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-11) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-11) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 11. Original precision: **C**. Not included in this review of the 30 original A entries.
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-11).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-11).
 
 **Specified proposition.** On the conformal manifold of compact unitary 2D CFTs at fixed c, quotient by dualities and use Zamolodchikov geodesic distance. Require \(d_Z(p_0,p(t))\to\infty\Rightarrow\Delta_{\rm gap}(p(t))\to0\).
 

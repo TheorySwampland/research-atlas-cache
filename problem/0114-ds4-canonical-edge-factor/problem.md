@@ -1,12 +1,12 @@
 # 114. Fixed Gaussian tube-splitting test of the dS4 edge factor
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-114) · [Complete finite-matrix contract](../formulations/114-ds4-fixed-gluing-contract-2026-10-26.md) · [Second formulation and status audit](../records/de-sitter-fixed-contract-reassessment-2026-10-26.md) · [Initial admission](../records/de-sitter-atlas-admission-audit-2026-10-26.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-114) · [Complete finite-matrix contract](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/114-ds4-fixed-gluing-contract-2026-10-26.md) · [Second formulation and status audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/de-sitter-fixed-contract-reassessment-2026-10-26.md) · [Initial admission](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/de-sitter-atlas-admission-audit-2026-10-26.md)
 
 Stable problem ID: 114. Admitted and refined in two reviews on 2026-10-26. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 
 ## Selected proposition
 
-Determine whether the explicitly prescribed Euclidean Gaussian tube split in the [technical contract](../formulations/114-ds4-fixed-gluing-contract-2026-10-26.md) reproduces the complete reference edge factor of pure dS4 gravity. This selects a testable boundary-factor construction. It does not assert a Lorentzian canonical interpretation or that every valid gravitational edge construction uses this split.
+Determine whether the explicitly prescribed Euclidean Gaussian tube split in the [technical contract](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/114-ds4-fixed-gluing-contract-2026-10-26.md) reproduces the complete reference edge factor of pure dS4 gravity. This selects a testable boundary-factor construction. It does not assert a Lorentzian canonical interpretation or that every valid gravitational edge construction uses this split.
 
 On the unit round \(S^4\subset\mathbb R^5\), cut around the bifurcation sphere \(B=\{X_1=X_2=0\}\) along \(X_1^2+X_2^2=\sin^2\epsilon\). Use the fixed minimal de Donder tensor/ghost weak forms, with full componentwise boundary data retained for sewing. The regulator consists of projected ambient polynomial spaces of degree at most \(N\), with the specified tensor trace closure and exact positive \(L^2\) Gram matrices. All changes of interior/interface coordinates occur before the Gaussian calculation; their entire Gram normalization is assigned to the interior factor.
 
@@ -53,7 +53,7 @@ The geometry, finite spaces, weak forms, boundary image, orthogonal complement, 
 
 The full finite regulator is shared before Gaussian factorization. Thus a local interface normalization is not silently discarded when independently regularized determinants are sewn. The exterior and cap ghost extensions generally have different normal derivatives; the selected image is deliberately asymmetric and is not assumed to be a globally pure-gauge tensor.
 
-The [original canonical bulk–corner construction](../formulations/ds4-canonical-edge-factor-2026-10-26.md) remains a **B-grade extension**. Even an affirmative answer here would not establish a Lorentzian Hamiltonian, a positive trace, gauge/regulator independence, or the identification of the complementary factor with the radiative thermal partition function. Those are distinct bridges, with no extra row or stable ID assigned.
+The [original canonical bulk–corner construction](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/formulations/ds4-canonical-edge-factor-2026-10-26.md) remains a **B-grade extension**. Even an affirmative answer here would not establish a Lorentzian Hamiltonian, a positive trace, gauge/regulator independence, or the identification of the complementary factor with the radiative thermal partition function. Those are distinct bridges, with no extra row or stable ID assigned.
 
 ## Renewed open-status audit
 
@@ -63,7 +63,7 @@ Generic Gaussian and determinant-sewing identities control total factorization, 
 
 The next test is a low angular-sector computation with the actual exterior-image projection, followed by the zero-mode/phase and finite-part comparison. A simple finite-scheme mismatch is possible. It must be recorded as failure of this candidate rather than repaired by an adjustable constant or described as a no-go for all gravitational edge factors.
 
-The [further source audit](../records/de-sitter-further-research-2026-10-26.md) identifies two separately motivated B-grade targets: complete small-black-hole observer factorization and uniform near-replica normalization, including lifted collective modes. Neither is the present fixed-temperature tube equality. They are retained as unnumbered formulation routes; they do not upgrade this candidate's physical scope or significance.
+The [further source audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/de-sitter-further-research-2026-10-26.md) identifies two separately motivated B-grade targets: complete small-black-hole observer factorization and uniform near-replica normalization, including lifted collective modes. Neither is the present fixed-temperature tube equality. They are retained as unnumbered formulation routes; they do not upgrade this candidate's physical scope or significance.
 
 ## Reassessed significance
 

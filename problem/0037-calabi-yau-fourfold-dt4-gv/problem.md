@@ -1,8 +1,8 @@
 # 37. Genus-zero DT4/GV correspondence with one degree-four insertion
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-37) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-37) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-37).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-37).
 
 Stable problem ID: 37. Reviewed 2026-09-29. **Well-posedness: Repaired. Precision: A. Open status: Supported open.**
 
@@ -59,4 +59,4 @@ The essential quantifier remains \(\exists o_\beta\,\forall\gamma\). Choosing si
 
 Fresh searches included “DT4 Gopakumar 2025,” “DT4 Gopakumar 2026,” “genus zero DT4 counterexample,” and “DT-GV 2026 correspondence.” [Cao–Qu, v2, 2026-04-20](https://arxiv.org/abs/2012.04415v2) proves a fiber-class comparison under orientation compatibility and explicitly removes a flawed earlier Hilbert-scheme argument. [Chung–Won, v1, 2026-03-06](https://arxiv.org/html/2603.05823v1) still states the general primary equality as a conjecture while computing a local example. Neither resolves arbitrary compact fourfolds. No general claimed proof or counterexample was located; this is a bounded literature check.
 
-The scope remains a single degree-four insertion. The current significance assessment, including the subsequent local-projective-plane result, is recorded in the [2026-10-08 full review](../records/full-current-significance-review-2026-10-08.md#problem-37).
+The scope remains a single degree-four insertion. The current significance assessment, including the subsequent local-projective-plane result, is recorded in the [2026-10-08 full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-37).

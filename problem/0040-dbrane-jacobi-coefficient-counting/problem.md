@@ -1,10 +1,10 @@
 # 40. Generic Euler characteristics of the (1,1,1,N) D-brane vacuum quotients
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-40) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-bps-additions-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-40) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-bps-additions-2026-09-29.md)
 
 Stable problem ID: 40. Prepared and checked 2026-09-29. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-40).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-40).
 
 **Specified proposition.** For each integer $N\ge1$, take $V_1=V_2=V_3=\mathbb C$, $V_4=\mathbb C^N$, adjoint fields $\Phi_i^{(k)}\in\operatorname{End}(V_k)$ for $i=1,2,3$, and arrows $Z^{(k\ell)}\in\operatorname{Hom}(V_\ell,V_k)$ for $k\ne\ell$. Let $c=(c^{(k\ell)})_{k<\ell}\in(\mathbb C^*)^6$, with $c^{(\ell k)}=c^{(k\ell)}$. Fix the corrected cubic-plus-linear polynomial superpotential $\mathcal W=\mathcal W_1+\cdots+\mathcal W_4$ of [Chowdhury–Garavuso–Mondal–Sen, arXiv:1511.06978v2, equations (2.1)–(2.4)](https://arxiv.org/html/1511.06978v2#S2), with $N_4=N$. This includes the minus sign on $\operatorname{Tr}(Z^{(13)}Z^{(34)}Z^{(41)})$ and the fixed relative cubic coefficient.
 
@@ -84,7 +84,7 @@ The direct calculation frontier located is $N=6$; the largest reported symbolic 
 
 **Limits.** The selected object is the corrected cubic-plus-linear polynomial model motivated by the small-background scaling regime; this row does not assert that all higher string corrections or every background are described by that polynomial. Euler characteristic ignores nilpotent multiplicity and does not by itself determine the number of distinct vacua, a Hilbert polynomial degree, a Behrend-weighted count, or the refined spin character. In the sequel's smooth pure-dimensional interpretation, $P(-1)=(-1)^d\chi(\mathcal M)$, summed componentwise; an unsigned Euler identity is not automatically the physical index on arbitrary positive-dimensional components. The stronger statement that the quotient consists of isolated reduced points would bridge several of these counts, but is deliberately separate. Non-BPS sectors and the unresolved $(1,1,2,3)$ calculation in the 2026 paper lie outside this row.
 
-**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 lower, medium confidence. Mathematics: Tier 3 upper–Tier 2 lower, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](../records/full-current-significance-review-2026-10-08.md#problem-40).
+**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 lower, medium confidence. Mathematics: Tier 3 upper–Tier 2 lower, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-40).
 
 ## Well-posedness and open-status check
 

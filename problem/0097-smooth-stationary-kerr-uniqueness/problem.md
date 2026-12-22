@@ -1,10 +1,10 @@
 # 97. Smooth stationary Kerr uniqueness without a small-spin hypothesis
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-97)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-97)
 
 Stable problem ID: 97. Admitted 2026-10-23.
 
-[Admission and audits](../records/broad-expansion-second-admission-audit-2026-10-23.md) · [Initial screening](../records/hep-th-broad-expansion-screening-2026-10-22.md) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+[Admission and audits](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/broad-expansion-second-admission-audit-2026-10-23.md) · [Initial screening](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-broad-expansion-screening-2026-10-22.md) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md)
 
 Formulated and audited 2026-10-23. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -120,6 +120,6 @@ The marker **‡** means that the current assessments provisionally credit the t
 
 ## Relation to the atlas and research entry point
 
-The candidate is distinct from [#49](49-kerr-cauchy-horizon-inextendibility.md), which concerns generic dynamical interior inextendibility, [#34](34-ads-scalar-collapse.md), which concerns evolution with a reflecting AdS boundary, and [#35](35-ads-riemannian-penrose-inequality.md), which concerns a time-symmetric geometric inequality. It does not duplicate a full-range Kerr stability target.
+The candidate is distinct from [#49](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/49-kerr-cauchy-horizon-inextendibility.md), which concerns generic dynamical interior inextendibility, [#34](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/34-ads-scalar-collapse.md), which concerns evolution with a reflecting AdS boundary, and [#35](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/35-ads-riemannian-penrose-inequality.md), which concerns a time-symmetric geometric inequality. It does not duplicate a full-range Kerr stability target.
 
 The most useful next research step is to identify an explicit geometric consequence of GR, SBS and maximality that supplies global continuation without assuming the desired Kerr conclusion. Deriving NT would be one sufficient route if the announced nontrapping theorem is correct; it is not asserted to be necessary or the only route. A proof confined to small spin or to a neighborhood of infinity should be reported as partial progress with those boundaries retained.

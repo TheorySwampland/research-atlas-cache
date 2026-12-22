@@ -1,8 +1,8 @@
 # 22. Large-N spontaneous anisotropy in Euclidean IKKT
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-22) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-22) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-22).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-22).
 
 Stable problem ID: 22. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -26,7 +26,7 @@ Stable problem ID: 22. Reviewed 2026-09-29. **Well-posedness: Pass after clarifi
 
 ## Well-posedness and open-status check
 
-**Verdict: PASS with quantifier clarification; retain A.** Current significance is assessed separately in the [8 October review](../records/full-current-significance-review-2026-10-08.md#problem-22). The original entry already included nonvanishing normalizers and existence of the limits in its completion conditions. The only textual ambiguity was the scope of “all sufficiently large N” relative to epsilon. The revised wording spells out the natural iterated-limit reading: for every fixed sufficiently small positive epsilon there is a possibly epsilon-dependent integer threshold. This is clarification of the existing candidate, not replacement by a favorable subsequence or a new regulator.
+**Verdict: PASS with quantifier clarification; retain A.** Current significance is assessed separately in the [8 October review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-22). The original entry already included nonvanishing normalizers and existence of the limits in its completion conditions. The only textual ambiguity was the scope of “all sufficiently large N” relative to epsilon. The revised wording spells out the natural iterated-limit reading: for every fixed sufficiently small positive epsilon there is a possibly epsilon-dependent integer threshold. This is clarification of the existing candidate, not replacement by a favorable subsequence or a new regulator.
 
 The integration space is a finite-dimensional real vector space, the bosonic action is nonnegative, and the Pfaffian is a fixed polynomial. The strictly positive quadratic source therefore ensures absolute convergence of the partition integral and every polynomial numerator. It does not ensure a nonzero partition function: complex cancellations remain possible. Eventual nonvanishing must be proved along with the large-N statement. Reflection of the tenth matrix conjugates the Euclidean Pfaffian while preserving the source and the quadratic observables, explaining why defined second moments are real. Positivity and ordered extents should not be inferred merely from the observable's nonnegative pointwise value. No positivity assumption is needed for the actual proposition.
 

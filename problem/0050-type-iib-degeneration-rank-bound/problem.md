@@ -1,10 +1,10 @@
 # 50. Type-II Calabi–Yau threefold degenerations: the b ≤ 19 bound
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-50) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-swampland-landscape-research-2026-10-04.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-50) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-swampland-landscape-research-2026-10-04.md)
 
 Stable problem ID: 50. Reviewed 2026-10-04. **Well-posedness: Pass. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-50).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-50).
 
 **Specified proposition.** For every proper flat projective degeneration $f:\mathcal X\to\Delta$ over the complex unit disk, smooth over $\Delta^*=\Delta\setminus\{0\}$, assume that each noncentral fiber $X_t$ is a smooth connected projective threefold satisfying
 $$

@@ -1,10 +1,10 @@
 # 32. Strong rationality of arbitrary finite-group VOA orbifolds
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-32) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-32) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 32. Reviewed 2026-09-29. **Well-posedness: Pass. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-32).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-32).
 
 **Specified proposition.** For every strongly rational complex VOA \(V\) and finite subgroup \(G\le\operatorname{Aut}(V)\), prove that
 \[

@@ -1,6 +1,6 @@
 # 68. Cigar reflection from non-singlet MQM microstates
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-68) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research and review record](../records/hep-th-symmetry-confinement-holography-cigar-research-2026-10-09.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-68) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research and review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-symmetry-confinement-holography-cigar-research-2026-10-09.md)
 
 Stable problem ID: 68. Reviewed 2026-10-09. **Well-posedness: Version awaiting specification. Precision: B. Open status: Open in source; formulation incomplete.**
 

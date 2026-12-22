@@ -1,8 +1,8 @@
 # 3. Colored-Jones volume conjecture for all hyperbolic knots
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-3) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-3) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-3).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-3).
 
 Stable problem ID: 3. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -43,4 +43,4 @@ The exact color/root relation matters. Lê's [lecture notes, §4.9 and Exercise 
 
 The status check combined the original formulation with Chen–Zhu's explicit restricted theorem and fresh searches for general proofs, counterexamples, root-of-unity vanishing, and 2025–2026 advances. Kakuta's April 2026 paper concerns the figure-eight knot and Borromean rings under specific deformations; it does not settle the class quantified here. [Hughes et al., February 2025, §5](https://arxiv.org/html/2502.18575v1) propose a different numerical phase prescription, which is neither a proof nor a refutation of this row. No authoritative general resolution was located. This is a supported literature-status assessment, not a guarantee that every unpublished claim has been examined.
 
-The audit fixes the scope as leading exponential recovery of hyperbolic volume for all hyperbolic knots. The current contribution assessment is in the [8 October 2026 review](../records/full-current-significance-review-2026-10-08.md#problem-3). Do not add all links, closed-manifold Turaev–Viro asymptotics, coefficient-level Chern–Simons expansions, or consequences of the stronger arbitrary-knot simplicial-volume conjecture.
+The audit fixes the scope as leading exponential recovery of hyperbolic volume for all hyperbolic knots. The current contribution assessment is in the [8 October 2026 review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-3). Do not add all links, closed-manifold Turaev–Viro asymptotics, coefficient-level Chern–Simons expansions, or consequences of the stronger arbitrary-knot simplicial-volume conjecture.

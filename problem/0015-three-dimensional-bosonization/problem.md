@@ -1,10 +1,10 @@
 # 15. Independent continuum construction of 3D seed bosonization
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-15) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-15) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 15. Original precision: **C**. Not included in this review of the 30 original A entries.
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-15).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-15).
 
 **Specified proposition.** On a closed oriented spin Riemannian three-manifold M with background U(1) connection A, fix global and contact-term conventions. Independently construct the continuum generating functional of a critical complex scalar coupled to U(1)₁, and prove equality to the fermionic side defined by \(|\det\slashed D_A|e^{-i\pi\eta(\slashed D_A)/2}\) and the corresponding gravitational terms.
 

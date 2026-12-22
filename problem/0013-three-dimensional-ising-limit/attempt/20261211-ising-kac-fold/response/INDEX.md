@@ -30,4 +30,4 @@
 
 06 端的[等价表](../../20261211-c4-06-exterior-response/inverse/equivalence.md)涉及任意大有限图。09 端的[双背景逆核](../../20261211-ising-c4-09/polar/inverse.md)还要反向的逐项乘积序。六站结果没有覆盖这些全称量词。即使获得正势，还需在实际格距之间比较，才能排除交叉。
 
-[target]: ../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
+[target]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限

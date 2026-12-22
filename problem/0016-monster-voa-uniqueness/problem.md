@@ -1,10 +1,10 @@
 # 16. FLM uniqueness of the Monster VOA
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-16) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-16) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 16. Reviewed 2026-09-29. **Well-posedness: Pass. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-16).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-16).
 
 **Specified proposition.** For every strongly rational holomorphic complex VOA \(V\) with central charge \(c(V)=24\) and weight-one space \(V_1=0\), prove \(V\cong V^\natural\), where \(V^\natural\) is the Frenkel–Lepowsky–Meurman moonshine VOA. Strongly rational means simple, self-contragredient, rational, \(C_2\)-cofinite, and of CFT type. The isomorphism is complex-linear and preserves the vacuum, conformal vector, and state–field correspondence.
 
@@ -36,4 +36,4 @@ The titles of existing classification papers can be misleading if read without h
 
 Fresh searches used “moonshine uniqueness conjecture 2026”, “moonshine uniqueness proof 2026”, and “moonshine module uniqueness conjecture 2026”, alongside checking the above primary papers and their dated versions. No later proof, counterexample, or credible claimed resolution of this precise statement was located. The assessment is bounded by searchable public literature, with unusually direct 2026 evidence for openness.
 
-**Scope/significance impact.** Retain the original-conjecture label within the specified class. The [2026-10-08 review](../records/full-current-significance-review-2026-10-08.md#problem-16) gives the current ratings. The mathematical consequence is completion of this central-charge-24 uniqueness/classification gap; it does not establish uniqueness of general nonchiral CFTs or arbitrary-central-charge theories.
+**Scope/significance impact.** Retain the original-conjecture label within the specified class. The [2026-10-08 review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-16) gives the current ratings. The mathematical consequence is completion of this central-charge-24 uniqueness/classification gap; it does not establish uniqueness of general nonchiral CFTs or arbitrary-central-charge theories.

@@ -1,12 +1,15 @@
 [source]
 repository = "https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang"
 
+# verbatim: other records store the hash of this snapshot, so it keeps the original bytes and its links stay relative.
+
 [[problem]]
 directory = "0001-lin-pei-divisibility"
 id = 1
 title = "Lin–Pei divisibility for holomorphic VOA characters"
 path = "research/problems/01-lin-pei-divisibility.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0002-calabi-yau-threefold-hodge-bound"
@@ -14,6 +17,7 @@ id = 2
 title = "Uniform boundedness of Hodge numbers for projective CY₃s"
 path = "research/problems/02-calabi-yau-threefold-hodge-bounds.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0003-colored-jones-volume-conjecture"
@@ -35,6 +39,7 @@ id = 5
 title = "Sine₂ limit at the spectral center of fixed-q=4 SYK"
 path = "research/problems/05-syk-sine2-universality.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0006-tree-amplituhedron-positive-geometry"
@@ -42,6 +47,7 @@ id = 6
 title = "Positive geometry of general tree m=4 amplituhedra"
 path = "research/problems/06-tree-amplituhedron-positive-geometry.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0007-yang-mills-existence-mass-gap"
@@ -56,6 +62,7 @@ id = 8
 title = "Coaction closure of primitive φ⁴ motivic periods (full realization version)"
 path = "research/problems/08-phi4-motivic-coaction.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0009-seven-loop-supergravity"
@@ -126,6 +133,7 @@ id = 18
 title = "The noncoprime, high-charge L² vanishing sector of Sen's conjecture"
 path = "research/problems/18-sen-noncoprime-vanishing.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0019-calabi-yau-movable-cone"
@@ -147,6 +155,7 @@ id = 21
 title = "The BFSS low-temperature energy coefficient with a fixed infrared prescription"
 path = "research/problems/21-bfss-low-temperature-energy.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0022-ikkt-anisotropy"
@@ -161,6 +170,7 @@ id = 23
 title = "Vafa–Witten S-duality on specified surfaces at all prime ranks"
 path = "research/problems/23-vafa-witten-s-duality.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0024-wrt-asymptotic-expansion"
@@ -175,6 +185,7 @@ id = 25
 title = "Completeness of the Martin sequence for equality of φ⁴ periods"
 path = "research/problems/25-martin-sequence-completeness.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0026-antipodal-amplitude-duality"
@@ -182,6 +193,7 @@ id = 26
 title = "All-loop antipodal amplitude–form-factor duality at symbol level"
 path = "research/problems/26-antipodal-amplitude-duality.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0027-heptagon-symbol-bootstrap"
@@ -196,6 +208,7 @@ id = 28
 title = "Graded unitarity of (2,q) Virasoro minimal VOAs (corrected parity)"
 path = "research/problems/28-virasoro-graded-unitarity.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0029-o3-lattice-mass-gap"
@@ -266,6 +279,7 @@ id = 38
 title = "All-loop complete monotonicity of the six-point MHV amplitude"
 path = "research/problems/38-six-point-complete-monotonicity.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0039-syk-r-charge-concentration"
@@ -273,6 +287,7 @@ id = 39
 title = "Finite-N R-charge concentration in the standard N=2 SYK model"
 path = "research/problems/39-syk-r-charge-concentration.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0040-dbrane-jacobi-coefficient-counting"
@@ -392,6 +407,7 @@ id = 56
 title = "Finiteness of deformation classes of projective CY₃ compactification geometries"
 path = "research/problems/56-calabi-yau-threefold-deformation-finiteness.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0057-localized-dgkt-scale-separation"
@@ -427,6 +443,7 @@ id = 61
 title = "Froissart growth with exact elastic unitarity"
 path = "research/problems/61-froissart-growth-elastic-unitarity.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0062-o4-exact-borel-reconstruction"
@@ -434,6 +451,7 @@ id = 62
 title = "Exact Borel reconstruction of the O(4) finite-density ground-state energy"
 path = "research/problems/62-o4-exact-borel-reconstruction.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0063-syk-strong-subsystem-eth"
@@ -441,6 +459,7 @@ id = 63
 title = "Central-band strong subsystem ETH for fixed-q=4 SYK"
 path = "research/problems/63-syk-strong-subsystem-eth.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0064-ising-energy-diffusion"
@@ -448,6 +467,7 @@ id = 64
 title = "Diffusive energy scaling in a fixed tilted-field Ising chain"
 path = "research/problems/64-ising-energy-diffusion.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0065-unitary-haagerup-c8"
@@ -483,6 +503,7 @@ id = 69
 title = "Higher-rank normalizable excited states in BFSS"
 path = "research/problems/69-bfss-higher-rank-excited-states.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0070-bfss-finite-mass-point-spectrum"
@@ -490,6 +511,7 @@ id = 70
 title = "Finite-mass accumulation of the BFSS positive point spectrum"
 path = "research/problems/70-bfss-finite-mass-point-spectrum.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0071-bfss-quadrupole-point-spectrum"
@@ -567,6 +589,7 @@ id = 81
 title = "Superconformal-index entropy across dressed black-hole phases"
 path = "research/problems/81-n4-sym-index-dressed-entropy.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0082-n4-sym-e2-degeneration"
@@ -637,6 +660,7 @@ id = 91
 title = "ADE chiral-algebra identification in six-dimensional (2,0) theories"
 path = "research/problems/91-sixd-ade-chiral-algebra.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0092-sixd-exceptional-cohomology-symmetry"
@@ -644,6 +668,7 @@ id = 92
 title = "Exceptional symmetry on exact six-dimensional holomorphic cohomology"
 path = "research/problems/92-sixd-exceptional-cohomology-symmetry.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0093-cft-weak-charge-superadditivity"
@@ -651,6 +676,7 @@ id = 93
 title = "Weak charge superadditivity in unitary CFTs"
 path = "research/problems/93-cft-weak-charge-superadditivity.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0094-sinh-gordon-multipoint-convergence"
@@ -672,6 +698,7 @@ id = 96
 title = "Completeness of fermionic lattice onsiteability obstructions"
 path = "research/problems/96-fermionic-lattice-onsiteability.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0097-smooth-stationary-kerr-uniqueness"
@@ -686,6 +713,7 @@ id = 98
 title = "Stationary KPZ two-point scaling in the isotropic XXX chain"
 path = "research/problems/98-xxx-stationary-kpz-scaling.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0099-hull-strominger-global-uniqueness"
@@ -693,6 +721,7 @@ id = 99
 title = "Global uniqueness for the Chern Hull–Strominger system in a fixed corrected Aeppli class"
 path = "research/problems/99-hull-strominger-global-uniqueness.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0100-cosmological-tubing-differential-identity"
@@ -707,6 +736,7 @@ id = 101
 title = "Massive-bulk AdS4 boundary F inequality"
 path = "research/problems/101-ads4-boundary-f-inequality.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0102-scalar-eft-moment-convex-hull"
@@ -714,6 +744,7 @@ id = 102
 title = "Scalar EFT moment-hull exhaustion"
 path = "research/problems/102-scalar-eft-moment-convex-hull.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0103-fixed-hamiltonian-marginal-complexity-growth"
@@ -749,6 +780,7 @@ id = 107
 title = "Universal stress-tensor / sphere-free-energy bound in three-dimensional CFT"
 path = "research/problems/107-three-dimensional-ct-sphere-free-energy-bound.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0108-higher-point-cft-reflection-positivity"
@@ -756,6 +788,7 @@ id = 108
 title = "Higher-point reflection positivity from weak Euclidean CFT axioms"
 path = "research/problems/108-higher-point-cft-reflection-positivity.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0109-qed-modified-scattering-adiabatic-limit"
@@ -763,6 +796,7 @@ id = 109
 title = "All-order modified scattering forms in massive-electron QED"
 path = "research/problems/109-qed-modified-scattering-adiabatic-limit.md"
 commit = "9f02d640540885f540e920559bab8e689f8b3e2d"
+verbatim = true
 
 [[problem]]
 directory = "0110-quintic-primitive-d4-msw-modularity"

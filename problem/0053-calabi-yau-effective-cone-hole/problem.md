@@ -1,10 +1,10 @@
 # 53. Non-trivial Hilbert-basis holes in Calabi–Yau effective cones
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-53) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-swampland-landscape-research-2026-10-04.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-53) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-swampland-landscape-research-2026-10-04.md)
 
 Stable problem ID: 53. Prepared and checked 2026-10-04. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-53).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-53).
 
 ## Specified proposition
 
@@ -41,7 +41,7 @@ The same $U_V$ must work for all the finitely many non-trivial Hilbert-basis cla
 
 Being in an effective cone and being an effective integral divisor class are different conditions: clearing denominators can produce an effective positive multiple without making the original class effective. Conversely, a non-toric effective divisor outside the inherited cone does not contradict the statement. Nor does every nontrivial linear combination of toric divisors count as a non-trivial Hilbert-basis element.
 
-**Scope: conditional version of an original conjecture; generic-member subproblem.** The source's Conjecture 26 uses the broader phrase “smooth Calabi–Yau threefolds arising from the Kreuzer–Skarke database.” The source also works with generic anticanonical equations and discusses possible cohomology jumps, so its broad wording is not used to assert vanishing for every special smooth member. The restrictions to the favorable, torsion-free class and to generic polynomial members are intentional. No equivalence to a claim covering all special members, non-favorable hypersurfaces, or torsion is asserted; all-member vanishing is a stronger future extension. This is also distinct from [#19](19-calabi-yau-movable-cone.md): a fundamental-domain theorem for the movable cone does not decide whether these integral classes possess sections.
+**Scope: conditional version of an original conjecture; generic-member subproblem.** The source's Conjecture 26 uses the broader phrase “smooth Calabi–Yau threefolds arising from the Kreuzer–Skarke database.” The source also works with generic anticanonical equations and discusses possible cohomology jumps, so its broad wording is not used to assert vanishing for every special smooth member. The restrictions to the favorable, torsion-free class and to generic polynomial members are intentional. No equivalence to a claim covering all special members, non-favorable hypersurfaces, or torsion is asserted; all-member vanishing is a stronger future extension. This is also distinct from [#19](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/19-calabi-yau-movable-cone.md): a fundamental-domain theorem for the movable cone does not decide whether these integral classes possess sections.
 
 ## Baseline and open-status check
 
@@ -61,6 +61,6 @@ This is not a complete determination of the instanton spectrum. It does not esta
 
 **Mathematics: Tier 2, lower.** The residual theorem would extend a uniform generic cohomological vanishing criterion from big classes to all specified Hilbert-basis classes, connecting lattice-monoid indecomposability with hypersurface effectivity. It exceeds individual computations while remaining confined to the inherited cones of the selected toric families; no classification of all divisors is asserted.
 
-**Cross-field contribution.** The vanishing of a sheaf-cohomology group gives an exact geometric exclusion relevant to supersymmetric instanton enumeration. The further translation into actual effective-action coefficients is conditional on the additional physical data just listed. Non-calibrated action bounds belong to [#52](52-geometric-sublattice-axion-wgc.md), a distinct conjecture family.
+**Cross-field contribution.** The vanishing of a sheaf-cohomology group gives an exact geometric exclusion relevant to supersymmetric instanton enumeration. The further translation into actual effective-action coefficients is conditional on the additional physical data just listed. Non-calibrated action bounds belong to [#52](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/52-geometric-sublattice-axion-wgc.md), a distinct conjecture family.
 
 **Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 lower, medium. Mathematics: Tier 3 upper–Tier 2 lower, medium. These assess the remaining contribution of the fixed proposition as of 2026-10-08.

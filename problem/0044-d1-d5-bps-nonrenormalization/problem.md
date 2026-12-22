@@ -1,10 +1,10 @@
 # 44. D1–D5 BPS non-renormalization beyond second-order lifting
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-44) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-five-additions-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-44) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-five-additions-2026-09-29.md)
 
 Stable problem ID: 44. Reviewed 2026-09-29. **Well-posedness: Version awaiting specification. Precision: B. Open status: Open in source; formulation incomplete.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-44).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-44).
 
 **Specified target.** Consider the finite-$N$ D1–D5 conformal theories obtained by $\mathcal N=(4,4)$-preserving exactly marginal deformation of $\operatorname{Sym}^N(T^4)$, $N\ge2$, starting at generic torus moduli. The nontrivial sector is the right-moving quarter-BPS spectrum. Use the zero momentum and winding sector and the twist-two deformation described in [Chang–Lin–Zhang, v4, §§2.2–2.3](https://arxiv.org/html/2501.05448v4). Their **Conjecture 1** asserts that second-order lifting already determines the exact BPS spectrum: surviving states undergo no further lifting.
 

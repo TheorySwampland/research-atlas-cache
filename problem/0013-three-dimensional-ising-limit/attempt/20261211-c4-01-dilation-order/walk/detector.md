@@ -188,7 +188,7 @@ $$
 
 光滑版也允许把 $D_j$ 加快，只需 $D_j/M_j\to\infty$ 且 $D_{j+1}/D_j\to\infty$，并按 (6) 同步改采样集。此时 (1) 的等价性照旧，(2) 的误差应改为在各个采样块上一致 $o(N_j)$。全部判据均有固定的多尺度几何，未给出普通单峰窗的对应结论。
 
-[statement]: ../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
+[statement]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
 [compact]: ../../20261211-critical-magnetic-path/ATTEMPT.md
 [power]: ../../20261211-tangent-uniqueness/higher/bootstrap.md
 [mix]: ../../20261211-tangent-uniqueness/fk/mixing.md

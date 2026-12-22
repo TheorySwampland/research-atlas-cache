@@ -1,8 +1,8 @@
 # 27. All-loop existence and uniqueness in the heptagon MHV symbol bootstrap
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-27) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-27) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-27).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-27).
 
 Stable problem ID: 27. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -38,4 +38,4 @@ At loop L the shuffle logarithm has the form R_L=S_L+P_L(S_1,...,S_{L-1}), where
 
 **Status: supported-open, checked 2026-09-29.** Searches used the exact title, “heptagon all-loop uniqueness,” “six-loop heptagon symbol,” and proof/counterexample variants. The latest version located was 2511.09669v2, dated 2025-11-21. Section III explicitly proposes the all-order extension after reporting five-loop checks; Appendix A fixes the conversion and symmetry conventions. No complete solution of this exact family was located. Search absence cannot exclude private or unindexed developments, and the computation itself was not rerun in this audit.
 
-**Current assessment.** The current significance assessment is recorded in the [2026-10-08 full review](../records/full-current-significance-review-2026-10-08.md#problem-27). This is a theorem about an ansatz and its boundary map. It does not establish all-loop MPL/alphabet closure of actual heptagon amplitudes, determine their transcendental constants, or supply an all-orders integrated-amplitude construction. Those would be additional claims.
+**Current assessment.** The current significance assessment is recorded in the [2026-10-08 full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-27). This is a theorem about an ansatz and its boundary map. It does not establish all-loop MPL/alphabet closure of actual heptagon amplitudes, determine their transcendental constants, or supply an all-orders integrated-amplitude construction. Those would be additional claims.

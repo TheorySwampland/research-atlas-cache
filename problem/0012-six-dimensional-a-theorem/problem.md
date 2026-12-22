@@ -1,10 +1,10 @@
 # 12. Weak a-theorem for general six-dimensional unitary RG flows
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-12) · [Review record](../records/a-grade-review-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-12) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 12. Original precision: **C**. Not included in this review of the 30 original A entries.
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-12).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-12).
 
 **Specified proposition.** For a six-dimensional local, unitary, Lorentz-invariant RG flow with CFTs at both UV and IR endpoints and a Weyl anomaly defined through background curvature, prove \(a_{\rm UV}\ge a_{\rm IR}\). Use the Euler-anomaly convention in which a free conformal scalar has positive a.
 

@@ -1,10 +1,10 @@
 # 43. Strongly rational VOA realization of every modular tensor category
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-43) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-five-additions-2026-09-29.md)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-43) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-five-additions-2026-09-29.md)
 
 Stable problem ID: 43. Prepared and checked 2026-09-29. **Well-posedness: Pass after specifying the realization and category classes. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-43).
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-43).
 
 **Specified proposition.** Let $\mathcal B$ be any modular tensor category over $\mathbb C$: a $\mathbb C$-linear semisimple rigid monoidal category with finite-dimensional morphism spaces, finitely many isomorphism classes of simple objects, a simple tensor unit, a specified braiding and ribbon twist, and nondegenerate braiding. Nondegeneracy means that the only transparent objects are direct sums of the tensor unit. Every object is a finite direct sum of simple objects. Unitarity and positivity of categorical dimensions are not assumed.
 
@@ -35,7 +35,7 @@ $\operatorname{Rep}(V)$ is the category of grading-restricted ordinary modules, 
 
 **Cross-field contribution.** A converse bridge from finite categorical consistency data to actual rational chiral operator products, complementing the established extraction of categorical data from VOAs.
 
-**Limits.** The theorem would neither classify the realizing VOAs nor determine their characters, exact central charges, or operator-product coefficients uniquely. It does not supply an invariant positive Hermitian form, prove AQFT-locality as in [#30](30-unitary-voa-aqft-locality.md), or reconstruct a VOA from partition functions as in [#31](31-all-genus-voa-reconstruction.md). It also does not automatically prove the fixed-point regularity assertion in [#32](32-finite-group-orbifold-regularity.md): existence of some realizing VOA does not identify it with a specified orbifold. Full nonchiral CFT construction and classification require additional data and conditions.
+**Limits.** The theorem would neither classify the realizing VOAs nor determine their characters, exact central charges, or operator-product coefficients uniquely. It does not supply an invariant positive Hermitian form, prove AQFT-locality as in [#30](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/30-unitary-voa-aqft-locality.md), or reconstruct a VOA from partition functions as in [#31](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/31-all-genus-voa-reconstruction.md). It also does not automatically prove the fixed-point regularity assertion in [#32](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/32-finite-group-orbifold-regularity.md): existence of some realizing VOA does not identify it with a specified orbifold. Full nonchiral CFT construction and classification require additional data and conditions.
 
 **Plausible range and confidence.** Physics: Tier 2 lower–upper, medium. Mathematics: Tier 2 upper–Tier 1 lower, medium.
 

@@ -54,7 +54,7 @@ ising-06，Lacia，2026-12-12 UTC。目标为三维最近邻单位耦合、精�
 
 写作时 atlas 缓存 HEAD 为 `f650afb61851dc591ddb402499e61b8be65bcb99`。
 
-[statement]: ../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md
+[statement]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md
 [row]: ../../20261211-tangent-uniqueness/transport/bridge/row.md
 [digit]: ../../20261211-tangent-uniqueness/transport/bridge/digit.md
 [project]: ../../20261211-tangent-uniqueness/transport/bridge/project.md
