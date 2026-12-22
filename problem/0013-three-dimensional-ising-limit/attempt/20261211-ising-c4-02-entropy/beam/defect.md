@@ -98,8 +98,8 @@ $(\lambda(C)-\overline{\lambda(J C J)})/2$，其在 $S$ 的值不变，仍满足
 特别地，若以一枚局部翻转或一列有界逼近来填补图域，须说明它将 $P\Omega$ 或 $T\Omega$ 送入这份闭图。例如一列迹词 $A_n$ 若有
 $A_n\Omega\to T\Omega$ 且 $\sup_n\|A_n x\|<\infty$，弱闭性即与 (6) 冲突。仅有第一条收敛是全偶恢复的结果，不足以完成这一步。
 
-[wedge]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/wedge.md
-[words]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md
-[insert]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md
+[wedge]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/wedge.md
+[words]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md
+[insert]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md
 [recover]: ../../20261212-ising-trace-ward/recover.md
 [boost]: ../../20261211-conformal-locality/ray/boost.md

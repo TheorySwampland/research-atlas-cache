@@ -1,6 +1,6 @@
 # 同一三点张量的任意长度径向链
 
-2026-12-11，Lacia。下述构造检验 [Atlas #108](../../problem.md) 的一个抽象推理步骤。它沿用[两种融合次序](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/fusion-order-lemma.md)的相邻块构造、[对称算子](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/pair-operator-extension.md)的加倍法和[频率密度](density.md)的实节点插值。额外步骤是同时补偿所有未来块的平方项，使同一张量可以反复插入任意有限次。它缺少真正的保形交叉和任意球内单对 OPE，末节给出四点失败的等式。
+2026-12-11，Lacia。下述构造检验 [Atlas #108](../../problem.md) 的一个抽象推理步骤。它沿用[两种融合次序](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/fusion-order-lemma.md)的相邻块构造、[对称算子](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/pair-operator-extension.md)的加倍法和[频率密度](density.md)的实节点插值。额外步骤是同时补偿所有未来块的平方项，使同一张量可以反复插入任意有限次。它缺少真正的保形交叉和任意球内单对 OPE，末节给出四点失败的等式。
 
 ## 抽象命题
 

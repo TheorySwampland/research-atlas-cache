@@ -62,7 +62,7 @@ $n$ 取充分大常数乘 $1+\log(2+\|A^*\Omega\|)+\log(2+L)$ 后向上取整即
 
 进一步，$T$ 在全磁盒两腿图中，因此若 $T$ 还是该盒自己的应力窗，则全磁盒模谱的**同侧**对数矩有限；$S_L$ 不能以该向量为图域。两份模算子的差异不能由整楔上的相等排除。上面只使用正能量选频和固定光壳带，不要求对磁质量或剪切质量作谱密度假设。
 
-[words]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md
-[wedge]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/wedge.md
+[words]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md
+[wedge]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/wedge.md
 [recover]: ../../20261212-ising-trace-ward/recover.md
 [field]: ../../20261211-ising-c4-08-even-spectrum/operator.md

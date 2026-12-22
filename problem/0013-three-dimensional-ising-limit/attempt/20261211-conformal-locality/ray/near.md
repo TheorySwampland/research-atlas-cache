@@ -132,4 +132,4 @@ $$
 [table]: ../../20261211-ising-c4-02-entropy/beam/table.md
 [quadrupole]: ../../20261211-ising-c4-02-entropy/beam/quadrupole.md
 [weak]: ../../20261211-ising-c4-02-entropy/infinite/weak.md
-[insert]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md
+[insert]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md
