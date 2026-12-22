@@ -83,9 +83,9 @@ $$
 
 这一判据仍需证明所选的双层响应在不同起始尺度上的比较。它没有将固定半径内的光滑性当作跨半径的控制。
 
-[old]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/overlap-contact.md
-[cut]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/connected-matching-cut.md
+[old]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/overlap-contact.md
+[cut]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/connected-matching-cut.md
 [CJN]: https://arxiv.org/abs/2611.09151
 [scale]: ../../20261211-critical-magnetic-path/paper/scale.tex
-[radial]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+[radial]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
 [Qiu]: https://arxiv.org/abs/2611.35889

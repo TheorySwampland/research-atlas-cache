@@ -18,7 +18,7 @@
 
 ## 二点同源
 
-将带插入椭圆曲线函数按 Hodge 权 $12n$ 标准化，记作 $\mathcal F_E$。其无插入值为 $\Delta^n P(j)$，其中 $Z_V=P(j)$。[原格上的一标记整性](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-dual-residue.md)和[多标记的碰撞论证](arithmetic.md#多标记的整性)均适用于二，无需逆 Gram 矩阵。
+将带插入椭圆曲线函数按 Hodge 权 $12n$ 标准化，记作 $\mathcal F_E$。其无插入值为 $\Delta^n P(j)$，其中 $Z_V=P(j)$。[原格上的一标记整性](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-dual-residue.md)和[多标记的碰撞论证](arithmetic.md#多标记的整性)均适用于二，无需逆 Gram 矩阵。
 
 在普通椭圆曲线 $E'$ 及 $E=E'^{(2)}$ 上取微分和它的 Frobenius 扭转。令 $\pi:E\to E'$ 为 Verschiebung。对于 $E'$ 上一点 $Q$、参数 $t$ 和标签 $u$，向它的两个原像都插入 $u$，参数取 $\pi^*t$，则有
 \[

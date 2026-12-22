@@ -10,7 +10,7 @@ $$
 $$
  C=s(1-\bar p)+Q,\qquad Q=\tfrac12 d(p_2-p_1)=\bar p\,d^2/s .        \tag{1}
 $$
-这是[Ising cache 的并合概率恒等式 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/bde363fa5a85c6b7fa004cd7c8f0190840f1ea79/research/critical-3d-ising-stress-renormalization/work/paired-current-shear.md)。算术平均对每种源条件各给一半。原切面 $N_1=[C]$，原二点交叉配对 $W_1=[s]$。下面确定 $[Q]$ 在原 Ward 单位的系数。若采用[经典两点极点留数 $L_c$ 的原仓结论](fixed-shift-spectrum.md)及[固定近根的接通输入](fixed-root-cancellation.md)，则
+这是[Ising cache 的并合概率恒等式 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/bde363fa5a85c6b7fa004cd7c8f0190840f1ea79/research/critical-3d-ising-stress-renormalization/work/paired-current-shear.md)。算术平均对每种源条件各给一半。原切面 $N_1=[C]$，原二点交叉配对 $W_1=[s]$。下面确定 $[Q]$ 在原 Ward 单位的系数。若采用[经典两点极点留数 $L_c$ 的原仓结论](fixed-shift-spectrum.md)及[固定近根的接通输入](fixed-root-cancellation.md)，则
 $$
  [Q]=\tfrac43 W_1+o(1)=\tfrac83\gamma L_c\,\mathcal C_R+o(1).
                                                                     \tag{2}
@@ -24,7 +24,7 @@ $$
  \gamma\sum\omega_{yz}\left(\frac{d_+^2}{s_+}+\frac{d_-^2}{s_-}\right)
        \le C\delta_R .                                               \tag{3}
 $$
-半径 $MR$ 以外右端还可乘 $C/M^2$（$M$ 充分大）。说明除以 $s$ 的步骤如下。令 $l\asymp R$ 于包含两窗投影的固定倍率圆盘，远处取 $l=|x|_\infty$。法向缓冲使从每个内根到每枚磁端的距离在相应区域为 $\asymp l$。记 $a_l=\chi_l/l^3$。对任一磁腿，在这组点的 $c l$ 邻域有 $G\le C a_l$，任一固定方向的中心二阶差至多 $C a_l/l^2$。[有缓冲的纯差分、横向格差及局部插值](https://github.com/ACACIA0047/ising-model-cache/blob/bde363fa5a85c6b7fa004cd7c8f0190840f1ea79/research/critical-3d-ising-stress-renormalization/work/current-orientation-difference.md)
+半径 $MR$ 以外右端还可乘 $C/M^2$（$M$ 充分大）。说明除以 $s$ 的步骤如下。令 $l\asymp R$ 于包含两窗投影的固定倍率圆盘，远处取 $l=|x|_\infty$。法向缓冲使从每个内根到每枚磁端的距离在相应区域为 $\asymp l$。记 $a_l=\chi_l/l^3$。对任一磁腿，在这组点的 $c l$ 邻域有 $G\le C a_l$，任一固定方向的中心二阶差至多 $C a_l/l^2$。[有缓冲的纯差分、横向格差及局部插值](https://github.com/TheorySwampland/ising-model-cache/blob/bde363fa5a85c6b7fa004cd7c8f0190840f1ea79/research/critical-3d-ising-stress-renormalization/work/current-orientation-difference.md)
 
 在长 $2cl$ 的格线内，对任一这样非负的序列 $u$ 及中心相邻值 $u_0,u_1$，有
 $$
@@ -34,7 +34,7 @@ $$
 $$
  (u-v)^2/(u+v)\le 2(\sqrt u-\sqrt v)^2
 $$
-于两份乘积 $u=g_1,v=g_2$。把乘积平方根的差拆在每条磁腿上，即有 $d^2/s\le C a_l^2/l^2$，无需各腿的相对下界。每壳有 $O(l^2)$ 枚面元，$\sum_{yz}\omega_{yz}=O(R^4/\chi_R)$。滑动红外给 $a_l\le C\delta_R/l$ 对 $l\ge R$ 成立，按二倍壳求和得 (3)。两近根总为一条单位面对角的两端，两外源离它们至少 $cR$。[固定不同近根的全并图接通式 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)给 $1-\bar p=o(1)$ 一致，故 $[Q]=[d^2/s]+o(\delta_R)$。此处用的是全图概率。
+于两份乘积 $u=g_1,v=g_2$。把乘积平方根的差拆在每条磁腿上，即有 $d^2/s\le C a_l^2/l^2$，无需各腿的相对下界。每壳有 $O(l^2)$ 枚面元，$\sum_{yz}\omega_{yz}=O(R^4/\chi_R)$。滑动红外给 $a_l\le C\delta_R/l$ 对 $l\ge R$ 成立，按二倍壳求和得 (3)。两近根总为一条单位面对角的两端，两外源离它们至少 $cR$。[固定不同近根的全并图接通式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)给 $1-\bar p=o(1)$ 一致，故 $[Q]=[d^2/s]+o(\delta_R)$。此处用的是全图概率。
 
 ## 在原窗上计算极限
 

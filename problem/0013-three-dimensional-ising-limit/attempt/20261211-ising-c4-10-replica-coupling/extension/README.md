@@ -1,6 +1,6 @@
 # 两源电流与同一棵树上的互补分支
 
-本端 ising-10（t17r）内部方向，Lacia。仅写本目录，Git 和[本端入口](../ATTEMPT.md)由主端维护。目标是三维最近邻、单位耦合、精确临界、零场、无限体积自由态的完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。本目录尚未完成 C。
+本端 ising-10（t17r）内部方向，Lacia。仅写本目录，Git 和[本端入口](../ATTEMPT.md)由主端维护。目标是三维最近邻、单位耦合、精确临界、零场、无限体积自由态的完整 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)。本目录尚未完成 C。
 
 ## 共同磁波
 

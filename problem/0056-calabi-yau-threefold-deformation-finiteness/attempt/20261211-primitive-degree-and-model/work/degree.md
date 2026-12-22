@@ -1,6 +1,6 @@
 # 原始二重有理映射的有界性
 
-本次手稿的结论适用于全部基点情形。证明用[对称截面的点集引理](section.md)和小次数四维簇的排除。后者源自[单元一](https://github.com/ACACIA0047/calabi-yau-threefold/blob/e8ffd931aa981a45a9bc7338427097d410af6019/research/calabi-yau-threefold-deformation-finiteness/work/general-small-degree-hull.md)，以下给出简化论证。这里不需要此前低亏格铅笔的存在性、反不变模的收缩、带符号 Lefschetz 公式、锥猜想或数值半丰沛性论文。
+本次手稿的结论适用于全部基点情形。证明用[对称截面的点集引理](section.md)和小次数四维簇的排除。后者源自[单元一](https://github.com/TheorySwampland/calabi-yau-threefold/blob/2d73d7e869c44b84852db6edb3ad3529bead9efc/research/calabi-yau-threefold-deformation-finiteness/work/general-small-degree-hull.md)，以下给出简化论证。这里不需要此前低亏格铅笔的存在性、反不变模的收缩、带符号 Lefschetz 公式、锥猜想或数值半丰沛性论文。
 
 ## 结论
 
@@ -99,6 +99,6 @@ $$
 消解 $|H|$ 的基理想后，拉回 $H$ 与自由移动部分均 nef，差为有效除子，故 $2a\le d$。二次函数域扩张给出的双有理对合是正则自同构，因极小模型间的双有理映射在余维一同构，秩一使 ample 类的严格变换仍 ample，取截面环的 Proj 即得。记有限商为 $\pi:X\to Y$，则 $Y$ 与 $V$ 双有理。
 
 * 若无固定除子，局部线性化表明商奇点只有横截 $A_1$ 或 $\tfrac12(1,1,1)$，由年龄判据均为 canonical。$K_Y\sim_{\mathbf Q}0$，所以解消的典范类伪有效。上节取 $u=0$ 即得显式界，整个过程允许有基点和非正规像。
-* 若有固定除子，分歧除子 $R$ 非零且 ample，$K_X=\pi^*K_Y+R$ 给出 $-K_Y$ ample。有限商 $\mathbf Q$-Gorenstein，且有固定除子也只多出一个负特征值的反射类型，其商光滑。故 $Y$ 仍为 canonical。由 [Jiang–Zhang–Zou, Theorem 1.1](https://arxiv.org/html/2510.06856v1) 得 $(-K_Y)^3\le72$，因此 $d\le R^3=2(-K_Y)^3\le144$。若只要非显式有界性，也可用 [Birkar 的有界性定理](https://arxiv.org/pdf/1609.05543) 或[前序分歧引理](https://github.com/ACACIA0047/calabi-yau-threefold/blob/e8ffd931aa981a45a9bc7338427097d410af6019/research/calabi-yau-threefold-deformation-finiteness/work/general-primitive-map.md)。
+* 若有固定除子，分歧除子 $R$ 非零且 ample，$K_X=\pi^*K_Y+R$ 给出 $-K_Y$ ample。有限商 $\mathbf Q$-Gorenstein，且有固定除子也只多出一个负特征值的反射类型，其商光滑。故 $Y$ 仍为 canonical。由 [Jiang–Zhang–Zou, Theorem 1.1](https://arxiv.org/html/2510.06856v1) 得 $(-K_Y)^3\le72$，因此 $d\le R^3=2(-K_Y)^3\le144$。若只要非显式有界性，也可用 [Birkar 的有界性定理](https://arxiv.org/pdf/1609.05543) 或[前序分歧引理](https://github.com/TheorySwampland/calabi-yau-threefold/blob/9213213ea1839836478bf7885a956e0df1a7d723/research/calabi-yau-threefold-deformation-finiteness/work/general-primitive-map.md)。
 
 由 [Martinelli–Schreieder–Tasin, Corollary 10](https://arxiv.org/pdf/1610.08932#page=4)，有上述整 ample 立方界的 $X$ 代数有界。将有界族作有限平坦分层，取光滑射影部分，底再细分成光滑连通拟射影簇。含题定对象的层上，纤维连通性、$\mathcal O$ 的各阶上同调维数和典范类的数值平凡性保持。每个纤维的非零典范截面的零除子若非空，与 ample 类的平方必有严格为正的交数，故典范丛处处平凡。因此每一这样的层至多贡献一个题定变形类，证毕。

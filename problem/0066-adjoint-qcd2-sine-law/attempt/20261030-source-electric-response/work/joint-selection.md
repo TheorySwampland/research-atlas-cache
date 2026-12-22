@@ -24,12 +24,12 @@ No statement here supplies the outstanding source electric/reclosure theorem, a 
 ## Reference and imported hypothesis
 
 The fixed reference is
-[adjoint-qcd2 at dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81](https://github.com/ACACIA0047/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81).
+[adjoint-qcd2 at dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81](https://github.com/TheorySwampland/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81).
 The relevant source records are:
 
-- [general-cup.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/general-cup.md), for the eight local matter maps;
-- [joint-defect.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/joint-defect.md), for the distinction between a mirrored chiral cup, spatial RP, and a physical joint-action theorem;
-- [mass-reflection.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/mass-reflection.md), especially its physical reflection action and the scope of its RP test algebra.
+- [general-cup.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/general-cup.md), for the eight local matter maps;
+- [joint-defect.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/joint-defect.md), for the distinction between a mirrored chiral cup, spatial RP, and a physical joint-action theorem;
+- [mass-reflection.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/mass-reflection.md), especially its physical reflection action and the scope of its RP test algebra.
 
 The operator-algebraic adjoint input is
 [Bischoff–Del Vecchio–Giorgetti, equation (4.3), Lemma 4.5 and Theorem 6.8](https://arxiv.org/html/2204.14105v2#S4).

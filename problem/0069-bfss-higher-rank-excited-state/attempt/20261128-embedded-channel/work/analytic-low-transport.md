@@ -818,8 +818,8 @@ an already specified WKB field. That separation remains necessary
 here; the common-domain input above is proved directly from the
 BFSS slice rather than asserted from the molecular theorem.
 
-[slice]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/04-fast-analysis.tex
-[occupation]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-occupation-comparison.md
+[slice]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/04-fast-analysis.tex
+[occupation]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-occupation-comparison.md
 [remainder]: full-fast-remainder.md
 [crest]: rotating-well-escape-crest.md
 [compact]: compact-core-concentration.md

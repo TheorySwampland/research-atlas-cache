@@ -202,7 +202,7 @@ The scalar-compression statement (14) is only a variational identity. The trial 
 
 ## 5. The sharp threshold comparison and its boundary
 
-The substantive inherited input for comparison is equation (4) of [SU(2) semiclassical trial and sharp SU(3) threshold](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md), together with its companion lower bound and full-operator exterior equality. For ordinary labels with the limit (15), it yields (2), since \(F(1,1,1)=9\,2^{-4/3}\). This source research chain is inherited, not independently re-audited in this batch.
+The substantive inherited input for comparison is equation (4) of [SU(2) semiclassical trial and sharp SU(3) threshold](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md), together with its companion lower bound and full-operator exterior equality. For ordinary labels with the limit (15), it yields (2), since \(F(1,1,1)=9\,2^{-4/3}\). This source research chain is inherited, not independently re-audited in this batch.
 
 For every sequence of labels occurring in the trial spaces, therefore,
 

@@ -8,7 +8,7 @@ In particular its first absolute moment is finite. This removes the logarithm fr
 
 ## Use the original magnetic reference to control the reciprocal
 
-Use the notation of the [lattice magnetic reference](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md). Write \(F(v)=\int(v+\tau)^{-1}\nu_0(d\tau)\) and \(G_{\rm ref}(r)=(4\pi r)^{-1}\int e^{-r\sqrt{\tau}}\nu_0(d\tau)\). The inputs are the all-angle bound
+Use the notation of the [lattice magnetic reference](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md). Write \(F(v)=\int(v+\tau)^{-1}\nu_0(d\tau)\) and \(G_{\rm ref}(r)=(4\pi r)^{-1}\int e^{-r\sqrt{\tau}}\nu_0(d\tau)\). The inputs are the all-angle bound
 \[
  \widehat G(k)=F(|k|^2)+E(k),\qquad |E(k)|\le C|k|^{-1},
 \]

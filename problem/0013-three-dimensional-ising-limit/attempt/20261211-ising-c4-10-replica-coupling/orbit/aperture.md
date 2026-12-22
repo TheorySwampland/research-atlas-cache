@@ -44,7 +44,7 @@ $$
           \limsup\frac{|b_P(Y)|^2}{D_Y(P)}\ge1 .
  \end{gathered}}                                                     \tag{2}
 $$
-这里是一列就够，允许按任意要求继续抽稀。不要求全部切线共用该列，也不要求 $b(Y)$ 离零。必要性由[单距稿的必要性](shell.md#规范与必要性)及下文的固定点计算。充分性只需在 (1) 首行抽取取等子列。保留题定三维最近邻单位键、精确临界、零场、无限自由态的[完整量词](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+这里是一列就够，允许按任意要求继续抽稀。不要求全部切线共用该列，也不要求 $b(Y)$ 离零。必要性由[单距稿的必要性](shell.md#规范与必要性)及下文的固定点计算。充分性只需在 (1) 首行抽取取等子列。保留题定三维最近邻单位键、精确临界、零场、无限自由态的[完整量词](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 
 ## 一份积分控制全部过去尺度
 

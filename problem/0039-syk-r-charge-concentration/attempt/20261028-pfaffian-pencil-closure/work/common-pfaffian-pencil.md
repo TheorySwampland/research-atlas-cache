@@ -57,17 +57,17 @@ requested first-wall range.
 ## 2. Inputs and the reduction to a two-form plane
 
 The reference is fixed at
-`ACACIA0047/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
+`TheorySwampland/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
 We retain the following inherited theorems, with their exact scopes:
 
 1. The actual rank-one raw source is absent for odd $q\ge9$, as proved
-   in [the coefficient-stratum note](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md).
+   in [the coefficient-stratum note](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md).
 2. The actual Pfaffian map $P:\mathbb P^2\to\mathbb P(U)$ is an
    embedding on the established generic open. If the common vector
    $[u]$ in (1.2) lies outside this surface, the entire Grassmann-pencil
-   source is already excluded by [the auxiliary-pencil note](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
+   source is already excluded by [the auxiliary-pencil note](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
 3. The full body decomposition and actual generator/relation module
-   are those of [the body decomposition](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md).
+   are those of [the body decomposition](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md).
 
 It is therefore enough to put $u=P(t)$ for a coefficient point $t$.
 Then

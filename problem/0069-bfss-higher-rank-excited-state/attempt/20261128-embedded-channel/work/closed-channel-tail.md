@@ -588,6 +588,6 @@ P_2\mathcal I^*\Psi_{*,E}(d)(r)
 “所有正线性指数矩”本身不能替代它。
 本节不产生 SU(3) 正点谱上界，且没有运行数值计算。
 
-[feshbach]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/global-exterior-feshbach.md
-[charge]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/core-radiation-normal-diagnostic.md
-[susy]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/supersymmetric-radiation-matrix.md
+[feshbach]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/global-exterior-feshbach.md
+[charge]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/core-radiation-normal-diagnostic.md
+[susy]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/supersymmetric-radiation-matrix.md

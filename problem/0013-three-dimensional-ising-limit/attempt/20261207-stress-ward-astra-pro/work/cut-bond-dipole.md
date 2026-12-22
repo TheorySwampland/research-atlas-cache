@@ -100,4 +100,4 @@ $$
  \mathcal D_R+r(N_1-J_1)=\mathcal C_R-rJ_1
  \ge \left[1-r\frac{1-tu_4}{1+tu_2}\right]\mathcal C_R+o(1).
 $$
-所以原非零接触尺度上，$\mathcal D_R$ 与 $r(N_1-J_1)$ 中至少一个有 $\mathcal C_R/44+o(1)$ 的正下界。这不要求预先给原剪切定号。若 $\delta_R\to0$，连整根起始柱的 $J_1^{\rm col}$ 都是 $o(1)$，式 (5) 及其上界给出 $\mathcal D_R+r(N_1-J_1^{\rm col})=\mathcal C_R+o(1)$。Ising cache 的新磁化率幂界若按原稿所列反泡与切线刚性两项输入采用，则 $\delta_R\le CR^{-\eta_0}$，首柱量也有同样的幂上界。本稿的两镜比较及整层下界均独立于该幂界。[幂界及其上游条件](https://github.com/ACACIA0047/ising-model-cache/blob/c4475a0aeee8e19940a400c72da555cc38dade2f/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)
+所以原非零接触尺度上，$\mathcal D_R$ 与 $r(N_1-J_1)$ 中至少一个有 $\mathcal C_R/44+o(1)$ 的正下界。这不要求预先给原剪切定号。若 $\delta_R\to0$，连整根起始柱的 $J_1^{\rm col}$ 都是 $o(1)$，式 (5) 及其上界给出 $\mathcal D_R+r(N_1-J_1^{\rm col})=\mathcal C_R+o(1)$。Ising cache 的新磁化率幂界若按原稿所列反泡与切线刚性两项输入采用，则 $\delta_R\le CR^{-\eta_0}$，首柱量也有同样的幂上界。本稿的两镜比较及整层下界均独立于该幂界。[幂界及其上游条件](https://github.com/TheorySwampland/ising-model-cache/blob/c4475a0aeee8e19940a400c72da555cc38dade2f/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)

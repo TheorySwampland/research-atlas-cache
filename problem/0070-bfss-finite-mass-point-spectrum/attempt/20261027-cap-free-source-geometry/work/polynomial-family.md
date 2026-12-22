@@ -19,9 +19,9 @@ The original exact finite-mass point-spectrum question remains unresolved.
 
 ## Source convention
 
-Every source link below is pinned to commit 104716666422a5bb310d009b335baf713fea58a5 of ACACIA0047/bfss-matrix-model. All source work is read-only.
+Every source link below is pinned to commit 104716666422a5bb310d009b335baf713fea58a5 of TheorySwampland/bfss-matrix-model. All source work is read-only.
 
-Use the native canonical form from [the actual heat/source bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md):
+Use the native canonical form from [the actual heat/source bridge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md):
 
 \[
 d=N^2-1,\qquad h=d^{-1},\qquad
@@ -317,7 +317,7 @@ e^2\exp[-d/(50e)].
 
 ## Why this reaches new geometry
 
-Take \(\theta=1\), \(r=9/5\), and independent Haar \(U_1,\ldots,U_4\). Then \(c=\sqrt2\,r/3\). The source [irreducible-fiber theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-irreducible-fiber-inertia.md) already imports and matches the degree-eight Hermitian Haar quantum-expander theorem:
+Take \(\theta=1\), \(r=9/5\), and independent Haar \(U_1,\ldots,U_4\). Then \(c=\sqrt2\,r/3\). The source [irreducible-fiber theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-irreducible-fiber-inertia.md) already imports and matches the degree-eight Hermitian Haar quantum-expander theorem:
 
 \[
 \mathcal H_N=\frac18\sum_{j=1}^4
@@ -361,7 +361,7 @@ For the first eight entries this is the finite one- and two-copy Haar calculatio
 
 Consequently deterministic full-nine tuples can be selected at every sufficiently large rank with (27), (28), and (29). Their radius tends to \(r=9/5\), their smallest spatial singular value tends to \(r/3=3/5\), and their native matrix cap is at most \(3\sqrt{10}/5+o(1)<2\).
 
-In the old [optimized transverse barrier](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/optimized-transverse-radius-barrier.md), the native harmonic-mean statistic at these tuples is
+In the old [optimized transverse barrier](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/optimized-transverse-radius-barrier.md), the native harmonic-mean statistic at these tuples is
 
 \[
 \frac{|y|}{\operatorname{Tr}G_y^{-1}}

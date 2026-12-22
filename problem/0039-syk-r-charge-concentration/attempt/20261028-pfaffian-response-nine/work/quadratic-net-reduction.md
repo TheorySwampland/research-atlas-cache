@@ -38,10 +38,10 @@ and positive-second-label parts. A coefficient entirely in the latter
 part always has the common-factor annihilator (1.2).
 
 The inherited inputs are the actual
-[body decomposition](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md),
-[complete minimal resolution](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md),
+[body decomposition](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md),
+[complete minimal resolution](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md),
 and full
-[two-point annihilator theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-two-point-annihilator.md).
+[two-point annihilator theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-two-point-annihilator.md).
 The preceding attempt's
 [three-point lemma](../../20261028-pfaffian-pencil-closure/work/body-rank-three.md)
 proves that every noncollinear length-three quadratic ideal has zero

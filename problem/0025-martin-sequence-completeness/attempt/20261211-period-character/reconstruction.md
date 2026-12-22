@@ -90,7 +90,7 @@ $$
  \quad (E\text{ 在零的正侧充分小}).
 $$
 
-采用[旧单元的密度论证](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/recovery.md)，此处所需的带参数结论为
+采用[旧单元的密度论证](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/recovery.md)，此处所需的带参数结论为
 
 $$
  \frac{(2\pi)^D r^{D/2}}{\lambda(\theta)^r}\widetilde A_r(\theta)
@@ -166,7 +166,7 @@ $$
 
 固定 $q>0$，同时细分 $\Phi,U$ 的法扇。在各有理单纯锥内 $\log P$ 与线性首项之差一致有界，有限积分说明每条非零射线上的线性首项严格正。若某射线不正，可在射线加固定宽度的管内用 $\log P$ 的全局 Lipschitz 界得到发散。因此 $P$ 有正下界。$I(n;q)$ 是 $P^{-1}d\log x$ 在 $1/P$ 下的紧区间推前测度的第 $n-1$ 阶矩。正整数上的相等由多项式逼近推出全部 $t>0$ 上相等。
 
-以下把[旧稿的负整数极点计算](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/mellin-converse.md)扩展到这里的有理函数。在一满维单纯锥内写对数坐标为 $-\sum_j v_j\log t_j$，$0<t_j\le1$，$v_j$ 为整数射线向量。令 $P=\prod t_j^{-\beta_j}H(t)$，其中 $\beta_j$ 由整指数和整数射线的配对给出，是严格正整数。$H$ 是闭立方体附近的解析函数，在闭立方体上严格正，因为两个森林多项式提取最大单项式后都含常数且系数非负。锥积分为
+以下把[旧稿的负整数极点计算](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/mellin-converse.md)扩展到这里的有理函数。在一满维单纯锥内写对数坐标为 $-\sum_j v_j\log t_j$，$0<t_j\le1$，$v_j$ 为整数射线向量。令 $P=\prod t_j^{-\beta_j}H(t)$，其中 $\beta_j$ 由整指数和整数射线的配对给出，是严格正整数。$H$ 是闭立方体附近的解析函数，在闭立方体上严格正，因为两个森林多项式提取最大单项式后都含常数且系数非负。锥积分为
 
 $$
  |\det(v_j)|\int_{[0,1]^{m-1}}H(t)^{-s}

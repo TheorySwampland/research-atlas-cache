@@ -56,7 +56,7 @@ The endpoint identities used here are
 \tag{ET4}
 \]
 
-They are the precise endpoint package proved in the pinned source's [type-III Euler correction](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-type-iii-euler-correction.md), and in this attempt's `type-iii-conductor.md`. No general \(c_2E\ge-6\) estimate is used. The new identity can be read directly conditional on (ET4).
+They are the precise endpoint package proved in the pinned source's [type-III Euler correction](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-type-iii-euler-correction.md), and in this attempt's `type-iii-conductor.md`. No general \(c_2E\ge-6\) estimate is used. The new identity can be read directly conditional on (ET4).
 
 For the \(j\)-th flop, choose the primitive integral class \(\gamma_j\) on its contracted numerical ray in the source orientation. Wilson's local multiplicities \(n_{j,d}\ge0\) are normalized by \(d\gamma_j\). Define
 

@@ -10,9 +10,9 @@ Eighth-batch continuation: [the degree-one conic-normalization theorem](type-iii
 
 ## Goal and source boundary
 
-The pinned source is `ACACIA0047/calabi-yau-threefold`, commit `8fd695b4692cba500887221f9a827c61d0c0cb93`, unit `research/calabi-yau-threefold-deformation-finiteness`.
+The pinned source is `TheorySwampland/calabi-yau-threefold`, commit `8fd695b4692cba500887221f9a827c61d0c0cb93`, unit `research/calabi-yau-threefold-deformation-finiteness`.
 
-Its [Euler correction](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-type-iii-euler-correction.md) supplies
+Its [Euler correction](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-type-iii-euler-correction.md) supplies
 
 \[
 2E^3+c_2(X)E=12(1-p_a(C)).

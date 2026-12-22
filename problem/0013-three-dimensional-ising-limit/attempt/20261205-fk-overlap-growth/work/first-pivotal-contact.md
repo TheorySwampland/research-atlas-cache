@@ -22,7 +22,7 @@
    =(1+\tanh J_e\,G_{G-e}(u,v))\,V_G\,\Pr_G(e\in{\rm Piv}_{ab}).
                                                                     \tag{3}
 \]
-确实 \(\sinh J_e\cosh J_e\,\partial_{J_e}V_G=V_G\Pr_G(e\in{\rm Piv}_{ab})\)。在两色分离的热导记录给源色加一个单位，得到单单位桥。给定桥的奇偶，源色为奇、真空色为偶，单单位条件概率为 \(J_e/(\sinh J_e\cosh J_e)\)。再用增一键的自旋二点公式得到 (3)。[单键热桥公式及有限差 (1)、(5)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/magnetic-current-bridge.md)
+确实 \(\sinh J_e\cosh J_e\,\partial_{J_e}V_G=V_G\Pr_G(e\in{\rm Piv}_{ab})\)。在两色分离的热导记录给源色加一个单位，得到单单位桥。给定桥的奇偶，源色为奇、真空色为偶，单单位条件概率为 \(J_e/(\sinh J_e\cosh J_e)\)。再用增一键的自旋二点公式得到 (3)。[单键热桥公式及有限差 (1)、(5)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/magnetic-current-bridge.md)
 
 固定一个完整根记录，包括根站集 \(K\)、内部两色单位及端点。记录的未归一磁权为内部因子乘 \([Z_\emptyset(G-K)/Z_\emptyset(G)]^2\)，其中 \(Z_\emptyset\) 为普通无源电流配分。若先删的键都没有承载根电流，这份记录仍可在删后图出现，且其磁权只会增加。属于根或邻接根的已删零键只降低分母。对外部键，\(\partial_{J_e}\log[Z_\emptyset(G-K)/Z_\emptyset(G)]\le0\) 由 GKS 增域直接得到，故删除同样增加该比。按键序将 \(V_D-V_{D-F}\) 写为逐键磁损之和。在第 \(i\) 步只计完整原根在此前没有带流键、而 \(e_i\) 为它的全局必经键的记录。它的所有正根边仍在，必经性也相同。用 (3) 及磁权比较后求和便得到 (1)，每个原记录最多计一次。式 (1) 只以首次接触收款，允许其它记录上的删除另有收益。
 

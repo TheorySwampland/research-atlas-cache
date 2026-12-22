@@ -19,7 +19,7 @@
 \[
                         m(h)\le w(r)+h\chi_r .                          \tag{3}
 \]
-这一步适用于每个 \(r,h\)。[接线单臂与有符号磁源的空间比较](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-fk-geometry/work/wired-window-pressure.md)
+这一步适用于每个 \(r,h\)。[接线单臂与有符号磁源的空间比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-fk-geometry/work/wired-window-pressure.md)
 
 在无限自由态取 \(F_R=\sum f(x/R)\sigma_x\)，一次性缩放至 \(0\le f\le1\)。设 \(V_R=\langle F_R^2\rangle\asymp R^3\chi_R\)，\(A_R=\sum f(x/R)\asymp R^3\)。正窗实轴的 Lee–Yang 下界与增场单调性给
 \[

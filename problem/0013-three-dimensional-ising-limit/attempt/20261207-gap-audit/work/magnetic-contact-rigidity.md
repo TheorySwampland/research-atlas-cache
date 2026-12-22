@@ -39,7 +39,7 @@
                  J_s(\eta)=\chi_{\lceil\eta s\rceil}/\chi_s+
                                       \eta^{-3}d_s .
 \]
-[冻结终端的平方跳估计](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)中，整个因子 \(E_s\sqrt{d_s}\) 可逐式换由 \(C J_s(\eta)\) 上盖。这里说的是同一平方跳预算的两种上盖；不需要 \(E_s\sqrt{d_s}\) 本身小于 \(CJ_s(\eta)\)。
+[冻结终端的平方跳估计](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)中，整个因子 \(E_s\sqrt{d_s}\) 可逐式换由 \(C J_s(\eta)\) 上盖。这里说的是同一平方跳预算的两种上盖；不需要 \(E_s\sqrt{d_s}\) 本身小于 \(CJ_s(\eta)\)。
 
 为核查，先在固定扩大正平台上，以 \(b_s=(n\chi_s)^{-1/2}\) 写 \(w'=b_s\varphi\)、\(U(y,z)=D_0(w',w',e_y,e_z)\)。原根平方预算上盖为 \(CT\chi_s^{-2}\sum_{y,z}g(y-z)U(y,z)\)；两站都在固定倍观测盒内。逐点有 \(0\le U(y,z)\le2\langle w',\sigma_y\rangle\langle w',\sigma_z\rangle\le C h\)。最后一步由固定盒磁量的任意平移上盖。近部 \(|y-z|\le\eta s\) 因而付 \(CT\chi_{\lceil\eta s\rceil}/\chi_s\)。其余距离由 MMS 给 \(g(y-z)\le C\eta^{-3}h\)，并有 \(\sum_{y,z}U(y,z)\le C b_s^{-2}d_s\)，因为四点赤字逐项非负且平台为正。远部价格为 \(CT\eta^{-3}d_s\)。
 

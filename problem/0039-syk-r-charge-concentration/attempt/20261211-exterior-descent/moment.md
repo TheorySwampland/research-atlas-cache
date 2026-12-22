@@ -82,4 +82,4 @@ $T$ 是半正定矩阵，$\dim\ker T\le\operatorname{tr} P_l(T)^2$。最大秩�
 
 ## 尚缺的量级
 
-在 $p=q+1$ 处，先前的[单向系数作用下界](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/unified-star-route.md) 允许的端点核上界为 $3q+2+\binom{q+2+s}{s}$，其中 $s=\lfloor q/3\rfloor$ 且 $q\ge7$。它与 $M$ 的比值指数小。(2) 只把比例压到零，不能据此删除下一维的全部非边界类。
+在 $p=q+1$ 处，先前的[单向系数作用下界](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/unified-star-route.md) 允许的端点核上界为 $3q+2+\binom{q+2+s}{s}$，其中 $s=\lfloor q/3\rfloor$ 且 $q\ge7$。它与 $M$ 的比值指数小。(2) 只把比例压到零，不能据此删除下一维的全部非边界类。

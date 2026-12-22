@@ -100,7 +100,7 @@ $$
                   \qquad \epsilon_*>0. \tag{5}
 $$
 
-接用仓内全尺度 $q(N)\asymp\chi_N/N^3$ 后，(5) 扩展到每个充分大的整数 $N$。确实，$h_N\ge c$，且取固定大 $j$ 后 (4) 使 $E X^j\le1/2$，Jensen 给 $x\le2^{-1/j}<1$。同一全尺度比较给 $q(2N)/q(N)\ge d_0>0$，而对数凸倾斜的方差估计给 $v\ge c_{d_0}(1-x)^2$。于是 $h_N v^2$ 有共同正下界。这里只需全尺度壳比较，未使用逐点 Yukawa 格差。[原格倍尺方差下界 (3)](three-radius.md) · [全尺度壳比较，仓内式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+接用仓内全尺度 $q(N)\asymp\chi_N/N^3$ 后，(5) 扩展到每个充分大的整数 $N$。确实，$h_N\ge c$，且取固定大 $j$ 后 (4) 使 $E X^j\le1/2$，Jensen 给 $x\le2^{-1/j}<1$。同一全尺度比较给 $q(2N)/q(N)\ge d_0>0$，而对数凸倾斜的方差估计给 $v\ge c_{d_0}(1-x)^2$。于是 $h_N v^2$ 有共同正下界。这里只需全尺度壳比较，未使用逐点 Yukawa 格差。[原格倍尺方差下界 (3)](three-radius.md) · [全尺度壳比较，仓内式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
 在这项手稿输入下，一个可用三个实际轴点检验的充分条件是
 

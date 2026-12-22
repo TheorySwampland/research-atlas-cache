@@ -1,7 +1,7 @@
 # 标记梯度的尺度平均
 
 * **研究端**　ising-c4-10 的 energy 子任务。Lacia 只写本目录，主端负责提交。
-* **命题**　固定[题面](../../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 的场律与全部混合矩沿全正格距收敛，以及任意正归一化的非零弱切线仅差一个正常数。
+* **命题**　固定[题面](../../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 的场律与全部混合矩沿全正格距收敛，以及任意正归一化的非零弱切线仅差一个正常数。
 * **前提**　[标记稿](../variation/mark.md)、[伸缩稿](../variation/dilation.md)及其引用的 t13s 全尺度幂、局部奇投影、三近一远四点比较等候选输入。保留每处核验边界。
 * **进度**　已核对单次三次替换所需的对数宽度导数。固定紧集与固定多项式次数的常数就足够。下文为使用候选前提的推导，尚未独立复核或形式化。
 * **缺口**　若 C 失败，存在固定次数的检验，使无标记梯度的对偶范数至少按任意预选的对数幂增长，次数允许依赖所选幂。所需反向上界待证。单切线的标记版本亦有同样缺口。

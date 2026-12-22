@@ -78,9 +78,9 @@ including \(b=4\). No free-source substitution is made. The relation
 map in (1.5) is injective because
 \(d+2=s+c+1<s+2c+2\), the first syzygy degree. These facts follow from
 the complete
-[body presentation](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
+[body presentation](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
 and
-[minimal resolution](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md).
+[minimal resolution](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md).
 
 The inherited
 [full null-annihilator theorem](../../20261028-pfaffian-four-shadow/work/quadratic-shadow-four.md),

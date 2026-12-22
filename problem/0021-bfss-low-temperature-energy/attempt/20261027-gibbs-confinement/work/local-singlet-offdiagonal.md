@@ -213,7 +213,7 @@ Equations (15)--(17) prove (5). In particular the mass coefficient disappears fr
 
 ## Provenance and boundary
 
-The tensor identification and source/target projection distinction are the eighth-batch results at [f218fb5](https://github.com/ACACIA0047/research-atlas-cache/commit/f218fb57c3e82ecbdaa6a93b12f54524a43033a3). The fixed-window oscillator identities and Yukawa normalization were recorded in earlier notes; their needed estimates are reproduced above. The new input is the mixed-word estimate and its use to bound the genuine local-singlet off-diagonal block, rather than the whole quartic operator.
+The tensor identification and source/target projection distinction are the eighth-batch results at [f218fb5](https://github.com/TheorySwampland/research-atlas-cache/commit/f218fb57c3e82ecbdaa6a93b12f54524a43033a3). The fixed-window oscillator identities and Yukawa normalization were recorded in earlier notes; their needed estimates are reproduced above. The new input is the mixed-word estimate and its use to bound the genuine local-singlet off-diagonal block, rather than the whole quartic operator.
 
 The Haar integration framework is standard; a primary reference is B. Collins and P. Sniady, [Integration with respect to the Haar measure on unitary, orthogonal and symplectic group, arXiv:math-ph/0402073](https://arxiv.org/abs/math-ph/0402073). The special second-moment identity needed here has a complete Schur proof in (6). No large-rank Weingarten expansion or asymptotic freeness is an input.
 

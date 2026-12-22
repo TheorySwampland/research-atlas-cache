@@ -1,6 +1,6 @@
 # 同一正模板沿极稀疏半径串重复的两倍率判据
 
-ising-04，Lacia。模型、单位、原格面量 $Y_R(f)$、单端标记 $\pi_*$ 和 $\Phi$ 均用 [原格串 (1)–(4)](array.md)。下文另用 10 端 [极值固定点的首次退出 (1)](../../20261211-ising-c4-10-replica-coupling/hinge/exit.md) 中的端点判据，含 07 端局部长度与记忆等候选链。目标为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+ising-04，Lacia。模型、单位、原格面量 $Y_R(f)$、单端标记 $\pi_*$ 和 $\Phi$ 均用 [原格串 (1)–(4)](array.md)。下文另用 10 端 [极值固定点的首次退出 (1)](../../20261211-ising-c4-10-replica-coupling/hinge/exit.md) 中的端点判据，含 07 端局部长度与记忆等候选链。目标为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 
 ## 共同放大整串
 

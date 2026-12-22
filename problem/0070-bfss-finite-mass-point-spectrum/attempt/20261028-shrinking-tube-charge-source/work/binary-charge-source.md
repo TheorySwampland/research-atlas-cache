@@ -96,7 +96,7 @@ with (6). A nonzero normalized output still requires actual exterior norm. Neith
 
 ## 1. Actual slice and the remainder that must be estimated
 
-The source is the pinned [first block line projection](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/block-line-projection.md), equations (13)--(24). In its binary slice X=b+z, z_e=0, the exact identity is
+The source is the pinned [first block line projection](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/block-line-projection.md), equations (13)--(24). In its binary slice X=b+z, z_e=0, the exact identity is
 
 \[
 UQ_\alpha U^{-1}=E_\alpha(b)+D^s_\alpha+\mathcal R_\alpha.

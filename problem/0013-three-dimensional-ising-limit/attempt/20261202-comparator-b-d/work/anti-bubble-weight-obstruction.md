@@ -95,7 +95,7 @@ In the central cube, the UV \(3/2\) envelope and the fixed-range
 shell bound give \(F_i(x)\le C\chi_R\): the singularity is
 integrable when the fixed bounded source profile is summed.
 Outside that cube, the
-[sliding infrared estimate on SQ](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-lorentzian/work/point-causal-detection.md)
+[sliding infrared estimate on SQ](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-lorentzian/work/point-causal-detection.md)
 \(G(z)\le C h_R R/|z|\) for \(|z|\ge R\) gives
 \(F_i(x)\le C\chi_R R/s_j\) on \(\mathcal A_j\) for \(j\ge1\).
 Consequently \(\sup_{\mathcal A_j}\sqrt W\le

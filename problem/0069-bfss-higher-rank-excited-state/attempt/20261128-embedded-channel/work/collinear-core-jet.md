@@ -8,7 +8,7 @@
 
 取一个根间距均非零的 regular commuting 邻域，其中允许三个中心严格共线。对任意原重建坐标 \(c\)，先将整个紧管状邻域置于该重建残差的紧支撑之外，不移动原匹配界面；同一个场在这里满足实际齐次方程。若 \(c\) 已在原共同核中，则没有该残差限制。
 
-使用主仓 [regular occupation chart gluing](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/regular-occupation-chart-gluing.md) 式 (8)–(12) 的真实管状坐标、密度单位变换及协变等距映射
+使用主仓 [regular occupation chart gluing](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/regular-occupation-chart-gluing.md) 式 (8)–(12) 的真实管状坐标、密度单位变换及协变等距映射
 \[
 J_{h,M}=\chi_hP_{\le M}
 (P_{\le M}\chi_h^2P_{\le M})^{-1/2}.
@@ -86,7 +86,7 @@ N&5&6&7&8\\ \hline
 
 ## 与 regular 纤维的区别
 
-在 rank-two Cartan 配置上，稳定子为 \(\operatorname{Spin}(7)\)。主仓 [Cartan fast cost](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md) 的完整分支与 Cartan Clifford 计数给出
+在 rank-two Cartan 配置上，稳定子为 \(\operatorname{Spin}(7)\)。主仓 [Cartan fast cost](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md) 的完整分支与 Cartan Clifford 计数给出
 \[
 N\ge\lambda_3+\lambda_4-4=5.
 \tag{J.9}
@@ -99,7 +99,7 @@ N\ge\lambda_3+\lambda_4-4=5.
 
 ## 同能级的一条完整相干行
 
-另一个检查直接针对“最低允许 occupation 的正 Gram 能否阻止相干抵消”。采用 [decorated splitting vertex](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/decorated-yukawa-vertex.md) 的实际顶点，固定单位弯曲方向 \(\eta\)，去掉其共同 \(hz\) 因子。该固定方向计算尚未完成 (J.7) 所要求的法向提升。
+另一个检查直接针对“最低允许 occupation 的正 Gram 能否阻止相干抵消”。采用 [decorated splitting vertex](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/decorated-yukawa-vertex.md) 的实际顶点，固定单位弯曲方向 \(\eta\)，去掉其共同 \(hz\) 因子。该固定方向计算尚未完成 (J.7) 所要求的法向提升。
 
 令短根长为 \(a,b>0\)，\(s=a+b\)。取 \(a/b\) 无理数以排除额外偶然共振。在冻结快能量 \(4s\) 上，全部 unordered occupation 必须满足
 \[

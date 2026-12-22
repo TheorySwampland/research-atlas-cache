@@ -272,7 +272,7 @@ The volume variable is still the **same actual minimum \(V\)**. The surfaces are
 
 ## Sources and verification
 
-Reference pin: `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`.
+Reference pin: `TheorySwampland/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`.
 
 * `research/calabi-yau-threefold-hodge-bounds-2/work/positive-hodge-production.md`, blob `6eb9dc1a72f3b84b182bad9f21b7701b207ef466`: actual dense point positivity, small-model even-surface restriction, torsion cancellation, and exact Chern calculation; read in full again.
 * Same directory, `small-model-chern-bound.md`, blob `2eab749c5d4d65483280ab88f2d89f572a447e46`: intrinsic singular jet-Chern inequality, including its very-ample hypothesis and local correction; read in full again. Its pending-review status is retained.

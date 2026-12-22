@@ -4,7 +4,7 @@
 
 ## 对象与结论
 
-记 $v,t$ 为 Macdonald 参数，物理角势可取 $v$，一个标量势取 $t$。此处 $p_1$ 为对称函数的一次幂和。沿用第一单元 [creation shuffle](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/ward-native-creation-shuffle.md) 的平衡 Pieri 边。为固定全部约定，直接定义矩阵 $\widetilde M$ 在至多 $N$ 行的分拆上如下。对合法加格有
+记 $v,t$ 为 Macdonald 参数，物理角势可取 $v$，一个标量势取 $t$。此处 $p_1$ 为对称函数的一次幂和。沿用第一单元 [creation shuffle](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/faa4c89fcad3701431f713afc04fc45e827e1ef6/research/n4-sym-index-dressed-entropy/work/ward-native-creation-shuffle.md) 的平衡 Pieri 边。为固定全部约定，直接定义矩阵 $\widetilde M$ 在至多 $N$ 行的分拆上如下。对合法加格有
 
 \[
 \begin{aligned}

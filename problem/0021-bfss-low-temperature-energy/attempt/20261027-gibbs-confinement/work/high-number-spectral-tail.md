@@ -4,7 +4,7 @@
 
 At every fixed positive scalar mass, the complete low-energy spectral subspace of the original BFSS Hamiltonian is almost contained in a finite bosonic oscillator window of size `K N^2`. The error is `exp(-c N^(3/2))`, without multiplying by the number of low-energy eigenvectors. All original fermions and the exact singlet constraint remain present.
 
-This strengthens the first-moment Galerkin reduction in the source [planar variational route](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/planar-variational-route.md). The earlier [low-number barrier](boson-number-barrier.md) controls the opposite end of the number axis. Unlike that mass-uniform lower-end result, the present upper cutoff diverges as mass vanishes. Neither result alone compares different ranks.
+This strengthens the first-moment Galerkin reduction in the source [planar variational route](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/planar-variational-route.md). The earlier [low-number barrier](boson-number-barrier.md) controls the opposite end of the number axis. Unlike that mass-uniform lower-end result, the present upper cutoff diverges as mass vanishes. Neither result alone compares different ranks.
 
 The proof below uses only the elementary massive oscillator lower bound, the actual Yukawa coefficient norm, and polynomial bandwidth. It does not adopt the source extensive heat-covering or dilute-block theorem. The weighting method is related to Combes--Thomas estimates for unbounded block matrices; see Janas, Naboko and Silva, [arXiv:1801.01924](https://arxiv.org/abs/1801.01924). No theorem from that paper is used as an unverified BFSS input: the finite-section argument and its limit are given here. No independent review or formal verification has been performed.
 
@@ -92,7 +92,7 @@ Thus, as closed forms,
 \succeq\alpha\mathcal N-\gamma N^2.}
 \tag{8}
 \]
-The separately known identity `H_{N,0}=sum Q_alpha^2/16` supplies `H >= 0`. These are the same elementary conventions as the source [operator audit](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/operator-audit.md). Equation (8) implies compact resolvent at positive mass.
+The separately known identity `H_{N,0}=sum Q_alpha^2/16` supplies `H >= 0`. These are the same elementary conventions as the source [operator audit](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/operator-audit.md). Equation (8) implies compact resolvent at positive mass.
 
 ## Complete column and bandwidth
 

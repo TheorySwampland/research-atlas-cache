@@ -72,9 +72,9 @@ For 0 < a < 1/5 the penalty coefficient tends to zero. This is **not** a small-o
 
 The source repository is read only at commit `104716666422a5bb310d009b335baf713fea58a5`.
 
-The ambient positivity, color normalization and elementary oscillator confinement estimate are those of [operator audit](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/operator-audit.md). The finite-rank radial weighted estimate is the operator part of this attempt's [Gibbs radius tail](gibbs-radius-tail.md). Only an elementary ambient heat bound is used below, not its later extensive physical heat application.
+The ambient positivity, color normalization and elementary oscillator confinement estimate are those of [operator audit](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/operator-audit.md). The finite-rank radial weighted estimate is the operator part of this attempt's [Gibbs radius tail](gibbs-radius-tail.md). Only an elementary ambient heat bound is used below, not its later extensive physical heat application.
 
-The essential geometric input is [moment screen recovery](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md), equations (1)-(4) and (23). In the notation needed here it states: an invariant ambient rank-N density sigma with finite entropy and energy, support |X|^2 <= K N, energy at most E_0 N^2, and center-neutral charges lambda can be recovered at rank N+q when 9q <= N and
+The essential geometric input is [moment screen recovery](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md), equations (1)-(4) and (23). In the notation needed here it states: an invariant ambient rank-N density sigma with finite entropy and energy, support |X|^2 <= K N, energy at most E_0 N^2, and center-neutral charges lambda can be recovered at rank N+q when 9q <= N and
 \[
 \lambda_{4q+1}\le8q,\qquad -\lambda_{N-4q}\le8q.
 \tag{8}

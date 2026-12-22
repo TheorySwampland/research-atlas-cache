@@ -131,7 +131,7 @@ merely selection of the collection of dilation-fixed laws.
 For the real Ising model, a sufficient input *once* every
 normalized tangent is Gaussian and homogeneous is that its set
 of possible exponents be totally disconnected. Indeed the
-[exact normalized flow](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/normalization-flow.md#exact-normalized-flow)
+[exact normalized flow](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/normalization-flow.md#exact-normalized-flow)
 has connected tangent set; on Gaussian homogeneous profiles the
 exponent is a continuous injective coordinate, recovered as a
 ratio of Gaussian-shell variances at two fixed widths. Thus

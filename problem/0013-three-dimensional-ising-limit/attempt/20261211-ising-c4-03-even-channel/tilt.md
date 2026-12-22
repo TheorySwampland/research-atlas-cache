@@ -1,6 +1,6 @@
 # 归心倾斜波不能沿列优于平方根
 
-本端 ising-03，Lacia。2026-12-12 UTC。目标仍为[题面 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。使用 02 [平衡反证](../20261211-ising-c4-02-entropy/balance/spin.md)、本端[原子权重输运](transport.md)及 06 [归心倾斜 (1)](../20261211-c4-06-exterior-response/invariant/tilt.md)（Git blob 2f2b8e33de）、[二原子角向 (2)–(8)](../20261211-c4-06-exterior-response/invariant/angular.md)（f1d4795b10）和各自上游。另须使用[局部计算](interior.md)与[两端截断](cutoff.md)所列候选前提，包括**向量形式**的转动链式及有限中心窗传递。在不变概率上也可单独使用。未作 Lean 核验。
+本端 ising-03，Lacia。2026-12-12 UTC。目标仍为[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)。使用 02 [平衡反证](../20261211-ising-c4-02-entropy/balance/spin.md)、本端[原子权重输运](transport.md)及 06 [归心倾斜 (1)](../20261211-c4-06-exterior-response/invariant/tilt.md)（Git blob 2f2b8e33de）、[二原子角向 (2)–(8)](../20261211-c4-06-exterior-response/invariant/angular.md)（f1d4795b10）和各自上游。另须使用[局部计算](interior.md)与[两端截断](cutoff.md)所列候选前提，包括**向量形式**的转动链式及有限中心窗传递。在不变概率上也可单独使用。未作 Lean 核验。
 
 ## 结论
 

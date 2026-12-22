@@ -16,7 +16,7 @@
 
 ## 从 Wightman 二点回到原磁场
 
-用[任意原切线的全场 Euclidean 不变性、反射正性、聚类和质量表示](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-source-flow/input/foundation.md)及其中的[旋转结论复核](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md)。重构所需的阶数增长可直接由原 Ising 矩核核对。奇矩为零，\(n\) 为偶数时，\(S_n\) 是正测度，上盖为二点测度的所有 Wick 配对之和，包含对角接触项。令 \(w(x)=(1+|x|)^{-k}\)，固定足够大的 \(k\)，\(M=\iint w(x)w(y)S_2(dx,dy)<\infty\)。这来自二点的局部可积性及远处 \(O(1/|x-y|)\) 的上盖，也可直接用正 tempered 测度。故
+用[任意原切线的全场 Euclidean 不变性、反射正性、聚类和质量表示](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-source-flow/input/foundation.md)及其中的[旋转结论复核](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-2/msg/euclidean-tangent-adoption-review.md)。重构所需的阶数增长可直接由原 Ising 矩核核对。奇矩为零，\(n\) 为偶数时，\(S_n\) 是正测度，上盖为二点测度的所有 Wick 配对之和，包含对角接触项。令 \(w(x)=(1+|x|)^{-k}\)，固定足够大的 \(k\)，\(M=\iint w(x)w(y)S_2(dx,dy)<\infty\)。这来自二点的局部可积性及远处 \(O(1/|x-y|)\) 的上盖，也可直接用正 tempered 测度。故
 \[
  |S_n(f)|\le(n-1)!!\,M^{n/2}
        \sup_{\mathbf x}|f(\mathbf x)|\prod_i(1+|x_i|)^k .
@@ -32,7 +32,7 @@
 \]
 这是正欧氏时间上每枚 Yukawa 核的 Fourier–Laplace 表示，\(c>0\) 只随 Fourier 约定变化。若某个 \(a>0\) 使 \(\int e^{am}d\rho<\infty\)，则 \(e^{a\sqrt{p^2}}\widehat W_2\) 是正 tempered 测度，\(p^2=(p^0)^2-|\mathbf p|^2\)。确实每张质量壳上的 \((1+p^0)^{-N}\) 积分在 \(N>1\) 时等于 \(\pi(1+m)^{1-N}/(N-1)\)，包括 \(m=0\)。Baumann 定理 1 （i）遂给广义自由的全部 Wightman 矩。该定理的指数中常数倍可吸收进 \(a>0\)；适用维数是时空维数 \(d\ge3\)，无需质量隙。原证明处理光锥支撑时使用额外的横向空间坐标，在 \(2+1\) 维已有此坐标。[Baumann，*On the two-point functions of interacting Wightman fields*，JMP 27 (1986), 828–831](https://electronicsandbooks.com/edt/manual/Magazine/J/Journal%20of%20Mathematical%20Physics/PDF/V27/JMP1986V27N03.pdf#page=168) · [Fernández–Fröhlich–Sokal，命题 15.14 对维数与谱权的明确表述](https://webspace.science.uu.nl/~ferna107/papers/root.pdf#page=408)
 
-所以原负四阶在严格排序的欧氏时间处为零。置换后这些区域的并在四点配置空间中具有全 Lebesgue 测度。[原格四阶的绝对连续性](even-magnetic-port.md)排除了复原原场时额外的四阶接触质量；原参考窗的四阶为零，Lee–Yang 混合矩判据即给整场为高斯。这一步允许 \(b>0\)，也覆盖纯接触 \(\rho=0\)。所得高斯律由 \(b\,\delta_0+C\,dx\) 决定，因而可实现为独立的白噪声与非接触广义自由场之和。原仓已有[单质量 Yukawa、白噪声及 Coulomb 的判定](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md)，(1) 同时覆盖质量连续分布的指数尾情形。
+所以原负四阶在严格排序的欧氏时间处为零。置换后这些区域的并在四点配置空间中具有全 Lebesgue 测度。[原格四阶的绝对连续性](even-magnetic-port.md)排除了复原原场时额外的四阶接触质量；原参考窗的四阶为零，Lee–Yang 混合矩判据即给整场为高斯。这一步允许 \(b>0\)，也覆盖纯接触 \(\rho=0\)。所得高斯律由 \(b\,\delta_0+C\,dx\) 决定，因而可实现为独立的白噪声与非接触广义自由场之和。原仓已有[单质量 Yukawa、白噪声及 Coulomb 的判定](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md)，(1) 同时覆盖质量连续分布的指数尾情形。
 
 ## 在固定正半径薄壳检验高阶增长
 

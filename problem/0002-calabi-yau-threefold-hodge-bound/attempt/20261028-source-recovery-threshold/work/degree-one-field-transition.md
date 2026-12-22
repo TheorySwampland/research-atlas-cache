@@ -4,14 +4,14 @@
 
 Date: 2026-10-29 (UTC). Status: new deductions and exact reconciliation with the historical pipeline, using the full-jet birationality theorem proved in the current attempt. These statements retain the inherited selector, positivity and adjoint-section inputs. They do not prove a uniform bound for the source minimum.
 
-All reference-repository citations below are pinned at `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`.
+All reference-repository citations below are pinned at `TheorySwampland/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`.
 
 
 All minimum-selector, nonfibred smooth-flop and adopted-input hypotheses remain exactly those in [assumption-audit.md](assumption-audit.md). In particular, the available positivity and section atomicity are not asserted for an arbitrary nef-big polarization. The exact retained tuple and preceding birationality theorem are in [marked-companion-volume-exclusion.md](marked-companion-volume-exclusion.md).
 
 ## 1. There are two different fields before and after the twenty-point deletion
 
-The actual point count in [elliptic-excess-production.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-excess-production.md) is
+The actual point count in [elliptic-excess-production.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/elliptic-excess-production.md) is
 \[
 N_{\mathrm{old}}=\left\lfloor\frac{V-36}{D_m}\right\rfloor-1,
 \qquad D_m=m(m+1)(m+2),\qquad m=\lfloor V^{1/4}\rfloor.
@@ -57,7 +57,7 @@ For the new identity field, the normal closure is simply \(F\) and its canonical
 
 ## 2. The generic complete canonical map really has degree one
 
-The adjoint-section lemma in [jet-adjoint-section-field.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-section-field.md) applies to the full system at the new count. If the new general pencil is \(s_1-ts_0=0\), put \(k=\mathbf C(t)\). Its geometrically integral smooth generic surface \(S/k\) satisfies
+The adjoint-section lemma in [jet-adjoint-section-field.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/jet-adjoint-section-field.md) applies to the full system at the new count. If the new general pencil is \(s_1-ts_0=0\), put \(k=\mathbf C(t)\). Its geometrically integral smooth generic surface \(S/k\) satisfies
 \[
 H^0(S,K_S)=(A\otimes_{\mathbf C}k)/\langle s_1-ts_0\rangle.
 \tag{7}

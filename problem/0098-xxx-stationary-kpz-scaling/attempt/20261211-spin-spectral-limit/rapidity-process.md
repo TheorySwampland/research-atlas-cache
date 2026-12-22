@@ -333,6 +333,6 @@ $\int\min\{4,h^2p^2\}\,dp/p^2\le C|h|$
 
 (26) 目前是充分条件。仅比较 $b\le N^\kappa$，$\kappa<1/2$ 固定，仍会留下从这个上界到固定正标签的区间。即使补全比较，判定 (19) 中的函数也仍需另证。
 
-[uniform]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/uniform-rapidity-discretization.md
-[classical]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/orientation-refactorization.md
-[secant]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/stationary-tangent-schatten-bound.md
+[uniform]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/uniform-rapidity-discretization.md
+[classical]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/orientation-refactorization.md
+[secant]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/stationary-tangent-schatten-bound.md

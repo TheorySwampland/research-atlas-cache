@@ -36,7 +36,7 @@
 \]
 对于 $g'$ 有完全相同的结论，起点换为 $g'(\nu)^2$，沿相应的另一条径向曲线取阶。不能将这两个展开中未经合并的角向极点同时按任意次序作 Laurent 展开。式 (1) 在每个 $t$ 次数上先取完整和，因而给出原来的全部四荷系数。$g$ 次数不超过 $H$ 的原指标可在 (1) 右侧、外层 $T_H$ 之内乘上 $I_\infty^{SU}$ 得到。
 
-[旧稿的 Fredholm 截断](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/cumulative-fredholm-upper-41.md) 只需 $m=O(N)$。这里再按秩生成函数的极点分类。$L$ 可以大于 $m$，每个单项式的 $NL+L^2$ 起点及 $e(\nu)\ge m$ 都是对这一细分的限制。[二标量专化](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/cumulative-paired-giant-shell-45.md) 在其径向分级下已有 $L(N+L)$ 起点。本稿保留全部物理源。
+[旧稿的 Fredholm 截断](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/7e217b75d228674f55c8ca08fc08243a9a9679dd/research/n4-sym-index-dressed-entropy/work/cumulative-fredholm-upper-41.md) 只需 $m=O(N)$。这里再按秩生成函数的极点分类。$L$ 可以大于 $m$，每个单项式的 $NL+L^2$ 起点及 $e(\nu)\ge m$ 都是对这一细分的限制。[二标量专化](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/91b79cd16999dd59c8aeb4875405ec88a4b480bb/research/n4-sym-index-dressed-entropy/work/cumulative-paired-giant-shell-45.md) 在其径向分级下已有 $L(N+L)$ 起点。本稿保留全部物理源。
 
 ## Fredholm 输入
 

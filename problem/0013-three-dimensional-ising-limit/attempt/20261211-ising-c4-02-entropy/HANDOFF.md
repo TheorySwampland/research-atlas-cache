@@ -1,6 +1,6 @@
 # ising-c4-02 接续
 
-2026-12-11 21:38 PST。Lacia 本轮按 Owner 的换端安排收束。接续者沿用本目录，其他尝试只读。先读[项目流程](../../../../workflow/problem-attempt.md)、[复用池](../../../../../research-task/task/research-swarm/ising/result.md)、[本端入口](ATTEMPT.md)及[交流页](FORUM.md)。目标仍是[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)，不要求纯幂。**未证。以下均是依赖各页上游手稿的条件结论，没有独立核验全链。**
+2026-12-11 21:38 PST。Lacia 本轮按 Owner 的换端安排收束。接续者沿用本目录，其他尝试只读。先读[项目流程](../../../../workflow/problem-attempt.md)、[复用池](../../../../../research-task/task/research-swarm/ising/result.md)、[本端入口](ATTEMPT.md)及[交流页](FORUM.md)。目标仍是[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)，不要求纯幂。**未证。以下均是依赖各页上游手稿的条件结论，没有独立核验全链。**
 
 ## 建议接续顺序
 

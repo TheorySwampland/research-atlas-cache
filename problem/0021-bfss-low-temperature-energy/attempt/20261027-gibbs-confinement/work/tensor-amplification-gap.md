@@ -38,7 +38,7 @@ A=\frac1q\sum_\mu\operatorname{Tr}s_\mu^4,
 \mathcal A=9(q^2-1)\left(\frac1{8s}+\frac{m^2s}2\right)\ge0.
 \tag{3}
 \]
-The exact construction in the pinned source [tensor color amplification](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/tensor-color-amplification.md), equations (4)--(9), gives
+The exact construction in the pinned source [tensor color amplification](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/tensor-color-amplification.md), equations (4)--(9), gives
 \[
 \boxed{\begin{aligned}
 S(\Sigma_q(\sigma))&=q^2S(\sigma),\\

@@ -2,7 +2,7 @@
 
 端名 `atlas-98`，Lacia，2026-12-11。新纸面推导，待外部复核。用 [射影核](projective.md) 的全体上半平面方向作一个切口。证明任意一个固定实快度上的单侧三维白噪声生成切口的全部信息，且可以从切口恢复。随后把全部删点变换同时提升到同一个双侧白噪声空间。这里的实现不把原始联合谱的相位当成射影样本的随机函数。
 
-[旧单元的噪声变换](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/orientation-noise-transform.md) 式 (1)–(4)、(21)–(24) 已有单个载体在双侧白噪声上的可逆性，所取空间方向相反。本篇从共同切口的删点和布朗乘积重新推导，补上切口本身的完备性和与 [快度谱](rapidity-process.md) 的同时实现。物理时间的作用见 [涨落流](flow.md)。
+[旧单元的噪声变换](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/orientation-noise-transform.md) 式 (1)–(4)、(21)–(24) 已有单个载体在双侧白噪声上的可逆性，所取空间方向相反。本篇从共同切口的删点和布朗乘积重新推导，补上切口本身的完备性和与 [快度谱](rapidity-process.md) 的同时实现。物理时间的作用见 [涨落流](flow.md)。
 
 ## 删点等距与相位增量
 
@@ -90,7 +90,7 @@ $Q_I$ 不依赖次序，对相异点是 [射影公式](projective.md) 式 (2)，
    =4\kappa\xi+O_w(\xi^3)
 \]
 （固定 $x$）。按实际作用次序，每个新球独立于进入的单位方向。因此对数平方范数增量独立，分布为
-$\log(\cosh(l/2)+U\sinh(l/2))$，$U$ 在 $[-1,1]$ 上均匀。其均值和方差都是 $l^2/12+O(l^3)$，且绝对值不超过 $l/2$。取独立小增量极限即得 (7)。这也直接核对了旧单元[对数范数](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/stochastic-spin-lax.md)中的二倍振幅归一化。
+$\log(\cosh(l/2)+U\sinh(l/2))$，$U$ 在 $[-1,1]$ 上均匀。其均值和方差都是 $l^2/12+O(l^3)$，且绝对值不超过 $l/2$。取独立小增量极限即得 (7)。这也直接核对了旧单元[对数范数](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/stochastic-spin-lax.md)中的二倍振幅归一化。
 
 令 $[u_*]$ 为 $B$ 最大奇异值相应的左奇异线，重数二时可测任取。$|\det B|=1$，故 $[Bu]$ 与 $[u_*]$ 的夹角的正弦至多 $\|B\|^{-1}/\|Bu\|\le1/\|Bu\|$。两 Bloch 向量的距离是该正弦的二倍。由 (7)，其平均距离至多
 \[

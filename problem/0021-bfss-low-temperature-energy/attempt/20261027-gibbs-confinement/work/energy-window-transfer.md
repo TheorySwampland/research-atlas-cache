@@ -10,7 +10,7 @@ e^{-\eta N}\le m\le1.
 
 No existence or differentiability of a limiting planar pressure is assumed.
 
-The energy comparison by convex secants is already present at fixed mass in the source [radial core reduction, equations (21)–(24)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/radial-core-reduction.md). Its use here is an upgrade of the mass dependence and of the uniformity range, not a new claim of fixed-mass energy localization. The source extensive heat theorem is adopted as a research input with the qualifications in [the radius note](gibbs-radius-tail.md).
+The energy comparison by convex secants is already present at fixed mass in the source [radial core reduction, equations (21)–(24)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/radial-core-reduction.md). Its use here is an upgrade of the mass dependence and of the uniformity range, not a new claim of fixed-mass energy localization. The source extensive heat theorem is adopted as a research input with the qualifications in [the radius note](gibbs-radius-tail.md).
 
 ## Uniform window theorem
 

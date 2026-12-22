@@ -2,7 +2,7 @@
 
 Date: 2026-10-28.
 
-The writable repository is `ACACIA0047/research-atlas-cache`; the source repository `ACACIA0047/n4-sym-superconformal-index` remains read-only. The target main read at the start was `b389d0bec685a06896595bb4606e23d461e94962`. This attempt alone is modified. `problem.md` and other attempts are untouched. Publication must use the then-current main with a non-forced expected-head update.
+The writable repository is `TheorySwampland/research-atlas-cache`; the source repository `TheorySwampland/n4-sym-superconformal-index` remains read-only. The target main read at the start was `b389d0bec685a06896595bb4606e23d461e94962`. This attempt alone is modified. `problem.md` and other attempts are untouched. Publication must use the then-current main with a non-forced expected-head update.
 
 ## Pinned input
 

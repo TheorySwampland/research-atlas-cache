@@ -4,7 +4,7 @@ Date: 2026-10-27 (Asia/Shanghai). Status: new deduction, complete relative to th
 
 ## Result
 
-Use the actual nonfibred minimum-selector source of the [universal weighted cutoff](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md), with $V=H^3\ge730$. Write
+Use the actual nonfibred minimum-selector source of the [universal weighted cutoff](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md), with $V=H^3\ge730$. Write
 
 \[
 R=P/I=\bigoplus_{n\ge0}H^0(X,nH),\qquad
@@ -81,10 +81,10 @@ Neither vanishing of the primary obstruction nor the two tuples in (5) is automa
 
 The proof uses the following established source statements, at commit `8fd695b4692cba500887221f9a827c61d0c0cb93`.
 
-1. [The weighted Francia strand](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md) gives the equation/syzygy bounds above, $T_R^2(-m)=0$ for $m\ge12$, and the actual regular parameter sequence of weights $(1,1,2,2)$.
-2. [The universal tangent cutoff](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md) gives $T_R^1(-m)=0$ for every $m\ge4$.
-3. [The quintic-weight kernel note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/quintic-weight-linear-integration-kernel.md) supplies exact representatives of the weight-eleven/twelve syzygies, their multiplication identities, regular-parameter reduction of $N$, radical localization, and the moving-pencil intersection lemma.
-4. [The intrinsic extension theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/nef-big-negative-weight-extension-integration.md) applies to a nonzero integrated cone tangent of weight $-3$ in this actual source class.
+1. [The weighted Francia strand](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md) gives the equation/syzygy bounds above, $T_R^2(-m)=0$ for $m\ge12$, and the actual regular parameter sequence of weights $(1,1,2,2)$.
+2. [The universal tangent cutoff](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md) gives $T_R^1(-m)=0$ for every $m\ge4$.
+3. [The quintic-weight kernel note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/quintic-weight-linear-integration-kernel.md) supplies exact representatives of the weight-eleven/twelve syzygies, their multiplication identities, regular-parameter reduction of $N$, radical localization, and the moving-pencil intersection lemma.
+4. [The intrinsic extension theorem](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/nef-big-negative-weight-extension-integration.md) applies to a nonzero integrated cone tangent of weight $-3$ in this actual source class.
 
 The proof below spells out the new use of these statements, including why actual full-ring values, rather than arbitrary Artin classes, vanish.
 
@@ -274,7 +274,7 @@ v=-\Delta_6^{-1}(h_2).}
 
 The sign in (28) matches $F+t u+t^2v$. The vector $h_2$ is already a compatible actual obstruction representative; (28) is not imposing compatibility on arbitrary elements of $A_6$. Formula (26) makes $v$ forced rather than an independent parameter available for killing the next obstruction.
 
-The same elementary constant calculation as in the source's [cubic primary note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/cubic-primary-obstruction-constant-vanishing.md) remains valid with quartic generators and equations through degree eight: on a weight-six syzygy its first error lies in $I_3$, so only equations of degree at most three occur in its decomposition and $h_2$ is zero there. Higher equations contribute neither to that decomposition nor to a weight-six constant coboundary. This does not annihilate the remaining primary components.
+The same elementary constant calculation as in the source's [cubic primary note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/cubic-primary-obstruction-constant-vanishing.md) remains valid with quartic generators and equations through degree eight: on a weight-six syzygy its first error lies in $I_3$, so only equations of degree at most three occur in its decomposition and $h_2$ is zero there. Higher equations contribute neither to that decomposition nor to a weight-six constant coboundary. This does not annihilate the remaining primary components.
 
 ## The third-order formula
 

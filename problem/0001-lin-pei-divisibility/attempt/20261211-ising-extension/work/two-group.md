@@ -8,7 +8,7 @@
 
 ## 只留下四阶取逆作用
 
-由[同一套子群扩张](orbifold-character.md)及[对像子群的归纳](orbifold-induction.md)，纯二群只需平凡群、二阶、循环四阶和 Klein 四群。前三者由[格定理及已核验的四阶计算](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/even-charge-orbit.md#completion-of-the-order-four-lattice-case)，后者见[本次证明](klein.md)。若 $n$ 偶，混合例外会要求有四元数群的商，这里不可能。以下 $n$ 奇，例外群为
+由[同一套子群扩张](orbifold-character.md)及[对像子群的归纳](orbifold-induction.md)，纯二群只需平凡群、二阶、循环四阶和 Klein 四群。前三者由[格定理及已核验的四阶计算](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/even-charge-orbit.md#completion-of-the-order-four-lattice-case)，后者见[本次证明](klein.md)。若 $n$ 偶，混合例外会要求有四元数群的商，这里不可能。以下 $n$ 奇，例外群为
 \[
  G=A\rtimes S,\qquad S=\langle s\rangle,\qquad |s|=4,\qquad
  s^2as^{-2}=a^{-1}\quad(a\in A),

@@ -29,7 +29,7 @@
 \[
                  G_{\mathbb H}(0,(u_\parallel,k))\ge H(L).             \tag{3}
 \]
-切向结论可先用轴面把较大的轴距缩为 \(|u_\parallel|_1\)，再关于切向对角镜将位移分到两轴，切向平移使此论证适用于每枚面根。[不同高度的切向镜比较](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/free-surface-flux.md)
+切向结论可先用轴面把较大的轴距缩为 \(|u_\parallel|_1\)，再关于切向对角镜将位移分到两轴，切向平移使此论证适用于每枚面根。[不同高度的切向镜比较](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/free-surface-flux.md)
 
 ## 两笔原二点下界
 

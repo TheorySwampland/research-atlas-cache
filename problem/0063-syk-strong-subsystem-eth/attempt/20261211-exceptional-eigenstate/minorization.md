@@ -112,4 +112,4 @@ $$
 在 $|E|\le1$ 的题面带内，$C_1$ 在本征态上范数至多 $2/\sqrt N$。因此
 $\bar m_\psi(x^2)=1+o(1)$、$\bar m_\psi(x^4)=4+o(1)$，对该带一致。由 (1) 的 $x^2$ 测试得 (2) 第一式。再对全部方向平均的谱测度，以 $(x^2-u^2)_+$ 的一次矩下界 $1-u^2-o(1)$ 和二次矩上界 $4-2u^2+u^4+o(1)$ 作 Cauchy–Schwarz，得到频率模长大于 $u$ 的质量下界。为了转到 (1) 的连续测试，可先将 $u$ 换为固定的 $u'>u$，在两者之间作偶的线性截断，再取 $u'\downarrow u$。这就给出 (2) 第二式。
 
-(3) 还给出旧单元所用实对称二阶矩阵的各向同性。在 $M_\psi(x^2)$ 的记号下有 $N^{-1}\operatorname{Tr}(M_\psi(x^2)-I)^2=o_{\Pr}(1)$，对全部中心带本征态同时成立，因为算符范数由 (4) 一致有界。若改用 $V$ 的实 Gram 矩阵，归一化迹平方因此趋于 $16$。在[旧单元的多项式 Gram 充分条件](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/transfer-christoffel-criterion.md)中，除实部外还要控制有序乘积的虚部，并对给定方向有充分的上界。(1) 给出保留质量，仍允许在这些方面存在偏差。
+(3) 还给出旧单元所用实对称二阶矩阵的各向同性。在 $M_\psi(x^2)$ 的记号下有 $N^{-1}\operatorname{Tr}(M_\psi(x^2)-I)^2=o_{\Pr}(1)$，对全部中心带本征态同时成立，因为算符范数由 (4) 一致有界。若改用 $V$ 的实 Gram 矩阵，归一化迹平方因此趋于 $16$。在[旧单元的多项式 Gram 充分条件](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/transfer-christoffel-criterion.md)中，除实部外还要控制有序乘积的虚部，并对给定方向有充分的上界。(1) 给出保留质量，仍允许在这些方面存在偏差。

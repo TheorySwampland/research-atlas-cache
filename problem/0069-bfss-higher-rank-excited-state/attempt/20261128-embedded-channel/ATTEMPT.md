@@ -10,7 +10,7 @@
 
 ## 本次实际补空间与同场返回
 
-续于 [cache 0bac3ac7](https://github.com/ACACIA0047/research-atlas-cache/commit/0bac3ac73b7d68e1a908b91984f3ffe019dabb78)。本次的主要新谱结论见 [紧源外区证明](work/forced-exterior-current.md)，完整返回见 [核心补空间](work/core-complement-return.md)；另有 [实际内向权](work/weighted-low-field.md) 和 [局部返回作用量](work/return-action-gap.md)。全程解析，保留全部低带、激发与连续 child、Clifford 简并、magnetic 因子及相干项。
+续于 [cache 0bac3ac7](https://github.com/TheorySwampland/research-atlas-cache/commit/0bac3ac73b7d68e1a908b91984f3ffe019dabb78)。本次的主要新谱结论见 [紧源外区证明](work/forced-exterior-current.md)，完整返回见 [核心补空间](work/core-complement-return.md)；另有 [实际内向权](work/weighted-low-field.md) 和 [局部返回作用量](work/return-action-gap.md)。全程解析，保留全部低带、激发与连续 child、Clifford 简并、magnetic 因子及相干项。
 
 **先把同一个完整核心做成真正的正交分解。** 固定
 \[

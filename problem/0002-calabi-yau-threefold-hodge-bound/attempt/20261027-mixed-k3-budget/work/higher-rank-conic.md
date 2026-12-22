@@ -4,11 +4,11 @@ Date: 2026-10-27. Status: new sufficient-condition theorem and two geometric sub
 
 ## Provenance and scope
 
-The source is `ACACIA0047/calabi-yau-threefold` at commit `8fd695b4692cba500887221f9a827c61d0c0cb93`, unit `research/calabi-yau-threefold-hodge-bounds`. The immediate inputs are the immutable versions of:
+The source is `TheorySwampland/calabi-yau-threefold` at commit `8fd695b4692cba500887221f9a827c61d0c0cb93`, unit `research/calabi-yau-threefold-hodge-bounds`. The immediate inputs are the immutable versions of:
 
-* [Conic-base theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md), especially (CB6), (CB8), (CB9), and its terminal-topology argument.
-* [Polarized cap MMP](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md), for the actual two-endpoint allocation.
-* [Fano-terminal path theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), for the uniform index, coefficient floor, intersection-cohomology transport, and semistable-path formula.
+* [Conic-base theorem](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md), especially (CB6), (CB8), (CB9), and its terminal-topology argument.
+* [Polarized cap MMP](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md), for the actual two-endpoint allocation.
+* [Fano-terminal path theorem](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), for the uniform index, coefficient floor, intersection-cohomology transport, and semistable-path formula.
 
 The ambient setup is unchanged: a projective SNC K3 path, smooth projective components, no triple intersection, trivial central dualizing sheaf, rationally connected end caps, and a proper semistable smoothing with smooth total space and strict projective Calabi–Yau threefold general fiber. Both cap MMPs are selected by one actual ample rational divisor on the whole central path. The common abstract smooth K3 after all actual link identifications is denoted by `S`.
 

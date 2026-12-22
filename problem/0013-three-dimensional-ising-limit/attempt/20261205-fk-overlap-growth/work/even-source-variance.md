@@ -16,7 +16,7 @@ Lebowitz 不等式给 \(0\le\operatorname{Var}_A X\le2C^2\)。右边的 \(C\) �
  C\ge c\,\operatorname{Var}_\infty M,\qquad
  \operatorname{Var}_A X\le(2-\epsilon)C^2,\quad c,\epsilon>0,         \tag{2}
 \]
-即能直接取得非高斯体场子列。这里实际使用两个固定形状、相距固定比例的平滑体窗，随尺度平移放缩即可。未归一的负四点增域，故无限格同一对窗也有该缺口。以题面平滑探针归一时，固定几何非负体窗的方差可比，紧性与四矩一致可积保留这项固定缺口。式 (2) 也可用于平方泡图缓慢增长的情形。[Camia–Jiang–Newman 的 Ursell 增键单调性](https://arxiv.org/abs/2207.12247) · [作者对证明的勘误](https://arxiv.org/abs/2611.09151) · [原场子列与共同矩](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
+即能直接取得非高斯体场子列。这里实际使用两个固定形状、相距固定比例的平滑体窗，随尺度平移放缩即可。未归一的负四点增域，故无限格同一对窗也有该缺口。以题面平滑探针归一时，固定几何非负体窗的方差可比，紧性与四矩一致可积保留这项固定缺口。式 (2) 也可用于平方泡图缓慢增长的情形。[Camia–Jiang–Newman 的 Ursell 增键单调性](https://arxiv.org/abs/2207.12247) · [作者对证明的勘误](https://arxiv.org/abs/2611.09151) · [原场子列与共同矩](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
 
 一枚普通单盒 FK 图即可表示 \(X\) 的两部分。对每枚内簇 \(K\)，令 \(m_K=\sum_{x\in K}a_x\)，\(\mathcal O_A\) 为在 \(A\) 中取奇数的内簇集合。在各簇上独立赋等概率自旋号，得到
 \[
@@ -36,6 +36,6 @@ Lebowitz 不等式给 \(0\le\operatorname{Var}_A X\le2C^2\)。右边的 \(C\) �
 \]
 下面使用仓内的有限图四源换色不等式。取[四源选尺](../../20261205-four-source-bubble/four-point.md#选尺及证明)中的可用二幂 \(R=2^n\)，其 \(q(R2^{-j})\le6^j q(R)\)，且 \(R^3q(R)^2/B_R\ge c/n\)。这些尺度有 \(\chi_R\asymp R^3q(R)\)。六面反射与滑动红外界给两个窗及任何距它们约 \(R/4\) 的第三枚靶盒之间的二点截断误差至多 \(C_0\chi_R/(M_0R^3)\)。取固定 \(M_0\) 大到可用 \(q(R)/2\) 吸收。靶盒可取在公共面附近的切向一侧、半宽 \(R/128\)，各腿距在 \(cR\) 与 \(\ell^1\) 距 \(R\) 之间。上述比较和所选尺度的壳上界使四腿各与 \(q(R)\) 同阶。两窗间的真实协方差同阶，单窗体积二点的近距离求和由 \(6/8<1\) 的壳比上盖。
 
-对四个窗中抽出的确定站点（每侧各两点）应用[有限图换色式 (14)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)。取靶盒的指示权，四腿一次访问和至少为 \(c R^3 q(R)^4\)，任一配对的两访平方费用至多 \(C R^3 B_R q(R)^4\)，因为靶盒内的平方二点逐站行和至多 \(B_R\)。因此负四点至少为 \(c R^3 q(R)^4/B_R\)。同侧两点重合时也可直接用 \(-U_4(a,a,c,d)=2G(a,c)G(a,d)\)。对窗权积分再除以 \(C^2\asymp q(R)^2\)，由 (1) 得 (4)。这里先在这张长方体上取得 (4)，再使用增域传递；仅有无限格负四点的下界不能反推自由子盒的上式。
+对四个窗中抽出的确定站点（每侧各两点）应用[有限图换色式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)。取靶盒的指示权，四腿一次访问和至少为 \(c R^3 q(R)^4\)，任一配对的两访平方费用至多 \(C R^3 B_R q(R)^4\)，因为靶盒内的平方二点逐站行和至多 \(B_R\)。因此负四点至少为 \(c R^3 q(R)^4/B_R\)。同侧两点重合时也可直接用 \(-U_4(a,a,c,d)=2G(a,c)G(a,d)\)。对窗权积分再除以 \(C^2\asymp q(R)^2\)，由 (1) 得 (4)。这里先在这张长方体上取得 (4)，再使用增域传递；仅有无限格负四点的下界不能反推自由子盒的上式。
 
 原格的直接任务是将 (4) 中趋零的方差余量提高到一个固定正数，或在其它尺度得到 (2)。[面源位置判据](face-source.md)用二点增长支付信号；式 (1) 另保留了同一面源下可由四点直接付出的余量。

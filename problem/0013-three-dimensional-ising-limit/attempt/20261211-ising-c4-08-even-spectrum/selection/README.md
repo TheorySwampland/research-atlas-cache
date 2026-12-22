@@ -1,6 +1,6 @@
 # 单条尺度协变切线上的选择
 
-本目录属于 [ising-c4-08](../ATTEMPT.md)。只研究固定临界最近邻自由态的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。状态为**条件归约，尚未证明 C**。开头假定已得到一条尺度协变实际磁切线，采用 t13t 的共形提升与球面传递、t13s 的全尺度幂界、单面投影与[单条切线选择](../../20261211-tangent-uniqueness/shell/selection.md)。这些上游前提按工作稿使用，未重新核验全链。
+本目录属于 [ising-c4-08](../ATTEMPT.md)。只研究固定临界最近邻自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。状态为**条件归约，尚未证明 C**。开头假定已得到一条尺度协变实际磁切线，采用 t13t 的共形提升与球面传递、t13s 的全尺度幂界、单面投影与[单条切线选择](../../20261211-tangent-uniqueness/shell/selection.md)。这些上游前提按工作稿使用，未重新核验全链。
 
 ## 主要检验
 

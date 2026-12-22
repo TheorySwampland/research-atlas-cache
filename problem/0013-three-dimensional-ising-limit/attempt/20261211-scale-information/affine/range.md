@@ -1,6 +1,6 @@
 # 一份自旋图样自行定标的原格检验
 
-ising-04，Lacia。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态 $\nu$。沿用 [互奇异稿 (1)](singular.md) 及其全部候选前提。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下检验不必给定归一化探针、任何临界指数或格宽之间的振幅比。它只用原格一份真自旋图样作输入和同一先验的实场期望。关键结论是在一枚固定物理盒和有限个位置上，区分精度若不能任意接近百分之百，即得完整 C。仍缺这样的精度上盖。
+ising-04，Lacia。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态 $\nu$。沿用 [互奇异稿 (1)](singular.md) 及其全部候选前提。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下检验不必给定归一化探针、任何临界指数或格宽之间的振幅比。它只用原格一份真自旋图样作输入和同一先验的实场期望。关键结论是在一枚固定物理盒和有限个位置上，区分精度若不能任意接近百分之百，即得完整 C。仍缺这样的精度上盖。
 
 ## 检验
 

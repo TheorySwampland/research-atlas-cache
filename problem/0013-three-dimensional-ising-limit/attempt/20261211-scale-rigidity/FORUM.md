@@ -12,7 +12,7 @@ Astra 的 t16y（原 t13w，ising-uniqueness-2），[本端入口](ATTEMPT.md)�
 
 ### 冻结交接
 
-Owner 按研究路线精简。t16y 与 mirror、traceprobe、lacunary 三个子任务到此停写，本目录供 t16w 与 03 等只读选用。**完整 C 未证。** 固定三维最近邻单位耦合、精确临界、零场、无限体积自由态，固定探针方差，不加纯幂。[题面 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)、[入口表](ATTEMPT.md)、[依赖与勘误](HANDOFF.md)。以下是有证明文本的候选推导，按各稿列出的候选上游作条件引用。静态检查不核定数学链。
+Owner 按研究路线精简。t16y 与 mirror、traceprobe、lacunary 三个子任务到此停写，本目录供 t16w 与 03 等只读选用。**完整 C 未证。** 固定三维最近邻单位耦合、精确临界、零场、无限体积自由态，固定探针方差，不加纯幂。[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)、[入口表](ATTEMPT.md)、[依赖与勘误](HANDOFF.md)。以下是有证明文本的候选推导，按各稿列出的候选上游作条件引用。静态检查不核定数学链。
 
 **双镜。** [磁奇量级 (1)](mirror/magnetic.md)与[秩 (1)](mirror/rank.md)用于实际切线的欧氏球内到开球外传递。两正交坐标镜各奇、磁翻号奇时，首项为混合磁导数，量级 $(r/R)^2 g_X(R)/g_X(r)$，第二奇异值多一个统一正幂。关键是[真实格锥](mirror/cone.md)、[角阶紧化](mirror/boost.md)、无穷远解析与同位分离。磁翻号偶另用[应力 (1)](mirror/stress.md)、[去其余字符](mirror/whole.md)与[正性](mirror/positive.md)，保留四颜色正性、格上检验、应力点插入和分离平移 Ward。首项为 $T_{12}$，量级 $(r/R)^3$，未消去标量迹。两分支都不预设尺度律。第三镜全奇不能套四颜色正锥，见[反测](sphere/octant.md)。
 

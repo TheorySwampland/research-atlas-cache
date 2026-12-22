@@ -32,7 +32,7 @@ q_n=\lceil\sqrt{R+1}\,n^{(1+a)/2}\rceil,
 \tag{2}
 \]
 
-The source geometry is [moment screen recovery](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md) at the pinned read-only commit. The previous batch explicitly retains its full probability flavor average and its chargewise isometric branches, so the screen is a completely positive trace-preserving map on invariant inputs with finite radial support, once the geometric parameters are fixed. Prepending the compact-group twirl extends it to arbitrary inputs.
+The source geometry is [moment screen recovery](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md) at the pinned read-only commit. The previous batch explicitly retains its full probability flavor average and its chargewise isometric branches, so the screen is a completely positive trace-preserving map on invariant inputs with finite radial support, once the geometric parameters are fixed. Prepending the compact-group twirl extends it to arbitrary inputs.
 
 For a finite set F of allowed charges its norm budget is
 
@@ -146,9 +146,9 @@ The kinetic estimate of the source moment-screen theorem, equation (17), is
 \tag{12}
 \]
 
-Its geometric constants and charge derivatives do not depend on the hard corner radius. The radius-independent tube and localization hypotheses are documented also in [singlet rank continuity, Actual Gibbs modulus](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md#actual-gibbs-modulus).
+Its geometric constants and charge derivatives do not depend on the hard corner radius. The radius-independent tube and localization hypotheses are documented also in [singlet rank continuity, Actual Gibbs modulus](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md#actual-gibbs-modulus).
 
-For the multiplication part, use equations (3)-(5) of [mesoscopic screen potential](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/mesoscopic-screen-potential.md) before replacing moments by a support radius. With cross width u and spectator width v, their averaged allowance is
+For the multiplication part, use equations (3)-(5) of [mesoscopic screen potential](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/mesoscopic-screen-potential.md) before replacing moments by a support radius. With cross width u and spectator width v, their averaged allowance is
 
 \[
 \begin{aligned}

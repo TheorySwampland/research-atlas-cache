@@ -4,13 +4,13 @@ Date: 2026-10-31 (Asia/Shanghai). Status: new analytic consequences of the retai
 
 ## Input and increment
 
-The reference is pinned to commit [`dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81`](https://github.com/ACACIA0047/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81). Its revised problem uses the shifted sector convention \(p(r_0)=s_N+k\). This note concerns that revised problem, not the superseded bare-reference candidate still copied in the working repository's read-only `problem.md`.
+The reference is pinned to commit [`dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81`](https://github.com/TheorySwampland/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81). Its revised problem uses the shifted sector convention \(p(r_0)=s_N+k\). This note concerns that revised problem, not the superseded bare-reference candidate still copied in the working repository's read-only `problem.md`.
 
 The imported inputs are:
 
-1. The positive-energy current representation and scalar-current amplitude of [mass-saturation.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/mass-saturation.md).
-2. The actual retained low-current budget, including the inherited gauge domain, from [current-occupation.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/current-occupation.md) and equations (2)–(3) of [occupation-coherence.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/occupation-coherence.md).
-3. For the pair-measure application only: the actual neutral sign reduction in [sign-coherence.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/sign-coherence.md), and the exact opposite-sign identities and pair moment in [cross-sign-affinity.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/cross-sign-affinity.md).
+1. The positive-energy current representation and scalar-current amplitude of [mass-saturation.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/mass-saturation.md).
+2. The actual retained low-current budget, including the inherited gauge domain, from [current-occupation.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/current-occupation.md) and equations (2)–(3) of [occupation-coherence.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/occupation-coherence.md).
+3. For the pair-measure application only: the actual neutral sign reduction in [sign-coherence.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/sign-coherence.md), and the exact opposite-sign identities and pair moment in [cross-sign-affinity.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/cross-sign-affinity.md).
 
 These source derivations are research inputs, not newly certified baseline theorems. The argument below proves a new implication from them and does not repeat their continuum construction.
 

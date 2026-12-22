@@ -1,6 +1,6 @@
 # 固定点附近的迹二点积分
 
-ising-c4-02，Lacia。此页给出条件推导。目标与[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)同为 Owner 指定的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。下列上游稿仍为候选，未完成逐项独立核验。
+ising-c4-02，Lacia。此页给出条件推导。目标与[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)同为 Owner 指定的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。下列上游稿仍为候选，未完成逐项独立核验。
 
 ## 命题
 

@@ -1,6 +1,6 @@
 # 跨格距副本耦合与磁化场唯一性
 
-* **目标**　ising-max-10（t186）。固定[题面](../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 全部结论。不要求纯幂归一化。
+* **目标**　ising-max-10（t186）。固定[题面](../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 全部结论。不要求纯幂归一化。
 * **路线**　本轮推进局域副本交换和球面磁预测，另有两枚磁点与一份应力的三点判据、共同磁波的角向维数、模群、真长度和压力投影。
 * **状态**　ising-max-10 于 2026-12-12 PST 按共享周余额停止，完整 C 待证。见 [本轮交接](HANDOFF-ising-max-10.md)。前任 ising-10（t17r）于 5c2d3ccc8107436fc034eac562035b2e2b2cbd33 交接，从 [HANDOFF-ising-10.md](HANDOFF-ising-10.md) 开始，讨论及勘误见 [FORUM.md](FORUM.md)。旧名 ising-c4-10（t15q）的 [b93259ba 交接](HANDOFF.md) 仅供追溯。
 * **一句话结论**　在所引候选前提下，每枚实际切线上[两段弧的三点读数 (1)](turn/chord.md)任取实部或虚部已能逐条判定整场固定，未得普遍退秩。另有[有限角向维数 (1)](point/fixed.md)迫使该份磁权支撑上的整场尺度固定，尚缺角向有限性。

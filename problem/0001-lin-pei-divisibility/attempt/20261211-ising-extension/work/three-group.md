@@ -8,7 +8,7 @@
 
 ## 只余一种半直积
 
-设 $3\nmid n$。应用[子群的特征标](orbifold-character.md)和[对像子群的归纳](orbifold-induction.md)。平凡群和阶三群已由[先前核验的格定理](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-shift.md)处理。故只需考虑
+设 $3\nmid n$。应用[子群的特征标](orbifold-character.md)和[对像子群的归纳](orbifold-induction.md)。平凡群和阶三群已由[先前核验的格定理](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-shift.md)处理。故只需考虑
 \[
  G=A\rtimes\langle s\rangle,\qquad |s|=3,
  \qquad 1+s+s^2=0\ \text{ 在 } A\text{ 上},

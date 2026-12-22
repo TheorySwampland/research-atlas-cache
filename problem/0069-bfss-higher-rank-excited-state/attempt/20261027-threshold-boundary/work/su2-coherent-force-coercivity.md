@@ -139,7 +139,7 @@ This lower bound is deliberately not an optimal constrained energy formula. Its 
 
 ## 4. From quartic energy to the actual force multiplier
 
-The source [force inequality](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-force-yukawa-bound.md), equations (12)--(14), gives
+The source [force inequality](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-force-yukawa-bound.md), equations (12)--(14), gives
 
 \[
 \Phi:=\tfrac14|\nabla U|^2\ge2U^{3/2}.
@@ -187,7 +187,7 @@ E^{-3}\ge4\Lambda^{-3}-3E\Lambda^{-4}.
 
 Substitute (15) into (6), then restore arbitrary normalization. The result is precisely (7). It holds on a common form core and extends to the full form domain. In particular no P_W or 1-P_W occurs on either side, and no estimate for a selected off-window block is needed to apply it.
 
-For comparison with the prior method, the pinned [positive-child force-sign note](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-child-force-sign.md) proved instantaneous positivity within an exact high eigenvalue and finite-time positivity for coherent point windows. It explicitly left the instantaneous sign of a general cross-energy compression open. Here that sign is controlled in a specified high-angular/energy regime, and (7) handles its entire spectral complement by an explicit amount of child energy. This is not a new proof of the earlier virial theorem, and it does not cover all low-angular high-radial-energy states.
+For comparison with the prior method, the pinned [positive-child force-sign note](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-child-force-sign.md) proved instantaneous positivity within an exact high eigenvalue and finite-time positivity for coherent point windows. It explicitly left the instantaneous sign of a general cross-energy compression open. Here that sign is controlled in a specified high-angular/energy regime, and (7) handles its entire spectral complement by an explicit amount of child energy. This is not a new proof of the earlier virial theorem, and it does not cover all low-angular high-radial-energy states.
 
 The family (14) similarly yields
 

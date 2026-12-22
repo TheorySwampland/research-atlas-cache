@@ -12,7 +12,7 @@ L_I x=U_I^*H(x)U_I,\qquad
 w_I=\sqrt{\det(L_I L_I^*)}.
 $$
 
-Here $\operatorname{Herm}(r)$ is a real Euclidean space with inner product $\operatorname{Tr}(AB)$. The weight is independent of the choice of basis of the spectral subspace. It includes the two real components of every off-diagonal entry. The [earlier Rice estimate](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/mobility-wedge-rice.md) used the $r$ diagonal entries alone.
+Here $\operatorname{Herm}(r)$ is a real Euclidean space with inner product $\operatorname{Tr}(AB)$. The weight is independent of the choice of basis of the spectral subspace. It includes the two real components of every off-diagonal entry. The [earlier Rice estimate](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/mobility-wedge-rice.md) used the $r$ diagonal entries alone.
 
 Write $\rho_r$ and $\omega_r$ for the expectation of the sum of point masses at $(\lambda_{i_1},\ldots,\lambda_{i_r})$ over ordered distinct labels, with weights $1$ and $w_{\{i_1,\dots,i_r\}}$, respectively. Put $\Delta_r(x)=\prod_{i<j}(x_j-x_i)$.
 

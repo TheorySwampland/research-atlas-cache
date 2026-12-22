@@ -23,7 +23,7 @@ No uniform bound for the general horizontal-exceptional branch is proved here.
 
 ## 1. Two different factorizations must not be interchanged
 
-The pinned [conic-base source, (CB2)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) begins with the Stein factorization
+The pinned [conic-base source, (CB2)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) begins with the Stein factorization
 \[
 S\longrightarrow Y_i\longrightarrow B_i,
 \tag{HG2}

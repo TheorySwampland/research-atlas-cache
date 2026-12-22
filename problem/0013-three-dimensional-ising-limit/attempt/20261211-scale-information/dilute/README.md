@@ -1,6 +1,6 @@
 # 正钉表与同向删除
 
-ising-max-04（t180），Lacia。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。以下为候选推导，尚无全链复核或 Lean 形式化。目标是 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（`e07f0cf4dbf2`），**待证**。本批未要求纯幂，也未将不同子列上的见证拼为同一律。
+ising-max-04（t180），Lacia。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。以下为候选推导，尚无全链复核或 Lean 形式化。目标是 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（`e07f0cf4dbf2`），**待证**。本批未要求纯幂，也未将不同子列上的见证拼为同一律。
 
 ## 直接复用
 

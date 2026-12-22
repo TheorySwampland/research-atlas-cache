@@ -1,7 +1,7 @@
 # 改键与尺度比较
 
 * **研究端**　Lacia，`ising-c4-09` 的子任务。仅在 `deform/` 写入，返回[主入口](../ATTEMPT.md)。
-* **目标**　固定三维最近邻、单位耦合、精确临界、零场无限体积自由态，证明 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求全部正实格距下概率律与全部混合矩具有同一非零极限，任意确定正单位的非零弱切线仅差正常数。
+* **目标**　固定三维最近邻、单位耦合、精确临界、零场无限体积自由态，证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求全部正实格距下概率律与全部混合矩具有同一非零极限，任意确定正单位的非零弱切线仅差正常数。
 * **路线**　由改键导数的几何表示，比较长键、短键和格距变化。有限图中的增删键是辅助比较，目标模型保持不变。
 * **状态**　探索中，C 待证。沿用[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)的上游候选状态。
 * **一句话结论**　沿有限图删键弱源流，逆平方零点序列的每个前缀和非增。在原格按磁窗定标的热方向上，每个固定前缀都有一致严格的归一导数下盖。跨格距的选取仍缺少格距导数的定号。

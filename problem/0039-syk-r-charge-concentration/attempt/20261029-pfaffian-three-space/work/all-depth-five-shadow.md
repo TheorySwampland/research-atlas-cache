@@ -468,7 +468,7 @@ exclusion with a larger lower bound on \(q\) is required:
 the new conclusion already holds for every odd \(q\ge5\).
 
 The depth-zero adjacent primitive is a separate module. Its
-[complete actual injection](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md),
+[complete actual injection](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md),
 equation (16), is proved on a nonempty generic net open for
 every \(h\ge2\). The larger bound \(h\ge3\) in that
 reference concerns its further combination with the bare scalar

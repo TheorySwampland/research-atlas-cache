@@ -1,6 +1,6 @@
 # A short second Chern estimate
 
-**Status.** Direct proof, based on the multipoint idea in the [earlier jet construction](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/selector-volume-deficit.md). It avoids the adjoint surface, the canonical map and any nonvanishing or numerical abundance conjecture. The original small-ratio conclusion for a minimum polarization was recorded in that unit.
+**Status.** Direct proof, based on the multipoint idea in the [earlier jet construction](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/selector-volume-deficit.md). It avoids the adjoint surface, the canonical map and any nonvanishing or numerical abundance conjecture. The original small-ratio conclusion for a minimum polarization was recorded in that unit.
 
 Suppose $X$ is as in [positivity.md](positivity.md), so there is no fibred smooth projective flop model. Let $L$ be **any** big nef Cartier divisor, $V=L^3$, $q=V^{1/3}$. Then
 

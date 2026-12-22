@@ -21,7 +21,7 @@ F(b,c,d)=\inf_{u,v,w>0}
 \tag{2}
 \]
 
-with zero weights interpreted by boundary limits. This is the SU(2) child minimum and the SU(2)+1 breakup infimum from the pinned [classical source](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-classical-minimum.md).
+with zero weights interpreted by boundary limits. This is the SU(2) child minimum and the SU(2)+1 breakup infimum from the pinned [classical source](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-classical-minimum.md).
 
 **Global theorem.**
 

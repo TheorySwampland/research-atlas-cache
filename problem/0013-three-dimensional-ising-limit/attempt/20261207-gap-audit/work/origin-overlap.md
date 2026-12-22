@@ -23,7 +23,7 @@
 \[
              g(x,y)\max(u,v)\le B_{ab}\le g(x,y)(u+v).                         \tag{2}
 \]
-对两组相乘，\(\max(u,v)\ge\sqrt{uv}\) 给 (1)。把最大的两枚 \(r_i\) 分在不同组即得方向性加强。这些估计也容许同站磁端。[原双真空删簇一访、两访式](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md) · [一般删簇换源](https://arxiv.org/pdf/1912.07973)
+对两组相乘，\(\max(u,v)\ge\sqrt{uv}\) 给 (1)。把最大的两枚 \(r_i\) 分在不同组即得方向性加强。这些估计也容许同站磁端。[原双真空删簇一访、两访式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md) · [一般删簇换源](https://arxiv.org/pdf/1912.07973)
 
 ## 在原五盒上按距离积分
 
@@ -40,7 +40,7 @@
  \sum_{\boldsymbol a}F_{\boldsymbol a}
  \sum_{s/L<|x-y|_\infty\le s} u_xu_y\ \ge c s^3 T .                            \tag{4}
 \]
-对上述内点和尺度，在宿主内取以 \(x\) 为中心、半宽为 \(c_1W\) 的自由立方体。取 \(c_0\) 足够小，六个面像均离 \(x\) 至少 \(c_2W\)，故六面比较给 \(g^H(x,y)\ge[q(3s)-Cq(c_2W)]_+\)，\(q(r)=g_\infty(0,\lfloor r\rfloor e_1)\)。该步确保用的是有限宿主内的平方比较。[六面反射的逐点式 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
+对上述内点和尺度，在宿主内取以 \(x\) 为中心、半宽为 \(c_1W\) 的自由立方体。取 \(c_0\) 足够小，六个面像均离 \(x\) 至少 \(c_2W\)，故六面比较给 \(g^H(x,y)\ge[q(3s)-Cq(c_2W)]_+\)，\(q(r)=g_\infty(0,\lfloor r\rfloor e_1)\)。该步确保用的是有限宿主内的平方比较。[六面反射的逐点式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
 
 在 \(A(n)=n^{3/2}q(n)\) 有界的分支，已有整个尾部 \(q(n)\asymp n^{-3/2}\)，故可令 \(g^H(x,y)^2\ge c s^{-3}\) 于这些壳。由 (1)、(4)，每个 \(L\) 进位的距离档都付出 \(cT\) 的两候选未归一重叠。令 \(B_t=\sum_{|z|_\infty\le t}g_\infty(0,z)^2\)；在一般记录列，按 (4) 的同一批环求和，也得
 \[

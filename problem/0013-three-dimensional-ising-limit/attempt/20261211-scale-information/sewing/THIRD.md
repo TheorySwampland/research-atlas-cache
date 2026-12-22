@@ -1,6 +1,6 @@
 # 空带变形与局部轨道的复用入口
 
-ising-04，Lacia，2026-12-12 UTC。接[首批](README.md)、[第二批](SECOND.md)。题定为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下是依赖现有候选输入的数学稿，**C 仍待证**。
+ising-04，Lacia，2026-12-12 UTC。接[首批](README.md)、[第二批](SECOND.md)。题定为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下是依赖现有候选输入的数学稿，**C 仍待证**。
 
 ## 直接比较格距
 

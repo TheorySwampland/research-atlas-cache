@@ -10,7 +10,7 @@
 $$
                     \boxed{\qquad K_*>0 .\qquad}                     \tag{1}
 $$
-包含 $+\infty$。用 [07 有限不变窗](../20261211-ising-c4-07-radial-comparison/orbit/descendant.md#无穷不变测度下的等号)的候选归约，(1) 亦适用于任意有有限正迹平均的伸缩不变测度，允许总量无穷。故若 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败并采用 [02 回归反证](../20261211-ising-c4-02-entropy/balance/return.md)，在该反证测度上只余严格正的损失分支。尚未排除这个分支。
+包含 $+\infty$。用 [07 有限不变窗](../20261211-ising-c4-07-radial-comparison/orbit/descendant.md#无穷不变测度下的等号)的候选归约，(1) 亦适用于任意有有限正迹平均的伸缩不变测度，允许总量无穷。故若 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败并采用 [02 回归反证](../20261211-ising-c4-02-entropy/balance/return.md)，在该反证测度上只余严格正的损失分支。尚未排除这个分支。
 
 ## 两个外空间
 

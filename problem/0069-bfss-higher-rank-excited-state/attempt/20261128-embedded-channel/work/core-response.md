@@ -45,7 +45,7 @@ v_E=\mathcal D_E^*\mathcal C_E^{-*}\mathscr A f.
 \end{aligned}
 \tag{4}
 \]
-实际匹配使右侧为零；Dirichlet 极点和高边界模均包含在完整 conormal 中。这仅给两侧加权响应的精确抵消，尚未给核心项定号。主仓 [完整有限匹配](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/finite-core-radiation-matrix.md) 和 [core Fano reduction](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/core-fano-reduction.md) 的完整返回不能在这里压掉。
+实际匹配使右侧为零；Dirichlet 极点和高边界模均包含在完整 conormal 中。这仅给两侧加权响应的精确抵消，尚未给核心项定号。主仓 [完整有限匹配](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/finite-core-radiation-matrix.md) 和 [core Fano reduction](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/core-fano-reduction.md) 的完整返回不能在这里压掉。
 
 ### 一个精确的核心响应检查
 
@@ -100,7 +100,7 @@ K_0=e_0-\frac12\partial_r^2
 \mathcal V_R=J_R\mathcal U_R^*T_RP_{e_0}N_R.
 \tag{9}
 \]
-这里仅需固定 child 块的准备源构造，不调用以 \(E\) 为参数的补空间逆，也不要求该固定 child 窗位于 \(E\) 以上。依据为主仓 [positive physical response graph](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-physical-response-graph.md)、[joint remainder valuation](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-joint-remainder-valuation.md)，以及本 attempt 的 [实际源图](actual-source-graph.md)。
+这里仅需固定 child 块的准备源构造，不调用以 \(E\) 为参数的补空间逆，也不要求该固定 child 窗位于 \(E\) 以上。依据为主仓 [positive physical response graph](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-physical-response-graph.md)、[joint remainder valuation](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-joint-remainder-valuation.md)，以及本 attempt 的 [实际源图](actual-source-graph.md)。
 
 完整五阶输出 \(a\mathcal M P_{e_0}\) 的范数为 \(O(R^{-5})\)，其中离开 \(e_0\) 子空间的分量不再压回。post-five 源词的实际分级为
 \[
@@ -125,7 +125,7 @@ C R^A R^{-3M/4}\|f\|_{H_C^{M+d}}
 \qquad (1+K)^{-1/2}-1=K g(K).
 \tag{12}
 \]
-因此已有 exact Gram 的非恒等部分也具有同样的双侧支撑。正常形生成元在更外层紧 buffer 外为零，其有限流保持该紧区域。主仓 [global column](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-global-ground-column.md) GGC9–GGC13 的真实法向 cutoff 保持 \(|Y_f|<1\)。
+因此已有 exact Gram 的非恒等部分也具有同样的双侧支撑。正常形生成元在更外层紧 buffer 外为零，其有限流保持该紧区域。主仓 [global column](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-global-ground-column.md) GGC9–GGC13 的真实法向 cutoff 保持 \(|Y_f|<1\)。
 
 于是 \(u_{E,R}=\mathcal V_Rf_{E,R}\) 精确归一化、属于完整物理算子域，并满足
 \[
@@ -167,7 +167,7 @@ W_h\widetilde u_h=0,\qquad
 \boxed{N\ge(4\beta+2)/3.}
 \tag{15}
 \]
-最小线性接口已要求 \(N\ge2\)。这作用于原固定扇区的所有充分大能量，增强了 [旧紧核心准模](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-core-resolvent-floor.md) 的 \(h^{-4/3}\) 序列下界。它仍容许某个固定多项式损失，不能据此宣布 CAP 框架失败。
+最小线性接口已要求 \(N\ge2\)。这作用于原固定扇区的所有充分大能量，增强了 [旧紧核心准模](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-core-resolvent-floor.md) 的 \(h^{-4/3}\) 序列下界。它仍容许某个固定多项式损失，不能据此宣布 CAP 框架失败。
 
 外层尺度也须保留。精确另取 \(X=Ez\)、\(\varepsilon=E^{-3/2}=h^2\)，则
 \[
@@ -179,7 +179,7 @@ regular Cartan 管中的快变量宽度为 \(z_f=O(\varepsilon)\)，固定占据
 
 ## 3. 完整固定角动量下的旋转能量
 
-下面只研究高能玻色主符号的真实约束，不把经典路径当成 BFSS 量子本征态。主仓 [rotating orbit stability](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/rotating-orbit-stability.md) 给出 principal SU(3) 等半径旋转解及七个非规范形状零模；它只计算了冻结直线路径的正四阶项，并明确留下其他方向的松弛。
+下面只研究高能玻色主符号的真实约束，不把经典路径当成 BFSS 量子本征态。主仓 [rotating orbit stability](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/rotating-orbit-stability.md) 给出 principal SU(3) 等半径旋转解及七个非规范形状零模；它只计算了冻结直线路径的正四阶项，并明确留下其他方向的松弛。
 
 令 \(T_i\) 为 spin-one Hermitian 生成元，\([T_i,T_j]=i\epsilon_{ijk}T_k\)、\(\operatorname{Tr}T_iT_j=2\delta_{ij}\)。取 \(J=2\sqrt2\)。对任意独立的三个 traceless Hermitian 矩阵 \(Q_i\)，置
 \[

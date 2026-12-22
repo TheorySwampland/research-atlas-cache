@@ -37,7 +37,7 @@
                        C_\epsilon K^2 t^{3/4+\epsilon/4},&t\ge1 .
        \end{cases}                                                       \tag{2}
 \]
-未来半径上只用了原格滑动红外和折叠式。[原同格谱及点态误差](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md) · [原格频带比较的推导](bubble-density.md)
+未来半径上只用了原格滑动红外和折叠式。[原同格谱及点态误差](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md) · [原格频带比较的推导](bubble-density.md)
 
 ## 用逆谱曲率选择恒定份额
 
@@ -82,7 +82,7 @@
 
 原同宽上盖 \(d_r\le C H_{k'}^2/(1+\log B_r)\)，且 \(B_r\ge c\log r\)，所以 \(\log(2+j)\le C_\epsilon V^{130}\)。\(K=2+\sqrt{E_j}\) 随 \(j\) 需趋于无穷，且 \(2/[130(1+20/(1-\epsilon))]\ge(1-\epsilon)/1400\)，给 (1)。若 \(K\ge R^{(1-\epsilon)/20000}\)，(1) 已由定义成立。在这个大 \(K\) 分支，原窗尚有 \(d_R\ge cR^{-3}\)：四阶和只取第三、四端同在内平台的一站 \(x\)，用 \(-U(a,b,x,x)=2g(a,x)g(b,x)\) 及磁方差 \(\asymp R^3\chi_R\)，再对 \(x\) 相加即可。
 
-已有[平均泡预算](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/bubble-amplitude-budget.md)使用双侧指数权从长度与 \(\log R\) 同阶的区间选中心；[磁响应历史估计](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marginal-bubble-response.md)证明轴向卷积有界的指标密度为零。本页 (1) 对事先指定的每个截止，所用控制量只有截止以前的每壳磁量，随后至实跳站的费用由滑动红外与 (3) 支付。(1) 保留轴值本身在个别宽度深跌的可能，因而尚不能推出原题的正常数四阶子列。
+已有[平均泡预算](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/bubble-amplitude-budget.md)使用双侧指数权从长度与 \(\log R\) 同阶的区间选中心；[磁响应历史估计](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marginal-bubble-response.md)证明轴向卷积有界的指标密度为零。本页 (1) 对事先指定的每个截止，所用控制量只有截止以前的每壳磁量，随后至实跳站的费用由滑动红外与 (3) 支付。(1) 保留轴值本身在个别宽度深跌的可能，因而尚不能推出原题的正常数四阶子列。
 
 ## 在端点权及轴值上检验推论的边界
 
@@ -139,4 +139,4 @@
 
 每组首峰 \(A(L_{n,0})^2\ge c2^{a_n}/\sqrt{N_n}\)。两组之间用首峰和下一组质量作 (6) 的同一优化，只损 \(N_n\) 的固定幂；组内直接用上段对 \(A(R)\) 的下界。于是每个 \(\epsilon<1\) 的 \(E_{j,\epsilon}\) 仍至少 \(2^{c_\epsilon a_n}\)。对 \(L_{n,0}\le R\le L_{n+1,0}\)，本组的轴值贡献由 \(C\sum_h b_{nh}\sqrt{L_{nh}}\le C2^{a_n/2}N_n^{-1/4}\) 上盖；前组的总贡献至多 \(C\sum_{m<n}\sqrt{N_mR_m/R}=o(1)\)，后组至多 \(C\sqrt{R/R_n}\le C2^{a_{n+1}/2}N_{n+1}^{-1/4}\)。之前 \(\lfloor\sqrt n\rfloor\) 个组的首峰仍给 \(B_R\ge c\sqrt n\,2^{a_n}/\sqrt{N_n}\)。因此 \(A(R)^2/B_R\to0\) 保留，且全范围的 \(2^{\pm O(\sqrt n)}\) 轴向界保留 \(p_*=3/2\)。沿 \(R_n\) 的 \(H_j,A_j\) 继续有界正，离原点的宏观极限仍为 Coulomb 形状（下一组总系数渐近 \(2/\sqrt{R_n}\)）。即使同时检查这些二点必要条件，也不能从 (1) 外推端点权泡或逐点磁振幅的发散。
 
-这里的轴向卷积 \(P_R\) 与[原磁化率低谷证明](bubble-scale.md)中同名的 \(H_R B_R^{1/4}\) 是两个量。分峰构造也满足后一量在全尾发散。组内 \(H_R\gtrsim A(R)\) 已指数大。组间除 \(H_R\ge c\sqrt{R/R_n}\) 外，最近一枚旧极点在盒内的驻留还给 \(H_R\ge c\sqrt{R_n/N_n}\,L_{n,N_n-1} R^{-3/2}\)。对第一项取 \(3/4\) 次、第二项取 \(1/4\) 次相乘，得 \(H_R\ge c\,2^{-a_n/4+N_n/4}N_n^{-1/4}\)。再用前面的 \(B_R\ge c\sqrt n\,2^{a_n}/\sqrt{N_n}\)，两者之积 \(H_R B_R^{1/4}\ge c n^{1/8}2^{N_n/4}N_n^{-3/8}\to\infty\)。[轴向卷积有界子列的 Coulomb 形状与出现频率](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md)
+这里的轴向卷积 \(P_R\) 与[原磁化率低谷证明](bubble-scale.md)中同名的 \(H_R B_R^{1/4}\) 是两个量。分峰构造也满足后一量在全尾发散。组内 \(H_R\gtrsim A(R)\) 已指数大。组间除 \(H_R\ge c\sqrt{R/R_n}\) 外，最近一枚旧极点在盒内的驻留还给 \(H_R\ge c\sqrt{R_n/N_n}\,L_{n,N_n-1} R^{-3/2}\)。对第一项取 \(3/4\) 次、第二项取 \(1/4\) 次相乘，得 \(H_R\ge c\,2^{-a_n/4+N_n/4}N_n^{-1/4}\)。再用前面的 \(B_R\ge c\sqrt n\,2^{a_n}/\sqrt{N_n}\)，两者之积 \(H_R B_R^{1/4}\ge c n^{1/8}2^{N_n/4}N_n^{-3/8}\to\infty\)。[轴向卷积有界子列的 Coulomb 形状与出现频率](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md)

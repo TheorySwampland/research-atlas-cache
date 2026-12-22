@@ -1,6 +1,6 @@
 # 0013　独立端复核入口
 
-[主稿及逐项索引](ATTEMPT.md)　[研究日志](FORUM.md)　[工作单位](input.md)　[题面](../../problem.md)　[分项声明](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)
+[主稿及逐项索引](ATTEMPT.md)　[研究日志](FORUM.md)　[工作单位](input.md)　[题面](../../problem.md)　[分项声明](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)
 
 本目录第 1–151 项是独立研究中的**条件证明候选**。截至本版，未经过整链独立核验。优先复核热形变和位移。两者都有直接的原格定义，能在确定一条磁列以后与连续可观测量相接，不必先选定一个共形理论。大部分稿件只需按以下一路及其引用阅读。项号对应主稿，括号内公式号只在相应页内有效。
 

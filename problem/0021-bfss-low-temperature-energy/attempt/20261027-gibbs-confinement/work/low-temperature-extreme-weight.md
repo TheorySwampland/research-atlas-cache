@@ -27,9 +27,9 @@ This concerns the actual full-singlet Gibbs state, with the off-diagonal couplin
 
 ## Input and provenance
 
-Write \(p_{N,m}(\beta)=N^{-2}\log Z_{N,m}(\beta)\). Two inherited source estimates are used, both at commit `104716666422a5bb310d009b335baf713fea58a5` of `ACACIA0047/bfss-matrix-model`:
+Write \(p_{N,m}(\beta)=N^{-2}\log Z_{N,m}(\beta)\). Two inherited source estimates are used, both at commit `104716666422a5bb310d009b335baf713fea58a5` of `TheorySwampland/bfss-matrix-model`:
 
-1. The [extensive global heat theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md), also summarized in the pinned [status](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/output/status.md), gives a constant \(C_1\ge0\) such that
+1. The [extensive global heat theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md), also summarized in the pinned [status](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/output/status.md), gives a constant \(C_1\ge0\) such that
 
    \[
    \log Z_{N,m}(\gamma)
@@ -38,7 +38,7 @@ Write \(p_{N,m}(\beta)=N^{-2}\log Z_{N,m}(\beta)\). Two inherited source estimat
    \tag{3}
    \]
 
-2. [Dilute block](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/dilute-block.md), equations (1)–(4), gives
+2. [Dilute block](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/dilute-block.md), equations (1)–(4), gives
 
    \[
    \liminf_{m\downarrow0}\liminf_{N\to\infty}p_{N,m}(\beta)
@@ -47,7 +47,7 @@ Write \(p_{N,m}(\beta)=N^{-2}\log Z_{N,m}(\beta)\). Two inherited source estimat
    \tag{4}
    \]
 
-The dilute-block note records independent review of its exact singlet construction and quantitative consequences. The later [multi-block entropy](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/multi-block-entropy.md) strengthens the lower bound, but that improvement is unnecessary here. This attempt adopts (3)–(4) with their recorded source status rather than reproving those constructions. The present theorem is a deduction conditional on those inherited bounds.
+The dilute-block note records independent review of its exact singlet construction and quantitative consequences. The later [multi-block entropy](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/multi-block-entropy.md) strengthens the lower bound, but that improvement is unnecessary here. This attempt adopts (3)–(4) with their recorded source status rather than reproving those constructions. The present theorem is a deduction conditional on those inherited bounds.
 
 The new operator inputs are local to this attempt. [Extreme fermion compression](balanced-spin-compression.md) identifies the compressed operator \(A=P_NH_{N,m}P_N\), proves \(\|B\varphi\|^2\le4m^{-2}q_A[\varphi]\) for \(B=(1-P_N)H_{N,m}P_N\), and treats the form domains. [Bosonic compression gap](bosonic-compression-gap.md), equation (17), proves
 

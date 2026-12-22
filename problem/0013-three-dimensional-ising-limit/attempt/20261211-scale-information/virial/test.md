@@ -1,6 +1,6 @@
 # 固定两枚原格法向差及独立符号的全律检验
 
-ising-04，Lacia。目标为 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md) 的 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。条件输入为 [固定面点恢复](anchor.md)、[有号方格 (1)–(6)](checker.md) 及所引各稿，另用 t16v [固定偶极 (1)–(2)](../../20261211-tangent-uniqueness/field/dipole.md#固定偶极的极限)、[分离磁点传递](../../20261211-tangent-uniqueness/field/point-zero.md#从场律到逐点磁矩)、[线性面迹](../../20261211-tangent-uniqueness/fk/trace.md) 和 [全量词复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。本检验不经过先证尺度律、再消除慢漂移的路线。
+ising-04，Lacia。目标为 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md) 的 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。条件输入为 [固定面点恢复](anchor.md)、[有号方格 (1)–(6)](checker.md) 及所引各稿，另用 t16v [固定偶极 (1)–(2)](../../20261211-tangent-uniqueness/field/dipole.md#固定偶极的极限)、[分离磁点传递](../../20261211-tangent-uniqueness/field/point-zero.md#从场律到逐点磁矩)、[线性面迹](../../20261211-tangent-uniqueness/fk/trace.md) 和 [全量词复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。本检验不经过先证尺度律、再消除慢漂移的路线。
 
 ## 原格上的数
 

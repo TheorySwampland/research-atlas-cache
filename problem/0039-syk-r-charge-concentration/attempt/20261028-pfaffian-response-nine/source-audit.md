@@ -5,17 +5,17 @@ attempts and the original problem statement are read-only.
 
 ## 1. Pinned continuation
 
-- Working repository: `ACACIA0047/research-atlas-cache`.
+- Working repository: `TheorySwampland/research-atlas-cache`.
 - Attempt:
   `problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-response-nine`.
 - Working head first read:
   `2949babeffe8f7d80e7b64fabb8377d6279d1a1d`.
 - Immediate predecessor:
-  [pfaffian-pencil-closure at 2949babe](https://github.com/ACACIA0047/research-atlas-cache/tree/2949babeffe8f7d80e7b64fabb8377d6279d1a1d/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-pencil-closure).
+  [pfaffian-pencil-closure at 2949babe](https://github.com/TheorySwampland/research-atlas-cache/tree/2949babeffe8f7d80e7b64fabb8377d6279d1a1d/problem/0039-syk-r-charge-concentration/attempt/20261028-pfaffian-pencil-closure).
 - Earlier accepted actual-compound attempt:
-  [actual-pfaffian-eta-compound at 690b1809](https://github.com/ACACIA0047/research-atlas-cache/tree/690b1809bb04fb7042d50767d823a35ce5663105/problem/0039-syk-r-charge-concentration/attempt/20261028-actual-pfaffian-eta-compound).
+  [actual-pfaffian-eta-compound at 690b1809](https://github.com/TheorySwampland/research-atlas-cache/tree/690b1809bb04fb7042d50767d823a35ce5663105/problem/0039-syk-r-charge-concentration/attempt/20261028-actual-pfaffian-eta-compound).
 - Reference snapshot:
-  `ACACIA0047/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
+  `TheorySwampland/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
 
 The repository's `AGENTS.md` and
 `workflow/problem-attempt.md` were reread. The new directory,
@@ -30,14 +30,14 @@ meaning of the task:
 
 | Pinned original source | Retained role |
 | --- | --- |
-| [pfaffian-third-residual.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md) | Actual Gaussian normal form, all compound blocks, and the need to inspect the complete corrected differential. |
-| [eta-compound-coefficient-stratum.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md) | Complete actual rank-one raw-source exclusion for every odd $q\ge9$, including source-dependent auxiliary coefficients. |
-| [eta-coefficient-span-incidence.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md) | Full raw kernel after the spectator open, actual coefficient-span image, and the full generic-$\eta$ incidence criterion. |
-| [eta-fourth-shadow.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md) | Exact fourth/third shadow budget with the spectator retained; no complete surviving-stratum bound is supplied by this batch. |
+| [pfaffian-third-residual.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md) | Actual Gaussian normal form, all compound blocks, and the need to inspect the complete corrected differential. |
+| [eta-compound-coefficient-stratum.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md) | Complete actual rank-one raw-source exclusion for every odd $q\ge9$, including source-dependent auxiliary coefficients. |
+| [eta-coefficient-span-incidence.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md) | Full raw kernel after the spectator open, actual coefficient-span image, and the full generic-$\eta$ incidence criterion. |
+| [eta-fourth-shadow.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md) | Exact fourth/third shadow budget with the spectator retained; no complete surviving-stratum bound is supplied by this batch. |
 
 The inherited first-compound theorem remains valid for odd $q\ge7$,
 in body degrees at most $q$. The full cubic primitive exclusion in
-[pfaffian-second-primitive.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-second-primitive.md)
+[pfaffian-second-primitive.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-second-primitive.md)
 holds for odd $q\ge9$, generic full $\eta$, and every actual matrix
 whose entries lie in the fixed body three-space. These are inherited
 premises, not new results.
@@ -52,24 +52,24 @@ subjects of this continuation.
 
 The body module, the complete first relation, its minimal resolution,
 levelness, and the actual graded duality come from
-[spin-body-decomposition.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
+[spin-body-decomposition.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
 and
-[spin-body-tor.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md).
+[spin-body-tor.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md).
 All symplectic multiplicities are retained. The scalar apolar model
 is used with the fixed actual body quadratic.
 
 The inclusion of the entire raw source in the summed positive ideal
 is the inherited result of
-[spin-compound-adjacent-primitive.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md),
+[spin-compound-adjacent-primitive.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md),
 together with its bare-channel input. Its range is already odd
 $q\ge7$. The quadratic image floor three for nonzero coefficients
 in that ideal follows from
-[spin-body-rank-two-exclusion.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md).
+[spin-body-rank-two-exclusion.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md).
 This is not a claim that a coefficient is divisible by one chosen
 body form.
 
 The complete one- and two-point reductions use
-[spin-body-two-point-annihilator.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-two-point-annihilator.md).
+[spin-body-two-point-annihilator.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-two-point-annihilator.md).
 The noncollinear length-three lemma, including nonreduced schemes
 and all positive-second-label mixtures, comes from the preceding
 [body-rank-three note](../20261028-pfaffian-pencil-closure/work/body-rank-three.md).
@@ -79,7 +79,7 @@ scalar channels, using their actual inverse forms.
 The response maps $C_A,C_K$, the floor $w(A)\ge4$, and the
 correlated inclusion $D_a\subset\ker C_K$ are retained literally
 from
-[eta-rank-two-auxiliary-pencil.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
+[eta-rank-two-auxiliary-pencil.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
 The previous
 [common-Pfaffian-pencil proof](../20261028-pfaffian-pencil-closure/work/common-pfaffian-pencil.md)
 and

@@ -4,7 +4,7 @@
 
 ## 目标与状态
 
-[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)仍待证。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。全体正实格距趋零下确定正归一化后的非零场律和全部混合 Schwartz 矩收敛，任何确定正归一化下的非零弱切线只差正常数，允许慢变。下列推导均保留各页明确列出的物理及跨端候选前提，未作 Lean 核验。先查[跨端复用入口](../../../../../research-task/task/research-swarm/ising/result.md)、[本端索引](ATTEMPT.md)和[论坛](FORUM.md)。旧稿中的时态以本页及后续勘误为准。
+[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)仍待证。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。全体正实格距趋零下确定正归一化后的非零场律和全部混合 Schwartz 矩收敛，任何确定正归一化下的非零弱切线只差正常数，允许慢变。下列推导均保留各页明确列出的物理及跨端候选前提，未作 Lean 核验。先查[跨端复用入口](../../../../../research-task/task/research-swarm/ising/result.md)、[本端索引](ATTEMPT.md)和[论坛](FORUM.md)。旧稿中的时态以本页及后续勘误为准。
 
 ## 优先阅读
 

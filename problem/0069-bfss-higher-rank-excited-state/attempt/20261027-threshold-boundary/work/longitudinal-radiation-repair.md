@@ -6,7 +6,7 @@ The preceding [radiation floor](radiation-response-floor.md) proves that the old
 
 ## Inherited physical input
 
-The physical source and compact lift are those of [central weak admission](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md), especially (7)–(20). The source-response comparison and the exact Cartan intertwiner are those of [admitted radiation response](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md), (1)–(5) and (10)–(13). Those inherited physical statements are retained as hypotheses; the new coefficient-space estimates below are proved directly.
+The physical source and compact lift are those of [central weak admission](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md), especially (7)–(20). The source-response comparison and the exact Cartan intertwiner are those of [admitted radiation response](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md), (1)–(5) and (10)–(13). Those inherited physical statements are retained as hypotheses; the new coefficient-space estimates below are proved directly.
 
 Keep
 

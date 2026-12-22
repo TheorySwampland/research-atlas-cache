@@ -50,7 +50,7 @@
  Q_0=\tfrac R2\int_0^1(1-s)
  \{\kappa_{\mu_{s,0}^+}(O,L_+,L_+)-\kappa_{\mu_{s,0}^-}(O,L_-,L_-)\}\,ds. \tag{3}
 \]
-这是原磁积与两个实际接缝能量的三观测累积量。已有 Ising cache 的条件消元控制了单向真实插值在远磁窗上的可见端点，仍留下可见接缝响应；(1)–(3) 在同一对端点上比较了两种方向及不同键的共同贡献。[可见接缝与端点](https://github.com/ACACIA0047/ising-model-cache/blob/b2ef79f6bbf86113a6db0487b5acdc3b577e9d9d/research/critical-3d-ising-stress-scale-path/work/observed-seam.md)
+这是原磁积与两个实际接缝能量的三观测累积量。已有 Ising cache 的条件消元控制了单向真实插值在远磁窗上的可见端点，仍留下可见接缝响应；(1)–(3) 在同一对端点上比较了两种方向及不同键的共同贡献。[可见接缝与端点](https://github.com/TheorySwampland/ising-model-cache/blob/b2ef79f6bbf86113a6db0487b5acdc3b577e9d9d/research/critical-3d-ising-stress-scale-path/work/observed-seam.md)
 
 对每个固定 \(R\)，先完成有限盒的积分或子集和。令时间端耗尽，再以既有的矩形切面次序取局部自由极限，接触和 \(N_R\) 分别收敛，因而 (1)–(3) 的整体读数收敛且保留全部等式。此处无须将无界面上的高次关联逐项交换求和与热力学极限。[完整切面的矩形耗尽](flat-flux-exhaustion.md)
 

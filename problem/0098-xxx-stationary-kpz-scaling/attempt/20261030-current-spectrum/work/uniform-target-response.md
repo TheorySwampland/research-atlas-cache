@@ -49,9 +49,9 @@ Use the full source and contact theorem in the [Pauli-weight absorption note](pa
 
 The additional identities come from the following pinned reference notes, at commit 7b7fd2ff9a22eb2d646826bff4c6f459dd502062:
 
-- [Charge locality](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/charge-locality-rate.md), equations (4b)–(4d), supplies the zero-rapidity density gap and prefactor.
-- [Corrected-current covariance](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/mixed-current-source-gram.md), equations (9)–(10), supplies the full current norm.
-- [Current anchoring and source cancellation](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/current-weight-source-lift.md) supplies the canceled quadratic current and the physical divergence lift.
+- [Charge locality](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/charge-locality-rate.md), equations (4b)–(4d), supplies the zero-rapidity density gap and prefactor.
+- [Corrected-current covariance](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/mixed-current-source-gram.md), equations (9)–(10), supplies the full current norm.
+- [Current anchoring and source cancellation](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/current-weight-source-lift.md) supplies the canceled quadratic current and the physical divergence lift.
 
 All finite physical norms below are normalized tracial Hilbert–Schmidt norms. For a density all of whose Pauli words have leftmost occupied site zero, the physical norm and zero-momentum susceptibility norm agree: a nonzero translate has a distinct leftmost occupied site and is orthogonal. Exact-span pieces of such a density are also mutually orthogonal.
 

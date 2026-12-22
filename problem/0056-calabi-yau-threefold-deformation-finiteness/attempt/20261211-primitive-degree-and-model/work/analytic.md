@@ -8,7 +8,7 @@
 * 因而在正则集上，一个有界光滑闭二形式若在某个球的整个正则部分上 de Rham 正合，缩球后就有直到奇异集仍有界的弱原函数。正合性只要求普通二周期全为零。它和局部弱 $L^2$ 原函数存在性在此等价。
 * 只要整二周期值群在某个固定邻域离散，缩球后就能取得上述有界原函数。若此条件作为芽失败，则每个邻域的整二周期值群都稠密，非零周期可用质量至多为半径平方乘固定常数的整循环实现。
 * 对 Picard 数一的收敛序列，定理 7 和推论 8、9 给出只依赖度量极限的次数二分法。若次数不趋于无穷，则整列次数有界，极限 Kähler 形式在整个正则集上的整二周期值群离散且非零。若次数趋于无穷，正则集上每个非零有界普通二类都在某奇点的每个邻域有稠密周期。
-* 这消除了[旧热流归约](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-heat-primitive.md)中，已知普通正合性后仍需处理的负谱矩。并未证明 Kähler 形式的局部二周期必然消失，也没有给出跨变形类的单位体积直径界。
+* 这消除了[旧热流归约](https://github.com/TheorySwampland/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-heat-primitive.md)中，已知普通正合性后仍需处理的负谱矩。并未证明 Kähler 形式的局部二周期必然消失，也没有给出跨变形类的单位体积直径界。
 
 [Sun–Wang–Zhang, arXiv:2505.02630v1](https://arxiv.org/html/2505.02630v1) 的 Theorem 1.1 控制正则小球到大球的第一同调像的指数。下面使用其按体积比归纳、把填充分割成正则小环的思路，另给本场景的论证。这里记录的面积、支撑和有界原函数结论均须下文论证。无需套用该稿的群阶断言或 Remark 4.3。[Sun–Zhang, arXiv:2610.29891v1 §5.1](https://arxiv.org/html/2610.29891v1#S5.SS1) 的局部 Hörmander 问题仍是提问，以下不使用局部 $\bar\partial$ 解算器。
 
@@ -175,10 +175,10 @@ $$
 
 这里还可补齐旧稿中两处对局部第一同调的依赖。
 
-* 推论 2 直接给出 $H_1(B_{2r}(x)\cap U;\mathbb Q)\to H_1(B_R(x)\cap U;\mathbb Q)$ 为零。故正则部分上的分布闭一形式在缩球后有标量原函数。若初始一形式局部 $L^2$ 到奇异集，则沿用[旧稿的截断论证](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-cech-class.md)得到局部 $W^{1,2}$ 标量原函数。可用于该文细层论证。
+* 推论 2 直接给出 $H_1(B_{2r}(x)\cap U;\mathbb Q)\to H_1(B_R(x)\cap U;\mathbb Q)$ 为零。故正则部分上的分布闭一形式在缩球后有标量原函数。若初始一形式局部 $L^2$ 到奇异集，则沿用[旧稿的截断论证](https://github.com/TheorySwampland/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-cech-class.md)得到局部 $W^{1,2}$ 标量原函数。可用于该文细层论证。
 * $H_1(Z;\mathbb Q)=0$。例如由 [Pan–Wei](https://arxiv.org/abs/1904.06877) 给出的半局部单连通性及 [Sormani–Wei, Theorem 1.1](https://web.math.ucsb.edu/~wei/paper/Sormani-Wei2001.pdf)，有充分大 $i$ 时 $\pi_1(X_i)\twoheadrightarrow\pi_1(Z)$，且 $b_1(X_i)=0$。对任意正则闭环，取其一个整倍数在 $Z$ 上的普通有限填充。用定理 1 证明的最后一次分割，仅把一维骨架移至正则集。每个新环充分短，在正则集上有有理填充。由紧性和体积比较可统一短环阈值，于是 $H_1(U;\mathbb Q)=0$。
 
-由第二项可得[旧稿的一形式谱隙](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-regular-period-gap.md)。简述如下。若单位 $L^2$ 范数的第一特征一形式的特征值趋零，Ricci-flat 的 Bochner 公式使其协变微分的 $L^2$ 范数趋零。Kato 不等式及标量热核上界给一致 $L^\infty$ 界。正则紧集上椭圆收敛得到平行一形式，体积收敛及奇异集零体积保证其非零。但 $H_1(U;\mathbb Q)=0$ 使其为全局标量梯度，正则极小测地线给出 Lipschitz 延拓。奇异集的二容量为零，截断分部积分表明这个梯度的平方积分为零，矛盾。
+由第二项可得[旧稿的一形式谱隙](https://github.com/TheorySwampland/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-regular-period-gap.md)。简述如下。若单位 $L^2$ 范数的第一特征一形式的特征值趋零，Ricci-flat 的 Bochner 公式使其协变微分的 $L^2$ 范数趋零。Kato 不等式及标量热核上界给一致 $L^\infty$ 界。正则紧集上椭圆收敛得到平行一形式，体积收敛及奇异集零体积保证其非零。但 $H_1(U;\mathbb Q)=0$ 使其为全局标量梯度，正则极小测地线给出 Lipschitz 延拓。奇异集的二容量为零，截断分部积分表明这个梯度的平方积分为零，矛盾。
 
 ## 秩一的独立判据
 
@@ -282,6 +282,6 @@ $$
 
 ## 任意秩的条件性应用
 
-若 $\omega$ 在每点附近都有离散的整二周期值群，则推论 3 给出旧稿所需的局部原函数。再采用[原稿的近似极化](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-cech-polarization.md)及[峰截面选择论证](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-approximate-polarization-selector.md)，就可排除这样的收敛序列上 $\eta(X_i)\to\infty$。该应用保留旧稿后续论证待复核的状态。
+若 $\omega$ 在每点附近都有离散的整二周期值群，则推论 3 给出旧稿所需的局部原函数。再采用[原稿的近似极化](https://github.com/TheorySwampland/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-cech-polarization.md)及[峰截面选择论证](https://github.com/TheorySwampland/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-approximate-polarization-selector.md)，就可排除这样的收敛序列上 $\eta(X_i)\to\infty$。该应用保留旧稿后续论证待复核的状态。
 
 因此在上述有界直径前提与旧稿接口下，若出现逃逸序列，其任一 GH 子极限均须存在某点 $z$，每个充分小的球 $B_s(z)$ 的正则部分都含对 $\omega$ 有非零积分的紧二维循环。由推论 4，循环可取质量至多 $C s^2$（先把半径缩小一个固定倍数），每个这样的球的整二周期值群均稠密。它们可以是一般光滑奇异链，不必代数或有效。旧稿中孤立光滑链环、某些可积解析模型等已知局部原函数的情形仍各自适用。

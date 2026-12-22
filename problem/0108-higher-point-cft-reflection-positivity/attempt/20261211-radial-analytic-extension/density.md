@@ -2,7 +2,7 @@
 
 ## 结论
 
-这是一项关于辅助核的反例，沿用[旧稿的拉回二次型](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/general-seed.md)。这里给出新的谱密度、间距和无穷远控制。变量 \(z,w\) 是两边的对数收缩量。取实、对称、逐行有限的矩阵 \(A\) 与正、局部有限的相异实频率 \(\lambda_i\)。写
+这是一项关于辅助核的反例，沿用[旧稿的拉回二次型](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/general-seed.md)。这里给出新的谱密度、间距和无穷远控制。变量 \(z,w\) 是两边的对数收缩量。取实、对称、逐行有限的矩阵 \(A\) 与正、局部有限的相异实频率 \(\lambda_i\)。写
 
 \[
 h_i(w)=\sum_j A_{ij}e^{-\lambda_j w},\qquad

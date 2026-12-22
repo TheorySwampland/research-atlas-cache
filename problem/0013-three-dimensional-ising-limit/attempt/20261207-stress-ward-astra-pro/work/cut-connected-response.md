@@ -84,7 +84,7 @@ $$
 $$
         |(\tau_e-1)(\tau_n-1)G(s+hn)|\le C\chi_R/R^5 .             \tag{4}
 $$
-写 $\delta_i=\tau_i+\tau_{-i}-2$。方向 $n,n+e,n-e$ 在该邻域均有 $\asymp R$ 纵深，它们的二阶差受 $C\chi_R/R^5$ 控制。原坐标与对角正转移把两个差分放入中段 $T^k(1-T)^2$，两端磁范数的乘积至多 $C\chi_R/R^3$。恒等式 $2\delta_e=\delta_{n+e}+\delta_{n-e}-(\tau_e+\tau_{-e})\delta_n$ 给出同样的纯切向二阶界。将两个单步差各写成中心一阶差与纯二阶差之和再除以二；两个中心一阶差的乘积为 $\delta_{n+e}-\delta_{n-e}$，其余项都有上述纯二阶差并至多作有界格移。这就证明 (4)。从 $s=0$ 走至 $s$ 最多 $2aR$ 步，固定充分小的 $a$ 即得下界。[二阶格差与 OS 转移的原始估计](https://github.com/ACACIA0047/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/plaquette-covariance.md)
+写 $\delta_i=\tau_i+\tau_{-i}-2$。方向 $n,n+e,n-e$ 在该邻域均有 $\asymp R$ 纵深，它们的二阶差受 $C\chi_R/R^5$ 控制。原坐标与对角正转移把两个差分放入中段 $T^k(1-T)^2$，两端磁范数的乘积至多 $C\chi_R/R^3$。恒等式 $2\delta_e=\delta_{n+e}+\delta_{n-e}-(\tau_e+\tau_{-e})\delta_n$ 给出同样的纯切向二阶界。将两个单步差各写成中心一阶差与纯二阶差之和再除以二；两个中心一阶差的乘积为 $\delta_{n+e}-\delta_{n-e}$，其余项都有上述纯二阶差并至多作有界格移。这就证明 (4)。从 $s=0$ 走至 $s$ 最多 $2aR$ 步，固定充分小的 $a$ 即得下界。[二阶格差与 OS 转移的原始估计](https://github.com/TheorySwampland/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/plaquette-covariance.md)
 
 选切面上 $x_q/R\in[.44,.46]$、$|x_2|/R\le .001$ 的长方形。下窗在 $x$ 正下方、以 $aR$ 为宽度的切向小方块内，深度在 $.045R$ 附近一段固定正宏观长度上有正的源权下界。法向过键反射给 $D_h(s)\ge0$ 于全窗。故 (4) 及体积计数给 $\mathbb E D_f(x)\ge c u_R/R$，其中 $u_R=\chi_R/A_R$，$A_R^2=R^3\chi_R$。另一方面，上窗在第一坐标 $[1.01R,1.04R]$、其余坐标靠近窗中心的一块固定正宏观体积内有正的源权下界。这些点到 $x$ 或 $v$ 的 $\ell^1$ 距离小于 $N$，两张近远切面层均然；MMS 给普通两点至少 $G(Nn)\ge c\chi_R/R^3$。于是 $\mathbb E S_g(v)\ge c u_R$。缩小一点切面矩形，同样有 $\mathbb E D_f(v)\mathbb E S_g(x)\ge c u_R^2/R$。
 

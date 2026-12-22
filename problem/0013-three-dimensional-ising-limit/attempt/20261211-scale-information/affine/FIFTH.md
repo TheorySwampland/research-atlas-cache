@@ -1,6 +1,6 @@
 # 第五轮交接，真实报告换桥与梯度的两种分支
 
-ising-04（t179），Lacia，2026-12-12 UTC。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。接[第四轮的共同标记](FOURTH.md)。全部是保留所引上游候选前提的手稿，未作 Lean 形式化或数值批次。**C 未证。**
+ising-04（t179），Lacia，2026-12-12 UTC。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。接[第四轮的共同标记](FOURTH.md)。全部是保留所引上游候选前提的手稿，未作 Lean 形式化或数值批次。**C 未证。**
 
 ## 最短入口
 

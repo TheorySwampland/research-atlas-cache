@@ -2,7 +2,7 @@
 
 ## 1　结论和读法
 
-继续固定题定的三维立方格临界零场 Ising 自由态，目标是 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。**C 未解。** 以下均为纸面候选，采用各稿列出的前提。[结果提取入口](https://github.com/ACACIA0047/three-dimensional-ising/blob/main/result/README.md)用来定位历史结果，最新的定比热门槛以[局部指数稿](../../20261214-fixed-point-subtraction/work/slope.md)为比较对象。本文的体端定理均不先假定已经存在一枚实际固定点。
+继续固定题定的三维立方格临界零场 Ising 自由态，目标是 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。**C 未解。** 以下均为纸面候选，采用各稿列出的前提。[结果提取入口](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)用来定位历史结果，最新的定比热门槛以[局部指数稿](../../20261214-fixed-point-subtraction/work/slope.md)为比较对象。本文的体端定理均不先假定已经存在一枚实际固定点。
 
 本轮最重要的进展有三项。
 

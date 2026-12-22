@@ -55,14 +55,14 @@ These are actual finite-Fock configurations and orbit-compatible fiber vectors. 
 ## Pinned inputs
 
 All source-unit inputs are read-only at commit
-104716666422a5bb310d009b335baf713fea58a5 of ACACIA0047/bfss-matrix-model.
+104716666422a5bb310d009b335baf713fea58a5 of TheorySwampland/bfss-matrix-model.
 
 The construction uses these accepted statements:
 
-- [Irreducible balanced-fiber inertia](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-irreducible-fiber-inertia.md): the four-Haar-unitary eight-direction tuple, its complete expander gap, elementary moments, one-particle spacing bound, chiral occupation planes, color variance and actual orbit-section formula.
-- [Joint gauge well limitation](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-joint-gauge-well-limitation.md): the actual comparison with color Casimir and field square, retaining their noncommutativity.
-- [Joint multiplier constraint](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-packet-constraint.md) and [true-packet force improvement](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-force-packet.md): the actual mass-window balance constraint, with final norm rate $O(h^{5/12})$.
-- [Optimized transverse determinant barrier](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/optimized-transverse-radius-barrier.md): the intrinsic harmonic-mean spatial Gram threshold.
+- [Irreducible balanced-fiber inertia](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-irreducible-fiber-inertia.md): the four-Haar-unitary eight-direction tuple, its complete expander gap, elementary moments, one-particle spacing bound, chiral occupation planes, color variance and actual orbit-section formula.
+- [Joint gauge well limitation](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-joint-gauge-well-limitation.md): the actual comparison with color Casimir and field square, retaining their noncommutativity.
+- [Joint multiplier constraint](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-packet-constraint.md) and [true-packet force improvement](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-force-packet.md): the actual mass-window balance constraint, with final norm rate $O(h^{5/12})$.
+- [Optimized transverse determinant barrier](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/optimized-transverse-radius-barrier.md): the intrinsic harmonic-mean spatial Gram threshold.
 
 The new steps are the ninth-direction construction, its finite Haar contractions, retargeted chiral occupation, exact field-variance control, noncentral and Jordan limits, and the fixed-neighborhood estimate. No new quantum-expander theorem or asymptotic freeness statement is imported.
 
@@ -449,7 +449,7 @@ $$
 
 This lies strictly above the source determinant exclusion threshold. In particular the ninth direction does not merely replace the original rank-eight tuple by another spatially deficient center.
 
-The exact [Jordan/potential identity from the preceding batch](https://github.com/ACACIA0047/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/jordan-defect.md) gives
+The exact [Jordan/potential identity from the preceding batch](https://github.com/TheorySwampland/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/jordan-defect.md) gives
 
 $$
 \begin{aligned}

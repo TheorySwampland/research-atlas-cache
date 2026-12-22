@@ -1,6 +1,6 @@
 # 相对位移谱和双层后验
 
-ising-04（t179），Lacia。沿用 [研究入口](../ATTEMPT.md) 与 [交接](../HANDOFF.md) 的题定模型。目标是 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，包括全部正实格距、全部混合矩及任意确定正单位的非零弱切线。以下均为未形式化的条件证明，**C 仍待证**。在这里，两层之间的正耦合仅用于比较各自已经取到的原模型切线。
+ising-04（t179），Lacia。沿用 [研究入口](../ATTEMPT.md) 与 [交接](../HANDOFF.md) 的题定模型。目标是 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，包括全部正实格距、全部混合矩及任意确定正单位的非零弱切线。以下均为未形式化的条件证明，**C 仍待证**。在这里，两层之间的正耦合仅用于比较各自已经取到的原模型切线。
 
 ## 反向伸缩
 

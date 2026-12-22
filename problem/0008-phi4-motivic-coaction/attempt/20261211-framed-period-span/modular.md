@@ -10,7 +10,7 @@
 \]
 右端为[四次曲面](quartic.md)的二秩超越实现，Hodge 型 $(13,11),(11,13)$。因而若原题成立，物理振幅的有限有理组合中必须有一个属于 $W_{24}$ 且其权二十四像在这同一拷贝中、在 $F^{12}$ 之外。式 (1) 本身不排除存在这样的组合。
 
-[Brown–Doryn 定理 5](https://arxiv.org/pdf/1301.3056#page=4) 是绝对图补空间的结论。下面不把该结论当作相对或正链的结论，也不依赖其非零性证明。我们复用[旧单元前三边的正域分割](https://github.com/ACACIA0047/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/modular-simplex-route.md)及[末端的有理坐标](https://github.com/ACACIA0047/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/modular-framing-route.md)，补上其间的标架论证。关键是只用三个正区域将积分维数降到十三，再以三条双有理恒等式检验**整个十三维形式**为最高对数形式。
+[Brown–Doryn 定理 5](https://arxiv.org/pdf/1301.3056#page=4) 是绝对图补空间的结论。下面不把该结论当作相对或正链的结论，也不依赖其非零性证明。我们复用[旧单元前三边的正域分割](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/modular-simplex-route.md)及[末端的有理坐标](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/modular-framing-route.md)，补上其间的标架论证。关键是只用三个正区域将积分维数降到十三，再以三条双有理恒等式检验**整个十三维形式**为最高对数形式。
 
 ## 实际正链
 

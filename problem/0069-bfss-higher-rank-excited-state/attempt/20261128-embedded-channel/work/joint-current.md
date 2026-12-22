@@ -17,7 +17,7 @@ z=(C_a,b_a)\in\mathbb R^9\oplus\mathbb R^9,
 \]
 三个标号是同一物理 Cartan 空间的不同坐标。任意两个坐标组由系数 \(1/2,\sqrt3/2\) 的正交 Jacobi 变换联系。若 \(t_a=s_a/r_a\le\delta\) 且 \(\delta\) 足够小，其余两组的 \(r_j,s_j\) 都与 \(r_a\) 可比。因此三个这样的窄管不相交。
 
-主仓 [convex normal radius floor](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/convex-normal-radius-floor.md) (5)–(14) 给出可用的慢 normal-radius profile；其原文讨论五次齐次 current。本节重新计算二次齐次情形，不引用其正号作为二次情形的结论。[switching obstruction](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/graf-current-switching-obstruction.md) 也要求保留完整量子项，不能只检查两个端点。
+主仓 [convex normal radius floor](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/convex-normal-radius-floor.md) (5)–(14) 给出可用的慢 normal-radius profile；其原文讨论五次齐次 current。本节重新计算二次齐次情形，不引用其正号作为二次情形的结论。[switching obstruction](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/graf-current-switching-obstruction.md) 也要求保留完整量子项，不能只检查两个端点。
 
 ## 2. 慢 profile 与精确端点
 
@@ -242,7 +242,7 @@ flat-start 的额外 \(C_\theta\beta\eta/r_a^2\) 也已支付。由于余量在�
 \tag{26}
 \]
 
-在一个固定能窗 \(\mathcal I\Subset(0,\infty)\) 内，主仓 [coupled escape](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-coupled-escape.md) (3)–(7) 的实际 charge residual 为 \(O_{\mathcal I}(R^{-5/2})n_R\)。对其确实具有该源结构的 bulk 部分，(26) 和 Young 给
+在一个固定能窗 \(\mathcal I\Subset(0,\infty)\) 内，主仓 [coupled escape](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-coupled-escape.md) (3)–(7) 的实际 charge residual 为 \(O_{\mathcal I}(R^{-5/2})n_R\)。对其确实具有该源结构的 bulk 部分，(26) 和 Young 给
 \[
 \begin{aligned}
 |\mathfrak E_{{\rm bulk},R}|
@@ -262,6 +262,6 @@ flat-start 的额外 \(C_\theta\beta\eta/r_a^2\) 也已支付。由于余量在�
 v_E=\mathcal D_E^*\mathcal C_E^{-*}\mathscr A f,
 \tag{28}
 \]
-含旧完整补空间返回。它不自动等于一个局部 scalar current 的物理提升。主仓 [complete child signed partition current](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/complete-child-signed-partition-current.md) (33)–(34) 的共同响应恒等式明确保留这一差额；此处只使用该代数要求，不调用其其他 rank 的分析结论。实际联合证明还须匹配这个测试、处理完整 \(aP\mathcal M Q_{\rm ac}\) 相干源，并保留 (24) 及内层 fast 重建。式 (20)–(23) 支付的是此前确实未支付的 scalar 量子项和指定分区项；它没有替代这些物理步骤。
+含旧完整补空间返回。它不自动等于一个局部 scalar current 的物理提升。主仓 [complete child signed partition current](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/complete-child-signed-partition-current.md) (33)–(34) 的共同响应恒等式明确保留这一差额；此处只使用该代数要求，不调用其其他 rank 的分析结论。实际联合证明还须匹配这个测试、处理完整 \(aP\mathcal M Q_{\rm ac}\) 相干源，并保留 (24) 及内层 fast 重建。式 (20)–(23) 支付的是此前确实未支付的 scalar 量子项和指定分区项；它没有替代这些物理步骤。
 
 本节没有使用散射完备性、resolvent 虚部边界值或数值验证，也没有改变原候选的实际出射振幅或匹配方程。

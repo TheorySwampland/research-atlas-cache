@@ -15,7 +15,7 @@ one-sided comparison is proved here.
 Let \(q(r)=G(0,\lfloor r\rfloor e_1)\) for \(r>0\), and
 \(W(r)=r^{3/2}q(r)\). Work in the exact critical zero-field
 infinite free law. Assume the cache's
-[power-window hypothesis (10)](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/localized-magnetic-root-projection.md#两点振幅在相邻幂尺度可比时容许振荡):
+[power-window hypothesis (10)](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/localized-magnetic-root-projection.md#两点振幅在相邻幂尺度可比时容许振荡):
 there is one \(K<\infty\) such that the ratio of the largest
 to the smallest \(W(r)\) on \([\sqrt R,R^2]\) is at most \(K\)
 for all sufficiently large real \(R\). Use its consequences
@@ -47,7 +47,7 @@ From any \(R_j\to\infty\), the functions
 \(u_j(t)=W(R_je^t)/W(R_j)\) have a locally uniform
 subsequence limit \(u\) on the full real line.
 To see this despite the floor in \(q\), apply the
-[quantitative lattice-to-radial comparison](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)
+[quantitative lattice-to-radial comparison](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)
 to approximate \(W(r)\) by \(r^{3/2}K_*(r)\), where
 \(K_*\) is the positive Yukawa reference of the same lattice
 law. The comparison error is \(O(r^{-1/2+\delta})\) at

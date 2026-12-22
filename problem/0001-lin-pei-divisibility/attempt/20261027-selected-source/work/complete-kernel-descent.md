@@ -293,7 +293,7 @@ It follows that
 \]
 
 The inherited character congruence is part of the fixed
-[source reduction](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/output/result.md),
+[source reduction](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/output/result.md),
 not an assumption of the target divisibility. Equation (23) therefore
 evaluates the full constant-label coordinate using only established
 character data. The original factor `c^2` stays in the displayed ideal.

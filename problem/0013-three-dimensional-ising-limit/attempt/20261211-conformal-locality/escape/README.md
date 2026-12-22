@@ -1,6 +1,6 @@
 # 单条协变切线附近的反向轨道
 
-* **目标**　排除实际切线集从一枚有尺度律的 $Q$ 向大长度逃出，以证明 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。
+* **目标**　排除实际切线集从一枚有尺度律的 $Q$ 向大长度逃出，以证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)。
 * **状态**　候选条件结论。未独立核验所引上游，未作 Lean 验证，C 尚未解决。
 * **结论**　若 $Q$ 的翻号偶、立方不变、非真空低能空间在严格低于三处只有一枚热态，则任何非常值反向趋近轨道都不能有 $b(-T)=o(1/T)$。若 $Q$ 的边际三点型恒零，也不能有 $b(-T)=o(1/\sqrt T)$。这里 $T$ 为向短距离走的对数时间，$b$ 是[停留稿](../choice/beta/residence.md)的固定报告及双窗倍率差。允许能量恰为三的方向有任意重数。此结论不预设任何非退化性。
 

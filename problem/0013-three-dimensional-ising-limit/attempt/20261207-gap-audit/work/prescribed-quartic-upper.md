@@ -63,6 +63,6 @@
       c_\eta\,d/L^6
        \ \le\ u(a_1,a_2,a_3,a_4)/h^2\ \le\ C d L^{18}.                \tag{6}
 \]
-源流单元另以局部时钟证明了同一组原格四点的线性下界 \(c\eta^{14}d\)。采用该输入时，(6) 左侧可替为 \(c\eta^{14}d\)，不需要额外的六阶条件；内部访问矩证明给出 (6) 所写的版本。[源流单元的四端传递](https://github.com/ACACIA0047/ising-model-cache/blob/87522998c49faf4356a269643a66208be5e1c480/research/critical-3d-ising-uniqueness-source-flow/work/pointwise-source-deficit.md)
+源流单元另以局部时钟证明了同一组原格四点的线性下界 \(c\eta^{14}d\)。采用该输入时，(6) 左侧可替为 \(c\eta^{14}d\)，不需要额外的六阶条件；内部访问矩证明给出 (6) 所写的版本。[源流单元的四端传递](https://github.com/TheorySwampland/ising-model-cache/blob/87522998c49faf4356a269643a66208be5e1c480/research/critical-3d-ising-uniqueness-source-flow/work/pointwise-source-deficit.md)
 
 因同一分离区的二点也至多为 \(C_\rho h\)，用 \(u=2g(a_i,a_j)g(a_k,a_l)\mathbb P^{ij,kl}(\text{四标接通})\) 即得三种指定配对的接通概率都满足 (6) 的同型比较。在任何具有统一平台、\(d\to0\) 的列，它们以及 \(u/h^2\) 的对数除以 \(\log d\) 均一致趋于一。更准确地，在平方边际 \(p_*=3/2,\ d_W\to0\) 时，对任意固定 \(\epsilon>0\)，每个固定二幂指标段 \([\theta J,J]\) 有渐近下比例至少 \(3/4\) 的宽度，使全部指定几何和三种配对都落在 \([d_W^{1+\epsilon},d_W^{1-\epsilon}]\) 内。这沿用同宽下界选择二点记录的计数；上盖 (1) 在所有宽度已成立。(6) 仍容许原窗缺口趋零。

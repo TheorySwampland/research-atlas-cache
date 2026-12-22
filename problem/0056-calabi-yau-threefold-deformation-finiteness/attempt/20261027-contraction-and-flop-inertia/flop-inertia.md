@@ -12,7 +12,7 @@ For a type-III endpoint, approaching a seed null wall forces at least \(R_F-2\) 
 
 ## Input and notation
 
-The reference state is `ACACIA0047/calabi-yau-threefold` at commit `8fd695b4692cba500887221f9a827c61d0c0cb93`. All source statements below are inherited with their stated hypotheses and remain subject to that unit's independent-review status.
+The reference state is `TheorySwampland/calabi-yau-threefold` at commit `8fd695b4692cba500887221f9a827c61d0c0cb93`. All source statements below are inherited with their stated hypotheses and remain subject to that unit's independent-review status.
 
 Let \(X\) be a smooth connected complex projective threefold with
 
@@ -37,7 +37,7 @@ F=\operatorname{Nef}(X)\cap c_2(X)^\perp,
 \tag{ND2}
 \]
 
-The pinned [divisorial-wall separation note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-divisorial-wall-separation.md), especially (DS3), (DS15), and (DS17), supplies
+The pinned [divisorial-wall separation note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-divisorial-wall-separation.md), especially (DS3), (DS15), and (DS17), supplies
 
 \[
 R_F\ge4,\qquad
@@ -173,7 +173,7 @@ For \(s<R_F-1\), consider
 
 This set is compact: the normalized pseudoeffective slice is compact, and the condition of having at most \(s\) negative eigenvalues is closed. Equations (ND3) and (ND5) show that \(\mathcal I_s\) avoids the Chern-zero face. Thus \(c_2(X)D\) has a positive uniform lower bound on \(\mathcal I_s\), unless the set is empty.
 
-Let \(\gamma\) be the transported class of general contracted curves covering \(E_k\). As in the pinned [bounded-flop separation note, (BD5)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-bounded-flop-divisorial-separation.md),
+Let \(\gamma\) be the transported class of general contracted curves covering \(E_k\). As in the pinned [bounded-flop separation note, (BD5)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-bounded-flop-divisorial-separation.md),
 
 \[
 E\gamma<0,\qquad
@@ -269,7 +269,7 @@ S_j=\sum_{d\ge1}d\,n_{j,d},\qquad
 T_j=\sum_{d\ge1}d^3n_{j,d}.
 \]
 
-The pinned [simple-flop local-charge note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-small-flop-local-charge.md), (LC2), obtains
+The pinned [simple-flop local-charge note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-small-flop-local-charge.md), (LC2), obtains
 
 \[
 T_j\le C_*S_j,\qquad C_*=410/29,
@@ -352,9 +352,9 @@ The current original-problem implication is conditional and local to the specifi
 
 ## Source
 
-- Source theorem and exact scope: [general-divisorial-wall-separation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-divisorial-wall-separation.md).
-- Previous result extended here: [general-bounded-flop-divisorial-separation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-bounded-flop-divisorial-separation.md).
-- Numerical null-ray input: [general-null-current-numerical-ray.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-null-current-numerical-ray.md).
+- Source theorem and exact scope: [general-divisorial-wall-separation.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-divisorial-wall-separation.md).
+- Previous result extended here: [general-bounded-flop-divisorial-separation.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-bounded-flop-divisorial-separation.md).
+- Numerical null-ray input: [general-null-current-numerical-ray.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-null-current-numerical-ray.md).
 - Primary flop formula, checked directly at v4: P. M. H. Wilson, *Flops, Type III contractions and Gromov–Witten invariants on Calabi–Yau threefolds*, [arXiv:alg-geom/9707008v4](https://arxiv.org/abs/alg-geom/9707008v4), Proposition 2.1, equation (2.1.1), printed p. 4. Only the type-I cubic transformation is used, not its classical smooth-center type-III claims.
 
 ## Verification

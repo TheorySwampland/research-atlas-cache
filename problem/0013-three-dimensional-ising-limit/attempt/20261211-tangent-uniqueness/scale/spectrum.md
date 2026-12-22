@@ -160,6 +160,6 @@ $$
 由[格上梯度估计](plane.md)，轴上取值也收敛，且在 $e_1$ 的值由 (3) 一致离开零。换元得其齐次次数为 $-6a/(1+a)$，半径 $R(h)$ 连续覆盖全部充分大的实数。故若要选定二点极限，一种充分条件是选定这份磁化平方所分出的单一动量概率轮廓。本文证明了其严格正性及上下控制，未证明该轮廓收敛。
 
 [scale]: ../../20261211-critical-magnetic-path/paper/scale.tex
-[loewner]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
-[deletion]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-thermal-crossover/work/current-deletion.md
+[loewner]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+[deletion]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-thermal-crossover/work/current-deletion.md
 [DSS]: https://arxiv.org/abs/2107.09243

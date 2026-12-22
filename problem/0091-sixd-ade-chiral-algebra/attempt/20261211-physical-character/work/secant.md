@@ -35,7 +35,7 @@ $$
 $$
  pM\big((w_i)_{(1)}w_j\big)(v)=df_i(v)\cdot df_j(v).
 $$
-* [旧 PBW 下界](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-pbw-theorem.md) 的线性软系数非退化也可在此处理。取实际共线真空 $vn$，极化 $A_\pm$。同一 $p_{vn}(w_i)$ 在 $v$ 的一次导数由 $h-1$ 个 R 闭壳及一条相隔的标量测试读出。完整 R 作用下，对最低项作 $h-1$ 次常位移，其余各项维数过高，见[局域流作用](current-map.md)。等价地，最高标量零导数函数在该真空的形式邻域只依赖最高方向的涨落，复化 R 旋转将其移到 $A_\pm$。下面给出线性系数的直接说明。
+* [旧 PBW 下界](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-pbw-theorem.md) 的线性软系数非退化也可在此处理。取实际共线真空 $vn$，极化 $A_\pm$。同一 $p_{vn}(w_i)$ 在 $v$ 的一次导数由 $h-1$ 个 R 闭壳及一条相隔的标量测试读出。完整 R 作用下，对最低项作 $h-1$ 次常位移，其余各项维数过高，见[局域流作用](current-map.md)。等价地，最高标量零导数函数在该真空的形式邻域只依赖最高方向的涨落，复化 R 旋转将其移到 $A_\pm$。下面给出线性系数的直接说明。
 
 令 $P(t)=P+tA_+$。对 $a(P(t))$ 的单标量项，短化迫使每个 Cartan 的极化为 $P(t)$，即 $G(t)=g(t)\otimes P(t)$。最高权的 $a(P)$ 在中性真空的局域符号无低于 $2h$ 的项。$t^{h-1}$ 的系数来自 $h-1$ 个破缺 R 常位移，故沿 $P$ 的分量是 $dp_{vn}(a)|_v$，且更低次为零。另一方面 $G$ 为至多 $h$ 次多项式，沿 $P$ 取分量说明 $g$ 为多项式，沿 $A_+$ 取分量说明 $\deg g\le h-1$。故 $G_h=dp_{vn}(a)|_v\otimes A_+$，正是 $a(A_+)$ 的单标量项。$A_-$ 同理。这里 $G$ 的指标为对标量插入取值的余向量。对 $w_i$ 用 (2) 即得旧论证实际用到的梯度。这一步只需共线点及其邻近的二平面检验。
 

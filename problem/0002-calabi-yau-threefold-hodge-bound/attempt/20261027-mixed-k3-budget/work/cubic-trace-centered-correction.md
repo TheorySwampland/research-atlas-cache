@@ -82,15 +82,15 @@ Here $\tau_9$ denotes the scalar part of the tertiary obstruction on weight-nine
 
 The proof uses these statements at source commit `8fd695b4692cba500887221f9a827c61d0c0cb93`.
 
-1. [The weighted Francia strand](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md) gives quartic generation, equation weights at most eight, the actual regular parameters of weights $(1,1,2,2)$, and $T_R^2(-m)=0$ for $m\ge12$.
-2. [The universal tangent cutoff](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md) gives $T_R^1(-m)=0$ for $m\ge4$ and the budget in (7).
-3. [The full weighted quotient calculation](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/quintic-weight-linear-integration-kernel.md), equation (17), gives
+1. [The weighted Francia strand](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md) gives quartic generation, equation weights at most eight, the actual regular parameters of weights $(1,1,2,2)$, and $T_R^2(-m)=0$ for $m\ge12$.
+2. [The universal tangent cutoff](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md) gives $T_R^1(-m)=0$ for $m\ge4$ and the budget in (7).
+3. [The full weighted quotient calculation](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/quintic-weight-linear-integration-kernel.md), equation (17), gives
    \[
    R/(R_1,R_2)\simeq\mathbf C\oplus C_3\oplus W,
    \qquad(C_3\oplus W)^2=0.
    \tag{9}
    \]
-4. The actual mixed Artin Hilbert vector, recorded in [the all-Chern ring interface](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md), is
+4. The actual mixed Artin Hilbert vector, recorded in [the all-Chern ring interface](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md), is
    \[
    (1,r-2,V-1,2V-2r+4,V-1,r-2,1).
    \tag{10}

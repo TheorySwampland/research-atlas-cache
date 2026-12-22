@@ -2,7 +2,7 @@
 
 Date: 2026-10-27. Status: a proved reduction and dimension inequality. The full three-row injection is not proved. The [base-block theorem](symplectic-line-base.md) now proves the required constant-block injection. No new RC parameter range follows.
 
-This note continues the four-coefficient quotient at source commit `6a5d7c246b392972ddbc4c51fea1fe70cc464d35` of `ACACIA0047/syk-r-concentration`, especially [the Euler obstruction](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-four-coefficient-euler-obstruction.md). It assumes the established top coefficient injection and the [two-layer universal-vector conclusion](two-layer-reduction.md) derived in the present attempt. It uses no finite exterior instance, enumeration, or numerical rank certificate.
+This note continues the four-coefficient quotient at source commit `6a5d7c246b392972ddbc4c51fea1fe70cc464d35` of `TheorySwampland/syk-r-concentration`, especially [the Euler obstruction](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-four-coefficient-euler-obstruction.md). It assumes the established top coefficient injection and the [two-layer universal-vector conclusion](two-layer-reduction.md) derived in the present attempt. It uses no finite exterior instance, enumeration, or numerical rank certificate.
 
 ## Setup
 

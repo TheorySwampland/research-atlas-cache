@@ -45,7 +45,7 @@ No upper radius moment is assumed. At $n=2$, the exponent is $4/5$ and the expon
 
 ## Why the proof includes rank two
 
-Use the full proof of [the preceding weighted inertia theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/weighted-inertia.md). Its ingredients are valid for $n=2$ as well:
+Use the full proof of [the preceding weighted inertia theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/weighted-inertia.md). Its ingredients are valid for $n=2$ as well:
 
 - The spectral cut uses a traceless Hermitian minimizer and binary splits, and proves $f_{\rm all}^2\le ng_n/4$ for every $n\ge2$.
 - The least broken color dimension is $Q_n=2n-2\ge n$. Thus the same choice $\theta=1/n$ is admissible, including equality at $n=2$.
@@ -112,7 +112,7 @@ $$
 |M_{n,\alpha}(X)|\le|X|^2 I\le s_n^2\rho^2I.
 $$
 
-The physical current and hard-energy theorem explicitly treats every $n\ge2$; see [the pinned source](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). Because $s_n^2\alpha_n=2n^{-2/3}$, (3) at $p=1/2$ gives
+The physical current and hard-energy theorem explicitly treats every $n\ge2$; see [the pinned source](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). Because $s_n^2\alpha_n=2n^{-2/3}$, (3) at $p=1/2$ gives
 
 $$
 \langle u,Z_{n,t,1/2}|M_{n,\alpha}|u\rangle

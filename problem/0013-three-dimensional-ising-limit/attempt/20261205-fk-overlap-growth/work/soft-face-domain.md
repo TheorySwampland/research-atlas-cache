@@ -4,7 +4,7 @@
 
 ## 一份无磁标的删除域
 
-用 \(Q_0\) 抽没有任何磁标的折叠电流及辅助边。只留下 \(U=D\setminus W\)。给定这份 \(U\)，在 \(U\) 取两份独立的**原强度 \(\beta\)** 自由 Ising 自旋，在 \(W\) 上按零延拓。它们的差场与原双盒 \((\sigma_x-\sigma_{\theta x})_{x\in D}\) 同律（先抽 \(U\)，再抽自旋）。格点镜面硬接合已有[折叠孔域的差场表示](https://github.com/ACACIA0047/ising-model-cache/blob/23d3d22438ab48bf3f32d0258cc33e3e03124903/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md)。这里保留格点之间每枚缝键自己的有限强度，也可将指定缝键取零。
+用 \(Q_0\) 抽没有任何磁标的折叠电流及辅助边。只留下 \(U=D\setminus W\)。给定这份 \(U\)，在 \(U\) 取两份独立的**原强度 \(\beta\)** 自由 Ising 自旋，在 \(W\) 上按零延拓。它们的差场与原双盒 \((\sigma_x-\sigma_{\theta x})_{x\in D}\) 同律（先抽 \(U\)，再抽自旋）。格点镜面硬接合已有[折叠孔域的差场表示](https://github.com/TheorySwampland/ising-model-cache/blob/23d3d22438ab48bf3f32d0258cc33e3e03124903/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md)。这里保留格点之间每枚缝键自己的有限强度，也可将指定缝键取零。
 
 为证，对差场的任意有限磁矩使用分量符号规则。接到 \(g\) 的分量固定取正，其余分量取独立的等概率正负号，条件均值正是 \(h_K\)。每个插入 \(\sigma_x-\sigma_{\theta x}\) 给一个 \(1-\xi_{K(x)}\)，所以接 \(g\) 的分量不能带有这些磁标。固定 \(W\) 后，\(W\) 与 \(U\) 之间的电流为零，\(U\) 的辅助边全部关闭，其关闭权是只依赖 \(U\) 的常数。\(W\) 中的配分与无标记时一样，\(U\) 中余下的权是 \(w_{2\beta}(n)\,2^{k(n)}\)，分量符号无偏。把该部分按两份 \(\beta\)-电流重新分色，正是两份独立自由自旋差的磁矩。相对各自的无标记配分约分，得到前述 \(Q_0\) 混合。有限图全部磁矩确定差场的律。
 

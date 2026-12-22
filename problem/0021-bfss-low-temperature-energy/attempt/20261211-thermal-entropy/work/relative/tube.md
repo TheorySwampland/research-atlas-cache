@@ -1,6 +1,6 @@
 # 带完整中心方向的法向坐标
 
-本节使用旧单元的[全局最近点](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/fixed-spectator-reach.md)、[水平行列式](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/spectator-horizontal-jacobian.md)与[法向标架](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/normal-screen-frame.md)。给出适用于完整 Hermitian 空间的短证和新用到的高斯微分估计。$n=p+q$，空间方向总数为九，$C=(X,Y)$，$X$ 为前三个内部矩阵。此处 $B$ 是[辅助三元组](code.md)补六个零。记 $H_*=s^4$，只在前三方向的矩形最小奇异值及辅助伴随最小非平凡奇异值都大于 $H_*$ 的开集上工作。
+本节使用旧单元的[全局最近点](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/fixed-spectator-reach.md)、[水平行列式](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/spectator-horizontal-jacobian.md)与[法向标架](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/normal-screen-frame.md)。给出适用于完整 Hermitian 空间的短证和新用到的高斯微分估计。$n=p+q$，空间方向总数为九，$C=(X,Y)$，$X$ 为前三个内部矩阵。此处 $B$ 是[辅助三元组](code.md)补六个零。记 $H_*=s^4$，只在前三方向的矩形最小奇异值及辅助伴随最小非平凡奇异值都大于 $H_*$ 的开集上工作。
 
 ## 底流形和唯一性
 

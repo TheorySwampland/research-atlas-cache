@@ -63,7 +63,7 @@ H_{\rm tot}=T_\alpha^2
 \tag{5}
 $$
 
-with $V_{\rm bos}=\sum_aV_{{\rm bos},a}\ge0$ and no center Yukawa term. These are the ordinary graded center and child charges in [the pinned soft-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (16)--(19), and [the canonical stopped-current decomposition](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md), equations (2)--(5).
+with $V_{\rm bos}=\sum_aV_{{\rm bos},a}\ge0$ and no center Yukawa term. These are the ordinary graded center and child charges in [the pinned soft-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (16)--(19), and [the canonical stopped-current decomposition](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md), equations (2)--(5).
 
 The coordinate normalization changes neither the canonical source nor its norm. It is made pattern by pattern and acts unitarily on the original direct sum and continuous-label measure. It is not a restriction of the center Clifford fiber.
 
@@ -104,7 +104,7 @@ X_a=s_{n_a}y_a,\quad L_n=\alpha_nH_n.
 $$
 
 Write $\rho_n=\max(1,|y|)$, $\sigma_n=\sqrt{1+|y|^2}$ and
-$\beta_n=8(n-1)/(9n-8)$. The [preceding full-Ward attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs) retains, for every $n\ge2$,
+$\beta_n=8(n-1)/(9n-8)$. The [preceding full-Ward attempt](https://github.com/TheorySwampland/research-atlas-cache/tree/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs) retains, for every $n\ge2$,
 
 $$
 \begin{split}
@@ -488,7 +488,7 @@ E_{\rm c}&=\|Q_c\eta\|^2\le E_0.
 $$
 
 The complete-source proof of the hard-energy bound is equation (8) of
-[the pinned hard-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). In particular, it retains the full $e_\alpha$ and does not replace $u_a$ by a homogeneous child eigenvector.
+[the pinned hard-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). In particular, it retains the full $e_\alpha$ and does not replace $u_a$ by a homogeneous child eigenvector.
 
 For the enlarged row containing $u_0=\eta$ for the centers and $u_a=C_a\eta$ for each child, define
 

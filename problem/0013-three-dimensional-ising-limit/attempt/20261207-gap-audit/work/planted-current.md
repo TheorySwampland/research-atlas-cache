@@ -25,7 +25,7 @@
 \[
        2C_x(M)\le\sum_{\pi} C_\pi(M)\Pr_\pi(A_\pi\mid M).
 \]
-在原未固定总整数的每个配对上，已有的一侧补真空比较给 \(\Pr_\pi(A_\pi)\le 2p_\pi-p_\pi^2\le2p_\pi\)，其中 \(p_\pi\) 是两份带源单电流的真并图四端全通率，换源给 \(2P_\pi p_\pi=-U\)。乘 \(\mu(M)\) 再求和即得 (1)。单侧比较在对 \(M\) 积分**以后**使用。可随机猜测时先固定其独立随机数。[首碰前缀换源](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [一侧补真空比较 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/physical-arm-encounter.md)
+在原未固定总整数的每个配对上，已有的一侧补真空比较给 \(\Pr_\pi(A_\pi)\le 2p_\pi-p_\pi^2\le2p_\pi\)，其中 \(p_\pi\) 是两份带源单电流的真并图四端全通率，换源给 \(2P_\pi p_\pi=-U\)。乘 \(\mu(M)\) 再求和即得 (1)。单侧比较在对 \(M\) 积分**以后**使用。可随机猜测时先固定其独立随机数。[首碰前缀换源](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [一侧补真空比较 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/physical-arm-encounter.md)
 
 ## 能作起点的站在同一枚三边连通类中
 
@@ -55,7 +55,7 @@
  \sum_{x,y}\mu_x G_{xy}^2\mu_y\ \ge\
             c R^{-3} B_R\left(\sum_x\mu_x\right)^2 .
 \]
-事实上，对 \(1\le s\le R\) 用边长 \(s\) 的小盒分割，大盒最多覆盖 \(C(R/s)^3\) 枚，小盒内电荷平方和至少为 \(c(s/R)^3(\sum\mu)^2\)。MMS 给盒内 \(G_{xy}\ge q(3s)\)，\(q(r)=G_\infty(0,\lfloor r\rfloor e_1)\) 单调。对二幂 \(s\) 以差 \(q(3s)^2-q(6s)^2\) 求和，加最大尺度的底项；分部求和得 \(R^{-3}\sum_{s\le R,\ {\rm dyadic}}s^3 q(3s)^2\)，这一和连同格点对角项控制 \(R^{-3}B_R\)。如盒边长是 \(C R\)，可先在全程用盒的实际边长作最大尺度，\(C\) 固定。磁势平台上的均匀 \(w\) 及真实两访上盖给相反方向。权若由与两根独立的先导随机数选出，条件 Cauchy–Schwarz 保持同一上盖。[真实两访双侧估计 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
+事实上，对 \(1\le s\le R\) 用边长 \(s\) 的小盒分割，大盒最多覆盖 \(C(R/s)^3\) 枚，小盒内电荷平方和至少为 \(c(s/R)^3(\sum\mu)^2\)。MMS 给盒内 \(G_{xy}\ge q(3s)\)，\(q(r)=G_\infty(0,\lfloor r\rfloor e_1)\) 单调。对二幂 \(s\) 以差 \(q(3s)^2-q(6s)^2\) 求和，加最大尺度的底项；分部求和得 \(R^{-3}\sum_{s\le R,\ {\rm dyadic}}s^3 q(3s)^2\)，这一和连同格点对角项控制 \(R^{-3}B_R\)。如盒边长是 \(C R\)，可先在全程用盒的实际边长作最大尺度，\(C\) 固定。磁势平台上的均匀 \(w\) 及真实两访上盖给相反方向。权若由与两根独立的先导随机数选出，条件 Cauchy–Schwarz 保持同一上盖。[真实两访双侧估计 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
 
 例如在双侧平方边际外形 \(G_\infty(0,z)\asymp(1+|z|)^{-3/2}\) 下，(4) 是 \(1/\log R\)。这只是清楚展示障碍的一种二点外形。式 (3) 允许看见共同总整数再选择换源站，原律并未给出其成功率的尺度下界。
 

@@ -123,7 +123,7 @@ $$
 $$
 确实 (6) 的第一式误差为 $o(n^2)$，第二式除以 $n^3$ 再乘 $d$ 趋零。在共轭平均估计中如有需要将有效 $r$ 向上取整到至少一，$d/n\to0$。这是一条单态变分结论，无需先知道大秩热压极限。
 
-例如取 $r\le n^{1-\delta}$、$\delta>0$ 固定，只需选 $0<a<\min(1/400,\delta/164)$。若第二项对降秩的真实边缘态成立，则由[双向角块比较](two-way-rank.md)及[已记录的前向恢复](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md)得对应秩差上的双向压力连续性。
+例如取 $r\le n^{1-\delta}$、$\delta>0$ 固定，只需选 $0<a<\min(1/400,\delta/164)$。若第二项对降秩的真实边缘态成立，则由[双向角块比较](two-way-rank.md)及[已记录的前向恢复](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md)得对应秩差上的双向压力连续性。
 
 一个更易检验、但也未证明的充分输入是后六矩阵中各 $i$ 有
 $$

@@ -25,7 +25,7 @@ $$
 $$
 外质量 $m\le\min_i f_{i,N}^{1/3}\mu_i$ 且 $m\le1$，间距 $R$ 足够大。若使用全位置墙，输入上界对任意内部单位向量有相同动能要求即可。对于乘积的 Dirichlet 谱子空间，(2) 也给**整个张量积上的形式上界**，因为平均动能和半径上界在这个子空间上为算符压缩上界，以下逐项计算允许任意内部纠缠。
 
-这里具体使用[旧单元的谱块坐标式 (5)–(11)](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/multi-block-entropy.md)和[相关块的角导数及界面式 (15)–(26)](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/correlated-block-entropy.md)。说明适用性如下。
+这里具体使用[旧单元的谱块坐标式 (5)–(11)](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/multi-block-entropy.md)和[相关块的角导数及界面式 (15)–(26)](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/correlated-block-entropy.md)。说明适用性如下。
 
 * 内部坐标伸缩 $X_{\rm phys}=f_{i,N}^{1/3}X_{\rm int}$。内部项精确为 $f_{i,N}^{1/3}H_{n_i,m/f_{i,N}^{1/3}}$，以较大质量 $\mu_i$ 的期望控制。$m$ 未影响内部试探密度的选取。
 * 第一方向按秩加权居中的有序实数作中心，相邻距 $2R$。乘相对中心波包、八个横向跨块复振子的基态和正反各半的费米海。用逆部分 Vandermonde 乘子和完全费米等变延拓，得到等距的真正 singlet。块间最小谱距 $\ge R$，块内无需特征值间隔。部分 Vandermonde 在包含相对中心的度量上调和，故无标量导数代价。

@@ -1,6 +1,6 @@
 # ising-09 接续
 
-2026-12-12 11:51 UTC，Lacia，codex，本轮 ising-09、t17s。按分批接续调度在第二十五批收束，五个子任务均已停写。仅在原独占目录提交，未主动推送。下一轮按会话表查现任，交接前的名称及地址只供追溯。**完整 C 未证**。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，完整量词以[中文题面 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)为准。先读根及有关仓库指引、[尝试流程](../../../../workflow/problem-attempt.md)、[复用总表](../../../../../research-task/task/research-swarm/ising/result.md)、本端 [ATTEMPT](ATTEMPT.md) 和 [FORUM](FORUM.md)。候选稿不得用作已经形式化或全链复核的定理。
+2026-12-12 11:51 UTC，Lacia，codex，本轮 ising-09、t17s。按分批接续调度在第二十五批收束，五个子任务均已停写。仅在原独占目录提交，未主动推送。下一轮按会话表查现任，交接前的名称及地址只供追溯。**完整 C 未证**。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，完整量词以[中文题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)为准。先读根及有关仓库指引、[尝试流程](../../../../workflow/problem-attempt.md)、[复用总表](../../../../../research-task/task/research-swarm/ising/result.md)、本端 [ATTEMPT](ATTEMPT.md) 和 [FORUM](FORUM.md)。候选稿不得用作已经形式化或全链复核的定理。
 
 **建议先读下文的[全律判据](#本轮全律判据)及[未决点](#接续优先项)**。最新研究提交为 `dbf10881b6adf31a417ed89834085188147e2358`。本交接自身的版次由本目录的 Git 日志查。
 

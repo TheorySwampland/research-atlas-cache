@@ -1,7 +1,7 @@
 # A weighted anti-bubble bound for four distinct magnetic probes
 
 **Result.** The equal-probe anti-bubble inequality in the
-[original Ising cache](https://github.com/ACACIA0047/ising-model-cache/blob/8c9114efc22798ec06b00f92844666e56538d376/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+[original Ising cache](https://github.com/TheorySwampland/ising-model-cache/blob/8c9114efc22798ec06b00f92844666e56538d376/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 extends to four unrelated nonnegative source profiles by combining
 the three source pairings **before** removing the common-root bias.
 No support overlap is required. On the actual critical SQ list it
@@ -144,7 +144,7 @@ Any fixed nonzero small OPE ratio between two source boxes
 can be chosen at this point; do not send it to zero before
 the lattice limit. For the true critical free model, first
 exhaust at each finite radius in (1).
-On the [actual SQ list](https://github.com/ACACIA0047/ising-model-cache/blob/8c9114efc22798ec06b00f92844666e56538d376/research/critical-3d-ising-lorentzian/work/ordered-packet-supply.md),
+On the [actual SQ list](https://github.com/TheorySwampland/ising-model-cache/blob/8c9114efc22798ec06b00f92844666e56538d376/research/critical-3d-ising-lorentzian/work/ordered-packet-supply.md),
 \(G(x,y)\asymp\chi_R/R^3\) for these fixed positive-separation
 relative distances, by its upper envelope and lower axial
 comparison. Hence on the fifth box \(F_i(x)\asymp\chi_R\),

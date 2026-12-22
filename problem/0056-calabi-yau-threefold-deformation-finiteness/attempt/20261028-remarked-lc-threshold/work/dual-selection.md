@@ -319,7 +319,7 @@ The complementary [reduced-envelope.md](reduced-envelope.md) uses the movable Ch
 
 ### Inherited passage to the whole alternating component
 
-The fixed-orbit conclusions above have a further consequence through an already established reference theorem. Write \(B(Z)\) for smooth projective birational saturation, \(D(Z)\) for the specified smooth projective deformation class, and \(\mathcal C(Z)\) for closure under arbitrary finite alternation of these operations. The reference's [general-model-realization.md, closure theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-model-realization.md#proof-of-the-closure-theorem) proves
+The fixed-orbit conclusions above have a further consequence through an already established reference theorem. Write \(B(Z)\) for smooth projective birational saturation, \(D(Z)\) for the specified smooth projective deformation class, and \(\mathcal C(Z)\) for closure under arbitrary finite alternation of these operations. The reference's [general-model-realization.md, closure theorem](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/general-model-realization.md#proof-of-the-closure-theorem) proves
 
 \[
 B(D(Z))=D(B(Z))=\mathcal C(Z),

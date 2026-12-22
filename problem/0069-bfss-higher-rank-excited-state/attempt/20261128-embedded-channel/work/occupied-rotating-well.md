@@ -42,7 +42,7 @@ e_{k,m}=1+O_m(\epsilon_k),\qquad E_{k,m}=L_ke_{k,m},\\
 
 ## 2. 实际尺度与孤立的完整中性带
 
-使用主仓 [high-energy occupation comparison](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-occupation-comparison.md) 的物理尺度
+使用主仓 [high-energy occupation comparison](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-occupation-comparison.md) 的物理尺度
 \[
 X=L b+L^{-1/2}t=L(b+\epsilon t),
 \qquad \epsilon=L^{-3/2}.

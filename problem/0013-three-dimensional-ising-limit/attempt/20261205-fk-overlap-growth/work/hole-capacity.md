@@ -26,7 +26,7 @@
  G_\infty(a,u)\Pr^{au,0}(\mathcal C_{au}\cap\Pi\ne\varnothing)
                     \le2G_\infty(a,\theta_\Pi u).
 \]
-交换两根并对六个面、两个配对和窗权求和即为 (2)。可用以各工作面反射对称的公共大环面作截断，再在固定端点与窗下耗尽。相合标号也可用同一带标签根及零权分离约定。[分离热根的两次暴露](https://github.com/ACACIA0047/ising-model-cache/blob/09a225963b2057e299b8cb39ec18e7b4979a78a0/research/critical-3d-ising-spde/work/thermal-window-slope.md) · [镜面未归一逃逸上盖 (14)](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
+交换两根并对六个面、两个配对和窗权求和即为 (2)。可用以各工作面反射对称的公共大环面作截断，再在固定端点与窗下耗尽。相合标号也可用同一带标签根及零权分离约定。[分离热根的两次暴露](https://github.com/TheorySwampland/ising-model-cache/blob/09a225963b2057e299b8cb39ec18e7b4979a78a0/research/critical-3d-ising-spde/work/thermal-window-slope.md) · [镜面未归一逃逸上盖 (14)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
 
 全格逐键热窗下界给深平台内 \(\operatorname{Cov}_\infty(M^2,\sigma_e)\ge c h_r^2/b_r\)。若 \(q_{\rm bd}\le c' h_r/b_r\)，(2) 保留其中一半。在通常的固定比例几何，选 \(s=\lfloor\delta r/b_r\rfloor\)。剩余分支保证 \(s\to\infty\)。在每枚待测键附近各放一枚尺度 \(s\)、总重一的光滑小窗 \(M_s\)，其正平台包含该键，且 \(M\) 的非负系数逐站支配 \(c(s/r)^3M_s\)。保护小窗至 \(D\) 边界仍有 \(c'r\) 裕量，镜面项至多 \(Cq(c''r)\le C h_r\)。滑动红外给 \(h_s\ge c(r/s)h_r\)，故固定 \(\delta\) 充分小时可在该小窗使用上一条吸收。热导在非负磁系数上逐项不减，于是
 \[
@@ -34,7 +34,7 @@
       \ge c(s/r)^6\frac{h_s^2}{b_s h_r}
       \ge c'\,h_r b_r^{-5}.                                          \tag{3}
 \]
-这条估计在原来那张 \(D\) 上逐键成立。它没有把无限态热导直接当作自由盒热导。[全格深平台逐键界 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-spde/work/magnetic-thermal-window.md) · [滑动红外定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3)
+这条估计在原来那张 \(D\) 上逐键成立。它没有把无限态热导直接当作自由盒热导。[全格深平台逐键界 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-spde/work/magnetic-thermal-window.md) · [滑动红外定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3)
 
 给每个 \(x\in S\) 选不同的 \(e_x=\{x,x+e_1\}\)，平台预留一格。对给定 \(w\) 以 \(w_x\) 作为这些键的排序速率。完整磁根上加权的必经质量记 \(L\)，接触质量记 \(N\)。由 (3) 与热桥恒等式，\(EL\ge c h_r b_r^{-5}\sum w_x\)。完整源加真空两访使 \(E N^2\le C h_r\sum w_xw_yG_\infty(x,y)\)。按首次接触收款，\(\rho_M(S)\ge E[L/N]\ge(EL)^2/E N^2\)。对 \(w\) 取上确界得 (1)。若可直接在尺度 \(r\) 保留逐键热导，则 \(b_r^{-5}\) 改为 \(b_r^{-1}\)，得到所述较强式。
 
@@ -44,7 +44,7 @@
 \[
                     T_e(f,g)\ge \frac{F_e(g)}{2F_e(f)}T_e(f,f).       \tag{3a}
 \]
-原热导的 Gram 表示为 \(T_e(a,b)=\rho_e(a)\rho_e(b)\|z_a-z_b\|^2\)。这来自固定 \(u,v\) 后负四阶核在其余两槽的半正定性，以及重复自旋的四阶恒等式。按各自的 \(f_a\rho_e(a),g_b\rho_e(b)\) 归一后独立抽两个向量，它们的平均平方距离至少是第一向量的方差，即两个独立第一向量平均平方距离的一半。得 (3a)，零磁腿按零权略去。[热导的真实 Gram 表示](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-free-tangent/work/massive-fusion-bias.md) · [Ding–Song–Sun 的任意实外场比较](https://arxiv.org/abs/2107.09243)
+原热导的 Gram 表示为 \(T_e(a,b)=\rho_e(a)\rho_e(b)\|z_a-z_b\|^2\)。这来自固定 \(u,v\) 后负四阶核在其余两槽的半正定性，以及重复自旋的四阶恒等式。按各自的 \(f_a\rho_e(a),g_b\rho_e(b)\) 归一后独立抽两个向量，它们的平均平方距离至少是第一向量的方差，即两个独立第一向量平均平方距离的一半。得 (3a)，零磁腿按零权略去。[热导的真实 Gram 表示](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-free-tangent/work/massive-fusion-bias.md) · [Ding–Song–Sun 的任意实外场比较](https://arxiv.org/abs/2107.09243)
 
 例如 \(f\) 是尺度 \(r\) 的上述近窗，设在 \(P\) 及一格裕量中，远窗卷积 \(G_D(x,M_g)\) 在 \(c h'\) 与 \(C h'\) 之间。用 \(fg\) 源的未归一根，(3a) 和 (3) 给每枚候选键至少 \(c h' h_r/b_r^5\) 的必经磁权。两访上盖为 \(Ch'h_r G_\infty(x,y)\)，由两个可能的端点次序得到。故所有 \(S\subset P\) 同时满足
 \[

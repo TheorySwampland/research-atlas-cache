@@ -44,7 +44,7 @@
 \]
 次数至多 $C_n(K+1)$，绝对系数和至多 $C_n(K+1)^{C_n}$。此处及本节的正常数 $C_n$ 可依赖 $n$。
 
-证明使用 Hall–Littlewood 的 Cauchy 恒等式和 Weyl 求和式，具体归一化见 [第一单元的 (7)–(12)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/double-scalar-functional.md)。记 $m_j$ 为补零至 $n$ 行的 $\lambda$ 中的行长重数，$v_\lambda=\prod_{j\ge0}(t;t)_{m_j}/(1-t)^n$。对称化后，
+证明使用 Hall–Littlewood 的 Cauchy 恒等式和 Weyl 求和式，具体归一化见 [第一单元的 (7)–(12)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/double-scalar-functional.md)。记 $m_j$ 为补零至 $n$ 行的 $\lambda$ 中的行长重数，$v_\lambda=\prod_{j\ge0}(t;t)_{m_j}/(1-t)^n$。对称化后，
 \[
  J_n(t,u)[F]=\sum_{\ell(\lambda)\le n}
  \frac{u^{|\lambda|}}{(t;t)_{n-\ell(\lambda)}v_\lambda}

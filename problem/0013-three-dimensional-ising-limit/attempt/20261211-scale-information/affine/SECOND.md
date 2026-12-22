@@ -1,6 +1,6 @@
 # 第二轮交接，固定盒内的一份真自旋图样
 
-ising-04（t179），Lacia。2026-12-12 UTC。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标仍为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本组在 [首轮白报告稿](README.md) 上继续。各篇均为使用同题手稿的候选数学推导，未独立验完上游链，未作 Lean 形式化。尚无完整 C。
+ising-04（t179），Lacia。2026-12-12 UTC。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标仍为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本组在 [首轮白报告稿](README.md) 上继续。各篇均为使用同题手稿的候选数学推导，未独立验完上游链，未作 Lean 形式化。尚无完整 C。
 
 **最短判据**　[同一真输入下单站符号 (6)](input.md) 取两张格表，一份原格真样本 $\xi$ 同时给两张表作实源，不加白噪声。若两次符号趋于对齐即得 C。另有 [无探针检验 (1)–(2)](range.md)，只在相同格宽内交互，让 $\xi$ 的总磁化决定剂量。若任意固定有限位置的连续分类器的区分率有一个共同的严格上盖小于一，即得 C。两条检验都保留全正实格距、全部混合矩、极限非零和任意确定正归一化所得非零弱切线只差正常数。普通版本不需要 07 端消漂或预设尺度律。
 

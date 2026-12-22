@@ -10,28 +10,28 @@
 
 ## 来源
 
-源仓库固定为 [ACACIA0047/calabi-yau-threefold](https://github.com/ACACIA0047/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds)，提交 8fd695b4692cba500887221f9a827c61d0c0cb93，读取日期 2026-10-27（Asia/Shanghai）。已完整读取源 ENTRY、题面及 input/README，并依当前 README、continuation 与相关证明接续。源单元的旧暂停记录被本次明确接续请求取代；源仓库本身保持只读。
+源仓库固定为 [TheorySwampland/calabi-yau-threefold](https://github.com/TheorySwampland/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds)，提交 8fd695b4692cba500887221f9a827c61d0c0cb93，读取日期 2026-10-27（Asia/Shanghai）。已完整读取源 ENTRY、题面及 input/README，并依当前 README、continuation 与相关证明接续。源单元的旧暂停记录被本次明确接续请求取代；源仓库本身保持只读。
 
 本尝试遵守目标仓库的 [Problem Attempt](../../../../workflow/problem-attempt.md) 工作流，只提交本目录。目标题面保持原样；未改动其他题目或其他尝试。
 
-首批结果已提交于 [a3169914c2e21453abf5452bfbb98326202daf6a](https://github.com/ACACIA0047/research-atlas-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a)，第二批为 [6f437932e504f209cc8c2f234bc4479b7534ce77](https://github.com/ACACIA0047/research-atlas-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77)，第三批为 [b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c](https://github.com/ACACIA0047/research-atlas-cache/commit/b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c)。本次继续同一尝试，源提交保持不变。
+首批结果已提交于 [a3169914c2e21453abf5452bfbb98326202daf6a](https://github.com/TheorySwampland/research-atlas-cache/commit/a3169914c2e21453abf5452bfbb98326202daf6a)，第二批为 [6f437932e504f209cc8c2f234bc4479b7534ce77](https://github.com/TheorySwampland/research-atlas-cache/commit/6f437932e504f209cc8c2f234bc4479b7534ce77)，第三批为 [b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c](https://github.com/TheorySwampland/research-atlas-cache/commit/b2f1ebb95d1fe242f5a76f2457fa8bc0c996a61c)。本次继续同一尝试，源提交保持不变。
 
-第四批期间发现并行提交 [774b3dc177c691147aa91cbebe74a4fbbac6fd33](https://github.com/ACACIA0047/research-atlas-cache/commit/774b3dc177c691147aa91cbebe74a4fbbac6fd33)。本次合并完整保留其三篇证明与来源记录，并以新的分支权重补齐其留下的根出现质量，进一步加强终端拓扑；它的完整判别式预算与有限底作用结果继续保留。两组新增稿均归入第四批接续。
+第四批期间发现并行提交 [774b3dc177c691147aa91cbebe74a4fbbac6fd33](https://github.com/TheorySwampland/research-atlas-cache/commit/774b3dc177c691147aa91cbebe74a4fbbac6fd33)。本次合并完整保留其三篇证明与来源记录，并以新的分支权重补齐其留下的根出现质量，进一步加强终端拓扑；它的完整判别式预算与有限底作用结果继续保留。两组新增稿均归入第四批接续。
 
-第四批合并接续已发布于 [f29d2ee8f4a7aa18ac0b557721f770eedd51437e](https://github.com/ACACIA0047/research-atlas-cache/commit/f29d2ee8f4a7aa18ac0b557721f770eedd51437e)。第五批继续保留这些历史证明，新增下列全部底作用预算、拓扑、竖直收缩推广及固定截面障碍四篇稿件；源提交不变。
+第四批合并接续已发布于 [f29d2ee8f4a7aa18ac0b557721f770eedd51437e](https://github.com/TheorySwampland/research-atlas-cache/commit/f29d2ee8f4a7aa18ac0b557721f770eedd51437e)。第五批继续保留这些历史证明，新增下列全部底作用预算、拓扑、竖直收缩推广及固定截面障碍四篇稿件；源提交不变。
 
-第五批已发布于 [c4a69a0d7900bd731aca79290736e34ee744ac26](https://github.com/ACACIA0047/research-atlas-cache/commit/c4a69a0d7900bd731aca79290736e34ee744ac26)。第六批新增水平例外预算、实际收缩几何、矩代数商和局部完全交中心四篇稿件；全部历史证明与并行贡献保留。
+第五批已发布于 [c4a69a0d7900bd731aca79290736e34ee744ac26](https://github.com/TheorySwampland/research-atlas-cache/commit/c4a69a0d7900bd731aca79290736e34ee744ac26)。第六批新增水平例外预算、实际收缩几何、矩代数商和局部完全交中心四篇稿件；全部历史证明与并行贡献保留。
 
-第六批已发布于 [f9777efee59996260c0ef73ed24ac0535ff827b4](https://github.com/ACACIA0047/research-atlas-cache/commit/f9777efee59996260c0ef73ed24ac0535ff827b4)。第七批新增固定椭圆曲线约化、非平凡底作用的 Coble 例子、全部 pencil 优化后的次数障碍、三次生成元与 septic 模块四篇稿件，以及 Coble 格计算脚本和精确输出。历史证明及并行稿保持原样。
+第六批已发布于 [f9777efee59996260c0ef73ed24ac0535ff827b4](https://github.com/TheorySwampland/research-atlas-cache/commit/f9777efee59996260c0ef73ed24ac0535ff827b4)。第七批新增固定椭圆曲线约化、非平凡底作用的 Coble 例子、全部 pencil 优化后的次数障碍、三次生成元与 septic 模块四篇稿件，以及 Coble 格计算脚本和精确输出。历史证明及并行稿保持原样。
 
-第七批已发布于 [41a5df193447fd8d4e73c72265beb73a39cf6fb4](https://github.com/ACACIA0047/research-atlas-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4)。第八批新增负定支撑匹配预算、精确限制秩、Coble 共同极化排序、余维三固定中心局部迹四篇证明；未增加数值例子或计算脚本。全部历史证明与并行贡献保留。
+第七批已发布于 [41a5df193447fd8d4e73c72265beb73a39cf6fb4](https://github.com/TheorySwampland/research-atlas-cache/commit/41a5df193447fd8d4e73c72265beb73a39cf6fb4)。第八批新增负定支撑匹配预算、精确限制秩、Coble 共同极化排序、余维三固定中心局部迹四篇证明；未增加数值例子或计算脚本。全部历史证明与并行贡献保留。
 
-第八批已发布于 [9f39128fbd7b0e19243e684234d658e0bf081d9b](https://github.com/ACACIA0047/research-atlas-cache/commit/9f39128fbd7b0e19243e684234d658e0bf081d9b)。第九批新增各向同性法丛的完整纤维预算、全部分歧类型的双覆盖端帽界、分歧接触向量与实际投影极化、非不变切向超额与有限 Tor 四篇证明。未新增算例或算术脚本，历史正文与并行稿保持原样。
+第八批已发布于 [9f39128fbd7b0e19243e684234d658e0bf081d9b](https://github.com/TheorySwampland/research-atlas-cache/commit/9f39128fbd7b0e19243e684234d658e0bf081d9b)。第九批新增各向同性法丛的完整纤维预算、全部分歧类型的双覆盖端帽界、分歧接触向量与实际投影极化、非不变切向超额与有限 Tor 四篇证明。未新增算例或算术脚本，历史正文与并行稿保持原样。
 
 
-第九批已发布于 [042bb5a148a190f4d1f36c4ae48af147f4dbe0d5](https://github.com/ACACIA0047/research-atlas-cache/commit/042bb5a148a190f4d1f36c4ae48af147f4dbe0d5)。第十批继续同一尝试，没有新增算例、数值实验或算术脚本。
+第九批已发布于 [042bb5a148a190f4d1f36c4ae48af147f4dbe0d5](https://github.com/TheorySwampland/research-atlas-cache/commit/042bb5a148a190f4d1f36c4ae48af147f4dbe0d5)。第十批继续同一尝试，没有新增算例、数值实验或算术脚本。
 
-第十批已发布于 [4c43a42ab6612c763045dd576a772baa3cc99fb9](https://github.com/ACACIA0047/research-atlas-cache/commit/4c43a42ab6612c763045dd576a772baa3cc99fb9)。第十一批继续同一尝试，新增下列四篇探索性证明。仅在否定不成立的推广所必需处给出实际几何构造，没有新增数值实验或算术脚本。
+第十批已发布于 [4c43a42ab6612c763045dd576a772baa3cc99fb9](https://github.com/TheorySwampland/research-atlas-cache/commit/4c43a42ab6612c763045dd576a772baa3cc99fb9)。第十一批继续同一尝试，新增下列四篇探索性证明。仅在否定不成立的推广所必需处给出实际几何构造，没有新增数值实验或算术脚本。
 
 ## 结果入口
 

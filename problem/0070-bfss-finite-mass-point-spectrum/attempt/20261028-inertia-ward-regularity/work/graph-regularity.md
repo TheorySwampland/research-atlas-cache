@@ -134,7 +134,7 @@ No derivative of the fermion matrix and no commutation with it is used. Its full
 
 ## Removing the radius-moment premise
 
-The preceding [original-form Hardy globalization](https://github.com/ACACIA0047/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/endpoint-hardy.md) already proves, with $m_0=\sigma^{-1/2}$,
+The preceding [original-form Hardy globalization](https://github.com/TheorySwampland/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/endpoint-hardy.md) already proves, with $m_0=\sigma^{-1/2}$,
 
 $$
 \|\nabla(m_0u)\|^2
@@ -202,7 +202,7 @@ $$
 
 Equations (10), (14) and (15) prove (4) on the core.
 
-The canonical [problem statement](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/input/70-bfss-finite-mass-point-spectrum.md) defines the actual Hamiltonian as the self-adjoint closure on compact smooth gauge-invariant vectors. Thus this is an operator core, not merely a form core. If $u_j\to u$ in its graph norm, then $q_{L_n}[u_j-u_k]\le\|L_n(u_j-u_k)\|\|u_j-u_k\|\to0$. Applying (4) and (14) to differences shows that $\Delta(mu_j)$ and $\mathscr V_nmu_j$ are Cauchy. Distributional limits identify the first with $\Delta(mu)$; closedness of multiplication identifies the second. This proves (4) on the entire original operator domain. It also proves that $m$ preserves that domain. No boundary condition at the reducible cone is added.
+The canonical [problem statement](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/input/70-bfss-finite-mass-point-spectrum.md) defines the actual Hamiltonian as the self-adjoint closure on compact smooth gauge-invariant vectors. Thus this is an operator core, not merely a form core. If $u_j\to u$ in its graph norm, then $q_{L_n}[u_j-u_k]\le\|L_n(u_j-u_k)\|\|u_j-u_k\|\to0$. Applying (4) and (14) to differences shows that $\Delta(mu_j)$ and $\mathscr V_nmu_j$ are Cauchy. Distributional limits identify the first with $\Delta(mu)$; closedness of multiplication identifies the second. This proves (4) on the entire original operator domain. It also proves that $m$ preserves that domain. No boundary condition at the reducible cone is added.
 
 ## The explicit second-reciprocal weight
 
@@ -260,7 +260,7 @@ $$
 
 All source correlations remain. The third hypothesis can be supplied by $E_0=AG$ when only the first two bounds are known.
 
-For the actual compact soft projection $P_{n,\tau}$, the [pinned hard-energy source](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) proves
+For the actual compact soft projection $P_{n,\tau}$, the [pinned hard-energy source](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) proves
 
 $$
 \|H_nP_{n,\tau}\|\le C\tau/R_n^2,
@@ -352,7 +352,7 @@ Consequently $\|D\mathcal A_y\|_{\rm op}\le4n/g_n$. The version of (23) for this
 
 ## A graph endpoint for the Jordan defect
 
-The preceding [Jordan theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/jordan-defect.md) proves $g_n\le2^{19}\sqrt{J_n}$ for $n\ge32$. Define
+The preceding [Jordan theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint/work/jordan-defect.md) proves $g_n\le2^{19}\sqrt{J_n}$ for $n\ge32$. Define
 
 $$
 \Delta_n^{(2)}=

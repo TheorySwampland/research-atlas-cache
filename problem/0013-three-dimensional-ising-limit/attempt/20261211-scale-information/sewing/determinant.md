@@ -17,7 +17,7 @@ $$
              \lim_{R\to\infty}\det K_R^*=0 .
          \qquad}                                                    \tag{1}
 $$
-左边含[原题全部量词](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。右边只有**一个整数极限、一张确定的指数权和两枚线性泛函**。可用 $\det K_R^*/(\operatorname{Tr} K_R^*)^2$ 代替，因迹有统一正下界及有限上界。证明中也可让每个小胞的镜像差单独换号，允许依赖 $R$ 任意预先指定。
+左边含[原题全部量词](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。右边只有**一个整数极限、一张确定的指数权和两枚线性泛函**。可用 $\det K_R^*/(\operatorname{Tr} K_R^*)^2$ 代替，因迹有统一正下界及有限上界。证明中也可让每个小胞的镜像差单独换号，允许依赖 $R$ 任意预先指定。
 
 ## 固定一次窗表
 

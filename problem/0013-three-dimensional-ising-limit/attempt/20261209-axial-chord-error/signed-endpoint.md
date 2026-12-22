@@ -14,7 +14,7 @@ $$
 \boxed{\quad [E(N)]_+=o(\log\log N)\quad\Longrightarrow\quad p_*<3/2.\quad} \tag{1}
 $$
 
-因此可由严格幂分支的四点下界取非高斯子列。这里完全允许不同时段的 $c_n$ 抵消，也未要求确定所有子列的协方差。12 月 3 日稿式 (5) 是原格上的上极限振幅下界，在那份手稿中无须全高斯假设。其式 (1) 在全高斯反设下约束每个大截止前的最高振幅，量词更强。此处及下文使用这些研究稿时保留其独立复核状态。[12 月 3 日原稿式 (1)、(5)](https://github.com/ACACIA0047/ising-model-cache/blob/6408d72c42269158bdd7d25655bf110831688e7c/research/critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md) · [严格幂分支的分离四窗](../20261205-four-source-bubble/four-point.md)
+因此可由严格幂分支的四点下界取非高斯子列。这里完全允许不同时段的 $c_n$ 抵消，也未要求确定所有子列的协方差。12 月 3 日稿式 (5) 是原格上的上极限振幅下界，在那份手稿中无须全高斯假设。其式 (1) 在全高斯反设下约束每个大截止前的最高振幅，量词更强。此处及下文使用这些研究稿时保留其独立复核状态。[12 月 3 日原稿式 (1)、(5)](https://github.com/TheorySwampland/ising-model-cache/blob/6408d72c42269158bdd7d25655bf110831688e7c/research/critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md) · [严格幂分支的分离四窗](../20261205-four-source-bubble/four-point.md)
 
 ## 精确的带号边界项
 
@@ -62,7 +62,7 @@ $$
  \ \ge c\log T . \tag{5}
 $$
 
-无须事先知道空间指数，也可将积分理解为 $\liminf_{U\to\infty}t\int_t^U F(s)\,ds/s^2$。事实上取 $p=p_*$ 时 $\limsup V_p(U)/U=0$，这是 $f$ 单调及下指数定义的直接结果。所以该下极限为 $C_{p_*}+K V_{p_*}(t)+O((1+t)^2e^{-t})$。只要左侧的正部在一列 $T$ 上是 $o(\log T)$，(5) 的逆否命题即交付非高斯子列。这个检验容许窗内以及不同截止的代数和再次抵消。[原磁振幅的幂窗下界 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/power-interval-magnetic-peak.md)
+无须事先知道空间指数，也可将积分理解为 $\liminf_{U\to\infty}t\int_t^U F(s)\,ds/s^2$。事实上取 $p=p_*$ 时 $\limsup V_p(U)/U=0$，这是 $f$ 单调及下指数定义的直接结果。所以该下极限为 $C_{p_*}+K V_{p_*}(t)+O((1+t)^2e^{-t})$。只要左侧的正部在一列 $T$ 上是 $o(\log T)$，(5) 的逆否命题即交付非高斯子列。这个检验容许窗内以及不同截止的代数和再次抵消。[原磁振幅的幂窗下界 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/power-interval-magnetic-peak.md)
 
 ## 与两份带号三距离结果的对齐
 
@@ -72,7 +72,7 @@ $$
  E(N)=\sum_{j=1}^{N-1}\log(1+1/j)S_j-(\log N)S_N . \tag{6}
 $$
 
-旧稿从 $n=1$ 起算 $S_N$，增加的常数 $c_1$ 在 (6) 的两项中精确相消。旧稿用 $S_N$ 的普通收敛判断协方差唯一性。此处的 $E(N)$ 衡量末值与其历史对数平均的差。结论 (1) 使用 (2) 的有号边界项即可。[同尺度旧稿式 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)
+旧稿从 $n=1$ 起算 $S_N$，增加的常数 $c_1$ 在 (6) 的两项中精确相消。旧稿用 $S_N$ 的普通收敛判断协方差唯一性。此处的 $E(N)$ 衡量末值与其历史对数平均的差。结论 (1) 使用 (2) 的有号边界项即可。[同尺度旧稿式 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)
 
 另有一份旧稿取 $n,n^2,n^3$。两种观测在原尺度有如下有限区间关系。把 (2) 分别在 $[T,2T]$ 和 $[T,3T]$ 积分，得
 
@@ -83,4 +83,4 @@ $$
        +O((1+T)^2e^{-T}). \tag{7}
 $$
 
-两项权的总质量为一。接用仓内全尺度 $q(n)\asymp\chi_n/n^3$，原轴谱给 $|f'|\le C$，所以 $V_p(T)=\log q(\lfloor e^T\rfloor)+pT+O(1)$。在 $T=\log n$，(7) 右侧等于 $K\log [q(n)^5/(q(n^2)q(n^3))]^{1/3}+O(1)$。这里写的是精确临界原点值，旧稿用近临界有限自由盒读取这些值，另行控制了替换误差。式 (7) 对**平均后的带号**观测成立，不能据此用一个 $n,n^2,n^3$ 的读数上盖同一截止 $E(n)$。[幂尺度带号读数](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/signed-three-radius.md) · [全尺度磁化率与轴两点 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+两项权的总质量为一。接用仓内全尺度 $q(n)\asymp\chi_n/n^3$，原轴谱给 $|f'|\le C$，所以 $V_p(T)=\log q(\lfloor e^T\rfloor)+pT+O(1)$。在 $T=\log n$，(7) 右侧等于 $K\log [q(n)^5/(q(n^2)q(n^3))]^{1/3}+O(1)$。这里写的是精确临界原点值，旧稿用近临界有限自由盒读取这些值，另行控制了替换误差。式 (7) 对**平均后的带号**观测成立，不能据此用一个 $n,n^2,n^3$ 的读数上盖同一截止 $E(n)$。[幂尺度带号读数](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/signed-three-radius.md) · [全尺度磁化率与轴两点 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)

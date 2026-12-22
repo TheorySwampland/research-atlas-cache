@@ -13,7 +13,7 @@
  \le\frac45\left(\frac{\pi^4}{5760}\right)^{1/4}.
  \quad}                                                        \tag{1}
 \]
-[第一单元的原估计](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/cumulative-fredholm-upper-41.md) 在 $h=6a$ 时给 $6\pi a^{5/4}/30^{1/4}$。本稿改进常数，保持全整数秩和全部四个物理系数。思想是以电势近共振的频率来改变两个辅助特征值圈的半径。该改变能单独压制协方差产生的最坏正实部。
+[第一单元的原估计](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/7e217b75d228674f55c8ca08fc08243a9a9679dd/research/n4-sym-index-dressed-entropy/work/cumulative-fredholm-upper-41.md) 在 $h=6a$ 时给 $6\pi a^{5/4}/30^{1/4}$。本稿改进常数，保持全整数秩和全部四个物理系数。思想是以电势近共振的频率来改变两个辅助特征值圈的半径。该改变能单独压制协方差产生的最坏正实部。
 
 ## 固定高度的精确还原
 

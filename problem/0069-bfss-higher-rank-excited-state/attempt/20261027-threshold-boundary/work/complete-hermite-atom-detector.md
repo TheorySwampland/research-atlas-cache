@@ -26,7 +26,7 @@ For the real symmetric gamma representation and color normalization verified in 
 
 is a valid deliberately coarse bound. The constant is proved in the companion note, not inferred from a vacuum expectation.
 
-The substantive inherited input is equation (3) of [SU(3) exclusion of zero accumulation](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md): for each fixed \(M\ge1\), a finite \(C_M\ge1\) satisfies
+The substantive inherited input is equation (3) of [SU(3) exclusion of zero accumulation](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md): for each fixed \(M\ge1\), a finite \(C_M\ge1\) satisfies
 
 \[
 H\psi=e\psi,\quad0<e\le M

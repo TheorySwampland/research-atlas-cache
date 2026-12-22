@@ -228,6 +228,6 @@ $$
 在本目录运行 `uv run python -B check.py`。程序对三角形、带一条对角线的四边形、六边形作有理数精确比较。逐边独立求和零、正偶、奇三种物理重数，再按第一色奇偶约束对鬼边求和。自旋侧单独枚举。测试包括不均匀场、零场站、重标与所有删除标记集。六边形上检验 (12) 的全部 $720$ 种六标排列及同一组单段质量比较。程序只检验有限图代数，不涉及可选壳数或热力学极限。
 
 [ng]: ../../20261211-critical-magnetic-path/paper/field.tex
-[positive]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/positive-field-magnetic-connection.md
-[thermal]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-thermal-crossover/work/free-cube-turn.md
+[positive]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/positive-field-magnetic-connection.md
+[thermal]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-thermal-crossover/work/free-cube-turn.md
 [Raoufi]: https://arxiv.org/abs/1710.07608

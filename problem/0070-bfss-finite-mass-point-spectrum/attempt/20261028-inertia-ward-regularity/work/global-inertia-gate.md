@@ -112,7 +112,7 @@ $$
 \frac1{2s_n^2}=\frac{h_n^2}{\alpha_n}.
 $$
 
-The full inertia $g_n$ and its zeros are unchanged. The previous [all-rank tail and adaptive theorem](https://github.com/ACACIA0047/research-atlas-cache/tree/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint) give, with $\rho_n=\max\{1,|y|\}$,
+The full inertia $g_n$ and its zeros are unchanged. The previous [all-rank tail and adaptive theorem](https://github.com/TheorySwampland/research-atlas-cache/tree/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint) give, with $\rho_n=\max\{1,|y|\}$,
 
 $$
 \rho_n^2\mathbf1_{\{g_n<t\Gamma_n\}}
@@ -152,7 +152,7 @@ $$
 
 The coefficient in (1) satisfies (12), since $48\cdot2^{14}<2^{20}$ and $d_n^3\le n^6$.
 
-The actual current, hard projections and original source are those of [the pinned hard-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). The Lipschitz Ward form is [the source's family-current form](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md), equation (6). These source-repository references remain pinned at 104716666422a5bb310d009b335baf713fea58a5.
+The actual current, hard projections and original source are those of [the pinned hard-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). The Lipschitz Ward form is [the source's family-current form](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md), equation (6). These source-repository references remain pinned at 104716666422a5bb310d009b335baf713fea58a5.
 
 ## The logarithmic partition and its derivative
 

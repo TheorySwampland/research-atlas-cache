@@ -23,7 +23,7 @@ R_0(E)=(Q_0HQ_0-E)^{-1}.
 F_Eu=(K_0-E+W_E)u=s_0,\qquad u=I_0^*\Psi_{\rm ext}.
 \tag{2}
 \]
-这里明确使用原 [global exterior Feshbach](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/global-exterior-feshbach.md) (6) 的裸有限窗识别：\(I_0=\tau J_{\rm cov}\Pi(\Pi J_{\rm cov}^*\tau^2J_{\rm cov}\Pi)^{-1/2}\)。它没有另带一个未写出的 retained 正常形酉变换；所有提取、PM 图及后面的 \(D=V_1-I_0\) 均使用此同一坐标。
+这里明确使用原 [global exterior Feshbach](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/global-exterior-feshbach.md) (6) 的裸有限窗识别：\(I_0=\tau J_{\rm cov}\Pi(\Pi J_{\rm cov}^*\tau^2J_{\rm cov}\Pi)^{-1/2}\)。它没有另带一个未写出的 retained 正常形酉变换；所有提取、PM 图及后面的 \(D=V_1-I_0\) 均使用此同一坐标。
 
 \(s_0\) 包含原物理内截断和完整补空间消元后的尾。记
 \[
@@ -71,7 +71,7 @@ V_1=J\mathcal U^*T\Pi N,
 K(r)=r^{1/4},\qquad \Lambda_B(r)=\Lambda_C(r)=r^{3/4}.
 \tag{7}
 \]
-[global ground column](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-global-ground-column.md) 的 GGC11–GGC13 是一套全局 moving-symbol／proper-kernel 构造。此处将最后的 ground 输入换成完整 \(\Pi\)，不引入连续响应旋转。完整窗口的任意固定阶 child 词界支付 moving cutoff、其实际导数和有限 Gram；ground 有限矩所要求的 \(\alpha>8/9\) 因而不适用于这里。
+[global ground column](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-global-ground-column.md) 的 GGC11–GGC13 是一套全局 moving-symbol／proper-kernel 构造。此处将最后的 ground 输入换成完整 \(\Pi\)，不引入连续响应旋转。完整窗口的任意固定阶 child 词界支付 moving cutoff、其实际导数和有限 Gram；ground 有限矩所要求的 \(\alpha>8/9\) 因而不适用于这里。
 
 四个递归比率为 \(r^{-3/4},r^{-5/4},r^{-1/2},r^{-1}\)。固定深度 256 的 bounded graph／Gram 余项为 \(O(r^{-124})\)，固定 Taylor 阶数与 proper-kernel 尾按所需源阶数一次选定。所有窗口词均以算子范数估计，没有维数或能级间距因子。正常形的合法全局 cutoff flow 原样保留；下文只在受 cap 的输入上估计其与恒等的差。
 
@@ -79,7 +79,7 @@ K(r)=r^{1/4},\qquad \Lambda_B(r)=\Lambda_C(r)=r^{3/4}.
 
 令 \(D=V_1-I_0\)。不能从有限源 polar jet 推断 \(D\) 在任意中心频率上小。对其完整输入作 proper 中心 cap 后，可以直接估计真实坐标变换。
 
-[normal chart transfer](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-normal-chart-transfer.md) 的 (2)–(5) 使用 \((mJ+K_e)^{-1}\)。在 \(|B|\lesssim K\)、\(K/m\ll1\) 上，该逆的收敛 Neumann 展开和隐函数方程的 \(cm\) 下界给统一导数界；不将其中的固定 \(O_K\) 直接当成移动尺度结论。
+[normal chart transfer](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-normal-chart-transfer.md) 的 (2)–(5) 使用 \((mJ+K_e)^{-1}\)。在 \(|B|\lesssim K\)、\(K/m\ll1\) 上，该逆的收敛 Neumann 展开和隐函数方程的 \(cm\) 下界给统一导数界；不将其中的固定 \(O_K\) 直接当成移动尺度结论。
 
 以 \(t=\sqrt m\,z\) 表示规范化 fast 变量，实际位移满足
 \[
@@ -99,7 +99,7 @@ Clifford gauge rotation 为 \(O(Km^{-5/2}|t|)\)。半密度由同一个 Jacobian
 | leading fast graph \(m^{-2}p\) | \(r^{-5/4}\) |
 | 正常形纯中心生成元 \(m^{-2}p_C\) | \(r^{-5/4}\) |
 
-旧 covariant fast 线与新 quadratic fast 线也不能等同。两者在 commuting child tuple 上一致；[covariant fast moment](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/covariant-fast-moment.md) 的 Banach 值二阶／commutator-ideal 论证给其有限 oscillator 图差 \(O(K^2m^{-2})\)。对同一个 scalar section 取正 overlap 固定相位。旧 conic cutoff 与新 sublinear cutoff 的差，则由完整 \(\Pi\) 的任意固定阶尾支付。
+旧 covariant fast 线与新 quadratic fast 线也不能等同。两者在 commuting child tuple 上一致；[covariant fast moment](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/covariant-fast-moment.md) 的 Banach 值二阶／commutator-ideal 论证给其有限 oscillator 图差 \(O(K^2m^{-2})\)。对同一个 scalar section 取正 overlap 固定相位。旧 conic cutoff 与新 sublinear cutoff 的差，则由完整 \(\Pi\) 的任意固定阶尾支付。
 
 每个固定普通中心交换子另增一幂 \(r^{-1}\)。这些导数先在几何系数空间定义，再限制到原物理扇区；不要求单个中心导数保持普通旋转标签。
 

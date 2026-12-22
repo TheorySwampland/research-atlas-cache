@@ -4,7 +4,7 @@
 
 ## 判据
 
-固定一枚环带概率密度 $\psi$。下列两项同时成立即给[完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。选同一个 $\epsilon\in\{1,-1\}$。对每一枚实际切线 $X$，
+固定一枚环带概率密度 $\psi$。下列两项同时成立即给[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。选同一个 $\epsilon\in\{1,-1\}$。对每一枚实际切线 $X$，
 
 * 近端要求任意模板 $T$、任意有界开方片有限并 $D$ 和支在 $\overline D$ 外的光滑面概率密度 $f$ 都有
 $$

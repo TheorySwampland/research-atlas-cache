@@ -1,6 +1,6 @@
 # A Frobenius obstruction to unbounded birational models
 
-2026-12-11, atlas-56. Proposed deduction for Atlas #56, awaiting independent review. The last section gives ordinary model finiteness in rank two if the primitive walls along one infinite marked end have bounded second Chern degree. A separate application rules out geometric realization of the [old numerical rank-two fan](https://github.com/ACACIA0047/calabi-yau-threefold/blob/e8ffd931aa981a45a9bc7338427097d410af6019/research/calabi-yau-threefold-deformation-finiteness/work/formal-rank-two-fan.md), even with zero topological Euler characteristic. The obstruction uses an actual rational curve. A uniform wall Chern bound on arbitrary infinite ends is open in this argument.
+2026-12-11, atlas-56. Proposed deduction for Atlas #56, awaiting independent review. The last section gives ordinary model finiteness in rank two if the primitive walls along one infinite marked end have bounded second Chern degree. A separate application rules out geometric realization of the [old numerical rank-two fan](https://github.com/TheorySwampland/calabi-yau-threefold/blob/e8ffd931aa981a45a9bc7338427097d410af6019/research/calabi-yau-threefold-deformation-finiteness/work/formal-rank-two-fan.md), even with zero topological Euler characteristic. The obstruction uses an actual rational curve. A uniform wall Chern bound on arbitrary infinite ends is open in this argument.
 
 ## Criterion
 
@@ -130,7 +130,7 @@ for large \(j\). On the other hand \(A^2v\) and \(Av^2\) for \(x^2y\) are strict
 
 ## Application to the formal fan
 
-Use the precise lattice data of the [formal fan](https://github.com/ACACIA0047/calabi-yau-threefold/blob/e8ffd931aa981a45a9bc7338427097d410af6019/research/calabi-yau-threefold-deformation-finiteness/work/formal-rank-two-fan.md). Suppose a smooth projective chain realizes the marked chambers and numerical forms, with successive walls given by actual flops. In the local chamber coordinates \((u,w)\), write
+Use the precise lattice data of the [formal fan](https://github.com/TheorySwampland/calabi-yau-threefold/blob/e8ffd931aa981a45a9bc7338427097d410af6019/research/calabi-yau-threefold-deformation-finiteness/work/formal-rank-two-fan.md). Suppose a smooth projective chain realizes the marked chambers and numerical forms, with successive walls given by actual flops. In the local chamber coordinates \((u,w)\), write
 \[
 T=\begin{pmatrix}0&-1\\1&3\end{pmatrix},\quad
 \lambda=(3+\sqrt5)/2,\quad

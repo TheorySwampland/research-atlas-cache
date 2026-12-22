@@ -10,7 +10,7 @@ The resulting finite chamber neighborhood gives actual members of the prescribed
 
 ## Source and version
 
-The reference is frozen at commit `535f63be490220aa2c32d32dcb444323f30d7892` of `ACACIA0047/calabi-yau-threefold`. The relevant inherited documents in `research/calabi-yau-threefold-deformation-finiteness/work/` are:
+The reference is frozen at commit `535f63be490220aa2c32d32dcb444323f30d7892` of `TheorySwampland/calabi-yau-threefold`. The relevant inherited documents in `research/calabi-yau-threefold-deformation-finiteness/work/` are:
 
 * `general-chern-chamber-selection.md`, especially “Removing the relative numerical kernel,” “Relative cone and movable lift,” and “Constructing the absolute neighborhood”;
 * `general-exceptional-selection.md`, whose October 27 scope correction is retained;

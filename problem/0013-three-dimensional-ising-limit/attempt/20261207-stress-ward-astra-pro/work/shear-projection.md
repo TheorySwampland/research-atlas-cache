@@ -4,7 +4,7 @@
 
 ## 保留原格通量
 
-写 \(d_x^q=\sigma_{x-e_q}-\sigma_{x+e_q}\)。原态 Wick 展开中的全部双线性项为 \(A d_x^q\sigma_x+B d_x^q\sum_{i\ne q}(\sigma_{x+e_i}+\sigma_{x-e_i})\)，其中 \(A,B\) 是原条件方差归一化得分的固定系数，各方向相同。可直接从[原展开 (3)](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)取得：将得分写成 \(d_x^q[p_x H(c)+K(c)]\)，\(H,K\) 分别为
+写 \(d_x^q=\sigma_{x-e_q}-\sigma_{x+e_q}\)。原态 Wick 展开中的全部双线性项为 \(A d_x^q\sigma_x+B d_x^q\sum_{i\ne q}(\sigma_{x+e_i}+\sigma_{x-e_i})\)，其中 \(A,B\) 是原条件方差归一化得分的固定系数，各方向相同。可直接从[原展开 (3)](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/exact-spin-ward-contact.md)取得：将得分写成 \(d_x^q[p_x H(c)+K(c)]\)，\(H,K\) 分别为
 \[
  H=(1+C^4)/2+(C^2S^2/2)e_2+(S^4/2)e_4,\qquad
  K=-(C^3S/2)e_1-(CS^3/2)e_3 .
@@ -33,7 +33,7 @@
  \sum_{x,i,q}D_{i,a}^+v_q(ax)\operatorname{Cov}(T_i^q(x),F_fF_g).
  \tag{2}
 \]
-正号来自后向散度的分部求和；\(Q(x-e_q)-Q(x+e_q)\) 对应 \(Q(x)+Q(x+e_q)\) 的前向应变权。这一表达式无需近似移动任何格点。按[原紧支通量](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/compact-shear-source-contact.md)的取向给出 (1)；[先前的无迹通量](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/compact-trace-free-ward-flux.md)已经用离散旋度消过迹。
+正号来自后向散度的分部求和；\(Q(x-e_q)-Q(x+e_q)\) 对应 \(Q(x)+Q(x+e_q)\) 的前向应变权。这一表达式无需近似移动任何格点。按[原紧支通量](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/compact-shear-source-contact.md)的取向给出 (1)；[先前的无迹通量](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/compact-trace-free-ward-flux.md)已经用离散旋度消过迹。
 
 ## 一次反射给一条磁腿一个格距
 

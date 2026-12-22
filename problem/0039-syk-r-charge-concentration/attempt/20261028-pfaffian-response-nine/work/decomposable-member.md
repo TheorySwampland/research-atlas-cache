@@ -82,11 +82,11 @@ X_\Omega=\ker\left[
 ## 2. Inherited actual inputs
 
 The reference snapshot is
-`ACACIA0047/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
+`TheorySwampland/syk-r-concentration@41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`.
 
-The [adjacent-primitive theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
+The [adjacent-primitive theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
 puts the complete raw kernel in the summed positive body ideal. Together
-with the [quadratic rank-at-most-two classification](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md),
+with the [quadratic rank-at-most-two classification](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md),
 this implies that every nonzero raw coefficient $\gamma$ satisfies
 
 \[

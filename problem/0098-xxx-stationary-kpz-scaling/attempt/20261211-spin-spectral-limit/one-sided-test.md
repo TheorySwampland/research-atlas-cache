@@ -165,7 +165,7 @@ $\mathcal L$ 的谱定理和 Cauchy–Schwarz 遂给
 
 ## 对平均自旋流的估计
 
-重给 [旧 Dirichlet 引理](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/current-source-dirichlet.md) 的有限包版本。对任意 $b\ge1$、正整数 $n$ 和有限支向量 $h$，令 $\Theta=\theta_{b,0}$，
+重给 [旧 Dirichlet 引理](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/current-source-dirichlet.md) 的有限包版本。对任意 $b\ge1$、正整数 $n$ 和有限支向量 $h$，令 $\Theta=\theta_{b,0}$，
 \[
  \boxed{\displaystyle
  \left\|\frac1n\sum_{m=0}^{n-1}\Theta^{-m}\sum_x h_xj_x\right\|_2^2
@@ -235,7 +235,7 @@ $\mathcal L$ 的谱定理和 Cauchy–Schwarz 遂给
 
 ## 载体构造的证明
 
-以下对每个有限标签分别取热力学极限，无需随标签统一的收敛速率。与[旧边界代数](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-algebra.md)相比，可直接用辅助矩阵代数的有限步单射性证明吸收。
+以下对每个有限标签分别取热力学极限，无需随标签统一的收敛速率。与[旧边界代数](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-algebra.md)相比，可直接用辅助矩阵代数的有限步单射性证明吸收。
 
 **吸收。** 对单独的辅助矩阵 $Z$ 考虑共轭 $U^\dagger (I\otimes Z)U$。迭代 $2s$ 个物理站后，取归一辅助迹的线性映射从 $\operatorname{End}(V_s)$ 到物理算子是单射。事实上，对任一物理单点测试 $p$，对偶向量的递推为 $X\mapsto\operatorname{tr}_p[U(p\otimes X)U^\dagger]$，从辅助恒等矩阵起步。记 $\sigma_+=(\sigma^x+i\sigma^y)/2$，$J_+=J^x+iJ^y$，由 $2\times2$ 乘法有
 \[

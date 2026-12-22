@@ -1,6 +1,6 @@
 # 逐层调节时哪些磁量保有原格比较
 
-2026-12-07。Owner 提出，每次调整模型再粗粒化都应保留短程结构。原开路可以走过许多格。把这条路的两个端点当作下一层能独立控制的相互作用，需要知道消去内部后实际留下的边界权。[启动时的排序](../CHECKPOINT.md) · [局域信息与普适类](../../../../../../Topic/ising-model-cache/sidecar/locality-and-universality.md) · [受控近似重整化](../../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)
+2026-12-07。Owner 提出，每次调整模型再粗粒化都应保留短程结构。原开路可以走过许多格。把这条路的两个端点当作下一层能独立控制的相互作用，需要知道消去内部后实际留下的边界权。[启动时的排序](../CHECKPOINT.md) · [局域信息与普适类](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/archive/short-range-transport.v1.zh.md) · [受控近似重整化](../../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)
 
 ## 两种保留四分之三的规则
 

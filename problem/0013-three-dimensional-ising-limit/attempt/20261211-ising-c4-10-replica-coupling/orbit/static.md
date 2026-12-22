@@ -25,7 +25,7 @@ $$
          (2r)^{-d/2}v_{r,x}=u_r^x ,
                                                                     \tag{2}
 $$
-其中 $u_r^x$ 为正高度磁点的面预测。于是对每条实际切线检验 (1)，可由[正高度点 (3)–(4)](../../20261211-scale-rigidity/lacunary/pole.md)、[首态选择末节](../../20261211-tangent-uniqueness/shell/ground/selection.md#回到全律与反向)及所引 07 排慢漂移与换单位论证推出完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。逆向由同稿的尺度律共形提升及刚体转动得到。共同模型、全正实格距及混合矩口径见[入口](../ATTEMPT.md)。不要求原格有纯幂单位。
+其中 $u_r^x$ 为正高度磁点的面预测。于是对每条实际切线检验 (1)，可由[正高度点 (3)–(4)](../../20261211-scale-rigidity/lacunary/pole.md)、[首态选择末节](../../20261211-tangent-uniqueness/shell/ground/selection.md#回到全律与反向)及所引 07 排慢漂移与换单位论证推出完整 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)。逆向由同稿的尺度律共形提升及刚体转动得到。共同模型、全正实格距及混合矩口径见[入口](../ATTEMPT.md)。不要求原格有纯幂单位。
 
 ## 零时刻的两个核
 

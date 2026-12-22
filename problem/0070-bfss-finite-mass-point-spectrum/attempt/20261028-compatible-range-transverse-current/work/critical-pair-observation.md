@@ -84,7 +84,7 @@ Because $\log(4\sigma/D_{ij})\ge\log4>1$, (5) also implies (3)--(4) with $16$ re
 
 ## The weighted kinetic input
 
-The normalization in (1) is pinned to [the original unit](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding [all-radius observation](https://github.com/ACACIA0047/research-atlas-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/all-radius-commuting-pairs.md) uses the same physical form, potential bound, and source convention.
+The normalization in (1) is pinned to [the original unit](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding [all-radius observation](https://github.com/TheorySwampland/research-atlas-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/all-radius-commuting-pairs.md) uses the same physical form, potential bound, and source convention.
 
 For completeness, set $m=\sigma^{-1/2}$ and $\widetilde m=(1-\sigma^{-1})^{1/2}$. Their squared gradient sum is
 
@@ -273,7 +273,7 @@ $$
 
 Thus $\delta_N=o(N^{-3/4})$ is sufficient. This uses absolute integrability of the removed current. It does not apply a sharp multiplier to $\eta$, assign a new residual to it, or assert a Ward flux estimate for that multiplier.
 
-The pinned source already has stronger dynamical removal results for complete fixed small-rank currents; see its [rank-two energy-column theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-two-curvature-energy-column.md) and [fixed-rank regularized-square theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md). Equation (17) is not advertised as the first removal of rank-two leaves. Its new content is the original-form critical reciprocal-pair estimate and its geometric, all-radius scope; the companion [hard-current note](hard-current-dynamics.md) keeps the existing dynamical results distinct.
+The pinned source already has stronger dynamical removal results for complete fixed small-rank currents; see its [rank-two energy-column theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-two-curvature-energy-column.md) and [fixed-rank regularized-square theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md). Equation (17) is not advertised as the first removal of rank-two leaves. Its new content is the original-form critical reciprocal-pair estimate and its geometric, all-radius scope; the companion [hard-current note](hard-current-dynamics.md) keeps the existing dynamical results distinct.
 
 ## Rotation and domain boundary
 

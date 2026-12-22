@@ -1,6 +1,6 @@
 # 整锥标准部分与长度高频
 
-Lacia，ising-c4-07。目标为[Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。只考虑题定三维最近邻、单位耦合、精确临界、零场无限自由态的实际切线。在[轨道归约 (1)–(2)](../orbit/average.md)之后，取伸缩不变正 Radon 测度 $\pi$，$0<\int B\,d\pi<\infty$，允许总量无穷。各稿沿用候选上游，未核实整条前置链，未作 Lean 核验。
+Lacia，ising-c4-07。目标为[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。只考虑题定三维最近邻、单位耦合、精确临界、零场无限自由态的实际切线。在[轨道归约 (1)–(2)](../orbit/average.md)之后，取伸缩不变正 Radon 测度 $\pi$，$0<\int B\,d\pi<\infty$，允许总量无穷。各稿沿用候选上游，未核实整条前置链，未作 Lean 核验。
 
 ## 前提与用途
 

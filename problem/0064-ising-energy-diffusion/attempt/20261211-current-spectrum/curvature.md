@@ -73,7 +73,7 @@ $$
 \Gamma_2(F)=\left\langle F,\frac12P_0+\sum_{r\ge1}P_r\right\rangle .
 $$
 
-右侧只按系数配对，实际只有有限项。与[旧稿的相对电流接触恒等式](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/relative-current-contact.md)相同，保留 $P_0/2$ 至关重要。这里换用 $q$ 和 $b$ 以简化远隔区的正交性。
+右侧只按系数配对，实际只有有限项。与[旧稿的相对电流接触恒等式](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/relative-current-contact.md)相同，保留 $P_0/2$ 至关重要。这里换用 $q$ 和 $b$ 以简化远隔区的正交性。
 
 取实函数 $\phi\in C_c^\infty([0,\infty))$，近零为 $1$。设 $a_r=\phi(r/R)$，$D_-a_r=a_{r-1}-a_r$，$D_+a_r=a_{r+1}-a_r$。令
 
@@ -113,7 +113,7 @@ $$
 
 在固定 $t,\phi$ 下对局域 $d$ 取下确界，残差平方的下确界为 $w$。这由 $\overline{\operatorname{ran}\delta}=(\ker L)^\perp$ 及局域核性质得到，也可由下一节的显式截断得到。再在 $H^1(0,\infty)$ 中以此类 $\phi$ 逼近 $e^{-x}$，两积分都趋于 $1/2$。例如在 $[0,\epsilon]$ 上取 $1$，在 $[\epsilon,2\epsilon]$ 内光滑过渡，远处另作光滑截断。最后对 $t>0$ 优化即得 (1)。当 $w=0$，先对任意固定 $t$ 得到分母 $t\chi^2/2$，再令 $t$ 趋零。
 
-特别地 $\Gamma_2(XX)=g^2$，$\Gamma_2(ZZ)=h^2$，$\Gamma_2(Z)=2h$，$\Gamma_2(X)=\Gamma_2(YY)=\Gamma_2(ZXZ)=0$，$\Gamma_2(q)=3h^2$。由 [旧稿的平衡端点规范](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/balanced-descendant.md)，在至少两字的串上，$C$ 是左端与右端 $Y\leftrightarrow Z$ 交换之差乘 $-g$，交换对 $X$ 取零。单字上 $C=0$。由[左锚规范](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/memory-kernel.md)，$V=i(B^\dagger-B)$，$BXu=2iZYu$，$BYu=-2iZXu$，$BZu=0$。逐字代入得
+特别地 $\Gamma_2(XX)=g^2$，$\Gamma_2(ZZ)=h^2$，$\Gamma_2(Z)=2h$，$\Gamma_2(X)=\Gamma_2(YY)=\Gamma_2(ZXZ)=0$，$\Gamma_2(q)=3h^2$。由 [旧稿的平衡端点规范](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/balanced-descendant.md)，在至少两字的串上，$C$ 是左端与右端 $Y\leftrightarrow Z$ 交换之差乘 $-g$，交换对 $X$ 取零。单字上 $C=0$。由[左锚规范](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/memory-kernel.md)，$V=i(B^\dagger-B)$，$BXu=2iZYu$，$BYu=-2iZXu$，$BZu=0$。逐字代入得
 
 $$
 \begin{array}{ll}

@@ -1,6 +1,6 @@
 # 分次径向缝合的范围
 
-本页单独回答 [cc9f507 的输入 II](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/cc9f50773060efcb7ea2f7845cab4495b26e9ac3/sidecar/regular-exceptional-symmetry/tex/radial.tex) 所引出的分析问题。[三点证明](proof.md)不调用本页任何四点性质。
+本页单独回答 [cc9f507 的输入 II](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/cc9f50773060efcb7ea2f7845cab4495b26e9ac3/sidecar/regular-exceptional-symmetry/tex/radial.tex) 所引出的分析问题。[三点证明](proof.md)不调用本页任何四点性质。
 
 **判读。** 应区分整个物理真空径向 Hilbert 空间 $\mathcal K$、原点处有限能量局域态的闭包 $\overline{\mathcal O}$ 和调和局域态的闭包 $\overline M$。在通常的径向量子化和全部有限范数能量本征态的态算符对应下，双球面论证所需的**积分后**配对可以精确地在 $\overline M$ 中完成，结果落在 $M$。没有必要断言每个未经积分的两插入态都在 $\overline{\mathcal O}$ 中。若额外要求后者，纯点谱完备性或包含相应分次算符的收敛 OPE 能保证这一点，单凭本征空间的代数直和与正性不能保证。
 
@@ -100,7 +100,7 @@ $$
 
 ## 4　带任意旁观态的碰撞面
 
-考虑 [cc9f507 引理 7.1](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/cc9f50773060efcb7ea2f7845cab4495b26e9ac3/sidecar/regular-exceptional-symmetry/tex/collision.tex) 中的两个偶调和流 $A,B$，任意宇称的原点态 $C$ 和外态 $L$ 均调和。十形式取自
+考虑 [cc9f507 引理 7.1](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/cc9f50773060efcb7ea2f7845cab4495b26e9ac3/sidecar/regular-exceptional-symmetry/tex/collision.tex) 中的两个偶调和流 $A,B$，任意宇称的原点态 $C$ 和外态 $L$ 均调和。十形式取自
 
 $$
  c^2\Omega_z\wedge\Omega_w f(-z)g(-w)

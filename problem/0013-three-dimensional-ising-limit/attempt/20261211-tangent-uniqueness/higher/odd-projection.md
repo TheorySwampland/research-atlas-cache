@@ -35,7 +35,7 @@ $$
                 \le C_m e^{-\gamma N(r,R)}.       \tag{3}
 $$
 
-这是在移动内点、移动外点、任意尺度间隔上统一的奇块首项。它只使用全格实际磁矩。$\lambda_I$ 在每个固定内块也可由 Panis 的有源 IIC 读取，见[固定局部投影](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/local-spin-projection.md)。如果 $q$ 以指数 $-p$ 正则变化且 $1\le p<3/2$，所有充分大的二幂都好，(2) 的相对误差至多 $C_m(r/R)^{p+\eta}$，其中 $\eta>0$ 可取充分小。此时 (3) 的相对误差亦有一致正幂。
+这是在移动内点、移动外点、任意尺度间隔上统一的奇块首项。它只使用全格实际磁矩。$\lambda_I$ 在每个固定内块也可由 Panis 的有源 IIC 读取，见[固定局部投影](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/local-spin-projection.md)。如果 $q$ 以指数 $-p$ 正则变化且 $1\le p<3/2$，所有充分大的二幂都好，(2) 的相对误差至多 $C_m(r/R)^{p+\eta}$，其中 $\eta>0$ 可取充分小。此时 (3) 的相对误差亦有一致正幂。
 
 以下先证 (1)，再由 (1) 推出 (3)。核心改动是允许二色电流的两枚完整长分量各自携带多枚外标。
 

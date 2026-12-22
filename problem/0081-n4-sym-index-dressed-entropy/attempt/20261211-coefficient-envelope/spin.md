@@ -10,17 +10,17 @@
        s_+(\alpha)\le (\log 250)\min\{U,U+3\alpha_4\} .
  \qquad}                                                        \tag{1}
 \]
-当 $\alpha_4\ge0$ 且三电荷固定时，(1) 无须随 $\alpha_4$ 增加。负方向由交换两角得到。相较 [第一单元手征界 (15)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/spin-dressing-chiral-bound-30.md)，这里去掉了大角差下的 $U\log\alpha_4$ 增长。
+当 $\alpha_4\ge0$ 且三电荷固定时，(1) 无须随 $\alpha_4$ 增加。负方向由交换两角得到。相较 [第一单元手征界 (15)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/828d71544ae58b10d80b2173f877876fa168d886/research/n4-sym-index-dressed-entropy/work/spin-dressing-chiral-bound-30.md)，这里去掉了大角差下的 $U\log\alpha_4$ 增长。
 
 ## 源与秩
 
-用 [第一单元的 Whittaker 热迹 (1)–(5)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/one-nome-whittaker-trace-31.md) 的有限配对，保留所有频率。先记
+用 [第一单元的 Whittaker 热迹 (1)–(5)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/ef8c5d91eed76ce87325b7bcf44b7c3051938769/research/n4-sym-index-dressed-entropy/work/one-nome-whittaker-trace-31.md) 的有限配对，保留所有频率。先记
 \[
  f_m=\frac{-p^m+h_m}{1-p^m},\qquad
  h_m=\frac{\sum_i x_i^m-\sum_{i<j}(x_ix_j)^m-q^m(1-p^m)}
                       {1-q^m}.
 \]
-字母恒等式使用 $pq=x_1x_2x_3$。第一项 $-p^m/(1-p^m)$ 连同自身的平凡表示扣除把 Haar 变为质量一的 $(p,0)$ 有限 Macdonald 配对。其密度和归一化可见 [仿射分母公式 (1)–(6)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/whittaker-affine-fourier-33.md)。在 [幂和估计](whittaker.md) 的稳定坐标 $v_\lambda$ 中，至多 $N$ 行的自配对为 $(p;p)_{\lambda_N}^{-1}$，来自有限自配对 $\prod_{i<N}(p;p)_{\lambda_i-\lambda_{i+1}}$。不同行型正交，长于 $N$ 的项在 $N$ 变量中为零。这些是代数双线性配对，在严格圆盘中解析延拓。
+字母恒等式使用 $pq=x_1x_2x_3$。第一项 $-p^m/(1-p^m)$ 连同自身的平凡表示扣除把 Haar 变为质量一的 $(p,0)$ 有限 Macdonald 配对。其密度和归一化可见 [仿射分母公式 (1)–(6)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/e2e56788f8c2d8e031502b2306a5cf068c5249b0/research/n4-sym-index-dressed-entropy/work/whittaker-affine-fourier-33.md)。在 [幂和估计](whittaker.md) 的稳定坐标 $v_\lambda$ 中，至多 $N$ 行的自配对为 $(p;p)_{\lambda_N}^{-1}$，来自有限自配对 $\prod_{i<N}(p;p)_{\lambda_i-\lambda_{i+1}}$。不同行型正交，长于 $N$ 的项在 $N$ 变量中为零。这些是代数双线性配对，在严格圆盘中解析延拓。
 
 记 $\nu$ 为频率分拆，$b_m$ 为 $m$ 的重数，$z_\nu=\prod m^{b_m}b_m!$，$k=\sum b_m$，$d=\sum m b_m$，$\mathfrak p_\nu=\prod_m\mathfrak p_m^{b_m}$。以 $w_{\lambda,\nu}$ 为 $\mathfrak p_\nu$ 在稳定坐标上的系数。完整原指标为
 \[
@@ -69,4 +69,4 @@ $|h_m|\le (151/50) R^m$。由 [幂和估计](whittaker.md) (4)，$K_2<84,\ K_3<8
 
 最后在 $|x_i|=R,\ |p|=e^{-\eta}$ 上对任一原 Laurent 系数应用 Cauchy，其中 $0<\eta\le\log2$。题面的格点数因子及 $1+$ 不改变所得非负上界。对 $\alpha_4\ge0$，先固定 $\eta$ 取全秩上极限，再缩窗，最后令 $\eta\downarrow0$，得 $s_+\le U\log250$。交换两角把 $\alpha$ 变为 $(\alpha_1+\alpha_4,\alpha_2+\alpha_4,\alpha_3+\alpha_4,-\alpha_4)$，线性变换只将窗口宽度放大至多两倍。这就证明 (1)。
 
-[角着装比较界](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/spin-pressure-wedge-30.md) 的对应锐常数是 $\pi\sqrt{2/\sqrt3-1}$，小于 $\log250$。本节既不推出与该常数的不相容，也没有证明大角动量时原系数下率非零。
+[角着装比较界](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/828d71544ae58b10d80b2173f877876fa168d886/research/n4-sym-index-dressed-entropy/work/spin-pressure-wedge-30.md) 的对应锐常数是 $\pi\sqrt{2/\sqrt3-1}$，小于 $\log250$。本节既不推出与该常数的不相容，也没有证明大角动量时原系数下率非零。

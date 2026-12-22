@@ -32,11 +32,11 @@ $$
 
 按核心内一枚共同站取样，令 $N_{\rm 外}(s,t)$ 数距标站为 $s$ 至 $t$、属于标站公共键分量以外的回访站。原图上有 $c(B_t-B_s)-Ce^{-c's}\le E N_{\rm 外}(s,t)\le C(B_t-B_s)$，同一个外部分量可贡献多个回访站。因此原平方泡的增长确实控制了带标记的跨分量回访，而普通报告中首次相遇的概率仍只有 $d_R$ 的量级。[跨分量回访式 (C7)](endpoint-current.md)
 
-最近邻原模型已在仓内给出 $B_R/\log R\to\infty$。Panis 的三维边际长程例 $J_{xy}\propto|x-y|_1^{-9/2}$ 满足 $B_R=O(\log R)$ 并有高斯极限。12 月 5 日稿则在**最近邻自身**的全尾 $A(r)\asymp\ell(r)$、$\ell$ 正慢变的条件下证明所有方差归一极限高斯，即使 $\ell$ 增长得快于任意对数幂。上述原磁路结果与此分支相容。沿振幅峰证明普通报告中的 $Y_R$ 尾部可控，或在固定四端证明未被稀有大重数吸收的共站份额，是这里仍缺的联系。[最近邻的超对数平方泡](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md) · [Panis，边际长程定理](https://arxiv.org/html/2309.05797v2#S1.SS2.SSS1) · [12 月 5 日慢变包络式 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/a7b4938842094601c8eeaad788f5cbfa78248a3c/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
+最近邻原模型已在仓内给出 $B_R/\log R\to\infty$。Panis 的三维边际长程例 $J_{xy}\propto|x-y|_1^{-9/2}$ 满足 $B_R=O(\log R)$ 并有高斯极限。12 月 5 日稿则在**最近邻自身**的全尾 $A(r)\asymp\ell(r)$、$\ell$ 正慢变的条件下证明所有方差归一极限高斯，即使 $\ell$ 增长得快于任意对数幂。上述原磁路结果与此分支相容。沿振幅峰证明普通报告中的 $Y_R$ 尾部可控，或在固定四端证明未被稀有大重数吸收的共站份额，是这里仍缺的联系。[最近邻的超对数平方泡](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md) · [Panis，边际长程定理](https://arxiv.org/html/2309.05797v2#S1.SS2.SSS1) · [12 月 5 日慢变包络式 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/a7b4938842094601c8eeaad788f5cbfa78248a3c/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
 
 ## 先求和再取正部
 
-旧稿式 (5) 是 $\sup_N P(N)<\infty$。它先由不带 $\log n$ 的带号和选择协方差，再用负部的一阶矩控制纯幂振幅的上端。结合仓内的 $\limsup n^{3/2}q(n)=\infty$，得 $p_*<3/2$，再使用分离四窗的四点下界。[旧稿式 (1)–(5)](https://github.com/ACACIA0047/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md) · [严格幂分支及其非高斯子列](../20261205-four-source-bubble/four-point.md)
+旧稿式 (5) 是 $\sup_N P(N)<\infty$。它先由不带 $\log n$ 的带号和选择协方差，再用负部的一阶矩控制纯幂振幅的上端。结合仓内的 $\limsup n^{3/2}q(n)=\infty$，得 $p_*<3/2$，再使用分离四窗的四点下界。[旧稿式 (1)–(5)](https://github.com/TheorySwampland/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md) · [严格幂分支及其非高斯子列](../20261205-four-source-bubble/four-point.md)
 
 令 $K=\frac12\log2\,\log(3/2)$、$W(r)=r^{3/2}q(r)$。端点 $p_*=3/2$ 会迫使
 

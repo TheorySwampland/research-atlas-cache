@@ -537,8 +537,8 @@ The global kernel-existence problem remains. This note does not place arbitrary 
 
 ## References and scope of verification
 
-[vertex]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-canonical-vertex.md
-[width]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-nonreduced-trace.md
+[vertex]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-canonical-vertex.md
+[width]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-nonreduced-trace.md
 [integral]: https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf
 [inversion]: https://arxiv.org/pdf/math/0301164
 

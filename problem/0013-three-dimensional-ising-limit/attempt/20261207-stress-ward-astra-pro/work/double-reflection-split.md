@@ -25,7 +25,7 @@
                          \le C_{f,L}\,a^{\gamma_1+\gamma_2}u_R.      \tag{3}
 \]
 
-**(2) 的局部换端。** 在双镜对称的有限自由盒中，每一轨道在闭腔取一代表。写 \(X_\alpha=P_\alpha\sigma\)。四站轨道要么只激活一色且幅度为一，要么四色幅度均为 \(1/2\)。把 \(11\) 色统一变号后，四色型轨道的四个符号乘积为 \(+1\)。二站轨道只激活一色，一站轨道只激活 \(00\)。两端取同腔代表后，每个最近邻边轨道的作用量为 \(m\beta_c\sum_\alpha X_\alpha(v)X_\alpha(w)\)，\(m\) 是原键数。两道镜的法向格坐标每步最多变化一，因此边不会跳过镜面。这个正权分解及其有限局部换端的先例见[双镜磁剪切](https://github.com/ACACIA0047/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-yang-mills-transfer/work/shear-magnetic-return.md)。
+**(2) 的局部换端。** 在双镜对称的有限自由盒中，每一轨道在闭腔取一代表。写 \(X_\alpha=P_\alpha\sigma\)。四站轨道要么只激活一色且幅度为一，要么四色幅度均为 \(1/2\)。把 \(11\) 色统一变号后，四色型轨道的四个符号乘积为 \(+1\)。二站轨道只激活一色，一站轨道只激活 \(00\)。两端取同腔代表后，每个最近邻边轨道的作用量为 \(m\beta_c\sum_\alpha X_\alpha(v)X_\alpha(w)\)，\(m\) 是原键数。两道镜的法向格坐标每步最多变化一，因此边不会跳过镜面。这个正权分解及其有限局部换端的先例见[双镜磁剪切](https://github.com/TheorySwampland/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-yang-mills-transfer/work/shear-magnetic-return.md)。
 
 给定幅度型，将每条活跃同色键作高温奇偶展开，边权为 \(\cosh J\,(\tanh J)^\omega\)，\(\omega=0,1\)，\(J=m\beta_c |X_\alpha(v)X_\alpha(w)|\)。对每站允许的符号求和，带标记分子是非负和。在纯色站，入射边与标记的总奇偶须为零。在四色站允许总奇偶向量属于 \(\{0000,1111\}\)。分母对所有分子相同。特别是两个同色标记给 \(K_\gamma\ge0\)；原来统一变号的两个因子相消。
 
@@ -57,7 +57,7 @@
 
 ## 双线性配对与余下的连通系数
 
-取[原键通量 (1)](shear-projection.md)的 \(J_i^q/2\)。可先对立方群作张量平均：将原有向边流随格对称搬运，反向边换号并换到其正向锚点，同时按向量规则变换 \(q\)，最后取平均。每一份的后向散度都是同一个原双线性得分，因为这个得分按向量协变，故此步在每一格点保持散度。再平均入边和出边，得到中心化双线性 \(L_i^q(x)=\sum_{s,t}\ell_{iq}(s,t)\sigma_{x+s}\sigma_{x+t}\)，包含原系数 \(1/2\)。它在格点反演下为偶；对角分量互为置换，非对角分量在相应坐标反射下为奇。[对称剪切代表元](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/compact-symmetric-shear.md)给出了非对角分量的显式面元式。
+取[原键通量 (1)](shear-projection.md)的 \(J_i^q/2\)。可先对立方群作张量平均：将原有向边流随格对称搬运，反向边换号并换到其正向锚点，同时按向量规则变换 \(q\)，最后取平均。每一份的后向散度都是同一个原双线性得分，因为这个得分按向量协变，故此步在每一格点保持散度。再平均入边和出边，得到中心化双线性 \(L_i^q(x)=\sum_{s,t}\ell_{iq}(s,t)\sigma_{x+s}\sigma_{x+t}\)，包含原系数 \(1/2\)。它在格点反演下为偶；对角分量互为置换，非对角分量在相应坐标反射下为奇。[对称剪切代表元](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/compact-symmetric-shear.md)给出了非对角分量的显式面元式。
 
 每个交叉配对由两个单腿轮廓 \(V_f(ax+as)V_g(ax+at)\) 构成，再加 \(f,g\) 互换，其中 \(V_f(\xi)=A_R^{-1}\sum_zG(z)f(\xi+az)\)。在所需宏观紧集上，\(V_f\) 及其前两阶导数均为 \(O(u_R)\)。在 \(ax\) 展开两腿。常数项在无迹分量中消失，因 \(\sum_{s,t}\ell_{iq}(s,t)\) 是立方不变的二阶张量。一次项在每个分量内因反演消失。固定偏移的二阶余项为 \(O(a^2u_R^2)\)。这里无需对两条共处一个累积量的磁腿作光滑性假设。
 
@@ -74,4 +74,4 @@
 \]
 这里 \({\cal C}_R[v]=\sum_q[\langle F_{D_{q,a}(v_q f)}F_g\rangle+\langle F_f F_{D_{q,a}(v_q g)}\rangle]\)，\(D_{q,a}\) 为中心差分。\(t_4\) 与[标准体项 (2)](folded-bulk.md)完全相同。由 \(d_x^q=\sigma_{x-e_q}-\sigma_{x+e_q}\)，该一阶矩系数是 \(-\tfrac14\sum_{|I|=3}b_I\)。[原系数 (3)](reflected-split.md) 中六项 \(\alpha\) 和四项 \(\gamma\) 之和至少为 \(3C^2S^2-2CS^3>0\)，故 \(t_4<0\)。对角权点态无迹，可用 \(Q_q-\sum_jQ_j/3=\sum_j(Q_q-Q_j)/3\)；(4) 的逐点界正好适用。应变紧支内至多 \(O(R^3)\) 个锚点，给出 (1)。
 
-Ising cache 在同一精确模型的[伸缩对数红外估计 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md)中报告 \(\chi_R/R^2\le C_\zeta\exp[-c_\zeta(\log R)^\zeta]\)，\(0<\zeta<1/3\)。这里只需比值趋零；该仓库的[状态记录](https://github.com/ACACIA0047/ising-model-cache/blob/44f72c23089c2549d3640db83075ee4fb706f925/research/critical-3d-ising-lorentzian/output/status.md)将定性结论和伸缩对数界均列为待独立复核。采用这一研究输入，(5) 的全部乘积项在绝对 Ward 尺度为 \(o(1)\)。双反射证明本身给出 (1)。即使采用该输入，仍须证明 (5) 的两个**全连通带符号和之和**等于 \(-{\cal C}_R[v]+o(1)\)。原接触在所构造的尺度上有固定正的绝对值下界，逐项小量的论证不能代替这个系数匹配。
+Ising cache 在同一精确模型的[伸缩对数红外估计 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/6f168062cc88dcb2f5d594d99ee2066e2114be95/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md)中报告 \(\chi_R/R^2\le C_\zeta\exp[-c_\zeta(\log R)^\zeta]\)，\(0<\zeta<1/3\)。这里只需比值趋零；该仓库的[状态记录](https://github.com/TheorySwampland/ising-model-cache/blob/44f72c23089c2549d3640db83075ee4fb706f925/research/critical-3d-ising-lorentzian/output/status.md)将定性结论和伸缩对数界均列为待独立复核。采用这一研究输入，(5) 的全部乘积项在绝对 Ward 尺度为 \(o(1)\)。双反射证明本身给出 (1)。即使采用该输入，仍须证明 (5) 的两个**全连通带符号和之和**等于 \(-{\cal C}_R[v]+o(1)\)。原接触在所构造的尺度上有固定正的绝对值下界，逐项小量的论证不能代替这个系数匹配。

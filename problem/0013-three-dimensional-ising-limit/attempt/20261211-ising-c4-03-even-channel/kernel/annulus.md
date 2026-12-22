@@ -28,7 +28,7 @@ $$
 
 ## 充分条件
 
-若 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败，则对上述任一预先给定的 $f$，存在固定的 $L,g_1,g_2$、一条整数列 $N_j\to\infty$ 和 $c>0$，使对每个充分大的固定整数 $R$ 同时有
+若 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败，则对上述任一预先给定的 $f$，存在固定的 $L,g_1,g_2$、一条整数列 $N_j\to\infty$ 和 $c>0$，使对每个充分大的固定整数 $R$ 同时有
 $$
               \boxed{\quad \liminf_{j\to\infty} d_{N_j}(R)
                                           \ge c R^{-3} .\quad}       \tag{3}

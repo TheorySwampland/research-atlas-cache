@@ -159,7 +159,7 @@ Neither negative-weight tangent vanishing nor the absence of a graded extension 
 
 ## 6. Exact pinned sources and status
 
-All historical paths below are in ACACIA0047/calabi-yau-threefold at commit **535f63be490220aa2c32d32dcb444323f30d7892**, and were read in full in this continuation:
+All historical paths below are in TheorySwampland/calabi-yau-threefold at commit **535f63be490220aa2c32d32dcb444323f30d7892**, and were read in full in this continuation:
 
 - `research/calabi-yau-threefold-hodge-bounds/work/cdv-full-cone-negative-tangent-vanishing.md`, blob **4a48adedcf19f915277866862b6ea80a51b4d306**. The criterion (1.3) and the existence of a bounded-degree effective Weil determinant are internal orbifold HN arguments, explicitly pending independent mathematical review. The primary Guenancia and GKPT results cited there do not by themselves state this full-cone theorem.
 - `research/calabi-yau-threefold-hodge-bounds/work/semismall-cone-tangent-source-injection.md`, blob **f9bb402ef98847de49f720a4951ed559a82e7894**. Its full-cone cotangent-complex identification is the additional bridge used in (2.1), also pending independent review. The distinct semismall source-injection theorem in the same file is not required here.

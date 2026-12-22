@@ -1,6 +1,6 @@
 # 同一张原格上的解析读数与不可闭性
 
-ising-max-04（t180），Lacia。固定[单环稿](ring.md)的三维最近邻单位耦合、精确临界、零场、无限体积自由态及该稿所引候选输入。用两份独立原态的差表 $D_w=\sigma_w-\tau_w$，$w\in P=\mathbb Z^2\times\{0\}$。$A$ 是[格环式 (1)](../../20261211-conformal-locality/thermal-seam/ring.md)（`a14442a3`）的真实二次法向响应。单层版本同样成立，除单层 $M$ 对一般读数不保证为正。未证明 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+ising-max-04（t180），Lacia。固定[单环稿](ring.md)的三维最近邻单位耦合、精确临界、零场、无限体积自由态及该稿所引候选输入。用两份独立原态的差表 $D_w=\sigma_w-\tau_w$，$w\in P=\mathbb Z^2\times\{0\}$。$A$ 是[格环式 (1)](../../20261211-conformal-locality/thermal-seam/ring.md)（`a14442a3`）的真实二次法向响应。单层版本同样成立，除单层 $M$ 对一般读数不保证为正。未证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 
 这里给出**所有阶绝对混合差在同一个正半径上求和**的结果。每次触及一个位置以该处的磁单位计价。同一份记录上取总价后才取上确界。旧的[固定阶光滑性](../../20261211-ising-c4-10-replica-coupling/boundary/selection.md)针对递增奇读数和另一项位移，本稿用环带偶读数，允许有号测试。
 

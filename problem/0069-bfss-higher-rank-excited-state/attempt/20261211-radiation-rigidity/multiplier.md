@@ -2,7 +2,7 @@
 
 [入口](ATTEMPT.md) · atlas-69
 
-此处给出用于 $SU(3)$ 全通道的标量恒等式。目标是九维相对运动在阈值处的临界平方质量衰减 $r^{-5}$。取九次而只在当前检验环带要求严格正余量，避免将次临界常数取极限。方法借鉴[旧单元临界树权及自适应正则化](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/fixed-rank-mellin-plateau-current.md)，下文的端点构造、变斜率截断和起始方式另作证明。
+此处给出用于 $SU(3)$ 全通道的标量恒等式。目标是九维相对运动在阈值处的临界平方质量衰减 $r^{-5}$。取九次而只在当前检验环带要求严格正余量，避免将次临界常数取极限。方法借鉴[旧单元临界树权及自适应正则化](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/fixed-rank-mellin-plateau-current.md)，下文的端点构造、变斜率截断和起始方式另作证明。
 
 ## 要求
 

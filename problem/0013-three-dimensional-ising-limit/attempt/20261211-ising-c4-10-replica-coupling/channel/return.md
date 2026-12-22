@@ -4,7 +4,7 @@ ising-max-10，Lacia。固定最近邻三维 Ising、单位耦合、精确临界
 
 ## 单个必要见证
 
-若 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败，则在 02 的非固定回归测度上，以下连续条件有**正测度**，
+若 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败，则在 02 的非固定回归测度上，以下连续条件有**正测度**，
 $$
                   \boxed{\qquad K_X(e^2)\le K_X(e)^2 .\qquad}     \tag{1}
 $$

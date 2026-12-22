@@ -20,7 +20,7 @@ Use the SU(4) source from [source-electric.md](source-electric.md). The followin
   Here \(T\) uses the common physical cylinder convention, and
   \(H_{\mathrm{free}}=(2\pi/L)(K-\hbox{central constant})\).
 
-The current source and cup are the reference results at commit `dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81`, principally [current-cup-induction.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/current-cup-induction.md) and [general-cup.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/general-cup.md). The source construction remains conditional on that imported research chain. The present note does not assume a full ordinary-spin extension of \(\pi_{\mathrm s}\).
+The current source and cup are the reference results at commit `dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81`, principally [current-cup-induction.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/current-cup-induction.md) and [general-cup.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/general-cup.md). The source construction remains conditional on that imported research chain. The present note does not assume a full ordinary-spin extension of \(\pi_{\mathrm s}\).
 
 ## Two outputs from a local unitary
 
@@ -76,7 +76,7 @@ with the harmless graded tensor identification understood. It is a type-I factor
 
 On the long core, \(\psi_{\mathrm o}=\psi_{\mathrm s}\). Thus every bounded target core observable, including all its within-core correlations, is preserved exactly. A density may equivalently be transformed by \(U_\theta^*\) and then restricted to the ordinary factor. No postselection is involved.
 
-The earlier [punctured extraction](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/punctured-extraction.md) constructed the target row and proved its normality. The additional point here is to retain the **unitarily conjugate source as the second output**, with its actual compact action and current stress.
+The earlier [punctured extraction](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/punctured-extraction.md) constructed the target row and proved its normality. The additional point here is to retain the **unitarily conjugate source as the second output**, with its actual compact action and current stress.
 
 ## The compact action is genuine
 
@@ -337,7 +337,7 @@ In the constant-Cartan current frame, the nonzero modes of the squared electric 
 \tag{26}
 \]
 
-after averaging the collar location. The same representation appears in reference [averaged-electric.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/averaged-electric.md), equation (17). No inverse at an exact covariant zero is inserted. The Cartan zero-electric contribution is bounded by \(K_{\rm rad}/(g^2L)\). The low nonzero modes are bounded by \(C H_{C,<Q_0}^{\rm positive}/(g^2L)\), so (25) controls both uniformly.
+after averaging the collar location. The same representation appears in reference [averaged-electric.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/averaged-electric.md), equation (17). No inverse at an exact covariant zero is inserted. The Cartan zero-electric contribution is bounded by \(K_{\rm rad}/(g^2L)\). The low nonzero modes are bounded by \(C H_{C,<Q_0}^{\rm positive}/(g^2L)\), so (25) controls both uniformly.
 
 For \(|n|>cQ_0L\), with \(c\) large enough uniformly over the alcove,
 
@@ -403,9 +403,9 @@ J_A^2+J_B^2\leq2Q_{\mathrm c}^2+3C_2(Z)
 
 follows from \(L_Z^2=R_Z^2=C_2(Z)\). A fresh constant bridge has zero \(C_2(Z)\), while a correlated bridge must have its actual moment controlled. The latter cannot be replaced by the former after a gauge-coordinate transformation.
 
-Equation (31) addresses the existence and core-compatibility of the independent compact actions. It is not a declaration that they are already the canonical Gauss sources of a completed gauge channel. That identification requires the actual holonomy-coordinate map and its covariant electric derivative. In the ordinary two-circle calculation, the precise statement is [two-anchor-sewing.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/two-anchor-sewing.md), equations (6)–(7). There the bridge derivative is correlated with the inputs, and its cancellation against diagonal matter currents must be proved before using a local moment bound. The same identity has not been silently imported for a punctured source.
+Equation (31) addresses the existence and core-compatibility of the independent compact actions. It is not a declaration that they are already the canonical Gauss sources of a completed gauge channel. That identification requires the actual holonomy-coordinate map and its covariant electric derivative. In the ordinary two-circle calculation, the precise statement is [two-anchor-sewing.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/two-anchor-sewing.md), equations (6)–(7). There the bridge derivative is correlated with the inputs, and its cancellation against diagonal matter currents must be proved before using a local moment bound. The same identity has not been silently imported for a punctured source.
 
-If the actual gauged lift has the charged-target tensor form whose environment dependence is only through (32), the full endpoint-isotypic projections reduce that form, exactly as in the reference [local source absorption](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/local-absorption-channel.md). Only under that identification is the matter instrument above an energy-preserving physical endpoint instrument.
+If the actual gauged lift has the charged-target tensor form whose environment dependence is only through (32), the full endpoint-isotypic projections reduce that form, exactly as in the reference [local source absorption](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/local-absorption-channel.md). Only under that identification is the matter instrument above an energy-preserving physical endpoint instrument.
 
 ## The exact canonical bridge interface still required
 

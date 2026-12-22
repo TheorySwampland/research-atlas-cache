@@ -1,6 +1,6 @@
 # 原始物理构造的当前交接
 
-第三自然批次，2026-10-29 UTC。参考快照仍为 ACACIA0047/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1；本批开始时工作分支 main 为 9b24c4c3987d0169b05fe0c430371b2c59965fd1，上批本尝试提交为 28e2d694ef393a8d343b4a2094dc8456c7c6bbe9。继续使用同一尝试，不另开目录。
+第三自然批次，2026-10-29 UTC。参考快照仍为 TheorySwampland/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1；本批开始时工作分支 main 为 9b24c4c3987d0169b05fe0c430371b2c59965fd1，上批本尝试提交为 28e2d694ef393a8d343b4a2094dc8456c7c6bbe9。继续使用同一尝试，不另开目录。
 
 ## 第三批入口与下一实际计算
 
@@ -76,7 +76,7 @@ e^{a_1b_1}_{\omega;r,m}
 
 ## 完整 exchange：skew 二次检验已归约，线性与 selected 条件仍在
 
-[full-exchange-cap-defect.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md) 的实际 original-Gram contraction 保留为
+[full-exchange-cap-defect.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md) 的实际 original-Gram contraction 保留为
 \[
 C_\Phi=\operatorname{Tr}_{S_{2,K}}(\Phi\rho),\qquad
 \mathsf K(Y)=\sum_b\rho(e_b)Y\rho(e^b).
@@ -141,7 +141,7 @@ C_\Phi=\frac12Z_n(\Xi_4)
 
 ## 固定的原始 alpha 行
 
-[selected-single-factor-period.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-single-factor-period.md) 的 holomorphic 行仍完整保留。
+[selected-single-factor-period.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-single-factor-period.md) 的 holomorphic 行仍完整保留。
 
 在其额外实际 current-free 域，\(\alpha=2a\)、\(d_\circ W'=-aT\omega\)。完整关系是
 \[

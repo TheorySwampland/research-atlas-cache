@@ -190,9 +190,9 @@ $\mathbb E_{\mu_A}[Y'_0\mid Y_0=y]=-4ay/(2D-1)$。全空间无需假定 $Y'_0$ �
 $|f(y)-f(y')|-|f(y)|-|f(y')|$
 分离出紧支撑连续项，其余两项由固定边缘确定，故可先取 $N\to\infty$ 再取 $m\to\infty$。此外 (12) 的线性下界已与 (14) 的小步长位移不相容。正锥公式给出的投影没有消去混合符号的谱相关。
 
-[boundary]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-transform.md
-[exchange]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/cut-rapidity-chain.md
-[word]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/finite-rapidity-network.md
-[dynamics]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-transform-dynamics.md
-[derivative]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/critical-transform-product.md
-[time]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-time-law.md
+[boundary]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-transform.md
+[exchange]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/cut-rapidity-chain.md
+[word]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/finite-rapidity-network.md
+[dynamics]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-transform-dynamics.md
+[derivative]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/critical-transform-product.md
+[time]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-time-law.md

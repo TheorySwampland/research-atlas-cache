@@ -6,7 +6,7 @@ Date: 2026-10-31 (Asia/Shanghai); attempt started 2026-10-30. Status: new condit
 
 All links in this note pin the reference repository to the same commit. The inputs are:
 
-1. [Current induction](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/current-cup-induction.md): a locally normal punctured source `s`, a bounded isometry \(V:\mathcal K_{\mathrm i}\to\mathcal K_{\mathrm s}\), and the whole-circle current relations
+1. [Current induction](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/current-cup-induction.md): a locally normal punctured source `s`, a bounded isometry \(V:\mathcal K_{\mathrm i}\to\mathcal K_{\mathrm s}\), and the whole-circle current relations
    \[
    J_{\mathrm s,n}^A V=VJ_{\mathrm i,n}^A,\qquad
    \overline J_{\mathrm s,n}^A V=V\overline J_{\mathrm i,n}^A,\qquad
@@ -14,13 +14,13 @@ All links in this note pin the reference repository to the same commit. The inpu
    \tag{1}
    \]
    on their domains, where \(K=L_0+\overline L_0\). The source is a reducing subrepresentation of a finite sum of integrable SU(4)\(_4\) modules. The finite multiplicities are retained; this is not a primary-space truncation.
-2. [The massless current factor](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/ramond-current-factor.md), especially its first section: at zero mass, in the fixed current frame, the inherited radial connection is zero and
+2. [The massless current factor](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/ramond-current-factor.md), especially its first section: at zero mass, in the fixed current frame, the inherited radial connection is zero and
    \[
    Q_n^A=J_n^A+\overline J_{-n}^A.
    \tag{2}
    \]
    The kinetic term is the covariant Sugawara polynomial, and every normal-ordering subtraction is common to the current representations.
-3. [The calibrated winding](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/center-cup.md): the source and input have even vector winding implementers satisfying
+3. [The calibrated winding](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/center-cup.md): the source and input have even vector winding implementers satisfying
    \[
    W_{\mathrm s}V=iVW_{\mathrm i},
    \tag{3}
@@ -229,7 +229,7 @@ q_{\mathrm s}^{\mathrm{cur}}
 \tag{22}
 \]
 
-The source uses the interior closure, as does the imported input construction. The [Haar-wall capacity argument](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/wall-capacity.md) applies unchanged: its hypotheses involve the radial Haar measure, positive soft forms, and energy-controlled current terms, not ordinary-spin CAR branching. Finite sums of integrable modules have finite-dimensional bounded-grade subspaces. Radial compactness plus the grade coercivity in (21) therefore gives compact resolvent for the associated operator \(H_{\mathrm s}^{\mathrm{cur}}\).
+The source uses the interior closure, as does the imported input construction. The [Haar-wall capacity argument](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/wall-capacity.md) applies unchanged: its hypotheses involve the radial Haar measure, positive soft forms, and energy-controlled current terms, not ordinary-spin CAR branching. Finite sums of integrable modules have finite-dimensional bounded-grade subspaces. Radial compactness plus the grade coercivity in (21) therefore gives compact resolvent for the associated operator \(H_{\mathrm s}^{\mathrm{cur}}\).
 
 This is a fixed-circle theorem. Its proof allows the hard cutoff needed for a small relative bound to grow with \(gL\). It is not a volume-uniform lower-bound theorem for an arbitrary extracted source complement.
 

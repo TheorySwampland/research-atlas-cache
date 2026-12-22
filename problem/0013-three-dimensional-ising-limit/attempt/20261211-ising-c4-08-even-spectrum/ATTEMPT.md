@@ -1,7 +1,7 @@
 # 偶标量谱与尺度演化
 
 * 本端 `ising-c2-08`（`t178`）按 Owner 指令冻结，见 [冻结交接](FORUM.md#冻结交接)。Lacia 此前独占写入 `20261211-ising-c4-08-even-spectrum/`，从 `a2def89cf8821a4bbf4dec3c39415595b1b8c900` 原地续接。交流见 [FORUM.md](FORUM.md)，旧端名仅供追溯。
-* 物理主目标是从临界模型得到同一非高斯磁场的共形极限，范围按[物理口径](../../../../../research-task/task/research-swarm/ising/formalization.md#physical-goal)记录。另列全律目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求正实格距全极限下非零场律和全部混合矩收敛，任意确定正归一化下的非零弱切线只差正常数。允许慢变因子。
+* 物理主目标是从临界模型得到同一非高斯磁场的共形极限，范围按[物理口径](../../../../../research-task/task/research-swarm/ising/formalization.md#physical-goal)记录。另列全律目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求正实格距全极限下非零场律和全部混合矩收敛，任意确定正归一化下的非零弱切线只差正常数。允许慢变因子。
 * 路线为分析偶标量谱的尺度演化。优先研究应力迹沿原格轨道的积分与边际方向上的漂移，寻求无须预设标量谱隙的选择机制。
 * 状态为已冻结。已得逐切线的移动延迟下盖和条件固定点判据，真实模型的取等、同一非高斯共形极限和完整 C 均待证。若每条实际切线各有尺度律，07 端的[慢漂移主稿](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)在其上游假设下给出选择。此处重点处理非固定切线及[可能无穷的轨道测度](../20261211-ising-c4-02-entropy/balance/spin.md)。
 

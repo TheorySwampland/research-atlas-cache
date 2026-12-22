@@ -1,6 +1,6 @@
 # Gauge projection and the positive point count
 
-Date: 2026-10-27. Source snapshot: `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`, unit `research/bfss-higher-rank-excited-states`. Status: a new analytic deduction from explicitly identified inherited estimates, awaiting independent review. The source entry and the target problem-attempt workflow were read in full. No source repository was modified.
+Date: 2026-10-27. Source snapshot: `TheorySwampland/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`, unit `research/bfss-higher-rank-excited-states`. Status: a new analytic deduction from explicitly identified inherited estimates, awaiting independent review. The source entry and the target problem-attempt workflow were read in full. No source repository was modified.
 
 ## Result
 
@@ -64,7 +64,7 @@ In the inherited smooth complete-child current construction, its scalar positive
 
 The following inputs are used from the fixed source snapshot. They are inherited research claims, not newly independently verified results in this note.
 
-1. [SU(2) point band energy budget](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md), equation (2), gives for every fixed \(q>0\)
+1. [SU(2) point band energy budget](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md), equation (2), gives for every fixed \(q>0\)
 
    \[
    H_2\psi=E\psi,\quad E>0
@@ -75,7 +75,7 @@ The following inputs are used from the fixed source snapshot. They are inherited
 
    This is uniform over the complete positive point band. Its proof includes the low ordinary types. Its constants may depend on the fixed positive-point floor established there. They need not be uniform in \(q\).
 
-2. [SU(2) closed-channel coercivity](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-closed-channel-coercivity.md), equation (3), gives on the entire physical closed sum
+2. [SU(2) closed-channel coercivity](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-closed-channel-coercivity.md), equation (3), gives on the entire physical closed sum
 
    \[
    \tfrac12\|\nabla u\|^2+V_4[u]+\|\rho^{1/2}u\|^2
@@ -86,7 +86,7 @@ The following inputs are used from the fixed source snapshot. They are inherited
    The closed sum consists of ordinary types absent from
    \([L^2(\mathbb R^9)\otimes(44\oplus84\oplus128)]^{\mathbb Z_2}\), with the actual pair-Weyl action. This inherited result also gives compact resolvent and a positive lower bound on that entire sum.
 
-3. [Fixed-rank regular energy window](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md), equations (7a), (23)–(25), previously used the ambient count exponent \(81/2+\eta\) at rank two to obtain rank-three threshold-free intervals of width \(M^{-79/2-\eta}\) and scalar margin \(M^{-80-2\eta}\). The present calculation replaces that count. It does not change the current's other hypotheses or remove its compact correction.
+3. [Fixed-rank regular energy window](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md), equations (7a), (23)–(25), previously used the ambient count exponent \(81/2+\eta\) at rank two to obtain rank-three threshold-free intervals of width \(M^{-79/2-\eta}\) and scalar margin \(M^{-80-2\eta}\). The present calculation replaces that count. It does not change the current's other hypotheses or remove its compact correction.
 
 The only additional BFSS facts used in the new counting proof are immediate from the specified operator: the SU(2) bosonic space is nine copies of its three-dimensional adjoint representation; the Clifford fiber has dimension \(2^{24}\); \(V_4\ge0\); and \(\|V_F(X)\|\le C_F|X|\). The last bound needs only finite-dimensionality and linearity of the Yukawa matrix, and no sharp value of \(C_F\).
 
@@ -503,6 +503,6 @@ This changes only the scalar spectral geometry. The original construction still 
 
 ## Research boundary
 
-The earlier representation route is already obstructed by complete channel coverage: [sector extension](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/sector-extension.md) and [low-rank superspin channel](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md) leave no channel-free ordinary/superspin/conjugation sector at rank three. The current result uses exact gauge symmetry to improve finite-band control instead of trying that excluded compact-sector strategy again.
+The earlier representation route is already obstructed by complete channel coverage: [sector extension](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/sector-extension.md) and [low-rank superspin channel](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md) leave no channel-free ordinary/superspin/conjugation sector at rank three. The current result uses exact gauge symmetry to improve finite-band control instead of trying that excluded compact-sector strategy again.
 
 The new ingredient is the capture trace (8) and its all-rank extension (G1)–(G9), proved directly on the physical gauge space. The BFSS deductions (1)–(6), (20)–(31) remain conditional on the inherited moment/coercivity/current inputs at their stated scopes. The general capture lemma does not supply any missing higher-rank localization estimate. No claim is made that exponent 36 is sharp for BFSS, that all positive SU(2) states belong to the closed sum, or that an unbounded discrete sequence cannot hide inside the remaining threshold neighborhoods. Atlas #69 remains unresolved.

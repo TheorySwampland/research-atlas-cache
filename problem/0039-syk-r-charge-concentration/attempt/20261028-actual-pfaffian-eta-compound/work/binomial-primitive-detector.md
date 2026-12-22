@@ -22,7 +22,7 @@ $$
 
 Here $\partial$ means the span of all vector contractions, not multiplication
 by an independently chosen variable. Put $D_r=\dim P_0$. The pinned
-[full-width detector](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-all-primitive-detector.md)
+[full-width detector](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-all-primitive-detector.md)
 proves the following inputs:
 
 * $L^{s+1}P_s=0$ literally in the exterior algebra.
@@ -39,7 +39,7 @@ $$
 $$
 
 The last bound is the actual quadratic contraction trace, also used in the
-[cubic primitive proof](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-second-primitive.md).
+[cubic primitive proof](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-second-primitive.md).
 Its value need not be an integer; every resulting rank inequality can be
 rounded upward.
 

@@ -1,6 +1,6 @@
 # 四端积分的最高次对数系数
 
-[旧稿的极限问题](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/first-core-collision.md) 式 (5) 后留下了角向尾部的一致估计。这里给出完整估计，并处理另一种碰撞。两个例子的所有通道的最高次系数相同。函数相等仍需额外论证。
+[旧稿的极限问题](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/first-core-collision.md) 式 (5) 后留下了角向尾部的一致估计。这里给出完整估计，并处理另一种碰撞。两个例子的所有通道的最高次系数相同。函数相等仍需额外论证。
 
 ## 记号
 
@@ -43,7 +43,7 @@ $$
 
 ## 八圈的两个外部积分
 
-记 $a,b,z,w$ 为四端。两图均有边 $ab$。下面用邻接表给出其余边，重复列出的内部边只算一次。删除及顶点标签来自 [Panzer–Schnetz 作者表](https://arxiv.org/abs/1603.04289v2)。旧单元的[对应表](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/first-core-exterior.md)采用同一标号。
+记 $a,b,z,w$ 为四端。两图均有边 $ab$。下面用邻接表给出其余边，重复列出的内部边只算一次。删除及顶点标签来自 [Panzer–Schnetz 作者表](https://arxiv.org/abs/1603.04289v2)。旧单元的[对应表](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/first-core-exterior.md)采用同一标号。
 
 * $31$ 删点 $3$，四端为 $(1,2,6,7)$，内点 $(X,Y,U,V,W)=(4,5,8,9,10)$。$X$ 接 $a,b,U,W$，$Y$ 接 $a,z,w,U$，$V$ 接 $b,z,w,U$，$W$ 接 $X,z,w,U$。$U$ 的邻点即 $X,Y,V,W$。
 * $35$ 删点 $1$，四端为 $(2,3,4,5)$，还有边 $zw$。内点 $(A,B,C,H,E)=(6,7,8,9,10)$。$A$ 接 $a,z,B,E$，$B$ 接 $b,w,A,E$，$C$ 接 $b,z,H,E$，$H$ 接 $a,w,C,E$。$E$ 的邻点即 $A,B,C,H$。

@@ -31,7 +31,7 @@ u\otimes v\otimes\eta\otimes\mathbf1
 \end{aligned}
 \tag{1}
 \]
-The collision has its original minus sign. The last two sums are the two retained endpoint families. Every sum is finite on the stated original state and dual. Equation (1) is [holomorphic-cycle-period.md, equation (10)](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md); its integral Hasse relation is
+The collision has its original minus sign. The last two sums are the two retained endpoint families. Every sum is finite on the stated original state and dual. Equation (1) is [holomorphic-cycle-period.md, equation (10)](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md); its integral Hasse relation is
 \[
 Q(T^{[h]}u,m;\varphi)
 =(-1)^h\binom mh Q(u,m-h;\varphi).
@@ -52,7 +52,7 @@ where \(v_i,\eta_i\) is the full original frame of \(S_k\). The complete integra
 \boxed{\kappa_k=0\quad\text{as an original }R\text{-linear functional}.}
 \tag{4}
 \]
-This is [theta-period-trace-source.md, equations (6)–(9)](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/theta-period-trace-source.md). Its short proof can be retained here. Since \(L_1S_1=0\), the original generically nondegenerate form gives \(x_0^\dagger=-x_0\). Thus \(\operatorname{Tr}_{S_k}x_0=0\) in the torsion-free ring \(R\), with no perfect integral Gram assumption. Put
+This is [theta-period-trace-source.md, equations (6)–(9)](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/theta-period-trace-source.md). Its short proof can be retained here. Since \(L_1S_1=0\), the original generically nondegenerate form gives \(x_0^\dagger=-x_0\). Thus \(\operatorname{Tr}_{S_k}x_0=0\) in the torsion-free ring \(R\), with no perfect integral Gram assumption. Put
 \[
 A_\ell(q)=\operatorname{Tr}_S(T^{[\ell]}x_\ell q^{L_0}).
 \]

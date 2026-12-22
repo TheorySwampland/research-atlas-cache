@@ -96,6 +96,6 @@ With \(\ell=0\), every selected true coincidence in the full thick slab has tota
 
 These are upper bounds for a particular physical readout of the relay. The original probability averages over every source pair with \(f_1f_2f_3f_4G(a,c)G(b,d)/(C_{13,R}C_{24,R})\). The factor-two comparison and marked Shannon lower bound still apply to the probe using every backbone vertex. Its scale-uniform positive lower estimate remains open.
 
-[WC]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
-[TH]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
+[WC]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
+[TH]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
 

@@ -27,7 +27,7 @@ S_1,\qquad S_3/\mathcal H_3,
 where $S$ is the polynomial ring on the three actual body forms and
 $\mathcal H_3$ is their degree-three harmonic Cartan relation. This is
 the full presentation inherited from
-[the body decomposition](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md).
+[the body decomposition](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md).
 It is not a quotient chosen independently of the exterior body.
 
 **Theorem 1.1.** For every integer $h\ge4$, a nonempty Zariski open of
@@ -499,12 +499,12 @@ mixed sources. It does not use eta incidence to overcome its large
 symplectic multiplicity.
 
 The inherited
-[bare-channel anisotropy](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-anisotropy.md)
+[bare-channel anisotropy](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-anisotropy.md)
 and
-[adjacent-primitive theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
+[adjacent-primitive theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
 remain separate inputs on different body types. Their conclusions were
 not simply transferred to (1.1). The
-[all-channel normal calculation](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-all-channel.md)
+[all-channel normal calculation](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-all-channel.md)
 retains lower-string sources after its second normal; it does not already
 assert the complete determinant proved here.
 

@@ -9,7 +9,7 @@ $$
 \boxed{\displaystyle \|v_m\|+\|v_{m+1}\|\ge\frac{a^m}{(m!)^3}.}
 \tag{1}
 $$
-允许方程仅逐行成立。没有规定反射或 $Y$ 宇称。旧稿的[阶乘尾估计](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/quasilocal-charge-tail.md)针对零动量、反射奇、零频率给出六次阶乘的相邻层界。这里扩充了适用范围并降低阶乘次数。
+允许方程仅逐行成立。没有规定反射或 $Y$ 宇称。旧稿的[阶乘尾估计](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/quasilocal-charge-tail.md)针对零动量、反射奇、零频率给出六次阶乘的相邻层界。这里扩充了适用范围并降低阶乘次数。
 
 由[有限跨度引理](packet.md)，任何非零频率的非零本征向量或零频奇 $Y$ 非零本征向量均满足 (1)。零频偶 $Y$ 情形除零动量的能量倍数外也一样。由[固定权重对偶](weight.md#对联合极限的约束)，零动量电流若有 Hilbert 原像，必满足 (1)。因此在[奇慢模的判据](cluster.md#奇慢模的判据)中可以排除上述衰减过快的例外向量。式 (1) 仍允许指数尾和较慢的平方可和尾，尚未排除一般点谱。
 

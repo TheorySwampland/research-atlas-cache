@@ -1,6 +1,6 @@
 # 所有起始半径的原格四阶平方和
 
-用[四点比较函数](majority-barrier.md)在**原来的整数格**取最大值。无需假设场收敛、各阶旋转不变、幂律或共形协变。新增输入是同题[三轴距稿所引用](../../20261209-axial-chord-error/three-radius.md#原模型输入)的[逐点 Yukawa 及格差分估计 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md)，沿用该工作稿及其上游的候选状态。末节另给不用这一格点误差率的切线版。
+用[四点比较函数](majority-barrier.md)在**原来的整数格**取最大值。无需假设场收敛、各阶旋转不变、幂律或共形协变。新增输入是同题[三轴距稿所引用](../../20261209-axial-chord-error/three-radius.md#原模型输入)的[逐点 Yukawa 及格差分估计 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md)，沿用该工作稿及其上游的候选状态。末节另给不用这一格点误差率的切线版。
 
 ## 结论
 

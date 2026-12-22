@@ -698,7 +698,7 @@ finitely many physical depths \(3\le s\le h+1\) hold
 on a common nonempty open.
 
 For \(s=1\), the inherited
-[bare-channel theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-anisotropy.md)
+[bare-channel theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-anisotropy.md)
 proves complete actual injection on a nonempty open for
 \(h\ge3\). For \(s=2\), the
 [complete first-interior theorem](../../20261028-pfaffian-response-nine/work/first-interior-compound.md)

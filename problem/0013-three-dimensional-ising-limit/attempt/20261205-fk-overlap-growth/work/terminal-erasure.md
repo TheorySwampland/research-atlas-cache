@@ -25,7 +25,7 @@
 \[
  H(U,J')-E_\nu Z_i=\frac{D_i}{1+p}.
 \]
-这个均值差非负。给定两份自旋的逐站乘积，差场只在负号域中有磁量。该域的零场 \(2\beta_c\) 方差随其扩大而增加。乘积号的格 FKG 使强化正缝缩小负号域。[反向磁模的比较](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-free-tangent/work/physical-seam-magnetic-mode.md)
+这个均值差非负。给定两份自旋的逐站乘积，差场只在负号域中有磁量。该域的零场 \(2\beta_c\) 方差随其扩大而增加。乘积号的格 FKG 使强化正缝缩小负号域。[反向磁模的比较](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-free-tangent/work/physical-seam-magnetic-mode.md)
 
 设 \(v_\mathrm{end}\) 为最终存活域中的原耦合自由方差。条件期望鞅给**等式**
 \[

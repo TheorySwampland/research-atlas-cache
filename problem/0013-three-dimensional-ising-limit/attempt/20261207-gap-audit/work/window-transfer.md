@@ -13,7 +13,7 @@
 
 ## 大小两窗间的输送
 
-先在有限自由图中记 \(\mathcal D(u,v,w,z)=-\kappa_4(X_u,X_v,X_w,X_z)\)。给定两枚非负形状 \(w,z\)，\(\mathcal D(\cdot,\cdot,w,z)\) 在带号方向上半正定。事实上，任意实外场 \(th\) 中的两自旋截断协方差由零场值上盖；乘正的 \(w,z\) 并求和，所得光滑函数在 \(t=0\) 取最大，二阶导数是 \(-\mathcal D(h,h,w,z)\)。由 Lebowitz 不等式，四个非负方向的 \(\mathcal D\) 也逐项非负。固定有限组窗而耗尽宿主，两个性质均保留。[Ding–Song–Sun，推论 1.3](https://arxiv.org/abs/2107.09243) · [四线性 Hölder 的原推导](https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md)
+先在有限自由图中记 \(\mathcal D(u,v,w,z)=-\kappa_4(X_u,X_v,X_w,X_z)\)。给定两枚非负形状 \(w,z\)，\(\mathcal D(\cdot,\cdot,w,z)\) 在带号方向上半正定。事实上，任意实外场 \(th\) 中的两自旋截断协方差由零场值上盖；乘正的 \(w,z\) 并求和，所得光滑函数在 \(t=0\) 取最大，二阶导数是 \(-\mathcal D(h,h,w,z)\)。由 Lebowitz 不等式，四个非负方向的 \(\mathcal D\) 也逐项非负。固定有限组窗而耗尽宿主，两个性质均保留。[Ding–Song–Sun，推论 1.3](https://arxiv.org/abs/2107.09243) · [四线性 Hölder 的原推导](https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-norm-spatial-converse.md)
 
 对非负 \(u,v\)，三次固定对 Cauchy–Schwarz 给
 \[
@@ -69,7 +69,7 @@ MMS 给二点平方壳和的上界 \(C A_i^2\)（常数个指标平移可吸收�
 
 ## 从小四阶追到较早一枚原窗
 
-原格另有逐宽的[反泡图下界](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)，即 \(d_s\ge c_f\chi_s^2/(s^3B_s)\)。MMS 给 \(A_i^2\le C\chi_{2^i}^2/2^{3i}\)。于是这次测得的近期二点质量可再用真实四阶的历史上盖：
+原格另有逐宽的[反泡图下界](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)，即 \(d_s\ge c_f\chi_s^2/(s^3B_s)\)。MMS 给 \(A_i^2\le C\chi_{2^i}^2/2^{3i}\)。于是这次测得的近期二点质量可再用真实四阶的历史上盖：
 \[
  d_{2^j}^{-\alpha}\le C_{\epsilon,f}\left[1+
  \sum_{j_f\le i\le j}2^{-\epsilon(j-i)}B_{2^i}d_{2^i}\right].          \tag{5}

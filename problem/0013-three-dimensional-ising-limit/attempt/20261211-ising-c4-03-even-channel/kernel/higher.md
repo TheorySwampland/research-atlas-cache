@@ -48,7 +48,7 @@ $$
                  \left|H\left(\prod_{i=1}^n X(f_i)\right)\right| .
  \quad}                                                            \tag{4}
 $$
-对满足 (1) 的所有这些测试，(4) 的左边都为零，等价于所有实际切线都没有非零三次相容外响应。这是 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的一个充分条件，调用[周期逼近][cycle]时保留其全部上游前提。**左侧的消失仍待证明。**
+对满足 (1) 的所有这些测试，(4) 的左边都为零，等价于所有实际切线都没有非零三次相容外响应。这是 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的一个充分条件，调用[周期逼近][cycle]时保留其全部上游前提。**左侧的消失仍待证明。**
 
 ## 第一项的展开
 

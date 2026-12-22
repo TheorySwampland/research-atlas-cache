@@ -7,11 +7,11 @@ companion binary-compound gap, they exclude every actual rank-two raw
 source whose linear body shadow has dimension three. They do not prove
 full second-compound or RC injectivity.
 
-The reference is `ACACIA0047/syk-r-concentration` at
+The reference is `TheorySwampland/syk-r-concentration` at
 `41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`. We use its actual
-[body decomposition](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md),
-[complete body resolution](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md),
-and [quadratic rank-at-most-two theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md).
+[body decomposition](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md),
+[complete body resolution](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md),
+and [quadratic rank-at-most-two theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md).
 The first two inputs, including their full symplectic multiplicities and
 actual relation maps, are retained throughout.
 
@@ -299,7 +299,7 @@ This completes Theorem 1.1.
 
 This uses the inherited polynomial realization of the $s=0$ family;
 the full null-direction annihilator in this model already appears in
-[the channel-spectrum note, equations (10e)--(10f)](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-channel-spectrum.md).
+[the channel-spectrum note, equations (10e)--(10f)](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-channel-spectrum.md).
 The point of the calculation here is its exact joint-shadow dimensions
 and its role as a sharpness witness for Theorem 1.1, not a new
 representation model or an actual compound kernel.

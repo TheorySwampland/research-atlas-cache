@@ -1,10 +1,10 @@
 # 三邻点压缩与有色核心的可逆变换
 
-对原题中至少五顶点的图 $G$ 固定一点 $v$，四个邻点记为 $u_1,u_2,u_3,w$。固定 $r\ge1$。下面给出一个**逐阶双射**，把有色核心表换成另一个四端开响应。这个变换可逆。它与把整张核心表收缩成单个 $M_r$ 的[旧变换](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/transition-transform-kernel.md)作用不同。
+对原题中至少五顶点的图 $G$ 固定一点 $v$，四个邻点记为 $u_1,u_2,u_3,w$。固定 $r\ge1$。下面给出一个**逐阶双射**，把有色核心表换成另一个四端开响应。这个变换可逆。它与把整张核心表收缩成单个 $M_r$ 的[旧变换](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/transition-transform-kernel.md)作用不同。
 
 ## 两个表
 
-* **核心表** $K_a$。删去 $v$，余边各重复 $r$ 次，再对 $j=1,2,3$ 分别给 $wu_j$ 及其对边各加 $a_j$ 条，$|a|=a_1+a_2+a_3=r$，取原始 Martin 不变量。这就是[第一步转移核心](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/exceptional-pair.md)按所选次序的值。
+* **核心表** $K_a$。删去 $v$，余边各重复 $r$ 次，再对 $j=1,2,3$ 分别给 $wu_j$ 及其对边各加 $a_j$ 条，$|a|=a_1+a_2+a_3=r$，取原始 Martin 不变量。这就是[第一步转移核心](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/exceptional-pair.md)按所选次序的值。
 * **压缩表** $F_b$。在 $G^{[r]}$ 中保留 $v,u_1,u_2,u_3$，消去其余顶点。最后每组对边的重数相等。$vu_j$ 的重数为 $r+b_j$，其中 $|b|=r$，因原来就有 $r$ 条且总度为 $4r$。$F_b$ 为该输出的配对数。
 
 定义

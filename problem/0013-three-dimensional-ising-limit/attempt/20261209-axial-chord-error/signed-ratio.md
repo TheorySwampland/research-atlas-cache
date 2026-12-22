@@ -79,7 +79,7 @@ $$
          E(N)\le-\delta\log N.                                     \tag{7}
 $$
 
-事实上 $\limsup\log[Nq(N)]/T=1-p_*=-1/2$。在 $x\ge x_0$ 上，$A\log(1/x)\le K/2$，等号只在 $x=x_0$ 成立，而此处 (6) 的平方扣减严格为正。因 $x_N$ 一致有正下界且至多为 $2$，连续性将这个严格间隙扩展到 $x_0-\epsilon$。同证，只要有固定的 $p_*\ge1+\eta$，用 $\exp[-\eta K/A]$ 代替 $x_0$ 即得相应结论。仓内由原反泡四点下界与 Coulomb 刚性得到的严格幂估计保证存在这样的模型 $\eta>0$。[原临界两点的严格幂界、输入与复核状态](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)
+事实上 $\limsup\log[Nq(N)]/T=1-p_*=-1/2$。在 $x\ge x_0$ 上，$A\log(1/x)\le K/2$，等号只在 $x=x_0$ 成立，而此处 (6) 的平方扣减严格为正。因 $x_N$ 一致有正下界且至多为 $2$，连续性将这个严格间隙扩展到 $x_0-\epsilon$。同证，只要有固定的 $p_*\ge1+\eta$，用 $\exp[-\eta K/A]$ 代替 $x_0$ 即得相应结论。仓内由原反泡四点下界与 Coulomb 刚性得到的严格幂估计保证存在这样的模型 $\eta>0$。[原临界两点的严格幂界、输入与复核状态](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)
 
 因此用上述仓内输入后，每个有 $E(N)>0$ 的充分大截止都满足 $q(2N)/q(N)\le b_0$，其中 $b_0<1/2$ 固定。原振幅 $a_N=N^{3/2}q(N)$ 及其二倍比 $d_N=a_{2N}/a_N$ 在同一截止享有已知的 $d_{2N}\ge d_N^2/\sqrt2+\epsilon_{b_0}$。[同一入口的原尺度估计 (Y4a)](../20261209-relative-annulus-gain/record-profile.md)
 

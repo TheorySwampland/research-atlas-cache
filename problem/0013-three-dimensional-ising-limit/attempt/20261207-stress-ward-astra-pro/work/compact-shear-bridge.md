@@ -42,7 +42,7 @@ $$
 
 ## 代回原紧支位移
 
-使用[格点中心化双线性通量](double-reflection-split.md) $L_i^q$，其中已含原系数 $1/2$。在 $i\ne q$ 取 $w=\partial_i v_q$。对每枚面元，记 $\bar w_e$ 为四个顶点处 $w$ 的平均。沿用[对称通量展开 (1)](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/compact-symmetric-shear.md)，在本文原系数下恰有
+使用[格点中心化双线性通量](double-reflection-split.md) $L_i^q$，其中已含原系数 $1/2$。在 $i\ne q$ 取 $w=\partial_i v_q$。对每枚面元，记 $\bar w_e$ 为四个顶点处 $w$ 的平均。沿用[对称通量展开 (1)](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/compact-symmetric-shear.md)，在本文原系数下恰有
 $$
  \sum_x w(ax)L_i^q(x)=\frac B2\sum_{\Gamma,e}\bar w_e P_e.
 $$

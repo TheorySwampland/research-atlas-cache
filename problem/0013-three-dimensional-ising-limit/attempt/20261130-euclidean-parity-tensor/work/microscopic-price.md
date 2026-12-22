@@ -163,7 +163,7 @@ Consequently, retaining fixed positive probability while imposing a raw \(O(R)\)
 
 ## 6. Two colors and the original source-weighted mixture
 
-For a fixed quadruple \((a,b,c,d)\), the original coupling in [shared-parity-routing.md](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md) samples two independent FK graphs and conditions on
+For a fixed quadruple \((a,b,c,d)\), the original coupling in [shared-parity-routing.md](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md) samples two independent FK graphs and conditions on
 \[
  E=\{a\leftrightarrow b\text{ in red}\}
        \cap\{c\leftrightarrow d\text{ in blue}\}.
@@ -196,7 +196,7 @@ All displayed tensor statements concern finite graphs and finite tensors. The co
 ## Source
 
 * [Physical cycle extraction and local-network upper budget](four-region-cycle.md).
-* [Original source-conditioned FK law and affine cut traces](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
+* [Original source-conditioned FK law and affine cut traces](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
 * [Euclidean spectral-price theorem](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/intro.tex).
 
 The new input in this note is the source-component block exploration and its stopped lower-tail estimate. The FK conditional opening formula and the tensor extraction are written out above so that the original conditioning and the random stopping size can be checked directly.

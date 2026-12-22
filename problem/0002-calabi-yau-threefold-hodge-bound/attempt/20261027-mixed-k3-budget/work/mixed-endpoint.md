@@ -4,11 +4,11 @@ Date: 2026-10-27. Status: the surface allocation theorem below is proved directl
 
 ## Provenance
 
-The source snapshot is `ACACIA0047/calabi-yau-threefold` at commit `8fd695b4692cba500887221f9a827c61d0c0cb93`, unit `research/calabi-yau-threefold-hodge-bounds`. The relevant notes are:
+The source snapshot is `TheorySwampland/calabi-yau-threefold` at commit `8fd695b4692cba500887221f9a827c61d0c0cb93`, unit `research/calabi-yau-threefold-hodge-bounds`. The relevant notes are:
 
-* [Point or curve Mori base](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-mori-base-curve-bound.md), formulas (MC2)–(MC9), the terminal-polarization construction (MC24)–(MC28), and topology (MC32)–(MC34).
-* [Conic base](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md), the bounded-base theorem, discriminant identity (CB6), vertical inequality (CB8), and terminal-conic-topology section.
-* [Fano terminal K3 path](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), coefficient quantization (FT8)–(FT13), coefficient lemma (FT14)–(FT18), and terminal-MMP/topology argument (FT23)–(FT41).
+* [Point or curve Mori base](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-mori-base-curve-bound.md), formulas (MC2)–(MC9), the terminal-polarization construction (MC24)–(MC28), and topology (MC32)–(MC34).
+* [Conic base](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md), the bounded-base theorem, discriminant identity (CB6), vertical inequality (CB8), and terminal-conic-topology section.
+* [Fano terminal K3 path](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), coefficient quantization (FT8)–(FT13), coefficient lemma (FT14)–(FT18), and terminal-MMP/topology argument (FT23)–(FT41).
 
 The new step is the mixed allocation estimate. No fibration, bounded polarization, or degeneration is produced for an arbitrary Calabi–Yau threefold.
 

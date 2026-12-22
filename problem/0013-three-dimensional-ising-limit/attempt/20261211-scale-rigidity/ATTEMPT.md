@@ -1,6 +1,6 @@
 # 固定探针下的尺度唯一性
 
-* 目标　[Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。固定三维最近邻、单位耦合、精确临界、零场无限体积自由态和非负非零 Schwartz 探针，比较任意两列趋零正实格距的方差归一化场。
+* 目标　[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)。固定三维最近邻、单位耦合、精确临界、零场无限体积自由态和非负非零 Schwartz 探针，比较任意两列趋零正实格距的方差归一化场。
 * 路线　沿一根水平轴虚移无穷远磁源或二次位置首态，通过实际磁二点与长度初值比较刚性。另有白噪声报告、线源、双镜和热磁商分支。
 * 状态　已写明条件推导，跨端前提按需复核。完整 C 待证。
 * 结论　[单距离比较 (1)](sphere/angle.md)中一个投影下界足以得到完整 C。通过对数平均取等同时认出二点幂和整场尺度律。该下界尚未证明。[零质量初值 (2)](sphere/history.md)已给无穷远源在全内部空间的条件约束，仍缺相应的历史控制和取等。

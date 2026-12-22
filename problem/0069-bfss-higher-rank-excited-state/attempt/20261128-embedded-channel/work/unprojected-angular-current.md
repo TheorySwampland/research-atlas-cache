@@ -616,11 +616,11 @@ the assembly in [the escape note][assembled]. In particular
 neither an unregularized cubic moment nor a limiting-absorption
 principle is assumed here.
 
-[main]: https://github.com/ACACIA0047/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states
+[main]: https://github.com/TheorySwampland/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states
 [child]: child-angular-budget.md
-[defect]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/weighted-covariant-charge-defect.md
-[aggregate]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-aggregate-weak-virial.md
-[su2]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-positive-eigenfunction-decay.md
+[defect]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/weighted-covariant-charge-defect.md
+[aggregate]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-aggregate-weak-virial.md
+[su2]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-positive-eigenfunction-decay.md
 [actual-current]: actual-exterior-current.md
 [assembled]: assembled-escape.md
 [domain]: escape-current-domain.md

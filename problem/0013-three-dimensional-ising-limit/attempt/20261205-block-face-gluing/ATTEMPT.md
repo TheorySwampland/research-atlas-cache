@@ -19,4 +19,4 @@
 1. [跨面二点传输和四阶上界](block-transfer.md)。以孤立自由块的边界二点矩阵计算不同块磁化的协方差。证明对所有块同时成立，允许粗格上的环、随尺度增长的接合数和固定光滑磁窗。对照图的缺口也用完整原格方差核算。
 2. [逐键恢复的原格检验](bond-restoration.md)。给出每一条物理键对方差与四阶矩的精确有限差分。两项对原四阶缺口的贡献都非负，其中一项在任意恢复次序下一致消失。式 (6) 给出另一项需要多大、以何种权重出现。它仍缺三维原格上的下界。
 
-这里接回的是相邻立方块之间被删去的最近邻键。全过程只用一个固定的非负光滑体探针；方差归一化子列与题面要求的固定幂归一化全极限是两个强度不同的结论。[原题](../../problem.md) · [方差归一化场的紧性与矩传递](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
+这里接回的是相邻立方块之间被删去的最近邻键。全过程只用一个固定的非负光滑体探针；方差归一化子列与题面要求的固定幂归一化全极限是两个强度不同的结论。[原题](../../problem.md) · [方差归一化场的紧性与矩传递](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)

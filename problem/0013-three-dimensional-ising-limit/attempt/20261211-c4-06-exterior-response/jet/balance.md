@@ -67,7 +67,7 @@ $$
 
 ## 平衡平均
 
-若完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败，则在这里的候选前提下，实际切线集中有非固定点。取 02 选择的非零伸缩不变 Radon 测度 $m_*$，支于非固定集，可有无穷总质量。以下未写 $z$ 的量均在 $z=1$ 读取。对每个 $0\le\theta<1$，记
+若完整 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败，则在这里的候选前提下，实际切线集中有非固定点。取 02 选择的非零伸缩不变 Radon 测度 $m_*$，支于非固定集，可有无穷总质量。以下未写 $z$ 的量均在 $z=1$ 读取。对每个 $0\le\theta<1$，记
 $$
                    B_\theta=l-l^2-\theta\mathcal R.
 $$

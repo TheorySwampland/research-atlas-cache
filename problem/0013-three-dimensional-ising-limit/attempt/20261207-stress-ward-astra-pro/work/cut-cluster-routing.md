@@ -6,7 +6,7 @@
 $$
  C=\operatorname{Cov}(\sigma_b\sigma_c,\sigma_y\sigma_z)=2(P_1+P_2),\qquad d=2(P_1-P_2).
 $$
-[两条不交重叠簇的原权及随机流表达 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-stress-renormalization/work/disjoint-arm-shear.md)
+[两条不交重叠簇的原权及随机流表达 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-stress-renormalization/work/disjoint-arm-shear.md)
 
 对每行先取两个面对角的差，最后沿 $p$ 穷尽。以 $N=\gamma\sum\omega(C_+-C_-)$ 为原单位切面读数，定义
 $$
@@ -49,7 +49,7 @@ $$
 
 ## 较小配向在幂律两点切线上的整面系数
 
-每个面对角现在单独选较轻的连接。由开关恒等式，仍有 $C=|d|+4\min(P_1,P_2)$。用 $J_{\rm abs}=\gamma\sum\omega(|d_+|-|d_-|)$，并令 $L_{\min}=N-J_{\rm abs}$。这个选择会随面元和实际磁端而变，故 (2) 无法直接对它定号。以下额外假定，所取真实子列在分离点上的盒单位两点切线是 $K(X)=c_*|X|^{-p_0}$，$p_0>0,c_*>0$，并采用其[分离格差极限 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-stress-renormalization/work/paired-current-shear.md)。这包括[正经典留数的库内分支](fixed-shift-spectrum.md)。把极限切面平移为 $X_n=0$，$Y,Z$ 是真实上、下端的宏观坐标。令 $K_y=K(X-Y),\ K_z=K(X-Z)$，$D=\nabla_X\log K_y-\nabla_X\log K_z$。则
+每个面对角现在单独选较轻的连接。由开关恒等式，仍有 $C=|d|+4\min(P_1,P_2)$。用 $J_{\rm abs}=\gamma\sum\omega(|d_+|-|d_-|)$，并令 $L_{\min}=N-J_{\rm abs}$。这个选择会随面元和实际磁端而变，故 (2) 无法直接对它定号。以下额外假定，所取真实子列在分离点上的盒单位两点切线是 $K(X)=c_*|X|^{-p_0}$，$p_0>0,c_*>0$，并采用其[分离格差极限 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/bab77164816a545e8ff8b47089768de46764065a/research/critical-3d-ising-stress-renormalization/work/paired-current-shear.md)。这包括[正经典留数的库内分支](fixed-shift-spectrum.md)。把极限切面平移为 $X_n=0$，$Y,Z$ 是真实上、下端的宏观坐标。令 $K_y=K(X-Y),\ K_z=K(X-Z)$，$D=\nabla_X\log K_y-\nabla_X\log K_z$。则
 $$
  \frac{J_{\rm abs}}{\chi_R/R}\longrightarrow
  j_{\min}=\gamma\int g(Y)f(Z)\,dY\,dZ\int_{X_n=0} K_yK_z

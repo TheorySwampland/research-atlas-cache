@@ -28,10 +28,10 @@ This is a static susceptibility statement. It is not an upper bound on the Poiss
 
 ## Source and inherited identity
 
-All source identities in this note refer to `ACACIA0047/xxx-spin-chain` at commit `7b7fd2ff9a22eb2d646826bff4c6f459dd502062`:
+All source identities in this note refer to `TheorySwampland/xxx-spin-chain` at commit `7b7fd2ff9a22eb2d646826bff4c6f459dd502062`:
 
-- [Difference-current contact capacity](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/difference-current-contact-capacity.md), especially equations (12)–(13), (20), (27)–(34).
-- [Static charge capacity](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/static-charge-capacity.md), especially the exact innovation factorization and its telescoped physical-current capacity.
+- [Difference-current contact capacity](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/difference-current-contact-capacity.md), especially equations (12)–(13), (20), (27)–(34).
+- [Static charge capacity](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/static-charge-capacity.md), especially the exact innovation factorization and its telescoped physical-current capacity.
 
 The present proof uses the reference's exact kernel, its identification of the finite-charge supremum with Fourier optimization, and its uniform derivative envelopes. It does not assume Bethe completeness or a hydrodynamic closure. The new steps are the near-diagonal innovation limit and the decomposition that isolates both logarithmic coefficients.
 

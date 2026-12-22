@@ -33,7 +33,7 @@
 \[
  c_f b^{3/2}\le \sqrt{V_{br}/V_r}\le C_f b^{5/2}.
 \]
-固定 \(b\) 足够大，使此区间严格位于 (2) 两端之间。从当前尺度 \(br\) 走到 \(r\) 时，选唯一相应的 \(p_j\) 使 \(A_b(p_j)=\sqrt{V_{br}/V_r}\)。只读取原参考窗二点，毋须猜测临界指数。第 \(j\) 步后磁振幅的累积因子恰为 \(\sqrt{V_R/V_r}\)。这校准的是常源传递与原方差单位，未假定编辑后整窗的方差都等于原方差。[原窗尺度及滑动红外](https://github.com/ACACIA0047/research-atlas-cache/blob/9b6886a7899f4d2d9be3d3aa2d49fbcf93cd4169/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/cylinder-wall-memory.md)
+固定 \(b\) 足够大，使此区间严格位于 (2) 两端之间。从当前尺度 \(br\) 走到 \(r\) 时，选唯一相应的 \(p_j\) 使 \(A_b(p_j)=\sqrt{V_{br}/V_r}\)。只读取原参考窗二点，毋须猜测临界指数。第 \(j\) 步后磁振幅的累积因子恰为 \(\sqrt{V_R/V_r}\)。这校准的是常源传递与原方差单位，未假定编辑后整窗的方差都等于原方差。[原窗尺度及滑动红外](https://github.com/TheorySwampland/research-atlas-cache/blob/9b6886a7899f4d2d9be3d3aa2d49fbcf93cd4169/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit/work/cylinder-wall-memory.md)
 
 由于 \(P_p/A_b(p)\) 是非负、保常数的局部平均，最终的归一源型是初始窗函在 \(C b^j\) 个原格距以内的加权平均。因此逐站与 \(f_i(u/r)\) 相差至多 \(C_f/r\)，仍支撑在一枚 \(O(r)\) 的立方中。对四个槽逐一替换源型，由零场负四阶逐点非负，将误差用该大立方指示窗 \(E\) 的 \((C_f/r)U_c(E,E,E,E)\) 上盖。后者至多 \((3C_f/r)\operatorname{Var}(E)^2\le (C'_f/r)V_r^2\)。除以原 \(V_R^2\) 后，四个磁振幅恰好抵消原与现方差的比，证得 (1)。
 

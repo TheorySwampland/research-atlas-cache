@@ -43,11 +43,11 @@ H_{\mathrm{bos}}=T+V,
 V_m=\frac{Nm^2}{2}|X|^2.
 \]
 
-Here \(|X|^2=\sum_I\operatorname{Tr}X_I^2\), \(d=N^2-1\), and \(\{\psi_\alpha^a,\psi_\beta^b\}=\delta_{\alpha\beta}\delta_{ab}\). All source links are pinned to `104716666422a5bb310d009b335baf713fea58a5` in `ACACIA0047/bfss-matrix-model`:
+Here \(|X|^2=\sum_I\operatorname{Tr}X_I^2\), \(d=N^2-1\), and \(\{\psi_\alpha^a,\psi_\beta^b\}=\delta_{\alpha\beta}\delta_{ab}\). All source links are pinned to `104716666422a5bb310d009b335baf713fea58a5` in `TheorySwampland/bfss-matrix-model`:
 
-- [Balanced supercharge split](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/balanced-supercharge-split.md), equations (1)–(3), fixes the original supercharge normalization and \(H_0=16^{-1}\sum_\alpha Q_\alpha^2\) on singlets.
-- [Projected external supercharge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/projected-external-supercharge.md), equation (12), records the one-particle Yukawa identity \(\|h_X\|_{\mathrm{HS}}^2=32N|X|^2\).
-- [Adjacent rank Gram comparison](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-gram.md), equations (19)–(25), supplies the top-exterior restriction witness that motivates this compression.
+- [Balanced supercharge split](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/balanced-supercharge-split.md), equations (1)–(3), fixes the original supercharge normalization and \(H_0=16^{-1}\sum_\alpha Q_\alpha^2\) on singlets.
+- [Projected external supercharge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/projected-external-supercharge.md), equation (12), records the one-particle Yukawa identity \(\|h_X\|_{\mathrm{HS}}^2=32N|X|^2\).
+- [Adjacent rank Gram comparison](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-gram.md), equations (19)–(25), supplies the top-exterior restriction witness that motivates this compression.
 
 The compression, off-diagonal estimate, and balanced-plane identity below are deductions of this attempt. They do not assert a theorem for the whole adjacent-rank restriction kernel.
 

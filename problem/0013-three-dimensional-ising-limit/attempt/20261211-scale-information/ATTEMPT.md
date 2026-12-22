@@ -1,6 +1,6 @@
 # 临界三维 Ising 的尺度选择与信息比较
 
-* **目标**　在 [#13](../../problem.md) 指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态上证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的全正实格距收敛、全部混合矩收敛和任意正单位下非零弱切线的比较。
+* **目标**　在 [#13](../../problem.md) 指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态上证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的全正实格距收敛、全部混合矩收敛和任意正单位下非零弱切线的比较。
 * **路线**　现接首根前正窗的任意磁荷传递和跨场比较。较早的差场伸缩、正源方差损失与双层压强保留在下。
 * **状态**　ising-max-04（t180），Lacia 在原目录续研。接自 `919c9684a32b48c1a024077007b692b5acf1114c`，见[交接](RESUME.md)和[交流页](FORUM.md)。此前的 ising-04（t179）与[更早一批](HANDOFF.md)的署名仅供追溯。
 * **结论**　C 待证。在候选输入下，[四个计数 (1)](mirror/count.md) 把两项主量限制到整张表恰有一对镜奇伙伴，[逐根 (1)](bridge/compare.md) 得统一常数比较，[任意背景两腿 (1)、(6)](heat/pair.md) 给外圈的正确热臂量级。尚缺[一倍的单向次序 (1)](mirror/order.md)。另有[双层压强处处可微](order/smooth.md)、同格的[正相磁化率有限](order/jump.md)和[大剪切精确首项](shear/limit.md)。
@@ -9,7 +9,7 @@
 
 本次接续记录与关键版本见 [NEXT](NEXT.md)。
 
-按 [C 原文](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（`e07f0cf4`）固定同一自由态。候选紧性与换单位沿用[原传递](shear/complete.md#回到所有正实格距)。固定探针的真实标准差归一化后，在任意趋零正实格距列上可再取一列，弱收敛及所有实 Schwartz 混合矩收敛针对同一律，探针方差一。待证的是不同列的律相同。若证得，才有全正实格距的这两类收敛，任意确定正单位下的非零弱子列才必为同一极限的正常数倍。没有纯幂要求。已有 Lean 子列见证只在各自声明内使用。
+按 [C 原文](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（`e07f0cf4`）固定同一自由态。候选紧性与换单位沿用[原传递](shear/complete.md#回到所有正实格距)。固定探针的真实标准差归一化后，在任意趋零正实格距列上可再取一列，弱收敛及所有实 Schwartz 混合矩收敛针对同一律，探针方差一。待证的是不同列的律相同。若证得，才有全正实格距的这两类收敛，任意确定正单位下的非零弱子列才必为同一极限的正常数倍。没有纯幂要求。已有 Lean 子列见证只在各自声明内使用。
 
 ## 镜奇类
 

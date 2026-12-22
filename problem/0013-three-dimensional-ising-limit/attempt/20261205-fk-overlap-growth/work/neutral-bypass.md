@@ -14,7 +14,7 @@
  \ \le C G_\infty(s,t)^2 .                                           \tag{1}
  \end{aligned}
 \]
-直接走 \(st\) 需 \(m_{st}\ge1\)，其期望为 \(\beta G_U(s,t)\)。对较长的简单路，首末单位 \(sv,zt\) 只能来自 \(m\)。按这两个单位计数并移去后，\(m\) 新添端点 \(s,v,z,t\)，且总流在公共子图 \(U\setminus K\) 内有一条 \(v,z\) 路。沿该路换色，\(n_0\) 得 \(v,z\) 两源，\(m\) 留 \(s,t\) 两源。撤去换回所需的路要求即可用配分比上盖。\(v=z\) 时换色为空。最后用 GKS 增域及两次一步磁腿比较，近邻项也只改变常数。这个换源方式与两根之间的中性接触计数相同。[两种余图中的首末单位换源](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#间接接触由哪一枚中性分量支付)
+直接走 \(st\) 需 \(m_{st}\ge1\)，其期望为 \(\beta G_U(s,t)\)。对较长的简单路，首末单位 \(sv,zt\) 只能来自 \(m\)。按这两个单位计数并移去后，\(m\) 新添端点 \(s,v,z,t\)，且总流在公共子图 \(U\setminus K\) 内有一条 \(v,z\) 路。沿该路换色，\(n_0\) 得 \(v,z\) 两源，\(m\) 留 \(s,t\) 两源。撤去换回所需的路要求即可用配分比上盖。\(v=z\) 时换色为空。最后用 GKS 增域及两次一步磁腿比较，近邻项也只改变常数。这个换源方式与两根之间的中性接触计数相同。[两种余图中的首末单位换源](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#间接接触由哪一枚中性分量支付)
 
 设 \(a,b\) 均存活，在原 \(K\) 留下的正边中已经分离。将这些根边的全部存活连通片分成两岸，连孤立根站也指派一岸，使 \(a,b\) 各居一岸。每条能接回的真路，按其接触 \(K\) 的站依次看，至少有一段从一岸出发、内部避开 \(K\)、到达另一岸。这一段须用 (1)。因此
 \[
@@ -45,7 +45,7 @@
        \sum_{l\le |z|_\infty\le CR}G_\infty(z)^3
  \ \le C b_R^4(g/l)^{3/2}.                                            \tag{3}
 \]
-确实，在完整 \(D\) 给独立的带源根另补一份真空，其两访界上盖 \(\Pr(s,t\in K)\le C q(R)G_\infty(s,t)\)。这是因为 \(\sup_x G_D(x,M)\le Cq(R)\)。删集 \(W\) 独立于这枚完整根，由深内盒计数有 \(\Pr(W\cap Q_g(s)\ne\varnothing)\le C q(R)g^{3/2}b_{Cg}^{3/2}\)。条件给定 \(K,W\) 后才用 (1)，另外两份费用可按二者的独立性相乘。对 \(s,t\) 求和即得首界。MMS 和平方泡图给 \(G_\infty(z)\le C\sqrt{b_R}/(1+|z|_\infty)^{3/2}\) 于宿主内的距离，并有 \(R^3q(R)^2\le C b_R\)。代入立得第二界，其中 \(b_R\) 的固定几何常数预先取得足够大。[深内盒的命中界](bulk-capture.md) · [完整根的两访上盖](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
+确实，在完整 \(D\) 给独立的带源根另补一份真空，其两访界上盖 \(\Pr(s,t\in K)\le C q(R)G_\infty(s,t)\)。这是因为 \(\sup_x G_D(x,M)\le Cq(R)\)。删集 \(W\) 独立于这枚完整根，由深内盒计数有 \(\Pr(W\cap Q_g(s)\ne\varnothing)\le C q(R)g^{3/2}b_{Cg}^{3/2}\)。条件给定 \(K,W\) 后才用 (1)，另外两份费用可按二者的独立性相乘。对 \(s,t\) 求和即得首界。MMS 和平方泡图给 \(G_\infty(z)\le C\sqrt{b_R}/(1+|z|_\infty)^{3/2}\) 于宿主内的距离，并有 \(R^3q(R)^2\le C b_R\)。代入立得第二界，其中 \(b_R\) 的固定几何常数预先取得足够大。[深内盒的命中界](bulk-capture.md) · [完整根的两访上盖](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
 
 例如在剩余平方边际，取 \(g\asymp R^\gamma,\ l\asymp R^\lambda\)，\(0\le\gamma<\lambda\le1\)。上述概率至多 \(R^{-3(\lambda-\gamma)/2+o(1)}\)。若进一步限制到某个概率至少 \(R^{-o(1)}\) 的真实命中事件，这个幂差在条件概率中仍保留。也可对 \(g\) 取所有二幂。在任意固定 \(0<\varepsilon<1\) 下，以概率至少 \(1-\varepsilon\)，每段从 \(\mathcal P\) 出发的这种绕路都满足
 \[

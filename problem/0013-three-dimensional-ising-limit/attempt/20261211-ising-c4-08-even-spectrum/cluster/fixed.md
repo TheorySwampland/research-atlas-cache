@@ -1,6 +1,6 @@
 # 固定绝对宽度的二位置判据
 
-本端 ising-c2-08，Lacia。采用[单磁热波 (1)–(10)](heat.md)、[独立双热参数 (1)–(6)](../charge/cool.md)、[磁腿的实际位置支撑 (1)–(2)](leg.md)、[固定传播半径 (1)–(4)](band.md)及[二位置检验 (5)](tube.md)的候选上游。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+本端 ising-c2-08，Lacia。采用[单磁热波 (1)–(10)](heat.md)、[独立双热参数 (1)–(6)](../charge/cool.md)、[磁腿的实际位置支撑 (1)–(2)](leg.md)、[固定传播半径 (1)–(4)](band.md)及[二位置检验 (5)](tube.md)的候选上游。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 
 ## 判据
 

@@ -12,7 +12,7 @@ Let `G_t` be the selected stationary Ishimori flow with
 \tag{1}
 \]
 
-and iid uniform spins at each fixed time. The selected flow has smooth local trajectories with no antiparallel collision on a compact time interval. These are precisely the inputs from the reference [selected-chain construction](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/sequential-ishimori-flow.md) and [selected periodic-chain limit](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/critical-ring-limit.md).
+and iid uniform spins at each fixed time. The selected flow has smooth local trajectories with no antiparallel collision on a compact time interval. These are precisely the inputs from the reference [selected-chain construction](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/sequential-ishimori-flow.md) and [selected periodic-chain limit](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/critical-ring-limit.md).
 
 Take a real finite spin packet
 

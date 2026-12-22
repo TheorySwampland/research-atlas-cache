@@ -7,13 +7,13 @@
 
 ## 任务与来源
 
-题目为本目录所属的 [problem.md](../../problem.md)。本尝试只修改自己的目录。参考仓库固定于 `ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`；初始工作仓库为 `ACACIA0047/research-atlas-cache@00a653727ca9a942994dd60e4f560813fb56fb67`。开始日期为用户时区的 2026-10-28。
+题目为本目录所属的 [problem.md](../../problem.md)。本尝试只修改自己的目录。参考仓库固定于 `TheorySwampland/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892`；初始工作仓库为 `TheorySwampland/research-atlas-cache@00a653727ca9a942994dd60e4f560813fb56fb67`。开始日期为用户时区的 2026-10-28。
 
 已阅读两个 Hodge 单元的入口、相关历史与当前交接，精读用户指定的三份原始证明及其相关后续。旧交接中的配额暂停属于此前批次；本轮用户明确指定在本仓库新建尝试并继续。
 
 ## 第十批次：完整纤维、半典范模与椭圆见证
 
-续算日期：2026-10-30（UTC；对应此前 America/Los_Angeles 记录的 2026-10-29）；承接 [0a0d7f1ac5a3](https://github.com/ACACIA0047/research-atlas-cache/commit/0a0d7f1ac5a367f9f1e647d6b3961bd53126953d)。本批仍在实际 nonfibred smooth-flop 最小选择子、有限曲线型基底与已证 small ordinary graph 的范围；完整假设见 [assumption-audit.md](work/assumption-audit.md) 及三份新稿。内部输入的 pending-review 地位不变。
+续算日期：2026-10-30（UTC；对应此前 America/Los_Angeles 记录的 2026-10-29）；承接 [0a0d7f1ac5a3](https://github.com/TheorySwampland/research-atlas-cache/commit/0a0d7f1ac5a367f9f1e647d6b3961bd53126953d)。本批仍在实际 nonfibred smooth-flop 最小选择子、有限曲线型基底与已证 small ordinary graph 的范围；完整假设见 [assumption-audit.md](work/assumption-audit.md) 及三份新稿。内部输入的 pending-review 地位不变。
 
 **完整概形纤维可以回到实际 CY 源端。** ordinary graph 到 $X\times Y$ 是闭浸入，所以整个 $b_X$ 纤维（含一般点重数、嵌入点）都是实际源子概形，完整 $H$ 截面在其上限制秩至多一。历史原子 Serre 定理在 $r\ge4$ 时给纤维上的 $H^1(H)$ 消失；相对维数至多一的最高次基变换无需平坦性，因而
 
@@ -65,7 +65,7 @@ $$H^3_{\mathfrak n}(D)_3,\qquad H^2_{\mathfrak n}(D)_4,\qquad H^1_{\mathfrak n}(
 
 ## 第九批次：逐基点的源曲线与完整环微分窗口
 
-续算日期：2026-10-29（America/Los_Angeles；UTC 2026-10-30）；承接 [63896698cb00](https://github.com/ACACIA0047/research-atlas-cache/commit/63896698cb0034c601d9660212cc57204727f4d1)。继续保留实际 nonfibred smooth-flop 最小选择子、有限曲线型分类及各历史输入的准确范围；不把曲线次数当作完整除子体积。
+续算日期：2026-10-29（America/Los_Angeles；UTC 2026-10-30）；承接 [63896698cb00](https://github.com/TheorySwampland/research-atlas-cache/commit/63896698cb0034c601d9660212cc57204727f4d1)。继续保留实际 nonfibred smooth-flop 最小选择子、有限曲线型分类及各历史输入的准确范围；不把曲线次数当作完整除子体积。
 
 **Nadel 缺陷必须回到每个原基点。** 写 $I_p=(x,y,z^{k_p})$、$\Delta=\sum k_p>0$、$W_j=H^0(HI^{j+1})$。当 $j>2,\dim W_j\ge2$ 时，令 $c=2/j$，由实际 $W_j$ 的基理想 $\mathfrak b_j$ 构造
 
@@ -110,7 +110,7 @@ $$\Delta-s\le h^2(T,\Omega_T(2A))+3h^1(T,\Omega_T(3A))
 
 ## 第八批次：Rees 支持、实际 jets 与厚点提升代价
 
-续算日期：2026-10-30（UTC）；承接 [05e069caf797](https://github.com/ACACIA0047/research-atlas-cache/commit/05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc)。仍取实际 $V=H^3=\mu_{\mathrm{mov}}(X)$，保留 nonfibred smooth-flop 残余、原子性及各历史输入的准确范围。
+续算日期：2026-10-30（UTC）；承接 [05e069caf797](https://github.com/TheorySwampland/research-atlas-cache/commit/05e069caf7972ee1ff5c9bcd760f80cfbe5c41dc)。仍取实际 $V=H^3=\mu_{\mathrm{mov}}(X)$，保留 nonfibred smooth-flop 残余、原子性及各历史输入的准确范围。
 
 **一般第一像的剩余缺陷必须依附于保留的 Rees 曲面。** 对原基理想的正规图 $\mathcal B$，$P=M+F$ 且 $F$ 相对第一像态射 $b$ ample。把整个 Cartier $F$ 限制到 surviving Rees 曲面像的补集，负性引理迫使其为零，进而 $b$ 在该补集同构。每个连通 Rees 配置都必须含至少一个映到曲面的分量。结合此前排除源素因子的定理，若每个连通配置仅有一个 Rees 素除子，则 $b$ small；实际约化整 lci 曲线基底属于这一类。共同截面核的余维改进为 $3\alpha$，其中 $\alpha=FM^2$，剩余除子收缩另有
 
@@ -150,7 +150,7 @@ $$\Delta-s\le3\dim T_R^2(-3)+3\dim T_R^3(-4)+\dim T_R^4(-5).$$
 
 ## 第七批次：一般第一像、厚度预算与残余曲线排除
 
-续算日期：2026-10-30（UTC）；承接 [08e391ee27ea](https://github.com/ACACIA0047/research-atlas-cache/commit/08e391ee27eafd8b429f3419099c33a79a4f1fee)。保持实际 nonfibred smooth-flop 最小选择子、原低 Chern 残余及全部输入地位。以下各模型均有独立标记，不把第一正规像当成完整 CY ample 模型。
+续算日期：2026-10-30（UTC）；承接 [08e391ee27ea](https://github.com/TheorySwampland/research-atlas-cache/commit/08e391ee27eafd8b429f3419099c33a79a4f1fee)。保持实际 nonfibred smooth-flop 最小选择子、原低 Chern 残余及全部输入地位。以下各模型均有独立标记，不把第一正规像当成完整 CY ample 模型。
 
 **一般基底也能排除源素因子收缩。** 在原基理想的正规吹起 $\beta:\mathcal B\to T$ 上，写 $P=\beta^*A=M+F$、$F=\sum b_iE_i$。正规图到 $T\times Y$ 是有限态射；不假定它是闭嵌入。由此得到
 
@@ -182,7 +182,7 @@ $$\boxed{\lambda\le4k_*^2\Delta.}$$
 
 ## 第六批次：孤立小收缩、完整环识别与负伴随代价
 
-续算日期：2026-10-29（UTC）；承接 [687f9ff1b52b](https://github.com/ACACIA0047/research-atlas-cache/commit/687f9ff1b52bf10c48749fce1d25b07ec61ef74f)。原实际最小选择子和各历史输入的范围不变。新 Hodge 构造另选充分一般的 dense 点组，不声称此前固定 retained tuple 自动扩展到它。
+续算日期：2026-10-29（UTC）；承接 [687f9ff1b52b](https://github.com/TheorySwampland/research-atlas-cache/commit/687f9ff1b52bf10c48749fce1d25b07ec61ef74f)。原实际最小选择子和各历史输入的范围不变。新 Hodge 构造另选充分一般的 dense 点组，不声称此前固定 retained tuple 自动扩展到它。
 
 **曲线型分支的第一像只剩有限个小收缩缺陷。** 在 $\delta_2=0$ 的有限曲线型分支，原理想在完整 CY ample 模型 $T$ 上的普通吹起 $\mathcal X$ 已是 Gorenstein canonical，且 $K_{\mathcal X}=2E$。实际截面原子性迫使到第一正规像 $b:\mathcal X\to Y$ 没有例外素除子。其非同构像是有限集，恰等于 $Y$ 的非 $\mathbf Q$-Gorenstein locus。令
 
@@ -235,7 +235,7 @@ $$\boxed{h^{1,1}+h^{2,1}<1048V^{3/4}-2N_0-722.}$$
 
 ## 第五批次：一次恢复与两种二次缺口的精确区别
 
-续算日期：2026-10-29（UTC）；承接 [c8735e1fee12](https://github.com/ACACIA0047/research-atlas-cache/commit/c8735e1fee12997e18e32d5ed267442083da3aa8)。仍使用实际非纤维化 smooth-flop 最小选择子及同一个合格 retained 点组，未把任意局部模型当作实际 CY 反例。
+续算日期：2026-10-29（UTC）；承接 [c8735e1fee12](https://github.com/TheorySwampland/research-atlas-cache/commit/c8735e1fee12997e18e32d5ed267442083da3aa8)。仍使用实际非纤维化 smooth-flop 最小选择子及同一个合格 retained 点组，未把任意局部模型当作实际 CY 反例。
 
 **先纠正历史输入的使用范围。** pinned reference 的 `all-chern-canonical-section-normality.md` 已在 $V\ge730$ 的同一最小选择子分支证明一般 $H$ 截面 normal Du Val，并给 $|2H|$ 自由，**没有额外 Chern 条件**。这不是本次新发现的定理；其内部 conductor 证明明确仍待复核，也不属于三个明确采用的 `openai/math` 稿件。新应用的这一依赖单独列在 [du-val-source-recovery.md](work/du-val-source-recovery.md)。
 
@@ -283,7 +283,7 @@ $$\boxed{\epsilon_n=\frac{n^3-n}{6}\Delta+
 
 ## 第四批次：残余基点原样保留，源端恢复端点确定
 
-续算日期：2026-10-29（UTC）；承接 [93e3eafae7b0](https://github.com/ACACIA0047/research-atlas-cache/commit/93e3eafae7b0b9da6469a7f53e4341e388274b61)。继续使用同一个实际最小选择子、$m\ge51$、reserve-21 点数与完整 $U=H^0(Q_m)$；所有 nonfibred smooth-flop 和采用输入的范围不变。
+续算日期：2026-10-29（UTC）；承接 [93e3eafae7b0](https://github.com/TheorySwampland/research-atlas-cache/commit/93e3eafae7b0b9da6469a7f53e4341e388274b61)。继续使用同一个实际最小选择子、$m\ge51$、reserve-21 点数与完整 $U=H^0(Q_m)$；所有 nonfibred smooth-flop 和采用输入的范围不变。
 
 **新增残余基点已排除。** 在固定的原 $|H|$ 基点解消上，移动标记点的关联空间具有如下约束：任何新增基点分支只能依赖一个标记点，而且两端都支配源端。两端因而可同时落在单点 Seshadri 好集合；不要求二者独立。已有 $\epsilon(H;x)\ge V^{1/3}/3>m+5$，配合两点吹起上的 nef 凸组合与 Kawamata–Viehweg 消失，分离该标记点的 $m$ 阶消失条件和另一端的点值，产生矛盾。
 
@@ -325,7 +325,7 @@ $$\delta_n=\frac{n^3-n}{6}\Delta-\frac{n^2-n}{4}\eta,\qquad
 
 ## 第三批次：degree-one 的实际源端恢复
 
-续算日期：2026-10-29（UTC）；承接已提交的 [4ddb6e59a523](https://github.com/ACACIA0047/research-atlas-cache/commit/4ddb6e59a523466f18d997c8f6d445ea82c1bfa5)。本批次没有另换任意双有理模型，而是继续使用同一个最小选择子、同一个 retained 点组和完整 $U$。
+续算日期：2026-10-29（UTC）；承接已提交的 [4ddb6e59a523](https://github.com/TheorySwampland/research-atlas-cache/commit/4ddb6e59a523466f18d997c8f6d445ea82c1bfa5)。本批次没有另换任意双有理模型，而是继续使用同一个最小选择子、同一个 retained 点组和完整 $U$。
 
 **先修正历史衔接的范围。** 删除二十点前的 $R_{\rm old}$ 与删除后的 $R_{\rm new}$ 是两个字段。上次结果强迫 $R_{\rm new}=\mathbf C(X)$，也使新的完整 generic canonical map 双有理；它没有排除旧 proper 字段。$5740V^{3/4}$ 的正规闭包预算要求新字段仍为四次，不能在新字段已变全后改贴到旧字段上。完整衔接、实际标记曲线、曲面数值相容性及两层 adjoint jet 障碍见 [degree-one-field-transition.md](work/degree-one-field-transition.md)。其中的无界数值数据明确未被几何实现，不是 CY 反例。
 
@@ -359,7 +359,7 @@ $$B_{U,4}=S_{m,4}\quad\Longrightarrow\quad |H|\text{ 自由}.$$
 
 ## 第二批次：实际 retained quartic 分支排除
 
-第二批次承接 [5c8e7612ae57](https://github.com/ACACIA0047/research-atlas-cache/commit/5c8e7612ae57256b47d1f196c4d3ff921aa6dafe)，沿标记点剩余三次因子推进；该批次日期为用户时区的 2026-10-28，结果已提交于 [4ddb6e59a523](https://github.com/ACACIA0047/research-atlas-cache/commit/4ddb6e59a523466f18d997c8f6d445ea82c1bfa5)。
+第二批次承接 [5c8e7612ae57](https://github.com/TheorySwampland/research-atlas-cache/commit/5c8e7612ae57256b47d1f196c4d3ff921aa6dafe)，沿标记点剩余三次因子推进；该批次日期为用户时区的 2026-10-28，结果已提交于 [4ddb6e59a523](https://github.com/TheorySwampland/research-atlas-cache/commit/4ddb6e59a523466f18d997c8f6d445ea82c1bfa5)。
 
 完整新证明见 [marked-companion-volume-exclusion.md](work/marked-companion-volume-exclusion.md)。先证明一般三维判据：若 $h^0(H-D)\le1$ 对每个源端素除子成立，实际完整点系统 $U$ 满射到各点的 leading 和 next jets，且 $Q=\pi^*H-\sum_i m_iE_i$ nef，则
 

@@ -70,9 +70,9 @@ The following exact inputs are inherited.
 1. The complete raw source lies in the full summed body ideal, and
    every nonzero coefficient $\gamma\in\mathcal B_+$ has
    $\dim S_2\gamma\ge3$. These are the
-   [adjacent-primitive theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
+   [adjacent-primitive theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
    and the complete
-   [quadratic-rank-at-most-two theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md).
+   [quadratic-rank-at-most-two theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md).
 2. For every nonzero auxiliary bivector $A$, its actual response
    coefficient map $C_A:S_2^*\to\Lambda^2U^*$ has rank $w(A)\ge4$.
    For a rank-two raw source with pencil $K$,
@@ -83,7 +83,7 @@ The following exact inputs are inherited.
    \tag{1.5}
    \]
    These are the literal same-net statements from the
-   [auxiliary-pencil theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
+   [auxiliary-pencil theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
 3. Every Grassmann auxiliary pencil is already excluded, and a
    generic net has no simultaneous $3\to4$ compression. Both results
    hold for odd $q\ge9$ in the preceding

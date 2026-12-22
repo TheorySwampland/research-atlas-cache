@@ -96,4 +96,4 @@ $L(u)=2\sum_{m\ge1,\ m\text{ 奇}}e^{-mu}/m$。抵消增长项后，
  =\tfrac43(2^{j-i}+2^{i-j})
      H\left(\tfrac12(2^{j-i}+2^{i-j})\right).
 \]
-$H(s)=2/(3s)+O(s^{-3})$，所以非对角值与 $16/9$ 相差 $O(4^{-|i-j|})$。从而 $\|(3/(4n))\sum_{j=1}^n b_j-e\|_2^2=O(1/n)$。这是 [旧线性重构](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/linear-carrier-reconstruction.md) 在极限条件谱上的版本。它并未控制不同衰减率之间的时间演化矩阵元。仅用 (1) 和 (3) 尚不能从一次时间形式求出 $\mathcal F$。
+$H(s)=2/(3s)+O(s^{-3})$，所以非对角值与 $16/9$ 相差 $O(4^{-|i-j|})$。从而 $\|(3/(4n))\sum_{j=1}^n b_j-e\|_2^2=O(1/n)$。这是 [旧线性重构](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/linear-carrier-reconstruction.md) 在极限条件谱上的版本。它并未控制不同衰减率之间的时间演化矩阵元。仅用 (1) 和 (3) 尚不能从一次时间形式求出 $\mathcal F$。

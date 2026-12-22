@@ -65,7 +65,7 @@ $$
  =4\pi\gamma o^2 A_c^2\Big(\sum_{y,z}\omega_{yz}\Big)
        \sum_{\{e,f\}\in\nearrow} w_{ef}h_L(u)h_L(v)>0.                 \tag{4}
 $$
-$h_L$ 是带 $Q_B$ 的[穿孔单磁腿比值](two-exit-merger.md)。这里用[原图任意固定近根的接通估计 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)，它的有限磁端版本在两个分支均一致于远端相对间距。对固定 $L$ 条件于所有跨边皆空的概率有严格正常数下界，条件律给原穿孔流。将面元移至原点，故即使 $y-z$ 固定、两窗一同移远，穿孔并合率也趋一。单源删边比值及普通有限平移比再给
+$h_L$ 是带 $Q_B$ 的[穿孔单磁腿比值](two-exit-merger.md)。这里用[原图任意固定近根的接通估计 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)，它的有限磁端版本在两个分支均一致于远端相对间距。对固定 $L$ 条件于所有跨边皆空的概率有严格正常数下界，条件律给原穿孔流。将面元移至原点，故即使 $y-z$ 固定、两窗一同移远，穿孔并合率也趋一。单源删边比值及普通有限平移比再给
 $$
  Q_B^2\kappa_{4,H}(u,v,z,y)=-2 h_L(u) h_L(v)G(x)^2(1+o_{R,L}(1)),
  \quad |x|_\infty\to\infty .

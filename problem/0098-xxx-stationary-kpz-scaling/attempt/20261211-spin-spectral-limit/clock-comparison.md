@@ -29,7 +29,7 @@
 
 ## 局域表示和二体部分
 
-令 $B_{a,h}$ 为切口零的辅助自旋，取 $z$ 分量。给出 [旧稿的同切口导数](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/stationary-pair-matrix-law.md) 所需部分。相同自旋、快度 $0,h$ 的两因子按 $B_{a,0},U_{a,0}B_{a,h}$ 嵌入。按 [基本换序](one-sided-test.md) 式 (15)，$B_{a,h}$ 与 $B_{a,0}$ 的差是此嵌入下的
+令 $B_{a,h}$ 为切口零的辅助自旋，取 $z$ 分量。给出 [旧稿的同切口导数](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/stationary-pair-matrix-law.md) 所需部分。相同自旋、快度 $0,h$ 的两因子按 $B_{a,0},U_{a,0}B_{a,h}$ 嵌入。按 [基本换序](one-sided-test.md) 式 (15)，$B_{a,h}$ 与 $B_{a,0}$ 的差是此嵌入下的
 $R(-h)S_2^z R(-h)^\dagger-S_1^z$。因 $R(0)$ 是交换，差为 $O_a(h)$，嵌入保算子范数。故 $B_{a,h}$ 和两个因子的嵌入在固定 $a$ 时连续，差商只需对显式有限矩阵求导。用总自旋 $J$ 上的调和数 $H_J=\sum_{l=1}^J1/l$，得到
 \[
  D_a=-i[2H_J,S_1^z],\qquad

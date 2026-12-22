@@ -1,6 +1,6 @@
 # 同格辅助双层的正向态与局部作用
 
-ising-04，Lacia，2026-12-12 UTC。研究目标见 [本端入口](../ATTEMPT.md) 和 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。原格始终为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。**C 待证。** 本支给辅助双层的候选证明，所引同题前提按各篇链接和 [跨端索引](../../../../../../research-task/task/research-swarm/ising/result.md) 追溯，未全链复核或形式化。
+ising-04，Lacia，2026-12-12 UTC。研究目标见 [本端入口](../ATTEMPT.md) 和 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。原格始终为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。**C 待证。** 本支给辅助双层的候选证明，所引同题前提按各篇链接和 [跨端索引](../../../../../../research-task/task/research-swarm/ising/result.md) 追溯，未全链复核或形式化。
 
 ## 从有序到连续响应
 

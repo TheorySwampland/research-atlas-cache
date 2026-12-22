@@ -23,7 +23,7 @@
 * 把上述目标换成 $K_b\cap D$。在配对输出上，停车站 $v\in D$ 也在余下红图的 $a_j$ 分量内。已查红奇边恰是从 $a_1$ 到 $v$ 的那段迹，未查红色的奇端为 $v,a_j$，即使重合也成立。所以此时 $H$ 已经保证 $S\ne\varnothing$。式 (1) 直接付的是发生在候选盒里的物理访问。
 * 红色、蓝色两迹从 $a_1,a_k$ 交替各走一枚奇边，走不动的一色停在原处，已访站继续保留。首次在 $D$ 有共同站便停。植入态两迹都能到 $X$，所以必相遇；换源是否可逆仍须检查 $X\in S$。在配对输出，两条本色源迹已经直接相遇，未补真空的两源并图就接通四端。换源恒等式给 $P_\pi Q_\pi(H)\le u/2$，所以 (1) 左侧的**两倍**是 $u$ 的下界。此处命中及两端余路是不同的条件。
 
-这些估计在每组固定端上成立，故可对宏观分离的五盒或同窗四个槽以实际磁权积分。[一侧真空比较 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/physical-arm-encounter.md) · [三维原律选尺](planted-scale.md)
+这些估计在每组固定端上成立，故可对宏观分离的五盒或同窗四个槽以实际磁权积分。[一侧真空比较 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/physical-arm-encounter.md) · [三维原律选尺](planted-scale.md)
 
 ## 只有一个配对容易辨认时
 

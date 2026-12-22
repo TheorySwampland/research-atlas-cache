@@ -65,7 +65,7 @@ The constants are obtained from finite inequalities in this note and its compani
 
 ## 2. A rate for the exact physical SU(2) variational trial
 
-The pinned [SU(2) semiclassical trial](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md) supplies a globally defined gauge-invariant harmonic polynomial of exact ordinary type (m_1,m_2,m_3,0):
+The pinned [SU(2) semiclassical trial](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md) supplies a globally defined gauge-invariant harmonic polynomial of exact ordinary type (m_1,m_2,m_3,0):
 
 \[
 P_m=\Delta_1^{(m_1-m_2)/2}\Delta_2^{(m_2-m_3)/2}D^{m_3},
@@ -238,7 +238,7 @@ Only the further substitution
 \tag{22}
 \]
 
-uses the previously identified full-parent exterior theorem at rho_3>4, as recorded in the pinned [ordinary threshold proof](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md). It is not deduced from the model alone in this continuation. All subsequent references to the actual parent threshold are conditional on (22).
+uses the previously identified full-parent exterior theorem at rho_3>4, as recorded in the pinned [ordinary threshold proof](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md). It is not deduced from the model alone in this continuation. All subsequent references to the actual parent threshold are conditional on (22).
 
 ## 4. A uniform slope after summing every fast grade
 

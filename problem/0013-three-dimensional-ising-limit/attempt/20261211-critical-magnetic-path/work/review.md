@@ -45,10 +45,10 @@
 
 旧稿使用 $\Gamma_R^2=\operatorname{Var}(\sum_{x\in\{0,\ldots,R-1\}^3}\sigma_x)$。由 (2.7) 和 (8.1)，$\sqrt{\operatorname{Var} M_R(\psi)}/\Gamma_R$ 有固定正的上下界。在已取得的非高斯场子列上再抽一次，使这个数趋于 $a\in(0,\infty)$。旧稿规范的场于是趋于 $aX$，其全部矩也在同一列收敛。乘正标量保持反射正性、Euclidean 不变性、聚类和定阶矩增长条件。正文最后的正跨镜二点保证反射空间中确有非零向量。这个附带推论保留旧旋转论证的核验状态，不参与定理 1.1、1.2 的证明。
 
-[plane]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md
-[fold]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md
-[shell]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md
-[bubble]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
-[rotation]: https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
-[regularity]: https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md
-[cluster]: https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md
+[plane]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md
+[fold]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md
+[shell]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md
+[bubble]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
+[rotation]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+[regularity]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md
+[cluster]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md

@@ -1,6 +1,6 @@
 # Kummer regular lift with the original boundary contact
 
-Research continuation, 2026-10-27 (UTC). The source unit remains pinned at `adaae4f7dae63e75d0921576afbdae399a83a47b`, in `ACACIA0047/lin-pei-divisibility/research/lin-pei-divisibility-2/`. The universal Lin–Pei assertion remains unresolved. This note resolves a presentation issue for the actual fractional source: regularity modulo a relation module does not by itself identify the original regular source or authorize division of a relation witness by the sewing parameter.
+Research continuation, 2026-10-27 (UTC). The source unit remains pinned at `adaae4f7dae63e75d0921576afbdae399a83a47b`, in `TheorySwampland/lin-pei-divisibility/research/lin-pei-divisibility-2/`. The universal Lin–Pei assertion remains unresolved. This note resolves a presentation issue for the actual fractional source: regularity modulo a relation module does not by itself identify the original regular source or authorize division of a relation witness by the sewing parameter.
 
 ## Result
 
@@ -16,7 +16,7 @@ These are statements about a supplied actual finite source presentation. They do
 
 ## Actual Kummer carrier and fixed normalization
 
-Use the actual lower-deck carrier from the pinned [charged fractional source](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-carrier.md) and [joint source](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/joint-fractional-source-carrier.md). Thus
+Use the actual lower-deck carrier from the pinned [charged fractional source](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-carrier.md) and [joint source](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/joint-fractional-source-carrier.md). Thus
 
 \[
 m>\max(2n,3)\text{ is prime},\quad d=-(n-s),\quad 0\le s<n,

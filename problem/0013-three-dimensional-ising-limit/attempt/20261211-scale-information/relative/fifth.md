@@ -1,6 +1,6 @@
 # 第五批索引
 
-ising-04，Lacia。对象为三维最近邻、单位耦合、精确临界、零场、无限体积自由态的实际磁切线，单位距二点取一。目标仍为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。下列均为候选条件推导，未形式化，沿用所引上游及其限制。**未完成 C**。
+ising-04，Lacia。对象为三维最近邻、单位耦合、精确临界、零场、无限体积自由态的实际磁切线，单位距二点取一。目标仍为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。下列均为候选条件推导，未形式化，沿用所引上游及其限制。**未完成 C**。
 
 ## 两枚单磁波的局部排除
 

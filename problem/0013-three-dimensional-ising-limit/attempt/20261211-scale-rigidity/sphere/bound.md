@@ -1,6 +1,6 @@
 # 用一根水平轴和实际磁二点定标的全律判据
 
-采用[实际磁谱下盖 (1)–(5)](average.md)、[弱极限 (1)–(7)](residue.md)、t16v [首态选择的正反向][select]与 07 [固定点消漂][drift]及所列候选前提。模型及全部正实格距量词见[完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全程只用子列上的轴距一或固定探针单位，不要求原格收敛到纯幂。
+采用[实际磁谱下盖 (1)–(5)](average.md)、[弱极限 (1)–(7)](residue.md)、t16v [首态选择的正反向][select]与 07 [固定点消漂][drift]及所列候选前提。模型及全部正实格距量词见[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全程只用子列上的轴距一或固定探针单位，不要求原格收敛到纯幂。
 
 ## 一项待证上盖
 

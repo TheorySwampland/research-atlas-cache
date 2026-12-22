@@ -6,7 +6,7 @@
 
 ## 目标校准
 
-本尝试接续 `adjoint-qcd2` 当前修订后的题目。参考快照为 [`dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81`](https://github.com/ACACIA0047/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81)，具体目标来自 `adjoint-qcd2-sine-law-2` 的 [修订题面](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/input/66-adjoint-qcd2-sine-law.md)。
+本尝试接续 `adjoint-qcd2` 当前修订后的题目。参考快照为 [`dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81`](https://github.com/TheorySwampland/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81)，具体目标来自 `adjoint-qcd2-sine-law-2` 的 [修订题面](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/input/66-adjoint-qcd2-sine-law.md)。
 
 工作仓库 `problem.md` 仍是旧的 bare link-zero 参考约定；参考仓库旧单元已给出针对该约定的否定论证。新单元把参考改为
 

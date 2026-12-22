@@ -49,7 +49,7 @@
 \]
 末步用二阶矩，以及 \(\mu^2/(\mu+C T_R)\) 随 \(\mu=EM\) 增加。分母为零时按零处理。若 \(H_R\) 有固定正下界且 \(T_R\le C H_R^2\) 沿无界共同尺度成立，即得到方差归一非高斯子列。此处的 \(H_R,T_R\) 是实际热响应，均未被一个假定的临界幂替代。
 
-从低阶原估计已知 \(H_R\ge cJ_R/b^2\)。另一方面，在 (3) 中 \(w,z\) 相邻、两条余腿 \(wv,zd\) 的长度至少为盒间距的固定倍数（在有宏观源缓冲的 \(U\) 内）。[有限宿主的近根互斥上盖 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/a34f269f85fcf4ede093c4eadbcb079182210cac/research/critical-3d-ising-lorentzian/work/fused-local-cut.md)给一个随距离趋零的 \(\epsilon\)。两个温导方向都可用此界。于是
+从低阶原估计已知 \(H_R\ge cJ_R/b^2\)。另一方面，在 (3) 中 \(w,z\) 相邻、两条余腿 \(wv,zd\) 的长度至少为盒间距的固定倍数（在有宏观源缓冲的 \(U\) 内）。[有限宿主的近根互斥上盖 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/a34f269f85fcf4ede093c4eadbcb079182210cac/research/critical-3d-ising-lorentzian/work/fused-local-cut.md)给一个随距离趋零的 \(\epsilon\)。两个温导方向都可用此界。于是
 \[
  T_R\le C J_R \sum_{z\in Q_{CR}}G_\infty(z)^2
              \epsilon(c|z|_\infty)=o(J_R b).                          \tag{6}

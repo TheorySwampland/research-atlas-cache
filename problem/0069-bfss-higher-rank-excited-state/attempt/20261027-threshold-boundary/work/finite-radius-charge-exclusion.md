@@ -50,7 +50,7 @@ For a fixed physical energy e>0 assume
 \tag{4}
 \]
 
-The requirement is on the whole eigenspace, not on one chosen basis. For the complete SU(3) band \(0<e\le M\), the inherited [zero-accumulation note](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md), equation (3), supplies such a qualitative \(C_M\). Its value and its research proof chain have not been independently certified here. At other ranks this note asserts no band-wide moment theorem.
+The requirement is on the whole eigenspace, not on one chosen basis. For the complete SU(3) band \(0<e\le M\), the inherited [zero-accumulation note](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md), equation (3), supplies such a qualitative \(C_M\). Its value and its research proof chain have not been independently certified here. At other ranks this note asserts no band-wide moment theorem.
 
 Set \(a=\sqrt e\), and restrict first to the positive charge eigenspace \(\mathscr E_a=\ker(Q-a)\). On that space (4) applies because \(Qu=au\) implies \(u\in D(Q^2)\) and \(H_Nu=e u\).
 

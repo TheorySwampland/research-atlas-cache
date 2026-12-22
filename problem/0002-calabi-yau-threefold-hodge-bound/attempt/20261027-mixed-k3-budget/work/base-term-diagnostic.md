@@ -4,7 +4,7 @@ Date: 2026-10-27. Status: explicit effective K3 allocation countermodel. This is
 
 ## Question
 
-The source [conic-base note, (CB9)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) uses effective complementary allocations
+The source [conic-base note, (CB9)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) uses effective complementary allocations
 
 $$
 A_1=n_1+b_1-b_2=\sum_a\lambda_ac_aC_a,

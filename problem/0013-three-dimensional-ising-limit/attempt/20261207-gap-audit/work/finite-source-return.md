@@ -14,7 +14,7 @@
 \]
 这里 $\Gamma(t)=\log[\langle e^{tF}\rangle_H/(\langle e^{tX}\rangle_H\langle e^{tY}\rangle_H)]$。第一项比较用两个独立副本的同号域、分歧域的负相关。第二项是在左窗取 $\pm tX$ 时，对右窗共同底场由零积分至 $tY$，每一步应用 Ding–Song–Sun 的磁化差比较。最后一项是 GHS。未加场的全格负四阶上盖有限宿主的同窗负四阶。各步均使用原体方差；以有限盒方差替代时须保留方差比平方。[复本证明与零场二点矩阵界](soft-star-comparison.md) · [单侧场及磁根](one-sided-star-response.md) · [原零点四阶界](two-block-current.md)
 
-在磁腿良好的无界尺度，只须证明某个固定 $a>0$ 有 $\limsup(\theta-K)>0$。其中 $K$ 是普通铁磁图中两端号二点的反双曲正切，该二点等于软星 FK 的两端相连概率。任何为方便消元而作的**正向增键**都给 $K$ 的上盖，式 (1) 中的 $G,V$ 始终在修改前读取。保住严格差额的增强图可直接回传到原场。这个方向也能只研究单侧真实场，若 $G/V\ge c>0$ 且 $m/(tG)\le1-\delta$，就足以排除高斯。单侧混合响应的正谱形式已有更强系数；这里只用来定位需支付的物理费用。[已有混合源 MR2–MR4](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)
+在磁腿良好的无界尺度，只须证明某个固定 $a>0$ 有 $\limsup(\theta-K)>0$。其中 $K$ 是普通铁磁图中两端号二点的反双曲正切，该二点等于软星 FK 的两端相连概率。任何为方便消元而作的**正向增键**都给 $K$ 的上盖，式 (1) 中的 $G,V$ 始终在修改前读取。保住严格差额的增强图可直接回传到原场。这个方向也能只研究单侧真实场，若 $G/V\ge c>0$ 且 $m/(tG)\le1-\delta$，就足以排除高斯。单侧混合响应的正谱形式已有更强系数；这里只用来定位需支付的物理费用。[已有混合源 MR2–MR4](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)
 
 ## 一条可把细层费用加完的正调节轨迹
 

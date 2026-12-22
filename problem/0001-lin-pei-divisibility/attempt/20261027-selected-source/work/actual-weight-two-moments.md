@@ -8,10 +8,10 @@ The isolated moments are not intrinsic invariants of the source. Two legal compi
 
 Use the pinned source notes:
 
-- [charged-vacuum-complete-source.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-vacuum-complete-source.md), equations (5)–(13), including its complete common singular kernel.
-- [charged-vacuum-mode-carrier.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-vacuum-mode-carrier.md), equations (4)–(7a), including the alternating original field order.
-- [charged-contracted-fractional-star-return.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-star-return.md), equations (14), (19a)–(23), for the full raised inputs and the actual endpoint simplification.
-- [charged-neutral-source-reconstruction.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-neutral-source-reconstruction.md), equations (4)–(7), for the literal homogeneous star coefficients.
+- [charged-vacuum-complete-source.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-vacuum-complete-source.md), equations (5)–(13), including its complete common singular kernel.
+- [charged-vacuum-mode-carrier.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-vacuum-mode-carrier.md), equations (4)–(7a), including the alternating original field order.
+- [charged-contracted-fractional-star-return.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-star-return.md), equations (14), (19a)–(23), for the full raised inputs and the actual endpoint simplification.
+- [charged-neutral-source-reconstruction.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-neutral-source-reconstruction.md), equations (4)–(7), for the literal homogeneous star coefficients.
 
 The finite adjacent-pair reconstruction is [contracted-neutral-return.md](contracted-neutral-return.md); the complete weight-two scalars are [casimir-vacuum-arithmetic.md](casimir-vacuum-arithmetic.md) and [current-fusion-return.md](current-fusion-return.md).
 

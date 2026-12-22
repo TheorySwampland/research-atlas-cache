@@ -17,7 +17,7 @@ $$
 $$
 这里 $m$ 是面源 $f$ 下的体磁化，$s$ 是远端磁荷 $L$ 对体点的实源导数。$j_f$ 在紧区间 $[0,\infty]$ 连续。可以固定 $a=3/4$。
 
-在所列候选前提下，[Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 等价于下述条件。
+在所列候选前提下，[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 等价于下述条件。
 
 对每条 $X$，存在 $0<\epsilon_X<1$，使任意两枚非负光滑紧支面源 $f,g$，若
 $$

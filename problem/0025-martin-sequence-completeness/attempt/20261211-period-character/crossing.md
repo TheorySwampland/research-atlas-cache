@@ -32,7 +32,7 @@ $$
 
 ## 一个图对只有有限多个例外点
 
-这里使用[旧研究的鞍点与插值论证](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/output/report.md)。为标明依赖，简述所用环节。树公式给出
+这里使用[旧研究的鞍点与插值论证](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/output/report.md)。为标明依赖，简述所用环节。树公式给出
 
 $$
  a_r=\operatorname{CT}H_G^r=\frac{(2r)!}{(r!)^m}M_r(G).
@@ -98,7 +98,7 @@ $$
 
 若 $J=\prod_i J_{G_i}^{z_i}$ 的除子为零，写 $J=A/B$，其中 $A,B$ 是满足上述增长的整函数。可先除去它们在零点共同的幂。比值无零无极，故 $J=e^g$ 有整函数对数。圆周上 $\log |A|$ 的正部平均至多 $O(R\log R)$，总平均由次调和性至少是 $\log|A(0)|$。$B$ 同理。因此 $|\Re g|$ 的圆周平均至多 $O(R\log R)$。取 Fourier 系数知 $g$ 的第 $j$ 个 Taylor 系数至多 $O(R^{1-j}\log R)$，对 $j\ge2$ 必为零。这就给出 $J=e^{a+bs}$，因正轴取值为正，可以取 $a,b$ 实数。
 
-正轴增长先强制 $\sum_i z_i(m_i-2)=0$。再用[小参数修正](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/small-mellin-normalization.md)，
+正轴增长先强制 $\sum_i z_i(m_i-2)=0$。再用[小参数修正](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/small-mellin-normalization.md)，
 
 $$
  t^D I_G(t)=\mathcal H+o(t),\qquad
@@ -113,7 +113,7 @@ $$
 
 ## 构造任意多次交叉
 
-取[旧稿的独立锯齿族](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/arithmetic-converse.md#infinite-independent-martin-family)。为完整起见，按[Panzer–Yeats 的锯齿公式](https://arxiv.org/abs/2304.05299v2)，$Z_n=C_n(1,2)$、$n\ge5$ 的第一项为
+取[旧稿的独立锯齿族](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/arithmetic-converse.md#infinite-independent-martin-family)。为完整起见，按[Panzer–Yeats 的锯齿公式](https://arxiv.org/abs/2304.05299v2)，$Z_n=C_n(1,2)$、$n\ge5$ 的第一项为
 
 $$
  M_1(Z_n)=2b_n,\qquad

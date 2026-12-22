@@ -4,7 +4,7 @@ This gives a local lattice construction in the **Coulomb Gaussian branch**, with
 
 ## Construction from the original lattice
 
-Suppose a sequence of exact-critical, zero-field free-lattice magnetization fields \(X_a\) converges in mixed moments to a centered Gaussian field with covariance \(C(x)=c/(4\pi|x|)\), \(c>0\). Use the moment distribution topology and compact-test seminorm bounds of the [field interface](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md). No quantitative convergence rate is needed. Let \(\rho_\ell\) be a smooth even unit-mass mollifier supported in the radius-\(\ell\) ball and put \(\phi_{a,\ell}(x)=X_a(\rho_\ell(x-\cdot))\). In the formula below colons mean subtract the original expectation of each product, at the same \(a,\ell\):
+Suppose a sequence of exact-critical, zero-field free-lattice magnetization fields \(X_a\) converges in mixed moments to a centered Gaussian field with covariance \(C(x)=c/(4\pi|x|)\), \(c>0\). Use the moment distribution topology and compact-test seminorm bounds of the [field interface](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md). No quantitative convergence rate is needed. Let \(\rho_\ell\) be a smooth even unit-mass mollifier supported in the radius-\(\ell\) ball and put \(\phi_{a,\ell}(x)=X_a(\rho_\ell(x-\cdot))\). In the formula below colons mean subtract the original expectation of each product, at the same \(a,\ell\):
 \[
  T^{a,\ell}_{\mu\nu}=\frac1c\left[
  :\partial_\mu\phi_{a,\ell}\partial_\nu\phi_{a,\ell}:

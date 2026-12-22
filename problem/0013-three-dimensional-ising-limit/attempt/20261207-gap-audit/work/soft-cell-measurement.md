@@ -61,7 +61,7 @@
 \[
  d_\infty(F)\ge {32G^3\over9m_0^2 V_\infty^2}.
 \]
-单侧混合谱的已有边界判据在同一原则下有更好的系数。这里的检验是增强到条件独立的实体终点之后，是否仍保得住尺度上的量级。[多墙号的锁定](finite-wall-sign.md) · [已有边界单侧饱和估计](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)
+单侧混合谱的已有边界判据在同一原则下有更好的系数。这里的检验是增强到条件独立的实体终点之后，是否仍保得住尺度上的量级。[多墙号的锁定](finite-wall-sign.md) · [已有边界单侧饱和估计](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)
 
 另跑独立正墙 FK 链（宽 16–64 各十二条，宽 96、128 各六条）；给每个半盒磁窗计其接入实际固定墙簇的权重。两个半盒平均后算每链均值，墙、自由盒两份样本各自删链，独立方差相加。
 

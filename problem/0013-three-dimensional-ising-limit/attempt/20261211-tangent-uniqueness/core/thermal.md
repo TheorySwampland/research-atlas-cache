@@ -5,7 +5,7 @@
 * $m_\beta(0+) = o(\sqrt{v_R})$。对任意固定 $t>0$，$m_\beta(t b_R)-m_{\beta_c}(t b_R)=o(\sqrt{v_R})$，实紧场强区间上的 $R^3[P_\beta(t b_R)-P_{\beta_c}(t b_R)]\to0$，压力各自扣除零场值。
 * 在全空间临界自由态和温度 $\beta$ 的零场自由态、正相、负相或任意 Gibbs 态之间，各固定 Schwartz 窗的联合磁化律之差弱趋零，所有固定混合矩之差趋零。若考虑归一化磁场本身，各列沿相同子列有相同的场律聚点。
 
-因此在方差归一二点唯一的分支上，采用 t13d 幂改进后，上述结论在**全部半径**成立。实际比较不要求二点唯一。在亚临界侧，旧稿[真实热流](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/thermal-operator-weight.md)已处理全部尺度的 $O((R^3B_R)^{-1/2})$；[接线窗](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-fk-geometry/work/thermal-wired-window.md)将小扰动延至有序侧时使用了接线臂上界。这里处理任意固定 $T$ 的有序侧，未用接线臂假设。
+因此在方差归一二点唯一的分支上，采用 t13d 幂改进后，上述结论在**全部半径**成立。实际比较不要求二点唯一。在亚临界侧，旧稿[真实热流](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/thermal-operator-weight.md)已处理全部尺度的 $O((R^3B_R)^{-1/2})$；[接线窗](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-fk-geometry/work/thermal-wired-window.md)将小扰动延至有序侧时使用了接线臂上界。这里处理任意固定 $T$ 的有序侧，未用接线臂假设。
 
 ## 先加均匀场
 

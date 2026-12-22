@@ -1,7 +1,7 @@
 # 膨胀下的序关系
 
 * 本轮由 `ising-01`（`t17q`）完成。Lacia 依 Owner 的授权独占接续原目录。前任 `ising-c4-01`（`t15d`）的[交接说明](HANDOFF.md)与版本 `1fff01c3c81d44b57b15d0c82158af2c13a4bc44` 仅供追溯。
-* 目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律与所有混合矩收敛到同一非零场，任意确定正单位所得非零弱切线只差正常数。无需纯幂定标。
+* 目标为固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律与所有混合矩收敛到同一非零场，任意确定正单位所得非零弱切线只差正常数。无需纯幂定标。
 * 路线从同一个原格在不同膨胀下的序比较入手，用场平方自平均及磁响应检验这种比较是否迫使切线相同。
 * 本轮已收束，目录已释放。Comparator C 的跨格距选择仍待证。最新候选、勘误和未决点见[收束交接](HANDOFF-ising-01.md#收束交接)。
 * 当前进展为[总质量版 (1)–(6)](rank/mass.md)给出共同短距对的谱端无原子，[临界球质量障碍 (1)](terminal/feedback.md)排除同时发散集承载临界球上盖的概率。后者是单场结论。在同窗三次一致严格差等额外条件下得到[有效磁荷门槛 (10)](terminal/feedback.md#用于有效磁荷门槛)。跨场仍缺三次一致严格差及大有效密度时的首根间隙。见[相位传递](rank/transfer.md)与[复用总池](../../../../../research-task/task/research-swarm/ising/result.md)。

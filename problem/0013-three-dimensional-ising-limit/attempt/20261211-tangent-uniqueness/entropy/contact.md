@@ -224,5 +224,5 @@ $$
 $$
 另一端的极限为 $f_\nu(V_{\delta,\infty})$，二者相等。由 (9) 第三条线再送 $\delta\downarrow0$，恢复[密度稿](density.md)的 $\log L_\mu=\log L_\nu$。对白化后观测同时施加相同逆变换，再用白噪声在任一有限组坐标上处处非零的特征函数约掉独立噪声，得到 $D$ 内两份场律相同。反向由 (11) 立即得到。若所有切线均有同一二点而且 (2) 的检验对任意两列成立，共同伸缩再重归一将 $D$ 内的相同场律传到任意固定有界盒（可先平移 $D$）。故有最后的全空间结论。
 
-[old]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/overlap-contact.md
+[old]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/overlap-contact.md
 [scale]: ../../20261211-critical-magnetic-path/paper/scale.tex

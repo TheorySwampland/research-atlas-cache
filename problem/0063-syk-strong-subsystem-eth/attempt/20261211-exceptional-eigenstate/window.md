@@ -2,7 +2,7 @@
 
 **状态**　以下是对真实独立高斯四次模型的纸面推导。对每个固定局部 Clifford 单项式，给出平滑谱窗条件平均的首项及带阶数的余项。可在位置上取上确界，窗宽可为 $N^{-1/2+\delta}$。对每个固定 $m\ge2$，由这一平均还得到原题最坏缺陷的样本依赖下界，特别是以趋一概率排除 $o(N^{-2})$ 这一更快尺度。这个下界趋零，不能否证原题。
 
-这里复用[旧单元的互补支撑观察](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/hyperpfaffian-dephasing.md)。下文另外用带指定单项式的弦图和连通图展开来控制实时间特征函数的每阶高斯投影。只涉及单个归一化迹的平方可积估计，没有把谱窗的相干压缩范数等同于迹。
+这里复用[旧单元的互补支撑观察](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/hyperpfaffian-dephasing.md)。下文另外用带指定单项式的弦图和连通图展开来控制实时间特征函数的每阶高斯投影。只涉及单个归一化迹的平方可积估计，没有把谱窗的相干压缩范数等同于迹。
 
 ## 结论
 
@@ -212,6 +212,6 @@ $$
  \Pr\{\Delta_{N,m}\le z_N/\sqrt M\}\longrightarrow0 .
 $$
 
-这把[旧稿的二阶矩下界](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/literature-route.md)推进到典型样本。$m=1$ 时局部四次和为空，(11) 不给非平凡下界。
+这把[旧稿的二阶矩下界](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/literature-route.md)推进到典型样本。$m=1$ 时局部四次和为空，(11) 不给非平凡下界。
 
 还可将每个精确本征态的偏差以 (10) 中的线性函数为中心。因为该函数在原带的一致大小为 $O_{\Pr}(N^{-2})$，中心化后的全带趋零与原题等价。同一谱窗中，(10) 只控制这些中心化矩阵的加权和。没有得到它们的逐态上界。若窗内存在相反方向的偏差，或者少数态在平均中权重极低，本估计都可能看不到。

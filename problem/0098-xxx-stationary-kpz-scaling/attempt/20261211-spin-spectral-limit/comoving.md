@@ -23,7 +23,7 @@ $k=0$ 取连续值，$k$ 在 $[-\pi,\pi]$。实数平移因子只在纤维内使
  \le C |k| b^2(m^{6/7}+m b^2|k|).
  \tag{2}
 \]
-特别是在 $k=p/(m b^2)$、$p$ 有界时误差为 $O_p(m^{-1/7})$，无论 $b$ 如何变化。旧单元 [固定载体估计](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/fixed-carrier-current-bound.md) 对固定 $b$ 的 $m$ 幂更好，但没有这里的均匀性。
+特别是在 $k=p/(m b^2)$、$p$ 有界时误差为 $O_p(m^{-1/7})$，无论 $b$ 如何变化。旧单元 [固定载体估计](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/fixed-carrier-current-bound.md) 对固定 $b$ 的 $m$ 幂更好，但没有这里的均匀性。
 
 ## 二阶载体的支撑
 
@@ -48,7 +48,7 @@ $k=0$ 取连续值，$k$ 在 $[-\pi,\pi]$。实数平移因子只在纤维内使
  \le C e^{-c l/b^2}\|X_\alpha\|_2 .
  \tag{5}
 \]
-为说明它，使用 [旧单元单门分解](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-spatial-law.md) 式 (5)–(7) 的零快度情形。给出核算如下。在辅助矩阵上记 $\mathcal J=L-R$，$\mathcal K=L+R$，其中 $L,R$ 是自旋矩阵的左右乘法。把 $U^\dagger ZU$ 展开在物理 Pauli 基上，系数映射依次为
+为说明它，使用 [旧单元单门分解](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-spatial-law.md) 式 (5)–(7) 的零快度情形。给出核算如下。在辅助矩阵上记 $\mathcal J=L-R$，$\mathcal K=L+R$，其中 $L,R$ 是自旋矩阵的左右乘法。把 $U^\dagger ZU$ 展开在物理 Pauli 基上，系数映射依次为
 \[
  I-\frac{\mathcal J^2}{2b^2},\qquad
  \frac{\mathcal K_\alpha/2-[\mathcal J^2,\mathcal K_\alpha]/4}{b^2}.

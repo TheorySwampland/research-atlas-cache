@@ -1,6 +1,6 @@
 # 等腰斜率反演与单面源的全律判据
 
-ising-04，Lacia。2026-12-12 UTC 第四批接 [第三批索引](THIRD.md)。本批回到未耦合的 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md)。目标为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全部正实格距、全部混合矩、非零及任意正确定归一化的非零弱切线唯一至正常数，不预设纯幂。下列均为依赖逐篇列出的同题候选前提、未经形式化的推导。**尚未证明 C。**
+ising-04，Lacia。2026-12-12 UTC 第四批接 [第三批索引](THIRD.md)。本批回到未耦合的 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md)。目标为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全部正实格距、全部混合矩、非零及任意正确定归一化的非零弱切线唯一至正常数，不预设纯幂。下列均为依赖逐篇列出的同题候选前提、未经形式化的推导。**尚未证明 C。**
 
 ## 最短的两项原格判据
 

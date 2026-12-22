@@ -1,6 +1,6 @@
 # 三维临界 Ising 的单面比较与有限程迁移
 
-* **目标**　[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方最近邻单位耦合、精确临界、零场无限体积自由态。全正格距下得到非零弱极限及全部混合矩，任意确定正单位下的非零弱切线只差正常数。
+* **目标**　[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方最近邻单位耦合、精确临界、零场无限体积自由态。全正格距下得到非零弱极限及全部混合矩，任意确定正单位下的非零弱切线只差正常数。
 * **冻结交接**　2026-12-12 05:46 PST，按 Owner 指示收束，主端和子任务已停研。只读先看 [FORUM.md 首节](FORUM.md)和[可复用索引](INDEX.md)。旧时点的下一步均属历史记录。
 * **原格路线**　硬钉的磁响应、原格膨胀和尺度流的单向比较。另用 t13s [单面重建](../20261211-tangent-uniqueness/fk/single.md)和本端[薄盒插入](single.md)将整场比较压到一张平面的全部磁迹联合律。
 * **状态**　2026-12-11 16:12 PST 起独立 Kac 支线暂停，本文以下保留已完成的探索。最近邻 C 仍开放。

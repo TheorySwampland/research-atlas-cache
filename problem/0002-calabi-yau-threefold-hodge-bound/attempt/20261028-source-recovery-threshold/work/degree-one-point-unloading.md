@@ -407,7 +407,7 @@ Along a hypothetical unbounded sequence of sources realizing the adopted setup, 
 
 - [Marked-companion theorem](marked-companion-volume-exclusion.md), for the actual jets and principalization; [section-ring comparison](degree-one-section-rings.md), for the all-degree defect theorem.
 - Reference snapshot 535f63be490220aa2c32d32dcb444323f30d7892:
-  [degree-one-normalization-base-obstruction.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md), for the distinction of the normalized first ring and full ring, Cartier ample model, and extracted canonical divisor obstruction.
+  [degree-one-normalization-base-obstruction.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md), for the distinction of the normalized first ring and full ring, Cartier ample model, and extracted canonical divisor obstruction.
 - The specified iterated-degree-production.md and crepant-volume-recovery.md retain their warnings: source saturation restores the original polarization volume.
 - [Jie Liu, Note on quasi-polarized canonical Calabi–Yau threefolds, Lemma 2.1(2)](https://arxiv.org/pdf/1809.00481), for integral Cartier descent of the nef-big source polarization. The contraction here is explicitly constructed by commuting the actual disjoint blowups.
 - Serre vanishing, connected fibres of a proper birational morphism to a normal target, and finite-birational normal isomorphism are the standard algebraic-geometric inputs used explicitly above.

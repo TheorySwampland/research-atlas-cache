@@ -1,6 +1,6 @@
 # 自由边界、共形扭线和临界作用的尺度比较
 
-2026-12-14，接[轴扭转和正壁前沿](fresult.md)。目标为三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。**C 未解。** 以下是本轮新增的纸面候选，依赖各稿指明的既有输入，未作 Lean 核验。$X$ 指真实体磁场的一条子列极限，谈伸缩固定端时额外假设该条切线自身按磁单位换尺不动。
+2026-12-14，接[轴扭转和正壁前沿](fresult.md)。目标为三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。**C 未解。** 以下是本轮新增的纸面候选，依赖各稿指明的既有输入，未作 Lean 核验。$X$ 指真实体磁场的一条子列极限，谈伸缩固定端时额外假设该条切线自身按磁单位换尺不动。
 
 ## 1　体磁场一旦给定，还需要什么尺度数据
 

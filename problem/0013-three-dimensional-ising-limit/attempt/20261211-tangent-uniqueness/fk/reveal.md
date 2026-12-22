@@ -7,7 +7,7 @@ $$
    \qquad \rho,b_0>0.                                           \tag{1}
 $$
 
-第一项见[磁化率严格上指数](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)，第二项可取[接线臂稿 (2)](arm.md) 的 $b_0=1/4$，也可用 [Pei 定理 1.2](https://arxiv.org/pdf/2612.12311#page=2)。下文只在最末一步提升 $b_0$，不需要把提升的结论作为输入。
+第一项见[磁化率严格上指数](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md)，第二项可取[接线臂稿 (2)](arm.md) 的 $b_0=1/4$，也可用 [Pei 定理 1.2](https://arxiv.org/pdf/2612.12311#page=2)。下文只在最末一步提升 $b_0$，不需要把提升的结论作为输入。
 
 **结论。** 在 $\Lambda_{2R}$ 的外邻层分别固定全正和全负，得 $P_+$ 和 $P_-$。$T=\partial\Lambda_R$ 为内顶点边界，$W=2w_{R-1}$。存在 $\zeta>0$，使
 

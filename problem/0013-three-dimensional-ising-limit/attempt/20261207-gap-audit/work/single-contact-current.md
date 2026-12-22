@@ -9,7 +9,7 @@
  Q_{k,h}^{xy}(K)=w^{xy}(K)
        \left(\frac{\mathcal Z_{H_k-K}(h)}{\mathcal Z_{H_k}(h)}\right)^2 .  \tag{1}
 \]
-若 \(Q^{xy}\) 不标场，下文指实际 \(\beta\) 场。恒等式的归一来自有鬼点的随机电流换源。[外场截断二点的删根式](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/film-surface-field.md)
+若 \(Q^{xy}\) 不标场，下文指实际 \(\beta\) 场。恒等式的归一来自有鬼点的随机电流换源。[外场截断二点的删根式](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/film-surface-field.md)
 
 在 \(H_{k+2}\) 取最外两活层的 \(x,y\)，令 \(x',y'\) 是朝内各自唯一的邻站。去掉最外两活层得到 \(H_k\)。任取 \(H_k\) 中的完整根顶点集 \(K'\ni x',y'\)，置 \(K=K'\cup\{x,y\}\)。设 \(d_x,d_y\le4\) 为两端站各自的层内度。对于 \(k\ge3\)，逐个 \(K'\) 都有
 \[

@@ -35,7 +35,7 @@ h\le a\le2h-1,\qquad s_a=2h-a-1,\qquad
 
 Write \(H_a(q,q')\) for exactly formula (17) of the preceding note, including its endpoint term and its full raised-input/common-singular sum. Nothing in \(H_a\) depends on the last compiler cutoff.
 
-The source's [exact physical deck bottoms](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-fractional-circle-return.md#exact-bottom-of-each-physical-deck) give, on the vacuum deck,
+The source's [exact physical deck bottoms](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-fractional-circle-return.md#exact-bottom-of-each-physical-deck) give, on the vacuum deck,
 
 \[
 \mu_3=h-3\beta+\varepsilon_3,\qquad

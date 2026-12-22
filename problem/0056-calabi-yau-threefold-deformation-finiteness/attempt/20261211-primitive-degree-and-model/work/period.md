@@ -166,7 +166,7 @@ $$
 
 证明只需对任意有限份曲线同时应用引理 2 与定理 1。缩放区情形要在有限组曲线用到的每个紧核邻域上同时有收敛。对同一空间中的不同曲线不要求它们互不相交。$\square$
 
-例如，若某个光滑极限区有到正规空间的真双有理映射，所有纤维维数至多一，且 $R^1\pi_*\mathcal O=0$，则在孤立的正维纤维中每一整曲线都是光滑有理曲线。由形式函数定理，纤维的各阶增厚的 $H^1$ 逆极限为零。相邻限制满射，因为增厚均至多一维，故闭纤维的 $H^1$ 为零。再限制到约化分支也满射。因此每一分支算术属零。若目标局部为 Stein，足够邻近的一切紧有理曲线都仍在该纤维内，正规化映射亦孤立。特别地，在[旧稿的光滑完备缩放极限](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-bubble-algebraization.md)中采用 [Sun–Zhang 定理 1.1](https://arxiv.org/html/2610.29891v1) 的代数化输入后，孤立正维纤维的分支可直接这样计数。曲线族所覆盖的非紧例外除子没有自动的孤立性。
+例如，若某个光滑极限区有到正规空间的真双有理映射，所有纤维维数至多一，且 $R^1\pi_*\mathcal O=0$，则在孤立的正维纤维中每一整曲线都是光滑有理曲线。由形式函数定理，纤维的各阶增厚的 $H^1$ 逆极限为零。相邻限制满射，因为增厚均至多一维，故闭纤维的 $H^1$ 为零。再限制到约化分支也满射。因此每一分支算术属零。若目标局部为 Stein，足够邻近的一切紧有理曲线都仍在该纤维内，正规化映射亦孤立。特别地，在[旧稿的光滑完备缩放极限](https://github.com/TheorySwampland/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-bubble-algebraization.md)中采用 [Sun–Zhang 定理 1.1](https://arxiv.org/html/2610.29891v1) 的代数化输入后，孤立正维纤维的分支可直接这样计数。曲线族所覆盖的非紧例外除子没有自动的孤立性。
 
 ## 逃逸极限的局部同调
 

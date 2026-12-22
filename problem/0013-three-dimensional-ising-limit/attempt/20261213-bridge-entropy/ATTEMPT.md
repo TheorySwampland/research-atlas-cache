@@ -1,6 +1,6 @@
 # 三维 Ising 的临界磁响应与尺度唯一性
 
-* **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
+* **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，兼顾 [Atlas #13](../../problem.md) 的 Ising CFT 目标。
 * **路线**　从一张只留一个自由站的真面读出有号剪切响应，再用同一份迹谱连接原格斜角、横面传递和短端作用。
 * **状态**　**C 未解。** 2026-12-13 开始。接续[单磁源动力学](../20261213-single-source-dynamics/ATTEMPT.md)，本目录独立维护。下文均为纸面候选，沿用所引结果的前提和量词，未做 Lean 核验。
 * **一句话结论**　若 C 失败，几乎每张这样的面上，仅用同一个剪切响应的三阶导数作二幂缩放和非负线性组合，就能在复紧集上一致逼近右半平面内任意在正实轴取实值的全纯函数。

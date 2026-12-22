@@ -1,6 +1,6 @@
 # 热响应除以磁响应的半平面正性
 
-本稿和后续各稿使用 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 的临界自由态。$X$ 是任一实际磁化场切线，允许固定正倍数。所有窗光滑紧支，实窗未指定非负时可以有号。用 t13s 的[磁单位 (3)][mag]与[热单位 (1)–(2)][heat]，记
+本稿和后续各稿使用 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 的临界自由态。$X$ 是任一实际磁化场切线，允许固定正倍数。所有窗光滑紧支，实窗未指定非负时可以有号。用 t13s 的[磁单位 (3)][mag]与[热单位 (1)–(2)][heat]，记
 $$
  \begin{array}{lll}
  Z(z)=E e^{X(z)},&

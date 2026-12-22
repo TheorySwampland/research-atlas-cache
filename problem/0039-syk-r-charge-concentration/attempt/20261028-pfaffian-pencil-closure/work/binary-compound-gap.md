@@ -9,7 +9,7 @@ actual rank-two raw source. It does not prove the full second compound.
 The reference already proves the second-compound splitting for its
 specific binary Borel spin pencil and uses it on the $s=0$ null-direction
 annihilator; see
-[the channel-spectrum note, equations (10g)--(10i)](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-channel-spectrum.md).
+[the channel-spectrum note, equations (10g)--(10i)](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-channel-spectrum.md).
 That special calculation is an inherited precedent. The extension here
 is to every constant-corank-one binary alternating pencil, all its
 exterior compounds, every coefficient line of one actual ternary net,

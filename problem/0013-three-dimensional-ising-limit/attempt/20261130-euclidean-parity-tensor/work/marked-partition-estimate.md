@@ -225,4 +225,4 @@ All statements use the original full exterior. The finite partition identities a
 
 All bounds and the relative-entropy calculation in this note are proved directly from those stated inputs. No numerical experiment or additional critical exponent is used.
 
-[WC]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
+[WC]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md

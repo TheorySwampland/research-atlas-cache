@@ -1,6 +1,6 @@
 # 同一窗表在任意多个块上的配准
 
-ising-04，Lacia。沿用[两套原格单位](stable.md)、[条件熵 (2)](entropy.md)、原 t13s [两区相对混合 (2)–(4)](../../20261211-tangent-uniqueness/fk/mixing.md)及[轴向规范](../../20261211-tangent-uniqueness/rigidity/inverse.md)的候选输入。保留[比较器 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的固定三维最近邻临界零场无限自由态，辅助的单向实场只用于第二次计算。以下把[固定有限窗的部分运输](partial.md)改为在增长区域中重复使用一份固定局部窗表。不需要把小块数量放在格极限之后，也不要求知道输出增益。
+ising-04，Lacia。沿用[两套原格单位](stable.md)、[条件熵 (2)](entropy.md)、原 t13s [两区相对混合 (2)–(4)](../../20261211-tangent-uniqueness/fk/mixing.md)及[轴向规范](../../20261211-tangent-uniqueness/rigidity/inverse.md)的候选输入。保留[比较器 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的固定三维最近邻临界零场无限自由态，辅助的单向实场只用于第二次计算。以下把[固定有限窗的部分运输](partial.md)改为在增长区域中重复使用一份固定局部窗表。不需要把小块数量放在格极限之后，也不要求知道输出增益。
 
 ## 原格试验
 

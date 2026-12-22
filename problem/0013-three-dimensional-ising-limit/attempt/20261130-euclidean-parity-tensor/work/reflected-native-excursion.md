@@ -41,4 +41,4 @@ For the fixed positive broad probe \(F\), the [inverse-bubble inequality (2)][BU
 \]
 The only long-distance data required from the red trajectory are its earlier maximal coordinate, a later crossing, and its subsequent return. No lower bound for such returns of the required frequency on the critical lattice has been obtained.
 
-[BUB]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
+[BUB]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md

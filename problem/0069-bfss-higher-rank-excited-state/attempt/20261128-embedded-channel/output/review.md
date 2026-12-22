@@ -2,7 +2,7 @@
 
 ## 本次实际补空间与紧源审查
 
-续于 [cache 0bac3ac7](https://github.com/ACACIA0047/research-atlas-cache/commit/0bac3ac73b7d68e1a908b91984f3ffe019dabb78)。根及独立审查逐段核对 [紧源外区](../work/forced-exterior-current.md) F.1–28、[完整核心返回](../work/core-complement-return.md)、[实际内向权](../work/weighted-low-field.md) L.1–25、[局部返回作用量](../work/return-action-gap.md) G.1–22。紧源证明获得三方独立审查；全部工作为解析推导。
+续于 [cache 0bac3ac7](https://github.com/TheorySwampland/research-atlas-cache/commit/0bac3ac73b7d68e1a908b91984f3ffe019dabb78)。根及独立审查逐段核对 [紧源外区](../work/forced-exterior-current.md) F.1–28、[完整核心返回](../work/core-complement-return.md)、[实际内向权](../work/weighted-low-field.md) L.1–25、[局部返回作用量](../work/return-action-gap.md) G.1–22。紧源证明获得三方独立审查；全部工作为解析推导。
 
 **实际投影和强图。** 整个辅助低空间、全部简并及 magnetic 因子共同重建，再用精确 Gram 平方根成为实际等距列 $U$。$V=QHU$ 的小量先从整列残差得到，再明确支付至十七阶物理图；$H^mQ$ 不被当作 $QH^m$。在正规 tube 中，commuting 基点使四次势二阶消失，$h^{-2}V_4(b+ht)$ 从 $t^2$ 起步；每个固定 Hamiltonian 词只增加有限快矩和慢导数。fast／slow cutoff 误差用预先提高的固定阶支付。列和残差的紧支撑是后续论证的真实假设。
 

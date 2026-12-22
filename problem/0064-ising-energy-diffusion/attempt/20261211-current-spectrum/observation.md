@@ -1,6 +1,6 @@
 # 两端速度算子的全空间估计
 
-2026-12-12 UTC。纸面证明，使用 [旧稿的平衡规范](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/balanced-descendant.md) 和 [端点行](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/endpoint-kernel-low-frequency.md)。这里保留单字和空内部，去除原估计的有限秩余项，允许任意动量、任意待比较的标量速度及一段横场变化。最后给出两个动量的谱投影之间的夹角下界。
+2026-12-12 UTC。纸面证明，使用 [旧稿的平衡规范](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/balanced-descendant.md) 和 [端点行](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/endpoint-kernel-low-frequency.md)。这里保留单字和空内部，去除原估计的有限秩余项，允许任意动量、任意待比较的标量速度及一段横场变化。最后给出两个动量的谱投影之间的夹角下界。
 
 ## 定义与结论
 
@@ -27,7 +27,7 @@ $$
 \int_0^T\|(C-v)e^{sD_{p,a}}b\|^2\,ds\ge c_T\|b\|^2 .
 \tag{3}
 $$
-在旧稿定义的零动量不可观测本征空间中不剩任何向量。特别地，[旧稿的辅助耗散预解式界](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/endpoint-damping-resolvent.md) 适用于整个空间。本题没有这种耗散，本篇没有以其代替原动力学。
+在旧稿定义的零动量不可观测本征空间中不剩任何向量。特别地，[旧稿的辅助耗散预解式界](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/endpoint-damping-resolvent.md) 适用于整个空间。本题没有这种耗散，本篇没有以其代替原动力学。
 
 首末有限位替换的有限阶迭代对易子一致有界，理由同 [单端证明](speed.md#左边界代数)，两端接触时只多有限秩项。若 (3) 失败，使左边趋零的单位向量序列必有 $v$ 有界。向量函数 $e^{-sD_{p,a}}(C-v)e^{sD_{p,a}} b$ 的前三阶导数一致有界。先从积分得一致趋零，再以差商依次得一、二阶导数趋零，与 (1) 矛盾。(2) 由 (3) 及 $\|e^{sD_{p,a}}b-e^{is\omega}b\|\le s\|(D_{p,a}-i\omega)b\|$ 得到，$|v|$ 大时直接用第一项。
 
@@ -109,7 +109,7 @@ $$
 
 ## 不同动量的谱投影
 
-取 [平衡规范](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/balanced-descendant.md)，记跨度为 $N$，首末位活动投影为 $\Gamma_L,\Gamma_R$，
+取 [平衡规范](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/balanced-descendant.md)，记跨度为 $N$，首末位活动投影为 $\Gamma_L,\Gamma_R$，
 $$
 G_k=\exp(ik(N-3-\Gamma_L+\Gamma_R)/2),\qquad
 \widehat L_k=G_k L_k G_k^*.

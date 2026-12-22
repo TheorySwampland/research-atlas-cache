@@ -68,4 +68,4 @@ $$
 
 因为 $5-2p-2b>0$ 且 $3-p-2b>-1$，各项都满足 (5)。由 Schur 估计即得 (1)。
 
-[point]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md
+[point]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md

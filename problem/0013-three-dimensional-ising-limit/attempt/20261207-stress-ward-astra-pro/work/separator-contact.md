@@ -29,7 +29,7 @@
 
 ## 不指定幂律切线的端点检验
 
-以 Ising cache 的[平方泡抽宽式 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/abc75bd622f3f4846364cd655e9b031d11167914/research/critical-3d-ising-plane-readout/work/bubble-clock-spectrum.md)为研究输入。该文在 \(p_*=3/2\) 下，对固定方差一正体窗 \(X_R\)，给出 \(\|(1-P)E[X_R\mid\sigma_\Pi]\|_2^2\ge e_\epsilon>0\) 的二幂尺度，占充分晚截止的平方泡权至少 \(1-\epsilon\)。它还使用原壳二点与 \(A\) 可比的输入。这里只调用其窗方差下界与壳比较，不需要四点缺口率。
+以 Ising cache 的[平方泡抽宽式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/abc75bd622f3f4846364cd655e9b031d11167914/research/critical-3d-ising-plane-readout/work/bubble-clock-spectrum.md)为研究输入。该文在 \(p_*=3/2\) 下，对固定方差一正体窗 \(X_R\)，给出 \(\|(1-P)E[X_R\mid\sigma_\Pi]\|_2^2\ge e_\epsilon>0\) 的二幂尺度，占充分晚截止的平方泡权至少 \(1-\epsilon\)。它还使用原壳二点与 \(A\) 可比的输入。这里只调用其窗方差下界与壳比较，不需要四点缺口率。
 
 在同一批宽度上可预先固定两个真实点，高度为 \(\pm h,\ h=\lfloor aR\rfloor\)，切向错开 \(\lfloor dR\rfloor q\)，使 \(c_R(G_\perp)\ge c_\epsilon>0\)。这里 \(a>0\) 小于窗支撑的最小宏观高度，\(d>0\) 足够小且与 \(R\) 无关。推导如下。
 

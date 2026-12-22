@@ -34,11 +34,11 @@ The hypotheses concerning finite boundary maps, both nontrivial base actions, an
 
 ## Source input
 
-The source snapshot remains commit \(8fd695b4692cba500887221f9a827c61d0c0cb93\) of ACACIA0047/calabi-yau-threefold. The needed source formulas are:
+The source snapshot remains commit \(8fd695b4692cba500887221f9a827c61d0c0cb93\) of TheorySwampland/calabi-yau-threefold. The needed source formulas are:
 
-* [Polarized cap MMP, (KPM4), (KPM19)–(KPM22)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md): actual base terms, effective increments, and complementary allocation.
-* [Conic base, (CB6) and (CB19)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md): discriminant identity and smoothness off the Du Val boundary.
-* [Fano-terminal path, (FT23)–(FT41)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md): fixed index, MMP topology, source-depth estimate, and smoothing formula.
+* [Polarized cap MMP, (KPM4), (KPM19)–(KPM22)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md): actual base terms, effective increments, and complementary allocation.
+* [Conic base, (CB6) and (CB19)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md): discriminant identity and smoothness off the Du Val boundary.
+* [Fano-terminal path, (FT23)–(FT41)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md): fixed index, MMP topology, source-depth estimate, and smoothing formula.
 
 The new [common-pencil surface-fiber theorem](common-pencil-cap-fiber.md) gives, under hypotheses 1–3,
 \[

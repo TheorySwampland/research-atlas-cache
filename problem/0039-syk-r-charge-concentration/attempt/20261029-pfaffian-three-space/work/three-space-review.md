@@ -401,7 +401,7 @@ cannot increase the quadratic shadow. Thus the entire positive-depth
 \(b=2\) projection vanishes, with no coefficient-rank restriction.
 
 Finally, equation (16) of the original
-[adjacent-primitive proof](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
+[adjacent-primitive proof](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
 was checked for its exact range: the adjacent \(s=0,b=2\)
 module is generically injective for \(h\ge2\). Its later
 \(h\ge3\) condition belongs to combination with the bare scalar

@@ -1,6 +1,6 @@
 # ising-11 · 临界磁化场的全格距唯一性
 
-* 目标为 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要在全部正实格距上证明适当正归一化后场律与全部混合矩收敛到非零极限，并证明任意确定正归一化的非零弱子列极限与之只差正常数。无纯幂要求。
+* 目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要在全部正实格距上证明适当正归一化后场律与全部混合矩收敛到非零极限，并证明任意确定正归一化的非零弱子列极限与之只差正常数。无纯幂要求。
 * 路线以两种有侧局域性控制任意实际切线的磁响应，再检验全倍率比较能否排除非零应力迹。另查原格保和链及硬钉变分。
 * 状态为冻结，Lacia 本端 `ising-11` 及子端已停写，原地址 `t17w` 释放。请先读 [FORUM 冻结交接](FORUM.md#冻结交接)，下文按研究时间保留。
 * 在所列候选上游下，[单个推进频率](fiber.md) 可检出线段压力，[固定标量](readout.md) 的非正性仍未证。[非酉混合](mix.md) 给出有限带宽等输入的适用边界。完整 C 未证。A、B 及已核验的子列结论按[结果池](../../../../../research-task/task/research-swarm/ising/result.md#lean)区分使用。

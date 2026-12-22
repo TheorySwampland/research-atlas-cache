@@ -98,8 +98,8 @@ Indeed $\sigma\ge\rho=\max\{1,|y|\}$, so this is no larger than the published th
 
 ## Provenance and imported analytic theorems
 
-The source unit is pinned at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum).
-The baseline is the [weighted full-inertia proof](https://github.com/ACACIA0047/research-atlas-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/weighted-inertia.md) at cache commit b6db53c6b9f9dbbb7621414f2dac079a1417160f. Its radius-free binary spectral cut and original physical normalization are used below.
+The source unit is pinned at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum).
+The baseline is the [weighted full-inertia proof](https://github.com/TheorySwampland/research-atlas-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/weighted-inertia.md) at cache commit b6db53c6b9f9dbbb7621414f2dac079a1417160f. Its radius-free binary spectral cut and original physical normalization are used below.
 
 Two published mathematical theorems supply the endpoint Hardy step:
 

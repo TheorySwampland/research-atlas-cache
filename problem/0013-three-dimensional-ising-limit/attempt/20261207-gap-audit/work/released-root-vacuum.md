@@ -16,7 +16,7 @@
 \[
  G_D(x,y)\le G_{\Lambda-T}(x,y)=\tanh^2\!\beta\,G_I(x',y').
 \]
-这给出自由上盖对真空无权计数的确定性价格下界。在全高斯假设下，若使用[自由面对点包络](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/free-wall-gaussian-return.md)的自由盒面对面两点包络 \(G_I(x',y')\le W^{-2+o(1)}\)，则要用 (5) 证一致上界，必须先有
+这给出自由上盖对真空无权计数的确定性价格下界。在全高斯假设下，若使用[自由面对点包络](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/free-wall-gaussian-return.md)的自由盒面对面两点包络 \(G_I(x',y')\le W^{-2+o(1)}\)，则要用 (5) 证一致上界，必须先有
 \(\mathbb E^{0,0}N_{\rm ext}\le W^{-2+o(1)}\)。其中 \(N_{\rm ext}\) 数上述带内、两端恰各一站的完整无源贯通分量；边角处可用横向延拓至能应用包络的自由盒及 GKS。该必要条件只针对释放后的路线。原壁仍可在释放估计过粗时保持原有力量。(1) 本身精确，不依赖高斯假设。
 
 ## 给定分量所有占据边后的价格

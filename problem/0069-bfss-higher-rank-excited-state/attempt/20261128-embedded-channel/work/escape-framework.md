@@ -15,7 +15,7 @@
 
 **状态：** (F.1) 未证明；没有新本征态或新无点谱能窗。下文区分已证明的子块／模型引理、继承的实际构造和未完成的父算子估计。全部计算为解析计算。
 
-主仓输入固定于 [batch 108 提交](https://github.com/ACACIA0047/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states)。本记录续于 cache 提交 `d8b77c49fd528647a881739715abb027399cc127`。此前的局部 occupation/jet 检查停止扩展；它没有缩小实际共同核。
+主仓输入固定于 [batch 108 提交](https://github.com/TheorySwampland/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states)。本记录续于 cache 提交 `d8b77c49fd528647a881739715abb027399cc127`。此前的局部 occupation/jet 检查停止扩展；它没有缩小实际共同核。
 
 ## 框架
 
@@ -45,7 +45,7 @@ X=E^{1/4}x,\qquad h=E^{-3/4},\qquad
 R_h=E^{-1/4}R(E)\gtrsim h^{-1}.
 \tag{F.3}
 \]
-这是真实增长核心，包含 \(E^{1/4}\ll|X|\ll R(E)\) 的 occupied regular 区和 occupied binary 区。后者需要带颜色的 child 与占据快模共同满足 Gauss 约束；不能只保留孤立的 SU(2) singlet 子空间。来源为主仓 [高能辐射尺度](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-radiation-scale.md)、[occupied fast fiber](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/occupied-fast-fiber.md)。
+这是真实增长核心，包含 \(E^{1/4}\ll|X|\ll R(E)\) 的 occupied regular 区和 occupied binary 区。后者需要带颜色的 child 与占据快模共同满足 Gauss 约束；不能只保留孤立的 SU(2) singlet 子空间。来源为主仓 [高能辐射尺度](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-radiation-scale.md)、[occupied fast fiber](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/occupied-fast-fiber.md)。
 
 若改用固定 \(|x|=O(1)\) 的核心，就必须先证明覆盖中间 occupied 区的完整桥接定理。不能把固定核心估计与仅在 (F.3) 外有效的真空端定理直接相接。本轮采用增长核心布局。
 
@@ -69,9 +69,9 @@ R_h=E^{-1/4}R(E)\gtrsim h^{-1}.
 
 ### 核心关口的否决检查
 
-主仓的实际紧核心准模满足 \(\|(P_h-1)u_h\|=O(h^{4/3})\)，支持位于一个固定缩放紧集。因此当 \(W_hu_h=0\) 时，(F.4) 的左边至少为 \(c h^{-4/3}\)。这排除 \(h^{-1}\) 等更强目标，仍容许某个固定 \(h^{-N}\)。见 [实际核心 resolvent 下界](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-core-resolvent-floor.md)。
+主仓的实际紧核心准模满足 \(\|(P_h-1)u_h\|=O(h^{4/3})\)，支持位于一个固定缩放紧集。因此当 \(W_hu_h=0\) 时，(F.4) 的左边至少为 \(c h^{-4/3}\)。这排除 \(h^{-1}\) 等更强目标，仍容许某个固定 \(h^{-N}\)。见 [实际核心 resolvent 下界](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-core-resolvent-floor.md)。
 
-若以后构造出完整物理算子的归一化准模，满足 \(\|(P_h-1)u_h\|+\|W_hu_h\|=O(h^L)\) 对每个 \(L\) 都成立，则 (F.4) 被否决，必须换框架。例如支持在 \(W_h=0\) 区的全阶紧准模满足这一条件；每个 \(h\) 下仅仅紧支撑还不够。此次复查的旋转膜来源尚未给出这种结果：[hep-th/0007198v2](https://arxiv.org/pdf/hep-th/0007198) §IV 末尾明确限定线性扰动分析，并保留高阶问题；[hep-th/0004113v2](https://arxiv.org/pdf/hep-th/0004113) 量化旋转 ansatz，并将能级联系到散射共振，没有完整 BFSS 算子残差估计。主仓 [完整旋转轨道约化](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/rotating-orbit-stability.md) 的真实零频 Jordan 块也不能当成非退化椭圆轨道。
+若以后构造出完整物理算子的归一化准模，满足 \(\|(P_h-1)u_h\|+\|W_hu_h\|=O(h^L)\) 对每个 \(L\) 都成立，则 (F.4) 被否决，必须换框架。例如支持在 \(W_h=0\) 区的全阶紧准模满足这一条件；每个 \(h\) 下仅仅紧支撑还不够。此次复查的旋转膜来源尚未给出这种结果：[hep-th/0007198v2](https://arxiv.org/pdf/hep-th/0007198) §IV 末尾明确限定线性扰动分析，并保留高阶问题；[hep-th/0004113v2](https://arxiv.org/pdf/hep-th/0004113) 量化旋转 ansatz，并将能级联系到散射共振，没有完整 BFSS 算子残差估计。主仓 [完整旋转轨道约化](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/rotating-orbit-stability.md) 的真实零频 Jordan 块也不能当成非退化椭圆轨道。
 
 上述旧检查当时未否决 (F.4)。后续 [三占据旋转井](occupied-rotating-well.md) 支付了这里要求的完整算子残差，并已在页首准确布局下否决它。其反证对任意指定固定阶分别构造序列已经足够，不要求同一条收敛的无限展开。(F.4) 不是无点谱的必要条件；某个轨道双曲、某个 ansatz 稳定或这里的任意精度准模都不能单独判定原正点谱。
 
@@ -92,7 +92,7 @@ D_2=\frac12(Y\cdot p_Y+p_Y\cdot Y).
 \frac1{16}\sum_\alpha\{K_\alpha,\mathcal P_\alpha\}=V_F.
 \tag{F.7}
 \]
-来源为主仓 [SU(2) 手稿](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex) 的 `lem:form` 及其证明。该证明明确在取 gauge invariants 之前成立；混合的一阶导数项因 \(\operatorname{tr}((\gamma^i)^T\gamma^{jk})=0\) 消失。
+来源为主仓 [SU(2) 手稿](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/positive-eigenvalues/positive-eigenvalues-relative-su2-bfss.tex) 的 `lem:form` 及其证明。该证明明确在取 gauge invariants 之前成立；混合的一阶导数项因 \(\operatorname{tr}((\gamma^i)^T\gamma^{jk})=0\) 消失。
 
 定义正形式和 dilation 形式
 \[
@@ -115,7 +115,7 @@ F=\nabla U,\qquad
 \mathcal M=\frac14\bigl(|F|^2+V_F(F)\bigr).
 \tag{F.10}
 \]
-主仓 [完整 force–Yukawa 界](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-force-yukawa-bound.md) 给出
+主仓 [完整 force–Yukawa 界](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-force-yukawa-bound.md) 给出
 \[
 |F|^2\ge8U^{3/2},\qquad
 \|V_F(Z)\|\le\kappa_Y|Z|,\qquad
@@ -154,7 +154,7 @@ U+\frac{\mathfrak C}{9}
 \]
 丢弃最后的正平方即可。证毕。
 
-这不是单个 \(P_e\mathcal MP_e\) 的下界，也不是跨能级振荡的时间平均。所有算子留在同一个完整子空间中；没有删除 \(P_e\mathcal MP_{e'}\)、\(e\ne e'\) 的相干项。因而没有最小能隙分母。主仓已有的 [正子能级力符号](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-child-force-sign.md) 与有限窗平均并不包含 (F.12) 的完整 current 结论。
+这不是单个 \(P_e\mathcal MP_e\) 的下界，也不是跨能级振荡的时间平均。所有算子留在同一个完整子空间中；没有删除 \(P_e\mathcal MP_{e'}\)、\(e\ne e'\) 的相干项。因而没有最小能隙分母。主仓已有的 [正子能级力符号](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-child-force-sign.md) 与有限窗平均并不包含 (F.12) 的完整 current 结论。
 
 还可先限制到任意 child color isotypic，再与快模颜色载体张量并取共同 singlet，常数不变。理由是十六项总平方 (F.7) 在未约束空间成立，且 (F.8)–(F.12) 与颜色作用对易。这里没有声称每个单独 \(Q_\alpha^2\) 在带电空间等于 \(H_2\)，也没有证明 occupied-fast 正常形的五阶系数仍然是 (F.10)。
 
@@ -168,7 +168,7 @@ H_{\rm nf}=T_C+H_2+a(C)\mathcal M,
 \quad a(C)=\bigl(\sqrt{3/2}\,r\bigr)^{-5},
 \tag{F.15}
 \]
-其中 \(C\in\mathbb R^9\)。该模型的系数来自实际 [五阶正常形](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md) (15)；那一来源是有限 source graph 的定理，不能据此把 (F.15) 直接等同于完整物理 Feshbach 算子。
+其中 \(C\in\mathbb R^9\)。该模型的系数来自实际 [五阶正常形](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md) (15)；那一来源是有限 source graph 的定理，不能据此把 (F.15) 直接等同于完整物理 Feshbach 算子。
 
 取
 \[
@@ -299,7 +299,7 @@ c(E-C)\langle f,af\rangle
 
 ### 有限点窗的源常数不是新缺口
 
-比最早的固定 Schwartz 源声明更强的输入已经存在：[positive physical response graph](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-physical-response-graph.md) (6)–(7)、(11)–(13) 使用普通中心导数，给出
+比最早的固定 Schwartz 源声明更强的输入已经存在：[positive physical response graph](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-physical-response-graph.md) (6)–(7)、(11)–(13) 使用普通中心导数，给出
 \[
 \|\widetilde{\mathcal E}_{6,R}g\|
 \le CR^{-6}\mathfrak p_N(g),\qquad
@@ -309,7 +309,7 @@ c(E-C)\langle f,af\rangle
 \]
 这里没有 \(R^{|\mu|}\) 的中心缩放损失。其实际 bounded graph 保留完整 child 输出与精确正 Gram。
 
-物理 SU(2) gauge-singlet 正点窗 \(P^{\rm p,+}_{[0,\Lambda]}\) 的固定词预算已由 [全标签 point-band budget](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md) 及 weighted elliptic 递推支付；此处不包括零模，也不把该预算扩展到带色 child。准确地取 \(g=T_RP^{\rm p,+}_{[0,\Lambda]}N_Rv\)，其中 \(T_R\) 是实际 proper child cutoff，\(N_R\) 是其有限正 Gram 的逆平方根，故 \(\|g\|=\|v\|\)。固定一个有加厚 collar 的中心环域 \(\mathcal A\subset\{c_0<|C|<c_1\}\)，要求 \(v\in C_c^\infty(R\mathcal A;\operatorname{Ran}P^{\rm p,+}_{[0,\Lambda]})\) 且 \(\operatorname{supp}_C g\subset R\mathcal A\)；literal 环域 cutoff 源保留。再要求 \(\Lambda\lesssim E\)，且 \(v\) 的整组固定中心导数满足
+物理 SU(2) gauge-singlet 正点窗 \(P^{\rm p,+}_{[0,\Lambda]}\) 的固定词预算已由 [全标签 point-band budget](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md) 及 weighted elliptic 递推支付；此处不包括零模，也不把该预算扩展到带色 child。准确地取 \(g=T_RP^{\rm p,+}_{[0,\Lambda]}N_Rv\)，其中 \(T_R\) 是实际 proper child cutoff，\(N_R\) 是其有限正 Gram 的逆平方根，故 \(\|g\|=\|v\|\)。固定一个有加厚 collar 的中心环域 \(\mathcal A\subset\{c_0<|C|<c_1\}\)，要求 \(v\in C_c^\infty(R\mathcal A;\operatorname{Ran}P^{\rm p,+}_{[0,\Lambda]})\) 且 \(\operatorname{supp}_C g\subset R\mathcal A\)；literal 环域 cutoff 源保留。再要求 \(\Lambda\lesssim E\)，且 \(v\) 的整组固定中心导数满足
 \(\|v\|_{H_C^{J+1}}\le C(1+E)^{(J+1)/2}\|v\|\)，阶数先取足以包含所有源词及一次 current。则 (F.29) 可写成
 \[
 \|\mathcal E g\|\le\epsilon_R\|g\|,
@@ -347,7 +347,7 @@ Q_{\rm ac}\mathcal J^*\Psi_E(c).
 
 对 \(\lambda_3>4\) 的实际允许子空间，连续子谱缺口有所简化：该完整允许和具有紧 resolvent。即便如此，已有 smooth Schur 也不能直接把 (F.29) 变为新 current 的实际估计。
 
-在 [growing energy smooth elimination](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-energy-smooth-elimination.md) 的记号下，\(P=\phi(K_0)\)、\(E_z=(1-P^2)/(K_0-z)\)，精确相互作用是
+在 [growing energy smooth elimination](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-energy-smooth-elimination.md) 的记号下，\(P=\phi(K_0)\)、\(E_z=(1-P^2)/(K_0-z)\)，精确相互作用是
 \[
 V_{{\rm eff},z}
 =PW_zP-PW_zE_z(I+W_zE_z)^{-1}W_zP.
@@ -374,10 +374,10 @@ V_{{\rm eff},z}
 
 这不是说实际源一定达到这些上界；它表明孤立 binary 引理不提供这种小扰动吸收。把 \(R(E)\) 推得更远不能修好这个步骤。中心动能、regular 正性或精确抵消仍可能支付它们，但必须在同一个场上证明。
 
-主仓 [coupled escape current](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-coupled-escape.md) (9)–(12) 已经在共同十八维 scalar 表示中使用
+主仓 [coupled escape current](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-coupled-escape.md) (9)–(12) 已经在共同十八维 scalar 表示中使用
 \(\sum_j\theta_j[S_0,\theta_j]=0\)，并在 (22)–(25) 支付完整 Hamiltonian product remainder 与内层补空间。它要求各提取在 neck 上使用同一个 total Cartan current。新的 binary 主部 \(D_C+(5/9)aD_2\) 与 neck 上的 \(D_C+D_b\) 差一个 \(O(R)\) 的一阶主部，不能直接套入那条取消式。
 
-同样，[regular occupation chart gluing](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/regular-occupation-chart-gluing.md) 支付 regular normal bundle 内的图与全 occupation 带，尚未给出当前新 current 的跨 cluster 有向回返界。child 连续谱描述的是 \(111\) 重叠内容，不能另当一组独立原子渠道重复相加。
+同样，[regular occupation chart gluing](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/regular-occupation-chart-gluing.md) 支付 regular normal bundle 内的图与全 occupation 带，尚未给出当前新 current 的跨 cluster 有向回返界。child 连续谱描述的是 \(111\) 重叠内容，不能另当一组独立原子渠道重复相加。
 
 据此调整第一关：构造一个共同的物理 escape generator，在深 binary 区取 (F.16)，在 regular neck 接上共同 Cartan current；先在实际提取中联合求和，再估计剩余项。一个可检验候选是平滑凸的 Graf 型二次半径：在共同 \((C,b)\) 坐标中平滑拼接 \(|C|^2/2\) 与 \(c(|C|^2+|b|^2)/2\)，\(0<c<1\)，将小力修正限制在已匹配的 binary 部分。凸性只支付 principal kinetic matrix；量子项 \(-\Delta^2\Phi/4\)、完整 child 势、normal bundle 与 source 都还要逐项核查。
 

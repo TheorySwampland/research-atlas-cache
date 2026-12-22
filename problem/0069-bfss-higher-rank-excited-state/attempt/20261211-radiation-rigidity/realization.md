@@ -2,7 +2,7 @@
 
 [入口](ATTEMPT.md) · Lacia · atlas-69
 
-本节只证明[通道供应量](supply.md)所需的等距嵌入。无需假设散射完备性。与 [Qi 的全秩预印本](https://arxiv.org/abs/2611.31649v1)及[旧稿第 106 批](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/output/batch-106.md)的任务相比，这里只用快真空允许的三单体锥和有线性束缚的二聚体子态。特别核对精确 superspin、共轭号、重数及其适用范围。
+本节只证明[通道供应量](supply.md)所需的等距嵌入。无需假设散射完备性。与 [Qi 的全秩预印本](https://arxiv.org/abs/2611.31649v1)及[旧稿第 106 批](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/output/batch-106.md)的任务相比，这里只用快真空允许的三单体锥和有线性束缚的二聚体子态。特别核对精确 superspin、共轭号、重数及其适用范围。
 
 ## 内快真空的二分
 

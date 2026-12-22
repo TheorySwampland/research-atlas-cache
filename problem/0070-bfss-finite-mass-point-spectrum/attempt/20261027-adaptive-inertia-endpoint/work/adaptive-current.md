@@ -109,7 +109,7 @@ $$
 
 ## Inputs and unchanged source
 
-The baseline is [the published global current theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/global-current.md). The companion [all-rank tail note](all-rank-tail.md) proves its weighted input at every $n\ge2$, with the exact exponential remainder
+The baseline is [the published global current theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/b6db53c6b9f9dbbb7621414f2dac079a1417160f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-weighted-inertia-current/work/global-current.md). The companion [all-rank tail note](all-rank-tail.md) proves its weighted input at every $n\ge2$, with the exact exponential remainder
 
 $$
 d_n=n^2-1,\quad h_n=d_n^{-1},\quad
@@ -134,7 +134,7 @@ $$
 
 This retains the full inertia, including its zeros. At rank two, $\beta_2=4/5$ and the exponential remainder is $2^{-36}$. The sole former restriction $n\ge3$ came from replacing $2^{46-41n}$ by $2^{-20n}$.
 
-Use precisely the physical compact soft projection $P_a=P_{n_a,\tau_a}$ and $C_a=1-P_a$ from the [pinned hard-current source](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). They need not commute with $H_a$, $Q_a$ or the scalar inertia gate. The complete coefficient obeys
+Use precisely the physical compact soft projection $P_a=P_{n_a,\tau_a}$ and $C_a=1-P_a$ from the [pinned hard-current source](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). They need not commute with $H_a$, $Q_a$ or the scalar inertia gate. The complete coefficient obeys
 
 $$
 T_\alpha\eta=q\eta\Gamma_\alpha+e_\alpha,\qquad

@@ -143,7 +143,7 @@ $$
  F_{\log_2 r}(r)\geq r^{-3/2}
     \exp\!\big[c'\sqrt{\log\log r\,\log\log\log r}\big].
 $$
-实际上同一列上的纯删图 $h(r)$ 已有这一量级的下界。因而截至 $N$ 的某个终止宽，调后累计倍尺正余量也至少达到 (CB9) 的右端减去常数。该峰不保证落在最后一段幂环带中。[前缀峰原证明，式 (1) 后](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [同题的前缀与外环区分](../20261207-gap-audit/work/bubble-density.md)
+实际上同一列上的纯删图 $h(r)$ 已有这一量级的下界。因而截至 $N$ 的某个终止宽，调后累计倍尺正余量也至少达到 (CB9) 的右端减去常数。该峰不保证落在最后一段幂环带中。[前缀峰原证明，式 (1) 后](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [同题的前缀与外环区分](../20261207-gap-audit/work/bubble-density.md)
 
 对指定幂环带还有独立的原格输入。设 $\mathcal B_Y=\sum_{\|x\|_\infty\leq Y}G(0,x)^2$。对任意预定 $0<\gamma<1/15$ 和 $0<\theta<1/2$，原格定理给 $\mathcal B_Y-\mathcal B_{Y^\theta}\geq c_{\theta,\gamma}\log Y\,(\log\log Y)^\gamma$。在 $p_*=3/2$ 分支可取任意固定 $0<\theta<1$。用严格介于所需 $\theta$ 和对应上端之间的 $\theta'$ 应用该式，保证整个计数壳位于目标区间。MMS 的原格上界在壳 $2^j\leq\|x\|_\infty<2^{j+1}$ 给出平方和至多 $C[2^{3j/2}g(2^j)]^2$。再用 (CB3) 得
 $$

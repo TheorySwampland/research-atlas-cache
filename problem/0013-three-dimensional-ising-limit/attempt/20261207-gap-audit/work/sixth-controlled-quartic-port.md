@@ -34,4 +34,4 @@
 
 因此在 \(B\) 有界、平台一致的趋高斯子列上，按自身四阶归一的负四点测度，任何子列聚点都在每组事先指定的分离开球上有正质量（各目标位于所选包络的正平台时）。紧集的局部质量上盖来自四槽 Hölder 与平移覆盖。(1) 还给更精确的实场读数：在[十六个实场配分的读数式 (7)](weak-gap-even-port.md)的同一包络内，主项的归一四窗只损失 \([1+\log B]^6\)。当 \(B\) 有界且 \(d\to0\) 时，固定 \(s,t_i>0\) 得到的相对误差为 \(O(\sqrt d)\)，因为此时 \(\ell=O(d)\) 且 \(a/\sqrt d\to0\)。
 
-另一条已知的局部时钟证明对四个指定格站直接给 \(c\eta^{14}d\)，并可对各端积分。这一节的六阶条件提供的是从同一删根的访问矩和损失二阶矩出发的证明，同时在有限实场读数中控制相对误差。[局部时钟的原位下界](https://github.com/ACACIA0047/ising-model-cache/blob/87522998c49faf4356a269643a66208be5e1c480/research/critical-3d-ising-uniqueness-source-flow/work/pointwise-source-deficit.md)
+另一条已知的局部时钟证明对四个指定格站直接给 \(c\eta^{14}d\)，并可对各端积分。这一节的六阶条件提供的是从同一删根的访问矩和损失二阶矩出发的证明，同时在有限实场读数中控制相对误差。[局部时钟的原位下界](https://github.com/TheorySwampland/ising-model-cache/blob/87522998c49faf4356a269643a66208be5e1c480/research/critical-3d-ising-uniqueness-source-flow/work/pointwise-source-deficit.md)

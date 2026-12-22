@@ -90,6 +90,6 @@ $$
 
 ## 零泛函与原题
 
-当 $c=0$ 时直接由 [Oguiso–Sakurai 的双有理 $c_2$ 收缩分类](core.md#结论)得到秩超过一的终点只能是 $Z_7$。这完成定理。该例的实际光滑来源为 $X_7$，有[旧单元构造的立方 $294$ 的选择](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/core-chern-cone.md#explicit-klein-selector)。
+当 $c=0$ 时直接由 [Oguiso–Sakurai 的双有理 $c_2$ 收缩分类](core.md#结论)得到秩超过一的终点只能是 $Z_7$。这完成定理。该例的实际光滑来源为 $X_7$，有[旧单元构造的立方 $294$ 的选择](https://github.com/TheorySwampland/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/core-chern-cone.md#explicit-klein-selector)。
 
 采用 [OpenAI 数值半丰沛性](../source.md#外部覆盖)后，按[原模型上的收缩](core.md#对原题的意义)和[纤维化情形的已有有界性](../source.md#外部覆盖)，现在只需处理**秩一的可达 canonical 终点**。具体的充分条件是它们的原始 ample Cartier 生成元立方有统一上界。该生成元拉回到原光滑模型是整 nef-big 线丛。这里的秩为 Cartier 秩，允许额外 Weil 类和正维奇异集。光滑秩一本身也在这个剩余问题内。

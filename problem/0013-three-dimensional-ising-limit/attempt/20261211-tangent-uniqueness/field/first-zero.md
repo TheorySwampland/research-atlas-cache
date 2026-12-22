@@ -170,5 +170,5 @@ $$
 
 这证明了 (1) 到全律唯一的蕴涵。反向若全律收敛，子列稿保证至少有一条 $w_R$ 有界的子列，因而此唯一场在每个所用正窗上都有有限正首根。全实宽的局部一致整收敛即给 (1)。整个证明使用有限尺度融合候选稿，未作形式化或外部复核。
 
-[order]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-fk-geometry/work/ordered-zero-increment.md
+[order]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-fk-geometry/work/ordered-zero-increment.md
 [LY]: https://www.unige.ch/~velenik/smbook/Ising_Model.pdf

@@ -34,7 +34,7 @@ The new step is to adjust each actual base term by a signed vertical divisor so 
 
 ## Inputs and scope
 
-The source remains commit \(8fd695b4692cba500887221f9a827c61d0c0cb93\) of ACACIA0047/calabi-yau-threefold. The actual allocations are supplied by [the polarized cap MMP, (KPM4), (KPM19)–(KPM22)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md):
+The source remains commit \(8fd695b4692cba500887221f9a827c61d0c0cb93\) of TheorySwampland/calabi-yau-threefold. The actual allocations are supplied by [the polarized cap MMP, (KPM4), (KPM19)–(KPM22)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md):
 \[
 \begin{aligned}
 A_1&=n_1+b_1-b_2\ge0,\\
@@ -55,7 +55,7 @@ Its proof did not assume irreducible pencil fibers. The finite-boundary hypothes
 \[
 n_i+\sigma_i^*n_i=4R_i-D_i. \tag{RP6}
 \]
-See [the full-discriminant note](full-discriminant-allocation.md) and [source conic identity (CB6)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
+See [the full-discriminant note](full-discriminant-allocation.md) and [source conic identity (CB6)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
 
 The normal classes \(n_i\) themselves are only known to lie in \(F^\perp\). They are not assumed to belong to the vertical subspace. In particular, the proof does not average them over a finite permutation action on fiber components.
 
@@ -246,7 +246,7 @@ Every divisorial cap MMP step consumes at least \(1/r\) of the original mass, so
 \[
 Q_{272}=\max_{0\le d\le272r}D'_d+2+19\cdot119. \tag{RP23}
 \]
-The [source MMP and path formulas (FT23)–(FT41)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md) then give, for example,
+The [source MMP and path formulas (FT23)–(FT41)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md) then give, for example,
 \[
 \boxed{
 h^{1,1}(X_t)\le313+272r,

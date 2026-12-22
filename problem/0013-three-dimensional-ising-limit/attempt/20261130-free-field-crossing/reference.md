@@ -266,7 +266,7 @@ magnetic sources and asks whether two source paths connect through an
 ordinary current after sampling an FK cluster. Its path/cluster
 estimates and the CFT limit require physical input beyond the
 two-cut identities on an abstract Hilbert space.
-[Parallel attempt at the inspected revision](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-path-connector.md)
+[Parallel attempt at the inspected revision](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-path-connector.md)
 
 
 ## Rank converse and scaling-limit input
@@ -333,7 +333,7 @@ threshold above two magnetic masses, using an exponential bound on
 current avoidance at fixed transverse diameter. The determinant test
 here compares two transmitted vector modes to the mirror-odd even
 sector. Its numerical value depends on their separate magnetic overlaps.
-[Parallel cylinder threshold at inspected revision](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/cylinder-pair-threshold.md)
+[Parallel cylinder threshold at inspected revision](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/cylinder-pair-threshold.md)
 
 The binary-code lower bound uses a classical first linear-programming
 distance upper bound with a shortened suffix. The additional prefix

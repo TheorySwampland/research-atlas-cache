@@ -21,7 +21,7 @@
 
 作者合作仓的两个研究分支头与固定来源一致。[第一分支第 21 项](https://github.com/chimingchang/syk-r-concentration/blob/5a646ba5413b1417475c5390c95d6214da2c4bbd/research-runs/rc-universal-goal-20260929/output/RESULTS.md) 报告三次情形的全维数构造，依赖有限种子的相容性证书。[第二分支第 74 项](https://github.com/chimingchang/syk-r-concentration/blob/f429890f86e15b07b2a4dec3ac01ee1cbb96920c/research/rc-universal-acacia-20261013/output/RESULT.md) 报告在 $N>3q$ 时泛型 $H^{j\le q}=0$，核心平衡张量论证有专项复核，未做全依赖独立审计。
 
-按[本机第二单元合并表](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/output/RESULT.md#L665-L679) 避开下列已报告覆盖范围。$(7,24)$ 有独立复核，$(9,32)$ 仍待独立全审。
+按[本机第二单元合并表](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/output/RESULT.md#L665-L679) 避开下列已报告覆盖范围。$(7,24)$ 有独立复核，$(9,32)$ 仍待独立全审。
 
 | $q$ | 已报告的完整 RC 维数 $N$ | 首个缺口 |
 | --- | --- | --- |
@@ -31,4 +31,4 @@
 | $9$ | $9$ 至 $33$ 及 $35,37,39,41,43$ | $34$ |
 | 奇 $q\ge11$ | $q$ 至 $3q+2$ | $3q+3$ |
 
-[缓存旧尝试](../20261029-pfaffian-borel-closure/ATTEMPT.md) 和[旧单元 4](https://github.com/ACACIA0047/syk-r-concentration/blob/a42dac06734be1d72ff0bcf7d43b5d7f0ef4a23c/research/syk-r-charge-concentration-4/output/RESULT.md) 研究特定辅助算子的核与复形转移。旧单元 4 的 2026-11-16 评估只审核记录。其原始二阶复合矩阵的部分通道单射不蕴含经过边界商与高阶修正的单射。全参数问题仍需处理一般 $p\ge q+1$，首个统一缺口为 $N=3q+3$ 的 $H^{q+1}$，该边界的首个未覆盖参数为 $(11,36)$。
+[缓存旧尝试](../20261029-pfaffian-borel-closure/ATTEMPT.md) 和[旧单元 4](https://github.com/TheorySwampland/syk-r-concentration/blob/a42dac06734be1d72ff0bcf7d43b5d7f0ef4a23c/research/syk-r-charge-concentration-4/output/RESULT.md) 研究特定辅助算子的核与复形转移。旧单元 4 的 2026-11-16 评估只审核记录。其原始二阶复合矩阵的部分通道单射不蕴含经过边界商与高阶修正的单射。全参数问题仍需处理一般 $p\ge q+1$，首个统一缺口为 $N=3q+3$ 的 $H^{q+1}$，该边界的首个未覆盖参数为 $(11,36)$。

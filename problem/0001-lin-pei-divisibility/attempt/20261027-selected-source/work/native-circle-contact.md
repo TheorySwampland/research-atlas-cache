@@ -1,6 +1,6 @@
 # Actual contact and native circles for the contracted weight-two pair
 
-Research continuation after `research-atlas-cache` commit `499f1ec`. The source remains pinned at `ACACIA0047/lin-pei-divisibility@adaae4f7dae63e75d0921576afbdae399a83a47b`, unit `research/lin-pei-divisibility-2`. The universal Lin–Pei assertion remains open.
+Research continuation after `research-atlas-cache` commit `499f1ec`. The source remains pinned at `TheorySwampland/lin-pei-divisibility@adaae4f7dae63e75d0921576afbdae399a83a47b`, unit `research/lin-pei-divisibility-2`. The universal Lin–Pei assertion remains open.
 
 ## Results and their exact scope
 
@@ -13,7 +13,7 @@ The Casimir comparison is a literal invariant-label physical-circle identity wit
 
 ## 1. The actual Kummer source already fixes its regular lift
 
-Use the exact compiled source from [charged-contracted-fractional-carrier.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-carrier.md), equations (15)–(22), and [joint-fractional-source-carrier.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/joint-fractional-source-carrier.md), equations (21)–(22), (30)–(31). Retain all original coevaluations, path terms, neutral singular states and source rows.
+Use the exact compiled source from [charged-contracted-fractional-carrier.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-carrier.md), equations (15)–(22), and [joint-fractional-source-carrier.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/joint-fractional-source-carrier.md), equations (21)–(22), (30)–(31). Retain all original coevaluations, path terms, neutral singular states and source rows.
 
 Fix a genuine lower deck $V_s$, put $t=n-s$, and set
 
@@ -182,7 +182,7 @@ z^{-q-2}Y(a,z)\mathbf1.
 \tag{16}
 \]
 
-For invariant labels this is literally the $r=0$ member of the full physical twisted-circle presentation at level $n/m<1$: $\delta_0=1$, $d_0=2$. See [permutation-higher-circle-return.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-higher-circle-return.md), equations (6)–(7), (19), and the invariant-label transfer in the contracted carrier. No Fourier averaging or coordinate inverse is needed for (16).
+For invariant labels this is literally the $r=0$ member of the full physical twisted-circle presentation at level $n/m<1$: $\delta_0=1$, $d_0=2$. See [permutation-higher-circle-return.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-higher-circle-return.md), equations (6)–(7), (19), and the invariant-label transfer in the contracted carrier. No Fourier averaging or coordinate inverse is needed for (16).
 
 Hence the vacuum circles in [coupled-circle-endpoint.md](coupled-circle-endpoint.md) already have a literal native physical source map. To make the map completely finite, combine its heights two and four. The result is
 
@@ -227,7 +227,7 @@ then gives (17) as $W_2+W_4-21C_0(u_3)+21C_1(v_2)$. No factor two is cancelled i
 
 ## 3. Exact endpoint on the actual coupled translation carrier
 
-This pair gives a useful extension of the pinned [annular-circle-endpoint-repair.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/annular-circle-endpoint-repair.md). It is important to use the actual relation (14). Treating the weight-two and weight-three translation towers as independent would give an endpoint map that does not descend to their actual state span.
+This pair gives a useful extension of the pinned [annular-circle-endpoint-repair.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/annular-circle-endpoint-repair.md). It is important to use the actual relation (14). Treating the weight-two and weight-three translation towers as independent would give an endpoint map that does not descend to their actual state span.
 
 Let
 
@@ -394,7 +394,7 @@ o(C_q(a,\mathbf1))=0
 
 on every grade of every relevant module, not only on the physical bottom. This follows directly from $o(I_ka)=(-1)^k\binom{\operatorname{wt}a+k-1}{k}o(a)$ and the circle binomial convolution. Therefore a specified grade-preserving matrix or necklace mark can stay in its original position and still gives zero return on each circle in (17), (29), (30).
 
-In the notation of [charged-paired-source-tuple.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-paired-source-tuple.md), the actual marked map is $\mathsf A(z)=E_{jk}\otimes o(z)|_{U_a}$. Thus a displayed vacuum circle in a prescribed marked copy has exactly zero $\mathsf A$-image. If such a circle is used in an already-specified change of a marked leg, the integral exterior-minor polarization and diagonal quadratic law also give zero change in their evaluated rows. This conclusion is obtained from the actual operators and uses no trace cycling.
+In the notation of [charged-paired-source-tuple.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-paired-source-tuple.md), the actual marked map is $\mathsf A(z)=E_{jk}\otimes o(z)|_{U_a}$. Thus a displayed vacuum circle in a prescribed marked copy has exactly zero $\mathsf A$-image. If such a circle is used in an already-specified change of a marked leg, the integral exterior-minor polarization and diagonal quadratic law also give zero change in their evaluated rows. This conclusion is obtained from the actual operators and uses no trace cycling.
 
 One must nevertheless keep the node at which the substitution occurs. The states $u_3,v_2,T_j$ already contain **two** original duals. Inserting one of them as an extra one-dual marked leg of the original divided-square source would change that source. Equations (17) and (33) supply a literal physical-circle state comparison and its marked return; they do not supply an unrecorded preimage in the original divided-square carrier. A use at a physical state-output slot must retain that slot and its original first and secondary rows. Their values are computed by the prescribed maps, not assigned to make a new column admissible.
 
@@ -425,7 +425,7 @@ The supplied actual Higman comparison is
 \tag{35}
 \]
 
-Here $\mathscr J_h(b)$ has its displayed native-circle witness at the original two-dual normalization when its complete tensor input is canonically integral. See [charged-higman-physical-comparison.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-higman-physical-comparison.md), equations (9)–(12). The new repair does not replace the retained state $\mathscr C_H(b)$.
+Here $\mathscr J_h(b)$ has its displayed native-circle witness at the original two-dual normalization when its complete tensor input is canonically integral. See [charged-higman-physical-comparison.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-higman-physical-comparison.md), equations (9)–(12). The new repair does not replace the retained state $\mathscr C_H(b)$.
 
 Its actual physical-vacuum return is
 
@@ -470,7 +470,7 @@ No nonzero residue of (39) follows from (37). A successful full comparison needs
 
 There is a separate useful seed implication, but it must not be used to remove (32) at the original $c$ without an additional premise. For a coordinate-stable seed order, the map $I=D^{[n-1]}:S_1\to S_n$ and its seed-form adjoint $I^*=L_1^{[n-1]}$ are integral and satisfy $I^*I=n$. Here the invariant VOA form has $L_{-1}^*=L_1$; no alternating sign is introduced in that adjoint. Pushing the seed coevaluation through $I^*\otimes I^*$ gives $n$ times the current coevaluation. Thus a supplied scalar $c_{\mathrm{seed}}$ clearing the seed $B_V$-coevaluation on $S_n$ gives a current coevaluation clearing $n c_{\mathrm{seed}}$.
 
-The pinned [permutation-top-lattice.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md), including its nonperfect-seed section, does not identify $c_{\mathrm{seed}}$ with the original magnetic opposite-top clearing $c$. The positive top is $S_n$, but its opposite is its literal evaluation dual. Under the seed invariant form that dual identifies with $S_n^\#$, not automatically with $S_n$. A canonical integral comparison from the chosen negative top to $S_n$ would be the additional bridge. The actual contracted transpose removes the original top Gram in its trace numerator and retains the output seed tensor dual; it does not establish that bridge.
+The pinned [permutation-top-lattice.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md), including its nonperfect-seed section, does not identify $c_{\mathrm{seed}}$ with the original magnetic opposite-top clearing $c$. The positive top is $S_n$, but its opposite is its literal evaluation dual. Under the seed invariant form that dual identifies with $S_n^\#$, not automatically with $S_n$. A canonical integral comparison from the chosen negative top to $S_n$ would be the additional bridge. The actual contracted transpose removes the original top Gram in its trace numerator and retains the output seed tensor dual; it does not establish that bridge.
 
 ## Verification and next concrete input
 

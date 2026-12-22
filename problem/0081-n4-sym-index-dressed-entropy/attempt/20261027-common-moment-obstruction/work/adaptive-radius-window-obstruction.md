@@ -106,7 +106,7 @@ The source's exact global core inequality, including its nonnegative dressing co
 \left(\alpha_2+\alpha_3+\alpha_4+\frac32\right).
 \tag{10}
 \]
-This is the inherited finite-beta geometry result, equations (20)--(23) in [finite-beta-geometry.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/finite-beta-geometry.md), rather than a continuity assumption with an unspecified modulus.
+This is the inherited finite-beta geometry result, equations (20)--(23) in [finite-beta-geometry.md](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/finite-beta-geometry.md), rather than a continuity assumption with an unspecified modulus.
 
 For the explicit cube
 \[

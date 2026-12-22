@@ -2,7 +2,7 @@
 
 ## 题面核对
 
-2026-12-12 02:39–02:44 UTC。先查 [research-task](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/bfss-21) 的 `status.toml`、`review.md` 及 [旧单元](https://github.com/ACACIA0047/bfss-matrix-model/tree/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy-2) 的入口、输入索引、原文与结果。登记仅含题名、类型、编号。10 月 26 日的 25% 是历史主观评估，评估者注明没有独立重证整条推导。
+2026-12-12 02:39–02:44 UTC。先查 [research-task](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/bfss-21) 的 `status.toml`、`review.md` 及 [旧单元](https://github.com/TheorySwampland/bfss-matrix-model/tree/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy-2) 的入口、输入索引、原文与结果。登记仅含题名、类型、编号。10 月 26 日的 25% 是历史主观评估，评估者注明没有独立重证整条推导。
 
 * [官方题卡](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/21-bfss-low-temperature-energy.md)所在 `main` 为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`，提交时间 2026-11-16 00:24:23 UTC，该路径末次改动为 `2488fbb697a7dd542e85dccd35baa1ad87614cc2`，2026-10-08 05:02:59 UTC。以 `git ls-remote`、GitHub 仓库树、文件内容和路径提交 API 互校。匿名 raw 请求返回 404，内容 API 可读。题卡 Git blob 为 `f67f52adf89fc6bb7e464e39d2b8a8c7891b49df`，SHA-256 为 `01f9b965b72cb1f2037a888a83d3bc55b9c7d3325d39fa80bab530b1c26a6ca0`。
 * 本仓启动时 `74480ac7e22f0ea43e7bb7ff5936769b1eea1f59` 的[题面](../../problem.md)与官方文件逐字节相同。旧单元输入引用 `yuriever` 副本 `a5bb99673778f7c67bf9b8126ac7dc0559afe355`，[comparator 的来源](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0021-bfss-low-temperature-energy)引用 `c239c9dc470205da00724fa3d3b5600855714993`。仅将这两份中副本指向 `research/` 的绝对文档链接恢复为 `../` 后，全文差异均为空。
@@ -25,8 +25,8 @@
 
 ## 本机结果的证据等级
 
-* [8.2 结果入口](https://github.com/ACACIA0047/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/output/status.md)及[热迹上界](https://github.com/ACACIA0047/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md)报告 $Z\le e^{C_{\beta_0}N^2}m^{-9(N-1)}$，$0<m\le1,\ \beta\ge\beta_0>0$。此长证明保留原有待复核等级。凡采用处明确列为输入。
-* [更早单元](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/output/status.md)的相关分块下界经其内部复核，给出顺序谱熵下界 $\gtrsim u^{3/4}$ 和压力下界 $\gtrsim\beta^{-3}$，较只用稀疏单块的 $\beta^{-6}$ 更强。单侧前向秩连续性不足以累积至任意倍秩。
+* [8.2 结果入口](https://github.com/TheorySwampland/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/output/status.md)及[热迹上界](https://github.com/TheorySwampland/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md)报告 $Z\le e^{C_{\beta_0}N^2}m^{-9(N-1)}$，$0<m\le1,\ \beta\ge\beta_0>0$。此长证明保留原有待复核等级。凡采用处明确列为输入。
+* [更早单元](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/output/status.md)的相关分块下界经其内部复核，给出顺序谱熵下界 $\gtrsim u^{3/4}$ 和压力下界 $\gtrsim\beta^{-3}$，较只用稀疏单块的 $\beta^{-6}$ 更强。单侧前向秩连续性不足以累积至任意倍秩。
 * [10 月 27 日尝试](../20261027-gibbs-confinement/ATTEMPT.md)所在路径末次提交 `f6d78d1b50b038870c717a2a617c6b940d15be7b`。已有[有序计数与压力](../20261027-gibbs-confinement/work/ordered-counting-pressure.md)、[全秩桥接](../20261027-gibbs-confinement/work/all-rank-coefficient-bridge.md)、带荷筛选和上、下包络分别相等的结果。未获得两包络彼此相等。低能态数的 $9/14$ 律仍是条件输入。旧记录不充当本次独立验证。
 
 以上核对未发现精确解答或反例。后续只把各材料中用到的具体论断带入证明。

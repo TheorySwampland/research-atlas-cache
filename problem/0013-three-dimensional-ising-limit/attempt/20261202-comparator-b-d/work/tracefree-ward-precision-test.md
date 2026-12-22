@@ -109,7 +109,7 @@ growing test family. Statements below are for each such
 fixed finite sum.
 
 For the actual lattice tensor the cache's
-[complete-source collar identity, CS2–CS6](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/complete-source-stress-collars.md)
+[complete-source collar identity, CS2–CS6](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/complete-source-stress-collars.md)
 has scalar term \(\mathscr A_a(\operatorname{tr}t;H)=0\)
 for these tests. This uses the exact leading trace in
 that identity after evaluating the correct staggered
@@ -123,7 +123,7 @@ choosing a scalar energy counterterm.
 The **full** two-source disconnected Wick term of that
 same lattice response is \(O(\chi_R/R^2)=o(1)\) on the
 no-Coulomb branch by
-[CW12–CW14](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/two-source-current-stress.md#31-a-paid-bound-for-the-wick-part)
+[CW12–CW14](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/two-source-current-stress.md#31-a-paid-bound-for-the-wick-part)
 and the existing endpoint comparison. This holds for the
 fixed deamputated Schwartz smears, signed as needed,
 since the bound moves differences onto the smooth

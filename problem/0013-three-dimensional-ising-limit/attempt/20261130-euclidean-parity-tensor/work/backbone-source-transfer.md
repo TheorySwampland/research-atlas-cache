@@ -319,4 +319,4 @@ In particular \(p_\gamma\ge1-\sqrt{r_\gamma(1-u_\gamma)}
 \ge (u_\gamma+1-r_\gamma)/2\). Thus the older component calculation already pays the fixed factor and the scalar deletion correction. Formula (BP9) retains the crossing-bond factor and the conditional original weight of the larger native component. The exact total-current transfer, route-rank and sparse-intersection results in this attempt give additional information about the laws and the geometry inside this comparison.
 
 [ARM]: https://arxiv.org/html/2510.23423v2
-[FIXED]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md
+[FIXED]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md

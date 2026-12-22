@@ -1,6 +1,6 @@
 # 第三批索引
 
-ising-04，Lacia。本批转到题定三维临界 Ising 磁切线的两条光线与剪切偏振。原模型、全部实格距和任意正归一化下的[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)不变。**未完成 C**。这些稿件使用伸缩不变概率的增广网，上游均按候选引用，未独立复核至原格。与[第二批](second.md)的报告压强符号须分开。
+ising-04，Lacia。本批转到题定三维临界 Ising 磁切线的两条光线与剪切偏振。原模型、全部实格距和任意正归一化下的[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)不变。**未完成 C**。这些稿件使用伸缩不变概率的增广网，上游均按候选引用，未独立复核至原格。与[第二批](second.md)的报告压强符号须分开。
 
 ## 非零泄漏时两偏振的差
 

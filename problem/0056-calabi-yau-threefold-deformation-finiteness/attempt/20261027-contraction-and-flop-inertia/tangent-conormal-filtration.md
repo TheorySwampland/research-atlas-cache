@@ -180,7 +180,7 @@ The proof relies on the full actual-kernel Hessian splitting, the global \(h^0N_
 
 ## Reference
 
-* [Pinned actual common-point source constraint](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md).
+* [Pinned actual common-point source constraint](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md).
 * [Socle duality and ordinary support](tangent-socle.md).
 * [Tangent normalization](tangent-normalization.md).
 * [Tangent curve polarization](tangent-curve-polarization.md).

@@ -183,7 +183,7 @@ $$
 \tag{11}
 $$
 
-它与旧单元 [交叉曲率](https://github.com/ACACIA0047/three-dimensional-cft/blob/cf4c3355716977d5ae02b51f6b88f945d62e413c/research/three-dimensional-ct-sphere-free-energy-bound/work/crossover-curvature.md) 的短程斜率关系一致。这里用的是径向谱、正性和消去式，不要求两个函数在端点分别可导。即使端点关系成立，仍须控制全区间的 (8) 才能给出足够强的绝对下界。
+它与旧单元 [交叉曲率](https://github.com/TheorySwampland/three-dimensional-cft/blob/cf4c3355716977d5ae02b51f6b88f945d62e413c/research/three-dimensional-ct-sphere-free-energy-bound/work/crossover-curvature.md) 的短程斜率关系一致。这里用的是径向谱、正性和消去式，不要求两个函数在端点分别可导。即使端点关系成立，仍须控制全区间的 (8) 才能给出足够强的绝对下界。
 
 ## 方向性检查
 

@@ -132,5 +132,5 @@ The two parities are indicated by subscripts. This is a normal star homomorphism
 [gui]: https://arxiv.org/html/2505.03235v3
 [b]: https://arxiv.org/html/1608.00253v1#S5
 [bdg]: https://arxiv.org/html/2204.14105v2#S6
-[cup]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/sine-structure.md
-[graph]: https://github.com/ACACIA0047/adjoint-qcd2/blob/c8a053f53a12750a1249e44a520a13295f7ec73f/research/adjoint-qcd2-sine-law/work/interpolation-category.md
+[cup]: https://github.com/TheorySwampland/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/sine-structure.md
+[graph]: https://github.com/TheorySwampland/adjoint-qcd2/blob/c8a053f53a12750a1249e44a520a13295f7ec73f/research/adjoint-qcd2-sine-law/work/interpolation-category.md

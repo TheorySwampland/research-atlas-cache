@@ -6,7 +6,7 @@
 
 本批新增四篇解析记录，推进了零质量基态的占据控制、SU(4) 源的局部电荷估计以及有限轨道的质量选择问题。**修订题目的严格正系数及全秩正弦律仍未证明。**
 
-参考快照仍为 [dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81](https://github.com/ACACIA0047/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81)。本批继续采用其中的修订真空参考、有序极限、current ground、局部共形源及 tangent framework；这些研究输入保留其原有待独立复核状态。本批证明的是下述新估计和新代数后果，没有重新认证整条参考证明链。
+参考快照仍为 [dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81](https://github.com/TheorySwampland/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81)。本批继续采用其中的修订真空参考、有序极限、current ground、局部共形源及 tangent framework；这些研究输入保留其原有待独立复核状态。本批证明的是下述新估计和新代数后果，没有重新认证整条参考证明链。
 
 | 新记录 | 获得的结果 | 对最终目标的作用 |
 | --- | --- | --- |

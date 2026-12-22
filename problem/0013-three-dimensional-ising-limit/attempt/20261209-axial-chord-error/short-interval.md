@@ -45,11 +45,11 @@ $$
 \le c_n-\underline c_n\le 8\theta e^{-m/2}\frac{q(n)}{q(3n)}. \tag{3}
 $$
 
-已发表的红外、MMS 和 Simon–Lieb 界给 $c k^{-2}\le q(k)\le Ck^{-1}$。取 $m=\lceil8\log(2+n)\rceil$，则充分大 $n$ 满足 $m^2\le n$，而 (3) 是 $O(n^{-3})$。若接用仓内全尺度 $q(k)\asymp\chi_k/k^3$，则 $q(n)/q(3n)\le C$，取 $m=\lceil8\log\log(e^e+n)\rceil$ 即把 (3) 降至 $O((\log n)^{-4})$。两者的加权尾误差分别是 $O(N^{-3}\log N)$ 和 $O((\log N)^{-2})$。这样得到一个只读内侧轴距的上界，其全级数有限等价于原目标。[公开的两点上下界 (1.6)–(1.7)](https://arxiv.org/html/2404.05700v2#S1) · [仓内全尺度比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+已发表的红外、MMS 和 Simon–Lieb 界给 $c k^{-2}\le q(k)\le Ck^{-1}$。取 $m=\lceil8\log(2+n)\rceil$，则充分大 $n$ 满足 $m^2\le n$，而 (3) 是 $O(n^{-3})$。若接用仓内全尺度 $q(k)\asymp\chi_k/k^3$，则 $q(n)/q(3n)\le C$，取 $m=\lceil8\log\log(e^e+n)\rceil$ 即把 (3) 降至 $O((\log n)^{-4})$。两者的加权尾误差分别是 $O(N^{-3}\log N)$ 和 $O((\log N)^{-2})$。这样得到一个只读内侧轴距的上界，其全级数有限等价于原目标。[公开的两点上下界 (1.6)–(1.7)](https://arxiv.org/html/2404.05700v2#S1) · [仓内全尺度比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
 ## 在自由横截面中取同样的读数
 
-在精确 $\beta_c$ 的自由柱 $\mathbb Z\times[-W,W]^2$ 中写 $q_W(k)$ 为中心轴两点。它由一个有限矩阵确定。横截面构型为 $v,w$，设 $U(v)$ 为截面内邻边自旋乘积之和。矩阵元为 $\exp\{\beta_c[U(v)/2+v\cdot w+U(w)/2]\}$，中间因子是正定二阶矩阵的张量积。令 $T$ 为除以最大本征值后的矩阵，$\psi$ 为归一化的正 Perron 向量，$S$ 乘截面中心自旋，则 $q_W(k)=\langle S\psi,T^k S\psi\rangle$。所以 (1)–(2) 在整根柱中成立。[自由柱转移公式](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/cylinder-resolvent.md)
+在精确 $\beta_c$ 的自由柱 $\mathbb Z\times[-W,W]^2$ 中写 $q_W(k)$ 为中心轴两点。它由一个有限矩阵确定。横截面构型为 $v,w$，设 $U(v)$ 为截面内邻边自旋乘积之和。矩阵元为 $\exp\{\beta_c[U(v)/2+v\cdot w+U(w)/2]\}$，中间因子是正定二阶矩阵的张量积。令 $T$ 为除以最大本征值后的矩阵，$\psi$ 为归一化的正 Perron 向量，$S$ 乘截面中心自旋，则 $q_W(k)=\langle S\psi,T^k S\psi\rangle$。所以 (1)–(2) 在整根柱中成立。[自由柱转移公式](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/cylinder-resolvent.md)
 
 对 $W\ge6n+2$、$1\le k\le3n$，GKS 域单调与自由盒逐面骨架反射给
 
@@ -72,4 +72,4 @@ $$
 * 仅用已发表的输入，取 $W=\lceil n^2(1+\log n)^4\rceil$、$m=\lceil8\log(2+n)\rceil$，弦差的绝对误差为 $O((\log n)^{-4})$。
 * 接用仓内全尺度比较，取 $W=\lceil n(1+\log n)^4\rceil$、$m=\lceil8\log\log(e^e+n)\rceil$，也有同一绝对误差。这里 $\chi_W/\chi_{3n}\le C(W/n)^2$ 与 $q(k)\asymp\chi_k/k^3$ 给 $q(W)/q(3n)\le Cn/W$。[滑动尺度红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3)
 
-这些选择对 $\sum_{n\ge N}(\log n)/n$ 乘以**弦差误差**的总影响都是 $O((\log N)^{-2})$。因此可以在有限转移矩阵上研究原判据所需的符号与大小。矩阵维数为 $2^{(2W+1)^2}$，(1) 控制精确矩的外推，使用带噪模拟数据还要单独估计各系数组合的测量误差。旧稿的近临界自由盒读取 $n,n^2,n^3$，本式保持 $\beta_c$，恢复的是 $n,2n,3n$ 的原弦差。[旧三距离观测 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/three-radius-amplitude.md)
+这些选择对 $\sum_{n\ge N}(\log n)/n$ 乘以**弦差误差**的总影响都是 $O((\log N)^{-2})$。因此可以在有限转移矩阵上研究原判据所需的符号与大小。矩阵维数为 $2^{(2W+1)^2}$，(1) 控制精确矩的外推，使用带噪模拟数据还要单独估计各系数组合的测量误差。旧稿的近临界自由盒读取 $n,n^2,n^3$，本式保持 $\beta_c$，恢复的是 $n,2n,3n$ 的原弦差。[旧三距离观测 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/three-radius-amplitude.md)

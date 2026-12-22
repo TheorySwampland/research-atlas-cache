@@ -271,7 +271,7 @@ This does not invalidate the \(H\)-dependent budget theorem: that theorem retain
 No matching central ample polarization, d-semistable normal data, compatible internal links, or semistable smoothing has been constructed for the displayed pair of markings. A complete argument for the original problem would have to exploit those additional conditions or control the allocation in a way that does not require a bounded optimized \(H\).
 
 The source unit remains pinned to
-[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/ACACIA0047/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds).
+[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/TheorySwampland/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds).
 This note neither upgrades the imported source proofs' review status nor claims an unrestricted Hodge bound or a counterexample to one.
 
 ## Exact arithmetic record

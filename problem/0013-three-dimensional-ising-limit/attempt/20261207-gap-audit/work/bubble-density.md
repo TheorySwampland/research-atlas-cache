@@ -6,7 +6,7 @@
 \]
 从而 \(\limsup_{r\to\infty} r^{3/2}q(r)/(\log\log r)^{1/200}>0\)。这里没有幂尺度振幅可比的假设。输入包括前轮的同宽四阶上界、原临界两点的同格谱近似，以及真实双真空清除的冻结终端和六面出口公式。下面保留这些公式的形状依赖，尤其允许在一次谱带选择后把测试宽度移到邻近的另一壳。指数 \(1/100\) 只作为宽松的有效幂次。
 
-原缓存已经证明 \(B_X/[\log X(\log\log X)^{\sigma_0}]\to\infty\)，其中 \(\sigma_0=1/[12(8K+21+7D_0)]\) 为旧文给出的较小幂。它还给出更强的**前缀峰值**，例如 \(\log(2+\max_{s\le X}s^{3/2}q(s))\gtrsim \sqrt{(\log\log X)\log\log\log X}\)。本页全泡幂次可取 \(1/100\)，末节直接估计指定外环自身；同一构造还在许多实际原宽度留下 (9) 的正向四阶下界。较大的前缀峰可出现在指定环带以前，未被本页的轴向上极限改进。[原有全截止微小幂](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/iterated-bubble-growth.md) · [原有前缀峰与当前实际值的联合约束](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)
+原缓存已经证明 \(B_X/[\log X(\log\log X)^{\sigma_0}]\to\infty\)，其中 \(\sigma_0=1/[12(8K+21+7D_0)]\) 为旧文给出的较小幂。它还给出更强的**前缀峰值**，例如 \(\log(2+\max_{s\le X}s^{3/2}q(s))\gtrsim \sqrt{(\log\log X)\log\log\log X}\)。本页全泡幂次可取 \(1/100\)，末节直接估计指定外环自身；同一构造还在许多实际原宽度留下 (9) 的正向四阶下界。较大的前缀峰可出现在指定环带以前，未被本页的轴向上极限改进。[原有全截止微小幂](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/iterated-bubble-growth.md) · [原有前缀峰与当前实际值的联合约束](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)
 
 将折叠出口在半径和自由域上取平均，下面 (10) 的环带幂次可提高到 \(1/33\)，(11) 中的同窗正向下界可提高到 \(c(2+m)^{-32}\)。以下先证明选尺和保留原窗的基本估计，再在同一批宽度上使用改进的出口核。[平均出口估计](averaged-exit.md)
 
@@ -33,12 +33,12 @@
 
 ## 在有真实跳谱的尺度上重新居中
 
-用固定的[同格磁 Markov 参照](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)。该输入给 \(C_*=F(\mathcal L)\)，以及无需振幅假设的绝对误差
+用固定的[同格磁 Markov 参照](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)。该输入给 \(C_*=F(\mathcal L)\)，以及无需振幅假设的绝对误差
 \(\lvert g(z)-C_*(z)\rvert\le C_\nu(1+|z|)^{-2+\nu}\)，任一固定 \(\nu>0\)。\(p=1/F\) 有正表示
 \[
  p(s)=a+bs+\int s/(s+\lambda)\,\kappa(d\lambda).
 \]
-对 \(s\) 在 \(R\) 的任意预定 \(m^{\pm C_0}\) 倍范围内，(3) 给 \(u_s\gg s^{1+\nu}\)（取 \(\nu=1/8\)）。故 \(C_*\) 的 \(Q_s\) 行和与 \(u_s\) 一致可比。格简单游走质量 \(\lambda\) 的 Green 在该盒的行和与 \((\lambda+s^{-2})^{-1}\) 一致可比，按 Stieltjes 谱积分便有 \(F(s^{-2})\asymp u_s\)。该盒比较也覆盖下文再乘一项固定 \(m\) 幂的半径。[格参照的小球驻留及跳核](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)
+对 \(s\) 在 \(R\) 的任意预定 \(m^{\pm C_0}\) 倍范围内，(3) 给 \(u_s\gg s^{1+\nu}\)（取 \(\nu=1/8\)）。故 \(C_*\) 的 \(Q_s\) 行和与 \(u_s\) 一致可比。格简单游走质量 \(\lambda\) 的 Green 在该盒的行和与 \((\lambda+s^{-2})^{-1}\) 一致可比，按 Stieltjes 谱积分便有 \(F(s^{-2})\asymp u_s\)。该盒比较也覆盖下文再乘一项固定 \(m\) 幂的半径。[格参照的小球驻留及跳核](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)
 
 置 \(P(t)=u_Rp(t/R^2)\)。在包含端点的紧化半轴上以核 \(t(1+v)/(t+v)\) 表示它，零、无穷处的核值分别为 \(1,t\)。其正测度 \(\mu\) 的总质量 \(P(1)\asymp1\)；内部部分是 \(u_R\kappa(d(v/R^2))/(1+v)\)。由 (3)，对 \(t\) 在任意预定的 \(m^{\pm C_0}\) 范围内
 \[
@@ -65,21 +65,21 @@
    \[
            \mathcal A_T(f_-,f_+)\le C D\delta^{-3/2}/\sqrt T .          \tag{6}
    \]
-   为核对这里没有全尾包络费用，取半宽 \(\lfloor r/2\rfloor\) 的[六面折叠出口](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/stopped-shell-contact.md)。逐键原权由 \([g(z)-g(\theta z)]g(w-\theta w)\) 上盖。距对应面至少 \(cr\) 时全和至多 \(C\sqrt D r^{-3/2}u_{Cr}\le CD\)；终端限到 \(Q_{2\delta r}\) 时至多 \(C D\delta^{3/2}\sqrt{1+|\log\delta|}\le CD\delta^{5/4}\)。近面的第 \(l\) 层用 DCP 梯度 \(C(1+l)\sqrt D\,r^{-5/2}\)，其另一腿至多 \(C\sqrt D(1+l)^{-3/2}\sqrt{1+\log(Cr/(1+l))}\)。每层 \(O(r^2)\) 键，和亦为 \(O(D)\)。选小 \(c_0\)，两次 Markov 及根被面吞掉的 \(o(1)\) 概率给一枚确定出口，核总量 \(\le CD\)，落在内核直径内的质量 \(\le1/2\)。任一删域作同一平移 Simon–Lieb 出口；在内核内再次落下的分支是 \(\ell^2\) 范数至多 \(1/2\) 的正算子，其余首次落点全部在 \(P\)。故最后壳源的格胞 \(L^2\) 范数至多 \(CD\|f_-\|_{2,n}\le CD\delta^{-3/2}\)。壳源的平均真实余方差至多其平方范数除以 \(T\)；外源方差一致有界。协方差 Cauchy–Schwarz 即得 (6)。
+   为核对这里没有全尾包络费用，取半宽 \(\lfloor r/2\rfloor\) 的[六面折叠出口](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/stopped-shell-contact.md)。逐键原权由 \([g(z)-g(\theta z)]g(w-\theta w)\) 上盖。距对应面至少 \(cr\) 时全和至多 \(C\sqrt D r^{-3/2}u_{Cr}\le CD\)；终端限到 \(Q_{2\delta r}\) 时至多 \(C D\delta^{3/2}\sqrt{1+|\log\delta|}\le CD\delta^{5/4}\)。近面的第 \(l\) 层用 DCP 梯度 \(C(1+l)\sqrt D\,r^{-5/2}\)，其另一腿至多 \(C\sqrt D(1+l)^{-3/2}\sqrt{1+\log(Cr/(1+l))}\)。每层 \(O(r^2)\) 键，和亦为 \(O(D)\)。选小 \(c_0\)，两次 Markov 及根被面吞掉的 \(o(1)\) 概率给一枚确定出口，核总量 \(\le CD\)，落在内核直径内的质量 \(\le1/2\)。任一删域作同一平移 Simon–Lieb 出口；在内核内再次落下的分支是 \(\ell^2\) 范数至多 \(1/2\) 的正算子，其余首次落点全部在 \(P\)。故最后壳源的格胞 \(L^2\) 范数至多 \(CD\|f_-\|_{2,n}\le CD\delta^{-3/2}\)。壳源的平均真实余方差至多其平方范数除以 \(T\)；外源方差一致有界。协方差 Cauchy–Schwarz 即得 (6)。
 
 2. 同格参照在相同位置有
    \[
           B_T(f_-,f_+)\ge \frac{c}{1+\log m}\frac{u_{\delta r}}{u_r}
                       \ge cD^{-4},\qquad T\ge0.                         \tag{7}
    \]
-   这一步用 (4)。对距离 \(\asymp r\) 的两站，\(\lambda(\lambda+\mathcal L)^{-1}\) 在 \(\lambda\asymp r^{-2}\) 时的核至少 \(c/n\)，由积分到时间 \([r^2,2r^2]\) 的局部中心极限定理得。于是 \(p(\mathcal L)\) 的一次实跳至少 \(c/[n u_r(1+\log m)]\)。只保留内外两球，在其外杀死，再取两球间一次正跳。半径 \(s\) 球内一个单位高度 bump 的杀死精度能量至多 \(Cs^3/u_s\)，由 \(p(t)\le C(1+s^2t)/u_s\) 以及格梯度平方总和 \(O(s)\) 得；故该 bump 的抵达前 Green 二次量至少 \(cs^3u_s\)。取磁源为同一 bump 的质量一版本、在内外两球相乘，配合上述跳率和归一化，费用即 \(u_{\delta r}/[u_r(1+\log m)]\)。球内没有钟，故下界对 \(T\) 一致。[单次跨球正跳与两球二次量](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)
+   这一步用 (4)。对距离 \(\asymp r\) 的两站，\(\lambda(\lambda+\mathcal L)^{-1}\) 在 \(\lambda\asymp r^{-2}\) 时的核至少 \(c/n\)，由积分到时间 \([r^2,2r^2]\) 的局部中心极限定理得。于是 \(p(\mathcal L)\) 的一次实跳至少 \(c/[n u_r(1+\log m)]\)。只保留内外两球，在其外杀死，再取两球间一次正跳。半径 \(s\) 球内一个单位高度 bump 的杀死精度能量至多 \(Cs^3/u_s\)，由 \(p(t)\le C(1+s^2t)/u_s\) 以及格梯度平方总和 \(O(s)\) 得；故该 bump 的抵达前 Green 二次量至少 \(cs^3u_s\)。取磁源为同一 bump 的质量一版本、在内外两球相乘，配合上述跳率和归一化，费用即 \(u_{\delta r}/[u_r(1+\log m)]\)。球内没有钟，故下界对 \(T\) 一致。[单次跨球正跳与两球二次量](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)
 
 3. 真实平方跳的误差为
    \[
      |(A_T-\mathcal A_T)(f_-,f_+)|\le C D^3 T^3\sqrt{d_r},
        \qquad T\ge1 .                                                     \tag{8}
    \]
-   令 \(V_w=\langle w,Aw\rangle_n\)。采用原[冻结终端平方和恒等式](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-free-tangent/work/bulk-mask-increment.md)及[平移平方平均](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)。其对任意确定源的半正定上盖是
+   令 \(V_w=\langle w,Aw\rangle_n\)。采用原[冻结终端平方和恒等式](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-free-tangent/work/bulk-mask-increment.md)及[平移平方平均](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)。其对任意确定源的半正定上盖是
    \[
    (A_T-\mathcal A_T)(w,w)
      \le C\mathcal E\sqrt{d_r}\,[T^2\|w\|_{2,n}^2+T^3 V_w],\qquad

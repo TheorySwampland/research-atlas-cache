@@ -20,9 +20,9 @@ c_0 z^{-1/7}[\log(1/z)]^{-1/7}
 \tag{1}
 \]
 
-The lower input is [power-current-lower-bound.md, (1a)](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/power-current-lower-bound.md); the upper input is [iterated-current-gauge.md, its strongest upper bound](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/iterated-current-gauge.md). Those inputs are adopted, not re-proved here.
+The lower input is [power-current-lower-bound.md, (1a)](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/power-current-lower-bound.md); the upper input is [iterated-current-gauge.md, its strongest upper bound](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/iterated-current-gauge.md). Those inputs are adopted, not re-proved here.
 
-Write \(\mu\) for the positive, even, zero-momentum current spectral measure. Its total mass is \(1/8\). The reference's [exact structure](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/exact-structure.md) and [finite-window spectral formula](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/time-average-transport.md) give
+Write \(\mu\) for the positive, even, zero-momentum current spectral measure. Its total mass is \(1/8\). The reference's [exact structure](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/exact-structure.md) and [finite-window spectral formula](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/time-average-transport.md) give
 
 \[
 \mathcal A(z)=\int_{\mathbb R}\frac{z}{z^2+\omega^2}\,\mu(d\omega),

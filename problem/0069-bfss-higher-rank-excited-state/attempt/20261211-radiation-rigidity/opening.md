@@ -10,7 +10,7 @@ e_{\lambda,\chi}\le F(b,m,d)+C b^{2/3}m^{-1/3}(1+\log(2+m)).
 \tag{1}
 $$
 
-特别地误差是 $o(n^{2/3})$，包括 $n,b$ 对 $m$ 增长任意快的情形。这里使用[旧稿的高斯密度平均](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-uniform-gaussian-upper.md)思路。以下只用初等权估计把对数从最大荷降到第二子荷。无须采用特殊函数一致渐近或完整 HVZ 等式。
+特别地误差是 $o(n^{2/3})$，包括 $n,b$ 对 $m$ 增长任意快的情形。这里使用[旧稿的高斯密度平均](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-uniform-gaussian-upper.md)思路。以下只用初等权估计把对数从最大荷降到第二子荷。无须采用特殊函数一致渐近或完整 HVZ 等式。
 
 ## 子态试探
 

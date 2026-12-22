@@ -45,9 +45,9 @@
  E_Q|E_Q[X\mid\eta]|\le \sqrt{\operatorname{Var}_Q X}
        \le \sqrt{\chi_W/|U|}.
 \]
-因此 \(E_Q[X\sigma_x]\le a_{W,n}(x)\sqrt{\chi_W/|U|}\)。六面求和，棱角重复计数只增大上盖。由 \(|U|\ge c_\rho W^3\) 得 (4) 第一式。最后把 \(\chi_W\ge c_\rho/(W\bar a_{W,n}^2)\) 代入仓内原宽窗不等式 \(d_W\ge c_\varphi\chi_W^2/(W^3 B_W)\) 即得第二式。这里用于有限集平均的 \(X\) 只估计易感率，最后的光滑体窗始终固定。[原宽窗反泡图下界，式 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+因此 \(E_Q[X\sigma_x]\le a_{W,n}(x)\sqrt{\chi_W/|U|}\)。六面求和，棱角重复计数只增大上盖。由 \(|U|\ge c_\rho W^3\) 得 (4) 第一式。最后把 \(\chi_W\ge c_\rho/(W\bar a_{W,n}^2)\) 代入仓内原宽窗不等式 \(d_W\ge c_\varphi\chi_W^2/(W^3 B_W)\) 即得第二式。这里用于有限集平均的 \(X\) 只估计易感率，最后的光滑体窗始终固定。[原宽窗反泡图下界，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
-旧自由薄盒的两端磁供给也能推出约十比一的版本。对厚 \(b=2n-1\)、宽 \(5b\) 的全自由盒从正中层条件化，两端独立且互为镜像。若一端总磁化的条件均值为 \(g(\eta)\)，则两端协方差 \(\Sigma_b=Eg(\eta)^2\le(5b)^4\bar a_{5b,n}^2\)，可代入已有的 \(\chi_{5b}\Sigma_b\ge c b^3\)。上面的中央块平均适用于所有 \(0<\rho<1/2\)，也避免了通过远端间整段磁路的供给估计。[旧自由薄盒的供给，式 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/opposite-face-magnetic-supply.md)
+旧自由薄盒的两端磁供给也能推出约十比一的版本。对厚 \(b=2n-1\)、宽 \(5b\) 的全自由盒从正中层条件化，两端独立且互为镜像。若一端总磁化的条件均值为 \(g(\eta)\)，则两端协方差 \(\Sigma_b=Eg(\eta)^2\le(5b)^4\bar a_{5b,n}^2\)，可代入已有的 \(\chi_{5b}\Sigma_b\ge c b^3\)。上面的中央块平均适用于所有 \(0<\rho<1/2\)，也避免了通过远端间整段磁路的供给估计。[旧自由薄盒的供给，式 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/opposite-face-magnetic-supply.md)
 
 ## 单臂一旦快过临界幂，在哪些尺度能读到四阶
 

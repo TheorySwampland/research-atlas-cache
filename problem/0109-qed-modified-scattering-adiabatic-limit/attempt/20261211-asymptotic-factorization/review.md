@@ -26,7 +26,7 @@ These checks have not supplied external validation. The interfaces most sensitiv
 
 ## Check against the isolated charge at second order
 
-The earlier unit's [phase check](https://github.com/ACACIA0047/qed-infrared-scattering/blob/fbf2c72ebd604f17b6dd6ee32be5486558c9fa1a/research/qed-modified-scattering-adiabatic-limit-2/work/self-phase-source-check.md) retains a nonzero finite contribution even though the Coulomb quadratic on one particle has no self term. The present argument must allow it. Here is the comparison, on a compact massive chart.
+The earlier unit's [phase check](https://github.com/TheorySwampland/qed-infrared-scattering/blob/fbf2c72ebd604f17b6dd6ee32be5486558c9fa1a/research/qed-modified-scattering-adiabatic-limit-2/work/self-phase-source-check.md) retains a nonzero finite contribution even though the Coulomb quadratic on one particle has no self term. The present argument must allow it. Here is the comparison, on a compact massive chart.
 
 For an unmodified single charge with no exterior photons, put \(g_w(u)=g(wu)\). The \(n=2,h=0\) term of (L4), after the center integration and division by \(2!\), has coefficient
 \[

@@ -144,7 +144,7 @@ norm bound on a renormalized stress, or the vanishing of the bare
 Wick contribution is not a proof of (3). This is why conservation
 and localization of the *amputated* mixed response must be checked
 separately from the
-[complete-source collar cancellation](https://github.com/ACACIA0047/ising-model-cache/blob/8c9114efc22798ec06b00f92844666e56538d376/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/complete-source-stress-collars.md).
+[complete-source collar cancellation](https://github.com/TheorySwampland/ising-model-cache/blob/8c9114efc22798ec06b00f92844666e56538d376/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/complete-source-stress-collars.md).
 A relatively local density with singular mass-diagonal weights,
 as in [Dütsch–Rehren, §3](https://arxiv.org/abs/math-ph/0209035),
 is not covered by mere Euclidean magnetic locality here; their

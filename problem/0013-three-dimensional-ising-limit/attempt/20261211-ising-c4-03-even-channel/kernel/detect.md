@@ -47,7 +47,7 @@ $$
                  \lim_{r\downarrow0}\Lambda(r)\ge c .
  \quad}                                                            \tag{2}
 $$
-因此在[周期逼近][cycle]的全部前提下，证明 $\liminf_{r\downarrow0}\Lambda(r)=0$ 就足以推出 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。实际只需严格小于下文给定的下界。此检验仍含未知外响应，**没有证明上确界趋零**。
+因此在[周期逼近][cycle]的全部前提下，证明 $\liminf_{r\downarrow0}\Lambda(r)=0$ 就足以推出 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。实际只需严格小于下文给定的下界。此检验仍含未知外响应，**没有证明上确界趋零**。
 
 ## 两个条件均值的乘积
 

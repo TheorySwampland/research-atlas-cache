@@ -86,4 +86,4 @@ In the physical experiment of [MPC, Eq. (10)][MPC], with \(A\) any part of the o
 
 A positive contribution from this tensor on full source records would require genuine mass on closer or richer parts of the roots, or an estimate at growing generation count beyond (PT1)–(PT3). The prescribed separated FK contact tables alone cannot establish that contribution. A uniform lower bound for the three-dimensional Binder deficit remains open in this attempt.
 
-[MPC]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-path-connector.md
+[MPC]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-path-connector.md

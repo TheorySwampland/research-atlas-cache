@@ -188,9 +188,9 @@ Thus the remaining issue is the actual source-law distribution of root-touched b
 
 ## Read-only input
 
-* [Original affine cut-routing certificate](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
-* [Original native thick-overlap limitation](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md).
-* [Full-response cancellation warning](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/work/shared-mass-cancellation.md).
+* [Original affine cut-routing certificate](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
+* [Original native thick-overlap limitation](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md).
+* [Full-response cancellation warning](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/work/shared-mass-cancellation.md).
 
 The subtractions here are exact event decompositions inside a valid switching-connection certificate. They do not substitute a conditional discrepancy for the marginal Binder deficit.
 

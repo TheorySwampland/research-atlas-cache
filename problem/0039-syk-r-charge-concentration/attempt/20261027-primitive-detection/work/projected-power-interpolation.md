@@ -1,6 +1,6 @@
 # Rational Vandermonde action of the projected power
 
-Date: 2026-10-27. Source snapshot: `ACACIA0047/syk-r-concentration` at `6a5d7c246b392972ddbc4c51fea1fe70cc464d35`; source was read-only.
+Date: 2026-10-27. Source snapshot: `TheorySwampland/syk-r-concentration` at `6a5d7c246b392972ddbc4c51fea1fe70cc464d35`; source was read-only.
 
 Status: the explicit action theorem below is proved by general interpolation and an alternant identity. It gives a nonzero primitive vector with an exact nonzero image for every parameter $p\ge2$. It does not prove the full determinant scalar nonzero. No finite instance, enumeration, numerical rank calculation, or numerical certificate is used.
 

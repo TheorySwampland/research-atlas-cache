@@ -1,6 +1,6 @@
 # 双镜径向谱
 
-本目录研究 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 的局部谱问题。已有双镜奇通道的候选结论。**尚未证明 C，尚未排除与热方向同字符的维数三极标量，也未建立尺度协变切线的存在。**
+本目录研究 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 的局部谱问题。已有双镜奇通道的候选结论。**尚未证明 C，尚未排除与热方向同字符的维数三极标量，也未建立尺度协变切线的存在。**
 
 ## 无须时间轴谱宽的零质量方向
 

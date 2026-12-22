@@ -352,6 +352,6 @@ In particular, the vanishing of \(\delta_2\) leaves the explicitly measured term
 - Current attempt `work/quadratic-normalization-test.md`, for the actual quadratic freeness criterion and the numerical jet-ring upper bound.
 - Current attempt `work/marked-tuple-base-preservation.md`, for the exact all-degree quotient transfer to the retained marked tuple.
 - Pinned reference `all-chern-canonical-section-normality.md`, blob `4a74010a70ef6b9135bb7a54a13a82ba43cdf442`, only where the additional normal-Du-Val-member/free-double refinement is explicitly invoked; it retains its inherited pending-review status.
-- Pinned reference [free-double-quartic-generation.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/free-double-quartic-generation.md), read directly and distinguished from the normalized-ring defect problem.
+- Pinned reference [free-double-quartic-generation.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/free-double-quartic-generation.md), read directly and distinguished from the normalized-ring defect problem.
 
 All new deductions in this note are supplied with proofs and remain subject to independent mathematical review.

@@ -137,7 +137,7 @@ The separate inherited premise is the sharp **full-operator ordinary-sector** th
 \tag{12}
 \]
 
-Its pinned statement is [SU(2) semiclassical trial and sharp SU(3) threshold](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md), equation (4), with the source's exterior and lower-bound dependencies. Those research proofs are not independently re-audited here. A channel-model formula alone is not substituted for (12).
+Its pinned statement is [SU(2) semiclassical trial and sharp SU(3) threshold](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md), equation (4), with the source's exterior and lower-bound dependencies. Those research proofs are not independently re-audited here. A channel-model formula alone is not substituted for (12).
 
 Under (12), every family of actual eigenstates in these ordinary sectors with energies below their respective essential thresholds must satisfy
 

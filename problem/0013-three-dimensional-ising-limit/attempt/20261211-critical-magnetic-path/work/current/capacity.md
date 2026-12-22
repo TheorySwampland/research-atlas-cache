@@ -7,7 +7,7 @@ $$
  \frac{q(t)}{q(r)}\le C\frac rt\quad(1\le r\le t).                 \tag{1}
 $$
 
-它们由[平面删键尺度界](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)与滑动红外界给出。首式及 $\chi$ 单调还给 $q(t)/q(r)\ge c(r/t)^3$。MMS 给 $q(\lVert x\rVert_1)\le G(x)\le q(\lVert x\rVert_\infty)$。距离未标时一概取最大范数。
+它们由[平面删键尺度界](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)与滑动红外界给出。首式及 $\chi$ 单调还给 $q(t)/q(r)\ge c(r/t)^3$。MMS 给 $q(\lVert x\rVert_1)\le G(x)\le q(\lVert x\rVert_\infty)$。距离未标时一概取最大范数。
 
 在关于格面 $\Pi=\{x_1=0\}$ 对称的有限自由盒 $\Gamma$ 上，记 $\theta$ 为反射，$H=\Gamma\cap\{x_1>0\}$。把一份无源整数电流两半的正占据边折到同一半；$B\subset H$ 为在折后能沿这些边接到 $\Pi$ 的**全部**顶点。取对称盒耗尽，允许 $B$ 取任一局部弱聚点。下文只用它在有限窗中的分布。
 
@@ -29,7 +29,7 @@ $$
 
 若全尾 $J_r=r^{o(1)}$，给定正数 $\epsilon$，$J_r r^{-\epsilon}\to0$，故可取任意晚的二幂前缀新低。逐个对 $\epsilon=1/j$ 取严格递增的尺度即得 (2)。不需要实际振幅在连续尺度上慢变。
 
-核心是先把附面集的局部少访概率上盖成普通带源磁根的少访概率，代价是普通双真空从标点接到镜面的概率。然后只在内半段壳作检验，代价便随壳数指数下降。各壳独立按其实际磁量归一。证明接续[折叠真空恒等式](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md)、[镜面估计](https://github.com/ACACIA0047/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)和[逐层删簇的磁势平移](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)。
+核心是先把附面集的局部少访概率上盖成普通带源磁根的少访概率，代价是普通双真空从标点接到镜面的概率。然后只在内半段壳作检验，代价便随壳数指数下降。各壳独立按其实际磁量归一。证明接续[折叠真空恒等式](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md)、[镜面估计](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)和[逐层删簇的磁势平移](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)。
 
 ## 1. 同一批标点下的折叠电流与普通双真空
 

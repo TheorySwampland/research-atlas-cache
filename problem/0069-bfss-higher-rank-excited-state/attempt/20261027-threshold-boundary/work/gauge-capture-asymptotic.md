@@ -1,6 +1,6 @@
 # Quartic capture and the endpoint positive point count
 
-Source snapshot: `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`, unit `research/bfss-higher-rank-excited-states`. This continues the gauge capture result published in the current cache attempt at `608d15d`. Status: new analytic deduction from the explicitly inherited third-moment estimate, awaiting independent review. No remote mutation is performed by this route.
+Source snapshot: `TheorySwampland/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`, unit `research/bfss-higher-rank-excited-states`. This continues the gauge capture result published in the current cache attempt at `608d15d`. Status: new analytic deduction from the explicitly inherited third-moment estimate, awaiting independent review. No remote mutation is performed by this route.
 
 ## Result
 
@@ -43,9 +43,9 @@ Consequently the full rank-three geometric threshold set has counting exponent 1
 
 ## Provenance
 
-Equation (1) is the \(q=3\) instance of [SU(2) point band energy budget](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md), equation (2). That source gives the bound on every individual positive eigenvector, uniformly over the complete point band, including low ordinary rotation types. Its proof is inherited and is not independently audited here. This is the only inherited decay estimate required for (2).
+Equation (1) is the \(q=3\) instance of [SU(2) point band energy budget](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md), equation (2). That source gives the bound on every individual positive eigenvector, uniformly over the complete point band, including low ordinary rotation types. Its proof is inherited and is not independently audited here. This is the only inherited decay estimate required for (2).
 
-The subsequent weighted-band consequence uses that source's corresponding estimate for each requested fixed moment. The threshold interval and scalar current consequence uses [fixed-rank regular energy window](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md), equations (23)–(25), at unchanged scope.
+The subsequent weighted-band consequence uses that source's corresponding estimate for each requested fixed moment. The threshold interval and scalar current consequence uses [fixed-rank regular energy window](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/fixed-rank-regular-energy-window.md), equations (23)–(25), at unchanged scope.
 
 The preceding [gauge projection note](symmetry-route.md) proved a capture bound \(C(RK)^{24}\) on SU(2) physical states. It discarded the quartic potential when estimating the capture trace. Here the potential cutoff is retained, and its radius is chosen separately on each annulus. A single global cutoff at height \(M+R\) would only yield \(R^{18}\), recreating a moment-order loss; the local height \(M+r\) is essential to the endpoint.
 

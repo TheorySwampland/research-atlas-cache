@@ -30,7 +30,7 @@ $C_p$ 对固定 $a$ 是秩无关的有界因子。置
  \rho_i=i-(N+1)/2,\qquad c_i=2\pi\rho_i/N,\qquad
  \Delta(\theta)=\det[e^{i\rho_j\theta_k}]_{j,k=1}^N .
 \]
-对 $p=e^{-s},\ \Re s>0$，从 [Coxeter 热核公式 (3)–(10)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/ward-native-coxeter-heat-source-30.md) 得
+对 $p=e^{-s},\ \Re s>0$，从 [Coxeter 热核公式 (3)–(10)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/828d71544ae58b10d80b2173f877876fa168d886/research/n4-sym-index-dressed-entropy/work/ward-native-coxeter-heat-source-30.md) 得
 \[
  \mathcal T_{N,p}(F)=
  \frac{e^{s\|\rho\|^2/(2N)}}{\Delta(c)}
@@ -38,7 +38,7 @@ $C_p$ 对固定 $a$ 是秩无关的有界因子。置
     \exp\left(\frac{s}{2N}\sum_i\partial_{\theta_i}^2\right)
                               (\Delta F)(\theta)\right|_{\theta=c}. \tag{3}
 \]
-为明确使用范围，对中心荷零的 Laurent Schur 字符，乘 $\Delta$ 后是移位频率的交错行列式，热算子给两套频率平方和之差对应的标量。等分点上的字符除非频率模 $N$ 互异，否则为零。互异时取置换符号，频率平方差除以 $2N$ 为非负整数。这恰是 [仿射分母的常数项公式 (3)–(6)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/whittaker-affine-fourier-33.md)，所用外部恒等式为 [Rosengren–Schlosser, Corollary 6.2](https://arxiv.org/pdf/math/0505213)。因此 (3) 在每个中心荷零对称 Laurent 多项式上成立。对当前 $F$，固定严格模长可逐项逼近，因 Fourier 展开绝对收敛。$\Delta$ 在 $N$ 偶数时各坐标频率是半整数，热算子取相应的准周期约定。$|\Delta(c)|=N^{N/2}$。
+为明确使用范围，对中心荷零的 Laurent Schur 字符，乘 $\Delta$ 后是移位频率的交错行列式，热算子给两套频率平方和之差对应的标量。等分点上的字符除非频率模 $N$ 互异，否则为零。互异时取置换符号，频率平方差除以 $2N$ 为非负整数。这恰是 [仿射分母的常数项公式 (3)–(6)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/e2e56788f8c2d8e031502b2306a5cf068c5249b0/research/n4-sym-index-dressed-entropy/work/whittaker-affine-fourier-33.md)，所用外部恒等式为 [Rosengren–Schlosser, Corollary 6.2](https://arxiv.org/pdf/math/0505213)。因此 (3) 在每个中心荷零对称 Laurent 多项式上成立。对当前 $F$，固定严格模长可逐项逼近，因 Fourier 展开绝对收敛。$\Delta$ 在 $N$ 偶数时各坐标频率是半整数，热算子取相应的准周期约定。$|\Delta(c)|=N^{N/2}$。
 
 ## 有理时间的中心
 

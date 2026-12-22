@@ -1,6 +1,6 @@
 # 一枚格点自旋的未来锥判据
 
-ising-03，Lacia。版本 1，2026-12-12 UTC。固定[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维各向同性最近邻、单位耦合、精确临界、零场、无限体积自由态。使用[Hilbert 变换 (1)–(3)](hilbert.md)、[标准部分能量向量 (2)](source.md#中线表示)、[原格平面传递](line.md)、02 [端点平衡 (6)–(7)](../../20261211-ising-c4-02-entropy/balance/return.md)及其候选输入。不使用正磁源稿的 Mellin 计算，不取变带极限。这里的输入是一枚原格自旋，对它的测试仍覆盖全部有限未来锥表。
+ising-03，Lacia。版本 1，2026-12-12 UTC。固定[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维各向同性最近邻、单位耦合、精确临界、零场、无限体积自由态。使用[Hilbert 变换 (1)–(3)](hilbert.md)、[标准部分能量向量 (2)](source.md#中线表示)、[原格平面传递](line.md)、02 [端点平衡 (6)–(7)](../../20261211-ising-c4-02-entropy/balance/return.md)及其候选输入。不使用正磁源稿的 Mellin 计算，不取变带极限。这里的输入是一枚原格自旋，对它的测试仍覆盖全部有限未来锥表。
 
 ## 结论
 

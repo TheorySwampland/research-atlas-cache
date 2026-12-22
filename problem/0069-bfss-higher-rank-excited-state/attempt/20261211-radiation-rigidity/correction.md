@@ -4,7 +4,7 @@
 
 ## 判决
 
-旧单元 [第 96 批子动量公式 (8)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-child-metric.md) 的三项只计算了直接逆度量、冻结二玻色子返回和冻结粒子空穴返回。紧接公式的完备性论据有一处错误。共同势能的交换子降低动量次数后，共同动能的交换子又可把它升回来。在同一正 Gram 约定下，原表还须计入
+旧单元 [第 96 批子动量公式 (8)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-child-metric.md) 的三项只计算了直接逆度量、冻结二玻色子返回和冻结粒子空穴返回。紧接公式的完备性论据有一处错误。共同势能的交换子降低动量次数后，共同动能的交换子又可把它升回来。在同一正 Gram 约定下，原表还须计入
 
 $$
 -\frac{1}{4m^5}\operatorname{Op}^{\mathrm W}
@@ -14,7 +14,7 @@ $$
 
 这里 $m=\sqrt{3/2}|C|$，$C$ 是 $2+1$ 的质量归一化九维中心坐标，$B\in\mathbb R^{27}$ 为子坐标，$p=-i\partial_B$，$T=p^2/2$，$U=\sum_{i<j}|B_i\times B_j|^2$，$V$ 是子 Yukawa 线性乘子，$H_2=T+U+V$。式 (1) 是子 Cartesian 变量的 Weyl 有序式，完整保留中心 Clifford 载体。
 
-[第 101 批正规形 (10)–(11)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md) 所留的 $m^{-5}\mathcal M$，与 (1) **之和恰为交换子**。所以即使旧稿的其余系数都正确，原来的 $\mathcal M$ 也不能单独作为第五阶真实同能有效相互作用。在本次重建之前，不采用旧稿基于非零五阶压缩的物理源估计。这个更正不涉及作为抽象乘法算子的 $\mathcal M$ 自身能否严格正压缩。
+[第 101 批正规形 (10)–(11)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md) 所留的 $m^{-5}\mathcal M$，与 (1) **之和恰为交换子**。所以即使旧稿的其余系数都正确，原来的 $\mathcal M$ 也不能单独作为第五阶真实同能有效相互作用。在本次重建之前，不采用旧稿基于非零五阶压缩的物理源估计。这个更正不涉及作为抽象乘法算子的 $\mathcal M$ 自身能否严格正压缩。
 
 ## 正 Gram 二次返回
 
@@ -52,7 +52,7 @@ h_0d_a=2d_a,\qquad d_a^*d_b=2\delta_{ab}I,
 \tag{4}
 $$
 
-下述计算也核对了[旧稿同一递推中的式 (9)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-child-connection-source.md)。将中心沿第九轴。纵向子变分 $Z$ 是迹归一化的二阶无迹 Hermitian 矩阵。对角化后，两个根各有十六个实玻色坐标，频率为 $m+t z_j$，$z_j$ 是 $Z$ 的本征值。归一化实振子基态的频率导数平方范数为 $1/(8m^2)$，故纵向变分给出 $2\operatorname{Tr} Z^2/m^2$。激发在二量子层，费米占据投影不变。
+下述计算也核对了[旧稿同一递推中的式 (9)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-child-connection-source.md)。将中心沿第九轴。纵向子变分 $Z$ 是迹归一化的二阶无迹 Hermitian 矩阵。对角化后，两个根各有十六个实玻色坐标，频率为 $m+t z_j$，$z_j$ 是 $Z$ 的本征值。归一化实振子基态的频率导数平方范数为 $1/(8m^2)$，故纵向变分给出 $2\operatorname{Tr} Z^2/m^2$。激发在二量子层，费米占据投影不变。
 
 横向变分的玻色频率一阶变化为零。确实，$S$ 的一阶变化为零，磁项线性部仅连纵轴与横轴，法标架在标量背景的纯旋转不改变各向同性 Gaussian。费米占据为 $\Pi_-\mathbb C^{32}$ 的外代数顶次，其中 $\Pi_\pm=(1\pm\Gamma^9)/2\otimes I_2$。占据变分的粒子空穴块为 $-\Pi_+(\Gamma^i\otimes Z)\Pi_-/(2m)$，行列式导数的正交部分平方范数为此矩阵 Hilbert–Schmidt 范数平方，即 $2\operatorname{Tr}Z^2/m^2$。粒子空穴激发能是 $2m$。不同横向的交叉迹由 $\operatorname{tr}_{16}((1-\Gamma^9)\Gamma^i\Gamma^j)/2=8\delta_{ij}$ 消失。横纵产生的快激发相互正交，得 (4)。用中心动量替换其中一端时，色迹 $\operatorname{Tr}Z=0$，故中心与子的一阶混合项也不会在此处补回 (1)。
 
@@ -74,7 +74,7 @@ $$
 \tag{6}
 $$
 
-其中 $U_a=\partial_a U$，$U_{ab}=\partial_a\partial_b U$，$V_a=\partial_a V$ 为常矩阵。旧稿的 [connection source (10)–(11)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-child-connection-source.md) 已明确计入 $i[V,V_a]$ 的项。旧稿[静态六次项](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-scalar-sextic.md)指出 $[U,[U,p_a]]=0$ 亦正确。可是 $[T,[U,p_a]]$ 不为零。代入 (5) 得
+其中 $U_a=\partial_a U$，$U_{ab}=\partial_a\partial_b U$，$V_a=\partial_a V$ 为常矩阵。旧稿的 [connection source (10)–(11)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-child-connection-source.md) 已明确计入 $i[V,V_a]$ 的项。旧稿[静态六次项](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-scalar-sextic.md)指出 $[U,[U,p_a]]=0$ 亦正确。可是 $[T,[U,p_a]]$ 不为零。代入 (5) 得
 
 $$
 -\frac1{16m^5}\sum_{a,b}\{p_a,\{p_b,U_{ab}\}\}

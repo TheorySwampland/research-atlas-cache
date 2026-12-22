@@ -82,4 +82,4 @@ $$
 实际的局限在插值本身。两条原切线各自满足 (1)，它们在共同磁化下的 Legendre 插值没有已知的原格实现。不能把 (4) 左边直接定为零。(3) 也不能直接令 $\epsilon\downarrow0$，因为 $h_i$ 的初步上界为 $\|m\|_2/\epsilon$，且 $K$ 在无限维空间没有有界逆。
 
 [dss]: https://arxiv.org/abs/2107.09243
-[schur]: https://github.com/ACACIA0047/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+[schur]: https://github.com/TheorySwampland/ising-model/blob/ad44e35149b82033b1705c47aabe30227b469c73/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md

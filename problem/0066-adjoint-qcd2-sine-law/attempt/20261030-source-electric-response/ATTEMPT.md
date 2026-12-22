@@ -2,7 +2,7 @@
 
 ## Goal
 
-Continue the **revised, vacuum-relative** small-positive-mass sine-law problem in `ACACIA0047/adjoint-qcd2`, with continuum limit before circumference limit before mass limit. The target is a positive common coefficient in
+Continue the **revised, vacuum-relative** small-positive-mass sine-law problem in `TheorySwampland/adjoint-qcd2`, with continuum limit before circumference limit before mass limit. The target is a positive common coefficient in
 
 \[
 T_{N,k}(m,g)/(gm)\longrightarrow c_N\sin(\pi k/N),\qquad c_N>0.
@@ -14,7 +14,7 @@ Develop the missing source electric construction and quantify the remaining mass
 
 ## Status
 
-Two research batches completed on 2026-10-31 (Asia/Shanghai). The first was published in commit [c554c9e](https://github.com/ACACIA0047/research-atlas-cache/commit/c554c9e5ab82790ab29a34e287a63bd26ea7ba61). Four further analytic notes now strengthen its estimates and identify the precise remaining physical interface. The revised conjecture remains unresolved. This attempt imports the reference unit's continuum/tangent framework as a stated premise; it does not independently certify that long proof chain. No spatial lattice diagonalization, DMRG, or numerical tension fit is used.
+Two research batches completed on 2026-10-31 (Asia/Shanghai). The first was published in commit [c554c9e](https://github.com/TheorySwampland/research-atlas-cache/commit/c554c9e5ab82790ab29a34e287a63bd26ea7ba61). Four further analytic notes now strengthen its estimates and identify the precise remaining physical interface. The revised conjecture remains unresolved. This attempt imports the reference unit's continuum/tangent framework as a stated premise; it does not independently certify that long proof chain. No spatial lattice diagonalization, DMRG, or numerical tension fit is used.
 
 ## Conclusion
 
@@ -31,9 +31,9 @@ The working repository's read-only `problem.md`, inspected at `ad807e36513ad7fa5
 
 Owner requested continuation of the reference repository's objective. Accordingly this attempt follows the second unit's revised input, and records this scope explicitly without editing either problem statement or either reference unit.
 
-Primary task entry: [revised ENTRY.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/ENTRY.md).
-Authoritative revised statement: [input](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/input/66-adjoint-qcd2-sine-law.md).
-Reference progress and proof map: [STATUS.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/STATUS.md).
+Primary task entry: [revised ENTRY.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/ENTRY.md).
+Authoritative revised statement: [input](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/input/66-adjoint-qcd2-sine-law.md).
+Reference progress and proof map: [STATUS.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/STATUS.md).
 
 The current reference record derives ordered spectral limits and finite nonnegative bulk slopes, while retaining nonvanishing and the all-rank sine profile as open. These are imported research claims with their own hypotheses and outstanding review, rather than external theorems established anew here.
 

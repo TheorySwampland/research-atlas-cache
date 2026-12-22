@@ -80,7 +80,7 @@ inversion sends it to `zeta_m^(-i) w^(-1)`. Thus (4) gives (2) for every
 one-slot field. Reconstruction from these fields, with the entire
 locality-cleared products retained, gives (2) on all tensor states and
 then on `U`. This uses exactly the canonical action and coordinate
-premise of [the original permutation top construction](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md#canonical-top).
+premise of [the original permutation top construction](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md#canonical-top).
 It does not presume an integral or self-dual magnetic twisted lattice.
 
 Write `dagger` for adjunction between the finite seed weight spaces for

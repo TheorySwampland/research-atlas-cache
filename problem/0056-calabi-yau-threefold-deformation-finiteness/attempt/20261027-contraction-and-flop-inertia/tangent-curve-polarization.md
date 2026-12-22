@@ -302,13 +302,13 @@ Controlling that subcurve from the fixed source and the spherical bundle is the 
 
 ## Reference
 
-[source]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
-[trace]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
-[vertex]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-canonical-vertex.md
-[polarization]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-polarization-bound.md
-[index]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-quotient-index.md
-[branch]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-minimal-image-branch.md
-[nonreduced]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-nonreduced-trace.md
+[source]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
+[trace]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
+[vertex]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-canonical-vertex.md
+[polarization]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-polarization-bound.md
+[index]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-quotient-index.md
+[branch]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-minimal-image-branch.md
+[nonreduced]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-nonreduced-trace.md
 
 - [CFHR] F. Catanese, M. Franciosi, K. Hulek and M. Reid, *Embeddings of curves and surfaces*, Theorem 3.6 and Remark 3.8; [author-hosted manuscript](https://people.dm.unipi.it/franciosi/lavori/embeddings.pdf). Used only for the stated numerically three-connected Gorenstein curve.
 - [Rees] D. Rees, *a-transforms of local rings and a theorem on multiplicities of ideals*, Proc. Cambridge Philos. Soc. 57 (1961), 8–17. The precise formally equidimensional criterion is restated in P. Sarkar, *Rees' theorem for filtrations, multiplicity function and reduction criteria*, [arXiv:1704.07643v7, Introduction](https://arxiv.org/pdf/1704.07643v7).

@@ -18,7 +18,7 @@ $$
 $$
 窗级数在 Schwartz 拓扑收敛。原格只用一份**实**场
 $2\Re(e^{ihk/P}u_s^*(y/P))/A_P$
-在长为 $\lfloor P\rfloor N(P)$ 的高度段内倾斜。目标为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。在上述前提下，
+在长为 $\lfloor P\rfloor N(P)$ 的高度段内倾斜。目标为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。在上述前提下，
 $$
  \boxed{\qquad
      \mathrm C

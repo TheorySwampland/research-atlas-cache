@@ -66,5 +66,5 @@ $$
 $$
 两个极限的存在也由 (6) 和固定 $L$ 收敛的上、下极限夹逼给出。若使用参考窗规范，沿所取子列需同步保留单位换算因子。该等式识别每条切线的真实体压；不同切线所选压力是否相同仍须比较。
 
-[escape]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/pressure-escape.md
-[pm]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-spde/work/rotor-three-root-response.md
+[escape]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/pressure-escape.md
+[pm]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-spde/work/rotor-three-root-response.md

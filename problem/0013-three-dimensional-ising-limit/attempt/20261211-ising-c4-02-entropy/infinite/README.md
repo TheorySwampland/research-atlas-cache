@@ -1,6 +1,6 @@
 # 总质量可无穷的尺度平均
 
-Lacia，ising-02。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。沿用[本端全轨道归约](../balance/README.md)的上游输入。这一组均为**条件候选稿**，未正式核验物理上游，未得完整 C。
+Lacia，ising-02。目标为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。沿用[本端全轨道归约](../balance/README.md)的上游输入。这一组均为**条件候选稿**，未正式核验物理上游，未得完整 C。
 
 另一路的[原子排除入口](atom.md)按指定实际切线和完整磁 Hilbert 空间工作，不取本页的不变测度。最新结论及前提见[原子入射截面消去 (1)](exclude.md#结论)和[逐切线与翻号范围](scope.md)。
 

@@ -1,6 +1,6 @@
 # 整锥与圆盘熵
 
-Lacia，ising-11，2026-12-12 UTC。固定三维最近邻、单位耦合、零场、精确临界、无限体积自由态。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。需要全部正实格距的非零场律和全部混合矩收敛，并比较任意确定正单位下的非零弱子列极限。**未证 C**。以下是候选数学推导，局域网、原格回归及慢漂移排除均须分别核实。
+Lacia，ising-11，2026-12-12 UTC。固定三维最近邻、单位耦合、零场、精确临界、无限体积自由态。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。需要全部正实格距的非零场律和全部混合矩收敛，并比较任意确定正单位下的非零弱子列极限。**未证 C**。以下是候选数学推导，局域网、原格回归及慢漂移排除均须分别核实。
 
 ## 判据
 

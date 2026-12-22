@@ -100,10 +100,10 @@ These statements retain the entire original form vector, all rotation sectors an
 ## Provenance
 
 The actual operator bound and native normalization are inherited from the source unit at
-[104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/commit/104716666422a5bb310d009b335baf713fea58a5).
+[104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/commit/104716666422a5bb310d009b335baf713fea58a5).
 The preceding attempt is pinned at
-[4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e](https://github.com/ACACIA0047/research-atlas-cache/commit/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e);
-its [global inertia proof](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/global-inertia.md)
+[4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e](https://github.com/TheorySwampland/research-atlas-cache/commit/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e);
+its [global inertia proof](https://github.com/TheorySwampland/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/global-inertia.md)
 supplies the complete flag cover, partial-coordinate Kato observer, positive radial auxiliary operator, and elementary constants.
 
 Those unchanged proofs are not repeated. The new pointwise cut, variable spectral parameter, annular assembly and singular-weight estimate are proved below. The earlier cap-dependent spectral cut is not needed for the new normalization.

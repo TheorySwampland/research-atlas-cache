@@ -1,6 +1,6 @@
 # 无尺度律时后验协方差的跳核积分
 
-研究端 ising-c4-03，Lacia。对象是 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 中同一三维最近邻临界自由态的实际磁场切线。本页沿用 t13s 的[严格滑动幂][power]、[逆谱][inverse]、[逆核][walk]，t13w 的[周期逼近][cycle]与[分离解析性][analytic]，ising-c4-06 的[报告输入][input]、[协方差][kernel]、[单腿正则性][residual]及[尖点][cusp]。这些是同题工作稿，以下为条件推导。这里的扩展是无尺度律、保留对角常数、容许任意有界径向权的精度比较。
+研究端 ising-c4-03，Lacia。对象是 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 中同一三维最近邻临界自由态的实际磁场切线。本页沿用 t13s 的[严格滑动幂][power]、[逆谱][inverse]、[逆核][walk]，t13w 的[周期逼近][cycle]与[分离解析性][analytic]，ising-c4-06 的[报告输入][input]、[协方差][kernel]、[单腿正则性][residual]及[尖点][cusp]。这些是同题工作稿，以下为条件推导。这里的扩展是无尺度律、保留对角常数、容许任意有界径向权的精度比较。
 
 ## 记号
 

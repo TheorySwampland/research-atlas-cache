@@ -2,7 +2,7 @@
 
 2026-12-12 UTC，端 `atlas-81`。这里把题面固定的五荷优化化为有单调选根规则的四荷函数。在整个内部，最优核与实际着装向量唯一，比较熵为 $C^{1,1}_{\rm loc}$。以下还证明比较面上全部化学势的虚部满足非负性时，只要沿零成本方向着装，得到的核就已全局最优。此处不要求该点可由正则系综的支持超平面暴露。
 
-相位种类和相界方程已见 [Choi 等 §4.3 及附录 C](https://arxiv.org/pdf/2501.17217v2#page=42)。用到的本机输入是 [正最优核及其排序](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/52682116529fa2d10911e69b66db04c980c50883/research/n4-sym-index-dressed-entropy-2/work/geometry-structure.md) 和 [角着装平台](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/spin-dressing-chiral-bound-30.md)。为避免把物理解读直接视为全域几何证明，下面列明所需代数，并处理分支拼接和相界。本文没有使用原指标的渐近。
+相位种类和相界方程已见 [Choi 等 §4.3 及附录 C](https://arxiv.org/pdf/2501.17217v2#page=42)。用到的本机输入是 [正最优核及其排序](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/52682116529fa2d10911e69b66db04c980c50883/research/n4-sym-index-dressed-entropy-2/work/geometry-structure.md) 和 [角着装平台](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/828d71544ae58b10d80b2173f877876fa168d886/research/n4-sym-index-dressed-entropy/work/spin-dressing-chiral-bound-30.md)。为避免把物理解读直接视为全域几何证明，下面列明所需代数，并处理分支拼接和相界。本文没有使用原指标的渐近。
 
 ## 选根规则
 

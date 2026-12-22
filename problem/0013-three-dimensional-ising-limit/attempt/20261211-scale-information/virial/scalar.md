@@ -10,7 +10,7 @@ $Y_R(\mathbf1_A)$ 在此指 [原格同面测试](test.md#原格上的数) 的面
 
 ## 结论
 
-[完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 分别等价于以下两项。
+[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 分别等价于以下两项。
 
 * 对每一对 $j,k$，
 $$

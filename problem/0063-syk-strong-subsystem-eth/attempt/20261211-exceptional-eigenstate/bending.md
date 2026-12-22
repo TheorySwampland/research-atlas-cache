@@ -161,7 +161,7 @@ $$
 
 ## 固定源的简单谱
 
-这里复用了旧单元的[局部展开](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/virtual-quartic-unfolding.md)和[全局判别式论证](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/global-degeneracy-curvature.md)。本端核对如下。
+这里复用了旧单元的[局部展开](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/virtual-quartic-unfolding.md)和[全局判别式论证](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/global-degeneracy-curvature.md)。本端核对如下。
 
 对角四次族 $\sum K_{ab} Z_aZ_b$ 在正宇称上由符号 $z_a=\pm1,\ \prod z_a=1$ 标记。每一对不同标记的能差是完全图中非空割上的带符号线性式。不同无序对给出不成比例的线性式。因为割确定两侧，恰有一侧大小为偶数，故确定翻转集 $S$。割上符号再确定初态，至多可整体反号或交换初末态。整体反号由奇数个模式的正宇称排除。因此对角子空间上的判别式是互不成比例的线性式各自平方的积。
 

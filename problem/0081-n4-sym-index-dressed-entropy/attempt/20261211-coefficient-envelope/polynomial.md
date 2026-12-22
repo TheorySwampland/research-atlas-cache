@@ -34,7 +34,7 @@ $\epsilon_D$ 在余数零时为 $1$，在余数一时为 $-1$。
        (p;p)_{\lfloor D/N\rfloor}\,[x^A]\mathcal J_N
                               \in p^{-\min_i A_i}\mathbb Z[p].   \tag{4}
 \]
-(1) 直接在一个显式因子内给出原 $SU(N)$ 的负次来源，包括原先的平凡表示扣除。[第一单元](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/full-angular-clock-pole-31.md) 得到原角荷行的 $(p;p)_D$ 分母界及 $p=1$ 最高极点。此处进一步处理每个单位根上的全部负次及其共同因子。
+(1) 直接在一个显式因子内给出原 $SU(N)$ 的负次来源，包括原先的平凡表示扣除。[第一单元](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/ef8c5d91eed76ce87325b7bcf44b7c3051938769/research/n4-sym-index-dressed-entropy/work/full-angular-clock-pole-31.md) 得到原角荷行的 $(p;p)_D$ 分母界及 $p=1$ 最高极点。此处进一步处理每个单位根上的全部负次及其共同因子。
 
 ## 在每个单位根处
 
@@ -46,7 +46,7 @@ $\epsilon_D$ 在余数零时为 $1$，在余数一时为 $-1$。
            -{\bf1}_{N\mid m}\frac{N}{1-p^{m/N}}
  \right)                                                       \tag{5}
 \]
-的作用。因 $h$ 在电荷总次数至少一开始，每个 $x$ 系数只用有限个模式。每个 $h_m$ 的给定电荷系数又是 $p^{-1}$ 的多项式。$\mathcal T_{N,p}$ 在规范 Laurent 多项式上给出 $p$ 的多项式，见 [仿射分母公式 (2)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/whittaker-affine-fourier-33.md)。所以 (5) 的结果逐电荷次数有理，除零和无穷以外，极点只可能在单位根。
+的作用。因 $h$ 在电荷总次数至少一开始，每个 $x$ 系数只用有限个模式。每个 $h_m$ 的给定电荷系数又是 $p^{-1}$ 的多项式。$\mathcal T_{N,p}$ 在规范 Laurent 多项式上给出 $p$ 的多项式，见 [仿射分母公式 (2)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/e2e56788f8c2d8e031502b2306a5cf068c5249b0/research/n4-sym-index-dressed-entropy/work/whittaker-affine-fourier-33.md)。所以 (5) 的结果逐电荷次数有理，除零和无穷以外，极点只可能在单位根。
 
 固定本原 $d$ 次根 $\omega$，令 $p=\omega e^{-z}$。用 [热核](heat.md) (3)–(4)，先把纯虚时间的作用化成有限个中心评价，余下在各中心作用
 $\exp(z\sum_i\partial_{\theta_i}^2/(2N))$。这一步只针对固定电荷系数中的有限 Fourier 多项式，故可在 $z=0$ 邻域展开。对 $d\nmid m$，括号在 $z=0$ 正则。对 $d\mid m$，其唯一可能的负次是

@@ -56,9 +56,9 @@ No exact eigenstate, uniform positive-point exclusion, or nonzero exterior mass 
 
 ## 1. The unchanged physical root source
 
-The immediate predecessor is [parity-fast-slow-coercivity at 2a2b66ce7cb546243921581aa9c440d8234724f6](https://github.com/ACACIA0047/research-atlas-cache/tree/2a2b66ce7cb546243921581aa9c440d8234724f6/problem/0070-bfss-finite-mass-point-spectrum). Its [coherent observation note](https://github.com/ACACIA0047/research-atlas-cache/blob/2a2b66ce7cb546243921581aa9c440d8234724f6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-parity-fast-slow-coercivity/work/coherent-fast-observation.md) is used before any moving projection is differentiated.
+The immediate predecessor is [parity-fast-slow-coercivity at 2a2b66ce7cb546243921581aa9c440d8234724f6](https://github.com/TheorySwampland/research-atlas-cache/tree/2a2b66ce7cb546243921581aa9c440d8234724f6/problem/0070-bfss-finite-mass-point-spectrum). Its [coherent observation note](https://github.com/TheorySwampland/research-atlas-cache/blob/2a2b66ce7cb546243921581aa9c440d8234724f6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-parity-fast-slow-coercivity/work/coherent-fast-observation.md) is used before any moving projection is differentiated.
 
-Write A=A_{R,L} for precisely the source map in the earlier [shrinking-tube binary theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/386a3fb62ed8ad79b9be146f568d22519fbe0d0f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-shrinking-tube-charge-source/work/binary-charge-source.md). It contains the smooth spectral-cut frame, the logarithmically widened shrinking fast gate, the exact physical slice unitary, all continuous cut labels, both interacting children, and the free relative center.
+Write A=A_{R,L} for precisely the source map in the earlier [shrinking-tube binary theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/386a3fb62ed8ad79b9be146f568d22519fbe0d0f/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-shrinking-tube-charge-source/work/binary-charge-source.md). It contains the smooth spectral-cut frame, the logarithmically widened shrinking fast gate, the exact physical slice unitary, all continuous cut labels, both interacting children, and the free relative center.
 
 Its output v=Au satisfies
 

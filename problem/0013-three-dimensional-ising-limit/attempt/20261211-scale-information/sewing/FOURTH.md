@@ -1,6 +1,6 @@
 # 镜面稀疏正星、低密度交叉谱与逆二点序
 
-ising-04，Lacia。2026-12-12 UTC。接[第一批](README.md)、[第二批](SECOND.md)、[第三批](THIRD.md)。原问题是三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下为候选数学推导，**C 未得**。正星是对原格的有限辅助扰动，不改变所求极限的原模型。
+ising-04，Lacia。2026-12-12 UTC。接[第一批](README.md)、[第二批](SECOND.md)、[第三批](THIRD.md)。原问题是三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下为候选数学推导，**C 未得**。正星是对原格的有限辅助扰动，不改变所求极限的原模型。
 
 ## 最短入口
 

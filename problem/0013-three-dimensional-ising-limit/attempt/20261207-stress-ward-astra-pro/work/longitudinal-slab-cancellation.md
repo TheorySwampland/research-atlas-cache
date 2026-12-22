@@ -50,7 +50,7 @@ $$
  \|(R/u_R)O_B\|_\theta^2
  \le C (R/u_R)^2\langle d_0 d_{\theta0}\rangle\le C.                \tag{3}
 $$
-两份 $d$ 跨过**同一张**过零点的 $q$ 镜，所有 $P_B,\theta P_B$ 的槽都在其固定面。条件于异号域，$d_0,d_{\theta0}$ 的两点非负，其余二多项式的联合期望绝对值至多 $\|P_B\|_\infty^2$。这给第一不等式。设 $\theta0=he,\ h\asymp R$，余下的两点为 $2G(he)-G(he+2q)-G(he-2q)=O(\chi_R/R^5)$。这条横向二阶格差来自坐标和对角正转移，亦适用于二格步长。[格上二阶差的纵深估计 (3)–(4)](https://github.com/ACACIA0047/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/plaquette-covariance.md)
+两份 $d$ 跨过**同一张**过零点的 $q$ 镜，所有 $P_B,\theta P_B$ 的槽都在其固定面。条件于异号域，$d_0,d_{\theta0}$ 的两点非负，其余二多项式的联合期望绝对值至多 $\|P_B\|_\infty^2$。这给第一不等式。设 $\theta0=he,\ h\asymp R$，余下的两点为 $2G(he)-G(he+2q)-G(he-2q)=O(\chi_R/R^5)$。这条横向二阶格差来自坐标和对角正转移，亦适用于二格步长。[格上二阶差的纵深估计 (3)–(4)](https://github.com/TheorySwampland/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/plaquette-covariance.md)
 
 在该球取光滑测试 $\phi$，以连续拉普拉斯 $\Delta\phi$ 作为原格磁测试。$F_{\Delta\phi}$ 的反射平方范数趋零，因其极限是 $\Delta\phi,\theta\Delta\phi$ 与 Coulomb 核的配对，两支撑间有正距离，分部积分即得零。格镜可取趋于同一宏观平面的格点镜。用反射 Schwarz 和 (3)，任一聚点密度在该球的分布拉普拉斯为零。遍历这些球后，剩余的穿孔 $q$ 轴可以去掉：在避开原点的紧柱内密度有界，截断离轴半径 $\varepsilon^2<\rho<\varepsilon$ 的对数径向函数，其 Dirichlet 能量为 $O(1/|\log\varepsilon|)$。对有界调和函数的局部 Caccioppoli 估计先给有限能量，再以同一截断测试弱调和性，得到跨直线的调和延拓。等价地可用有限线段的零牛顿容量。于是聚点在整个 $\mathbb R^3\setminus\{0\}$ 调和。在原点和无穷远的共同上界 $C/|x|^2$ 只允许球谐展开中的一阶衰减项，最后沿 $q$ 的奇性只留下 $\partial_q K$。以上截取有限多个 $B$ 的共同子列即可。
 

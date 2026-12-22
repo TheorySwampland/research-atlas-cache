@@ -14,7 +14,7 @@ P(N)=o\big(g(\log N)\big)\quad\Longrightarrow\quad
 p_*<3/2. \tag{1}
 $$
 
-这允许所问的单侧部分和缓慢发散。严格幂分支继承原稿的非高斯子列，且此增长条件仍给全尺度协方差唯一性。下文估计没有验证 (1) 的前件。[旧稿的有界部分和判据](https://github.com/ACACIA0047/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md) · [分离四窗的严格幂分支](../20261205-four-source-bubble/four-point.md)
+这允许所问的单侧部分和缓慢发散。严格幂分支继承原稿的非高斯子列，且此增长条件仍给全尺度协方差唯一性。下文估计没有验证 (1) 的前件。[旧稿的有界部分和判据](https://github.com/TheorySwampland/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md) · [分离四窗的严格幂分支](../20261205-four-source-bubble/four-point.md)
 
 ## 无需假定指数存在的振幅上界
 
@@ -33,7 +33,7 @@ V_p(t)-tV_p'(t)
  \le C+K^{-1}P(\lfloor e^t\rfloor). \tag{2}
 $$
 
-这一步在积分前保留了所需符号，并允许 $P$ 发散。[原轴正转移，命题 A.6](https://arxiv.org/html/1912.07973v4#A1.SS3) · [旧稿的三角核与分格误差](https://github.com/ACACIA0047/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)
+这一步在积分前保留了所需符号，并允许 $P$ 发散。[原轴正转移，命题 A.6](https://arxiv.org/html/1912.07973v4#A1.SS3) · [旧稿的三角核与分格误差](https://github.com/TheorySwampland/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)
 
 取 $p=p_*$ 时，$\limsup V_p(t)/t=0$。确实，$f$ 非增，所以 $V_p(t)$ 夹在 $pt+f(t+d)$ 与 $pt+f(t)+pd$ 之间。下指数给后者除以 $t$ 的上极限为零，前者在实现 $p_*$ 的整数半径往左平移 $d$ 后亦达到此上极限。离散取整的误差由上述导数界支付。对 (2) 使用 $-(V_p(t)/t)'=(V_p-tV_p')/t^2$，从 $T$ 积至一列 $V_p(t)/t\to0$ 的右端，得到
 
@@ -64,7 +64,7 @@ $$
      \ge c\,g(\log X). \tag{5}
 $$
 
-该式是关于临界原格的研究手稿输入，依赖宽环上四源电流交点的下尾估计。这里只使用其陈述。令 $r$ 实现最大值。沿 $X\to\infty$ 有 $r\to\infty$，且 $g(\log r)\le g(\log X)$，故在 $p_*=3/2$ 时 (4) 的右边严格为正。公开的 Duminil-Copin–Panis 估计另给 $p_*\le3/2$，因为任何全尾 $q(n)\le n^{-3/2-\delta}$ 经 MMS 壳求和都会违反定理 1.3。因此 (1) 成立。若 (1) 的前件成立，则分部求和还给 $\sum (-c_n)_+/n<\infty$，这里使用 $\int^\infty g(s)\,ds/s^2<\infty$。旧稿的不带对数权的单侧判据随即给出协方差唯一性。[标记宽环及轴向记录，式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [Duminil-Copin–Panis，定理 1.3、式 (1.13)](https://arxiv.org/html/2404.05700v2#S1.SS1)
+该式是关于临界原格的研究手稿输入，依赖宽环上四源电流交点的下尾估计。这里只使用其陈述。令 $r$ 实现最大值。沿 $X\to\infty$ 有 $r\to\infty$，且 $g(\log r)\le g(\log X)$，故在 $p_*=3/2$ 时 (4) 的右边严格为正。公开的 Duminil-Copin–Panis 估计另给 $p_*\le3/2$，因为任何全尾 $q(n)\le n^{-3/2-\delta}$ 经 MMS 壳求和都会违反定理 1.3。因此 (1) 成立。若 (1) 的前件成立，则分部求和还给 $\sum (-c_n)_+/n<\infty$，这里使用 $\int^\infty g(s)\,ds/s^2<\infty$。旧稿的不带对数权的单侧判据随即给出协方差唯一性。[标记宽环及轴向记录，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [Duminil-Copin–Panis，定理 1.3、式 (1.13)](https://arxiv.org/html/2404.05700v2#S1.SS1)
 
 还有一个每个截止都成立的估计。固定 $0<\alpha<1$，取 $T=\log N$。在同一项手稿输入 (5) 下，
 

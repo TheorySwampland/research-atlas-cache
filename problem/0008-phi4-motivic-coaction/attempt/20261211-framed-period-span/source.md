@@ -6,7 +6,7 @@
 
 [九月修订记录](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/a-grade-review-2026-09-29.md)明确了完整实现范畴、常数群、振幅张成和 Tate 约定。[十月复评](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/full-current-significance-review-2026-10-08.md#problem-8)保留该问题。检查官方该文件提交史、十一月两次文献审计及公开 issue 和 PR 的标题与正文，未发现另改 #8 的勘误。
 
-[Comparator](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0008-phi4-motivic-coaction/source/entry.md) 与[旧单元输入](https://github.com/ACACIA0047/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/input/08-phi4-motivic-coaction.md) 的 SHA-256 同为 `57e164670f457405898fad01292466c7d6770c06ebc2843ee50d059a8806db5c`。二者把相对链接展开到 yuriever 镜像的 `c239c9dc470205da00724fa3d3b5600855714993`，数学内容无差异。
+[Comparator](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0008-phi4-motivic-coaction/source/entry.md) 与[旧单元输入](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/input/08-phi4-motivic-coaction.md) 的 SHA-256 同为 `57e164670f457405898fad01292466c7d6770c06ebc2843ee50d059a8806db5c`。二者把相对链接展开到 yuriever 镜像的 `c239c9dc470205da00724fa3d3b5600855714993`，数学内容无差异。
 
 ## 命题
 
@@ -14,7 +14,7 @@
 
 ## 证据层次
 
-* [登记](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/phi4-coaction-8/status.toml)为部分进展。[旧稿](https://github.com/ACACIA0047/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/output/research-report.md)记录 $K_4,W_4$ 的规范值为 $6\zeta^{\mathfrak m}(3),20\zeta^{\mathfrak m}(5)$，以及二和乘积、四圈为止及两者生成的子代数稳定性。[评估](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/phi4-coaction-8/review.md)仅对 `61b68b0` 与当时工作稿作记录，明确未复核证明。旧单元关于 zigzag、六圈、模图、低权的局部计算各有未闭合步骤。图的 Henneberg 归约缺少规范标架传递。
+* [登记](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/phi4-coaction-8/status.toml)为部分进展。[旧稿](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/output/research-report.md)记录 $K_4,W_4$ 的规范值为 $6\zeta^{\mathfrak m}(3),20\zeta^{\mathfrak m}(5)$，以及二和乘积、四圈为止及两者生成的子代数稳定性。[评估](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/phi4-coaction-8/review.md)仅对 `61b68b0` 与当时工作稿作记录，明确未复核证明。旧单元关于 zigzag、六圈、模图、低权的局部计算各有未闭合步骤。图的 Henneberg 归约缺少规范标架传递。
 * [Comparator 复核](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0008-phi4-motivic-coaction/review.toml)于 2026-11-26 两次确认形式化阻塞的描述。完整实现范畴内的相对对象、标架和余作用尚缺定义。未给出解答的 Lean 核验。
 * 本机 `research-task/task/research-swarm/atlas/STATUS.state.md` 的 #8 记录认为全题有缺口，图论补全有文献。启动时 `task/research-swarm/lean/screen/field.md` 尚未出现。`task/research-swarm/lean/review/partial-field.md` 的 #8 段把图论归约与规范提升分开。
 * 论文基线为 Brown §9.3 的 $W_2\mathcal H^{\mathfrak m}_{0,0}=\mathbb Q$ 以及一般图周期空间的稳定性。权为 Hodge 权。见 [Panzer–Schnetz](https://arxiv.org/abs/1603.04289v2) 猜想 1.3 和注 4.1 对计算性提升的限制。

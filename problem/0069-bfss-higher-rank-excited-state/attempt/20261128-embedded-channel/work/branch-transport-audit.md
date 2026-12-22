@@ -11,7 +11,7 @@ Two interpretations need correction.
 1. The absence of \((9,9,9,0)\) from these low occupation fibers already follows from the main repository's bound \(\lambda_3\le N+4\). It concerns this particular local model, not the original fixed \((9,9,9,0),C=+1\) actual matching problem with all admitted excited dimers. That original diagnostic window is not replaced by this calculation.
 2. The labels \(r\) in \(\mu_r=(6,6,r,0)\) are local Spin(8) restriction labels. They do not define independent radial Hamiltonians once the complete shape geometry is retained. The preceding request that the \(r=1,2\) blocks “must not be mixed” is false. The explicit coupling below identifies the missing term.
 
-Throughout, main-repository results are read-only inputs pinned at [5394bf6c33dceef59993e4a8b5145716daa3bcfa](https://github.com/ACACIA0047/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states).
+Throughout, main-repository results are read-only inputs pinned at [5394bf6c33dceef59993e4a8b5145716daa3bcfa](https://github.com/TheorySwampland/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states).
 
 ## An explicit parent coupling
 
@@ -20,7 +20,7 @@ Let \(e_1,e_2\) span the body plane, \(H=\operatorname{Spin}(7)\) fix it pointwi
 \operatorname{Res}_{H}V_{\lambda_0}
 =\bigoplus_{0\le t\le s\le6}(s-t+1)V_{(6,s,t)},
 \]
-where the copies of \((6,s,t)\) pass through precisely \(r=t,t+1,\ldots,s\). This is the branching used in the main [angular seed](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/angular-crossing-seed.md).
+where the copies of \((6,s,t)\) pass through precisely \(r=t,t+1,\ldots,s\). This is the branching used in the main [angular seed](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/angular-crossing-seed.md).
 
 Realize \(V_{\lambda_0}\) as the harmonic Cartan component of \(\operatorname{Sym}^6(\Lambda^3\mathbb C^9)\), and denote its orthogonal equivariant projector by \(Q\). Choose mutually orthogonal highest isotropic vectors \(z,w\in W_{\mathbb C}\). Products below are symmetric products of three-forms. Put
 \[
@@ -72,7 +72,7 @@ This fast type is present in the complete even double-short fiber. Four vector f
 
 ## The coefficient in the exact shape kinetic operator
 
-The main [fixed-type shape operator](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/fixed-type-shape-crossing.md) uses
+The main [fixed-type shape operator](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/fixed-type-shape-crossing.md) uses
 \[
 q=Re_1,\qquad y=Ce_1+Be_2,\qquad I=R^2+C^2+B^2
 \]
@@ -106,7 +106,7 @@ Thus the singular normal Casimir diagonalization is legitimate, but its \(r\) de
 
 ## The sign of the proposed long-pair detector
 
-The main [extremal angular selection theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/extremal-angular-selection.md), already proved in batch 030, supplies a second required correction:
+The main [extremal angular selection theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/extremal-angular-selection.md), already proved in batch 030, supplies a second required correction:
 \[
 \boxed{\Pi_P P_{(6,6,6,0)}\frac{1-C}{2}=0.}
 \tag{8}
@@ -150,7 +150,7 @@ t_2=B_+A_-\Omega_f\otimes\Omega_C.
 \]
 These are orthonormal even \(H=\operatorname{Spin}(7)\) singlets in the complete \(P_{004}\) fiber.
 
-Let \(\mathcal A=C U(g_\pi)\) be compensated conjugation. The canonical vacuum sign and the Cartan action are fixed in the main [Cartan fast-cost calculation](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md#conjugation-sign). An in-plane bosonic creator is exchanged positively by \(\mathcal A\): the color-conjugation minus and the plane-rotation minus cancel. A \(W\) creator is exchanged negatively. Consequently
+Let \(\mathcal A=C U(g_\pi)\) be compensated conjugation. The canonical vacuum sign and the Cartan action are fixed in the main [Cartan fast-cost calculation](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md#conjugation-sign). An in-plane bosonic creator is exchanged positively by \(\mathcal A\): the color-conjugation minus and the plane-rotation minus cancel. A \(W\) creator is exchanged negatively. Consequently
 \[
 \mathcal A s_+=s_-,\qquad
 \mathcal A t_1=t_2.

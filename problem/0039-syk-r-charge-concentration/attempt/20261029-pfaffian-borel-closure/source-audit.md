@@ -24,16 +24,16 @@ all-odd-q, all-N generic RC objective is unchanged.
 
 The four original primary notes remain the same pinned sources:
 
-- [pfaffian-third-residual.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md):
+- [pfaffian-third-residual.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md):
   exact Gaussian differential, actual correlated compounds,
   primitive repairs and nonflat residual.
-- [eta-compound-coefficient-stratum.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md):
+- [eta-compound-coefficient-stratum.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md):
   original general rank-one raw exclusion for odd \(q\ge9\);
   its separate \(q=7\) exception remains outside that theorem.
-- [eta-coefficient-span-incidence.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md):
+- [eta-coefficient-span-incidence.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md):
   actual coefficient-span images, their dimensions and full
   spectator-sensitive eta evaluation.
-- [eta-fourth-shadow.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md):
+- [eta-fourth-shadow.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md):
   exact fourth-plus-third exterior-shadow budget and actual-source
   constraints.
 
@@ -47,9 +47,9 @@ hypotheses or remove higher corrected terms.
 ## 3. Body presentations and inherited range checks
 
 The complete
-[Howe body decomposition](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
+[Howe body decomposition](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
 and
-[full minimal resolution](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md)
+[full minimal resolution](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md)
 give source degree \(s+b/2-1\), first relation degree \(s+1\)
 and first syzygy degree \(s+b+2\). These facts were checked
 against the original critical-degree formulas. In particular
@@ -67,7 +67,7 @@ The scalar inputs retain their distinct ranges:
 
 - complete bare channel: \(h\ge3\), odd \(q\ge7\), in the
   original
-  [anisotropy proof](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-anisotropy.md);
+  [anisotropy proof](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-anisotropy.md);
 - complete first-interior channel:
   [first-interior-compound.md](../20261028-pfaffian-response-nine/work/first-interior-compound.md),
   \(h\ge4\), odd \(q\ge9\);
@@ -143,7 +143,7 @@ tensor coefficient spans, projective rank drops and proper projection.
 The original universal auxiliary floor \(w(A)\ge4\), for
 every nonzero \(A\) simultaneously and every odd \(q\ge9\),
 was reread in
-[eta-rank-two-auxiliary-pencil.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md),
+[eta-rank-two-auxiliary-pencil.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md),
 equation (5). The full four-response decomposability classification
 has the stronger range \(q\ge11\), in
 [actual-four-response.md](../20261029-pfaffian-middle-four/work/actual-four-response.md).

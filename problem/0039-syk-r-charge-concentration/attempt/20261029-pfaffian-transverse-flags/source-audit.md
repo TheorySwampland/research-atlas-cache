@@ -25,22 +25,22 @@ proves a raw-source stratum exclusion, not the complete first wall.
 The following four original sources were read in full at the frozen
 reference revision. Their boundaries are retained.
 
-1. [pfaffian-third-residual.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md):
+1. [pfaffian-third-residual.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md):
    the polynomial Gaussian normal form is the exact interior differential.
    Its antidiagonal entries are compounds of the same matrix; the ordinary
    scalar Pfaffian kernel does not exhaust specialized cohomological kernels.
    The relevant nonflat residual is a Tor term. Primitive repairs remain.
-2. [eta-compound-coefficient-stratum.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md):
+2. [eta-compound-coefficient-stratum.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md):
    raw coefficient rank one is excluded for every odd \(q\ge9\).
    At \(q=7\), the possible auxiliary stratum is only bounded; its body
    annihilator is not proved absent. The quantifier includes coefficients
    depending on the net.
-3. [eta-coefficient-span-incidence.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md):
+3. [eta-coefficient-span-incidence.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md):
    the incidence is over the actual image of the coefficient-span map.
    Its rank is the sum of the fourth and third exterior shadows, including
    the spectator. Counting an independent auxiliary Grassmannian is not
    the required bound.
-4. [eta-fourth-shadow.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md):
+4. [eta-fourth-shadow.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md):
    the numerical shadow minimum and low-dimensional equality cases do not
    assert that any minimizing space occurs in the actual compound kernel.
    The fixed spectator retains the third-shadow contribution.

@@ -35,15 +35,15 @@
 
 在 \(Q_{\lfloor bn\rfloor}\setminus Q_n\) 中有至少 \(\eta\chi_n\) 的磁质量。由 MMS，半径 \(n\) 以外每站的磁腿不超过 \(q(n)=G(0,ne_1)\le C h_n\)。取足够小的固定 \(\epsilon=\epsilon_{b,\eta}>0\)，第一层厚 \(\epsilon n\) 的壳至多占其中一半。对余壳用相同的轴向上界与体积上界，得 \(q(\lfloor(1+\epsilon)n\rfloor)\ge c_{b,\eta}h_n\)。在高度 0 的下方和高度 \(n\) 的上方各取一枚总磁权为一的光滑正窗 \(A,B\)，使所有跨窗点对的 \(\ell^1\) 距离小于 \((1+\epsilon)n-O(1)\)。两窗的深度和直径始终为 \(n\) 的固定正比例。全格的跨窗协方差因而至少为 \(c_{b,\eta}h_n\)。
 
-把两窗放入自由正方柱宿主 \(H\)，底面边长 \(W=\lceil Mn\rceil\)，两窗分别到所有外壁都留出 \(\asymp Mn\) 的余量。六面自由盒比较给，剪去宿主外部的跨窗协方差损失至多为 \(6q(\lfloor cMn\rfloor)\)。滑动红外界 \(\chi_t/\chi_n\le C(t/n)^2\) 与 MMS 给 \(q(\lfloor cMn\rfloor)\le C h_n/M\)。固定足够大的 \(M=M_{b,\eta}\)。于是 \(C_H=G_H(A,B)\ge c'_{b,\eta}h_n\)，且 \(V_\infty=\operatorname{Var}_\infty(A+B)\le C_{b,\eta}h_n\)；后式用窗的逐点权 \(O_{b,\eta}(n^{-3})\) 和固定倍径行和即可。令 \(F=A+B\)，在大尺度只作空间缩放及共同归一。此步具体补足了原硬壁热积分中从闭环带换到平柱时留下的两窗问题。[内区六面比较和滑动红外](../../20261205-scale-polyline/work/interior-transfer.md) · [原硬壁热积分 (3)、(5)、(7)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/hard-face-pressure.md)
+把两窗放入自由正方柱宿主 \(H\)，底面边长 \(W=\lceil Mn\rceil\)，两窗分别到所有外壁都留出 \(\asymp Mn\) 的余量。六面自由盒比较给，剪去宿主外部的跨窗协方差损失至多为 \(6q(\lfloor cMn\rfloor)\)。滑动红外界 \(\chi_t/\chi_n\le C(t/n)^2\) 与 MMS 给 \(q(\lfloor cMn\rfloor)\le C h_n/M\)。固定足够大的 \(M=M_{b,\eta}\)。于是 \(C_H=G_H(A,B)\ge c'_{b,\eta}h_n\)，且 \(V_\infty=\operatorname{Var}_\infty(A+B)\le C_{b,\eta}h_n\)；后式用窗的逐点权 \(O_{b,\eta}(n^{-3})\) 和固定倍径行和即可。令 \(F=A+B\)，在大尺度只作空间缩放及共同归一。此步具体补足了原硬壁热积分中从闭环带换到平柱时留下的两窗问题。[内区六面比较和滑动红外](../../20261205-scale-polyline/work/interior-transfer.md) · [原硬壁热积分 (3)、(5)、(7)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/hard-face-pressure.md)
 
 在 \(H\) 的中间整段 \([1,W]^2\times[0,n]\) 没有磁源，任意 \(A\) 到 \(B\) 的格路都必须在其中从一端面走到另一端面。用仓内多源电流估计，在该段的两端同钉正号所得的 FK 图中，无实开穿越的概率 \(p_0\) 满足
 \[
        C_H^2 \le C\,[-\kappa_{4,H}(F)]\,(1+\log(2/p_0)).
 \]
-该输入先在同一份 \(2m\) 源加真空电流上取得 \(m\) 量级的不交路径，再以端面接线的普通 FK 律支配无源段中的穿越。因原宿主的侧面已截断，横向没有任何人工接线。固定相反端面只保留同号图中没有真实穿越的配置，所以 \(p_0=\exp[-I(W,n)]\)。由负四阶的铁磁增键单调，\( -\kappa_{4,\infty}(F)\ge-\kappa_{4,H}(F)\)。除以 \(V_\infty^2\)，代入 (3) 和 \(W\asymp_{b,\eta} n\) 即得 (2)。[多源估计、原 FK 权和无路配分比 (1)–(6)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/wired-crossing-mass.md) · [Ursell 单调性的勘误证明](https://arxiv.org/abs/2611.09151)
+该输入先在同一份 \(2m\) 源加真空电流上取得 \(m\) 量级的不交路径，再以端面接线的普通 FK 律支配无源段中的穿越。因原宿主的侧面已截断，横向没有任何人工接线。固定相反端面只保留同号图中没有真实穿越的配置，所以 \(p_0=\exp[-I(W,n)]\)。由负四阶的铁磁增键单调，\( -\kappa_{4,\infty}(F)\ge-\kappa_{4,H}(F)\)。除以 \(V_\infty^2\)，代入 (3) 和 \(W\asymp_{b,\eta} n\) 即得 (2)。[多源估计、原 FK 权和无路配分比 (1)–(6)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/wired-crossing-mass.md) · [Ursell 单调性的勘误证明](https://arxiv.org/abs/2611.09151)
 
-取 \(b=2\)。临界有限集判据给 \(\chi_n\ge cn\)，固定倍径比又一致有上界。将 \(\log(\chi_{2^{j+1}}/\chi_{2^j})\) 相加，知对某个固定 \(\eta>0\)，满足 (2) 增长条件的指标有正下密度。若 (1) 沿一列截止由 \(K\) 上盖，取足够大的固定常数 \(M_1\)，这些截止以前 \(2^{2j}i(2^j)>M_1\) 的占比至多为 \(K/M_1\)。故无界多个指标同时满足两个条件。原场的紧性和矩传递遂给所述结论。该论证不需要为体二点假设渐近指数。[原临界壳质量与有限集判据](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/wired-crossing-mass.md)
+取 \(b=2\)。临界有限集判据给 \(\chi_n\ge cn\)，固定倍径比又一致有上界。将 \(\log(\chi_{2^{j+1}}/\chi_{2^j})\) 相加，知对某个固定 \(\eta>0\)，满足 (2) 增长条件的指标有正下密度。若 (1) 沿一列截止由 \(K\) 上盖，取足够大的固定常数 \(M_1\)，这些截止以前 \(2^{2j}i(2^j)>M_1\) 的占比至多为 \(K/M_1\)。故无界多个指标同时满足两个条件。原场的紧性和矩传递遂给所述结论。该论证不需要为体二点假设渐近指数。[原临界壳质量与有限集判据](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/wired-crossing-mass.md)
 
 ## 普通平膜的一站磁化差
 
@@ -84,7 +84,7 @@
 \[
  c_\beta(s)=\tfrac12[\tanh(s+6\beta_c)-\tanh(s+4\beta_c)]>0 .
 \]
-其在 \([0,1]\) 上有正下界。积去 \(x\) 后，较薄膜中只有 \(y\) 的顶壁场由 \(\beta_c\) 降为 \(\operatorname{artanh}[\tanh(\beta_c)\tanh(s+5\beta_c)]\)。底壁影响因此至少为标准较薄膜的 \(\delta_{n-1,a}\)。把顶壁固定在同一位置，底壁退远一层并在旧底壁位置条件化，由 FKG 可知 \(\delta_{n-1,a}\ge\delta_{n,a}\)。代回 (5) 即得有限截面的双边不等式。单站软化与真实壁位移的相关计算见[半空间的一站条件磁化](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/positive-wall-displacement.md)；此处从两个相反底号取差，比较的是普通平膜的 Casimir 费用。
+其在 \([0,1]\) 上有正下界。积去 \(x\) 后，较薄膜中只有 \(y\) 的顶壁场由 \(\beta_c\) 降为 \(\operatorname{artanh}[\tanh(\beta_c)\tanh(s+5\beta_c)]\)。底壁影响因此至少为标准较薄膜的 \(\delta_{n-1,a}\)。把顶壁固定在同一位置，底壁退远一层并在旧底壁位置条件化，由 FKG 可知 \(\delta_{n-1,a}\ge\delta_{n,a}\)。代回 (5) 即得有限截面的双边不等式。单站软化与真实壁位移的相关计算见[半空间的一站条件磁化](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/positive-wall-displacement.md)；此处从两个相反底号取差，比较的是普通平膜的 Casimir 费用。
 
 在每个固定厚度送横截面到无穷，周期及自由侧边有相同压强极限。局部自旋均值也有唯一极限：距侧边 \(k\) 的一个站，在任意共同钉扎产生的背景场下，其对不同侧边条件的敏感度至多为零场的侧边影响，继而由以该站为中心、半宽 \(\lfloor k/2\rfloor\) 的全正立方中心磁化的两倍上盖。临界自发磁化连续性使该上盖趋零。可先在任一局部盒内条件化再比较。这样 (5) 和双边估计均过到平膜，给出 (4)。[任意外场的边界影响比较](https://arxiv.org/abs/2107.09243) · [三维临界自发磁化连续性](https://arxiv.org/abs/1311.1937)
 
@@ -97,7 +97,7 @@
               \liminf_{X\to\infty}
               \frac{\sum_{n\le X} n^2 \delta_n}{\log X}<\infty .            \tag{7}
 \]
-反设所有原场标度子列均高斯。原库四源结果迫使 \(q(r)=r^{-3/2+o(1)}\)。原硬壁热积分在该分支给 \(i(n)\le n^{-2+o(1)}\)，对横面积一致，因而 \(i(n)=\sum_{k\ge n}p(k)\)。由 (4) 和 \(\delta_n\) 的单调性，也有 \(\delta_n\le C i(\lfloor n/2\rfloor)/n\le n^{-3+o(1)}\)。[原四源幂分支](../../20261205-four-source-bubble/four-point.md) · [硬壁热积分 (3)–(5)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/hard-face-pressure.md)
+反设所有原场标度子列均高斯。原库四源结果迫使 \(q(r)=r^{-3/2+o(1)}\)。原硬壁热积分在该分支给 \(i(n)\le n^{-2+o(1)}\)，对横面积一致，因而 \(i(n)=\sum_{k\ge n}p(k)\)。由 (4) 和 \(\delta_n\) 的单调性，也有 \(\delta_n\le C i(\lfloor n/2\rfloor)/n\le n^{-3+o(1)}\)。[原四源幂分支](../../20261205-four-source-bubble/four-point.md) · [硬壁热积分 (3)–(5)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/hard-face-pressure.md)
 
 在 (7) 的良好截止取 \(N=\lfloor\log_2 X\rfloor\)。用 (4) 对正项交换求和，
 \[

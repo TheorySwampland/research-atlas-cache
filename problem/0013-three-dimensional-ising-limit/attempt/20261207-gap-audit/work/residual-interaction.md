@@ -1,6 +1,6 @@
 # 把奇标余图中的相互作用逐层削成双端通道
 
-在最近邻三维 Ising 的双体块实验中，先揭商图红流、块内红蓝正流及块外蓝奇边。将已知实连通分量收成顶点，给它附上所含 \(T_B\) 点数的模二标记。闭合的块内键永久不可再用，尚未揭示的块外正偶键条件独立，原开率为 \(\rho=1-\operatorname{sech}\beta\)。记所得带标多重图为 \(Q,T\)。全偶事件表示补边后每一分量携带偶数枚标记，真实无条件成功率为 \(\pi\)。本实验的调节施加于精确条件化后的补键相互作用；上游原 Ising 所产生的带奇标几何按原律抽取。双块法需要在保住磁腿的无界宽度列上给 \(\pi\) 一个常数下界。[原双块电流判据](https://github.com/ACACIA0047/research-atlas-cache/commit/f2fff306579e3245ddee8e91698158cd7412613e) · [逐层调节与严格粗粒化的原文](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/archive/approximate-renormalization.v1.zh.md)
+在最近邻三维 Ising 的双体块实验中，先揭商图红流、块内红蓝正流及块外蓝奇边。将已知实连通分量收成顶点，给它附上所含 \(T_B\) 点数的模二标记。闭合的块内键永久不可再用，尚未揭示的块外正偶键条件独立，原开率为 \(\rho=1-\operatorname{sech}\beta\)。记所得带标多重图为 \(Q,T\)。全偶事件表示补边后每一分量携带偶数枚标记，真实无条件成功率为 \(\pi\)。本实验的调节施加于精确条件化后的补键相互作用；上游原 Ising 所产生的带奇标几何按原律抽取。双块法需要在保住磁腿的无界宽度列上给 \(\pi\) 一个常数下界。[原双块电流判据](https://github.com/TheorySwampland/research-atlas-cache/commit/f2fff306579e3245ddee8e91698158cd7412613e) · [逐层调节与严格粗粒化的原文](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/archive/approximate-renormalization.v1.zh.md)
 
 ## 实际传递的量
 

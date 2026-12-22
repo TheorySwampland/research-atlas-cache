@@ -1,6 +1,6 @@
 # 只比较嵌套片并上的一个标量
 
-采用[追加一枚小方片 (1)–(2)](addition.md)、[奇空间张成 (1)](span.md)、[固定片预测上盖 (1)](local.md)、[伸缩势 (2)、(4)](order.md)及其候选前提。全极限选择仍使用 [10 首次退出 (1)](../../20261211-ising-c4-10-replica-coupling/hinge/exit.md)。结论针对[原题 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下假设只测试一个指定的片内预测，不需要对所有递增测试作比较。
+采用[追加一枚小方片 (1)–(2)](addition.md)、[奇空间张成 (1)](span.md)、[固定片预测上盖 (1)](local.md)、[伸缩势 (2)、(4)](order.md)及其候选前提。全极限选择仍使用 [10 首次退出 (1)](../../20261211-ising-c4-10-replica-coupling/hinge/exit.md)。结论针对[原题 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下假设只测试一个指定的片内预测，不需要对所有递增测试作比较。
 
 ## 判据
 

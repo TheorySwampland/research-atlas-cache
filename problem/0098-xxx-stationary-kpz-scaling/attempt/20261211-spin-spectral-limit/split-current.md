@@ -282,7 +282,7 @@ $b\asymp R^{1/4}(\log R)^{1/2}$、$n\asymp R^{1/2}/\log R$，取常数使 $n\chi
 
 ### 点范数
 
-用[有限载体上的压缩通道](https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/retained-carrier-channel.md)的如下估计，补全常数和论证。置 $A_*=2+(m-1)a$。则
+用[有限载体上的压缩通道](https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/retained-carrier-channel.md)的如下估计，补全常数和论证。置 $A_*=2+(m-1)a$。则
 \[
  \boxed{\displaystyle
  b\ge576 A_*^2

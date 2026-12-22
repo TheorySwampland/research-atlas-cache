@@ -110,4 +110,4 @@ This is a strict enlargement of the available certificate. The Ising-specific qu
 
 ## Read-only input
 
-The physical support implication and the source-weighted denominator come from [shared-parity-routing.md](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md). Tensor price invariance is from [the price calculus](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/prices.tex).
+The physical support implication and the source-weighted denominator come from [shared-parity-routing.md](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md). Tensor price invariance is from [the price calculus](https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/prices.tex).

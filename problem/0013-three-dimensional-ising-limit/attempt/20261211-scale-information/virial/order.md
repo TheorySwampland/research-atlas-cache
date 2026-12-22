@@ -1,6 +1,6 @@
 # 全体非负面窗的首个差阶可比即足够
 
-ising-04，Lacia。固定 [题定三维原格](../../../problem.md) 的全部实际非零磁切线，按正常数商掉单位。目标为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用 [实线纤维与分离点平均 (1)–(3)](line.md)、[单面识别](../../20261211-tangent-uniqueness/fk/single.md)、[磁点和真面迹](../../20261211-tangent-uniqueness/fk/trace.md) 及其全部同题候选前提。最后一节再用 [单对面点](anchor.md) 和 t16w [逐边导数 (1)–(4)](../../20261211-conformal-locality/choice/magnetic/planar.md)。本页用 07 端的游走测度与消漂链。[固定两点的有号检验](test.md) 不依赖该链。
+ising-04，Lacia。固定 [题定三维原格](../../../problem.md) 的全部实际非零磁切线，按正常数商掉单位。目标为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用 [实线纤维与分离点平均 (1)–(3)](line.md)、[单面识别](../../20261211-tangent-uniqueness/fk/single.md)、[磁点和真面迹](../../20261211-tangent-uniqueness/fk/trace.md) 及其全部同题候选前提。最后一节再用 [单对面点](anchor.md) 和 t16w [逐边导数 (1)–(4)](../../20261211-conformal-locality/choice/magnetic/planar.md)。本页用 07 端的游走测度与消漂链。[固定两点的有号检验](test.md) 不依赖该链。
 
 ## 一张面上的普通磁矩
 

@@ -56,7 +56,7 @@ $\alpha$ 和 $\alpha z$ 给同一提升，因为在 $V^z$ 上相同且 (2) 排�
 * 在 $P$ 上，三个非平凡置换各有 $48$ 个负方向。它们同时可对角化，任意两个的公共负方向数为 $24$。一个偶数 $d$ 个正交反射的 Clifford 提升平方为 $(-1)^{d/2}$，两组偶数反射的交换符号是 $(-1)$ 的交集大小次方。因此两个生成元有交换的二阶提升。这里得到的是 $Q/\langle z\rangle$ 的作用。
 * 在 $R$ 上，沿对角 $\operatorname{Sp}(1)$ 的左乘作用由单连通性提升。$z$ 的提升在向量表示上是 $-1_R$，在两半自旋表示上分别给 $+1,-1$。把正号的半自旋标签记作 $s$。每个四阶元在全自旋表示上的迹都是 $2^{24}$。确切地说，从单位元沿同一四元数圆周走到该元，各旋转平面角度为 $\pm\pi/2$，全自旋特征标为 $48$ 个 $2\cos(\pi/4)$ 的乘积。此迹全部来自 $s$，因为 $\alpha$ 和 $z\alpha$ 在 $\operatorname{Sp}(1)$ 中共轭，在另一半自旋上迹互为相反数。$P$ 上的两半自旋迹则都为零，因为同时有角零和角 $\pi$，全自旋迹和半自旋迹之差分别是余弦乘积与正弦乘积。
 
-两个提升在 $\operatorname{Spin}(192)$ 中交换，故给出真正的 $Q$ 作用。它作用于 $V_L$，由权一 $\mathfrak{so}(192)$ 的零模在每个有限维分次上积分并用零模的导子性质即可。其在原 Cartan 上的作用保证这就是格提升。具体地，根格的权一部分是 Cartan 加上每根一条线，权零模为根系的标准作用。旋转 Cartan 的正规化子按对应的等距置换所有动量空间及其 Heisenberg 最高线。此处只需格 VOA 的通常构造，参见 [Dong–Griess–Höhn，§3](https://arxiv.org/pdf/q-alg/9707008) 和[同题先前的 Spin 计算](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/quaternion-fermion-sigma-comparison.md)。
+两个提升在 $\operatorname{Spin}(192)$ 中交换，故给出真正的 $Q$ 作用。它作用于 $V_L$，由权一 $\mathfrak{so}(192)$ 的零模在每个有限维分次上积分并用零模的导子性质即可。其在原 Cartan 上的作用保证这就是格提升。具体地，根格的权一部分是 Cartan 加上每根一条线，权零模为根系的标准作用。旋转 Cartan 的正规化子按对应的等距置换所有动量空间及其 Heisenberg 最高线。此处只需格 VOA 的通常构造，参见 [Dong–Griess–Höhn，§3](https://arxiv.org/pdf/q-alg/9707008) 和[同题先前的 Spin 计算](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/quaternion-fermion-sigma-comparison.md)。
 
 改用 $P,R$ 两块各自的 Cartan。此时格分解按 $D_{48}\oplus D_{48}$ 的陪集给出四个标签
 \[

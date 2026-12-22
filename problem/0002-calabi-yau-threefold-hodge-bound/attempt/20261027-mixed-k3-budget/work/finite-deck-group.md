@@ -4,7 +4,7 @@ Date: 2026-10-27. Status: derived extension of the commuting-involution theorem;
 
 ## Statement
 
-Retain the smooth projective semistable K3-path setup and the two actual ordinary cap MMPs selected by one central ample rational divisor from [the previous note](higher-rank-conic.md). Its source snapshot is `ACACIA0047/calabi-yau-threefold` at `8fd695b4692cba500887221f9a827c61d0c0cb93`.
+Retain the smooth projective semistable K3-path setup and the two actual ordinary cap MMPs selected by one central ample rational divisor from [the previous note](higher-rank-conic.md). Its source snapshot is `TheorySwampland/calabi-yau-threefold` at `8fd695b4692cba500887221f9a827c61d0c0cb93`.
 
 Both terminal Mori contractions are conic fibrations
 
@@ -299,4 +299,4 @@ Furthermore, the induced maps from the original bases to the common quotient can
 * Mukai, *Lecture notes on K3 and Enriques surfaces*, Basic Observation 3.4, p.4: finite symplectic automorphism order at most eight. Author [PDF](https://www.impan.pl/~pragacz/mukai.pdf). The classification-free alternative (F6) removes dependence on this sharper order bound.
 * Birkar, *Singularities on Fano fibrations and beyond*, Theorem 1.6, version `2305.18770v2`: boundedness up to codimension-one isomorphism of rationally connected epsilon-lc varieties with nef negative log canonical class. [Source](https://arxiv.org/html/2305.18770v2).
 * The finite-cover discrepancy and ramification formulas are the same ones used in the pinned source conic-base note. The local branch model (F21), the mod-three torsion argument, and the finite-cover Euler application are derived explicitly above.
-* [Pinned conic-base note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) and [pinned terminal-MMP path note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md): exactly the index, conic, Cartan, topology and smoothing inputs stated here.
+* [Pinned conic-base note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) and [pinned terminal-MMP path note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md): exactly the index, conic, Cartan, topology and smoothing inputs stated here.

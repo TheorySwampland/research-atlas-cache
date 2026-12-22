@@ -107,4 +107,4 @@ This reduction can remove arbitrarily many pendant cycle factors before applying
 
 ## Source
 
-The conditional uniform affine parity law and original source-weighted switching inequality are from the read-only [shared-parity-routing construction](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md). The block decomposition, marginalization, and lower-certificate deductions above are finite-graph arguments.
+The conditional uniform affine parity law and original source-weighted switching inequality are from the read-only [shared-parity-routing construction](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md). The block decomposition, marginalization, and lower-certificate deductions above are finite-graph arguments.

@@ -2,7 +2,7 @@
 
 Lacia 于 2026-12-12 05:35 UTC 按 Owner 经协调端 t13y 的转接指令就近保存。原五个子代理均已结束。后续沿用本独占目录，其他同题尝试只读。只提交本目录。新轮由协调端安排账号，额度须在新会话按实际账号读取。
 
-**Comparator C 未证，完整全律唯一性优先。** 固定模型、全部量词、依赖和文件索引见 [ATTEMPT.md](ATTEMPT.md)，原题见 [statement.zh.md](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。先查[复用入口](../../../../../research-task/task/research-swarm/ising/result.md)及同题新进展。全部上游均按候选稿使用，尚无可交付的完整 Lean 路线。
+**Comparator C 未证，完整全律唯一性优先。** 固定模型、全部量词、依赖和文件索引见 [ATTEMPT.md](ATTEMPT.md)，原题见 [statement.zh.md](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)。先查[复用入口](../../../../../research-task/task/research-swarm/ising/result.md)及同题新进展。全部上游均按候选稿使用，尚无可交付的完整 Lean 路线。
 
 ## 优先入口
 

@@ -331,7 +331,7 @@ $g$ 在 $8K^*$ 的格态上作用平凡。确切地说，写 $g=\hat\nu\exp(2\pi
 \]
 最后的等号来自 $(1-\nu^4)x$ 的平方长被四整除。因此 $8h\in K$，且相位在 $8K^*$ 上平凡。分解 $8h$ 的二进分量，记其在 $B$ 上的投影为 $v$。于是 $B$ 上的相位由 $(v,x)\bmod8$ 给出，$8P$ 上的相位平凡。
 
-由[八阶振子公式](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight-defect.md#exact-odd-character)，型零给
+由[八阶振子公式](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight-defect.md#exact-odd-character)，型零给
 \[
  \begin{aligned}
  0&\equiv 4(t+q)+6(t+s)+11t+32(h,h)\\

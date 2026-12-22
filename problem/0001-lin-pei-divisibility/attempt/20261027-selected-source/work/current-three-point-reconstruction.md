@@ -6,7 +6,7 @@ The observed three-current scalar has at most twice the current inverse-metric c
 
 ## 1. Actual seed data and alternating trace tensors
 
-Retain the coordinate-stable seed order \(S\), its integral invariant form \(B_V\), and the actual current lattice \(S_1\) from the pinned [permutation-top-lattice.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md). Put \(\mathfrak g=V_1\), and use
+Retain the coordinate-stable seed order \(S\), its integral invariant form \(B_V\), and the actual current lattice \(S_1\) from the pinned [permutation-top-lattice.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md). Put \(\mathfrak g=V_1\), and use
 
 \[
 [x,y]=x_0y,\qquad x_1y=\kappa(x,y)\mathbf1,\qquad
@@ -244,7 +244,7 @@ The actual permutation root action is
 
 Indeed each primary current contributes \(m^{-1}\) under the root coordinate, and the orbit contributes \(m\) rotations. The root-position factors are already included in \(J_x(z)=zY(x,z)\). Balanced homogeneity permits the common rescaling making the third position 1. Thus the action factor is \(m^{-2}\), with no extra phase or averaging factor.
 
-Use a current lattice basis \(e_a\) and its actual \(B_V\)-dual basis \(e^a\). The pinned [original neutral transpose](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-neutral-state-transpose.md), equation (19a), gives
+Use a current lattice basis \(e_a\) and its actual \(B_V\)-dual basis \(e^a\). The pinned [original neutral transpose](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-neutral-state-transpose.md), equation (19a), gives
 
 \[
 B_U(C_3,D_I(x,y,z))

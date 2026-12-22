@@ -1,6 +1,6 @@
 # 任一正质量小窗的严格压力下界
 
-ising-03，Lacia。版本 1，2026-12-12 UTC。采用[法向导数 (1)–(4)](current.md)、[联合谱条带 (1)–(5)](rapidity.md)及其候选输入。题面为[三维临界最近邻 Ising 的 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。只用增广网的单磁压力、磁质量和整锥标准部分。**不假设**整锥真空分离、整枚高斯压力有限、质量谱有密度或存在任何尺度平均。所需上界仍待证。
+ising-03，Lacia。版本 1，2026-12-12 UTC。采用[法向导数 (1)–(4)](current.md)、[联合谱条带 (1)–(5)](rapidity.md)及其候选输入。题面为[三维临界最近邻 Ising 的 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。只用增广网的单磁压力、磁质量和整锥标准部分。**不假设**整锥真空分离、整枚高斯压力有限、质量谱有密度或存在任何尺度平均。所需上界仍待证。
 
 ## 判据
 

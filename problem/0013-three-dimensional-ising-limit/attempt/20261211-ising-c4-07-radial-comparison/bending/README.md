@@ -1,6 +1,6 @@
 # 双磁横移与曲率
 
-* 本端 ising-07，Lacia。目标为[Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限自由态。均为任一实际切线上的数学候选，保留各页所引跨端前提。没有复核上游全文或作 Lean 形式化。
+* 本端 ising-07，Lacia。目标为[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限自由态。均为任一实际切线上的数学候选，保留各页所引跨端前提。没有复核上游全文或作 Lean 形式化。
 * **状态**　已分离共同热截断中的曲率系数，并把一阶调和矩写成至少三个横位置的方差读数与曲率项之差。另在单磁实核的双楔虚部差中得到 $R^{-2/3+\eta}g_X(1/R)$ 上盖。仍未证方差与曲率差非正，完整 C 待证。
 * **用途**　在任一切线上只取两枚有正横距的磁窗，不要求该切线具有尺度律。若[加权方差 (2)](weight.md)左边在每枚实际切线及一切非负分离测试上非正，按 t16w [一阶符号 (1)–(2)](../../20261211-conformal-locality/escape/length/average.md)及其引用的全轨道和消漂移候选链，可得全部正实格距上的非退化弱极限及全部混合矩收敛，并得到固定自由态下任意正归一化的非零子列弱极限只差正常数的量词。不要求原格有纯幂定标。
 

@@ -229,7 +229,7 @@ V_\sigma\subset V_\tau\otimes\mathbf8.
 
 这并不否定渐近表示论的作用，而是给出必须支付的具体桥梁：若某个非等价重耦合 \(R\) 真正混合 child 与外部自由度，需控制其与实际 \(\mathbf1_{(-\infty,E)}(H_2)\) 的关系，或直接取得真实子本征函数的约化矩阵元约束。只作用于固定角向耦合空间的酉换基不改变原辐射核。
 
-总色界也不能变成分簇中间色荷的统一界。大的中间表示可以相互配对为有限总表示。主仓 [occupied fast fiber](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/occupied-fast-fiber.md) 已给出的 \(j_{\rm child}\le n/2\) 保留完整 neutral Bose/Fermi occupation；本节不删去这部分带色回返。
+总色界也不能变成分簇中间色荷的统一界。大的中间表示可以相互配对为有限总表示。主仓 [occupied fast fiber](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/occupied-fast-fiber.md) 已给出的 \(j_{\rm child}\le n/2\) 保留完整 neutral Bose/Fermi occupation；本节不删去这部分带色回返。
 
 ## 7. 框架取舍
 

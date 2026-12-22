@@ -37,4 +37,4 @@
 
 在缩放坐标中把整个宿主以直径小于 $\delta/4$ 的有限盒分划。全分离事件只会进入盒与盒相距至少 $\delta/2$ 的有序五元组（格点舍入吸收在常数里）。总磁权只分成固定多份，所以沿一条无界子列有同一个有序五元组始终取得 $c_fT$ 以上的未归一磁权。限制起点及四端到这些盒，余下四端组的 $-U_4$ 仍逐项非负。于是将辨认不等式逐项按原 $\prod f_{a_i}$ 求和并用 $T/G^2\asymp A(W)^2$，得 (1)。如果限制在观测数据所用的某一预先指定五元组，其磁权须另行检查。
 
-为核对同列上的已知费用，在 $D$ 上数两枚独立增广磁源根的共同访问数 $N$。单访恒等式给 $EN=T/G^2$。两访上盖给 $EN^2\le C_f W^3 G^2 B_{CW}$。有限图上的首次命中换源不等式 $-\kappa_{4,H}(F)/G^2\ge (EN)^2/(4EN^2)$ 与 (2) 即给 $c_f/\log W$。此为完整窗同列的下界，五盒限定只用于 (1)。在待解的平方边际，因而[增长邻域绕路定理](source-detour.md)在这条辨认尺度列上也能排除渐近全部单侧必经接通。[首次命中不等式 (12)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)
+为核对同列上的已知费用，在 $D$ 上数两枚独立增广磁源根的共同访问数 $N$。单访恒等式给 $EN=T/G^2$。两访上盖给 $EN^2\le C_f W^3 G^2 B_{CW}$。有限图上的首次命中换源不等式 $-\kappa_{4,H}(F)/G^2\ge (EN)^2/(4EN^2)$ 与 (2) 即给 $c_f/\log W$。此为完整窗同列的下界，五盒限定只用于 (1)。在待解的平方边际，因而[增长邻域绕路定理](source-detour.md)在这条辨认尺度列上也能排除渐近全部单侧必经接通。[首次命中不等式 (12)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)

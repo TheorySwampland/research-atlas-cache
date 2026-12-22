@@ -524,6 +524,6 @@ No such estimate is presently supplied. The theta construction and its growing t
 
 ### Input
 
-- [Original affine cut-routing certificate](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md), equations (3)--(5).
+- [Original affine cut-routing certificate](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md), equations (3)--(5).
 - [Current parity relation tensor](parity-relation-tensor.md). The coefficient-field distinction and binary XOR correction stated above must be retained.
-- [Actual retained shared-mass cancellation](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/work/shared-mass-cancellation.md), for the separate BT27 route; none of its cancellation terms is bypassed by this finite affine calculation.
+- [Actual retained shared-mass cancellation](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/work/shared-mass-cancellation.md), for the separate BT27 route; none of its cancellation terms is bypassed by this finite affine calculation.

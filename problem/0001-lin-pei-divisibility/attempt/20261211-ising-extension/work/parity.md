@@ -22,7 +22,7 @@ For a smooth curve with a cyclic action of order $m$, let $a_i=d_i b_i$ be the l
 \[
  12 S\equiv-\sum_i d_i b_i^{-1}\pmod m, \tag{1}
 \]
-where the inverses are taken modulo $e_i$. This extends the full-ramification formula of the [earlier stabilizer note](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-2/work/charged-cover-stabilizer.md).
+where the inverses are taken modulo $e_i$. This extends the full-ramification formula of the [earlier stabilizer note](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-2/work/charged-cover-stabilizer.md).
 
 Indeed, if the quotient has genus $g_0$, the $j$-th eigenmultiplicity on differentials for $0<j<m$ is $g_0-1+\sum_i\{-j a_i/m\}$. To see this, in the function field write $y^m=f$. The $-j$ eigensheaf on functions is given by $y^{-j}$ times the line bundle of the round-down of $-j\operatorname{div}(f)/m$. It has no global sections, so Riemann–Roch and duality give the formula. The term $g_0-1$ contributes zero to $12S$ modulo $m$. For a branch, abbreviate $(d_i,e_i,b_i)$ by $(d,e,b)$, and put $r_u=(-bu\bmod e)$ in $[0,e-1]$. Splitting $j=u+ve$ gives the contribution
 \[
@@ -190,7 +190,7 @@ For the dyadic curve the stable tree has fourteen leaves and only rational inter
 
 ## Scope of the fixed-curve test
 
-The required new input is that all terms selected by (3)–(4) have strictly positive weighted valuation for actual VOA sections. It would suffice to establish this for one witness per prime, using only the [restricted tensor products](reduction.md). The proof requires no estimates on coefficients with other supports. At the level of unmarked plumbing, coefficients are affected by the Hodge frame. The first violation test above avoids any assumption that an analytic frame coming from VOA sewing is already integral in those coordinates. Actual sewing pairs the two insertions at each node by the inverse invariant form. Integral mode operations alone therefore give no immediate upper bound on these coefficients. Stronger full Fourier integrality already fails in genus two, as documented in [the previous calculation](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/genus-two-selected-integrality.md). The geometric lower bound does not establish the missing upper bound or the proposed divisibility.
+The required new input is that all terms selected by (3)–(4) have strictly positive weighted valuation for actual VOA sections. It would suffice to establish this for one witness per prime, using only the [restricted tensor products](reduction.md). The proof requires no estimates on coefficients with other supports. At the level of unmarked plumbing, coefficients are affected by the Hodge frame. The first violation test above avoids any assumption that an analytic frame coming from VOA sewing is already integral in those coordinates. Actual sewing pairs the two insertions at each node by the inverse invariant form. Integral mode operations alone therefore give no immediate upper bound on these coefficients. Stronger full Fourier integrality already fails in genus two, as documented in [the previous calculation](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/genus-two-selected-integrality.md). The geometric lower bound does not establish the missing upper bound or the proposed divisibility.
 
 ## A stronger dyadic slope from ordinary sphere coefficients
 
@@ -228,7 +228,7 @@ For all grades, including noncritical ones,
  \frac{(1+\mu)^2}{(1-\mu)^2}
  \sum_{j\ge1}\left(\frac{-\mu}{(1+\mu)^2}\right)^j C_j .} \tag{7}
 \]
-In particular $\tau_2=C_2-2C_1$, in agreement with the [full-grade trace computation](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/full-grade-trace-casimir.md). Equation (7) gives a triangular integral conversion in both directions.
+In particular $\tau_2=C_2-2C_1$, in agreement with the [full-grade trace computation](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/full-grade-trace-casimir.md). Equation (7) gives a triangular integral conversion in both directions.
 
 Here is a formal proof. For a tensor $a\otimes b$ of states take the weight-two part of $Y(a,1)b$, interpreted grade by grade. Apply this operation to
 \[

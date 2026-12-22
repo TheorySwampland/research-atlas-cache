@@ -5,7 +5,7 @@
 The estimates below retain their historical constants and input audit. The new [dense even-surface note](dense-even-hodge-control.md) proves, in exactly the high-volume residual range \(V\ge168^4\), \(s(X)>42\), the sharper bound \(s(X)<2976V^{3/4}-2N_0-1874\) using the previously audited input level. Adding the separately recorded all-Chern Du Val/free-double and quartic-generation inputs gives \(s(X)<1048V^{3/4}-2N_0-722\). Here \(N_0=\lfloor(V-36)/(m(m+1)(m+2))\rfloor\); the dense point tuple is chosen anew. Both routes retain the pending-review intrinsic small-model Chern theorem. Neither changes the exponent, supplies a source-volume competitor, or bounds \(V\).
 
 Date: 2026-10-28 (user time).
-Reference snapshot: ACACIA0047/calabi-yau-threefold at 535f63be490220aa2c32d32dcb444323f30d7892.
+Reference snapshot: TheorySwampland/calabi-yau-threefold at 535f63be490220aa2c32d32dcb444323f30d7892.
 Status: targeted hypothesis and proof-chain audit for the new source-recovery attempt. This does not certify every inherited research proof independently.
 
 ### Fifth-batch addition: inherited Du Val input, separately scoped

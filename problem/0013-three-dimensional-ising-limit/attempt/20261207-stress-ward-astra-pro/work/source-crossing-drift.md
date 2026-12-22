@@ -42,7 +42,7 @@ $$
  \{\cosh(\beta V)-\sinh(\beta V)\tanh[\beta(V+\eta+\tau)]\}
  =\frac{d_y^w}{2}\,C\operatorname{sech}^2[\beta(V+\eta+\tau)] .
 $$
-最后一步用 $\cosh[\beta(\eta-\tau)]\cosh[\beta(\eta+\tau)]=C$。在上端 $d_y^w=d_y$，非零时 $L+R'=0$，可将 $V$ 换为 $b$。各层相加，减去真空关系，恢复磁端的原权，得到 (1)。对固定 $R$ 所有权紧支；可在大于支撑的周期截面推导后局部耗尽，达到临界无限自由态。[原有的无源切片漂移](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-wick-free-drift.md)
+最后一步用 $\cosh[\beta(\eta-\tau)]\cosh[\beta(\eta+\tau)]=C$。在上端 $d_y^w=d_y$，非零时 $L+R'=0$，可将 $V$ 换为 $b$。各层相加，减去真空关系，恢复磁端的原权，得到 (1)。对固定 $R$ 所有权紧支；可在大于支撑的周期截面推导后局部耗尽，达到临界无限自由态。[原有的无源切片漂移](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-wick-free-drift.md)
 
 ## 归并四次漂移，保留侧面的真实权
 

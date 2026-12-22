@@ -150,5 +150,5 @@ The useful higher-order object is an actual intersection of affine witness event
 ## References
 
 - OpenAI, *Euclidean geometry in the asymptotic spectrum of tensors*, especially the price calculus, mean-width law, Hilbert-space extension, and crossing theorem: https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026
-- Existing affine cut-routing identity and its exact source-biased measure: https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md
+- Existing affine cut-routing identity and its exact source-biased measure: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md
 

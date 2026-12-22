@@ -78,10 +78,10 @@ Keep the cells satisfying both local row bounds \(K_{ij}\le H=M^{\lambda+o(1)}\)
 \]
 The inter-cell norm price is \(1+o(1)\) since the local cubes have polynomial width in \(M\) and the separation is \(cR/M\). The exponent of the second term in (T6) is at least \(1-7\lambda-4\eta-o(1)\), so \(7\lambda<1\) suffices for every fixed \(\alpha>\lambda\). When \(0<\alpha\le\lambda<1/7\), the earlier sparse-input bound (G2) applies. In particular the subpower-log regime \(\log(2+J_R)=M^{o(1)}\) allows every fixed polynomial \(g\le M^A\) when this near-approach supply is available (increase the declared upper bound to \(M^A\) if necessary). The original fourth cumulant estimate uses physical common-domain connections from both original sources. The available qualitative Yukawa refinements alone still leave the absolute near-approach supply unproved.
 
-[MARG]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-root-distribution.md
-[ODD]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/visited-ball-mass.md
-[AXIS]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/critical-field-alternative.md
-[GHOST]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/ghost-crossover-scale.md
-[GAP]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-backbone-gap.md
+[MARG]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-root-distribution.md
+[ODD]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/visited-ball-mass.md
+[AXIS]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/critical-field-alternative.md
+[GHOST]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/ghost-crossover-scale.md
+[GAP]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-backbone-gap.md
 [ARM]: https://arxiv.org/html/2510.23423v2#S5.SS2
 [SHARP]: https://arxiv.org/html/2404.05700v2#S1.SS1

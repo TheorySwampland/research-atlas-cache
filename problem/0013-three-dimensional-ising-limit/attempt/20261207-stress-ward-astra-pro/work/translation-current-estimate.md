@@ -29,7 +29,7 @@
 \[
             \int(1-\cos p_n)\,d\nu_j\ge c\chi_L/L^5.                 \tag{3}
 \]
-另一方面，\(\int(1-\cos p_i)^2\,d\nu_j\le C\chi_L/L^7\) 对 \(i=2,n\) 成立。它等于常数倍的纯四阶格差。在此及以下，离原点 \(\asymp l\) 且某坐标分量最大时，任意固定 \(m\) 阶混合单步差由 \(C_m\chi_l/l^{3+m}\) 上盖。简述证明，取最大轴 \(v_3\) 及该轴与两个横轴之和为 \(v_1,v_2\)；只在横坐标小于最大轴一半的方向使用对角基，另一个横坐标若已大则直接使用其坐标基。亦可对每个横轴选与其投影同号的对角方向，使纵深一致有下界。该整数基行列式为 \(\pm1\)。三方向正转移给纯 \(k\) 阶差 \(C_k l^{-k}\chi_l/l^3\)。以尺度 \(l\) 的光滑截断在基坐标小盒内延零，沿最大 Fourier 坐标作任意固定阶分部求和。逆变换乘总阶 \(m\) 的差分乘子后取 \(k>m+3\)，即得所用的混合差。该证明直接用于单份 \(G\)。[原正转移及格点 Fourier 截断，式 (2) 后](https://github.com/ACACIA0047/ising-model-cache/blob/b2ef79f6bbf86113a6db0487b5acdc3b577e9d9d/research/critical-3d-ising-stress-renormalization/work/current-orientation-difference.md)
+另一方面，\(\int(1-\cos p_i)^2\,d\nu_j\le C\chi_L/L^7\) 对 \(i=2,n\) 成立。它等于常数倍的纯四阶格差。在此及以下，离原点 \(\asymp l\) 且某坐标分量最大时，任意固定 \(m\) 阶混合单步差由 \(C_m\chi_l/l^{3+m}\) 上盖。简述证明，取最大轴 \(v_3\) 及该轴与两个横轴之和为 \(v_1,v_2\)；只在横坐标小于最大轴一半的方向使用对角基，另一个横坐标若已大则直接使用其坐标基。亦可对每个横轴选与其投影同号的对角方向，使纵深一致有下界。该整数基行列式为 \(\pm1\)。三方向正转移给纯 \(k\) 阶差 \(C_k l^{-k}\chi_l/l^3\)。以尺度 \(l\) 的光滑截断在基坐标小盒内延零，沿最大 Fourier 坐标作任意固定阶分部求和。逆变换乘总阶 \(m\) 的差分乘子后取 \(k>m+3\)，即得所用的混合差。该证明直接用于单份 \(G\)。[原正转移及格点 Fourier 截断，式 (2) 后](https://github.com/TheorySwampland/ising-model-cache/blob/b2ef79f6bbf86113a6db0487b5acdc3b577e9d9d/research/critical-3d-ising-stress-renormalization/work/current-orientation-difference.md)
 
 在 (3) 中乘 \(\cos(s p_2)\)，损失至多 \(s^2\int(1-\cos p_2)(1-\cos p_n)d\nu_j\le C s^2\chi_L/L^7\)，最后用 Cauchy–Schwarz。故取 \(\eta\) 小仍保留正下界。再用整数 \(h\ge0\) 的一致三角估计
 \[

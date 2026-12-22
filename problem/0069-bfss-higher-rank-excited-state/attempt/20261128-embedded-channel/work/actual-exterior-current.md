@@ -17,22 +17,22 @@ is treated in [escape current domain](escape-current-domain.md).
 All main-repository inputs are read at commit
 5394bf6c33dceef59993e4a8b5145716daa3bcfa.  The precise inputs are:
 
-* [Weighted covariant charge defect](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/weighted-covariant-charge-defect.md),
+* [Weighted covariant charge defect](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/weighted-covariant-charge-defect.md),
   equation (1), its domain proof, and the direct-sum slow-form conclusion.
-* [Continuous source map](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-continuous-source-map.md),
+* [Continuous source map](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-continuous-source-map.md),
   equations (2), (5)--(6), and (11)--(20).
-* [Threshold complement reconstruction](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/threshold-complement-reconstruction.md),
+* [Threshold complement reconstruction](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/threshold-complement-reconstruction.md),
   equations (8)--(19), only for the whole-space complementary gap and
   actual inhomogeneous reconstruction.  Its later angular exclusion of
   the regular channel is not used.
-* [Aggregate weak virial](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-aggregate-weak-virial.md),
+* [Aggregate weak virial](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-aggregate-weak-virial.md),
   equations (4)--(6), (33)--(42), and the actual coordinate identification.
-* [Coupled escape](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-coupled-escape.md),
+* [Coupled escape](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-coupled-escape.md),
   equations (3)--(6), giving the first-order weak identity.
-* [SU(2) eigenfunction decay](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-positive-eigenfunction-decay.md),
+* [SU(2) eigenfunction decay](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-positive-eigenfunction-decay.md),
   the global unprojected extraction form bound and equations (19)--(21),
   also used with an independent spectator variable.
-* [SU(3) exterior threshold](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-exterior-threshold.md),
+* [SU(3) exterior threshold](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-exterior-threshold.md),
   the invariant annular partition and uniform regular normal bundle.
   Only that physical geometry is used; its later vanishing of the
   regular coefficient for a different angular support is not used.

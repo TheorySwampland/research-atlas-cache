@@ -1,6 +1,6 @@
 # 平面磁速度与应力迹
 
-* 目标为[本端](../ATTEMPT.md)的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定最近邻三维立方格、单位耦合、精确临界、零场、无限体积自由态，无须纯幂。
+* 目标为[本端](../ATTEMPT.md)的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定最近邻三维立方格、单位耦合、精确临界、零场、无限体积自由态，无须纯幂。
 * 路线是用法向通量构造整张真平面上的平方可积奇场。由它输运磁迹的概率律，比较这一输运与局部几何的响应。
 * 状态为候选推导，C 待证。已给出单一磁腿的二次表示、无尺度律时固定片内的最优预测误差阶、精确片及白报告的正来源和逐位置估计。最新一步为[两份磁峰的连续配对](peak.md)，一般切线先扣线性反馈，二点有幂律时任一有限精度的单峰残差读数可直接趋点。未证速度在原真面上的局域性，亦未排定单峰残差符号。相似变换、场单位及子列的区别见[对照](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。
 * Lacia 只在本目录记录。2026-12-12 05:06 UTC 的本机引用版本为 t13s 53550e63、t13t 5f3ffffc、03 77da2ecc、05 84884e8e、07 55a268a6。各页按链接或式号引用可复用证明，保留全部上游工作稿的候选状态。主要核对本页调用处的适用条件，尚未独立复查上游或作 Lean 核验。

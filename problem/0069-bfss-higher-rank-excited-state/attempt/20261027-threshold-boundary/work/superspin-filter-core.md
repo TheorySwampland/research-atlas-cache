@@ -14,7 +14,7 @@ Q^2=H,\qquad Q=Q_{\rm kin}+V_Q(X),\qquad
 \tag{1}
 \]
 
-The smooth Hermitian quadratic potential commutes with scalar position multipliers. The self-adjoint/maximal-domain realization and the principal symbol are from the [pinned canonical algebra](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains` and `alg:symbol`. No inherited eigenstate moment or higher-rank threshold theorem is needed for the core assertion.
+The smooth Hermitian quadratic potential commutes with scalar position multipliers. The self-adjoint/maximal-domain realization and the principal symbol are from the [pinned canonical algebra](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex), `lem:domains` and `alg:symbol`. No inherited eigenstate moment or higher-rank threshold theorem is needed for the core assertion.
 
 On the extended space X = HS(F,H_phys), dim F = 256, retain the exact batch-010 identity
 

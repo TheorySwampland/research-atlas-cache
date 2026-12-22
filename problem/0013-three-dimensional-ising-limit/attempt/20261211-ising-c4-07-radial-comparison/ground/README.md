@@ -1,6 +1,6 @@
 # 二次时钟首态的跨切线稳定性
 
-本端 ising-c4-07，Lacia。目标为 Owner 指定的[完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维最近邻、单位耦合、精确临界、零外场、无限自由态。以下均是同题候选前提下的手工数学论证，未独立通审上游长链，没有新增 Lean 结果。**尚无 C**。
+本端 ising-c4-07，Lacia。目标为 Owner 指定的[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维最近邻、单位耦合、精确临界、零外场、无限自由态。以下均是同题候选前提下的手工数学论证，未独立通审上游长链，没有新增 Lean 结果。**尚无 C**。
 
 ## 结论与用途
 

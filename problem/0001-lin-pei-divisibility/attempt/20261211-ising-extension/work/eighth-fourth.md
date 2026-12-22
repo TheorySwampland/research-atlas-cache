@@ -70,7 +70,7 @@ $\chi$ 在正则分量的固定格上为一，因该格全是八项和。在 $K_
 \]
 这里特征向量的平方模二等于秩，可在模二非退化对称型中逐个分出单位线和交替平面看出。
 
-最后 $s$ 为型零，因为横截扩张可限制到 $S$。其八阶扭模的位移在二处模 $K_2^*$ 可取 $k/8$，因这恰好在 $K$ 上实现 $\chi$。用[八阶振子公式 (5)](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight-defect.md)得
+最后 $s$ 为型零，因为横截扩张可限制到 $S$。其八阶扭模的位移在二处模 $K_2^*$ 可取 $k/8$，因这恰好在 $K$ 上实现 $\chi$。用[八阶振子公式 (5)](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight-defect.md)得
 \[
  0\equiv 64\rho_s
  \equiv21t+4b+6c+2T(k,k)

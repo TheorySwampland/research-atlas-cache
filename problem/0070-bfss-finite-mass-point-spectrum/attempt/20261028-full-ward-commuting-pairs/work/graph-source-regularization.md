@@ -83,9 +83,9 @@ There is also a jointly supported Hamiltonian-graph hard row, described below. I
 
 ## Pinned source and the admissible floor
 
-The source unit is read-only at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The immediate predecessor is the published [joint-inertia-source attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source), at commit 6875c8ac9e4de5343936e4f452acbb5583e2fe98.
+The source unit is read-only at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The immediate predecessor is the published [joint-inertia-source attempt](https://github.com/TheorySwampland/research-atlas-cache/tree/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source), at commit 6875c8ac9e4de5343936e4f452acbb5583e2fe98.
 
-The [pinned soft-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md#paying-the-source-at-all-ranks), equations (23)--(25), gives the actual complete source budget
+The [pinned soft-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md#paying-the-source-at-all-ranks), equations (23)--(25), gives the actual complete source budget
 
 $$
 r_N\le C_B\left(
@@ -94,9 +94,9 @@ C_*^{-7/4}N^{-3/2}+C_*^{-1}N^{-32/7}
 \tag{8}
 $$
 
-That source explicitly states that the intrinsic choices $R_n$, the compact response, and the selected projections precede the external floor, and that the floor can be enlarged further. Its original fast-and-current error remains $o(q)$ when $C_*(N)\to\infty$. The [hard-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md), equation (21), records the same two-term source budget. The [family-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md) likewise retains any already required larger floor.
+That source explicitly states that the intrinsic choices $R_n$, the compact response, and the selected projections precede the external floor, and that the floor can be enlarged further. Its original fast-and-current error remains $o(q)$ when $C_*(N)\to\infty$. The [hard-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md), equation (21), records the same two-term source budget. The [family-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md) likewise retains any already required larger floor.
 
-The preceding [compact-current transfer](https://github.com/ACACIA0047/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/compact-current-transfer.md) supplies
+The preceding [compact-current transfer](https://github.com/TheorySwampland/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/compact-current-transfer.md) supplies
 
 $$
 \mathcal M_{\rm hard}=\mathcal M_{\rm bare}-\mathcal S,
@@ -126,7 +126,7 @@ The soft Ward source term remains paid because $\mathfrak D_N\le\mathfrak K_N$ a
 
 ## A total physical curvature-form envelope
 
-The [pinned polynomial curvature theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-polynomial-curvature-form.md), equations (1) and (18), proves
+The [pinned polynomial curvature theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-polynomial-curvature-form.md), equations (1) and (18), proves
 
 $$
 |M_n[u,u]|\le A_{\rm M}t n q_{H_n}[u]
@@ -254,7 +254,7 @@ The cutoff is high, but the retained vector's actual Hamiltonian norm is small. 
 
 ## A joint smooth product on the total Hamiltonian graph
 
-The preceding [smooth graph-core theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/smooth-graph-core.md) applies at every child rank. Use
+The preceding [smooth graph-core theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/smooth-graph-core.md) applies at every child rank. Use
 
 $$
 d_n=n^2-1,\quad h_n=d_n^{-1},\quad

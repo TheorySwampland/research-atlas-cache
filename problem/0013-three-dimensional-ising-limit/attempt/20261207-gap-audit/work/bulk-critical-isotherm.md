@@ -34,7 +34,7 @@
 \[
         V/N\asymp\chi_R,\qquad Vd\le C\chi_R^3/D_R .                 \tag{3}
 \]
-第一式的上界来自逐站求和及 \(\chi_{2R}\le C\chi_R\)。下界在内层放一枚宽 \(\epsilon R\) 的光滑正窗，固定足够小的 \(\epsilon>0\)。六面镜像比较使其自由盒方差保留全格方差的固定份额，滑动红外界再给 \(\chi_{\epsilon R}\ge c\epsilon^2\chi_R\)。窗取未除体积的权，故其方差与 \(R^3\chi_R\) 同阶，而逐站正相关将其上送到 \(V\)。对第二式，在全格放一枚光滑非负窗 \(f(x/R)\)，使其在整个立方上至少为一。零场负四点核逐项非负，且增加铁磁耦合使它单调不减。于是原自由立方的 \(-\kappa_4(S)\) 至多为这枚全格光滑窗的负四阶。该窗方差 \(\asymp_f R^3\chi_R\)，归一负四阶至多 \(C_f\chi_R^2/(R^3D_R)\)，除以原立方的 \(V\) 给出 (3)。[内窗的六面比较](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/interior-cylinder-scale.md) · [同宽泡图上界与滑动红外界](window-bubble-bound.md) · [Ursell 单调性的修正证明](https://arxiv.org/abs/2611.09151)
+第一式的上界来自逐站求和及 \(\chi_{2R}\le C\chi_R\)。下界在内层放一枚宽 \(\epsilon R\) 的光滑正窗，固定足够小的 \(\epsilon>0\)。六面镜像比较使其自由盒方差保留全格方差的固定份额，滑动红外界再给 \(\chi_{\epsilon R}\ge c\epsilon^2\chi_R\)。窗取未除体积的权，故其方差与 \(R^3\chi_R\) 同阶，而逐站正相关将其上送到 \(V\)。对第二式，在全格放一枚光滑非负窗 \(f(x/R)\)，使其在整个立方上至少为一。零场负四点核逐项非负，且增加铁磁耦合使它单调不减。于是原自由立方的 \(-\kappa_4(S)\) 至多为这枚全格光滑窗的负四阶。该窗方差 \(\asymp_f R^3\chi_R\)，归一负四阶至多 \(C_f\chi_R^2/(R^3D_R)\)，除以原立方的 \(V\) 给出 (3)。[内窗的六面比较](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/interior-cylinder-scale.md) · [同宽泡图上界与滑动红外界](window-bubble-bound.md) · [Ursell 单调性的修正证明](https://arxiv.org/abs/2611.09151)
 
 由 (2)–(3)，每个充分大的 \(R\) 以及每个 \(h>0\) 满足
 \[

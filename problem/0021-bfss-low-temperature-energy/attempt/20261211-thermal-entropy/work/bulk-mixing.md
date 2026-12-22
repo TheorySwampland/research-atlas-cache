@@ -1,6 +1,6 @@
 # 排除大维数的近公共不变子空间
 
-本节将[旧稿的宏观不可约性](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/gibbs-block-irreducibility.md)改为只用总动能和半径矩的次线性维数版本。以下使用本次 `macro` 子代理的偏 Fourier 论证。结论能用于[共轭平均](mixing-frame.md)的部分谱，但不能排除小秩缺陷。
+本节将[旧稿的宏观不可约性](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/gibbs-block-irreducibility.md)改为只用总动能和半径矩的次线性维数版本。以下使用本次 `macro` 子代理的偏 Fourier 论证。结论能用于[共轭平均](mixing-frame.md)的部分谱，但不能排除小秩缺陷。
 
 ## 大小和动量截断
 

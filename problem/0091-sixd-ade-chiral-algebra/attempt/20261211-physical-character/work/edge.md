@@ -37,7 +37,7 @@ I(H,-F,F,C)=(-1)^{2H}\dim V_{H,F,R=C}. \tag{1a}
 $$
 这一步连 $C$ 求和都不需要。
 
-这里复用了旧稿 [parity lemma](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-completeness.md)。没有先假设所有场为玻色或横向单态。横向 $SU(2)_1$ 的 Weyl 对称使 $\dim V_{H,F}=\dim V_{H,-F}$。
+这里复用了旧稿 [parity lemma](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-completeness.md)。没有先假设所有场为玻色或横向单态。横向 $SU(2)_1$ 的 Weyl 对称使 $\dim V_{H,F}=\dim V_{H,-F}$。
 
 ## 有界支撑引理
 

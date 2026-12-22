@@ -4,9 +4,9 @@
 
 Smooth canonical energy filtering preserves every fixed polynomial radius weight. A completed Gram operator can then be inverted without introducing a sharp physical band projection. This gives an actual Hamiltonian-graph coefficient, a radially weighted return map, and an inverse-square tangential canonical residual. The full normal residual still has only one inverse radius. For the complete radial Clifford primitive, its actual mixed intertwiner nevertheless pays the residual pairing by $C_N/R$, without a position moment.
 
-The distinction matters. The exact band isometry in the preceding [compatible-range attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current) uses a sharp input-band Gram. No radial weighted bound for that particular inverse is claimed here. Instead, the present inverse acts on the full physical input space, with smooth energy buffers. Its canonical output leg is nearly isometric on the interior band; an explicitly identified auxiliary physical leg makes the completion exactly isometric. The auxiliary leg is a bookkeeping dilation, not a new canonical reduction of the original physical dynamics.
+The distinction matters. The exact band isometry in the preceding [compatible-range attempt](https://github.com/TheorySwampland/research-atlas-cache/tree/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current) uses a sharp input-band Gram. No radial weighted bound for that particular inverse is claimed here. Instead, the present inverse acts on the full physical input space, with smooth energy buffers. Its canonical output leg is nearly isometric on the interior band; an explicitly identified auxiliary physical leg makes the completion exactly isometric. The auxiliary leg is a bookkeeping dilation, not a new canonical reduction of the original physical dynamics.
 
-All source inputs are pinned to [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The full-root map used for the stronger weighted-module conclusions below is exactly the one in [stopped-physical-range-current.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-physical-range-current.md), including its actual universal auxiliary refinement when present. It is not silently identified with a different forest map or with the preceding graph-gated coefficient. Every inherited connection entry remains in its original order.
+All source inputs are pinned to [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The full-root map used for the stronger weighted-module conclusions below is exactly the one in [stopped-physical-range-current.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-physical-range-current.md), including its actual universal auxiliary refinement when present. It is not silently identified with a different forest map or with the preceding graph-gated coefficient. Every inherited connection entry remains in its original order.
 
 ## 1. Actual source inputs and weighted notation
 
@@ -38,7 +38,7 @@ $$
 
 A bounded extension of this expression is meant. Adjoints retain the same order by replacing $p$ by $-p-s$. Products add orders. Larger orders imply smaller orders, with the corresponding power of $R^{-1}$. Constants may depend on rank and the chosen smooth filters; no rank-uniform estimate is implicit.
 
-For smooth compact physical energy filters $a,b$, the pinned [physical range theorem, equations (6)--(7)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-physical-range-current.md#weighted-operator-accounting) supplies
+For smooth compact physical energy filters $a,b$, the pinned [physical range theorem, equations (6)--(7)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-physical-range-current.md#weighted-operator-accounting) supplies
 
 $$
 F,F^*,a,b,Q_\alpha b\in\mathcal R_0,\qquad
@@ -53,7 +53,7 @@ $$
 
 These are analytic source inputs. In particular the last assertion is a two-sided filtered compression, not a statement that $B_\alpha F$ has order $5/2$. The complete correction includes the common-band diagonals and inherited mixed kernels.
 
-The original [recursive source theorem, equations (4), (11)--(14)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/recursive-eigenstate-source.md) gives the critical weighted connection and radius-transport bounds. The stronger smooth-module statements in (4) come from the ordered full-root construction; they are not inferred from a point-multiplet source alone.
+The original [recursive source theorem, equations (4), (11)--(14)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/recursive-eigenstate-source.md) gives the critical weighted connection and radius-transport bounds. The stronger smooth-module statements in (4) come from the ordered full-root construction; they are not inferred from a point-multiplet source alone.
 
 The finite-commutator Gram theorem in Sections 2--4 needs only the actual gated radius geometry, smooth filters, and a positive unweighted Gram lower bound. Thus that part also applies to the preceding original forest. If one uses only its all-form capture with order $1/2$, the later conclusion $N-I\in\mathcal R_{3/2}$ must be replaced by order $1/2$. The stronger tangential statements below use the full inputs (4).
 
@@ -129,7 +129,7 @@ $$
 \tag{10}
 $$
 
-on each exterior kernel, with equality of the radii on the retained core. This is [adaptive-forest-frame.md, equations (17)--(20)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/adaptive-forest-frame.md#total-radius-under-a-split).
+on each exterior kernel, with equality of the radii on the retained core. This is [adaptive-forest-frame.md, equations (17)--(20)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/adaptive-forest-frame.md#total-radius-under-a-split).
 
 For one local analysis $G$, the kernel of its mixed commutator
 $\Omega_{\rm out}G-G\Omega_{\rm in}$ is multiplied by
@@ -578,7 +578,7 @@ It is specific to this complete radial Clifford contraction. It is not a claim f
 
 ### 7.1 The primitive really intertwines the retained fermions
 
-The exact source slice, including its fermions, is required here. [block-line-projection.md, equations (8)--(16)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/block-line-projection.md#exact-slice) writes $X=b+t$, $t_e=0$, with the orthogonal fast/slow color Clifford variables $\theta_f,\theta_s$. Its unitary pullback includes the scalar half-density and the actual gauge-equivariant fermion representation. The principal sliced charge contains both the missing fast momentum and the slow derivative correction. Taking its commutator with $(|b|^2+|t|^2)/2$ cancels those two extra terms exactly.
+The exact source slice, including its fermions, is required here. [block-line-projection.md, equations (8)--(16)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/block-line-projection.md#exact-slice) writes $X=b+t$, $t_e=0$, with the orthogonal fast/slow color Clifford variables $\theta_f,\theta_s$. Its unitary pullback includes the scalar half-density and the actual gauge-equivariant fermion representation. The principal sliced charge contains both the missing fast momentum and the slow derivative correction. Taking its commutator with $(|b|^2+|t|^2)/2$ cancels those two extra terms exactly.
 
 Indeed, in the notation of that source, $K_i=\operatorname{ad}(b_i)|_{\mathfrak n}$ is skew-adjoint, $w_A=-K_e^{-1}n_A$, and invariance of the trace bracket gives
 
@@ -600,9 +600,9 @@ $$
 
 The formula holds for each original charge label: the exact slice coefficients are linear in its spinor label, and no chart-dependent charge is substituted.
 
-The actual common section is $J_{\rm fast}\eta=\chi_{\rm fast}\eta$ in the fast/slow fermion tensor decomposition. Its even fast parity is proved in [recursive-common-frame.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/recursive-common-frame.md#single-block-input-and-parity) and retained by [common-fast-band.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/common-fast-band.md). Thus its contraction intertwines the retained odd Clifford variables with their original grading. The scalar gates, phase, collar, and common spectral cutoff do not alter this identity.
+The actual common section is $J_{\rm fast}\eta=\chi_{\rm fast}\eta$ in the fast/slow fermion tensor decomposition. Its even fast parity is proved in [recursive-common-frame.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/recursive-common-frame.md#single-block-input-and-parity) and retained by [common-fast-band.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/common-fast-band.md). Thus its contraction intertwines the retained odd Clifford variables with their original grading. The scalar gates, phase, collar, and common spectral cutoff do not alter this identity.
 
-For the actual local extraction in [ancestor-adapted-frame.md, equation (13)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/ancestor-adapted-frame.md#fast-extraction-and-collar), the exterior error is exactly the contraction of
+For the actual local extraction in [ancestor-adapted-frame.md, equation (13)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/ancestor-adapted-frame.md#fast-extraction-and-collar), the exterior error is exactly the contraction of
 $-Y_{\rm fast,\alpha}(t)$ on the original gate $|t|\le2$. The core error is zero, and unchanged spectators pass through by even parity. Hence
 
 $$
@@ -630,7 +630,7 @@ C_\alpha:=i[H,Y_\alpha]=Q_\alpha-3M_\alpha .
 \tag{46}
 $$
 
-The identity and its normalization are pinned to [stopped-soft-current-cancellation.md, equations (8) and (11)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), and the signed charge-form extension is the one in [physical-charge-form-envelope.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-charge-form-envelope.md). Summing that form estimate over the finite rank budget gives, on the whole actual canonical family as well,
+The identity and its normalization are pinned to [stopped-soft-current-cancellation.md, equations (8) and (11)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), and the signed charge-form extension is the one in [physical-charge-form-envelope.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-charge-form-envelope.md). Summing that form estimate over the finite rank budget gives, on the whole actual canonical family as well,
 
 $$
 |C_\alpha[u,v]|

@@ -18,7 +18,7 @@ The new verifier performs these same hash checks itself. It recomputes, rather t
 
 The preceding analytic [dual square-completion proof](fiber-dual-force.md) is used with its full positive infinite tail. Its reference sequence is not assumed to be a probability measure. No real-equilibrium density bound is imposed on arbitrary trial measures.
 
-The original index and exact contour framework are read-only inputs from [source batch 58](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-adaptive-signed-cycle-58.md). The new first-harmonic direction, its Jacobian, variance remainder, Haar distortion, polynomial majorant and finite-rank transfer are derived in [projected-contour.md](projected-contour.md). In particular, the old full-force small-step theorem is not applied unchanged to a different direction.
+The original index and exact contour framework are read-only inputs from [source batch 58](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-adaptive-signed-cycle-58.md). The new first-harmonic direction, its Jacobian, variance remainder, Haar distortion, polynomial majorant and finite-rank transfer are derived in [projected-contour.md](projected-contour.md). In particular, the old full-force small-step theorem is not applied unchanged to a different direction.
 
 ## Physical boundary
 

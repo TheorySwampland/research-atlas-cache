@@ -1,6 +1,6 @@
 # 一次固定正质量的跨格配准
 
-ising-04，Lacia。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用[条件熵 (1)–(4)](entropy.md)、原 t13s [局部可积误差恢复 (1)](../../20261211-tangent-uniqueness/transport/rigidity.md)、[轴向规范](../../20261211-tangent-uniqueness/rigidity/inverse.md)及[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选输入。只用固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。两次取样的单向参考律用上页的有场辅助模型，不在有场模型上重述 C。
+ising-04，Lacia。目标为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用[条件熵 (1)–(4)](entropy.md)、原 t13s [局部可积误差恢复 (1)](../../20261211-tangent-uniqueness/transport/rigidity.md)、[轴向规范](../../20261211-tangent-uniqueness/rigidity/inverse.md)及[量词换算](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选输入。只用固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。两次取样的单向参考律用上页的有场辅助模型，不在有场模型上重述 C。
 
 ## 有限窗的确切极限
 

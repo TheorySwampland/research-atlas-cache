@@ -7,9 +7,9 @@ For the actual native BFSS operator, small Euclidean volume gives an exponential
 Applied to the complete rotated four-unitary family of source batch 100, this controls its **entire wider neighborhood**, rather than only a buffered interior: the squared observation norm on \([0,1]\) is at most \(4e^{-(N^2-1)/8}\) for all sufficiently large ranks. Every candidate finite-mass exact point state lies in that window eventually. The original existence problem remains unresolved because the complement is not controlled.
 
 All source inputs are read-only and pinned at
-[104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/commit/104716666422a5bb310d009b335baf713fea58a5).
+[104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/commit/104716666422a5bb310d009b335baf713fea58a5).
 The full-volume family estimate is inherited from
-[core-fiber-family-source.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-fiber-family-source.md).
+[core-fiber-family-source.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-fiber-family-source.md).
 The observation theorem below is a new derivation.
 
 ## Operator and theorem
@@ -22,7 +22,7 @@ L_N=-h^2\Delta+V_N(y)\ge0,\qquad V_N=2U+2\Phi,
 \]
 
 Thus \(V_N(y)\ge-8\sqrt2|y|\,I\). The operator and bound are those of the source
-[actual physical bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md).
+[actual physical bridge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md).
 Let \(\Pi_E=\mathbf1_{[0,E]}(L_N)\), where \(E\ge0\).
 
 **Theorem.** For every measurable \(S\subset B_D(R)\), every \(s>0\), and

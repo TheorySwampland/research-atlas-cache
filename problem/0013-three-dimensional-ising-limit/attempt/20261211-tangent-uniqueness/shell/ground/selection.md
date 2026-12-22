@@ -6,7 +6,7 @@
 
 下列各项等价，其中第二、三项都只在各自一条实际切线的半径一测量。
 
-1. [完整 Comparator C](../../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+1. [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 2. 每条实际切线都满足
 $$
       \boxed{\quad

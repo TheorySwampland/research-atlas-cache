@@ -163,7 +163,7 @@ $L_R$ 用两盒联合，$L_{i,R}$ 用各自盒。公式是熵相对同协方差�
 [scale]: ../../20261211-critical-magnetic-path/paper/scale.tex
 [DSS]: https://arxiv.org/abs/2107.09243
 [mmse]: https://arxiv.org/abs/cs/0412108
-[cut]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/connected-matching-cut.md
-[transfer]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/sparse-noisy-field.md
-[equiv]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/gaussian-sparse-pair-limit.md
-[prior]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/overlap-contact.md
+[cut]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/connected-matching-cut.md
+[transfer]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/sparse-noisy-field.md
+[equiv]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/gaussian-sparse-pair-limit.md
+[prior]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/overlap-contact.md

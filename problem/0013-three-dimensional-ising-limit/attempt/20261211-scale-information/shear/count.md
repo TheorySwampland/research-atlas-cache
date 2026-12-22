@@ -41,7 +41,7 @@ $$
 
 采用 [10 的首次退出 (1)](../../20261211-ising-c4-10-replica-coupling/hinge/exit.md) 及其 07 端上游，包括局部长度、固定点单射和停留段的条件。只用其特例，若所有实际磁切线都有尺度律，则非固定集为空，故完整 C 成立。于是下列三条等价。
 
-1. [题定的完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 成立。
+1. [题定的完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 成立。
 2. 每对所列 $f,g$ 都有 $e_R(f,g)\to0$。
 3. 每对所列 $f,g$ 及每个正有理 $\epsilon$ 都有 $\sup_{L\ge1} A_{f,g,\epsilon}(L)<\infty$。
 

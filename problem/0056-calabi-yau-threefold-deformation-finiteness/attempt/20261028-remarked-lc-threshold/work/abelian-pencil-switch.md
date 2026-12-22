@@ -68,7 +68,7 @@ vertical prime**, not merely the existence of two numerical null rays.
 ## 2. The inherited canonical-cover theorem
 
 We use the complete argument in the reference's
-[quotient-zero-contraction.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/quotient-zero-contraction.md).
+[quotient-zero-contraction.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-deformation-finiteness/work/quotient-zero-contraction.md).
 Its primary input is
 [Oguiso–Sakurai, *Calabi–Yau threefolds of quotient type*, §3, immediately
 before Theorem (3.6)](https://arxiv.org/pdf/math/9909175#page=27):

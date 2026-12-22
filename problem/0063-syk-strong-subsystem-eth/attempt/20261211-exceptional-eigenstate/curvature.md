@@ -43,7 +43,7 @@ $$
 
 ## 转移频率的逐行极限
 
-使用[旧单元的固定时刻动力学证明](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/dynamical-limit.md)。需要的输入是对每个固定实 $t$ 和 $s=4,8$，
+使用[旧单元的固定时刻动力学证明](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/dynamical-limit.md)。需要的输入是对每个固定实 $t$ 和 $s=4,8$，
 
 $$
  U_t=e^{it\sqrt N H},\qquad

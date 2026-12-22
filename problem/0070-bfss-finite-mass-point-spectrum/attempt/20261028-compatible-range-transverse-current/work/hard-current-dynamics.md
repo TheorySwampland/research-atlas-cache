@@ -14,7 +14,7 @@ Every fixed bounded-rank leaf set was already removable from the massive current
 ## The original normal form and the exact compact-soft correction
 
 Fix a child rank $n$. The source
-[rank-four-regularized-square.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md), equations (19)--(22), proves
+[rank-four-regularized-square.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md), equations (19)--(22), proves
 
 $$
 M_{n,\alpha}=i[Q_{n,\alpha},D_{n,\alpha}]+R_{n,\alpha}.
@@ -37,7 +37,7 @@ Retain the actual compact-response projection
 $P=P_{n,\tau}$, $C=I-P$, $0\le\tau\le1/2$, and the original intrinsic radius
 $R_n^{\rm ext}\ge1$. This radius is not the remainder in (1).
 The pinned
-[soft-current cancellation theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (12)--(17), gives
+[soft-current cancellation theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (12)--(17), gives
 
 $$
 \begin{split}
@@ -261,7 +261,7 @@ These are self-adjoint and strongly commute. To see the strong assertion, on the
 $\mathcal A_\alpha=\sqrt{H_{\rm tot}}\,K_\alpha$ with
 $K_\alpha=T_\alpha H_{\rm tot}^{-1/2}\mathsf R_\alpha$.
 The $K_\alpha$ are bounded commuting self-adjoint involutions, because the left and right Clifford anticommutation signs cancel. They commute with the Hamiltonian spectral calculus. At zero, every $\mathcal A_\alpha$ vanishes. This is the same joint polarization algebra as in
-[the quadratic Ward theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/point-quadratic-ward-resonance.md), equations (14)--(15).
+[the quadratic Ward theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/point-quadratic-ward-resonance.md), equations (14)--(15).
 
 The source (10) is equivalently
 $(\mathcal A_\alpha-q)u=f_\alpha\Gamma_\alpha$.

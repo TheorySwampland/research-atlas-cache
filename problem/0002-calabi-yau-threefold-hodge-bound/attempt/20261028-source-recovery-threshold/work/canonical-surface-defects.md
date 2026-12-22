@@ -364,11 +364,11 @@ new global Hodge/birational boundedness or deformation-finiteness statement.
 
 ## Sources and audit trail
 
-1. Pinned reference `ACACIA0047/calabi-yau-threefold` at
+1. Pinned reference `TheorySwampland/calabi-yau-threefold` at
    `535f63be490220aa2c32d32dcb444323f30d7892`,
    `research/calabi-yau-threefold-hodge-bounds/work/all-chern-canonical-section-normality.md`,
    blob `4a74010a70ef6b9135bb7a54a13a82ba43cdf442`:
-   [exact theorem and proof](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/all-chern-canonical-section-normality.md).
+   [exact theorem and proof](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/all-chern-canonical-section-normality.md).
    Its pending-review status and conductor dependency are retained above.
 2. Same pin,
    `research/calabi-yau-threefold-hodge-bounds/work/nef-big-conductor-normality.md`,

@@ -25,7 +25,7 @@ and quadratic target are exactly
 
 This is the full target quotient, with every Cartan relation.
 The source has no relations. These identifications follow from
-the original [full body presentation](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md),
+the original [full body presentation](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md),
 and are the same ones used in the preceding
 [scalar plane theorem](../../20261028-pfaffian-four-shadow/work/scalar-four-shadow.md).
 

@@ -39,7 +39,7 @@
 \[
                          p_{ef}^{a,d}\le T(s_L s_R+\alpha).           \tag{3}
 \]
-这一步保住了每个门自己的局部避免费用。对固定内半径，两盒中心间距及远端距离趋于无穷时，Panis 定理 2.5 使中间磁源加真空的 \(\alpha\to0\)。可先选固定盒，再取足够大的自由宿主作耗尽。在剩余平方边际上，近邻两根的独立有源 IIC 在并图中几乎必然相通。先扩大局部见证盒，再送其远端，可使 \(s_L,s_R\) 都小。稀有事件要取得乘法精度时，还须与 \(s_L s_R\) 比较实际混合误差。[Panis，定理 2.5](https://arxiv.org/html/2406.15243v2#S2.SS1) · [近根并图的一端性](https://github.com/ACACIA0047/ising-model-cache/blob/d0c8d2b8045ff4c611af87843ea61215afc480b7/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)
+这一步保住了每个门自己的局部避免费用。对固定内半径，两盒中心间距及远端距离趋于无穷时，Panis 定理 2.5 使中间磁源加真空的 \(\alpha\to0\)。可先选固定盒，再取足够大的自由宿主作耗尽。在剩余平方边际上，近邻两根的独立有源 IIC 在并图中几乎必然相通。先扩大局部见证盒，再送其远端，可使 \(s_L,s_R\) 都小。稀有事件要取得乘法精度时，还须与 \(s_L s_R\) 比较实际混合误差。[Panis，定理 2.5](https://arxiv.org/html/2406.15243v2#S2.SS1) · [近根并图的一端性](https://github.com/TheorySwampland/ising-model-cache/blob/d0c8d2b8045ff4c611af87843ea61215afc480b7/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)
 
 还可保留中间那一份**真实单色电流**在两端的全部依赖。在三个互相独立的原图电流 \(n^{au}_1,n^{vw}_2,n^{zd}_3\) 上，令 \(A_v\) 表示前两色在 \(B_v\) 未接通 \(u,v\)，\(A_w\) 表示后两色在 \(B_w\) 未接通 \(w,z\)。若一份普通无源电流在两盒的联合限制相对于两份独立边际的密度上界为 \(\rho\)，则
 \[

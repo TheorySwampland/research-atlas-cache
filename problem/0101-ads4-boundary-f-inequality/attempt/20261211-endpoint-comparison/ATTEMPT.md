@@ -10,7 +10,7 @@
 ## 依据
 
 * [题面与查重](source.md)记录 2026-12-12 UTC 核对的原始来源、版本与覆盖边界。
-* [旧稿](https://github.com/ACACIA0047/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/output/proof.md)的第 17–25、47–53、123–127 行共用了同一个熵常数。固定算符与迹的 Gibbs 等式和固定块权重的相对熵抵消成立。要把它们用于原题，须先控制流的区域态在去正则与红外极限中的熵、开放角核的归一化、有限墙面和视界项。
+* [旧稿](https://github.com/TheorySwampland/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/output/proof.md)的第 17–25、47–53、123–127 行共用了同一个熵常数。固定算符与迹的 Gibbs 等式和固定块权重的相对熵抵消成立。要把它们用于原题，须先控制流的区域态在去正则与红外极限中的熵、开放角核的归一化、有限墙面和视界项。
 * 复用同仓同单元 `work/entropic-bridge.md`、`work/entropic-uv.md`、`work/infrared-locality.md`、`work/localized-entropy-deficit.md`、`work/endpoint-charge-theorem.md`，并核阅 t16p 的 `sidecar/ads-boundary-endpoint/en/wall.tex`（初读 blob `a8eaada0`）。平直流与静态墙的已有公式不作为新的全称输入。
 * [登记](https://github.com/ACACIA0047/research-task/blob/063f64aef832494a4da23541ce842b4fe9bf62ee/problem/ads4-boundary-f-101/status.toml)的 Proof 是待检验的旧判断。没有从逻辑缺口推出物理反例。
 

@@ -46,7 +46,7 @@
 \]
 末式先在圆盘上变换径向变量，两上限之间的积分由 \(K(r)\le C/r\) 趋零。因此 \(K(r)=M_\infty/(2\pi r)\)，且系数非零，因为其单位立方体积分为 \(d_*>0\)。这一步只需两点径向性与格层尾界，省去了质量谱表示。\(L_c=2M_\infty\) 与此前的归一相同。[层差极限、格尾及切面系数](fixed-shift-spectrum.md)
 
-取同一列的磁场律聚点，盒归一化的二点因此是无接触 Coulomb 核。原仓的 Coulomb 引理此时给 \(\kappa_4(F_{h_1},F_{h_2},F_{h_3},F_{h_4})\to0\) 对所有固定光滑紧支测试成立。该引理以反射正性的 Laplacian 零向量、分离四点的实解析性和 Ising 的最小配对上界消去奇点。这里采用它的四点部分以及原磁矩的子列紧性。由于同一协方差条件对任意如此取出的聚点成立，结论适用于整条选定的正分支。[Coulomb 引理 (30)–(32)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md) · [原磁矩的紧性](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md)
+取同一列的磁场律聚点，盒归一化的二点因此是无接触 Coulomb 核。原仓的 Coulomb 引理此时给 \(\kappa_4(F_{h_1},F_{h_2},F_{h_3},F_{h_4})\to0\) 对所有固定光滑紧支测试成立。该引理以反射正性的 Laplacian 零向量、分离四点的实解析性和 Ising 的最小配对上界消去奇点。这里采用它的四点部分以及原磁矩的子列紧性。由于同一协方差条件对任意如此取出的聚点成立，结论适用于整条选定的正分支。[Coulomb 引理 (30)–(32)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md) · [原磁矩的紧性](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/compactness-route.md)
 
 ## 保留一个未平滑的自旋
 

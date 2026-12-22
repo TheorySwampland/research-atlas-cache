@@ -47,5 +47,5 @@ Summing all nonnegative visit orders gives an unnormalized contracted diagram as
 \]
 in the unrestricted anchored sum. The same coefficient holds for an interior anchor as above. The term with \(\pi=\sigma\) already contributes \(B_D^k\) for every fixed \(\pi\). This identifies precisely which combinatorial factor is saved by keeping visitation order, and why that calculation by itself leaves the return bubble. The physical ordered-backbone moment is bounded above by these chains after the two actual source normalizations; removing the history-dependent deleted-domain restrictions to obtain those chains is a separate inequality. An exact coefficient or distributional limit for the physical number of meetings would require control of that inequality.
 
-[BUB]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
+[BUB]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
 [GRAD]: https://www.ihes.fr/~duminil/publi/20194dising.pdf#page=29

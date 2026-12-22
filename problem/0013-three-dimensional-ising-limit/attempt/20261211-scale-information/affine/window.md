@@ -22,7 +22,7 @@ $$
 
 特别地，$d=1$ 时，任给一枚窗，只要对某个 $c$ 这枚窗的极限有原子，便得到 $X$ 的尺度律，维数为 $c$。对于 $d=0,c\ne0$，由非零协方差，必在第二行。两点无需事先选定。
 
-若全体实际切线均无一例外地满足第一行，允许逐条选择 $c$、精度、窗、输入，且 $d=1$，则在 [07 端排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md) 及上游条件下即得 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。反向只须全正实格距的极限换元。关于正实格距、全部混合矩及任意确定正单位下的非零弱极限的最后转换，见[量词复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。
+若全体实际切线均无一例外地满足第一行，允许逐条选择 $c$、精度、窗、输入，且 $d=1$，则在 [07 端排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md) 及上游条件下即得 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。反向只须全正实格距的极限换元。关于正实格距、全部混合矩及任意确定正单位下的非零弱极限的最后转换，见[量词复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。
 
 ## 输入和局部估计
 

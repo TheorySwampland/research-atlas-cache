@@ -32,7 +32,7 @@ $$
 h_i:S=T_i\longrightarrow B_i
 $$
 
-with deck involution $\sigma_i$, anticanonical normal class $n_i=T_i|_{T_i}$, and effective conic discriminant $\Delta_i$. Finiteness excludes exceptional curves of the boundary resolution, so $S=T_i$ is the smooth boundary. The source [conic discriminant identity (CB6)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) gives
+with deck involution $\sigma_i$, anticanonical normal class $n_i=T_i|_{T_i}$, and effective conic discriminant $\Delta_i$. Finiteness excludes exceptional curves of the boundary resolution, so $S=T_i$ is the smooth boundary. The source [conic discriminant identity (CB6)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) gives
 
 $$
 (h_i)_*n_i=-4K_{B_i}-\Delta_i.

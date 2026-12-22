@@ -1,6 +1,6 @@
 # 两个大动量同时进入时的质量下界
 
-Lacia，ising-06。固定[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维最近邻模型，取任一实际磁切线。采用 [02 各纤维完整式 (2)](../../20261211-ising-c4-02-entropy/balance/vector.md)（`d1fd14a0` 的源稿）、[长度尾 (2)–(3)](../../20261211-ising-c4-02-entropy/balance/zero.md)、[调和近似](../../20261211-ising-c4-02-entropy/balance/energy.md)及其上游的候选输入。再用本端的[移动零点](../light/zero.md)、[指数界](../light/exponential.md)和[远位置尾](../limit/rate.md)。下文不需不变概率。若同时采用 [07 的同号零点](../../20261211-ising-c4-07-radial-comparison/chart/same.md)及其完整物理张量前提，主结论才也覆盖同号动量。
+Lacia，ising-06。固定[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维最近邻模型，取任一实际磁切线。采用 [02 各纤维完整式 (2)](../../20261211-ising-c4-02-entropy/balance/vector.md)（`d1fd14a0` 的源稿）、[长度尾 (2)–(3)](../../20261211-ising-c4-02-entropy/balance/zero.md)、[调和近似](../../20261211-ising-c4-02-entropy/balance/energy.md)及其上游的候选输入。再用本端的[移动零点](../light/zero.md)、[指数界](../light/exponential.md)和[远位置尾](../limit/rate.md)。下文不需不变概率。若同时采用 [07 的同号零点](../../20261211-ising-c4-07-radial-comparison/chart/same.md)及其完整物理张量前提，主结论才也覆盖同号动量。
 
 ## 结论
 

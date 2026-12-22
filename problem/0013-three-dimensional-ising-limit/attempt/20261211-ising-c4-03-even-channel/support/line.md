@@ -1,6 +1,6 @@
 # 单条正格点射线的原格检验
 
-ising-03，Lacia。版本 1，2026-12-12 UTC。固定[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维各向同性最近邻、单位耦合、精确临界、零场、无限体积自由态。使用[正欧氏磁源 (1)](source.md)、[整数格面测试](lattice.md)、t16w [磁格点二点与切线](../../20261211-conformal-locality/field/base.md)及其候选上游。此处的“正”指每个单自旋的系数为正。射线的原格随机变量仍有正负两个方向。
+ising-03，Lacia。版本 1，2026-12-12 UTC。固定[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维各向同性最近邻、单位耦合、精确临界、零场、无限体积自由态。使用[正欧氏磁源 (1)](source.md)、[整数格面测试](lattice.md)、t16w [磁格点二点与切线](../../20261211-conformal-locality/field/base.md)及其候选上游。此处的“正”指每个单自旋的系数为正。射线的原格随机变量仍有正负两个方向。
 
 ## 正输入
 

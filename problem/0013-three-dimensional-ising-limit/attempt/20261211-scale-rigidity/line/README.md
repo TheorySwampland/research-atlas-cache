@@ -1,6 +1,6 @@
 # 线源与全律比较的入口
 
-固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。$X$ 为一枚实际切线，按给定探针的真实方差取单位。可任意换正单位，但共同尺度比较时恢复同一单位。$K_X$ 为二点，$g_X=\sqrt{K_X}$ 用 t16v [严格滑动区间](../../20261211-tangent-uniqueness/rigidity/upper.md)的 $1/2<\alpha\le\beta<3/4$。[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)未闭合。各条均为候选数学推导，文内给出所用前提；上游按需复核，尚未完成独立通审。下表中的等价性都按附带的上游输入使用。
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。$X$ 为一枚实际切线，按给定探针的真实方差取单位。可任意换正单位，但共同尺度比较时恢复同一单位。$K_X$ 为二点，$g_X=\sqrt{K_X}$ 用 t16v [严格滑动区间](../../20261211-tangent-uniqueness/rigidity/upper.md)的 $1/2<\alpha\le\beta<3/4$。[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)未闭合。各条均为候选数学推导，文内给出所用前提；上游按需复核，尚未完成独立通审。下表中的等价性都按附带的上游输入使用。
 
 ## 可单独引用的结果
 

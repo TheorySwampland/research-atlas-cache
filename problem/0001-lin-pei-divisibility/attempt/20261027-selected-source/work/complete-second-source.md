@@ -8,7 +8,7 @@ This is a scalar evaluation of a specified part of the unchanged source. It does
 
 ## 1. The entire original coefficient
 
-Put \(h=nm\), \(N=2h\), \(\epsilon=(-1)^h\), \(H=P^+_h\), and \(H^-=P^-_h\). Keep the original invariant-form dual bases \(u_i,v^i\), the original one-dual scalar \(c\), and the neutral reflection \(r\). The complete [exterior norm source](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-exterior-norm-return.md#actual-complete-mode-carrier) uses the actual block
+Put \(h=nm\), \(N=2h\), \(\epsilon=(-1)^h\), \(H=P^+_h\), and \(H^-=P^-_h\). Keep the original invariant-form dual bases \(u_i,v^i\), the original one-dual scalar \(c\), and the neutral reflection \(r\). The complete [exterior norm source](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-exterior-norm-return.md#actual-complete-mode-carrier) uses the actual block
 
 \[
 (K_{a,i})_{jk}=\epsilon(v^j)_{N-a+i-1}(u_k)_{a-i-1}\big|_{U_a}

@@ -7,7 +7,7 @@
 \]
 特别是双侧可比的 $r^{-3/2}(\log r)^\alpha$ 原两点包络强制 $\alpha\ge17/78=0.2179487\ldots$。
 
-**原出口及预选内胞。** 在格胞内积 $\langle v,w\rangle_n=R^{-3}\sum_xv_x w_x$ 下，原协方差 $A=G/u_R$、同格参照 $B=F(\mathcal L)/u_R$。沿用原反射出口的同一 $a=1+J\sqrt\eta$、$b=1+J\eta$ 及 $\lambda=u_l/u_R\asymp\epsilon_0/b$，$a\ge b\ge1$。$I$ 是稀格上半宽 $l$ 的内胞之并，集中于 $Q_{R/30}$ 内，每胞的内源 $f\ge0$ 在远离胞边的中心平台上可取支持在 $Q_{l/8}$，按格胞内积总量一。缩小固定比例只改 $\|f\|_\infty\le C/\lambda$ 和原方差 $\langle f,Af\rangle_n\le C$ 的常数。首次从 $I$ 出来的折叠出口落于 $P=Q_{2R}\setminus I$，其可逐站上盖于 $C a\,\mathbf1_P$，适用于每份确定删域。因而当 $g\ge0$ 是固定外球的有界源，对任何以下非均匀真实清除仍有 $\mathcal A(f,g)\le Ca\langle\mathbf1_P,\mathcal A g\rangle_n$。这一步只用预选出口与删域单调；真实的钟可以在 $I$ 及外源位置运行。[原反射出口 (6)–(8)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/reflected-source-escape-rate.md) · [分撒内胞、确定钟区源及保留根 (7)–(10)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/graded-separator-absorption.md)
+**原出口及预选内胞。** 在格胞内积 $\langle v,w\rangle_n=R^{-3}\sum_xv_x w_x$ 下，原协方差 $A=G/u_R$、同格参照 $B=F(\mathcal L)/u_R$。沿用原反射出口的同一 $a=1+J\sqrt\eta$、$b=1+J\eta$ 及 $\lambda=u_l/u_R\asymp\epsilon_0/b$，$a\ge b\ge1$。$I$ 是稀格上半宽 $l$ 的内胞之并，集中于 $Q_{R/30}$ 内，每胞的内源 $f\ge0$ 在远离胞边的中心平台上可取支持在 $Q_{l/8}$，按格胞内积总量一。缩小固定比例只改 $\|f\|_\infty\le C/\lambda$ 和原方差 $\langle f,Af\rangle_n\le C$ 的常数。首次从 $I$ 出来的折叠出口落于 $P=Q_{2R}\setminus I$，其可逐站上盖于 $C a\,\mathbf1_P$，适用于每份确定删域。因而当 $g\ge0$ 是固定外球的有界源，对任何以下非均匀真实清除仍有 $\mathcal A(f,g)\le Ca\langle\mathbf1_P,\mathcal A g\rangle_n$。这一步只用预选出口与删域单调；真实的钟可以在 $I$ 及外源位置运行。[原反射出口 (6)–(8)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/reflected-source-escape-rate.md) · [分撒内胞、确定钟区源及保留根 (7)–(10)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/graded-separator-absorption.md)
 
 **钟的逐点设计。** 选固定 $s_0$ 足够大、$\varepsilon>0$ 足够小和 $T\ge2s_0$。$D_k$ 是最终剂量的对角矩阵，在 $K=Q_{6R}$ 外为零。在 $K$ 令 $j_x=1/k_x$，
 \[
@@ -24,7 +24,7 @@
 \[
  \|D_k (Q_K+D_k)^{-1}w\|_\infty\le2\|w\|_\infty.                      \tag{3}
 \]
-同一上解在原库只用一枚宏观光滑泡；此处的缩胞高度 $\lambda$ 和直径 $l$ 恰好使其精度仍有统一上界。[原非均匀钟的逆率上解与迹过程比较，在式 (7) 的证明内](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/short-root-shell-return.md) · [谱表示、$F(l^{-2})\asymp u_l$、同格 ridge 的幂精度](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)
+同一上解在原库只用一枚宏观光滑泡；此处的缩胞高度 $\lambda$ 和直径 $l$ 恰好使其精度仍有统一上界。[原非均匀钟的逆率上解与迹过程比较，在式 (7) 的证明内](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/short-root-shell-return.md) · [谱表示、$F(l^{-2})\asymp u_l$、同格 ridge 的幂精度](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)
 
 **真实平方跳的误差至多正比于剂量平方。** 以 $C_0=D_k/T$ 为相对钟率，$0\le C_0\le I$，$K$ 外补零。$A_t=(I+tA C_0)^{-1}A$ 为同格原确定 ridge，$M_t$ 是双真空时钟清除的随机余图磁算子，$\mathcal A=E M_T$。所有算子只需作用于固定倍数工作盒。对每一枚确定源 $w$ 置
 \[
@@ -38,7 +38,7 @@
  (A_T-\mathcal A)(w,w)=\int_0^T E\|C_0^{1/2}Y_t\|_{2,n}^2dt
                   \le C T^2\Xi.                                      \tag{4}
 \]
-这一步对 $C_0$ 的最小正本征值没有依赖。[非均匀钟下的插值漂移、正误差积分、统一平方跳，式 (3) 和 (7) 后](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/short-root-shell-return.md) · [冻结终端原正恒等式 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-free-tangent/work/bulk-mask-increment.md) · [同图正核及逐壳平方预算](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/magnetic-shell-noise.md)
+这一步对 $C_0$ 的最小正本征值没有依赖。[非均匀钟下的插值漂移、正误差积分、统一平方跳，式 (3) 和 (7) 后](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/short-root-shell-return.md) · [冻结终端原正恒等式 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-free-tangent/work/bulk-mask-increment.md) · [同图正核及逐壳平方预算](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/magnetic-shell-noise.md)
 
 由 (3)，$P$ 上的参照外源势至多 $C/T$。对 $\mathbf1_P,g$ 用 (4) 和正误差的半定 Cauchy，可得
 \[
@@ -55,7 +55,7 @@
 \[
                          \mathcal A(f,\mathbf1_I)\ge c\lambda.        \tag{6}
 \]
-[真实留胞六面比较及原磁量，式 (9)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/graded-separator-absorption.md) · [完整源根任意站的一访换源等式，式 (5) 的证明](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/short-root-shell-return.md)
+[真实留胞六面比较及原磁量，式 (9)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/graded-separator-absorption.md) · [完整源根任意站的一访换源等式，式 (5) 的证明](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/short-root-shell-return.md)
 
 **修正外势所受的固定剂量。** 原有限有号源 $v$ 在 $Q_{7R}$ 满足 $Bv=\psi$，在 $I$ 上 $v\le-c$，其正部支撑于固定外球。取 $v'=v+s_0\psi$。因 $D_k\psi=s_0\psi$ 且 $K\subset Q_{7R}$，有 $(B_Tv')|_K=\psi|_K$。$v'$ 范数一致有界，其正部仍由固定外球的有界源 $g$ 支配。对 $v'$ 使用同一个冻结插值时，$D_k B_Tv'=s_0\psi$ 在整格成立（$K$ 外剂量零且 $\psi$ 支撑在 $K$），故仍有 (4)。原二点与同格参照的算子误差及 $\|f\|_{2,n}\le C/\sqrt\lambda$ 给 $|\langle f,A_T v'\rangle_n|\le R^{-\zeta+o(1)}$。再用 $0\preceq A_T-\mathcal A\preceq A$ 及 $\langle f,Af\rangle_n\le C$，得 $|\mathcal A(f,v')|\le CT\sqrt\Xi+R^{-\zeta+o(1)}$。另一方面，(6) 及 $v'\le g-c\mathbf1_I$ 要求 $\mathcal A(f,v')\le \mathcal A(f,g)-c'\lambda$。结合 (5)，
 \[
@@ -65,13 +65,13 @@
 \[
                               \Xi(ab)^3\gtrsim1.                       \tag{7}
 \]
-[外势有限源、符号及移盒扫回](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/graded-separator-absorption.md)
+[外势有限源、符号及移盒扫回](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/graded-separator-absorption.md)
 
-**振幅指数。** 原反射热端上盖给 $a\le1+CL^4J^{7/8}d^{1/8}$、$b\le1+CL^8J^{3/4}d^{1/4}$。两次项均大于一时，(7) 给 $1\lesssim L^{37}J^{39/8}d^{17/8}$。仅 $a$ 的次项大则 $1\lesssim L^{13}J^{21/8}d^{11/8}$，由 $J\gtrsim1$ 可推出 (1) 首式。$a$ 有界时 $b\le a$ 与 $\Xi\lesssim Ld\to0$ 冲突。最后代入原投影 $d\asymp J/B_R\lesssim1/\log R$ 及 $J\asymp W(R)^2$ 即得 (1)。这些不等式尚容许更大的对数振幅及原场的全高斯聚点。[原全尺度比较、平方预算和端口热上盖，式 (9) 后](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/reflected-source-escape-rate.md)
+**振幅指数。** 原反射热端上盖给 $a\le1+CL^4J^{7/8}d^{1/8}$、$b\le1+CL^8J^{3/4}d^{1/4}$。两次项均大于一时，(7) 给 $1\lesssim L^{37}J^{39/8}d^{17/8}$。仅 $a$ 的次项大则 $1\lesssim L^{13}J^{21/8}d^{11/8}$，由 $J\gtrsim1$ 可推出 (1) 首式。$a$ 有界时 $b\le a$ 与 $\Xi\lesssim Ld\to0$ 冲突。最后代入原投影 $d\asymp J/B_R\lesssim1/\log R$ 及 $J\asymp W(R)^2$ 即得 (1)。这些不等式尚容许更大的对数振幅及原场的全高斯聚点。[原全尺度比较、平方预算和端口热上盖，式 (9) 后](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/reflected-source-escape-rate.md)
 
 **确定自由立方出口。** 设 $m_R=\beta_c\sum_{x\in Q_R,y\notin Q_R,\,x\sim y}G^\mathrm{f}_{Q_R}(0,x)$。同一个幂尺度可比假设下，
 \[
                  m_R\gtrsim \Xi^{-1/3}
                         \gtrsim(\log R/L)^{1/3}.                      \tag{8}
 \]
-只取一枚固定比例内胞，其 $\lambda\asymp1$，内源 $f$ 取有界光滑正权。对每个内站在单个平移 $x+Q_R$ 使用普通 Simon–Lieb 出口，不迭代，全部出站位于 $P$。$f$ 有界且出口为平移卷积，统一壳源逐站上盖为 $C m_R\mathbf1_P$。上述 (2)–(6) 全部保持。于是 $c\le Cm_R/T+Cm_RT^2\Xi+CT\sqrt\Xi+R^{-\zeta+o(1)}$。若 $m_R\ge\Xi^{-1/3}$ 已足够，否则 $m_R=R^{o(1)}$，取充分大固定倍数的 $T\asymp\max(1,m_R)$。由于 $\Xi\to0$，该式给 $m_R\gtrsim\Xi^{-1/3}$。此处 $m_R$ 是确定自由立方的物理边界磁量。[原固定立方出口和真实钟控制](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/graded-separator-absorption.md)
+只取一枚固定比例内胞，其 $\lambda\asymp1$，内源 $f$ 取有界光滑正权。对每个内站在单个平移 $x+Q_R$ 使用普通 Simon–Lieb 出口，不迭代，全部出站位于 $P$。$f$ 有界且出口为平移卷积，统一壳源逐站上盖为 $C m_R\mathbf1_P$。上述 (2)–(6) 全部保持。于是 $c\le Cm_R/T+Cm_RT^2\Xi+CT\sqrt\Xi+R^{-\zeta+o(1)}$。若 $m_R\ge\Xi^{-1/3}$ 已足够，否则 $m_R=R^{o(1)}$，取充分大固定倍数的 $T\asymp\max(1,m_R)$。由于 $\Xi\to0$，该式给 $m_R\gtrsim\Xi^{-1/3}$。此处 $m_R$ 是确定自由立方的物理边界磁量。[原固定立方出口和真实钟控制](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/graded-separator-absorption.md)

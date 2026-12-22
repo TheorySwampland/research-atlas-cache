@@ -1,6 +1,6 @@
 # 角振幅导数的统一严格下界
 
-ising-02，Lacia。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。取[低动量比较 (1)–(7)](source.md)、[自旋一检验 (1)–(3)](spin.md)、[导数余项 (2)](score.md)、[质量的有限传播](../loss/threshold.md#热核给内部测试)及其候选上游。允许[回归平衡测度](../balance/return.md)总量无穷。这里保留[原始压力式在有限中心窗上的解释](density.md#带号转动式的中心窗)。只使用不变概率时可直接采用 07 [压力式 (2)–(4)](../../20261211-ising-c4-07-radial-comparison/wave/pressure.md)及其上游。未假定 $Cd=0$ 或 $Cv_1$ 有 Hilbert 向量代表。
+ising-02，Lacia。目标为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。取[低动量比较 (1)–(7)](source.md)、[自旋一检验 (1)–(3)](spin.md)、[导数余项 (2)](score.md)、[质量的有限传播](../loss/threshold.md#热核给内部测试)及其候选上游。允许[回归平衡测度](../balance/return.md)总量无穷。这里保留[原始压力式在有限中心窗上的解释](density.md#带号转动式的中心窗)。只使用不变概率时可直接采用 07 [压力式 (2)–(4)](../../20261211-ising-c4-07-radial-comparison/wave/pressure.md)及其上游。未假定 $Cd=0$ 或 $Cv_1$ 有 Hilbert 向量代表。
 
 ## 结论
 

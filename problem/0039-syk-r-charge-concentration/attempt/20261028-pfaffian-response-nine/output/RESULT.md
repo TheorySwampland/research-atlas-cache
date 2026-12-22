@@ -62,7 +62,7 @@ m_{\mathcal S}:S_2\otimes\mathcal S\longrightarrow\Lambda^{q+3}Z.
 \]
 
 These are the literal maps from the
-[inherited auxiliary-pencil proof](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
+[inherited auxiliary-pencil proof](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
 No independent auxiliary response or freely chosen annihilator replaces
 (1.4).
 

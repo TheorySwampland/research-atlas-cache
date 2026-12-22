@@ -77,7 +77,7 @@ $$
  \mathbb P\big(|C(x)\cap B_{3R}|\ge\delta R^3 g_R\big)\ge c'_d g_R.\tag{6}
 $$
 
-在含完整 $B_{LR}$ 的自由子图，将其与全格作单调耦合。每个 $x\in B_R$ 所属簇在 $B_{3R}$ 损失的点数均值至多 $C R^3 q_R/L$。确实，在全格先用带源单流的奇边骨架，若它出盒，必首抵某个面，首抵后续腿可由镜像端支付。未出盒的路径权在自由盒中只增。每对 $x\in B_R,y\in B_{3R}$ 的二点差故由六个距 $\gtrsim LR$ 的像端二点之和上盖，(1) 给 $C q_R/L$。等价地可直接用[六面自由盒比较](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-fk-geometry/work/free-box-screen.md)。取 $L$ 足够大，Markov 不等式将 (6) 传给子图，门槛与概率常数均折半。
+在含完整 $B_{LR}$ 的自由子图，将其与全格作单调耦合。每个 $x\in B_R$ 所属簇在 $B_{3R}$ 损失的点数均值至多 $C R^3 q_R/L$。确实，在全格先用带源单流的奇边骨架，若它出盒，必首抵某个面，首抵后续腿可由镜像端支付。未出盒的路径权在自由盒中只增。每对 $x\in B_R,y\in B_{3R}$ 的二点差故由六个距 $\gtrsim LR$ 的像端二点之和上盖，(1) 给 $C q_R/L$。等价地可直接用[六面自由盒比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-fk-geometry/work/free-box-screen.md)。取 $L$ 足够大，Markov 不等式将 (6) 传给子图，门槛与概率常数均折半。
 
 在实际试验中记 $\mathcal H$ 为达到这一下调体积门槛的簇集。由 (6) 得 $\mathbb E\sum_{C\in\mathcal H}N_C\ge c a_R$；由 $B_{3R}$ 的 $Q$ 矩上界，$\mathbb E|\mathcal H|^p\le C_{p,d}$。所以
 

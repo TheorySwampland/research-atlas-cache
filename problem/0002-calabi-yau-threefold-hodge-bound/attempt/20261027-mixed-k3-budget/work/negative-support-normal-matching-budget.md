@@ -142,7 +142,7 @@ N_\pm=N_\pm^0-B_\pm.
 \]
 
 For an arbitrary smooth source-class link, the pinned
-[link divisor budget](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md)
+[link divisor budget](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md)
 constructs the actual effective integral divisor \(E_j\) satisfying
 
 \[
@@ -158,7 +158,7 @@ N_-+N_+\sim E=\sum_{j=1}^{k}E_j.
 \]
 
 This is also equation (20) of the pinned
-[link polarization transport note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md).
+[link polarization transport note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md).
 Combining (NM2), (NM13), and (NM15) yields
 
 \[
@@ -184,7 +184,7 @@ These are necessary restrictions on the configuration actually being glued. They
 Suppose now that the whole normally matched path has an ample rational line bundle. Let \(H_-\) and \(H_+\) be its restrictions to the two cap boundaries, transported to \(S\). For link \(j\), let \(\ell_j>0\) be its degree on a general orbit closure, and put \(L=\sum_j\ell_j\).
 
 The pinned
-[polarization transport identity, (21)–(22)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md)
+[polarization transport identity, (21)–(22)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md)
 gives an actual effective rational divisor \(Z_{\mathrm{pol}}\) with
 
 \[
@@ -254,7 +254,7 @@ No part of this argument substitutes an average polarization, a reflected class,
 
 For an internal link \(U_j\), denote by \(c_j\) the number of interior fixed curves, by \(2p_j\) the number of isolated fixed points, and by \(g_j\) the sum of the genera of its interior fixed curves. Set \(a_j=c_j+p_j\).
 
-The pinned [link divisor budget](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md) supplies
+The pinned [link divisor budget](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md) supplies
 
 \[
 \begin{gathered}
@@ -297,7 +297,7 @@ H^2(V_-)\oplus\bigoplus_{j=1}^{k}H^2(U_j)\oplus H^2(V_+)
 be the difference-of-restrictions map on full rational cohomology, including the actual gluing maps.
 
 The rank argument in
-[the pinned Fano-terminal note, (FT40)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md)
+[the pinned Fano-terminal note, (FT40)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md)
 uses only smooth internal-link geometry: restriction from an internal link to its source K3 is surjective. Indeed, resolve its rational orbit projection by \(p:Y\to U_j\), \(q:Y\to S\), taking \(p\) to be an isomorphism near the source open cell. Then \(p_*q^*:H^2(S)\to H^2(U_j)\) is a right inverse to source restriction. The resulting \(22k\) source directions form a triangular block in \(\delta\). Thus
 
 \[
@@ -309,7 +309,7 @@ uses only smooth internal-link geometry: restriction from an internal link to it
 This particular rank argument has no Fano-terminal hypothesis on the caps.
 
 The source
-[semistable path formula](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md),
+[semistable path formula](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md),
 or equivalently (FT41) of the cited note, then gives
 
 \[
@@ -408,11 +408,11 @@ The new independent ingredients are the surface uniqueness lemma, the exact coef
 
 The five direct pinned-source dependencies are:
 
-1. [k3-cap-polarized-mmp.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md), especially the distinction between the actual normal and terminal MMP normal, and (KPM20)–(KPM22) for actual joint data.
-2. [k3-link-polarization-transport.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md), effective coefficientwise correction and path identity (20)–(22).
-3. [link-divisor-budget.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md), actual integral link defect and arbitrary-link mass/genus comparison.
-4. [link-topology-projectivity.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md), smoothing formula and the need to distinguish component projectivity from the projectivity and smoothability of the glued space.
-5. [k3-path-fano-terminal-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), only the general-link restriction-rank and smoothing formulas (FT40)–(FT41). No Fano-terminal conclusion from that note is imported into the hypotheses here.
+1. [k3-cap-polarized-mmp.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md), especially the distinction between the actual normal and terminal MMP normal, and (KPM20)–(KPM22) for actual joint data.
+2. [k3-link-polarization-transport.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md), effective coefficientwise correction and path identity (20)–(22).
+3. [link-divisor-budget.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md), actual integral link defect and arbitrary-link mass/genus comparison.
+4. [link-topology-projectivity.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md), smoothing formula and the need to distinguish component projectivity from the projectivity and smoothability of the glued space.
+5. [k3-path-fano-terminal-bound.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), only the general-link restriction-rank and smoothing formulas (FT40)–(FT41). No Fano-terminal conclusion from that note is imported into the hypotheses here.
 
 The following limitations remain explicit:
 

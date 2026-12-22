@@ -1,6 +1,6 @@
 # Batch 002: quartic capture and repaired radiation geometry
 
-Date: 2026-10-28, Asia/Shanghai. This continues cache batch 001, published at [608d15df703ab21d22a7a84adb26bc4275e3d9e3](https://github.com/ACACIA0047/research-atlas-cache/commit/608d15df703ab21d22a7a84adb26bc4275e3d9e3), from the unchanged source snapshot [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states).
+Date: 2026-10-28, Asia/Shanghai. This continues cache batch 001, published at [608d15df703ab21d22a7a84adb26bc4275e3d9e3](https://github.com/TheorySwampland/research-atlas-cache/commit/608d15df703ab21d22a7a84adb26bc4275e3d9e3), from the unchanged source snapshot [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states).
 
 **The original assertion remains unresolved.** This batch produces no positive eigenvalue at a new rank and no higher-rank absence theorem. It advances quantitative subproblems using the inherited physical estimates explicitly identified in each note.
 

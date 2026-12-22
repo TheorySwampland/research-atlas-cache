@@ -7,7 +7,7 @@
 
 ## Original operator and baseline
 
-The source unit is pinned to `ACACIA0047/bfss-matrix-model` commit `104716666422a5bb310d009b335baf713fea58a5`, latest own-unit report batch 100. The preceding published attempt is [cap-free source geometry](../20261027-cap-free-source-geometry/ATTEMPT.md), committed as `0e191fbb6a7b186836e88be76dfe007ab6f5dd20`. The source and earlier attempt remain unchanged.
+The source unit is pinned to `TheorySwampland/bfss-matrix-model` commit `104716666422a5bb310d009b335baf713fea58a5`, latest own-unit report batch 100. The preceding published attempt is [cap-free source geometry](../20261027-cap-free-source-geometry/ATTEMPT.md), committed as `0e191fbb6a7b186836e88be76dfe007ab6f5dd20`. The source and earlier attempt remain unchanged.
 
 Set
 

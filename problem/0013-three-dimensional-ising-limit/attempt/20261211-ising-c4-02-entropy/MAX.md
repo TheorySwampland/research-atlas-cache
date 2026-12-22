@@ -4,7 +4,7 @@ Lacia，2026-12-12 21:24 PST，t185。继承本目录的历史版本 29e3cb33866
 
 ## 目标
 
-[精确 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) **未证明**。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态 $\nu$。每个正实格距取 $M_a(f)=a^3\sum\sigma_x f(ax)$，用同一个非零非负高斯探针 $p$ 定 $z(a)=\mathbb E_\nu[M_a(p)^2]^{-1/2}$。沿任意正实格距趋零列，按已有[格胞换算与紧性](../20261211-tangent-uniqueness/transport/mesh.md)（176765b9）可取进一步弱收敛子列，且该列所有实 Schwartz 混合矩一同收敛到该枚非零极限的矩，探针方差为一。仍缺跨列同律，故未取得沿全格距的律及全部混合矩收敛。若每枚实际切线各自伸缩固定，则按 07 [排慢漂移](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)（9d7e83fb）可排除不同固定切线，再由紧性得全收敛。对同一 $\nu$ 任意确定正 $\tilde z$ 和正格距序列 $b_j\to0$，非零弱极限在抽比值子列后是某枚标准切线的正倍数。比值上端由探针四阶矩不超过三、方差一及紧性排除，下端由非零排除。要统一为同一 $\Phi$ 的正倍数仍需前述缺口，详见[同一见证的量词](glancing/family.md)末节。无纯幂前提。其它命题的不同见证不可拼合。
+[精确 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) **未证明**。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态 $\nu$。每个正实格距取 $M_a(f)=a^3\sum\sigma_x f(ax)$，用同一个非零非负高斯探针 $p$ 定 $z(a)=\mathbb E_\nu[M_a(p)^2]^{-1/2}$。沿任意正实格距趋零列，按已有[格胞换算与紧性](../20261211-tangent-uniqueness/transport/mesh.md)（176765b9）可取进一步弱收敛子列，且该列所有实 Schwartz 混合矩一同收敛到该枚非零极限的矩，探针方差为一。仍缺跨列同律，故未取得沿全格距的律及全部混合矩收敛。若每枚实际切线各自伸缩固定，则按 07 [排慢漂移](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)（9d7e83fb）可排除不同固定切线，再由紧性得全收敛。对同一 $\nu$ 任意确定正 $\tilde z$ 和正格距序列 $b_j\to0$，非零弱极限在抽比值子列后是某枚标准切线的正倍数。比值上端由探针四阶矩不超过三、方差一及紧性排除，下端由非零排除。要统一为同一 $\Phi$ 的正倍数仍需前述缺口，详见[同一见证的量词](glancing/family.md)末节。无纯幂前提。其它命题的不同见证不可拼合。
 
 ## 可以直接使用的主线
 

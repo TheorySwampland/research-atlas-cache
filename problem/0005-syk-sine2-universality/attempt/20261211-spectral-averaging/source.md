@@ -6,7 +6,7 @@
 
 * 相对于[修订前存档 §5](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/archive/hep-th-open-problems-significance-2026-09-28-v2-before-round3.md#problem-5)，明确 $k\ge1$ 以排除未定义的 $N=2$，用固定 $N$ 的 Poisson 边界值替换仅按几乎处处等价定义的密度点值，增加最终有限正性，写明不可约表示、宇称算子、核对角值和依分布收敛的 vague 拓扑。
 * 核对过 [9 月 29 日勘误表](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/a-grade-review-2026-09-29.md)、[10 月 8 日评述](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/full-current-significance-review-2026-10-08.md#problem-5) 和题内 10 月 9 日更新。11 月 [15 日审查](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/literature-status-audit-2026-11-15.md) 与 [16 日后续](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/literature-status-followup-2026-11-16.md) 未检出本题新改动。
-* [comparator](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0005-syk-sine2-universality) 的 source/entry.md 与[旧单元输入](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/input/05-syk-sine2-universality.md) 均固定于镜像 `c239c9d`。两者 SHA-256 同为 `68e030461d0c5ac9aff7584a6c2f57da4df8c88a1163c2c3571e6759c60f3263`。与官方仅链接写法不同，数学内容无差异。
+* [comparator](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0005-syk-sine2-universality) 的 source/entry.md 与[旧单元输入](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/input/05-syk-sine2-universality.md) 均固定于镜像 `c239c9d`。两者 SHA-256 同为 `68e030461d0c5ac9aff7584a6c2f57da4df8c88a1163c2c3571e6759c60f3263`。与官方仅链接写法不同，数学内容无差异。
 * `central_sine_limit` 取 $k=j+1$，Jordan–Wigner 表示的偶 Hamming 重量基，零点处平均迹按正宇称维数归一。对非负连续紧支撑函数要求 Laplace 泛函收敛至正弦核的 Fredholm 展开。Sine 矩阵是单位向量的 Gram 矩阵，行列式在 $[0,1]$，故展开绝对收敛。2026-11-26 两条审查通过的是题面翻译，证明位置仍有 `sorry`。
 
 ## 量词
@@ -21,9 +21,9 @@ $$
 
 ## 历史结果
 
-* [控制面](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/syk-sine2-5/status.toml) 指向[第十五批总结](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/output/RESULT.md)。[2026-11-16 评估](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/syk-sine2-5/review.md) 针对较早的 `01099a6` 及工作文件，且明言未复核证明。
+* [控制面](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/syk-sine2-5/status.toml) 指向[第十五批总结](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/output/RESULT.md)。[2026-11-16 评估](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/syk-sine2-5/review.md) 针对较早的 `01099a6` 及工作文件，且明言未复核证明。
 * 旧稿通过可构造积分、径向平均和横截零点得到 $c_N\in(0,+\infty]$，用纯态四次期望下界在 $N=10,18$ 排除无穷。$N=26$ 已有所有四次期望均为零的态。不能沿用全体纯态梯度下界。
-* [旧稿圈方程归约](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/stationary-window.md) 依赖两条尚无证明的微观协方差收缩估计及尺度匹配，转移律的多项式精度不提供这些估计。
+* [旧稿圈方程归约](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/stationary-window.md) 依赖两条尚无证明的微观协方差收缩估计及尺度匹配，转移律的多项式精度不提供这些估计。
 * 启动时 research-task/task/research-swarm/atlas/STATUS.state.md 中本题为可派发，随后登记 `t14c`。02:41 UTC 查 `task/research-swarm/lean/screen/spectral.md` 未见文件或本地 Git 历史。可用的 `task/research-swarm/lean/review/partial-spectral.md` 本题段落重申旧稿边界，并指出广义 Wigner 的结果不能套用。
 
 ## 本轮查重

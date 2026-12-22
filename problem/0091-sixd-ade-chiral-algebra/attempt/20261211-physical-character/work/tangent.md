@@ -53,7 +53,7 @@ P_a(x)=
 $$
 这里 $x_\parallel,x_\alpha$ 分别为切向和法向投影，右边是**直积定点自身**的恒定真空值。可以事先选定有限多个一般 $x$ 用于齐次多项式插值。无需将 $\alpha(x)$ 送到零，也没有外动量参数 $t$，无需两种顺序的一致极限。
 
-在自由因子，右边就是普通标量多项式的取值。在秩一因子，由[单独的正规点匹配](flat.md)在 $u=0$ 的无导数部分，或由常真空多项式的最高极化微分，右边就是该秩一像最高长度项的取值。半 BPS 乘积的真空求值是乘法的，此为相隔点平移 Ward 加纯真空聚类，见[旧稿](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/holomorphic-source-construction.md)。所以
+在自由因子，右边就是普通标量多项式的取值。在秩一因子，由[单独的正规点匹配](flat.md)在 $u=0$ 的无导数部分，或由常真空多项式的最高极化微分，右边就是该秩一像最高长度项的取值。半 BPS 乘积的真空求值是乘法的，此为相隔点平移 Ward 加纯真空聚类，见[旧稿](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/holomorphic-source-construction.md)。所以
 $$
 \sigma_h\nu_\alpha(a)=P_a(x_0).
 \tag{3}

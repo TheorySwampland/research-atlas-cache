@@ -20,13 +20,13 @@ These are statements about normalized **closed-loop** state maps. No open-line c
 ## Input and scope
 
 Use the revised flux convention of the reference unit at commit
-[dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81](https://github.com/ACACIA0047/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2).
+[dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81](https://github.com/TheorySwampland/adjoint-qcd2/tree/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2).
 Its relevant records are:
 
-- [general-cup.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/general-cup.md): the eight-point local SU(4) operation and its character table;
-- [defect-kernel.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/defect-kernel.md): unique phase disintegration, finite hypergroup orbits and the physical charged-segment criterion;
-- [charged-defect-map.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/charged-defect-map.md): anomalous chiral action and the finite-circle obstruction;
-- [defect-response.md](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/defect-response.md): boundary matching and the competing-copy obstruction.
+- [general-cup.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/general-cup.md): the eight-point local SU(4) operation and its character table;
+- [defect-kernel.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/defect-kernel.md): unique phase disintegration, finite hypergroup orbits and the physical charged-segment criterion;
+- [charged-defect-map.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/charged-defect-map.md): anomalous chiral action and the finite-circle obstruction;
+- [defect-response.md](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/defect-response.md): boundary matching and the competing-copy obstruction.
 
 The conformal-net origin of the local finite hypergroup is covered by
 [Bischoff–Del Vecchio–Giorgetti, Theorem 6.8](https://arxiv.org/html/2204.14105v2#S6).

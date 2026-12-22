@@ -23,7 +23,7 @@ At $p=1$ the coefficient $\pi^2-\pi p$ in (1) can be replaced by
 \]
 All rank and window limits are performed at fixed $\delta>0$. The constants can be chosen locally uniformly for positive $a,b,d$ and fixed $p$. Permutation of the three electric charges and the interchange $p_{\rm phys}\leftrightarrow q_{\rm phys}$ of the two angular fugacities transport these estimates to the other five facets. Here $p$ in (1) is the square root of a ratio of decay rates.
 
-The former leading ceiling $2\pi\sqrt{m\delta}$ follows by the one-radius estimate in [normalized-pieri.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/normalized-pieri.md) and the Macdonald duality below. Taking $p=m/(2\pi M)$ gives
+The former leading ceiling $2\pi\sqrt{m\delta}$ follows by the one-radius estimate in [normalized-pieri.md](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/normalized-pieri.md) and the Macdonald duality below. Taking $p=m/(2\pi M)$ gives
 \[
  (m+p^2M)(\pi^2-\pi p)
  \le \pi^2 m-\frac{m^2}{4M}.
@@ -34,7 +34,7 @@ In particular the gain is strict at each fixed positive aspect ratio for suffici
 
 Write $t=x_1,\ u=x_2,\ z=x_3,\ v=y$ and let $T,U,R,V$ denote their moduli. Put $l=tu/v,\ L=TU/V$. Work with $T,U,V,R,LR<1$, all strictly positive. We may interchange $a,b$ so that $a\le b$. Let $I_N^U$ be the probability Haar integral with $\operatorname{Tr}X^m\operatorname{Tr}X^{-m}$ in the exponent, with no singlet subtraction. The original index is $I_N^U\exp(-\sum_{m\ge1}f_m/m)$ since the integrand is invariant under the central phase. The extra factor and its inverse are uniformly bounded on each fixed strict torus, independently of $N$.
 
-The old [slab calculation](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/slab.md#macdonald-insertion) uses the finite Macdonald Cauchy, norm and elementary Pieri identities. We give the needed formulas to specify the input. For their conventions see also [Hatsuda, §2.2](https://arxiv.org/html/2503.03952v1#S2.SS2) and Macdonald, *Symmetric Functions and Hall Polynomials*, Chapter VI. Decompose the letter into
+The old [slab calculation](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/slab.md#macdonald-insertion) uses the finite Macdonald Cauchy, norm and elementary Pieri identities. We give the needed formulas to specify the input. For their conventions see also [Hatsuda, §2.2](https://arxiv.org/html/2503.03952v1#S2.SS2) and Macdonald, *Symmetric Functions and Hall Polynomials*, Chapter VI. Decompose the letter into
 \[
  f_0=\frac{t+u-tu-v}{1-v},\qquad
  g=f-f_0=\frac{z(1-t)(1-u)(1-l)}{(1-v)(1-lz)}.
@@ -286,7 +286,7 @@ Minimizing the two principal terms with $\beta=\sqrt{(\pi^2-\pi p)\delta/(m+p^2M
 
 ## Comparison and gap
 
-The algebraic [facet calculation](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/facet-entropy.md#positive-spin-difference-facet) gives
+The algebraic [facet calculation](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/facet-entropy.md#positive-spin-difference-facet) gives
 \[
  S(\alpha_\delta)=2\pi\sqrt{F\,\delta}(1+o(1)),\qquad
  F=\max_{0\le x\le a,\ 0\le y\le b,\ 2xy\le d}

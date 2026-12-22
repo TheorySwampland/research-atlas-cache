@@ -1,6 +1,6 @@
 # 固定二位置权重的窄管压力
 
-本端 Lacia。采用[负向平移选择 (1)–(8)](oneway.md)、[推进磨光与距离 (1)–(6)](../cluster/distance.md)、[二位置管的真长度外传播](../cluster/tube.md#真长度以外的有限传播)、[质量图分解 (5)](../cluster/graph.md)和[单磁压力 (1)–(3)](../cluster/magnet.md)及其候选上游。这里的模型与[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)一致。只在给定的实际切线上运行两簇论证，使用其真实抛物线荷。内部位置测度的二阶矩等号和内部速度等号只用于翻号偶的输出。
+本端 Lacia。采用[负向平移选择 (1)–(8)](oneway.md)、[推进磨光与距离 (1)–(6)](../cluster/distance.md)、[二位置管的真长度外传播](../cluster/tube.md#真长度以外的有限传播)、[质量图分解 (5)](../cluster/graph.md)和[单磁压力 (1)–(3)](../cluster/magnet.md)及其候选上游。这里的模型与[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)一致。只在给定的实际切线上运行两簇论证，使用其真实抛物线荷。内部位置测度的二阶矩等号和内部速度等号只用于翻号偶的输出。
 
 ## 结论
 

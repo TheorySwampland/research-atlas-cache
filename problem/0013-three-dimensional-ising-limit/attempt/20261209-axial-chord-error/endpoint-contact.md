@@ -19,7 +19,7 @@ $$
  \qquad D=\{S_1\cap K_2\ne\varnothing\}.
 $$
 
-$D$ 容许在 $Q_R$ 外相遇。单站换源给 $\Pr(x\in K_i)=F_x^2/V$，所以 $m=\sum_{Q_R}F_x^4/V^2\asymp J_R$，用了 $F_x\asymp\chi_R$ 于内窗及 $V\asymp R^3\chi_R$。仓内四端换源在逐站给 $\Pr(D\mid x\in K_1\cap K_2)\ge2/3$，且在未偏置律给 $\Pr(D)\le d_R$。前者重拆同一真实四条磁腿，后者比较补一份真空前后实际两源的避免率。令 $\mathbb P^*$ 是按 $N/m$ 加权的完整报告，$\mathbb P^\dagger=\mathbb P^*(\,\cdot\mid D)$。则 $E[N\mathbf1_D]\ge 2m/3$。在 $\mathbb P^\dagger$ 下 $N>0$，可用 $\mu(x)=\mathbf1_{\{x\in\mathcal T\}}/N$ 给接触站等权。这里保留的本色相遇由两个原有源端和实际整数图决定。[共点换源、去偏与四点 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+$D$ 容许在 $Q_R$ 外相遇。单站换源给 $\Pr(x\in K_i)=F_x^2/V$，所以 $m=\sum_{Q_R}F_x^4/V^2\asymp J_R$，用了 $F_x\asymp\chi_R$ 于内窗及 $V\asymp R^3\chi_R$。仓内四端换源在逐站给 $\Pr(D\mid x\in K_1\cap K_2)\ge2/3$，且在未偏置律给 $\Pr(D)\le d_R$。前者重拆同一真实四条磁腿，后者比较补一份真空前后实际两源的避免率。令 $\mathbb P^*$ 是按 $N/m$ 加权的完整报告，$\mathbb P^\dagger=\mathbb P^*(\,\cdot\mid D)$。则 $E[N\mathbf1_D]\ge 2m/3$。在 $\mathbb P^\dagger$ 下 $N>0$，可用 $\mu(x)=\mathbf1_{\{x\in\mathcal T\}}/N$ 给接触站等权。这里保留的本色相遇由两个原有源端和实际整数图决定。[共点换源、去偏与四点 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 ## 真实接触站的两点分布
 
@@ -40,7 +40,7 @@ $$
  \ \ge\ c'\,\frac{A(R)^2}{M H(s)}\,[E^\dagger L_{M,s}]^2 .           \tag{P2}
 $$
 
-$\Pr^\dagger(L_{M,s}>\eta)\le (C/\eta)\sqrt{M d_R H(s)/J_R}$。这是直接针对原格归一四点的估计。与旧稿先按「两套都访过一盒」的盒数抽样相比，这里标记的是**同一格点**，并允许全部记录给出之后任意选择盖住最多共同站的盒。(P2) 保留了盒内各自承担的接触份额。[原内胞机会数与两本色相遇 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/interior-cell-contact.md)
+$\Pr^\dagger(L_{M,s}>\eta)\le (C/\eta)\sqrt{M d_R H(s)/J_R}$。这是直接针对原格归一四点的估计。与旧稿先按「两套都访过一盒」的盒数抽样相比，这里标记的是**同一格点**，并允许全部记录给出之后任意选择盖住最多共同站的盒。(P2) 保留了盒内各自承担的接触份额。[原内胞机会数与两本色相遇 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/interior-cell-contact.md)
 
 ## 在振幅峰上用旧历史选实格距离
 
@@ -58,7 +58,7 @@ $$
 
 特别地，任意固定 $M$ 个由实路选择的盒在此律下只能盖住趋零份额。若在一列原振幅峰上有固定 $M,\eta,\delta>0$ 使 $\Pr^\dagger(L_{M,s_R}\ge\eta)\ge\delta$，(P2) 给 $d_R\ge c\eta^2\delta^2/M$，直接取得固定 $p_*=3/2$ 的非高斯子列。也可只量 $\mathbb P^*$，在该律下以 $1/3+\delta$ 的概率发生同样覆盖就足够。这是因为 $\Pr^*(D)\ge2/3$。证明此充分条件只需在相应尺度能定义 $s_R$。$s_R=o(R)$ 是全高斯反设的进一步结论。
 
-三维原格已有 $B_R/\log R\to\infty$，所以未加额外形状假设也能取到无界的 $A(R)$ 前缀记录。全高斯反设还要求对每个固定 $0<a<b$，每个大 $X$ 在 $[X^a,X^b]$ 内都有 $A(R)\ge(\log X)^{c(a,b)}$。于是 (P3) 同时适用于每张幂窗内的这些峰，历史 $H(s_R)$ 一直从原点累计。接用仓内较强的全尺度壳定理 $A(R)\to\infty$ 后，可在所有充分大的整数使用 (P3)。以上真接触判据及原场紧性继承所引研究稿的复核状态。[带号端点的幂窗反设 (5)](signed-endpoint.md) · [平方泡的超对数增长](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md) · [全尺度轴振幅的下盖 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+三维原格已有 $B_R/\log R\to\infty$，所以未加额外形状假设也能取到无界的 $A(R)$ 前缀记录。全高斯反设还要求对每个固定 $0<a<b$，每个大 $X$ 在 $[X^a,X^b]$ 内都有 $A(R)\ge(\log X)^{c(a,b)}$。于是 (P3) 同时适用于每张幂窗内的这些峰，历史 $H(s_R)$ 一直从原点累计。接用仓内较强的全尺度壳定理 $A(R)\to\infty$ 后，可在所有充分大的整数使用 (P3)。以上真接触判据及原场紧性继承所引研究稿的复核状态。[带号端点的幂窗反设 (5)](signed-endpoint.md) · [平方泡的超对数增长](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md) · [全尺度轴振幅的下盖 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
 ## 慢变分支的检验
 
@@ -70,6 +70,6 @@ $$
  E^\dagger L_{M,s_R}\le C\sqrt{M/T^{1-\gamma}} .                     \tag{P4}
 $$
 
-事实上 $H(s)\asymp (\log s)^{2\alpha+1-\gamma}\exp[2b(\log s)^\gamma]$，由轴壳积分或分部积分得到。把 $H(s_R)\asymp A(R)^2$ 取对数并在 $T$ 展开即为首式，取整误差由单个壳增量的相对量趋零支付。尽管 $s_R=R^{1-o(1)}$，在真正相遇且按共同站加权的律下，只用 $o(T^{1-\gamma})$ 个这样大的盒仍盖不住固定的共同站份额。该现象与旧稿的慢变高斯结论相容。原振幅记录及 $B_R/\log R\to\infty$ 还不能给出 (P2) 右端所缺的同一次相遇记录中的覆盖份额。[12 月 5 日的全尾慢变定理 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
+事实上 $H(s)\asymp (\log s)^{2\alpha+1-\gamma}\exp[2b(\log s)^\gamma]$，由轴壳积分或分部积分得到。把 $H(s_R)\asymp A(R)^2$ 取对数并在 $T$ 展开即为首式，取整误差由单个壳增量的相对量趋零支付。尽管 $s_R=R^{1-o(1)}$，在真正相遇且按共同站加权的律下，只用 $o(T^{1-\gamma})$ 个这样大的盒仍盖不住固定的共同站份额。该现象与旧稿的慢变高斯结论相容。原振幅记录及 $B_R/\log R\to\infty$ 还不能给出 (P2) 右端所缺的同一次相遇记录中的覆盖份额。[12 月 5 日的全尾慢变定理 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
 
 Panis 的三维反射正长程例取 $J_{xy}\propto |x-y|_1^{-9/2}$，其方差归一极限高斯。该例的红外上界给 $G(x)\lesssim (1+|x|)^{-3/2}$，故 $B_R=O(\log R)$。它和最近邻在是否具备上述发散的振幅记录及 $s_R\to\infty$ 入口上已有差别。把记录转成 (P2) 所需的几何下界，是两者区别还未支付的步骤。[Panis，推论 1.11](https://arxiv.org/html/2309.05797v2#S1.SS2.SSS1) · [长程空间红外界 (3.26)](https://arxiv.org/html/2309.05797v2#S3.E26)

@@ -1,6 +1,6 @@
 # 单个有界图投影的窄能量判据
 
-ising-03，Lacia。版本 1，2026-12-12 UTC。使用[能量内函数 (1)–(3)](hardy.md)、[回归平均](cost.md#回归平均的版本)及其候选输入。固定三维最近邻、单位耦合、精确临界、零场无限体积自由态的[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。取单位距二点为一的任意实际磁切线 $X$，用磁场自身网。下面未证明需要的上盖。
+ising-03，Lacia。版本 1，2026-12-12 UTC。使用[能量内函数 (1)–(3)](hardy.md)、[回归平均](cost.md#回归平均的版本)及其候选输入。固定三维最近邻、单位耦合、精确临界、零场无限体积自由态的[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。取单位距二点为一的任意实际磁切线 $X$，用磁场自身网。下面未证明需要的上盖。
 
 ## 判据
 

@@ -1,6 +1,6 @@
 # 原格同心串不需事先知道任何场单位
 
-ising-04，Lacia。使用 [稀疏同心串 (1)–(4)](array.md)、[无单位识别 (1)–(5)](unscaled.md)、[两倍率与端点判据](lacunary.md#为何只要一侧) 的同题候选输入。目标为 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md) 的 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本页检验本身只用原格自旋和有限次乘方，没有 $g_R$ 或其它待选磁单位。
+ising-04，Lacia。使用 [稀疏同心串 (1)–(4)](array.md)、[无单位识别 (1)–(5)](unscaled.md)、[两倍率与端点判据](lacunary.md#为何只要一侧) 的同题候选输入。目标为 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md) 的 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本页检验本身只用原格自旋和有限次乘方，没有 $g_R$ 或其它待选磁单位。
 
 ## 判据
 

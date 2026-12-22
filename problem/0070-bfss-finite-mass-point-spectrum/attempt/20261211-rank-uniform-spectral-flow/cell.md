@@ -111,7 +111,7 @@ $Q_\alpha^s$ 保持快宇称，对十六行平方取平均，去掉慢规范项�
  \|\partial_y W_\alpha\|\le P_N/R^2,\quad
  W_\alpha(y)=0\ \text{若所有 }y_i\text{ 两两对易}. \tag{10}
 \]
-前两式由上述振子界。最后一式是[有序二块对角消去](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/block-line-row.md#commuting-cancellation) 的多块版本。下面核对多出的项。
+前两式由上述振子界。最后一式是[有序二块对角消去](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/block-line-row.md#commuting-cancellation) 的多块版本。下面核对多出的项。
 
 在块内同时对角化。由[对易时的核列](outer.md#其它快超荷在选定线上的作用)，这是每根的横高斯与半填充费米线之积，横动量经实线性变换且有正半密度。$M_\alpha(z)$ 中的慢部分因每根位置协方差的颜色因子是单位矩阵而均值为零；快部分因奇性为零。$z p_z$ 项和 $G(w_A)$ 的纯快费米部分都再乘一个快费米子，快宇称为奇。只剩 $G(w_A)$ 的混合部分和半密度导数。完全如[内禀首项抵消](tube.md#首项抵消)，混合部分中快协方差的对称项给
 $\frac i2\sum_{a,A}(K_a w_A)_A\theta_s^a(\gamma^e e_\alpha)$，

@@ -59,7 +59,7 @@ $$
 $$
  2\delta_i=\delta_{q+i}+\delta_{q-i}-(\tau_i+\tau_{-i})\delta_q
 $$
-和 (5)，所有右侧方向均有纵深。[原格二阶横差恒等式 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/plaquette-covariance.md)
+和 (5)，所有右侧方向均有纵深。[原格二阶横差恒等式 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/plaquette-covariance.md)
 于是只要两键的 $q$ 投影相隔 $\gtrsim R$，一端取 $q$ 差、另一端取 $i$ 差的协方差绝对值至多 $C\epsilon(cR)a_R^2/R^2$。确实在 $q$ 方向的中央留下 $T^k(1-T)$ 支付纵差，余下两端恰由上述普通键能及横差的反射范数控制。键放置的有界步变化只需缩小固定缓冲。
 
 取横向坐标 $i$ 并定向使 $s\cdot i=|s|_\infty$。镜法向取 $w=i-q$。两枚磁端对 $X$ 的 $w$ 投影均至少 $\eta R$：原两窗的纵向投影间隔大于 $0.37R$，横向坐标差小于 $0.12R$。取在 $X$ 与两个磁端之间并离两侧各有 $\gtrsim_\eta R$ 深度的合法格点镜。$d_X\sigma_X$ 是相邻两根 $q$ 键的有向差，反射将差的方向 $q$ 变为 $i$。两份有向差的锚在 $q$ 投影上相隔 $\gtrsim_\eta R$。因此其反射平方范数正由上一段的混合二阶差上盖。磁端一侧用 $\sigma_y\sigma_z-G(y-z)$，其反射平方范数由 Lebowitz 的两种跨镜配对上盖为 $C_\eta a_R^2$。反射 Schwarz 即得 (4)。这也给出宏观紧环内逐锚的六点、八点与对应原分裂合计的同一界，由 (3) 即可。

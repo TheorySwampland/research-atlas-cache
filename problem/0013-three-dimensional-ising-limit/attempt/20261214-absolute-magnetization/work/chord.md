@@ -40,7 +40,7 @@ $$
 $$
 式中格距数据所除的共同常数抵消。对任意两窗 $Z_f-Z_g$ 有界，界可依赖这两窗，但与 $t$ 无关。每个 $Z_f$ 在全实轴 Lipschitz。事实上，$N$ 的三角不等式给增量上盖，$D_{e^h}f-f$ 的加权上确界在 $|h|\le1$ 时为 $O_f(|h|)$。在半径 $e^t R_j$ 上比较此窗和基窗 $f$，由[格点半范数界](absolute.md#格点输入与紧性)得相对误差 $O_f(|h|)$，再取极限即可。此处不用绝对值在折点可微。
 
-下面的三角核积分与[轴上三点的带号曲率](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)相同。设
+下面的三角核积分与[轴上三点的带号曲率](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)相同。设
 $$
  k(u)=
  \begin{cases}

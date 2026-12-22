@@ -41,7 +41,7 @@ $$
 $$
 is injective.
 
-The proof adapts the invariant tensor method of the source's [joint strong-symbol theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-joint-strong-symbol-socle.md). The dimension, target primitive parity, source degrees, and last-channel transport shape differ; all are checked here.
+The proof adapts the invariant tensor method of the source's [joint strong-symbol theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-joint-strong-symbol-socle.md). The dimension, target primitive parity, source degrees, and last-channel transport shape differ; all are checked here.
 
 ## Effective coefficient space
 

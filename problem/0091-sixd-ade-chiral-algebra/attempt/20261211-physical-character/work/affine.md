@@ -74,7 +74,7 @@ $$
 
 ### 用一个有界径向原像替代小圈
 
-还可直接在固定球态上作 Hodge。记 $A=\{q,q^\dagger\}$，按[旧振子核对](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)为 $K$。因 $s,q^\dagger$ 都为下 R 权的特殊超荷，$\{s,q^\dagger\}=0$。$D$ 与 $A$ 通勤。若 $\Pi$ 是正交谐和投影，则
+还可直接在固定球态上作 Hodge。记 $A=\{q,q^\dagger\}$，按[旧振子核对](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)为 $K$。因 $s,q^\dagger$ 都为下 R 权的特殊超荷，$\{s,q^\dagger\}=0$。$D$ 与 $A$ 通勤。若 $\Pi$ 是正交谐和投影，则
 $$
  H_0=q^\dagger A^{-1}(1-\Pi),\qquad
  \{D,H_0\}=1-\Pi .

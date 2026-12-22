@@ -9,7 +9,7 @@ Status: new deduction in the actual retained quartic branch, within the adopted-
 ## 1. Actual objects; no substitute example
 
 Use precisely the retained quartic construction of
-[ruled-height-repair.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/ruled-height-repair.md).
+[ruled-height-repair.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/ruled-height-repair.md).
 
 The smooth strict Calabi–Yau threefold \(X\) carries the actual integral nef-big minimum selector \(H\), with
 \[

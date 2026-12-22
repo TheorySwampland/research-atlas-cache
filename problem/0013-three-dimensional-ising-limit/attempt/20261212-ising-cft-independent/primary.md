@@ -1,6 +1,6 @@
 # 若原磁场共形，热场是下一枚偶标量初级场
 
-本页起暂加一项未证前提。指定同一条实际临界磁切线 $X$，假设其磁矩有[Comparator E](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#e-共形量子场论)中的协变性。亦可另接 t16w [尺度到共形](../20261211-conformal-locality/ward/sum.md)的候选推导后只假设该条切线满足 D。两者均**未在本端证明**。采用[短距展开 (1)–(2)](ope.md)，$s=\Delta_\sigma$，$e=\Delta_\epsilon$ 按[热单位乘法性](limit.md#若同一磁切线满足-d)。先保留原磁热单位，记
+本页起暂加一项未证前提。指定同一条实际临界磁切线 $X$，假设其磁矩有[Comparator E](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#e-共形量子场论)中的协变性。亦可另接 t16w [尺度到共形](../20261211-conformal-locality/ward/sum.md)的候选推导后只假设该条切线满足 D。两者均**未在本端证明**。采用[短距展开 (1)–(2)](ope.md)，$s=\Delta_\sigma$，$e=\Delta_\epsilon$ 按[热单位乘法性](limit.md#若同一磁切线满足-d)。先保留原磁热单位，记
 $$
       M(r)=m r^{-s},\qquad P(r)=p r^{-e},\qquad m,p>0.
 $$

@@ -4,9 +4,9 @@
 
 The complete physical mass band admits an exactly isometric map into a positive canonical energy annulus that intertwines the normalized sixteen-charge Clifford representations **exactly**. Its square-root-energy, charge, and Hamiltonian intertwiners remain quantitatively small. For an actual point multiplet, the associated projection also removes the wrong joint-charge sectors with an explicit norm and charge-graph cost and preserves the leading hard current.
 
-The simultaneous left/right projection itself is prior algebra: see [point-quadratic-ward-resonance.md, equations (14)--(17)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/point-quadratic-ward-resonance.md). The new assertions below concern its quantitative action on the **actual approximate forest source**, a whole-band polar isometry, and its use in the companion [Hamiltonian-time current theorem](hamiltonian-current-average.md).
+The simultaneous left/right projection itself is prior algebra: see [point-quadratic-ward-resonance.md, equations (14)--(17)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/point-quadratic-ward-resonance.md). The new assertions below concern its quantitative action on the **actual approximate forest source**, a whole-band polar isometry, and its use in the companion [Hamiltonian-time current theorem](hamiltonian-current-average.md).
 
-This is a different realization from the predecessor's [good-inertia graph range](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/compatible-graph-range.md). The present range has exact positive annular spectral support and exact normalized Clifford covariance. No spatial support or radial weighted mapping property of its nonlocal polarization projection is asserted.
+This is a different realization from the predecessor's [good-inertia graph range](https://github.com/TheorySwampland/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/compatible-graph-range.md). The present range has exact positive annular spectral support and exact normalized Clifford covariance. No spatial support or radial weighted mapping property of its nonlocal polarization projection is asserted.
 
 ## 1. The whole-band input
 
@@ -23,7 +23,7 @@ D=\sqrt K,\qquad \kappa=q_+/q_-=\sqrt{B/A}.
 \tag{1}
 $$
 
-Let $F_P=F|_{\mathcal E_N}$ be the original forest analysis map, with unchanged canonical total Hamiltonian $H$ and charges $T_\alpha$, $T_\alpha^2=H$. Retain every original pattern, center variable, and continuous label. The pinned [all-form source theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/forest-physical-current.md#all-form-source-without-a-repeated-unit-cost) and [norm-capture theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/adaptive-forest-frame.md#ordinary-graph-estimate) give
+Let $F_P=F|_{\mathcal E_N}$ be the original forest analysis map, with unchanged canonical total Hamiltonian $H$ and charges $T_\alpha$, $T_\alpha^2=H$. Retain every original pattern, center variable, and continuous label. The pinned [all-form source theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/forest-physical-current.md#all-form-source-without-a-repeated-unit-cost) and [norm-capture theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/adaptive-forest-frame.md#ordinary-graph-estimate) give
 
 $$
 (1-\delta_F)I\le F_P^*F_P\le I,\qquad
@@ -423,7 +423,7 @@ The normalized column $\xi/\|\xi\|$ retains the exact polarization and all the d
 
 ## 6. Current transfer and limits of the projection
 
-The predecessor's [natural-window current transfer](https://github.com/ACACIA0047/research-atlas-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/natural-mass-window-source.md) uses the fixed-rank signed charge-form envelope, summed over the real graded forest, and the bounded compact-soft correction. Its constants are
+The predecessor's [natural-window current transfer](https://github.com/TheorySwampland/research-atlas-cache/blob/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius/work/natural-mass-window-source.md) uses the fixed-rank signed charge-form envelope, summed over the real graded forest, and the bounded compact-soft correction. Its constants are
 
 $$
 \widehat C_N=2\sqrt N\max_{2\le n\le N}C_n,

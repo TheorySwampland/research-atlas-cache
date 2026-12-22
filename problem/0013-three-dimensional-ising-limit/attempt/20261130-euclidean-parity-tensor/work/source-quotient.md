@@ -45,7 +45,7 @@ Fix the FK source components \(K_r,K_b\), source pairs \(a,b\) and \(c,d\), and 
 \qquad
 \xi_i\sim\operatorname{Unif} Z(K_i).
 \]
-All neutral odd components inside each source FK component are retained. Let \(T_r,T_b\) be physical marked cut traces as in the read-only [shared-parity-routing construction](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
+All neutral odd components inside each source FK component are retained. Let \(T_r,T_b\) be physical marked cut traces as in the read-only [shared-parity-routing construction](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
 
 Let \(\mathcal C\) be a partition of the physical vertices whose choice depends only on the FK graphs and the sources. Assume that, for every allowed cycle pair, each cell of \(\mathcal C\) is contained in one connected component of \(\eta_r\cup\eta_b\). Define
 \[

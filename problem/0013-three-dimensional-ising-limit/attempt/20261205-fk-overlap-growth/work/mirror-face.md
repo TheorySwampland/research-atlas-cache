@@ -11,7 +11,7 @@
 * \(\limsup_{r\to\infty} B_{2r}/B_r>1\)。
 * 存在一个固定 \(M\ge16\)，使 \(\displaystyle\limsup_{\ell\to\infty}\ell^3 C_{\ell,M}^2/s_\ell>0\)。
 
-因此，对[仓内反泡图下界](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)所覆盖的泡图增长路线，两枚镜像真子盒、一张缝和一对固定相对位置的窗已经完整。证明第二条就会给出方差归一非高斯子列。该等价只刻画这条充分路线。
+因此，对[仓内反泡图下界](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)所覆盖的泡图增长路线，两枚镜像真子盒、一张缝和一对固定相对位置的窗已经完整。证明第二条就会给出方差归一非高斯子列。该等价只刻画这条充分路线。
 
 **从两窗到泡图。** 将 \(H\) 放入 \(D_{2\ell}\) 内相邻的两枚子盒。子盒内有序站对保留原有的 \(8\ell^3s_\ell\)。另计 \(U\) 和 \(\theta U\) 间的站对，两种次序分开。增域及 Cauchy–Schwarz 给
 \[

@@ -88,4 +88,4 @@ $$
 
 因此若 $\pi_h(v)$ 在任一开卦限中某个正体积的固定有界频率集上逐点有极限，紧性、解析延拓及逐坐标翻号对称性使所有极限密度一致。若另用零场切线的旋转不变性，则只需在一条正对角射线上取任意在 $(0,\infty)$ 内有聚点的频率集。例如可以取 $u=1+1/n$。该条件足以选定二点，由全场唯一性也能反推。这里尚未证明这一组读数本身有极限。
 
-[deletion]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-thermal-crossover/work/current-deletion.md
+[deletion]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-thermal-crossover/work/current-deletion.md

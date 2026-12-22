@@ -40,15 +40,15 @@ Equation (2) also bounds the actual Gibbs probability of the entire determinant/
 
 ## Exact inherited assumption
 
-The source is read only, pinned to `104716666422a5bb310d009b335baf713fea58a5` in `ACACIA0047/bfss-matrix-model`.
+The source is read only, pinned to `104716666422a5bb310d009b335baf713fea58a5` in `TheorySwampland/bfss-matrix-model`.
 
-The [extensive global heat theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md), equation (2), supplies a finite nonnegative `C_1` such that
+The [extensive global heat theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md), equation (2), supplies a finite nonnegative `C_1` such that
 \[
 \log Z_{N,m}(\gamma)\le C_1N^2+9(N-1)\log(1/m),
 \qquad \gamma\ge1,\quad0<m\le1.
 \tag{4}
 \]
-The source [dilute-block construction](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/dilute-block.md) supplies
+The source [dilute-block construction](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/dilute-block.md) supplies
 \[
 \liminf_{m\downarrow0}\liminf_{N\to\infty}
 N^{-2}\log Z_{N,m}(\beta)

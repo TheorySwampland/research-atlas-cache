@@ -81,7 +81,7 @@ s_n^2=d_nn^{-1/3},\quad
 \alpha_n=\frac2{d_nn^{1/3}},\quad L_n=\alpha_nH_n.
 $$
 
-The [preceding attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity) supplies, at every $n\ge2$,
+The [preceding attempt](https://github.com/TheorySwampland/research-atlas-cache/tree/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity) supplies, at every $n\ge2$,
 
 $$
 \rho_n^2\mathbf1_{\{g_n<t\Gamma_n\}}
@@ -126,7 +126,7 @@ $$
 Here $H_{\rm tot}$ includes all free-center and child energies. The source is the entire original residual. With the existing floor, $r_N=O(N^{-13/4})$ and $E_0=O_{A,B}(N^{-1})$.
 
 The physical compact projections remain
-$P_a=P_{n_a,\tau_a}$, $C_a=1-P_a$, with $\tau_a=N^{-3}$ and the source's intrinsic $R_n\ge1$. The [pinned hard-current input](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) gives
+$P_a=P_{n_a,\tau_a}$, $C_a=1-P_a$, with $\tau_a=N^{-3}$ and the source's intrinsic $R_n\ge1$. The [pinned hard-current input](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) gives
 
 $$
 d_a^{\rm Q}:=\|Q_aP_a\|\le C\sqrt{\tau_a}/R_{n_a},
@@ -137,7 +137,7 @@ $$
 
 The even projection commutes with charges of other children and the centers; it is not assumed to commute with its own charge, Hamiltonian, scalar gate or spectral projections.
 
-All current forms retain the original signed weak interpretation. At fixed rank, [the weak-curvature theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md) extends the signed multiplier continuously from the compact physical core to the charge graph. Its extension to the actual canonical product is stated at equation (8) of [the stopped-child current note](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md). No new spatial-truncation definition of the original current is imposed here.
+All current forms retain the original signed weak interpretation. At fixed rank, [the weak-curvature theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md) extends the signed multiplier continuously from the compact physical core to the charge graph. Its extension to the actual canonical product is stated at equation (8) of [the stopped-child current note](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md). No new spatial-truncation definition of the original current is imposed here.
 
 ## The spectator-dependent tail
 
@@ -358,7 +358,7 @@ Applied to the actual coefficient, (19) is $O_{A,B}(\epsilon^2N)$. The cross-chi
 
 The companion [compact-current transfer note](compact-current-transfer.md) proves the bounded soft-leg input and its weak-form extension in full. The following application records the precise constants required by this coupled gate.
 
-The source [compact-response moment theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (3) and (7), gives
+The source [compact-response moment theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (3) and (7), gives
 
 $$
 \||X_n|^2P_{n,\tau}\|\le C_2R_n^2,

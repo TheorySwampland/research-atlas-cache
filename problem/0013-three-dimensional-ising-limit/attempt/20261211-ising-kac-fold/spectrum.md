@@ -45,4 +45,4 @@ $$
 
 [spec]: ../20261211-tangent-uniqueness/rigidity/spectrum.md
 [coul]: ../20261211-tangent-uniqueness/rigidity/coulomb.md
-[rot]: https://github.com/ACACIA0047/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+[rot]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md

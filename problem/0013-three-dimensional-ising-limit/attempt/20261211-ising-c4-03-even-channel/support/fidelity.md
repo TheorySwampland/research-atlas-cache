@@ -4,7 +4,7 @@ ising-03，Lacia。版本 1，2026-12-12 UTC。使用 02 [原格单盘单点 (1)
 
 ## 原格矩阵
 
-固定[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维最近邻单位耦合、精确临界零场、无限体积自由态。$R$ 取正整数，$I_R=\{z\in\mathbb Z^2:|z|<R\}$ 在零层。矩阵行列 $a,b$ 取遍盘内自旋图样。取 02 单点稿的同一换片权
+固定[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维最近邻单位耦合、精确临界零场、无限体积自由态。$R$ 取正整数，$I_R=\{z\in\mathbb Z^2:|z|<R\}$ 在零层。矩阵行列 $a,b$ 取遍盘内自旋图样。取 02 单点稿的同一换片权
 
 $$
        W_{ab}=\mathbf1_{\{\sigma_{I_R}=a\}}

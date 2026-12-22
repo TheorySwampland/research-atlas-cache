@@ -50,7 +50,7 @@ GKS 给 \(0\le a_j\le1\)。同一批前后的窗必须相同。设所有用到�
 
 与[同号柱位移](positive-cylinder-displacement.md)合并，还有一种不必预知哪批宽度的原壁质量大的判法。若对所有充分大的二幂宽度，\(M\le C\) 或 \(E_n A\ge b\log W\)，且所计的最小窗径趋于无穷，则有非高斯子列。若大于 \(C>0\) 的宽度无穷，对那一列用 (3)。否则 \(M\) 有界，而以前的 \(D_W\le C_\beta M\) 给原位移判据。等价地，若全部极限高斯，在 \(M\ge C\) 的任何无界列上必有 \(E_n A=o(\log W)\)，沿某列 \(M\) 还必须无界。要在这种情形推进，必须解释大量真实跨柱根为什么对几乎所有可用尺度如此不敏感，或证明它们确实会恢复方差。
 
-旧库在两次首碰之间已构造实际删簇，使指定两端 \(C,E\) 的 \(G_D(C,E)\) 下降固定比例。这个输入还不能直接充当 (1)。即使取两站读数 \(F=\sigma_C+\sigma_E\)，真实方差也是 \(2+2G_D(C,E)\)，而此次下降只有 \(2\Delta G_D(C,E)\)。在二点趋零时，二点损失的固定比例可以对应趋零的方差比例。此外旧停史的两端位置和余图已依电流选定。若要借用该结果，需要在**同一次删域操作**上把损失推广到具有足够总磁权的窗内端对，并分别核算恢复费用。[旧库的真实中段切断，式 (2)–(5)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/residual-magnetic-cut.md)
+旧库在两次首碰之间已构造实际删簇，使指定两端 \(C,E\) 的 \(G_D(C,E)\) 下降固定比例。这个输入还不能直接充当 (1)。即使取两站读数 \(F=\sigma_C+\sigma_E\)，真实方差也是 \(2+2G_D(C,E)\)，而此次下降只有 \(2\Delta G_D(C,E)\)。在二点趋零时，二点损失的固定比例可以对应趋零的方差比例。此外旧停史的两端位置和余图已依电流选定。若要借用该结果，需要在**同一次删域操作**上把损失推广到具有足够总磁权的窗内端对，并分别核算恢复费用。[旧库的真实中段切断，式 (2)–(5)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/residual-magnetic-cut.md)
 
 ## 已知一批键的磁功时，可以只用这一批
 

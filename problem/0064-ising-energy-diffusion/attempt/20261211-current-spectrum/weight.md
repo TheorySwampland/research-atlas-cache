@@ -1,6 +1,6 @@
 # 固定 Pauli 权重的守恒量与电流对偶
 
-2026-12-12 UTC。纸面定理，尚未作 Lean 核验。适用于原链。下文只需 $gh\ne0$ 和单位 $ZZ$ 耦合。旧稿的 [权重五证书](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/weight-five-retuning.md) 在零动量给出一个有限层见证。这里用绝对位置上的代数对偶同时处理任意固定权重、任意间距和所有动量。
+2026-12-12 UTC。纸面定理，尚未作 Lean 核验。适用于原链。下文只需 $gh\ne0$ 和单位 $ZZ$ 耦合。旧稿的 [权重五证书](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/weight-five-retuning.md) 在零动量给出一个有限层见证。这里用绝对位置上的代数对偶同时处理任意固定权重、任意间距和所有动量。
 
 ## 结论
 

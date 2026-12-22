@@ -18,7 +18,7 @@ $$
        (\log n/T)^a(n/R)^\epsilon .                                \tag{R2}
 $$
 
-也可在有限前缀 $3\le n\le X_i$ 中按 (R1) 取记录。若 $R_i\to\infty$、$X_i/R_i\to\infty$、$\epsilon_i\downarrow0$，下文有关切线与四点的推论均适用。有限前缀的原谱计数覆盖 $2^J R_i\le X_i$ 的每个整数 $J$。若还要求记录振幅超过给定的对数幂，只需在这列另验 $A(R_i)/(\log R_i)^a\to\infty$。[自适应泡环，式 (1)、(5)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md)
+也可在有限前缀 $3\le n\le X_i$ 中按 (R1) 取记录。若 $R_i\to\infty$、$X_i/R_i\to\infty$、$\epsilon_i\downarrow0$，下文有关切线与四点的推论均适用。有限前缀的原谱计数覆盖 $2^J R_i\le X_i$ 的每个整数 $J$。若还要求记录振幅超过给定的对数幂，只需在这列另验 $A(R_i)/(\log R_i)^a\to\infty$。[自适应泡环，式 (1)、(5)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md)
 
 ## 记录所在轴点的负曲率
 
@@ -53,7 +53,7 @@ $$
 
 ## 原磁质量的倍径能带
 
-用原轴 Stieltjes 质量平方谱在 $m=\sqrt{\text{质量平方}}$ 下的推前 $\rho$，写 $H(s)=\int e^{-sm}\rho(dm)$。原模型点态展开和临界全尺度壳比较给 $H(n)\asymp n q(n)$、$H(2s)\ge d H(s)$ 于全部充分大实数 $s$，$d>0$ 为模型常数。具体地，研究稿给 $q(n)\ge c n^{-3/2}$、$q(2n)\ge c q(n)$ 和 $q(n)=H(n)/(4\pi n)+O(n^{-2})$。实半径的倍径下界由 $H$ 单调并迭代整数界得到。[原格磁质量及展开，式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md) · [原壳比较与全尺度幂下界](three-radius.md#原模型输入)
+用原轴 Stieltjes 质量平方谱在 $m=\sqrt{\text{质量平方}}$ 下的推前 $\rho$，写 $H(s)=\int e^{-sm}\rho(dm)$。原模型点态展开和临界全尺度壳比较给 $H(n)\asymp n q(n)$、$H(2s)\ge d H(s)$ 于全部充分大实数 $s$，$d>0$ 为模型常数。具体地，研究稿给 $q(n)\ge c n^{-3/2}$、$q(2n)\ge c q(n)$ 和 $q(n)=H(n)/(4\pi n)+O(n^{-2})$。实半径的倍径下界由 $H$ 单调并迭代整数界得到。[原格磁质量及展开，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md) · [原壳比较与全尺度幂下界](three-radius.md#原模型输入)
 
 令 $\Sigma_R(v)=\rho([0,v/R])/H(R)$。存在 $D>1$ 及 $c_0,c_1,C>0$，使每个充分晚的 (R1) 和每个 $J\ge1$ 都有
 
@@ -82,7 +82,7 @@ $$
                             \quad(0<s<\infty).                       \tag{R5}
 $$
 
-因此这个切核在单位距离从下方接触边际纯幂。其单位倾斜磁质量的均值为 $1/2$、方差至多为 $1/2$，由 (R5) 在接触点取前两阶导数可见。上述质量带计数也可直接对 $L$ 重作，得到同一常数，并避免切线谱在带端有原子的取极限问题。这里接触和正密度质量带同时出现在高振幅的真实记录上。[完整轴切核及两侧支撑谱](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/axial-supporting-spectrum.md)
+因此这个切核在单位距离从下方接触边际纯幂。其单位倾斜磁质量的均值为 $1/2$、方差至多为 $1/2$，由 (R5) 在接触点取前两阶导数可见。上述质量带计数也可直接对 $L$ 重作，得到同一常数，并避免切线谱在带端有原子的取极限问题。这里接触和正密度质量带同时出现在高振幅的真实记录上。[完整轴切核及两侧支撑谱](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/axial-supporting-spectrum.md)
 
 取自由横截面 $\Gamma=[-\lfloor MR\rfloor,\lfloor MR\rfloor]^2\cap\mathbb Z^2$。以其自身最大转移本征值归一，记能量为 $H_\Gamma$、热迹为 $P_\Gamma(n)=\operatorname{Tr}e^{-nH_\Gamma}$。对固定 $t>0$、$n=\lfloor tR\rfloor$，存在严格正的固定紧区间 $I_t$ 使下列估计对所有充分大固定 $M$ 成立。先沿上述记录子列取 $R$ 的下极限，所得不等式为
 
@@ -93,7 +93,7 @@ $$
        \quad\text{若该列磁化场切线高斯}.                             \tag{R6}
 $$
 
-核对有限柱计数稿的精度假设。给定 $N$，取 $J=\lceil C'(N+1)\rceil$。在 (R3) 对应的切核能带中按指标相隔至少二选 $N$ 个。每个质量带权至少 $e^{-C N}$，改成质量平方后各带皆在 $[0,1]$ 且间隔至少 $c4^{-J}\ge e^{-C N}$。固定横频 $0<k_0\le |k|\le k_1$，取 $w=\exp[-\sqrt{|k|^2+m^2}]$，这些分离度及质量下界仍只花 $e^{-C N}$。Lagrange 插值分母最多含 $N-1$ 个间隔，给每个带任取一点的次数 $N-1$ 多项式评价 Gram 下界 $e^{-C N^2}$。逐带归一取期望并乘最低带质量，保留此阶。先加 $O(N^2)$ 个共同热时间层以压低固定窗以上的谱，所需高能指数矩由 (R5) 保证。例如切线质量满足 $\rho_{\rm lim}([0,m])\le eL(1/m)\le e\sqrt m$。这样制备范数的最小 Gram 本征值 $\gamma_N\ge e^{-C N^2}$。有限柱稿中横向两次平移差的式 (6)–(7) 在三个热距共删去至多 $C_t N^2 M\log(2+M)\gamma_N^{-2}+o_M(1)$ 个方向，使用带正时间宽度的体源即可。取 $N=\lfloor c_*\sqrt{\log M}\rfloor$ 且 $c_*$ 足够小，这个费用是 $o(M^2)$，而制备的奇方向有 $\asymp N M^2$ 个。原稿的相对热下界推出 (R6) 首式。在高斯子列，通过有限柱自身的二点作 Wick 扣除，这些方向给 $\prod_j(1+\lambda_j)$ 的热迹下界，$\lambda_j\ge c_t$，遂得次式。这里使用的是原有限柱的比较和磁化场的各阶矩传递。[有限柱的制备下界及横向差分 (6)–(7)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/separated-magnetic-mass-count.md) · [由奇态到原柱热迹](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/finite-magnetic-entropy.md)
+核对有限柱计数稿的精度假设。给定 $N$，取 $J=\lceil C'(N+1)\rceil$。在 (R3) 对应的切核能带中按指标相隔至少二选 $N$ 个。每个质量带权至少 $e^{-C N}$，改成质量平方后各带皆在 $[0,1]$ 且间隔至少 $c4^{-J}\ge e^{-C N}$。固定横频 $0<k_0\le |k|\le k_1$，取 $w=\exp[-\sqrt{|k|^2+m^2}]$，这些分离度及质量下界仍只花 $e^{-C N}$。Lagrange 插值分母最多含 $N-1$ 个间隔，给每个带任取一点的次数 $N-1$ 多项式评价 Gram 下界 $e^{-C N^2}$。逐带归一取期望并乘最低带质量，保留此阶。先加 $O(N^2)$ 个共同热时间层以压低固定窗以上的谱，所需高能指数矩由 (R5) 保证。例如切线质量满足 $\rho_{\rm lim}([0,m])\le eL(1/m)\le e\sqrt m$。这样制备范数的最小 Gram 本征值 $\gamma_N\ge e^{-C N^2}$。有限柱稿中横向两次平移差的式 (6)–(7) 在三个热距共删去至多 $C_t N^2 M\log(2+M)\gamma_N^{-2}+o_M(1)$ 个方向，使用带正时间宽度的体源即可。取 $N=\lfloor c_*\sqrt{\log M}\rfloor$ 且 $c_*$ 足够小，这个费用是 $o(M^2)$，而制备的奇方向有 $\asymp N M^2$ 个。原稿的相对热下界推出 (R6) 首式。在高斯子列，通过有限柱自身的二点作 Wick 扣除，这些方向给 $\prod_j(1+\lambda_j)$ 的热迹下界，$\lambda_j\ge c_t$，遂得次式。这里使用的是原有限柱的比较和磁化场的各阶矩传递。[有限柱的制备下界及横向差分 (6)–(7)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/separated-magnetic-mass-count.md) · [由奇态到原柱热迹](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/finite-magnetic-entropy.md)
 
 ## 三个半径的接触与切核
 
@@ -107,7 +107,7 @@ $$
 
 确实，在任一 $P(v)=1$ 的接触点，右侧非正，取等时 $v/2,3v/2$ 仍接触。若每道从 $1$ 可达的接触点都取等，归纳给整个 $\mathcal D$ 都接触。$\log(3/2)/\log2$ 无理，正负两个对数步长生成的非负整数和在实轴稠密，例如先利用无理旋转使 $l\log(3/2)$ 模 $\log2$ 接近指定余数，再减去非负的 $k\log2$。连续性遂给 $P\equiv1$。反之有非接触点时，取通向某个非接触 $\mathcal D$ 点的有限路径上的首次离开即得 (R6a)。取整造成的 $O(1)$ 个格距由同轴近邻斜率界支付。
 
-若没有 (R6a) 这种在接触半径上保持严格负值的三点读数，该记录切核就等于边际 Riesz 核。此时 $L(s)=s^{-1/2}$ 的质量 $m$ 谱正比于 $m^{-1/2}dm$，质量平方谱在 $[1,2]$ 有正且有界的密度。有限柱稿的对数能量估计 (9) 因而给 $\gamma_N\ge e^{-CN}$。在原 (7) 中取 $N=\lfloor c_*\log M\rfloor$，(R6) 两式中的 $\sqrt{\log M}$ 都可改为 $\log M$，热迹一式仍只用于高斯磁化子列。这一分岔在所选记录的同一场切线上判定。[正对数容量能带的制备下界，式 (9)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/separated-magnetic-mass-count.md)
+若没有 (R6a) 这种在接触半径上保持严格负值的三点读数，该记录切核就等于边际 Riesz 核。此时 $L(s)=s^{-1/2}$ 的质量 $m$ 谱正比于 $m^{-1/2}dm$，质量平方谱在 $[1,2]$ 有正且有界的密度。有限柱稿的对数能量估计 (9) 因而给 $\gamma_N\ge e^{-CN}$。在原 (7) 中取 $N=\lfloor c_*\log M\rfloor$，(R6) 两式中的 $\sqrt{\log M}$ 都可改为 $\log M$，热迹一式仍只用于高斯磁化子列。这一分岔在所选记录的同一场切线上判定。[正对数容量能带的制备下界，式 (9)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/separated-magnetic-mass-count.md)
 
 这给一个只需记录列上可测读数的非高斯判据。若某列 (R1) 对每个固定 $v\in\mathcal D$ 均有 $\liminf_R c_{\lfloor vR/2\rfloor}\ge0$，且固定某个 $t>0$ 后有
 
@@ -128,7 +128,7 @@ $$
                                                                     \tag{R7}
 $$
 
-所以在这种高斯记录上，即使从历史末端删掉任意 $m_R\to\infty$、$m_R=o(L_R)$ 个自然对数尺度的长度，原平方泡的剩余比例也趋一。单点记录的高振幅与这项过去的平方质量留存必须同时出现。[原磁四点的反泡下界 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+所以在这种高斯记录上，即使从历史末端删掉任意 $m_R\to\infty$、$m_R=o(L_R)$ 个自然对数尺度的长度，原平方泡的剩余比例也趋一。单点记录的高振幅与这项过去的平方质量留存必须同时出现。[原磁四点的反泡下界 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 在全接线的 $Q_{\lfloor n/4\rfloor}$ 中，令 $b_{\eta,n}$ 为中央格面上半宽 $\lfloor\eta n\rfloor$ 的方片没有通过开边连到盒边界的 FK 概率，$0<\eta<1/16$ 固定。周期绕圈与方片覆盖给 $\log P_\Gamma(n)\le C_{t,\eta}M^2\log(1/b_{\eta,n})$。因此在每条高斯记录子列，(R6) 给
 
@@ -137,6 +137,6 @@ $$
                \qquad(t>0).                                         \tag{R8}
 $$
 
-极限顺序是先固定 $M$ 送 $R$，再送 $M\to\infty$。若在某组记录上 $\limsup b_{\eta,\lfloor tR\rfloor}>0$，取其有固定正下界的子列再用原场紧性，所得任一场聚点都非高斯，全程保持 $p_*=3/2$。[同温绕圈及接线面片，式 (6)–(8)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/finite-magnetic-entropy.md)
+极限顺序是先固定 $M$ 送 $R$，再送 $M\to\infty$。若在某组记录上 $\limsup b_{\eta,\lfloor tR\rfloor}>0$，取其有固定正下界的子列再用原场紧性，所得任一场聚点都非高斯，全程保持 $p_*=3/2$。[同温绕圈及接线面片，式 (6)–(8)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/finite-magnetic-entropy.md)
 
-12 月 5 日的有序删簇稿给这一试验另一项约束。若 $A(n)$ 在全尾与某个正慢变函数双侧可比，则全部场切线高斯，所有上述记录须满足 (R7)–(R8)。在局部版本中，取该稿式 (10) 由实际两点和平方泡定义的 $I_R=[R e^{-4H_R},R e^{4H_R}]$，其中 $H_R=o(\log R)$。固定 $\delta>0$、$K_0>1$、$t,\eta$。在任何趋远的上述记录序列中，所有充分晚且 $b_{\eta,\lfloor tR\rfloor}\ge\delta$ 的记录，其 $I_R$ 都含有一段至多 $m$ 个连续二幂半径，$A$ 的最大最小比超过 $K_0$，$m$ 为与该记录无关的有限数。否则可抽出 $m_R\to\infty$ 的反例列，原稿的局部有序删簇使其所有场切线高斯，与 (R8) 冲突。这在同一边际记录上把有限 FK 观测、近宏观振幅变化和原磁谱联系起来。实际面片的逃避概率能否在这样的记录上保有正常数仍待证明。[有序删簇的全尾定理 (1)–(2) 与近宏观检验 (10)–(11)](https://github.com/ACACIA0047/ising-model-cache/blob/a7b4938842094601c8eeaad788f5cbfa78248a3c/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
+12 月 5 日的有序删簇稿给这一试验另一项约束。若 $A(n)$ 在全尾与某个正慢变函数双侧可比，则全部场切线高斯，所有上述记录须满足 (R7)–(R8)。在局部版本中，取该稿式 (10) 由实际两点和平方泡定义的 $I_R=[R e^{-4H_R},R e^{4H_R}]$，其中 $H_R=o(\log R)$。固定 $\delta>0$、$K_0>1$、$t,\eta$。在任何趋远的上述记录序列中，所有充分晚且 $b_{\eta,\lfloor tR\rfloor}\ge\delta$ 的记录，其 $I_R$ 都含有一段至多 $m$ 个连续二幂半径，$A$ 的最大最小比超过 $K_0$，$m$ 为与该记录无关的有限数。否则可抽出 $m_R\to\infty$ 的反例列，原稿的局部有序删簇使其所有场切线高斯，与 (R8) 冲突。这在同一边际记录上把有限 FK 观测、近宏观振幅变化和原磁谱联系起来。实际面片的逃避概率能否在这样的记录上保有正常数仍待证明。[有序删簇的全尾定理 (1)–(2) 与近宏观检验 (10)–(11)](https://github.com/TheorySwampland/ising-model-cache/blob/a7b4938842094601c8eeaad788f5cbfa78248a3c/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)

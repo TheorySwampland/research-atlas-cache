@@ -13,7 +13,7 @@ S\subseteq \{N>0:N\equiv2\pmod4,\ 3\nmid N\}.
 
 第二项中可将平方换成任意正次幂。第三项还可只检查下文的带指定张量因子的情形。特别可取 $N=2\cdot 7^r$，甚至只取任意稀疏的无穷子列。
 
-这里第二项是[上一单元所选亏格二量](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/genus-two-selected-integrality.md) $\mathcal T_2=nD^2/12$ 的普遍整性。对固定 $V$，它在 $n$ 奇、$D\equiv2\bmod4$ 时检测不到二进缺陷。定理的关键在于换到同一类别的另一个对象上检测。尚未证明第二或第三项。
+这里第二项是[上一单元所选亏格二量](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/genus-two-selected-integrality.md) $\mathcal T_2=nD^2/12$ 的普遍整性。对固定 $V$，它在 $n$ 奇、$D\equiv2\bmod4$ 时检测不到二进缺陷。定理的关键在于换到同一类别的另一个对象上检测。尚未证明第二或第三项。
 
 ## 两个常数项恒等式
 

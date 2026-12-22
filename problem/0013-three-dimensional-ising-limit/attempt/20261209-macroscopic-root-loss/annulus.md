@@ -15,7 +15,7 @@ $$
  \ge \frac{c' b(s,R)}{\log^2(e/b(s,R))}.                         \tag{2}
 $$
 
-$c_0>0$ 取小。两点振幅可以振荡。式 (2) 在每一盒宽按**当前实际泡增量的一次方**计入中间壳。原磁损根估计 (5) 的一般式用了增量的平方，正对数幂分支才保留一次方。较早的定端融合稿也在好列上逐壳计过一次。这里使用较晚的全尺度磁化率比较，把逐宽估计送入原损失加权律。[原磁损根估计 (4)–(6)](https://github.com/ACACIA0047/ising-model-cache/blob/05f6c3228bce722ec78ecacc25047fd326e4610a/research/critical-3d-ising-yang-mills-transfer/work/incipient-root-scale-transfer.md) · [定端融合 (1)–(3)](../20261205-four-source-bubble/crossover.md) · [全尺度二点比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/bb9bf9c09da9fc045506d6fb0bea69e034fb2f23/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+$c_0>0$ 取小。两点振幅可以振荡。式 (2) 在每一盒宽按**当前实际泡增量的一次方**计入中间壳。原磁损根估计 (5) 的一般式用了增量的平方，正对数幂分支才保留一次方。较早的定端融合稿也在好列上逐壳计过一次。这里使用较晚的全尺度磁化率比较，把逐宽估计送入原损失加权律。[原磁损根估计 (4)–(6)](https://github.com/TheorySwampland/ising-model-cache/blob/05f6c3228bce722ec78ecacc25047fd326e4610a/research/critical-3d-ising-yang-mills-transfer/work/incipient-root-scale-transfer.md) · [定端融合 (1)–(3)](../20261205-four-source-bubble/crossover.md) · [全尺度二点比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/bb9bf9c09da9fc045506d6fb0bea69e034fb2f23/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
 ## 逐锚证明
 
@@ -34,7 +34,7 @@ $$
  L_v=G(x,v),\quad M_v=G(z,v).
 $$
 
-两条长腿在 $A$ 上求和得到 $F_v\asymp u_R$。分母来自两种交叉配对的二访，每行平方核支付 $B_{CR}$。取 $A$ 为朝内八分环，$C_1s\le|v-x|_\infty\le c_1R$。两条短腿的长度处于同一固定倍程，MMS 夹逼、$q(t)\asymp u_t/t^3$ 和 $u_{2t}\lesssim u_t$ 给 $L_v\asymp M_v$。于是分母末和至多 $C\sum_A L_vM_v$。对完整二幂壳求和，$\sum_A L_vM_v\gtrsim [B_{cR}-B_{Cs}]_+$。另取整个边长 $\asymp R$ 的内向小立方，离 $x,z$ 均为 $\asymp R$。在其中 $\sum_A L_vM_v\gtrsim R^3h_R^2=J_R$。两个下界取大。固定倍壳的磁量可比给 $\sum_{z\in I_s(x)\ {\rm 内向}}G(x,z)\gtrsim s^3 q(6s)\asymp u_s$。这证得一阶矩下界，包括靠边的锚。有限宿主先按固定 $s,R$ 作自由耗尽。[首碰式 (14)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [双标真实删损 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/f2ad6bc3c4da78e52912d03c46b9c3ae177b2025/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md)
+两条长腿在 $A$ 上求和得到 $F_v\asymp u_R$。分母来自两种交叉配对的二访，每行平方核支付 $B_{CR}$。取 $A$ 为朝内八分环，$C_1s\le|v-x|_\infty\le c_1R$。两条短腿的长度处于同一固定倍程，MMS 夹逼、$q(t)\asymp u_t/t^3$ 和 $u_{2t}\lesssim u_t$ 给 $L_v\asymp M_v$。于是分母末和至多 $C\sum_A L_vM_v$。对完整二幂壳求和，$\sum_A L_vM_v\gtrsim [B_{cR}-B_{Cs}]_+$。另取整个边长 $\asymp R$ 的内向小立方，离 $x,z$ 均为 $\asymp R$。在其中 $\sum_A L_vM_v\gtrsim R^3h_R^2=J_R$。两个下界取大。固定倍壳的磁量可比给 $\sum_{z\in I_s(x)\ {\rm 内向}}G(x,z)\gtrsim s^3 q(6s)\asymp u_s$。这证得一阶矩下界，包括靠边的锚。有限宿主先按固定 $s,R$ 作自由耗尽。[首碰式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [双标真实删损 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/f2ad6bc3c4da78e52912d03c46b9c3ae177b2025/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md)
 
 磁损根的多标链矩给 $\nu_{x,R}(N_s>tu_s)\le C e^{-c\sqrt t}$，其证明只用 $F_v\lesssim u_R$、$F_x\asymp u_R$ 及 $u_{4s}\lesssim u_s$。以 $T=C_2\log^2(e/b)$ 截断 $N_s/u_s$，取 $C_2$ 足够大使高尾对均值的贡献小于 $c'b/4$。再扣掉 $N_s/u_s<c'b/4$，其余报告各付至多 $T$。这给 (2)，常数可以统一调小。
 

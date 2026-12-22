@@ -196,7 +196,7 @@ Define the optimized fixed-interior expression at general index charge by
 It is finite, nonnegative, and concave on the open cone
 \(\alpha_i>0,\ \alpha_i+\alpha_4>0\). Indeed \(K\ge0\), and the linear cost is positive there: if \(\alpha_4\ge0\) this is immediate; if \(\alpha_4<0\), use \(\lambda_p<\lambda_1+\lambda_2+\lambda_3\) to bound it below by \(\sum_i(\alpha_i+\alpha_4)\lambda_i>0\). A single fixed admissible radius gives a finite upper bound, while an infimum of affine functions is concave. A finite concave function is continuous on its open convex domain.
 
-The source's [geometry proof](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/geometry.md) identifies that cone with the problem's \(\mathscr D\) and proves continuity of \(\widehat s_{\mathrm{dress}}\) there. Therefore the strict gap at \((5,3,3,0)\) persists on an open four-dimensional neighborhood of this genuinely dressed point. More concretely, some neighborhood has
+The source's [geometry proof](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/geometry.md) identifies that cone with the problem's \(\mathscr D\) and proves continuity of \(\widehat s_{\mathrm{dress}}\) there. Therefore the strict gap at \((5,3,3,0)\) persists on an open four-dimensional neighborhood of this genuinely dressed point. More concretely, some neighborhood has
 
 \[
 \mathcal U_{\mathrm{int}}(\alpha)-\widehat s_{\mathrm{dress}}(\alpha)>0.03480.

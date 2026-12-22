@@ -65,7 +65,7 @@
  l(l+2\Delta_k-d)+C_{\rm rot}-C_{\rm rot}(\rho_k).
 \]
 
-非零层 \(l>0\) 上严格正，因为被全部 \(K_\mu\) 杀死的向量与生成该层的平移后裔都正交。对大 \(l\) 还有下界 \(l^2/2\)。逐次降低说明有 \(c_k>0\)，使有序平移框架 \(P_{\mu_1}\cdots P_{\mu_l}A_i/l!\) 的框架算子在本层至少为 \(c_k 2^{-l}I\)。这里用到的 Casimir 恒等式及框架论证也见[旧稿的固定族估计](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/family-transfer.md)。
+非零层 \(l>0\) 上严格正，因为被全部 \(K_\mu\) 杀死的向量与生成该层的平移后裔都正交。对大 \(l\) 还有下界 \(l^2/2\)。逐次降低说明有 \(c_k>0\)，使有序平移框架 \(P_{\mu_1}\cdots P_{\mu_l}A_i/l!\) 的框架算子在本层至少为 \(c_k 2^{-l}I\)。这里用到的 Casimir 恒等式及框架论证也见[旧稿的固定族估计](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/family-transfer.md)。
 
 将一个中心单场态送到在 \(z\) 插入该场且带有 \(Y\) 的降阶词。此线性映射在上述每个框架向量上的范数至多为 \(C_k^{l+1}\)。事实上，\(|A_i(z')Y\rangle\) 作为 \(z'\) 的函数在 \(\mathcal H_{<n}\) 中强实解析，由正核的双 Taylor 级数即得。用 Cauchy 估计再除以 \(l!\) 给出所述界。零范数关系在降阶词中也为零，见 [Casimir 证明的零关系处理](casimir.md#归纳与形状变量)。由框架下界及至多 \((\dim\rho_k)d^l\) 个框架向量，此映射在第 \(l\) 层的算子范数至多指数增长。
 

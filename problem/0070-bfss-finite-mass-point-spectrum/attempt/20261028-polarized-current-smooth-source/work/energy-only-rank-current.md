@@ -44,7 +44,7 @@ $$
 The new floor pays the calibration-weighted high-energy tail as well, so (2) is an observation on genuine low-window internal energy, not an uncontrolled weighted source tail.
 
 The source already has an all-rank calibrated observation in
-[rank-calibrated-mass-current.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-calibrated-mass-current.md), equations (12)--(14). Its observable is
+[rank-calibrated-mass-current.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-calibrated-mass-current.md), equations (12)--(14). Its observable is
 $\sum_n k_n(\delta)^2(\mathfrak e_N(n)+e_N^2\mathfrak p_N(n))$.
 The result here removes the entire count debit and uses only the remainder calibrations, after paying the bounded-current terms against the actual source. It does not reprove the already established deletion of fixed bounded ranks or the existence of an unspecified slow diagonal cutoff. It supplies no polynomial or logarithmic growth estimate for $c_n(\delta)$.
 
@@ -54,7 +54,7 @@ The source `main` branch was checked again for this batch and still equals
 `104716666422a5bb310d009b335baf713fea58a5`. Only the same research unit is used.
 
 The pinned
-[fixed-rank normal form](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md), equations (19)--(25), proves
+[fixed-rank normal form](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md), equations (19)--(25), proves
 
 $$
 M_{n,\alpha}=i[Q_{n,\alpha},D_{n,\alpha}]+R_{n,\alpha}.
@@ -73,7 +73,7 @@ $$
 The adjoint orientation holds as well. To avoid an arbitrary inflation of the observable, one may define $c_n(\delta)$ to be one plus the infimum of the nonnegative constants for which (5) holds for every form vector and all sixteen charges. The source theorem makes it finite. All intrinsic floors and the operators in (4) are fixed before the external parent forest is chosen.
 
 For the actual compact-response projection $P_{n,\tau}$ and $C_{n,\tau}=I-P_{n,\tau}$, the exact
-[compact-soft Ward identity](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md) gives the hard normal form established in the preceding attempt:
+[compact-soft Ward identity](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md) gives the hard normal form established in the preceding attempt:
 
 $$
 \begin{split}
@@ -91,7 +91,7 @@ $$
 The radius $R_n^{\rm ext}\ge1$ is the original intrinsic compact-response radius. The even $D^{\rm soft}$ and $D^{\rm hard}$ are bounded at each rank, uniformly for $0\le\tau\le1/2$. The odd $L^{\rm soft}$ includes the actual $[H_n,P_{n,\tau}]$ correction. No compact projection is commuted through $H_n$.
 
 For the detailed derivation and domain statement see
-[hard-current-dynamics.md](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/hard-current-dynamics.md).
+[hard-current-dynamics.md](https://github.com/TheorySwampland/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/hard-current-dynamics.md).
 All currents below use the original signed charge-graph forms. No absolute multiplication bound for $|M|$ is inferred.
 
 ## An all-rank weighted operator column

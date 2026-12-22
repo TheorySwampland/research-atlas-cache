@@ -152,7 +152,7 @@ $$
 $$
 by the multiplicative domain and local normality. The supports and the map are translation and color covariant by uniqueness in the marginal pairing. This is the bounded current statement required in [the charged bound](charged-bound.md).
 
-[old]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/current-jensen-support.md
-[fixed]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/current-fixed-algebra.md
+[old]: https://github.com/TheorySwampland/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/current-jensen-support.md
+[fixed]: https://github.com/TheorySwampland/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/current-fixed-algebra.md
 [hjx]: https://arxiv.org/pdf/0806.3635
 [takesaki]: https://doi.org/10.1016/0022-1236(72)90004-3

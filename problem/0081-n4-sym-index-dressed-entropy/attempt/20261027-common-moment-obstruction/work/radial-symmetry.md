@@ -1,6 +1,6 @@
 # Logarithmic convexity and radial symmetrization of the scalar-boundary Haar energy
 
-Date: 2026-10-27 (Asia/Shanghai). Source baseline: `ACACIA0047/n4-sym-superconformal-index@fa83ee2114784bf15feb4deebdc192b9a7d71d37`, especially `scalar-common-moment-hierarchy-65.md` and `scalar-haar-physical-coefficient-transfer-63.md`.
+Date: 2026-10-27 (Asia/Shanghai). Source baseline: `TheorySwampland/n4-sym-superconformal-index@fa83ee2114784bf15feb4deebdc192b9a7d71d37`, especially `scalar-common-moment-hierarchy-65.md` and `scalar-haar-physical-coefficient-transfer-63.md`.
 
 Status: complete analytic derivation, conditional only on the explicitly cited source's established scalar-normalized coefficient support when transferring to index coefficients. This is a theorem about the existing real-cycle modulus upper-bound method. It supplies no lower bound on the signed index.
 
@@ -159,5 +159,5 @@ Therefore any rigorous continuous-radius lower floor for this balanced expressio
 
 ## Source
 
-Pinned inputs: [complete physical Haar transfer](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-haar-physical-coefficient-transfer-63.md), [common-moment hierarchy](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-common-moment-hierarchy-65.md), and [scalar denominator convolution](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-full-source-window-upper-62.md). The logarithmic convexity and group symmetrization are proved above. The companion [exact total-variation pressure](total-variation-pressure.md) identifies the modulus quantity whose radial optimization is being bounded.
+Pinned inputs: [complete physical Haar transfer](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-haar-physical-coefficient-transfer-63.md), [common-moment hierarchy](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-common-moment-hierarchy-65.md), and [scalar denominator convolution](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-full-source-window-upper-62.md). The logarithmic convexity and group symmetrization are proved above. The companion [exact total-variation pressure](total-variation-pressure.md) identifies the modulus quantity whose radial optimization is being bounded.
 

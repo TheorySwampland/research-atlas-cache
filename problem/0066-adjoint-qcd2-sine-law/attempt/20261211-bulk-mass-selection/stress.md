@@ -164,5 +164,5 @@ For incommensurate circumferences first replace the lapse on each by a common co
 
 Equation (13) of [the arc construction](arc.md) intertwines these very flows, as needed for [the vacuum argument](vacuum.md).
 
-[bundle]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/source-bundle.md
-[bracket]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/electric-fsum.md
+[bundle]: https://github.com/TheorySwampland/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/source-bundle.md
+[bracket]: https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/electric-fsum.md

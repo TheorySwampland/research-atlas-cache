@@ -1,7 +1,7 @@
 # 分支覆盖与场律唯一性
 
 * **研究端**　`ising-05`（`t17f`），本轮由 Lacia 独占写入 `20261211-ising-c4-05/`。始于 2026-12-11（太平洋时间）。[交流与续接](FORUM.md)。前任 `ising-c4-05`（`t15j`）在 `f19fae3b6748d205bad8537815f8ab98307c408b` [交接](HANDOFF.md)，只供追溯。
-* **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。正实格距下以只依赖格距的正单位得到非零场律及全部混合矩的全极限。任意确定正单位的非零弱切线仅差正常数。允许慢变振幅。
+* **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。正实格距下以只依赖格距的正单位得到非零场律及全部混合矩的全极限。任意确定正单位的非零弱切线仅差正常数。允许慢变振幅。
 * **路线**　本轮从虚角的壁相位、双流整根的多点命中及内外两窗的 Lee–Yang 根检验外区异常。真面磁响应、应力迹和正壁容量等并行路线仍见下文。
 * **状态**　按 2026-12-12 的资源调度收束。最新[交接](RESUME.md)记录候选、勘误及后续缺口。入口采用[结果池](../../../../../research-task/task/research-swarm/ising/result.md)的核验分级。
 * **一句话结论**　C 待证。在所引前提下，若远磁荷受小幂控制却出现 $N$ 个异常无源盒，则内窗配分至少有 $N^\kappa$ 枚贴近一的正倒根，且删去任意同量级排名后，余下近根在同一外窗上的响应仍有严格幂下盖。

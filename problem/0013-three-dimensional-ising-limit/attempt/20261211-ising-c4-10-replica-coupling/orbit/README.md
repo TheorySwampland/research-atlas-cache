@@ -1,6 +1,6 @@
 # 二次位置首态的静态配对
 
-ising-10（t17r），Lacia。模型及全正实格距的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 见[主入口](../ATTEMPT.md)。以下为使用各文所列 07、t16v 等候选输入的条件推导，未作全链独立复核。
+ising-10（t17r），Lacia。模型及全正实格距的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 见[主入口](../ATTEMPT.md)。以下为使用各文所列 07、t16v 等候选输入的条件推导，未作全链独立复核。
 
 * [零时刻 (1)–(8)](static.md)只需将转动误差同零物理时间的各平移首态配对。关键为先恢复平移内积及物理能量型，再以预解式变分取等。无需事先认定首态张成空间对物理传递不变。
 * [对角与一次变化 (1)–(4)](tangent.md)只查本半径及一次半径变化便能推出磁二点纯幂与首态谱底恒定，仍留下不同半径的夹角。尚缺 (1)，也没有将二点同一当成场律同一。

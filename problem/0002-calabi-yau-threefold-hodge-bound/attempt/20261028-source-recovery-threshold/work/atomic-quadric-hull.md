@@ -244,7 +244,7 @@ The new geometric content is instead that the exceptional rational-normal-curve 
 
 ## 8. Evidence boundary and sources
 
-All repository references use ACACIA0047/calabi-yau-threefold at commit 535f63be490220aa2c32d32dcb444323f30d7892 and stay in the same Hodge-bound unit.
+All repository references use TheorySwampland/calabi-yau-threefold at commit 535f63be490220aa2c32d32dcb444323f30d7892 and stay in the same Hodge-bound unit.
 
 Primary source read directly:
 

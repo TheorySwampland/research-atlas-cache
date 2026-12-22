@@ -162,7 +162,7 @@ normalization nor proves tightness of the separated response.
 
 The unperturbed checkerboard action and magnetic contact
 observations are already in the
-[read-only Ising notes](https://github.com/ACACIA0047/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/checkerboard-noise.md).
+[read-only Ising notes](https://github.com/TheorySwampland/ising-model-cache/blob/c0d38e2a8e0560f0d374e1418b33b0aaad3b8ae9/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/checkerboard-noise.md).
 The calculation here is for its original trace-free metric
 derivative and the comparison of conditional noise with its
 separated magnetic visibility.

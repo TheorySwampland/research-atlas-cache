@@ -11,7 +11,7 @@ $$
  a_{N,s}(t)=\mathbb E\tau(\Gamma_S U_t\Gamma_S U_t^\ast),\qquad |S|=s .
 $$
 
-这里 $s$ 为固定正偶数，$\Gamma_S$ 为 Hermitian Clifford 单项式。复时间时用 $U_{-t}$ 代替 $U_t^\ast$。设 $\mu$ 为[旧单元的单根极限律](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/dynamical-limit.md)。按[曲率证明的动力学输入](curvature.md)，实时间上 $a_{N,s}(t)\to a_s(t)=\widehat\mu(t)^s$，其中 $\widehat\mu(t)=\int e^{itx}\,d\mu(x)$。
+这里 $s$ 为固定正偶数，$\Gamma_S$ 为 Hermitian Clifford 单项式。复时间时用 $U_{-t}$ 代替 $U_t^\ast$。设 $\mu$ 为[旧单元的单根极限律](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/dynamical-limit.md)。按[曲率证明的动力学输入](curvature.md)，实时间上 $a_{N,s}(t)\to a_s(t)=\widehat\mu(t)^s$，其中 $\widehat\mu(t)=\int e^{itx}\,d\mu(x)$。
 
 ## 以维数插值延长动力学估计
 

@@ -1,6 +1,6 @@
 # 光锥条件互信息与盘心配对
 
-ising-12，Lacia，2026-12-12 UTC。固定三维单位键最近邻 Ising 在精确临界、零场、无限体积自由态。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全正实格距、所有混合矩和任意正单位的非零弱切线比较。以下均为候选推导，尚未排除严格正或无穷的整锥损失。
+ising-12，Lacia，2026-12-12 UTC。固定三维单位键最近邻 Ising 在精确临界、零场、无限体积自由态。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全正实格距、所有混合矩和任意正单位的非零弱切线比较。以下均为候选推导，尚未排除严格正或无穷的整锥损失。
 
 ## 短长度上的磁系数
 

@@ -57,4 +57,4 @@ $$
 
 这证明 $M$ 在局域物理上同调上单射。没有把单射、精确低能时的物理 W 代数、逐个 UV 态的低能像或全部六维 OPE 数据设为输入。只要使用 (1) 的真空模。尤其，即使在 $u=0$ 的未变形限制映射有核，也不影响这里的结论。
 
-结合 (3) 得普通维数上界，包含半整数权。复用 [`30f74d7` 的物理 PBW 下界和全 OPE 比较](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/output/ade-identification.md) 即得两条原题结论。此处仍需确定局域输入对标准物理理论的适用性，尤其是无穿孔边界的完备性。此证明独立于[热态方案](moment.md)，不需要同时证明两套低能假设。
+结合 (3) 得普通维数上界，包含半整数权。复用 [`30f74d7` 的物理 PBW 下界和全 OPE 比较](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/output/ade-identification.md) 即得两条原题结论。此处仍需确定局域输入对标准物理理论的适用性，尤其是无穿孔边界的完备性。此证明独立于[热态方案](moment.md)，不需要同时证明两套低能假设。

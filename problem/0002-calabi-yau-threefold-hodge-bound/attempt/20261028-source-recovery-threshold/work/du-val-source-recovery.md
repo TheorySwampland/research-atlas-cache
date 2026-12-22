@@ -204,8 +204,8 @@ This sharpens the previous degree-four statement for these actual complete syste
 
 The highlighted local bad strata were already excluded by a pinned input underused in the last handoff. The new consequences are one-canonical ordinary discrepancy dominance, a trivial residual multiplier ideal, a uniform profile through \(t=1\), and complete-multiple freeness from degree two. They do not prove degree-one freeness, a uniform \(V\)-bound, a bound for the old \(\tau\), or a smaller integral source volume. Nothing here establishes global Hodge or birational boundedness, or deformation finiteness of all smooth models.
 
-- Pinned all-Chern theorem: <https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/all-chern-canonical-section-normality.md>.
-- Pinned conductor theorem: <https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/nef-big-conductor-normality.md>.
+- Pinned all-Chern theorem: <https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/all-chern-canonical-section-normality.md>.
+- Pinned conductor theorem: <https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/nef-big-conductor-normality.md>.
 - Current assumption audit, marked-tuple base preservation, quadratic-normalization test §6, and uniform residual adjoint recovery §§3–4, through commit c8735e1fee12997e18e32d5ed267442083da3aa8.
 - Höring–Secci PDF, Theorem 2.7: <https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DAE7545205334638AA4AE4F26CB60672/S1474748024000604a.pdf/fano-fourfolds-with-large-anticanonical-base-locus.pdf>.
 - Kollár, *Singularities of pairs*, Theorem 7.5.1 and its proof, PDF p. 43: <https://arxiv.org/pdf/alg-geom/9601026>.

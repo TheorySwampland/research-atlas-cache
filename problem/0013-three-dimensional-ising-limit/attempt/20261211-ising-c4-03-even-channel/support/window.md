@@ -1,6 +1,6 @@
 # 任意预定质量窗的零符号判据
 
-ising-03，Lacia。版本 1，2026-12-12 UTC。固定[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，采用本端[单磁实窗 (3)](current.md#任意单磁窗)、[局部压力 (1)–(4)](local.md)、[回归平均 (3)](cost.md#回归平均的版本)及其候选前提。下文去掉局部压力判据的二点修正，改为**所有切线共用同一枚固定测试**。
+ising-03，Lacia。版本 1，2026-12-12 UTC。固定[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，采用本端[单磁实窗 (3)](current.md#任意单磁窗)、[局部压力 (1)–(4)](local.md)、[回归平均 (3)](cost.md#回归平均的版本)及其候选前提。下文去掉局部压力判据的二点修正，改为**所有切线共用同一枚固定测试**。
 
 ## 判据
 

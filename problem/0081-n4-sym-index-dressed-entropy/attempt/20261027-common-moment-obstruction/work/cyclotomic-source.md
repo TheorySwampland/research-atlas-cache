@@ -4,13 +4,13 @@ Date: 2026-10-28. Twelfth continuation. This batch changes only the existing att
 
 ## Inherited input
 
-The read-only source is `ACACIA0047/n4-sym-superconformal-index`, pinned to `fa83ee2114784bf15feb4deebdc192b9a7d71d37`.
+The read-only source is `TheorySwampland/n4-sym-superconformal-index`, pinned to `fa83ee2114784bf15feb4deebdc192b9a7d71d37`.
 
-The principal input is [scalar-dense-assembly-finite-head-transfer-61.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-dense-assembly-finite-head-transfer-61.md): its equations (13)--(19) give the rank-independent finite-head operator and the exact normalized trace polynomial, while the final scalar-degree statement gives degree at most $(m+2)K$. The file was read through these formulas. Its companion [scalar-full-source-finite-rank-trace-61.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-full-source-finite-rank-trace-61.md) explains why infinite-shift commutators must precede compression. No new operator-norm hypothesis is added.
+The principal input is [scalar-dense-assembly-finite-head-transfer-61.md](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-dense-assembly-finite-head-transfer-61.md): its equations (13)--(19) give the rank-independent finite-head operator and the exact normalized trace polynomial, while the final scalar-degree statement gives degree at most $(m+2)K$. The file was read through these formulas. Its companion [scalar-full-source-finite-rank-trace-61.md](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-full-source-finite-rank-trace-61.md) explains why infinite-shift commutators must precede compression. No new operator-norm hypothesis is added.
 
 The pure scalar identity $\mathcal I_{U(m)}(x)=(x;x)_m^{-1}$ is the same established Cauchy/Schur identity underlying that source's fermion partition function. This batch keeps it intact when estimating the physical perturbation; bounding the scalar source by the full matrix dimension instead would unnecessarily lose an extra power of the effective rank in the scalar logarithmic cost.
 
-The original support, grading and window conventions are those of [coefficient.md](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/coefficient.md) and the read-only problem statement. No reference entropy is used to prove the new identities or estimates.
+The original support, grading and window conventions are those of [coefficient.md](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/coefficient.md) and the read-only problem statement. No reference entropy is used to prove the new identities or estimates.
 
 ## Additional deductions in this batch
 

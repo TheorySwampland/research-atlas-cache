@@ -33,7 +33,7 @@ $\xi_+$ 与实单位 $w$ 的选择无关，由横向 $\operatorname{Spin}(8)$ �
  \tau\big(R^+_{12}[S^-_{12}]_W\big)=\frac1{12}. \tag{3}
 \]
 
-这里复用[旧单元的有界自旋计算](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/point-bounded-spin-source.md)，下面给出在本次域条件下的核对。写 $Q_\alpha=D_\alpha+M_\alpha$ 分别为动量和二次项，$q=\sqrt E$。同能矩阵元用实径向紧截断取极限。由弱维里公式和两个超荷符号间交叉项的迹消去，
+这里复用[旧单元的有界自旋计算](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/point-bounded-spin-source.md)，下面给出在本次域条件下的核对。写 $Q_\alpha=D_\alpha+M_\alpha$ 分别为动量和二次项，$q=\sqrt E$。同能矩阵元用实径向紧截断取极限。由弱维里公式和两个超荷符号间交叉项的迹消去，
 \[
  \frac1{16}\sum_\alpha\tau([M_\alpha]_W\Gamma_\alpha)=q/3,
  \qquad \frac1{16}\sum_\alpha\tau([D_\alpha]_W\Gamma_\alpha)=2q/3 .

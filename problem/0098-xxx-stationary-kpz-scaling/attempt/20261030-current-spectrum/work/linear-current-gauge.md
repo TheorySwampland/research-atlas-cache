@@ -12,7 +12,7 @@ This note asks whether the selected critical Ishimori current bound
 \tag{1}
 \]
 
-can be improved using a better spatial spin primitive. The reference [time-integrated-current theorem](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/regularized-current-resolvent.md) proves (1), after its current and clock normalization are converted to
+can be improved using a better spatial spin primitive. The reference [time-integrated-current theorem](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/regularized-current-resolvent.md) proves (1), after its current and clock normalization are converted to
 
 \[
 A n_j=\kappa(g_j-g_{j-1}),\qquad

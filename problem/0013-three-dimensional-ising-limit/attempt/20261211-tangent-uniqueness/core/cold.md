@@ -20,7 +20,7 @@ $$
 $$
  0\le G(x,y)-g(x,y)\le C(L^{-1}+t L^3)\le C t^{1/4}.              \tag{2}
 $$
-在 $x$ 的 $L$ 盒内自由截断，临界误差由六面镜像界和红外上界给 $C/L$。具体地，在无限格的 $xy,0$ 试验中分量留盒的未归一质量至多为盒内二点，因为逐内部记录的外配分比随增域下降。碰任一面费用至多两倍像腿，这由[折叠比较](../../20261211-critical-magnetic-path/paper/reflection.tex)同一 $v_U,h_U,w_U$ 的 Cauchy–Schwarz 得到，亦见[真不触面公式](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-brownian-barrier.md)。在自由盒变温的代价逐键至多二。再增域即得 (2)。由于 $G(x,y)\ge c R^{-2}$，相对误差 $O(t^{1/8})$。故较小窗口内所有涉及的原图腿都可精确到所需的任一固定相对精度，泡上界直接用 $g\le G$。
+在 $x$ 的 $L$ 盒内自由截断，临界误差由六面镜像界和红外上界给 $C/L$。具体地，在无限格的 $xy,0$ 试验中分量留盒的未归一质量至多为盒内二点，因为逐内部记录的外配分比随增域下降。碰任一面费用至多两倍像腿，这由[折叠比较](../../20261211-critical-magnetic-path/paper/reflection.tex)同一 $v_U,h_U,w_U$ 的 Cauchy–Schwarz 得到，亦见[真不触面公式](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-brownian-barrier.md)。在自由盒变温的代价逐键至多二。再增域即得 (2)。由于 $G(x,y)\ge c R^{-2}$，相对误差 $O(t^{1/8})$。故较小窗口内所有涉及的原图腿都可精确到所需的任一固定相对精度，泡上界直接用 $g\le G$。
 
 ## 带自由末端的两项替换
 

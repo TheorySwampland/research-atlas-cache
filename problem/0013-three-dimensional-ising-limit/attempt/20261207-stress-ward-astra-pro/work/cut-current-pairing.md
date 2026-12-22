@@ -16,7 +16,7 @@ $$
 $$
 事实上边界 Walsh 变换在半图自旋和中插入 $\prod_{b\in B}\sigma_b$；逐点 $K^{1/2}$ 的本征值相对于空集正好为 $t^{|B|/2}$。共同因子由真空范数一确定。磁源态是 $\Phi_f=A_R^{-1}\sum_y f(y/R)\Phi_y$，上源同理。取时间端耗尽即回到稳态圆柱。
 
-固定有向键 $u,v=u+e_1$。令 $C\subset\Gamma\setminus\{u,v\}$，以 $Cu,Cv$ 表示添上相应单点。按[原转移核的 Pauli 约定](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-transfer-current.md)，该键对 $J_1$ 的贡献把 $|Cu\rangle$ 送到 $-|Cv\rangle/2$，反向系数为 $+1/2$。故对给定 $y,z$ 的矩阵元为
+固定有向键 $u,v=u+e_1$。令 $C\subset\Gamma\setminus\{u,v\}$，以 $Cu,Cv$ 表示添上相应单点。按[原转移核的 Pauli 约定](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-transfer-current.md)，该键对 $J_1$ 的贡献把 $|Cu\rangle$ 送到 $-|Cv\rangle/2$，反向系数为 $+1/2$。故对给定 $y,z$ 的矩阵元为
 $$
  \frac{1}{2\mathcal Z}\sum_C t^{|C|+1}
  \bigl[Z_H(Cu\triangle\{y\}) Z_H(Cv\triangle\{z\})

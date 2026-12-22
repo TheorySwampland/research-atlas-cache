@@ -41,7 +41,7 @@
 
 ## 对合留下的因子
 
-按[八阶塔中同一支撑计算](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight.md#canonical-sector-and-intermediate-involution)，$Y$ 对应标号为 $(2a,0)$ 和 $(2a,M/2)$。以后一列为负号给一个型零对合，整权扭模是所有 $(2a+1,0)$ 的和，临界维数恰为 $O$，其 orbifold 为 $X$。这由两条支撑的交取正交商直接得到。故[对合插入与扭迹](critical-sign.md)给
+按[八阶塔中同一支撑计算](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight.md#canonical-sector-and-intermediate-involution)，$Y$ 对应标号为 $(2a,0)$ 和 $(2a,M/2)$。以后一列为负号给一个型零对合，整权扭模是所有 $(2a+1,0)$ 的和，临界维数恰为 $O$，其 orbifold 为 $X$。这由两条支撑的交取正交商直接得到。故[对合插入与扭迹](critical-sign.md)给
 \[
  2D(X)\equiv D(Y)+3O\pmod{24}.
 \]

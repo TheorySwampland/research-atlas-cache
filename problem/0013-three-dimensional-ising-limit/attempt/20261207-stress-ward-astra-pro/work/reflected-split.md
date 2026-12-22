@@ -69,7 +69,7 @@
 这里 \(S_+\) 是 (4) 对 (3) 第一族按原系数求和并施加 Ward 权重的结果，\(S_-\) 是第二族的相同读数。上界见[完整余项的局部估计](folded-bulk.md)。给出不使用标度指数或旋转不变切向极限的下界证明。
 
 记 \(q(n)=G(ne_1),\ q_j=q(2^j),\ H_j=\sum_{k=0}^j 8^kq_k\)。MMS 比较给出
-\(q(|z|_1)\le G(z)\le q(|z|_\infty)\)，且 \(q\) 递减。按壳求和得 \(\chi_{2^j}\le C H_j\)；原点质量可吸收进常数，因为 \(q(1)>0\)。只需 \(q_j\le C2^{-j}\) 及临界下界 \(H_j\gtrsim 2^{4j/3}\)。前者为红外界与 MMS 的推论，后者由 \(\chi_R\gtrsim R^{4/3}\) 给出。相应输入与推导见 [Duminil-Copin–Panis，定理 1.3 及 MMS 比较](https://arxiv.org/html/2404.05700v2) 和[固定版本的 susceptibility 下界](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)。
+\(q(|z|_1)\le G(z)\le q(|z|_\infty)\)，且 \(q\) 递减。按壳求和得 \(\chi_{2^j}\le C H_j\)；原点质量可吸收进常数，因为 \(q(1)>0\)。只需 \(q_j\le C2^{-j}\) 及临界下界 \(H_j\gtrsim 2^{4j/3}\)。前者为红外界与 MMS 的推论，后者由 \(\chi_R\gtrsim R^{4/3}\) 给出。相应输入与推导见 [Duminil-Copin–Panis，定理 1.3 及 MMS 比较](https://arxiv.org/html/2404.05700v2) 和[固定版本的 susceptibility 下界](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/nonsummable-tangent.md)。
 
 无穷多个 \(j\) 满足 \(8^j(q_j-q_{j+1})\ge H_j/32\)。否则令 \(t_j=8^jq_j/H_j\)。若在整个尾部 \(t_j<1/4\)，则 \(H_j/H_{j-1}=(1-t_j)^{-1}<4/3\)，与增长下界矛盾。一旦在尾部 \(t_j\ge1/4\)，假设给 \(q_{j+1}\ge (7/8)q_j\)，且 \(t_{j+1}\ge7t_j/(1+7t_j)>1/4\)。迭代后与 \(q_j\le C2^{-j}\) 矛盾。因此在这些尺度上同时有
 \[

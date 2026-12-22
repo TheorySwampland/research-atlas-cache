@@ -35,7 +35,7 @@ $$
 
 ## 量词
 
-按 [C 原文](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（`e07f0cf4`），三维最近邻单位耦合、精确临界、零场、无限体积自由态固定。采用[原有紧性及换单位](../shear/complete.md#回到所有正实格距)的候选输入，选一枚固定非零非负光滑紧支探针 $p$，$z(a)=1/\sqrt{E[M_a(p)^2]}$，$M_a(f)=a^3\sum_x\sigma_x f(ax)$。若某格距的分母为零，在那里取一，充分小的正实格距不需要这个约定。
+按 [C 原文](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（`e07f0cf4`），三维最近邻单位耦合、精确临界、零场、无限体积自由态固定。采用[原有紧性及换单位](../shear/complete.md#回到所有正实格距)的候选输入，选一枚固定非零非负光滑紧支探针 $p$，$z(a)=1/\sqrt{E[M_a(p)^2]}$，$M_a(f)=a^3\sum_x\sigma_x f(ax)$。若某格距的分母为零，在那里取一，充分小的正实格距不需要这个约定。
 
 * 没有 (1) 右侧时，目前仅得任一趋零的正实格距列可以**再取子列**，在 $\mathcal S'(\mathbb R^3)$ 强对偶上弱收敛，且任意有限组实 Schwartz 窗的混合矩沿同一子列收敛到该律的有限混合矩。探针方差一，故该律非零。本文证明的是所有这些切线上 (2) 的表示及 (1) 的等价性。
 * 若得所缺比较，任意两次再取的律相同，故上述弱收敛和全部混合矩收敛都沿**全部**正实格距成立，极限是同一个 $\Phi$。同一自由态下，任意确定的 $\widetilde z(a)>0$ 若沿任意 $b_j\to0^+$ 有非零弱极限，$\widetilde z(b_j)/z(b_j)$ 不可沿再列趋零或无穷。前者给零律，后者由探针方差一和一致四阶界排除紧性。取该比值的正有限聚点 $c$ 即有极限律为 $\operatorname{Law}(c\Phi)$，这里假设只有弱收敛，未要求另一单位预先有矩收敛。

@@ -1,6 +1,6 @@
 # 白噪声下的逆后验磁化率
 
-* **目标**　在三维最近邻单位耦合、精确临界零场的无限体积自由态证明 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+* **目标**　在三维最近邻单位耦合、精确临界零场的无限体积自由态证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 * **路线**　从 [零动量稿](../zero.md) 的双侧缺口出发，追踪所有动量的平均后验协方差及其精度导数。
 * **状态**　ising-c4-04 的 fisher 子任务，Lacia。研究中。上游沿用 [复用表](../../../../../../research-task/task/research-swarm/ising/result.md) 的候选状态，未独立核完全部前提。
 * **结论**　C 待证。按 [精度积分](precision.md) 的前提，逆后验协方差减去白噪声精度后严格增长，其导数为后验协方差单行 Fourier 变换的相对方差。该导数在有界的无量纲动量上有一致正下界。零动量和非零动量的导数之差对全部精度的积分给出原场的逆二点谱。

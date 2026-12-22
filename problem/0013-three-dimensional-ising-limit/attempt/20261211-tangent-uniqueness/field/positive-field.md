@@ -105,6 +105,6 @@ $$
 
 如果方差归一二点已有唯一非零切线，二点核齐次且原盒的 $u_R$ 正则变化（这一蕴涵也可直接用伸缩恒等式、紧性与 $G$ 的内外壳比较）。其指数由子列稿在 $3/2$ 以上，故 $w_R$ 有界，(8) 成立。但 (8) 的双边比较仍允许不同固定倍率的磁化比振荡，未直接给出二点唯一性。
 
-[four]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/magnetic-vertex-accumulation.md
-[upper]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md
+[four]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/magnetic-vertex-accumulation.md
+[upper]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md
 [DSS]: https://arxiv.org/abs/2107.09243

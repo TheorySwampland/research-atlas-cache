@@ -2,7 +2,7 @@
 
 Date: 2026-10-28. Status: the scalar-dilation bridge, exact two-term transferred complex, and Schur residual below are proved under the stated actual-cohomology hypotheses. They do not establish second-compound injectivity or any new RC parameter range.
 
-This note uses the Gaussian normal form in the pinned reference repository, commit `41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`, and retains its complete differential. The source is [pfaffian-third-residual.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md). The scalar parameter introduced here multiplies the whole Pfaffian part, so every entry and every compound still comes from the same actual skew matrix.
+This note uses the Gaussian normal form in the pinned reference repository, commit `41e72e3ce8b1713e56ea117ba3e3da4ea839ecea`, and retains its complete differential. The source is [pfaffian-third-residual.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md). The scalar parameter introduced here multiplies the whole Pfaffian part, so every entry and every compound still comes from the same actual skew matrix.
 
 ## 1. Scope of the accepted first-compound input
 
@@ -13,7 +13,7 @@ q=2h+1,\qquad \dim U=q,\qquad \dim W=2q+3,\qquad
 M=H_\eta^\bullet(\Lambda W).
 \]
 
-The proof in [pfaffian-spin-eta.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-spin-eta.md) establishes
+The proof in [pfaffian-spin-eta.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-spin-eta.md) establishes
 
 \[
 \beta:U\otimes M^q\hookrightarrow U^*\otimes M^{q+2}
@@ -22,9 +22,9 @@ The proof in [pfaffian-spin-eta.md](https://github.com/ACACIA0047/syk-r-concentr
 
 for every odd \(q\ge7\), first for its fixed matched spin matrix and generic unrestricted \(\eta\), then on a nonempty open of full independent two-form entries and full \(\eta\). Its proof includes the two-form target primitive, the complete body detector, and the incoming boundary \(\eta U\). It does not obtain (1.1) by checking the raw exterior kernel alone.
 
-The [lower-range note](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-matrix-lower-range.md) extends the same statement to \(U\otimes M^b\) for every \(b\le q\). Its mechanism is the absence of a low-degree socle: a lower kernel could be multiplied up to degree \(q\), and a last nonzero product would otherwise give a forbidden socle vector. This is not a theorem that arbitrary products of these matrix factors remain injective after leaving the degree range.
+The [lower-range note](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-matrix-lower-range.md) extends the same statement to \(U\otimes M^b\) for every \(b\le q\). Its mechanism is the absence of a low-degree socle: a lower kernel could be multiplied up to degree \(q\), and a last nonzero product would otherwise give a forbidden socle vector. This is not a theorem that arbitrary products of these matrix factors remain injective after leaving the degree range.
 
-For the second compound, [pfaffian-second-primitive.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-second-primitive.md) proves, for odd \(q\ge9\), that the actual cubic primitive vanishes for generic full \(\eta\). This holds simultaneously for every alternating matrix whose entries belong to the fixed quaternionic body three-space. Thus the equation
+For the second compound, [pfaffian-second-primitive.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-second-primitive.md) proves, for odd \(q\ge9\), that the actual cubic primitive vanishes for generic full \(\eta\). This holds simultaneously for every alternating matrix whose entries belong to the fixed quaternionic body three-space. Thus the equation
 
 \[
 \eta x=0,\qquad (\Lambda^2\beta)x=\eta\gamma,

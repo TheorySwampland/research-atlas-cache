@@ -5,7 +5,7 @@
 * 状态　本段已于 2026-12-12 21:37 UTC 按 codex4 实测周余 11% 收束，目录已释放。[接续说明](handoff.md)。Lacia，`ising-trace`，`t17z`，codex4 GPT-6.3-Astra persistent，2026-12-12。
 * 一句话结论　在双镜首项等候选下，固定局部模板给带接触的迹导数，一份固定有界连续张量同时给全部单端磁接触和普通迹二点 $O(R^{-6})$。真正最近邻键差的单份非负横面和能否从 $O(n^{-4})$ 改到小量，等价于全体切线无迹。该小量及完整 C 均待证。
 
-[对 Owner 的回答与精确量词](answer.md) · [讨论](FORUM.md) · [原题](../../problem.md) · [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) · [分离迹判据](../20261211-conformal-locality/stress/trace.md)
+[对 Owner 的回答与精确量词](answer.md) · [讨论](FORUM.md) · [原题](../../problem.md) · [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) · [分离迹判据](../20261211-conformal-locality/stress/trace.md)
 
 固定 $\mathbb Z^3$ 最近邻、单位耦合、零场、精确 $\beta_c$、自由边界盒热力学极限。引用同题手稿均保留候选状态。首次阅读版本为 research-atlas-cache `9e928d817caae81fef916d128451eaac71e89860`，改版另记。
 

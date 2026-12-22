@@ -2,7 +2,7 @@
 
 [入口](ATTEMPT.md) · atlas-69
 
-本节补足 $SU(3)$ 普通角标签 $\lambda=(n,b,m,d)$ 中 $m,d$ 固定时的开端上界和相应的连通图限制。沿用[旧稿的中性根与符号选择思路](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md)，直接在固定外方向的 $\operatorname{Spin}(8)$ 纤维作变分，无须给定内部本征值间隔。
+本节补足 $SU(3)$ 普通角标签 $\lambda=(n,b,m,d)$ 中 $m,d$ 固定时的开端上界和相应的连通图限制。沿用[旧稿的中性根与符号选择思路](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md)，直接在固定外方向的 $\operatorname{Spin}(8)$ 纤维作变分，无须给定内部本征值间隔。
 
 ## 计数参数
 

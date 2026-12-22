@@ -321,7 +321,7 @@ The conic discriminant is empty because \(W\to B\) is smooth. Both \(R\) and \(C
 n_0+\sigma^*n_0=4R+4C_{10}.
 \tag{NB30}
 \]
-In particular the actual correction is \(D_0=4C_{10}\). It satisfies [the preceding signed-trace estimate](orbit-root-discriminant-budget.md), \(D_0\le1360E_0\), with \(E_0=C_{10}\), as well as the actual inequality \(n_0C_{10}\ge0\). The constant \(1360\) was derived in this attempt; [the pinned conic-base source](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) supplies the underlying conic and normal inputs.
+In particular the actual correction is \(D_0=4C_{10}\). It satisfies [the preceding signed-trace estimate](orbit-root-discriminant-budget.md), \(D_0\le1360E_0\), with \(E_0=C_{10}\), as well as the actual inequality \(n_0C_{10}\ge0\). The constant \(1360\) was derived in this attempt; [the pinned conic-base source](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) supplies the underlying conic and normal inputs.
 
 At the final wall (NB27), the actual nef base term is \(b_0=h_0^*A_B\), with final scaling parameter one. It vanishes on \(C_{10}\). Thus the example includes an actual base pullback and does not replace it by an unrelated nef class.
 

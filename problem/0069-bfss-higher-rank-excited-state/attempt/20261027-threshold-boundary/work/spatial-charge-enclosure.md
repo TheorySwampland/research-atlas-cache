@@ -14,7 +14,7 @@ The preceding [compact charge certificate](compact-charge-certificate.md) bounds
 
 by complete Hermite matrices. Its occupation cutoff pays a noncommuting charge error. This note instead uses scalar **physical position** cutoffs, for which that error has an exact localization identity. A separate bounded-domain argument controls all omitted Laplacian modes. Neither argument assumes a numerical eigenstate moment, a limiting absorption principle, or an exterior inverse bound.
 
-Fix rank \(N\ge2\), \(D=9(N^2-1)\), and the full gauge-singlet Hilbert space with its entire Clifford module. Let Q be one real-unit-spinor undeformed supercharge, with \(Q^2=H_N\) on physical states. The canonical formula and closed realization are the source [charge algebra](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex), `eq:deformed-charge` at h=1,m=0 and `lem:domains`. Write
+Fix rank \(N\ge2\), \(D=9(N^2-1)\), and the full gauge-singlet Hilbert space with its entire Clifford module. Let Q be one real-unit-spinor undeformed supercharge, with \(Q^2=H_N\) on physical states. The canonical formula and closed realization are the source [charge algebra](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex), `eq:deformed-charge` at h=1,m=0 and `lem:domains`. Write
 
 \[
 Q=Q_{\rm kin}+V_Q(X),\quad

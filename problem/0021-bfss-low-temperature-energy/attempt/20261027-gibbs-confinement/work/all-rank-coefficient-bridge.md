@@ -20,7 +20,7 @@ u_{N,m}(\beta)=E_{N,m}(1/\beta).
 \]
 The three inherited mathematical inputs are explicit.
 
-1. The [source singlet rank continuity, equation (20)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md#actual-gibbs-modulus) states that for fixed m>0 and compact I in (0,infinity),
+1. The [source singlet rank continuity, equation (20)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md#actual-gibbs-modulus) states that for fixed m>0 and compact I in (0,infinity),
 \[
 (p_{n,m}(\beta)-p_{n+r,m}(\beta))_+
 \le C_{m,I}(r/n)^{1/7}
@@ -30,7 +30,7 @@ The three inherited mathematical inputs are explicit.
 \]
 It is a comparison of the actual physical pressures at the prescribed common m and beta. It does not assume a pressure limit. This batch reads and uses its stated conclusion and retains the proof status of its physical recovery construction.
 
-2. The [source extensive global heat, equation (2)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md#physical-theorem) supplies, at a fixed beta_0>0,
+2. The [source extensive global heat, equation (2)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md#physical-theorem) supplies, at a fixed beta_0>0,
 \[
 \log Z_{N,m}(\beta_0)
 \le C_{\beta_0}N^2+9(N-1)\log(1/m),\qquad0<m\le1.

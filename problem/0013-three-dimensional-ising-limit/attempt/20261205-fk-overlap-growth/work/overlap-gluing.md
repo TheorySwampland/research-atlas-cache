@@ -11,7 +11,7 @@
    \le B_L,\qquad B_L=\sum_{z\in[-L,L]^3}G_\infty(0,z)^2 .
  \tag{1}
 \]
-最后一步用自由二点增域及每种位移至多 \(L^3\) 对。普通双无源电流的并图也有同簇概率 \(G_D(x,y)^2\)，因此其簇质量平方和有同一期望。式 (1) 只需站对事件。若某个下方模型在无界 \(L\) 上给 \(s_L\ge L^\epsilon\)，则 \(B_{2R}/B_R\) 在无界二幂半径上超过某个 \(1+c_\epsilon\)。否则沿二幂迭代会有 \(B_L=L^{o(1)}\)。[仓内反泡图引理](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) 将倍径增量送到方差归一非高斯子列。连续体推论依赖该引理；下面的有限盒比较独立于它。
+最后一步用自由二点增域及每种位移至多 \(L^3\) 对。普通双无源电流的并图也有同簇概率 \(G_D(x,y)^2\)，因此其簇质量平方和有同一期望。式 (1) 只需站对事件。若某个下方模型在无界 \(L\) 上给 \(s_L\ge L^\epsilon\)，则 \(B_{2R}/B_R\) 在无界二幂半径上超过某个 \(1+c_\epsilon\)。否则沿二幂迭代会有 \(B_L=L^{o(1)}\)。[仓内反泡图引理](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) 将倍径增量送到方差归一非高斯子列。连续体推论依赖该引理；下面的有限盒比较独立于它。
 
 ## 独立子块可以从下方拼接
 

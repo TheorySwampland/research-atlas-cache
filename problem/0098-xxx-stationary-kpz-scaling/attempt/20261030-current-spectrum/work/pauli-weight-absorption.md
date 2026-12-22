@@ -41,7 +41,7 @@ K_a=Q_a(0)/(2a^3\gamma_a),\qquad
 \gamma_a=(4a^2-1)/(3a^2),\qquad D_a=H-K_a.
 \]
 
-The infinite extensive symbols specify the commuting tracial charge groups constructed in [stationary-quantum-tangent.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/stationary-quantum-tangent.md), with their strong commutation recorded in [commuting-current-resolvent.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/commuting-current-resolvent.md); they are not asserted to be bounded infinite-volume operators. Let \(\delta_{D_a}=i[D_a,\cdot]\) denote their difference generator on the established joint core and its skew-adjoint closure. Let \(j_{D_a}\) be the fixed-target quasilocal spin current, using the conventions in [current-weight-source-lift.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/current-weight-source-lift.md) and [difference-current-fejer.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/difference-current-fejer.md). Define its full, unprojected positive response by
+The infinite extensive symbols specify the commuting tracial charge groups constructed in [stationary-quantum-tangent.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/stationary-quantum-tangent.md), with their strong commutation recorded in [commuting-current-resolvent.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/commuting-current-resolvent.md); they are not asserted to be bounded infinite-volume operators. Let \(\delta_{D_a}=i[D_a,\cdot]\) denote their difference generator on the established joint core and its skew-adjoint closure. Let \(j_{D_a}\) be the fixed-target quasilocal spin current, using the conventions in [current-weight-source-lift.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/current-weight-source-lift.md) and [difference-current-fejer.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/difference-current-fejer.md). Define its full, unprojected positive response by
 
 \[
 G_{D_a}(k,z)=\operatorname{Re}\langle
@@ -89,7 +89,7 @@ U_x=\frac{\frac12+\boldsymbol\sigma_x\cdot\boldsymbol S}{c},
 
 The row map \(\mathscr V\) is an isometry from physical operator Hilbert space to physical times auxiliary operator Hilbert space. At each site split the local physical operator space into its identity and Pauli-vector subspaces. The block-diagonal compression of local conjugation is a contraction. Its two off-diagonal blocks change physical Pauli weight by one.
 
-The exact one-probe formula from [physical-channel-rank-bound.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/physical-channel-rank-bound.md) or [parity-source-contraction.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/parity-source-contraction.md) gives, on auxiliary operator ranks at most \(J\),
+The exact one-probe formula from [physical-channel-rank-bound.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/physical-channel-rank-bound.md) or [parity-source-contraction.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/parity-source-contraction.md) gives, on auxiliary operator ranks at most \(J\),
 
 \[
 \|\text{identity}\leftrightarrow\text{Pauli block}\|\leq C(J+1)/c.
@@ -197,7 +197,7 @@ The sign depends only on which site is processed first. Equation (2) proves (3).
 
 ## Full canceled-current source
 
-The anchored quadratic difference-current coefficients from [current-weight-source-lift.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/current-weight-source-lift.md) are
+The anchored quadratic difference-current coefficients from [current-weight-source-lift.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/current-weight-source-lift.md) are
 
 \[
 (j_{D_a}^{\rm an})^{[2]}
@@ -253,7 +253,7 @@ To specify that partition, anchor a source word at its left endpoint zero and le
 
 ## Contact contraction and complete average
 
-Every exact-span current piece is a total-spin-rank-one operator, including all multiplicities and all even Pauli weights. The finite-interval theorem in [fixed-carrier-current-bound.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/fixed-carrier-current-bound.md) gives
+Every exact-span current piece is a total-spin-rank-one operator, including all multiplicities and all even Pauli weights. The finite-interval theorem in [fixed-carrier-current-bound.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/fixed-carrier-current-bound.md) gives
 
 \[
 \|\Phi_{I,c}^r|_{\mathrm{rank}\,1}\|_{2\to2}\leq2^{-r}
@@ -286,7 +286,7 @@ The adopted fixed-target tracial graph identities are
 \delta_{D_a}B_{c,x+1}^z=(I-\theta_c)j_{D_a,x}.
 \]
 
-They hold first on finite trains/the joint smooth core and then in the fixed-parameter graph closure described in [commuting-current-resolvent.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/commuting-current-resolvent.md). The charge flow and \(\theta_c\) commute strongly. These are the local/current and domain inputs needed here; the proof does not differentiate a merely formal extensive sum or claim a uniform-in-\(a\) graph estimate. Telescoping the second identity gives
+They hold first on finite trains/the joint smooth core and then in the fixed-parameter graph closure described in [commuting-current-resolvent.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/commuting-current-resolvent.md). The charge flow and \(\theta_c\) commute strongly. These are the local/current and domain inputs needed here; the proof does not differentiate a merely formal extensive sum or claim a uniform-in-\(a\) graph estimate. Telescoping the second identity gives
 
 \[
 j_{D_a}-\frac1N\sum_{r<N}\theta_c^rj_{D_a}
@@ -341,11 +341,11 @@ This does not tend to zero. The improved exponent is therefore a quantitative ad
 
 The fresh-row weighted argument and the collective-spin filtration are new in this note. The following reference results are used as explicit input, without claiming a fresh independent review:
 
-- [physical-channel-rank-bound.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/physical-channel-rank-bound.md): exact one-gate identity/vector blocks and auxiliary-rank bookkeeping;
-- [parity-source-contraction.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/parity-source-contraction.md): operator-state channel, parity covariance, and fresh-row interpretation;
-- [current-weight-source-lift.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/current-weight-source-lift.md): calibrated quadratic coefficients, fixed-target exact-span locality, physical divergence lift, source/detector partition, and restoration of the physical current;
-- [fixed-carrier-current-bound.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/fixed-carrier-current-bound.md): finite-interval full rank-one contraction;
-- [iterated-current-gauge.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/iterated-current-gauge.md) and [difference-current-fejer.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/difference-current-fejer.md): finite-parameter height/current gauge and primitive norm;
-- [stationary-quantum-tangent.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/stationary-quantum-tangent.md) and [commuting-current-resolvent.md](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/commuting-current-resolvent.md): the fixed-target infinite-volume tracial charge groups, strong commutation, and local/current graph identities.
+- [physical-channel-rank-bound.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/physical-channel-rank-bound.md): exact one-gate identity/vector blocks and auxiliary-rank bookkeeping;
+- [parity-source-contraction.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/parity-source-contraction.md): operator-state channel, parity covariance, and fresh-row interpretation;
+- [current-weight-source-lift.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/current-weight-source-lift.md): calibrated quadratic coefficients, fixed-target exact-span locality, physical divergence lift, source/detector partition, and restoration of the physical current;
+- [fixed-carrier-current-bound.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/fixed-carrier-current-bound.md): finite-interval full rank-one contraction;
+- [iterated-current-gauge.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/iterated-current-gauge.md) and [difference-current-fejer.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/difference-current-fejer.md): finite-parameter height/current gauge and primitive norm;
+- [stationary-quantum-tangent.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/stationary-quantum-tangent.md) and [commuting-current-resolvent.md](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/commuting-current-resolvent.md): the fixed-target infinite-volume tracial charge groups, strong commutation, and local/current graph identities.
 
 The result reduces a specifically recorded source/contact obstacle. Further progress must reduce the remaining carrier primitive cost, improve current averaging beyond the present cubic emission estimate, or exploit cancellation in the final positive difference-flow resolvent. None of those is silently assumed in (6).

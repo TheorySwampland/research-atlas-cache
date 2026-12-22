@@ -62,7 +62,7 @@ GKS 逐项给 \(a,b\ge0\)。把该条键的耦合视为变量，其在零处的 
      \sum_{e:\ b_e/a_e\ \le\ 6V_e-\epsilon V_*}
                 \Delta V_e\ \ge\ \delta V_* .                        \tag{6}
 \]
-充分性直接给 \(D_*/V_*^2\ge\epsilon\delta\)；必要性用 \(q_e\le6\)、\(\sum\pi_e\le1\) 丢去 \(q_e<\epsilon\) 的部分。早期 \(V_e<\epsilon V_*/6\) 的任何一步都不能通过此检验。可选择恢复次序以利估计，各步实际耦合、实际窗权与方差权重均保留。固定窗的这个常数缺口结合已有紧性与矩传递产生非高斯场子列。[方差归一化场的传递](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
+充分性直接给 \(D_*/V_*^2\ge\epsilon\delta\)；必要性用 \(q_e\le6\)、\(\sum\pi_e\le1\) 丢去 \(q_e<\epsilon\) 的部分。早期 \(V_e<\epsilon V_*/6\) 的任何一步都不能通过此检验。可选择恢复次序以利估计，各步实际耦合、实际窗权与方差权重均保留。固定窗的这个常数缺口结合已有紧性与矩传递产生非高斯场子列。[方差归一化场的传递](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
 
 (6) 给出可直接在不同恢复阶段读取的预言。将 \([0,1]\) 按方差划分，初始段为 \([0,V_0/V_*]\)，键 \(e\) 占据长度 \(\pi_e\) 的区间，其左端为 \(V_e/V_*\)。均匀抽 \(U\in[0,1]\)，初始段令 \(Z=U\)，抽中某键则令 \(Z=b_e/(6a_e V_*)\)。逐键有 \(0\le Z\le U\)，而且积分 (1) 恰得
 \[

@@ -9,7 +9,7 @@ $$
                                                                     \tag{16}
 $$
 
-给定 $z$，普通双无源在 $z\in C_x$ 时的总整数律等于两份 $xz$ 源的总整数律，这一步乘 $G(x,z)^2$。再给定两源的完整根报告，$n_1$ 在 $H-C$ 是独立无源电流。对确定 $D=H-C$，在 $H$ 抽 $ab$ 源，在 $D$ 抽无源。在共有域 $D$ 的连接事件上交换 $ab$ 源，得到 $G_D(a,b)/G_H(a,b)$ 恰为两端在限制到 $D$ 的并图中接通的概率。故条件于根报告，$E[\mathbf1_L\mid C]=Q_C/V$。最后在原报告上把 $\mathbf1_{\{N>0\}}=\sum_{z\in S}\mathbf1_{\{z\in C_x\}}/N$ 相加，证明 (16)。$S=I_s(x)$ 时左侧是原半径的准确达到率。取原锚权 $F_x/V$ 即得所问量。固定 $R,s$ 后自由耗尽。几乎处处有限的完整根可先截断，有界的指标与 $1/N$ 可传递极限。[普通双标换源](https://github.com/ACACIA0047/ising-model-cache/blob/f2ad6bc3c4da78e52912d03c46b9c3ae177b2025/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md) · [异域换源引理 2.2](https://arxiv.org/pdf/1311.1937#page=13)
+给定 $z$，普通双无源在 $z\in C_x$ 时的总整数律等于两份 $xz$ 源的总整数律，这一步乘 $G(x,z)^2$。再给定两源的完整根报告，$n_1$ 在 $H-C$ 是独立无源电流。对确定 $D=H-C$，在 $H$ 抽 $ab$ 源，在 $D$ 抽无源。在共有域 $D$ 的连接事件上交换 $ab$ 源，得到 $G_D(a,b)/G_H(a,b)$ 恰为两端在限制到 $D$ 的并图中接通的概率。故条件于根报告，$E[\mathbf1_L\mid C]=Q_C/V$。最后在原报告上把 $\mathbf1_{\{N>0\}}=\sum_{z\in S}\mathbf1_{\{z\in C_x\}}/N$ 相加，证明 (16)。$S=I_s(x)$ 时左侧是原半径的准确达到率。取原锚权 $F_x/V$ 即得所问量。固定 $R,s$ 后自由耗尽。几乎处处有限的完整根可先截断，有界的指标与 $1/N$ 可传递极限。[普通双标换源](https://github.com/TheorySwampland/ising-model-cache/blob/f2ad6bc3c4da78e52912d03c46b9c3ae177b2025/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md) · [异域换源引理 2.2](https://arxiv.org/pdf/1311.1937#page=13)
 
 举例说，对固定小 $s/R=\epsilon$，在右端先按 $G(x,z)^2$ 抽 $z$，总质量 $K_S=\sum_{z\in S}G(x,z)^2\asymp_\epsilon J_R$。写 $L$ 为该三电流试验的失连事件。取掉 $1/N$ 的右端恰为 $E_{\nu_{x,R}}N$。于是
 

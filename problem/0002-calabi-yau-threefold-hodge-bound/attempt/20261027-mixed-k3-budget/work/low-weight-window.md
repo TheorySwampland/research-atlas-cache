@@ -4,7 +4,7 @@ Date: 2026-10-27 (Asia/Shanghai). Status: new deduction from the source's stated
 
 ## Result
 
-Let the actual nonfibred minimum-selector source be as in the source's [universal weighted cutoff](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md):
+Let the actual nonfibred minimum-selector source be as in the source's [universal weighted cutoff](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md):
 
 \[
 R=\bigoplus_{n\ge0}H^0(X,nH)=P/I,
@@ -89,7 +89,7 @@ In particular a nonzero weight-minus-three tangent requires $r\ge w+3$. On that 
 
 Globally, the same inequalities hold after replacing each right side by its maximum with zero. It is not claimed that $\mathcal T_3$ has dimension $\mu_3$ in the vanishing branch of (8).
 
-The source already has a [cubic detector for its finite-base, cubic-generated branch](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/cubic-weight-quartic-detection.md). The new point is that (6)–(8) allow the actual primitive quartic generator space and the source's full fixed-curve/Francia alternative. They use the new universal rank-failure estimate instead of a finite-base Artin argument.
+The source already has a [cubic detector for its finite-base, cubic-generated branch](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/cubic-weight-quartic-detection.md). The new point is that (6)–(8) allow the actual primitive quartic generator space and the source's full fixed-curve/Francia alternative. They use the new universal rank-failure estimate instead of a finite-base Artin argument.
 
 ## Input from the source
 
@@ -121,7 +121,7 @@ Only the following explicit consequences are needed.
    \tag{13}
    \]
 
-Inputs 1–3 and their original proof references are recorded together in [the universal cutoff, equations (5), (15), (18), (20) and (25)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md). The full Tor input and the actual parameter sequence are in [the weighted Francia strand](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md). Input 4 is the general inequality in [the full-cone HN criterion](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/cdv-full-cone-negative-tangent-vanishing.md), with the ample-model and cotangent-comparison hypotheses already checked for this source in the universal cutoff. Its later illustrative Chern ceiling is not part of its general inequality.
+Inputs 1–3 and their original proof references are recorded together in [the universal cutoff, equations (5), (15), (18), (20) and (25)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-quartic-negative-tangent-cutoff.md). The full Tor input and the actual parameter sequence are in [the weighted Francia strand](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md). Input 4 is the general inequality in [the full-cone HN criterion](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/cdv-full-cone-negative-tangent-vanishing.md), with the ample-model and cotangent-comparison hypotheses already checked for this source in the universal cutoff. Its later illustrative Chern ceiling is not part of its general inequality.
 
 ## Relative tangent rigidity in every negative weight
 

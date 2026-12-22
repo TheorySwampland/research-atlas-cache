@@ -14,7 +14,7 @@ $$
 \{\mathcal Q_u,Q_{\mathbf4,4}\}&=P_{34}+u R^- .
 \end{aligned} \tag{1}
 $$
-$u=1$ 即第一与第四个手征超荷之和。旋量与矢量的常数换算由最后一式固定。$u=0$ 为[旧稿的 Poincaré 微分](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)。每个物理谐和代表同时被这两个 Poincaré 分量及两个特殊分量湮灭，故从 $u=0$ 到形式 $u$ 使用**同一组**代表。$H=h_1+R$、$F=h_3+r$ 和 $A=-h_2+r$ 与两项通勤。只在 $A+F=0$ 上取微分。赋 $u$ 质量维数一、形式 R 权一，$\mathcal Q_u$ 总 R 权 $1/2$。
+$u=1$ 即第一与第四个手征超荷之和。旋量与矢量的常数换算由最后一式固定。$u=0$ 为[旧稿的 Poincaré 微分](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)。每个物理谐和代表同时被这两个 Poincaré 分量及两个特殊分量湮灭，故从 $u=0$ 到形式 $u$ 使用**同一组**代表。$H=h_1+R$、$F=h_3+r$ 和 $A=-h_2+r$ 与两项通勤。只在 $A+F=0$ 上取微分。赋 $u$ 质量维数一、形式 R 权一，$\mathcal Q_u$ 总 R 权 $1/2$。
 
 **号数对照。** BRvR 的 (2.4) 取 $\widetilde Q_{\mathbf A}=Q_{\mathbf A,3},\ Q_{\mathbf A}=Q_{\mathbf A,4}$，与其附录表 3 最后一栏有对调。本处用正文 (2.4)、(2.5)、(2.7) 的反全纯平移、(2.8) 的 $\mathcal Z_{14}$ 及表 3 的荷列。若直接以附录振子 $[\alpha_{\mathbf1},\alpha_{\mathbf4}]=[\alpha_{\mathbf2},\alpha_{\mathbf3}]=1$ 复核，取 $\mathcal R_{AB}$ 为对称乘积，得
 $$

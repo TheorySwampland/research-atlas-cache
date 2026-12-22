@@ -5,7 +5,7 @@ $$
  F(\lambda)\asymp\lambda^2 B_R,\qquad
  F'_\pm(\lambda)\asymp\lambda B_R.                               \tag{1}
 $$
-常数只依固定区间与原模型。$u_R$ 的固定倍数比较和发散性使这覆盖全部充分小正耦合。既有[双层压强稿](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-fk-geometry/work/bilayer-overlap-pressure.md)给出亚临界弱耦合估计和临界下界。这里在两层各加一份辅助正场，使截断相关可以求和，单层的[正场反泡估计](../field/positive-field.md)支付该场所需的代价。
+常数只依固定区间与原模型。$u_R$ 的固定倍数比较和发散性使这覆盖全部充分小正耦合。既有[双层压强稿](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-fk-geometry/work/bilayer-overlap-pressure.md)给出亚临界弱耦合估计和临界下界。这里在两层各加一份辅助正场，使截断相关可以求和，单层的[正场反泡估计](../field/positive-field.md)支付该场所需的代价。
 
 ## 正场中至少有一条腿不接鬼
 

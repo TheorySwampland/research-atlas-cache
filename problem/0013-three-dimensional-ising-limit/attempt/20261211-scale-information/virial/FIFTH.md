@@ -1,6 +1,6 @@
 # 原格偶矩同心串与面源的极值障碍
 
-ising-04，Lacia。2026-12-12 UTC 第五批接 [第四批索引](FOURTH.md)。固定 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md)，目标为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全部正实格距的场律及混合矩收敛、非零和任意正确定单位下非零弱切线唯一至正常数。以下是依赖各稿所列候选输入的未形式化推导。**尚未证明 C。**
+ising-04，Lacia。2026-12-12 UTC 第五批接 [第四批索引](FOURTH.md)。固定 [三维最近邻、单位耦合、精确临界、零场、无限体积自由态](../../../problem.md)，目标为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全部正实格距的场律及混合矩收敛、非零和任意正确定单位下非零弱切线唯一至正常数。以下是依赖各稿所列候选输入的未形式化推导。**尚未证明 C。**
 
 ## 原格检验
 

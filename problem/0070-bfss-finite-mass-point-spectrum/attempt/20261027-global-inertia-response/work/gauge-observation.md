@@ -49,8 +49,8 @@ U_N\ge0,\qquad \|\Phi_N(y)\|\le4\sqrt2|y|,
 \]
 
 These are the original native physical operator and bound, as fixed in the source
-[actual bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md).
-The two-variable lift and its beta moment calculation were proved in the previous attempt's [volume-observation note](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md). Their gauge averaging is the new step here.
+[actual bridge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md).
+The two-variable lift and its beta moment calculation were proved in the previous attempt's [volume-observation note](https://github.com/TheorySwampland/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md). Their gauge averaging is the new step here.
 
 For \(y=(y_i)_{i=1}^9\), write
 
@@ -229,7 +229,7 @@ Thus paid orbital concentration also improves the lift's potential/energy cost, 
 ## Evaluation without a least-inertia assumption
 
 The pinned source
-[orbital Ward theorem, equation (9)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-orbit-ward-character.md)
+[orbital Ward theorem, equation (9)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-orbit-ward-character.md)
 proves for every tuple
 
 \[
@@ -305,7 +305,7 @@ This demonstrates an actual source gain on a whole annular capped geometry. It d
 ## Complete inertia and irreducible evaluation
 
 The new observer also accepts the source
-[full-inertia determinant](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-full-inertia-determinant.md).
+[full-inertia determinant](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-full-inertia-determinant.md).
 With \(T_y=q_s\Lambda_y/N\), it gives
 
 \[
@@ -338,7 +338,7 @@ D_y(g)\ge\frac{\lambda_y}{N}
 \]
 
 The pinned source
-[displacement theorem, equations (10)--(11)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-orbit-displacement-phase.md)
+[displacement theorem, equations (10)--(11)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-orbit-displacement-phase.md)
 proves the finite-rank bound
 
 \[

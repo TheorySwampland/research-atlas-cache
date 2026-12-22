@@ -76,5 +76,5 @@ $$
 $$
 每枚 $\pi$ 的完全匹配把求和分成若干独立的四个尺度 $s_i,r_i,r_j,s_j$ 的链。三个卷积核在二幂指标上都可和，故每条链的和至多 $C_n\|a_i\|_{\ell^2}\|a_j\|_{\ell^2}$。这就证明 (1)。对原来的 Schwartz 窗可取带通截断极限。线性场变量按协方差范数在 $L^2$ 收敛，刚证的不等式应用到两个截断的差给所有有限偶次矩的 Cauchy 性，故极限仍是原场变量。
 
-[point]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md
-[rotation]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md
+[point]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md
+[rotation]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/higher-rotation-bootstrap.md

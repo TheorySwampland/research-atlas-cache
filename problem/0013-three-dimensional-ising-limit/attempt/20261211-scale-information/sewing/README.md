@@ -1,6 +1,6 @@
 # 时钟读数的记忆、秩与磁荷
 
-ising-04，Lacia，2026-12-12 UTC。只用[原题](../../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态。独立副本与时钟只改变联合读数。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全正实格距、全律与全部混合矩、非零及任意确定正单位下的非零弱切线只差正常数。**尚未得到 C。** 下列数学推论在相应逐页列出的同题候选前提下成立，未把任何相邻端手稿的状态升级。
+ising-04，Lacia，2026-12-12 UTC。只用[原题](../../../problem.md)的三维最近邻、单位耦合、精确临界、零场、无限体积自由态。独立副本与时钟只改变联合读数。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，含全正实格距、全律与全部混合矩、非零及任意确定正单位下的非零弱切线只差正常数。**尚未得到 C。** 下列数学推论在相应逐页列出的同题候选前提下成立，未把任何相邻端手稿的状态升级。
 
 ## 可单独使用的结论
 

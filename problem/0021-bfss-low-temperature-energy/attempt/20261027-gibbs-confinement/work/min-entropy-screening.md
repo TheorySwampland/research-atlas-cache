@@ -73,7 +73,7 @@ The target is the **actual** uncut, complete singlet Hamiltonian at rank M_N, wi
 
 ## The recovery map has a controlled norm gain
 
-Read the source [moment screen recovery](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md), particularly its carrier/branch construction, equation (10), and equations (20)-(21). Fix its geometric parameters and a finite set of allowed charges \(\mathscr L\). Its input invariant Hilbert-space decomposition is
+Read the source [moment screen recovery](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md), particularly its carrier/branch construction, equation (10), and equations (20)-(21). Fix its geometric parameters and a finite set of allowed charges \(\mathscr L\). Its input invariant Hilbert-space decomposition is
 \[
 \mathcal H_{\mathscr L}=\bigoplus_{\lambda\in\mathscr L}
  V_\lambda\otimes\mathcal M_\lambda,
@@ -233,7 +233,7 @@ The estimate loses a subexponential factor in the **number** of levels, not a sm
 
 ## Provenance and an alternative not used
 
-The pinned source geometry is [moment screen recovery](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md). The inherited parameter verification is [vanishing-Casimir screening](vanishing-casimir-screening.md). Only the operator part of [Gibbs radius tail](gibbs-radius-tail.md) is needed. The new count theorem does not use the long extensive physical heat-covering theorem, the dilute-block pressure lower bound, or planar factorization.
+The pinned source geometry is [moment screen recovery](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/moment-screen-recovery.md). The inherited parameter verification is [vanishing-Casimir screening](vanishing-casimir-screening.md). Only the operator part of [Gibbs radius tail](gibbs-radius-tail.md) is needed. The new count theorem does not use the long extensive physical heat-covering theorem, the dilute-block pressure lower bound, or planar factorization.
 
 Standard channel-norm/entropy background is A. S. Holevo, [The entropy gain of infinite-dimensional quantum channels](https://arxiv.org/abs/1003.5765), section 2, especially the bounded extension Phi[I] and Proposition 1. The elementary bound (10) is proved here for the actual recovery map, rather than imported from that general theorem. For min-entropy terminology see R. Koenig, R. Renner and C. Schaffner, [The operational meaning of min- and max-entropy](https://arxiv.org/abs/0807.1338), section I.1; only the unconditional quantity -log||rho|| is used here.
 

@@ -96,7 +96,7 @@ On each record counted by \(N>0\) a red and a blue backbone physically share a v
 
 The [sparse-port upper estimate](sparse-backbone-port.md) also gives \(P(N>0)\le CD/R^2\) for these selectors. For \(D\asymp R\) and bounded height the resulting range is \(cR^{-4/3}\le P(N>0)\le C/R\). It isolates the original-weight probability of actual native-backbone coincidence retained by one physical site per layer. The single-layer certificate in [WC13][WC] pays \(cR^{-2}\). The unrestricted current and the broad-sector normalized fourth deficit have stronger previously known lower bounds, including [Eq. (60) and Eq. (64)][OPE]. The new exponent in (LI1) pertains to the compressed native intersection observable. The critical constant lower bound for the full marked connection remains open.
 
-[WC]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
-[TH]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
-[OPE]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/ope-current.md
+[WC]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
+[TH]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
+[OPE]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/ope-current.md
 [ARM]: https://arxiv.org/html/2510.23423v2

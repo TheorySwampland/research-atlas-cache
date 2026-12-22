@@ -41,7 +41,7 @@
               \sqrt{3 U_D(F,F,F,F)}\,G_D(F,z).                        \tag{3}
 \]
 给出细节，因为 \(z\) 可能集中在体积占比趋零的切口。记 \(i r_1\) 为 \(E_D e^{tF}\) 距零最近的上半平面零点。零场对称、Lee–Yang 定理及指数型整函数分解给
-\(U_D(F^4)=12\sum_{j>0}r_j^{-4}\)，按多重度计正零点；故 \(r_1^{-2}\le\sqrt{U_D(F^4)/12}\)。点磁化 \(E_D(\sigma_z e^{tF})/E_D e^{tF}\) 的[混合正谱表示，MR7–MR13](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)给
+\(U_D(F^4)=12\sum_{j>0}r_j^{-4}\)，按多重度计正零点；故 \(r_1^{-2}\le\sqrt{U_D(F^4)/12}\)。点磁化 \(E_D(\sigma_z e^{tF})/E_D e^{tF}\) 的[混合正谱表示，MR7–MR13](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)给
 \[
  G_D(F,z)=\int 2r^{-2}d\rho_z(r),\qquad
  U_D(F,F,F,\sigma_z)=\int 12r^{-4}d\rho_z(r).

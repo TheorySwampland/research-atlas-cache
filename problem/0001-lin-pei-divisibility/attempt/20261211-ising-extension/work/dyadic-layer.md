@@ -33,7 +33,7 @@ P(j)&=\sum_{h\ge0}\left(\sum_{r\ge0}m_{r,h}\right)j^{n-h}\pmod2 .
 
 ## 完整坐标整格
 
-这里给出使用的整性论证，以区分格上的运算、各层上的运算与辅助格模型的作用。旧的[负坐标轨道格](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/msg/construction-negative-coordinate-distribution-gate-2026-10-07.md)与[球面闭包](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/work/genus-zero-coordinate-hull.md)提供相应输入。以下用共轭公式直接验证轨道格的态模封闭性。
+这里给出使用的整性论证，以区分格上的运算、各层上的运算与辅助格模型的作用。旧的[负坐标轨道格](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/msg/construction-negative-coordinate-distribution-gate-2026-10-07.md)与[球面闭包](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/work/genus-zero-coordinate-hull.md)提供相应输入。以下用共轭公式直接验证轨道格的态模封闭性。
 
 采用 $U(f\circ g)=U(f)U(g)$，$U(t+\epsilon t^{m+1})=1+\epsilon L_m$，$\epsilon^2=0$。这与按代入自同构为群元素的写法相差取逆。取
 \[
@@ -246,7 +246,7 @@ $a$ 是幂零 Laurent 多项式，因为 $1/f=t+t^{-1}$，故上式为有限和�
 
 以下不要求负坐标稳定，仍以 $S$ 表示任一正坐标整格。记 $S^\vee$ 为按 $B$ 定义的逐级物理对偶。标准伴随公式给 $Y(S,z)S^\vee\subseteq S^\vee((z))$，因 $L_1^{[a]}S\subseteq S$，$T^{[a]}S^\vee\subseteq S^\vee$，斜对称还给 $Y(S^\vee,z)S\subseteq S^\vee((z))$。
 
-用[完整迹态公式](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/discriminant-trace.md)，对 $S_n$ 一组基 $x_i$ 和物理对偶基 $x^i$ 有
+用[完整迹态公式](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/discriminant-trace.md)，对 $S_n$ 一组基 $x_i$ 和物理对偶基 $x^i$ 有
 \[
  \begin{aligned}
  \tau&=\sum_i\Phi_n(x_i,x^i)=\frac D{12}\omega,\\

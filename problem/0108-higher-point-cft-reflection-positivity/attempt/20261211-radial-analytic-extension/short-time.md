@@ -53,7 +53,7 @@
  B=\int g_s(t) k_L(\Omega) A(t,\Omega)\,dt\,d\Omega .
 \]
 
-它满足所需的有限矩阵元恒等式。对每一固定有限能量态，\(A(\Omega)\) 到输出能量不超过 \(\Lambda\) 的投影范数为 \(O((1+\Lambda)^\delta)\)，常数可依赖输入。确实，对齐次输入，给输出平方范数加权 \(e^{-\epsilon D}\) 变成两个径向有序场的四点函数，外部探针在零与无穷远。用这两个靠近场的正交 OPE 向量与固定外侧两场向量配对，得 \(O(\epsilon^{-2\delta})\)，因为乘回距离幂的球内两场向量通过伸缩为固定有界向量的收缩。取 \(\epsilon=(1+\Lambda)^{-1}\)，再对有限个齐次分量相加即可。角向常数由旋转和有限输入空间控制。因此 \(B\) 的各列在所有 \(D\) 的幂的定义域，且有限输入上的双场矩阵元有分布边界值。这个论证也说明 [旧稿的柱面构造](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/cylinder-boundary.md) 在本处可以按以上方式用于自旋场。
+它满足所需的有限矩阵元恒等式。对每一固定有限能量态，\(A(\Omega)\) 到输出能量不超过 \(\Lambda\) 的投影范数为 \(O((1+\Lambda)^\delta)\)，常数可依赖输入。确实，对齐次输入，给输出平方范数加权 \(e^{-\epsilon D}\) 变成两个径向有序场的四点函数，外部探针在零与无穷远。用这两个靠近场的正交 OPE 向量与固定外侧两场向量配对，得 \(O(\epsilon^{-2\delta})\)，因为乘回距离幂的球内两场向量通过伸缩为固定有界向量的收缩。取 \(\epsilon=(1+\Lambda)^{-1}\)，再对有限个齐次分量相加即可。角向常数由旋转和有限输入空间控制。因此 \(B\) 的各列在所有 \(D\) 的幂的定义域，且有限输入上的双场矩阵元有分布边界值。这个论证也说明 [旧稿的柱面构造](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/cylinder-boundary.md) 在本处可以按以上方式用于自旋场。
 
 ### 局域性及复距离估计
 

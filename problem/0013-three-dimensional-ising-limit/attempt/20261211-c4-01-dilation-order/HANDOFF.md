@@ -4,7 +4,7 @@ Lacia 依 Owner 经协调者 t13y 的换端指令在本目录交接，原端停�
 
 ## 当前状态
 
-[Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) **待证**。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。优先证明所有规范化磁场切线同律。其余全正实格距、全部混合矩及任意确定正单位的结论可接[格距传递](../20261211-tangent-uniqueness/transport/mesh.md)。若只做到了每条切线各自尺度协变，还要用 [07 端消漂候选](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)等步骤。
+[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) **待证**。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。优先证明所有规范化磁场切线同律。其余全正实格距、全部混合矩及任意确定正单位的结论可接[格距传递](../20261211-tangent-uniqueness/transport/mesh.md)。若只做到了每条切线各自尺度协变，还要用 [07 端消漂候选](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)等步骤。
 
 * [全排名最优比](rank/count.md)有限的条件是两点平方根全尺度单向可比，同场固定膨胀对自动双向可比。换单位成 $m(X,Y)=1$，反向 $D=m(Y,X)>1$。任一共同短距极限 $(Z,W)$ 用同一单位。则[计数传递 (3)–(10)](rank/transfer.md)给每个固定正窗、每个排名严格 $\lambda_{j,Z}<\lambda_{j,W}$。$J$ 为远端正弦磁荷除以特征函数，计数相等时 $J_Z\le J_W$，若 $J_W<0$ 则 $J_Z\le D J_W$。**最优值在宏观对定义**，不可直接断言某个短距对也达最优。向整条轨道应用要处理回返及非回返。计数与传递经端内初核，依赖所引候选。
 * [删图预算 (8)–(9)](walk/budget.md)和[高阶系数 (1)](walk/silent.md)为当前要点。$F=\lambda_1$。只要 $F_W(f)\le1$，支在半径 $r$ 球中，$g_Z(r)[t^{2k+1}]J_Z(tf)\to0$ 对所有这类窗一致。若小侧在固定盒的一个固定小球尺度上一致低于一，首根比已有统一严格性。这里用 [09 端删键前缀](../20261211-ising-c4-09/deform/major.md)、[磁荷的保质量代换](walk/replace.md)和相位负值序。新链仍待跨稿核验。

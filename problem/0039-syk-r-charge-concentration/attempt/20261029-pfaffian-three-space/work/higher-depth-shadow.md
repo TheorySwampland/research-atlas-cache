@@ -50,7 +50,7 @@ operator. All statements concern the full three-generator module.
 
 We use four already proved body inputs:
 
-- The [individual quadratic-rank theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md)
+- The [individual quadratic-rank theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md)
   says that every nonzero positive-ideal coefficient has at least three
   independent quadratic outputs. In particular this applies to every
   nonzero vector in the direct sum of the critical \(b=2\), \(s\ge1\)

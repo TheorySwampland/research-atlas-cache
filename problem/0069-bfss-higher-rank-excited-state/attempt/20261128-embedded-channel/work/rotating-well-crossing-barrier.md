@@ -10,7 +10,7 @@ The high-angular family is the one constructed in [the occupied rotating well](o
 \]
 with fixed \(j>0\); the constructed well uses \(j=\sqrt6/27\) and physical energy \(E=L_k(1+O(\epsilon_k))\). This is not the fixed ordinary-type regime of the earlier collinear contact packets. In particular \(\epsilon_k\), rather than the original core scaling parameter \(h=E^{-3/4}\), is the semiclassical parameter in the slow occupied-well model.
 
-All main-repository references below are read-only at [commit 5394bf6](https://github.com/ACACIA0047/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states). The exact reduced BO kinetic form comes from [fixed-type shape crossing][shape]. The full physical spin bound and the accepted whole-fiber estimate \(V_F\ge-28|X|\) come from [complete angular exclusion][angular]. The latter Yukawa estimate is used with its existing research-input qualification, not claimed to have been independently proved again here.
+All main-repository references below are read-only at [commit 5394bf6](https://github.com/TheorySwampland/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states). The exact reduced BO kinetic form comes from [fixed-type shape crossing][shape]. The full physical spin bound and the accepted whole-fiber estimate \(V_F\ge-28|X|\) come from [complete angular exclusion][angular]. The latter Yukawa estimate is used with its existing research-input qualification, not claimed to have been independently proved again here.
 
 ## Finite occupation and compensated angular degree
 
@@ -312,5 +312,5 @@ This removes neither the lower fast bands nor the excited SU(2) dimer channels. 
 
 Accordingly, a predissociation lower-bound theorem requiring a real accessible collinear crossing in this same reduced angular regime cannot be invoked on the basis of the fixed-label contact packet. A usable replacement must address the actual transition geometry and full coherent core-to-channel map in the high-angular family. The common matching kernel, the existence of a positive eigenstate, and a uniform upper bound on SU(3) positive point spectrum remain undecided.
 
-[shape]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/fixed-type-shape-crossing.md
-[angular]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-complete-angular-exclusion.md
+[shape]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/fixed-type-shape-crossing.md
+[angular]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-complete-angular-exclusion.md

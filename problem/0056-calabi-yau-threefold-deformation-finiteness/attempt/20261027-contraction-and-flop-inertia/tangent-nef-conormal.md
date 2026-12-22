@@ -285,7 +285,7 @@ The full Hessian splitting and the global deformation budget are those in the pi
 
 The use of canonical-module duality is as in [Stacks, Lemma 47.16.5][cmdual]. The finite-flat relative dualizing module and Gorenstein criterion are described in [Stacks, Lemma 49.16.1][finite]. The formal retraction is proved by the square-zero lifting argument above. No formal linearization theorem for a nonordinary exceptional curve is invoked.
 
-[source]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
-[trace]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
+[source]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
+[trace]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
 [cmdual]: https://stacks.math.columbia.edu/tag/0A7U
 [finite]: https://stacks.math.columbia.edu/tag/0C16

@@ -51,7 +51,7 @@ $$
        \le C_\epsilon \tau G(i,j).                                   \tag{20}
 $$
 
-末式只用全尺度 $q(r)\asymp u_r/r^3$。对每个 $w$ 至少有一条腿长 $\gtrsim_\epsilon R$，至多 $C_\epsilon h_R$，另一条的行和至多 $C u_R$。被删磁端照常补零。这一步不需要稀疏钟以后出现的自由余域有平移不变性。[有源根的一访与避钟](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/short-root-mass-transport.md) · [全尺度腿比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/bb9bf9c09da9fc045506d6fb0bea69e034fb2f23/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+末式只用全尺度 $q(r)\asymp u_r/r^3$。对每个 $w$ 至少有一条腿长 $\gtrsim_\epsilon R$，至多 $C_\epsilon h_R$，另一条的行和至多 $C u_R$。被删磁端照常补零。这一步不需要稀疏钟以后出现的自由余域有平移不变性。[有源根的一访与避钟](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/short-root-mass-transport.md) · [全尺度腿比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/bb9bf9c09da9fc045506d6fb0bea69e034fb2f23/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
 在 $S$ 取朝内的一块 $z$ 站，数目 $\asymp_\epsilon R^3$。在 $Q_R$ 内选两个各有 $\asymp R^3$ 站的磁端窗放 $a,b$，另选一个试探盒 $W$ 放 $v$。所有不同组之间以及各组与 $x$ 之间距离均为 $\asymp_\epsilon R$。在窗边或角的锚也能向盒内安排这几个固定比例小盒。给定 $x,z,a,b$，写
 
@@ -61,7 +61,7 @@ $$
 
 有 $T_H\asymp_\epsilon R^3 h_R^4$。各因子介于零和原腿之间，逐因子作差并用 (20)，故 $E(T_H-T_D)\le C_\epsilon\tau T_H$。再对 $G_D(x,z)$ 用 (20)，取 $\tau$ 充分小，以至少 $1/2$ 的概率同时有 $T_D\ge T_H/2$ 和 $G_D(x,z)\ge G(x,z)/2$。这里对每组端点作退火，求和时无须同一报告对全部端点同时良好。
 
-对这份 $D$ 用有限图确定四端首碰不等式。两种配对的二访分母分别由 $CR^3h_R^4 B_{CR}$ 上盖，因为 $G_D\le G_H$。故 $-\kappa_{4,D}(x,z,a,b)\ge c_\epsilon R^3h_R^4/B_{CR}$。再在同一余域用双标真实损失下界，$E_{00,D}[\mathbf1_{\{z\in C_x\}}\Delta_C^D G(a,b)]\ge G_D(x,z)[-\kappa_{4,D}(x,z,a,b)]/2$。先平均良好报告，再对 $z,a,b$ 求和，所得至少为 $c_\epsilon R^9 h_R^3 (J_R/B_{CR})\asymp c_\epsilon u_RF_x^2 J_R/B_{CR}$。这就证明 (18) 第一行。[有限图首碰 (14)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [双标损失 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/f2ad6bc3c4da78e52912d03c46b9c3ae177b2025/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md)
+对这份 $D$ 用有限图确定四端首碰不等式。两种配对的二访分母分别由 $CR^3h_R^4 B_{CR}$ 上盖，因为 $G_D\le G_H$。故 $-\kappa_{4,D}(x,z,a,b)\ge c_\epsilon R^3h_R^4/B_{CR}$。再在同一余域用双标真实损失下界，$E_{00,D}[\mathbf1_{\{z\in C_x\}}\Delta_C^D G(a,b)]\ge G_D(x,z)[-\kappa_{4,D}(x,z,a,b)]/2$。先平均良好报告，再对 $z,a,b$ 求和，所得至少为 $c_\epsilon R^9 h_R^3 (J_R/B_{CR})\asymp c_\epsilon u_RF_x^2 J_R/B_{CR}$。这就证明 (18) 第一行。[有限图首碰 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [双标损失 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/f2ad6bc3c4da78e52912d03c46b9c3ae177b2025/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md)
 
 固定 $s,R$ 时钟窗有限，普通双无源分量几乎必然有限。配分比可用单色真空在有限删集的全部关联键取零的概率之比读取。因此有限图混合换源、原图固定几何二点的逼近和有限根报告的截断，均可先作自由耗尽，再取 $R$ 趋于无穷。$E_*$ 里的归一只用于读配分比，(18) 左侧始终是原来的单根方差损失律。
 

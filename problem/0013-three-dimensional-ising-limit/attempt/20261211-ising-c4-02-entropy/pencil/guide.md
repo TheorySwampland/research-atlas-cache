@@ -1,6 +1,6 @@
 # 角振幅的上下界与角概率的约束
 
-ising-02，Lacia。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本组工作在 02 [回归平衡测度](../balance/return.md)及其增广网候选输入下研究反证分支，允许中心总质量无穷。下列一般结论也可取有限剪切谱的伸缩不变概率。各页另列附加前提。没有另作数值试验。
+ising-02，Lacia。目标为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本组工作在 02 [回归平衡测度](../balance/return.md)及其增广网候选输入下研究反证分支，允许中心总质量无穷。下列一般结论也可取有限剪切谱的伸缩不变概率。各页另列附加前提。没有另作数值试验。
 
 ## 首要结论
 

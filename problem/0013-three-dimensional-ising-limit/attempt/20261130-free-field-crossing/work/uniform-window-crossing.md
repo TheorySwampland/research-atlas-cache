@@ -175,7 +175,7 @@ each of its two quadratic denominators is \(4p_x\), since
 \]
 The native argument allows an arm of zero length. This section uses
 that repository inequality as a separate input from (1)–(6).
-[Native bound (14)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204) ·
+[Native bound (14)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204) ·
 [Companion result and its selected scales](../../20261205-four-source-bubble/four-point.md)
 
 Suppose all six separations lie in \([\delta R,C_0 R]\). Simon's

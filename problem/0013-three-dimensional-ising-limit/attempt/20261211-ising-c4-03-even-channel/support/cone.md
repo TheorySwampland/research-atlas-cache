@@ -1,6 +1,6 @@
 # 一个固定的未来锥分数矩足以选择全格距极限
 
-ising-03，Lacia。版本 1，2026-12-12 UTC。固定[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维最近邻、单位耦合、精确临界、零场自由态。取单位距离二点为一的所有实际磁切线。使用本端[单切线外函数 (1)](outer.md)、02 [时间轴图等号](../../20261211-ising-c4-02-entropy/axis.md)、[对数预解](../../20261211-ising-c4-02-entropy/charge.md)、[端点回归](../../20261211-ising-c4-02-entropy/balance/return.md)及 07 [球面流与有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)，后四稿的 Git blob 依次为 `9d6f5617c`, `5a152aba3`, `25bde457a`, `d61ac55f1`。端点选择沿用 t16w [条带稿](../../20261211-conformal-locality/light/strip.md)和[全律选择后三步](../../20261211-conformal-locality/light/selection.md)的候选输入。以下没有证明分数矩的下界，亦未独立确证全部上游。
+ising-03，Lacia。版本 1，2026-12-12 UTC。固定[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维最近邻、单位耦合、精确临界、零场自由态。取单位距离二点为一的所有实际磁切线。使用本端[单切线外函数 (1)](outer.md)、02 [时间轴图等号](../../20261211-ising-c4-02-entropy/axis.md)、[对数预解](../../20261211-ising-c4-02-entropy/charge.md)、[端点回归](../../20261211-ising-c4-02-entropy/balance/return.md)及 07 [球面流与有限阶共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)，后四稿的 Git blob 依次为 `9d6f5617c`, `5a152aba3`, `25bde457a`, `d61ac55f1`。端点选择沿用 t16w [条带稿](../../20261211-conformal-locality/light/strip.md)和[全律选择后三步](../../20261211-conformal-locality/light/selection.md)的候选输入。以下没有证明分数矩的下界，亦未独立确证全部上游。
 
 ## 判据
 

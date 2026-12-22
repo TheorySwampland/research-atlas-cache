@@ -1,6 +1,6 @@
 # 小参数的二阶项与实周期的界
 
-本节给出[齐次积分](crossing.md)在零附近的普适二阶项，并由边际分布推导实周期的两侧界。主要用途是[排除添加辅助积分后的规模混淆](stable.md)。热带首项的背景见 [Panzer 的 Hepp 界](https://arxiv.org/abs/1908.09820)和 [Arkani-Hamed、He、Lam 的 stringy canonical forms](https://arxiv.org/abs/1912.08707)。[旧稿](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/small-mellin-normalization.md)处理了零阶及一次修正。
+本节给出[齐次积分](crossing.md)在零附近的普适二阶项，并由边际分布推导实周期的两侧界。主要用途是[排除添加辅助积分后的规模混淆](stable.md)。热带首项的背景见 [Panzer 的 Hepp 界](https://arxiv.org/abs/1908.09820)和 [Arkani-Hamed、He、Lam 的 stringy canonical forms](https://arxiv.org/abs/1912.08707)。[旧稿](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/small-mellin-normalization.md)处理了零阶及一次修正。
 
 设 $m$ 为原题图删点后的边数，$D=m-1$，$\mathcal H=\lim_{t\downarrow0}t^D I_G(t)$。则
 

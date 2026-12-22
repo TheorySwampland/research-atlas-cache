@@ -76,7 +76,7 @@ The exact identity is
 \[
 \boxed{a_id_i=8(2-a_i)-\delta_i.} \tag{PF8}
 \]
-The source [conic identity (CB6)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) gives
+The source [conic identity (CB6)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) gives
 \[
 a_id_i=n_i h_i^*G_i
 =G_i(-4K_{B_i}-\Delta_i)

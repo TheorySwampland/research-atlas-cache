@@ -177,7 +177,7 @@ $$
 
 ## 冻结交接
 
-2026-12-12 13:45 UTC，ising-c2-08，Lacia。按 Owner 经 t13y 的安排收束，原目录供 03 只读复用。四个原生子任务 charge、crest、pencil、residue 已停写，主端随本次提交释放。此前入口为 [ATTEMPT.md](ATTEMPT.md) 和 [RESUME.md](RESUME.md)，上一批为 `1e0970e8`。本节覆盖早先的在途计划。以下均为候选证明，继承每页明列的实际切线、同一增广网、去真空及跨端前提，未作整链或 Lean 核验。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。[完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)要求所有正实格距的非零场律与全部混合矩极限，并含任意确定正归一化的非零弱切线只差正常数。完整 C 与同一非高斯共形极限均未证。
+2026-12-12 13:45 UTC，ising-c2-08，Lacia。按 Owner 经 t13y 的安排收束，原目录供 03 只读复用。四个原生子任务 charge、crest、pencil、residue 已停写，主端随本次提交释放。此前入口为 [ATTEMPT.md](ATTEMPT.md) 和 [RESUME.md](RESUME.md)，上一批为 `1e0970e8`。本节覆盖早先的在途计划。以下均为候选证明，继承每页明列的实际切线、同一增广网、去真空及跨端前提，未作整链或 Lean 核验。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)要求所有正实格距的非零场律与全部混合矩极限，并含任意确定正归一化的非零弱切线只差正常数。完整 C 与同一非高斯共形极限均未证。
 
 ### 给 03 的移动频率接口
 

@@ -2,7 +2,7 @@
 
 ## Scope and provenance
 
-The source [bosonic heat bound](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/bosonic-heat-bound.md), equations (2) and (6), already implies an extensive bosonic ground-energy lower bound: its heat estimate holds at every positive inverse temperature, so choosing one sufficiently large fixed inverse temperature gives \(\inf\sigma(H_{\rm bos})\ge cN^2\). An existential extensive bosonic gap is therefore not new.
+The source [bosonic heat bound](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/bosonic-heat-bound.md), equations (2) and (6), already implies an extensive bosonic ground-energy lower bound: its heat estimate holds at every positive inverse temperature, so choosing one sufficiently large fixed inverse temperature gives \(\inf\sigma(H_{\rm bos})\ge cN^2\). An existential extensive bosonic gap is therefore not new.
 
 This note gives a shorter comparison with an explicit constant, sharpens the coefficient in the source trace-norm form estimate by a factor two, and applies it to the newly identified [extreme fermion compression](balanced-spin-compression.md). It yields a mass-independent gap and finite massless heat trace for that actual fourteen-Majorana compression. It also gives a multiplicative block-form comparison for the original sixteen-Majorana operator when \(Nm\) is large. These are auxiliary comparisons; the full BFSS low-temperature energy coefficient and planar uniqueness remain undetermined.
 

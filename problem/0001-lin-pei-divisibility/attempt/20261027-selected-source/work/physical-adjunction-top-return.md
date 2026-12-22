@@ -296,7 +296,7 @@ The linear term is also an already specified selected-top observation. Retain th
 (T_{\rm sel})_-
 =I_{H^-}-\epsilon\sum_i(v^i)_{2h-1}\,r\circ(u_i)_{-1},
 \]
-as in [the actual selected source](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-selected-square-state.md#complete-selected-source). Rectangular cyclicity on the same marked path gives
+as in [the actual selected source](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-selected-square-state.md#complete-selected-source). Rectangular cyclicity on the same marked path gives
 \[
 \operatorname{Tr}_L\mathsf X
 =\epsilon c\left(D-\operatorname{Tr}_{H^-}(T_{\rm sel})_-\right).
@@ -321,7 +321,7 @@ It is essential to keep \(\mathsf X=\mathsf A r\mathsf B\) as marked in (13). Fo
 \tag{18}
 \]
 
-The reverse high mode in this orientation lands in the neutral vacuum, so the second line survives as the displayed rank-one map. The first line contains charge \(-2\) singular states, acting from \(H\) to \(H^-\); only their weights at least \(h\) can survive. The formula is finite, but it is not another all-neutral version of (16). The original source's full reflected matrix identity already retains this distinction between the transposed partner and commutator; see [the complete exterior norm return, equation (33)](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-exterior-norm-return.md#relation-to-actual-singular-return).
+The reverse high mode in this orientation lands in the neutral vacuum, so the second line survives as the displayed rank-one map. The first line contains charge \(-2\) singular states, acting from \(H\) to \(H^-\); only their weights at least \(h\) can survive. The formula is finite, but it is not another all-neutral version of (16). The original source's full reflected matrix identity already retains this distinction between the transposed partner and commutator; see [the complete exterior norm return, equation (33)](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-exterior-norm-return.md#relation-to-actual-singular-return).
 
 No integral charged reflection is needed for (14)–(17), which use the original neutral mark. Equation (18) explains why attempting to remove that mark would add a same-charge path and an explicit nonzero vacuum branch. Omitting either would change the second physical placement.
 

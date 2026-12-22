@@ -141,7 +141,7 @@ $R=(1-U)/(100K_\beta^2)$，令 $K_\beta\ge1$。对
 \]
 当 $\beta=1$ 时将额外的固定倍数 $z_0$ 并入误差。对 $d_0<0$ 可交换两角，三个电荷各加 $d_0$ 后重新排序。这里的上界在 $d_0$ 任意大时保持同一个误差，因而与 [两半径](pieri.md) 的固定荷比改进互补。可与 [角荷上界](spin.md) 及其它原窗口上界取最小。
 
-若 $z_0\downarrow0$ 而 $a$ 固定、$b$ 为不超过 $1/z_0$ 的固定幂的增长量，$d_0$ 任意非负，上界为 $2\pi\sqrt{a z_0}+o(\sqrt{z_0})$。例如 $b\to\infty$ 且角荷差超过引力的角着装阈值时，[角平台](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/spin-dressing-chiral-bound-30.md) 上最小正根 $s$ 满足
+若 $z_0\downarrow0$ 而 $a$ 固定、$b$ 为不超过 $1/z_0$ 的固定幂的增长量，$d_0$ 任意非负，上界为 $2\pi\sqrt{a z_0}+o(\sqrt{z_0})$。例如 $b\to\infty$ 且角荷差超过引力的角着装阈值时，[角平台](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/828d71544ae58b10d80b2173f877876fa168d886/research/n4-sym-index-dressed-entropy/work/spin-dressing-chiral-bound-30.md) 上最小正根 $s$ 满足
 \[
        s(a+b+z_0+1/2-2s)^2=ab z_0,\qquad
        S=2\pi\sqrt{s(a+b+z_0+1/2-3s)} .

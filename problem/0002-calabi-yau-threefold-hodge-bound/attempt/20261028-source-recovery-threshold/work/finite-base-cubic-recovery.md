@@ -278,7 +278,7 @@ Low-degree generation and a free multiple neither eliminate \(B\) nor bound \(V\
 
 ## Sources and audit trail
 
-Reference pin: ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892, all under research/calabi-yau-threefold-hodge-bounds/work/.
+Reference pin: TheorySwampland/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892, all under research/calabi-yau-threefold-hodge-bounds/work/.
 
 - birational-finite-base-quadratic-freeness.md, blob f689047a07f448f44faa982be91dc017dfb30741. Read in full: exact finite-base cubic quotient and its residual-degree condition, cubic generation, and projectively normal sixth multiple.
 - free-double-quartic-generation.md, blob 51d87efd3e0cc7e421b7a798fbd4ffd4b5ebc58e. Read in full: generation in degrees at most four under free double. It does not identify the normalized degree-one ring with the full ring.

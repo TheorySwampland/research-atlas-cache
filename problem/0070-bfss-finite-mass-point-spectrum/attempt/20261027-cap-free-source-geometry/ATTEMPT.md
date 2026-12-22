@@ -7,7 +7,7 @@
 
 ## Baseline
 
-The read-only source is `ACACIA0047/bfss-matrix-model`, pinned to commit `104716666422a5bb310d009b335baf713fea58a5`, unit `research/bfss-finite-mass-point-spectrum`. Its latest own-unit report is batch 100. All new files are confined to this attempt. The original Hamiltonian, its self-adjoint realization, all Spin(9) types and both parities are retained.
+The read-only source is `TheorySwampland/bfss-matrix-model`, pinned to commit `104716666422a5bb310d009b335baf713fea58a5`, unit `research/bfss-finite-mass-point-spectrum`. Its latest own-unit report is batch 100. All new files are confined to this attempt. The original Hamiltonian, its self-adjoint realization, all Spin(9) types and both parities are retained.
 
 The source's four-unitary family has at most eight spatial directions. Its previously proved inverse-Gram Hardy bound already gives strong low-mass depletion near spatially rank-deficient tuples. Merely replacing its cap distance by Euclidean distance is therefore not counted here as new geometric coverage.
 

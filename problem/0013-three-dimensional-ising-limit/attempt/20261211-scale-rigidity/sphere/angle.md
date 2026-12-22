@@ -1,6 +1,6 @@
 # 只比一个正高度磁点和一个物理距离
 
-采用[同一虚移 (1)–(3)](branch.md)、[单边判据](bound.md)、[磁零点 (1)–(7)](residue.md)、[角平均 (2)–(5)](average.md)及各自的候选前提。本页结合[对数平均引理](walk.md)去掉判据中显式的首谱、幂权和角平均。仍有一个尚未证明的比较方向。目标为[固定临界模型的完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+采用[同一虚移 (1)–(3)](branch.md)、[单边判据](bound.md)、[磁零点 (1)–(7)](residue.md)、[角平均 (2)–(5)](average.md)及各自的候选前提。本页结合[对数平均引理](walk.md)去掉判据中显式的首谱、幂权和角平均。仍有一个尚未证明的比较方向。目标为[固定临界模型的完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 
 ## 判据
 

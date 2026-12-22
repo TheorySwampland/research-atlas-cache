@@ -1,6 +1,6 @@
 # 在任意多块中心附近作一次精确切片
 
-这里构造[自由中心估计](center.md) 所需的**一个全局系数**。不在各空间轴之间切换。保留各个内部块的原算符，特别不需要它们的零空间估计。只考察已选定中心的互相距离有下界，内部变量很小的区域。角向快速变量取法与[本题旧单元的二块内禀切片](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/binary-intrinsic-channel-gluing.md) 一致。以下重作多块、非对易及秩依赖的估计。
+这里构造[自由中心估计](center.md) 所需的**一个全局系数**。不在各空间轴之间切换。保留各个内部块的原算符，特别不需要它们的零空间估计。只考察已选定中心的互相距离有下界，内部变量很小的区域。角向快速变量取法与[本题旧单元的二块内禀切片](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/binary-intrinsic-channel-gluing.md) 一致。以下重作多块、非对易及秩依赖的估计。
 
 ## 尺度和结论
 

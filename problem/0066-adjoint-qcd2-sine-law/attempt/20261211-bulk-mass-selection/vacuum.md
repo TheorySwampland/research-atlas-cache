@@ -159,4 +159,4 @@ Short-time Duhamel differences divided by time are uniformly form-to-vector boun
 
 Finally the same calculation with a scaled smooth lapse $\lambda f(x/\lambda)$ in the energy commutator costs $O_{B,f,g}(\lambda^2\sqrt{1+|\log(g\lambda)|})$ for the electric term. The free part of $(H+P)/2$ is the right half-density transformation. Scaled CAR expectations tend to their free values by the fixed-block annihilation bounds of [the null calculation](null-current.md). These give the commutator used after (10). For Schwartz lapses, only a compact extension agreeing on the packet support matters to the commutator, and Fourier approximation is controlled by (7).
 
-[ground]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/tangent-ground.md
+[ground]: https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/tangent-ground.md

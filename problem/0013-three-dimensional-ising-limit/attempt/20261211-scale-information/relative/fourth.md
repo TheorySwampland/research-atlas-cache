@@ -1,6 +1,6 @@
 # 第四批索引
 
-ising-04，Lacia。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的磁化场，目标仍为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。所有新式均为所列上游候选成立时的推导，未形式化，未独立复核至原格。**未完成 C**。没有改动已有批次。
+ising-04，Lacia。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的磁化场，目标仍为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。所有新式均为所列上游候选成立时的推导，未形式化，未独立复核至原格。**未完成 C**。没有改动已有批次。
 
 ## 奇行与非固定切线
 

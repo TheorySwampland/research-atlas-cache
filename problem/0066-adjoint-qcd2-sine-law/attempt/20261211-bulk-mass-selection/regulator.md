@@ -149,6 +149,6 @@ $$
 Neither equal degeneracies nor equality of sector heat traces follows from this statement.
 
 [atlas]: https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/66-adjoint-qcd2-sine-law.md
-[glue]: https://github.com/ACACIA0047/adjoint-qcd2/blob/c8a053f53a12750a1249e44a520a13295f7ec73f/research/adjoint-qcd2-sine-law/work/holonomy-gluing.md
-[car]: https://github.com/ACACIA0047/adjoint-qcd2/blob/c8a053f53a12750a1249e44a520a13295f7ec73f/research/adjoint-qcd2-sine-law/work/lattice-current.md
-[cont]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/continuum-limit.md
+[glue]: https://github.com/TheorySwampland/adjoint-qcd2/blob/c8a053f53a12750a1249e44a520a13295f7ec73f/research/adjoint-qcd2-sine-law/work/holonomy-gluing.md
+[car]: https://github.com/TheorySwampland/adjoint-qcd2/blob/c8a053f53a12750a1249e44a520a13295f7ec73f/research/adjoint-qcd2-sine-law/work/lattice-current.md
+[cont]: https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/continuum-limit.md

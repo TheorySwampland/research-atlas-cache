@@ -1,6 +1,6 @@
 # Kummer branch and original source certificate
 
-Research continuation, 2026-10-27. Source unit pinned at `adaae4f7dae63e75d0921576afbdae399a83a47b`, `ACACIA0047/lin-pei-divisibility/research/lin-pei-divisibility-2/`. This note applies the selected-source criterion to the actual lower-deck fractional carrier, while retaining the source normalization and the chosen Kummer branch.
+Research continuation, 2026-10-27. Source unit pinned at `adaae4f7dae63e75d0921576afbdae399a83a47b`, `TheorySwampland/lin-pei-divisibility/research/lin-pei-divisibility-2/`. This note applies the selected-source criterion to the actual lower-deck fractional carrier, while retaining the source normalization and the chosen Kummer branch.
 
 ## Result
 
@@ -8,7 +8,7 @@ The apparent \(x^{-K}\) pole of the known complete lower-deck source can be remo
 
 Using a norm to replace the branch denominator by a base-ring denominator is wrong for this purpose: the exact new denominator has norm divisible by \(x^{K(m-1)}\). This factor comes from the other Kummer branches, although the denominator is an integral formal unit on the actual branch. The finite syzygy test below avoids that loss.
 
-This is not a new finite coefficient-span theorem. The pinned [joint fractional source note](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/joint-fractional-source-carrier.md) already proves integral, torsion-compatible coefficient extraction for the compiled lower-deck family. The new contribution is the explicit pole-removal formula and branch-preserving finite certificate presentation, including parameter-dependent relation columns. No finite span of the uncompiled shifted state family is asserted.
+This is not a new finite coefficient-span theorem. The pinned [joint fractional source note](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/joint-fractional-source-carrier.md) already proves integral, torsion-compatible coefficient extraction for the compiled lower-deck family. The new contribution is the explicit pole-removal formula and branch-preserving finite certificate presentation, including parameter-dependent relation columns. No finite span of the uncompiled shifted state family is asserted.
 
 ## Actual source
 
@@ -30,7 +30,7 @@ The original prescribed four-input tensor is
 \tag{2}
 \]
 
-Both original coevaluations, all regular products, all actual singular-state outputs, and the rational Taylor-subtraction row have already been summed in the known source. The [contracted fractional carrier](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-carrier.md), equations (21)–(22), gives its lower-deck tuple as
+Both original coevaluations, all regular products, all actual singular-state outputs, and the rational Taylor-subtraction row have already been summed in the known source. The [contracted fractional carrier](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-carrier.md), equations (21)–(22), gives its lower-deck tuple as
 
 \[
 \mathscr X_s(x)=x^{-K}u(x)^{-1}N(x,f(x)),\qquad K\le10h,
@@ -59,7 +59,7 @@ N^{\mathrm{aug}}(x,y)=\bigl(N(x,y),\ x^K(1+x)y^2 T\bigr).
 \tag{6}
 \]
 
-This appends the existing constant source rows and does not invent a shifted physical-square family. The [complete fractional star return](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-star-return.md), especially equations (27) and (39), supplies a separate finite action formula retaining quartic paths and all singular-state terms. None of those paths is assumed integral solely because the scalar carrier below is integral.
+This appends the existing constant source rows and does not invent a shifted physical-square family. The [complete fractional star return](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-contracted-fractional-star-return.md), especially equations (27) and (39), supplies a separate finite action formula retaining quartic paths and all singular-state terms. None of those paths is assumed integral solely because the scalar carrier below is integral.
 
 ## Selected étale algebra
 

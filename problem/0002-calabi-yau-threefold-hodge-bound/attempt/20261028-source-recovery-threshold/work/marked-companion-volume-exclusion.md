@@ -269,7 +269,7 @@ U=H^0(X,H\otimes I_{\mathcal P}^{m}).
 \]
 
 These are exactly the full system and retained tuple of the reference's
-[ruled-height-repair.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/ruled-height-repair.md).
+[ruled-height-repair.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/ruled-height-repair.md).
 No new tuple, arbitrary quartic map or selected smaller subspace is substituted.
 
 ### 6.1 Actual minimality supplies (1)
@@ -403,6 +403,6 @@ Primary and pinned inputs:
 
 - [Küchle, Multiple point Seshadri constants and the dimension of adjoint linear series, Theorem 1.1](https://www.numdam.org/article/AIF_1996__46_1_63_0.pdf).
 - [Bierstone--Milman, Functoriality in resolution of singularities, §1.1 and Theorem 1.3](https://arxiv.org/pdf/math/0702375), for smooth-center principalization supported on the non-unit ideal locus.
-- [Minimum-volume birationality](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md), for the inherited covering/local-positivity input.
-- [Strict decrement of movable volume](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/negative-chern-prime-short-path.md), the subsection of that name, for the adopted strict-decrement input used in atomicity.
+- [Minimum-volume birationality](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/minimum-volume-birationality.md), for the inherited covering/local-positivity input.
+- [Strict decrement of movable volume](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/negative-chern-prime-short-path.md), the subsection of that name, for the adopted strict-decrement input used in atomicity.
 - [Sources and evidence status](../SOURCES.md), including the adopted manuscript inputs. These inputs have not been relabeled as independently proved or published results.

@@ -70,9 +70,9 @@ $$
  \|\Phi_N(y)\|\le4\sqrt2|y|.
  \tag{7}
 $$
-The normalization is the accepted own-unit input in [the actual heat/source bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md). Every source-repository reference here is pinned to that same commit and remains read-only.
+The normalization is the accepted own-unit input in [the actual heat/source bridge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md). Every source-repository reference here is pinned to that same commit and remains read-only.
 
-The [actual volume observer](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md) proved in the earlier research-atlas-cache attempt gives, for any measurable $S\subset B_D(2)$ with $|S|/|B_D(2)|\le e^{-\kappa d}$,
+The [actual volume observer](https://github.com/TheorySwampland/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md) proved in the earlier research-atlas-cache attempt gives, for any measurable $S\subset B_D(2)$ with $|S|/|B_D(2)|\le e^{-\kappa d}$,
 
 $$
  \|\mathbf1_S\mathbf1_{[0,1]}(L_N)\|^2
@@ -431,7 +431,7 @@ This deletion statement is localized inside radius two. It does not claim an all
 
 ## Compact response and original current
 
-The previously proved [exact compact-response observer](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md) applies to a Hilbert-space-valued map satisfying
+The previously proved [exact compact-response observer](https://github.com/TheorySwampland/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md) applies to a Hilbert-space-valued map satisfying
 
 $$
  L_nT=vT\mu,\qquad \|v\|\le b,\quad\|\mu\|\le M,
@@ -445,7 +445,7 @@ $$
 $$
 This is a direct substitution of $\kappa=14$ in the earlier exact-response theorem. The Gaussian law has no role in $T$; it was used only to establish (3).
 
-For the original compact response from the pinned [hard-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md), the already established hypotheses are
+For the original compact response from the pinned [hard-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md), the already established hypotheses are
 
 $$
  H_nT_n=V_nT_n\mu_n,\quad
@@ -483,7 +483,7 @@ $$
  \end{split}
  \tag{39}
 $$
-For curvature, use the whole measurable class $\mathcal C_n(2,\delta_0)$. For Ward flux, choose a scalar $\chi_n$ equal to one on $K_n$, supported in $\{|y|<19/10,F_n<3\delta_0\}$, with gradient $O_{\delta_0}(\sqrt n)$. This has the same rank derivative cost as the pinned [family-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md).
+For curvature, use the whole measurable class $\mathcal C_n(2,\delta_0)$. For Ward flux, choose a scalar $\chi_n$ equal to one on $K_n$, supported in $\{|y|<19/10,F_n<3\delta_0\}$, with gradient $O_{\delta_0}(\sqrt n)$. This has the same rank derivative cost as the pinned [family-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md).
 
 Retain that theorem's entire original forced multiplet
 

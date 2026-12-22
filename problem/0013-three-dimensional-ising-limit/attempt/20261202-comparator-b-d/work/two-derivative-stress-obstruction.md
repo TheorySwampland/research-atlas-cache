@@ -129,13 +129,13 @@ does not require a conformal transformation of \(T\), or a
 scale-invariant Gaussian law.
 
 For the actual axial/plaquette stress, the cache's
-[two-source current decomposition](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/two-source-current-stress.md)
+[two-source current decomposition](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/two-source-current-stress.md)
 already separates a Wick-gradient term of size
 \(O(\chi_R/R^2)\) from a signed connected root-difference response.
 Take the one-bump susceptibility units \(b_R^2\asymp(R^3\chi_R)^{-1}\)
 so its bounded-variance premise holds. Absence of Coulomb gives
 an eventual relative exponent strictly below two by
-[the exact critical endpoint criterion](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent).
+[the exact critical endpoint criterion](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent).
 The unamplified raw Wick term therefore tends to zero, without
 inserting a critical exponent. The test with separated
 \(\partial w\) removes literal magnetic endpoint collisions.

@@ -1,6 +1,6 @@
 # 双层压强的相对形状、均场终值与两份时钟
 
-ising-04，Lacia。2026-12-12 凌晨 PST。接 [第三批](THIRD.md)。原题始终是三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求全体正实格距逐律及全部混合矩收敛、非零、任意确定正归一化下非零弱切线只差正常数，不要求纯幂。**本批得到了任意两枚实际切线上的严格形状比较。相似形状下的标量缺口仍在，C 待证。**
+ising-04，Lacia。2026-12-12 凌晨 PST。接 [第三批](THIRD.md)。原题始终是三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。要求全体正实格距逐律及全部混合矩收敛、非零、任意确定正归一化下非零弱切线只差正常数，不要求纯幂。**本批得到了任意两枚实际切线上的严格形状比较。相似形状下的标量缺口仍在，C 待证。**
 
 ## 主结论
 

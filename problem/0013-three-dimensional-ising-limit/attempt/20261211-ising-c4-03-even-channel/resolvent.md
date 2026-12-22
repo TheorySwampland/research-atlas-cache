@@ -12,7 +12,7 @@ $$
           \in\mathbb R\cup\{+\infty\}.
     \qquad}                                                        \tag{1}
 $$
-若对每一条实际切线有 $\ell_X[f]\le0$，则完整 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 成立。等价的充分条件是对每条切线各有一列 $t\to+\infty$ 使
+若对每一条实际切线有 $\ell_X[f]\le0$，则完整 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 成立。等价的充分条件是对每条切线各有一列 $t\to+\infty$ 使
 $$
              \|\Lambda e^{-itH}v\|^2\ge4t^2 A_X-o(t).
 $$

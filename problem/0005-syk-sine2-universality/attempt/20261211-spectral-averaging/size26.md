@@ -186,7 +186,7 @@ $$
 
 回到对角子族，取一条指定线性式的零超平面上一点，避开其余同类零超平面。此时有简单零特征值，且对某个对角坐标偏导非零。逆函数定理给出一小块以该特征值为首坐标的开集。缩小为乘积盒后，高斯密度及换元 Jacobian 的绝对值都有正下界。这一块给零附近平均谱测度贡献至少常数倍 Lebesgue 测度，故 $c_{26}>0$。
 
-证明使用了[旧单元的实结构与逆压缩公式](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/rank-zero-clifford.md)、[碰撞附近的梯度分带思路](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/zero-transition-collision.md)和[对角横截零点](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/finite-n-foundation.md)。扩张引理使秩估计对该尺寸全部四次期望为零的态生效，避免逐个分类这些态或多重零点。
+证明使用了[旧单元的实结构与逆压缩公式](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/rank-zero-clifford.md)、[碰撞附近的梯度分带思路](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/zero-transition-collision.md)和[对角横截零点](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/finite-n-foundation.md)。扩张引理使秩估计对该尺寸全部四次期望为零的态生效，避免逐个分类这些态或多重零点。
 
 ## 一般尺寸的秩下界
 

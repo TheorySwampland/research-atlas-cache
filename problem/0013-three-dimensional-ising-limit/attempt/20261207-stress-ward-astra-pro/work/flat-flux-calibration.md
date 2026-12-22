@@ -24,7 +24,7 @@
 \]
 这由原 \(J_n^q(x)=B(\sigma_{x-q}-\sigma_{x+q})\sigma_{x+n}\) 横向换元得到，正号沿用 \(\mathcal D=\mathcal C+\) 通量。可先在上半部远端把位移截为零，再送该截面至无穷：固定横宽的正转移有谱隙，远端剪切的真空均值因反射为零。
 
-写 \(T=DKD,\ V=T^{-1/2}DK^{1/2}\)，其中 \(D\) 含同层配分权的一半，\(V\) 幺正且与 \(S\) 对易。以下保留无限自由态的 \(B\)，在圆柱上测同一局部通量。端点平移算符为 \(J_{\rm end}=(S-S^{-1})/2\)。在 \(V\) 坐标中记 \(J_1\) 为按单个 Pauli \(X\) 翻转校准的最近邻行电流。线性重接核 \((\beta_c/2)\sum_x(Z_x K Z_{x+q}-Z_{x+q}K Z_x)\) 在该坐标、除去两侧转移后为 \((2\beta_c/S_0)J_1\)。可在一个翻转位于 \(x\) 的向量上检查常数，向 \(x-q\) 和 \(x+q\) 跃迁的系数分别为 \(\pm\beta_c/\sinh(2\beta_c)\)。在一般翻转数上同一个反对称最近邻跳跃只交换异号相邻对。故原生通量是 \(-rJ_1/a\)，而精确接触是 \(J_{\rm end}/a\) 的矩阵元。[转移核和取向](https://github.com/ACACIA0047/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-transfer-current.md) · [行电流的占据基](https://github.com/ACACIA0047/ising-model-cache/blob/e75310ddb82db2f9cbb4cd447a27ee8d23995091/research/critical-3d-ising-stress-renormalization/work/planar-momentum.md)
+写 \(T=DKD,\ V=T^{-1/2}DK^{1/2}\)，其中 \(D\) 含同层配分权的一半，\(V\) 幺正且与 \(S\) 对易。以下保留无限自由态的 \(B\)，在圆柱上测同一局部通量。端点平移算符为 \(J_{\rm end}=(S-S^{-1})/2\)。在 \(V\) 坐标中记 \(J_1\) 为按单个 Pauli \(X\) 翻转校准的最近邻行电流。线性重接核 \((\beta_c/2)\sum_x(Z_x K Z_{x+q}-Z_{x+q}K Z_x)\) 在该坐标、除去两侧转移后为 \((2\beta_c/S_0)J_1\)。可在一个翻转位于 \(x\) 的向量上检查常数，向 \(x-q\) 和 \(x+q\) 跃迁的系数分别为 \(\pm\beta_c/\sinh(2\beta_c)\)。在一般翻转数上同一个反对称最近邻跳跃只交换异号相邻对。故原生通量是 \(-rJ_1/a\)，而精确接触是 \(J_{\rm end}/a\) 的矩阵元。[转移核和取向](https://github.com/TheorySwampland/research-atlas-cache/blob/65ed54f372525e14fe401972f762388e156bd37e/problem/0013-three-dimensional-ising-limit/attempt/20261202-comparator-b-d/work/flat-shear-transfer-current.md) · [行电流的占据基](https://github.com/TheorySwampland/ising-model-cache/blob/e75310ddb82db2f9cbb4cd447a27ee8d23995091/research/critical-3d-ising-stress-renormalization/work/planar-momentum.md)
 
 ## 在同一份正磁源谱测度中比较
 
@@ -43,7 +43,7 @@
  \big|\langle V^*\psi,\prod_{x\in A}X_x\,V^*\psi\rangle\big|
                                   \le \xi^{|A|}\|\psi\|^2.           \tag{3}
 \]
-确实 \(K_x^{1/2}X_xK_x^{1/2}\) 与 \(K_x\) 的逐元比为 \(e^{-2\beta_c\sigma_{x,\mathrm{lo}}\sigma_{x,\mathrm{hi}}}\)。每条翻号竖键配向 \(+e_2\) 的一个竖直方格；各方格无公共边，而且只含自己的翻号键。在固定两磁源端点的高温展开上，逐个翻这批方格给一个超立方轨道。不交边使各翻转权重相乘，每个符号偏差至多 \(\xi\)。取绝对值后减去所有符号所得正权正是原来的双磁端权。对非负源及其镜像求和即得 (3)。这是将[原格翻键估计 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/e75310ddb82db2f9cbb4cd447a27ee8d23995091/research/critical-3d-ising-stress-renormalization/work/planar-momentum.md)用于真实制备态的占据权。
+确实 \(K_x^{1/2}X_xK_x^{1/2}\) 与 \(K_x\) 的逐元比为 \(e^{-2\beta_c\sigma_{x,\mathrm{lo}}\sigma_{x,\mathrm{hi}}}\)。每条翻号竖键配向 \(+e_2\) 的一个竖直方格；各方格无公共边，而且只含自己的翻号键。在固定两磁源端点的高温展开上，逐个翻这批方格给一个超立方轨道。不交边使各翻转权重相乘，每个符号偏差至多 \(\xi\)。取绝对值后减去所有符号所得正权正是原来的双磁端权。对非负源及其镜像求和即得 (3)。这是将[原格翻键估计 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/e75310ddb82db2f9cbb4cd447a27ee8d23995091/research/critical-3d-ising-stress-renormalization/work/planar-momentum.md)用于真实制备态的占据权。
 
 写 \(N_L=\sum_{x\in L}(1-X_x)/2,\ p_*=(1-\xi)/2>0\)。由 (3) 对 \(e^{-sN_L}\) 展开乘积，在归一化态中得到
 \[

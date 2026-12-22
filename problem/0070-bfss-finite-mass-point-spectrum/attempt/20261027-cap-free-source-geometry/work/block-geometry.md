@@ -7,7 +7,7 @@ The original target is existence of exact positive eigenvalues of the canonical 
 This note gives a new, fully explicit geometric input to the accepted physical block-source mechanism: the entire flag quotient admits an operator-norm net with its true dimension \(q=N^2-\sum_jn_j^2\). On a Hilbert--Schmidt ball, this removes the automatic matrix-cap factor \(\sqrt N\) from the macroscopic-profile volume estimate. It improves the polynomial-radius profile tradeoff and the exact point-witness occupation alternative. No state is projected onto the resulting moving block.
 
 The source is read-only and pinned at commit
-[104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/commit/104716666422a5bb310d009b335baf713fea58a5).
+[104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/commit/104716666422a5bb310d009b335baf713fea58a5).
 All inherited physical statements below come from this source unit, not from another research unit.
 
 ## A horizontal operator-norm parameterization
@@ -140,7 +140,7 @@ This is a Euclidean ball theorem. An unrestricted Gaussian statement is not infe
 ## Transfer to the actual BFSS operator
 
 The source
-[physical bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md)
+[physical bridge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md)
 uses
 
 \[
@@ -256,7 +256,7 @@ This includes the complete tube up to its width and radial boundaries, with no b
 ## Source preservation and polynomial tradeoff
 
 The
-[source polynomial-radius theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-polynomial-radius-source.md)
+[source polynomial-radius theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-polynomial-radius-source.md)
 uses only this local gap, the same invariant distance and its Lipschitz bound in the subsequent observation and IMS steps. They therefore apply unchanged. Set
 
 \[
@@ -380,7 +380,7 @@ or in \(\{|y|>N\}\). The former set has the explicit strict-majority compression
 ## Optional current transfer
 
 The accepted
-[polynomial-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-polynomial-radius-current.md)
+[polynomial-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-polynomial-radius-current.md)
 uses the same geometric gap and then pays the actual cutoff derivative through
 
 \[

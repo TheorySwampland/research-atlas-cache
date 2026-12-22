@@ -4,7 +4,7 @@ Started: 2026-10-27. Updated: 2026-10-28 (Asia/Shanghai).
 
 ## Authorization and destination
 
-Owner authorized continued research in `ACACIA0047/research-atlas-cache` and specified `ACACIA0047/syk-r-concentration` as read-only. The destination already contains problem 0039. Its governing [attempt workflow](https://github.com/ACACIA0047/research-atlas-cache/blob/6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c/workflow/problem-attempt.md) requires writes confined to a new attempt directory and the commit message `Attempt 0039-syk-r-charge-concentration/20261027-primitive-detection`.
+Owner authorized continued research in `TheorySwampland/research-atlas-cache` and specified `TheorySwampland/syk-r-concentration` as read-only. The destination already contains problem 0039. Its governing [attempt workflow](https://github.com/TheorySwampland/research-atlas-cache/blob/6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c/workflow/problem-attempt.md) requires writes confined to a new attempt directory and the commit message `Attempt 0039-syk-r-charge-concentration/20261027-primitive-detection`.
 
 Destination baseline observed: `6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c`. No other problem or attempt is a write target.
 
@@ -12,18 +12,18 @@ Destination baseline observed: `6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c`. No ot
 
 All source-unit links below use source commit `6a5d7c246b392972ddbc4c51fea1fe70cc464d35`.
 
-- [ENTRY.md](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/ENTRY.md): complete research instruction, read in full. Its current direction is general arguments, without further finite-instance enumeration or numerical rank certificates.
-- [Input statement](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/input/39-syk-r-charge-concentration.md) and [input authority](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/input/README.md), read in full.
-- [RESULT.md](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/output/RESULT.md): current status and route index, read selectively; not a claim that all 2,735 source-unit files were independently reviewed.
-- [Final Euler continuation](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/continuation-20261027-euler.md): the immediate continuation point.
+- [ENTRY.md](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/ENTRY.md): complete research instruction, read in full. Its current direction is general arguments, without further finite-instance enumeration or numerical rank certificates.
+- [Input statement](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/input/39-syk-r-charge-concentration.md) and [input authority](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/input/README.md), read in full.
+- [RESULT.md](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/output/RESULT.md): current status and route index, read selectively; not a claim that all 2,735 source-unit files were independently reviewed.
+- [Final Euler continuation](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/continuation-20261027-euler.md): the immediate continuation point.
 
 ## Used mathematical input
 
-1. [Joint strong-symbol socle](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-joint-strong-symbol-socle.md) and [deleted quotient](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-forced-socle-in-deleted-joint-quotient.md): generic top coefficient injection. The new two-layer theorem states this hypothesis explicitly; it does not re-certify the entire inherited proof chain.
-2. [Four-coefficient Euler obstruction](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-four-coefficient-euler-obstruction.md): Hilbert function, positive Euler characteristic, and conditional fixed-vector detection.
-3. [Primitive separation](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-primitive-separation-and-contraction-exclusion.md): generic $(D,a,b,c,d)_q\cap\operatorname{Ann}(D)_q=0$. Used only when interpreting a prospective levelness theorem as detection of actual primitive residuals.
-4. [Projected-power Vandermonde](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md): $\det M(a)=c_p\Delta(a)^{\kappa_p}$, with the scalar still undetermined.
-5. [Collision quotient](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-collision-normal-map.md): actual quotient normal map and its unresolved ranks.
+1. [Joint strong-symbol socle](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-joint-strong-symbol-socle.md) and [deleted quotient](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-forced-socle-in-deleted-joint-quotient.md): generic top coefficient injection. The new two-layer theorem states this hypothesis explicitly; it does not re-certify the entire inherited proof chain.
+2. [Four-coefficient Euler obstruction](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-four-coefficient-euler-obstruction.md): Hilbert function, positive Euler characteristic, and conditional fixed-vector detection.
+3. [Primitive separation](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-primitive-separation-and-contraction-exclusion.md): generic $(D,a,b,c,d)_q\cap\operatorname{Ann}(D)_q=0$. Used only when interpreting a prospective levelness theorem as detection of actual primitive residuals.
+4. [Projected-power Vandermonde](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md): $\det M(a)=c_p\Delta(a)^{\kappa_p}$, with the scalar still undetermined.
+5. [Collision quotient](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-collision-normal-map.md): actual quotient normal map and its unresolved ranks.
 
 These are research records with their stated proof status, not independently certified external theorems. New arguments and inherited inputs are distinguished in each result.
 
@@ -44,7 +44,7 @@ No generic-kernel stability theorem is imported without checking its hypotheses.
 
 ## New proofs and publication scope
 
-The first batch was committed as [`0b5ca9a8543d9ed5104f62f817cdaa3fb11dfcb6`](https://github.com/ACACIA0047/research-atlas-cache/commit/0b5ca9a8543d9ed5104f62f817cdaa3fb11dfcb6). The second batch stays in the same isolated attempt and adds the actual line-base theorem, the residual Gram obstruction, the interpolation formula, the exact two-cluster kernel, and the normal-order obstruction. The top-level result and entry are updated to describe both batches.
+The first batch was committed as [`0b5ca9a8543d9ed5104f62f817cdaa3fb11dfcb6`](https://github.com/TheorySwampland/research-atlas-cache/commit/0b5ca9a8543d9ed5104f62f817cdaa3fb11dfcb6). The second batch stays in the same isolated attempt and adds the actual line-base theorem, the residual Gram obstruction, the interpolation formula, the exact two-cluster kernel, and the normal-order obstruction. The top-level result and entry are updated to describe both batches.
 
 The line-base proof adapts the compact invariant-tensor and rank-stratum method of the pinned joint strong-symbol source, with all new degrees, effective primitive support, transport inequalities and constants checked explicitly. Its actual generic injection does not depend on an additional unproved matrix-rank hypothesis. The two-cluster calculation and its rank-fraction consequence are direct Boolean Lefschetz arguments. The first-normal-map obstruction additionally uses the pinned Vandermonde determinant identity, including the possibility that its scalar is zero.
 
@@ -68,7 +68,7 @@ The direct calculations and scope boundaries were cross-checked. No new external
 
 ## Fourth batch: 2026-10-28
 
-The preceding third batch was published as [d66880b70b891480e70283ee6be36b03990f470a](https://github.com/ACACIA0047/research-atlas-cache/commit/d66880b70b891480e70283ee6be36b03990f470a). At the start of this continuation, target main still had that head, and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35.
+The preceding third batch was published as [d66880b70b891480e70283ee6be36b03990f470a](https://github.com/TheorySwampland/research-atlas-cache/commit/d66880b70b891480e70283ee6be36b03990f470a). At the start of this continuation, target main still had that head, and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35.
 
 New direct proofs in this batch are:
 
@@ -85,7 +85,7 @@ Publication remains confined to this attempt. Any concurrent destination commits
 
 ## Fifth batch: 2026-10-28
 
-The preceding fourth batch was published as [7c68c74c46b9d0734acddde4357e626797bf65ce](https://github.com/ACACIA0047/research-atlas-cache/commit/7c68c74c46b9d0734acddde4357e626797bf65ce). At the start of this batch, target main still had that head and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35.
+The preceding fourth batch was published as [7c68c74c46b9d0734acddde4357e626797bf65ce](https://github.com/TheorySwampland/research-atlas-cache/commit/7c68c74c46b9d0734acddde4357e626797bf65ce). At the start of this batch, target main still had that head and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35.
 
 This batch adds four proof notes and extends the original normal-order note:
 
@@ -114,7 +114,7 @@ All new arguments are general-parameter proofs. The existing scalar checks remai
 
 ## Sixth batch: 2026-10-28
 
-The preceding fifth batch was published as [05229b6b25db892fa866f907cd1c15c2a980a39c](https://github.com/ACACIA0047/research-atlas-cache/commit/05229b6b25db892fa866f907cd1c15c2a980a39c). At the start of this batch, target main had that head and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY and the current continuation note were read before the new work. Concurrent destination commits are preserved at publication.
+The preceding fifth batch was published as [05229b6b25db892fa866f907cd1c15c2a980a39c](https://github.com/TheorySwampland/research-atlas-cache/commit/05229b6b25db892fa866f907cd1c15c2a980a39c). At the start of this batch, target main had that head and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY and the current continuation note were read before the new work. Concurrent destination commits are preserved at publication.
 
 This batch adds four proof notes:
 
@@ -131,7 +131,7 @@ The repeated output alphabets and multiplicity variables are general polynomial 
 
 ## Seventh batch: 2026-10-28
 
-The preceding sixth batch was published as [88460fd6e6885023dda1278f455a642601f4e04f](https://github.com/ACACIA0047/research-atlas-cache/commit/88460fd6e6885023dda1278f455a642601f4e04f). At the start of this batch, target main still had that head and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY and current continuation were read before the new research.
+The preceding sixth batch was published as [88460fd6e6885023dda1278f455a642601f4e04f](https://github.com/TheorySwampland/research-atlas-cache/commit/88460fd6e6885023dda1278f455a642601f4e04f). At the start of this batch, target main still had that head and source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY and current continuation were read before the new research.
 
 This batch adds five complete proof notes:
 
@@ -149,7 +149,7 @@ The new full Boolean rank theorem is not promoted to primitive transversality. T
 
 ## Eighth batch: 2026-10-28
 
-The preceding seventh batch was published as [9c17984b68300f30ff6a910ba649dd9581725181](https://github.com/ACACIA0047/research-atlas-cache/commit/9c17984b68300f30ff6a910ba649dd9581725181). At the start of this batch, target main was 771db50e44079d989246c114421a465ff6142ef7; the complete attempt subtree was unchanged from that publication. Source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY and current continuation were read before research.
+The preceding seventh batch was published as [9c17984b68300f30ff6a910ba649dd9581725181](https://github.com/TheorySwampland/research-atlas-cache/commit/9c17984b68300f30ff6a910ba649dd9581725181). At the start of this batch, target main was 771db50e44079d989246c114421a465ff6142ef7; the complete attempt subtree was unchanged from that publication. Source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY and current continuation were read before research.
 
 This batch adds four complete proof notes:
 
@@ -178,7 +178,7 @@ No finite physical parameter instance, numerical rank certificate or parameter e
 
 ## Ninth batch: 2026-10-28
 
-The preceding eighth batch was published as [f802f10e6314b149e809266a699cf88acc63b9a3](https://github.com/ACACIA0047/research-atlas-cache/commit/f802f10e6314b149e809266a699cf88acc63b9a3). At the start of this batch, target main was e9a64f7f480b7da8fa4cd14901b8e6ff490ca518. Its complete attempt subtree was unchanged from that publication; the prepared subtree is 9bb608d1c830ebbd043fed198988027904050b36. Source main still matched 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY was read completely after continuation, and the current destination attempt workflow was read. Concurrent destination work is preserved at publication.
+The preceding eighth batch was published as [f802f10e6314b149e809266a699cf88acc63b9a3](https://github.com/TheorySwampland/research-atlas-cache/commit/f802f10e6314b149e809266a699cf88acc63b9a3). At the start of this batch, target main was e9a64f7f480b7da8fa4cd14901b8e6ff490ca518. Its complete attempt subtree was unchanged from that publication; the prepared subtree is 9bb608d1c830ebbd043fed198988027904050b36. Source main still matched 6a5d7c246b392972ddbc4c51fea1fe70cc464d35. The source ENTRY was read completely after continuation, and the current destination attempt workflow was read. Concurrent destination work is preserved at publication.
 
 This batch adds four complete proof notes:
 
@@ -198,7 +198,7 @@ The new quotient depends on the primitive two-form pair. The collision left inve
 
 ## Tenth batch: 2026-10-28
 
-The preceding ninth batch was published as [20d310496ce1af56a0bb73e4b238ef6222073f31](https://github.com/ACACIA0047/research-atlas-cache/commit/20d310496ce1af56a0bb73e4b238ef6222073f31). At the start of this batch, target main was a8280b26460ecfacf949439fa66c53cbcd6ff647. The attempt subtree remained 7e8bb4ce905dbbb3d2e95d7bd1f6e37b3d81deb3; its complete 47-file blob manifest was checked against the previous publication before preparing new writes. Source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35, and its ENTRY was read completely. The current attempt workflow retains the same own-directory boundary and exact commit-message requirement. Concurrent destination commits outside this attempt are preserved at publication.
+The preceding ninth batch was published as [20d310496ce1af56a0bb73e4b238ef6222073f31](https://github.com/TheorySwampland/research-atlas-cache/commit/20d310496ce1af56a0bb73e4b238ef6222073f31). At the start of this batch, target main was a8280b26460ecfacf949439fa66c53cbcd6ff647. The attempt subtree remained 7e8bb4ce905dbbb3d2e95d7bd1f6e37b3d81deb3; its complete 47-file blob manifest was checked against the previous publication before preparing new writes. Source main still matched the pinned 6a5d7c246b392972ddbc4c51fea1fe70cc464d35, and its ENTRY was read completely. The current attempt workflow retains the same own-directory boundary and exact commit-message requirement. Concurrent destination commits outside this attempt are preserved at publication.
 
 This batch adds four complete proof notes:
 

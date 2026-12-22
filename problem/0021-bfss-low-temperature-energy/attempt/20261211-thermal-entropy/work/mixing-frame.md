@@ -123,7 +123,7 @@ $$
 
 [双向比较](two-way-rank.md)中升秩态的 Casimir 界已见式 (6)，降秩态可用[旧尝试的角块 Casimir 界](../../20261027-gibbs-confinement/work/corner-gauss-budget.md)式 (17)。后者的物理 Gibbs 位置加权动能由同一 $|X|$ 乘子恒等式得到，且角块坐标是否作统一标量伸缩不影响总生成元。因此当两方向相应输出的坏支概率分别趋零，(1) 和各自原有能量、熵预算就给双向压力比较。
 
-要只改进降秩还可避开对升秩态的谱隙假设，配合[旧单元前向恢复](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md)的单侧相对秩连续性。即使两个方向都成立，也还需要跨倍秩极限机制。
+要只改进降秩还可避开对升秩态的谱隙假设，配合[旧单元前向恢复](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md)的单侧相对秩连续性。即使两个方向都成立，也还需要跨倍秩极限机制。
 
 ## 一个小秩缺陷
 

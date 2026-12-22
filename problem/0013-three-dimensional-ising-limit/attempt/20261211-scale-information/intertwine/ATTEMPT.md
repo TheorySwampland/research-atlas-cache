@@ -1,6 +1,6 @@
 # 双层磁配对
 
-* **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。沿全正实格距的场律及全部混合矩收敛，任意正单位的非零弱切线只差正常数。
+* **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态，证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。沿全正实格距的场律及全部混合矩收敛，任意正单位的非零弱切线只差正常数。
 * **路线**　对两层真实先验分别作布朗观测，以相应的局部磁化率配时，构造磁相关有确定双侧界的跨层耦合。考察该耦合的条件期望算子能否经局部化而仍保留非零磁配对。
 * **状态**　ising-c4-04 的原生子任务，Lacia，候选推导。只写本目录。C 待证。
 * **结论**　[公共读数](multiplier.md)的全部平移只须联合同律即可推出两份实际切线同律。已有共同强实现和跨层磁配对，尚缺任一非零公共读数。

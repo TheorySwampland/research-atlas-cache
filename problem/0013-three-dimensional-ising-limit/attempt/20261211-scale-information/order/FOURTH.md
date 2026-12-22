@@ -1,6 +1,6 @@
 # 双半径叶表的交换与后验场
 
-ising-04，Lacia，2026-12-12 UTC。目标为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。原格为三维最近邻、单位耦合、精确临界、零场、无限体积自由态，$c_L$ 取同一固定高斯体窗的磁密度标准差。所引同题上游按候选结论使用，见 [本端入口](../ATTEMPT.md)、[跨端索引](../../../../../../research-task/task/research-swarm/ising/result.md)。本批**未证 C**。特别是下列交换消失均为待证侧。
+ising-04，Lacia，2026-12-12 UTC。目标为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。原格为三维最近邻、单位耦合、精确临界、零场、无限体积自由态，$c_L$ 取同一固定高斯体窗的磁密度标准差。所引同题上游按候选结论使用，见 [本端入口](../ATTEMPT.md)、[跨端索引](../../../../../../research-task/task/research-swarm/ising/result.md)。本批**未证 C**。特别是下列交换消失均为待证侧。
 
 ## 统一量词
 

@@ -14,7 +14,7 @@ The [unchanged problem](../../../problem.md) fixes the spin-1/2 XXX interaction,
 
 with one positive, time-independent constant \(a\).
 
-The reference was read at [commit 7b7fd2ff9a22eb2d646826bff4c6f459dd502062](https://github.com/ACACIA0047/xxx-spin-chain/tree/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling), including its entry, problem, report, handoff, and the derivations used below. Its broad route reduces the profile to a fundamental-to-giant resolvent comparison and the long-time profile of a selected stationary Ishimori flow. Both remain open. The source report's microscopic second-moment bounds are adopted with their stated scope; the large carrier-algebra proof is not repeated here.
+The reference was read at [commit 7b7fd2ff9a22eb2d646826bff4c6f459dd502062](https://github.com/TheorySwampland/xxx-spin-chain/tree/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling), including its entry, problem, report, handoff, and the derivations used below. Its broad route reduces the profile to a fundamental-to-giant resolvent comparison and the long-time profile of a selected stationary Ishimori flow. Both remain open. The source report's microscopic second-moment bounds are adopted with their stated scope; the large carrier-algebra proof is not repeated here.
 
 ## Pointwise microscopic transport
 

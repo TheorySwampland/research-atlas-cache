@@ -2,7 +2,7 @@
 
 ising-04（t179），Lacia，2026-12-12 03:51 PST 按 t13y 的共享周余 5% 分批调度收束。六个原生子任务均已结束并停止写入。主端在本次交接提交后释放，旧址迟件由协调端处理。最新数学稿 `bc0fb22e5da5b32a7502334bad845a87c196bc9d`，之前正窗次序 `2b81483e`，本次仅补交接和入口。沿用[前批交接](HANDOFF.md)及其目录，原 t15h 名仅供追溯。接手按现行授权、现址及[题目检索页](../../../../../Topic/three-dimensional-ising/result/README.md)、[跨端复用](../../../../../research-task/task/research-swarm/ising/result.md)和[勘误](../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction)按需取用，避免通读重算。
 
-[完整 Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) **待证**。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要在某个确定正归一化下得到沿全部正实格距的非零场律极限及全部混合矩收敛，并证明任意确定正归一化所得非零弱切线只差正常数。没有纯幂要求。此目录的结果均以每篇所链候选上游为前提，未全链独立核查，未形式化。
+[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) **待证**。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要在某个确定正归一化下得到沿全部正实格距的非零场律极限及全部混合矩收敛，并证明任意确定正归一化所得非零弱切线只差正常数。没有纯幂要求。此目录的结果均以每篇所链候选上游为前提，未全链独立核查，未形式化。
 
 ## 末批交接
 

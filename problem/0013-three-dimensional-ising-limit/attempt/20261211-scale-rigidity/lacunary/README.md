@@ -1,6 +1,6 @@
 # 平行面的有号检验
 
-* 目标为[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，最近邻三维、单位耦合、精确临界、零场、无限自由态。使用固定探针的实际方差，允许任意慢变因子。
+* 目标为[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，最近邻三维、单位耦合、精确临界、零场、无限自由态。使用固定探针的实际方差，允许任意慢变因子。
 * Lacia 在 t16y 的本分支只写此目录。沿用[主端](../ATTEMPT.md)列出的条件与惰性复核约定，不另做 Lean。
 * 进展为[单位根副本 (1)–(7)](replica.md)。若任意两条实际切线不同，能由同一个实齐次多项式在两张远平行面上的反射范数检出幂次分离。读数本身不含任何随场律而变的系数或插入点外的源。
 * 状态为条件稿。Comparator C 仍待证，未进行 Lean 验证，外部同题工作稿未逐条通审。最新接续见[小质量的半阶余量](half.md)、[零长度源的权重变化](vanish.md)及[自由取等与尺度固定](saturation.md)。

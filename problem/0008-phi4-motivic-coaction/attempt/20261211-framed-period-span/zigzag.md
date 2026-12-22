@@ -40,7 +40,7 @@
  \tag{3}
 \]
 
-这里复用[旧单元的逐式算术核对](https://github.com/ACACIA0047/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/zigzag-motivic-coefficient.md)。具体理由是 Brown–Schnetz §§3–4 对这些充分条件的推导为有理形式级数运算。结合子的逆按带符号反转处理，使用 shuffle、路径对偶及 [Brown 定理 4.3](https://arxiv.org/pdf/1102.1312#page=12) 的动机 $2^{\{a\}},3,2^{\{b\}}$ 公式。正则化的全二项由 shuffle 得
+这里复用[旧单元的逐式算术核对](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/zigzag-motivic-coefficient.md)。具体理由是 Brown–Schnetz §§3–4 对这些充分条件的推导为有理形式级数运算。结合子的逆按带符号反转处理，使用 shuffle、路径对偶及 [Brown 定理 4.3](https://arxiv.org/pdf/1102.1312#page=12) 的动机 $2^{\{a\}},3,2^{\{b\}}$ 公式。正则化的全二项由 shuffle 得
 \[
  \zeta_1^{\mathfrak m}(2^{\{n\}})
  =-2\sum_{a+b=n-1}\zeta^{\mathfrak m}(2^{\{a\}},3,2^{\{b\}})
@@ -95,7 +95,7 @@
 
 ## 乘积与完整余作用
 
-每个 $Z_n$ 有两条端点互不相交且均为三价的边，取 $(0,1)$ 与 $(m,m+1)$。在不同图各选一条这样的边作二和，即识别两对端点再删所选边。新顶点度为四，另两条标记边仍可用。复用[旧稿的二和代换](https://github.com/ACACIA0047/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/product-route.md)，核对如下。
+每个 $Z_n$ 有两条端点互不相交且均为三价的边，取 $(0,1)$ 与 $(m,m+1)$。在不同图各选一条这样的边作二和，即识别两对端点再删所选边。新顶点度为四，另两条标记边仍可用。复用[旧稿的二和代换](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/product-route.md)，核对如下。
 
 在两边各自的射影规范中，令所选边变量为 $s_i$，$\Psi_i=s_i A_i+B_i$，其它变量的和各为一。代换 $s_i\mapsto s_i A_i/\Psi_i$ 留下单位区间和系数 $1/(A_iB_i)$。二和的生成树按在哪一侧连接端点分类，取第一侧与第二侧的相对尺度 $r$，其形式为两侧剩余单纯形测度乘
 \[

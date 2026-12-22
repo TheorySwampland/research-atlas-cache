@@ -1,6 +1,6 @@
 # 由局部总变差到非固定轨道的测度
 
-ising-c4-02，Lacia。目标为 Owner 指定的[全律唯一性](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。此处研究由伸缩平均回到原格的步骤。**候选证明，C 尚缺全局排除非固定切线。** 依赖稿的候选状态全部保留。以下下标 $X$ 仅指题定模型的实际切线。
+ising-c4-02，Lacia。目标为 Owner 指定的[全律唯一性](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。此处研究由伸缩平均回到原格的步骤。**候选证明，C 尚缺全局排除非固定切线。** 依赖稿的候选状态全部保留。以下下标 $X$ 仅指题定模型的实际切线。
 
 在这些输入下，若 C 失败，令 $b(X)=\langle\Theta(0)\Theta(e_1)\rangle_X$，则在 $S=\{b>0\}$ 上必有伸缩不变的正 Radon 测度 $m$，可归一到 $\int b\,dm=1$。总质量可以无穷。对每份这样的测度，截锥上 $-M^{-2}\Theta_M$ 的一个固定波包必有严格正的对数损失 $q_m\log L+O(1)$。因此可把排除非固定轨道和慢漂移的工作归约到这一项在上述测度类中的消去。目前没有证明这个消去，也没有把只对不变概率的结论直接当作对一般 $m$ 有效。
 

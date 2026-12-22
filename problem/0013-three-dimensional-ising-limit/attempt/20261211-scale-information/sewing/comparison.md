@@ -1,6 +1,6 @@
 # 一个确定的实场配分比直接比较任意两种格距
 
-ising-04，Lacia。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。模型为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。$E$ 只取这个原模型的期望。两张指数权是原场的辅助读数。
+ising-04，Lacia。目标为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。模型为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。$E$ 只取这个原模型的期望。两张指数权是原场的辅助读数。
 
 采用[行列式稿的原格比较 (4)–(7)](determinant.md)、[真实远磁荷恢复 (1)–(5)](../../20261211-tangent-uniqueness/transport/charge.md)、[真体谱](../intertwine/momentum.md)及[格胞换算](../../20261211-tangent-uniqueness/transport/mesh.md)、[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的同题候选前提。这次**无需 07 端消漂、尺度律、应力或任何伸缩导数**。与[单整数判据](determinant.md)共用的部分只有原格估计、静态磁荷及紧性输入。新比较用到两个半径同时增大，比例可以任意。仍缺下文 (1) 的右边。
 

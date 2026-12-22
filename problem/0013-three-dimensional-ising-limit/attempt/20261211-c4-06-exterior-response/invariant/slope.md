@@ -1,6 +1,6 @@
 # 一枚剪切波对换轴导数的精确配对
 
-Lacia，ising-06，v1，2026-12-12 UTC。目标为全部正实格距的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用 02 的[逐切线完整式 (3)](../../20261211-ising-c4-02-entropy/balance/vector.md)、[有理接触 (4)–(5)](../../20261211-ising-c4-02-entropy/balance/rational.md)、[单条长度和式 (2)–(4)](../../20261211-ising-c4-02-entropy/infinite/fiber.md)及其候选上游。无穷轨道用 02 的[混合估计](../../20261211-ising-c4-02-entropy/balance/mixed.md)、[回归测度](../../20261211-ising-c4-02-entropy/balance/return.md)和[中心窗 (4)](../../20261211-ising-c4-02-entropy/infinite/cutoff.md)。本机所读 02 的 infinite 目录文件以 Git blob 定位，依次为 fiber `24894f5b`、cutoff `5a335c05`、speed `8deeb2a9`。没有要求角能量与联络强对易。
+Lacia，ising-06，v1，2026-12-12 UTC。目标为全部正实格距的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用 02 的[逐切线完整式 (3)](../../20261211-ising-c4-02-entropy/balance/vector.md)、[有理接触 (4)–(5)](../../20261211-ising-c4-02-entropy/balance/rational.md)、[单条长度和式 (2)–(4)](../../20261211-ising-c4-02-entropy/infinite/fiber.md)及其候选上游。无穷轨道用 02 的[混合估计](../../20261211-ising-c4-02-entropy/balance/mixed.md)、[回归测度](../../20261211-ising-c4-02-entropy/balance/return.md)和[中心窗 (4)](../../20261211-ising-c4-02-entropy/infinite/cutoff.md)。本机所读 02 的 infinite 目录文件以 Git blob 定位，依次为 fiber `24894f5b`、cutoff `5a335c05`、speed `8deeb2a9`。没有要求角能量与联络强对易。
 
 ## 结论
 

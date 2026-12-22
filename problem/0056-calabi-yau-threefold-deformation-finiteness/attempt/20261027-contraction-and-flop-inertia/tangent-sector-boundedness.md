@@ -203,12 +203,12 @@ The conclusion is nevertheless a deformation-finiteness theorem for the entire r
 
 ## References and verification boundary
 
-[problem]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/input/56-calabi-yau-threefold-deformation-finiteness.md
+[problem]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/input/56-calabi-yau-threefold-deformation-finiteness.md
 [mst]: https://arxiv.org/pdf/1610.08932v5
 [efgms]: https://arxiv.org/html/2507.00973v1#S8
 [gp]: https://arxiv.org/pdf/alg-geom/9703036
-[source-birational]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-birational-counterexample.md
-[source-polarization]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-polarization-bound.md
+[source-birational]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-birational-counterexample.md
+[source-polarization]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-polarization-bound.md
 
 - D. Martinelli, S. Schreieder and L. Tasin, *On the number and boundedness of log minimal models of general type*, Ann. Sci. Éc. Norm. Supér. (4) **53** (2020), 1183--1207; arXiv:1610.08932v5. Theorem 6 and Corollary 5 are on printed p. 3; Corollary 10 is on printed p. 4, with its proof on printed p. 24. The theorem statements, the meaning of boundedness, and the general-type adjoint hypothesis were checked directly.
 - P. Engel, S. Filipazzi, F. Greer, M. Mauri and R. Svaldi, *Boundedness of some fibered \(K\)-trivial varieties*, arXiv:2507.00973v1, Corollaries 1.2/8.3 and Section 8. The introduction independently identifies MST as the bounded-nef-big-volume input. The stronger boundedness corollary, rather than only the birationally bounded Theorem A, is retained here.

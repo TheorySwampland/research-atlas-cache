@@ -43,7 +43,7 @@ opens:
 3. The new [higher-label theorem](higher-label-actual.md),
    valid for every odd \(q\ge5\), first nonvacuously at \(q=7\).
 4. When the response consequences below are used, the inherited
-   [uniform auxiliary response floor](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md),
+   [uniform auxiliary response floor](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md),
    equation (5), which gives \(w(A)\ge4\) for every
    nonzero auxiliary bivector when \(q\ge9\).
 

@@ -53,7 +53,7 @@
   2^{k+1} E_{00}\!\left[x_0(C_z)\prod_{j=1}^k \Delta G(u_j,v_j)\right]
   \le \left|\kappa_{2k+4}(Y,Y,z,z,u_1,v_1,\ldots,u_k,v_k)\right|.
 \]
-形式标签可重合，\(Y\) 取原非负系数逐项求和。[有场删簇与逐标单链界 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
+形式标签可重合，\(Y\) 取原非负系数逐项求和。[有场删簇与逐标单链界 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
 
 右边的单链展开可直接用于不同位置的成对槽。以两个 \(Y\) 槽作外端，连接 \(z,z\) 及每个 \(u_j,v_j\) 作 \(k+1\) 条形式边。磁累积量的锚点分拆由低一阶有符号累积量的增键单调给出。每次在高阶磁因子的欧拉线路上，选其两次出现之间由外路已连通的两枚槽作锚，分拆为两个偶因子，外路保证新图仍连通。直到只剩两点因子，就得到经过每枚形式边恰一次的一条磁链。分拆系数非负，总和为 \(d_{k+2}=|(\log\cosh)^{(2k+4)}(0)|\)，因为在单个无偏自旋上逐次锚点分拆取等。只有形式边的配对与位置权在此改变；共点情况下同一分拆的详细证明见上引 (2) 及其链构造。
 

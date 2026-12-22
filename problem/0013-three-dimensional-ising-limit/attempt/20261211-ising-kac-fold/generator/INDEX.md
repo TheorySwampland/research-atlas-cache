@@ -1,6 +1,6 @@
 # 从真面热浴到伸缩
 
-**目标**　固定三维立方格点最近邻单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。要求某一正单位下沿全正格距有非零弱极限和全部混合矩收敛，任意正单位下每个非零弱切线与它仅差场单位。研究范围限 [本端](../ATTEMPT.md) 的 `generator/`。
+**目标**　固定三维立方格点最近邻单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)。要求某一正单位下沿全正格距有非零弱极限和全部混合矩收敛，任意正单位下每个非零弱切线与它仅差场单位。研究范围限 [本端](../ATTEMPT.md) 的 `generator/`。
 
 **状态**　条件数学推导，C 待证。固定任一实际归一磁切线。各页沿用所引数学稿的全部前提，未独立审核上游。起点版本为本机 `11b1ed2c`，其中 03 为 `77da2ecc`，05 为 `84884e8e`，10 为 `5eafd92a`，t13s 为 `53550e63`，t13t 为 `5f3ffffc`。查重入口见[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)、[十端复评](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md)、[本端局部算子](../modular/INDEX.md)及各稿正文。
 

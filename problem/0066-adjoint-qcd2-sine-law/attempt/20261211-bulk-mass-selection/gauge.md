@@ -104,7 +104,7 @@ Let $p_t$ be the scalar radial heat kernel relative to normalized radial Haar me
 
 Together with the norm convergence this proves the probabilistic input to (5)–(6) of [the packet argument](mass-packet.md). In particular a fixed ball strictly within [Theorem 6.1][coul] is missed with probability tending to zero on a single rescaled limiting box as $b\downarrow0$, by homogeneity of the two enhancement levels. For each finite grid the rare-event estimate may first take $R\to\infty$ using closed complements of open balls. Only after this operation are the cylinder sizes sent to infinity. The proof uses no interchange between the ultraviolet limit and a growing number of observations.
 
-[curv]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/current-driven-curvature.md
+[curv]: https://github.com/TheorySwampland/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/current-driven-curvature.md
 [ckm]: https://arxiv.org/html/2607.22236v1
 [kol]: https://arxiv.org/html/2607.22236v1#S2.SS8
 [coul]: https://arxiv.org/html/2607.22236v1#S6.SS1

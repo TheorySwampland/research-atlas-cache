@@ -18,7 +18,7 @@
 \]
 以 \(\mu/m_R\) 为概率，另两窗始终叫 \(k,l\)。每条被抽中的臂都从该键的一个端点连到一枚真正的体源；几何选择保证两条臂各有直径至少 \(cR\)。这一点对全部记录成立，无需条件化在一次事后远访上。
 
-用 [四源共同尺度的式 (1) 及其选尺证明](https://github.com/ACACIA0047/research-atlas-cache/blob/4bdc97e061e55387277a3bdd49b52fe922ba1d9e/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/four-point.md) 选 \(R\)。该证明给 \(h_R\asymp G_*(Re_1)\)、\(J_R/B_R\gtrsim1/\log R\)，以及在指定小盒内逐四端的 \(-U_4\gtrsim h_R^2 J_R/B_R\)。所以
+用 [四源共同尺度的式 (1) 及其选尺证明](https://github.com/TheorySwampland/research-atlas-cache/blob/4bdc97e061e55387277a3bdd49b52fe922ba1d9e/problem/0013-three-dimensional-ising-limit/attempt/20261205-four-source-bubble/four-point.md) 选 \(R\)。该证明给 \(h_R\asymp G_*(Re_1)\)、\(J_R/B_R\gtrsim1/\log R\)，以及在指定小盒内逐四端的 \(-U_4\gtrsim h_R^2 J_R/B_R\)。所以
 \[
     C_{ij,*}\asymp V_*\asymp R^6h_R,\qquad
     D_*^{(4)}/V_*^2\gtrsim J_R/B_R .                                \tag{2}

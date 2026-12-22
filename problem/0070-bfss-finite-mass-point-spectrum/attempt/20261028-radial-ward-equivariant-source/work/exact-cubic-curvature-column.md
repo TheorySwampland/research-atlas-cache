@@ -49,9 +49,9 @@ Neither conclusion supplies a useful growth bound for its constants as $n\to\inf
 ## 1. Pinned source interfaces and what is new
 
 All source-repository inputs are confined to the same research unit at
-[`104716666422a5bb310d009b335baf713fea58a5`](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum).
+[`104716666422a5bb310d009b335baf713fea58a5`](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum).
 The preceding own attempt is
-[`65343d3ff74e0164d19970fbb393606feec16058`](https://github.com/ACACIA0047/research-atlas-cache/tree/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source).
+[`65343d3ff74e0164d19970fbb393606feec16058`](https://github.com/TheorySwampland/research-atlas-cache/tree/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source).
 
 Write $Q_{n,\alpha}^2=H_n$, $P_{0,n}=\mathbf1_{\{0\}}(H_n)$, $P_{+,n}=I-P_{0,n}$, $f_n=r_n^2/2$, and
 
@@ -60,7 +60,7 @@ a_u=\|H_n^{1/2}u\|,\qquad m_u=\|u\|.
 $$
 
 The source's
-[fixed-rank normal form](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md), equations (19)--(25), gives
+[fixed-rank normal form](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md), equations (19)--(25), gives
 
 $$
 M_{n,\alpha}=i[Q_{n,\alpha},D_{n,\alpha}]+R_{n,\alpha},
@@ -123,7 +123,7 @@ The new primitive below contains $f_nP_{0,n}$. Such a column need not have the e
 ## 2. A whole-kernel reduced inverse makes the ground primitive energy-small
 
 The pinned
-[improved physical threshold inverse](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/binary-improved-threshold-inverse.md), equations (2) and (5), gives
+[improved physical threshold inverse](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/binary-improved-threshold-inverse.md), equations (2) and (5), gives
 
 $$
 \|H_n^{-\nu}P_{+,n}g\|
@@ -342,7 +342,7 @@ for every actual prefix is not used or proved. The bounded commutator and its di
 ## 6. The whole curvature column at the cubic endpoint
 
 The preceding
-[cubic logarithmic calculation](https://github.com/ACACIA0047/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/cubic-logarithmic-curvature-column.md)
+[cubic logarithmic calculation](https://github.com/TheorySwampland/research-atlas-cache/blob/a8280b26460ecfacf949439fa66c53cbcd6ff647/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-compatible-range-transverse-current/work/cubic-logarithmic-curvature-column.md)
 kept a general positive regularizer $0<\rho\le e$. Its ordered positive-input estimates from (5) were
 
 $$
@@ -409,7 +409,7 @@ $\|V_{n,\nu}\|e^{1+\nu}/3$.
 The endpoint $\nu=3/4$ is not supplied, because it would require the excluded whole-kernel moment at order $7/2$.
 
 The pinned
-[rank-two positive-input column](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-two-curvature-energy-column.md), equation (2), states
+[rank-two positive-input column](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-two-curvature-energy-column.md), equation (2), states
 
 $$
 \|P_2(e)M_{2,\alpha}P_2^+(h)H_2^{-1/2}\|
@@ -449,7 +449,7 @@ This improves the previously displayed $e^3P_{0,2}$ ground debit by an actual sp
 
 ## 8. An explicit calibration of the positive point gap
 
-The accepted [physical weak virial theorem, equations (4)--(5)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md) applies to every physical point eigenvector of the original operator, without a position-moment or primitive-domain assumption. For $H_n\psi=e\psi$, $\|\psi\|=1$, it gives
+The accepted [physical weak virial theorem, equations (4)--(5)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md) applies to every physical point eigenvector of the original operator, without a position-moment or primitive-domain assumption. For $H_n\psi=e\psi$, $\|\psi\|=1$, it gives
 $\operatorname{Re}M_{n,\alpha}[Q_{n,\alpha}\psi,\psi]=e/3$.
 Both vectors remain in the same energy eigenspace, and the signed form is the original charge-graph extension. Thus (3), applied at that exact $e\le1$, implies
 

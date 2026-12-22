@@ -5,7 +5,7 @@
 * 对任意有限个正半定系数矩阵，端点常数由两组秩决定。大球极限中的余项在完整谱和内趋零，包括权重简并、矩阵降秩和局域对数共振。末节另对一个具体圆墙实现核对两次短程极限。
 * 对两种动能幂的混合，以及最高、最低幂矩阵均正定且中间幂足够弱的任意混合，给出从 UV 到任意尺度的单侧界。后者包括不能同时合同对角化的例子。一般多幂的单侧界仍待证明。
 
-单场与混合例的物理背景见 [Hartman–Rastelli](https://arxiv.org/abs/hep-th/0602106)、[Giombi–Klebanov，第 3 节](https://arxiv.org/pdf/1409.1937#page=12)、[Bashmakov 等，附录 A](https://arxiv.org/pdf/1603.00387#page=13)、[Scardino，第 VI.1 节](https://arxiv.org/html/2608.02447v3#S6.SS1)。这里保留保证欧氏高斯稳定的符号。已有的[多质量秩论证](https://github.com/ACACIA0047/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/work/gaussian-route.md)识别了正质量矩阵的逐模主项。下文补上大半径与谱求和的交换问题，并允许标准量子化的混合。
+单场与混合例的物理背景见 [Hartman–Rastelli](https://arxiv.org/abs/hep-th/0602106)、[Giombi–Klebanov，第 3 节](https://arxiv.org/pdf/1409.1937#page=12)、[Bashmakov 等，附录 A](https://arxiv.org/pdf/1603.00387#page=13)、[Scardino，第 VI.1 节](https://arxiv.org/html/2608.02447v3#S6.SS1)。这里保留保证欧氏高斯稳定的符号。已有的[多质量秩论证](https://github.com/TheorySwampland/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/work/gaussian-route.md)识别了正质量矩阵的逐模主项。下文补上大半径与谱求和的交换问题，并允许标准量子化的混合。
 
 ## 物理核与范围
 

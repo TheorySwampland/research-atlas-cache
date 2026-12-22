@@ -6,12 +6,12 @@
  H_R=R^{-3/2}\chi_R,\quad P_R=R^{-1/2}\sum_{k=0}^R(1+k)q(k),\quad
  S_R=2+P_R,\quad D_R=1+\log B_R.
 \]
-允许半径取整。用[同格磁谱参照](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)中的正谱 \(F(\mathcal L)\)、逆谱 \(p=1/F\)，\(\mathcal L\) 为最近邻格 Laplacian，其二次主符号取为 \(|\xi|^2\)（固定扩散常数也可一并保留）。对每个充分大整数 \(R\)，
+允许半径取整。用[同格磁谱参照](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)中的正谱 \(F(\mathcal L)\)、逆谱 \(p=1/F\)，\(\mathcal L\) 为最近邻格 Laplacian，其二次主符号取为 \(|\xi|^2\)（固定扩散常数也可一并保留）。对每个充分大整数 \(R\)，
 \[
  0\le \Delta_R:=1-\frac{R^{-2}p'(R^{-2})}{p(R^{-2})}
        \le C\min\{1,\, S_R^4 D_R^{-1/65}\}.                         \tag{1}
 \]
-特别是沿 \(S_R^{260}=o(D_R)\) 的任何无界列，方差归一的原格磁化场沿整列趋于同一无质量三维高斯自由场。原场所有固定光滑混合矩也收敛。这里的 \(P_R\) 可趋于无穷，不要求截断加权泡 \(L_1(R)\) 有界。旧的[单尺度折叠壳结论](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md)在 \(P_R\) 有界时给定性 Coulomb 极限及低谷的定性间距。本页还估计低谷的间距随原宽和阈值如何增长。这里的 \(P_R\) 是轴向卷积，不同于[低磁化率判据](bubble-scale.md)中的 \(H_R B_R^{1/4}\)。
+特别是沿 \(S_R^{260}=o(D_R)\) 的任何无界列，方差归一的原格磁化场沿整列趋于同一无质量三维高斯自由场。原场所有固定光滑混合矩也收敛。这里的 \(P_R\) 可趋于无穷，不要求截断加权泡 \(L_1(R)\) 有界。旧的[单尺度折叠壳结论](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md)在 \(P_R\) 有界时给定性 Coulomb 极限及低谷的定性间距。本页还估计低谷的间距随原宽和阈值如何增长。这里的 \(P_R\) 是轴向卷积，不同于[低磁化率判据](bubble-scale.md)中的 \(H_R B_R^{1/4}\)。
 
 ## 单个实际频带的费用
 

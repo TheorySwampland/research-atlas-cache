@@ -80,10 +80,10 @@ The theorem does not assert either inequality in (LC9) for every actual source. 
 ## Inputs and references
 
 The full source is pinned to commit
-[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/ACACIA0047/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds).
-Its [weighted Francia strand](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md)
+[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/TheorySwampland/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds).
+Its [weighted Francia strand](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/weighted-francia-top-resolution-strand.md)
 supplies the fixed regular parameters, and the
-[all-Chern Artin interface, equation (18)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md)
+[all-Chern Artin interface, equation (18)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/low-chern-quartic-ring-interface.md)
 supplies the central Gorenstein quotient of socle degree six.
 
 The preceding [complete cubic obstruction calculation](cubic-obstruction-kernel.md) supplies the exact integrated polynomial family. Sections 2–4 of the [fixed-section note](cubic-fixed-section-obstruction.md) prove its finite freeness over the four-parameter polynomial ring, the finite fixed scheme, and the globally perfect invariant pairing on the parameter quotient. Those are the specific inherited inputs used here.

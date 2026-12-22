@@ -28,13 +28,13 @@ All maps in (1.1) are the actual restriction and multiplication maps. They canno
 
 Two historical priority checks are necessary. At the fixed reference commit
 `535f63be490220aa2c32d32dcb444323f30d7892`, the note
-[no-francia-cubic-embedding-and-obstruction-window.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/no-francia-cubic-embedding-and-obstruction-window.md)
+[no-francia-cubic-embedding-and-obstruction-window.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/no-francia-cubic-embedding-and-obstruction-window.md)
 already proves that \(3A\) is very ample in its actual no-Francia selector scope. The finite-base theorem
-[birational-finite-base-quadratic-freeness.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/birational-finite-base-quadratic-freeness.md)
+[birational-finite-base-quadratic-freeness.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/birational-finite-base-quadratic-freeness.md)
 already proves projective normality for \(6A\). The addition here is projective normality for \(3A\) and the associated multiplication statement (2.3).
 
 Similarly,
-[euler-contraction-cone-obstruction-duality.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/euler-contraction-cone-obstruction-duality.md)
+[euler-contraction-cone-obstruction-duality.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/euler-contraction-cone-obstruction-duality.md)
 already proves \(T_R^2(-n)^\vee\simeq H^1(T,\Omega_T(nA))\) in the stated normal lci CY scope. The new part of the preceding continuation is the extension through \(T_R^3,T_R^4\), its mixed Gaussian formula, and its use with the actual slice classes. No priority claim for the old \(T_R^2\) identification is made here.
 
 ## 2. The cubic multiplication theorem
@@ -108,7 +108,7 @@ The conormal differential has kernel
 For one inclusion, if \(f\in I^{(2)}\), some \(u\notin I\) satisfies \(uf\in I^2\). Differentiating modulo \(I\) gives \(u\,df=0\), and \(\Omega_P\otimes R\) is free over the domain \(R\). Thus \(df=0\). Conversely, localize at \(I\). The generic point of the reduced complex cone is smooth, so the conormal differential there is injective. Hence \(df=0\) forces \(f\in I^2P_I\), proving (3.2).
 
 The historical
-[conormal-torsion-degree-bound.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/conormal-torsion-degree-bound.md)
+[conormal-torsion-degree-bound.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/conormal-torsion-degree-bound.md)
 already uses (3.2) for a smooth punctured standard cone. The argument here only needs normality and the lci puncture: on the puncture \(I/I^2\) is locally free over a domain and its differential is generically injective, hence injective. Therefore \(I^{(2)}/I^2\) is supported at the vertex and has finite length. In particular
 \[
 I^{(2)}=(I^2)^{\mathrm{sat}}.
@@ -183,7 +183,7 @@ H^j_{\mathfrak n}(D)_n^\vee
 \tag{4.3}
 \]
 Thus only the three selected cohomology groups of the actual dual resolution, at \((j,n)=(3,3),(2,4),(1,5)\), are needed. This extends the historical finite-conormal-resolution viewpoint of
-[primitive-conormal-syzygy-criterion.md](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/primitive-conormal-syzygy-criterion.md)
+[primitive-conormal-syzygy-criterion.md](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/primitive-conormal-syzygy-criterion.md)
 to the whole current three-term differential window. It is an exact computational target, not an automatic vanishing theorem from a Betti table of \(R\).
 
 The cubic multiplication theorem (2.2), free \(2A\), \(a(R)=0\), and sheaf generation by the degree-four mixed Gaussian forms have not yet supplied (4.2). They describe functions, the line-bundle cohomology, and local cotangent generation. The missing assertion concerns the actual conormal relations and the global deficiencies of their first thickening. No implication from those known hypotheses to (4.2) is claimed.

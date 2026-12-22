@@ -11,7 +11,7 @@ The latest batch was completed on 2026-10-31 (Asia/Shanghai). The directory keep
 
 ## Reference
 
-The source is [xxx-spin-chain, commit 7b7fd2f](https://github.com/ACACIA0047/xxx-spin-chain/tree/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling). Its entry, complete problem, report, handoff, and relevant derivation were read before choosing this route. The reference's exact target is a weak Schwartz-test limit with one time-independent length constant; neither a transport exponent nor a static fluctuation theorem settles it.
+The source is [xxx-spin-chain, commit 7b7fd2f](https://github.com/TheorySwampland/xxx-spin-chain/tree/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling). Its entry, complete problem, report, handoff, and relevant derivation were read before choosing this route. The reference's exact target is a weak Schwartz-test limit with one time-independent length constant; neither a transport exponent nor a static fluctuation theorem settles it.
 
 The existing reference gives an Abel current lower bound of order \(z^{-1/7}(\log(1/z))^{-1/7}\), an upper bound of order \(z^{-5/7}\), and a dyadic second-moment lower bound of order \(T^{8/7}(\log T)^{-1/7}\). Its remaining fundamental-to-giant comparison and selected Ishimori profile are open.
 

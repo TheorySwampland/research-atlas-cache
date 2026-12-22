@@ -5,7 +5,7 @@ and the problem statement remain read-only.
 
 ## 1. Repository and frozen inputs
 
-The working repository is ACACIA0047/research-atlas-cache. Its main head
+The working repository is TheorySwampland/research-atlas-cache. Its main head
 at the start of this continuation was
 7821c69d255a80194a116f0f9e03a0dec156e082, the preceding
 [four-shadow attempt](../20261028-pfaffian-four-shadow/ATTEMPT.md).
@@ -34,10 +34,10 @@ was reread in the working repository.
 
 | Frozen reference source | Role retained in this continuation |
 | --- | --- |
-| [pfaffian-third-residual.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md) | The polynomial Gaussian model, complete compound formula, volume-pair cancellation, specialized Tor kernel, and higher primitive repairs. |
-| [eta-compound-coefficient-stratum.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md) | Full actual rank-one raw-source exclusion for odd \(q\ge9\), including auxiliary factors depending on the net and the scheme-theoretic Pfaffian line-section identity. |
-| [eta-coefficient-span-incidence.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md) | Actual coefficient-span image, full raw source, generic-pair quantifiers, and the unresolved dimension inequalities. |
-| [eta-fourth-shadow.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md) | Exact eta evaluation rank and the complete fourth-plus-third exterior-shadow budget, including the spectator. |
+| [pfaffian-third-residual.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md) | The polynomial Gaussian model, complete compound formula, volume-pair cancellation, specialized Tor kernel, and higher primitive repairs. |
+| [eta-compound-coefficient-stratum.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md) | Full actual rank-one raw-source exclusion for odd \(q\ge9\), including auxiliary factors depending on the net and the scheme-theoretic Pfaffian line-section identity. |
+| [eta-coefficient-span-incidence.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md) | Actual coefficient-span image, full raw source, generic-pair quantifiers, and the unresolved dimension inequalities. |
+| [eta-fourth-shadow.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md) | Exact eta evaluation rank and the complete fourth-plus-third exterior-shadow budget, including the spectator. |
 
 All four were read in the current continuation. The new quadratic
 body-shadow floor is not substituted for their exterior-shadow
@@ -70,9 +70,9 @@ null-annihilator window, scalar-plane theorem, first-interior proof,
 and the two-form and Grassmann-pencil arguments.
 
 The full body modules and actual Cartan relations are those of
-[spin-body-decomposition.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
+[spin-body-decomposition.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
 and
-[spin-body-tor.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md).
+[spin-body-tor.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md).
 They determine the first syzygy degree, all duality shifts, and the
 complete relation spaces used in the new calculations.
 
@@ -81,7 +81,7 @@ complete relation spaces used in the new calculations.
 The maximal-rank four-response proof requires the complete
 length-three evaluation theorem, not just reduced points or an
 embedding. Its exact source is
-[spin-net-higher-separation.md, equation (8)](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-net-higher-separation.md).
+[spin-net-higher-separation.md, equation (8)](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-net-higher-separation.md).
 That file was fetched at the frozen head and read directly.
 
 For \(h\ge4\), its actual inverse-form catalecticant avoidance
@@ -93,7 +93,7 @@ normal-form proof. No statement for \(h=3\) is inferred.
 
 The no-\(3\to4\) compression and the response floor are the
 original actual-net statements in
-[eta-rank-two-auxiliary-pencil.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
+[eta-rank-two-auxiliary-pencil.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
 The new even-dimensional \(k\to k+1\) count is proved independently
 and does not silently transfer their flags or marking parameters.
 

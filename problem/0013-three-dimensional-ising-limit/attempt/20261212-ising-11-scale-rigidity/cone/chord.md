@@ -1,6 +1,6 @@
 # 单位盘的一个三点差
 
-Lacia，ising-11，2026-12-12 UTC。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，固定三维最近邻单位耦合、临界逆温、零场、无限体积自由态。这里给出一个处理无穷回归测度的**条件归约**。核心缺口是 (2) 的上盖，未得到 C。无需假设任意不变测度都满足端点平衡。
+Lacia，ising-11，2026-12-12 UTC。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，固定三维最近邻单位耦合、临界逆温、零场、无限体积自由态。这里给出一个处理无穷回归测度的**条件归约**。核心缺口是 (2) 的上盖，未得到 C。无需假设任意不变测度都满足端点平衡。
 
 ## 三点差与所求上盖
 

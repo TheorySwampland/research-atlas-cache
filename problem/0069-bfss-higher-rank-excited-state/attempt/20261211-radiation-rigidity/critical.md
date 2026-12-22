@@ -158,5 +158,5 @@ $$
 
 * 若真实闭通道有 $e^{-\kappa r}r^{-4}$ 的首项，且完整源的首个耦合是五阶逆幂，便对应引理一的 $m=5$。需证明该提取在每个严格次临界指数下的图可积性、尾项及同能子连续谱泛函的四阶正则性。普通多项式矩界不提供这些输入。
 * 若阈值外场以 $r^{-7-L}Y_L$ 起始，五阶逆幂的标量耦合产生 (5) 的幂次。$L=0$ 时充分条件只要求子谱泛函二阶正则性，但对源余项仍要求严格大于 $15/2$ 的外坐标平方可积权，或等价用途的沿壳 Taylor 估计。相同幂次上的其它角分量及反馈须先合并计算。低阶非光滑项不能放入光滑余项。
-* [旧单元的有限点窗构造](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md) 给出的是已经投到子点谱窗的输出，未提供 (6) 所需的连续子表示。其 [五阶力乘子](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-child-force-sign.md) 为旋转标量。即使点窗压缩为正，若子旋转类型在连续谱缺席，同能连续投影仍可自动消失。
+* [旧单元的有限点窗构造](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md) 给出的是已经投到子点谱窗的输出，未提供 (6) 所需的连续子表示。其 [五阶力乘子](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-child-force-sign.md) 为旋转标量。即使点窗压缩为正，若子旋转类型在连续谱缺席，同能连续投影仍可自动消失。
 * 两个检验都只给出必要消失条件。由此排除本征态还须证明每个非零候选至少有一条适用通道，且其完整主系数在某个允许的连续谱测试下非零。纯快尾、更高多极以及精确相消仍需单独控制。

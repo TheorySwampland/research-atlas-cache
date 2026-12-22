@@ -2,7 +2,7 @@
 
 [入口](ATTEMPT.md) · atlas-69
 
-本节复用旧单元的[经典主序法](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/full-classical-obstruction.md)、[半径余量](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/classical-radius-gap.md)及[根方差](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-root-weighted-core.md)。为把后面的嵌入能窗与旧稿的其它结论分开，给出所用下界的证明。另一个要点是把内部和外部的角动量代价加在一起，而非取两者之一。
+本节复用旧单元的[经典主序法](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/full-classical-obstruction.md)、[半径余量](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/classical-radius-gap.md)及[根方差](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-root-weighted-core.md)。为把后面的嵌入能窗与旧稿的其它结论分开，给出所用下界的证明。另一个要点是把内部和外部的角动量代价加在一起，而非取两者之一。
 
 ## 标度
 

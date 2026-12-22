@@ -24,7 +24,7 @@
  \operatorname{Cov}(E_{u,u+q},\sigma_y\sigma_z)
              \ge A'(B-B')-B'(A-A').                                  \tag{3}
 \]
-两括号均非负。选 \(s\) 横向距轴固定宏观距离，\(j_0\) 相对该距离很小，使 \(A-A'\) 比普通一阶远磁腿的界多一个可控小因子。[原四源配对差不等式 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/3638886d25ef687528511aab3326a6f659dd9d23/research/critical-3d-ising-stress-renormalization/work/polynomial-microscopic-shear.md)
+两括号均非负。选 \(s\) 横向距轴固定宏观距离，\(j_0\) 相对该距离很小，使 \(A-A'\) 比普通一阶远磁腿的界多一个可控小因子。[原四源配对差不等式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/3638886d25ef687528511aab3326a6f659dd9d23/research/critical-3d-ising-stress-renormalization/work/polynomial-microscopic-shear.md)
 
 ## 近磁腿在横向镜面的二阶估计
 
@@ -33,7 +33,7 @@
  |\Delta_q^2G(w)|\le C\,\chi_R/R^5,\qquad
  0\le A-A'\le C(j_0+1)\chi_R/R^5,                                  \tag{4}
 \]
-其中 \(\Delta_q^2=\tau_q+\tau_{-q}-2\)。为得第一界，对上述三个有纵深的方向 \(v\) 取原 OS 转移。留两段长度 \(\asymp R\) 的转移以控制磁范数，中段 \(T^m(1-T)^2\) 的范数为 \(O(R^{-2})\)，两侧磁范数的乘积至多 \(C\chi_R/R^3\)。对角方向沿 \(n\pm q\) 一步跨两层，所用格点镜保证正转移。代入格恒等式 \(2\Delta_q^2=\Delta_{n+q}^2+\Delta_{n-q}^2-(\tau_q+\tau_{-q})\Delta_n^2\) 即得。第二界从 \(G(s+q)=G(s-q)\) 起，沿 \(q\) 对第二差逐项求和。常数在这个固定横向范围内一致，不随 \(b\) 变。[坐标与对角转移的二阶界 (3)–(4)](https://github.com/ACACIA0047/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/plaquette-covariance.md)
+其中 \(\Delta_q^2=\tau_q+\tau_{-q}-2\)。为得第一界，对上述三个有纵深的方向 \(v\) 取原 OS 转移。留两段长度 \(\asymp R\) 的转移以控制磁范数，中段 \(T^m(1-T)^2\) 的范数为 \(O(R^{-2})\)，两侧磁范数的乘积至多 \(C\chi_R/R^3\)。对角方向沿 \(n\pm q\) 一步跨两层，所用格点镜保证正转移。代入格恒等式 \(2\Delta_q^2=\Delta_{n+q}^2+\Delta_{n-q}^2-(\tau_q+\tau_{-q})\Delta_n^2\) 即得。第二界从 \(G(s+q)=G(s-q)\) 起，沿 \(q\) 对第二差逐项求和。常数在这个固定横向范围内一致，不随 \(b\) 变。[坐标与对角转移的二阶界 (3)–(4)](https://github.com/TheorySwampland/ising-model-cache/blob/a15eecfe028937410aea98c6255db7921d81240b/research/critical-3d-ising-stress-scale-path/work/plaquette-covariance.md)
 
 ## 原磁端权对一格远偶极的下界
 

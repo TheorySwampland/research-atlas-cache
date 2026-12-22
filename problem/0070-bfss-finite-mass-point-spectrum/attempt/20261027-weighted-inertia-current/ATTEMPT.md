@@ -7,7 +7,7 @@
 
 ## Baseline and normalization
 
-The source unit is unchanged at commit `104716666422a5bb310d009b335baf713fea58a5` of `ACACIA0047/bfss-matrix-model`, latest own-unit report batch 100. The immediate published continuation is [global inertia and compact response](../20261027-global-inertia-response/ATTEMPT.md), commit `4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e`. Its original-operator normalization, normal-coordinate observer and exact-response theorem are retained.
+The source unit is unchanged at commit `104716666422a5bb310d009b335baf713fea58a5` of `TheorySwampland/bfss-matrix-model`, latest own-unit report batch 100. The immediate published continuation is [global inertia and compact response](../20261027-global-inertia-response/ATTEMPT.md), commit `4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e`. Its original-operator normalization, normal-coordinate observer and exact-response theorem are retained.
 
 Write
 

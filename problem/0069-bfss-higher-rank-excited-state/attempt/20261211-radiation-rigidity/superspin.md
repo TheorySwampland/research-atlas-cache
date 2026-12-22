@@ -20,7 +20,7 @@ $$
 
 ## 二分通道的 Clifford 因子
 
-复用[旧稿的精确重耦合](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md)，说明将它用于谱底的步骤。给定外径向动量 $p>0$，在球面方向 $\hat y$ 和子能量 $e$ 上，通道归一化超荷为
+复用[旧稿的精确重耦合](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md)，说明将它用于谱底的步骤。给定外径向动量 $p>0$，在球面方向 $\hat y$ 和子能量 $e$ 上，通道归一化超荷为
 
 $$
 \sqrt{\frac e{e+p^2/2}}\,a_\alpha+
@@ -39,9 +39,9 @@ $\|(c_\alpha-z^{-1/2}Q_\alpha)w\|\le z^{-1}\|(H-z)w\|$，用谱定理即见。�
 
 ## 第三行趋大
 
-用[常数费米种子](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/superspin-parity-seed.md)配合[高斯密度试探](opening.md)。子规范单态的常数费米空间含权
+用[常数费米种子](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/superspin-parity-seed.md)配合[高斯密度试探](opening.md)。子规范单态的常数费米空间含权
 $0,\ A=(2,1,1,1),\ B=(3,1,0,0),\ C=(3/2,1/2,1/2,1/2)$。核验方法是将一个颜色轴留作 $\mathcal F$，另两色的复极化给十六维旋量 $S$ 的外代数。色权零与色权一的差给规范单态特征
-$\operatorname{ch}\mathcal F(\operatorname{ch}\Lambda^8 S-\operatorname{ch}\Lambda^7 S)$。在 2026-12-12 04:19 UTC 重新只读运行[原整数角色证书](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-higher-rank-excited-states/work/fermion-seed-character.py)，四种权的 Weyl 正负和分别为 $5845-5844,\ 482-481,\ 204-203,\ 1723-1722$。均为一。任一种常数种子都是色单态，故线性 Yukawa 的期望仍为零。
+$\operatorname{ch}\mathcal F(\operatorname{ch}\Lambda^8 S-\operatorname{ch}\Lambda^7 S)$。在 2026-12-12 04:19 UTC 重新只读运行[原整数角色证书](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-higher-rank-excited-states/work/fermion-seed-character.py)，四种权的 Weyl 正负和分别为 $5845-5844,\ 482-481,\ 204-203,\ 1723-1722$。均为一。任一种常数种子都是色单态，故线性 Yukawa 的期望仍为零。
 
 写 $[v]_t$ 为不小于 $v$、与整数 $t$ 同奇偶的最小整数。对子玻色最高权 $(l_1,l_2,l_3,0)$，以下各行把 $\max(l_2,b-\Delta)$ 向上取到 $l_2$ 的奇偶格作为 $l_1$。允许再增加任意偶数。下表列出其余参数。
 
@@ -83,4 +83,4 @@ $\lambda_*=(n,b,m+2,d)$
 
 最后当 $b\to\infty$ 且 $m,d$ 固定时，完整活跃模块一定含 $\lambda_*$。由 $44=\operatorname{Sym}^2_0(\mathbb R^9)$，两次张量矢量可以在第三行各添一格。按矢量权张量规则，两次总移动 $2e_3$ 只有这一条路径，每一步的目标占优时均出现。这也可由 Weyl 交错分子乘矢量权和证明，非零目标 $+e_3$ 对应的项无需反射，其他权移入同一严格主室点不可能。反对称二形式及标量均无 $2e_3$ 权，由最高权差必须是第二因子权即知该型在 $44$ 中。故 (2) 与[显式连通余量](exclusion.md)一起给 (1)。当 $b/n\to0$，使用任一普通型及 $a^W=o(n^{2/3})$ 即可，亦覆盖 $b$ 有界情形。
 
-以上推导复用了[先前的 superspin 选型](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-positive-threshold-superspin-exclusion.md)。所增加的是实际本质谱内部统一正长度的排除以及全部第一行序列的共同常数。
+以上推导复用了[先前的 superspin 选型](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-positive-threshold-superspin-exclusion.md)。所增加的是实际本质谱内部统一正长度的排除以及全部第一行序列的共同常数。

@@ -75,4 +75,4 @@ For two separated pairs the exponent improves to \(3(\beta-\alpha)\). Constants 
 
 If all field subsequential limits were Gaussian, the [inverse-bubble bound, (4)][BUB] would force the square-marginal branch. Thus probability \(R^{-o(1)}\) of even a single such quartet on an unbounded sequence, or any power lower bound with exponent strictly below the appropriate value in (I6), would imply a non-Gaussian subsequential limit. This criterion uses the original path probabilities, including their two-point source weights. Four interlaced visits created inside one fixed neighborhood of an exact meeting have comparable or bounded separations and do not supply the two scales in (I6). A physical lower bound for the mixed-scale event is still open.
 
-[BUB]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
+[BUB]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md

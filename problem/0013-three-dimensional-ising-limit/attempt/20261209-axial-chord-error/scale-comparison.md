@@ -6,7 +6,7 @@ $$
 D_n=\log q(2n)-(1-\theta)\log q(n)-\theta\log q(3n),\qquad n\ge2.
 $$
 
-下文将 $D_n$ 精确写成同一格上两段曲率均值之差。分界点是 $\lambda n=(1+1/\theta)n$，约为 $2.585n$。这给出两个充分条件，一个只读 $[n,3n]$ 内的轴点，另一个控制相邻曲率的向上变差。原模型是否满足这些条件或更弱的目标级数，仍须证明。此前的三角核在对数半径上作用于连续谱近似，建立了弦差与尺度唯一性的关系。以下公式直接作用于原整数轴距，有限半径即成立。[此前的弦差与尺度唯一性](https://github.com/ACACIA0047/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)
+下文将 $D_n$ 精确写成同一格上两段曲率均值之差。分界点是 $\lambda n=(1+1/\theta)n$，约为 $2.585n$。这给出两个充分条件，一个只读 $[n,3n]$ 内的轴点，另一个控制相邻曲率的向上变差。原模型是否满足这些条件或更弱的目标级数，仍须证明。此前的三角核在对数半径上作用于连续谱近似，建立了弦差与尺度唯一性的关系。以下公式直接作用于原整数轴距，有限半径即成立。[此前的弦差与尺度唯一性](https://github.com/TheorySwampland/ising-model-cache/blob/d372d2292e33532965ff7c5309aaf8621546666d/research/critical-3d-ising-uniqueness-scale-path/work/axial-chord-curvature.md)
 
 ## 原格上的有序比较
 

@@ -9,7 +9,7 @@ estimate is not proved here.
 
 Use the original zero-field critical infinite free law, with lattice
 covariance \(G\). On the original unbounded SQ list (the list in
-the [sharp-trace theorem](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md))
+the [sharp-trace theorem](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md))
 define at real \(\lambda>0\)
 \[
  H_R(\lambda)=\sum_{z\in\mathbb Z^3}G(z)e^{-\lambda |z|^2/R^2},\quad
@@ -106,7 +106,7 @@ to find arbitrarily late actual SQ radii with maximum absolute
 curvature tending to zero on width grids of mesh tending to zero
 in that single \(I\). Normalization, one fitted slope, or zero
 curvature at just one width is not sufficient. Unlike the earlier
-[scale drift test](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/scale-drift.md),
+[scale drift test](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/scale-drift.md),
 this uses determinacy by the Gaussian radial Laplace kernel and
 only asks for a locally flat scale response through one extracted
 sequence. The open model estimate is precisely (1), not an

@@ -76,7 +76,7 @@ Equation (5) is a bound by two derivatives. Its transfer to original Hamiltonian
 
 ## Provenance and the quantitative input
 
-The source normalization is pinned at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding endpoint batch is pinned at [a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d](https://github.com/ACACIA0047/research-atlas-cache/tree/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint).
+The source normalization is pinned at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding endpoint batch is pinned at [a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d](https://github.com/TheorySwampland/research-atlas-cache/tree/a97d7ba6c9c3a52ad52126d174d7d0ce8802e27d/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-adaptive-inertia-endpoint).
 
 The new external input is Saugata Basu and Antonio Lerario, [*Hausdorff approximations and volume of tubes of singular algebraic sets*, arXiv:2104.05053v1, Theorem 1.1, equations (1.1)--(1.2), PDF page 1](https://arxiv.org/pdf/2104.05053). It provides a tube-volume bound for a common real zero set of polynomials of bounded degree, with its actual real dimension, uniformly over the center and radius of an ambient ball. It requires no smoothness or complete-intersection hypothesis. That distinction matters: the earlier tube theorem for smooth complete intersections cannot be applied merely by writing the reducible locus as one determinant zero set.
 

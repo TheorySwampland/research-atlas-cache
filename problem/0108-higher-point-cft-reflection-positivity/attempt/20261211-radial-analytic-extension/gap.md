@@ -55,7 +55,7 @@ a=N^2+32N,\quad b=N^2,\quad c=N^2-32N .
 
 ## 块系数的行列式
 
-采用与[旧稿的四维交叉解](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/crossing-realization.md)一致的 [Dolan–Osborn 块](https://arxiv.org/abs/hep-th/0011040) 归一化。写
+采用与[旧稿的四维交叉解](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/crossing-realization.md)一致的 [Dolan–Osborn 块](https://arxiv.org/abs/hep-th/0011040) 归一化。写
 
 \[
 K_q(z)=z^q\,{}_2F_1(q,q;2q;z),\qquad

@@ -49,7 +49,7 @@
 
 ## 稀疏出现的一代增长就足够
 
-**判据。** 若在任意无界子列上 \(s_{2\ell}/s_\ell\ge1+c\)，某个 \(c>0\)，则依[仓内原格反泡图引理](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)可得方差归一非高斯子列。式 (5) 中任选一部分的总和若达到 \(c s_\ell\) 即足够，包括只用 (4) 给 \(b_{xy}\) 的下界。
+**判据。** 若在任意无界子列上 \(s_{2\ell}/s_\ell\ge1+c\)，某个 \(c>0\)，则依[仓内原格反泡图引理](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)可得方差归一非高斯子列。式 (5) 中任选一部分的总和若达到 \(c s_\ell\) 即足够，包括只用 (4) 给 \(b_{xy}\) 的下界。
 
 证明只需一个自由边界估计。若 \(B_{2r}/B_r\to1\)，单调性给 \(B_{\lfloor ur\rfloor}/B_r\to1\) 对每个固定 \(u>0\) 成立。此时
 \[
@@ -60,7 +60,7 @@
  0\le G_\infty(y-x)-G_{D_L}(x,y)\le Cq(\lfloor c\alpha L\rfloor),
  \qquad q(r)=G_\infty(re_1).
 \]
-MMS 轴向比较给 \(r^3q(r)^2\le C(B_r-B_{\lfloor r/10\rfloor})\)，因为可以在该壳中取 \(c' r^3\) 个 \(|z|_1\le r\) 的点。故上面的逐点误差对这批 \(y\) 的平方和为 \(o(B_L)\)，对内区的 \(x\) 一致。无限格在 \(|y-x|_\infty\le\alpha L/2\) 上的平方和是 \((1+o(1))B_L\)。用 \(\ell^2\) 三角不等式即得 \(\liminf s_L/B_L\ge(1-2\alpha)^3\)。由[交叠式 (1)](overlap-gluing.md#正的二阶量)有 \(s_L\le B_L\)，令 \(\alpha\downarrow0\) 完成证明。[Camia–Jiang–Newman 的骨架反射，式 (38)–(58)](https://arxiv.org/html/2011.02814#S3) · [仓内六面误差推导](https://github.com/ACACIA0047/ising-model-cache/blob/81f308fd60a18d63cc625e6eee4234f5b461fd67/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
+MMS 轴向比较给 \(r^3q(r)^2\le C(B_r-B_{\lfloor r/10\rfloor})\)，因为可以在该壳中取 \(c' r^3\) 个 \(|z|_1\le r\) 的点。故上面的逐点误差对这批 \(y\) 的平方和为 \(o(B_L)\)，对内区的 \(x\) 一致。无限格在 \(|y-x|_\infty\le\alpha L/2\) 上的平方和是 \((1+o(1))B_L\)。用 \(\ell^2\) 三角不等式即得 \(\liminf s_L/B_L\ge(1-2\alpha)^3\)。由[交叠式 (1)](overlap-gluing.md#正的二阶量)有 \(s_L\le B_L\)，令 \(\alpha\downarrow0\) 完成证明。[Camia–Jiang–Newman 的骨架反射，式 (38)–(58)](https://arxiv.org/html/2011.02814#S3) · [仓内六面误差推导](https://github.com/TheorySwampland/ising-model-cache/blob/81f308fd60a18d63cc625e6eee4234f5b461fd67/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
 
 若所有子列都高斯，原格反泡图引理迫使 \(B_{2r}/B_r\to1\)。由 (6) 必有 \(s_{2\ell}/s_\ell\to1\)，与判据假设矛盾。因此足以在一列真实母盒上证出相对增长，尺度之间可以任意稀疏。目前 (3)–(5) 给出每代可相加的准确正项，远距离报告的[总倍率下界](local-deficit.md#远距离连接实际需要的报告权)还未给其中任一代支付 \(c s_\ell\) 的下界。
 

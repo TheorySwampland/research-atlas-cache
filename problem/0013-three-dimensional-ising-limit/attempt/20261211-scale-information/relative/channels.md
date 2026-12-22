@@ -20,7 +20,7 @@ $m$ 是剪切输入质量。$U_p^t$ 只按正长度和[角压力稿](chiral.md)�
 在所列候选成立时有下列区别。
 
 * 若 $X$ 有尺度律，则 $\Pi_X^{(2)}=0$。
-* 若[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)失败，则存在一枚实际 $X$ 和一段非空开区间 $I_0\subset(0,\infty)$。任给非空开区间 $I_1\Subset I_0$，可选固定实光滑分离测试 $\eta$，其 $r=z-y$ 支在 $I_1$ 内，使
+* 若[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)失败，则存在一枚实际 $X$ 和一段非空开区间 $I_0\subset(0,\infty)$。任给非空开区间 $I_1\Subset I_0$，可选固定实光滑分离测试 $\eta$，其 $r=z-y$ 支在 $I_1$ 内，使
 $$
  \boxed{\qquad
    \liminf_{T\to\infty}\frac1{\log T}

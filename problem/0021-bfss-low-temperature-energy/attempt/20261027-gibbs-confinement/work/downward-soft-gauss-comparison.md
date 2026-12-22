@@ -67,7 +67,7 @@ W_{\rm br}=
 \tag{6}
 \]
 
-W_br is a bracket-quartic expression and is not the scalar mass observable W_N. Equations (5)-(6) are inherited algebra, not a new result claimed here. They are stated as E_A=alpha(E+<K>) in the source [complete defect rank comparison](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/complete-defect-rank-comparison.md), in its retained upper comparison, with K defined in equation (1). Its rank-pair notation is also explicit in [complete-defect canonical rank interface](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/msg/full-defect-canonical18.md), equation (1). Only the exact statewise corner algebra is used, not that source's label-dependent measurement, modular estimate or summability assertion. The algebra applies for every N>n>=2; no fixed-deletion asymptotic is used to extend it.
+W_br is a bracket-quartic expression and is not the scalar mass observable W_N. Equations (5)-(6) are inherited algebra, not a new result claimed here. They are stated as E_A=alpha(E+<K>) in the source [complete defect rank comparison](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/complete-defect-rank-comparison.md), in its retained upper comparison, with K defined in equation (1). Its rank-pair notation is also explicit in [complete-defect canonical rank interface](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/msg/full-defect-canonical18.md), equation (1). Only the exact statewise corner algebra is used, not that source's label-dependent measurement, modular estimate or summability assertion. The algebra applies for every N>n>=2; no fixed-deletion asymptotic is used to extend it.
 
 In separate terms the color twirls give
 
@@ -80,7 +80,7 @@ In separate terms the color twirls give
 \tag{7}
 \]
 
-These formulas preserve the original signed Yukawa term and the original rank-n coupling. The bound on its centered corner variance in the source [uniform Yukawa corner variance](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/uniform-yukawa-corner-variance.md) is not needed here.
+These formulas preserve the original signed Yukawa term and the original rank-n coupling. The bound on its centered corner variance in the source [uniform Yukawa corner variance](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/uniform-yukawa-corner-variance.md) is not needed here.
 
 Suppose the source states obey
 

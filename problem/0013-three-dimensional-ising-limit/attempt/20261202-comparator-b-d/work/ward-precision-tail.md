@@ -42,7 +42,7 @@ Consequently the same three squared wave numbers, for instance
 \(1,3/2,2\), give a uniformly strictly positive midpoint
 concavity gap for \(L\). This part can be tested in the original
 critical two-point function, without dividing at zero momentum.
-The [all-angle lattice Fourier comparison](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)
+The [all-angle lattice Fourier comparison](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)
 bounds the error between the original symbol and its positive
 Stieltjes reference by \(C/|k|\) at low lattice momentum. At
 \(k=p/R\) with fixed \(p\ne0\), this is \(O(R)/\chi_R=o(1)\)
@@ -136,7 +136,7 @@ amputated** identity, not an unamputated separated correlator.
 
 A concrete next comparison in the original model is between
 this fixed-sign contribution and the signed exterior of the
-[complete-source lattice collar](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/complete-source-stress-collars.md)
+[complete-source lattice collar](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-conformal-limit-phase-2-session-9/work/complete-source-stress-collars.md)
 evaluated on magnetic inputs with the propagators removed.
 For matching the contact functional, the test above can be
 approximated by smooth Fourier cutoffs to

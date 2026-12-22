@@ -109,7 +109,7 @@ Define
 \]
 The determinant polynomial is nonzero on traceless matrices, as seen by evaluating on \(\operatorname{diag}(1,\ldots,1,-(N-1))\). Hence its oscillator vector is nonzero. It is a gauge singlet and an exact bosonic-number eigenvector of degree \(N\), all in the first matrix. All other eight matrices remain in their Gaussian vacuum.
 
-The source [adjacent-rank Gram note](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-gram.md), equations (14)–(18), defines the traceless algebraic restriction by evaluating every creation matrix on a common traceless upper-left block. Applying its rank-\(N-1\) map gives
+The source [adjacent-rank Gram note](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-gram.md), equations (14)–(18), defines the traceless algebraic restriction by evaluating every creation matrix on a common traceless upper-left block. Applying its rank-\(N-1\) map gives
 \[
 \det\begin{pmatrix}\mathsf A_{1,N-1}^\dagger&0\\0&0\end{pmatrix}=0.
 \]

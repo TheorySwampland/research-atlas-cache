@@ -46,7 +46,7 @@
 \[
  \mathbb E_\Pi F=\frac1S\sum_{z\in\Sigma}\mathbb E_{00}[x_0(C_z)F(z,C_z)] .
 \]
-归一用 \(\mathbb E_{00}x_0(C_z)=g_z^2\)，可由下面的有场恒等式二阶微分，也可由[普通损失偏置 (8)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/finite-field-thermal-spectrum.md)直接取得。特别 \(m=\mathbb E_\Pi x_0\le1\)。这份取样同时保留面根及其普通双真空的完整分量。
+归一用 \(\mathbb E_{00}x_0(C_z)=g_z^2\)，可由下面的有场恒等式二阶微分，也可由[普通损失偏置 (8)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/finite-field-thermal-spectrum.md)直接取得。特别 \(m=\mathbb E_\Pi x_0\le1\)。这份取样同时保留面根及其普通双真空的完整分量。
 
 对确定 \(C\) 以 \(\Delta G(u,v)=G(u,v)-G_{J-C}(u,v)\) 记实际核损失，删图补零。这里的两点核损失逐项非负。对 \(z\in\Sigma\) 和任意 \(u,v\in\Sigma\)，有
 \[
@@ -59,7 +59,7 @@
 \(2\mathbb E\Delta K(Y,Y,u,v)+4\mathbb E[x_0\Delta G(u,v)+2\Delta G(Y,u)\Delta G(Y,v)]\)；
 三项由铁磁四阶增键单调与 GKS 非负。左侧用 \(\operatorname{Var}_h\sigma_z=1-\langle\sigma_z\rangle_h^2\)，等于
 \(2[2g_zK(z,Y,u,v)+G(z,u)K(z,Y,Y,v)+G(z,v)K(z,Y,Y,u)]\)。
-四点换源给 \(K\) 不大于任一二点配对积的两倍。尤其 \(K(z,Y,u,v)\le G(z,u)g_v+G(z,v)g_u\)。删去旧等式右侧其余两项即得 (3)。标签重合时仍按形式位置微分，删去某标签时相应删图读数为零。[重标磁源的有场删簇式](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [普通根的极化等式 (10)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/vacuum-erasure-separated-window.md)
+四点换源给 \(K\) 不大于任一二点配对积的两倍。尤其 \(K(z,Y,u,v)\le G(z,u)g_v+G(z,v)g_u\)。删去旧等式右侧其余两项即得 (3)。标签重合时仍按形式位置微分，删去某标签时相应删图读数为零。[重标磁源的有场删簇式](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [普通根的极化等式 (10)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/vacuum-erasure-separated-window.md)
 
 在 (3) 中令 \(u=v\)，此时 \(\Delta G(u,u)=\mathbf1_{\{u\in C_z\}}\)，对 \(u,z\in\Sigma\) 求和得 \(\mathbb E_\Pi n_C\le4g_\Sigma^{\mathsf T}G_\Sigma g_\Sigma/S\le4\lambda\)。对压强须比较两张图的差。令 \(G_C=G_{J-C}|_\Sigma\)。当 \(b=s\lambda<1\) 时，
 \[
@@ -67,7 +67,7 @@
  \le \frac12\sum_{k\ge1}\frac{s^{2k}}{k}
                \operatorname{tr}(G_\Sigma^{2k}-G_C^{2k}).
 \]
-这是[相对压强比较 (8)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/antisymmetric-plane-transport.md)。简证如下。在完整双层面上以 \(A\) 为交换两面的匹配矩阵，\(M_t\) 为两点矩阵，随接缝微分有 \(M'_t=M_t A M_t-K_t:A/2\)。这里 \(K_t:A/2\) 对每条无向缝键恰取一次。非负四阶使 \(M_t\) 逐项受以 \(M_0\) 为初值的正预解 \(\bar M_t=M_0(I-t A M_0)^{-1}\) 上盖。两图相减时，逐项的四阶差仍非负，故 \(\Delta M'_t\le\bar M_{J,t}A\Delta M_t+\Delta M_t A\bar M_{J-C,t}\)，右侧两系数非负。两个正预解之差满足相同初值的等式，逐项线性比较后对 \(\frac12\operatorname{tr}(A\Delta M_t)\) 积分，即得上式。这里两边相对于各自的无缝图归一。
+这是[相对压强比较 (8)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/antisymmetric-plane-transport.md)。简证如下。在完整双层面上以 \(A\) 为交换两面的匹配矩阵，\(M_t\) 为两点矩阵，随接缝微分有 \(M'_t=M_t A M_t-K_t:A/2\)。这里 \(K_t:A/2\) 对每条无向缝键恰取一次。非负四阶使 \(M_t\) 逐项受以 \(M_0\) 为初值的正预解 \(\bar M_t=M_0(I-t A M_0)^{-1}\) 上盖。两图相减时，逐项的四阶差仍非负，故 \(\Delta M'_t\le\bar M_{J,t}A\Delta M_t+\Delta M_t A\bar M_{J-C,t}\)，右侧两系数非负。两个正预解之差满足相同初值的等式，逐项线性比较后对 \(\frac12\operatorname{tr}(A\Delta M_t)\) 积分，即得上式。这里两边相对于各自的无缝图归一。
 
 每个 \(2k\) 次迹差用望远镜拆开、用逐项正性上盖为 \(2k\operatorname{tr}[(G_\Sigma-G_C)G_\Sigma^{2k-1}]\)。从 (3) 求和 \(z\)，取迹得
 \[
@@ -90,13 +90,13 @@
 \]
 上界在上节两点的逐项正预解中加入外磁源 \(X\) 的行和列即可。初始面内核为两个 \(G_H|_\Sigma\) 对角块，\(X\) 到两面的初始腿各为 \(g_{H,\Sigma}/\sqrt2\)；匹配 \(A\) 交换两个相等分量。去掉零次项后的二次型恰为 \(s\,g_{H,\Sigma}^{\mathsf T}(I-sG_H|_\Sigma)^{-1}g_{H,\Sigma}\)，所以这里没有额外的因子二。
 
-为证下界，设 \(V>0\)，按 \(f_i f_jG_H(i,j)/V\) 取两枚磁端，抽一份 \(ij\) 源、加一份独立真空，在 \(H\) 中得完整有源根 \(K_*\)，\(N=|K_*\cap\Sigma|\)。[反对称磁根公式 (3) 与两访估计](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/antisymmetric-plane-transport.md)给
+为证下界，设 \(V>0\)，按 \(f_i f_jG_H(i,j)/V\) 取两枚磁端，抽一份 \(ij\) 源、加一份独立真空，在 \(H\) 中得完整有源根 \(K_*\)，\(N=|K_*\cap\Sigma|\)。[反对称磁根公式 (3) 与两访估计](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/antisymmetric-plane-transport.md)给
 \[
  C_s^-(Y,Y)=G_{P_s(H)}(Y_1,Y_1)-G_{P_s(H)}(Y_1,Y_2)
    =V\,E\!\left[e^{-sN} W_{H-K_*}(s)/W_H(s)\right]
    \le V E e^{-sN}.
 \]
-同层两点 \(G_{P_s(H)}(Y_1,Y_1)\ge V\) 由 GKS，故跨层两点至少 \(V(1-Ee^{-sN})\)。实际 \(v_s(H)\) 是同层与跨层两点之和，从而 \(v_s(H)-V\) 也有这个下盖。一访等式和两访上盖是 \(VE N=S_H\)、\(VE N^2\le2g_{H,\Sigma}^{\mathsf T}(G_H|_\Sigma)g_{H,\Sigma}\le2\lambda_H S_H\)。两者允许磁端和面站重标。用 \(1-e^{-t}\ge t/(1+t)\) 后按 \(sN\) 加权作 Cauchy–Schwarz，得 \(E[1-e^{-sN}]\ge (sEN)^2/(sEN+s^2EN^2)\)。这证明 (5) 的下界。若 \(S_H=0\) 或 \(s=0\)，下界为零；若 \(V=0\)，有效非负窗在 \(H\) 上为空，整式两边均零。[原磁根一访及两访的有限图证明](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md#两访的精确删簇式)
+同层两点 \(G_{P_s(H)}(Y_1,Y_1)\ge V\) 由 GKS，故跨层两点至少 \(V(1-Ee^{-sN})\)。实际 \(v_s(H)\) 是同层与跨层两点之和，从而 \(v_s(H)-V\) 也有这个下盖。一访等式和两访上盖是 \(VE N=S_H\)、\(VE N^2\le2g_{H,\Sigma}^{\mathsf T}(G_H|_\Sigma)g_{H,\Sigma}\le2\lambda_H S_H\)。两者允许磁端和面站重标。用 \(1-e^{-t}\ge t/(1+t)\) 后按 \(sN\) 加权作 Cauchy–Schwarz，得 \(E[1-e^{-sN}]\ge (sEN)^2/(sEN+s^2EN^2)\)。这证明 (5) 的下界。若 \(S_H=0\) 或 \(s=0\)，下界为零；若 \(V=0\)，有效非负窗在 \(H\) 上为空，整式两边均零。[原磁根一访及两访的有限图证明](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md#两访的精确删簇式)
 
 对 \(J\) 用 (5) 下侧，对 \(J-C\) 用上侧。删图有 \(S_{J-C}\le S\)，谱半径由非负矩阵逐项比较给 \(\lambda_{J-C}\le\lambda\)。因为 \(x_s\ge0\)，当 \(b=s\lambda\le1/2\)，
 \[
@@ -116,7 +116,7 @@
 \[
  \mathbb E_{00} x_0(C_z)^2\ \ge\ \tfrac18 K(z,Y,Y,Y)^2 .            \tag{6}
 \]
-使用[实场下的原簇占站式 (8)–(10)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/finite-field-thermal-spectrum.md)。在 \(tY\) 场下，令 \(\Gamma_t(z,u)\) 为截断二点。偶性给 \(G(z,u)-\Gamma_t(z,u)=t^2K(z,u,Y,Y)/2+O(t^4)\)。在其式 (10) 乘回 \(m_t(z)^2\)，除以 \(t^2\)，由 (8) 的有限图展开得到
+使用[实场下的原簇占站式 (8)–(10)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/finite-field-thermal-spectrum.md)。在 \(tY\) 场下，令 \(\Gamma_t(z,u)\) 为截断二点。偶性给 \(G(z,u)-\Gamma_t(z,u)=t^2K(z,u,Y,Y)/2+O(t^4)\)。在其式 (10) 乘回 \(m_t(z)^2\)，除以 \(t^2\)，由 (8) 的有限图展开得到
 \[
  \tfrac12G(z,u)K(z,u,Y,Y)
  \le \mathbb E_{00}[x_0(C_z)\mathbf1_{\{u\in C_z\}}]

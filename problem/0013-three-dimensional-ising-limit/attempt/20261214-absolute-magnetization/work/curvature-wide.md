@@ -51,7 +51,7 @@ $$
 $$
 单调性给极限，$H\le H_0$，故下界仍成立。上界用 $g$ 的坐标序。$H_0(r)-C\le H(r)$ 由取极限得到。Stieltjes 积分在此极限下封闭，因为用 $(1+u)^{-1}$ 加权后总质量有界，允许 $\infty$ 处原子贡献常数。
 
-**角向估计**　以下是[第二期相对动量剖面 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md)所用的角向输入。为说明它为何可同时用于两个无界分离的尺度，给出推导。有
+**角向估计**　以下是[第二期相对动量剖面 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/relative-momentum-profile.md)所用的角向输入。为说明它为何可同时用于两个无界分离的尺度，给出推导。有
 $$
  \lim_{\eta\downarrow0}\operatorname*{ess\,sup}_{0<|k|\le\eta}
          \left|\frac{g(k)}{F(|k|^2)}-1\right|=0 .                    \tag{6}

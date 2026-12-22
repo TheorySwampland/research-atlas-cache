@@ -43,7 +43,7 @@ $$
 
 ## 应用于全律
 
-在 07 端消漂链及所列同题候选前提下，若 [完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败，$\mathcal K$ 必含非定常点。因而 C 等价于
+在 07 端消漂链及所列同题候选前提下，若 [完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 失败，$\mathcal K$ 必含非定常点。因而 C 等价于
 $$
         \inf_{g\in C(\mathcal K,\mathbb R)}
             \max_{\substack{Z,Y\in\mathcal K\\g(Z)=g(Y)}} d(Z,Y)=0 . \tag{4}

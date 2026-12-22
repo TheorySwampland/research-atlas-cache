@@ -83,7 +83,7 @@ $$
 
 对稠密开集的 $\xi$，向量族 $\nabla V(K_\xi)$ 张成全空间。先取正则 $\xi=(\xi_1,\xi_2,0,\dots,0)$，前两槽均非零，可由一单谱对角与一所有非对角元非零的矩阵实现。若 $U$ 垂直全部梯度，只放两个自由槽 $i,j\ge3$，令 $y_i=Y,y_j=Z$，比较关于 $Y,Z$ 的双次数 $(1,2)$，得 $U_i\perp\operatorname{ad}_Z^2Y$，故 $U_i=0$。再只放 $y_1=\xi_1,y_j=Z$，得 $U_1\perp\operatorname{ad}_Z^2\xi_1$ 对任意 $Z$ 成立，故 $U_1=0$，第二槽同理。在正则 $\xi$ 上，投到 $K_\xi$ 的矩阵 $I-A_\xi(A_\xi^*A_\xi)^{-1}A_\xi^*$ 为有理函数。将该特例中有限个张成见证投影后取梯度的行列式不恒为零，得到稠密开集的结论。由连续性 $\partial_\xi a=0$，故 $a$ 为常矩阵。
 
-于是 $a$ 与全部 Yukawa 系数对易。沿用[旧单元的 Clifford 括号链](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/exact-intertwiner.md)，简述如下。生成元是 $\operatorname{ad}_Z\otimes\Gamma_i$ 的旋量作用乘共同常数。取不同 $i,j$ 作括号，由上面的平方张成性得到全部对称色矩阵乘二阶 gamma。相同二指标及不交二指标分别给全部斜色矩阵乘零阶和四阶 gamma。两个不交四指标给斜色矩阵乘八阶（对偶一阶），四指标和所含一指标作括号给对称色矩阵乘三阶。这里用到 $d\ge3$ 时斜矩阵的交换子张成斜矩阵、反交换子张成对称矩阵，可用初等坐标平面旋转矩阵验证。零、一、四阶张成对称旋量矩阵，二、三阶张成斜旋量矩阵，故生成 $\mathfrak{so}(16d)$。两种半旋量表示不可约且不等价，交换代数仅有两宇称标量。由物理核心上的幂等性检验水平主符号，得 $a^2=a$，即所述 $e$。
+于是 $a$ 与全部 Yukawa 系数对易。沿用[旧单元的 Clifford 括号链](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/exact-intertwiner.md)，简述如下。生成元是 $\operatorname{ad}_Z\otimes\Gamma_i$ 的旋量作用乘共同常数。取不同 $i,j$ 作括号，由上面的平方张成性得到全部对称色矩阵乘二阶 gamma。相同二指标及不交二指标分别给全部斜色矩阵乘零阶和四阶 gamma。两个不交四指标给斜色矩阵乘八阶（对偶一阶），四指标和所含一指标作括号给对称色矩阵乘三阶。这里用到 $d\ge3$ 时斜矩阵的交换子张成斜矩阵、反交换子张成对称矩阵，可用初等坐标平面旋转矩阵验证。零、一、四阶张成对称旋量矩阵，二、三阶张成斜旋量矩阵，故生成 $\mathfrak{so}(16d)$。两种半旋量表示不可约且不等价，交换代数仅有两宇称标量。由物理核心上的幂等性检验水平主符号，得 $a^2=a$，即所述 $e$。
 
 ## 奇异轨道上的一致逼近
 

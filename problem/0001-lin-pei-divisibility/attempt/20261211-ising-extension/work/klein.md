@@ -8,7 +8,7 @@
 
 ## 格作用和横截条件
 
-可以同时共轭，使 $G$ 保持标准 Heisenberg 空间。事实上权一李代数是约化的，标准 Heisenberg 空间为 Cartan 子代数。对其半单部分，任意交换对合群都稳定某个 Cartan 子代数。各联合特征空间对 Killing 型相互正交，在非零空间中取自配对非零的向量。它有非零的 Jordan 半单部分，且该部分仍属于同一个联合特征空间。其中心化子是秩不变、维数严格降低的稳定约化子代数。对半单部分归纳，再加上整个中心即可。最后用内自同构共轭到标准 Cartan 子代数，李代数内自同构能通过权一零模指数提升到 VOA。标准格与权一结构也见[本题先前的正规形证明](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-normal-form.md)。
+可以同时共轭，使 $G$ 保持标准 Heisenberg 空间。事实上权一李代数是约化的，标准 Heisenberg 空间为 Cartan 子代数。对其半单部分，任意交换对合群都稳定某个 Cartan 子代数。各联合特征空间对 Killing 型相互正交，在非零空间中取自配对非零的向量。它有非零的 Jordan 半单部分，且该部分仍属于同一个联合特征空间。其中心化子是秩不变、维数严格降低的稳定约化子代数。对半单部分归纳，再加上整个中心即可。最后用内自同构共轭到标准 Cartan 子代数，李代数内自同构能通过权一零模指数提升到 VOA。标准格与权一结构也见[本题先前的正规形证明](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-normal-form.md)。
 
 由[特征标公式](orbifold-character.md)，若 $X$ 不是横截扩张，则可换成真子群的横截扩张。平凡群由格定理，对合由[格对合的临界迹](klein-residue.md)得 (1)。以下假定横截。三整除由[逐素数归约式 (4)](orbifold-local.md)和 $24\mid D(V_L)$ 给出。
 

@@ -14,7 +14,7 @@ P_{\mathfrak g}(q)=\prod_{i=1}^\ell\prod_{n\ge0}(1-q^{d_i+n})^{-1},
 $$
 $V_{\mathfrak g}$ 始终为平直共形原点、零缺陷零通量、无额外质心张量的物理 $\mathbb Q_\chi=\widetilde Q_{\mathbf1}-S_{\mathbf3}$ 真空局域上同调。导数保留，物理零范数已除。$\ell=\operatorname{rank}\mathfrak g$，$d_i$ 含重数。
 
-联合复用 [`30f74d7` 汇总](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/output/ade-identification.md)中独立的物理 PBW 下界、负平移级别单性及全部量子 OPE 比较，(1) 给出
+联合复用 [`30f74d7` 汇总](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/output/ade-identification.md)中独立的物理 PBW 下界、负平移级别单性及全部量子 OPE 比较，(1) 给出
 $$
 V_{\mathfrak g}\ \cong\
 \mathcal W_{-h^\vee_{\mathfrak g}-1}(\mathfrak g,f_{\rm prin}),
@@ -300,7 +300,7 @@ $$
 
 ## 7　接回原题
 
-应用 [既有的全 ADE 生成和量子比较](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/output/ade-identification.md)。[物理 PBW 下界](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-pbw-theorem.md)与 (1) 在每个权相等，故实际 $w_i$ 的有序导数正规乘积张满。重数按生成元个数保留。再用同版本中的单性及逐型量子比较，得 (2) 的共形顶点代数同构。这里没有将平移后的 $G$ 与未平移的实际像等同，亦未由角色相等直接断定量子乘积。
+应用 [既有的全 ADE 生成和量子比较](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/output/ade-identification.md)。[物理 PBW 下界](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-pbw-theorem.md)与 (1) 在每个权相等，故实际 $w_i$ 的有序导数正规乘积张满。重数按生成元个数保留。再用同版本中的单性及逐型量子比较，得 (2) 的共形顶点代数同构。这里没有将平移后的 $G$ 与未平移的实际像等同，亦未由角色相等直接断定量子乘积。
 
 ## 物理边界
 

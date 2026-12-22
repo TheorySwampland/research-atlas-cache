@@ -12,7 +12,7 @@
 * 有 $x\in C$ 满足 $(x,x)\equiv2\bmod4$。
 * $K$ 非零且全部配对均在 $8\mathbb Z$ 内。
 
-第三条以整个不动格为条件，包括此前留下的双侧八倍配对高秩情形。**不**把它改写成只要求 $K$ 上的相位核有八倍配对。相位核与整个格确实可能不同，见[先前的实际例子](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight-kernel.md)。
+第三条以整个不动格为条件，包括此前留下的双侧八倍配对高秩情形。**不**把它改写成只要求 $K$ 上的相位核有八倍配对。相位核与整个格确实可能不同，见[先前的实际例子](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight-kernel.md)。
 
 ## 交换子群与奇指数
 
@@ -42,7 +42,7 @@
 \]
 其中 $P$ 偶幺模，$P[C_8]$ 表示正交八份按循环置换。因 $J^\nu$ 的判别群被四消去而配对被八整除，必有 $J^\nu=0$。因此 $\operatorname{rk}K=t>0$，且 $K/\sqrt8$ 是全局正定偶幺模格，故 $8\mid t$。
 
-$N$ 含正则项的负一分量，故非零。若 $N$ 的配对最大公因子分别为一、二、四，直接用旧单元的[奇配对结论](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight-defect.md)、[二倍配对结论](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-even-minus.md)、[四倍配对结论](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-content-four-completion.md)。以上输入均对实际型零提升成立。
+$N$ 含正则项的负一分量，故非零。若 $N$ 的配对最大公因子分别为一、二、四，直接用旧单元的[奇配对结论](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-order-eight-defect.md)、[二倍配对结论](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-even-minus.md)、[四倍配对结论](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-content-four-completion.md)。以上输入均对实际型零提升成立。
 
 最后设 $N$ 的配对也均被八整除。同样 $J$ 无负一部分，故 $\nu^2=-1$ 在 $J$ 上成立。于是 $F$ 的二进型是 $P\perp P$ 的配对乘四，$\nu$ 交换两份。写 $M=E_8^{\perp t/8}$，由二处偶幺模格的分类 $P\simeq M_2$。只在 $F_\mathbb Q$ 上选取等变有理等距
 \[
@@ -54,6 +54,6 @@ $N$ 含正则项的负一分量，故非零。若 $N$ 的配对最大公因子�
 \[
  |(Q')^*/Q'|=2^{4t},\qquad D_4=2^{(4t-4t)/2}=1 .
 \]
-前式由 $Q'$ 的本原正交补为 $\sqrt2$ 倍偶幺模格得到，后式为第四次幂扭模的标量缺陷。故旧记号的 $e=\log_2|(Q')^*/Q'|-4\operatorname{rk}K'=0$。当 $n$ 奇时，所有假设均符合[旧单元的交换 $E_8$ 因子定理](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-even-exceptional-factor.md)。当 $n\equiv2\bmod4$ 时用[偶参数的零黏合定理](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-even-zero-glue.md)。余下 $4\mid n$ 自动满足。由奇指数比较回传即得第三条。
+前式由 $Q'$ 的本原正交补为 $\sqrt2$ 倍偶幺模格得到，后式为第四次幂扭模的标量缺陷。故旧记号的 $e=\log_2|(Q')^*/Q'|-4\operatorname{rk}K'=0$。当 $n$ 奇时，所有假设均符合[旧单元的交换 $E_8$ 因子定理](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-even-exceptional-factor.md)。当 $n\equiv2\bmod4$ 时用[偶参数的零黏合定理](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-even-zero-glue.md)。余下 $4\mid n$ 自动满足。由奇指数比较回传即得第三条。
 
 上述第三条的关键是只替换 $F$。无需把整个八轮换因子从格中分出来，也无须在这一论证中假定本原四阶分量的任意奇指数替换都能回传模四结论。

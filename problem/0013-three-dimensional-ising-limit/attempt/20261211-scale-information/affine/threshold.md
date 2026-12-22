@@ -84,7 +84,7 @@ $$
    其中 $m_R$ 是该层按当前报告计算的后验均值。时间一以后只复制原创新的增量。
 3. 用 $\widetilde B^R$ 再读一次 $S$ 层。两次都只取上述同一比特。
 
-则以下判据等价于[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，
+则以下判据等价于[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，
 $$
           \boxed{\qquad
            \Pr(I_S(B)\ne I_S(\widetilde B^R))

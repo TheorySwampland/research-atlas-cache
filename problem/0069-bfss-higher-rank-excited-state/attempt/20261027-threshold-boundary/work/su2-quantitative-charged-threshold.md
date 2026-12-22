@@ -100,7 +100,7 @@ Minimizing the resulting kinetic-plus-quartic expression over q proves (5): mult
 
 For rank two, l_3=0 and the same telescoping is applied only to active columns; discarded momentum components have nonnegative norm. Their possible contributions to A are kept in the upper error budget. Rank one has l_2=0. Thus no inverse of q_3 or hidden full-rank assumption remains in (5). In particular, the dangerous small third covariance eigenvalue has **not** been used to divide the color error.
 
-The exact zero-Gauss minimum F and its attainment by paired columns are established in the pinned [SU(2) classical note](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-classical-minimum.md). The new content of (5) is quantitative stability away from Gauss zero.
+The exact zero-Gauss minimum F and its attainment by paired columns are established in the pinned [SU(2) classical note](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-classical-minimum.md). The new content of (5) is quantitative stability away from Gauss zero.
 
 ## 3. Uniform eigenfunction moments at the semiclassical scale
 

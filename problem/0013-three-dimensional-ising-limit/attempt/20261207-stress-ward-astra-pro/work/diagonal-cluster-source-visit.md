@@ -44,7 +44,7 @@ $$
  G_d\,\mathbb P_H^{BC,0}(v,w\in K)
  \le G_H(v,w)\{G_H(B,v)G_H(C,w)+G_H(B,w)G_H(C,v)\}.
 $$
-这一定理在有限铁磁图上以开关和删去一个分量后的 GKS 比较证明，故可直接用于删面的 $H$ 再自由耗尽。[命题 A.3，式 (A.11)](https://arxiv.org/html/1912.07973v4#A1) · [Ising cache 的原生磁腿两次访问 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/native-ray-recurrence.md)
+这一定理在有限铁磁图上以开关和删去一个分量后的 GKS 比较证明，故可直接用于删面的 $H$ 再自由耗尽。[命题 A.3，式 (A.11)](https://arxiv.org/html/1912.07973v4#A1) · [Ising cache 的原生磁腿两次访问 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/native-ray-recurrence.md)
 
 $K$ 同时进入两盒时，各在 $B_{2h}(y),B_{2h}(z)$ 留下至少 $h$ 个不同站。记为 $v,w$ 后，二者相隔 $\asymp R$，分别距 $B,C$ 为 $\asymp l$。GKS 与原磁盒上界使所引不等式右侧为 $C a_R a_l^2$。另一对角的删簇协方差仍为 $O(a_l^2)$。对两盒取访问数，支付 $O(h^6)/h^2$，再按 (4) 的同一整面壳和便得
 $$
@@ -66,7 +66,7 @@ $$
 
 ## 先取出两个磁分量可排除单个源盒的全部访问
 
-其实无需在 (5) 限制绕开源盒失败。记 $\epsilon_*(L)$ 为相距一条面对角的两近根各接一远端时，原两流不接通的最大概率，两个远距离都至少为 $L$。[任意固定根距的近根不交界 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)给 $\epsilon_*(L)\to0$。在原两个分支、整个无限切面分别有
+其实无需在 (5) 限制绕开源盒失败。记 $\epsilon_*(L)$ 为相距一条面对角的两近根各接一远端时，原两流不接通的最大概率，两个远距离都至少为 $L$。[任意固定根距的近根不交界 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)给 $\epsilon_*(L)\to0$。在原两个分支、整个无限切面分别有
 $$
  \begin{aligned}
  \mathfrak M_2(K\text{ 访问任一源盒})
@@ -75,7 +75,7 @@ $$
     &\le C h^4a_R\epsilon_*(c'R)\delta_R^3.                           \tag{6}
  \end{aligned}
 $$
-特别是每个 $h_R\to\infty$、$h_R^2\epsilon_*(c'R)\to0$ 的选择使第一行成为 $o(\delta_R^3)$。第二行在 $h_R=O((R/\delta_R)^{1/4})$ 也给 $o(\delta_R^3)$；仍要求两盒在原磁窗缓冲内。在两侧 Coulomb 二点界上，原仓[径向命中定量界 (5)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/native-ray-recurrence.md)给 $\epsilon_*(c'R)\le C(1+\log\log R)^{-1/2}$，故单个源盒的半径可以预定为 $(\log\log R)^\alpha$，任意 $0<\alpha<1/4$。
+特别是每个 $h_R\to\infty$、$h_R^2\epsilon_*(c'R)\to0$ 的选择使第一行成为 $o(\delta_R^3)$。第二行在 $h_R=O((R/\delta_R)^{1/4})$ 也给 $o(\delta_R^3)$；仍要求两盒在原磁窗缓冲内。在两侧 Coulomb 二点界上，原仓[径向命中定量界 (5)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/native-ray-recurrence.md)给 $\epsilon_*(c'R)\le C(1+\log\log R)^{-1/2}$，故单个源盒的半径可以预定为 $(\log\log R)^\alpha$，任意 $0<\alpha<1/4$。
 
 固定有标号分划 $BC\mid Ay\mid Dz$。在 $H$ 上另取 **独立的** $Ay,Dz$ 两流，并图中两磁分量记为 $K_A,K_D$。在它们不通且 $B,C$ 均在两分量之外时，置 $J=H\setminus(K_A\cup K_D)$。任一只读中性分量的有界非负 $Q$ 给出
 $$

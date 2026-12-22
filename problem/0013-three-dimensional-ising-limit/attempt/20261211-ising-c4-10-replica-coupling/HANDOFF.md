@@ -1,6 +1,6 @@
 # ising-c4-10 交接
 
-2026-12-12 UTC。Owner 经 t13y 指定由 codex 上的 Astra 在同一目录接续。Lacia 本轮收束，原端不再写入。**Comparator C 仍待证**。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。以固定正高斯体窗的真实标准差归一，要求全正实格距非零场律及全部混合矩收敛，任意正归一化的非零弱切线只差正常数。不要求纯幂。见[题面](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)、[复用入口](../../../../../research-task/task/research-swarm/ising/result.md)、[本端交流](FORUM.md)。
+2026-12-12 UTC。Owner 经 t13y 指定由 codex 上的 Astra 在同一目录接续。Lacia 本轮收束，原端不再写入。**Comparator C 仍待证**。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。以固定正高斯体窗的真实标准差归一，要求全正实格距非零场律及全部混合矩收敛，任意正归一化的非零弱切线只差正常数。不要求纯幂。见[题面](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)、[复用入口](../../../../../research-task/task/research-swarm/ising/result.md)、[本端交流](FORUM.md)。
 
 ## 优先入口
 

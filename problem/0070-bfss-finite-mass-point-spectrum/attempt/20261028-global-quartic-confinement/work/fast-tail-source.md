@@ -66,7 +66,7 @@ At the mass scale E=B/(2N), fixed B, and R=c_0 N^{9/2} with any fixed c_0>32768/
 
 ## Source interface
 
-The gap, actual binary off-block coordinates, and scalar root partition are those of the pinned [first block line projection](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/block-line-projection.md), especially equations (1), (8)--(16). That theorem uses a polynomial fast-tail budget and then pays additional slow-energy and connection terms. We replace the fast-tail observation and its gate-derivative payment only. The other terms remain.
+The gap, actual binary off-block coordinates, and scalar root partition are those of the pinned [first block line projection](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/block-line-projection.md), especially equations (1), (8)--(16). That theorem uses a polynomial fast-tail budget and then pays additional slow-energy and connection terms. We replace the fast-tail observation and its gate-derivative payment only. The other terms remain.
 
 The input has the original SU(N) physical constraint and all fermions. Diagonalizing the selected matrix is only a pointwise proof of an inequality; no moving eigenbasis is inserted into the kinetic operator.
 
@@ -207,7 +207,7 @@ The same mechanism applies before a chosen child operation in an ordinary canoni
  \tag{17}
 \]
 
-This is the active region of the pinned [ancestor-adapted frame](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/ancestor-adapted-frame.md). It implies
+This is the active region of the pinned [ancestor-adapted frame](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/ancestor-adapted-frame.md). It implies
 
 \[
  r_a^2\ge\frac{\delta^2}{1+\delta^2}\Omega^2.

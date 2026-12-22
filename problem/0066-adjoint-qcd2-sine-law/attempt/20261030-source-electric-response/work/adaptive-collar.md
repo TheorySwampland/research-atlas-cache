@@ -6,14 +6,14 @@ Status: a proved conditional reclosure theorem and an exact localization estimat
 
 ## Question and imported input
 
-The reference unit has a normalized SU(4) matter cup on a punctured circle, a whole-circle current extension, and a matter extraction through a smooth collar. A physical reclosure also needs genuine compact endpoint generators and a bound on their electric cost. Its [source-index calculation](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/source-index-energy.md) proves that index, center charge, and normality alone do not control this cost. In particular, a fixed-width Wilson transport has cost
+The reference unit has a normalized SU(4) matter cup on a punctured circle, a whole-circle current extension, and a matter extraction through a smooth collar. A physical reclosure also needs genuine compact endpoint generators and a bound on their electric cost. Its [source-index calculation](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/source-index-energy.md) proves that index, center charge, and normality alone do not control this cost. In particular, a fixed-width Wilson transport has cost
 
 \[
 \Delta E_E=\frac{g^2\ell}{2}C_2(R).
 \tag{1}
 \]
 
-Its [punctured extraction](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/punctured-extraction.md) gives a smooth matter cost of order \(\ell^{-1}\). These are complementary estimates; that source explicitly leaves the physical gauge channel open.
+Its [punctured extraction](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/punctured-extraction.md) gives a smooth matter cost of order \(\ell^{-1}\). These are complementary estimates; that source explicitly leaves the physical gauge channel open.
 
 This note asks what endpoint moment would suffice **if** the required physical construction can be made at a selectable width. The answer can be weaker than a bounded first Casimir moment. For a bulk tangent map the added total energy need only be subextensive. Moreover a compact-isotypic instrument can, when admissible, choose a different collar width in each branch.
 
@@ -241,7 +241,7 @@ For completeness, for a Schwartz multiplier \(f\), shifted Riemann sums obey
 
 Apply this to the Fourier transform of the discarded kernel. Its two displayed integrals tend to zero by the Schwartz-tail estimate. The same bound holds fiberwise in holonomy. For \(L>4R\), the retained kernel uses only parallel transports along intervals of length at most \(2R\), so it is an observable of the enlarged core, independent of the distant gluing data. The part meeting the enlarged collar can be bounded by (16) plus the error (18), with \(|J|\) replaced by \(|J|+4R\). Taking \(L\to\infty\) at fixed \(Q,R\), and then \(R\to\infty\), removes the global-kernel qualification in (17), provided the physical reclosure really preserves those local parallel transports.
 
-Lastly use the reference unit's [physical tangent-source estimate](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/tangent-mass-source.md): after excess density tends to zero at fixed \(Q\), the error between the physical-band source and the renormalized tangent derivative tends to zero as \(Q\to\infty\), up to its common scalar. The order is
+Lastly use the reference unit's [physical tangent-source estimate](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/tangent-mass-source.md): after excess density tends to zero at fixed \(Q\), the error between the physical-band source and the renormalized tangent derivative tends to zero as \(Q\to\infty\), up to its common scalar. The order is
 
 \[
 L\to\infty\quad\text{at fixed }Q,R,

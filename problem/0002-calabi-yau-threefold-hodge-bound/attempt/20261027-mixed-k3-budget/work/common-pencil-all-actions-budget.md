@@ -64,7 +64,7 @@ A_2=n_2+b_2-b_1\ge0,
 \tag{AC6}
 \]
 where \(b_i\) is nef and \(\sigma_i\)-invariant. These are the actual allocations and base terms of
-[the pinned polarized cap MMP](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md),
+[the pinned polarized cap MMP](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md),
 at source commit \(8fd695b4692cba500887221f9a827c61d0c0cb93\).
 The finite double-cover conic trace is
 \[
@@ -74,7 +74,7 @@ U_i=h_i^*\Delta_i\ge0,
 \]
 where \(R_i\) is the reduced ramification divisor. See
 [the full-discriminant identity](full-discriminant-allocation.md) and
-[source (CB6)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
+[source (CB6)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
 
 If \(\sigma_i\) acts nontrivially on the pencil base, every fixed curve lies in one of the two fixed base fibers, so \(FR_i=0\). If its base action is trivial, its action on the relative differential of the generic genus-one curve is \(-1\), since its K3 two-form character is \(-1\). It is an inversion followed by a translation, with four fixed points on a general geometric fiber. Hence
 \[

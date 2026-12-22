@@ -92,7 +92,7 @@ $$
  q=\frac{\lambda-\kappa}{2}.
 $$
 
-用[旧稿的非全纯模式估计](https://github.com/ACACIA0047/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-cone-buffer-extension.md#the-nonholomorphic-mode-gap)，在此只需光滑链环的情形。取 $\phi=r^2/2$，以 $e^{-\phi}$ 加权，约定 $|\bar\partial r|^2=1/2$。调和性及 $\nabla\phi=E$ 给
+用[旧稿的非全纯模式估计](https://github.com/TheorySwampland/calabi-yau-threefold/blob/82c442eae87668790e0afd82f610fde7358cef9d/research/calabi-yau-threefold-deformation-finiteness-3/work/metric-cone-buffer-extension.md#the-nonholomorphic-mode-gap)，在此只需光滑链环的情形。取 $\phi=r^2/2$，以 $e^{-\phi}$ 加权，约定 $|\bar\partial r|^2=1/2$。调和性及 $\nabla\phi=E$ 给
 
 $$
  \bar\partial_\phi^*\bar\partial f

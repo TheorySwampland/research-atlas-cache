@@ -13,13 +13,13 @@
 ## 本机旧结论
 
 * `research-task` 在 `04c8d54a0360cb69a1a367f75580c1c4d5343076` 的 [status](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/6d-w-algebra-91/status.toml) 记 `Partial`。同目录 [review](https://github.com/ACACIA0047/research-task/blob/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/6d-w-algebra-91/review.md) 只读记录至 `1bab2f9`，不含证明复核。
-* 后来的 [`30f74d7` 汇总](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/output/ade-identification.md) 为**全 ADE 条件论证，尚待独立复核**。本地仓 HEAD `40394af41ee22401c38d279a604837a892f67327` 下该单元未变。按要求直接复用已完成的 OPE 比较、主代数单性、物理 PBW 下界及其余条件推导。
-* [物理 PBW 定理](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-pbw-theorem.md) 使余下的谱任务精确化为普通维数上界
+* 后来的 [`30f74d7` 汇总](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/output/ade-identification.md) 为**全 ADE 条件论证，尚待独立复核**。本地仓 HEAD `40394af41ee22401c38d279a604837a892f67327` 下该单元未变。按要求直接复用已完成的 OPE 比较、主代数单性、物理 PBW 下界及其余条件推导。
+* [物理 PBW 定理](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-pbw-theorem.md) 使余下的谱任务精确化为普通维数上界
 $$
 \dim_{\mathbb C} V_h \le [q^h]P_{\mathfrak g}(q),\qquad
 P_{\mathfrak g}(q)=\prod_i\prod_{j\ge0}(1-q^{d_i+j})^{-1},\qquad h\in\tfrac12\mathbb Z_{\ge0}.
 $$
-该表述包含半整数权的消失。[原指标路线](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/exceptional-global-index.md) 要求真空、背景及超对称 Casimir 归一化在内的球面分解，且三片均为六维 UV 完备的物理 BPS 超特征标。任选五维小瞬子处方、有限阶检验或只确认 Weyl 积分均不足。另需核对局域超对称 Ward 与下降、正规张量支匹配、D 型外自同构。
+该表述包含半整数权的消失。[原指标路线](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/exceptional-global-index.md) 要求真空、背景及超对称 Casimir 归一化在内的球面分解，且三片均为六维 UV 完备的物理 BPS 超特征标。任选五维小瞬子处方、有限阶检验或只确认 Weyl 积分均不足。另需核对局域超对称 Ward 与下降、正规张量支匹配、D 型外自同构。
 
 ## 查重
 

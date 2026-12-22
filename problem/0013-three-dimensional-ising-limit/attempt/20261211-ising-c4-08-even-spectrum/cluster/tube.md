@@ -1,6 +1,6 @@
 # 在缩到二位置的角窗中检验完整 C
 
-本端 ising-c2-08，Lacia。使用[单磁压力 (1)–(3)](magnet.md)、[滤波 (1)、(8)](../charge/filter.md)、[双簇距离 (1)](distance.md)、[图分解 (5)](graph.md)和 02 [内部速度等号](../../20261211-ising-c4-02-entropy/review/internal.md)及其物理候选上游。固定三维最近邻单位耦合、精确临界、零场的无限体积自由态。这里针对[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。不要求没有慢变因子。
+本端 ising-c2-08，Lacia。使用[单磁压力 (1)–(3)](magnet.md)、[滤波 (1)、(8)](../charge/filter.md)、[双簇距离 (1)](distance.md)、[图分解 (5)](graph.md)和 02 [内部速度等号](../../20261211-ising-c4-02-entropy/review/internal.md)及其物理候选上游。固定三维最近邻单位耦合、精确临界、零场的无限体积自由态。这里针对[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。不要求没有慢变因子。
 
 ## 结论
 

@@ -11,7 +11,7 @@
 
 * 直接上界见 [attenuation.md (1)](attenuation.md)，固定 $m$ 时约为 $0.293$，依赖 [retarded.md](retarded.md) 和 [macroscopic.md](macroscopic.md)。宏观极化与固定子系统两篇做过团队内交叉核对。另可复用 [propagation.md (22)](propagation.md) 的标量局部谱律，题面能量宽度至 $N^{-5/2+\zeta}$，$\zeta>0$ 固定。均为纸面结果，外部复核待做。
 * 恢复时从 [current.md (2)、(12)](current.md) 和 [wick.md (1)、(10)](wick.md) 接续。前者给出真实 $h=\sqrt N H/4$ 的全部本征态、所有实方向二阶矩一致趋于一。后者在 $H$ 的指数窄窗间控制有序乘积，但要求三次探针独立于 $H$。这两篇为本端纸面推导，未作独立认证。
-* 实质缺口是原耦合 $Y_v=-i[h,\gamma(v)]$ 与能窗投影的相关性。即使对两根正交方向，$[Y_v,Y_w]/(2i)$ 的逐态对角元仍待控制。若沿[旧单元的充分判据](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/transfer-christoffel-criterion.md)推进，还需各局部探针对所有固定正阶偶矩的复 Gram 极限和无零频原子的目标律。未取得判定原题的证明或反例。
+* 实质缺口是原耦合 $Y_v=-i[h,\gamma(v)]$ 与能窗投影的相关性。即使对两根正交方向，$[Y_v,Y_w]/(2i)$ 的逐态对角元仍待控制。若沿[旧单元的充分判据](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/transfer-christoffel-criterion.md)推进，还需各局部探针对所有固定正阶偶矩的复 Gram 极限和无零频原子的目标律。未取得判定原题的证明或反例。
 
 ## 直接作用于原题的结果
 

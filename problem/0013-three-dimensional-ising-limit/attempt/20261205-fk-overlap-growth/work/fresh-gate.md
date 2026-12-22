@@ -50,7 +50,7 @@
  P(A_Q,\ S>Cbt^3)\le Ch^2e^{-t},\qquad
  P(A'_Q,\ S'>Cbt^2)\le Ch^2e^{-t}.                                   \tag{5}
 \]
-为证，展开固定 \(Q\) 时的 \(k\) 阶矩，计 \(m=k+1\) 个标号盒，盒和站均可重复。每盒选择被访站的至多 \(64\) 种位置。旧路按到访先后枚举，其概率上盖为 \(C^m h\) 乘全部 \(m!\) 条顺序链的核乘积之和，链只含相邻标号间的 \(m-1\) 条 \(G\) 腿。两端远窗付 \(Ch\)。每次可在指定站停前缀、把隐藏目标暂换成该站并按至多七份前缀求和。故链界对这里的自适应次序有效。新路的同项照用。新完整源分量则由[带重复标签的全阶访问链 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md)多付至多 \(C^m m!\) 的逐排列系数，因为 \(|(\log\cosh)^{(2m+2)}(0)|\le C^m(2m+2)!\)。[隐藏终点的前缀链界](four-arm-location.md#真正第一枚分裂桥也远离出发磁端)
+为证，展开固定 \(Q\) 时的 \(k\) 阶矩，计 \(m=k+1\) 个标号盒，盒和站均可重复。每盒选择被访站的至多 \(64\) 种位置。旧路按到访先后枚举，其概率上盖为 \(C^m h\) 乘全部 \(m!\) 条顺序链的核乘积之和，链只含相邻标号间的 \(m-1\) 条 \(G\) 腿。两端远窗付 \(Ch\)。每次可在指定站停前缀、把隐藏目标暂换成该站并按至多七份前缀求和。故链界对这里的自适应次序有效。新路的同项照用。新完整源分量则由[带重复标签的全阶访问链 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md)多付至多 \(C^m m!\) 的逐排列系数，因为 \(|(\log\cosh)^{(2m+2)}(0)|\le C^m(2m+2)!\)。[隐藏终点的前缀链界](four-arm-location.md#真正第一枚分裂桥也远离出发磁端)
 
 同盒内不同站可按最近邻 GKS 以固定倍率移到盒中心，余腿用全格 \(G\)。固定两种排列后对未固定的 \(k\) 个盒作 Cauchy–Schwarz。每条平方链分别从两端向其指定盒消去，每个标号至多付 \(\sum_{Q_{CR}}G^2\le b\)。由此 \(E[\mathbf1_{A_Q} S^k]\le C^{k+1} h^2 ((k+1)!)^3 b^k\)，双路径时阶乘幂为二。优化 \(k\) 得 (5)。
 
@@ -61,7 +61,7 @@
 \]
 前式返至同一旧路径的保留改权便得 (1)。后式只对真必经门的命中，用双路径支出的分母较小。四源选尺给 \(J\ge cb/\log R\)，三维泡图给 \(\log R\le C b^2\)，从而得到 (1) 的后一界。
 
-还能将 (1) 放到真正振幅增长的一列尺度。在平方边际上，仓内[原轴向振幅结论 (5)](https://github.com/ACACIA0047/ising-model-cache/blob/6408d72c42269158bdd7d25655bf110831688e7c/research/critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md)给某个 \(\alpha>0\)，使 \(r^{3/2}q(r)\ge(\log r)^\alpha\) 无穷多次。轴向单调性允许把 \(r\) 向下取二幂，每次再取此前 \(R^{3/2}q(R)\) 最大的二幂 \(R\)。减小 \(\alpha\) 后，这些无界记录仍有 \(J_R\gtrsim(\log R)^{2\alpha}\)。在每个记录上，\(q(R/2^m)\le2^{3m/2}q(R)\) 对所有内层成立，故 \(h_R\asymp q(R)\)，平方壳求和给 \(b\le C(1+\log R)J_R\)。这正满足上述四源比较使用的向内包络和壳份额。因此在同一列上，保留改权至少为 \(c(\log R)^{2\alpha}/(b^3L_b^3)\)。泡图本身仍随尺度增长。
+还能将 (1) 放到真正振幅增长的一列尺度。在平方边际上，仓内[原轴向振幅结论 (5)](https://github.com/TheorySwampland/ising-model-cache/blob/6408d72c42269158bdd7d25655bf110831688e7c/research/critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md)给某个 \(\alpha>0\)，使 \(r^{3/2}q(r)\ge(\log r)^\alpha\) 无穷多次。轴向单调性允许把 \(r\) 向下取二幂，每次再取此前 \(R^{3/2}q(R)\) 最大的二幂 \(R\)。减小 \(\alpha\) 后，这些无界记录仍有 \(J_R\gtrsim(\log R)^{2\alpha}\)。在每个记录上，\(q(R/2^m)\le2^{3m/2}q(R)\) 对所有内层成立，故 \(h_R\asymp q(R)\)，平方壳求和给 \(b\le C(1+\log R)J_R\)。这正满足上述四源比较使用的向内包络和壳份额。因此在同一列上，保留改权至少为 \(c(\log R)^{2\alpha}/(b^3L_b^3)\)。泡图本身仍随尺度增长。
 
 ## 单份旧报告有多少枚可用的门
 
@@ -95,6 +95,6 @@
 \]
 \(\mathcal C_{23}\) 是原临界新源加真空的完整正分量，删除整盒的所有顶点。因而在 \(J_R\) 有界时，任何只靠同一个有界区域中的一批物理键完成的新根切断都受 (8) 限制。由对角选择，沿此子列还可令 \(w=w_R\to\infty\) 足够慢。其它尺度的 \(J_R\) 可以增长。
 
-旧路触及指定盒的概率至多 \(C_w h\)，因为它包含在旧源加独立真空的完整源分量中，可用精确一访式。若新根被该盒截断，则新根原先在盒内访问某个 \(y\)。其单访概率至多 \(Ch\)。固定新端 \(c,d\) 及这次单访后，完整**无色并图**与两份独立的 \(cy,yd\) 源电流之并同律。两端及自由外壁到 \(y\) 都趋于无穷。平方边际有 \(rG(r e_1)\to0\)。使用仓内[两份近根有源 IIC 的一端性](https://github.com/ACACIA0047/ising-model-cache/blob/d0c8d2b8045ff4c611af87843ea61215afc480b7/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)及[有限宿主的近根局部比较](https://github.com/ACACIA0047/ising-model-cache/blob/a34f269f85fcf4ede093c4eadbcb079182210cac/research/critical-3d-ising-lorentzian/work/fused-local-cut.md)，两色在每个固定盒趋于它们的同根 IIC 联合律。可先在无限态作此步，每个 \(R\) 的有限宿主再取得充分大，使局部两点与全格同阶。
+旧路触及指定盒的概率至多 \(C_w h\)，因为它包含在旧源加独立真空的完整源分量中，可用精确一访式。若新根被该盒截断，则新根原先在盒内访问某个 \(y\)。其单访概率至多 \(Ch\)。固定新端 \(c,d\) 及这次单访后，完整**无色并图**与两份独立的 \(cy,yd\) 源电流之并同律。两端及自由外壁到 \(y\) 都趋于无穷。平方边际有 \(rG(r e_1)\to0\)。使用仓内[两份近根有源 IIC 的一端性](https://github.com/TheorySwampland/ising-model-cache/blob/d0c8d2b8045ff4c611af87843ea61215afc480b7/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)及[有限宿主的近根局部比较](https://github.com/TheorySwampland/ising-model-cache/blob/a34f269f85fcf4ede093c4eadbcb079182210cac/research/critical-3d-ising-lorentzian/work/fused-local-cut.md)，两色在每个固定盒趋于它们的同根 IIC 联合律。可先在无限态作此步，每个 \(R\) 的有限宿主再取得充分大，使局部两点与全格同阶。
 
 若真的截断，\(Q_w(z)\) 的有限外邻圈有两个站，各自在删盒后连至远端，且彼此不通。对每个固定 \(l\gg w\)，这迫使两枚外邻站在 \(Q_l(z)\setminus Q_w(z)\) 分属不同分量，各自抵达外层。随 \(l\) 增大，这些事件递减。若全部发生，由外邻圈有限性，删盒后至少有两枚不同的无限分量抵到该圈。这在上述同根 IIC 并图中概率为零。先取 \(l\) 大，再送远端，得到所需的 \(\varepsilon_w(R)=o(1)\)，在宏观分离的端点及这里的有限个相对位置上一致。按 \(y\) 求和给新盒截断率至多 \(C_wh\,\varepsilon_w(R)\)，与独立旧路的一访相乘，再按 \(O(R^3)\) 个盒心求和即得 (8)。该阻碍只涉及一处实际局部切断。不同位置合起来才切断，或者减耦后真空的重新分布，均仍包含在准确的整体磁响应中。更强的两份完整增广根的全格近遇上盖来自按共同站取权。[共同站重数与全格近遇 (1)](near-contact-multiplicity.md)

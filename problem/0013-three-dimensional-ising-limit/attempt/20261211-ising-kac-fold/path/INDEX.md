@@ -1,6 +1,6 @@
 # 标记桥与磁端点
 
-**目标**　固定三维立方格点、最近邻单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。须沿全部正格距有非零场律与混合矩极限，并使任意正单位下的非零弱子列极限仅差一个正倍数。这里是[本端](../ATTEMPT.md)的独立子目录。
+**目标**　固定三维立方格点、最近邻单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。须沿全部正格距有非零场律与混合矩极限，并使任意正单位下的非零弱子列极限仅差一个正倍数。这里是[本端](../ATTEMPT.md)的独立子目录。
 
 **状态**　候选数学推导。已手查本目录等式的系数、两种面标记的用途及强弱极限，所引上游未整链核验，无形式化结果。C 待证。按[结果池](../../../../../../research-task/task/research-swarm/ising/result.md)检索，上游用本端 [跳跃](../mirror/jump.md) 及 [联合入域](../mirror/domain.md)（至 d9a4bd23），07 端 [闭型](../../20261211-ising-c4-07-radial-comparison/shell/form.md) 和 [磁点入口](../../20261211-ising-c4-07-radial-comparison/shell/entrance.md)（e8b92bb7），[传递](../../20261211-ising-c4-07-radial-comparison/shell/transfer.md)（55a268a6），另有各页列明的依赖。
 

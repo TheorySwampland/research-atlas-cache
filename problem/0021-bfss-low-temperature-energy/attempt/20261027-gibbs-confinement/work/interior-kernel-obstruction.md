@@ -10,11 +10,11 @@ This is an obstruction to discarding the restriction kernel by spatial localizat
 
 ## Provenance
 
-All source statements below refer to `ACACIA0047/bfss-matrix-model` at commit `104716666422a5bb310d009b335baf713fea58a5`:
+All source statements below refer to `TheorySwampland/bfss-matrix-model` at commit `104716666422a5bb310d009b335baf713fea58a5`:
 
-- [Adjacent rank Gram comparison](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-gram.md), equations (17), (20)–(25): the surviving-space Gram bound, the top-wedge restriction kernel, its seven-species entropy bound, and the frequency-one Gaussian Hamiltonian compression.
-- [Planar variational route](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/planar-variational-route.md), equations (1)–(9): the gauge-invariant occupation cutoff and its uniform pressure approximation.
-- [Specified Hamiltonian](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/input/21-bfss-low-temperature-energy.md): ordinary full-singlet trace, coupling \(g_M^2=1/M\), positive scalar mass, and no energy subtraction.
+- [Adjacent rank Gram comparison](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-gram.md), equations (17), (20)–(25): the surviving-space Gram bound, the top-wedge restriction kernel, its seven-species entropy bound, and the frequency-one Gaussian Hamiltonian compression.
+- [Planar variational route](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/planar-variational-route.md), equations (1)–(9): the gauge-invariant occupation cutoff and its uniform pressure approximation.
+- [Specified Hamiltonian](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/input/21-bfss-low-temperature-energy.md): ordinary full-singlet trace, coupling \(g_M^2=1/M\), positive scalar mass, and no energy subtraction.
 
 The localized extension and its domain distinction are deductions in this attempt. No source file is modified.
 

@@ -20,7 +20,7 @@ $$
 $$
          \frac{E^2}{V}\le W(t)\le E.                              \tag{2}
 $$
-若 $X$ 无尺度律，左侧严格。若 $X$ 有尺度律，$W(t)=P(t)=E^2/V$。于是 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的一个尚待证明的充分条件，是对每条实际切线及所有 $t>0$ 都有
+若 $X$ 无尺度律，左侧严格。若 $X$ 有尺度律，$W(t)=P(t)=E^2/V$。于是 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的一个尚待证明的充分条件，是对每条实际切线及所有 $t>0$ 都有
 $$
                    e+\tfrac43p\ge E-P(t).                         \tag{3}
 $$

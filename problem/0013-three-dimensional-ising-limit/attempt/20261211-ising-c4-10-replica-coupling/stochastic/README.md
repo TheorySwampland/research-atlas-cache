@@ -1,6 +1,6 @@
 # 首态水平核、同形伸缩与递增读数
 
-* **本端**　ising-10（t17r）内部 stochastic。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。按原有正高斯体窗的真实标准差归一化，不要求纯幂。
+* **本端**　ising-10（t17r）内部 stochastic。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。按原有正高斯体窗的真实标准差归一化，不要求纯幂。
 * **状态**　原地接续 b93259ba。沿用[上游候选输入](../../../../../../research-task/task/research-swarm/ising/result.md)，各页给出具体前提。已核对本组符号、斜率与方差换算，未独立核完上游或形式化，**C 待证**。
 * **结论**　真实物理前提下，已知所有同半径能量和全水平内积时可省去异半径能量检验。仅保留 Hilbert 型与首态约束时有严格反测。另外，同形伸缩下的一串交换对称符号有精确的二阶得分首项，最终一枚事件的保体积记忆费用在无尺度律时有双边同阶界。较早的单路径允许用一维常微分方程放大磁荷比，多标签读数在一条对角列上可达到 t16v 的同翻主值。各项均为接用上游的候选工作输入。
 

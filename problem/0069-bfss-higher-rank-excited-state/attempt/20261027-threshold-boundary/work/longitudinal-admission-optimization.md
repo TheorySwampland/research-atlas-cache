@@ -4,7 +4,7 @@ Date: 2026-10-28. Cache batch: 003. **Status:** a strict conditional quantitativ
 
 ## Setup and inherited input
 
-Retain the **same** physical source, source radius, observation radius, energy interval, normalized compact correction, spectrum height and Weyl carrier as [longitudinal-radiation-repair](longitudinal-radiation-repair.md), which itself inherits the full source admission and Cartan intertwining from [central weak admission](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md) and [admitted radiation response](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md).
+Retain the **same** physical source, source radius, observation radius, energy interval, normalized compact correction, spectrum height and Weyl carrier as [longitudinal-radiation-repair](longitudinal-radiation-repair.md), which itself inherits the full source admission and Cartan intertwining from [central weak admission](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md) and [admitted radiation response](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md).
 
 In particular write
 

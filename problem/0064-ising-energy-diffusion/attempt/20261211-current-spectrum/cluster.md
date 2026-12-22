@@ -1,6 +1,6 @@
 # 低 Pauli 权重所见的全部近本征向量
 
-2026-12-12 UTC。纸面证明。这里不限制矩阵乘积维数、权重、跨度或衰减率。研究的是近本征向量落在固定低权重子空间中的比例。它与把输入整个截到低权重的 [分层估计](coercivity.md) 不同。与 [旧稿的三段构造](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/odd-current-slow-sector.md) 相比，下文同时给出任意段数的上界和反向实现。
+2026-12-12 UTC。纸面证明。这里不限制矩阵乘积维数、权重、跨度或衰减率。研究的是近本征向量落在固定低权重子空间中的比例。它与把输入整个截到低权重的 [分层估计](coercivity.md) 不同。与 [旧稿的三段构造](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/odd-current-slow-sector.md) 相比，下文同时给出任意段数的上界和反向实现。
 
 ## 结论
 

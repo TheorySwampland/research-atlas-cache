@@ -195,4 +195,4 @@ $$
 given the preceding regulator, history, tangent and stress lemmas. In particular, a nonzero response here has not been inferred from a finite-volume mass derivative, an assumed gapped infrared theory or an exchange of the mass and volume limits.
 
 [ckm]: https://arxiv.org/html/2607.22236v1#S6
-[time]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/fixed-current-time-limit.md
+[time]: https://github.com/TheorySwampland/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/work/fixed-current-time-limit.md

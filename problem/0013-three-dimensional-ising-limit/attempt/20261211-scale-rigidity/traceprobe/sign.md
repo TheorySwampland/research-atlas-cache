@@ -1,6 +1,6 @@
 # 只用非线性预测均方的伸缩判据
 
-采用[相对熵 (1)–(3)](entropy.md)、[首次不同阶 (1)–(2)](first.md)、t13s [短磁对 (3)][pair]与[单面重建][one]。动力选择用 10 [首次退出 (1)][exit]及其 07 上游。保留全部候选前提。目标为[完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，不把纯幂加入题面。
+采用[相对熵 (1)–(3)](entropy.md)、[首次不同阶 (1)–(2)](first.md)、t13s [短磁对 (3)][pair]与[单面重建][one]。动力选择用 10 [首次退出 (1)][exit]及其 07 上游。保留全部候选前提。目标为[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，不把纯幂加入题面。
 
 ## 判据
 

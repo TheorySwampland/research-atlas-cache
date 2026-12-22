@@ -49,7 +49,7 @@ This extends the [finite-boundary reducible-pencil result](reducible-pencil-vert
 ## Quotient and the signed exceptional correction
 
 The source snapshot is still
-[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/ACACIA0047/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds).
+[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/TheorySwampland/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds).
 Use the individual quotient construction and trace correction from
 [orbit-root-discriminant-budget.md, (O6)–(O18)](orbit-root-discriminant-budget.md).
 Those individual steps do not use its finite-group hypothesis or its common orbit contraction.
@@ -81,7 +81,7 @@ D_i\le1360E_i.
 \tag{VE8}
 \]
 Indeed, for every root \(C\subset E_i\), the source vertical-normal inequality gives
-\(n_iC,n_i\sigma_i(C)\ge0\). Also \(R_iC\le2\), and \(h_i^*\Delta_i C=0\), so \(D_iC\ge-8\). The inverse ADE Cartan matrices of rank at most nineteen have nonnegative entries and maximum row sum \(170\); hence each exceptional coefficient is at most \(8\cdot170\). This uses precisely [source (CB6), (CB8)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md). There is no need for a lower coefficient bound.
+\(n_iC,n_i\sigma_i(C)\ge0\). Also \(R_iC\le2\), and \(h_i^*\Delta_i C=0\), so \(D_iC\ge-8\). The inverse ADE Cartan matrices of rank at most nineteen have nonnegative entries and maximum row sum \(170\); hence each exceptional coefficient is at most \(8\cdot170\). This uses precisely [source (CB6), (CB8)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md). There is no need for a lower coefficient bound.
 
 ## Verticality follows from the full trace
 
@@ -108,7 +108,7 @@ Fn_1=Fn_2=0,\qquad Fh_i^*\Delta_i=0,\qquad FA_i=0.
 \]
 Every effective divisor of zero \(F\)-degree is vertical: the degree of the pencil restricted to any horizontal prime is positive. Therefore \(A_i\), the full \(h_i^*\Delta_i\), \(R_i\), and \(D_i\) all belong to the vertical divisor subspace. Individual \(n_i\) need not belong to that subspace; they are only \(F\)-orthogonal.
 
-Intersecting (VE10) with \(F\) gives \(Fb_1=Fb_2=u\). Its strict positivity is inherited from the actual cap polarization. In the notation of [source (KPM4)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md), write
+Intersecting (VE10) with \(F\) gives \(Fb_1=Fb_2=u\). Its strict positivity is inherited from the actual cap polarization. In the notation of [source (KPM4)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md), write
 \[
 H_i=t_i n_i+B_i^{\rm pol}-E_i^{\rm pol},\qquad
 b_i=B_i^{\rm pol}/\Theta,\qquad \Theta>0.
@@ -214,7 +214,7 @@ This part uses the source boundary-regularity and index statements:
 \#\operatorname{Sing}W_i\le19,\qquad rK_{W_i}\text{ is Cartier}.
 \tag{VE21}
 \]
-Their status remains that of the pinned source [conic-base proof, (CB19) and the omitted-fiber argument](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
+Their status remains that of the pinned source [conic-base proof, (CB19) and the omitted-fiber argument](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
 
 Set
 \[
@@ -255,7 +255,7 @@ M_*=416432,\quad G_*=12248,\quad C_*=355+76r,\qquad
 Q_*=\max_{0\le d\le rM_*}D'_d+2+19\cdot119,
 \tag{VE26}
 \]
-where \(D'_d\) is exactly the source point-contraction constant. There are at most \(rM_*\) divisorial steps in both cap programs together. The source [formulas (FT23)–(FT41)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), with the original repeated occurrence list, give for example
+where \(D'_d\) is exactly the source point-contraction constant. There are at most \(rM_*\) divisorial steps in both cap programs together. The source [formulas (FT23)–(FT41)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), with the original repeated occurrence list, give for example
 \[
 \boxed{\begin{aligned}
 h^{1,1}(X_t)&\le41+(r+1)M_*

@@ -81,7 +81,7 @@ $1+|\sum_{i\in A}\ell_i|/n\le\prod_{i\in A}(1+|\ell_i|/n)$，(6) 给出
 
 ## 热迹及局部化
 
-同 [第一单元的 (7)–(12)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/double-scalar-functional.md)，对称 Laurent 多项式满足
+同 [第一单元的 (7)–(12)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/double-scalar-functional.md)，对称 Laurent 多项式满足
 \[
  J_n(t,u)[F]=\sum_{\lambda_n\ge0}
      \frac{u^{|\lambda|}}{(t;t)_{n-\ell(\lambda)}}

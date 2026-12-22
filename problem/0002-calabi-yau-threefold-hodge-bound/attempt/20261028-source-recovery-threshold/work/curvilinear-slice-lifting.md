@@ -271,7 +271,7 @@ Current own-unit inputs, read directly at the continuation based on **05e069caf7
 - `work/curvilinear-small-image.md` and `work/curvilinear-cohomology-budget.md`: distinguish the full CY ample model from the normalized first image, and record the independent \(\lambda\) and thickness constraints. Their first-image results are not used to infer cotangent lifting.
 - `work/low-chern-cone-cutoff.md`: precise conditional full-cone negative cutoffs and their additional HN/bridge dependencies.
 
-Historical same-unit references, all in **ACACIA0047/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892**:
+Historical same-unit references, all in **TheorySwampland/calabi-yau-threefold@535f63be490220aa2c32d32dcb444323f30d7892**:
 
 - `research/calabi-yau-threefold-hodge-bounds/work/finite-base-cusp-tangent-lifting-barrier.md`, blob **0a3e8843a4d951a47a6c9e12f5a6fd4cdc839239**: the existing cusp quotient and regular-slice cotangent comparison, including all higher groups for three cuts. Read in full; the present note does not claim this lifting barrier as new.
 - `research/calabi-yau-threefold-hodge-bounds/work/finite-base-multiplication-and-deformation.md`, blob **b5e46e2f34b1aaec0dcc26b0620505daa3189c2b**: relative multiplication detects finite-base persistence but does not force global deformation nonvanishing.

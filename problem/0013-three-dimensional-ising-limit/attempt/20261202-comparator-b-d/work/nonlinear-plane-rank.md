@@ -21,14 +21,14 @@ constant, and first applicable radius may depend on \(n\).
 
 ## Inputs and uniform spectral windows
 
-Use [HPS and SMR](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/navigation/topic/prediction.md#u332-e-spectral-mass-prediction-defect):
+Use [HPS and SMR](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/navigation/topic/prediction.md#u332-e-spectral-mass-prediction-defect):
 every sequence on the SQ list has a further actual NKO kernel
 subsequence. For fixed separated sources the whole Gram matrix on
 the left of (1) converges on it to the integrated spectral variance
 of the sources. This uses the conditional-product identity for the
 actual complete plane and the exact full linear regression limit,
 not a finite set of linear plane smears. The SQ bound from the
-[sharp trace](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md)
+[sharp trace](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md)
 gives, uniformly, a contact-free kernel
 \(K(s)=F(s)/(4\pi s)\lesssim s^{-3/2}\) for \(0<s\le1\), where
 \(F(s)=\int e^{-sm}\,\eta(dm)\) with \(\eta\ge0\).
@@ -38,7 +38,7 @@ this follows also by comparing the SQ normalization to the
 unit-box susceptibility and using cubic monotonicity.
 
 If the Coulomb tangent is absent, the [exact critical endpoint comparison,
-(23)](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent)
+(23)](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent)
 gives \(\chi_L/\chi_l\le A(L/l)^{2-\varepsilon}\) for large
 \(L\ge l\). Use it with \(L=R,\ l=\lfloor rR/\sqrt3\rfloor\)
 and pass to each SQ kernel. The small cube lies inside the ball
@@ -125,7 +125,7 @@ vary with lattice radius and need not themselves be linear in spins.
 This is a restriction on the final **linear decoder** from the
 features; it is not a restriction on arbitrary nonlinear decoding.
 
-The cache's earlier [Riesz rank theorem](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/navigation/topic/boundary.md#u337-riesz-boundary-rank)
+The cache's earlier [Riesz rank theorem](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/navigation/topic/boundary.md#u337-riesz-boundary-rank)
 concerns a pure-power kernel and a continuum Gaussian state;
 the earlier [reflected rank note](reflected-boundary-rank.md) concerns
 the full reflected covariance at fixed momentum. Here the rank floor

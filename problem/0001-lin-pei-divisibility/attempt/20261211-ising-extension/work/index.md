@@ -13,7 +13,7 @@
 
 ## 从物理迹到多项式常数项
 
-对 $\mathfrak g$ 的有限维模 $M$ 记 $I(M)$ 为二次 Dynkin 指数，即迹形式相对于上述规范形式的倍数。记 $H$ 为长根的余根，则 $I(M)=\operatorname{Tr}_M H^2/2$。从 [Dong–Mason 的 Zhu 递推式与模性](https://arxiv.org/html/math/0201318) 或[旧单元已复核的式 (1)](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/voa-route.md) 有
+对 $\mathfrak g$ 的有限维模 $M$ 记 $I(M)$ 为二次 Dynkin 指数，即迹形式相对于上述规范形式的倍数。记 $H$ 为长根的余根，则 $I(M)=\operatorname{Tr}_M H^2/2$。从 [Dong–Mason 的 Zhu 递推式与模性](https://arxiv.org/html/math/0201318) 或[旧单元已复核的式 (1)](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/voa-route.md) 有
 \[
 12 I(V_n)=k\,\mathrm{CT}(E_2 P(j)),\qquad
 E_2=1-24\sum_{r\ge1}\sigma_1(r)q^r .\tag{1}

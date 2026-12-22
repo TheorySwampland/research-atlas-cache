@@ -91,7 +91,7 @@ The exponential width is the cost of simultaneously paying the entire linear pri
 
 ## Pinned inputs and the original domain
 
-The source remains the same unit at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The [published smooth quartic theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source/work/smooth-quartic-source-gate.md), equations (8), (11), and (19)--(21), proves
+The source remains the same unit at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The [published smooth quartic theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source/work/smooth-quartic-source-gate.md), equations (8), (11), and (19)--(21), proves
 
 $$
 \int p_n^{-1}|v|^2\le d_n^{-1}\|\nabla_yv\|^2,
@@ -107,7 +107,7 @@ $$
 
 The Euclidean estimates in (8) hold for arbitrary Hilbert-valued multiplicity, before imposing physical constraints. The energy and graph upgrades below use the original physical nonnegativity in (1). Compact smooth physical vectors are an operator core for the original realization. No boundary condition is added at the commuting cone.
 
-The original canonical decomposition and its total primitive are those in [stopped-child-current.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md) and [stopped-soft-current-cancellation.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md). The full-radius normalization and two-function IMS estimate were already used in the [common-radius inertia Ward theorem](https://github.com/ACACIA0047/research-atlas-cache/tree/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius). We derive the stronger graph estimate needed here explicitly.
+The original canonical decomposition and its total primitive are those in [stopped-child-current.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md) and [stopped-soft-current-cancellation.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md). The full-radius normalization and two-function IMS estimate were already used in the [common-radius inertia Ward theorem](https://github.com/TheorySwampland/research-atlas-cache/tree/8ba49a5d7cd510a2ccc0739afe1548b2253598a6/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-normalized-source-all-radius). We derive the stronger graph estimate needed here explicitly.
 
 ## 1. Full physical graph damping, including the centers
 
@@ -501,7 +501,7 @@ $$
 
 The inherited residuals have not been removed, differentiated, or replaced by homogeneous child eigen-equations.
 
-The full linear primitive commutes with the scalar gate. Suppose its original residual pairing is defined by the actual weighted source module, as in the [published complete radial primitive theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source/work/weighted-canonical-gram.md#7-the-total-radial-clifford-primitive-is-a-controlled-exception). Then the new pairing is defined by the same weighted duality and
+The full linear primitive commutes with the scalar gate. Suppose its original residual pairing is defined by the actual weighted source module, as in the [published complete radial primitive theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source/work/weighted-canonical-gram.md#7-the-total-radial-clifford-primitive-is-a-controlled-exception). Then the new pairing is defined by the same weighted duality and
 
 $$
 \begin{aligned}
@@ -591,7 +591,7 @@ No new band polar normalization is inserted in (36). An unweighted Gram inverse 
 
 ## 8. An absolute total-curvature change on the original graph
 
-For a fixed original charge label, the exact curvature square is $M_{a,\alpha}^2=V_aI$, as in [physical-virial-domain.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md). The odd child curvatures anticommute in the actual graded tensor product. Thus the complete unprojected curvature obeys
+For a fixed original charge label, the exact curvature square is $M_{a,\alpha}^2=V_aI$, as in [physical-virial-domain.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md). The odd child curvatures anticommute in the actual graded tensor product. Thus the complete unprojected curvature obeys
 
 $$
 M_{{\rm tot},\alpha}^2=VI.

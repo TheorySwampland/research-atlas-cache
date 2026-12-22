@@ -4,13 +4,13 @@ Date: 2026-10-28. Ninth continuation.
 
 ## Repository boundary
 
-Owner requested continuation in `ACACIA0047/research-atlas-cache`, with only a brief progress statement in chat, and directed the research toward analytic completion rather than local numerical-bound refinement. Only the existing directory `problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/` is changed. The original problem and every other attempt are untouched.
+Owner requested continuation in `TheorySwampland/research-atlas-cache`, with only a brief progress statement in chat, and directed the research toward analytic completion rather than local numerical-bound refinement. Only the existing directory `problem/0081-n4-sym-index-dressed-entropy/attempt/20261027-common-moment-obstruction/` is changed. The original problem and every other attempt are untouched.
 
 The target main read at the start was `f802f10e6314b149e809266a699cf88acc63b9a3`; the previous published batch was `6404f106d7e2a707c0c87227da5a28abf680b22a`. The read-only source main was checked again and remained `fa83ee2114784bf15feb4deebdc192b9a7d71d37`. Publication is rebased on the latest target head with a checked non-force ref update.
 
 ## Inherited result
 
-The source root for the following files is [the pinned original unit](https://github.com/ACACIA0047/n4-sym-superconformal-index/tree/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy).
+The source root for the following files is [the pinned original unit](https://github.com/TheorySwampland/n4-sym-superconformal-index/tree/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy).
 
 | File | Git blob | Use |
 | --- | --- | --- |

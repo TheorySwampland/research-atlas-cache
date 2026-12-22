@@ -45,7 +45,7 @@ W_E:X_b\longrightarrow Y_{b+5/2},
 \qquad R_0(E)=(Q_0HQ_0-E)^{-1}.
 \tag{5}
 \]
-这里 \(B_0u\) 是 complementary form-dual 源。式 (4)、(5) 来自 [global exterior Feshbach](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/global-exterior-feshbach.md) 的 (20)–(26)、(F2)，其增长能量预算由 [growing energy smooth elimination](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-energy-smooth-elimination.md) 给出。
+这里 \(B_0u\) 是 complementary form-dual 源。式 (4)、(5) 来自 [global exterior Feshbach](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/global-exterior-feshbach.md) 的 (20)–(26)、(F2)，其增长能量预算由 [growing energy smooth elimination](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-energy-smooth-elimination.md) 给出。
 
 以下 \(C_{\rm pol}\) 表示在预先固定的权重、导数阶数下，对 \(E,1+\Lambda,1+\ell_{\max},\delta^{-1}\) 的固定多项式预算。它不依赖窗口维数或内部能级间距。内 collar 的实际源 seminorm 记为 \(\mathfrak S_{b,K}\)；它不被并入一个可以随外半径消失的常数。
 
@@ -73,12 +73,12 @@ P=\phi(K_0),\qquad
 \]
 这保留了整个 \(h\)，没有以平滑部分 \(P^2u\) 替换实际系数。
 
-另一方面，[physical eigenstate momentum tail](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/physical-eigenstate-momentum-tail.md) 的 PM3 给实际 parent 的每个固定阶导数，每阶损失半个半径幂。经过实际 chart、半密度、fast section、有限 child 提取及 retained unitary 的链式法则，得到
+另一方面，[physical eigenstate momentum tail](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/physical-eigenstate-momentum-tail.md) 的 PM3 给实际 parent 的每个固定阶导数，每阶损失半个半径幂。经过实际 chart、半密度、fast section、有限 child 提取及 retained unitary 的链式法则，得到
 \[
 u,h\in H^K_{b-K/2},\qquad K<\infty.
 \tag{9}
 \]
-此处只用提取的导数与 kernel 运输机制；[unfiltered ground extraction](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-unfiltered-ground-extraction.md) 的 UGE4–UGE6 给出了这一机制的逐项形式。这里将最终 ground 提取换成完整 \(\Pi_\Lambda\)：每个固定 child 词由 [growing child window word bound](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-child-window-word-bound.md) 的 (2)–(3) 以算子范数支付，不经过单独本征基的求和，也不截掉词的输出。
+此处只用提取的导数与 kernel 运输机制；[unfiltered ground extraction](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-unfiltered-ground-extraction.md) 的 UGE4–UGE6 给出了这一机制的逐项形式。这里将最终 ground 提取换成完整 \(\Pi_\Lambda\)：每个固定 child 词由 [growing child window word bound](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-child-window-word-bound.md) 的 (2)–(3) 以算子范数支付，不经过单独本征基的求和，也不截掉词的输出。
 
 PM 常数的能量依赖在这里可以从证明读取：在 \(X=X_0+R^{-1/2}y\) 的局部方程中，能量只以 \(E/R\) 出现。因此取 \(R\ge c(1+E)\) 后，固定阶局部 PM 常数一致有界；有限 child 和角向运输只增加固定多项式。不是将一个未经跟踪的 \(C_{K,E_{\max}}\) 擅自称作多项式。
 
@@ -129,7 +129,7 @@ K\ge3J-2.
 \]
 这里只指有限源 jet，包括其已给出的有限系数 Taylor／交换子余项；尚未把所有新物理列、完整 Gram 和消元误差一并改名为 \(\mathcal R_{\rm jet}\)。
 
-[joint remainder valuation](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-joint-remainder-valuation.md) 的 JRV3–JRV6 是投影前的实际词分级。其 scalar 家族满足 \(d+2(j_B+j_C)\le n+1\)，nonlinear 家族满足 \(d+2(j_B+j_C)\le n-2\)；完整 scalar 奇总动量主符号消失，左排序的残项仍保留且有更强 deficit。因此在完整有限点窗上，每项有
+[joint remainder valuation](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-joint-remainder-valuation.md) 的 JRV3–JRV6 是投影前的实际词分级。其 scalar 家族满足 \(d+2(j_B+j_C)\le n+1\)，nonlinear 家族满足 \(d+2(j_B+j_C)\le n-2\)；完整 scalar 奇总动量主符号消失，左排序的残项仍保留且有更强 deficit。因此在完整有限点窗上，每项有
 \[
 n-\frac j2\ge5,
 \qquad
@@ -174,7 +174,7 @@ K_{\rm child}=R^{1/4},\qquad
 \Lambda_{\rm child}=\Lambda_C=R^{3/4}.
 \tag{19}
 \]
-沿 [positive physical response graph](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-physical-response-graph.md) 的实际递归，四个比率现在为
+沿 [positive physical response graph](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-positive-physical-response-graph.md) 的实际递归，四个比率现在为
 \[
 \frac Km=R^{-3/4},\qquad
 \frac\Lambda{m^2}=R^{-5/4},\qquad
@@ -259,7 +259,7 @@ R_0^{-1},\quad R_0^{-5},\quad R_0^{-6}
 
 ## 6. 旧实际混合列的一权形式增益
 
-这一估计在原物理分解中完成，不需要先运输到新的 fast graph。charge 计算保留完整物理输出，只在 Hamiltonian 形式层面限制普通扇区；不赋予单个 charge 输出一个被错误保持的普通标签。用 [threshold local Schur comparison](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/threshold-local-schur-comparison.md) 的真实 charge 块
+这一估计在原物理分解中完成，不需要先运输到新的 fast graph。charge 计算保留完整物理输出，只在 Hamiltonian 形式层面限制普通扇区；不赋予单个 charge 输出一个被错误保持的普通标签。用 [threshold local Schur comparison](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/threshold-local-schur-comparison.md) 的真实 charge 块
 \[
 Q_{\rm phys}=\begin{pmatrix}A&U\\B_{\rm ch}&C\end{pmatrix},
 \qquad m(f)=q_L[f]^{1/2},\quad n(f)=\|f\|,
@@ -416,7 +416,7 @@ A_E=S-B_0^*R_0(E)G,
 \]
 不能直接以 \(Vu\) 取代 \(\Psi\)。
 
-目前一个具体障碍来自 [normal chart transfer](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-normal-chart-transfer.md) 的 (3)–(5)：真实 gauge/chart 转换含依赖 fast 坐标的 slow-base 位移。即使位移很小，高中心频率的相位变化仍可为一阶。该来源的 (9) 明确是有限源 polar jet，不能据此声称 \(I_0^*V-I\) 在整个中心 \(H^j\) 上小。单独 cap fast graph 和正常形生成元也不能自动支付裸 chart 的这部分。
+目前一个具体障碍来自 [normal chart transfer](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/binary-normal-chart-transfer.md) 的 (3)–(5)：真实 gauge/chart 转换含依赖 fast 坐标的 slow-base 位移。即使位移很小，高中心频率的相位变化仍可为一阶。该来源的 (9) 明确是有限源 polar jet，不能据此声称 \(I_0^*V-I\) 在整个中心 \(H^j\) 上小。单独 cap fast graph 和正常形生成元也不能自动支付裸 chart 的这部分。
 
 可执行的修补是将**完整列差**内部 cap：
 \[

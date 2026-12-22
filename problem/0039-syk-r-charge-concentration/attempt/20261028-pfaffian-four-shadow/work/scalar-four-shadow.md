@@ -29,7 +29,7 @@ $\mathcal H_{s+1}$ in degree $s+1$. In particular
 \]
 
 These are the full modules, from the
-[actual body presentation](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md).
+[actual body presentation](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md).
 The critical exterior source degree $2r-2$ corresponds to relative
 degree $s-1$ in this channel.
 
@@ -262,7 +262,7 @@ $\pi:\mathcal S\to\pi(\mathcal S)$ is injective.
 **Proof.** Otherwise choose independent $\alpha,\beta\in\mathcal S$
 with $\pi\alpha\ne0$, $\pi\beta=0$.
 The inherited
-[positive-ideal quadratic floor](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md)
+[positive-ideal quadratic floor](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md)
 gives $\dim S_2\beta\ge3$ and $\dim S_2(\pi\alpha)\ge3$.
 The former subspace lies in the kernel of $\pi:T\to\pi(T)$ and the
 latter lies in its image. Thus $\dim T\ge6$, a contradiction.

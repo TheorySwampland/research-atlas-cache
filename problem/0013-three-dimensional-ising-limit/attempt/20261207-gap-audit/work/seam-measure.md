@@ -11,7 +11,7 @@
  A=\mathcal I(x),\quad D_{\beta_c}-D_0\ge3\mathcal I(x^2),\qquad
  dQ=x\,d\mathcal I/A.                                                  \tag{1}
 \]
-[原接面微分 (2)–(5)](../../20261205-scale-polyline/work/seam-sign-temperature.md) · [有源根的穿孔配分比 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/antisymmetric-plane-transport.md)
+[原接面微分 (2)–(5)](../../20261205-scale-polyline/work/seam-sign-temperature.md) · [有源根的穿孔配分比 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/antisymmetric-plane-transport.md)
 
 ## 从普通簇传入真实强度
 
@@ -56,7 +56,7 @@
  \mathbb E_P[\sigma_y\sigma_{\theta y}\sigma_z\sigma_{\theta z}]+c_yc_z
  \le 2(g+k)^2-g^2+c_yc_z,\qquad K_0=g_0^2.
 \]
-等式也涵盖 \(y=z\)。宏观镜像腿 \(k,c_y,c_z\le Ch\)。内嵌自由立方的六面反射界给 \(0\le g-g_0\le Ch\)，故减去 \(g_0^2\) 后，原先的 \(g^2\) 只留下至多 \(Chg\)。这证明逐对界。对 \(W^2\) 求和得到二矩界；对 \(\mathcal I(xN_C)\) 用 Cauchy–Schwarz 与 (1) 得最后一式。故一次磁损取权下的**平均**深窗站数达到 \(c\chi_L\)，就足以产生非高斯子列。[六面反射费用 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
+等式也涵盖 \(y=z\)。宏观镜像腿 \(k,c_y,c_z\le Ch\)。内嵌自由立方的六面反射界给 \(0\le g-g_0\le Ch\)，故减去 \(g_0^2\) 后，原先的 \(g^2\) 只留下至多 \(Chg\)。这证明逐对界。对 \(W^2\) 求和得到二矩界；对 \(\mathcal I(xN_C)\) 用 Cauchy–Schwarz 与 (1) 得最后一式。故一次磁损取权下的**平均**深窗站数达到 \(c\chi_L\)，就足以产生非高斯子列。[六面反射费用 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
 
 ## 哪一种原簇取样不能直接支付第二次磁损
 
@@ -64,7 +64,7 @@
 \[
  Z_W=\mathbb E_0\sum_C N_C^2=\sum_{y,z\in W}G_J(y,z)^2.
 \]
-最后一式来自双真空换源。对 \(W\) 内区的 \(y\) 保留 \(|z-y|\le c' L\)，由 \(G_J(y,z)\ge G_\infty(y-z)-Ch\) 及 \((a-b)_+^2\ge a^2/2-b^2\)，得 \(Z_W\ge c L^3 B_{c'L}-C\chi_L^2\)。上界为 \(CL^3B_{C'L}\)。若 \(B\) 固定倍径慢变且 \(J_L^\mathrm{bulk}/B_L\to0\)，其中 \(J_L^\mathrm{bulk}=\chi_L^2/L^3\)，则 \(Z_W\asymp L^3B_L\)。这是全高斯反设下必须处理的支，见[原反泡图定理](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)。
+最后一式来自双真空换源。对 \(W\) 内区的 \(y\) 保留 \(|z-y|\le c' L\)，由 \(G_J(y,z)\ge G_\infty(y-z)-Ch\) 及 \((a-b)_+^2\ge a^2/2-b^2\)，得 \(Z_W\ge c L^3 B_{c'L}-C\chi_L^2\)。上界为 \(CL^3B_{C'L}\)。若 \(B\) 固定倍径慢变且 \(J_L^\mathrm{bulk}/B_L\to0\)，其中 \(J_L^\mathrm{bulk}=\chi_L^2/L^3\)，则 \(Z_W\asymp L^3B_L\)。这是全高斯反设下必须处理的支，见[原反泡图定理](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)。
 
 设 \(t_C=\min(\beta_c,1/n_C)\) 于 \(n_C>0\)。由于 \(\rho_s\) 非增，(2) 中积分至 \(t_C\) 给至少 \((1-e^{-n_Ct_C})\rho_{t_C}\ge c_{\beta_c}\rho_{t_C}\)。于是
 \[

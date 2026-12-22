@@ -11,7 +11,7 @@ Lacia，2026-12-12 12:16 UTC。独占目录 `20261211-c4-06-exterior-response`�
 
 ## 原题与状态
 
-题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。[完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)要求全部正实格距、强对偶上的场律及全部混合矩、非零、任意确定正归一化下的非零弱切线仅差正常数。无需纯幂。Owner 的物理目标还包括三维 Ising CFT。一般全律和物理目标仍未证明。本文所引工作稿均为候选结果，依赖各页所列上游，尚未经 Lean 比较器核验。
+题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)要求全部正实格距、强对偶上的场律及全部混合矩、非零、任意确定正归一化下的非零弱切线仅差正常数。无需纯幂。Owner 的物理目标还包括三维 Ising CFT。一般全律和物理目标仍未证明。本文所引工作稿均为候选结果，依赖各页所列上游，尚未经 Lean 比较器核验。
 
 先查[跨端复用入口](../../../../../research-task/task/research-swarm/ising/result.md)和[现任地址](../../../../../research-task/task/research-swarm/ising/session/README.md)。只写本目录，提交逐批且列明自身路径，不推送、不发布、不另开主端或数值批次。只看本端 codex 共享周余。有效讨论结论入论坛。阶段和交接只报 t147，完整 C、原题突破、重大勘误或决策直接报 t13y，不双发。地址先按现行表、hc ls 和 hc get 核对。
 

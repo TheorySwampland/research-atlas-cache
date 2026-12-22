@@ -165,7 +165,7 @@ The established coefficient-window upper transfer uses \(J(t)\), and this theore
 
 ## Source
 
-The exact scalar/SU factorization and smoothed Haar inequality are taken from [the physical Haar transfer](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-haar-physical-coefficient-transfer-63.md); the boundary variational definition and compact regulator-limit argument are taken from [the common-moment hierarchy](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-common-moment-hierarchy-65.md), both in the source unit at commit `fa83ee2114784bf15feb4deebdc192b9a7d71d37`. The product-measure lower estimate, Fejer exhaustion, and resulting equalities (4)--(5) are the new derivation in this note.
+The exact scalar/SU factorization and smoothed Haar inequality are taken from [the physical Haar transfer](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-haar-physical-coefficient-transfer-63.md); the boundary variational definition and compact regulator-limit argument are taken from [the common-moment hierarchy](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-common-moment-hierarchy-65.md), both in the source unit at commit `fa83ee2114784bf15feb4deebdc192b9a7d71d37`. The product-measure lower estimate, Fejer exhaustion, and resulting equalities (4)--(5) are the new derivation in this note.
 
 ## Fixed interior radius
 

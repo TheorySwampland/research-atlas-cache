@@ -22,6 +22,6 @@
 \]
 固定初次步长时 (2) 趋零。先在物理图证明 (2) 再带源严格取迹，控制的仍是原来的四枚窗。若以后每一步都是铁磁物理子图上的进一步降键，四阶的增键单调给相同上盖。
 
-若隐藏分量只接触两端，则固定端号后的隐藏单站条件均值恰为 \(a\sigma_u+b\sigma_v\)，\(a,b\ge0\)、\(a+b\le1\)。若每个可见点恰有六个都要保留的不同粗邻居，一个端口只能服务一个粗邻居，每条粗键的 \(\tanh K_{uv}\le\tanh^2 J\)，即使其中间网络任意强。要求准确迹后得到三角形自由的最近邻可见图时，两端限制也由条件独立性强迫。既有装饰刚性处理的是允许哪些隐藏分量；(1) 进一步控制在这些分量上实际还能传多远。[铁磁装饰的可见端点刚性](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/ferromagnetic-decoration-rigidity.md)
+若隐藏分量只接触两端，则固定端号后的隐藏单站条件均值恰为 \(a\sigma_u+b\sigma_v\)，\(a,b\ge0\)、\(a+b\le1\)。若每个可见点恰有六个都要保留的不同粗邻居，一个端口只能服务一个粗邻居，每条粗键的 \(\tanh K_{uv}\le\tanh^2 J\)，即使其中间网络任意强。要求准确迹后得到三角形自由的最近邻可见图时，两端限制也由条件独立性强迫。既有装饰刚性处理的是允许哪些隐藏分量；(1) 进一步控制在这些分量上实际还能传多远。[铁磁装饰的可见端点刚性](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/ferromagnetic-decoration-rigidity.md)
 
 若先形成上述有质量的真图，再通过正向升键将一个相隔 \(R\) 的指定端对之磁腿恢复至至少 \(R^{-a}\)，这一实际修复段的净对数增量至少为 \(cR/b-a\log R-O(1)\)。初次 \(b\) 固定时，逐段只收取正增量就无法让每个二幂层只花常数。这个结论适用于经过该有质量中间图并单算修复的路径；允许同层删键与升键的有号抵消时，不能将它当成净预算下界。[带热与磁双修复的实际轨迹](decorated-wire-trace.md)

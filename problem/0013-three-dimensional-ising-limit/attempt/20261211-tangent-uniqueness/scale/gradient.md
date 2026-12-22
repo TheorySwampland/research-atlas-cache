@@ -128,5 +128,5 @@ $$
 
 沿任一场切线，极限的全时间二端测度以 (4) 表示一切光滑紧支磁窗柱函数的协方差。多项式增长的导数也允许，由 (8) 作一致可积。反过来，共同的全时间二端测度决定磁场律，因为 (4) 取一端为线性磁窗、另一端为多项式可递推全部矩，Wick 上界保证矩唯一性。该表示给出了各个切线内部共用、带空间位置和真实时间的正核。尚需证明不同切线选取相同的读数，或者只证明它们在 (4) 的测试上相同。
 
-[memory]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-spde/work/memory-response.md
+[memory]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-spde/work/memory-response.md
 [DSS]: https://arxiv.org/abs/2107.09243

@@ -22,7 +22,7 @@ The following result supplies the missing terminal topology.
 
 The proof does not require the induced maps from $B_i$ to the common contracted quotient $Z$ to be finite, or the common nef divisor to be ample on either original base. Instead it keeps the strict transform of each discriminant on the smooth involution quotient and measures its contacts with the curves contracted to the actual base.
 
-The imported conic and MMP facts are precisely the discriminant identity, terminal singularity/index bounds, conic-fiber topology and terminal Betti identities in the pinned [conic-base note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) and [terminal path note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md). Curve normalization and quotient calculations are proved below.
+The imported conic and MMP facts are precisely the discriminant identity, terminal singularity/index bounds, conic-fiber topology and terminal Betti identities in the pinned [conic-base note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md) and [terminal path note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md). Curve normalization and quotient calculations are proved below.
 
 ## A reduced-curve estimate on the K3
 

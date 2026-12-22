@@ -103,7 +103,7 @@ $M$ 在一处只有对数，$e_M=0$。对于 $L$ 令 $h=z-1$，$\log h$ 在负�
 
 ## 有理字计算
 
-[程序](moment.py)和[有理关系证书](moment.json)从 (5)–(7) 直接、分别计算两个周期。复现用 `uv run --no-project python -B moment.py`。它复用了旧稿[平方积分算法](https://github.com/ACACIA0047/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/six-loop-square-bulk.md)的恒等式，输入改为未减去单边极点的两条密度及独立小圆项。与旧稿用有符号关系推出 $L$ 的步骤独立。
+[程序](moment.py)和[有理关系证书](moment.json)从 (5)–(7) 直接、分别计算两个周期。复现用 `uv run --no-project python -B moment.py`。它复用了旧稿[平方积分算法](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/six-loop-square-bulk.md)的恒等式，输入改为未减去单边极点的两条密度及独立小圆项。与旧稿用有符号关系推出 $L$ 的步骤独立。
 
 为便于检查，二进字 $H_w$ 现在按首字母微分，核为 $dx/x,dx/(1-x)$，$Z(w)=\operatorname{Reg}H_w(1)$。定义
 \[

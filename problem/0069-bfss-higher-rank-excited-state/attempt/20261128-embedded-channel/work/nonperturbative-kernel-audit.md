@@ -234,8 +234,8 @@ a+b-c\ge \frac{12j^4}{e^5}>0.
 
 **结算。** 新结果是 (N.15) 对 batch 108 原完整补响应列的直接下界，以及 (N.21) 对当前阻碍族的实际几何限制。没有新 SU(3) 正点态、无点谱能窗或正点谱上界。没有数值验证，没有修改主仓或旧尝试。
 
-[response]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md
-[admission]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md
-[localization]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-weak-source-localization.md
+[response]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md
+[admission]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-central-weak-admission.md
+[localization]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-weak-source-localization.md
 [ms]: https://arxiv.org/pdf/1806.07142
 [gm]: https://arxiv.org/abs/1205.7004

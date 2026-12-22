@@ -19,14 +19,14 @@ MMS 给 \(\chi_u\asymp\sum_{k\le u}(k+1)^2q(k)\)、\(q(u)\le C\chi_u/u^3\)，磁
  S^3\le C\chi_{4S}(\chi_{4S}+S J_{4S}),\qquad
  J_{4S}-J_r\le (C/r)\chi_{4S}\le C_K X/r .
 \]
-又 \(X\le CrJ_r\)，所以 \(J_{4S}\le C_KJ_r\) 且 \(\chi_{4S}\le C_K S J_r\)。这证明 (1) 第一式。该反射下界在精确临界点对全部大尺度适用。[反射定理 (1.13)](https://arxiv.org/html/2404.05700v2) · [轴向壳和与滑动红外界](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+又 \(X\le CrJ_r\)，所以 \(J_{4S}\le C_KJ_r\) 且 \(\chi_{4S}\le C_K S J_r\)。这证明 (1) 第一式。该反射下界在精确临界点对全部大尺度适用。[反射定理 (1.13)](https://arxiv.org/html/2404.05700v2) · [轴向壳和与滑动红外界](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 令 \(Y=|C(0)\cap(Q_S\setminus Q_{r-1})|\)，在原无限自由 FK 律取期望。任意四站同簇的概率至多为其自旋四点函数。Lebowitz 配对上盖逐项求和给 \(EY^3\le3(EY)|Q_S|\chi_{2S}\)。由 Hölder 及 \(EY=\chi_S-\chi_{r-1}\)，
 \[
  \pi(r)\ge P(Y>0)\ge (EY)^{3/2}/(EY^3)^{1/2}
               \ge c\sqrt{X/S^3}.
 \]
-而接线态由均匀实场比较有 \(d_S w(r)^2\ge c\chi_S/S^3\)。将首式的 \(S\) 上界分别代入便得 (1) 后两项。证明中两个边界条件各有自己的观测。[自由态环带三阶矩 (1b)](https://github.com/ACACIA0047/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-uniqueness-fk-geometry/work/one-arm.md) · [接线态实场比较 (2)](wired-arm-isotherm.md)
+而接线态由均匀实场比较有 \(d_S w(r)^2\ge c\chi_S/S^3\)。将首式的 \(S\) 上界分别代入便得 (1) 后两项。证明中两个边界条件各有自己的观测。[自由态环带三阶矩 (1b)](https://github.com/TheorySwampland/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-uniqueness-fk-geometry/work/one-arm.md) · [接线态实场比较 (2)](wired-arm-isotherm.md)
 
 ## 只用通常红外上界的显式改进
 
@@ -54,7 +54,7 @@ MMS 给 \(\chi_u\asymp\sum_{k\le u}(k+1)^2q(k)\)、\(q(u)\le C\chi_u/u^3\)，磁
  \pi(r)\ge c r^{-5/4} e^{c'E(r)},\qquad
  w(r)\ge c r^{-1}\sqrt{\log r}\, e^{c'E(r)} .                       \tag{4}
 \]
-前式用已知磁化率插值式 (11)，在 \(n=\lfloor r/4\rfloor\) 取截止 \(k=\lfloor\sqrt n\rfloor\)。其中前两项 \(n^{3/2}, n^2/J_k\) 均至少为 \(c n^{3/2}\)，第三项由 \(\chi_k/k^2\le Ce^{-c E(k)}\) 得所示增益；\(E(k)\asymp E(r)\)。对自由单臂，由 \(J_r\le C r e^{-c' E(r)}\) 与 (1) 即得，该轴和上盖只需在 \(\sqrt r\) 处分段。对接线单臂，当 \(X\ge r^{7/4}\) 时在 \(w(r)^2 X\) 的下界中保留 \(\log B_r\ge c\log r\)；当 \(X<r^{7/4}\) 时 \(w(r)\ge c r^{-7/8}\) 更强。(1)–(3) 的证明独立于此项跨单元红外输入。[伸缩对数红外估计 (6)](https://github.com/ACACIA0047/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md) · [磁化率插值式 (11)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+前式用已知磁化率插值式 (11)，在 \(n=\lfloor r/4\rfloor\) 取截止 \(k=\lfloor\sqrt n\rfloor\)。其中前两项 \(n^{3/2}, n^2/J_k\) 均至少为 \(c n^{3/2}\)，第三项由 \(\chi_k/k^2\le Ce^{-c E(k)}\) 得所示增益；\(E(k)\asymp E(r)\)。对自由单臂，由 \(J_r\le C r e^{-c' E(r)}\) 与 (1) 即得，该轴和上盖只需在 \(\sqrt r\) 处分段。对接线单臂，当 \(X\ge r^{7/4}\) 时在 \(w(r)^2 X\) 的下界中保留 \(\log B_r\ge c\log r\)；当 \(X<r^{7/4}\) 时 \(w(r)\ge c r^{-7/8}\) 更强。(1)–(3) 的证明独立于此项跨单元红外输入。[伸缩对数红外估计 (6)](https://github.com/TheorySwampland/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-lorentzian/work/stretched-infrared-bound.md) · [磁化率插值式 (11)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 
 ## 用自由态实簇读原四阶
 

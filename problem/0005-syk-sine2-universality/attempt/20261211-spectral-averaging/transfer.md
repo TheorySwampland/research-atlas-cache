@@ -17,7 +17,7 @@ $$
 \Phi_{N,p}(s)=\mathbb E\,\tau(e^{is B_N}V e^{-is B_N}V^*).
 $$
 
-This is the characteristic function of a symmetric probability measure by spectral expansion, since the monomial is Hermitian up to a scalar. The limit from the [fixed-grade calculation](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/liouvillian-limit.md) and its [first-return recursion](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/liouvillian-recursion.md) is $f(s)^p$, where $f=\widehat\mu$ with Fourier convention $\widehat\mu(s)=\int e^{isx}\mu(dx)$. It solves
+This is the characteristic function of a symmetric probability measure by spectral expansion, since the monomial is Hermitian up to a scalar. The limit from the [fixed-grade calculation](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/liouvillian-limit.md) and its [first-return recursion](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/liouvillian-recursion.md) is $f(s)^p$, where $f=\widehat\mu$ with Fourier convention $\widehat\mu(s)=\int e^{isx}\mu(dx)$. It solves
 
 $$
 f'(s)=-16\int_0^s f(s-u) f(u)^3\,du,\qquad f(0)=1 .
@@ -59,7 +59,7 @@ In particular for every $s_0>0$ one has $\sup_{|s|\ge s_0}|f(s)|<1$. The convolu
 
 ## From the resolvent equation to an absolutely continuous component
 
-For $z$ in the upper half-plane put $m(z)=\int (x-z)^{-1}\mu(dx)$ and $m_3(z)=\int (x-z)^{-1}\mu^{*3}(dx)$. By the Laplace transform of (1), as in the [earlier regularity note](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/liouvillian-regularity.md),
+For $z$ in the upper half-plane put $m(z)=\int (x-z)^{-1}\mu(dx)$ and $m_3(z)=\int (x-z)^{-1}\mu^{*3}(dx)$. By the Laplace transform of (1), as in the [earlier regularity note](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/liouvillian-regularity.md),
 
 $$
 -\frac1{m(z)}=z+16m_3(z).

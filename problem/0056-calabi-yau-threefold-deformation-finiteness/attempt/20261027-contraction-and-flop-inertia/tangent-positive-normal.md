@@ -265,8 +265,8 @@ No formal linearization of a \((1,-3)\) neighborhood, bound on the full transver
 
 ## Dependencies
 
-- The actual Hessian splitting and deformation budget: pinned [source constraint](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md).
-- The scheme-level incidence presentation, equation (21), and canonical trace restriction: pinned [trace selection](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md).
+- The actual Hessian splitting and deformation budget: pinned [source constraint](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md).
+- The scheme-level incidence presentation, equation (21), and canonical trace restriction: pinned [trace selection](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md).
 - Finite-flat Gorenstein duality: [Stacks, Lemma 49.16.1](https://stacks.math.columbia.edu/tag/0C16).
 - [Tangent conductor](tangent-conductor.md), for normalized-incidence divisibility and normalization genus.
 - [Trace integrality](tangent-trace-integrality.md), for its canonical-separation Lemma 1 and the dimension-one image modulo the actual trace algebra.

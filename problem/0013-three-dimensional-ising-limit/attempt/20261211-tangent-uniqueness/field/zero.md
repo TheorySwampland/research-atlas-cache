@@ -81,4 +81,4 @@ $$
 
 在同一列还可得 $y_j(R)/b_R\le C_{f,K}j$，这里先固定 $j$ 再令 $R$ 充分大。确实 $b_s/b_R\le C(R/s)^{5/2}$，故任取足够大的固定 $v$，在 (5) 取 $s=R(C/v)^{2/5}$ 并利用 $T_R$ 递增，得 $T_R(v b_R)\gtrsim_f v^{6/5}$。在 (3) 比较 $v b_R$ 与 $t b_R$，$v=\varepsilon t^{5/6}$，由 (4) 取足够小的固定 $\varepsilon$ 得 $N_R(t b_R)\ge c_{f,K}t$。因而任一极限的第 $j$ 个正虚零点高度在 $c_{f,K}j^{3/4}$ 与 $C_{f,K}j$ 之间。把 $b_R$ 换为题面的高斯参考窗方差规范，只需固定倍数比较。若需要非紧支的非负 Schwartz 测试，(4) 使用 $\sum f(x/R)\lesssim_f R^3$，(5) 保留内平台即可。其乘积还可先以非负紧支窗截断，再由固定格宽的绝对可和性传回。
 
-[thermo]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/thermodynamic-zero-count.md
+[thermo]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/thermodynamic-zero-count.md

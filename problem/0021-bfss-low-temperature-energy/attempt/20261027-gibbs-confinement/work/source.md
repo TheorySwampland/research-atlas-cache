@@ -2,7 +2,7 @@
 
 ## Repository boundary
 
-The authorized destination is ACACIA0047/research-atlas-cache. Its AGENTS.md and workflow/problem-attempt.md require a separate attempt under the existing problem, preservation of problem.md, and a commit containing only the attempt directory. This attempt is:
+The authorized destination is TheorySwampland/research-atlas-cache. Its AGENTS.md and workflow/problem-attempt.md require a separate attempt under the existing problem, preservation of problem.md, and a commit containing only the attempt directory. This attempt is:
 
 problem/0021-bfss-low-temperature-energy/attempt/20261027-gibbs-confinement/.
 
@@ -14,7 +14,7 @@ The cache problem was read at 6a9eb81c596a21765f20c2f2caa793f2cfb7bc7c; its cont
 
 All source paths below are read from:
 
-- Repository: ACACIA0047/bfss-matrix-model.
+- Repository: TheorySwampland/bfss-matrix-model.
 - Snapshot: 104716666422a5bb310d009b335baf713fea58a5.
 - Target: research/bfss-low-temperature-energy-2/.
 - Latest target handoff: c45a2abd2b4a6be62133d1b745aed043fb39ada8.
@@ -26,7 +26,7 @@ The target ENTRY.md, input/README.md, and actual statement input/21-bfss-low-tem
 
 The accepted finite-rank threshold-bound-state and relative-SU(2) positive-eigenvalue manuscripts are not reaudited or used to infer a thermal density of states. This batch does not need their spectral conclusions.
 
-The first batch was published as [df64c7a7de067fdbc229ef9a375953c70922e004](https://github.com/ACACIA0047/research-atlas-cache/commit/df64c7a7de067fdbc229ef9a375953c70922e004). The 2026-10-28 continuation keeps the same attempt directory and the same source snapshot. The source main ref was checked again at the start of the continuation and still pointed to the pinned snapshot.
+The first batch was published as [df64c7a7de067fdbc229ef9a375953c70922e004](https://github.com/TheorySwampland/research-atlas-cache/commit/df64c7a7de067fdbc229ef9a375953c70922e004). The 2026-10-28 continuation keeps the same attempt directory and the same source snapshot. The source main ref was checked again at the start of the continuation and still pointed to the pinned snapshot.
 
 ## Mathematical dependency
 
@@ -42,20 +42,20 @@ and the invariant Gaussian lower bound. The direct statement, hypotheses and der
 
 | Input | Exact role |
 | --- | --- |
-| [Extensive global heat](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md), equations (2), (14)–(17) | Extensive upper trace, Gaussian lower trial, prior ordered boundedness |
-| [Global angular heat](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/global-angular-heat.md), equation (8) | Prior inverse-mass radius for variational near-maximizers |
-| [Old radial core reduction](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/radial-core-reduction.md), equations (1)–(4), (18b)–(24) | Existing fixed-mass actual tail, entropy–IMS wall reduction, relative entropy and energy transfer |
-| [Adjacent rank charge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-charge.md), equations (9)–(11), (20)–(22) | Reused localization mechanism and remaining charged-rank limitation |
-| [Radial Gibbs localization](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/radial-gibbs-localization.md) | Prior interval-mixture comparison; not confused with one finite-radius wall |
-| [Radius moment Gibbs transfer](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/radius-moment-gibbs-transfer.md) | Prior polynomial response control; moving domains cannot be differentiated as fixed domains |
-| [Adjacent rank Gram](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-gram.md), equations (20)–(25) | Existing extensive fermion kernel, extended here to a localized trial |
-| [Planar variational route](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/planar-variational-route.md) | Existing total-occupation Galerkin pressure approximation |
-| [Balanced supercharge split](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/balanced-supercharge-split.md), equations (1)–(3) | Original supercharge normalization for the new exact extreme-species compression |
-| [Projected external supercharge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/projected-external-supercharge.md), equation (12) | One-particle Yukawa Hilbert–Schmidt normalization; the partial-color contraction and extreme-sector CAR bound are derived here |
-| [Bosonic heat bound](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/bosonic-heat-bound.md), equations (2), (6), (9) | Prior trace-norm form estimate, exact Weyl normalization, and already-implied existential extensive bosonic gap |
-| [Dilute block](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/dilute-block.md), equations (1)–(4) and its trial construction | Positive ordered pressure lower bound, used only for the actual low-temperature extreme-sector Gibbs probability |
-| [Scalar mass Laplace](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/scalar-mass-laplace.md), equations (13)–(14) | Exact finite-rank mass response and Duhamel covariance; the actual measured-variance comparison is proved in the new note |
-| [Singlet rank continuity](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md), equation (20) | Existing one-sided full-singlet relative-rank pressure modulus; not mistaken for full-sequence uniqueness |
+| [Extensive global heat](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md), equations (2), (14)–(17) | Extensive upper trace, Gaussian lower trial, prior ordered boundedness |
+| [Global angular heat](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/global-angular-heat.md), equation (8) | Prior inverse-mass radius for variational near-maximizers |
+| [Old radial core reduction](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/radial-core-reduction.md), equations (1)–(4), (18b)–(24) | Existing fixed-mass actual tail, entropy–IMS wall reduction, relative entropy and energy transfer |
+| [Adjacent rank charge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-charge.md), equations (9)–(11), (20)–(22) | Reused localization mechanism and remaining charged-rank limitation |
+| [Radial Gibbs localization](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/radial-gibbs-localization.md) | Prior interval-mixture comparison; not confused with one finite-radius wall |
+| [Radius moment Gibbs transfer](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/radius-moment-gibbs-transfer.md) | Prior polynomial response control; moving domains cannot be differentiated as fixed domains |
+| [Adjacent rank Gram](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/adjacent-rank-gram.md), equations (20)–(25) | Existing extensive fermion kernel, extended here to a localized trial |
+| [Planar variational route](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/planar-variational-route.md) | Existing total-occupation Galerkin pressure approximation |
+| [Balanced supercharge split](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/balanced-supercharge-split.md), equations (1)–(3) | Original supercharge normalization for the new exact extreme-species compression |
+| [Projected external supercharge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/projected-external-supercharge.md), equation (12) | One-particle Yukawa Hilbert–Schmidt normalization; the partial-color contraction and extreme-sector CAR bound are derived here |
+| [Bosonic heat bound](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/bosonic-heat-bound.md), equations (2), (6), (9) | Prior trace-norm form estimate, exact Weyl normalization, and already-implied existential extensive bosonic gap |
+| [Dilute block](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/dilute-block.md), equations (1)–(4) and its trial construction | Positive ordered pressure lower bound, used only for the actual low-temperature extreme-sector Gibbs probability |
+| [Scalar mass Laplace](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/scalar-mass-laplace.md), equations (13)–(14) | Exact finite-rank mass response and Duhamel covariance; the actual measured-variance comparison is proved in the new note |
+| [Singlet rank continuity](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md), equation (20) | Existing one-sided full-singlet relative-rank pressure modulus; not mistaken for full-sequence uniqueness |
 
 Additional route assessment read the source's exact radial-angular variational reduction, quantum-array obstruction and rank-mass scaling record. No entry-exchangeability or independent-block factorization is assumed.
 

@@ -63,4 +63,4 @@ $$
 $$
 在零场下只需两份独立的 Wick 和。加权协方差核分别记作 $C_X,C_Y$，例如 $C_X(z,w)=\sqrt{b(z)b(w)} E X_a(z)X_a(w)$。每个偶环的绝对贡献由相应 Hilbert–Schmidt 范数之积上盖。再用 Hölder 可对每层作固定外场倾斜。
 
-[dup]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/signed-source-extremum.md
+[dup]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/signed-source-extremum.md

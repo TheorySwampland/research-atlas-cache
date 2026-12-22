@@ -57,7 +57,7 @@ This is an upper bound on the actual signed integral, with a specified improveme
 
 ## Inherited full-source input
 
-Write \(r=19/20\). The source's [uniform first-mode separation](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-uniform-first-mode-ray-and-pressure-57.md) and [complete bath estimate](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-full-bath-pressure-strip-57.md) give
+Write \(r=19/20\). The source's [uniform first-mode separation](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-uniform-first-mode-ray-and-pressure-57.md) and [complete bath estimate](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-full-bath-pressure-strip-57.md) give
 \[
 |f_1|<57,\qquad |b_1|>1/20\quad(\omega\in\mathcal K),
 \]
@@ -67,7 +67,7 @@ Write \(r=19/20\). The source's [uniform first-mode separation](https://github.c
 \]
 These are bounds for the correlated original source with all four physical phases free. This note uses their proved inequalities, not sampled phase data.
 
-The existing [admissible signed cycle](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-adaptive-signed-cycle-58.md), equations (16)--(26), supplies
+The existing [admissible signed cycle](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/one-nome-adaptive-signed-cycle-58.md), equations (16)--(26), supplies
 \[
 |\mathcal I_N|\le|\mathcal C|^{-1}
 \exp\{N^2[\sup_\rho(E-\epsilon L)+\epsilon^2C(\epsilon)]

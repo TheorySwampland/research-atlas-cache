@@ -11,7 +11,7 @@ $$
                        \qquad (G\in\mathcal I_E).
           \qquad}                                                  \tag{1}
 $$
-则完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 成立。反之 C 成立时残差为零。若用磁荷稿末尾列举的三类测试代替全部 $\mathcal I_E$，仍然充分。
+则完整 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 成立。反之 C 成立时残差为零。若用磁荷稿末尾列举的三类测试代替全部 $\mathcal I_E$，仍然充分。
 
 尤其一种充分条件是每个非负 $f$ 的 $V(f)$ 都是递增原格面函数的弱二次极限，可取随格距扩大的支持。这里弱极限的含义是二次范数有界，在全部有界连续面柱测试上配对收敛。此时取 $\epsilon_0=1$，对 $G$ 的强逼近用给定 $D$ 的格上 FKG，两侧再用[严格磁荷 (1)](charge.md)证明里的强收敛即得 (1)。任一组非负面窗的递增柱函数的二次闭包条件也充分。单独知道 $E[V(f)G]\ge0$ 没有减去 $P_D$ 的项，因而不够。
 

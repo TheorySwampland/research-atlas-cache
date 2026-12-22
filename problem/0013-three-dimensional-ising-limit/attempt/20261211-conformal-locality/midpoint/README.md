@@ -1,6 +1,6 @@
 # 磁权平均的中点检验
 
-本支研究固定三维最近邻临界零场自由态的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)。采用[主端](../ATTEMPT.md)所列同题工作稿为候选输入，不预设尺度律。
+本支研究固定三维最近邻临界零场自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)。采用[主端](../ATTEMPT.md)所列同题工作稿为候选输入，不预设尺度律。
 
 * [符号和极限](check.md)复算[真面公式](../light/plane.md)和[磁权公式](../light/magnet.md)的局部步骤。
 * 目标是在磁权概率下给出线段缺陷的反向限制。仍需区分支撑上的单条尺度律、全部轨道和全格距唯一性。

@@ -117,7 +117,7 @@ This includes the full bad-region indicator, because $Z_n\ge\mathbf1_{\{g_n<\Gam
 
 ## The actual curvature multiplier
 
-The source [physical hard-current identity](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) retains
+The source [physical hard-current identity](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) retains
 
 $$
 M_{n,\alpha}^2=V_{{\rm bos},n}I,
@@ -166,7 +166,7 @@ The global form bound defines this pairing by closure even when the full unweigh
 
 ## Complete hard coefficient and source
 
-Use the original compact soft projection $P_a=P_{n_a,\tau_a}$ and hard complement $C_a=1-P_a$ of the pinned [hard-energy theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). Keep the unchanged forced canonical coefficient
+Use the original compact soft projection $P_a=P_{n_a,\tau_a}$ and hard complement $C_a=1-P_a$ of the pinned [hard-energy theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). Keep the unchanged forced canonical coefficient
 
 $$
 T_\alpha\eta=q\eta\Gamma_\alpha+e_\alpha,

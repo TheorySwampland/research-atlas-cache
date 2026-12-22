@@ -1,6 +1,6 @@
 # 非对易角判据的读法
 
-本端 Lacia。这里汇总本目录对 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的几份候选推导。各稿的上游条件照其正文。本目录尚未从实际网无条件消去泄漏，也未由此完成 C。
+本端 Lacia。这里汇总本目录对 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的几份候选推导。各稿的上游条件照其正文。本目录尚未从实际网无条件消去泄漏，也未由此完成 C。
 
 ## 实际切线与固定二位置权重
 

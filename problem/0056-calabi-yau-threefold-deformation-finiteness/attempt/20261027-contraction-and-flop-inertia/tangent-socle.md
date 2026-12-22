@@ -290,8 +290,8 @@ No assertion is made that every Fourier–Mukai partner is described by this act
 
 ## Reference
 
-[source]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
-[trace]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
+[source]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
+[trace]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
 [duality]: https://stacks.math.columbia.edu/tag/0A7U
 
 The new proofs use the pinned actual-kernel structure, canonical-module duality, Riemann–Roch, finite-flat duality, and the explicitly checked ordinary formal neighborhood. The Stein and polarization implications refer to the proof notes in this same attempt. No universal Chern bound or unpublished boundedness statement is invoked.

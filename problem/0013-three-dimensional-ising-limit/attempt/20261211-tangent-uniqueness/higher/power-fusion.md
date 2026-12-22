@@ -137,7 +137,7 @@ $$
                    \le t(A)t(A\cup\{a,b\}).                         \tag{6}
 $$
 
-在同一分量内把 $A$ 换到第二色再放掉事件即可；这也可从[标号分量的换源式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/source-strand-occupation.md)直接得到。设 $A'=A\cup\{a,b\}, B'=B\cup\{c,d\}$，则
+在同一分量内把 $A$ 换到第二色再放掉事件即可；这也可从[标号分量的换源式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/source-strand-occupation.md)直接得到。设 $A'=A\cup\{a,b\}, B'=B\cup\{c,d\}$，则
 
 $$
  g(a,b)g(c,d)\Pr(\mathrm{sep},\,A\subset K,\,B\subset L)

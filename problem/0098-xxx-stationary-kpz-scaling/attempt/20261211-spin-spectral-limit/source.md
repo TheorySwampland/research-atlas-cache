@@ -21,7 +21,7 @@ $$
 ## 本机记录
 
 * [登记和复核](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/xxx-98) 的 status.toml 仅登记题名、类别、编号。review.md 中 11 月 2 日和 16 日的评估分别截止 7b7fd2f 和 ffb75ec，均未作独立数学复核。已读旧单元入口、交接和报告有关段落，以及 [前次尝试](../20261030-current-spectrum/ATTEMPT.md) 的状态。该尝试在旧单元中固定于 e2eebb6，现目录后续的 f6d78d1 是仓名替换。
-* [旧单元](https://github.com/ACACIA0047/xxx-spin-chain/tree/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling) 最后提交 ab41c25，晚于第二次评估。其输运候选界以 $M_2(t)=\sum x^2F_x(t)$ 记为 $ct^{5/7}(\log t)^{-1/4}\le M_2(t)\le Ct^{12/7}$，在 $[T,2T]$ 取平均下界为 $cT^{8/7}(\log T)^{-1/7}$。大于 $t^{6/7}$ 的尺度冻结。引用这些结论时保留候选状态，使用的关键输入另核验。半经典方案缺物理时钟与大辅助自旋比较及所选经典流的轮廓。Sakai 方案依赖外部有限温度表示和端点识别，末批给出原一阶指数增长与跨阶抵消，固定阶绝对估计无法外推到临界极限。
+* [旧单元](https://github.com/TheorySwampland/xxx-spin-chain/tree/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling) 最后提交 ab41c25，晚于第二次评估。其输运候选界以 $M_2(t)=\sum x^2F_x(t)$ 记为 $ct^{5/7}(\log t)^{-1/4}\le M_2(t)\le Ct^{12/7}$，在 $[T,2T]$ 取平均下界为 $cT^{8/7}(\log T)^{-1/7}$。大于 $t^{6/7}$ 的尺度冻结。引用这些结论时保留候选状态，使用的关键输入另核验。半经典方案缺物理时钟与大辅助自旋比较及所选经典流的轮廓。Sakai 方案依赖外部有限温度表示和端点识别，末批给出原一阶指数增长与跨阶抵消，固定阶绝对估计无法外推到临界极限。
 * research-task 的 task/research-swarm/atlas/STATUS.state.md 登记 t14y（atlas-98）。task/research-swarm/lean/screen/lattice.md 在开题数分钟内可用，读取时 SHA-256 为 9d02d83324c3eabb87f26bd5c5d3d008352cf360c011890b6dfd77342739068e。其 XXX 条和 task/research-swarm/lean/review/partial-lattice.md 均未报告完整覆盖。
 
 ## 新文献及可复用范围

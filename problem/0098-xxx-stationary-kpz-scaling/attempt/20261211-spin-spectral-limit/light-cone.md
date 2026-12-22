@@ -257,6 +257,6 @@ $I_L(t)-I_0(t)=(I-\alpha_t)\sum_{j=1}^L 2S^z_j$，区间源的生成元像为 $2
 
 在 $|L|\asymp T_*^{2/3}$ 上，(15) 只强制 $T_*^{1/3}$ 量级，精确轮廓所对应的差流方差量级为 $T_*^{2/3}$。没有从上述结论推断空间二阶矩的幂次。
 
-[time]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-time-law.md
-[prior]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/finite-momentum-slow-gauge.md
-[separation]: https://github.com/ACACIA0047/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/separation-current-bound.md
+[time]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/boundary-spin-time-law.md
+[prior]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/finite-momentum-slow-gauge.md
+[separation]: https://github.com/TheorySwampland/xxx-spin-chain/blob/ab41c25f91c1c3522ef7be2568fd4ddf98aee507/research/xxx-stationary-kpz-scaling/work/separation-current-bound.md

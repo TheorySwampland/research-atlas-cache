@@ -20,7 +20,7 @@
 
 ## 所需的本原分量
 
-由[模二轨道定理](orbifold-local.md)，当 Sylow 二子群循环时所有混合标签的模二贡献消失。对纯二子群按阶数归纳。种子及阶二、四的偶性已经由[格对合定理](klein-residue.md)及[先前四阶定理](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/even-charge-orbit.md#completion-of-the-order-four-lattice-case)给出。
+由[模二轨道定理](orbifold-local.md)，当 Sylow 二子群循环时所有混合标签的模二贡献消失。对纯二子群按阶数归纳。种子及阶二、四的偶性已经由[格对合定理](klein-residue.md)及[先前四阶定理](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/even-charge-orbit.md#completion-of-the-order-four-lattice-case)给出。
 
 设 $N\ge8$，内共轭使 $g$ 保持 Heisenberg 空间，诱导 $\nu$。若 $g^{N/2}$ 是内自同构，先作此对合的 orbifold 得新格。相对于原不动代数该格的支撑是 $(N/2)\mathbb Z/N\oplus 2\mathbb Z/N$，与原磁荷轴的交给出新格的循环 $N/2$ 阶不动代数，所以由归纳完成。特别处理了格作用阶小于 $N$ 的情形。
 

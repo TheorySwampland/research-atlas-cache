@@ -156,5 +156,5 @@ $$
 $$
 This is ordinary Hilbert–Schmidt Cauchy–Schwarz after moving the two polar factors to the same side, and $\alpha(Z)=\pm Z$ only changes a sign. Decompose mixed states into parity and character before using it. Hence $\beta_0\le0$, the neutral minimum can be approached by positive amplitudes, and $\beta_k\ge\beta_0$. In particular for any tangent sequence without a prescribed character the negative of its positive diagonal cannot be below $\beta_0$. Equations (10), (12) and (13) supply exactly the finite polar test and the uniform band comparison used in [the packet argument](mass-packet.md).
 
-[rational]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/bulk-mass-bound.md
-[electric]: https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/electric-mass-response.md
+[rational]: https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/bulk-mass-bound.md
+[electric]: https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/electric-mass-response.md

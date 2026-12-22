@@ -1,15 +1,15 @@
 # Contracted pair return on the physical vacuum deck
 
-Author derivation, continuation batch 2, from the read-only source `ACACIA0047/lin-pei-divisibility` at `adaae4f7dae63e75d0921576afbdae399a83a47b`. The universal Lin–Pei proposition remains open. This note derives an actual finite neutral-state reconstruction for the contracted pair modes in the complete physical-vacuum return of `F_h-X_h`. It then retains the complete four-field coefficient tensor in a reachable/observable pairing. No unitarity, positive pairing, new charge-two lattice, or extra original coevaluation is assumed.
+Author derivation, continuation batch 2, from the read-only source `TheorySwampland/lin-pei-divisibility` at `adaae4f7dae63e75d0921576afbdae399a83a47b`. The universal Lin–Pei proposition remains open. This note derives an actual finite neutral-state reconstruction for the contracted pair modes in the complete physical-vacuum return of `F_h-X_h`. It then retains the complete four-field coefficient tensor in a reachable/observable pairing. No unitarity, positive pairing, new charge-two lattice, or extra original coevaluation is assumed.
 
 ## Original input
 
 Use exactly the actual magnetic VOA, physical deck convention, canonical seed order, and top coevaluation of the source notes
 
-- [charged-vacuum-complete-source.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-vacuum-complete-source.md);
-- [charged-vacuum-mode-carrier.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-vacuum-mode-carrier.md);
-- [charged-fractional-circle-return.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-fractional-circle-return.md);
-- [charged-neutral-source-reconstruction.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-neutral-source-reconstruction.md).
+- [charged-vacuum-complete-source.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-vacuum-complete-source.md);
+- [charged-vacuum-mode-carrier.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-vacuum-mode-carrier.md);
+- [charged-fractional-circle-return.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-fractional-circle-return.md);
+- [charged-neutral-source-reconstruction.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-neutral-source-reconstruction.md).
 
 Put
 
@@ -370,7 +370,7 @@ The third continuation batch makes the complete weight-two state explicit in [Ca
 
 The pinned source directory is
 
-<https://github.com/ACACIA0047/lin-pei-divisibility/tree/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work>.
+<https://github.com/TheorySwampland/lin-pei-divisibility/tree/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work>.
 
 The endpoint and mode-grid data are from `charged-fractional-circle-return.md` and `charged-vacuum-complete-source.md`; the original complete alternating compiler and `22h+1` window are from `charged-vacuum-mode-carrier.md`; the ordinary neutral transpose and integral canonical module action are from `charged-neutral-source-reconstruction.md`, equations (1)–(3). The new formulas (8), (12)–(13), (17)–(19), and the retained source criterion (26)–(28) are derived above. No numerical family scan was used.
 

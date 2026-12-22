@@ -1,6 +1,6 @@
 # 实背景可调的有号虚窗
 
-* **目标**　Owner 指定的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定零场、单位耦合、最近邻、精确临界、三维无限体积自由态。
+* **目标**　Owner 指定的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定零场、单位耦合、最近邻、精确临界、三维无限体积自由态。
 * **路线**　Lacia 在 [正窗无零域](../tube.md)、[混号比较](../signed.md) 的输入上研究实倾斜任选时的有号虚窗首根，以及稀疏短距替换中能保留的磁荷梯度信息。
 * **状态**　探索中，C 待证。
 * **一句话结论**　若 C 失败，在所引候选前提下，同一张稀疏正场表膨胀并任意减弱后，屏蔽仍可能按非对角二点能量大幅加强。尚缺相反的统一上盖。

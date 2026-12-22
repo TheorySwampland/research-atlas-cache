@@ -1,6 +1,6 @@
 # 弱密度下只读一枚旋向和首个负偶矩
 
-ising-04，Lacia。2026-12-12 UTC。接[第四批](FOURTH.md)。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下为条件数学稿，**C 待证**。
+ising-04，Lacia。2026-12-12 UTC。接[第四批](FOURTH.md)。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下为条件数学稿，**C 待证**。
 
 * [固定虚角 (1)–(5)](rare.md) 使用原格半径 $R\le S$，$H=\lceil e^S\rceil$，$c_H$ 是原高斯体概率窗的格标准差。按[键镜表](plane.md)只在半格内加正星。取 $N c_H\to\xi>0$，只看有星位置全部取正旋向的一枚交叉系数。乘回 $2^{|I|}$ 后，沿任一联合极限得到面场 $T=X_\Sigma(\mathbf1_{(0,1)^2})$ 的特征函数在 $\xi c_\beta a_0 d_f$ 处的值，其中 $d_f=L_{Z_1}(f)-L_{Z_2}(f)$。对每枚固定枚举模板和正有理 $\xi$，若该系数归一后的下极限非负，则得到完整 C。可限 $S\ge R^2$。该旋向精确等价于撤去指定跨镜键、在两端施加固定相反纯虚场，须保留 (3) 的分母。
 * [负谱起点 (1)–(11)](edge.md) 在无星位置补独立公平号，读全标号和。令 $\mu=Nc_H^2\to0$，$Nc_H\to\infty$，$r$ 为上项极限函数作为 $\xi$ 的函数的第一正根。若 $d_f\ne0$，则原格有号表的负部质量 $B_N$ 及首个负偶矩阶数 $2k_-$ 满足 $\mu\log B_N\to-r^2/2$ 和 $2\mu k_-\to r^2$。密度与两条格距同时取限，不要求切线收敛速度。$N c_H$ 有限时见该稿 (2)，临界边界不判端点。只有先取固定密度极限时才使用 (10) 的前因子和 (11) 的取整修正。

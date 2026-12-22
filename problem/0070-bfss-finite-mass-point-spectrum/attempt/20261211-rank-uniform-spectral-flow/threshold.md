@@ -47,7 +47,7 @@ $C_\epsilon$ 与秩无关。把全部真分拆一起考虑时，首项的常数�
 
 * [Qi，arXiv:2611.31649v1，附录 A.1–A.3](https://arxiv.org/html/2611.31649v1#A1) 的有限秩切片、快真空及 $H$ 的局部形式估计。下文明确写出所用的不等式。这里不需要对波算子求导，也不需把散射坐标半径与物理半径等同。
 * [OpenAI，阈值稿，固定版本 `231fff3d`](https://github.com/openai/math/tree/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/The-unique-threshold-bound-state-of-the-SU-N-BFSS-model-September-24-2026/build/manuscript/sections) 第 2 节的超荷代数和域。只在趋零的论证中用第 5、6 节的修正检验提升、真分层轮廓、碰撞去除与中间尺度估计，采用其低秩假设在各有限秩成立的论文结论。以上三节的源码已与旧单元的 `adc7f124` 副本逐篇对过 SHA-256，相同。本文未独立认证这些论文。
-* [旧单元](https://github.com/ACACIA0047/bfss-matrix-model/tree/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work) 的 `physical-virial-domain.md`、`stopped-wavelength-escape.md`、`physical-charge-form-envelope.md`、`fixed-rank-curvature-induction.md` 已有弱形式、波长逃逸、形式包络及固定秩点谱间隙的推导。下文复用这些思路，用上述论文局部估计给出所需的单层证明，不把旧稿的全低能区压缩或跨秩常数当作前提。本文的相对窄窗结论只涉及收缩到单个能量的谱窗。
+* [旧单元](https://github.com/TheorySwampland/bfss-matrix-model/tree/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work) 的 `physical-virial-domain.md`、`stopped-wavelength-escape.md`、`physical-charge-form-envelope.md`、`fixed-rank-curvature-induction.md` 已有弱形式、波长逃逸、形式包络及固定秩点谱间隙的推导。下文复用这些思路，用上述论文局部估计给出所需的单层证明，不把旧稿的全低能区压缩或跨秩常数当作前提。本文的相对窄窗结论只涉及收缩到单个能量的谱窗。
 
 ## 普通膨胀的定义域
 

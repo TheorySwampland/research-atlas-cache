@@ -127,7 +127,7 @@ $$
 
 因此 (1) 的分子也可用 $E-\tau_{\lambda,\chi}$ 或 $E-e_{\lambda,\chi}$。对任一固定 $\gamma<\gamma_*$，所有充分大的第三行均有 $E>e_{\lambda,\chi}+\gamma n^{2/3}$。特别地，从 $e_{\lambda,\chi}$ 到 $e_{\lambda,\chi}+\gamma n^{2/3}$ 的闭区间已经位于该扇区本质谱中，同时没有本征向量。证明 (1) 本身不需要这个输入。这里的本质谱底指扇区限制，与全物理空间的零阈值分开。
 
-对精确正 superspin，若有这一类型的本征向量，将它分解到普通旋转类型。至少一项非零，且标签仅差固定 Clifford 权。由 (1) 和[角动量 (1)](angular.md)，$F_*$ 的变动是 $O(\Omega)=o(n^{2/3})$。故相同首项下界适用于该 superspin 的三荷函数。若再采用[旧稿的 superspin 阈值上界 (4)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/full-anisotropic-su2-remainder.md)，也得到相对于其阈值的版本。没有把不与 superspin 对易的空间截断施加于精确 superspin 投影。
+对精确正 superspin，若有这一类型的本征向量，将它分解到普通旋转类型。至少一项非零，且标签仅差固定 Clifford 权。由 (1) 和[角动量 (1)](angular.md)，$F_*$ 的变动是 $O(\Omega)=o(n^{2/3})$。故相同首项下界适用于该 superspin 的三荷函数。若再采用[旧稿的 superspin 阈值上界 (4)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/full-anisotropic-su2-remainder.md)，也得到相对于其阈值的版本。没有把不与 superspin 对易的空间截断施加于精确 superspin 投影。
 
 ## 未决情形
 

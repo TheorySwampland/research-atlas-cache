@@ -25,4 +25,4 @@ $$
 $$
 对每个加密窗成立。被积核有界，故两对角几乎处处相等。对可数个 $v$ 取交，再用有限维特征函数的连续性推广到所有实组合。因为 $K_x(v,v)=E_x e^{i(A-B)(v)}$，这就唯一确定了几乎处处 $x$ 的整张可数差表律。特别是逐站核和路径核的不同子列构造给出同一差表律。没有用到 $M(v)\ne0$。
 
-此处只得到差表的唯一性。两层联合律、隐藏条件律和不同切线之间的对应均尚未由此确定。要用于 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，仍需原格不同格距之间的选择或比较。同一切线的恒等式没有给出这一步。
+此处只得到差表的唯一性。两层联合律、隐藏条件律和不同切线之间的对应均尚未由此确定。要用于 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，仍需原格不同格距之间的选择或比较。同一切线的恒等式没有给出这一步。

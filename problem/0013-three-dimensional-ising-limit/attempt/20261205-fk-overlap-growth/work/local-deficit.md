@@ -36,7 +36,7 @@
 
 在全盒中，每个 \(U\) 只降它选中的 \(e\)。对跨越两个 \(U\) 的边，递减的 \(w_D\) 保证修改律的单键条件开率至多为原开率。在外部构形相同处已得到每个更新块的随机比较，若上方外部边更多，上方 FK 的条件律只会增大。对各 \(E(U)\) 与跨块单键循环作热浴耦合，两个有限正权模型均收敛至各自的平稳律。于是 \(\nu_D\) 被这张每块只降一键的 FK 图支配。
 
-**把稀疏降温摊给全格。** 对自由盒上任何增加事件 \(A\)，记 \(T_f=\partial_{J_f}\phi(A)\)。在全部 \(J_f\in[\beta/2,\beta]\) 时，同一单位方圈上两枚键满足 \(T_f\le C_\beta T_g\)，包括靠自由边界的方圈。理由是 \(T_f=2\operatorname{Cov}(\mathbf1_A,\omega_f)/p_f\)。条件于 \(f\) 的两种开关，在单个方圈执行上段的热浴，得到该圈两键的协方差有统一正下界。这里仅须关闭从圈顶点通到圈外的边并打开其余两条圈边，操作次数由格度统一界住。对 \(g\) 与 \(\mathbf1_A\) 用 (3)，即得逐键导数比较。[仓内方圈热浴比较](https://github.com/ACACIA0047/ising-model-cache/blob/c1792301f716b5ae8e7aa6ca840a9b417b00c916/research/critical-3d-ising-yang-mills-transfer/work/perforated-interface.md) · [Bezuidenhout–Grimmett–Kesten 的严格比较](https://www.statslab.cam.ac.uk/~grg/papers/potts.pdf#page=2)
+**把稀疏降温摊给全格。** 对自由盒上任何增加事件 \(A\)，记 \(T_f=\partial_{J_f}\phi(A)\)。在全部 \(J_f\in[\beta/2,\beta]\) 时，同一单位方圈上两枚键满足 \(T_f\le C_\beta T_g\)，包括靠自由边界的方圈。理由是 \(T_f=2\operatorname{Cov}(\mathbf1_A,\omega_f)/p_f\)。条件于 \(f\) 的两种开关，在单个方圈执行上段的热浴，得到该圈两键的协方差有统一正下界。这里仅须关闭从圈顶点通到圈外的边并打开其余两条圈边，操作次数由格度统一界住。对 \(g\) 与 \(\mathbf1_A\) 用 (3)，即得逐键导数比较。[仓内方圈热浴比较](https://github.com/TheorySwampland/ising-model-cache/blob/c1792301f716b5ae8e7aa6ca840a9b417b00c916/research/critical-3d-ising-yang-mills-transfer/work/perforated-interface.md) · [Bezuidenhout–Grimmett–Kesten 的严格比较](https://www.statslab.cam.ac.uk/~grg/papers/potts.pdf#page=2)
 
 每条物理边到所选降温键集 \(I\) 都有长度 \(O(m)\) 的方圈链留在自由盒内。例如沿坐标逐步移动一条边，共线的相邻边经一条横向键过渡。可将每条边指派给邻近块中一枚降温键，每个像的原像至多 \(O(m^3)\)。迭代得到 \(\sum_{f\notin I}T_f\le C_m\sum_{e\in I}T_e\)。从 \(J_e=\beta-\delta\mathbf1_I(e)\) 线性走到全部 \(J_e=\beta-\epsilon\)，取 \(0<\epsilon\le\delta/(1+C_m)\)。任一增加事件沿途的导数非负，故得 (2)。
 

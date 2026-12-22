@@ -8,11 +8,11 @@ The returned Hamiltonian residual has two inverse radius powers, while the full 
 
 The main estimates below are stated for each actual frame, with their finite constants displayed. A separate appendix explains a fixed-rank, fixed-point-state limit under a cofinal enlargement of all frame floors. That limit is not uniform on a whole physical band or in the rank, and may be carried entirely by the retained root core.
 
-All primary inputs remain pinned to [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The immediate cache predecessor is [65343d3ff74e0164d19970fbb393606feec16058](https://github.com/ACACIA0047/research-atlas-cache/tree/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source), specifically its [weighted canonical Gram theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source/work/weighted-canonical-gram.md).
+All primary inputs remain pinned to [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The immediate cache predecessor is [65343d3ff74e0164d19970fbb393606feec16058](https://github.com/TheorySwampland/research-atlas-cache/tree/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source), specifically its [weighted canonical Gram theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/65343d3ff74e0164d19970fbb393606feec16058/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-polarized-current-smooth-source/work/weighted-canonical-gram.md).
 
 ## 1. The actual map and the smooth buffer identities
 
-Use the full-root weighted module of the pinned [physical range theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-physical-range-current.md). Write
+Use the full-root weighted module of the pinned [physical range theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-physical-range-current.md). Write
 
 $$
 Q_\alpha^2=H_0,\qquad T_\alpha^2=H_1,\qquad
@@ -235,7 +235,7 @@ The dependence of $\mathcal C_{H,\alpha}$ on the actual rank, filters, and frame
 
 The following lemma applies to the original physical realization and to the complete canonical product realization.
 
-Let $H=T^2\ge0$, let $Y$ be its complete radial Clifford primitive, and let $M$ be the original signed quadratic charge multiplier. The pinned [compact-soft Ward calculation](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md) gives on the compact physical core
+Let $H=T^2\ge0$, let $Y$ be its complete radial Clifford primitive, and let $M$ be the original signed quadratic charge multiplier. The pinned [compact-soft Ward calculation](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md) gives on the compact physical core
 
 $$
 C:=i[H,Y]=T-3M.
@@ -471,7 +471,7 @@ The new statement is a full Hamiltonian-current transfer for this particular sca
 
 ## 6. The actual noncommuting hard projections remain available
 
-Let $C_a=I-P_{n_a,\tau_a}$ be the original ordinary compact-response hard projections, and let $\mathcal M_{{\rm hard},\alpha}$ be the actual graded sum of $C_aM_{a,\alpha}C_a$. The pinned [soft-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md) supplies bounded operators $\mathcal J_{\tau,\alpha}$ and $\mathcal L_{\tau,\alpha}$ in the exact form identity
+Let $C_a=I-P_{n_a,\tau_a}$ be the original ordinary compact-response hard projections, and let $\mathcal M_{{\rm hard},\alpha}$ be the actual graded sum of $C_aM_{a,\alpha}C_a$. The pinned [soft-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md) supplies bounded operators $\mathcal J_{\tau,\alpha}$ and $\mathcal L_{\tau,\alpha}$ in the exact form identity
 
 $$
 3(M_{1,\alpha}-\mathcal M_{{\rm hard},\alpha})
@@ -528,7 +528,7 @@ This section concerns one fixed rank $N$ and one fixed normalized exact physical
 
 Choose a cofinal family of the actual full-core constructions, with all original fixed-radius child floors enlarged together to $R$, and with their existing smooth stop and split profiles retained. If an auxiliary proof neck is used, enlarge it as prescribed by the source while keeping its standard fixed profile. The distinct output patterns can be zero-padded into one canonical direct sum; their physical product spaces remain distinct. Denote by $\iota$ the existing all-stopped root-core row.
 
-The source's primary radial pair is the identity on $|X|\le R$. Its [universal activity pair, equations (19)--(21)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-refined-transport.md#a-universal-auxiliary-output-refinement) has active support only when
+The source's primary radial pair is the identity on $|X|\le R$. Its [universal activity pair, equations (19)--(21)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-refined-transport.md#a-universal-auxiliary-output-refinement) has active support only when
 $r\ge\varepsilon_N\Omega$, with a fixed $\varepsilon_N>0$. Thus, for a fixed $c_N>0$ such as $\varepsilon_N/2$,
 
 $$
@@ -539,7 +539,7 @@ $$
 
 This equality uses the actual retained stop row. It does not discard the root core.
 
-Only unweighted local estimates are needed for the following limit. The original [common-frame all-form estimates](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/common-frame-connection.md), with their decreasing $R^{-3/2}$ and $R^{-1}$ charge errors and $R^{-1}$ norm-loss coefficient, give at fixed rank, after the finite actual composition,
+Only unweighted local estimates are needed for the following limit. The original [common-frame all-form estimates](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/common-frame-connection.md), with their decreasing $R^{-3/2}$ and $R^{-1}$ charge errors and $R^{-1}$ norm-loss coefficient, give at fixed rank, after the finite actual composition,
 
 $$
 \begin{aligned}

@@ -31,7 +31,7 @@ D_a=\operatorname{im}m_{\mathcal S}^*\subset\ker C_K.
 \]
 
 These maps and their correlation are those of the
-[original auxiliary-pencil proof](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
+[original auxiliary-pencil proof](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
 The preceding response-nine closure gives
 $\dim(S_2\mathcal S)\ge4$. Thus when $c(K)=8$,
 
@@ -108,9 +108,9 @@ S(-s-1)\otimes\operatorname{Sym}^{2s+b+2}H
 All symplectic factors and determinant twists are retained; the
 one-dimensional twists are suppressed only from this display.
 The presentation and graded pairing are the actual ones in
-[spin-body-decomposition.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
+[spin-body-decomposition.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
 and
-[spin-body-tor.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md).
+[spin-body-tor.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-tor.md).
 
 The critical coefficient belongs to the positive ideal only if
 $n-1\ge1$. Thus throughout this application $n\ge2$.
@@ -239,7 +239,7 @@ source $S_0$, and target $S_2/\mathcal H_2$, both multiplicity
 dimension one. The actual multiplication pairing makes its
 compound exactly the trace (4.1), up to a fixed nonzero scalar.
 The original
-[bare-channel anisotropy theorem, equations (1)--(2) and (13)](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-anisotropy.md)
+[bare-channel anisotropy theorem, equations (1)--(2) and (13)](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-anisotropy.md)
 proves this operator generically invertible for every odd $q\ge7$.
 
 Consequently, on that inherited actual-net open,

@@ -23,7 +23,7 @@ Use the canonical anchored-density Hilbert space of the reference and write
 \[
 U(k)=\theta_{2,0}(k),\qquad U_0=U(0).
 \]
-Here \(k\) is physical momentum. The [discrete-current-map construction](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/discrete-current-map.md) proves that \(U(k)\) is operator-norm analytic near the real axis, unitary for real \(k\), and satisfies \(\sup_k\|U'(k)\|\leq M_2<\infty\).
+Here \(k\) is physical momentum. The [discrete-current-map construction](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/discrete-current-map.md) proves that \(U(k)\) is operator-norm analytic near the real axis, unitary for real \(k\), and satisfies \(\sup_k\|U'(k)\|\leq M_2<\infty\).
 
 Let \(q_0\) be a canonically anchored conserved scalar charge vector, so \(U_0q_0=q_0\). The exact discrete continuity identity is
 \[
@@ -72,7 +72,7 @@ For every \(q_0\in P\mathcal H\), orthogonality gives the exact identity
 \]
 The second term is the squared norm of the part of the current that leaves the invariant-density subspace. It is nonnegative and cannot be removed by cancellation of the first term.
 
-The [comoving phase calculation](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/comoving-transfer-dispersion.md) gives, for the fixed probe of size two,
+The [comoving phase calculation](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/comoving-transfer-dispersion.md) gives, for the fixed probe of size two,
 \[
 R_4(|q|/2)=2+3\cosh q,\qquad R_4(0)=5.
 \tag{6}

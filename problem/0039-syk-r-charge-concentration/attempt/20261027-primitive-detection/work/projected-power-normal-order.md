@@ -1,6 +1,6 @@
 # Rank fraction and normal-order obstruction
 
-Started: 2026-10-27. Updated: 2026-10-28. Status: proved consequences of the [exact two-cluster kernel](projected-power-two-cluster.md) and the pinned source [Vandermonde determinant identity](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md).
+Started: 2026-10-27. Updated: 2026-10-28. Status: proved consequences of the [exact two-cluster kernel](projected-power-two-cluster.md) and the pinned source [Vandermonde determinant identity](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md).
 
 These are statements for the actual projected-power weight family. They neither prove that its full determinant is nonzero nor constrain arbitrary primitive-coefficient perturbations outside that family. No finite exterior instance or numerical rank is used.
 

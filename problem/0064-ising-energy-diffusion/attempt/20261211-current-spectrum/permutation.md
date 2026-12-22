@@ -1,6 +1,6 @@
 # 两端任意固定宽度的平移尾
 
-2026-12-12 UTC。纸面证明。除了固定权重以外，下面排除一类权重可以随跨度无限增长的守恒量和流原像。只用 $g\ne0$，$h$ 任意。旧稿的 [单字端点](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/permutation-endpoint-closure.md) 及 [宽端点问题](https://github.com/ACACIA0047/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/permutation-cap-peeling.md) 考虑了平移一步的体张量。本篇把平移写成两边自旋数不等的矩阵，将端点收缩带来的项保留到最后。
+2026-12-12 UTC。纸面证明。除了固定权重以外，下面排除一类权重可以随跨度无限增长的守恒量和流原像。只用 $g\ne0$，$h$ 任意。旧稿的 [单字端点](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/permutation-endpoint-closure.md) 及 [宽端点问题](https://github.com/TheorySwampland/ising-chain-transport/blob/a55185ac4a52e76b376d4037093f0e37788c8a4c/research/ising-energy-diffusion/work/permutation-cap-peeling.md) 考虑了平移一步的体张量。本篇把平移写成两边自旋数不等的矩阵，将端点收缩带来的项保留到最后。
 
 ## 定理
 

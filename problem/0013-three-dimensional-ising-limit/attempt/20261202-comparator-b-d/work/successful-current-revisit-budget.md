@@ -32,7 +32,7 @@ components and not the event where both vacua are discarded.
 Put \(J_R=\chi_R^2/R^3\) and
 \(D_R=-\kappa(M_1,M_2,M_3,M_4)\).
 Use the cache's
-[upper bound, equations (10)–(12)](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/localized-magnetic-root-projection.md#两点振幅在相邻幂尺度可比时容许振荡)
+[upper bound, equations (10)–(12)](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/localized-magnetic-root-projection.md#两点振幅在相邻幂尺度可比时容许振荡)
 under exactly the above amplitude assumption. It is a result for
 the same critical law and an enclosing fixed width probe, not
 an input from asymptotic conformal data. Since the connected

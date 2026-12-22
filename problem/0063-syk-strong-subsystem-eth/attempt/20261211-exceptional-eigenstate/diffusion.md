@@ -43,7 +43,7 @@ $$
  \tag{2}
 $$
 
-这里 $Q=M^{-1}\sum J_I^2$，$M=\binom N4$，而 $R,X_8$ 分别为全 Clifford 代数的四、八阶部分。复用旧单元[四次平方界](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/quartic-square-channel.md)。本端核对的推导如下。奇重合在平方中抵消。令 $G$ 为独立的 $H$ 副本，$P_4$ 表示阶数投影。利用减去独立的零均值副本、再正交旋转两组高斯量，$\|R\|$ 的 $2N$ 次均值范数 $u$ 至多为 $\|P_4(HG+GH)\|$ 的同一范数。给定 $H$，后者来自自伴高斯列，其方差矩阵为
+这里 $Q=M^{-1}\sum J_I^2$，$M=\binom N4$，而 $R,X_8$ 分别为全 Clifford 代数的四、八阶部分。复用旧单元[四次平方界](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/quartic-square-channel.md)。本端核对的推导如下。奇重合在平方中抵消。令 $G$ 为独立的 $H$ 副本，$P_4$ 表示阶数投影。利用减去独立的零均值副本、再正交旋转两组高斯量，$\|R\|$ 的 $2N$ 次均值范数 $u$ 至多为 $\|P_4(HG+GH)\|$ 的同一范数。给定 $H$，后者来自自伴高斯列，其方差矩阵为
 
 $$
  4[\alpha_0 H^2+(\alpha_2-\alpha_0)R+(\alpha_4-\alpha_0)QI],\quad
@@ -61,7 +61,7 @@ $$
  \tag{3}
 $$
 
-这里使用 [Cai–Zhan–Zlokapa v2，第 5 节式 (5.32)](https://arxiv.org/html/2610.05953v2) 的论文结论，取文中的耦合参数 $\sqrt{N^3/(6M)}$。已核对旧单元[混合反对易子论证](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/uniform-breaking-strength.md)。具体地，对实 $b$ 写 $A_b=e^{bH}\gamma(v)e^{-bH}$，则 $\{A_b,A_b^\ast\}/2$ 与 $\{A_{2b},\gamma(v)\}/2$ 相似。后者是 Jacobian 在 $v$ 上的压缩，根据论文界，当 $|b|\le c\sqrt N$ 时其范数至多为 $2$。前者为正，因此同样有这个范数界，推出 $\|A_b\|\le2$。再用实时间酉性得 (3)。这一路径在全自旋空间成立。故对上述任意 $s$ 元组对应的 $U=\Gamma_I$，逐因子相乘及圆周求导给出
+这里使用 [Cai–Zhan–Zlokapa v2，第 5 节式 (5.32)](https://arxiv.org/html/2610.05953v2) 的论文结论，取文中的耦合参数 $\sqrt{N^3/(6M)}$。已核对旧单元[混合反对易子论证](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/uniform-breaking-strength.md)。具体地，对实 $b$ 写 $A_b=e^{bH}\gamma(v)e^{-bH}$，则 $\{A_b,A_b^\ast\}/2$ 与 $\{A_{2b},\gamma(v)\}/2$ 相似。后者是 Jacobian 在 $v$ 上的压缩，根据论文界，当 $|b|\le c\sqrt N$ 时其范数至多为 $2$。前者为正，因此同样有这个范数界，推出 $\|A_b\|\le2$。再用实时间酉性得 (3)。这一路径在全自旋空间成立。故对上述任意 $s$ 元组对应的 $U=\Gamma_I$，逐因子相乘及圆周求导给出
 
 $$
  \|\operatorname{ad}_H^j U\|\le 2^s j! (C/\sqrt N)^j .

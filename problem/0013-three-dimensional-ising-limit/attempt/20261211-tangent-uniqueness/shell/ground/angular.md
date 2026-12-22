@@ -1,6 +1,6 @@
 # 一个任意阶的角频率检验
 
-使用[刚体推进 (1)–(4)](boost.md)、[全律选择 (1)](selection.md)、07 [水平解析 (2)–(3)](../../../20261211-ising-c4-07-radial-comparison/review-heat/profile.md)及其候选输入。仅在最后一节采用 10 [对角与一次变化 (1)–(2)](../../../20261211-ising-c4-10-replica-coupling/orbit/tangent.md)的附加假设。目标是[完整 C](../../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下为工作稿。
+使用[刚体推进 (1)–(4)](boost.md)、[全律选择 (1)](selection.md)、07 [水平解析 (2)–(3)](../../../20261211-ising-c4-07-radial-comparison/review-heat/profile.md)及其候选输入。仅在最后一节采用 10 [对角与一次变化 (1)–(2)](../../../20261211-ising-c4-10-replica-coupling/orbit/tangent.md)的附加假设。目标是[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下为工作稿。
 
 ## 同一条切线的多项式
 

@@ -139,7 +139,7 @@ $$
 \|\Phi_n(y)\|\le4\sqrt2|y|.
 $$
 
-Let $\mathcal S_n=\{\rho_n<1/100\}$ be the entire good four-unitary family neighborhood, saturated under all spatial rotations, from the pinned [family-source theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-fiber-family-source.md). Its already paid geometry is
+Let $\mathcal S_n=\{\rho_n<1/100\}$ be the entire good four-unitary family neighborhood, saturated under all spatial rotations, from the pinned [family-source theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-fiber-family-source.md). Its already paid geometry is
 
 $$
 \mathcal S_n\subset B_{D_n}(2),\qquad
@@ -178,7 +178,7 @@ This observes the entire neighborhood, including points arbitrarily close to its
 
 ## The actual compact soft projection
 
-Let $R_n\ge1$ be any certified intrinsic exterior onset and use the original compact response from the pinned [hard-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). In its notation,
+Let $R_n\ge1$ be any certified intrinsic exterior onset and use the original compact response from the pinned [hard-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md). In its notation,
 
 $$
 T_n=U_nE_{n,\tau},\quad 0\le\tau\le\tfrac12,\quad
@@ -246,7 +246,7 @@ The derivative margin is used only for this bounded Caccioppoli factor. It no lo
 
 ## Actual current with the unchanged source
 
-Retain the full forced multiplet and residual of the pinned [family-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md):
+Retain the full forced multiplet and residual of the pinned [family-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md):
 
 $$
 T_\alpha\eta=q\eta\Gamma_\alpha+e_\alpha,\quad
@@ -306,7 +306,7 @@ The explicit source-geometry onset here is $n\ge400$. For a threshold valid befo
 
 ## Actual current of the full-nine polynomial family
 
-Let $\mathcal F_n$ be the compact $SO(9)$-saturated full nine-component polynomial family of the preceding attempt's [polynomial-family theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/polynomial-family.md), at its published fivefold wider calibration. Use a new distance symbol to keep it distinct from the source cap distance:
+Let $\mathcal F_n$ be the compact $SO(9)$-saturated full nine-component polynomial family of the preceding attempt's [polynomial-family theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/polynomial-family.md), at its published fivefold wider calibration. Use a new distance symbol to keep it distinct from the source cap distance:
 
 $$
 \ell_n(y)=\operatorname{dist}_{\rm Eucl}(y,\mathcal F_n),\qquad

@@ -1,6 +1,6 @@
 # A finite-depth rank test for nonlinear separator contact
 
-The [fixed-pair separator calculation](https://github.com/ACACIA0047/research-atlas-cache/blob/7917ebe38846c9ed51a3ac782d25d8ba37f44ce4/problem/0013-three-dimensional-ising-limit/attempt/20261207-stress-ward-astra-pro/work/separator-contact.md) gives a nonzero nonlinear contact share. A stronger obstruction to finite-mode closures is available at one tangential momentum: a nontrivial energy mixture need not transmit just one additional scalar. The rank of its nonlinear separator kernel is the number of energy values minus one, with an explicit finite-depth error floor.
+The [fixed-pair separator calculation](https://github.com/TheorySwampland/research-atlas-cache/blob/7917ebe38846c9ed51a3ac782d25d8ba37f44ce4/problem/0013-three-dimensional-ising-limit/attempt/20261207-stress-ward-astra-pro/work/separator-contact.md) gives a nonzero nonlinear contact share. A stronger obstruction to finite-mode closures is available at one tangential momentum: a nontrivial energy mixture need not transmit just one additional scalar. The rank of its nonlinear separator kernel is the number of energy values minus one, with an explicit finite-depth error floor.
 
 ## Separator kernel at one momentum
 

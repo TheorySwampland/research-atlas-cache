@@ -37,9 +37,9 @@ Thus \(U_s=m^2|X|^2/(2N)\) is the ordinary measured regulator-energy density. It
 All external research-note references below are pinned to source commit
 \(104716666422a5bb310d009b335baf713fea58a5\):
 
-- [Extensive global heat](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md) supplies the full massive upper trace bound and the invariant Gaussian lower trial used in (5).
-- [Scalar mass Laplace](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/scalar-mass-laplace.md), equations (13)–(14), records the exact first response and imaginary-time second derivative. It expressly distinguishes that second derivative from an ordinary measured variance.
-- [Radius moment transfer](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/radius-moment-gibbs-transfer.md) uses the related \(\sqrt W\) contact to control a fourth radius moment.
+- [Extensive global heat](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md) supplies the full massive upper trace bound and the invariant Gaussian lower trial used in (5).
+- [Scalar mass Laplace](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/scalar-mass-laplace.md), equations (13)–(14), records the exact first response and imaginary-time second derivative. It expressly distinguishes that second derivative from an ordinary measured variance.
+- [Radius moment transfer](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/radius-moment-gibbs-transfer.md) uses the related \(\sqrt W\) contact to control a fourth radius moment.
 - The present attempt's [actual Gibbs radius tail](gibbs-radius-tail.md) establishes the exponential moments and energy-weighted polynomial moments needed to justify the unbounded insertions below.
 
 The spectral Harris inequality is proved here rather than invoked as an unexplained variance comparison.

@@ -12,7 +12,7 @@ $$
       \le C\sqrt{\frac{m\,d_R}{J_R}} .                              \tag{C1}
 $$
 
-特别地，若某列 $R\to\infty$ 有固定 $A,\epsilon>0$ 使 $\mathbb P^\#_R(M>A J_R,\mathcal H)\le2/3-\epsilon$，则该列有 $d_R\ge c\epsilon^2/A$，从而取得方差归一原磁场的非高斯子列。在全高斯反设下，给定 $\mathcal H$ 的标站报告中 $M/J_R\to\infty$ 依概率成立。实际四端、两份额外真空、原工作窗以及各分量全部保留在同一次试验。该结论使用仓内的原根重拆引理。下面给公共键分量的正半径指数尾，消去按最大分量粗估时会多付的 $(\log R)^3$。[原四点换源、标站保色及去偏 (2)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [十二月五日原源的几何与非高斯传递](../20261205-four-source-bubble/four-point.md)
+特别地，若某列 $R\to\infty$ 有固定 $A,\epsilon>0$ 使 $\mathbb P^\#_R(M>A J_R,\mathcal H)\le2/3-\epsilon$，则该列有 $d_R\ge c\epsilon^2/A$，从而取得方差归一原磁场的非高斯子列。在全高斯反设下，给定 $\mathcal H$ 的标站报告中 $M/J_R\to\infty$ 依概率成立。实际四端、两份额外真空、原工作窗以及各分量全部保留在同一次试验。该结论使用仓内的原根重拆引理。下面给公共键分量的正半径指数尾，消去按最大分量粗估时会多付的 $(\log R)^3$。[原四点换源、标站保色及去偏 (2)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [十二月五日原源的几何与非高斯传递](../20261205-four-source-bubble/four-point.md)
 
 ## 给定真实共站的公共键路
 
@@ -22,7 +22,7 @@ $$
  \mu_R:=E N=\sum_{x\in Q_R}F_x^4/V_R^2\asymp J_R .                \tag{C2}
 $$
 
-给定 $x\in K_i$，换源后本组的总整数正好是两份独立的 $xb$ 源之和，各 $b$ 的律为 $f_R(b)G(x-b)/F_x$。该陈述包括 $b=x$，标记仍留在这个站。因此给定 $x\in K_1\cap K_2$ 时有两组独立的上述总整数。[给定一访后的可辨整数换源](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+给定 $x\in K_i$，换源后本组的总整数正好是两份独立的 $xb$ 源之和，各 $b$ 的律为 $f_R(b)G(x-b)/F_x$。该陈述包括 $b=x$，标记仍留在这个站。因此给定 $x\in K_1\cap K_2$ 时有两组独立的上述总整数。[给定一访后的可辨整数换源](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 给定一条从 $x=x_0$ 出发的长 $k$ 简单最近邻格路 $\gamma=(x_0,\ldots,x_k)$，顶点集为 $D$。写本组两份换源电流为 $n,\widetilde n$。逐边移去一个带编号单位并对其所属颜色求和，给下列阶乘矩
 
@@ -61,7 +61,7 @@ $$
        \quad(x\in Q_R,\ k\ge1).                                      \tag{C6}
 $$
 
-任一固定阶 $E[|C_x|^j\mid x\in K_1\cap K_2]$ 随即一致有界，因 $|C_x|\le(2r_x+1)^3$。有限自由宿主中的换源及自旋恒等式先在给定 $R,x,\gamma$ 时使用。耗尽时 $F_x$ 收敛到正数，所有 $F_z$ 受全格行和上盖。每个固定 $k$ 的路径表有限，可以先取耗尽极限再令 $k$ 增大。[Qiu，临界点上盖定理 1.1](https://arxiv.org/abs/2611.31872v1) · [先前针对两条本色根的普通格路界及混色圈空间 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/interior-cell-contact.md)
+任一固定阶 $E[|C_x|^j\mid x\in K_1\cap K_2]$ 随即一致有界，因 $|C_x|\le(2r_x+1)^3$。有限自由宿主中的换源及自旋恒等式先在给定 $R,x,\gamma$ 时使用。耗尽时 $F_x$ 收敛到正数，所有 $F_z$ 受全格行和上盖。每个固定 $k$ 的路径表有限，可以先取耗尽极限再令 $k$ 增大。[Qiu，临界点上盖定理 1.1](https://arxiv.org/abs/2611.31872v1) · [先前针对两条本色根的普通格路界及混色圈空间 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/interior-cell-contact.md)
 
 ## 实际碰撞与跨分量的回访
 
@@ -100,7 +100,7 @@ $$
  \le \frac{2F_x F_yG(x-y)}{V_R}.
 $$
 
-事实上双真空的 $y$ 簇记为 $C_y^0$，置 $F'_x=G_{H-C_y^0}(x,f_R)$。准确两访为 $E(F_x^2-F_x'^2)/V_R$，$E(F_x-F'_x)=G(x-y)F_y$，又 $0\le F'_x\le F_x$，即得两侧。[两访的准确删簇式](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
+事实上双真空的 $y$ 簇记为 $C_y^0$，置 $F'_x=G_{H-C_y^0}(x,f_R)$。准确两访为 $E(F_x^2-F_x'^2)/V_R$，$E(F_x-F'_x)=G(x-y)F_y$，又 $0\le F'_x\le F_x$，即得两侧。[两访的准确删簇式](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
 
 为免核心边缘截断，以下标站 $x$ 只在 $Q_{\lfloor R/2\rfloor}$ 按相同一访取权，共站 $y$ 仍在 $Q_R$，记此标站律为 $\mathbb P^\circ_R$。对 $1\le s<t\le R/2$，读同一报告中 $s<|y-x|_\infty\le t$ 且 $y$ 属于另一公共键分量的共站个数 $N_{\rm 外}(s,t)$。将两访下上界平方，除以相应的 $x$ 一访，再用 (C6) 扣同分量的 $E[|C_x|\mathbf1_{r_x>s}]\le C e^{-a's}$，给
 
@@ -110,7 +110,7 @@ $$
       \le C(B_t-B_s).                                                  \tag{C7}
 $$
 
-取 $t=\lfloor R/2\rfloor$，固定 $s$ 后，仓内的 $B_t/\log t\to\infty$ 使跨分量共站的 Palm 均值除以 $\log R$ 也趋于无穷。更强的原泡历史下盖可直接用于同一式，包含振幅已经由前缀峰值回落的截止。式 (C7) 的 $y$ 按站计数，允许一枚外分量贡献多个共站。[原格平方泡的超对数下界](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md)
+取 $t=\lfloor R/2\rfloor$，固定 $s$ 后，仓内的 $B_t/\log t\to\infty$ 使跨分量共站的 Palm 均值除以 $\log R$ 也趋于无穷。更强的原泡历史下盖可直接用于同一式，包含振幅已经由前缀峰值回落的截止。式 (C7) 的 $y$ 按站计数，允许一枚外分量贡献多个共站。[原格平方泡的超对数下界](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md)
 
 ## 振幅历史要求的稀有报告
 
@@ -130,9 +130,9 @@ $$
       \ge c J_R\qquad(R\text{ 充分大}).                               \tag{C8}
 $$
 
-MMS 和壳求和给 $\sum_{j\le n}J_{2^j}\asymp B_{2^n}$。具体地，每枚倍径壳平方增量 $\lesssim J_{2^j}$，反向以壳内 Cauchy–Schwarz 将 $\sqrt{J_{2^j}}$ 上盖为过去平方增量平方根与 $2^{-3k/2}$ 的卷积，再用 $\ell^2$ Young 不等式。这使 (C8) 在所有幂宽上的期望和至少为 $c B_{2^n}$。特别，每个尺度发生率趋零的一批报告，仍须提供超过 $\log R$ 的累计物理分量数。如果另有 $E(N)\le C\log\log N$ 的端点上盖，同一累计下界进一步至少为 $c(\log R)^{284/195}(\log\log R)^{-10}$。[倍径磁量与立方泡的双侧比较 (4)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md) · [带号假设下的实际振幅和平方泡](signed-block.md)
+MMS 和壳求和给 $\sum_{j\le n}J_{2^j}\asymp B_{2^n}$。具体地，每枚倍径壳平方增量 $\lesssim J_{2^j}$，反向以壳内 Cauchy–Schwarz 将 $\sqrt{J_{2^j}}$ 上盖为过去平方增量平方根与 $2^{-3k/2}$ 的卷积，再用 $\ell^2$ Young 不等式。这使 (C8) 在所有幂宽上的期望和至少为 $c B_{2^n}$。特别，每个尺度发生率趋零的一批报告，仍须提供超过 $\log R$ 的累计物理分量数。如果另有 $E(N)\le C\log\log N$ 的端点上盖，同一累计下界进一步至少为 $c(\log R)^{284/195}(\log\log R)^{-10}$。[倍径磁量与立方泡的双侧比较 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md) · [带号假设下的实际振幅和平方泡](signed-block.md)
 
-取 $A_\sigma(R)=R^{3/2}q(R)$。在原格壳比较 $u_R\asymp R^3q(R)$ 下，(C1) 中单个峰或谷的当下单位是 $J_R\asymp A_\sigma(R)^2$，(C7) 所用的 $B_t-B_s$ 则含该段的全部历史。二者尚无矛盾。全高斯容许一次稀有的真实接触报告含有远大于 $J_R$ 枚相互分开的微小公共键分量，其余报告贡献很少。要由这条线在 $p_*=3/2$ 取得非高斯子列，仍需在某列真实标站样本压低 (C1) 的超额分量概率，或从原模型排除 (C8) 要求的稀有总量。仅控制通过一枚共站的共同键路长度已由 (C6) 实现。在 $q(r)\asymp r^{-3/2}\ell(r)$ 的正慢变包络上，十二月五日的原四点上盖反而给 $d_R\to0$。因此这项缺失的估计必须也足以排除真实原格进入该分支。[真实有序壳访问与慢变端点 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
+取 $A_\sigma(R)=R^{3/2}q(R)$。在原格壳比较 $u_R\asymp R^3q(R)$ 下，(C1) 中单个峰或谷的当下单位是 $J_R\asymp A_\sigma(R)^2$，(C7) 所用的 $B_t-B_s$ 则含该段的全部历史。二者尚无矛盾。全高斯容许一次稀有的真实接触报告含有远大于 $J_R$ 枚相互分开的微小公共键分量，其余报告贡献很少。要由这条线在 $p_*=3/2$ 取得非高斯子列，仍需在某列真实标站样本压低 (C1) 的超额分量概率，或从原模型排除 (C8) 要求的稀有总量。仅控制通过一枚共站的共同键路长度已由 (C6) 实现。在 $q(r)\asymp r^{-3/2}\ell(r)$ 的正慢变包络上，十二月五日的原四点上盖反而给 $d_R\to0$。因此这项缺失的估计必须也足以排除真实原格进入该分支。[真实有序壳访问与慢变端点 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
 
 对这枚固定体窗，实际事件 $\mathcal H$ 还给缺口的双侧读数。上引去偏证明在冻结第一枚本色根后，将两有源电流并图避免四端同通的概率写成 $rE_J\vartheta_J$，将 $\mathcal H$ 的避免概率写成 $rE_J\vartheta_J^2$，其中 $0\le r,\vartheta_J\le1$。由 $\vartheta_J^2\le\vartheta_J$ 及 Jensen 的 $rE_J\vartheta_J^2\ge(rE_J\vartheta_J)^2$，再对整根平均，得 $d_R/2\le\Pr(\mathcal H)\le d_R-d_R^2/4$。真正需要截尾的量也可仅限这些报告。对任意固定 $L>0$，
 
@@ -141,4 +141,4 @@ $$
        \ \ge\ L^{-1}\{c-E[Y_R\mathbf1_{\mathcal H,\,Y_R>L}]\}_+ .     \tag{C9}
 $$
 
-这里 $c$ 是 (C8a) 推导中 $E[Y_R\mathbf1_{\mathcal H}]$ 的统一下盖。故只须在振幅记录的一列上把正常数的普通分量均值留在 $\mathcal H$ 内一个固定的 $Y_R$ 截断以下，即可直接取得非高斯子列。其它报告的尾部任意。$d_R/2$ 读的是两份有源电流的整个并图，包括各自脱离源的分量。仅数两条本色源分量直接碰站会漏计。[补真空前后的两种避免概率](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [有限图精确枚举](check_contact.py)
+这里 $c$ 是 (C8a) 推导中 $E[Y_R\mathbf1_{\mathcal H}]$ 的统一下盖。故只须在振幅记录的一列上把正常数的普通分量均值留在 $\mathcal H$ 内一个固定的 $Y_R$ 截断以下，即可直接取得非高斯子列。其它报告的尾部任意。$d_R/2$ 读的是两份有源电流的整个并图，包括各自脱离源的分量。仅数两条本色源分量直接碰站会漏计。[补真空前后的两种避免概率](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [有限图精确枚举](check_contact.py)

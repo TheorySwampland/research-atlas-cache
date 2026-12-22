@@ -35,7 +35,7 @@ $$
                \qquad S_R\le C A R^3 .
  \quad}                                                            \tag{3}
 $$
-这个判据仍须在真实模型上证明 (2) 的某一消失条件，或证明 (3) 中足以消去每一固定内球的上界。正性只对报告读数成立，不能用它直接消去带号 $H$。采用[周期逼近][cycle]的全部前提时，排除全部这些响应足以推出 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+这个判据仍须在真实模型上证明 (2) 的某一消失条件，或证明 (3) 中足以消去每一固定内球的上界。正性只对报告读数成立，不能用它直接消去带号 $H$。采用[周期逼近][cycle]的全部前提时，排除全部这些响应足以推出 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 
 ## 一个局部奇函数
 

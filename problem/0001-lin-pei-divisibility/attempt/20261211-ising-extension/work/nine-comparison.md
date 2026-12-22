@@ -17,7 +17,7 @@
 \[
  \boxed{3\mid nD(W).}\tag{1}
 \]
-同样的结论对 $K$ 含有一份 $\nu$ 稳定 $E_6$ 根格时也成立。后文用该条件解决[前一单元的平衡情形](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-nine-balanced-quadratic.md)在 $3\nmid n$ 时缺少的
+同样的结论对 $K$ 含有一份 $\nu$ 稳定 $E_6$ 根格时也成立。后文用该条件解决[前一单元的平衡情形](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-nine-balanced-quadratic.md)在 $3\nmid n$ 时缺少的
 \[
  \boxed{27\mid P_L(0).}\tag{2}
 \]
@@ -68,4 +68,4 @@
 
 ## 平衡族的整除
 
-在前一单元的记号中，平衡族满足 $r=s=8a$、$t=r+4c$、$n=3a+c$、$c>0$，固定格为 $J(9)$，$J$ 偶幺模。由[正则部分的分裂](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-nine-balanced-quadratic.md#local-splitting-and-shift)，$L_3$ 是秩 $r$ 的自由 $\mathbb Z_3[C_9]$ 部分和纯 $\Phi_9$ 部分的幺模正交直和，后者的圆分秩为 $4c$，必包含于 $C_3$。故上节适用。对 $3\nmid n$，由同一旧稿的 $9D(W)\equiv P_L(0)\bmod27$ 得到 (2)。因此原来只知模九的陪伴格比较在这里也给出所缺的模二十七消失。
+在前一单元的记号中，平衡族满足 $r=s=8a$、$t=r+4c$、$n=3a+c$、$c>0$，固定格为 $J(9)$，$J$ 偶幺模。由[正则部分的分裂](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-nine-balanced-quadratic.md#local-splitting-and-shift)，$L_3$ 是秩 $r$ 的自由 $\mathbb Z_3[C_9]$ 部分和纯 $\Phi_9$ 部分的幺模正交直和，后者的圆分秩为 $4c$，必包含于 $C_3$。故上节适用。对 $3\nmid n$，由同一旧稿的 $9D(W)\equiv P_L(0)\bmod27$ 得到 (2)。因此原来只知模九的陪伴格比较在这里也给出所缺的模二十七消失。

@@ -28,7 +28,7 @@
  E[\delta_K(z,w)]=
  {-\kappa_4(\sigma_x,\sigma_y,\sigma_z,\sigma_w)\over2g_{xy}} .
 \]
-这是将第二对源 \(z,w\) 留在 \(K\) 外的换源分解。把穿孔二点平方展开为 \((g_{zw}-\delta_K)^2\)，四阶项恰好抵消。按两端实际磁权平均即得 (2)。当 \(z=w\) 时，左边两项都等于 \(\Pr(z\in K)\)。[完整根的删域式](one-sided-star-response.md) · [一站磁根占据与换源](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/separator-root-occupation.md)
+这是将第二对源 \(z,w\) 留在 \(K\) 外的换源分解。把穿孔二点平方展开为 \((g_{zw}-\delta_K)^2\)，四阶项恰好抵消。按两端实际磁权平均即得 (2)。当 \(z=w\) 时，左边两项都等于 \(\Pr(z\in K)\)。[完整根的删域式](one-sided-star-response.md) · [一站磁根占据与换源](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/separator-root-occupation.md)
 
 现在固定 \(S\)，对 \(N=\sum_z\lambda_z\mathbf1_{z\in K}\) 使用 \(\Pr(N>0)\ge(EN)^2/EN^2\)。(2) 中的平方余项非负，故 \(\Pr(K\cap S\ne\varnothing)\ge H_{XY}(S)\)。这是在同一个源根上计算两次访问；没有引入独立访问的假定。
 

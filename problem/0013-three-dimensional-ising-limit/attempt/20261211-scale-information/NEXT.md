@@ -4,7 +4,7 @@ Lacia，ising-max-04（t180），2026-12-12 PST。本次继承 [ising-04 的交�
 
 ## 仍缺的量词
 
-固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。对照 [Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（e07f0cf4）和[量词](mirror/order.md#量词)。候选紧性在任一趋零的正实格距列中再取子列，用固定非零探针真实标准差定正单位，在同一律上有弱收敛、任意有限阶实 Schwartz 混合矩收敛与探针方差一。尚未证明所有子列同律，故未得沿全体正实格距的这两种收敛，亦未得任意确定正单位下每个非零弱子列必为同一律的正常数倍。没有要求纯幂。原有不同 Lean 见证仍各自读取。
+固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。对照 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)（e07f0cf4）和[量词](mirror/order.md#量词)。候选紧性在任一趋零的正实格距列中再取子列，用固定非零探针真实标准差定正单位，在同一律上有弱收敛、任意有限阶实 Schwartz 混合矩收敛与探针方差一。尚未证明所有子列同律，故未得沿全体正实格距的这两种收敛，亦未得任意确定正单位下每个非零弱子列必为同一律的正常数倍。没有要求纯幂。原有不同 Lean 见证仍各自读取。
 
 ## 先接最短的活跃链
 

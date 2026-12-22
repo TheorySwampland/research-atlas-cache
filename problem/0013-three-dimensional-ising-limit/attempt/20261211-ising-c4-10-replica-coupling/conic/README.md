@@ -1,6 +1,6 @@
 # 递增读数与稀疏磁荷比
 
-* **研究端**　ising-c4-10 内部 conic，Lacia。只处理 [C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)，固定三维最近邻、单位耦合、零场、精确临界、无限体积自由态。
+* **研究端**　ising-c4-10 内部 conic，Lacia。只处理 [C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)，固定三维最近邻、单位耦合、零场、精确临界、无限体积自由态。
 * **任务**　研究 t13s 的[稀疏极值](../../20261211-tangent-uniqueness/defect/sparse.md)与[磁荷极值](../../20261211-tangent-uniqueness/defect/extremum.md)所需的原格正下界。记 $G$ 为二点，$g_R^2=G(\lfloor R\rfloor e_1)$。复制允许普通 $G$ 行和无界，要求的是 $G/\omega$ 行和小，其中 $\omega$ 可任意慢趋于无穷。
 * **状态**　C 与该正下界均待证。这里的推导依赖所引同题候选稿，局部自核，未独立复核上游，未形式化。
 

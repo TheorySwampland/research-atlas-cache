@@ -91,7 +91,7 @@ E_i=\pi_i^{-1}(\operatorname{Exc}(g_i))_{\rm red}.
 \tag{O9}
 \]
 
-The bases $B_i$ are klt surfaces, by the pinned [conic-base theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md). In particular they are Q-factorial. Thus $\Delta_i$ has a Q-Cartier **total pullback** $h_i^*\Delta_i$. This pullback is effective and has degree zero on every $h_i$-exceptional curve. These facts would fail for the substitute of an arbitrarily chosen strict transform; the total pullback is used throughout.
+The bases $B_i$ are klt surfaces, by the pinned [conic-base theorem](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md). In particular they are Q-factorial. Thus $\Delta_i$ has a Q-Cartier **total pullback** $h_i^*\Delta_i$. This pullback is effective and has degree zero on every $h_i$-exceptional curve. These facts would fail for the substitute of an arbitrarily chosen strict transform; the total pullback is used throughout.
 
 ## The full trace correction
 
@@ -422,8 +422,8 @@ The companion continuation [Conic discriminant topology with unequal contraction
 
 ## Source register
 
-* [Pinned conic-base note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md): the actual divisor pushforward identity (CB6), klt base, and vertical-normal inequality (CB8).
-* [Pinned polarized cap MMP](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md) and [pinned terminal-path note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md): the full effective occurrence sum, coefficient floor $1/r$, and rank-19 inverse-Cartan constant 170. Their prior review status is retained.
+* [Pinned conic-base note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md): the actual divisor pushforward identity (CB6), klt base, and vertical-normal inequality (CB8).
+* [Pinned polarized cap MMP](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md) and [pinned terminal-path note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md): the full effective occurrence sum, coefficient floor $1/r$, and rank-19 inverse-Cartan constant 170. Their prior review status is retained.
 * [The preceding finite-deck-group note](finite-deck-group.md): finite dihedral order at most 16, the finite-cover discrepancy formula, and the quotient boundedness input. Its Mukai and Burns–Rapoport references are unchanged.
 * [Birkar, Theorem 1.6](https://arxiv.org/html/2305.18770v2): the bounded family of rationally connected $1/16$-lc log Calabi–Yau quotient surfaces.
 * [Huybrechts, Chapter 2](https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf): K3 nef-big semiampleness used only to realize the explicitly constructed contraction in (O19). The finite group, trace correction, ramification-root table, and effective-complement Cartan argument are written out above.

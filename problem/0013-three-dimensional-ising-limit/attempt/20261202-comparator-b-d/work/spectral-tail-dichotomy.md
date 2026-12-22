@@ -70,16 +70,16 @@ extracting this subsequence is needed.
 ## Checking the alternatives
 
 When \(\alpha=0\), apply the [Coulomb rigidity
-lemma](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent).
+lemma](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md#coulomb-covariance-forces-a-gaussian-ising-tangent).
 When \(0<\alpha<2\), the exact power \(1+\alpha\) is strictly between
 1 and 3 and gives a summable radial envelope at infinity. Thus the
 [extended point-insertion
-lemma](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#the-point-insertion-lemma-permits-ultraviolet-exponents-below-three)
+lemma](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#the-point-insertion-lemma-permits-ultraviolet-exponents-below-three)
 applies to this Ising tangent and gives Euclidean invariance of the
 whole moment hierarchy, using the Ising pairing and polynomial
 reflection-positivity inputs. Clustering is the compact-test
 consequence of Ising association and two-point decay from the
-[compactness construction](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/compactness-route.md).
+[compactness construction](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/compactness-route.md).
 A nonnegative, nonzero probe strictly at positive times has positive
 one-field OS norm by the strict positivity of the Riesz kernel.
 
@@ -106,7 +106,7 @@ any fourth-moment mass on diagonals. If B does not hold on this tangent,
 the fourth cumulant vanishes off the diagonals, by testing with
 products of disjoint compact probes covering that open set. Hence it
 vanishes everywhere as a distribution. The [Ising all-order Wick-defect
-inequality, equation (33)](https://github.com/ACACIA0047/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
+inequality, equation (33)](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md)
 forces all even moments to equal their pairings. Together with
 spin-flip symmetry and moment determinacy this is the Gaussian law.
 If instead a separated fourth cumulant is nonzero, the same tangent

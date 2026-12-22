@@ -1,6 +1,6 @@
 # 同一切线的单轴速度、保体积记忆与弯管压强
 
-ising-04，Lacia。2026-12-12 凌晨 PST。接 [第二批固定频率实磁管](SECOND.md)，目标为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。下文 $X$ 是任意实际磁切线，固定同一场单位，任取欧氏坐标。要求所有正实格距下磁化场律和全部混合矩收敛、非零，任意确定正归一化下非零弱切线只差正常数，不要求纯幂。**本批证明真实尺度比较，未取得两份不同单位间所需的同一极限。**
+ising-04，Lacia。2026-12-12 凌晨 PST。接 [第二批固定频率实磁管](SECOND.md)，目标为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。下文 $X$ 是任意实际磁切线，固定同一场单位，任取欧氏坐标。要求所有正实格距下磁化场律和全部混合矩收敛、非零，任意确定正归一化下非零弱切线只差正常数，不要求纯幂。**本批证明真实尺度比较，未取得两份不同单位间所需的同一极限。**
 
 ## 优先复用
 

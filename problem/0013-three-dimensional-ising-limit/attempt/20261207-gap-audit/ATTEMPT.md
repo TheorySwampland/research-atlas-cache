@@ -263,7 +263,7 @@ $$
  d_R\ge c_{\epsilon,f} L_\epsilon(R)^{-C_\epsilon},
  \qquad L_\epsilon(R)\ge c_\epsilon(\log\log R)^{(1-\epsilon)/1400}.
 \]
-距离约 \(2^{-k}R\) 的旧壳只占约 \(2^{-\epsilon k}\) 倍权。证明在邻近尺度找到占固定份额的真实磁谱，在那里比较删域磁传输与格上 Markov 参照。对不同宽度的原四阶，用固定对的四点 Hölder 不等式覆盖大窗、用核的正号在大窗里装入小窗，再把下界转回 \(R\)。此法沿用仓内的[同格二点谱近似](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)和[实际电流删域估计](work/averaged-exit.md)。一族格上正质量谱同时满足轴向折叠式用到的二点下界与滑动红外界，而 \(L_1(R)\) 沿子列有界；这定位了 \(\epsilon=1\) 时两点论证的限制。[证明及谱例](work/past-bubble.md)
+距离约 \(2^{-k}R\) 的旧壳只占约 \(2^{-\epsilon k}\) 倍权。证明在邻近尺度找到占固定份额的真实磁谱，在那里比较删域磁传输与格上 Markov 参照。对不同宽度的原四阶，用固定对的四点 Hölder 不等式覆盖大窗、用核的正号在大窗里装入小窗，再把下界转回 \(R\)。此法沿用仓内的[同格二点谱近似](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)和[实际电流删域估计](work/averaged-exit.md)。一族格上正质量谱同时满足轴向折叠式用到的二点下界与滑动红外界，而 \(L_1(R)\) 沿子列有界；这定位了 \(\epsilon=1\) 时两点论证的限制。[证明及谱例](work/past-bubble.md)
 
 令 \(\alpha=1/C_\epsilon>0\)。从固定起始宽度开始，每个截止上有
 \[
@@ -299,7 +299,7 @@ $$
 \[
  B_R-B_{R^\theta}\ge c_\theta\log R\,(\log\log R)^{1/33}.
 \]
-该段中还存在一点 \(s\)，使 \(s^{3/2}g(se_1)\ge c_\theta(\log\log R)^{1/66}\)。在边际分支 \(\liminf_{s\to\infty}[-\log g(se_1)]/\log s=3/2\) 上，所列结论推广到每个固定 \(0<\theta<1\)。仓内已有对全泡图和轴向振幅历史最大值的约束，这里控制的是指定环带的增量及其内部的多枚原窗。证明沿用仓内的[原格二点谱近似](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)与[真实电流的删域估计](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/stopped-shell-contact.md)。
+该段中还存在一点 \(s\)，使 \(s^{3/2}g(se_1)\ge c_\theta(\log\log R)^{1/66}\)。在边际分支 \(\liminf_{s\to\infty}[-\log g(se_1)]/\log s=3/2\) 上，所列结论推广到每个固定 \(0<\theta<1\)。仓内已有对全泡图和轴向振幅历史最大值的约束，这里控制的是指定环带的增量及其内部的多枚原窗。证明沿用仓内的[原格二点谱近似](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md)与[真实电流的删域估计](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/stopped-shell-contact.md)。
 
 ## 哪些站点耗去四阶回传权
 
@@ -545,7 +545,7 @@ $K$ 是三维覆盖给出的粗常数，实际分枝数可直接使用。以固�
 
 [证明与精确有限图不等式](work/cylinder-wall-memory.md)把单端正壁、其前方的普通体窗和全自由盒里的两窗响应置于同一物理柱中。短距离的磁腿在增长尺度上由自由盒镜像比较提供，再用真实轴向转移沿任意多个固定柱宽传递。若原四阶趋零，即使走过任意固定倍数的柱宽，从全正层出发的切层分布与平衡律的总变差仍趋于一。[有限柱的独立测量与转移矩阵复核](work/cylinder-measurement.md)分别检验两端边界簇的避让率和全自由盒的跨窗磁量。
 
-历史上的四源证明已在非边际幂分支给出常数，平方边际处的加权重访仍支付整个泡图。Scale path 已能在看完实际路径后选子盒，并让子层继承真实余图。自由盒中均匀削弱接面后，乘回两条原窗磁腿的直配下界在 \(L=24,32\) 只保留完整接面的 \(18.4\%\) 和 \(12.4\%\)。按实际磁量结算，现有削面规则应暂停。全接线立方中边界簇的宏观覆盖已有证明，此次要约束的是侧壁完全自由、从一端传播的记忆。原双壁热积分的两枚普通单臂乘积即使分别精确估计，上盖表达式也可能发散。这是优先检测单端反号和内部避让的理由。[四源原稿](../20261205-four-source-bubble/four-point.md) · [事后选盒](../20261205-scale-polyline/work/seam-stopped-selection.md) · [已调接面与未调接面的同窗对照](../20261205-scale-polyline/work/seam-hole-large-probe.md) · [全接线盒的覆盖](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/cold-magnetic-phase-space.md) · [硬壁热积分](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/hard-face-pressure.md)
+历史上的四源证明已在非边际幂分支给出常数，平方边际处的加权重访仍支付整个泡图。Scale path 已能在看完实际路径后选子盒，并让子层继承真实余图。自由盒中均匀削弱接面后，乘回两条原窗磁腿的直配下界在 \(L=24,32\) 只保留完整接面的 \(18.4\%\) 和 \(12.4\%\)。按实际磁量结算，现有削面规则应暂停。全接线立方中边界簇的宏观覆盖已有证明，此次要约束的是侧壁完全自由、从一端传播的记忆。原双壁热积分的两枚普通单臂乘积即使分别精确估计，上盖表达式也可能发散。这是优先检测单端反号和内部避让的理由。[四源原稿](../20261205-four-source-bubble/four-point.md) · [事后选盒](../20261205-scale-polyline/work/seam-stopped-selection.md) · [已调接面与未调接面的同窗对照](../20261205-scale-polyline/work/seam-hole-large-probe.md) · [全接线盒的覆盖](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/cold-magnetic-phase-space.md) · [硬壁热积分](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/hard-face-pressure.md)
 
 ## 平膜如何控制原体四阶
 

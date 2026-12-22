@@ -119,6 +119,6 @@ $$
              \|V(q)\|^2=
          \frac{|b_*|^2}{2^d\sqrt\pi\,\Gamma(d/2)}q^{-(d-1)/2} .
 $$
-积分 $dq\,dk/q$ 得 $\|Z\|^2=(2\sqrt2)^{-d}|b_*|^2$，正是 t16y 角平均 (1) 的取等。依其长度交织及整场选择，$X$ 的全部磁律有尺度律。任意 $X$ 都如此，故由 07 固定点选择接到[完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，保留全正实格距、全部混合矩和非零弱切线的单位变化结论。
+积分 $dq\,dk/q$ 得 $\|Z\|^2=(2\sqrt2)^{-d}|b_*|^2$，正是 t16y 角平均 (1) 的取等。依其长度交织及整场选择，$X$ 的全部磁律有尺度律。任意 $X$ 都如此，故由 07 固定点选择接到[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，保留全正实格距、全部混合矩和非零弱切线的单位变化结论。
 
 [通量 (3)](envelope.md)只说明 $m_Y(p)$ 降。即使 $m_Y(\infty)=0$，(1) 中 $K_Y(c_\lambda/\sqrt p)/\sqrt p$ 的增长仍须由 $m_Y(p)$ 的定量衰减支付。还没有从首态的实际梯度证明该估计。

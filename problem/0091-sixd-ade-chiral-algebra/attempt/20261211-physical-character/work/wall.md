@@ -30,7 +30,7 @@ $$
 $$
 \operatorname{ch}(\mathcal H(\mathbb R)/U)=q\prod_{m\ge1}(1-q^m)^{-1}.
 $$
-$L_1J=-2b\,1,\ L_{n\ge2}J=0$，故 $J$ 的陪集为权一最高向量。$c=25$ 的 Kac 行列式零权为 $h_{r,s}=1-(r+s)^2/4,\ r,s\ge1$，没有权一。故它生成的 Verma 模简单，按角色已占满商。这里也可用已有[秩一物理论证的行列式约定](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-completeness.md#rank-one-consequence)。
+$L_1J=-2b\,1,\ L_{n\ge2}J=0$，故 $J$ 的陪集为权一最高向量。$c=25$ 的 Kac 行列式零权为 $h_{r,s}=1-(r+s)^2/4,\ r,s\ge1$，没有权一。故它生成的 Verma 模简单，按角色已占满商。这里也可用已有[秩一物理论证的行列式约定](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/physical-completeness.md#rank-one-consequence)。
 
 若 $\mu(V_{A_1})$ 在该商中的像非零，取最低非零权。由于所有正 Vir 模都保持这个像，最低项必须是商中唯一的最高权线，权为一。但相互作用理论无权一谐和场。按 [BRvR 附录 C](https://arxiv.org/html/1404.1079v2#A3) 的表，权一只能来自维二半 BPS 自由张量，已排除。故 $\mu(V_{A_1})\subset U$。没有用未知的正规乘积相容性，也没有要求 $\mu(V_{A_1})$ 事先包含全部 $U$。
 
@@ -75,4 +75,4 @@ $$
 
 各固定权只需有限阶，秩一 jet 子环里若有更高阶变量，可按权齐次分解后截断。故 (3)、(4) 给出的上界是基本不变量 $f_i$ 的导数环。其自由性由 Chevalley Jacobian 在正则点逐阶的三角替换给出，权正是 $d_i+n$。这证明 (2)，同时排除半整数非整数权。
 
-仅知道一般 $W$ 不变性会给过大的环，旧稿[秩一例子](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/jet-symbol.md#failure-of-the-naive-invariant-jet-replacement)已说明这一点。此处真正排除判别式分母的是每面墙上更强的秩一符号条件。(2) 与旧稿的物理 PBW 下界、全量子 OPE 证明搭配即可完成目标。
+仅知道一般 $W$ 不变性会给过大的环，旧稿[秩一例子](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/jet-symbol.md#failure-of-the-naive-invariant-jet-replacement)已说明这一点。此处真正排除判别式分母的是每面墙上更强的秩一符号条件。(2) 与旧稿的物理 PBW 下界、全量子 OPE 证明搭配即可完成目标。

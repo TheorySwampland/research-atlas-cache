@@ -1,6 +1,6 @@
 # 相交整面与角向生成元
 
-**目标与状态。** 固定三维最近邻、单位耦合、精确临界、零场无限自由态的 [Comparator C](../../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本分支从相交的真面磁迹直接求角向动力学。以下均为 Lacia 的候选数学证明，按各稿所列前提作局部复核，未独立通审上游，未作 Lean 形式化。**C 仍待证。**
+**目标与状态。** 固定三维最近邻、单位耦合、精确临界、零场无限自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本分支从相交的真面磁迹直接求角向动力学。以下均为 Lacia 的候选数学证明，按各稿所列前提作局部复核，未独立通审上游，未作 Lean 形式化。**C 仍待证。**
 
 另有[小虚度两锥的快度平均](soften.md)及[小倾角的第一槽](../../shell/ground/tomita.md)，只用在 08 同号楔交换及 11 多对数终端等候选前提下。
 

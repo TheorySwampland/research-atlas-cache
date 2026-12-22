@@ -39,13 +39,13 @@
                     \log\langle e^{h X_S}\rangle\le
                            \Big(\sum_x f(x/S)\Big)P(h)\le C_f S^3P(h).
 \]
-[均匀场与原有限源的比较](https://github.com/ACACIA0047/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-lorentzian/work/gaussian-critical-thermodynamics.md)
+[均匀场与原有限源的比较](https://github.com/TheorySwampland/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-lorentzian/work/gaussian-critical-thermodynamics.md)
 
 另一方面，归一正窗的 Lee–Yang 母函数对数 \(L_S(t)\) 有 \(L'_S(t)\ge t/(1+t^2d_S/6)\)（有限自由宿主后取极限）。按 \(0\le t\le h\sqrt{V_S}\) 积分得
 \[
  \frac3{d_S}\log(1+h^2 V_S d_S/6)\le C_f S^3P(h).
 \]
-每个充分大的有限支撑窗有 \(d_S>0\)，可保留对角上的负四阶项。用 \(V_S\asymp_f S^3\chi_S\) 并写 \(x=S^3P(h)d_S\)，得到 \(\log(1+c_fzx)\le C_fx\)。当 \(x\le1\)，由 \(e^{C_fx}-1\le C_f' x\) 可知 \(z\) 至多为固定常数。因此 \(z\) 超过足够大的固定门槛时，先有 \(x>1\)，再把它代回对数即可得 (1)。同一实轴母函数在 \(h=b_R,\ S=R\) 处有统一正下界，因为 \(d_R\le2\)。故 \(K_R\ge c_f>0\)。[Lee–Yang 导数界](bulk-critical-isotherm.md) · [连续场压强与原格铺砖](https://github.com/ACACIA0047/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-uniqueness-scale-path/work/bulk-magnetic-profile.md)
+每个充分大的有限支撑窗有 \(d_S>0\)，可保留对角上的负四阶项。用 \(V_S\asymp_f S^3\chi_S\) 并写 \(x=S^3P(h)d_S\)，得到 \(\log(1+c_fzx)\le C_fx\)。当 \(x\le1\)，由 \(e^{C_fx}-1\le C_f' x\) 可知 \(z\) 至多为固定常数。因此 \(z\) 超过足够大的固定门槛时，先有 \(x>1\)，再把它代回对数即可得 (1)。同一实轴母函数在 \(h=b_R,\ S=R\) 处有统一正下界，因为 \(d_R\le2\)。故 \(K_R\ge c_f>0\)。[Lee–Yang 导数界](bulk-critical-isotherm.md) · [连续场压强与原格铺砖](https://github.com/TheorySwampland/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-uniqueness-scale-path/work/bulk-magnetic-profile.md)
 
 ## 磁化率跨过压强门槛的宽度
 
@@ -86,7 +86,7 @@
 
 ## 等温线偏离二次压强的尺度比例
 
-在 \(p_*=3/2\) 下，早先的同格结果已给出 \(m(h)=h^{1/3+o(1)}\) 以及零场亚临界磁化率 \(\chi(\beta_c-t)=t^{-1+o(1)}\)。此处沿用该结论。其输入是临界空间二点包络 \(G_c(x)\le C_p(1+|x|)^{-p}\) 对每个 \(p<3/2\) 成立。由亚临界泡图的内外分割和零场微分不等式，得 \(B(\beta_c-t)\le C_p t^{-(3-2p)/p}\)；取 \(9/7<p<3/2\) 后可用 Aizenman–Fernández 的情形 3。原文式 (1.8)、(1.10) 在期刊第 395–396 页列出所需泡图假设及均匀场上界，式 (A.4) 在第 441–442 页给出 Ising 的零场微分不等式。由 \(P(h)=\int_0^h m(v)dv\) 及单调性即得 \(P(h)=h^{4/3+o(1)}\)，此处只取对数指数。[先前的零场及等温线推导 (1)、(3)–(5)](https://github.com/ACACIA0047/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-lorentzian/work/critical-field-alternative.md) · [Aizenman–Fernández 原文](https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf)
+在 \(p_*=3/2\) 下，早先的同格结果已给出 \(m(h)=h^{1/3+o(1)}\) 以及零场亚临界磁化率 \(\chi(\beta_c-t)=t^{-1+o(1)}\)。此处沿用该结论。其输入是临界空间二点包络 \(G_c(x)\le C_p(1+|x|)^{-p}\) 对每个 \(p<3/2\) 成立。由亚临界泡图的内外分割和零场微分不等式，得 \(B(\beta_c-t)\le C_p t^{-(3-2p)/p}\)；取 \(9/7<p<3/2\) 后可用 Aizenman–Fernández 的情形 3。原文式 (1.8)、(1.10) 在期刊第 395–396 页列出所需泡图假设及均匀场上界，式 (A.4) 在第 441–442 页给出 Ising 的零场微分不等式。由 \(P(h)=\int_0^h m(v)dv\) 及单调性即得 \(P(h)=h^{4/3+o(1)}\)，此处只取对数指数。[先前的零场及等温线推导 (1)、(3)–(5)](https://github.com/TheorySwampland/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-lorentzian/work/critical-field-alternative.md) · [Aizenman–Fernández 原文](https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf)
 
 这个指数允许把真实均匀场的非线性响应与二点谱的对数斜率按每个压强阈值配对。记
 \[
@@ -115,6 +115,6 @@
  \left(K_R>K,\ \frac{b_Rm(b_R)}{P(b_R)}\le2-\epsilon_\alpha\right)
              \ \ge\ \alpha .                                        \tag{7}
 \]
-这是 (6) 与 (3) 的交集估计。取适当充分慢的确定阈值 \(K=K_L\to\infty\) 也成立，只需对前 \(j\) 个整数阈值依次选足够大的起始截止。若 \(P(h)\) 在零处正则变化，则指数已锁定为 \(4/3\)，由凸性与割线夹逼有 \(h m(h)/P(h)\to4/3\)。在此附加条件下，(3) 使每个固定 \(K\) 的有界压强宽度均仅占 \(o(1)\)；这个推论无需假定空间二点正则变化。此前在**空间二点**正则变化或满足两侧常数倍纯幂界时，已有所有原宽 \(K_R\to\infty\) 的定量估计。[同格先前的四阶与等温线界 (5)–(7)](https://github.com/ACACIA0047/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-lorentzian/work/gaussian-critical-thermodynamics.md)
+这是 (6) 与 (3) 的交集估计。取适当充分慢的确定阈值 \(K=K_L\to\infty\) 也成立，只需对前 \(j\) 个整数阈值依次选足够大的起始截止。若 \(P(h)\) 在零处正则变化，则指数已锁定为 \(4/3\)，由凸性与割线夹逼有 \(h m(h)/P(h)\to4/3\)。在此附加条件下，(3) 使每个固定 \(K\) 的有界压强宽度均仅占 \(o(1)\)；这个推论无需假定空间二点正则变化。此前在**空间二点**正则变化或满足两侧常数倍纯幂界时，已有所有原宽 \(K_R\to\infty\) 的定量估计。[同格先前的四阶与等温线界 (5)–(7)](https://github.com/TheorySwampland/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-lorentzian/work/gaussian-critical-thermodynamics.md)
 
-此前已有有限连续压强与无质量原子的非高斯判据。这里的 (1)–(2) 在原窗读出缺口，并且 (3) 涉及真实均匀场的导数。现有零场及等温线估计仍未给出越过 (2) 密度门槛的压强上界，亦未证实有界压强与偏离二次响应在正比例宽度相遇。[有限压强与无质量原子的判据](https://github.com/ACACIA0047/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-uniqueness-scale-path/work/magnetic-crossover.md)
+此前已有有限连续压强与无质量原子的非高斯判据。这里的 (1)–(2) 在原窗读出缺口，并且 (3) 涉及真实均匀场的导数。现有零场及等温线估计仍未给出越过 (2) 密度门槛的压强上界，亦未证实有界压强与偏离二次响应在正比例宽度相遇。[有限压强与无质量原子的判据](https://github.com/TheorySwampland/ising-model-cache/blob/db8ccceac5fee9a4fc4ca0fd29db61acc8aca9ae/research/critical-3d-ising-uniqueness-scale-path/work/magnetic-crossover.md)

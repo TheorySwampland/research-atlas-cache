@@ -17,7 +17,7 @@ $$
 $$
 特别允许 $k=0$，$f$ 取任一正体积有界立方的指标。更强的局部结论为，对每个固定的 $x$，随机变量 $m_1(x),\ldots,m_n(x)$ 线性独立。
 
-这里的正定性是对任意**固定**的一组不同场律，不声称任意逼近的模型对之间有统一缺口。若给来自实际格距的任意两条同一探针方差规范切线，都能在一个这样的频率使二阶矩阵奇异，便即得完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，见[量词转换](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。这项前件仍待证，不再需要所有切线先有尺度律。
+这里的正定性是对任意**固定**的一组不同场律，不声称任意逼近的模型对之间有统一缺口。若给来自实际格距的任意两条同一探针方差规范切线，都能在一个这样的频率使二阶矩阵奇异，便即得完整 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，见[量词转换](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。这项前件仍待证，不再需要所有切线先有尺度律。
 
 ## 规则和局部梯度
 

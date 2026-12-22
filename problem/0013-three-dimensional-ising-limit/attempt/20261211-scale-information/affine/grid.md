@@ -25,7 +25,7 @@ $$
 
 固定任意整数 $n\ge2$ 和任一同时含正负号的 $\epsilon=(\epsilon_1,\ldots,\epsilon_n)\in\{-1,1\}^n$。设 $\mathcal A_N$ 为所有整数 $L\ge N$ 和 $R_1\ge N,\ R_{j+1}\ge N R_j$ 所成的表。则在上述前提下，以下各项等价。
 
-* [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 成立。
+* [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 成立。
 * 该组固定参数满足
 $$
     \lim_{N\to\infty}\sup_{\mathcal A_N}

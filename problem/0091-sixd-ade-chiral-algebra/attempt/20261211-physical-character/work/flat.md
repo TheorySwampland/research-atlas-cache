@@ -10,7 +10,7 @@ q=Q_{\mathbf1,3}+Q_{\mathbf2,4},\qquad
 s=S_{\mathbf4}^{3}-S_{\mathbf3}^{4},\qquad D=q+u s,\qquad
 D^2=u(h_2-h_3-2r).
 $$
-$u=1$ 时是题定超荷与第四个手征超荷之和。所有谐和代表都被每个分量杀掉，$q$ 的 Hodge 核即原题空间，见[已用的 Hodge 比较](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)。对 $u$ 赋形式荷
+$u=1$ 时是题定超荷与第四个手征超荷之和。所有谐和代表都被每个分量杀掉，$q$ 的 Hodge 核即原题空间，见[已用的 Hodge 比较](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)。对 $u$ 赋形式荷
 $$
 (\Delta,h_1,R)=(1,-1,1).
 $$

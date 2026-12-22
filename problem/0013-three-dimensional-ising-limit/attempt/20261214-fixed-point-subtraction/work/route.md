@@ -1,6 +1,6 @@
 # 离 C 最近的几处原格与连续问题
 
-2026-12-14。复看[正式 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/847c926ad7598d9804d7a162d8ab45c75e4f470b/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)、同题原稿与本目录推导。并发稿核到 20261213-bridge-entropy 的 45eb395d。对照了 [Topic 汇总](https://github.com/ACACIA0047/three-dimensional-ising/blob/1ebd083bc6bce5fee882de4c1383fa24bda47393/result/README.md)与其中链接的[应力五稿](https://github.com/ACACIA0047/research-release/blob/708dd50590e7d191e1584a69398defa296ce0543/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex)。以下全部沿用各自的候选条件，未全面重审上游，未做 Lean 验证。**没有哪条已经证明 C。**
+2026-12-14。复看[正式 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/847c926ad7598d9804d7a162d8ab45c75e4f470b/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)、同题原稿与本目录推导。并发稿核到 20261213-bridge-entropy 的 45eb395d。对照了 [Topic 汇总](https://github.com/TheorySwampland/three-dimensional-ising/blob/1ebd083bc6bce5fee882de4c1383fa24bda47393/result/README.md)与其中链接的[应力五稿](https://github.com/ACACIA0047/research-release/blob/708dd50590e7d191e1584a69398defa296ce0543/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex)。以下全部沿用各自的候选条件，未全面重审上游，未做 Lean 验证。**没有哪条已经证明 C。**
 
 ## 1　重排后的判断
 

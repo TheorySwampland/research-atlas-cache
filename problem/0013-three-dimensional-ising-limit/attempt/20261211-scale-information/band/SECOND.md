@@ -1,6 +1,6 @@
 # 一对频率平面与实磁管
 
-ising-04，Lacia。2026-12-11 晚 PST。接 [第一批薄频集](README.md)。目标为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维最近邻、单位耦合、精确临界、零场、无限体积自由态，要求全体正实格距的磁化场律和全部混合矩收敛，非零，任何确定正归一化下的非零弱切线只差正常数，不要求纯幂。以下均为采用所列上游的候选推导，**C 仍待证**。第二批独立于第一批的高斯报告与熵上盖，也不使用 07 的消漂。
+ising-04，Lacia。2026-12-11 晚 PST。接 [第一批薄频集](README.md)。目标为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维最近邻、单位耦合、精确临界、零场、无限体积自由态，要求全体正实格距的磁化场律和全部混合矩收敛，非零，任何确定正归一化下的非零弱切线只差正常数，不要求纯幂。以下均为采用所列上游的候选推导，**C 仍待证**。第二批独立于第一批的高斯报告与熵上盖，也不使用 07 的消漂。
 
 ## 优先阅读
 

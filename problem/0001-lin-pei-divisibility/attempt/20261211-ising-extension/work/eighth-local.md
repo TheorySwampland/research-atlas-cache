@@ -15,7 +15,7 @@
 
 ## Hermitian 格
 
-设 $\zeta=\zeta_8$，$E=\mathbb Q(\zeta)$，$F=\mathbb Q(s)$，$s=\sqrt2=\zeta-\zeta^3$，$\pi=1-\zeta$。沿用[奇幺模情形的构造](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-odd-root-replacement.md#integral-hermitian-form)，在 $C$ 上取 $\zeta x=\nu x$，置
+设 $\zeta=\zeta_8$，$E=\mathbb Q(\zeta)$，$F=\mathbb Q(s)$，$s=\sqrt2=\zeta-\zeta^3$，$\pi=1-\zeta$。沿用[奇幺模情形的构造](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/order-eight-odd-root-replacement.md#integral-hermitian-form)，在 $C$ 上取 $\zeta x=\nu x$，置
 \[
  H(x,y)=\sum_{j=0}^3(x,\nu^j y)\zeta^j,\qquad B=H/2.
 \]

@@ -25,7 +25,7 @@ The last expression also defines two auxiliary algebraic ranks:
 \]
 These are not additional physical gauge theories. They make the exact rank identities uniform. The rank-one identity follows from $\mathcal I_{U(1)}=\operatorname{PE}[f]$ and $\operatorname{PE}[x]=(1-x)^{-1}$.
 
-The inherited [finite-head transfer, equations (13)--(19)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-dense-assembly-finite-head-transfer-61.md) gives, at every transverse cutoff $K\ge0$,
+The inherited [finite-head transfer, equations (13)--(19)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/fa83ee2114784bf15feb4deebdc192b9a7d71d37/research/n4-sym-index-dressed-entropy/work/scalar-dense-assembly-finite-head-transfer-61.md) gives, at every transverse cutoff $K\ge0$,
 \[
 [\mathscr P_m]_{H\le K}=\Phi_{m,K}(\mathcal O_K;x),
 \tag{3}

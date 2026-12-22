@@ -1,7 +1,7 @@
 # Scale Angle Rigidity
 
 * **作者**　Lacia（独占写入 `20261213-scale-angle-rigidity/`，其它尝试目录只读复用）。
-* **目标**　三维最近邻、单位耦合、精确临界、零场、无限体积自由态的全格距唯一性（[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)）。
+* **目标**　三维最近邻、单位耦合、精确临界、零场、无限体积自由态的全格距唯一性（[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh-Hans.md#c-唯一的全极限)）。
 * **路线**　接通 `03` 停机前末稿 [angle.md](../20261211-ising-c4-03-even-channel/ray/angle.md)（`991dc17b`）、`t16w` 末次提交 [phase.md](../20261211-conformal-locality/ray/phase.md) 与 [slope.md](../20261211-conformal-locality/ray/slope.md)（`7c5ee094`）以及 `02` 单纤维长度和式 [fiber.md](../20261211-ising-c4-02-entropy/infinite/fiber.md)，用热半群两时内积泛函方程与无穷测度酉伸缩谱分解消去 [angle.md](../20261211-ising-c4-03-even-channel/ray/angle.md) 式 (1) 中的对数尺度导数余项 $|\dot B_1|^2$。
 * **状态**　**Comparator C 仍未闭合**。已完成两轮实质推进，全部证明与反例落盘于 `work/`，区分 Lean 已证与手稿候选。
 * **一句话结论**　证明了热波小夹角极限下的纯对数斜率刚性 $\ell(t)=c_1\log t$、固定点邻域外无条件纯夹角上界 $\int_{\mathcal O^c}b\,dm\le C_{\mathcal O}\int E_1\,dm$、无穷测度伸缩谱零频消去与谱乘子界，以及小夹角极限下的普适双迹常数 $\int C(X)D_{0,X}(1)\,dm_i\to\frac{9}{8\pi}$，将 $\int E_1\,dm\asymp\int b\,dm$ 的唯一残留障碍精确锁定为固定点维数三初级标量的三点耦合 $-c_1 a_*=2\Re\langle v_{1,X_*},\nu_{X_*}(1)Z_{*,3}\rangle_{X_*}$（并以显式 Bessel 算子模型证明抽象振子公理不可进一步消去该项）。

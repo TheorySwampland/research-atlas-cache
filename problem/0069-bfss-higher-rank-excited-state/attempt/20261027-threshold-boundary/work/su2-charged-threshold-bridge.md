@@ -152,7 +152,7 @@ The new color step is the exact estimate
 
 The finite fermionic part of G also vanishes after multiplication by h. Testing (15) against compactly supported phase-space operators therefore forces the classical color Gauss moment to zero. It is not required that G_a u vanish exactly before the limit. Thus the measure is supported on the full constrained classical SU(2) problem, whose exact minimum is F. This proves (11).
 
-The standard background is semiclassical defect-measure compactness, as used in the source [singlet lower proof](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-lower.md), Sections “Scaling and tightness” through “Exact angular and gauge support”. The classical Gauss-constrained minimum is proved in [the pinned classical note](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-classical-minimum.md). The changed hypothesis tau=o(k) is justified by (15), rather than imported from the singlet statement.
+The standard background is semiclassical defect-measure compactness, as used in the source [singlet lower proof](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-lower.md), Sections “Scaling and tightness” through “Exact angular and gauge support”. The classical Gauss-constrained minimum is proved in [the pinned classical note](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-classical-minimum.md). The changed hypothesis tau=o(k) is justified by (15), rather than imported from the singlet statement.
 
 ## 5. Uniformity over the entire low-grade sector
 
@@ -225,7 +225,7 @@ Spectral grade or child projections of the flat pullback can have tails outside 
 
 ## 7. Interpretation and remaining obligation
 
-The source's [sharp ordinary-sector threshold theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md), equation (4), supplies (3) for E_k=inf sigma_ess(H_(3,rho^(k))). Its full exterior comparison remains an explicitly inherited research premise; a channel-model threshold alone would not justify this substitution.
+The source's [sharp ordinary-sector threshold theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md), equation (4), supplies (3) for E_k=inf sigma_ess(H_(3,rho^(k))). Its full exterior comparison remains an explicitly inherited research premise; a channel-model threshold alone would not justify this substitution.
 
 Under that premise, the entire constrained local fast complement lies above the **actual** sector threshold by sR_k at some R_k=o(E_k). This is no longer just the nonsharp explicit-baseline statement. However, the constrained local form is not a reducing global spectral subspace. Ground projection currents, chart boundaries, other shapes and the interacting corrected ground graph still have to be controlled before constructing a global Feshbach inverse.
 

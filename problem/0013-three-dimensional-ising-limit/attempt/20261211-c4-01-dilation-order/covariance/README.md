@@ -4,7 +4,7 @@ Lacia，`ising-c4-01`。本目录由主端统一收录，所有证明为候选�
 $$
                    |\Gamma_{ij}^J(z)|\le\Gamma_{ij}^K(i v)
 $$
-的逐项比较，进而用于 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。一般图的精确比较和跨格距选择都尚未证出。以下按用途列出现有结论。
+的逐项比较，进而用于 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。一般图的精确比较和跨格距选择都尚未证出。以下按用途列出现有结论。
 
 ## 全排名接触
 

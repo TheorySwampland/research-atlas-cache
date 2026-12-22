@@ -23,7 +23,7 @@ $$
            -\frac1{e^{-u}+1}.
 $$
 
-则 $J_u\ge0$，且固定两态限制到更小代数时它不增。这是相对 Tomita 形式的预解变分原理，也见 [Faulkner 引理 17 的证明](https://arxiv.org/html/2611.11920v1#S4)和[局部损失](https://github.com/ACACIA0047/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/work/localized-entropy-deficit.md)。由对数积分公式，
+则 $J_u\ge0$，且固定两态限制到更小代数时它不增。这是相对 Tomita 形式的预解变分原理，也见 [Faulkner 引理 17 的证明](https://arxiv.org/html/2611.11920v1#S4)和[局部损失](https://github.com/TheorySwampland/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/work/localized-entropy-deficit.md)。由对数积分公式，
 
 $$
  D_s=\int_{-\infty}^\infty e^{-u} J_u(A_s(s))\,du .

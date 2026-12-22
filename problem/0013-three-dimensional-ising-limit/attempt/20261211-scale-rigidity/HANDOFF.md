@@ -1,6 +1,6 @@
 # 续研入口
 
-本端 t16y，原 t13w。目标与基本引用见 [ATTEMPT.md](ATTEMPT.md)，各批新结论见 [FORUM.md](FORUM.md)。只考虑[完整 C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。**C 未证。** 本端所称实际切线只指固定三维最近邻单位耦合、精确临界、零磁场、无限体积自由态沿正实格距所得的方差归一弱子列极限。核计算常换到轴距一的二点 $K(1)=1$，不约束格上的慢变因子。下列推导各有证明文本，跨端前提沿用工作稿，依 Owner 的惰性复核按需查验。没有把整链作为已核定定理，没有作 Lean 形式化。
+本端 t16y，原 t13w。目标与基本引用见 [ATTEMPT.md](ATTEMPT.md)，各批新结论见 [FORUM.md](FORUM.md)。只考虑[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。**C 未证。** 本端所称实际切线只指固定三维最近邻单位耦合、精确临界、零磁场、无限体积自由态沿正实格距所得的方差归一弱子列极限。核计算常换到轴距一的二点 $K(1)=1$，不约束格上的慢变因子。下列推导各有证明文本，跨端前提沿用工作稿，依 Owner 的惰性复核按需查验。没有把整链作为已核定定理，没有作 Lean 形式化。
 
 ## 优先接续的缺口
 
@@ -127,4 +127,4 @@ $\xi$ 为面磁迹，$V$ 为[单腿磁速度 (1)–(6)](traceprobe/velocity.md)�
 
 上述路线若使每条实际切线固定，仍要接 [07 排慢漂移](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。若仅在轨道两端得到固定点，需要 [10 极值首次退出](../20261211-ising-c4-10-replica-coupling/hinge/exit.md)的相应严格次序或单峰稿中逐阶取极值的版本。这些引用包含局部图表、记忆、原格停留段等候选输入。
 
-得到固定探针全律唯一后，用[题面辅助命题](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#辅助命题)对应的紧性与矩收敛输入恢复全网格混合矩和非零性。若另有确定正单位的非零弱极限，另单位与本单位之比不能沿子列趋零或趋无穷，前者给零场，后者破坏固定探针的紧性。比值取收敛子列得到正标量倍，方差一探针还能唯一确定该倍数。
+得到固定探针全律唯一后，用[题面辅助命题](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#辅助命题)对应的紧性与矩收敛输入恢复全网格混合矩和非零性。若另有确定正单位的非零弱极限，另单位与本单位之比不能沿子列趋零或趋无穷，前者给零场，后者破坏固定探针的紧性。比值取收敛子列得到正标量倍，方差一探针还能唯一确定该倍数。

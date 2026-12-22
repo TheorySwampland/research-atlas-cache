@@ -16,7 +16,7 @@ b_i=\Theta^{-1}h_i^*L_i,
 \qquad L_i\text{ nef on }B_i,\qquad \Theta>0.
 \tag{HE2}
 \]
-This is [source KPM11–12 and KPM21–22](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md). In particular
+This is [source KPM11–12 and KPM21–22](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md). In particular
 \[
 b_iC=0\quad\text{for every }h_i\text{-exceptional prime }C.
 \tag{HE3}
@@ -373,7 +373,7 @@ The rational klt bases have \(e(B_i)=2+\rho(B_i)\le22\), \(\rho(B_i)\le20\), and
 \[
 \#\operatorname{Sing}W_i\le19,\qquad rK_{W_i}\text{ Cartier}.
 \]
-Delete \(\operatorname{Sing}B_i\cup f_i(\operatorname{Sing}W_i)\), at most thirty-eight points on each side. On the remaining smooth open set the conic Euler formula applies. Each omitted reduced fiber has Euler characteristic at most \(2r+1\), by [source CB19 and its following local-cover argument](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
+Delete \(\operatorname{Sing}B_i\cup f_i(\operatorname{Sing}W_i)\), at most thirty-eight points on each side. On the remaining smooth open set the conic Euler formula applies. Each omitted reduced fiber has Euler characteristic at most \(2r+1\), by [source CB19 and its following local-cover argument](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
 
 The same accounting as in the all-actions topology note, now using (HE32), gives
 \[
@@ -398,7 +398,7 @@ G_{m,H}=(1+rK)L,
 Q_{m,H}=\max_{0\le d\le rM_{m,H}}D'_d+2+19\cdot119.
 \tag{HE35}
 \]
-The source [terminal-MMP and semistable formulas FT23–41](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md) imply
+The source [terminal-MMP and semistable formulas FT23–41](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md) imply
 \[
 \boxed{\begin{aligned}
 h^{1,1}(X_t)&\le41+(r+1)M_{m,H},\\

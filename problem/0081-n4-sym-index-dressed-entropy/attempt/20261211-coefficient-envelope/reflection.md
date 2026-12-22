@@ -49,7 +49,7 @@
 
 ## 有限插入的分母
 
-这里使用 [Stembridge, Graded multiplicities in the Macdonald kernel, Part I](https://public.websites.umich.edu/jrs/papers/gradmult.pdf) 的 Theorem 3.3 及 Theorem 6.1。前者的本机约定见 [有限递推 (4)–(6)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/macdonald-analytic-insertion-continuation-34.md)，后者见 [有限插入分母 (2)–(6)](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/macdonald-universal-insertion-denominator-34.md)。这里补上与插入总次数对应的简单公共截断。
+这里使用 [Stembridge, Graded multiplicities in the Macdonald kernel, Part I](https://public.websites.umich.edu/jrs/papers/gradmult.pdf) 的 Theorem 3.3 及 Theorem 6.1。前者的本机约定见 [有限递推 (4)–(6)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/71848fd86fbdabea753d3a999af50b2054a24ccf/research/n4-sym-index-dressed-entropy/work/macdonald-analytic-insertion-continuation-34.md)，后者见 [有限插入分母 (2)–(6)](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/71848fd86fbdabea753d3a999af50b2054a24ccf/research/n4-sym-index-dressed-entropy/work/macdonald-universal-insertion-denominator-34.md)。这里补上与插入总次数对应的简单公共截断。
 
 对占优整数权 $\lambda_1\ge\cdots\ge\lambda_N$，$\sum\lambda_i=0$，记 $L(\lambda)=\sum(\lambda_i)_+$。考察 $\mathbb M_{p,t}(\chi_\lambda)$，用逆字符也一样。若 $L(\lambda)\le K$，则 $D_K$ 清除其全部分母。事实上用第一基本余权的三角递推，非零 $\lambda$ 的对角项为
 \[

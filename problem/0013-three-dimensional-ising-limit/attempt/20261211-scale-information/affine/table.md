@@ -1,6 +1,6 @@
 # 一枚固定盒内同一站的任意有限张符号表
 
-ising-04，Lacia。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。模型是三维最近邻、单位耦合、精确临界、零场、无限体积自由态。沿用 [固定盒单比特 (1)](finite.md)、[反对称实源 (1)](odd.md) 和 [低频压制 (1)](highpass.md) 以及各页列出的候选上游。全篇只有一枚物理盒、一枚站点和一份纯白噪声。先给不同模型的联合密度，再列 C 的两个等价检验。最后一个检验另用 07 的全尺度律分支。尚未证明原格所需的概率上盖。
+ising-04，Lacia。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。模型是三维最近邻、单位耦合、精确临界、零场、无限体积自由态。沿用 [固定盒单比特 (1)](finite.md)、[反对称实源 (1)](odd.md) 和 [低频压制 (1)](highpass.md) 以及各页列出的候选上游。全篇只有一枚物理盒、一枚站点和一份纯白噪声。先给不同模型的联合密度，再列 C 的两个等价检验。最后一个检验另用 07 的全尺度律分支。尚未证明原格所需的概率上盖。
 
 ## 联合密度
 

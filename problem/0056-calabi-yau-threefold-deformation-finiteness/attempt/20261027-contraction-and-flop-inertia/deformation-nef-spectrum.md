@@ -277,7 +277,7 @@ The argument therefore supplies a complete deformation-invariant numerical selec
 [mst]: https://www.pure.ed.ac.uk/ws/portalfiles/portal/77051018/1610.08932.pd.pdf
 [szendroi]: https://people.maths.ox.ac.uk/szendroi/finite_JLMS.pdf
 [vanishing]: https://www.math.kyoto-u.ac.jp/~fujino/cano-vani-bessatsu.pdf
-[source-birational]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-birational-counterexample.md
+[source-birational]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-birational-counterexample.md
 
 - W. Lutz, *The Morrison cone conjecture under deformation*, arXiv:2410.05949v3 (14 September 2026). The inputs are specified in Section 2; the openness-of-versality/common-very-general-point argument is in the proof of Theorem 1.1 at the end of Section 6. The small-root geometric realization, rather than a claim about arbitrary flops, supplies Chern and cubic preservation.
 - D. Martinelli, S. Schreieder and L. Tasin, *On the number and boundedness of log minimal models of general type*, Ann. Sci. Éc. Norm. Supér. (4) 53 (2020), 1183--1207; Corollary 10, printed p. 4. This gives algebraic boundedness for klt numerically K-trivial varieties with a bounded nef-big Cartier volume.

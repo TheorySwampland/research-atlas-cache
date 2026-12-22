@@ -17,7 +17,7 @@
 
 ## Provenance
 
-只读源单元固定于 `ACACIA0047/syk-r-concentration` 的 `6a5d7c246b392972ddbc4c51fea1fe70cc464d35`，路径 `research/syk-r-charge-concentration-2`；本次读取远端 main 时仍为该提交。目标仓库前十批以 `f0a605ed864c90ad3f231cf00d12be5004b3ee4d` 为已发布基线，继续时读到的 main 为 `520d11a71d31f4ead628c40173cb1fea976e5cc1`。
+只读源单元固定于 `TheorySwampland/syk-r-concentration` 的 `6a5d7c246b392972ddbc4c51fea1fe70cc464d35`，路径 `research/syk-r-charge-concentration-2`；本次读取远端 main 时仍为该提交。目标仓库前十批以 `f0a605ed864c90ad3f231cf00d12be5004b3ee4d` 为已发布基线，继续时读到的 main 为 `520d11a71d31f4ead628c40173cb1fea976e5cc1`。
 
 本批只修改当前 attempt。旧的 top-injection 等条件仍按[来源清单](source.md)和前十批成果保留，不因本批而消失。上一轮中断后只恢复到进度摘要，未恢复四份未提交草稿的证明文本；这些摘要不作为本批证明输入，也不声称已经发布它们。
 

@@ -198,7 +198,7 @@ e(W_i)=2e(B_i)+e(\Delta_i)-\nu_i^\Delta.
 \]
 The conic presentation and its local determinant analysis are the ones in
 [Mori–Prokhorov, Corollary 2.4.2](https://www.kurims.kyoto-u.ac.jp/~prims/pdf/44-2/44-2-13.pdf)
-and the pinned [source conic-base note, following (CB19)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
+and the pinned [source conic-base note, following (CB19)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md).
 Smoothness of the total space makes the discriminant smooth at rank two and an ordinary node at rank one.
 
 Finite pullback injects \(N^1(B_i)_{\mathbb R}\) into \(N^1(S)_{\mathbb R}\), so \(\rho(B_i)\le20\). The Mori contraction has relative Picard number one; hence \(\rho(W_i)\le21\). Smooth rationality of \(B_i\) gives \(e(B_i)=2+\rho(B_i)\), and smooth rational connectedness of \(W_i\) gives \(b_1=b_5=0\) and \(b_2=b_4=\rho(W_i)\). Substitution into (AT21)–(AT22) gives the exact formula

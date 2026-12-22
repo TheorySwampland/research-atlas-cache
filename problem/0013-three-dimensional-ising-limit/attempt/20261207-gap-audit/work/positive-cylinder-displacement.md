@@ -63,7 +63,7 @@
                          S_W^2\,d_r\ge c_\eta v_W.                    \tag{7}
 \]
 
-这里使用[单壁磁响应的证明](cylinder-wall-memory.md)中的两个有限量估计，说明其输入如何得到。把两份镜像体窗放入双向无限宽 \(W\) 自由侧柱，间隙 \(\lfloor r/2\rfloor\)。点对的 \(\ell^1\) 距离至多 \(r\)，全格二点至少 \(q(r)\)。六面镜像比较在柱内每对损失至多 \(Cq(\lfloor cW\rfloor)\le C h_r/M\)。按 (6) 选 \(M\)，近窗腿便至少是 \(c_\eta h_r\)，而原窗方差 \(V_\infty\le C h_r\)。同一根柱的轴向正转移、镜像两窗和谱 Jensen 将该腿延长到 \(W+O(r)\)，保留常数 \(c_{\eta,M}h_r\)，所有常数都与 \(r\) 无关。将左侧窗附近的第零面钉正，混合 Lee–Yang 响应和负四阶增键上送给右方单壁体窗均值 \(m_+\) 以 \(m_+^2\ge 3 C_{\rm leg}^3/(2d_r V_\infty^2)\)。右窗取在深度 \(W\) 及其之后。单壁柱的层律从全正起始随深度随机递减，由吸引性和转移的马尔可夫性质得到；在 \(2W\) 加另一张正壁也增加中层均值。因此与体窗横向边缘相同的 \(S_W\ge m_+\)。固定倍径的 \(v_W\asymp_M v_r\) 完成 (7)。[混合磁响应](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md) · [负四阶增键单调性的勘误](https://arxiv.org/abs/2611.09151)
+这里使用[单壁磁响应的证明](cylinder-wall-memory.md)中的两个有限量估计，说明其输入如何得到。把两份镜像体窗放入双向无限宽 \(W\) 自由侧柱，间隙 \(\lfloor r/2\rfloor\)。点对的 \(\ell^1\) 距离至多 \(r\)，全格二点至少 \(q(r)\)。六面镜像比较在柱内每对损失至多 \(Cq(\lfloor cW\rfloor)\le C h_r/M\)。按 (6) 选 \(M\)，近窗腿便至少是 \(c_\eta h_r\)，而原窗方差 \(V_\infty\le C h_r\)。同一根柱的轴向正转移、镜像两窗和谱 Jensen 将该腿延长到 \(W+O(r)\)，保留常数 \(c_{\eta,M}h_r\)，所有常数都与 \(r\) 无关。将左侧窗附近的第零面钉正，混合 Lee–Yang 响应和负四阶增键上送给右方单壁体窗均值 \(m_+\) 以 \(m_+^2\ge 3 C_{\rm leg}^3/(2d_r V_\infty^2)\)。右窗取在深度 \(W\) 及其之后。单壁柱的层律从全正起始随深度随机递减，由吸引性和转移的马尔可夫性质得到；在 \(2W\) 加另一张正壁也增加中层均值。因此与体窗横向边缘相同的 \(S_W\ge m_+\)。固定倍径的 \(v_W\asymp_M v_r\) 完成 (7)。[混合磁响应](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md) · [负四阶增键单调性的勘误](https://arxiv.org/abs/2611.09151)
 
 合并 (5) 与 (7)，每个满足 (6) 的 \(r\) 均有
 \[
@@ -78,7 +78,7 @@
  \frac1N\sum_{j\le N/2} L_j
       \le o(1)+\frac{C}{N}\sum_{k\le N}\sqrt{D_{2^k}} .
 \]
-而 (7) 使 \(L_j\to\infty\) 于正下密度的平移后增长步。左侧趋无穷，与 (2) 矛盾。方差归一的场紧性、矩传递与前文相同。[四个分离窗的原校准](../../20261205-four-source-bubble/four-point.md) · [边际正盒单臂的所有尺度上界](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [原场的拓扑与矩传递](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
+而 (7) 使 \(L_j\to\infty\) 于正下密度的平移后增长步。左侧趋无穷，与 (2) 矛盾。方差归一的场紧性、矩传递与前文相同。[四个分离窗的原校准](../../20261205-four-source-bubble/four-point.md) · [边际正盒单臂的所有尺度上界](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [原场的拓扑与矩传递](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
 
 ## 两份独立样本中可以直接计数的事件
 

@@ -2,7 +2,7 @@
 
 **Second-batch update (2026-10-29 UTC).** A stronger obstruction now follows from [source-relation.md](source-relation.md): the complete original source has \(W_n=\beta_nq_\omega+d_2\mathcal B_n^{\mathrm{sel}}\). Thus every genuine physically graded character kills the selected cycle, including any new non-inner or higher-conductor positive-mode construction. The historical candidate and conductor results below remain valid; the current continuation retains the matrix transport terms in [decorated-period.md](decorated-period.md), without assigning them the physical half-value.
 
-Research date: 2026-10-28. Reference commit: `edd7239f8a61783a03d6cfcba003655f43e8bae1` in `ACACIA0047/lin-pei-divisibility`. All claims below are author derivations. The original VOA target is not solved and no physical selected character is constructed.
+Research date: 2026-10-28. Reference commit: `edd7239f8a61783a03d6cfcba003655f43e8bae1` in `TheorySwampland/lin-pei-divisibility`. All claims below are author derivations. The original VOA target is not solved and no physical selected character is constructed.
 
 ## Input and scope
 
@@ -32,7 +32,7 @@ B_r(\varphi,v)=\frac{z_1}{z_2}
 \omega\otimes v\otimes\varphi\otimes\mathbf1
 \]
 
-is an allowed original rational kernel. Substituting `a=omega,m=1` into the complete endpoint relation (6) of [holomorphic-cycle-period.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md) gives
+is an allowed original rational kernel. Substituting `a=omega,m=1` into the complete endpoint relation (6) of [holomorphic-cycle-period.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md) gives
 
 \[
 d_2B_r=q_r-Q(Tv,0;\varphi)
@@ -238,7 +238,7 @@ One must also avoid a misleading rational lift on the quotient target itself: it
 
 ## Current incoming exchange prerequisite
 
-The pinned reference contains a follow-up beyond the five named files: [full-exchange-cap-defect.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md). It computes the complete physical exchange trace using the original inverse Gram tensor:
+The pinned reference contains a follow-up beyond the five named files: [full-exchange-cap-defect.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md). It computes the complete physical exchange trace using the original inverse Gram tensor:
 
 \[
 C_\Phi=\operatorname{Tr}_{S_{2,K}}(\Phi\rho),
@@ -282,7 +282,7 @@ X_r(a)=a_{r-1}e\in S_{\operatorname{wt}a-r}\otimes M
 \quad(r\ge1).
 \]
 
-The full two-current normal-product relation (10) in [holomorphic-cycle-period.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md) imposes, for all `m>=0`,
+The full two-current normal-product relation (10) in [holomorphic-cycle-period.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md) imposes, for all `m>=0`,
 
 \[
 \boxed{

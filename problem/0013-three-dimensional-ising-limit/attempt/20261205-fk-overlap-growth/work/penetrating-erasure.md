@@ -31,7 +31,7 @@
                    G_{\rm film}(x,y)\le C
            \exp\!\left[-\frac{c}{b_l^2}\sqrt{\frac l d}\right].        \tag{3}
 \]
-全高斯反设下，已有[真膜在 \(l\ge d^{1+\eta}\) 时的伸展指数尾](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/face-path-survival.md)。这里保留有限半径的泡图费用。
+全高斯反设下，已有[真膜在 \(l\ge d^{1+\eta}\) 时的伸展指数尾](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/face-path-survival.md)。这里保留有限半径的泡图费用。
 
 取以 \(x\) 为中心、切向半宽 \(l/4\) 的膜内柱 \(P\)，令 \(T=b_l^{-2}\sqrt{l/d}\)。有界 \(T\) 由 \(G\le1\) 处理。大 \(T\) 时在柱内冷却，使用[局部冷长](bulk-capture.md#一次访问的局部厚度)，令 \(r=\lfloor c_0 l/T\rfloor\)、温差 \(D b_l^{3/2}/r^{3/2}\)。\(T\le\sqrt l/b_l^2\) 保证该温差足够小。在柱中少于 \(k=\lfloor c_2 l^{3/2}/(b_l^{3/2}\sqrt T)\rfloor\) 个不同站的原骨架，其未归一权至多 \(C e^{-cT}\)，因为在混合温度下可以从起点迭代锐集，终点一直在柱外，末次磁腿可用一。[有序骨架降温](../../20261130-euclidean-parity-tensor/work/thermally-filled-backbone.md)
 

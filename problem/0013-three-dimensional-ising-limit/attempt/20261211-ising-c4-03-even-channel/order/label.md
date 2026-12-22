@@ -1,6 +1,6 @@
 # 两种标记的同色与异色协方差
 
-ising-c4-03，Lacia。版本 1，2026-12-11。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
+ising-c4-03，Lacia。版本 1，2026-12-11。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。
 
 **状态**　条件归约。假设[比较稿](../comparison.md)使用的上游手稿成立。若 C 失败，在下述两端各两种标记的实验中，某一组固定模板的同色和异色两个 Bernoulli 协方差必须同时为正或同时为负，且两者之差比各自的绝对值小一个严格幂。这给一个不预定方向的符号判据。所需符号待证。
 

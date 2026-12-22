@@ -2,7 +2,7 @@
 
 **Second-batch update (2026-10-29 UTC).** The complete descendant collision in [source-relation.md](source-relation.md) now reduces every conformal return \(e_{r,m}\), and therefore this note's trace-defect packet, to \(Rq_\omega\) by explicit actual two-chains. A physically graded character kills the whole packet already. The previous conditional witness statements remain logically true, but the packet supplies no surviving channel for the required nonzero selected value; no cycle has been added as an artificial boundary.
 
-Reference snapshot: `ACACIA0047/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1`.
+Reference snapshot: `TheorySwampland/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1`.
 
 This note derives a finite family of explicit **original sphere one-cycles** that must detect any physically graded character with the required nonzero selected value. The cycles are not declared boundaries. Their vanishing under an actual endpoint lift is a separate consequence of the complete endpoint/contact theorem. No physical selected character or degree-two physical cochain is constructed.
 
@@ -35,7 +35,7 @@ This is the off-diagonal extension-defect trace. Replacing \(X_r(v)\) by the ord
 
 Let \(d_m=\operatorname{rank}_R S_m\) and retain the actual stress cycle \(q_\omega=Q(\omega,1;\varphi_0)\).
 
-The complete normal-product formula and the integral current-trace lemma in [theta-period-trace-source.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/theta-period-trace-source.md), equations (4), (9)–(10), imply
+The complete normal-product formula and the integral current-trace lemma in [theta-period-trace-source.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/theta-period-trace-source.md), equations (4), (9)–(10), imply
 \[
 \boxed{
 [\Theta_{m,\omega}]
@@ -203,7 +203,7 @@ For \(n\le3\), the packet is empty and (4) already puts \(W_n\) in \(Rq_\omega\)
 
 ## Why an actual endpoint lift kills the packet
 
-If the same actual extension admits a physically graded, full-state endpoint Hasse action through \(J_*\), the original all-Hasse trace theorem in [divided-translation-period.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/divided-translation-period.md) applies for every \(j_r\le J_*\). Its proof retains \(t_h=D_he\), all state-mode contacts, and their original physical trace cancellation. It gives (6) equal to zero for every row in the packet.
+If the same actual extension admits a physically graded, full-state endpoint Hasse action through \(J_*\), the original all-Hasse trace theorem in [divided-translation-period.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/divided-translation-period.md) applies for every \(j_r\le J_*\). Its proof retains \(t_h=D_he\), all state-mode contacts, and their original physical trace cancellation. It gives (6) equal to zero for every row in the packet.
 
 Then (12), together with \(\chi(q_\omega)=0\), forces \(\chi(W_n)=0\). This gives a source-level proof of the improved finite-order endpoint vanishing bound. It uses no torsion annihilator exponent and no cancellation of a factorial.
 

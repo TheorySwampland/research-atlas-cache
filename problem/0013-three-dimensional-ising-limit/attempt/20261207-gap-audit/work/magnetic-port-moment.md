@@ -20,7 +20,7 @@
   g_{ap}E^{ap,0}|K\cap S|^n
        \le 2^{-n} k_{n+1}\big[(G D_S)^nG\big]_{ap},\qquad n\ge1,       \tag{2}
 \]
-其中 \(k_j=(-1)^{j-1}(\log\cosh)^{(2j)}(0)\)。\(g_{ap}=0\) 的通道取零。对一般非负磁窗端点可直接按端权求和。这是[原仓的带场恒等式与连通链收缩 OM6、OM9–OM13](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md)在此处所需的版本。旧稿末端的条件 \(q_iF_i\le w_i\) 用于把链收成源向量；(2) 保留链，允许两端都是指定格站，以下另按空间求和。
+其中 \(k_j=(-1)^{j-1}(\log\cosh)^{(2j)}(0)\)。\(g_{ap}=0\) 的通道取零。对一般非负磁窗端点可直接按端权求和。这是[原仓的带场恒等式与连通链收缩 OM6、OM9–OM13](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md)在此处所需的版本。旧稿末端的条件 \(q_iF_i\le w_i\) 用于把链收成源向量；(2) 保留链，允许两端都是指定格站，以下另按空间求和。
 
 为核对，记 \({\cal U}_{2j}=(-1)^{j-1}\kappa_{2j}\)，\(M_H(h)=E_H\exp(\sum h_i\sigma_i)\)，\(\phi_K=\log(M_{H-K}/M_H)\)，删站的场坐标设为零。[两流根恒等式](root-magnetic-loss.md)逐端给
 \(\operatorname{Cov}_h(\sigma_a,\sigma_p)=g_{ap}E^{ap,0}\exp(2\phi_K)\)。

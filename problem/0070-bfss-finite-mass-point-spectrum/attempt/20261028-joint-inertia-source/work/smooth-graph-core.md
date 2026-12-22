@@ -72,9 +72,9 @@ The result does not assert uniform convergence on the full graph unit ball, conv
 
 ## Pinned inputs
 
-The source unit remains read-only at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding published batch is [2fd6668ae35eb3eb82d22bbbbabcd1818118060b](https://github.com/ACACIA0047/research-atlas-cache/tree/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity).
+The source unit remains read-only at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). The preceding published batch is [2fd6668ae35eb3eb82d22bbbbabcd1818118060b](https://github.com/TheorySwampland/research-atlas-cache/tree/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity).
 
-Its [quantitative Hardy theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/quantitative-hardy.md) proves the ambient estimates
+Its [quantitative Hardy theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/quantitative-hardy.md) proves the ambient estimates
 
 $$
 \int g^{-1}|v|^2\le\bar\kappa_n\|\nabla v\|^2,
@@ -87,7 +87,7 @@ $$
 \bar\nu_n=2^{22}n^{15}.
 $$
 
-Its [original graph estimate](https://github.com/ACACIA0047/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/graph-regularity.md) gives, with $m=\sigma^{-1}$,
+Its [original graph estimate](https://github.com/TheorySwampland/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/graph-regularity.md) gives, with $m=\sigma^{-1}$,
 
 $$
 h^4\|\Delta(mu)\|^2+\|\mathscr Vmu\|^2\le\mathcal R[u],

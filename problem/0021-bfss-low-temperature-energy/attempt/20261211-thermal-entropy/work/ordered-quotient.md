@@ -16,8 +16,8 @@ $$
 
 除各固定正质量的谱论和 $u_N=-\partial_\beta p_N\ge0$ 外，使用以下两个有明确来源的界。
 
-* (W) 有某个 $0<\beta_w<\beta_*$ 使 $P_{\rm all}^+(\beta_w)<\infty$。这是[旧稿全空间物理热迹估计](https://github.com/ACACIA0047/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md)的直接推论。这里沿用其原证据等级。
-* (G) $\lim_{s\downarrow0}\limsup_N N^{-2}\inf\sigma(H_{N,\sqrt s})=0$。可用[宏观块云试探态](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/macrocloud-vacuum.md)或更早的稀疏分块上界。只用趋零。它给 $P_R^-\ge0$，并保证每个固定 $x>0$ 在足够小的固定质量下最终有物理能级。
+* (W) 有某个 $0<\beta_w<\beta_*$ 使 $P_{\rm all}^+(\beta_w)<\infty$。这是[旧稿全空间物理热迹估计](https://github.com/TheorySwampland/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md)的直接推论。这里沿用其原证据等级。
+* (G) $\lim_{s\downarrow0}\limsup_N N^{-2}\inf\sigma(H_{N,\sqrt s})=0$。可用[宏观块云试探态](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/macrocloud-vacuum.md)或更早的稀疏分块上界。只用趋零。它给 $P_R^-\ge0$，并保证每个固定 $x>0$ 在足够小的固定质量下最终有物理能级。
 
 (W)、(G) 已经给出原能量上极限的线性低温界。固定 $\beta>\beta_*$ 有
 $$

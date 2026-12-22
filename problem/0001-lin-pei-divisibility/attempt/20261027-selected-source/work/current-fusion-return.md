@@ -1,6 +1,6 @@
 # Complete current fusion and all two-step weight-two vacuum returns
 
-Research date: 2026-10-27 (UTC). This continues [the complete weight-two Casimir calculation](casimir-vacuum-arithmetic.md), with the same read-only source `ACACIA0047/lin-pei-divisibility` pinned at `adaae4f7dae63e75d0921576afbdae399a83a47b`. The result is an exact finite formula for the **full** fused vacuum scalar, including every current channel. It assumes neither an abelian current algebra, a unimodular current Gram matrix, nor integrality of the original Casimir state. The universal Lin–Pei proposition remains open.
+Research date: 2026-10-27 (UTC). This continues [the complete weight-two Casimir calculation](casimir-vacuum-arithmetic.md), with the same read-only source `TheorySwampland/lin-pei-divisibility` pinned at `adaae4f7dae63e75d0921576afbdae399a83a47b`. The result is an exact finite formula for the **full** fused vacuum scalar, including every current channel. It assumes neither an abelian current algebra, a unimodular current Gram matrix, nor integrality of the original Casimir state. The universal Lin–Pei proposition remains open.
 
 ## 1. Original normalization and current tensors
 

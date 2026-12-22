@@ -19,7 +19,7 @@ $\mathrm{Lim}^{+},\mathrm{Lim}^{-}$ 依次指上、下极限。这里在秩极�
 
 ## 谱块形式
 
-用[谱块坐标及部分 Vandermonde 恒等式](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/multi-block-entropy.md#block-coordinate)。在按平直测度写的等变函数上，保留玻色、费米全部自由度，去掉非负的轨道动能。这个操作给形式下界。剩余角块群为 $S(U(n)^k)$，尤其每个 $SU(n)$ 的内部表示与其他块相关的跨块表示必须互为对偶。九套相对中心只有 $9(k-1)$ 个实坐标，用物理 Hilbert–Schmidt 度量的正交坐标，它们的平直动能和质量项合记 $H_{\rm ctr}$。以下的 $C$ 可依赖 $k$。
+用[谱块坐标及部分 Vandermonde 恒等式](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/multi-block-entropy.md#block-coordinate)。在按平直测度写的等变函数上，保留玻色、费米全部自由度，去掉非负的轨道动能。这个操作给形式下界。剩余角块群为 $S(U(n)^k)$，尤其每个 $SU(n)$ 的内部表示与其他块相关的跨块表示必须互为对偶。九套相对中心只有 $9(k-1)$ 个实坐标，用物理 Hilbert–Schmidt 度量的正交坐标，它们的平直动能和质量项合记 $H_{\rm ctr}$。以下的 $C$ 可依赖 $k$。
 
 对 $a<b$ 置 $d_{ab}=s_b-s_a$。相应的纵向差算子记为 $\Delta_{ab}$，特征值都在 $[d_{ab}-2L,d_{ab}+2L]$。在 $X_1$ 谱基中，写 $Z_i$ 为横向跨块的 Hermitian 变量，$Z$ 为其全体。对每个实坐标 $z$，
 $$

@@ -141,7 +141,7 @@ Taking the cubic asymptotics in (6) gives
 \]
 This is a sublinear bound for the **original first-image volume defect**. It is not an eligible smaller source volume.
 
-There is also a finite-degree sufficient criterion. [The pinned original degree-one normalization theorem](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md) gives
+There is also a finite-degree sufficient criterion. [The pinned original degree-one normalization theorem](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds/work/degree-one-normalization-base-obstruction.md) gives
 \[
 |H|\text{ free}\Longleftrightarrow B_{H,4}=R_{H,4}.
 \]

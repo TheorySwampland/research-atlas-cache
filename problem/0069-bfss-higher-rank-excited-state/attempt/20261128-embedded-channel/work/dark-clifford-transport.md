@@ -717,4 +717,4 @@ result is an exact core field satisfying the global matching
 equations. The required common outgoing kernel for that same
 matched field remains the target.
 
-[planar]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/planar-double-pair-transport.md
+[planar]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/planar-double-pair-transport.md

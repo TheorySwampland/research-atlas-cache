@@ -345,7 +345,7 @@ and on $t$. No independence between compound coefficients was used.
 
 We now apply the actual body input, with $Z=E_{q+1}\otimes\mathbb C^2$
 and source degree $q-1$.
-The inherited [auxiliary-pencil theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md)
+The inherited [auxiliary-pencil theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md)
 retains the full summed body ideal and proves, for a coefficient-rank-two
 raw source with auxiliary pencil $K$,
 
@@ -363,9 +363,9 @@ source as
 (\Lambda^2\Omega)\mathfrak a=0.
 \]
 
-The [adjacent-primitive result](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
+The [adjacent-primitive result](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
 places the coefficients in the full summed ideal of the three body
-forms. The [rank-at-most-two body theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md)
+forms. The [rank-at-most-two body theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-rank-two-exclusion.md)
 then gives $\operatorname{rank}m_\beta\ge3$ for the actual quadratic
 body-action map $m_\beta:S_2\to\Lambda^{q+3}Z$.
 
@@ -395,7 +395,7 @@ has a different projection to $\Lambda^2(U/\mathbb Cu)$ also remain open.
 The source exclusion is a literal statement about the actual raw kernel
 in $\Lambda^2U\otimes\Lambda^{q-1}Z$. The full target eta boundary,
 including its cubic primitive, must still be handled by the inherited
-[second-primitive theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-second-primitive.md)
+[second-primitive theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-second-primitive.md)
 when passing to actual eta cohomology. No arbitrary incoming image,
 spectator component, or higher corrected-differential term has been
 discarded. No full second-compound injection, first-wall vanishing, or

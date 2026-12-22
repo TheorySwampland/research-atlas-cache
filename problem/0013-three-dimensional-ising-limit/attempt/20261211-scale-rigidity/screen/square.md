@@ -15,7 +15,7 @@ $$
       A_X(h,b,t)&=E[E[R_X(\phi_h)\mid Y]E[\xi(\phi_h)\mid Y]] .
  \end{aligned}
 $$
-只须给下列符号就有[完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，
+只须给下列符号就有[完整 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，
 $$
  \boxed{\quad
   \exists\epsilon\in\{1,-1\}\quad\forall X,b\quad

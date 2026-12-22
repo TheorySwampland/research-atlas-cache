@@ -53,9 +53,9 @@ This is conditional on an actual exact physical witness and on the cited source 
 
 ## Inputs and their scope
 
-The original unit is pinned at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). Three different inputs must not be conflated.
+The original unit is pinned at [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). Three different inputs must not be conflated.
 
-First, the [physical charge-scale form envelope](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-charge-form-envelope.md), equation (3), gives
+First, the [physical charge-scale form envelope](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-charge-form-envelope.md), equation (3), gives
 $$
 |M_{n,\alpha}[u,w]|
 \le2C_n\left(
@@ -74,9 +74,9 @@ $$
 \qquad \|\mathcal S_\alpha\|\le\mathfrak S_N.
 \tag{7}
 $$
-This is the bounded compact-soft transfer from the [joint-inertia-source attempt](https://github.com/ACACIA0047/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/compact-current-transfer.md). The ordinary hard projections $C_a=1-P_{n_a,N^{-3}}$ need not commute with $H$, $\Pi_N$, or $\Phi_N$. Equation (7) is a form identity on the whole canonical form domain, so those commutations are unnecessary.
+This is the bounded compact-soft transfer from the [joint-inertia-source attempt](https://github.com/TheorySwampland/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/compact-current-transfer.md). The ordinary hard projections $C_a=1-P_{n_a,N^{-3}}$ need not commute with $H$, $\Pi_N$, or $\Phi_N$. Equation (7) is a form identity on the whole canonical form domain, so those commutations are unnecessary.
 
-Third, the [soft-current cancellation theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md#paying-the-source-at-all-ranks) supplies the complete source budget
+Third, the [soft-current cancellation theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md#paying-the-source-at-all-ranks) supplies the complete source budget
 $$
 r_N\le C_B\left(C_*^{-7/4}N^{-3/2}
 +C_*^{-1}N^{-32/7}\right).
@@ -180,7 +180,7 @@ The original soft Ward source debt $\mathfrak D_Nr_N/q$ also tends to zero. The 
 
 ## The graph gate, applied after the spectral step
 
-Use the product theorem already proved in the [preceding graph-source construction](https://github.com/ACACIA0047/research-atlas-cache/blob/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs/work/graph-source-regularization.md#a-joint-smooth-product-on-the-total-hamiltonian-graph). Write
+Use the product theorem already proved in the [preceding graph-source construction](https://github.com/TheorySwampland/research-atlas-cache/blob/cba923a5636356a5f0438e3a6fdda3e0636e457b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-full-ward-commuting-pairs/work/graph-source-regularization.md#a-joint-smooth-product-on-the-total-hamiltonian-graph). Write
 $$
 d_n=n^2-1,\quad \alpha_n=\frac2{d_nn^{1/3}},\quad
 \sigma_n=(1+|y_n|^2)^{1/2},\quad
@@ -261,7 +261,7 @@ This gives simultaneous inner-good support without commuting a spectral projecti
 
 ## Norm capture and normalization
 
-The [original adaptive forest estimate](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/adaptive-forest-frame.md#ordinary-graph-estimate), equation (15), states
+The [original adaptive forest estimate](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/adaptive-forest-frame.md#ordinary-graph-estimate), equation (15), states
 $$
 \|f\|^2-\|F_Nf\|^2
 \le C\frac{N^{11/2}}{\mathfrak R_N}q_{H_N}[f]

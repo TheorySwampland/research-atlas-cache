@@ -46,7 +46,7 @@ $$
 $$
 [L_1,Y(a,z)]=Y(L_1 a,z)+2zY(L_0 a,z)+z^2Y(L_{-1}a,z)
 $$
-取正规乘积得到。常数项中的额外贡献是奇异模，依[旧稿的好过滤](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/holomorphic-topological-product.md)降低 R。故取最高 R 分量后 $L_1$ 遵守 Leibniz 规则，且 $L_1L_{-1}w_i=2d_i w_i$。另一方面 $L_1v=0$ 因 $R\le H$，所以
+取正规乘积得到。常数项中的额外贡献是奇异模，依[旧稿的好过滤](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/holomorphic-topological-product.md)降低 R。故取最高 R 分量后 $L_1$ 遵守 Leibniz 规则，且 $L_1L_{-1}w_i=2d_i w_i$。另一方面 $L_1v=0$ 因 $R\le H$，所以
 $$
 L_1(L_{-1}v)=2d\,v .
 $$

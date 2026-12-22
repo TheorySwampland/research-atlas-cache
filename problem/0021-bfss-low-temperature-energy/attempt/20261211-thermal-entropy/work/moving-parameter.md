@@ -20,11 +20,11 @@ $$
  \quad}
 \tag{1}
 $$
-特别地，固定 $m$ 时右端对所有大逆温一致。令 $\beta\to\infty$，同一界适用于两秩的基态能量密度差，取 $A=1$。若采用[旧单元的物理热迹上界](https://github.com/ACACIA0047/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md)作为额外输入，可在 $m\ge n^{-1/2}$ 范围内令 $A=1$，见后文。
+特别地，固定 $m$ 时右端对所有大逆温一致。令 $\beta\to\infty$，同一界适用于两秩的基态能量密度差，取 $A=1$。若采用[旧单元的物理热迹上界](https://github.com/TheorySwampland/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md)作为额外输入，可在 $m\ge n^{-1/2}$ 范围内令 $A=1$，见后文。
 
 ## 能窗与质量尺度
 
-延用[同秩比较](same-rank.md)的符号。使用原算符的代数恒等式 $H_{n,0}^{\rm amb}=\frac1{16}\sum_\alpha Q_\alpha^2$，每个超荷的平方单独无需等于环境算符。对照[旧稿计算](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/operator-audit.md#positivity)，动能、势能分别由 CAR 和 $\operatorname{tr}(\Gamma^i\Gamma^j)=16\delta_{ij}$、$\operatorname{tr}((\Gamma^{ij})^T\Gamma^{kl})=16(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk})$ 给出。混合项中的含动量项因三矩阵收缩迹为零消失，系数微分两次相同贡献，用 $\sum_i\Gamma^i\Gamma^{ij}=8\Gamma^j$ 得 $16F$。在全空间光滑紧支核上成立，故下界传到形式闭包。也可另添九个迹方向的正振子。于是无论添不添迹方向，哈密顿量 $H$ 都满足
+延用[同秩比较](same-rank.md)的符号。使用原算符的代数恒等式 $H_{n,0}^{\rm amb}=\frac1{16}\sum_\alpha Q_\alpha^2$，每个超荷的平方单独无需等于环境算符。对照[旧稿计算](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/operator-audit.md#positivity)，动能、势能分别由 CAR 和 $\operatorname{tr}(\Gamma^i\Gamma^j)=16\delta_{ij}$、$\operatorname{tr}((\Gamma^{ij})^T\Gamma^{kl})=16(\delta_{ik}\delta_{jl}-\delta_{il}\delta_{jk})$ 给出。混合项中的含动量项因三矩阵收缩迹为零消失，系数微分两次相同贡献，用 $\sum_i\Gamma^i\Gamma^{ij}=8\Gamma^j$ 得 $16F$。在全空间光滑紧支核上成立，故下界传到形式闭包。也可另添九个迹方向的正振子。于是无论添不添迹方向，哈密顿量 $H$ 都满足
 $$
 m^2 W\le H,\qquad
 m(T+V+|F|)\le C(H+n^2).
@@ -119,7 +119,7 @@ $$
 
 ## 使用既有热界时
 
-若接受[全空间物理热迹上界](https://github.com/ACACIA0047/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md)，则 $m\ge n^{-1/2}$ 时，物理 Gibbs 的 (3) 可直接取 $A=1$。要在 (7) 也取 $A=1$，须另处理环境热迹。该旧稿的式 (2) 允许与辅助表示 $V_\lambda^*$ 共同投影，取辅助能量零再乘表示维数，给出
+若接受[全空间物理热迹上界](https://github.com/TheorySwampland/bfss-matrix-model/blob/c45a2abd2b4a6be62133d1b745aed043fb39ada8/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md)，则 $m\ge n^{-1/2}$ 时，物理 Gibbs 的 (3) 可直接取 $A=1$。要在 (7) 也取 $A=1$，须另处理环境热迹。该旧稿的式 (2) 允许与辅助表示 $V_\lambda^*$ 共同投影，取辅助能量零再乘表示维数，给出
 $$
  Z_\lambda(\beta/2)\le(\dim V_\lambda)^2 e^{C n^2}m^{-9(n-1)} .
 $$

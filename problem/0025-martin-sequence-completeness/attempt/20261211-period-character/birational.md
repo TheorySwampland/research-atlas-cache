@@ -1,6 +1,6 @@
 # 物理密度的双有理换元
 
-本节给出对所有图规模成立的充分条件。它只要求匹配**四维**密度，未假设在别的参数也能换元。先积分两条边时，[旧稿的对数核判据](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/dodgson-ratio.md)留下了变量公因子与背景 Jacobian 抵消的可能性。这里证明背景的对数 Jacobian 恒为 $\pm1$，因而可排除这条反例路线。后续的[三边核](trilinear.md)处理三个变量。
+本节给出对所有图规模成立的充分条件。它只要求匹配**四维**密度，未假设在别的参数也能换元。先积分两条边时，[旧稿的对数核判据](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/dodgson-ratio.md)留下了变量公因子与背景 Jacobian 抵消的可能性。这里证明背景的对数 Jacobian 恒为 $\pm1$，因而可排除这条反例路线。后续的[三边核](trilinear.md)处理三个变量。
 
 ## 一个与图无关的引理
 
@@ -95,7 +95,7 @@ $$
 
 有 $0<R\le1$，因对树行列式应用二阶的行列式引理得到 $bc-ad$ 是多项式的平方。更具体地，在互补树的基本圈矩阵中，余边给正定阵 $N$，两条所选边的列向量为 $u,v$，则 $bc-ad=(u^{\mathsf T}\operatorname{adj}(N)v)^2$。且 $R$ 非常数。若为常数，给背景变量赋一般权，各系数的首项系数为一，便只能 $R=1$。那会使 $\Psi$ 作为 $x,y$ 的多项式在背景分式域上分解为两个一次式。由 Gauss 引理将给出非平凡多项式分解。多重仿射性使两个因子的变量集不交，齐次性使每一项在任一块的次数固定，与[收敛给出的满维性](reconstruction.md)矛盾。此处可先恢复被固定的边参数，因 $R$ 零次齐次。或者把图表上的分解齐次化。固定边不整除原多项式。
 
-还要用[旧稿的平方排除](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/dodgson-ratio.md)。简证如下。选一个使 $R$ 非恒定的背景坐标。分子、分母关于此坐标次数至多二，故若是常数乘真幂，只可能为常数乘平方。这时 $ad,bc$ 是同一常数因子乘两个不成比例的至多一次多项式的平方（允许其中一个为常数），系数域允许其余变量的有理函数。因非恒定真幂已经用满至少一侧的二次次数，公因子不能再含选定的坐标。两者之差作为二次多项式判别式非零，违反 $bc-ad$ 为平方。由唯一分解，$R$ 的非零因子阶数的最大公约数为一。这条性质也在复函数域成立，且被双有理换元保持。
+还要用[旧稿的平方排除](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/dodgson-ratio.md)。简证如下。选一个使 $R$ 非恒定的背景坐标。分子、分母关于此坐标次数至多二，故若是常数乘真幂，只可能为常数乘平方。这时 $ad,bc$ 是同一常数因子乘两个不成比例的至多一次多项式的平方（允许其中一个为常数），系数域允许其余变量的有理函数。因非恒定真幂已经用满至少一侧的二次次数，公因子不能再含选定的坐标。两者之差作为二次多项式判别式非零，违反 $bc-ad$ 为平方。由唯一分解，$R$ 的非零因子阶数的最大公约数为一。这条性质也在复函数域成立，且被双有理换元保持。
 
 先逐次作两个初等积分，可得
 

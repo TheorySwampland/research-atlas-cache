@@ -4,7 +4,7 @@ Date: 2026-10-28 (Asia/Shanghai). Sixth-batch proof note.
 
 **Status.** The block formulas, spectral filter, supercritical injectivity theorem, and double-collision criterion below are proved uniformly. No finite parameter enumeration or numerical rank is used. The generic rank of the critical fixed-cluster blocks is not asserted. In particular, the fifth-batch second-normal residual is not identified with the full fixed-cluster kernel.
 
-This continues the [exact two-cluster calculation](projected-power-two-cluster.md), the [higher-order obstruction](projected-power-normal-order.md), and the pinned source's [Vandermonde identity](https://github.com/ACACIA0047/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md).
+This continues the [exact two-cluster calculation](projected-power-two-cluster.md), the [higher-order obstruction](projected-power-normal-order.md), and the pinned source's [Vandermonde identity](https://github.com/TheorySwampland/syk-r-concentration/blob/6a5d7c246b392972ddbc4c51fea1fe70cc464d35/research/syk-r-charge-concentration-2/work/20261027-projected-power-vandermonde.md).
 
 Throughout, multiplication takes place in the commutative Boolean algebra. Lowering is linear deletion of a variable; it is not a derivation of that quotient algebra. This distinction is essential in the displayed kernel equations.
 

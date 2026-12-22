@@ -2,7 +2,7 @@
 
 ## Result
 
-The coupled logarithmic gate from the [preceding attempt](https://github.com/ACACIA0047/research-atlas-cache/tree/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source) has a controlled **full** Hamiltonian Ward form, including derivatives in the other interacting children. No change to its outer threshold, inner threshold, source calibration or inherited floor is needed.
+The coupled logarithmic gate from the [preceding attempt](https://github.com/TheorySwampland/research-atlas-cache/tree/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source) has a controlled **full** Hamiltonian Ward form, including derivatives in the other interacting children. No change to its outer threshold, inner threshold, source calibration or inherited floor is needed.
 
 The extra derivatives have a special common-radius direction. A weighted kinetic estimate for the full original Hamiltonian pays this direction, while the existing bad-region observation supplies an additional factor of the gate parameter. For the actual hard columns $u_a=C_a\eta$, the result is
 
@@ -60,7 +60,7 @@ B_{n,\alpha}^2=\frac{|X|^2}{2}I.
 \tag{4}
 $$
 
-These are the original normalizations of the [pinned soft-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (8)--(11). In particular, on the physical compact core,
+These are the original normalizations of the [pinned soft-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (8)--(11). In particular, on the physical compact core,
 
 $$
 3M_{n,\alpha}=Q_{n,\alpha}-i[H_n,B_{n,\alpha}],
@@ -277,7 +277,7 @@ $$
 
 On the compact physical core it is
 $(i/2)\{[H_{\rm tot},\zeta_a],B_a\}$.
-The center derivatives vanish because the mask is independent of those coordinates. This is the same first-derivative form as equation (6) of the [pinned family-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md), now with the entire interacting gradient.
+The center derivatives vanish because the mask is independent of those coordinates. This is the same first-derivative form as equation (6) of the [pinned family-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md), now with the entire interacting gradient.
 
 For right Clifford multiplication $\Gamma_\alpha$, which is unitary and commutes with all left physical forms, the local contribution obeys
 
@@ -407,7 +407,7 @@ d_a^{\rm Q}=\|Q_aP_a\|,\qquad
 \mathcal E_{\rm hard}=\sum_{\pi,a}q_{H_a}[C_a\eta_\pi].
 $$
 
-The original [hard-current energy estimate](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) gives
+The original [hard-current energy estimate](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-hard-current-energy.md) gives
 
 $$
 d_a^{\rm Q}\le C\sqrt{\tau_a}/R_{n_a},\quad
@@ -636,7 +636,7 @@ $O_{A,B}(N^{-3/2})$ relative to $q$. No additional floor enlargement or loss of 
 
 The preceding coupled gate had already transferred the $q/3+o(q)$ current to the jointly good coefficient and, separately, to the jointly supported observed hard rows. This note closes its omitted **total-Hamiltonian flux**: the spectator derivatives are paid by the exact common-radius vector field, the full weighted kinetic form, and the pre-existing tail estimate. It also gives the all-radius noncommuting compact-projection correction.
 
-The original signed curvature remains the charge-graph extension proved in [physical-virial-domain.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md) and used by [stopped-child-current.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md). Only the removed bad piece is newly represented by an absolutely integrable curvature pairing. No unproved absolute moment of the uncut current is introduced.
+The original signed curvature remains the charge-graph extension proved in [physical-virial-domain.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md) and used by [stopped-child-current.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md). Only the removed bad piece is newly represented by an absolutely integrable curvature pairing. No unproved absolute moment of the uncut current is introduced.
 
 The estimate for the complementary mask $1-\zeta_a=\chi_a^2$ has the opposite Ward flux. A further arbitrary prior scalar weight $w_a$ would introduce derivatives of $w_a$; a full product mask multiplying an arbitrary primitive introduces other gap directions. Those different Ward forms are not claimed here. Nor is the continuous commutator form in (31) a bounded source-cancellation theorem for the unbounded primitive.
 

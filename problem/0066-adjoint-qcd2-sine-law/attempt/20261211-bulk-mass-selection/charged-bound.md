@@ -118,4 +118,4 @@ $$
 $$
 Since $\sin(\pi/2)=1$, this proves precisely the required shape and strict positivity. It does not need the further [earlier rank-two analysis][n2].
 
-[n2]: https://github.com/ACACIA0047/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/output/n2-result.md
+[n2]: https://github.com/TheorySwampland/adjoint-qcd2/blob/95bbc2ab0f62e7bbd0a2071cc5280ea8706d84c2/research/adjoint-qcd2-sine-law-3/output/n2-result.md

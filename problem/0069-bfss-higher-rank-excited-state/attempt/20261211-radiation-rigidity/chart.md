@@ -2,7 +2,7 @@
 
 [入口](ATTEMPT.md) · atlas-69
 
-本节为[临界尾估计](tail.md)准备局部物理估计。使用 $SU(3)$ 的完整物理空间，包括两种费米宇称和所有角标签。只用单个实超荷，沿用[动量一节](derivative.md)的归一化 $Q^2=H$。这与[旧单元的物理提取](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-eigenfield-mass-residual.md)及[前序的外区电流](../20261128-embedded-channel/work/actual-exterior-current.md)使用相同的快慢分离。为明确能量一致性、重叠和额外的外动量小量，以下给出所需阶数的推导。与第五阶正规形无关。
+本节为[临界尾估计](tail.md)准备局部物理估计。使用 $SU(3)$ 的完整物理空间，包括两种费米宇称和所有角标签。只用单个实超荷，沿用[动量一节](derivative.md)的归一化 $Q^2=H$。这与[旧单元的物理提取](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-eigenfield-mass-residual.md)及[前序的外区电流](../20261128-embedded-channel/work/actual-exterior-current.md)使用相同的快慢分离。为明确能量一致性、重叠和额外的外动量小量，以下给出所需阶数的推导。与第五阶正规形无关。
 
 ## 输出
 

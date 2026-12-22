@@ -11,7 +11,7 @@ $$
                       |R_{u,Z}(f)-R_{u,Z}(g)|.
                                                                     \tag{1}
 $$
-$X$ 为同一实际归一切线，$f,g$ 为两枚非负光滑紧支面源。仍取 $A_a=b+a d$。则在所列前提下，[Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 等价于下列条件。
+$X$ 为同一实际归一切线，$f,g$ 为两枚非负光滑紧支面源。仍取 $A_a=b+a d$。则在所列前提下，[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 等价于下列条件。
 
 每条切线可以各自选一列这样的 $w$、一枚有限常数 $C_X\ge0$、一个弱度上限 $0<\epsilon_X<1$。对[次序判据](order.md#判据)中满足弱度和逐片相对要求的全部两枚正源，若
 $$

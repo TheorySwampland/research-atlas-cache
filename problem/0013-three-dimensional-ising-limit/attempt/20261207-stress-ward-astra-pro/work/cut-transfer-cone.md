@@ -13,7 +13,7 @@ $$
        |\Delta_w^l g(j,k)|\le (C l/h)^l,\qquad \Delta_w=\tau_w-1 .    \tag{2}
 $$
 $l=0$ 取上界一。两个点在 $w$ 投影之间有 $\gtrsim h$ 空层。用该坐标或面对角方向的合法格点镜，先将相距较远的点移近 $m\asymp h$ 个 $w$ 步，仍保留一段空隙。将它移回的矩阵元写成 $\langle B,T_w^{m}A\rangle$，再增加步数时每步恰多一个 $T_w$。两个反射态范数至多一。由 $0\le T_w\le1$，
-$\sup_{0\le t\le1} t^m(1-t)^l\le (l/m)^l$，给出 (2)。在 $n+q$ 方向，一步跨两个整数投影层，反射面仍穿格点；横向或奇偶偏移可留在两端。此处各阶用同一个收缩及同一空隙。[原格两种镜的正转移与矩引理 (7)–(12)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+$\sup_{0\le t\le1} t^m(1-t)^l\le (l/m)^l$，给出 (2)。在 $n+q$ 方向，一步跨两个整数投影层，反射面仍穿格点；横向或奇偶偏移可留在两端。此处各阶用同一个收缩及同一空隙。[原格两种镜的正转移与矩引理 (7)–(12)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 令 $m=2l\le c_2 h$。为同时使用 (2) 的两个方向，在这张二维格上选截断 $b$，在 $(0,2h)$ 周围半径 $h/20$ 内等于一，支撑在 $h/5$ 内，且
 $$
@@ -113,4 +113,4 @@ $$
 $$
 采用[固定切面二点系数](fixed-shift-spectrum.md)，若 Ward 匹配，原物理磁外态之间这份互补偶扇区响应必须给 $rN_{1,h_R}^{\rm rem}=(1-2r\gamma L_c)\mathcal C_R+o(1)$，在非零接触尺度具有严格正的阶一份额。式 (8) 算出具体平滑谱乘子的读数。对每个能窗取锐投影后的有符号和仍需另作估计，尤其 (8) 没有给 $1-F_h$ 所配有符号谱测度的总变差。
 
-同日的 Ising cache 用跨整面的层差谱恢复连续二点质量测度，并在有时间片磁迹的子列上用一套对称张量表示能量、动量；这里式 (7) 取原格非零切向动量，式 (8) 在给定的单位剪切和原磁窗之间插入中间偶态传播。两者给出互补的测量。[平面层差的微观谱](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-stress-reconstruction/work/native-plane-response.md) · [带内守恒与原磁平移谱](https://github.com/ACACIA0047/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-stress-scale-path/work/slab-spectrum.md)
+同日的 Ising cache 用跨整面的层差谱恢复连续二点质量测度，并在有时间片磁迹的子列上用一套对称张量表示能量、动量；这里式 (7) 取原格非零切向动量，式 (8) 在给定的单位剪切和原磁窗之间插入中间偶态传播。两者给出互补的测量。[平面层差的微观谱](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-stress-reconstruction/work/native-plane-response.md) · [带内守恒与原磁平移谱](https://github.com/TheorySwampland/ising-model-cache/blob/606228dcc16c447eab0f7479325a261aba274f00/research/critical-3d-ising-stress-scale-path/work/slab-spectrum.md)

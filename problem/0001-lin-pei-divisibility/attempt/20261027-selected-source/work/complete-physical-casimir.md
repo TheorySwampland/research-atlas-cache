@@ -6,7 +6,7 @@ The result is an exact finite formula for the entire ordinary reflected physical
 
 ## 1. Actual inputs, coordinates and source scope
 
-Retain the source's actual magnetic extension \(A=\bigoplus P^c\), \(P^0=U\), primary opposite tops \(u_i,v^i\) of weight \(h=nm\), and \(\epsilon=(-1)^h\). Every nonzero magnetic charge starts at weight \(h\), as specified in [the complete selected source](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-selected-square-state.md#complete-selected-source). This is the integral-weight magnetic extension, not a replacement of the fractional lower seed decks used by \(\ell_0\).
+Retain the source's actual magnetic extension \(A=\bigoplus P^c\), \(P^0=U\), primary opposite tops \(u_i,v^i\) of weight \(h=nm\), and \(\epsilon=(-1)^h\). Every nonzero magnetic charge starts at weight \(h\), as specified in [the complete selected source](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-selected-square-state.md#complete-selected-source). This is the integral-weight magnetic extension, not a replacement of the fractional lower seed decks used by \(\ell_0\).
 
 Use the original one-dual scalar \(c\), and set
 
@@ -53,7 +53,7 @@ For integers \(a\ge h\) and \(0\le s\le a\), let
 \tag{4}
 \]
 
-For \(s=0\) this is the actual higher-Zhu product sum. For \(s>0\) it is the source's actual cross-level product. The [relative state compiler](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/circle-relative-state-witness.md#actual-state-family) gives, on ordinary physical grades through \(a\),
+For \(s=0\) this is the actual higher-Zhu product sum. For \(s>0\) it is the source's actual cross-level product. The [relative state compiler](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/circle-relative-state-witness.md#actual-state-family) gives, on ordinary physical grades through \(a\),
 
 \[
 o(\mathfrak D_{a,s})
@@ -126,7 +126,7 @@ The gap annihilators are not declared to be ordinary native circles. Their separ
 
 ## 4. The complete first placement
 
-Retain the actual source states \(s_{a,i}\) and both original physical placements from [the marked tuple](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-paired-source-tuple.md#actual-physical-state-row):
+Retain the actual source states \(s_{a,i}\) and both original physical placements from [the marked tuple](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-paired-source-tuple.md#actual-physical-state-row):
 
 \[
 c^2\mathsf Q_h=\sum_{i=0}^{2h}(cs_{h,i})*_h(cs_{h,2h-i}),

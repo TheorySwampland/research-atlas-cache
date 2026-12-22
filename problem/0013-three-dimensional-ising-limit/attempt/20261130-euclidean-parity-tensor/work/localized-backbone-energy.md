@@ -151,7 +151,7 @@ In particular this rules out effective support \(o(\sqrt R/(\log R)^2)\) on ever
 
 The estimates concern the energy (BA20a) with its specified whole-domain upper kernel and unit lower first moment. The fully spread optimizer in (BA20b), more accurate mixed-domain moments, and the deletion gap remain open as sources of a positive joining floor. The diagonal obstruction already retains the original source normalization, and it continues to apply to every adaptively chosen family covered by (LE12).
 
-[WC]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
+[WC]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
 [ARM]: https://arxiv.org/html/2510.23423v2
 [DCP]: https://arxiv.org/html/2404.05700v2#S1.E13
 

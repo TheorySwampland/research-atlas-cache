@@ -69,7 +69,7 @@ $|\nabla\log j|\le C N^2/g$，由逆矩阵迹公式可见。归一化输入和�
  E_{v_*}^2\ge\frac g{3+4\|K_8\|^2/g^2}(1-P)
  \ge c R N^{-3a}(1-P). \tag{5}
 \]
-这是[本题旧单元的有序块引理](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/block-fast-line.md)。为核对其适用性，下面复述有限维步骤。按 $p=\sqrt g\,p'$、$z=z'/\sqrt g$、$K_i\mapsto K_i/g$ 提出 $\sqrt g$，暂省略撇号。在自旋基 $\gamma^a v_*$（$a=1,\ldots,7,9$）、$v_*$、$\gamma^{9a}v_*$（$1\le a\le7$）上，系数映射 $L_f$ 分为
+这是[本题旧单元的有序块引理](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/block-fast-line.md)。为核对其适用性，下面复述有限维步骤。按 $p=\sqrt g\,p'$、$z=z'/\sqrt g$、$K_i\mapsto K_i/g$ 提出 $\sqrt g$，暂省略撇号。在自旋基 $\gamma^a v_*$（$a=1,\ldots,7,9$）、$v_*$、$\gamma^{9a}v_*$（$1\le a\le7$）上，系数映射 $L_f$ 分为
 \[
  f_a=\pi_a-K_a z_8+K_8 z_a,\qquad f_8=p_8,\qquad
  h_a=K_9z_a+\sum_{i,j\le7}c_{aij}K_i z_j ,

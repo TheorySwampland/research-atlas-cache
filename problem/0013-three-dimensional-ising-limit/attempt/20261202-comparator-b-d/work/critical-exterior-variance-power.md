@@ -28,7 +28,7 @@ fraction of the transfer steps on both magnetic legs, and use
 \(\sup_{0\le r\le1}r^l(1-r)^j\le C_jl^{-j}\) on the remaining
 steps. MMS bounds the two reflected diagonal legs by \(q(c|z|)\).
 The argument and the second-order algebra below are the
-[original covariance difference estimate](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21/research/critical-3d-ising-lorentzian/work/rotation-spectral-reserve.md).
+[original covariance difference estimate](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21/research/critical-3d-ising-lorentzian/work/rotation-spectral-reserve.md).
 If the projection on \(e\) is not large, take a different axis
 \(w\) with large projection. Then both \(w+e,w-e\) have large
 projection by choosing the threshold for \(e\) small enough.

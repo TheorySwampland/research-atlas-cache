@@ -44,7 +44,7 @@ J_I^a=\frac{i}{2}f^{bca}\Gamma^I_{\alpha\beta}
 \psi_\alpha^b\psi_\beta^c.
 \tag{3}
 \]
-The normalization is the one in the source [operator audit](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/operator-audit.md), with `Tr(t^a t^b)=delta_ab` and adjoint quadratic Casimir `2N`. It agrees with the convention in Lin and Zheng, [Bootstrapping ground state correlators in matrix theory, Part I](https://doi.org/10.1007/JHEP01(2025)190). No bootstrap estimate or planar factorization assumption is used.
+The normalization is the one in the source [operator audit](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/operator-audit.md), with `Tr(t^a t^b)=delta_ab` and adjoint quadratic Casimir `2N`. It agrees with the convention in Lin and Zheng, [Bootstrapping ground state correlators in matrix theory, Part I](https://doi.org/10.1007/JHEP01(2025)190). No bootstrap estimate or planar factorization assumption is used.
 
 For `q` complex adjoint fermion species, the color representation is
 \(\Lambda(\mathbb C^q\otimes\mathfrak{sl}_N\mathbb C)\). Its quadratic Casimir satisfies

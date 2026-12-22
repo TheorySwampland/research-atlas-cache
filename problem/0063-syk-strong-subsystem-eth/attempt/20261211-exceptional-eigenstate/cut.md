@@ -36,7 +36,7 @@ $$
 
 为此考虑
 $G_l=M^{-1}\sum_{|S|=4}\Gamma_S\mathscr L^l(\Gamma_S)$。
-其能量对角元为 $\nu_i(x^l)$。给出固定矩的计数以核对误差，并说明用到的[旧单元输入](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/dynamical-limit.md)。
+其能量对角元为 $\nu_i(x^l)$。给出固定矩的计数以核对误差，并说明用到的[旧单元输入](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/dynamical-limit.md)。
 
 展开一次对四元组 $I$ 的交换子，只有与当前 Clifford 支撑奇交的项非零，每次翻转支撑 $I$ 并贡献绝对系数 $2\sqrt{N/M}$。按标准高斯 Wick 配对。对每一对的第一次出现，必须使用一个当前活跃指标。若只用这一个旧指标和三个全新指标，就有 $\binom{N-O_l(1)}3$ 种新指标选择。若用了至少两个已出现的指标，只有 $O_l(N^2)$ 种选择。与每对的 $4N/M=O(N^{-3})$ 相乘，至少出现一次后一种情形的所有项合计为 $O_l(1/N)$。每个幸存的新三元组在计入归一化后贡献 $16+O_l(1/N)$。固定个数的词、配对、活跃位置使常数只依赖于 $l$，所有末端迹的模长至多一。
 

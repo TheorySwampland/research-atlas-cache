@@ -1,6 +1,6 @@
 # 实场倾斜与噪声揭示
 
-* **目标**　Lacia，`ising-c4-09/bias`。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态。证明 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的全正实格距非零场律、全部混合矩收敛与任意确定正单位下非零弱切线比较。
+* **目标**　Lacia，`ising-c4-09/bias`。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态。证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的全正实格距非零场律、全部混合矩收敛与任意确定正单位下非零弱切线比较。
 * **路线**　用[实场三阶界](../third.md)与[磁荷斜率](../slope.md)控制两枚磁窗条件协方差的损失，再核实它对真正不同格距的比较能给什么。
 * **状态**　已交接，C 待证。本文属[本端入口](../ATTEMPT.md)的子目录。
 * **一句话结论**　在所引候选输入下，C 等价于[同类计数稿 (4)](class.md) 的两个原格非负计数的单侧比较。这个比较仍待证。

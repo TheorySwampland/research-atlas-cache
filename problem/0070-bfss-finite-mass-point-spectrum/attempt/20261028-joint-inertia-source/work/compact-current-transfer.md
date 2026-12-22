@@ -71,7 +71,7 @@ The current in (2) still applies $C_a$ after that coefficient, so its individual
 
 ## Actual response moment and bounded soft curvature
 
-The [pinned soft-current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (3) and (7), proves
+The [pinned soft-current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-soft-current-cancellation.md), equations (3) and (7), proves
 
 $$
 \||X|^p U_nf\|\le C_pR_n^{p+1}\|f\|,
@@ -138,7 +138,7 @@ Thus any such auxiliary tail cutoff converges in operator norm on every soft cur
 
 ## Current domain and the scalar product identity
 
-The original [physical weak-multiplier theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md) gives a continuous signed curvature form on the physical charge graph at each fixed rank. The [stopped-child current theorem](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md) extends it to the actual products and spectators. The pointwise integral of the uncut multiplier need not be absolutely integrable.
+The original [physical weak-multiplier theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-virial-domain.md) gives a continuous signed curvature form on the physical charge graph at each fixed rank. The [stopped-child current theorem](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-child-current.md) extends it to the actual products and spectators. The pointwise integral of the uncut multiplier need not be absolutely integrable.
 
 The coupled-gate theorem proves that $\Phi_N$ preserves the charge domain and that, with
 $\mathsf R_\pi^2=1+\sum_a|X_a|^2$,

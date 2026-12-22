@@ -52,7 +52,7 @@
 
 临界三维的 Duminil-Copin–Panis 定理 1.3 给 \(q(L)\ge c/(LJ_L)\)，这里使用 \(\chi_{4L}\le CLJ_{4L}\)、\(J_{4L}\le C J_L\)。另一方面 \(J_L\ge c L^2q(L)\)。合并得 \(J_L^2\ge cL\)。上界 \(J_L^2\le CLB_L\) 是三维壳计数与 Cauchy–Schwarz。这证明 (1) 最后一组界。[Duminil-Copin–Panis，式 (1.13)](https://arxiv.org/html/2404.05700v2#S1.SS1)
 
-若 \(B_{2r}/B_r\to1\)，则 \(J_L=o(\sqrt{L B_L})\)。事实上，对固定 \(0<a<1/4\) 在 \(aL\) 截开壳和，前段至多 \(C\sqrt{aL B_L}\)，后段由 Cauchy–Schwarz 和 MMS 至多 \(C\sqrt{L(B_{CL}-B_{\lfloor c aL\rfloor})}\)。后者除以 \(\sqrt{L B_L}\) 趋零，再令 \(a\downarrow0\)。反之若 \(B_{2L}-B_L\ge c B_L\) 沿无界子列，则 \(L^3q(L)^2\ge c'B_L\)，进而 \(J_L^2/L\ge c''B_L\)。与 (1) 合并，得到 (2) 的等价性。[原格反泡图与高斯分支](https://github.com/ACACIA0047/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+若 \(B_{2r}/B_r\to1\)，则 \(J_L=o(\sqrt{L B_L})\)。事实上，对固定 \(0<a<1/4\) 在 \(aL\) 截开壳和，前段至多 \(C\sqrt{aL B_L}\)，后段由 Cauchy–Schwarz 和 MMS 至多 \(C\sqrt{L(B_{CL}-B_{\lfloor c aL\rfloor})}\)。后者除以 \(\sqrt{L B_L}\) 趋零，再令 \(a\downarrow0\)。反之若 \(B_{2L}-B_L\ge c B_L\) 沿无界子列，则 \(L^3q(L)^2\ge c'B_L\)，进而 \(J_L^2/L\ge c''B_L\)。与 (1) 合并，得到 (2) 的等价性。[原格反泡图与高斯分支](https://github.com/TheorySwampland/ising-model-cache/blob/d7b886912fc2eba77938b21c979c84709e2cc908/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 **沿一列尺度的相对下界。** 无条件存在无界二幂 \(L\)，使
 \[

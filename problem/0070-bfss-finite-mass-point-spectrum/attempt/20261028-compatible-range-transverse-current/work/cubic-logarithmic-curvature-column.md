@@ -31,11 +31,11 @@ No rank-uniform modulus is established. The new result does not turn a canonical
 ## Precise source inputs
 
 All source-repository citations are pinned to
-[104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum).
+[104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum).
 
 The general signed form is the charge-graph extension in
-[physical-charge-form-envelope.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-charge-form-envelope.md). The stronger input used here is the exact fixed-rank normal form from
-[rank-four-regularized-square.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md), equations (19)--(25):
+[physical-charge-form-envelope.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/physical-charge-form-envelope.md). The stronger input used here is the exact fixed-rank normal form from
+[rank-four-regularized-square.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-four-regularized-square.md), equations (19)--(25):
 
 $$
 M_\alpha=i[Q_\alpha,D_\alpha]+R_\alpha,\qquad
@@ -170,7 +170,7 @@ No positive position weight, parent point-state equation or pure inverse column 
 ## The whole zero kernel has a strict cubic cross debit
 
 The full-kernel quadratic Ward identity from
-[point-quadratic-ward-resonance.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/point-quadratic-ward-resonance.md), equation (27), is
+[point-quadratic-ward-resonance.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/point-quadratic-ward-resonance.md), equation (27), is
 
 $$
 M_\alpha P_0=\frac13Q_\alpha H fP_0,\qquad
@@ -255,7 +255,7 @@ $$
 The source only supplies boundedness of this quantity for the recursively transported odd primitive. If (18) is proved, the same calculation gives (1) with $e^3$ itself. This is the exact unpaid term in this method, not a proof that the endpoint is false for BFSS.
 
 There is a stronger rank-two statement, using its already established pure positive-input column from
-[rank-two-curvature-energy-column.md](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-two-curvature-energy-column.md), equation (2).
+[rank-two-curvature-energy-column.md](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/rank-two-curvature-energy-column.md), equation (2).
 Set
 
 $$

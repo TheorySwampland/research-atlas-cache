@@ -243,7 +243,7 @@ $$
 
 这里甚至有 $d_{ij}\le1$。把 $i,j$ 连同全部以 $ij$ 为高对且 $n=m+1$ 的块内点取为一岸。若有这样的块，对岸至少有一对低端。若没有，$|B|\ge4$ 也保证对岸至少两点。割大小恰为 $8-2d_{ij}$，所以结论成立。
 
-下面把[旧单元的单边分母论证](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/unit-propagator-independence.md)推广到允许重数的情形。对固定总度向量且每个总度至多四的非负整数对称矩阵 $d$，取对角为零。不同矩阵的 $\prod_{i<j}q_{ij}^{-d_{ij}}$ 在常数域上线性无关。
+下面把[旧单元的单边分母论证](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/work/unit-propagator-independence.md)推广到允许重数的情形。对固定总度向量且每个总度至多四的非负整数对称矩阵 $d$，取对角为零。不同矩阵的 $\prod_{i<j}q_{ij}^{-d_{ij}}$ 在常数域上线性无关。
 
 证明按顶点数归纳。选顶点 $v$ 和关系中出现的某一重数行 $(d_{vj})_{j\ne v}$。若这行总度为零，直接删除。否则设其非零支撑为 $j_1,\ldots,j_s$，$1\le s\le4$。在其余点坐标的某个非空复开集上，可以选择 $x_v$ 使 $q_{vj_1},\ldots,q_{vj_s}$ 横截地为零，其它 $q_{vj}$ 均不为零。例如 $s\ge2$ 时取中心 $0,e_1,\ldots,e_{s-1}$，令
 

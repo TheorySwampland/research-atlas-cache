@@ -28,7 +28,7 @@ The actual two-current chain is
 a^{(r)}\otimes Yv_i\otimes\eta_i\otimes\mathbf1.
 \tag{2}
 \]
-Substitute this coevaluation into the complete collision formula of [holomorphic-cycle-period.md, equation (10)](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md). The identical integral Hasse calculation used in the scalar proof gives the chain equality
+Substitute this coevaluation into the complete collision formula of [holomorphic-cycle-period.md, equation (10)](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-cycle-period.md). The identical integral Hasse calculation used in the scalar proof gives the chain equality
 \[
 \boxed{
 \begin{aligned}
@@ -198,7 +198,7 @@ The physical exchange keeps different information:
 \mathsf c(X,Y)=\operatorname{Tr}_P(X\mathsf K(Y)),
 \tag{14}
 \]
-with the original weight-two physical duals \(e^b\). Formula (14) is the complete contraction in [full-exchange-cap-defect.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md), equations (4)–(6). Neither (11) nor (13) is identified with (14) merely by notation. Such an identification would require an actual degree-preserving incoming map and all its collision and endpoint terms.
+with the original weight-two physical duals \(e^b\). Formula (14) is the complete contraction in [full-exchange-cap-defect.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md), equations (4)–(6). Neither (11) nor (13) is identified with (14) merely by notation. Such an identification would require an actual degree-preserving incoming map and all its collision and endpoint terms.
 
 The existing sharp cap requirements also remain:
 \[

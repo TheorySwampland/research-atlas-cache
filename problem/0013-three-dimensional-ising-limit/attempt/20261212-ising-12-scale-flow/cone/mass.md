@@ -1,6 +1,6 @@
 # 盘心读数与逐质量放大
 
-ising-12，Lacia，2026-12-12 UTC。固定三维最近邻、单位键、精确临界、零场、无限体积自由态的一枚实际磁切线 $X$，取单位距离二点 $K_X(1)=1$。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下为条件推导。采用 02 的[实楔交](../../20261211-ising-c4-02-entropy/phase/intersection.md)、[中心磁点 (1)–(3)](../../20261211-ising-c4-02-entropy/front/middle.md)、[半圆轨道](../../20261211-ising-c4-02-entropy/front/orbit.md)、t16w [磁质量 (1)](../../20261211-conformal-locality/light/scalar.md#磁质量) 及各自上游。所读 02 三份 Git blob 分别为 814ddbbb824d、9f9250ff4f66、ac3f78e9f1f9。实际圆盘取 02 所用的增广网，同一 Hilbert 空间上比较。
+ising-12，Lacia，2026-12-12 UTC。固定三维最近邻、单位键、精确临界、零场、无限体积自由态的一枚实际磁切线 $X$，取单位距离二点 $K_X(1)=1$。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。以下为条件推导。采用 02 的[实楔交](../../20261211-ising-c4-02-entropy/phase/intersection.md)、[中心磁点 (1)–(3)](../../20261211-ising-c4-02-entropy/front/middle.md)、[半圆轨道](../../20261211-ising-c4-02-entropy/front/orbit.md)、t16w [磁质量 (1)](../../20261211-conformal-locality/light/scalar.md#磁质量) 及各自上游。所读 02 三份 Git blob 分别为 814ddbbb824d、9f9250ff4f66、ac3f78e9f1f9。实际圆盘取 02 所用的增广网，同一 Hilbert 空间上比较。
 
 ## 结论
 

@@ -46,7 +46,7 @@ If both boundary maps are finite, use the smaller \(T_m\) in place of \(L_m\), a
 ## Individual trace identities
 
 The source remains
-[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/ACACIA0047/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds).
+[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/TheorySwampland/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds).
 The individual construction in
 [orbit-root-discriminant-budget.md, (O6)–(O18)](orbit-root-discriminant-budget.md)
 factors each actual boundary map as
@@ -84,7 +84,7 @@ for a scheme fiber \(\sum_j m_jC_j\), put
 \]
 Its numerical well-definedness and \(1/34\le\ell(C)\le1\) follow from the fiber intersection kernels and the rank bound \(\rho(S)-2\le18\), without a section.
 
-The actual source formula is \(b_i=\Theta^{-1}h_i^*L_i\), where \(L_i\) is the nef class on the actual Mori base in [the polarized cap MMP, (KPM11)–(KPM12)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md). Thus \(b_i\) remains nef and deck-invariant when \(h_i\) is nonfinite.
+The actual source formula is \(b_i=\Theta^{-1}h_i^*L_i\), where \(L_i\) is the nef class on the actual Mori base in [the polarized cap MMP, (KPM11)–(KPM12)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md). Thus \(b_i\) remains nef and deck-invariant when \(h_i\) is nonfinite.
 
 The [all-actions budget](common-pencil-all-actions-budget.md) constructs, for each actual \(b_i\), a rational invariant class \(q_i\) with
 \[
@@ -226,7 +226,7 @@ Since \(\rho(W_i)=\rho(B_i)+1\le21\), the source terminal Betti identities imply
 \]
 Equivalently \(C_m=(204+64m)L_m+72m+277+76r\). For \(m=0\), the sharper previous bound \(b_3(W_i)\le355+76r\) remains available from [the vertical-only theorem](vertical-exceptional-pencil.md). When both boundary maps are finite and \(m=0\), the exact value is still zero.
 
-The terminal singularity and omitted-fiber arguments used here are precisely the pinned [conic-base source (CB19) and its topology section](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md), and retain its independent-review boundary.
+The terminal singularity and omitted-fiber arguments used here are precisely the pinned [conic-base source (CB19) and its topology section](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-conic-base-bound.md), and retain its independent-review boundary.
 
 ## Whole-path consequence and the enlarged orbit case
 
@@ -236,7 +236,7 @@ M_m=34L_m,\quad G_m=(1+8mr)L_m,\quad
 Q_m=\max_{0\le d\le rM_m}D'_d+2+19\cdot119.
 \tag{AC25}
 \]
-Both cap programs together have at most \(rM_m\) divisorial steps. The source [terminal-MMP and semistable formulas (FT23)–(FT41)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md) give, for example,
+Both cap programs together have at most \(rM_m\) divisorial steps. The source [terminal-MMP and semistable formulas (FT23)–(FT41)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md) give, for example,
 \[
 \boxed{\begin{aligned}
 h^{1,1}(X_t)&\le41+(r+1)M_m,\\

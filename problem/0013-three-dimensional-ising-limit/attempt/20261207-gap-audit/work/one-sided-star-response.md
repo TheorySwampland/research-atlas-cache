@@ -15,7 +15,7 @@ Ding–Song–Sun 的正负场差比较（定理 1.1）给任一固定非负扰�
 \]
 同一四阶式也可完全用正场得到。对实际 \(\Gamma(t)\) 作两剂量积分，GHS 给 \(\operatorname{Cov}_{sf+rk}(X,Y)\le\operatorname{Cov}_{rk}(X,Y)\)，故 \(\Gamma(t)\le t\langle X\rangle_{tk}\)，再用原正窗 Lee–Yang 不等式即可。
 
-混合 Stieltjes 谱和倒比加强已在旧库 MR2 及更早 MC3 得出。它将上式方括号加强为 \(tG/\langle X\rangle_{tk}-1\)，本处沿用该结果。[MR2 与 MC3 的原始溯源](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md) · [MC3](https://github.com/ACACIA0047/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md)
+混合 Stieltjes 谱和倒比加强已在旧库 MR2 及更早 MC3 得出。它将上式方括号加强为 \(tG/\langle X\rangle_{tk}-1\)，本处沿用该结果。[MR2 与 MC3 的原始溯源](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md) · [MC3](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md)
 
 只需一边加实际正场，另一边读取磁化。括号为纯原场跨窗截断协方差相对零场磁腿的平均损失，积分区间是 \(0\le s\le t\)。若某固定剂量、保有磁腿的无界尺度上，磁化低于其零场切线一个固定比例，就给同形体窗非高斯子列。[Ding–Song–Sun](https://arxiv.org/abs/2107.09243)
 

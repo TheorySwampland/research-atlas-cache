@@ -1,6 +1,6 @@
 # 双标量面上的比较核与主相位
 
-本稿核对 [第一单元的双标量优化](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/double-scalar-geometry.md) 以及 [Bernoulli 相位不等式](https://github.com/ACACIA0047/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/cardy-phase.md) 在本次证明中的用法。几何部分只涉及 [题面](../../problem.md) 的指定代数约束。
+本稿核对 [第一单元的双标量优化](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/double-scalar-geometry.md) 以及 [Bernoulli 相位不等式](https://github.com/TheorySwampland/n4-sym-superconformal-index/blob/33376a4b3bda68de4b436852ad561b9177514cca/research/n4-sym-index-dressed-entropy/work/cardy-phase.md) 在本次证明中的用法。几何部分只涉及 [题面](../../problem.md) 的指定代数约束。
 
 ## 比较核
 

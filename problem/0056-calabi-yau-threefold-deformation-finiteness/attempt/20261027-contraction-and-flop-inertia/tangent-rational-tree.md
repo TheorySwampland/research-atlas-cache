@@ -385,8 +385,8 @@ Thus the unresolved issue is no longer the reduced support or local planarity wi
 
 ## Sources and verification boundary
 
-[source]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
-[trace]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
+[source]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
+[trace]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
 [cfhr]: https://people.dm.unipi.it/franciosi/lavori/embeddings.pdf
 
 - The source constraint and trace selection are pinned above. The source's reduced-\(B\) discussion already uses the genus-zero normalization argument; Section 1 applies it to the reduction of an arbitrary full \(B\), retaining possible non-Gorenstein spatial triple points.

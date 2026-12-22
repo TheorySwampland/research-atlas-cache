@@ -1,6 +1,6 @@
 # The exact coefficient of the original vacuum-defect period
 
-Research date: 2026-10-29 UTC. Reference snapshot: `ACACIA0047/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1`.
+Research date: 2026-10-29 UTC. Reference snapshot: `TheorySwampland/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1`.
 
 The complete original residue relation in [source-relation.md](source-relation.md) determines the scalar part of every weight-two descendant trace. This note solves that relation exactly. On the requested dyadic branch, the original selected period is an explicitly computed integer multiple of the original stress class. Consequently every genuinely physically graded character evaluates it to zero, independently of whether the character admits any endpoint Hasse lift.
 
@@ -67,7 +67,7 @@ A_{r-2}e=(-1)^rt_a,
 \qquad
 A_{r-1}e=(-1)^r(r-1)s_a,
 \]
-with \(t_a=a_0e\in S_1\otimes M\) and \(s_a=a_1e\). The complete current return is \(v\mapsto v_0t_a\). Its original coevaluation trace vanishes by the integral current-trace lemma in [theta-period-trace-source.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/theta-period-trace-source.md), equations (6)–(9). The source-relation companion supplies the direct residue primitive rather than inferring a boundary from a scalar trace alone.
+with \(t_a=a_0e\in S_1\otimes M\) and \(s_a=a_1e\). The complete current return is \(v\mapsto v_0t_a\). Its original coevaluation trace vanishes by the integral current-trace lemma in [theta-period-trace-source.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/theta-period-trace-source.md), equations (6)–(9). The source-relation companion supplies the direct residue primitive rather than inferring a boundary from a scalar trace alone.
 
 No quasiprimary hypothesis on \(a\), no coefficient-module semisimplicity, and no endpoint distribution action are used in (V2).
 
@@ -259,6 +259,6 @@ The result concerns the original **scalar contraction** of the complete weight-t
 
 The next original-source comparison must retain any extra current and transport-contact terms produced before taking that scalar contraction, and compute their complete physical evaluation. This note neither changes the homological degree of the sought datum nor identifies the existing degree-one secondary cap with an ordinary sphere period. The original secondary cap remains the separate nonzero physical observation computed in the reference repository.
 
-The older rational-shear and torsion-free lattice strategies do not resolve this incompatibility. Their exact creation-mode obstruction was already proved in [holomorphic-vacuum-nullhomotopy.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-vacuum-nullhomotopy.md); it is not claimed as a new result here. More significantly, even a new non-inner positive-mode construction would still obey (V14) if it defines a genuine character on this complete original complex.
+The older rational-shear and torsion-free lattice strategies do not resolve this incompatibility. Their exact creation-mode obstruction was already proved in [holomorphic-vacuum-nullhomotopy.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/holomorphic-vacuum-nullhomotopy.md); it is not claimed as a new result here. More significantly, even a new non-inner positive-mode construction would still obey (V14) if it defines a genuine character on this complete original complex.
 
 No universal \(\mathcal T_2=nD^2/12\) integrality statement or proof of \(12\mid nD\) follows. The achieved result is the exact source obstruction, with its closed coefficient and dyadic parity formula, which prevents further attempts from searching for the incompatible pair of character values on this particular scalar carrier.

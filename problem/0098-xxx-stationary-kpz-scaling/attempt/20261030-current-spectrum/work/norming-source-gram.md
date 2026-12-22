@@ -68,10 +68,10 @@ This does not disprove stationary KPZ scaling. It closes the specific route that
 ## Adopted input
 
 All reference input is pinned to commit
-[7b7fd2f](https://github.com/ACACIA0047/xxx-spin-chain/tree/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling).
-The [thermodynamic norming-source note](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/thermodynamic-norming-source.md) supplies (1), the monotone eigenphase crossing identity, the compact-group moment-density estimate, and the exact covariance of the transported-axis field. Its equations (29a)–(29c) explicitly leave the cross-pole step open. Its final section proposes the bounded Gram inequality now excluded by (3).
+[7b7fd2f](https://github.com/TheorySwampland/xxx-spin-chain/tree/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling).
+The [thermodynamic norming-source note](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/thermodynamic-norming-source.md) supplies (1), the monotone eigenphase crossing identity, the compact-group moment-density estimate, and the exact covariance of the transported-axis field. Its equations (29a)–(29c) explicitly leave the cross-pole step open. Its final section proposes the bounded Gram inequality now excluded by (3).
 
-The underlying finite spectral construction and simplicity of its poles are from the [positive Potapov ensemble](https://github.com/ACACIA0047/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/potapov-spin-ensemble.md).
+The underlying finite spectral construction and simplicity of its poles are from the [positive Potapov ensemble](https://github.com/TheorySwampland/xxx-spin-chain/blob/7b7fd2ff9a22eb2d646826bff4c6f459dd502062/research/xxx-stationary-kpz-scaling/work/potapov-spin-ensemble.md).
 The proof below supplies the missing passage from deterministic spectral parameters to the actual random poles. No independence of neighboring poles is assumed.
 
 ## Transported axes and the crossing formula

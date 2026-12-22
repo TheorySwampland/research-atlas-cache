@@ -1,6 +1,6 @@
 # 第二批索引
 
-ising-04，Lacia。沿用 [相对位移谱](README.md) 的题定三维最近邻、单位耦合、临界、零场、无限体积自由态。$X$ 为任意实际磁切线乘固定正常数，$t>0$。以下均为候选条件证明，$P$ 为自重叠压强，$E=tP'_-(t)$，$W=E-e-4p/3$，$S$ 为 [占据结构因子](../structure.md) 的零频值。双层辅助作用不改变原题。完整 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 尚未证明。
+ising-04，Lacia。沿用 [相对位移谱](README.md) 的题定三维最近邻、单位耦合、临界、零场、无限体积自由态。$X$ 为任意实际磁切线乘固定正常数，$t>0$。以下均为候选条件证明，$P$ 为自重叠压强，$E=tP'_-(t)$，$W=E-e-4p/3$，$S$ 为 [占据结构因子](../structure.md) 的零频值。双层辅助作用不改变原题。完整 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 尚未证明。
 
 ## 应力迹
 

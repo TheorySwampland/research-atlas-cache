@@ -8,15 +8,15 @@
 | --- | --- |
 | [本仓题面](../../problem.md) | 与官方逐字节相同，SHA-256 为 `b1ef0bd514ec116105ebda608345585e0b39d527adaebc2c0936b08883b39207`。 |
 | [Comparator](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0002-calabi-yau-threefold-hodge-bound) | 上游副本指向 `c239c9dc470205da00724fa3d3b5600855714993`。将该提交的 research 绝对链接还原为相对链接后逐字节一致。2026-11-26 两条 AI 审核通过的是题意翻译。`uniform_hodge_bound` 保留先 $B$ 后 $X$，用两组 Čech 张成元的总数表述维数和，证明仍为 `sorry`。 |
-| [旧单元输入](https://github.com/ACACIA0047/calabi-yau-threefold/blob/c99777d0022a745a1a16983f1bd947eb0161e86a/research/calabi-yau-threefold-hodge-bounds-3/input/README.md) | 旧题上游 `56822bf8fe13e9d92d914d7c75507fa7cf489705`。同样还原链接后逐字节一致。 |
+| [旧单元输入](https://github.com/TheorySwampland/calabi-yau-threefold/blob/c99777d0022a745a1a16983f1bd947eb0161e86a/research/calabi-yau-threefold-hodge-bounds-3/input/README.md) | 旧题上游 `56822bf8fe13e9d92d914d7c75507fa7cf489705`。同样还原链接后逐字节一致。 |
 
 实质量词是 $\exists B\ge0\,\forall X$。无极化、次数、基本群或纤维化限制。复射影与两项结构层消失给出 $\rho(X)=b_2(X)=h^{1,1}(X)$，平凡典范和连通性给出 $b_3(X)=2+2h^{2,1}(X)$。因此分别找两个绝对上界即足够。
 
 ## 本机依据
 
-* [登记及评估](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/cy3-2) 为 Partial。`review.md` 的 2026-10-29 和 11-02 条目区分了来源汇总与数学复核。[第三单元](https://github.com/ACACIA0047/calabi-yau-threefold/blob/c99777d0022a745a1a16983f1bd947eb0161e86a/research/calabi-yau-threefold-hodge-bounds-3/output/result.md) 的末批结果仍声明待独立复核。
-* [第一单元](https://github.com/ACACIA0047/calabi-yau-threefold/blob/6c94ae85aed1347994052877bfdab9eee6f09a1c/research/calabi-yau-threefold-hodge-bounds/output/result.md) 记录单连通、$\rho>40$ 且无小收缩时有纤维化。旧稿后续在数值半丰沛性等输入下处理最小可动体积和一些特殊构造。第三单元的辅助 $M^3\le26$ 不控制 $K_TM^2$，故未界住 $\min (2M^3+K_TM^2)$。其经过特定过渡链的 Hodge 不等式仍需端点及节点关系的控制。
-* [第二单元的条件中间界](https://github.com/ACACIA0047/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/conditional-top-form-hodge-bound.md) 依赖下列 OpenAI 秩定理，用一般变形的体积形式生成全部有理三次上同调。该条件推论已有，旧评估未接受其外部秩输入。本端不把它计为新成果。
+* [登记及评估](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/cy3-2) 为 Partial。`review.md` 的 2026-10-29 和 11-02 条目区分了来源汇总与数学复核。[第三单元](https://github.com/TheorySwampland/calabi-yau-threefold/blob/c99777d0022a745a1a16983f1bd947eb0161e86a/research/calabi-yau-threefold-hodge-bounds-3/output/result.md) 的末批结果仍声明待独立复核。
+* [第一单元](https://github.com/TheorySwampland/calabi-yau-threefold/blob/6c94ae85aed1347994052877bfdab9eee6f09a1c/research/calabi-yau-threefold-hodge-bounds/output/result.md) 记录单连通、$\rho>40$ 且无小收缩时有纤维化。旧稿后续在数值半丰沛性等输入下处理最小可动体积和一些特殊构造。第三单元的辅助 $M^3\le26$ 不控制 $K_TM^2$，故未界住 $\min (2M^3+K_TM^2)$。其经过特定过渡链的 Hodge 不等式仍需端点及节点关系的控制。
+* [第二单元的条件中间界](https://github.com/TheorySwampland/calabi-yau-threefold/blob/535f63be490220aa2c32d32dcb444323f30d7892/research/calabi-yau-threefold-hodge-bounds-2/work/conditional-top-form-hodge-bound.md) 依赖下列 OpenAI 秩定理，用一般变形的体积形式生成全部有理三次上同调。该条件推论已有，旧评估未接受其外部秩输入。本端不把它计为新成果。
 * `research-task/task/research-swarm/atlas/STATUS.state.md` 的 #2 行从可派发更新到在研。`task/research-swarm/lean/screen/algebra.md` 启动检查时尚未出现，随后已读到 2026-12-12 版，SHA-256 `ee348950a2f964a21cd910922f4f8c3d52dc0e719be66d54f3d465e12c2f2f01`。该表与 `task/research-swarm/lean/review/partial-algebra.md`、`task/research-swarm/lean/screen/upstream.md` 的 #2 记录未标为已解决。题面审核和局部引理都不等于全题验证。交付核对时，查重表本题行为“全题候选”，指向本端首稿。三份分段报告的版本和范围见[复核记录](review.md)。
 
 ## 论文及公开证明

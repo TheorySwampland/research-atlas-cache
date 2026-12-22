@@ -93,8 +93,8 @@ $$
 对一条半径列上的固定 $L$，使用[原格白化后的密度收敛](density.md)还可把 (1) 传入连续场 $W+\sqrt\lambda X$。只需用 $s=\lambda R^3 b_R^2$，它与 $1/\chi_R$ 可比。在外部取有限区域后送格距极限，再穷尽外部。单调有界收敛给上界；近场和远场的不同求和已在格上完成。
 
 [scale]: ../../20261211-critical-magnetic-path/paper/scale.tex
-[upper]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md
-[old]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/matched-noise-classification.md
+[upper]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md
+[old]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/matched-noise-classification.md
 
 
 ## 同一几何的面积下界

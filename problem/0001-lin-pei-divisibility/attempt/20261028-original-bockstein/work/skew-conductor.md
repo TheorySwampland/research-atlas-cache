@@ -1,6 +1,6 @@
 # The original skew conductor and the redundant quadratic cap test
 
-Research date: 2026-10-29 UTC. Reference snapshot: `ACACIA0047/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1`.
+Research date: 2026-10-29 UTC. Reference snapshot: `TheorySwampland/lin-pei-divisibility@edd7239f8a61783a03d6cfcba003655f43e8bae1`.
 
 On the actual physically skew creator-kernel domain, the previously separate quadratic cap congruence follows from the linear congruence. This does not require a perfect physical Gram lattice or a primal wedge presentation of the kernel. The key fact is that the ordinary trace pairing of two integral physically skew endomorphisms is always even over a dyadic DVR. A proof on the original lattice also identifies precisely the conductor that remains when one tries to test the linear congruence using only skew pairings.
 
@@ -40,7 +40,7 @@ where \(e_a,e^a\) are the original weight-two physical dual frames. Their denomi
 \mathsf K(X)^\star=\mathsf K(X^\star).
 \tag{S4}
 \]
-For the actual skew domain, \(\operatorname{Tr}Y=0\) and the full lower-vacuum contraction \(\mathsf d_n(Y)=0\). These are the exact source statements of [full-exchange-cap-defect.md](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md), equations (17), (21), and (23)–(25).
+For the actual skew domain, \(\operatorname{Tr}Y=0\) and the full lower-vacuum contraction \(\mathsf d_n(Y)=0\). These are the exact source statements of [full-exchange-cap-defect.md](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/full-exchange-cap-defect.md), equations (17), (21), and (23)–(25).
 
 Put
 \[

@@ -1,6 +1,6 @@
 # 第三轮交接，原格强倾斜与真实图样的重复使用
 
-ising-04（t179），Lacia，2026-12-12 UTC。只做题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。前两轮入口为[白报告](README.md)和[真输入](SECOND.md)。本轮全部是同题手稿上的候选数学推导。**C 未证**，没有跨端全链核验或 Lean 形式化，没有数值批次。
+ising-04（t179），Lacia，2026-12-12 UTC。只做题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。前两轮入口为[白报告](README.md)和[真输入](SECOND.md)。本轮全部是同题手稿上的候选数学推导。**C 未证**，没有跨端全链核验或 Lean 形式化，没有数值批次。
 
 ## 最短入口
 

@@ -6,13 +6,13 @@ Date: 2026-10-27. Status: new analytic deduction, conditional on the explicitly 
 
 For one fixed actual positive binary column, the retained exact-threshold coefficient has a canonical monopole at the inverse-radius scale. Its coefficient is the total of the complete projected physical source, the complete finite-window force, and the actual inner current. A derivative-free shell flux recovers that coefficient with an explicit error. The critical weighted norm has an exact logarithmic divergence coefficient.
 
-This improves the local harmonic replacement in [binary threshold momentum extraction, equations (18)–(19)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-threshold-momentum-extraction.md): fixing one global column and using its entire exterior equation selects the leading decaying monopole, rather than an arbitrary harmonic function with two independently retained annular traces. The proof needs only the global column and its full weak defect estimate. It assumes no high-superspin sector, finite angular decomposition, parent moment bootstrap, or reconstruction of the complete parent eigenvector.
+This improves the local harmonic replacement in [binary threshold momentum extraction, equations (18)–(19)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-threshold-momentum-extraction.md): fixing one global column and using its entire exterior equation selects the leading decaying monopole, rather than an arbitrary harmonic function with two independently retained annular traces. The proof needs only the global column and its full weak defect estimate. It assumes no high-superspin sector, finite angular decomposition, parent moment bootstrap, or reconstruction of the complete parent eigenvector.
 
-The older [threshold multipole filtration](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md) already gives a stronger full-eigenvector multipole classification in its different scope: exact superspin with \(\kappa_3>6\), and the older extraction/reconstruction hypotheses. This note does not claim that classification as new. Its new content is the endpoint profile, quantitative flux, and critical logarithmic coefficient for the later actual normalized finite column, without those superspin or reconstruction assumptions.
+The older [threshold multipole filtration](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md) already gives a stronger full-eigenvector multipole classification in its different scope: exact superspin with \(\kappa_3>6\), and the older extraction/reconstruction hypotheses. This note does not claim that classification as new. Its new content is the endpoint profile, quantitative flux, and critical logarithmic coefficient for the later actual normalized finite column, without those superspin or reconstruction assumptions.
 
 ## Inherited hypothesis
 
-Fix a finite sum \(P\) of complete positive physical SU(2) eigenspaces, including all center Clifford multiplicities. Fix the onset \(R_*\) and the global isometry \(I=I_{R_*}\) of [binary positive exterior column](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md). It has coefficient Hamiltonian
+Fix a finite sum \(P\) of complete positive physical SU(2) eigenspaces, including all center Clifford multiplicities. Fix the onset \(R_*\) and the global isometry \(I=I_{R_*}\) of [binary positive exterior column](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md). It has coefficient Hamiltonian
 
 \[
 h=T_C+E_P+a(C)M_P,\qquad
@@ -46,7 +46,7 @@ f=I^*\Psi,\qquad f_e=P_ef,\qquad \|f\|\le\|\Psi\|,
 \tag{3}
 \]
 
-where \(P_e\) is the complete energy-\(e\) block. The accepted weak extraction equation, from [binary stationary channel extraction, equation (6)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-stationary-channel-extraction.md), is
+where \(P_e\) is the complete energy-\(e\) block. The accepted weak extraction equation, from [binary stationary channel extraction, equation (6)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-stationary-channel-extraction.md), is
 
 \[
 T_C f_e=\sigma_e-aP_eM_Pf,\qquad

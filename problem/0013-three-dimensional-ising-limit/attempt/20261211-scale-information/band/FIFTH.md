@@ -1,6 +1,6 @@
 # 任意两层的均场余量、实际两点与全频二次上盖
 
-ising-04，Lacia。2026-12-12 凌晨 PST。接 [第四批](FOURTH.md)。题定模型始终为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，即全体正实格距的场律与全部混合矩收敛，非零，任意确定正归一化下的非零弱切线只差正常数，不要求纯幂。**本批得到了两份原生体积任意变化时的均场余量同阶式。逆向伸缩仍缺余量的局部符号，C 尚未证出。**
+ising-04，Lacia。2026-12-12 凌晨 PST。接 [第四批](FOURTH.md)。题定模型始终为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，即全体正实格距的场律与全部混合矩收敛，非零，任意确定正归一化下的非零弱切线只差正常数，不要求纯幂。**本批得到了两份原生体积任意变化时的均场余量同阶式。逆向伸缩仍缺余量的局部符号，C 尚未证出。**
 
 ## 可直接复用的结论
 

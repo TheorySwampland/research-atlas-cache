@@ -61,5 +61,5 @@ For the fixed Gaussian source template \(w_R\) of [the native mass budget][MASS]
 \]
 Thus at global square marginal this independent experiment also gives \(R^{-o(1)}\) for literal native coincidence. This check allows the sources inside the counting box. Formula (N1) with the local length input treats the four separated profiles and the source-free window. The physical switching comparison from either pair of source experiments to its own Binder deficit preserves its pair weights. On the broad template the mass budget already gives a stronger lower bound for the Binder deficit via a larger contact event.
 
-[TH]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
-[MASS]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/magnetic-backbone-mass-budget.md
+[TH]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
+[MASS]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/magnetic-backbone-mass-budget.md

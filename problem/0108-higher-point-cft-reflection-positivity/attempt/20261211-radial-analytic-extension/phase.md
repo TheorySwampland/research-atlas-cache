@@ -102,7 +102,7 @@
  \tag{8}
 \]
 
-先用 (2) 积分不带导数的级数，得到右侧不带导数的有限和。再由 (7) 对等式微分。这没有证明锐截断逐点收敛或导数级数的绝对收敛。[旧稿的单通道例子](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/spectator-regularity.md)已说明不能从这些单通道性质推断后一项。
+先用 (2) 积分不带导数的级数，得到右侧不带导数的有限和。再由 (7) 对等式微分。这没有证明锐截断逐点收敛或导数级数的绝对收敛。[旧稿的单通道例子](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/spectator-regularity.md)已说明不能从这些单通道性质推断后一项。
 
 ## 两条相位线的标量条件
 
@@ -186,7 +186,7 @@
 
 若 \(n>3\)，在这些有限个母场的 (7) 同时成立的稠密开集上，用 \(\psi(u)\) 对 (15) 的 \(w=\sigma+iu\) 积分，由 (8) 正好得到 \(\langle S_g(y),S_h(c)\rangle\)。这个等式延到 \(y=c\)，因为 (10) 和上述连续性使二重积分对 \(y\) 连续，而另一侧是有限和。对每组 \(\phi,\psi\) 只需各自的稠密开集。
 
-若 \(n=3\)，母场核至多有三处旁观位置。此时在 \(y=c\) 就可用 (8)，无需假设 (10) 在别的 \(y\) 成立。具体根据是[旧稿的五点以内正规收敛证明](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/low-point-normality.md)。简述其要点。关于源对坐标，利用次数 \(O(E+1)\) 的[形状多项式](casimir.md#形状多项式)及 (3)，在严格径向余量内给出 \(\ell^1\) 值全纯性。用立体投影清分母时先缩小实盒，分母的最大最小比可任意接近一。把旁观场的同时保形作用用逐层 Ward 恒等式移到源对，平移、线性变换、特殊保形变换只需将原层号移动 \(0,\pm1\)。这是因为输出模的相应生成元只升一级、保层或降一级，而源对与输出模的作用由三点函数交织。所得算子在 \(\ell^1\) 中是有界移位乘源对一阶微分，\(m\) 次迭代在稍小复盒上的范数界为 \((Cm)^m\)，由 Cauchy 估计均分盒宽即得。故每个旁观场同时流在零点的 Taylor 级数为 \(\ell^1\) 值收敛级数，逐个有限分组用实解析唯一性识别。至多三处相异点可由同时保形流局部任意移动，因而在每个实位置都可对 (1) 逐组取有限旁观导数。此时 (8) 也由绝对收敛直接得到。以上证明了 (14)。
+若 \(n=3\)，母场核至多有三处旁观位置。此时在 \(y=c\) 就可用 (8)，无需假设 (10) 在别的 \(y\) 成立。具体根据是[旧稿的五点以内正规收敛证明](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/low-point-normality.md)。简述其要点。关于源对坐标，利用次数 \(O(E+1)\) 的[形状多项式](casimir.md#形状多项式)及 (3)，在严格径向余量内给出 \(\ell^1\) 值全纯性。用立体投影清分母时先缩小实盒，分母的最大最小比可任意接近一。把旁观场的同时保形作用用逐层 Ward 恒等式移到源对，平移、线性变换、特殊保形变换只需将原层号移动 \(0,\pm1\)。这是因为输出模的相应生成元只升一级、保层或降一级，而源对与输出模的作用由三点函数交织。所得算子在 \(\ell^1\) 中是有界移位乘源对一阶微分，\(m\) 次迭代在稍小复盒上的范数界为 \((Cm)^m\)，由 Cauchy 估计均分盒宽即得。故每个旁观场同时流在零点的 Taylor 级数为 \(\ell^1\) 值收敛级数，逐个有限分组用实解析唯一性识别。至多三处相异点可由同时保形流局部任意移动，因而在每个实位置都可对 (1) 逐组取有限旁观导数。此时 (8) 也由绝对收敛直接得到。以上证明了 (14)。
 
 ### 恢复原词
 
@@ -208,4 +208,4 @@
 
 ## 边界
 
-一条相位线上的 (7) 只给出在稠密开集内、对固定实参数的旁观导数控制。由 (6)，这个论证中得到的共同复邻域会随相位增大而缩小。两侧各自有 (7) 不保证第二变量能在第一变量取任意相位后继续到整条竖线。[负核构造](density.md)甚至允许两变量整性，同时违背足以保证正性的增长控制。旧稿的 [Hilbert 值相位判据](https://github.com/ACACIA0047/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/radial-phase-criterion.md)用的是短词向量的统一分布界。这里改为同一词标量核两条线的延拓及增长，未在一般条件下证明其必要性。
+一条相位线上的 (7) 只给出在稠密开集内、对固定实参数的旁观导数控制。由 (6)，这个论证中得到的共同复邻域会随相位增大而缩小。两侧各自有 (7) 不保证第二变量能在第一变量取任意相位后继续到整条竖线。[负核构造](density.md)甚至允许两变量整性，同时违背足以保证正性的增长控制。旧稿的 [Hilbert 值相位判据](https://github.com/TheorySwampland/euclidean-cft-axiom/blob/b323f9187bb702b390f8b5c112c6f950adf42139/research/higher-point-cft-reflection-positivity/work/radial-phase-criterion.md)用的是短词向量的统一分布界。这里改为同一词标量核两条线的延拓及增长，未在一般条件下证明其必要性。

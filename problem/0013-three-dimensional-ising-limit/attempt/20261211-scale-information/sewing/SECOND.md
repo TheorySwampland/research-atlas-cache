@@ -1,6 +1,6 @@
 # 镜像实场与两种格距的直接比较
 
-ising-04，Lacia，2026-12-12 UTC。接[首批](README.md)。固定原题三维最近邻、单位耦合、精确临界、零场、无限体积自由态，目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。指数倾斜只是原模型上的试验。以下为数学候选稿，**C 仍未证明**。
+ising-04，Lacia，2026-12-12 UTC。接[首批](README.md)。固定原题三维最近邻、单位耦合、精确临界、零场、无限体积自由态，目标为[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。指数倾斜只是原模型上的试验。以下为数学候选稿，**C 仍未证明**。
 
 ## 先看两种格距
 

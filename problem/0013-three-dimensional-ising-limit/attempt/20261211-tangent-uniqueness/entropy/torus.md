@@ -90,7 +90,7 @@ $$
 
 另外，只需 $\sum_L (F_L-S_L)_+/L<\infty$ 或将正部换成负部，即可推出 $F_L$ 有有限总变差。这是因 (2) 的误差可和且 $F_L$ 自身有界。此处的可和性仍需单独证明。
 
-[cover]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/film-pressure-bound.md
+[cover]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/film-pressure-bound.md
 
 ## 薄膜谱隙带来的指数余量
 

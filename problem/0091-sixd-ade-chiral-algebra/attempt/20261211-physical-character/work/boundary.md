@@ -30,7 +30,7 @@ $$
 \{Q^+(w),Q^-(w')\}=P(w,w'),\qquad
 \{Q^\pm(w),Q^\pm(w')\}=0,
 $$
-其中 $P$ 为反对称双线性，在两个 Weyl 分量间给出四个平移。$\mathfrak q=Q^+(w_0)$，$w_0$ 的两个 Weyl 分量均非零。$P(w_0,W)$ 为三维，恰是两个横向平移和 $P_{\bar z}$。角动量及超荷标号直接由 [BRvR 附录 A](https://arxiv.org/html/1404.1079v2#A1) 或[平直 Poincaré 微分](https://github.com/ACACIA0047/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)读取。
+其中 $P$ 为反对称双线性，在两个 Weyl 分量间给出四个平移。$\mathfrak q=Q^+(w_0)$，$w_0$ 的两个 Weyl 分量均非零。$P(w_0,W)$ 为三维，恰是两个横向平移和 $P_{\bar z}$。角动量及超荷标号直接由 [BRvR 附录 A](https://arxiv.org/html/1404.1079v2#A1) 或[平直 Poincaré 微分](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/30f74d70bb92d40f7f9296cb1ec7b5b86b5c208d/research/sixd-ade-chiral-algebra/work/poincare-tensor-map.md)读取。
 
 令 $v$ 为第零级的 R 最高向量。由工程维数和表示，$Q^+(W)v=0$。先证明全表是由 $V_d$ 及此缩短条件生成的平移自由模。
 

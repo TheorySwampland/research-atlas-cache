@@ -141,7 +141,7 @@ HC_{E'}-HC_E
 =2(t-\tau)(C_EC_{E'}+2)+B_SC_{E'}.
 \tag{PO15}
 \]
-The boundary increment of the point contraction is \(2C_E\), so these are exactly the actual \(\tau,t,B_S\) in [the pinned cap-scaling identities, (KPM4) and (KPM11)–(KPM18)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md). After additional boundary blowups, the proof uses (PO7) and (PO13) directly and does not claim that the pushforward \(P_0\) is an ample starting divisor for that same MMP.
+The boundary increment of the point contraction is \(2C_E\), so these are exactly the actual \(\tau,t,B_S\) in [the pinned cap-scaling identities, (KPM4) and (KPM11)–(KPM18)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-cap-polarized-mmp.md). After additional boundary blowups, the proof uses (PO7) and (PO13) directly and does not claim that the pushforward \(P_0\) is an ample starting divisor for that same MMP.
 
 ## 4. Normal matching preserves the ordering
 
@@ -162,7 +162,7 @@ An effective divisor numerically equivalent to a positive multiple of a single n
 \]
 In particular all permitted extra cap centers are actually \(R\), so the ample tests of §2 apply to every normal-matching repair, not merely to repairs that were assumed in advance to use \(R\). This is also the one-root case of [the negative-support normal-matching budget](negative-support-normal-matching-budget.md).
 
-Let \(H_-\) and \(H_+\) be the restrictions of one global ample rational divisor to the endpoint boundaries. The pinned [link-transport theorem, (20)–(22)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md) supplies
+Let \(H_-\) and \(H_+\) be the restrictions of one global ample rational divisor to the endpoint boundaries. The pinned [link-transport theorem, (20)–(22)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md) supplies
 \[
 H_+\equiv H_-+L N_- -Z_{\rm pol},
 \qquad
@@ -264,4 +264,4 @@ The mechanism does not require a uniformly bounded central polarization, equal e
 This does not yield a universal bound for \(H=F(E_1+E_2)\) for all conic endpoint pairs. General caps can have larger exceptional configurations, other ambient restriction cones, and normal transport outside the span of a rigid ramification cycle. Nor does the theorem control a marked curve merely from an arbitrary ample class on its K3; it uses the class as the restriction of an actual ample divisor on the particular cap.
 
 All source inputs remain pinned to
-[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/ACACIA0047/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds), with their existing review status. No unrestricted Calabi–Yau Hodge bound or degeneration construction is claimed.
+[8fd695b4692cba500887221f9a827c61d0c0cb93](https://github.com/TheorySwampland/calabi-yau-threefold/tree/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds), with their existing review status. No unrestricted Calabi–Yau Hodge bound or degeneration construction is claimed.

@@ -39,7 +39,7 @@ The eigenstate statement uses only the operator estimates proved below and in th
 
 ## Provenance and ambient reference operator
 
-The preceding batch, published as [a04c5fa](https://github.com/ACACIA0047/research-atlas-cache/commit/a04c5fa0f083d9b6d4fc67241b924589ee3d0a31), supplies:
+The preceding batch, published as [a04c5fa](https://github.com/TheorySwampland/research-atlas-cache/commit/a04c5fa0f083d9b6d4fc67241b924589ee3d0a31), supplies:
 
 - [Balanced spin compression](balanced-spin-compression.md): the empty/full compression identity, its gamma/Jacobi calculation, and the partial-color Hilbert–Schmidt contraction.
 - [Bosonic compression gap](bosonic-compression-gap.md): the explicit full-scalar estimate \(H_{\rm bos}=T+V\succeq18e^{-6}(N^2-1)\).
@@ -47,7 +47,7 @@ The preceding batch, published as [a04c5fa](https://github.com/ACACIA0047/resear
 
 A necessary distinction in the new argument is that the retained fourteen-real-fermion operator must be controlled on its **ambient** space, not only on retained singlets. A state with a few particles of the selected species can have a charged retained factor.
 
-This extension follows from the same core calculation, rather than an extra screening assumption. The source [operator audit](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/operator-audit.md#positivity) proves the spin-traced identity
+This extension follows from the same core calculation, rather than an extra screening assumption. The source [operator audit](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/operator-audit.md#positivity) proves the spin-traced identity
 \[
 \frac1{16}\sum_{\alpha=1}^{16}Q_\alpha^2=H_{N,0}
 \tag{5}
@@ -255,7 +255,7 @@ N^{-2}\log Z_{N,m}(\beta)
 \ge b_\beta:=\frac{16}{531441}\beta^{-6}>0,\quad\beta\ge2/9.
 \tag{23}
 \]
-These come respectively from the pinned source [extensive global heat](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md) and [dilute block](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/dilute-block.md). This continuation does not independently recertify their complete upstream proofs.
+These come respectively from the pinned source [extensive global heat](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy-2/work/extensive-global-heat.md) and [dilute block](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/dilute-block.md). This continuation does not independently recertify their complete upstream proofs.
 
 Set
 \[

@@ -86,7 +86,7 @@ The original normal-product trace and the actual critical trace \(\Phi(I)=D\omeg
 =\left(2A_n-\frac D{12}\right)B(x,y).
 \tag{8}
 \]
-All positive-current returns are included in \(A_n\). An independent derivation is retained in [exchange-trace.md](exchange-trace.md). This is also the existing critical trace formula of [current-quadratic-arithmetic.md, equation (1)](https://github.com/ACACIA0047/research-atlas-cache/blob/9b24c4c3987d0169b05fe0c430371b2c59965fd1/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/work/current-quadratic-arithmetic.md), with its current convention \(\kappa=-B|_{S_1}\). That source is used read-only and under the same original critical-trace hypotheses.
+All positive-current returns are included in \(A_n\). An independent derivation is retained in [exchange-trace.md](exchange-trace.md). This is also the existing critical trace formula of [current-quadratic-arithmetic.md, equation (1)](https://github.com/TheorySwampland/research-atlas-cache/blob/9b24c4c3987d0169b05fe0c430371b2c59965fd1/problem/0001-lin-pei-divisibility/attempt/20261027-selected-source/work/current-quadratic-arithmetic.md), with its current convention \(\kappa=-B|_{S_1}\). That source is used read-only and under the same original critical-trace hypotheses.
 
 Combining (2) and (8) gives the Gram of the actual embedding into the skew operator lattice:
 \[

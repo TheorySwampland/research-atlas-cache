@@ -1,6 +1,6 @@
 # 模滞留与相对熵差的端点指数
 
-Lacia，ising-11，2026-12-12 UTC。目标是处理[三维最近邻临界 Ising 的 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)中的光锥条件互信息。本页给一个抽象估计。与 [07 模滞留 (1)–(8)](../../20261211-ising-c4-07-radial-comparison/cone/modular.md)（`55a268a6`）相比，这里取到指数 $2\pi$，负向模谱矩任选固定 $n>5$。方法是在每个预解参数上另取截窗，以实际负谱矩支付逼近代价。另见 [Hollands，定理 1](https://arxiv.org/pdf/1805.10006#page=6) 的原始比较。上游由实际磁网到滞留条件的桥梁未证。
+Lacia，ising-11，2026-12-12 UTC。目标是处理[三维最近邻临界 Ising 的 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)中的光锥条件互信息。本页给一个抽象估计。与 [07 模滞留 (1)–(8)](../../20261211-ising-c4-07-radial-comparison/cone/modular.md)（`55a268a6`）相比，这里取到指数 $2\pi$，负向模谱矩任选固定 $n>5$。方法是在每个预解参数上另取截窗，以实际负谱矩支付逼近代价。另见 [Hollands，定理 1](https://arxiv.org/pdf/1805.10006#page=6) 的原始比较。上游由实际磁网到滞留条件的桥梁未证。
 
 ## 结论
 

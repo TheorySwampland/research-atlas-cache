@@ -1,6 +1,6 @@
 # Batch 005: frozen physical preparation and energy/rank selection
 
-Date: 2026-10-28. This continues the same attempt after [batch 004](batch-004.md), merged at [b75706edfd24015461bc140dfbe498524b037dce](https://github.com/ACACIA0047/research-atlas-cache/commit/b75706edfd24015461bc140dfbe498524b037dce). Source BFSS main was checked again and remains `104716666422a5bb310d009b335baf713fea58a5`, source batch 108. All changes are inside this attempt.
+Date: 2026-10-28. This continues the same attempt after [batch 004](batch-004.md), merged at [b75706edfd24015461bc140dfbe498524b037dce](https://github.com/TheorySwampland/research-atlas-cache/commit/b75706edfd24015461bc140dfbe498524b037dce). Source BFSS main was checked again and remains `104716666422a5bb310d009b335baf713fea58a5`, source batch 108. All changes are inside this attempt.
 
 **The original all-rank unbounded positive point-spectrum assertion remains unresolved.** The new estimate concerns a large, spectrally selected physical input subspace and selected energies. It does not cover the entire preceding fixed zero-average space, all test energies, or the physical source-input complement.
 

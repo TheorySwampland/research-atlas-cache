@@ -4,7 +4,7 @@
 
 [一阶转递](transport.md)需要两个圆切之间的混合变分。对紫外理论同一表示中的正规态，可以从半侧模包含直接推出圆切凸性。以下定理不要求一般形变的应力积分公式，不要求全模生成元对任意两种非圆形变可加，也不需要假定圆切处的形状导数是线性的。边界原子和体内测度在同一证明中处理。
 
-复用旧单元的[半侧模包含构造](https://github.com/ACACIA0047/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/work/algebraic-qnec.md)、[最小零能量与自然锥公式](https://github.com/ACACIA0047/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/work/localized-entropy-deficit.md)。本节新增的是两个方向的模平移乘法、一个有圆方向的混合增量、协变的线性化以及闭圆盘上的转递。一般零面模荷与 Markov 性的物理论证参见 [Casini–Testé–Torroba](https://arxiv.org/abs/1703.10656)。这里不以该 Markov 结论作前提。
+复用旧单元的[半侧模包含构造](https://github.com/TheorySwampland/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/work/algebraic-qnec.md)、[最小零能量与自然锥公式](https://github.com/TheorySwampland/ads-boundary-flow/blob/b38f4039355b664e14c8ad4c2687880e6c3a895c/research/ads4-boundary-f-inequality/work/localized-entropy-deficit.md)。本节新增的是两个方向的模平移乘法、一个有圆方向的混合增量、协变的线性化以及闭圆盘上的转递。一般零面模荷与 Markov 性的物理论证参见 [Casini–Testé–Torroba](https://arxiv.org/abs/1703.10656)。这里不以该 Markov 结论作前提。
 
 **范围。** 先不把流态认作这样的正规态。尤其当所有绝对相对熵都是无穷时，最后的数值不等式没有直接给出其有限部。末节区分几种可用的延伸。
 

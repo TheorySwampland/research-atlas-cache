@@ -12,7 +12,7 @@ At \(W=64\) the pooled estimate is \(1140/1152\), or \(D_W\approx0.01047\). This
 
 ## Reproduction
 
-Use upstream `work/displacement_probe.cpp` in the [pinned source tree](https://github.com/ACACIA0047/research-atlas-cache/tree/bb7d20fe51c1c0e47774204ce2705983db3ef8e8/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit). Compile with `clang++ -O3 -std=c++17` and pass arguments `48 48 96 17 240 12 48`, `64 64 128 17 320 12 48`, and `64 64 128 18 320 12 48`. Column 8 of the [raw batches](../experiment/column-displacement/w48-w64.tsv) is measured sweeps and column 9 counts through crossings. The program records the seeds of the independent spin and bond streams.
+Use upstream `work/displacement_probe.cpp` in the [pinned source tree](https://github.com/TheorySwampland/research-atlas-cache/tree/bb7d20fe51c1c0e47774204ce2705983db3ef8e8/problem/0013-three-dimensional-ising-limit/attempt/20261207-gap-audit). Compile with `clang++ -O3 -std=c++17` and pass arguments `48 48 96 17 240 12 48`, `64 64 128 17 320 12 48`, and `64 64 128 18 320 12 48`. Column 8 of the [raw batches](../experiment/column-displacement/w48-w64.tsv) is measured sweeps and column 9 counts through crossings. The program records the seeds of the independent spin and bond streams.
 
 ## An original-law check without a second variance simulation
 

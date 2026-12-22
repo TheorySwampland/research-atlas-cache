@@ -48,7 +48,7 @@
  \operatorname{Cov}(I_x,I_y)\le
               2G_H(x,y)G_H(x,\theta y).
 \]
-这个两访估计在[格点镜面构造](https://github.com/ACACIA0047/ising-model-cache/blob/23d3d22438ab48bf3f32d0258cc33e3e03124903/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md)中已有。有限强度情形使用同一差场恒等式。计入对角后 \(E X^2\le C(s^6q(R)^2+s^3 q(R)\chi_{Cs})\)，从而
+这个两访估计在[格点镜面构造](https://github.com/TheorySwampland/ising-model-cache/blob/23d3d22438ab48bf3f32d0258cc33e3e03124903/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md)中已有。有限强度情形使用同一差场恒等式。计入对角后 \(E X^2\le C(s^6q(R)^2+s^3 q(R)\chi_{Cs})\)，从而
 \[
  \frac{c\,s^3q(R)}{s^3q(R)+\chi_{Cs}}\ \le\
  \Pr(W\cap Q_s\ne\varnothing)\ \le\ \min(1,\Lambda_s).                \tag{3}
@@ -88,7 +88,7 @@
 \]
 这里 \(\{K_i\}\) 表示已接辅助点的普通分量列表，它保留同一 \(W\) 内的分量身份。
 
-取窗半径为距缝的充分小固定倍数。在 \(P\) 内，单盒的 \(G_D(x,M)\) 和 \(V_D\) 均与 \(q(R)\) 可比。下界来自正平台内体积卷积与[自由子盒截断误差](magnetic-cut.md#一项有已知基准的截断概率)，上界用可用尺度的壳估计。[一访与两访换源](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md) 给 \(\Pr(x\in\mathcal C)=G_D(x,M)^2/V_D\asymp q(R)\)，且 \(\Pr(x,y\in\mathcal C)\le Cq(R)G_\infty(x,y)\)。令
+取窗半径为距缝的充分小固定倍数。在 \(P\) 内，单盒的 \(G_D(x,M)\) 和 \(V_D\) 均与 \(q(R)\) 可比。下界来自正平台内体积卷积与[自由子盒截断误差](magnetic-cut.md#一项有已知基准的截断概率)，上界用可用尺度的壳估计。[一访与两访换源](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md) 给 \(\Pr(x\in\mathcal C)=G_D(x,M)^2/V_D\asymp q(R)\)，且 \(\Pr(x,y\in\mathcal C)\le Cq(R)G_\infty(x,y)\)。令
 \[
   H(S)=\sum_{x,y\in S} G_\infty(x,y).
 \]

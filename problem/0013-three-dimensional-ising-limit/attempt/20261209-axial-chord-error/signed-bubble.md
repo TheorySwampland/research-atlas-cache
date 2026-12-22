@@ -77,7 +77,7 @@ $$
     \ge \frac{cU^2}{1+\log U+F(T)}-C(1+S(T)).                       \tag{6}
 $$
 
-此步使用的是原模型 $B_R\gtrsim\log R$ 及其固定阈值增长环的计数上盖，两者沿用仓内随机电流证明的状态。(5) 本身只用了前两节的输入。[原轴二阶矩界，式 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/axial-bubble-budget.md) · [原格多环计数，式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/bubble-amplitude-budget.md)
+此步使用的是原模型 $B_R\gtrsim\log R$ 及其固定阈值增长环的计数上盖，两者沿用仓内随机电流证明的状态。(5) 本身只用了前两节的输入。[原轴二阶矩界，式 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/axial-bubble-budget.md) · [原格多环计数，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/bubble-amplitude-budget.md)
 
 若 $B_R=(\log R)^{1+o(1)}$，则 $S(T)\sim U$、$F(T)=o(U)$。先单用 (5) 和 $\log(J(t)/t)=o(\log t)$，已有 $\limsup\mathcal M(T)/\log T\le0$。再用 (6) 与 (3) 中 $\log J(t)-\log B_{e^t}=O(1)$，得到更强的每截止估计
 

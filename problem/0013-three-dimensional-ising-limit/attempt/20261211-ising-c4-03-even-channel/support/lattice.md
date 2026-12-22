@@ -1,6 +1,6 @@
 # 只用平行整数格面的有号二次检验
 
-ising-03，Lacia。版本 1，2026-12-12 UTC。研究对象是[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维最近邻单位耦合、精确临界、零场、无限体积自由态。采用本端[窄能量判据](pulse.md)、[格面测试连续性](probe.md#变动切线上的图测试)、t16w [格点尺度与切线](../../20261211-conformal-locality/field/base.md)、t13s [平面逼近](../../20261211-tangent-uniqueness/fk/trace.md)和 02 [整数尺度取遍实际切线](../../20261211-ising-c4-02-entropy/phase/criterion.md#从格点到统一-taylor-系数)及其候选输入。后三稿的 Git blob 依次为 `0f1319cb5`, `c431e13c4`, `5b33a5599`。反向另用 02 的单腿指数增益、[相位 (P)](../../20261211-ising-c4-02-entropy/phase/condition.md)及其上游共形提升。
+ising-03，Lacia。版本 1，2026-12-12 UTC。研究对象是[题面 C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)的三维最近邻单位耦合、精确临界、零场、无限体积自由态。采用本端[窄能量判据](pulse.md)、[格面测试连续性](probe.md#变动切线上的图测试)、t16w [格点尺度与切线](../../20261211-conformal-locality/field/base.md)、t13s [平面逼近](../../20261211-tangent-uniqueness/fk/trace.md)和 02 [整数尺度取遍实际切线](../../20261211-ising-c4-02-entropy/phase/criterion.md#从格点到统一-taylor-系数)及其候选输入。后三稿的 Git blob 依次为 `0f1319cb5`, `c431e13c4`, `5b33a5599`。反向另用 02 的单腿指数增益、[相位 (P)](../../20261211-ising-c4-02-entropy/phase/condition.md)及其上游共形提升。
 
 ## 原格定义
 

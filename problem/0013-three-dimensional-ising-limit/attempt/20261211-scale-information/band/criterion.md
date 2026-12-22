@@ -1,6 +1,6 @@
 # 用同一长条包络的实余弦和比较原格
 
-ising-04，Lacia。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。按 [归一化量词](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)、[固定平面全律恢复 (2)](plane.md)、[窄平板累积量 (2)–(4)](packet.md)、[密度展开 (1)](edge.md) 的候选前提推导。只在一组显式可数的实 Schwartz 窗上比较单变量数字，无须先求磁二点谱或构造跨网格耦合。不需要 07 的消漂链。尚未证明原格的所需上盖。
+ising-04，Lacia。三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。按 [归一化量词](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)、[固定平面全律恢复 (2)](plane.md)、[窄平板累积量 (2)–(4)](packet.md)、[密度展开 (1)](edge.md) 的候选前提推导。只在一组显式可数的实 Schwartz 窗上比较单变量数字，无须先求磁二点谱或构造跨网格耦合。不需要 07 的消漂链。尚未证明原格的所需上盖。
 
 ## 窗与三种单变量读数
 

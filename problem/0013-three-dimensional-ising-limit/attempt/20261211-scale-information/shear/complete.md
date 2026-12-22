@@ -1,6 +1,6 @@
 # 固定方向的周期正竖键读取完整场律
 
-ising-04，Lacia。接 [周期图样 (1)–(3)](pattern.md) 和 [周期源 (1)–(2)](cell.md)。目标是 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本页给同一场两份独立副本的等价判据。判据中所需的场间相同尚未证明。
+ising-04，Lacia。接 [周期图样 (1)–(3)](pattern.md) 和 [周期源 (1)–(2)](cell.md)。目标是 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本页给同一场两份独立副本的等价判据。判据中所需的场间相同尚未证明。
 
 ## 一张可数表
 

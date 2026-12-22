@@ -1,6 +1,6 @@
 # 正平台上的硬钉尾、算子迹和低频比较
 
-ising-04，Lacia，2026-12-12 UTC。目标仍为 [完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，**待证**。模型为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。前批 [双半径叶表](FOURTH.md) 在两种局部半径留下真实磁荷之差。本批控制一个立方上所有密度有共同正下盖及有限上盖的磁源，允许在格上任意振荡。所引上游保留各自的候选状态，未独立通审。
+ising-04，Lacia，2026-12-12 UTC。目标仍为 [完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，**待证**。模型为三维最近邻、单位耦合、精确临界、零场、无限体积自由态。前批 [双半径叶表](FOURTH.md) 在两种局部半径留下真实磁荷之差。本批控制一个立方上所有密度有共同正下盖及有限上盖的磁源，允许在格上任意振荡。所引上游保留各自的候选状态，未独立通审。
 
 ## 复用次序
 

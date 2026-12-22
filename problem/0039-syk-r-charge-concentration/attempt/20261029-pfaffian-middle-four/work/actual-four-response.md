@@ -55,11 +55,11 @@ following established actual-net opens:
 3. There is no simultaneous $3\to4$ compression of all three forms.
 
 The precise separation statement is equation (8) of
-[spin-net-higher-separation.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-net-higher-separation.md),
+[spin-net-higher-separation.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-net-higher-separation.md),
 valid for $h\ge4$, hence $q\ge9$. Its proof uses the correlated
 inverse-form catalecticant, not an arbitrary Pfaffian linear system.
 The no-$3\to4$ theorem is equations (19)--(21) of
-[eta-rank-two-auxiliary-pencil.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
+[eta-rank-two-auxiliary-pencil.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
 Both statements hold simultaneously over their projective parameters.
 
 ## 2. An unmarked uniform expansion theorem
@@ -619,7 +619,7 @@ w(B)=4\iff
 \]
 
 The floor and its precise range $q\ge9$ are in
-[eta-rank-two-auxiliary-pencil.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
+[eta-rank-two-auxiliary-pencil.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-rank-two-auxiliary-pencil.md).
 The new no-square argument is what raises (7.9) to a complete
 classification on the generic actual-net open for odd $q\ge11$.
 

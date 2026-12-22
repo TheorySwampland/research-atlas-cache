@@ -1,6 +1,6 @@
 # 同一仪器输入下的后验磁化
 
-ising-04（t179），Lacia。首轮 2026-12-12，按 UTC。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本组是依赖同题候选手稿的数学推导，未作 Lean 形式化。C 待证。
+ising-04（t179），Lacia。首轮 2026-12-12，按 UTC。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本组是依赖同题候选手稿的数学推导，未作 Lean 形式化。C 待证。
 
 **最短入口**　[固定盒单站 (1)](finite.md)。只看一个原点、同一份白噪声在两种格宽形成的辅助实场。若两次磁化符号相反的概率在所有足够大的、任意稀疏的整数分辨率对上一致趋零，即得 C。其反向亦成立。尚未得到概率上盖。这里无须以伸缩协变为中间目标，也不用慢漂移候选链。仅有每次符号各自为公平符号不能比较二者。
 

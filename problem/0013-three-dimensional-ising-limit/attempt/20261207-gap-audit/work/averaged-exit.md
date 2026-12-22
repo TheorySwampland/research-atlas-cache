@@ -23,7 +23,7 @@
 \[
                  g_{H'}(a,v)\le\sum_yK(y-a)g_{H'}(y,v).              \tag{3}
 \]
-逐记录用 \(H'\cap(a+D_N)\) 作 Simon–Lieb 分解、以内域单调性作上盖，随后取平均即可。故 (3) 完全逐余图成立；它可反复应用同一个 \(K\)。[原六面记录的逐键估计与逐删域分解](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/stopped-shell-contact.md)
+逐记录用 \(H'\cap(a+D_N)\) 作 Simon–Lieb 分解、以内域单调性作上盖，随后取平均即可。故 (3) 完全逐余图成立；它可反复应用同一个 \(K\)。[原六面记录的逐键估计与逐删域分解](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/stopped-shell-contact.md)
 
 对第 \(N\) 个六面壳，原逐键折叠期望的上盖为 \(C[g(x)-g(\theta x)]g(y-\theta y)\)，\(x\sim y\)。远离该面（面距至少 \(N/2\)）时 \(g(y-\theta y)\le C H r^{-3/2}\)，由固定倍径处 \(q(cr)\le C\chi_r/r^3\) 得出。近面令 \(l\) 为 \(x\) 到该面的距离。原离对角梯度给差至多 \(CH(1+l)r^{-5/2}\)，另腿至多 \(Cq(\max(0,l-O(1)))\)。固定 \(x\) 及面方向后，当 \(N\) 变化时每个 \(l\) 至多出现常数次。故平均的近面费用逐点至多
 \[

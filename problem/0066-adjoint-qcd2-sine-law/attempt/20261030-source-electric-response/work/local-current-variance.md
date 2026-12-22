@@ -6,7 +6,7 @@ Status: a local quadratic-form inequality, proved in an ordinary conformal curre
 
 ## Motivation and normalization
 
-The first batch constructs a closed auxiliary source current form but retains the physical endpoint problem. The reference [punctured-stress theorem](https://github.com/ACACIA0047/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/punctured-stress.md) transfers the local quantum energy inequality to that source. What a source-Casimir comparison also needs is a local upper bound for a quadratic charge moment.
+The first batch constructs a closed auxiliary source current form but retains the physical endpoint problem. The reference [punctured-stress theorem](https://github.com/TheorySwampland/adjoint-qcd2/blob/dfc0a454b0ffb72f71e16c5ee8c69c46c926ff81/research/adjoint-qcd2-sine-law-2/work/punctured-stress.md) transfers the local quantum energy inequality to that source. What a source-Casimir comparison also needs is a local upper bound for a quadratic charge moment.
 
 Let a unitary affine current net have Sugawara stress tensor with central charge \(c\). Use circle length \(L\), Hermitian current components, and
 

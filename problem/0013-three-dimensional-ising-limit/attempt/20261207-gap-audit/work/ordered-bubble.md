@@ -29,9 +29,9 @@
 \]
 同站外端的零步轨迹也遵守此规则。
 
-蓝色取独立的 $a_3a_4$ 原色源流加真空，$K$ 为外端所在的并图根，$M_b$ 表示其两个外端连同二点归一因子的未归一磁测度。其单访权为 $M_b(x\in K)=F_3(x)F_4(x)$。双真空揭完 $y$ 的整个分量后，余图记 $L_y$，删去站上二点取零。两访权为 $F_3(x)F_4(x)-E[F_{3,L_y}(x)F_{4,L_y}(x)]$。利用 $0\le F_{i,L_y}\le F_i$ 及 $F_i(x)-EF_{i,L_y}(x)=g_H(x,y)F_i(y)$，得到两访上盖 $g_H(x,y)[F_3(x)F_4(y)+F_4(x)F_3(y)]$。[真空删簇与磁源两访](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
+蓝色取独立的 $a_3a_4$ 原色源流加真空，$K$ 为外端所在的并图根，$M_b$ 表示其两个外端连同二点归一因子的未归一磁测度。其单访权为 $M_b(x\in K)=F_3(x)F_4(x)$。双真空揭完 $y$ 的整个分量后，余图记 $L_y$，删去站上二点取零。两访权为 $F_3(x)F_4(x)-E[F_{3,L_y}(x)F_{4,L_y}(x)]$。利用 $0\le F_{i,L_y}\le F_i$ 及 $F_i(x)-EF_{i,L_y}(x)=g_H(x,y)F_i(y)$，得到两访上盖 $g_H(x,y)[F_3(x)F_4(y)+F_4(x)F_3(y)]$。[真空删簇与磁源两访](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
 
-令 $M$ 为原红色配对 $12$、蓝色配对 $34$ 的磁源未归一乘积测度。$N_E$ 数 $D$ 中同时属于红本色骨架及蓝增广根、并在其首次红访问处满足 $E$ 的不同站。单访计算给 $M N_E=T E_\mu(1_Es_\eta)$。在 $N_E(N_E-1)$ 中按红色首访次序排列两站，只保留较早站的筛选，较晚站用上述蓝两访上盖。逐槽展开得 $M[N_E(N_E-1)]\le 2T E_\mu[1_E(B_{23}+B_{24})]$。Cauchy–Schwarz 以及本色源迹碰到对组增广根时的单侧真空比较 $M(N_E>0)\le u_5$ 即证 (1)。[单侧真空比较](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/physical-arm-encounter.md)
+令 $M$ 为原红色配对 $12$、蓝色配对 $34$ 的磁源未归一乘积测度。$N_E$ 数 $D$ 中同时属于红本色骨架及蓝增广根、并在其首次红访问处满足 $E$ 的不同站。单访计算给 $M N_E=T E_\mu(1_Es_\eta)$。在 $N_E(N_E-1)$ 中按红色首访次序排列两站，只保留较早站的筛选，较晚站用上述蓝两访上盖。逐槽展开得 $M[N_E(N_E-1)]\le 2T E_\mu[1_E(B_{23}+B_{24})]$。Cauchy–Schwarz 以及本色源迹碰到对组增广根时的单侧真空比较 $M(N_E>0)\le u_5$ 即证 (1)。[单侧真空比较](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/physical-arm-encounter.md)
 
 ## 在原植入图上直接读出两项与首访
 

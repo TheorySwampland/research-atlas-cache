@@ -24,7 +24,7 @@
 \[
                   \sup |K_R(a,b)|=o(1).                               \tag{3}
 \]
-理由是对四个原格点直接使用原仓的分离高阶相关局部一致收敛定理。其归一化点场为 $Z_a=\sigma_a/u_R$，因为 $R^3/A_R=1/u_R$；磁窗为 $F_f=R^{-3}\sum_y f(y/R)Z_y$。实际两窗的支撑彼此分离，故在两个外端求和所扫过的四点都在同一无碰撞紧集。两点配对也有同一局部一致收敛。[分离高阶相关定理 (1)–(5)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+理由是对四个原格点直接使用原仓的分离高阶相关局部一致收敛定理。其归一化点场为 $Z_a=\sigma_a/u_R$，因为 $R^3/A_R=1/u_R$；磁窗为 $F_f=R^{-3}\sum_y f(y/R)Z_y$。实际两窗的支撑彼此分离，故在两个外端求和所扫过的四点都在同一无碰撞紧集。两点配对也有同一局部一致收敛。[分离高阶相关定理 (1)–(5)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 以下精化 (3)，包含坐标投影相等的情形。若 $v$ 是任一坐标单位向量或两坐标单位向量之和、差，且 $|(a-b)\cdot v|\ge cR$，则
 \[
@@ -33,7 +33,7 @@
 \]
 常数允许依赖紧集和固定缓冲，估计对其中的格位一致。先将两个外窗分别以光滑单位分解拆成有限个小窗，使其各自的 $v$ 投影宽度不超过 $c/20$（宏观单位）。对每一对小窗，在 $a,b$ 的投影之间总能选一段长度 $\ge cR/5$ 的空隙，两窗及两点离该空隙中点都有 $\gtrsim cR$ 的距离。取最近的允许格镜。它把两个点分在两侧，两个小窗各自完整落在一侧，可以同侧。对 $a+jv$、$j=-1,0,1$，保留同一分割。
 
-先估实四点矩。选定步向使含 $a$ 的簇沿 $v$ 平移增大间隙，反向的情形交换 $v$ 的符号。原坐标或对角层间正转移将三项写成 $\langle B,T^{k+j}A_j\rangle$，$k\asymp cR$。具体做法是沿 $v$ 把含 $a$ 的全部插入先向镜平移 $k$ 步，仍保留原间隙的固定比例；再用层转移移回。$A_j$ 在这同一初始位置取点自旋 $Z_a$ 的平移副本，同时把本簇内磁窗权各反向平移 $jv$，这样全簇移回后只有点格位改变。另一侧簇的反射态 $B$ 不动。沿对角 $v$ 的一步跨两个整数层，保持格点镜正性。[原坐标与对角层转移 (7)–(12)](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+先估实四点矩。选定步向使含 $a$ 的簇沿 $v$ 平移增大间隙，反向的情形交换 $v$ 的符号。原坐标或对角层间正转移将三项写成 $\langle B,T^{k+j}A_j\rangle$，$k\asymp cR$。具体做法是沿 $v$ 把含 $a$ 的全部插入先向镜平移 $k$ 步，仍保留原间隙的固定比例；再用层转移移回。$A_j$ 在这同一初始位置取点自旋 $Z_a$ 的平移副本，同时把本簇内磁窗权各反向平移 $jv$，这样全簇移回后只有点格位改变。另一侧簇的反射态 $B$ 不动。沿对角 $v$ 的一步跨两个整数层，保持格点镜正性。[原坐标与对角层转移 (7)–(12)](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 
 反射后的每个簇及其副本保有一致正的镜面缓冲。同一簇内部的真实根与两个窗之间、两窗彼此之间也有固定正距离。用归一化点自旋的二点界与 Ising 偶矩配对上界，再按各磁窗权的绝对值求和，即得
 \[

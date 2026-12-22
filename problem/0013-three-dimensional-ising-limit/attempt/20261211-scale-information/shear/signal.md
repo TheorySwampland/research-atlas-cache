@@ -1,6 +1,6 @@
 # 以两枚小竖键扰动的次序反测完整 C
 
-ising-04，Lacia。接 [图样极限 (2)](pattern.md)、[定标 (2)–(3)](bias.md) 和 [局部序 (1)–(2)](touch.md)。目标仍为[题定的完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本页的结论保留前述各稿的候选输入，尤其是严格滑动幂、全局正源、中心化平方及条件分隔。最后的原格判据可只从单层使用，不需接受全频二次上盖。
+ising-04，Lacia。接 [图样极限 (2)](pattern.md)、[定标 (2)–(3)](bias.md) 和 [局部序 (1)–(2)](touch.md)。目标仍为[题定的完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本页的结论保留前述各稿的候选输入，尤其是严格滑动幂、全局正源、中心化平方及条件分隔。最后的原格判据可只从单层使用，不需接受全频二次上盖。
 
 ## 在正平台上放一枚局部图样
 

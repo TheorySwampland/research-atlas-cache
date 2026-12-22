@@ -124,7 +124,7 @@ The original categorical hypothesis and the earlier geometric generic planarity 
 
 ## Reference
 
-* [Source trace and tangent graph](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md).
+* [Source trace and tangent graph](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md).
 * [Tangent conductor and generic planarity](tangent-conductor.md).
 * [Three-connected polarization theorem](tangent-curve-polarization.md).
 

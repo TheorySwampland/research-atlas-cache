@@ -44,7 +44,7 @@ $$
 $$
 因为 $W_1=O(\delta_R)$，且完整条件为 $r(N_1-W_1)=\mathcal C_R-r W_1+o(1)$。对余下的每个已并合构形，所有近根间的并图通路都要离开增长盒。
 
-若再采用 [Ising cache 的两份单源 IIC 并图有限路径结论](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)，则在两种真实源配对的各自概率律中，
+若再采用 [Ising cache 的两份单源 IIC 并图有限路径结论](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)，则在两种真实源配对的各自概率律中，
 $$
         \sup_{x,y,z,\pm,i}\mathbb P_{i,\pm}(E_{L_R}^c)=o(1).         \tag{4}
 $$

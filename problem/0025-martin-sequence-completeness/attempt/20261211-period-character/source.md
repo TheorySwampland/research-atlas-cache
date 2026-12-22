@@ -11,7 +11,7 @@
 ## 本机证据
 
 * [控制面](https://github.com/ACACIA0047/research-task/tree/04c8d54a0360cb69a1a367f75580c1c4d5343076/problem/martin-sequence-25) 为 Partial。评估 `review.md` 针对 `6609d35` 和当时工作文件，明确未复核证明。
-* [旧单元最终稿](https://github.com/ACACIA0047/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/output/report.md) 给出全序列恢复整个正 Mellin 族的鞍点论证、负整数插值、$P_{8,30}/P_{8,36}$ 的全指标证书及直接周期证明。反方向明示未完成。旧稿的三角乘积表明即使只取 $K_5$ 与八面体，跨规模的全称命题也要求 $\log(20\zeta(5))/\log(6\zeta(3))$ 无理。这里先按旧稿结论和论证引用，未据评估将其升为外部复核。
+* [旧单元最终稿](https://github.com/TheorySwampland/phi4-period/blob/2796d0a6b1a2daf54a443d3acbfb8a8ffa1cb220/research/martin-sequence-completeness/output/report.md) 给出全序列恢复整个正 Mellin 族的鞍点论证、负整数插值、$P_{8,30}/P_{8,36}$ 的全指标证书及直接周期证明。反方向明示未完成。旧稿的三角乘积表明即使只取 $K_5$ 与八面体，跨规模的全称命题也要求 $\log(20\zeta(5))/\log(6\zeta(3))$ 无理。这里先按旧稿结论和论证引用，未据评估将其升为外部复核。
 * [查重状态](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/atlas/STATUS.state.md) 将本题列作 field 可派发，警示不能以有限前缀代替全序列。启动时 `task/research-swarm/lean/screen/field.md` 本地未出现，当前提交中也未找到。
 
 ## 公开查重

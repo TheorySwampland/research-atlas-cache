@@ -46,4 +46,4 @@ $$
  =\frac{|A_1|}{\pi}\int_2^{\log N}\frac{w(t)}{t}\,dt+O(1). \tag{2}
 $$
 
-两种选择分别按 $\log\log N$ 和 $\log\log\log N$ 发散。二者不乘 $\log n$ 的绝对和 $\sum |c_n^{(0)}|/n$ 却均有限，带 $\log n$ 的有符号和也都收敛。第二种还满足 $P(N)=o(\sqrt{\log\log N\,\log\log\log N})$。旧的对数周期谱能使领先振幅持续振荡，这里的振荡在归一化后趋于零，却仍被所问负部检出。[旧三距离的对数周期谱比较](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/signed-three-radius.md) · [端点部分和判据](endpoint-cost.md)
+两种选择分别按 $\log\log N$ 和 $\log\log\log N$ 发散。二者不乘 $\log n$ 的绝对和 $\sum |c_n^{(0)}|/n$ 却均有限，带 $\log n$ 的有符号和也都收敛。第二种还满足 $P(N)=o(\sqrt{\log\log N\,\log\log\log N})$。旧的对数周期谱能使领先振幅持续振荡，这里的振荡在归一化后趋于零，却仍被所问负部检出。[旧三距离的对数周期谱比较](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-two-point-renormalization/work/signed-three-radius.md) · [端点部分和判据](endpoint-cost.md)

@@ -2,7 +2,7 @@
 
 Date: 2026-11-28. Status: a regular finite-action escape geometry, identification of its complete neutral fast cluster, exact zeros of its first two canonical direct coupling coefficients, a selected nonzero complete third coefficient, and a compulsory 4096-dimensional fast kernel of the complete third-order vertex from supersymmetry. The third-order block is independent of the full slow covector, including complex covectors before angular quantization. The kernel under actual transport and the coherent outgoing map remain undetermined. The calculation concerns the high-angular occupied-well family, not a new estimate for a state below a scattering threshold.
 
-All main-repository inputs are read-only at [commit 5394bf6](https://github.com/ACACIA0047/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states). The normalization and actual occupied well are those of [occupied rotating well](occupied-rotating-well.md). The full regular-collar obstruction is established separately in [rotating-well collinear barrier](rotating-well-crossing-barrier.md). Neither note decides whether the same exact core candidate radiates.
+All main-repository inputs are read-only at [commit 5394bf6](https://github.com/TheorySwampland/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states). The normalization and actual occupied well are those of [occupied rotating well](occupied-rotating-well.md). The full regular-collar obstruction is established separately in [rotating-well collinear barrier](rotating-well-crossing-barrier.md). Neither note decides whether the same exact core candidate radiates.
 
 ## Geometric replacement
 
@@ -809,10 +809,10 @@ The zeros (C.26)--(C.28) are identities on the full ordered neutral fiber. Hence
 
 The useful reduction is now concrete: the high-angular triangle well has a finite regular escape crest with a complete isolated fast cluster; its first two direct coefficients vanish coherently; and its third coefficient has a nonzero selected physical tensor and the full structural reduction (C.53a). The next task is to compute the remaining scalar multiplicity block and determine whether actual triangle-band transport and higher vertices preserve the explicit projector (C.72), then connect the same resulting field to the exact SU(2) spectral channels. The common matching kernel and the question of an upper bound on SU(3) positive point spectrum remain open.
 
-[graph]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-neutral-graph-rotation-obstruction.md
-[pair]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/equilateral-pair-transfer.md
-[second]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/second-order-crossing-vertex.md
-[higher]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/higher-pair-crossing.md
-[subprincipal]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/regular-band-subprincipal.md
-[cartan]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md
-[slice]: https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/04-fast-analysis.tex
+[graph]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-neutral-graph-rotation-obstruction.md
+[pair]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/equilateral-pair-transfer.md
+[second]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/second-order-crossing-vertex.md
+[higher]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/higher-pair-crossing.md
+[subprincipal]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/regular-band-subprincipal.md
+[cartan]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-cartan-fast-cost.md
+[slice]: https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/04-fast-analysis.tex

@@ -12,7 +12,7 @@ $$
 \tag{1}
 $$
 
-该证明使用[旧稿的精确分块坐标](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/multi-block-entropy.md)及[相关块的界面估计 (18)–(26)](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/correlated-block-entropy.md)，这两项在原单元有内部复核，未在此重证其几何部分。旧的相关块系数为 $s_F(337/50)^{-3/4}$，其中 $s_F\le8\log2-1$，故 (1) 严格改进该系数。新输入是典型占据数投影后的混合块、其算符范数控制及一个同时控制四次能和熵的显式不等式。算符范数控制使熵估计能用于累计计数。幂次仍不足以确定题卡的低温律。
+该证明使用[旧稿的精确分块坐标](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/multi-block-entropy.md)及[相关块的界面估计 (18)–(26)](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/correlated-block-entropy.md)，这两项在原单元有内部复核，未在此重证其几何部分。旧的相关块系数为 $s_F(337/50)^{-3/4}$，其中 $s_F\le8\log2-1$，故 (1) 严格改进该系数。新输入是典型占据数投影后的混合块、其算符范数控制及一个同时控制四次能和熵的显式不等式。算符范数控制使熵估计能用于累计计数。幂次仍不足以确定题卡的低温律。
 
 ## 内部热态
 
@@ -23,7 +23,7 @@ $$
 $$
 先取 $\log q$ 的可微点。这个选择可以任意接近 $q=3/10$。理由是 $\log D_n$ 对 $\log q$ 凸，有限的逐点极限仍凸。
 
-这里复用[参考态极限 (4)–(8)](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/cutoff-rank-comparison.md)和[精确 Mehler 公式 (2)–(8)](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/gibbs-trial.md)。为明确所用假设和归一化，
+这里复用[参考态极限 (4)–(8)](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/cutoff-rank-comparison.md)和[精确 Mehler 公式 (2)–(8)](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-low-temperature-energy/work/gibbs-trial.md)。为明确所用假设和归一化，
 $$
 \begin{aligned}
  D_n(q)&=\int_{U(n)}

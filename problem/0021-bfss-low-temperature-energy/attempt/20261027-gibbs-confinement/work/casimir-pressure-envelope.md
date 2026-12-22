@@ -36,7 +36,7 @@ q_N=\lceil A N^{(1+a)/2}\rceil
 \]
 for a fixed A>0 chosen on those intervals. It also gives uniform bounds on all normalized pressures and on the first two normalized moments of the appropriate Hamiltonians. In particular their beta derivatives are bounded on a larger compact interval, independently of N and c there.
 
-The only additional rank input for the envelope assertion is the already recorded [singlet rank continuity](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md), equation (20). Its bounded-additive-rank consequence is
+The only additional rank input for the envelope assertion is the already recorded [singlet rank continuity](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-low-temperature-energy/work/singlet-rank-continuity.md), equation (20). Its bounded-additive-rank consequence is
 \[
 (p_n-p_{n+j})_+\longrightarrow0
 \quad\text{uniformly for }j\in\{1,2\}

@@ -38,16 +38,16 @@ The proof does not solve the complete first-order operator source problem left i
 
 Every source reference in this note is pinned to the read-only source commit \(104716666422a5bb310d009b335baf713fea58a5\).
 
-1. [SU(3) exclusion of zero accumulation, equation (3)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md) supplies, with no angular restriction,
+1. [SU(3) exclusion of zero accumulation, equation (3)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md) supplies, with no angular restriction,
    \[
    \|\rho^b\Psi\|\le C_{b,E_{\max}}\|\Psi\|,
    \qquad 0\le b<5/2,\quad
    H_3\Psi=e\Psi,\quad 0<e\le E_{\max}.
    \tag{4}
    \]
-   The physical charges strongly commute with \(H_3\), as used explicitly in [positive high-frequency extraction, equation (2) and its preceding paragraph](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-high-frequency-extraction.md). Therefore \(Q_\alpha\Psi\), when nonzero, is another eigenvector at \(e\), and (4) applies to it too. Since \(Q_\alpha^2=H_3\), \(\|Q_\alpha\Psi\|=\sqrt e\,\|\Psi\|\). The same observation applies to every member of the finite normalized charge orbit.
+   The physical charges strongly commute with \(H_3\), as used explicitly in [positive high-frequency extraction, equation (2) and its preceding paragraph](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-high-frequency-extraction.md). Therefore \(Q_\alpha\Psi\), when nonzero, is another eigenvector at \(e\), and (4) applies to it too. Since \(Q_\alpha^2=H_3\), \(\|Q_\alpha\Psi\|=\sqrt e\,\|\Psi\|\). The same observation applies to every member of the finite normalized charge orbit.
 
-2. [Physical eigenstate momentum tail, (PM3)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/physical-eigenstate-momentum-tail.md) gives the actual Cartesian derivative ladder
+2. [Physical eigenstate momentum tail, (PM3)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/physical-eigenstate-momentum-tail.md) gives the actual Cartesian derivative ladder
    \[
    \|\rho^{b-j/2}\partial_X^j\Psi\|
    \le C_{j,b,e}\|\rho^b\Psi\|
@@ -55,7 +55,7 @@ Every source reference in this note is pinned to the read-only source commit \(1
    \]
    for each fixed derivative order. Only orders through two are needed in the new normal-form comparison.
 
-3. [The positive exterior column](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md) supplies one global fixed-onset isometry
+3. [The positive exterior column](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-exterior-column.md) supplies one global fixed-onset isometry
    \[
    I=J\mathcal U^*W,\qquad
    J=I_q+E_f,\qquad
@@ -64,7 +64,7 @@ Every source reference in this note is pinned to the read-only source commit \(1
    \]
    with its actual proper kernels, inner buffers, positive Gram, and normal-form unitary. All radial parameters use the true radius \(r=|C|\). Fix its onset \(R_*\) once. No map in (6) changes when an observation annulus changes.
 
-4. [Positive neutral charge, equations (1), (11), (13), and (15)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-neutral-charge.md) supplies exact invariance of the finite child space under every charge, exact center Clifford intertwining of \(W\), and the full neutral defect
+4. [Positive neutral charge, equations (1), (11), (13), and (15)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-neutral-charge.md) supplies exact invariance of the finite child space under every charge, exact center Clifford intertwining of \(W\), and the full neutral defect
    \[
    S_{0,\alpha}W-WS_{P,\alpha}=R_{\mathrm n,\alpha},
    \qquad
@@ -81,9 +81,9 @@ Every source reference in this note is pinned to the read-only source commit \(1
    \]
    The complete eigenspaces in \(P\) commute with \(Q_{2,\alpha}\), and \(q_\alpha^2=E_P\). Restricting to one parity or an incomplete ordinary-rotation component would invalidate this premise. The neutral error in (7) is only one term of the argument.
 
-5. [SU(3) numerical retained graph, equations (7)–(10)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-numerical-retained-graph.md) bounds the complete actual bare adjoint charge error by \(CR^{-1}\) times the physical charge graph on an annulus of radius \(R\). The [explicit fast-vacuum derivative](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-explicit-fast-vacuum-derivative.md) fixes the section and its phase.
+5. [SU(3) numerical retained graph, equations (7)–(10)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-numerical-retained-graph.md) bounds the complete actual bare adjoint charge error by \(CR^{-1}\) times the physical charge graph on an annulus of radius \(R\). The [explicit fast-vacuum derivative](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-explicit-fast-vacuum-derivative.md) fixes the section and its phase.
 
-6. [Positive high-frequency extraction, equations (14)–(17)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-high-frequency-extraction.md) bounds the entire fast correction \(E_f=J-I_q\), including its exact Gram, and its adjoint first derivatives. Its true-radius weighted kernel estimates are the fixed-map inputs used below.
+6. [Positive high-frequency extraction, equations (14)–(17)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-positive-high-frequency-extraction.md) bounds the entire fast correction \(E_f=J-I_q\), including its exact Gram, and its adjoint first derivatives. Its true-radius weighted kernel estimates are the fixed-map inputs used below.
 
 These are inherited research results, not new baseline theorems proved in this note. The new comparison and its flux consequence are deductions from their stated hypotheses.
 
@@ -210,7 +210,7 @@ The last term of (17) has the stronger gain \(5-q/2\), using (7) on the full neu
 
 ## Matrix principal commutator
 
-The actual normal-form generators are those in [binary fifth-order normal form, equations (5), (7)–(9), (12), and (14)](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md):
+The actual normal-form generators are those in [binary fifth-order normal form, equations (5), (7)–(9), (12), and (14)](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/binary-fifth-order-normal-form.md):
 
 \[
 \mathcal U=e^{iZ_5}e^{iG},\qquad
@@ -436,7 +436,7 @@ with constants for the fixed energy and column. Certified shell approximation er
 
 ## Why the center charge does not kill the monopole
 
-The tempting inference “a scalar \(r^{-7}\) profile has a nonzero center charge, so its coefficient must vanish” omits the momentum-dependent recoupling of the whole positive-energy charge representation. The older [threshold multipole filtration, its algebraic limitation](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md) already demonstrates this general limitation. Here is an explicit form adapted to the present unrestricted finite threshold fiber.
+The tempting inference “a scalar \(r^{-7}\) profile has a nonzero center charge, so its coefficient must vanish” omits the momentum-dependent recoupling of the whole positive-energy charge representation. The older [threshold multipole filtration, its algebraic limitation](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/threshold-multipole-filtration.md) already demonstrates this general limitation. Here is an explicit form adapted to the present unrestricted finite threshold fiber.
 
 In this subsection write \(q_\alpha=q_{e,\alpha}\). Put \(t=|p|^2/2\) and \(k_\alpha(p)=\sum_jc_{\alpha j}p_j\). On the complete graded child/center product,
 \[

@@ -53,7 +53,7 @@ The complete four-pair class contains explicit full-nine, irreducible configurat
 
 ## Pinned original and cache inputs
 
-The source unit remains read-only at commit [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). Its [native normalization](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-irreducible-fiber-inertia.md) is
+The source unit remains read-only at commit [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum). Its [native normalization](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-irreducible-fiber-inertia.md) is
 
 $$
 L_n=-h^2\Delta+2U_n+2\Phi_n\ge0,
@@ -65,7 +65,7 @@ $$
 \tag{3}
 $$
 
-The original [actual heat/source bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md) gives, for an open $\Omega\subset B_D(2)$ with volume fraction at most $e^{-\kappa d}$,
+The original [actual heat/source bridge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md) gives, for an open $\Omega\subset B_D(2)$ with volume fraction at most $e^{-\kappa d}$,
 
 $$
 L_{n,\Omega}^D\ge
@@ -73,7 +73,7 @@ L_{n,\Omega}^D\ge
 \tag{4}
 $$
 
-The published [full-volume observer](https://github.com/ACACIA0047/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md#a-concrete-native-calibration) gives for arbitrary measurable $S\subset B_D(2)$,
+The published [full-volume observer](https://github.com/TheorySwampland/research-atlas-cache/blob/0e191fbb6a7b186836e88be76dfe007ab6f5dd20/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-cap-free-source-geometry/work/volume-observation.md#a-concrete-native-calibration) gives for arbitrary measurable $S\subset B_D(2)$,
 
 $$
 \frac{|S|}{|B_D(2)|}\le e^{-\kappa d}
@@ -83,7 +83,7 @@ $$
 \tag{5}
 $$
 
-The exact bounded-right-action version is pinned to [the compact-response theorem](https://github.com/ACACIA0047/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md#a-dimension-free-observation-lemma-for-a-bounded-right-action). If $T$ is a bounded map into the original Hamiltonian graph and
+The exact bounded-right-action version is pinned to [the compact-response theorem](https://github.com/TheorySwampland/research-atlas-cache/blob/4c9d9b114b5b9b0e1a0c31cb1be6e3eaf044802e/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261027-global-inertia-response/work/compact-response-current.md#a-dimension-free-observation-lemma-for-a-bounded-right-action). If $T$ is a bounded map into the original Hamiltonian graph and
 
 $$
 L_nT=v(y)T\mu,\qquad
@@ -100,7 +100,7 @@ $$
 
 No localized or global Gram operator is required to commute with $\mu$. The native calibration in that theorem is $R=2$, slice radius $3/4$, orbit-lift parameter $1/2$, and local negative-potential bound $22\sqrt2$.
 
-The immediately preceding family is [nine-field spatial exclusion](https://github.com/ACACIA0047/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/nine-field-spatial-exclusion.md). We denote its central set by $\mathcal F_n^{\rm old}$ only when comparing coverage below.
+The immediately preceding family is [nine-field spatial exclusion](https://github.com/TheorySwampland/research-atlas-cache/blob/6875c8ac9e4de5343936e4f452acbb5583e2fe98/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-joint-inertia-source/work/nine-field-spatial-exclusion.md). We denote its central set by $\mathcal F_n^{\rm old}$ only when comparing coverage below.
 
 ## A rank-uniform operator-norm net for the diagonalizing unitaries
 
@@ -331,7 +331,7 @@ This is a bounded original quartic cost; it does not claim that a chosen fermion
 
 ### A near-balanced inherited fiber beyond the old family and deep-potential threshold
 
-The elementary example (16) establishes geometric separation only; its small quartic cost also places it within the earlier deep-potential barrier. A second example uses precisely the already accepted Haar and chiral-occupation inputs from [the preceding nine-field fiber construction](https://github.com/ACACIA0047/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/surviving-nine-field.md), with a changed ninth amplitude. Restrict here to sufficiently large ranks divisible by four, and set
+The elementary example (16) establishes geometric separation only; its small quartic cost also places it within the earlier deep-potential barrier. A second example uses precisely the already accepted Haar and chiral-occupation inputs from [the preceding nine-field fiber construction](https://github.com/TheorySwampland/research-atlas-cache/blob/2fd6668ae35eb3eb82d22bbbbabcd1818118060b/problem/0070-bfss-finite-mass-point-spectrum/attempt/20261028-inertia-ward-regularity/work/surviving-nine-field.md), with a changed ninth amplitude. Restrict here to sufficiently large ranks divisible by four, and set
 
 $$
 r=\frac95,\qquad t=\frac3{20},\qquad
@@ -355,7 +355,7 @@ U_*:=\frac38p^4+tp^2=\frac{323523}{80000},
 \tag{19a}
 $$
 
-Here $g_n$ is the complete normalized inertia gap. Its bound follows by scaling the accepted eight-field gap $81/40$ and adding the positive ninth adjoint square. The final inequality places these centers outside the fixed thresholds below $81/8$ in the source's [deep-potential support barrier](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-constraint-propagation.md#complete-charge-barrier).
+Here $g_n$ is the complete normalized inertia gap. Its bound follows by scaling the accepted eight-field gap $81/40$ and adding the positive ninth adjoint square. The final inequality places these centers outside the fixed thresholds below $81/8$ in the source's [deep-potential support barrier](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-constraint-propagation.md#complete-charge-barrier).
 
 The actual eight-field fermion ground magnitude has lower limit at least $8p/\sqrt3$, and
 
@@ -463,7 +463,7 @@ where $s_n=\sqrt{d_n}\,n^{-1/6}$. The constants may depend on the displayed fixe
 
 ## The original stopped current on the enlarged families
 
-Insert (24)--(25) into the pinned [family-current calculation](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md), retaining the entire original forced multiplet, its residual $r_N$, all source weights, pattern measures, and continuous labels. The inherited $n^{5/3}$ curvature and Ward weight remains valid. The cutoff derivative here is rank independent, so it is no larger in rank order than the original $O(\sqrt n)$ derivative.
+Insert (24)--(25) into the pinned [family-current calculation](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/stopped-fiber-family-current.md), retaining the entire original forced multiplet, its residual $r_N$, all source weights, pattern measures, and continuous labels. The inherited $n^{5/3}$ curvature and Ward weight remains valid. The cutoff derivative here is rank independent, so it is no larger in rank order than the original $O(\sqrt n)$ derivative.
 
 For child ranks $n\ge m\ge400$, the curvature current in the inner tube and its associated scalar Ward flux obey
 

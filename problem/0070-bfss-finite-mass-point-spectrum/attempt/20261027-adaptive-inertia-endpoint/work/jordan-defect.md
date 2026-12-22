@@ -95,7 +95,7 @@ $$
  \tag{7}
 $$
 
-It is recorded in the pinned [actual heat/source bridge](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md) and [irreducible-fiber inertia calculation](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-irreducible-fiber-inertia.md). All source-unit references remain pinned to commit 104716666422a5bb310d009b335baf713fea58a5 and read-only.
+It is recorded in the pinned [actual heat/source bridge](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-actual-heat-source-bridge.md) and [irreducible-fiber inertia calculation](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-finite-mass-point-spectrum/work/core-irreducible-fiber-inertia.md). All source-unit references remain pinned to commit 104716666422a5bb310d009b335baf713fea58a5 and read-only.
 
 Set
 

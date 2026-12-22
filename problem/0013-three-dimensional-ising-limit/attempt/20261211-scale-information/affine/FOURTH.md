@@ -1,6 +1,6 @@
 # 第四轮交接，创新梯度与奇异排斥
 
-ising-04（t179），Lacia，2026-12-12 UTC。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。前三轮入口为[白报告](README.md)、[真输入](SECOND.md)、[真实图样重复使用](THIRD.md)。本轮各稿均为保留上游候选前提的数学推导，**尚无完整 C**。没有要求纯幂，没有 Lean 形式化或数值批次。
+ising-04（t179），Lacia，2026-12-12 UTC。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的[完整 Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。前三轮入口为[白报告](README.md)、[真输入](SECOND.md)、[真实图样重复使用](THIRD.md)。本轮各稿均为保留上游候选前提的数学推导，**尚无完整 C**。没有要求纯幂，没有 Lean 形式化或数值批次。
 
 ## 主要结论
 

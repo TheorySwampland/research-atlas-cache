@@ -107,4 +107,4 @@ $$
 $$
 先取 $h\downarrow0$ 用 (2)，再取 $n\to\infty$，由收缩性得到 (1)。此结论不意味着以 $h^{-1}$ 次复合时也不动。由[严格幂输入](screen.md)，$h/v(h)\to0$，两个复合尺度相差一个发散因子。
 
-[point]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md
+[point]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit/work/point-operator-rotation.md

@@ -33,18 +33,18 @@ raw second-compound strata.
 The four key original sources, previously read in full and retained at
 the unchanged reference revision, are:
 
-- [pfaffian-third-residual.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md):
+- [pfaffian-third-residual.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/pfaffian-third-residual.md):
   the exact polynomial Gaussian differential, its correlated compounds,
   and the nonflat Tor residual. Its higher entries and primitive repairs
   cannot be dropped.
-- [eta-compound-coefficient-stratum.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md):
+- [eta-compound-coefficient-stratum.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-compound-coefficient-stratum.md):
   generic raw coefficient-rank-one exclusion for odd \(q\ge9\),
   including net-dependent auxiliary coefficients. The \(q=7\) case
   is not a completed rank-one exclusion.
-- [eta-coefficient-span-incidence.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md):
+- [eta-coefficient-span-incidence.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-coefficient-span-incidence.md):
   the actual coefficient-span image and its spectator-sensitive
   incidence criterion, rather than an independent Grassmannian count.
-- [eta-fourth-shadow.md](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md):
+- [eta-fourth-shadow.md](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/eta-fourth-shadow.md):
   the exact fourth-plus-third shadow budget and the distinction between
   an exterior-space minimizer and an actual raw source.
 
@@ -59,7 +59,7 @@ Schur residual, before giving the first-wall kernel equality.
 ## 3. Body and raw-source inputs used in the new proofs
 
 The full
-[body presentation](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
+[body presentation](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-body-decomposition.md)
 retains every symplectic representation factor, the complete
 \(\operatorname{Sym}^bH\) generator space, and all Cartan relations.
 For \(b=2\), depth \(s\), the critical source is literally
@@ -91,7 +91,7 @@ Its missing coefficient-rank-three \(G_L\) case is the starting point
 of the present witness, not a consequence assumed from that result.
 
 The original
-[adjacent primitive theorem](https://github.com/ACACIA0047/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
+[adjacent primitive theorem](https://github.com/TheorySwampland/syk-r-concentration/blob/41e72e3ce8b1713e56ea117ba3e3da4ea839ecea/research/syk-r-charge-concentration-3/work/spin-compound-adjacent-primitive.md)
 removes the complete depth-zero \(b=2\) primitive channel for every
 \(h\ge2\), or odd \(q\ge5\), as its equation (16) states.
 The full original proof was reread to check this exact range.

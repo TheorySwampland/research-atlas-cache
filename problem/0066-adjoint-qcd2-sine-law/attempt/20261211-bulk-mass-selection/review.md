@@ -38,7 +38,7 @@
 
 上述推导没有借用未分类的红外真空，也不要求质量算子在固定时间去掉一切点裂后仍有有限真空范数。[备用角平均](angular.md) 的点场延拓需要另证，未用于原题。Lean 实施由协调端另行安排，本次只提交数学稿和可复现的阅读版。
 
-[base]: https://github.com/ACACIA0047/research-atlas-cache/tree/bdbe4564448d9a989accac6939a988b2258df441/problem/0066-adjoint-qcd2-sine-law/attempt/20261211-bulk-mass-selection
+[base]: https://github.com/TheorySwampland/research-atlas-cache/tree/bdbe4564448d9a989accac6939a988b2258df441/problem/0066-adjoint-qcd2-sine-law/attempt/20261211-bulk-mass-selection
 [history]: ../../../../../research-task/task/research-swarm/lean/review/qcd-history.md
 [spectrum]: ../../../../../research-task/task/research-swarm/lean/review/qcd-spectrum.md
 [algebra]: ../../../../../research-task/task/research-swarm/lean/review/qcd-algebra.md

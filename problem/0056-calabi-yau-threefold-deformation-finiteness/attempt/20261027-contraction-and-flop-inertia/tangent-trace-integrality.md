@@ -277,9 +277,9 @@ The previous ordinary/nef-conormal support theorem and this theorem use differen
 
 ## References
 
-[source]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
-[trace]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
-[polarization]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-polarization-bound.md
+[source]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
+[trace]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
+[polarization]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-polarization-bound.md
 
 - F. Catanese, M. Franciosi, K. Hulek and M. Reid, *Embeddings of curves and surfaces*, Theorem 3.3(b): a numerically two-connected Gorenstein curve has generated canonical system unless it is \(\mathbf P^1\). [Author-hosted manuscript](https://people.dm.unipi.it/franciosi/lavori/embeddings.pdf), printed pages 9–10. The integral-component use and the \(k=2\) use above meet these hypotheses.
 - The two-branch conductor in (C10) is calculated directly for a node and a tangency, so no normality or conductor theorem in higher dimension is imported into the new contradiction.

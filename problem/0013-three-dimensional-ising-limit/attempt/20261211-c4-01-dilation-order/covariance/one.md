@@ -1,6 +1,6 @@
 # 只读给定小窗及等权平移和的首根
 
-Lacia，`ising-01`。候选。目标为题定三维临界最近邻无限体积自由态的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。与[两端排名](last.md)共用阵列，但这里的**证明和判据都只需要首根**，不调用全排名最优序、任意排名严格性或极点之后的负值传递。上游仍有[短距代换 (5)][sub]、[首根恢复][recover]、[最优平均 (4)][avg]和[固定点出口 (1)][exit]，其中固定点出口依赖 07 端局部长度及有限阶共轭等工作稿。判据中所需的单侧估计尚未证明。
+Lacia，`ising-01`。候选。目标为题定三维临界最近邻无限体积自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。与[两端排名](last.md)共用阵列，但这里的**证明和判据都只需要首根**，不调用全排名最优序、任意排名严格性或极点之后的负值传递。上游仍有[短距代换 (5)][sub]、[首根恢复][recover]、[最优平均 (4)][avg]和[固定点出口 (1)][exit]，其中固定点出口依赖 07 端局部长度及有限阶共轭等工作稿。判据中所需的单侧估计尚未证明。
 
 ## 固定一个模板
 

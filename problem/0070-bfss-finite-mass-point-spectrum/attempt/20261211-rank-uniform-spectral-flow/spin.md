@@ -1,6 +1,6 @@
 # 带符号二次超荷项的全域界
 
-本节将[旧单元的自旋收缩](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/point-bounded-spin-source.md) 在取同能压缩之前使用。得到直接的秩多项式界，其中没有外区半径阈值和零阶常数。这一步也简化了[普通膨胀](threshold.md) 的形式延拓。对每一秩 $n$，置 $d_n=n^2-1$，$\mathfrak b[u]=\|h_n^{1/2}u\|$。对任一实单位超荷 $Q_\alpha=Q_{\alpha,\mathrm{kin}}+M_\alpha$，有
+本节将[旧单元的自旋收缩](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/point-bounded-spin-source.md) 在取同能压缩之前使用。得到直接的秩多项式界，其中没有外区半径阈值和零阶常数。这一步也简化了[普通膨胀](threshold.md) 的形式延拓。对每一秩 $n$，置 $d_n=n^2-1$，$\mathfrak b[u]=\|h_n^{1/2}u\|$。对任一实单位超荷 $Q_\alpha=Q_{\alpha,\mathrm{kin}}+M_\alpha$，有
 \[
  \boxed{\quad
  |\mathfrak m_\alpha[u,v]|\le(1+12d_n)
@@ -24,7 +24,7 @@ $\mathfrak m_\alpha$ 是二次乘子 $M_\alpha$ 的带符号形式，定义域�
  |\mathfrak m_\alpha[u,u]|\le\eta\mathfrak b[u]^2+
  \eta^{-1}(1+12d_n)^2\|u\|^2 .
 \]
-这将[旧的无穷小形式界](https://github.com/ACACIA0047/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/physical-polynomial-curvature-form.md) 中 $O(\eta^{-4}n^{32})$ 的零阶代价换成了 $O(\eta^{-1}n^4)$。在每个固定秩，(1) 甚至不需 $O(\mathfrak b[u]^2)$ 项。这里不能删去增长的系数来宣称低能压缩为 $o(\sqrt e)$。
+这将[旧的无穷小形式界](https://github.com/TheorySwampland/bfss-matrix-model/blob/e183d93f5b60f477ef7af815b2f73da62a4ea64a/research/bfss-finite-mass-point-spectrum/work/physical-polynomial-curvature-form.md) 中 $O(\eta^{-4}n^{32})$ 的零阶代价换成了 $O(\eta^{-1}n^4)$。在每个固定秩，(1) 甚至不需 $O(\mathfrak b[u]^2)$ 项。这里不能删去增长的系数来宣称低能压缩为 $o(\sqrt e)$。
 
 ## 产品上追踪每块的作用
 

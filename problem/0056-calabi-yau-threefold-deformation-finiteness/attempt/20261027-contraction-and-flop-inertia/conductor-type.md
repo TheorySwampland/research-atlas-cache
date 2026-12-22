@@ -427,7 +427,7 @@ The degree-two Stein sector remains separate. No statement here reinstates an un
 ## Reference
 
 * [Previous normalization note](type-iii-conductor.md), from published research-atlas-cache batch c2250b3; supplies the rational normalization, effective resolution conductor, and initial exact identities.
-* [Pinned source Euler correction](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-type-iii-euler-correction.md); supplies the arithmetic-genus identity and the original proof-scope correction.
+* [Pinned source Euler correction](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-type-iii-euler-correction.md); supplies the arithmetic-genus identity and the original proof-scope correction.
 * [A. Oneto and E. Zatini, A classification of one-dimensional local domains based on the invariant \((c-\delta)r-\delta\), arXiv:0905.4819](https://arxiv.org/abs/0905.4819); provenance for the classical unibranch type/conductor inequality. Its use here is accompanied by a complete canonical-module proof which includes several analytic branches.
 * [J. Kollár, Duality and normalization, arXiv:1811.00042](https://arxiv.org/abs/1811.00042); conductor duality used in the previous note and in (C13).
 * [G. Brown and M. Wemyss, The Classification of Smooth 3-fold Flops, arXiv:2610.31073v1](https://arxiv.org/html/2610.31073v1), Example 9.13, Proposition 9.14 and Remark 9.17; the actual local \((3,4,5)\) center and the limitation of the old smooth-image assertion.

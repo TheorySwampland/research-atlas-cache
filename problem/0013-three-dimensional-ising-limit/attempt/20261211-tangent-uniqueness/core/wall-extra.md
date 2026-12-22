@@ -64,4 +64,4 @@ $$
 $$
 这已经给出 $n\ge C'_K t$ 的 (5)，这一段只需要 $T_t\le Kt$。当 $t\le n<C'_K t$ 时，用 $a_t^+\le K\sqrt{q(t)}$ 和单调性补齐。前缀记录具有这两项性质；把起点往前移固定层数时，$T$ 由单调性控制，臂估计则在终端回退时多留同样层数的余量即可，在该稿的 $2^{-m\epsilon}$ 中把 $m$ 取大。
 
-[upper]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md
+[upper]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/susceptibility-power-bound.md

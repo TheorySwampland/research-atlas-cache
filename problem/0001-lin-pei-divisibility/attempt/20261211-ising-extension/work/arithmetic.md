@@ -8,8 +8,8 @@
 
 允许用同特征标的数域代表。取三上方特征零离散赋值环 $R$，剩余域扩到代数闭域 $k$。用任一含 $\omega$、各级满秩有限自由、零级恰为真空线、所有态模封闭且有整数形式坐标作用的模型 $S$。所用旧结果为
 
-* [同特征标特化](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/arithmetic-finite-presentation.md)及[正坐标作用](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/integral-coordinate-action.md)，
-* [一标记整性](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-dual-residue.md)，仅取其原格上的结论。
+* [同特征标特化](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/arithmetic-finite-presentation.md)及[正坐标作用](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/integral-coordinate-action.md)，
+* [一标记整性](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-dual-residue.md)，仅取其原格上的结论。
 
 不要求自对偶整格，特殊纤维不要求有理、全纯或 $C_2$ 余有限。用 $\mathcal F_E$ 表示 Hodge 标准化的几何椭圆曲线函数，取值在 $\lambda_E^{12n}$。在所指定的不变微分下写成标量。无插入值为 $f=\Delta^nP(j)$，其中 $Z_V=P(j)$。在 Tate 曲线上，局部乘法坐标 $X/X_i-1$ 给插入 $X_i^{h}Y(v,X_i)$，迹中用 $q^{L_0-n}$，外乘 $\Delta(q)^n$。球面真空期望记作 $C$，普通局部坐标为 $x-x_i$。若标记局部坐标改为 $g(x-x_i)$，则在原坐标内使用 $U(g^{-1})v$，其中 $U(bt)=b^{L_0}$，$U(t+\varepsilon t^{m+1})=1+\varepsilon L_m$。
 
@@ -110,7 +110,7 @@ f_{a^3}^{-1}\sum_{m\ge0} z^m\ell_{a^3}(C_{z,m})
 
 所有低于 $9h$ 的项一起为零，不能只删掉 $G_z$ 的高项再逐个宣布后代项为零。式 (4) 中任意多组也是单组条件的局部传播结果。它给出了同一个约束在碰撞及跨组 OPE 下的一致性。
 
-**应力输入的首个候选系数。** 取 $v=\omega$ 和 $r_1=0$。在相同的 $t=-x/y$ 标架下，[先前的椭圆 Ward 公式 (11)](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-supersingular-jet.md)给
+**应力输入的首个候选系数。** 取 $v=\omega$ 和 $r_1=0$。在相同的 $t=-x/y$ 标架下，[先前的椭圆 Ward 公式 (11)](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/selected-supersingular-jet.md)给
 \[
 \ell_a(\omega)=-(1+a^2)\frac{d f_a}{da}=nD a+O(a^3),
 \qquad f_a=(1+a^2)^n P\left(\frac{a^6}{1+a^2}\right).
@@ -135,7 +135,7 @@ f_{a^3}^{-1}\sum_{m\ge0} z^m\ell_{a^3}(C_{z,m})
 
 ### 原始应力张量的整条负模
 
-在此小节使用[含负坐标分布的模式闭包](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/work/genus-zero-coordinate-hull.md)，其存在性及辅助格模型的坐标标定取为已有输入，后者亦见 [Borcherds，定理 5.7](https://math.berkeley.edu/~reb/papers/formal/formal.pdf)。于是 $L_{-2}^3\mathbf1/6$ 在原格中，因为 $t\sqrt{1+2s/t^2}$ 的三阶系数给出该除幂作用，二在此处可逆。故约化后 $L_{-2}^3\mathbf1=0$。
+在此小节使用[含负坐标分布的模式闭包](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility/work/genus-zero-coordinate-hull.md)，其存在性及辅助格模型的坐标标定取为已有输入，后者亦见 [Borcherds，定理 5.7](https://math.berkeley.edu/~reb/papers/formal/formal.pdf)。于是 $L_{-2}^3\mathbf1/6$ 在原格中，因为 $t\sqrt{1+2s/t^2}$ 的三阶系数给出该除幂作用，二在此处可逆。故约化后 $L_{-2}^3\mathbf1=0$。
 
 **结论。** 在该模型上有
 \[
@@ -209,7 +209,7 @@ H(v;\pm b_0)\equiv H(v;0)\pmod{\{x:v_3(x)\ge7/4\}}.
 
 ### 有限支撑
 
-在[以前的特殊纤维余有限商](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/restricted-conformal-tail.md) $B_1$ 上还有一条有限性结论。该商从单独选择的有限强生成种子取得，不能把负坐标闭包本身当成余有限。原一点函数消去所除理想，由多标记碰撞展开单射，原来的所有多点函数亦消去任一输入位置的该理想。因此 $\psi$ 定义在 $B_1$ 上。
+在[以前的特殊纤维余有限商](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/restricted-conformal-tail.md) $B_1$ 上还有一条有限性结论。该商从单独选择的有限强生成种子取得，不能把负坐标闭包本身当成余有限。原一点函数消去所除理想，由多标记碰撞展开单射，原来的所有多点函数亦消去任一输入位置的该理想。因此 $\psi$ 定义在 $B_1$ 上。
 
 对齐次 $u$ 权 $h>0$，$\Psi(u,y;v,0)$ 在 $y=\infty$ 的极阶至多 $3h$。确实，在 $t=a+dX$ 中三点为 $0,1,-1$，各点上取差坐标 $y-y_i$ 再除以 $d$。这些归一化的局部坐标系数关于 $a$ 无极点，一次系数为单位。由 $y(t)=-t^{-3}+O(t)$，负次项对局部增量 $dX$ 的展开只含 $X^{3j}$，除以 $d$ 后系数赋值至少 $3(3j-1)-3-3j=6j-6$，$j\ge1$。正次项直接整。三场的原始尺度最多产生 $d^{-3h}$，合并输出的非负权尺度及中心平移不增加极阶。由 (7)
 \[
@@ -226,7 +226,7 @@ H(H+1)+H(H+1)/2.
 
 ### 除幂应力张量
 
-假定 $3\nmid D$。权二迹公式 $\mathrm{Tr}_{V_n}o(u)=D B(\omega,u)/12$ 说明 $\omega$ 在约化形式的根中。根是坐标稳定顶点理想，故商只留三倍权。沿用[此前的 Frobenius 重编号](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-2/work/saturated-virasoro-invariant.md)的计算，其起点只用根中含 $\omega$ 和完整坐标作用。$w=L_{-2}^3\mathbf1/6$ 在重编号的商内给中心荷 $8n$、半中心荷 $4n=n$ 的应力张量。球面标量可在该商里计算，因为根没有真空分量。
+假定 $3\nmid D$。权二迹公式 $\mathrm{Tr}_{V_n}o(u)=D B(\omega,u)/12$ 说明 $\omega$ 在约化形式的根中。根是坐标稳定顶点理想，故商只留三倍权。沿用[此前的 Frobenius 重编号](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-2/work/saturated-virasoro-invariant.md)的计算，其起点只用根中含 $\omega$ 和完整坐标作用。$w=L_{-2}^3\mathbf1/6$ 在重编号的商内给中心荷 $8n$、半中心荷 $4n=n$ 的应力张量。球面标量可在该商里计算，因为根没有真空分量。
 
 式 (4) 的局部坐标 $x-x^3$ 在每个根处的逆级数始于 $x+x^3$，重编号后仍是此开头。因此插入为 $w+n\mathbf1$。裸三点值为 $8n=-n$，其余非真空的混合项成三循环，纯真空项为 $n^3$。总值 $-n+n^3=0$。故在 $3\nmid n$ 时这个实际单位范数态的三点测试完全抵消。$\omega$ 自身的裸三点系数已被三整除，也不给结论。
 
@@ -272,7 +272,7 @@ P_{U_3}(0)=(-708)^3/3+(2/3)\big((-744)^3+3\cdot744a-3b+144\big)
 \]
 所以 $U=V^{\otimes3}\otimes U_3^{\otimes k}$，$k=1,2$，在 $D(V)$ 为单位时确有 $D(B_3(U))$ 为单位，因为三次幂单位模九为 $\pm1$，而 $5,5^2\not\equiv\pm1\pmod9$。参数 $m=3(n+k)$ 使扭真空权 $8m/3$ 为正偶数。
 
-但单取 $U=U_3^{\otimes k}$ 已有以上两项性质，且 $P_U(0)$ 也是单位。故不能对参数为三倍数的任意种子断言可把三点值为 $P_U(0)$ 的归一化扭基态放进上面的整数模型。若有这样的初级态，式 (5) 立即与这个实际 $B_3(U)$ 的临界维数冲突。这里涉及的几何归一化候选可见[以前的三扭碰撞](https://github.com/ACACIA0047/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/ternary-cover-normalization.md)，并没有假定磁扩张的实际乘法标架已经与该几何标架一致。
+但单取 $U=U_3^{\otimes k}$ 已有以上两项性质，且 $P_U(0)$ 也是单位。故不能对参数为三倍数的任意种子断言可把三点值为 $P_U(0)$ 的归一化扭基态放进上面的整数模型。若有这样的初级态，式 (5) 立即与这个实际 $B_3(U)$ 的临界维数冲突。这里涉及的几何归一化候选可见[以前的三扭碰撞](https://github.com/TheorySwampland/lin-pei-divisibility/blob/edd7239f8a61783a03d6cfcba003655f43e8bae1/research/lin-pei-divisibility-3/work/ternary-cover-normalization.md)，并没有假定磁扩张的实际乘法标架已经与该几何标架一致。
 
 ## 剩余问题
 

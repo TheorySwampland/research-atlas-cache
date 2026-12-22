@@ -31,7 +31,7 @@
 
 * [分次缝合复核](sewing.md)单独处理 `cc9f507` 的双球面论证。以标准物理反射配对、分离四点函数及有限范数能量本征态的局域识别为输入，式 (S2)–(S4) 给强极限，式 (S5)–(S6) 使含奇旁观态的**完整积分**在同一调和态完备化内配对。不能由反射正性单独推出每个未积分两插入态都可按中心态展开。主证明不依赖这个加强。
 * [版本、查重与复用记录](source.md)列出 Atlas `a722fedb` 及题面 blob、同址改稿、勘误、OpenAI、Anthropic、Google DeepMind、Hexagon、Palomar 与其他作者。核对范围内未见解决同一命题的外部结果。
-* [旧单元 ba5abea](https://github.com/ACACIA0047/sixd-chiral-algebra/tree/ba5abeafa97e73d44df94899c013d0d6796f4dd6/research/sixd-exceptional-cohomology-symmetry) 提供共用负部、PBW 诱导和形式截断。[审阅稿 cc9f507](https://github.com/ACACIA0047/sixd-chiral-algebra/tree/cc9f50773060efcb7ea2f7845cab4495b26e9ac3/sidecar/regular-exceptional-symmetry) 提供一次下降、总流补全和混合括号计算。本端将二者接在三点配对层次，另行证明分块、关系核稳定和物理输入的缩减。未将原稿的自由到相互作用比较用作已证结论。
+* [旧单元 ba5abea](https://github.com/TheorySwampland/sixd-chiral-algebra/tree/ba5abeafa97e73d44df94899c013d0d6796f4dd6/research/sixd-exceptional-cohomology-symmetry) 提供共用负部、PBW 诱导和形式截断。[审阅稿 cc9f507](https://github.com/TheorySwampland/sixd-chiral-algebra/tree/cc9f50773060efcb7ea2f7845cab4495b26e9ac3/sidecar/regular-exceptional-symmetry) 提供一次下降、总流补全和混合括号计算。本端将二者接在三点配对层次，另行证明分块、关系核稳定和物理输入的缩减。未将原稿的自由到相互作用比较用作已证结论。
 
 ## 验证与接续
 

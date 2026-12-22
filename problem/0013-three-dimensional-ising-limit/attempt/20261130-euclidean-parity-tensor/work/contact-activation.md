@@ -196,7 +196,7 @@ This is a path-overlap capacity bound for the actual independent completion. The
 
 ## 7. What the already-paid thick-window estimates actually yield
 
-Use exactly the source law, fixed near/far proportions, and source-free window \(W_H\) in [native-thick-overlap.md](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md), with \(H=\lfloor\epsilon R\rfloor\), on its selected SQ sequence. TH10 transfers NMT4's proved native containment for a Gaussian source profile to the fixed lower-source auxiliary law \(Q_{g,R}\), choosing a fixed sufficiently large \(M\) so that
+Use exactly the source law, fixed near/far proportions, and source-free window \(W_H\) in [native-thick-overlap.md](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md), with \(H=\lfloor\epsilon R\rfloor\), on its selected SQ sequence. TH10 transfers NMT4's proved native containment for a Gaussian source profile to the fixed lower-source auxiliary law \(Q_{g,R}\), choosing a fixed sufficiently large \(M\) so that
 \[
                  Q_{g,R}(S\subset Q_{MR})\ge 3/4.
 \]
@@ -240,7 +240,7 @@ The logarithm here is a property of the positive upper comparison diagram, not a
 
 ## 8. Which large-contact statement can be used
 
-The read-only [parity-opposite-direct-contact.md](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/parity-opposite-direct-contact.md) gives rich direct contact for source-plus-vacuum magnetic bridges under its additional Riesz-branch hypotheses. Those are augmented bridges. They are not the two native source components used in (CA8)--(CA14). Their contact mass cannot be inserted into the native first moment without a separate change-of-law estimate. The extra independent completion in (CA2) is the actual even support of the original currents; it is not an added critical vacuum current.
+The read-only [parity-opposite-direct-contact.md](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/parity-opposite-direct-contact.md) gives rich direct contact for source-plus-vacuum magnetic bridges under its additional Riesz-branch hypotheses. Those are augmented bridges. They are not the two native source components used in (CA8)--(CA14). Their contact mass cannot be inserted into the native first moment without a separate change-of-law estimate. The extra independent completion in (CA2) is the actual even support of the original currents; it is not an added critical vacuum current.
 
 The exact amplified quotient (CA4)--(CA7) can use the whole red-plus-completion component and many blue cuts or source blocks. This is a broader certificate than finite-range contacts. No lower estimate for its favorable original source-weighted mass is proved here. Equations (CA12)--(CA14) identify what the currently available native-window data pay when used directly.
 
@@ -254,8 +254,8 @@ For fixed probes, exhaust the free boxes as in the original current construction
 
 * [Actual red-component quotient](source-quotient.md), especially AR1--AR3.
 * [Positive-support FK completion](ladder-obstruction.md), LO4--LO5; this is a different joint coupling from the auxiliary FK of Section 2.
-* [Original affine source/FK law](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
-* [Native thick-window measure, paid mass, and two-visit diagram](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md), TH1, TH10--TH11 (containment transferred from a Gaussian source profile), TH13--TH18, TH23--TH26.
-* [Native mass lower tail and containment](https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md), NMT1--NMT4. The Gaussian source profile and the original critical measure are stated separately.
+* [Original affine source/FK law](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md).
+* [Native thick-window measure, paid mass, and two-visit diagram](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md), TH1, TH10--TH11 (containment transferred from a Gaussian source profile), TH13--TH18, TH23--TH26.
+* [Native mass lower tail and containment](https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md), NMT1--NMT4. The Gaussian source profile and the original critical measure are stated separately.
 
 The substantive extension is the full-current component quotient under an independent auxiliary FK coupling, with its original source-weighted average. The direct-contact calculation separately shows that available finite-range native data still leave the old power and logarithmic deficit.

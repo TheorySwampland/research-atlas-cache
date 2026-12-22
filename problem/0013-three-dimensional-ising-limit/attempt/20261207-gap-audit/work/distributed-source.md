@@ -57,7 +57,7 @@
 \]
 这里 \(F((ct)^{-2})\asymp\chi_{ct}\) 用固定倍径盒行和比较。原磁与同格核的绝对行和误差 \(O(t^{1+1/8})\) 可吸收，因为 \(\chi_{ct}\gtrsim\chi_r/G=r^{3/2+o(1)}\)、\(t\le r\)。
 
-记 \(A_T\) 为原协方差 \(g/\chi_r\) 的同钟区确定 ridge。对 \(D_T=A_T-\mathcal A_T\)，[冻结终端平方跳与空间平移估计](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)给正半定性和
+记 \(A_T\) 为原协方差 \(g/\chi_r\) 的同钟区确定 ridge。对 \(D_T=A_T-\mathcal A_T\)，[冻结终端平方跳与空间平移估计](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/separator-dose-rate.md)给正半定性和
 \[
   D_T(v,v)\le C_f E\sqrt{d_r}\big[T^2\|v\|_{2,n}^2+T^3 V_v\big],
                  \qquad T\ge1.

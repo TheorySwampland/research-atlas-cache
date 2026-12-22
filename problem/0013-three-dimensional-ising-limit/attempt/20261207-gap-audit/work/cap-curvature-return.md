@@ -61,7 +61,7 @@
              \gamma D_0\le a^2 S\le (1+o(1))\gamma^{-1}D_0,
  \qquad       D_0\le a^2 T\le (1+o(1))\gamma^{-1}D_0 .             \tag{5}
 \]
-因此用真有壁单触根总磁权检测位移，只支付与宽度无关的比较常数。式 (5) 无须两个费用的比趋于一。式 (3)、(4) 在有限宽度无条件成立；即使只知 \(I(W,W)=O(W)\)，同一指标的比较仍有统一常数。实际三维临界的单触和有界性依旧开放。[反号壁热积分式 (5)](https://github.com/ACACIA0047/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/hard-face-pressure.md)
+因此用真有壁单触根总磁权检测位移，只支付与宽度无关的比较常数。式 (5) 无须两个费用的比趋于一。式 (3)、(4) 在有限宽度无条件成立；即使只知 \(I(W,W)=O(W)\)，同一指标的比较仍有统一常数。实际三维临界的单触和有界性依旧开放。[反号壁热积分式 (5)](https://github.com/TheorySwampland/ising-model-cache/blob/244bb21a1e93d457b4c6a6d99f50937e4f6cfc77/research/critical-3d-ising-yang-mills-transfer/work/hard-face-pressure.md)
 
 ## 完整有限转移的核验
 

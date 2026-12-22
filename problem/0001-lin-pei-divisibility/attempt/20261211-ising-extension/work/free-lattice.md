@@ -51,7 +51,7 @@ $S$ 变换后指数首项为 $n p/N^2$，也即
 
 只需考虑 $3\nmid n$。任何非平凡 $3'$ 阿贝尔子群 $A$ 都是循环的。若三阶作用由共轭实现，则可取一个三阶元 $s\in G$ 实现它。必有素数 $\ell\mid |A|$ 使该作用在 $A$ 的阶 $\ell$ 子群上非平凡，因为 $(\mathbb Z/\ell^a)^\times\to(\mathbb Z/\ell)^\times$ 的核是 $\ell$ 群。记该子群的生成元为 $h$。在 $K_\mathbb C$ 取非零 $h$ 本征向量 $x$，其特征值非平凡。于是 $x,sx,s^2x$ 属于三个不同的 $h$ 本征空间，其和为非零的 $s$ 不动向量，与 (1) 矛盾。
 
-由[逐素数归约](orbifold-local.md)只需处理平凡子群及阶三子群。前者仍由格特征标定理。对后者由 (2) 有 $D(X_P)=\dim(V_K^P)_n$，正是[旧单元已复核的四维投影定理](https://github.com/ACACIA0047/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-projection.md)的适用情形。单个等距的相位可通过环面共轭消去，因为没有不动向量。该定理给 $24\mid D(X_P)$，特别有因子三，故 $3\mid D(X_G)$。两处合并即得结论。
+由[逐素数归约](orbifold-local.md)只需处理平凡子群及阶三子群。前者仍由格特征标定理。对后者由 (2) 有 $D(X_P)=\dim(V_K^P)_n$，正是[旧单元已复核的四维投影定理](https://github.com/TheorySwampland/lin-pei-divisibility/blob/1cc20464ae1164c80eff1633dee8b6ab90a1737b/research/lin-pei-divisibility/work/lattice-projection.md)的适用情形。单个等距的相位可通过环面共轭消去，因为没有不动向量。该定理给 $24\mid D(X_P)$，特别有因子三，故 $3\mid D(X_G)$。两处合并即得结论。
 
 为明确这里复用的投影输入，令 $s$ 为阶三等距，$\pi=1-s$。有 $\pi^2=-3s$，故 $\pi K\not\subset3K$，取 $(\pi x,y)$ 为三进单位。模三有 $\pi^*=-\pi,\ \pi^*\pi=0$，故 $x,y,\pi x,\pi y$ 的 Gram 矩阵右下块为零，交叉块是非退化交替矩阵。相应四维空间稳定，其正交投影 $R$ 在三处整。这个空间的部分 Heisenberg 能量在格上是整数振子数加 $(Rv,Rv)/2$，总在 $\mathbb Z_{(3)}$ 中，且与 $s$ 交换。因此在 $(X_P)_n$ 上的迹在三处整。Zhu 权二常数项零公式把此迹定为 $4D(X_P)/24$，即给出缺少的因子三。这一计算不需要四个 Heisenberg 电流各自不变。
 

@@ -99,7 +99,7 @@
 
 **状态：** 本轮完成路线与新文献的重评，并实际检验了下述候选推进步骤；没有得到新的 SU(3) 谱排除或本征态。下文的主线是研究优先级判断，不是已获得的证明。此次没有把等价核公式、已有定理的参数实例或更高正则性记为原命题进展。
 
-主仓全部引用固定于 [batch 108 提交](https://github.com/ACACIA0047/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states)。其仓内推导按各自范围作为研究输入使用，保留“待独立复核”的原资格。重评根据完整路线状态与相关证明依赖进行，没有声称重新独立证明全部历史定理。文献检索截至 2026-11-27；没有检到可直接判定本题实际核心核的新定理，不等于宣称不存在这样的文献。
+主仓全部引用固定于 [batch 108 提交](https://github.com/TheorySwampland/bfss-matrix-model/tree/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states)。其仓内推导按各自范围作为研究输入使用，保留“待独立复核”的原资格。重评根据完整路线状态与相关证明依赖进行，没有声称重新独立证明全部历史定理。文献检索截至 2026-11-27；没有检到可直接判定本题实际核心核的新定理，不等于宣称不存在这样的文献。
 
 ## 已有结果的结算
 
@@ -112,7 +112,7 @@
 | 本 attempt 的完整振幅、指数衰减、首闭尾和 force 检验 | 提供实际源公式和失败机制；尚未排除一个完整正能窗 | 保存为工具，暂停提高衰减阶数 |
 | 紧核心准模、标量保守中心、局部非零转换系数 | 有局部动力学内容；尚未支付完整辐射宽度及其零点 | 不作为正点谱存在证据 |
 
-前两项分别见 [零聚集排除](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md) 和最终的 [全标签有限结合空间](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-all-label-finite-binding.md)。后者包括两种权格、两种共轭号，并分别处理普通类型与精确 superspin；两套分解不相加。
+前两项分别见 [零聚集排除](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md) 和最终的 [全标签有限结合空间](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-all-label-finite-binding.md)。后者包括两种权格、两种共轭号，并分别处理普通类型与精确 superspin；两套分解不相加。
 
 完整第一行界为
 \[
@@ -121,7 +121,7 @@ E\in[M/2,M],\quad M\ge1
 \lambda_1<96+2^{7260}(1+M)^{3/2}.
 \tag{R.2}
 \]
-来源是 [完整角动量排除](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-complete-angular-exclusion.md)。它容许固定 \(\lambda=(9,9,9,0)\) 上 \(E\to\infty\)，不能倒用为能量上界。
+来源是 [完整角动量排除](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-complete-angular-exclusion.md)。它容许固定 \(\lambda=(9,9,9,0)\) 上 \(E\to\infty\)，不能倒用为能量上界。
 
 这里的“自身阈值以上”不等于“避开全部子阈值”：一个态可以高于最低连续谱阈值，同时恰好位于更高激发二聚体阈值。最终证明仍须包含后一种情况。
 
@@ -182,15 +182,15 @@ S=|k|,\qquad g(k)=|k|u(|k|^2),\qquad
 
 最初候选步骤是用全正点带的多项式图范数和双窗缓冲，统一激发二聚体渠道。逐项回查后确认这不是新缺口：
 
-- [SU(2) point band energy budget](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md)，batch 049，已给全部正点态的每个固定空间矩、多项式点数和完整相干点带界。
-- [Growing child window word bound](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-child-window-word-bound.md)，batch 047，已在完整 \(\mu_2>2\) 子空间支付任意固定坐标／微分词，且没有重数或能级间距损失。
-- [Growing energy smooth elimination](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-energy-smooth-elimination.md) 已设计 \(\Lambda\ge E+4\delta\) 的缓冲，保留全部窗口、实际快补空间、回注和能量导数。选 \(\Lambda=2M,\delta=M/4,E\le M\) 只是已有定理的参数选择。
+- [SU(2) point band energy budget](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su2-point-band-energy-budget.md)，batch 049，已给全部正点态的每个固定空间矩、多项式点数和完整相干点带界。
+- [Growing child window word bound](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-child-window-word-bound.md)，batch 047，已在完整 \(\mu_2>2\) 子空间支付任意固定坐标／微分词，且没有重数或能级间距损失。
+- [Growing energy smooth elimination](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/growing-energy-smooth-elimination.md) 已设计 \(\Lambda\ge E+4\delta\) 的缓冲，保留全部窗口、实际快补空间、回注和能量导数。选 \(\Lambda=2M,\delta=M/4,E\le M\) 只是已有定理的参数选择。
 
 故没有另写增长窗定理。低行含连续子谱时，固定窗响应的连续谱 LAP 常数仍不能由点态高矩推得；这也没有被上述检查悄然消除。
 
 ### 超荷捷径：阈值速度仍退化
 
-实际全渠道超荷 intertwiner 与其在真正共同核上的冗余已经在 [supersymmetric radiation matrix](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/supersymmetric-radiation-matrix.md) 支付。
+实际全渠道超荷 intertwiner 与其在真正共同核上的冗余已经在 [supersymmetric radiation matrix](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/supersymmetric-radiation-matrix.md) 支付。
 
 本轮进一步检验“选正超荷支，能否消除激发阈值的速度退化”。先完成整个正能超多重态，不能把单个 \(Q_\alpha\) 错当成保持固定普通类型。对一个完整二聚体能量 \(e\) 和真实开放动量 \(k\ge0\)，取
 \[
@@ -221,7 +221,7 @@ E=e+\tfrac{k^2}{2}.
 \zeta R_H(z)\mathcal C_{\rm weak}(1-UU^*).
 \tag{R.7}
 \]
-来源为 [admitted radiation response](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md)。第二列含未覆盖核心和二聚体，不能由完整 Cartan 波算子的存在删除。当前准备的 Cartan 空间不覆盖普通 \(\lambda_3>4\) 的渠道。
+来源为 [admitted radiation response](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/su3-admitted-radiation-response.md)。第二列含未覆盖核心和二聚体，不能由完整 Cartan 波算子的存在删除。当前准备的 Cartan 空间不覆盖普通 \(\lambda_3>4\) 的渠道。
 
 为判断量子陷获是否已否定这一备选路线，取真实紧支撑单位矢量 \(u_E\)，使核心 cutoff \(\chi_Eu_E=u_E\)，记
 \(\delta_E=\|(H_3-E)u_E\|\)。对其谱测度使用 \(x\mapsto\zeta^2/(x+\zeta^2)\) 的凸性，得到
@@ -230,7 +230,7 @@ E=e+\tfrac{k^2}{2}.
 \ge\frac{\zeta^2}{\delta_E^2+\zeta^2}.
 \tag{R.8}
 \]
-这是主仓 [core resolvent floor](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-core-resolvent-floor.md) 的已有谱测度论证，此处只代入当前活动尺度：
+这是主仓 [core resolvent floor](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/high-energy-core-resolvent-floor.md) 的已有谱测度论证，此处只代入当前活动尺度：
 \[
 \zeta\asymp E^{-9/2},\qquad \kappa\asymp E^{-4}.
 \]
@@ -245,7 +245,7 @@ E=e+\tfrac{k^2}{2}.
 
 ### 紧核心正常形：边界域不能省略
 
-还检验了“先证完整四次正常形的最小域无实核，就能排除 breathing 浓缩”这一候选步骤。主仓已证明完整正常形存在无限 deficiency，并有最小 graph 域局部紧性；它没有证明最小域的实核为空。见 [maximal domain](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/quartic-escape-maximal-domain.md) 与 [graph local compactness](https://github.com/ACACIA0047/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/quartic-graph-local-compactness.md)。有关明确 sector 的结论不自动推广到当前 \(\lambda_9,C+\)。
+还检验了“先证完整四次正常形的最小域无实核，就能排除 breathing 浓缩”这一候选步骤。主仓已证明完整正常形存在无限 deficiency，并有最小 graph 域局部紧性；它没有证明最小域的实核为空。见 [maximal domain](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/quartic-escape-maximal-domain.md) 与 [graph local compactness](https://github.com/TheorySwampland/bfss-matrix-model/blob/5394bf6c33dceef59993e4a8b5145716daa3bcfa/research/bfss-higher-rank-excited-states/work/quartic-graph-local-compactness.md)。有关明确 sector 的结论不自动推广到当前 \(\lambda_9,C+\)。
 
 更重要的是，从实际父本征列得到的局部正常形极限，先满足最大域分布方程。物理无穷远的零辐射不等于正常坐标无穷远的全部边界配对为零：在 \(Q=h^{1/3}y\) 下，\(y\to\infty\) 可以仍有 \(Q\to0\)，属于原紧核心内部。实际核心的出去和返回必须共同决定这个边界关系。故没有另开脱离实际匹配的最小域谱研究，并把它宣称为父态排除。
 

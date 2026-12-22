@@ -423,8 +423,8 @@ The unrestricted problem still requires a valid route placing arbitrary Calabi--
 
 ## References and verification boundary
 
-[source]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
-[trace]: https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
+[source]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-source-constraint.md
+[trace]: https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-deformation-finiteness/work/general-common-point-trace-selection.md
 [lech]: https://archive.ymsc.tsinghua.edu.cn/pacm_download/116/6962-11512_2007_Article_BF02591323.pdf
 [lech-modern]: https://arxiv.org/pdf/2203.06739
 [clifford]: https://pagine.dm.unipi.it/franciosi/lavori/clifford.pdf
