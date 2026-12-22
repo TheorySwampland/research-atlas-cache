@@ -168,7 +168,7 @@ $$
 $$
 这是同一个内梯度同时适用于全部祖先的用处。
 
-现在用[饱和立方根稿 (4)–(8)](../../20261211-ising-c4-09/entropy/root.md#同一层的全部胞)处理 $Q_C$ 与 $V_C$。它给
+现在用[饱和立方根稿 (4)–(8)](../../20261211-ising-c4-09/entropy/root.md#切口与同一层的全部胞)处理 $Q_C$ 与 $V_C$。它给
 $$
       |x_C(a)-V_C(a)|\le\delta_J[x_C(a)+W_C'(a)],\quad
        \limsup_n\mathbb E_\sigma\sum_C W_C'(a)\le C,\quad

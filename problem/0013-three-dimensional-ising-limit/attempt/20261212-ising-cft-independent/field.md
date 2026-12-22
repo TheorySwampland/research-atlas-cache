@@ -28,7 +28,7 @@ $$
                   \quad\text{几乎处处},\qquad S_{2n+1}=0 .
  \tag{3}
 $$
-因为各对用不同变量，右边无接触问题。配 $N$ 点 Schwartz 函数 $F$，先提取[题面所用增长半范数](../../../../../Lean/constructive-qft-comparator/lean/ConstructiveQFT/OsterwalderSchraderAxiom/README.md#linear-growth) $|F|_{4N}$，剩余权由 $\prod_i(1+|x_i|^2)^{-2}$ 上盖，每对积分为常数。故得到 $\le C^N(N!)^{1/2}|F|_{4N}$，可再吸收 $C^N$ 至固定阶乘幂。
+因为各对用不同变量，右边无接触问题。配 $N$ 点 Schwartz 函数 $F$，先提取[题面所用增长半范数](https://github.com/ACACIA0047/constructive-qft-comparator/blob/847c926ad7598d9804d7a162d8ab45c75e4f470b/lean/ConstructiveQFT/OsterwalderSchraderAxiom/README.md#linear-growth) $|F|_{4N}$，剩余权由 $\prod_i(1+|x_i|^2)^{-2}$ 上盖，每对积分为常数。故得到 $\le C^N(N!)^{1/2}|F|_{4N}$，可再吸收 $C^N$ 至固定阶乘幂。
 
 正时间上的磁多项式反射正性来自格点穿站面的条件独立和同一列矩收敛。对任意固定阶、各分量支撑在严格有序正时间区域的紧支测试，可用分离变量的光滑张量和逼近，所用矩核局部可积。对在该区域外平坦的 Schwartz 测试，先截断无穷远，再从区域内截断到离边界有正距离，利用 (3) 支配收敛即可得完整反射二次型。对称性来自矩。任一开正半空间里的非零非负紧支探针在反射型中有正范数，见 (2)。
 
