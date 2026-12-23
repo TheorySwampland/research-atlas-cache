@@ -47,7 +47,7 @@
 
 ## 复现
 
-各档最终参数、测量次数和随机种子见[运行设置](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/running-setting.json)。[逐链统计](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/running-estimate.json)保留每条链及前后半段的三个磁矩，包含共用同一原格对照时的误差。主表、各对照及齐次模型合计 72 条不同的最终链，另有四条延长预热的新链。原始记录及用于选择参数的试跑按模型保存在本机数据包（`raw/running-chains.tar.gz`）。在本目录可以重算所有最终区间。
+各档最终参数、测量次数和随机种子见[运行设置](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/running-setting.json)。[逐链统计](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/running-estimate.json)保留每条链及前后半段的三个磁矩，包含共用同一原格对照时的误差。主表、各对照及齐次模型合计 72 条不同的最终链，另有四条延长预热的新链。原始记录及用于选择参数的试跑曾按模型存为数据包 `raw/running-chains.tar.gz`，已于 2026-12-23 清理。以下命令从该数据包重算所有最终区间，现在须先重新抽样。
 
 ~~~sh
 RUN_DIR=$(mktemp -d /tmp/ising-replay.XXXXXXXX)
@@ -56,4 +56,4 @@ uv run running-result.py "$RUN_DIR" --output "$RUN_DIR/check.json"
 cmp running-estimate.json "$RUN_DIR/check.json"
 ~~~
 
-需要重新抽样时，按[原试验的编译设置](four-window-result.md#数值方法与复现)编译格键与四次模型的两个采样器。格键采样器的位置参数依次是 \(L,R,\beta\)、从内到外用逗号隔开的键强、预热次数、保留次数、种子。四次采样器的位置参数是 \(L,R,\lambda,a\)、预热次数、保留次数、种子。数据包内各阶段的记录给出逐次调用与选择原因。[格键采样](running-seam.cpp) · [四次模型采样](running-quartic.cpp) · [整组格键拟合](running-seam-study.py) · [锁住旧层的拟合](running-layer.py) · [齐次四次模型拟合](running-quartic-study.py) · [最终原格对照](running-reference.py)
+需要重新抽样时，按[原试验的编译设置](four-window-result.md#数值方法与复现)编译格键与四次模型的两个采样器。格键采样器的位置参数依次是 \(L,R,\beta\)、从内到外用逗号隔开的键强、预热次数、保留次数、种子。四次采样器的位置参数是 \(L,R,\lambda,a\)、预热次数、保留次数、种子。逐次调用与选择原因原在数据包内各阶段的记录中。[格键采样](running-seam.cpp) · [四次模型采样](running-quartic.cpp) · [整组格键拟合](running-seam-study.py) · [锁住旧层的拟合](running-layer.py) · [齐次四次模型拟合](running-quartic-study.py) · [最终原格对照](running-reference.py)

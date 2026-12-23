@@ -56,4 +56,4 @@
 
 [复现程序](../script/plane-check.py) · [全部模型协方差及差额数据](../output/plane-check-result.json)
 
-本尝试目录内执行 `PYTHONDONTWRITEBYTECODE=1 uv run script/plane-check.py`。
+本尝试目录内执行 `PYTHONDONTWRITEBYTECODE=1 uv run script/plane-check.py`。所读旧样本已清理，重新抽样的方法见[整盒核验](finite-check.md)。

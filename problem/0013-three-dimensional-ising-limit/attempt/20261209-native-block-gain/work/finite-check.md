@@ -40,4 +40,4 @@
 
 [复现程序](../script/finite-check.py) · [原始读数、两种删链误差与协方差](../output/finite-check-result.json)
 
-在本尝试目录执行 `PYTHONDONTWRITEBYTECODE=1 uv run script/finite-check.py`。程序只读同题旧样本和卷积函数，不写旧尝试的缓存。
+在本尝试目录执行 `PYTHONDONTWRITEBYTECODE=1 uv run script/finite-check.py`。程序只读同题旧样本和卷积函数，不写旧尝试的缓存。旧样本已于 2026-12-23 清理，须先在 `../20261205-scale-polyline/` 运行 `uv run script/wick-path-sample.py` 重新抽样。

@@ -8,7 +8,7 @@ Owner 的[近似重整化思想](../../../../../research-discussion/topic/approx
 
 第一位是保留每个父盒内评分前 75% 的接触簇对，按上一层留下的实际分量接合下一层。把读数换成均匀选一站所见簇的平均大小，等于每单位体积的簇大小平方和。删键使这个量逐构形减小，故其下界直接传给原格。如果它在一列边长上超过 \(L^{3/2}\) 一个固定幂，仓内[原格反泡图判据](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)即给非高斯子列。两枚不同簇合并时平方和增加 \(2ab\)，其中 \(a,b\) 为合并前的大小。这使实际大簇跨接缝的贡献可以单独检验。
 
-从旧自由盒原始链（`20261205-scale-polyline/output/raw/fk-parent-fraction-deep/`）按完整链复算下表。这些原始链已于 2026-12-23 清理，`probe/` 中 6 个脚本要读它们或同一尝试的 `split-seam/`，重跑前先在 `20261205-scale-polyline/` 重新采样：
+从旧自由盒原始链（`20261205-scale-polyline/output/raw/fk-parent-fraction-deep/`）按完整链复算下表。这些原始链已于 2026-12-23 清理，`probe/` 中的脚本直接读取它们与同一尝试的 `split-seam/`，或经 `layer-probe.py`、`separator-spin.py`、`terminal-transfer.py` 间接读取，重跑前先在 `20261205-scale-polyline/` 重新采样：
 
 ~~~sh
 uv run script/fk-parent-prune.py --fraction --deep

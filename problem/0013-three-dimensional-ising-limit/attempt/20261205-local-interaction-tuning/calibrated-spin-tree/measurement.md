@@ -51,7 +51,7 @@
 
 ## 复现
 
-[复算包](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-calibrated-spin-tree/sample.tar.gz)保留冻结的全部入口、正壁原始读数、逐键供给、种子与按键排序的资料。普通 FK 的逐链及前后半链统计在本目录结果 JSON 中，全部普通逐扫记录另存于本机完整样本包（`raw/full-sample.tar.gz`）。解开复算包后可在本目录重算总表和树图精确例子。
+[复算包](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-calibrated-spin-tree/sample.tar.gz)保留冻结的全部入口、正壁原始读数、逐键供给、种子与按键排序的资料。普通 FK 的逐链及前后半链统计在同一提交的结果 JSON 中，全部普通逐扫记录原在完整样本包（`raw/full-sample.tar.gz`）中，已于 2026-12-23 清理。解开复算包后可在本目录重算总表和树图精确例子。
 
 ~~~sh
 tar -xzf sample.tar.gz
@@ -59,7 +59,7 @@ uv run compare.py
 uv run check.py
 ~~~
 
-完整的再采样入口见[普通图采样](ordinary-run.py)、[正壁校准与独立验证](wired-room.py)、[普通两侧的入口测量](contact-supply.py)、[按外腿选择和冻结](ranked-gate.py)。普通图和逐入口采样器编译时把本工作区内已有的 FK 头文件加入包含目录。下列命令可重放 \(R=8\) 的三档同时调节，并保留本机已有的同参数原始记录。
+完整的再采样入口见[普通图采样](ordinary-run.py)、[正壁校准与独立验证](wired-room.py)、[普通两侧的入口测量](contact-supply.py)、[按外腿选择和冻结](ranked-gate.py)。普通图和逐入口采样器编译时把本工作区内已有的 FK 头文件加入包含目录。下列命令可重放 \(R=8\) 的三档同时调节。
 
 ~~~sh
 WORK_DIR=$(mktemp -d /tmp/ising-reverse.XXXXXXXX)
