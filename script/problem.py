@@ -7,8 +7,9 @@ Commands:
     check   Verify that snapshots match the registered source, that every directory under
             problem/ is registered, and that PROBLEM.out.md is up to date. Exit 1 on any finding.
 
-A snapshot is the Atlas file with its relative links pointed at the Atlas repository, at the same commit.
-A problem marked `verbatim` in PROBLEM.toml keeps the original bytes.
+A snapshot is the Atlas file with its relative links pointed at the Atlas repository, at the same commit, and with
+links to the repositories under `moved` in PROBLEM.toml pointed at their new address. A problem marked `verbatim` keeps the
+original bytes.
 """
 
 import argparse
@@ -31,7 +32,7 @@ DIRECTORY_PATTERN = re.compile(r"^(\d{4})-[a-z0-9]+(-[a-z0-9]+)*$")
 def load_registry():
     with REGISTRY.open("rb") as file:
         data = tomllib.load(file)
-    return data["source"], data["problem"]
+    return {**data["source"], "moved": data.get("moved", {})}, data["problem"]
 
 
 def upstream(atlas, commit, path):
@@ -54,6 +55,9 @@ def snapshot(atlas, source, problem):
     existing = set(listing.stdout.splitlines())
 
     def localize(match):
+        for old, new in source["moved"].items():
+            if match.group(2).startswith(old + "/"):
+                return match.group(1) + new + match.group(2).removeprefix(old)
         file, mark, anchor = match.group(2).partition("#")
         target = posixpath.normpath(posixpath.join(posixpath.dirname(path), file))
         if not file or target not in existing:

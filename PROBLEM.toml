@@ -1,6 +1,10 @@
 [source]
 repository = "https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang"
 
+# Repositories that the Atlas links to by an earlier address.
+[moved]
+"https://github.com/ACACIA0047/ising-model" = "https://github.com/TheorySwampland/ising-model"
+
 # verbatim: other records store the hash of this snapshot, so it keeps the original bytes and its links stay relative.
 
 [[problem]]
