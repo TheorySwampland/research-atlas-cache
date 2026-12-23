@@ -106,7 +106,7 @@ to find arbitrarily late actual SQ radii with maximum absolute
 curvature tending to zero on width grids of mesh tending to zero
 in that single \(I\). Normalization, one fitted slope, or zero
 curvature at just one width is not sufficient. Unlike the earlier
-[scale drift test](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/scale-drift.md),
+[scale drift test](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/scale-drift.md),
 this uses determinacy by the Gaussian radial Laplace kernel and
 only asks for a locally flat scale response through one extracted
 sequence. The open model estimate is precisely (1), not an

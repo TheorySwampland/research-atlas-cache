@@ -1,6 +1,6 @@
 # A one-cutoff wired certificate for B
 
-**Status:** Exact finite-size inequality under the original infinite-volume source law. It needs no critical exponent and no bulk-field asymptotic. It identifies a specific matching-scale wired estimate sufficient for B; that estimate is open. The [upstream Lee–Yang argument](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md) supplies the product representation, homogeneous-field comparison, and finite-wired-box GHS bound.
+**Status:** Exact finite-size inequality under the original infinite-volume source law. It needs no critical exponent and no bulk-field asymptotic. It identifies a specific matching-scale wired estimate sufficient for B; that estimate is open. The [upstream Lee–Yang argument](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md) supplies the product representation, homogeneous-field comparison, and finite-wired-box GHS bound.
 
 Let $w\ge0$ have finite support, $W=\sum w_x$, $A=\max w_x$, $V=\operatorname{Var}(\sum w_x\sigma_x)$, and $Y=V^{-1/2}\sum w_x\sigma_x$. Put $K=3-\mathbb E Y^4>0$ and $F(t)=\log\mathbb E e^{tY}$. The expectation and Binder deficit are for the original free, infinite-volume critical state, not for a wired magnetization. Let $b(L)$ denote the central zero-field magnetization in a wired/plus box of radius $L$ at the same coupling, and $\chi_L$ the partial infinite free susceptibility.
 
@@ -25,7 +25,7 @@ The first zero is not an input, and there is no cancellation between different b
 
 ## Matching-scale target
 
-Use $w_x=f(x/R)$ with fixed nonnegative compact smooth $f$ positive on some cube. Then $W\asymp R^3$ and $V\asymp R^3\chi_R$. On a susceptibility-normalized contact-free subsequence supplied by the [Euclidean tangent construction](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md), $\chi_{\lfloor\rho R\rfloor}/\chi_R$ converges at fixed $\rho>0$ to the covariance mass of a cube of radius $\rho$. It tends to zero as $\rho\downarrow0$ because there is no contact atom. Choose one sufficiently small fixed $\rho$; then $q_{\lfloor\rho R\rfloor}\le1/4$ eventually on this subsequence. It suffices to prove
+Use $w_x=f(x/R)$ with fixed nonnegative compact smooth $f$ positive on some cube. Then $W\asymp R^3$ and $V\asymp R^3\chi_R$. On a susceptibility-normalized contact-free subsequence supplied by the [Euclidean tangent construction](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/euclidean-tangent-field.md), $\chi_{\lfloor\rho R\rfloor}/\chi_R$ converges at fixed $\rho>0$ to the covariance mass of a cube of radius $\rho$. It tends to zero as $\rho\downarrow0$ because there is no contact atom. Choose one sufficiently small fixed $\rho$; then $q_{\lfloor\rho R\rfloor}\le1/4$ eventually on this subsequence. It suffices to prove
 \[
  b(\lfloor\rho R\rfloor)\le C_\rho\,\sqrt{\chi_R/R^3}
 \]

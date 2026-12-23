@@ -38,7 +38,7 @@ this follows also by comparing the SQ normalization to the
 unit-box susceptibility and using cubic monotonicity.
 
 If the Coulomb tangent is absent, the [exact critical endpoint comparison,
-(23)](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent)
+(23)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent)
 gives \(\chi_L/\chi_l\le A(L/l)^{2-\varepsilon}\) for large
 \(L\ge l\). Use it with \(L=R,\ l=\lfloor rR/\sqrt3\rfloor\)
 and pass to each SQ kernel. The small cube lies inside the ball

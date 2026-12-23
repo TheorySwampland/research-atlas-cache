@@ -49,6 +49,6 @@
 [fold]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md
 [shell]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md
 [bubble]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
-[rotation]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
-[regularity]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md
-[cluster]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md
+[rotation]: https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+[regularity]: https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md
+[cluster]: https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md

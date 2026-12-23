@@ -43,9 +43,9 @@ $$
 $$
 两块分别有界时，也可取相距 $D\gg r,l$ 的 $r,l$ 盒，将比值换成 $q(D)/(g_r g_l)$。这是[任意图样][mix]与[偶图样][even]的有限图推导。输入的两组接线二点对内外情形用[全尺度稿 (6)](bubble.md)的首盒吸收，另一组钉正磁化用 $a^+_{\lfloor s/2\rfloor}$；异径两盒的吸收先在各自完整区用单盒界，再用第一处厚壳，见[接线比较 (7)–(8)][wire]。端区不要求内部原格有生成树，可直接加组内强键，或在 FK 表论证时加入任意弱正辅助边。外部资料只需读厚边界。对两枚远盒也可在各自半径 $D/4$ 的厚边界先条件，再乘同一内外估计。后者对具有附加对称性的读数尤其有用。
 
-[rot]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
-[reg]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md
-[cluster]: https://github.com/TheorySwampland/ising-model/blob/b494318b12c74b9a4a945935ab8234d14b7959a7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md
+[rot]: https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md
+[reg]: https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md
+[cluster]: https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md
 [mix]: ../20261211-tangent-uniqueness/fk/mixing.md
 [even]: ../20261211-tangent-uniqueness/fk/even.md
 [wire]: ../20261211-tangent-uniqueness/fk/reflection.md

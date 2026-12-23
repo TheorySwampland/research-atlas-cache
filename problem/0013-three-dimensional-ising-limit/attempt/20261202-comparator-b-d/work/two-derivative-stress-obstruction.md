@@ -135,7 +135,7 @@ already separates a Wick-gradient term of size
 Take the one-bump susceptibility units \(b_R^2\asymp(R^3\chi_R)^{-1}\)
 so its bounded-variance premise holds. Absence of Coulomb gives
 an eventual relative exponent strictly below two by
-[the exact critical endpoint criterion](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent).
+[the exact critical endpoint criterion](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/gaussian-endpoint-scale-flow.md#strict-upper-growth-is-exactly-the-absence-of-a-coulomb-tangent).
 The unamplified raw Wick term therefore tends to zero, without
 inserting a critical exponent. The test with separated
 \(\partial w\) removes literal magnetic endpoint collisions.

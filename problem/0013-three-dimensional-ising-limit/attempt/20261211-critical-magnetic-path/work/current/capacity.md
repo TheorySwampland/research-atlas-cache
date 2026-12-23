@@ -29,7 +29,7 @@ $$
 
 若全尾 $J_r=r^{o(1)}$，给定正数 $\epsilon$，$J_r r^{-\epsilon}\to0$，故可取任意晚的二幂前缀新低。逐个对 $\epsilon=1/j$ 取严格递增的尺度即得 (2)。不需要实际振幅在连续尺度上慢变。
 
-核心是先把附面集的局部少访概率上盖成普通带源磁根的少访概率，代价是普通双真空从标点接到镜面的概率。然后只在内半段壳作检验，代价便随壳数指数下降。各壳独立按其实际磁量归一。证明接续[折叠真空恒等式](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md)、[镜面估计](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)和[逐层删簇的磁势平移](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)。
+核心是先把附面集的局部少访概率上盖成普通带源磁根的少访概率，代价是普通双真空从标点接到镜面的概率。然后只在内半段壳作检验，代价便随壳数指数下降。各壳独立按其实际磁量归一。证明接续[折叠真空恒等式](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md)、[镜面估计](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)和[逐层删簇的磁势平移](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)。
 
 ## 1. 同一批标点下的折叠电流与普通双真空
 

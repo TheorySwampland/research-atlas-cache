@@ -40,15 +40,15 @@ By MMS and (1), at \(|x|_\infty\le R\),
 For \(x=0\), use \(G(0)=1\) and the second part of (1).
 In particular the covariance limit has no contact mass: the
 scaled mass of a cube of radius \(r\) about zero is \(O(r^{3/2})\).
-The [arbitrary tangent covariance theorem](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
-and its [separated lattice hierarchy](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
+The [arbitrary tangent covariance theorem](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md)
+and its [separated lattice hierarchy](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/lattice-higher-point-convergence.md)
 apply after extracting a compactness subsequence. Its covariance
 is a nonzero radial Yukawa kernel \(K\), with \(K(r)\le C r^{-3/2}\)
 at \(r\le1\). On any fixed macroscopic annulus the rescaled lattice
 two-point functions converge locally uniformly to \(K\).
 If Coulomb occurs the D/E alternative is already achieved.
 Otherwise all tangents are Euclidean by the repository's
-[contact rotation theorem](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md).
+[contact rotation theorem](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/contact-rotation-extension.md).
 The chosen contact-free tangent has positive reflected one-field
 norm by positivity of its Yukawa kernel. The moment bounds,
 clustering and joint-test OS II estimate follow as in
@@ -137,7 +137,7 @@ for reflected time heights \(t,u>0\) the covariance
 \]
 Both functions are strictly monotone in mass, and two disjoint
 positive-mass intervals are enough for strictness. This is the
-[trace screening calculation](https://github.com/TheorySwampland/ising-model/blob/630af4621a963fd27f70395b9d32efe4236cde1f/research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#riesz-field-fails-trace-screening)
+[trace screening calculation](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md#riesz-field-fails-trace-screening)
 with an arbitrary actual multi-mass tangent instead of a pure
 Riesz power. For example take a real transverse test with Fourier
 support in a compact set away from zero, a nonzero nonnegative

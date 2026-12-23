@@ -26,7 +26,7 @@
  G_\infty(a,u)\Pr^{au,0}(\mathcal C_{au}\cap\Pi\ne\varnothing)
                     \le2G_\infty(a,\theta_\Pi u).
 \]
-交换两根并对六个面、两个配对和窗权求和即为 (2)。可用以各工作面反射对称的公共大环面作截断，再在固定端点与窗下耗尽。相合标号也可用同一带标签根及零权分离约定。[分离热根的两次暴露](https://github.com/TheorySwampland/ising-model-cache/blob/09a225963b2057e299b8cb39ec18e7b4979a78a0/research/critical-3d-ising-spde/work/thermal-window-slope.md) · [镜面未归一逃逸上盖 (14)](https://github.com/TheorySwampland/ising-model/blob/4883f0d3f1b64008e0508f7b00e6ae777f3d5955/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
+交换两根并对六个面、两个配对和窗权求和即为 (2)。可用以各工作面反射对称的公共大环面作截断，再在固定端点与窗下耗尽。相合标号也可用同一带标签根及零权分离约定。[分离热根的两次暴露](https://github.com/TheorySwampland/ising-model-cache/blob/09a225963b2057e299b8cb39ec18e7b4979a78a0/research/critical-3d-ising-spde/work/thermal-window-slope.md) · [镜面未归一逃逸上盖 (14)](https://github.com/TheorySwampland/ising-model/blob/2507fccc6a31240fa6889daba5fb32802ced5e3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
 
 全格逐键热窗下界给深平台内 \(\operatorname{Cov}_\infty(M^2,\sigma_e)\ge c h_r^2/b_r\)。若 \(q_{\rm bd}\le c' h_r/b_r\)，(2) 保留其中一半。在通常的固定比例几何，选 \(s=\lfloor\delta r/b_r\rfloor\)。剩余分支保证 \(s\to\infty\)。在每枚待测键附近各放一枚尺度 \(s\)、总重一的光滑小窗 \(M_s\)，其正平台包含该键，且 \(M\) 的非负系数逐站支配 \(c(s/r)^3M_s\)。保护小窗至 \(D\) 边界仍有 \(c'r\) 裕量，镜面项至多 \(Cq(c''r)\le C h_r\)。滑动红外给 \(h_s\ge c(r/s)h_r\)，故固定 \(\delta\) 充分小时可在该小窗使用上一条吸收。热导在非负磁系数上逐项不减，于是
 \[
