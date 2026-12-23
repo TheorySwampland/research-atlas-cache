@@ -49,4 +49,4 @@
 | \(16\to32\) | 0.362 | 0.8033(10) | 0.8517(73) | 0.0374(11) | 0.0392(61) |
 | \(32\to64\) | 0.390 | 0.7884(31) | 0.8633(105) | 0.0407(28) | 0.0591(96) |
 
-最后一档真实子盒 \(K(X,X,Z,Z)/d=0.7864\)，直接读得 \(P(e)/d=2.190(99)\)。角上的方向有信号，但压成一枚共同实场把它传得过强。在三个尺寸上，回到原格后的净增益点估计都没有高于均分参照。提高角的强度没有解决接缝回传。[计算](../script/corner-seam.py) · [数据、积分节点与磁化网格核查](../output/corner-seam-result.json)
+最后一档真实子盒 \(K(X,X,Z,Z)/d=0.7864\)，直接读得 \(P(e)/d=2.190(99)\)。角上的方向有信号，但压成一枚共同实场把它传得过强。在三个尺寸上，回到原格后的净增益点估计都没有高于均分参照。提高角的强度没有解决接缝回传。[计算](../script/corner-seam.py) · [数据、积分节点与磁化网格核查](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/corner-seam-result.json)

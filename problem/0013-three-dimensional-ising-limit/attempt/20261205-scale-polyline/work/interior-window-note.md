@@ -67,4 +67,4 @@ uv run script/interior-window-run.py --reanalyze
 
 原始链分箱保存在 <code>output/raw/interior-window/</code>。
 
-[程序](../script/interior-window-run.py) · [采样器](../script/interior-window-sampler.cpp) · [结果](../output/interior-window-result.json)
+[程序](../script/interior-window-run.py) · [采样器](../script/interior-window-sampler.cpp) · [结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/interior-window-result.json)

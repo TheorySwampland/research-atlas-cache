@@ -74,7 +74,7 @@
 
 自由 \(L=32\) 的累计作用标准差由等分的 \(0.00763\) 增至几何分配的 \(0.01317\)。满强度对归一化四点的配对改变量分别为 \(+0.000129\pm0.000135,+0.000225\pm0.000242\)。普通原快照的分离四点噪声仍比这个数大。周期格从改过的正强度返回 \(K_X\)，三个尺寸估为 \(0.29946\pm0.00471,0.31153\pm0.01418,0.29951\pm0.01831\)。这些返回量从同一批构形上的改权函数获得，不能据此判断修改端是否能脱离原采样而独立计算。
 
-另用每个构形的 Walsh 平方和望远镜相消算出精确 \(Q_{\max}\)，纯 Walsh 构形实现最大值。故对原物理窗单位下的 \(H(0)\)，还有完全确定的插值误差上盖 \(\prod t_j\,Q_{\max}^n\,3^{\lceil Q_{\max}\rceil}/n!\)，报告归一数时再除以对原方差平方的控制。这项误差可以严格小于抽样误差。节点输入的低精度会被放大，例如 16 个节点的绝对权重之和约为 \(7.17\times10^6\)。同构形试验用指数的稳定差商复算，并存下各节点独立外部计算所需的精度信息。[代码](../script/signed-scale-run.py) · [18 组路径与诊断](../output/signed-scale-run.json)
+另用每个构形的 Walsh 平方和望远镜相消算出精确 \(Q_{\max}\)，纯 Walsh 构形实现最大值。故对原物理窗单位下的 \(H(0)\)，还有完全确定的插值误差上盖 \(\prod t_j\,Q_{\max}^n\,3^{\lceil Q_{\max}\rceil}/n!\)，报告归一数时再除以对原方差平方的控制。这项误差可以严格小于抽样误差。节点输入的低精度会被放大，例如 16 个节点的绝对权重之和约为 \(7.17\times10^6\)。同构形试验用指数的稳定差商复算，并存下各节点独立外部计算所需的精度信息。[代码](../script/signed-scale-run.py) · [18 组路径与诊断](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/signed-scale-run.json)
 
 ~~~sh
 uv run script/signed-scale-run.py

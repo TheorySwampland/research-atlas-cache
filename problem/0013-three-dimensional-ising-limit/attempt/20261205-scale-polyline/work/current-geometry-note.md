@@ -50,4 +50,4 @@ uv run script/current-geometry-run.py --side 32 --boundary free --replicas 16
 
 原始链的几何分箱和按是否连通各取前四个有效源样本的旁路文件在 <code>output/raw/current-geometry/</code>。快照内路径使用线性站点号，FK 边、奇偶边使用原图正方向建边顺序编号。取样路径和森林的精确算法用于有限图测量。
 
-[驱动程序](../script/current-geometry-run.py) · [C++ 采样器](../script/current-geometry-sampler.cpp) · [数据](../output/current-geometry-result.json)
+[驱动程序](../script/current-geometry-run.py) · [C++ 采样器](../script/current-geometry-sampler.cpp) · [数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/current-geometry-result.json)

@@ -73,4 +73,4 @@ uv run script/anchor-thermal-run.py --summarize
 
 每步最多两个并行链。整链分箱矩和训练轨迹位于 <code>output/raw/anchor-thermal/</code>。
 
-[程序](../script/anchor-thermal-run.py) · [采样器](../script/anchor-thermal-sampler.cpp) · [结果](../output/anchor-thermal-result.json)
+[程序](../script/anchor-thermal-run.py) · [采样器](../script/anchor-thermal-sampler.cpp) · [结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/anchor-thermal-result.json)

@@ -102,4 +102,4 @@ python3 -B script/seam-port-inherited.py output/seam-port-inherited.json \
   output/seam-port-inherited-L8.tsv output/seam-port-inherited-L16.tsv --log-directory output
 ```
 
-[抽样器](../script/seam-port-inherited.cpp) · [统计程序](../script/seam-port-inherited.py) · [逐报告汇总与不确定度](../output/seam-port-inherited.json) · [\(L=8\) 原数据](../output/seam-port-inherited-L8.tsv) · [\(L=16\) 原数据](../output/seam-port-inherited-L16.tsv)
+[抽样器](../script/seam-port-inherited.cpp) · [统计程序](../script/seam-port-inherited.py) · 逐报告汇总与不确定度（`output/seam-port-inherited.json`） · \(L=8\) 原数据（`output/seam-port-inherited-L8.tsv`） · \(L=16\) 原数据（`output/seam-port-inherited-L16.tsv`）

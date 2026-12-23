@@ -80,4 +80,4 @@
 | 16 | 0.5636(140) | 0.9006(345) | 2.190(161) | 0.3211(26) |
 | 32 | 0.4396(213) | 0.8541(688) | 2.856(366) | 0.2503(142) |
 
-最后一列直接检查按站相加时能留下的那类样本。若要把它代入 (2)，应只数两边各有完整体键的红站，或在 (1) 中逐站乘实际 \(\lambda_v\)。这三档没有给出无界尺度结论。[原样本重放](../script/native-root-overlap-incident-moment-run.py) · [分组与磁权](../output/native-root-overlap-incident-moment-result.json)
+最后一列直接检查按站相加时能留下的那类样本。若要把它代入 (2)，应只数两边各有完整体键的红站，或在 (1) 中逐站乘实际 \(\lambda_v\)。这三档没有给出无界尺度结论。[原样本重放](../script/native-root-overlap-incident-moment-run.py) · 分组与磁权（`output/native-root-overlap-incident-moment-result.json`）

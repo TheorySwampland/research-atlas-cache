@@ -47,7 +47,7 @@
 
 ## 复现
 
-各档最终参数、测量次数和随机种子见[运行设置](running-setting.json)。[逐链统计](running-estimate.json)保留每条链及前后半段的三个磁矩，包含共用同一原格对照时的误差。主表、各对照及齐次模型合计 72 条不同的最终链，另有四条延长预热的新链。原始记录及用于选择参数的试跑按模型保存在[本机数据包](raw/running-chains.tar.gz)。在本目录可以重算所有最终区间。
+各档最终参数、测量次数和随机种子见[运行设置](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/running-setting.json)。[逐链统计](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/running-estimate.json)保留每条链及前后半段的三个磁矩，包含共用同一原格对照时的误差。主表、各对照及齐次模型合计 72 条不同的最终链，另有四条延长预热的新链。原始记录及用于选择参数的试跑按模型保存在本机数据包（`raw/running-chains.tar.gz`）。在本目录可以重算所有最终区间。
 
 ~~~sh
 RUN_DIR=$(mktemp -d /tmp/ising-replay.XXXXXXXX)

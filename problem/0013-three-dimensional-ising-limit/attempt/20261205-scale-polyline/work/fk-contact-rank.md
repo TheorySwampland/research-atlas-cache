@@ -4,7 +4,7 @@
 \[
                    d_I\ \ge\ E\,\psi(a_1,\ldots,a_{33}).                       \tag{1}
 \]
-同一个函数在 \(L=128\) 的两批独立自由盒链上给出 \(0.0955\pm0.0241\) 与 \(0.1372\pm0.0259\)。不等式的输入只有 33 枚簇的大小和原二点给出的单位，函数的六个常数在边长 64 的首批链上选定。若在精确临界的一列可用尺度上证明右端大于某个固定的 \(c>0\)，原归一响应就满足 \(r_I(2)\le1-2c/9\)，也得到非高斯子列。这比要求预先识别全部簇的极限分布要弱。[Lee–Yang 单变量响应与无限格](terminal-response.md) · [固定函数和两批数据](../output/fk-contact-frozen-result.json)
+同一个函数在 \(L=128\) 的两批独立自由盒链上给出 \(0.0955\pm0.0241\) 与 \(0.1372\pm0.0259\)。不等式的输入只有 33 枚簇的大小和原二点给出的单位，函数的六个常数在边长 64 的首批链上选定。若在精确临界的一列可用尺度上证明右端大于某个固定的 \(c>0\)，原归一响应就满足 \(r_I(2)\le1-2c/9\)，也得到非高斯子列。这比要求预先识别全部簇的极限分布要弱。[Lee–Yang 单变量响应与无限格](terminal-response.md) · [固定函数和两批数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/fk-contact-frozen-result.json)
 
 | \(L\) | 首批自由盒 | 独立自由盒，同一 \(\psi\) |
 | ---: | ---: | ---: |
@@ -54,6 +54,6 @@
 \]
 \(\alpha>3c^2\) 确保分母为正。换回完整 \(q\) 时付两项 Young 不等式，分别用 \(ER^2\le3\) 和 \(ER^4\le105\)。相减恰得 (4)。训练只用于挑这些常数，(1) 对给定常数是确定性推论。
 
-在允许按各尺寸的总体矩另选上盖参数的对照中，\(L=128\) 首批只取 17 枚时得到 \(0.0198\pm0.0260\)，取 33 枚为 \(0.1045\pm0.0261\)，取 65 枚为 \(0.1367\pm0.0265\)。这同时显示了这次处理小簇所花的实际判别力。对统一的尺度命题，(4) 已把所有调参冻结。现有 \(3/2\) 结果给总磁化单位及选尺，尚未给出这些尺度上 (4) 的统一正均值。[各个截断的计算](../script/fk-contact-rank.py) · [首批结果](../output/fk-contact-rank-result.json) · [另批结果](../output/fk-contact-rank-confirm-result.json)
+在允许按各尺寸的总体矩另选上盖参数的对照中，\(L=128\) 首批只取 17 枚时得到 \(0.0198\pm0.0260\)，取 33 枚为 \(0.1045\pm0.0261\)，取 65 枚为 \(0.1367\pm0.0265\)。这同时显示了这次处理小簇所花的实际判别力。对统一的尺度命题，(4) 已把所有调参冻结。现有 \(3/2\) 结果给总磁化单位及选尺，尚未给出这些尺度上 (4) 的统一正均值。[各个截断的计算](../script/fk-contact-rank.py) · [首批结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/fk-contact-rank-result.json) · [另批结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/fk-contact-rank-confirm-result.json)
 
 若在一列上最大归一簇质量趋于零（依概率），前 33 个质量一同趋零。由 (4) 及原磁化的 Wick 偶矩界可传递期望，此时右端趋于 \(\psi(0,\ldots,0)=-2.3320\)。因此沿旧的好尺度证明固定正均值还包含一个实际几何要求，要有宏观簇，并控制它与其它大簇的质量如何共同波动。[旧的大小簇分支](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/free-cluster-cut.md)

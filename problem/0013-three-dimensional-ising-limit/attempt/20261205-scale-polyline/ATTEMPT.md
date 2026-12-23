@@ -180,4 +180,4 @@
 * `PHILOSOPHY.md`：Owner 的方法原文。
 * `work/`：笔记，两段研究原来的入口分别为 `periodic-block-flow.md` 与 `magnetic-block-path.md`。
 * `script/`：Python 与 C++ 代码。命令在本目录运行，如 `uv run script/<name>.py`。
-* `output/`：数值结果与原始数据，原始数据在 `output/raw/`。只留在本机，不进 git。
+* `output/`：脚本写出数值结果与原始数据的位置，原始数据在 `output/raw/`，不进 git。已有数据于 2026-12-23 清理，笔记中的 `output/` 路径指当时的文件；较早的一部分仍在[提交 `38bcfd5`](https://github.com/TheorySwampland/research-atlas-cache/tree/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt) 中。

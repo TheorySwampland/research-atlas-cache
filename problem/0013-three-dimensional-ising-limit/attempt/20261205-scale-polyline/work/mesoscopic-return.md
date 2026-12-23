@@ -90,7 +90,7 @@
 
 若把上部共号层数取为 \(J_L\to\infty,\ J_L=o(\log L)\)，则在单个 \(L\) torus 上，(3) 给任意一个固定光滑窗 \(M(f)/m=\eta+o(1)\)，误差逐构形成立。两个单位窗之差除以 \(m\) 趋于零。这条特例说明，同一个构造也能产生空间上几乎常数的非高斯涨落。每站熵趋零和固定微观距离上的原态极限都不能单独把这样的信号传回原磁场。
 
-对实际的温和四次参照，可额外读原四窗中两窗之差的方差，用以判断信号是否集中在整盒共同磁化上。\(u=0.15\) 时，\(L=8,16,32\) 得参照与相应原格的 \(\operatorname{Var}(M_1-M_2)\) 比值 \(1.076,0.850,0.803\)。分子由标量端点的同块二点递推精确求和，分母取原格留出链的二点。三档有限读数表明这一参照还保有可见的空间变化。[对比数据](../output/window-contrast.json) · [二点计算](../script/window-contrast.py)
+对实际的温和四次参照，可额外读原四窗中两窗之差的方差，用以判断信号是否集中在整盒共同磁化上。\(u=0.15\) 时，\(L=8,16,32\) 得参照与相应原格的 \(\operatorname{Var}(M_1-M_2)\) 比值 \(1.076,0.850,0.803\)。分子由标量端点的同块二点递推精确求和，分母取原格留出链的二点。三档有限读数表明这一参照还保有可见的空间变化。[对比数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/window-contrast.json) · [二点计算](../script/window-contrast.py)
 
 ## 将各层硬约束合并到根上
 

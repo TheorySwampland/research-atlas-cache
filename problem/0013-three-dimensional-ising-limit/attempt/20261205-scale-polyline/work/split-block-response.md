@@ -58,7 +58,7 @@
 | \(2^{16}\) | 0.95941 | 0.91304 |
 | \(2^{24}\) | 0.97410 | 0.91363 |
 
-纯幂方差输入是对剩余分支的设计检验。\(L\le32\) 在全部离散磁化上用对数权求和。更深的层使用一维插值和尾部截断，最后一格在三组网格上为 0.91363 至 0.91386。有限试验另用实际 \(32^3\) 自由盒及 torus 的子块二阶矩校准，五层终点的四强四弱分别为 0.89942、0.61358。它们是方差匹配的层级模型读数。上面的解析估计与数值网格无关。[计算程序](../script/split-block-response.py) · [逐层读数和网格核查](../output/split-block-response-result.json)
+纯幂方差输入是对剩余分支的设计检验。\(L\le32\) 在全部离散磁化上用对数权求和。更深的层使用一维插值和尾部截断，最后一格在三组网格上为 0.91363 至 0.91386。有限试验另用实际 \(32^3\) 自由盒及 torus 的子块二阶矩校准，五层终点的四强四弱分别为 0.89942、0.61358。它们是方差匹配的层级模型读数。上面的解析估计与数值网格无关。[计算程序](../script/split-block-response.py) · [逐层读数和网格核查](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/split-block-response-result.json)
 
 ## 原格只须比较一次拼接的两个普通外场
 
@@ -75,4 +75,4 @@
 
 (3) 可不读原四阶而研究真正的接缝。给定八个原子盒的磁化 \(x\)，写 \(K(x)=E[\exp(\beta_c E_{\rm seam})\mid x]\)，期望来自独立的原自由子盒。令 \(U=K(x)e^{-W(x)}\)，则 \(E_b(t)=\log\langle U\rangle_{H_{2b\mid b},t}-\log\langle U\rangle_{H_{2b\mid b},0}=F_{I_{2b}}(t)-F_{H_{2b\mid b}}(t)\)，所以 \(S_b=E_b(2)-4E_b(1)\)。匹配方差使两个模型在零场的二阶项相同。剩下需要上界的是该接缝在两个实场下的组合。两种拼法在真实站对上同时有加强与削弱，单靠铁磁单调性无法给这个组合定号。
 
-实际自由盒的一步试验用普通近临界样本的整盒磁化直方图，独立子盒的参照端做一维卷积。八条链按链重做方差校准和拼接。四强四弱在 \(8\to16,\ 16\to32\) 的 \(S_b\) 分别估为 \(0.0113\pm0.0095,\ 0.0097\pm0.0124\)。误差是一倍抽样标准误，极少见的磁化尾部和温度估值另有系统误差。两个尺寸无法判定 (3)。已有的 \(3/2\) 结果给生成该模型所需的方差，但尚未给出真实接缝在 (3) 中的上界。[真实子盒的一步计算](../script/split-block-seam.py) · [原格与参照的同单位读数](../output/split-block-seam-result.json)
+实际自由盒的一步试验用普通近临界样本的整盒磁化直方图，独立子盒的参照端做一维卷积。八条链按链重做方差校准和拼接。四强四弱在 \(8\to16,\ 16\to32\) 的 \(S_b\) 分别估为 \(0.0113\pm0.0095,\ 0.0097\pm0.0124\)。误差是一倍抽样标准误，极少见的磁化尾部和温度估值另有系统误差。两个尺寸无法判定 (3)。已有的 \(3/2\) 结果给生成该模型所需的方差，但尚未给出真实接缝在 (3) 中的上界。[真实子盒的一步计算](../script/split-block-seam.py) · [原格与参照的同单位读数](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/split-block-seam-result.json)

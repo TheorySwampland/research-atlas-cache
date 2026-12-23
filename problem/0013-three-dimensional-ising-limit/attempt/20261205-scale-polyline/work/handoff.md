@@ -23,4 +23,4 @@
 
 两枚真实红端口连接可以合成一个四自旋项，按当层 \(s-p\) 可在三个候选中选择。把一个独立部分求和后，这一项向母块传回一个二体键。多层传输能在同一对载窗端口上相加，是固定端口修改族有显式四点下界的原因。[集体作用及消元](native-port-parity.md)
 
-从本尝试根目录运行脚本。入口是 [ATTEMPT.md](../ATTEMPT.md)，笔记在 `work/`，代码在 `script/`，结果在 `output/`，原始数据在 `output/raw/`。结果留在本机。只提交 `20261205-scale-polyline/`，提交信息为 `Attempt 0013-three-dimensional-ising-limit/20261205-scale-polyline`。同级 `20261205-local-interaction-tuning/` 已停止研究。
+从本尝试根目录运行脚本。入口是 [ATTEMPT.md](../ATTEMPT.md)，笔记在 `work/`，代码在 `script/`，结果写到 `output/`，原始数据写到 `output/raw/`，都不提交，已有数据于 2026-12-23 清理。只提交 `20261205-scale-polyline/`，提交信息为 `Attempt 0013-three-dimensional-ising-limit/20261205-scale-polyline`。同级 `20261205-local-interaction-tuning/` 已停止研究。

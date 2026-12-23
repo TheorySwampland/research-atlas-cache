@@ -11,7 +11,7 @@
 | 64 | 0.1101 | 0.0185 | \(0.0916\pm0.0023\) |
 | 128 | 0.0975 | 0.0253 | \(0.0723\pm0.0040\) |
 
-四条独立链，整链删除时重定协方差、档位和校准参数。每个母标签下的对数权幅度至多为 8，经验表中少于 8 个对称计数的档在两类输入中相同地合并。三元正态格概率对第三维用解析条件分布，其余两维各用 11 个求积点。末档 \(L=128\) 改用 15 点，根 \(D\) 的变化小于 0.00002。额外在高斯树内重新配准方差，\(L=128\) 的 GG 得 0.0257。末档 PP 为 0.1000。温度是数值临界估计。[程序](../script/seam-gaussian-control.py) · [联合数值、留链误差与分层响应](../output/seam-gaussian-control-result.json)
+四条独立链，整链删除时重定协方差、档位和校准参数。每个母标签下的对数权幅度至多为 8，经验表中少于 8 个对称计数的档在两类输入中相同地合并。三元正态格概率对第三维用解析条件分布，其余两维各用 11 个求积点。末档 \(L=128\) 改用 15 点，根 \(D\) 的变化小于 0.00002。额外在高斯树内重新配准方差，\(L=128\) 的 GG 得 0.0257。末档 PP 为 0.1000。温度是数值临界估计。[程序](../script/seam-gaussian-control.py) · [联合数值、留链误差与分层响应](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/seam-gaussian-control-result.json)
 
 在旧 SQ 序列上，若原无限场的全部子列极限高斯，则相同协方差的 PG 与 GG 的总体 \(D\) 差趋于零。每枚装饰中点给定原自旋后的均值为 \(\tfrac12\tanh(2g)(\sigma_x+\sigma_y)\)。不同中点的条件噪声独立。一张固定比例面上噪声总方差为 \(O(L^2)\)，面对面物理方差为 \(\asymp L^4h_L\)，其中 \(h_L=L^{-3/2+o(1)}\)。下界只需每面一个内区小方片的自由二点。各面一同用切向平滑上盖，原无限场的尖锐面迹可用薄体窗在 \(L^2\) 中逼近。该正包络的归一化负四阶趋零。自由图的未归一负四阶随加键增加，故自由盒相同包络的负四阶也趋零。高阶 Wick 误差由该四阶和有界偶矩控制。这样固定数目的标准化面和的联合分布与各自协方差的高斯匹配。[面迹估计](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md) · [自由盒内区二点](interior-transfer.md) · [高阶误差 (6.44)](https://arxiv.org/html/1912.07973v4#S6.SS3)
 

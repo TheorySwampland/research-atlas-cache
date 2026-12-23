@@ -10,7 +10,7 @@
 
 ## 五次尝试
 
-按开始时间排列。数值结果与原始数据只留在本机，不进 git。
+按开始时间排列。数值结果与原始数据不进 git，已于 2026-12-23 清理，笔记中的数据文件名指当时的文件；较早的一部分仍在[提交 `38bcfd5`](https://github.com/TheorySwampland/research-atlas-cache/tree/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt) 中。
 
 | 尝试 | 路线 | 结果 |
 | --- | --- | --- |

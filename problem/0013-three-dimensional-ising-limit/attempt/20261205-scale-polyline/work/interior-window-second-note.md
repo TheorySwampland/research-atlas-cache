@@ -47,4 +47,4 @@ OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 uv run script/interior-window-se
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 uv run script/interior-window-second.py --host 128 --run 2304
 ~~~
 
-[采样器](../script/interior-window-second-sampler.cpp) · [驱动](../script/interior-window-second.py) · [数据](../output/interior-window-second-result.json)
+[采样器](../script/interior-window-second-sampler.cpp) · [驱动](../script/interior-window-second.py) · [数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/interior-window-second-result.json)

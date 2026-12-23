@@ -28,10 +28,10 @@ K-L(h)&=\frac12\sum_{p\mid q}\operatorname{Var}(D_{p\mid q}-h_{p\mid q}) .
  c_{ij}-c_0=\frac{t_{k\ell}(1-c_0^2)(b_+-b_-)}{2(1+t_{k\ell}d)}.
 \]
 
-取 \(h_{p\mid q}=b(z_p-z_q)\)，系数用独立训练样本定好。对 \(L=4,8\) 的周期格，\(L(h)/V^2\) 估为 \(0.13740\pm0.00141,0.32234\pm0.03716\)。直接丢掉形状预测即 \(h=0\) 时，两项都为负。在自由盒 \(L=4\) 估为 \(0.000435\pm0.000207\)，自由 \(L=8\) 的独立确认读数为 \(-0.00108\pm0.00367\)。这里和下段的误差都是整条采样链估出的一个标准误。[原格条件测量](../output/native-sign-result.json) · [预测与独立确认](../output/native-sign-lower.json)
+取 \(h_{p\mid q}=b(z_p-z_q)\)，系数用独立训练样本定好。对 \(L=4,8\) 的周期格，\(L(h)/V^2\) 估为 \(0.13740\pm0.00141,0.32234\pm0.03716\)。直接丢掉形状预测即 \(h=0\) 时，两项都为负。在自由盒 \(L=4\) 估为 \(0.000435\pm0.000207\)，自由 \(L=8\) 的独立确认读数为 \(-0.00108\pm0.00367\)。这里和下段的误差都是整条采样链估出的一个标准误。[原格条件测量](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/native-sign-result.json) · [预测与独立确认](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/native-sign-lower.json)
 
 ## 只用部分条件键来上估普通四点
 
 另一种估计直接用原二点的 Wick 配对和 \(W\) 减去普通四点的上界。已知形状时，保留三至五条边。若遗漏键的符号与大小区间已知，令它们的 \(\tanh J\) 在各自区间中变动。条件四号乘积的期望是多仿射分子与多仿射分母之比，分母在有限耦合内正。逐个坐标固定其它量后，最大值可取在一个区间端点。因此只需枚举角点。出现饱和端点时，可直接用相容的符号约束取极限。取各个合法上界中最小的一个，再乘 \(\prod a_i\)，仍然逐形状上盖普通四点。完全未知的遗漏边也可按其自旋一致模式的各条件均值取最大值。
 
-周期 \(L=8\) 即使只保留一棵树并给遗漏键的符号，仍估得 \(K/V^2\ge0.2143\pm0.0349\)。自由 \(L=8\) 采用更细的耦合区间后约为 \(0.0052\pm0.0050\)。条件不等式是确定的，样本上的均值尚不足以证明自由盒的符号。两种方法共同暴露了大尺度难点，即偶块内部形状混合后的有效键如何分布。[条件图上界和诊断](../output/sign-envelope-result.json)
+周期 \(L=8\) 即使只保留一棵树并给遗漏键的符号，仍估得 \(K/V^2\ge0.2143\pm0.0349\)。自由 \(L=8\) 采用更细的耦合区间后约为 \(0.0052\pm0.0050\)。条件不等式是确定的，样本上的均值尚不足以证明自由盒的符号。两种方法共同暴露了大尺度难点，即偶块内部形状混合后的有效键如何分布。[条件图上界和诊断](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/sign-envelope-result.json)

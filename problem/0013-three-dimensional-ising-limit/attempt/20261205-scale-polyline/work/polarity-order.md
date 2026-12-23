@@ -69,6 +69,6 @@
 | 16，另外四条长链 | \(0.000809\pm0.000291\) |
 | 32 | \(0.001255\pm0.000111\) |
 
-\(L=16\) 的两批直接读数有明显漂移，故两批均列出。[程序、条件分量精确核验](../script/polarity-return.py) · [有理数证书、全部留出数据](../output/polarity-return-result.json)
+\(L=16\) 的两批直接读数有明显漂移，故两批均列出。[程序、条件分量精确核验](../script/polarity-return.py) · [有理数证书、全部留出数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/polarity-return-result.json)
 
-也试过将每次删域造成的双辅助点有效耦合下降直接上盖于 \(s^2\) 乘原双源二点下降。一个连通小图已推翻这个更强的不等式。即使两窗各只放在一个不同的顶点，\(\operatorname{atanh}[\tanh^2(s)G_H(a,b)]\) 在强耦合区对 \(G_H(a,b)\) 的斜率也会大于 \(s^2\)。两次非零强度的 (2) 规避了这个问题。[小图解析反例与精确参数](../output/polarity-edge-result.json)
+也试过将每次删域造成的双辅助点有效耦合下降直接上盖于 \(s^2\) 乘原双源二点下降。一个连通小图已推翻这个更强的不等式。即使两窗各只放在一个不同的顶点，\(\operatorname{atanh}[\tanh^2(s)G_H(a,b)]\) 在强耦合区对 \(G_H(a,b)\) 的斜率也会大于 \(s^2\)。两次非零强度的 (2) 规避了这个问题。[小图解析反例与精确参数](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/polarity-edge-result.json)

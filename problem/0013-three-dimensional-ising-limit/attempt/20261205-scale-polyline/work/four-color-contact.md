@@ -40,7 +40,7 @@
  \boxed{\frac{Z(s_1)^4R(s_1)-rZ(s_2)^4R(s_2)}{1-r}
           \le K_I\le Z(s_1)^4 R(s_1).}                              \tag{2}
 \]
-这里不用对原模型先测四点，也没有与 \(K_I\) 无关的加法余项。数字可从修改端的四窗、普通场单窗均值及配分比计算。五种强度对的整链配对结果都列在数据中。[共号结果的 physical_contact_return 项](../output/common-hub-result.json) · [小图的精确矩和整数幂系数](../output/hub-residual-check.json)
+这里不用对原模型先测四点，也没有与 \(K_I\) 无关的加法余项。数字可从修改端的四窗、普通场单窗均值及配分比计算。五种强度对的整链配对结果都列在数据中。[共号结果的 physical_contact_return 项](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/common-hub-result.json) · [小图的精确矩和整数幂系数](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/hub-residual-check.json)
 
 ## 整条逐尺度路径也可回算
 
@@ -67,18 +67,18 @@
 \[
  K_I\ \ge\ \frac{4 B(1/4)-B(1)}3\ >\frac{1690409}{10^{10}}.
 \]
-这次实际调过整格的两层，读数取自两个非零强度，裸四点只作独立审计。逆温度为 \(\beta_0=\tfrac12\log(3/2)\)，再用四阶单调性可传到精确临界温度的**同四个固定格点**。[详细有理结果](../output/cube-star-contact-result.json) · [两层整数转移](../script/cube-star-contact.py)
+这次实际调过整格的两层，读数取自两个非零强度，裸四点只作独立审计。逆温度为 \(\beta_0=\tfrac12\log(3/2)\)，再用四阶单调性可传到精确临界温度的**同四个固定格点**。[详细有理结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/cube-star-contact-result.json) · [两层整数转移](../script/cube-star-contact.py)
 
-在 \(L=8,16,32\) 的全程试验中，细层总预算为 \(0.20\)，终端设 \(s_0=0.5\)，用 \(t_1=1/16,t_2=1/4\)。按 \(L\) 升序，周期格对原四窗的回传估计为 \(0.2967\pm0.0047,\ 0.3088\pm0.0140,\ 0.2970\pm0.0181\)。自由盒将同一修改模型的矩分成一个独立末星 FK 测量及细层的配对修正，短长确认按预定样本数合并后得到 \(0.001047\pm0.000127,\ 0.000910\pm0.000258,\ 0.000693\pm0.000225\)。后一尺寸的独立长批单看为 \(0.000556\pm0.000281\)。强终端 \(s_0=1\) 的自由盒在以 \(t=1\) 收尾时下界转负。表中金额均在原窗方差平方单位下，属于有限尺寸统计估计。[整条路径与冻结参数](../output/hub-path-return-result.json) · [自由盒独立控制变量、分批及误差](hub-path-control-note.md)
+在 \(L=8,16,32\) 的全程试验中，细层总预算为 \(0.20\)，终端设 \(s_0=0.5\)，用 \(t_1=1/16,t_2=1/4\)。按 \(L\) 升序，周期格对原四窗的回传估计为 \(0.2967\pm0.0047,\ 0.3088\pm0.0140,\ 0.2970\pm0.0181\)。自由盒将同一修改模型的矩分成一个独立末星 FK 测量及细层的配对修正，短长确认按预定样本数合并后得到 \(0.001047\pm0.000127,\ 0.000910\pm0.000258,\ 0.000693\pm0.000225\)。后一尺寸的独立长批单看为 \(0.000556\pm0.000281\)。强终端 \(s_0=1\) 的自由盒在以 \(t=1\) 收尾时下界转负。表中金额均在原窗方差平方单位下，属于有限尺寸统计估计。[整条路径与冻结参数](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/hub-path-return-result.json) · [自由盒独立控制变量、分批及误差](hub-path-control-note.md)
 
 ## 局部见证要在多大尺度上合并
 
-一种可直接付给原模型的读数来自两条真实源电流的通路。在两份源奇偶图各自抽出一条最短路，其实交或普通边上的独立短横接已占全并图信号估计的约 \(76\%\) 至 \(84\%\)。自由盒三尺寸的几何下界估为 \(0.00102,0.00075,0.00070\)。若在原 FK 内只留下每条源路都必须通过的割点，周期格的下界却从 \(0.0146\) 降到 \(0.00135\)。[源电流几何及两种独立核对](current-geometry-note.md) · [割点与短接线](../output/fk-gate-result.json)
+一种可直接付给原模型的读数来自两条真实源电流的通路。在两份源奇偶图各自抽出一条最短路，其实交或普通边上的独立短横接已占全并图信号估计的约 \(76\%\) 至 \(84\%\)。自由盒三尺寸的几何下界估为 \(0.00102,0.00075,0.00070\)。若在原 FK 内只留下每条源路都必须通过的割点，周期格的下界却从 \(0.0146\) 降到 \(0.00135\)。[源电流几何及两种独立核对](current-geometry-note.md) · [割点与短接线](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/fk-gate-result.json)
 
-在四颜色模型中，若只用同一角态站的一行约束，周期格三尺寸下界估为 \(0.1455,0.0935,0.0439\)，自由盒为 \(0.000674,0.000253,0.000036\)。加入三行的局部组合只能补回一小部分。把每个父块的所有约束做精确二元消元，再合并八个子块的全部关系，才会拾回跨块的见证。固定二幂划分下，周期 \(L=8\) 的完整读数有 \(41.3\%\pm0.4\%\) 首次出现在整盒这层，\(L=16\) 一组固定源分配的短跑给 \(60.5\%\pm2.0\%\)。这项统计记录的是给定划分中首次能识别约束的层数。[单行、多行与普通四点独立对照](../output/hadamard-contact-result.json) · [逐层完整消元与短跑范围](../output/hadamard-contact-scale-result.json)
+在四颜色模型中，若只用同一角态站的一行约束，周期格三尺寸下界估为 \(0.1455,0.0935,0.0439\)，自由盒为 \(0.000674,0.000253,0.000036\)。加入三行的局部组合只能补回一小部分。把每个父块的所有约束做精确二元消元，再合并八个子块的全部关系，才会拾回跨块的见证。固定二幂划分下，周期 \(L=8\) 的完整读数有 \(41.3\%\pm0.4\%\) 首次出现在整盒这层，\(L=16\) 一组固定源分配的短跑给 \(60.5\%\pm2.0\%\)。这项统计记录的是给定划分中首次能识别约束的层数。[单行、多行与普通四点独立对照](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/hadamard-contact-result.json) · [逐层完整消元与短跑范围](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/hadamard-contact-scale-result.json)
 
 ## 给四种颜色分别调模型
 
 还可以直接消除新点的人工四路接合。在第四副本模型的每个选中父块，给四种颜色各配独立的一枚二元星，接正的子块磁化。积分这些星只产生四个 \(\cosh\) 的乘积。新点的每种颜色分别只支持偶次幂，故可作各色的中继，四奇度接点只可能在普通原站。这是四副本空间中的真实修改作用，原四窗系数全程不动。对任意原协方差的高斯场，正交变换后的四个色场彼此独立。各色分别受到偶函数改权后，固定颜色分配的 \(T_1U_2V_3W_4\) 仍精确为零。对有限个固定宏观层，若原场有高斯子列，这个零对照可用有限线性指数矩的一致可积性传到该子列。对于指定四窗，仍可用正幂系数在两个真实强度间回传。
 
-数值先单独量终端，四星的相对强度取 \((1,1,1,2)/\sqrt7\) 以避免读取零场原四点。固定四枚星号，逆变换到四份独立原 Ising 后，每份只见普通均匀外场，其强度绝对值仅为 \(s/(2\sqrt7)\) 的 1、3、5 倍。用这三组实际非零外场的矩和配分比就能拼回读数。取终端 \(s=1\)，自由盒的独立长样本给归一化四颜色读数 \(0.00325\pm0.00014,\ 0.00255\pm0.00047,\ 0.00226\pm0.00027\)。在 \(s_1=0.5,s_2=1\) 直接回传原四窗后，\(L=32\) 只余 \(0.00011\pm0.00030\)。所以修改端有明显信号时，还必须实际计量回传费用。对这一族，在无界尺度上只要能独立下盖一个固定宏观强度的四颜色读数，就排除了原场的联合高斯分支。要保住指定原四窗，还需控制 (2) 型的两档差额。[三个普通场的程序与高斯零核验](../script/color-routing.py) · [周期、自由与分批结果](../output/color-routing-result.json)
+数值先单独量终端，四星的相对强度取 \((1,1,1,2)/\sqrt7\) 以避免读取零场原四点。固定四枚星号，逆变换到四份独立原 Ising 后，每份只见普通均匀外场，其强度绝对值仅为 \(s/(2\sqrt7)\) 的 1、3、5 倍。用这三组实际非零外场的矩和配分比就能拼回读数。取终端 \(s=1\)，自由盒的独立长样本给归一化四颜色读数 \(0.00325\pm0.00014,\ 0.00255\pm0.00047,\ 0.00226\pm0.00027\)。在 \(s_1=0.5,s_2=1\) 直接回传原四窗后，\(L=32\) 只余 \(0.00011\pm0.00030\)。所以修改端有明显信号时，还必须实际计量回传费用。对这一族，在无界尺度上只要能独立下盖一个固定宏观强度的四颜色读数，就排除了原场的联合高斯分支。要保住指定原四窗，还需控制 (2) 型的两档差额。[三个普通场的程序与高斯零核验](../script/color-routing.py) · [周期、自由与分批结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/color-routing-result.json)

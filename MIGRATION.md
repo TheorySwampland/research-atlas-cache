@@ -11,3 +11,4 @@ Some pinned files under `problem/0013-three-dimensional-ising-limit/` also link 
 Files whose SHA-256 or Git blob hash is recorded elsewhere keep their original bytes, so some of their relative links no longer open:
 
 * `problem.md` of a problem marked `verbatim` in [PROBLEM.toml](PROBLEM.toml): read its links from `research/problems/` of the Atlas at the registered commit, to which [PROBLEM.out.md](PROBLEM.out.md) links.
+* `work/flow.md` and `work/periodic-block-flow.md` of `problem/0013-three-dimensional-ising-limit/attempt/20261205-scale-polyline/`: read `../output/<name>` as `<name>` in [`20261205-periodic-block-flow/` at commit `38bcfd5`](https://github.com/TheorySwampland/research-atlas-cache/tree/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-periodic-block-flow). The local data was removed on 2026-12-23.

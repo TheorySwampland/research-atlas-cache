@@ -63,4 +63,4 @@ uv run script/wick-path-run.py --boundary free --orbit --confirm --side 8
 
 核查包括零强度高斯行列式为一、可精确求值的单自旋秩一界、条件枚举与直接枚举一致，以及相同自由 SW 构形的分组总和逐样本复现未分组原窗和全部块模。
 
-[周期与未条件化读数](../output/wick-path-result.json) · [自由盒条件读数](../output/wick-path-orbit-result.json) · [自由盒 \(L=8\) 确认](../output/wick-path-orbit-confirm-result.json)
+[周期与未条件化读数](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/wick-path-result.json) · [自由盒条件读数](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/wick-path-orbit-result.json) · [自由盒 \(L=8\) 确认](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/wick-path-orbit-confirm-result.json)

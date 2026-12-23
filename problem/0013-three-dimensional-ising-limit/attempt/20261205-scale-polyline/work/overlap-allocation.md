@@ -23,7 +23,7 @@
 \[
  K\ge8\big[E(U\wedge c)E(W\wedge d)-E((U\wedge c)(W\wedge d))\big]\ge0 .
 \]
-这是给只看一部分簇质量的真估计，不需要猜测被截去的尾项。对指定 \(14\mid23\) 配对，各自在训练组选 \(8\) 倍均值截断。周期 \(L=8,16,32\) 下界估为 \(0.291\pm0.003,0.301\pm0.007,0.283\pm0.011\)，自由盒为 \(0.000218\pm0.000015,0.000136\pm0.000019,0.000087\pm0.000017\)。所有数都按原窗方差平方归一。只记簇是否非空会丢掉很多原磁窗质量。[抽样及精确小图核验](../output/overlap-domain-result.json)
+这是给只看一部分簇质量的真估计，不需要猜测被截去的尾项。对指定 \(14\mid23\) 配对，各自在训练组选 \(8\) 倍均值截断。周期 \(L=8,16,32\) 下界估为 \(0.291\pm0.003,0.301\pm0.007,0.283\pm0.011\)，自由盒为 \(0.000218\pm0.000015,0.000136\pm0.000019,0.000087\pm0.000017\)。所有数都按原窗方差平方归一。只记簇是否非空会丢掉很多原磁窗质量。[抽样及精确小图核验](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/overlap-domain-result.json)
 
 ## 先揭示末层共号的归属
 
@@ -59,4 +59,4 @@
  K_I\ \ge\ \delta C_{12}\delta C_{34}
              +\delta C_{13}\delta C_{24}-K_{\rm star}.
 \]
-这个定理把实际模型的两点增量与四点放在同一式中。高斯原律加单共号恰使右边为零。右侧要传回正数，仍须有真实的二点与四点差额。[普通场读数与三类份额对照](../output/common-hub-result.json)
+这个定理把实际模型的两点增量与四点放在同一式中。高斯原律加单共号恰使右边为零。右侧要传回正数，仍须有真实的二点与四点差额。[普通场读数与三类份额对照](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/common-hub-result.json)

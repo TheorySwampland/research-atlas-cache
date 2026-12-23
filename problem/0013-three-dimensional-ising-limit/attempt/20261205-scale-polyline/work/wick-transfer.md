@@ -45,4 +45,4 @@
  \ >\ \frac{17401}{100000000}.
 \]
 
-独立带符号切片转移得 \(K_X\simeq0.0001740354904\)。\(\tanh\beta<1/5\) 时，从固定点出发长 \(n\) 的自避路至多 \(6\cdot5^{n-1}\) 条，高温路展开给有限磁化率，故 \(\beta_0\le\beta_c(\mathbb Z^3)\)。零场负连通四点随任意铁磁边增大而单调，故同四个固定格点的上述有理下界也在精确临界温度的自由 \(4^3\) 盒及无限原格成立。这里的四个位置固定。随尺度分开的四窗需要新的估计。[整数权重和有理数](../output/exact-free-wick.json) · [可复算的整数转移](../script/exact-free-wick.py) · [Camia–Jiang–Newman 修正证明，定理 1](https://arxiv.org/html/2611.09151v1)
+独立带符号切片转移得 \(K_X\simeq0.0001740354904\)。\(\tanh\beta<1/5\) 时，从固定点出发长 \(n\) 的自避路至多 \(6\cdot5^{n-1}\) 条，高温路展开给有限磁化率，故 \(\beta_0\le\beta_c(\mathbb Z^3)\)。零场负连通四点随任意铁磁边增大而单调，故同四个固定格点的上述有理下界也在精确临界温度的自由 \(4^3\) 盒及无限原格成立。这里的四个位置固定。随尺度分开的四窗需要新的估计。[整数权重和有理数](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/exact-free-wick.json) · [可复算的整数转移](../script/exact-free-wick.py) · [Camia–Jiang–Newman 修正证明，定理 1](https://arxiv.org/html/2611.09151v1)

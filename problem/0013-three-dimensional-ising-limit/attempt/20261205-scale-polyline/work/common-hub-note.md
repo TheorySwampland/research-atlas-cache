@@ -43,4 +43,4 @@ OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 uv run script/common-hub-run.py
 
 零耦合小盒核查精确复现 \(Z_B(k)=\cosh(k)^{b^3}\) 和窗均值 \(\tanh k\)。原子盒分箱存在 <code>output/raw/common-hub/</code>，六种边界与尺寸、各强度、成对误差和二点均在结果文件中。
 
-[程序](../script/common-hub-run.py) · [自由子盒采样器](../script/common-hub-small.cpp) · [完整数据](../output/common-hub-result.json)
+[程序](../script/common-hub-run.py) · [自由子盒采样器](../script/common-hub-small.cpp) · [完整数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/common-hub-result.json)

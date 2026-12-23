@@ -18,11 +18,11 @@
 
 ## 如何判定重复相遇帮助了原四窗
 
-每个父块接收所有子块实际能传的符号关系和完整权重。子块重复传了 \(D\) 个独立关系时，原模型的接合因子为 \(2^D\)。可只在 \(D\) 达到子模型自己的中位数时给一份额外权重，再把这份修改律交到下一层。每次实际拒绝采样的平均尝试数至多二，已证修改端的四窗读数不大于原读数。计算该层收益时，分别给有四窗负载和无源两种触发概率加一，再取前者与后者的比。全部层的倍率要在同一份振幅上累积。[子块作用、单侧回传与净收益](rank-glue.md) · [冻结中位数的周期试验](../output/rank-quantile-result.json)
+每个父块接收所有子块实际能传的符号关系和完整权重。子块重复传了 \(D\) 个独立关系时，原模型的接合因子为 \(2^D\)。可只在 \(D\) 达到子模型自己的中位数时给一份额外权重，再把这份修改律交到下一层。每次实际拒绝采样的平均尝试数至多二，已证修改端的四窗读数不大于原读数。计算该层收益时，分别给有四窗负载和无源两种触发概率加一，再取前者与后者的比。全部层的倍率要在同一份振幅上累积。[子块作用、单侧回传与净收益](rank-glue.md) · [冻结中位数的周期试验](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/rank-quantile-result.json)
 
-若触发主要来自无源重复，反向减权也能严格传回。由一份上一步的磁提案决定两个方向的选择概率，给定旧有效作用后的准确平均倍率是 \(1+(s-p)^2/[(1+p)(2-p)]\)，其中 \(s,p\) 是有源与无源的触发概率。用有固定计算上限的普通提案也有非负收益公式。周期 \(4^3\) 真实随机选向的相对增益估为 \(1.69\%\pm0.85\%\)，独立备用位给同一收益较精的 \(0.95\%\pm0.16\%\)。周期 \(L=8\) 的独立正向根变化估为 \(0.00157\pm0.00048\)。在 \(L=16\) 首批观测后预选的反向检验为 \(0.000004\pm0.000095\)。要证明非高斯子列，仍需下盖跨尺度累计的真实磁差。[双向选择的严格公式](signed-rank-choice.md) · [真正随机选向的有限格](../output/signed-rank-trial.json) · [新种子的双向检验](../output/rank-direction-result.json)
+若触发主要来自无源重复，反向减权也能严格传回。由一份上一步的磁提案决定两个方向的选择概率，给定旧有效作用后的准确平均倍率是 \(1+(s-p)^2/[(1+p)(2-p)]\)，其中 \(s,p\) 是有源与无源的触发概率。用有固定计算上限的普通提案也有非负收益公式。周期 \(4^3\) 真实随机选向的相对增益估为 \(1.69\%\pm0.85\%\)，独立备用位给同一收益较精的 \(0.95\%\pm0.16\%\)。周期 \(L=8\) 的独立正向根变化估为 \(0.00157\pm0.00048\)。在 \(L=16\) 首批观测后预选的反向检验为 \(0.000004\pm0.000095\)。要证明非高斯子列，仍需下盖跨尺度累计的真实磁差。[双向选择的严格公式](signed-rank-choice.md) · [真正随机选向的有限格](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/signed-rank-trial.json) · [新种子的双向检验](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/rank-direction-result.json)
 
-固定判断“有任一重复”会在大的父块上失去作用。已证一张内部面上有 \(cR^2\) 份可能的小圈，沿棱也有 \(cR\) 份。即使从全部可能的关系中扣去直径不大于 \(d\) 的每一种局部回路，当 \(d\) 固定或只按足够小的系数随 \(\log R\) 增长，剩余空间非空仍以高概率发生。这个估计只排除如此选择的一位末层加权。直接在 \(L=8\) 的实际开边中扣掉最短方圈，消去了 \(88.5\%\) 的平均重复秩。[有限能证明与增长尺度](local-cycle-saturation.md) · [方圈去除后的独立留出](../output/rank-local-result.json)
+固定判断“有任一重复”会在大的父块上失去作用。已证一张内部面上有 \(cR^2\) 份可能的小圈，沿棱也有 \(cR\) 份。即使从全部可能的关系中扣去直径不大于 \(d\) 的每一种局部回路，当 \(d\) 固定或只按足够小的系数随 \(\log R\) 增长，剩余空间非空仍以高概率发生。这个估计只排除如此选择的一位末层加权。直接在 \(L=8\) 的实际开边中扣掉最短方圈，消去了 \(88.5\%\) 的平均重复秩。[有限能证明与增长尺度](local-cycle-saturation.md) · [方圈去除后的独立留出](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/rank-local-result.json)
 
 周期边界的影响另在同一组原窗上测量。令 \(W\) 为三个二点配对的和，\(F\) 为普通四点，则 \(W_{\rm free}-F_{\rm tor}\le K_{\rm free}\le K_\infty\)。在 \(L=8R\) 的独立试验中，用原 \(L=R\) 的周期窗方差平方作共同单位，\(R=8\) 得 \(0.006030\pm0.001431\)，\(R=16\) 得 \(0.002368\pm0.004353\)。第二个尺寸未分辨回传符号。直接测量 \(R=16,L=128\) 的自由四窗得到 \(K_{\rm free}/V_{\rm free}^2=0.02081\pm0.00173\)。试验温度为临界估计值。[固定边长比的严格结果](interior-transfer.md) · [八倍宿主首个尺度](interior-window-extension-note.md) · [第二个独立尺度](interior-window-second-note.md)
 
@@ -32,9 +32,9 @@
 
 在最后一层加一枚连接全盒的铁磁自旋。即使在估计时把八个子盒拆开，给定这枚号后各盒独立，只需四份普通正场磁化就能证修改端有固定正四点。可分解的那一部分小于同协方差高斯加相同共号产生的信号。精确揭示共号的贡献是 \(2\prod_i m_i\)，其中 \(m_i\) 是完整原盒在该正场中的第 \(i\) 窗均值。扣去这项后，四副本正交变换把余量写成正权和。在只留末星的图上，每一项都必须在原物理站有四种颜色同时为奇数的接点。在完整多层路径上，早期辅助边的费用由同一个正幂级数控制。[可算终点和铁磁比较](common-hub.md) · [精确剔除、同四窗回传与实际限制](four-color-contact.md)
 
-自由 \(4^3\) 的严格计算先在全部八个 \(2^3\) 子块调星，计算这份真实有效作用下的配分比，再选末层强度并在两档上重放。所得原四窗下界为 \(1690409/10^{10}\)，裸四点只作核查。在更大尺寸，周期格全路径的原四窗下界估为 \(0.297,0.309,0.297\)。自由盒相同读数依次为 \(0.001047\pm0.000127,0.000910\pm0.000258,0.000693\pm0.000225\)，这里合并了预先独立的短批与长批，\(L=32\) 长批单看约为两个标准误。[两层有理证书](../output/cube-star-contact-result.json) · [完整路径](../output/hub-path-return-result.json) · [自由盒控制变量和分批对照](hub-path-control-note.md)
+自由 \(4^3\) 的严格计算先在全部八个 \(2^3\) 子块调星，计算这份真实有效作用下的配分比，再选末层强度并在两档上重放。所得原四窗下界为 \(1690409/10^{10}\)，裸四点只作核查。在更大尺寸，周期格全路径的原四窗下界估为 \(0.297,0.309,0.297\)。自由盒相同读数依次为 \(0.001047\pm0.000127,0.000910\pm0.000258,0.000693\pm0.000225\)，这里合并了预先独立的短批与长批，\(L=32\) 长批单看约为两个标准误。[两层有理证书](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/cube-star-contact-result.json) · [完整路径](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/hub-path-return-result.json) · [自由盒控制变量和分批对照](hub-path-control-note.md)
 
-还有一族直接给四种颜色各自加辅助键，每种独立的辅助号只准传自己的一路，人工点没有四路接合的局部权重。高斯原场经此改动后的标记量恒为零。在最大自由盒的独立长批中，单独测末层得到 \(0.00226\pm0.00027\)，但较强两档传回指定原四窗的估计仅 \(0.00011\pm0.00030\)。下一项严格目标是从原站的带权约束中给修改端低档读数一个独立下界，并支付高档的费用。在周期 \(L=16\) 的短跑中，完整原四窗读数约六成的见证要到最后一个整盒才出现。只数一个局部接点会损失这份信号。[三种普通外场的修改模型](../output/color-routing-result.json) · [粗块合并后的约束张成](../output/hadamard-contact-scale-result.json)
+还有一族直接给四种颜色各自加辅助键，每种独立的辅助号只准传自己的一路，人工点没有四路接合的局部权重。高斯原场经此改动后的标记量恒为零。在最大自由盒的独立长批中，单独测末层得到 \(0.00226\pm0.00027\)，但较强两档传回指定原四窗的估计仅 \(0.00011\pm0.00030\)。下一项严格目标是从原站的带权约束中给修改端低档读数一个独立下界，并支付高档的费用。在周期 \(L=16\) 的短跑中，完整原四窗读数约六成的见证要到最后一个整盒才出现。只数一个局部接点会损失这份信号。[三种普通外场的修改模型](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/color-routing-result.json) · [粗块合并后的约束张成](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/hadamard-contact-scale-result.json)
 
 与此独立，同号场和反号场的连通二点已证有固定次序。在每个删掉的原电流分量上，该差都是两枚辅助磁源在共有边上断开的正权事件。由正系数可用两个强度回传，小信号也不需支付固定的加法误差。[反号、同号与相对回传式 (2)](polarity-order.md)
 
@@ -52,15 +52,15 @@
 
 ## 按实际粗格模型选下一步
 
-保留八个原格点的正负号，并在留出样本上预测一个原磁窗的磁化，\(L=8,16,32\) 的可解释方差比例分别为 \(0.774,0.403,0.222\)。改用窗所在子块的平均磁化，单一线性预测给 \(0.668,0.706,0.710\)。因此用块磁化作粗变量，原磁窗继续作为原格可观测量保留。在原铁磁模型的宽窗二点界下，以任意强度重加权固定数量的原格点，所能改变的归一化四点仅为 \(O(V_R)\)。[原格数值](../output/native-carrier.json) · [有限点估计](local-return.md)
+保留八个原格点的正负号，并在留出样本上预测一个原磁窗的磁化，\(L=8,16,32\) 的可解释方差比例分别为 \(0.774,0.403,0.222\)。改用窗所在子块的平均磁化，单一线性预测给 \(0.668,0.706,0.710\)。因此用块磁化作粗变量，原磁窗继续作为原格可观测量保留。在原铁磁模型的宽窗二点界下，以任意强度重加权固定数量的原格点，所能改变的归一化四点仅为 \(O(V_R)\)。[原格数值](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/native-carrier.json) · [有限点估计](local-return.md)
 
-弱四次端和强双井端已分别给出可算的四点与返回原 Ising 的窗口。这次取一个适合在两个方向之间逐层移动的中间模型。在边长 \(2,4,\ldots,L\) 的各个块上加入总磁化的二次、四次函数。末端的每个块由八份子块磁化分布卷积得到。四个原窗分处不同的顶层子块，它们的普通四点可用四个带磁化标记的卷积因子精确计算。只用原格训练组的块二阶矩校准 \(u=0.15\) 的参照，\(L=8,16,32\) 的 \(K_H/V_I^2\) 分别约为 \(0.293,0.319,0.340\)。这三个数的磁性分子是所选有限模型的解析有限和，参数和原格方差来自采样。两个原窗相减的方差还保有原值的 \(1.076,0.850,0.803\) 倍。[可算模型与无界尺度的一组显式参数](hierarchical-endpoint.md) · [有限参照结果](../output/block-reference.json) · [空间对比](../output/window-contrast.json) · [旧的软、硬两个窗口](../../20261205-local-interaction-tuning/critical-quartic-family/README.md)
+弱四次端和强双井端已分别给出可算的四点与返回原 Ising 的窗口。这次取一个适合在两个方向之间逐层移动的中间模型。在边长 \(2,4,\ldots,L\) 的各个块上加入总磁化的二次、四次函数。末端的每个块由八份子块磁化分布卷积得到。四个原窗分处不同的顶层子块，它们的普通四点可用四个带磁化标记的卷积因子精确计算。只用原格训练组的块二阶矩校准 \(u=0.15\) 的参照，\(L=8,16,32\) 的 \(K_H/V_I^2\) 分别约为 \(0.293,0.319,0.340\)。这三个数的磁性分子是所选有限模型的解析有限和，参数和原格方差来自采样。两个原窗相减的方差还保有原值的 \(1.076,0.850,0.803\) 倍。[可算模型与无界尺度的一组显式参数](hierarchical-endpoint.md) · [有限参照结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/block-reference.json) · [空间对比](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/window-contrast.json) · [旧的软、硬两个窗口](../../20261205-local-interaction-tuning/critical-quartic-family/README.md)
 
 ## 形状可以调，终点四点保持
 
 同样的块总磁化，可以在块的两边分布得很不一样。把三个坐标方向上两半磁化差的平方相加作为可调项。对每个给定的总磁化分别归一化，使孤立母块的总量分布精确维持。由立方对称和子树条件独立，改任意多个非根层，终点的跨窗二点和普通四点依然精确相同。用物理模型的条件平方差来定系数后，还能证出响应纯方向场的单块对数误差从二阶降到四阶。[逐层不变性、条件拟合与严格界](block-shape.md)
 
-在 \(2^3\) 块上直接算出第一份形状权重。独立原格样本上，第一种局部替换对四点的初始导数，在三个尺寸均缩为原来的约一成。第二层根据**已走完第一段**的样本重新拟合 \(4^3\) 母块中的形状，再与之前的完整权重一起传下去。独立采样的终点二点和四点与精确卷积一致。[第一层全边界计算](../output/local-replacement.json) · [初始磁响应](../output/local-replacement-response.json) · [第二层反馈](../output/layer2-shape-result.json)
+在 \(2^3\) 块上直接算出第一份形状权重。独立原格样本上，第一种局部替换对四点的初始导数，在三个尺寸均缩为原来的约一成。第二层根据**已走完第一段**的样本重新拟合 \(4^3\) 母块中的形状，再与之前的完整权重一起传下去。独立采样的终点二点和四点与精确卷积一致。[第一层全边界计算](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/local-replacement.json) · [初始磁响应](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/local-replacement-response.json) · [第二层反馈](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/layer2-shape-result.json)
 
 用统一的五节点积分比较同一个 \(u=0.10\) 终点。在每一段的内部把四点导数的正部计作回传费用，下面是终点信号支付各段费用后的余量。表中误差为抽样的一个标准误，另有数值积分误差。
 
@@ -69,18 +69,18 @@
 | 8 | \(-0.081\pm0.017\) | \(+0.105\pm0.016\) | \(+0.085\pm0.013\) |
 | 16 | \(-1.851\pm0.121\) | \(-1.048\pm0.132\) | \(-0.639\pm0.069\) |
 
-在 \(L=16\) 的两层形状方案中，单看第二、第四段的**端点**正增量之和就有 \(0.05644\pm0.00154\)，而相同单位下精确终点只有 \(0.04526\)。因此这一条路逐段舍弃有利变化时，积分网格加密本身无法补足余量。[完整形状路径](../output/shape-path-result.json) · [继承上一段模型的原始拟合](path-note.md)
+在 \(L=16\) 的两层形状方案中，单看第二、第四段的**端点**正增量之和就有 \(0.05644\pm0.00154\)，而相同单位下精确终点只有 \(0.04526\)。因此这一条路逐段舍弃有利变化时，积分网格加密本身无法补足余量。[完整形状路径](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/shape-path-result.json) · [继承上一段模型的原始拟合](path-note.md)
 
-另一条试验把各段直接接到从原格方差预先选定的层级参数，途中第一段的有序化很大。再加覆盖整个周期格的总磁化二次项，用当前模型的涨落实时配准全格方差，\(L=8\) 的第一段净增量由约 \(+6\) 变为 \(-0.147\pm0.009\)，全程按点计正费用的余量为 \(0.033\pm0.012\)。\(L=16\) 的若干内部节点独立链不能给出一致的方差，延长采样仍未解决。该尺寸没有可信的全程余量。[固定终点对照](../output/anchored-result.json) · [全格方差控制与诊断](anchor-thermal-note.md)
+另一条试验把各段直接接到从原格方差预先选定的层级参数，途中第一段的有序化很大。再加覆盖整个周期格的总磁化二次项，用当前模型的涨落实时配准全格方差，\(L=8\) 的第一段净增量由约 \(+6\) 变为 \(-0.147\pm0.009\)，全程按点计正费用的余量为 \(0.033\pm0.012\)。\(L=16\) 的若干内部节点独立链不能给出一致的方差，延长采样仍未解决。该尺寸没有可信的全程余量。[固定终点对照](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/anchored-result.json) · [全格方差控制与诊断](anchor-thermal-note.md)
 
 ## 已经能严格传回到哪里
 
 * 在可算端的每个 \(2^3\) 块装回全部内部原键，逐个块和用一个显式系数补偿，精确保住原四窗的二点和四点。这样在遍及整个格的 \(3L^3/2\) 条物理键上已取原强度。在最终的 \(2^3\) 子块几何，四个磁窗都在偶块。按奇块的真实条件配分函数补偿，还能装回所有顶层的普通接缝，同时精确保住整个四窗联合律。[装回原键与剩余补偿](seam-return.md)
 * 在比较单位 \(v_R=R^{-3/2+o(1)}\) 的剩余分支，另一套可算的块和约束使**所有原最近邻键同时保留**。对任意固定 \(\alpha<1/4,\ \alpha>0\)，可以完全去掉边长 \(R^\alpha\) 以下的附加作用，四个原始光滑窗仍有 \(K\ge c\,v_R^2\)。每站相对熵趋零，平移平均后的固定微观区域亦趋于真正的原临界 Ising 律。残留的大尺度约束可以在宏观场里制造整片共同的正负号。此结论说明局部收敛与每站代价本身仍不足以传回非高斯性。[构造、熵界、热力学极限与宏观检验](mesoscopic-return.md)
 
-目前需要估计的是撤掉大块约束或接缝补偿时，和四个原磁窗相关的那一部分损失。直接把接缝键分为块平均磁化和相对平均的涨落，后一部分在可算端的四窗一阶响应严格为零。原条件二点给出二阶项。归一化的 \(K''(0)\) 在 \(L=8,16\) 为 \(-1.192\pm0.010,-4.607\pm0.058\)。这把最后一段所需的误差定位到了一个实际能算的条件边界自由能。尺寸一致的原格回传上界仍缺。[条件接缝与原格四号表示](seam-return.md) · [独立参照抽样与精确小格核对](../output/centered-seam-result.json)
+目前需要估计的是撤掉大块约束或接缝补偿时，和四个原磁窗相关的那一部分损失。直接把接缝键分为块平均磁化和相对平均的涨落，后一部分在可算端的四窗一阶响应严格为零。原条件二点给出二阶项。归一化的 \(K''(0)\) 在 \(L=8,16\) 为 \(-1.192\pm0.010,-4.607\pm0.058\)。这把最后一段所需的误差定位到了一个实际能算的条件边界自由能。尺寸一致的原格回传上界仍缺。[条件接缝与原格四号表示](seam-return.md) · [独立参照抽样与精确小格核对](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/centered-seam-result.json)
 
-在这段反向路径中直接算出全部奇块的条件自由能后，\(L=8,16\) 均能对带二阶补偿的满强度中心化接缝取样。再用独立数据配准整盒磁化方差，归一四点从参照分别改变 \(-0.0029\pm0.0014,-0.0664\pm0.0065\)。两端均尚有正信号。这是一个反向段的结果。[有限接缝与方差配准](seam-return.md#以真实条件自由能评估有限恢复) · [冻结的正向参数和逐段读数](../output/path-record.zip)
+在这段反向路径中直接算出全部奇块的条件自由能后，\(L=8,16\) 均能对带二阶补偿的满强度中心化接缝取样。再用独立数据配准整盒磁化方差，归一四点从参照分别改变 \(-0.0029\pm0.0014,-0.0664\pm0.0065\)。两端均尚有正信号。这是一个反向段的结果。[有限接缝与方差配准](seam-return.md#以真实条件自由能评估有限恢复) · [冻结的正向参数和逐段读数](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/path-record.zip)
 
 下一项严格估计已有具体对象。以上述可算参照 \(H\) 为起点，令 \(r=\exp[L(1)-L''(0)/2+bY^2/\mathbb E_H Y^2]\) 为奇块积分后的实际偶块权重，\(\delta C=\operatorname{Cov}_H(P_2,r)/\mathbb E_Hr\)。这个反向段造成的四点变化精确等于
 \[
@@ -91,7 +91,7 @@
 
 ## 复算
 
-独立参照的有限求和校验可直接运行。原格采样、形状选择和接缝条件积分的原始样本留在本机。冻结的正向作用量、含抽样误差的汇总、第二层条件查找表及复算脚本随本尝试保存。[主路径命令](path-note.md#复现) · [全格方差试验命令](anchor-thermal-note.md#复现)
+独立参照的有限求和校验可直接运行。原格采样、形状选择和接缝条件积分的原始样本已于 2026-12-23 清理。冻结的正向作用量、含抽样误差的汇总与第二层条件查找表见[提交 `38bcfd5`](https://github.com/TheorySwampland/research-atlas-cache/tree/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path)，复算脚本随本尝试保存。[主路径命令](path-note.md#复现) · [全格方差试验命令](anchor-thermal-note.md#复现)
 
 ~~~sh
 uv run --python 3.11 script/block_reference.py --verify

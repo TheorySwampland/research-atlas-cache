@@ -70,7 +70,7 @@
  \lambda_j=\bar\lambda_j\min\!\left(1,\sqrt{\frac bL\frac{v_b}{V_{\rm box}}}\right).
 \]
 
-选择轴向或面对角调键仍在此前实际到达的模型中进行。这个规则只给每层强度加一个上限，并保留所有层的物理改动。由 (1) 立刻得到 \(\sqrt{\operatorname{Var}Q_j}\le\bar\lambda_j\sqrt{b/L}/\sqrt{2}\)。所以 (3)、(4)、总变差结论都在真正的周期格上成立，用 \(\bar\lambda_j\) 记账，不需要另设有限尺寸磁化率幂律。原计划等分时与整个原周期格律的总变差为 \(O(1/\log L)\)。对任意分配，细层的总变差代价为 \(O(2^{-k/2})\)。数值试验用训练组的原二点冻结该规则，随后用另外四条链读出实际距离。[周期和自由盒的逐层数据](../output/signed-scale-run.json)
+选择轴向或面对角调键仍在此前实际到达的模型中进行。这个规则只给每层强度加一个上限，并保留所有层的物理改动。由 (1) 立刻得到 \(\sqrt{\operatorname{Var}Q_j}\le\bar\lambda_j\sqrt{b/L}/\sqrt{2}\)。所以 (3)、(4)、总变差结论都在真正的周期格上成立，用 \(\bar\lambda_j\) 记账，不需要另设有限尺寸磁化率幂律。原计划等分时与整个原周期格律的总变差为 \(O(1/\log L)\)。对任意分配，细层的总变差代价为 \(O(2^{-k/2})\)。数值试验用训练组的原二点冻结该规则，随后用另外四条链读出实际距离。[周期和自由盒的逐层数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/signed-scale-run.json)
 
 ## 对是否属于同一高斯分支的含义
 

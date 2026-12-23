@@ -27,4 +27,4 @@ uv run script/hub-path-control-sample.py --side 32
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 uv run script/hub-path-control.py
 ~~~
 
-[程序](../script/hub-path-control.py) · [独立长轨道采样](../script/hub-path-control-sample.py) · [完整数据](../output/hub-path-control-result.json)
+[程序](../script/hub-path-control.py) · [独立长轨道采样](../script/hub-path-control-sample.py) · [完整数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/hub-path-control-result.json)

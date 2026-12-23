@@ -27,7 +27,7 @@
 
 固定 \(R=8\)，将自由盒边长由 32 改到 48 和 64，\(D\) 依次为 0.00516、0.01402、0.01963。相应周期盒得到 0.28050、0.16439、0.11412。几何和外盒比例要同时固定。解析上，若在无界尺度列能给固定比例自由盒的 \(D\) 一个正下界，那一列可传到原无限格。现有统计下界还不满足这个量词。
 
-![原模型自由盒的四档尺度及边界对照](four-window-size.png)
+![原模型自由盒的四档尺度及边界对照](https://github.com/TheorySwampland/research-atlas-cache/raw/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/four-window-size.png)
 
 误差棒为各档近似 95% 区间。\(R=8\) 处的两个外盒对照在横向略微错开以便阅读。
 
@@ -58,7 +58,7 @@
 
 \(R=8\) 第一批的点估计偏高，故保留首批结果，另在其校准点附近启动八条新链，每链保留 3072 次扫描，并重新匹配同一份原模型二点。复跑得 **0.00911 [−0.02612, 0.04434]**，权重有效比例为 0.998。相对原模型的变化从首批的 \(+0.03287\) 改为复跑的 \(-0.00491\)，复跑差值区间为 [−0.03945, 0.02963]。第一次的升高未能复现。完整网络在这次预算下尚未给出有把握的跨尺度正下界。
 
-在 \(2^3\) 自由盒还能直接积分所有振幅。使用交替四角的四个单站，原信号为 0.00773223。在满强度 \(z=1/6\)，全模型的信号减少 0.00029820。只把八个独立计算的星系数按正确密度相加，减少 0.00003376。前者是后者的 8.83 倍。把强度减半，相应变化为 −0.00000353 和 −0.00000395。由此，单星系数在整格打开后的误差需要实测，即使一个小立方也已看得出。半正态积分核查了尾部和求积阶数，另有纯符号 \(2^3,3^3\) 自由盒的有限状态求和与直接枚举交叉检验。[完整振幅的小盒结果](four-window-radial.csv) · [纯符号小盒结果](four-window-exact.csv)
+在 \(2^3\) 自由盒还能直接积分所有振幅。使用交替四角的四个单站，原信号为 0.00773223。在满强度 \(z=1/6\)，全模型的信号减少 0.00029820。只把八个独立计算的星系数按正确密度相加，减少 0.00003376。前者是后者的 8.83 倍。把强度减半，相应变化为 −0.00000353 和 −0.00000395。由此，单星系数在整格打开后的误差需要实测，即使一个小立方也已看得出。半正态积分核查了尾部和求积阶数，另有纯符号 \(2^3,3^3\) 自由盒的有限状态求和与直接枚举交叉检验。[完整振幅的小盒结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/four-window-radial.csv) · [纯符号小盒结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/four-window-exact.csv)
 
 ## 数值方法与复现
 
@@ -88,4 +88,4 @@ done
 uv run four-window-export.py "$RUN_DIR" "$RUN_DIR"
 ~~~
 
-同一台 Mac 留存了逐扫描原始记录。原模型包包含 96 份主链和 32 份相同种子的辅助 FK 记录，后者复用了原样本。修改模型包包含 24 份全网振幅链、8 份复跑链和 24 份重叠四体模型链。两包仅保存在本机。Git 中保留全部主统计、耦合、误差、诊断和复现代码。[估计表](four-window-estimate.csv) · [完整统计](four-window-statistics.json.gz) · [原模型原始链](raw/original-chains.tar.gz) · [修改模型原始链](raw/modified-chains.tar.gz)
+同一台 Mac 留存了逐扫描原始记录。原模型包包含 96 份主链和 32 份相同种子的辅助 FK 记录，后者复用了原样本。修改模型包包含 24 份全网振幅链、8 份复跑链和 24 份重叠四体模型链。两包仅保存在本机。Git 中保留全部主统计、耦合、误差、诊断和复现代码。[估计表](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/four-window-estimate.csv) · [完整统计](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-critical-quartic-family/four-window-statistics.json.gz) · 原模型原始链（`raw/original-chains.tar.gz`） · 修改模型原始链（`raw/modified-chains.tar.gz`）

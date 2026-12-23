@@ -40,7 +40,7 @@
 | 16 | 0.8503 | 0.8590(26) | 0.2462(51) | 0.2130(48) |
 | 32 | 0.8502 | 0.8602(54) | 0.2356(108) | 0.1818(53) |
 
-数值实际耦合为 \(2\eta U\)，\(U=M/\mathrm{sd}_{\rm train}\)。表中以留出样本估计 \(v=\langle U^2\rangle_I\)，用 \(s=2\sqrt v\) 代入 (1)。整盒三组实际标准化强度分别为 1.999、2.000、2.034。程序同时保留了训练强度 1 的原终点。自由盒用独立的较长 FK 链对末层单独的配分函数、方差和磁化作条件平均，再用原留出链算加上冻结各层后的修正。周期与自由盒都有单用原留出链的读数。两组误差按独立链计，条件于冻结的训练参数。计算没有输入原格四阶矩。[程序](../script/terminal-response.py) · [读数、误差和只留末层的对照](../output/terminal-response-result.json)
+数值实际耦合为 \(2\eta U\)，\(U=M/\mathrm{sd}_{\rm train}\)。表中以留出样本估计 \(v=\langle U^2\rangle_I\)，用 \(s=2\sqrt v\) 代入 (1)。整盒三组实际标准化强度分别为 1.999、2.000、2.034。程序同时保留了训练强度 1 的原终点。自由盒用独立的较长 FK 链对末层单独的配分函数、方差和磁化作条件平均，再用原留出链算加上冻结各层后的修正。周期与自由盒都有单用原留出链的读数。两组误差按独立链计，条件于冻结的训练参数。计算没有输入原格四阶矩。[程序](../script/terminal-response.py) · [读数、误差和只留末层的对照](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/terminal-response-result.json)
 
 ## 已证的四点常数提供什么
 

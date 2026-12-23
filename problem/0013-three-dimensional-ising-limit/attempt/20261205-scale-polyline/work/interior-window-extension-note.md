@@ -53,4 +53,4 @@ W_{\rm free}-F_{\rm tor}\le K_{\rm free}\le K_\infty.
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 uv run script/interior-window-extension.py --extend-free
 ~~~
 
-[采样器](../script/interior-window-extension-sampler.cpp) · [驱动](../script/interior-window-extension.py) · [数据](../output/interior-window-extension-result.json)
+[采样器](../script/interior-window-extension-sampler.cpp) · [驱动](../script/interior-window-extension.py) · [数据](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/interior-window-extension-result.json)
