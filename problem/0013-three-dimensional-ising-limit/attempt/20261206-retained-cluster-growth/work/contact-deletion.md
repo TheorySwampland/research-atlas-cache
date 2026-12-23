@@ -67,7 +67,7 @@
  t_* J(f_r)\le |P|^{-1}\sum_{u,v} f_r(u,v)G_D(u^-,v^+)
  \le C r^2 q(r),\qquad q(r)=G_\infty(0,r e_1).
 \]
-结合 \(u_r=\sum_{\|z\|_\infty\le r}G_\infty(0,z)\ge c r^3q(r)\)（对 \(\ell^1\) 半径至多 \(r\) 的点用 MMS），[仓内反泡图下界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)给同一物理尺度的 \(d_r\ge cJ(f_r)^2/(r B_r)\)。这允许宿主远大于端点间距。若全壳之和超过 \(\ell^{1/2+\delta}\)，则至少一个二进壳有 \(J(f_r)/\sqrt r\ge c\ell^\delta\)，因为 \(\sum_{r=2^i\le\ell}\sqrt r\le C\sqrt\ell\)。由 \(J(f_r)\le Cr^2\) 得这些 \(r\) 本身也趋于无穷。
+结合 \(u_r=\sum_{\|z\|_\infty\le r}G_\infty(0,z)\ge c r^3q(r)\)（对 \(\ell^1\) 半径至多 \(r\) 的点用 MMS），[仓内反泡图下界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)给同一物理尺度的 \(d_r\ge cJ(f_r)^2/(r B_r)\)。这允许宿主远大于端点间距。若全壳之和超过 \(\ell^{1/2+\delta}\)，则至少一个二进壳有 \(J(f_r)/\sqrt r\ge c\ell^\delta\)，因为 \(\sum_{r=2^i\le\ell}\sqrt r\le C\sqrt\ell\)。由 \(J(f_r)\le Cr^2\) 得这些 \(r\) 本身也趋于无穷。
 
 对固定重数档 \(5\le n\le16\)，若 \(J_{[5,16]}(f_r)\ge r^{-A}\)，上述壳的确定上限代入 (1) 给 \(J_1(f_r)\ge c_A J_{[5,16]}(f_r)/(1+\ln r)^{15}\)。这个损失只看端距 \(r\)。另一方面，(2a) 表明证明 \(J_{\le16}(f_r)\) 的下界就足以给 \(J_{[5,16]}(f_r)\) 的同阶下界。因此数值上最有增量的有界重数档可以从“至多十六次接触”的原格问题入手。若目标只是把壳量送入四点缺口，\(J_{[5,16]}(f_r)\le J(f_r)\) 可直接使用，无需支付删键的对数。
 

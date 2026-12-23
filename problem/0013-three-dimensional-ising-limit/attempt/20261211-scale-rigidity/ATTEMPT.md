@@ -5,7 +5,7 @@
 * 状态　已写明条件推导，跨端前提按需复核。完整 C 待证。
 * 结论　[单距离比较 (1)](sphere/angle.md)中一个投影下界足以得到完整 C。通过对数平均取等同时认出二点幂和整场尺度律。该下界尚未证明。[零质量初值 (2)](sphere/history.md)已给无穷远源在全内部空间的条件约束，仍缺相应的历史控制和取等。
 
-[一条共形切线与完整 C](sphere/choose.md)分别记录物理选择和全格距唯一性的条件。最新导航按需查 [Topic 结果索引](../../../../../Topic/three-dimensional-ising/result/README.md)，证明与条件以各端原稿为准。
+[一条共形切线与完整 C](sphere/choose.md)分别记录物理选择和全格距唯一性的条件。最新导航按需查 [Topic 结果索引](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)，证明与条件以各端原稿为准。
 
 **本端已停写，先查[冻结交接](FORUM.md#冻结交接)及[续研入口](HANDOFF.md)**。另有[首态的中点判据](lacunary/midpoint.md)、[三坐标比较](sphere/trace.md)、[单峰判据](screen/square.md)、[最大相关分离](screen/jump.md)及各自核验状态、限制和未完步骤。
 

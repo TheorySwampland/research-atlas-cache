@@ -43,7 +43,7 @@
 \[
                        P_{\rm 连}\ge c(1+d)^{-16}.                 \tag{3}
 \]
-保留两条外腿可将两份 \(C d^3\) 各改为 \(C\chi_{C_1d}\)，因为每站至多出现六次，盒二点受全格二点上盖。由此更精确的下界是 \(c\,G_Q(s,t)^2/\chi_{C_1d}^4\)。在剩余 \(p_*=3/2\) 分支，\(\chi_{C_1d}\le d^{3/2+o(1)}\)，所有充分大距离上均得 \(d^{-10-o(1)}\)。当 \(d\) 本身处在已有自由盒内区磁腿下界的记录尺度，还可将分子取为 \(c h_d^2\)，其中 \(h_d=\chi_d/|Q_d|\)。[临界立方面通量及面中心](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-flux.md) · [自由盒内区的好尺度](interior-transfer.md#让四条磁腿留在同一个子盒)
+保留两条外腿可将两份 \(C d^3\) 各改为 \(C\chi_{C_1d}\)，因为每站至多出现六次，盒二点受全格二点上盖。由此更精确的下界是 \(c\,G_Q(s,t)^2/\chi_{C_1d}^4\)。在剩余 \(p_*=3/2\) 分支，\(\chi_{C_1d}\le d^{3/2+o(1)}\)，所有充分大距离上均得 \(d^{-10-o(1)}\)。当 \(d\) 本身处在已有自由盒内区磁腿下界的记录尺度，还可将分子取为 \(c h_d^2\)，其中 \(h_d=\chi_d/|Q_d|\)。[临界立方面通量及面中心](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-flux.md) · [自由盒内区的好尺度](interior-transfer.md#让四条磁腿留在同一个子盒)
 
 若 \(d=2\)，最短路的中点在 \(U\cap V\)，那一站在清洁域自身接通，故 \(P_{\rm 连}\ge\eta^2\)。若 \(d=1\) 且冻结的是**奇边**分量，在一枚直接接两根的键上，两色都为偶。两份未查的偶重数独立，至少一色为正的条件概率是 \(1-\operatorname{sech}^2\beta_c=\tanh^2\beta_c\)。所以 (3) 对奇边源根给出全距离结论。若冻结的是**完整整数**分量，同一直接边在两色都已是零。这时不能只由 \(d=1\) 给普适正下界。例如两枚相邻完整根可共同覆盖有限宿主，且中间所有边均已被读为零。此时需另外找共同邻站或使用 (2) 中有剩余量的局部站对。
 

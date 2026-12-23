@@ -12,7 +12,7 @@
                                                                     \tag{1}
 \]
 
-等号由原二矩、四矩的线性与每支零均值给出。只需这些矩正确；下文的构造保持完整自旋律。不等号用负四阶的增键单调性。如果两组分支各有概率至少 \(p,q\)，方差相隔 \(aV_I\)，则 \(D_I/V_I^2\ge 3pqa^2\)。对固定自由盒好尺度，它可直接传给无限格的非高斯子列。[原自由窗回传](terminal-response.md#从自由盒回到无限原格) · [已有二覆盖删域上的方差涨落](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/cover-magnetic-zero.md)
+等号由原二矩、四矩的线性与每支零均值给出。只需这些矩正确；下文的构造保持完整自旋律。不等号用负四阶的增键单调性。如果两组分支各有概率至少 \(p,q\)，方差相隔 \(aV_I\)，则 \(D_I/V_I^2\ge 3pqa^2\)。对固定自由盒好尺度，它可直接传给无限格的非高斯子列。[原自由窗回传](terminal-response.md#从自由盒回到无限原格) · [已有二覆盖删域上的方差涨落](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/cover-magnetic-zero.md)
 
 例如单纯等权选择全开与全关，方差相隔半个 \(V_I\) 时产生 \(3V_I^2/16\) 的条件方差项。这样的等权混合还需证明总自旋律满足四阶符号。直接掷一枚总开关无法使用 (1) 的 \(D_{J_0}\ge0\)。
 

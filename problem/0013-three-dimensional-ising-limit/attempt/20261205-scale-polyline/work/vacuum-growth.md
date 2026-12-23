@@ -1,6 +1,6 @@
 # 普通双无源簇能否反复长到两倍
 
-目标是在三维最近邻临界 Ising 的原格上得到非高斯标度子列。独立审阅将普通双无源电流的体量尾置于首位。记 \(M\) 为两份独立零场无源电流的并图中，指定原点的分量站数。既有仓内结果表明，如果存在固定 \(\epsilon>0\) 和 \(n_j\to\infty\) 使 \(P(M\ge n_j)\ge n_j^{-1+\epsilon}\)，则原两点的下幂指数严格小于 \(3/2\)，同一非负光滑窗沿无界子列的归一化负四阶有固定正下界。这里依赖仓内的体量指数和反泡图推导。[体量指数与式 (14)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/ordinary-vacuum-mass-spectrum.md) · [四源下界](../../20261205-four-source-bubble/four-point.md)
+目标是在三维最近邻临界 Ising 的原格上得到非高斯标度子列。独立审阅将普通双无源电流的体量尾置于首位。记 \(M\) 为两份独立零场无源电流的并图中，指定原点的分量站数。既有仓内结果表明，如果存在固定 \(\epsilon>0\) 和 \(n_j\to\infty\) 使 \(P(M\ge n_j)\ge n_j^{-1+\epsilon}\)，则原两点的下幂指数严格小于 \(3/2\)，同一非负光滑窗沿无界子列的归一化负四阶有固定正下界。这里依赖仓内的体量指数和反泡图推导。[体量指数与式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/ordinary-vacuum-mass-spectrum.md) · [四源下界](../../20261205-four-source-bubble/four-point.md)
 
 ## 为什么优先量这个尾
 
@@ -71,7 +71,7 @@
 | 64 | \(0.6620\pm0.0142\) | \(0.6391\pm0.0187\) | \(0.5292\pm0.0305\) |
 | 96 | \(0.6439\pm0.0132\) | \(0.6291\pm0.0173\) | \(0.5796\pm0.0422\) |
 
-用 \(96^3\) 的 8 条链、每链 448 份构形，将区间延至 \(16\to1024\)，六次翻倍的平均依次为 \(0.6490\pm0.0171,\ 0.6368\pm0.0182,\ 0.5003\pm0.0624\)。两份奇边在 1024 站门槛保住完整**绝对尾概率**的 \(63.3\%\pm4.8\%\)。完整图中达到这一门槛的中心根有约 97% 的条件半径至少为 \(L/4\)（半径探针固定中央格点），最大簇贡献约 77% 的中心根尾样本。六次翻倍的数据不能判定增长指数。单份奇边在边际分支已有 \(n^{-1+o(1)}\) 量级的仓内估计，这里测量两色合并带来的变化。自由盒报告（`output/vacuum-tail-free-result.json`） · 96³ 配对报告（`output/vacuum-tail-free-parity-large-result.json`） · [旧的单色奇边尾，式 (5)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/parallel-line-current.md)
+用 \(96^3\) 的 8 条链、每链 448 份构形，将区间延至 \(16\to1024\)，六次翻倍的平均依次为 \(0.6490\pm0.0171,\ 0.6368\pm0.0182,\ 0.5003\pm0.0624\)。两份奇边在 1024 站门槛保住完整**绝对尾概率**的 \(63.3\%\pm4.8\%\)。完整图中达到这一门槛的中心根有约 97% 的条件半径至少为 \(L/4\)（半径探针固定中央格点），最大簇贡献约 77% 的中心根尾样本。六次翻倍的数据不能判定增长指数。单份奇边在边际分支已有 \(n^{-1+o(1)}\) 量级的仓内估计，这里测量两色合并带来的变化。自由盒报告（`output/vacuum-tail-free-result.json`） · 96³ 配对报告（`output/vacuum-tail-free-parity-large-result.json`） · [旧的单色奇边尾，式 (5)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/parallel-line-current.md)
 
 独立的停时试验显示，在 \(32^3\) 周期格、\(n=32\) 的成功样本中，约 72% 的根奇边并图分量本身已含 64 站，约 18% 在首次达到 32 时因新并入的一整个奇边分量而直接达到 64。随后靠一枚外簇补到门槛约占 5.4%，靠几枚合计约占 4.4%。自由 \(32^3\) 的中心根试验中，成功样本的停时直达比例为 80.8%。这些份额依赖探索次序；周期盒和自由盒另行统计。[停时程序](../script/vacuum-frontier-run.py) · 周期对照（`output/vacuum-frontier-parity-periodic-b1024-k2048-l2-a32-993b7b56-c8-L8-16-24-32.json`）
 

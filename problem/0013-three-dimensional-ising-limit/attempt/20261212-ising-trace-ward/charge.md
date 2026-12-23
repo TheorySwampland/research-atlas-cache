@@ -22,7 +22,7 @@ $$
 
 则 $Q_*$ 是恒等的常数倍，$\lambda\ne1$ 时为零。无需平移不变、自伴或自旋翻号对称。特别地，任意固定有限程密度的平移和与 $U$ 精确对易，只能给出标量。
 
-[平面转移电流](../20261202-comparator-b-d/work/flat-shear-transfer-current.md)（`eea8facc`）已检验一枚具体线性电流，整面平移算子也在该稿中。[星形阻碍](../../../../../Topic/ising-model-cache/research/critical-3d-ising-stress-renormalization/work/star-obstruction.md)（`deafe5f7`）检验一个中心的条件得分。这里不限制 Pauli 次数或支撑形状。[Chiba 的量子 Ising 守恒量定理](https://arxiv.org/abs/2412.18903)研究相加的 Hamiltonian。上式为两层指数的乘积，本文独立证明，不从相加情形推出。未作文献优先权主张。
+[平面转移电流](../20261202-comparator-b-d/work/flat-shear-transfer-current.md)（`eea8facc`）已检验一枚具体线性电流，整面平移算子也在该稿中。[星形阻碍](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-renormalization/work/star-obstruction.md)（`deafe5f7`）检验一个中心的条件得分。这里不限制 Pauli 次数或支撑形状。[Chiba 的量子 Ising 守恒量定理](https://arxiv.org/abs/2412.18903)研究相加的 Hamiltonian。上式为两层指数的乘积，本文独立证明，不从相加情形推出。未作文献优先权主张。
 
 ## 固定翻转集
 

@@ -70,4 +70,4 @@
 \]
 这项约束针对策略在两张原图中实际都问过的键，并由同一策略的实际奇路共站支付。对于不重叠的查询集，(4) 仍保留它们之间的偶配分相互作用；(5) 只读取直接重叠的部分。
 
-定序两色时，这个配分交互还等于四源同色报告中奇割不可重着色的费用，已有更紧的等窗 \(d/6\) 上盖。这里 (4) 直接从任意多色的在线共同图报告求出，保留实际逐步磁腿比。[原两色查询集配分 (11)–(13)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/routed-pair-switch.md#两条同图骨架尚未共站时可读的一枚奇割)
+定序两色时，这个配分交互还等于四源同色报告中奇割不可重着色的费用，已有更紧的等窗 \(d/6\) 上盖。这里 (4) 直接从任意多色的在线共同图报告求出，保留实际逐步磁腿比。[原两色查询集配分 (11)–(13)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/routed-pair-switch.md#两条同图骨架尚未共站时可读的一枚奇割)

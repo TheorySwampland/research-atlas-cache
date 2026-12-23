@@ -74,7 +74,7 @@
                \le E_H\sum_{z\in T}\lambda_z
                \le C L_s^2 K_\lambda .                                \tag{5}
 \]
-第一步逐站用 \(G_E(x,z)\le G_H(x,z)\) 及完整磁根一访。第二步用[带固定标签的全阶访问链 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)。在 \(j\) 阶矩中，末磁腿至 \(F\) 至多 \(C h_R\)，其它各腿依次按 \(\lambda\) 积分至多 \(K_\lambda\)。全链系数的 \(j\) 次根至多 \(C j^2\)，来自 \(\log\cosh\) 的 \(2j+2\) 阶导数。故 \(j\) 次根至多 \(C j^2K_\lambda(C h_R/G_H(x,F))^{1/j}\)。取 \(j=\lceil L_s\rceil\) 即可；微小的局部存活率在这里仅按其负对数收费。
+第一步逐站用 \(G_E(x,z)\le G_H(x,z)\) 及完整磁根一访。第二步用[带固定标签的全阶访问链 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)。在 \(j\) 阶矩中，末磁腿至 \(F\) 至多 \(C h_R\)，其它各腿依次按 \(\lambda\) 积分至多 \(K_\lambda\)。全链系数的 \(j\) 次根至多 \(C j^2\)，来自 \(\log\cosh\) 的 \(2j+2\) 阶导数。故 \(j\) 次根至多 \(C j^2K_\lambda(C h_R/G_H(x,F))^{1/j}\)。取 \(j=\lceil L_s\rceil\) 即可；微小的局部存活率在这里仅按其负对数收费。
 
 取 \(\lambda_z=p_P(z){\bf1}_{A_s}(z)\)，\(m=\sum_z\lambda_z\)。MMS 壳求和给 \(K_\lambda\le C\chi_{\lceil C(1+m)^{1/3}\rceil}\)：先用 \(\lambda\le1\) 上盖内球，外部至多是剩余总权乘边缘轴值。由 (4)–(5)，
 \[

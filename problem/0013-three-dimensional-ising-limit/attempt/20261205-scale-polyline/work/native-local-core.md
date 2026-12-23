@@ -63,7 +63,7 @@
  s\le L^{3/5-\varepsilon}\quad\Longrightarrow\quad
  \sup_{J_C\ge0}(K_{F+J_C}-K_F)/V_F^2=o(1).
 \]
-有界 \(s\) 直接用有限接点界。截面靠宿主自由边界时可在补全的无限格上作同一正钉估计，铁磁增加域给相同上界。[正钉磁化上界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [正常物理臂的截面比较](native-port-capacity.md#臂内部的一张截面)
+有界 \(s\) 直接用有限接点界。截面靠宿主自由边界时可在补全的无限格上作同一正钉估计，铁磁增加域给相同上界。[正钉磁化上界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [正常物理臂的截面比较](native-port-capacity.md#臂内部的一张截面)
 
 (1) 使用的是 \(s=\eta L\)，(4) 提供的是小核引起的绝对回传费用。当前没有沿 \(s\le L^{3/5-\varepsilon}\) 的同尺寸列为 (1) 给出尺度无关的常数。把固定 \(\eta\) 的证明对角化不能自动保住 \(c_\eta\)。
 

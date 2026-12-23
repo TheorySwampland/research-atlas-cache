@@ -18,7 +18,7 @@
 这两个式子中没有各份原符号报告的二点方差。分属不同蓝红并簇的相对号已经准确积掉。同一并簇中，红程为偶的两枚蓝簇增加标量下盖，红程为奇才有反向费用。
 
 证明可先只给蓝图 \(\omega\)。对两原副本，在同号键上展开
-\(e^{2J_e\sigma_x\sigma_y}=e^{-2J_e}[1+(e^{4J_e}-1){\bf1}_{\sigma_x=\sigma_y}]\)，异号键因子为一。固定蓝边后，\(\sigma\) 的各蓝簇符号 \(\epsilon_C\) 独立公平且与域号无关。域号在蓝簇商图上恰服从零场反铁磁作用 \(\exp[-\sum_{C<D}J_{CD}\eta_C\eta_D]\)，其中 \(J_{CD}\) 为两簇之间全部原耦合之和。再在域号相反的边补红，因 \(e^{-J\eta_C\eta_D}=e^{-J}[1+(e^{2J}-1){\bf1}_{\eta_C=-\eta_D}]\)，固定全部红蓝边后，每个并簇有一枚独立公平号 \(\delta_P\)，\(\eta_C=s_C\delta_P\)。这个红蓝联合律也是原双真空着色、补键的 CMR 表示；这里每份单副本自旋仍为实际的原温度 Ising。[原双副本的域分解](overlap-allocation.md) · [CMR 补边与独立真空构造](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/overlap-vacuum-color.md)
+\(e^{2J_e\sigma_x\sigma_y}=e^{-2J_e}[1+(e^{4J_e}-1){\bf1}_{\sigma_x=\sigma_y}]\)，异号键因子为一。固定蓝边后，\(\sigma\) 的各蓝簇符号 \(\epsilon_C\) 独立公平且与域号无关。域号在蓝簇商图上恰服从零场反铁磁作用 \(\exp[-\sum_{C<D}J_{CD}\eta_C\eta_D]\)，其中 \(J_{CD}\) 为两簇之间全部原耦合之和。再在域号相反的边补红，因 \(e^{-J\eta_C\eta_D}=e^{-J}[1+(e^{2J}-1){\bf1}_{\eta_C=-\eta_D}]\)，固定全部红蓝边后，每个并簇有一枚独立公平号 \(\delta_P\)，\(\eta_C=s_C\delta_P\)。这个红蓝联合律也是原双真空着色、补键的 CMR 表示；这里每份单副本自旋仍为实际的原温度 Ising。[原双副本的域分解](overlap-allocation.md) · [CMR 补边与独立真空构造](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/overlap-vacuum-color.md)
 
 在原蓝图及其域号上写 \(T_{ij}=\sum_Cw_i(C)w_j(C)\)、\(D_{ij}=\sum_C\eta_C w_i(C)w_j(C)\)。两个副本的窗分别用 \(\epsilon_C\) 及 \(\eta_C\epsilon_C\) 求和。对同一副本的四窗先积 \(\epsilon\)，其负四阶为 \(2E Q_4-\sum_{ij|k\ell}\operatorname{Cov}(T_{ij},T_{k\ell})\)。另用两份原副本的真独立性，在 \(\operatorname{Cov}(Z_i^1 Z_j^1,Z_k^2 Z_\ell^2)=0\) 中积这些符号，得到
 \[

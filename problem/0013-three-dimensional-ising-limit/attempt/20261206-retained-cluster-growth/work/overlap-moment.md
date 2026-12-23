@@ -4,7 +4,7 @@
 \[
                   \lambda_D=\frac{S_\sigma^2}{V^2S}\ \in(0,1].
 \]
-沿用仓内的[有限图反泡图式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)。下述结果给出它在两份真实 FK 簇上的逆向几何推论
+沿用仓内的[有限图反泡图式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)。下述结果给出它在两份真实 FK 簇上的逆向几何推论
 \[
  \frac{EK^2}{S}\ \ge\ \frac{(Ea_*^2)^2}{V^2S}
        \ \ge\ \frac{\lambda_D d^2}{(6-2\sqrt3)^2}
@@ -30,7 +30,7 @@
 \[
              A_w\ \ge\ c\,\lambda(w)^3\ \ge\ c' B_w^{-6}.                 \tag{2}
 \]
-孤立自由盒中 \(S_\sigma\ge c V u_w\)。具体地，在其中心取宽 \(s=\lfloor w/M\rfloor\) 的小窗，无限图的磁方差至少 \(c s^3 u_s\)，因为每个小位移保留固定比例的起点，且 MMS 给 \(u_{\lfloor s/4\rfloor}\gtrsim u_s\)。六面反射与滑动红外将每个站对误差上盖于 \(C u_s/(Ms^3)\)。取固定充分大的 \(M\)，该窗在自由盒内仍保有 \(c' s^3u_s\)。同一滑动红外给 \(u_w\le C M^2 u_s\)。因此得到所需的自由盒下界。[归一化方差的原格比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md) · [六面反射式 (58)](https://arxiv.org/html/2011.02814#S3) · [滑动红外定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6)
+孤立自由盒中 \(S_\sigma\ge c V u_w\)。具体地，在其中心取宽 \(s=\lfloor w/M\rfloor\) 的小窗，无限图的磁方差至少 \(c s^3 u_s\)，因为每个小位移保留固定比例的起点，且 MMS 给 \(u_{\lfloor s/4\rfloor}\gtrsim u_s\)。六面反射与滑动红外将每个站对误差上盖于 \(C u_s/(Ms^3)\)。取固定充分大的 \(M\)，该窗在自由盒内仍保有 \(c' s^3u_s\)。同一滑动红外给 \(u_w\le C M^2 u_s\)。因此得到所需的自由盒下界。[归一化方差的原格比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md) · [六面反射式 (58)](https://arxiv.org/html/2011.02814#S3) · [滑动红外定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6)
 
 无论在这个孤立盒还是在更大自由宿主，观测窗的双图总平方和都至多 \(VB_w\)。把 (1) 用在孤立盒，先下估其 \(EK^2\)，再除以较大宿主的 \(S\le VB_w\) 即给 (2) 第一项。Duminil-Copin–Panis 的三维临界轴向下界和 Cauchy–Schwarz 给 \(q(w)=G_\infty(0,we_1)\ge c/[w^{3/2}\sqrt{B_{4w}}]\)。MMS 给 \(u_w\ge c w^3q(w)\)、\(B_{4w}\le C B_w\)，所以 \(\lambda(w)\ge c B_w^{-2}\)，代入即得 (2) 第二项。此前使用正边界臂上界得到的是全高斯反设下的 \(cB_{Cw}^{-14}\)。这里对原临界图的每个充分大宽度成立。[Duminil-Copin–Panis 定理 1.3 及定理 1.8 证明](https://arxiv.org/html/2404.05700v2#S1.SS2) · [此前的自由盒质量估计](free-overlap.md)
 

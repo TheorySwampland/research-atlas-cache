@@ -24,7 +24,7 @@
 \[
         d_R \ \ge\ c\,\frac{(E A_{\mathcal T})^2}{s^7 B_s}.            \tag{2}
 \]
-右侧的正上极限就足够。这条检验可在单列宽度上用，实际下界还可换为下节的原热探查读数。[反泡图不等式与场极限](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+右侧的正上极限就足够。这条检验可在单列宽度上用，实际下界还可换为下节的原热探查读数。[反泡图不等式与场极限](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 原最重三步球也可给一个混合矩检验。令 \(K_a\) 为它的已知根 \(a\) 向外还有的物理缝键数，\(Z_a\) 为含已知质量的任一条件回收下界。每条键的内端 \(u\) 已经在 \(a\) 内，故该端的整盒易感率在该报告上至少为 \(Z_a\)。对所有未查根键求和，再放大到九张缝面的全部有向原键，有 \(E[K_a Z_a]\le 288s^2 \chi_{4s}\)。若所有已知组同时读各自的 \(K_a Z_a\)，只要同一有向键仅给它内端所在组一次，仍有同一上盖。于是 \(E[K_aZ_a]/(s^{7/2}\sqrt{B_{4s}})\) 的正上极限也足够。带原图旁路的下估只须在给定报告后取均值，因为 \(K_a\) 当时已知。[同一批原图的根键加权读数](../probe/contact-mass-result.md)
 

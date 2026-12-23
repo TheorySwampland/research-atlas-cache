@@ -19,7 +19,7 @@
  \tag{1}
 \]
 
-该笔记还给出四个固定、光滑、非负、非零、紧支撑且互相分离的形状 \(f_i\) 上同阶的未归一化负联合四阶累积量下界。小 \(u\) 的许可范围可以依赖所选形状。用到的是平衡态读数，随机量子化的时间尺度不进入比较。[12.0 所用质量与四个分离磁窗，式 (7)、(10)、(12)–(13)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-spde/work/freeze-langevin-response.md) · [Brydges–Fröhlich–Sokal 的骨架不等式](https://doi.org/10.1007/BF01206055)
+该笔记还给出四个固定、光滑、非负、非零、紧支撑且互相分离的形状 \(f_i\) 上同阶的未归一化负联合四阶累积量下界。小 \(u\) 的许可范围可以依赖所选形状。用到的是平衡态读数，随机量子化的时间尺度不进入比较。[12.0 所用质量与四个分离磁窗，式 (7)、(10)、(12)–(13)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-spde/work/freeze-langevin-response.md) · [Brydges–Fröhlich–Sokal 的骨架不等式](https://doi.org/10.1007/BF01206055)
 
 ## 临界点上的四阶比较
 
@@ -64,7 +64,7 @@
  \tag{4}
 \]
 
-在固定有限体积令 \(N\to\infty\)。对角二点收敛且 \(A^4/N=1/(12\lambda)\)，(4) 给出 (3)。对固定支撑的 \(w,f\) 可再作自由边界耗尽。这个推导也允许各站有不同四次系数，采用相应的 \(c_{N,x}\) 后对角加项改为 \(\sum_x w_x^2/(12\lambda_x)\)。[12.1 有限图反泡图，式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [GPPS 的 \(c_N\) 约定，式 (3.4)](https://arxiv.org/html/2211.00319v2)
+在固定有限体积令 \(N\to\infty\)。对角二点收敛且 \(A^4/N=1/(12\lambda)\)，(4) 给出 (3)。对固定支撑的 \(w,f\) 可再作自由边界耗尽。这个推导也允许各站有不同四次系数，采用相应的 \(c_{N,x}\) 后对角加项改为 \(\sum_x w_x^2/(12\lambda_x)\)。[12.1 有限图反泡图，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [GPPS 的 \(c_N\) 约定，式 (3.4)](https://arxiv.org/html/2211.00319v2)
 
 对平台宽窗，取 \(w\) 为内侧固定比例盒的指标，正性、MMS 的固定倍距比较与平移不变性给 \(F_x\gtrsim\chi_R\)、\(V\asymp R^3\chi_R\)。故 (3) 给 \(D_R\gtrsim (\chi_R^2/R^3)/(B_{CR}+1/(12\lambda))\)。在弱临界列，\(\chi_R\asymp R^2\)、\(B_{CR}\le C R\)，又得 \(D_R\gtrsim u/(1+C u)\)。这是对单窗的第二种推导，使用了仓内的反泡图引理。分离窗的结论用 (2)。随单站变硬，对角加项减小，红外平方泡仍完整保留。
 
@@ -87,11 +87,11 @@
  \tag{6}
 \]
 
-若在一列尺度上能把左边从下控制到 \(R^{-(1-\theta)/2+\varepsilon}\)，固定 \(\varepsilon>0\)，便能排除全高斯。弱端只承担分母的标定，分子仍需真正的硬模型输入。该检验使用随 \(R\) 缩小的相对尺度，两模型在固定连续测试上的弱收敛本身并不给这种比较。[12.1 的全高斯必要条件，式 (4)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+若在一列尺度上能把左边从下控制到 \(R^{-(1-\theta)/2+\varepsilon}\)，固定 \(\varepsilon>0\)，便能排除全高斯。弱端只承担分母的标定，分子仍需真正的硬模型输入。该检验使用随 \(R\) 缩小的相对尺度，两模型在固定连续测试上的弱收敛本身并不给这种比较。[12.1 的全高斯必要条件，式 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 ## 固定站间耦合的临界族
 
-统一场单位，使站间耦合固定为 \(j_0\)，单站密度写作 \(\exp[-\lambda x^4-a x^2]\)。每个 \(\lambda>0\) 可选临界质量 \(a_*(\lambda)\)。具体地，以 \(\chi=\infty\) 的质量集合的上端点定义 \(a_*\)。大正质量给有限易感率。大负质量时，断开站间键的单站方差趋于无穷，由 GKS 它是有耦合时单站方差的下界，而所有有限易感率态的红外上界是 \(C/j_0\)。故 \(a_*\) 有限。12.0 已证 \(1/\chi\) 关于 \(2a-c^{-1}\) 非减且 1-Lipschitz，故 \(\chi(a_*)=\infty\)。从 \(a>a_*\) 降到 \(a_*\) 时，自由矩可先在有限盒用连续性，再交换两个单调极限。红外方差上界因此保持，排除自发磁化，因为有序自由态的方差含有 \(m_+^2(\sum f)^2\) 一项。结合固定先验的相变锐性，\(j_0\) 正是该先验的临界耦合。[12.0 的质量与易感率比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-spde/work/freeze-langevin-response.md#prescribing-a-finite-soft-susceptibility) · [GPPS 关于临界阈值的定义、唯一性和长程序](https://arxiv.org/html/2211.00319v2#S1.SS3)
+统一场单位，使站间耦合固定为 \(j_0\)，单站密度写作 \(\exp[-\lambda x^4-a x^2]\)。每个 \(\lambda>0\) 可选临界质量 \(a_*(\lambda)\)。具体地，以 \(\chi=\infty\) 的质量集合的上端点定义 \(a_*\)。大正质量给有限易感率。大负质量时，断开站间键的单站方差趋于无穷，由 GKS 它是有耦合时单站方差的下界，而所有有限易感率态的红外上界是 \(C/j_0\)。故 \(a_*\) 有限。12.0 已证 \(1/\chi\) 关于 \(2a-c^{-1}\) 非减且 1-Lipschitz，故 \(\chi(a_*)=\infty\)。从 \(a>a_*\) 降到 \(a_*\) 时，自由矩可先在有限盒用连续性，再交换两个单调极限。红外方差上界因此保持，排除自发磁化，因为有序自由态的方差含有 \(m_+^2(\sum f)^2\) 一项。结合固定先验的相变锐性，\(j_0\) 正是该先验的临界耦合。[12.0 的质量与易感率比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-spde/work/freeze-langevin-response.md#prescribing-a-finite-soft-susceptibility) · [GPPS 关于临界阈值的定义、唯一性和长程序](https://arxiv.org/html/2211.00319v2#S1.SS3)
 
 对给定 \(\lambda\) 和 \(1\ll r\le u_0/\lambda\)，取 12.0 式 (10) 在 \(r\) 的质量，\(u_0>0\) 取固定小数。它有有限易感率，故质量高于 \(a_*\)。降低 \(a\) 在固定 \(\lambda\) 的等权 GS 逼近中只增强站内正键，场单位 \(c_N\) 及站间键都保持不动。CJN 与 GKS 原样传递负四阶和方差下界。由 (1) 的同一证明及红外上界，在同一临界模型里**同时**有
 

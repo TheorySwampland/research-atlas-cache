@@ -13,7 +13,7 @@
  \le \tfrac{t^4}{24}d_H .
 \]
 
-这是把 \(0\le y-\log(1+y)\le y^2/2\) 用在每对对称虚零点上。GKS 使协方差矩阵一致有界。沿任一使该矩阵收敛的子列，向量的矩母函数在严格正的开锥上等于相应高斯矩母函数的极限。各单窗有一致的指数矩，故向量紧且矩母函数在开锥上的值唯一确定子列极限。固定盒形时原格自由盒方差与无限格方差可比，取进一步子列处理这一整体系数即可。于是，若某种逐尺度弱化给出一个稳定的非高斯分布检验，它同样见证原场有非高斯子列。每个修改版用它自身的协方差作高斯比较。[四阶单调性](https://arxiv.org/html/2611.09151v1) · [仓内的 Lee–Yang 乘积应用](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-free-tangent/work/sewn-surface-critical-window.md) · [自由盒方差](../critical-quartic-family/aggregate-star.md#如何传到原无限格)
+这是把 \(0\le y-\log(1+y)\le y^2/2\) 用在每对对称虚零点上。GKS 使协方差矩阵一致有界。沿任一使该矩阵收敛的子列，向量的矩母函数在严格正的开锥上等于相应高斯矩母函数的极限。各单窗有一致的指数矩，故向量紧且矩母函数在开锥上的值唯一确定子列极限。固定盒形时原格自由盒方差与无限格方差可比，取进一步子列处理这一整体系数即可。于是，若某种逐尺度弱化给出一个稳定的非高斯分布检验，它同样见证原场有非高斯子列。每个修改版用它自身的协方差作高斯比较。[四阶单调性](https://arxiv.org/html/2611.09151v1) · [仓内的 Lee–Yang 乘积应用](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-free-tangent/work/sewn-surface-critical-window.md) · [自由盒方差](../critical-quartic-family/aggregate-star.md#如何传到原无限格)
 
 ## 可严格消掉的二次项
 
@@ -35,7 +35,7 @@
  \tag{2}
 \]
 
-这给窗中的每对不同格点增加铁磁键 \(\kappa_R f(x)f(y)/V_R\)，\(f=\sum_i f_i\)。四个模式的个数和 \(s,t\) 固定，实际键强可以随尺度重选。改后按新的辅助条件律读 \(Y\)。写 \(A=s^{-2}I-k_R{\bf1}{\bf1}^{\mathsf T}\)，则 \(Y\mid X\sim N(s^{-2}A^{-1}X,A^{-1})\)。按此配套读数，有限变化无需估算误差。仓内已有宏观磁化的真实二次倾斜，此处额外选取了严格不变的四区域读数。[原格的有限二次改键](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-ope-scale/work/quadratic-tilt-response.md)
+这给窗中的每对不同格点增加铁磁键 \(\kappa_R f(x)f(y)/V_R\)，\(f=\sum_i f_i\)。四个模式的个数和 \(s,t\) 固定，实际键强可以随尺度重选。改后按新的辅助条件律读 \(Y\)。写 \(A=s^{-2}I-k_R{\bf1}{\bf1}^{\mathsf T}\)，则 \(Y\mid X\sim N(s^{-2}A^{-1}X,A^{-1})\)。按此配套读数，有限变化无需估算误差。仓内已有宏观磁化的真实二次倾斜，此处额外选取了严格不变的四区域读数。[原格的有限二次改键](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/work/quadratic-tilt-response.md)
 
 例如四窗由同一个公平符号决定时，\(X=(S,S,S,S)\)，式 (1) 恰为 \((\log\cosh(4u)-4\log\cosh(2u))/8<0\)，其中 \(u=t/s^2>0\)。该式在全部 (2) 上保持原值。这里的严格号由 \(\cosh^4(2u)-\cosh(4u)=(\cosh^2(2u)-1)^2>0\) 得到。
 

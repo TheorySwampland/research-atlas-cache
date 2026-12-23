@@ -20,9 +20,9 @@
  Q_H:=\frac{T_H^2}{V_I^2\big(\sqrt{D_{\pi,H}}+\sqrt{D_{\pi',H}}\big)^2}. \tag{1}
 \]
 
-第一步要求 \(H\) 的物理铁磁键逐条不强于原格，来自四阶单调性。第二步对窗的推导可直接从逐端版本积分。四端各用自己的固定非负窗权取样，先以 Cauchy–Schwarz 取出 \(E T\) 的平方，再以 Minkowski 上盖 \(E(\sqrt{D_\pi}+\sqrt{D_{\pi'}})^2\)。四条端腿只分别一次进入 \(T\) 和每项 \(D_\pi\)，产品窗权恰好给上面的 \(F_i\)。不要求不同的窗具有相同端点律。下文的对称试验中三配对等价，分母化为 \(4V_I^2D_{\pi,H}\)。[原有限图首碰式 (14)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [原格四个指定磁源](../../20261205-four-source-bubble/four-point.md) · [四阶单调性](https://arxiv.org/html/2611.09151v1)
+第一步要求 \(H\) 的物理铁磁键逐条不强于原格，来自四阶单调性。第二步对窗的推导可直接从逐端版本积分。四端各用自己的固定非负窗权取样，先以 Cauchy–Schwarz 取出 \(E T\) 的平方，再以 Minkowski 上盖 \(E(\sqrt{D_\pi}+\sqrt{D_{\pi'}})^2\)。四条端腿只分别一次进入 \(T\) 和每项 \(D_\pi\)，产品窗权恰好给上面的 \(F_i\)。不要求不同的窗具有相同端点律。下文的对称试验中三配对等价，分母化为 \(4V_I^2D_{\pi,H}\)。[原有限图首碰式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [原格四个指定磁源](../../20261205-four-source-bubble/four-point.md) · [四阶单调性](https://arxiv.org/html/2611.09151v1)
 
-在原齐次临界格上，记 \(u_R=\sum_{Q_R}G(0,x)\)、\(B_R=\sum_{Q_R}G(0,x)^2\)、\(J_R^{\rm mag}=u_R^2/R^3\)。12.1 已处理 \(p_*<3/2\)。一般情形已有一列给分离四窗 \(c/\log R\) 量级的下界。对于原格宽窗，即使看见四个端点再优化所有确定共同点权，这一估计的最优量级仍为 \(J_R^{\rm mag}/B_R\)。仓内较后的有序删簇结果还说明，若真实轴向二点在整个充分大尺度范围满足 \(q(r)\asymp r^{-3/2}\ell(r)\)，\(\ell\) 正且慢变，则原宽窗缺口本身趋零。证明一个能单向传回的常数下界，等于也排除这条二点历程为真实原格历程。只有 \(q(r)=r^{-3/2+o(1)}\) 时，尚有不能直接套用慢变假设的振荡可能。[反泡图引理](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [共同点权的优化上限](../../20261205-four-source-bubble/capacity.md) · [有序多壳删簇与慢变分支](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
+在原齐次临界格上，记 \(u_R=\sum_{Q_R}G(0,x)\)、\(B_R=\sum_{Q_R}G(0,x)^2\)、\(J_R^{\rm mag}=u_R^2/R^3\)。12.1 已处理 \(p_*<3/2\)。一般情形已有一列给分离四窗 \(c/\log R\) 量级的下界。对于原格宽窗，即使看见四个端点再优化所有确定共同点权，这一估计的最优量级仍为 \(J_R^{\rm mag}/B_R\)。仓内较后的有序删簇结果还说明，若真实轴向二点在整个充分大尺度范围满足 \(q(r)\asymp r^{-3/2}\ell(r)\)，\(\ell\) 正且慢变，则原宽窗缺口本身趋零。证明一个能单向传回的常数下界，等于也排除这条二点历程为真实原格历程。只有 \(q(r)=r^{-3/2+o(1)}\) 时，尚有不能直接套用慢变假设的振荡可能。[反泡图引理](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [共同点权的优化上限](../../20261205-four-source-bubble/capacity.md) · [有序多壳删簇与慢变分支](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/ordered-shell-magnetic-charge.md)
 
 ## 在同一盒子里各调一档
 
@@ -47,7 +47,7 @@
  \mathbb E G_H(x,y)^2=E^{0,0}\!\left[{\bf1}_{y\in C_x}e^{-\sum_j\lambda_j n_j(C_x)}\right]. \tag{2}
 \]
 
-第二个期望是平方二点的平均。对角 \(x=y\) 也成立，删掉的对角补零。等式使多个剂量、多个尺度可以用同一组原格样本准确重算，而均值对应各自不同的物理余域。[原双电流删簇恒等式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/short-root-mass-transport.md)
+第二个期望是平方二点的平均。对角 \(x=y\) 也成立，删掉的对角补零。等式使多个剂量、多个尺度可以用同一组原格样本准确重算，而均值对应各自不同的物理余域。[原双电流删簇恒等式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/short-root-mass-transport.md)
 
 写 \(F_i^0,T_0,D_{\pi,0}\) 为原格量，用 \(w_x\prod_iF_i^0(x)/T_0\) 选中央站 \(x\)。令 \(A_i(\lambda)\) 为 \(\mathbb E F_i^H(x)/F_i^0(x)\) 对该站的平均，这是式 (2) 第一式的带窗生存率。再将 \(D_{\pi,0}\) 中的 \(G^2\) 换成 \(\mathbb E G_H^2\)，其余四条端腿保留原值，所得与原值之比记 \(B_\pi(\lambda)\)。令 \(A=A_i\)、\(B=B_\pi\) 于对称几何，\(K_I\ge\mathbb E K_H\)。对式 (1) 再用 Cauchy–Schwarz 和 Minkowski，并以原端腿上盖余域端腿，给
 

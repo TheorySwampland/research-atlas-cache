@@ -11,7 +11,7 @@
 
 ## A 端的符号四阶
 
-设 \(\nu_*=2a_R-c^{-1}\)。在固定 \(\lambda_R,j_0\) 的有限易感率侧，把格点分部积分恒等式对第二个位置求和，得 \(1/\chi=\nu+4\lambda_R\sum_z\langle x_0^3x_z\rangle/\chi\)。GKS 与 Lebowitz 将这个比夹在 \(0\) 与 \(3G(0)\) 之间，红外界给一致的 \(G(0)\le C\)。由有限易感率侧连续逼近临界质量，故 \(-C'\lambda_R\le\nu_*\le0\)。特别地，振幅先验趋于半正态 \(|N(0,c)|\)，并有一致的高斯尾。[临界质量的选取](critical-comparison.md#固定站间耦合的临界族) · [格点分部积分式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-spde/work/freeze-langevin-response.md)
+设 \(\nu_*=2a_R-c^{-1}\)。在固定 \(\lambda_R,j_0\) 的有限易感率侧，把格点分部积分恒等式对第二个位置求和，得 \(1/\chi=\nu+4\lambda_R\sum_z\langle x_0^3x_z\rangle/\chi\)。GKS 与 Lebowitz 将这个比夹在 \(0\) 与 \(3G(0)\) 之间，红外界给一致的 \(G(0)\le C\)。由有限易感率侧连续逼近临界质量，故 \(-C'\lambda_R\le\nu_*\le0\)。特别地，振幅先验趋于半正态 \(|N(0,c)|\)，并有一致的高斯尾。[临界质量的选取](critical-comparison.md#固定站间耦合的临界族) · [格点分部积分式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-spde/work/freeze-langevin-response.md)
 
 对固定光滑紧支撑 \(f\)，在 **A 的精确临界自由态** 有
 
@@ -23,7 +23,7 @@
 
 12.0 的符号替换证明可以移到这个临界质量。对边长量级 \(\ell=\lfloor\log R\rfloor\) 的局部盒，条件高斯部分的中心均值是边界的调和平均 \(H_i\)，中心方差为 \(1-O(1/\ell)\)，这里用 \(K^{-1}(0,0)=1\) 的约定。由刚证的质量界和 GHS 的一致单点尾，四次与质量倾斜造成的两个条件均值误差均为 \(O(R^{-1}(\log R)^C)\) 的 \(L^2\) 量。各中心减去自身条件均值后的余项在距离大于 \(2\ell+2\) 时正交，归一平方误差为 \(O(\ell^3/R^2)\)。对高斯符号均值的三次余项，12.0 的 FKG 和六点上界把两处余项的协方差上盖为 \(C\ell^{-2}\langle H_i H_k\rangle\)。
 
-原近临界证明最后使用了有限的 \(\chi\)。这里将调和平均的退出分布记作 \(p_\ell\)，它是平移卷积的概率核。临界红外二次型在动量上由 \(C/\widehat K\) 控制。由于 \(|\widehat p_\ell|\le1\)，用 \(|f|\) 的源卷积 \(p_\ell\) 后，归一方差仍受原高斯 Green 二次型的常数上界控制。这就得到 \(L^2\) 替换。偶阶符号矩由非负磁窗下相应的连续偶矩乘 \((\int r\,d\mu_R)^{-2m}\) 上盖，来自高温展开逐站绝对矩的对数凸性。有号窗取绝对值包络。六阶矩一致有界，再作插值得 (2)。由弱端连续场已证的分离四窗下界和 (2)，同样四个符号窗各按自身标准差归一后，负联合四阶至少为 \(c_{\boldsymbol f}u\)，对一切充分大的 \(R\) 成立。[12.0 的局部替换，式 (17)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-spde/work/freeze-langevin-response.md#the-binary-signs-on-the-adjusted-soft-window) · [精确临界四阶，式 (2)、(7)](critical-comparison.md#临界点上的四阶比较)
+原近临界证明最后使用了有限的 \(\chi\)。这里将调和平均的退出分布记作 \(p_\ell\)，它是平移卷积的概率核。临界红外二次型在动量上由 \(C/\widehat K\) 控制。由于 \(|\widehat p_\ell|\le1\)，用 \(|f|\) 的源卷积 \(p_\ell\) 后，归一方差仍受原高斯 Green 二次型的常数上界控制。这就得到 \(L^2\) 替换。偶阶符号矩由非负磁窗下相应的连续偶矩乘 \((\int r\,d\mu_R)^{-2m}\) 上盖，来自高温展开逐站绝对矩的对数凸性。有号窗取绝对值包络。六阶矩一致有界，再作插值得 (2)。由弱端连续场已证的分离四窗下界和 (2)，同样四个符号窗各按自身标准差归一后，负联合四阶至少为 \(c_{\boldsymbol f}u\)，对一切充分大的 \(R\) 成立。[12.0 的局部替换，式 (17)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-spde/work/freeze-langevin-response.md#the-binary-signs-on-the-adjusted-soft-window) · [精确临界四阶，式 (2)、(7)](critical-comparison.md#临界点上的四阶比较)
 
 ## 满强度的一条键与两条相邻键
 
@@ -107,7 +107,7 @@
             \tag{8}
 \]
 
-写 \(\delta=2Cj^2\)。在半径 \(L\gg R\) 的自由盒，六面反射将临界宽窗的方差边界损失上盖于 \(C_f R^6 q(c_1L)\)，\(q\) 是原轴向二点。MMS 和滑动尺度红外界给 \(q(c_1L)\lesssim \chi_L/L^3\lesssim\chi_R/(R^2L)\)。用 \(V_I(R)\asymp R^3\chi_R\) 归一，损失至多 \(C_f R/L\)。在此有限盒把普通 Ising 键强降 \(\delta\)，Lebowitz 给 \(\partial_\beta V\le C\|Gf_R\|_2^2\le C\chi_{CL} V\)，因全盒任一行和都至多临界 \(\chi_{CL}\lesssim(L/R)^2\chi_R\)。耗尽低温度参数的自由盒只增加其方差。因此上下两种普通 Ising 的相对方差差至多 \(C_f[R/L+\delta(L/R)^2\chi_R]\)。取 \(L/R\asymp(\delta\chi_R)^{-1/3}\)。[六面反射方差控制，QB6–QB10](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [滑动尺度红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3)
+写 \(\delta=2Cj^2\)。在半径 \(L\gg R\) 的自由盒，六面反射将临界宽窗的方差边界损失上盖于 \(C_f R^6 q(c_1L)\)，\(q\) 是原轴向二点。MMS 和滑动尺度红外界给 \(q(c_1L)\lesssim \chi_L/L^3\lesssim\chi_R/(R^2L)\)。用 \(V_I(R)\asymp R^3\chi_R\) 归一，损失至多 \(C_f R/L\)。在此有限盒把普通 Ising 键强降 \(\delta\)，Lebowitz 给 \(\partial_\beta V\le C\|Gf_R\|_2^2\le C\chi_{CL} V\)，因全盒任一行和都至多临界 \(\chi_{CL}\lesssim(L/R)^2\chi_R\)。耗尽低温度参数的自由盒只增加其方差。因此上下两种普通 Ising 的相对方差差至多 \(C_f[R/L+\delta(L/R)^2\chi_R]\)。取 \(L/R\asymp(\delta\chi_R)^{-1/3}\)。[六面反射方差控制，QB6–QB10](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [滑动尺度红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3)
 
 最后对两份普通 Ising 用未归一化负四阶的增键单调性，其四阶矩差至多为两份方差平方差的三倍。混合模型的二阶矩与四阶矩均在对应上下端之间，在下端方差至少为 \(V_I/2\) 时归一即可得 (8)。特别 \(j_R R\to0\) 是充分条件，允许按实际 \(\chi_R\) 放宽为 \(j_R\sqrt{\chi_R}\to0\)。这个定量率针对已标出的相变无序侧比较轨道，其原版目标始终是精确 \(\beta_I\)。在混合模型自身的 \(K_c(j)\) 处，(6) 仍给 \(\beta_I\pm O(j^2)\) 的双侧夹逼。此时相同的矩比较用到两侧原 Ising 的方差差，(8) 的单侧证明没有给其有序侧的速率。[CJN 的四阶单调性](https://arxiv.org/html/2611.09151v1) · [原最近邻 Ising 的临界连续性](https://arxiv.org/abs/1311.1937)
 

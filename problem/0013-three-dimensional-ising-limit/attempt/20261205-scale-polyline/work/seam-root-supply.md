@@ -23,18 +23,18 @@
  EZ^2\le C\left[1+\frac{J_{Cr}+B_{C'L}-B_{c'r}}{J_L}\right]
        \le C'(1+j).                                                     \tag{2}
 \]
-第二式来自记录包络，每个二幂距离壳至多贡献常数。先把同盒的一根磁腿积分再平方，避免在小于 \(r\) 的尺度支付整段泡图。[增广共同标记的外壳二矩](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/annular-contact-density.md)
+第二式来自记录包络，每个二幂距离壳至多贡献常数。先把同盒的一根磁腿积分再平方，避免在小于 \(r\) 的尺度支付整段泡图。[增广共同标记的外壳二矩](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/annular-contact-density.md)
 
 在 \(D^-\) 只留下距自身 \(S_i\) 至多 \(r/8\) 的标记，记为 \(\nu_i\)。在宽窗 \(f\) 的有源加真空试验中，已有带标估计将 \(W\) 内被舍去的 \(\mu_i\) 总质量期望上盖为 \(C[d_L q(c r)/h_L]^{1/3}\)。由于两分离端窗的未归一正权受 \(f\) 的端权上盖，且两种磁归一可比，这项上盖也适用于此处每一色的原端窗。对侧独立，并有 \(E\mu_{3-i}(D^-)\le C\delta^3\)。因此把 \(Z\) 中的两份 \(\mu\) 换成 \(\nu\) 以后，**一阶矩**的总损失至多
 \[
               C[d_L q(c r)/h_L]^{1/3}
               \le C' d_L^{1/3}\delta^{-1/2}.
 \]
-取 \(C_0\) 足够大，剩余期望有固定正下界。二阶矩仍由 (2) 上盖，故 Cauchy–Schwarz 给 (1)。每组保留标记对应的本色站真在 \(D\) 中，故得到的是本色访问事件。两枚本色根本身是否相交只看两份原有源电流，其相交蕴含真实四端全通。用宽窗四点和原二点归一比较，上盖是 \(C d_L\)。[标记到本色根的距离，式 (9)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/annular-contact-density.md#全格双真空的镜面费用与本色根的足迹)
+取 \(C_0\) 足够大，剩余期望有固定正下界。二阶矩仍由 (2) 上盖，故 Cauchy–Schwarz 给 (1)。每组保留标记对应的本色站真在 \(D\) 中，故得到的是本色访问事件。两枚本色根本身是否相交只看两份原有源电流，其相交蕴含真实四端全通。用宽窗四点和原二点归一比较，上盖是 \(C d_L\)。[标记到本色根的距离，式 (9)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/annular-contact-density.md#全格双真空的镜面费用与本色根的足迹)
 
 不将 (2) 的泡图改成对数时，(1) 的右端可保留为 \(c[1+(J_{Cr}+B_{C'L}-B_{c'r})/J_L]^{-1}\)，条件只须 \(d_Lq(c r)/h_L\) 足够小。这给振荡幅度保留了实际的慢因子。
 
-(1) 的共同到达还可要求落在两色各自按固定查键次序行走的有序奇边骨架 \(\Gamma_i\) 上。带标估计对 \(\operatorname{dist}(x,\Gamma_i)>r/8\) 给出相同上界，把 \(q(c r)\) 的尺度减一格即可。它来自在首碰以前保留真实奇边查询前缀，以及恢复骨架邻域中的真空键，未使用单质量切核。故同样删标后，每道原骨架在 \(D\) 中有一次真实访问，可以读其首次入胞，并保留到两端的有序子路。要求两枚更大的整数根仍不交，仍只扣 \(C d_L\)。[有序骨架的带标估计，式 (6) 及其推导](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/yukawa-bare-root-box.md#把一次增广访问送到有序奇边骨架)
+(1) 的共同到达还可要求落在两色各自按固定查键次序行走的有序奇边骨架 \(\Gamma_i\) 上。带标估计对 \(\operatorname{dist}(x,\Gamma_i)>r/8\) 给出相同上界，把 \(q(c r)\) 的尺度减一格即可。它来自在首碰以前保留真实奇边查询前缀，以及恢复骨架邻域中的真空键，未使用单质量切核。故同样删标后，每道原骨架在 \(D\) 中有一次真实访问，可以读其首次入胞，并保留到两端的有序子路。要求两枚更大的整数根仍不交，仍只扣 \(C d_L\)。[有序骨架的带标估计，式 (6) 及其推导](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/yukawa-bare-root-box.md#把一次增广访问送到有序奇边骨架)
 
 ## 一段增长的细化区间
 
@@ -52,12 +52,12 @@
  \le C\iint_{x,y\in W:\,|x-y|_\infty\le C\delta}K(x-y)^2\,dx\,dy
  =:\omega(\delta)\ \longrightarrow0 .
 \]
-后一式只用了同一父盒的细胞对。逐档取 \(L\) 足够大，可使删标损失趋零且上述二矩上盖只损失固定因子。以固定正概率，总保留量至少为一个常数，同时各父盒贡献的平方和至多 \(C'\omega(\delta)\)。Cauchy–Schwarz 给至少 \(c/\omega(\delta)\) 个不同父盒，每个都含两条实际奇骨架共同进入的某一枚细盒。用固定种网格颜色可取互隔的固定份额，扣掉 \(O(d_L)\) 后两枚本色根还可保持分离。例如若 \(K(x-y)\le C|x-y|^{-p}\)，\(p<3/2\)，则父盒数至少为 \(c\delta^{-(3-2p)}\)。平方可积是此处额外前提，一般 \(3/2\) 分支仍使用 (1)。[单质量切核下的两层共同盒](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/yukawa-bare-root-box.md)
+后一式只用了同一父盒的细胞对。逐档取 \(L\) 足够大，可使删标损失趋零且上述二矩上盖只损失固定因子。以固定正概率，总保留量至少为一个常数，同时各父盒贡献的平方和至多 \(C'\omega(\delta)\)。Cauchy–Schwarz 给至少 \(c/\omega(\delta)\) 个不同父盒，每个都含两条实际奇骨架共同进入的某一枚细盒。用固定种网格颜色可取互隔的固定份额，扣掉 \(O(d_L)\) 后两枚本色根还可保持分离。例如若 \(K(x-y)\le C|x-y|^{-p}\)，\(p<3/2\)，则父盒数至少为 \(c\delta^{-(3-2p)}\)。平方可积是此处额外前提，一般 \(3/2\) 分支仍使用 (1)。[单质量切核下的两层共同盒](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/yukawa-bare-root-box.md)
 
 ## 若下一段从两枚已知近端重新抽原电流
 
 还有一种不需切核假设的常数概率，适用于新端对自身。取旧融合定理的无界尺度列和其固定比例自由盒。确定两枚内区端 \(a,b\) 满足 \(|a-b|\le L^\theta\)，其中 \(0<\theta<1\) 固定。远端都来自同一枚支撑距它们至少 \(cL\) 的原窗 \(F\)。从 \(a,b\) 分别按对应的原二点乘 \(F\) 独立取远端，再抽两份相应的本色电流。在原自由盒内，**两条有源奇边分量直接共站**的概率至少为 \(c_F(1-\theta^{1/4})\)，对准许的近端一致。
 
-确实，对确定的远端 \(c,d\)，写 \(k=-\kappa(\sigma_a,\sigma_b,\sigma_c,\sigma_d)\)，每种配对记其二点积为 \(P_\pi\)，本色奇接触率为 \(p_{\pi,o}\)。旧三配对注入给 \(\sum_\pi P_\pi p_{\pi,o}\ge k\)。短短配对 \(ab\mid cd\) 自身至多贡献 \(k/2\)，因为其本色奇接触蕴含该配对总图全通，后者的未归一质量恰为 \(k/2\)。故两个长配对的本色奇接触质量之和至少为 \(k/2\)。旧自由盒融合下界把 \(k\) 下盖于 \(c(1-\theta^{1/4})(P_{ac\mid bd}+P_{ad\mid bc})\)。现在按相同的 \(F(c)F(d)\) 积分，交换 \(c,d\) 使两项的接触质量相等、两项的配对归一也相等，得到所称概率。近端相同时第一次共站已发生。远端重合的项也直接共站；亦可先分开这部分后应用三配对注入。[三配对的本色接触权](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/tetrahedron-contact.md) · [有限自由盒中的近端融合](interior-transfer.md#在盒内计算重复相遇)
+确实，对确定的远端 \(c,d\)，写 \(k=-\kappa(\sigma_a,\sigma_b,\sigma_c,\sigma_d)\)，每种配对记其二点积为 \(P_\pi\)，本色奇接触率为 \(p_{\pi,o}\)。旧三配对注入给 \(\sum_\pi P_\pi p_{\pi,o}\ge k\)。短短配对 \(ab\mid cd\) 自身至多贡献 \(k/2\)，因为其本色奇接触蕴含该配对总图全通，后者的未归一质量恰为 \(k/2\)。故两个长配对的本色奇接触质量之和至少为 \(k/2\)。旧自由盒融合下界把 \(k\) 下盖于 \(c(1-\theta^{1/4})(P_{ac\mid bd}+P_{ad\mid bc})\)。现在按相同的 \(F(c)F(d)\) 积分，交换 \(c,d\) 使两项的接触质量相等、两项的配对归一也相等，得到所称概率。近端相同时第一次共站已发生。远端重合的项也直接共站；亦可先分开这部分后应用三配对注入。[三配对的本色接触权](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/tetrahedron-contact.md) · [有限自由盒中的近端融合](interior-transfer.md#在盒内计算重复相遇)
 
 这个结论容许近端位置依上层报告选定，因为下界对位置一致。随后两条腿须从这些端在所指原图中独立抽取。若实际路径已揭去一批边，继续在相应余图的条件分布下走，尚须比较该余图与这里的原图磁腿。融合尺度列也未与 (1) 的记录尺度作统一选择。

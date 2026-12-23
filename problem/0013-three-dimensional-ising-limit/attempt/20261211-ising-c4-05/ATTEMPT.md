@@ -30,7 +30,7 @@
 
 此批依赖第二批，仍为有条件的候选推导。各篇统一使用零层硬钉正，第一层保留未钉自旋，额外钉扎只作用于指定的点。
 
-* [全正壁 (1)–(5)](positive.md) 得到全正壁上单次侧顶振幅 $a_x^+(R)\asymp g_n(n/R)^3$，高度 $n\le R$。该量乘 $g_n$ 与真实底面下同一振幅的平方均值可比。还用旧稿[两次正壁位移](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-wall-displacement.md)的整层求和。
+* [全正壁 (1)–(5)](positive.md) 得到全正壁上单次侧顶振幅 $a_x^+(R)\asymp g_n(n/R)^3$，高度 $n\le R$。该量乘 $g_n$ 与真实底面下同一振幅的平方均值可比。还用旧稿[两次正壁位移](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-wall-displacement.md)的整层求和。
 * [全记录相对影响 (1)–(3)](oscillation.md) 在固定有号底面下用清洁内点协方差归一，给出所有图样的相对密度界。全正壁及继续在第一层加正场时有三次幂。
 * [局部升高 (1)–(7)](shift.md) 允许任意第一层钉正子集。加一站在远处的影响相对一枚标准壁站有局域系数 $c_i(B)$，只看 $K$ 邻域的误差 $O(K^{-1})$。此系数给平面有限片的次模容量，整壁升高的系数仅依赖原模型。尚未比较宏观比例上的不同形状极限。
 

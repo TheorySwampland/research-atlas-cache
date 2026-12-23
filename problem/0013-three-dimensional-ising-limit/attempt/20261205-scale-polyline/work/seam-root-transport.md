@@ -9,7 +9,7 @@
  \mu_J^{ab}(R)=\left(\prod_{e\in R}t_e\right)
                   \frac{Z_J(V\setminus S)}{Z_J(V)}.                 \tag{1}
 \]
-这是冻结 \(R\) 的全部正奇边后的余图求和，所有未冻结的偶图可任取。将端点及窗权 \(f(a)g(b)\) 一同记入报告，得测度 \(\mu^{fg}_J\)，总质量为 \(G_J(f,g)\)。两窗取分离支撑。两份独立测度的乘积对两根相交事件的质量，是原负四点 \(K_J\) 的一项正贡献，至多为 \(K_J/2\)。允许三种配对后，由已有三配对注入，其相交质量之和在 \(K_J\) 与 \(3K_J/2\) 之间。这些都是同一图上原四窗的量。[随机电流换源](https://arxiv.org/abs/1912.07973) · [三配对的奇分量比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/tetrahedron-contact.md)
+这是冻结 \(R\) 的全部正奇边后的余图求和，所有未冻结的偶图可任取。将端点及窗权 \(f(a)g(b)\) 一同记入报告，得测度 \(\mu^{fg}_J\)，总质量为 \(G_J(f,g)\)。两窗取分离支撑。两份独立测度的乘积对两根相交事件的质量，是原负四点 \(K_J\) 的一项正贡献，至多为 \(K_J/2\)。允许三种配对后，由已有三配对注入，其相交质量之和在 \(K_J\) 与 \(3K_J/2\) 之间。这些都是同一图上原四窗的量。[随机电流换源](https://arxiv.org/abs/1912.07973) · [三配对的奇分量比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/tetrahedron-contact.md)
 
 先只增强 \(H\) 的一些键，得到 \(Q\)。一份旧根 \(R\) 至少保留原权乘
 \[

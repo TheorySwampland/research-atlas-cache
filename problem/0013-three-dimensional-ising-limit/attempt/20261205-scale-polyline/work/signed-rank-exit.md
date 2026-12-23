@@ -20,7 +20,7 @@
  X=\sum_t P(t)Q(t),\quad M=\sum_t\min(P(t),Q(t))^2,\quad
  A=\sum_tP(t)^2,\quad B=\sum_tQ(t)^2 .
 \]
-\(X\) 是原四色符号公式的正读数。原律下 \(K=-\kappa_4=4EX\)。开新键时，几个旧标签可能合并，每一侧的磁量在合并后的标签上相加。因此 \(X,M,A,B\) 皆随开边增加。两侧共无一个可用出口时 \(M=X=0\)，只要有一个共同标签就都有正质量。[原四色卷积公式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/four-color-charge.md)
+\(X\) 是原四色符号公式的正读数。原律下 \(K=-\kappa_4=4EX\)。开新键时，几个旧标签可能合并，每一侧的磁量在合并后的标签上相加。因此 \(X,M,A,B\) 皆随开边增加。两侧共无一个可用出口时 \(M=X=0\)，只要有一个共同标签就都有正质量。[原四色卷积公式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/four-color-charge.md)
 
 在窗是同一形状的平移时，\(V=\langle M_i^2\rangle_I\) 对各窗相同，公式中 \(M_i\) 指原窗磁化。记原参考 \(D_I=E_I(A+B)/2\)。**任意尺度**都有
 \[

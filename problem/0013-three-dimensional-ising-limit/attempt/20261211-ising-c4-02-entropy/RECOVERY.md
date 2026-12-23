@@ -46,7 +46,7 @@
 
 ## 02:28 PST 补充
 
-最新首读[光线无原子与盘的强导数](ATTEMPT.md#光线无原子与盘的强导数)。[原子排除总表](infinite/atom.md)及[逐纤维与翻号](infinite/scope.md)为新候选，接口异议及接受项在[交流页](FORUM.md)。保留每个实际切线与全物理扇区的上游条件，勿误说已给同号异点小距离幂。新有[跨切线振荡](front/decay.md)和[任意阶消去](front/laurent.md#任意阶的实差与强收敛)，[模生成元强导数](front/power.md)只在规定推进磨光族上。盘内外夹角判据仍有效。按 Owner 指令惰性复核，通用检索另见 [Topic 结果](../../../../../Topic/three-dimensional-ising/result/README.md)。
+最新首读[光线无原子与盘的强导数](ATTEMPT.md#光线无原子与盘的强导数)。[原子排除总表](infinite/atom.md)及[逐纤维与翻号](infinite/scope.md)为新候选，接口异议及接受项在[交流页](FORUM.md)。保留每个实际切线与全物理扇区的上游条件，勿误说已给同号异点小距离幂。新有[跨切线振荡](front/decay.md)和[任意阶消去](front/laurent.md#任意阶的实差与强收敛)，[模生成元强导数](front/power.md)只在规定推进磨光族上。盘内外夹角判据仍有效。按 Owner 指令惰性复核，通用检索另见 [Topic 结果](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)。
 
 ## 03:14 PST 补充
 

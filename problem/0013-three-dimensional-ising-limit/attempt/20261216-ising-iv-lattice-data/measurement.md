@@ -67,7 +67,7 @@ $$
 
 这个比值只需一次磁点间距和两种四自旋测量。它是 $\Delta_\sigma,C_T$ 的函数，不增加独立数据。若磁点对展开中用的是 $T$ 而非 $\widehat{T}$，投影系数为 $-3\Delta_\sigma/(8\pi C_T)$，见 [磁点对恢复](../20261216-stress-observable/fusion.md#磁点对)。
 
-[axis]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Magnetic.lean#L83
-[dimension]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean#L61
+[axis]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Magnetic.lean#L83
+[dimension]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean#L61
 [stress]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Challenge.lean#L21
 [normal]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Normalization.lean#L19

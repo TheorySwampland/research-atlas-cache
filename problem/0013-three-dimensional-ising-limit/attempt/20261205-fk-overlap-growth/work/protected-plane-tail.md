@@ -28,7 +28,7 @@
           G_C(v,z)\ge c\,G_C(v,F)\quad(z\in B),\qquad
           G_C(v,B)\le C\,G_C(v,F).                                    \tag{2}
 \]
-确实，对 \(v,z\) 间的源加真空使用 \(F\) 中的中间访问。令 \(\tau=G_C(v,F)\)。单访未归一和至少为 \(ch_R\tau\)；两访未归一平方和至多 \(C h_R^2\tau\)，用到端窗 \(F\) 内的加权行和上盖以及 \(F\) 至 \(z\) 的磁腿上盖。Cauchy–Schwarz 得第一式。交换 \(F,B\) 后在 \(F\) 上积分得第二式。这个比较只在远端内区使用原键，完全保留 \(v\) 到该内区的真实磁归一。[首抵平面后的中间访问比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/first-plane-magnetic-mass.md#从干净的前半空间支付磁腿)
+确实，对 \(v,z\) 间的源加真空使用 \(F\) 中的中间访问。令 \(\tau=G_C(v,F)\)。单访未归一和至少为 \(ch_R\tau\)；两访未归一平方和至多 \(C h_R^2\tau\)，用到端窗 \(F\) 内的加权行和上盖以及 \(F\) 至 \(z\) 的磁腿上盖。Cauchy–Schwarz 得第一式。交换 \(F,B\) 后在 \(F\) 上积分得第二式。这个比较只在远端内区使用原键，完全保留 \(v\) 到该内区的真实磁归一。[首抵平面后的中间访问比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/first-plane-magnetic-mass.md#从干净的前半空间支付磁腿)
 
 给定停车报告，设 \(\tau_i=G_C(x_i,F)\)。对任意两色 \(i,j\) 都有
 \[
@@ -36,6 +36,6 @@
        \ge c\,\frac{R^3 h_R^2}{b_R},\qquad
         u_{ij}(C)\ge c'\frac{R^3 h_R^2}{b_R}.                         \tag{3}
 \]
-这两个下界逐份报告成立。为证，在 \(B\) 各站记 \(a_z=G_C(x_i,z)/\tau_i,\ b_z=G_C(x_j,z)/\tau_j\)。两者均由 (2) 的正常数下盖。对预定的两枚实际远端 \(y,y'\) 使用原有限图的四源换色，测试权取 \(w_z=(a_zb_z)^{-1}\) 于 \(B\)，外面取零。四腿一次访问和至少 \(c |B|\tau_i\tau_j h_R^2\)，这里 \(|B|\) 是站数。任一配对的两访平方费用至多 \(C|B|\tau_i\tau_j h_R^2 b_R\)：展开两站 \(z,z'\) 的各项，每条近端腿只出现一次；无论两腿分放或同放，乘 \(w_z w_{z'}\) 后只余由 (2) 上盖的倒数因子。两条远端腿各至多 \(C h_R\)，中间的平方二点逐站行和至多 \(b_R\)。四源不等式遂给第一式所需的逐远端下界，再对 \(y,y'\) 按原窗权求和即可。端点重复可直接用重复自旋恒等式。第二式用同一未揭远窗的三配对本色注入。这里用的始终是原停车后的 \(C\)，足以在其中独立再抽两份真正的本色续流。[确定端四源换色 (14)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [共同远窗的本色注入 (2)](../../20261205-scale-polyline/work/seam-stopped-fusion.md#两条尾部可以使用同一张图)
+这两个下界逐份报告成立。为证，在 \(B\) 各站记 \(a_z=G_C(x_i,z)/\tau_i,\ b_z=G_C(x_j,z)/\tau_j\)。两者均由 (2) 的正常数下盖。对预定的两枚实际远端 \(y,y'\) 使用原有限图的四源换色，测试权取 \(w_z=(a_zb_z)^{-1}\) 于 \(B\)，外面取零。四腿一次访问和至少 \(c |B|\tau_i\tau_j h_R^2\)，这里 \(|B|\) 是站数。任一配对的两访平方费用至多 \(C|B|\tau_i\tau_j h_R^2 b_R\)：展开两站 \(z,z'\) 的各项，每条近端腿只出现一次；无论两腿分放或同放，乘 \(w_z w_{z'}\) 后只余由 (2) 上盖的倒数因子。两条远端腿各至多 \(C h_R\)，中间的平方二点逐站行和至多 \(b_R\)。四源不等式遂给第一式所需的逐远端下界，再对 \(y,y'\) 按原窗权求和即可。端点重复可直接用重复自旋恒等式。第二式用同一未揭远窗的三配对本色注入。这里用的始终是原停车后的 \(C\)，足以在其中独立再抽两份真正的本色续流。[确定端四源换色 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md) · [共同远窗的本色注入 (2)](../../20261205-scale-polyline/work/seam-stopped-fusion.md#两条尾部可以使用同一张图)
 
 可用尺度上 \(R^3 h_R^2/b_R\ge c/\log R\)。因此已有一个真实余图的逐对融合费用。代进 (1) 得到 \(1-\exp[-ck R^3h_R^2/b_R]\le Ck^2d\)，它仍容许 \(d\) 按逆对数趋零。右半盒给出的保护和共同远窗解决了对前缀磁腿绝对大小的依赖，近入口本身能增加多少融合，需要再估计。

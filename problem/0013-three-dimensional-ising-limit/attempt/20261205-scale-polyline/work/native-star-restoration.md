@@ -21,7 +21,7 @@
 \]
 确实取定 \(\eta\) 和 FK 分量后，\(\sigma_x\sigma_y-\tau_x\tau_y=2\sigma_{C_x}\sigma_{C_y}\) 在所选端对上成立，而这两个分量不同。乘上星自旋因子再取独立号的均值，正好留下两个双曲正切。这一消元保留多个格门已落到同一个分量的实际耦合和。
 
-在这些不同的分量上，两个端都得到至少一枚独立门键的概率为 \((1-e^{-2j_{C_x}})(1-e^{-2j_{C_y}})\)。半数这个单门因子下盖 \(\tanh j\)，整个因子上盖 \(\tanh j\)。又 \(1\le W\le K_0\)。设 \(p_{\ne}\) 为异号双臂在底图及独立门币下的概率，(2) 因而介于 \(p_{\ne}/(2K_0)\) 和 \(2K_0 p_{\ne}\) 之间。单色不交路径的比较给 \(L_{J,v}(x,y)/2\le p_{\ne}\le L_{J,v}(x,y)\)。对端点积分即证 (1)。旧的单站求和也给邻点对的热协方差准则，这里的 (1) 可以直接计同一份图内有绕路的两条腿。[邻点对的物理删站响应](../../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-neighbor-pair-response-budget.md)
+在这些不同的分量上，两个端都得到至少一枚独立门键的概率为 \((1-e^{-2j_{C_x}})(1-e^{-2j_{C_y}})\)。半数这个单门因子下盖 \(\tanh j\)，整个因子上盖 \(\tanh j\)。又 \(1\le W\le K_0\)。设 \(p_{\ne}\) 为异号双臂在底图及独立门币下的概率，(2) 因而介于 \(p_{\ne}/(2K_0)\) 和 \(2K_0 p_{\ne}\) 之间。单色不交路径的比较给 \(L_{J,v}(x,y)/2\le p_{\ne}\le L_{J,v}(x,y)\)。对端点积分即证 (1)。旧的单站求和也给邻点对的热协方差准则，这里的 (1) 可以直接计同一份图内有绕路的两条腿。[邻点对的物理删站响应](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/critical-neighbor-pair-response-budget.md)
 
 ## 普通两点乘积已由同一份图支付
 

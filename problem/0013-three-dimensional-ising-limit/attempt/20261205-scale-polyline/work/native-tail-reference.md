@@ -49,7 +49,7 @@
  -\kappa_{4,F}(hY+X_i)
  \ \le\ \big(hd^{1/4}+[-\kappa_{4,F}(X_i)]^{1/4}\big)^4=O_A(1).
 \]
-窗的原方差一致有界，故其负四阶也一致有界。对 \(\psi(1)\) 用上段 Lee–Yang 下盖，对 \(\psi(0)\) 用二次上盖，得到 \(\psi(1)-\psi(0)\ge hc_i+\operatorname{Var}_F(X_i)/2-O_A(1)\)，即证 (3)。在 \(hY+sX_i\) 的任意实外场下，\(\psi''(s)\le\operatorname{Var}_F(X_i)\)。因此在 \(E_h\) 下中心化后的各窗有尺度一致的次高斯矩界。[Ding–Song–Sun 的任意场协方差比较](https://arxiv.org/abs/2107.09243) · [原铁磁负四阶的四槽 Hölder 界 (3)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/first-order-current-diagonal.md)
+窗的原方差一致有界，故其负四阶也一致有界。对 \(\psi(1)\) 用上段 Lee–Yang 下盖，对 \(\psi(0)\) 用二次上盖，得到 \(\psi(1)-\psi(0)\ge hc_i+\operatorname{Var}_F(X_i)/2-O_A(1)\)，即证 (3)。在 \(hY+sX_i\) 的任意实外场下，\(\psi''(s)\le\operatorname{Var}_F(X_i)\)。因此在 \(E_h\) 下中心化后的各窗有尺度一致的次高斯矩界。[Ding–Song–Sun 的任意场协方差比较](https://arxiv.org/abs/2107.09243) · [原铁磁负四阶的四槽 Hölder 界 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/first-order-current-diagonal.md)
 
 ## 同四窗的回传差额
 

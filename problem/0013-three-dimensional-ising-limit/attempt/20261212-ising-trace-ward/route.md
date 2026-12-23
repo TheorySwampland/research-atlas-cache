@@ -17,7 +17,7 @@ $$
 $$
 两端可独立移送，故只换第一端时，第二端可以是 $J_\ell(Ne_3)$，$\ell\ge1$ 任意，指数换为 $h$。未给宏观 $h$ 一致的幂律。$J_h$ 在两道斜镜下均奇，属于剪切方向，此式未估计应力迹。
 
-[同题双站镜稿](../20261211-scale-rigidity/mirror/quadrant.md)和[正方向传递稿](../20261211-scale-rigidity/mirror/passage.md)取 research-atlas-cache `b8d83b33f4809c688537f959d43532a056f2f430`。斜镜见 ising-model-cache `a25e2032d83be956f9afb9f43955ea91b687bb3e` 的[剪切响应 (1)–(3)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/shear-magnetic-return.md)。后者已给 $J_{\rm nn}$ 与 $J_1$ 两端自配对的比较。此处用零一边变量保留切口宇称，推广至任意固定 $h$ 及任意外部单项式，无需尺度传递假设。
+[同题双站镜稿](../20261211-scale-rigidity/mirror/quadrant.md)和[正方向传递稿](../20261211-scale-rigidity/mirror/passage.md)取 research-atlas-cache `b8d83b33f4809c688537f959d43532a056f2f430`。斜镜见 ising-model-cache `a25e2032d83be956f9afb9f43955ea91b687bb3e` 的[剪切响应 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/shear-magnetic-return.md)。后者已给 $J_{\rm nn}$ 与 $J_1$ 两端自配对的比较。此处用零一边变量保留切口宇称，推广至任意固定 $h$ 及任意外部单项式，无需尺度传递假设。
 
 ## 斜镜与符号
 

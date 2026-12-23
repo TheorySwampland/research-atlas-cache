@@ -67,7 +67,7 @@
 * 完整振幅模型每站只有一个被六条边共享的 \(r_i\)，先验为单位半正态。全格同时用 \(z r_i r_j s_i s_j\)，另调符号的最近邻、面对角和轴向两步耦合。选 \(z=1/12\)，即满强度 \(1/6\) 的一半。振幅用截断正态条件抽样，符号用允许有号耦合的簇翻转。裸参考先验取弱四次先验的高斯极限。这些修改版匹配同体积的原格局部二点总和，未另行识别它们各自的无限体积临界点。
 * 重叠星模型每站打开所有可用的三邻点组合，体内有 20 个。每项的 Gibbs 系数是 \(h\)。当原链与新律的重加权重叠很小时，在新律中直接模拟含四体键的簇更新，再以小的二体参数修正匹配基准。直接模拟的各链与原模型链使用独立种子，对两边同时删链，因而差值区间包含目标二点本身的统计误差。
 
-编译时使用 Apple clang 21。共享的 [FK 工具](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work/fk.hpp) 的 Git blob 为 \(\mathtt{454713e5999f0ab484c1d97865aafd2954fc030d}\)。以下命令从本尝试目录运行。
+编译时使用 Apple clang 21。共享的 [FK 工具](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-current-numerics/work/fk.hpp) 的 Git blob 为 \(\mathtt{454713e5999f0ab484c1d97865aafd2954fc030d}\)。以下命令从本尝试目录运行。
 
 ~~~sh
 FK_INCLUDE=/Users/Reiko/Project/Research/Topic/ising-model-cache/research/critical-3d-ising-current-numerics/work

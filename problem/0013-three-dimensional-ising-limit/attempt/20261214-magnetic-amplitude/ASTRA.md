@@ -6,7 +6,7 @@ Owner 要攻的是三维临界最近邻零场 Ising **原格振幅**。Lacia 本
 
 1. [题面](../../problem.md)及 [Comparator 的伸缩和共形部分](../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean) 中的 exists_power_normalization。以接手时的版本为准。与二维的区别在[给 Owner 的讨论](../../../../../research-discussion/topic/ising-scaling-limit/normalization.zh.tex)。
 2. [C 的上一棒](../20261214-absolute-magnetization/work/result.md)与[闭合位置](../20261214-absolute-magnetization/work/closure.md)。本轮可以暂取 C 与同一端的共形提升为输入，另有独立的 Lean 工作。两条线都不可按形式核验完成使用。若沿几何链追溯，留意[后出的端点修正](../20261215-unique-cft/work/fillet.md)。
-3. [本次入口](ATTEMPT.md)最前两节、[振幅极限 (1)–(9)](work/limit.md)和[原格判据 (5)](work/logarithm.md)。若只想攻一个结论，直接跳到下段。旧结果总索引在[同题汇总](../../../../../Topic/three-dimensional-ising/result/README.md)。另起研究时按仓库约定在同题新开自己的尝试目录，本目录可作只读参考。
+3. [本次入口](ATTEMPT.md)最前两节、[振幅极限 (1)–(9)](work/limit.md)和[原格判据 (5)](work/logarithm.md)。若只想攻一个结论，直接跳到下段。旧结果总索引在[同题汇总](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)。另起研究时按仓库约定在同题新开自己的尝试目录，本目录可作只读参考。
 
 ## 只差一个常数的上下界
 

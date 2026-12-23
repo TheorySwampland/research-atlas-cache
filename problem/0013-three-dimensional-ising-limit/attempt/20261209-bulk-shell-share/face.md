@@ -47,7 +47,7 @@ $$
              t^{2j}l^{\mathsf T}(K_+K_-)^j v .                      \tag{F5}
 $$
 
-镜像几何中两核相同。在 $t\|K_\pm\|_{2\to2}\le1-\delta$ 的窗口，$j\ge m$ 的这份路径上盖有几何尾。对于全强度缝，若自由半空间面行和有限，置 $h(z)$ 为去掉对角的无限自由面核，已有真实缝自避阈值 $t^2[(\sum h)^2-\sum h^2]\ge1$。原单盒核本身不足以给 (F5) 一致收缩。(F4) 在这一情形仍然有限。例如全高斯时 $\|H\|_{2\to2}\le R^{1/2+o(1)}$，由 $G_c(z)\le(1+|z|)^{-3/2+o(1)}$ 在二维面上求和。[真实缝的自避阈值](../../../../../Topic/ising-model-cache/research/critical-3d-ising-free-tangent/work/physical-seam-magnetic-mode.md) · [四步排除的进一步改进 (6)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-free-tangent/work/intermediate-seam-response.md) · [强接触与共享边的计价](../20261206-retained-cluster-growth/work/heavy-network.md)
+镜像几何中两核相同。在 $t\|K_\pm\|_{2\to2}\le1-\delta$ 的窗口，$j\ge m$ 的这份路径上盖有几何尾。对于全强度缝，若自由半空间面行和有限，置 $h(z)$ 为去掉对角的无限自由面核，已有真实缝自避阈值 $t^2[(\sum h)^2-\sum h^2]\ge1$。原单盒核本身不足以给 (F5) 一致收缩。(F4) 在这一情形仍然有限。例如全高斯时 $\|H\|_{2\to2}\le R^{1/2+o(1)}$，由 $G_c(z)\le(1+|z|)^{-3/2+o(1)}$ 在二维面上求和。[真实缝的自避阈值](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-free-tangent/work/physical-seam-magnetic-mode.md) · [四步排除的进一步改进 (6)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-free-tangent/work/intermediate-seam-response.md) · [强接触与共享边的计价](../20261206-retained-cluster-growth/work/heavy-network.md)
 
 ## 两排面站能传多少
 

@@ -93,7 +93,7 @@ Here identification removes the factor \(i\) in a real \((1,1)\)-form. For clari
  -\partial_q\partial_{\bar i}g_{i\bar p}.
 \]
 For the second term differentiate \(\log\det g\). For the third and fourth differentiate the balance identity \(g^{i\bar j}\partial_i g_{q\bar j}=\frac12\partial_q\log\det g+\partial_q\log|\Omega_{123}|\) and its conjugate before evaluating at \(g=I_d\). The mixed derivative of \(\log|\Omega_{123}|\) is zero. After adding the Chern contraction the second derivatives cancel and the remaining sum is
-\(\sum_{i,k}(\partial_i g_{q\bar k}-\partial_q g_{i\bar k})\overline{(\partial_i g_{p\bar k}-\partial_p g_{i\bar k})}\). This gives (5), also used in [the earlier flat argument](../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/global-compactness.md).
+\(\sum_{i,k}(\partial_i g_{q\bar k}-\partial_q g_{i\bar k})\overline{(\partial_i g_{p\bar k}-\partial_p g_{i\bar k})}\). This gives (5), also used in [the earlier flat argument](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/global-compactness.md).
 
 Subtract (5) at the two metrics. Since \(R_*\) is bounded and \(B_g\) is algebraic and quadratic in \(d\omega\),
 \[

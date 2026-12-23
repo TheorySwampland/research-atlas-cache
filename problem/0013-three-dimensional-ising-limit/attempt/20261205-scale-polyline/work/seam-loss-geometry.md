@@ -40,7 +40,7 @@
        \ge \frac{(\sum_{z\in T}w_z\pi_z)^2}
                     {\sum_{z,z'\in T} w_z w_{z'}\pi_{zz'}} .         \tag{5}
 \]
-因为原图一旦有一枚这种割点落入 \(T\)，余下的开边中已不可能有绕路；再对割点命中数作二矩估计。可以对每份实际 \(C\) 选择 \(w\) 并取上确界。相同分量在 \(C\) 的多个站上同时失去若干支路时，(1) 还收下单站均非割点的共同切断。现有的原整数电流单单位桥在加其余开键后可能已有旁路，它本身不能代作 (5) 的 FK 割点。[真实整数桥的删边强度积分](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/magnetic-component-deletion.md)
+因为原图一旦有一枚这种割点落入 \(T\)，余下的开边中已不可能有绕路；再对割点命中数作二矩估计。可以对每份实际 \(C\) 选择 \(w\) 并取上确界。相同分量在 \(C\) 的多个站上同时失去若干支路时，(1) 还收下单站均非割点的共同切断。现有的原整数电流单单位桥在加其余开键后可能已有旁路，它本身不能代作 (5) 的 FK 割点。[真实整数桥的删边强度积分](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/magnetic-component-deletion.md)
 
 例如只删一条 \(e=uv\) 时，可直接区分这两种费用。固定不相同的普通磁端 \(a,b\)，在 \(D=H-e\) 的自由 FK 图中记 \(A=\{a\leftrightarrow b\}\)，\(U=\{u\leftrightarrow v\}\)。令 \(J\) 为 \(A\) 不成立、加 \(e\) 即使它成立的事件。记 \(t=\tanh J_e\)。精确展开一条铁磁键得
 \[
@@ -62,7 +62,7 @@
 \[
                       X(T)\le C\,\frac{h}{r}|N_r(T)|.                \tag{8}
 \]
-若骨架碰到 \(T\)，且至少一端在 \(N_r(T)\) 外，它在 \(N_r(T)\) 内必含至少 \(r\) 个不同格点。其期望占据数以上式 (7) 之和上盖，因为骨架包含在有源加真空的完整分量内。若两端都在 \(N_r(T)\)，第一端的原边缘概率逐站至多 \(f_xG_H(x,Y)/V\le C/L^3\)，故此项至多 \(C |N_r(T)|/L^3\)。本尺度上 \(1/L^3\le C h/r\)，可并入 (8)。同一点被两端选中时按后项收费。[有序骨架与四源首次相遇](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/first-backbone-meeting.md)
+若骨架碰到 \(T\)，且至少一端在 \(N_r(T)\) 外，它在 \(N_r(T)\) 内必含至少 \(r\) 个不同格点。其期望占据数以上式 (7) 之和上盖，因为骨架包含在有源加真空的完整分量内。若两端都在 \(N_r(T)\)，第一端的原边缘概率逐站至多 \(f_xG_H(x,Y)/V\le C/L^3\)，故此项至多 \(C |N_r(T)|/L^3\)。本尺度上 \(1/L^3\le C h/r\)，可并入 (8)。同一点被两端选中时按后项收费。[有序骨架与四源首次相遇](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/first-backbone-meeting.md)
 
 特别，若 \(T\) 落在有界条、总格长 \(O(L)\) 的线的 \(s\) 邻域中，\(1\le s\le L\)，每条线按步长 \(s\) 分段覆盖，给 \(|N_s(T)|\le C Ls^2\)。所以
 \[
@@ -90,7 +90,7 @@
 \[
  E_0[G_{H-C}(c,d)/G_H(c,d)\mid n^{ab}].
 \]
-先对 \(c,d\) 用原 \(YY\) 磁端权积分，再仅保留 \(S\)，其补数就是 \(r(S)=E[X(C)\mid S]\)。旧的单侧比较对每份 \(S\) 及固定 \(c,d\) 已给 \(H_{cd}(S)\le 1-(1-r_{cd}(S))^2\)。其证明在 \(H-S\) 内先抽 \(cd,0\) 分量 \(T'\)。写 \(\gamma=G_{H-S}(c,d)/G_H(c,d)\)，\(A\) 为分别在整图和 \(H-S\) 删除 \(T'\) 的无源配分比之比，\(B\le1\) 为 \(T'\) 至 \(S\) 各键正偶整数全空的概率因子。有 \(1-H_{cd}=\gamma E A^2\)、\(1-r_{cd}=\gamma E(AB)\)，Cauchy–Schwarz 即得逐报告的不等式。反向写 \(z_D\) 为去除全体 \(\cosh J_e\) 后的零源偶图高温配分和。各直接键的余弦因子消去，给 \(A/B=z_{H-S}z_{H-T'}/(z_H z_{H-S-T'})\le1\)。确实，\(\log z\) 在不同键强上的混合导数为非负能量协方差，且 \(z\) 随加键增加。两删集重叠的直接键已在分母整图中，仍给此方向。因此 \(A^2\le AB\)，即 \(r_{cd}\le H_{cd}\)。端点落在 \(S\) 或 \(\gamma=0\) 直接成立。以固定的红色磁端权积分，平方的 Jensen 不等式给 (11)。[固定端点的逐报告比较，式 (11)–(14)](../../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#2-fixed-endpoint-comparison-on-an-arbitrary-finite-graph)
+先对 \(c,d\) 用原 \(YY\) 磁端权积分，再仅保留 \(S\)，其补数就是 \(r(S)=E[X(C)\mid S]\)。旧的单侧比较对每份 \(S\) 及固定 \(c,d\) 已给 \(H_{cd}(S)\le 1-(1-r_{cd}(S))^2\)。其证明在 \(H-S\) 内先抽 \(cd,0\) 分量 \(T'\)。写 \(\gamma=G_{H-S}(c,d)/G_H(c,d)\)，\(A\) 为分别在整图和 \(H-S\) 删除 \(T'\) 的无源配分比之比，\(B\le1\) 为 \(T'\) 至 \(S\) 各键正偶整数全空的概率因子。有 \(1-H_{cd}=\gamma E A^2\)、\(1-r_{cd}=\gamma E(AB)\)，Cauchy–Schwarz 即得逐报告的不等式。反向写 \(z_D\) 为去除全体 \(\cosh J_e\) 后的零源偶图高温配分和。各直接键的余弦因子消去，给 \(A/B=z_{H-S}z_{H-T'}/(z_H z_{H-S-T'})\le1\)。确实，\(\log z\) 在不同键强上的混合导数为非负能量协方差，且 \(z\) 随加键增加。两删集重叠的直接键已在分母整图中，仍给此方向。因此 \(A^2\le AB\)，即 \(r_{cd}\le H_{cd}\)。端点落在 \(S\) 或 \(\gamma=0\) 直接成立。以固定的红色磁端权积分，平方的 Jensen 不等式给 (11)。[固定端点的逐报告比较，式 (11)–(14)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#2-fixed-endpoint-comparison-on-an-arbitrary-finite-graph)
 
 由 (11)，在“独立完整根真实碰到 \(S\)”的试验中，\(S\) 的边缘密度正比于 \(H(S)\)；在“第一次共有边重试受阻”的试验中，密度正比于 \(r(S)\)。两个已成功实验的**本色分量报告**逐份相对密度均介于 \(1/2\) 与 \(2\) 之间。若关心先后两枚独立完整根都实际碰到同一份 \(S\) 的条件率，则有 \(\rho\ge E H(S)^2/(4E H(S))\)。因而这份几何实验若给固定条件率，就能推出原场非高斯子列。
 
@@ -119,7 +119,7 @@
  \mathcal E_G(\lambda)\le C h\sum_{k=0}^{K}
                   2^{\alpha k}\sum_{B\text{ 于 }k} w_B^2.           \tag{15}
 \]
-以两点距离的二幂环分组，距离至多 \(L2^{-k}\) 者同处一个或相邻的有限多个该级盒，故该类点对荷至多 \(C\sum_B w_B^2\)。在相应环上用 \(q(c L2^{-k})\le C h2^{\alpha k}\) 即得。最末同点项用同一前缀界。于是例如在某份真实骨架报告上，能逐级分出 \(\sum_B w_B^2\le A\,2^{-(\alpha+\eta)k}\)，其中 \(A,\eta>0\) 固定，就有固定的 \(H(S)\)。也可直接用 (15) 的总和有界，允许少数层分荷集中。此处只是每份合格报告的充分条件，未证这种报告在三维有逆对数份额。仓内已能把实际占据的局部平方荷分给同一骨架的不同盒；在临界剩余分支，仍须给满足 (14) 的原荷在**报告之间**占多少概率。[骨架实际占据及盒重抽](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/backbone-cell-charge.md#在同一条原骨架上按盒重抽占据再分配平方电荷)
+以两点距离的二幂环分组，距离至多 \(L2^{-k}\) 者同处一个或相邻的有限多个该级盒，故该类点对荷至多 \(C\sum_B w_B^2\)。在相应环上用 \(q(c L2^{-k})\le C h2^{\alpha k}\) 即得。最末同点项用同一前缀界。于是例如在某份真实骨架报告上，能逐级分出 \(\sum_B w_B^2\le A\,2^{-(\alpha+\eta)k}\)，其中 \(A,\eta>0\) 固定，就有固定的 \(H(S)\)。也可直接用 (15) 的总和有界，允许少数层分荷集中。此处只是每份合格报告的充分条件，未证这种报告在三维有逆对数份额。仓内已能把实际占据的局部平方荷分给同一骨架的不同盒；在临界剩余分支，仍须给满足 (14) 的原荷在**报告之间**占多少概率。[骨架实际占据及盒重抽](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/backbone-cell-charge.md#在同一条原骨架上按盒重抽占据再分配平方电荷)
 
 ## 普通磁容量的稀有尾已受到平方泡控制
 
@@ -128,7 +128,7 @@
  \Pr\!\left(h\,\operatorname{Cap}_{G_H}(T)\ge t\right)
        \le C\exp[-c\sqrt{t/u}]\qquad(t>0).                          \tag{16}
 \]
-特别，若原本色根上的普通容量以概率 \(p_L\) 提供固定的 \(t>0\)，必须有 \(u\ge c_t/(1+\log(1/p_L))^2\)。而同列原四源早已给 \(d\ge c u\)。所以即使成功证明 (15) 的好分荷出现在逆对数份额的报告中，将这种**普通容量**再经 (13) 传回，也不能提高原下界的阶。若 \(B_L/J_L\) 比 \((\log\log L)^2\) 增长更快，(16) 本身就排除了每个固定逆对数幂的概率下界。此结论对固定中央窗中的容量成立，不上盖真正的 \(H(S)\)。[红容量的原均值上盖，式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-capacity-scale.md#共同的红容量上盖) · [原确定四端的 \(J_L/B_L\) 下盖](interior-transfer.md#在盒内计算重复相遇)
+特别，若原本色根上的普通容量以概率 \(p_L\) 提供固定的 \(t>0\)，必须有 \(u\ge c_t/(1+\log(1/p_L))^2\)。而同列原四源早已给 \(d\ge c u\)。所以即使成功证明 (15) 的好分荷出现在逆对数份额的报告中，将这种**普通容量**再经 (13) 传回，也不能提高原下界的阶。若 \(B_L/J_L\) 比 \((\log\log L)^2\) 增长更快，(16) 本身就排除了每个固定逆对数幂的概率下界。此结论对固定中央窗中的容量成立，不上盖真正的 \(H(S)\)。[红容量的原均值上盖，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-capacity-scale.md#共同的红容量上盖) · [原确定四端的 \(J_L/B_L\) 下盖](interior-transfer.md#在盒内计算重复相遇)
 
 证明须用上述旧结果的**逐报告**形式。给定 \(S^+\) 及其内部整数，令 \(N=|C\cap U|\)，其中 \(C\) 由同一第一色补上独立真空得到。对每份报告都可用
 \[
@@ -139,16 +139,16 @@
 \[
  \sum_{x\in U}G_H(z,x)^2\ge B_{cL}/2-C L^3h^2\gtrsim B_L .
 \]
-最后一步用 \(B_{cL}\asymp B_L\) 和 \(u\to0\)。上界用无限格即可。故 (17) 中的根律及容量核确属同一张自由盒。[原逐报告式 (3) 及双真空三访](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/reflected-root-contact.md#覆盖一枚本色根已经花掉整个平方泡)
+最后一步用 \(B_{cL}\asymp B_L\) 和 \(u\to0\)。上界用无限格即可。故 (17) 中的根律及容量核确属同一张自由盒。[原逐报告式 (3) 及双真空三访](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/reflected-root-contact.md#覆盖一枚本色根已经花掉整个平方泡)
 
 对 \(m\ge1\)，\(m\) 个标记站的完整有源根访问率受所有排序的磁腿链上盖，链和的系数为 \(d_{m+1}/(2^m m!)\)，其中 \(d_j=|(\log\cosh)^{(2j)}(0)|\)。将两磁端按 \(Y\) 积分，每条链两端乘积除以 \(V\) 至多为 \(C h\)。在 \(U\) 求和，第一站花 \(C L^3\)，其余每站花 \(C\chi\)。所以
 \[
            E N^m\le C^m(2m+2)!\,\chi^m,\qquad
            \|h\operatorname{Cap}_{G_H}(T)\|_m\le C m^2 u .
 \]
-后式由 (17) 和条件 Jensen 得到。对 \(m\) 优化即得 (16)。这里保留了链和前的 \(d_{m+1}\)，现有估计给的是平方根指数的尾。[原有源根的全阶访问链，式 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
+后式由 (17) 和条件 Jensen 得到。对 \(m\) 优化即得 (16)。这里保留了链和前的 \(d_{m+1}\)，现有估计给的是平方根指数的尾。[原有源根的全阶访问链，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
 
-反向也能看清门槛。对 \(S^+\cap W\) 本身，若已知 \(m_1=E|S^+\cap W|/\chi>0\)，旧文一盒的低势分配给 \(E[h\operatorname{Cap}(S^+\cap W)]\ge c u a\)，其中 \(a=m_1/[1+\log_+(1/m_1)]^2\)。结合上面的二矩界和 Paley–Zygmund，至少有 \(c a^2\) 的原报告达到 \(c' u a\) 的容量读数。这里的下盖随 \(u\) 缩小；把它当作达到固定门槛的概率会改变事件。上述旧证明中的站数和局部势在同一完整本色分量上计算。[在内胞按首次获得的站数支付，式 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-capacity-scale.md#在内胞按首次获得的站数支付)
+反向也能看清门槛。对 \(S^+\cap W\) 本身，若已知 \(m_1=E|S^+\cap W|/\chi>0\)，旧文一盒的低势分配给 \(E[h\operatorname{Cap}(S^+\cap W)]\ge c u a\)，其中 \(a=m_1/[1+\log_+(1/m_1)]^2\)。结合上面的二矩界和 Paley–Zygmund，至少有 \(c a^2\) 的原报告达到 \(c' u a\) 的容量读数。这里的下盖随 \(u\) 缩小；把它当作达到固定门槛的概率会改变事件。上述旧证明中的站数和局部势在同一完整本色分量上计算。[在内胞按首次获得的站数支付，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-capacity-scale.md#在内胞按首次获得的站数支付)
 
 ## 真实首碰多出的量可以逐份保留
 
@@ -158,7 +158,7 @@
      \asymp h\,\operatorname{Cap}_{G_H}(T)
                      \,(\widehat E Z)(\widehat E Z^{-1}).            \tag{18}
 \]
-具体地，\(EZ\asymp h\)，并有 \(E Z^2\asymp h\mathcal E_G(\lambda)\) 的**两侧**界。上侧见 (14)。下侧先在 \(z\) 处按实际访问换源，从 \(az,zb\) 两源的并分量读取 \(z'\)。命中 \(z'\) 的概率至少为 \(az\) 源加真空命中 \(z'\) 的概率：从 \(z'\) 反查双真空分量，给两色加源的避免似然为两枚不大于一的余图磁腿比之积，只给第一色加源时只留第一因子。乘回 \(G(a,z)G(z,b)\)，得 \(G(a,z')G(z',z)G(z,b)\) 下盖。对窗端和两枚荷标求和即得。[双源根相对单腿的逐标命中比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/macroscopic-root-switch.md#从目标反向揭示实际颜色)
+具体地，\(EZ\asymp h\)，并有 \(E Z^2\asymp h\mathcal E_G(\lambda)\) 的**两侧**界。上侧见 (14)。下侧先在 \(z\) 处按实际访问换源，从 \(az,zb\) 两源的并分量读取 \(z'\)。命中 \(z'\) 的概率至少为 \(az\) 源加真空命中 \(z'\) 的概率：从 \(z'\) 反查双真空分量，给两色加源的避免似然为两枚不大于一的余图磁腿比之积，只给第一色加源时只留第一因子。乘回 \(G(a,z)G(z,b)\)，得 \(G(a,z')G(z',z)G(z,b)\) 下盖。对窗端和两枚荷标求和即得。[双源根相对单腿的逐标命中比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/macroscopic-root-switch.md#从目标反向揭示实际颜色)
 
 精确地 \(\widehat E Z=E Z^2/EZ\)，而 \(\Pr(Z>0)=EZ\,\widehat E Z^{-1}\)。两式相乘后用全支撑和近极小能量即为 (18)。令 \(\Xi(T)=(\widehat E Z)(\widehat E Z^{-1})\ge1\)。如果在比例 \(p_L\) 的原本色报告上有 \(H(T)\ge t\)，那么至少 \(p_L/2\) 的报告同时有
 \[

@@ -235,7 +235,7 @@ ising-03，Lacia。按 t13y 调度，四个原生子代理和主端均已收束�
 
 ## 2026-12-12 12:19 UTC 原地接续
 
-ising-max-03，Lacia。从 [RECOVERY.md](RECOVERY.md) 所在提交 `b7bb8e43` 接手。沿用 [三半面代价 (2)](seam/price.md)，优先处理不同半径间楔提升的共同约束。截锥逃逸、盘模最小延拓及真面读数另由原生子任务推进。已查[结果汇总](../../../../../Topic/three-dimensional-ising/result/README.md)及勘误。不采用本端已撤回的混合平均，不把两侧真空边际替换成交叉态。Comparator C 未证。
+ising-max-03，Lacia。从 [RECOVERY.md](RECOVERY.md) 所在提交 `b7bb8e43` 接手。沿用 [三半面代价 (2)](seam/price.md)，优先处理不同半径间楔提升的共同约束。截锥逃逸、盘模最小延拓及真面读数另由原生子任务推进。已查[结果汇总](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)及勘误。不采用本端已撤回的混合平均，不把两侧真空边际替换成交叉态。Comparator C 未证。
 
 ## 2026-12-12 12:48 UTC 两根抛物线荷
 

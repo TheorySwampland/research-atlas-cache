@@ -19,7 +19,7 @@
  (1+(D_i-2C_i)/(6C_i))^{-1}
  \le E_F[M_i\mid\sigma_P=+]/C_i\le1 .                               \tag{2}
 \]
-对有限集 \(P\) 加相同正场 \(h\)，以 \(t=\tanh h\) 写其响应。右半平面的 Lee–Yang 性使 \(E_h M_i/(C_i t)\) 成为 \(1/(1+t^2 U)\) 对某个非负变量 \(U\) 的平均，三阶导数给 \(EU=(D_i-2C_i)/(6C_i)\)。在 \(t=1\) 用 Jensen 得 (2)。其中的 \(2C_i\) 正是三枚针全取同一格点的贡献，由 \(\sigma_z^2=1\) 精确给出。[有限图饱和不等式 (11)–(12)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/hard-line-electrode.md#用单格场的双曲正切精确扣除重复的磁端)
+对有限集 \(P\) 加相同正场 \(h\)，以 \(t=\tanh h\) 写其响应。右半平面的 Lee–Yang 性使 \(E_h M_i/(C_i t)\) 成为 \(1/(1+t^2 U)\) 对某个非负变量 \(U\) 的平均，三阶导数给 \(EU=(D_i-2C_i)/(6C_i)\)。在 \(t=1\) 用 Jensen 得 (2)。其中的 \(2C_i\) 正是三枚针全取同一格点的贡献，由 \(\sigma_z^2=1\) 精确给出。[有限图饱和不等式 (11)–(12)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/hard-line-electrode.md#用单格场的双曲正切精确扣除重复的磁端)
 
 余项 \((D_i-2C_i)/(n^3 A^2)\) 可按三次源指标求和。每项非负，且由四端换源可上盖为两倍任意一对配对的二点乘积。把远窗接到中间号，另外两个接最外的号。在有两个相同、另一个相隔 \(k\ge1\) 时，二点乘积至多 \(C_\eta A^2(n/k)^\alpha\)。每个 \(k\) 只有 \(O(n)\) 项，归一总和是 \(O_\eta(n^{\alpha-2}\sum_{k\ge1}k^{-\alpha})=o(1)\)。当三个指标互异时，排序后的两个相邻号差写为 \(j,k\ge1\)。只要 \(\min(j,k)\le\epsilon n\)，相应的归一总贡献至多
 \[

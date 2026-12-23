@@ -23,7 +23,7 @@
 
 ## 对数修正时的显式排除半径
 
-假定轴向二点具有仓内定量混合结果的包络 \(q(t)=t^{-3/2}\ell(t)\)，其中 \(\ell(e^u)=u^\alpha L_0(u)\)、\(0\le\alpha\le1\)、\(L_0\) 正慢变。此时切核的空间部分正比于 \(r^{-3/2}\)，[两个远壳的固定差](spherical-partner.md#同心远壳的清图读数)适用。对距尖端 \(cR\) 的远窗和 \(L=\lfloor R^\theta\rfloor\)，取充分小的固定 \(\theta>0\)，有 \(\eta_R(L)\le C/\sqrt{\log R}\)。这是全原格内部柱事件换远端的定量界，可先对确定端点使用再混合；在已选有限宿主上将所需误差取得更小即可。[对数修正下的原电流端点转换 (3)–(5)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/logarithmic-current-mixing.md#一次端点转换)
+假定轴向二点具有仓内定量混合结果的包络 \(q(t)=t^{-3/2}\ell(t)\)，其中 \(\ell(e^u)=u^\alpha L_0(u)\)、\(0\le\alpha\le1\)、\(L_0\) 正慢变。此时切核的空间部分正比于 \(r^{-3/2}\)，[两个远壳的固定差](spherical-partner.md#同心远壳的清图读数)适用。对距尖端 \(cR\) 的远窗和 \(L=\lfloor R^\theta\rfloor\)，取充分小的固定 \(\theta>0\)，有 \(\eta_R(L)\le C/\sqrt{\log R}\)。这是全原格内部柱事件换远端的定量界，可先对确定端点使用再混合；在已选有限宿主上将所需误差取得更小即可。[对数修正下的原电流端点转换 (3)–(5)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/logarithmic-current-mixing.md#一次端点转换)
 
 取 \(m=\lfloor L^{1/6}\rfloor\)，甚至对全部 \(n\le m^{1/6}\)，(2) 的两项几何余量都是 \(R^{-c_\theta+o(1)}\)。故在这一明确的幂半径范围内，任意局部删键对两远壳的**绝对**存活比之差至多 \(C/\sqrt{\log R}\)。
 

@@ -19,7 +19,7 @@
  u_C\ \ge\frac{-\kappa_C(\sigma_{x_1},\sigma_{x_2},M_F,M_F)}
                       {4G_C(x_1,F)G_C(x_2,F)} .                           \tag{2}
 \]
-确实，三个配对的本色奇接触磁权之和至少为四阶缺口。近端相配、两远端相配的那一项至多为缺口的一半，其余两项在远窗积分后相等。直接共站包含本色奇接触。对任意已知完好的子图 \(U\subset C\)，还可用负连通四点的边单调性以 \(-\kappa_U\) 下盖 (2) 的分子。这里余图、远端权和上述两个分母都由同一份停车报告得到。[三配对注入](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/tetrahedron-contact.md) · [原盒近端融合](interior-transfer.md#在盒内计算重复相遇)
+确实，三个配对的本色奇接触磁权之和至少为四阶缺口。近端相配、两远端相配的那一项至多为缺口的一半，其余两项在远窗积分后相等。直接共站包含本色奇接触。对任意已知完好的子图 \(U\subset C\)，还可用负连通四点的边单调性以 \(-\kappa_U\) 下盖 (2) 的分子。这里余图、远端权和上述两个分母都由同一份停车报告得到。[三配对注入](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/tetrahedron-contact.md) · [原盒近端融合](interior-transfer.md#在盒内计算重复相遇)
 
 ## 扫到本色根上的回路
 

@@ -2,7 +2,7 @@
 
 On a compact Kähler surface one can have two smooth positive solutions of the product scalar equation at every sufficiently large prescribed mean, with one fixed real analytic source. The extra solutions constructed here are themselves real analytic. The closed coefficient of both solutions is positive. The examples use the Fubini–Study metric on \(\mathbb P^2\) and its restriction to a smooth K3 quartic in \(\mathbb P^3\), with freely prescribed sources. The construction leaves [#99](../../../problem.md) open. In particular no Ricci-flat K3 curvature source is identified here.
 
-The calculation uses the [product reduction](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/elliptic-k3.md) and develops the isolated resonant switch of the earlier [smooth scalar construction](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/radial-matching.md) into a global analytic family.
+The calculation uses the [product reduction](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/elliptic-k3.md) and develops the isolated resonant switch of the earlier [smooth scalar construction](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/radial-matching.md) into a global analytic family.
 
 ## Scalar equation and hypothesis
 

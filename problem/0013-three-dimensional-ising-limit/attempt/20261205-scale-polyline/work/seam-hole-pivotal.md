@@ -16,7 +16,7 @@
     \tau_e=\frac{\operatorname{Cov}_J(\sigma_i\sigma_j,Y^2)}
                        {2F_iF_j}.
 \]
-令 \(\pi_e\) 为上述原跨窗磁连接必须经过打开的 \(e\) 的概率；等价于 \(e\) 做这对已连端的割键。旧的[首次相遇下盖和原 FK 割键公式 (11)–(12)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md#从普通-fk-割键到四磁源首次命中)给
+令 \(\pi_e\) 为上述原跨窗磁连接必须经过打开的 \(e\) 的概率；等价于 \(e\) 做这对已连端的割键。旧的[首次相遇下盖和原 FK 割键公式 (11)–(12)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md#从普通-fk-割键到四磁源首次命中)给
 \[
        S\pi_e\le C F_iF_j\tau_e,\qquad
        \sum_{e=ij}F_i F_j^3\tau_e^4\le C D .                         \tag{2}

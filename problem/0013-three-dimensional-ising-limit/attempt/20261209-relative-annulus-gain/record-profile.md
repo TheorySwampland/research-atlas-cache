@@ -4,7 +4,7 @@
 
 ## 将同一个原磁谱交给第二块
 
-用 $\rho(dm)$ 表零横向动量磁转移的有限正 Stieltjes 测度在 $m=\sqrt{\text{质量平方}}$ 下的像。记 $H(r)=\int e^{-rm}\rho(dm)$、$K(r)=H(r)/(4\pi r)$。接用缓存对原模型的研究估计，零阶和一阶分别给 $|g(r)-K(r)|\le C r^{-2}$ 以及 $|\Delta(g-K)(r)|\le C r^{-3}$，其中 $\Delta f(r)=f(r+1)-f(r)$。以下加性误差均保留这两项的原格归一。[点态 Yukawa 展开，式 (1)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md)
+用 $\rho(dm)$ 表零横向动量磁转移的有限正 Stieltjes 测度在 $m=\sqrt{\text{质量平方}}$ 下的像。记 $H(r)=\int e^{-rm}\rho(dm)$、$K(r)=H(r)/(4\pi r)$。接用缓存对原模型的研究估计，零阶和一阶分别给 $|g(r)-K(r)|\le C r^{-2}$ 以及 $|\Delta(g-K)(r)|\le C r^{-3}$，其中 $\Delta f(r)=f(r+1)-f(r)$。以下加性误差均保留这两项的原格归一。[点态 Yukawa 展开，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md)
 
 以 $e^{-Rm}\rho(dm)/H(R)$ 为概率律，记 $\mu_R$ 为其在 $u=Rm$ 下的像，$E_R$ 表该律的期望。设 $a_R=(R^2g(R))^{-1}=R^{-1/2}/A(R)$。对 $b\ge1$ 且 $bR$ 为整数，零阶估计给出
 
@@ -60,11 +60,11 @@ d_{2R}\ \ge\ d_R^2/\sqrt2+\epsilon_{b_0}.
 \tag{Y4a}
 $$
 
-同一份质量分离把全整数记录的 $\liminf d_R$ 提高到 $\sqrt{2/e}+c_*$，其中 $c_*>0$ 为模型常数。取 $b_0=2^{-3/2}$，若 $g(2R)/g(R)>b_0$ 已有 $d_R>1$。其余入口用 (Y2) 及上述两段质量。在这两段上，$e^{-u}$ 与它在 $E_Ru$ 处的切线至少相差 $\tfrac12e^{-\max(B,1)}(u-E_Ru)^2$（充分大 $R$ 有 $E_Ru\le1$）。两段相隔至少 $a/2$，故 Jensen 余项有一致正下界。在 $d_R=1$ 处，(Y4a) 的平方项为 $1/\sqrt2$，仍需严格超过 $1-1/\sqrt2$ 的总余量才会在下一步取得净增益。证明没有给出这个大小。上述加强继承两份仓内稿的证明状态。[分离的两段质量及全尺度比较](boundary-return.md#在指定动量带回收) · [平面删键及磁化率比较 (1)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
+同一份质量分离把全整数记录的 $\liminf d_R$ 提高到 $\sqrt{2/e}+c_*$，其中 $c_*>0$ 为模型常数。取 $b_0=2^{-3/2}$，若 $g(2R)/g(R)>b_0$ 已有 $d_R>1$。其余入口用 (Y2) 及上述两段质量。在这两段上，$e^{-u}$ 与它在 $E_Ru$ 处的切线至少相差 $\tfrac12e^{-\max(B,1)}(u-E_Ru)^2$（充分大 $R$ 有 $E_Ru\le1$）。两段相隔至少 $a/2$，故 Jensen 余项有一致正下界。在 $d_R=1$ 处，(Y4a) 的平方项为 $1/\sqrt2$，仍需严格超过 $1-1/\sqrt2$ 的总余量才会在下一步取得净增益。证明没有给出这个大小。上述加强继承两份仓内稿的证明状态。[分离的两段质量及全尺度比较](boundary-return.md#在指定动量带回收) · [平面删键及磁化率比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md)
 
-端点 $p_*=\liminf[-\log g(r)]/\log r=3/2$ 下，原格两点的 Duminil-Copin–Panis 不等式给每个 $\delta>0$ 的 $g(r)\ge c_\delta r^{-3/2-\delta}$。取 $\delta<1/2$，令 $\ell(r)=\log[g(r)/K(r)]$，则 $|\ell(r)|\le C_\delta r^{-1/2+\delta}$。对任意整数入口 $R$、任意深度 $j$，实际对数增益准确等于 $\tfrac j2\log2+\log E_R e^{-(2^j-1)u}+\ell(2^jR)-\ell(R)$。各步误差的绝对值之和也至多 $C_\delta R^{-1/2+\delta}$，常数与 $j$ 无关。由此留下的是入口谱中尺度更低的质量份额。原格点态参考文的式 (6) 另给固定二幂网格上的无条件绝对可和性。[原轴端点下界，式 (CB5)](../20261208-fast-decaying-interaction/clean-bulk-bound.md) · [原格参照的相对误差，式 (6)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md)
+端点 $p_*=\liminf[-\log g(r)]/\log r=3/2$ 下，原格两点的 Duminil-Copin–Panis 不等式给每个 $\delta>0$ 的 $g(r)\ge c_\delta r^{-3/2-\delta}$。取 $\delta<1/2$，令 $\ell(r)=\log[g(r)/K(r)]$，则 $|\ell(r)|\le C_\delta r^{-1/2+\delta}$。对任意整数入口 $R$、任意深度 $j$，实际对数增益准确等于 $\tfrac j2\log2+\log E_R e^{-(2^j-1)u}+\ell(2^jR)-\ell(R)$。各步误差的绝对值之和也至多 $C_\delta R^{-1/2+\delta}$，常数与 $j$ 无关。由此留下的是入口谱中尺度更低的质量份额。原格点态参考文的式 (6) 另给固定二幂网格上的无条件绝对可和性。[原轴端点下界，式 (CB5)](../20261208-fast-decaying-interaction/clean-bulk-bound.md) · [原格参照的相对误差，式 (6)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md)
 
-在同一端点反设下可以专门选取难以续增的真峰。对 $\varepsilon\downarrow0$，取整数 $R$ 最大化 $A(n)n^{-\varepsilon}$。端点给该乘积趋零，标记泡给 $A$ 无界，故这些 $R$ 与 $A(R)$ 均趋无穷，且 $A(s)/A(R)\le(s/R)^\varepsilon$ 对所有正整数 $s$ 成立。对 $s=R-1,R+1$ 各用一次原格一阶误差与 $K$ 的左右弦，分别给 $E_Ru$ 的上下界，两者均为 $1/2-\varepsilon+O(a_R+R^{-1})$。从这种入口证明固定相对增益，必须在某个有限倍率上突破上述包络。[标记泡的前缀记录](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)
+在同一端点反设下可以专门选取难以续增的真峰。对 $\varepsilon\downarrow0$，取整数 $R$ 最大化 $A(n)n^{-\varepsilon}$。端点给该乘积趋零，标记泡给 $A$ 无界，故这些 $R$ 与 $A(R)$ 均趋无穷，且 $A(s)/A(R)\le(s/R)^\varepsilon$ 对所有正整数 $s$ 成立。对 $s=R-1,R+1$ 各用一次原格一阶误差与 $K$ 的左右弦，分别给 $E_Ru$ 的上下界，两者均为 $1/2-\varepsilon+O(a_R+R^{-1})$。从这种入口证明固定相对增益，必须在某个有限倍率上突破上述包络。[标记泡的前缀记录](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)
 
 ## 一个首块足以起幂的条件
 

@@ -27,7 +27,7 @@
 \[
        \Pr_x(r\in\pi T_x\mid\mathcal F,x)\ \ge\ 2^{1-d}.                 \tag{3}
 \]
-余图若有不合的端口奇偶，(3) 贡献记零。这个价钱由彼此独立的编色约束数决定。例如一条极长的单单位简单圈，其内部站度数为二且无奇端口，整段连续弧在同一层只需一个圈位。[原 FK 磁路用过的固定路圈秩](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/free-cluster-return.md)
+余图若有不合的端口奇偶，(3) 贡献记零。这个价钱由彼此独立的编色约束数决定。例如一条极长的单单位简单圈，其内部站度数为二且无奇端口，整段连续弧在同一层只需一个圈位。[原 FK 磁路用过的固定路圈秩](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/free-cluster-return.md)
 
 ## 同一报告上的多条反向通路
 
@@ -51,9 +51,9 @@
   \Pr(\text{物理四源同通})\ \ge\ \tfrac12\Pr(C_i\cap S_j^+\ne\varnothing).
                                                                          \tag{5}
 \]
-事实上给定 \(S=S_j^+\)，在独立 \(J\) 的普通双真空中清除所有碰 \(S\) 的完整分量，其余图记 \(D\)。令 \(L=G_D(i,z)/G_J(i,z)\)。条件于 \(S\)，两份 \(iz\) 并根回避 \(S\) 的概率是 \(E L^2\)；一份 \(iz\) 加真空则为 \(E L\)。在固定 \(S_j^+\) 的真单色分离比较中，后者再对 \(S_j^+\) 积分至少为 \((1-p_J)^2\)。Jensen 给 (5) 的首式，且 \(1-(1-p_J)^4\le 2[1-(1-p_J)^2]\)。两层都检查时，用并界得到物理率至少为 \(\Pr(C_i\cap(S_j^+\cup S_j^-)\ne\varnothing)/4\)。这一比较计入首份整枚折叠簇，可以用穿过多个中性分量才能抵达的接点。[单色根与增广根](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/single-current-distance.md) · [两标根对单色根的平方比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/neutral-bridge-extension.md#从同一份真空分量的已标点附近开始)
+事实上给定 \(S=S_j^+\)，在独立 \(J\) 的普通双真空中清除所有碰 \(S\) 的完整分量，其余图记 \(D\)。令 \(L=G_D(i,z)/G_J(i,z)\)。条件于 \(S\)，两份 \(iz\) 并根回避 \(S\) 的概率是 \(E L^2\)；一份 \(iz\) 加真空则为 \(E L\)。在固定 \(S_j^+\) 的真单色分离比较中，后者再对 \(S_j^+\) 积分至少为 \((1-p_J)^2\)。Jensen 给 (5) 的首式，且 \(1-(1-p_J)^4\le 2[1-(1-p_J)^2]\)。两层都检查时，用并界得到物理率至少为 \(\Pr(C_i\cap(S_j^+\cup S_j^-)\ne\varnothing)/4\)。这一比较计入首份整枚折叠簇，可以用穿过多个中性分量才能抵达的接点。[单色根与增广根](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/single-current-distance.md) · [两标根对单色根的平方比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/neutral-bridge-extension.md#从同一份真空分量的已标点附近开始)
 
-(5) 也可在共同余图用。预选各自要留下的 \(z,w\)。从其余奇端口依次揭示四份半盒电流的**合并完整分量**，冻结所有内部整数和零出边。跳过已揭站。若 \(i,z,j,w\) 全都幸存，则四份余流都在同一已到达的 \(D\subseteq J\) 上，仍独立且分别只有规定的两枚源，故 (5) 可用 \(p_D\) 逐报告计算。这里指在 \(D\) 中的两份折叠/本色分量。它们也是原图中的实分量，因为揭掉的各分量没有任一色的正出边。固定强度的原接面可能有许多微观奇端口，要求未剥离前全接面只有一个端口会有真实费用。[多源的共同完整分量剥离及大平面奇站数](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/interior-parity-source.md#在同一余胞保留两根真的磁腿)
+(5) 也可在共同余图用。预选各自要留下的 \(z,w\)。从其余奇端口依次揭示四份半盒电流的**合并完整分量**，冻结所有内部整数和零出边。跳过已揭站。若 \(i,z,j,w\) 全都幸存，则四份余流都在同一已到达的 \(D\subseteq J\) 上，仍独立且分别只有规定的两枚源，故 (5) 可用 \(p_D\) 逐报告计算。这里指在 \(D\) 中的两份折叠/本色分量。它们也是原图中的实分量，因为揭掉的各分量没有任一色的正出边。固定强度的原接面可能有许多微观奇端口，要求未剥离前全接面只有一个端口会有真实费用。[多源的共同完整分量剥离及大平面奇站数](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/interior-parity-source.md#在同一余胞保留两根真的磁腿)
 
 剥离的损失还可在任意非均匀真实强度下精确读取。给定两份折叠内边整数，暂不揭面键整数及两层编色。在四份半盒内边并图中，令 \(H\) 为含 \(i\) 或 \(j\) 的全部分量之并。令 \(\mathcal A\) 为 \(H\) 中两张图各自只有一枚奇端口的事件。则
 \[
@@ -111,7 +111,7 @@ Cauchy–Schwarz 给 \(\Pr(I>0)\ge L^{-4\epsilon-o(1)}\)。独立起站的概率
 
 在平移不变的临界无限自由态，可以把 (6) 的本色交点供应给四枚**固定形状、两两保持正宏观间距、各自独立取站**的窗。这里回到齐次原图；将软接面法向任意平移会改变已校准的模型，不能据此声称同一软接面两枚预定镜像对已经满足这个结论。
 
-让第一对磁端 \(a,b\) 分别在 \(-Le_1,Le_1\) 附近的小固定比例盒中独立取站。其真实源路必须经过 \(|y_1|\le L/4\) 的中段。截取切向宽 \(ML\) 的中央厚层 \(V_1\)。\(M\) 取大常数，可以要求第一根以固定概率在该截取厚层中有 \(k=L^{3/2-\epsilon}\) 个站。确实，先在真实有序骨架上选一个通过中央格片的站 \(y\)；这条骨架离开切向固定大盒的概率可压在 \(1/4\) 以下。对六个远坐标面，用骨架首次命中后的镜像二点上盖及滑动红外 \(q(ML)\le C h_L/M\)，再除以 \(G(a,b)\ge c h_L\) 即可。对大盒内所有中央片站应用 (6) 的冷却，宽度略放大即收齐局部的 \(k\) 站。此处只要求骨架经过厚层，实际计站的对象始终是整个本色源分量。[原有序骨架的六面管束](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-free-tangent/work/two-line-compulsory-contact.md#随机删域的温差)
+让第一对磁端 \(a,b\) 分别在 \(-Le_1,Le_1\) 附近的小固定比例盒中独立取站。其真实源路必须经过 \(|y_1|\le L/4\) 的中段。截取切向宽 \(ML\) 的中央厚层 \(V_1\)。\(M\) 取大常数，可以要求第一根以固定概率在该截取厚层中有 \(k=L^{3/2-\epsilon}\) 个站。确实，先在真实有序骨架上选一个通过中央格片的站 \(y\)；这条骨架离开切向固定大盒的概率可压在 \(1/4\) 以下。对六个远坐标面，用骨架首次命中后的镜像二点上盖及滑动红外 \(q(ML)\le C h_L/M\)，再除以 \(G(a,b)\ge c h_L\) 即可。对大盒内所有中央片站应用 (6) 的冷却，宽度略放大即收齐局部的 \(k\) 站。此处只要求骨架经过厚层，实际计站的对象始终是整个本色源分量。[原有序骨架的六面管束](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-free-tangent/work/two-line-compulsory-contact.md#随机删域的温差)
 
 第二份独立源先取 \(0,d\)，其中 \(d\) 在 \(2\epsilon_0 Le_1\) 邻近的立方体均匀取，\(\epsilon_0>0\) 很小而固定，立方体边长为 \(\epsilon_0L/10\)。同理在一块长度 \(O(\epsilon_0 L)\) 的中段厚层 \(V_2\) 中，其本色源以固定概率有 \(c_{\epsilon_0}k\) 个真实站；两侧磁端均与各自厚层相隔固定比例的 \(L\)。可以对允许的全部 \(d\) 取同一厚层。现在将第二份电流连同两磁端一起平移独立的均匀格向量 \(v\)。取确定的矩形平移集 \(\mathcal T\) 包含全部 \(V_1-V_2\)，其体积为 \(O_M(L^3)\)，第一坐标绝对值至多 \(L/2\)。切向尺寸可以放大。所有可能的 \(v,v+d\) 都与 \(a,b\) 保持 \(cL\) 距离。
 
@@ -140,6 +140,6 @@ Cauchy–Schwarz 给 \(\Pr(I>0)\ge L^{-4\epsilon-o(1)}\)。独立起站的概率
 \[
              k\ge c_\alpha L^{3/2}(\log L)^{-3\alpha-5/2}.
 \]
-上面两种独立抽样的首次交点均值随即至少为 \(c(\log L)^{-6\alpha-5}\)，而二阶矩至多 \(CL^3h_L^2 B_{CL}\le C(\log L)^{4\alpha+1}\)。平方均值除以二阶矩给 (7)，同窗版本中剔除幂距离的近根仍只丢多项式小量。[冷侧指数长度及温差积分 (3)–(5)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-free-tangent/work/near-critical-length-amplitude.md#不需要指数的长度比较)
+上面两种独立抽样的首次交点均值随即至少为 \(c(\log L)^{-6\alpha-5}\)，而二阶矩至多 \(CL^3h_L^2 B_{CL}\le C(\log L)^{4\alpha+1}\)。平方均值除以二阶矩给 (7)，同窗版本中剔除幂距离的近根仍只丢多项式小量。[冷侧指数长度及温差积分 (3)–(5)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-free-tangent/work/near-critical-length-amplitude.md#不需要指数的长度比较)
 
 (7) 中的指数大，已有原四点对数下界更强。这里逐报告发生的是两份独立单色电流自身的根在深部共用一枚实际格站。一般边际分支尚无上述对数幅度的假设。

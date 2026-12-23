@@ -29,7 +29,7 @@ $$
  \quad\text{当 } L/R=M>2\text{ 固定}.                               \tag{7}
 $$
 
-非整数半径取整，首式对每个固定 $c>0$ 成立。第二式也可直接由首式推出。把和拆在 $Q_{\lfloor\gamma R\rfloor}$，Cauchy–Schwarz 后，内区除以 $R^{3/2}\sqrt{B_R}$ 至多 $C\gamma^{3/2}$，外区至多 $C_M\sqrt{(B_{2L}-B_{\lfloor\gamma R\rfloor})/B_R}$。先令 $R\to\infty$ 再令 $\gamma\downarrow0$。自由域单调性给 $\chi_*\le u_{2L}$。于是 $mR\asymp1,\ a\chi_*\le\theta<1$ 时，(6) 是 $o(\sqrt{B_R})$。又 $S_H\le B_{2R}-B_R=o(B_R)$，得 $S_F=o(B_R)$。若 $I_H\ge c B_R$ 或直接有 $I_F\ge c B_R$，便有 $S_F/I_F\to0$。[反泡图的全高斯推论](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+非整数半径取整，首式对每个固定 $c>0$ 成立。第二式也可直接由首式推出。把和拆在 $Q_{\lfloor\gamma R\rfloor}$，Cauchy–Schwarz 后，内区除以 $R^{3/2}\sqrt{B_R}$ 至多 $C\gamma^{3/2}$，外区至多 $C_M\sqrt{(B_{2L}-B_{\lfloor\gamma R\rfloor})/B_R}$。先令 $R\to\infty$ 再令 $\gamma\downarrow0$。自由域单调性给 $\chi_*\le u_{2L}$。于是 $mR\asymp1,\ a\chi_*\le\theta<1$ 时，(6) 是 $o(\sqrt{B_R})$。又 $S_H\le B_{2R}-B_R=o(B_R)$，得 $S_F=o(B_R)$。若 $I_H\ge c B_R$ 或直接有 $I_F\ge c B_R$，便有 $S_F/I_F\to0$。[反泡图的全高斯推论](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 ## 在调后模型自身估计
 
@@ -41,7 +41,7 @@ $$
 
 键面反射后的交叉核半正定。具体地，横向作傅里叶变换，纵向格林函数在距镜面 $i,j\ge0$ 处的交叉元是 $c(p_\perp)t(p_\perp)^{i+j+1}$，$c>0,\ 0<t<1$，由一维三项差分方程可得。偶环的周期化再加反向像，仍是正秩一项之和。最近邻键也满足键面条件。因此自旋对作用的高斯支配给 $\widehat G(p)\le1/{\cal E}(p)$。这里无向键算一次。在严格高温侧没有零频原子。阈值处可先在固定有限自由盒对射线乘 $s<1$，用无限高温自由态上盖，最后送 $s\uparrow1$。每个有限盒的矩连续，这个次序保留同一自由盒的上界。[Panis，反射正性与红外界 §3.2–3.3](https://arxiv.org/html/2309.05797v2#S3.SS3) · [ADCS，命题 1.3](https://www.unige.ch/~duminil/publi/Ising3d.pdf#page=8)
 
-由 $1/{\cal E}\le a^{-1}(1+m^2/\omega)$，对半径 $2r$ 的盒指标测试。位移在 $Q_r$ 的重叠体积至少为盒体积的固定比例。质量为零的三维格林函数在半径 $4r$ 内行和至多 $Cr^2$，亦可在频域用 $|\widehat{\mathbf1}_{Q_{2r}}|\le |Q_{2r}|$ 单独积分 $|p|\le1/r$，其外用 Parseval。由此全格盒磁化率至多 $C(1+m^2r^2)/a$。空间 MMS 比较给 $G(0,x)\le G(0,re_1)\le C r^{-3}\sum_{Q_r}G(0,y)$，$r=|x|_\infty\ge1$，下界求和只需 $|y|_1\le r$。坐标格点面和对角面在联合模型 (2) 中都是分隔面，固定面变量后用铁磁 FKG。对于坐标键面，分别把每条过面的 $e^{cww'}$ 写成 $e^{-c(w^2+w'^2)/2}\mathbb E e^{\sqrt c\,Z(w+w')}$，$Z$ 为标准高斯，$w$ 可为自旋或辅助场。条件于桥变量后两半反射相同，得到所用的 MMS 顺序。只在无限高温态用这一步，再以自由域单调性上盖有限 $F$。[局域辅助场的 MMS 证明，§5.1](../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md)
+由 $1/{\cal E}\le a^{-1}(1+m^2/\omega)$，对半径 $2r$ 的盒指标测试。位移在 $Q_r$ 的重叠体积至少为盒体积的固定比例。质量为零的三维格林函数在半径 $4r$ 内行和至多 $Cr^2$，亦可在频域用 $|\widehat{\mathbf1}_{Q_{2r}}|\le |Q_{2r}|$ 单独积分 $|p|\le1/r$，其外用 Parseval。由此全格盒磁化率至多 $C(1+m^2r^2)/a$。空间 MMS 比较给 $G(0,x)\le G(0,re_1)\le C r^{-3}\sum_{Q_r}G(0,y)$，$r=|x|_\infty\ge1$，下界求和只需 $|y|_1\le r$。坐标格点面和对角面在联合模型 (2) 中都是分隔面，固定面变量后用铁磁 FKG。对于坐标键面，分别把每条过面的 $e^{cww'}$ 写成 $e^{-c(w^2+w'^2)/2}\mathbb E e^{\sqrt c\,Z(w+w')}$，$Z$ 为标准高斯，$w$ 可为自旋或辅助场。条件于桥变量后两半反射相同，得到所用的 MMS 顺序。只在无限高温态用这一步，再以自由域单调性上盖有限 $F$。[局域辅助场的 MMS 证明，§5.1](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md)
 
 因此在本自由盒有如下三个带单位的上界，
 
@@ -107,7 +107,7 @@ $$
  0\le B_R-I_P\le 2b_h u_R .                                        \tag{14}
 $$
 
-六面各用一次逐对的出面损失，平方差用 $2G_c$ 乘一次损失。具体地，关于外层面 $T$ 的反射 $\vartheta_T$ 贡献至多 $2G_c(0,\vartheta_T x)$。因一枚源固定在盒心，对 $x\in Q_s$ 可将 $b_h$ 改紧为 $12q(2(L+1)-s)$。在内盒该量至多 $12q(R)\le C u_R/R^3$，故全高斯反设下 $I_P/B_R\to1$ 对全部 $L\ge2R$ 一致。另一种对有限热预算的保证来自 $|\partial_\kappa\|g\|_2|\le6\chi_*\|g\|_2$（全盒行向量）。积分后舍去 $Q_R$ 外至多 $B_L-B_R$ 的平方和，得 $I_H\ge e^{-12d\chi_*} I_P-(B_L-B_R)$。因此在固定 $M$ 的反设下，$d\chi_*=O(1)$ 已能保内盒固定比例。[六面反射 QB6–QB10](../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [前次平均平方泡的热损失](../20261205-local-interaction-tuning/multiscale-return/bubble.md)
+六面各用一次逐对的出面损失，平方差用 $2G_c$ 乘一次损失。具体地，关于外层面 $T$ 的反射 $\vartheta_T$ 贡献至多 $2G_c(0,\vartheta_T x)$。因一枚源固定在盒心，对 $x\in Q_s$ 可将 $b_h$ 改紧为 $12q(2(L+1)-s)$。在内盒该量至多 $12q(R)\le C u_R/R^3$，故全高斯反设下 $I_P/B_R\to1$ 对全部 $L\ge2R$ 一致。另一种对有限热预算的保证来自 $|\partial_\kappa\|g\|_2|\le6\chi_*\|g\|_2$（全盒行向量）。积分后舍去 $Q_R$ 外至多 $B_L-B_R$ 的平方和，得 $I_H\ge e^{-12d\chi_*} I_P-(B_L-B_R)$。因此在固定 $M$ 的反设下，$d\chi_*=O(1)$ 已能保内盒固定比例。[六面反射 QB6–QB10](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [前次平均平方泡的热损失](../20261205-local-interaction-tuning/multiscale-return/bubble.md)
 
 还有两种情形可直接排除调后正份额，取固定 $M>2$、$mR\asymp1$。
 

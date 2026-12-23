@@ -47,7 +47,7 @@
              G_Q(a,b)\Pr^{ab,0}_Q(P\cap S\ne\varnothing)
                     \le m_Q(\sigma_a;+S)m_Q(\sigma_b;+S).              \tag{5}
 \]
-确实，有场根分解把左端上盖于 \(G_Q(a,b)-\operatorname{Cov}_{+S}(\sigma_a,\sigma_b)\)；全钉时未截断偶二点等于把 \(S\) 焊为一个自由号时的二点，由 GKS 至少为 \(G_Q(a,b)\)。[原两源命中与全正边界，式 (7)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/incipient-range-volume.md#用一份原自旋或真无序温度检验)
+确实，有场根分解把左端上盖于 \(G_Q(a,b)-\operatorname{Cov}_{+S}(\sigma_a,\sigma_b)\)；全钉时未截断偶二点等于把 \(S\) 焊为一个自由号时的二点，由 GKS 至少为 \(G_Q(a,b)\)。[原两源命中与全正边界，式 (7)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/incipient-range-volume.md#用一份原自旋或真无序温度检验)
 
 从 3 到 4 的每条原路均碰 \(S_3\) 和 \(S_4\)，故对两个 \(v\) 各有 \(G_Q(X_3,X_4)\le m_{3v}m_{4v}\)。从 1 到 2 的原路至少碰其中一片，在 (5) 中两片并界再按固定四窗积分，得 \(G_Q(X_1,X_2)\le m_{13}m_{23}+m_{14}m_{24}\)。因此这次模型中至少一个 \(v\) 的四个钉正磁化乘积不小于 \(W_Q/2\)。选该片的单锚 \(z_v\)，用有限图的单自旋四窗下盖及 (3)，得到
 \[

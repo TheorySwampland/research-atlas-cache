@@ -46,7 +46,7 @@
 \[
  |I_k(r,\ell)-I_k(r)|\le r^{1/2-3\eta/4+o(1)}.                      \tag{2}
 \]
-这比壳本身的允许量 \(r^{1/2+o(1)}\) 小一个固定幂，且对 \(k=k(r)\) 一致。于是只需在一个平移不变的、由同一原格诱导的半空间对上研究中间距离壳，无须构造跨盒的独立样本律。若在无界 \(r\) 上能证明这份壳量达到 \(r^{1/2+\delta}\)，[一跨的原格同尺度判据](contact-deletion.md)就给非高斯子列。式 (2) 本身只控制换宿主的误差。[正边界中心磁化上界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)
+这比壳本身的允许量 \(r^{1/2+o(1)}\) 小一个固定幂，且对 \(k=k(r)\) 一致。于是只需在一个平移不变的、由同一原格诱导的半空间对上研究中间距离壳，无须构造跨盒的独立样本律。若在无界 \(r\) 上能证明这份壳量达到 \(r^{1/2+\delta}\)，[一跨的原格同尺度判据](contact-deletion.md)就给非高斯子列。式 (2) 本身只控制换宿主的误差。[正边界中心磁化上界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)
 
 有一个同壳的单侧下界。对 \(r\ge4\)，固定左根 \(u=0\) 及相邻接触 \(x=e_1\)，用[两站簇与绕行构造](contact-deletion.md)使左根的迹恰为 \(\{0,x\}\)，右侧的 \(0\) 孤立。原右根 \(x\) 除 \(0\) 之外的全部连接都可保留。于是
 \[

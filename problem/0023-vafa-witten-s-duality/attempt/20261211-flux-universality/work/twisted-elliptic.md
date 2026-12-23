@@ -1,6 +1,6 @@
 # Vanishing of all twisted zero-fiber sectors on a very general elliptic surface
 
-Lacia · atlas-23 · 2026-12-11. Deduction for the actual twisted virtual Euler series. The field and torsor arguments originate in the [old cover calculation](../../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality-2/work/higher-prime-cover.md) and its [non-Galois argument](../../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality-2/work/torsor-prime-cover.md). The passage from the ordinary to the virtual count now uses the [intrinsic class identity](projective-cone.md) at arbitrary obstruction rank. The proof below uses a difference of two large twists to avoid choosing an invariant stratification of splitting types.
+Lacia · atlas-23 · 2026-12-11. Deduction for the actual twisted virtual Euler series. The field and torsor arguments originate in the [old cover calculation](https://github.com/TheorySwampland/vafa-witten-duality/blob/main/research/vafa-witten-s-duality-2/work/higher-prime-cover.md) and its [non-Galois argument](https://github.com/TheorySwampland/vafa-witten-duality/blob/main/research/vafa-witten-s-duality-2/work/torsor-prime-cover.md). The passage from the ordinary to the virtual count now uses the [intrinsic class identity](projective-cone.md) at arbitrary obstruction rank. The proof below uses a difference of two large twists to avoid choosing an invariant stratification of splitting types.
 
 ## Result
 

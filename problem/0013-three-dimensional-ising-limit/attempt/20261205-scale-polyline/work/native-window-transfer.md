@@ -37,7 +37,7 @@
 
 ## 一枚实键对两窗的热响应
 
-在 \(J\) 上取一枚正强度边 \(e=uw\)，写 \(T_e(a,b)=\operatorname{Cov}_J(\sigma_u\sigma_w,\sigma_a\sigma_b)\)，\(t_a=G_J(u,a)\)。只需在 \(u\) 所在连通分量取端，分量外的端对这枚键的热响应为零。在这个分量内存在 Hilbert 空间中的点 \(z_a\)，使 \(T_e(a,b)=t_a t_b\|z_a-z_b\|^2\)。这个先前用于无限格两远窗的热核表示，对每张实际有限删键图都成立。[原热核的平方距离](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/ordinary-mass-magnetic-damage.md#一枚未改临界热键对两远窗的供应)
+在 \(J\) 上取一枚正强度边 \(e=uw\)，写 \(T_e(a,b)=\operatorname{Cov}_J(\sigma_u\sigma_w,\sigma_a\sigma_b)\)，\(t_a=G_J(u,a)\)。只需在 \(u\) 所在连通分量取端，分量外的端对这枚键的热响应为零。在这个分量内存在 Hilbert 空间中的点 \(z_a\)，使 \(T_e(a,b)=t_a t_b\|z_a-z_b\|^2\)。这个先前用于无限格两远窗的热核表示，对每张实际有限删键图都成立。[原热核的平方距离](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/ordinary-mass-magnetic-damage.md#一枚未改临界热键对两远窗的供应)
 
 具体地，\(T_e(a,a)=0\)。零场时 \(u,w\) 的截断二点在每个实外场方向上取极大，故 \(\kappa_{4,J}(\sigma_u,\sigma_w,F,F)\le0\)，其中 \(F\) 可以带正负权。若 \(\sum_a l_at_a=0\)，热核 \(\sum_{a,b}l_al_b T_e(a,b)\) 中的两种交叉 Wick 乘积都为零，因而非正。令 \(l_a=k_a/t_a\) 即得核 \(T_e(a,b)/(t_at_b)\) 在 \(\sum k_a=0\) 上条件负定，由零对角的 Gram 构造得到所述平方距离。[Ding、Song 与 Sun 的外场比较](https://arxiv.org/abs/2107.09243)
 

@@ -29,7 +29,7 @@
  \frac{V_{\rm box}}{v_b}\lesssim\frac bL.                             \tag{2}
 \]
 
-上界跟随自由二点的增域单调性。在每个父块内放同心小块，边长 \(r\) 为 \(b\) 的充分小的固定比例。只在父块自身取自由边界，六面反射的方差捕获界已给小块至少一半的无限格方差，外部补键只会增大这项。无限格块平均磁化的方差可与 \(\chi_r/r^3\) 比较，办法是将两点按位移求和，并在半边长处取内核。换回大块平均付 \((r/b)^6\)。滑动尺度红外界 \(\chi_b\lesssim (b/r)^2\chi_r\) 给出下界。有限个最小的 \(b\) 直接用对角项。再以 \(b,L\) 用同一红外界获得最后的 \(b/L\)。即使父块贴着自由盒的外表面，上述小块仍在父块内部。[自由盒反射 QB3、QB14](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [滑动尺度红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3)
+上界跟随自由二点的增域单调性。在每个父块内放同心小块，边长 \(r\) 为 \(b\) 的充分小的固定比例。只在父块自身取自由边界，六面反射的方差捕获界已给小块至少一半的无限格方差，外部补键只会增大这项。无限格块平均磁化的方差可与 \(\chi_r/r^3\) 比较，办法是将两点按位移求和，并在半边长处取内核。换回大块平均付 \((r/b)^6\)。滑动尺度红外界 \(\chi_b\lesssim (b/r)^2\chi_r\) 给出下界。有限个最小的 \(b\) 直接用对角项。再以 \(b,L\) 用同一红外界获得最后的 \(b/L\)。即使父块贴着自由盒的外表面，上述小块仍在父块内部。[自由盒反射 QB3、QB14](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [滑动尺度红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3)
 
 ## 任意多层一起加上去
 

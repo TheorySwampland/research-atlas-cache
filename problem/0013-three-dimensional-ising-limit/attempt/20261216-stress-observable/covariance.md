@@ -115,5 +115,5 @@ $$
 
 最后一步也可写 $s^{-2}=\int_0^\infty t e^{-ts}\,dt$，先积 $s$ 得 $\int_0^\infty(1+t^2)^{-1}dt$。这给出 (5)。它和 (4) 只处理两应力的真空核。含外部磁场时，碰撞处还可能出现依赖场的局部项。
 
-[diagonal]: ../../../../../Topic/ising-model-cache/research/critical-3d-ising-stress-reconstruction/work/vacuum-stress-diagonal.md
+[diagonal]: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-reconstruction/work/vacuum-stress-diagonal.md
 [moving]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L248

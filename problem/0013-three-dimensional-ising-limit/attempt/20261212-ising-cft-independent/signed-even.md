@@ -4,7 +4,7 @@
 $$
              \boxed{\quad |\tanh(\tfrac14\log H)|\le 2d_+^2 .\quad} \tag{1}
 $$
-t16v 的[铁磁图样 (4)](../20261211-tangent-uniqueness/fk/even.md)依赖两域正关联。此处用 [Ising 旧仓有号能量积 (1)](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)（964120e6），未取有号图的 FK 正性。与[实场比较 (1)](signed-film.md)不同，(1) 要求**无外场**。
+t16v 的[铁磁图样 (4)](../20261211-tangent-uniqueness/fk/even.md)依赖两域正关联。此处用 [Ising 旧仓有号能量积 (1)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)（964120e6），未取有号图的 FK 正性。与[实场比较 (1)](signed-film.md)不同，(1) 要求**无外场**。
 
 在每端取第一份代表元的符号吸收到自旋和邻键。第二份代表元于是将该端切成两组，分别收为一站。空组情形两类相同，无须证明。记 $U$ 端两站 $a,b$，$V$ 端 $c,d$。四项正好给 $\sigma_a\sigma_b,\sigma_c\sigma_d$ 的二元表乘同一常数。添加两条实键 $ab,cd$，使二元表具有均匀的两边际。这只乘行列因子，该对乘积的协方差即为 $\tanh(\log H/4)$。应用所引有号能量积，用原比较图按四组收缩再加上两条增键的绝对值。所得两个交叉乘积的每一条腿至多 $d_+$，因为可将 $a,b$ 以及 $c,d$ 各自再接线。故得 (1)。
 

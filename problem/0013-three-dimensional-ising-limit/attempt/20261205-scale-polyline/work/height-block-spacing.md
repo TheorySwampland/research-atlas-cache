@@ -94,7 +94,7 @@
 \[
              P^{0,0}(E_{IJ})\le R^{o(1)}(g/b)^2 .                   \tag{6}
 \]
-连接可使用整张原图，走出这条缝再返回仍是有效的物理接线。[原双真空的四站圈及允许重合的标记](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md#用一条圈控制同一分量的多点访问)
+连接可使用整张原图，走出这条缝再返回仍是有效的物理接线。[原双真空的四站圈及允许重合的标记](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md#用一条圈控制同一分量的多点访问)
 
 **再把失接估计送回带有四个原磁窗的同一张图。** 记 \(\mathcal C(I)\) 为原并图所有碰 \(I\) 的分量之并。若它不带任何磁源，可以在双真空律中将它整个揭出。对源 \(ab,cd\)，外图换回有源律的密度是
 \[

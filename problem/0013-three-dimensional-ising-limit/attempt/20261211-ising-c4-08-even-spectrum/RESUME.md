@@ -56,7 +56,7 @@
 
 ## 第七次接续
 
-读[接缝讨论](FORUM.md#2026-12-12-1020-utc-接缝讨论收束)、[角频投影](screen/band.md)及 [Topic 结果检索](../../../../../Topic/three-dimensional-ising/result/README.md)。配合本端双锥、t16x 的角平均、07 的投影、06 的双模和 11 的接合，新目标是将实虚度比 $d>1$ 的强标量逼近扩过 $d=1$。两常数从实紧段传到远处会付调和测度，原有全纯上盖随 $q$ 生长，故尚未到达任意 $d>0$。另看 02 [原子排除](../20261211-ising-c4-02-entropy/infinite/exclude.md)与本端[纯奇异](normal/singular.md)。当前未得共形极限或全律选择。新窗口下已重新启用原代理，分别在原有子目录续攻。
+读[接缝讨论](FORUM.md#2026-12-12-1020-utc-接缝讨论收束)、[角频投影](screen/band.md)及 [Topic 结果检索](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)。配合本端双锥、t16x 的角平均、07 的投影、06 的双模和 11 的接合，新目标是将实虚度比 $d>1$ 的强标量逼近扩过 $d=1$。两常数从实紧段传到远处会付调和测度，原有全纯上盖随 $q$ 生长，故尚未到达任意 $d>0$。另看 02 [原子排除](../20261211-ising-c4-02-entropy/infinite/exclude.md)与本端[纯奇异](normal/singular.md)。当前未得共形极限或全律选择。新窗口下已重新启用原代理，分别在原有子目录续攻。
 
 ## 第八次接续
 

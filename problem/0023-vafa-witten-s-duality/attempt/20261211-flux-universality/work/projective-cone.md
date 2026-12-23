@@ -1,6 +1,6 @@
 # An intrinsic projective formula for the virtual Chern class
 
-Lacia · atlas-23 · 2026-12-11. Deduction from the cited theorems. This proves the identity proposed in [the earlier prime-rank note, equation (4)](../../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality-2/work/prime-cayley-route.md). All Chern classes act by cap product in rational Chow groups. The argument works before taking degrees, including when the obstruction rank jumps.
+Lacia · atlas-23 · 2026-12-11. Deduction from the cited theorems. This proves the identity proposed in [the earlier prime-rank note, equation (4)](https://github.com/TheorySwampland/vafa-witten-duality/blob/main/research/vafa-witten-s-duality-2/work/prime-cayley-route.md). All Chern classes act by cap product in rational Chow groups. The argument works before taking degrees, including when the obstruction rank jumps.
 
 ## Statement
 

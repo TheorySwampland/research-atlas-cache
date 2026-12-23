@@ -37,10 +37,10 @@ $C_T$ 在两篇中的作用不同。III 证明应力的二点具有指定张量�
 
 [exist]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Challenge.lean#L21
 [read]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Challenge.lean#L33
-[joint]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean#L16
-[dimension]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean#L47
-[coefficient]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L36
-[defined]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L53
-[positive]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Measurement/Triple.lean#L95
+[joint]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean#L16
+[dimension]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean#L47
+[coefficient]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L36
+[defined]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L53
+[positive]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Triple.lean#L95
 [definition]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Measurement.lean#L33
-[state]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/work/STATE.md
+[state]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/work/STATE.md

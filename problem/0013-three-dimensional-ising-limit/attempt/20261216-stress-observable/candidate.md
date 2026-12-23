@@ -43,5 +43,5 @@ $$
 
 这限制了逐格成立的精确恒等式。现有 [平移 Ward](charge.md) 只要求相应的连续极限，故没有冲突。
 
-[index]: ../../../../../Topic/three-dimensional-ising/result/RESULT.out.md#L8152
-[exponent]: ../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Model/Exponent.lean#L21
+[index]: https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/RESULT.out.md#L8152
+[exponent]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Model/Exponent.lean#L21

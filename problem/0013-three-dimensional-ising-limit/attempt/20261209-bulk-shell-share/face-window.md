@@ -25,9 +25,9 @@ $$
  \sum_{i\in P^\circ}l_i v_i\ge c R^{-2}.                            \tag{F9}
 $$
 
-同理可把 $a$ 取在任意预定的、与 $W_i$ 分离且有外壁余量的体窗。这里为两个不对称的深窗分别取柱，未假设面上的磁响应均匀。[有限立方的临界出口](../20261208-fast-decaying-interaction/clean-bulk-bound.md) · [加权两访式 (2)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/seam-two-scale-transfer.md)
+同理可把 $a$ 取在任意预定的、与 $W_i$ 分离且有外壁余量的体窗。这里为两个不对称的深窗分别取柱，未假设面上的磁响应均匀。[有限立方的临界出口](../20261208-fast-decaying-interaction/clean-bulk-bound.md) · [加权两访式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/seam-two-scale-transfer.md)
 
-有时单盒的面内二点比出口供给的 $R^{-2}$ 大。取贴面的自由立方 $D_0=[0,2L_0]\times[-L_0,L_0]^2$，$L_0=\lfloor R/16\rfloor$，第一坐标为向内深度。置 $r=\lfloor L_0/2\rfloor$、$b_R^\partial=G_{D_0}((0,0,0),(0,r,0))$。对每个 $i\in P^\circ$，将此立方横向平移至以 $i$ 为面心。对于 $r/3\le k\le r/2$，沿对角面 $n-x=-k$ 将 $(0,r,0)$ 反射至 $(r-k,k,0)$，$n$ 为法向、$x$ 为第一切向坐标。原面点所在的短侧 $x>n+k$ 整个反射入立方，源在长侧。故新的二点至少为 $b_R^\partial$。给定每对镜站同号或异号后，长侧的和号、长减短的差号及未配站之间的有效耦合非负，长侧源与差号的期望由 GKS 下盖为零。在固定深度再沿切向坐标面与对角面作同样折叠，将 $(k,0)$ 移至任意 $|u|_1\le k$ 的位置，二点只增。由此得到 $\asymp R^3$ 个离面和侧壁都有固定比例余量的体站，每站至 $i$ 均有这个下界。用上段加权两访将它们送到 $U,V$，得到 $l_i,v_i\ge c\max(R^{-2},b_R^\partial)$，常数对所选宽度一致。[不等半盒的坐标折叠](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-flux.md)
+有时单盒的面内二点比出口供给的 $R^{-2}$ 大。取贴面的自由立方 $D_0=[0,2L_0]\times[-L_0,L_0]^2$，$L_0=\lfloor R/16\rfloor$，第一坐标为向内深度。置 $r=\lfloor L_0/2\rfloor$、$b_R^\partial=G_{D_0}((0,0,0),(0,r,0))$。对每个 $i\in P^\circ$，将此立方横向平移至以 $i$ 为面心。对于 $r/3\le k\le r/2$，沿对角面 $n-x=-k$ 将 $(0,r,0)$ 反射至 $(r-k,k,0)$，$n$ 为法向、$x$ 为第一切向坐标。原面点所在的短侧 $x>n+k$ 整个反射入立方，源在长侧。故新的二点至少为 $b_R^\partial$。给定每对镜站同号或异号后，长侧的和号、长减短的差号及未配站之间的有效耦合非负，长侧源与差号的期望由 GKS 下盖为零。在固定深度再沿切向坐标面与对角面作同样折叠，将 $(k,0)$ 移至任意 $|u|_1\le k$ 的位置，二点只增。由此得到 $\asymp R^3$ 个离面和侧壁都有固定比例余量的体站，每站至 $i$ 均有这个下界。用上段加权两访将它们送到 $U,V$，得到 $l_i,v_i\ge c\max(R^{-2},b_R^\partial)$，常数对所选宽度一致。[不等半盒的坐标折叠](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-flux.md)
 
 ## 从面对面的键数换成接通率
 

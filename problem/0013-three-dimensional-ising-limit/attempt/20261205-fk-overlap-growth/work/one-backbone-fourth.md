@@ -11,7 +11,7 @@
  \boxed{\quad \frac d3=E_\gamma[1-V_\gamma/V],\qquad
  \frac d3\le E_\gamma\!\left[1-\frac{G_{D-S}(f,f)}{V}\right]\le\frac d2 .\quad}   \tag{1}
 \]
-这是一份原电流上的一条有序路。第二式说明，仅删这条路的站，就至少得到删去完整两源加真空磁根平均损失的三分之二。于是固定宏观窗的非高斯四阶证书与单条有序路的固定份额磁损等价。定序的等式、端点误差、删站比较与两条有序路的共站率已在 Yang–Mills transfer 的原稿中给出。这里将终站积分显式求和，并将这些比较用于在线查询及真实停车图上的续路。[原单路删键 (14)–(17) 与三配对 (6)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/routed-pair-switch.md#只揭一条奇边骨架后的普通-ising-两点)
+这是一份原电流上的一条有序路。第二式说明，仅删这条路的站，就至少得到删去完整两源加真空磁根平均损失的三分之二。于是固定宏观窗的非高斯四阶证书与单条有序路的固定份额磁损等价。定序的等式、端点误差、删站比较与两条有序路的共站率已在 Yang–Mills transfer 的原稿中给出。这里将终站积分显式求和，并将这些比较用于在线查询及真实停车图上的续路。[原单路删键 (14)–(17) 与三配对 (6)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/routed-pair-switch.md#只揭一条奇边骨架后的普通-ising-两点)
 
 ## 一份四源的首次配对
 

@@ -41,7 +41,7 @@
                    P(D_m)\ \le\
              \frac{4\chi_H(m)}{V^3}\sum_z F(z)^6 .                  \tag{3}
 \]
-给每色各补独立真空，其完整标记分量包含原奇根。完整分量的一访等式给 \(P(z\in B_i)\le F(z)^2/V\)。两访链上界给 \(P(z,w\in S)\le4F(z)G_H(z,w)F(w)/V\)，包括 \(z=w\) 和重合源端。三色独立，求近点对的期望得到 \(4V^{-3}\sum_{\|z-w\|\le m}F(z)^3G_H(z,w)F(w)^3\)。用 \(2F(z)^3F(w)^3\le F(z)^6+F(w)^6\) 即证。[两访链的有限图证明，式 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
+给每色各补独立真空，其完整标记分量包含原奇根。完整分量的一访等式给 \(P(z\in B_i)\le F(z)^2/V\)。两访链上界给 \(P(z,w\in S)\le4F(z)G_H(z,w)F(w)/V\)，包括 \(z=w\) 和重合源端。三色独立，求近点对的期望得到 \(4V^{-3}\sum_{\|z-w\|\le m}F(z)^3G_H(z,w)F(w)^3\)。用 \(2F(z)^3F(w)^3\le F(z)^6+F(w)^6\) 即证。[两访链的有限图证明，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
 
 现在取原无限格的分支 \(p_*=\liminf_{s\to\infty}[-\log G(0,\lfloor s\rfloor e_1)]/\log s=3/2\)，以及旧四点下界的共同好尺度 \(R\)。窗是固定形状的光滑非负体窗，归一到总权为常数，故每站权重 \(O(R^{-3})\)。旧选尺给 \(R^3G(0,Re_1)^2\gtrsim B_R/\log R\)、\(V\asymp G(0,Re_1)\)、\(d_Y=-\kappa_4(Y)/V^2\gtrsim1/\log R\)。完整红根的首次成功率 \(q\ge d_Y/3\)，两次都成功的概率 \(qr=E[P(T_1<\infty\mid S)^2]\ge q^2\)。[原四窗的选尺与方差](../../20261205-four-source-bubble/four-point.md#共同尺度的结论) · [首次成功与原四阶](native-bypass.md#用一枚红根做两次独立的原格测试)
 

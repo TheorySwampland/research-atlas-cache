@@ -39,4 +39,4 @@ $$
 * 垂直求值与变换见[奇素秩周期](work/vertical.md)、[奇素秩合成](work/odd.md)及[秩二变换](work/rank-two.md)。早期保留的陪集条件由英文稿的逐通量推导消去。
 * 属一曲面与其他独立材料见[属一计算](work/elliptic.md)、[无截面形变](work/torsor.md)、[内在虚 Chern 类](work/projective-cone.md)、[扭曲零纤维度](work/twisted-elliptic.md)、[带点类退化](work/elliptic-point.md)、[变动周期](work/variable-period.md)和[秩三预备稿](work/interpolation-prime.md)。
 * 秩二另有[直接 Laurent 证明](work/strong-mochizuki.md)、[逐系数可达比较](work/comparison.md)和[依赖规范理论比较](work/twisted.md)的[转移推导](work/transfer.md)。最后一条的高荷比较有单独的审读风险。统一主稿在秩二同样采用曲线换壁和标记矩。
-* [本机只读旧报告](../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality-2/output/report.md)的范围和历史复核见[版本记录](work/source.md)。
+* [本机只读旧报告](https://github.com/TheorySwampland/vafa-witten-duality/blob/main/research/vafa-witten-s-duality-2/output/report.md)的范围和历史复核见[版本记录](work/source.md)。

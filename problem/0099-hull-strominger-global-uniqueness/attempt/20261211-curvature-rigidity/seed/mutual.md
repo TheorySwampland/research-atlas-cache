@@ -168,7 +168,7 @@ The last term contracts the row, matrix and column. Here
  \Pi_K=P(a)+P(x-|v|^2/a)
     +2i\frac{a}{x-|v|^2/a}\partial(v/a)\wedge\bar\partial(\bar v/a).
 \]
-For verification use the [triangular Bott–Chern formula](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/positive-potential.md) for the block factorization
+For verification use the [triangular Bott–Chern formula](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/positive-potential.md) for the block factorization
 \[
  H=\begin{pmatrix}I&0\\ V&1\end{pmatrix}
    \begin{pmatrix}K&0\\0&e\end{pmatrix}

@@ -58,7 +58,7 @@
 \[
  P(|C_z\cap W_2|\ge a_0\chi\mid z\leftrightarrow a)\ge p_0>0 .          \tag{3}
 \]
-这里的 \(a_0,p_0\) 对所有 \(L,z,a\) 一致。[三标与删簇平方](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/vacuum-palm-occupation.md) · [四标圈界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/vacuum-magnetic-angle.md)
+这里的 \(a_0,p_0\) 对所有 \(L,z,a\) 一致。[三标与删簇平方](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/vacuum-palm-occupation.md) · [四标圈界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/vacuum-magnetic-angle.md)
 
 在同一条件律下，再次用三标上盖，
 \[

@@ -35,7 +35,7 @@
         {\int e^{-tm}\,\nu(dm)},\qquad
           H(v)=\frac{\sinh v}{v},\quad H(0)=1 .                       \tag{4}
 \]
-对单质量直接作球面积分即得乘子 \(H(sm)\)。在 \(e^{-tm}\nu(dm)\) 的归一概率下，\(T_s'(t)=-\operatorname{Cov}(m,H(sm))<0\)，条件是 \(s>0\) 且质量支撑含至少两点。可在 \(t>s\) 的紧子区间内逐项微分。这个球面乘子已用于磁谱扫除。[既有的球平均公式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/two-leg-spectral-sweep.md) · [实际临界切核及穿孔区收敛](../../20261202-comparator-b-d/work/actual-plane-trace.md)
+对单质量直接作球面积分即得乘子 \(H(sm)\)。在 \(e^{-tm}\nu(dm)\) 的归一概率下，\(T_s'(t)=-\operatorname{Cov}(m,H(sm))<0\)，条件是 \(s>0\) 且质量支撑含至少两点。可在 \(t>s\) 的紧子区间内逐项微分。这个球面乘子已用于磁谱扫除。[既有的球平均公式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/two-leg-spectral-sweep.md) · [实际临界切核及穿孔区收敛](../../20261202-comparator-b-d/work/actual-plane-trace.md)
 
 取 \(F_3=F_2\) 为另一枚独立编号，允许二者抽到同站。对 \(s\in[s_0,s_1]\)，两壳各自的 \(g_j(s)/g_j(0)\) 是其半径上 \(T_s(t)\) 的正加权平均。两径向支撑有正间隔，因此内壳的增加倍数一致严格较大。离散光滑窗和初始系数 \(c_1=G_D(F_2,F_2),\ c_2=c_3=G_D(F_1,F_2)\) 的磁量均有固定上下界（以 \(h_R\) 为单位）。由 (2) 的赔率公式
 \[
@@ -44,7 +44,7 @@
 \]
 可取 \(\delta>0\)，使 \(L_1^0(x)\ge L_1(0\text{ 步})+2\delta\) 对带内的每个格点均成立。先取起点为球心，再由连续性将 \(A\) 取为一枚直径为小固定倍数 \(R\) 的光滑窗。格化和球面跨一步的误差可同样吸收。
 
-例如 \(K_0(t)\propto t^{-3/2}\) 时，令 \(v=s/t\)，则 \(T_s(t)=2/(\sqrt{1+v}+\sqrt{1-v})\)。内壳较强的提升在每个固定 \(0<s<t\) 已经可见。真实轴向二点具有指数 \(-3/2\) 的正则变化时，穿孔区实际极限就是这枚核。只知道 \(q(r)=r^{-3/2+o(1)}\) 仍容许质量结构随子列变化。若只有一个空间质量，(4) 对 \(t\) 为常数。实际候选中，无库仑切向时已能选择多质量切向；平方泡抽样的正质量方差分支也有这种切向。单质量分支仍须另行处理。[无库仑时的选列](../../20261202-comparator-b-d/work/reflected-boundary-rank.md#why-one-actual-tangent-has-enough-masses) · [实际泡权的两种质量行为](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marginal-kinetic-matching.md)
+例如 \(K_0(t)\propto t^{-3/2}\) 时，令 \(v=s/t\)，则 \(T_s(t)=2/(\sqrt{1+v}+\sqrt{1-v})\)。内壳较强的提升在每个固定 \(0<s<t\) 已经可见。真实轴向二点具有指数 \(-3/2\) 的正则变化时，穿孔区实际极限就是这枚核。只知道 \(q(r)=r^{-3/2+o(1)}\) 仍容许质量结构随子列变化。若只有一个空间质量，(4) 对 \(t\) 为常数。实际候选中，无库仑切向时已能选择多质量切向；平方泡抽样的正质量方差分支也有这种切向。单质量分支仍须另行处理。[无库仑时的选列](../../20261202-comparator-b-d/work/reflected-boundary-rank.md#why-one-actual-tangent-has-enough-masses) · [实际泡权的两种质量行为](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marginal-kinetic-matching.md)
 
 ## 在整段磁路上同时成立
 
@@ -86,7 +86,7 @@
 
 这里需要相对精度。固定 \(n\) 时，凡 \(D-S\) 仍有去外区的路，(7) 的分子有统一下界 \(c_n>0\)。为证，在距 \(x\) 为大固定 \(L_n\) 处取 \(z\)，用一条避开 \(S\) 的路从 \(x\) 到 \(z\)，长度至多只依 \(n,L_n\) 的常数。先在局部盒内走一条简单出路，再走完整的盒外。取 \(L_n\) 大到使 \(\sum_{u\in Q_{n+1}(x)}G_D(z,u)<1/4\)；可先对全格选择并充分耗尽。有限位移的 \(G_D(u,F)/G_D(z,F)\to1\) 在两枚远壳及带内 \(x\) 上一致，由平移光滑窗得到。\(zF\) 增广磁根碰到局部盒的概率遂小于 \(1/2\)，用逐站一访求和。其本色源路径若避开该盒，删去 \(S\) 后仍连通。由不同域换源得 \(G_{D-S}(z,F)\ge G_D(z,F)/2\)。沿刚才的简单路逐键用 GKS，得到 \(G_{D-S}(x,F)\ge(\tanh\beta_c)^{|\pi|}G_{D-S}(z,F)\)。最后，(7) 的真空概率至少 \(e^{-\beta_c|S|}\)，由物理配分比直接可见。这就给出所需下界。[删键后在真源色上检查通路](magnetic-cut.md#留下一条可绕行的真通路)
 
-因此在两壳间，(7) 的两个倍率相除趋一，对所有可行的局部删集同时成立。慢对角取 \(n(R)\to\infty\)，并要求 \(n(R)=o(R)\)。在 (1) 中先除去 \(I_{\rm loc}\) 的两个倍率，得到余下 \(J\) 对内壳的相对存活至多为 \(1-\epsilon/2\) 乘外壳的相对存活，后者至多一。对 \(D'\to D'-J\) 用不同域换源，补一份删后真空只会帮助原源色恢复连接，从而得到 (6) 后的实路接触。该论证给出发散的剔除半径，速率取决于三维原电流的局部混合。[不同域交换与删边断开 (4)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/magnetic-current-bridge.md#完全删去后的精确断开试验)
+因此在两壳间，(7) 的两个倍率相除趋一，对所有可行的局部删集同时成立。慢对角取 \(n(R)\to\infty\)，并要求 \(n(R)=o(R)\)。在 (1) 中先除去 \(I_{\rm loc}\) 的两个倍率，得到余下 \(J\) 对内壳的相对存活至多为 \(1-\epsilon/2\) 乘外壳的相对存活，后者至多一。对 \(D'\to D'-J\) 用不同域换源，补一份删后真空只会帮助原源色恢复连接，从而得到 (6) 后的实路接触。该论证给出发散的剔除半径，速率取决于三维原电流的局部混合。[不同域交换与删边断开 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/magnetic-current-bridge.md#完全删去后的精确断开试验)
 
 ## 四阶要支付的磁腿
 

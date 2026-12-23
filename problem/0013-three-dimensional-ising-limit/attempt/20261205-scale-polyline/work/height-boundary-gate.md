@@ -66,7 +66,7 @@
  \le C_k\|G_U\|_{\rm op}^{k-2}\sum_{x,y\in U}G_H(x,y)^2
  \le d^{k/2+1+o(1)} .
 \]
-二维面的一次核行和是 \(d^{1/2+o(1)}\) 的上界，平方核行和一致有界。取足够大的固定 \(k\) 作 Markov 估计即可。[有限图的多标记单圈界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md#用一条圈控制同一分量的多点访问)
+二维面的一次核行和是 \(d^{1/2+o(1)}\) 的上界，平方核行和一致有界。取足够大的固定 \(k\) 作 Markov 估计即可。[有限图的多标记单圈界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md#用一条圈控制同一分量的多点访问)
 
 其二，
 \[

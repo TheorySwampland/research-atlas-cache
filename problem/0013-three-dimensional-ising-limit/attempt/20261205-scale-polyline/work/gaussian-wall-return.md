@@ -1,6 +1,6 @@
 # 把全高斯反设用于拆壁
 
-考虑原最近邻临界无限体积自由态。反设为方差归一化场的所有子列极限均高斯。取已有的无界二点好尺度，四个对称体窗的权重各自和为一，窗间二点记 \(C_R\)，单窗方差记 \(V_R\)。记 \(K_H=-\kappa_{4,H}(M_1,M_2,M_3,M_4)\)。壁是八房间构造中的有限层格点，包括内部隔面与外壁。壁键的增强与入口键的削弱分开计量。[拆壁时保持六个二点的路径](../../20261205-local-interaction-tuning/calibrated-spin-tree/matched-path.md) · [全高斯下的两点分支及可用记录](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/ENTRY.md)
+考虑原最近邻临界无限体积自由态。反设为方差归一化场的所有子列极限均高斯。取已有的无界二点好尺度，四个对称体窗的权重各自和为一，窗间二点记 \(C_R\)，单窗方差记 \(V_R\)。记 \(K_H=-\kappa_{4,H}(M_1,M_2,M_3,M_4)\)。壁是八房间构造中的有限层格点，包括内部隔面与外壁。壁键的增强与入口键的削弱分开计量。[拆壁时保持六个二点的路径](../../20261205-local-interaction-tuning/calibrated-spin-tree/matched-path.md) · [全高斯下的两点分支及可用记录](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/ENTRY.md)
 
 ## 一个普通二点就能反驳全高斯
 
@@ -21,11 +21,11 @@
  \sup_{H}\frac{-\kappa_{4,H}(M_{i_1},M_{i_2},M_{i_3},M_{i_4})}{V_R^2}
        \longrightarrow0 .                                             \tag{1}
 \]
-上确界遍历此范围内的零场铁磁加壁、弱入口图，窗可重复；两点配准也允许。这里 \(j_R\) 是每个壁站额外键强之和的最大值。覆盖的强度量级为 \(1/(\sqrt R\,w(R))\)。[好尺度的对角包络](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/ordered-packet-supply.md) · [尖锐面上的联合矩](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md)
+上确界遍历此范围内的零场铁磁加壁、弱入口图，窗可重复；两点配准也允许。这里 \(j_R\) 是每个壁站额外键强之和的最大值。覆盖的强度量级为 \(1/(\sqrt R\,w(R))\)。[好尺度的对角包络](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/ordered-packet-supply.md) · [尖锐面上的联合矩](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md)
 
 证明时，用一个质量 \(O(1)\) 的固定光滑体窗上盖四个窗，另在壁所在的有限张坐标平面上各加一个非负切向光滑窗，其站权为 \(R^{-2}\psi\)，在相关面片上 \(\psi\ge1\)。它们的和记为 \(b\)。原全格中 \(K_I(b,b,b,b)=o(h_R^2)\)。固定宏观厚度时，将各面窗沿法向抹平，所得是普通体测试；让厚度再趋零，尖锐面迹的均方与高矩界给联合四矩及其 Wick 值的传递。这一步只针对原态。对壁站 \(u\)，有 \((G_I b)(u)\le C h_R\)。体项由三维内壳求和给出。单张面在半径 \(t\) 的二幂壳贡献至多 \(C R^{-2}t^2h_R(R/t)^{3/2}\)，求和后为 \(O(h_R)\)，对附近平移面同样成立。
 
-把壁上所有正的增强写成非负对称矩阵 \(P\)，因此 \(P G_I b\le Cj_Rh_R{\bf1}_S\le Cj_RR^2 h_R b\)。选 \(c_0\) 使右侧至多 \(\rho b,\ \rho<1\) 固定。四阶输运给 \(K_{I+P}(b^4)\le (1-\rho)^{-4}K_I(b^4)\)，其中 \(b^4\) 指四槽均为 \(b\)。入口减弱及各窗上盖再由铁磁负四阶的逐槽非负和增键单调性处理。可先在有限自由宿主中使用全格二点作为上盖，再固定 \(R\) 作自由耗尽。这证明 (1)。[正加键的四阶输运式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md) · [增键单调性及勘误](https://arxiv.org/html/2611.09151v1)
+把壁上所有正的增强写成非负对称矩阵 \(P\)，因此 \(P G_I b\le Cj_Rh_R{\bf1}_S\le Cj_RR^2 h_R b\)。选 \(c_0\) 使右侧至多 \(\rho b,\ \rho<1\) 固定。四阶输运给 \(K_{I+P}(b^4)\le (1-\rho)^{-4}K_I(b^4)\)，其中 \(b^4\) 指四槽均为 \(b\)。入口减弱及各窗上盖再由铁磁负四阶的逐槽非负和增键单调性处理。可先在有限自由宿主中使用全格二点作为上盖，再固定 \(R\) 作自由耗尽。这证明 (1)。[正加键的四阶输运式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md) · [增键单调性及勘误](https://arxiv.org/html/2611.09151v1)
 
 第一节的单房间判据因此允许剩下这笔壁增强。即使其它房间全开，给定真实壁号后 \(A\) 的磁化仍不超过同入口全正壁值 \(m_R\)。已知实场饱和界直接用于 \(H\)，给 \(-\kappa_{4,H}(A,B,B,B)\ge 3\langle AB\rangle_H^3/(2m_R^2)\)。在 \(m_R^2=C_R\) 时，(1) 迫使 \(\langle AB\rangle_H/C_R\to0\)，统一于这段增强量。在六个二点已匹配的路径上则有 \(\langle AB\rangle_H=C_R\)，于是全正壁读数须满足 \(m_R(\lambda)^2/C_R\to\infty\) 才能进入 (1) 的区间。两式测量的入口条件不同。
 

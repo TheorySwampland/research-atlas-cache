@@ -22,7 +22,7 @@
  1-C\alpha\le E m^2\le \sum_{u\in U}b_u G_I(Y,u),
  \qquad \sum_{u\in U} b_u\ge c/\sqrt h .                            \tag{2}
 \]
-首个下界使用此份 \(U\) 已经成功。每个 \(b_u\le G_I(Y,u)\le C\sqrt h\)，所以至少需要 \(c/h\) 枚原站才能达到所需预测量。更精确的账目是 (2) 的实际 \(b_u\)：其它已报站全部移去以后，从该站进入磁窗的二点仍须合计够大。对一个单独的本色根，还可用已有结果 \(N_S=\operatorname{Var}E[Y\mid\sigma_S]\le\Pr(K\cap S\ne\varnothing)\) 及其精确的 \(\chi^2\) 余项。各次根在变动余图中抽取时，不能把它们误当成独立的原本色根来套这一上界。[一枚本色根的真实自旋预测](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/root-spin-prediction.md#一枚普通本色根保留多少信息)
+首个下界使用此份 \(U\) 已经成功。每个 \(b_u\le G_I(Y,u)\le C\sqrt h\)，所以至少需要 \(c/h\) 枚原站才能达到所需预测量。更精确的账目是 (2) 的实际 \(b_u\)：其它已报站全部移去以后，从该站进入磁窗的二点仍须合计够大。对一个单独的本色根，还可用已有结果 \(N_S=\operatorname{Var}E[Y\mid\sigma_S]\le\Pr(K\cap S\ne\varnothing)\) 及其精确的 \(\chi^2\) 余项。各次根在变动余图中抽取时，不能把它们误当成独立的原本色根来套这一上界。[一枚本色根的真实自旋预测](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/root-spin-prediction.md#一枚普通本色根保留多少信息)
 
 ## 所有近对原符号的最佳二次预测
 
@@ -61,7 +61,7 @@
  E_U\|\Pi_{\mathcal P_r(U)}(Y^2-1)\|_2^2
                         \le L^{-3(1-\theta)/2+o(1)}.                 \tag{7}
 \]
-这覆盖所有原近邻键能及其任意有号、依报告选出的组合。[带源根的一访、两访](../../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths)
+这覆盖所有原近邻键能及其任意有号、依报告选出的组合。[带源根的一访、两访](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-endpoint-path-defect.md#3-a-two-leg-capacity-and-forced-native-paths)
 
 完整报告中 \(S_U=E[Y^2\mid\sigma_U]\) 本来就只依相对符号。成功时给定绝对符号，\(Y-m\) 一致次高斯且方差至多 \(C\alpha\)，故
 \[
@@ -126,7 +126,7 @@
             -3\operatorname{Var}\!\left(\sum_{j<\infty}Q_j\right)
             +O(\alpha).                                              \tag{11}
 \]
-确实，原完整 FK 式为 \(d_I=2E\sum_A w_A^4-3\operatorname{Var}\sum_Aw_A^2\)，且 \(E(\sum_A w_A^2)^2\le E Y^4\le3\)。用 (10) 的二矩误差删去未命中部分即可。式 (11) 一侧按每枚实际删根**首次得到的原簇**给四次质量，另一侧只付这些簇的方差质量总和的波动。许多站或多枚根遇见同一簇时始终只算一份符号。若能在同一列证明两笔之差有固定正下界，就有严格回传。已知近根定额既不保证第一笔有足够多真实原窗质量，也不给第二笔的波动上盖；式 (7) 说明加性局部键能无法代替这笔比较。[原 FK 磁簇的条件四阶及逐簇读号](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/cluster-magnetic-prediction.md)
+确实，原完整 FK 式为 \(d_I=2E\sum_A w_A^4-3\operatorname{Var}\sum_Aw_A^2\)，且 \(E(\sum_A w_A^2)^2\le E Y^4\le3\)。用 (10) 的二矩误差删去未命中部分即可。式 (11) 一侧按每枚实际删根**首次得到的原簇**给四次质量，另一侧只付这些簇的方差质量总和的波动。许多站或多枚根遇见同一簇时始终只算一份符号。若能在同一列证明两笔之差有固定正下界，就有严格回传。已知近根定额既不保证第一笔有足够多真实原窗质量，也不给第二笔的波动上盖；式 (7) 说明加性局部键能无法代替这笔比较。[原 FK 磁簇的条件四阶及逐簇读号](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/cluster-magnetic-prediction.md)
 
 ## 用一枚事前设计的原格磁根定位整笔幅度涨落
 
@@ -158,7 +158,7 @@
                            \right]_+^2.                              \tag{14}
 \]
 事实上 \(K_I(Y,Y,A,A)=2q-\operatorname{Cov}(Y^2,A^2)\le
-\sqrt{K_I(Y^4)K_I(A^4)}\le\sqrt{2d_I}\)，第一步用原四槽 Hölder。近对协方差如 (13) 前上盖；远对方差也至多 \(\operatorname{Var}A^2\le2\)。给定 \(\tau\)，\(E(Y^2\mid\tau)=m^2+\operatorname{Var}(Y\mid\tau)\)，最后一项的一致 \(C\alpha\) 上盖支付用 \(m^2\) 替代条件二矩的误差。这给 (14)。因此一个有磁量的方向上，若远对热响应 \(e\) 比 \(2q\) 少定额，就能严格回传。式 (12) 可使 \(q\to1\)；尚未在该几何的实际原符号律上证明所需的固定差额。[原四槽 Hölder](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/first-order-current-diagonal.md#四端接通与原磁源的-hölder-不等式)
+\sqrt{K_I(Y^4)K_I(A^4)}\le\sqrt{2d_I}\)，第一步用原四槽 Hölder。近对协方差如 (13) 前上盖；远对方差也至多 \(\operatorname{Var}A^2\le2\)。给定 \(\tau\)，\(E(Y^2\mid\tau)=m^2+\operatorname{Var}(Y\mid\tau)\)，最后一项的一致 \(C\alpha\) 上盖支付用 \(m^2\) 替代条件二矩的误差。这给 (14)。因此一个有磁量的方向上，若远对热响应 \(e\) 比 \(2q\) 少定额，就能严格回传。式 (12) 可使 \(q\to1\)；尚未在该几何的实际原符号律上证明所需的固定差额。[原四槽 Hölder](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/first-order-current-diagonal.md#四端接通与原磁源的-hölder-不等式)
 
 实际上可要求各条线的**横向位置**分开。写 \(A=\sum_j A_j\)，其中 \(j\) 指不同线，\(p_j\) 是横截面上的地址。对每一份每胞取一线的样本，均有
 \[

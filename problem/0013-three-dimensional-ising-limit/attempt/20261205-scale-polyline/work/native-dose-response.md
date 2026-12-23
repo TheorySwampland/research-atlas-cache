@@ -67,7 +67,7 @@
  \le \frac{C_f}{(1-r)^4}[-\kappa_{4,F_L}(m_\Lambda)] .
  \tag{3}
 \]
-第二步用 \(0\le g_i\le C/[(1-r)L^3]\) 和逐站四阶的符号。输运来自耦合导数中四条二点腿及一个非正的六阶扣项。[有限图的正耦合输运 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md) · [Sylvester 的六阶符号](https://link.springer.com/article/10.1007/BF01608973)
+第二步用 \(0\le g_i\le C/[(1-r)L^3]\) 和逐站四阶的符号。输运来自耦合导数中四条二点腿及一个非正的六阶扣项。[有限图的正耦合输运 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md) · [Sylvester 的六阶符号](https://link.springer.com/article/10.1007/BF01608973)
 
 原自由盒满足 \(\|G_F\|_\infty\le C\chi_L\le C'L^3 V_F\)，同族的新增键满足 \(\|J\|_\infty\le C/(b^3v_b^{\rm f})\)。取充分小的固定 \(c_0>0\)，则 \(u\le c_0 b^3v_b^{\rm f}/(L^3V_F)\) 保证 \(r\le1/2\)。此段任一模型在原单位有四窗固定下界，都将由 (3) 给原格整盒固定四阶。另一方面，在 \(\mathcal G\) 下，按 \(V_F\) 配准的一族从 \(K_{F_L}/V_F^2=o(1)\) 出发，由 (2) 在每个固定正剂量都发散。连续性及增键单调性给首次达到 \(K_{F_L+u_*J^{(F)}}/V_F^2=1\) 的 \(u_*(L)\)，满足
 \[

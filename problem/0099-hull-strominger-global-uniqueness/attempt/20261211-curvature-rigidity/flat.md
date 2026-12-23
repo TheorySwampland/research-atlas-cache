@@ -24,7 +24,7 @@ We record the identities used in the estimates.
  S^l{}_k=u_{k\bar l}-\sum_i\nabla_{\bar i}T^l{}_{ik}.
 \tag{2}
 \]
-To check (2), the Chern identity \(\nabla_{\bar j}T^l{}_{ik}=R_{k\bar j}{}^l{}_i-R_{i\bar j}{}^l{}_k\) follows by differentiating the holomorphic connection matrices. Thus the right contraction of curvature after interchanging holomorphic indices is \(\sum_i R_{k\bar i}{}^l{}_i\). Taking its conjugate gives \(\sum_i R_{i\bar k}{}^i{}_l=(\operatorname{Tr}R)_{l\bar k}+\nabla_{\bar k}\tau_l=u_{l\bar k}\), since \(\operatorname{Tr}R=2\partial\bar\partial u\) in coefficient notation. This is the divergence identity from the [earlier flag calculation](../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/positive-potential.md).
+To check (2), the Chern identity \(\nabla_{\bar j}T^l{}_{ik}=R_{k\bar j}{}^l{}_i-R_{i\bar j}{}^l{}_k\) follows by differentiating the holomorphic connection matrices. Thus the right contraction of curvature after interchanging holomorphic indices is \(\sum_i R_{k\bar i}{}^l{}_i\). Taking its conjugate gives \(\sum_i R_{i\bar k}{}^i{}_l=(\operatorname{Tr}R)_{l\bar k}+\nabla_{\bar k}\tau_l=u_{l\bar k}\), since \(\operatorname{Tr}R=2\partial\bar\partial u\) in coefficient notation. This is the divergence identity from the [earlier flag calculation](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/positive-potential.md).
 * By [the metric identity (5)](comparison.md), its trace, and anomaly,
 \[
  |S|\le C(|T|^2+a|R|^2),\qquad
@@ -140,4 +140,4 @@ Apply this to all \(R_{i\bar j}\). The relation \(R_{j\bar i}=R_{i\bar j}^\dagge
 
 Integrate (8) against \(w\,d\mu\) and insert (5)–(7). This gives \(E_R\le C\epsilon E_R\). If \(\epsilon<\epsilon_3\) for sufficiently small universal \(\epsilon_3\), then \(E_R=0\). Thus \(R=0\) and (5) also gives \(T=0\). Downstairs the metric is Kähler and the balance equation fixes the volume density up to a constant, so it is Ricci-flat. The harmonic prescription fixes its Kähler class. Calabi–Yau uniqueness and the gauge comparison at the start give \((\omega,h)=(\omega_0,h_0)\).
 
-The existence or impossibility of a nonconstant torus solution with \(a\|R\|_\infty\ge\epsilon_3\) remains open here. The [covering argument](../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/torus-covering.md) still makes any such seed at any positive coupling sufficient to refute the original universal assertion.
+The existence or impossibility of a nonconstant torus solution with \(a\|R\|_\infty\ge\epsilon_3\) remains open here. The [covering argument](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/torus-covering.md) still makes any such seed at any positive coupling sufficient to refute the original universal assertion.

@@ -48,7 +48,7 @@
   G_{\rm shell}-G \le
        \Delta G_{\cdot S} A_S (I-\Delta G_S A_S)^{-1}G_{S\cdot}
 \]
-逐元成立。实际上 \(\dot G\le G A_S G\) 源于负四阶，非负幂级数或有限图比较即得。每窗到每个壳站的原腿至多 \(C h_L\)，故新旧跨窗二点差为 \(O(V_L d)\)。原跨窗二点为 \(O(V_L)\)。普通四点随增键不减，负连通四点的增量以上述六项二点组成的配对差为界，即得 (1)。[有限正剂量的原二点比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md)
+逐元成立。实际上 \(\dot G\le G A_S G\) 源于负四阶，非负幂级数或有限图比较即得。每窗到每个壳站的原腿至多 \(C h_L\)，故新旧跨窗二点差为 \(O(V_L d)\)。原跨窗二点为 \(O(V_L)\)。普通四点随增键不减，负连通四点的增量以上述六项二点组成的配对差为界，即得 (1)。[有限正剂量的原二点比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md)
 
 剩余 \(p_*=3/2\) 分支有 \(G(x,y)\le C_\epsilon(1+|x-y|)^{-3/2+\epsilon}\)。壳包含在六个厚 \(O(k)\) 的平面层之并。对每一固定深度的二维截面求和，得 \(\|G_S\|_\infty\le C_\epsilon kL^{1/2+\epsilon}\)。于是固定 \(s/L=\eta>0\) 时，以下两个条件若在同一无界好尺度列同时成立，就直接得到原四窗固定正下界：
 

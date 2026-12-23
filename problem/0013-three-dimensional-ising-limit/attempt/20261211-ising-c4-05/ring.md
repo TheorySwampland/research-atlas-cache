@@ -25,7 +25,7 @@ $$
 
 ## 软权重下的旧环混合
 
-使用 `a25e2032` 的[稀疏钉点环例 (1)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/sparse-cycle-pinning.md)。
+使用 `a25e2032` 的[稀疏钉点环例 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/sparse-cycle-pinning.md)。
 $$
  \nu=(1-\delta)\rho+\frac{\delta}{2}(\delta_{\bf+}+\delta_{\bf-}),
  \quad \delta=\frac{2t^m}{(1+t^m)^2},\qquad

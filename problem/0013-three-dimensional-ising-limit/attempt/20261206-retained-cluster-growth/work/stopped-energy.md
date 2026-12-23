@@ -31,7 +31,7 @@
 \[
                          E V\le C s^2.                                \tag{3}
 \]
-事实上可对九张确定缝面的一切物理键对求和。条件能量协方差非负，所以只留 \(T\) 不会增加这个上盖。由 (2)，每条键所见的二点乘积的和一致有界。原格二点上盖为 \(G_\infty(x)\le C_\eta(1+|x|)^{-3/2+\eta}\)，取 \(\eta<1/2\)。半径 \(r\) 的球在固定张数的面上只见 \(O(r^2)\) 个站，平方二点的二幂壳和收敛。这给 (3)。若只问相隔至少 \(d\) 的键对，总上盖为 \(C_\eta s^2d^{-1+2\eta}\)。[全高斯反设下的原格二点上盖](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+事实上可对九张确定缝面的一切物理键对求和。条件能量协方差非负，所以只留 \(T\) 不会增加这个上盖。由 (2)，每条键所见的二点乘积的和一致有界。原格二点上盖为 \(G_\infty(x)\le C_\eta(1+|x|)^{-3/2+\eta}\)，取 \(\eta<1/2\)。半径 \(r\) 的球在固定张数的面上只见 \(O(r^2)\) 个站，平方二点的二幂壳和收敛。这给 (3)。若只问相隔至少 \(d\) 的键对，总上盖为 \(C_\eta s^2d^{-1+2\eta}\)。[全高斯反设下的原格二点上盖](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 固定 \(\delta>0\)，称 \(K\ge s^{1+\delta}\) 的报告为 \(D_s^*\)。令 \(H\) 的两点均值仍在当前报告上取。对 \(D_s^*\)，有
 \[

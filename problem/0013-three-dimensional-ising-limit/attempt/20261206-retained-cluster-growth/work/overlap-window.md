@@ -17,7 +17,7 @@
  c e_w\lambda^2\le r_1\le C'\lambda,\qquad
  c e_w\lambda^3\le r_2\le r_1 .                                           \tag{2}
 \]
-因而两个远窗量任一个在给定无界列保持正下界，都等价于同列的 \(\lambda\) 保持正下界。同一物理宽度的光滑磁化四点缺口满足 \(d_\varphi(w)\ge c_\varphi r_1\)。所缺是远窗量相对于完整 \(S\) 的正常数下界。[原磁窗反泡图式 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+因而两个远窗量任一个在给定无界列保持正下界，都等价于同列的 \(\lambda\) 保持正下界。同一物理宽度的光滑磁化四点缺口满足 \(d_\varphi(w)\ge c_\varphi r_1\)。所缺是远窗量相对于完整 \(S\) 的正常数下界。[原磁窗反泡图式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 ## 有限图的混合四阶直接给出一枚过窗簇
 
@@ -82,7 +82,7 @@
 \[
              -U_4(a,b,c,e)\ge c N h^4\eta_0^8/B_w .
 \]
-只计每窗内互异的端点就有 \(\asymp N^4\) 种，余项由 Lebowitz 非负缺口舍去。故两窗混合四阶 \(u\ge c N^5 h^4\eta_0^8/B_w\)。又 \(ER\le C N^2 h\)，由 (3) 得 \(EX\ge c N^3h^3\eta_0^8/B_w\)。在较大自由宿主中只走 \(D\) 内的边时，域单调性把这两个单图输入 \(EX,\min g_{xy}\) 都传过去，从 (4) 即给 (2) 的两个下界。常数的改变吸收 \(\eta_0\) 的固定次方。[固定磁端的两种配对下界 (14)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)
+只计每窗内互异的端点就有 \(\asymp N^4\) 种，余项由 Lebowitz 非负缺口舍去。故两窗混合四阶 \(u\ge c N^5 h^4\eta_0^8/B_w\)。又 \(ER\le C N^2 h\)，由 (3) 得 \(EX\ge c N^3h^3\eta_0^8/B_w\)。在较大自由宿主中只走 \(D\) 内的边时，域单调性把这两个单图输入 \(EX,\min g_{xy}\) 都传过去，从 (4) 即给 (2) 的两个下界。常数的改变吸收 \(\eta_0\) 的固定次方。[固定磁端的两种配对下界 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)
 
 上界只用分离窗的 \(\sum g_{xy}^2\le C N^2 h^2\)，以及 \(S\asymp N B_w\)。后者对含 \(D\) 的自由宿主一致成立。取宽 \(s=\lfloor w/M\rfloor\) 的中心子窗，无限图中的平方和至少 \(c s^3 B_s\)。由外圈比较，自由盒损失至多 \(C s^3 J_s/M\)，其中 \(J_s=u_s^2/s^3\le C B_s\)。固定 \(M\) 充分大，再用 MMS 的固定倍径比较 \(B_s\ge c_M B_w\) 即可。上侧由完整无限图直接给出。[外圈平方和比较式 (3)](overlap-collar.md)
 

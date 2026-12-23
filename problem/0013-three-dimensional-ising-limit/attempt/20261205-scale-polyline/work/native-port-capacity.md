@@ -9,7 +9,7 @@
  |E[M_i\mid\text{外部}]|\le\sum_{x\text{ 为接点}}G_D(M_i,x)
             \le m_i L^{-3/2+o(1)} .
 \]
-最后一步用自由二点增域比较及轴二点的 MMS 上界。另可将距窗站 \(cL/2\) 的小立方体补全原键，边界全钉正，给出 \(L^{-3/4+o(1)}\) 的统一上盖。若每枚窗由多个互不相接的原臂承载，可把 \(m_i\) 换为各分量的接点数对该窗在分量上所占质量的加权平均。[剩余分支的正边界磁化界 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [周期格的归一](native-block-amplification.md#原周期格的单位与叶盒的种子)
+最后一步用自由二点增域比较及轴二点的 MMS 上界。另可将距窗站 \(cL/2\) 的小立方体补全原键，边界全钉正，给出 \(L^{-3/4+o(1)}\) 的统一上盖。若每枚窗由多个互不相接的原臂承载，可把 \(m_i\) 换为各分量的接点数对该窗在分量上所占质量的加权平均。[剩余分支的正边界磁化界 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [周期格的归一](native-block-amplification.md#原周期格的单位与叶盒的种子)
 
 ## 臂内部的一张截面
 

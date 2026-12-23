@@ -1,6 +1,6 @@
 # 有限格距的面内增强在原四窗上何时可完整传回
 
-在剩余 \(p_*=3/2\) 分支，取原无限自由态的二点前缀记录。令 \(h=\chi_L/L^3\)，原四枚分离光滑体窗各有总权一，逐站权至多 \(C/L^3\)，方差与 \(h\) 可比。弱化参数仍可按已经到达的模型逐层选择。对上一节的两张柱面，先前知道每键增强 \(u=\varepsilon/(L^2h)\) 时，可能的四点损失至多为 \(C\varepsilon h^2\)。以下证明对每个固定的 \(\varepsilon\)，这笔损失实际为 \(o(h^2)\)，而且可允许 \(\varepsilon\) 随 \(L\) 缓慢发散。所用的是近邻两根在原整数电流中的相遇。[柱面模型](seam-planar-fiber.md) · [固定近根接通](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)
+在剩余 \(p_*=3/2\) 分支，取原无限自由态的二点前缀记录。令 \(h=\chi_L/L^3\)，原四枚分离光滑体窗各有总权一，逐站权至多 \(C/L^3\)，方差与 \(h\) 可比。弱化参数仍可按已经到达的模型逐层选择。对上一节的两张柱面，先前知道每键增强 \(u=\varepsilon/(L^2h)\) 时，可能的四点损失至多为 \(C\varepsilon h^2\)。以下证明对每个固定的 \(\varepsilon\)，这笔损失实际为 \(o(h^2)\)，而且可允许 \(\varepsilon\) 随 \(L\) 缓慢发散。所用的是近邻两根在原整数电流中的相遇。[柱面模型](seam-planar-fiber.md) · [固定近根接通](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/current-ergodic-intersection.md)
 
 ## 一张面、一个带及其热响应
 
@@ -23,7 +23,7 @@
 \[
             0\le t\le T_L=c\log(1/b_L)                               \tag{2}
 \]
-上取充分小的固定 \(c>0\)，积分和连续性给 \(\|H_t-H_0\|_\infty\le C\sqrt{b_L}\)。这是在**实际逐渐变暖的图上**的估计。其证明只在 \(t=0\) 使用近根定理。[正耦合的二阶微分比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md#固定格距的增强跨过有限剂量) · [负四点的铁磁单调性与勘误](https://arxiv.org/abs/2611.09151)
+上取充分小的固定 \(c>0\)，积分和连续性给 \(\|H_t-H_0\|_\infty\le C\sqrt{b_L}\)。这是在**实际逐渐变暖的图上**的估计。其证明只在 \(t=0\) 使用近根定理。[正耦合的二阶微分比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md#固定格距的增强跨过有限剂量) · [负四点的铁磁单调性与勘误](https://arxiv.org/abs/2611.09151)
 
 ## 回到四个原窗
 

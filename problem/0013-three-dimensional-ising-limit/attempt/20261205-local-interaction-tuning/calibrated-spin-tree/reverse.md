@@ -44,6 +44,6 @@
               \frac32\,\frac{y^3}{x},\qquad
        y=\frac{c_1}{C_R},\quad x=\frac{m_R^2}{C_R}.                  \tag{4}
 \]
-这一步沿用已有的 MR4。本次把它施于按 (2) 选出的普通弱化图，并让其余七个房间恢复原键。匹配使 \(x=1\)，目标由一个实际二点读数承担。**沿好尺度有 \(\limsup y>0\) 已足够推出原格非高斯子列。** 对未作精确匹配的方案，读数为 \(y^3/x\)。全开的旧测量相当于 \(y=1,\ x=m_R(\mathbf1)^2/C_R\)。[原混合源与边界磁化上盖 MR2–MR4](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md#1-result-and-original-model-scope)
+这一步沿用已有的 MR4。本次把它施于按 (2) 选出的普通弱化图，并让其余七个房间恢复原键。匹配使 \(x=1\)，目标由一个实际二点读数承担。**沿好尺度有 \(\limsup y>0\) 已足够推出原格非高斯子列。** 对未作精确匹配的方案，读数为 \(y^3/x\)。全开的旧测量相当于 \(y=1,\ x=m_R(\mathbf1)^2/C_R\)。[原混合源与边界磁化上盖 MR2–MR4](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md#1-result-and-original-model-scope)
 
 式 (4) 首先得到一枚 \(A\) 与三枚 \(B\)，仍能提取四个宏观互离的固定磁窗。若左侧除以 \(V_R^2\) 沿列有正常数下界，三枚 \(B\) 中任何两端相距不满 \(\epsilon R\) 的贡献至多 \(C\epsilon^3 V_R^2\)。逐端用 \(-U_4\le 2G(a_i,a_k)G(a_j,a_l)\)，把那两个近端放在不同因子，再对另外两端积分。每条腿至多 \(C V_R\)，而一对近端的窗权为 \(O(\epsilon^3+R^{-3})\)。选固定小 \(\epsilon\)，将 \(B\) 用有限枚直径小于 \(\epsilon R/4\) 的光滑非负分割覆盖。相互远离的项仍有固定总量，有限选取得到一个 \(A\) 中的窗和三个在 \(B\) 中且彼此分离的固定子窗。这不指定为最初四面体的四个窗。原格的紧性及矩传递给所需的场子列。[原场矩传递及选窗](../../20261205-four-source-bubble/four-point.md#共同尺度的结论)

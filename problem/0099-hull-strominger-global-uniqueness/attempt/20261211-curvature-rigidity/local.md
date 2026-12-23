@@ -1,6 +1,6 @@
 # Local branch in the prescribed normalization
 
-This note supplies the precise local input for [the gap theorem](gap.md), following [Wu, Section 4](https://arxiv.org/abs/2607.15804v1) and the [mixed regularities of the earlier attempt](../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/local-boundary.md). There is a small target-space issue in the displayed definition of \(V(E)\) in v1. Its prose says tracefree, while the displayed integral condition would allow scalar multiples of the identity with a nonconstant mean-zero coefficient. The bundle block on pointwise tracefree inputs cannot be onto that larger space. The Atlas determinant condition gives a direct choice of the smaller target.
+This note supplies the precise local input for [the gap theorem](gap.md), following [Wu, Section 4](https://arxiv.org/abs/2607.15804v1) and the [mixed regularities of the earlier attempt](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/local-boundary.md). There is a small target-space issue in the displayed definition of \(V(E)\) in v1. Its prose says tracefree, while the displayed integral condition would allow scalar multiples of the identity with a nonconstant mean-zero coefficient. The bundle block on pointwise tracefree inputs cannot be onto that larger space. The Atlas determinant condition gives a direct choice of the smaller target.
 
 ## Map
 

@@ -8,7 +8,7 @@ Let \(X=X_x\times X_y\times X_z\) be a product of elliptic curves with linear ho
 \]
 solves the conformally balanced and Chern anomaly equations of [#99](../../../problem.md) at any \(a=\alpha'>0\), with the prescribed gauge equation and determinant. Then all \(g_j\) are constant. The harmonic prescription then identifies the metric with the reference. This excludes the whole diagonal family in this fixed linear frame, without a regularity radius, Fourier cutoff, or ellipticity assumption. The proof does not diagonalize a variable metric by variable changes of frame.
 
-This proof uses the equations of [the old component reduction](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/torus-diagonal.md). It extends the stationary-coordinate argument of [the three-real-variable proof](diagonal.md), with a different way to obtain stationary sets and to treat their degeneracies. The [intersection lemma](intersection.md) is part of the proof.
+This proof uses the equations of [the old component reduction](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/torus-diagonal.md). It extends the stationary-coordinate argument of [the three-real-variable proof](diagonal.md), with a different way to obtain stationary sets and to treat their degeneracies. The [intersection lemma](intersection.md) is part of the proof.
 
 ## Equation
 

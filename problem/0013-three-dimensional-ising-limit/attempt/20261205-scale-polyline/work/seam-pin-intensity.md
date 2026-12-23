@@ -11,7 +11,7 @@
     E_P\left|\langle F\rangle_{D^P_t}-\langle F\rangle_{I,tZ}\right|
                             \le C L^{-\zeta},\qquad 0\le t\le1 .       \tag{1}
 \]
-右侧是单份原格加真实磁场 \(tZ\)，左侧仍是事先落定的原格稀钉。常数不依赖 \(t\)。这里是各确定 \(t\) 的期望界；有限组 \(t\) 可以同时比较。无需把独立布点改成按其配分和偏置的取样。[泊松稀针的双副本二矩方法](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/soft-to-hard-wall.md)
+右侧是单份原格加真实磁场 \(tZ\)，左侧仍是事先落定的原格稀钉。常数不依赖 \(t\)。这里是各确定 \(t\) 的期望界；有限组 \(t\) 可以同时比较。无需把独立布点改成按其配分和偏置的取样。[泊松稀针的双副本二矩方法](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/soft-to-hard-wall.md)
 
 证明取 \(\mathcal L_P(F)=\langle F\prod_{x\in P}(1+\sigma_x)\rangle_I\)，其无窗分母至少为一。对格点选择取均值后，乘子成为 \(\prod_j(1+t z_j)\)。两份乘子同用一份选择时成为
 \(\prod_j[1+t(z_j+z'_j+o_j)]\)，其中 \(o_j\) 是同格候选站上 \(\sigma_x\sigma'_x\) 的均值。每个因子非负。对 \(a\ge-1\) 用 \(0\le1-(1+a)e^{-a}\le C a^2\)（这里 \(a\le3\)），逐因子把乘积换成其指数。设向后原二点包络的幂为 \(\alpha<2\)，则
@@ -46,7 +46,7 @@
        \frac{|\kappa_{2k}(U)|}{(2k)!}
                   \le \frac1k(D/12)^{k/2}.
 \]
-混合零场偶 Ursell 逐项同号，换至 \(B_i,Z\le U\) 仍受此上盖。沿 \(tZ\) 展开各混合场导数；至多四次微分多一个次数四的多项式因子，在 \(D\) 小时所有六阶及以上之和为 \(O(D^{3/2})\)。具体为 \(m_i=tG_I(B_i,Z)+O(D)\)，\(\kappa_{3,tZ}(\mathbf B_{\hat i})=-tK(Z,\mathbf B_{\hat i})+O(D^{3/2})\)，\(\kappa_{4,tZ}(\mathbf B)=-K(\mathbf B)+O(D^{3/2})\)。代回即证。这延用了已有有界外场首阶压力，在此落实到分格硬焊、普通站余量及多份实际密度。[有界场首阶压力](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-spde/work/separated-deficit.md#有界外场下的首项压力) · [混合 Ursell 符号的订正](https://arxiv.org/abs/2611.09151)
+混合零场偶 Ursell 逐项同号，换至 \(B_i,Z\le U\) 仍受此上盖。沿 \(tZ\) 展开各混合场导数；至多四次微分多一个次数四的多项式因子，在 \(D\) 小时所有六阶及以上之和为 \(O(D^{3/2})\)。具体为 \(m_i=tG_I(B_i,Z)+O(D)\)，\(\kappa_{3,tZ}(\mathbf B_{\hat i})=-tK(Z,\mathbf B_{\hat i})+O(D^{3/2})\)，\(\kappa_{4,tZ}(\mathbf B)=-K(\mathbf B)+O(D^{3/2})\)。代回即证。这延用了已有有界外场首阶压力，在此落实到分格硬焊、普通站余量及多份实际密度。[有界场首阶压力](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-spde/work/separated-deficit.md#有界外场下的首项压力) · [混合 Ursell 符号的订正](https://arxiv.org/abs/2611.09151)
 
 ## 一个只须判别相对变化的目标
 
@@ -82,7 +82,7 @@
 \]
 因此可重复 (1) 的指数二矩比较；这里泊松选择不产生分格乘积近似误差。用 Chebyshev 同时处理十六个赋值。其均值由 Jensen 至少为一，故在好取样上可取对数。可忽略同站重复；即使四组用相同宏观形状，四组间有重合站的概率也至多 \(C/(L^3 h)\)，可丢弃重抽。所取归一化与真正固定符号的配分和仅差一个与 \(s\) 无关的因子。对带号磁源 \(V_s=\sum_i s_i t_iY_i\) 展开对数母函数，二次项被四号投影完全消去。四次项 \(-K_I(V_s^4)/24\) 只留下四槽各用一次的系数。六阶以后的绝对值由 \((\max_i t_i)Y\) 下的同号累积量控制，如 (2) 的证明，得到 (5)。
 
-以前的四电极结果给出了 \(J_{4,P}\le0\)、哪一部分实际几何生成严格负项，以及独立稀针在高斯极限只留二体作用的判据。式 (5) 对真实原四窗补出了第一个非零系数，还给出高于一次的缺口误差。比较两个或更多密度时，(5) 适用同一份原场。不能预设其 \(D_Y^{3/2}\) 误差小于某一枚特别弱的分离四点。[四电极的双域路径与严格符号](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/four-electrode-cost.md)
+以前的四电极结果给出了 \(J_{4,P}\le0\)、哪一部分实际几何生成严格负项，以及独立稀针在高斯极限只留二体作用的判据。式 (5) 对真实原四窗补出了第一个非零系数，还给出高于一次的缺口误差。比较两个或更多密度时，(5) 适用同一份原场。不能预设其 \(D_Y^{3/2}\) 误差小于某一枚特别弱的分离四点。[四电极的双域路径与严格符号](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/four-electrode-cost.md)
 
 ## 一个有确定方向的比值检验
 

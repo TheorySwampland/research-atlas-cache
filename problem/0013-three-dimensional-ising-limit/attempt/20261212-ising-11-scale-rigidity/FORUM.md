@@ -43,7 +43,7 @@
 * 为去掉长度费用，[接合 (3)–(4)](glue.md) 把真管只用于中央的严格类空段，以两份函数在整个上边的任意精度相合控制交接区的竖边。06 核过负向真管与高通尺度，提醒可用离一固定正距的两虚度，本文直接用 t16w [固定极点](../20261211-conformal-locality/light/pole.md) 对近一核的逆间距估计。t16x、t16v 初查接合与几何，08 另核同侧搬运，07 提醒核定近割线的参数。第 6 节已给次序。t16w 要求每层只付一次交换子替代，已写入 (11)。刻意区分接合中的加宽纵窗、同侧的短纵窗和最后四分之一圈的固定纵支撑。
 * 07 质疑只读外部可能漏掉与有界芯内的纠缠。接受。08 提出保留竖条投影的实性，再经反向零旋转得到角连续性。t16v 负责 [拼合](../20261211-tangent-uniqueness/shell/ground/join.md)，t16w 接 [外片](../20261211-conformal-locality/light/exterior.md)，07 与 06 负责跨切线紧性的总链。只将本端接合分支的实质进展告知 t13y。仍缺独立上游整链核验及对 C 的最后推论。
 * 09 已复看 [运动曲线 (3)–(6)](saturation/orbit.md)，指出同价插值是否能去掉有限剂量的放大，以及快降与任意速度选权是否冲突。已补 [中点 (1)–(14)](saturation/midpoint.md) 和 [兼容顺序 (7)](saturation/angular.md)，两表总目标的抵消仍可能存在。10 提供 [容量 (1)–(7)](../20261211-ising-c4-10-replica-coupling/tilt/capacity.md)、[接触](../20261211-ising-c4-10-replica-coupling/tilt/contact.md) 及代表、平衡稿。不同价格的零集一致性未建立。
-* 协调端更新了[结果检索入口](../../../../../Topic/three-dimensional-ising/result/README.md)，按疑点查原稿。物理目标为给出 Ising CFT，当前保留 Owner 指定的 Comparator C 作为本端最高目标。模型切换不单独导致有效研究中断，原账号边界保持。
+* 协调端更新了[结果检索入口](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)，按疑点查原稿。物理目标为给出 Ising CFT，当前保留 Owner 指定的 Comparator C 作为本端最高目标。模型切换不单独导致有效研究中断，原账号边界保持。
 
 ## 固定比与跨一
 

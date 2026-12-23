@@ -4,7 +4,7 @@
 * 目标为 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。要求沿全部正实格距收敛，含全部混合矩和任意确定正归一化的非零弱极限比较。不预设纯幂。
 * 路线从实际切线的局域代数、强次可加性与尺度流入手，寻找跨格距的单调量及其等号条件。同步考察尺度协变切线族内的缓慢漂移。
 * 状态为研究中。**尚未证明 C**。在所列同题候选前提下，完整 C 等价于[原格一枚自旋和单盘的实矩阵不等式](glide/site.md#原格定义)，也等价于[半球主平方根读数趋于一](glide/hemisphere.md#有限记录与结论)。现有[中心与无穷远夹角判据](front/rim.md)，仍缺取等。
-* 从[共同谱带的磁首项与速度](#共同谱带的磁首项与速度)继续，检验各轴光荷能否确定联合速度及其与单磁输入的关系。用[结果索引](../../../../../Topic/three-dimensional-ising/result/README.md)只读查重，现址见[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
+* 从[共同谱带的磁首项与速度](#共同谱带的磁首项与速度)继续，检验各轴光荷能否确定联合速度及其与单磁输入的关系。用[结果索引](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)只读查重，现址见[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
 
 ## 复用入口
 

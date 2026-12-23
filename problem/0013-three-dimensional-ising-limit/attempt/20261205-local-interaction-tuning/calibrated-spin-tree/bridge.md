@@ -40,7 +40,7 @@
  y\ \lesssim\ (\log R)^{-1/3},\qquad
         D_R \gtrsim 1/V_R\quad\text{于匹配的好尺度}.                  \tag{4}
 \]
-第一式由混合四点界反解，第二式再用 (3)。一般全高斯反设也迫使匹配后的 \(y\to0\)，无需给 \(w\) 假定对数幂。因而若能在原模型中独立证明匹配后 \(\limsup y>0\)，便排除了这些情形。单凭多个 \(R\) 上 \(y\) 为正没有这种结论。[12.1 的对数分支](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/ENTRY.md#已知的分界)
+第一式由混合四点界反解，第二式再用 (3)。一般全高斯反设也迫使匹配后的 \(y\to0\)，无需给 \(w\) 假定对数幂。因而若能在原模型中独立证明匹配后 \(\limsup y>0\)，便排除了这些情形。单凭多个 \(R\) 上 \(y\) 为正没有这种结论。[12.1 的对数分支](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/ENTRY.md#已知的分界)
 
 ## 可以在普通边界上独立测量的下界
 

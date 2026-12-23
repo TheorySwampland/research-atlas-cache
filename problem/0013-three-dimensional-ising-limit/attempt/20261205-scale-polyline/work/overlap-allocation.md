@@ -1,6 +1,6 @@
 # 双份原格怎样分配同一次四点响应
 
-取两份独立的相同零场铁磁 Ising 自旋 \(\sigma,\tau\)。记 \(A=\{x:\sigma_x=\tau_x\}\)、\(D=A^c\)。在 \(A\) 上 \(S_x=(\sigma_x+\tau_x)/2\) 等于原自旋，在 \(D\) 上 \(B_x=(\sigma_x-\tau_x)/2\) 等于原自旋。另一变量分别为零。四个原磁窗的系数保持不动，写 \(S_i,B_i\) 为这两份线性磁窗。给定 \(A\)，两域独立，每份都是真实的双耦合 \(2J\) 零场 Ising 模型。早期单元已经用了这个分域表示。[原双份分域磁矩](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-16.md)
+取两份独立的相同零场铁磁 Ising 自旋 \(\sigma,\tau\)。记 \(A=\{x:\sigma_x=\tau_x\}\)、\(D=A^c\)。在 \(A\) 上 \(S_x=(\sigma_x+\tau_x)/2\) 等于原自旋，在 \(D\) 上 \(B_x=(\sigma_x-\tau_x)/2\) 等于原自旋。另一变量分别为零。四个原磁窗的系数保持不动，写 \(S_i,B_i\) 为这两份线性磁窗。给定 \(A\)，两域独立，每份都是真实的双耦合 \(2J\) 零场 Ising 模型。早期单元已经用了这个分域表示。[原双份分域磁矩](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-1/work/overlap-source-16.md)
 
 ## 同一四窗的无符号分解
 

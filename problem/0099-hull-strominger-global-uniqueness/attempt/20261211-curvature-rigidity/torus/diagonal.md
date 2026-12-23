@@ -11,7 +11,7 @@ g_i=g_i(x_1,x_2,x_3)>0
 
 为光滑度量，满足共形平衡和原题的 Chern 反常方程，耦合 \(\alpha'>0\)。则 \(g_i\) 全是常数。结论适用于任意三个独立实周期、任意振幅和无穷 Fourier 级数，无需曲率上界。固定的调和投影随即选中参考度量。
 
-以下为本次尝试的纸面推导，未作 Lean 核验。目标仍为[原题](../../../problem.md)，本命题只覆盖上述环面度量。旧单元的[对角分量](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/torus-diagonal.md)和[环面覆盖](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/torus-covering.md)给出了起点。这里同时使用三个纯分量和三个混合分量。
+以下为本次尝试的纸面推导，未作 Lean 核验。目标仍为[原题](../../../problem.md)，本命题只覆盖上述环面度量。旧单元的[对角分量](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/torus-diagonal.md)和[环面覆盖](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/torus-covering.md)给出了起点。这里同时使用三个纯分量和三个混合分量。
 
 ## 方程
 

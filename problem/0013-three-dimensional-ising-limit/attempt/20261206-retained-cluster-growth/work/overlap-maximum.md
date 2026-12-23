@@ -37,7 +37,7 @@
  d_{D,W}\ \ge\ \frac{S_\sigma^2}{9V^2 S}
        \ \ge\ \frac{1}{9}\left(\frac{(Ea)^2}{V\sqrt S}\right)^2 .           \tag{5}
 \]
-这里 \((Ea)^2\le Ea^2\le S_\sigma\)，裁图中选出的原簇也可作 \(a\)。在 \(L=256,w=64\)，只用裁小图的最大单簇质量，(5) 最右端的估计为 \(0.0202\pm0.0072\)。这是有限盒指标磁窗的数值估计；其系数 \(1/9\) 是确定的。[有限图反泡图式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [单簇分子与完整分母](../probe/overlap-single-result.md)
+这里 \((Ea)^2\le Ea^2\le S_\sigma\)，裁图中选出的原簇也可作 \(a\)。在 \(L=256,w=64\)，只用裁小图的最大单簇质量，(5) 最右端的估计为 \(0.0202\pm0.0072\)。这是有限盒指标磁窗的数值估计；其系数 \(1/9\) 是确定的。[有限图反泡图式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [单簇分子与完整分母](../probe/overlap-single-result.md)
 
 对两图中直接读出的 \(A\)，原无限格上固定一个非负、在小立方有正下界的光滑紧支撑检验函数 \(\varphi\)。令 \(d_\varphi(w)\) 为该尺度方差归一磁化的负四阶累积量。对所有充分大 \(w\)，有不需要全高斯反设的原临界下界
 \[
@@ -46,7 +46,7 @@
 \]
 \(A\) 的分母可用包含 \(W\) 的任意完整自由宿主，分子可裁边。该式没有更换物理尺度。常数 \(c_\varphi>0\) 没有数值校准。
 
-写 \(u_w=\sum_{\|z\|_\infty\le w} G_\infty(0,z)\)，\(\lambda=u_w^2/(V B_w)\)。原格反泡图式给 \(d_\varphi(w)\ge c_\varphi\lambda\)，故只需考虑 \(\lambda\) 小于一个充分小的固定常数，因为 \(A\le1\)。此时 \(S\ge cVB_w\) 也有无条件证明。中心半宽子窗在无限图的平方和至少为 \(c V B_{\lfloor w/8\rfloor}\ge c'VB_w\)。后一比较来自 MMS，半径 \(w/8\) 以外的核不超过轴向 \(q(\lfloor w/8\rfloor)\)，半径 \(w/24-O(1)\) 的立方则处处至少为此值。对子窗中所有站对，孤立 \(W\) 的六面像点误差至多 \(Cq(\lfloor c w\rfloor)\le C'u_w/V\)，同样由 MMS。于是子窗内核矩阵的平方范数开方误差至多 \(C'u_w\)。当 \(\lambda\) 足够小时，这至多为完整无限平方范数开方的一半。增域给所有所述宿主相同的 \(S\) 下界。[六面比较式 (58)](https://arxiv.org/html/2011.02814#S3) · [平滑磁窗的反泡图式 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+写 \(u_w=\sum_{\|z\|_\infty\le w} G_\infty(0,z)\)，\(\lambda=u_w^2/(V B_w)\)。原格反泡图式给 \(d_\varphi(w)\ge c_\varphi\lambda\)，故只需考虑 \(\lambda\) 小于一个充分小的固定常数，因为 \(A\le1\)。此时 \(S\ge cVB_w\) 也有无条件证明。中心半宽子窗在无限图的平方和至少为 \(c V B_{\lfloor w/8\rfloor}\ge c'VB_w\)。后一比较来自 MMS，半径 \(w/8\) 以外的核不超过轴向 \(q(\lfloor w/8\rfloor)\)，半径 \(w/24-O(1)\) 的立方则处处至少为此值。对子窗中所有站对，孤立 \(W\) 的六面像点误差至多 \(Cq(\lfloor c w\rfloor)\le C'u_w/V\)，同样由 MMS。于是子窗内核矩阵的平方范数开方误差至多 \(C'u_w\)。当 \(\lambda\) 足够小时，这至多为完整无限平方范数开方的一半。增域给所有所述宿主相同的 \(S\) 下界。[六面比较式 (58)](https://arxiv.org/html/2011.02814#S3) · [平滑磁窗的反泡图式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 取整数 \(2\le b\le w,\ r=\lceil w/b\rceil\)。把所选最大簇对的有序站对按 \(\ell^\infty\) 距离是否超过 \(r\) 分开。远站对总数 \(H_{>r}\) 在所有完整簇对上计。令 \(K_{\rm loc}\) 为任一半径 \(r\) 邻域在 \(W\) 中所含的最大完整交集质量，则逐样本
 \[

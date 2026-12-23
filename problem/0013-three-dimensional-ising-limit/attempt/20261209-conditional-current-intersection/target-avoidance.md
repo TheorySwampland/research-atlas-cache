@@ -10,7 +10,7 @@ $$
  \quad (|u|\le r/2).                                                \tag{7}
 $$
 
-可取 $r\le X/8$，一切实际位移保留在 $X/2$ 以内。轴向下盖由原点态折叠式 $r q(r)\sum_{l\le r}(1+l)q(l)\ge c$ 及 $q(l)\le Ml^{-3/2}$ 给出。MMS 用 $q(|v|_1)$ 与 $q(|v|_\infty)$ 夹住 $G(v)$，原加性梯度沿坐标求和再除以下盖给第二式。小半径以 $1+r$ 调整常数。[有限截止的二点与相对梯度，式 (3)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/local-bubble-jump.md) · [二点加性梯度，§5.5](https://arxiv.org/html/1912.07973v4#S5.SS5)
+可取 $r\le X/8$，一切实际位移保留在 $X/2$ 以内。轴向下盖由原点态折叠式 $r q(r)\sum_{l\le r}(1+l)q(l)\ge c$ 及 $q(l)\le Ml^{-3/2}$ 给出。MMS 用 $q(|v|_1)$ 与 $q(|v|_\infty)$ 夹住 $G(v)$，原加性梯度沿坐标求和再除以下盖给第二式。小半径以 $1+r$ 调整常数。[有限截止的二点与相对梯度，式 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/local-bubble-jump.md) · [二点加性梯度，§5.5](https://arxiv.org/html/1912.07973v4#S5.SS5)
 
 ## 只对旧标点更换远端
 
@@ -91,7 +91,7 @@ $$
  P^{ai,\varnothing}(K_a\cap S'=\varnothing).                      \tag{14}
 $$
 
-这是有限图等式和不等式的组合，有限图中每一条腿均用同图二点。先取 $S'=S\cap K_z$ 冻结第二簇，对第一簇用 (14)。再固定新第一簇，以它与 $S$ 的交为靶，对带两访指标的第二簇用 (14)。四个有序链乘积各保留一个真实的 $h_{i,i'}$，$i,i'\in\{v,w\}$。由 (9) 可同时上盖为 $h+C\varepsilon$。余下的链和正是旧加权方差证明在扣去均值平方**以前**估的非负图和，其上界为 $\mu^2+C(1+t+\xi t^2)$。这给 (12)。[靶簇配分和分解，附录 A.1](https://arxiv.org/html/1912.07973v4#A1.SS1) · [两访链和的远、近径向求和](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md)
+这是有限图等式和不等式的组合，有限图中每一条腿均用同图二点。先取 $S'=S\cap K_z$ 冻结第二簇，对第一簇用 (14)。再固定新第一簇，以它与 $S$ 的交为靶，对带两访指标的第二簇用 (14)。四个有序链乘积各保留一个真实的 $h_{i,i'}$，$i,i'\in\{v,w\}$。由 (9) 可同时上盖为 $h+C\varepsilon$。余下的链和正是旧加权方差证明在扣去均值平方**以前**估的非负图和，其上界为 $\mu^2+C(1+t+\xi t^2)$。这给 (12)。[靶簇配分和分解，附录 A.1](https://arxiv.org/html/1912.07973v4#A1.SS1) · [两访链和的远、近径向求和](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md)
 
 自由耗尽时先固定截止、全部源和有限靶。单组有限盒电流局部弱收敛，任一有限路径都是开通的局部见证。将每个待测点的完整根簇访问指标一同取子列极限，极限指标至少为无限图真实指标。两者的均值相等，因为在各有限盒和无限自由态一访率都等于同一二点比的相应版本，且有限盒二点收敛。因此对有限个待测点，访问向量随自由耗尽收敛到真实向量。两次独立试验可联合取极限。这样 (14) 经两组应用后的两侧只剩源加真空试验及有限组二点，(7) 和链和估计均可在极限上使用。此论证容许完整连接绕出被测环。[无限体积一访等式，(A.10)](https://arxiv.org/html/1912.07973v4#A1.SS2)
 

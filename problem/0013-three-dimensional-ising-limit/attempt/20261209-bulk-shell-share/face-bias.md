@@ -46,7 +46,7 @@ $$
 
 先将严格下界传到 $e$，再对任意递增事件 $E$ 得 $\mu(E)-E_\mu[\mathbf1_E\bar w]\ge c''\operatorname{Cov}_\mu(\mathbf1_E,\omega_e)$。在 $\mu$ 中将 $e$ 的开边赔率乘 $1-b$，事件概率恰下降 $b\operatorname{Cov}_\mu(\mathbf1_E,\omega_e)/(1-b\mu(\omega_e))$。故取固定充分小 $b>0$ 后，独立接合律的整块条件律仍受这张已削弱的真实图支配。其余单边按 $w$ 递减比较。依次更新各块及余单边，以上方 FK 的外部接线单调性耦合，得到整图支配。
 
-每条缝键离一枚所选弱键至多固定多张方圈，面缘也可在盒内找这条链。对真实 FK 的任何递增事件，$\partial_{J_g}\Phi(E)=2\operatorname{Cov}(\mathbf1_E,\omega_g)/(1-e^{-2J_g})$。沿方圈的上述协方差比较给 $\sum_{g\in P}\partial_{J_g}\Phi(E)\le C\sum_{e\ {\rm 预选}}\partial_{J_e}\Phi(E)$，各预选键的指派重数有界。线性插值将局部削弱摊至全部缝键，得到 $\mathcal Q_{s,k}\preceq\Phi_{s,k-\epsilon_0}$，$\epsilon_0>0$ 一致于紧邻域。每条切向面键又与一根法向缝键同圈，故切向导数之和至多为法向导数之和的 $C'$ 倍。从 $(s,k-\epsilon_0)$ 将切向改动撤回并将法向升到 $\beta-\epsilon_0/2$。取 $e_*+C's_*\le\epsilon_0/2$，任意递增事件的概率沿途非减，即得 (F19)。上述论证在每一小块作条件比较，常数与面面积无关。[局部随机比较与摊键证明](../20261205-fk-overlap-growth/work/local-deficit.md) · [相邻原键的导数比较](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/perforated-interface.md)
+每条缝键离一枚所选弱键至多固定多张方圈，面缘也可在盒内找这条链。对真实 FK 的任何递增事件，$\partial_{J_g}\Phi(E)=2\operatorname{Cov}(\mathbf1_E,\omega_g)/(1-e^{-2J_g})$。沿方圈的上述协方差比较给 $\sum_{g\in P}\partial_{J_g}\Phi(E)\le C\sum_{e\ {\rm 预选}}\partial_{J_e}\Phi(E)$，各预选键的指派重数有界。线性插值将局部削弱摊至全部缝键，得到 $\mathcal Q_{s,k}\preceq\Phi_{s,k-\epsilon_0}$，$\epsilon_0>0$ 一致于紧邻域。每条切向面键又与一根法向缝键同圈，故切向导数之和至多为法向导数之和的 $C'$ 倍。从 $(s,k-\epsilon_0)$ 将切向改动撤回并将法向升到 $\beta-\epsilon_0/2$。取 $e_*+C's_*\le\epsilon_0/2$，任意递增事件的概率沿途非减，即得 (F19)。上述论证在每一小块作条件比较，常数与面面积无关。[局部随机比较与摊键证明](../20261205-fk-overlap-growth/work/local-deficit.md) · [相邻原键的导数比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/perforated-interface.md)
 
 ## 分出同一对远窗的损失
 
@@ -103,7 +103,7 @@ $$
    \le\log\frac{C u_R\sqrt{B_R}\,[\log(2+R)]^2}{\sqrt R}           \tag{F23a}
 $$
 
-最右界在 (F8) 的尺度成立，来自 (F12)。等式可逐束验证。撤去唯一单位给 $J_e=kn_e$，余下两边端互不连通的权由换源等于 $\partial_{J_e}G_\Gamma(A,B)$ 乘无源配分和的平方。故桥的概率为 $J_e\partial_{J_e}\log G_\Gamma(A,B)$。给所有束求和、再按原窗磁权平均，就是 $k\,\partial_k\log T(0,k)$。全高斯反设下，恢复倍率的实际对数至多 $(1+o(1))\log R$，其下方这笔费用只需在独立子盒上测量。[实际整数流的单位桥与热导](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marked-shell-thermal-response.md)
+最右界在 (F8) 的尺度成立，来自 (F12)。等式可逐束验证。撤去唯一单位给 $J_e=kn_e$，余下两边端互不连通的权由换源等于 $\partial_{J_e}G_\Gamma(A,B)$ 乘无源配分和的平方。故桥的概率为 $J_e\partial_{J_e}\log G_\Gamma(A,B)$。给所有束求和、再按原窗磁权平均，就是 $k\,\partial_k\log T(0,k)$。全高斯反设下，恢复倍率的实际对数至多 $(1+o(1))\log R$，其下方这笔费用只需在独立子盒上测量。[实际整数流的单位桥与热导](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marked-shell-thermal-response.md)
 
 ## 面积偏置与磁源偏置
 

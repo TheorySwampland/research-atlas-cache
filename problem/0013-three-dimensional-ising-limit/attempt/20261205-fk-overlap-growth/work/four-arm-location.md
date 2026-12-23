@@ -11,7 +11,7 @@
 \]
 确实只要从 \(x\) 查过该键，原 \(ab\) 奇分量就经过 \(x\)。补真空后的同图整磁根给 \(G_D(a,b)\Pr_{\gamma}(x\text{ 被访问})\le G_D(a,x)G_D(x,b)\)，由一访换源。另一方面任意删键宿主 \(H\subseteq D\) 的该键磁损由单键式、Lebowitz 和 GKS 上盖于
 \(C[G_D(c,x)G_D(y,d)+G_D(c,y)G_D(x,d)]\)。
-\(y\sim x\) 时由 GKS 经原键 \(xy\) 比较，两条移位的腿均可移回 \(x\)，费用至多 \(1/\tanh\beta_c\)。每个尖端至多六枚有效查询。旧报告依赖键序无需与 \(H\) 独立，单键上盖已经对所有 \(H\) 一致。[一访与真实磁根](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md) · [单键热桥](first-pivotal-contact.md)
+\(y\sim x\) 时由 GKS 经原键 \(xy\) 比较，两条移位的腿均可移回 \(x\)，费用至多 \(1/\tanh\beta_c\)。每个尖端至多六枚有效查询。旧报告依赖键序无需与 \(H\) 独立，单键上盖已经对所有 \(H\) 一致。[一访与真实磁根](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md) · [单键热桥](first-pivotal-contact.md)
 
 对每个 \(i\)，先只删去 \(I^\circ\subset I\)，其中每枚键的两端都距**四枚标**超过 \(r\)。余下键最后删除。对 \(1\le r\le\delta R/8\)，(1) 给
 \[
@@ -37,7 +37,7 @@
 \]
 以下给对「穿过终点后仍走」的查键规则的证明。到某个历史时尖端为 \(w\)，其未归一权精确为已走奇键的乘积乘偶图配分比，再乘余磁腿 \(G_H(w,b)\)。把目标暂换为 \(w\)，末腿等于一，而且尖端在 \(w\) 最多有七个查询前缀（含结束状态）。因此所有选定的到 \(w\) 的前缀去掉末腿后，总权至多 \(7G_D(a,w)\)。分段用这一比较和增域，得到以指定顺序见 \(v\) 后见 \(w\) 的概率上盖 \(C G_D(a,v)G_D(v,w)G_D(w,b)/G_D(a,b)\)。旧目标曾经被经过时同样成立。
 
-对尺度 \(\ell\in\{\lfloor s/8\rfloor,\lfloor r/2\rfloor\}\)，在一个选定历史后从尖端读到离开它的 \(\ell\) 盒。所用盒不含 \(b\)，所以一定离开。任意固定 \(\eta>0\)，这一段少于 \(\ell^{3/2-\eta}\) 个不同站的无条件概率至多任意预选的 \(O(R^{-D_0})\)，允许先规定到达历史的事件。为说明一致性，只在局部盒将 \(t_c=\tanh\beta_c\) 乘 \(e^{-v}\)。每份薄前缀的原权至多为冷权乘 \(\exp(Cv\ell^{3/2-\eta})\)，因为偶图配分比随降键只增，走过的不同冷键数至多六倍站数。在每个出口 \(w'\) 用冷磁腿结束前缀，尚余的原磁腿至多一。冷磁腿上盖为以正边界包围尖端的冷盒一臂，至多 \(C\ell^2\exp(-c\ell/L(\beta(v)))\)。这是把硬正壁变为边场后用 GHS、冷侧锐长的指数衰减。在 \(\beta(v)=\operatorname{arctanh}(t_c e^{-v})\)，任取足够近于 \(3/2\) 的 \(p<3/2\)，已有 \(L(\beta(v))\le C_p v^{-1/\alpha_p},\ \alpha_p=2p/(5-2p)\)。使 \(\alpha_p>3/2-\eta/2\)，取 \(v=(K_0\log R/\ell)^{\alpha_p}\)。上述负指数支付全部 \(O(R^C)\) 个尖端及出口、原端归一 \(1/G_D(a,b)\)、以及所需的多项式小误差。到尖端的旧历史先用前段的七倍比较。[路径前缀的局部降温](../../20261130-euclidean-parity-tensor/work/thermally-filled-backbone.md) · [本色奇分量的冷锐长及 (3)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/visited-ball-mass.md)
+对尺度 \(\ell\in\{\lfloor s/8\rfloor,\lfloor r/2\rfloor\}\)，在一个选定历史后从尖端读到离开它的 \(\ell\) 盒。所用盒不含 \(b\)，所以一定离开。任意固定 \(\eta>0\)，这一段少于 \(\ell^{3/2-\eta}\) 个不同站的无条件概率至多任意预选的 \(O(R^{-D_0})\)，允许先规定到达历史的事件。为说明一致性，只在局部盒将 \(t_c=\tanh\beta_c\) 乘 \(e^{-v}\)。每份薄前缀的原权至多为冷权乘 \(\exp(Cv\ell^{3/2-\eta})\)，因为偶图配分比随降键只增，走过的不同冷键数至多六倍站数。在每个出口 \(w'\) 用冷磁腿结束前缀，尚余的原磁腿至多一。冷磁腿上盖为以正边界包围尖端的冷盒一臂，至多 \(C\ell^2\exp(-c\ell/L(\beta(v)))\)。这是把硬正壁变为边场后用 GHS、冷侧锐长的指数衰减。在 \(\beta(v)=\operatorname{arctanh}(t_c e^{-v})\)，任取足够近于 \(3/2\) 的 \(p<3/2\)，已有 \(L(\beta(v))\le C_p v^{-1/\alpha_p},\ \alpha_p=2p/(5-2p)\)。使 \(\alpha_p>3/2-\eta/2\)，取 \(v=(K_0\log R/\ell)^{\alpha_p}\)。上述负指数支付全部 \(O(R^C)\) 个尖端及出口、原端归一 \(1/G_D(a,b)\)、以及所需的多项式小误差。到尖端的旧历史先用前段的七倍比较。[路径前缀的局部降温](../../20261130-euclidean-parity-tensor/work/thermally-filled-backbone.md) · [本色奇分量的冷锐长及 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/visited-ball-mass.md)
 
 发生 (3) 的返回时，先在首达 \(s\) 处取这段 \(s/8\) 路，后在首次返入 \(r\) 时取 \(r/2\) 路。除上述薄例外，按次序有至少 \(c s^{3/2-\eta}r^{3/2-\eta}\) 对不同的外环站和内盒站。两访上盖在外环 \(s/2\le|v-a|\le2s\)、内盒 \(w\in Q_{2r}(a)\) 求和至多为 \(C s^3r^3 q(cs)^2\)；末腿与原归一之比在分离端构形有界。Markov 后取任意小的固定 \(\eta\)，得到 (3) 的幂。积分于分离窗，或再以原簇其余两窗质量的积取权，后者用 \(P_4\) 相对普通双磁端律的二矩密度界 \(C/e_{0123}\le C\log R\)，仍为多项式小的返回概率。
 

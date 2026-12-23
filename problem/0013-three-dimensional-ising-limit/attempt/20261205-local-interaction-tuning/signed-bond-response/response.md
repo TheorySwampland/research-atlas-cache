@@ -5,7 +5,7 @@
  T(J)=\sum_{w\in D_0}\prod_i F_i(w),\qquad
  S(J)=\tfrac13 T(J)\,E_{*,J}(1/N_{\rm med})\le K(J).
 \]
-四条臂从同一站 \(w\) 各连向自己的窗。将它们两两配对，每种配对数出两个完整分量在中央块中共同访问了几个站，\(N_{\rm med}\) 是三种计数的中位数。共同抵达按 \(T\) 加权抽样，四臂见证在这份权重上再乘 \(1/N_{\rm med}\)。[仓内 12.1 的有限图四臂下界，式 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/overlap-pivot-magnetic-block.md)
+四条臂从同一站 \(w\) 各连向自己的窗。将它们两两配对，每种配对数出两个完整分量在中央块中共同访问了几个站，\(N_{\rm med}\) 是三种计数的中位数。共同抵达按 \(T\) 加权抽样，四臂见证在这份权重上再乘 \(1/N_{\rm med}\)。[仓内 12.1 的有限图四臂下界，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/overlap-pivot-magnetic-block.md)
 
 ## 原格实际能留下多少
 

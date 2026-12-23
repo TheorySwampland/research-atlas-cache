@@ -8,9 +8,9 @@
 \[
               q(\lambda s_n)/q(s_n)\le\lambda^{-(p-0.02)} .           \tag{1}
 \]
-否则，从一个充分晚的记录起，每步都提高记录值，并且每步磁衰减都小于 \((p-0.02)\log\lambda\)。迭代便违背原指数。记录性给 \(q(t)\le C(s_n/t)^Bq(s_n)\) 于 \(1\le t\le s_n\)，故 \(\chi_{\lfloor s_n\rfloor}\asymp s_n^3q(s_n)\)，归一协方差在原点的体质量至多 \(C\epsilon^{3-B}\) 于相对半径 \(\epsilon\)。取实际切核后，单位轴点为正，任一固定 \(u\ge1\) 上 \(K_0(u)\le K_0(1)/u\)，来自径向正 Yukawa 表示。任一固定穿孔紧集上核也有严格正的最小值。此处只抽同一列的子列。[临界轴向转移和实际穿孔切核](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marginal-kinetic-matching.md) · [平方边际的原格输入](../../20261205-four-source-bubble/ATTEMPT.md)
+否则，从一个充分晚的记录起，每步都提高记录值，并且每步磁衰减都小于 \((p-0.02)\log\lambda\)。迭代便违背原指数。记录性给 \(q(t)\le C(s_n/t)^Bq(s_n)\) 于 \(1\le t\le s_n\)，故 \(\chi_{\lfloor s_n\rfloor}\asymp s_n^3q(s_n)\)，归一协方差在原点的体质量至多 \(C\epsilon^{3-B}\) 于相对半径 \(\epsilon\)。取实际切核后，单位轴点为正，任一固定 \(u\ge1\) 上 \(K_0(u)\le K_0(1)/u\)，来自径向正 Yukawa 表示。任一固定穿孔紧集上核也有严格正的最小值。此处只抽同一列的子列。[临界轴向转移和实际穿孔切核](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marginal-kinetic-matching.md) · [平方边际的原格输入](../../20261205-four-source-bubble/ATTEMPT.md)
 
-取 \(\epsilon_0=10^{-3}, R=\lfloor s_n/(1+7\epsilon_0)\rfloor\)，三窗支撑的无穷范数半径都至多 \(\epsilon_0R\)。在 \(|x_1|<0.95R,\ |x_2|,|x_3|<MR\) 中移动至首出，边界取格平面，\(M\) 为稍后固定的大常数。任意原起、终端 \(a,b\) 间的完整图磁腿至少 \(q(s_n)\)，用 MMS 的一范数下界。在真终点位于右方时，走到左面所需的原增广磁根命中概率至多 \(2G(a,\theta b)/G(a,b)\)，\(\theta\) 为左面的反射。反射轴距大于 \(\lambda s_n\)，故它至多 \(2\lambda^{-(p-0.02)}<0.47\)。左右交换亦然。四张横向平面的命中概率之和可使小于 \(0.01\)，因为选列上 \(K_0(u)\le K_0(1)/u\)，先固定充分大的 \(M\)，再令 \(R\) 增大。普通有序奇路包含于加真空磁根。该反射界可先在同一充分大的偶周期格实施，而后对每个 \(R\) 耗尽至临界自由态。转移、行和及完整图光滑差分均可在这些周期格上取误差任意小。[反射平面的未归一命中界 (14)](../../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
+取 \(\epsilon_0=10^{-3}, R=\lfloor s_n/(1+7\epsilon_0)\rfloor\)，三窗支撑的无穷范数半径都至多 \(\epsilon_0R\)。在 \(|x_1|<0.95R,\ |x_2|,|x_3|<MR\) 中移动至首出，边界取格平面，\(M\) 为稍后固定的大常数。任意原起、终端 \(a,b\) 间的完整图磁腿至少 \(q(s_n)\)，用 MMS 的一范数下界。在真终点位于右方时，走到左面所需的原增广磁根命中概率至多 \(2G(a,\theta b)/G(a,b)\)，\(\theta\) 为左面的反射。反射轴距大于 \(\lambda s_n\)，故它至多 \(2\lambda^{-(p-0.02)}<0.47\)。左右交换亦然。四张横向平面的命中概率之和可使小于 \(0.01\)，因为选列上 \(K_0(u)\le K_0(1)/u\)，先固定充分大的 \(M\)，再令 \(R\) 增大。普通有序奇路包含于加真空磁根。该反射界可先在同一充分大的偶周期格实施，而后对每个 \(R\) 耗尽至临界自由态。转移、行和及完整图光滑差分均可在这些周期格上取误差任意小。[反射平面的未归一命中界 (14)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md)
 
 记 \(L_t\) 为[未揭伙伴的参考后验 (2)](spherical-partner.md#有限图上的远端后验)，取二值问题「伙伴是否来自左窗」。令 \(\tau\) 为首出，\(Y\) 为出口在左面的指示。起始份额 \(L_0\) 和 \(1-L_0\) 一致远离零。条件于左右真实类别，\(\Pr(Y=1)\) 之差至少 \(1-2(0.47)-0.01\)。因此
 \[
@@ -38,7 +38,7 @@
 
 参考过程的预期总查询数至多 \(C_M\chi_R\)。每站最多询问六条不同键，普通路访站率由增广源根的一访上盖，未归一权至多 \(G_D(a,z)G_D(z,F)\)。在整块长方体求和，使用 \(G_D(z,F)\le C h_R\) 和 \(G_D(a,F)\ge c h_R\) 即得。将 (4) 加至首个向量距离超过 \(\alpha/\sqrt{\chi_R}\) 的查询之前，期望总平方变差至多 \(C_M\alpha^2\)。首次达到门槛后到 \(\tau\) 的剩余期望平方变差至多达到门槛的概率，因为后验取值在 \([0,1]\)。由 (2)，取固定小 \(\alpha\) 得正概率的达标查询。其向量距离为 \(R^{-3/4+o(1)}\) 量级的下界。两枚 Bernoulli 向量的弦长等价于角差 \(|\arcsin\sqrt{p_-}-\arcsin\sqrt{p_+}|\)，故即使询问本身几乎必答偶或奇，这一量仍检出伙伴差异。
 
-对于确定的两个候选端 \(b,c\)，这项分辨度可以直接放回独立磁根。记 \(\rho=G_Q(x,b)G_Q(x,c)/G_Q(b,c)\)，即 \(bc,0\) 两电流的根访问 \(x\) 的概率。由[原有向桥行列式 (7)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/current-concatenation-kinetic.md)，
+对于确定的两个候选端 \(b,c\)，这项分辨度可以直接放回独立磁根。记 \(\rho=G_Q(x,b)G_Q(x,c)/G_Q(b,c)\)，即 \(bc,0\) 两电流的根访问 \(x\) 的概率。由[原有向桥行列式 (7)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/current-concatenation-kinetic.md)，
 \[
  \rho(p_b-p_c)
   =\Pr_Q^{bc,0}\{c\to x,\ y\to b\}

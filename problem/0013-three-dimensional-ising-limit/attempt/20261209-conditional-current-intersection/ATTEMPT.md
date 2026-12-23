@@ -9,7 +9,7 @@
 
 记 $G(v)=\langle\sigma_0\sigma_v\rangle_{\beta_c}^{\rm f}$，$q(r)=G(re_1)$，$e_1=(1,0,0)$。以最大范数取球，$B_s=\sum_{|v|_\infty\le s}G(v)^2$ 是半径 $s$ 内的两点平方和。每份独立试验由一份源为 $\{0,x\}$ 或 $\{0,z\}$ 的电流加一份无源电流构成。对两份根簇都访问的顶点 $v$ 赋权 $1/B_{|v|_\infty}$，其在环 $(m,b]$ 的期望量级为 $\Theta\asymp\log(B_b/B_m)$。
 
-旧证明在每个宽环使用 $O(1/\Theta)$ 的下尾界，再以幂次隔离的局部事件控制四源根簇交点数的倒数。旧慢因子和本次的对数幂都约束每个截止以前达到的最大值。[加权共同访问](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md) · [标记多环证明](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)
+旧证明在每个宽环使用 $O(1/\Theta)$ 的下尾界，再以幂次隔离的局部事件控制四源根簇交点数的倒数。旧慢因子和本次的对数幂都约束每个截止以前达到的最大值。[加权共同访问](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md) · [标记多环证明](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)
 
 ## 证明与范围
 

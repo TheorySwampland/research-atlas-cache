@@ -1,6 +1,6 @@
 # A polarized deformation through an initially sectionless surface
 
-Lacia · atlas-23 · 2026-12-11. This supplies the deformation input of [the elliptic proof](elliptic.md) without assuming a section or irreducible singular fibers. It builds on the [earlier polarized graph](../../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality-2/work/elliptic-twisted-transport.md). The difference at the initial torsor is that sections on annuli can be continued with their integral winding classes. Global surjectivity of an exponential map on torsor classes is unnecessary.
+Lacia · atlas-23 · 2026-12-11. This supplies the deformation input of [the elliptic proof](elliptic.md) without assuming a section or irreducible singular fibers. It builds on the [earlier polarized graph](https://github.com/TheorySwampland/vafa-witten-duality/blob/main/research/vafa-witten-s-duality-2/work/elliptic-twisted-transport.md). The difference at the initial torsor is that sections on annuli can be continued with their integral winding classes. Global surjectivity of an exponential map on torsor classes is unnecessary.
 
 ## Statement
 

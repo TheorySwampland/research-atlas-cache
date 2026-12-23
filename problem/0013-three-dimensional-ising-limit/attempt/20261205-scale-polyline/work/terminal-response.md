@@ -24,7 +24,7 @@
  \ \ge\ \frac{1}{1+s^2 d_I/6}.
 \]
 
-移项即得 (1)。若更便于算配分函数，记 \(P\) 为加完早期辅助键、尚未加末层的模型，\(Z_P(s)=\langle\cosh(sY)\rangle_P\)。用 GKS 比较各偶矩可得 \(Z_P(s)\ge Z_I(s)\)。由 \(u-\log(1+u)\le u^2/2\) 逐零点求和，还得到 \(d_I\ge 24[s^2/2-\log Z_P(s)]/s^4\)。两种判据都只用原格二阶矩定单位。[原格 Lee–Yang 乘积和磁化单位](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/field-path-erasure.md)
+移项即得 (1)。若更便于算配分函数，记 \(P\) 为加完早期辅助键、尚未加末层的模型，\(Z_P(s)=\langle\cosh(sY)\rangle_P\)。用 GKS 比较各偶矩可得 \(Z_P(s)\ge Z_I(s)\)。由 \(u-\log(1+u)\le u^2/2\) 逐零点求和，还得到 \(d_I\ge 24[s^2/2-\log Z_P(s)]/s^4\)。两种判据都只用原格二阶矩定单位。[原格 Lee–Yang 乘积和磁化单位](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/field-path-erasure.md)
 
 ## 从自由盒回到无限原格
 

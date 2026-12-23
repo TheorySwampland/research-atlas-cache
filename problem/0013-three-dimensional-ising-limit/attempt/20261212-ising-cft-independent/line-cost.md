@@ -8,7 +8,7 @@ $$
                                   \le C n .
                        \qquad}                                             \tag{1}
 $$
-两个常数与形状、直径、结数、分量数无关。这里 $+$ 表全正键。相同 $\Gamma$ 的两套符号之比是站符号的梯度，沿路径作乘积即可，取无穷远符号为正。所需翻转的站有限，故配分比相同。本页用到[旧仓的合成 (2)](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md)（e4c3ca84）。它给出加圈的次可加性。没有把有号能量关联当作非负。
+两个常数与形状、直径、结数、分量数无关。这里 $+$ 表全正键。相同 $\Gamma$ 的两套符号之比是站符号的梯度，沿路径作乘积即可，取无穷远符号为正。所需翻转的站有限，故配分比相同。本页用到[旧仓的合成 (2)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md)（e4c3ca84）。它给出加圈的次可加性。没有把有号能量关联当作非负。
 
 ## 沿温度积分的局域量
 

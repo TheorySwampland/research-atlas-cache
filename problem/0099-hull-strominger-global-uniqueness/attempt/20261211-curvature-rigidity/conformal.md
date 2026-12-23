@@ -8,7 +8,7 @@ For a flat reference in the [Atlas problem](source.md), let the solution be conf
  \quad\Longrightarrow\quad (\omega,h)=(\omega_0,h_0).\,}
 \tag{1}
 \]
-Here \(a=\alpha'>0\) need not be numerically small. This removes the determinant-oscillation factor in the [earlier conditional result](../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/curvature-ratio.md). It does not exclude solutions above this curvature threshold or general Hermitian metrics.
+Here \(a=\alpha'>0\) need not be numerically small. This removes the determinant-oscillation factor in the [earlier conditional result](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/curvature-ratio.md). It does not exclude solutions above this curvature threshold or general Hermitian metrics.
 
 ## A Kähler integral inequality
 

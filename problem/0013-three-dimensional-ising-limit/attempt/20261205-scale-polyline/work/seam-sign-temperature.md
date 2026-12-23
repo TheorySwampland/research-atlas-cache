@@ -104,7 +104,7 @@
  D_{\beta_c}-D_0\ \ge\ c_W a\,A^2 Q(E_a)^2 .                      \tag{7}
 \]
 
-因此对于四窗和，只要能证明在已经按第一次磁损选出的报告里，有固定份额的分量在某个深部宏观窗占 \(a\chi_L\) 个**实站**，就足以给非高斯子列。这里无需再给每份穿孔图的第二次损失定量作界。旧工作在独立的普通双真空体图上已造出两个内窗各有这类足迹的分量；(7) 要用带真实接面权、且已经发生磁损的 \(Q\) 律。未证明两份报告中该事件的概率有统一比较。[原双真空中的双窗大足迹](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/vacuum-erasure-separated-window.md)
+因此对于四窗和，只要能证明在已经按第一次磁损选出的报告里，有固定份额的分量在某个深部宏观窗占 \(a\chi_L\) 个**实站**，就足以给非高斯子列。这里无需再给每份穿孔图的第二次损失定量作界。旧工作在独立的普通双真空体图上已造出两个内窗各有这类足迹的分量；(7) 要用带真实接面权、且已经发生磁损的 \(Q\) 律。未证明两份报告中该事件的概率有统一比较。[原双真空中的双窗大足迹](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/vacuum-erasure-separated-window.md)
 
 同一估计还区分了拿走窗站本身与挡住两枚存活的磁端。令 \(X^{\rm out}\) 为只把 \(C\cup\theta C\) 上的窗系数置零、物理图不动的测试。对上述深部平滑窗，
 \[

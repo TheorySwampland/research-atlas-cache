@@ -127,4 +127,4 @@
 \[
           \frac{C\,s^2 B_{Cs}}{d[1-\tanh(\beta_c k)]}.                  \tag{10}
 \]
-尤其对于固定 \(k\)、\(d\asymp s\)，来自臂数至多 \(k\) 的被动簇的这种出口对只有 \(O(s^{1+o(1)})\) 的均值。若某列宽度实际有至少 \(s^{5/4-o(1)}\) 的平均未查根键数，则按所有实际根键均匀加权后，一键能在同一弱场分量中找到宏观远伙伴的概率至多为 \(s^{-1/4+o(1)}\)。这里最后一句的出口数下盖是额外条件。(10) 本身是原格输入推出的限制。它尚未证明所需出口足够多、也未下估近站到出口的单路乘积。[原格二点的反泡图约束](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+尤其对于固定 \(k\)、\(d\asymp s\)，来自臂数至多 \(k\) 的被动簇的这种出口对只有 \(O(s^{1+o(1)})\) 的均值。若某列宽度实际有至少 \(s^{5/4-o(1)}\) 的平均未查根键数，则按所有实际根键均匀加权后，一键能在同一弱场分量中找到宏观远伙伴的概率至多为 \(s^{-1/4+o(1)}\)。这里最后一句的出口数下盖是额外条件。(10) 本身是原格输入推出的限制。它尚未证明所需出口足够多、也未下估近站到出口的单路乘积。[原格二点的反泡图约束](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)

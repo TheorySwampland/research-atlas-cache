@@ -45,7 +45,7 @@
                V_H=G_H(f,f).                                         \tag{4}
  \end{split}
 \]
-单键恢复公式给 \(a_e t\operatorname{Cov}_{H'}(M_f^2,\sigma_x\sigma_y)\)。给定 FK 重染各簇号，若两端不同簇，条件协方差是 \(2 f(A)f(B)\)，同簇时为零。条件均值的协方差就是 \(T_e/(a_e t)\)，两量递增，故由 FKG 非负。单边的直接项与背景项是既有 FK 能量分拆。[普通 FK 的两项能量公式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/energy-cycle-return.md#实键号及能量的可测差额)
+单键恢复公式给 \(a_e t\operatorname{Cov}_{H'}(M_f^2,\sigma_x\sigma_y)\)。给定 FK 重染各簇号，若两端不同簇，条件协方差是 \(2 f(A)f(B)\)，同簇时为零。条件均值的协方差就是 \(T_e/(a_e t)\)，两量递增，故由 FKG 非负。单边的直接项与背景项是既有 FK 能量分拆。[普通 FK 的两项能量公式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/energy-cycle-return.md#实键号及能量的可测差额)
 
 在已经耦合的那枚**原端簇**中沿同一份查询退役边。从开图删一枚桥时，记 \(L_e\) 为从当前仍含终点的分量上脱落的另一片的 \(f\)-质量。闭键及非桥记零。条件于前缀，有
 \[

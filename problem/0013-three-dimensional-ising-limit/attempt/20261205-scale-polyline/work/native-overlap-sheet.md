@@ -12,7 +12,7 @@ $$
 $$
  j^2 g_i^\top G_\Gamma (I-j^2G_\Gamma^2)^{-1}g_k\le C Vd .
 $$
-原二点均为 $O(V)$。普通四点随正键增加，故负累积量的增量至多为三个二点配对乘积的增量；左端由四阶增键单调性。桥强取 $[0,j]$ 内不同值时，增键比较将同份四点夹在这两个端点之间。[二点与四阶正耦合输运](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md) · [四阶单调性的订正](https://arxiv.org/abs/2611.09151) · [原窗方差](scale-allocation.md)
+原二点均为 $O(V)$。普通四点随正键增加，故负累积量的增量至多为三个二点配对乘积的增量；左端由四阶增键单调性。桥强取 $[0,j]$ 内不同值时，增键比较将同份四点夹在这两个端点之间。[二点与四阶正耦合输运](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md) · [四阶单调性的订正](https://arxiv.org/abs/2611.09151) · [原窗方差](scale-allocation.md)
 
 在 $p_*=3/2$ 分支，$V=L^{-3/2+o(1)}$ 且 $S\le L^{1/2+o(1)}$，后式用 MMS 上盖和二维面上的壳数。因而真正面剂量 $j=t/L$ 在固定 $t$ 下的 (1) 费用至多 $t^2L^{-1+o(1)}$。甚至 $j=L^{-1/2-\epsilon}$，任意固定 $0<\epsilon<1/2$，仍有 $w_j-w_0=O(L^{-2\epsilon+o(1)})$。这时原、改联合构形可以用一个实际可观测量以趋一概率区分。令 $Q=\sum_{x\in\Gamma}\sigma_x\tau_x$。在原律中 $EQ=0$ 且 $\operatorname{Var}Q=\sum_{xy\in\Gamma}G(x,y)^2\le C n$，因为平方二点在二维面上可和。另一方面
 $$
@@ -36,7 +36,7 @@ $$
 
 ## 固定剂量能使两份宏观磁场相通
 
-旧的实际平面迹定理提供一条无界 $L$ 列，使 $v=\chi_L/L^3$，$G(0,x)/v\le C[(1+|x|)/L]^{-3/2}$ 于内尺度，且宏观分离的二点沿进一步子列局部一致趋于非零、处处正的径向核（按 $v$ 归一）。在此列上取固定内窗和面，$V\asymp v$、$S\le C L^2 V$。可选边长 $ML$ 的固定大比例原自由宿主，使每个原窗在一个固定正面积份额的内部面片上都有 $g_i(x)\ge c V$。具体地，先在全格取该面片至各窗的固定分离范围，用极限核的正性取下界。在自由盒内扣除六个面镜像，费用至多 $C\chi_{ML}/(ML)^3\le C'v/M$；选足够大的固定 $M$。这里不要求任意以前选好的格长都满足这份迹控制。[真实微观平面迹与选尺](../../20261202-comparator-b-d/work/actual-plane-trace.md) · [自由盒镜像误差](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
+旧的实际平面迹定理提供一条无界 $L$ 列，使 $v=\chi_L/L^3$，$G(0,x)/v\le C[(1+|x|)/L]^{-3/2}$ 于内尺度，且宏观分离的二点沿进一步子列局部一致趋于非零、处处正的径向核（按 $v$ 归一）。在此列上取固定内窗和面，$V\asymp v$、$S\le C L^2 V$。可选边长 $ML$ 的固定大比例原自由宿主，使每个原窗在一个固定正面积份额的内部面片上都有 $g_i(x)\ge c V$。具体地，先在全格取该面片至各窗的固定分离范围，用极限核的正性取下界。在自由盒内扣除六个面镜像，费用至多 $C\chi_{ML}/(ML)^3\le C'v/M$；选足够大的固定 $M$。这里不要求任意以前选好的格长都满足这份迹控制。[真实微观平面迹与选尺](../../20261202-comparator-b-d/work/actual-plane-trace.md) · [自由盒镜像误差](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
 
 取 $j=\theta/(S+nV)$。对所有充分小的固定 $\theta>0$，两份原来独立的场在任意两枚指定原窗之间满足
 $$
@@ -53,7 +53,7 @@ $$
 $$
  w_j\longrightarrow0,\qquad h_j\longrightarrow0 .                             \tag{4}
 $$
-若修改模型在这样的剂量保有上述任一固定正下界，原场就有非高斯子列。证明使用真正四阶的正耦合输运。每条非负体窗源传回成原体窗加两份复制上的面源，每个面站新增的站权至多 $CjV/(1-jS)\le C_\theta/n$。可见，四条腿都被固定的非负体窗加有限组固定的光滑平面窗上盖，面窗用实际的 $L^{-2}$ 权重。在未耦合的两份原格上，只有同一份复制内的四阶能非零。由负四阶逐站正性，再用增域将这些上盖的四阶移到无限格。旧平面迹定理在所选尺度给全部体窗及面窗的联合矩收敛，假如体场高斯，迹与体场也联合高斯。以 $V^2$ 归一，上述四阶均趋零。对于 $h_j$，交换两份复制给 $E_s B_i A_k=0$，所以 $h_j$ 是带号四阶的 $-8$ 倍。把带号系数取绝对值，逐点负四阶的正性让同一上盖仍适用。该证明只用真实原二点配定面剂量。式 (3) 严格证明二点传过该面，(4) 的逆否给四阶证明目标；(3) 自身尚未给修改端的四点正下界。[有限图四阶输运](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md)
+若修改模型在这样的剂量保有上述任一固定正下界，原场就有非高斯子列。证明使用真正四阶的正耦合输运。每条非负体窗源传回成原体窗加两份复制上的面源，每个面站新增的站权至多 $CjV/(1-jS)\le C_\theta/n$。可见，四条腿都被固定的非负体窗加有限组固定的光滑平面窗上盖，面窗用实际的 $L^{-2}$ 权重。在未耦合的两份原格上，只有同一份复制内的四阶能非零。由负四阶逐站正性，再用增域将这些上盖的四阶移到无限格。旧平面迹定理在所选尺度给全部体窗及面窗的联合矩收敛，假如体场高斯，迹与体场也联合高斯。以 $V^2$ 归一，上述四阶均趋零。对于 $h_j$，交换两份复制给 $E_s B_i A_k=0$，所以 $h_j$ 是带号四阶的 $-8$ 倍。把带号系数取绝对值，逐点负四阶的正性让同一上盖仍适用。该证明只用真实原二点配定面剂量。式 (3) 严格证明二点传过该面，(4) 的逆否给四阶证明目标；(3) 自身尚未给修改端的四点正下界。[有限图四阶输运](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md)
 
 ## 每层根据已有磁化分布更换桥的端点
 

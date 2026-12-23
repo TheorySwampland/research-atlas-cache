@@ -11,7 +11,7 @@
     =G_{14}\,\mathbb E_T\!\left[\frac{z_D(h)^2}{z_H(h)^2}\right].
 \]
 
-可将外场接到一枚固定号的辅助自旋。换源从带场连通二点中选出原端分量不接辅助点的那部分。给定原端分量后，其余两份电流给出删图配分函数的平方。外场含两种符号时，先保留展开中的耦合符号再求和，最后的删图配分函数仍为正。[原模型有场删簇式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md) · [随机电流换源](https://arxiv.org/html/1912.07973v4#S3)
+可将外场接到一枚固定号的辅助自旋。换源从带场连通二点中选出原端分量不接辅助点的那部分。给定原端分量后，其余两份电流给出删图配分函数的平方。外场含两种符号时，先保留展开中的耦合符号再求和，最后的删图配分函数仍为正。[原模型有场删簇式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md) · [随机电流换源](https://arxiv.org/html/1912.07973v4#S3)
 
 对 \(G=H,D\)，写 \(z_G^\pm=z_G(s(X_2\pm X_3))\)、\(P_G=(z_G^++z_G^-)/2\)、\(Q_G=(z_G^+-z_G^-)/2\)。向 \(G\) 加两枚独立辅助自旋，分别以正耦合 \(s f_2,s f_3\) 接到原格，得到 \(\widehat G\)。对两枚辅助号求和可知 \(P_G\) 是新增配分函数比，\(t_G=Q_G/P_G\) 是这两个辅助自旋的真实二点。删顶点的铁磁比较给 \(t_H\ge t_D\)。所以对**每一个** \(T\) 都有 \(z_D^-/z_H^-\ge z_D^+/z_H^+\)。这证明 \(C_-(s)\ge C_+(s)\) 对任何 \(s\ge0\) 成立，允许两个场的正源重叠。它补上了仅知两种连通二点均被零场上盖时缺少的相互次序。[零场上盖，Ding–Song–Sun 推论 1.3](https://arxiv.org/html/2107.09243#S1)
 

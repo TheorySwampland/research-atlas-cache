@@ -21,7 +21,7 @@
 \]
 空壳族的右端取零。这里两枚相近端在从未查询的前方内区，另两枚端口位于真正停车留下的图中。
 
-证明对整个壳族取权 \(w_z=\tau_i\tau_j/[G_C(x_i,z)G_C(x_j,z)]\)。二者的归一磁腿可用 (1) 下盖。完整保护立方内的六面反射下界给两条短腿各至少 \([q(C_0s)-C_1h_R]_+\)；完整格及 MMS 的上界各为 \(Cq(c_0s)\)。四源换色的一访分子至少 \(c\tau_i\tau_j S_-\)。展开任一配对的两访分母，长腿与 \(w_z w_{z'}\) 只留下有界的倒数，做法与[保护窗的四点界 (3)](protected-plane-tail.md#受保护的体窗给每一对续根的下界)相同。余下两条短腿如分属不同站，先用 \(2ab\le a^2+b^2\)；若同属一站直接用所在壳上的平方腿。对另一站求平方二点行和至多 \(b_R\)。由此分母至多 \(C\tau_i\tau_j b_R S_+\)，代原四点式证得 (2)。重复端点的原四点可直接由 \(\sigma_y^2=1\) 得到。[固定端四源换色 (14)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)
+证明对整个壳族取权 \(w_z=\tau_i\tau_j/[G_C(x_i,z)G_C(x_j,z)]\)。二者的归一磁腿可用 (1) 下盖。完整保护立方内的六面反射下界给两条短腿各至少 \([q(C_0s)-C_1h_R]_+\)；完整格及 MMS 的上界各为 \(Cq(c_0s)\)。四源换色的一访分子至少 \(c\tau_i\tau_j S_-\)。展开任一配对的两访分母，长腿与 \(w_z w_{z'}\) 只留下有界的倒数，做法与[保护窗的四点界 (3)](protected-plane-tail.md#受保护的体窗给每一对续根的下界)相同。余下两条短腿如分属不同站，先用 \(2ab\le a^2+b^2\)；若同属一站直接用所在壳上的平方腿。对另一站求平方二点行和至多 \(b_R\)。由此分母至多 \(C\tau_i\tau_j b_R S_+\)，代原四点式证得 (2)。重复端点的原四点可直接由 \(\sigma_y^2=1\) 得到。[固定端四源换色 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)
 
 在[磁端融合的泡图选尺](../../20261205-four-source-bubble/fusion.md#泡图增长记录)上，任一固定 \(0<\theta<1\)、\(r=R^\theta\)，(2) 的右端至少 \(c(1-\theta^{1/4})\) 于充分大的 \(R\)。在尚待反证的分支 \(R^3h_R^2=o(b_R)\)，有限边界误差用 \((a-b)_+^2\ge a^2/2-b^2\) 在所有壳合计只扣 \(C R^3 h_R^2\)。固定倍率移动内外端只动有限个泡图壳；在该选列，这些端壳是 \(o(b_R)\)，包括 \(r\) 附近的端壳。逐壳 MMS 比较使两笔壳和分别下盖和上盖同一泡图差的常数倍，容许上述 \(o(b_R)\)；若写 \(t=B_{Cr}/b_R\)，比值因而下盖 \(c(1-t+o(1))^2/(1-t+o(1))\)。选尺给 \(\limsup t\le\theta^{1/4}\)。
 

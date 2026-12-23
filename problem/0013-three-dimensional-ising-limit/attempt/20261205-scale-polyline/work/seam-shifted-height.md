@@ -34,7 +34,7 @@
 \]
 给定左端的两个访问标记 \(x,x+s\)，在两套内分别换源。此时四份独立本色源臂的端点依次为 \((a,x),(b,x),(c,x+s),(d,x+s)\)，它们的未归一磁权正是对应四个二点的乘积。把后两份整体移 \(-s\)，四臂的共同根就是真实同一站 \(x\)。在对准后的第三臂和第二臂中各选一条从 \(x\) 出发的实际简单路作靶。
 
-沿用共同根的首次碰靶换色单射。在第一臂从 \(a\) 出发，按固定次序探索奇边，以先接触第 2、3 臂靶路中的哪条确定 \(k\)，另一臂为 \(j\)。正式实施时对 \((j,k)=(2,3),(3,2)\) 分别用其预定靶。上述先碰选择只证明两个成功条件覆盖。至首次碰到第 \(k\) 臂的查询前缀未查第 \(j\) 臂靶路的键，故第一臂与第 \(j\) 臂总流的未查部分仍有 \(x\) 通向第 \(j\) 个外端的路。在该总流内选定这样一条路、逐键翻一单位颜色，使第一色改接两个外端，第二色无源。首碰前缀不动，可由输出重读，因此是单射。另一组的总流含第 \(k\) 臂靶路及其到 \(x\) 的连接。重分为外端对加无源后，总分量不变。每组在 \(x\) 留下完整源分量标记，而且第一组真正的本色源分量已接触另一组完整根。[预定两个分工的逐记录单射](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#直接在远处回到原四点) · [同文件中的确定四端式 (14)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)
+沿用共同根的首次碰靶换色单射。在第一臂从 \(a\) 出发，按固定次序探索奇边，以先接触第 2、3 臂靶路中的哪条确定 \(k\)，另一臂为 \(j\)。正式实施时对 \((j,k)=(2,3),(3,2)\) 分别用其预定靶。上述先碰选择只证明两个成功条件覆盖。至首次碰到第 \(k\) 臂的查询前缀未查第 \(j\) 臂靶路的键，故第一臂与第 \(j\) 臂总流的未查部分仍有 \(x\) 通向第 \(j\) 个外端的路。在该总流内选定这样一条路、逐键翻一单位颜色，使第一色改接两个外端，第二色无源。首碰前缀不动，可由输出重读，因此是单射。另一组的总流含第 \(k\) 臂靶路及其到 \(x\) 的连接。重分为外端对加无源后，总分量不变。每组在 \(x\) 留下完整源分量标记，而且第一组真正的本色源分量已接触另一组完整根。[预定两个分工的逐记录单射](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#直接在远处回到原四点) · [同文件中的确定四端式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)
 
 现在只将第二组整体移回 \(+s\)。两个输出都保留 \(x,x+s\) 这对访问标记，并且本色源根和另一完整根的命中位移恰为 \(s\)。其四个外端为
 
@@ -117,7 +117,7 @@
    =G(a,x)G(x,y)G(y,b).
  \end{aligned}
 \]
-删去的站点二点按零计。第一行对两个不同外端逐端成立，也可由同窗公式对非负窗极化。因而在标记盒上 \(\Pr(x,y\in K)\ge c h_L G(x,y)\)。[两访的删簇恒等式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md#两访的精确删簇式)
+删去的站点二点按零计。第一行对两个不同外端逐端成立，也可由同窗公式对非负窗极化。因而在标记盒上 \(\Pr(x,y\in K)\ge c h_L G(x,y)\)。[两访的删簇恒等式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md#两访的精确删簇式)
 
 在 \(EZ^2\) 中仅留相同位移，两个完整根独立，贡献至少为 \(c h_L^2\sum_{s,x,y}w_s(x)w_s(y)G(x,y)^2\)。把标记盒分成边长 \(t\) 的小盒，盒质量的平方和至少为 \(c(t/L)^3 W_s^2\)。同盒点的二点至少为 \(q(3t)\)，其中 \(q\) 为轴二点。在二幂 \(t\le O(L)\) 以上述平方和乘 \(q(3t)^2-q(6t)^2\) 后求和，并保留末项，就得每个位移的能量至少为 \(c L^{-3} B_{C_0 L} W_s^2\)。任意固定盒长比只改常数，末尾固定个壳可用较小壳的单调性控制。因此
 \[

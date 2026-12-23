@@ -1,6 +1,6 @@
 # 全正底面上的条件三次幂与最小响应
 
-**条件证明，ising-c4-05。** 在 $H=\{x_3\ge1\}$ 的第一层取齐次场 $\beta_c$，即在零层全钉正。记 $\Gamma_+$ 为截断二点，$a_x^+(R)$ 为[侧顶面振幅](wall.md)，$u=(0,1)$ 是原点正上一格。采用[逐图样界](wall.md)、[两段比较 (7)–(9)](second.md)和旧稿 `a25e2032` 的[正壁位移 (1)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-wall-displacement.md)。
+**条件证明，ising-c4-05。** 在 $H=\{x_3\ge1\}$ 的第一层取齐次场 $\beta_c$，即在零层全钉正。记 $\Gamma_+$ 为截断二点，$a_x^+(R)$ 为[侧顶面振幅](wall.md)，$u=(0,1)$ 是原点正上一格。采用[逐图样界](wall.md)、[两段比较 (7)–(9)](second.md)和旧稿 `a25e2032` 的[正壁位移 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-wall-displacement.md)。
 
 **结论。** 当 $x=(i,n)$、$y=(j,m)$，$n,m\ge1$，$d=|x-y|_\infty\vee1$ 时，
 $$

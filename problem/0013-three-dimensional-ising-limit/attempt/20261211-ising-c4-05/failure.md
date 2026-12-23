@@ -22,7 +22,7 @@ $$
 $$
 故交并式 $P_{A\cap B}P_{A\cup B}\ge P_A P_B$ 会失败。强键极限也能看出原因。将两个 6 对应的权重一同增至无穷，则 $P_1=P_{123}\to1/2$，$P_{12}\to41/50$，$P_{13}\to17/50$。有限图数值用 [check.py](check.py) 的四自旋直接枚举。正反两半的平行键可各自细分为串联路径，取两条串联键的双曲正切等于原键双曲正切的平方根，内部自旋求和只给公共常数，因此反例不依赖允许重边。
 
-此处两集合交叠，与旧稿[不交集合式 (2)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/spatial-replica-twist.md)相容。
+此处两集合交叠，与旧稿[不交集合式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/spatial-replica-twist.md)相容。
 
 ## 两原像的二点不是普遍负型
 

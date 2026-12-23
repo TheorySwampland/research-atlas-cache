@@ -18,7 +18,7 @@
  E|K_i\cap P^-|\ge c\delta^3u_R,\qquad
  E|K_i\cap P^-|^2\le C\delta^3u_R u_{C\delta R}.
 \]
-固定 \(l\) 为 \(\delta R\) 的充分小常数倍。宽窗 \(FF+0\) 的[带标奇路距离界 (6)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/yukawa-bare-root-box.md#把一次增广访问送到有序奇边骨架)及[全格一访换源 (9)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/annular-contact-density.md#全格双真空的镜面费用与本色根的足迹)给出，在整个固定中间工作区中，距 \(\Gamma\) 超过 \(l\) 的增广站数期望至多 \(Cu_R[d\,q(cl)/h_R]^{1/3}\)。该有限尺度估计使用完整格的六面界，对于此处的应用不需要两点切核。缩到指定的两枚端窗时，未归一源权由宽窗逐项支配，归一损失至多 \(C\delta^{-6}\)。MMS 与壳计数给 \(q(cl)\le C h_R\delta^{-3}\)。所以 \(P^-\) 内舍去的站数期望至多
+固定 \(l\) 为 \(\delta R\) 的充分小常数倍。宽窗 \(FF+0\) 的[带标奇路距离界 (6)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/yukawa-bare-root-box.md#把一次增广访问送到有序奇边骨架)及[全格一访换源 (9)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/annular-contact-density.md#全格双真空的镜面费用与本色根的足迹)给出，在整个固定中间工作区中，距 \(\Gamma\) 超过 \(l\) 的增广站数期望至多 \(Cu_R[d\,q(cl)/h_R]^{1/3}\)。该有限尺度估计使用完整格的六面界，对于此处的应用不需要两点切核。缩到指定的两枚端窗时，未归一源权由宽窗逐项支配，归一损失至多 \(C\delta^{-6}\)。MMS 与壳计数给 \(q(cl)\le C h_R\delta^{-3}\)。所以 \(P^-\) 内舍去的站数期望至多
 \[
  Cu_R d^{1/3}\delta^{-7}=O(d^{1/48})\,\delta^3u_R .
 \]

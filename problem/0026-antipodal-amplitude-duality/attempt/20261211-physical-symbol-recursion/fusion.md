@@ -134,7 +134,7 @@ $$
 
 ## 共同谱线与两个长度
 
-**版本校核。** 1407.1736v1 的 GluonPaper.tex 第 959 行把 $F_{a,-b}$ 的 Gamma 比印成了第 1051 行弱耦合公式的倒数。二者相差与 $g$ 无关，不影响除 Born 后的 (1)。这里用第 1051 行与同版附件 expansions.txt 第 11 行 Pb 一致的直接五边形 Born 值 $\Gamma(1+(a+b)/2+ir-is)/(\Gamma(1+a/2+ir)\Gamma(1+b/2-is))$，也与 [1402.3307v1 附录 C 的 $F_{F\bar F}$](https://arxiv.org/pdf/1402.3307v1) 所给 $a=b=1$ 约定相合。附件第 3 行 Momentum 给出上文核对的动量号。由此及 [旧稿 work/bound-pair-leading-log.md 式 (2)–(5)](../../../../../Topic/planar-n4-amplitude/research/antipodal-amplitude-duality/work/bound-pair-leading-log.md)，剥去 $q$ 的荷二密度为
+**版本校核。** 1407.1736v1 的 GluonPaper.tex 第 959 行把 $F_{a,-b}$ 的 Gamma 比印成了第 1051 行弱耦合公式的倒数。二者相差与 $g$ 无关，不影响除 Born 后的 (1)。这里用第 1051 行与同版附件 expansions.txt 第 11 行 Pb 一致的直接五边形 Born 值 $\Gamma(1+(a+b)/2+ir-is)/(\Gamma(1+a/2+ir)\Gamma(1+b/2-is))$，也与 [1402.3307v1 附录 C 的 $F_{F\bar F}$](https://arxiv.org/pdf/1402.3307v1) 所给 $a=b=1$ 约定相合。附件第 3 行 Momentum 给出上文核对的动量号。由此及 [旧稿 work/bound-pair-leading-log.md 式 (2)–(5)](https://github.com/TheorySwampland/planar-n4-amplitude/blob/main/research/antipodal-amplitude-duality/work/bound-pair-leading-log.md)，剥去 $q$ 的荷二密度为
 
 $$
 \rho_2(r)=\frac{\Gamma(1+ir)^2\Gamma(1-ir)^2}{2}

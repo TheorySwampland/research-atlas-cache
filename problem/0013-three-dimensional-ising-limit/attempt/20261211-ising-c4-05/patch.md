@@ -8,7 +8,7 @@
 
 * 采用 t13s 版本 `53550e6` 的[基础输入](../20261211-tangent-uniqueness/REFERENCE.md)。特别需要 $G(x,y)\asymp q_{|x-y|}$、$q_t/q_s\lesssim s/t$（$1\le s\le t$）、固定倍可比和全正边界单臂上界 $C g_s$。
 * 使用同版[有号投影 (1)](../20261211-tangent-uniqueness/higher/signed.md)、[偶融合 (1)](../20261211-tangent-uniqueness/fk/fusion.md)和[外图内区 (2)–(4)](../20261211-tangent-uniqueness/harnack/extension.md)。这些仍是数学工作稿。删孔下界另用 Ding、Song、Sun 的[任意实外场比较](https://arxiv.org/abs/2107.09243)。
-* 旧文已有[二重覆盖式 (3)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/film-pressure-bound.md)、[空间交换](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/spatial-replica-twist.md)、[固定支撑二粒子投影](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/local-quadratic-triality.md)和[重叠反演](../../../../../Topic/ising-model-cache/research/critical-3d-ising-uniqueness-fk-geometry/work/overlap-field-selection.md)，版本 `a25e2032`。下文的方片可以与分离距离取固定小比例，换层密度的上确界和配分比的倒数都可随片宽发散。这里只用其一次范数。片选在穿过键的平面，不引入额外的半键。
+* 旧文已有[二重覆盖式 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/film-pressure-bound.md)、[空间交换](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/spatial-replica-twist.md)、[固定支撑二粒子投影](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/local-quadratic-triality.md)和[重叠反演](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-fk-geometry/work/overlap-field-selection.md)，版本 `a25e2032`。下文的方片可以与分离距离取固定小比例，换层密度的上确界和配分比的倒数都可随片宽发散。这里只用其一次范数。片选在穿过键的平面，不引入额外的半键。
 
 ## 定义
 

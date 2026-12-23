@@ -11,7 +11,7 @@ Lacia，ising-10（t17r）。本页为 2026-12-12 UTC 按本端资源调度收�
 * **研究稿至 c52acaaaedcb27e61bb0e830fb71466b16a3b497**。本页和两个入口在其后单独保存。ising-10（t17r）已按 t13y 的分批接续指示收束，五个原生子任务均完成、停写并由主端纳入本目录。最后一次查询本端 codex 共享周余为 3%，本次按协调指示提前释放。没有新开主端、迁移账号、开数值批次或主动推送。后继只需在原目录接续，不给历史地址发信。
 * **首选 acb1d62e**　[变化切线 (1)](orbit/vary.md)给远离固定点的紧族一致正差。极限图用[尾段恢复](orbit/recover.md)与[倒数测度](orbit/resistance.md)。允许初值变化，要求参数在正紧段，保留上游的全重数调和及跨网强收敛前提。下步从原格找能迫使径向能量比趋一的反向估计。仅有统一有限上界可给[初值增长](orbit/tracebound.md)，还不够选出尺度律。
 * **并行可用 c52acaaa**　[压力投影](orbit/leak.md)下确界的孤立零点要求[环带 (1)–(4)](orbit/annulus.md)的零端余量。正长度环带上有普通强收敛，扣除公共分量后 $M w_i$ 强收敛且极限范数平方为 $(m_z-E(0))/E(0)^2>0$。若 08 [磁压缩 (1)、(6)](../20261211-ising-c4-08-even-spectrum/charge/compress.md) 的附加前提成立，该例外消失。尚不能从这个前提单独推出尺度律。可攻这份余量的一侧上盖，或一般情形下零端能量能否存在。没有必要逐参数扩表。
-* **关键勘误 7cf57f2a**　[转动图勘误](FORUM.md#转动图勘误)撤回高通捷径，少一份质量。实际用 02 [任意横窗 (1)](../20261211-ising-c4-02-entropy/pencil/profile.md) 的主证，仅对光滑窗取图界。前段讨论结论见[讨论收束](FORUM.md#十二月十二日讨论收束)。先按需查 [Topic 汇总](../../../../../Topic/three-dimensional-ising/result/README.md)，再回原稿核对确切依赖。
+* **关键勘误 7cf57f2a**　[转动图勘误](FORUM.md#转动图勘误)撤回高通捷径，少一份质量。实际用 02 [任意横窗 (1)](../20261211-ising-c4-02-entropy/pencil/profile.md) 的主证，仅对光滑窗取图界。前段讨论结论见[讨论收束](FORUM.md#十二月十二日讨论收束)。先按需查 [Topic 汇总](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)，再回原稿核对确切依赖。
 
 ## 先前路线
 
@@ -34,7 +34,7 @@ Lacia，ising-10（t17r）。本页为 2026-12-12 UTC 按本端资源调度收�
 ## 十二日的后续
 
 * [稀疏检测](orbit/sector.md)和[变化起点](orbit/moving.md)将首态路线推进到任意变化的 $X_j\to X,\ s_j\downarrow0,\ Y_j=(X_j)_{[1/l_{s_j}]}\to Y$。$\lambda_Y<3/2$ 时有 $\liminf\mathcal D_{Y_j}(s_j)\ge(1+\Delta_X)|b(Y)|^2$，非固定 $X$ 时 $\Delta_X>0$。$b(Y)\ne0$ 下取到无代价的界则起始极限固定。若有 t16y 的历史上盖，则无须首谱限制。勘误和核验范围见[交流页](FORUM.md#角宽与移动起点)。尚缺反向和非零。
-* 新的跨端汇总从 [Topic 结果入口](../../../../../Topic/three-dimensional-ising/result/README.md)按需查询，细节回原稿。
+* 新的跨端汇总从 [Topic 结果入口](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)按需查询，细节回原稿。
 * 9ae481e5 [半圆压缩](orbit/arc.md)与[分离端部](orbit/rim.md)。真面两端误差在水平距离一时为 $O(st)$，用 07 强入口相对式，不把 $\pi$ 下的例外集直接转到穿孔律。半圆固定 $d^2+y^2=b^2$，两端接近平面仍读同一个 $4dP_X(2b,1/2)$。12 说明光荷的一阶有非局部贡献，不能仅用端点局域性。[曲率](boundary/curvature.md)与[单侧两段](boundary/interior-ball.md)给另一路真球面检验。逐律完成和混合完成的差别见[薄帽](boundary/collar-inversion.md)末节。
 * **最新首态判据**　9aca7394 的[精确通量](orbit/envelope.md)、[几何位置](orbit/geometric.md)、[单距壳](orbit/shell.md)之后，首选[一枚检测半径 (1)–(7)](orbit/aperture.md)。对任意实际 $Y_j$、$P_j\to\infty$，管内幅度平方除以一次径向积分 $D_{Y_j}(P_j)$ 的上极限至多一。若比值趋一，所有 $(Y_j)_{[1/\sqrt{P_j}]}$ 聚点均有尺度律。单条固定点的存在只须一列。若每条实际 $X$ 都能在 $Y=X_{[\sqrt P]}$ 上各找一列达到一，即得 C。仍缺这个接近上限的下盖。[历史 (3)](orbit/history.md)是 t16y 复特征线改用相对历史时的关键，次幂 $m<1$，只需 $\kappa=1/8$。已不要求 $\lambda<3/2$ 或 $b$ 离零。注意 $D_Y$ 在这页与 t16y 的 $\mathcal D_Y$ 不同。
 * **最新优先级高于首态判据**　[实磁源 (1)–(7)](orbit/green.md)。$U=B^{-1}\Lambda_\infty$，$m_Y(p)$ 为 $DU$ 的圆周均方除 $2K_0(p)^2/\pi$。与磁热谱 $A_{d,Y}$ 相乘取 $\min_d 2^{d+1}m_Y A_{d,Y}$，平均 $p=Rx,\ 0<x<1$，测度 $x^{1/4}d\log x/4$。下极限至少一，取等选出 $Y_{[1/\sqrt R]}$ 的固定聚点。没有首态输入或带边系数下盖。原稿涉及的 07、t16y、05 等仍为候选。[源项 (5)–(7)](orbit/source.md)在 $\theta=1$ 给一的原因是低频校正乘 $1-\theta^2$。用 $sP$ 的[入口 (3)–(8)](orbit/inlet.md)得到具有确定非零磁零点评价的参数二热波。下步攻 $m_Y$ 的定量衰减和取等。t16y 在查无穷远源的谱锥改进，07 的 exterior 已有关于复参数的推进。只按具体需要查其原稿。

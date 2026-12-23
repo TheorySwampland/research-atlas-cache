@@ -47,7 +47,7 @@
 \]
 零配对权略去。可以事先在当前图比较所有活跃端及其邻键，选使 (4) 最大的候选，不改变总失败概率。真实原四点的小量，因而同时约束这样选出的全部**新增**磁损。要证明原非高斯子列，仍须使某一固定宏观几何在没有提前失败的实际轨迹上累计到固定正份额。
 
-仓内已有两源骨架与一份四源奇图的首次配对、三种静态配对的权比较、查询集配分以及单路删键的 \(d/3\) 等式。这里直接在未定伙伴的全部编号上递推，允许中途改动哪一个端向前走，并将每次磁腿损失和同站配对费用分配到一份共同图的实际历程。[原有序骨架换色与首次配对 (6)、(11)、(14)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/routed-pair-switch.md) · [共同图有源电流的在线耦合](online-root-coupling.md)
+仓内已有两源骨架与一份四源奇图的首次配对、三种静态配对的权比较、查询集配分以及单路删键的 \(d/3\) 等式。这里直接在未定伙伴的全部编号上递推，允许中途改动哪一个端向前走，并将每次磁腿损失和同站配对费用分配到一份共同图的实际历程。[原有序骨架换色与首次配对 (6)、(11)、(14)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/routed-pair-switch.md) · [共同图有源电流的在线耦合](online-root-coupling.md)
 
 ## 一次只问一条原键
 

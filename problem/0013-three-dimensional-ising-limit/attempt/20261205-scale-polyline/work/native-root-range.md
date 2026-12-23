@@ -26,7 +26,7 @@
  \le \langle\prod_i\sigma_{w_i}\rangle_H
  \le (C\sqrt m)^m[C_\alpha(1+s)^{-\alpha}]^{m/2}                    \tag{3}
 \]
-当 \(w_i\) 也互隔至少 \(s\) 时成立。最后用高阶 Wick 上界。这个条件上盖同时适用于每个红报告选出的 \(D\)。它避免把 \(K^\epsilon\) 的强同号键逐条上盖为 \(2\beta_c\) 后失掉原临界两点。[有限图的全阶访问链 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [本色根与 FK 同访的矩方法](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-boundary-moment.md#同一外簇在互相分开的子盒中的访问)
+当 \(w_i\) 也互隔至少 \(s\) 时成立。最后用高阶 Wick 上界。这个条件上盖同时适用于每个红报告选出的 \(D\)。它避免把 \(K^\epsilon\) 的强同号键逐条上盖为 \(2\beta_c\) 后失掉原临界两点。[有限图的全阶访问链 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [本色根与 FK 同访的矩方法](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-boundary-moment.md#同一外簇在互相分开的子盒中的访问)
 
 **计数。** 若存在路径物理直径至少 \(r\)，以路径的一个端点为心，在前 \(r\) 层格壳内选 \(m\) 段两两相隔 \(c r/m\)、各宽 \(c r/m\) 的径向区间。路径必须在每段留下至少 \(c r/m\) 个不同站。因此至少有 \((c r/m)^m\) 组有序 \(w_1,\ldots,w_m\) 同属该分量、两两互隔 \(c r/m\)，且都在彼此的 \(2r\) 邻域内。全宿主这样的候选组数至多 \(C R^3(Cr^3)^{m-1}\)。每个 \(w_i\) 附近须有真实红站 \(y_i\)，每组至多另有 \([C(1+b)^3]^m\) 种选择，\(Cm(1+b)\le r\) 保证这些红站也有 \(c'r/m\) 间隔。用 (2)、(3) 上盖每组的未加首断权，再除以 \(q\) 和确定的组数下界。这给 \(r\) 的幂为 \(\alpha-3-(3\alpha/2-2)m\)，\(m\) 的幂至多 \(Am\)，即 (1)。对于对数幂范围，因 \(\alpha\) 可任意接近 \(3/2\)，可使 \(p\lambda>A+3k\)。取 \(m\) 为与 \(\log R\) 同阶的偶数，括号内衰减为负的对数幂，就足以克服每个固定的 \(R\) 幂。整个证明只要求第二条磁路留在红根邻域，允许红根本身伸展至宏观距离。
 

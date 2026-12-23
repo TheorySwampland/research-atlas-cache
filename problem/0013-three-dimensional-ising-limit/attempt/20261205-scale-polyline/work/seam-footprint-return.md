@@ -46,7 +46,7 @@
 
 ## 这枚孔内有多少条可单独减弱的原键
 
-同一批反拆报告还可接上旧的[一批真键的软减弱下界 (6)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/ordinary-mass-magnetic-damage.md#用同一批出边签收实磁损)。取 \(W=W_1\)，记 \(B_L=\sum_{z\in Q_{cL}}G_\infty(0,z)^2\)，\(c\) 足够大以容纳窗内所有差点。在余下的 \(3/2\) 分支上，沿一条格轴的无限体二点可求和。以仍有固定概率的实际候选 \(C\)，可在 \(C\cap W\) 选出 \(m\ge c_\eta\chi_L\) 个不同格列各一站 \(i\)，使
+同一批反拆报告还可接上旧的[一批真键的软减弱下界 (6)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/ordinary-mass-magnetic-damage.md#用同一批出边签收实磁损)。取 \(W=W_1\)，记 \(B_L=\sum_{z\in Q_{cL}}G_\infty(0,z)^2\)，\(c\) 足够大以容纳窗内所有差点。在余下的 \(3/2\) 分支上，沿一条格轴的无限体二点可求和。以仍有固定概率的实际候选 \(C\)，可在 \(C\cap W\) 选出 \(m\ge c_\eta\chi_L\) 个不同格列各一站 \(i\)，使
 \[
     D=\max_i\sum_{k\ {\rm 选中}}G_J(i,k)\le C_\eta B_L .             \tag{4}
 \]

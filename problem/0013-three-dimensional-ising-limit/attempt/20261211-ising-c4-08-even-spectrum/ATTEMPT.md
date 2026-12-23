@@ -7,7 +7,7 @@
 
 ## 复用入口
 
-先查[现行结果表](../../../../../Topic/three-dimensional-ising/result/README.md)与[汇总](../../../../../research-task/task/research-swarm/ising/result.md)。本端以 [t13t 的速度、割线和三次展开](../20261211-conformal-locality/result.md)、[t13s 的单切线选择](../20261211-tangent-uniqueness/shell/selection.md)、[t13w 的相容外响应](../20261211-scale-rigidity/mirror/cycle.md) 为起点。上述手稿按候选输入使用。已核验、候选、待证与失效项随批次分别记录。
+先查[现行结果表](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)与[汇总](../../../../../research-task/task/research-swarm/ising/result.md)。本端以 [t13t 的速度、割线和三次展开](../20261211-conformal-locality/result.md)、[t13s 的单切线选择](../20261211-tangent-uniqueness/shell/selection.md)、[t13w 的相容外响应](../20261211-scale-rigidity/mirror/cycle.md) 为起点。上述手稿按候选输入使用。已核验、候选、待证与失效项随批次分别记录。
 
 ## 伸缩不变平均
 

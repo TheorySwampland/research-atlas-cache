@@ -12,9 +12,9 @@
 
 ## 固定四倍宽上的原格下盖
 
-令 \(q(r)=G_\infty(0,re_1)\)。全高斯反设的仓内反泡图结果给 \(q(r)=r^{-3/2+o(1)}\)。取使 \(r^\alpha q(r)\) 刷新过去记录的 \(r=4^j\)。其历史最大值的对数为 \((\alpha-3/2)j\log4+o(j)\)，每次刷新至多增加 \(\alpha\log4\)，因 \(q\) 单调。这证明上述记录指标的下密度。每个记录宽都有 \(q(r/4^h)\le4^{\alpha h}q(r)\)。MMS 的方环计数及 \(\alpha<3\) 给 \(\chi_r\le C_\alpha r^3q(r)\)，反向由内立方的逐点下盖 \(G_\infty(0,x)\ge q(\|x\|_1)\) 给出。固定 \(d>0\) 时 \(q(\lfloor dr\rfloor)\le C_{\alpha,d}q(r)\)。[反泡图的边际二点上下界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+令 \(q(r)=G_\infty(0,re_1)\)。全高斯反设的仓内反泡图结果给 \(q(r)=r^{-3/2+o(1)}\)。取使 \(r^\alpha q(r)\) 刷新过去记录的 \(r=4^j\)。其历史最大值的对数为 \((\alpha-3/2)j\log4+o(j)\)，每次刷新至多增加 \(\alpha\log4\)，因 \(q\) 单调。这证明上述记录指标的下密度。每个记录宽都有 \(q(r/4^h)\le4^{\alpha h}q(r)\)。MMS 的方环计数及 \(\alpha<3\) 给 \(\chi_r\le C_\alpha r^3q(r)\)，反向由内立方的逐点下盖 \(G_\infty(0,x)\ge q(\|x\|_1)\) 给出。固定 \(d>0\) 时 \(q(\lfloor dr\rfloor)\le C_{\alpha,d}q(r)\)。[反泡图的边际二点上下界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
-取充分大的固定倍率 \(K=4^k\)，令 \(s=Kr\)，这是原四倍宽序列上的固定平移。滑动红外比较给 \(q(cs)\le C\chi_r/(r^2cs)\)，故取 \(K\) 大可使六个距原点至少 \(cs\) 的像点费用之和不超过 \(q(r)/2\)。在 \(D_{4s}\) 中离外壁至少 \(s/4\) 的两点，若 \(\ell^1\) 距离不超过 \(r\)，以其中一点为中心嵌入距外壁有余量的自由立方。六面反射比较给原宿主二点至少 \(q(r)/2\)。[滑动红外定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) · [自由盒的六面像点比较，式 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
+取充分大的固定倍率 \(K=4^k\)，令 \(s=Kr\)，这是原四倍宽序列上的固定平移。滑动红外比较给 \(q(cs)\le C\chi_r/(r^2cs)\)，故取 \(K\) 大可使六个距原点至少 \(cs\) 的像点费用之和不超过 \(q(r)/2\)。在 \(D_{4s}\) 中离外壁至少 \(s/4\) 的两点，若 \(\ell^1\) 距离不超过 \(r\)，以其中一点为中心嵌入距外壁有余量的自由立方。六面反射比较给原宿主二点至少 \(q(r)/2\)。[滑动红外定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) · [自由盒的六面像点比较，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md)
 
 将这个近距估计送到 \(U,V\) 之间时，每次在一枚体积 \(\asymp r^3\) 的中间小盒 \(L\) 中求和。用自由图的两访不等式
 \[
@@ -27,7 +27,7 @@
        \inf_{x\in U,y\in V} G_{D_{4s}}(x,y)\ge c_\alpha\chi_s/s^3 .
                                                                          \tag{2}
 \]
-这沿用了原自由盒长管中的两访传递，记录宽的选取使它落在同一张四倍宽表上。[中间访问证明及内盒传递](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/interior-point-correlation.md)
+这沿用了原自由盒长管中的两访传递，记录宽的选取使它落在同一张四倍宽表上。[中间访问证明及内盒传递](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/interior-point-correlation.md)
 
 ## 从磁对数到开缝前选出的一枚真簇
 

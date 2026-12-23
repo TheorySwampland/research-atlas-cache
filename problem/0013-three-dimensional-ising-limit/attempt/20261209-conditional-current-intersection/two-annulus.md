@@ -16,7 +16,7 @@ $$
  \operatorname{Var}X_J\le C(1+t_J+\xi t_J^2).                    \tag{1}
 $$
 
-方差使用两访上界，远处主项的系数须保留为一。以下取 $\xi$ 充分小，记 $F_J=\{X_J<t_J/2\}$、$p_J=P(F_J)$。对 $t_J\ge1$，Chebyshev 给 $p_J\le C/(1+t_J)+C\xi$。给定任意 $\theta>0$，对 $a_J\ge\theta$ 还有 $p_J\le1-c_\theta$，由 (1) 对实际均值应用 Paley–Zygmund 即得，内半径取充分大。[加权方差，式 (3)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md) · [一访与两访，命题 A.3](https://arxiv.org/html/1912.07973v4#A1.SS2)
+方差使用两访上界，远处主项的系数须保留为一。以下取 $\xi$ 充分小，记 $F_J=\{X_J<t_J/2\}$、$p_J=P(F_J)$。对 $t_J\ge1$，Chebyshev 给 $p_J\le C/(1+t_J)+C\xi$。给定任意 $\theta>0$，对 $a_J\ge\theta$ 还有 $p_J\le1-c_\theta$，由 (1) 对实际均值应用 Paley–Zygmund 即得，内半径取充分大。[加权方差，式 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md) · [一访与两访，命题 A.3](https://arxiv.org/html/1912.07973v4#A1.SS2)
 
 ## 两个紧接的增量
 
@@ -36,7 +36,7 @@ $$
 
 下面接用指定多环稿的有限截止估计。把根平移到 $0$，大截止记为 $X$，记 $M=2+\max_{s\le X}s^{3/2}q(s)$。固定整数 $H\ge12$，在每个中环 $(m_i,b_i]$ 外另取内侧 $m_i^{1/H^2},m_i^{1/H}$、外侧 $b_i^H,b_i^{H^2}$ 四个保护半径。圆整时向支撑外留一格。用闭环内的键寻找从最内边界到最外边界的穿越分量。两份图各有唯一穿越分量时，以这两个分量在中环的交集计算 $\widehat X_i$，其余情形置零。真源在最外边界之外，源路径必须穿环，因而逐配置有 $\widehat X_i\le X_{J_i}$。
 
-每份图需排除两次骨架回返和两次避开骨架的穿越。对相邻的保护尺度 $s,t\simeq s^H$，每项上界是 $Cs^2t^2q(\lfloor t/2\rfloor)^2$ 乘有界远端比。取 $CM^8\ll m_i^{1/H^2}$、$t\le X/2$，则 $q(\lfloor t/2\rfloor)\le Ct^{-5/4}$，每项至多 $Cs^{2-H/2}$。八项之和记为 $\delta_i$。排除这些坏事后，中环里的每个真实根簇顶点都在相应的局部穿越分量中，于是 $P(\widehat X_i\ne X_{J_i})\le\delta_i$。[骨架、避骨架与顶点辨认，CP10–CP12](../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/current-pressure.md) · [保护尺度及端点条件](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)
+每份图需排除两次骨架回返和两次避开骨架的穿越。对相邻的保护尺度 $s,t\simeq s^H$，每项上界是 $Cs^2t^2q(\lfloor t/2\rfloor)^2$ 乘有界远端比。取 $CM^8\ll m_i^{1/H^2}$、$t\le X/2$，则 $q(\lfloor t/2\rfloor)\le Ct^{-5/4}$，每项至多 $Cs^{2-H/2}$。八项之和记为 $\delta_i$。排除这些坏事后，中环里的每个真实根簇顶点都在相应的局部穿越分量中，于是 $P(\widehat X_i\ne X_{J_i})\le\delta_i$。[骨架、避骨架与顶点辨认，CP10–CP12](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/current-pressure.md) · [保护尺度及端点条件](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md)
 
 取 $m_2\ge b_1^D$，其中 $D>4D_0H^4$，$D_0$ 是有限截止混合的固定幂。记 $n=\lceil b_1^{H^2}\rceil+2$。要求 $n^{D_0}\le X^{1/16}$，两远端的距离均在 $[n^{D_0},2X^{1/4}]$ 内，局部支撑和位移均在所用梯度控制域。则前一局部事件支撑在 $Q_n$，后一局部事件在 $Q_{n^{D_0}}$ 外，乘积误差的**绝对值**至多 $\eta_2=C/\sqrt{\log n}$。令 $\widehat F_i=\{\widehat X_i<t_{J_i}/2\}$，有 $F_{J_i}\subset\widehat F_i$。因此
 
@@ -48,7 +48,7 @@ $$
  \end{split}
 $$
 
-例如若 $p_{J_2}+\delta_2\le1-\pi$ 且分式至多 $\pi/2$，真实条件律下下一段有至少 $\pi/2$ 的成功机会。$\pi>0$ 可固定。应用这个判据需要历史概率 $h$ 的下界。[有限截止定量转换](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/local-bubble-jump.md) · [Panis 的三维绝对混合定理 2.5](https://arxiv.org/html/2406.15243v2#S2.SS1)
+例如若 $p_{J_2}+\delta_2\le1-\pi$ 且分式至多 $\pi/2$，真实条件律下下一段有至少 $\pi/2$ 的成功机会。$\pi>0$ 可固定。应用这个判据需要历史概率 $h$ 的下界。[有限截止定量转换](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/local-bubble-jump.md) · [Panis 的三维绝对混合定理 2.5](https://arxiv.org/html/2406.15243v2#S2.SS1)
 
 ## 递推与未闭合处
 

@@ -40,7 +40,7 @@
  2\Pr(T_{ef})=K_D(e,f)
  \le G_D(a,c)G_D(b,d)+G_D(a,d)G_D(b,c)\le 2q_{\rm ax}(r)^2 .
 \]
-均匀平均这些键对，记真实协方差的平均为 \(\bar K(r)\)。有限自由宿主可随 \(r\) 改变。以前的[反泡图式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)及 \(u_r\ge c r^3q_{\rm ax}(r)\) 给同尺度的平滑磁化四点缺口
+均匀平均这些键对，记真实协方差的平均为 \(\bar K(r)\)。有限自由宿主可随 \(r\) 改变。以前的[反泡图式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)及 \(u_r\ge c r^3q_{\rm ax}(r)\) 给同尺度的平滑磁化四点缺口
 \[
                      d_r\ge c\,\frac{r^3\bar K(r)}{B_r}.               \tag{4}
 \]
@@ -51,7 +51,7 @@
  w^{-3}\operatorname{Cov}\!\left(\sum_{e\in U_-}\tau_e,\sum_{f\in U_+}\tau_f\right)
           \le C w^3q_{\rm ax}(\lfloor c_1w\rfloor)^2 .
 \]
-因此远端带的归一回访数相对于 \(B_{Cw}\) 有正上极限，也能在可比宽度上给正四点缺口。未分远近的方差密度的任何固定正幂下界已足够。这个三维读数允许再次相遇发生在任意方向，且可以用同一蓝簇对在两端带的接触数乘积直接下估。[原格热方向的另一项充分条件](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/thermal-energy-endpoint.md)
+因此远端带的归一回访数相对于 \(B_{Cw}\) 有正上极限，也能在可比宽度上给正四点缺口。未分远近的方差密度的任何固定正幂下界已足够。这个三维读数允许再次相遇发生在任意方向，且可以用同一蓝簇对在两端带的接触数乘积直接下估。[原格热方向的另一项充分条件](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/thermal-energy-endpoint.md)
 
 ## 远处重遇但短端仍靠近接缝
 

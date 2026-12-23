@@ -4,7 +4,7 @@
 
 ## 从原格的四点和正边界磁化到质量尾
 
-本节使用两项已有的仓内推导。若方差归一场的所有子列极限均为高斯，则轴向两点的下衰减幂为 \(3/2\)，且平方泡 \(B_R=R^{o(1)}\)。在这个分支上，半径 \(R\) 的全正边界中心磁化 \(b(R)\le C R^{-3/4} B_R^{9/4}\)。另一方面，对截断易感率总有 \(\chi_R\le (2R+1)^{3/2}\sqrt{B_R}\)。下文对非高斯子的推论采用这两项原格输入。[反泡图推导，式 (4)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [全尺度正边界磁化，式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)
+本节使用两项已有的仓内推导。若方差归一场的所有子列极限均为高斯，则轴向两点的下衰减幂为 \(3/2\)，且平方泡 \(B_R=R^{o(1)}\)。在这个分支上，半径 \(R\) 的全正边界中心磁化 \(b(R)\le C R^{-3/4} B_R^{9/4}\)。另一方面，对截断易感率总有 \(\chi_R\le (2R+1)^{3/2}\sqrt{B_R}\)。下文对非高斯子的推论采用这两项原格输入。[反泡图推导，式 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [全尺度正边界磁化，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)
 
 对任意 \(R\ge2\) 和 \(m\ge1\)，有无条件的截断
 \[

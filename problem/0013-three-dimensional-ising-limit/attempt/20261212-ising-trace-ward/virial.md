@@ -98,7 +98,7 @@ $$
 
 更弱地，可将 $\|B^\circ\|_1(L/R)^p$ 换成直接给定半宽 $cR$ 盒外后的预测上盖。对任意 $V$ 支在 $Q_L$、翻号偶、中心反演奇，若 $\|V\|_1\lesssim L^{-2}$，同样论证直接给 $R^3$ 乘其一步散度的分离配对平方根至多 $C(L/R)^{p-1}$。因此若分离 Ward 迹有此类原格 virial 表示，足以回答小量。本文没有先验加入这项表示。
 
-[star]: ../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md
+[star]: https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md
 [odd]: ../20261211-conformal-locality/fold/vector.md
 [diff]: ../20261211-conformal-locality/fold/difference.md
 [cell]: cell.md

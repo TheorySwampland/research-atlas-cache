@@ -53,7 +53,7 @@
  {t\,\operatorname{Cov}_I(f_2 f_3,\sigma_e)\over
                              1-t\langle\sigma_e\rangle_I}.
 \]
-这里 \(f_2 f_3\) 表示两窗磁化的乘积。上游的热键估计对这两枚质量一的窗给 \(\operatorname{Cov}_I(f_2 f_3,\sigma_e)\ge R^{-3-o(1)}\)。具体地，固定远窗各取一枚正权小盒，在第二窗内取 \(\asymp R^3\) 对不交的邻站，分别对第三窗内所有站应用热核的平方距离三角不等式。原格纵向热键下界及角向比较下盖每个近邻对，再按窗权求和即得。指数只用 \(q(r)=r^{-3/2+o(1)}\)。因此 \(L_v\ge R^{-3/2-o(1)}\)。[热核的平方距离与两个远窗 (4)–(5)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/ordinary-mass-magnetic-damage.md#一枚未改临界热键对两远窗的供应) · [全部方向的原热键下界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/thermal-angular-supply.md)
+这里 \(f_2 f_3\) 表示两窗磁化的乘积。上游的热键估计对这两枚质量一的窗给 \(\operatorname{Cov}_I(f_2 f_3,\sigma_e)\ge R^{-3-o(1)}\)。具体地，固定远窗各取一枚正权小盒，在第二窗内取 \(\asymp R^3\) 对不交的邻站，分别对第三窗内所有站应用热核的平方距离三角不等式。原格纵向热键下界及角向比较下盖每个近邻对，再按窗权求和即得。指数只用 \(q(r)=r^{-3/2+o(1)}\)。因此 \(L_v\ge R^{-3/2-o(1)}\)。[热核的平方距离与两个远窗 (4)–(5)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/ordinary-mass-magnetic-damage.md#一枚未改临界热键对两远窗的供应) · [全部方向的原热键下界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/thermal-angular-supply.md)
 
 第一次原蓝被挡住的概率，给定 \(S=\{v\}\)，至少为 \(1-G_{I-v}(Y,Y)/V\ge L_v\)，此处在删站图中只数剩下的窗端。第二次报告与第一蓝给定 \(S\) 后独立。对第一窗中的 \(\asymp R^3\) 个 \(v\) 相加，\(V\asymp R^{-3/2+o(1)}\)，得
 \[

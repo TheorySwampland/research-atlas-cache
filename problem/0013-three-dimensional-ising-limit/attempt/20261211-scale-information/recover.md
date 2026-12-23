@@ -13,7 +13,7 @@ $$
 
 按 t13s [严格滑动幂](../20261211-tangent-uniqueness/rigidity/upper.md)、[局部奇投影](../20261211-tangent-uniqueness/transport/local.md)、[三近一远的严格差](../20261211-tangent-uniqueness/transport/rigidity.md) 的候选推导，存在 $1/2<a\le b<3/4$ 使 $V_j\gtrsim h_j^{-2a}$，故对全部实际切线，至少在 $1<\alpha\le1+4a/3$ 成立。若二点为 $c|x-y|^{-2\Delta}$，(1) 等价于 $\alpha\le1+4\Delta/3$，包括等号。尚未证明 (1) 为必要条件。
 
-前稿 [局部可积误差](../20261211-tangent-uniqueness/transport/rigidity.md) 处理任意局部可积干扰，[有色噪声与点芽](../../../../../Topic/ising-model-cache/research/critical-3d-ising-uniqueness-source-flow/work/colored-noise-orbit.md) 处理两种已知规律的区分。此处允许分布值的独立高斯干扰，并恢复同一份样本。
+前稿 [局部可积误差](../20261211-tangent-uniqueness/transport/rigidity.md) 处理任意局部可积干扰，[有色噪声与点芽](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-source-flow/work/colored-noise-orbit.md) 处理两种已知规律的区分。此处允许分布值的独立高斯干扰，并恢复同一份样本。
 
 ## 三阶项与磁荷
 

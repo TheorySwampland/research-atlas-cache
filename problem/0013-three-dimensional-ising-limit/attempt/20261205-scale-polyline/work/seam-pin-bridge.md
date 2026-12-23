@@ -57,7 +57,7 @@
  2mc\zeta=\frac{1-r^2}{2}\,T_e+\frac{2r c^2}{1-r^2},\qquad
  T_e\ge0,\quad 0\le\zeta\le1.                                        \tag{5}
 \]
-在这里 \(a,b>0\)，两点不同且商图耦合有限，故 \(mc>0\) 且 \(r<1\)。式 (5) 的恒等式只须把两根先固定为 \(++,+-\) 后的条件均值 \(m+c/(1+r),\,m-c/(1-r)\) 代入。方差差的正性也可由 Ding–Song–Sun 的零场协方差最大性得到。其负 Hessian 给半正定核 \(K_{uv}=-\kappa_4(\sigma_u,\sigma_v,\sigma_x,\sigma_y)\)。对 \(x,y\) 两列取 Schur 补，利用 \(K_{xx}=K_{yy}=2r,\ K_{xy}=2r^2\)，得到 \(K(F,F)\ge 2r[m^2+c^2/(1-r^2)]\)，与上述恒等式合即是 \(T_e\ge0\)。上界 \(\zeta\le1\) 由 GKS 给 \(B_e\ge0\)。[两钉恒等式 (6) 与逐边原式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/cluster-magnetic-prediction.md) · [任意场的协方差比较，推论 1.3](https://arxiv.org/html/2107.09243v3#S1)
+在这里 \(a,b>0\)，两点不同且商图耦合有限，故 \(mc>0\) 且 \(r<1\)。式 (5) 的恒等式只须把两根先固定为 \(++,+-\) 后的条件均值 \(m+c/(1+r),\,m-c/(1-r)\) 代入。方差差的正性也可由 Ding–Song–Sun 的零场协方差最大性得到。其负 Hessian 给半正定核 \(K_{uv}=-\kappa_4(\sigma_u,\sigma_v,\sigma_x,\sigma_y)\)。对 \(x,y\) 两列取 Schur 补，利用 \(K_{xx}=K_{yy}=2r,\ K_{xy}=2r^2\)，得到 \(K(F,F)\ge 2r[m^2+c^2/(1-r^2)]\)，与上述恒等式合即是 \(T_e\ge0\)。上界 \(\zeta\le1\) 由 GKS 给 \(B_e\ge0\)。[两钉恒等式 (6) 与逐边原式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/cluster-magnetic-prediction.md) · [任意场的协方差比较，推论 1.3](https://arxiv.org/html/2107.09243v3#S1)
 
 记 \(q=p(1+r)/2\) 为这条 FK 边的条件开率。若需使 \(q\le1/2\)，可预先将每条键等强拆成固定根数的平行键，使单份 \(p\le1/2\)。取并后就是原物理键，未查的其余份仍在 \(Q\) 内。在下式中 \(p\) 始终是实际查询的那一份。开时根磁预测 \(m\) 增加 \(d=c/(1+r)\)，闭时增加 \(-qd/(1-q)\)。令
 \[

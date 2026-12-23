@@ -1,6 +1,6 @@
 # 依照 \(3/2\) 分支的两点方差，逐层拼一族可算的铁磁块
 
-旧的正辅助键模型保留全部原最近邻键，因此只用二点就能回传，但其粗粒化仍要追踪整张接缝。本次把接缝本身换成只依赖子块磁化的二体相互作用。在修改族上，粗粒化对一维分布精确闭合。以下证明，输入仓内 \(3/2\) 反设所允许的原自由盒方差后，修改族在一列无界尺度上满足 \(r_L(2)\le1-\delta\)。对纯幂方差输入还给出对所有层都成立的显式 \(\delta\)。如何把结果传回原最近邻格见最后一节。[原格剩余分支](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [上次正辅助键的读数及方向](terminal-response.md)
+旧的正辅助键模型保留全部原最近邻键，因此只用二点就能回传，但其粗粒化仍要追踪整张接缝。本次把接缝本身换成只依赖子块磁化的二体相互作用。在修改族上，粗粒化对一维分布精确闭合。以下证明，输入仓内 \(3/2\) 反设所允许的原自由盒方差后，修改族在一列无界尺度上满足 \(r_L(2)\le1-\delta\)。对纯幂方差输入还给出对所有层都成立的显式 \(\delta\)。如何把结果传回原最近邻格见最后一节。[原格剩余分支](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [上次正辅助键的读数及方向](terminal-response.md)
 
 ## 相互作用与计算
 

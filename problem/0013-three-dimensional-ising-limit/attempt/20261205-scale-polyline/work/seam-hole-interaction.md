@@ -29,7 +29,7 @@
 \[
               E\,G_A(i,j)\le E\,G_H(i,j)\le C e^{-c|i-j|}.             \tag{2}
 \]
-最后一步沿用[独立删键的配分比较及局部降温](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/ordinary-mass-magnetic-damage.md#给实际分量内部重新放入临界自旋)。在有限体积内，自旋配分与磁二点对保留键都递增，Harris 给 \(EG_H\le E[Z_H G_H]/EZ_H\)。右端等于确定模型在上述固定子格每个指定键降低一个固定强度后的二点。[邻键热导比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/perforated-interface.md#从局部缺键到一个较低的真实温度)把它上盖在 \(\beta_c-\delta\) 的齐次二点之下，\(\delta>0\) 固定。用无限体积上盖或先在周期稀释的大盒作比较再取极限。该论证也可先条件于之前调到的 \(H_0\subseteq J\)；为免符号混同，此时独立删键上盖仍取完整立方格。它适用于各层未预览分量的实际反拆核。
+最后一步沿用[独立删键的配分比较及局部降温](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/ordinary-mass-magnetic-damage.md#给实际分量内部重新放入临界自旋)。在有限体积内，自旋配分与磁二点对保留键都递增，Harris 给 \(EG_H\le E[Z_H G_H]/EZ_H\)。右端等于确定模型在上述固定子格每个指定键降低一个固定强度后的二点。[邻键热导比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/perforated-interface.md#从局部缺键到一个较低的真实温度)把它上盖在 \(\beta_c-\delta\) 的齐次二点之下，\(\delta>0\) 固定。用无限体积上盖或先在周期稀释的大盒作比较再取极限。该论证也可先条件于之前调到的 \(H_0\subseteq J\)；为免符号混同，此时独立删键上盖仍取完整立方格。它适用于各层未预览分量的实际反拆核。
 
 具体消元时，固定外部自旋 \(\tau\)，令 \(h_i=\sum_{z\in D}J_{iz}\tau_z\)，写 \(\Psi_A=\log Z_A(h)-\log Z_A(0)\)。由
 \[

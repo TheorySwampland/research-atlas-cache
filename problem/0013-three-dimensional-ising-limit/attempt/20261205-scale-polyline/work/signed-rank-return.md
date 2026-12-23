@@ -58,7 +58,7 @@
 \[
                         \lambda_*/b+6\lambda_*^k<1,                         \tag{5}
 \]
-便能接旧的严格幂分支。确实，令 \(\lambda>0\) 是 \(t/b+6t^k=1\) 的正根。若 \(\limsup Q_j^{1/j}<\lambda\)，取介于二者间的 \(t\)，并令 \(S=\sup_{j\ge j_0}Q_j/t^j\)。\(0<S<\infty\)，递推却给 \(S\le(t/b+6t^k)S<S\)。故 (5) 给 \(\limsup Q_j^{1/j}\ge\lambda>\lambda_*\)，即 \(p_*<3/2\)。例如 \(k=4,\ b=0.40\) 时 (5) 左端为 \(0.97763\)。这里的 \(b\) 是扣完周期镜像后的量。只观测单个周期上尚未扣项的 \(C_m\) 不足以使用此有限尺寸判据。[六面的原两点比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md#两点的镜像费用) · [严格幂分支与非高斯子列](../../20261205-four-source-bubble/four-point.md)
+便能接旧的严格幂分支。确实，令 \(\lambda>0\) 是 \(t/b+6t^k=1\) 的正根。若 \(\limsup Q_j^{1/j}<\lambda\)，取介于二者间的 \(t\)，并令 \(S=\sup_{j\ge j_0}Q_j/t^j\)。\(0<S<\infty\)，递推却给 \(S\le(t/b+6t^k)S<S\)。故 (5) 给 \(\limsup Q_j^{1/j}\ge\lambda>\lambda_*\)，即 \(p_*<3/2\)。例如 \(k=4,\ b=0.40\) 时 (5) 左端为 \(0.97763\)。这里的 \(b\) 是扣完周期镜像后的量。只观测单个周期上尚未扣项的 \(C_m\) 不足以使用此有限尺寸判据。[六面的原两点比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md#两点的镜像费用) · [严格幂分支与非高斯子列](../../20261205-four-source-bubble/four-point.md)
 
 ## 在逐色接线中读哪一种差
 

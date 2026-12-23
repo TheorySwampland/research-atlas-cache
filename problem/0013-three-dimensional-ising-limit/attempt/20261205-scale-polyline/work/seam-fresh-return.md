@@ -1,6 +1,6 @@
 # 在共同子盒重新抽两条续路，能多出多少信号
 
-本页定量检验一种回传假设。假设所有充分大距离有 \(q(r)\asymp r^{-3/2}[\log(2+r)]^\alpha\)，\(\alpha\ge0\) 固定。这是未决分支中的一个附加两点包络。仓内在它之下给正宽窗 \(d_L\asymp1/\log L\)。四个互相分离原窗的四点非负，受同一覆盖宽窗的四点上盖，而两对原二点的归一可比。因此按原来的两对磁权抽端点，真实二流的全连率 \(p_I\le C/\log L\)。以下不将这个包络假定为真实三维 Ising 的渐近律。[宽窗的双侧量级](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/localized-magnetic-root-projection.md) · [两点包络与定点上盖](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md)
+本页定量检验一种回传假设。假设所有充分大距离有 \(q(r)\asymp r^{-3/2}[\log(2+r)]^\alpha\)，\(\alpha\ge0\) 固定。这是未决分支中的一个附加两点包络。仓内在它之下给正宽窗 \(d_L\asymp1/\log L\)。四个互相分离原窗的四点非负，受同一覆盖宽窗的四点上盖，而两对原二点的归一可比。因此按原来的两对磁权抽端点，真实二流的全连率 \(p_I\le C/\log L\)。以下不将这个包络假定为真实三维 Ising 的渐近律。[宽窗的双侧量级](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/localized-magnetic-root-projection.md) · [两点包络与定点上盖](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-projection-saturation.md)
 
 在距四窗都有固定宏观间隔的工作盒嵌套分格。两份独立有源流各从第一枚原端朝自己的远端查有序奇边骨架。记 \(E_j\) 为两条骨架共同访问某一第 \(j\) 层盒，并且两枚本色根在原报告上整程分离。盒边与 \(L2^{-j}\) 同阶。取 \(n=\lfloor\gamma\log_2\log L\rfloor\)，\(0<\gamma<2/3\)。沿已有本色供给尺度，充分大的 \(L\) 满足
 \[

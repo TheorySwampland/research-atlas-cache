@@ -21,7 +21,7 @@
  d_{k+1}=|(\log\cosh)^{(2k+2)}(0)|.
 \]
 
-重复访问的标记可同站。此式由先卷两条外腿、从尾向前求和得到；各置换的和与置换平均的分母正好相消。有限图的换源与累积量证明亦适用于周期图。\(\log\cosh\) 在原点附近解析，故 \(d_{k+1}/2^k\le C^k(2k+2)!\)。外腿因子至多 \(L^{-3/2+o(1)}\)，自由盒用原格二点上盖，torus 用两枚分离小盒的正边界上盖。取 \(k=\lceil\log L\rceil\)，可在多项式小的失败概率外，使所有站心和步骤都满足 \(N\le C_M (\log L)^2 A_b\)。[完整源簇的逐标记访问链 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
+重复访问的标记可同站。此式由先卷两条外腿、从尾向前求和得到；各置换的和与置换平均的分母正好相消。有限图的换源与累积量证明亦适用于周期图。\(\log\cosh\) 在原点附近解析，故 \(d_{k+1}/2^k\le C^k(2k+2)!\)。外腿因子至多 \(L^{-3/2+o(1)}\)，自由盒用原格二点上盖，torus 用两枚分离小盒的正边界上盖。取 \(k=\lceil\log L\rceil\)，可在多项式小的失败概率外，使所有站心和步骤都满足 \(N\le C_M (\log L)^2 A_b\)。[完整源簇的逐标记访问链 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
 
 同一个半径 \(b\) 的盒也只会碰到固定枚不同的已删根。对每一次新的根，一访式给定历史的入盒概率至多 \(L^{-3/2+o(1)} |B|\)。对任意 \(s\) 个有序时刻按条件期望迭代并对时刻和盒心并界，得到 \(L^{3-3s/2+o(1)}\)。取足够大的固定 \(s=s(M)\)，所有盒内 \(|U\cap B|\le C_M(\log L)^2 b^{3/2+\epsilon}\)。这里新根的抽法可以依赖历史；每段都要有上述两窗归一。只要一个趋一概率事件时，甚至可取 \(s=3\)。
 

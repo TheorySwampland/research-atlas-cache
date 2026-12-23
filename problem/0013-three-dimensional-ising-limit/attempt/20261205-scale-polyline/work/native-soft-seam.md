@@ -19,7 +19,7 @@
  0\le V_H^T-V_D^T\le E_F V_D,\qquad
  0\le V_H-V_D\le E_F V_D,\qquad |u_H(T)-u_D(T)|\le E_F.             \tag{3}
 \]
-其中 \(u_J(T)=1-V_J^T/V_J\)。最后一式把两个非负增量相减，用 \(0\le V_D^T/V_D\le1\)。这个预算使用未穿孔的 \(V_D\) 作单位，对红根首断以后实际留下的删集仍逐份有效。较早的面耦合结果在两份独立图之间得到同份二点的二次响应。这里同一自由立方的两面本来已有相关，第一阶响应要保留。[有限正耦合的预解界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md#有限图的四阶输运) · [两份图之间的面耦合](native-overlap-sheet.md)
+其中 \(u_J(T)=1-V_J^T/V_J\)。最后一式把两个非负增量相减，用 \(0\le V_D^T/V_D\le1\)。这个预算使用未穿孔的 \(V_D\) 作单位，对红根首断以后实际留下的删集仍逐份有效。较早的面耦合结果在两份独立图之间得到同份二点的二次响应。这里同一自由立方的两面本来已有相关，第一阶响应要保留。[有限正耦合的预解界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md#有限图的四阶输运) · [两份图之间的面耦合](native-overlap-sheet.md)
 
 对非负窗，原四阶矩随加铁磁键单调，负连通四阶亦随键单调。因此 \(K_\infty\ge K_D\ge K_H-3(V_H^2-V_D^2)\)，其中 \(K=-\kappa_4(Y)\)。在实际 \(H\) 上使用 \(K_H/V_H^2\ge12a_H^2/25\) 后，有一条可直接校准剂量的有限图式
 \[
@@ -74,7 +74,7 @@
 \[
                 0\le j_e\le\frac{\theta_0}{S_\partial+n v}.         \tag{10}
 \]
-此时预解的最大行和有统一控制。四阶正耦合输运把 \(K_H(Y)\) 上盖为 \(D\) 的四阶在四份传回源上求值。每份传回源等于原体窗加上面权 \(A(I-G|_{\mathcal B}A)^{-1}g\)。每个面站所收权至多 \(C_{\theta_0}/n\)，受有限个确定的非负光滑平面窗上盖。利用逐站负四阶的正性和增域单调性，可以在原无限格上估这些体窗与面窗之和的四阶。沿已选的平面迹列，若原场各子列全高斯，已建立的面窗与体窗联合矩收敛使该四阶在 \(v^2\) 单位趋零。故 (10) 下若能证明这族真实周期模型的整根条件磁损或空间分开后的 \(a_H\) 沿该列有定额，原场也有非高斯子列。这是使用迹列的定性回传，(1) 另给普遍好尺度上的定量余量。此前两份独立图的面耦合采用了这一传源思想，本处使用同一立方的三个对面及原红根的条件磁损。[实际平面迹及其联合磁矩](../../20261202-comparator-b-d/work/actual-plane-trace.md) · [原有的面剂量与高斯反设](native-overlap-sheet.md) · [四阶正耦合输运 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md#有限图的四阶输运)
+此时预解的最大行和有统一控制。四阶正耦合输运把 \(K_H(Y)\) 上盖为 \(D\) 的四阶在四份传回源上求值。每份传回源等于原体窗加上面权 \(A(I-G|_{\mathcal B}A)^{-1}g\)。每个面站所收权至多 \(C_{\theta_0}/n\)，受有限个确定的非负光滑平面窗上盖。利用逐站负四阶的正性和增域单调性，可以在原无限格上估这些体窗与面窗之和的四阶。沿已选的平面迹列，若原场各子列全高斯，已建立的面窗与体窗联合矩收敛使该四阶在 \(v^2\) 单位趋零。故 (10) 下若能证明这族真实周期模型的整根条件磁损或空间分开后的 \(a_H\) 沿该列有定额，原场也有非高斯子列。这是使用迹列的定性回传，(1) 另给普遍好尺度上的定量余量。此前两份独立图的面耦合采用了这一传源思想，本处使用同一立方的三个对面及原红根的条件磁损。[实际平面迹及其联合磁矩](../../20261202-comparator-b-d/work/actual-plane-trace.md) · [原有的面剂量与高斯反设](native-overlap-sheet.md) · [四阶正耦合输运 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md#有限图的四阶输运)
 
 ## 按尺度实调周期键
 

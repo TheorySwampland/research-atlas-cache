@@ -95,7 +95,7 @@ We also need the dimensionless gauge curvature. Write \(S=g^{i\bar j}R_{i\bar j}
  \le \tfrac32|R_g|+a|R_g|^2 .
 \tag{9}
 \]
-Here \(|T_g|^2=\sum_{i<j,k}|T^k{}_{ij}|^2\) in a unitary frame and the norms in (9) are intrinsic. This step also appears in the [old gauge estimate](../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/gauge-control.md). In particular \(a\|F_h\|_{L^\infty(g,h)}\le C\sqrt t\) when \(t\le1\). By (1), (2), and (6) we may use the fixed norms at a uniform cost.
+Here \(|T_g|^2=\sum_{i<j,k}|T^k{}_{ij}|^2\) in a unitary frame and the norms in (9) are intrinsic. This step also appears in the [old gauge estimate](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/gauge-control.md). In particular \(a\|F_h\|_{L^\infty(g,h)}\le C\sqrt t\) when \(t\le1\). By (1), (2), and (6) we may use the fixed norms at a uniform cost.
 
 Let \(y=\|dv\|_2\) and \(Z=f\omega-f_*\omega_*\). Applying [comparison](comparison.md) to \(g,g_*\), (6), and (3) to both bundles gives
 \[

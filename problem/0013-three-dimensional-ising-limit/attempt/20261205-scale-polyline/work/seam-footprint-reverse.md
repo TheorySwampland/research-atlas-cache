@@ -49,7 +49,7 @@
 \]
 这里 \(R_s(D)\) 是给两份 \(D\) 加上指定接面键后的配分增益，删站使该增益只减。因而完整接面分划中“同簇且保留”的概率至多为 \(G_J(x,y)^2\)。从全部同簇中扣它，直接得到 \(\Pr(C_x=C_y\text{ 且删除})\ge g^2+b^2-K^*-G_J(x,y)^2\ge b^2-K^*\)。
 
-对 \(x\in W_1,y\in W_2\)，好尺度的物理内窗二点给 \(b\ge c h\)。若原四点不已给出固定的光滑测试下界，可在同列使用 \(K^*=o(h^2)\)；这里只需要四枚分开、各自可由格镜面露出的标签。具体地先用增域把 \(K^*\) 上盖于无限自由态。两窗取小，令法向与分离它们的切向为两个格轴，四种面对角朝向分别把一个角点与其余三点分开 \(cL\)。对每个角点用一张有宏观余量的允许反射面。将这枚自旋移 \(\delta L\) 内，反射内积中两点均相隔 \(c'L\)；原格加性梯度上盖使该差的反射范数至多 \(C\sqrt{h(\delta+1/L)}\)。另三枚点的反射范数由六点 Wick 上盖至多 \(C h^{3/2}\)，因为六枚点均分开。四次独立作此移动，把点换为小光滑体平均，总误差至多 \(C h^2\sqrt{\delta+1/L}\)，二点配对积也有相应移位界。固定 \(\delta\) 后每个平滑平均的正站权由覆盖所有窗的同一固定体源的 \(C\delta^{-3}\) 倍支配。于是或者固定光滑体窗沿子列有正的归一四点，或者先送 \(L\) 后送 \(\delta\) 得到所需的一致小量。该论证只用宏距腿；临界平方泡的近对角可积性无需假设。[四尖根的独立抹平](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/point-vacuum-clearing.md#保留两个确切且分开的格点) · [二点梯度与反射内积](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md) · [自由盒两端下界](interior-transfer.md)
+对 \(x\in W_1,y\in W_2\)，好尺度的物理内窗二点给 \(b\ge c h\)。若原四点不已给出固定的光滑测试下界，可在同列使用 \(K^*=o(h^2)\)；这里只需要四枚分开、各自可由格镜面露出的标签。具体地先用增域把 \(K^*\) 上盖于无限自由态。两窗取小，令法向与分离它们的切向为两个格轴，四种面对角朝向分别把一个角点与其余三点分开 \(cL\)。对每个角点用一张有宏观余量的允许反射面。将这枚自旋移 \(\delta L\) 内，反射内积中两点均相隔 \(c'L\)；原格加性梯度上盖使该差的反射范数至多 \(C\sqrt{h(\delta+1/L)}\)。另三枚点的反射范数由六点 Wick 上盖至多 \(C h^{3/2}\)，因为六枚点均分开。四次独立作此移动，把点换为小光滑体平均，总误差至多 \(C h^2\sqrt{\delta+1/L}\)，二点配对积也有相应移位界。固定 \(\delta\) 后每个平滑平均的正站权由覆盖所有窗的同一固定体源的 \(C\delta^{-3}\) 倍支配。于是或者固定光滑体窗沿子列有正的归一四点，或者先送 \(L\) 后送 \(\delta\) 得到所需的一致小量。该论证只用宏距腿；临界平方泡的近对角可积性无需假设。[四尖根的独立抹平](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/point-vacuum-clearing.md#保留两个确切且分开的格点) · [二点梯度与反射内积](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/sharp-time-trace.md) · [自由盒两端下界](interior-transfer.md)
 
 ## 平方边际下控制稀有的大报告
 
@@ -58,7 +58,7 @@
  E I_x I_y= E_P r_xr_y-E G_{J-U}(x,y)^2
            \le q_xq_y+2G(x,y)G(x,y^*).                              \tag{4}
 \]
-最后用 Jensen、\(E G_{J-U}(x,y)=G(x,y)-G(x,y^*)\) 及 Lebowitz。任意有限相异标号集 \(S\) 又有 \(E\prod_{x\in S} I_x\le E_P\prod_{x\in S}r_x\)：固定末态后，未删标号贡献对应余图自旋积均值的平方，非负。这也说明 (4) 的确适用于键镜面反向分量试验。[格点镜面中已有的两访消项](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md#揭示附着到镜面的全部分量)
+最后用 Jensen、\(E G_{J-U}(x,y)=G(x,y)-G(x,y^*)\) 及 Lebowitz。任意有限相异标号集 \(S\) 又有 \(E\prod_{x\in S} I_x\le E_P\prod_{x\in S}r_x\)：固定末态后，未删标号贡献对应余图自旋积均值的平方，非负。这也说明 (4) 的确适用于键镜面反向分量试验。[格点镜面中已有的两访消项](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/folded-vacuum-dirichlet.md#揭示附着到镜面的全部分量)
 
 设 \(N=|U\cap (W_1\cup W_2)|\)。有 \(EN\le C\chi_L\)，且 \((N/\chi_L)^2\) 在好尺度上一致可积。为证，取 \(0<r/L=\rho\ll1\)。令 \(T_2\) 为其中距离至多 \(r\) 的有序对数（含重合），\(T_3\) 为三对距离均大于 \(r\) 的有序三元组数。在 (4) 中两点到彼此的镜像仍有宏观间隔，故
 \[

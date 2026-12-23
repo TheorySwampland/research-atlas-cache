@@ -19,7 +19,7 @@ $$
 $$
 未动时 $E_\eta F_h=0$，$C(-h)=C(h)$。在所选高度 $z$，把 $A_-(z)$ 的键由 $+\beta_c$ 改成 $\beta_c-\lambda_z$，$0\le\lambda_z\le2\beta_c$。下标 $-$ 表贴线下方的横键，$\lambda_z$ 是本页改动幅度。$E_{\boldsymbol\lambda} F_h$ 随各 $\lambda_z$ 非减。
 
-确实，先将 $x<0,y<0$ 里的自旋翻转，使负半面化为 $x=0,y<0$ 的跨面键。**改按 $x$ 反射折叠。** 变化的键变为 $-\beta_c+\lambda_z$，只给分区增加一致域单站偏置。$F_h$ 的两项变为两个镜像积之和除以 $2q_R$，均随一致域递增。由[折叠单调性](line-fold.md#两域的偏置)即证。与旧仓[边界平移 (4)–(9)](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md)同用分区顺序，这里还需**原来 $y$ 折叠的双奇下盖和二阶误差**。
+确实，先将 $x<0,y<0$ 里的自旋翻转，使负半面化为 $x=0,y<0$ 的跨面键。**改按 $x$ 反射折叠。** 变化的键变为 $-\beta_c+\lambda_z$，只给分区增加一致域单站偏置。$F_h$ 的两项变为两个镜像积之和除以 $2q_R$，均随一致域递增。由[折叠单调性](line-fold.md#两域的偏置)即证。与旧仓[边界平移 (4)–(9)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-defect/work/boundary-step-response.md)同用分区顺序，这里还需**原来 $y$ 折叠的双奇下盖和二阶误差**。
 
 若在所有高度全翻，回到最初标架再把 $x<0,y=-1/2$ 的一行自旋反号，图恰为整线沿 $y$ 移动 $-1$。$h>1$ 时此行不碰所读点。故
 $$

@@ -11,7 +11,7 @@
    \le s^3\chi_s,\qquad
  \chi_s=\sum_{\|x\|_\infty\le s}G(0,x).
 \]
-若所有方差归一场子列极限均高斯，仓内反泡图估计给 \(\chi_s=s^{3/2+o(1)}\)，故 \(m_s\le s^{9/4+o(1)}\)。这里用到的原格输入是反泡图估计。上轮对簇体积尾使用的正边界磁化估计在这个推导中可以省去。[原格四点与易感率，式 (2)、(4)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [FK 条件律与自旋对应](https://arxiv.org/html/2510.23423v2#S2.SS2)
+若所有方差归一场子列极限均高斯，仓内反泡图估计给 \(\chi_s=s^{3/2+o(1)}\)，故 \(m_s\le s^{9/4+o(1)}\)。这里用到的原格输入是反泡图估计。上轮对簇体积尾使用的正边界磁化估计在这个推导中可以省去。[原格四点与易感率，式 (2)、(4)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [FK 条件律与自旋对应](https://arxiv.org/html/2510.23423v2#S2.SS2)
 
 取一个自由 \(D_{2s}\)，先只揭八个八分块内部的原边。各块最大簇称为端点，大小记作 \(a_i\)。在这些真实输入上，若一道简化的接合给出期望质量 \(E Z_s\le m_{2s}\)，令
 \[

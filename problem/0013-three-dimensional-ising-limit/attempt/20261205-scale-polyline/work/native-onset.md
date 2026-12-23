@@ -33,7 +33,7 @@
 \[
  \Lambda_B\le\Lambda_L\le(1+C_3\eta)\Lambda_B+C_2 .                 \tag{2}
 \]
-常数对深度一致。对每个固定 \(\eta=2^{-h}\)，上述下界至少为 \(c\eta^{-1}\rho^{h}(8\rho)^j\)，可选固定的 \(j\) 使它任意大。固定 \(h,j\) 后，\(\Lambda_L\) 也有只依赖这两个整数的有限上界。物理自旋平方产生的常数保留在 \(Q_L\) 的写法中，在所有归一化期望中抵消。[两点的镜像费用](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md) · [原自由盒的方差比较](scale-allocation.md)
+常数对深度一致。对每个固定 \(\eta=2^{-h}\)，上述下界至少为 \(c\eta^{-1}\rho^{h}(8\rho)^j\)，可选固定的 \(j\) 使它任意大。固定 \(h,j\) 后，\(\Lambda_L\) 也有只依赖这两个整数的有限上界。物理自旋平方产生的常数保留在 \(Q_L\) 的写法中，在所有归一化期望中抵消。[两点的镜像费用](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md) · [原自由盒的方差比较](scale-allocation.md)
 
 ## 谱门槛下的四窗
 

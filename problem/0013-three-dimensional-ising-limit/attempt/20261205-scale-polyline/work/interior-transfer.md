@@ -17,7 +17,7 @@
 \]
 滑动红外界同时给 \(\chi_{\rho R}\ge c\rho^2 R^3 h_R\) 于每个固定 \(0<\rho<1\) 及充分大 \(R\)。固定 \(\rho\) 后再选 \(t<\rho/2\) 使 \(C t^\gamma<c\rho^2/2\)。由 MMS 单调性，外壳 \(Q_{\rho R}\setminus Q_{tR}\) 每站至多为 \(q(\lfloor tR\rfloor)\)，所以 \(q(\lfloor tR\rfloor)\ge c' h_R/\rho\)，其中 \(c'\) 独立于 \(\rho\)。[滑动红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6)
 
-将内区取为距面至少 \(\delta'R\) 的同心小立方体，\(\delta'>0\) 足够小以包含所有窗口和下文的测试盒。内区任意两点的六个自由面镜像二点之和至多 \(C_{A,\delta'} h_R\)。这是因为每个像点距源至少 \(c\delta'R\)，用 MMS 和可用尺度的固定步上界即可。取 \(\rho\) 使 \(c'/\rho>C_{A,\delta'}+1\)，再取上述 \(t\)。若 \(|x-y|_\infty\le tR/4\)，全格二点由 \(q(\lfloor tR\rfloor)\) 下盖。六面比较于是给 \(G_C(x,y)\ge h_R\)。[六面反射估计及所用的无维数限制部分](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md) · [骨架的反射证明，式 (38)–(58)](https://arxiv.org/html/2011.02814#S3)
+将内区取为距面至少 \(\delta'R\) 的同心小立方体，\(\delta'>0\) 足够小以包含所有窗口和下文的测试盒。内区任意两点的六个自由面镜像二点之和至多 \(C_{A,\delta'} h_R\)。这是因为每个像点距源至少 \(c\delta'R\)，用 MMS 和可用尺度的固定步上界即可。取 \(\rho\) 使 \(c'/\rho>C_{A,\delta'}+1\)，再取上述 \(t\)。若 \(|x-y|_\infty\le tR/4\)，全格二点由 \(q(\lfloor tR\rfloor)\) 下盖。六面比较于是给 \(G_C(x,y)\ge h_R\)。[六面反射估计及所用的无维数限制部分](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md) · [骨架的反射证明，式 (38)–(58)](https://arxiv.org/html/2011.02814#S3)
 
 把这条下界沿内区接至任意一对相距 \(O_A(R)\) 的点。具体地，若距离 \(\le dR\) 已有 \(b_d h_R\)，对间距介于 \(dR\) 和 \(3dR/2\) 的两点，在其中点取边长 \(c tR\) 的测试盒 \(D\) 并与内区求交。调整固定 \(c>0\) 后，\(D\) 仍有 \(\asymp R^3\) 个点，各点到两端均不超过 \(dR\)，且至少 \(ctR\)。两条有限盒磁腿在 \(D\) 的上界为 \(C_t h_R\)，总的两访核 \(\sum_{u,v\in D}G_C(u,v)\le C R^6h_R\)。将这些界代入原源电流的中间访问式
 \[
@@ -25,7 +25,7 @@
  \frac{(\sum_{u\in D}G_C(x,u)G_C(u,y))^2}
  {2\sum_{u,v\in D}G_C(x,u)G_C(u,v)G_C(v,y)}
 \]
-得 \(b_{3d/2}h_R\)。有限次后得到内区对所有 \(x,y\) 一致的 \(c_{A,\delta'}h_R\)。这一步使用原有的两访接腿证明。上面的选尺和内壳估计把它接到了四点对数下界的同一列。[原自由盒内点磁腿与两访公式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/interior-point-correlation.md)
+得 \(b_{3d/2}h_R\)。有限次后得到内区对所有 \(x,y\) 一致的 \(c_{A,\delta'}h_R\)。这一步使用原有的两访接腿证明。上面的选尺和内壳估计把它接到了四点对数下界的同一列。[原自由盒内点磁腿与两访公式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/interior-point-correlation.md)
 
 ## 在盒内计算重复相遇
 
@@ -50,7 +50,7 @@
 \[
              0\le K_H-K_D\le W_H-W_D .
 \]
-取 \(H=\mathbb Z^3,D=C_R\) 并令盒边长为 \(MR\)。在 \(M\) 足够大时，六面镜像比较与滑动红外把各二点损失上盖于 \(C_f h_R/M\)（各窗总质量一）。各二点本身至多 \(C_f h_R\)，故 \((K_\infty-K_C)/V_\infty^2\le C_f/M\)，这条绝对误差估计在全部充分大尺度成立。固定 \(M\) 要保住衰减信号时，(1) 直接在盒内证明，免去这笔绝对费用。对实际周期宿主与同边长自由盒，另有 \(W_{\rm free}-F_{\rm tor}\le K_\infty\)。两者的数值差额已用相同的原窗与归一单位测量。[上游的绝对误差与锐度](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/free-box-transfer.md) · [自由和周期的共同方差检验](interior-window-note.md) · [八倍宿主与追加的自由链](interior-window-extension-note.md)
+取 \(H=\mathbb Z^3,D=C_R\) 并令盒边长为 \(MR\)。在 \(M\) 足够大时，六面镜像比较与滑动红外把各二点损失上盖于 \(C_f h_R/M\)（各窗总质量一）。各二点本身至多 \(C_f h_R\)，故 \((K_\infty-K_C)/V_\infty^2\le C_f/M\)，这条绝对误差估计在全部充分大尺度成立。固定 \(M\) 要保住衰减信号时，(1) 直接在盒内证明，免去这笔绝对费用。对实际周期宿主与同边长自由盒，另有 \(W_{\rm free}-F_{\rm tor}\le K_\infty\)。两者的数值差额已用相同的原窗与归一单位测量。[上游的绝对误差与锐度](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/free-box-transfer.md) · [自由和周期的共同方差检验](interior-window-note.md) · [八倍宿主与追加的自由链](interior-window-extension-note.md)
 
 若只方便测一个 torus，可以用它自己的远处二点给上述费用一份上盖。取边长为四的倍数的 torus，在每个轴上各选两张相距半周期的站平面。反射 \(\rho_j\) 固定第 \(j\) 对平面。取三对平面围成的一个开子盒 \(D\)，让四窗支撑严格落在其中。对一个轴，给定两张平面的全部自旋，两半独立且互为反射。因此同半的原二点减去 \(G_T(x,\rho_j y)\)，恰是给定平面后的平均连通协方差。任意给定外场下该协方差至多为同半的零场自由二点。切去这一对面后，另两轴的反射仍保留。逐轴做三次，每个被扣的反射二点都由原 torus 的同点对上盖，得到
 \[

@@ -84,8 +84,8 @@ $$
 
 若守恒只在格距趋零、固定光滑源及特定幂重整后成立，(5) 不给精确对易。若局部模板随格距而变，(4) 与平移差分解也没有统一范数控制，故不能直接传递二点的数值上盖。下文的刚性平移试验不需要这些范数。
 
-[star]: ../../../../../Topic/ising-model-cache/research/critical-3d-ising-stress-renormalization/work/star-obstruction.md
-[inverse]: ../../../../../Topic/ising-model-cache/research/critical-3d-ising-stress-renormalization/work/inverse-layer-translation.md
+[star]: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-renormalization/work/star-obstruction.md
+[inverse]: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-renormalization/work/inverse-layer-translation.md
 
 ## 守恒流是旋度，对称张量是双旋度
 

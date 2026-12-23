@@ -1,6 +1,6 @@
 # 全高斯反设在指定接缝上要求什么
 
-记 \(D_s=\{1,\ldots,s\}^3\)，\(M_s\) 是精确临界、零场自由 FK–Ising 盒里的最大簇质量，\(B_r=\sum_{\|x\|_\infty\le r}G(0,x)^2\)。假设方差归一场的所有子列极限都高斯。本节沿用仓内的[原格反泡图推导](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)、[正边界磁化估计](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)以及由二者推出的[无限原簇体积尾，式 (2)](fractional-mass.md)。此前从最大簇增长推出非高斯的充分条件只用反泡图。这里利用额外输入推导高斯反设下必须已经存在的接缝几何。
+记 \(D_s=\{1,\ldots,s\}^3\)，\(M_s\) 是精确临界、零场自由 FK–Ising 盒里的最大簇质量，\(B_r=\sum_{\|x\|_\infty\le r}G(0,x)^2\)。假设方差归一场的所有子列极限都高斯。本节沿用仓内的[原格反泡图推导](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)、[正边界磁化估计](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)以及由二者推出的[无限原簇体积尾，式 (2)](fractional-mass.md)。此前从最大簇增长推出非高斯的充分条件只用反泡图。这里利用额外输入推导高斯反设下必须已经存在的接缝几何。
 
 **结论。** 固定两个边长 \(s\) 的相邻立方及其共同面。任意 \(\epsilon>0\)，充分大的 \(s\) 有如下事件，其概率至少 \(1-C_\epsilon\exp(-c_\epsilon s^{a_\epsilon})\)，其中 \(a_\epsilon>0\)。两个立方的并集内存在一枚原开簇，在每侧至少包含 \(s^{9/4-\epsilon}\) 个站，而且同一枚簇至少有 \(s^{5/4-\epsilon}\) 条实际开键穿过这张指定面。可以在并集上取自由边界，也可在更大自由宿主中只用并集的边。另有
 \[
@@ -15,7 +15,7 @@
 \[
        V_s\ge c s^{9/2}/\sqrt{B_{Cs}}.
 \]
-也可只求对数幂而省去镜像输入。对离外壁至少 \(s/8\) 的两站，无限格二点被盒内加边界二点上盖，GHS 再将加边界的截断二点上盖于自由二点。因此 \(G_{D_s}^{\rm f}(x,y)\ge G_\infty(x-y)-b(\lfloor s/9\rfloor)^2\)。对 \(\|x-y\|_\infty\le r=s^{1-\gamma}\) 求和，误差至多 \(C r^3 s^{-3/2+o(1)}=o(\chi_r)\)。令 \(\gamma\downarrow0\) 即给 \(V_s=s^{9/2+o(1)}\)。[自由盒方差的六面比较，式 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md) · [相应的自旋关联不等式](https://arxiv.org/html/2510.23423v2#S2.SS1)
+也可只求对数幂而省去镜像输入。对离外壁至少 \(s/8\) 的两站，无限格二点被盒内加边界二点上盖，GHS 再将加边界的截断二点上盖于自由二点。因此 \(G_{D_s}^{\rm f}(x,y)\ge G_\infty(x-y)-b(\lfloor s/9\rfloor)^2\)。对 \(\|x-y\|_\infty\le r=s^{1-\gamma}\) 求和，误差至多 \(C r^3 s^{-3/2+o(1)}=o(\chi_r)\)。令 \(\gamma\downarrow0\) 即给 \(V_s=s^{9/2+o(1)}\)。[自由盒方差的六面比较，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/free-cylinder-variance.md) · [相应的自旋关联不等式](https://arxiv.org/html/2510.23423v2#S2.SS1)
 
 取 \(B=B_{\lceil Cs^3\rceil}\)，\(C\) 为固定充分大常数。均匀站的原自由盒簇受无限格原点簇随机支配，后者有尾界 \(C_1u^{-1/3}B_u^{5/3}\)。故质量小于 \(h\le s^3\) 的簇对 \(EH_s\) 的贡献至多 \(C_2s^3 h^{2/3}B^{5/3}\)。取
 \[

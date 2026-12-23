@@ -42,4 +42,4 @@
 
 算法给定 FK 簇按所触原窗分组的轨道，对普通外场用独立翻号求配分比、两枚单窗均值和它们的二点。不输入原普通四点。边长 8 还用了独立长链确认。各尺寸采用数值逆温度 \(0.221654626\)。例如在 \(L=32\) 的最大源档，同号场造成的 \(C_{14}\) 下降约为 \(7.1\times10^{-6}\)，反号场约为 \(0.7\times10^{-6}\)，两次读数的噪声相关。在无界尺度上，Ding–Song–Sun 已给两种下降各自的符号，仍须证明两种下降**相差一个足以支付 (1) 的固定量**。这就是沿这条路线要攻的定量估计。[六种普通场的两点与同链误差](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-magnetic-block-path/paired-field-result.json) · [复算](../script/paired-field.py)
 
-较早的 OPE 单元已经用普通场来比较二点、用 Hubbard–Stratonovich 变换分析二次改权，并指出混入场诱发均值项的困难。这里借用同一个原格不等式。反射使两枚窗的诱发均值精确为零，六源读法则保留原来的分离四窗，并为有限强度的极化给出统一误差。[原单元的场混合响应](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-ope-scale/work/field-mixture-response.md)
+较早的 OPE 单元已经用普通场来比较二点、用 Hubbard–Stratonovich 变换分析二次改权，并指出混入场诱发均值项的困难。这里借用同一个原格不等式。反射使两枚窗的诱发均值精确为零，六源读法则保留原来的分离四窗，并为有限强度的极化给出统一误差。[原单元的场混合响应](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-ope-scale/work/field-mixture-response.md)

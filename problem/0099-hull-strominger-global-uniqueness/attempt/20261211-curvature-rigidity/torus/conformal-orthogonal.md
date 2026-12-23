@@ -57,7 +57,7 @@ Indeed \(u b=t^2(1-|p|^2)p/2\), and the contribution of \(2(1-|p|^2)p\cdot L\) i
 
 ## The component of the anomaly with three imaginary directions
 
-The following sign computation uses the [earlier mixed-torus reduction](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/mixed-torus.md) with a direct evaluation in the present variables. Put \(d^c=\tfrac i2(\bar\partial-\partial)\), so \(dd^c=i\partial\bar\partial\). As \(K=u(S-iC(b))\), the part of \(\omega\) with two \(dy\)'s is \(-2u\sum_{\rm cyc} b_1dy_2\wedge dy_3\). The coefficient of \(dy_1\wedge dy_2\wedge dy_3\) in \(d^c\omega\) is \(-\operatorname{div}(u b)\).
+The following sign computation uses the [earlier mixed-torus reduction](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/mixed-torus.md) with a direct evaluation in the present variables. Put \(d^c=\tfrac i2(\bar\partial-\partial)\), so \(dd^c=i\partial\bar\partial\). As \(K=u(S-iC(b))\), the part of \(\omega\) with two \(dy\)'s is \(-2u\sum_{\rm cyc} b_1dy_2\wedge dy_3\). The coefficient of \(dy_1\wedge dy_2\wedge dy_3\) in \(d^c\omega\) is \(-\operatorname{div}(u b)\).
 
 Use the holomorphic tangent frame and the connection matrix \(\mathcal A=g^{-1}\partial g\). The form
 \[

@@ -51,7 +51,7 @@
 
 ## 环面定理
 
-[平坦背景内蕴阈值](flat.md)已覆盖所有允许的平坦背景及任意光滑度量，唯一的额外条件为 \(a\|R_\omega\|_\infty<\epsilon_3\)。用完整全纯旗给出的一个张量、带权 Bianchi 恒等式与扭率 Hodge 估计控制全部曲率。此项已独立纸面复核。现有[乘法覆盖](../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/torus-covering.md)保持这个无量纲量，故仍须判断阈值以上有无非平坦种子。
+[平坦背景内蕴阈值](flat.md)已覆盖所有允许的平坦背景及任意光滑度量，唯一的额外条件为 \(a\|R_\omega\|_\infty<\epsilon_3\)。用完整全纯旗给出的一个张量、带权 Bianchi 恒等式与扭率 Hodge 估计控制全部曲率。此项已独立纸面复核。现有[乘法覆盖](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/torus-covering.md)保持这个无量纲量，故仍须判断阈值以上有无非平坦种子。
 
 对于三个椭圆曲线的积，本次排除了**任意正耦合下、依赖全部六个实坐标、在固定线性全纯标架中对角的光滑非平坦解**。证明使用完整的混合分量，不要求 Fourier 截断、实解析性、椭圆性或曲率界。
 

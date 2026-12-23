@@ -15,7 +15,7 @@
 \[
  D_I=D_T-p_2+4p_1\ \ge D_T-p_2. \tag{1}
 \]
-估计单向费用只需找出强度 2 的半盒配分比在同一标签内还变动多少。对任意从标签得到的预测 \(a(T)\)，两半的验证量 \(E[(e^{2X_l}-a)(e^{2X_r}-a)]=E(m_2-a)^2\) 上盖这份未解释方差。它不用原格四阶作拟合输入。原场 Lee–Yang 权给 \(d_I=3-EY^4\ge2D_I\)，且 \(1-r_I(2)\ge 2d_I/9\)。[原面预测恒等式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md) · [零点判据](terminal-response.md)
+估计单向费用只需找出强度 2 的半盒配分比在同一标签内还变动多少。对任意从标签得到的预测 \(a(T)\)，两半的验证量 \(E[(e^{2X_l}-a)(e^{2X_r}-a)]=E(m_2-a)^2\) 上盖这份未解释方差。它不用原格四阶作拟合输入。原场 Lee–Yang 权给 \(d_I=3-EY^4\ge2D_I\)，且 \(1-r_I(2)\ge 2d_I/9\)。[原面预测恒等式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-prediction.md) · [零点判据](terminal-response.md)
 
 还有一个只读单侧普通场的判据。写 \(c=E[X_lX_r]\)，则 \(E X_l^2=1/2-c\)。将真实原场按 \(e^{sX_l}\) 倾斜，令 \(p^s_t\) 为此时标签概率，\(p^0_t\) 为零场概率。两半只共享该标签时，交互压强为 \(\log\sum_t(p_t^s)^2/p_t^0\)。原图的交互压强还多 \(p_s\)。由原单侧磁化的 Wick 上界得
 \[

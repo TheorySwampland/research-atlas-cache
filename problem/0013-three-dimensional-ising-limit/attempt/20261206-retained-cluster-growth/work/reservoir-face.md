@@ -19,7 +19,7 @@
 
 ## 能保留到什么厚度
 
-只走格上的一条直路，就有 \(t^2 g_{2d}\ge t^{2d+1}\)。更有力的输入是仓内已经推出的临界磁量比较 \(g_m\ge c/(m\chi_{5m})\)。三维红外上界给 \(\chi_R\le C R^2\)，故 (1) 的代价至多为固定常数乘 \(h^2(1+d)^3\)。若反设所有场子列高斯，仓内反泡图推论还给 \(\chi_R=R^{3/2+o(1)}\)，此时深度费用改善为 \(d^{5/2+o(1)}\)。这里显式使用了原格薄盒的面对面磁量定理。[自由薄盒的指定两站，式 (5)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/opposite-face-magnetic-supply.md) · [高斯反设下的原格二点](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [三维红外上界，式 (1.6)](https://arxiv.org/html/2404.05700v2#S1.E6)
+只走格上的一条直路，就有 \(t^2 g_{2d}\ge t^{2d+1}\)。更有力的输入是仓内已经推出的临界磁量比较 \(g_m\ge c/(m\chi_{5m})\)。三维红外上界给 \(\chi_R\le C R^2\)，故 (1) 的代价至多为固定常数乘 \(h^2(1+d)^3\)。若反设所有场子列高斯，仓内反泡图推论还给 \(\chi_R=R^{3/2+o(1)}\)，此时深度费用改善为 \(d^{5/2+o(1)}\)。这里显式使用了原格薄盒的面对面磁量定理。[自由薄盒的指定两站，式 (5)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/opposite-face-magnetic-supply.md) · [高斯反设下的原格二点](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [三维红外上界，式 (1.6)](https://arxiv.org/html/2404.05700v2#S1.E6)
 
 因此可以同时选 \(h,d=\ell^{o(1)}\)，容许二者无界。如果独立宿主中 \(E C_{\ell,h}^{(d)}/\ell^3\) 在无界宽度上至少为 \(c\ell^{3/2+\epsilon}\)，则原格有非高斯子列。更一般地，若 \(h\le\ell^\nu,\ 1+d\le\ell^\alpha,\ 0\le\alpha\le1\)，固定盈余满足 \(\epsilon>2\nu+(5/2)\alpha\) 也足够。前一项是平移配准的看得见的面积价格，后一项是穿过真临界夹层的磁价格。固定 \(\ell\) 后耗尽宿主不会给工作尺度一起增长时自动获得这项盈余。[外表面产品的测量](../probe/exterior-result.md)
 

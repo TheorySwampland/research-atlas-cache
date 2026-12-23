@@ -35,7 +35,7 @@
  [G_D(c,v)G_D(w,d)+G_D(c,w)G_D(v,d)]
  \le C h_L G_D(v,w).
 \]
-它们对冻结后的整个靶一致，不对第二组端点另作抽样。[有源加真空的一访和两访](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
+它们对冻结后的整个靶一致，不对第二组端点另作抽样。[有源加真空的一访和两访](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
 
 令 \(N_j=|A_j\cap J'|\)，\(N=\sum_j N_j\)，\(H=\sum_j{\bf1}_{N_j>0}\)，\(\mu=L^2h_L/m\)。由行和有 \(EN\asymp\mu,\ EN^2\le C\mu(1+\mu)\)，并且 \(EN_j^2\le C EN_j\)。逐列使用 Cauchy–Schwarz 得 \(EH\ge c EN\)，而 \(EH^2\le EN^2\)。因此对所有 \(\mu\ge1/c_1\)，Paley–Zygmund 给 \(\Pr(H\ge c_3\mu\mid S)\ge c_4>0\)。
 
@@ -46,7 +46,7 @@
  s_J=\frac{\mathcal Z_{D-J}\mathcal Z_E}
              {\mathcal Z_D\mathcal Z_{E-J}}\le1 .
 \]
-不等式由铁磁 GKS 比较恢复 \(S\) 时的配分增益得到。记 \(\mathcal M(J)\) 为 \(J\) 虽与 \(S\) 分离，但命中的不同靶列数少于 \(c_3\mu\) 的指标。[冻结本色分量后的两种密度](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/physical-arm-encounter.md#给自由体磁腿保留一份完整真空)
+不等式由铁磁 GKS 比较恢复 \(S\) 时的配分增益得到。记 \(\mathcal M(J)\) 为 \(J\) 虽与 \(S\) 分离，但命中的不同靶列数少于 \(c_3\mu\) 的指标。[冻结本色分量后的两种密度](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/physical-arm-encounter.md#给自由体磁腿保留一份完整真空)
 
 在原两份电流里，给定 \(S\)，第一电流在 \(E\) 上剩一份无源流，第二电流仍是 \(D\) 上的 \(cd\) 流。若两源分离，第二源在真实并图中的完整分量 \(J\) 位于 \(E\)。给定该分量的两色内部整数和向外零边，真实外部的无源权为 \(\mathcal Z_{D-J}\mathcal Z_{E-J}\)，基准的外部权为 \(\mathcal Z_{E-J}^2\)。计入两模型的归一后，真实坏事件的概率为 \(rE_J[s_J\mathcal M(J)]\)。若改成前节的独立辅助根 \(J'\)，其避开 \(S\) 时的外部权为 \(\mathcal Z_{D-J}^2\)，故辅助坏事件的概率为 \(rE_J[s_J^2\mathcal M(J)]\)。这两个密度针对同一 \(J\)，故保留列数指标是合法的。由 Cauchy–Schwarz，
 \[

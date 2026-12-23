@@ -1,6 +1,6 @@
 # 固定面站的分数矩与远片
 
-设原格零场临界无限自由 FK 簇为 \(C(u)\)，\(\Pi\) 为经过确定站 \(u\) 的坐标平面或与其相隔一个格距的平面。记 \(N=|C(u)\cap\Pi|\)。这一读数按一个普通物理站选根。以下以 \(B_R=\sum_{\|x\|_\infty\le R}G_\infty(0,x)^2\) 表示平方泡，\(q(R)=G_\infty(0,Re_1)\)。全高斯反设下，仓内原格输入给 \(B_R=R^{o(1)}\)、\(q(R)=R^{-3/2+o(1)}\)，正边界中心磁化 \(b_+(R)\le C R^{-3/4} B_R^{9/4}\)。[反泡图的两点推论](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [全尺度正边界上界](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)
+设原格零场临界无限自由 FK 簇为 \(C(u)\)，\(\Pi\) 为经过确定站 \(u\) 的坐标平面或与其相隔一个格距的平面。记 \(N=|C(u)\cap\Pi|\)。这一读数按一个普通物理站选根。以下以 \(B_R=\sum_{\|x\|_\infty\le R}G_\infty(0,x)^2\) 表示平方泡，\(q(R)=G_\infty(0,Re_1)\)。全高斯反设下，仓内原格输入给 \(B_R=R^{o(1)}\)、\(q(R)=R^{-3/2+o(1)}\)，正边界中心磁化 \(b_+(R)\le C R^{-3/4} B_R^{9/4}\)。[反泡图的两点推论](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [全尺度正边界上界](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)
 
 ## 无界面迹的尾指数
 
@@ -11,7 +11,7 @@
 \]
 从 \(u\) 出发，要么原簇有一条到半径 \(R\) 的臂，要么全部面站在半径 \(R\) 的片上。前一概率至多 \(b_+(R-O(1))\)。片上的平均站数逐站是原二点，由 MMS 及三维壳层 Cauchy–Schwarz 至多 \(C R^{1/2}\sqrt{B_{C R}}\)。对后一项用 Markov，再取 \(R=\lceil m^{4/5} B_{C m}^{7/5}\rceil\)，缓变性保证充分大时 \(R\le m\)。两项得到相同的上界。
 
-为证幂次下界，取宽 \(R\) 的面片，令 \(N_R\) 为原簇在片内的站数，仍允许原图在片外连通。取包含根投影的正方形。由两点的同幂下界和 MMS，\(E N_R=R^{1/2+o(1)}\)。给定小的 \(\delta>0\)，\(N<R^{5/4-\delta}\) 对其均值的贡献，由刚得的尾界积分至多 \(R^{1/2-2\delta/5+o(1)}\)。另一方面，任何单簇在片内超过 \(R^{5/4+\delta}\) 的概率拉伸指数小，由[原面自旋方差尾界](face-maximum.md)得到。余下部分至多 \(R^{5/4+\delta}\Pr(N\ge R^{5/4-\delta})\)。取 \(R\) 为使 \(R^{5/4-\delta}\ge m\) 的最近整数，再令 \(\delta\downarrow0\) 即得 (1)。这是把已有的[体积尾推导](fractional-mass.md)施于真实二维面迹；单层加场的仓内等温线也有 \(3/5\) 幂，那里使用的是加场后重取的模型。[原格磁面等温线](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-isotherm.md)
+为证幂次下界，取宽 \(R\) 的面片，令 \(N_R\) 为原簇在片内的站数，仍允许原图在片外连通。取包含根投影的正方形。由两点的同幂下界和 MMS，\(E N_R=R^{1/2+o(1)}\)。给定小的 \(\delta>0\)，\(N<R^{5/4-\delta}\) 对其均值的贡献，由刚得的尾界积分至多 \(R^{1/2-2\delta/5+o(1)}\)。另一方面，任何单簇在片内超过 \(R^{5/4+\delta}\) 的概率拉伸指数小，由[原面自旋方差尾界](face-maximum.md)得到。余下部分至多 \(R^{5/4+\delta}\Pr(N\ge R^{5/4-\delta})\)。取 \(R\) 为使 \(R^{5/4-\delta}\ge m\) 的最近整数，再令 \(\delta\downarrow0\) 即得 (1)。这是把已有的[体积尾推导](fractional-mass.md)施于真实二维面迹；单层加场的仓内等温线也有 \(3/5\) 幂，那里使用的是加场后重取的模型。[原格磁面等温线](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-plane-isotherm.md)
 
 因此 \(E N^\theta<\infty\) 对所有 \(0<\theta<3/5\) 成立，\(\theta>3/5\) 时发散，(1) 不定端点。证明原格 \(E\sqrt N=\infty\) 已经足以排除全高斯。通过累积下界来证明发散时，每个倍尺的贡献允许递减。沿任何递增盒耗尽原格，用盒内实路得到的面迹分数矩无界同样足够。
 

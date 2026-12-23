@@ -16,7 +16,7 @@
  K_Q(v,b,c,d)/2
        =G_Q(c,d)\big[G_Q(v,b)-E_Q^{cd,0}G_{Q-C}(v,b)\big]
 \]
-（遇删点把相应二点置零）。在 \(v+\) 条件下展开三阶，左边的 \(K_Q(v,b,c,d)=2m_bm_cm_d-\kappa_{3,+}(b,c,d)\)。删去 \(v\in C\) 的份额恰好扣尽 \(2m_bm_cm_d\)。按窗积分即得 (1)。这使三阶成为一枚真实普通簇对另一窗磁化的损失，无须从三个接近的带场矩相减。[完整源簇的删图恒等式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/first-order-current-diagonal.md#四端接通与原磁源的-hölder-不等式)
+（遇删点把相应二点置零）。在 \(v+\) 条件下展开三阶，左边的 \(K_Q(v,b,c,d)=2m_bm_cm_d-\kappa_{3,+}(b,c,d)\)。删去 \(v\in C\) 的份额恰好扣尽 \(2m_bm_cm_d\)。按窗积分即得 (1)。这使三阶成为一枚真实普通簇对另一窗磁化的损失，无须从三个接近的带场矩相减。[完整源簇的删图恒等式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/first-order-current-diagonal.md#四端接通与原磁源的-hölder-不等式)
 
 按[五标定位与余图比较](seam-ordinary-bridge.md)，对任一 \(a\) 和其余 \(b,c,d\)，该焊号模型满足
 \[
@@ -46,4 +46,4 @@
 \[
                      A'(0)\ge c\,|U|h^2\asymp L^3h^2 .              \tag{4}
 \]
-为见此，对每个 \(x\in U\)，四条 \(r_i=\operatorname{Cov}_{I,+P}(Y_i,\sigma_x)\) 都至少为 \(c\sqrt h\)。全钉正展开的无窗分母至多 \(e^{C\lambda^2}\)，两磁端分子由 GKS 至少为 \(G_I(Y_i,x)\ge c\sqrt h\)。扣除 \(m_i m_x\) 时，第一项 \(m_i\le C\lambda\)，第二项 \(m_x\le\sum_{z\in P}G_I(x,z)\le C\lambda\sqrt h\)。固定足够小的 \(\lambda\) 即得四条下界。代入单站公式后对时钟求导即得 (4)。在临界下界 \(\chi_L\ge cL^{3/2}\) 的尺度这已是固定的初始速率。完整体积仍可能把这份速率挤到收缩的揭示时间内；只取初始斜率并不能证明 \(A(1)\) 有固定下界。原图白噪声重叠试验中也有初始速率与有限时间的区别。[零时曲率的早期研究](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-spde/work/overlap-time-curvature.md)
+为见此，对每个 \(x\in U\)，四条 \(r_i=\operatorname{Cov}_{I,+P}(Y_i,\sigma_x)\) 都至少为 \(c\sqrt h\)。全钉正展开的无窗分母至多 \(e^{C\lambda^2}\)，两磁端分子由 GKS 至少为 \(G_I(Y_i,x)\ge c\sqrt h\)。扣除 \(m_i m_x\) 时，第一项 \(m_i\le C\lambda\)，第二项 \(m_x\le\sum_{z\in P}G_I(x,z)\le C\lambda\sqrt h\)。固定足够小的 \(\lambda\) 即得四条下界。代入单站公式后对时钟求导即得 (4)。在临界下界 \(\chi_L\ge cL^{3/2}\) 的尺度这已是固定的初始速率。完整体积仍可能把这份速率挤到收缩的揭示时间内；只取初始斜率并不能证明 \(A(1)\) 有固定下界。原图白噪声重叠试验中也有初始速率与有限时间的区别。[零时曲率的早期研究](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-spde/work/overlap-time-curvature.md)

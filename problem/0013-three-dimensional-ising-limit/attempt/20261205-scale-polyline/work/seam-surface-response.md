@@ -28,7 +28,7 @@
                  K_{Q_T}(\mathbf f)\le K_I(g_1(0),\ldots,g_4(0)).   \tag{2}
 \]
 
-各槽的新增权都落在实际增强的面端。这一传递没有先扣一笔原两点积；是否能用它回到原体窗，取决于传回的磁源有多集中。[六槽符号及含重复站的耦合微分](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-non-gaussian-tangent/work/native-joint-thermal.md) · [原磁源四阶的热响应](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marked-quotient-transport.md)
+各槽的新增权都落在实际增强的面端。这一传递没有先扣一笔原两点积；是否能用它回到原体窗，取决于传回的磁源有多集中。[六槽符号及含重复站的耦合微分](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-non-gaussian-tangent/work/native-joint-thermal.md) · [原磁源四阶的热响应](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marked-quotient-transport.md)
 
 矩阵须按真实先后次序相乘。在每一小段上若只便于测两端，可用该段逐边较大者形成铁磁上图并测其二点。也可只用终点 \(Q_b\)：令 \(\Delta^-\) 为本段从早到晚削掉的全部强度矩阵。若 \(\rho(\Delta^-G_b)<1\)，则本段所有二点逐项受 \(G_b(I-\Delta^-G_b)^{-1}\) 上盖。这是将削掉的键从终点加回、并对 \(\partial G\le G\,dJ\,G\) 作正矩阵比较的结果。用起点加回本段增强量有对称的选择。若一段增强有固定空间形状、总增量为 \(D\)，以任何这样的二点上图 \(U\) 代入，其反向单腿矩阵受 \(\exp(DU)\) 逐项上盖；不同空间形状须按次序分段或直接解有序方程。上述条件只在使用该段 resolvent 时需要。整个历程不要求一个统一母图满足谱半径小于一。[二点矩阵比较](seam-root-transport.md#能在每层同时增强和削弱的一族)
 
@@ -79,7 +79,7 @@
    \le \sum_k a_k(0)K_I(m_{1,k_1},m_{2,k_2},m_{3,k_3},m_{4,k_4}). \tag{5}
 \]
 
-因此若修改端在原单位中有固定四点，且按这条实际路径算出的 \(\sum_k a_k(0)\) 一致有界，则至少一组原探针有固定负四阶。对自由宿主，可用耦合单调性将右侧的非负原窗及面窗上盖到无限原自由态。在原二点有二维可积包络 \(G(x,y)\le C h_L[L/(1+|x-y|)]^\alpha,\ \alpha<2\) 的好尺度上，平面上固定平滑磁源的归一场可用固定平滑厚层在 \(L^2\) 中一致逼近。故若所有体场子列高斯，这些体、面联合四阶均趋零。对矩形边缘用较大的固定光滑非负面窗支配即可；转移矩时，正窗的 Wick 矩上界给一致可积性。一般周期宿主仍须作周期至原格的比较。[真实面迹与法向厚层的强逼近，式 (5)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-spde/work/surface-prediction.md#一张固定宏观平面)
+因此若修改端在原单位中有固定四点，且按这条实际路径算出的 \(\sum_k a_k(0)\) 一致有界，则至少一组原探针有固定负四阶。对自由宿主，可用耦合单调性将右侧的非负原窗及面窗上盖到无限原自由态。在原二点有二维可积包络 \(G(x,y)\le C h_L[L/(1+|x-y|)]^\alpha,\ \alpha<2\) 的好尺度上，平面上固定平滑磁源的归一场可用固定平滑厚层在 \(L^2\) 中一致逼近。故若所有体场子列高斯，这些体、面联合四阶均趋零。对矩形边缘用较大的固定光滑非负面窗支配即可；转移矩时，正窗的 Wick 矩上界给一致可积性。一般周期宿主仍须作周期至原格的比较。[真实面迹与法向厚层的强逼近，式 (5)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-spde/work/surface-prediction.md#一张固定宏观平面)
 
 带宽可随尺度改变。一个允许面内局部集中、也可用于 (2) 的充分条件如下：将每份新增正磁源按有限个法向分到实际网格平面层 \(\Pi\)，其系数为 \(w_x\)。在固定大小的宏观切向窗口内，要求某个 \(p>4/(4-\alpha)\) 满足
 

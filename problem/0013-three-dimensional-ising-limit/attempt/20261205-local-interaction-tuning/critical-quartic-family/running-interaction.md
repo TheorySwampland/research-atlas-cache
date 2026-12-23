@@ -30,7 +30,7 @@
 
 换源恒等式还给出 \(B_R=2\tau_R^2\rho_R^2 p_R\)。这里 \(p_R\) 是两份带源电流的并图连通四个端点的概率。每一对端点用相应两窗权与二点函数的乘积抽样。本次通过磁窗矩估计 \(p_R\)。调到八成只固定公式中的 \(\tau_R\)，仍需使窗间相关系数 \(\rho_R\) 和电流相遇概率 \(p_R\) 同时保有正下界。[四点换源恒等式](https://arxiv.org/html/1912.07973v4#S3.SS2)
 
-12.1 已试过改变一整张面的真实键强，按跨缝二点选择中间强度，再用四阶单调性传回原格。另一份工作记录还分析了单个无限缺陷面保持二点稳定的耦合窗口。本次把这个思路用在逐档累积的三方向平面与四个分开的体窗上，对比重调所有层与只重调新层两种走法。[接缝中间耦合](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/seam-integral.md) · [单面两点稳定窗口](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-free-tangent/work/physical-plane-coupling-window.md)
+12.1 已试过改变一整张面的真实键强，按跨缝二点选择中间强度，再用四阶单调性传回原格。另一份工作记录还分析了单个无限缺陷面保持二点稳定的耦合窗口。本次把这个思路用在逐档累积的三方向平面与四个分开的体窗上，对比重调所有层与只重调新层两种走法。[接缝中间耦合](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/seam-integral.md) · [单面两点稳定窗口](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-free-tangent/work/physical-plane-coupling-window.md)
 
 ### 只看键强调了多少
 
@@ -47,7 +47,7 @@
  \tag{2}
 \]
 
-所以只要能在无界尺度列证明 \((1-\tau_R)\rho_R/(m_R\delta_R)\ge R^{1/2+\varepsilon}\)，其中 \(\varepsilon>0\) 固定，就有原场非高斯子列。原因是 12.1 的反泡图引理在全部子列高斯时要求 \(u_R\le R^{3/2+o(1)}\)，与式 (2) 矛盾。式 (2) 把要证的事情变成实际可测的键强变化率，所需的幂次仍待证明。[MMS 与滑动尺度红外界](https://arxiv.org/html/1912.07973v4#S5) · [自由盒方差](aggregate-star.md#如何传到原无限格) · [12.1 反泡图引理](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+所以只要能在无界尺度列证明 \((1-\tau_R)\rho_R/(m_R\delta_R)\ge R^{1/2+\varepsilon}\)，其中 \(\varepsilon>0\) 固定，就有原场非高斯子列。原因是 12.1 的反泡图引理在全部子列高斯时要求 \(u_R\le R^{3/2+o(1)}\)，与式 (2) 矛盾。式 (2) 把要证的事情变成实际可测的键强变化率，所需的幂次仍待证明。[MMS 与滑动尺度红外界](https://arxiv.org/html/1912.07973v4#S5) · [自由盒方差](aggregate-star.md#如何传到原无限格) · [12.1 反泡图引理](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 若不同层有各自的 \(J_{r,R}\)，相同计算把 \(m_R\delta_R\) 换成 \(\sum_{r\le R}(\beta_c-J_{r,R})\)，求和只取已加入的二幂尺度。若第一层强度永久锁在 \(J_4<\beta_c\)，分母便至少为 \(\beta_c-J_4\)。由于 \(\rho_R\le1\)，上述幂次判据在这条路径上无法满足。四点传递式 (1) 对它依然有效。这个区别来自每个旧平面也随盒子扩展至面积 \(L^2\)。
 

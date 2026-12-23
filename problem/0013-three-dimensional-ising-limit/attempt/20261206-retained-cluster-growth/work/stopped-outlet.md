@@ -37,7 +37,7 @@
  \langle S\rangle_{P,j'}\ge
     \exp\!\left(-\sum_{u<v} t'_ut'_vG(u,v)\right)\sum_z t'_z f_z.      \tag{3}
 \]
-证明是先将场减到 \(\operatorname{atanh}t'_z\)，在普通零场中展开 \(\prod_z(1+t'_z\sigma_z)\)。带 \(S\) 分子各项非负，单源项恰为最后的和。分母仅有偶项。用零场 Ising 的 Wick 上盖将每项展开为不同源站的匹配，再把所有匹配之和放大到右侧指数的倒数。每个出口只出现一次。分散而互不作用的出口没有相互抵扣。[已有单层匹配估计](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/magnetic-boundary-current.md)
+证明是先将场减到 \(\operatorname{atanh}t'_z\)，在普通零场中展开 \(\prod_z(1+t'_z\sigma_z)\)。带 \(S\) 分子各项非负，单源项恰为最后的和。分母仅有偶项。用零场 Ising 的 Wick 上盖将每项展开为不同源站的匹配，再把所有匹配之和放大到右侧指数的倒数。每个出口只出现一次。分散而互不作用的出口没有相互抵扣。[已有单层匹配估计](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/magnetic-boundary-current.md)
 
 较强的局部估计可使远处一对相邻出口免付它们的短距两点全价。任定出口次序、\(0<\lambda\le1\)，允许只给其中一部分付费。以 \(\lambda t_z\) 为新增的实际场强，余下场先取零。略去 \(f_z=0\) 的项，置
 \[
@@ -66,6 +66,6 @@
        =f_z E e^{-2W_h(K)}
        \ge f_z\exp\left[-\sum_{u,v}h_uh_v E D_K(u,v)\right],
 \]
-其中 \(W_h(K)=\log E_{P,0}e^{h\cdot\sigma}-\log E_{P-K,0}e^{h\cdot\sigma}\)。用到了 \(2W_h(K)\le\sum_{u,v}h_uh_v D_K(u,v)\) 以及 Jensen。[磁场中的源分量与删域磁功，式 (2a)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/field-current-sampling.md)
+其中 \(W_h(K)=\log E_{P,0}e^{h\cdot\sigma}-\log E_{P-K,0}e^{h\cdot\sigma}\)。用到了 \(2W_h(K)\le\sum_{u,v}h_uh_v D_K(u,v)\) 以及 Jensen。[磁场中的源分量与删域磁功，式 (2a)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/field-current-sampling.md)
 
-删去完整 \(zy\) 磁根的恒等式给 \(f_z E D_K(u,v)=-\kappa_4(\sigma_z,S,\sigma_u,\sigma_v)/2\)。把四个槽作三种配对，每种换源概率至多一，故对 \(u\ne v\) 得上述三项的最小值。对 \(u=v\)，同点自旋平方为一，右端精确等于 \(f_uG(z,u)\)。各次增量求和、恢复其它更强原臂，得 (4)。该证明用的是已知收缩后的普通铁磁图，适用于随机选择的根和出口。[完整原根的删域恒等式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/magnetic-component-deletion.md)
+删去完整 \(zy\) 磁根的恒等式给 \(f_z E D_K(u,v)=-\kappa_4(\sigma_z,S,\sigma_u,\sigma_v)/2\)。把四个槽作三种配对，每种换源概率至多一，故对 \(u\ne v\) 得上述三项的最小值。对 \(u=v\)，同点自旋平方为一，右端精确等于 \(f_uG(z,u)\)。各次增量求和、恢复其它更强原臂，得 (4)。该证明用的是已知收缩后的普通铁磁图，适用于随机选择的根和出口。[完整原根的删域恒等式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/magnetic-component-deletion.md)

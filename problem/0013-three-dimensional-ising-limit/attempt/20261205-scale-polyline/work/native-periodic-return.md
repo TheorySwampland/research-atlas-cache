@@ -141,7 +141,7 @@
                   |a_{L,m}-a_{\infty,m}|
                         \le R^{-3\eta/4+o(1)}.                      \tag{8}
 \]
-还可取 \(L=\lceil R(1+B_{R^2})^3(\log R)^4\rceil=R^{1+o(1)}\)。充分大时 \(L<R^2\)，将 \(B_L\le B_{R^2}\) 代入 \(y^2\lesssim(R/L)^{3/2}B_L^{9/2}\sqrt{\log R/B_R}\)，得 \(y=O((\log R)^{-11/4})\)。(7) 给 \(O((\log R)^{-7/4}\sqrt{\log\log R})=o(1/\log R)\) 的真实条件方差误差。现在可直接在这样一列周期格估未折扣的实际后层响应。对于固定比例的小周期，(3) 中可嵌入的报告另有逐尺度下界。[边际分支的加边界磁化界 (1)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [旧共同尺度及原窗方差](../../20261205-four-source-bubble/four-point.md) · [内盒方差和无限格的比较](interior-transfer.md)
+还可取 \(L=\lceil R(1+B_{R^2})^3(\log R)^4\rceil=R^{1+o(1)}\)。充分大时 \(L<R^2\)，将 \(B_L\le B_{R^2}\) 代入 \(y^2\lesssim(R/L)^{3/2}B_L^{9/2}\sqrt{\log R/B_R}\)，得 \(y=O((\log R)^{-11/4})\)。(7) 给 \(O((\log R)^{-7/4}\sqrt{\log\log R})=o(1/\log R)\) 的真实条件方差误差。现在可直接在这样一列周期格估未折扣的实际后层响应。对于固定比例的小周期，(3) 中可嵌入的报告另有逐尺度下界。[边际分支的加边界磁化界 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [旧共同尺度及原窗方差](../../20261205-four-source-bubble/four-point.md) · [内盒方差和无限格的比较](interior-transfer.md)
 
 ## 固定窗宽，只改变周期
 
@@ -167,6 +167,6 @@
 | \(16/32\) | \(0.329(11)\) | \(0.0535(38)\) | \(0.1069(77)\) | \(0.00536(149)\) | \(0.423(5)\) |
 | \(32/64\) | \(0.311(18)\) | \(0.0648(61)\) | \(0.1296(122)\) | \(0.00924(58)\) | \(0.355(22)\) |
 
-\(2z_2\) 的单位是相应宿主中同一宽窗的方差平方。对每个实际 \(R\)，(3) 的左侧是原无限格的四阶。三个 \(V_H\) 分别为 \(2.362(88),1.180(18),0.570(22)\)。\(R=16,L=32\) 的这批新源与上一表的源抽取不同。表中的定额仍需在无穷多个窗宽上证明。一般边际分支已有的共同好尺度供给为 \(c/\log R\)，附加两点振幅条件时另有更强的原格结论。等比例的源、接缝及配对数据（`output/native-bypass-repeat-equiscale-result.json`） · [旧的共同好尺度](../../20261205-four-source-bubble/four-point.md) · [带对数包络时的旧四阶估计](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/critical-reflection-magnetic-excess.md)
+\(2z_2\) 的单位是相应宿主中同一宽窗的方差平方。对每个实际 \(R\)，(3) 的左侧是原无限格的四阶。三个 \(V_H\) 分别为 \(2.362(88),1.180(18),0.570(22)\)。\(R=16,L=32\) 的这批新源与上一表的源抽取不同。表中的定额仍需在无穷多个窗宽上证明。一般边际分支已有的共同好尺度供给为 \(c/\log R\)，附加两点振幅条件时另有更强的原格结论。等比例的源、接缝及配对数据（`output/native-bypass-repeat-equiscale-result.json`） · [旧的共同好尺度](../../20261205-four-source-bubble/four-point.md) · [带对数包络时的旧四阶估计](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/critical-reflection-magnetic-excess.md)
 
 另在先前的 \(R=16,L=32\) 原磁源记录上执行 (3b)。两完整奇根均留在预定缝内且第一蓝被挡住的磁权为 \(Q=0.04256(305)\)，对应全体首次成功的 \(12.49(164)\%\)。在四个原组中按此权各取十二份报告，合计四十六个不同角色与时移槽。实际切掉三缝并保留全部原窗后，\(V_D=0.7700(63)\)。在同一张图上再切 \(T=S\setminus N_1(A)\) 的邻键，得到 \(V_D^T=0.6680(67)\)。故配对方差差为 \(0.1020(43)\)，约为原周期方差的 \(8.54(49)\%\)。冷热两种起步各热化和保留 192 扫。方差差的冷热偏移 \(0.0058(104)\)，后半减前半 \(0.0020(76)\)。合入合格报告的全磁权得 \(Z_{\rm 键}=0.003634(400)\)、\(Z_{\rm 键}/q_H=0.01067(172)\)，(3) 三色式给同一 \(R=16\) 原窗未经方差归一的四阶下界右侧 \(0.05496(205)\)。这个物理读数保留第一次接触邻域的原键，并计入后层真正损失的磁方差。剪开宿主上的成对断键、取样律及校准（`output/native-bypass-repeat-seam-loss-result.json`） · [求值程序](../script/native-bypass-repeat-seam-loss-run.py)

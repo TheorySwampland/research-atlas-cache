@@ -9,7 +9,7 @@
  W(S)=\operatorname{span}_{\mathbb F_2}\{b_e:e\in S\},\qquad
  w_e=e^{2J_e r_i(x)r_i(y)}-1 .
 \]
-真实的无源开边律为 \(\phi_r(S)\propto 2^{-\dim W(S)}\prod_{e\in S}w_e\)。对于一份四窗端点 \(x_i\)，令 \(v=\sum_i e_i(x_i)\)，每端附上 \(f_i(x_i)r_i(x_i)\)。其四色磁读数正是这四个权的积乘 \({\bf1}_{v\in W(S)}\)，遇零振幅则该项为零。全体端点求和、平均并乘四，得到原 \(K\)。这个表示及固定振幅下的正关联已有推导。[原四色开边式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/common-negative-site-palm.md) · [原磁窗的约束表示](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/four-color-charge.md)
+真实的无源开边律为 \(\phi_r(S)\propto 2^{-\dim W(S)}\prod_{e\in S}w_e\)。对于一份四窗端点 \(x_i\)，令 \(v=\sum_i e_i(x_i)\)，每端附上 \(f_i(x_i)r_i(x_i)\)。其四色磁读数正是这四个权的积乘 \({\bf1}_{v\in W(S)}\)，遇零振幅则该项为零。全体端点求和、平均并乘四，得到原 \(K\)。这个表示及固定振幅下的正关联已有推导。[原四色开边式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/common-negative-site-palm.md) · [原磁窗的约束表示](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/four-color-charge.md)
 
 把当前父块的物理边分给八个子块内部和接缝，各边只入一组。接缝可以整组处理，也可以按连通分量或逐边处理。记各组送来的完整空间为 \(W_j\)。接合时实际多出的因子为
 \[

@@ -49,7 +49,7 @@
 \[
  E {N\choose m}\ \le\ (Cm^2)^m\, |H|h_R^2\,\mathcal B_H^{m-1}.       \tag{4}
 \]
-按蓝骨架实际首访的次序列举 \(m\) 枚不同站，使用 (2)，蓝的两条窗端腿除以磁端归一给 \(O(h_R)\)。对同一组站，红奇根包含在补独立真空后的本色源分量里。对它用全阶多访链，红的两条窗端腿同样付 \(O(h_R)\)，其余有各个排列上的一条 \(G\) 链。对每个红排列，将红蓝两条链的积在全部站上求和，Cauchy–Schwarz 和从链末逐站消去给上界 \(|H|\mathcal B_H^{m-1}\)。红全阶界的总系数是 \(|(\log\cosh)^{(2m+2)}(0)|/2^m\le(Cm^2)^m\)，可由 \(\log\cosh\) 在零点附近的解析性得到。蓝已按真实顺序列举一次。这证明 (4)。[红根的全阶访问链 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [弱缝 torus 的逐点上盖](native-root-range.md)
+按蓝骨架实际首访的次序列举 \(m\) 枚不同站，使用 (2)，蓝的两条窗端腿除以磁端归一给 \(O(h_R)\)。对同一组站，红奇根包含在补独立真空后的本色源分量里。对它用全阶多访链，红的两条窗端腿同样付 \(O(h_R)\)，其余有各个排列上的一条 \(G\) 链。对每个红排列，将红蓝两条链的积在全部站上求和，Cauchy–Schwarz 和从链末逐站消去给上界 \(|H|\mathcal B_H^{m-1}\)。红全阶界的总系数是 \(|(\log\cosh)^{(2m+2)}(0)|/2^m\le(Cm^2)^m\)，可由 \(\log\cosh\) 在零点附近的解析性得到。蓝已按真实顺序列举一次。这证明 (4)。[红根的全阶访问链 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [弱缝 torus 的逐点上盖](native-root-range.md)
 
 当 \(k\ge m\)，\({k\choose m}\ge(k/m)^m\)。固定 \(M_0>0\)，取 \(m\asymp_{M_0}\log\log(3R)\)，再取
 \[

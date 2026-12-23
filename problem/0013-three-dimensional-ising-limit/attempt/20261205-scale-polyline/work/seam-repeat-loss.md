@@ -4,7 +4,7 @@
 \[
    V=G_I(Y,Y)>0,\quad D=-\kappa_{4,I}(Y^4),\quad d=D/V^2 .
 \]
-以下是有限格恒等式。它们先在逐层加一枚软共号的修改模型上出现，再把该共号完整撤掉。最后的试验能直接在原格做，磁腿成功、失败均按实际整数电流定义。原六阶删簇式及首次损失后重试的平方根上盖已有推导。这里把它接到软共号的真实回传，并得到所有重试阶数一致的指数尾、条件根律及熵预算。[原六源的同孔损失公式 (5)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/connected-current-response.md#两种实际带源分量的揭示次序)
+以下是有限格恒等式。它们先在逐层加一枚软共号的修改模型上出现，再把该共号完整撤掉。最后的试验能直接在原格做，磁腿成功、失败均按实际整数电流定义。原六阶删簇式及首次损失后重试的平方根上盖已有推导。这里把它接到软共号的真实回传，并得到所有重试阶数一致的指数尾、条件根律及熵预算。[原六源的同孔损失公式 (5)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/connected-current-response.md#两种实际带源分量的揭示次序)
 
 ## 三次抽取与一次条件概率
 
@@ -37,7 +37,7 @@
    D=2V E(V-V_C),\qquad
    \kappa_{6,I}(Y^6)=2V E(D-D_C)+12V E(V-V_C)^2 .                   \tag{4}
 \]
-第二项中的平方取在期望内。两笔都是非负的，分别计普通根删掉的原四点与同一根剪去的二点量的平方。第一式给 (2) 的第一事件；Jensen 给条件再阻的下界，第二式及 \(D_C\le D\) 给条件再阻的上界。已有真空根清除按站的真实两点重新设钟；这里用有源加真空的窗重分量，得到六阶、两次独立共边试验及其条件化。[真空根磁方差时间](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/vacuum-erasure-magnetic-time.md) · [有限图 Ursell 的增键单调性](https://arxiv.org/abs/2611.09151)
+第二项中的平方取在期望内。两笔都是非负的，分别计普通根删掉的原四点与同一根剪去的二点量的平方。第一式给 (2) 的第一事件；Jensen 给条件再阻的下界，第二式及 \(D_C\le D\) 给条件再阻的上界。已有真空根清除按站的真实两点重新设钟；这里用有源加真空的窗重分量，得到六阶、两次独立共边试验及其条件化。[真空根磁方差时间](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/vacuum-erasure-magnetic-time.md) · [有限图 Ursell 的增键单调性](https://arxiv.org/abs/2611.09151)
 
 因此若 \(d\to0\)，在已经造成一次损失的样本中，\(X(C)\) 仍依概率趋零。精确地，对固定 \(\epsilon>0\)，\(\Pr(X(C)\ge\epsilon\mid\text{第一条受阻})\le \rho/\epsilon\)。反之，若这类样本中有固定份额的普通簇删除后使 \(V_C\le(1-\epsilon)V\)，就给 \(\rho\) 固定下界。这允许保留全部相遇处和余图中真正可走的旁路。只数三条源路之间有无共同格点，一般算不出 (1)。
 

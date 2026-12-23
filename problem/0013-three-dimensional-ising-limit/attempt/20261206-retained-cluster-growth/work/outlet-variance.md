@@ -18,7 +18,7 @@
  \frac{d}{dt}(G_t^{-1}+tA)
        =G_t^{-1}(G_t A G_t-\dot G_t)G_t^{-1}\succeq0 .
 \]
-协方差正定，因为有限耦合给每种自旋赋值正概率。取逆矩阵的 \(UU\) 主块再积分，得到 \((G^{-1})_{UU}\succeq(G_U^{\rm f})^{-1}\)。反转正定矩阵的序并使用 Schur 补公式，即得 (1)。总量 \(S\) 在 \(T\) 上的部分已在所投影的线性空间内，于是剩余平方误差为 (1) 左边在 \(m_U\) 上的二次型，得 (2)。该推导不需对 \(G_0 A\) 的谱半径作限制。[Ding–Song–Sun，推论 1.3](https://arxiv.org/abs/2107.09243) · [有限图的四阶耦合导数，式 (3)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md)
+协方差正定，因为有限耦合给每种自旋赋值正概率。取逆矩阵的 \(UU\) 主块再积分，得到 \((G^{-1})_{UU}\succeq(G_U^{\rm f})^{-1}\)。反转正定矩阵的序并使用 Schur 补公式，即得 (1)。总量 \(S\) 在 \(T\) 上的部分已在所投影的线性空间内，于是剩余平方误差为 (1) 左边在 \(m_U\) 上的二次型，得 (2)。该推导不需对 \(G_0 A\) 的谱半径作限制。[Ding–Song–Sun，推论 1.3](https://arxiv.org/abs/2107.09243) · [有限图的四阶耦合导数，式 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md)
 
 对真正停时图的有限臂，令 \(D_{zz}=1/\sinh^2 j'_z\)，\(R^2=f^\mathsf T(G_{TT}+D)^{-1}f\)。可只用非空的一批 \(T_0\subset T\)，令 \(g_z=\sum_{y\in P} J_{zy}\)，\(d_z\) 为 \(z\) 在 \(T_0\) 诱导图中的普通邻居数，平行耦合先相加。设
 \[
@@ -39,7 +39,7 @@
  p\,\sqrt{\big[\operatorname{Var}_{P} S-
         \operatorname{Var}^{\rm f}_{P-T_0}(m_{P-T_0}\cdot\sigma)\big]_+}. \tag{3a}
 \]
-为证，把 \(P\) 的目标正场写成随机钉正子集的混合。逐站用 \(e^{h\sigma}=e^{-h}[1+(e^{2h}-1)\mathbf1_{\sigma=+}]\)。给定其它针，站 \(z\) 成为一针的条件赔率为 \((e^{2j'_z}-1)\Pr_0(\sigma_z=+\mid\text{其它针为正})\)，至少为 \((e^{2j'_z}-1)/2\)。故真针集支配 \(T_0\) 上率 \(p\) 的独立硬针。硬针集 \(A\) 的读数 \(F(A)=E(S\mid\sigma_A\equiv+)\) 递增且次模，这是非负场 GHS 的硬场极限。将 \(T_0\) 固定排序，每个入选站的增量至少是全部在先站都入选时它的边际。对独立针取期望，得 \(E F(A)\ge p F(T_0)\)。最后硬钉响应至少是 (2) 左端的平方根，证明与上一轮的投影式相同。这就得到 (3a)，实测辅助逆温度的 \(p\) 可统一取 \(1/5\)。[旧普通壁针的子集表示](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/sparse-surface-seed.md)
+为证，把 \(P\) 的目标正场写成随机钉正子集的混合。逐站用 \(e^{h\sigma}=e^{-h}[1+(e^{2h}-1)\mathbf1_{\sigma=+}]\)。给定其它针，站 \(z\) 成为一针的条件赔率为 \((e^{2j'_z}-1)\Pr_0(\sigma_z=+\mid\text{其它针为正})\)，至少为 \((e^{2j'_z}-1)/2\)。故真针集支配 \(T_0\) 上率 \(p\) 的独立硬针。硬针集 \(A\) 的读数 \(F(A)=E(S\mid\sigma_A\equiv+)\) 递增且次模，这是非负场 GHS 的硬场极限。将 \(T_0\) 固定排序，每个入选站的增量至少是全部在先站都入选时它的边际。对独立针取期望，得 \(E F(A)\ge p F(T_0)\)。最后硬钉响应至少是 (2) 左端的平方根，证明与上一轮的投影式相同。这就得到 (3a)，实测辅助逆温度的 \(p\) 可统一取 \(1/5\)。[旧普通壁针的子集表示](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/sparse-surface-seed.md)
 
 还有一类可以按有限臂强度直接付费的普通删键。设对 \(T\) 内部的被动边减去非负耦合，减量为对称零对角矩阵 \(A\)，得到 \(P'\)。只要
 \[

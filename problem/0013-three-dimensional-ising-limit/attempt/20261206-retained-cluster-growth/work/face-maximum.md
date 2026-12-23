@@ -21,7 +21,7 @@
  C\left(\sqrt{\eta+N^{-1}}+
        \sqrt{1-B_{\lfloor\eta N/3\rfloor}/B_N}\right).                \tag{3}
 \]
-后一段的 \(\ell^1\) 壳全在所扣小立方外。仓内反泡图式给 \(d_R\ge c(B_{2R}-B_R)/B_{2R}\)，且所有方差归一子列均高斯时 \(B_N=N^{o(1)}\)、\(B_{\lfloor aN\rfloor}/B_N\to1\) 对每个固定 \(a>0\) 成立。先令 \(N\to\infty\) 再令 \(\eta\downarrow0\)，(3) 左边必须趋零。[反泡图、泡图壳与场紧性](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+后一段的 \(\ell^1\) 壳全在所扣小立方外。仓内反泡图式给 \(d_R\ge c(B_{2R}-B_R)/B_{2R}\)，且所有方差归一子列均高斯时 \(B_N=N^{o(1)}\)、\(B_{\lfloor aN\rfloor}/B_N\to1\) 对每个固定 \(a>0\) 成立。先令 \(N\to\infty\) 再令 \(\eta\downarrow0\)，(3) 左边必须趋零。[反泡图、泡图壳与场紧性](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 因此有两个原格判据。
 

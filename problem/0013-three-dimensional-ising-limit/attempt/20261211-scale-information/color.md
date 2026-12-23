@@ -97,4 +97,4 @@ $$
 
 (2)–(4) 是对任意 $R$ 的原格估计。令 $A_R^2=\operatorname{Var}\sum_x \psi(x/R)\sigma_x$，$\psi(x)=e^{-|x|^2}$，$\chi_R=\sum_{|x|_\infty\le R}G(x)$。由 $A_R^2\asymp R^3\chi_R$，在 $\tau^3=o(\chi_R)$ 时用 $T_{\tau,x}$ 替换 $\sigma_x$，归一化后在任一固定 Schwartz 窗的均方误差趋零。不能只据此推出不同 $R$ 的场律相同。
 
-此前 [有色噪声与点芽](../../../../../Topic/ising-model-cache/research/critical-3d-ising-uniqueness-source-flow/work/colored-noise-orbit.md) 处理连续场中有色背景下的区分。这里在原格使用 $\sigma_x^2=1$，允许增长噪声；两者的观测和极限次序不同。
+此前 [有色噪声与点芽](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-source-flow/work/colored-noise-orbit.md) 处理连续场中有色背景下的区分。这里在原格使用 $\sigma_x^2=1$，允许增长噪声；两者的观测和极限次序不同。

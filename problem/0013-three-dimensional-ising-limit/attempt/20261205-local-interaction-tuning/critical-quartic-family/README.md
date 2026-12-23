@@ -50,6 +50,6 @@
 
 12.1 在原 Ising 上得到 \(d_R\gtrsim \chi_R^2/(R^3 B_R)\)，其中 \(\chi_R=\sum_{Q_R}G(0,x)\)，\(B_R=\sum_{Q_R}G(0,x)^2\)。把这个有限图工作引理应用于 Griffiths–Simon 自旋束后，局域四次模型得到的分母是 \(B_R+1/(12\lambda)\)，这里的 \(\lambda\) 是用同一场单位写的单站四次系数。在 \(R\gtrsim1/\lambda\) 处，已知的内窗方差已经保证 \(B_R\gtrsim1/\lambda\)。整项局部代价均可吸收，此后两模型的四点下界取决于同一个两点组合，各自用实际耦合下的临界传播计算。[有限束恒等式](critical-comparison.md#反泡图在整族中的形式) · [内窗的平方泡下界](critical-comparison.md#固定站间耦合的临界族)
 
-对修改模型和原模型各测半径 \(R\) 和 \(\lfloor\sqrt R\rfloor\) 的同形磁窗方差，取大窗与小窗的比值。弱四次临界端的比值为 \(\asymp R^{5/2}\)。若原磁化场的全部子列极限都是高斯，12.1 的原格估计要求原比值为 \(R^{9/4+o(1)}\)。因此只要在一列尺度上证明原模型相对修改模型的比值损失至多 \(R^{1/4-\varepsilon}\)，某个固定 \(\varepsilon>0\)，就能排除全高斯。这个比较容许任意相同的场振幅重标，也无需比较四点随耦合变化时的符号。比较本身仍开放，等价的增长困难已在 12.1 的两点路线出现。[两个半径的推导](critical-comparison.md#两个半径上的检验) · [12.1 原格判据](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+对修改模型和原模型各测半径 \(R\) 和 \(\lfloor\sqrt R\rfloor\) 的同形磁窗方差，取大窗与小窗的比值。弱四次临界端的比值为 \(\asymp R^{5/2}\)。若原磁化场的全部子列极限都是高斯，12.1 的原格估计要求原比值为 \(R^{9/4+o(1)}\)。因此只要在一列尺度上证明原模型相对修改模型的比值损失至多 \(R^{1/4-\varepsilon}\)，某个固定 \(\varepsilon>0\)，就能排除全高斯。这个比较容许任意相同的场振幅重标，也无需比较四点随耦合变化时的符号。比较本身仍开放，等价的增长困难已在 12.1 的两点路线出现。[两个半径的推导](critical-comparison.md#两个半径上的检验) · [12.1 原格判据](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 本记录采用仓内 12.0、12.1 的工作引理，沿其已写明的适用范围推导。三组小图的有理数枚举核对了束内接触项、有限图四阶下界和单束钉扎下界。临界尺度结论来自文中的解析推导。所得下界针对磁化四点，构造产生平移的有限范数局域应力张量还需要带张量插入的比较。[有限图校核](check.py)

@@ -18,7 +18,7 @@ $$
 \le\log\!\left(1+\frac{CL\,M(R,K)^2}{B_R}\right). \tag{B1}
 $$
 
-在尚无出口的块内 $M(R,K)\le(1+\eta)A(R)$。若入口以前已经积有远多于 $A(R)^2$ 的平方和，固定个壳的可用权便很小。原文用两条远腿的比值都接近一，把 $\Theta$ 认作加权交点数的近似均值。对相距 $R$ 或 $2R$ 的两枚原源，这个远端假设还须另外验证。(B1) 本身只估计权的总预算。[原标记环](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [加权一访、两访及近对的行和](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md) · [MMS 比较，命题 5.1](https://arxiv.org/html/1912.07973v4#S5.SS1)
+在尚无出口的块内 $M(R,K)\le(1+\eta)A(R)$。若入口以前已经积有远多于 $A(R)^2$ 的平方和，固定个壳的可用权便很小。原文用两条远腿的比值都接近一，把 $\Theta$ 认作加权交点数的近似均值。对相距 $R$ 或 $2R$ 的两枚原源，这个远端假设还须另外验证。(B1) 本身只估计权的总预算。[原标记环](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [加权一访、两访及近对的行和](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md) · [MMS 比较，命题 5.1](https://arxiv.org/html/1912.07973v4#S5.SS1)
 
 重置为入口振幅也会改变二阶估计。例如在 $R<\|v\|_\infty\le2R$ 内取 $v=(\lfloor 3R/2\rfloor,0,0)$。环内二访上界中的平方核有
 
@@ -63,7 +63,7 @@ $$
 1+\eta\le\frac{A(2^{n'})}{A(R)}\le2^p(1+\eta). \tag{B6}
 $$
 
-事实上把第一式中的绝对上界 $N=\lceil\exp(C_0h^2/\log(2+h))\rceil$ 代入 (B5)，下界严格超过 $\log[2+(1+\eta)A(R)]$。这也迫使 $N>n$。第二式的上界来自第一次越线前的值及 $g$ 单调。出口是同一种二幂记录，因而 (B6) 可以无界续用。从 $n=0$ 起反复取首次出口，若到指标 $N$ 已完成 $k$ 次，则 $M_N\le(1+\eta)A(1)[2^p(1+\eta)]^k$。由 (B5) 得 $k\ge c_\eta\sqrt{\log N\,\log\log N}-C_\eta$。这是已知峰高换算出的真实相对收益次数，其等待上界仍随入口峰高增长。[前缀峰原稿](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [同题的二幂取整及前缀版本 (CB9)](../20261208-fast-decaying-interaction/clean-bulk-bound.md)
+事实上把第一式中的绝对上界 $N=\lceil\exp(C_0h^2/\log(2+h))\rceil$ 代入 (B5)，下界严格超过 $\log[2+(1+\eta)A(R)]$。这也迫使 $N>n$。第二式的上界来自第一次越线前的值及 $g$ 单调。出口是同一种二幂记录，因而 (B6) 可以无界续用。从 $n=0$ 起反复取首次出口，若到指标 $N$ 已完成 $k$ 次，则 $M_N\le(1+\eta)A(1)[2^p(1+\eta)]^k$。由 (B5) 得 $k\ge c_\eta\sqrt{\log N\,\log\log N}-C_\eta$。这是已知峰高换算出的真实相对收益次数，其等待上界仍随入口峰高增长。[前缀峰原稿](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [同题的二幂取整及前缀版本 (CB9)](../20261208-fast-decaying-interaction/clean-bulk-bound.md)
 
 如果把窗口压到一次倍尺，仍能给无界的指定类型入口证明一个趋零的正下界。令 $\phi(n)=\sqrt{\log n\,\log\log n}$。由 (B5)，存在 $c_1>0$ 使无穷多个 $n$ 满足 $\log M_{n+1}-\log M_n\ge c_1[\phi(n+1)-\phi(n)]$，否则逐项相加会违反 (B5)。在每个这样的 $n$，$2^{n+1}$ 是新的严格记录，且
 

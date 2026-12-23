@@ -37,7 +37,7 @@
 \[
                    E_{\rm 红}W(S)\le C |H| h_R\mathcal B^2 .           \tag{3}
 \]
-给红流补一份同图真空，扩大源分量。对三个标站 \(v,x,y\) 的访问链，两枚原窗端腿各至多 \(Ch_R\)，除以 \(V\) 后留下 \(Ch_R\)。中间是三种二边链的和，重复标照常计入。将各项乘 \(G_H(v,x)G_H(v,y)\) 求和。以 \(v\) 为链中点的项直接至多 \(|H|\mathcal B^2\)。以 \(x\) 或 \(y\) 为中点时，用 \(\sum_z G_H(v,z)G_H(x,z)\le\mathcal B\) 得相同上盖。宿主的统一幂包络给所写的 \(\mathcal B\)。除以 \(q\) 再用 Markov 不等式，条件于 \(B\) 有 \(W(S)\le R^{3/2+\xi}\) 的概率趋一。[有限铁磁图的带源访问链 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [弱缝宿主的统一幂包络](native-root-range.md)
+给红流补一份同图真空，扩大源分量。对三个标站 \(v,x,y\) 的访问链，两枚原窗端腿各至多 \(Ch_R\)，除以 \(V\) 后留下 \(Ch_R\)。中间是三种二边链的和，重复标照常计入。将各项乘 \(G_H(v,x)G_H(v,y)\) 求和。以 \(v\) 为链中点的项直接至多 \(|H|\mathcal B^2\)。以 \(x\) 或 \(y\) 为中点时，用 \(\sum_z G_H(v,z)G_H(x,z)\le\mathcal B\) 得相同上盖。宿主的统一幂包络给所写的 \(\mathcal B\)。除以 \(q\) 再用 Markov 不等式，条件于 \(B\) 有 \(W(S)\le R^{3/2+\xi}\) 的概率趋一。[有限铁磁图的带源访问链 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [弱缝宿主的统一幂包络](native-root-range.md)
 
 最后，在首断条件下，每个窗舍掉的总质量依概率趋零。对单个测试点，原根打中它的 \(R^\theta\) 邻域的上盖来自近红端概率 \(O((R^\theta/R)^3)\)、两端皆远时的 \(C_\varepsilon h_R(R^\theta)^{3/2+\varepsilon}\)，以及弱缝的实际用缝概率 \(R^{-\eta+o(1)}\)。取 \(\varepsilon\) 足够小，按窗积分、除以 \(q\) 即可。这个估计使用原磁红根和同一次 \(B\)。[远端估计 (4) 的证明](native-root-overlap.md#两个磁端都可以留在红根的远处)
 

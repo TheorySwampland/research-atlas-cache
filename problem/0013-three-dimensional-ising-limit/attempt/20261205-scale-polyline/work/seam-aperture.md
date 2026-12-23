@@ -11,9 +11,9 @@
 
 ## 局部冷却在物理子图上一致
 
-在 \(p_*=3/2\) 分支，原格齐次冷侧在 \(\beta'=\beta_c e^{-v}\) 的锐长度满足 \(\ell(\beta')=v^{-2/3+o(1)}\)，\(v\downarrow0\)。这里只需要上界。临界全格又有 \(q(t)=t^{-3/2+o(1)}\)、\(h_L=L^{-3/2+o(1)}\)。这些是任意充分大实尺度上的仓内输入；没有要求子图具有同一热指数。[冷侧锐长度](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/ghost-crossover-scale.md) · [轴二点双边幂包络](seam-root-defect.md#无限原格同列间隙的多项式下盖)
+在 \(p_*=3/2\) 分支，原格齐次冷侧在 \(\beta'=\beta_c e^{-v}\) 的锐长度满足 \(\ell(\beta')=v^{-2/3+o(1)}\)，\(v\downarrow0\)。这里只需要上界。临界全格又有 \(q(t)=t^{-3/2+o(1)}\)、\(h_L=L^{-3/2+o(1)}\)。这些是任意充分大实尺度上的仓内输入；没有要求子图具有同一热指数。[冷侧锐长度](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/ghost-crossover-scale.md) · [轴二点双边幂包络](seam-root-defect.md#无限原格同列间隙的多项式下盖)
 
-固定 \(x\in B\)。若 \(x\in P\) 而 \(|P\cap(x+Q_{2r})|<k\)，只把 \(x+Q_{2r}\) 的内键乘 \(e^{-v}\)。冻结整根所有站、根上的各色零键、奇键、正偶键及向外零边。在这一薄报告上，每色最多 \(6k\) 条原正键被调冷。每条的奇因子 \(\sinh J\) 或正偶因子 \(\cosh J-1\) 在调冷时的原值与新值之比至多 \(e^{C v}\)，对 \(0<J\le\beta_c\) 一致；零强度键两边都没有正整数。剩余归一因子为每色一份 \(\mathcal Z_{H-V(P)}/\mathcal Z_H\)，调冷后由 GKS 增加。故薄且到访 \(x\) 的原磁权至多为 \(e^{Cvk}\) 乘混温图一访磁权。用同图真空时需冻两色，只改常数。这里比较的是未归一磁权，未除以 \(G_H(f,g)\)。[原格局部降温 (4)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marginal-root-distribution.md#降温给实际访胞补足格点)
+固定 \(x\in B\)。若 \(x\in P\) 而 \(|P\cap(x+Q_{2r})|<k\)，只把 \(x+Q_{2r}\) 的内键乘 \(e^{-v}\)。冻结整根所有站、根上的各色零键、奇键、正偶键及向外零边。在这一薄报告上，每色最多 \(6k\) 条原正键被调冷。每条的奇因子 \(\sinh J\) 或正偶因子 \(\cosh J-1\) 在调冷时的原值与新值之比至多 \(e^{C v}\)，对 \(0<J\le\beta_c\) 一致；零强度键两边都没有正整数。剩余归一因子为每色一份 \(\mathcal Z_{H-V(P)}/\mathcal Z_H\)，调冷后由 GKS 增加。故薄且到访 \(x\) 的原磁权至多为 \(e^{Cvk}\) 乘混温图一访磁权。用同图真空时需冻两色，只改常数。这里比较的是未归一磁权，未除以 \(G_H(f,g)\)。[原格局部降温 (4)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marginal-root-distribution.md#降温给实际访胞补足格点)
 
 给混温图的本色根补同图真空作上盖；若已取完整根则一次换源是等式。一访权至多为 \((G_{\rm mix}f)(x)(G_{\rm mix}g)(x)\)。在每根磁腿上迭代 Simon–Lieb 出口公式。齐次 \(\beta'\) 的确定见证集直径至多 \(C(1+\ell(\beta'))\)，出口行和小于 \(1/2\)。在上述冷盒内逐次平移见证集。截在自由宿主的见证集可以把宿主外边视作零边，两点与出口传输经 GKS 都以齐次见证上盖。每项先走 \(\lfloor c'r/(1+\ell(\beta'))\rfloor\) 步，各项的终站仍在 \(x+Q_{2r}\)，距原窗至少 \(cL/2\)。末段 \(G_{\rm mix}(z,f)\le C_c h_L\)，另一个窗同理；由 MMS，\(q(cL/2)\le C_ch_L\) 可在 \(Q_L\) 的固定比例小盒求和直接得到，而 \(H\le I\)。故
 \[

@@ -476,7 +476,7 @@
 
 ## 2026-12-13 03:14 UTC
 
-* 回到精确临界格，研究一片键翻号的边界。旧仓[有号能量积](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)使两个二元图样各收为两站后，可对配平行列所得的两枚偶量控制协方差。得[有号偶图样比较](signed-even.md)，任意细管改键影响为 $O(h^{2\alpha-1})$。
+* 回到精确临界格，研究一片键翻号的边界。旧仓[有号能量积](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)使两个二元图样各收为两站后，可对配平行列所得的两枚偶量控制协方差。得[有号偶图样比较](signed-even.md)，任意细管改键影响为 $O(h^{2\alpha-1})$。
 * [周长律](line-cost.md)用真实升温的质量和局域单键振荡，距线 $r$ 处温度积分至多 $Cr^{-3}$。固定形状直角圈的[直线主项](line-tension.md)只余对数。未假定共形或纯幂，保留热窗等前提。接着检查由原磁切线读出带翻号的磁场。
 
 ## 2026-12-13 03:22 UTC

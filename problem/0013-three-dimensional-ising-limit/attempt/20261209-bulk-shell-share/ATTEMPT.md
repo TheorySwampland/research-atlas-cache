@@ -1,6 +1,6 @@
 # 调节体相作用后的最外壳
 
-* **目标**　在三维最近邻零场 Ising 精确临界无限自由态中，记 $Q_r=[-r,r]^3\cap\mathbb Z^3$，$B_r=\sum_{x\in Q_r}\langle\sigma_0\sigma_x\rangle^2$。寻找无界半径列使 $(B_{2R}-B_R)/B_{2R}$ 有固定正下界。仓内反泡图估计可把这个下界送入同一磁窗的四阶累积量。[原反泡图下界 (2) 及其壳推论](../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+* **目标**　在三维最近邻零场 Ising 精确临界无限自由态中，记 $Q_r=[-r,r]^3\cap\mathbb Z^3$，$B_r=\sum_{x\in Q_r}\langle\sigma_0\sigma_x\rangle^2$。寻找无界半径列使 $(B_{2R}-B_R)/B_{2R}$ 有固定正下界。仓内反泡图估计可把这个下界送入同一磁窗的四阶累积量。[原反泡图下界 (2) 及其壳推论](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 * **路线**　首轮在自由盒内加单质量尾并调至体相阈值。本轮保留两个子盒内全部临界键，先独立抽自由 FK 簇，再沿整张面对所有接触束按实际重数开缝，读两枚深窗之间的原站数。
 * **状态**　已在无界半径列得到独立接合的远窗质量 $T_R\gtrsim\sqrt R/[\sqrt{B_R}(\log R)^2]$，也已把首步生成的分区和原磁源传入第三盒。尚未在一般情形达到 $R^{3/2}\sqrt{B_R}$，原外壳的正常数份额仍开放。[远窗下界 (F8)–(F13)](face-window.md) · [两次实际接合 (F25)–(F30)](face-step.md)
 * **一句话结论**　独立接合在全高斯反设下保住原内泡的 $1-o(1)$，而要靠中继比直接束多挣一个固定幂，主贡献必须来自两端簇的整张面迹相隔至少 $c\log R$ 的样本。[内泡与全中继](face.md) · [面迹间距与长程面核 (F16)–(F16a)](face-contact.md)

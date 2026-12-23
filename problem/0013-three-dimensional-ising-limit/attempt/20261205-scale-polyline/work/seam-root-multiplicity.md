@@ -6,7 +6,7 @@
 \]
 只统计四窗之间预先指定的区域内的 \(x\) 也可以。这里所数的一端必须在红色本色根上。[位移证明的两个有源根](seam-shifted-height.md)
 
-此前对同一标量窗抽两条本色根，已证明未相交报告的全部近距站对有指数矩，并给出了附近位移漏开的界。这里把这笔费用放入旧位移定理实际使用的“一本色、一完整”根律，保留四个固定分离窗；后面的盒数上界另由两根的一访直接推出。[以往两条本色根的指数矩 (1c)–(1d)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md)
+此前对同一标量窗抽两条本色根，已证明未相交报告的全部近距站对有指数矩，并给出了附近位移漏开的界。这里把这笔费用放入旧位移定理实际使用的“一本色、一完整”根律，保留四个固定分离窗；后面的盒数上界另由两根的一访直接推出。[以往两条本色根的指数矩 (1c)–(1d)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md)
 
 存在仅依赖临界键强的 \(a,C>0\)，使有限自由立方盒上、以及固定端窗后取自由耗尽的无限格上均有
 \[
@@ -42,7 +42,7 @@
 \]
 上界使用 \(B\ge1\) 的非交报告至少支付 \(\cosh^2\beta-\cosh\beta\)。这个模型给每条跨色近邻接触一项可调强度 \(\lambda\)，在同一份报告上把没有触发的权重连乘。它包括两条源路在空间上靠近而没有共享站的构形。对整个格作空间分块，块内存两色占据和各面尚未结算的端站，父块再按两侧实际占据结算新接触，\(B\) 逐层相加。式 (3) 证明这种模型的固定读数可传回原四窗。这里的分块是接触势的精确求和。改变 Ising 自旋作用并把新作用交给下一层时，另用[两份活图的保权改键](seam-root-contact.md#固定一个尺度报告后怎样用改键分支计算桥的总权)。
 
-这份指数估计描述本色根对独立增广根。若改为两端都加独立真空，改变两根测度的配分比次数也随之改变，其接通率可以较原值多出一项。这一对照在以往的两孔公式中已有精确表达。对于对称的正四面体原窗，旧三配对定理还保证，同一通道中两条本色奇根直接相遇至少占原全连的三分之二。因而固定份额也可以完全从本色根的直接相遇寻找。[双端增广密度](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/augmentation-interaction.md) · [正四面体的本色三配对比较](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/tetrahedron-contact.md)
+这份指数估计描述本色根对独立增广根。若改为两端都加独立真空，改变两根测度的配分比次数也随之改变，其接通率可以较原值多出一项。这一对照在以往的两孔公式中已有精确表达。对于对称的正四面体原窗，旧三配对定理还保证，同一通道中两条本色奇根直接相遇至少占原全连的三分之二。因而固定份额也可以完全从本色根的直接相遇寻找。[双端增广密度](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/augmentation-interaction.md) · [正四面体的本色三配对比较](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/tetrahedron-contact.md)
 
 ## 按空间分开的小盒逐笔付费，够不够
 

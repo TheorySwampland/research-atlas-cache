@@ -110,7 +110,7 @@
  E\left(\sum_{w\in K_0\cap Q_T}G(x,w)\right)^j
  \ \le\ C_j h_L\chi_{CT} B_{CT}^{j-1}.
 \]
-将 \(j\) 个访问沿磁根按有序访问链展开。两条外腿卷窗后除以磁归一只剩 \(C h_L\)，逐项从链尾向前求和。每个带权内腿的行和 \(\sum_{w\in Q_T}G(v,w)G(x,w)\le B_{CT}\)，最后单腿和至多 \(\chi_{CT}\)。重复访问的标签同样允许。对所有 \(O(T^3)\) 个锚并界，\(\chi_{CT}\le T^{3/2+o(1)},\ B_{CT}=T^{o(1)}\)，故每个 \(\gamma>0\) 可选足够大的固定 \(j\)，使两根在全部锚的势都至多 \(L^\gamma\)，仅损 \(O_{\gamma,K}(L^{-K})\) 的普通概率。此论证无需预定首次真命中的物理位置。[完整根的全阶访问链 (2)](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [原窗中的局部势](../../20261205-four-source-bubble/matching-supply.md#单根的局部点数和势)
+将 \(j\) 个访问沿磁根按有序访问链展开。两条外腿卷窗后除以磁归一只剩 \(C h_L\)，逐项从链尾向前求和。每个带权内腿的行和 \(\sum_{w\in Q_T}G(v,w)G(x,w)\le B_{CT}\)，最后单腿和至多 \(\chi_{CT}\)。重复访问的标签同样允许。对所有 \(O(T^3)\) 个锚并界，\(\chi_{CT}\le T^{3/2+o(1)},\ B_{CT}=T^{o(1)}\)，故每个 \(\gamma>0\) 可选足够大的固定 \(j\)，使两根在全部锚的势都至多 \(L^\gamma\)，仅损 \(O_{\gamma,K}(L^{-K})\) 的普通概率。此论证无需预定首次真命中的物理位置。[完整根的全阶访问链 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问) · [原窗中的局部势](../../20261205-four-source-bubble/matching-supply.md#单根的局部点数和势)
 
 对任意 \(zw\in A\cup B\)，\(|x-z|,|w-y|\) 中至少一个为 \((|x-y|-1)/2\) 或更大。凭统一幂包络，对应较远磁腿除以 \(G(x,y)\) 至多 \(L^{o(1)}\)，剩余短腿由上述两根势求和。对换向项同理，每站最多六条边，故 \(U\le L^{\gamma+o(1)}\) 对选择的所有路组同时成立。代回 (4a)，先选 \(\eta\) 再选 \(\gamma\) 使 \(3\eta+2\gamma/\theta<\epsilon\)，给出 (4b)。位移定理若仅供应一处这样的近隙，其份额还须乘这个衰减幂。本估计度量的是原配分缺口，固定正下界仍需许多可同时收费的路径或更强的总协方差。
 

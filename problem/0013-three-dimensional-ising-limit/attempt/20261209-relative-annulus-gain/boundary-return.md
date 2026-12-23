@@ -48,7 +48,7 @@ $$
 
 固定足够小的 $a>0$ 并取 $h=\lfloor a\theta R\rfloor$，于是 $\int|\widehat w|^2v\,d\pi\ge\theta g(R)/2$。Cauchy–Schwarz 和 $|\widehat w|^4\le|\widehat w|^2$ 给出 (3)，因为 $(1+h)/R\ge a\theta$。$h=0$ 对应一枚面自旋，同一估计成立。[MMS 比较，命题 5.1](https://arxiv.org/html/1912.07973v4#S5.SS1)
 
-若另用仓内的磁谱支撑估计 $-\log t\ge c|k|_\infty$，(3) 可提高到 $c\theta^2/[1+\log(1/\theta)]^{3/2}$（$\theta>0$）。确实，在 $|k|_\infty>B/R$ 上有 $\int v\,d\pi\le\int m_2\,d\pi\le e^{-cB}g(R)$，此处两积分均限在该集合。对补集取半宽 $\lfloor c_0 R/B\rfloor$ 的上述窗，$c_0$ 足够小使 $|\widehat w|\ge1/2$。其谱质量至多 $CB^{3/2}g(R)$，窗半宽为零时这个上界同样成立。取 $B=C_0[1+\log(1/\theta)]$ 并在补集用 Cauchy–Schwarz 即得。该加强额外依赖两种晶格对角反射。[原磁谱的横向动量下界 (1)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/lattice-magnetic-cone.md)
+若另用仓内的磁谱支撑估计 $-\log t\ge c|k|_\infty$，(3) 可提高到 $c\theta^2/[1+\log(1/\theta)]^{3/2}$（$\theta>0$）。确实，在 $|k|_\infty>B/R$ 上有 $\int v\,d\pi\le\int m_2\,d\pi\le e^{-cB}g(R)$，此处两积分均限在该集合。对补集取半宽 $\lfloor c_0 R/B\rfloor$ 的上述窗，$c_0$ 足够小使 $|\widehat w|\ge1/2$。其谱质量至多 $CB^{3/2}g(R)$，窗半宽为零时这个上界同样成立。取 $B=C_0[1+\log(1/\theta)]$ 并在补集用 Cauchy–Schwarz 即得。该加强额外依赖两种晶格对角反射。[原磁谱的横向动量下界 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/lattice-magnetic-cone.md)
 
 ## 在指定动量带回收
 
@@ -60,7 +60,7 @@ $$
 \tag{4}
 $$
 
-这一节接用两篇仓内研究稿。其一给 $g(R)\asymp\chi_R/R^3$、$J_R\le C\chi_R/R$、$\chi_s/\chi_R\le C(s/R)^{1+\epsilon}$（$s\le R$）及 $\chi_R\ge c R^{3/2}$，其中 $\chi_R=\sum_{\|y\|_\infty\le R}G(y)$、$J_R=\sum_{0\le n\le R}(1+n)g(n)$，$\epsilon>0$ 固定。其二给有限正测度 $\rho(dm)$（原稿谱参数取平方根后的像），$H(s)=\int e^{-sm}\rho(dm)$，及径向核 $K(y)=H(|y|_2)/(4\pi|y|_2)$，误差 $G-K$ 和它的一阶格差分分别为 $O(|y|_2^{-2})$ 与 $O(|y|_2^{-3})$。式 (4) 继承这两份原稿的证明状态。[平面删键与全尺度比较 (1)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md) · [原格 Yukawa 展开与差分 (1)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md)
+这一节接用两篇仓内研究稿。其一给 $g(R)\asymp\chi_R/R^3$、$J_R\le C\chi_R/R$、$\chi_s/\chi_R\le C(s/R)^{1+\epsilon}$（$s\le R$）及 $\chi_R\ge c R^{3/2}$，其中 $\chi_R=\sum_{\|y\|_\infty\le R}G(y)$、$J_R=\sum_{0\le n\le R}(1+n)g(n)$，$\epsilon>0$ 固定。其二给有限正测度 $\rho(dm)$（原稿谱参数取平方根后的像），$H(s)=\int e^{-sm}\rho(dm)$，及径向核 $K(y)=H(|y|_2)/(4\pi|y|_2)$，误差 $G-K$ 和它的一阶格差分分别为 $O(|y|_2^{-2})$ 与 $O(|y|_2^{-3})$。式 (4) 继承这两份原稿的证明状态。[平面删键与全尺度比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-source-flow/work/separator-scale-rigidity.md) · [原格 Yukawa 展开与差分 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-uniqueness-scale-path/work/pointwise-difference.md)
 
 给质量 $m$ 加权 $e^{-Rm}\rho(dm)/H(R)$，记 $y=Rm$ 的概率律为 $\alpha_R$。有 $E e^{-y}=2D(R)+O(R^{-1/2})\le 2b+o(1)$，且 $E e^{y/2}=H(R/2)/H(R)\le C$。后一界来自 $\chi_{\lfloor R/2\rfloor}\le\chi_R$、$g(R)\asymp\chi_R/R^3$ 和 $H$ 的单调性。故可固定 $0<a<B$，使 $[a,B]$ 的 $\alpha_R$ 质量有正下界。另一端，对每个先固定的整数 $s\ge2$，全尺度比较给 $E e^{-(s-1)y}=H(sR)/H(R)\ge c s^{-1+\epsilon}$ 于充分大 $R$，系数 $c$ 独立于 $s$。固定大 $s$ 使 $e^{-(s-1)a/2}$ 小于该下界的一半，便得到 $[0,a/2]$ 也有固定正质量。各常数可依赖 $b$。
 

@@ -35,7 +35,7 @@ M\le C\big\{m+(1+P)\,[1+\log(1+K)+\log(1+P)]\big\}.
 \tag{4}
 \]
 
-The earlier [reciprocal bound](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/reciprocal-bound.md) used \(B\ge0\), which in particular implies \(P\le C_\kappa\). Its contact argument needs positivity only on the contact set, where it holds automatically. The required exponential tail follows here from a complex-line mean estimate.
+The earlier [reciprocal bound](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/reciprocal-bound.md) used \(B\ge0\), which in particular implies \(P\le C_\kappa\). Its contact argument needs positivity only on the contact set, where it holds automatically. The required exponential tail follows here from a complex-line mean estimate.
 
 For any fixed \(0<\beta<1\), set \(s=\|\sigma\|_{C^\beta}\), \(L=\max(s,\sqrt{s})\). For \(\sigma\ne0\), there is a standard branch at mean \(N=\langle v\rangle\ge C_0 L\). Every other solution at that mean satisfies
 
@@ -119,7 +119,7 @@ by expanding \((A-\delta\eta)\wedge B\). Hence \(\det_{\mathbb C}(U_{i\bar j})\l
 
 ## Dependence of the sliding threshold on the source
 
-This step quantifies the [sliding argument](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/sourced-scalar.md). For \(s>0\) let \(T=\sigma/s\), \(\rho=s/N,\ \tau=s/N^2\). Look for a standard solution \(V_N=N+s u\) with \(\langle u\rangle=0\). Write \(G_\rho(u)=\rho^{-1}\log(1+\rho u)\), extended by \(G_0(u)=u\). Its equation divided by \(s\) is
+This step quantifies the [sliding argument](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/sourced-scalar.md). For \(s>0\) let \(T=\sigma/s\), \(\rho=s/N,\ \tau=s/N^2\). Look for a standard solution \(V_N=N+s u\) with \(\langle u\rangle=0\). Write \(G_\rho(u)=\rho^{-1}\log(1+\rho u)\), extended by \(G_0(u)=u\). Its equation divided by \(s\) is
 
 \[
 Du\wedge\kappa+2\tau(DG_\rho(u))^2=T\,dV.
@@ -154,7 +154,7 @@ The left hand side is bounded below by a positive constant on this range, provin
 
 The constants are uniform over smoothly compact families of positive Kähler metrics on the same complex surface, by the coordinate comparisons and uniform Poisson estimates in the proof.
 
-For an elliptic-translation-invariant solution on \(S\times C\) with \(S\) a K3 surface, let \(\omega=a\kappa+c_0E_C\) be the [invariant reduction](../../../../../../Topic/heterotic-hull-strominger/research/hull-strominger-global-uniqueness/work/elliptic-k3.md), with \(\kappa^2=\kappa_0^2\). Use \(v=a/\alpha'\), so \(w=\alpha'/a\) and \(\sigma=|R_\kappa|^2-|F_{h_\kappa}|^2\). Suppose \(\kappa\) ranges in a smoothly compact family, \(s=\|\sigma\|_{C^\beta}\le s_*\) and \(P\le P_*\), where
+For an elliptic-translation-invariant solution on \(S\times C\) with \(S\) a K3 surface, let \(\omega=a\kappa+c_0E_C\) be the [invariant reduction](https://github.com/TheorySwampland/heterotic-hull-strominger/blob/main/research/hull-strominger-global-uniqueness/work/elliptic-k3.md), with \(\kappa^2=\kappa_0^2\). Use \(v=a/\alpha'\), so \(w=\alpha'/a\) and \(\sigma=|R_\kappa|^2-|F_{h_\kappa}|^2\). Suppose \(\kappa\) ranges in a smoothly compact family, \(s=\|\sigma\|_{C^\beta}\le s_*\) and \(P\le P_*\), where
 
 \[
 (1+P_*)\max(s_*,\sqrt{s_*})<c_0'

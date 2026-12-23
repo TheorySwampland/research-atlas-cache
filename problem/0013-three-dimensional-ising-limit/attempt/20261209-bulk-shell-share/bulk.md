@@ -19,7 +19,7 @@ $$
                                                                     \tag{2}
 $$
 
-高斯积分给 (1)，对角项是常数。$K_D$ 有非负游走展开，出盒即杀，逐元小于等于全格核 $K_\infty$，行和至多一。任意两枚相异盒内自旋都有直接正尾键。体相在两源之间也受到调节。此处让 $m$ 随 $R$ 取值，游走每步的总权 $6/(6+m^2)$ 可趋于一，以固定正指数加权每步的旧范数没有一致界。[有限辅助盒与反射正性 RP7–RP13、§3](../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md)
+高斯积分给 (1)，对角项是常数。$K_D$ 有非负游走展开，出盒即杀，逐元小于等于全格核 $K_\infty$，行和至多一。任意两枚相异盒内自旋都有直接正尾键。体相在两源之间也受到调节。此处让 $m$ 随 $R$ 取值，游走每步的总权 $6/(6+m^2)$ 可趋于一，以固定正指数加权每步的旧范数没有一致界。[有限辅助盒与反射正性 RP7–RP13、§3](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/reflection-positive-pair-family.md)
 
 主试验先选 $\lambda>0,m>0$，在无限格的射线 $(\kappa,a)=(b,b\lambda)$ 上定义 $b_*(\lambda,m)$ 为零场自由态全空间磁化率发散的下确界。主端点取 $\kappa=b_*$，亦可取高温侧 $\kappa=b_*-\delta>0$，其中 $\delta\ge0$ 是温标偏差。相对原临界最近邻键的实际减量为 $d=\beta_c-b_*+\delta$。设 $\chi_{\rm nn}(s)$ 为最近邻在逆温 $s<\beta_c$ 的无限磁化率。有独立于待估壳的区间
 

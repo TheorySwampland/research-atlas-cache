@@ -11,7 +11,7 @@
  \le \chi_L:=\sum_{\|z\|_\infty\le L}G_\infty(0,z).
  \tag{1}
 \]
-按仓内反泡图推导，若所有方差归一场子列都高斯，则 \(B_L=\sum_{\|z\|_\infty\le L}G_\infty(0,z)^2=L^{o(1)}\)。Cauchy–Schwarz 给 \(\chi_L\le(2L+1)^{3/2}\sqrt{B_L}\)。因此沿一列盒长证明 \(S_{m,L}\ge cL^{3/2+\epsilon}\)，任何固定 \(\epsilon>0\)，即得非高斯子列。这里用的是无限格固定光滑窗的反泡图结论。筛出的有限图只承担式 (1) 的下界。[Edwards–Sokal 同簇公式](https://www.unige.ch/~duminil/publi/parafermion.pdf#page=182) · [原格反泡图与子列推论](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
+按仓内反泡图推导，若所有方差归一场子列都高斯，则 \(B_L=\sum_{\|z\|_\infty\le L}G_\infty(0,z)^2=L^{o(1)}\)。Cauchy–Schwarz 给 \(\chi_L\le(2L+1)^{3/2}\sqrt{B_L}\)。因此沿一列盒长证明 \(S_{m,L}\ge cL^{3/2+\epsilon}\)，任何固定 \(\epsilon>0\)，即得非高斯子列。这里用的是无限格固定光滑窗的反泡图结论。筛出的有限图只承担式 (1) 的下界。[Edwards–Sokal 同簇公式](https://www.unige.ch/~duminil/publi/parafermion.pdf#page=182) · [原格反泡图与子列推论](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md)
 
 对父盒 \(P\)，令 \(a_A=|A|\) 为子簇大小，记 \(A\sim_P B\) 表示接合后在同一父簇。定义
 \[

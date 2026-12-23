@@ -18,7 +18,7 @@
 在无限格目标上，若这种真实可回传的二点下界沿无界半径比 \(R^{-3/2}\) 强一个固定幂，即可接旧严格幂分支。用倍径判据时，应比较远端的下界与同宿主原近端的二点或其上界。两个下界相除不能证明原比值的下界。周期格的有限读数还需要回到无限宿主。
 
 这些结论把近似重整化分成两项实际工作。真实接合给同一路径的误差比较。逐色接线让前一轮产生的新等式进入下一轮可算的单色模型。单独的统一调强定理允许更换处理次序，靠它一个结论还不能说明改变细层有助于粗层。块奇偶比较把弱耦合和已有局部接触估计传给后层，但未说明去掉多少磁路记忆才换得尺度无关的余量。[受控近似重整化](../../../../../../research-discussion/topic/approximate-renormalization/README.md) · [三维 Ising 案例](../../../../../../research-discussion/topic/approximate-renormalization/archive/case-critical-ising-non-gaussianity.v1-1.zh.md) · [原模型的相邻插入估计](seam-surface-dose.md)
-取四副本 Hadamard 振幅 \(r\)。在每个活跃的站、色坐标各给独立基向量。在角态站集合 \(J\) 中记 \(\gamma_z=\sum_{i=1}^4 e_{z,i}\)。全物理空间把每个 \(\gamma_z\) 认作零。在没有作这些认同的空间，色边列仍为 \(b_{uv,i}=e_{u,i}+e_{v,i}\)。其秩律恰是给定同一 \(r\) 的四个独立单色 \(q=2\) FK 模型。各自保留全部空间边和环。原窗读数 \(X_*(S)\) 可按原完整商计算，用和原模型相同的窗及方差单位。它随开边增加。[原四色源公式](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/four-color-charge.md) · [共同偶源与四个单色律](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/common-negative-site-palm.md#保留全部色边的共同偶源)
+取四副本 Hadamard 振幅 \(r\)。在每个活跃的站、色坐标各给独立基向量。在角态站集合 \(J\) 中记 \(\gamma_z=\sum_{i=1}^4 e_{z,i}\)。全物理空间把每个 \(\gamma_z\) 认作零。在没有作这些认同的空间，色边列仍为 \(b_{uv,i}=e_{u,i}+e_{v,i}\)。其秩律恰是给定同一 \(r\) 的四个独立单色 \(q=2\) FK 模型。各自保留全部空间边和环。原窗读数 \(X_*(S)\) 可按原完整商计算，用和原模型相同的窗及方差单位。它随开边增加。[原四色源公式](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/four-color-charge.md) · [共同偶源与四个单色律](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/common-negative-site-palm.md#保留全部色边的共同偶源)
 
 ## 整个单色 FK 模型可以统一升强
 

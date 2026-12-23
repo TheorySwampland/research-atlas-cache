@@ -24,7 +24,7 @@
  K_H(F,F,F,G)\le 6 b\,y_1(F)^{-2}
                      \le \sqrt3\, b\sqrt{D_H(F)} .                  \tag{2}
 \]
-确实，混合磁化 \(E_H[G e^{tF}]/E_H e^{tF}\) 可写作 \(\int 2t/(\alpha^2+t^2)\,d\rho(\alpha)\)，\(\rho\) 非负，支撑在分母实际零点的高度。一次与三次导数给 \(b=\int2\alpha^{-2}d\rho\)、\(K_H(F,F,F,G)=\int12\alpha^{-4}d\rho\)。再用纯源 \(D_H(F)=12\sum_\ell y_\ell(F)^{-4}\)。无传输的 \(b=0\) 时两项同为零。[混合正谱及其极点，式 MR11–MR13](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)
+确实，混合磁化 \(E_H[G e^{tF}]/E_H e^{tF}\) 可写作 \(\int 2t/(\alpha^2+t^2)\,d\rho(\alpha)\)，\(\rho\) 非负，支撑在分母实际零点的高度。一次与三次导数给 \(b=\int2\alpha^{-2}d\rho\)、\(K_H(F,F,F,G)=\int12\alpha^{-4}d\rho\)。再用纯源 \(D_H(F)=12\sum_\ell y_\ell(F)^{-4}\)。无传输的 \(b=0\) 时两项同为零。[混合正谱及其极点，式 MR11–MR13](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-4/work/mixed-source-response.md)
 
 ## 不随接合次数增加的方差账
 

@@ -60,7 +60,7 @@
  0\le w(F_L+eE_L)-w(F_L)
        \le C\big[e|E_L| A+(e|E_L| A)^2\big].                         \tag{3}
 \]
-这段计算针对原来的同一组四窗，无须高斯假设。[有限图的正耦合输运](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md) · [负连通四点的增键定理](https://arxiv.org/abs/2611.09151)
+这段计算针对原来的同一组四窗，无须高斯假设。[有限图的正耦合输运](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/positive-coupling-transport.md) · [负连通四点的增键定理](https://arxiv.org/abs/2611.09151)
 
 对角选时可再使 (2) 的常数低于 \(\log L\) 的一个小正幂。所以 \(e=(\log L)^{-6}\) 落入 (3) 的区间，费用至多 \(L^{-1/4+o(1)}\)。若原场所有子列均高斯，则 \(w(F_L)\to0\)。同一批实际原键上，首次达标 \(w\ge1\) 的强度 \(e_*(L)\)，沿发散的上述子列满足
 \[

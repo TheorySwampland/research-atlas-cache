@@ -21,7 +21,7 @@
  p(S,T)\ge c_\beta\min\left(1,\
         \frac{\sum_{u\in U,v\in V}G_C(u,v)^2}{H_U H_V}\right).       \tag{2}
 \]
-由本色双根比较，只须估一份 \(C\) 中的自由双真空。给 \(U,V\) 分别放常权 \(1/H_U,1/H_V\)，记命中率计数 \(X\) 为所有已接通端对的权之和，均值即 (2) 分式。在任意有限铁磁图，给两组端口的荷在本侧产生的二点势均至多一时，双真空四站圈上界给 \(E X^2\le C_0[(E X)^2+E X]\)。两对若由不同分量接通，揭去第一分量并用增域二点上界。若由同一分量接通，四站的三个圈中，交替红蓝的圈受 \((EX)^2\) 上盖。另外两个圈都含两条同侧腿，带荷的同侧二点矩阵算子范数至多一，故各受 \(EX\) 上盖。这一有限图证明可把两侧所有端口当成一组，不要求余图规则或不同接头独立。一次 Cauchy–Schwarz 即得 (2)。[带荷矩阵及四站圈的有限图证明](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md#同一粗胞内可同时使用的磁端口)
+由本色双根比较，只须估一份 \(C\) 中的自由双真空。给 \(U,V\) 分别放常权 \(1/H_U,1/H_V\)，记命中率计数 \(X\) 为所有已接通端对的权之和，均值即 (2) 分式。在任意有限铁磁图，给两组端口的荷在本侧产生的二点势均至多一时，双真空四站圈上界给 \(E X^2\le C_0[(E X)^2+E X]\)。两对若由不同分量接通，揭去第一分量并用增域二点上界。若由同一分量接通，四站的三个圈中，交替红蓝的圈受 \((EX)^2\) 上盖。另外两个圈都含两条同侧腿，带荷的同侧二点矩阵算子范数至多一，故各受 \(EX\) 上盖。这一有限图证明可把两侧所有端口当成一组，不要求余图规则或不同接头独立。一次 Cauchy–Schwarz 即得 (2)。[带荷矩阵及四站圈的有限图证明](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md#同一粗胞内可同时使用的磁端口)
 
 对某一共同小盒，在其固定倍扩大内收集 \(S_0\subset S,T_0\subset T\)。令 \(Q\) 为同心的更大自由盒，\(U_Q,V_Q\) 为 \(Q\) 中与 \(S\cap Q,T\cap Q\) 相邻的余图站。以下记 \(g_Q=\min_{s\in S_0,t\in T_0}G_Q(s,t)\)。把两次 Simon–Lieb 分割对所有 \(s,t\) 相加，得到
 \[
@@ -60,7 +60,7 @@
  \le \frac{\langle\sigma_a\sigma_b\sigma_c\sigma_d\rangle_D}
                {G_D(a,b)G_D(c,d)} .
 \]
-四源的内部分量和原两枚本色根逐单位相同，外部从两份各删一根的真空变成一份删两根的真空。右端在所选无限格尺度由 Lebowitz 和宏观分离端点的二点比较一致上盖。也可以先对原端窗积分再作比较。因 \(\Phi\ge h\log\cosh\beta_c\)，Markov 即得尾界。有限宿主先固定四窗尺度再作自由耗尽。[两本色根的配分换权](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md#两枚原本色根的直接相交与近接代价)
+四源的内部分量和原两枚本色根逐单位相同，外部从两份各删一根的真空变成一份删两根的真空。右端在所选无限格尺度由 Lebowitz 和宏观分离端点的二点比较一致上盖。也可以先对原端窗积分再作比较。因 \(\Phi\ge h\log\cosh\beta_c\)，Markov 即得尾界。有限宿主先固定四窗尺度再作自由耗尽。[两本色根的配分换权](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md#两枚原本色根的直接相交与近接代价)
 
 令 \(R=\lceil d^{1+\eta}\rceil=o(L)\)，取边长 \(C R\) 的 \(Q\)。原格轴二点在 \(3/2\) 分支上下均为 \(n^{-3/2+o(1)}\)。两站相距 \(O(d)\) 且离 \(Q\) 的面有 \(cR\) 时，六面反射损失至多 \(R^{-3/2+o(1)}\)，而全格两点至少 \(d^{-3/2-o(1)}\)。故 \(g_Q\ge d^{-3/2-o(1)}\)。[有限自由盒的六面镜像比较](interior-transfer.md#让四条磁腿留在同一个子盒) · [临界轴二点下界的输入](https://www.unige.ch/~duminil/publi/2024_lower_bound_Ising#page=5)
 

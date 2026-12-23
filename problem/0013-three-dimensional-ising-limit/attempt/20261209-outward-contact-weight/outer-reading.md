@@ -61,7 +61,7 @@ $$
  P(H_A,\ N_V\ge c m)\ \ge\ c''\left(\frac{m}{b}\right)^2 .        \tag{8}
 $$
 
-这里 $U$ 在全部实际内壳共同站中均匀选择。证明这一步额外接用同题的三站访问链。对一组 $(0y,\varnothing)$，三枚带标签站 $i,j,k$ 同被访问的概率上界，是从 $0$ 经这三站到 $y$ 的六种二点乘积之和乘 $C/g(0,y)$，允许标签重合。该输入用于 (8) 和下文 (10)。(5)–(7) 只用两访。[同题使用的有限图有标访问链](../20261205-scale-polyline/work/height-shell-repair.md) · [逐位置不等式及证明 (2)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
+这里 $U$ 在全部实际内壳共同站中均匀选择。证明这一步额外接用同题的三站访问链。对一组 $(0y,\varnothing)$，三枚带标签站 $i,j,k$ 同被访问的概率上界，是从 $0$ 经这三站到 $y$ 的六种二点乘积之和乘 $C/g(0,y)$，允许标签重合。该输入用于 (8) 和下文 (10)。(5)–(7) 只用两访。[同题使用的有限图有标访问链](../20261205-scale-polyline/work/height-shell-repair.md) · [逐位置不等式及证明 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md#每组带固定标签的访问)
 
 逐 $u\in A$，有
 

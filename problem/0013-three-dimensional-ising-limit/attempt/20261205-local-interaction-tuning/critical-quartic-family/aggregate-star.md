@@ -83,7 +83,7 @@
  \ \ge\ c D_{\rm f}(R,L)
 \]
 
-对充分大的 \(R\) 成立。首步由 CJN 的未归一负四阶增域单调性和正磁窗给出。为证第二步，在每个窗的正平台内放边长 \(r=\lfloor\epsilon R\rfloor\) 的小窗，先用未归一的格点总和。六面反射将此小窗从无限态到自由盒的方差损失上盖于 \(C r^6 q(c_a R)\)。其无限格方差至少为 \(c r^3\chi_r\)。由 MMS 和滑动尺度红外界，\(q(c_aR)\lesssim_a\chi_R/R^3\lesssim_a\chi_r/(Rr^2)\)。取固定足够小的 \(\epsilon\)，使相对损失 \(O_a(r/R)\) 小于一半。再用二点非负性及大窗方差上界 \(C R^3\chi_R\)，得到大窗自由盒方差占无限态的比例至少为 \(c_a\epsilon^5\)。每个磁窗用的常数归一在方差比中相消。[六面反射，QB6–QB10](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [滑动尺度红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3) · [CJN 定理 1](https://arxiv.org/html/2611.09151v1)
+对充分大的 \(R\) 成立。首步由 CJN 的未归一负四阶增域单调性和正磁窗给出。为证第二步，在每个窗的正平台内放边长 \(r=\lfloor\epsilon R\rfloor\) 的小窗，先用未归一的格点总和。六面反射将此小窗从无限态到自由盒的方差损失上盖于 \(C r^6 q(c_a R)\)。其无限格方差至少为 \(c r^3\chi_r\)。由 MMS 和滑动尺度红外界，\(q(c_aR)\lesssim_a\chi_R/R^3\lesssim_a\chi_r/(Rr^2)\)。取固定足够小的 \(\epsilon\)，使相对损失 \(O_a(r/R)\) 小于一半。再用二点非负性及大窗方差上界 \(C R^3\chi_R\)，得到大窗自由盒方差占无限态的比例至少为 \(c_a\epsilon^5\)。每个磁窗用的常数归一在方差比中相消。[六面反射，QB6–QB10](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-7/work/quartic-boundary-capture.md) · [滑动尺度红外界，定理 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3) · [CJN 定理 1](https://arxiv.org/html/2611.09151v1)
 
 因此，在固定外盒比例的无界尺度列上若能证明原自由盒 \(D_{\rm f}\) 有正下界，即可传给原无限格。有限组尺度的 Monte Carlo 估计、数值临界温度与统计区间尚未给出该无界尺度列。
 

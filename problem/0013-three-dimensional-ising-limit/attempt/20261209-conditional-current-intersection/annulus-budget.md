@@ -8,7 +8,7 @@ $$
  E e^{-Z}+P(Z\le a/2)\le C e^{-ca}.                                \tag{17}
 $$
 
-对任意 $a$，右边可改写为 $C\min\{1,M^{C}e^{-c a}\}$。这条形式记录历史振幅的费用。$a$ 与逐壳期望时钟 $t=\sum_{s=m+1}^{b}(B_s-B_{s-1})/B_s$ 的差有绝对常数上界。[原单环的 $O(1/t)+O(\xi)$ 下尾](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md)
+对任意 $a$，右边可改写为 $C\min\{1,M^{C}e^{-c a}\}$。这条形式记录历史振幅的费用。$a$ 与逐壳期望时钟 $t=\sum_{s=m+1}^{b}(B_s-B_{s-1})/B_s$ 的差有绝对常数上界。[原单环的 $O(1/t)+O(\xi)$ 下尾](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/bubble-weighted-intersection.md)
 
 ## 相邻两段与间隔收费
 
@@ -59,7 +59,7 @@ $$
  b=\lfloor X^{1/10000}\rfloor .
 $$
 
-原全尺度 $B_s\ge c\log(2+s)$ 及 $B_s\le CM^2\log(2+s)$ 给 $\log B_m=N/2+o(N)$、$\log B_b=N+o(N)$、$a=N/2+o(N)$。即使用 (7) 逐壳的较弱下盖 $B_s\ge cM^{-2}\log(2+s)$，在此反证列也够用。于是 $a\gg1+\log M$，$B_m\ge e^{N/2-o(N)}$。[旧尺度选择与精度预算](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/bubble-amplitude-budget.md)
+原全尺度 $B_s\ge c\log(2+s)$ 及 $B_s\le CM^2\log(2+s)$ 给 $\log B_m=N/2+o(N)$、$\log B_b=N+o(N)$、$a=N/2+o(N)$。即使用 (7) 逐壳的较弱下盖 $B_s\ge cM^{-2}\log(2+s)$，在此反证列也够用。于是 $a\gg1+\log M$，$B_m\ge e^{N/2-o(N)}$。[旧尺度选择与精度预算](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/bubble-amplitude-budget.md)
 
 如旧稿，取换源中心 $|u|\le X^{1/4}$，四个外端均在 $Q_{X^{1/8}}$，两两距离大于 $\lfloor R^{1/2}\rfloor$。每对外端至少一枚距 $u$ 不小于 $\lfloor R^{1/2}\rfloor/2$，相对 $u$ 的距离至多 $2X^{1/4}$。平移根后以它们作为 $x,z$，保留另外两条磁腿以供换回。此处的 $d=\lfloor R^{1/2}\rfloor/2$ 给 $\xi\le CM^2 b/d=o(1)$，全部旧靶、转换点、新环及远端均满足 (7)–(8) 的截止要求。所有常数对这些根与外端一致。
 
@@ -78,7 +78,7 @@ $$
        + C\sum_{|u|>X^{1/4}}\prod_iG(u-x_i).                       \tag{23}
 $$
 
-这一步使用确定靶的部分源单调性，条件矩 (12) 始终在两组源加真空的律下使用。[四源转移 (A.5)](https://arxiv.org/html/1912.07973v4#A1.SS1) · [原四点、均分与换源 CP19–CP21](../../../../../Topic/ising-model-cache/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/current-pressure.md)
+这一步使用确定靶的部分源单调性，条件矩 (12) 始终在两组源加真空的律下使用。[四源转移 (A.5)](https://arxiv.org/html/1912.07973v4#A1.SS1) · [原四点、均分与换源 CP19–CP21](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-conformal-limit-phase-2-session-2/work/current-pressure.md)
 
 旧多环证明在这枚 $R$ 上把单位源的四点误差上盖为
 
@@ -87,9 +87,9 @@ $$
              +e^{-cN}+\frac R{X^{1/4}}\right].
 $$
 
-三项分别来自近碰端点、(23) 的近根和远根。用于检测逆协方差的源截在 $Q_{X^{1/8}}$，再加 $O(U^C R/X^{1/8})$。$\log U=o(N)$ 使这些误差乘 $U$ 的任意预定固定幂都趋零。旧证明在同一列选出的归一化协方差有非仿射逆谱，给一个极限非零的固定配对。将这些误差放入其有限强度壳估计和对偶恒等式，同一配对须趋零。矛盾给出 (21)。这里接用指定研究稿的见证与清除论证，本结论继承这些输入的证明状态。[原多环的树图求和、截尾与矛盾](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [有限截止的误差 (5)–(6)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/local-bubble-jump.md)
+三项分别来自近碰端点、(23) 的近根和远根。用于检测逆协方差的源截在 $Q_{X^{1/8}}$，再加 $O(U^C R/X^{1/8})$。$\log U=o(N)$ 使这些误差乘 $U$ 的任意预定固定幂都趋零。旧证明在同一列选出的归一化协方差有非仿射逆谱，给一个极限非零的固定配对。将这些误差放入其有限强度壳估计和对偶恒等式，同一配对须趋零。矛盾给出 (21)。这里接用指定研究稿的见证与清除论证，本结论继承这些输入的证明状态。[原多环的树图求和、截尾与矛盾](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/marked-bubble-annulus.md) · [有限截止的误差 (5)–(6)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/local-bubble-jump.md)
 
-同题另有一个短的末步校验。固定非负紧支撑光滑窗，$d_R$ 表示其按真实方差平方归一的负四阶累积量。取 $R=\lfloor X^{1/128}\rfloor$。对 (23) 求和，近碰用极小配对，全部树图的归一化费用至多 $C\chi_R^2/R^3\le CM^2$，其中 $\chi_R=\sum_{v\in Q_R}G(v)$。得到 $d_R\le C[R^{-3/2}+M^2(e^{-cN}+R/X^{1/4})]$。同题逐宽磁窗下盖给 $d_R\ge c[1+\sum_{Q_R}((1+|v|)/R)^\eta G(v)^2]^{-C_\eta}$，固定 $0<\eta<1$。由 (18) 逐二幂壳乘几何权，方括号至多 $C_\eta M^2$。这也与 $\log M=o(N)$ 矛盾。这项校验另接用同题的逐宽四阶下界。[归一化树图求和](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/marginal-current-tree.md) · [指定宽度的原格磁窗下盖 (1)](../20261207-gap-audit/work/window-transfer.md)
+同题另有一个短的末步校验。固定非负紧支撑光滑窗，$d_R$ 表示其按真实方差平方归一的负四阶累积量。取 $R=\lfloor X^{1/128}\rfloor$。对 (23) 求和，近碰用极小配对，全部树图的归一化费用至多 $C\chi_R^2/R^3\le CM^2$，其中 $\chi_R=\sum_{v\in Q_R}G(v)$。得到 $d_R\le C[R^{-3/2}+M^2(e^{-cN}+R/X^{1/4})]$。同题逐宽磁窗下盖给 $d_R\ge c[1+\sum_{Q_R}((1+|v|)/R)^\eta G(v)^2]^{-C_\eta}$，固定 $0<\eta<1$。由 (18) 逐二幂壳乘几何权，方括号至多 $C_\eta M^2$。这也与 $\log M=o(N)$ 矛盾。这项校验另接用同题的逐宽四阶下界。[归一化树图求和](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/marginal-current-tree.md) · [指定宽度的原格磁窗下盖 (1)](../20261207-gap-audit/work/window-transfer.md)
 
 ## 增益的量词与下一轮
 

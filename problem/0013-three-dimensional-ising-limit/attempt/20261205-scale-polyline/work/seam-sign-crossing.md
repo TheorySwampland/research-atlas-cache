@@ -1,6 +1,6 @@
 # 四窗回传可放到一枚确实在远窗长大的原簇上
 
-三维临界原自由盒的四枚窗彼此相隔固定比例的 \(L\)，各以自身标准差归一，写 \(Z_i\)，单站系数至多 \(CL^{-3}/\sqrt{h_L}\)。用已有的共同记录使 \(g_{ij}=G_I(Z_i,Z_j)\asymp1\) 且原四窗负连通四点 \(K_I\ge c/\log L\)。同一列可以取固定 \(3/2<\gamma<2\)，所有 \(1\le r\le L\) 上有 \(G_I(x,y)\le C h_L(L/r)^\gamma\) 若 \(|x-y|\ge r\)。写 \(b(r)\) 为原盒半径 \(r\) 全正边界的中心磁化。已知 \(b(cL)\le L^{-3/4+o(1)}\)，\(h_L=L^{-3/2+o(1)}\)。以下几何率只在已知可用的自由盒列主张。[共同前缀记录及四源下界](seam-ordinary-bridge.md) · [自由盒内的磁腿](interior-transfer.md) · [全正边界上盖](../../../../../../Topic/ising-model-cache/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)
+三维临界原自由盒的四枚窗彼此相隔固定比例的 \(L\)，各以自身标准差归一，写 \(Z_i\)，单站系数至多 \(CL^{-3}/\sqrt{h_L}\)。用已有的共同记录使 \(g_{ij}=G_I(Z_i,Z_j)\asymp1\) 且原四窗负连通四点 \(K_I\ge c/\log L\)。同一列可以取固定 \(3/2<\gamma<2\)，所有 \(1\le r\le L\) 上有 \(G_I(x,y)\le C h_L(L/r)^\gamma\) 若 \(|x-y|\ge r\)。写 \(b(r)\) 为原盒半径 \(r\) 全正边界的中心磁化。已知 \(b(cL)\le L^{-3/4+o(1)}\)，\(h_L=L^{-3/2+o(1)}\)。以下几何率只在已知可用的自由盒列主张。[共同前缀记录及四源下界](seam-ordinary-bridge.md) · [自由盒内的磁腿](interior-transfer.md) · [全正边界上盖](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md)
 
 将两份独立原自旋按同异号分域，分别在正、负域抽耦合 \(2J\) 的 普通 FK-Ising 开边。以下称两域的这些簇为蓝簇，以区别于两份原 FK 图的并簇。记 \(w_i(C)\) 为 \(Z_i\) 的正站权落进 \(C\) 的总量。用正域给第一对原窗 \(i,j\) 取有源簇，继续用负域读互补的 \(k,l\)。给定所取蓝簇 \(C\) 的完整报告，负域二点（用原自旋的磁量单位）精确为 \(\mathcal G_{H_C}(Z_k,Z_l)/2\)。\(H_C\) 是删 \(C\) 后两层余图，在余站间补回所有朝向 \(C\) 的原键强度作为同站层间键。[同一份簇的物理回传](seam-sign-rung.md)
 

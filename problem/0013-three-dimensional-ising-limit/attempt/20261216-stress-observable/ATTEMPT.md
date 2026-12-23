@@ -60,5 +60,5 @@ $$
 [stress]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L174
 [measure]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L277
 [paper]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex
-[lattice]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Comparator/Lattice.lean
-[measurement]: ../../../../../Lean/three-dimensional-ising--lean/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean
+[lattice]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Lattice.lean
+[measurement]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean

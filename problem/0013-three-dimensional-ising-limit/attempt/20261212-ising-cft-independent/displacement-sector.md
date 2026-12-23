@@ -5,7 +5,7 @@ $$
         A_+=\sigma_a\sigma_b,\qquad A_-=\sigma_{\bar a}\sigma_{\bar b},
         \qquad V(z)=(A_+-A_-)/2=T_a S_b+S_a T_b .                             \tag{1}
 $$
-它正比于旧仓的[相反凸起之差 (2)–(3)](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-defect/work/vector-response.md)，此处直接用 (1) 的符号和单位。$V$ 全体翻号偶、$y$ 镜反射奇，折叠后是 $T,S$ **各奇**。没有采用旧稿中的连续位移认定。
+它正比于旧仓的[相反凸起之差 (2)–(3)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-defect/work/vector-response.md)，此处直接用 (1) 的符号和单位。$V$ 全体翻号偶、$y$ 镜反射奇，折叠后是 $T,S$ **各奇**。没有采用旧稿中的连续位移认定。
 
 在[半球面传递](fold-cone.md)中改取这一子空间，$p(r,l)$ 为半径 $r,l$ 两层的条件期望二次算子范数。本组位移稿中它专指缺陷的双奇通道，与原格热臂 $p_r$ 区分。固定有界的起始半径按一个足够大的常数层计，记 $p(l)=p(1,l)$。设 $\epsilon=2\alpha-1>0$，允许减小。则有统一 $C,\zeta,M>0$ 使
 $$
