@@ -101,7 +101,7 @@ $$
 对 $u,v$ 相减再除 $a_r$，因 $2\Delta>1$ 得 $\langle(T(0):H)\mathcal K_b G\rangle=0$。这些 $H$ 张成全部对称无迹矩阵。结合[相似变换律][scaling]，按 [v5 的避极点积分与壳延拓][extend] 即得维数三的初级变换和分离应力乘积的协变。此法不对展开余项求导。若仅走连续应力路线而没有磁对主项，则保留 v5 的径向证明。
 
 [mms]: ../../../../../research-release/manuscript/three-dimensional-ising/non-gaussian-qft/v3/en/paper.tex#L514-L534
-[cluster]: ../../../../../Lean/constructive-qft-comparator/QFTInfra/OsterwalderSchraderAxiom/ScalarField.lean#L74-L84
+[cluster]: ../../../../../Lean/constructive-qft-comparator/QFTInfra/Axiom/OsterwalderSchrader/ScalarField.lean#L74-L84
 [sharp]: ../20261212-ising-trace-ward/fixed.md#L94-L105
 [wick]: ../../../../../research-release/manuscript/three-dimensional-ising/non-gaussian-qft/v3/en/paper.tex#L133-L187
 [unit-v5]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L228-L245
@@ -130,11 +130,11 @@ $$
 [evidence]: ../../../../../research-task/task/research-swarm/ising/paper/stress-evidence.md#L1-L27
 [old]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/lean/ConstructiveQFT/Model/Ising3D/ScalingLimit/Challenge.lean#L35-L39
 [olddef]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/lean/ConstructiveQFT/Model/Ising3D/ScalingLimit/Foundation/ContinuumField.lean#L131-L142
-[new]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean#L14-L23
-[short]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean#L52-L58
-[other]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean#L39-L50
-[qft]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/Definition.lean#L178-L202
-[ng]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/Definition/NonGaussianField.lean#L14-L24
-[class]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Definition.lean#L17-L42
-[limit]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/Definition.lean#L80-L95
+[new]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean#L19-L21
+[short]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean#L72-L73
+[other]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean#L40-L48
+[qft]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/Definition.lean#L181-L201
+[ng]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/Definition/NonGaussianField.lean#L18-L24
+[class]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/Definition/MagneticLimit.lean#L20-L46
+[limit]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/Definition.lean#L85-L95
 [status]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/STATUS.toml#L1-L12
