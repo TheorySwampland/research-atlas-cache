@@ -65,5 +65,5 @@ $$
 
 同样的论证可用于单次应力测试和任意有限个光滑紧支磁窗。分别取 $n^{-3}\sum_x H(x/n):\mathcal{T}_n(x)$ 和 $n^{-3}\sum_x f(x/n)\Sigma_n(x)$。对角和非对角部分各自应用 [单次测试极限][smeared]，得到同一含磁接触的 Ward 归一化。这里没有让两枚应力在同一点相乘。
 
-[face]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Lattice.lean#L28
-[smeared]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Ward.lean#L36
+[face]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Lattice.lean#L29
+[smeared]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Ward.lean#L37

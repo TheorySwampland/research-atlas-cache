@@ -12,7 +12,9 @@ $C_T$ 在两篇中的作用不同。III 证明应力的二点具有指定张量�
 
 ## 原有两条定理
 
-| 现有声明 | 建议归属 | 保留的内容 |
+表内保留 [v2 核验记录][state]中的原名。链接指向现行题面，其中第一条已改名为 `exists_stress_tensor`。
+
+| 原声明 | 建议归属 | 保留的内容 |
 | --- | --- | --- |
 | [`exists_stress_energy_tensor`][exist] | III | 对每个归一化磁场见证，唯一一对正模板常数同时实现全部应力性质。这里的唯一性只量化这对常数 |
 | [`tendsto_lattice_stress_coefficient`][read] | IV | 对每个同一磁场见证及每个满足 III 定义的正定标、插入与系数，读数最终有定义，且磁维数和 $C_T$ 同时收敛 |
@@ -35,12 +37,12 @@ $C_T$ 在两篇中的作用不同。III 证明应力的二点具有指定张量�
 
 为了使单独的磁维数题面不引入应力实现，后续若迁移 Lean 定义，格点自旋二点和磁场极限条件宜由磁场与测量共用。固定张量和 Ward 条件仍属于应力定义。论文编号只用于本文的研究分工。
 
-[exist]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Challenge.lean#L21
-[read]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Challenge.lean#L33
+[exist]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Challenge.lean#L19
+[read]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Challenge.lean#L30
 [joint]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean#L16
 [dimension]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean#L47
 [coefficient]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L36
 [defined]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L53
 [positive]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Triple.lean#L95
-[definition]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressEnergyTensor/Definition/Measurement.lean#L33
+[definition]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Measurement.lean#L32-L40
 [state]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/work/STATE.md
