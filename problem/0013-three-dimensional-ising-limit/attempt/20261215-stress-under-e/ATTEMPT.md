@@ -89,8 +89,8 @@ E 的聚类给 $\Delta>0$，结合格点反射比较可夹逼轴向二点。另�
 
 可选的[应力三点检验](three-point.md)另用三个分离的轴键差读出第二项连续数据 $n_F/(n_B+n_F)$。这一页需六自旋，独立于式 (C) 的证明。
 
-[challenge]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean#L19-L23
-[status]: ../../../../../Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/STATUS.toml#L1-L12
+[challenge]: https://github.com/ACACIA0047/constructive-qft--comparator/blob/86c37d4bbe2adeb91b4643b18e1caff113115bd5/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/Challenge.lean#L19-L23
+[status]: https://github.com/ACACIA0047/constructive-qft--comparator/blob/86c37d4bbe2adeb91b4643b18e1caff113115bd5/QFTModel/Ising3D/QuantumFieldTheory/ScaleAndConformalCovariance/STATUS.toml#L1-L12
 [unit]: ../20261212-ising-trace-ward/unit.md#L5-L17
 [mixed]: ../20261212-ising-trace-ward/mixed.md#L5-L23
 [freedom]: ../20261212-ising-trace-ward/freedom.md#L1-L21
