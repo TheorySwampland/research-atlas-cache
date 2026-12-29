@@ -1,14 +1,14 @@
 # Scale Angle Rigidity
 
 * **作者**　Lacia（独占写入 `20261213-scale-angle-rigidity/`，其它尝试目录只读复用）。
-* **目标**　三维最近邻、单位耦合、精确临界、零场、无限体积自由态的全格距唯一性（[Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh-Hans.md#c-唯一的全极限)）。
+* **目标**　三维最近邻、单位耦合、精确临界、零场、无限体积自由态的全格距唯一性（[Comparator C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/problem/ising-3d/scaling-limit/statement.zh-Hans.md#c-唯一的全极限)）。
 * **路线**　接通 `03` 停机前末稿 [angle.md](../20261211-ising-c4-03-even-channel/ray/angle.md)（`991dc17b`）、`t16w` 末次提交 [phase.md](../20261211-conformal-locality/ray/phase.md) 与 [slope.md](../20261211-conformal-locality/ray/slope.md)（`7c5ee094`）以及 `02` 单纤维长度和式 [fiber.md](../20261211-ising-c4-02-entropy/infinite/fiber.md)，用热半群两时内积泛函方程与无穷测度酉伸缩谱分解消去 [angle.md](../20261211-ising-c4-03-even-channel/ray/angle.md) 式 (1) 中的对数尺度导数余项 $|\dot B_1|^2$。
 * **状态**　**Comparator C 仍未闭合**。已完成两轮实质推进，全部证明与反例落盘于 `work/`，区分 Lean 已证与手稿候选。
 * **一句话结论**　证明了热波小夹角极限下的纯对数斜率刚性 $\ell(t)=c_1\log t$、固定点邻域外无条件纯夹角上界 $\int_{\mathcal O^c}b\,dm\le C_{\mathcal O}\int E_1\,dm$、无穷测度伸缩谱零频消去与谱乘子界，以及小夹角极限下的普适双迹常数 $\int C(X)D_{0,X}(1)\,dm_i\to\frac{9}{8\pi}$，将 $\int E_1\,dm\asymp\int b\,dm$ 的唯一残留障碍精确锁定为固定点维数三初级标量的三点耦合 $-c_1 a_*=2\Re\langle v_{1,X_*},\nu_{X_*}(1)Z_{*,3}\rangle_{X_*}$（并以显式 Bessel 算子模型证明抽象振子公理不可进一步消去该项）。
 
 ## Quantifier Boundary and Verification Level
 
-* **Lean 已形式化核验**（见 [Result Pool](https://github.com/ACACIA0047/research-task/blob/10a786f/task/research-swarm/ising/result.md#lean)）：临界自由态 $\nu$ 存在唯一；高斯探针 $p_\star(x)=e^{-|x|^2}$ 对全部正实格距 $a>0$ 满足 $\mathbb E_\nu[M_a(p_\star)^2]\ge a^6>0$；沿选定正整数倒数子列的非零 OS 场（A）、分离四点非高斯性（B）及逐非负非零窗严格负四阶累积量；[Limit.lean](https://github.com/ACACIA0047/constructive-qft-comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/lean/ConstructiveQFT/Model/Ising3D/ScalingLimit/Foundation/Limit.lean#L48-L66) 的序列紧性加子列唯一推滤子极限引理。
+* **Lean 已形式化核验**（见 [Result Pool](https://github.com/ACACIA0047/research-task/blob/10a786f/task/research-swarm/ising/result.md#lean)）：临界自由态 $\nu$ 存在唯一；高斯探针 $p_\star(x)=e^{-|x|^2}$ 对全部正实格距 $a>0$ 满足 $\mathbb E_\nu[M_a(p_\star)^2]\ge a^6>0$；沿选定正整数倒数子列的非零 OS 场（A）、分离四点非高斯性（B）及逐非负非零窗严格负四阶累积量；[Limit.lean](https://github.com/ACACIA0047/constructive-qft--comparator/blob/3cb1ac6f220125060ea5463d13f57245c1469758/lean/ConstructiveQFT/Model/Ising3D/ScalingLimit/Foundation/Limit.lean#L48-L66) 的序列紧性加子列唯一推滤子极限引理。
 * **手稿候选归约**：在任意正实格距序列紧性与同列混合矩传递（`transport/mesh.md`、`paper/field.tex`）前提下，结合 Lebowitz 四阶上界给出的全格距一致 Paley–Zygmund 下界 $\mathbb P_\nu(|Y_a(p_\star)|>1/2)\ge 3/16$，Comparator C 的全部结论无循环等价于固定探针方差一的子列同律命题 `tangents_eq`（[Uniqueness Review](https://github.com/ACACIA0047/research-task/blob/10a786f/task/research-swarm/ising/review/uniqueness/README.md)）。
 * **本尝试范围**：`work/` 中两篇新稿在 `02`、`03`、`t16w` 既有的翻号偶秩一应力首项、余弦单份下盖与短尺度包络**候选**前提下严格推导，未将上游手稿标为已形式化结论。
 

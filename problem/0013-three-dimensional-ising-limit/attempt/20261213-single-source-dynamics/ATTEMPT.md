@@ -1,6 +1,6 @@
 # 三维临界 Ising 的单磁源伸缩动力学
 
-* **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的唯一全极限，兼顾 [Atlas #13](../../problem.md) 的共形目标。
+* **目标**　固定三维立方格、最近邻单位耦合、精确临界、零外场、无限体积自由态，解决 [Comparator C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的唯一全极限，兼顾 [Atlas #13](../../problem.md) 的共形目标。
 * **路线**　用真实 Ising 的 GHS 三阶响应和五点不等式处理降温正相。在临界点沿热荷与光壳两条路检验零双迹分支，另以最近邻实验检验固定端可触发的方向。
 * **状态**　**C 未解决。** 2026-12-13 开始，在原尝试内续研。以下均为纸面候选，沿用所引工作稿的条件、量词和候选状态，未做全依赖复核或 Lean 形式化。没有无条件得到 D、E 或纯幂振幅。
 * **一句话结论**　在所引候选前提下，严格降温的零场正相有物理尺度上一致的质量隙，连续极限中的磁场和能量场读出相同谱底，临界零双迹分支则必须同时满足两条最近邻热荷消失式。

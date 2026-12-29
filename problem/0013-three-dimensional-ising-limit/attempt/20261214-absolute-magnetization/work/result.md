@@ -19,7 +19,7 @@ $$
 
 可取 $X$ 的二点核为 $|x-y|^{-2\Delta}$。在[严格滑动幂 (2)][power]及其候选输入下，$1/2<\Delta<3/4$。在 [Ising I 的非高斯子列][one]及相应 OS 输入下，$X$ 是非高斯的，满足相应的 OS 条件。在[菱形](diamond.md)和[磁矩](ward.md)所用的模输入下，全部分离磁矩有标量 Möbius 协变。没有把任意一般尺度不变场当作共形场。
 
-**与 Comparator 的关系。** 按[五项声明](../../../../../../Lean/constructive-qft-comparator/archive/Ising3D/ScalingLimit/README.zh.md)，Ising I 的非零 OS 子列和分离四点累积量分别给 A、B。由本次 C 及[Ising II 的全极限与伸缩律](../../../../../../research-release/manuscript/three-dimensional-ising/conformal-invariance/v3/en/paper.tex#L34-L59)，同一场有 D。接该稿的局部估计前件与共形提升，或接本次取等场的[模推导](ward.md)，同一场满足 E。A 至 E 均允许使用依格距确定的一般正归一化。
+**与 Comparator 的关系。** 按[五项声明](../../../../../../constructive-qft--comparator/archive/Ising3D/ScalingLimit/README.zh.md)，Ising I 的非零 OS 子列和分离四点累积量分别给 A、B。由本次 C 及[Ising II 的全极限与伸缩律](../../../../../../research-release/manuscript/three-dimensional-ising/conformal-invariance/v3/en/paper.tex#L34-L59)，同一场有 D。接该稿的局部估计前件与共形提升，或接本次取等场的[模推导](ward.md)，同一场满足 E。A 至 E 均允许使用依格距确定的一般正归一化。
 
 **Atlas 第 13 题的额外要求。** 对一张固定球高斯 $g$ 和 $p=3$，写
 $$

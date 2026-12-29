@@ -1,6 +1,6 @@
 # 三维临界 Ising 的固定点抵消与全格距唯一性
 
-* **目标**　证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/847c926ad7598d9804d7a162d8ab45c75e4f470b/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方格、最近邻单位耦合、精确临界、零场、无限体积自由态固定。求一个正归一化使磁化场沿全部正格距依律和全部混合矩收敛到非零场，并使任意正归一化的任何非零弱子列极限只差一个正常数。无纯幂振幅要求。
+* **目标**　证明 [Comparator C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/847c926ad7598d9804d7a162d8ab45c75e4f470b/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。三维立方格、最近邻单位耦合、精确临界、零场、无限体积自由态固定。求一个正归一化使磁化场沿全部正格距依律和全部混合矩收敛到非零场，并使任意正归一化的任何非零弱子列极限只差一个正常数。无纯幂振幅要求。
 * **路线**　用实际截锥与磁质量波做固定点抵消。先从[投影相对熵](../20261213-bridge-entropy/work/entropic.md)接续应力差波，再用[截锥增量](work/band.md)和新的[单磁读数](work/focus.md)提取未消去的信号。
 * **状态**　2026-12-14 开始，C 未解。纸面研究，前序结果按各自的假设调用，未做 Lean 核验。
 * **首要结论**　新得[净损失 (1)](work/net.md)的候选证明。原格对数时间经验概率几乎处处、几乎每个半径，在直扫实际损失率中扣去**完整的固定点条带背景**后，余量非负，且上盖趋于光锥的两臂条件互信息。[前置测量](work/pin.md)补出原格条带率的上盖，由此得到[经验极限上的取等](work/equalrate.md)。由[局部改动](work/tile.md)推出[截锥去射线 (1)](work/raycut.md)，再由[两只盘 (1)–(6)](work/twodisk.md)接到上顶波方程，得到**原格对数时间经验概率几乎处处整场伸缩固定**。这是依赖上游的长篇候选证明。还须排除稀疏非固定轨道。
