@@ -122,4 +122,4 @@ $$
 第二式用 (6)、(7) 及单阶稿 (8)。由外球稿末节同样的旋转和归一化得到 $\ell_Y(A)\asymp N/h(M)$ 和外球稿 (2)，其中 $M=N/d$。取
 $M=\max(N^{(3+\theta)/2}, C_0 T)$ 并按该节用线性窗补上 $M>N^2/\sqrt{b_0}$ 的部分，得 (1)。这里仍未把有效质量降至固定分离倍率的自然尺度 $\sqrt n$。
 
-[annulus]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/annulus.md
+[annulus]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/annulus.md

@@ -1,6 +1,6 @@
 # 质量移动时最重的一条弧不动
 
-ising-max-10，Lacia。用[外球预测 (1)–(5)](gamma.md)（c23d6f02）、[短弧 (2)](arc.md)（d4e80b3c）、t13y [两球磁相关 (1)](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/radius.md)（research-task Git blob a5bf11cabb6442051d9fd015fea4d9a15af6d06f）及所列候选前提。仍取题定任意实际磁切线 $X$，$n=1+j,\ h=h_X$。不再限制外球距离。
+ising-max-10，Lacia。用[外球预测 (1)–(5)](gamma.md)（c23d6f02）、[短弧 (2)](arc.md)（d4e80b3c）、t13y [两球磁相关 (1)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/radius.md)（research-task Git blob a5bf11cabb6442051d9fd015fea4d9a15af6d06f）及所列候选前提。仍取题定任意实际磁切线 $X$，$n=1+j,\ h=h_X$。不再限制外球距离。
 
 ## 输出
 

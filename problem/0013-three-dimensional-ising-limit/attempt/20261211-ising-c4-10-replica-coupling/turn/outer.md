@@ -182,6 +182,6 @@ $2^{-j/2}/(a_j g_X(\ell))$ 就是 $E[G X_{R,Y_+}]/C_j(1,R)$，右边主项乘同
 
 最后若 $R^2-1\ge1/n$，取 $M=\max(N^{7/4},C_0 T)$，$C_0$ 足够大，但须 $M\le N^2/\sqrt{b_0}$。此时 $r=N^3/M^2$ 合法，且 (2) 给正下盖。若超过上限则 $T\asymp n$，线性窗已足够。$R^2-1<1/n$ 和有界 $j$ 同理用线性读数。再用外球上盖稿 (1) 得 (1) 第二行。这里没有从 $\ell_Y$ 的范数下盖推断其最优代表的质量列平坦，也没有得出不同切线间的同律。
 
-[annulus]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/annulus.md
-[radius]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/radius.md
-[harmonic]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/harmonic.md
+[annulus]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/annulus.md
+[radius]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/radius.md
+[harmonic]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/harmonic.md

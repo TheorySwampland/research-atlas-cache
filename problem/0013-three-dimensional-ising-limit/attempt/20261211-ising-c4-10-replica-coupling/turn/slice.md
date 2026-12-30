@@ -58,7 +58,7 @@ $$
                                                                     \tag{3}
 $$
 由旋转，结果只含该角阶。径向方程在源以外为
-$u''+2u'/s-j(j+1)u/s^2=m^2u$。两份解为 $s^j I_j(ms)$ 和 $s^{-j-1}V_j(ms)$，由级数与 Gamma 积分分部验证，分别在零正则、在无穷衰减。Wronskian 乘 $s^2$ 是 $-(2j+1)$，由小端得，$z V_j'(z)\to0$ 可由支配收敛。源面通量跳量为 $-4\pi$，故有 (3)，代入即得 (2)。这也与 t13y [两球 (1)–(2)](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/radius.md) 的常数相符。
+$u''+2u'/s-j(j+1)u/s^2=m^2u$。两份解为 $s^j I_j(ms)$ 和 $s^{-j-1}V_j(ms)$，由级数与 Gamma 积分分部验证，分别在零正则、在无穷衰减。Wronskian 乘 $s^2$ 是 $-(2j+1)$，由小端得，$z V_j'(z)\to0$ 可由支配收敛。源面通量跳量为 $-4\pi$，故有 (3)，代入即得 (2)。这也与 t13y [两球 (1)–(2)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/radius.md) 的常数相符。
 
 ## 两个正权
 

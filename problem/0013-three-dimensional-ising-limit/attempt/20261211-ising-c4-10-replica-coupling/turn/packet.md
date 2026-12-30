@@ -99,4 +99,4 @@ $$
 
 结合 (4) 即得 (1)。整个论证利用两空间维的块数平方与范数中的一次长度相抵后，贴壁指数仍严格大于一。若 $\tau$ 无界，第二种次序中的模板及块数不再有上述共同控制，本稿未涵盖此情形。
 
-[annulus]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/annulus.md
+[annulus]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/annulus.md

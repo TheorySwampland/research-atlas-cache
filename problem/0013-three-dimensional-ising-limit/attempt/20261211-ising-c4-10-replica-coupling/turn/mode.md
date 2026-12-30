@@ -86,4 +86,4 @@ $$
 $$
 $\|A\|_2\le1$，选择不依赖 $R$。与外球稿相同，增大 $M$ 到 $C_0 T$ 或用线性窗即可得到 (1)。尚缺把 $M$ 降到固定分离倍率的自然尺度 $\sqrt n$，还没有从角向预测推出完整 C。
 
-[annulus]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/annulus.md
+[annulus]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/annulus.md

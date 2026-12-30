@@ -140,4 +140,4 @@ $$
 $$
 与 (7) 合并，先送 $N$ 再送 $r$ 即得 (1)。这还说明归一化后最优读数与两份小片各自的 $\Pi_-$ 投影在这个次序下均方距离趋零，选定相位使配对为正即可。这里两份小片是同一条 $X$ 上同一真面读数的两个位置。
 
-[tangent]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/tangent.md
+[tangent]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/tangent.md
