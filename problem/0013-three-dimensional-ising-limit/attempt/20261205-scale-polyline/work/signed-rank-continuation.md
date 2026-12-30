@@ -40,7 +40,7 @@
 
 按新版方法对照“若省去前面各层”。另用新振幅，在同一初始图和同一组最后一轮的取样随机数上，一条完整走到根层，另一条直接执行完全相同的根层接线。\(8^3\) 全程为 \(0.16953\pm0.01028\)，只做根层为 \(0.15210\pm0.00770\)，配对差 \(0.01743\pm0.00650\)。\(16^3\) 分别为 \(0.08867\pm0.01509,0.06489\pm0.01160\)，配对差 \(0.02378\pm0.00572\)。前层改变了后层可用的实际接线。该批和上表使用不同样本。
 
-同批取轴向 \(\ell=L/8\)，以一种颜色的两个端代替四窗。在改后真空图上使用完整物理商读取远端两点，以原周期格自旋的近端两点归一。\(16^3\) 中 \(q_{\rm 改}(2\ell)/q_{\rm 原}(\ell)\) 从 0.4411、0.4831、0.5021 到 0.5158，只做根层得 0.5002。前层的配对增量为 \(0.01562\pm0.00150\)。原周期格相同倍径比为 0.5774。\(8^3\) 的前层配对增量为 \(0.00879\pm0.00174\)。这只检验格距 1、2 或 2、4。文中没有用这两个盒长代替无限格的大尺度倍径估计。[受控近似重整化](../../../../../../research-discussion/topic/approximate-renormalization/README.md) · [两点判据与接触项](../../../../../../research-discussion/topic/approximate-renormalization/archive/case-critical-ising-non-gaussianity.v1-1.zh.md)
+同批取轴向 \(\ell=L/8\)，以一种颜色的两个端代替四窗。在改后真空图上使用完整物理商读取远端两点，以原周期格自旋的近端两点归一。\(16^3\) 中 \(q_{\rm 改}(2\ell)/q_{\rm 原}(\ell)\) 从 0.4411、0.4831、0.5021 到 0.5158，只做根层得 0.5002。前层的配对增量为 \(0.01562\pm0.00150\)。原周期格相同倍径比为 0.5774。\(8^3\) 的前层配对增量为 \(0.00879\pm0.00174\)。这只检验格距 1、2 或 2、4。文中没有用这两个盒长代替无限格的大尺度倍径估计。[受控近似重整化](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/README.md) · [两点判据与接触项](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/archive/case-critical-ising-non-gaussianity.v1-1.zh.md)
 
 ## 块奇荷何时已能传遍
 

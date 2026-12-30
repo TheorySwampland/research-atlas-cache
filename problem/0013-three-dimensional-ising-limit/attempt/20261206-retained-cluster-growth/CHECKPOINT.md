@@ -2,7 +2,7 @@
 
 2026-12-06（洛杉矶），新尝试启动前。这里的目标是精确临界、零场、三维最近邻 Ising 的方差归一磁化场具有一个非高斯子列。仓库基线为 `f8549ec`。本页保留启动时的判断。本轮检验另记在 [尝试入口](ATTEMPT.md)。
 
-Owner 的[近似重整化思想](../../../../../research-discussion/topic/approximate-renormalization/README.md)允许修改后的相互作用保留到终点。评价一个调节，要看它在同一条实际路径上能给原模型的哪些观测量提供比较，以及调节后哪一步变得可算。
+Owner 的[近似重整化思想](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/README.md)允许修改后的相互作用保留到终点。评价一个调节，要看它在同一条实际路径上能给原模型的哪些观测量提供比较，以及调节后哪一步变得可算。
 
 ## 优先判断
 

@@ -1,7 +1,7 @@
 # 从上一个磁峰起算的环带增益
 
 * **目标**　在 $\mathbb Z^3$ 各向同性最近邻、零场、临界逆温 $\beta_c$ 的无限自由态，令 $e_1$ 为第一坐标单位向量，$g(R)=G(Re_1)=\langle\sigma_0\sigma_{Re_1}\rangle$，$A(R)=R^{3/2}g(R)$，$p_*=\liminf_{R\to\infty}[-\log g(R)]/\log R$。寻找可反复使用的入口和固定 $L\ge1,\eta>0$，使某个 $1\le j\le L$ 有 $A(2^jR)\ge(1+\eta)A(R)$，或证明足以推出 $p_*<3/2$ 的累计增益。
-* **路线**　在真实分隔面上保留全部边界权和两枚原磁源。用整数区间配分和检验首个格距块，用条件期望和折叠电流传递任意入口的磁源。[短程性的跨尺度传递](../../../../../research-discussion/topic/approximate-renormalization/short-range-transport.zh.md) · [同题的快衰减作用尝试](../20261208-fast-decaying-interaction/ATTEMPT.md)
+* **路线**　在真实分隔面上保留全部边界权和两枚原磁源。用整数区间配分和检验首个格距块，用条件期望和折叠电流传递任意入口的磁源。[短程性的跨尺度传递](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/short-range-transport.zh.md) · [同题的快衰减作用尝试](../20261208-fast-decaying-interaction/ATTEMPT.md)
 * **状态**　已证 $A(2)/A(1)>201/200$，从新记录 $R=2$ 接入下一块得到 $A(4)/A(2)>0.5006$。大尺度上已有可控的边界损失和真实回收。尚未证明固定 $L,\eta$ 可无界续用，也未推出 $p_*<3/2$。
 * **一句话结论**　原磁振幅在首个倍尺净增超过千分之五，要在下一个峰再挣到这笔增益，仍须控制双源电流抵达镜面前一层并从那里出面的概率。
 

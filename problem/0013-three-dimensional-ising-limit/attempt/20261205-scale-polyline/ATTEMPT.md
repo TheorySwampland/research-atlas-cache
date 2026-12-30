@@ -1,6 +1,6 @@
 # 沿尺度逐层调相互作用
 
-本研究每次上下文压缩后，Lacia 先完整重读 Owner 的方法原文，再继续研究。[沿尺度逐层调相互作用](PHILOSOPHY.md) 方法定稿见[受控近似重整化](../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)。 [换账号接续与 Owner 的指令](work/handoff.md)
+本研究每次上下文压缩后，Lacia 先完整重读 Owner 的方法原文，再继续研究。[沿尺度逐层调相互作用](PHILOSOPHY.md) 方法定稿见[受控近似重整化](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)。 [换账号接续与 Owner 的指令](work/handoff.md)
 
 **目标**　沿尺度逐层调节有效相互作用，从实际到达的作用继续粗粒化。原格四个光滑分离磁窗及其归一化单位始终固定。问归一化负连通四点 \(w(R)\) 能否沿无界尺度子列保持固定正量。
 
@@ -102,7 +102,7 @@
 
 从一份原红流确定实际查过的键。在各块中只给其中准许削弱的键乘 \(z\)，把块内自旋积去，保留关于 \(z\) 的条件边界作用。父块从当前值再乘本层选出的剂量，四个物理窗照原样传递。以另外两窗的磁二点记每层新增的损失，按原配对和红报告还原成四阶。同一份原蓝 FK 图可对所有 \(z\) 给出严格下界，做法是把受调的每条原键分作并联的两个通道，再读其中一条。[单参数的块作用与原 FK 下界](work/native-bulk-query.md#一族可以带着同一个强度参数逐层消元的模型)
 
-用四窗之和 \(Y\) 取磁端，沿真实红轨迹的逐键 \(s-p\) 经三配对求和给原负四点。同一红根已截断第一蓝时，独立第二次的归一物理磁损 \(a\) 满足 \(d_Y\ge12a^2/25\)。在固定长宽比的周期格上，软化跨面原键，有限磁腿预算同时控制所有首断报告所到达的穿孔图。对完全保留原强度的周期格，沿预定接缝剪开仍可保住一部分正磁权。它可按每层条件奇边率与真空奇边率之差准确回传。若整根太早被要求避缝，可先留一条源轨迹及若干确实走出的闭路，在剪开的图上补其真正的条件真空，再逐层完成红根。[实际面强度与整根用键概率](work/native-soft-seam.md) · [可继续长出的原红根](work/native-periodic-return.md#在当前的图上继续长出红根) · [方法定稿](../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)
+用四窗之和 \(Y\) 取磁端，沿真实红轨迹的逐键 \(s-p\) 经三配对求和给原负四点。同一红根已截断第一蓝时，独立第二次的归一物理磁损 \(a\) 满足 \(d_Y\ge12a^2/25\)。在固定长宽比的周期格上，软化跨面原键，有限磁腿预算同时控制所有首断报告所到达的穿孔图。对完全保留原强度的周期格，沿预定接缝剪开仍可保住一部分正磁权。它可按每层条件奇边率与真空奇边率之差准确回传。若整根太早被要求避缝，可先留一条源轨迹及若干确实走出的闭路，在剪开的图上补其真正的条件真空，再逐层完成红根。[实际面强度与整根用键概率](work/native-soft-seam.md) · [可继续长出的原红根](work/native-periodic-return.md#在当前的图上继续长出红根) · [方法定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
 
 原窗 1、3 和窗 2、4 各自交给后层一份磁量 \(P(t),Q(t)\)，\(t\) 记可传的符号电荷。原四窗 \(K/4\) 是两者在同一电荷上的乘积和的期望。\(M=\sum_t\min(P(t),Q(t))^2\) 单调，且 \(EM\) 在原方差平方单位有定额与原四窗有定额等价。逐层改真关系可以合并两端剩余磁量相反的出口。预留实键的真实传递方向已从前层得到。给定一组共享方向，将其它方向按陪集独立，再将实际产生的开边送给下一层。每一步仍由原图支配，末端的下界可直接使用。特别地，若按原窗权合计，至少 \(cV^2\) 还只差零至两种预留实键的电荷，那么同一原四窗即有固定下界。在无界尺度证明这项供应，或证明可解模型的整个四窗下界有定额，是当前实际困难。[原窗双向比较](work/signed-rank-exit.md) · [可解相互作用](work/signed-rank-window-span.md) · [旧二色检验](work/signed-rank-four-source-return.md) · [两点倍径判据](work/signed-rank-return.md)
 

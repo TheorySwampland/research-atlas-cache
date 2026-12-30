@@ -1,6 +1,6 @@
 # 在同一棵随机树上传回原四窗
 
-在三维临界周期格取四个原窗，配成 \(12\mid34\)。给定各对端点抽两份独立的原有源流，端点带原窗权和各自的二点权。以 \(P_{\rm 磁}\) 表示归一后的这份律，以 \(W=G_I(f_1,f_2)G_I(f_3,f_4)\) 表示其总磁权。各窗是同一形状的平移，单窗原方差记 \(V_I\)。在奇边并图上，额外开放的原边独立，开率 \(p=\tanh^2\beta_c\)。两源在最后的并图中连通，恰给原磁四点 \(w_I=2W P_{\rm 磁}(\text{接通})/V_I^2\)。上一轮已经实际走了宽 \(4,8,16,32\) 的不同接法。本次先构造有定额的修改端，再对同一条尺度路径计算全部回传。[原双流和宽 8 的输入](height-tube-return.md) · [受控近似重整化定稿](../../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)
+在三维临界周期格取四个原窗，配成 \(12\mid34\)。给定各对端点抽两份独立的原有源流，端点带原窗权和各自的二点权。以 \(P_{\rm 磁}\) 表示归一后的这份律，以 \(W=G_I(f_1,f_2)G_I(f_3,f_4)\) 表示其总磁权。各窗是同一形状的平移，单窗原方差记 \(V_I\)。在奇边并图上，额外开放的原边独立，开率 \(p=\tanh^2\beta_c\)。两源在最后的并图中连通，恰给原磁四点 \(w_I=2W P_{\rm 磁}(\text{接通})/V_I^2\)。上一轮已经实际走了宽 \(4,8,16,32\) 的不同接法。本次先构造有定额的修改端，再对同一条尺度路径计算全部回传。[原双流和宽 8 的输入](height-tube-return.md) · [受控近似重整化定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
 
 ## 修改端在所有尺度保住什么
 

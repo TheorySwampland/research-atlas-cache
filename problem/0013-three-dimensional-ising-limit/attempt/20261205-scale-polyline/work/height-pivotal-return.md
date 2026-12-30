@@ -1,6 +1,6 @@
 # 固定幅度调节许多层以后，原四窗偏离多少
 
-沿原普通双有源流的尺度路径，保持两个源的奇图、原窗磁权 \(W\) 和原方差 \(V_I\)。只改给定已到达的分量以后、尚未揭开的真实偶边。原开率为 \(p=\tanh^2\beta_c\)。记修改后 \(2W\) 乘接通率再除以 \(V_I^2\) 的读数为 \(w(t)\)，在 \(t=p\) 恰是原 Ising 的归一化负连通四点。这篇笔记给同一族两条结论。在许多方壳上提高一个与半径无关的小量，改变量可以比旧逆对数信号小。提高到另一个与半径无关的有限强度，修改端的四窗信号有固定正下界。两条结论之间的强度区间仍待控制。[修改端和树上的准确回传](height-neutral-tree.md) · [定稿中的累计偏离](../../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md)
+沿原普通双有源流的尺度路径，保持两个源的奇图、原窗磁权 \(W\) 和原方差 \(V_I\)。只改给定已到达的分量以后、尚未揭开的真实偶边。原开率为 \(p=\tanh^2\beta_c\)。记修改后 \(2W\) 乘接通率再除以 \(V_I^2\) 的读数为 \(w(t)\)，在 \(t=p\) 恰是原 Ising 的归一化负连通四点。这篇笔记给同一族两条结论。在许多方壳上提高一个与半径无关的小量，改变量可以比旧逆对数信号小。提高到另一个与半径无关的有限强度，修改端的四窗信号有固定正下界。两条结论之间的强度区间仍待控制。[修改端和树上的准确回传](height-neutral-tree.md) · [定稿中的累计偏离](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md)
 
 ## 看原开率下哪些边决定四窗接通
 

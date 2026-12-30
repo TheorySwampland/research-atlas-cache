@@ -11,7 +11,7 @@
 ## Owner 要保留的指令
 
 * 目标是精确临界三维最近邻 Ising 的非高斯子列。固定四个宏观分离原窗和归一，用 \(w(R)\) 表示归一负连通四点。成功条件是有 \(R_j\to\infty\) 和固定 \(\delta>0\) 使 \(w(R_j)\ge\delta\)。从已有最佳结果出发。\(p_*<3/2\) 分支已有定额，余下的 \(3/2\) 分支在好尺度已有 \(c/\log R\)。[旧四窗结果](../../20261205-four-source-bubble/four-point.md)
-* 主攻用 \(s-p\) 逐尺度改相互作用。每层先在当前模型上调，再粗粒化，把实际生成的有效作用、磁窗权重和出口接线带给下一层。下一层根据收到的涨落重选调法。可以加强帮助四路抵达的键，削弱主要造成重复相遇的键。先找一族在修改端能说明四窗为何有固定正下界的模型，再沿同一条路径把下界传回原 Ising。每次上下文压缩后手动完整重读方法原文，无需 hook。[本尝试的方法原文](../PHILOSOPHY.md) · [受控近似重整化定稿](../../../../../../research-discussion/topic/approximate-renormalization/approximate-renormalization.zh.md) · [研究指导原则](../../../../../../research-discussion/topic/ai-research-method/)
+* 主攻用 \(s-p\) 逐尺度改相互作用。每层先在当前模型上调，再粗粒化，把实际生成的有效作用、磁窗权重和出口接线带给下一层。下一层根据收到的涨落重选调法。可以加强帮助四路抵达的键，削弱主要造成重复相遇的键。先找一族在修改端能说明四窗为何有固定正下界的模型，再沿同一条路径把下界传回原 Ising。每次上下文压缩后手动完整重读方法原文，无需 hook。[本尝试的方法原文](../PHILOSOPHY.md) · [受控近似重整化定稿](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md) · [研究指导原则](https://github.com/ACACIA0047/research-discussion/tree/main/topic/ai-research-method)
 * 有限尺寸支持就沿这条路继续攻证明。若数据持续衰减，先搞清它测的是哪一项。改换主线要明说原路线遇到什么障碍，以及替代路线有什么明确的证明优势。缺数值支撑时，持续投入需要明确的理论突破。探索期按需复核上游证明，数值用来选择要攻的估计，有证明再作进展回报。启用 goal 也沿用同一个完成条件。放大一个局部困难后，再把所得放回原四窗的预算。汇报说清以前已有、此次新增、离固定 \(\delta\) 还缺什么。边界按估计需要选，合适时用三维 torus，已有临界点相同的定理可直接引用。
 * 数值探针和普通编程优先交给 Sol xhigh。GPU 先小测加速比，查已有结果可交 Sol xhigh 或 Astra medium/high。若 Owner 要独立排路线优先级，用独立 Astra max，提示词中不暗示结论。包括主 agent 在内，总共控制在两到三层。称呼沿用 Owner、Lacia，回复简明，需要时画小图，文字避用 U+8D8A。
 

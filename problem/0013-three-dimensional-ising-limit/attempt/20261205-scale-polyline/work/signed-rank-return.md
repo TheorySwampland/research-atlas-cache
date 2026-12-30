@@ -1,6 +1,6 @@
 # 用原近端的磁路给远端两点作下界
 
-设 \(x=0,\ y=\ell e_1,\ Y=2\ell e_1\)。在一个有限最近邻铁磁宿主 \(H\) 中取零场，记 \(\rho_H=G_H(x,Y)/G_H(x,y)\)。方法原文的 \(3/2\) 判据要求原无限格的倍径比在足够多层上保有固定余量。本节给出一族只从原**近端**磁样本起步的下界。辅助模型可以把 \(y,Y\) 认成同一自旋，其远近两点之比精确为一。回传时只能使用实际保留下来的公共格键。[方法案例](../../../../../../research-discussion/topic/approximate-renormalization/archive/case-critical-ising-non-gaussianity.v1-1.zh.md) · [逐色接线的原模型上盖](signed-rank-color.md)
+设 \(x=0,\ y=\ell e_1,\ Y=2\ell e_1\)。在一个有限最近邻铁磁宿主 \(H\) 中取零场，记 \(\rho_H=G_H(x,Y)/G_H(x,y)\)。方法原文的 \(3/2\) 判据要求原无限格的倍径比在足够多层上保有固定余量。本节给出一族只从原**近端**磁样本起步的下界。辅助模型可以把 \(y,Y\) 认成同一自旋，其远近两点之比精确为一。回传时只能使用实际保留下来的公共格键。[方法案例](https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/archive/case-critical-ising-non-gaussianity.v1-1.zh.md) · [逐色接线的原模型上盖](signed-rank-color.md)
 
 ## 磁路已经走过的那一段
 

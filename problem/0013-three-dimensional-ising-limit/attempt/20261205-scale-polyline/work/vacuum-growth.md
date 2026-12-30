@@ -4,7 +4,7 @@
 
 ## 为什么优先量这个尾
 
-独立评估使用 Astra Max，没有继承主聊天。初始审阅任务只给目标、工作区、题目目录和只读约束。其首次排序依次为普通双无源簇体量增长、宏观长簇删除后的磁响应、中央接缝或高温转折、交叉结构或应力张量等路线。八个尝试目录的交叉索引和 scale-polyline 内各子路线的位置，是在首轮排序确定以后补问的。该审阅在 scale-polyline 内依次排列中央接缝、33 枚普通 FK 簇、保护网接两枢纽森林、九成保留。主线仍依 Owner 的[空间尺度方法](../PHILOSOPHY.md)逐层改变相互作用，选择体量增长来判别这种改动能否引向原四点；排序是研究判断。[指导原则](../../../../../../research-discussion/topic/ai-research-method/proof-universality-class.zh.md) · [Ising 案例](../../../../../../research-discussion/topic/ai-research-method/case-critical-ising-non-gaussianity.zh.md)
+独立评估使用 Astra Max，没有继承主聊天。初始审阅任务只给目标、工作区、题目目录和只读约束。其首次排序依次为普通双无源簇体量增长、宏观长簇删除后的磁响应、中央接缝或高温转折、交叉结构或应力张量等路线。八个尝试目录的交叉索引和 scale-polyline 内各子路线的位置，是在首轮排序确定以后补问的。该审阅在 scale-polyline 内依次排列中央接缝、33 枚普通 FK 簇、保护网接两枢纽森林、九成保留。主线仍依 Owner 的[空间尺度方法](../PHILOSOPHY.md)逐层改变相互作用，选择体量增长来判别这种改动能否引向原四点；排序是研究判断。[指导原则](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md) · [Ising 案例](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/case-critical-ising-non-gaussianity.zh.md)
 
 ## 有限自由盒的增长可以传回无限格
 
