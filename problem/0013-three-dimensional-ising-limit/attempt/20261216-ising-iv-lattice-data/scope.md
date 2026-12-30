@@ -37,12 +37,12 @@ $C_T$ 在两篇中的作用不同。III 证明应力的二点具有指定张量�
 
 为了使单独的磁维数题面不引入应力实现，后续若迁移 Lean 定义，格点自旋二点和磁场极限条件宜由磁场与测量共用。固定张量和 Ward 条件仍属于应力定义。论文编号只用于本文的研究分工。
 
-[exist]: ../../../../../constructive-qft--comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Challenge.lean#L19
-[read]: ../../../../../constructive-qft--comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Challenge.lean#L30
+[exist]: https://github.com/ACACIA0047/constructive-qft--comparator/blob/main/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Challenge.lean#L19
+[read]: https://github.com/ACACIA0047/constructive-qft--comparator/blob/main/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Challenge.lean#L30
 [joint]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean#L16
 [dimension]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean#L47
 [coefficient]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L36
 [defined]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Formula.lean#L53
 [positive]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Triple.lean#L95
-[definition]: ../../../../../constructive-qft--comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Measurement.lean#L32-L40
+[definition]: https://github.com/ACACIA0047/constructive-qft--comparator/blob/main/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Measurement.lean#L32-L40
 [state]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/work/STATE.md

@@ -106,5 +106,5 @@ $$
 
 故若只求两个系数，(1) 可以先于 (4) 使用。若还要证明旧读数的分母最终非零，(4) 给出了物理理由。
 
-[separated]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L208
-[calibration]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L1465
+[separated]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L208
+[calibration]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L1465

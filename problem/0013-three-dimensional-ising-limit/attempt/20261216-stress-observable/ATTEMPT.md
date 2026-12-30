@@ -55,10 +55,10 @@ $$
 * [应力入口][lattice] 和 [测量入口][measurement] 给出实际 Lean 量词。新增推导是本目录的数学稿。跨仓链接按本机 Research 工作区的相对位置解析。
 * [系数复算](check.py) 只用有理数核对三点守恒的线性条件、自由结构投影、Ward 和式及横面积分。运行 `uv run python check.py`。其范围不包括任何极限的证明。
 
-[magnetic]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L91
-[template]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L127
-[stress]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L174
-[measure]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L277
-[paper]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex
+[magnetic]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L91
+[template]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L127
+[stress]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L174
+[measure]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L277
+[paper]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex
 [lattice]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Lattice.lean
 [measurement]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Comparator/Measurement.lean

@@ -74,13 +74,13 @@ $$
 
 这给出连续磁四点的一种 $C_T$ 测量。[固定原格读数](../20261215-stress-under-e/ATTEMPT.md#L58) 用最近邻键差，极限顺序与本式不同。
 
-[statement]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L269
+[statement]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L269
 [sector]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Shear/Sector.lean#L20
 [simple]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Cone/Main.lean#L20
-[detect]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L813
-[pair]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L985
-[fusion]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L1177
-[normal]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L258
+[detect]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L813
+[pair]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L985
+[fusion]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L1177
+[normal]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L258
 [lean-fusion]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Primary/Basic.lean#L53
 [strong]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Shear/Fusion/Strong.lean#L26
 [exchange]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Joint/Fusion/Exchange.lean#L25

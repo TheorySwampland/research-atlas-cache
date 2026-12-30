@@ -109,5 +109,5 @@ $$
 
 其中若下极限有限就沿实现它的子列取极限。令右端的第二因子趋零得到矛盾。同一论证去掉格距极限即得连续律的断言。由于 $v$ 无散度，磁场维数造成的迹接触不影响这个实验。
 
-[stress]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L174
+[stress]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L174
 [old]: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-renormalization/work/local-deformation-singularity.md

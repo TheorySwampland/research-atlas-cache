@@ -69,5 +69,5 @@ $$
 
 [axis]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Magnetic.lean#L83
 [dimension]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/stress-tensor-lean/output/StressTensor/Measurement/Axis.lean#L61
-[stress]: ../../../../../constructive-qft--comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Challenge.lean#L19
-[normal]: ../../../../../constructive-qft--comparator/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Normalization.lean#L20
+[stress]: https://github.com/ACACIA0047/constructive-qft--comparator/blob/main/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Challenge.lean#L19
+[normal]: https://github.com/ACACIA0047/constructive-qft--comparator/blob/main/QFTModel/Ising3D/QuantumFieldTheory/StressTensor/Definition/Normalization.lean#L20

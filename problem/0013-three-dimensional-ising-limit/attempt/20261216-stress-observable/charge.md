@@ -49,5 +49,5 @@ $$
 
 这个推导利用的是有限间距上的局部荷。它既不对缩点的 $o(r^3)$ 余项求导，也不要求已有一般多应力碰撞的 Ward 恒等式。
 
-[ward]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L188
-[primary]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L231
+[ward]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L188
+[primary]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v6/en/paper.tex#L231
