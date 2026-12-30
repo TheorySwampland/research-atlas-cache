@@ -8,7 +8,7 @@
 
 **前轮结论**　固定 $0<\theta<1$，在同一列无穷多个尺度上，四个固定、彼此分离的磁窗从方差比例 $\theta$ 到临界点都有 $c_{\theta,w}/\log R$ 的归一化四阶缺口，允许二点函数任意振荡。高温零动量四点积分的远尾与近点融合均可显式控制，因此 $\limsup A>0$ 足以把常数缺口传回临界点。[尺度列与四点积分](thermal-four-point.md)
 
-**前次检验**　在 \(q_c(r)\asymp r^{-3/2}(\log r)^a,\ a\ge0\) 下，方差减半后，半径 \(R\) 内的平方二点和损失比例介于 \(c/\log R\) 与 \(C\log\log R/\log R\)；单盒首碰估计在每个大尺度给出 \(c/\log R\)。其中有界振幅 \(a=0\) 的临界非高斯分支已有仓内独立判据覆盖。[振幅峰判据](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md)
+**前次检验**　在 \(q_c(r)\asymp r^{-3/2}(\log r)^a,\ a\ge0\) 下，方差减半后，半径 \(R\) 内的平方二点和损失比例介于 \(c/\log R\) 与 \(C\log\log R/\log R\)；单盒首碰估计在每个大尺度给出 \(c/\log R\)。其中有界振幅 \(a=0\) 的临界非高斯分支已有仓内独立判据覆盖。[振幅峰判据](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/adaptive-bubble-doubling.md)
 
 **路线**　在零场改变原模型的温度，用块方差选温，用 Ursell 函数的单调性传回精确临界点。下面也给出一个同时耦合若干磁窗的误差界，区分温度扰动何时可忽略、何时已改变块磁化的涨落。所有 \(o(1)\) 指幂指数时均指对数比的极限。
 
@@ -25,7 +25,7 @@ Camia–Jiang–Newman 定理给出每个带重复指标的 \(-u_4\) 随铁磁�
 \[
                    b_c(R)\ \ge\ \theta^2 b_{\beta_R}(R).                 \tag{1}
 \]
-这里两边各用自己的方差。取 \(\theta=1/2\) 就得到开头的因子。一列正的常数见证在已有的方差归一场紧性与矩传递下给出非高斯子列，测试函数始终为同一个 \(w\)。[Ursell 单调性](https://arxiv.org/abs/2207.12247) · [证明勘误](https://arxiv.org/abs/2611.09151) · [场紧性及矩传递](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
+这里两边各用自己的方差。取 \(\theta=1/2\) 就得到开头的因子。一列正的常数见证在已有的方差归一场紧性与矩传递下给出非高斯子列，测试函数始终为同一个 \(w\)。[Ursell 单调性](https://arxiv.org/abs/2207.12247) · [证明勘误](https://arxiv.org/abs/2611.09151) · [场紧性及矩传递](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
 
 ## 高温尺度的定位
 
@@ -109,6 +109,6 @@ Camia–Jiang–Newman 定理给出每个带重复指标的 \(-u_4\) 随铁磁�
                  b_{\beta_R}(R)\ge c_{\theta,w,a}/\log R
                  \qquad\text{对所有充分大的 }R .                       \tag{8}
 \]
-[原有限图首碰不等式 (14)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204)
+[原有限图首碰不等式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204)
 
 (7) 是选温后真实二点的平方和估计。它解释了这个单盒四源检验在亚临界已有固定方差损失时仍损失一个对数。要沿此路线从 (1) 得到非高斯子列，剩下的是在选温曲线上控制超出 (8) 的真实四阶缺口，或从高温原律排除 (2) 的幂指数。

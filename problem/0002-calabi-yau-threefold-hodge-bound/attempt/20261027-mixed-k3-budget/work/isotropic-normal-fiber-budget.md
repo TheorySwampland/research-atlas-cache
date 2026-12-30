@@ -337,8 +337,8 @@ N_-+N_+\sim\sum_iE_i.
 \tag{IF29}
 \]
 For the actual-link statements see the pinned
-[link divisor budget](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md)
-and [normal/polarization transport, (20)](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md). In particular
+[link divisor budget](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-divisor-budget.md)
+and [normal/polarization transport, (20)](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-link-polarization-transport.md). In particular
 \[
 \boxed{
 D:=B_-+B_++\sum_iE_i\equiv\alpha
@@ -396,8 +396,8 @@ h^{2,1}(X_t)=G_0+G_{\rm eff}+21-\kappa.
 }
 \tag{IF35}
 \]
-The formulas are [FT40–FT41 of the pinned terminal-path note](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), with the ordinary blowup contribution retained, or follow from
-[the semistable topology formula](https://github.com/ACACIA0047/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md).
+The formulas are [FT40–FT41 of the pinned terminal-path note](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/k3-path-fano-terminal-bound.md), with the ordinary blowup contribution retained, or follow from
+[the semistable topology formula](https://github.com/TheorySwampland/calabi-yau-threefold/blob/8fd695b4692cba500887221f9a827c61d0c0cb93/research/calabi-yau-threefold-hodge-bounds/work/link-topology-projectivity.md).
 Only those general rank, blowup and smoothing identities are used, not a Fano-endpoint boundedness assertion.
 
 Equations (IF6) and (IF32) yield

@@ -9,7 +9,7 @@
 \]
 常数 \(c_\delta\) 可统一选取，开始尺度可依赖 \(\theta\)。由四源 switching，\(-U=2G(a,c)G(b,d)\Pr^{ac,bd}(\text{四端同通})\)，所以这也给出同一相遇事件在两份原有源整数电流下的正概率。全程只用原临界态。这一列和前文逆对数结论的选列可分别取。
 
-固定外端用中间壳求和的原始方法已有。这里用泡图增长选出一列尺度，同时对每个固定幂的融合半径、全部允许的确定位点获得常数。下面的推导还容许两点振幅在边际剧烈振荡。[原有中间壳估计及保护尺度 (8)–(9)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/mixed-root-bridge.md#L120-L144)
+固定外端用中间壳求和的原始方法已有。这里用泡图增长选出一列尺度，同时对每个固定幂的融合半径、全部允许的确定位点获得常数。下面的推导还容许两点振幅在边际剧烈振荡。[原有中间壳估计及保护尺度 (8)–(9)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/mixed-root-bridge.md#L120-L144)
 
 ## 泡图增长记录
 

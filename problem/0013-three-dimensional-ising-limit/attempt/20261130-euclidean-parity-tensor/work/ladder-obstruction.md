@@ -77,7 +77,7 @@ Thus linear raw price cannot uniformly bound the old affine denominator, even af
 
 ## 5. The obstruction survives the full integer current
 
-Use exactly the current-to-FK coupling stated in the read-only [shared-parity-routing source](https://github.com/ACACIA0047/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md): add each edge absent from a current's positive support independently with probability \(1-e^{-\beta}\). The resulting FK graph has parameter \(1-e^{-2\beta}\), and in a source sector its FK marginal is the usual FK law conditioned on source compatibility.
+Use exactly the current-to-FK coupling stated in the read-only [shared-parity-routing source](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/shared-parity-routing.md): add each edge absent from a current's positive support independently with probability \(1-e^{-\beta}\). The resulting FK graph has parameter \(1-e^{-2\beta}\), and in a source sector its FK marginal is the usual FK law conditioned on source compatibility.
 
 The edge weights make the conditional law explicit. A closed FK edge forces \(n_e=0\), with weight \(e^{-\beta}\). On an open FK edge, summing current weights within each parity gives
 \[

@@ -69,5 +69,5 @@ $$
 $$
 有限维部分已有弱收敛，故每阶强收敛。结合指数尾得 $A_R$ 强收敛，同时给 2 和 3。此推导不调用旋转不变性或高阶分离点连续性。
 
-[smooth]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/replica-comparison.md
-[raw]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/mixed-replica-tilt.md
+[smooth]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/replica-comparison.md
+[raw]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-scale-path/work/mixed-replica-tilt.md

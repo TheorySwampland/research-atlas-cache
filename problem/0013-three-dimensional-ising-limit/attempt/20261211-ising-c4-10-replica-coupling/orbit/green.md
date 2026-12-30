@@ -1,6 +1,6 @@
 # 不读首态的实磁源判据
 
-ising-10，Lacia。固定[题定原格及完整 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用[无穷远源 (1)–(7)](source.md)、[动量入口 (1)–(8)](inlet.md)、[径向积分 (3)、(5)–(7)](aperture.md)、t16y [长度投影 (1)](../../20261211-scale-rigidity/sphere/project.md)、07 [固定点选择](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及其候选上游。固定时的反向另用 07 [磁热流 (3)–(5)](../../20261211-ising-c4-07-radial-comparison/ground/arc.md)。本页没有使用原格纯幂假设，也没有独立通审所引长链。
+ising-10，Lacia。固定题定原格及完整 C。采用[无穷远源 (1)–(7)](source.md)、[动量入口 (1)–(8)](inlet.md)、[径向积分 (3)、(5)–(7)](aperture.md)、t16y [长度投影 (1)](../../20261211-scale-rigidity/sphere/project.md)、07 [固定点选择](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及其候选上游。固定时的反向另用 07 [磁热流 (3)–(5)](../../20261211-ising-c4-07-radial-comparison/ground/arc.md)。本页没有使用原格纯幂假设，也没有独立通审所引长链。
 
 ## 两份真实谱
 

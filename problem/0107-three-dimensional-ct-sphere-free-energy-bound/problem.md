@@ -1,6 +1,6 @@
 # 107. Universal stress-tensor / sphere-free-energy bound in three-dimensional CFT
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-107)
+Main comparison table
 
 Stable problem ID: 107. Admitted 2026-10-26.
 
@@ -8,7 +8,7 @@ Research and assessment date: **2026-10-26**, Asia/Shanghai.
 
 **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-[Admission and audits](../records/broad-expansion-third-admission-audit-2026-10-26.md) · [Screening S01](../records/hep-th-broad-expansion-screening-2026-10-23.md#s01-a-universal-3d-stress-tensor--sphere-free-energy-bound) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+Admission and audits · Screening S01 · Evaluation criteria
 
 ## Fixed proposition
 
@@ -90,4 +90,4 @@ A genuine counterexample would invalidate the claimed universal ratio endpoint a
 
 ## Relation to existing atlas targets
 
-The [six-dimensional a-theorem, #12](12-six-dimensional-a-theorem.md), concerns anomaly monotonicity along bulk flows. The [AdS4 boundary F inequality, #101](101-ads4-boundary-f-inequality.md), compares boundary fixed points while holding an ambient theory fixed. Here the comparison is between two observables of each autonomous three-dimensional CFT, with no flow or AdS ambient theory required. The all-point OS-positivity target in the same admission batch instead asks whether a weak local axiom set implies positivity; it supplies neither the global sphere functional nor this numerical inequality.
+The six-dimensional a-theorem, #12, concerns anomaly monotonicity along bulk flows. The [AdS4 boundary F inequality, #101](https://github.com/TheorySwampland/ads-boundary-flow/blob/main/research/ads4-boundary-f-inequality/input/101-ads4-boundary-f-inequality.md), compares boundary fixed points while holding an ambient theory fixed. Here the comparison is between two observables of each autonomous three-dimensional CFT, with no flow or AdS ambient theory required. The all-point OS-positivity target in the same admission batch instead asks whether a weak local axiom set implies positivity; it supplies neither the global sphere functional nor this numerical inequality.

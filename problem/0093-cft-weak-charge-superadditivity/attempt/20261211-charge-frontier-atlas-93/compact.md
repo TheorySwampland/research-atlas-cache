@@ -112,7 +112,7 @@ $$
 E(\lambda)\ge E(\mu)+E(\nu)\ge f(mk)+f(nk).
 $$
 
-对所有原标签取最小即证。此处复用了[旧稿的整数分块](https://github.com/ACACIA0047/cft-charge-convexity/blob/31d7ca168067b994ddb8f9cbd3a9fa31449b59de/research/cft-weak-charge-superadditivity/work/product-spectrum.md)。允许拆分的对象现在是带有任意紧群不变约束的标签。
+对所有原标签取最小即证。此处复用了[旧稿的整数分块](https://github.com/TheorySwampland/cft-charge-convexity/blob/31d7ca168067b994ddb8f9cbd3a9fa31449b59de/research/cft-weak-charge-superadditivity/work/product-spectrum.md)。允许拆分的对象现在是带有任意紧群不变约束的标签。
 
 ## CFT 范围
 

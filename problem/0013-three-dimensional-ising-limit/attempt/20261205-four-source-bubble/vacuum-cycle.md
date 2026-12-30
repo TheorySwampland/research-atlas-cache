@@ -5,7 +5,7 @@
  \boxed{\quad P_{00}(a,b,c,d\text{ 同簇})
              \ \ge\ \max_{i<j}C_i C_j .\quad}                         \tag{1}
 \]
-右边是三条无向 Hamilton 圈中最大的二点乘积，常数 \(1\) 在自由树上可达到。结合仓内已有的圈上界，四站同簇率与这个最大值上下同阶，常数独立于点的位置、耦合和图的大小。以下下界没有假设四阶累积量小。[四站 Hamilton 圈上界 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-magnetic-angle.md) · [此前带四点缺口条件的下界 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md)
+右边是三条无向 Hamilton 圈中最大的二点乘积，常数 \(1\) 在自由树上可达到。结合仓内已有的圈上界，四站同簇率与这个最大值上下同阶，常数独立于点的位置、耦合和图的大小。以下下界没有假设四阶累积量小。[四站 Hamilton 圈上界 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-magnetic-angle.md) · [此前带四点缺口条件的下界 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md)
 
 ## 先扣除两簇各接一对的权重
 
@@ -68,7 +68,7 @@
 
 在[共同尺度](four-point.md)上，取四枚边长各为 \(R\) 的小固定倍数、两两相距 \(\ge\delta R\) 的格盒 \(W_i\)，全部装入 \(Q_{R/64}\)。记 \(\chi_R=\sum_{Q_R}G,\ h_R=\chi_R/R^3\)。存在 \(c>0\)，使以下事件在原双真空中概率至少为 \(c\)：有同一枚分量在四个 \(W_i\) 中**各有至少 \(c\chi_R\) 个站**。常数可依赖盒形和间距。
 
-具体地，令 \(m_i(C)=|C\cap W_i|,\ Y=\sum_C\prod_i m_i(C)\)。不同盒之间 \(G\asymp_\delta h_R\)，由 (1) 有 \(EY\gtrsim\chi_R^4\)。二次矩中若由两个不同分量各接四站，整簇揭露后在余图用四站圈上界及 GKS，贡献至多 \(C\chi_R^8\)。同一簇接八个标记时用已有的八站 Hamilton 圈上界。每个体窗仅有两个标记，因此每窗最多出现一条窗内圈边。该边在两端均匀求和后的平均 \(O(\chi_R/R^3)\)，不同的窗内边用不同的求和变量。所有跨窗边至多 \(C h_R\)。所以 \(EY^2\lesssim\chi_R^8\)。舍去某一 \(m_i(C)<\eta\chi_R\) 的项时，用三站圈上界，其期望损失至多 \(C\eta\chi_R^4\)。对四窗求和、固定小 \(\eta\)，再用二矩法即得所述正概率。[三、四、八站圈估计与簇质量截断](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md)
+具体地，令 \(m_i(C)=|C\cap W_i|,\ Y=\sum_C\prod_i m_i(C)\)。不同盒之间 \(G\asymp_\delta h_R\)，由 (1) 有 \(EY\gtrsim\chi_R^4\)。二次矩中若由两个不同分量各接四站，整簇揭露后在余图用四站圈上界及 GKS，贡献至多 \(C\chi_R^8\)。同一簇接八个标记时用已有的八站 Hamilton 圈上界。每个体窗仅有两个标记，因此每窗最多出现一条窗内圈边。该边在两端均匀求和后的平均 \(O(\chi_R/R^3)\)，不同的窗内边用不同的求和变量。所有跨窗边至多 \(C h_R\)。所以 \(EY^2\lesssim\chi_R^8\)。舍去某一 \(m_i(C)<\eta\chi_R\) 的项时，用三站圈上界，其期望损失至多 \(C\eta\chi_R^4\)。对四窗求和、固定小 \(\eta\)，再用二矩法即得所述正概率。[三、四、八站圈估计与簇质量截断](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md)
 
 现在取一个固定光滑磁窗 \(f_R\)，在上述各窗及第五枚宏观窗上有正下界。独立均匀抽 \(b\in W_1\)、\(a\) 在第五窗，两者相距固定正比例 \(R\)。令 \(H_b\) 表示 \(C_b\) 在四个 \(W_i\) 各含至少 \(c\chi_R\) 站。在同一列尺度上有
 \[

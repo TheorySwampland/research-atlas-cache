@@ -86,5 +86,5 @@ In the geometry of the common-cell route, \(m\asymp M=R^\mu\) and \(s_0\asymp R/
 
 **Remaining input.** The currently proved common-cell supply uses a slow diagonal in \(M\) and only supplies distance \(O(R/T(M))\) for an arbitrarily prescribed fixed refinement function, before the diagonal is taken. It does not supply the simultaneous polynomial rates of D3. No constant Binder floor follows from it yet. The finite formula D1 is applicable without polynomial parameters, and D2 can use the full observed potential distribution. A genuine next gain must lower-bound its numerator on the original measure or control the needed geometric approach rates; the FK many-contact event alone does not imply either condition.
 
-[BG]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-backbone-gap.md
-[FOUR]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/plane-overlap-pressure.md
+[BG]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-backbone-gap.md
+[FOUR]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/plane-overlap-pressure.md

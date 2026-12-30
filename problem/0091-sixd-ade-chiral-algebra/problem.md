@@ -1,6 +1,6 @@
 # 91. ADE chiral-algebra identification in six-dimensional (2,0) theories
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-91) · [Admission and audits](../records/sixd-q-cohomology-admission-audit-2026-10-22.md) · [Initial survey](../records/sixd-q-cohomology-research-2026-10-19.md) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+Main comparison table · Admission and audits · Initial survey · Evaluation criteria
 
 Stable problem ID: 91. Formulated 2026-10-19; clarified, audited and admitted 2026-10-22. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -46,7 +46,7 @@ The first clause includes all OPE coefficients and relations; the second identif
 
 **Precision A.** The theory family, local sector, supercharge, vertex-algebra version, level, equivalence and physical completeness condition are fixed. This is a protected-sector identification within the standard theory, not an assertion that a conjectural CE model defines the exact theory.
 
-**Open-status verdict: Supported open.** The original source states the bulk identification as Conjecture 1. [Woolley, 2506.08094v2, Section 4 and conclusions](https://arxiv.org/html/2506.08094v2) still treats the correspondence conjecturally while extracting finite-rank protected data and holographic checks. The October 22 review found no general proof or refutation of the complete ADE statement. Low-rank OPE uniqueness and tests conditional on completeness do not establish the universal assertion. The [admission audit](../records/sixd-q-cohomology-admission-audit-2026-10-22.md) records the scope exclusions.
+**Open-status verdict: Supported open.** The original source states the bulk identification as Conjecture 1. [Woolley, 2506.08094v2, Section 4 and conclusions](https://arxiv.org/html/2506.08094v2) still treats the correspondence conjecturally while extracting finite-rank protected data and holographic checks. The October 22 review found no general proof or refutation of the complete ADE statement. Low-rank OPE uniqueness and tests conditional on completeness do not establish the universal assertion. The admission audit records the scope exclusions.
 
 ## Current significance
 
@@ -56,4 +56,4 @@ The first clause includes all OPE coefficients and relations; the second identif
 
 **Ranges and confidence:** physics Tier 2 lower–Tier 2 upper, medium; mathematics Tier 2 lower–Tier 2 upper, medium. Ratings assess the complete affirmative proposition. A counterexample must identify which clause fails; its importance depends on whether it changes the predicted protected sector or only the chosen physical generator assignment.
 
-The relation to [#88](88-schur-graviton-completeness.md) is methodological, not a logical implication. [#92](92-sixd-exceptional-cohomology-symmetry.md) concerns a different supercharge and a larger cohomology. A bare representation extension in #92 does not establish either clause here.
+The relation to #88 is methodological, not a logical implication. [#92](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/main/research/sixd-exceptional-cohomology-symmetry/input/92-sixd-exceptional-cohomology-symmetry.md) concerns a different supercharge and a larger cohomology. A bare representation extension in #92 does not establish either clause here.

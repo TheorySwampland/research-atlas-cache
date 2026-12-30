@@ -108,7 +108,7 @@ $$
 **限制。** (1) 的非热收缩尚未在真实邻域中验证。这里消掉的是对临界点的先验定位、对全部可能轨道的统一估计，以及另证不存在离散伸缩周期的需求。[有限验证](certificate.md)处理计算闭合性，[反向构造](trigger.md)说明它与算子解耦预期的关系。
 
 [idea]: https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/approximate-renormalization.zh.md
-[statement]: https://github.com/ACACIA0047/constructive-qft-comparator/blob/main/problem/ising-3d/scaling-limit/statement.zh.md
+[statement]: https://github.com/ACACIA0047/constructive-qft--comparator/blob/847c926ad7598d9804d7a162d8ab45c75e4f470b/problem/ising-3d/scaling-limit/statement.zh.md
 [dim]: ../../20261213-single-source-dynamics/work/dimension.md
 [local]: ../../20261211-tangent-uniqueness/transport/local.md
 [fix]: ../../20261211-ising-c4-07-radial-comparison/flow/fixed.md

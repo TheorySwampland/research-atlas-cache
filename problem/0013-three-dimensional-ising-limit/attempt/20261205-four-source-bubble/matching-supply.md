@@ -17,7 +17,7 @@
 取前文的可用尺度（长度单位可乘固定常数），令 \(h_R=u_R/R^3,\ J_R=u_R^2/R^3,\ u_R=\sum_{Q_R}G\)。在所用固定几何上，远两点与 \(h_R\) 可比，故两枚分离端窗的磁权 \(V_{AB}=\sum f_A(a)f_B(b)G(a,b)\asymp R^3u_R\)。其两端抽样相对于一枚覆盖诸窗的固定宽窗有有界密度。固定站的一访率至多 \(Ch_R\)。
 
 使用原本色根 \(P\) 的两个已有估计。其一，存在 \(k_l=l^{3/2-o(1)}\)，对任意 \(D>0\)，一个预定站 \(x\) 属于 \(P\)、两端离 \(x\) 超过 \(3l\)、但 \(P\cap(x+Q_{2l})\) 不足 \(k_l\) 站的概率至多 \(C_D h_R l^{-D}\)。这是仅对真根局部降温得到的厚度。其二，记
-\(U_l(x)=\sum_{z\in P,\ |z-x|\le C_0l}G(x-z)\)，\(C_0\) 是可预定的大常数。工作窗扩大固定比例后，其中 \(x\in P\) 且 \(U_l(x)>C B_{C'l} t^2\) 的站数期望至多 \(C u_R e^{-t}\)。二者均可先用宽窗后由端权比较移到上述分离窗。[局部降温及有标记的势，式 (4)–(6)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-root-distribution.md)
+\(U_l(x)=\sum_{z\in P,\ |z-x|\le C_0l}G(x-z)\)，\(C_0\) 是可预定的大常数。工作窗扩大固定比例后，其中 \(x\in P\) 且 \(U_l(x)>C B_{C'l} t^2\) 的站数期望至多 \(C u_R e^{-t}\)。二者均可先用宽窗后由端权比较移到上述分离窗。[局部降温及有标记的势，式 (4)–(6)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-root-distribution.md)
 
 因 \(r=R^\theta\)，在工作窗中所有被访站同时满足厚度下界和势上界 \(D_r=C B_{C'r}(\log R)^4\)，除了对每个 \(K\) 为 \(O_K(R^{-K})\) 的普通概率。前项对全部 \(O(R^3)\) 站并界，后项取 \(t=(\log R)^2\)。磁端与工作窗保持固定正比例距离。于是每枚访问的 \(r\) 胞，在固定倍扩胞里至少有 \(k_r\) 站；每枚扩胞中的同色点数至多为 \(H_r=C D_r/q(C'r)=r^{3/2+o(1)}\)，因为任选其中一个根点，胞内每站至少向它贡献 \(q(C'r)\)。
 
@@ -43,7 +43,7 @@
                   \sup_{|v|\le Cr} E C_v^j
                         \le C_j J_R B_{C R}^{j-1}=R^{o(1)}.           \tag{3}
 \]
-给每根各补独立真空仅作上盖。固定第一枚共同站后，把余下 \(j-1\) 站的两份有序访问链相乘，对每对排列用 Cauchy–Schwarz，沿各自平方链逐站求和，每次至多付 \(B_{CR}\)。两套第一站的外腿各付 \(C h_R\)，在 \(W\) 求和给 \(C J_R\)。这也可直接由既有带标的任意阶共站估计取得；平移只改变蓝端窗，被同一固定较宽窗以常数比支配。[原两根的平移共站矩，式 (5) 的推导](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/root-translation-volume.md)
+给每根各补独立真空仅作上盖。固定第一枚共同站后，把余下 \(j-1\) 站的两份有序访问链相乘，对每对排列用 Cauchy–Schwarz，沿各自平方链逐站求和，每次至多付 \(B_{CR}\)。两套第一站的外腿各付 \(C h_R\)，在 \(W\) 求和给 \(C J_R\)。这也可直接由既有带标的任意阶共站估计取得；平移只改变蓝端窗，被同一固定较宽窗以常数比支配。[原两根的平移共站矩，式 (5) 的推导](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/root-translation-volume.md)
 
 在厚度合格的报告，每个参与匹配的红点附近 \(Cr\) 内至少有 \(k_r\) 个蓝点。红端各不相同，故
 \(k_r M_r\le\sum_{|v|\le Cr} C_v\)。Minkowski 及 (3) 给 \(E M_r^j\le r^{3j/2+o(1)}\)；例外上用 \(M_r\le |W|\)，并为固定 \(j\) 选充分高次的坏事件尾。取 \(j=1,2\) 合并 (2) 与 Paley–Zygmund，得 (1) 前两项；给定 \(\theta,\eta,K\) 后再取充分大但固定的 \(j\)，即得最后一项。
@@ -60,7 +60,7 @@
 \(\lambda_r=\min\{1,c q(Cr)^2 k_r^2/(D'_r)^2\}=r^{-o(1)}\)
 的跨色二点平方加权和（必要时缩小一侧总荷）。
 
-冻结原根后，已有的分散胞二矩估计在**同一份独立双真空**中给真实桥概率至少 \(c\min(1,N_r\lambda_r)\)。对原报告求平均，可由覆盖端窗的原四点 \(C d_{f_R}\) 支付。这用到了两根未偏置的真实端权、全部交叉端口和有界重叠。[多胞磁荷接通 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md)
+冻结原根后，已有的分散胞二矩估计在**同一份独立双真空**中给真实桥概率至少 \(c\min(1,N_r\lambda_r)\)。对原报告求平均，可由覆盖端窗的原四点 \(C d_{f_R}\) 支付。这用到了两根未偏置的真实端权、全部交叉端口和有界重叠。[多胞磁荷接通 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md)
 
 若 \(N_r\ge r^\eta\)，还能将合格报告上的条件桥概率提高到 \(1-o(1)\)。取 \(0<\xi<\eta/3\)，贪心保留间距 \(\ge r^{1+\xi}\) 的胞，至少保留 \(c r^{\eta-3\xi}\) 枚。各胞缩荷使桥计数的均值恰为 \(\lambda_r\)，本胞二矩 \(\le C(\lambda_r+\lambda_r^2)\)。两不同胞的异簇项不超过均值乘积；同簇三圈各含至少两条跨胞腿，四站圈式给协方差至多 \(C[q(c r^{1+\xi})/q(Cr)]^2\lambda_r^2=r^{-3\xi+o(1)}\lambda_r^2\)。所以全部胞的相对方差趋零。合格报告上每枚联合胞至多有 \(r^{3/2+o(1)}\) 个红站，由总势上界可知。因此 \(r^{3/2+\eta}\) 个互不重复的近对也足够。式 (1) 说明，这一固定正幂的盈余在 \(r=R^\theta\) 不会以固定概率出现；在指数 \(3/2\) 附近，需比较慢因子、胞的分散程度及其真实下分位数。
 
@@ -73,4 +73,4 @@
 \]
 固定 \(r/R=\rho>0\) 时这是四个分离端窗下、真正尚未相交的普通样本上的正份额（若 \(d_{f_R}\to0\)）。缩小 \(r/R\) 时，(4) 写出了当前证明所损失的概率。
 
-在附加的单质量 Yukawa 切核分支上，已有真根定理供应 \(M\to\infty\) 个互隔的共同粗胞，\(s\asymp R/M,\ M=R^{o(1)}\)，且原四个端窗与内窗固定分离。以固定正概率每个共同胞两根都深访，厚度界可在全部内站同时施加，因为 \(s=R^{1-o(1)}\)。各胞两侧各取 \(k_s=s^{3/2-o(1)}\) 个真站，隔开扩大胞后得到 \(M_{Cs}\ge c M k_s\)。若 \(d_{f_R}\to0\)，还可同时要求两根整程分离。此处已有 \(s=o(R)\) 的常数概率近遇供应，但粗胞数 \(M\) 可以增长很慢，尚无 \(M\lambda_s\) 的正下界。[单质量切核的普通四远端共同胞](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/yukawa-bare-root-box.md)
+在附加的单质量 Yukawa 切核分支上，已有真根定理供应 \(M\to\infty\) 个互隔的共同粗胞，\(s\asymp R/M,\ M=R^{o(1)}\)，且原四个端窗与内窗固定分离。以固定正概率每个共同胞两根都深访，厚度界可在全部内站同时施加，因为 \(s=R^{1-o(1)}\)。各胞两侧各取 \(k_s=s^{3/2-o(1)}\) 个真站，隔开扩大胞后得到 \(M_{Cs}\ge c M k_s\)。若 \(d_{f_R}\to0\)，还可同时要求两根整程分离。此处已有 \(s=o(R)\) 的常数概率近遇供应，但粗胞数 \(M\) 可以增长很慢，尚无 \(M\lambda_s\) 的正下界。[单质量切核的普通四远端共同胞](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/yukawa-bare-root-box.md)

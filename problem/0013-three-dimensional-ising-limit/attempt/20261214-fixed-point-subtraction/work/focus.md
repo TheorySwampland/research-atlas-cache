@@ -172,4 +172,4 @@ $z^{-\delta} r^{\delta-1/2}e^{-r^2/z}$，与 $J f$ 配对并消去高斯后只�
 [fixed]: ../../20261211-conformal-locality/light/fixed.md
 [select]: ../../20261211-conformal-locality/light/selection.md
 [end]: ../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md
-[rg]: https://github.com/ACACIA0047/research-atlas-cache/blob/eed7d28fa94814eac9f6610fff0a7ad37f345197/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/rgplus.md
+[rg]: https://github.com/TheorySwampland/research-atlas-cache/blob/eed7d28fa94814eac9f6610fff0a7ad37f345197/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/rgplus.md

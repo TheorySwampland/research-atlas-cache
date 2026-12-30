@@ -13,7 +13,7 @@ T^{[a]}=L_{-1}^{a}/a!,\qquad L_1^{[a]}=L_1^a/a!.
 \tag{1}
 \]
 
-These are part of the stated seed premise in [the canonical permutation top construction](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md#canonical-top). Plain mode closure alone would not imply all the needed divided positive operators. Put
+These are part of the stated seed premise in [the canonical permutation top construction](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md#canonical-top). Plain mode closure alone would not imply all the needed divided positive operators. Put
 
 \[
 J=S_1,\qquad P=S_n,\qquad
@@ -21,7 +21,7 @@ J=S_1,\qquad P=S_n,\qquad
 \tag{2}
 \]
 
-The canonical twisted module has top literally `P=S_n`. However, [the original magnetic conductor](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-positive-level-reciprocity.md#one-top-conductor-for-every-grade) is defined on
+The canonical twisted module has top literally `P=S_n`. However, [the original magnetic conductor](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/charged-positive-level-reciprocity.md#one-top-conductor-for-every-grade) is defined on
 
 \[
 L_+=M\cap P_h^+,\qquad L_-=\sigma L_+,
@@ -30,7 +30,7 @@ L_+=M\cap P_h^+,\qquad L_-=\sigma L_+,
 \tag{3}
 \]
 
-for the chosen actual magnetic model `M`. Its source states explicitly that `H≅V_n` does not identify the top lattices as `m` varies. The canonical construction instead embeds the opposite top as the literal dual of `S_n`, normalized by evaluation. For a nonperfect seed it only proves that the annihilation map lands in the neutral dual lattice; [its selected discriminant image](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md#nonperfect-seed) remains an extra arithmetic input.
+for the chosen actual magnetic model `M`. Its source states explicitly that `H≅V_n` does not identify the top lattices as `m` varies. The canonical construction instead embeds the opposite top as the literal dual of `S_n`, normalized by evaluation. For a nonperfect seed it only proves that the annihilation map lands in the neutral dual lattice; [its selected discriminant image](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/permutation-top-lattice.md#nonperfect-seed) remains an extra arithmetic input.
 
 Consequently a comparison with (2) cannot be inserted into the magnetic formulas merely by replacing the symbol `delta_top` with `delta_S,n`. The results below concern exactly the specified seed `S` and `B_V`.
 
@@ -261,7 +261,7 @@ Indeed, if `pi^(-s)omega∈S_2`, its mode of index one is `pi^(-s)L_0` and must 
 Consequently the exact one-slot contribution to the earlier signed weight-two state cost is
 `v_pi(12)-delta-v_pi(D)`, with no conformal-content subtraction. The other current multidegrees retain their own costs. In particular, state integrality of that complete Casimir at unit original `c` requires `D/12∈R`; it cannot be justified from a weaker target containing the factor `n` alone.
 
-There is an inherited direct seed comparison which clarifies this boundary. The [full-grade corrected trace Casimir](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility/work/full-grade-trace-casimir.md#exact-trace-state) already proves
+There is an inherited direct seed comparison which clarifies this boundary. The [full-grade corrected trace Casimir](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility/work/full-grade-trace-casimir.md#exact-trace-state) already proves
 
 \[
 \kappa_n=(-1)^n\sum_{i,j,k\ge0}(-1)^j
@@ -280,6 +280,6 @@ S_n=S_n^\#\Longrightarrow D/12\in R.}
 \tag{23}
 \]
 
-The case `D=0` is read with valuation `+infinity`. Only critical-grade self-duality is needed for this conditional conclusion. The source's [pairing-layer analysis](https://github.com/ACACIA0047/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/primary-radical-filtration.md#the-pairing-filtration) already gives deeper structural constraints under hypothetical ternary failure, so (23) is not presented as a solution to that missing normalization problem.
+The case `D=0` is read with valuation `+infinity`. Only critical-grade self-duality is needed for this conditional conclusion. The source's [pairing-layer analysis](https://github.com/TheorySwampland/lin-pei-divisibility/blob/adaae4f7dae63e75d0921576afbdae399a83a47b/research/lin-pei-divisibility-2/work/primary-radical-filtration.md#the-pairing-filtration) already gives deeper structural constraints under hypothetical ternary failure, so (23) is not presented as a solution to that missing normalization problem.
 
 The new Hasse splittings above show which actual low-grade Gram blocks must already occur inside this critical seed discriminant. Equation (21) removes a needless conformal-content freedom in the earlier state-cost interface. None of these conclusions constructs a critical self-dual seed order, bounds the specified magnetic conductor by the critical seed conductor, or permits cancellation of the original scalar `c`.

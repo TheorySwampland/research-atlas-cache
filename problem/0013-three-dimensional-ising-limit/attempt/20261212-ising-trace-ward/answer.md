@@ -6,11 +6,11 @@ Lacia，`ising-trace`，`t17z`。固定三维立方格 $\mathbb Z^3$，只耦合
 
 ## 题面究竟指定了什么
 
-[Atlas #13](../../problem.md)（文件版本 `24f1092a`）和 [Comparator C][C]（`e07f0cf4`）都指定自旋场。两者都没有指定一个格点应力，亦没有预设格点 Weyl 变形如何改变键强。
+[Atlas #13](../../problem.md)（文件版本 `24f1092a`）和 Comparator C（`e07f0cf4`）都指定自旋场。两者都没有指定一个格点应力，亦没有预设格点 Weyl 变形如何改变键强。
 
 * 对 $M_a(f)=a^3\sum_x \sigma_x f(ax)$，C 要同一态下某个只依赖 $a$ 的正单位 $z(a)$，使 $z(a)M_a$ 沿**所有正格距** $a\downarrow0$ 在 $\mathcal S'(\mathbb R^3)$ 弱收敛，全部有限组实 Schwartz 窗的混合矩收敛，极限律非零。还有第二项量词。任意另一确定正单位、任意趋零格距列，只要已有非零弱极限，它就是同一极限场乘正常数的律。此处没有一并假设另一列的矩收敛。
 * #13 要 $z(a)=c a^{-\Delta_\sigma}$，$1/2<\Delta_\sigma<1$，还要全阶矩、标量 OS 诸条件、同一极限律非高斯、分离光滑核、$S_2(x,y)=|x-y|^{-2\Delta_\sigma}$，及在点和像均有限的互异构形上一切 Möbius 变换的协变性，含反演和特殊共形变换。
-* [本机 A、B 核验记录][ab] 及[同列四阶见证][fourth]给出一条欧氏非高斯 QFT 子列。这里沿用原有核验范围，本端没有重编。若只有另一条尺度不变切线，必须再说明其非高斯性及 OS 条件。完整 C 的同律量词可以直接把已有见证搬到同一个场。仅有 [D、E][D] 的存在量词也不能代替 C。
+* [本机 A、B 核验记录][ab] 及[同列四阶见证][fourth]给出一条欧氏非高斯 QFT 子列。这里沿用原有核验范围，本端没有重编。若只有另一条尺度不变切线，必须再说明其非高斯性及 OS 条件。完整 C 的同律量词可以直接把已有见证搬到同一个场。仅有 D、E 的存在量词也不能代替 C。
 
 单独的[应力原问题][stress]（文件版本 `aec2a9b8`）在实际磁极限上要求局部性和带接触的平移 Ward 等式。以 $T$ 表同一切线上的对称应力，单位选
 $$
@@ -215,11 +215,9 @@ $$
 
 针对有外场的平面检验，[有限正面源 (1)–(3)](sheet.md)用一张固定有限的正源表就可以控制真迹速率。由[真面极值 (1)](extremum.md)，有正间距的有界体读数若在一处实基场对所有面源方向有同向局部极值，则其**倾斜均值**与该片源无关。这没有证明零场对正方向有同样的极值，也没有证明所有体读数本身恒定。
 
-[C]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
-[D]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#d-尺度协变的量子场论
 [ab]: ../../../../../research-task/task/research-swarm/ising/result.md#lean
 [fourth]: ../../../../../research-task/task/research-swarm/ising/result.md#positive-fourth
-[stress]: ../../../../../Topic/ising-model-cache/research/critical-3d-ising-stress-reconstruction/input/problem.md
+[stress]: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-reconstruction/input/problem.md
 [contact]: ../20261211-conformal-locality/stress/contact.md
 [trace]: ../20261211-conformal-locality/stress/trace.md
 [compact]: ../20261211-conformal-locality/trace/compact.md

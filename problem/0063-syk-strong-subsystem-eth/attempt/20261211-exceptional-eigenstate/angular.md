@@ -338,4 +338,4 @@ $$
 
 固定样本后，在整个正宇称谱的 $2^{N/2-1}$ 个单位本征态代表上对 (1) 的上界作并集估计。再利用独立 $SO(N)$ 旋转在四次系数空间上正交、在自旋空间上由保宇称的酉共轭实现，即回到原样本律。前者由四阶外幂给出，后者可由坐标平面旋转的生成元 $\gamma_i\gamma_j/2$ 直接检验。由于 $2p<N$，所用各列的边际就是上述 Haar 标架分布。概率指数上界为 $\frac{\log 2}{2}+\frac p2\log(1-a^{2/p})$，其在 (18) 的阈值以上严格为负。有限个乃至 $\exp(o(N))$ 个预先给定的相同阶数标架也可同时控制。
 
-这一步沿用[旧单元的选态旋转](https://github.com/ACACIA0047/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/selected-subsystem-eth.md)，替换了单态角度尾界。$p=1$ 时 (18) 只到 $1/\sqrt2$，$p=2$ 时到 $1-1/\sqrt2$。真空下界说明，继续只按任意单态估计再乘本征态数，不能对每个固定 $p$ 得到任意小阈值。仍需使用精确四次本征态的额外结构，或其作为同一样本中一族态的联合约束。原题的空带约定与整个固定子系统的迹范数也须保留。
+这一步沿用[旧单元的选态旋转](https://github.com/TheorySwampland/syk-r-concentration/blob/411fd04ba45ef1d7f078fe6322e1879fbd144ae1/research/syk-strong-subsystem-eth/work/selected-subsystem-eth.md)，替换了单态角度尾界。$p=1$ 时 (18) 只到 $1/\sqrt2$，$p=2$ 时到 $1-1/\sqrt2$。真空下界说明，继续只按任意单态估计再乘本征态数，不能对每个固定 $p$ 得到任意小阈值。仍需使用精确四次本征态的额外结构，或其作为同一样本中一族态的联合约束。原题的空带约定与整个固定子系统的迹范数也须保留。

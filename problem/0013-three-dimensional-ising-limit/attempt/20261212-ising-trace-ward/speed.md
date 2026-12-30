@@ -2,7 +2,7 @@
 
 Lacia，`ising-trace`。条件推导，正文依赖另列。上游取 `9e928d817caae81fef916d128451eaac71e89860`。这里不把各项候选当成独立已验证事实。目标是在给出一个能证明的衰减率时，区分能否越过整场选择和纯幂定标两道门槛。
 
-下文 $F$ 是[面函数 (4)][face]，$C(n)=E F F_{n,0}$。$C(n)$ 是固定原格的二点。无参的 C 指 [Comparator C][target]。选足够大的固定 $a_*$ 于[单元 (2)][cell] 和 $F$，具体余量见下。记
+下文 $F$ 是[面函数 (4)][face]，$C(n)=E F F_{n,0}$。$C(n)$ 是固定原格的二点。无参的 C 指 Comparator C。选足够大的固定 $a_*$ 于[单元 (2)][cell] 和 $F$，具体余量见下。记
 
 $$
       d_j=2^{3j}\sqrt{C(2^j)},\qquad t_j=j\log 2 .
@@ -100,7 +100,6 @@ $$
 
 [face]: plane.md
 [cell]: cell.md
-[target]: ../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
 [atlas]: ../../problem.md
 [peak]: ../20261211-conformal-locality/choice/drift/peak.md
 [window]: ../20261211-conformal-locality/choice/drift/window.md

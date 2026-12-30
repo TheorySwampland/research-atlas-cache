@@ -1,6 +1,6 @@
 # 63. Central-band strong subsystem ETH for fixed-q=4 SYK
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-63) · [Research and admission record](../records/hep-th-expansion-smatrix-resurgence-thermalization-2026-10-09.md)
+Main comparison table · Research and admission record
 
 Stable problem ID: 63. Reviewed 2026-10-09. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Supported open.**
 
@@ -49,7 +49,7 @@ $$
 
 **Mathematics: Tier 2 (subdivision unresolved).** Provides uniform reduced-density-matrix concentration for eigenstates of a strongly correlated Clifford random Hamiltonian. The tier reflects this additional operator-level control; it does not assume a general universality method or elevate the result merely because the number of eigenvectors is exponential. The subdivision remains sensitive to the fixed-subsystem and central-band scope.
 
-**Cross-field contribution.** Turns a definite many-body ETH prediction into a uniform statement about reduced density matrices. It complements [#5](05-syk-sine2-universality.md), which concerns eigenvalue correlations; neither conclusion follows from the other alone.
+**Cross-field contribution.** Turns a definite many-body ETH prediction into a uniform statement about reduced density matrices. It complements [#5](https://github.com/TheorySwampland/syk-r-concentration/blob/main/research/syk-sine2-universality/input/05-syk-sine2-universality.md), which concerns eigenvalue correlations; neither conclusion follows from the other alone.
 
 **Limits.** The probability is taken after the eigenvector supremum, not after averaging the reduced state over disorder. The result would imply thermal local values for energy-dephased states supported in this band. Off-diagonal ETH, equilibration around those values, relaxation times, entropy-suppressed fluctuation rates and Gaussian matrix-element statistics require additional results.
 

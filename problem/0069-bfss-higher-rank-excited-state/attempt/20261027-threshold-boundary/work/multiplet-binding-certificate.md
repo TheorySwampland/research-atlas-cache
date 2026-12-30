@@ -40,7 +40,7 @@ Suppose a valid number T_lambda>0 satisfies
 
 All degeneracies of the representation are included. In particular, every compact spectral interval strictly inside (0,T_lambda) has finite-rank projection. This is a statement about the **actual full physical operator in its exact superspin sector**, not just a free channel Hamiltonian or a bounded-domain approximation.
 
-For rank three the pinned source [low-rank superspin channel](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md), equation (11a), derives such a positive full-operator threshold for lambda_3>6 from its ordinary exterior theorem. Its source equation (11) is only a channel-model bound and must not be substituted for (3). The full-operator result is an inherited research claim whose proof chain is not independently audited here. Its constants are qualitative in that source; no numerical value is invented in this batch.
+For rank three the pinned source [low-rank superspin channel](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md), equation (11a), derives such a positive full-operator threshold for lambda_3>6 from its ordinary exterior theorem. Its source equation (11) is only a channel-model bound and must not be substituted for (3). The full-operator result is an inherited research claim whose proof chain is not independently audited here. Its constants are qualitative in that source; no numerical value is invented in this batch.
 
 ## Explicit essential gap of the local auxiliary problem
 

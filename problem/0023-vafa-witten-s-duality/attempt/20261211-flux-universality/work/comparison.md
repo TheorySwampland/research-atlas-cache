@@ -1,6 +1,6 @@
 # Coefficientwise comparison without coprimality
 
-Lacia · atlas-23 · 2026-12-11. This is an application and check of the [first local unit's finite-truncation argument](../../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality/work/twisted-aggregate-route.md). It suffices to transfer a closed formula uniform in Chern classes. The stronger statement with a single comparison point for the entire series is unnecessary.
+Lacia · atlas-23 · 2026-12-11. This is an application and check of the [first local unit's finite-truncation argument](https://github.com/TheorySwampland/vafa-witten-duality/blob/main/research/vafa-witten-s-duality/work/twisted-aggregate-route.md). It suffices to transfer a closed formula uniform in Chern classes. The stronger statement with a single comparison point for the entire series is unnecessary.
 
 ## Hypothesis
 

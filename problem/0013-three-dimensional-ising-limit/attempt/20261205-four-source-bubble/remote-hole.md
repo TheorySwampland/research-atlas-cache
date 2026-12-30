@@ -30,7 +30,7 @@
  |a-v|_2>(1+\epsilon)|a-u|_2,\qquad
  |c-u|_2>(1+\epsilon)|c-v|_2 .
 \]
-使用仓内关于原二点的定量比较：在大格距，\(G(x)=K(|x|_2)+O_\xi(|x|^{-2+\xi})\)，其中 \(rK(r)\) 为非负 Yukawa 质量混合的 Laplace 变换，随 \(r\) 不增。在此边际，固定比例距离上误差为 \(o(h)\)，例如取 \(0<\xi<1/2\)。因此 \(G(a,v)G(u,c)/[G(a,u)G(v,c)]\le1-\epsilon'\)。原四点两种配对共用同一分子 \(-U_4/2\)，其值至多为较小的配对权，给出原分离率下界。这一步没有假定切核是单质量或单幂律。另选 \(|u-v|_2\) 小于到六个反射像点距离的 \(1/20\)。同一核比较使六条镜像腿之和小于 \(G(u,v)/2\)。按首次出面反射普通骨架，离开立方的权由这六项之和上盖，给出所需的留盒概率。[原格与径向核的定量比较 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md) · [六面骨架比较](https://arxiv.org/html/2011.02814#S3) · [三维二点极限的旋转不变性](https://arxiv.org/abs/2611.35889)
+使用仓内关于原二点的定量比较：在大格距，\(G(x)=K(|x|_2)+O_\xi(|x|^{-2+\xi})\)，其中 \(rK(r)\) 为非负 Yukawa 质量混合的 Laplace 变换，随 \(r\) 不增。在此边际，固定比例距离上误差为 \(o(h)\)，例如取 \(0<\xi<1/2\)。因此 \(G(a,v)G(u,c)/[G(a,u)G(v,c)]\le1-\epsilon'\)。原四点两种配对共用同一分子 \(-U_4/2\)，其值至多为较小的配对权，给出原分离率下界。这一步没有假定切核是单质量或单幂律。另选 \(|u-v|_2\) 小于到六个反射像点距离的 \(1/20\)。同一核比较使六条镜像腿之和小于 \(G(u,v)/2\)。按首次出面反射普通骨架，离开立方的权由这六项之和上盖，给出所需的留盒概率。[原格与径向核的定量比较 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/lattice-magnetic-markov-reference.md) · [六面骨架比较](https://arxiv.org/html/2011.02814#S3) · [三维二点极限的旋转不变性](https://arxiv.org/abs/2611.35889)
 
 ## 按首次命中的查询计入热键
 
@@ -41,9 +41,9 @@
  \le \sum_{k\sim l\ {\rm in}\ \Gamma}
            \beta_c\, E_u[G(k,u)^2]\ {\cal A}(a,k;l,c).                \tag{3}
 \]
-右侧计两个方向。为说明尺度条件，简述有限图计数。在 \(H_i\) 中揭示 \(au+0\) 的根分量，从 \(v_i\) 在比较图 \(\Gamma_i\) 向 \(u\) 跨入该分量，按第一条跨边 \(lk\) 用 Simon–Lieb 上界。乘余图中 \(v_i,c\) 的二点。在分离的两份源流上交换揭簇次序，使 \(v_i\) 成为 \(lc\) 分量的一枚访问标记；通向 \(u\) 的两条比较腿逐项用 \(G(k,u)\) 上盖。将已揭的中性分量连同边界零键放回原图，正好要求较早的查询均避开这两个有源分量。对固定分离记录与给定的查询表，至多一个 \(i\) 可作首访；故右边只算一次各键的原分离权。[有限图双标换源 (10) 与首次命中式 (13)–(14)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/local-thermal-bridge.md)
+右侧计两个方向。为说明尺度条件，简述有限图计数。在 \(H_i\) 中揭示 \(au+0\) 的根分量，从 \(v_i\) 在比较图 \(\Gamma_i\) 向 \(u\) 跨入该分量，按第一条跨边 \(lk\) 用 Simon–Lieb 上界。乘余图中 \(v_i,c\) 的二点。在分离的两份源流上交换揭簇次序，使 \(v_i\) 成为 \(lc\) 分量的一枚访问标记；通向 \(u\) 的两条比较腿逐项用 \(G(k,u)\) 上盖。将已揭的中性分量连同边界零键放回原图，正好要求较早的查询均避开这两个有源分量。对固定分离记录与给定的查询表，至多一个 \(i\) 可作首访；故右边只算一次各键的原分离权。[有限图双标换源 (10) 与首次命中式 (13)–(14)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/local-thermal-bridge.md)
 
-左端每项至少为 \(c h^3-C(i-1)h^4\)。确实，先前查询从 \({\cal A}\) 中排去的未归一分离质量的均值至多 \(C(i-1)h^3\)，因为单个标记落在两源分量之一的概率由普通源加真空的一访上盖。用 \(w\) 在 \(V_0\) 的平均，\(\sum_w G(v_i,w)/|V_0|\le C h\)，即使 \(w\) 贴近 \(v_i\) 也成立。另一方面，全图 \(uv_i\) 骨架碰单个查询的双真空簇的概率至多 \(2G(u,w)G(w,v_i)/G(u,v_i)\)，平均后亦至多 \(Ch\)。留盒且避开这些簇的骨架，在 \(\Gamma_i\) 中的未归一权只增。故在乘 \({\cal A}_{H_i}\le C h^2\) 时，骨架余量损失至多 \(C(i-1)h^4\)；其余用上一节的两项常数下界。固定小 \(\epsilon_0\) 后，(3) 左端至少 \(c h^2\)。上述一访及留盒估计只涉及一次行和。[独立骨架与一簇的命中上界 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/first-backbone-meeting.md)
+左端每项至少为 \(c h^3-C(i-1)h^4\)。确实，先前查询从 \({\cal A}\) 中排去的未归一分离质量的均值至多 \(C(i-1)h^3\)，因为单个标记落在两源分量之一的概率由普通源加真空的一访上盖。用 \(w\) 在 \(V_0\) 的平均，\(\sum_w G(v_i,w)/|V_0|\le C h\)，即使 \(w\) 贴近 \(v_i\) 也成立。另一方面，全图 \(uv_i\) 骨架碰单个查询的双真空簇的概率至多 \(2G(u,w)G(w,v_i)/G(u,v_i)\)，平均后亦至多 \(Ch\)。留盒且避开这些簇的骨架，在 \(\Gamma_i\) 中的未归一权只增。故在乘 \({\cal A}_{H_i}\le C h^2\) 时，骨架余量损失至多 \(C(i-1)h^4\)；其余用上一节的两项常数下界。固定小 \(\epsilon_0\) 后，(3) 左端至少 \(c h^2\)。上述一访及留盒估计只涉及一次行和。[独立骨架与一簇的命中上界 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/first-backbone-meeting.md)
 
 平方边际的差别在 (3) 的右端。在 \(U\) 均匀平均，逐 \(k\) 只有 \(E_uG(k,u)^2\le C B/N\)。代回仍有
 \[

@@ -12,7 +12,7 @@ H_N=-\tfrac12\Delta+V_B+V_F,\qquad V_B\ge0.
 \tag{1}
 \]
 
-The exact charge formula, the pointwise identity V_Q(X)^2=V_B(X)I, and the closed physical charge domain are those of the source [charge algebra](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex), equation `eq:deformed-charge` at h=1,m=0, Proposition `prop:square`, and Lemma `lem:domains`. Only this canonical algebra/domain framework is used, not any claimed ground-state existence, positive-state existence, or higher-rank decay theorem.
+The exact charge formula, the pointwise identity V_Q(X)^2=V_B(X)I, and the closed physical charge domain are those of the source [charge algebra](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex), equation `eq:deformed-charge` at h=1,m=0, Proposition `prop:square`, and Lemma `lem:domains`. Only this canonical algebra/domain framework is used, not any claimed ground-state existence, positive-state existence, or higher-rank decay theorem.
 
 Let \(\mathcal N\) be total bosonic oscillator occupation and set
 

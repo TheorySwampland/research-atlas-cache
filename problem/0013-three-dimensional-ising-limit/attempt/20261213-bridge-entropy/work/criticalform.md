@@ -71,4 +71,4 @@ $\gamma'>0$。确实对第一项之差，先把零磁荷团 $U-\mathcal L(U)Z$ �
 [heat]: ../../20261211-tangent-uniqueness/thermal/charge.md
 [signed]: ../../20261211-tangent-uniqueness/higher/signed.md
 [rank]: ../../20261211-tangent-uniqueness/thermal/rank.md
-[db]: https://github.com/ACACIA0047/three-dimensional-ising/blob/main/result/RESULT.out.md
+[db]: https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/RESULT.out.md

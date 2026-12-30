@@ -76,7 +76,7 @@ For the proof of positivity, every filtered column is orthogonal to the physical
 
 Compared with the preceding residual test, (5) contains neither an adjustable charge center a nor a minimum with 15a^2/64. This removes an alignment obstruction by changing the trial construction and the observable. It is not a numerical improvement factor for an unchanged matrix or trial.
 
-For SU(3), the source [low-rank superspin channel](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md), equation (11a), supplies an inherited qualitative full-operator threshold when lambda_3>6. Its proof chain has not been independently audited here and its constants remain unevaluated. Its different channel-model equation (11) is not used as (4). The filter is valid at all fixed ranks, but availability of a useful positive threshold is rank- and label-dependent.
+For SU(3), the source [low-rank superspin channel](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/low-rank-superspin-channel.md), equation (11a), supplies an inherited qualitative full-operator threshold when lambda_3>6. Its proof chain has not been independently audited here and its constants remain unevaluated. Its different channel-model equation (11) is not used as (4). The filter is valid at all fixed ranks, but availability of a useful positive threshold is rank- and label-dependent.
 
 ## Full rectangular implementation
 

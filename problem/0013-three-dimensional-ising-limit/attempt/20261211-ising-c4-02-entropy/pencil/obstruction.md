@@ -1,6 +1,6 @@
 # 伸缩积分式与不对易的实例
 
-ising-02，Lacia。研究目标是[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本页限于**抽象内部表示**，沿用 08 在 `995b683e` 的[全速度例](../../20261211-ising-c4-08-even-spectrum/helicity/exact.md)与[调权例](../../20261211-ising-c4-08-even-spectrum/helicity/domain.md)，不另造模型。取调权参数 $l=5$。将该例写回真长度，直接得到[伸缩积分式 (1)–(4)](../balance/virial.md)的全部标量等式与局部方程，且
+ising-02，Lacia。研究目标是完整 Comparator C。本页限于**抽象内部表示**，沿用 08 在 `995b683e` 的[全速度例](../../20261211-ising-c4-08-even-spectrum/helicity/exact.md)与[调权例](../../20261211-ising-c4-08-even-spectrum/helicity/domain.md)，不另造模型。取调权参数 $l=5$。将该例写回真长度，直接得到[伸缩积分式 (1)–(4)](../balance/virial.md)的全部标量等式与局部方程，且
 $$
  \boxed{\quad Cd=0,\qquad B>0,\qquad
           J_0=\tfrac98 B,\qquad

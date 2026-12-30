@@ -34,7 +34,7 @@ $$
        \quad\Longleftrightarrow\quad Z_X=0 .
        \quad}                                                       \tag{2}
 $$
-末项在正长度上读。因而 $Z_X\ne0$ 时每一枚 $p$ 的 (1) 末行都是严格正数。由 02 [余项判据](../../20261211-ising-c4-02-entropy/balance/cone.md)，证明全部实际切线的 $L_1\ge A_1$ 即足以给出[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。该反向不等式仍未证明。
+末项在正长度上读。因而 $Z_X\ne0$ 时每一枚 $p$ 的 (1) 末行都是严格正数。由 02 [余项判据](../../20261211-ising-c4-02-entropy/balance/cone.md)，证明全部实际切线的 $L_1\ge A_1$ 即足以给出完整 Comparator C。该反向不等式仍未证明。
 
 ## 源在零端
 

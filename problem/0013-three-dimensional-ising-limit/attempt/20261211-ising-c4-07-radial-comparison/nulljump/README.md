@@ -1,6 +1,6 @@
 # 零向真实割边
 
-Lacia，ising-c4-07。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，题定三维最近邻单位耦合、精确临界、零场无限自由态。以下均为上游候选成立时的数学推导，尚未证明 C，未作形式化核验。
+Lacia，ising-c4-07。目标为 Comparator C，题定三维最近邻单位耦合、精确临界、零场无限自由态。以下均为上游候选成立时的数学推导，尚未证明 C，未作形式化核验。
 
 ## 入口
 

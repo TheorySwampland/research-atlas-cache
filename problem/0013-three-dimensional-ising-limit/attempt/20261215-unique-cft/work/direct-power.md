@@ -1,6 +1,6 @@
 # 从已构造的切线直接得到严格滑动幂
 
-**命题。** 使用 [Ising I](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/README.md) 的全尺度结论，对临界自由态记 $G(x)=E\sigma_0\sigma_x$，$q(r)=G(\lfloor r\rfloor e_1)$。存在 $C<\infty$ 与 $1<p_-<p_+<3/2$，使 $1\le r\le R$ 时
+**命题。** 使用 [Ising I](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/README.md) 的全尺度结论，对临界自由态记 $G(x)=E\sigma_0\sigma_x$，$q(r)=G(\lfloor r\rfloor e_1)$。存在 $C<\infty$ 与 $1<p_-<p_+<3/2$，使 $1\le r\le R$ 时
 
 $$
  C^{-1}(r/R)^{p_+}\le q(R)/q(r)\le C(r/R)^{p_-}.                 \tag{1}
@@ -10,7 +10,7 @@ $$
 
 ## 两个分离窗
 
-记 $M_R(f)=R^{-3}\sum_z f(z/R)\sigma_z$，$Z_R^2=E M_R(p)^2$。用 [MMS 比较](../../../../../../Lean/three-dimensional-ising--lean/research/nonzero-qft/output/NonGaussianQFT/Mirror/MMS.lean)、[轴向磁化率与泡界](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/IsingI/SquareBubble.lean) 和 $\chi_R=\sum_{|x|_\infty\le R}G(x)$ 的非减性，有
+记 $M_R(f)=R^{-3}\sum_z f(z/R)\sigma_z$，$Z_R^2=E M_R(p)^2$。用 [MMS 比较](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/nonzero-qft/output/NonGaussianQFT/Mirror/MMS.lean)、[轴向磁化率与泡界](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/IsingI/SquareBubble.lean) 和 $\chi_R=\sum_{|x|_\infty\le R}G(x)$ 的非减性，有
 
 $$
  q(3s)\le G(x)\le q(s),\quad s=|x|_\infty\ge1,
@@ -27,7 +27,7 @@ $$
 
 ## 切线的二点与四点
 
-任意发散的 $R$ 列可由 [Ising I 紧性与分离点正则性](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/IsingI/Auxiliary.lean) 取子列，使 $M_R/Z_R$ 依律和全部矩收敛，极限场 $\Phi$ 满足 [Ising I 的重建与四点性质](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/IsingI/Every.lean)。由欧氏不变性和光滑分离核的唯一性，互异点的二点核为 $K(|x-y|)$。$K$ 非负，因为格点二点非负，可用互异点附近的两个非负窗检验。$\int p(x)g(y)K(|x-y|)\,dx\,dy>0$ 由 $H_R\asymp Z_R^2$ 得到。
+任意发散的 $R$ 列可由 [Ising I 紧性与分离点正则性](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/IsingI/Auxiliary.lean) 取子列，使 $M_R/Z_R$ 依律和全部矩收敛，极限场 $\Phi$ 满足 [Ising I 的重建与四点性质](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/IsingI/Every.lean)。由欧氏不变性和光滑分离核的唯一性，互异点的二点核为 $K(|x-y|)$。$K$ 非负，因为格点二点非负，可用互异点附近的两个非负窗检验。$\int p(x)g(y)K(|x-y|)\,dx\,dy>0$ 由 $H_R\asymp Z_R^2$ 得到。
 
 写 $U(x_1,x_2,x_3,x_4)$ 为负的连通四点核。对每一配对有
 
@@ -36,7 +36,7 @@ $$
        \le 2K(|x_i-x_j|)K(|x_k-x_l|).                              \tag{2}
 $$
 
-确实 [SM2](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/IsingI/Shape.lean) 对指定配对作非负四窗求和即给乘积上盖。先传至极限，再用互异点处的光滑性缩小四枚互离窗。且 $U$ 不恒为零，否则该场在任意四个紧支互离非负窗上的连通四点均为零，违反 Ising I 的严格负号。
+确实 [SM2](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/IsingI/Shape.lean) 对指定配对作非负四窗求和即给乘积上盖。先传至极限，再用互异点处的光滑性缩小四枚互离窗。且 $U$ 不恒为零，否则该场在任意四个紧支互离非负窗上的连通四点均为零，违反 Ising I 的严格负号。
 
 ## 横向宽窗的反射正性
 

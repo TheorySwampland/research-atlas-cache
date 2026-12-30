@@ -20,7 +20,7 @@ $$
 
 ## 一对重叠自旋的两种无路事件
 
-$U^+$ 表 $U$ 内全正，$U^-$ 类似。抽两份独立自旋 $\sigma,\tau$，在第一份固定 $U^+,V^+$，第二份无约束。给定 $S=\{i:\sigma_i=\tau_i\}$，$\sigma$ 在 $S,S^c$ 两域各有一份独立的双倍耦合 Ising 律，该域内属于 $U\cup V$ 的点固定正。因为横跨两域的能量严格抵消，这两个模型都只在诱导图上。沿用[磁板的双副本分解](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/plate-overlap-transmission.md)的实开路读法，条件于 $S$ 在两域独立作 Edwards–Sokal 展开，以 $D_+,D_-$ 表 $S,S^c$ 中分别**没有**一条实开路把该域的 $U$ 点和 $V$ 点相连。即使两端固定同号，也只能沿实际开边读路，不采用人工接线。
+$U^+$ 表 $U$ 内全正，$U^-$ 类似。抽两份独立自旋 $\sigma,\tau$，在第一份固定 $U^+,V^+$，第二份无约束。给定 $S=\{i:\sigma_i=\tau_i\}$，$\sigma$ 在 $S,S^c$ 两域各有一份独立的双倍耦合 Ising 律，该域内属于 $U\cup V$ 的点固定正。因为横跨两域的能量严格抵消，这两个模型都只在诱导图上。沿用[磁板的双副本分解](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/plate-overlap-transmission.md)的实开路读法，条件于 $S$ 在两域独立作 Edwards–Sokal 展开，以 $D_+,D_-$ 表 $S,S^c$ 中分别**没有**一条实开路把该域的 $U$ 点和 $V$ 点相连。即使两端固定同号，也只能沿实际开边读路，不采用人工接线。
 
 在某一域中把 $V$ 的固定符号全部改为负，恰好去掉有实开路的记录。其余记录的可着色数不变，故相应配分比就是该域无路率。若只在 $S^c$ 改号，这等价于把第一份的 $V^+$ 限制移给第二份。若只在 $S$ 改号，限制移到第二份且取 $V^-$。若两域都改号，限制留在第一份并取 $V^-$。因此在上面同一试验中
 $$

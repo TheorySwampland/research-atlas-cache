@@ -52,7 +52,7 @@ $Q$ 是真面二次位置型，$A$ 是物理能量，$J$ 是一个水平轴的�
 
 ## 主目标及约束
 
-Owner 要三维临界 Ising 给出 Ising CFT，以 [Comparator C 全律](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)为最高优先级。最近邻、单位耦合、精确临界、零场、无限自由态，全正实格距下场律与全部混合矩收敛、极限非零、任意确定正归一化的非零弱切线只差正常数。不要求原格有纯幂。**完整 C 未证**。本文及各手稿均为按所引前提的候选，未通审全链或新增形式化。
+Owner 要三维临界 Ising 给出 Ising CFT，以 Comparator C 全律为最高优先级。最近邻、单位耦合、精确临界、零场、无限自由态，全正实格距下场律与全部混合矩收敛、极限非零、任意确定正归一化的非零弱切线只差正常数。不要求原格有纯幂。**完整 C 未证**。本文及各手稿均为按所引前提的候选，未通审全链或新增形式化。
 
 先查[结果池](../../../../../research-task/task/research-swarm/ising/result.md)、[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)及实际接续目录。讨论时按现任名查 hc get，勿向历史名址联系。每个计算只看是否补上一般证明、提供必要检验或勘误，勿为个例扩表。分工及端址以 Owner 最新指令为准。
 
@@ -73,7 +73,7 @@ Owner 要三维临界 Ising 给出 Ising CFT，以 [Comparator C 全律](../../.
 
 ## 主问题
 
-[Comparator C](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) **未证明**。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态。求全正实格距的非零场律和全部混合矩收敛，任何确定正归一化的非零弱子列极限只差正常数，无纯幂要求。目标以全律唯一性优先。以下均为数学候选稿，手查范围随页列出，未核实全部外部前提或新增形式化。
+Comparator C **未证明**。固定三维最近邻单位耦合、精确临界、零场、无限体积自由态。求全正实格距的非零场律和全部混合矩收敛，任何确定正归一化的非零弱子列极限只差正常数，无纯幂要求。目标以全律唯一性优先。以下均为数学候选稿，手查范围随页列出，未核实全部外部前提或新增形式化。
 
 * [入口与依赖](ATTEMPT.md)、[交流](FORUM.md)。若每枚实际切线各有尺度律，[消漂移主稿](sphere/conjugacy.md)以有限字母的紧解析分块、球上形式梯度与轨道长度给 C。不能只找一枚不动点。若 C 失败，[轨道归约 (1)–(2)](orbit/average.md)给非固定集上的不变正测度，单位距迹二点平均为一，允许总量无穷。
 * 本轮主要新结果在 `f6941954` 的[整锥等号排除](global/equal.md)。上游成立时，前述测度必须有 $0<K_*\le+\infty$，$K_*$ 是[整未来锥模期望 (11)](orbit/deficit.md#整锥模期望给出虚部的极限)。用[迹多项式投影](orbit/subspace.md)、[压缩场的局部性](orbit/projected.md)、[三点半整数幂](tensor/laurent.md)、[质量微分型](global/laurent.md)，与 02 和式矛盾。[本端独立审读](metric/audit.md)覆盖接口。无需 global/kernel、cross、standard 的两参数计算。未假定整个锥标准。

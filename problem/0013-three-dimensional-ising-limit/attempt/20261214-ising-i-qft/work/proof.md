@@ -34,22 +34,22 @@ M_a(f)=a^3\sum_{x\in\mathbb Z^3}\sigma_x f(ax),
 
 | 短名 | 原文 |
 |---|---|
-| P | [Ising I v3，paper.tex](research-release/manuscript/three-dimensional-ising/non-gaussian-qft/v3/en/paper.tex) |
-| D | [20261211-critical-magnetic-path](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path/) |
-| T | [20261211-tangent-uniqueness](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/) |
-| F | [20261214-fixed-point-subtraction/work/bubble.md](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261214-fixed-point-subtraction/work/bubble.md) |
-| J | [20261213-bridge-entropy/work/jlshape.md](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/jlshape.md) |
-| R | [旧 Ising 主仓 3.3.4 工作目录](Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/) |
-| L | [三维 Ising Lean 研究仓](Lean/three-dimensional-ising--lean/research/) |
-| O | [上游 OS reconstruction 独立接口](LeanRef/osterwalder-schrader-reconstruction--lean--xiyin137/os-reconstruction/verification/comparator/) |
+| P | Ising I v3，paper.tex |
+| D | 20261211-critical-magnetic-path |
+| T | 20261211-tangent-uniqueness |
+| F | 20261214-fixed-point-subtraction/work/bubble.md |
+| J | 20261213-bridge-entropy/work/jlshape.md |
+| R | 旧 Ising 主仓 3.3.4 工作目录 |
+| L | 三维 Ising Lean 研究仓 |
+| O | 上游 OS reconstruction 独立接口 |
 
 已核对 J 对应 `76e698e1`、F 对应 `94f8d401`、T 的 `higher/bootstrap.md` 和 `core/hit.md` 对应 `176765b9`、P 对应 `989d7b7b`，上述文件与指定历史版本内容一致。也检查了 F 之后至 `978ae5a7` 的相关尝试及研究任务池里的主要订正记录。
 
 最有价值的发现是 T 还有一份按证明顺序组织好的英文稿：
 
-- [T/paper/statement.tex，第 15–66 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/statement.tex#L15) 已明确声明全尺度平方泡、严格下增长和任意四窗结论。
-- [T/script/build.py，第 11–46 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/script/build.py#L11) 说明该稿怎样引入 D 的旧章节及替换容量末项。
-- [T/higher/bootstrap.md，第 5–94 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md#L5) 给出中文核心推导。
+- T/paper/statement.tex，第 15–66 行 已明确声明全尺度平方泡、严格下增长和任意四窗结论。
+- T/script/build.py，第 11–46 行 说明该稿怎样引入 D 的旧章节及替换容量末项。
+- [T/higher/bootstrap.md，第 5–94 行](../../../../../../Topic/analytic-eft-space/research/analytic-rg/input/generic_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md#L5) 给出中文核心推导。
 
 J 第 19 行列出的热通道、四色识别、磁热首项和热秩一等依赖，对于本任务可以全部绕开。F 第 10–87 行已经指明了更短的方向。
 
@@ -124,7 +124,7 @@ P 第 112–117 行的原结论仅给某个 \(\delta>0\) 使 \(\chi_r^2/r^{3+\de
 
 ## 3.2 有限图正场反泡估计
 
-来源为 [T/field/positive-field.md，第 20–77 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/field/positive-field.md#L20) 和 [T/paper/magnetization.tex，第 19–99 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/magnetization.tex#L19)。
+来源为 T/field/positive-field.md，第 20–77 行 和 T/paper/magnetization.tex，第 19–99 行。
 
 这是接线臂上游最值得留意的一步。
 
@@ -171,7 +171,7 @@ M-hM'\ge \frac{h^3}{3}\mathbb E[-\kappa_{4,D}(Y_D)].
             \sum_{i,j}a_i a_jG_D(i,j)^2.
 \]
 
-该加权形式见 [D/paper/fourth.tex，第 5–60 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path/paper/fourth.tex#L5)。也可在 P 第 497 行将访问权改为 \(a_x/F_x^2\) 直接得到。由于 \(0\le G_D\le G\)，Jensen 和 Cauchy–Schwarz 给出 (5)。
+该加权形式见 D/paper/fourth.tex，第 5–60 行。也可在 P 第 497 行将访问权改为 \(a_x/F_x^2\) 直接得到。由于 \(0\le G_D\le G\)，Jensen 和 Cauchy–Schwarz 给出 (5)。
 
 Lacia 另作了纯内存整数枚举，核对四个小图上 (6) 的协方差和二、四标计数，包括断开、孤点、非均匀场等情形，结果一致。该检查只辅助验证计数。
 
@@ -207,7 +207,7 @@ m(tb_R)\lesssim \sqrt{q(R)}
 
 ## 3.3 分隔集的非负补偿场
 
-来源为 [T/core/barrier.md，第 3–63 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/core/barrier.md#L3)。
+来源为 T/core/barrier.md，第 3–63 行。
 
 有限图上写 \(P_J(h)=\log Z_J(h)-\log Z_J(0)\)。非负源 \(u,v\) 由不交于两支撑的顶点集 \(F\) 分隔，记 \(H=u+v\)。则
 \[
@@ -268,7 +268,7 @@ Q(a,b)\le
 
 ## 3.4 接线单臂只需在起始记录上成立
 
-来源为 [T/core/wired.md，第 3–41 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/core/wired.md#L3) 和 [T/paper/wired.tex，第 2–22 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/wired.tex#L2)。
+来源为 T/core/wired.md，第 3–41 行 和 T/paper/wired.tex，第 2–22 行。
 
 记 \(a_r^+\) 为全正盒边界的中心磁化，\(p(n)\) 为全正平面外深度 \(n\) 的磁化。由场的单调性、GHS 次可加性及临界磁化连续性，
 \[
@@ -321,7 +321,7 @@ T_{2^{-\ell}r}
 
 ### 多壳磁化预算
 
-见 [T/scale/shell.md，第 17–73 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/scale/shell.md#L17)。
+见 T/scale/shell.md，第 17–73 行。
 
 假定 \(a_r^+\le K\sqrt{q(r)}\)，钉正 \(W=Q_r(o)\)，记所得磁化 \(m_W\)。则
 \[
@@ -356,7 +356,7 @@ f=\sum_s\frac{t_s}{s^3\sqrt{q(s)}}\mathbf1_{Q_s\setminus Q_{s/2}},
 
 ### 任意外部删孔下的 Harnack 比较
 
-见 [T/harnack/local.md，第 18–79 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/harnack/local.md#L18) 和 [T/paper/local.tex，第 9–145 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/local.tex#L9)。
+见 T/harnack/local.md，第 18–79 行 和 T/paper/local.tex，第 9–145 行。
 
 若普通原格子图 \(T\) 在 \(Q_{Lr}(o)\) 内完整，\(y\) 在外，记 \(Q=G_T\)，则
 \[
@@ -405,7 +405,7 @@ f(u)\gtrsim M q(r)/q(s)\gtrsim\max_{Q_r} f.
 
 ## 3.6 最薄弱环节之一：带外壳避让的整盒命中
 
-来源为 [T/core/hit.md，第 11–82 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/core/hit.md#L11)。
+来源为 T/core/hit.md，第 11–82 行。
 
 Lacia 逐项检查后认为该关键估计成立。
 
@@ -563,7 +563,7 @@ C\sum_{j\le m}q(r_j)/q(r)
 \]
 对区间内所有二幂 \(r\le u\le R\) 成立。
 
-这与 [T/paper/record.tex，第 3–35 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/record.tex#L3) 一致。使用 \(J_u=\chi_u^2/u^3\) 可令第二式没有额外换算常数。
+这与 T/paper/record.tex，第 3–35 行 一致。使用 \(J_u=\chi_u^2/u^3\) 可令第二式没有额外换算常数。
 
 取 P 第 1284–1345 行的远帐篷刚性所需的大整数 \(m\)，可取充分大的二幂。设
 \[
@@ -751,13 +751,13 @@ C_\delta(s/r)^3\frac{q(s)^2}{q(r)^2}e^{-cN}
 
 **因此 (3) 成立，进而得到 (4)。**
 
-此证明复用了 `higher/bootstrap.md` 的记录起点和整盒命中思想，末端直接接 P。原 T 候选的容量及 Stieltjes 逆谱极限仍可作独立对照。见 [D/paper/capacity.tex，第 21–56 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path/paper/capacity.tex#L21)、[D/paper/energy.tex，第 54–113 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-critical-magnetic-path/paper/energy.tex#L54)。本报告的主结论不依赖该连续逆谱步骤。
+此证明复用了 `higher/bootstrap.md` 的记录起点和整盒命中思想，末端直接接 P。原 T 候选的容量及 Stieltjes 逆谱极限仍可作独立对照。见 D/paper/capacity.tex，第 21–56 行、D/paper/energy.tex，第 54–113 行。本报告的主结论不依赖该连续逆谱步骤。
 
 ---
 
 # 五、任意四个非零非负测试的严格四阶负号
 
-这里可以直接使用 F 的固定四端方法。T 亦有一份更早的独立表述，见 [T/paper/pointwise.tex，第 17–76 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/paper/pointwise.tex#L17)。
+这里可以直接使用 F 的固定四端方法。T 亦有一份更早的独立表述，见 T/paper/pointwise.tex，第 17–76 行。
 
 写
 \[
@@ -844,7 +844,7 @@ Z_{a_j}(p)^2\asymp_p q(R_j).
 \tag{37}
 \]
 
-参考 P 第 1483–1537、2181–2204 行和 [R/variance-field.md，第 109–187 行](Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md#L109)。
+参考 P 第 1483–1537、2181–2204 行和 R/variance-field.md，第 109–187 行。
 
 现在假定 \(X_j=z(a_j)M_{a_j}\Rightarrow\mu\ne\delta_0\)，设
 \[
@@ -921,7 +921,7 @@ M_{n,j}=(a_j^3z(a_j))^n
 
 由 (38)、实张量的复线性张成稠密及 (42)，在原列得到同一个全联合矩分布 \(M_n\)。令 \(S_n=M_n|_{\mathrm{ZeroTest}}\)，零阶归一化显然成立，故 (42) 给 `OriginalGrowth`。
 
-参考 P 第 1547–1586 行、[R/regularity-transfer.md，第 153–290 行](Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regularity-transfer.md#L153)。
+参考 P 第 1547–1586 行、R/regularity-transfer.md，第 153–290 行。
 
 ## 7.2 反射正性和严格正配对
 
@@ -998,7 +998,7 @@ a_j^6\sum_{x,y}
 
 它适用于全部联合 Schwartz 块，包括复测试及无紧支撑情形。零阶情况由平移不变性直接成立。再限制到题面指定的合法平坦乘积，得到准确的 `E4.Schwartz`。
 
-旧仓另有一致的 \(L^2\) 延拓证明，见 [R/review-clustering.md，第 167–186 行](Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-clustering.md#L167)。因此即使只保留 P 原来的紧支聚类，也能用全联合矩的 Cauchy–Schwarz 实现该升级。
+旧仓另有一致的 \(L^2\) 延拓证明，见 R/review-clustering.md，第 167–186 行。因此即使只保留 P 原来的紧支聚类，也能用全联合矩的 Cauchy–Schwarz 实现该升级。
 
 ## 7.4 完整欧氏旋转不变性
 
@@ -1037,15 +1037,15 @@ C(|x|^{-2}+|x|^{-1}).
    四分之一转使整角函数具有周期 \(\pi/2\)。非恒定模式的最小指数型是四，故该角函数恒定。
 4. 先在互异构型得到全部阶旋转不变，再以零碰撞质量撤除对角截断。加上格点已有的反射即得全 \(O(3)\) 与平移不变性。
 
-[R/rotation-audit.md，第 19–27、74–322 行及后续各节](Topic/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md#L19) 给出了独立的旧稿核对。该文件第 3 行明确记录另一项旧 ADC 高阶上界已撤回，本证明只取实际 Wick 配对支配，没有使用被撤回的式子。
+R/rotation-audit.md，第 19–27、74–322 行及后续各节 给出了独立的旧稿核对。该文件第 3 行明确记录另一项旧 ADC 高阶上界已撤回，本证明只取实际 Wick 配对支配，没有使用被撤回的式子。
 
-L 第 40–44 行的[旋转证明说明](Lean/three-dimensional-ising--lean/research/nonzero-qft/output/README.md#L40)也把谱锥、解析性和高阶插入分开列出。
+L 第 40–44 行的旋转证明说明也把谱锥、解析性和高阶插入分开列出。
 
 因此，**A₂ 所需全阶欧氏不变性可以从现有证明转用，甚至不依赖 (3)**。原来记录半径承担的输入均已由 (46) 替代。
 
 ### 关于另一侧严格滑动幂
 
-T 的 [rigidity/upper.md，第 21–86 行](research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md#L21) 还主张 \(q(R)/q(r)\lesssim(r/R)^{1+\epsilon}\)。Lacia 得到一条较短的交叉证明。
+T 的 [rigidity/upper.md，第 21–86 行](../../../../../../Topic/analytic-eft-space/research/analytic-rg/input/generic_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md#L21) 还主张 \(q(R)/q(r)\lesssim(r/R)^{1+\epsilon}\)。Lacia 得到一条较短的交叉证明。
 
 若该严格幂失败，利用 (1) 可取任意长的二幂区间，使 \(tq(t)\) 在区间内上下可比。取区间中心作尺度，得到实际切线，其二点核由前述二点旋转证明为径向 \(k(r)\asymp1/r\)。
 
@@ -1086,18 +1086,18 @@ P 第 2006–2016 行的点插入链行和便独立于链长。对称插入算�
 
 # 八、同一 Schwinger 族的 OS II 重建
 
-题面对应原 [QuantumFieldTheory/Definition.lean，第 139–155、180–188 行](Lean/constructive-qft-comparator/QFTModel/Ising3D/QuantumFieldTheory/Definition.lean#L139)。
+题面对应原 QuantumFieldTheory/Definition.lean，第 139–155、180–188 行。
 
 前面给出了同一 \(\mu\) 的全矩分布 \(M\)、它在平坦测试上的限制 \(S\)，以及完整 E0–E4 和 (42)。因此可以应用 [Osterwalder–Schrader II，第四节](https://link.springer.com/article/10.1007/BF01608978) 的 \(E'\to R'\) 重建。
 
 精确接口另见：
 
-- [O/Definitions.lean，第 300–332 行](LeanRef/osterwalder-schrader-reconstruction--lean--xiyin137/os-reconstruction/verification/comparator/Definitions.lean#L300)，反射正性和 Schwartz 聚类的量词。
-- [第 353–413 行](LeanRef/osterwalder-schrader-reconstruction--lean--xiyin137/os-reconstruction/verification/comparator/Definitions.lean#L353)，Wick 配对和坐标增长半范数。
-- [第 483–489 行](LeanRef/osterwalder-schrader-reconstruction--lean--xiyin137/os-reconstruction/verification/comparator/Definitions.lean#L483)，增长及任意 Wick 伙伴的唯一性。
-- [O/Solution.lean，第 29–52 行](LeanRef/osterwalder-schrader-reconstruction--lean--xiyin137/os-reconstruction/verification/comparator/Solution.lean#L29)，上游定理 `e_to_r_osii`。
+- O/Definitions.lean，第 300–332 行，反射正性和 Schwartz 聚类的量词。
+- 第 353–413 行，Wick 配对和坐标增长半范数。
+- 第 483–489 行，增长及任意 Wick 伙伴的唯一性。
+- O/Solution.lean，第 29–52 行，上游定理 `e_to_r_osii`。
 
-本地对应声明为 [QFTInfra/WickRotationReconstruction/Challenge.lean，第 21–30 行](Lean/constructive-qft-comparator/QFTInfra/WickRotationReconstruction/Challenge.lean#L21)。
+本地对应声明为 QFTInfra/WickRotationReconstruction/Challenge.lean，第 21–30 行。
 
 上游的坐标展平和本地按插入标签、时空坐标两重编号，是同一组坐标偏导与欧氏权重的重排。正时序测试、零对角、傅里叶相位、绝对坐标前向管域、基点积分和 Wick 时间代换的数学含义一致。仍需独立的 Lean 接口匹配，不能把这次人工核对算成当前 comparator 验收。
 
@@ -1222,12 +1222,12 @@ D_4=\sum_{\pi}M_2\otimes M_2-M_4
 
 旧 Lean 的范围可直接核对：
 
-- [L/nonzero-qft/output/NonGaussianQFT/Lattice.lean，第 13–31 行](Lean/three-dimensional-ising--lean/research/nonzero-qft/output/NonGaussianQFT/Lattice.lean#L13) 的增长命题是无界性。
-- [L/positive-fourth-lean/output/PositiveFourth/Common.lean，第 18–28、103–115 行](Lean/three-dimensional-ising--lean/research/positive-fourth-lean/output/PositiveFourth/Common.lean#L18) 的加强包括共同探针和两种原始严格符号。
-- [L/atlas-tangent-lean/output/AtlasTangent/Clustering.lean，第 23–75 行](Lean/three-dimensional-ising--lean/research/atlas-tangent-lean/output/AtlasTangent/Clustering.lean#L23) 使用同一次抽取保留的衰减见证。
-- [历史核验索引，第 9–31 行](research-task/task/research-swarm/ising/paper/non-gaussian-evidence.md#L9) 区分了原 comparator、强化导出流与固定高斯探针的核验。
+- L/nonzero-qft/output/NonGaussianQFT/Lattice.lean，第 13–31 行 的增长命题是无界性。
+- L/positive-fourth-lean/output/PositiveFourth/Common.lean，第 18–28、103–115 行 的加强包括共同探针和两种原始严格符号。
+- L/atlas-tangent-lean/output/AtlasTangent/Clustering.lean，第 23–75 行 使用同一次抽取保留的衰减见证。
+- 历史核验索引，第 9–31 行 区分了原 comparator、强化导出流与固定高斯探针的核验。
 
-在检查过的后续尝试、T 的历史版本及 [研究任务池订正记录](research-task/task/research-swarm/ising/result.md#discussion) 中，没有找到针对 `core/hit.md`、`core/wired.md`、`core/barrier.md` 或 `higher/bootstrap.md` 本身的撤回。相关结论在[专仓记录第 34–60 行](Topic/three-dimensional-ising/result/record/20261211-tangent-uniqueness.yaml#L34)仍按候选登记。
+在检查过的后续尝试、T 的历史版本及 研究任务池订正记录 中，没有找到针对 `core/hit.md`、`core/wired.md`、`core/barrier.md` 或 `higher/bootstrap.md` 本身的撤回。相关结论在专仓记录第 34–60 行仍按候选登记。
 
 **若安排下一轮独立数学复核，Lacia 建议集中在四处。**
 

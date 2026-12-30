@@ -151,6 +151,6 @@ $$
 [raycut]: ../../20261214-fixed-point-subtraction/work/raycut.md
 [three]: ../../20261214-fixed-point-subtraction/work/threecorner.md
 [cocycle]: ../../20261211-ising-c4-02-entropy/cocycle.md
-[wedgelean]: ../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Geometry/Wedge/
-[limit]: ../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Analysis/Modular/Limit/
-[vertical]: ../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Conformal/Modular/Limit/Plateau.lean
+[wedgelean]: https://github.com/TheorySwampland/three-dimensional-ising--lean/tree/main/research/unique-cft-lean/output/UniqueCFT/Geometry/Wedge
+[limit]: https://github.com/TheorySwampland/three-dimensional-ising--lean/tree/main/research/unique-cft-lean/output/UniqueCFT/Analysis/Modular/Limit
+[vertical]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Conformal/Modular/Limit/Plateau.lean

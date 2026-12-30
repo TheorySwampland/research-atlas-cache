@@ -26,8 +26,8 @@ $B<\infty$ 可由 t13t 版本 `84b460d` 的[严格表面臂](../20261211-conform
 
 ## 旧结果和新增步骤
 
-* 旧稿 `a25e2032` 的[全部低能态的切片扰动费用 (20)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/local-magnetic-shear.md#全部洛伦兹低能态的切片扰动费用)已证明每个有限坐标集 $D$ 的 $\mathcal E_D(Tf)\le C S_\partial(D)\mathcal D(f)$。$S_\partial(D)\le B$，直接穷尽即得 (1) 首行。原理是改变一枚底面符号只变动第一层一站的场，故 $Tf$ 的一位差是条件协方差乘有界因子，再用给定底面后的协方差矩阵范数上盖。
-* 同版[稀疏平面的反向估计 (2)](../../../../../Topic/ising-model-cache/research/critical-3d-ising-lorentzian/work/sparse-plane-transfer-gap.md)对稀疏集支持的 $f$ 给出第二行。下面去掉对 $f$ 的稀疏性要求。证明沿用[场动力学](https://ieee-focs.org/FOCS-2021-Papers/pdfs/FOCS2021-5stbVHiOp5jRHWlSl41FkR/205500a137/205500a137.pdf)及[局部化方案](https://arxiv.org/abs/2203.04163)的方差思路，给出直接的有限维论证。
+* 旧稿 `a25e2032` 的[全部低能态的切片扰动费用 (20)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/local-magnetic-shear.md#全部洛伦兹低能态的切片扰动费用)已证明每个有限坐标集 $D$ 的 $\mathcal E_D(Tf)\le C S_\partial(D)\mathcal D(f)$。$S_\partial(D)\le B$，直接穷尽即得 (1) 首行。原理是改变一枚底面符号只变动第一层一站的场，故 $Tf$ 的一位差是条件协方差乘有界因子，再用给定底面后的协方差矩阵范数上盖。
+* 同版[稀疏平面的反向估计 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-lorentzian/work/sparse-plane-transfer-gap.md)对稀疏集支持的 $f$ 给出第二行。下面去掉对 $f$ 的稀疏性要求。证明沿用[场动力学](https://ieee-focs.org/FOCS-2021-Papers/pdfs/FOCS2021-5stbVHiOp5jRHWlSl41FkR/205500a137/205500a137.pdf)及[局部化方案](https://arxiv.org/abs/2203.04163)的方差思路，给出直接的有限维论证。
 * 只用普通[任意场协方差比较](https://arxiv.org/abs/2107.09243)及 GKS 控制任意重加权和钉扎后的表面协方差。无需在边际上假设有限程，也不用零场表面行和小于一。
 
 ## 给定底面的统一方差界

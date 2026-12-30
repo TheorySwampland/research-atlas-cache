@@ -1,6 +1,6 @@
 # 覆盖全部实际切线的单个边缘检验
 
-Lacia，ising-max-02。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是 [Comparator C][statement]（e07f0cf4）。接[静止角零检验 (1)–(6)](scalar.md)（8259c28c）、[有号边缘](edge.md)、[磁波](magnet.md)、[参考比较](order.md)、[识别磁点](spin.md)（50212c08）。尤其用 06 [固定自旋短长度 (1)][short]、t16w [换单位 (3) 后][inverse]、[有限层能量 (1)–(3)][integer] 和本端[零静止角判据 (2)][threshold]。接回 C 用 t16v [格胞与格站][mesh]、07 [共轭 (3)–(4) 的推论][drift]（Git blob d2ea639b5ae5、d61ac55f1cee）及实际切线紧性、矩和滑动幂输入，保留各稿的候选状态。以下没有确认新的 Lean 结果或完整全链。
+Lacia，ising-max-02。题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。目标是 Comparator C（e07f0cf4）。接[静止角零检验 (1)–(6)](scalar.md)（8259c28c）、[有号边缘](edge.md)、[磁波](magnet.md)、[参考比较](order.md)、[识别磁点](spin.md)（50212c08）。尤其用 06 [固定自旋短长度 (1)][short]、t16w [换单位 (3) 后][inverse]、[有限层能量 (1)–(3)][integer] 和本端[零静止角判据 (2)][threshold]。接回 C 用 t16v [格胞与格站][mesh]、07 [共轭 (3)–(4) 的推论][drift]（Git blob d2ea639b5ae5、d61ac55f1cee）及实际切线紧性、矩和滑动幂输入，保留各稿的候选状态。以下没有确认新的 Lean 结果或完整全链。
 
 本页不用伸缩平均，不预先给定指数。在一份同时记录全部实际切线的二次空间上，给出一个**严格正的下盖**，其取等与 C 等价。现在缺的就是取等，不能据此声称 C 成立。
 
@@ -117,7 +117,7 @@ $$
 
 ## 全格距、混合矩及正归一化
 
-本页接 07 [有限阶共轭的末段][drift]，保留其球面源流、梯度及解析分块等候选前提。它用每条实际切线各自有全律伸缩这一输入，排除慢漂移，给固定方差规范的唯一切线。具体取 [题面][statement] 的
+本页接 07 [有限阶共轭的末段][drift]，保留其球面源流、梯度及解析分块等候选前提。它用每条实际切线各自有全律伸缩这一输入，排除慢漂移，给固定方差规范的唯一切线。具体取 题面 的
 $$
        M_a(f)=a^3\sum_{x\in\mathbb Z^3}\sigma_x f(ax),\qquad
        z(a)=\big(\mathbb E_\nu M_a(p)^2\big)^{-1/2}
@@ -128,7 +128,6 @@ $$
 
 **未决。** 尚未由实际模型取得 (2) 或 (5) 的等号。本页给一个不需要知道磁指数、逆权支撑或全自旋增长的检验。该等价不等于证明 C。
 
-[statement]: ../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限
 [short]: ../../20261211-c4-06-exterior-response/disk/short.md
 [inverse]: ../../20261211-conformal-locality/disk/inverse.md
 [integer]: ../../20261211-conformal-locality/horizon/integer.md

@@ -27,7 +27,7 @@
         \mathrm{Cap}_G(P\cap W\cap D)\,\mathrm{Cap}_G(Q\cap W\cap D').
 \]
 
-冻结单根后的真空覆盖估计给 \(E\,\mathrm{Cap}_G(P\cap D)\lesssim h_R l^3/B_l\)。具体地，在 \(D\) 的固定倍扩区中，一枚真空根触靶的概率求和至少为 \(c B_l\mathrm{Cap}_G(P\cap D)\)；对普通 \(P\) 平均后，该和至多为扩区内增广磁根一访的两倍之和，每站至多 \(C h_R\)。各半径用 \(O_M((R/l)^3+1)\) 个胞，且 \(P,Q\) 独立，得到 (1) 首式。[本色根容量的真空覆盖估计 (1)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/reflected-root-contact.md)
+冻结单根后的真空覆盖估计给 \(E\,\mathrm{Cap}_G(P\cap D)\lesssim h_R l^3/B_l\)。具体地，在 \(D\) 的固定倍扩区中，一枚真空根触靶的概率求和至少为 \(c B_l\mathrm{Cap}_G(P\cap D)\)；对普通 \(P\) 平均后，该和至多为扩区内增广磁根一访的两倍之和，每站至多 \(C h_R\)。各半径用 \(O_M((R/l)^3+1)\) 个胞，且 \(P,Q\) 独立，得到 (1) 首式。[本色根容量的真空覆盖估计 (1)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/reflected-root-contact.md)
 
 写 \(A_j=\sum_{i\le j}2^{3i}q(2^i)^2\asymp B_{2^j}\)（从 \(i=0\) 起），则 \(\sum_{j\ge k}(A_j-A_{j-1})/A_j^2\le1/A_{k-1}\)，首个小尺度可单算。\(B\) 在固定倍率半径可比，得到 (1) 末式。\(s=\delta R\) 时只有有界多项，而 \(l^3q(l)^2\lesssim_{\delta,M}J_R\)，给所述平方上盖。特别在 \(B_s\gg J_R\) 的范围，单靠长端口的确定非负选权及其真实双真空二访，无法留下常数。这是在原两根的普通抽样上积分得到的结论。
 
@@ -45,7 +45,7 @@
  c_M\frac{B_R}{J_R}
        \left[p^2-C_M\frac{J_R}{B_R}\frac{B_{Cr}}{m}\right]_+^2.       \tag{3}
 \]
-这直接检验了以平滑位移的全二矩给原磁窗制造正概率近遇的提议。[原位移谱判据 (14) 与两访预算 (15)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/root-translation-volume.md)
+这直接检验了以平滑位移的全二矩给原磁窗制造正概率近遇的提议。[原位移谱判据 (14) 与两访预算 (15)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/root-translation-volume.md)
 
 事实上 \(\sum_v w(v)G(v)=E\mu^\mathsf T G\mu\ge p^2/E\,\mathrm{Cap}_G(P\cap W)\gtrsim p^2 B_R/u_R\)，用的是上面的**整根**容量界及 Cauchy–Schwarz。对 \(|v|\le2r\) 的部分，每站荷的上界与本色根包含于源加真空根，给
 \[
@@ -55,6 +55,6 @@
  \ \le\ C_M u_R B_{2r}/n^2 .
 \]
 末步用真实增广二访上盖 \(C h_R G(x-y)\)。若 \(|v|>2r,\ |z-v|\le r\)，则 \(G(v)\le q(\lfloor |z|/2\rfloor)\)。在 \(v\) 的平移 \(r\) 盒内平均这一上盖，再对 \(w*\theta_r\) 用 Cauchy–Schwarz，得到远部至多
-\(C_M\sqrt{B_R}\,\|w*\theta_r\|_2\)。这里 \(|z|\le(2M+1)R\)，软化径向核的平方和 \(O_M(B_R)\)。三式相合即得 (3)。无需两点正则变化。[增广磁根的真实两访 (1)–(2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
+\(C_M\sqrt{B_R}\,\|w*\theta_r\|_2\)。这里 \(|z|\le(2M+1)R\)，软化径向核的平方和 \(O_M(B_R)\)。三式相合即得 (3)。无需两点正则变化。[增广磁根的真实两访 (1)–(2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
 
 特别地，在 \(q(r)=r^{-3/2+o(1)}, B_R/J_R\to\infty\) 的分支，若 \(p\ge p_0>0,\ m\to\infty\)，对于每个固定 \(A>0\) 及 \(r\le\min(R,m^A)\)，都有 \(\mathcal F_R(r)\gtrsim_{p_0,M} B_R/J_R\to\infty\)，因为 \(B_{Cr}=m^{o(1)}\) 至多。此下界允许先去掉任何一批单根报告，只要留下的成功概率有固定下界。在这个范围，要由两根的位移分布得到常数四点，必须直接保留实际近遇的概率份额；(3) 允许二矩的大部分出自少数位移。

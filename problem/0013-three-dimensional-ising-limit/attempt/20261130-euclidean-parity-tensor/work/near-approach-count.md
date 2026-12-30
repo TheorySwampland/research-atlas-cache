@@ -58,4 +58,4 @@ Truncate each \(Z_Q\) to \(T=C'J_RD(s,g)/a_R\). The loss in the summed mean is a
 
 In the square-marginal regime (T3) gives \(\ell_R\ge R^{3/2-o(1)}\) in this source-free window. All quantities \(D(R,g)\), \(J_R\) are at most \(R^{o(1)}\) for \(g\le c_0R\), by the two-point estimates and Cauchy–Schwarz. Formula (C3) then gives at least subpower probability for a nonempty report; its explicit threshold specifies when it also supplies several separated cells. The factor \(D(R,g)\) includes the bubble from distances between \(g\) and \(R\). A slowly divergent outer bubble can still drive the probability lower bound to zero. The conditional Binder criterion needs a uniform positive probability.
 
-[GAP]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-backbone-gap.md
+[GAP]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/magnetic-backbone-gap.md

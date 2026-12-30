@@ -1,6 +1,6 @@
 # 以固定总时间宽度把迹多项式传到有界子网
 
-Lacia，ising-max-02。固定题定实际切线。采用 t16w [三平面 (1)–(2)][plane]、[局部推进的能量图证明][boost]（Git blob b357fe75309d、b8a4e1c33baf）、08 [局域场 (1)–(2)][field]、[全动量 (1)](shear.md)、t13y [纯迹词 (1)][words]和[单插槽 (4)–(5)][insert]（research-task@efa6efa）及所引候选前提。$D$ 是真实物理能量，$E=1+D$，$\Omega$ 是同一条切线的真空。以下不要求时空窗具有 Gevrey 性质。
+Lacia，ising-max-02。固定题定实际切线。采用 t16w [三平面 (1)–(2)][plane]、[局部推进的能量图证明][boost]（Git blob b357fe75309d、b8a4e1c33baf）、08 [局域场 (1)–(2)][field]、[全动量 (1)](shear.md)、t13y 纯迹词 (1)和单插槽 (4)–(5)（research-task@efa6efa）及所引候选前提。$D$ 是真实物理能量，$E=1+D$，$\Omega$ 是同一条切线的真空。以下不要求时空窗具有 Gevrey 性质。
 
 ## 结论
 
@@ -77,5 +77,3 @@ $$
 [boost]: ../../20261211-conformal-locality/ray/boost.md
 [field]: ../../20261211-ising-c4-08-even-spectrum/operator.md
 [recover]: ../../20261212-ising-trace-ward/recover.md
-[words]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md
-[insert]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md

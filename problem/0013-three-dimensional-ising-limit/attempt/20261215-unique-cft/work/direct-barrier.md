@@ -1,6 +1,6 @@
 # 保留全部三条统计力学界、格点反射正性与切线重建的反例
 
-**命题。** [Ising I](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/README.md) 的三条统计力学结论、非零弱极限的量子场论性质及若干基本正性合用，仍不足以推出固定窗全极限。这里考虑的是从这些结论出发的抽象推理。下面构造另一份固定的 $\mathbb Z^3$ 自旋律。它违背原题的最近邻 Gibbs 条件，故不能反驳原题。这一点在末节可用一个具体局部等式检出。
+**命题。** [Ising I](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/README.md) 的三条统计力学结论、非零弱极限的量子场论性质及若干基本正性合用，仍不足以推出固定窗全极限。这里考虑的是从这些结论出发的抽象推理。下面构造另一份固定的 $\mathbb Z^3$ 自旋律。它违背原题的最近邻 Gibbs 条件，故不能反驳原题。这一点在末节可用一个具体局部等式检出。
 
 * 坐标取值 $\pm1$，零场翻转、平移与立方群不变，混合，有一致有限能、递增函数间正关联、坐标站面与键面反射正性。任意阶矩满足第一 Griffiths 不等式及 Wick 上盖。第二 Griffiths 不等式对互不重叠的两组站成立。
 * 具有全尺度平方泡可比、全构型四点比较、任意四个非零非负 Schwartz 窗的严格四阶缺口。全构型比较的上盖常数恰为一，含重复格点，二点具有严格滑动幂。
@@ -188,4 +188,4 @@ $$
 $$
  E[\sigma_0 S]=E[S\tanh(\beta_c S)]\ge \tfrac16 \tanh(6\beta_c) E S^2\ge \tanh(6\beta_c)>0.
 $$
-而 (9) 中这笔协方差为 $O(\delta)$，可使它严格小于右端下界。也可用 Ising I 的[有限场响应](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/IsingI/Magnetic.lean)将两类过程分开。实际临界场对非负紧支窗的对数矩母函数在方差单位下有 $C_f(t^{4/3}+t^{6/5})$ 上盖，而 $\Xi$ 有正方差的独立高斯分量，至少有二次增长。此反例因此划定了仅靠 SM1–SM3 与切线 OS 性质的局限，仍允许通过真实 Ising 的额外正场不等式解决唯一性。
+而 (9) 中这笔协方差为 $O(\delta)$，可使它严格小于右端下界。也可用 Ising I 的[有限场响应](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/IsingI/Magnetic.lean)将两类过程分开。实际临界场对非负紧支窗的对数矩母函数在方差单位下有 $C_f(t^{4/3}+t^{6/5})$ 上盖，而 $\Xi$ 有正方差的独立高斯分量，至少有二次增长。此反例因此划定了仅靠 SM1–SM3 与切线 OS 性质的局限，仍允许通过真实 Ising 的额外正场不等式解决唯一性。

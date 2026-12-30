@@ -93,7 +93,7 @@ $$
   A^2\le 4 U_T(a,b,y,d)\,[D_{ab|yd}+D_{ad|yb}].                     \tag{6}
 $$
 
-这是[定端首碰式 (14)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)的弱常数版本。为固定配对与系数，简述证明。对每种配对 $ij|kl$ 抽独立 $ij+0,kl+0$，两完整分量的加权共同站数为 $N$，第一组单色源分量触及第二组完整分量的事件为 $F$。令 $P=t_{ij}t_{kl}$，则 (4) 给 $PE N=A$、$PE N^2\le D_{ij|kl}$，[非高斯稿 §7 的两次 Cauchy–Schwarz](../../20261211-critical-magnetic-path/paper/fourth.tex)给 $P\Pr(F)\le 2U_T(a,b,y,d)$，固定端点时此证明只需把第二组磁权换为 $kl$ 的一条固定腿。
+这是[定端首碰式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md)的弱常数版本。为固定配对与系数，简述证明。对每种配对 $ij|kl$ 抽独立 $ij+0,kl+0$，两完整分量的加权共同站数为 $N$，第一组单色源分量触及第二组完整分量的事件为 $F$。令 $P=t_{ij}t_{kl}$，则 (4) 给 $PE N=A$、$PE N^2\le D_{ij|kl}$，[非高斯稿 §7 的两次 Cauchy–Schwarz](../../20261211-critical-magnetic-path/paper/fourth.tex)给 $P\Pr(F)\le 2U_T(a,b,y,d)$，固定端点时此证明只需把第二组磁权换为 $kl$ 的一条固定腿。
 
 在共同站 $z$ 标记后，先取 $za,zb,zy,zd$ 四份独立电流，按分组记住总整数，均匀重分带号单位的颜色恢复原组。以 $a$ 为红色起点，在另外三臂各选一条固定通往 $z$ 的本色路。对两个备选伙伴 $b,d$，把其余两条固定路的并作为靶。在红色 $az$ 臂从 $a$ 按固定顺序逐边检查、走未查奇边，首次碰靶即停，停止站不再发起查询。两种选择至少一个保持伙伴臂的路径完全未查，因为只有唯一严格最早被碰的伙伴可能妨碍这一步。按剩余总图固定规则从 $z$ 走到伙伴，沿路逐边翻一枚单位，变为两端同色、另一色真空。前缀可以从输出重读，故逐固定总图为单射。两个源扇区的可辨单位分配等势，另组重分不影响碰靶。于是两种配对的 $P E[N\mathbf1_F]$ 之和至少为 $A$。每一项至多 $\sqrt{2U_T D_{ij|kl}}$，再平方即得 (6)。$A>0$ 时两种配对的 $P$ 都为正，故不涉及对零归一。
 
@@ -123,7 +123,7 @@ $$
                   E(X_{ij,\nu}-1)^2\le C/W.                         \tag{7}
 $$
 
-第一式即 (4)。第二式是[多壳访问计数](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/two-ended-thermal-fusion.md)的直接版本。在相距至少两层的壳 $s<t$ 取 $v,w$，先 $v$ 后 $w$ 的两访上界除以两次单访的比值为 $g(v,w)g(i,j)/[g(i,w)g(v,j)]\le 1+C(s/t+2^{-W})$，由相对梯度与有限盒近似得到。逆序比值至多 $Cq(t)/q(s)\le Cs/t$。相邻层和同层的比值平均至多为常数，因为 $\lambda_{ij}(v)\asymp q(s)$、$\sum_{w\in\mathcal A_t}g(v,w)\le Ct^3q(t)$。几何求和给 (7)。
+第一式即 (4)。第二式是[多壳访问计数](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-lorentzian/work/two-ended-thermal-fusion.md)的直接版本。在相距至少两层的壳 $s<t$ 取 $v,w$，先 $v$ 后 $w$ 的两访上界除以两次单访的比值为 $g(v,w)g(i,j)/[g(i,w)g(v,j)]\le 1+C(s/t+2^{-W})$，由相对梯度与有限盒近似得到。逆序比值至多 $Cq(t)/q(s)\le Cs/t$。相邻层和同层的比值平均至多为常数，因为 $\lambda_{ij}(v)\asymp q(s)$、$\sum_{w\in\mathcal A_t}g(v,w)\le Ct^3q(t)$。几何求和给 (7)。
 
 先用内、中两区压低分离率。设 $P=S_H(ab;cd)$，$K,L$ 表 $ab,cd$ 试验中分离事件 $E$ 上的两枚完整分量。在 $E$ 上 $L$ 的未归一边际由 $Q^H_{cd}$ 上盖。令 $X=X_{cd,\nu_x}(L),Y=X_{cd,\nu_y}(L)$。由 $XY\ge1-(1-X)_+-(1-Y)_+$ 及 (7)，
 

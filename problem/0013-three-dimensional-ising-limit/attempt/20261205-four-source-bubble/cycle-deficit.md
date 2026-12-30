@@ -15,7 +15,7 @@
  E_{00}\!\left[{\bf1}_{a\leftrightarrow b}
      \big(G_{cd}-G_{H-C_a}(c,d)\big)\right]\le G_{ab}\,u .             \tag{2}
 \]
-后式使用 \(1-EL\le2p\)。以上等式及 (2) 是已有输入，也适用于任意删点后的自由图。零分母取未归一形式。[双标删簇等式 (2)–(3)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-loop-occupation.md) · [两对的分簇权 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/poisson-loop-contact.md)
+后式使用 \(1-EL\le2p\)。以上等式及 (2) 是已有输入，也适用于任意删点后的自由图。零分母取未归一形式。[双标删簇等式 (2)–(3)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-loop-occupation.md) · [两对的分簇权 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/poisson-loop-contact.md)
 
 每簇带偶数标记的概率是 \((W-u)^2=P_4+\sum_iD_{C_i}\)。代入 (2) 的上界即得 (1) 的右端。对下界，\(0\le p\le1\) 使 \((1-p)^4\ge1-4p+3p^2\)。逐项代入得 \(\sum_iD_{C_i}\ge\sum_i C_i^2-2Wu+9u^2/4\)，给出左端。四枚标记重合时 \(u=2,P_4=1,\Gamma_4=6\)，达到 \(5/4\)。对不同标记，也可将四圈上相同的 \(t=\tanh J\) 送到一逼近此常数。检验系数 \(2\) 时反而取 \(t\downarrow0\)。偶子图只有空集和整圈，两份都为空时各边另以 \(t^2\) 独立补开。故
 \[
@@ -46,6 +46,6 @@
 
 记 \(m_i(K)=|K\cap W_i|\)。对固定的小 \(\eta>0\)、大的 \(M<\infty\)，保留 \(\eta\chi\le m_i(K)\le M\chi\) 对六窗同时成立的簇。上式使 \(E\sum_K\prod_i m_i(K)\gtrsim\chi^6\)。某窗质量过小的期望损失至多 \(C\eta\chi^6\)，用其余五窗的五站圈上界。某窗过大的期望损失至多 \(C\chi^6/M\)，将该窗重复一次后用七站圈上界。七圈内只有这一窗可能出现一条内边，其两端的均匀平均为 \(O(h)\)。因此保留项仍有 \(c\chi^6\) 的期望。独立均匀取 \(b\in W_1\)，称 \(H_b^{(6)}\) 为其簇满足上述六窗质量条件。按另外五窗的质量上限消去五个因子，有 \(\Pr(H_b^{(6)})\ge c h\)。上界 \(Ch\) 从 \(E m_2(C_b)\le C N h^2\) 得到。
 
-不取标也以至少 \(c\) 的概率有一枚这样的分量。若 \(Z\) 为其个数，前面的保留项给 \(EZ\gtrsim1\)。又 \(Z\le(\eta\chi)^{-2}\sum_K m_1(K)m_2(K)\)。这右端有有界二次矩；异簇两对的贡献用 (2) 上界，同簇四槽用圈上界，每窗的两个变量最多给一条内边，按窗平均后仍为 \(O(h)\)。二矩法给所述概率。[五、七站及重合标签的圈上界 (3)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md)
+不取标也以至少 \(c\) 的概率有一枚这样的分量。若 \(Z\) 为其个数，前面的保留项给 \(EZ\gtrsim1\)。又 \(Z\le(\eta\chi)^{-2}\sum_K m_1(K)m_2(K)\)。这右端有有界二次矩；异簇两对的贡献用 (2) 上界，同簇四槽用圈上界，每窗的两个变量最多给一条内边，按窗平均后仍为 \(O(h)\)。二矩法给所述概率。[五、七站及重合标签的圈上界 (3)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-multiple-disk.md)
 
 六窗中可以预先指定远离最初四窗的磁观测窗，所需小缺口条件在假设全部磁场子列均高斯时最终成立。四窗自身的大簇供应已有无条件证明。这枚簇被清除后对远端的磁影响由[删簇响应下界](cluster-hole.md)给出。

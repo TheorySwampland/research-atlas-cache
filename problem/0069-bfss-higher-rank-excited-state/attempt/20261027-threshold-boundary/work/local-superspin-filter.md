@@ -11,7 +11,7 @@ Q_\alpha^2=H,\qquad \{Q_\alpha,Q_\beta\}=2\delta_{\alpha\beta}H.
 \tag{1}
 \]
 
-Every column is gauge invariant and the complete physical Clifford fiber is retained. The canonical algebra and domains are those of the pinned [source algebra](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex). The bounded normalized charges and superspin action are those restated in [complete charge matching](complete-charge-matching.md). No bound-state existence, decay, moment, or sector threshold is needed for the filter itself.
+Every column is gauge invariant and the complete physical Clifford fiber is retained. The canonical algebra and domains are those of the pinned [source algebra](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/input/openai/threshold-bound-state/sections/02-algebra.tex). The bounded normalized charges and superspin action are those restated in [complete charge matching](complete-charge-matching.md). No bound-state existence, decay, moment, or sector threshold is needed for the filter itself.
 
 Let F be the auxiliary irreducible complex Clifford module of dimension 256, with Hermitian generators gamma_alpha and chirality
 

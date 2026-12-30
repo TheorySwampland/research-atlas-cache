@@ -110,5 +110,5 @@ $$
 
 [relative]: fillet-relative.md
 [raycut]: ../../20261214-fixed-point-subtraction/work/raycut.md
-[analysis]: ../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Analysis/Modular/Inclusion/
-[conformal]: ../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Conformal/Modular/Inclusion/
+[analysis]: https://github.com/TheorySwampland/three-dimensional-ising--lean/tree/main/research/unique-cft-lean/output/UniqueCFT/Analysis/Modular/Inclusion
+[conformal]: https://github.com/TheorySwampland/three-dimensional-ising--lean/tree/main/research/unique-cft-lean/output/UniqueCFT/Conformal/Modular/Inclusion

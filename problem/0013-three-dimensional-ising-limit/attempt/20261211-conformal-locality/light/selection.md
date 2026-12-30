@@ -1,6 +1,6 @@
 # 每条线段内部无缺陷足以选择整场
 
-本页的目标是固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态在[题面 C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md)中的全部量词。使用[单枚切线的线段公式](single.md)、[条带估计](strip.md)、02 的[端点回归](../../20261211-ising-c4-02-entropy/balance/return.md)和 07 的[全体有尺度律时选定整场](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。其余输入在下文列明，均为候选。
+本页的目标是固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态在题面 C中的全部量词。使用[单枚切线的线段公式](single.md)、[条带估计](strip.md)、02 的[端点回归](../../20261211-ising-c4-02-entropy/balance/return.md)和 07 的[全体有尺度律时选定整场](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)。其余输入在下文列明，均为候选。
 
 ## 充分条件
 

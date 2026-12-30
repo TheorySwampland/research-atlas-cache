@@ -30,7 +30,7 @@ $$
 $$
 两个外腿只用轴上 $O(n)$ 个点。若愿意避免抵消前的大系数，可整体乘 $2^{-36n}$，同时把下文所试门槛按同一比例改写。这里仅消去 $d$ 的先验选择，没有将其放进 $R$ 的上极限里。
 
-**结论。** 在所列候选上游下，[Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md) 成立当且仅当对某个 $\alpha>1/3$，
+**结论。** 在所列候选上游下，Comparator C 成立当且仅当对某个 $\alpha>1/3$，
 $$
                         C_n\le e^{-n^\alpha}
                 \quad\text{在无穷多个 }n\text{ 上}.                 \tag{2}

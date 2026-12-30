@@ -7,7 +7,7 @@
  (1-o(1))\,\Pr_{P,Q}\{\mathcal M_{\lfloor n^{1/3-\epsilon}\rfloor}
                           \ge n\}\ \le\ 2d_f .                         \tag{1}
 \]
-误差仅依 \(n,\epsilon\) 与原二点，对 \(W\)、磁窗尺度和所选站的形状一致。证明另抽一份独立双真空。只要选定的任一对在这份真空中相连，就有一个分量同时触及 \(P,Q\)。已知后一事件在同窗原律的概率至多为 \(4p_f=2d_f\)。所以只需在普通两根的固定正概率样本上供应 (1) 左侧的匹配，即可得到非高斯子列。[同一份双真空接两枚本色根，式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md)
+误差仅依 \(n,\epsilon\) 与原二点，对 \(W\)、磁窗尺度和所选站的形状一致。证明另抽一份独立双真空。只要选定的任一对在这份真空中相连，就有一个分量同时触及 \(P,Q\)。已知后一事件在同窗原律的概率至多为 \(4p_f=2d_f\)。所以只需在普通两根的固定正概率样本上供应 (1) 左侧的匹配，即可得到非高斯子列。[同一份双真空接两枚本色根，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md)
 
 ## 不分格胞的 \(n\) 对真端口
 
@@ -24,7 +24,7 @@
 \]
 所有 \(n\) 点集 \(A\) 和站 \(x\) 都满足 \(\sum_{a\in A}G(x,a)^2\le C B_{\lceil C n^{1/3}\rceil}=:D_n\)。因为轴向单调，MMS 的径向平方上盖在最近的 \(n\) 站上求和最大，用内接菱形及有限倍半径比较即可转为原平方泡。此估计不假设端口的空间均匀性。
 
-对第 \(i,j\) 对，若各自由不同的分量接通，揭开第一簇后第二对的余图连接率至多为 \(g_j^2\)。这部分被协方差中扣除的 \(g_i^2g_j^2\) 支付。余下四站同簇，采用既有的三条 Hamilton 圈上盖，重复的物理站按槽计。[双真空四站同簇上界，式 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-magnetic-angle.md)
+对第 \(i,j\) 对，若各自由不同的分量接通，揭开第一簇后第二对的余图连接率至多为 \(g_j^2\)。这部分被协方差中扣除的 \(g_i^2g_j^2\) 支付。余下四站同簇，采用既有的三条 Hamilton 圈上盖，重复的物理站按槽计。[双真空四站同簇上界，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-magnetic-angle.md)
 
 * 前两圈各含 \(g_i g_j\)，其余两腿的乘积分别为 \(G(a_i,a_j)G(b_i,b_j)\)、\(G(a_i,b_j)G(b_i,a_j)\)。两矩阵均对称。固定 \(i\)，由各侧无重复和 Cauchy–Schwarz，其行和至多 \(D_n\)。用 \(2g_i g_j\le g_i^2+g_j^2\)，这两圈的总和至多 \(2D_n S\)。
 * 第三圈是 \(a_i,b_i\) 至 \(a_j,b_j\) 的四条腿的乘积。以 \(a_j\) 为终点的两腿至少一条长 \(t_i/2\)，以 \(b_j\) 为终点的两腿也至少一条这么长。这两腿的乘积至多 \(q(\lfloor t_i/2\rfloor)^2\le L_r^2 g_i^2\)。剩下两腿分别止于 \(a_j,b_j\)，对选择长腿的至多四种情况分别用同一平方行和，合计至多 \(4D_n\)。最后对 \(i\) 求和。
@@ -56,7 +56,7 @@
         g^2G(h)^2,\qquad g^2G(h+v)G(h-v),\qquad
                      G(h)^2G(h+v)G(h-v).
 \]
-核 \(G^2\) 是平移不变的正定核，来自自旋协方差的逐元平方。因此对任意位移 \(u\)，\(\sum_{t,s}\lambda_t\lambda_sG(t-s+u)^2\le\mathcal E(\lambda)\)，这是同一半内积中电荷与其平移的 Cauchy–Schwarz。再用 Cauchy–Schwarz 支付第二圈的混合乘积。第三圈在 \(|h|\le |v|/2\) 时 \(G(h\pm v)\le q_*\)，否则 \(G(h)\le q_*\)。两区的其他非负因子分别用上述原能量或平移能量上盖即可。所有距离均为最大范数。[有限图双真空四站圈上界，式 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-magnetic-angle.md)
+核 \(G^2\) 是平移不变的正定核，来自自旋协方差的逐元平方。因此对任意位移 \(u\)，\(\sum_{t,s}\lambda_t\lambda_sG(t-s+u)^2\le\mathcal E(\lambda)\)，这是同一半内积中电荷与其平移的 Cauchy–Schwarz。再用 Cauchy–Schwarz 支付第二圈的混合乘积。第三圈在 \(|h|\le |v|/2\) 时 \(G(h\pm v)\le q_*\)，否则 \(G(h)\le q_*\)。两区的其他非负因子分别用上述原能量或平移能量上盖即可。所有距离均为最大范数。[有限图双真空四站圈上界，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/vacuum-magnetic-angle.md)
 
 记 \(\mathrm{Cap}_2(T)=\sup_{\lambda\ge0,\ \operatorname{supp}\lambda\subset T}(\sum\lambda)^2/\mathcal E(\lambda)\)，零荷及空靶读零。以 (2′) 对 \(X\) 用二矩法并优化，得
 \[

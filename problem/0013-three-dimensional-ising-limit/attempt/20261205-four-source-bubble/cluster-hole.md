@@ -32,14 +32,14 @@
  \frac{V_{\mathcal A,H}-V_{\mathcal A,H-T}}{V_g}
            \ge \frac{c h}{B(1+\log B)^2}\sum_z\alpha_z .               \tag{5}
 \]
-取能量最小的概率荷 \(\nu\) 在 \(T\) 上，能量 \(I=\sum\nu_zG(z,y)\nu_y\)。在支撑上 \(G\nu=I\)（在两枚正荷间转移无穷小质量），故可用 \(\alpha=\nu/I\)。即 (5) 的质量项容许取 \(G\)-容量 \(1/I\)，亦可只用下节的显式截断荷。[原格深平台逐键热导 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-spde/work/magnetic-thermal-window.md)
+取能量最小的概率荷 \(\nu\) 在 \(T\) 上，能量 \(I=\sum\nu_zG(z,y)\nu_y\)。在支撑上 \(G\nu=I\)（在两枚正荷间转移无穷小质量），故可用 \(\alpha=\nu/I\)。即 (5) 的质量项容许取 \(G\)-容量 \(1/I\)，亦可只用下节的显式截断荷。[原格深平台逐键热导 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-spde/work/magnetic-thermal-window.md)
 
 证明 (5) 时，抽原来的一份磁源加一份独立真空，磁端 \((a,c)\) 按 \(g_ag_cG(a,c)/V_g\) 抽样，\(K\) 为增广源分量。端点相同可把该站作为根。若 \(e(z)\) 在并图中只有一个单位且割开两磁端，就称其为桥。桥自动有 \(z\in K\)。带掩码桥率乘回 \(V_g\) 恰为 \(J_{e(z)}\partial_{J_{e(z)}}V_{\mathcal A}\)，来自每一对端点的一单位拆桥换源。给定 \(z\in K\)，有 \(X=\sum_{y\in K}\alpha_y\) 的尾界
 \[
    \Pr(z\in K)\le C h,\qquad
    \Pr(X>Ct^2\mid z\in K)\le C e^{-t}\quad(t\ge1).
 \]
-第一项为 \(G(g,z)^2/V_g\)，在此平台亦有相反方向的常数界。为证尾界，展开 \(X^j\) 并在访问链放进指定标签 \(z\)。从它向链的两端对其余标签按 \(\alpha\) 求和，每一步用 (3)，两枚外腿用 \(G(g,y)\le C\chi\) 及 \(G(g,z)\ge c\chi\)。含重复站的有标链上界给 \((E[X^j\mid z\in K])^{1/j}\le C j^2\)；取 \(j\) 为 \(t\) 的固定比例即可。于是每枚指定的带掩码桥上，再要求 \(X\le C_0(1+\log B)^2\)，可保留至少一半原桥率，\(C_0\) 与 \(T\) 无关。[全阶访问链 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md) · [一单位桥等式及均匀削键的记录证明](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/layer-hole-supply.md)
+第一项为 \(G(g,z)^2/V_g\)，在此平台亦有相反方向的常数界。为证尾界，展开 \(X^j\) 并在访问链放进指定标签 \(z\)。从它向链的两端对其余标签按 \(\alpha\) 求和，每一步用 (3)，两枚外腿用 \(G(g,y)\le C\chi\) 及 \(G(g,z)\ge c\chi\)。含重复站的有标链上界给 \((E[X^j\mid z\in K])^{1/j}\le C j^2\)；取 \(j\) 为 \(t\) 的固定比例即可。于是每枚指定的带掩码桥上，再要求 \(X\le C_0(1+\log B)^2\)，可保留至少一半原桥率，\(C_0\) 与 \(T\) 无关。[全阶访问链 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md) · [一单位桥等式及均匀削键的记录证明](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/layer-hole-supply.md)
 
 同时弱化 \(J_{e(z)}(t)=\beta_c e^{-t\alpha_z}\)。对每枚指定桥，冻结整枚 \(K\) 的两色支撑与奇偶性、桥上的准确单位及磁端。每条有正记录的弱化键在两色至多各计一次，其 \(J,\sinh J,\cosh J-1\) 权比至少是 \(e^{-C t\alpha_z}\)；该键的锚站必在 \(K\)。跨出 \(K\) 的两色均已记录为零。余图与全图的配分比 \((Z_{H-K}/Z_H)^2\) 在弱化时由 GKS 只增。因此保留记录的未归一磁权至少保有 \(e^{-C t X}\) 倍。沿 \(0\le t\le c_0/(1+\log B)^2\)，在弱图重新应用桥恒等式，每个 \(J_{e(z)}(t)\partial_{J_{e(z)}}V_{\mathcal A,t}\) 都保持 (4) 的常数份额。乘 \(\alpha_z\) 求和，再积分，给出这段弱化的总损失。把 \(T\) 整个清除可使每项二点至多等于弱图值，得到 (5)。全过程对同一给定掩码工作；\(\mathcal A\) 可以依赖另一张独立双真空图，在这项热实验之前固定。
 

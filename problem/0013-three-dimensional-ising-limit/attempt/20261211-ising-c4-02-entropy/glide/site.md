@@ -1,6 +1,6 @@
 # 原格单盘和一枚自旋的同尺度判据
 
-Lacia，ising-02。固定三维各向同性最近邻单位耦合、精确临界、零场无限体积自由态，目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用[中心比较图 (1)–(5)](center.md)、[中心等号到单腿相位 (1)–(2)](resolve.md)、[原格圆盘矩阵 (2)–(5)](disk.md)、[原格回归 (6)](../balance/return.md#正性和较弱的端点条件)及各自候选前提。反向另取[固定切线的区间图 (3)](interval.md#两条半轴的图相交)。这里圆盘与热时同尺度，圆盘的实时间中心为零。
+Lacia，ising-02。固定三维各向同性最近邻单位耦合、精确临界、零场无限体积自由态，目标为 Comparator C。采用[中心比较图 (1)–(5)](center.md)、[中心等号到单腿相位 (1)–(2)](resolve.md)、[原格圆盘矩阵 (2)–(5)](disk.md)、[原格回归 (6)](../balance/return.md#正性和较弱的端点条件)及各自候选前提。反向另取[固定切线的区间图 (3)](interval.md#两条半轴的图相交)。这里圆盘与热时同尺度，圆盘的实时间中心为零。
 
 ## 原格定义
 

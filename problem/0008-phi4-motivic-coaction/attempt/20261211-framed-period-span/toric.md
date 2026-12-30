@@ -110,7 +110,7 @@ $Y$ 是射影超平面丛的拉回，故 nef，且因映射双有理而 big。�
 
 在正域上，$(t,z)\mapsto s_t(z)$ 将 $[0,1]\times X_{\ge0}$ 送至 $X'_{\ge0}$。在内部由 $t=x_1/(x_1+x_2)$ 给出逆，因而基本类推前次数为一（按乘积方向）。侧边界落在 $V'$，两个端面给出 $(s_1)_*\sigma-(s_0)_*\sigma$。连接态射与同调边界对偶，故 (3) 按差映射识别单纯形。若只问绝对补空间，以上收缩已经证明 $U'\simeq U$。并联由拟阵对偶得到。细分保持连通性，因为新增两条边在同一回路，其他回路按原图扩张。初始双边图的 $U$ 为仿射直线，$D$ 为两点。由此所有连通串并联图的 $U$ 可缩，全部相对上同调集中于 $d$ 次且为 $\mathbb Q(0)$，正单纯形是单位标架。
 
-作为细节检查，三边香蕉图对应的 $X=\mathbb P^2$，开集是 $\mathbb A^2$，边界是一般位置三条直线。相对二次只有 $\mathbb Q(0)$。这与 [Brown §9.3](https://arxiv.org/abs/1512.06409v3) 对中间两幅图的括注中额外的 $\mathbb Q(-1)$ 不一致，但与其图周期结论一致。可由旧单元的 [直接爆破矩阵计算](https://github.com/ACACIA0047/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/banana-reduction.md) 另查。本文的 $U$ 指单项式像上的仿射开集，光滑爆破模型的绝对补空间可有额外上同调；二者比较只用于相对对。
+作为细节检查，三边香蕉图对应的 $X=\mathbb P^2$，开集是 $\mathbb A^2$，边界是一般位置三条直线。相对二次只有 $\mathbb Q(0)$。这与 [Brown §9.3](https://arxiv.org/abs/1512.06409v3) 对中间两幅图的括注中额外的 $\mathbb Q(-1)$ 不一致，但与其图周期结论一致。可由旧单元的 [直接爆破矩阵计算](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/work/banana-reduction.md) 另查。本文的 $U$ 指单项式像上的仿射开集，光滑爆破模型的绝对补空间可有额外上同调；二者比较只用于相对对。
 
 ## 直和
 

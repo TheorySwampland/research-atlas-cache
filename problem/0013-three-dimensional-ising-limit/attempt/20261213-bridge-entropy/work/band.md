@@ -142,7 +142,7 @@ $$
 $$
 这是因 $f$ 可除以任意次 $(e^{ip}-1)$ 仍光滑，故可对单磁点作任意固定阶差分再快降卷积，应用[差分 (1)][df]即可。
 
-[db]: https://github.com/ACACIA0047/three-dimensional-ising/blob/main/result/RESULT.out.md
+[db]: https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/RESULT.out.md
 [th]: ../../20261213-single-source-dynamics/work/thermal.md
 [df]: ../../20261213-single-source-dynamics/work/difference.md
 [sh]: ../../20261213-single-source-dynamics/work/shear.md

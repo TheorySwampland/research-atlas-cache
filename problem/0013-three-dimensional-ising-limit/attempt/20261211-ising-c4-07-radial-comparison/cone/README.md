@@ -1,6 +1,6 @@
 # 光锥与互信息
 
-* 目标为固定三维最近邻临界 Ising 的 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)，本页考察每枚实际切线的尺度律。若能证明这一项，候选后续是[原格消漂移](../sphere/conjugacy.md)。
+* 目标为固定三维最近邻临界 Ising 的 Comparator C，本页考察每枚实际切线的尺度律。若能证明这一项，候选后续是[原格消漂移](../sphere/conjugacy.md)。
 * 采用 t13v 的[实时间磁网、菱形网及分裂性](../../20261211-ising-kac-fold/modular/INDEX.md)。这些仍是未独立复核的输入。
 * 当前为探索稿，未证明 C。区别于 ising-c4-02 的[截锥排序](../../20261211-ising-c4-02-entropy/sort.md)，本页不先设交并相容的共同有限矩阵表。
 

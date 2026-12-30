@@ -15,7 +15,7 @@
        \ \le\ S_R\ \le\
              C_\varphi\,\frac{\chi_R^2}{R^3 B_R}.                    \tag{1}
 \]
-右侧是这项四点**下界**经过逐端优化后所能取得的上限。真实的 \(-\kappa_4(M)/V^2\) 可以更大。式 (1) 包含碰撞、任意速率的端点融合及远离原磁窗的共同点。无需两点正则变化。原有平台上共同点分布的局部代价是下面证明的输入之一。[平台估计 (7)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-contact-scale.md#L81-L103)
+右侧是这项四点**下界**经过逐端优化后所能取得的上限。真实的 \(-\kappa_4(M)/V^2\) 可以更大。式 (1) 包含碰撞、任意速率的端点融合及远离原磁窗的共同点。无需两点正则变化。原有平台上共同点分布的局部代价是下面证明的输入之一。[平台估计 (7)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-contact-scale.md#L81-L103)
 
 ## 一个径向求和估计
 
@@ -41,7 +41,7 @@ Aizenman–Duminil-Copin 的滑动尺度红外界在固定 \(\beta_c\) 给 \(U_j
        \sum z_x z_y G(x,y)^2\ \ge\
        c\,\frac{B_l}{l^3}\left(\sum z_x\right)^2,\qquad l\ge1.        \tag{3}
 \]
-证明可在 \(2^j\le l\) 的各尺度将盒分为 \(O((l/2^j)^3)\) 枚小立方，同胞点对质量至少为 \(c(2^j/l)^3(\sum z)^2\)。取嵌套分割，将各级乘 \(q(C2^j)^2-q(C2^{j+1})^2\) 后求和，另加在全盒有效的末级 \(q(C' l)^2\) 项（或将盒放入边长可比于 \(l\) 的单个二进根胞，常数统一）。对每个点对，所计的嵌套核由 MMS 逐点上盖于 \(G(x,y)^2\)。分部求和给出的系数与 \(l^{-3}\sum_{2^j\le l}2^{3j}q(C2^j)^2\) 同阶，由固定步平移及 MMS 可比于 \(B_l/l^3\)。[原格立方的平方泡容量估计](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/critical-flux-feedback.md#L12-L22)
+证明可在 \(2^j\le l\) 的各尺度将盒分为 \(O((l/2^j)^3)\) 枚小立方，同胞点对质量至少为 \(c(2^j/l)^3(\sum z)^2\)。取嵌套分割，将各级乘 \(q(C2^j)^2-q(C2^{j+1})^2\) 后求和，另加在全盒有效的末级 \(q(C' l)^2\) 项（或将盒放入边长可比于 \(l\) 的单个二进根胞，常数统一）。对每个点对，所计的嵌套核由 MMS 逐点上盖于 \(G(x,y)^2\)。分部求和给出的系数与 \(l^{-3}\sum_{2^j\le l}2^{3j}q(C2^j)^2\) 同阶，由固定步平移及 MMS 可比于 \(B_l/l^3\)。[原格立方的平方泡容量估计](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/critical-flux-feedback.md#L12-L22)
 
 记 \(m(x)=1+\min_i|x-a_i|_\infty\)。按最近端 \(i\) 及 \(l\le m(x)<2l\) 分片，\(l=1,2,4,\ldots\)，平局固定处理。记这一片为 \(P\)，令 \(t_P=\sup_P t_x\)，空片略去。对任一配对，算术几何均值给
 \[
@@ -85,7 +85,7 @@ Cauchy–Schwarz 给 \(\sum (\prod f) T^2/D_*\ge [\sum (\prod f)T]^2/\sum(\prod 
  \tfrac12 G(x,y)H_{ij}(x,y)
  \ \le\ G(a_i,a_j)\Pr(x,y\in K)\ \le\ G(x,y)H_{ij}(x,y).
 \]
-两套源加真空独立。固定配对，令 \(P_\pi=G(a_i,a_j)G(a_k,a_l)\)，\(N=\sum w_x1_{\{x\in K_1\cap K_2\}}\)。则 \(P_\pi EN=T\)，\(D_\pi/4\le P_\pi EN^2\le D_\pi\)。可先在有限宿主应用，再在固定 \(w,a\) 下耗尽自由盒。这说明把 (2) 的二访上界换成实际矩，至多改变固定因子。这里的结论专指两条各补一份真空的磁根与非负确定站权。剩余的改进可以来自首碰位置、按已揭电流选权或对命中事件本身的估计。[删簇与真实二访等式](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
+两套源加真空独立。固定配对，令 \(P_\pi=G(a_i,a_j)G(a_k,a_l)\)，\(N=\sum w_x1_{\{x\in K_1\cap K_2\}}\)。则 \(P_\pi EN=T\)，\(D_\pi/4\le P_\pi EN^2\le D_\pi\)。可先在有限宿主应用，再在固定 \(w,a\) 下耗尽自由盒。这说明把 (2) 的二访上界换成实际矩，至多改变固定因子。这里的结论专指两条各补一份真空的磁根与非负确定站权。剩余的改进可以来自首碰位置、按已揭电流选权或对命中事件本身的估计。[删簇与真实二访等式](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/current-encounter.md)
 
 例如 \(q(r)\asymp r^{-3/2}(\log r)^a\)，\(a>0\)，则 \(S_R\asymp1/\log R\)。对一般慢变平方泡，取固定 \(0<\rho<1\)，由 Cauchy–Schwarz 分别估计 \(Q_{\rho R}\) 和外壳，
 \[

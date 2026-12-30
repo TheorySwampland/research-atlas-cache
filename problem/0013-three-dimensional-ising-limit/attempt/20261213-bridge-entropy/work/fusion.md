@@ -208,6 +208,6 @@ $$
 
 [discussion]: https://github.com/ACACIA0047/research-discussion/blob/main/topic/approximate-renormalization/ising-operator-decoupling.zh.md
 [arm]: ../../20261211-tangent-uniqueness/thermal/product.md
-[res]: https://github.com/ACACIA0047/three-dimensional-ising/blob/main/result/RESULT.out.md
+[res]: https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/RESULT.out.md
 [ratio]: ../../20261212-ising-trace-ward/ratio.md
 [unit]: ../../20261212-ising-trace-ward/unit.md

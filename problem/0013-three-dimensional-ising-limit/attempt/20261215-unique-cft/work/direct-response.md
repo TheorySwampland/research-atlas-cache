@@ -2,7 +2,7 @@
 
 **命题。** 有一份固定的 $\mathbb Z^3$ 上零场自旋律，取值 $\pm1$，平移与立方群不变，翻号不变，混合且有一致有限能。它具备下列性质。
 
-* [Ising I](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/README.md) 的 SM1、SM2、SM3 全部成立，二点与实际临界最近邻 Ising 的二点全尺度可比。
+* [Ising I](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/README.md) 的 SM1、SM2、SM3 全部成立，二点与实际临界最近邻 Ising 的二点全尺度可比。
 * 方差单位下有场紧性。任一正确定性定标下的非零弱极限有 OS II 重建、聚类、严格非高斯见证与光滑的分离点矩核。沿该弱收敛列全部混合矩与实指数矩都收敛。
 * 每条非零切线是同一原 Ising 切线的二或三份独立副本的正线性组合。在单位方差下，对非负紧支光滑窗 $f$，每条切线 $\Xi$ 的磁压都有统一上盖
   $$
@@ -40,7 +40,7 @@ $$
 
 这里不需要原格二点的定量收敛速率。为说明第二条估计，反设有违反的列。取 $u/D\to v\ne0$，再抽取 Ising I 的一条切线，并使 $Z_D^2/q(D)$ 收敛。则离散测度 $D^{-3}\sum_w G(w)\delta_{w/D}/q(D)$ 在远离零处弱收敛到一个连续密度。确实先用两窗卷积检验，归一化两窗矩由所选切线给出，离散卷积对光滑窗一致逼近连续卷积。再将一窗缩到点，(1) 给出局部一致质量界。
 
-用坐标对称取 $v_1>0$，其余坐标非负。对 $w/D\to v$ 的所有格点先逐坐标取绝对值。按各坐标的奇偶分成八类。[站面比较](../../../../../../Lean/three-dimensional-ising--lean/research/nonzero-qft/output/NonzeroQFT/SelectionMirrorComparison.lean)允许在同类中增大任一坐标从而减小 $G$。因此每一类的 $G(w)$ 有共同下界，取各坐标均略大于 $v$ 的一枚小盒中该类的平均值即可。要给上界，若 $v_j=0$，从第一坐标向第 $j$ 坐标转移约 $\eta D$ 的偶整数。一次这样的操作是平面 $x_1-x_j=w_1-w_j-2k$ 上的反射，转移量为 $2k$，由站面对角比较使 $G$ 增大，且不改奇偶。$\eta$ 足够小时所有新坐标除以 $D$ 后均远离零。现取各坐标均略小于新目标的一枚正坐标小盒中该类的平均值作上界。两盒可取边长为 $\eta/8$ 且距 $v$ 至多 $C\eta$。
+用坐标对称取 $v_1>0$，其余坐标非负。对 $w/D\to v$ 的所有格点先逐坐标取绝对值。按各坐标的奇偶分成八类。[站面比较](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/nonzero-qft/output/NonzeroQFT/SelectionMirrorComparison.lean)允许在同类中增大任一坐标从而减小 $G$。因此每一类的 $G(w)$ 有共同下界，取各坐标均略大于 $v$ 的一枚小盒中该类的平均值即可。要给上界，若 $v_j=0$，从第一坐标向第 $j$ 坐标转移约 $\eta D$ 的偶整数。一次这样的操作是平面 $x_1-x_j=w_1-w_j-2k$ 上的反射，转移量为 $2k$，由站面对角比较使 $G$ 增大，且不改奇偶。$\eta$ 足够小时所有新坐标除以 $D$ 后均远离零。现取各坐标均略小于新目标的一枚正坐标小盒中该类的平均值作上界。两盒可取边长为 $\eta/8$ 且距 $v$ 至多 $C\eta$。
 
 $\mu_s*\mu_t$ 对每类的质量为 $1/8+o(1)$，且其支持直径为 $o(D)$。于是两侧对八类作等权平均，归一化后误差 $o(1)$，由弱收敛得到两盒上的连续密度平均。送 $\eta\downarrow0$，上下界相同。此证法同时适用于任一违反一致性的序列，得 (3)。
 
@@ -247,7 +247,7 @@ $$
 
 若另用任一正确定性单位，且场律有非零弱极限，则该单位与 $Z_R^{-1}$ 的比值必留在正紧段。若趋零则为零场，若趋无穷则在 $p$ 上不紧，由 (15) 的严格正方差即可。再抽出比值收敛后，弱极限为 (15) 乘一正常数。统一可积性给原列的矩收敛。
 
-每个 (15) 继承独立和的反射正性、聚类以及欧氏对称性。OS 增长和严格非高斯 Wightman 见证可逐字使用[第一份反例的重建论证](direct-barrier.md)，因为 (15) 的各项均为原 Ising 切线，偶矩密度的 Wick 上盖在独立和下以展开配对保留，负四阶累积量按正的四次幂相加。由原模型[有限场响应](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/IsingI/Magnetic.lean)积分得到非负紧支光滑测试的次二次磁压界，经独立求和再除以 $\sqrt{2a^2+b^2\theta^2}$，常数一致。若非零独立高斯分量存在，可用某一非负紧支光滑窗测到正方差，此时该窗的磁压至少有二次主项，矛盾。
+每个 (15) 继承独立和的反射正性、聚类以及欧氏对称性。OS 增长和严格非高斯 Wightman 见证可逐字使用[第一份反例的重建论证](direct-barrier.md)，因为 (15) 的各项均为原 Ising 切线，偶矩密度的 Wick 上盖在独立和下以展开配对保留，负四阶累积量按正的四次幂相加。由原模型[有限场响应](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/IsingI/Magnetic.lean)积分得到非负紧支光滑测试的次二次磁压界，经独立求和再除以 $\sqrt{2a^2+b^2\theta^2}$，常数一致。若非零独立高斯分量存在，可用某一非负紧支光滑窗测到正方差，此时该窗的磁压至少有二次主项，矛盾。
 
 ## 两条不同的极限
 

@@ -2,7 +2,7 @@
 
 **已停止并交接。** 见 [最新证明入口、核验范围及未完成项](handoff.md)。Owner 经协调端要求提前交接，未提交。本目录不主张已证明 C。
 
-* **目标**　为 Owner 研究 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本目录为 Lacia 在 `ising-c4-09` 下的 `coefficient` 子任务。
+* **目标**　为 Owner 研究 Comparator C。本目录为 Lacia 在 `ising-c4-09` 下的 `coefficient` 子任务。
 * **路线**　检验有限铁磁图上同一非负磁窗的重复累积量 Hessian 及任意实背景的偶阶累积量上界，研究能否由此约束稀疏磁窗的尺度比较。
 * **状态**　部分候选证明，C 待证。限本题本目录，无 Git 写入。
 * **一句话结论**　单个非偶数阶 $p>4/3$ 的正窗倒根幂和比足以判定 C。全排名极值的共同短距版本中，近等列必须在某个固定倍率内出现无界多根。尚未排除这种情形，也未证原格读数的唯一极限。

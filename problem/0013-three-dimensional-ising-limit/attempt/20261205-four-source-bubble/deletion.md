@@ -5,7 +5,7 @@
  L_H(T)=V\Pr(K\cap T\ne\varnothing),\qquad
  P_H(T)=F_T^\mathsf T G_{TT}^{-1}F_T .
 \]
-空靶时均为零。\(P\) 是在靶上观测自旋、线性预测 \(M_f\) 所能解释的未归一方差。已知 \(L\ge P\)，且在剩余平方边际，全红根 \(S\) 的 \(EP_H(S)/V\lesssim J_R/B_R\)。以下把差额写成每次揭露后**重新拟合**系数产生的平方和，并在三维格的相邻二点靶上估计其中的严格增益。[既有整根线性预测及真实命中差额，式 (1)、(3)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/root-magnetic-linear-prediction.md)
+空靶时均为零。\(P\) 是在靶上观测自旋、线性预测 \(M_f\) 所能解释的未归一方差。已知 \(L\ge P\)，且在剩余平方边际，全红根 \(S\) 的 \(EP_H(S)/V\lesssim J_R/B_R\)。以下把差额写成每次揭露后**重新拟合**系数产生的平方和，并在三维格的相邻二点靶上估计其中的严格增益。[既有整根线性预测及真实命中差额，式 (1)、(3)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/root-magnetic-linear-prediction.md)
 
 ## 每次揭露后的精确增量
 
@@ -21,7 +21,7 @@
 \]
 只累计可从报告中识别的一部分步，仍是严格意义上的下界。
 
-证明用双真空的一站清除恒等式。在删去的坐标补零，有 \(E[G_{D'}\mid D,z]=G_D-vv^\mathsf T\)，\(v=G_D(\cdot,z)\)；全部靶清完时 \(L_H(T)=E\sum_{\rm 步} F_D(z)^2\)。这是在 \(z\) 一访换源并按其完整分量分解所得的既有秩一公式。[有序清除与命中矩阵，式 (8)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/reflected-root-contact.md)
+证明用双真空的一站清除恒等式。在删去的坐标补零，有 \(E[G_{D'}\mid D,z]=G_D-vv^\mathsf T\)，\(v=G_D(\cdot,z)\)；全部靶清完时 \(L_H(T)=E\sum_{\rm 步} F_D(z)^2\)。这是在 \(z\) 一访换源并按其完整分量分解所得的既有秩一公式。[有序清除与命中矩阵，式 (8)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/reflected-root-contact.md)
 
 对任意当前靶系数 \(\gamma\)，令 \(Q_D(\gamma)=2\gamma^\mathsf T(F_D)_A-\gamma^\mathsf T(G_D)_{AA}\gamma\)。其最大值为 \(P_D(A)\)，最优系数为 \(\alpha_D\)。在 \(D'\) 继续用旧系数在 \(A'\) 上的限制，最大值与这一读数之差恰为 \(\Delta_D\)。由秩一公式及 \(v_A^\mathsf T\alpha_D=F_D(z)\)，
 \[
@@ -72,4 +72,4 @@
  \frac{d_R}{3}-C\frac{J_R}{B_R}
      \ \le\ \frac1V E_{S,00}\sum_{\rm 步}\Delta_D\ \le\ d_R .          \tag{6}
 \]
-取全根时可先对 \(S\cap Q_N\) 应用有限靶恒等式，作自由耗尽并令 \(N\) 增大；命中概率和最优投影各自单调有界，(6) 中的期望和按此极限理解。于是剩余分支上，找到一列尺度使可辨认的若干揭露阶段在 (1) 中贡献正比例的 \(V\)，就足以得到原磁窗的非高斯子列。两点方差的局部下界已经严格为正，能否在多站相互屏蔽后留下宏观份额仍开放。[本色根的直接相交](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md) · [单侧增广与整根投影的归一比较](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/root-magnetic-linear-prediction.md)
+取全根时可先对 \(S\cap Q_N\) 应用有限靶恒等式，作自由耗尽并令 \(N\) 增大；命中概率和最优投影各自单调有界，(6) 中的期望和按此极限理解。于是剩余分支上，找到一列尺度使可辨认的若干揭露阶段在 (1) 中贡献正比例的 \(V\)，就足以得到原磁窗的非高斯子列。两点方差的局部下界已经严格为正，能否在多站相互屏蔽后留下宏观份额仍开放。[本色根的直接相交](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marginal-cell-fusion.md) · [单侧增广与整根投影的归一比较](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/root-magnetic-linear-prediction.md)

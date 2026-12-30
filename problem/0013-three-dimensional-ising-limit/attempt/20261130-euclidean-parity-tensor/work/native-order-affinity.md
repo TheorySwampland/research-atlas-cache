@@ -120,4 +120,4 @@ For \(0<t\le1\), let \(F_j(t)=1-E(1-t)^{X_j}\). Uniformly in \(j\), \(ct^2\le m_
 \]
 Thus even deterministic local mass of order \(r^{3/2}a_{\lfloor\log_4r\rfloor}\) throughout the marked sets does not imply a positive intersection floor from ordered occupation upper bounds and shell spread alone. In this normalized example (O5) has the correct order with \(J=\mu_*\). Obtaining a stronger conclusion for the source currents requires an Ising-specific geometric or correlation estimate beyond those inputs.
 
-[BUBBLE]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
+[BUBBLE]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md

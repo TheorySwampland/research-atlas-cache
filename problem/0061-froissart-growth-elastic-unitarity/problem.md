@@ -1,6 +1,6 @@
 # 61. Froissart growth with exact elastic unitarity
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-61) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Research record](../records/hep-th-expansion-smatrix-resurgence-thermalization-2026-10-09.md)
+Main comparison table · Evaluation criteria · Research record
 
 Stable problem ID: 61. Reviewed 2026-10-09. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Supported open.**
 

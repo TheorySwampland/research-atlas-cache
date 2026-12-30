@@ -86,7 +86,7 @@ V_B-\Phi(q)=\frac{q_1-r}{2}\sum_{i>1}q_i\|[B_1,B_i]\|^2
 
 ## Source and research priority
 
-只读源仍固定于 [104716666422a5bb310d009b335baf713fea58a5](https://github.com/ACACIA0047/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states)，本轮核对 main 未变。新投影及管外量子估计只使用规范算子形式、完整 Yukawa 界和已经列明的矩阵缺陷，不依赖未知本征态矩常数、正能束缚态存在或量子外部阈值定理。
+只读源仍固定于 [104716666422a5bb310d009b335baf713fea58a5](https://github.com/TheorySwampland/bfss-matrix-model/tree/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states)，本轮核对 main 未变。新投影及管外量子估计只使用规范算子形式、完整 Yukawa 界和已经列明的矩阵缺陷，不依赖未知本征态矩常数、正能束缚态存在或量子外部阈值定理。
 
 任意角动量的 SU(3) 领先经典紧核心路线已由第十八批覆盖。下一优先项是存活管内、相对于激发子能量的完整慢快比较：保留真实内部谱、虚快模、物理度量和归一化通道，确定有效修正的符号。当前绝对能量管外下界不能代替这个任务。其它角动量尺度、嵌入点谱与其它颜色秩仍可探索；固定标签的无界径向激发也未被排除。
 

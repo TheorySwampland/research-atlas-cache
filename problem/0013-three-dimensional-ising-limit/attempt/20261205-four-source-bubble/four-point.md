@@ -10,7 +10,7 @@
 \]
 四点允许重合。若四点间距都至少 \(\delta R\)，其三个 Wick 配对之和 \(W\) 与 \(h_R^2\) 一致可比，故 \(-U/W\ge c_\delta/\log R\)。这条子列独立于 \(\delta\) 和四点的位置。把四点分别放入四枚任意预定的、满足上述几何的光滑正窗中积分，仍用同一列。例如每窗有 \(\asymp R^3\) 总权，且原宽窗方差的平方与 \(R^{12}h_R^2\) 同阶，故这四个分离探针在原场归一化下的混合缺口也至少为 \(c/\log R\)。把固定几何整体缩放进 \(Q_{1/64}\) 只改变常数和所用长度单位。
 
-若 \(p_*=\liminf[-\log q(s)]/\log s<3/2\)，同一结论中的 \(1/\log R\) 可换成正常数，且可用尺度在二幂指标中有**正的上自然密度**。在这些尺度上取场的紧子列，固定四个分离的光滑测试的混合四阶缺口仍为正。已知紧性及矩传递在此使用。严格幂分支的非高斯性已有仓内证明，本结论增加的是尺度密度与对每个分离构形的统一量词。[宽窗反泡图下界](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md#L48-L65) · [场与矩](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
+若 \(p_*=\liminf[-\log q(s)]/\log s<3/2\)，同一结论中的 \(1/\log R\) 可换成正常数，且可用尺度在二幂指标中有**正的上自然密度**。在这些尺度上取场的紧子列，固定四个分离的光滑测试的混合四阶缺口仍为正。已知紧性及矩传递在此使用。严格幂分支的非高斯性已有仓内证明，本结论增加的是尺度密度与对每个分离构形的统一量词。[宽窗反泡图下界](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md#L48-L65) · [场与矩](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-conformal-limit-phase-2-session-3/work/field-interface.md)
 
 ## 四个固定源的输入
 
@@ -26,7 +26,7 @@
           -U(a_1,a_2,a_3,a_4)\ \ge\
           \frac{T^2}{(\sqrt{D_{\pi_1}}+\sqrt{D_{\pi_2}})^2}.            \tag{2}
 \]
-重合的端仍保留标签。也可以先对互异端使用原式，重合情形直接代入自旋平方等于一得到的四阶累积量，例如 \(-U(a,a,c,d)=2G(a,c)G(a,d)\)。固定源和权后作自由边界耗尽即可在无限态使用 (2)。这是本尝试采用的仓内数学输入。[固定四端原式 (14)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204)
+重合的端仍保留标签。也可以先对互异端使用原式，重合情形直接代入自旋平方等于一得到的四阶累积量，例如 \(-U(a,a,c,d)=2G(a,c)G(a,d)\)。固定源和权后作自由边界耗尽即可在无限态使用 (2)。这是本尝试采用的仓内数学输入。[固定四端原式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204)
 
 ## 选尺及证明
 

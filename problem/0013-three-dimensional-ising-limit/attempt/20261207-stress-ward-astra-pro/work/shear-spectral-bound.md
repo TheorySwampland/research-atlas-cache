@@ -24,7 +24,7 @@ $$
 $$
 第一式可直接在偶周期立方环面上证明。先沿两个切向坐标求和，得到 $L^{-1}\sum_p(1-\cos p)\widehat G_L(0,0,p)$。零模的乘子严格消失，非零模的最近邻红外上界为 $[2\beta_c(1-\cos p)]^{-1}$。逐项的非负性、临界态唯一性及 Fatou 引理给无限格结果。[完整切面位移尾和 (4)](flat-displacement-order.md) · [红外界](https://arxiv.org/html/1912.07973v4#S5.SS2)
 
-第二式需要处理两维和中的坐标轴。对切向坐标反射及平面 $a-b=k$ 的反射 $\psi$，若源的切向投影 $0$ 与 $v$ 在同侧，则 $d(v)\ge d(\psi v)$。实际差是两磁腿都对 $e$ 镜和 $\psi$ 取奇投影所得的二点矩的正倍数。两镜对易，各轨道作四字符分解，在双奇字符上同时变换两端的符号。给定轨道振幅，剩下的字符矩有非负高温展开。$\psi$ 取穿格点的对角镜时，墙上只保留对它为偶的字符，最近邻键不能越过该墙。另一张过键镜上的自镜像边只给依赖振幅的权。故上述正性也适用于这种混合镜面。推导可先在兼容两镜的有限自由域进行。例如把逐渐增大的立方盒取关于有限反射群的轨道并取诱导图，再作自由耗尽。[四色展开的符号检验](compact-shear-bridge.md) · [对角镜上的字符退化](https://github.com/ACACIA0047/ising-model-cache/blob/75cfc004bf4c6aa7ad45358372c31f7470cd65ed/research/critical-3d-ising-stress-scale-path/work/shear-threshold.md)
+第二式需要处理两维和中的坐标轴。对切向坐标反射及平面 $a-b=k$ 的反射 $\psi$，若源的切向投影 $0$ 与 $v$ 在同侧，则 $d(v)\ge d(\psi v)$。实际差是两磁腿都对 $e$ 镜和 $\psi$ 取奇投影所得的二点矩的正倍数。两镜对易，各轨道作四字符分解，在双奇字符上同时变换两端的符号。给定轨道振幅，剩下的字符矩有非负高温展开。$\psi$ 取穿格点的对角镜时，墙上只保留对它为偶的字符，最近邻键不能越过该墙。另一张过键镜上的自镜像边只给依赖振幅的权。故上述正性也适用于这种混合镜面。推导可先在兼容两镜的有限自由域进行。例如把逐渐增大的立方盒取关于有限反射群的轨道并取诱导图，再作自由耗尽。[四色展开的符号检验](compact-shear-bridge.md) · [对角镜上的字符退化](https://github.com/TheorySwampland/ising-model-cache/blob/75cfc004bf4c6aa7ad45358372c31f7470cd65ed/research/critical-3d-ising-stress-scale-path/work/shear-threshold.md)
 
 坐标镜给 $d(a,b)$ 在非负象限逐坐标非增。在 $a-b=\lfloor m/2\rfloor$ 上比较 $(m,0)$ 与 $(\lfloor m/2\rfloor,\lceil m/2\rceil)$，得到 $d_m\le d(\lfloor m/2\rfloor,\lceil m/2\rceil)$。取 $m=2^j$，正方块 $m/4\le a,b<m/2$ 的质量至少为 $c m^2 d_m$。这些二倍方块互不相交，故 $\sum_j 2^{2j}d_{2^j}<\infty$。由 $d_m$ 非增即得 (2) 及 $d_m=o(m^{-2})$。
 
@@ -53,7 +53,7 @@ $$
  \int_{(0,1]} E^{-3}\,d\mu_i(E)<\infty,\qquad
  \mu_i([0,\epsilon])=o(\epsilon^3).                                 \tag{4}
 $$
-这收紧了剩余第三轴上已有的 $O(\epsilon^2)$ 上界，同时适用原切面的法向转移。[同一剪切的二磁谱阈值](https://github.com/ACACIA0047/ising-model-cache/blob/75cfc004bf4c6aa7ad45358372c31f7470cd65ed/research/critical-3d-ising-stress-scale-path/work/shear-threshold.md)
+这收紧了剩余第三轴上已有的 $O(\epsilon^2)$ 上界，同时适用原切面的法向转移。[同一剪切的二磁谱阈值](https://github.com/TheorySwampland/ising-model-cache/blob/75cfc004bf4c6aa7ad45358372c31f7470cd65ed/research/critical-3d-ising-stress-scale-path/work/shear-threshold.md)
 
 ## 有限且非零的原剪切易感率
 

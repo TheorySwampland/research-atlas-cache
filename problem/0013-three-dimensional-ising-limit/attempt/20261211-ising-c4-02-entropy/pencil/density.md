@@ -1,6 +1,6 @@
 # 一般联络下的角边缘密度
 
-ising-02，Lacia。目标为[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。采用[回归测度与完整角尾](../balance/spin.md)、[剪切扣除后的导数范数](../infinite/speed.md)、08 的[乘子循环压缩](../../20261211-ising-c4-08-even-spectrum/ward/cyclic.md)、07 的[多乘子转动 (3)–(4)](../../20261211-ising-c4-07-radial-comparison/wave/pressure.md)及其物理上游。这些仍是候选输入。下文列明从伸缩不变概率到有限中心窗所需的用法。**本页不假定 $Cd=0$，不要求 $Cv_1$ 为向量，也不假设剪切谱总量有限。**
+ising-02，Lacia。目标为完整 Comparator C。采用[回归测度与完整角尾](../balance/spin.md)、[剪切扣除后的导数范数](../infinite/speed.md)、08 的[乘子循环压缩](../../20261211-ising-c4-08-even-spectrum/ward/cyclic.md)、07 的[多乘子转动 (3)–(4)](../../20261211-ising-c4-07-radial-comparison/wave/pressure.md)及其物理上游。这些仍是候选输入。下文列明从伸缩不变概率到有限中心窗所需的用法。**本页不假定 $Cd=0$，不要求 $Cv_1$ 为向量，也不假设剪切谱总量有限。**
 
 ## 结论
 

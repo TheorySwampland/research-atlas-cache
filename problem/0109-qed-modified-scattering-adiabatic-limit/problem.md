@@ -1,6 +1,6 @@
 # 109. All-order modified scattering forms in massive-electron QED
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-109)
+Main comparison table
 
 Stable problem ID: 109. Admitted 2026-10-26.
 
@@ -8,7 +8,7 @@ Research and assessment date: **2026-10-26**, Asia/Shanghai.
 
 **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-[Admission audit](../records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S03](../records/hep-th-broad-expansion-screening-2026-10-23.md) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+Admission audit · Initial screening, S03 · Evaluation criteria
 
 ## Fixed proposition
 
@@ -86,4 +86,4 @@ The screening assessments are retained after audit. A negative answer should be 
 
 ## Relation to existing targets
 
-This target fixes an actual perturbative gauge-theory construction and its infrared limit. It differs from [#61's high-energy S-matrix axioms](61-froissart-growth-elastic-unitarity.md) and from bootstrap amplitude classification. No additional stable subproblem is assigned to the source's interacting-field clause or the inclusive-cross-section comparison in this admission.
+This target fixes an actual perturbative gauge-theory construction and its infrared limit. It differs from #61's high-energy S-matrix axioms and from bootstrap amplitude classification. No additional stable subproblem is assigned to the source's interacting-field clause or the inclusive-cross-section comparison in this admission.

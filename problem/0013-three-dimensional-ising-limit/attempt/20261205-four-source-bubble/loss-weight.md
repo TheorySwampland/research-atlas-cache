@@ -34,7 +34,7 @@
 
 在有限图用精确的有场公式 \(\langle\sigma_b;\sigma_b\rangle_t=E_{00}\exp(2\phi_C(t))\)。这里 \(\phi_C=\log[Z_{H-C}(t)/Z_{H-C}(0)]-\log[Z_H(t)/Z_H(0)]\)；被删站不带场。对形式标签 \(a,c,x_1,x_1,\ldots,x_m,x_m\) 作场微分后取零场。偶数阶 Ursell 的交错符号和耦合单调性保证指数分块在乘共同符号后全部非负。保留将 \(a,c\) 配成一块、每对 \(x_i,x_i\) 各自成块的那项，用 \(-\partial_{ac}\phi_C=\Delta,\ -\partial_{x_i}^2\phi_C={\bf1}_{x_i\in C}\)。于是左侧乘 \(2^{m+1}\) 至多为
 \(\left|U_{2m+4}(a,c,b,b,x_1,x_1,\dots,x_m,x_m)\right|\)。
-以 \(a,c\) 为仅出现一次的两端，每个其它站的重复槽配一条形式边，应用有标访问链证明中的连通分拆：在连接两端的 Euler 迹上选同一高阶因子的两次出入槽，分成两枚低阶因子后关联图保持连通。直至所有因子为二点，每项就是按某个排列串起 \(b,x_1,\ldots,x_m\) 的磁链。分拆的系数和是 \(d_{m+2}\)，在单个无偏自旋上递推取等；重编号平均即得 (3)。这是对累积量的上界，可在其中保留一块真正非对角的损失。[有场删簇式与连通分拆证明，式 (2)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md) · [有符号 Ursell 的耦合单调性](https://arxiv.org/abs/2207.12247) · [勘误](https://arxiv.org/abs/2611.09151)
+以 \(a,c\) 为仅出现一次的两端，每个其它站的重复槽配一条形式边，应用有标访问链证明中的连通分拆：在连接两端的 Euler 迹上选同一高阶因子的两次出入槽，分成两枚低阶因子后关联图保持连通。直至所有因子为二点，每项就是按某个排列串起 \(b,x_1,\ldots,x_m\) 的磁链。分拆的系数和是 \(d_{m+2}\)，在单个无偏自旋上递推取等；重编号平均即得 (3)。这是对累积量的上界，可在其中保留一块真正非对角的损失。[有场删簇式与连通分拆证明，式 (2)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/conditional-arc-scale.md) · [有符号 Ursell 的耦合单调性](https://arxiv.org/abs/2207.12247) · [勘误](https://arxiv.org/abs/2611.09151)
 
 当 \(x_i\in Q_s(b)\) 且 \(s\le\delta R\) 足够远离两个外端，(3) 的两条外腿至多 \(C h_R\)，除以 \(G(a,b)G(b,c)\asymp h_R^2\) 正好消去。从内链的固定站 \(b\) 向两边求和，每一步支付 \(C\chi_s\)，使用 \(\chi_{2s}\le C\chi_s\)。因此
 \[

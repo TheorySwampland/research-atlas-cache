@@ -2,7 +2,7 @@
 
 ## 结论与前提
 
-取题定模型两份独立临界自旋 $\sigma,\tau$，置 $\eta_x=\sigma_x\tau_x$。下文「淬火」表示**把整张 $\eta$ 固定**。在同色诱导图 $D_\eta$（只留 $\eta_x=\eta_y$ 的最近邻边）上取耦合 $2\beta_c$ 的零场 Ising 自由态 $\langle\cdot\rangle_\eta$。这恰是给定 $\eta$ 后 $\sigma$ 的律，且 $\tau=\eta\sigma$，采用第一期[全重叠分解第 5 节](https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-buffer-saturation.md)。特别，此自由态两色独立，两色的 Edwards–Sokal 簇退火几乎必然都有限。没有声称站点色域有限。该稿为早期候选，本页继承其状态。
+取题定模型两份独立临界自旋 $\sigma,\tau$，置 $\eta_x=\sigma_x\tau_x$。下文「淬火」表示**把整张 $\eta$ 固定**。在同色诱导图 $D_\eta$（只留 $\eta_x=\eta_y$ 的最近邻边）上取耦合 $2\beta_c$ 的零场 Ising 自由态 $\langle\cdot\rangle_\eta$。这恰是给定 $\eta$ 后 $\sigma$ 的律，且 $\tau=\eta\sigma$，采用第一期[全重叠分解第 5 节](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-buffer-saturation.md)。特别，此自由态两色独立，两色的 Edwards–Sokal 簇退火几乎必然都有限。没有声称站点色域有限。该稿为早期候选，本页继承其状态。
 
 以 $e=(x,x+e_j)$ 计正向格键，记
 $$
@@ -35,7 +35,7 @@ $$
 $f$ 可乘任意固定复参数，右侧指数按双线性理解。故该噪声独立于原两磁场和环境记录的任何联合子列极限。式 (2) 对环境是一次均值结论，不断言淬火磁场本身收敛。
 3. 在固定环境内把耦合改成 $2\beta_c+R^{-3/2}f_j(x/R)$，环境先验不改。则两磁场联合读数的条件特征函数改变量在环境一次均值下趋零。磁矩也有同样结论。换言之，在体积平方根倒数的键强度窗口内，可以实际调节随机图温度而不动两磁场的宏观律。此结论包含有限实强度，未把导数估计直接当成有限变化。
 
-证明把第二期[两簇接触矩阵](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-fk-geometry/work/cluster-contact-matrix.md)的局部估计与一个新的热投影结合。对随机域须限制为域内有路的接触，不能把不同诱导域的相邻点直接相连。
+证明把第二期[两簇接触矩阵](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-fk-geometry/work/cluster-contact-matrix.md)的局部估计与一个新的热投影结合。对随机域须限制为域内有路的接触，不能把不同诱导域的相邻点直接相连。
 
 ## 1. 由环境估计键能
 

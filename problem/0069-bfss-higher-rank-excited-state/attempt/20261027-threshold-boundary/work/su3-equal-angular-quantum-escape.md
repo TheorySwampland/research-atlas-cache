@@ -146,7 +146,7 @@ To obtain the divergence conclusion, suppose the scaled first moments of a seque
 
 ## 4. Interpretation relative to the actual quantum threshold
 
-The source [SU(2) semiclassical trial and sharp SU(3) threshold](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md), equation (4), together with its identified exterior/lower-bound premises, asserts for ordinary physical types rho^(j)/k_j -> Lambda with Lambda_3>0 that
+The source [SU(2) semiclassical trial and sharp SU(3) threshold](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su2-semiclassical-trial.md), equation (4), together with its identified exterior/lower-bound premises, asserts for ordinary physical types rho^(j)/k_j -> Lambda with Lambda_3>0 that
 
 \[
 \frac{\inf\sigma_{ess}(H_{3,\rho^{(j)}})}{k_j^{4/3}}

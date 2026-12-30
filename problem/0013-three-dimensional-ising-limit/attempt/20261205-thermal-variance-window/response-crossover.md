@@ -52,7 +52,7 @@ $$
  4-Q(h)\le C(h/h_0)^2 z^2\sqrt g\,\ell(g)^{3/2},\qquad
  H_q/h_0\ge \frac{c_q}{z\,g^{1/4}\ell(g)^{3/4}}.                    \tag{6}
 $$
-分母有共同上界，故 (1) 成立。若沿任一列温度 $A\to0$，分母的平方至多 $C\sqrt A\,\ell(A)^{3/2}\to0$，所以 $H_q/h_0\to\infty$。[温度、相关长度与幂边际](ATTEMPT.md) · [仓内反泡图的高温极限](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L196-L205)
+分母有共同上界，故 (1) 成立。若沿任一列温度 $A\to0$，分母的平方至多 $C\sqrt A\,\ell(A)^{3/2}\to0$，所以 $H_q/h_0\to\infty$。[温度、相关长度与幂边际](ATTEMPT.md) · [仓内反泡图的高温极限](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L196-L205)
 
 对 $q=1$ 还有逆向估计，无需任何临界指数假设。若 $H_1>2^N h_0$，则前 $N$ 步的 $\Delta$ 单调增加，其和至少为 $N\Delta(h_0)\ge cN\chi A$。望远镜求和至多为 $\chi$。因此 $H_1/h_0\le 2^{1+C/A}$。与 (6) 合用，即得开头的子列等价判据。它用到穿过固定阈值 1 的**首个场强**，与只知某个依温度增大的场上已有非线性之间还有定量区别。
 

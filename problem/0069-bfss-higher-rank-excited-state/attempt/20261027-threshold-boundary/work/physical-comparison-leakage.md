@@ -4,7 +4,7 @@ Date: 2026-10-28. Cache batch: 004. Status: exact operator identities and a suff
 
 ## Fixed setup
 
-Use the full physical Hamiltonian \(H=H_3^{\rm phys}\), complete free Cartan Hamiltonian \(K\), and the source-pinned wave operator \(W=W_{\rm C}\) from [complete singleton radiation](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-complete-singleton-radiation.md), equations (16)–(17). The inherited premises are
+Use the full physical Hamiltonian \(H=H_3^{\rm phys}\), complete free Cartan Hamiltonian \(K\), and the source-pinned wave operator \(W=W_{\rm C}\) from [complete singleton radiation](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-complete-singleton-radiation.md), equations (16)–(17). The inherited premises are
 
 \[
 W^*W=1,\qquad e^{-itH}W=We^{-itK},\qquad

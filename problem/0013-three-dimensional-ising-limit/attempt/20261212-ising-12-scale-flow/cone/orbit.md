@@ -95,7 +95,7 @@ $$
             =\Psi\left(is\cosh y,\ sn\pm i s n\sinh y\right).       \tag{3}
 $$
 
-$\Psi$ 是未来管内磁点波。可先从严格内含的零时面窗出发，沿虚角 $0<\lambda\le\pi/2$ 时每一点的虚时间为 $(s-x_\parallel)\sin\lambda>0$，实空间坐标为 $s-(s-x_\parallel)\cos\lambda$，横向不变。先配楔模生成元紧谱窗从实推进延到复角，或用 02 [切楔复推进](../../20261211-ising-c4-02-entropy/glide/edgeweight.md#正端的分数矩)的同一延拓。为避免在实点边界使用解析向量，可将原面窗先向正虚时移小量 $\eta$，复推进后的虚时间为 $\eta\cos\lambda+(s-x_\parallel)\sin\lambda$，在整个角段严格为正。到 $\pi/2$ 后令 $\eta\downarrow0$，左侧用闭性，右侧仍在开管内，随后缩面窗。加上实推进即得 (3)。楔推进方向的符号对下文没有影响。
+$\Psi$ 是未来管内磁点波。可先从严格内含的零时面窗出发，沿虚角 $0<\lambda\le\pi/2$ 时每一点的虚时间为 $(s-x_\parallel)\sin\lambda>0$，实空间坐标为 $s-(s-x_\parallel)\cos\lambda$，横向不变。先配楔模生成元紧谱窗从实推进延到复角，或用 02 [切楔复推进](../../20261211-ising-c4-02-entropy/glide/edgeweight.md)的同一延拓。为避免在实点边界使用解析向量，可将原面窗先向正虚时移小量 $\eta$，复推进后的虚时间为 $\eta\cos\lambda+(s-x_\parallel)\sin\lambda$，在整个角段严格为正。到 $\pi/2$ 后令 $\eta\downarrow0$，左侧用闭性，右侧仍在开管内，随后缩面窗。加上实推进即得 (3)。楔推进方向的符号对下文没有影响。
 
 在 (2) 取 $V=\mathsf H,\ W=W_{n,s}$ 的实空间。先去窗，再令 $s\downarrow1$，(3) 的点波逐点强收敛，模平方 $K_X(2s)$ 有界。写 $w_n=w_{n,1}$，得
 

@@ -37,7 +37,7 @@ $$
 $$
         1\le W\le W(+,+)=\left(\frac{1+d}{1-d}\right)^2=:L .
 $$
-极端四项只需保留各组内部同号的配置，相当于上述两枚接线顶点。这个表的用法也见[两层边界数据](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-stress-renormalization/work/magnetic-boundary-channel.md)。将两边基准权 $p(u,-)$、$p(-,v)$ 分别归一为概率，令基准乘积下的平均记为 $E$。$p$ 对乘积的密度为 $W/EW$，因而 $p$ 对自身两边际乘积的密度为
+极端四项只需保留各组内部同号的配置，相当于上述两枚接线顶点。这个表的用法也见[两层边界数据](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-stress-renormalization/work/magnetic-boundary-channel.md)。将两边基准权 $p(u,-)$、$p(-,v)$ 分别归一为概率，令基准乘积下的平均记为 $E$。$p$ 对乘积的密度为 $W/EW$，因而 $p$ 对自身两边际乘积的密度为
 $$
              \frac{W\,EW}{E(W\mid u) E(W\mid v)}\in[L^{-2},L^2].
 $$

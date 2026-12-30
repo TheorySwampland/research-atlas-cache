@@ -17,7 +17,7 @@
 
 ## 微观选择和改键
 
-第一条允许在线的 $\rho_R\to0$ 管内任意补为 $|K|\le\beta_c$，管外取指定符号乘 $\beta_c$。第二条默认两份翻号线共用临界键幅，各自的管内任选延拓为符号，组合用乘积。亦可将每一条线单独带上一份位于该管内的幅度改动，只在有此线的两项中同时采用，改后幅度仍在 $[0,\beta_c]$。非负性先对纯符号用[合成 (2)](../../../../../Topic/ising-model/research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md)得到，再用下述估计。支集外的规范对齐可沿连通分量选根，固定各闭路乘积即足够。所有 $o(1)$ 管可加宽到若干格距。
+第一条允许在线的 $\rho_R\to0$ 管内任意补为 $|K|\le\beta_c$，管外取指定符号乘 $\beta_c$。第二条默认两份翻号线共用临界键幅，各自的管内任选延拓为符号，组合用乘积。亦可将每一条线单独带上一份位于该管内的幅度改动，只在有此线的两项中同时采用，改后幅度仍在 $[0,\beta_c]$。非负性先对纯符号用[合成 (2)](https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-defect/work/disorder-composition.md)得到，再用下述估计。支集外的规范对齐可沿连通分量选根，固定各闭路乘积即足够。所有 $o(1)$ 管可加宽到若干格距。
 
 磁律对一条长 $L$ 的曲线的 $h$ 管内变化，在远离管固定距离的整份自旋记录上有 $O((1+L)h^{2\alpha-1})$ 的对数相对误差，见[偶混合 (4)](signed-even.md)。对 (1) 有如下局部版本。若一个半径 $h$ 盒与 $\Theta$ 相隔至少 $b>0$，在其中对有 $\Gamma$ 的两项作相同改键，按有无 $\Theta$ 的标架对齐，另两项不动，则格上 (1) 的对数变化至多
 $$

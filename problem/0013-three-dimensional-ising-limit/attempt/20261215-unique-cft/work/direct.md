@@ -1,6 +1,6 @@
 # 从格点正场读出唯一性
 
-**状态。** [Ising I](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/README.md) 的已有结论给出[严格滑动幂](direct-power.md)。只用三条统计力学界、反射正性与每条切线的场论重建，存在[保留格点反射正性的多极限自旋反例](direct-barrier.md)。放松格点正性而保留切线的次二次磁压上盖，仍有[不含独立高斯分量的反例](direct-response.md)。下文给出一个额外原格条件的充要判据。临界最近邻模型是否满足这个条件仍未证明。上述推导均为纸面结果。
+**状态。** [Ising I](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/README.md) 的已有结论给出[严格滑动幂](direct-power.md)。只用三条统计力学界、反射正性与每条切线的场论重建，存在[保留格点反射正性的多极限自旋反例](direct-barrier.md)。放松格点正性而保留切线的次二次磁压上盖，仍有[不含独立高斯分量的反例](direct-response.md)。下文给出一个额外原格条件的充要判据。临界最近邻模型是否满足这个条件仍未证明。上述推导均为纸面结果。
 
 与[早先的正压判据](../../20261214-absolute-magnetization/work/pressure.md)及[两个计数门槛](../../20261214-absolute-magnetization/work/pressure-count.md)相比，每个尺度只加**一张二值外场表**。表上恰有 $\lfloor R^3\rfloor$ 个站受场，各站强度相同。只看这张表里的分块磁化，不改变背景、不做第二次倾斜、不引入齐次正场的极限。所需的稀释操作完全确定。另一路从[同剂量奇镜比较](direct-mirror.md)进入，[同路正序](direct-walk.md)将需要控制的项压到一份零场路径律内。
 
@@ -58,7 +58,7 @@ $$
  |A_{R,j}|\le b_j(R+1)^3,\qquad \sum_j |A_{R,j}|\le (R+1)^3/16 .
 $$
 
-给定任一 $y$，沿每条奇偶子线，$G(x-y)$ 在 $x_1\ge y_1$ 及 $x_1\le y_1$ 两侧均随距离非增。确实相差两个格距的比较可用中间的站面反射，即 [MMS 源码](../../../../../../Lean/three-dimensional-ising--lean/research/nonzero-qft/output/NonGaussianQFT/Mirror/MMS.lean) 用于轴向单调性的 `siteMirrorComparison.coordinate`，其余两坐标任取。故逐线分部求和，
+给定任一 $y$，沿每条奇偶子线，$G(x-y)$ 在 $x_1\ge y_1$ 及 $x_1\le y_1$ 两侧均随距离非增。确实相差两个格距的比较可用中间的站面反射，即 [MMS 源码](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/nonzero-qft/output/NonGaussianQFT/Mirror/MMS.lean) 用于轴向单调性的 `siteMirrorComparison.coordinate`，其余两坐标任取。故逐线分部求和，
 
 $$
  \sup_y\left|\sum_x e_x G(x-y)\right|

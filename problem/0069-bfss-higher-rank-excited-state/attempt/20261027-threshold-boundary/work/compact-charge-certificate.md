@@ -207,7 +207,7 @@ The statement has a multiplicity version. If \(\lambda_{m_j,r}(a_j,\tau_j)\le K\
 
 ## Conditional complete-band exclusion and multiplicity
 
-For SU(3), assume the inherited actual first-moment bound C_M from [the source zero-accumulation note](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md), equation (3), with all parities and rotations retained. The companion Yukawa estimate gives the improved uniform oscillator budget
+For SU(3), assume the inherited actual first-moment bound C_M from [the source zero-accumulation note](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/su3-zero-accumulation.md), equation (3), with all parities and rotations retained. The companion Yukawa estimate gives the improved uniform oscillator budget
 
 \[
 K_M=2M+32\sqrt3\,C_M+C_M^2.

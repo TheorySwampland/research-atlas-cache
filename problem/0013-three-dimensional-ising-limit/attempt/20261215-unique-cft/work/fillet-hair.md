@@ -53,5 +53,5 @@ $$
 [hair]: ../../20261214-fixed-point-subtraction/work/hair.md
 [level]: rigidity-level.md
 [moment]: ../../20261211-ising-c4-02-entropy/review/orbit.md
-[lean]: ../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Conformal/Sector/DiskFill.lean
-[const]: ../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Conformal/Cap/Constant.lean
+[lean]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Conformal/Sector/DiskFill.lean
+[const]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Conformal/Cap/Constant.lean

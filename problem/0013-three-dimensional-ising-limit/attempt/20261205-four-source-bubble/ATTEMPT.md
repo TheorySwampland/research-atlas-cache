@@ -36,6 +36,6 @@
 
 ## 依据与待证估计
 
-采用仓内逐四端的首碰换源不等式 (14)。该式及普通宽窗反泡下界属于既有结果。这里的选尺、逐端一致性和遍历所有四端及确定权的上界，均给出直接推导。[指定四端的首碰证明](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204) · [普通宽窗反泡下界](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [原题](../../problem.md)
+采用仓内逐四端的首碰换源不等式 (14)。该式及普通宽窗反泡下界属于既有结果。这里的选尺、逐端一致性和遍历所有四端及确定权的上界，均给出直接推导。[指定四端的首碰证明](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204) · [普通宽窗反泡下界](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md) · [原题](../../problem.md)
 
 现在两枚观测磁端和实际删去的簇片都已固定宏观分离。目前的估计先将热键与短距平方核的联合权上盖为最大列和，再以簇的 \(G\)-容量控制加权削键。要使 (6) 给出常数，还需改善这两步合计的量级。[远窗的原四点预算 (6)](remote-hole.md)

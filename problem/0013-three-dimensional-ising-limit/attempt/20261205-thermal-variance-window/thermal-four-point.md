@@ -35,7 +35,7 @@
  \ \ge\ c_{\theta,w}\frac{R^3q_n^2}{B_\beta(R)}
  \ \ge\ c_{\theta,w}v_n .                                             \tag{3}
 \]
-因此 (1) 在各温度的**原四点**上成立。若充分大 \(n\) 都有 \(d_n<c/n\) 且 \(c\) 足够小，即与 (1) 矛盾，给出所述尺度列。上一轮正则对数分支的结论覆盖每个大半径，此处允许任意二点振荡。[有限图首碰式 (14)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204)
+因此 (1) 在各温度的**原四点**上成立。若充分大 \(n\) 都有 \(d_n<c/n\) 且 \(c\) 足够小，即与 (1) 矛盾，给出所述尺度列。上一轮正则对数分支的结论覆盖每个大半径，此处允许任意二点振荡。[有限图首碰式 (14)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L192-L204)
 
 ## 从高温零动量四点取出宏观分离的部分
 
@@ -58,7 +58,7 @@
 \]
 归一化使用同一高温态的 \(\chi\)。在对数振幅增长时，以树图的 \(\chi^4\) 作尾部预算会多付 \(\chi^2/r^3\)，它可能随温度发散。
 
-先证 \(\sum_x e^{b|x|_\infty/r}G_\beta(x)\le C\chi\)，其中 \(b>0\) 为小的绝对常数。沿坐标轴的转移谱支撑给 \(q_\beta(n+m)\le e^{-m/\xi} q_\beta(n)\)。MMS 给 \(G_\beta(x)\le q_\beta(|x|_\infty)\)，内接的 \(\ell^1\) 球给 \(r^3q_\beta(r)\le C\chi\)。在 \(Q_r\) 内指数权有界，在外层用这三式按壳求和即得。相同证明把右边换成 \(C\sum_{Q_r}G_\beta\)，故 \(\chi\le C u_r\)。[正转移与原格长度比较，式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-free-tangent/work/near-critical-length-amplitude.md)
+先证 \(\sum_x e^{b|x|_\infty/r}G_\beta(x)\le C\chi\)，其中 \(b>0\) 为小的绝对常数。沿坐标轴的转移谱支撑给 \(q_\beta(n+m)\le e^{-m/\xi} q_\beta(n)\)。MMS 给 \(G_\beta(x)\le q_\beta(|x|_\infty)\)，内接的 \(\ell^1\) 球给 \(r^3q_\beta(r)\le C\chi\)。在 \(Q_r\) 内指数权有界，在外层用这三式按壳求和即得。相同证明把右边换成 \(C\sum_{Q_r}G_\beta\)，故 \(\chi\le C u_r\)。[正转移与原格长度比较，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-free-tangent/work/near-critical-length-amplitude.md)
 
 换源给 \(0\le H\le2G_{ij}G_{kl}\)，对三种配对都成立，\(G_{ij}=G_\beta(x_i-x_j)\)。三式取几何平均，得到 \(H\le2\prod_{i<j}G_{ij}^{1/3}\)。令 \(\widetilde G(x)=e^{b|x|_\infty/r}G_\beta(x)\)。在 \(L\le s\le2L\) 的壳内，改用 \(\widetilde G\) 后可提出 \(e^{-bL/(3r)}\)。其余三端都在 \(Q_{2L}\)，各配对的乘积在此立方中求和至多 \(C L^3\|\widetilde G\|_1^2\)（一端固定为零，自由平移的那一对至多有 \(C L^3\) 个起点）。对三个配对用 Hölder，再对 \(L=2^j Kr\) 求和即得大距离项。若指定 \(i,j\) 距离小于 \(\varepsilon r\)，利用平移对称重新固定 \(i=0\)，选一个把 \(i,j\) 各配给其余一端的上盖。另两端可以全空间求和，各给 \(\chi\)；\(j\) 至多有 \(C(1+\varepsilon r)^3\) 个取值。对六个候选近对相加即得融合项。这也给 \(0\le g_\beta\le C\)，因 \(s\le r\) 的质量用任一配对直接求和即可。[四点换源恒等式](https://arxiv.org/abs/1912.07973) · [零动量重整化耦合的定义与经典界，§14.1.6](https://webspace.science.uu.nl/~ferna107/papers/root.pdf)
 
@@ -106,4 +106,4 @@
 \]
 在 \(h=h_\beta\) 处，\(h^2V\asymp_\delta\lambda^2\) 且 \(V/(\chi\sum f_x)\ge c_\delta\)，这就证明 (7)。因而 \(A_\beta\to0\) 与该场单位下的齐次响应趋于线性等价；固定一次 \(\lambda=1\) 即可区分两种情形。
 
-现有反泡图估计在高温全空间给 \(D_\beta\gtrsim\chi^4/B(\beta)\)。代入 (4) 仅保证 \(A_\beta\gtrsim(\chi/u_r)^4 u_r^2/[r^3B(\beta)]\)。例如在 \(\chi\asymp u_r\)、\(q_c(n)\asymp n^{-3/2}(\log n)^a\) 且 \(B(\beta)\asymp(\log r)^{2a+1}\) 时，这个下界仍为 \(c/\log r\)。公式 (5) 消去了提取固定宏观四端所需的额外温度依赖，(6) 所要求的固定非线性响应尚未建立。[反泡图估计的亚临界热力学极限](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L196-L208)
+现有反泡图估计在高温全空间给 \(D_\beta\gtrsim\chi^4/B(\beta)\)。代入 (4) 仅保证 \(A_\beta\gtrsim(\chi/u_r)^4 u_r^2/[r^3B(\beta)]\)。例如在 \(\chi\asymp u_r\)、\(q_c(n)\asymp n^{-3/2}(\log n)^a\) 且 \(B(\beta)\asymp(\log r)^{2a+1}\) 时，这个下界仍为 \(c/\log r\)。公式 (5) 消去了提取固定宏观四端所需的额外温度依赖，(6) 所要求的固定非线性响应尚未建立。[反泡图估计的亚临界热力学极限](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L196-L208)

@@ -1,6 +1,6 @@
 # The horizontal pair integral equals the oriented surface integral times the rank
 
-Lacia · atlas-23 · 2026-12-11. New deduction using a two-section change of stability already proved by Mochizuki. The proof kills each extra pairing in [the older comparison, (4)](../../../../../../Topic/vafa-witten-duality/research/vafa-witten-s-duality-2/work/horizontal-comparison.md). No generalized blowup result is required.
+Lacia · atlas-23 · 2026-12-11. New deduction using a two-section change of stability already proved by Mochizuki. The proof kills each extra pairing in [the older comparison, (4)](https://github.com/TheorySwampland/vafa-witten-duality/blob/main/research/vafa-witten-s-duality-2/work/horizontal-comparison.md). No generalized blowup result is required.
 
 ## Statement
 

@@ -107,7 +107,7 @@ $$
 
 因此[四核比与重采样][projection]及[双面联合态 (7)](locality.md)可用同样的强密度传递。它们要求的是各片全部资料、正距条件比较、局部强投影和内核生成。这些由上述步骤得到。额外的矩形或小片更新在单面平方根变换下的公式不变，格上正权插入也不变。仍须检查半圈和楔交如何使用 germ，见[下一页](locality-wedge.md)。
 
-**Lean 接口。** [格上微观核](../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Lattice/Transfer/Limit.lean)使用任意有限读数标签。其 [Reading](../../../../../../Lean/three-dimensional-ising--lean/research/unique-cft-lean/output/UniqueCFT/Lattice/Transfer/Reading.lean) 可直接用 germ 的事件实现。若需要共同耦合上几乎处处稳定，(4) 给二范数和概率收敛，取可数前缀可和误差的共同子列。磁阈值版本只适用于已知由那组阈值生成的情形。本稿改用一般事件标签。固定标量磁迹、纯振幅问题和题面归一化都没有改变。
+**Lean 接口。** [格上微观核](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Lattice/Transfer/Limit.lean)使用任意有限读数标签。其 [Reading](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/unique-cft-lean/output/UniqueCFT/Lattice/Transfer/Reading.lean) 可直接用 germ 的事件实现。若需要共同耦合上几乎处处稳定，(4) 给二范数和概率收敛，取可数前缀可和误差的共同子列。磁阈值版本只适用于已知由那组阈值生成的情形。本稿改用一般事件标签。固定标量磁迹、纯振幅问题和题面归一化都没有改变。
 
 [sharp]: ../../20261211-tangent-uniqueness/fk/sharp.md
 [subplane]: ../../20261211-tangent-uniqueness/fk/subplane.md

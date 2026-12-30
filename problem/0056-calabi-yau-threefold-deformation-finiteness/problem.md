@@ -1,10 +1,10 @@
 # 56. Finiteness of deformation classes of projective CY₃ compactification geometries
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-56) · [Research and review record](../records/hep-th-swampland-landscape-research-2026-10-04.md)
+Main comparison table · Research and review record
 
 Stable problem ID: 56. Reviewed 2026-10-04. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-56).
+Current significance reviewed 2026-10-08; full review.
 
 **Specified proposition.** Let \(\mathcal C\) be the class of smooth connected complex projective threefolds \(X\) satisfying
 
@@ -25,7 +25,7 @@ No fixed Hilbert polynomial, ample degree, fibration, Hodge-number bound, fundam
 
 **Precision A.** The geometric class, equivalence relation, and global quantifier order are fixed. The assertion counts unpolarized deformation classes, rather than individual complex structures or polarized pairs. The claim can be true or false without selecting a numerical cutoff, a degeneration prescription, or a notion of generic geometry.
 
-**Scope: original conjecture, with a specified smooth projective CY₃ version.** This is the dimension-three compactification-geometric specialization of the deformation-finiteness question, with the deformation relation spelled out. It is stronger than [#2, uniform Hodge-number bounds](02-calabi-yau-threefold-hodge-bounds.md), and concerns a different level of geometry from [#19, the movable-cone conjecture](19-calabi-yau-movable-cone.md). It is not finiteness of all string vacua.
+**Scope: original conjecture, with a specified smooth projective CY₃ version.** This is the dimension-three compactification-geometric specialization of the deformation-finiteness question, with the deformation relation spelled out. It is stronger than #2, uniform Hodge-number bounds, and concerns a different level of geometry from #19, the movable-cone conjecture. It is not finiteness of all string vacua.
 
 **Existing baseline (2026-10-08).** [Engel–Filipazzi–Greer–Mauri–Svaldi, Question 1.1 and Corollaries 1.2/8.3](https://arxiv.org/html/2507.00973v1) distinguish deformation finiteness from algebraic boundedness and prove boundedness for fibered CY₃s. [Anderson–Gray–Nally–Taylor](https://arxiv.org/abs/2606.08427) connects nonfibered members of two specified construction classes to fibered geometries by transitions; these are not smooth deformation equivalences. [The recent pluripotential framework](https://arxiv.org/abs/2610.00361) explicitly leaves analytic and uniform-embedding steps unfinished. Restricted [quartic K3-fibered scroll classifications](https://arxiv.org/abs/2608.21934) do not close the unrestricted gap. The remaining target includes nonfibered geometries outside the known bounded classes; no universal proof or counterexample was located.
 

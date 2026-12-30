@@ -36,7 +36,7 @@
 
 [远端跳率](directtail.md) 证明逆磁协方差在所有充分远处给严格正跳率。[有限修补](directrepair.md) 只改协方差在有限个非零距离上的值，即成为真正暂态长跳游走的 Green 核。它给充分互离点列上的线性预测符号。不能因此把磁场替换成高斯场。
 
-来源补记　[此前的精度稿](precision.md) 关于零场 Bethe 余项的逐键单调性已有先例，见第二期 [bethe-residual (1)](https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/bethe-residual.md)。此处保留非负场版及其应用，不把零场特例作为本轮首得。
+来源补记　[此前的精度稿](precision.md) 关于零场 Bethe 余项的逐键单调性已有先例，见第二期 [bethe-residual (1)](https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-uniqueness-source-flow/work/bethe-residual.md)。此处保留非负场版及其应用，不把零场特例作为本轮首得。
 
 ### 简单中心的动力学
 

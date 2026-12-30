@@ -1,6 +1,6 @@
 # 用模共轭控制光锥上的条件互信息
 
-ising-12，Lacia，2026-12-12 UTC。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。只在一枚实际切线的磁场网内工作。目标为 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。本页给出候选定量引理，C 仍待证。
+ising-12，Lacia，2026-12-12 UTC。固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。只在一枚实际切线的磁场网内工作。目标为 Comparator C。本页给出候选定量引理，C 仍待证。
 
 ## 结论
 

@@ -82,7 +82,7 @@ $$
 
 (6) 是一项有方向的比较。即使把两只簇的无向接触总数估得很紧，也仍缺该差的符号。一种足够的原格目标为 $p_-(n)-p_+(n)\le o(V_\perp(m_n))$。
 
-[old]: ../../../../../Topic/ising-model-cache/research/critical-3d-ising-stress-scale-path/work/shear-threshold.md
+[old]: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-scale-path/work/shear-threshold.md
 [kernel]: ../20261211-tangent-uniqueness/box/kernel.md
 [collar]: ../20261211-tangent-uniqueness/box/collar.md
 [balance]: ../20261211-ising-c4-02-entropy/balance/return.md

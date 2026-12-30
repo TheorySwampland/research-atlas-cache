@@ -239,8 +239,8 @@ For the tensor-inspired route, the remaining useful direction is a certificate t
 * [NMT][NMT], NMT1--NMT4: Gaussian endpoint template and the native projection of that containment statement.
 * [Gunaratnam--Panagiotis--Panis--Severo][GPP], Proposition 3.1--3.3 and Sections 4 and 6: exact sprinkling and the separately required dense boundary-cluster geometry. Only those statements and proofs are used in the route comparison.
 
-[WC]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
-[TH]: https://github.com/ACACIA0047/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
-[CT]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2b6493be12992cd915ec327625fee959b443fab1
-[NMT]: https://github.com/ACACIA0047/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md
+[WC]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-window-connection.md
+[TH]: https://github.com/TheorySwampland/ising-model-cache/blob/768da88023e158f48f0911797915bda126b4b060/research/critical-3d-ising-non-gaussian-tangent/work/native-thick-overlap.md
+[CT]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/2b6493be12992cd915ec327625fee959b443fab1
+[NMT]: https://github.com/TheorySwampland/ising-model/blob/36e3c9e22d37d20ee714ba5ce6797b92056a3e5d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-mass-lower-tail-and-short-range-energy.md
 [GPP]: https://arxiv.org/html/2610.20583v1

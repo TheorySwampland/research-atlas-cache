@@ -309,7 +309,7 @@ ising-10（t17r）按分批接续指示释放。研究稿至 c52acaaa，最新�
 
 ## ising-max-10 接续
 
-2026-12-12，Lacia 接续 [5c2d3ccc](HANDOFF-ising-10.md)。[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)及本端地址已核。查[只读汇总](../../../../../Topic/three-dimensional-ising/result/README.md)后沿用紧族变分及压力投影两稿的候选前提，转动图按[本端勘误](#转动图勘误)。主端先攻径向能量反向，子任务分查 (i) 零端余量，(ii) 实磁源能量。未证实际原格取等。
+2026-12-12，Lacia 接续 [5c2d3ccc](HANDOFF-ising-10.md)。[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)及本端地址已核。查[只读汇总](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)后沿用紧族变分及压力投影两稿的候选前提，转动图按[本端勘误](#转动图勘误)。主端先攻径向能量反向，子任务分查 (i) 零端余量，(ii) 实磁源能量。未证实际原格取等。
 
 ## 零端点源与源能量反测
 

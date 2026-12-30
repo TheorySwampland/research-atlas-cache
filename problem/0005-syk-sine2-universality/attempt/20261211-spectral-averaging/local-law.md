@@ -27,7 +27,7 @@ $$
 
 Here $\Phi_{\rm G}$ is the standard Gaussian distribution function. In particular the sharp interval count has the Gaussian limit with error $o(Dh)$ for all intervals of length $h$ whenever $h\sqrt N\log N\to\infty$. This includes $h=o(N^{-1/2})$, below the fixed-grade transfer width. For each bounded energy, the smoothed density $\pi^{-1}\Im m_N(E+i\eta)$ approaches $\rho(E)$ when $\eta\downarrow0$ and $\eta\sqrt N\log N\to\infty$. The estimates also apply to expectations, since outside the event one may use $|F_N|\le1$ and $|m_N|\le1/\eta$ and choose $A$ larger.
 
-We prove this using the long-time bound from [the form factor note](form-factor.md) and the following short-time estimate. The short-time calculation extends the [single-trace cumulant bound](https://github.com/ACACIA0047/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/growing-order-control.md) to the second moment without assuming independence of the two traces.
+We prove this using the long-time bound from [the form factor note](form-factor.md) and the following short-time estimate. The short-time calculation extends the [single-trace cumulant bound](https://github.com/TheorySwampland/syk-r-concentration/blob/2a42bc063500161827d075c5dac8dc182c114a87/research/syk-sine2-universality/work/growing-order-control.md) to the second moment without assuming independence of the two traces.
 
 ## Two copies and a connected bound
 

@@ -118,7 +118,7 @@ $B[S]=(G[S]^{-1}+T_1[S])^{-1}$。这就证明了原始未修补的 $G$ 上，(6)
 
 在[第一期 LFR (7)–(12)][old]的原格高斯实验上，令 $q_i=w_i/\lambda$。若 $t\max_i q_i\le D_0^{-1}$，漏看源的真实线性预测 $D_{\rm pred}=a\cdot\sigma+c\cdot N$ 满足 $a_i\ge0$，因 $X_o$ 是非负源。于是该稿的 $B_{\rm abs}$ **恰等于** $v=E D_{\rm pred}^2$，而 Wick 给 $E D_{\rm pred}^4\le3v^2$。对无限的非负源先截断，方差收敛，再用同一界传到极限。任意强度时的四阶界已有[原格有号次高斯 (1)][sub]，本节另外识别真实回归系数的符号和精确无消去范围。仍未证明密集强读数都满足该符号，也未用二点层面的正游走排除非固定磁场。
 
-[old]: https://github.com/ACACIA0047/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md
+[old]: https://github.com/TheorySwampland/ising-model/blob/main/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md
 [sub]: ../../20261211-tangent-uniqueness/rigidity/subgaussian.md
 
 

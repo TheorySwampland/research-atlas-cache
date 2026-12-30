@@ -84,7 +84,7 @@ In a remaining approach, if the radius-\(6g\) cube about either mark contains fe
 \]
 The last inequality uses \(b_g\ge c\log g\) and a fixed large \(K'\). Every fully retained approach supplies \(k_1^2\) distinct ordered site pairs within distance \(13g\); the red radius-\(6g\) cubes are disjoint. The expectation of the total number of such nearby pairs in the enlarged work region is at most \(C\mathcal J g^3\). Division by \(k_1^2\) proves (B7), uniformly for a packing chosen after inspecting both paths. If \(b_g>\sqrt g\), each path deterministically visits at least \(c g\) sites in its radius-\(2g\) cube about any selected mark, by leaving that cube on the way to a distant source. The same packing bound gives \(C\mathcal J g\le C\mathcal J b_g^2\). This completes the large-bubble case.
 
-[HEAT]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-free-tangent/work/near-critical-length-amplitude.md
-[FIELD]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/critical-field-alternative.md
-[SHELL]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md
+[HEAT]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-free-tangent/work/near-critical-length-amplitude.md
+[FIELD]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/critical-field-alternative.md
+[SHELL]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-lorentzian/work/marginal-shell-scale.md
 [DCP]: https://arxiv.org/html/2404.05700v2#S1.SS1

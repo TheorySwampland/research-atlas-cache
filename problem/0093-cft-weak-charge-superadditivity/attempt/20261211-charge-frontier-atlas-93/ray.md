@@ -12,7 +12,7 @@ $$
 \longrightarrow \|A\Omega\|^2\|B\Omega\|^2>0 .
 $$
 
-因此荷支撑对加法封闭。共轭场给出负荷，真空给出零荷。态算符对应及同一理论的径向 OPE 确保所得谱支撑也是局域径向支撑。这个步骤是[旧稿占据证明](https://github.com/ACACIA0047/cft-charge-convexity/blob/31d7ca168067b994ddb8f9cbd3a9fa31449b59de/research/cft-weak-charge-superadditivity/work/charge-support.md)的环面版。支撑若为真子群，则其湮灭子是非平凡的紧子群，与忠实性冲突。
+因此荷支撑对加法封闭。共轭场给出负荷，真空给出零荷。态算符对应及同一理论的径向 OPE 确保所得谱支撑也是局域径向支撑。这个步骤是[旧稿占据证明](https://github.com/TheorySwampland/cft-charge-convexity/blob/31d7ca168067b994ddb8f9cbd3a9fa31449b59de/research/cft-weak-charge-superadditivity/work/charge-support.md)的环面版。支撑若为真子群，则其湮灭子是非平凡的紧子群，与忠实性冲突。
 
 先取本原 $v\in\Lambda$，记 $K=\ker(v:T\to U(1))$。取亲本理论全部 $K$ 不变的局域场，以原真空为循环向量。所得 Hilbert 空间为
 

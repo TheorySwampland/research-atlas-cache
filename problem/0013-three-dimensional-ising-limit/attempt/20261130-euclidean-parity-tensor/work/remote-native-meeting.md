@@ -87,4 +87,4 @@ More generally keep the red geometry of (X1), with each red source at distance c
 \]
 This identifies a physical, spatially localized native meeting retaining the exponent of both crossed Wick products even when each original pair is much shorter than its distance from the other. A strictly positive fraction of the *uncrossed* Wick product on a macroscopic sequence is still required for the non-Gaussian conclusion.
 
-[AXIAL]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/critical-energy-correlation.md
+[AXIAL]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/critical-energy-correlation.md

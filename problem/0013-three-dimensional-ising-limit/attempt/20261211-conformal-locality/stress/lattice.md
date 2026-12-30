@@ -80,4 +80,4 @@ $$
 
 以另一固定探针的标准差归一磁场，只需在每个磁腿作同一确定单位换算，张量不变。若从已知探针归一化的场律收敛子列出发，单位轴距的离对角二点由[二点差分与局部收敛](../field/base.md)唯一识别，换算系数因此收敛。这里没有要求有界格点范围或普通概率二阶矩收敛。时间反射分离时，(4) 中第二行在不含同点磁源的孤立插入处由 (3) 精确消失；这允许另行检验反射范数。
 
-[seam]: https://github.com/ACACIA0047/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-stress-scale-path/work/observed-seam.md
+[seam]: https://github.com/TheorySwampland/ising-model-cache/blob/a25e2032d83be956f9afb9f43955ea91b687bb3e/research/critical-3d-ising-stress-scale-path/work/observed-seam.md

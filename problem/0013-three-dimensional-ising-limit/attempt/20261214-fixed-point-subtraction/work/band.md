@@ -106,7 +106,7 @@ $$
 $$
 故在 $x,s$ 共同正紧段，压到 $X$ 中任一固定正质量紧带的普通范数至多 $C\epsilon^{-\delta} e^{-c_1/\epsilon}$。这是比 (1) 总能量的 $O(\epsilon n_X(\epsilon))$ 更严格的抵消。于是 (4) 的有限 $x$ 段版本给出一个有确切物理子空间的检验。仍缺对实际非固定场的反向估计，未证明 C。
 
-[rg]: https://github.com/ACACIA0047/research-atlas-cache/blob/eed7d28fa94814eac9f6610fff0a7ad37f345197/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/rgplus.md
+[rg]: https://github.com/TheorySwampland/research-atlas-cache/blob/eed7d28fa94814eac9f6610fff0a7ad37f345197/problem/0013-three-dimensional-ising-limit/attempt/20261213-bridge-entropy/work/rgplus.md
 [cone]: ../../20261213-bridge-entropy/work/boostcone.md
 [trans]: ../../20261213-bridge-entropy/work/currenttransport.md
 [rate]: ../../20261213-bridge-entropy/work/conerate.md

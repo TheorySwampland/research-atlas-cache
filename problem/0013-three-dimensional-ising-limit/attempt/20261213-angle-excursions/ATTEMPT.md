@@ -1,6 +1,6 @@
 # 三维 Ising 唯一性的核心困难在哪里
 
-* **目标**　判断 [Carbon 的两轮结果](../20261213-scale-angle-rigidity/ATTEMPT.md) 对 [Comparator C](https://github.com/ACACIA0047/constructive-qft-comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的作用，区分局部斜率、轨道平均和唯一性三个命题。
+* **目标**　判断 [Carbon 的两轮结果](../20261213-scale-angle-rigidity/ATTEMPT.md) 对 [Comparator C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 的作用，区分局部斜率、轨道平均和唯一性三个命题。
 * **路线**　用热半群检出离开固定点邻域的尺度，再用原格的停留段估计控制其余尺度。
 * **状态**　Lacia 的纸面条件推导。引用的原格、应力与内部谱结果仍是候选，未作全链独立核验或 Lean 形式化。C 未证。
 * **一句话结论**　沿这条路线，可以绕开“先排除维数三的偶标量”。关键困难是排除远离固定集、带有真实低谱的非固定磁切线，或证明它们不能满足同一份回归平衡。

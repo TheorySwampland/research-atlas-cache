@@ -152,4 +152,4 @@ $$
 [df]: ../../20261213-single-source-dynamics/work/difference.md
 [rf]: ../../20261213-single-source-dynamics/work/randomfield.md
 [in]: ../../20261212-ising-cft-independent/input.md
-[db]: https://github.com/ACACIA0047/three-dimensional-ising/blob/main/result/RESULT.out.md
+[db]: https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/RESULT.out.md

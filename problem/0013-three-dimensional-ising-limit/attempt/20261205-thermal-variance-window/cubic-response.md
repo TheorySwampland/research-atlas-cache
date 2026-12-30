@@ -143,7 +143,7 @@ $$
  \frac{z^4}{\log r}\ \gtrsim\ (\log r)^{-1-8a}.                       \tag{8a}
 $$
 
-这里使用仓内的反泡图估计 $D\ge\chi^4/(16\sum G_\beta^2)$。在 $Q_r$ 内用 $G_c$ 上盖，在外侧用 $q_\beta(n)\le e^{-(n-r)/\xi}q_c(r)$ 按壳求和，得 $\sum G_\beta^2\le C(\log r)^{2a+1}$。将其代入 $A$ 并用 $u_r\asymp r^{3/2}(\log r)^a$，即得第一步。对第二步，sharp length $L(\beta)\ge c\xi$；在 $n=\lfloor c' r\rfloor\le L(\beta)$ 处以临界上界估计近临界二点下界 (1.13) 的分母，得 $q_\beta(n)\gtrsim r^{-3/2}(\log r)^{-a}$。在 $\ell^1$ 内球求和即得 $z\gtrsim(\log r)^{-2a}$。式 (8a) 的下界同样适用于 $L(\lambda h_0)$，用的是 (2)。在 $z$ 有常数下界时，两种实测量至少都有 $c_\lambda/\log r$ 的缺口。[仓内反泡图证明](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L196-L205) · [近临界二点下界及指数尾 (1.11)、(1.13)](https://arxiv.org/html/2404.05700v2#S1.SS1)
+这里使用仓内的反泡图估计 $D\ge\chi^4/(16\sum G_\beta^2)$。在 $Q_r$ 内用 $G_c$ 上盖，在外侧用 $q_\beta(n)\le e^{-(n-r)/\xi}q_c(r)$ 按壳求和，得 $\sum G_\beta^2\le C(\log r)^{2a+1}$。将其代入 $A$ 并用 $u_r\asymp r^{3/2}(\log r)^a$，即得第一步。对第二步，sharp length $L(\beta)\ge c\xi$；在 $n=\lfloor c' r\rfloor\le L(\beta)$ 处以临界上界估计近临界二点下界 (1.13) 的分母，得 $q_\beta(n)\gtrsim r^{-3/2}(\log r)^{-a}$。在 $\ell^1$ 内球求和即得 $z\gtrsim(\log r)^{-2a}$。式 (8a) 的下界同样适用于 $L(\lambda h_0)$，用的是 (2)。在 $z$ 有常数下界时，两种实测量至少都有 $c_\lambda/\log r$ 的缺口。[仓内反泡图证明](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/marked-arm-recoloring.md#L196-L205) · [近临界二点下界及指数尾 (1.11)、(1.13)](https://arxiv.org/html/2404.05700v2#S1.SS1)
 
 同样的选温还改善了温差的定位。在上述正则对数分支，对任意固定 $0<\theta<1$，令 $V_{\beta_R}=\theta V_c,\ t_R=\beta_c-\beta_R,\ l=\log R$。则
 

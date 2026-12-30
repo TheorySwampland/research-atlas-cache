@@ -1,10 +1,10 @@
 # 99. Global uniqueness for the Chern Hull–Strominger system in a fixed corrected Aeppli class
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-99)
+Main comparison table
 
 Stable problem ID: 99. Admitted 2026-10-23.
 
-[Admission and audits](../records/broad-expansion-second-admission-audit-2026-10-23.md) · [Broad screening](../records/hep-th-broad-expansion-screening-2026-10-22.md) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+Admission and audits · Broad screening · Evaluation criteria
 
 Formulated and audited 2026-10-23. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 

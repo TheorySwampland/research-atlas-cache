@@ -12,7 +12,7 @@ V_B=\frac12\sum_{I<J}\|[X_I,X_J]\|_{HS}^2.
 \tag{1}
 \]
 
-The classical Gauss law is \(\sum_I[X_I,P_I]=0\). All angular comparisons below fix the **entire** spatial angular two-form, not just four commuting angular components. The classical \(2+1\) threshold used for comparison is the pinned source's exact minimization \(F(b,c,d)\), recorded in [anisotropic binding](https://github.com/ACACIA0047/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/anisotropic-binding.md). Its quantum use has additional hypotheses, identified in the companion note.
+The classical Gauss law is \(\sum_I[X_I,P_I]=0\). All angular comparisons below fix the **entire** spatial angular two-form, not just four commuting angular components. The classical \(2+1\) threshold used for comparison is the pinned source's exact minimization \(F(b,c,d)\), recorded in [anisotropic binding](https://github.com/TheorySwampland/bfss-matrix-model/blob/104716666422a5bb310d009b335baf713fea58a5/research/bfss-higher-rank-excited-states/work/anisotropic-binding.md). Its quantum use has additional hypotheses, identified in the companion note.
 
 ## 1. Exact covariance identity for every configuration
 

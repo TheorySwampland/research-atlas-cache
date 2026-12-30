@@ -191,4 +191,4 @@ $$
 [thick]: ../../20261211-tangent-uniqueness/fk/sector.md
 [collision]: ../../20261211-conformal-locality/field/collision.md
 [ward]: ../../20261211-conformal-locality/ward/sum.md
-[I]: https://github.com/ACACIA0047/three-dimensional-ising--lean/blob/ca9f20d883a13baf10530db212aa8a950ecc6635/research/nonzero-qft/output/NonzeroQFT/Challenge.lean
+[I]: https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/ca9f20d883a13baf10530db212aa8a950ecc6635/research/nonzero-qft/output/NonzeroQFT/Challenge.lean

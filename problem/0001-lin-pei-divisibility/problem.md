@@ -1,10 +1,10 @@
 # 1. Lin–Pei divisibility for holomorphic VOA characters
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-1) · [Review record](../records/a-grade-review-2026-09-29.md)
+Main comparison table · Review record
 
 Stable problem ID: 1. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-1).
+Current significance reviewed 2026-10-08; full review.
 
 **Specified proposition.** For every integer \(n\geq1\) and every strongly rational holomorphic complex VOA \(V=\bigoplus_{m\geq0}V_m\) of central charge \(c=24n\), prove
 \[
@@ -38,4 +38,4 @@ There are two useful elementary boundary checks. The divisor is one precisely wh
 
 Fresh searches included “Lin-Pei divisibility conjecture proof 2026”, “holomorphic VOA divisibility conjecture 2026”, “Lin Pei divisibility constraint VOA”, and the exact original title plus “proof”. No later universal proof, counterexample, or credible claimed resolution was located. The open assessment therefore combines an exact conjecture source, checked follow-up scope, and a negative literature search; it does not claim exhaustive coverage of unpublished work.
 
-**Scope/significance impact.** Retain the strongly rational conditional-version label. A successful proof supplies the specified arithmetic restriction; it must not be credited with proving a general VOA-to-TMF correspondence. Current ratings are given above and in the [2026-10-08 review](../records/full-current-significance-review-2026-10-08.md#problem-1).
+**Scope/significance impact.** Retain the strongly rational conditional-version label. A successful proof supplies the specified arithmetic restriction; it must not be credited with proving a general VOA-to-TMF correspondence. Current ratings are given above and in the 2026-10-08 review.

@@ -1,10 +1,10 @@
 # 5. Sine₂ limit at the spectral center of fixed-q=4 SYK
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-5) · [Review record](../records/a-grade-review-2026-09-29.md)
+Main comparison table · Review record
 
 Stable problem ID: 5. Reviewed 2026-09-29. **Well-posedness: Repaired. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-5).
+Current significance reviewed 2026-10-08; full review.
 
 **Specified proposition.** For \(N=8k+2\), \(k=1,2,\ldots\), use an irreducible Hermitian Clifford representation on \(\mathbb C^{2^{N/2}}\), with \(\{\gamma_i,\gamma_j\}=2\delta_{ij}I\), and independent real \(J_{ijkl}\sim\mathcal N(0,1)\). Set
 \[
@@ -39,7 +39,7 @@ in distribution for the vague topology on locally finite counting measures on \(
 
 **Limits.** Excludes all energy regimes, ETH, dynamical chaos, a single deterministic Hamiltonian, and low-temperature holography.
 
-**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 upper, medium confidence. Mathematics: Tier 2 lower–upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](../records/full-current-significance-review-2026-10-08.md#problem-5).
+**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 upper, medium confidence. Mathematics: Tier 2 lower–upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the full review.
 
 ## Well-posedness and open-status check
 

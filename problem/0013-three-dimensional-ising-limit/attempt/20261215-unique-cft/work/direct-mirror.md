@@ -2,7 +2,7 @@
 
 **目标。** 消去跨格距比较中的第二个外场。对每个格距和每个允许的窗，只用原格零场和一份方差为一的正倾斜。全格距唯一性等价于两种删图损失在对数尺度上的有向比较。删图公式是有限图恒等式。下文没有证明比较本身。
 
-[单表判据](direct.md)使用一张表上的多份读数。这里容许改变高斯混合的形状，每个形状只须一个数。横跨尺度的微分余项绝对可积。证明用 [Ising I](../../../../../../Lean/three-dimensional-ising--lean/research/ising-i-lean/output/README.md)、[严格滑动幂](direct-power.md)、最近邻站镜及格点平移，不用齐次正场极限、最优表的导数或连续熵。式 (7) 的单流删除也见[原奇镜稿 (4)](../../20261211-c4-01-dilation-order/motion/mirror.md)。[同路比较](direct-walk.md)进一步给出固定路径上的顺序和一个具体协方差条件。
+[单表判据](direct.md)使用一张表上的多份读数。这里容许改变高斯混合的形状，每个形状只须一个数。横跨尺度的微分余项绝对可积。证明用 [Ising I](https://github.com/TheorySwampland/three-dimensional-ising--lean/blob/main/research/ising-i-lean/output/README.md)、[严格滑动幂](direct-power.md)、最近邻站镜及格点平移，不用齐次正场极限、最优表的导数或连续熵。式 (7) 的单流删除也见[原奇镜稿 (4)](../../20261211-c4-01-dilation-order/motion/mirror.md)。[同路比较](direct-walk.md)进一步给出固定路径上的顺序和一个具体协方差条件。
 
 ## 一个剂量
 

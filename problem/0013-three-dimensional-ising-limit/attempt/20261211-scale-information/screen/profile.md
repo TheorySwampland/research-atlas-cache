@@ -13,7 +13,7 @@ $s>0$ 充分小时，$v(s)>0$ 连续且 $r(s)\to\infty$。固定任一有界非�
 $$
                         J_s(A)=\frac{2I(\sigma_0;\mathcal U_s(A))}{v(s)}.
 $$
-**定理。** 在上述输入下，[Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限) 等价于
+**定理。** 在上述输入下，Comparator C 等价于
 $$
    \boxed{\qquad
       \text{每个固定的 } A\text{ 都有 }\lim_{s\downarrow0}J_s(A).

@@ -1,6 +1,6 @@
 # 96. Completeness of fermionic lattice onsiteability obstructions
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-96) · [Admission and audits](../records/broad-expansion-admission-audit-2026-10-22.md) · [Initial screening](../records/hep-th-broad-expansion-screening-2026-10-22.md) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+Main comparison table · Admission and audits · Initial screening · Evaluation criteria
 
 Stable problem ID: 96. Formulated, audited and admitted 2026-10-22. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 
@@ -105,4 +105,4 @@ The known bosonic rational-index counterexamples in 2507.21267 exclude a weaker 
 
 **Ranges and confidence:** physics Tier 2 lower–Tier 2 upper, medium; mathematics Tier 2 lower–Tier 2 upper, medium. Ratings assess the affirmative candidate. A counterexample to sufficiency would expose an additional obstruction or a failure of the stated stabilization convention; those possibilities must be distinguished before attributing broader consequences. A counterexample to necessity would instead challenge the stability or extraction of an asserted obstruction under the allowed operations.
 
-This is distinct from [#65](65-unitary-haagerup-c8.md), which concerns a specified CFT realization, and [#66](66-adjoint-qcd2-sine-law.md), which concerns a dynamical string-tension law. No logical implication between these problems is claimed.
+This is distinct from #65, which concerns a specified CFT realization, and #66, which concerns a dynamical string-tension law. No logical implication between these problems is claimed.

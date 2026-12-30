@@ -40,7 +40,7 @@ $$
         Z_X\ne0\quad\Longrightarrow\quad
              k_X(\infty;\beta)>0\quad\text{对某个 }\beta>0 .          \tag{2}
 $$
-若该枚切线的 $D_X$ 已经平坦，(1) 给每个 $\beta$ 的严格正性。由 (2) 与真实单位换元，在每枚实际切线上只要求 $k_X(\infty;1)\le0$ 就足以得到 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。也可用每枚实际切线上的 $k_X(\infty;1)+\Psi_X(1)\le0$。**这两个上界均未证明。**
+若该枚切线的 $D_X$ 已经平坦，(1) 给每个 $\beta$ 的严格正性。由 (2) 与真实单位换元，在每枚实际切线上只要求 $k_X(\infty;1)\le0$ 就足以得到 Comparator C。也可用每枚实际切线上的 $k_X(\infty;1)+\Psi_X(1)\le0$。**这两个上界均未证明。**
 
 ## 单调性与时间积分
 

@@ -1,8 +1,8 @@
 # 21. The BFSS low-temperature energy coefficient with a fixed infrared prescription
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-21) · [Review record](../records/a-grade-review-2026-09-29.md)
+Main comparison table · Review record
 
-Current significance reviewed 2026-10-08; [full review](../records/full-current-significance-review-2026-10-08.md#problem-21).
+Current significance reviewed 2026-10-08; full review.
 
 Stable problem ID: 21. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -49,4 +49,4 @@ The massless finite-N thermal expression is divergent along separated-brane dire
 
 The exact coefficient is the gravity prediction recorded by [Kadoh–Kamata, 29 March 2015, §5](https://arxiv.org/html/1503.08499v1). The [13 March 2023 Pateloudis et al. revision](https://arxiv.org/html/2210.04881v2) uses BMN simulations; its deformation and treatment of flat directions cannot be silently identified with this full canonical trace. The [2026 Dias–Santos gravity phase diagram](https://arxiv.org/html/2510.07379v1) has a transition scale proportional to \(N^{-5/9}\); that double-scaling regime does not contradict taking N infinite at each fixed positive t first.
 
-Fresh searches for analytical BFSS thermal coefficients, regulator limits, and 2025–2026 resolutions were completed **29 September 2026**. No proof or refutation of this prescription was located. The gap is all three limits, including controlled regulator removal, and their exact coefficient. The candidate/subproblem scope remains: neither all holographic observables nor regulator independence is claimed. The current ratings are supplied by the [8 October significance review](../records/full-current-significance-review-2026-10-08.md#problem-21).
+Fresh searches for analytical BFSS thermal coefficients, regulator limits, and 2025–2026 resolutions were completed **29 September 2026**. No proof or refutation of this prescription was located. The gap is all three limits, including controlled regulator removal, and their exact coefficient. The candidate/subproblem scope remains: neither all holographic observables nor regulator independence is claimed. The current ratings are supplied by the 8 October significance review.

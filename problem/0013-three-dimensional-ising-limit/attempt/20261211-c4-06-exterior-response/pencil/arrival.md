@@ -45,7 +45,7 @@ $$
             \lim_{R\to\infty}\frac1R\int_0^R d_p(t)\,dt=0 .
  \end{aligned}}                                                     \tag{2}
 $$
-仅需**一枚** $p>0$。例如 $Z_X$ 在正长度上非零时，每枚 $p$ 的 $d_p(t)$ 在每个固定比例区间 $[aR,bR]$ 的平均都有同一个严格正极限，$0\le a<b$。未断言逐 $t$ 有下盖。若每枚实际切线对 $p=1$ 有 (2) 的饱和，则由[有界等号](mirror.md#判别)得到[完整 Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。尚未证明该等号。
+仅需**一枚** $p>0$。例如 $Z_X$ 在正长度上非零时，每枚 $p$ 的 $d_p(t)$ 在每个固定比例区间 $[aR,bR]$ 的平均都有同一个严格正极限，$0\le a<b$。未断言逐 $t$ 有下盖。若每枚实际切线对 $p=1$ 有 (2) 的饱和，则由[有界等号](mirror.md#判别)得到完整 Comparator C。尚未证明该等号。
 
 ## 由共轭选择同一长度窗
 

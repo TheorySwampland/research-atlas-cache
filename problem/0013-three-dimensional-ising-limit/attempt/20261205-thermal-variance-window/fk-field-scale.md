@@ -10,7 +10,7 @@ $$
 
 ## 根簇的体积
 
-用到两条已证的空间输入。$G_c(x)=(1+|x|)^{-3/2+o(1)}$，而有线 FK 盒的中心一臂概率 $w(R)=\phi^1_{Q_R,c}(0\leftrightarrow\partial Q_R)$ 至多 $R^{-3/4+o(1)}$。后一条来自有线一臂等于正边界磁化以及仓内 $w(R)\le C R^{-3/4} B_c(R)^{9/4}$，$p_*=3/2$ 给 $B_c(R)=R^{o(1)}$。无限体积的临界自由一臂 $\pi(R)$ 亦有 $\pi(R)=R^{-3/4+o(1)}$。上界用有线边界支配。反向，对 $0$ 和 $3Re_1$ 取互离半径 $R$ 的盒。连通两点需要两个盒内各有一臂。条件于远盒外配置，其一臂概率至多 $w(R)$，故 $G_c(3Re_1)\le\pi(R)w(R)$。[仓内正边界磁化界，式 (1)](https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [FK 域马尔可夫性及边界比较，命题 2.11–2.12](https://arxiv.org/html/2510.23423v1#S2.SS2)
+用到两条已证的空间输入。$G_c(x)=(1+|x|)^{-3/2+o(1)}$，而有线 FK 盒的中心一臂概率 $w(R)=\phi^1_{Q_R,c}(0\leftrightarrow\partial Q_R)$ 至多 $R^{-3/4+o(1)}$。后一条来自有线一臂等于正边界磁化以及仓内 $w(R)\le C R^{-3/4} B_c(R)^{9/4}$，$p_*=3/2$ 给 $B_c(R)=R^{o(1)}$。无限体积的临界自由一臂 $\pi(R)$ 亦有 $\pi(R)=R^{-3/4+o(1)}$。上界用有线边界支配。反向，对 $0$ 和 $3Re_1$ 取互离半径 $R$ 的盒。连通两点需要两个盒内各有一臂。条件于远盒外配置，其一臂概率至多 $w(R)$，故 $G_c(3Re_1)\le\pi(R)w(R)$。[仓内正边界磁化界，式 (1)](https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/boundary-marginal.md) · [FK 域马尔可夫性及边界比较，命题 2.11–2.12](https://arxiv.org/html/2510.23423v1#S2.SS2)
 
 令 $N_R=|C(0)\cap(Q_R\setminus Q_{R/2})|$。则 $E_cN_R=R^{3/2+o(1)}$，且 $\phi_c(N_R>0)\le R^{-3/4+o(1)}$。对任何 $b<3/4$、$b>0$，有 $E_\beta N_R^2\le C_b R^{6-3b}$，一致于 $\beta\le\beta_c$。事实上，要使环带内的 $x,y$ 与零点同簇，在原点须有一条长 $cR$ 的臂，在 $x,y$ 各须有一条长 $c|x-y|$ 的臂，$c>0$ 取小以使三盒互离。在各自盒外依次条件化，三个上界可以相乘。对靠得很近的 $x,y$，其短臂因子用常数，亦包括 $x=y$。于是三点同簇率至多 $C_b R^{-b}(1+|x-y|)^{-2b}$，在 $x,y$ 上求和即得。这里始终使用单个原 FK 图的联合事件。
 

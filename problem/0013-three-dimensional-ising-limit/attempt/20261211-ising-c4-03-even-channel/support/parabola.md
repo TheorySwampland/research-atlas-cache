@@ -1,6 +1,6 @@
 # 磁乘子的抛物线约束与逐频率损失
 
-ising-03，Lacia。版本 1，2026-12-12 UTC。固定三维最近邻、单位耦合、精确临界、零场自由态，目标是 [Comparator C](../../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。取任意一份 02 [磁二点加权概率与维数 (1)](../../20261211-ising-c4-02-entropy/weight.md)，只在它的支撑上作推断。以下为条件证明，保留所列上游的全部候选条件。
+ising-03，Lacia。版本 1，2026-12-12 UTC。固定三维最近邻、单位耦合、精确临界、零场自由态，目标是 Comparator C。取任意一份 02 [磁二点加权概率与维数 (1)](../../20261211-ising-c4-02-entropy/weight.md)，只在它的支撑上作推断。以下为条件证明，保留所列上游的全部候选条件。
 
 ## 输入和结论
 

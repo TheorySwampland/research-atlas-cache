@@ -64,4 +64,4 @@ Axial comparison gives \(D^3 q(r)^2\le C r^{-3}(\sum_{Q_r}G)^2\). By the [invers
 \]
 This fixes the scale of the inferred physical four-point deficit to a fixed multiple of the excursion radius. Both (E3) and (E4) concern ordinary source pairs and the costs to remove the marked visits are explicit.
 
-[BUB]: https://github.com/ACACIA0047/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md
+[BUB]: https://github.com/TheorySwampland/ising-model-cache/blob/9a720dfd265c815926af4cfa63e39b0d7bb00520/research/critical-3d-ising-yang-mills-transfer/work/bubble-four-point-bound.md

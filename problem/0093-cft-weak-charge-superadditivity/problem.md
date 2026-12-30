@@ -1,6 +1,6 @@
 # 93. Weak charge superadditivity in unitary CFTs
 
-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-93) · [Admission and audits](../records/broad-expansion-admission-audit-2026-10-22.md) · [Initial screening](../records/hep-th-broad-expansion-screening-2026-10-22.md) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md)
+Main comparison table · Admission and audits · Initial screening · Evaluation criteria
 
 Stable problem ID: 93. Formulated, clarified and audited 2026-10-22. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -76,4 +76,4 @@ In particular, the target is not another request to prove the already establishe
 
 **Ranges and confidence:** physics Tier 3 upper–Tier 2 upper, medium; mathematics Tier 3 upper–Tier 2 upper, medium. Primary ratings assess a complete affirmative resolution. An admissible counterexample that rules out every \(q_0\) would give a structural limitation on charge-spectrum universality; a new physical large-charge phase could add further significance, but that additional mechanism is not assumed in advance. A correction confined to an inadvertently enlarged axiomatic class receives only its actual scope of impact.
 
-The problem is distinct from the conformal-distance targets [#11](11-cft-distance-conjecture.md) and [#45](45-higher-dimensional-cft-distance.md), which concern limits of theories, and the geometric WGC targets [#51](51-electric-magnetic-tower-cone-alignment.md) and [#52](52-geometric-sublattice-axion-wgc.md). Here each theory is fixed and the output is an exact inequality for its local charged spectrum.
+The problem is distinct from the conformal-distance targets #11 and #45, which concern limits of theories, and the geometric WGC targets #51 and #52. Here each theory is fixed and the output is an exact inequality for its local charged spectrum.

@@ -9,7 +9,7 @@ $$
 $$
 分开各项不一定可积。每个二幂环上括号内的绝对积分有固定上盖，方向可在 $e\ne f$ 的紧子集取遍。确实距单臂 $r\ll s=|u|$ 时，局部与直线对齐，用[逐键积分 (3)](line-cost.md)得到 $C r^{-3}(r/s)^{2\alpha}$，正如[直角求和 (3)](line-corner.md)。任意方向可用[平行线稿 (3)](parallel-line.md)的共同微移格化。在距臂 $\rho s$ 内仅花 $C\rho^\epsilon$，$\epsilon=2\alpha-1$。故有通常积分及壳层换尺公式。
 
-若**同一**临界切线有 [D](../../../../../Lean/constructive-qft-comparator/problem/ising-3d/scaling-limit/statement.zh.md#d-尺度协变的量子场论)，包括欧氏性，则
+若**同一**临界切线有 D，包括欧氏性，则
 $$
     \boxed{\qquad
         B_X(e,f;H)= b_X(\theta)\log H,\qquad
