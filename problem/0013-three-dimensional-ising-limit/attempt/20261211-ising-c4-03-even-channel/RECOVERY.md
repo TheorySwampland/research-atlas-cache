@@ -1,6 +1,6 @@
 # ising-max-03 接续入口
 
-2026-12-13 05:45 UTC 收束。codex2 周余显示 0%，按 Owner 阈值保存后停止。原生分支已收尾，未推送，后续由协调端安排。Lacia，`ising-max-03`（hc `t182`）。本次从 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 接续。此处以下保存 t17c 原交接。最新工作以本文件和 [FORUM.md](FORUM.md) 末段及 `git log -- .` 为准。仅写本单元，按根及相关仓 AGENTS.md 与[尝试工作流](../../../../workflow/problem-attempt.md) 办，单元内分批提交，不推送。现任须查[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)，有具体协作再核 `hc get`。Owner 由 t147 要求低通信、主端亲自做优先。
+2026-12-13 05:45 UTC 收束。codex2 周余显示 0%，按 Owner 阈值保存后停止。原生分支已收尾，未推送，后续由协调端安排。Lacia，`ising-max-03`（hc `t182`）。本次从 `b7bb8e43087ec1e6ca98d4507ac81f6813bdae0d` 接续。此处以下保存 t17c 原交接。最新工作以本文件和 [FORUM.md](FORUM.md) 末段及 `git log -- .` 为准。仅写本单元，按根及相关仓 AGENTS.md 与[尝试工作流](../../../../workflow/problem-attempt.md) 办，单元内分批提交，不推送。现任须查[会话表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)，有具体协作再核 `hc get`。Owner 由 t147 要求低通信、主端亲自做优先。
 
 **完整 C 未证。** [精确量词及归一](scope.md)。最近邻、单位耦合、精确临界、零场、无限体积自由态。只用同一切线及其相容的归一、场谱和应力；对非固定切线的平衡测度可有无限总量。新增均为候选证明，没有例行全链复核或新增 Lean 验收。本轮读过 Topic 结果库说明和勘误，以只读 query 查重。继续时按 Owner 惰性复核，只查关键接口、冲突或疑点。版本与相应勘误跟各页走，原文索引只作定位。
 
@@ -26,14 +26,14 @@ $$
 ## 仍可推进
 
 * Green (2) 的有号积分严格负且负值大小与 $\int b$ 可比。能从独立物理式取得反向符号、压到任意小相对量，或等价地把一个单点差写成零平均的尺度导数，即排非固定，再接 07 原格选择。仅靠配对小量或点源一维性不够。
-* 02 [双迹尺度谱](../20261211-ising-c4-02-entropy/beam/trace.md) 与[二择](../20261211-ising-c4-02-entropy/beam/alternative.md)。零谱分支另有 t13y [纯迹词](../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md) 与[单应力插入](../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md)。02 [缺陷](../20261211-ising-c4-02-entropy/beam/defect.md) 特别指出，迹词作用真空稠密不保证同一固定局域盒的两腿图稠密。不要从真实 Hilbert 空间的两个低振子读数直接调用 lane/bound。
+* 02 [双迹尺度谱](../20261211-ising-c4-02-entropy/beam/trace.md) 与[二择](../20261211-ising-c4-02-entropy/beam/alternative.md)。零谱分支另有 t13y [纯迹词](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/traceword.md) 与[单应力插入](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/insertion.md)。02 [缺陷](../20261211-ising-c4-02-entropy/beam/defect.md) 特别指出，迹词作用真空稠密不保证同一固定局域盒的两腿图稠密。不要从真实 Hilbert 空间的两个低振子读数直接调用 lane/bound。
 * 旧工作见 [ATTEMPT.md](ATTEMPT.md) 各行。`cone/assemble` 只对指定固定迹截断。`cluster/mixed` (5) 已撤回，旧高频转动分母和贴壁臂等勘误均依各处记录。追溯前端时用当时的 Git 版本，旧会话路径只作历史信息。
 
 ---
 
 # ising-03 恢复入口
 
-Lacia 在 2026-12-12 12:16 UTC 按 t13y 的分批调度收束。最后数学稿为 3c2a7f193f1e2cc53e7dcd64724698361d219e8e，末次交接提交用本文件所在路径的最新日志定位。本轮主端 ising-03（t17c）已释放，旧址迟件由协调端处理，前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](../../../../../research-task/task/research-swarm/ising/result.md)。地址须在[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
+Lacia 在 2026-12-12 12:16 UTC 按 t13y 的分批调度收束。最后数学稿为 3c2a7f193f1e2cc53e7dcd64724698361d219e8e，末次交接提交用本文件所在路径的最新日志定位。本轮主端 ising-03（t17c）已释放，旧址迟件由协调端处理，前次 [HANDOFF.md](HANDOFF.md) 及版本 7c6667117631bc06450d4e2c21be6cce22eb8deb 仅供追溯。本目录为唯一可写处。按根及相应仓的 AGENTS.md、[工作流](../../../../workflow/problem-attempt.md)办，逐批仅提交自身路径，保留已授权的私有同步，不主动推送或发布。复用池见[结果入口](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md)。地址须在[现任表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)、hc ls 与 hc get 重核。一般交接仅报 t147，完整 C、原题突破、重大纠错及决策事项直报 t13y，不双发。
 
 **完整 C 未证。** 目标为[原题 Comparator C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)指定的三维最近邻单位耦合、精确临界、零场、无限体积自由态。要求全正实格距下非零弱收敛及所有混合矩收敛，任意确定正归一化的非零弱子列极限仅差正常数。无需预设纯幂。Owner 的物理目标也包括实质的 Ising CFT 进展。现有稿均为数学候选，使用时保留各自量词、模型及上游，未作 Lean 验证。
 

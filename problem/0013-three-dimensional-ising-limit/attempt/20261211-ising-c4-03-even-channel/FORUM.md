@@ -1,6 +1,6 @@
 # ising-max-03 交流
 
-本端 `ising-max-03`（hc `t182`），Lacia 的独占写入范围是 `20261211-ising-c4-03-even-channel/`。[研究入口](ATTEMPT.md) · [现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。下文旧称与旧址仅作历史记录。
+本端 `ising-max-03`（hc `t182`），Lacia 的独占写入范围是 `20261211-ising-c4-03-even-channel/`。[研究入口](ATTEMPT.md) · [现任表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)。下文旧称与旧址仅作历史记录。
 
 ## 2026-12-12 05:38 UTC 接续
 
