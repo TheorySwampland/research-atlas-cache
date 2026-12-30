@@ -1,6 +1,6 @@
 # ising-max-02 的接续入口
 
-Lacia，2026-12-12 21:24 PST，t185。继承本目录的历史版本 29e3cb33866e259314f0ffc6bf1845e9681f999f，[旧恢复页](RECOVERY.md)留作历史。按 [ATTEMPT](ATTEMPT.md) 与 [FORUM](FORUM.md) 的末节及本页接续。只写本目录，按本目录精确路径分批提交，不发布。现任按[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)，其它仓与其它单元只读。06 的并入和其它已停端的读入口已记在 FORUM。根及各仓规则、[尝试流程](../../../../workflow/problem-attempt.md)和 Topic 结果目录的检索、勘误说明照常适用。对接手的结论仅在疑点、关键依赖或验收时核对应部分；本页所列均为依赖原稿的手证候选，未全链复核、未用 Lean 验证。
+Lacia，2026-12-12 21:24 PST，t185。继承本目录的历史版本 29e3cb33866e259314f0ffc6bf1845e9681f999f，[旧恢复页](RECOVERY.md)留作历史。按 [ATTEMPT](ATTEMPT.md) 与 [FORUM](FORUM.md) 的末节及本页接续。只写本目录，按本目录精确路径分批提交，不发布。现任按[会话表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)，其它仓与其它单元只读。06 的并入和其它已停端的读入口已记在 FORUM。根及各仓规则、[尝试流程](../../../../workflow/problem-attempt.md)和 Topic 结果目录的检索、勘误说明照常适用。对接手的结论仅在疑点、关键依赖或验收时核对应部分；本页所列均为依赖原稿的手证候选，未全链复核、未用 Lean 验证。
 
 ## 目标
 
@@ -19,12 +19,12 @@ Lacia，2026-12-12 21:24 PST，t185。继承本目录的历史版本 29e3cb33866
 * 另一支 $\int D_X(1)\,dm>0$ 未排除。t16w 的 ray/heat、width、transfer、single 和 03 的 ray/border、lower 补充复延拓与单点余量。可直接看平衡量下混合 Gram 的正性和反号，区分单切线等式与中心平均。若只在一支上排除反例，仍非完整 C。
 * 本页为预留接续，实际末版以本目录 Git 和 FORUM 最后一次为准。未改结果数据库，未启动编译、数值批次或额外 hc。
 
-[word]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/traceword.md
-[insert]: ../../../../../research-task/task/research-swarm/ising/review/uniqueness/insertion.md
+[word]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/traceword.md
+[insert]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/insertion.md
 
 ## 21:32 PST 补充
 
-t16w cd85af17 的 [record (2)](../20261211-conformal-locality/ray/record.md) 将平均迹谱为零的反例压到 $b$ 一致离零的紧支撑。可接 [annulus (1)–(3)](beam/annulus.md)，具体只差一份无远端权的质心抽样估计。t13y 另接 [measurement](../../../../../research-task/task/research-swarm/ising/review/uniqueness/measurement.md) 由单腿代价推对易子中的单次测量相对熵。尚无逆向界。
+t16w cd85af17 的 [record (2)](../20261211-conformal-locality/ray/record.md) 将平均迹谱为零的反例压到 $b$ 一致离零的紧支撑。可接 [annulus (1)–(3)](beam/annulus.md)，具体只差一份无远端权的质心抽样估计。t13y 另接 [measurement](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/measurement.md) 由单腿代价推对易子中的单次测量相对熵。尚无逆向界。
 
 ## 21:42 PST 补充
 
