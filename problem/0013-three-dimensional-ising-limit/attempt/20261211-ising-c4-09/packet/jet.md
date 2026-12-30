@@ -102,4 +102,4 @@ $$
 [trace]: ../../20261211-tangent-uniqueness/transport/charge.md
 [speed]: ../../20261211-conformal-locality/choice/variation/speed.md
 [exit]: ../../20261211-ising-c4-10-replica-coupling/hinge/exit.md
-[unit]: ../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md
+[unit]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md

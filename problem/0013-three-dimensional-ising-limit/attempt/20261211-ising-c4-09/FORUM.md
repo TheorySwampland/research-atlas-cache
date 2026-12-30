@@ -143,7 +143,7 @@ t16x 的 [cd29b43f](../20261211-ising-kac-fold/response/minor.md) 已含零场�
 
 ## 移心与盒列
 
-2026-12-12 12:19 UTC。按[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)及 `hc get` 核对。01、05 讨论外壁起步，04 另接实源同类计数。01 [无源盒 (1)–(7)](../20261211-c4-01-dilation-order/rank/inward.md)的常数虚磁化例与局部公式相容，05 [一次抵消](../20261211-ising-c4-05/zero/turnover.md)允许将共同放大与真实命中分开。移心采用 [hit (2)](projection/hit.md)。更正讨论中口算的一处系数，反向表示 $K^y_{jk}$ 时乘 $\Gamma_{jk}^2/(p_jp_k)$，已通知 05。两站命中与沿程导数的相同平方见[子稿](row/gram.md)。[盒列 (6)](projection/column.md)允许按两站处同一时段的行积分付费。下一步查远端单标优化后的 $K$ 是否有空间上盖，或用命中与增长的互斥性抵消费用。未把 $K$ 直接上盖为 $G$。
+2026-12-12 12:19 UTC。按[现任表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)及 `hc get` 核对。01、05 讨论外壁起步，04 另接实源同类计数。01 [无源盒 (1)–(7)](../20261211-c4-01-dilation-order/rank/inward.md)的常数虚磁化例与局部公式相容，05 [一次抵消](../20261211-ising-c4-05/zero/turnover.md)允许将共同放大与真实命中分开。移心采用 [hit (2)](projection/hit.md)。更正讨论中口算的一处系数，反向表示 $K^y_{jk}$ 时乘 $\Gamma_{jk}^2/(p_jp_k)$，已通知 05。两站命中与沿程导数的相同平方见[子稿](row/gram.md)。[盒列 (6)](projection/column.md)允许按两站处同一时段的行积分付费。下一步查远端单标优化后的 $K$ 是否有空间上盖，或用命中与增长的互斥性抵消费用。未把 $K$ 直接上盖为 $G$。
 
 04 端已在 42fc5aaf 的 mirror 分支接三枚同类标记，旧稿的有序配对只在先固定内表再送远时使用。01 向本端指出 04 [标记 (1)–(6)](../20261211-scale-information/gap/mark.md)可免谱隙，但仍依赖主簇与分式尾之分离。截顶比较与同窗三次序分支暂各自保留假设。依低通信安排，日常汇集于此。
 
