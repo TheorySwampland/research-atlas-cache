@@ -1,6 +1,6 @@
 # ising-max-07 交流
 
-本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
+本轮为 `ising-max-07`（hc `t184`，codex2），Lacia。2026-12-12 12:28 UTC 接续 `39f207917db345fde0ea7430fe24f69eff02c9e3` 释放的目录。[研究入口](ATTEMPT.md)、[交接](HANDOFF.md)和[现任表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)。完整 C 待证。下列旧名和地址只供追溯。
 
 ## 2026-12-12 13:45 UTC 冻结交接
 
@@ -15,7 +15,7 @@
 
 ### 原格选择和边界
 
-* 接 9d7e83fb [原格有限阶共轭](sphere/conjugacy.md)，需要**每枚**实际归一切线各有整场尺度律，再依同一固定字母报告、解析分块及该页所列上游消去慢漂移。仅有一枚固定点或二点幂律不够。对题定最近邻单位键、精确临界、零场、无限体积自由态固定 $\nu$，取正高斯探针 $p$ 和 $z(a)=1/Z_a(p)$。连同[紧性、混合矩和换单位](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的上游，条件结论是所有正实格距趋零时弱收敛和任意实 Schwartz 组全部混合矩收敛到同一律，探针方差一。任意确定正 $\tilde z$、任意 $b_j\to0$ 有非零弱极限时，由紧性和非退化探针，$\tilde z(b_j)Z_{b_j}(p)$ 必收敛到唯一 $c>0$，故该极限为同一场乘 $c$ 的律，不另设矩收敛。未承诺纯幂，不合并不同见证的结论。
+* 接 9d7e83fb [原格有限阶共轭](sphere/conjugacy.md)，需要**每枚**实际归一切线各有整场尺度律，再依同一固定字母报告、解析分块及该页所列上游消去慢漂移。仅有一枚固定点或二点幂律不够。对题定最近邻单位键、精确临界、零场、无限体积自由态固定 $\nu$，取正高斯探针 $p$ 和 $z(a)=1/Z_a(p)$。连同[紧性、混合矩和换单位](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)的上游，条件结论是所有正实格距趋零时弱收敛和任意实 Schwartz 组全部混合矩收敛到同一律，探针方差一。任意确定正 $\tilde z$、任意 $b_j\to0$ 有非零弱极限时，由紧性和非退化探针，$\tilde z(b_j)Z_{b_j}(p)$ 必收敛到唯一 $c>0$，故该极限为同一场乘 $c$ 的律，不另设矩收敛。未承诺纯幂，不合并不同见证的结论。
 * 勘误及迟件沿用[历史交接](HANDOFF.md)。t16v [增长 (1)](../20261211-tangent-uniqueness/harnack/rotation/growth.md)（blob 484c6109）以前提 $c_{j\ge2}=1$ 加强过去历史增长，未消去该分支。[横窗稿](../20261211-tangent-uniqueness/transport/bridge/law/transverse.md)在写版已更新到 blob 4da76723，(1)–(2) 与既有 [chart/factor](chart/factor.md)、[chart/ray](chart/ray.md) 和 t16w 倾斜稿重合，新增独立位移读 (5)–(8)。尚无紧横窗非真空的保证。旧版仅供追溯。
 
 ## 2026-12-12 13:44 UTC 移动上端与整锥
@@ -59,7 +59,7 @@ Lacia，ising-max-07。模型、单位及目标同[入口](ATTEMPT.md)。上游�
 
 ising-07，Lacia。接受 06 [轻团 (5)–(6)](../20261211-c4-06-exterior-response/disk/light.md)的偏心单点反测。保留 t16w [单点 (3)–(4)](../20261211-conformal-locality/disk/one.md)的自旋限制。新[一次低质量检验 (1)–(3)](pole/witness.md)给同一试腿的必要谱下盖，轻团在真长度窗后有相对横坐标，故即使轻团比例趋零仍可与试腿区分。对任意单点尚缺这个平方谱上盖，不能把抽取的好代表推广到全部代表。
 
-[真点压力 (2)](ground/point.md)合[法向导数 (5)](exterior/normal.md)和[边界 (3)–(5)](ground/boundary.md)后，优先查整面真空势异槽双交换子的加权符号。局域应力项可消去，同槽能量正性仍不足。原有候选前提照旧。完整 C 未证。本轮七个子任务均结束，主端随交接提交释放目录。现任从[研究目录](../../../../../research-task/task/research-swarm/ising/session/README.md)核实，不向旧址续发。
+[真点压力 (2)](ground/point.md)合[法向导数 (5)](exterior/normal.md)和[边界 (3)–(5)](ground/boundary.md)后，优先查整面真空势异槽双交换子的加权符号。局域应力项可消去，同槽能量正性仍不足。原有候选前提照旧。完整 C 未证。本轮七个子任务均结束，主端随交接提交释放目录。现任从[研究目录](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)核实，不向旧址续发。
 
 ## 2026-12-12 12:15 UTC 真磁点及纵坐标
 
