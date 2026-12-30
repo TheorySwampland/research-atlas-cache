@@ -22,7 +22,7 @@
 
 ## 讨论
 
-起点为[结果池的有限图范围](../../../../../research-task/task/research-swarm/ising/result.md#finite-graph)。整图站数限制和可见站数限制须分开。暂未采用一般隐藏站下的符号假设。
+起点为[结果池的有限图范围](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#finite-graph)。整图站数限制和可见站数限制须分开。暂未采用一般隐藏站下的符号假设。
 
 ## 纵向响应和角缝
 

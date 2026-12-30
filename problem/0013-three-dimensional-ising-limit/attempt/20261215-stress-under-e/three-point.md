@@ -64,5 +64,5 @@ $$
 
 [cal]: ../20261212-ising-trace-ward/calibrate.md#L39-L51
 [proj]: ../20261212-ising-trace-ward/shear.md#L5-L28
-[shear]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L384-L424
-[shell]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L1104-L1118
+[shear]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L384-L424
+[shell]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L1104-L1118

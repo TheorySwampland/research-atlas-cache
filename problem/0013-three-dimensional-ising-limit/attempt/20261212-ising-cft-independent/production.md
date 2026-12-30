@@ -1,6 +1,6 @@
 # 两枚最低粒子能产生四枚最低粒子
 
-**条件证明候选，尚未独立核验。** 取同一实际零场临界磁切线，要求欧氏不变。沿原格距列的严格升温零场，$m$ 为所获实际场的最低粒子质量。沿用[全能量渐近完备 (1)](atom-full.md)、[Poincaré 交织 (5)](atom-local.md)、[投去四体的复角界 (5)](production-angle.md)及 t13y 的[交叉角下盖 (1)、(10)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49a859f307ebefad317be343484e69e5e07）的全部前提。最后一稿只须关于总吸收 $I$ 的结论，不用常规点上由 $I$ 向通道流失的换算。式 (10) 仅用于下文的小窗加强。
+**条件证明候选，尚未独立核验。** 取同一实际零场临界磁切线，要求欧氏不变。沿原格距列的严格升温零场，$m$ 为所获实际场的最低粒子质量。沿用[全能量渐近完备 (1)](atom-full.md)、[Poincaré 交织 (5)](atom-local.md)、[投去四体的复角界 (5)](production-angle.md)及 t13y 的[交叉角下盖 (1)、(10)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49a859f307ebefad317be343484e69e5e07）的全部前提。最后一稿只须关于总吸收 $I$ 的结论，不用常规点上由 $I$ 向通道流失的换算。式 (10) 仅用于下文的小窗加强。
 
 用 $v=E_{\rm cm}^2/(4m^2)$。在两枚最低标量粒子的正偶角动量 $j$ 上，记 $P_{4,j}(v)$ 为散射到**恰四枚、每枚质量 $m$** 的总概率。对所有其它末态，包含弹性差，记入出之差的平方范数密度为 $H_j(v)$。则存在 $8$ 的一枚开邻域 $J$ 和 $\eta>0$，使
 $$
@@ -60,9 +60,9 @@ $$
 
 ## 用交叉下盖读出生产
 
-由[交叉角下盖 (1)–(6)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)，$\Lambda_I(8)=2\lambda_*$。该项用低能 $v=2$ 的正下盖及单切口积分把实右端传到 $8$，在这里不涉及任何四体结论。若 $\Lambda_{P_4}(8)>2\lambda_*$，由 (1) 前两行缩小邻域即可使 $\Lambda_I(8)>2\lambda_*$，矛盾。另一方向由非负性即得。
+由[交叉角下盖 (1)–(6)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md)，$\Lambda_I(8)=2\lambda_*$。该项用低能 $v=2$ 的正下盖及单切口积分把实右端传到 $8$，在这里不涉及任何四体结论。若 $\Lambda_{P_4}(8)>2\lambda_*$，由 (1) 前两行缩小邻域即可使 $\Lambda_I(8)>2\lambda_*$，矛盾。另一方向由非负性即得。
 
-更定量地，写 $b_3(v)=2\operatorname{arsinh}(4/\sqrt{v(v-1)})$。由同稿 [式 (10)–(12)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#a-lower-bound-at-finite-angular-momentum)，有 $w_j\to8$ 及无穷多正偶 $j$，使
+更定量地，写 $b_3(v)=2\operatorname{arsinh}(4/\sqrt{v(v-1)})$。由同稿 [式 (10)–(12)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#a-lower-bound-at-finite-angular-momentum)，有 $w_j\to8$ 及无穷多正偶 $j$，使
 $$
         \boxed{\quad
            e^{j b_3(w_j)} \int_{|v-w_j|\le1/j} P_{4,j}(v)\,dv

@@ -58,7 +58,7 @@ Lacia，ising-12。目标是固定三维最近邻单位键、精确临界、零�
 
 ## 核对
 
-本机阅读基线 `279eb1d48e22ec40c36640d565014786bc4071f5`，05 globe 最近 `642b4e1f`，07 sphere 最近 `a718bd1f`。另核了[结果池讨论勘误](../../../../../../research-task/task/research-swarm/ising/result.md#discussion)与[候选索引](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction)。本稿只手算球面一阶速度、各槽求和、校准、原格对跖相消和概率不等式。无编译或数值批次。
+本机阅读基线 `279eb1d48e22ec40c36640d565014786bc4071f5`，05 globe 最近 `642b4e1f`，07 sphere 最近 `a718bd1f`。另核了[结果池讨论勘误](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#discussion)与[候选索引](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction)。本稿只手算球面一阶速度、各槽求和、校准、原格对跖相消和概率不等式。无编译或数值批次。
 
 在一枚切线的短距极限中若看见非固定场，[固定单位球的推论](loss.md#固定一枚连续球的推论)给出共同薄窗报告下两串条件律几乎处处相互奇异。此处有额外的短端前提。
 

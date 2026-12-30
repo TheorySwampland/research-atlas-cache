@@ -10,7 +10,7 @@ $$
 
 ## 起点
 
-使用 [同一子列上的结果](../../../../../research-task/task/research-swarm/ising/result.md#positive-fourth) 中的最少输入。固定一枚非负非零实 Schwartz 探针 $p$，有 $R_j\to\infty$，使
+使用 [同一子列上的结果](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#positive-fourth) 中的最少输入。固定一枚非负非零实 Schwartz 探针 $p$，有 $R_j\to\infty$，使
 
 $$
         S_R(f)=R^{-5/2}\sum_x\sigma_x f(x/R),\qquad

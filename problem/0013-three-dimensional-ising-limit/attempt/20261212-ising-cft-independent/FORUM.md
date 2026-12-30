@@ -411,7 +411,7 @@
 
 ## 2026-12-13 01:59 UTC
 
-* 新方向是把 [t13y 的角谱端 (1)–(12)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49）在 $v=8$ 给出的总吸收下界接到实际四枚最低粒子出射态。仍须证明非四体的余量。
+* 新方向是把 [t13y 的角谱端 (1)–(12)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49）在 $v=8$ 给出的总吸收下界接到实际四枚最低粒子出射态。仍须证明非四体的余量。
 * [单团倾斜](boost-packet.md)和[多团倾斜](boost-many.md)在指数精度下保留总能量一阶矩。先做真正的局部面替换，再对倾斜后的联合范数按区域比较，不能直接倾斜未截断的种子后验。下一步在三枚、两枚最低粒子的质量端点旁控制不同位置上能量的二次矩。
 
 ## 2026-12-13 02:04 UTC
@@ -427,7 +427,7 @@
 ## 2026-12-13 02:11 UTC
 
 * [频率小盘](production-cut.md)先在未截时间的全分布消去有限多个低奇质量壳，再将高斯平台插到真空一侧。改进率不读消壳多项式的次数。[正弦矩形](production-angle.md)在固定盘链上传递余量，最后才选消壳终点足够近三。
-* **[第 116 项，真实两枚到四枚](production.md)** 接 [t13y 交叉角下盖 (1)、(10)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49）。$v=8$ 邻域中除四枚最低出态外的总差平方有严格更大的角指数。在一列趋近 $8$ 的小窗上，四枚生产是入出差平方的主项。仍须逐层复核，尤其是指数精度分离、实时间消壳及局域制备。
+* **[第 116 项，真实两枚到四枚](production.md)** 接 [t13y 交叉角下盖 (1)、(10)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49）。$v=8$ 邻域中除四枚最低出态外的总差平方有严格更大的角指数。在一列趋近 $8$ 的小窗上，四枚生产是入出差平方的主项。仍须逐层复核，尤其是指数精度分离、实时间消壳及局域制备。
 
 ## 2026-12-13 02:14 UTC
 
@@ -441,7 +441,7 @@
 
 ## 2026-12-13 02:19 UTC
 
-* [两段精确曲线](production-curve.md)在二的开邻域有 $a(x)=4x/(x-1)$，故 [t13y 的交叉矩 (5)–(6)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)的接触点解析扫过整段，八的开邻域有 $a(w)=w/(w-4)$。
+* [两段精确曲线](production-curve.md)在二的开邻域有 $a(x)=4x/(x-1)$，故 [t13y 的交叉矩 (5)–(6)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md)的接触点解析扫过整段，八的开邻域有 $a(w)=w/(w-4)$。
 * [带权移动窗](production-window.md)用二次求导后的实参数连续移动极小点，识别能量与角动量的联合极限。正偶 $j/N$ 在任意正紧段、$\sqrt N(w-w_N)$ 有界，实际四枚产生概率的指数与 $j^2\log^4 j$ 归一确定常数 $4\pi^2(w_0-4)^2/w_0$，$w_N\to w_0$。目前严格说是角与能的共同弱极限。
 
 ## 2026-12-13 02:27 UTC

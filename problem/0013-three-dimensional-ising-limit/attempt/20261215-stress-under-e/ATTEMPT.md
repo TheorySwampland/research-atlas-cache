@@ -94,7 +94,7 @@ E 的聚类给 $\Delta>0$，结合格点反射比较可夹逼轴向二点。另�
 [unit]: ../20261212-ising-trace-ward/unit.md#L5-L17
 [mixed]: ../20261212-ising-trace-ward/mixed.md#L5-L23
 [freedom]: ../20261212-ising-trace-ward/freedom.md#L1-L21
-[trace]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L2172-L2191
-[fixed]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L445-L503
-[template]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L1743-L1750
-[data]: ../../../../../research-release/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L569-L608
+[trace]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L2172-L2191
+[fixed]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L445-L503
+[template]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L1743-L1750
+[data]: https://github.com/ACACIA0047/research-release/blob/main/manuscript/three-dimensional-ising/stress-tensor/v5/en/paper.tex#L569-L608

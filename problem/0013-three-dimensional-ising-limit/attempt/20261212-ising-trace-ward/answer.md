@@ -215,8 +215,8 @@ $$
 
 针对有外场的平面检验，[有限正面源 (1)–(3)](sheet.md)用一张固定有限的正源表就可以控制真迹速率。由[真面极值 (1)](extremum.md)，有正间距的有界体读数若在一处实基场对所有面源方向有同向局部极值，则其**倾斜均值**与该片源无关。这没有证明零场对正方向有同样的极值，也没有证明所有体读数本身恒定。
 
-[ab]: ../../../../../research-task/task/research-swarm/ising/result.md#lean
-[fourth]: ../../../../../research-task/task/research-swarm/ising/result.md#positive-fourth
+[ab]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#lean
+[fourth]: https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#positive-fourth
 [stress]: https://github.com/TheorySwampland/ising-model-cache/blob/main/research/critical-3d-ising-stress-reconstruction/input/problem.md
 [contact]: ../20261211-conformal-locality/stress/contact.md
 [trace]: ../20261211-conformal-locality/stress/trace.md

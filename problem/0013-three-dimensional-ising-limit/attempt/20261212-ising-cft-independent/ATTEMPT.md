@@ -206,7 +206,7 @@
 
 115. [横向位置盒的时间积分 (1)–(5)](production-cut.md)及[严格角增益 (1)–(5)](production-angle.md)在投去四最低粒子出态后将改进从下半面一枚小盘传到零相对频率。横向角带严格超过 $\lambda_3(8)$。
 
-116. **[两枚最低粒子产生四枚最低粒子 (1)–(3)](production.md)** 接 t13y 的[交叉角下盖](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49）。在 $v=8$ 的每个邻域有无穷多正偶角动量产生四枚最低粒子，趋近 $8$ 的一列 $2/j$ 小窗中其概率占全部入出差平方的积分比例趋于一。同列欧氏严格升温零场和全部上游候选前提下，未独立核验。
+116. **[两枚最低粒子产生四枚最低粒子 (1)–(3)](production.md)** 接 t13y 的[交叉角下盖](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49）。在 $v=8$ 的每个邻域有无穷多正偶角动量产生四枚最低粒子，趋近 $8$ 的一列 $2/j$ 小窗中其概率占全部入出差平方的积分比例趋于一。同列欧氏严格升温零场和全部上游候选前提下，未独立核验。
 
 117. [四体主项的动量支撑 (1)–(3)](production-shape.md)将第 116 项的主概率进一步限定在静心系两对动量趋同、两对间方向相反的构型。极限各自动量模为 $m$。在同一小窗列，对任一固定精度，条件尾概率指数小。
 
@@ -280,11 +280,11 @@
 
 ## 研究边界
 
-[题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
+[题面](../../problem.md)要求全格距、纯幂单位及同一场律的共形性。[Comparator 的另一组目标](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md)把一条实际切线的伸缩、共形与全极限分开。所用模型始终是零场、单位最近邻、临界自由态，任何变温态另行标注。A、B 及同列每个非负非零窗严格负四阶有[形式核验记录](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#lean)，其量词不自动推广到任一列。本端数学稿均为候选，额外前提按来源列出。
 
 ## 与旧稿的关系
 
 * 冻结的 [t16v](../20261211-tangent-uniqueness/ATTEMPT.md) 已有[分离热插入](../20261211-tangent-uniqueness/thermal/insertion.md)、[热级数](../20261211-tangent-uniqueness/scale/thermal-series.md)、[真实窗口](../20261211-tangent-uniqueness/scale/thermal-window.md)、[白噪声分支](../20261211-tangent-uniqueness/scale/energy.md)和[全宽下界](../20261211-tangent-uniqueness/scale/boundary.md)等候选。继续使用原作者的前提，分别核对量词与接触项。
-* [平面接缝稿](../20261211-conformal-locality/choice/seam/entire.md)已在二维支集上处理整函数和可去性。体内磁窗处处可与热扰动重叠，需控制三维碰撞和真实分母，不要求支撑离面。与[七路及暂停入口](../../../../../research-task/task/research-swarm/ising/session/README.md#swarm)区分，本端先构造体温度方向，不沿用整锥运动、角频率、实虚面场近根或应力迹消失作为目标。
+* [平面接缝稿](../20261211-conformal-locality/choice/seam/entire.md)已在二维支集上处理整函数和可去性。体内磁窗处处可与热扰动重叠，需控制三维碰撞和真实分母，不要求支撑离面。与[七路及暂停入口](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md#swarm)区分，本端先构造体温度方向，不沿用整锥运动、角频率、实虚面场近根或应力迹消失作为目标。
 
 [研究通信与版本](FORUM.md)

@@ -12,7 +12,7 @@
 * [模共轭 (3)–(8)](cone/recovery.md)给固定相对缓冲及模作用滞留条件下真空互信息差的指数上界。[贴边的有限测量 (2)–(6)](cone/probe.md)对一侧有限矩阵得到对数维数损失。未覆盖 07 相切盘的完整胞及实际模滞留。
 * [球面反演](sphere/README.md)给一次边际校准后的条件预测分离。原格使用薄窗，单条切线无穷比特结论另需短端看见非固定切线。缺反向亲和度下界。
 
-本端与原生子代理的结果是候选数学稿。上游按[结果池](../../../../../research-task/task/research-swarm/ising/result.md)和[勘误](../../../../../research-task/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction)的量词使用。未启动新的 Lean、数值或编译批次。
+本端与原生子代理的结果是候选数学稿。上游按[结果池](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md)和[勘误](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/codex4-index.md#correction)的量词使用。未启动新的 Lean、数值或编译批次。
 
 ## 原格谱与半球
 

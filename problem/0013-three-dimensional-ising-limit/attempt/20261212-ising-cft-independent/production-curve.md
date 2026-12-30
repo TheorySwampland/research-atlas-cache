@@ -1,6 +1,6 @@
 # 交叉下盖在两段开区间上确定精确的角指数
 
-采用[低侧主项 (1)–(3)](production-pole.md)、[四体产生 (1)](production.md)与 t13y 的[交叉角积分 (1)–(6)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49a859f307ebefad317be343484e69e5e07）的条件。写
+采用[低侧主项 (1)–(3)](production-pole.md)、[四体产生 (1)](production.md)与 t13y 的[交叉角积分 (1)–(6)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md)（research-task@65b7b49a859f307ebefad317be343484e69e5e07）的条件。写
 $$
        T(x)=4x/(x-1),\qquad U(w)=w/(w-4)=T^{-1}(w).
 $$
@@ -31,7 +31,7 @@ $$
 在 $(x,q)=(2,10)$ 有 $\partial_x R_\ell=0,\ \partial_x^2 R_\ell=8+18\varepsilon>0$ 及
 $\partial_q\partial_x R_\ell=-2\varepsilon(1+T'(2))=6\varepsilon$。故在二旁固定足够小的闭区间，$q$ 在十旁足够小时有唯一内极小 $x=x(q)$，实解析且导数非零。$w(q)=T(x(q))$ 同样实解析且导数非零。
 
-由所引[交叉稿的首触点 (6)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#the-crossed-pair)，相应低侧极小点必与另一根的高侧点相接，故
+由所引[交叉稿的首触点 (6)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#the-crossed-pair)，相应低侧极小点必与另一根的高侧点相接，故
 $$
                     a(w(q))=x(q),\qquad
                     R(q)=F_q(x(q),w(q)).

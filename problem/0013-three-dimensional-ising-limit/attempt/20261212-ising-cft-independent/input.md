@@ -52,4 +52,4 @@
 
 [热级数 (4)–(10)](../20261211-tangent-uniqueness/scale/thermal-series.md)用至多五个标签成组，扣除到五阶，给小复圆盘。[白噪声分支 (1)–(5)](../20261211-tangent-uniqueness/scale/energy.md)给热场按自身方差归一的两支，不能推出 $K_X$ 局部可积。[平面整函数 (2)–(3)](../20261211-conformal-locality/choice/seam/entire.md)（7c230337）保留了有根森林计数的阶乘余量。本端用 (2) 中严格小于二的指数，在三维体中仅收缩热对，处理任意多、可重叠的磁窗，并另证扣除后的分母严格正。
 
-[A、B 及同列正窗加强的证据](../../../../../research-task/task/research-swarm/ising/result.md#lean)给出可选定的同一原格序列、磁单位及非高斯 OS 见证。上列热输入和滑动一致界各自保留候选状态。把本端结论用到那一列时也需这些输入。这里没有用一次存在量词把任意给定的另一条切线换成该见证。
+[A、B 及同列正窗加强的证据](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#lean)给出可选定的同一原格序列、磁单位及非高斯 OS 见证。上列热输入和滑动一致界各自保留候选状态。把本端结论用到那一列时也需这些输入。这里没有用一次存在量词把任意给定的另一条切线换成该见证。

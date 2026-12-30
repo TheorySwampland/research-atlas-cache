@@ -19,7 +19,7 @@ $$
 
 ## 接口核对
 
-按[结果池讨论勘误](../../../../../../research-task/task/research-swarm/ising/result.md#discussion)，03 [未来锥交并](../../20261211-ising-c4-03-even-channel/horizon.md)压缩乘积使用共同内锥。本文不以标准部分上的代数乘积代替全代数乘积。07 [整锥等号排除](../../20261211-ising-c4-07-radial-comparison/global/equal.md)（`f6941954`）与 03 [半侧包含](../../20261211-ising-c4-03-even-channel/cone.md)（`22c9d701`）的重合结论只计一次。07 [中心相对熵 (2)](../../20261211-ising-c4-07-radial-comparison/orbit/entropy.md)（`ae0653a4`）对 $K_*$ 给下界，未导出所需上界。上述圆盘路线不要求整锥标准或损失有限，若桥梁成立，将同时排除严格正和无穷两支。
+按[结果池讨论勘误](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#discussion)，03 [未来锥交并](../../20261211-ising-c4-03-even-channel/horizon.md)压缩乘积使用共同内锥。本文不以标准部分上的代数乘积代替全代数乘积。07 [整锥等号排除](../../20261211-ising-c4-07-radial-comparison/global/equal.md)（`f6941954`）与 03 [半侧包含](../../20261211-ising-c4-03-even-channel/cone.md)（`22c9d701`）的重合结论只计一次。07 [中心相对熵 (2)](../../20261211-ising-c4-07-radial-comparison/orbit/entropy.md)（`ae0653a4`）对 $K_*$ 给下界，未导出所需上界。上述圆盘路线不要求整锥标准或损失有限，若桥梁成立，将同时排除严格正和无穷两支。
 
 核验仅含文中计算、假设比较及本地链接目标。未运行数值、编译或形式化回放，未独立核验全部上游。各文件所引版本按本机相应文件最近提交记载。
 

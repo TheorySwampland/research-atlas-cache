@@ -1,6 +1,6 @@
 # 扣掉交叉密度后的高侧角矩穿过实右端
 
-使用[显式交叉密度 (1)–(5)](cross-density.md)、[交叉曲线 (1)–(4)](production-curve.md)及 t13y 的[有限围道矩 (5)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#cancellation-on-the-circle)（research-task@65b7b49）的候选输入。固定 $q=10,\ \varepsilon=10^{-8},\ R=16$，写
+使用[显式交叉密度 (1)–(5)](cross-density.md)、[交叉曲线 (1)–(4)](production-curve.md)及 t13y 的[有限围道矩 (5)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#cancellation-on-the-circle)（research-task@65b7b49）的候选输入。固定 $q=10,\ \varepsilon=10^{-8},\ R=16$，写
 $$
        F(v,t)=vt+\varepsilon(v+t-10)^2,\qquad
        F(v,\tau(v,z))=z,\quad X(v,z)=v+\tau(v,z).
@@ -40,7 +40,7 @@ $$
        \int_J p(X(w,z))X_v(w,z)\,\mathcal E(w,\beta(w,z))\,dw
  \tag{3}
 $$
-在 $R$ 的固定圆盘全纯延拓，模至多 $C\sup_{|S|\le130}|p(S)|$。所引[交叉积分 (5)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#a-finite-contour)已对 $1<v\le64$ 的整份 $p(X)X_v D(v,\tau(v,z))$ 积分给出此结论。模上盖来自半径 $128$ 的外圆及第三通道积分，外圆上出现的 $p$ 取值与第三通道的 $p(1-v)$ 均在上述盘内。对 $z$ 可用稍小的共同邻域。$1$ 附近用阈值统一估计。
+在 $R$ 的固定圆盘全纯延拓，模至多 $C\sup_{|S|\le130}|p(S)|$。所引[交叉积分 (5)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#a-finite-contour)已对 $1<v\le64$ 的整份 $p(X)X_v D(v,\tau(v,z))$ 积分给出此结论。模上盖来自半径 $128$ 的外圆及第三通道积分，外圆上出现的 $p$ 取值与第三通道的 $p(1-v)$ 均在上述盘内。对 $z$ 可用稍小的共同邻域。$1$ 附近用阈值统一估计。
 
 取 $J_\ell$ 为二旁的小闭段。在两段以外，$z=16$ 时 $\tau(v,z)<16/v$ 有严格余量，故这些积分可单独全纯延拓，见[角矩的证明](production-moment.md#两侧的首项必须抵消)。在低段用[交叉密度 (2)](cross-density.md)，在高段减去 (3) 型比较函数。所需的是说明以下两份极点的积分之和全纯，
 $$

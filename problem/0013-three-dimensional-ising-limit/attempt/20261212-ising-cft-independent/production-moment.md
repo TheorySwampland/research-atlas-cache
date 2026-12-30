@@ -1,6 +1,6 @@
 # 交叉角矩的两侧首项
 
-沿用[开段角右端 (1)–(4)](production-curve.md)、[低侧主项 (1)–(2)](production-pole.md)及 t13y 的[有限围道 (5)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#a-finite-contour)（research-task@65b7b49）的前提。记两侧的小固定闭能段为 $J_\ell,J_h$，内含 $x(q),w(q)$。可缩小 $q$ 的紧段使这些点始终在内区，且两侧都有[曲率展开 (4)](production-curve.md)。令 $\xi>0$，在每一侧定义
+沿用[开段角右端 (1)–(4)](production-curve.md)、[低侧主项 (1)–(2)](production-pole.md)及 t13y 的[有限围道 (5)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#a-finite-contour)（research-task@65b7b49）的前提。记两侧的小固定闭能段为 $J_\ell,J_h$，内含 $x(q),w(q)$。可缩小 $q$ 的紧段使这些点始终在内区，且两侧都有[曲率展开 (4)](production-curve.md)。令 $\xi>0$，在每一侧定义
 $$
         H_i(\xi,q)
              = \sum_{j=2,4,\ldots} j^2
@@ -46,13 +46,13 @@ $$
 
 ## 两侧的首项必须抵消
 
-用[有限围道矩 (5)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#cancellation-on-the-circle)的 $p=1$，即
+用[有限围道矩 (5)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#cancellation-on-the-circle)的 $p=1$，即
 $$
          \int_1^{64} X_v(v,z,q)\,D(v,\tau(v,z,q))\,dv .
 $$
 这枚矩在 $(z,q)$ 近 $(16,10)$ 联合全纯。所引证明在外环、第三切口上都有严格余量，对 $q$ 的复小变动保留，由同一积分及支配即得。沿实 $z<R(q)$ 从小 $z$ 继续，该稿的首次阻挡判据保证此处仍由原积分读出。对每个 $\xi>0$，在 $z=R(q)-\xi$ 可两次求导。导数在 $\xi\downarrow0$ 有共同上盖。
 
-在 $J_\ell,J_h$ 以外，$z=16,q=10$ 时 $\tau(v,16,10)<16/v$，因在 $1<v\le64$ 等号仅发生在二与八。用[全域下盖 (2)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#positive-moments-at-the-first-obstruction)及端段控制，略缩 $q$ 的紧段，即有可积的全纯上盖。相同说法适用于每区内离其对应 $v_i(q)$ 任一固定正距离处，由 (4) 的严格二次余量和有限覆盖。对两段中每个正偶 $j$，一对正负角的系数满足
+在 $J_\ell,J_h$ 以外，$z=16,q=10$ 时 $\tau(v,16,10)<16/v$，因在 $1<v\le64$ 等号仅发生在二与八。用[全域下盖 (2)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#positive-moments-at-the-first-obstruction)及端段控制，略缩 $q$ 的紧段，即有可积的全纯上盖。相同说法适用于每区内离其对应 $v_i(q)$ 任一固定正距离处，由 (4) 的严格二次余量和有限覆盖。对两段中每个正偶 $j$，一对正负角的系数满足
 $$
    \partial_z^2\!\big(2 X_v\cosh(j\beta)\big)
               =j^2 e^{j\beta}\big[X_v \beta_z^2+O(j^{-1})\big].
@@ -67,4 +67,4 @@ $$
 $$
 这里用[两侧的导数比 (3)](production-curve.md)。再用
 $C_h(w)=C_\ell(x)B_\ell/B_h,\ \sqrt{K_h}=\sqrt{K_\ell}/r$，
-得 (1) 高侧。特别在 $q=10$，比值趋于 $16$，与[原角矩 (12)](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#matching-the-divergent-moments)相合。
+得 (1) 高侧。特别在 $q=10$，比值趋于 $16$，与[原角矩 (12)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#matching-the-divergent-moments)相合。

@@ -9,7 +9,7 @@
 | 使用的对象 | 已给的范围 | 不随之得到的结论 |
 | --- | --- | --- |
 | 原格 | 三维单位最近邻、精确临界、零外场、无限自由态。格距 $R^{-1}$，磁单位 $u_R$，热单位 $\lambda_R$ 见[输入 (3)](input.md) | 长程、改权、任意耦合模型的普适性 |
-| A、B 与同列加强 | [Lean 记录](../../../../../research-task/task/research-swarm/ising/result.md#lean)给一条实际正整数半径列。同列对每个非负非零 Schwartz 窗严格负四阶，并存在四枚非负分离窗有严格负联合四阶 | 所有次极限同时满足这两个结论，或任选四枚分离窗均可 |
+| A、B 与同列加强 | [Lean 记录](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md#lean)给一条实际正整数半径列。同列对每个非负非零 Schwartz 窗严格负四阶，并存在四枚非负分离窗有严格负联合四阶 | 所有次极限同时满足这两个结论，或任选四枚分离窗均可 |
 | 指定磁切线 $X$ | 一个正单位下沿所给原格距列取得的磁律与混合矩。正文有额外输入时均须同时满足 | 与其它原列同律 |
 | 欧氏分支 | 明确要求同一 $X$ 欧氏不变。升温处读同一格距列的真实变温磁律 | 升温态是临界真空，或从正质量直接推临界共形 |
 | D | 在同一 $X$ 上另给 A 所含欧氏性等及全体伸缩协变性 | 已存在这样的实际 $X$，或原格单位无慢变因子 |
@@ -27,7 +27,7 @@ $\kappa$ 一般表示加到逆温上的热坐标，三方向各加 $\kappa\lambd
 | 热场有无接触噪声，7–8、18–25 | [热核](square.md) → [微观能量](contact.md)及[密度](density.md)、[奇异](singular.md)。[热演化](evolution.md) → [型域](form.md) → [实时间能量](operator.md) → [自伴性](selfadjoint.md) | $K_X$ 在零附近可积与否未决。同一磁列的格接触余量可能还需抽列。相空间中的型界与概率空间中的方差不是同一条件 |
 | 有限图不等式，33 | [四副本](four.md) | 可脱离临界标度单独核对，场须非负。[t13y 的单腿加强](FORUM.md)另有适用处 |
 
-关于 C，第 30、31 项给可逆性。仍需在不同原列间证明输入的非临界律或小片律相等。第 132 项的小圈热荷已由协调端用于[纯热矩](../../../../../research-task/task/research-swarm/ising/review/uniqueness/thermal.md)和[小方圈](../../../../../research-task/task/research-swarm/ising/review/uniqueness/square.md)判据。这里没有将判据的假设当作已知。
+关于 C，第 30、31 项给可逆性。仍需在不同原列间证明输入的非临界律或小片律相等。第 132 项的小圈热荷已由协调端用于[纯热矩](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/thermal.md)和[小方圈](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/square.md)判据。这里没有将判据的假设当作已知。
 
 ## 从翻号线到缺陷场
 
@@ -56,7 +56,7 @@ $\kappa$ 一般表示加到逆温上的热坐标，三方向各加 $\kappa\lambd
 
 **临界径向谱。** 第 26、28、41、64–78 项的共形部分以同列 E 为起点。[热初级](primary.md)、[锐球面](sphere.md)、[径向半群](circle.md)先给有限能级问题。[平膜](film.md)、[转角](rotation.md)、[特征标](character.md)负责径向热迹。精确计数须继续核[应力](stress.md)、[闭合](sewing.md)、[有限项](no-log.md)及[复时间抵消](cancellation.md)，尤其要检查旋转、反演和磁翻号对迹的不同作用。[分区计数](microcanonical.md)、[重态集中](typical.md)、[跃迁谱](transition.md)有明确的能窗、末态和自旋范围。第 76–78 项另有不需 E 的临界有号膜和配分比结果。
 
-**严格升温零场。** 此链以同列欧氏性为附加条件。初始入口是第 9–12 项[孤立磁壳](shell.md)、[亚阈值四点](below.md)、[入出散射](scattering.md)。第 32–48 项也处理降温或非零磁场，须查看[实际参数域](magpole.md)，不可将有场三点送到零场。第 49–63 项建立[两粒子阈值](opening.md)、[全角核](angular.md)与[交叉域](martin.md)。第 79–87 项[普通压力反演](thermo-inverse.md)需要[相对迹消去](trace-end.md)、[分相移](angular-inverse.md)。第 88–108 项从[独立胞表示](seed.md)、[质量阈值](mass-threshold.md)、[极限吸收](absorb.md)到[全能量散射态](atom-full.md)，须逐层核真实空间平移、嵌入本征壳及[局域制备](atom-local.md)。第 109–125 项从[三粒子谱端](triple-edge.md)、[定量真空极化](polar-cost.md)、[传播到未来](reach-future.md)、[投去四体](production-angle.md)与 t13y 的[交叉角下盖](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md)合成[四粒子产生](production.md)。[逐能量公式](production-regular.md)避开闭可数质量组和，$w=8$ 处仅用[窄窗](production-fine.md)。这些推理没有作为前面临界翻号线或有界变差导数的输入。
+**严格升温零场。** 此链以同列欧氏性为附加条件。初始入口是第 9–12 项[孤立磁壳](shell.md)、[亚阈值四点](below.md)、[入出散射](scattering.md)。第 32–48 项也处理降温或非零磁场，须查看[实际参数域](magpole.md)，不可将有场三点送到零场。第 49–63 项建立[两粒子阈值](opening.md)、[全角核](angular.md)与[交叉域](martin.md)。第 79–87 项[普通压力反演](thermo-inverse.md)需要[相对迹消去](trace-end.md)、[分相移](angular-inverse.md)。第 88–108 项从[独立胞表示](seed.md)、[质量阈值](mass-threshold.md)、[极限吸收](absorb.md)到[全能量散射态](atom-full.md)，须逐层核真实空间平移、嵌入本征壳及[局域制备](atom-local.md)。第 109–125 项从[三粒子谱端](triple-edge.md)、[定量真空极化](polar-cost.md)、[传播到未来](reach-future.md)、[投去四体](production-angle.md)与 t13y 的[交叉角下盖](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md)合成[四粒子产生](production.md)。[逐能量公式](production-regular.md)避开闭可数质量组和，$w=8$ 处仅用[窄窗](production-fine.md)。这些推理没有作为前面临界翻号线或有界变差导数的输入。
 
 ## 复核的版本
 

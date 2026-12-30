@@ -1,6 +1,6 @@
 # 在首个交叉接点附近给出振幅的联合表示
 
-使用[两种次序的双跃 (1)–(4)](cross-jump.md)、[角矩扣除 (3)–(4)](cross-moment.md)与 t13y 的[有限围道](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#a-finite-contour)（research-task@65b7b49）的候选前提。$A(s,t)$ 是[无量纲振幅](symmetric.md)，$u=1-s-t$。在 $(2,8)$ 的一枚复双盘，存在同一份全纯函数 $H(s,t)$ 使
+使用[两种次序的双跃 (1)–(4)](cross-jump.md)、[角矩扣除 (3)–(4)](cross-moment.md)与 t13y 的[有限围道](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#a-finite-contour)（research-task@65b7b49）的候选前提。$A(s,t)$ 是[无量纲振幅](symmetric.md)，$u=1-s-t$。在 $(2,8)$ 的一枚复双盘，存在同一份全纯函数 $H(s,t)$ 使
 $$
  \boxed{\begin{aligned}
      A(s,t)={}&H(s,t)
@@ -16,7 +16,7 @@ $$
 
 ## 外圆给出的整项
 
-仍用 $S=s+t,\ z=F(s,t)=st+\varepsilon(S-10)^2$，$\varepsilon=10^{-8}$。对解 $F(v,\tau)=z$ 的小支写 $X(v,z)=v+\tau$，并对实段 $I$ 取[交叉稿的三切口积分](../../../../../research-task/task/research-swarm/ising/review/angle-edge.md#cancellation-on-the-circle)
+仍用 $S=s+t,\ z=F(s,t)=st+\varepsilon(S-10)^2$，$\varepsilon=10^{-8}$。对解 $F(v,\tau)=z$ 的小支写 $X(v,z)=v+\tau$，并对实段 $I$ 取[交叉稿的三切口积分](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/angle-edge.md#cancellation-on-the-circle)
 $$
           G_I(S,z)=\frac1\pi\int_I
            \left(\frac{X_v D(v,\tau)}{X-S}

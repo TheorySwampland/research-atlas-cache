@@ -49,7 +49,7 @@ M_a(f)=a^3\sum_{x\in\mathbb Z^3}\sigma_x f(ax),
 
 - T/paper/statement.tex，第 15–66 行 已明确声明全尺度平方泡、严格下增长和任意四窗结论。
 - T/script/build.py，第 11–46 行 说明该稿怎样引入 D 的旧章节及替换容量末项。
-- [T/higher/bootstrap.md，第 5–94 行](../../../../../../Topic/analytic-eft-space/research/analytic-rg/input/generic_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md#L5) 给出中文核心推导。
+- [T/higher/bootstrap.md，第 5–94 行](https://github.com/ACACIA0047/analytic-eft-space/blob/main/research/analytic-rg/input/generic_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md#L5) 给出中文核心推导。
 
 J 第 19 行列出的热通道、四色识别、磁热首项和热秩一等依赖，对于本任务可以全部绕开。F 第 10–87 行已经指明了更短的方向。
 
@@ -1045,7 +1045,7 @@ L 第 40–44 行的旋转证明说明也把谱锥、解析性和高阶插入分
 
 ### 关于另一侧严格滑动幂
 
-T 的 [rigidity/upper.md，第 21–86 行](../../../../../../Topic/analytic-eft-space/research/analytic-rg/input/generic_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md#L21) 还主张 \(q(R)/q(r)\lesssim(r/R)^{1+\epsilon}\)。Lacia 得到一条较短的交叉证明。
+T 的 [rigidity/upper.md，第 21–86 行](https://github.com/ACACIA0047/analytic-eft-space/blob/main/research/analytic-rg/input/generic_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md#L21) 还主张 \(q(R)/q(r)\lesssim(r/R)^{1+\epsilon}\)。Lacia 得到一条较短的交叉证明。
 
 若该严格幂失败，利用 (1) 可取任意长的二幂区间，使 \(tq(t)\) 在区间内上下可比。取区间中心作尺度，得到实际切线，其二点核由前述二点旋转证明为径向 \(k(r)\asymp1/r\)。
 
