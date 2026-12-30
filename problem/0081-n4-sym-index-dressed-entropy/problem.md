@@ -1,6 +1,6 @@
 # 81. Superconformal-index entropy across dressed black-hole phases
 
-Main comparison table · Evaluation criteria · Admission audit
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-81) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/n4-sym-atlas-admission-audit-2026-10-16.md)
 
 Stable problem ID: 81. Formulated, audited and admitted 2026-10-16. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 
@@ -99,4 +99,4 @@ A negative answer requires interpretation. A mere mismatch caused by this envelo
 
 ## Relation to #80 and first milestones
 
-The unsigned five-charge statement #80 and this signed four-charge statement are independent atlas targets. #80 needs additional cancellation control to imply this result; this result cannot recover the five-charge dimensions. Their shared dressing functional does not merge their completion criteria. The first milestone is a controlled microcanonical asymptotic in one genuinely dressed open phase, including all competing contributions and the specified coefficient envelope, followed by transitions and unequal-charge sectors.
+The [unsigned five-charge statement #80](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/80-n4-sym-dressed-unsigned-entropy.md) and this signed four-charge statement are independent atlas targets. #80 needs additional cancellation control to imply this result; this result cannot recover the five-charge dimensions. Their shared dressing functional does not merge their completion criteria. The first milestone is a controlled microcanonical asymptotic in one genuinely dressed open phase, including all competing contributions and the specified coefficient envelope, followed by transitions and unequal-charge sectors.

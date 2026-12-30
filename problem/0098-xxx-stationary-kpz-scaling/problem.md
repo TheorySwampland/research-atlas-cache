@@ -1,10 +1,10 @@
 # 98. Stationary KPZ two-point scaling in the isotropic XXX chain
 
-Main comparison table
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-98)
 
 Stable problem ID: 98. Admitted 2026-10-23.
 
-Second admission audit · Broad screening · Evaluation criteria
+[Second admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/broad-expansion-second-admission-audit-2026-10-23.md) · [Broad screening](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-broad-expansion-screening-2026-10-22.md) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md)
 
 Formulated, clarified and audited 2026-10-23. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -106,4 +106,4 @@ The stronger full-KPZ identification must be kept separate. [Rosenberg et al., a
 
 **Ranges and confidence:** physics Tier 3 upper–Tier 2 upper, medium; mathematics Tier 2 lower–Tier 1 lower, medium. These ratings concern the complete affirmative statement under the current baseline. A negative resolution would have significance depending on what replaces the target: a demonstrably different limiting shape or leading scale would materially revise the prevailing two-point prediction; a failure attributable only to the chosen weak topology or oscillatory tails would require a narrower interpretation. Neither outcome alone determines all higher fluctuations or refutes KPZ behavior in other quantum systems.
 
-The cross-field contribution is a controlled correspondence between deterministic quantum correlation dynamics and the exact stationary scaling function of stochastic growth. This row is distinct from [#64](https://github.com/TheorySwampland/ising-chain-transport/blob/main/research/ising-energy-diffusion/input/64-ising-energy-diffusion.md), which concerns Gaussian energy diffusion in a nonintegrable tilted-field Ising chain, and from #63, which concerns eigenstate typicality in SYK. The shared transport motivation does not make their propositions equivalent.
+The cross-field contribution is a controlled correspondence between deterministic quantum correlation dynamics and the exact stationary scaling function of stochastic growth. This row is distinct from [#64](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/64-ising-energy-diffusion.md), which concerns Gaussian energy diffusion in a nonintegrable tilted-field Ising chain, and from [#63](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/63-syk-strong-subsystem-eth.md), which concerns eigenstate typicality in SYK. The shared transport motivation does not make their propositions equivalent.

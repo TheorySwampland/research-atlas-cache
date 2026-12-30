@@ -8,8 +8,7 @@ Commands:
             problem/ is registered, and that PROBLEM.out.md is up to date. Exit 1 on any finding.
 
 A snapshot is the Atlas file with its relative links pointed at the Atlas repository, at the same commit, and with
-links to the repositories under `moved` in PROBLEM.toml pointed at their new address. A problem marked `verbatim` keeps the
-original bytes.
+links to the repositories under `moved` in PROBLEM.toml pointed at their new address.
 """
 
 import argparse
@@ -47,8 +46,6 @@ def upstream(atlas, commit, path):
 def snapshot(atlas, source, problem):
     commit, path = problem["commit"], problem["path"]
     content = upstream(atlas, commit, path)
-    if problem.get("verbatim"):
-        return content
     listing = subprocess.run(
         ["git", "-C", str(atlas), "ls-tree", "-r", "-t", "--name-only", commit], capture_output=True, check=True, text=True
     )

@@ -1,6 +1,6 @@
 # 108. Higher-point reflection positivity from weak Euclidean CFT axioms
 
-Main comparison table
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-108)
 
 Stable problem ID: 108. Admitted 2026-10-26.
 
@@ -8,7 +8,7 @@ Research and assessment date: **2026-10-26**, Asia/Shanghai.
 
 **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-Admission and audits · Initial screening, S02 · Evaluation criteria
+[Admission and audits](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S02](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-broad-expansion-screening-2026-10-23.md#s02-higher-point-reflection-positivity-from-weak-bootstrap-axioms) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md)
 
 Scope: a **candidate affirmative answer** to a published axiom-implication question, and a **subproblem** of full Euclidean-to-Lorentzian CFT reconstruction. The source identifies a missing implication; it does not assert a proof or establish that the affirmative answer must hold.
 

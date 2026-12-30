@@ -1,6 +1,6 @@
 # 109. All-order modified scattering forms in massive-electron QED
 
-Main comparison table
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-109)
 
 Stable problem ID: 109. Admitted 2026-10-26.
 
@@ -8,7 +8,7 @@ Research and assessment date: **2026-10-26**, Asia/Shanghai.
 
 **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-Admission audit · Initial screening, S03 · Evaluation criteria
+[Admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S03](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-broad-expansion-screening-2026-10-23.md) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md)
 
 ## Fixed proposition
 
@@ -86,4 +86,4 @@ The screening assessments are retained after audit. A negative answer should be 
 
 ## Relation to existing targets
 
-This target fixes an actual perturbative gauge-theory construction and its infrared limit. It differs from #61's high-energy S-matrix axioms and from bootstrap amplitude classification. No additional stable subproblem is assigned to the source's interacting-field clause or the inclusive-cross-section comparison in this admission.
+This target fixes an actual perturbative gauge-theory construction and its infrared limit. It differs from [#61's high-energy S-matrix axioms](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/61-froissart-growth-elastic-unitarity.md) and from bootstrap amplitude classification. No additional stable subproblem is assigned to the source's interacting-field clause or the inclusive-cross-section comparison in this admission.

@@ -1,6 +1,6 @@
 # 64. Diffusive energy scaling in a fixed tilted-field Ising chain
 
-Main comparison table · Research and admission record
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-64) · [Research and admission record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-expansion-smatrix-resurgence-thermalization-2026-10-09.md)
 
 Stable problem ID: 64. Reviewed 2026-10-09. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Supported open.**
 
@@ -45,7 +45,7 @@ $$
 
 **Mathematics: Tier 2, upper.** Gives a diffusive scaling theorem with a finite positive coefficient for a deterministic interacting quantum spin chain. This is a substantial mathematical-physics advance beyond locality bounds, finite-time numerics and externally dissipative models. No general transport method or universality theorem is presumed.
 
-**Cross-field contribution.** Connects a finite-range quantum Hamiltonian and its equilibrium correlation function to the heat equation under an explicit scaling limit. The content is dynamical and independent of the eigenstate assertions in #63 or the spectral statistics in [#5](https://github.com/TheorySwampland/syk-r-concentration/blob/main/research/syk-sine2-universality/input/05-syk-sine2-universality.md).
+**Cross-field contribution.** Connects a finite-range quantum Hamiltonian and its equilibrium correlation function to the heat equation under an explicit scaling limit. The content is dynamical and independent of the eigenstate assertions in [#63](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/63-syk-strong-subsystem-eth.md) or the spectral statistics in [#5](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/05-syk-sine2-universality.md).
 
 **Limits.** The Fourier scaling statement alone does not assert pointwise real-space heat-kernel convergence; that requires additional estimates. Does not determine the numerical value of $D$, prove a Green–Kubo formula without further limit-interchange control, establish convergence of higher correlation functions, or cover finite-temperature and nonlinear transport. A finite lower bound on an integrated current correlation is not a substitute for the stated limit.
 

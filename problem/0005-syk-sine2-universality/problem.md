@@ -1,10 +1,10 @@
 # 5. Sine₂ limit at the spectral center of fixed-q=4 SYK
 
-Main comparison table · Review record
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-5) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 5. Reviewed 2026-09-29. **Well-posedness: Repaired. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; full review.
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-5).
 
 **Specified proposition.** For \(N=8k+2\), \(k=1,2,\ldots\), use an irreducible Hermitian Clifford representation on \(\mathbb C^{2^{N/2}}\), with \(\{\gamma_i,\gamma_j\}=2\delta_{ij}I\), and independent real \(J_{ijkl}\sim\mathcal N(0,1)\). Set
 \[
@@ -39,7 +39,7 @@ in distribution for the vague topology on locally finite counting measures on \(
 
 **Limits.** Excludes all energy regimes, ETH, dynamical chaos, a single deterministic Hamiltonian, and low-temperature holography.
 
-**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 upper, medium confidence. Mathematics: Tier 2 lower–upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the full review.
+**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 upper, medium confidence. Mathematics: Tier 2 lower–upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-5).
 
 ## Well-posedness and open-status check
 

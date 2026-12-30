@@ -1,6 +1,6 @@
 # 101. Massive-bulk AdS4 boundary F inequality
 
-Main comparison table
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-101)
 
 Stable problem ID: 101. Admitted 2026-10-23.
 
@@ -8,7 +8,7 @@ Research and assessment date: **2026-10-23**, Asia/Shanghai. Formulated 2026-10-
 
 **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-See the second admission audit, initial precise formulation and counterterm audit, and evaluation criteria.
+See the [second admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/broad-expansion-second-admission-audit-2026-10-23.md), [initial precise formulation and counterterm audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/ads4-boundary-f-refinement-2026-10-22.md), and [evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md).
 
 ## Fixed proposition
 
@@ -109,4 +109,4 @@ A genuine counterexample would distinguish partition-function ordering from the 
 
 ## Relation to existing atlas targets
 
-The six-dimensional bulk a-theorem #12 changes a bulk theory and asks about a different anomaly charge. This problem instead fixes a four-dimensional bulk theory on AdS and changes its asymptotic boundary dynamics. Its endpoint partition-function statement also differs from the sandwiched-Renyi QNEC question #67. No new numbered subproblem is needed for the entropic comparison at admission: it is a potential proof route for this same target.
+The six-dimensional bulk a-theorem [#12](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/12-six-dimensional-a-theorem.md) changes a bulk theory and asks about a different anomaly charge. This problem instead fixes a four-dimensional bulk theory on AdS and changes its asymptotic boundary dynamics. Its endpoint partition-function statement also differs from the sandwiched-Renyi QNEC question [#67](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/67-noninteger-renyi-qnec.md). No new numbered subproblem is needed for the entropic comparison at admission: it is a potential proof route for this same target.

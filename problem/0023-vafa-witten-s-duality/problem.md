@@ -1,8 +1,8 @@
 # 23. Vafa–Witten S-duality on specified surfaces at all prime ranks
 
-Main comparison table · Review record
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-23) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
-Current significance reviewed 2026-10-08; full review.
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-23).
 
 Stable problem ID: 23. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
@@ -52,4 +52,4 @@ The meromorphic-function clause has substantive content. Evaluating a purely for
 
 Fresh searches used “Vafa-Witten S-duality 2026 proof prime” and “Vafa-Witten S-duality 2025 general surfaces,” followed by inspection of the original conjecture, the semistable-definition revision, and [2602.07898v1, §1.4](https://arxiv.org/html/2602.07898v1). The latter proves the rank-two vertical contribution and says its higher-rank relations do not determine all universal functions. K3 theorems, blowup formulas, and an affine-vertex-algebra result concern narrower targets; no general proof, claimed general resolution, or counterexample to this exact proposition was located. Search coverage cannot certify the absence of an unindexed development.
 
-The unresolved target remains the full protected partition-function identity, including all relevant contributions and the analytic statement. The current significance assessment is recorded in the 2026-10-08 full review. This formulation audit supplies no basis for promoting the conclusion to full Montonen–Olive duality.
+The unresolved target remains the full protected partition-function identity, including all relevant contributions and the analytic statement. The current significance assessment is recorded in the [2026-10-08 full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-23). This formulation audit supplies no basis for promoting the conclusion to full Montonen–Olive duality.

@@ -1,10 +1,10 @@
 # 2. Uniform boundedness of Hodge numbers for projective CY₃s
 
-Main comparison table · Review record
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-2) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 2. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; full review.
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-2).
 
 **Specified proposition.** There exists a single integer \(B\geq 0\) such that, for every smooth connected complex projective threefold \(X\) satisfying \(K_X\simeq\mathcal O_X\) and \(H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0\), one has \(h^{1,1}(X)+h^{2,1}(X)\leq B\). The bound must be independent of \(X\); neither an effective value nor an optimal value is required.
 
@@ -32,4 +32,4 @@ Connectedness, smoothness, projectivity, dimension three, trivial canonical bund
 
 The status check independently revisited the recent fibered boundedness theorem: [Engel et al., Corollary 1.2 and Corollary 8.3](https://arxiv.org/html/2507.00973). Its geometric restriction leaves a genuine gap to the universal claim. More directly, [Filipazzi–Xu, §1.1.1, 29 July 2026](https://arxiv.org/html/2607.27048v1) identify dimension-three middle-Betti boundedness as open. Their Hodge-bundle integrality result bypasses that missing estimate; it does not prove it. The searches on 29 September also checked the newly posted [polarized Chern-bound paper, Theorem 5.6](https://arxiv.org/html/2609.17513v1): its parameter \(d=H^3\) remains in the bound, and the invariant there is \(h^{1,1}-h^{2,1}\). Neither feature yields the requested absolute bound on the sum.
 
-No source located in this audit claims a resolution or supplies a counterexample in the stated projective class. The outstanding gap is precisely a constant valid across all such threefolds without auxiliary geometric bounds. The scope description should call this the Hodge-number boundedness question, or a boundedness subproblem; it must not identify it with the stronger finiteness of deformation or topological types. This is a scope-description correction, not a weakening of the displayed target. Current significance is assessed in the 2026-10-08 full review.
+No source located in this audit claims a resolution or supplies a counterexample in the stated projective class. The outstanding gap is precisely a constant valid across all such threefolds without auxiliary geometric bounds. The scope description should call this the Hodge-number boundedness question, or a boundedness subproblem; it must not identify it with the stronger finiteness of deformation or topological types. This is a scope-description correction, not a weakening of the displayed target. Current significance is assessed in the [2026-10-08 full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-2).

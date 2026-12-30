@@ -1,6 +1,6 @@
 # 62. Exact Borel reconstruction of the O(4) finite-density ground-state energy
 
-Main comparison table · Evaluation criteria · Research and review record
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-62) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md) · [Research and review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/hep-th-expansion-smatrix-resurgence-thermalization-2026-10-09.md)
 
 Stable problem ID: 62. Prepared and checked 2026-10-09. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Supported open.**
 
@@ -142,4 +142,4 @@ The open-status check compared several results that could otherwise be mistaken 
 
 Targeted searches on 2026-10-09 combined the exact source identifiers with O(4), Borel, resurgence, trans-series, convergence, proof and 2026. No reviewed source supplies the stated theorem or a counterexample. The cached 2026-10-07 OpenAI mathematics release catalog was also screened for resurgence, renormalons, trans-series, Wiener–Hopf, Gross–Neveu and principal chiral terms; no matching announced result was identified. The audit supports the open status without claiming exhaustive coverage of every possible publication or independently verifying the cited papers' full derivations.
 
-**Overlap.** This is different from #33, local-P² TS/ST, which concerns a quantum-mirror-curve spectral determinant. It is also different from #29, O(3) exponential spin decay, whose status is tracked separately: a lattice spin-correlation estimate does not supply the O(4) Borel reconstruction statement.
+**Overlap.** This is different from [#33, local-P² TS/ST](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/33-local-p2-ts-st-correspondence.md), which concerns a quantum-mirror-curve spectral determinant. It is also different from [#29, O(3) exponential spin decay](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/29-o3-lattice-mass-gap.md), whose status is tracked separately: a lattice spin-correlation estimate does not supply the O(4) Borel reconstruction statement.

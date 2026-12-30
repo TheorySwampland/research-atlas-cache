@@ -1,10 +1,10 @@
 # 18. The noncoprime, high-charge L² vanishing sector of Sen's conjecture
 
-Main comparison table · Review record
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-18) · [Review record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/a-grade-review-2026-09-29.md)
 
 Stable problem ID: 18. Reviewed 2026-09-29. **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-Current significance reviewed 2026-10-08; full review.
+Current significance reviewed 2026-10-08; [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-18).
 
 **Specified proposition.** Let \(N_k\) be the framed moduli space of smooth finite-energy charge-\(k\) solutions of the \(\mathrm{SU}(2)\) Bogomolny equation on \(\mathbb R^3\), with fixed positive asymptotic Higgs norm, and let \(\widetilde{\mathcal M}_k^0\) be the universal cover of \(N_k/(\mathbb R^3\times S^1)\), with its induced complete \(L^2\) hyperkähler metric. Use the deck action \(\alpha_\zeta\), \(\zeta\in\mu_k\), fixed in Fritzsch–Kottke–Singer §1 and §4.1. For every integer \(k\ge4\) and \(p\in\{0,\ldots,k-1\}\) with \(\gcd(k,p)>1\), prove
 \[
@@ -29,7 +29,7 @@ Current significance reviewed 2026-10-08; full review.
 
 **Limits.** Solving this sector is not full S-duality. The geometric conditions attached to the literature's coprime and charge-3 results must be retained.
 
-**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 lower, medium confidence. Mathematics: Tier 2 lower–upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the full review.
+**Plausible range and confidence.** Physics: Tier 3 upper–Tier 2 lower, medium confidence. Mathematics: Tier 2 lower–upper, medium confidence. The current assessment and reasons for retaining or changing it are recorded in the [full review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/full-current-significance-review-2026-10-08.md#problem-18).
 
 ## Well-posedness and open-status check
 

@@ -1,6 +1,6 @@
 # 92. Exceptional symmetry on exact six-dimensional holomorphic cohomology
 
-Main comparison table · Admission and audits · Initial survey · Evaluation criteria
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/hep-th-open-problems-significance-2026-09-28.md#problem-92) · [Admission and audits](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/sixd-q-cohomology-admission-audit-2026-10-22.md) · [Initial survey](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/records/sixd-q-cohomology-research-2026-10-19.md) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/evaluation-criteria-v2-2026-09-28.md)
 
 Stable problem ID: 92. Formulated 2026-10-19; clarified, audited and admitted 2026-10-22. **Well-posedness: Pass for the specified candidate formulation. Precision: A. Open status: Status uncertain.**
 
@@ -68,4 +68,4 @@ The sources support the broader exceptional-symmetry proposal. The October 22 au
 
 **Ranges and confidence:** physics Tier 3 upper–Tier 2 upper, low; mathematics Tier 3 upper–Tier 2 upper, low. The range reflects uncertainty about the strength of the representation-only consequence, not ambiguity in the statement. A concrete extension obstruction would be assessed by its scope and would not automatically refute every quantum-current formulation.
 
-[#91](https://github.com/TheorySwampland/sixd-chiral-algebra/blob/main/research/sixd-ade-chiral-algebra/input/91-sixd-ade-chiral-algebra.md) is a separate chiral-plane identification. Neither the representation proposed here nor the W-algebra identification there is asserted to imply the other. The unnumbered unsigned-entropy candidate concerns dimensions and cancellations, which this representation alone does not determine.
+[#91](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/9f02d640540885f540e920559bab8e689f8b3e2d/research/problems/91-sixd-ade-chiral-algebra.md) is a separate chiral-plane identification. Neither the representation proposed here nor the W-algebra identification there is asserted to imply the other. The unnumbered unsigned-entropy candidate concerns dimensions and cancellations, which this representation alone does not determine.
