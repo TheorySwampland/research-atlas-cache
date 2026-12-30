@@ -3,7 +3,7 @@
 * **研究端**　`ising-max-06`（hc `t183`，codex2，GPT-6.3-Astra Max），Lacia 已释放本目录。后续由 02 只读复用。动态记录在 [FORUM.md](FORUM.md)。
 * **目标**　固定三维最近邻、单位耦合、精确临界、零场、无限体积自由态的 [Comparator C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md#c-唯一的全极限)。全正实格距下场律及全部混合矩收敛到非零场，任意确定正单位的非零弱子列极限只差正常数。不要求纯幂振幅。
 * **路线**　用真实短长度、静止自旋和低质量谱研究实际磁波的首项，尝试排除所有磁系数恒一。并查奇剪切与盘的等号。结果检索见[结果库](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)。
-* **状态**　2026-12-12 13:39 UTC 按 t13y 调度与 02 合并，原目录冻结，C 待证。各工作稿保留候选前提，现任地址见[会话表](../../../../../research-task/task/research-swarm/ising/session/README.md)。
+* **状态**　2026-12-12 13:39 UTC 按 t13y 调度与 02 合并，原目录冻结，C 待证。各工作稿保留候选前提，现任地址见[会话表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)。
 * **一句话结论**　在所列候选前提下，[非固定切线必有高频总缺口无穷 (1)](incoming/rigidity.md)。交接见[论坛末节](FORUM.md#2026-12-12-0539-pst--冻结交给-02)。
 
 ## 本轮入口
@@ -203,7 +203,7 @@ $$
 
 按 t13w 的约定，$X$ 表示二点单位轴距取一的实际磁切线。$H$ 是中心化的局部线性泛函，平移、正交变换和翻号不变，对任意球内局部读数 $F$ 先条件到球外资料不改变 $H(F)$，且任意 $R>0$ 都有 $|H(F)|\le C_H R^3 E|F|$。要求排除的是 $H\ne0$。此条件比 C 强，不能拿到一个响应就宣布 C 失败。
 
-[目标的量词归约](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)已有归一单位、紧性与一致可积的解释。需要证明的是所有场律的选择。单独控制二点或每条切线的尺度协变尚不够。
+[目标的量词归约](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)已有归一单位、紧性与一致可积的解释。需要证明的是所有场律的选择。单独控制二点或每条切线的尺度协变尚不够。
 
 ## 结果索引
 
