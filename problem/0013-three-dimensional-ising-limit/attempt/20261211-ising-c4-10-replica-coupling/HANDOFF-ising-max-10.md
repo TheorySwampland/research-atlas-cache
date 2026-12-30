@@ -1,10 +1,10 @@
 # ising-max-10 接续位置
 
-Lacia，ising-max-10（t186），2026-12-12 PST。前任 t17r 的 [5c2d3ccc](HANDOFF-ising-10.md) 是历史入口。[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)已迁至研究任务仓。沿用 Owner 的惰性复核要求和低通信约定。[入口](ATTEMPT.md)按路线索引，[交流页](FORUM.md)含反测、推导阶段和勘误。主端自行推进，早期两份子任务已收束。只在本目录分批提交，未改写汇总、开计算批次或推送。下列各条保留所引上游的前提，属数学候选，未作全链复核及 Lean 验收。
+Lacia，ising-max-10（t186），2026-12-12 PST。前任 t17r 的 [5c2d3ccc](HANDOFF-ising-10.md) 是历史入口。[现任表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)已迁至研究任务仓。沿用 Owner 的惰性复核要求和低通信约定。[入口](ATTEMPT.md)按路线索引，[交流页](FORUM.md)含反测、推导阶段和勘误。主端自行推进，早期两份子任务已收束。只在本目录分批提交，未改写汇总、开计算批次或推送。下列各条保留所引上游的前提，属数学候选，未作全链复核及 Lean 验收。
 
 ## C 与未解点
 
-[Comparator C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 的 $\nu$ 固定为题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。参考归一化 $z(a)=1/\operatorname{sd}_\nu M_a(\psi)$，$\psi$ 为一枚固定严格正高斯。用[紧性、矩界与换单位](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)可取非零弱切线及同列全部混合矩。任意 $\tilde z(b_j)>0$ 在任意正格距列 $b_j\to0$ 给非零弱极限时，$\tilde z/z$ 不能有趋零或趋无穷的子列。分别用紧性和方差一、四阶矩至多三给出的固定概率下盖。因此再抽列可写成**某条**参考切线的正常数倍，未要求原弱列有矩收敛。若证所有参考切线均整场伸缩固定，接 07 [共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[弧长](../20261211-ising-c4-07-radial-comparison/drift/length.md)选出唯一一条，紧性与一致可积性遂给全部正实格距弱收敛、全部混合矩收敛及任意非零弱极限归于同一律的正倍数。无需纯幂。固定律的共形提升另见 t16w [应力和](../20261211-conformal-locality/ward/sum.md)。**尚未证明所有切线固定或完整 C。**
+[Comparator C](https://github.com/ACACIA0047/constructive-qft--comparator/blob/e07f0cf4dbf264b17777b927039162044bf287e3/problem/ising-3d/scaling-limit/statement.zh.md) 的 $\nu$ 固定为题定三维最近邻、单位耦合、精确临界、零场、无限体积自由态。参考归一化 $z(a)=1/\operatorname{sd}_\nu M_a(\psi)$，$\psi$ 为一枚固定严格正高斯。用[紧性、矩界与换单位](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)可取非零弱切线及同列全部混合矩。任意 $\tilde z(b_j)>0$ 在任意正格距列 $b_j\to0$ 给非零弱极限时，$\tilde z/z$ 不能有趋零或趋无穷的子列。分别用紧性和方差一、四阶矩至多三给出的固定概率下盖。因此再抽列可写成**某条**参考切线的正常数倍，未要求原弱列有矩收敛。若证所有参考切线均整场伸缩固定，接 07 [共轭](../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)及[弧长](../20261211-ising-c4-07-radial-comparison/drift/length.md)选出唯一一条，紧性与一致可积性遂给全部正实格距弱收敛、全部混合矩收敛及任意非零弱极限归于同一律的正倍数。无需纯幂。固定律的共形提升另见 t16w [应力和](../20261211-conformal-locality/ward/sum.md)。**尚未证明所有切线固定或完整 C。**
 
 ## 本轮直接判据
 

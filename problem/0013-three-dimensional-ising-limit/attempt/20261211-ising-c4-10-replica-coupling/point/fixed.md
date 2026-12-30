@@ -43,4 +43,4 @@ $$
 
 证明本身可在 $\dim V=\infty$ 时逐个 $s$ 使用，只要整锥标准且 $e,a_s$ 有上面的实局域有限行实现，行、标签和升幂可随 $s$ 改变。若剩余谱一阶矩有限，仅需非零 $s_i\to0$。因为虚部在零的导数就是 $\int\lambda\,d\rho$，由详细平衡非零谱会使它严格正。这两条是额外充分条件，未在任意磁权上取得。
 
-有非固定切线时，仍需把实际轨道送入能用 (1) 或其它充分条件的见证。即使某一份权支撑固定，也没有证明原格的整个极限集固定。若能证明全部方差一切线固定，则再用 07 的[球面共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)、[排除慢漂移](../../20261211-ising-c4-07-radial-comparison/drift/length.md)和[换单位及混合矩](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)回到 Comparator C。那一步要的是同一份非零极限律，全正实格距按同一高斯窗的真实标准差归一，全部实 Schwartz 混合矩到该律，并且任意另选正归一化的任意非零弱子列极限都是其正倍伸缩。本页 (1) 单独不给这三项原格极限，也不要求纯幂归一化。
+有非固定切线时，仍需把实际轨道送入能用 (1) 或其它充分条件的见证。即使某一份权支撑固定，也没有证明原格的整个极限集固定。若能证明全部方差一切线固定，则再用 07 的[球面共轭](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)、[排除慢漂移](../../20261211-ising-c4-07-radial-comparison/drift/length.md)和[换单位及混合矩](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)回到 Comparator C。那一步要的是同一份非零极限律，全正实格距按同一高斯窗的真实标准差归一，全部实 Schwartz 混合矩到该律，并且任意另选正归一化的任意非零弱子列极限都是其正倍伸缩。本页 (1) 单独不给这三项原格极限，也不要求纯幂归一化。

@@ -71,4 +71,4 @@ $$
 $$
 此处 $\delta_0$ 是一维单位原子。若 (2) 在 C 失败时不成立，由非固定时的严格不等式可知 $G>0$ 几乎处处。伸缩不变性与 Fubini 给上式差在同一份 $\mathfrak m$ 下几乎处处严格正。02 回归稿 (3) 的离开片盖住所有非固定轨道，故此差可积，按[无交见证的回归段](../channel/return.md#回归)用整数平移望远镜即可。由 02 (2) 其积分为零，矛盾。$J_X$ 也可测，取整数 $T$，先截上下长度及质量，按所用强传递取极限。
 
-若达到充分条件，则上述反证结合 07 及[量词归约](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)即给 C。这里的单位始终可取一枚固定正高斯窗的实际标准差倒数，覆盖全部正实格距、全部实 Schwartz 混合矩及另选确定正单位的任意非零弱子列的正倍分类。具体边界见[无交见证的末节](../channel/return.md#对题面量词)。与其它失败见证并用时须另证同一切线满足相应条件。
+若达到充分条件，则上述反证结合 07 及[量词归约](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)即给 C。这里的单位始终可取一枚固定正高斯窗的实际标准差倒数，覆盖全部正实格距、全部实 Schwartz 混合矩及另选确定正单位的任意非零弱子列的正倍分类。具体边界见[无交见证的末节](../channel/return.md#对题面量词)。与其它失败见证并用时须另证同一切线满足相应条件。

@@ -5,7 +5,7 @@
 * **状态**　ising-max-10 于 2026-12-12 PST 按共享周余额停止，完整 C 待证。见 [本轮交接](HANDOFF-ising-max-10.md)。前任 ising-10（t17r）于 5c2d3ccc8107436fc034eac562035b2e2b2cbd33 交接，从 [HANDOFF-ising-10.md](HANDOFF-ising-10.md) 开始，讨论及勘误见 [FORUM.md](FORUM.md)。旧名 ising-c4-10（t15q）的 [b93259ba 交接](HANDOFF.md) 仅供追溯。
 * **一句话结论**　在所引候选前提下，每枚实际切线上[两段弧的三点读数 (1)](turn/chord.md)任取实部或虚部已能逐条判定整场固定，未得普遍退秩。另有[有限角向维数 (1)](point/fixed.md)迫使该份磁权支撑上的整场尺度固定，尚缺角向有限性。
 
-参考窗取一枚固定的严格正高斯窗，所有格距用其真实标准差归一化。若能证明全部方差一切线相同，沿[复评中的换单位论证](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)回到任意正归一化，保留全正实格距与全部混合矩量词。
+参考窗取一枚固定的严格正高斯窗，所有格距用其真实标准差归一化。若能证明全部方差一切线相同，沿[复评中的换单位论证](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)回到任意正归一化，保留全正实格距与全部混合矩量词。
 
 [单次压力与有限体积 (1)–(6)](orbit/volume.md)及[第二个点源 (1)](orbit/zero.md)将单次局部条件的例外压到共同分量总量有限且含无限自旋的情形。[远尾 (1)–(6)](orbit/weighttail.md)进一步要求共同分量有任意阶长度矩。另有[磁环源的两分量反测](dispatch/supply.md)，限制实复矩方法，未触及一般非线性位置剖面的质量型。
 

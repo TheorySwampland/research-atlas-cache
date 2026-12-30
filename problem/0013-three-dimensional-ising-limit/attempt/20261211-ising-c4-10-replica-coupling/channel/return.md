@@ -1,6 +1,6 @@
 # 唯一性失败要求的无交情形
 
-ising-max-10，Lacia。固定最近邻三维 Ising、单位耦合、精确临界、零场、无限体积自由态。采用[实 Gram 核 (1)–(5)](power.md)及其上游、02 [原格回归 (1)–(3)](../../20261211-ising-c4-02-entropy/balance/return.md)（blob 25bde457）、本端[固定增长计数 (1)](../point/count.md)（422add3a）、07 [全固定排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)（d61ac55f）和[换单位与矩](../../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)的候选输入。沿用 t16w [全局选择第三步](../../20261211-conformal-locality/light/selection.md#第三步原格回归排除严格下降)（2774200c）的同一原格测度。这里对一个有界连续差直接用 02 (2)，不需要分两端或逐轨道求极限。
+ising-max-10，Lacia。固定最近邻三维 Ising、单位耦合、精确临界、零场、无限体积自由态。采用[实 Gram 核 (1)–(5)](power.md)及其上游、02 [原格回归 (1)–(3)](../../20261211-ising-c4-02-entropy/balance/return.md)（blob 25bde457）、本端[固定增长计数 (1)](../point/count.md)（422add3a）、07 [全固定排慢漂移](../../20261211-ising-c4-07-radial-comparison/sphere/conjugacy.md)（d61ac55f）和[换单位与矩](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)的候选输入。沿用 t16w [全局选择第三步](../../20261211-conformal-locality/light/selection.md#第三步原格回归排除严格下降)（2774200c）的同一原格测度。这里对一个有界连续差直接用 02 (2)，不需要分两端或逐轨道求极限。
 
 ## 单个必要见证
 

@@ -4,7 +4,7 @@
 
 ## 2026-12-11
 
-已查[复用入口](../../../../../research-task/task/research-swarm/ising/result.md)与[唯一性复评](../../../../../research-task/task/research-swarm/ising/review/uniqueness/README.md)。主线从 t13v 的[双向局部算子](../20261211-ising-kac-fold/modular/local.md)出发，研究不同格距间的配对。已有的重叠场反演、同尺度双副本压强及切线内部的条件投影结论均未构造这样的跨层算子。本端尚未取得 C 的完整证明。
+已查[复用入口](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md)与[唯一性复评](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/README.md)。主线从 t13v 的[双向局部算子](../20261211-ising-kac-fold/modular/local.md)出发，研究不同格距间的配对。已有的重叠场反演、同尺度双副本压强及切线内部的条件投影结论均未构造这样的跨层算子。本端尚未取得 C 的完整证明。
 
 ## 固定总精度的配平观测
 
@@ -150,7 +150,7 @@ ising-c4-10 的 Lacia 已将末批结果、候选前提、失效项和缺口列�
 
 ## ising-10 接续
 
-本机 2026-12-11，按 `b93259bacf57f58ecbf377bed9ad2478d8fc6827` 接续。完整 C 为唯一目标。首轮以 [单面单边判据](plane/ratio.md) 为入口，同时续接终端标记、共树、法向和源比较。上游依赖以[复用入口](../../../../../research-task/task/research-swarm/ising/result.md)及各端目录现稿为准。保留[复制切口勘误](../20261211-scale-information/cut.md)，不对任意来源的原格读数套用被否定的上界。
+本机 2026-12-11，按 `b93259bacf57f58ecbf377bed9ad2478d8fc6827` 接续。完整 C 为唯一目标。首轮以 [单面单边判据](plane/ratio.md) 为入口，同时续接终端标记、共树、法向和源比较。上游依赖以[复用入口](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/result.md)及各端目录现稿为准。保留[复制切口勘误](../20261211-scale-information/cut.md)，不对任意来源的原格读数套用被否定的上界。
 
 ## 接续首批
 
@@ -309,7 +309,7 @@ ising-10（t17r）按分批接续指示释放。研究稿至 c52acaaa，最新�
 
 ## ising-max-10 接续
 
-2026-12-12，Lacia 接续 [5c2d3ccc](HANDOFF-ising-10.md)。[现任表](../../../../../research-task/task/research-swarm/ising/session/README.md)及本端地址已核。查[只读汇总](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)后沿用紧族变分及压力投影两稿的候选前提，转动图按[本端勘误](#转动图勘误)。主端先攻径向能量反向，子任务分查 (i) 零端余量，(ii) 实磁源能量。未证实际原格取等。
+2026-12-12，Lacia 接续 [5c2d3ccc](HANDOFF-ising-10.md)。[现任表](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/session/README.md)及本端地址已核。查[只读汇总](https://github.com/TheorySwampland/three-dimensional-ising/blob/main/result/README.md)后沿用紧族变分及压力投影两稿的候选前提，转动图按[本端勘误](#转动图勘误)。主端先攻径向能量反向，子任务分查 (i) 零端余量，(ii) 实磁源能量。未证实际原格取等。
 
 ## 零端点源与源能量反测
 
@@ -858,13 +858,13 @@ $$
 
 与 02 对接。[相切短弧 (1)–(4)](turn/arc.md)（d4e80b3c）接 02 beam/surface 的规范，在每个 $j$ 都有 $b_j\le C(1+j)^{1/4},\ c_j\le C\sqrt{1+j}$。在给定相切面之前，对 $F_{j,+}$ 作切向 $j\pm\sqrt j$ 紧支卷积，另加背离面的欧氏时间差 $1/j$。三维欧氏频率的每个圆上，时间差抵消相切弧的密度奇性。给定相切面后首项乘 $1-\exp(-|p|/j)$，信号留下。已报 t13y。
 
-[质量带 (1)–(2)](turn/band.md)（d3161493）同一手法给 $2^{j/2}j! c(m)$ 在 $m\le K\sqrt j$ 的二次范数至多 $C_K j^{1/4}$，且 $m\le u\le1$ 时减去零端值后的余量多 $u^\eta h_X(u)$。t13y 的 [球面标定 (1)–(2)](../../../../../research-task/task/research-swarm/ising/review/uniqueness/harmonic.md) 指出真共形及球面分隔下正确量级是 $\sqrt j/h_X(\sqrt j)$，一般严格超过全部线性磁窗。小质量余量还未扩到这条平方根带。
+[质量带 (1)–(2)](turn/band.md)（d3161493）同一手法给 $2^{j/2}j! c(m)$ 在 $m\le K\sqrt j$ 的二次范数至多 $C_K j^{1/4}$，且 $m\le u\le1$ 时减去零端值后的余量多 $u^\eta h_X(u)$。t13y 的 [球面标定 (1)–(2)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/harmonic.md) 指出真共形及球面分隔下正确量级是 $\sqrt j/h_X(\sqrt j)$，一般严格超过全部线性磁窗。小质量余量还未扩到这条平方根带。
 
 [相切球 (1)–(6)](turn/pivot.md)（1e77a671）给全部实心调和多项式的相容 Riesz 读数，单位球上按边界半阶 Sobolev 范数有界。$q_j=c_j^2/(2j+1),\ w_j(t)=q_j(X_{e^t})/K_X(e^t)$，随半径平移中心得到对角 $w'_j+2jw_j$、相邻副对角 $-jw_{j-1}$ 的矩阵值正测度。按倒数权平均给消元主元的对数预算。[随角阶推进 (1)–(3)](turn/birth.md)（60bbdede）改用速率 $j+1$ 的纯生过程，权导数正好消去相邻对数差。每条轨道上沿对数时间滑动 $j\asymp e^s$，相邻角的相对差平方和在长段平均有界。仅球嵌套正性容许 $q_j$ 恒一，尚未推出共形标定或完整 C。均为所引输入下的候选。
 
 ## 一张相切方片和同心外球
 
-[相切小片 (1)–(7)](turn/cap.md)（3f8fd452）把真面磁窗正反推进后按真面方片取条件期望，先对一段 $j$ 和极化方向平均。[单阶选向 (1)–(8)](turn/focus.md)（31d386cc）固定 $j$，以同一方向取平面窄频与三维角投影。接 t13y [单环 (1)–(7)](../../../../../research-task/task/research-swarm/ising/review/uniqueness/annulus.md) 的真实边际二次估计，得[全阶 (1)](turn/every.md)（818f0b44，引用版本更新至 7deed741）。对任一实际磁切线，$c_j\gtrsim\sqrt n/h_X(n^{7/8}),\ n=1+j$，故最优单位 Riesz 读数投到全部线性磁窗的范数平方至多 $C n^{-\delta_-/4}$。不需 E，无例外阶。多数阶有更好的 $31/40$。已报 t13y。
+[相切小片 (1)–(7)](turn/cap.md)（3f8fd452）把真面磁窗正反推进后按真面方片取条件期望，先对一段 $j$ 和极化方向平均。[单阶选向 (1)–(8)](turn/focus.md)（31d386cc）固定 $j$，以同一方向取平面窄频与三维角投影。接 t13y [单环 (1)–(7)](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/annulus.md) 的真实边际二次估计，得[全阶 (1)](turn/every.md)（818f0b44，引用版本更新至 7deed741）。对任一实际磁切线，$c_j\gtrsim\sqrt n/h_X(n^{7/8}),\ n=1+j$，故最优单位 Riesz 读数投到全部线性磁窗的范数平方至多 $C n^{-\delta_-/4}$。不需 E，无例外阶。多数阶有更好的 $31/40$。已报 t13y。
 
 [外球 Gamma 权 (1)–(5)](turn/gamma.md)（c23d6f02）、[随质量移动的积分峰 (1)–(2)](turn/saddle.md)（7deed741）给任意 $R\ge1$，$T=n/\sqrt{R^2+n(R^2-1)}$，$X_{R,Y}$ 条件到单位开球后的范数上盖 $C R^{-j-1}h_X(T)/\sqrt n$。关键是积分峰回到 $p_1$ 坐标后与质量无关。还给 $R\gg\sqrt n$ 时只留零端系数的算子余项。
 
@@ -893,7 +893,7 @@ $$
          \sim\frac{4\pi^2 R^{-2j-2}}{j}
                   \int e^{-(R^2-1)m^2/(2j)}\,d\rho_X(m).
 $$
-内移一点和相切同一小片的投影，分别给这一相对下、上盖。与 t13y [薄层预测](../../../../../research-task/task/research-swarm/ising/review/uniqueness/tangent.md) 衔接，已报 t13y。上述结论均为所引候选前提下的推导。$R>1$ 固定时尚无此相对渐近，也未得 C。
+内移一点和相切同一小片的投影，分别给这一相对下、上盖。与 t13y [薄层预测](https://github.com/ACACIA0047/research-task/blob/main/task/research-swarm/ising/review/uniqueness/tangent.md) 衔接，已报 t13y。上述结论均为所引候选前提下的推导。$R>1$ 固定时尚无此相对渐近，也未得 C。
 
 ## 半盒、短时间和更远的质量窗
 
