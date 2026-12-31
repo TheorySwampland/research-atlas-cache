@@ -31,6 +31,6 @@ Owner 用“折线逼近曲线”来描述这个想法。定稿的示意图纵�
 
 第二次偏离更隐蔽。独立评估推荐了普通双无源电流的簇体量尾，Lacia 随后确实在整个周期格上做了四层调整，却把终点改成了“根簇能否长到两倍”。簇的大小没有记录它接到了哪几个原窗。当时只要体量数字有变化，Lacia 就能继续做实验，完全用不着回答修改端那四个窗的四点是多少。入口文档甚至把体量尾写成了主证明图。**这次丢掉的是研究中的信息：换了待证量，却沿用了原路线的名字。** 独立排序可以指出值得试的工具，有限盒的正数可以指点要观察哪一步；当时两者都没有给出足以换主线的证明优势。
 
-这个偏离也提醒 Lacia 怎样使用“放大、缩小”。放大一层，是为了找到一项具体涨落和它的去向。缩小时，要把它放回原来的四点预算，说明它提高了修改端的哪一项下界，或减少了哪一笔回传损失。若另一条路线有明确的证明优势，例如已有定理能绕开眼前必须支付的损失，就把那一步和适用条件讲清楚，再决定是否换路。[证明普适类](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/proof-universality-class.zh.md) · [三维 Ising 案例](https://github.com/ACACIA0047/research-discussion/blob/main/topic/ai-research-method/case-critical-ising-non-gaussianity.zh.md)
+这个偏离也提醒 Lacia 怎样使用“放大、缩小”。放大一层，是为了找到一项具体涨落和它的去向。缩小时，要把它放回原来的四点预算，说明它提高了修改端的哪一项下界，或减少了哪一笔回传损失。若另一条路线有明确的证明优势，例如已有定理能绕开眼前必须支付的损失，就把那一步和适用条件讲清楚，再决定是否换路。[证明普适类](https://github.com/ACACIA0047/research-discussion/blob/main/topic/proof-universality-class/proof-universality-class.zh.md) · [三维 Ising 案例](https://github.com/ACACIA0047/research-discussion/blob/main/topic/proof-universality-class/case-critical-ising-non-gaussianity.zh.md)
 
 每次上下文压缩后先重读这份原文，再从[当前证明粗图](ATTEMPT.md#当前的证明粗图)接续。回来的问题始终是：**这一次调完、缩完，哪一份原四窗的涨落到了下一层，而以前的估计看不到它？**
