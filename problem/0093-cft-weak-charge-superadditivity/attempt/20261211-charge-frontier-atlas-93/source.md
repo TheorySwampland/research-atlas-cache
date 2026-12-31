@@ -4,7 +4,7 @@
 
 2026-12-12 02:41 UTC，通过 Git 和 GitHub API 读取 [chimingchang/theoretical-physics-research-atlas 的 main](https://github.com/chimingchang/theoretical-physics-research-atlas/tree/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5)。[第 93 题](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/93-cft-weak-charge-superadditivity.md) 最近路径提交为 `9f811886c696525c472ce3a4f9b37a9a16d9c777`，2026-10-22。该文件的 Git blob 为 `2a49c49f40782fff9b7d47f5e644ecf34c831f34`，解码内容 SHA-256 为 `c705169a947c5d4ceccc57635cb439dd5276ecf79d5b56acd1fbce4d5d910814`，与[缓存题面](../../problem.md)相同。核对完整目录树、[公布的解答](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/announced-resolutions.md)、11 月 15 和 16 日两份文献状态记录及公开 issue 和 PR 的题名与正文，未发现针对 #93 的勘误或解答。
 
-旧单元和 comparator 的副本均为 `cd910574e3817b500030335c9acfb10c52f9072a86634be6673b825a98a1c883`（SHA-256），只在第 3 和 79 行把相对链接改为指向 yuriever 分支 `c239c9dc470205da00724fa3d3b5600855714993` 的链接。假设、量词和不等式无差异。
+旧单元和 comparator 的副本均为 `cd910574e3817b500030335c9acfb10c52f9072a86634be6673b825a98a1c883`（SHA-256），只在第 3 和 79 行把相对链接改为指向 CAMELLYA8000 分支 `c239c9dc470205da00724fa3d3b5600855714993` 的链接。假设、量词和不等式无差异。
 
 ## Local record
 

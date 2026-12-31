@@ -65,12 +65,12 @@ K_\ell=(3L_\ell^2D_\ell\chi_\ell^2/32)^{3/2},
 
 ## Preserved history
 
-此前入口逐字归档为[本次续篇前的入口](ENTRY-before-uncompressed-force-repulsion.md)，使用原 Git blob `ad3d76d8842a6f95832c5a8388dc536eb1d8cce2`，其相对链接保持有效。该归档继续链接前两份历史入口，全部早期文件索引保留。
+此前入口逐字归档为[本次续篇前的入口](ENTRY-before-uncompressed-force-repulsion.md)，Git blob 为 `f8663cca5d31dd9a7003101a55bd845fefaa0e30`，其相对链接保持有效。该归档继续链接前两份历史入口，全部早期文件索引保留。
 
 [尖锐能量平移与实际跃迁](output/continuation-sharp-shifted-gap.md)、[能量平移快模间隙](output/continuation-energy-shifted-fast-gap.md)、[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)、[第十八批](output/batch-018.md)及所有更早证明、报告、脚本和来源记录均未改写。
 
 ## Source and maintenance
 
-只读源固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。初始远端基线为 `7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1`；只写本尝试，按最新 main 的预期 SHA 快进发布并保留并发修改。
+只读源固定于 `TheorySwampland/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。初始远端基线为 `7b6a3310fb9d36d07a3cd8be5a0e9bc171b434f1`；只写本尝试，按最新 main 的预期 SHA 快进发布并保留并发修改。
 
 本次为解析研究，仅进行新推导必需的系数、凸性方向、全颜色空间和闭形式定义域检查。没有新增数值算例、谱对角化、研究脚本、独立复核、机器证明或不可用的子智能体执行记录。未新增临时分支；旧分支删除未执行，原有待清单与清理脚本保持原样。

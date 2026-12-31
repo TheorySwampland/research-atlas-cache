@@ -33,9 +33,9 @@
 
 ## 粗粒化实际留下了什么
 
-在 \(4^3\) 上可以精确求和。全格最近邻取 \(0.215\)，第一次粗粒化所得 \(2^3\) 有效对数权重中，每一条最近邻的系数为 \(0.180760\)，每一条面对角线的系数为 \(0.088289\)，每一张方形面的四自旋系数为 \(-0.006741\)，还有六自旋、八自旋项。把整张表交给下一层、把末端两点调回原值，四个标记点的 \(K/C^2\) 是 \(1.52036\)。在同一个位置删去四阶及更高项，再配准末端两点，则是 \(1.33838\)。这里的四点是小格诊断，宏观宽窗结果见上表。[精确有效相互作用](https://github.com/ACACIA0047/analytic-eft-space/blob/main/research/analytic-rg/input/Ising_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-scale-polyline/output/exact-walsh.tsv) · [小格对照与逐层误差](flow.md#四个保留自旋的计算)
+在 \(4^3\) 上可以精确求和。全格最近邻取 \(0.215\)，第一次粗粒化所得 \(2^3\) 有效对数权重中，每一条最近邻的系数为 \(0.180760\)，每一条面对角线的系数为 \(0.088289\)，每一张方形面的四自旋系数为 \(-0.006741\)，还有六自旋、八自旋项。把整张表交给下一层、把末端两点调回原值，四个标记点的 \(K/C^2\) 是 \(1.52036\)。在同一个位置删去四阶及更高项，再配准末端两点，则是 \(1.33838\)。这里的四点是小格诊断，宏观宽窗结果见上表。[精确有效相互作用](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-periodic-block-flow/exact-walsh.tsv) · [小格对照与逐层误差](flow.md#四个保留自旋的计算)
 
-在同一小格上同时加强最近邻、削弱上一步生成的面对角线相互作用，也能把四点向另一个方向调。在相同的终点两点下，保留原有面对角线系数的 \(100\%,50\%,25\%,0\%\) 时，\(K/C^2\) 依次为 \(1.536,1.604,1.623,1.632\)，原值 \(1.627\)。有限格上可以调到同时匹配四个自旋的完整联合分布。推广到大尺度需要找到不用先知道原四点的配准量，并控制有正有负的调键误差。[精确结果](https://github.com/ACACIA0047/analytic-eft-space/blob/main/research/analytic-rg/input/Ising_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261205-scale-polyline/output/exact-flow.json)
+在同一小格上同时加强最近邻、削弱上一步生成的面对角线相互作用，也能把四点向另一个方向调。在相同的终点两点下，保留原有面对角线系数的 \(100\%,50\%,25\%,0\%\) 时，\(K/C^2\) 依次为 \(1.536,1.604,1.623,1.632\)，原值 \(1.627\)。有限格上可以调到同时匹配四个自旋的完整联合分布。推广到大尺度需要找到不用先知道原四点的配准量，并控制有正有负的调键误差。[精确结果](https://github.com/TheorySwampland/research-atlas-cache/blob/38bcfd5dc07b7a8e7f153d3b09f2730ff4bddd3e/problem/0013-three-dimensional-ising-limit/attempt/20261205-periodic-block-flow/exact-flow.json)
 
 以前的细路径误差界适用于稀疏改动，共号模型把改动集中在隔墙和入口。本轮跟踪的是整个周期格的有效权重和同一批原始磁窗。已有无限格结果在一列尺度给 \(c/\log R\)。本轮的有限数据没有把这条已证下界提高到常数。[细路径](../../20261205-local-interaction-tuning/signed-bond-response/transfer.md) · [隔墙模型](../../20261205-local-interaction-tuning/calibrated-spin-tree/README.md) · [已有对数下界](../../20261205-four-source-bubble/four-point.md)
 

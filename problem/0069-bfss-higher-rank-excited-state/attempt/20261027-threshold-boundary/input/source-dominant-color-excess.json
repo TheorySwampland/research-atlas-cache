@@ -5,7 +5,7 @@
   "initial_cache_main": "520d11a71d31f4ead628c40173cb1fea976e5cc1",
   "reconciled_cache_main": "68c46c859f978c32ebf29d53eb9fc8c46e827061",
   "concurrency": "Numbered batch 017, numbered batch 018, and a threshold-rigidity continuation appeared during this work. Their existing files are preserved. This contribution is a named continuation, not an overwrite or reassignment of those results.",
-  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_repository": "TheorySwampland/bfss-matrix-model",
   "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
   "source_main_rechecked": true,
   "source_unit": "research/bfss-higher-rank-excited-states",

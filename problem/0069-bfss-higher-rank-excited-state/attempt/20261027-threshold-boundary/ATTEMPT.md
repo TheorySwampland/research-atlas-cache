@@ -59,12 +59,12 @@ q_3[\Psi]\ge(\tau_\rho+\sqrt{3/2}R_0)\|\Psi\|^2,
 
 ## Preserved history
 
-此前入口逐字归档为[本次定量化前的入口](ENTRY-before-quantitative-charged-gap.md)，使用原 Git blob `a811f5b7b10a7e31111ed2e74c404aec15ec9bfc`。该归档继续连接全部早期入口，原有相对链接与文件索引保持有效。
+此前入口逐字归档为[本次定量化前的入口](ENTRY-before-quantitative-charged-gap.md)，Git blob 为 `9194e9990adc3a885620fb87cfb2a56fc94df556`。该归档继续连接全部早期入口，原有相对链接与文件索引保持有效。
 
 [无谱窗压缩的力模型排斥](output/continuation-uncompressed-force-repulsion.md)、[尖锐能量平移与实际跃迁](output/continuation-sharp-shifted-gap.md)、[能量平移快模间隙](output/continuation-energy-shifted-fast-gap.md)、[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)及全部编号批次的原文件均保留。
 
 ## Source and maintenance
 
-只读源固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。初始远端基线为 `d4674b2931b240ca0ecfbf37a0fdf85578e954a9`。仅写本尝试，按最新 main 预期 SHA 快进发布，保留所有并发修改。
+只读源固定于 `TheorySwampland/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。初始远端基线为 `d4674b2931b240ca0ecfbf37a0fdf85578e954a9`。仅写本尝试，按最新 main 预期 SHA 快进发布，保留所有并发修改。
 
 本次为解析探索，只作新推导必需的代数、定义域、尺度和归一化检查；没有数值算例、谱对角化、研究脚本、独立复核、机器证明或不可用的子智能体执行记录。未新增临时分支；旧分支删除未执行，原有待清单和清理脚本保持原样。

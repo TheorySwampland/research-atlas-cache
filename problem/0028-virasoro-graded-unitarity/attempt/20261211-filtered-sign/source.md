@@ -4,7 +4,7 @@
 
 2026-12-12 UTC 读取 [chimingchang 的 Atlas 第 28 题](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/28-virasoro-graded-unitarity.md)。当时 main 的 HEAD 为 `a722fedb9ed234a86b93970e30ffcc32a6a0c9f5`（2026-11-16 UTC），该文件最后一次变动为 `2488fbb697a7dd542e85dccd35baa1ad87614cc2`（2026-10-08）。用 GitHub contents API 按提交读回正文并比较，官方与[本地题面](../../problem.md)的 Git blob 都是 `1bd677f5d9e5939ad52b8f821d32808dce9760cf`，7325 字节。该仓 11 月 15 日及 16 日的文献核查未检出第 28 题的条目，限定该仓检索 “graded unitarity” 的 issue 和 PR 无命中。
 
-[Comparator](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0028-virasoro-graded-unitarity) 与旧单元采用 yuriever 镜像 `c239c9dc470205da00724fa3d3b5600855714993`。Comparator 的 source/entry.md 只把导航链接绝对化。两次 2026-11-26 的 pass 是对陈述的复核。其 graded_unitary 仍有 sorry。NullAt 对全部同权字测径向型之根，planeEntry 插入 $\sum_j L_{-1}^j L_1^j/(j!)^2$，两条量词分别为步非退化与新层严格符号。
+[Comparator](https://github.com/ACACIA0047/research-atlas-comparator/tree/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0028-virasoro-graded-unitarity) 与旧单元采用 CAMELLYA8000 镜像 `c239c9dc470205da00724fa3d3b5600855714993`。Comparator 的 source/entry.md 只把导航链接绝对化。两次 2026-11-26 的 pass 是对陈述的复核。其 graded_unitary 仍有 sorry。NullAt 对全部同权字测径向型之根，planeEntry 插入 $\sum_j L_{-1}^j L_1^j/(j!)^2$，两条量词分别为步非退化与新层严格符号。
 
 唯一需区分的奇偶性是 [Arabi Ardehali–Beem–Lemos–Rastelli v2](https://arxiv.org/abs/2507.23781v2) 的式 (2.10) 和 Definition 2.2(i)。Atlas 明取 $s=(-1)^{2h+d}=1$，$d=0$，$\rho$ 反线性且固定 $\Omega,T$。字面 $(-1)^{h+d/2}$ 在 $L_{-3}\Omega$ 出错。[JHEP 刊本第 15 个 PDF 页面](https://link.springer.com/content/pdf/10.1007/JHEP06%282026%29075.pdf#page=15)的 Definition 2.2 也保留这一字面指数。此处采用 Atlas 明定的修订，未查到对应作者勘误。正性要求的是新层上 $(-1)^p B_h$，$B_2(T,T)=c_q/2$。
 

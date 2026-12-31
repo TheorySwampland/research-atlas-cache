@@ -4,7 +4,7 @@
   "attempt": "problem/0069-bfss-higher-rank-excited-state/attempt/20261027-threshold-boundary",
   "initial_cache_main": "4b924fac5da773c8acbb316e1d97616898276211",
   "previous_attempt_commit": "f2b037e6f26491be99ae112e5ee0ff2c10e00bcd",
-  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_repository": "TheorySwampland/bfss-matrix-model",
   "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
   "source_main_rechecked": true,
   "source_unit": "research/bfss-higher-rank-excited-states",

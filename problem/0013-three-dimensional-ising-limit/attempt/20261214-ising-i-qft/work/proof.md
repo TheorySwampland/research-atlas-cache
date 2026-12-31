@@ -49,7 +49,7 @@ M_a(f)=a^3\sum_{x\in\mathbb Z^3}\sigma_x f(ax),
 
 - T/paper/statement.tex，第 15–66 行 已明确声明全尺度平方泡、严格下增长和任意四窗结论。
 - T/script/build.py，第 11–46 行 说明该稿怎样引入 D 的旧章节及替换容量末项。
-- [T/higher/bootstrap.md，第 5–94 行](https://github.com/ACACIA0047/analytic-eft-space/blob/main/research/analytic-rg/input/generic_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/higher/bootstrap.md#L5) 给出中文核心推导。
+- [T/higher/bootstrap.md，第 5–94 行](../../20261211-tangent-uniqueness/higher/bootstrap.md) 给出中文核心推导。
 
 J 第 19 行列出的热通道、四色识别、磁热首项和热秩一等依赖，对于本任务可以全部绕开。F 第 10–87 行已经指明了更短的方向。
 
@@ -1045,7 +1045,7 @@ L 第 40–44 行的旋转证明说明也把谱锥、解析性和高阶插入分
 
 ### 关于另一侧严格滑动幂
 
-T 的 [rigidity/upper.md，第 21–86 行](https://github.com/ACACIA0047/analytic-eft-space/blob/main/research/analytic-rg/input/generic_RG/sources/research-atlas-cache/problem/0013-three-dimensional-ising-limit/attempt/20261211-tangent-uniqueness/rigidity/upper.md#L21) 还主张 \(q(R)/q(r)\lesssim(r/R)^{1+\epsilon}\)。Lacia 得到一条较短的交叉证明。
+T 的 [rigidity/upper.md，第 21–86 行](../../20261211-tangent-uniqueness/rigidity/upper.md) 还主张 \(q(R)/q(r)\lesssim(r/R)^{1+\epsilon}\)。Lacia 得到一条较短的交叉证明。
 
 若该严格幂失败，利用 (1) 可取任意长的二幂区间，使 \(tq(t)\) 在区间内上下可比。取区间中心作尺度，得到实际切线，其二点核由前述二点旋转证明为径向 \(k(r)\asymp1/r\)。
 
@@ -1097,7 +1097,7 @@ P 第 2006–2016 行的点插入链行和便独立于链长。对称插入算�
 - 第 483–489 行，增长及任意 Wick 伙伴的唯一性。
 - O/Solution.lean，第 29–52 行，上游定理 `e_to_r_osii`。
 
-本地对应声明为 QFTInfra/WickRotationReconstruction/Challenge.lean，第 21–30 行。
+本地对应声明为 [constructive-qft--comparator 的 QFTInfra/Reconstruction/WickRotation/Challenge.lean，第 21–30 行](https://github.com/ACACIA0047/constructive-qft--comparator/blob/b813f40a07afca75696c82e5882b57d98d19557d/QFTInfra/Reconstruction/WickRotation/Challenge.lean#L21-L30)。
 
 上游的坐标展平和本地按插入标签、时空坐标两重编号，是同一组坐标偏导与欧氏权重的重排。正时序测试、零对角、傅里叶相位、绝对坐标前向管域、基点积分和 Wick 时间代换的数学含义一致。仍需独立的 Lean 接口匹配，不能把这次人工核对算成当前 comparator 验收。
 

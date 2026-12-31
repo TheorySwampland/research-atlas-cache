@@ -6,7 +6,7 @@
 
 [九月修订记录](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/a-grade-review-2026-09-29.md)明确了完整实现范畴、常数群、振幅张成和 Tate 约定。[十月复评](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/full-current-significance-review-2026-10-08.md#problem-8)保留该问题。检查官方该文件提交史、十一月两次文献审计及公开 issue 和 PR 的标题与正文，未发现另改 #8 的勘误。
 
-[Comparator](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0008-phi4-motivic-coaction/source/entry.md) 与[旧单元输入](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/input/08-phi4-motivic-coaction.md) 的 SHA-256 同为 `57e164670f457405898fad01292466c7d6770c06ebc2843ee50d059a8806db5c`。二者把相对链接展开到 yuriever 镜像的 `c239c9dc470205da00724fa3d3b5600855714993`，数学内容无差异。
+[Comparator](https://github.com/ACACIA0047/research-atlas-comparator/blob/72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b/problem/0008-phi4-motivic-coaction/source/entry.md) 与[旧单元输入](https://github.com/TheorySwampland/phi4-period/blob/57a549629788cb534299abb5bd03a0473756a24b/research/phi4-motivic-coaction/input/08-phi4-motivic-coaction.md) 的 SHA-256 同为 `57e164670f457405898fad01292466c7d6770c06ebc2843ee50d059a8806db5c`。二者把相对链接展开到 CAMELLYA8000 镜像的 `c239c9dc470205da00724fa3d3b5600855714993`，数学内容无差异。
 
 ## 命题
 

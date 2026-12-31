@@ -20,4 +20,4 @@
 | 同一 Schwinger 族的 Wightman 重建 | [第 8 节](work/proof.md#L1087) |
 | 存在性的独立路线与复核重点 | [第 9–10 节](work/proof.md#L1183) |
 
-原文 SHA-256 为 `0208fae0afea7a6da052c0ae6b8ba537ca7662f64a1c80fce8d01041098cda08`。
+原文 SHA-256 为 `5820e4e2a332f70e9a7ba6691332d30b777b11feebcae2e6d554e463d27340d4`。

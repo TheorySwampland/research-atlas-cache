@@ -8,7 +8,7 @@ Commands:
             problem/ is registered, and that PROBLEM.out.md is up to date. Exit 1 on any finding.
 
 A snapshot is the Atlas file with its relative links pointed at the Atlas repository, at the same commit, and with
-links to the repositories under `moved` in PROBLEM.toml pointed at their new address.
+the addresses of the repositories under `moved` in PROBLEM.toml, in links and in text, changed to their new address.
 """
 
 import argparse
@@ -61,7 +61,11 @@ def snapshot(atlas, source, problem):
             return match.group(0)
         return f"{match.group(1)}{source['repository'].rstrip('/')}/blob/{commit}/{target}{mark}{anchor}"
 
-    return LINK_PATTERN.sub(localize, content.decode()).encode()
+    text = LINK_PATTERN.sub(localize, content.decode())
+    for old, new in source["moved"].items():
+        name = re.escape(old.removeprefix("https://github.com/"))
+        text = re.sub(rf"(?<![\w.-]){name}(?![\w-])", new.removeprefix("https://github.com/"), text)
+    return text.encode()
 
 
 def attempt_count(directory):

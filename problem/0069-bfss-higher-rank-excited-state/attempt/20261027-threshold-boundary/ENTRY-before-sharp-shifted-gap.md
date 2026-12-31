@@ -48,7 +48,7 @@ SU(3) 的领先经典紧核心路线已由任意角动量全局定理覆盖，�
 
 ## Preserved history
 
-此前入口逐字归档为[本次续篇前的完整入口](ENTRY-before-energy-shifted-fast-gap.md)，Git blob 为 `fcc991606ac8d2f33c26388835c16d6b94ca13e0`。其中保留全部早期报告与证明的索引。下列原文件均未改写：
+此前入口逐字归档为[本次续篇前的完整入口](ENTRY-before-energy-shifted-fast-gap.md)，Git blob 为 `b749f87ebd813b5d46e0e2f01946bcb67e603425`。其中保留全部早期报告与证明的索引。下列原文件均未改写：
 
 [内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)，以及[第十八批](output/batch-018.md)、[第十七批](output/batch-017.md)、[第十六批](output/batch-016.md)、[第十五批](output/batch-015.md)和更早批次。
 
@@ -56,6 +56,6 @@ SU(3) 的领先经典紧核心路线已由任意角动量全局定理覆盖，�
 
 ## Source and maintenance
 
-源仓库只读固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。本次接续 `af25b8c402fe12d8b5dd1e74718458ae5aa9d911`，只写本尝试目录，按 main 预期 SHA 快进发布并保留并发修改。
+源仓库只读固定于 `TheorySwampland/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，本轮核对 main 未变。本次接续 `af25b8c402fe12d8b5dd1e74718458ae5aa9d911`，只写本尝试目录，按 main 预期 SHA 快进发布并保留并发修改。
 
 本次为解析推导，仅作必要的内部系数、测度、完整颜色空间与定义域检查。没有数值算例、新研究脚本、独立复核或子智能体执行记录。未新增临时分支，旧分支清理仍未执行；原有待清单与清理脚本不变。

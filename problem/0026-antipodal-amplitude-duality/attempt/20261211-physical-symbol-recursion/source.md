@@ -6,7 +6,7 @@
 
 * 题面在 [2026-09-29 审查](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/a-grade-review-2026-09-29.md) 后明确先取有限限制，再取最大符号。固定归一化，偶权反足运算只有反序。两个指定函数可用 MPL 表示也在待证范围。此澄清已写入本机各副本。
 * [10 月 8 日复核](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/records/full-current-significance-review-2026-10-08.md#problem-26) 明确区分簇代数的运动学映射与积分后的系数等式。该快照的 announced-resolutions 及 #26 相关记录无新增修正。官方仓 issue 和 PR 全文检索 `antipodal`、`"Problem 26"` 均无命中。
-* 旧单元输入锁定 `8de03b0e1cfa5d3eea3c967a032385b5aec6e49d`，comparator 的 source/entry.md 锁定 `c239c9dc470205da00724fa3d3b5600855714993`，来自 yuriever 镜像。两者与 cache 逐行差异仅为站内链接改写，数学版本相同。
+* 旧单元输入锁定 `8de03b0e1cfa5d3eea3c967a032385b5aec6e49d`，comparator 的 source/entry.md 锁定 `c239c9dc470205da00724fa3d3b5600855714993`，来自 CAMELLYA8000 镜像。两者与 cache 逐行差异仅为站内链接改写，数学版本相同。
 
 ## 本机复核
 

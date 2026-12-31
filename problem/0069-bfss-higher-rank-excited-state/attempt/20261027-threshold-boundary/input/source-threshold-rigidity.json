@@ -5,7 +5,7 @@
   "initial_cache_main": "57ace64969e6f33862352ec3d7a16ea15819d31a",
   "concurrent_publication_read": "84803753b22c32b404845bb1f12d4f04d287b52a",
   "concurrency": "Batch 017 and subsequently batch 018 were found already published while preparing this work. Their proofs, reports and source manifests are preserved. This uses unique continuation filenames and contributes quantitative stability rather than overwriting or re-attributing either global-minimum theorem.",
-  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_repository": "TheorySwampland/bfss-matrix-model",
   "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
   "source_main_rechecked": true,
   "source_read_only": true,

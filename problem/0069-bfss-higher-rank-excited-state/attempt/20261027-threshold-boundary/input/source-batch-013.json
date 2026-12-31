@@ -1,7 +1,7 @@
 {
   "date": "2026-10-28",
   "batch": 13,
-  "source_repository": "ACACIA0047/bfss-matrix-model",
+  "source_repository": "TheorySwampland/bfss-matrix-model",
   "source_commit": "104716666422a5bb310d009b335baf713fea58a5",
   "source_batch": 108,
   "source_unit": "research/bfss-higher-rank-excited-states",
@@ -67,7 +67,7 @@
     },
     {
       "path": "input/source-batch-011.json",
-      "blob_sha": "3555a2f0ba8ad7de5f319279696e5789290acfd9"
+      "blob_sha": "6b43858342939796d00cf6b7cf59e2c16538a1ba"
     }
   ]
 }

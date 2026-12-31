@@ -69,12 +69,12 @@ q_3[\Psi]\ge(e+\sqrt{3/2}R_0)\|\Psi\|^2,
 
 ## Preserved history
 
-此前入口逐字归档为[本次续篇前的入口](ENTRY-before-sharp-shifted-gap.md)，使用原 Git blob `657d672137c13001dcf91c906f818c28e51cae48`，其相对链接保持有效。该归档还链接[更早的完整入口](ENTRY-before-energy-shifted-fast-gap.md)。
+此前入口逐字归档为[本次续篇前的入口](ENTRY-before-sharp-shifted-gap.md)，Git blob 为 `12da39a39e1117af9d242810513185cc82e8aeb1`，其相对链接保持有效。该归档还链接[更早的完整入口](ENTRY-before-energy-shifted-fast-gap.md)。
 
 [能量平移快模间隙](output/continuation-energy-shifted-fast-gap.md)、[内禀块局域化](output/continuation-intrinsic-block-localization.md)、[主颜色超额](output/continuation-dominant-color-excess.md)、[阈值定量刚性](output/continuation-threshold-rigidity.md)、[第十八批](output/batch-018.md)及所有更早证明、报告、脚本和来源记录均保留原文件。
 
 ## Source and maintenance
 
-只读源固定于 `ACACIA0047/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，已核对 main。初始远端基线为 `386a3fb62ed8ad79b9be146f568d22519fbe0d0f`；只写本尝试，按最新 main 的预期 SHA 快进发布并保留并发修改。
+只读源固定于 `TheorySwampland/bfss-matrix-model@104716666422a5bb310d009b335baf713fea58a5`，已核对 main。初始远端基线为 `386a3fb62ed8ad79b9be146f568d22519fbe0d0f`；只写本尝试，按最新 main 的预期 SHA 快进发布并保留并发修改。
 
 本次为解析研究，仅作新推导必要的内部代数、全颜色空间、尺度和定义域检查。没有数值算例、玩具谱模型、新研究脚本、独立复核、机器证明或子智能体执行记录。未新增临时分支，旧分支删除未执行，原有待清单与清理脚本保持原样。
